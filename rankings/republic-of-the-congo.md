@@ -45,17 +45,17 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/ezauth"><b>josuebrunel/ezauth</b></a><br><sub>Simple and easy to use authentication library for Golang</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">2</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">5</td>
 <td><img src="https://github.com/ZeoxCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeoxCode/gaokao-advisor-skill"><b>ZeoxCode/gaokao-advisor-skill</b></a><br><sub>站在孩子和家长一边的高考志愿决策 Agent Skill</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">0</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/ezauth"><b>josuebrunel/ezauth</b></a><br><sub>Simple and easy to use authentication library for Golang</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">2</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -738,7 +738,7 @@
 | CSS | 10 | ██▏ | 104 | #37 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
 | HTML | 10 | ██▏ | 99 | #51 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
 | TypeScript | 5 | █ | 60 | #32 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |
-| Go | 4 | ▉ | 94 | #4 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
+| Go | 4 | ▉ | 93 | #5 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
 | PHP | 4 | ▉ | 65 | #19 <a href="https://github.com/hkfmz/monoShop">hkfmz/monoShop</a> |
 | Lua | 1 | ▎ | 29 | #14 <a href="https://github.com/chronoss09/Script-Mod-PS4">chronoss09/Script-Mod-PS4</a> |
 | Dart | 1 | ▎ | 10 | #56 <a href="https://github.com/leloeduk/trouvemoi">leloeduk/trouvemoi</a> |

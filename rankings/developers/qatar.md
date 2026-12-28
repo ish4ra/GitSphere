@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/QA.json">JSON</a>
 
 </div>
 
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/yusuf-musleh"><img src="https://avatars.githubusercontent.com/u/6829768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusuf-musleh"><b>Yusuf Musleh</b></a><br><sub>&#64;yusuf-musleh</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>

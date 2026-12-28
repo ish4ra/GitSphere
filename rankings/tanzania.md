@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ospic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ospic/webapp"><b>ospic/webapp</b></a><br><sub>Hospital management system web application repo</sub></td>
-<td align="right"><b>67</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">44</td>
 <td>Vue</td>
 </tr>
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/joeljamestech2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joeljamestech2/JOEL-XMD"><b>joeljamestech2/JOEL-XMD</b></a><br><sub>JOEL XMD WHATSAPP BOT A POWERFUL WHATSAPP BOT CREATED BY JOELJAMESTECH</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">301</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><img src="https://github.com/ApimorLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ApimorLabs/Thinkrchive-Multiplatform"><b>ApimorLabs/Thinkrchive-Multiplatform</b></a><br><sub>An app showing all details for various Lenovo Thinkpad models. Made to try out Jepack Compose for Android and Desktop.…</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/joeljamestech2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joeljamestech2/JOEL-XMD"><b>joeljamestech2/JOEL-XMD</b></a><br><sub>JOEL XMD WHATSAPP BOT A POWERFUL WHATSAPP BOT CREATED BY JOELJAMESTECH</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">301</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -744,7 +744,7 @@
 | HTML | 2 | ▋ | 316 | #23 <a href="https://github.com/cybermsouth-oss/nova-tv-config">cybermsouth-oss/nova-tv-config</a> |
 | CSS | 2 | ▋ | 186 | #41 <a href="https://github.com/lykmapipo/themify-icons">lykmapipo/themify-icons</a> |
 | TypeScript | 2 | ▋ | 174 | #33 <a href="https://github.com/yezyilomo/state-pool">yezyilomo/state-pool</a> |
-| Vue | 2 | ▋ | 125 | #59 <a href="https://github.com/ospic/webapp">ospic/webapp</a> |
+| Vue | 2 | ▋ | 126 | #59 <a href="https://github.com/ospic/webapp">ospic/webapp</a> |
 | Rust | 1 | ▎ | 283 | #16 <a href="https://github.com/MaarifaMaarifa/series-troxide">MaarifaMaarifa/series-troxide</a> |
 | C# | 1 | ▎ | 253 | #18 <a href="https://github.com/NASA-AMMOS/Unity3DTiles">NASA-AMMOS/Unity3DTiles</a> |
 | Shell | 1 | ▎ | 75 | #53 <a href="https://github.com/yusuphwickama/wickerscripts">yusuphwickama/wickerscripts</a> |

@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-14T15:42:56.688Z",
 "terms": {"count":33,"fingerprint":"33:fd31b5de"},
-"termIndex": 0,
-"specIndex": 0,
-"active": null,
+"termIndex": 1,
+"specIndex": 1,
+"active": {"term":"Åland","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-28T20:12:05.806Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-22T10:49:18.364Z","completedAt":"2026-12-14T15:42:56.688Z","terms":33,"unresolved":0}
 ],
-"stats": {"requests":71,"pages":71,"accounts":339},
-"updatedAt": "2026-12-14T15:42:56.688Z"
+"stats": {"requests":77,"pages":77,"accounts":547},
+"updatedAt": "2026-12-28T20:12:05.806Z"
 }

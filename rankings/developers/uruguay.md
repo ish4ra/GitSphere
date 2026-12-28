@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UY.json">JSON</a>
 
 </div>
 
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/gonzalomelov"><img src="https://avatars.githubusercontent.com/u/1372744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gonzalomelov"><b>Gonzalo Melo</b></a><br><sub>&#64;gonzalomelov</sub></td>
-<td align="right"><b>159</b></td>
+<td align="right"><b>160</b></td>
 <td align="right">99</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
@@ -1307,7 +1307,7 @@
 | 657 | [Juan Pablo](https://github.com/johnblanco) <sub>&#64;johnblanco</sub> | **16** | 34 | <sub>Uruguay</sub> |
 | 658 | [Federico Montero](https://github.com/federicomontero86) <sub>&#64;federicomontero86</sub> | **16** | 33 | <sub>Montevideo, Uruguay</sub> |
 | 659 | [Oscar Siniscalchi](https://github.com/oscarsiniscalchi) <sub>&#64;oscarsiniscalchi</sub> | **16** | 31 | <sub>Montevideo, Montevideo, Uruguay</sub> |
-| 660 | [Federico Molina](https://github.com/fedemolina) <sub>&#64;fedemolina</sub> | **16** | 30 | <sub>Uruguay</sub> |
+| 660 | [Federico Molina](https://github.com/fedemolina) <sub>&#64;fedemolina</sub> | **16** | 29 | <sub>Uruguay</sub> |
 | 661 | [Douglas Lovell](https://github.com/wbreeze) <sub>&#64;wbreeze</sub> | **16** | 28 | <sub>Montevideo, Uruguay</sub> |
 | 662 | [Alain Reguera Delgado](https://github.com/areguera) <sub>&#64;areguera</sub> | **16** | 26 | <sub>Montevideo, Uruguay</sub> |
 | 663 | [Arian Bessonart](https://github.com/arianbessonart) <sub>&#64;arianbessonart</sub> | **16** | 25 | <sub>Montevideo, UY</sub> |

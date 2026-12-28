@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/gdarko"><img src="https://avatars.githubusercontent.com/u/5760249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdarko"><b>Darko Gjorgjijoski</b></a><br><sub>&#64;gdarko · 121 followers</sub></td>
+<td><a href="https://github.com/gdarko"><img src="https://avatars.githubusercontent.com/u/5760249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdarko"><b>Darko Gjorgjijoski</b></a><br><sub>&#64;gdarko · 122 followers</sub></td>
 <td align="right"><b>2,323</b></td>
 <td align="right">1,892</td>
 <td align="right">382</td>

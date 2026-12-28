@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/BlogCASH"><img src="https://avatars.githubusercontent.com/u/221124618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlogCASH"><b>Axmedov Sulaymon</b></a><br><sub>&#64;BlogCASH</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">21</td>
-<td><sub>UZBEKISTAN &#124; KHOREZM &#124; PITNAK</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/REACT-DEVELOPER-IBROKHIM"><img src="https://avatars.githubusercontent.com/u/86555724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/REACT-DEVELOPER-IBROKHIM"><b>IJ</b></a><br><sub>&#64;REACT-DEVELOPER-IBROKHIM</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">5</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/BlogCASH"><img src="https://avatars.githubusercontent.com/u/221124618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlogCASH"><b>Axmedov Sulaymon</b></a><br><sub>&#64;BlogCASH</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">21</td>
+<td><sub>UZBEKISTAN &#124; KHOREZM &#124; PITNAK</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/fed1k"><img src="https://avatars.githubusercontent.com/u/93676386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fed1k"><b>Firdavs Allamurotov</b></a><br><sub>&#64;fed1k</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">105</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>

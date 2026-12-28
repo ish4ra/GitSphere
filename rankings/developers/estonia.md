@@ -785,7 +785,7 @@
 | 151 | [Godwin Asuquo](https://github.com/godilite) <sub>&#64;godilite</sub> | **71** | 59 | <sub>Tallinn, Estonia</sub> |
 | 152 | [Manpreet Singh](https://github.com/designviacode) <sub>&#64;designviacode</sub> | **71** | 46 | <sub>Tallinn, Estonia</sub> |
 | 153 | [Martin Abelson Sahlen](https://github.com/MartinSahlen) <sub>&#64;MartinSahlen</sub> | **69** | 47 | <sub>Tallinn</sub> |
-| 154 | [Nicolai Antiferov](https://github.com/Nklya) <sub>&#64;Nklya</sub> | **69** | 32 | <sub>Tallinn, Estonia</sub> |
+| 154 | [Nicolai Antiferov](https://github.com/Nklya) <sub>&#64;Nklya</sub> | **69** | 33 | <sub>Tallinn, Estonia</sub> |
 | 155 | [Pavel Grigorenko](https://github.com/MastaP) <sub>&#64;MastaP</sub> | **69** | 30 | <sub>Tallinn, Estonia</sub> |
 | 156 | [Priit Kallas](https://github.com/kallaspriit) <sub>&#64;kallaspriit</sub> | **68** | 111 | <sub>Tartu, Estonia</sub> |
 | 157 | [Artyom M.](https://github.com/ScarletKuro) <sub>&#64;ScarletKuro</sub> | **68** | 42 | <sub>Estonia, Tallinn</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,075 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 53 of 142 in round 1.
+- Organizations are excluded. 2,099 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 56 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/mattar88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattar88/auth_login_register_flutter_getx"><b>mattar88/auth&#95;login&#95;register&#95;flutter&#95;getx</b></a><br><sub>Flutter Getx project that covered a best MVC architecture and functionality of Authentication, Login and Register(Sign…</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
@@ -738,7 +738,7 @@
 | No language detected | 8 | ████▎ | 3.1k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
 | C++ | 7 | ███▊ | 693 | #11 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
 | PHP | 6 | ███▎ | 850 | #12 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
-| Dart | 5 | ██▋ | 335 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
+| Dart | 5 | ██▋ | 334 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
 | HTML | 4 | ██▏ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
 | Rust | 4 | ██▏ | 422 | #13 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
 | C | 4 | ██▏ | 310 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |

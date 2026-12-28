@@ -1492,8 +1492,8 @@
 | 640 | [Abdulghaphor Hajjieh](https://github.com/abdulghaphor) <sub>&#64;abdulghaphor</sub> | **1** | 0 | 0 | 0 | 0 |
 | 641 | [Ahmed Elsman](https://github.com/Ahmed-Elsman) <sub>&#64;Ahmed-Elsman</sub> | **1** | 0 | 0 | 0 | 0 |
 | 642 | [Abdulwahab Al-Saleh](https://github.com/Abe-2) <sub>&#64;Abe-2</sub> | **1** | 0 | 0 | 0 | 0 |
-| 643 | [Ghazi](https://github.com/Ghazi3) <sub>&#64;Ghazi3</sub> | **1** | 0 | 0 | 0 | 1 |
-| 644 | [uzair inshallah](https://github.com/Uzairinshallah) <sub>&#64;Uzairinshallah</sub> | **1** | 0 | 0 | 0 | 0 |
+| 643 | [uzair inshallah](https://github.com/Uzairinshallah) <sub>&#64;Uzairinshallah</sub> | **1** | 0 | 0 | 0 | 0 |
+| 644 | [Ghazi](https://github.com/Ghazi3) <sub>&#64;Ghazi3</sub> | **1** | 0 | 0 | 0 | 1 |
 | 645 | [HiS](https://github.com/hasanals) <sub>&#64;hasanals</sub> | **1** | 0 | 0 | 0 | 0 |
 | 646 | [sangeet bargotra](https://github.com/sanngeet) <sub>&#64;sanngeet</sub> | **1** | 0 | 0 | 0 | 0 |
 | 647 | [Darkee](https://github.com/Darkee10) <sub>&#64;Darkee10</sub> | **1** | 0 | 0 | 0 | 0 |

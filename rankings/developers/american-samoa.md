@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>29</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>29</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AS.json">JSON</a>
 
 </div>
 
@@ -26,13 +26,13 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/Canonball90"><img src="https://avatars.githubusercontent.com/u/46059283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Canonball90"><b>CanonBall90</b></a><br><sub>&#64;Canonball90</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>American Samoa</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/lazzydisa"><img src="https://avatars.githubusercontent.com/u/210579037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazzydisa"><b>DiSa</b></a><br><sub>&#64;lazzydisa</sub></td>
-<td align="right"><b>7</b></td>
+<td align="right"><b>6</b></td>
 <td align="right">13</td>
 <td><sub>American Samoa</sub></td>
 </tr>

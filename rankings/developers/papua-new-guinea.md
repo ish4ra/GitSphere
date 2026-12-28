@@ -143,24 +143,24 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/rex-makusia"><img src="https://avatars.githubusercontent.com/u/193579130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rex-makusia"><b>Rex Makusia</b></a><br><sub>&#64;rex-makusia</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">15</td>
+<td><sub>Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/wilfred-wulbou"><img src="https://avatars.githubusercontent.com/u/25276623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilfred-wulbou"><b>Wilfred Wulbou</b></a><br><sub>&#64;wilfred-wulbou</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">11</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/gwarvi"><img src="https://avatars.githubusercontent.com/u/885200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gwarvi"><b>Gordon Warvi</b></a><br><sub>&#64;gwarvi</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/rex-makusia"><img src="https://avatars.githubusercontent.com/u/193579130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rex-makusia"><b>Rex Makusia</b></a><br><sub>&#64;rex-makusia</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">15</td>
-<td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><a href="https://github.com/TrevorGankarch"><img src="https://avatars.githubusercontent.com/u/65071457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TrevorGankarch"><b>Trevor Gankarch</b></a><br><sub>&#64;TrevorGankarch</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><sub>Port Moresby</sub></td>
 </tr>
 <tr>

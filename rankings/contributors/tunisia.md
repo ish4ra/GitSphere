@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;302k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;301k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TN.json">JSON</a>
 
 </div>
 
@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/thevpc"><img src="https://avatars.githubusercontent.com/u/10106809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thevpc"><b>thevpc</b></a><br><sub>&#64;thevpc · 127 followers</sub></td>
-<td align="right"><b>7,037</b></td>
-<td align="right">7,002</td>
-<td align="right">13</td>
-<td align="right">4</td>
-<td align="right">12</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/FindMalek"><img src="https://avatars.githubusercontent.com/u/74460583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FindMalek"><b>Malek Gara-Hellal</b></a><br><sub>&#64;FindMalek · 99 followers</sub></td>
 <td align="right"><b>6,548</b></td>
 <td align="right">2,075</td>
 <td align="right">1,779</td>
 <td align="right">263</td>
 <td align="right">2,401</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/thevpc"><img src="https://avatars.githubusercontent.com/u/10106809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thevpc"><b>thevpc</b></a><br><sub>&#64;thevpc · 127 followers</sub></td>
+<td align="right"><b>6,245</b></td>
+<td align="right">6,209</td>
+<td align="right">13</td>
+<td align="right">3</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -800,21 +800,21 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/azizbecha"><img src="https://avatars.githubusercontent.com/u/63454940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azizbecha"><b>Aziz Becha</b></a><br><sub>&#64;azizbecha · 151 followers</sub></td>
+<td align="right"><b>610</b></td>
+<td align="right">396</td>
+<td align="right">145</td>
+<td align="right">0</td>
+<td align="right">26</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/yassindaboussi"><img src="https://avatars.githubusercontent.com/u/35609041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yassindaboussi"><b>Yassin Daboussi</b></a><br><sub>&#64;yassindaboussi · 35 followers</sub></td>
 <td align="right"><b>607</b></td>
 <td align="right">482</td>
 <td align="right">108</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/azizbecha"><img src="https://avatars.githubusercontent.com/u/63454940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azizbecha"><b>Aziz Becha</b></a><br><sub>&#64;azizbecha · 151 followers</sub></td>
-<td align="right"><b>605</b></td>
-<td align="right">394</td>
-<td align="right">143</td>
-<td align="right">0</td>
-<td align="right">26</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -1869,7 +1869,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Anis Marrouchi](https://github.com/anis-marrouchi) <sub>&#64;anis-marrouchi</sub> | **2,810** | #5 |
-| 🥈 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **1,779** | #7 |
+| 🥈 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **1,779** | #6 |
 | 🥉 | [Hamza JGUERIM](https://github.com/hamzajg) <sub>&#64;hamzajg</sub> | **753** | #16 |
 | 4 | [Dhia Eddine Thabet](https://github.com/diya-thabet) <sub>&#64;diya-thabet</sub> | **616** | #35 |
 | 5 | [Amir Abdelhedi](https://github.com/DeMiro5001) <sub>&#64;DeMiro5001</sub> | **576** | #15 |
@@ -1889,7 +1889,7 @@
 | 🥇 | [Ali HAMDI](https://github.com/ahamdi) <sub>&#64;ahamdi</sub> | **1,667** | #23 |
 | 🥈 | [Anis Marrouchi](https://github.com/anis-marrouchi) <sub>&#64;anis-marrouchi</sub> | **337** | #5 |
 | 🥉 | [Youssef Omar Bouden](https://github.com/blacksoxx) <sub>&#64;blacksoxx</sub> | **271** | #40 |
-| 4 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **263** | #7 |
+| 4 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **263** | #6 |
 | 5 | [Hivie](https://github.com/Hiviexd) <sub>&#64;Hiviexd</sub> | **204** | #22 |
 | 6 | [Riadh](https://github.com/KiKoS0) <sub>&#64;KiKoS0</sub> | **157** | #127 |
 | 7 | [Mohamed Rafraf](https://github.com/mohamed-rafraf) <sub>&#64;mohamed-rafraf</sub> | **74** | #145 |
@@ -1904,7 +1904,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **2,401** | #7 |
+| 🥇 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **2,401** | #6 |
 | 🥈 | [Nour-Yahyaoui](https://github.com/Nour-yahyaoui) <sub>&#64;Nour-yahyaoui</sub> | **2,046** | #2 |
 | 🥉 | [Anis Marrouchi](https://github.com/anis-marrouchi) <sub>&#64;anis-marrouchi</sub> | **1,099** | #5 |
 | 4 | [mohamedboukari](https://github.com/mohamedboukari) <sub>&#64;mohamedboukari</sub> | **364** | #36 |

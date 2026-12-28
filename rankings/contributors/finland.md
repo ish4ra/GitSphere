@@ -1032,9 +1032,9 @@
 | 196 | [Alireza Fadaei](https://github.com/Aliz-f) <sub>&#64;Aliz-f</sub> | **937** | 734 | 126 | 7 | 45 |
 | 197 | [Safo Emmanuel](https://github.com/safo-124) <sub>&#64;safo-124</sub> | **935** | 815 | 90 | 0 | 0 |
 | 198 | [Juga Paazmaya](https://github.com/paazmaya) <sub>&#64;paazmaya</sub> | **923** | 847 | 26 | 3 | 32 |
-| 199 | [Furkat Gofurov](https://github.com/furkatgofurov7) <sub>&#64;furkatgofurov7</sub> | **917** | 221 | 147 | 518 | 22 |
-| 200 | [Matias Piipari](https://github.com/mz2) <sub>&#64;mz2</sub> | **903** | 536 | 261 | 17 | 43 |
-| 201 | [Viljami Kuosmanen](https://github.com/anttiviljami) <sub>&#64;anttiviljami</sub> | **899** | 706 | 183 | 2 | 2 |
+| 199 | [Viljami Kuosmanen](https://github.com/anttiviljami) <sub>&#64;anttiviljami</sub> | **919** | 717 | 191 | 2 | 2 |
+| 200 | [Furkat Gofurov](https://github.com/furkatgofurov7) <sub>&#64;furkatgofurov7</sub> | **917** | 221 | 147 | 518 | 22 |
+| 201 | [Matias Piipari](https://github.com/mz2) <sub>&#64;mz2</sub> | **903** | 536 | 261 | 17 | 43 |
 | 202 | [Joonas Rautiola](https://github.com/joinemm) <sub>&#64;joinemm</sub> | **897** | 520 | 146 | 216 | 6 |
 | 203 | [Erik Kinnunen](https://github.com/erikjuhani) <sub>&#64;erikjuhani</sub> | **896** | 680 | 142 | 27 | 37 |
 | 204 | [OLAMIDE OLAGUNJU](https://github.com/olamidem) <sub>&#64;olamidem</sub> | **892** | 778 | 55 | 0 | 38 |
@@ -1429,34 +1429,34 @@
 | 577 | [Dániel Szabó](https://github.com/szabodanika) <sub>&#64;szabodanika</sub> | **189** | 166 | 14 | 2 | 0 |
 | 578 | [Rydmike](https://github.com/rydmike) <sub>&#64;rydmike</sub> | **188** | 170 | 5 | 0 | 5 |
 | 579 | [Valentin Kharin](https://github.com/remimimimimi) <sub>&#64;remimimimimi</sub> | **187** | 175 | 4 | 0 | 0 |
-| 580 | [Javier Hernandez](https://github.com/wickathou) <sub>&#64;wickathou</sub> | **185** | 140 | 27 | 0 | 1 |
-| 581 | [GH Amiri](https://github.com/GharibHussain) <sub>&#64;GharibHussain</sub> | **184** | 142 | 13 | 0 | 0 |
-| 582 | [Juhana](https://github.com/WelehoBRUDER) <sub>&#64;WelehoBRUDER</sub> | **183** | 176 | 2 | 0 | 0 |
-| 583 | [Hammad Khalid](https://github.com/HammadKhalid75) <sub>&#64;HammadKhalid75</sub> | **182** | 177 | 0 | 0 | 0 |
-| 584 | [Artur Gajewski](https://github.com/artur-gajewski) <sub>&#64;artur-gajewski</sub> | **182** | 167 | 2 | 0 | 4 |
-| 585 | [Beartama](https://github.com/uyha) <sub>&#64;uyha</sub> | **180** | 175 | 1 | 1 | 3 |
-| 586 | [Hamidur Khan](https://github.com/hamidurrk) <sub>&#64;hamidurrk</sub> | **180** | 163 | 4 | 0 | 1 |
-| 587 | [Axel Havukangas](https://github.com/aeirola) <sub>&#64;aeirola</sub> | **180** | 87 | 71 | 19 | 2 |
-| 588 | [Erik Finskas](https://github.com/OH2LAK) <sub>&#64;OH2LAK</sub> | **179** | 145 | 0 | 0 | 1 |
-| 589 | [Johny Alam](https://github.com/johnyalam) <sub>&#64;johnyalam</sub> | **179** | 141 | 18 | 0 | 0 |
-| 590 | [Denis Chaplygin](https://github.com/akashihi) <sub>&#64;akashihi</sub> | **178** | 156 | 18 | 0 | 0 |
-| 591 | [Masoud Shokrnezhad](https://github.com/mshokrnezhad) <sub>&#64;mshokrnezhad</sub> | **177** | 149 | 5 | 0 | 0 |
-| 592 | [Md Aidul Islam](https://github.com/aidul23) <sub>&#64;aidul23</sub> | **176** | 148 | 7 | 0 | 0 |
-| 593 | [Eralp Karaduman](https://github.com/eralpkaraduman) <sub>&#64;eralpkaraduman</sub> | **175** | 165 | 3 | 0 | 1 |
-| 594 | [Tatu Wikman](https://github.com/tswfi) <sub>&#64;tswfi</sub> | **175** | 99 | 45 | 18 | 2 |
-| 595 | [Duy Nguyen](https://github.com/duy0611) <sub>&#64;duy0611</sub> | **174** | 90 | 56 | 4 | 0 |
-| 596 | [Ossi Tiltti](https://github.com/tiltti) <sub>&#64;tiltti</sub> | **173** | 168 | 0 | 0 | 0 |
-| 597 | [Matti Ahinko](https://github.com/stormaaja) <sub>&#64;stormaaja</sub> | **173** | 165 | 0 | 0 | 0 |
-| 598 | [Mikko Koski](https://github.com/rap1ds) <sub>&#64;rap1ds</sub> | **173** | 100 | 53 | 11 | 6 |
-| 599 | [Roope Salmi](https://github.com/ollpu) <sub>&#64;ollpu</sub> | **169** | 146 | 4 | 9 | 9 |
-| 600 | [Ferenc Székely](https://github.com/feri) <sub>&#64;feri</sub> | **168** | 29 | 18 | 119 | 0 |
-| 601 | [Mika Rummukainen](https://github.com/mrummuka) <sub>&#64;mrummuka</sub> | **167** | 39 | 29 | 0 | 93 |
-| 602 | [Bishal Rai](https://github.com/BishalRai) <sub>&#64;BishalRai</sub> | **165** | 96 | 16 | 0 | 28 |
-| 603 | [Jami Kettunen](https://github.com/JamiKettunen) <sub>&#64;JamiKettunen</sub> | **165** | 77 | 52 | 5 | 5 |
-| 604 | [Matias Koivikko](https://github.com/MattiDragon) <sub>&#64;MattiDragon</sub> | **163** | 145 | 3 | 1 | 3 |
-| 605 | [Mika Berglund](https://github.com/MikaBerglund) <sub>&#64;MikaBerglund</sub> | **163** | 138 | 14 | 5 | 5 |
-| 606 | [Lauri Oherd](https://github.com/laurio) <sub>&#64;laurio</sub> | **163** | 93 | 59 | 0 | 9 |
-| 607 | [Felix Bade](https://github.com/felixbade) <sub>&#64;felixbade</sub> | **162** | 151 | 1 | 0 | 0 |
+| 580 | [GH Amiri](https://github.com/GharibHussain) <sub>&#64;GharibHussain</sub> | **184** | 142 | 13 | 0 | 0 |
+| 581 | [Juhana](https://github.com/WelehoBRUDER) <sub>&#64;WelehoBRUDER</sub> | **183** | 176 | 2 | 0 | 0 |
+| 582 | [Hammad Khalid](https://github.com/HammadKhalid75) <sub>&#64;HammadKhalid75</sub> | **182** | 177 | 0 | 0 | 0 |
+| 583 | [Artur Gajewski](https://github.com/artur-gajewski) <sub>&#64;artur-gajewski</sub> | **182** | 167 | 2 | 0 | 4 |
+| 584 | [Beartama](https://github.com/uyha) <sub>&#64;uyha</sub> | **180** | 175 | 1 | 1 | 3 |
+| 585 | [Hamidur Khan](https://github.com/hamidurrk) <sub>&#64;hamidurrk</sub> | **180** | 163 | 4 | 0 | 1 |
+| 586 | [Axel Havukangas](https://github.com/aeirola) <sub>&#64;aeirola</sub> | **180** | 87 | 71 | 19 | 2 |
+| 587 | [Erik Finskas](https://github.com/OH2LAK) <sub>&#64;OH2LAK</sub> | **179** | 145 | 0 | 0 | 1 |
+| 588 | [Johny Alam](https://github.com/johnyalam) <sub>&#64;johnyalam</sub> | **179** | 141 | 18 | 0 | 0 |
+| 589 | [Denis Chaplygin](https://github.com/akashihi) <sub>&#64;akashihi</sub> | **178** | 156 | 18 | 0 | 0 |
+| 590 | [Masoud Shokrnezhad](https://github.com/mshokrnezhad) <sub>&#64;mshokrnezhad</sub> | **177** | 149 | 5 | 0 | 0 |
+| 591 | [Md Aidul Islam](https://github.com/aidul23) <sub>&#64;aidul23</sub> | **176** | 148 | 7 | 0 | 0 |
+| 592 | [Eralp Karaduman](https://github.com/eralpkaraduman) <sub>&#64;eralpkaraduman</sub> | **175** | 165 | 3 | 0 | 1 |
+| 593 | [Tatu Wikman](https://github.com/tswfi) <sub>&#64;tswfi</sub> | **175** | 99 | 45 | 18 | 2 |
+| 594 | [Duy Nguyen](https://github.com/duy0611) <sub>&#64;duy0611</sub> | **174** | 90 | 56 | 4 | 0 |
+| 595 | [Ossi Tiltti](https://github.com/tiltti) <sub>&#64;tiltti</sub> | **173** | 168 | 0 | 0 | 0 |
+| 596 | [Matti Ahinko](https://github.com/stormaaja) <sub>&#64;stormaaja</sub> | **173** | 165 | 0 | 0 | 0 |
+| 597 | [Mikko Koski](https://github.com/rap1ds) <sub>&#64;rap1ds</sub> | **173** | 100 | 53 | 11 | 6 |
+| 598 | [Roope Salmi](https://github.com/ollpu) <sub>&#64;ollpu</sub> | **169** | 146 | 4 | 9 | 9 |
+| 599 | [Ferenc Székely](https://github.com/feri) <sub>&#64;feri</sub> | **168** | 29 | 18 | 119 | 0 |
+| 600 | [Mika Rummukainen](https://github.com/mrummuka) <sub>&#64;mrummuka</sub> | **167** | 39 | 29 | 0 | 93 |
+| 601 | [Bishal Rai](https://github.com/BishalRai) <sub>&#64;BishalRai</sub> | **165** | 96 | 16 | 0 | 28 |
+| 602 | [Jami Kettunen](https://github.com/JamiKettunen) <sub>&#64;JamiKettunen</sub> | **165** | 77 | 52 | 5 | 5 |
+| 603 | [Matias Koivikko](https://github.com/MattiDragon) <sub>&#64;MattiDragon</sub> | **163** | 145 | 3 | 1 | 3 |
+| 604 | [Mika Berglund](https://github.com/MikaBerglund) <sub>&#64;MikaBerglund</sub> | **163** | 138 | 14 | 5 | 5 |
+| 605 | [Lauri Oherd](https://github.com/laurio) <sub>&#64;laurio</sub> | **163** | 93 | 59 | 0 | 9 |
+| 606 | [Felix Bade](https://github.com/felixbade) <sub>&#64;felixbade</sub> | **162** | 151 | 1 | 0 | 0 |
+| 607 | [Javier Hernandez](https://github.com/wickathou) <sub>&#64;wickathou</sub> | **162** | 121 | 23 | 0 | 1 |
 | 608 | [Oskari Noppa](https://github.com/noppa) <sub>&#64;noppa</sub> | **161** | 123 | 35 | 1 | 0 |
 | 609 | [Aapo Talvensaari](https://github.com/bungle) <sub>&#64;bungle</sub> | **161** | 91 | 36 | 32 | 2 |
 | 610 | [Lauri Huhta](https://github.com/HuhtaLauri) <sub>&#64;HuhtaLauri</sub> | **160** | 146 | 2 | 3 | 1 |

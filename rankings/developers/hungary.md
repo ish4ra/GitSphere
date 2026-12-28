@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Kapitany777"><img src="https://avatars.githubusercontent.com/u/18589932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kapitany777"><b>Viktor Török</b></a><br><sub>&#64;Kapitany777</sub></td>
-<td align="right"><b>644</b></td>
+<td align="right"><b>643</b></td>
 <td align="right">82</td>
 <td><sub>Hungary</sub></td>
 </tr>
@@ -921,12 +921,12 @@
 | 279 | [Alexandra Leopold](https://github.com/Axidlopoel) <sub>&#64;Axidlopoel</sub> | **56** | 25 | <sub>Budapest, Hungary</sub> |
 | 280 | [Laszlo Merczel](https://github.com/TheTinkerDad) <sub>&#64;TheTinkerDad</sub> | **56** | 20 | <sub>Szeged, Hungary</sub> |
 | 281 | [Gergely Szabo](https://github.com/gergelyszabo94) <sub>&#64;gergelyszabo94</sub> | **56** | 3 | <sub>Budapest, Hungary</sub> |
-| 282 | [Artifex Maximus](https://github.com/artifexor) <sub>&#64;artifexor</sub> | **55** | 40 | <sub>Hungary</sub> |
-| 283 | [George Krajcsovits](https://github.com/krajorama) <sub>&#64;krajorama</sub> | **55** | 30 | <sub>Budapest, Hungary</sub> |
-| 284 | [P3ti](https://github.com/P3ti) <sub>&#64;P3ti</sub> | **55** | 2 | <sub>Hungary</sub> |
-| 285 | [Gábor Plesz](https://github.com/gplesz) <sub>&#64;gplesz</sub> | **54** | 99 | <sub>Budapest, Hungary</sub> |
-| 286 | [Iván Szkiba](https://github.com/szkiba) <sub>&#64;szkiba</sub> | **54** | 85 | <sub>Biatorbágy, Hungary</sub> |
-| 287 | [Evans Njogu](https://github.com/EvansNjogu) <sub>&#64;EvansNjogu</sub> | **54** | 41 | <sub>Budapest, Hungary</sub> |
+| 282 | [Evans Njogu](https://github.com/EvansNjogu) <sub>&#64;EvansNjogu</sub> | **55** | 41 | <sub>Budapest, Hungary</sub> |
+| 283 | [Artifex Maximus](https://github.com/artifexor) <sub>&#64;artifexor</sub> | **55** | 40 | <sub>Hungary</sub> |
+| 284 | [George Krajcsovits](https://github.com/krajorama) <sub>&#64;krajorama</sub> | **55** | 30 | <sub>Budapest, Hungary</sub> |
+| 285 | [P3ti](https://github.com/P3ti) <sub>&#64;P3ti</sub> | **55** | 2 | <sub>Hungary</sub> |
+| 286 | [Gábor Plesz](https://github.com/gplesz) <sub>&#64;gplesz</sub> | **54** | 99 | <sub>Budapest, Hungary</sub> |
+| 287 | [Iván Szkiba](https://github.com/szkiba) <sub>&#64;szkiba</sub> | **54** | 85 | <sub>Biatorbágy, Hungary</sub> |
 | 288 | [Csete Balázs](https://github.com/cs-balazs) <sub>&#64;cs-balazs</sub> | **54** | 29 | <sub>Hungary</sub> |
 | 289 | [Thomas Geiger](https://github.com/duracelltomi) <sub>&#64;duracelltomi</sub> | **54** | 9 | <sub>Budapest, Hungary</sub> |
 | 290 | [Barna Tóth](https://github.com/Hacklone) <sub>&#64;Hacklone</sub> | **54** | 0 | <sub>Budapest</sub> |

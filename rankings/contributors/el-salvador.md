@@ -1032,10 +1032,10 @@
 | 196 | [Guillermo Eguizabal](https://github.com/cgeguizabal) <sub>&#64;cgeguizabal</sub> | **215** | 207 | 3 | 0 | 0 |
 | 197 | [Karen S. Sánchez](https://github.com/KarenSSanchezP) <sub>&#64;KarenSSanchezP</sub> | **215** | 146 | 17 | 31 | 0 |
 | 198 | [Abdiel Martinez](https://github.com/Anb98) <sub>&#64;Anb98</sub> | **214** | 200 | 0 | 0 | 2 |
-| 199 | [Josué Amaya](https://github.com/c3rberuss) <sub>&#64;c3rberuss</sub> | **211** | 205 | 1 | 0 | 0 |
-| 200 | [RoderickGrc](https://github.com/RoderickGrc) <sub>&#64;RoderickGrc</sub> | **211** | 199 | 3 | 0 | 1 |
-| 201 | [DJ](https://github.com/dajocordo) <sub>&#64;dajocordo</sub> | **211** | 175 | 24 | 0 | 0 |
-| 202 | [Brandon Steven Barrera Portillo](https://github.com/BP202302) <sub>&#64;BP202302</sub> | **210** | 148 | 32 | 0 | 0 |
+| 199 | [Brandon Steven Barrera Portillo](https://github.com/BP202302) <sub>&#64;BP202302</sub> | **214** | 152 | 32 | 0 | 0 |
+| 200 | [Josué Amaya](https://github.com/c3rberuss) <sub>&#64;c3rberuss</sub> | **211** | 205 | 1 | 0 | 0 |
+| 201 | [RoderickGrc](https://github.com/RoderickGrc) <sub>&#64;RoderickGrc</sub> | **211** | 199 | 3 | 0 | 1 |
+| 202 | [DJ](https://github.com/dajocordo) <sub>&#64;dajocordo</sub> | **211** | 175 | 24 | 0 | 0 |
 | 203 | [Angel Velásquez](https://github.com/DevAngelCrow) <sub>&#64;DevAngelCrow</sub> | **208** | 158 | 48 | 0 | 0 |
 | 204 | [Daniel Iván López García](https://github.com/divan1319) <sub>&#64;divan1319</sub> | **207** | 184 | 7 | 1 | 0 |
 | 205 | [Jonathan Guardado](https://github.com/JonathanGuardado) <sub>&#64;JonathanGuardado</sub> | **206** | 202 | 0 | 0 | 0 |
@@ -1101,7 +1101,7 @@
 | 257 | [Daniel Yanes](https://github.com/yanesdaniel) <sub>&#64;yanesdaniel</sub> | **149** | 141 | 3 | 0 | 0 |
 | 258 | [Alisson Denisse Quijano Guzmán](https://github.com/sonali-218) <sub>&#64;sonali-218</sub> | **149** | 128 | 4 | 0 | 0 |
 | 259 | [Isvi Castillo](https://github.com/IsviCastillo) <sub>&#64;IsviCastillo</sub> | **149** | 117 | 5 | 0 | 0 |
-| 260 | [DimitriUnix](https://github.com/DimitriHX) <sub>&#64;DimitriHX</sub> | **147** | 125 | 1 | 0 | 0 |
+| 260 | [DimitriUnix](https://github.com/DimitriHX) <sub>&#64;DimitriHX</sub> | **148** | 126 | 1 | 0 | 0 |
 | 261 | [Elvin Rivera](https://github.com/DevElvin02) <sub>&#64;DevElvin02</sub> | **147** | 123 | 0 | 0 | 17 |
 | 262 | [Lucho Figueroa](https://github.com/luchouxc) <sub>&#64;luchouxc</sub> | **145** | 132 | 0 | 0 | 0 |
 | 263 | [Victor Rafael Arévalo Sierra](https://github.com/Vic2910) <sub>&#64;Vic2910</sub> | **145** | 127 | 2 | 0 | 0 |

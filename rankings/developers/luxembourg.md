@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/barnumbirr"><img src="https://avatars.githubusercontent.com/u/2029239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barnumbirr"><b>Martin Simon</b></a><br><sub>&#64;barnumbirr</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">87</td>
 <td><sub>Luxembourg</sub></td>
 </tr>

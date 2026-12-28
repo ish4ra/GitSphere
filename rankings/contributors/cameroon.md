@@ -993,28 +993,28 @@
 | 157 | [David meilleur](https://github.com/aatndongodavid) <sub>&#64;aatndongodavid</sub> | **447** | 396 | 24 | 0 | 5 |
 | 158 | [Saint Bassanaga](https://github.com/saintbassanaga) <sub>&#64;saintbassanaga</sub> | **440** | 421 | 2 | 0 | 0 |
 | 159 | [ATAGWE ROGER](https://github.com/Metgala1) <sub>&#64;Metgala1</sub> | **435** | 401 | 0 | 0 | 0 |
-| 160 | [mengot duran](https://github.com/mengotduran) <sub>&#64;mengotduran</sub> | **435** | 378 | 46 | 2 | 0 |
-| 161 | [Praise Bah](https://github.com/Praise-Bah) <sub>&#64;Praise-Bah</sub> | **435** | 367 | 39 | 17 | 0 |
-| 162 | [donemmanuelo](https://github.com/Donemmanuelo) <sub>&#64;Donemmanuelo</sub> | **435** | 342 | 38 | 24 | 21 |
-| 163 | [Ibrahim fonyuy](https://github.com/IBRAHIMFONYUY) <sub>&#64;IBRAHIMFONYUY</sub> | **434** | 394 | 27 | 1 | 1 |
-| 164 | [Jordan Nandjo](https://github.com/Mc-Jordan) <sub>&#64;Mc-Jordan</sub> | **433** | 346 | 40 | 0 | 28 |
-| 165 | [Ihimbru Kanyimi](https://github.com/Ihimbru-K) <sub>&#64;Ihimbru-K</sub> | **433** | 329 | 93 | 1 | 0 |
-| 166 | [KOUANDJA KENFACK ARISTIDE GAEL](https://github.com/ARISTIDE-CMD) <sub>&#64;ARISTIDE-CMD</sub> | **429** | 405 | 8 | 0 | 0 |
-| 167 | [Chi A. Joel](https://github.com/abongsjoel) <sub>&#64;abongsjoel</sub> | **429** | 386 | 41 | 0 | 0 |
-| 168 | [NGANTY BIKELE ANICET MARIUS](https://github.com/nganty237) <sub>&#64;nganty237</sub> | **429** | 342 | 69 | 0 | 0 |
-| 169 | [Timothy C. Arland](https://github.com/tcarland) <sub>&#64;tcarland</sub> | **429** | 263 | 157 | 0 | 3 |
-| 170 | [Nguetchuissi Brunel](https://github.com/NguetchuissiBrunel) <sub>&#64;NguetchuissiBrunel</sub> | **427** | 404 | 1 | 0 | 0 |
-| 171 | [SIMO TSEBO BORIS AUBIN](https://github.com/boris2442) <sub>&#64;boris2442</sub> | **418** | 386 | 9 | 0 | 0 |
-| 172 | [Dimitri Mabom](https://github.com/dimitrimabom) <sub>&#64;dimitrimabom</sub> | **417** | 328 | 63 | 0 | 12 |
-| 173 | [Boris Kamtou](https://github.com/boriskamtou96) <sub>&#64;boriskamtou96</sub> | **417** | 326 | 73 | 0 | 0 |
-| 174 | [Djoko Christian](https://github.com/djokodev) <sub>&#64;djokodev</sub> | **415** | 325 | 74 | 4 | 0 |
-| 175 | [Jean-Emilien Massoda](https://github.com/J-Massoda) <sub>&#64;J-Massoda</sub> | **412** | 365 | 17 | 0 | 0 |
-| 176 | [Chendi Anye](https://github.com/anyepeter) <sub>&#64;anyepeter</sub> | **409** | 401 | 1 | 0 | 0 |
-| 177 | [Charles Kamga Mukam](https://github.com/charles-kamga) <sub>&#64;charles-kamga</sub> | **407** | 346 | 28 | 0 | 0 |
-| 178 | [Grai Ngong Douore Rudulf](https://github.com/grairudolf) <sub>&#64;grairudolf</sub> | **405** | 351 | 30 | 0 | 0 |
-| 179 | [Beleke Ian](https://github.com/Roamer15) <sub>&#64;Roamer15</sub> | **404** | 322 | 66 | 0 | 1 |
-| 180 | [AVOM Brice](https://github.com/frckbrice) <sub>&#64;frckbrice</sub> | **404** | 300 | 92 | 0 | 0 |
-| 181 | [Blesskimbi](https://github.com/Blesskimbi) <sub>&#64;Blesskimbi</sub> | **401** | 363 | 7 | 0 | 0 |
+| 160 | [Blesskimbi](https://github.com/Blesskimbi) <sub>&#64;Blesskimbi</sub> | **435** | 394 | 8 | 0 | 0 |
+| 161 | [mengot duran](https://github.com/mengotduran) <sub>&#64;mengotduran</sub> | **435** | 378 | 46 | 2 | 0 |
+| 162 | [Praise Bah](https://github.com/Praise-Bah) <sub>&#64;Praise-Bah</sub> | **435** | 367 | 39 | 17 | 0 |
+| 163 | [donemmanuelo](https://github.com/Donemmanuelo) <sub>&#64;Donemmanuelo</sub> | **435** | 342 | 38 | 24 | 21 |
+| 164 | [Ibrahim fonyuy](https://github.com/IBRAHIMFONYUY) <sub>&#64;IBRAHIMFONYUY</sub> | **434** | 394 | 27 | 1 | 1 |
+| 165 | [Jordan Nandjo](https://github.com/Mc-Jordan) <sub>&#64;Mc-Jordan</sub> | **433** | 346 | 40 | 0 | 28 |
+| 166 | [Ihimbru Kanyimi](https://github.com/Ihimbru-K) <sub>&#64;Ihimbru-K</sub> | **433** | 329 | 93 | 1 | 0 |
+| 167 | [KOUANDJA KENFACK ARISTIDE GAEL](https://github.com/ARISTIDE-CMD) <sub>&#64;ARISTIDE-CMD</sub> | **429** | 405 | 8 | 0 | 0 |
+| 168 | [Chi A. Joel](https://github.com/abongsjoel) <sub>&#64;abongsjoel</sub> | **429** | 386 | 41 | 0 | 0 |
+| 169 | [NGANTY BIKELE ANICET MARIUS](https://github.com/nganty237) <sub>&#64;nganty237</sub> | **429** | 342 | 69 | 0 | 0 |
+| 170 | [Timothy C. Arland](https://github.com/tcarland) <sub>&#64;tcarland</sub> | **429** | 263 | 157 | 0 | 3 |
+| 171 | [Nguetchuissi Brunel](https://github.com/NguetchuissiBrunel) <sub>&#64;NguetchuissiBrunel</sub> | **427** | 404 | 1 | 0 | 0 |
+| 172 | [SIMO TSEBO BORIS AUBIN](https://github.com/boris2442) <sub>&#64;boris2442</sub> | **418** | 386 | 9 | 0 | 0 |
+| 173 | [Dimitri Mabom](https://github.com/dimitrimabom) <sub>&#64;dimitrimabom</sub> | **417** | 328 | 63 | 0 | 12 |
+| 174 | [Boris Kamtou](https://github.com/boriskamtou96) <sub>&#64;boriskamtou96</sub> | **417** | 326 | 73 | 0 | 0 |
+| 175 | [Djoko Christian](https://github.com/djokodev) <sub>&#64;djokodev</sub> | **415** | 325 | 74 | 4 | 0 |
+| 176 | [Jean-Emilien Massoda](https://github.com/J-Massoda) <sub>&#64;J-Massoda</sub> | **412** | 365 | 17 | 0 | 0 |
+| 177 | [Chendi Anye](https://github.com/anyepeter) <sub>&#64;anyepeter</sub> | **409** | 401 | 1 | 0 | 0 |
+| 178 | [Charles Kamga Mukam](https://github.com/charles-kamga) <sub>&#64;charles-kamga</sub> | **407** | 346 | 28 | 0 | 0 |
+| 179 | [Grai Ngong Douore Rudulf](https://github.com/grairudolf) <sub>&#64;grairudolf</sub> | **405** | 351 | 30 | 0 | 0 |
+| 180 | [Beleke Ian](https://github.com/Roamer15) <sub>&#64;Roamer15</sub> | **404** | 322 | 66 | 0 | 1 |
+| 181 | [AVOM Brice](https://github.com/frckbrice) <sub>&#64;frckbrice</sub> | **404** | 300 | 92 | 0 | 0 |
 | 182 | [Ankain lesly](https://github.com/ankain-lesly) <sub>&#64;ankain-lesly</sub> | **400** | 343 | 39 | 0 | 0 |
 | 183 | [Njila Boris](https://github.com/NjilaBoris) <sub>&#64;NjilaBoris</sub> | **397** | 316 | 42 | 0 | 0 |
 | 184 | [Ndang Essi Pierre Junior](https://github.com/EssiJunior) <sub>&#64;EssiJunior</sub> | **387** | 376 | 7 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,455 of 2,482 discovered developers (1,027 awaiting measurement).
+- **Measured:** 1,455 of 2,489 discovered developers (1,034 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 27 of 115 in round 1.
+- **Location discovery:** term 30 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

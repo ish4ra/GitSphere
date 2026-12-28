@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CREDO23"><b>Thierry CH.</b></a><br><sub>&#64;CREDO23</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">86</td>
 <td><sub>Rwanda</sub></td>
 </tr>
@@ -1046,20 +1046,20 @@
 | 404 | [Okoli Evans](https://github.com/OkoliEvans) <sub>&#64;OkoliEvans</sub> | **31** | 166 | <sub>Kigali, Rwanda</sub> |
 | 405 | [IRUMVA DANNY](https://github.com/DannyIRUMVA) <sub>&#64;DannyIRUMVA</sub> | **31** | 101 | <sub>Kigali, Rwanda</sub> |
 | 406 | [Samuel Epodoi](https://github.com/SamHez) <sub>&#64;SamHez</sub> | **31** | 93 | <sub>Kigali, Rwanda</sub> |
-| 407 | [Alicade Abiturije Dusabe](https://github.com/Alicade123) <sub>&#64;Alicade123</sub> | **31** | 81 | <sub>Kigali, Rwanda</sub> |
-| 408 | [IRUTABYOSE Yoramu](https://github.com/iamyoramu) <sub>&#64;iamyoramu</sub> | **31** | 74 | <sub>Kigali, Rwanda</sub> |
-| 409 | [Davy Mbuto NKURUNZIZA](https://github.com/davyleroy) <sub>&#64;davyleroy</sub> | **31** | 68 | <sub>Rwanda</sub> |
-| 410 | [Mukeshimana Kevin](https://github.com/Kevin-The-Cyber-Coder) <sub>&#64;Kevin-The-Cyber-Coder</sub> | **31** | 58 | <sub>Kigali Rwanda</sub> |
-| 411 | [Peace Ishimwe](https://github.com/Peace-Ishimwe) <sub>&#64;Peace-Ishimwe</sub> | **31** | 52 | <sub>Kigali, Rwanda</sub> |
-| 412 | [Therese Tuyisabe](https://github.com/theresetuyi) <sub>&#64;theresetuyi</sub> | **31** | 37 | <sub>Kigali-Rwanda</sub> |
-| 413 | [Jonathan MUNAMIRE](https://github.com/jonathanmunamire) <sub>&#64;jonathanmunamire</sub> | **31** | 35 | <sub>Kigali</sub> |
-| 414 | [Emmanuel Arome](https://github.com/earome) <sub>&#64;earome</sub> | **31** | 26 | <sub>Rwanda</sub> |
-| 415 | [Jean Aime SEBAGABO](https://github.com/Hazard10-eng) <sub>&#64;Hazard10-eng</sub> | **31** | 16 | <sub>kigali</sub> |
-| 416 | [Ndizihiwe Nkusi Benny Chrispin](https://github.com/Nkusibeni23) <sub>&#64;Nkusibeni23</sub> | **30** | 106 | <sub>Kigali-Rwanda</sub> |
-| 417 | [Don Aime](https://github.com/DUSHIME1212) <sub>&#64;DUSHIME1212</sub> | **30** | 97 | <sub>kigali</sub> |
-| 418 | [buildsbybega](https://github.com/gaellebega) <sub>&#64;gaellebega</sub> | **30** | 95 | <sub>Kigali,Rwanda</sub> |
-| 419 | [Ishimwe fabrice](https://github.com/sima456) <sub>&#64;sima456</sub> | **30** | 90 | <sub>Rwanda</sub> |
-| 420 | [Mike Manzi](https://github.com/MikeManzi) <sub>&#64;MikeManzi</sub> | **30** | 82 | <sub>Kigali, Rwanda</sub> |
+| 407 | [IRUTABYOSE Yoramu](https://github.com/iamyoramu) <sub>&#64;iamyoramu</sub> | **31** | 74 | <sub>Kigali, Rwanda</sub> |
+| 408 | [Davy Mbuto NKURUNZIZA](https://github.com/davyleroy) <sub>&#64;davyleroy</sub> | **31** | 68 | <sub>Rwanda</sub> |
+| 409 | [Mukeshimana Kevin](https://github.com/Kevin-The-Cyber-Coder) <sub>&#64;Kevin-The-Cyber-Coder</sub> | **31** | 58 | <sub>Kigali Rwanda</sub> |
+| 410 | [Peace Ishimwe](https://github.com/Peace-Ishimwe) <sub>&#64;Peace-Ishimwe</sub> | **31** | 52 | <sub>Kigali, Rwanda</sub> |
+| 411 | [Therese Tuyisabe](https://github.com/theresetuyi) <sub>&#64;theresetuyi</sub> | **31** | 37 | <sub>Kigali-Rwanda</sub> |
+| 412 | [Jonathan MUNAMIRE](https://github.com/jonathanmunamire) <sub>&#64;jonathanmunamire</sub> | **31** | 35 | <sub>Kigali</sub> |
+| 413 | [Emmanuel Arome](https://github.com/earome) <sub>&#64;earome</sub> | **31** | 26 | <sub>Rwanda</sub> |
+| 414 | [Jean Aime SEBAGABO](https://github.com/Hazard10-eng) <sub>&#64;Hazard10-eng</sub> | **31** | 16 | <sub>kigali</sub> |
+| 415 | [Ndizihiwe Nkusi Benny Chrispin](https://github.com/Nkusibeni23) <sub>&#64;Nkusibeni23</sub> | **30** | 106 | <sub>Kigali-Rwanda</sub> |
+| 416 | [Don Aime](https://github.com/DUSHIME1212) <sub>&#64;DUSHIME1212</sub> | **30** | 97 | <sub>kigali</sub> |
+| 417 | [buildsbybega](https://github.com/gaellebega) <sub>&#64;gaellebega</sub> | **30** | 95 | <sub>Kigali,Rwanda</sub> |
+| 418 | [Ishimwe fabrice](https://github.com/sima456) <sub>&#64;sima456</sub> | **30** | 90 | <sub>Rwanda</sub> |
+| 419 | [Mike Manzi](https://github.com/MikeManzi) <sub>&#64;MikeManzi</sub> | **30** | 82 | <sub>Kigali, Rwanda</sub> |
+| 420 | [Alicade Abiturije Dusabe](https://github.com/Alicade123) <sub>&#64;Alicade123</sub> | **30** | 81 | <sub>Kigali, Rwanda</sub> |
 | 421 | [Chase](https://github.com/Chaseknis) <sub>&#64;Chaseknis</sub> | **30** | 70 | <sub>Kigali, Rwanda</sub> |
 | 422 | [Cedric Hirwa Cyuzuzo](https://github.com/hirwacedric123) <sub>&#64;hirwacedric123</sub> | **30** | 70 | <sub>Kigali</sub> |
 | 423 | [Elisee MUGIRANEZA](https://github.com/Elisee-M) <sub>&#64;Elisee-M</sub> | **30** | 64 | <sub>Kigali, Rwanda</sub> |

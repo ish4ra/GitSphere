@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/daveragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daveragos/telegrive"><b>daveragos/telegrive</b></a><br><sub>Your Telegram account as an unlimited drive, with automatic photo backup.</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">16</td>
+<td align="right"><b>144</b></td>
+<td align="right">17</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -507,45 +507,45 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/YafetGetu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YafetGetu/Chat-Application-CPP"><b>YafetGetu/Chat-Application-CPP</b></a><br><sub>A multi-room chat application in C++ using Winsock. Supports real-time messaging, private chats, undo/redo, history, an…</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/php-multi-user-role-based-login-system"><b>codingWithElias/php-multi-user-role-based-login-system</b></a><br><sub>How to Make Multi User Role Based Login Form in PHP and MySQL</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">32</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/abebewo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abebewo/Haiku-OS-Doc"><b>abebewo/Haiku-OS-Doc</b></a></td>
 <td align="right"><b>68</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/minyamir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minyamir/Chrome-OS-"><b>minyamir/Chrome-OS-</b></a></td>
 <td align="right"><b>68</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Manuel-heav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manuel-heav/built"><b>Manuel-heav/built</b></a><br><sub>Built is a platform tailored for developers looking to showcase their amazing projects. Whether you&#39;re creating innovat…</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/abmusi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abmusi/Knoppix_OS_Project"><b>abmusi/Knoppix&#95;OS&#95;Project</b></a><br><sub>Academic project covering Knoppix OS installation in a virtual machine and system call implementation.</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">0</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/YafetGetu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YafetGetu/Chat-Application-CPP"><b>YafetGetu/Chat-Application-CPP</b></a><br><sub>A multi-room chat application in C++ using Winsock. Supports real-time messaging, private chats, undo/redo, history, an…</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -740,7 +740,7 @@
 | TypeScript | 9 | ████▊ | 1.0k | #18 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
 | No language detected | 8 | ████▎ | 740 | #21 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | JavaScript | 4 | ██▏ | 370 | #26 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
-| C++ | 4 | ██▏ | 258 | #75 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
+| C++ | 4 | ██▏ | 260 | #70 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | Kotlin | 2 | █▏ | 952 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █▏ | 192 | #39 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Nix | 1 | ▌ | 836 | #4 <a href="https://github.com/frectonz/pglite-fusion">frectonz/pglite-fusion</a> |

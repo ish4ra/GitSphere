@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/aland-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 135</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 61</sub> |
+| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/aland-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 136</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 61</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AX.json">JSON</a>
 
 </div>
 
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/pregamer189"><img src="https://avatars.githubusercontent.com/u/144891485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pregamer189"><b>Elias Blomberg</b></a><br><sub>&#64;pregamer189 · 2 followers</sub></td>
+<td><a href="https://github.com/pregamer189"><img src="https://avatars.githubusercontent.com/u/144891485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pregamer189"><b>Elias Blomberg</b></a><br><sub>&#64;pregamer189 · 3 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">40</td>
 <td align="right">7</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/BeornG"><img src="https://avatars.githubusercontent.com/u/102183676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeornG"><b>Björn Granholm</b></a><br><sub>&#64;BeornG · 6 followers</sub></td>
+<td><a href="https://github.com/BeornG"><img src="https://avatars.githubusercontent.com/u/102183676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeornG"><b>Björn Granholm</b></a><br><sub>&#64;BeornG · 7 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -635,8 +635,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 135 of 135 discovered developers (0 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 135 of 136 discovered developers (1 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

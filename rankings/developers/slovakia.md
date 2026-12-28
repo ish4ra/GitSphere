@@ -318,24 +318,24 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/ondrajz"><img src="https://avatars.githubusercontent.com/u/1229233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ondrajz"><b>Ondrej Fabry</b></a><br><sub>&#64;ondrajz</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">57</td>
-<td><sub>Bratislava, Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/mkottman"><img src="https://avatars.githubusercontent.com/u/144990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkottman"><b>Michal Kottman</b></a><br><sub>&#64;mkottman</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">35</td>
 <td><sub>Bratislava, Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">0</td>
 <td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/ondrajz"><img src="https://avatars.githubusercontent.com/u/1229233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ondrajz"><b>Ondrej Fabry</b></a><br><sub>&#64;ondrajz</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">58</td>
+<td><sub>Bratislava, Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1552,8 +1552,8 @@
 | 894 | [Brano Lukac 🦀](https://github.com/brano) <sub>&#64;brano</sub> | **10** | 29 | <sub>Bratislava, Slovakia 🇸🇰</sub> |
 | 895 | [Ľudovít Laca](https://github.com/Ludovit-Laca) <sub>&#64;Ludovit-Laca</sub> | **10** | 29 | <sub>Slovakia</sub> |
 | 896 | [Marek Vigaš](https://github.com/MarekVigas) <sub>&#64;MarekVigas</sub> | **10** | 29 | <sub>Slovakia</sub> |
-| 897 | [Michaela Bačíková](https://github.com/mishelka) <sub>&#64;mishelka</sub> | **10** | 29 | <sub>Košice, Slovakia</sub> |
-| 898 | [Daniel Banár](https://github.com/danielbanar) <sub>&#64;danielbanar</sub> | **10** | 28 | <sub>Slovakia</sub> |
+| 897 | [Daniel Banár](https://github.com/danielbanar) <sub>&#64;danielbanar</sub> | **10** | 28 | <sub>Slovakia</sub> |
+| 898 | [Michaela Bačíková](https://github.com/mishelka) <sub>&#64;mishelka</sub> | **10** | 28 | <sub>Košice, Slovakia</sub> |
 | 899 | [Yevhen Khmelevskyi](https://github.com/khmelevskyi) <sub>&#64;khmelevskyi</sub> | **10** | 27 | <sub>Bratislava, Slovakia</sub> |
 | 900 | [Stano Pekarovič](https://github.com/stano-pekarovic) <sub>&#64;stano-pekarovic</sub> | **10** | 27 | <sub>Slovakia</sub> |
 | 901 | [Vadym Popovych](https://github.com/vadympop) <sub>&#64;vadympop</sub> | **10** | 27 | <sub>Bratislava</sub> |

@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/vitosans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitosans/rail"><b>vitosans/rail</b></a><br><sub>A modern terminal mail client for Gmail and Microsoft 365, with an MCP server for AI agents</sub></td>
 <td align="right"><b>146</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>Rust</td>
 </tr>
 <tr>

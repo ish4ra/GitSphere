@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/bkader"><img src="https://avatars.githubusercontent.com/u/4732702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bkader"><b>Kader Bouyakoub</b></a><br><sub>&#64;bkader</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">56</td>
+<td><sub>Djelfa — Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/WalaEddine01"><img src="https://avatars.githubusercontent.com/u/135642375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WalaEddine01"><b>Wala Eddine</b></a><br><sub>&#64;WalaEddine01</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">68</td>
 <td><sub>Algeria, Batna</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/bkader"><img src="https://avatars.githubusercontent.com/u/4732702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bkader"><b>Kader Bouyakoub</b></a><br><sub>&#64;bkader</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">56</td>
-<td><sub>Djelfa — Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>

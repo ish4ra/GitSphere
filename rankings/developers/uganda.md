@@ -928,18 +928,18 @@
 | 286 | [Runyenyesa Lincon](https://github.com/Runyenyesa) <sub>&#64;Runyenyesa</sub> | **31** | 35 | <sub>uganda</sub> |
 | 287 | [Ainebyona Abubaker](https://github.com/kenbaker-gif) <sub>&#64;kenbaker-gif</sub> | **31** | 13 | <sub>Uganda</sub> |
 | 288 | [Aretha Kebirungi](https://github.com/akebi) <sub>&#64;akebi</sub> | **31** | 5 | <sub>Kampala, Uganda</sub> |
-| 289 | [Ronald Adonyo](https://github.com/afrog33k) <sub>&#64;afrog33k</sub> | **30** | 331 | <sub>Kampala, Uganda</sub> |
-| 290 | [Epaphradito Lugayavu](https://github.com/Paphra) <sub>&#64;Paphra</sub> | **30** | 110 | <sub>Entebbe, Uganda</sub> |
-| 291 | [Rumbiiha swaibu](https://github.com/swaibat) <sub>&#64;swaibat</sub> | **30** | 110 | <sub>Uganda</sub> |
-| 292 | [Badru Ndawula](https://github.com/PrinceBadru) <sub>&#64;PrinceBadru</sub> | **30** | 86 | <sub>Uganda, Kampala</sub> |
-| 293 | [Wabweni Brian](https://github.com/WabweniBrian) <sub>&#64;WabweniBrian</sub> | **30** | 83 | <sub>Uganda, Kampala</sub> |
-| 294 | [Justine](https://github.com/justinembawomye) <sub>&#64;justinembawomye</sub> | **30** | 72 | <sub>Kampala-Uganda</sub> |
-| 295 | [Bill Cheptoyek](https://github.com/BILL-CHEPTOYEK) <sub>&#64;BILL-CHEPTOYEK</sub> | **30** | 62 | <sub>Kampala, Uganda</sub> |
-| 296 | [Rita Namono](https://github.com/Rhytah) <sub>&#64;Rhytah</sub> | **30** | 56 | <sub>Kampala, Uganda</sub> |
-| 297 | [Benedict Ayiko](https://github.com/egimaben) <sub>&#64;egimaben</sub> | **30** | 14 | <sub>Kampala, Uganda</sub> |
-| 298 | [zirabamuzaale zakaria](https://github.com/zakkaria123) <sub>&#64;zakkaria123</sub> | **30** | 10 | <sub>uganda</sub> |
-| 299 | [Emmanuel Obonyo](https://github.com/emmyobonyo) <sub>&#64;emmyobonyo</sub> | **30** | 7 | <sub>Uganda</sub> |
-| 300 | [Frank Odongkara](https://github.com/fodongkara) <sub>&#64;fodongkara</sub> | **30** | 4 | <sub>Kampala, Uganda</sub> |
+| 289 | [Epaphradito Lugayavu](https://github.com/Paphra) <sub>&#64;Paphra</sub> | **30** | 110 | <sub>Entebbe, Uganda</sub> |
+| 290 | [Rumbiiha swaibu](https://github.com/swaibat) <sub>&#64;swaibat</sub> | **30** | 110 | <sub>Uganda</sub> |
+| 291 | [Badru Ndawula](https://github.com/PrinceBadru) <sub>&#64;PrinceBadru</sub> | **30** | 86 | <sub>Uganda, Kampala</sub> |
+| 292 | [Wabweni Brian](https://github.com/WabweniBrian) <sub>&#64;WabweniBrian</sub> | **30** | 83 | <sub>Uganda, Kampala</sub> |
+| 293 | [Justine](https://github.com/justinembawomye) <sub>&#64;justinembawomye</sub> | **30** | 72 | <sub>Kampala-Uganda</sub> |
+| 294 | [Bill Cheptoyek](https://github.com/BILL-CHEPTOYEK) <sub>&#64;BILL-CHEPTOYEK</sub> | **30** | 62 | <sub>Kampala, Uganda</sub> |
+| 295 | [Rita Namono](https://github.com/Rhytah) <sub>&#64;Rhytah</sub> | **30** | 56 | <sub>Kampala, Uganda</sub> |
+| 296 | [Benedict Ayiko](https://github.com/egimaben) <sub>&#64;egimaben</sub> | **30** | 14 | <sub>Kampala, Uganda</sub> |
+| 297 | [zirabamuzaale zakaria](https://github.com/zakkaria123) <sub>&#64;zakkaria123</sub> | **30** | 10 | <sub>uganda</sub> |
+| 298 | [Emmanuel Obonyo](https://github.com/emmyobonyo) <sub>&#64;emmyobonyo</sub> | **30** | 7 | <sub>Uganda</sub> |
+| 299 | [Frank Odongkara](https://github.com/fodongkara) <sub>&#64;fodongkara</sub> | **30** | 4 | <sub>Kampala, Uganda</sub> |
+| 300 | [Ronald Adonyo](https://github.com/afrog33k) <sub>&#64;afrog33k</sub> | **29** | 331 | <sub>Kampala, Uganda</sub> |
 | 301 | [Isaac Mubiru](https://github.com/zac-09) <sub>&#64;zac-09</sub> | **29** | 60 | <sub>kampala/Uganda</sub> |
 | 302 | [WAMBOGO HASSAN SADAT](https://github.com/Chemistry2i) <sub>&#64;Chemistry2i</sub> | **29** | 58 | <sub>Kampala Uganda</sub> |
 | 303 | [Grace Nakiyemba](https://github.com/Grace256c) <sub>&#64;Grace256c</sub> | **29** | 55 | <sub>Kampala, Uganda</sub> |

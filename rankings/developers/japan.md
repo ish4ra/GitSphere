@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattn"><b>mattn</b></a><br><sub>&#64;mattn</sub></td>
-<td align="right"><b>13,538</b></td>
+<td align="right"><b>13,537</b></td>
 <td align="right">2,264</td>
 <td><sub>Osaka, Japan</sub></td>
 </tr>
@@ -758,8 +758,8 @@
 | 124 | [Nobuyoshi Nakada](https://github.com/nobu) <sub>&#64;nobu</sub> | **1,045** | 201 | <sub>Kanuma, Tochigi, Japan</sub> |
 | 125 | [Raphaël Benitte](https://github.com/plouc) <sub>&#64;plouc</sub> | **1,042** | 101 | <sub>Tokyo</sub> |
 | 126 | [Ryo](https://github.com/BrambleXu) <sub>&#64;BrambleXu</sub> | **1,042** | 44 | <sub>Tokyo</sub> |
-| 127 | [Cameron Beccario](https://github.com/cambecc) <sub>&#64;cambecc</sub> | **1,037** | 12 | <sub>Tokyo, Japan</sub> |
-| 128 | [FUJI Goro](https://github.com/gfx) <sub>&#64;gfx</sub> | **1,036** | 464 | <sub>Tokyo, Japan</sub> |
+| 127 | [FUJI Goro](https://github.com/gfx) <sub>&#64;gfx</sub> | **1,038** | 464 | <sub>Tokyo, Japan</sub> |
+| 128 | [Cameron Beccario](https://github.com/cambecc) <sub>&#64;cambecc</sub> | **1,037** | 12 | <sub>Tokyo, Japan</sub> |
 | 129 | [Taiki Endo](https://github.com/taiki-e) <sub>&#64;taiki-e</sub> | **1,034** | 274 | <sub>Japan</sub> |
 | 130 | [Kakigōri Maker](https://github.com/Mikubill) <sub>&#64;Mikubill</sub> | **1,026** | 15 | <sub>Tokyo, Japan</sub> |
 | 131 | [Yoshiya Hinosawa](https://github.com/kt3k) <sub>&#64;kt3k</sub> | **1,018** | 776 | <sub>Tokyo, Japan</sub> |
@@ -985,9 +985,9 @@
 | 343 | [isao takaesu](https://github.com/13o-bbr-bbq) <sub>&#64;13o-bbr-bbq</sub> | **543** | 16 | <sub>Tokyo, Japan.</sub> |
 | 344 | [Kentaro Kuribayashi](https://github.com/kentaro) <sub>&#64;kentaro</sub> | **542** | 453 | <sub>Tokyo, Japan</sub> |
 | 345 | [1024jp](https://github.com/1024jp) <sub>&#64;1024jp</sub> | **541** | 42 | <sub>Tokyo, Japan</sub> |
-| 346 | [Yosuke Kurami](https://github.com/Quramy) <sub>&#64;Quramy</sub> | **540** | 296 | <sub>Tokyo, Japan</sub> |
-| 347 | [Akinori Musha](https://github.com/knu) <sub>&#64;knu</sub> | **540** | 149 | <sub>Tokyo, Japan</sub> |
-| 348 | [Re&#42;Index. (ot&#95;inc)](https://github.com/reindex-ot) <sub>&#64;reindex-ot</sub> | **538** | 477 | <sub>Ibaraki-ken, Japan</sub> |
+| 346 | [Re&#42;Index. (ot&#95;inc)](https://github.com/reindex-ot) <sub>&#64;reindex-ot</sub> | **540** | 477 | <sub>Ibaraki-ken, Japan</sub> |
+| 347 | [Yosuke Kurami](https://github.com/Quramy) <sub>&#64;Quramy</sub> | **540** | 296 | <sub>Tokyo, Japan</sub> |
+| 348 | [Akinori Musha](https://github.com/knu) <sub>&#64;knu</sub> | **540** | 149 | <sub>Tokyo, Japan</sub> |
 | 349 | [Edgar Simo-Serra](https://github.com/bobbens) <sub>&#64;bobbens</sub> | **537** | 81 | <sub>Japan</sub> |
 | 350 | [Hiroshiba](https://github.com/Hiroshiba) <sub>&#64;Hiroshiba</sub> | **536** | 210 | <sub>Japan</sub> |
 | 351 | [Ryuichi Ueda](https://github.com/ryuichiueda) <sub>&#64;ryuichiueda</sub> | **529** | 282 | <sub>Narashino, Chiba</sub> |

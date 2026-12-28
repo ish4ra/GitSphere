@@ -1107,9 +1107,9 @@
 | 263 | [Carlos Puente](https://github.com/carlos-enrique-hurtado-puente) <sub>&#64;carlos-enrique-hurtado-puente</sub> | **209** | 202 | 0 | 0 | 1 |
 | 264 | [Yury Jajitzky](https://github.com/yuryja) <sub>&#64;yuryja</sub> | **208** | 159 | 33 | 0 | 0 |
 | 265 | [Luis Rosal](https://github.com/takove) <sub>&#64;takove</sub> | **205** | 159 | 21 | 0 | 18 |
-| 266 | [Luis Stanislao](https://github.com/Lstanislao) <sub>&#64;Lstanislao</sub> | **199** | 159 | 24 | 2 | 11 |
-| 267 | [Brayan Esteves](https://github.com/brayanesteves) <sub>&#64;brayanesteves</sub> | **198** | 186 | 0 | 0 | 0 |
-| 268 | [Kellbis Salazar](https://github.com/KellbisJ) <sub>&#64;KellbisJ</sub> | **197** | 193 | 0 | 0 | 0 |
+| 266 | [Kellbis Salazar](https://github.com/KellbisJ) <sub>&#64;KellbisJ</sub> | **200** | 195 | 0 | 0 | 0 |
+| 267 | [Luis Stanislao](https://github.com/Lstanislao) <sub>&#64;Lstanislao</sub> | **199** | 159 | 24 | 2 | 11 |
+| 268 | [Brayan Esteves](https://github.com/brayanesteves) <sub>&#64;brayanesteves</sub> | **198** | 186 | 0 | 0 | 0 |
 | 269 | [Jonathan Torres](https://github.com/ShonnyAIO) <sub>&#64;ShonnyAIO</sub> | **197** | 155 | 9 | 0 | 0 |
 | 270 | [Jairo Graterón](https://github.com/jgrateron) <sub>&#64;jgrateron</sub> | **194** | 178 | 7 | 0 | 2 |
 | 271 | [René Rivas](https://github.com/reinaldorrivas) <sub>&#64;reinaldorrivas</sub> | **193** | 172 | 0 | 0 | 0 |

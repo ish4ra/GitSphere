@@ -710,6 +710,15 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/pavel-kirienko"><img src="https://avatars.githubusercontent.com/u/3298404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavel-kirienko"><b>Pavel Kirienko</b></a><br><sub>&#64;pavel-kirienko · 252 followers</sub></td>
+<td align="right"><b>1,120</b></td>
+<td align="right">818</td>
+<td align="right">160</td>
+<td align="right">57</td>
+<td align="right">71</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/kwado-tech"><img src="https://avatars.githubusercontent.com/u/47870274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kwado-tech"><b>Christian Chikwado Onwe</b></a><br><sub>&#64;kwado-tech · 7 followers</sub></td>
 <td align="right"><b>1,112</b></td>
 <td align="right">772</td>
@@ -718,7 +727,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/argoroots"><img src="https://avatars.githubusercontent.com/u/783523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/argoroots"><b>Argo Roots</b></a><br><sub>&#64;argoroots · 18 followers</sub></td>
 <td align="right"><b>1,104</b></td>
 <td align="right">1,092</td>
@@ -727,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/raydac"><img src="https://avatars.githubusercontent.com/u/3008810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raydac"><b>Igor Maznitsa</b></a><br><sub>&#64;raydac · 132 followers</sub></td>
 <td align="right"><b>1,070</b></td>
 <td align="right">1,066</td>
@@ -736,7 +745,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/vmikk"><img src="https://avatars.githubusercontent.com/u/7162120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmikk"><b>Vladimir Mikryukov</b></a><br><sub>&#64;vmikk · 60 followers</sub></td>
 <td align="right"><b>1,070</b></td>
 <td align="right">1,037</td>
@@ -745,22 +754,13 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/topsinoty"><img src="https://avatars.githubusercontent.com/u/51541598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/topsinoty"><b>O. Promise Temitope</b></a><br><sub>&#64;topsinoty · 21 followers</sub></td>
 <td align="right"><b>1,054</b></td>
 <td align="right">905</td>
 <td align="right">81</td>
 <td align="right">3</td>
 <td align="right">40</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/pavel-kirienko"><img src="https://avatars.githubusercontent.com/u/3298404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavel-kirienko"><b>Pavel Kirienko</b></a><br><sub>&#64;pavel-kirienko · 252 followers</sub></td>
-<td align="right"><b>1,052</b></td>
-<td align="right">764</td>
-<td align="right">145</td>
-<td align="right">60</td>
-<td align="right">69</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -1045,11 +1045,11 @@
 | 209 | [Reimo](https://github.com/wargunnerguy) <sub>&#64;wargunnerguy</sub> | **389** | 383 | 0 | 0 | 0 |
 | 210 | [Isaac Chung](https://github.com/isaac-chung) <sub>&#64;isaac-chung</sub> | **388** | 126 | 106 | 123 | 30 |
 | 211 | [Dmitrijs Pavlovs](https://github.com/dmitrijs-pavlovs-dev) <sub>&#64;dmitrijs-pavlovs-dev</sub> | **385** | 284 | 51 | 41 | 1 |
-| 212 | [Martin Paljak](https://github.com/martinpaljak) <sub>&#64;martinpaljak</sub> | **384** | 364 | 2 | 1 | 4 |
-| 213 | [Mario Metshein](https://github.com/metshein) <sub>&#64;metshein</sub> | **383** | 358 | 0 | 0 | 0 |
-| 214 | [rinigus](https://github.com/rinigus) <sub>&#64;rinigus</sub> | **382** | 350 | 15 | 4 | 11 |
-| 215 | [Braffolk](https://github.com/Braffolk) <sub>&#64;Braffolk</sub> | **380** | 357 | 13 | 0 | 4 |
-| 216 | [Samuel Eiche](https://github.com/samueleiche) <sub>&#64;samueleiche</sub> | **379** | 362 | 7 | 5 | 4 |
+| 212 | [Mario Metshein](https://github.com/metshein) <sub>&#64;metshein</sub> | **383** | 358 | 0 | 0 | 0 |
+| 213 | [rinigus](https://github.com/rinigus) <sub>&#64;rinigus</sub> | **382** | 350 | 15 | 4 | 11 |
+| 214 | [Braffolk](https://github.com/Braffolk) <sub>&#64;Braffolk</sub> | **380** | 357 | 13 | 0 | 4 |
+| 215 | [Samuel Eiche](https://github.com/samueleiche) <sub>&#64;samueleiche</sub> | **379** | 362 | 7 | 5 | 4 |
+| 216 | [Martin Paljak](https://github.com/martinpaljak) <sub>&#64;martinpaljak</sub> | **377** | 359 | 2 | 1 | 3 |
 | 217 | [Felipe Millan](https://github.com/felipemillan) <sub>&#64;felipemillan</sub> | **373** | 350 | 13 | 0 | 1 |
 | 218 | [Maksims](https://github.com/maksmas) <sub>&#64;maksmas</sub> | **371** | 343 | 19 | 1 | 4 |
 | 219 | [Mark Vainomaa](https://github.com/mikroskeem) <sub>&#64;mikroskeem</sub> | **370** | 335 | 16 | 10 | 6 |
@@ -1388,9 +1388,9 @@
 | 536 | [Richard Aljaste](https://github.com/35grain) <sub>&#64;35grain</sub> | **75** | 22 | 36 | 0 | 7 |
 | 537 | [Sergey Konstantinov](https://github.com/twirl) <sub>&#64;twirl</sub> | **74** | 72 | 0 | 0 | 0 |
 | 538 | [Mart Aarma](https://github.com/aarmam) <sub>&#64;aarmam</sub> | **74** | 34 | 33 | 4 | 1 |
-| 539 | [Artemiy](https://github.com/kykyxartemij) <sub>&#64;kykyxartemij</sub> | **73** | 67 | 3 | 0 | 0 |
-| 540 | [Derrick Agyemang](https://github.com/kikinewton) <sub>&#64;kikinewton</sub> | **73** | 65 | 8 | 0 | 0 |
-| 541 | [jtagcat](https://github.com/jtagcat) <sub>&#64;jtagcat</sub> | **73** | 6 | 3 | 1 | 53 |
+| 539 | [jtagcat](https://github.com/jtagcat) <sub>&#64;jtagcat</sub> | **74** | 6 | 3 | 1 | 54 |
+| 540 | [Artemiy](https://github.com/kykyxartemij) <sub>&#64;kykyxartemij</sub> | **73** | 67 | 3 | 0 | 0 |
+| 541 | [Derrick Agyemang](https://github.com/kikinewton) <sub>&#64;kikinewton</sub> | **73** | 65 | 8 | 0 | 0 |
 | 542 | [Priit Kallas](https://github.com/kallaspriit) <sub>&#64;kallaspriit</sub> | **72** | 64 | 0 | 0 | 1 |
 | 543 | [Siyi Ma](https://github.com/siyi-ma) <sub>&#64;siyi-ma</sub> | **72** | 64 | 2 | 0 | 0 |
 | 544 | [Marko](https://github.com/OkramL) <sub>&#64;OkramL</sub> | **72** | 61 | 0 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,345 of 2,075 discovered developers (730 awaiting measurement).
+- **Measured:** 1,345 of 2,099 discovered developers (754 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 53 of 142 in round 1.
+- **Location discovery:** term 56 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

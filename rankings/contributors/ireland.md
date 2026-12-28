@@ -440,21 +440,21 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/xaionaro"><img src="https://avatars.githubusercontent.com/u/2349376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xaionaro"><b>Dmitrii Okunev</b></a><br><sub>&#64;xaionaro · 124 followers</sub></td>
-<td align="right"><b>3,336</b></td>
-<td align="right">3,301</td>
-<td align="right">13</td>
-<td align="right">5</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/urschrei"><img src="https://avatars.githubusercontent.com/u/131862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urschrei"><b>Stephan Hügel</b></a><br><sub>&#64;urschrei · 373 followers</sub></td>
 <td align="right"><b>3,235</b></td>
 <td align="right">2,407</td>
 <td align="right">661</td>
 <td align="right">76</td>
 <td align="right">68</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/xaionaro"><img src="https://avatars.githubusercontent.com/u/2349376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xaionaro"><b>Dmitrii Okunev</b></a><br><sub>&#64;xaionaro · 124 followers</sub></td>
+<td align="right"><b>3,162</b></td>
+<td align="right">3,128</td>
+<td align="right">13</td>
+<td align="right">5</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -683,15 +683,6 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/mrdavidlaing"><img src="https://avatars.githubusercontent.com/u/227505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdavidlaing"><b>David Laing</b></a><br><sub>&#64;mrdavidlaing · 130 followers</sub></td>
-<td align="right"><b>2,285</b></td>
-<td align="right">2,020</td>
-<td align="right">214</td>
-<td align="right">13</td>
-<td align="right">14</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/staticlibs"><img src="https://avatars.githubusercontent.com/u/9497509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/staticlibs"><b>Alex Kasko</b></a><br><sub>&#64;staticlibs · 62 followers</sub></td>
 <td align="right"><b>2,276</b></td>
 <td align="right">1,090</td>
@@ -700,13 +691,22 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Huckcity"><img src="https://avatars.githubusercontent.com/u/3668866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Huckcity"><b>Adam Gibbons</b></a><br><sub>&#64;Huckcity · 1 followers</sub></td>
 <td align="right"><b>2,272</b></td>
 <td align="right">2,008</td>
 <td align="right">159</td>
 <td align="right">0</td>
 <td align="right">75</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/mrdavidlaing"><img src="https://avatars.githubusercontent.com/u/227505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdavidlaing"><b>David Laing</b></a><br><sub>&#64;mrdavidlaing · 130 followers</sub></td>
+<td align="right"><b>2,240</b></td>
+<td align="right">1,978</td>
+<td align="right">214</td>
+<td align="right">13</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -1014,14 +1014,14 @@
 | 178 | [Mikey Fennelly](https://github.com/mikeyfennelly1) <sub>&#64;mikeyfennelly1</sub> | **849** | 702 | 68 | 0 | 65 |
 | 179 | [Blagoy Simandoff](https://github.com/blagoySimandov) <sub>&#64;blagoySimandov</sub> | **846** | 609 | 132 | 80 | 1 |
 | 180 | [Miguel Grinberg](https://github.com/miguelgrinberg) <sub>&#64;miguelgrinberg</sub> | **837** | 485 | 95 | 219 | 30 |
-| 181 | [Afshin Mehrabani](https://github.com/afshinm) <sub>&#64;afshinm</sub> | **803** | 765 | 21 | 2 | 6 |
+| 181 | [Afshin Mehrabani](https://github.com/afshinm) <sub>&#64;afshinm</sub> | **799** | 761 | 21 | 2 | 6 |
 | 182 | [Cillian Bracken-Conway](https://github.com/cillianbc) <sub>&#64;cillianbc</sub> | **797** | 754 | 4 | 0 | 28 |
 | 183 | [Dealga McArdle](https://github.com/zeffii) <sub>&#64;zeffii</sub> | **791** | 745 | 21 | 0 | 12 |
 | 184 | [Pranav](https://github.com/pranav7) <sub>&#64;pranav7</sub> | **786** | 678 | 104 | 0 | 0 |
 | 185 | [Diego Braga](https://github.com/diebraga) <sub>&#64;diebraga</sub> | **785** | 762 | 10 | 0 | 0 |
 | 186 | [Joe Gaffey](https://github.com/joegaffey) <sub>&#64;joegaffey</sub> | **784** | 631 | 117 | 0 | 17 |
 | 187 | [James Morrissey](https://github.com/JammiM) <sub>&#64;JammiM</sub> | **782** | 756 | 0 | 0 | 5 |
-| 188 | [Martin Tournoij](https://github.com/arp242) <sub>&#64;arp242</sub> | **775** | 562 | 165 | 4 | 30 |
+| 188 | [Martin Tournoij](https://github.com/arp242) <sub>&#64;arp242</sub> | **775** | 563 | 165 | 3 | 29 |
 | 189 | [Kristian Colville](https://github.com/KristianColville1) <sub>&#64;KristianColville1</sub> | **774** | 761 | 0 | 0 | 0 |
 | 190 | [Stephen Crane](https://github.com/jscrane) <sub>&#64;jscrane</sub> | **759** | 393 | 170 | 1 | 191 |
 | 191 | [Austin Devine](https://github.com/devinea) <sub>&#64;devinea</sub> | **759** | 212 | 123 | 420 | 3 |
@@ -1492,8 +1492,8 @@
 | 640 | [David Gilkeson](https://github.com/DavidGilkeson) <sub>&#64;DavidGilkeson</sub> | **84** | 82 | 0 | 0 | 0 |
 | 641 | [Martin Vician](https://github.com/vician) <sub>&#64;vician</sub> | **84** | 81 | 0 | 0 | 0 |
 | 642 | [Kason Chan](https://github.com/kasonchan) <sub>&#64;kasonchan</sub> | **84** | 75 | 8 | 0 | 0 |
-| 643 | [Henna Singh](https://github.com/hennasingh) <sub>&#64;hennasingh</sub> | **82** | 69 | 0 | 0 | 0 |
-| 644 | [Shmavon Gazanchyan](https://github.com/MunGell) <sub>&#64;MunGell</sub> | **82** | 68 | 7 | 0 | 1 |
+| 643 | [Shmavon Gazanchyan](https://github.com/MunGell) <sub>&#64;MunGell</sub> | **83** | 69 | 7 | 0 | 1 |
+| 644 | [Henna Singh](https://github.com/hennasingh) <sub>&#64;hennasingh</sub> | **82** | 69 | 0 | 0 | 0 |
 | 645 | [James](https://github.com/jamesmagoo) <sub>&#64;jamesmagoo</sub> | **82** | 66 | 7 | 1 | 5 |
 | 646 | [Ryan Freeman](https://github.com/r-freeman) <sub>&#64;r-freeman</sub> | **81** | 50 | 24 | 0 | 3 |
 | 647 | [Owen O Byrne](https://github.com/owenobyrne) <sub>&#64;owenobyrne</sub> | **80** | 75 | 0 | 0 | 0 |

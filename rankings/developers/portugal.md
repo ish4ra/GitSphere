@@ -921,7 +921,7 @@
 | 279 | [Yasar Alev](https://github.com/semihalev) <sub>&#64;semihalev</sub> | **157** | 40 | <sub>Lisbon, Portugal</sub> |
 | 280 | [Guilherme Gomes](https://github.com/dev-ggomes) <sub>&#64;dev-ggomes</sub> | **157** | 36 | <sub>Lisbon, Portugal</sub> |
 | 281 | [Hugo Peixoto](https://github.com/hugopeixoto) <sub>&#64;hugopeixoto</sub> | **156** | 154 | <sub>Porto, Portugal</sub> |
-| 282 | [Matheus Rodrigues](https://github.com/Muulfz) <sub>&#64;Muulfz</sub> | **156** | 69 | <sub>Lisboa, Portugal</sub> |
+| 282 | [Matheus Rodrigues](https://github.com/Muulfz) <sub>&#64;Muulfz</sub> | **156** | 71 | <sub>Lisboa, Portugal</sub> |
 | 283 | [Martin McKeaveney](https://github.com/shogunpurple) <sub>&#64;shogunpurple</sub> | **156** | 41 | <sub>Lisbon, Portugal</sub> |
 | 284 | [Darlan Mendonça](https://github.com/darlanmendonca) <sub>&#64;darlanmendonca</sub> | **155** | 122 | <sub>Portugal</sub> |
 | 285 | [Mendes](https://github.com/mendess) <sub>&#64;mendess</sub> | **155** | 117 | <sub>Portugal</sub> |

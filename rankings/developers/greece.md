@@ -766,12 +766,12 @@
 | 132 | [Giannis Polyzos](https://github.com/polyzos) <sub>&#64;polyzos</sub> | **163** | 38 | <sub>Greece</sub> |
 | 133 | [Paris Kasidiaris](https://github.com/parisk) <sub>&#64;parisk</sub> | **161** | 120 | <sub>Athens, Greece</sub> |
 | 134 | [Florents Tselai](https://github.com/Florents-Tselai) <sub>&#64;Florents-Tselai</sub> | **161** | 114 | <sub>Athens, Greece</sub> |
-| 135 | [Twilight0](https://github.com/Twilight0) <sub>&#64;Twilight0</sub> | **161** | 98 | <sub>Greece</sub> |
+| 135 | [Twilight0](https://github.com/Twilight0) <sub>&#64;Twilight0</sub> | **161** | 99 | <sub>Greece</sub> |
 | 136 | [mgiannopoulos24](https://github.com/mgiannopoulos24) <sub>&#64;mgiannopoulos24</sub> | **160** | 68 | <sub>Greece</sub> |
 | 137 | [Giannis Tzonis](https://github.com/GiannisTzonis) <sub>&#64;GiannisTzonis</sub> | **160** | 42 | <sub>Preveza, Greece</sub> |
 | 138 | [Andreas Kollaros](https://github.com/akDeveloper) <sub>&#64;akDeveloper</sub> | **160** | 22 | <sub>Athens, Greece</sub> |
-| 139 | [Panos Sakkos](https://github.com/le4ker) <sub>&#64;le4ker</sub> | **159** | 11 | <sub>Athens, Greece</sub> |
-| 140 | [Panayiotis Tzagkarakis](https://github.com/ptzagk) <sub>&#64;ptzagk</sub> | **158** | 2,617 | <sub>Athens, Greece</sub> |
+| 139 | [Panayiotis Tzagkarakis](https://github.com/ptzagk) <sub>&#64;ptzagk</sub> | **159** | 2,617 | <sub>Athens, Greece</sub> |
+| 140 | [Panos Sakkos](https://github.com/le4ker) <sub>&#64;le4ker</sub> | **159** | 11 | <sub>Athens, Greece</sub> |
 | 141 | [Spiros Economakis](https://github.com/spirosoik) <sub>&#64;spirosoik</sub> | **158** | 67 | <sub>Sparta, Greece</sub> |
 | 142 | [George Kouros](https://github.com/gkouros) <sub>&#64;gkouros</sub> | **158** | 57 | <sub>Heraklion, Greece</sub> |
 | 143 | [Angelos Orfanakos](https://github.com/angorf) <sub>&#64;angorf</sub> | **157** | 14 | <sub>Athens, Greece</sub> |

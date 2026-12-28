@@ -917,11 +917,11 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/danro-dev"><img src="https://avatars.githubusercontent.com/u/105675604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danro-dev"><b>Daniel Rojas Grass</b></a><br><sub>&#64;danro-dev · 29 followers</sub></td>
-<td align="right"><b>390</b></td>
-<td align="right">314</td>
-<td align="right">39</td>
-<td align="right">0</td>
+<td><a href="https://github.com/plinkr"><img src="https://avatars.githubusercontent.com/u/43612387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plinkr"><b>Aliet Expósito García</b></a><br><sub>&#64;plinkr · 9 followers</sub></td>
+<td align="right"><b>391</b></td>
+<td align="right">270</td>
+<td align="right">6</td>
+<td align="right">88</td>
 <td align="right">8</td>
 </tr>
 </tbody>
@@ -934,19 +934,19 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Enrique Almeida Maldonado](https://github.com/ealmeida1225) <sub>&#64;ealmeida1225</sub> | **388** | 187 | 110 | 3 | 88 |
-| 102 | [Alejandro López](https://github.com/Kaik0405) <sub>&#64;Kaik0405</sub> | **383** | 354 | 11 | 12 | 0 |
-| 103 | [Christian R. Vazquez del Valle](https://github.com/christianrvdv) <sub>&#64;christianrvdv</sub> | **380** | 373 | 0 | 0 | 0 |
-| 104 | [Yoel Benítez Fonseca](https://github.com/ybenitezf) <sub>&#64;ybenitezf</sub> | **378** | 293 | 32 | 4 | 41 |
-| 105 | [JuanMaDev](https://github.com/JuanMaDev98) <sub>&#64;JuanMaDev98</sub> | **374** | 365 | 0 | 0 | 0 |
-| 106 | [Esteban Acevedo Santana](https://github.com/acevedoesteban999) <sub>&#64;acevedoesteban999</sub> | **373** | 365 | 0 | 0 | 6 |
-| 107 | [Dragoland](https://github.com/Dragoland) <sub>&#64;Dragoland</sub> | **365** | 357 | 0 | 1 | 0 |
-| 108 | [Stive Hernandez](https://github.com/Steve-XYZ) <sub>&#64;Steve-XYZ</sub> | **362** | 207 | 109 | 26 | 2 |
-| 109 | [Nyxthor 🚬](https://github.com/nyxthor-dev) <sub>&#64;nyxthor-dev</sub> | **359** | 348 | 4 | 0 | 3 |
-| 110 | [yoadev](https://github.com/yclicourt) <sub>&#64;yclicourt</sub> | **358** | 326 | 12 | 0 | 0 |
-| 111 | [Jorge Luis](https://github.com/Jorge-Luis-Herrera) <sub>&#64;Jorge-Luis-Herrera</sub> | **355** | 310 | 21 | 5 | 3 |
-| 112 | [Brian](https://github.com/mbrianp05) <sub>&#64;mbrianp05</sub> | **350** | 329 | 0 | 0 | 15 |
-| 113 | [Aliet Expósito García](https://github.com/plinkr) <sub>&#64;plinkr</sub> | **348** | 231 | 6 | 87 | 8 |
+| 101 | [Daniel Rojas Grass](https://github.com/danro-dev) <sub>&#64;danro-dev</sub> | **390** | 314 | 39 | 0 | 8 |
+| 102 | [Enrique Almeida Maldonado](https://github.com/ealmeida1225) <sub>&#64;ealmeida1225</sub> | **388** | 187 | 110 | 3 | 88 |
+| 103 | [Alejandro López](https://github.com/Kaik0405) <sub>&#64;Kaik0405</sub> | **383** | 354 | 11 | 12 | 0 |
+| 104 | [Christian R. Vazquez del Valle](https://github.com/christianrvdv) <sub>&#64;christianrvdv</sub> | **380** | 373 | 0 | 0 | 0 |
+| 105 | [Yoel Benítez Fonseca](https://github.com/ybenitezf) <sub>&#64;ybenitezf</sub> | **378** | 293 | 32 | 4 | 41 |
+| 106 | [JuanMaDev](https://github.com/JuanMaDev98) <sub>&#64;JuanMaDev98</sub> | **374** | 365 | 0 | 0 | 0 |
+| 107 | [Esteban Acevedo Santana](https://github.com/acevedoesteban999) <sub>&#64;acevedoesteban999</sub> | **373** | 365 | 0 | 0 | 6 |
+| 108 | [Dragoland](https://github.com/Dragoland) <sub>&#64;Dragoland</sub> | **365** | 357 | 0 | 1 | 0 |
+| 109 | [Stive Hernandez](https://github.com/Steve-XYZ) <sub>&#64;Steve-XYZ</sub> | **362** | 207 | 109 | 26 | 2 |
+| 110 | [Nyxthor 🚬](https://github.com/nyxthor-dev) <sub>&#64;nyxthor-dev</sub> | **359** | 348 | 4 | 0 | 3 |
+| 111 | [yoadev](https://github.com/yclicourt) <sub>&#64;yclicourt</sub> | **358** | 326 | 12 | 0 | 0 |
+| 112 | [Jorge Luis](https://github.com/Jorge-Luis-Herrera) <sub>&#64;Jorge-Luis-Herrera</sub> | **355** | 310 | 21 | 5 | 3 |
+| 113 | [Brian](https://github.com/mbrianp05) <sub>&#64;mbrianp05</sub> | **350** | 329 | 0 | 0 | 15 |
 | 114 | [Josevdr95](https://github.com/josevdr95new) <sub>&#64;josevdr95new</sub> | **339** | 314 | 2 | 0 | 0 |
 | 115 | [Anthoan de Jesus Linea Perez](https://github.com/SuperiomEx) <sub>&#64;SuperiomEx</sub> | **337** | 257 | 44 | 1 | 29 |
 | 116 | [Daniel Quesada](https://github.com/dnielpy) <sub>&#64;dnielpy</sub> | **336** | 311 | 17 | 3 | 0 |
@@ -1889,11 +1889,11 @@
 | 🥇 | [Rolando Pérez Rebollo](https://github.com/rrebollo) <sub>&#64;rrebollo</sub> | **281** | #50 |
 | 🥈 | [Enrique Gonzalez Moreira](https://github.com/QuiquiMatCom2004) <sub>&#64;QuiquiMatCom2004</sub> | **191** | #25 |
 | 🥉 | [Yasmany Ramos García](https://github.com/yasmramos) <sub>&#64;yasmramos</sub> | **103** | #1 |
-| 4 | [Aliet Expósito García](https://github.com/plinkr) <sub>&#64;plinkr</sub> | **87** | #113 |
+| 4 | [Aliet Expósito García](https://github.com/plinkr) <sub>&#64;plinkr</sub> | **88** | #100 |
 | 5 | [Gabriel Pérez Suárez](https://github.com/GaboPS1016) <sub>&#64;GaboPS1016</sub> | **42** | #182 |
 | 6 | [Marcos Avila](https://github.com/markospy) <sub>&#64;markospy</sub> | **29** | #258 |
 | 7 | [Yariel](https://github.com/YarielZC) <sub>&#64;YarielZC</sub> | **27** | #118 |
-| 8 | [Stive Hernandez](https://github.com/Steve-XYZ) <sub>&#64;Steve-XYZ</sub> | **26** | #108 |
+| 8 | [Stive Hernandez](https://github.com/Steve-XYZ) <sub>&#64;Steve-XYZ</sub> | **26** | #109 |
 | 9 | [Alex Leonardo Cuervo](https://github.com/AlexCuervo) <sub>&#64;AlexCuervo</sub> | **24** | #211 |
 | 10 | [Liz Cartaya Salabarría](https://github.com/cartayaliz) <sub>&#64;cartayaliz</sub> | **23** | #167 |
 
@@ -1913,7 +1913,7 @@
 | 7 | [Alex Sánchez](https://github.com/AlexSanchez-bit) <sub>&#64;AlexSanchez-bit</sub> | **127** | #36 |
 | 8 | [x80486](https://github.com/x80486) <sub>&#64;x80486</sub> | **99** | #246 |
 | 9 | [Dariel Angel Arro Moreno](https://github.com/DarielAngel) <sub>&#64;DarielAngel</sub> | **91** | #170 |
-| 10 | [Enrique Almeida Maldonado](https://github.com/ealmeida1225) <sub>&#64;ealmeida1225</sub> | **88** | #101 |
+| 10 | [Enrique Almeida Maldonado](https://github.com/ealmeida1225) <sub>&#64;ealmeida1225</sub> | **88** | #102 |
 
 </details>
 

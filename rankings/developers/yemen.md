@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mbahomaid"><img src="https://avatars.githubusercontent.com/u/178747862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbahomaid"><b>Mustafa Bahomaid</b></a><br><sub>&#64;mbahomaid</sub></td>
-<td align="right"><b>7,485</b></td>
+<td align="right"><b>7,486</b></td>
 <td align="right">75</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -1019,9 +1019,9 @@
 | 377 | [Roaa Mohammed](https://github.com/Roua122) <sub>&#64;Roua122</sub> | **10** | 16 | <sub>YEMEN</sub> |
 | 378 | [Ahmed Aref Al-Aini](https://github.com/Ahmed-Alaini) <sub>&#64;Ahmed-Alaini</sub> | **10** | 15 | <sub>Yemen</sub> |
 | 379 | [Alaadin](https://github.com/AladdinAlynaey) <sub>&#64;AladdinAlynaey</sub> | **10** | 15 | <sub>Sana&#39;a, Yemen</sub> |
-| 380 | [Mahmoud Mohammed](https://github.com/5mod) <sub>&#64;5mod</sub> | **10** | 12 | <sub>Sana&#39;a, Yemen</sub> |
-| 381 | [Khadega Sadeq](https://github.com/khadegasadeq) <sub>&#64;khadegasadeq</sub> | **10** | 12 | <sub>Yemen</sub> |
-| 382 | [محمد بن عبدالفتاح العمراني](https://github.com/Mohammedorax) <sub>&#64;Mohammedorax</sub> | **10** | 12 | <sub>Yemen &#124; اليمن</sub> |
+| 380 | [محمد بن عبدالفتاح العمراني](https://github.com/Mohammedorax) <sub>&#64;Mohammedorax</sub> | **10** | 14 | <sub>Yemen &#124; اليمن</sub> |
+| 381 | [Mahmoud Mohammed](https://github.com/5mod) <sub>&#64;5mod</sub> | **10** | 12 | <sub>Sana&#39;a, Yemen</sub> |
+| 382 | [Khadega Sadeq](https://github.com/khadegasadeq) <sub>&#64;khadegasadeq</sub> | **10** | 12 | <sub>Yemen</sub> |
 | 383 | [Hassan AL-Naqeeb](https://github.com/H55an) <sub>&#64;H55an</sub> | **10** | 10 | <sub>Yemen &#124; Taiz</sub> |
 | 384 | [aneesalahsab](https://github.com/aneesalahsab) <sub>&#64;aneesalahsab</sub> | **10** | 7 | <sub>YEMEN, SANA&#39;A</sub> |
 | 385 | [Bara’a Abduallah](https://github.com/BaraahAbdullah9) <sub>&#64;BaraahAbdullah9</sub> | **10** | 7 | <sub>Yemen</sub> |
@@ -1443,7 +1443,7 @@
 | 785 | [abdulqwi mohammed Hassan](https://github.com/drhassan20990) <sub>&#64;drhassan20990</sub> | **3** | 130 | <sub>Yemen</sub> |
 | 786 | [Mohammed Bagowabair](https://github.com/MohammedBagowabair) <sub>&#64;MohammedBagowabair</sub> | **3** | 114 | <sub>Yemen</sub> |
 | 787 | [Shihab AL-Mekhlafi](https://github.com/Eng-Shihab) <sub>&#64;Eng-Shihab</sub> | **3** | 108 | <sub>Sana&#39;a , Yemen .</sub> |
-| 788 | [Radwan Al-Maswari - Software Developer](https://github.com/radwanalmsora) <sub>&#64;radwanalmsora</sub> | **3** | 77 | <sub>Yemen</sub> |
+| 788 | [Radwan Al-Maswari - Software Developer](https://github.com/radwanalmsora) <sub>&#64;radwanalmsora</sub> | **3** | 78 | <sub>Yemen</sub> |
 | 789 | [Bashar Almuntaser](https://github.com/BXR7) <sub>&#64;BXR7</sub> | **3** | 63 | <sub>Yemen</sub> |
 | 790 | [Sameh Mohammed Sultan ALsalahy](https://github.com/albasha7388) <sub>&#64;albasha7388</sub> | **3** | 55 | <sub>Yemen/Taiz</sub> |
 | 791 | [Raidan Pro](https://github.com/Raidan-Ai) <sub>&#64;Raidan-Ai</sub> | **3** | 39 | <sub>Yemen</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;138k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;138k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RO.json">JSON</a>
 
 </div>
 
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/NYOGamesCOM"><img src="https://avatars.githubusercontent.com/u/3257915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NYOGamesCOM"><b>13Thomas</b></a><br><sub>&#64;NYOGamesCOM</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">102</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -769,10 +769,10 @@
 | 135 | [Sergiu Nisioi](https://github.com/senisioi) <sub>&#64;senisioi</sub> | **162** | 69 | <sub>Bucharest</sub> |
 | 136 | [Diana Popa](https://github.com/dianpopa) <sub>&#64;dianpopa</sub> | **162** | 12 | <sub>Bucharest</sub> |
 | 137 | [Iulian Onofrei](https://github.com/revolter) <sub>&#64;revolter</sub> | **159** | 385 | <sub>Brasov, Romania</sub> |
-| 138 | [Dorin Hongu](https://github.com/dhongu) <sub>&#64;dhongu</sub> | **158** | 42 | <sub>Bacau, România</sub> |
+| 138 | [Dorin Hongu](https://github.com/dhongu) <sub>&#64;dhongu</sub> | **158** | 43 | <sub>Bacau, România</sub> |
 | 139 | [Irina Dominte(Scurtu)](https://github.com/irinascurtu) <sub>&#64;irinascurtu</sub> | **157** | 81 | <sub>Romania</sub> |
-| 140 | [Lucian Ghinda](https://github.com/lucianghinda) <sub>&#64;lucianghinda</sub> | **156** | 117 | <sub>Bucharest</sub> |
-| 141 | [Stefan](https://github.com/StefanSelfTaught) <sub>&#64;StefanSelfTaught</sub> | **156** | 53 | <sub>Romania</sub> |
+| 140 | [Stefan](https://github.com/StefanSelfTaught) <sub>&#64;StefanSelfTaught</sub> | **157** | 53 | <sub>Romania</sub> |
+| 141 | [Lucian Ghinda](https://github.com/lucianghinda) <sub>&#64;lucianghinda</sub> | **156** | 117 | <sub>Bucharest</sub> |
 | 142 | [Ale &#124; Mrs. Oliveira](https://github.com/freakedoutgirl) <sub>&#64;freakedoutgirl</sub> | **155** | 1 | <sub>Romania</sub> |
 | 143 | [Andrei Ignat](https://github.com/ignatandrei) <sub>&#64;ignatandrei</sub> | **153** | 184 | <sub>Romania</sub> |
 | 144 | [Andrei Cioban](https://github.com/andreicioban) <sub>&#64;andreicioban</sub> | **153** | 47 | <sub>Romania</sub> |
@@ -1110,8 +1110,8 @@
 | 468 | [Sorin](https://github.com/neaorin) <sub>&#64;neaorin</sub> | **51** | 76 | <sub>Bucharest, Romania</sub> |
 | 469 | [Nilas](https://github.com/NevermindNilas) <sub>&#64;NevermindNilas</sub> | **51** | 68 | <sub>Romania</sub> |
 | 470 | [Radu Enucă](https://github.com/raduenuca) <sub>&#64;raduenuca</sub> | **51** | 50 | <sub>Bucharest, Romania</sub> |
-| 471 | [pan.gl](https://github.com/Secret-chest) <sub>&#64;Secret-chest</sub> | **51** | 48 | <sub>Romania</sub> |
-| 472 | [igdev](https://github.com/igdev0) <sub>&#64;igdev0</sub> | **51** | 47 | <sub>Romania</sub> |
+| 471 | [igdev](https://github.com/igdev0) <sub>&#64;igdev0</sub> | **51** | 48 | <sub>Romania</sub> |
+| 472 | [pan.gl](https://github.com/Secret-chest) <sub>&#64;Secret-chest</sub> | **51** | 48 | <sub>Romania</sub> |
 | 473 | [Andrei Boar](https://github.com/zuzuleinen) <sub>&#64;zuzuleinen</sub> | **51** | 45 | <sub>Cluj-Napoca</sub> |
 | 474 | [Dan Percic](https://github.com/danpercic86) <sub>&#64;danpercic86</sub> | **51** | 27 | <sub>Timisoara, Romania</sub> |
 | 475 | [Imre Gergely Mali](https://github.com/imimali) <sub>&#64;imimali</sub> | **51** | 25 | <sub>Cluj-Napoca, Romania</sub> |

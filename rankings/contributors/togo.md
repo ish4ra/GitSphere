@@ -1062,9 +1062,9 @@
 | 226 | [Diyanatou OURO-M&#39;BON](https://github.com/Diyanatou) <sub>&#64;Diyanatou</sub> | **83** | 74 | 2 | 1 | 0 |
 | 227 | [aethron](https://github.com/DevRicardo2007) <sub>&#64;DevRicardo2007</sub> | **83** | 69 | 4 | 1 | 0 |
 | 228 | [Rochambeau](https://github.com/Roch-com) <sub>&#64;Roch-com</sub> | **82** | 81 | 0 | 0 | 0 |
-| 229 | [422.io](https://github.com/iamwinner422) <sub>&#64;iamwinner422</sub> | **82** | 57 | 12 | 0 | 0 |
-| 230 | [Maxwell AHOUNDA](https://github.com/Oni-90) <sub>&#64;Oni-90</sub> | **82** | 50 | 26 | 4 | 0 |
-| 231 | [David AMOUZOU GLIKPA](https://github.com/DavidLegend007) <sub>&#64;DavidLegend007</sub> | **81** | 59 | 0 | 0 | 0 |
+| 229 | [Maxwell AHOUNDA](https://github.com/Oni-90) <sub>&#64;Oni-90</sub> | **82** | 50 | 26 | 4 | 0 |
+| 230 | [David AMOUZOU GLIKPA](https://github.com/DavidLegend007) <sub>&#64;DavidLegend007</sub> | **81** | 59 | 0 | 0 | 0 |
+| 231 | [422.io](https://github.com/iamwinner422) <sub>&#64;iamwinner422</sub> | **81** | 56 | 12 | 0 | 1 |
 | 232 | [KOUDORO Jean Morelle](https://github.com/jean-morelle) <sub>&#64;jean-morelle</sub> | **80** | 74 | 0 | 0 | 0 |
 | 233 | [TCHEDRE koudousse](https://github.com/koudousse-ab) <sub>&#64;koudousse-ab</sub> | **80** | 56 | 0 | 0 | 0 |
 | 234 | [Salim PEREIRA](https://github.com/Salimkaneki) <sub>&#64;Salimkaneki</sub> | **79** | 69 | 3 | 0 | 0 |

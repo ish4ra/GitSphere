@@ -5,7 +5,7 @@
 "country": {"code":"EC","name":"Ecuador","slug":"ecuador"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":2317,"measuredAccounts":1344,"measurementBacklog":973,"window":{"from":"2025-12-28T06:00:00Z","to":"2026-12-28T06:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":117,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":2317,"measuredAccounts":1344,"measurementBacklog":973,"window":{"from":"2025-12-28T06:00:00Z","to":"2026-12-28T06:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":117,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjY3NTU1OA==","login":"rowanseymour","name":"Rowan Seymour","url":"https://github.com/rowanseymour","avatarUrl":"https://avatars.githubusercontent.com/u/675558?s=80&v=4","followers":87,"publicRepos":37,"location":"Quito, Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28","contributions":{"public":9591,"commits":5608,"pullRequests":3457,"reviews":116,"issues":403,"repositories":6,"windowFrom":"2025-12-28T06:00:00Z","windowTo":"2026-12-28T06:00:00Z","measuredOn":"2026-12-28"}},
   {"rank":2,"id":"MDQ6VXNlcjc1MDc3MDM=","login":"danny270793","name":"Danny Vaca","url":"https://github.com/danny270793","avatarUrl":"https://avatars.githubusercontent.com/u/7507703?s=80&v=4","followers":4,"publicRepos":61,"location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18","contributions":{"public":8064,"commits":7679,"pullRequests":370,"reviews":0,"issues":0,"repositories":15,"windowFrom":"2025-12-18T06:00:00Z","windowTo":"2026-12-18T06:00:00Z","measuredOn":"2026-12-18"}},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB7jRpQ","login":"Miller12A","name":"Miller Mora","url":"https://github.com/Miller12A","avatarUrl":"https://avatars.githubusercontent.com/u/129552805?s=80&v=4","followers":4,"publicRepos":40,"location":"Guayaquil-Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23","contributions":{"public":9,"commits":3,"pullRequests":1,"reviews":0,"issues":0,"repositories":5,"windowFrom":"2025-12-23T00:00:00Z","windowTo":"2026-12-23T00:00:00Z","measuredOn":"2026-12-23"}},
   {"rank":1000,"id":"U_kgDOBfEMIw","login":"David-Verde","name":"David Jose Verde Alvarez","url":"https://github.com/David-Verde","avatarUrl":"https://avatars.githubusercontent.com/u/99683363?s=80&v=4","followers":21,"publicRepos":68,"location":"Guayaquil, Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24","contributions":{"public":9,"commits":2,"pullRequests":7,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-17T20:00:00Z","windowTo":"2026-12-17T20:00:00Z","measuredOn":"2026-12-17"}}
 ],
-"contentHash": "d44e28ef3fa620e3",
-"updatedAt": "2026-12-28T19:56:19.193Z",
+"contentHash": "db5fa5f4c778639e",
+"updatedAt": "2026-12-28T20:41:11.087Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-28T19:56:19.193Z"
+"generatedAt": "2026-12-28T20:41:11.087Z"
 }

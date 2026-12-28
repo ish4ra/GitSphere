@@ -696,17 +696,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/max-baz"><img src="https://avatars.githubusercontent.com/u/1177900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/max-baz"><b>Max Baz</b></a><br><sub>&#64;max-baz</sub></td>
+<td align="right"><b>331</b></td>
+<td align="right">190</td>
+<td><sub>Copenhagen, Denmark</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/SkafteNicki"><img src="https://avatars.githubusercontent.com/u/24896311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SkafteNicki"><b>Nicki Skafte Detlefsen</b></a><br><sub>&#64;SkafteNicki</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">48</td>
 <td><sub>Denmark</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/max-baz"><img src="https://avatars.githubusercontent.com/u/1177900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/max-baz"><b>Max Baz</b></a><br><sub>&#64;max-baz</sub></td>
-<td align="right"><b>330</b></td>
-<td align="right">190</td>
-<td><sub>Copenhagen, Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -865,7 +865,7 @@
 | 231 | [Claus Due](https://github.com/NamelessCoder) <sub>&#64;NamelessCoder</sub> | **163** | 46 | <sub>Denmark</sub> |
 | 232 | [Wenyuan Xu](https://github.com/wyxu95) <sub>&#64;wyxu95</sub> | **161** | 175 | <sub>Aarhus, Denmark</sub> |
 | 233 | [Rasmus Wriedt Larsen](https://github.com/RasmusWL) <sub>&#64;RasmusWL</sub> | **160** | 44 | <sub>Copenhagen, Denmark</sub> |
-| 234 | [Malene Trab](https://github.com/MTrab) <sub>&#64;MTrab</sub> | **160** | 36 | <sub>Grenaa, Denmark</sub> |
+| 234 | [Malene Trab](https://github.com/MTrab) <sub>&#64;MTrab</sub> | **160** | 37 | <sub>Grenaa, Denmark</sub> |
 | 235 | [Joen A.](https://github.com/jasmussen) <sub>&#64;jasmussen</sub> | **159** | 12 | <sub>Denmark</sub> |
 | 236 | [Kim Jørgensen](https://github.com/KimJorgensen) <sub>&#64;KimJorgensen</sub> | **159** | 8 | <sub>Aarhus, Denmark</sub> |
 | 237 | [Srđan Rašić](https://github.com/srdanrasic) <sub>&#64;srdanrasic</sub> | **158** | 29 | <sub>Copenhagen</sub> |
@@ -1436,25 +1436,25 @@
 | 778 | [Dhruv Patel](https://github.com/DearDhruv) <sub>&#64;DearDhruv</sub> | **55** | 34 | <sub>Copenhagen, Denmark</sub> |
 | 779 | [Silviu Tantos](https://github.com/razius) <sub>&#64;razius</sub> | **55** | 31 | <sub>Copenhagen, Denmark</sub> |
 | 780 | [Idriss Riouak](https://github.com/IdrissRio) <sub>&#64;IdrissRio</sub> | **55** | 28 | <sub>Vejle - Denmark</sub> |
-| 781 | [Peter Urbak](https://github.com/dragonwasrobot) <sub>&#64;dragonwasrobot</sub> | **55** | 18 | <sub>Denmark</sub> |
-| 782 | [Mads](https://github.com/madsbangh) <sub>&#64;madsbangh</sub> | **55** | 14 | <sub>Denmark</sub> |
-| 783 | [Kim Døfler](https://github.com/doefler) <sub>&#64;doefler</sub> | **55** | 8 | <sub>Denmark</sub> |
-| 784 | [Emil Gydesen](https://github.com/Thalley) <sub>&#64;Thalley</sub> | **55** | 5 | <sub>Denmark</sub> |
-| 785 | [sebastien requiem](https://github.com/kiddouk) <sub>&#64;kiddouk</sub> | **55** | 0 | <sub>copenhagen</sub> |
-| 786 | [Jozsef Lazar](https://github.com/joelazar) <sub>&#64;joelazar</sub> | **54** | 85 | <sub>Copenhagen, Denmark</sub> |
-| 787 | [Julio Melanda](https://github.com/jcemelanda) <sub>&#64;jcemelanda</sub> | **54** | 82 | <sub>København, Denmark</sub> |
-| 788 | [Dave](https://github.com/kawaiipantsu) <sub>&#64;kawaiipantsu</sub> | **54** | 76 | <sub>Denmark, Copenhagen</sub> |
-| 789 | [Johan Fagerberg](https://github.com/birjj) <sub>&#64;birjj</sub> | **54** | 68 | <sub>Denmark</sub> |
-| 790 | [Alexandros Dorodoulis](https://github.com/alexdor) <sub>&#64;alexdor</sub> | **54** | 59 | <sub>Denmark</sub> |
-| 791 | [Sarthak Yadav](https://github.com/SarthakYadav) <sub>&#64;SarthakYadav</sub> | **54** | 53 | <sub>Aalborg, Denmark</sub> |
-| 792 | [Nedas Surkus](https://github.com/Metallist1) <sub>&#64;Metallist1</sub> | **54** | 51 | <sub>Denmark , Copenhagen</sub> |
-| 793 | [Lars Schöning](https://github.com/lyschoening) <sub>&#64;lyschoening</sub> | **54** | 45 | <sub>Copenhagen, Denmark</sub> |
-| 794 | [Petru Faurescu](https://github.com/fpetru) <sub>&#64;fpetru</sub> | **54** | 44 | <sub>Denmark</sub> |
-| 795 | [Rasmus Kromann-Larsen](https://github.com/rasmuskl) <sub>&#64;rasmuskl</sub> | **54** | 39 | <sub>Copenhagen, Denmark</sub> |
-| 796 | [Jan Stanstrup](https://github.com/stanstrup) <sub>&#64;stanstrup</sub> | **54** | 38 | <sub>Denmark</sub> |
-| 797 | [Amin Timany](https://github.com/amintimany) <sub>&#64;amintimany</sub> | **54** | 37 | <sub>Aarhus, Denmark</sub> |
-| 798 | [Timon Emken](https://github.com/temken) <sub>&#64;temken</sub> | **54** | 24 | <sub>Aarhus, Denmark</sub> |
-| 799 | [Ronja Güldenring](https://github.com/RGring) <sub>&#64;RGring</sub> | **54** | 19 | <sub>Copenhagen, Denmark</sub> |
+| 781 | [Ronja Güldenring](https://github.com/RGring) <sub>&#64;RGring</sub> | **55** | 19 | <sub>Copenhagen, Denmark</sub> |
+| 782 | [Peter Urbak](https://github.com/dragonwasrobot) <sub>&#64;dragonwasrobot</sub> | **55** | 18 | <sub>Denmark</sub> |
+| 783 | [Mads](https://github.com/madsbangh) <sub>&#64;madsbangh</sub> | **55** | 14 | <sub>Denmark</sub> |
+| 784 | [Kim Døfler](https://github.com/doefler) <sub>&#64;doefler</sub> | **55** | 8 | <sub>Denmark</sub> |
+| 785 | [Emil Gydesen](https://github.com/Thalley) <sub>&#64;Thalley</sub> | **55** | 5 | <sub>Denmark</sub> |
+| 786 | [sebastien requiem](https://github.com/kiddouk) <sub>&#64;kiddouk</sub> | **55** | 0 | <sub>copenhagen</sub> |
+| 787 | [Jozsef Lazar](https://github.com/joelazar) <sub>&#64;joelazar</sub> | **54** | 85 | <sub>Copenhagen, Denmark</sub> |
+| 788 | [Julio Melanda](https://github.com/jcemelanda) <sub>&#64;jcemelanda</sub> | **54** | 82 | <sub>København, Denmark</sub> |
+| 789 | [Dave](https://github.com/kawaiipantsu) <sub>&#64;kawaiipantsu</sub> | **54** | 76 | <sub>Denmark, Copenhagen</sub> |
+| 790 | [Johan Fagerberg](https://github.com/birjj) <sub>&#64;birjj</sub> | **54** | 68 | <sub>Denmark</sub> |
+| 791 | [Alexandros Dorodoulis](https://github.com/alexdor) <sub>&#64;alexdor</sub> | **54** | 59 | <sub>Denmark</sub> |
+| 792 | [Sarthak Yadav](https://github.com/SarthakYadav) <sub>&#64;SarthakYadav</sub> | **54** | 53 | <sub>Aalborg, Denmark</sub> |
+| 793 | [Nedas Surkus](https://github.com/Metallist1) <sub>&#64;Metallist1</sub> | **54** | 51 | <sub>Denmark , Copenhagen</sub> |
+| 794 | [Lars Schöning](https://github.com/lyschoening) <sub>&#64;lyschoening</sub> | **54** | 45 | <sub>Copenhagen, Denmark</sub> |
+| 795 | [Petru Faurescu](https://github.com/fpetru) <sub>&#64;fpetru</sub> | **54** | 44 | <sub>Denmark</sub> |
+| 796 | [Rasmus Kromann-Larsen](https://github.com/rasmuskl) <sub>&#64;rasmuskl</sub> | **54** | 39 | <sub>Copenhagen, Denmark</sub> |
+| 797 | [Jan Stanstrup](https://github.com/stanstrup) <sub>&#64;stanstrup</sub> | **54** | 38 | <sub>Denmark</sub> |
+| 798 | [Amin Timany](https://github.com/amintimany) <sub>&#64;amintimany</sub> | **54** | 37 | <sub>Aarhus, Denmark</sub> |
+| 799 | [Timon Emken](https://github.com/temken) <sub>&#64;temken</sub> | **54** | 24 | <sub>Aarhus, Denmark</sub> |
 | 800 | [Kim Pedersen](https://github.com/devindazzle) <sub>&#64;devindazzle</sub> | **54** | 7 | <sub>Denmark</sub> |
 | 801 | [Jonas Smedegaard](https://github.com/jonassmedegaard) <sub>&#64;jonassmedegaard</sub> | **54** | 0 | <sub>Mørkøv, Denmark</sub> |
 | 802 | [Ebbe Vang](https://github.com/EbbeVang) <sub>&#64;EbbeVang</sub> | **53** | 96 | <sub>Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,441 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/AlineHub-tech"><img src="https://avatars.githubusercontent.com/u/218368977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlineHub-tech"><b>Umugwaneza Aline</b></a><br><sub>&#64;AlineHub-tech · 530 followers</sub></td>
-<td align="right"><b>24,963</b></td>
+<td align="right"><b>24,960</b></td>
 <td align="right">24,911</td>
-<td align="right">40</td>
+<td align="right">37</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CREDO23"><b>Thierry CH.</b></a><br><sub>&#64;CREDO23 · 158 followers</sub></td>
+<td><a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CREDO23"><b>Thierry CH.</b></a><br><sub>&#64;CREDO23 · 159 followers</sub></td>
 <td align="right"><b>3,639</b></td>
 <td align="right">3,219</td>
 <td align="right">260</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/Alicade123"><img src="https://avatars.githubusercontent.com/u/137884599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alicade123"><b>Alicade Abiturije Dusabe</b></a><br><sub>&#64;Alicade123 · 31 followers</sub></td>
+<td><a href="https://github.com/Alicade123"><img src="https://avatars.githubusercontent.com/u/137884599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alicade123"><b>Alicade Abiturije Dusabe</b></a><br><sub>&#64;Alicade123 · 30 followers</sub></td>
 <td align="right"><b>1,840</b></td>
 <td align="right">1,198</td>
 <td align="right">290</td>
@@ -945,9 +945,9 @@
 | 109 | [Robert](https://github.com/NIRoberto) <sub>&#64;NIRoberto</sub> | **804** | 782 | 9 | 0 | 0 |
 | 110 | [Arnold Jabo Landry](https://github.com/jabo-arnold-landry) <sub>&#64;jabo-arnold-landry</sub> | **799** | 753 | 17 | 16 | 0 |
 | 111 | [MUGWANEZA MANZI Audace](https://github.com/MUGWANEZAMANZI) <sub>&#64;MUGWANEZAMANZI</sub> | **799** | 670 | 90 | 4 | 2 |
-| 112 | [NIYOMWUNGERI Josue](https://github.com/njosuedev) <sub>&#64;njosuedev</sub> | **796** | 790 | 2 | 0 | 0 |
-| 113 | [Sostene Bananayo](https://github.com/Bananayosostene) <sub>&#64;Bananayosostene</sub> | **795** | 613 | 173 | 3 | 0 |
-| 114 | [Alain Pacifique UWENAYO](https://github.com/uwenayoallain) <sub>&#64;uwenayoallain</sub> | **793** | 770 | 10 | 0 | 1 |
+| 112 | [Alain Pacifique UWENAYO](https://github.com/uwenayoallain) <sub>&#64;uwenayoallain</sub> | **797** | 772 | 10 | 0 | 2 |
+| 113 | [NIYOMWUNGERI Josue](https://github.com/njosuedev) <sub>&#64;njosuedev</sub> | **796** | 790 | 2 | 0 | 0 |
+| 114 | [Sostene Bananayo](https://github.com/Bananayosostene) <sub>&#64;Bananayosostene</sub> | **795** | 613 | 173 | 3 | 0 |
 | 115 | [Desire BIKORIMANA](https://github.com/Desire-2) <sub>&#64;Desire-2</sub> | **783** | 773 | 3 | 0 | 0 |
 | 116 | [Ange Uwizera](https://github.com/Ange290) <sub>&#64;Ange290</sub> | **782** | 767 | 7 | 0 | 0 |
 | 117 | [Izere Shema Leandre](https://github.com/leandre000) <sub>&#64;leandre000</sub> | **782** | 711 | 46 | 0 | 0 |
@@ -1518,11 +1518,11 @@
 | 666 | [Dieudonne DUSHIME](https://github.com/duxdudu) <sub>&#64;duxdudu</sub> | **91** | 67 | 1 | 0 | 0 |
 | 667 | [Elvis Guy Bakunzi](https://github.com/Elvis-Guy) <sub>&#64;Elvis-Guy</sub> | **90** | 87 | 2 | 0 | 0 |
 | 668 | [Iris Credot TETA](https://github.com/iris-credot) <sub>&#64;iris-credot</sub> | **90** | 86 | 0 | 0 | 0 |
-| 669 | [Moussa Mahamat Nassour](https://github.com/Moussassoss) <sub>&#64;Moussassoss</sub> | **90** | 82 | 3 | 0 | 0 |
-| 670 | [Mwambutsa Daryce](https://github.com/Mwambutsa05) <sub>&#64;Mwambutsa05</sub> | **90** | 68 | 16 | 0 | 0 |
-| 671 | [PNshimiyimana](https://github.com/Patricknshimiyimana) <sub>&#64;Patricknshimiyimana</sub> | **90** | 46 | 31 | 0 | 0 |
-| 672 | [Kellia Umuhire](https://github.com/kelliaUmuhire) <sub>&#64;kelliaUmuhire</sub> | **89** | 61 | 21 | 0 | 0 |
-| 673 | [Alpha Omondi Ogilo](https://github.com/API-Imperfect) <sub>&#64;API-Imperfect</sub> | **88** | 80 | 0 | 0 | 4 |
+| 669 | [Alpha Omondi Ogilo](https://github.com/API-Imperfect) <sub>&#64;API-Imperfect</sub> | **90** | 82 | 0 | 0 | 4 |
+| 670 | [Moussa Mahamat Nassour](https://github.com/Moussassoss) <sub>&#64;Moussassoss</sub> | **90** | 82 | 3 | 0 | 0 |
+| 671 | [Mwambutsa Daryce](https://github.com/Mwambutsa05) <sub>&#64;Mwambutsa05</sub> | **90** | 68 | 16 | 0 | 0 |
+| 672 | [PNshimiyimana](https://github.com/Patricknshimiyimana) <sub>&#64;Patricknshimiyimana</sub> | **90** | 46 | 31 | 0 | 0 |
+| 673 | [Kellia Umuhire](https://github.com/kelliaUmuhire) <sub>&#64;kelliaUmuhire</sub> | **89** | 61 | 21 | 0 | 0 |
 | 674 | [Elysee UDUKUNDA](https://github.com/UDUKUNDA) <sub>&#64;UDUKUNDA</sub> | **88** | 76 | 1 | 0 | 0 |
 | 675 | [Samuel NIYOMUHOZA](https://github.com/sammyniyo) <sub>&#64;sammyniyo</sub> | **88** | 73 | 7 | 0 | 0 |
 | 676 | [Vincent TWIZERE](https://github.com/Vincenttwiz12) <sub>&#64;Vincenttwiz12</sub> | **87** | 85 | 0 | 0 | 0 |

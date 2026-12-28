@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/abeldzan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abeldzan/harbor"><b>abeldzan/harbor</b></a><br><sub>Docker, Kubernetes, Linux and Windows 11 on your Mac, in one native app.</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">4</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/emmanuelchucks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emmanuelchucks/react-native-uber-clone"><b>emmanuelchucks/react-native-uber-clone</b></a><br><sub>Uber clone built with React Native, Expo</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">38</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/abeldzan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abeldzan/harbor"><b>abeldzan/harbor</b></a><br><sub>Docker, Kubernetes, Linux and Windows 11 on your Mac, in one native app.</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">4</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -740,7 +740,7 @@
 | No language detected | 8 | ████▋ | 892 | #21 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
 | Python | 7 | ████ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
 | Java | 7 | ████ | 828 | #15 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
-| C++ | 3 | █▊ | 417 | #18 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
+| C++ | 3 | █▊ | 418 | #18 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
 | Go | 3 | █▊ | 317 | #36 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
 | CSS | 3 | █▊ | 198 | #51 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | HTML | 2 | █▏ | 182 | #44 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |

@@ -388,16 +388,16 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/Munsa1"><img src="https://avatars.githubusercontent.com/u/81932478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Munsa1"><b>Munsa Mibenge</b></a><br><sub>&#64;Munsa1</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">78</td>
+<td><a href="https://github.com/Chizzoz"><img src="https://avatars.githubusercontent.com/u/17289498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chizzoz"><b>Chizzo Cheese</b></a><br><sub>&#64;Chizzoz</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">52</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Chizzoz"><img src="https://avatars.githubusercontent.com/u/17289498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chizzoz"><b>Chizzo Cheese</b></a><br><sub>&#64;Chizzoz</sub></td>
+<td><a href="https://github.com/Munsa1"><img src="https://avatars.githubusercontent.com/u/81932478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Munsa1"><b>Munsa Mibenge</b></a><br><sub>&#64;Munsa1</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">52</td>
+<td align="right">78</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>

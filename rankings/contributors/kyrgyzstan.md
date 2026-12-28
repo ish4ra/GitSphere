@@ -962,8 +962,8 @@
 | 126 | [Daniiar](https://github.com/danchopon) <sub>&#64;danchopon</sub> | **195** | 187 | 5 | 0 | 0 |
 | 127 | [Adilet Baktybekov](https://github.com/adiletbaktybekov) <sub>&#64;adiletbaktybekov</sub> | **193** | 188 | 2 | 0 | 0 |
 | 128 | [Zoxon](https://github.com/zoxon) <sub>&#64;zoxon</sub> | **193** | 180 | 1 | 0 | 3 |
-| 129 | [Алвина Токтосунова](https://github.com/alvina1104) <sub>&#64;alvina1104</sub> | **192** | 133 | 16 | 0 | 0 |
-| 130 | [Aman](https://github.com/nama31) <sub>&#64;nama31</sub> | **190** | 173 | 1 | 0 | 4 |
+| 129 | [Aman](https://github.com/nama31) <sub>&#64;nama31</sub> | **190** | 173 | 1 | 0 | 4 |
+| 130 | [Алвина Токтосунова](https://github.com/alvina1104) <sub>&#64;alvina1104</sub> | **190** | 131 | 16 | 0 | 0 |
 | 131 | [Artur Shaik](https://github.com/artur-shaik) <sub>&#64;artur-shaik</sub> | **189** | 186 | 1 | 0 | 0 |
 | 132 | [Abu](https://github.com/a6uxa4) <sub>&#64;a6uxa4</sub> | **188** | 180 | 0 | 0 | 0 |
 | 133 | [Mardon-programm](https://github.com/Mardon-programm) <sub>&#64;Mardon-programm</sub> | **187** | 167 | 3 | 0 | 3 |
@@ -983,11 +983,11 @@
 | 147 | [Abdulloh Sadirov](https://github.com/sadirov-dev) <sub>&#64;sadirov-dev</sub> | **172** | 150 | 0 | 0 | 0 |
 | 148 | [Zhoodarbeshim](https://github.com/Zhoodarbeshim312) <sub>&#64;Zhoodarbeshim312</sub> | **168** | 120 | 31 | 0 | 0 |
 | 149 | [Ermek Nakypov](https://github.com/ErmekNakypov) <sub>&#64;ErmekNakypov</sub> | **165** | 161 | 1 | 0 | 0 |
-| 150 | [Timmbaland](https://github.com/halzey-ilc) <sub>&#64;halzey-ilc</sub> | **164** | 141 | 6 | 0 | 0 |
-| 151 | [Akjol](https://github.com/Akjol06) <sub>&#64;Akjol06</sub> | **160** | 150 | 0 | 0 | 0 |
-| 152 | [Maksat Yuldashev](https://github.com/maksat-dev09) <sub>&#64;maksat-dev09</sub> | **158** | 110 | 0 | 0 | 0 |
-| 153 | [Manas Abdrasulov](https://github.com/BDex0tED) <sub>&#64;BDex0tED</sub> | **157** | 145 | 3 | 0 | 2 |
-| 154 | [EDZEN OICHIEV](https://github.com/edzen12) <sub>&#64;edzen12</sub> | **157** | 141 | 0 | 0 | 0 |
+| 150 | [EDZEN OICHIEV](https://github.com/edzen12) <sub>&#64;edzen12</sub> | **164** | 148 | 0 | 0 | 0 |
+| 151 | [Timmbaland](https://github.com/halzey-ilc) <sub>&#64;halzey-ilc</sub> | **164** | 141 | 6 | 0 | 0 |
+| 152 | [Akjol](https://github.com/Akjol06) <sub>&#64;Akjol06</sub> | **160** | 150 | 0 | 0 | 0 |
+| 153 | [Maksat Yuldashev](https://github.com/maksat-dev09) <sub>&#64;maksat-dev09</sub> | **158** | 110 | 0 | 0 | 0 |
+| 154 | [Manas Abdrasulov](https://github.com/BDex0tED) <sub>&#64;BDex0tED</sub> | **157** | 145 | 3 | 0 | 2 |
 | 155 | [Blake](https://github.com/Nekono3) <sub>&#64;Nekono3</sub> | **157** | 131 | 4 | 0 | 1 |
 | 156 | [Andrew Ivanov](https://github.com/F1ameX) <sub>&#64;F1ameX</sub> | **156** | 104 | 5 | 43 | 0 |
 | 157 | [Bond Vit](https://github.com/bondvit) <sub>&#64;bondvit</sub> | **155** | 89 | 2 | 0 | 0 |

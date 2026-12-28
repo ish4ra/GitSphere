@@ -682,44 +682,44 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/KrlitosForever"><img src="https://avatars.githubusercontent.com/u/7423579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrlitosForever"><b>Carlos Carrasco Varas</b></a><br><sub>&#64;KrlitosForever</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">24</td>
+<td><a href="https://github.com/fguinez"><img src="https://avatars.githubusercontent.com/u/26127246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fguinez"><b>Francisco Guíñez</b></a><br><sub>&#64;fguinez</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">41</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/KrlitosForever"><img src="https://avatars.githubusercontent.com/u/7423579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrlitosForever"><b>Carlos Carrasco Varas</b></a><br><sub>&#64;KrlitosForever</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">25</td>
+<td><sub>Chile</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/longemen3000"><img src="https://avatars.githubusercontent.com/u/38795484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longemen3000"><b>Andrés Riedemann</b></a><br><sub>&#64;longemen3000</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">118</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/MaxwelL0v0"><img src="https://avatars.githubusercontent.com/u/88790792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaxwelL0v0"><b>MaxwelL J.V.C.</b></a><br><sub>&#64;MaxwelL0v0</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">39</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/sebastiandres"><img src="https://avatars.githubusercontent.com/u/1276326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastiandres"><b>Sebastian Flores</b></a><br><sub>&#64;sebastiandres</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">101</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/ljavierrodriguez"><img src="https://avatars.githubusercontent.com/u/3824619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ljavierrodriguez"><b>Luis J. Rodriguez O.</b></a><br><sub>&#64;ljavierrodriguez</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">1,125</td>
-<td><sub>Santiago, Chile</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/highercomve"><img src="https://avatars.githubusercontent.com/u/1034621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/highercomve"><b>Sergio Marin</b></a><br><sub>&#64;highercomve</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">165</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 </tbody>
@@ -732,12 +732,12 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Javier G. Montoya S.](https://github.com/jgmontoya) <sub>&#64;jgmontoya</sub> | **153** | 57 | <sub>Chile</sub> |
-| 102 | [Francisco Guíñez](https://github.com/fguinez) <sub>&#64;fguinez</sub> | **153** | 41 | <sub>Chile</sub> |
+| 101 | [Sergio Marin](https://github.com/highercomve) <sub>&#64;highercomve</sub> | **153** | 165 | <sub>Santiago, Chile</sub> |
+| 102 | [Javier G. Montoya S.](https://github.com/jgmontoya) <sub>&#64;jgmontoya</sub> | **153** | 57 | <sub>Chile</sub> |
 | 103 | [Vay3t](https://github.com/vay3t) <sub>&#64;vay3t</sub> | **153** | 30 | <sub>Antártica</sub> |
 | 104 | [Pedro](https://github.com/Doc94) <sub>&#64;Doc94</sub> | **152** | 100 | <sub>Santiago, Chile</sub> |
-| 105 | [Ignacio Palma](https://github.com/IgnacioPalma) <sub>&#64;IgnacioPalma</sub> | **152** | 38 | <sub>Chile</sub> |
-| 106 | [Osman Cea](https://github.com/daslaf) <sub>&#64;daslaf</sub> | **152** | 34 | <sub>Santiago, Chile</sub> |
+| 105 | [Osman Cea](https://github.com/daslaf) <sub>&#64;daslaf</sub> | **152** | 34 | <sub>Santiago, Chile</sub> |
+| 106 | [Ignacio Palma](https://github.com/IgnacioPalma) <sub>&#64;IgnacioPalma</sub> | **151** | 38 | <sub>Chile</sub> |
 | 107 | [Yerko Palma](https://github.com/YerkoPalma) <sub>&#64;YerkoPalma</sub> | **150** | 117 | <sub>Chile</sub> |
 | 108 | [Felipe Bravo-Marquez](https://github.com/felipebravom) <sub>&#64;felipebravom</sub> | **149** | 23 | <sub>Santiago, Chile</sub> |
 | 109 | [Álvaro Somoza](https://github.com/asomoza) <sub>&#64;asomoza</sub> | **149** | 21 | <sub>Santiago, Chile.</sub> |

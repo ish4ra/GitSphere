@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><a href="https://github.com/SantiiRepair"><img src="https://avatars.githubusercontent.com/u/94815926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SantiiRepair"><b>Santiago Ramirez</b></a><br><sub>&#64;SantiiRepair</sub></td>
 <td align="right"><b>70</b></td>
-<td align="right">43</td>
+<td align="right">45</td>
 <td><sub>Merida, Venezuela</sub></td>
 </tr>
 <tr>
@@ -743,14 +743,14 @@
 | 109 | [Diego Diaz](https://github.com/sodomon2) <sub>&#64;sodomon2</sub> | **59** | 224 | <sub>Venezuela</sub> |
 | 110 | [Jose Santana](https://github.com/JoseS-Dev) <sub>&#64;JoseS-Dev</sub> | **59** | 37 | <sub>Venezuela,Valencia</sub> |
 | 111 | [Fulvio Farina Arboccò](https://github.com/play-station) <sub>&#64;play-station</sub> | **59** | 9 | <sub>Venezuela</sub> |
-| 112 | [Irio Gómez](https://github.com/iriojose) <sub>&#64;iriojose</sub> | **58** | 43 | <sub>Nueva esparta, Venezuela</sub> |
-| 113 | [Daniel Quiaro](https://github.com/Quiarom) <sub>&#64;Quiarom</sub> | **58** | 43 | <sub>Caracas, Venezuela</sub> |
-| 114 | [Abraham Perez](https://github.com/abraham-j-p-f) <sub>&#64;abraham-j-p-f</sub> | **58** | 9 | <sub>Venezuela</sub> |
-| 115 | [Julio Lugo](https://github.com/juliolugo96) <sub>&#64;juliolugo96</sub> | **57** | 40 | <sub>Mérida, Venezuela</sub> |
-| 116 | [MasDinerOnline](https://github.com/MasDinerOnline) <sub>&#64;MasDinerOnline</sub> | **57** | 2 | <sub>Venezuela</sub> |
-| 117 | [Gil Forcada Codinachs](https://github.com/gforcada) <sub>&#64;gforcada</sub> | **57** | 0 | <sub>Berlin / Barcelona</sub> |
-| 118 | [Argenis Osorio](https://github.com/argenisosorio) <sub>&#64;argenisosorio</sub> | **56** | 203 | <sub>Venezuela</sub> |
-| 119 | [Angel Orozco](https://github.com/orozCoding) <sub>&#64;orozCoding</sub> | **56** | 63 | <sub>Venezuela</sub> |
+| 112 | [Daniel Quiaro](https://github.com/Quiarom) <sub>&#64;Quiarom</sub> | **58** | 43 | <sub>Caracas, Venezuela</sub> |
+| 113 | [Abraham Perez](https://github.com/abraham-j-p-f) <sub>&#64;abraham-j-p-f</sub> | **58** | 9 | <sub>Venezuela</sub> |
+| 114 | [Julio Lugo](https://github.com/juliolugo96) <sub>&#64;juliolugo96</sub> | **57** | 40 | <sub>Mérida, Venezuela</sub> |
+| 115 | [MasDinerOnline](https://github.com/MasDinerOnline) <sub>&#64;MasDinerOnline</sub> | **57** | 2 | <sub>Venezuela</sub> |
+| 116 | [Gil Forcada Codinachs](https://github.com/gforcada) <sub>&#64;gforcada</sub> | **57** | 0 | <sub>Berlin / Barcelona</sub> |
+| 117 | [Argenis Osorio](https://github.com/argenisosorio) <sub>&#64;argenisosorio</sub> | **56** | 203 | <sub>Venezuela</sub> |
+| 118 | [Angel Orozco](https://github.com/orozCoding) <sub>&#64;orozCoding</sub> | **56** | 63 | <sub>Venezuela</sub> |
+| 119 | [Irio Gómez](https://github.com/iriojose) <sub>&#64;iriojose</sub> | **56** | 43 | <sub>Nueva esparta, Venezuela</sub> |
 | 120 | [Jose Alvarado](https://github.com/josealvaradoo) <sub>&#64;josealvaradoo</sub> | **55** | 68 | <sub>Venezuela</sub> |
 | 121 | [Jonathan Briceño](https://github.com/brimanz) <sub>&#64;brimanz</sub> | **55** | 58 | <sub>Trujillo, Venezuela</sub> |
 | 122 | [David Jaimes](https://github.com/henrzven) <sub>&#64;henrzven</sub> | **55** | 35 | <sub>Caracas, Venezuela</sub> |
@@ -1679,7 +1679,7 @@
 | Maracay | 5 | ▎ | #29 <a href="https://github.com/LuisAlejandro">&#64;LuisAlejandro</a> |
 | Merida | 4 | ▎ | #54 <a href="https://github.com/davidhdz">&#64;davidhdz</a> |
 | Táchira | 4 | ▎ | #72 <a href="https://github.com/edwinvrgs">&#64;edwinvrgs</a> |
-| Nueva Esparta | 4 | ▎ | #112 <a href="https://github.com/iriojose">&#64;iriojose</a> |
+| Nueva Esparta | 4 | ▎ | #119 <a href="https://github.com/iriojose">&#64;iriojose</a> |
 | Aragua | 4 | ▎ | #192 <a href="https://github.com/gabrielelpidio">&#64;gabrielelpidio</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

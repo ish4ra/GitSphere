@@ -6,9 +6,9 @@
 "terms": {"count":102,"fingerprint":"102:b30da6ce"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Canada","kind":"users","queue":[{"metric":[13,13],"created":["2007-10-01T00:00:00Z","2017-05-06T16:46:38Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[12,12],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-11T09:33:16.357Z","stats":{"splits":44,"leaves":42,"pages":357}},
+"active": {"term":"Canada","kind":"users","queue":[{"metric":[12,12],"created":["2017-05-06T16:46:39Z","2026-12-11T09:33:16Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[12,12],"created":["2007-10-01T00:00:00Z","2017-05-06T16:46:38Z"],"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-11T09:33:16.357Z","stats":{"splits":45,"leaves":43,"pages":362}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":401,"pages":357,"accounts":16650},
+"stats": {"requests":407,"pages":362,"accounts":16852},
 "updatedAt": "2026-12-11T09:33:16.357Z"
 }

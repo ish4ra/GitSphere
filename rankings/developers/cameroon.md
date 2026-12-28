@@ -774,17 +774,17 @@
 | 140 | [ngdream](https://github.com/ngdream) <sub>&#64;ngdream</sub> | **43** | 60 | <sub>Yaounde , Cameroon</sub> |
 | 141 | [loic NGOU](https://github.com/loicgeek) <sub>&#64;loicgeek</sub> | **42** | 118 | <sub>Douala,Cameroon</sub> |
 | 142 | [Yann Kamche](https://github.com/YannKamche) <sub>&#64;YannKamche</sub> | **42** | 84 | <sub>BUEA, CAMEROON</sub> |
-| 143 | [🅰️ Arolle Aguekeng](https://github.com/arolleaguekeng) <sub>&#64;arolleaguekeng</sub> | **42** | 61 | <sub>Douala</sub> |
-| 144 | [Malik Chu](https://github.com/Chu29) <sub>&#64;Chu29</sub> | **42** | 59 | <sub>Yaounde, Cameroon</sub> |
-| 145 | [Christian Romuald MOMO TONFACK](https://github.com/momo-87) <sub>&#64;momo-87</sub> | **42** | 55 | <sub>Cameroon - Yaounde</sub> |
-| 146 | [Yvan Brunel](https://github.com/YBTopaz8) <sub>&#64;YBTopaz8</sub> | **42** | 40 | <sub>Douala, Cameroon</sub> |
-| 147 | [ASONG JUNIOR](https://github.com/ajunior9) <sub>&#64;ajunior9</sub> | **42** | 21 | <sub>Yaoundé</sub> |
-| 148 | [Blaise Massa](https://github.com/massa-ngl) <sub>&#64;massa-ngl</sub> | **42** | 7 | <sub>Bamenda, Cameroon</sub> |
-| 149 | [WAFFO LELE ROSTAND](https://github.com/rosto-infinity) <sub>&#64;rosto-infinity</sub> | **41** | 381 | <sub>Cameroun</sub> |
-| 150 | [Rash](https://github.com/RashJrEdmund) <sub>&#64;RashJrEdmund</sub> | **41** | 97 | <sub>Yaounde, Cameroon</sub> |
-| 151 | [Chia Carlyle](https://github.com/carlylechia) <sub>&#64;carlylechia</sub> | **41** | 81 | <sub>Douala, Cameroon</sub> |
-| 152 | [mbongoelvis](https://github.com/mbongoelvis) <sub>&#64;mbongoelvis</sub> | **41** | 80 | <sub>cameroon</sub> |
-| 153 | [Yvan Julius KANA](https://github.com/Yvan2XEro) <sub>&#64;Yvan2XEro</sub> | **41** | 67 | <sub>Dschang, Cameroon</sub> |
+| 143 | [Yvan Julius KANA](https://github.com/Yvan2XEro) <sub>&#64;Yvan2XEro</sub> | **42** | 67 | <sub>Dschang, Cameroon</sub> |
+| 144 | [🅰️ Arolle Aguekeng](https://github.com/arolleaguekeng) <sub>&#64;arolleaguekeng</sub> | **42** | 61 | <sub>Douala</sub> |
+| 145 | [Malik Chu](https://github.com/Chu29) <sub>&#64;Chu29</sub> | **42** | 59 | <sub>Yaounde, Cameroon</sub> |
+| 146 | [Christian Romuald MOMO TONFACK](https://github.com/momo-87) <sub>&#64;momo-87</sub> | **42** | 55 | <sub>Cameroon - Yaounde</sub> |
+| 147 | [Yvan Brunel](https://github.com/YBTopaz8) <sub>&#64;YBTopaz8</sub> | **42** | 40 | <sub>Douala, Cameroon</sub> |
+| 148 | [ASONG JUNIOR](https://github.com/ajunior9) <sub>&#64;ajunior9</sub> | **42** | 21 | <sub>Yaoundé</sub> |
+| 149 | [Blaise Massa](https://github.com/massa-ngl) <sub>&#64;massa-ngl</sub> | **42** | 7 | <sub>Bamenda, Cameroon</sub> |
+| 150 | [WAFFO LELE ROSTAND](https://github.com/rosto-infinity) <sub>&#64;rosto-infinity</sub> | **41** | 381 | <sub>Cameroun</sub> |
+| 151 | [Rash](https://github.com/RashJrEdmund) <sub>&#64;RashJrEdmund</sub> | **41** | 97 | <sub>Yaounde, Cameroon</sub> |
+| 152 | [Chia Carlyle](https://github.com/carlylechia) <sub>&#64;carlylechia</sub> | **41** | 81 | <sub>Douala, Cameroon</sub> |
+| 153 | [mbongoelvis](https://github.com/mbongoelvis) <sub>&#64;mbongoelvis</sub> | **41** | 80 | <sub>cameroon</sub> |
 | 154 | [Daniel Kombou](https://github.com/Danielkombou) <sub>&#64;Danielkombou</sub> | **41** | 35 | <sub>Cameroon - Yaounde</sub> |
 | 155 | [Clément BOUNI](https://github.com/clementbouni-arch) <sub>&#64;clementbouni-arch</sub> | **41** | 14 | <sub>Yaounde, Cameroon</sub> |
 | 156 | [LYNK Lonko](https://github.com/lynklonko-creator) <sub>&#64;lynklonko-creator</sub> | **41** | 4 | <sub>Cameroun</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 27 of 115 in round 1.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 30 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/ethanpyth"><img src="https://avatars.githubusercontent.com/u/59839311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethanpyth"><b>Excellence KAWEJ</b></a><br><sub>&#64;ethanpyth</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">64</td>
+<td><sub>Lubumbashi</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/theblackman2"><img src="https://avatars.githubusercontent.com/u/104510010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theblackman2"><b>Pascal Kasonga</b></a><br><sub>&#64;theblackman2</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">62</td>
 <td><sub>Kinshasa, DRC</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/ethanpyth"><img src="https://avatars.githubusercontent.com/u/59839311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethanpyth"><b>Excellence KAWEJ</b></a><br><sub>&#64;ethanpyth</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">64</td>
-<td><sub>Lubumbashi</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

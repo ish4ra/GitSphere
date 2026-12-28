@@ -750,9 +750,9 @@
 | 116 | [Victor ZUGADI](https://github.com/bamatic) <sub>&#64;bamatic</sub> | **4** | 16 | <sub>Bamako</sub> |
 | 117 | [Seinkou](https://github.com/Seinkou) <sub>&#64;Seinkou</sub> | **4** | 16 | <sub>Bamako(Mali)</sub> |
 | 118 | [Lionel AZ](https://github.com/LeoAz) <sub>&#64;LeoAz</sub> | **4** | 15 | <sub>Bamako</sub> |
-| 119 | [Ahmadou Hama Toure](https://github.com/aht1212) <sub>&#64;aht1212</sub> | **4** | 13 | <sub>Bamako, Mali</sub> |
-| 120 | [dmaiga](https://github.com/djibrilmaiga) <sub>&#64;djibrilmaiga</sub> | **4** | 13 | <sub>Bamako</sub> |
-| 121 | [kalifa4y](https://github.com/kalifa4y) <sub>&#64;kalifa4y</sub> | **4** | 13 | <sub>Bamako, Mali</sub> |
+| 119 | [kalifa4y](https://github.com/kalifa4y) <sub>&#64;kalifa4y</sub> | **4** | 14 | <sub>Bamako, Mali</sub> |
+| 120 | [Ahmadou Hama Toure](https://github.com/aht1212) <sub>&#64;aht1212</sub> | **4** | 13 | <sub>Bamako, Mali</sub> |
+| 121 | [dmaiga](https://github.com/djibrilmaiga) <sub>&#64;djibrilmaiga</sub> | **4** | 13 | <sub>Bamako</sub> |
 | 122 | [Aboubacar Arouna BAGAYOKO](https://github.com/BAGA07) <sub>&#64;BAGA07</sub> | **4** | 12 | <sub>Bamako/Mali</sub> |
 | 123 | [mohamed-sanogo](https://github.com/mohamed-sanogo) <sub>&#64;mohamed-sanogo</sub> | **4** | 12 | <sub>Bamako, Mali</sub> |
 | 124 | [Hady Fofana](https://github.com/hedycarter) <sub>&#64;hedycarter</sub> | **4** | 11 | <sub>Mali</sub> |

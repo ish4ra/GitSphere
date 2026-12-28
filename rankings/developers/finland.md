@@ -869,7 +869,7 @@
 | 235 | [Asko Soukka](https://github.com/datakurre) <sub>&#64;datakurre</sub> | **161** | 306 | <sub>Jyväskylä, Finland</sub> |
 | 236 | [Bekir Kasan](https://github.com/Bskasan) <sub>&#64;Bskasan</sub> | **160** | 82 | <sub>Espoo, Finland</sub> |
 | 237 | [Alexander D. Kanevskiy](https://github.com/kad) <sub>&#64;kad</sub> | **159** | 89 | <sub>Finland, Espoo</sub> |
-| 238 | [Renato Mignone](https://github.com/RenatoMignone) <sub>&#64;RenatoMignone</sub> | **158** | 39 | <sub>Helsinki, Finland</sub> |
+| 238 | [Renato Mignone](https://github.com/RenatoMignone) <sub>&#64;RenatoMignone</sub> | **159** | 39 | <sub>Helsinki, Finland</sub> |
 | 239 | [Mohsen Esmaeili](https://github.com/m-esm) <sub>&#64;m-esm</sub> | **157** | 42 | <sub>Helsinki, Finland</sub> |
 | 240 | [Jussi Saurio](https://github.com/jussisaurio) <sub>&#64;jussisaurio</sub> | **156** | 71 | <sub>Helsinki</sub> |
 | 241 | [Erik Härkönen](https://github.com/harskish) <sub>&#64;harskish</sub> | **156** | 51 | <sub>Helsinki, Finland</sub> |
@@ -877,10 +877,10 @@
 | 243 | [Vesa Vänskä](https://github.com/vesan) <sub>&#64;vesan</sub> | **154** | 86 | <sub>Helsinki, Finland</sub> |
 | 244 | [Susi Lehtola](https://github.com/susilehtola) <sub>&#64;susilehtola</sub> | **154** | 83 | <sub>Helsinki, Finland</sub> |
 | 245 | [Valtteri Koskivuori](https://github.com/vkoskiv) <sub>&#64;vkoskiv</sub> | **154** | 62 | <sub>Helsinki, Finland</sub> |
-| 246 | [Andrei Rumak](https://github.com/andrumak) <sub>&#64;andrumak</sub> | **154** | 9 | <sub>Finland, Espoo</sub> |
-| 247 | [Mike Tatsky](https://github.com/MikeTatsky) <sub>&#64;MikeTatsky</sub> | **153** | 40 | <sub>Helsinki Area, Finland</sub> |
+| 246 | [Mike Tatsky](https://github.com/MikeTatsky) <sub>&#64;MikeTatsky</sub> | **154** | 40 | <sub>Helsinki Area, Finland</sub> |
+| 247 | [Andrei Rumak](https://github.com/andrumak) <sub>&#64;andrumak</sub> | **154** | 9 | <sub>Finland, Espoo</sub> |
 | 248 | [ShellTear](https://github.com/SheIITear) <sub>&#64;SheIITear</sub> | **150** | 24 | <sub>Finland</sub> |
-| 249 | [Oleksandr (Alex) Sosnovshchenko](https://github.com/alexsosn) <sub>&#64;alexsosn</sub> | **149** | 72 | <sub>Espoo, Finland</sub> |
+| 249 | [Oleksandr (Alex) Sosnovshchenko](https://github.com/alexsosn) <sub>&#64;alexsosn</sub> | **149** | 73 | <sub>Espoo, Finland</sub> |
 | 250 | [Jaakko Lukkari](https://github.com/orktes) <sub>&#64;orktes</sub> | **149** | 61 | <sub>Helsinki, Finland</sub> |
 
 </details>
@@ -1674,7 +1674,7 @@
 | Vantaa | 14 | ▎ | #57 <a href="https://github.com/bungle">&#64;bungle</a> |
 | Jyväskylä | 12 | ▎ | #80 <a href="https://github.com/PetteriAimonen">&#64;PetteriAimonen</a> |
 | Joensuu | 4 | ▏ | #533 <a href="https://github.com/sonsoleslp">&#64;sonsoleslp</a> |
-| Helsinki Area | 3 | ▏ | #247 <a href="https://github.com/MikeTatsky">&#64;MikeTatsky</a> |
+| Helsinki Area | 3 | ▏ | #246 <a href="https://github.com/MikeTatsky">&#64;MikeTatsky</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

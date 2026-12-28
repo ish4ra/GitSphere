@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/clevis"><b>nazarli-shabnam/clevis</b></a><br><sub>Self-hosted GitHub security dashboard — tracks org security checks (MFA, branch protection, scanning) with score trends…</sub></td>
 <td align="right"><b>145</b></td>
-<td align="right">156</td>
+<td align="right">155</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/valehdba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valehdba/pgclone"><b>valehdba/pgclone</b></a><br><sub>A PostgreSQL extension for cloning, masking, post cloning ckecking databases, schemas, tables, and functions between Po…</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">1</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/nihaddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nihaddev/nextjs-discord-auth"><b>nihaddev/nextjs-discord-auth</b></a><br><sub>Next.js and Tailwindcss Discord Oauth2 Example</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/TuralSuleymani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TuralSuleymani/Rovio.Matchmaking"><b>TuralSuleymani/Rovio.Matchmaking</b></a><br><sub>A production-shaped, DDD-inspired .NET service for multi-game queues (latency + wait-time matching). Built as a game-se…</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">4</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/ReadAble"><b>nazarli-shabnam/ReadAble</b></a><br><sub>Mobile assistive reading app that uses on-device OCR, summarization, and TTS to make printed text easier to read for pe…</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">23</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -738,9 +738,9 @@
 | TypeScript | 8 | ██▊ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
 | No language detected | 8 | ██▊ | 873 | #24 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
 | Dart | 8 | ██▊ | 817 | #20 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
-| JavaScript | 7 | ██▍ | 369 | #55 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
+| JavaScript | 6 | ██▏ | 325 | #55 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
 | Swift | 5 | █▊ | 431 | #37 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
-| C | 4 | █▍ | 287 | #39 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
+| C | 5 | █▊ | 333 | #39 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | Astro | 3 | █ | 1.8k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
 | Go | 3 | █ | 945 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | Kotlin | 3 | █ | 479 | #23 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
@@ -759,8 +759,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 44 stars; 150 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 45 stars; 150 attributed candidates are tracked.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

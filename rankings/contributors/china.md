@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/yegor256"><img src="https://avatars.githubusercontent.com/u/526301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yegor256"><b>Yegor Bugayenko</b></a><br><sub>&#64;yegor256 · 5,347 followers</sub></td>
+<td><a href="https://github.com/yegor256"><img src="https://avatars.githubusercontent.com/u/526301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yegor256"><b>Yegor Bugayenko</b></a><br><sub>&#64;yegor256 · 5,348 followers</sub></td>
 <td align="right"><b>55,664</b></td>
 <td align="right">39,362</td>
 <td align="right">3,939</td>
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/wizardforcel"><img src="https://avatars.githubusercontent.com/u/5080126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizardforcel"><b>布客飞龙</b></a><br><sub>&#64;wizardforcel · 10,434 followers</sub></td>
+<td><a href="https://github.com/wizardforcel"><img src="https://avatars.githubusercontent.com/u/5080126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizardforcel"><b>布客飞龙</b></a><br><sub>&#64;wizardforcel · 10,435 followers</sub></td>
 <td align="right"><b>50,654</b></td>
 <td align="right">50,524</td>
 <td align="right">5</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/SukkaW"><img src="https://avatars.githubusercontent.com/u/40715044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SukkaW"><b>Sukka</b></a><br><sub>&#64;SukkaW · 4,356 followers</sub></td>
+<td><a href="https://github.com/SukkaW"><img src="https://avatars.githubusercontent.com/u/40715044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SukkaW"><b>Sukka</b></a><br><sub>&#64;SukkaW · 4,358 followers</sub></td>
 <td align="right"><b>3,908</b></td>
 <td align="right">3,507</td>
 <td align="right">139</td>
@@ -1586,20 +1586,20 @@
 | 734 | [Nico](https://github.com/ainilili) <sub>&#64;ainilili</sub> | **23** | 17 | 2 | 3 | 0 |
 | 735 | [ganyao114](https://github.com/ganyao114) <sub>&#64;ganyao114</sub> | **23** | 16 | 1 | 0 | 0 |
 | 736 | [akl7777777](https://github.com/akl7777777) <sub>&#64;akl7777777</sub> | **22** | 16 | 0 | 0 | 0 |
-| 737 | [围巾哥萧尘](https://github.com/xiaochenwin) <sub>&#64;xiaochenwin</sub> | **22** | 0 | 0 | 0 | 0 |
-| 738 | [Razerdp](https://github.com/razerdp) <sub>&#64;razerdp</sub> | **21** | 20 | 0 | 0 | 0 |
-| 739 | [片刻](https://github.com/jiangzhonglian) <sub>&#64;jiangzhonglian</sub> | **21** | 18 | 0 | 0 | 0 |
-| 740 | [tylearymf](https://github.com/tylearymf) <sub>&#64;tylearymf</sub> | **21** | 15 | 1 | 0 | 0 |
-| 741 | [hacke2](https://github.com/hacke2) <sub>&#64;hacke2</sub> | **21** | 9 | 7 | 0 | 1 |
-| 742 | [Weixun Wang](https://github.com/wwxFromTju) <sub>&#64;wwxFromTju</sub> | **21** | 8 | 0 | 0 | 0 |
-| 743 | [Xu Tao](https://github.com/xtao) <sub>&#64;xtao</sub> | **20** | 19 | 0 | 0 | 0 |
-| 744 | [joyo](https://github.com/joyoyao) <sub>&#64;joyoyao</sub> | **20** | 16 | 0 | 0 | 3 |
-| 745 | [yinkaile](https://github.com/2youyou2) <sub>&#64;2youyou2</sub> | **20** | 13 | 2 | 0 | 0 |
-| 746 | [Banana Pi -BPI](https://github.com/BPI-SINOVOIP) <sub>&#64;BPI-SINOVOIP</sub> | **20** | 10 | 0 | 0 | 0 |
-| 747 | [贺佬湿](https://github.com/hemin1003) <sub>&#64;hemin1003</sub> | **20** | 7 | 0 | 0 | 0 |
-| 748 | [zboya](https://github.com/zboya) <sub>&#64;zboya</sub> | **20** | 5 | 1 | 0 | 1 |
-| 749 | [TaXueWWL](https://github.com/TaXueWWL) <sub>&#64;TaXueWWL</sub> | **20** | 3 | 0 | 0 | 0 |
-| 750 | [Chen Tong](https://github.com/Tong-Chen) <sub>&#64;Tong-Chen</sub> | **20** | 2 | 3 | 0 | 1 |
+| 737 | [Razerdp](https://github.com/razerdp) <sub>&#64;razerdp</sub> | **21** | 20 | 0 | 0 | 0 |
+| 738 | [片刻](https://github.com/jiangzhonglian) <sub>&#64;jiangzhonglian</sub> | **21** | 18 | 0 | 0 | 0 |
+| 739 | [tylearymf](https://github.com/tylearymf) <sub>&#64;tylearymf</sub> | **21** | 15 | 1 | 0 | 0 |
+| 740 | [hacke2](https://github.com/hacke2) <sub>&#64;hacke2</sub> | **21** | 9 | 7 | 0 | 1 |
+| 741 | [Weixun Wang](https://github.com/wwxFromTju) <sub>&#64;wwxFromTju</sub> | **21** | 8 | 0 | 0 | 0 |
+| 742 | [Xu Tao](https://github.com/xtao) <sub>&#64;xtao</sub> | **20** | 19 | 0 | 0 | 0 |
+| 743 | [joyo](https://github.com/joyoyao) <sub>&#64;joyoyao</sub> | **20** | 16 | 0 | 0 | 3 |
+| 744 | [yinkaile](https://github.com/2youyou2) <sub>&#64;2youyou2</sub> | **20** | 13 | 2 | 0 | 0 |
+| 745 | [Banana Pi -BPI](https://github.com/BPI-SINOVOIP) <sub>&#64;BPI-SINOVOIP</sub> | **20** | 10 | 0 | 0 | 0 |
+| 746 | [贺佬湿](https://github.com/hemin1003) <sub>&#64;hemin1003</sub> | **20** | 7 | 0 | 0 | 0 |
+| 747 | [zboya](https://github.com/zboya) <sub>&#64;zboya</sub> | **20** | 5 | 1 | 0 | 1 |
+| 748 | [TaXueWWL](https://github.com/TaXueWWL) <sub>&#64;TaXueWWL</sub> | **20** | 3 | 0 | 0 | 0 |
+| 749 | [Chen Tong](https://github.com/Tong-Chen) <sub>&#64;Tong-Chen</sub> | **20** | 2 | 3 | 0 | 1 |
+| 750 | [围巾哥萧尘](https://github.com/xiaochenwin) <sub>&#64;xiaochenwin</sub> | **20** | 0 | 0 | 0 | 0 |
 
 </details>
 

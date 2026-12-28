@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,438** developers ranked
+**250** countries and territories · **168,439** developers ranked
 
 <sub>🟢 162 published · 🟡 88 provisional</sub>
 
@@ -220,7 +220,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 43 | 🇯🇪 [Jersey](./jersey.md) | 🟢 726 | 3.4k | <sub>&#64;digitalbuddha · 790</sub> |
 | 44 | 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟢 291 | 1.3k | <sub>&#64;mrmotchy · 334</sub> |
 | 45 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟢 273 | 1.3k | <sub>&#64;miohtama · 572</sub> |
-| 46 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 135 | 1.3k | <sub>&#64;rahulwagh · 634</sub> |
+| 46 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 136 | 1.3k | <sub>&#64;rahulwagh · 634</sub> |
 | 47 | 🇬🇬 [Guernsey](./guernsey.md) | 🟢 153 | 1.0k | <sub>&#64;damieng · 776</sub> |
 | 48 | 🇲🇨 [Monaco](./monaco.md) | 🟢 394 | 972 | <sub>&#64;aplatoff · 131</sub> |
 | 49 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟢 135 | 690 | <sub>&#64;kruseio · 187</sub> |
@@ -327,7 +327,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 22 | 🇰🇮 [Kiribati](./kiribati.md) | 🟢 41 | 47 | <sub>&#64;Lambdius · 31</sub> |
 | 23 | 🇨🇰 [Cook Islands](./cook-islands.md) | 🟢 35 | 42 | <sub>&#64;cacamelio · 17</sub> |
 | 24 | 🇵🇼 [Palau](./palau.md) | 🟢 17 | 39 | <sub>&#64;nbaulesglobalsolutions · 23</sub> |
-| 25 | 🇦🇸 [American Samoa](./american-samoa.md) | 🟢 29 | 21 | <sub>&#64;Canonball90 · 11</sub> |
+| 25 | 🇦🇸 [American Samoa](./american-samoa.md) | 🟢 29 | 20 | <sub>&#64;Canonball90 · 11</sub> |
 | 26 | 🇵🇳 [Pitcairn Islands](./pitcairn-islands.md) | 🟢 16 | 15 | <sub>&#64;ghost0x02 · 6</sub> |
 | 27 | 🇼🇫 [Wallis &amp; Futuna](./wallis-futuna.md) | 🟢 9 | 13 | <sub>&#64;csaraiba · 8</sub> |
 | 28 | 🇳🇫 [Norfolk Island](./norfolk-island.md) | 🟢 6 | 6 | <sub>&#64;mark-ssd · 5</sub> |

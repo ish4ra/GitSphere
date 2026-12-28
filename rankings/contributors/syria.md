@@ -1180,9 +1180,9 @@
 | 336 | [ramiahmed68](https://github.com/Rami-Ahmed68) <sub>&#64;Rami-Ahmed68</sub> | **96** | 92 | 0 | 0 | 0 |
 | 337 | [Osama Bittar](https://github.com/bittarwork) <sub>&#64;bittarwork</sub> | **96** | 89 | 1 | 0 | 0 |
 | 338 | [Abdulaziz](https://github.com/azizbargoth) <sub>&#64;azizbargoth</sub> | **96** | 84 | 0 | 0 | 0 |
-| 339 | [Mohmed Yahia Almhdi](https://github.com/MohmedYahiaAlmhdi) <sub>&#64;MohmedYahiaAlmhdi</sub> | **96** | 70 | 10 | 0 | 1 |
-| 340 | [Ahmad Al-Habal](https://github.com/AhmadAl-Habal) <sub>&#64;AhmadAl-Habal</sub> | **95** | 93 | 0 | 0 | 0 |
-| 341 | [Yousef Sabbagh](https://github.com/yousefitesabbagh-ITE77) <sub>&#64;yousefitesabbagh-ITE77</sub> | **95** | 83 | 4 | 0 | 0 |
+| 339 | [Ahmad Al-Habal](https://github.com/AhmadAl-Habal) <sub>&#64;AhmadAl-Habal</sub> | **95** | 93 | 0 | 0 | 0 |
+| 340 | [Yousef Sabbagh](https://github.com/yousefitesabbagh-ITE77) <sub>&#64;yousefitesabbagh-ITE77</sub> | **95** | 83 | 4 | 0 | 0 |
+| 341 | [Mohmed Yahia Almhdi](https://github.com/MohmedYahiaAlmhdi) <sub>&#64;MohmedYahiaAlmhdi</sub> | **95** | 69 | 10 | 0 | 1 |
 | 342 | [Abdullah-Alhatem](https://github.com/Abdullah-Alhatem) <sub>&#64;Abdullah-Alhatem</sub> | **94** | 74 | 10 | 0 | 2 |
 | 343 | [Ayman Alkotyfan](https://github.com/AymanAlkotyfan99) <sub>&#64;AymanAlkotyfan99</sub> | **94** | 69 | 12 | 0 | 0 |
 | 344 | [Aya Ahmad Yassien](https://github.com/Aya-777) <sub>&#64;Aya-777</sub> | **94** | 48 | 41 | 0 | 0 |

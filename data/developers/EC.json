@@ -5,7 +5,7 @@
 "country": {"code":"EC","name":"Ecuador","slug":"ecuador"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":2317,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":117,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":2317,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":117,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjYxMTIxMTU4","login":"Darkmux","name":"Darkmux","url":"https://github.com/Darkmux","avatarUrl":"https://avatars.githubusercontent.com/u/61121158?s=80&v=4","followers":1550,"publicRepos":48,"location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjc4MjcwNA==","login":"mikehardy","name":"Mike Hardy","url":"https://github.com/mikehardy","avatarUrl":"https://avatars.githubusercontent.com/u/782704?s=80&v=4","followers":1278,"publicRepos":41,"location":"Cuenca, Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -859,7 +859,7 @@
   {"rank":850,"id":"MDQ6VXNlcjMzMTYzODAw","login":"vivz-dev","name":"Viviana Vera Falconí","url":"https://github.com/vivz-dev","avatarUrl":"https://avatars.githubusercontent.com/u/33163800?s=80&v=4","followers":9,"publicRepos":53,"location":"Guayaquil, Guayas, Ecuador.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":851,"id":"U_kgDOBXmbNQ","login":"DashCode47","name":"David Lozada","url":"https://github.com/DashCode47","avatarUrl":"https://avatars.githubusercontent.com/u/91855669?s=80&v=4","followers":9,"publicRepos":48,"location":"Quito-Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
   {"rank":852,"id":"MDQ6VXNlcjIzNDkxMDky","login":"JosueOb","name":"Josué Cando","url":"https://github.com/JosueOb","avatarUrl":"https://avatars.githubusercontent.com/u/23491092?s=80&v=4","followers":9,"publicRepos":48,"location":"Ecuador - Quito","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
-  {"rank":853,"id":"U_kgDOBg4tuw","login":"LuisCoralesM","name":"Luis Corales","url":"https://github.com/LuisCoralesM","avatarUrl":"https://avatars.githubusercontent.com/u/101592507?s=80&v=4","followers":9,"publicRepos":44,"location":"Quito, Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
+  {"rank":853,"id":"U_kgDOBg4tuw","login":"LuisCoralesM","name":"Luis Corales","url":"https://github.com/LuisCoralesM","avatarUrl":"https://avatars.githubusercontent.com/u/101592507?s=80&v=4","followers":9,"publicRepos":44,"location":"Quito, Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":854,"id":"MDQ6VXNlcjQ1MTEyNzI=","login":"damendieta","name":"Daniel M.","url":"https://github.com/damendieta","avatarUrl":"https://avatars.githubusercontent.com/u/4511272?s=80&v=4","followers":9,"publicRepos":43,"location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":855,"id":"U_kgDOBlP5Gw","login":"Alexander-Luna","name":"Alexander Luna","url":"https://github.com/Alexander-Luna","avatarUrl":"https://avatars.githubusercontent.com/u/106166555?s=80&v=4","followers":9,"publicRepos":42,"location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":856,"id":"MDQ6VXNlcjgxMjczMjYz","login":"jfariasro","name":"José Farias","url":"https://github.com/jfariasro","avatarUrl":"https://avatars.githubusercontent.com/u/81273263?s=80&v=4","followers":9,"publicRepos":41,"location":"Ecuador - Milagro","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQzMDkwMTk=","login":"RafaPolit","name":"Rafael Pólit","url":"https://github.com/RafaPolit","avatarUrl":"https://avatars.githubusercontent.com/u/4309019?s=80&v=4","followers":8,"publicRepos":33,"location":"Quito, Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":1000,"id":"MDQ6VXNlcjY2ODg0MjE5","login":"xavii07","name":"Xavier Gaspata","url":"https://github.com/xavii07","avatarUrl":"https://avatars.githubusercontent.com/u/66884219?s=80&v=4","followers":8,"publicRepos":33,"location":"Ecuador-Quito","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "ce9c26ed2b0bb338",
-"updatedAt": "2026-12-28T19:56:19.193Z",
-"verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T19:56:19.193Z"
+"contentHash": "dcca5ecbc330b613",
+"updatedAt": "2026-12-28T20:41:11.087Z",
+"verifiedOn": "2026-12-22",
+"generatedAt": "2026-12-28T20:41:11.087Z"
 }

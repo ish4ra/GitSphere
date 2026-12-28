@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/wilburhimself"><img src="https://avatars.githubusercontent.com/u/8761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilburhimself"><b>Wilbur Suero</b></a><br><sub>&#64;wilburhimself</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">72</td>
-<td><sub>Santo Domingo, Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/itsalb3rt"><img src="https://avatars.githubusercontent.com/u/35310226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsalb3rt"><b>Albert E. Hidalgo Taveras</b></a><br><sub>&#64;itsalb3rt</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">75</td>
 <td><sub>Santiago,Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/wilburhimself"><img src="https://avatars.githubusercontent.com/u/8761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilburhimself"><b>Wilbur Suero</b></a><br><sub>&#64;wilburhimself</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">72</td>
+<td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Santo Domingo | 152 | ████████ | #4 <a href="https://github.com/sgermosen">&#64;sgermosen</a> |
 | República Dominicana | 47 | ██▌ | #2 <a href="https://github.com/gavilanch">&#64;gavilanch</a> |
-| Santiago | 26 | █▍ | #21 <a href="https://github.com/itsalb3rt">&#64;itsalb3rt</a> |
+| Santiago | 26 | █▍ | #20 <a href="https://github.com/itsalb3rt">&#64;itsalb3rt</a> |
 | Santiago de los Caballeros | 18 | █ | #47 <a href="https://github.com/felixalguzman">&#64;felixalguzman</a> |
 | La Vega | 8 | ▍ | #284 <a href="https://github.com/mjimenez07">&#64;mjimenez07</a> |
 | Dominican Republic 🇩🇴 | 3 | ▏ | #83 <a href="https://github.com/Seventty">&#64;Seventty</a> |
@@ -1686,7 +1686,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,039 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 106 of 134 in round 1.
+- **Location discovery:** term 109 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
