@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>904</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;127k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>904</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;129k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MK.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,10 +27,10 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Delemangi"><img src="https://avatars.githubusercontent.com/u/64418237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Delemangi"><b>Stefan Milev</b></a><br><sub>&#64;Delemangi · 94 followers</sub></td>
-<td align="right"><b>6,451</b></td>
-<td align="right">5,306</td>
-<td align="right">1,112</td>
-<td align="right">17</td>
+<td align="right"><b>7,835</b></td>
+<td align="right">6,050</td>
+<td align="right">1,750</td>
+<td align="right">18</td>
 <td align="right">3</td>
 </tr>
 <tr>
@@ -206,21 +206,21 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/EienMosu"><img src="https://avatars.githubusercontent.com/u/82905592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EienMosu"><b>Ozkan Selcuk</b></a><br><sub>&#64;EienMosu · 73 followers</sub></td>
+<td align="right"><b>1,197</b></td>
+<td align="right">1,178</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/dejanciev-dev"><img src="https://avatars.githubusercontent.com/u/8184978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dejanciev-dev"><b>Dejan Ciev</b></a><br><sub>&#64;dejanciev-dev · 77 followers</sub></td>
 <td align="right"><b>1,177</b></td>
 <td align="right">1,027</td>
 <td align="right">147</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/EienMosu"><img src="https://avatars.githubusercontent.com/u/82905592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EienMosu"><b>Ozkan Selcuk</b></a><br><sub>&#64;EienMosu · 73 followers</sub></td>
-<td align="right"><b>1,170</b></td>
-<td align="right">1,151</td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -1772,7 +1772,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Stefan Milev](https://github.com/Delemangi) <sub>&#64;Delemangi</sub> | **1,112** | #1 |
+| 🥇 | [Stefan Milev](https://github.com/Delemangi) <sub>&#64;Delemangi</sub> | **1,750** | #1 |
 | 🥈 | [Oliver Lazoroski](https://github.com/oliverlaz) <sub>&#64;oliverlaz</sub> | **670** | #8 |
 | 🥉 | [Darko Poposki](https://github.com/dpoposki) <sub>&#64;dpoposki</sub> | **641** | #6 |
 | 4 | [Stefan Toskovski](https://github.com/stevetosak) <sub>&#64;stevetosak</sub> | **593** | #2 |
@@ -1828,7 +1828,7 @@
 - **Measured:** 1,300 of 2,314 discovered developers (1,014 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 82 of 142 in round 1.
+- **Location discovery:** term 85 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/cuza"><img src="https://avatars.githubusercontent.com/u/10126324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuza"><b>Dave Cuza</b></a><br><sub>&#64;cuza</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">101</td>
+<td align="right">100</td>
 <td><sub>Varadero, Cuba</sub></td>
 </tr>
 <tr>

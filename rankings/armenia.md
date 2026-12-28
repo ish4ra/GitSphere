@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/rasjonell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasjonell/dashbrew"><b>rasjonell/dashbrew</b></a><br><sub>TUI dashboard builder that lets you visualize data from scripts and APIs right in your console</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">8</td>
 <td>Go</td>
 </tr>

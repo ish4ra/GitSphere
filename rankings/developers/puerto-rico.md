@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/adamb"><img src="https://avatars.githubusercontent.com/u/4441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamb"><b>Adam Beguelin</b></a><br><sub>&#64;adamb</sub></td>
 <td align="right"><b>68</b></td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
@@ -1119,7 +1119,7 @@
 | 477 | [OptimuzPR](https://github.com/OptimuzPR) <sub>&#64;OptimuzPR</sub> | **5** | 0 | <sub>Puerto Rico</sub> |
 | 478 | [polynektar](https://github.com/YaketyJoe) <sub>&#64;YaketyJoe</sub> | **5** | 0 | <sub>Puerto Rico</sub> |
 | 479 | [Rojo](https://github.com/rojolang) <sub>&#64;rojolang</sub> | **4** | 93 | <sub>Puerto Rico</sub> |
-| 480 | [Jaime Vélez](https://github.com/Sacarianos) <sub>&#64;Sacarianos</sub> | **4** | 79 | <sub>Puerto Rico</sub> |
+| 480 | [Jaime Vélez](https://github.com/Sacarianos) <sub>&#64;Sacarianos</sub> | **4** | 80 | <sub>Puerto Rico</sub> |
 | 481 | [Armando Jimenez](https://github.com/armandojimenez) <sub>&#64;armandojimenez</sub> | **4** | 68 | <sub>Puerto Rico</sub> |
 | 482 | [Yadier Gonzalez](https://github.com/Yadier01) <sub>&#64;Yadier01</sub> | **4** | 55 | <sub>Puerto Rico</sub> |
 | 483 | [Jean Carlo Semprit Rodriguez](https://github.com/sempjc) <sub>&#64;sempjc</sub> | **4** | 38 | <sub>Puerto Rico</sub> |

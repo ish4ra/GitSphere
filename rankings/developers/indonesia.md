@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/sandhikagalih"><img src="https://avatars.githubusercontent.com/u/2681894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandhikagalih"><b>Sandhika Galih</b></a><br><sub>&#64;sandhikagalih</sub></td>
-<td align="right"><b>18,750</b></td>
+<td align="right"><b>18,751</b></td>
 <td align="right">109</td>
 <td><sub>Indonesia</sub></td>
 </tr>
@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><a href="https://github.com/naufaldi"><img src="https://avatars.githubusercontent.com/u/13159420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naufaldi"><b>Naufaldi</b></a><br><sub>&#64;naufaldi</sub></td>
 <td align="right"><b>643</b></td>
-<td align="right">396</td>
+<td align="right">397</td>
 <td><sub>Jakarta, Indonesia</sub></td>
 </tr>
 <tr>
@@ -1565,14 +1565,14 @@
 | 907 | [Fuadit Muhammad](https://github.com/fuaditrockz) <sub>&#64;fuaditrockz</sub> | **129** | 47 | <sub>Jakarta, Indonesia</sub> |
 | 908 | [Achmad Royhan Kamil](https://github.com/royhankamil) <sub>&#64;royhankamil</sub> | **129** | 30 | <sub>Indonesia</sub> |
 | 909 | [&#39;/Mine7](https://github.com/InMyMine7) <sub>&#64;InMyMine7</sub> | **129** | 19 | <sub>Bandar Lampung, Indonesia</sub> |
-| 910 | [barunag](https://github.com/barunag) <sub>&#64;barunag</sub> | **129** | 1 | <sub>Indonesia</sub> |
-| 911 | [Reza Nurfachmi](https://github.com/AaEzha) <sub>&#64;AaEzha</sub> | **128** | 172 | <sub>Tangerang, Banten</sub> |
-| 912 | [Zaki Nadhif](https://github.com/zakinadhif) <sub>&#64;zakinadhif</sub> | **128** | 78 | <sub>Java, Indonesia</sub> |
-| 913 | [Martin Krisnanto Putra](https://github.com/GrygrFlzr) <sub>&#64;GrygrFlzr</sub> | **128** | 59 | <sub>Jakarta</sub> |
-| 914 | [wuriyanto](https://github.com/wuriyanto48) <sub>&#64;wuriyanto48</sub> | **128** | 45 | <sub>Central Java, Indonesia</sub> |
-| 915 | [Blockchain &amp; Fullstack Dev](https://github.com/ultidevades) <sub>&#64;ultidevades</sub> | **128** | 34 | <sub>Surabaya</sub> |
-| 916 | [Rizky Irswanda Ramadhana](https://github.com/NotHydra) <sub>&#64;NotHydra</sub> | **128** | 32 | <sub>Balikpapan, Indonesia</sub> |
-| 917 | [Intelligence Cyber Community](https://github.com/IccTeam) <sub>&#64;IccTeam</sub> | **128** | 8 | <sub>Indonesia</sub> |
+| 910 | [Intelligence Cyber Community](https://github.com/IccTeam) <sub>&#64;IccTeam</sub> | **129** | 8 | <sub>Indonesia</sub> |
+| 911 | [barunag](https://github.com/barunag) <sub>&#64;barunag</sub> | **129** | 1 | <sub>Indonesia</sub> |
+| 912 | [Reza Nurfachmi](https://github.com/AaEzha) <sub>&#64;AaEzha</sub> | **128** | 172 | <sub>Tangerang, Banten</sub> |
+| 913 | [Zaki Nadhif](https://github.com/zakinadhif) <sub>&#64;zakinadhif</sub> | **128** | 78 | <sub>Java, Indonesia</sub> |
+| 914 | [Martin Krisnanto Putra](https://github.com/GrygrFlzr) <sub>&#64;GrygrFlzr</sub> | **128** | 59 | <sub>Jakarta</sub> |
+| 915 | [wuriyanto](https://github.com/wuriyanto48) <sub>&#64;wuriyanto48</sub> | **128** | 45 | <sub>Central Java, Indonesia</sub> |
+| 916 | [Blockchain &amp; Fullstack Dev](https://github.com/ultidevades) <sub>&#64;ultidevades</sub> | **128** | 34 | <sub>Surabaya</sub> |
+| 917 | [Rizky Irswanda Ramadhana](https://github.com/NotHydra) <sub>&#64;NotHydra</sub> | **128** | 32 | <sub>Balikpapan, Indonesia</sub> |
 | 918 | [Manda Putra](https://github.com/mandaputtra) <sub>&#64;mandaputtra</sub> | **127** | 125 | <sub>Yogyakarta, Indonesia</sub> |
 | 919 | [Wildan Assyidiq](https://github.com/siabang35) <sub>&#64;siabang35</sub> | **127** | 99 | <sub>Yogyakarta, Indonesia</sub> |
 | 920 | [Riandy Rahman Nugraha](https://github.com/riandyrn) <sub>&#64;riandyrn</sub> | **127** | 95 | <sub>Indonesia</sub> |

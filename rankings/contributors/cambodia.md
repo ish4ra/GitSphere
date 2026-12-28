@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/tochratana"><img src="https://avatars.githubusercontent.com/u/159990218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tochratana"><b>Toch Ratana</b></a><br><sub>&#64;tochratana · 108 followers</sub></td>
+<td><a href="https://github.com/tochratana"><img src="https://avatars.githubusercontent.com/u/159990218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tochratana"><b>Toch Ratana</b></a><br><sub>&#64;tochratana · 105 followers</sub></td>
 <td align="right"><b>943</b></td>
 <td align="right">898</td>
 <td align="right">7</td>
@@ -998,9 +998,9 @@
 | 162 | [Vannet Nang](https://github.com/VannetNang) <sub>&#64;VannetNang</sub> | **485** | 432 | 41 | 0 | 4 |
 | 163 | [Chandarith Chea](https://github.com/chandarith-chea) <sub>&#64;chandarith-chea</sub> | **481** | 396 | 82 | 1 | 1 |
 | 164 | [Chhay Davin](https://github.com/arthur-davin-dev) <sub>&#64;arthur-davin-dev</sub> | **476** | 422 | 1 | 0 | 0 |
-| 165 | [Hang Sopheak](https://github.com/hangsopheak) <sub>&#64;hangsopheak</sub> | **463** | 445 | 2 | 1 | 1 |
-| 166 | [Seng Lyhour](https://github.com/1yhour) <sub>&#64;1yhour</sub> | **463** | 390 | 31 | 0 | 1 |
-| 167 | [KAY KEO](https://github.com/keoKAY) <sub>&#64;keoKAY</sub> | **459** | 411 | 6 | 6 | 0 |
+| 165 | [KAY KEO](https://github.com/keoKAY) <sub>&#64;keoKAY</sub> | **464** | 415 | 6 | 6 | 0 |
+| 166 | [Hang Sopheak](https://github.com/hangsopheak) <sub>&#64;hangsopheak</sub> | **463** | 445 | 2 | 1 | 1 |
+| 167 | [Seng Lyhour](https://github.com/1yhour) <sub>&#64;1yhour</sub> | **463** | 390 | 31 | 0 | 1 |
 | 168 | [Nel Sokchhunly](https://github.com/Nel-sokchhunly) <sub>&#64;Nel-sokchhunly</sub> | **458** | 277 | 93 | 0 | 81 |
 | 169 | [Dorayaki](https://github.com/Ngovkimyou) <sub>&#64;Ngovkimyou</sub> | **456** | 261 | 90 | 3 | 92 |
 | 170 | [Ong Endy](https://github.com/Endy0611) <sub>&#64;Endy0611</sub> | **454** | 362 | 25 | 0 | 0 |
@@ -1066,7 +1066,7 @@
 | 230 | [Sethar TyKun](https://github.com/SetharTyKun) <sub>&#64;SetharTyKun</sub> | **326** | 240 | 68 | 0 | 0 |
 | 231 | [អ៊ុំ លីរិទ្ធិរាជ](https://github.com/UmLyrithyreach) <sub>&#64;UmLyrithyreach</sub> | **323** | 237 | 58 | 1 | 0 |
 | 232 | [Sopen](https://github.com/sopenlaz0) <sub>&#64;sopenlaz0</sub> | **323** | 175 | 33 | 1 | 86 |
-| 233 | [Mengsreang Chhoeung](https://github.com/Mengsreang-Chhoeung) <sub>&#64;Mengsreang-Chhoeung</sub> | **322** | 184 | 67 | 11 | 45 |
+| 233 | [Mengsreang Chhoeung](https://github.com/Mengsreang-Chhoeung) <sub>&#64;Mengsreang-Chhoeung</sub> | **322** | 183 | 67 | 13 | 45 |
 | 234 | [SOEUK BONDOL](https://github.com/SoeukBondol-ai) <sub>&#64;SoeukBondol-ai</sub> | **320** | 214 | 65 | 0 | 21 |
 | 235 | [Sothearith Kim](https://github.com/sothearith-kim) <sub>&#64;sothearith-kim</sub> | **319** | 285 | 13 | 1 | 0 |
 | 236 | [Bun Raksa](https://github.com/raksabun2006) <sub>&#64;raksabun2006</sub> | **319** | 278 | 1 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,378 of 2,500 discovered developers (1,122 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 33 of 174 in round 2.
+- **Location discovery:** term 36 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,9 +6,9 @@
 "terms": {"count":135,"fingerprint":"135:1400dde9"},
 "termIndex": 26,
 "specIndex": 0,
-"active": {"term":"Kaunas","kind":"users","queue":[{"metric":[12,23],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T01:04:05.251Z","stats":{"splits":23,"leaves":22,"pages":23}},
+"active": {"term":"Kaunas","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T01:04:05.251Z","stats":{"splits":25,"leaves":24,"pages":27}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":412,"pages":329,"accounts":10575},
+"stats": {"requests":418,"pages":333,"accounts":10689},
 "updatedAt": "2026-12-26T01:04:05.251Z"
 }

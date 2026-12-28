@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/syvixor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syvixor/skills-icons"><b>syvixor/skills-icons</b></a><br><sub>showcase skills in projects or profiles effortlessly.</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">45</td>
 <td>TypeScript</td>
 </tr>
@@ -293,7 +293,7 @@
 <td><img src="https://github.com/ayadseghairi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayadseghairi/tornet"><b>ayadseghairi/tornet</b></a><br><sub>TorNet is a Python package that automates IP address changes using Tor. It is a top tool for securing your networks by…</sub></td>
 <td align="right"><b>289</b></td>
 <td align="right">44</td>
-<td>HTML</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -728,17 +728,17 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by Python (27 repositories)</summary>
+<summary><b>23 languages</b> — led by Python (28 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 27 | ████████ | 22k | #1 <a href="https://github.com/Manisso/fsociety">Manisso/fsociety</a> |
-| TypeScript | 12 | ███▌ | 8.7k | #3 <a href="https://github.com/Younesfdj/gitfut">Younesfdj/gitfut</a> |
-| No language detected | 7 | ██▏ | 3.6k | #8 <a href="https://github.com/h4x0r-dz/Leaked-Credentials">h4x0r-dz/Leaked-Credentials</a> |
-| Dart | 7 | ██▏ | 2.0k | #10 <a href="https://github.com/aissat/easy_localization">aissat/easy&#95;localization</a> |
+| Python | 28 | ████████ | 22k | #1 <a href="https://github.com/Manisso/fsociety">Manisso/fsociety</a> |
+| TypeScript | 12 | ███▍ | 8.7k | #3 <a href="https://github.com/Younesfdj/gitfut">Younesfdj/gitfut</a> |
+| No language detected | 7 | ██ | 3.6k | #8 <a href="https://github.com/h4x0r-dz/Leaked-Credentials">h4x0r-dz/Leaked-Credentials</a> |
+| Dart | 7 | ██ | 2.0k | #10 <a href="https://github.com/aissat/easy_localization">aissat/easy&#95;localization</a> |
 | Kotlin | 6 | █▊ | 2.9k | #6 <a href="https://github.com/abdallahmehiz/mpvKt">abdallahmehiz/mpvKt</a> |
-| HTML | 6 | █▊ | 2.0k | #11 <a href="https://github.com/azouaoui-med/pro-sidebar-template">azouaoui-med/pro-sidebar-template</a> |
-| JavaScript | 5 | █▌ | 1.1k | #32 <a href="https://github.com/samirdjelal/mail-dev">samirdjelal/mail-dev</a> |
+| HTML | 5 | █▍ | 1.7k | #11 <a href="https://github.com/azouaoui-med/pro-sidebar-template">azouaoui-med/pro-sidebar-template</a> |
+| JavaScript | 5 | █▍ | 1.1k | #32 <a href="https://github.com/samirdjelal/mail-dev">samirdjelal/mail-dev</a> |
 | Shell | 4 | █▏ | 1.8k | #9 <a href="https://github.com/M4sc3r4n0/Evil-Droid">M4sc3r4n0/Evil-Droid</a> |
 | PHP | 4 | █▏ | 612 | #45 <a href="https://github.com/kossa/laradminator">kossa/laradminator</a> |
 | Go | 3 | ▉ | 982 | #25 <a href="https://github.com/mustafachyi/NordVPN-WireGuard-Config-Generator">mustafachyi/NordVPN-WireGuard-Config-Ge…</a> |

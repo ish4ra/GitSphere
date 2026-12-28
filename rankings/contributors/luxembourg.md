@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/iglocska"><img src="https://avatars.githubusercontent.com/u/3668672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iglocska"><b>Andras Iklody</b></a><br><sub>&#64;iglocska · 232 followers</sub></td>
-<td align="right"><b>2,922</b></td>
-<td align="right">2,897</td>
+<td align="right"><b>3,000</b></td>
+<td align="right">2,975</td>
 <td align="right">10</td>
 <td align="right">3</td>
 <td align="right">9</td>
@@ -961,11 +961,11 @@
 | 125 | [Fakher H.](https://github.com/Devary) <sub>&#64;Devary</sub> | **453** | 405 | 34 | 0 | 3 |
 | 126 | [Ümit Kaan Usta](https://github.com/umitkaanusta) <sub>&#64;umitkaanusta</sub> | **440** | 371 | 58 | 0 | 10 |
 | 127 | [Pierre Talbot](https://github.com/ptal) <sub>&#64;ptal</sub> | **439** | 385 | 40 | 6 | 0 |
-| 128 | [Lyahn HUANG](https://github.com/Lyahn-Huang) <sub>&#64;Lyahn-Huang</sub> | **434** | 431 | 0 | 0 | 0 |
-| 129 | [Luis Filipe](https://github.com/LuisFilipePires) <sub>&#64;LuisFilipePires</sub> | **426** | 412 | 2 | 2 | 0 |
-| 130 | [Sergii Gulenok](https://github.com/ashenwolf) <sub>&#64;ashenwolf</sub> | **421** | 401 | 11 | 1 | 0 |
-| 131 | [aryobarzan](https://github.com/aryobarzan) <sub>&#64;aryobarzan</sub> | **419** | 411 | 0 | 0 | 0 |
-| 132 | [Ali Tourani](https://github.com/alitourani) <sub>&#64;alitourani</sub> | **415** | 397 | 3 | 7 | 0 |
+| 128 | [Ali Tourani](https://github.com/alitourani) <sub>&#64;alitourani</sub> | **437** | 415 | 5 | 7 | 1 |
+| 129 | [Lyahn HUANG](https://github.com/Lyahn-Huang) <sub>&#64;Lyahn-Huang</sub> | **434** | 431 | 0 | 0 | 0 |
+| 130 | [Luis Filipe](https://github.com/LuisFilipePires) <sub>&#64;LuisFilipePires</sub> | **426** | 412 | 2 | 2 | 0 |
+| 131 | [Sergii Gulenok](https://github.com/ashenwolf) <sub>&#64;ashenwolf</sub> | **421** | 401 | 11 | 1 | 0 |
+| 132 | [aryobarzan](https://github.com/aryobarzan) <sub>&#64;aryobarzan</sub> | **419** | 411 | 0 | 0 | 0 |
 | 133 | [Marcos Vinicius Thibes Kemer](https://github.com/mircothibes) <sub>&#64;mircothibes</sub> | **412** | 409 | 2 | 0 | 0 |
 | 134 | [Mészáros Mátyás](https://github.com/mmatyi) <sub>&#64;mmatyi</sub> | **411** | 402 | 7 | 0 | 0 |
 | 135 | [Martin Nicholson](https://github.com/oatymart) <sub>&#64;oatymart</sub> | **398** | 257 | 56 | 81 | 4 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,322 of 1,718 discovered developers (396 awaiting measurement).
+- **Measured:** 1,321 of 1,718 discovered developers (397 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 105 of 144 in round 1.
+- **Location discovery:** term 108 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,403** developers ranked
+**250** countries and territories · **168,408** developers ranked
 
 <sub>🟢 159 published · 🟡 91 provisional</sub>
 
@@ -75,7 +75,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 22 | 🇲🇿 [Mozambique](./mozambique.md) | 🟢 1,000 | 8.3k | <sub>&#64;DandelionSprout · 459</sub> |
 | 23 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟢 1,000 | 7.9k | <sub>&#64;Mardo-k12 · 697</sub> |
 | 24 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟢 443 | 7.2k | <sub>&#64;Shipow · 899</sub> |
-| 25 | 🇲🇺 [Mauritius](./mauritius.md) | 🟢 1,000 | 6.8k | <sub>&#64;Abdur-rahmaanJ · 729</sub> |
+| 25 | 🇲🇺 [Mauritius](./mauritius.md) | 🟢 1,000 | 6.8k | <sub>&#64;Abdur-rahmaanJ · 728</sub> |
 | 26 | 🇸🇩 [Sudan](./sudan.md) | 🟢 1,000 | 5.8k | <sub>&#64;sealsoro · 441</sub> |
 | 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 1,000 | 5.4k | <sub>&#64;Langageneo · 406</sub> |
 | 28 | 🇹🇬 [Togo](./togo.md) | 🟢 1,000 | 4.6k | <sub>&#64;bekmarc · 377</sub> |
@@ -222,7 +222,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 45 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟢 273 | 1.3k | <sub>&#64;miohtama · 572</sub> |
 | 46 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 135 | 1.3k | <sub>&#64;rahulwagh · 634</sub> |
 | 47 | 🇬🇬 [Guernsey](./guernsey.md) | 🟢 153 | 1.0k | <sub>&#64;damieng · 776</sub> |
-| 48 | 🇲🇨 [Monaco](./monaco.md) | 🟢 389 | 972 | <sub>&#64;aplatoff · 131</sub> |
+| 48 | 🇲🇨 [Monaco](./monaco.md) | 🟢 394 | 972 | <sub>&#64;aplatoff · 131</sub> |
 | 49 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟢 135 | 691 | <sub>&#64;kruseio · 188</sub> |
 | 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟢 132 | 576 | <sub>&#64;agustingianni · 215</sub> |
 | 51 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟢 63 | 369 | <sub>&#64;10d9e · 107</sub> |

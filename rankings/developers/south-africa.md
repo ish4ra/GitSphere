@@ -848,11 +848,11 @@
 | 214 | [Ridhwana](https://github.com/Ridhwana) <sub>&#64;Ridhwana</sub> | **106** | 40 | <sub>South Africa</sub> |
 | 215 | [Alexander Chemeris](https://github.com/chemeris) <sub>&#64;chemeris</sub> | **106** | 24 | <sub>Cape Town, South Africa</sub> |
 | 216 | [Johannes Meyer](https://github.com/JohannesMeyerYC) <sub>&#64;JohannesMeyerYC</sub> | **106** | 12 | <sub>Cape Town</sub> |
-| 217 | [Danny Kopping](https://github.com/dannykopping) <sub>&#64;dannykopping</sub> | **105** | 124 | <sub>Cape Town, South Africa</sub> |
-| 218 | [Raydo M](https://github.com/burnt-exe) <sub>&#64;burnt-exe</sub> | **105** | 65 | <sub>South Africa</sub> |
-| 219 | [trentpark8800](https://github.com/trentpark8800) <sub>&#64;trentpark8800</sub> | **105** | 29 | <sub>Johannesburg, South Africa</sub> |
-| 220 | [King&#39;ori Maina](https://github.com/itskingori) <sub>&#64;itskingori</sub> | **105** | 8 | <sub>Cape Town, South Africa</sub> |
-| 221 | [.whoompho](https://github.com/whmp) <sub>&#64;whmp</sub> | **105** | 3 | <sub>South Africa</sub> |
+| 217 | [.whoompho](https://github.com/whmp) <sub>&#64;whmp</sub> | **106** | 3 | <sub>South Africa</sub> |
+| 218 | [Danny Kopping](https://github.com/dannykopping) <sub>&#64;dannykopping</sub> | **105** | 124 | <sub>Cape Town, South Africa</sub> |
+| 219 | [Raydo M](https://github.com/burnt-exe) <sub>&#64;burnt-exe</sub> | **105** | 65 | <sub>South Africa</sub> |
+| 220 | [trentpark8800](https://github.com/trentpark8800) <sub>&#64;trentpark8800</sub> | **105** | 29 | <sub>Johannesburg, South Africa</sub> |
+| 221 | [King&#39;ori Maina](https://github.com/itskingori) <sub>&#64;itskingori</sub> | **105** | 8 | <sub>Cape Town, South Africa</sub> |
 | 222 | [Kadijah](https://github.com/Kayciegh) <sub>&#64;Kayciegh</sub> | **104** | 7 | <sub>Johannesburg, South Africa</sub> |
 | 223 | [Jon AlphaIdea](https://github.com/tombqin) <sub>&#64;tombqin</sub> | **104** | 5 | <sub>South Africa</sub> |
 | 224 | [Lawrence Rabasotho](https://github.com/LawrenceTheAnalyst) <sub>&#64;LawrenceTheAnalyst</sub> | **103** | 75 | <sub>Johannesburg, South Africa</sub> |

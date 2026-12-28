@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/barryvdh"><img src="https://avatars.githubusercontent.com/u/973269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barryvdh"><b>Barry vd. Heuvel</b></a><br><sub>&#64;barryvdh</sub></td>
-<td align="right"><b>6,940</b></td>
+<td align="right"><b>6,939</b></td>
 <td align="right">351</td>
 <td><sub>Noord-Brabant, the Netherlands</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/yole"><img src="https://avatars.githubusercontent.com/u/46553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yole"><b>Dmitry Jemerov</b></a><br><sub>&#64;yole</sub></td>
-<td align="right"><b>2,612</b></td>
+<td align="right"><b>2,613</b></td>
 <td align="right">63</td>
 <td><sub>Leiden, Netherlands</sub></td>
 </tr>
@@ -795,12 +795,12 @@
 | 161 | [Emily Albini](https://github.com/emilyalbini) <sub>&#64;emilyalbini</sub> | **646** | 62 | <sub>The Netherlands</sub> |
 | 162 | [Coder Shiyar](https://github.com/codershiyar) <sub>&#64;codershiyar</sub> | **638** | 41 | <sub>Netherlands</sub> |
 | 163 | [Pascal Baljet](https://github.com/pascalbaljet) <sub>&#64;pascalbaljet</sub> | **635** | 175 | <sub>The Netherlands</sub> |
-| 164 | [Chillout](https://github.com/jilleb) <sub>&#64;jilleb</sub> | **634** | 22 | <sub>the Netherlands</sub> |
+| 164 | [Chillout](https://github.com/jilleb) <sub>&#64;jilleb</sub> | **635** | 22 | <sub>the Netherlands</sub> |
 | 165 | [Danny van Kooten](https://github.com/dannyvankooten) <sub>&#64;dannyvankooten</sub> | **631** | 57 | <sub>Nijmegen, The Netherlands</sub> |
 | 166 | [Caio Delgado](https://github.com/caiodelgadonew) <sub>&#64;caiodelgadonew</sub> | **627** | 41 | <sub>Amsterdam - Netherlands</sub> |
 | 167 | [Matthew Little](https://github.com/zone117x) <sub>&#64;zone117x</sub> | **616** | 162 | <sub>Amsterdam, Netherlands</sub> |
 | 168 | [Willem Melching](https://github.com/pd0wm) <sub>&#64;pd0wm</sub> | **614** | 29 | <sub>The Netherlands</sub> |
-| 169 | [Rik](https://github.com/rikschennink) <sub>&#64;rikschennink</sub> | **607** | 70 | <sub>The Netherlands</sub> |
+| 169 | [Rik](https://github.com/rikschennink) <sub>&#64;rikschennink</sub> | **608** | 70 | <sub>The Netherlands</sub> |
 | 170 | [Erik Schierboom](https://github.com/ErikSchierboom) <sub>&#64;ErikSchierboom</sub> | **602** | 520 | <sub>Arnhem</sub> |
 | 171 | [Joost de Valk](https://github.com/jdevalk) <sub>&#64;jdevalk</sub> | **600** | 83 | <sub>The Netherlands</sub> |
 | 172 | [Zaid Ajaj](https://github.com/Zaid-Ajaj) <sub>&#64;Zaid-Ajaj</sub> | **599** | 267 | <sub>Arnhem, The Netherlands</sub> |

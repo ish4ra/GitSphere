@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/Leafbranchcore1991.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Leafbranchcore1991/native-instruments-supercharger-gt"><b>Leafbranchcore1991/native-instruments-supercharger-gt</b></a><br><sub>Adds harmonic distortion and dynamic saturation with tone and mix controls to guitar and bass tracks in the Windows plu…</sub></td>
+<td align="right"><b>405</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/yarlson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarlson/ftl"><b>yarlson/ftl</b></a><br><sub>FTL: faster than light deployment</sub></td>
 <td align="right"><b>400</b></td>
 <td align="right">8</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/Leafbranchcore1991.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Leafbranchcore1991/native-instruments-supercharger-gt"><b>Leafbranchcore1991/native-instruments-supercharger-gt</b></a><br><sub>Adds harmonic distortion and dynamic saturation with tone and mix controls to guitar and bass tracks in the Windows plu…</sub></td>
-<td align="right"><b>398</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/sorokin-vladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorokin-vladimir/tele"><b>sorokin-vladimir/tele</b></a><br><sub>Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go</sub></td>
 <td align="right"><b>286</b></td>
-<td align="right">46</td>
+<td align="right">47</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 266 stars; 150 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 43 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

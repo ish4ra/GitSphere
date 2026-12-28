@@ -934,10 +934,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Pēteris Caune](https://github.com/cuu508) <sub>&#64;cuu508</sub> | **545** | 511 | 15 | 2 | 10 |
-| 102 | [Abdulhakim](https://github.com/abdulhakim-altunkaya) <sub>&#64;abdulhakim-altunkaya</sub> | **543** | 541 | 0 | 0 | 0 |
-| 103 | [Dmitrijs-Vasilevskis](https://github.com/Dmitrijs-Vasilevskis) <sub>&#64;Dmitrijs-Vasilevskis</sub> | **528** | 430 | 94 | 0 | 0 |
-| 104 | [Retro21](https://github.com/jekabso21) <sub>&#64;jekabso21</sub> | **527** | 509 | 3 | 0 | 0 |
+| 101 | [Abdulhakim](https://github.com/abdulhakim-altunkaya) <sub>&#64;abdulhakim-altunkaya</sub> | **543** | 541 | 0 | 0 | 0 |
+| 102 | [Dmitrijs-Vasilevskis](https://github.com/Dmitrijs-Vasilevskis) <sub>&#64;Dmitrijs-Vasilevskis</sub> | **528** | 430 | 94 | 0 | 0 |
+| 103 | [Retro21](https://github.com/jekabso21) <sub>&#64;jekabso21</sub> | **527** | 509 | 3 | 0 | 0 |
+| 104 | [Pēteris Caune](https://github.com/cuu508) <sub>&#64;cuu508</sub> | **522** | 490 | 14 | 2 | 10 |
 | 105 | [agris](https://github.com/agrism) <sub>&#64;agrism</sub> | **520** | 503 | 2 | 0 | 0 |
 | 106 | [Gennady Yonov](https://github.com/gennadyyonov) <sub>&#64;gennadyyonov</sub> | **513** | 10 | 10 | 491 | 2 |
 | 107 | [Raivis Dejus](https://github.com/raivisdejus) <sub>&#64;raivisdejus</sub> | **512** | 348 | 133 | 1 | 12 |
@@ -1048,21 +1048,21 @@
 | 212 | [oginskis](https://github.com/oginskis) <sub>&#64;oginskis</sub> | **203** | 192 | 0 | 0 | 7 |
 | 213 | [ANJALI SHIBU](https://github.com/anjalii-s) <sub>&#64;anjalii-s</sub> | **202** | 189 | 0 | 0 | 0 |
 | 214 | [Gints Murāns](https://github.com/gintsmurans) <sub>&#64;gintsmurans</sub> | **200** | 194 | 1 | 0 | 1 |
-| 215 | [Gustavs Iljuconoks](https://github.com/GustavsIljuconoks) <sub>&#64;GustavsIljuconoks</sub> | **195** | 139 | 46 | 0 | 0 |
-| 216 | [Simranjit Singh](https://github.com/simranjit02) <sub>&#64;simranjit02</sub> | **193** | 141 | 40 | 1 | 0 |
-| 217 | [Mārtiņš Briedis](https://github.com/briedis) <sub>&#64;briedis</sub> | **192** | 190 | 0 | 0 | 0 |
-| 218 | [Raitis Stengrevics](https://github.com/daGrevis) <sub>&#64;daGrevis</sub> | **191** | 189 | 0 | 0 | 1 |
-| 219 | [Rolands Laucis](https://github.com/Rolands-Laucis) <sub>&#64;Rolands-Laucis</sub> | **191** | 189 | 0 | 0 | 0 |
-| 220 | [Eric Kevrel](https://github.com/0x2E757) <sub>&#64;0x2E757</sub> | **191** | 182 | 0 | 0 | 0 |
-| 221 | [Artem](https://github.com/imunhatep) <sub>&#64;imunhatep</sub> | **191** | 152 | 18 | 8 | 6 |
-| 222 | [Denys Zhukov](https://github.com/uTToTT) <sub>&#64;uTToTT</sub> | **189** | 183 | 0 | 0 | 0 |
-| 223 | [Edgars Jekabsons](https://github.com/edgarsj) <sub>&#64;edgarsj</sub> | **188** | 151 | 35 | 0 | 0 |
-| 224 | [Sergio Uribe](https://github.com/sergiouribe) <sub>&#64;sergiouribe</sub> | **187** | 133 | 48 | 0 | 0 |
-| 225 | [Kārlis Čerņavskis](https://github.com/SwanX1) <sub>&#64;SwanX1</sub> | **185** | 153 | 13 | 9 | 4 |
-| 226 | [zshstacks](https://github.com/zshstacks) <sub>&#64;zshstacks</sub> | **182** | 180 | 0 | 0 | 0 |
-| 227 | [Alexander Pirogov](https://github.com/shurastik) <sub>&#64;shurastik</sub> | **182** | 179 | 0 | 0 | 0 |
-| 228 | [Emīls Pļavenieks](https://github.com/emplv) <sub>&#64;emplv</sub> | **181** | 168 | 6 | 2 | 1 |
-| 229 | [Raimonds Simanovskis](https://github.com/rsim) <sub>&#64;rsim</sub> | **180** | 139 | 18 | 23 | 0 |
+| 215 | [Raimonds Simanovskis](https://github.com/rsim) <sub>&#64;rsim</sub> | **195** | 152 | 20 | 23 | 0 |
+| 216 | [Gustavs Iljuconoks](https://github.com/GustavsIljuconoks) <sub>&#64;GustavsIljuconoks</sub> | **195** | 139 | 46 | 0 | 0 |
+| 217 | [Simranjit Singh](https://github.com/simranjit02) <sub>&#64;simranjit02</sub> | **193** | 141 | 40 | 1 | 0 |
+| 218 | [Mārtiņš Briedis](https://github.com/briedis) <sub>&#64;briedis</sub> | **192** | 190 | 0 | 0 | 0 |
+| 219 | [Raitis Stengrevics](https://github.com/daGrevis) <sub>&#64;daGrevis</sub> | **191** | 189 | 0 | 0 | 1 |
+| 220 | [Rolands Laucis](https://github.com/Rolands-Laucis) <sub>&#64;Rolands-Laucis</sub> | **191** | 189 | 0 | 0 | 0 |
+| 221 | [Eric Kevrel](https://github.com/0x2E757) <sub>&#64;0x2E757</sub> | **191** | 182 | 0 | 0 | 0 |
+| 222 | [Artem](https://github.com/imunhatep) <sub>&#64;imunhatep</sub> | **191** | 152 | 18 | 8 | 6 |
+| 223 | [Denys Zhukov](https://github.com/uTToTT) <sub>&#64;uTToTT</sub> | **189** | 183 | 0 | 0 | 0 |
+| 224 | [Edgars Jekabsons](https://github.com/edgarsj) <sub>&#64;edgarsj</sub> | **188** | 151 | 35 | 0 | 0 |
+| 225 | [Sergio Uribe](https://github.com/sergiouribe) <sub>&#64;sergiouribe</sub> | **187** | 133 | 48 | 0 | 0 |
+| 226 | [Kārlis Čerņavskis](https://github.com/SwanX1) <sub>&#64;SwanX1</sub> | **185** | 153 | 13 | 9 | 4 |
+| 227 | [zshstacks](https://github.com/zshstacks) <sub>&#64;zshstacks</sub> | **182** | 180 | 0 | 0 | 0 |
+| 228 | [Alexander Pirogov](https://github.com/shurastik) <sub>&#64;shurastik</sub> | **182** | 179 | 0 | 0 | 0 |
+| 229 | [Emīls Pļavenieks](https://github.com/emplv) <sub>&#64;emplv</sub> | **181** | 168 | 6 | 2 | 1 |
 | 230 | [Jānis Zaržeckis](https://github.com/jzarzeckis) <sub>&#64;jzarzeckis</sub> | **180** | 126 | 27 | 3 | 16 |
 | 231 | [Valters](https://github.com/valters-tomsons) <sub>&#64;valters-tomsons</sub> | **179** | 173 | 4 | 0 | 2 |
 | 232 | [Eli Lap](https://github.com/eli-l) <sub>&#64;eli-l</sub> | **179** | 146 | 17 | 2 | 8 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,348 discovered developers (1,048 awaiting measurement).
+- **Measured:** 1,300 of 2,393 discovered developers (1,093 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 43 of 136 in round 1.

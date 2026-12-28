@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/abozanona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abozanona/pacman-contribution-graph"><b>abozanona/pacman-contribution-graph</b></a><br><sub>👻🧱🚀 Turn your GitHub contribution graph into an arcade game SVG animation! Easy to integrate into your profile with…</sub></td>
-<td align="right"><b>274</b></td>
-<td align="right">96</td>
+<td align="right"><b>275</b></td>
+<td align="right">97</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/tr4cex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tr4cex/TikTok-Encryption"><b>tr4cex/TikTok-Encryption</b></a><br><sub>Free &amp; open-source TikTok encryption algorithms - Includes x-argus, x-ladon, x-gorgon, x-khronos, x-ss-req-ticket, x-tt…</sub></td>
 <td align="right"><b>109</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td>Python</td>
 </tr>
 <tr>

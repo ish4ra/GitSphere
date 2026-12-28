@@ -1093,13 +1093,13 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 251 | [FawazDev](https://github.com/fawazdopo934-ctrl) <sub>&#64;fawazdopo934-ctrl</sub> | **73** | 49 | 0 | 0 | 0 |
-| 252 | [Samuel Kpassegna](https://github.com/skpassegna) <sub>&#64;skpassegna</sub> | **72** | 5 | 2 | 0 | 0 |
-| 253 | [paulpascal](https://github.com/paulpascal) <sub>&#64;paulpascal</sub> | **71** | 45 | 13 | 9 | 1 |
-| 254 | [Moctar K. NAMADOU](https://github.com/Kamamoctar) <sub>&#64;Kamamoctar</sub> | **70** | 66 | 0 | 0 | 0 |
-| 255 | [Hervé KAKPO](https://github.com/argherve) <sub>&#64;argherve</sub> | **70** | 62 | 1 | 0 | 0 |
-| 256 | [Jacques Wemegan](https://github.com/kokoulittle) <sub>&#64;kokoulittle</sub> | **70** | 59 | 5 | 0 | 0 |
-| 257 | [ZIACH 1945](https://github.com/djabliameizafredy-a11y) <sub>&#64;djabliameizafredy-a11y</sub> | **70** | 47 | 6 | 0 | 0 |
-| 258 | [ATSOU Kodjo Hubert](https://github.com/Hubert0010) <sub>&#64;Hubert0010</sub> | **69** | 31 | 0 | 0 | 0 |
+| 252 | [paulpascal](https://github.com/paulpascal) <sub>&#64;paulpascal</sub> | **71** | 45 | 13 | 9 | 1 |
+| 253 | [Moctar K. NAMADOU](https://github.com/Kamamoctar) <sub>&#64;Kamamoctar</sub> | **70** | 66 | 0 | 0 | 0 |
+| 254 | [Hervé KAKPO](https://github.com/argherve) <sub>&#64;argherve</sub> | **70** | 62 | 1 | 0 | 0 |
+| 255 | [Jacques Wemegan](https://github.com/kokoulittle) <sub>&#64;kokoulittle</sub> | **70** | 59 | 5 | 0 | 0 |
+| 256 | [ZIACH 1945](https://github.com/djabliameizafredy-a11y) <sub>&#64;djabliameizafredy-a11y</sub> | **70** | 47 | 6 | 0 | 0 |
+| 257 | [ATSOU Kodjo Hubert](https://github.com/Hubert0010) <sub>&#64;Hubert0010</sub> | **69** | 31 | 0 | 0 | 0 |
+| 258 | [Samuel Kpassegna](https://github.com/skpassegna) <sub>&#64;skpassegna</sub> | **69** | 5 | 0 | 0 | 0 |
 | 259 | [Amenson](https://github.com/Amenson) <sub>&#64;Amenson</sub> | **68** | 51 | 1 | 0 | 0 |
 | 260 | [Adeth](https://github.com/SethAdeth) <sub>&#64;SethAdeth</sub> | **67** | 55 | 5 | 1 | 0 |
 | 261 | [phosphataz](https://github.com/phosphataz) <sub>&#64;phosphataz</sub> | **67** | 40 | 27 | 0 | 0 |
@@ -1744,7 +1744,7 @@
 | 4 | [Ali BARRY](https://github.com/nemesis228ux) <sub>&#64;nemesis228ux</sub> | **27** | #76 |
 | 5 | [Josué HOUNKPATI](https://github.com/JOJO165556) <sub>&#64;JOJO165556</sub> | **24** | #31 |
 | 6 | [Kodjo Touglo](https://github.com/KodjoTouglo) <sub>&#64;KodjoTouglo</sub> | **11** | #55 |
-| 7 | [paulpascal](https://github.com/paulpascal) <sub>&#64;paulpascal</sub> | **9** | #253 |
+| 7 | [paulpascal](https://github.com/paulpascal) <sub>&#64;paulpascal</sub> | **9** | #252 |
 | 8 | [WOROU Koffi Jude Prudencio](https://github.com/J-Cicero) <sub>&#64;J-Cicero</sub> | **8** | #113 |
 | 9 | [Tech Pastor](https://github.com/Docteur-Parfait) <sub>&#64;Docteur-Parfait</sub> | **7** | #16 |
 | 10 | [Hack Le Dev](https://github.com/Sourouya-Abdoulaye) <sub>&#64;Sourouya-Abdoulaye</sub> | **7** | #123 |

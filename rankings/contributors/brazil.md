@@ -1713,12 +1713,12 @@
 | 853 | [Thiago Barradas](https://github.com/ThiagoBarradas) <sub>&#64;ThiagoBarradas</sub> | **17** | 13 | 1 | 0 | 0 |
 | 854 | [Henrique C. C. de Andrade](https://github.com/HenriqueCCdA) <sub>&#64;HenriqueCCdA</sub> | **17** | 11 | 2 | 0 | 1 |
 | 855 | [Pedro Luiz Nogueira Mendes](https://github.com/pedroluiznogueira) <sub>&#64;pedroluiznogueira</sub> | **17** | 9 | 0 | 0 | 0 |
-| 856 | [Fábio C. Barrionuevo da Luz](https://github.com/luzfcb) <sub>&#64;luzfcb</sub> | **17** | 5 | 3 | 2 | 1 |
-| 857 | [Fernando Bold](https://github.com/yello-genai) <sub>&#64;yello-genai</sub> | **17** | 0 | 0 | 0 | 0 |
-| 858 | [Nadilson](https://github.com/Nadilson-IFPE) <sub>&#64;Nadilson-IFPE</sub> | **16** | 15 | 0 | 0 | 0 |
-| 859 | [Mike Rodrigues De Lima](https://github.com/mikemajesty) <sub>&#64;mikemajesty</sub> | **16** | 13 | 0 | 0 | 0 |
-| 860 | [Thiago Sousa](https://github.com/ThiagoSousa81) <sub>&#64;ThiagoSousa81</sub> | **16** | 10 | 1 | 0 | 2 |
-| 861 | [Leandro Colevati](https://github.com/lecolevati) <sub>&#64;lecolevati</sub> | **16** | 6 | 0 | 0 | 3 |
+| 856 | [Fernando Bold](https://github.com/yello-genai) <sub>&#64;yello-genai</sub> | **17** | 0 | 0 | 0 | 0 |
+| 857 | [Nadilson](https://github.com/Nadilson-IFPE) <sub>&#64;Nadilson-IFPE</sub> | **16** | 15 | 0 | 0 | 0 |
+| 858 | [Mike Rodrigues De Lima](https://github.com/mikemajesty) <sub>&#64;mikemajesty</sub> | **16** | 13 | 0 | 0 | 0 |
+| 859 | [Thiago Sousa](https://github.com/ThiagoSousa81) <sub>&#64;ThiagoSousa81</sub> | **16** | 10 | 1 | 0 | 2 |
+| 860 | [Leandro Colevati](https://github.com/lecolevati) <sub>&#64;lecolevati</sub> | **16** | 6 | 0 | 0 | 3 |
+| 861 | [Fábio C. Barrionuevo da Luz](https://github.com/luzfcb) <sub>&#64;luzfcb</sub> | **16** | 4 | 3 | 2 | 1 |
 | 862 | [Vinicius Mangueira](https://github.com/ViniciusDeep) <sub>&#64;ViniciusDeep</sub> | **16** | 3 | 7 | 3 | 1 |
 | 863 | [Giovana do Nascimento](https://github.com/GiovanaNp1) <sub>&#64;GiovanaNp1</sub> | **15** | 15 | 0 | 0 | 0 |
 | 864 | [Sinesio Bittencourt](https://github.com/sinesiobittencourt) <sub>&#64;sinesiobittencourt</sub> | **15** | 14 | 0 | 0 | 0 |

@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/MohdMuslim92"><img src="https://avatars.githubusercontent.com/u/122816330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohdMuslim92"><b>Mohammed Saeed</b></a><br><sub>&#64;MohdMuslim92</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">27</td>
 <td><sub>Sudan - Khartoum</sub></td>
 </tr>

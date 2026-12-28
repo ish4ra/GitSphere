@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/rmariuzzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmariuzzo/Lang.js"><b>rmariuzzo/Lang.js</b></a><br><sub>:performing&#95;arts: Laravel Translator class in JavaScript!</sub></td>
 <td align="right"><b>275</b></td>
-<td align="right">62</td>
+<td align="right">63</td>
 <td>JavaScript</td>
 </tr>
 <tr>

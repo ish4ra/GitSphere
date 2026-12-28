@@ -1110,12 +1110,12 @@
 | 266 | [Jesús Henríquez](https://github.com/HenrYxZ) <sub>&#64;HenrYxZ</sub> | **347** | 316 | 7 | 0 | 23 |
 | 267 | [Obed Macallums](https://github.com/obedmacallums) <sub>&#64;obedmacallums</sub> | **346** | 310 | 14 | 0 | 1 |
 | 268 | [Miguel Higuera](https://github.com/MiguelHigueraDev) <sub>&#64;MiguelHigueraDev</sub> | **346** | 275 | 58 | 0 | 2 |
-| 269 | [Rodrigo Estrada](https://github.com/raestrada) <sub>&#64;raestrada</sub> | **345** | 338 | 0 | 0 | 0 |
-| 270 | [Jesus Perez-Martin](https://github.com/jssprz) <sub>&#64;jssprz</sub> | **344** | 343 | 1 | 0 | 0 |
-| 271 | [Patricio López Juri](https://github.com/lopezjurip) <sub>&#64;lopezjurip</sub> | **344** | 251 | 86 | 0 | 3 |
-| 272 | [Patricio R. Gómez Meneses](https://github.com/Prgm-code) <sub>&#64;Prgm-code</sub> | **338** | 282 | 33 | 4 | 3 |
-| 273 | [Andrés Calderón](https://github.com/CaldeCrack) <sub>&#64;CaldeCrack</sub> | **337** | 333 | 0 | 0 | 1 |
-| 274 | [Benjamín Vicente](https://github.com/benjavicente) <sub>&#64;benjavicente</sub> | **334** | 163 | 91 | 8 | 19 |
+| 269 | [Patricio López Juri](https://github.com/lopezjurip) <sub>&#64;lopezjurip</sub> | **346** | 252 | 87 | 0 | 3 |
+| 270 | [Rodrigo Estrada](https://github.com/raestrada) <sub>&#64;raestrada</sub> | **345** | 338 | 0 | 0 | 0 |
+| 271 | [Jesus Perez-Martin](https://github.com/jssprz) <sub>&#64;jssprz</sub> | **344** | 343 | 1 | 0 | 0 |
+| 272 | [Benjamín Vicente](https://github.com/benjavicente) <sub>&#64;benjavicente</sub> | **339** | 165 | 92 | 7 | 19 |
+| 273 | [Patricio R. Gómez Meneses](https://github.com/Prgm-code) <sub>&#64;Prgm-code</sub> | **338** | 282 | 33 | 4 | 3 |
+| 274 | [Andrés Calderón](https://github.com/CaldeCrack) <sub>&#64;CaldeCrack</sub> | **337** | 333 | 0 | 0 | 1 |
 | 275 | [Sebastian Barrenechea](https://github.com/barrenechea) <sub>&#64;barrenechea</sub> | **332** | 316 | 5 | 0 | 1 |
 | 276 | [Mateo Gonzalez Arrigorriaga](https://github.com/mateogon) <sub>&#64;mateogon</sub> | **332** | 296 | 13 | 0 | 1 |
 | 277 | [Rafael Méndez Pacheco](https://github.com/bm0x) <sub>&#64;bm0x</sub> | **331** | 318 | 0 | 1 | 1 |

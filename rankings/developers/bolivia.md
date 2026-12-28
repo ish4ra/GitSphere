@@ -374,38 +374,38 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/jhordyess"><img src="https://avatars.githubusercontent.com/u/65508346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhordyess"><b>Jhordy Gavinchu</b></a><br><sub>&#64;jhordyess</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">69</td>
-<td><sub>La Paz, Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/nathalyAlarconT"><img src="https://avatars.githubusercontent.com/u/4137439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathalyAlarconT"><b>Nathaly Alarcón</b></a><br><sub>&#64;nathalyAlarconT</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">41</td>
 <td><sub>La Paz, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/profjcp"><img src="https://avatars.githubusercontent.com/u/128756539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/profjcp"><b>Juan Carlos Peinado Pereira</b></a><br><sub>&#64;profjcp</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">17</td>
 <td><sub>Santa Cruz, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/stanlee321"><img src="https://avatars.githubusercontent.com/u/7696948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stanlee321"><b>Stanley Salvatierra</b></a><br><sub>&#64;stanlee321</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">441</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/samuelloza"><img src="https://avatars.githubusercontent.com/u/4775012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelloza"><b>Samuel Loza Ramirez</b></a><br><sub>&#64;samuelloza</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">192</td>
 <td><sub>Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/jhordyess"><img src="https://avatars.githubusercontent.com/u/65508346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhordyess"><b>Jhordy Gavinchu</b></a><br><sub>&#64;jhordyess</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">69</td>
+<td><sub>La Paz, Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -1669,7 +1669,7 @@
 | La Paz | 121 | ████████ | #4 <a href="https://github.com/lizarragadev">&#64;lizarragadev</a> |
 | Cochabamba | 105 | ███████ | #2 <a href="https://github.com/nicobytes">&#64;nicobytes</a> |
 | Santa Cruz de la Sierra | 85 | █████▋ | #7 <a href="https://github.com/antonelladev">&#64;antonelladev</a> |
-| Santa Cruz | 74 | ████▉ | #53 <a href="https://github.com/profjcp">&#64;profjcp</a> |
+| Santa Cruz | 74 | ████▉ | #52 <a href="https://github.com/profjcp">&#64;profjcp</a> |
 | La Paz - Bolivia | 40 | ██▋ | #35 <a href="https://github.com/OmarRMC">&#64;OmarRMC</a> |
 | Santa Cruz - Bolivia | 31 | ██ | #63 <a href="https://github.com/svjchrysler">&#64;svjchrysler</a> |
 | Cochabamba - Bolivia | 25 | █▋ | #21 <a href="https://github.com/mauudev">&#64;mauudev</a> |

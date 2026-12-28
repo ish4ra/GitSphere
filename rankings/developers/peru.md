@@ -759,15 +759,15 @@
 | 125 | [Danilo Britto](https://github.com/dbritto-dev) <sub>&#64;dbritto-dev</sub> | **111** | 177 | <sub>Lima, Perú</sub> |
 | 126 | [⏣ CIP N.° 310710](https://github.com/Omar-Tello) <sub>&#64;Omar-Tello</sub> | **111** | 74 | <sub>Perú</sub> |
 | 127 | [Gorky](https://github.com/GorkyFlorez) <sub>&#64;GorkyFlorez</sub> | **108** | 237 | <sub>Puerto Maldonado - Peru</sub> |
-| 128 | [Romel Gomez](https://github.com/romelgomez) <sub>&#64;romelgomez</sub> | **108** | 177 | <sub>Peru</sub> |
-| 129 | [Francis Gonzales](https://github.com/FraGoTe) <sub>&#64;FraGoTe</sub> | **107** | 244 | <sub>Lima, Perú</sub> |
+| 128 | [Francis Gonzales](https://github.com/FraGoTe) <sub>&#64;FraGoTe</sub> | **107** | 244 | <sub>Lima, Perú</sub> |
+| 129 | [Romel Gomez](https://github.com/romelgomez) <sub>&#64;romelgomez</sub> | **107** | 177 | <sub>Peru</sub> |
 | 130 | [Roger Colquehuanca](https://github.com/rogergcc) <sub>&#64;rogergcc</sub> | **107** | 149 | <sub>Peru</sub> |
 | 131 | [Daniel Alejandro Subauste Oliden](https://github.com/Daso) <sub>&#64;Daso</sub> | **107** | 95 | <sub>Lima Peru</sub> |
 | 132 | [Claudia Valdivieso](https://github.com/lavaldi) <sub>&#64;lavaldi</sub> | **106** | 80 | <sub>Lima, Peru</sub> |
 | 133 | [Giancarlo Corzo](https://github.com/giancorzo) <sub>&#64;giancorzo</sub> | **106** | 41 | <sub>Lima, Peru</sub> |
-| 134 | [Miss Yera](https://github.com/soymissyera) <sub>&#64;soymissyera</sub> | **105** | 18 | <sub>Lima, Peru</sub> |
-| 135 | [Alfredo Diego Amez Mendes](https://github.com/AlfredoAmez-Data) <sub>&#64;AlfredoAmez-Data</sub> | **105** | 1 | <sub>Lima, Perú</sub> |
-| 136 | [Anthony Bryan Gavilan Vinces](https://github.com/ghondar) <sub>&#64;ghondar</sub> | **104** | 154 | <sub>Lima, Peru</sub> |
+| 134 | [Anthony Bryan Gavilan Vinces](https://github.com/ghondar) <sub>&#64;ghondar</sub> | **105** | 154 | <sub>Lima, Peru</sub> |
+| 135 | [Miss Yera](https://github.com/soymissyera) <sub>&#64;soymissyera</sub> | **105** | 18 | <sub>Lima, Peru</sub> |
+| 136 | [Alfredo Diego Amez Mendes](https://github.com/AlfredoAmez-Data) <sub>&#64;AlfredoAmez-Data</sub> | **105** | 1 | <sub>Lima, Perú</sub> |
 | 137 | [Pierre Guillen](https://github.com/cerberodev) <sub>&#64;cerberodev</sub> | **104** | 125 | <sub>Ica, Perú</sub> |
 | 138 | [Paulo Tijero](https://github.com/paulotijero) <sub>&#64;paulotijero</sub> | **104** | 30 | <sub>Tingo María, Perú</sub> |
 | 139 | [MITHIN DEV](https://github.com/mithindev) <sub>&#64;mithindev</sub> | **104** | 7 | <sub>Lima, Perú</sub> |

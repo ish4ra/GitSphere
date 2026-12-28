@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoomSmart"><b>Thatchapon Unprasert</b></a><br><sub>&#64;PoomSmart</sub></td>
 <td align="right"><b>1,331</b></td>
-<td align="right">368</td>
+<td align="right">369</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -924,7 +924,7 @@
 | 282 | [Thibault Jan Beyer](https://github.com/ThibaultJanBeyer) <sub>&#64;ThibaultJanBeyer</sub> | **104** | 78 | <sub>ChiangMai, Thailand</sub> |
 | 283 | [Pichet Itngam](https://github.com/notsu) <sub>&#64;notsu</sub> | **104** | 42 | <sub>Bangkok, Thailand</sub> |
 | 284 | [Jeremi Joslin](https://github.com/jeremi) <sub>&#64;jeremi</sub> | **103** | 157 | <sub>Phuket, Thailand</sub> |
-| 285 | [FewPz](https://github.com/FewPz) <sub>&#64;FewPz</sub> | **103** | 36 | <sub>Songkhla, Thailand</sub> |
+| 285 | [FewPz](https://github.com/FewPz) <sub>&#64;FewPz</sub> | **103** | 37 | <sub>Songkhla, Thailand</sub> |
 | 286 | [Kittichai Sangthong](https://github.com/mohamedaljazeera) <sub>&#64;mohamedaljazeera</sub> | **103** | 15 | <sub>Bangkok, Thailand</sub> |
 | 287 | [Tanasittx](https://github.com/Tanasittx) <sub>&#64;Tanasittx</sub> | **103** | 9 | <sub>Thailand</sub> |
 | 288 | [Logan Koester](https://github.com/logankoester) <sub>&#64;logankoester</sub> | **102** | 200 | <sub>Thailand</sub> |

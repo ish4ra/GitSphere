@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><a href="https://github.com/skmail"><img src="https://avatars.githubusercontent.com/u/3670810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skmail"><b>skmail</b></a><br><sub>&#64;skmail</sub></td>
 <td align="right"><b>107</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
@@ -734,9 +734,9 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Nabeel Kayed](https://github.com/nabeelkayed) <sub>&#64;nabeelkayed</sub> | **52** | 27 | <sub>Remote &#124; Based in Nablus, Pales…</sub> |
 | 102 | [Haneen E.Shahwan](https://github.com/hshahwan) <sub>&#64;hshahwan</sub> | **52** | 15 | <sub>Gaza,Palestine</sub> |
-| 103 | [Fara7](https://github.com/Farah315) <sub>&#64;Farah315</sub> | **51** | 32 | <sub>khan Younis , Palestine</sub> |
-| 104 | [Eslam AlBaik](https://github.com/eslamalbaik) <sub>&#64;eslamalbaik</sub> | **50** | 100 | <sub>palestine</sub> |
-| 105 | [Abdulhamid Abuzanunah](https://github.com/abozanona) <sub>&#64;abozanona</sub> | **50** | 46 | <sub>Palestine</sub> |
+| 103 | [Abdulhamid Abuzanunah](https://github.com/abozanona) <sub>&#64;abozanona</sub> | **51** | 46 | <sub>Palestine</sub> |
+| 104 | [Fara7](https://github.com/Farah315) <sub>&#64;Farah315</sub> | **51** | 32 | <sub>khan Younis , Palestine</sub> |
+| 105 | [Eslam AlBaik](https://github.com/eslamalbaik) <sub>&#64;eslamalbaik</sub> | **50** | 100 | <sub>palestine</sub> |
 | 106 | [Deema Isleem](https://github.com/dee2323) <sub>&#64;dee2323</sub> | **50** | 36 | <sub>Qaliqlia,Palestine</sub> |
 | 107 | [Foo-Manroot](https://github.com/Foo-Manroot) <sub>&#64;Foo-Manroot</sub> | **50** | 36 | <sub>Free Palestine 🇵🇸</sub> |
 | 108 | [Mays Al-Reem](https://github.com/MaysHroub) <sub>&#64;MaysHroub</sub> | **50** | 29 | <sub>Birzeit, Palestine</sub> |

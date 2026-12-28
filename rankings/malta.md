@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/DeepGamingAI_FIFARL"><b>ChintanTrivedi/DeepGamingAI&#95;FIFARL</b></a><br><sub>Using Reinforcement Learning to play FIFA</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">69</td>
 <td>Python</td>
 </tr>

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/imbue-bit"><img src="https://avatars.githubusercontent.com/u/219517514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imbue-bit"><b>栀染</b></a><br><sub>&#64;imbue-bit</sub></td>
-<td align="right"><b>877</b></td>
+<td align="right"><b>878</b></td>
 <td align="right">21</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -781,10 +781,10 @@
 | 147 | [.𝐀ncient.𝐟ossil.﹌﹌ᥬᩤ﹌﹌](https://github.com/RoseVienn) <sub>&#64;RoseVienn</sub> | **70** | 1 | <sub>· Mostly near Forsaken Area/Isl…</sub> |
 | 148 | [Þorvaldur Tumi Baldursson](https://github.com/ofurtumi) <sub>&#64;ofurtumi</sub> | **69** | 81 | <sub>Iceland</sub> |
 | 149 | [Tryggvi Björgvinsson](https://github.com/trickvi) <sub>&#64;trickvi</sub> | **69** | 58 | <sub>Iceland</sub> |
-| 150 | [Fannar Snær Harðarson](https://github.com/fannarsh) <sub>&#64;fannarsh</sub> | **69** | 40 | <sub>Reykjavík, Iceland</sub> |
-| 151 | [✚ ᛪ༙ KICHI ࿐ྂ。 ๋](https://github.com/KOKICHI0UMA) <sub>&#64;KOKICHI0UMA</sub> | **69** | 1 | <sub>Mainly DR area or island</sub> |
-| 152 | [★ yue](https://github.com/bIoodheart) <sub>&#64;bIoodheart</sub> | **69** | 0 | <sub>════════════════════ mostly at…</sub> |
-| 153 | [Benedikt D Valdez](https://github.com/benediktvaldez) <sub>&#64;benediktvaldez</sub> | **68** | 69 | <sub>Iceland</sub> |
+| 150 | [✚ ᛪ༙ KICHI ࿐ྂ。 ๋](https://github.com/KOKICHI0UMA) <sub>&#64;KOKICHI0UMA</sub> | **69** | 1 | <sub>Mainly DR area or island</sub> |
+| 151 | [★ yue](https://github.com/bIoodheart) <sub>&#64;bIoodheart</sub> | **69** | 0 | <sub>════════════════════ mostly at…</sub> |
+| 152 | [Benedikt D Valdez](https://github.com/benediktvaldez) <sub>&#64;benediktvaldez</sub> | **68** | 69 | <sub>Iceland</sub> |
+| 153 | [Fannar Snær Harðarson](https://github.com/fannarsh) <sub>&#64;fannarsh</sub> | **68** | 40 | <sub>Reykjavík, Iceland</sub> |
 | 154 | [Jón Steinn Elíasson](https://github.com/JonSteinn) <sub>&#64;JonSteinn</sub> | **68** | 19 | <sub>Iceland</sub> |
 | 155 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **67** | 177 | <sub>Reykjavík Iceland</sub> |
 | 156 | [Kristinn Örn Sigurðsson](https://github.com/kristinn) <sub>&#64;kristinn</sub> | **67** | 72 | <sub>Iceland</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,146 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 43 of 107 in round 1.
+- **Location discovery:** term 46 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

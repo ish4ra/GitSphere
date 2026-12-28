@@ -880,7 +880,7 @@
 | 246 | [Namjun Kim](https://github.com/namjunemy) <sub>&#64;namjunemy</sub> | **360** | 58 | <sub>Seoul, Korea</sub> |
 | 247 | [seokju-na](https://github.com/seokju-na) <sub>&#64;seokju-na</sub> | **360** | 49 | <sub>Seoul, South Korea</sub> |
 | 248 | [Myungjoo Jang](https://github.com/myungjuice) <sub>&#64;myungjuice</sub> | **355** | 23 | <sub>Seoul, Republic of Korea</sub> |
-| 249 | [Hancheol Cho](https://github.com/chcbaram) <sub>&#64;chcbaram</sub> | **354** | 332 | <sub>Seoul, Korea</sub> |
+| 249 | [Hancheol Cho](https://github.com/chcbaram) <sub>&#64;chcbaram</sub> | **354** | 333 | <sub>Seoul, Korea</sub> |
 | 250 | [Programming Zombie](https://github.com/soulduse) <sub>&#64;soulduse</sub> | **354** | 67 | <sub>Korea, soeul</sub> |
 
 </details>

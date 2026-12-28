@@ -437,29 +437,29 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/byaruhaf"><img src="https://avatars.githubusercontent.com/u/4116539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byaruhaf"><b>Franklin Byaruhanga</b></a><br><sub>&#64;byaruhaf</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">11</td>
-<td><sub>Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/ssmusoke"><img src="https://avatars.githubusercontent.com/u/689900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssmusoke"><b>Stephen Senkomago Musoke</b></a><br><sub>&#64;ssmusoke</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">128</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/elywin"><img src="https://avatars.githubusercontent.com/u/44546700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elywin"><b>Elywin L. Michael</b></a><br><sub>&#64;elywin</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">104</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
+<td align="right">62</td>
+<td><a href="https://github.com/byaruhaf"><img src="https://avatars.githubusercontent.com/u/4116539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byaruhaf"><b>Franklin Byaruhanga</b></a><br><sub>&#64;byaruhaf</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">11</td>
+<td><sub>Uganda</sub></td>
+</tr>
+<tr>
 <td align="right">63</td>
 <td><a href="https://github.com/ahmadrahimdev"><img src="https://avatars.githubusercontent.com/u/325159998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadrahimdev"><b>Nana Kagwa</b></a><br><sub>&#64;ahmadrahimdev</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">15</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/skapeyi"><img src="https://avatars.githubusercontent.com/u/3304659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skapeyi"><b>Samson Kapeyi</b></a><br><sub>&#64;skapeyi</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">33</td>
+<td><sub>Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/trekab"><img src="https://avatars.githubusercontent.com/u/8253667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trekab"><b>Treasure Kabareebe</b></a><br><sub>&#64;trekab</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">82</td>
 <td><sub>Kampala, Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/skapeyi"><img src="https://avatars.githubusercontent.com/u/3304659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skapeyi"><b>Samson Kapeyi</b></a><br><sub>&#64;skapeyi</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">33</td>
-<td><sub>Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

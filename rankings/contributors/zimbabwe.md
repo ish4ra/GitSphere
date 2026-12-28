@@ -144,9 +144,9 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/zinyando"><img src="https://avatars.githubusercontent.com/u/806774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zinyando"><b>Lennex Zinyando</b></a><br><sub>&#64;zinyando · 121 followers</sub></td>
-<td align="right"><b>1,947</b></td>
-<td align="right">1,686</td>
-<td align="right">261</td>
+<td align="right"><b>1,969</b></td>
+<td align="right">1,705</td>
+<td align="right">264</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -882,8 +882,8 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/TaqsBlaze"><img src="https://avatars.githubusercontent.com/u/33166177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaqsBlaze"><b>Tanaka Chinengundu</b></a><br><sub>&#64;TaqsBlaze · 61 followers</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">295</td>
+<td align="right"><b>344</b></td>
+<td align="right">294</td>
 <td align="right">21</td>
 <td align="right">0</td>
 <td align="right">9</td>
@@ -1082,8 +1082,8 @@
 | 246 | [Sean C Ngwenya](https://github.com/sean-ngwenya) <sub>&#64;sean-ngwenya</sub> | **145** | 125 | 7 | 0 | 0 |
 | 247 | [John Mugabe](https://github.com/johnmugabe) <sub>&#64;johnmugabe</sub> | **144** | 118 | 5 | 0 | 0 |
 | 248 | [Munashe Emmanuel Chipanga](https://github.com/munacips) <sub>&#64;munacips</sub> | **143** | 136 | 0 | 0 | 0 |
-| 249 | [Brendon Ngirazi](https://github.com/Ju99ernaut) <sub>&#64;Ju99ernaut</sub> | **143** | 135 | 1 | 0 | 0 |
-| 250 | [LEEROY MUKUDU](https://github.com/mukuduleeroy) <sub>&#64;mukuduleeroy</sub> | **143** | 129 | 0 | 0 | 0 |
+| 249 | [LEEROY MUKUDU](https://github.com/mukuduleeroy) <sub>&#64;mukuduleeroy</sub> | **143** | 129 | 0 | 0 | 0 |
+| 250 | [Brendon Ngirazi](https://github.com/Ju99ernaut) <sub>&#64;Ju99ernaut</sub> | **142** | 134 | 1 | 0 | 0 |
 
 </details>
 
@@ -1874,7 +1874,7 @@
 | 4 | [visual-zimbabwe](https://github.com/visual-zimbabwe) <sub>&#64;visual-zimbabwe</sub> | **392** | #41 |
 | 5 | [Atipamara](https://github.com/tate2301) <sub>&#64;tate2301</sub> | **390** | #11 |
 | 6 | [Anesu Prince Ndava](https://github.com/senior-netizen) <sub>&#64;senior-netizen</sub> | **331** | #33 |
-| 7 | [Lennex Zinyando](https://github.com/zinyando) <sub>&#64;zinyando</sub> | **261** | #14 |
+| 7 | [Lennex Zinyando](https://github.com/zinyando) <sub>&#64;zinyando</sub> | **264** | #14 |
 | 8 | [Moreblessing Nyemba](https://github.com/morebnyemba) <sub>&#64;morebnyemba</sub> | **237** | #6 |
 | 9 | [Donald Chinhuru](https://github.com/DonnC) <sub>&#64;DonnC</sub> | **204** | #24 |
 | 10 | [George Guvamatanga (Munyoro)](https://github.com/georgemunyoro) <sub>&#64;georgemunyoro</sub> | **197** | #26 |

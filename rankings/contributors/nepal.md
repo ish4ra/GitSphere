@@ -1327,19 +1327,19 @@
 | 483 | [Surya Bhusal](https://github.com/sbhusal123) <sub>&#64;sbhusal123</sub> | **133** | 125 | 0 | 0 | 0 |
 | 484 | [Stromcloud](https://github.com/Stromcloud) <sub>&#64;Stromcloud</sub> | **133** | 27 | 2 | 1 | 1 |
 | 485 | [Roshan Lamichhane](https://github.com/roshanlc) <sub>&#64;roshanlc</sub> | **132** | 130 | 0 | 0 | 0 |
-| 486 | [NIranjan Lamichhane](https://github.com/NiranjanNlc) <sub>&#64;NiranjanNlc</sub> | **131** | 115 | 4 | 0 | 0 |
-| 487 | [Bhavesh Adhikari](https://github.com/bhaveshadhikari) <sub>&#64;bhaveshadhikari</sub> | **131** | 111 | 1 | 0 | 0 |
-| 488 | [Aayush](https://github.com/Balamiayush) <sub>&#64;Balamiayush</sub> | **130** | 101 | 0 | 0 | 0 |
-| 489 | [Sarbagya Dhaubanjar](https://github.com/sarbagyastha) <sub>&#64;sarbagyastha</sub> | **128** | 111 | 14 | 2 | 0 |
-| 490 | [ArpanParajuli](https://github.com/ArpanParajuli) <sub>&#64;ArpanParajuli</sub> | **128** | 107 | 2 | 0 | 0 |
-| 491 | [Ankit Adhikari](https://github.com/AnkitAdhikari) <sub>&#64;AnkitAdhikari</sub> | **127** | 111 | 0 | 0 | 0 |
-| 492 | [Paurakh Sharma Humagain](https://github.com/paurakhsharma) <sub>&#64;paurakhsharma</sub> | **127** | 83 | 27 | 11 | 4 |
-| 493 | [kailash0x01](https://github.com/corrupted-brain) <sub>&#64;corrupted-brain</sub> | **126** | 123 | 0 | 0 | 1 |
-| 494 | [Suman Shrestha](https://github.com/Xumanstha) <sub>&#64;Xumanstha</sub> | **126** | 97 | 5 | 0 | 0 |
-| 495 | [Animesh Dhakal](https://github.com/animeshdhakal) <sub>&#64;animeshdhakal</sub> | **125** | 112 | 1 | 0 | 0 |
-| 496 | [Nishan Dhakal](https://github.com/nishan023) <sub>&#64;nishan023</sub> | **125** | 64 | 27 | 0 | 0 |
-| 497 | [Jibachh Singh](https://github.com/JibachhhMahto764) <sub>&#64;JibachhhMahto764</sub> | **124** | 112 | 0 | 0 | 1 |
-| 498 | [Aayush Shrestha](https://github.com/Aayushstha1) <sub>&#64;Aayushstha1</sub> | **124** | 109 | 5 | 0 | 0 |
+| 486 | [Bhavesh Adhikari](https://github.com/bhaveshadhikari) <sub>&#64;bhaveshadhikari</sub> | **131** | 111 | 1 | 0 | 0 |
+| 487 | [Aayush](https://github.com/Balamiayush) <sub>&#64;Balamiayush</sub> | **130** | 101 | 0 | 0 | 0 |
+| 488 | [Sarbagya Dhaubanjar](https://github.com/sarbagyastha) <sub>&#64;sarbagyastha</sub> | **128** | 111 | 14 | 2 | 0 |
+| 489 | [ArpanParajuli](https://github.com/ArpanParajuli) <sub>&#64;ArpanParajuli</sub> | **128** | 107 | 2 | 0 | 0 |
+| 490 | [Ankit Adhikari](https://github.com/AnkitAdhikari) <sub>&#64;AnkitAdhikari</sub> | **127** | 111 | 0 | 0 | 0 |
+| 491 | [Paurakh Sharma Humagain](https://github.com/paurakhsharma) <sub>&#64;paurakhsharma</sub> | **127** | 83 | 27 | 11 | 4 |
+| 492 | [kailash0x01](https://github.com/corrupted-brain) <sub>&#64;corrupted-brain</sub> | **126** | 123 | 0 | 0 | 1 |
+| 493 | [Suman Shrestha](https://github.com/Xumanstha) <sub>&#64;Xumanstha</sub> | **126** | 97 | 5 | 0 | 0 |
+| 494 | [Animesh Dhakal](https://github.com/animeshdhakal) <sub>&#64;animeshdhakal</sub> | **125** | 112 | 1 | 0 | 0 |
+| 495 | [Nishan Dhakal](https://github.com/nishan023) <sub>&#64;nishan023</sub> | **125** | 64 | 27 | 0 | 0 |
+| 496 | [Jibachh Singh](https://github.com/JibachhhMahto764) <sub>&#64;JibachhhMahto764</sub> | **124** | 112 | 0 | 0 | 1 |
+| 497 | [Aayush Shrestha](https://github.com/Aayushstha1) <sub>&#64;Aayushstha1</sub> | **124** | 109 | 5 | 0 | 0 |
+| 498 | [NIranjan Lamichhane](https://github.com/NiranjanNlc) <sub>&#64;NiranjanNlc</sub> | **123** | 109 | 3 | 0 | 0 |
 | 499 | [Shekhar Ghimire](https://github.com/subhamghimire) <sub>&#64;subhamghimire</sub> | **123** | 105 | 7 | 0 | 0 |
 | 500 | [SUNIL KARKI](https://github.com/NSPFD) <sub>&#64;NSPFD</sub> | **123** | 95 | 2 | 0 | 0 |
 

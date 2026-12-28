@@ -360,17 +360,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/CableDorado2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CableDorado2/Ikemen-Plus-Ultra"><b>CableDorado2/Ikemen-Plus-Ultra</b></a><br><sub>Updated branch of the classic S-SIZE IKEMEN. (An Open Source 2D Fighting Game Engine that contains New Features and imp…</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">25</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/NTBBloodbath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NTBBloodbath/sweetie.nvim"><b>NTBBloodbath/sweetie.nvim</b></a><br><sub>A clean, delightful and highly customizable Neovim colorscheme written in Lua</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">5</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/CableDorado2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CableDorado2/Ikemen-Plus-Ultra"><b>CableDorado2/Ikemen-Plus-Ultra</b></a><br><sub>Updated branch of the classic S-SIZE IKEMEN. (An Open Source 2D Fighting Game Engine that contains New Features and imp…</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">25</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">51</td>

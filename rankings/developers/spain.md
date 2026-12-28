@@ -775,8 +775,8 @@
 | 141 | [Gavin King](https://github.com/gavinking) <sub>&#64;gavinking</sub> | **671** | 57 | <sub>Barcelona, Spain</sub> |
 | 142 | [Jose Antonio Olmos](https://github.com/Jaolmos) <sub>&#64;Jaolmos</sub> | **671** | 45 | <sub>Spain</sub> |
 | 143 | [Dmitri Pavlutin](https://github.com/panzerdp) <sub>&#64;panzerdp</sub> | **666** | 6 | <sub>Torredembarra, Spain</sub> |
-| 144 | [Pedro M. Baeza](https://github.com/pedrobaeza) <sub>&#64;pedrobaeza</sub> | **665** | 59 | <sub>Spain</sub> |
-| 145 | [José Luis González Sánchez](https://github.com/joseluisgs) <sub>&#64;joseluisgs</sub> | **664** | 437 | <sub>Leganés (Madrid)</sub> |
+| 144 | [José Luis González Sánchez](https://github.com/joseluisgs) <sub>&#64;joseluisgs</sub> | **665** | 438 | <sub>Leganés (Madrid)</sub> |
+| 145 | [Pedro M. Baeza](https://github.com/pedrobaeza) <sub>&#64;pedrobaeza</sub> | **665** | 59 | <sub>Spain</sub> |
 | 146 | [Francisco Rodriguez-Sanchez](https://github.com/Pakillo) <sub>&#64;Pakillo</sub> | **661** | 76 | <sub>Sevilla, Spain</sub> |
 | 147 | [Adrià Fontcuberta](https://github.com/afontcu) <sub>&#64;afontcu</sub> | **649** | 82 | <sub>Caldes de Montbui, Catalunya</sub> |
 | 148 | [Luis José Sánchez](https://github.com/LuisJoseSanchez) <sub>&#64;LuisJoseSanchez</sub> | **644** | 154 | <sub>Málaga (Spain)</sub> |
@@ -951,7 +951,7 @@
 | 309 | [Seyed Mostafa Hashemian](https://github.com/SMOSTAFAH1) <sub>&#64;SMOSTAFAH1</sub> | **336** | 13 | <sub>Spain, Madrid</sub> |
 | 310 | [Salvador Díaz Fau](https://github.com/salvadordf) <sub>&#64;salvadordf</sub> | **335** | 34 | <sub>Zaragoza, Spain</sub> |
 | 311 | [chanti.dev](https://github.com/devch-tech) <sub>&#64;devch-tech</sub> | **335** | 11 | <sub>Madrid</sub> |
-| 312 | [Manuel Romero](https://github.com/mrm8488) <sub>&#64;mrm8488</sub> | **333** | 323 | <sub>Madrid, Spain</sub> |
+| 312 | [Manuel Romero](https://github.com/mrm8488) <sub>&#64;mrm8488</sub> | **334** | 323 | <sub>Madrid, Spain</sub> |
 | 313 | [Adolfo Sanz De Diego](https://github.com/asanzdiego) <sub>&#64;asanzdiego</sub> | **332** | 91 | <sub>Madrid</sub> |
 | 314 | [Thomas Wilburn](https://github.com/thomaswilburn) <sub>&#64;thomaswilburn</sub> | **331** | 84 | <sub>Madrid, Spain</sub> |
 | 315 | [asher](https://github.com/Beelzenef) <sub>&#64;Beelzenef</sub> | **330** | 129 | <sub>Malaga, Andalusia, Spain</sub> |

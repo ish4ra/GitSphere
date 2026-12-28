@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylartaylor"><b>skylar taylor</b></a><br><sub>&#64;skylartaylor</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">41</td>
+<td><sub>costa rica</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/AlonsoGuevara"><img src="https://avatars.githubusercontent.com/u/3671933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlonsoGuevara"><b>Alonso Guevara</b></a><br><sub>&#64;AlonsoGuevara</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">2</td>
 <td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylartaylor"><b>skylar taylor</b></a><br><sub>&#64;skylartaylor</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">41</td>
-<td><sub>costa rica</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/carlfm01"><img src="https://avatars.githubusercontent.com/u/32177100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlfm01"><b>Carlos Fonseca</b></a><br><sub>&#64;carlfm01</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">68</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/Benjamin-Solano"><img src="https://avatars.githubusercontent.com/u/71620534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benjamin-Solano"><b>Benjamín</b></a><br><sub>&#64;Benjamin-Solano</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">15</td>
 <td><sub>San Jose / Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/carlfm01"><img src="https://avatars.githubusercontent.com/u/32177100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlfm01"><b>Carlos Fonseca</b></a><br><sub>&#64;carlfm01</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">68</td>
+<td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>

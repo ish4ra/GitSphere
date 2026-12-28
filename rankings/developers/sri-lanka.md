@@ -848,7 +848,7 @@
 | 214 | [Gunarakulan Gunaretnam](https://github.com/gunarakulangunaretnam) <sub>&#64;gunarakulangunaretnam</sub> | **110** | 73 | <sub>Sri Lanka</sub> |
 | 215 | [Posandu Mapa](https://github.com/Posandu) <sub>&#64;Posandu</sub> | **109** | 65 | <sub>Sri Lanka</sub> |
 | 216 | [Sewvandi Promodya Wickramasinghe](https://github.com/Sewvandiii) <sub>&#64;Sewvandiii</sub> | **108** | 79 | <sub>Galle, Sri Lanka</sub> |
-| 217 | [Navod Peiris](https://github.com/NavodPeiris) <sub>&#64;NavodPeiris</sub> | **108** | 69 | <sub>Colombo, Sri Lanka</sub> |
+| 217 | [Navod Peiris](https://github.com/NavodPeiris) <sub>&#64;NavodPeiris</sub> | **108** | 70 | <sub>Colombo, Sri Lanka</sub> |
 | 218 | [Onaliy Vinukiy Jayawardana](https://github.com/OnaliyVinukiy) <sub>&#64;OnaliyVinukiy</sub> | **108** | 65 | <sub>Sri Lanka</sub> |
 | 219 | [DarkCyberPrekash](https://github.com/Prekarshamaxx123) <sub>&#64;Prekarshamaxx123</sub> | **108** | 42 | <sub>Sri lanka</sub> |
 | 220 | [Thiya Senanayake](https://github.com/Thiya18) <sub>&#64;Thiya18</sub> | **108** | 11 | <sub>SriLanka</sub> |

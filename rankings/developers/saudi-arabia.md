@@ -766,15 +766,15 @@
 | 132 | [Mamdouh](https://github.com/Mamdouh66) <sub>&#64;Mamdouh66</sub> | **104** | 37 | <sub>Riyadh</sub> |
 | 133 | [Ruyuf Hussein Alhumaidi](https://github.com/Reyoof11) <sub>&#64;Reyoof11</sub> | **104** | 11 | <sub>Saudi arabia 🇸🇦</sub> |
 | 134 | [Muhammad Alrabeiah](https://github.com/malrabeiah) <sub>&#64;malrabeiah</sub> | **104** | 6 | <sub>Riyadh, Saudi Arabia</sub> |
-| 135 | [🇲🇴🇭🇦🇲🇲🇪🇩 🇧🇮🇳 🇯🇺🇧🇦🇾🇷](https://github.com/PaTarY0t) <sub>&#64;PaTarY0t</sub> | **102** | 31 | <sub>saudi arabia</sub> |
-| 136 | [Dmitrii Khizbullin](https://github.com/dmitrii-khizbullin) <sub>&#64;dmitrii-khizbullin</sub> | **102** | 29 | <sub>KAUST, Saudi Arabia</sub> |
-| 137 | [AbdulRhman Alfaifi](https://github.com/AbdulRhmanAlfaifi) <sub>&#64;AbdulRhmanAlfaifi</sub> | **102** | 24 | <sub>Riyadh</sub> |
-| 138 | [Danah Alsarrani](https://github.com/dralsarrani) <sub>&#64;dralsarrani</sub> | **102** | 15 | <sub>Kingdom of Saudi Arabia (KSA)</sub> |
-| 139 | [Shahid Sarwar](https://github.com/shahidothman06-tech) <sub>&#64;shahidothman06-tech</sub> | **102** | 6 | <sub>Jeddah</sub> |
-| 140 | [DEV.Sumayyah](https://github.com/Semsemq) <sub>&#64;Semsemq</sub> | **101** | 157 | <sub>saudia arabia</sub> |
-| 141 | [Moe Alabsi](https://github.com/devlomingo) <sub>&#64;devlomingo</sub> | **101** | 87 | <sub>Saudi Arabia</sub> |
-| 142 | [Mohamad Osman](https://github.com/AI-MOO) <sub>&#64;AI-MOO</sub> | **101** | 42 | <sub>Saudi Arabia</sub> |
-| 143 | [AYMEN](https://github.com/AYMENJD) <sub>&#64;AYMENJD</sub> | **101** | 27 | <sub>Jeddah, Kingdom of Saudi Arabia</sub> |
+| 135 | [AYMEN](https://github.com/AYMENJD) <sub>&#64;AYMENJD</sub> | **103** | 27 | <sub>Jeddah, Kingdom of Saudi Arabia</sub> |
+| 136 | [Shahid Sarwar](https://github.com/shahidothman06-tech) <sub>&#64;shahidothman06-tech</sub> | **103** | 6 | <sub>Jeddah</sub> |
+| 137 | [🇲🇴🇭🇦🇲🇲🇪🇩 🇧🇮🇳 🇯🇺🇧🇦🇾🇷](https://github.com/PaTarY0t) <sub>&#64;PaTarY0t</sub> | **102** | 31 | <sub>saudi arabia</sub> |
+| 138 | [Dmitrii Khizbullin](https://github.com/dmitrii-khizbullin) <sub>&#64;dmitrii-khizbullin</sub> | **102** | 29 | <sub>KAUST, Saudi Arabia</sub> |
+| 139 | [AbdulRhman Alfaifi](https://github.com/AbdulRhmanAlfaifi) <sub>&#64;AbdulRhmanAlfaifi</sub> | **102** | 24 | <sub>Riyadh</sub> |
+| 140 | [Danah Alsarrani](https://github.com/dralsarrani) <sub>&#64;dralsarrani</sub> | **102** | 15 | <sub>Kingdom of Saudi Arabia (KSA)</sub> |
+| 141 | [DEV.Sumayyah](https://github.com/Semsemq) <sub>&#64;Semsemq</sub> | **101** | 157 | <sub>saudia arabia</sub> |
+| 142 | [Moe Alabsi](https://github.com/devlomingo) <sub>&#64;devlomingo</sub> | **101** | 87 | <sub>Saudi Arabia</sub> |
+| 143 | [Mohamad Osman](https://github.com/AI-MOO) <sub>&#64;AI-MOO</sub> | **101** | 42 | <sub>Saudi Arabia</sub> |
 | 144 | [Naif Alshaye](https://github.com/naifalshaye) <sub>&#64;naifalshaye</sub> | **99** | 27 | <sub>Saudi Arabia</sub> |
 | 145 | [Mohamad Bahamdain](https://github.com/imhmdb) <sub>&#64;imhmdb</sub> | **99** | 11 | <sub>Riyadh, SA</sub> |
 | 146 | [Paul Gavrikov](https://github.com/paulgavrikov) <sub>&#64;paulgavrikov</sub> | **98** | 76 | <sub>Saudi Arabia</sub> |
@@ -1680,7 +1680,7 @@
 | Makkah | 5 | ▏ | #376 <a href="https://github.com/mikbalarikan">&#64;mikbalarikan</a> |
 | Kingdom Saudi Arabia | 4 | ▏ | #20 <a href="https://github.com/u0pattern">&#64;u0pattern</a> |
 | Mecca | 3 | ▏ | #9 <a href="https://github.com/amoola1992">&#64;amoola1992</a> |
-| KAUST | 3 | ▏ | #136 <a href="https://github.com/dmitrii-khizbullin">&#64;dmitrii-khizbullin</a> |
+| KAUST | 3 | ▏ | #138 <a href="https://github.com/dmitrii-khizbullin">&#64;dmitrii-khizbullin</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

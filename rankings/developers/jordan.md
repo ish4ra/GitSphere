@@ -750,12 +750,12 @@
 | 116 | [Abdallah Alwarawreh](https://github.com/Abdallah-Alwarawreh) <sub>&#64;Abdallah-Alwarawreh</sub> | **57** | 27 | <sub>Amman, Jordan</sub> |
 | 117 | [Nihad Zeidan](https://github.com/NihadZeidan) <sub>&#64;NihadZeidan</sub> | **56** | 59 | <sub>Jordan</sub> |
 | 118 | [Razan Srour](https://github.com/Srourrzan) <sub>&#64;Srourrzan</sub> | **56** | 46 | <sub>Amman, Jordan</sub> |
-| 119 | [Saif Alaqqad](https://github.com/SaifAqqad) <sub>&#64;SaifAqqad</sub> | **55** | 47 | <sub>Amman, Jordan</sub> |
-| 120 | [Tamer Tahamoqa](https://github.com/tamerthamoqa) <sub>&#64;tamerthamoqa</sub> | **55** | 21 | <sub>Amman, Jordan</sub> |
-| 121 | [Mujahed Altahleh](https://github.com/mtahle) <sub>&#64;mtahle</sub> | **54** | 136 | <sub>Amman, Jordan</sub> |
-| 122 | [Abdullah Al-Faqeir](https://github.com/AbdullahFaqeir) <sub>&#64;AbdullahFaqeir</sub> | **54** | 95 | <sub>Amman, Jordan</sub> |
-| 123 | [Amal A. Al-Dajah](https://github.com/AmalAldajah) <sub>&#64;AmalAldajah</sub> | **54** | 7 | <sub>Jordan</sub> |
-| 124 | [Salam Mustafa](https://github.com/salammustafa728) <sub>&#64;salammustafa728</sub> | **53** | 68 | <sub>Amman, Jordan</sub> |
+| 119 | [Tamer Tahamoqa](https://github.com/tamerthamoqa) <sub>&#64;tamerthamoqa</sub> | **55** | 21 | <sub>Amman, Jordan</sub> |
+| 120 | [Mujahed Altahleh](https://github.com/mtahle) <sub>&#64;mtahle</sub> | **54** | 136 | <sub>Amman, Jordan</sub> |
+| 121 | [Abdullah Al-Faqeir](https://github.com/AbdullahFaqeir) <sub>&#64;AbdullahFaqeir</sub> | **54** | 95 | <sub>Amman, Jordan</sub> |
+| 122 | [Amal A. Al-Dajah](https://github.com/AmalAldajah) <sub>&#64;AmalAldajah</sub> | **54** | 7 | <sub>Jordan</sub> |
+| 123 | [Salam Mustafa](https://github.com/salammustafa728) <sub>&#64;salammustafa728</sub> | **53** | 68 | <sub>Amman, Jordan</sub> |
+| 124 | [Saif Alaqqad](https://github.com/SaifAqqad) <sub>&#64;SaifAqqad</sub> | **53** | 47 | <sub>Amman, Jordan</sub> |
 | 125 | [Mohamed Alhasan](https://github.com/mohamedalhasann) <sub>&#64;mohamedalhasann</sub> | **53** | 17 | <sub>Jordan</sub> |
 | 126 | [Tambi Jalouqa](https://github.com/tambijalouqa) <sub>&#64;tambijalouqa</sub> | **53** | 16 | <sub>Jordan</sub> |
 | 127 | [Mohamad Sheikh Alshabab](https://github.com/MohamadSheikhAlshabab) <sub>&#64;MohamadSheikhAlshabab</sub> | **52** | 226 | <sub>Amman, Jordan</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,424 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,426 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 14 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

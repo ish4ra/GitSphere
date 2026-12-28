@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/nomore"><b>globalmpc/nomore</b></a><br><sub>Finds the corrections you keep repeating to Claude Code and turns them into evidence-backed CLAUDE.md rules. Local CLI,…</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>

@@ -206,21 +206,21 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/savonarola"><img src="https://avatars.githubusercontent.com/u/4236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savonarola"><b>Ilia Averianov</b></a><br><sub>&#64;savonarola · 119 followers</sub></td>
+<td align="right"><b>2,105</b></td>
+<td align="right">1,552</td>
+<td align="right">205</td>
+<td align="right">323</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/lauriszz123"><img src="https://avatars.githubusercontent.com/u/13188838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauriszz123"><b>Laurynas</b></a><br><sub>&#64;lauriszz123 · 2 followers</sub></td>
 <td align="right"><b>2,076</b></td>
 <td align="right">1,565</td>
 <td align="right">79</td>
 <td align="right">7</td>
 <td align="right">400</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/savonarola"><img src="https://avatars.githubusercontent.com/u/4236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savonarola"><b>Ilia Averianov</b></a><br><sub>&#64;savonarola · 119 followers</sub></td>
-<td align="right"><b>2,075</b></td>
-<td align="right">1,540</td>
-<td align="right">199</td>
-<td align="right">312</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Elijas"><img src="https://avatars.githubusercontent.com/u/4084885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elijas"><b>Elijas Dapšauskas</b></a><br><sub>&#64;Elijas · 230 followers</sub></td>
+<td><a href="https://github.com/Elijas"><img src="https://avatars.githubusercontent.com/u/4084885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elijas"><b>Elijas Dapšauskas</b></a><br><sub>&#64;Elijas · 229 followers</sub></td>
 <td align="right"><b>1,447</b></td>
 <td align="right">1,403</td>
 <td align="right">16</td>
@@ -783,10 +783,10 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/GiedriusS"><img src="https://avatars.githubusercontent.com/u/2377233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiedriusS"><b>Giedrius Statkevičius</b></a><br><sub>&#64;GiedriusS · 109 followers</sub></td>
-<td align="right"><b>612</b></td>
-<td align="right">333</td>
-<td align="right">101</td>
-<td align="right">168</td>
+<td align="right"><b>596</b></td>
+<td align="right">323</td>
+<td align="right">97</td>
+<td align="right">167</td>
 <td align="right">8</td>
 </tr>
 <tr>
@@ -1891,7 +1891,7 @@
 | 🥇 | [Igor Savin](https://github.com/kibertoad) <sub>&#64;kibertoad</sub> | **3,657** | #1 |
 | 🥈 | [Raimondas Rimkevičius](https://github.com/MekDrop) <sub>&#64;MekDrop</sub> | **2,941** | #2 |
 | 🥉 | [Juozas Polikevičius](https://github.com/Onixaz) <sub>&#64;Onixaz</sub> | **1,097** | #12 |
-| 4 | [Laurynas](https://github.com/lauriszz123) <sub>&#64;lauriszz123</sub> | **400** | #21 |
+| 4 | [Laurynas](https://github.com/lauriszz123) <sub>&#64;lauriszz123</sub> | **400** | #22 |
 | 5 | [Xianpeng Shen](https://github.com/shenxianpeng) <sub>&#64;shenxianpeng</sub> | **322** | #5 |
 | 6 | [Arturas Razinkovas-Baziukas](https://github.com/razinkele) <sub>&#64;razinkele</sub> | **266** | #3 |
 | 7 | [MetaVision](https://github.com/adminmetavision-rgb) <sub>&#64;adminmetavision-rgb</sub> | **265** | #134 |
@@ -1905,7 +1905,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,141 discovered developers (841 awaiting measurement).
+- **Measured:** 1,300 of 2,192 discovered developers (892 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 26 of 135 in round 1.

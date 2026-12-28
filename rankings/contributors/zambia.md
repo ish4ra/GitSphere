@@ -818,21 +818,21 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/ikayz"><img src="https://avatars.githubusercontent.com/u/31007212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikayz"><b>Isaac Miti</b></a><br><sub>&#64;ikayz · 71 followers</sub></td>
+<td align="right"><b>257</b></td>
+<td align="right">194</td>
+<td align="right">9</td>
+<td align="right">1</td>
+<td align="right">31</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/StevenKayelu"><img src="https://avatars.githubusercontent.com/u/115345727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenKayelu"><b>DevGen Solutions</b></a><br><sub>&#64;StevenKayelu · 1 followers</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">246</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/ikayz"><img src="https://avatars.githubusercontent.com/u/31007212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikayz"><b>Isaac Miti</b></a><br><sub>&#64;ikayz · 71 followers</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">191</td>
-<td align="right">9</td>
-<td align="right">1</td>
-<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1912,7 +1912,7 @@
 | 6 | [CHISHIBE KABWE](https://github.com/chishibekabwe7) <sub>&#64;chishibekabwe7</sub> | **36** | #58 |
 | 7 | [Chanda Mulenga](https://github.com/stctheproducer) <sub>&#64;stctheproducer</sub> | **36** | #317 |
 | 8 | [Zyambo](https://github.com/sangwani-coder) <sub>&#64;sangwani-coder</sub> | **33** | #37 |
-| 9 | [Isaac Miti](https://github.com/ikayz) <sub>&#64;ikayz</sub> | **31** | #90 |
+| 9 | [Isaac Miti](https://github.com/ikayz) <sub>&#64;ikayz</sub> | **31** | #89 |
 | 10 | [Funduluka Shangala](https://github.com/fshangala) <sub>&#64;fshangala</sub> | **30** | #65 |
 
 </details>

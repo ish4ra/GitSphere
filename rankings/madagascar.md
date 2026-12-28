@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/luckasRanarison.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luckasRanarison/nvim-devdocs"><b>luckasRanarison/nvim-devdocs</b></a> <sub>archived</sub><br><sub>Neovim DevDocs integration</sub></td>
 <td align="right"><b>276</b></td>
-<td align="right">30</td>
+<td align="right">29</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 17 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 100 of 174 in round 1.
+- **Location discovery:** term 103 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

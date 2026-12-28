@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/awesome-telegram"><b>kalanakt/awesome-telegram</b></a><br><sub>A curated list of awesome telegram groups, channels, bots, open source projects And Libraries</sub></td>
 <td align="right"><b>293</b></td>
-<td align="right">203</td>
+<td align="right">210</td>
 <td>—</td>
 </tr>
 <tr>

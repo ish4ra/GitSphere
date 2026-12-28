@@ -657,8 +657,8 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/akashgk"><img src="https://avatars.githubusercontent.com/u/78728996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akashgk"><b>Akash G Krishnan</b></a><br><sub>&#64;akashgk · 55 followers</sub></td>
-<td align="right"><b>289</b></td>
-<td align="right">215</td>
+<td align="right"><b>288</b></td>
+<td align="right">214</td>
 <td align="right">62</td>
 <td align="right">0</td>
 <td align="right">1</td>

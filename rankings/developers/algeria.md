@@ -786,12 +786,12 @@
 | 152 | [Nassima Chelik](https://github.com/Chelik-Nassima) <sub>&#64;Chelik-Nassima</sub> | **110** | 6 | <sub>Algeria, Tiaret</sub> |
 | 153 | [Oussama Messabih](https://github.com/th3happybit) <sub>&#64;th3happybit</sub> | **109** | 80 | <sub>Algeria</sub> |
 | 154 | [Ali BOUZENA](https://github.com/bouzenaali) <sub>&#64;bouzenaali</sub> | **109** | 60 | <sub>Bejaia, Algeria</sub> |
-| 155 | [Abdelouahab Djoudi](https://github.com/djoudi) <sub>&#64;djoudi</sub> | **106** | 1,078 | <sub>Alger Algeria</sub> |
-| 156 | [Zakaria](https://github.com/zaki031) <sub>&#64;zaki031</sub> | **106** | 21 | <sub>Oran, Algeria</sub> |
-| 157 | [benassloun abdallah](https://github.com/BenAbdou1001) <sub>&#64;BenAbdou1001</sub> | **105** | 22 | <sub>Algeria,Alger</sub> |
-| 158 | [Younes1](https://github.com/Younes1u) <sub>&#64;Younes1u</sub> | **105** | 7 | <sub>Algérie</sub> |
-| 159 | [Abdessamed Britah](https://github.com/abdessamed-britah) <sub>&#64;abdessamed-britah</sub> | **104** | 13 | <sub>Algeria</sub> |
-| 160 | [Ahmed Belmehnouf](https://github.com/Untitled-Master) <sub>&#64;Untitled-Master</sub> | **103** | 162 | <sub>Algeria</sub> |
+| 155 | [Abdelouahab Djoudi](https://github.com/djoudi) <sub>&#64;djoudi</sub> | **106** | 1,080 | <sub>Alger Algeria</sub> |
+| 156 | [benassloun abdallah](https://github.com/BenAbdou1001) <sub>&#64;BenAbdou1001</sub> | **106** | 25 | <sub>Algeria,Alger</sub> |
+| 157 | [Zakaria](https://github.com/zaki031) <sub>&#64;zaki031</sub> | **106** | 21 | <sub>Oran, Algeria</sub> |
+| 158 | [Abdessamed Britah](https://github.com/abdessamed-britah) <sub>&#64;abdessamed-britah</sub> | **106** | 13 | <sub>Algeria</sub> |
+| 159 | [Younes1](https://github.com/Younes1u) <sub>&#64;Younes1u</sub> | **105** | 7 | <sub>Algérie</sub> |
+| 160 | [Ahmed Belmehnouf](https://github.com/Untitled-Master) <sub>&#64;Untitled-Master</sub> | **104** | 162 | <sub>Algeria</sub> |
 | 161 | [Toumi Meriem](https://github.com/Eve-SatOrU) <sub>&#64;Eve-SatOrU</sub> | **103** | 39 | <sub>algeria</sub> |
 | 162 | [hiba NEHILI](https://github.com/hibounashi) <sub>&#64;hibounashi</sub> | **103** | 34 | <sub>Algeria , Skikda &#124; Bejaia</sub> |
 | 163 | [Elaziz Dhia eddine](https://github.com/dhiaa00) <sub>&#64;dhiaa00</sub> | **103** | 28 | <sub>Algeria</sub> |
@@ -1674,7 +1674,7 @@
 | Tiaret | 10 | ▊ | #9 <a href="https://github.com/Younes-Charfaoui">&#64;Younes-Charfaoui</a> |
 | Annaba | 10 | ▊ | #32 <a href="https://github.com/01walid">&#64;01walid</a> |
 | Batna | 8 | ▌ | #287 <a href="https://github.com/BadreddineZatout">&#64;BadreddineZatout</a> |
-| Algérie | 7 | ▌ | #158 <a href="https://github.com/Younes1u">&#64;Younes1u</a> |
+| Algérie | 7 | ▌ | #159 <a href="https://github.com/Younes1u">&#64;Younes1u</a> |
 | Jijel | 6 | ▍ | #8 <a href="https://github.com/yasserbdj96">&#64;yasserbdj96</a> |
 | Alger | 6 | ▍ | #110 <a href="https://github.com/Habibouldmoussa">&#64;Habibouldmoussa</a> |
 | Blida | 6 | ▍ | #134 <a href="https://github.com/akramex-dz">&#64;akramex-dz</a> |

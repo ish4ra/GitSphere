@@ -5,7 +5,7 @@
 "country": {"code":"GS","name":"South Georgia & South Sandwich Islands","slug":"south-georgia-south-sandwich-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":102,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":18,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":102,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":21,"terms":22,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNTQwMzg5NjY=","name":"autossh","nameWithOwner":"Autossh/autossh","url":"https://github.com/Autossh/autossh","description":"This is an unofficial image,If you are the owner, you can apply for ownership.","stars":635,"forks":45,"primaryLanguage":"C","license":null,"createdAt":"2021-04-02T14:13:00Z","pushedAt":"2024-07-20T14:21:49Z","archived":false,"owner":{"login":"Autossh","name":"Autossh","type":"Organization","url":"https://github.com/Autossh","location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"R_kgDOMhLxVg","name":"pyjailbreaker","nameWithOwner":"jailctf/pyjailbreaker","url":"https://github.com/jailctf/pyjailbreaker","description":"Python sandbox escape wiki + payload generator","stars":148,"forks":4,"primaryLanguage":"Python","license":null,"createdAt":"2024-08-09T01:26:02Z","pushedAt":"2024-09-18T05:35:54Z","archived":false,"owner":{"login":"jailctf","name":"jailctf","type":"Organization","url":"https://github.com/jailctf","location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOLGDRng","name":"omgitsiwn.github.io","nameWithOwner":"yuptune/omgitsiwn.github.io","url":"https://github.com/yuptune/omgitsiwn.github.io","description":"RAHHHHHHHHHHHHHH","stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2024-01-17T14:12:17Z","pushedAt":"2024-01-17T14:31:57Z","archived":false,"owner":{"login":"yuptune","name":null,"type":"User","url":"https://github.com/yuptune","location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDOHbCTcQ","name":"SlideServer","nameWithOwner":"yuptune/SlideServer","url":"https://github.com/yuptune/SlideServer","description":"fart","stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2022-05-30T22:18:23Z","pushedAt":"2022-11-13T17:51:55Z","archived":false,"owner":{"login":"yuptune","name":null,"type":"User","url":"https://github.com/yuptune","location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "c756276075a1f75c",
-"updatedAt": "2026-12-28T01:16:00.796Z",
+"contentHash": "be667931186537fd",
+"updatedAt": "2026-12-28T04:12:10.110Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-28T01:16:00.796Z"
+"generatedAt": "2026-12-28T04:12:10.110Z"
 }

@@ -402,31 +402,31 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/gpbonillas"><img src="https://avatars.githubusercontent.com/u/1267208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gpbonillas"><b>Patricio Bonilla</b></a><br><sub>&#64;gpbonillas</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">77</td>
-<td><sub>Santo Domingo, Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/VeronicaGuaman"><img src="https://avatars.githubusercontent.com/u/70024610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VeronicaGuaman"><b>Verónica Guamán</b></a><br><sub>&#64;VeronicaGuaman</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">33</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/GianniCarlo"><img src="https://avatars.githubusercontent.com/u/14112819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GianniCarlo"><b>Gianni Carlo</b></a><br><sub>&#64;GianniCarlo</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">29</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/bertil291utn"><img src="https://avatars.githubusercontent.com/u/24902525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bertil291utn"><b>Bertil Tandayamo</b></a><br><sub>&#64;bertil291utn</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">115</td>
 <td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/gpbonillas"><img src="https://avatars.githubusercontent.com/u/1267208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gpbonillas"><b>Patricio Bonilla</b></a><br><sub>&#64;gpbonillas</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">77</td>
+<td><sub>Santo Domingo, Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -1677,7 +1677,7 @@
 | Cuenca - Ecuador | 7 | ▍ | #82 <a href="https://github.com/vperilla">&#64;vperilla</a> |
 | Ambato | 6 | ▎ | #81 <a href="https://github.com/Patogol35">&#64;Patogol35</a> |
 | Loja - Ecuador | 5 | ▎ | #242 <a href="https://github.com/lsantiago">&#64;lsantiago</a> |
-| Santo Domingo | 4 | ▎ | #55 <a href="https://github.com/gpbonillas">&#64;gpbonillas</a> |
+| Santo Domingo | 4 | ▎ | #58 <a href="https://github.com/gpbonillas">&#64;gpbonillas</a> |
 | Loja-Ecuador | 4 | ▎ | #234 <a href="https://github.com/miltonlab">&#64;miltonlab</a> |
 | Ecuador-Milagro | 3 | ▏ | #96 <a href="https://github.com/denises99">&#64;denises99</a> |
 | Ibarra | 3 | ▏ | #235 <a href="https://github.com/JuanGuevara90">&#64;JuanGuevara90</a> |

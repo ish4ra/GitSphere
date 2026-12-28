@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/tochratana"><img src="https://avatars.githubusercontent.com/u/159990218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tochratana"><b>Toch Ratana</b></a><br><sub>&#64;tochratana</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">73</td>
-<td><sub>Phnom Penh, Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/keoKAY"><img src="https://avatars.githubusercontent.com/u/102707262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keoKAY"><b>KAY KEO</b></a><br><sub>&#64;keoKAY</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">88</td>
 <td><sub>phnom penh, cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/tochratana"><img src="https://avatars.githubusercontent.com/u/159990218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tochratana"><b>Toch Ratana</b></a><br><sub>&#64;tochratana</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">73</td>
+<td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -1681,7 +1681,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 33 of 174 in round 2.
+- **Location discovery:** term 36 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

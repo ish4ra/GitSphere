@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 389</sub> | <a href="../contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 394</sub> | <a href="../contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>389</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>394</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–389
+### Ranks 101–394
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -857,178 +857,183 @@
 | 223 | [01design](https://github.com/01design) <sub>&#64;01design</sub> | **0** | 1 | <sub>Paris, Nice, Monaco</sub> |
 | 224 | [ChaosBlaze](https://github.com/2n4ztvq7mg-png) <sub>&#64;2n4ztvq7mg-png</sub> | **0** | 1 | <sub>MONACO</sub> |
 | 225 | [shahan](https://github.com/5huhan) <sub>&#64;5huhan</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 226 | [Stephane B](https://github.com/a03173a) <sub>&#64;a03173a</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 227 | [Alpina](https://github.com/AliGera03) <sub>&#64;AliGera03</sub> | **0** | 1 | <sub>monaco</sub> |
-| 228 | [Brokecdx-](https://github.com/Brokecdx) <sub>&#64;Brokecdx</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 229 | [Monaco International Blockchain](https://github.com/CarolineMIB) <sub>&#64;CarolineMIB</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 230 | [Customly](https://github.com/ChristianDudek) <sub>&#64;ChristianDudek</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 231 | [Arnaud Bevilacqua](https://github.com/Dombevi) <sub>&#64;Dombevi</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 232 | [Electron-pas-libre](https://github.com/Electron-pas-libre) <sub>&#64;Electron-pas-libre</sub> | **0** | 1 | <sub>1 Rue Monaco</sub> |
-| 233 | [Exayes](https://github.com/Exayes) <sub>&#64;Exayes</sub> | **0** | 1 | <sub>Monako</sub> |
-| 234 | [fedeinmc](https://github.com/fedeinmc) <sub>&#64;fedeinmc</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 235 | [FranckyKujo](https://github.com/FranckyKujo) <sub>&#64;FranckyKujo</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 236 | [renato franzellin](https://github.com/franzellin) <sub>&#64;franzellin</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 237 | [gaspard leroy](https://github.com/gaspard1290) <sub>&#64;gaspard1290</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 238 | [Goronu](https://github.com/goronu) <sub>&#64;goronu</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 239 | [Julien Roche](https://github.com/I4getCircle) <sub>&#64;I4getCircle</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 240 | [Codetari.ID &#124; Fullstack Web Developer,…](https://github.com/idcodetari) <sub>&#64;idcodetari</sub> | **0** | 1 | <sub>Monte-Carlo, Jakarta, Monaco</sub> |
-| 241 | [Jaskablue](https://github.com/Jaskablue) <sub>&#64;Jaskablue</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 242 | [klarita Browwn](https://github.com/kbroowwn) <sub>&#64;kbroowwn</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 243 | [ManonMC98](https://github.com/ManonMC98) <sub>&#64;ManonMC98</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 244 | [Artem Vorobiev](https://github.com/mcmodels) <sub>&#64;mcmodels</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 245 | [Michele Tecchia](https://github.com/Michele-Tecchia) <sub>&#64;Michele-Tecchia</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 246 | [Neclosia](https://github.com/Neclosia) <sub>&#64;Neclosia</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 247 | [Papiteau](https://github.com/papiteaudogg-sketch) <sub>&#64;papiteaudogg-sketch</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 248 | [Peter98000](https://github.com/Peter98000) <sub>&#64;Peter98000</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 249 | [Emmanuel BERRE](https://github.com/rectacoda) <sub>&#64;rectacoda</sub> | **0** | 1 | <sub>MONACO</sub> |
-| 250 | [renivonbifamo](https://github.com/renivonbifamo) <sub>&#64;renivonbifamo</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 226 | [Kym4](https://github.com/9h09) <sub>&#64;9h09</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 227 | [Stephane B](https://github.com/a03173a) <sub>&#64;a03173a</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 228 | [Alpina](https://github.com/AliGera03) <sub>&#64;AliGera03</sub> | **0** | 1 | <sub>monaco</sub> |
+| 229 | [Brokecdx-](https://github.com/Brokecdx) <sub>&#64;Brokecdx</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 230 | [Monaco International Blockchain](https://github.com/CarolineMIB) <sub>&#64;CarolineMIB</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 231 | [Customly](https://github.com/ChristianDudek) <sub>&#64;ChristianDudek</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 232 | [Arnaud Bevilacqua](https://github.com/Dombevi) <sub>&#64;Dombevi</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 233 | [Electron-pas-libre](https://github.com/Electron-pas-libre) <sub>&#64;Electron-pas-libre</sub> | **0** | 1 | <sub>1 Rue Monaco</sub> |
+| 234 | [Exayes](https://github.com/Exayes) <sub>&#64;Exayes</sub> | **0** | 1 | <sub>Monako</sub> |
+| 235 | [fedeinmc](https://github.com/fedeinmc) <sub>&#64;fedeinmc</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 236 | [FranckyKujo](https://github.com/FranckyKujo) <sub>&#64;FranckyKujo</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 237 | [renato franzellin](https://github.com/franzellin) <sub>&#64;franzellin</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 238 | [gaspard leroy](https://github.com/gaspard1290) <sub>&#64;gaspard1290</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 239 | [Goronu](https://github.com/goronu) <sub>&#64;goronu</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 240 | [Julien Roche](https://github.com/I4getCircle) <sub>&#64;I4getCircle</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 241 | [Codetari.ID &#124; Fullstack Web Developer,…](https://github.com/idcodetari) <sub>&#64;idcodetari</sub> | **0** | 1 | <sub>Monte-Carlo, Jakarta, Monaco</sub> |
+| 242 | [begam88](https://github.com/IsXntrywwwsssss) <sub>&#64;IsXntrywwwsssss</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 243 | [Jaskablue](https://github.com/Jaskablue) <sub>&#64;Jaskablue</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 244 | [klarita Browwn](https://github.com/kbroowwn) <sub>&#64;kbroowwn</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 245 | [ManonMC98](https://github.com/ManonMC98) <sub>&#64;ManonMC98</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 246 | [Artem Vorobiev](https://github.com/mcmodels) <sub>&#64;mcmodels</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 247 | [Michele Tecchia](https://github.com/Michele-Tecchia) <sub>&#64;Michele-Tecchia</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 248 | [Neclosia](https://github.com/Neclosia) <sub>&#64;Neclosia</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 249 | [Papiteau](https://github.com/papiteaudogg-sketch) <sub>&#64;papiteaudogg-sketch</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 250 | [Peter98000](https://github.com/Peter98000) <sub>&#64;Peter98000</sub> | **0** | 1 | <sub>Monaco</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 251–389</b></summary>
+<summary><b>Ranks 251–394</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Rod Aoustin](https://github.com/rod-igt) <sub>&#64;rod-igt</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 252 | [sevntysixr](https://github.com/sevntysixr) <sub>&#64;sevntysixr</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 253 | [MergedWithoutTests](https://github.com/Shanttxs) <sub>&#64;Shanttxs</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 254 | [Shreejit Sen](https://github.com/ShreejitSen11) <sub>&#64;ShreejitSen11</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 255 | [Shree Ram IT Infotech](https://github.com/shreeramitinfotech) <sub>&#64;shreeramitinfotech</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 256 | [Slxrdd](https://github.com/Slxrdd) <sub>&#64;Slxrdd</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 257 | [StochasticVari](https://github.com/StochasticVari) <sub>&#64;StochasticVari</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 258 | [Tim](https://github.com/Timhagret11) <sub>&#64;Timhagret11</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 259 | [Tugarin888](https://github.com/Tugarin888) <sub>&#64;Tugarin888</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 260 | [ulyssefiorucci](https://github.com/ulyssefiorucci) <sub>&#64;ulyssefiorucci</sub> | **0** | 1 | <sub>monaco</sub> |
-| 261 | [vy6x](https://github.com/vy6x) <sub>&#64;vy6x</sub> | **0** | 1 | <sub>Monaco, Montecarlo</sub> |
-| 262 | [Volta.Quest](https://github.com/web3devworld) <sub>&#64;web3devworld</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 263 | [William DeProspo](https://github.com/willydepro) <sub>&#64;willydepro</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 264 | [Yurik001](https://github.com/Yurik001) <sub>&#64;Yurik001</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 265 | [Zaqnn](https://github.com/Zaqnn) <sub>&#64;Zaqnn</sub> | **0** | 1 | <sub>Monaco</sub> |
-| 266 | [K A R A](https://github.com/1337-Kara) <sub>&#64;1337-Kara</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 267 | [Pieter Abts](https://github.com/abtsanalysismonaco) <sub>&#64;abtsanalysismonaco</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 268 | [Adultress](https://github.com/Adultress) <sub>&#64;Adultress</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 269 | [Bansō](https://github.com/agence-banso) <sub>&#64;agence-banso</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 270 | [Essence Of Things](https://github.com/alexanderleo) <sub>&#64;alexanderleo</sub> | **0** | 0 | <sub>Moscow, Monaco, London</sub> |
-| 271 | [Evgeniy](https://github.com/alyoxs) <sub>&#64;alyoxs</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 272 | [Reni I Bifamo von](https://github.com/artistrevuerenivbifamomc2-dev) <sub>&#64;artistrevuerenivbifamomc2-dev</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 273 | [Baccana Digital Consulting](https://github.com/baccanadigitalconsultingmonaco) <sub>&#64;baccanadigitalconsultingmonaco</sub> | **0** | 0 | <sub>1 Avenue Henry Dunant, Palais d…</sub> |
-| 274 | [Bastien](https://github.com/Banana-Moon) <sub>&#64;Banana-Moon</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 275 | [Barbajuan](https://github.com/Barbajuan) <sub>&#64;Barbajuan</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 276 | [Barbara](https://github.com/barby1kudry) <sub>&#64;barby1kudry</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 277 | [bastien-weezago](https://github.com/bastien-weezago) <sub>&#64;bastien-weezago</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 278 | [Benoit NARCY](https://github.com/benjazz) <sub>&#64;benjazz</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 279 | [Opatipoverish](https://github.com/Bobbysingler) <sub>&#64;Bobbysingler</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 280 | [Bumer](https://github.com/Bumer-12) <sub>&#64;Bumer-12</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 281 | [canw3](https://github.com/canw3) <sub>&#64;canw3</sub> | **0** | 0 | <sub>monaco</sub> |
-| 282 | [carolinekallgren](https://github.com/carolinekallgren) <sub>&#64;carolinekallgren</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 283 | [Cadetino](https://github.com/cdtno08-stack) <sub>&#64;cdtno08-stack</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 284 | [Charles Gillespie](https://github.com/charlesgillespie) <sub>&#64;charlesgillespie</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 285 | [CharlesJ](https://github.com/ChJh9880) <sub>&#64;ChJh9880</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 286 | [ChristopheBonnet](https://github.com/ChristopheBonnet) <sub>&#64;ChristopheBonnet</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 287 | [Charles Maxime Moretti](https://github.com/CMMoretti) <sub>&#64;CMMoretti</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 288 | [Crimson](https://github.com/Crimson-Oliver) <sub>&#64;Crimson-Oliver</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 289 | [damien-isoart](https://github.com/damien-isoart) <sub>&#64;damien-isoart</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 290 | [damiendebreilly](https://github.com/damiendebreilly) <sub>&#64;damiendebreilly</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 291 | [David Berrin](https://github.com/davidberrin) <sub>&#64;davidberrin</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 292 | [Didier](https://github.com/didierberaldo) <sub>&#64;didierberaldo</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 293 | [Dionisk11](https://github.com/DionisK11) <sub>&#64;DionisK11</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 294 | [Dario Di Sotto](https://github.com/disotd) <sub>&#64;disotd</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 295 | [Dmitra Novikov](https://github.com/dmitronovikov89) <sub>&#64;dmitronovikov89</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 296 | [Dorian-SVG](https://github.com/dorianimp-svg) <sub>&#64;dorianimp-svg</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 297 | [Elite2110.2.0](https://github.com/Elite2110-2-0) <sub>&#64;Elite2110-2-0</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 298 | [Elizabeth Potter](https://github.com/elizapotter) <sub>&#64;elizapotter</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 299 | [ElsaPayaHeroicsCapital](https://github.com/ElsaPayaHeroicsCapital) <sub>&#64;ElsaPayaHeroicsCapital</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 300 | [endlessScrolling](https://github.com/endlessScrolling) <sub>&#64;endlessScrolling</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 301 | [Equipe Syselio](https://github.com/equipesyselio-stack) <sub>&#64;equipesyselio-stack</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 302 | [Flawever Lab](https://github.com/Flawever) <sub>&#64;Flawever</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 303 | [François Seneca](https://github.com/fseneca) <sub>&#64;fseneca</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 304 | [Julien Bonhomme](https://github.com/gdsjbonhomm) <sub>&#64;gdsjbonhomm</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 305 | [ROMANO ENERGY / ZEROWASTE](https://github.com/Ghostmc1) <sub>&#64;Ghostmc1</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 306 | [ɴ ɪ ᴋ ᴅ ᴇ ᴍ ᴏ](https://github.com/gobycompanion) <sub>&#64;gobycompanion</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 307 | [Juliette](https://github.com/Guliete) <sub>&#64;Guliete</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 308 | [hex-MC](https://github.com/hex-mc) <sub>&#64;hex-mc</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 309 | [Hsb](https://github.com/HitSerial) <sub>&#64;HitSerial</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 310 | [alexander](https://github.com/holyockto) <sub>&#64;holyockto</sub> | **0** | 0 | <sub>monaco</sub> |
-| 311 | [hrsmv](https://github.com/hrsmv) <sub>&#64;hrsmv</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 312 | [Ivano Carrara](https://github.com/icarrara) <sub>&#64;icarrara</sub> | **0** | 0 | <sub>Monaco (MC)</sub> |
-| 313 | [Mica&#95;L](https://github.com/iDboxMc) <sub>&#64;iDboxMc</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 314 | [dom](https://github.com/idontfeelsafe) <sub>&#64;idontfeelsafe</sub> | **0** | 0 | <sub>Monte Carlo, Monaco</sub> |
-| 315 | [iFraiski](https://github.com/iFraiski) <sub>&#64;iFraiski</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 316 | [impact2014MC](https://github.com/impact2014MC) <sub>&#64;impact2014MC</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 317 | [Carl Ryan](https://github.com/InquisitiveRyan) <sub>&#64;InquisitiveRyan</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 318 | [IT Monaco](https://github.com/itmonaco98-dot) <sub>&#64;itmonaco98-dot</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 319 | [No One Gonna Know](https://github.com/J3sk07) <sub>&#64;J3sk07</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 320 | [Jouko Ahvenainen](https://github.com/jahven) <sub>&#64;jahven</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 321 | [Jean (ExperianMA)](https://github.com/JeanEMA) <sub>&#64;JeanEMA</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 322 | [Jeremiah Allchin](https://github.com/JeremiahAllchin) <sub>&#64;JeremiahAllchin</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 323 | [Marek Študlar](https://github.com/JustMarek753) <sub>&#64;JustMarek753</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 324 | [keefnatrappe](https://github.com/keefqq) <sub>&#64;keefqq</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 325 | [kiwan](https://github.com/kiwan81) <sub>&#64;kiwan81</sub> | **0** | 0 | <sub>monaco</sub> |
-| 326 | [Léopold](https://github.com/leopoldvallauriexperian) <sub>&#64;leopoldvallauriexperian</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 327 | [Lion Sommerer](https://github.com/Lionsommerer1303) <sub>&#64;Lionsommerer1303</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 328 | [Logan](https://github.com/loganosiris) <sub>&#64;loganosiris</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 329 | [MACAN1NE](https://github.com/MACAN1NE) <sub>&#64;MACAN1NE</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 330 | [Luci4](https://github.com/mad-Luci4) <sub>&#64;mad-Luci4</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 331 | [Pierre-Marie Vaillant](https://github.com/madgency-app) <sub>&#64;madgency-app</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 332 | [maeva joineau](https://github.com/maevaj) <sub>&#64;maevaj</sub> | **0** | 0 | <sub>monaco</sub> |
-| 333 | [Joseph Kerr](https://github.com/Mag4105) <sub>&#64;Mag4105</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 334 | [maisondemonaco](https://github.com/maisondemonaco) <sub>&#64;maisondemonaco</sub> | **0** | 0 | <sub>Maison de Monaco</sub> |
-| 335 | [Marshmeel](https://github.com/Marshmeel) <sub>&#64;Marshmeel</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 336 | [Benjamin - Monte-Carlo Multimedia](https://github.com/mcm-benjamin) <sub>&#64;mcm-benjamin</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 337 | [Monaco SEO Agence](https://github.com/monacocreative1) <sub>&#64;monacocreative1</sub> | **0** | 0 | <sub>monaco</sub> |
-| 338 | [Monaco Fenêtres](https://github.com/monacofenetres) <sub>&#64;monacofenetres</sub> | **0** | 0 | <sub>9 Chem. de la Turbie, 98000 Mon…</sub> |
-| 339 | [Ignat Bobrovich](https://github.com/monacogg) <sub>&#64;monacogg</sub> | **0** | 0 | <sub>Tallinn &#124; Monaco &#124; Dubai</sub> |
-| 340 | [Matt Athauda](https://github.com/mxa03u) <sub>&#64;mxa03u</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 341 | [mzxm](https://github.com/mzxm) <sub>&#64;mzxm</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 342 | [Nicolas Pallottini](https://github.com/NicolasFederall) <sub>&#64;NicolasFederall</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 343 | [Olivier Donati](https://github.com/odonati) <sub>&#64;odonati</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 344 | [Martin MAINO](https://github.com/OneMart) <sub>&#64;OneMart</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 345 | [ꅏꃅꀤ꓄ꍟ ✺ ꋪꍏꌃꌃꀤ꓄](https://github.com/orangeff123-rgb) <sub>&#64;orangeff123-rgb</sub> | **0** | 0 | <sub>Principauté de Monaco</sub> |
-| 346 | [Otoneuro Monaco](https://github.com/otoneuro-monaco) <sub>&#64;otoneuro-monaco</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 347 | [W Yachts](https://github.com/pershing6x) <sub>&#64;pershing6x</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 348 | [Sacha Le Moign-Avalos](https://github.com/Pochy-Derme) <sub>&#64;Pochy-Derme</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 349 | [Reni Bifamo von](https://github.com/producerrenivbifamo) <sub>&#64;producerrenivbifamo</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 350 | [17you](https://github.com/qlfyouu-design) <sub>&#64;qlfyouu-design</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 351 | [RADJA](https://github.com/radja06200) <sub>&#64;radja06200</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 352 | [redditsoccerstreams](https://github.com/redditsoccerstreams) <sub>&#64;redditsoccerstreams</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 353 | [IvyDelay](https://github.com/RidSting) <sub>&#64;RidSting</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 354 | [Rocher Blanc](https://github.com/rocher-blanc-admin) <sub>&#64;rocher-blanc-admin</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 355 | [Romans777](https://github.com/RomansNesterenko) <sub>&#64;RomansNesterenko</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 356 | [Serge Avigdor](https://github.com/sergeavigdor) <sub>&#64;sergeavigdor</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 357 | [Signal Of Tech](https://github.com/SignalOfTech) <sub>&#64;SignalOfTech</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 358 | [Sergio Contaldo](https://github.com/skontald) <sub>&#64;skontald</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 359 | [Sotitis Varoutsikos](https://github.com/sotivar) <sub>&#64;sotivar</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 360 | [Dmitry Kucherov](https://github.com/starsintheroof1010-max) <sub>&#64;starsintheroof1010-max</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 361 | [Stef0675](https://github.com/Stef0675) <sub>&#64;Stef0675</sub> | **0** | 0 | <sub>Paris - Monaco - Nice</sub> |
-| 362 | [stefyazur](https://github.com/stefyazur) <sub>&#64;stefyazur</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 363 | [tram](https://github.com/sticktilt) <sub>&#64;sticktilt</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 364 | [Stipo](https://github.com/stipoTosic) <sub>&#64;stipoTosic</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 365 | [taisiyamonaco-ai](https://github.com/taisiyamonaco-ai) <sub>&#64;taisiyamonaco-ai</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 366 | [TechNews&amp;Tests](https://github.com/TechNewsTests) <sub>&#64;TechNewsTests</sub> | **0** | 0 | <sub>MONACO</sub> |
-| 367 | [TestamentMonaco](https://github.com/testamentmge) <sub>&#64;testamentmge</sub> | **0** | 0 | <sub>17 Boulevard des Moulins, 98000…</sub> |
-| 368 | [Saifuddeen Van Der Meer de Rothschild](https://github.com/TheNeverSOFT) <sub>&#64;TheNeverSOFT</sub> | **0** | 0 | <sub>Monaco-Ville</sub> |
-| 369 | [Reza Bayat](https://github.com/TheRezaBayat) <sub>&#64;TheRezaBayat</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 370 | [Thomas Hodges](https://github.com/thomashhodges) <sub>&#64;thomashhodges</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 371 | [Thunder post](https://github.com/thunder0666) <sub>&#64;thunder0666</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 372 | [donorezz](https://github.com/tiagobmw06) <sub>&#64;tiagobmw06</sub> | **0** | 0 | <sub>monaco</sub> |
-| 373 | [Tongchai Subboworn](https://github.com/tibitme) <sub>&#64;tibitme</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 374 | [Tuning Insider](https://github.com/tuninginsider) <sub>&#64;tuninginsider</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 375 | [UnusualFran](https://github.com/UnusualF) <sub>&#64;UnusualF</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 376 | [userwar1337](https://github.com/userwar1337) <sub>&#64;userwar1337</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 377 | [Valentin Audigie](https://github.com/vaudigie) <sub>&#64;vaudigie</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 378 | [VXL Network](https://github.com/vxl-dev) <sub>&#64;vxl-dev</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 379 | [.w2](https://github.com/w2noff) <sub>&#64;w2noff</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 380 | [websambamc](https://github.com/websambamc) <sub>&#64;websambamc</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 381 | [Exoworo &#124; Argo](https://github.com/weewee-source) <sub>&#64;weewee-source</sub> | **0** | 0 | <sub>6 Rue de la Turbie, 98000 Monaco</sub> |
-| 382 | [WGI007](https://github.com/WGI007) <sub>&#64;WGI007</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 383 | [Xavier Loison](https://github.com/Xavier-Loison-MD) <sub>&#64;Xavier-Loison-MD</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 384 | [Yacht Management &#124; JMS Yachting](https://github.com/yachtcrewt) <sub>&#64;yachtcrewt</sub> | **0** | 0 | <sub>Panorama Building C 57 Rue Grim…</sub> |
-| 385 | [Y not Consult](https://github.com/YnotConsult) <sub>&#64;YnotConsult</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 386 | [Yoann M.](https://github.com/yoannfederall) <sub>&#64;yoannfederall</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 387 | [youngcrackkerr](https://github.com/youngcrackkerr) <sub>&#64;youngcrackkerr</sub> | **0** | 0 | <sub>monaco</sub> |
-| 388 | [zagof](https://github.com/zagof) <sub>&#64;zagof</sub> | **0** | 0 | <sub>Monaco</sub> |
-| 389 | [ZECIMIA](https://github.com/Zecimia) <sub>&#64;Zecimia</sub> | **0** | 0 | <sub>MONACO</sub> |
+| 251 | [Emmanuel BERRE](https://github.com/rectacoda) <sub>&#64;rectacoda</sub> | **0** | 1 | <sub>MONACO</sub> |
+| 252 | [renivonbifamo](https://github.com/renivonbifamo) <sub>&#64;renivonbifamo</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 253 | [Rod Aoustin](https://github.com/rod-igt) <sub>&#64;rod-igt</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 254 | [sevntysixr](https://github.com/sevntysixr) <sub>&#64;sevntysixr</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 255 | [MergedWithoutTests](https://github.com/Shanttxs) <sub>&#64;Shanttxs</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 256 | [Shreejit Sen](https://github.com/ShreejitSen11) <sub>&#64;ShreejitSen11</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 257 | [Shree Ram IT Infotech](https://github.com/shreeramitinfotech) <sub>&#64;shreeramitinfotech</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 258 | [Slxrdd](https://github.com/Slxrdd) <sub>&#64;Slxrdd</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 259 | [StochasticVari](https://github.com/StochasticVari) <sub>&#64;StochasticVari</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 260 | [Tim](https://github.com/Timhagret11) <sub>&#64;Timhagret11</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 261 | [Tugarin888](https://github.com/Tugarin888) <sub>&#64;Tugarin888</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 262 | [ulyssefiorucci](https://github.com/ulyssefiorucci) <sub>&#64;ulyssefiorucci</sub> | **0** | 1 | <sub>monaco</sub> |
+| 263 | [vy6x](https://github.com/vy6x) <sub>&#64;vy6x</sub> | **0** | 1 | <sub>Monaco, Montecarlo</sub> |
+| 264 | [Volta.Quest](https://github.com/web3devworld) <sub>&#64;web3devworld</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 265 | [William DeProspo](https://github.com/willydepro) <sub>&#64;willydepro</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 266 | [Yurik001](https://github.com/Yurik001) <sub>&#64;Yurik001</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 267 | [Zaqnn](https://github.com/Zaqnn) <sub>&#64;Zaqnn</sub> | **0** | 1 | <sub>Monaco</sub> |
+| 268 | [10342](https://github.com/10342) <sub>&#64;10342</sub> | **0** | 0 | <sub>Principality of Monaco</sub> |
+| 269 | [K A R A](https://github.com/1337-Kara) <sub>&#64;1337-Kara</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 270 | [Pieter Abts](https://github.com/abtsanalysismonaco) <sub>&#64;abtsanalysismonaco</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 271 | [Adultress](https://github.com/Adultress) <sub>&#64;Adultress</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 272 | [Bansō](https://github.com/agence-banso) <sub>&#64;agence-banso</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 273 | [Essence Of Things](https://github.com/alexanderleo) <sub>&#64;alexanderleo</sub> | **0** | 0 | <sub>Moscow, Monaco, London</sub> |
+| 274 | [Evgeniy](https://github.com/alyoxs) <sub>&#64;alyoxs</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 275 | [Reni I Bifamo von](https://github.com/artistrevuerenivbifamomc2-dev) <sub>&#64;artistrevuerenivbifamomc2-dev</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 276 | [Baccana Digital Consulting](https://github.com/baccanadigitalconsultingmonaco) <sub>&#64;baccanadigitalconsultingmonaco</sub> | **0** | 0 | <sub>1 Avenue Henry Dunant, Palais d…</sub> |
+| 277 | [Bastien](https://github.com/Banana-Moon) <sub>&#64;Banana-Moon</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 278 | [Barbajuan](https://github.com/Barbajuan) <sub>&#64;Barbajuan</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 279 | [Barbara](https://github.com/barby1kudry) <sub>&#64;barby1kudry</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 280 | [bastien-weezago](https://github.com/bastien-weezago) <sub>&#64;bastien-weezago</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 281 | [Benoit NARCY](https://github.com/benjazz) <sub>&#64;benjazz</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 282 | [blackwire ⌬](https://github.com/blackwire451) <sub>&#64;blackwire451</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 283 | [Opatipoverish](https://github.com/Bobbysingler) <sub>&#64;Bobbysingler</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 284 | [Bumer](https://github.com/Bumer-12) <sub>&#64;Bumer-12</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 285 | [canw3](https://github.com/canw3) <sub>&#64;canw3</sub> | **0** | 0 | <sub>monaco</sub> |
+| 286 | [carolinekallgren](https://github.com/carolinekallgren) <sub>&#64;carolinekallgren</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 287 | [Cadetino](https://github.com/cdtno08-stack) <sub>&#64;cdtno08-stack</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 288 | [Charles Gillespie](https://github.com/charlesgillespie) <sub>&#64;charlesgillespie</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 289 | [CharlesJ](https://github.com/ChJh9880) <sub>&#64;ChJh9880</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 290 | [ChristopheBonnet](https://github.com/ChristopheBonnet) <sub>&#64;ChristopheBonnet</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 291 | [Charles Maxime Moretti](https://github.com/CMMoretti) <sub>&#64;CMMoretti</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 292 | [Crimson](https://github.com/Crimson-Oliver) <sub>&#64;Crimson-Oliver</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 293 | [damien-isoart](https://github.com/damien-isoart) <sub>&#64;damien-isoart</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 294 | [damiendebreilly](https://github.com/damiendebreilly) <sub>&#64;damiendebreilly</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 295 | [David Berrin](https://github.com/davidberrin) <sub>&#64;davidberrin</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 296 | [Didier](https://github.com/didierberaldo) <sub>&#64;didierberaldo</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 297 | [Dionisk11](https://github.com/DionisK11) <sub>&#64;DionisK11</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 298 | [Dario Di Sotto](https://github.com/disotd) <sub>&#64;disotd</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 299 | [Dmitra Novikov](https://github.com/dmitronovikov89) <sub>&#64;dmitronovikov89</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 300 | [Dorian-SVG](https://github.com/dorianimp-svg) <sub>&#64;dorianimp-svg</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 301 | [Elite2110.2.0](https://github.com/Elite2110-2-0) <sub>&#64;Elite2110-2-0</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 302 | [Elizabeth Potter](https://github.com/elizapotter) <sub>&#64;elizapotter</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 303 | [ElsaPayaHeroicsCapital](https://github.com/ElsaPayaHeroicsCapital) <sub>&#64;ElsaPayaHeroicsCapital</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 304 | [endlessScrolling](https://github.com/endlessScrolling) <sub>&#64;endlessScrolling</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 305 | [Equipe Syselio](https://github.com/equipesyselio-stack) <sub>&#64;equipesyselio-stack</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 306 | [Federico GOLGO](https://github.com/fede8192) <sub>&#64;fede8192</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 307 | [Flawever Lab](https://github.com/Flawever) <sub>&#64;Flawever</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 308 | [François Seneca](https://github.com/fseneca) <sub>&#64;fseneca</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 309 | [Julien Bonhomme](https://github.com/gdsjbonhomm) <sub>&#64;gdsjbonhomm</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 310 | [ROMANO ENERGY / ZEROWASTE](https://github.com/Ghostmc1) <sub>&#64;Ghostmc1</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 311 | [ɴ ɪ ᴋ ᴅ ᴇ ᴍ ᴏ](https://github.com/gobycompanion) <sub>&#64;gobycompanion</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 312 | [Juliette](https://github.com/Guliete) <sub>&#64;Guliete</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 313 | [hex-MC](https://github.com/hex-mc) <sub>&#64;hex-mc</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 314 | [Hsb](https://github.com/HitSerial) <sub>&#64;HitSerial</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 315 | [alexander](https://github.com/holyockto) <sub>&#64;holyockto</sub> | **0** | 0 | <sub>monaco</sub> |
+| 316 | [hrsmv](https://github.com/hrsmv) <sub>&#64;hrsmv</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 317 | [Ivano Carrara](https://github.com/icarrara) <sub>&#64;icarrara</sub> | **0** | 0 | <sub>Monaco (MC)</sub> |
+| 318 | [Mica&#95;L](https://github.com/iDboxMc) <sub>&#64;iDboxMc</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 319 | [dom](https://github.com/idontfeelsafe) <sub>&#64;idontfeelsafe</sub> | **0** | 0 | <sub>Monte Carlo, Monaco</sub> |
+| 320 | [iFraiski](https://github.com/iFraiski) <sub>&#64;iFraiski</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 321 | [impact2014MC](https://github.com/impact2014MC) <sub>&#64;impact2014MC</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 322 | [Carl Ryan](https://github.com/InquisitiveRyan) <sub>&#64;InquisitiveRyan</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 323 | [IT Monaco](https://github.com/itmonaco98-dot) <sub>&#64;itmonaco98-dot</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 324 | [No One Gonna Know](https://github.com/J3sk07) <sub>&#64;J3sk07</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 325 | [Jouko Ahvenainen](https://github.com/jahven) <sub>&#64;jahven</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 326 | [Jean (ExperianMA)](https://github.com/JeanEMA) <sub>&#64;JeanEMA</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 327 | [Jeremiah Allchin](https://github.com/JeremiahAllchin) <sub>&#64;JeremiahAllchin</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 328 | [Marek Študlar](https://github.com/JustMarek753) <sub>&#64;JustMarek753</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 329 | [keefnatrappe](https://github.com/keefqq) <sub>&#64;keefqq</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 330 | [kiwan](https://github.com/kiwan81) <sub>&#64;kiwan81</sub> | **0** | 0 | <sub>monaco</sub> |
+| 331 | [Léopold](https://github.com/leopoldvallauriexperian) <sub>&#64;leopoldvallauriexperian</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 332 | [Lion Sommerer](https://github.com/Lionsommerer1303) <sub>&#64;Lionsommerer1303</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 333 | [Logan](https://github.com/loganosiris) <sub>&#64;loganosiris</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 334 | [MACAN1NE](https://github.com/MACAN1NE) <sub>&#64;MACAN1NE</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 335 | [Luci4](https://github.com/mad-Luci4) <sub>&#64;mad-Luci4</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 336 | [Pierre-Marie Vaillant](https://github.com/madgency-app) <sub>&#64;madgency-app</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 337 | [maeva joineau](https://github.com/maevaj) <sub>&#64;maevaj</sub> | **0** | 0 | <sub>monaco</sub> |
+| 338 | [Joseph Kerr](https://github.com/Mag4105) <sub>&#64;Mag4105</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 339 | [maisondemonaco](https://github.com/maisondemonaco) <sub>&#64;maisondemonaco</sub> | **0** | 0 | <sub>Maison de Monaco</sub> |
+| 340 | [Marshmeel](https://github.com/Marshmeel) <sub>&#64;Marshmeel</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 341 | [Benjamin - Monte-Carlo Multimedia](https://github.com/mcm-benjamin) <sub>&#64;mcm-benjamin</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 342 | [Monaco SEO Agence](https://github.com/monacocreative1) <sub>&#64;monacocreative1</sub> | **0** | 0 | <sub>monaco</sub> |
+| 343 | [Monaco Fenêtres](https://github.com/monacofenetres) <sub>&#64;monacofenetres</sub> | **0** | 0 | <sub>9 Chem. de la Turbie, 98000 Mon…</sub> |
+| 344 | [Ignat Bobrovich](https://github.com/monacogg) <sub>&#64;monacogg</sub> | **0** | 0 | <sub>Tallinn &#124; Monaco &#124; Dubai</sub> |
+| 345 | [Matt Athauda](https://github.com/mxa03u) <sub>&#64;mxa03u</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 346 | [mzxm](https://github.com/mzxm) <sub>&#64;mzxm</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 347 | [Nicolas Pallottini](https://github.com/NicolasFederall) <sub>&#64;NicolasFederall</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 348 | [Olivier Donati](https://github.com/odonati) <sub>&#64;odonati</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 349 | [Martin MAINO](https://github.com/OneMart) <sub>&#64;OneMart</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 350 | [ꅏꃅꀤ꓄ꍟ ✺ ꋪꍏꌃꌃꀤ꓄](https://github.com/orangeff123-rgb) <sub>&#64;orangeff123-rgb</sub> | **0** | 0 | <sub>Principauté de Monaco</sub> |
+| 351 | [Otoneuro Monaco](https://github.com/otoneuro-monaco) <sub>&#64;otoneuro-monaco</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 352 | [W Yachts](https://github.com/pershing6x) <sub>&#64;pershing6x</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 353 | [Sacha Le Moign-Avalos](https://github.com/Pochy-Derme) <sub>&#64;Pochy-Derme</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 354 | [Reni Bifamo von](https://github.com/producerrenivbifamo) <sub>&#64;producerrenivbifamo</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 355 | [17you](https://github.com/qlfyouu-design) <sub>&#64;qlfyouu-design</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 356 | [RADJA](https://github.com/radja06200) <sub>&#64;radja06200</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 357 | [redditsoccerstreams](https://github.com/redditsoccerstreams) <sub>&#64;redditsoccerstreams</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 358 | [IvyDelay](https://github.com/RidSting) <sub>&#64;RidSting</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 359 | [Rocher Blanc](https://github.com/rocher-blanc-admin) <sub>&#64;rocher-blanc-admin</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 360 | [Romans777](https://github.com/RomansNesterenko) <sub>&#64;RomansNesterenko</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 361 | [Serge Avigdor](https://github.com/sergeavigdor) <sub>&#64;sergeavigdor</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 362 | [Signal Of Tech](https://github.com/SignalOfTech) <sub>&#64;SignalOfTech</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 363 | [Sergio Contaldo](https://github.com/skontald) <sub>&#64;skontald</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 364 | [Sotitis Varoutsikos](https://github.com/sotivar) <sub>&#64;sotivar</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 365 | [Dmitry Kucherov](https://github.com/starsintheroof1010-max) <sub>&#64;starsintheroof1010-max</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 366 | [Stef0675](https://github.com/Stef0675) <sub>&#64;Stef0675</sub> | **0** | 0 | <sub>Paris - Monaco - Nice</sub> |
+| 367 | [stefyazur](https://github.com/stefyazur) <sub>&#64;stefyazur</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 368 | [tram](https://github.com/sticktilt) <sub>&#64;sticktilt</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 369 | [Stipo](https://github.com/stipoTosic) <sub>&#64;stipoTosic</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 370 | [taisiyamonaco-ai](https://github.com/taisiyamonaco-ai) <sub>&#64;taisiyamonaco-ai</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 371 | [TechNews&amp;Tests](https://github.com/TechNewsTests) <sub>&#64;TechNewsTests</sub> | **0** | 0 | <sub>MONACO</sub> |
+| 372 | [TestamentMonaco](https://github.com/testamentmge) <sub>&#64;testamentmge</sub> | **0** | 0 | <sub>17 Boulevard des Moulins, 98000…</sub> |
+| 373 | [Saifuddeen Van Der Meer de Rothschild](https://github.com/TheNeverSOFT) <sub>&#64;TheNeverSOFT</sub> | **0** | 0 | <sub>Monaco-Ville</sub> |
+| 374 | [Reza Bayat](https://github.com/TheRezaBayat) <sub>&#64;TheRezaBayat</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 375 | [Thomas Hodges](https://github.com/thomashhodges) <sub>&#64;thomashhodges</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 376 | [Thunder post](https://github.com/thunder0666) <sub>&#64;thunder0666</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 377 | [donorezz](https://github.com/tiagobmw06) <sub>&#64;tiagobmw06</sub> | **0** | 0 | <sub>monaco</sub> |
+| 378 | [Tongchai Subboworn](https://github.com/tibitme) <sub>&#64;tibitme</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 379 | [Tuning Insider](https://github.com/tuninginsider) <sub>&#64;tuninginsider</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 380 | [UnusualFran](https://github.com/UnusualF) <sub>&#64;UnusualF</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 381 | [userwar1337](https://github.com/userwar1337) <sub>&#64;userwar1337</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 382 | [Valentin Audigie](https://github.com/vaudigie) <sub>&#64;vaudigie</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 383 | [VXL Network](https://github.com/vxl-dev) <sub>&#64;vxl-dev</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 384 | [.w2](https://github.com/w2noff) <sub>&#64;w2noff</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 385 | [websambamc](https://github.com/websambamc) <sub>&#64;websambamc</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 386 | [Exoworo &#124; Argo](https://github.com/weewee-source) <sub>&#64;weewee-source</sub> | **0** | 0 | <sub>6 Rue de la Turbie, 98000 Monaco</sub> |
+| 387 | [WGI007](https://github.com/WGI007) <sub>&#64;WGI007</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 388 | [Xavier Loison](https://github.com/Xavier-Loison-MD) <sub>&#64;Xavier-Loison-MD</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 389 | [Yacht Management &#124; JMS Yachting](https://github.com/yachtcrewt) <sub>&#64;yachtcrewt</sub> | **0** | 0 | <sub>Panorama Building C 57 Rue Grim…</sub> |
+| 390 | [Y not Consult](https://github.com/YnotConsult) <sub>&#64;YnotConsult</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 391 | [Yoann M.](https://github.com/yoannfederall) <sub>&#64;yoannfederall</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 392 | [youngcrackkerr](https://github.com/youngcrackkerr) <sub>&#64;youngcrackkerr</sub> | **0** | 0 | <sub>monaco</sub> |
+| 393 | [zagof](https://github.com/zagof) <sub>&#64;zagof</sub> | **0** | 0 | <sub>Monaco</sub> |
+| 394 | [ZECIMIA](https://github.com/Zecimia) <sub>&#64;Zecimia</sub> | **0** | 0 | <sub>MONACO</sub> |
 
 </details>
 
@@ -1053,7 +1058,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 389 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 394 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

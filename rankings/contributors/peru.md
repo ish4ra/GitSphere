@@ -288,9 +288,9 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/JaimeTR"><img src="https://avatars.githubusercontent.com/u/38092883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaimeTR"><b>Jaime Tarazona</b></a><br><sub>&#64;JaimeTR · 119 followers</sub></td>
-<td align="right"><b>2,283</b></td>
-<td align="right">2,160</td>
-<td align="right">74</td>
+<td align="right"><b>2,301</b></td>
+<td align="right">2,179</td>
+<td align="right">75</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;24k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;24k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JO.json">JSON</a>
 
 </div>
 
@@ -73,38 +73,38 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><img src="https://github.com/Ricardolab01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ricardolab01/denise-audio-the-king"><b>Ricardolab01/denise-audio-the-king</b></a><br><sub>Denise Audio The King; dynamic EQ and saturation plugin for Windows desktop; per-band compression, harmonic drive and m…</sub></td>
+<td align="right"><b>628</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/firehillsnow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firehillsnow/strongdm"><b>firehillsnow/strongdm</b></a><br><sub>StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy with…</sub></td>
 <td align="right"><b>623</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">9</td>
-<td><img src="https://github.com/Ricardolab01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ricardolab01/denise-audio-the-king"><b>Ricardolab01/denise-audio-the-king</b></a><br><sub>Denise Audio The King; dynamic EQ and saturation plugin for Windows desktop; per-band compression, harmonic drive and m…</sub></td>
-<td align="right"><b>610</b></td>
+<td align="right">10</td>
+<td><img src="https://github.com/Sandeepruiz1986.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sandeepruiz1986/dmitry-sches-diversion"><b>Sandeepruiz1986/dmitry-sches-diversion</b></a><br><sub>Dmitry Sches Diversion is a software synthesizer for Windows that builds layered leads, basses, and pads from four osci…</sub></td>
+<td align="right"><b>619</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/Santander"><b>NSAntoine/Santander</b></a><br><sub>Unsandboxed File System manager for iOS devices</sub></td>
 <td align="right"><b>571</b></td>
 <td align="right">189</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/AlaaMezian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlaaMezian/NodeJs-backend-structure"><b>AlaaMezian/NodeJs-backend-structure</b></a><br><sub>This is a basic project structure for a node js project contain a full support for async/await , proper error handling,…</sub></td>
 <td align="right"><b>567</b></td>
 <td align="right">137</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><img src="https://github.com/Sandeepruiz1986.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sandeepruiz1986/dmitry-sches-diversion"><b>Sandeepruiz1986/dmitry-sches-diversion</b></a><br><sub>Dmitry Sches Diversion is a software synthesizer for Windows that builds layered leads, basses, and pads from four osci…</sub></td>
-<td align="right"><b>488</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/SaifAqqad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaifAqqad/AHK_MicMute"><b>SaifAqqad/AHK&#95;MicMute</b></a> <sub>archived</sub><br><sub>Super simple mic control with all the tweaks you could ever want</sub></td>
-<td align="right"><b>290</b></td>
+<td align="right"><b>291</b></td>
 <td align="right">24</td>
 <td>AutoHotkey</td>
 </tr>
@@ -735,8 +735,8 @@
 | Python | 16 | ████████ | 2.2k | #31 <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k">tamerthamoqa/facenet-pytorch-glint360k</a> |
 | Swift | 14 | ███████ | 4.2k | #5 <a href="https://github.com/Ahmadalsofi/SOTabBar">Ahmadalsofi/SOTabBar</a> |
 | TypeScript | 11 | █████▌ | 3.3k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
-| JavaScript | 10 | █████ | 1.8k | #11 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
-| Rust | 9 | ████▌ | 4.6k | #6 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
+| JavaScript | 10 | █████ | 1.8k | #12 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
+| Rust | 9 | ████▌ | 4.7k | #6 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
 | C# | 8 | ████ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
 | Java | 5 | ██▌ | 1.4k | #22 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
 | No language detected | 5 | ██▌ | 866 | #24 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
@@ -746,7 +746,7 @@
 | Kotlin | 2 | █ | 267 | #50 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | Ruby | 2 | █ | 199 | #60 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
 | C | 2 | █ | 168 | #76 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
-| AutoHotkey | 1 | ▌ | 290 | #26 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
+| AutoHotkey | 1 | ▌ | 291 | #26 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
 | PHP | 1 | ▌ | 254 | #30 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
 | PowerShell | 1 | ▌ | 127 | #58 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |
 | Vue | 1 | ▌ | 100 | #67 <a href="https://github.com/z3by/vuepress-theme-modern-blog">z3by/vuepress-theme-modern-blog</a> |
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 62 stars; 150 attributed candidates are tracked.
-- 77 multi-repository owners are queued for expansion.
+- 76 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

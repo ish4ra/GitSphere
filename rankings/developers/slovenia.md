@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/spin311"><img src="https://avatars.githubusercontent.com/u/79504899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spin311"><b>Svit Spindler</b></a><br><sub>&#64;spin311</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">25</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>

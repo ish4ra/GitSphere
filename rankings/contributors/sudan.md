@@ -53,21 +53,21 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/oovaa"><img src="https://avatars.githubusercontent.com/u/103980029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oovaa"><b>Omar</b></a><br><sub>&#64;oovaa · 114 followers</sub></td>
-<td align="right"><b>1,120</b></td>
-<td align="right">1,016</td>
-<td align="right">34</td>
-<td align="right">13</td>
-<td align="right">34</td>
-</tr>
-<tr>
-<td align="right">5</td>
 <td><a href="https://github.com/star4droid"><img src="https://avatars.githubusercontent.com/u/81539602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/star4droid"><b>Star4Droid</b></a><br><sub>&#64;star4droid · 28 followers</sub></td>
 <td align="right"><b>1,110</b></td>
 <td align="right">1,092</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><a href="https://github.com/oovaa"><img src="https://avatars.githubusercontent.com/u/103980029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oovaa"><b>Omar</b></a><br><sub>&#64;oovaa · 114 followers</sub></td>
+<td align="right"><b>1,088</b></td>
+<td align="right">990</td>
+<td align="right">34</td>
+<td align="right">10</td>
+<td align="right">32</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -1482,7 +1482,7 @@
 | 5 | [MutwakilX](https://github.com/Wadamzmail) <sub>&#64;Wadamzmail</sub> | **49** | #16 |
 | 6 | [Osama Adil](https://github.com/phr3nzy) <sub>&#64;phr3nzy</sub> | **48** | #45 |
 | 7 | [ALi Abdellatif](https://github.com/249f) <sub>&#64;249f</sub> | **43** | #10 |
-| 8 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **34** | #4 |
+| 8 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **34** | #5 |
 | 9 | [Amin Elhag](https://github.com/AminElhag) <sub>&#64;AminElhag</sub> | **33** | #177 |
 | 10 | [&#64;lsadigHadI](https://github.com/Kcoof) <sub>&#64;Kcoof</sub> | **32** | #50 |
 
@@ -1493,7 +1493,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **13** | #4 |
+| 🥇 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **10** | #5 |
 | 🥈 | [Siddig Salahaldin](https://github.com/siddigsalahaldin) <sub>&#64;siddigsalahaldin</sub> | **8** | #204 |
 | 🥉 | [MutwakilX](https://github.com/Wadamzmail) <sub>&#64;Wadamzmail</sub> | **6** | #16 |
 | 4 | [Mohamed](https://github.com/mohamedmelsayed) <sub>&#64;mohamedmelsayed</sub> | **5** | #224 |
@@ -1515,7 +1515,7 @@
 | 🥈 | [Ibrahim Hanafi Mohamed Hanafi](https://github.com/hima890) <sub>&#64;hima890</sub> | **52** | #26 |
 | 🥉 | [Abdalla Elsayed](https://github.com/aaami1ster) <sub>&#64;aaami1ster</sub> | **45** | #19 |
 | 4 | [Ali Alhashimi](https://github.com/alilibx) <sub>&#64;alilibx</sub> | **38** | #2 |
-| 5 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **34** | #4 |
+| 5 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **32** | #5 |
 | 6 | [Anas Houran](https://github.com/Anasshouran) <sub>&#64;Anasshouran</sub> | **21** | #12 |
 | 7 | [OMER SAEED](https://github.com/blacksud0) <sub>&#64;blacksud0</sub> | **16** | #173 |
 | 8 | [shareef](https://github.com/sherif414) <sub>&#64;sherif414</sub> | **15** | #8 |

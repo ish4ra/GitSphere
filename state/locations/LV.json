@@ -6,9 +6,9 @@
 "terms": {"count":136,"fingerprint":"136:76da565a"},
 "termIndex": 43,
 "specIndex": 0,
-"active": {"term":"Riga","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T05:26:18.732Z","stats":{"splits":27,"leaves":26,"pages":57}},
+"active": {"term":"Riga","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-13T14:43:10Z","2026-12-25T05:26:18Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-13T14:43:09Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T05:26:18.732Z","stats":{"splits":28,"leaves":27,"pages":62}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":417,"pages":338,"accounts":9479},
+"stats": {"requests":423,"pages":343,"accounts":9681},
 "updatedAt": "2026-12-25T03:28:34.806Z"
 }

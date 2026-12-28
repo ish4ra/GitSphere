@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/sharuco"><b>ln-dev7/sharuco</b></a><br><sub>Share your code. Manage Form &amp; Link.</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>

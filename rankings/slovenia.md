@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/dz0ny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dz0ny/klipper-prusa-mk3s"><b>dz0ny/klipper-prusa-mk3s</b></a><br><sub>Structured Klipper config for Prusa MK3s 3D printer</sub></td>
 <td align="right"><b>289</b></td>
-<td align="right">77</td>
+<td align="right">76</td>
 <td>C</td>
 </tr>
 <tr>

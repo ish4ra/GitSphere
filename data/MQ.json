@@ -5,7 +5,7 @@
 "country": {"code":"MQ","name":"Martinique","slug":"martinique"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":7,"terms":23,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":10,"terms":23,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOUFiidg","name":"qwen3.8-Flash-DGX","nameWithOwner":"blazux/qwen3.8-Flash-DGX","url":"https://github.com/blazux/qwen3.8-Flash-DGX","description":"recipe for running Qwen3.8-Flash-Next on a single DGX Spark","stars":564,"forks":75,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-08-27T02:29:15Z","pushedAt":"2026-11-29T23:32:20Z","archived":false,"owner":{"login":"blazux","name":"Vincent B.","type":"User","url":"https://github.com/blazux","location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDIwNDA1","name":"redmine-cli","nameWithOwner":"diasjorge/redmine-cli","url":"https://github.com/diasjorge/redmine-cli","description":"Redmine Command Line Interface","stars":67,"forks":15,"primaryLanguage":"Ruby","license":{"spdxId":"MIT"},"createdAt":"2010-10-24T20:10:18Z","pushedAt":"2015-08-11T10:06:27Z","archived":false,"owner":{"login":"diasjorge","name":"Jorge Dias","type":"User","url":"https://github.com/diasjorge","location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-25"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOKQx1Mg","name":"react-tailwind-portfolio","nameWithOwner":"kdichon/react-tailwind-portfolio","url":"https://github.com/kdichon/react-tailwind-portfolio","description":null,"stars":1,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-09-07T21:58:29Z","pushedAt":"2023-09-07T21:58:45Z","archived":false,"owner":{"login":"kdichon","name":"Kdichon","type":"User","url":"https://github.com/kdichon","location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDOJSuP6g","name":"todolaravel","nameWithOwner":"kdichon/todolaravel","url":"https://github.com/kdichon/todolaravel","description":null,"stars":1,"forks":0,"primaryLanguage":"PHP","license":null,"createdAt":"2023-04-04T18:09:56Z","pushedAt":"2023-04-06T15:43:48Z","archived":false,"owner":{"login":"kdichon","name":"Kdichon","type":"User","url":"https://github.com/kdichon","location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "25b04e616505116c",
-"updatedAt": "2026-12-28T02:00:44.244Z",
+"contentHash": "f0dbafb9e4dbfaf6",
+"updatedAt": "2026-12-28T04:12:10.110Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-28T02:00:44.244Z"
+"generatedAt": "2026-12-28T04:12:10.110Z"
 }

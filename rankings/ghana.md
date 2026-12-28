@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Ahurein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahurein/rein_player"><b>Ahurein/rein&#95;player</b></a><br><sub>A fast and intuitive video player with a clean UI, inspired by PotPlayer, designed for Linux and macOS.</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">27</td>
+<td align="right"><b>292</b></td>
+<td align="right">32</td>
 <td>Dart</td>
 </tr>
 <tr>

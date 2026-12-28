@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Daniel0110000"><img src="https://avatars.githubusercontent.com/u/108102267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daniel0110000"><b>Daniel Blas</b></a><br><sub>&#64;Daniel0110000</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">19</td>
 <td><sub>Guatemala</sub></td>
 </tr>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/josejuanqm"><img src="https://avatars.githubusercontent.com/u/7193708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josejuanqm"><b>Jose Quintero</b></a><br><sub>&#64;josejuanqm</sub></td>
 <td align="right"><b>83</b></td>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/jorgeAML"><img src="https://avatars.githubusercontent.com/u/20332148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgeAML"><b>Jorge aml</b></a><br><sub>&#64;jorgeAML</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">53</td>
-<td><sub>Guatemala</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/adiroiban"><img src="https://avatars.githubusercontent.com/u/204609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adiroiban"><b>Adi Roiban</b></a><br><sub>&#64;adiroiban</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">44</td>
 <td><sub>VGR, La Gomera</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/jorgeAML"><img src="https://avatars.githubusercontent.com/u/20332148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgeAML"><b>Jorge aml</b></a><br><sub>&#64;jorgeAML</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">53</td>
+<td><sub>Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1684,8 +1684,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,017 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 88 of 115 in round 1.
+- Organizations are excluded. 2,018 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 91 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

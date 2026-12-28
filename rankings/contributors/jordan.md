@@ -351,10 +351,10 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/rakanalh"><img src="https://avatars.githubusercontent.com/u/195829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakanalh"><b>Rakan Al-Huneiti</b></a><br><sub>&#64;rakanalh · 111 followers</sub></td>
-<td align="right"><b>945</b></td>
-<td align="right">922</td>
-<td align="right">14</td>
-<td align="right">2</td>
+<td align="right"><b>988</b></td>
+<td align="right">962</td>
+<td align="right">19</td>
+<td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -854,7 +854,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/SaifAqqad"><img src="https://avatars.githubusercontent.com/u/47293197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaifAqqad"><b>Saif Alaqqad</b></a><br><sub>&#64;SaifAqqad · 55 followers</sub></td>
+<td><a href="https://github.com/SaifAqqad"><img src="https://avatars.githubusercontent.com/u/47293197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaifAqqad"><b>Saif Alaqqad</b></a><br><sub>&#64;SaifAqqad · 53 followers</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">335</td>
 <td align="right">22</td>
@@ -1355,12 +1355,12 @@
 | 503 | [Rama Fararjeh](https://github.com/RamaFararjeh) <sub>&#64;RamaFararjeh</sub> | **19** | 13 | 0 | 0 | 0 |
 | 504 | [Wael Al-Mallah](https://github.com/wael003) <sub>&#64;wael003</sub> | **19** | 11 | 3 | 0 | 0 |
 | 505 | [Sondos Marashdeh](https://github.com/ssondoss) <sub>&#64;ssondoss</sub> | **19** | 10 | 1 | 0 | 0 |
-| 506 | [hassan ali](https://github.com/casp3r0x0) <sub>&#64;casp3r0x0</sub> | **18** | 17 | 0 | 0 | 0 |
-| 507 | [Abed Meshal](https://github.com/abdullahMesha) <sub>&#64;abdullahMesha</sub> | **18** | 17 | 0 | 0 | 0 |
-| 508 | [Abedulrahman Al-Ghandour](https://github.com/abedghr) <sub>&#64;abedghr</sub> | **18** | 16 | 0 | 0 | 0 |
-| 509 | [Mohammed Aghead Albakhe](https://github.com/aghyadalbalkhi-ASAC) <sub>&#64;aghyadalbalkhi-ASAC</sub> | **18** | 15 | 0 | 0 | 0 |
-| 510 | [Motaseam Yousef](https://github.com/Motaseam-Yousef) <sub>&#64;Motaseam-Yousef</sub> | **18** | 8 | 4 | 0 | 0 |
-| 511 | [Ahmad Almasri](https://github.com/ahmedAlmasri) <sub>&#64;ahmedAlmasri</sub> | **17** | 17 | 0 | 0 | 0 |
+| 506 | [Abed Meshal](https://github.com/abdullahMesha) <sub>&#64;abdullahMesha</sub> | **18** | 17 | 0 | 0 | 0 |
+| 507 | [Abedulrahman Al-Ghandour](https://github.com/abedghr) <sub>&#64;abedghr</sub> | **18** | 16 | 0 | 0 | 0 |
+| 508 | [Mohammed Aghead Albakhe](https://github.com/aghyadalbalkhi-ASAC) <sub>&#64;aghyadalbalkhi-ASAC</sub> | **18** | 15 | 0 | 0 | 0 |
+| 509 | [Motaseam Yousef](https://github.com/Motaseam-Yousef) <sub>&#64;Motaseam-Yousef</sub> | **18** | 8 | 4 | 0 | 0 |
+| 510 | [Ahmad Almasri](https://github.com/ahmedAlmasri) <sub>&#64;ahmedAlmasri</sub> | **17** | 17 | 0 | 0 | 0 |
+| 511 | [hassan ali](https://github.com/casp3r0x0) <sub>&#64;casp3r0x0</sub> | **17** | 16 | 0 | 0 | 0 |
 | 512 | [Mohammad Shammout](https://github.com/linkinmedo) <sub>&#64;linkinmedo</sub> | **17** | 16 | 0 | 0 | 0 |
 | 513 | [Ahmad K. Al-Mahasneh](https://github.com/ahmadkhaleel96) <sub>&#64;ahmadkhaleel96</sub> | **17** | 14 | 1 | 0 | 0 |
 | 514 | [Amr Bani Yaseen](https://github.com/amrbaniyaseen) <sub>&#64;amrbaniyaseen</sub> | **17** | 13 | 1 | 0 | 0 |
@@ -1766,7 +1766,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,424 discovered developers (1,124 awaiting measurement).
+- **Measured:** 1,300 of 2,426 discovered developers (1,126 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 14 of 106 in round 1.

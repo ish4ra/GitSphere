@@ -1318,16 +1318,16 @@
 | 474 | [Htet Ah Yan](https://github.com/htetahyan) <sub>&#64;htetahyan</sub> | **51** | 37 | 0 | 0 | 0 |
 | 475 | [Min Nyan Lin](https://github.com/nyanlindev) <sub>&#64;nyanlindev</sub> | **51** | 36 | 4 | 0 | 0 |
 | 476 | [Thura Moe](https://github.com/ThuraMoe) <sub>&#64;ThuraMoe</sub> | **51** | 36 | 14 | 0 | 0 |
-| 477 | [Etherio](https://github.com/etherio97) <sub>&#64;etherio97</sub> | **51** | 13 | 28 | 0 | 0 |
-| 478 | [Wai Phyo Maung](https://github.com/9Shiro9) <sub>&#64;9Shiro9</sub> | **50** | 47 | 0 | 0 | 0 |
-| 479 | [Kyaw Thet Htun ( Elwe )](https://github.com/KyawThet23) <sub>&#64;KyawThet23</sub> | **50** | 40 | 8 | 0 | 0 |
-| 480 | [Kaung Zaw Hein](https://github.com/kaungzawhein543) <sub>&#64;kaungzawhein543</sub> | **50** | 39 | 2 | 0 | 0 |
-| 481 | [cataclysm](https://github.com/cataclysmuprising) <sub>&#64;cataclysmuprising</sub> | **49** | 49 | 0 | 0 | 0 |
-| 482 | [Zaw Htet](https://github.com/ZawHtet-142520) <sub>&#64;ZawHtet-142520</sub> | **49** | 48 | 0 | 0 | 0 |
-| 483 | [Thaw Zin Oo](https://github.com/Scholar17) <sub>&#64;Scholar17</sub> | **49** | 47 | 0 | 0 | 0 |
-| 484 | [Chit Hsu Nyein](https://github.com/chitsunyein242) <sub>&#64;chitsunyein242</sub> | **49** | 41 | 0 | 0 | 0 |
-| 485 | [Kyaw Zayar Min](https://github.com/JhunJhun2003) <sub>&#64;JhunJhun2003</sub> | **49** | 28 | 1 | 1 | 0 |
-| 486 | [yoonmg](https://github.com/yoonmg-7) <sub>&#64;yoonmg-7</sub> | **49** | 27 | 16 | 0 | 0 |
+| 477 | [Wai Phyo Maung](https://github.com/9Shiro9) <sub>&#64;9Shiro9</sub> | **50** | 47 | 0 | 0 | 0 |
+| 478 | [Kyaw Thet Htun ( Elwe )](https://github.com/KyawThet23) <sub>&#64;KyawThet23</sub> | **50** | 40 | 8 | 0 | 0 |
+| 479 | [Kaung Zaw Hein](https://github.com/kaungzawhein543) <sub>&#64;kaungzawhein543</sub> | **50** | 39 | 2 | 0 | 0 |
+| 480 | [cataclysm](https://github.com/cataclysmuprising) <sub>&#64;cataclysmuprising</sub> | **49** | 49 | 0 | 0 | 0 |
+| 481 | [Zaw Htet](https://github.com/ZawHtet-142520) <sub>&#64;ZawHtet-142520</sub> | **49** | 48 | 0 | 0 | 0 |
+| 482 | [Thaw Zin Oo](https://github.com/Scholar17) <sub>&#64;Scholar17</sub> | **49** | 47 | 0 | 0 | 0 |
+| 483 | [Chit Hsu Nyein](https://github.com/chitsunyein242) <sub>&#64;chitsunyein242</sub> | **49** | 41 | 0 | 0 | 0 |
+| 484 | [Kyaw Zayar Min](https://github.com/JhunJhun2003) <sub>&#64;JhunJhun2003</sub> | **49** | 28 | 1 | 1 | 0 |
+| 485 | [yoonmg](https://github.com/yoonmg-7) <sub>&#64;yoonmg-7</sub> | **49** | 27 | 16 | 0 | 0 |
+| 486 | [Etherio](https://github.com/etherio97) <sub>&#64;etherio97</sub> | **49** | 13 | 26 | 0 | 0 |
 | 487 | [MyatKhineL](https://github.com/MyatKhineL) <sub>&#64;MyatKhineL</sub> | **48** | 46 | 0 | 0 | 0 |
 | 488 | [San Lin Htike](https://github.com/sanlinhtik3) <sub>&#64;sanlinhtik3</sub> | **48** | 41 | 5 | 0 | 0 |
 | 489 | [Kyaw Thuta Oo](https://github.com/thutacodes404) <sub>&#64;thutacodes404</sub> | **48** | 38 | 0 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,385 discovered developers (1,085 awaiting measurement).
+- **Measured:** 1,300 of 2,386 discovered developers (1,086 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 46 of 161 in round 1.
+- **Location discovery:** term 49 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
