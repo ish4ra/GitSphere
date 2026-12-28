@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Joseph-Abdullaah"><img src="https://avatars.githubusercontent.com/u/197768955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joseph-Abdullaah"><b>Joseph Abdullaahi</b></a><br><sub>&#64;Joseph-Abdullaah · 20 followers</sub></td>
-<td align="right"><b>919</b></td>
-<td align="right">847</td>
-<td align="right">39</td>
+<td align="right"><b>921</b></td>
+<td align="right">849</td>
+<td align="right">40</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
@@ -1774,8 +1774,8 @@
 | 6 | [khalid Hussein](https://github.com/khalidhussein957) <sub>&#64;khalidhussein957</sub> | **55** | #39 |
 | 7 | [tvoja-mami](https://github.com/tvoja-mami) <sub>&#64;tvoja-mami</sub> | **50** | #116 |
 | 8 | [Eng. Mohamed Ahmed Yusuf (Engineer Hone…](https://github.com/injineerdaacad) <sub>&#64;injineerdaacad</sub> | **42** | #93 |
-| 9 | [Abdisalam Nor](https://github.com/engacs) <sub>&#64;engacs</sub> | **40** | #75 |
-| 10 | [Joseph Abdullaahi](https://github.com/Joseph-Abdullaah) <sub>&#64;Joseph-Abdullaah</sub> | **39** | #10 |
+| 9 | [Joseph Abdullaahi](https://github.com/Joseph-Abdullaah) <sub>&#64;Joseph-Abdullaah</sub> | **40** | #10 |
+| 10 | [Abdisalam Nor](https://github.com/engacs) <sub>&#64;engacs</sub> | **40** | #75 |
 
 </details>
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>267</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>267</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SR.json">JSON</a>
 
 </div>
 
@@ -789,26 +789,26 @@
 | 155 | [nethermasarukioto](https://github.com/nethermasarukioto) <sub>&#64;nethermasarukioto</sub> | **0** | 4 | <sub>Suriname (SR)</sub> |
 | 156 | [Plauto Rafael De Moura Da Silva](https://github.com/plauto-rafael) <sub>&#64;plauto-rafael</sub> | **0** | 4 | <sub>Paramaribo</sub> |
 | 157 | [Shakeel Ramdhiansing](https://github.com/Shwek07) <sub>&#64;Shwek07</sub> | **0** | 4 | <sub>Suriname</sub> |
-| 158 | [evanminecrafty](https://github.com/evanminecrafty) <sub>&#64;evanminecrafty</sub> | **0** | 3 | <sub>Suriname</sub> |
-| 159 | [Ryan Soemodihardjo](https://github.com/iamresvevo) <sub>&#64;iamresvevo</sub> | **0** | 3 | <sub>Suriname, South America</sub> |
-| 160 | [MarkFuljhari](https://github.com/MarkFuljhari) <sub>&#64;MarkFuljhari</sub> | **0** | 3 | <sub>Wanica, Suriname</sub> |
-| 161 | [Marlon Gemerts](https://github.com/mgemerts) <sub>&#64;mgemerts</sub> | **0** | 3 | <sub>Paramaribo, Suriname</sub> |
-| 162 | [pointanyzbagoc](https://github.com/pointanyzbagoc) <sub>&#64;pointanyzbagoc</sub> | **0** | 3 | <sub>Suriname (SR)</sub> |
-| 163 | [rwico](https://github.com/rico-hub) <sub>&#64;rico-hub</sub> | **0** | 3 | <sub>Paramaribo</sub> |
-| 164 | [TAD HQ](https://github.com/tadhq) <sub>&#64;tadhq</sub> | **0** | 3 | <sub>Suriname</sub> |
-| 165 | [Tim](https://github.com/Tim-Infinitri) <sub>&#64;Tim-Infinitri</sub> | **0** | 3 | <sub>Paramaribo, Suriname</sub> |
-| 166 | [Sushil Ramlal](https://github.com/Adventurekid14) <sub>&#64;Adventurekid14</sub> | **0** | 2 | <sub>Suriname</sub> |
-| 167 | [Spinmaster Ashray](https://github.com/ashrayspin) <sub>&#64;ashrayspin</sub> | **0** | 2 | <sub>Suriname-Paramaribo</sub> |
-| 168 | [Chesed Wolfjager](https://github.com/chesedwolfjager) <sub>&#64;chesedwolfjager</sub> | **0** | 2 | <sub>Wanica, Suriname</sub> |
-| 169 | [Darwin Font Suares](https://github.com/DarwinFontSuarez) <sub>&#64;DarwinFontSuarez</sub> | **0** | 2 | <sub>Suriname</sub> |
-| 170 | [Denzel Rasidin](https://github.com/denzllll) <sub>&#64;denzllll</sub> | **0** | 2 | <sub>Suriname</sub> |
-| 171 | [Ian Toppin](https://github.com/iantoppin95) <sub>&#64;iantoppin95</sub> | **0** | 2 | <sub>Suriname</sub> |
-| 172 | [Alexander.](https://github.com/ilixer2009) <sub>&#64;ilixer2009</sub> | **0** | 2 | <sub>Suriname, Paramaribo.</sub> |
-| 173 | [Ferrence Tjokrokario](https://github.com/itzzferry171-maker) <sub>&#64;itzzferry171-maker</sub> | **0** | 2 | <sub>Suriname, Wanica, Domburg</sub> |
-| 174 | [Laurin Saimbang](https://github.com/laurinsai) <sub>&#64;laurinsai</sub> | **0** | 2 | <sub>Suriname</sub> |
-| 175 | [nbadal263](https://github.com/nbadal263) <sub>&#64;nbadal263</sub> | **0** | 2 | <sub>Paramaribo</sub> |
-| 176 | [laurence](https://github.com/raymond-laurence-wolfgang) <sub>&#64;raymond-laurence-wolfgang</sub> | **0** | 2 | <sub>suriname</sub> |
-| 177 | [SuriRent N.V.](https://github.com/SuriRent) <sub>&#64;SuriRent</sub> | **0** | 2 | <sub>Paramaribo</sub> |
+| 158 | [SuriRent N.V.](https://github.com/SuriRent) <sub>&#64;SuriRent</sub> | **0** | 4 | <sub>Paramaribo</sub> |
+| 159 | [evanminecrafty](https://github.com/evanminecrafty) <sub>&#64;evanminecrafty</sub> | **0** | 3 | <sub>Suriname</sub> |
+| 160 | [Ryan Soemodihardjo](https://github.com/iamresvevo) <sub>&#64;iamresvevo</sub> | **0** | 3 | <sub>Suriname, South America</sub> |
+| 161 | [MarkFuljhari](https://github.com/MarkFuljhari) <sub>&#64;MarkFuljhari</sub> | **0** | 3 | <sub>Wanica, Suriname</sub> |
+| 162 | [Marlon Gemerts](https://github.com/mgemerts) <sub>&#64;mgemerts</sub> | **0** | 3 | <sub>Paramaribo, Suriname</sub> |
+| 163 | [pointanyzbagoc](https://github.com/pointanyzbagoc) <sub>&#64;pointanyzbagoc</sub> | **0** | 3 | <sub>Suriname (SR)</sub> |
+| 164 | [rwico](https://github.com/rico-hub) <sub>&#64;rico-hub</sub> | **0** | 3 | <sub>Paramaribo</sub> |
+| 165 | [TAD HQ](https://github.com/tadhq) <sub>&#64;tadhq</sub> | **0** | 3 | <sub>Suriname</sub> |
+| 166 | [Tim](https://github.com/Tim-Infinitri) <sub>&#64;Tim-Infinitri</sub> | **0** | 3 | <sub>Paramaribo, Suriname</sub> |
+| 167 | [Sushil Ramlal](https://github.com/Adventurekid14) <sub>&#64;Adventurekid14</sub> | **0** | 2 | <sub>Suriname</sub> |
+| 168 | [Spinmaster Ashray](https://github.com/ashrayspin) <sub>&#64;ashrayspin</sub> | **0** | 2 | <sub>Suriname-Paramaribo</sub> |
+| 169 | [Chesed Wolfjager](https://github.com/chesedwolfjager) <sub>&#64;chesedwolfjager</sub> | **0** | 2 | <sub>Wanica, Suriname</sub> |
+| 170 | [Darwin Font Suares](https://github.com/DarwinFontSuarez) <sub>&#64;DarwinFontSuarez</sub> | **0** | 2 | <sub>Suriname</sub> |
+| 171 | [Denzel Rasidin](https://github.com/denzllll) <sub>&#64;denzllll</sub> | **0** | 2 | <sub>Suriname</sub> |
+| 172 | [Ian Toppin](https://github.com/iantoppin95) <sub>&#64;iantoppin95</sub> | **0** | 2 | <sub>Suriname</sub> |
+| 173 | [Alexander.](https://github.com/ilixer2009) <sub>&#64;ilixer2009</sub> | **0** | 2 | <sub>Suriname, Paramaribo.</sub> |
+| 174 | [Ferrence Tjokrokario](https://github.com/itzzferry171-maker) <sub>&#64;itzzferry171-maker</sub> | **0** | 2 | <sub>Suriname, Wanica, Domburg</sub> |
+| 175 | [Laurin Saimbang](https://github.com/laurinsai) <sub>&#64;laurinsai</sub> | **0** | 2 | <sub>Suriname</sub> |
+| 176 | [nbadal263](https://github.com/nbadal263) <sub>&#64;nbadal263</sub> | **0** | 2 | <sub>Paramaribo</sub> |
+| 177 | [laurence](https://github.com/raymond-laurence-wolfgang) <sub>&#64;raymond-laurence-wolfgang</sub> | **0** | 2 | <sub>suriname</sub> |
 | 178 | [Oscar](https://github.com/tropimes) <sub>&#64;tropimes</sub> | **0** | 2 | <sub>Suriname</sub> |
 | 179 | [AethiQs-Shiwani](https://github.com/AethiQs-Shiwani) <sub>&#64;AethiQs-Shiwani</sub> | **0** | 1 | <sub>Paramaribo, Suriname</sub> |
 | 180 | [Aiboi Systems](https://github.com/aiboi) <sub>&#64;aiboi</sub> | **0** | 1 | <sub>Suriname</sub> |

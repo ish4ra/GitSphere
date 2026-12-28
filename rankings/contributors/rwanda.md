@@ -958,9 +958,9 @@
 | 122 | [Eddy Nzobarinda](https://github.com/Eddy-dashner) <sub>&#64;Eddy-dashner</sub> | **762** | 683 | 42 | 26 | 0 |
 | 123 | [Chlomi Justifié Gutabarwa](https://github.com/xCHLOMIx) <sub>&#64;xCHLOMIx</sub> | **761** | 740 | 1 | 0 | 0 |
 | 124 | [Aime Thierry Byiringiro](https://github.com/thierry-byiringiro) <sub>&#64;thierry-byiringiro</sub> | **757** | 698 | 27 | 3 | 0 |
-| 125 | [Jean Baptiste Mugisha](https://github.com/mugisha12john) <sub>&#64;mugisha12john</sub> | **747** | 701 | 22 | 0 | 0 |
-| 126 | [NDACYAYISENGA Fabrice](https://github.com/fab-ryan) <sub>&#64;fab-ryan</sub> | **745** | 675 | 31 | 19 | 10 |
-| 127 | [Teta Butera Nelly](https://github.com/nellybutera) <sub>&#64;nellybutera</sub> | **742** | 669 | 27 | 4 | 19 |
+| 125 | [NDACYAYISENGA Fabrice](https://github.com/fab-ryan) <sub>&#64;fab-ryan</sub> | **745** | 675 | 31 | 19 | 10 |
+| 126 | [Teta Butera Nelly](https://github.com/nellybutera) <sub>&#64;nellybutera</sub> | **742** | 669 | 27 | 4 | 19 |
+| 127 | [Jean Baptiste Mugisha](https://github.com/mugisha12john) <sub>&#64;mugisha12john</sub> | **736** | 689 | 22 | 0 | 0 |
 | 128 | [Kenny Rwigamba](https://github.com/kennyrwigamba) <sub>&#64;kennyrwigamba</sub> | **735** | 614 | 14 | 0 | 76 |
 | 129 | [Mugisha Bienvenue](https://github.com/wittns-ctrl) <sub>&#64;wittns-ctrl</sub> | **730** | 649 | 41 | 0 | 0 |
 | 130 | [Jean d Amour AKIMANIZANYE](https://github.com/AJAkimana) <sub>&#64;AJAkimana</sub> | **727** | 666 | 46 | 8 | 0 |
@@ -1216,10 +1216,10 @@
 | 372 | [Nyumbayire Laurent](https://github.com/NyLaurent) <sub>&#64;NyLaurent</sub> | **265** | 248 | 1 | 0 | 0 |
 | 373 | [Rukizangabo Armand Benjamin](https://github.com/BenDev202) <sub>&#64;BenDev202</sub> | **265** | 231 | 16 | 0 | 1 |
 | 374 | [Methode Duhujubumwe](https://github.com/dumethode) <sub>&#64;dumethode</sub> | **265** | 221 | 21 | 10 | 0 |
-| 375 | [David](https://github.com/ndayiringiye) <sub>&#64;ndayiringiye</sub> | **259** | 205 | 36 | 0 | 0 |
-| 376 | [Shumbusho David](https://github.com/Shumbusho43) <sub>&#64;Shumbusho43</sub> | **258** | 214 | 28 | 0 | 0 |
-| 377 | [gisa chris](https://github.com/gisachris) <sub>&#64;gisachris</sub> | **258** | 213 | 27 | 0 | 4 |
-| 378 | [Helen Ugoeze Okereke](https://github.com/helen751) <sub>&#64;helen751</sub> | **257** | 227 | 16 | 0 | 0 |
+| 375 | [Helen Ugoeze Okereke](https://github.com/helen751) <sub>&#64;helen751</sub> | **259** | 229 | 16 | 0 | 0 |
+| 376 | [David](https://github.com/ndayiringiye) <sub>&#64;ndayiringiye</sub> | **259** | 205 | 36 | 0 | 0 |
+| 377 | [Shumbusho David](https://github.com/Shumbusho43) <sub>&#64;Shumbusho43</sub> | **258** | 214 | 28 | 0 | 0 |
+| 378 | [gisa chris](https://github.com/gisachris) <sub>&#64;gisachris</sub> | **258** | 213 | 27 | 0 | 4 |
 | 379 | [Samuel Babalola](https://github.com/SammyGbabs) <sub>&#64;SammyGbabs</sub> | **256** | 220 | 19 | 0 | 0 |
 | 380 | [NIYOKWIZERA JEAN D AMOUR](https://github.com/jeid12) <sub>&#64;jeid12</sub> | **255** | 219 | 11 | 1 | 0 |
 | 381 | [AbdoulKhaliq](https://github.com/AbdulKhaliq59) <sub>&#64;AbdulKhaliq59</sub> | **255** | 208 | 35 | 1 | 0 |
@@ -1840,24 +1840,24 @@
 | 980 | [Tabitha Kunda](https://github.com/Tabytha01) <sub>&#64;Tabytha01</sub> | **25** | 8 | 7 | 0 | 0 |
 | 981 | [Nirere Marie Christelle](https://github.com/Christelle-12) <sub>&#64;Christelle-12</sub> | **24** | 23 | 0 | 0 | 0 |
 | 982 | [Geofrey Tumwesigye](https://github.com/g-tumwesigye) <sub>&#64;g-tumwesigye</sub> | **24** | 22 | 0 | 0 | 0 |
-| 983 | [SPM&#95;Habibu](https://github.com/habibundayishimiye) <sub>&#64;habibundayishimiye</sub> | **24** | 19 | 0 | 0 | 0 |
-| 984 | [Ruphine Kengne](https://github.com/kengneruphine) <sub>&#64;kengneruphine</sub> | **24** | 18 | 6 | 0 | 0 |
-| 985 | [TWAYINGANYIKI PROMIS LEONCE](https://github.com/leopromus) <sub>&#64;leopromus</sub> | **24** | 18 | 0 | 0 | 0 |
-| 986 | [Tharcissie](https://github.com/tharcissie) <sub>&#64;tharcissie</sub> | **24** | 17 | 0 | 0 | 0 |
-| 987 | [Elvis-rugamba](https://github.com/Elvis-rugamba) <sub>&#64;Elvis-rugamba</sub> | **24** | 17 | 5 | 0 | 0 |
-| 988 | [Bertrand Mutangana Ishimwe](https://github.com/BertrandConxy) <sub>&#64;BertrandConxy</sub> | **24** | 14 | 4 | 0 | 0 |
-| 989 | [OBOLO EMMANUEL OLUWAPELUMI](https://github.com/eobolo) <sub>&#64;eobolo</sub> | **23** | 23 | 0 | 0 | 0 |
-| 990 | [Josue Igiraneza](https://github.com/josue-igiraneza) <sub>&#64;josue-igiraneza</sub> | **23** | 21 | 1 | 0 | 0 |
-| 991 | [Nzungize Lambert](https://github.com/nzungizelab) <sub>&#64;nzungizelab</sub> | **23** | 21 | 0 | 0 | 0 |
-| 992 | [Samiratu Ntohsi](https://github.com/Samiratu) <sub>&#64;Samiratu</sub> | **23** | 21 | 0 | 0 | 0 |
-| 993 | [Benjah Senzele](https://github.com/benjah05) <sub>&#64;benjah05</sub> | **23** | 20 | 0 | 0 | 0 |
-| 994 | [Christian SHEMA](https://github.com/chriswagwan) <sub>&#64;chriswagwan</sub> | **23** | 20 | 0 | 0 | 0 |
-| 995 | [Kubwayo Joseph](https://github.com/kbwyjs-bot) <sub>&#64;kbwyjs-bot</sub> | **23** | 19 | 0 | 0 | 0 |
-| 996 | [CYUSA REMY ISHIMWE](https://github.com/Remy1010) <sub>&#64;Remy1010</sub> | **23** | 15 | 2 | 0 | 0 |
-| 997 | [Miompolly](https://github.com/Miompolly) <sub>&#64;Miompolly</sub> | **23** | 8 | 1 | 0 | 0 |
-| 998 | [Jonathan Kalissa](https://github.com/jonathan1965) <sub>&#64;jonathan1965</sub> | **22** | 20 | 0 | 0 | 0 |
-| 999 | [Ntwali Roland](https://github.com/Roland-Ntwali) <sub>&#64;Roland-Ntwali</sub> | **22** | 19 | 3 | 0 | 0 |
-| 1000 | [Chol Daniel Deng Dau](https://github.com/Dau2004) <sub>&#64;Dau2004</sub> | **22** | 19 | 0 | 0 | 0 |
+| 983 | [Ruphine Kengne](https://github.com/kengneruphine) <sub>&#64;kengneruphine</sub> | **24** | 18 | 6 | 0 | 0 |
+| 984 | [TWAYINGANYIKI PROMIS LEONCE](https://github.com/leopromus) <sub>&#64;leopromus</sub> | **24** | 18 | 0 | 0 | 0 |
+| 985 | [Tharcissie](https://github.com/tharcissie) <sub>&#64;tharcissie</sub> | **24** | 17 | 0 | 0 | 0 |
+| 986 | [Elvis-rugamba](https://github.com/Elvis-rugamba) <sub>&#64;Elvis-rugamba</sub> | **24** | 17 | 5 | 0 | 0 |
+| 987 | [Bertrand Mutangana Ishimwe](https://github.com/BertrandConxy) <sub>&#64;BertrandConxy</sub> | **24** | 14 | 4 | 0 | 0 |
+| 988 | [OBOLO EMMANUEL OLUWAPELUMI](https://github.com/eobolo) <sub>&#64;eobolo</sub> | **23** | 23 | 0 | 0 | 0 |
+| 989 | [Josue Igiraneza](https://github.com/josue-igiraneza) <sub>&#64;josue-igiraneza</sub> | **23** | 21 | 1 | 0 | 0 |
+| 990 | [Nzungize Lambert](https://github.com/nzungizelab) <sub>&#64;nzungizelab</sub> | **23** | 21 | 0 | 0 | 0 |
+| 991 | [Samiratu Ntohsi](https://github.com/Samiratu) <sub>&#64;Samiratu</sub> | **23** | 21 | 0 | 0 | 0 |
+| 992 | [Benjah Senzele](https://github.com/benjah05) <sub>&#64;benjah05</sub> | **23** | 20 | 0 | 0 | 0 |
+| 993 | [Christian SHEMA](https://github.com/chriswagwan) <sub>&#64;chriswagwan</sub> | **23** | 20 | 0 | 0 | 0 |
+| 994 | [Kubwayo Joseph](https://github.com/kbwyjs-bot) <sub>&#64;kbwyjs-bot</sub> | **23** | 19 | 0 | 0 | 0 |
+| 995 | [CYUSA REMY ISHIMWE](https://github.com/Remy1010) <sub>&#64;Remy1010</sub> | **23** | 15 | 2 | 0 | 0 |
+| 996 | [Miompolly](https://github.com/Miompolly) <sub>&#64;Miompolly</sub> | **23** | 8 | 1 | 0 | 0 |
+| 997 | [Jonathan Kalissa](https://github.com/jonathan1965) <sub>&#64;jonathan1965</sub> | **22** | 20 | 0 | 0 | 0 |
+| 998 | [Ntwali Roland](https://github.com/Roland-Ntwali) <sub>&#64;Roland-Ntwali</sub> | **22** | 19 | 3 | 0 | 0 |
+| 999 | [Chol Daniel Deng Dau](https://github.com/Dau2004) <sub>&#64;Dau2004</sub> | **22** | 19 | 0 | 0 | 0 |
+| 1000 | [Aristide ISINGIZWE](https://github.com/AristideI) <sub>&#64;AristideI</sub> | **22** | 18 | 2 | 0 | 0 |
 
 </details>
 
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,355 of 2,381 discovered developers (1,026 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 32 of 36 in round 1.
+- **Location discovery:** term 35 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

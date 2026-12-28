@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MW.json">JSON</a>
 
 </div>
 
@@ -276,17 +276,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/JimmyXtesla"><img src="https://avatars.githubusercontent.com/u/152719966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmyXtesla"><b>Jimmy Banda</b></a><br><sub>&#64;JimmyXtesla</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">41</td>
+<td><sub>Blantyre, Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/KentChunga"><img src="https://avatars.githubusercontent.com/u/76561724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KentChunga"><b>Phil</b></a><br><sub>&#64;KentChunga</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">11</td>
 <td><sub>Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/JimmyXtesla"><img src="https://avatars.githubusercontent.com/u/152719966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmyXtesla"><b>Jimmy Banda</b></a><br><sub>&#64;JimmyXtesla</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">42</td>
-<td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/Sam-Banankhu"><img src="https://avatars.githubusercontent.com/u/88266772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sam-Banankhu"><b>Sam Banankhu</b></a><br><sub>&#64;Sam-Banankhu</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">68</td>
+<td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/soyapi"><img src="https://avatars.githubusercontent.com/u/13475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soyapi"><b>Soyapi Mumba</b></a><br><sub>&#64;soyapi</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">8</td>
 <td><sub>Lilongwe, Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/Sam-Banankhu"><img src="https://avatars.githubusercontent.com/u/88266772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sam-Banankhu"><b>Sam Banankhu</b></a><br><sub>&#64;Sam-Banankhu</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">68</td>
-<td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

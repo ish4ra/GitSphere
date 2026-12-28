@@ -998,7 +998,7 @@
 | 356 | [Matevz Dolenc](https://github.com/matevzdolenc) <sub>&#64;matevzdolenc</sub> | **23** | 6 | <sub>Ljubljana, Slovenia</sub> |
 | 357 | [Alexa Franc](https://github.com/alexafranc) <sub>&#64;alexafranc</sub> | **23** | 5 | <sub>Slovenia</sub> |
 | 358 | [Črt](https://github.com/cgorican) <sub>&#64;cgorican</sub> | **23** | 4 | <sub>Slovenia</sub> |
-| 359 | [Aleksander Hunyadi](https://github.com/corvinux) <sub>&#64;corvinux</sub> | **22** | 229 | <sub>Slovenia</sub> |
+| 359 | [Aleksander Hunyadi](https://github.com/corvinux) <sub>&#64;corvinux</sub> | **22** | 233 | <sub>Slovenia</sub> |
 | 360 | [Sandi Pečečnik](https://github.com/sandi2382) <sub>&#64;sandi2382</sub> | **22** | 121 | <sub>Mislinja, Slovenia</sub> |
 | 361 | [Gorazd](https://github.com/gorazdko) <sub>&#64;gorazdko</sub> | **22** | 99 | <sub>Radovljica-Brežice</sub> |
 | 362 | [Vladislav Grechannik](https://github.com/VlaDexa) <sub>&#64;VlaDexa</sub> | **22** | 81 | <sub>Maribor, Slovenia</sub> |
@@ -1685,8 +1685,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,188 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 98 of 220 in round 1.
+- Organizations are excluded. 2,189 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 101 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

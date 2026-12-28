@@ -1413,10 +1413,10 @@
 | 755 | [Amantur](https://github.com/Aman710-hub) <sub>&#64;Aman710-hub</sub> | **7** | 41 | <sub>Bishkek</sub> |
 | 756 | [Pixie Dust](https://github.com/dev-samoyed) <sub>&#64;dev-samoyed</sub> | **7** | 41 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 757 | [Vadim](https://github.com/Gerasko-Vadim) <sub>&#64;Gerasko-Vadim</sub> | **7** | 40 | <sub>Bishkek, Kyrgystan</sub> |
-| 758 | [Alibek Altynbek uulu](https://github.com/a1i6ek) <sub>&#64;a1i6ek</sub> | **7** | 39 | <sub>Bishkek</sub> |
-| 759 | [Tariel](https://github.com/ermekovtariel) <sub>&#64;ermekovtariel</sub> | **7** | 39 | <sub>Kyrgyzstan</sub> |
-| 760 | [Kanat](https://github.com/s0VEstb) <sub>&#64;s0VEstb</sub> | **7** | 39 | <sub>Kyrgyzstan</sub> |
-| 761 | [Aman](https://github.com/SpeedrunDi) <sub>&#64;SpeedrunDi</sub> | **7** | 39 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 758 | [Tariel](https://github.com/ermekovtariel) <sub>&#64;ermekovtariel</sub> | **7** | 39 | <sub>Kyrgyzstan</sub> |
+| 759 | [Kanat](https://github.com/s0VEstb) <sub>&#64;s0VEstb</sub> | **7** | 39 | <sub>Kyrgyzstan</sub> |
+| 760 | [Aman](https://github.com/SpeedrunDi) <sub>&#64;SpeedrunDi</sub> | **7** | 39 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 761 | [Alibek Altynbek uulu](https://github.com/a1i6ek) <sub>&#64;a1i6ek</sub> | **7** | 38 | <sub>Bishkek</sub> |
 | 762 | [Beku001](https://github.com/nurgazievbekbolsun) <sub>&#64;nurgazievbekbolsun</sub> | **7** | 38 | <sub>Bishkek</sub> |
 | 763 | [Rinat](https://github.com/Rinat2023) <sub>&#64;Rinat2023</sub> | **7** | 38 | <sub>Kyrgyzstan</sub> |
 | 764 | [Deni Hero](https://github.com/denihero) <sub>&#64;denihero</sub> | **7** | 37 | <sub>Kyrgystan,Bishkek</sub> |

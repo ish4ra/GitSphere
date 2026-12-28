@@ -855,7 +855,7 @@
 | 221 | [Jorge Andrade](https://github.com/jorandradefig) <sub>&#64;jorandradefig</sub> | **168** | 55 | <sub>Mexico City</sub> |
 | 222 | [Eduardo Flores](https://github.com/edfloreshz) <sub>&#64;edfloreshz</sub> | **167** | 28 | <sub>Mexico</sub> |
 | 223 | [Normando Alán Ramírez Delgado](https://github.com/NormandoRamirezDelgado) <sub>&#64;NormandoRamirezDelgado</sub> | **167** | 13 | <sub>Cd. Victoria, Tamaulipas</sub> |
-| 224 | [Omar Flores Salazar](https://github.com/sazardev) <sub>&#64;sazardev</sub> | **164** | 184 | <sub>Mexicali, B.C, Mexico</sub> |
+| 224 | [Omar Flores Salazar](https://github.com/sazardev) <sub>&#64;sazardev</sub> | **165** | 184 | <sub>Mexicali, B.C, Mexico</sub> |
 | 225 | [Bubu](https://github.com/BubuDavid) <sub>&#64;BubuDavid</sub> | **164** | 118 | <sub>México</sub> |
 | 226 | [Hector Cuesta-Arvizu](https://github.com/hmcuesta) <sub>&#64;hmcuesta</sub> | **163** | 64 | <sub>Mexico City</sub> |
 | 227 | [Isaac Ojeda](https://github.com/isaacOjeda) <sub>&#64;isaacOjeda</sub> | **163** | 52 | <sub>México</sub> |
@@ -1450,7 +1450,7 @@
 | 792 | [Cody Marx Bailey](https://github.com/superphly) <sub>&#64;superphly</sub> | **53** | 17 | <sub>Mexico City, Mexico</sub> |
 | 793 | [Pablo R](https://github.com/pablorm296) <sub>&#64;pablorm296</sub> | **53** | 11 | <sub>Mexico City</sub> |
 | 794 | [Gustavo Gómez Macías (Goz)](https://github.com/codewithgoz) <sub>&#64;codewithgoz</sub> | **53** | 8 | <sub>Mexico DF.</sub> |
-| 795 | [Alberto Ferrer](https://github.com/bet0x) <sub>&#64;bet0x</sub> | **52** | 521 | <sub>Mexico</sub> |
+| 795 | [Alberto Ferrer](https://github.com/bet0x) <sub>&#64;bet0x</sub> | **52** | 522 | <sub>Mexico</sub> |
 | 796 | [Iván Uresti](https://github.com/iuresti) <sub>&#64;iuresti</sub> | **52** | 137 | <sub>San Luis Potosí, S.L.P., México</sub> |
 | 797 | [Víctor Romero](https://github.com/IOhacker) <sub>&#64;IOhacker</sub> | **52** | 94 | <sub>Mexico</sub> |
 | 798 | [Manuel Ramirez Coronel](https://github.com/racmanuel) <sub>&#64;racmanuel</sub> | **52** | 90 | <sub>México, San Luis Potosí</sub> |

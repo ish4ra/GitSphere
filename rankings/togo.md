@@ -59,7 +59,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/HackermanMe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackermanMe/spring-flashapi"><b>HackermanMe/spring-flashapi</b></a><br><sub>Zero-config REST APIs from JPA entities. Annotate. Run. Done. — Spring Boot starter with CRUD, filtering, pagination, a…</sub></td>
+<td><img src="https://github.com/HackermanMe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackermanMe/spring-flashapi"><b>HackermanMe/spring-flashapi</b></a><br><sub>Zero-config REST APIs from JPA entities. Annotate. Run. Done. Spring Boot starter with CRUD, filtering, pagination, aud…</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">7</td>
 <td>Java</td>

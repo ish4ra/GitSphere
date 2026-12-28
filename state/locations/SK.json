@@ -6,9 +6,9 @@
 "terms": {"count":150,"fingerprint":"150:8282c559"},
 "termIndex": 20,
 "specIndex": 0,
-"active": {"term":"Bratislava","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T17:59:03.483Z","stats":{"splits":27,"leaves":26,"pages":57}},
+"active": {"term":"Bratislava","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-05T07:29:18Z","2026-12-25T17:59:03Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2017-05-13T20:59:32Z","2022-03-05T07:29:17Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-13T20:59:31Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T17:59:03.483Z","stats":{"splits":29,"leaves":27,"pages":61}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":438,"pages":351,"accounts":12266},
+"stats": {"requests":444,"pages":355,"accounts":12456},
 "updatedAt": "2026-12-25T13:15:32.434Z"
 }

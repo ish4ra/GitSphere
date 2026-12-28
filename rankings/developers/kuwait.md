@@ -764,7 +764,7 @@
 | 130 | [Anton Betten](https://github.com/abetten) <sub>&#64;abetten</sub> | **12** | 5 | <sub>Kuwait</sub> |
 | 131 | [Cyb3rNeT](https://github.com/lsdeep) <sub>&#64;lsdeep</sub> | **12** | 5 | <sub>KuwaiT</sub> |
 | 132 | [Beshara Group](https://github.com/BesharaGroup) <sub>&#64;BesharaGroup</sub> | **12** | 0 | <sub>Kuwait</sub> |
-| 133 | [mohsin iqbal](https://github.com/mohsiniqbalcui) <sub>&#64;mohsiniqbalcui</sub> | **11** | 127 | <sub>Kuwait</sub> |
+| 133 | [mohsin iqbal](https://github.com/mohsiniqbalcui) <sub>&#64;mohsiniqbalcui</sub> | **11** | 128 | <sub>Kuwait</sub> |
 | 134 | [Sherien](https://github.com/sheerien) <sub>&#64;sheerien</sub> | **11** | 96 | <sub>kuwait</sub> |
 | 135 | [Nelson D&#39;Souza](https://github.com/nelsondsouza) <sub>&#64;nelsondsouza</sub> | **11** | 55 | <sub>Kuwait</sub> |
 | 136 | [olamonir](https://github.com/olamonir) <sub>&#64;olamonir</sub> | **11** | 35 | <sub>Kuwait</sub> |

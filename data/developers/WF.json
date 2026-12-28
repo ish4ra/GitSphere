@@ -5,7 +5,7 @@
 "country": {"code":"WF","name":"Wallis & Futuna","slug":"wallis-futuna"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":9,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":21,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":9,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":21,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjMzMTIwMDUz","login":"csaraiba","name":"Cristóbal","url":"https://github.com/csaraiba","avatarUrl":"https://avatars.githubusercontent.com/u/33120053?s=80&v=4","followers":8,"publicRepos":5,"location":"Wallis and Futuna isles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":2,"id":"U_kgDOBlocSA","login":"strategos-nzr","name":"Nick","url":"https://github.com/strategos-nzr","avatarUrl":"https://avatars.githubusercontent.com/u/106568776?s=80&v=4","followers":4,"publicRepos":13,"location":"Wallis and Futuna","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
@@ -17,8 +17,8 @@
   {"rank":8,"id":"U_kgDOCThLjA","login":"MintyMustache954","name":"MintyMustache954","url":"https://github.com/MintyMustache954","avatarUrl":"https://avatars.githubusercontent.com/u/154684300?s=80&v=4","followers":0,"publicRepos":1,"location":"Wallis and Futuna","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":9,"id":"MDQ6VXNlcjg3ODI5NDk0","login":"techfut","name":"Michel BETTIN","url":"https://github.com/techfut","avatarUrl":"https://avatars.githubusercontent.com/u/87829494?s=80&v=4","followers":0,"publicRepos":1,"location":"Wallis et Futuna","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "610452a25f8d4ff0",
-"updatedAt": "2026-12-28T10:59:22.718Z",
+"contentHash": "d58636cd6282c9fb",
+"updatedAt": "2026-12-28T19:56:19.193Z",
 "verifiedOn": "2026-12-27",
-"generatedAt": "2026-12-28T10:59:22.718Z"
+"generatedAt": "2026-12-28T19:56:19.193Z"
 }

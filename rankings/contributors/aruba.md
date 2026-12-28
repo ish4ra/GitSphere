@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../aruba.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/aruba.md">👥<br><sub>Developers</sub><br><sub>🟢 159</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 52</sub> |
+| <a href="../aruba.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/aruba.md">👥<br><sub>Developers</sub><br><sub>🟢 158</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 51</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>51</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AW.json">JSON</a>
 
 </div>
 
@@ -350,15 +350,6 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/f3sa"><img src="https://avatars.githubusercontent.com/u/20438424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f3sa"><b>f3sa</b></a><br><sub>&#64;f3sa · 0 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/TamaraVallina"><img src="https://avatars.githubusercontent.com/u/119495002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TamaraVallina"><b>Tamara Vallina</b></a><br><sub>&#64;TamaraVallina · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -367,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Ridderstap"><img src="https://avatars.githubusercontent.com/u/32234118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ridderstap"><b>IamEdison87</b></a><br><sub>&#64;Ridderstap · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -376,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/ivanfeli"><img src="https://avatars.githubusercontent.com/u/1448157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanfeli"><b>Ivan Feliciano</b></a><br><sub>&#64;ivanfeli · 6 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -385,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/thiel3"><img src="https://avatars.githubusercontent.com/u/57898169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thiel3"><b>Edwin Thiel</b></a><br><sub>&#64;thiel3 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -394,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/broskianoniem7-pixel"><img src="https://avatars.githubusercontent.com/u/286280167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/broskianoniem7-pixel"><b>Liam</b></a><br><sub>&#64;broskianoniem7-pixel · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -403,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/burgerdrunken"><img src="https://avatars.githubusercontent.com/u/293079077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burgerdrunken"><b>Drunken Burger</b></a><br><sub>&#64;burgerdrunken · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -412,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/cdcaruba"><img src="https://avatars.githubusercontent.com/u/35869208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdcaruba"><b>Caribbean Data Challengers - Toon</b></a><br><sub>&#64;cdcaruba · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -421,7 +412,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/djkuyp"><img src="https://avatars.githubusercontent.com/u/87380858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djkuyp"><b>Daniel vd Kuyp</b></a><br><sub>&#64;djkuyp · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -430,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/drunkenfisharuba"><img src="https://avatars.githubusercontent.com/u/295835298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drunkenfisharuba"><b>Drunken Fish Aruba</b></a><br><sub>&#64;drunkenfisharuba · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -439,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/drunkentacos"><img src="https://avatars.githubusercontent.com/u/307081198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drunkentacos"><b>Drunken Tacos</b></a><br><sub>&#64;drunkentacos · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -448,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/erwinras"><img src="https://avatars.githubusercontent.com/u/13416634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erwinras"><b>Erwin Ras</b></a><br><sub>&#64;erwinras · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -457,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/gwester-gamma"><img src="https://avatars.githubusercontent.com/u/323176320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gwester-gamma"><b>Giovanni Wester</b></a><br><sub>&#64;gwester-gamma · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -466,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/jairusbarry"><img src="https://avatars.githubusercontent.com/u/301033789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jairusbarry"><b>Jai&#39;rus Barry</b></a><br><sub>&#64;jairusbarry · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -475,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/kermitaruba"><img src="https://avatars.githubusercontent.com/u/296376290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kermitaruba"><b>Kermit Real Estate</b></a><br><sub>&#64;kermitaruba · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -484,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/mammaloes"><img src="https://avatars.githubusercontent.com/u/373096452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mammaloes"><b>Mammaloes</b></a><br><sub>&#64;mammaloes · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -539,8 +530,8 @@
 | 6 | [N21](https://github.com/Antoine0823) <sub>&#64;Antoine0823</sub> | **3** | #32 |
 | 7 | [Gabriel Arturo Machado Sanchez](https://github.com/gams007) <sub>&#64;gams007</sub> | **3** | #33 |
 | 8 | [Francis Laclé](https://github.com/flacle) <sub>&#64;flacle</sub> | **2** | #14 |
-| 9 | [f3sa](https://github.com/f3sa) <sub>&#64;f3sa</sub> | **2** | #37 |
-| 10 | [Rendell de Kort](https://github.com/rendell) <sub>&#64;rendell</sub> | **1** | #2 |
+| 9 | [Rendell de Kort](https://github.com/rendell) <sub>&#64;rendell</sub> | **1** | #2 |
+| 10 | [Willem4130](https://github.com/willem4130) <sub>&#64;willem4130</sub> | **1** | #3 |
 
 </details>
 
@@ -548,7 +539,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 159 of 159 discovered developers (0 awaiting measurement).
+- **Measured:** 158 of 158 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 26 Dec 2026.

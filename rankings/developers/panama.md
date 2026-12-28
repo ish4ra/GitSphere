@@ -1080,7 +1080,7 @@
 | 438 | [Nic Devos](https://github.com/nicdevos) <sub>&#64;nicdevos</sub> | **4** | 0 | <sub>Panama</sub> |
 | 439 | [Susan Herrera](https://github.com/sueher) <sub>&#64;sueher</sub> | **4** | 0 | <sub>Panama</sub> |
 | 440 | [Waldo Marais](https://github.com/MantisWare) <sub>&#64;MantisWare</sub> | **3** | 559 | <sub>Panama</sub> |
-| 441 | [Jose Luis Muñoz](https://github.com/ioseluiz) <sub>&#64;ioseluiz</sub> | **3** | 123 | <sub>Panama</sub> |
+| 441 | [Jose Luis Muñoz](https://github.com/ioseluiz) <sub>&#64;ioseluiz</sub> | **3** | 124 | <sub>Panama</sub> |
 | 442 | [DjDoesIt44](https://github.com/DJNardone) <sub>&#64;DJNardone</sub> | **3** | 111 | <sub>Panama</sub> |
 | 443 | [Pablo Gonzalez Robles](https://github.com/pangoro24) <sub>&#64;pangoro24</sub> | **3** | 110 | <sub>Panama</sub> |
 | 444 | [Noel Moreno Lemus](https://github.com/nmlemus) <sub>&#64;nmlemus</sub> | **3** | 63 | <sub>Panama</sub> |

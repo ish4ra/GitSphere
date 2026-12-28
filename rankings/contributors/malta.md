@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/silvandiepen"><img src="https://avatars.githubusercontent.com/u/5363051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silvandiepen"><b>Sil van Diepen</b></a><br><sub>&#64;silvandiepen · 24 followers</sub></td>
+<td><a href="https://github.com/silvandiepen"><img src="https://avatars.githubusercontent.com/u/5363051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silvandiepen"><b>Sil van Diepen</b></a><br><sub>&#64;silvandiepen · 23 followers</sub></td>
 <td align="right"><b>3,910</b></td>
 <td align="right">3,418</td>
 <td align="right">448</td>
@@ -80,11 +80,11 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novatechflow"><b>Alexander Alten</b></a><br><sub>&#64;novatechflow · 72 followers</sub></td>
-<td align="right"><b>3,653</b></td>
-<td align="right">2,338</td>
-<td align="right">884</td>
-<td align="right">90</td>
+<td><a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novatechflow"><b>Alexander Alten</b></a><br><sub>&#64;novatechflow · 73 followers</sub></td>
+<td align="right"><b>3,539</b></td>
+<td align="right">2,232</td>
+<td align="right">875</td>
+<td align="right">91</td>
 <td align="right">329</td>
 </tr>
 <tr>
@@ -1699,7 +1699,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Jonathan Vella](https://github.com/jonathan-vella) <sub>&#64;jonathan-vella</sub> | **1,435** | #2 |
 | 🥈 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **954** | #9 |
-| 🥉 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **884** | #7 |
+| 🥉 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **875** | #7 |
 | 4 | [Sazid](https://github.com/ksazid) <sub>&#64;ksazid</sub> | **847** | #1 |
 | 5 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **643** | #5 |
 | 6 | [Daniel Gauci](https://github.com/gaucidaniel) <sub>&#64;gaucidaniel</sub> | **599** | #32 |
@@ -1723,7 +1723,7 @@
 | 6 | [Filippo Sallemi](https://github.com/tonyputi) <sub>&#64;tonyputi</sub> | **199** | #37 |
 | 7 | [Timid Robot Zehta](https://github.com/TimidRobot) <sub>&#64;TimidRobot</sub> | **140** | #29 |
 | 8 | [Olli Janatuinen](https://github.com/olljanat) <sub>&#64;olljanat</sub> | **135** | #43 |
-| 9 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **90** | #7 |
+| 9 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **91** | #7 |
 | 10 | [Markus Schirp](https://github.com/mbj) <sub>&#64;mbj</sub> | **85** | #31 |
 
 </details>

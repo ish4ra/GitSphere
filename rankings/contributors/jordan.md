@@ -359,15 +359,6 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/AbdulTheActivePiecer"><img src="https://avatars.githubusercontent.com/u/106555838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulTheActivePiecer"><b>Abdul</b></a><br><sub>&#64;AbdulTheActivePiecer · 125 followers</sub></td>
-<td align="right"><b>1,013</b></td>
-<td align="right">486</td>
-<td align="right">403</td>
-<td align="right">103</td>
-<td align="right">18</td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/MusabAlzoubi"><img src="https://avatars.githubusercontent.com/u/126392782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MusabAlzoubi"><b>Musab Al-Zoubi</b></a><br><sub>&#64;MusabAlzoubi · 5 followers</sub></td>
 <td align="right"><b>1,002</b></td>
 <td align="right">793</td>
@@ -376,13 +367,22 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/rakanalh"><img src="https://avatars.githubusercontent.com/u/195829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakanalh"><b>Rakan Al-Huneiti</b></a><br><sub>&#64;rakanalh · 111 followers</sub></td>
 <td align="right"><b>988</b></td>
 <td align="right">962</td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/AbdulTheActivePiecer"><img src="https://avatars.githubusercontent.com/u/106555838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulTheActivePiecer"><b>Abdul</b></a><br><sub>&#64;AbdulTheActivePiecer · 125 followers</sub></td>
+<td align="right"><b>977</b></td>
+<td align="right">436</td>
+<td align="right">424</td>
+<td align="right">98</td>
+<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -1736,8 +1736,8 @@
 | 5 | [Talal Jaber](https://github.com/Talaljaber) <sub>&#64;Talaljaber</sub> | **497** | #15 |
 | 6 | [Ali Hamdi Ali Fadel](https://github.com/AliOsm) <sub>&#64;AliOsm</sub> | **487** | #9 |
 | 7 | [Mo AbuAboud](https://github.com/abuaboud) <sub>&#64;abuaboud</sub> | **459** | #26 |
-| 8 | [Ali Mohammad Hayajneh](https://github.com/hayajnehali) <sub>&#64;hayajnehali</sub> | **422** | #27 |
-| 9 | [Abdul](https://github.com/AbdulTheActivePiecer) <sub>&#64;AbdulTheActivePiecer</sub> | **403** | #38 |
+| 8 | [Abdul](https://github.com/AbdulTheActivePiecer) <sub>&#64;AbdulTheActivePiecer</sub> | **424** | #40 |
+| 9 | [Ali Mohammad Hayajneh](https://github.com/hayajnehali) <sub>&#64;hayajnehali</sub> | **422** | #27 |
 | 10 | [Mohammad Abu Mattar](https://github.com/MKAbuMattar) <sub>&#64;MKAbuMattar</sub> | **383** | #3 |
 
 </details>
@@ -1749,8 +1749,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mo AbuAboud](https://github.com/abuaboud) <sub>&#64;abuaboud</sub> | **326** | #26 |
 | 🥈 | [Shahm Najeeb](https://github.com/DefinetlyNotAI) <sub>&#64;DefinetlyNotAI</sub> | **240** | #7 |
-| 🥉 | [Abdul](https://github.com/AbdulTheActivePiecer) <sub>&#64;AbdulTheActivePiecer</sub> | **103** | #38 |
-| 4 | [Mohammad Noor Abu Khleif](https://github.com/mohnoor94) <sub>&#64;mohnoor94</sub> | **100** | #42 |
+| 🥉 | [Mohammad Noor Abu Khleif](https://github.com/mohnoor94) <sub>&#64;mohnoor94</sub> | **100** | #42 |
+| 4 | [Abdul](https://github.com/AbdulTheActivePiecer) <sub>&#64;AbdulTheActivePiecer</sub> | **98** | #40 |
 | 5 | [Shadi Naif](https://github.com/shadinaif) <sub>&#64;shadinaif</sub> | **75** | #146 |
 | 6 | [Jaber Jaber](https://github.com/jaberjaber23) <sub>&#64;jaberjaber23</sub> | **52** | #34 |
 | 7 | [Ibrahim Rahhal](https://github.com/Ibrahimrahhal) <sub>&#64;Ibrahimrahhal</sub> | **52** | #132 |

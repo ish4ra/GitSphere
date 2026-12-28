@@ -248,16 +248,16 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Geod24"><img src="https://avatars.githubusercontent.com/u/2180215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geod24"><b>Mathias LANG</b></a><br><sub>&#64;Geod24</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">203</td>
+<td><a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novatechflow"><b>Alexander Alten</b></a><br><sub>&#64;novatechflow</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">36</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novatechflow"><b>Alexander Alten</b></a><br><sub>&#64;novatechflow</sub></td>
+<td><a href="https://github.com/Geod24"><img src="https://avatars.githubusercontent.com/u/2180215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geod24"><b>Mathias LANG</b></a><br><sub>&#64;Geod24</sub></td>
 <td align="right"><b>72</b></td>
-<td align="right">36</td>
+<td align="right">203</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
@@ -760,10 +760,10 @@
 | 126 | [orpheusohms](https://github.com/opheus2) <sub>&#64;opheus2</sub> | **25** | 26 | <sub>Zebbug, Malta</sub> |
 | 127 | [Samuel Menigat](https://github.com/SMenigat) <sub>&#64;SMenigat</sub> | **25** | 22 | <sub>Malta</sub> |
 | 128 | [Clayton Lautier](https://github.com/claylaut) <sub>&#64;claylaut</sub> | **25** | 19 | <sub>Malta</sub> |
-| 129 | [Sil van Diepen](https://github.com/silvandiepen) <sub>&#64;silvandiepen</sub> | **24** | 317 | <sub>Malta</sub> |
-| 130 | [Alexandr Kozhevnikov](https://github.com/onmotion) <sub>&#64;onmotion</sub> | **24** | 71 | <sub>Malta</sub> |
-| 131 | [Luyane Luiz](https://github.com/luyaneluiz) <sub>&#64;luyaneluiz</sub> | **24** | 29 | <sub>Malta</sub> |
-| 132 | [Jake Sant](https://github.com/jakesant) <sub>&#64;jakesant</sub> | **24** | 22 | <sub>Malta</sub> |
+| 129 | [Alexandr Kozhevnikov](https://github.com/onmotion) <sub>&#64;onmotion</sub> | **24** | 71 | <sub>Malta</sub> |
+| 130 | [Luyane Luiz](https://github.com/luyaneluiz) <sub>&#64;luyaneluiz</sub> | **24** | 29 | <sub>Malta</sub> |
+| 131 | [Jake Sant](https://github.com/jakesant) <sub>&#64;jakesant</sub> | **24** | 22 | <sub>Malta</sub> |
+| 132 | [Sil van Diepen](https://github.com/silvandiepen) <sub>&#64;silvandiepen</sub> | **23** | 316 | <sub>Malta</sub> |
 | 133 | [Imoh Etuk](https://github.com/imohweb) <sub>&#64;imohweb</sub> | **23** | 233 | <sub>Marsa, Malta</sub> |
 | 134 | [Carmel Gafa](https://github.com/carmelgafa) <sub>&#64;carmelgafa</sub> | **23** | 36 | <sub>Malta</sub> |
 | 135 | [Marcio Matos](https://github.com/mvitor) <sub>&#64;mvitor</sub> | **23** | 35 | <sub>Malta</sub> |

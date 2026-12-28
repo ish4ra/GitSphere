@@ -764,10 +764,10 @@
 | 130 | [Mahdi Javaheri](https://github.com/javaherisaber) <sub>&#64;javaherisaber</sub> | **55** | 109 | <sub>Yerevan, Armenia</sub> |
 | 131 | [Farzin Firoozi](https://github.com/Farzin-Firoozi) <sub>&#64;Farzin-Firoozi</sub> | **55** | 46 | <sub>Yerevan, Armenia</sub> |
 | 132 | [Bleak Grey](https://github.com/bleakgrey) <sub>&#64;bleakgrey</sub> | **55** | 29 | <sub>Armenia</sub> |
-| 133 | [Alexey Murz Korepov](https://github.com/MurzNN) <sub>&#64;MurzNN</sub> | **54** | 127 | <sub>Yerevan, Armenia</sub> |
-| 134 | [Kirill Morozov](https://github.com/moki) <sub>&#64;moki</sub> | **54** | 48 | <sub>Yerevan</sub> |
-| 135 | [Martin](https://github.com/MartinXPN) <sub>&#64;MartinXPN</sub> | **54** | 30 | <sub>Armenia</sub> |
-| 136 | [Nikolay Korotkiy](https://github.com/sikmir) <sub>&#64;sikmir</sub> | **54** | 27 | <sub>Հայաստան</sub> |
+| 133 | [Nikolay Korotkiy](https://github.com/sikmir) <sub>&#64;sikmir</sub> | **55** | 29 | <sub>Հայաստան</sub> |
+| 134 | [Alexey Murz Korepov](https://github.com/MurzNN) <sub>&#64;MurzNN</sub> | **54** | 127 | <sub>Yerevan, Armenia</sub> |
+| 135 | [Kirill Morozov](https://github.com/moki) <sub>&#64;moki</sub> | **54** | 48 | <sub>Yerevan</sub> |
+| 136 | [Martin](https://github.com/MartinXPN) <sub>&#64;MartinXPN</sub> | **54** | 30 | <sub>Armenia</sub> |
 | 137 | [Gor Mirzoyan](https://github.com/xwtk) <sub>&#64;xwtk</sub> | **54** | 22 | <sub>Armenia</sub> |
 | 138 | [Andrew Zaitsev-Zotov](https://github.com/andy) <sub>&#64;andy</sub> | **54** | 5 | <sub>Yerevan, Armenia</sub> |
 | 139 | [Karen Javadyan](https://github.com/kajarenc) <sub>&#64;kajarenc</sub> | **53** | 147 | <sub>Yerevan , Armenia</sub> |

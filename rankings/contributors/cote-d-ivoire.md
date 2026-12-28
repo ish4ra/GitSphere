@@ -584,6 +584,15 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/Mr-KAM"><img src="https://avatars.githubusercontent.com/u/67423679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-KAM"><b>Anicet Cyrille KAMBOU</b></a><br><sub>&#64;Mr-KAM · 24 followers</sub></td>
+<td align="right"><b>394</b></td>
+<td align="right">372</td>
+<td align="right">2</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/Jean-Romaric"><img src="https://avatars.githubusercontent.com/u/177733707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jean-Romaric"><b>&lt;JeanAkpoué/&gt;</b></a><br><sub>&#64;Jean-Romaric · 2 followers</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">362</td>
@@ -592,7 +601,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/AElisee"><img src="https://avatars.githubusercontent.com/u/104155907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AElisee"><b>Ange-Elisée Kouassi</b></a><br><sub>&#64;AElisee · 0 followers</sub></td>
 <td align="right"><b>391</b></td>
 <td align="right">366</td>
@@ -601,22 +610,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/el-hack"><img src="https://avatars.githubusercontent.com/u/80447213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/el-hack"><b>Aristide</b></a><br><sub>&#64;el-hack · 11 followers</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">251</td>
 <td align="right">123</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/Mr-KAM"><img src="https://avatars.githubusercontent.com/u/67423679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-KAM"><b>Anicet Cyrille KAMBOU</b></a><br><sub>&#64;Mr-KAM · 24 followers</sub></td>
-<td align="right"><b>379</b></td>
-<td align="right">358</td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">67</td>

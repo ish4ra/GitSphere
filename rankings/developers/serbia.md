@@ -584,24 +584,24 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/zlatnaspirala"><img src="https://avatars.githubusercontent.com/u/3426783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zlatnaspirala"><b>Nikola</b></a><br><sub>&#64;zlatnaspirala</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">83</td>
+<td><sub>Serbia , Nis</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/kirilinsky"><img src="https://avatars.githubusercontent.com/u/37263320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirilinsky"><b>Kir</b></a><br><sub>&#64;kirilinsky</sub></td>
-<td align="right"><b>174</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">63</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/MaxGekk"><img src="https://avatars.githubusercontent.com/u/1580697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaxGekk"><b>Maxim Gekk</b></a><br><sub>&#64;MaxGekk</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">22</td>
 <td><sub>Belgrade, Serbia</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/zlatnaspirala"><img src="https://avatars.githubusercontent.com/u/3426783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zlatnaspirala"><b>Nikola</b></a><br><sub>&#64;zlatnaspirala</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">82</td>
-<td><sub>Serbia , Nis</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -1223,26 +1223,26 @@
 | 573 | [Nasibullin Alan Maratovich](https://github.com/lm-cyber) <sub>&#64;lm-cyber</sub> | **32** | 55 | <sub>Serbia</sub> |
 | 574 | [TheGreatOldOne](https://github.com/markovicmarco) <sub>&#64;markovicmarco</sub> | **32** | 45 | <sub>Serbia</sub> |
 | 575 | [Luka Momčilović](https://github.com/momcilovicluka) <sub>&#64;momcilovicluka</sub> | **32** | 44 | <sub>Novi Sad, Serbia</sub> |
-| 576 | [Ivan Stošić](https://github.com/ivan100sic) <sub>&#64;ivan100sic</sub> | **32** | 40 | <sub>Niš, Serbia</sub> |
-| 577 | [Eymen Gunay](https://github.com/eymengunay) <sub>&#64;eymengunay</sub> | **32** | 38 | <sub>Belgrade</sub> |
-| 578 | [Goran Jović](https://github.com/goranjovic) <sub>&#64;goranjovic</sub> | **32** | 22 | <sub>Belgrade, Serbia</sub> |
-| 579 | [Lazar Travica](https://github.com/lazartravica) <sub>&#64;lazartravica</sub> | **32** | 22 | <sub>Belgrade, Serbia</sub> |
-| 580 | [Leonid Sopov](https://github.com/sopov) <sub>&#64;sopov</sub> | **32** | 19 | <sub>Serbia</sub> |
-| 581 | [Aleksandr Ovcharenko](https://github.com/pridees) <sub>&#64;pridees</sub> | **32** | 18 | <sub>Serbia</sub> |
-| 582 | [Vuk Savić](https://github.com/vuksavic) <sub>&#64;vuksavic</sub> | **32** | 18 | <sub>Belgrade, Serbia</sub> |
-| 583 | [Milan](https://github.com/MrMilanP) <sub>&#64;MrMilanP</sub> | **32** | 14 | <sub>Kragujevac, Serbia</sub> |
-| 584 | [Anatolii Nekhai](https://github.com/fenric) <sub>&#64;fenric</sub> | **32** | 7 | <sub>Serbia</sub> |
-| 585 | [Ivan Gorbachev](https://github.com/ip0000h) <sub>&#64;ip0000h</sub> | **32** | 7 | <sub>Serbia, Loznica</sub> |
-| 586 | [Robby Attila](https://github.com/robbyz512) <sub>&#64;robbyz512</sub> | **32** | 5 | <sub>Serbia</sub> |
-| 587 | [Aleksandar Stankovic](https://github.com/SchenZoo) <sub>&#64;SchenZoo</sub> | **32** | 2 | <sub>Nis, Serbia</sub> |
-| 588 | [Aleksa Marković](https://github.com/topofkeks) <sub>&#64;topofkeks</sub> | **32** | 2 | <sub>Serbia</sub> |
-| 589 | [Nikolina Vraneš](https://github.com/vranes) <sub>&#64;vranes</sub> | **32** | 1 | <sub>Belgrade, Serbia</sub> |
-| 590 | [Milan Urukalo](https://github.com/urukalo) <sub>&#64;urukalo</sub> | **31** | 67 | <sub>Belgrade, Serbia</sub> |
-| 591 | [Dejan Trajkovic](https://github.com/dtrajko) <sub>&#64;dtrajko</sub> | **31** | 59 | <sub>Belgrade, Serbia</sub> |
-| 592 | [Ivijan-Stefan Stipić](https://github.com/InfinitumForm) <sub>&#64;InfinitumForm</sub> | **31** | 56 | <sub>Serbia</sub> |
-| 593 | [Jaroslav Nesterov](https://github.com/atomofiron) <sub>&#64;atomofiron</sub> | **31** | 44 | <sub>Serbia, Belgrade</sub> |
-| 594 | [Goran Nikolovski](https://github.com/gnikolovski) <sub>&#64;gnikolovski</sub> | **31** | 43 | <sub>Subotica, Serbia</sub> |
-| 595 | [Alexander Moskovkin](https://github.com/AlexanderMoskovkin) <sub>&#64;AlexanderMoskovkin</sub> | **31** | 40 | <sub>Novi Sad, Serbia</sub> |
+| 576 | [Eymen Gunay](https://github.com/eymengunay) <sub>&#64;eymengunay</sub> | **32** | 38 | <sub>Belgrade</sub> |
+| 577 | [Goran Jović](https://github.com/goranjovic) <sub>&#64;goranjovic</sub> | **32** | 22 | <sub>Belgrade, Serbia</sub> |
+| 578 | [Lazar Travica](https://github.com/lazartravica) <sub>&#64;lazartravica</sub> | **32** | 22 | <sub>Belgrade, Serbia</sub> |
+| 579 | [Leonid Sopov](https://github.com/sopov) <sub>&#64;sopov</sub> | **32** | 19 | <sub>Serbia</sub> |
+| 580 | [Aleksandr Ovcharenko](https://github.com/pridees) <sub>&#64;pridees</sub> | **32** | 18 | <sub>Serbia</sub> |
+| 581 | [Vuk Savić](https://github.com/vuksavic) <sub>&#64;vuksavic</sub> | **32** | 18 | <sub>Belgrade, Serbia</sub> |
+| 582 | [Milan](https://github.com/MrMilanP) <sub>&#64;MrMilanP</sub> | **32** | 14 | <sub>Kragujevac, Serbia</sub> |
+| 583 | [Anatolii Nekhai](https://github.com/fenric) <sub>&#64;fenric</sub> | **32** | 7 | <sub>Serbia</sub> |
+| 584 | [Ivan Gorbachev](https://github.com/ip0000h) <sub>&#64;ip0000h</sub> | **32** | 7 | <sub>Serbia, Loznica</sub> |
+| 585 | [Robby Attila](https://github.com/robbyz512) <sub>&#64;robbyz512</sub> | **32** | 5 | <sub>Serbia</sub> |
+| 586 | [Aleksandar Stankovic](https://github.com/SchenZoo) <sub>&#64;SchenZoo</sub> | **32** | 2 | <sub>Nis, Serbia</sub> |
+| 587 | [Aleksa Marković](https://github.com/topofkeks) <sub>&#64;topofkeks</sub> | **32** | 2 | <sub>Serbia</sub> |
+| 588 | [Nikolina Vraneš](https://github.com/vranes) <sub>&#64;vranes</sub> | **32** | 1 | <sub>Belgrade, Serbia</sub> |
+| 589 | [Milan Urukalo](https://github.com/urukalo) <sub>&#64;urukalo</sub> | **31** | 67 | <sub>Belgrade, Serbia</sub> |
+| 590 | [Dejan Trajkovic](https://github.com/dtrajko) <sub>&#64;dtrajko</sub> | **31** | 59 | <sub>Belgrade, Serbia</sub> |
+| 591 | [Ivijan-Stefan Stipić](https://github.com/InfinitumForm) <sub>&#64;InfinitumForm</sub> | **31** | 56 | <sub>Serbia</sub> |
+| 592 | [Jaroslav Nesterov](https://github.com/atomofiron) <sub>&#64;atomofiron</sub> | **31** | 44 | <sub>Serbia, Belgrade</sub> |
+| 593 | [Goran Nikolovski](https://github.com/gnikolovski) <sub>&#64;gnikolovski</sub> | **31** | 43 | <sub>Subotica, Serbia</sub> |
+| 594 | [Alexander Moskovkin](https://github.com/AlexanderMoskovkin) <sub>&#64;AlexanderMoskovkin</sub> | **31** | 40 | <sub>Novi Sad, Serbia</sub> |
+| 595 | [Ivan Stošić](https://github.com/ivan100sic) <sub>&#64;ivan100sic</sub> | **31** | 40 | <sub>Niš, Serbia</sub> |
 | 596 | [spaztron64](https://github.com/spaztron64) <sub>&#64;spaztron64</sub> | **31** | 38 | <sub>Serbia</sub> |
 | 597 | [Adam Dunikowski](https://github.com/aadamdunikowski) <sub>&#64;aadamdunikowski</sub> | **31** | 36 | <sub>Serbia</sub> |
 | 598 | [Nevena Milivojevic](https://github.com/NMilivojevic) <sub>&#64;NMilivojevic</sub> | **31** | 29 | <sub>Serbia, Belgrade</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

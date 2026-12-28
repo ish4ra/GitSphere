@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/kudak3"><img src="https://avatars.githubusercontent.com/u/52527906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kudak3"><b>Kudakwashe Kuzvindiwana</b></a><br><sub>&#64;kudak3</sub></td>
-<td align="right"><b>162</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">25</td>
 <td><sub>Harare,Zimbabwe</sub></td>
 </tr>
@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><a href="https://github.com/rapha18th"><img src="https://avatars.githubusercontent.com/u/12098655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rapha18th"><b>Rairo Mukamuri</b></a><br><sub>&#64;rapha18th</sub></td>
 <td align="right"><b>41</b></td>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><sub>Harare</sub></td>
 </tr>
 <tr>
@@ -696,17 +696,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/privykurura1"><img src="https://avatars.githubusercontent.com/u/74699491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/privykurura1"><b>priviledge Kurura</b></a><br><sub>&#64;privykurura1</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">137</td>
-<td><sub>Harare</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/gitnyasha"><img src="https://avatars.githubusercontent.com/u/45620987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gitnyasha"><b>Marshall Nyasha Chikari</b></a><br><sub>&#64;gitnyasha</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">84</td>
 <td><sub>zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/privykurura1"><img src="https://avatars.githubusercontent.com/u/74699491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/privykurura1"><b>priviledge Kurura</b></a><br><sub>&#64;privykurura1</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">137</td>
+<td><sub>Harare</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>

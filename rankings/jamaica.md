@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/gitclone-url.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitclone-url/Boot-img-flasher"><b>gitclone-url/Boot-img-flasher</b></a><br><sub>A standalone tool for flashing boot/init&#95;boot images on any android devices.</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">11</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/MicrosoftDomains"><b>HotCakeX/MicrosoftDomains</b></a><br><sub>This repository lists all active Microsoft domains &#124; no URLs and no sub-domains &#124; for the purpose of Whitelisting in va…</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">11</td>
 <td>PowerShell</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><img src="https://github.com/gitclone-url.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitclone-url/Boot-img-flasher"><b>gitclone-url/Boot-img-flasher</b></a><br><sub>A standalone tool for flashing boot/init&#95;boot images on any android devices.</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">10</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">66</td>

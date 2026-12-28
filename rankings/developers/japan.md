@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/craftzdog"><img src="https://avatars.githubusercontent.com/u/1332805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craftzdog"><b>Takuya Matsuyama</b></a><br><sub>&#64;craftzdog</sub></td>
-<td align="right"><b>11,854</b></td>
+<td align="right"><b>11,855</b></td>
 <td align="right">172</td>
 <td><sub>Osaka, Japan</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/rui314"><img src="https://avatars.githubusercontent.com/u/47400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rui314"><b>Rui Ueyama</b></a><br><sub>&#64;rui314</sub></td>
-<td align="right"><b>6,890</b></td>
+<td align="right"><b>6,893</b></td>
 <td align="right">51</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/mariotaku"><img src="https://avatars.githubusercontent.com/u/830358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariotaku"><b>Mariotaku</b></a><br><sub>&#64;mariotaku</sub></td>
-<td align="right"><b>2,315</b></td>
+<td align="right"><b>2,316</b></td>
 <td align="right">158</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/mizchi"><img src="https://avatars.githubusercontent.com/u/73962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mizchi"><b>Kotaro Chikuba</b></a><br><sub>&#64;mizchi</sub></td>
-<td align="right"><b>1,921</b></td>
+<td align="right"><b>1,920</b></td>
 <td align="right">727</td>
 <td><sub>Tokyo/Japan</sub></td>
 </tr>

@@ -153,9 +153,9 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/calvinchengx"><img src="https://avatars.githubusercontent.com/u/95563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calvinchengx"><b>Calvin Cheng</b></a><br><sub>&#64;calvinchengx · 159 followers</sub></td>
-<td align="right"><b>9,425</b></td>
-<td align="right">7,277</td>
-<td align="right">2,049</td>
+<td align="right"><b>9,463</b></td>
+<td align="right">7,300</td>
+<td align="right">2,064</td>
 <td align="right">6</td>
 <td align="right">47</td>
 </tr>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brooooooklyn"><b>LongYinan</b></a><br><sub>&#64;Brooooooklyn · 5,136 followers</sub></td>
+<td><a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brooooooklyn"><b>LongYinan</b></a><br><sub>&#64;Brooooooklyn · 5,137 followers</sub></td>
 <td align="right"><b>6,207</b></td>
 <td align="right">3,212</td>
 <td align="right">2,242</td>
@@ -1100,7 +1100,7 @@
 | 256 | [Aziz Budiman](https://github.com/aziz0519) <sub>&#64;aziz0519</sub> | **721** | 560 | 132 | 0 | 0 |
 | 257 | [Chinmay Pendharkar](https://github.com/notthetup) <sub>&#64;notthetup</sub> | **721** | 537 | 94 | 50 | 31 |
 | 258 | [Joway](https://github.com/joway) <sub>&#64;joway</sub> | **718** | 578 | 114 | 11 | 0 |
-| 259 | [ZCDC&#95;Ren](https://github.com/klren0312) <sub>&#64;klren0312</sub> | **716** | 643 | 13 | 0 | 22 |
+| 259 | [ZCDC&#95;Ren](https://github.com/klren0312) <sub>&#64;klren0312</sub> | **715** | 641 | 13 | 0 | 22 |
 | 260 | [Qther](https://github.com/Vonr) <sub>&#64;Vonr</sub> | **715** | 518 | 135 | 1 | 15 |
 | 261 | [mel](https://github.com/melvinlee) <sub>&#64;melvinlee</sub> | **703** | 386 | 146 | 2 | 156 |
 | 262 | [Jieke Choo](https://github.com/jiekechoo) <sub>&#64;jiekechoo</sub> | **697** | 545 | 134 | 9 | 7 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,324 of 2,496 discovered developers (1,172 awaiting measurement).
+- **Measured:** 1,324 of 2,500 discovered developers (1,176 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 109 in round 1.

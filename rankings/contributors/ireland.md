@@ -378,11 +378,11 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/bnomei"><img src="https://avatars.githubusercontent.com/u/3265642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bnomei"><b>Bruno Meilick</b></a><br><sub>&#64;bnomei · 147 followers</sub></td>
-<td align="right"><b>3,877</b></td>
-<td align="right">3,551</td>
+<td align="right"><b>3,777</b></td>
+<td align="right">3,453</td>
 <td align="right">160</td>
 <td align="right">1</td>
-<td align="right">115</td>
+<td align="right">113</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -485,6 +485,15 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/thesimplekid"><img src="https://avatars.githubusercontent.com/u/8606367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thesimplekid"><b>tsk</b></a><br><sub>&#64;thesimplekid · 155 followers</sub></td>
+<td align="right"><b>2,978</b></td>
+<td align="right">1,556</td>
+<td align="right">797</td>
+<td align="right">435</td>
+<td align="right">161</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/coheigea"><img src="https://avatars.githubusercontent.com/u/472162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coheigea"><b>Colm O hEigeartaigh</b></a><br><sub>&#64;coheigea · 76 followers</sub></td>
 <td align="right"><b>2,945</b></td>
 <td align="right">1,416</td>
@@ -493,7 +502,7 @@
 <td align="right">35</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/LeeroyHannigan"><img src="https://avatars.githubusercontent.com/u/29015211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeeroyHannigan"><b>Lee</b></a><br><sub>&#64;LeeroyHannigan · 22 followers</sub></td>
 <td align="right"><b>2,942</b></td>
 <td align="right">944</td>
@@ -502,22 +511,13 @@
 <td align="right">1,054</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/michel-slm"><img src="https://avatars.githubusercontent.com/u/85603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michel-slm"><b>Michel Lind</b></a><br><sub>&#64;michel-slm · 158 followers</sub></td>
 <td align="right"><b>2,917</b></td>
 <td align="right">2,350</td>
 <td align="right">184</td>
 <td align="right">2</td>
 <td align="right">336</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/thesimplekid"><img src="https://avatars.githubusercontent.com/u/8606367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thesimplekid"><b>tsk</b></a><br><sub>&#64;thesimplekid · 155 followers</sub></td>
-<td align="right"><b>2,869</b></td>
-<td align="right">1,481</td>
-<td align="right">771</td>
-<td align="right">418</td>
-<td align="right">172</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -1908,7 +1908,7 @@
 | 🥈 | [Richard Rodger](https://github.com/rjrodger) <sub>&#64;rjrodger</sub> | **1,455** | #2 |
 | 🥉 | [Pier Carlo Cadoppi](https://github.com/cad0p) <sub>&#64;cad0p</sub> | **1,439** | #28 |
 | 4 | [Joe Stump](https://github.com/joestump) <sub>&#64;joestump</sub> | **1,384** | #30 |
-| 5 | [Lee](https://github.com/LeeroyHannigan) <sub>&#64;LeeroyHannigan</sub> | **1,054** | #53 |
+| 5 | [Lee](https://github.com/LeeroyHannigan) <sub>&#64;LeeroyHannigan</sub> | **1,054** | #54 |
 | 6 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **1,051** | #15 |
 | 7 | [Mick Cooney](https://github.com/kaybenleroll) <sub>&#64;kaybenleroll</sub> | **1,009** | #37 |
 | 8 | [Piaras Hoban](https://github.com/phoban01) <sub>&#64;phoban01</sub> | **911** | #61 |

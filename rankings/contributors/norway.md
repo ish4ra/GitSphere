@@ -189,11 +189,11 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/andeplane"><img src="https://avatars.githubusercontent.com/u/16174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andeplane"><b>Anders Hafreager</b></a><br><sub>&#64;andeplane · 144 followers</sub></td>
-<td align="right"><b>9,537</b></td>
-<td align="right">6,856</td>
-<td align="right">1,838</td>
+<td align="right"><b>10,006</b></td>
+<td align="right">7,126</td>
+<td align="right">2,025</td>
 <td align="right">166</td>
-<td align="right">635</td>
+<td align="right">640</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -305,6 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/peters"><img src="https://avatars.githubusercontent.com/u/869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peters"><b>Peter Rekdal Khan-Sunde</b></a><br><sub>&#64;peters · 228 followers</sub></td>
+<td align="right"><b>6,505</b></td>
+<td align="right">3,323</td>
+<td align="right">2,679</td>
+<td align="right">11</td>
+<td align="right">467</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/elektronaut"><img src="https://avatars.githubusercontent.com/u/5549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elektronaut"><b>Inge Jørgensen</b></a><br><sub>&#64;elektronaut · 70 followers</sub></td>
 <td align="right"><b>6,498</b></td>
 <td align="right">4,079</td>
@@ -313,7 +322,7 @@
 <td align="right">688</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/pbsds"><img src="https://avatars.githubusercontent.com/u/140964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pbsds"><b>Peder Bergebakken Sundt</b></a><br><sub>&#64;pbsds · 163 followers</sub></td>
 <td align="right"><b>6,214</b></td>
 <td align="right">5,613</td>
@@ -322,7 +331,7 @@
 <td align="right">20</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/punnerud"><img src="https://avatars.githubusercontent.com/u/1153515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/punnerud"><b>Morten Punnerud-Engelstad</b></a><br><sub>&#64;punnerud · 34 followers</sub></td>
 <td align="right"><b>6,187</b></td>
 <td align="right">6,039</td>
@@ -331,22 +340,13 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/oharboe"><img src="https://avatars.githubusercontent.com/u/2798822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oharboe"><b>Øyvind Harboe</b></a><br><sub>&#64;oharboe · 39 followers</sub></td>
 <td align="right"><b>5,816</b></td>
 <td align="right">3,485</td>
 <td align="right">2,087</td>
 <td align="right">41</td>
 <td align="right">179</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/peters"><img src="https://avatars.githubusercontent.com/u/869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peters"><b>Peter Rekdal Khan-Sunde</b></a><br><sub>&#64;peters · 228 followers</sub></td>
-<td align="right"><b>5,775</b></td>
-<td align="right">2,960</td>
-<td align="right">2,318</td>
-<td align="right">11</td>
-<td align="right">462</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1375,8 +1375,8 @@
 | 523 | [Theodor Tonum](https://github.com/theodorton) <sub>&#64;theodorton</sub> | **258** | 213 | 25 | 6 | 5 |
 | 524 | [Tor Morten Jensen](https://github.com/tormjens) <sub>&#64;tormjens</sub> | **257** | 211 | 43 | 0 | 0 |
 | 525 | [Kenneth Leine Schulstad](https://github.com/kschulst) <sub>&#64;kschulst</sub> | **257** | 210 | 25 | 0 | 15 |
-| 526 | [Pavel Korolev](https://github.com/borodust) <sub>&#64;borodust</sub> | **256** | 245 | 2 | 0 | 0 |
-| 527 | [Trym Nilsen](https://github.com/trymnilsen) <sub>&#64;trymnilsen</sub> | **256** | 237 | 6 | 0 | 12 |
+| 526 | [Trym Nilsen](https://github.com/trymnilsen) <sub>&#64;trymnilsen</sub> | **256** | 237 | 6 | 0 | 12 |
+| 527 | [Pavel Korolev](https://github.com/borodust) <sub>&#64;borodust</sub> | **255** | 244 | 2 | 0 | 0 |
 | 528 | [Oliver Jahren](https://github.com/orjahren) <sub>&#64;orjahren</sub> | **255** | 226 | 13 | 3 | 3 |
 | 529 | [Amund Tveit](https://github.com/atveit) <sub>&#64;atveit</sub> | **253** | 216 | 9 | 0 | 0 |
 | 530 | [Jonas Krüger Svensson](https://github.com/JonasKs) <sub>&#64;JonasKs</sub> | **253** | 199 | 40 | 5 | 4 |
@@ -1876,7 +1876,7 @@
 | 6 | [Einar Ingebrigtsen](https://github.com/einari) <sub>&#64;einari</sub> | **3,250** | #3 |
 | 7 | [Cody Olsen](https://github.com/stipsan) <sub>&#64;stipsan</sub> | **2,929** | #12 |
 | 8 | [Alexander Alemayhu](https://github.com/aalemayhu) <sub>&#64;aalemayhu</sub> | **2,761** | #25 |
-| 9 | [Peter Rekdal Khan-Sunde](https://github.com/peters) <sub>&#64;peters</sub> | **2,318** | #36 |
+| 9 | [Peter Rekdal Khan-Sunde](https://github.com/peters) <sub>&#64;peters</sub> | **2,679** | #32 |
 | 10 | [Athanasia Monika Mowinckel](https://github.com/drmowinckels) <sub>&#64;drmowinckels</sub> | **2,260** | #21 |
 
 </details>

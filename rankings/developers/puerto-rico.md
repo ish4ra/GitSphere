@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/dylanb"><img src="https://avatars.githubusercontent.com/u/79245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dylanb"><b>Dylan Barrell</b></a><br><sub>&#64;dylanb</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">52</td>
 <td><sub>Isabela, PR</sub></td>
 </tr>
@@ -735,12 +735,12 @@
 | 101 | [Víctor Ramírez](https://github.com/vramirez122000) <sub>&#64;vramirez122000</sub> | **23** | 19 | <sub>San Juan, Puerto Rico</sub> |
 | 102 | [𖤐 Melody H. Song 𖤐](https://github.com/MelodyHSong) <sub>&#64;MelodyHSong</sub> | **23** | 17 | <sub>Puerto Rico</sub> |
 | 103 | [Karelys Lopez Rivera](https://github.com/karelyslopez18) <sub>&#64;karelyslopez18</sub> | **23** | 9 | <sub>Puerto Rico</sub> |
-| 104 | [Carlos Villalobos](https://github.com/DnQjte) <sub>&#64;DnQjte</sub> | **23** | 3 | <sub>Puerto Rico</sub> |
-| 105 | [Denisse AB](https://github.com/Denisse-AB) <sub>&#64;Denisse-AB</sub> | **22** | 36 | <sub>Puerto Rico</sub> |
-| 106 | [Marc Maceira](https://github.com/marcmaceira) <sub>&#64;marcmaceira</sub> | **22** | 31 | <sub>Puerto Rico</sub> |
-| 107 | [Eduardo Figueroa](https://github.com/semaed) <sub>&#64;semaed</sub> | **22** | 25 | <sub>Puerto Rico</sub> |
-| 108 | [Christopher Cruz Rubert](https://github.com/ChrisCruz1991) <sub>&#64;ChrisCruz1991</sub> | **22** | 23 | <sub>Toa Baja, PR</sub> |
-| 109 | [Jose Fontanez](https://github.com/jfontanez) <sub>&#64;jfontanez</sub> | **22** | 8 | <sub>Puerto Rico</sub> |
+| 104 | [Jose Fontanez](https://github.com/jfontanez) <sub>&#64;jfontanez</sub> | **23** | 8 | <sub>Puerto Rico</sub> |
+| 105 | [Carlos Villalobos](https://github.com/DnQjte) <sub>&#64;DnQjte</sub> | **23** | 3 | <sub>Puerto Rico</sub> |
+| 106 | [Denisse AB](https://github.com/Denisse-AB) <sub>&#64;Denisse-AB</sub> | **22** | 36 | <sub>Puerto Rico</sub> |
+| 107 | [Marc Maceira](https://github.com/marcmaceira) <sub>&#64;marcmaceira</sub> | **22** | 31 | <sub>Puerto Rico</sub> |
+| 108 | [Eduardo Figueroa](https://github.com/semaed) <sub>&#64;semaed</sub> | **22** | 25 | <sub>Puerto Rico</sub> |
+| 109 | [Christopher Cruz Rubert](https://github.com/ChrisCruz1991) <sub>&#64;ChrisCruz1991</sub> | **22** | 23 | <sub>Toa Baja, PR</sub> |
 | 110 | [Michalis Alifierakis](https://github.com/alifier) <sub>&#64;alifier</sub> | **22** | 0 | <sub>San Juan, PR</sub> |
 | 111 | [Charles Crain](https://github.com/charlescrain) <sub>&#64;charlescrain</sub> | **21** | 81 | <sub>Puerto Rico</sub> |
 | 112 | [Michael Banks](https://github.com/Mbanks1) <sub>&#64;Mbanks1</sub> | **21** | 39 | <sub>San Juan, Puerto Rico</sub> |
@@ -1679,7 +1679,7 @@
 | Isabela | 5 | ▍ | #24 <a href="https://github.com/dylanb">&#64;dylanb</a> |
 | Dorado | 4 | ▎ | #25 <a href="https://github.com/m4nd31br0t">&#64;m4nd31br0t</a> |
 | Cayey | 4 | ▎ | #594 <a href="https://github.com/atanih">&#64;atanih</a> |
-| Toa Baja | 3 | ▎ | #108 <a href="https://github.com/ChrisCruz1991">&#64;ChrisCruz1991</a> |
+| Toa Baja | 3 | ▎ | #109 <a href="https://github.com/ChrisCruz1991">&#64;ChrisCruz1991</a> |
 | University of Puerto Rico | 3 | ▎ | #121 <a href="https://github.com/afrotonder">&#64;afrotonder</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

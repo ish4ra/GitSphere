@@ -996,12 +996,12 @@
 | 354 | [Mr Developer](https://github.com/mr-dvlpr) <sub>&#64;mr-dvlpr</sub> | **169** | 4 | <sub>russia</sub> |
 | 355 | [Nikolai Poliarnyi](https://github.com/PolarNick239) <sub>&#64;PolarNick239</sub> | **168** | 95 | <sub>St. Petersburg, Russia</sub> |
 | 356 | [Zajcev Evgeny](https://github.com/zevlg) <sub>&#64;zevlg</sub> | **168** | 76 | <sub>Ulyanovsk, Russia</sub> |
-| 357 | [Maxim Dupley](https://github.com/QuadDarv1ne) <sub>&#64;QuadDarv1ne</sub> | **167** | 549 | <sub>Odintsovo, MO</sub> |
-| 358 | [Alexander Ereshkin](https://github.com/AlexEreh) <sub>&#64;AlexEreh</sub> | **167** | 46 | <sub>Voronezh, Russia</sub> |
-| 359 | [Vasiliy Usov](https://github.com/DobbyWanKenoby) <sub>&#64;DobbyWanKenoby</sub> | **167** | 21 | <sub>Moscow</sub> |
-| 360 | [Dmitry Shemin](https://github.com/dshemin) <sub>&#64;dshemin</sub> | **167** | 20 | <sub>Russia, Novosibirsk</sub> |
-| 361 | [Егор Александров](https://github.com/EgorAlexandrow) <sub>&#64;EgorAlexandrow</sub> | **167** | 9 | <sub>Russia</sub> |
-| 362 | [Максим Понамарев](https://github.com/Bafomet666) <sub>&#64;Bafomet666</sub> | **167** | 6 | <sub>Москва</sub> |
+| 357 | [Maxim Dupley](https://github.com/QuadDarv1ne) <sub>&#64;QuadDarv1ne</sub> | **167** | 550 | <sub>Odintsovo, MO</sub> |
+| 358 | [Vasiliy Usov](https://github.com/DobbyWanKenoby) <sub>&#64;DobbyWanKenoby</sub> | **167** | 21 | <sub>Moscow</sub> |
+| 359 | [Dmitry Shemin](https://github.com/dshemin) <sub>&#64;dshemin</sub> | **167** | 20 | <sub>Russia, Novosibirsk</sub> |
+| 360 | [Егор Александров](https://github.com/EgorAlexandrow) <sub>&#64;EgorAlexandrow</sub> | **167** | 9 | <sub>Russia</sub> |
+| 361 | [Максим Понамарев](https://github.com/Bafomet666) <sub>&#64;Bafomet666</sub> | **167** | 6 | <sub>Москва</sub> |
+| 362 | [Alexander Ereshkin](https://github.com/AlexEreh) <sub>&#64;AlexEreh</sub> | **166** | 46 | <sub>Voronezh, Russia</sub> |
 | 363 | [Ruslan Prokhorov](https://github.com/GnuriaN) <sub>&#64;GnuriaN</sub> | **166** | 15 | <sub>Russia, Nizhniy Novgorod</sub> |
 | 364 | [Igor Starikov](https://github.com/idlesign) <sub>&#64;idlesign</sub> | **165** | 92 | <sub>Russia</sub> |
 | 365 | [Ivan Arkhipov](https://github.com/IvanArkhipov1999) <sub>&#64;IvanArkhipov1999</sub> | **165** | 33 | <sub>St. Petersburg, Russia</sub> |
@@ -1536,7 +1536,7 @@
 | 878 | [Alexey-Melikov](https://github.com/Alexey-Melikov) <sub>&#64;Alexey-Melikov</sub> | **75** | 15 | <sub>Russia Saint-petersburg</sub> |
 | 879 | [Антон Степанов](https://github.com/Stepa86) <sub>&#64;Stepa86</sub> | **75** | 0 | <sub>Нижний Новгород</sub> |
 | 880 | [Tasha3587](https://github.com/Tasha3587) <sub>&#64;Tasha3587</sub> | **75** | 0 | <sub>Russia</sub> |
-| 881 | [Starinin Andrey](https://github.com/anst-foto) <sub>&#64;anst-foto</sub> | **74** | 435 | <sub>Russia, Voronezh</sub> |
+| 881 | [Starinin Andrey](https://github.com/anst-foto) <sub>&#64;anst-foto</sub> | **74** | 436 | <sub>Russia, Voronezh</sub> |
 | 882 | [Vladislav Botvin](https://github.com/darky) <sub>&#64;darky</sub> | **74** | 194 | <sub>Odintsovo</sub> |
 | 883 | [Ivan Chernov](https://github.com/vanadium23) <sub>&#64;vanadium23</sub> | **74** | 99 | <sub>Russia, Moscow</sub> |
 | 884 | [Alexander Melihov](https://github.com/melihovv) <sub>&#64;melihovv</sub> | **74** | 65 | <sub>Russia, Volgograd</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

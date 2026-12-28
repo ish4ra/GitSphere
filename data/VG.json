@@ -5,7 +5,7 @@
 "country": {"code":"VG","name":"British Virgin Islands","slug":"british-virgin-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":18,"terms":19,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":19,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNzY3NDMy","name":"node-bignum","nameWithOwner":"justmoon/node-bignum","url":"https://github.com/justmoon/node-bignum","description":"Big integers for Node.js using OpenSSL","stars":417,"forks":115,"primaryLanguage":"JavaScript","license":null,"createdAt":"2011-11-13T17:45:42Z","pushedAt":"2021-01-27T13:07:24Z","archived":false,"owner":{"login":"justmoon","name":"Stefan Thomas","type":"User","url":"https://github.com/justmoon","location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzOTY3NzY0","name":"node-extend","nameWithOwner":"justmoon/node-extend","url":"https://github.com/justmoon/node-extend","description":"Simple function to extend objects","stars":348,"forks":75,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2012-04-08T23:56:11Z","pushedAt":"2025-03-06T18:47:41Z","archived":false,"owner":{"login":"justmoon","name":"Stefan Thomas","type":"User","url":"https://github.com/justmoon","location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOHEr3nA","name":"UserNameScraper","nameWithOwner":"Tokens404/UserNameScraper","url":"https://github.com/Tokens404/UserNameScraper","description":"🤖 | The Best And Fastest Username Scraper","stars":4,"forks":2,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2022-03-27T15:16:20Z","pushedAt":"2022-04-15T17:36:54Z","archived":false,"owner":{"login":"Tokens404","name":"Tokens404","type":"Organization","url":"https://github.com/Tokens404","location":"Virgin Islands, British","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDOSoOEIQ","name":"abracadabra","nameWithOwner":"a3mc/abracadabra","url":"https://github.com/a3mc/abracadabra","description":"Eye protection screen for Solana Alpenglow validator logs - terminal UI","stars":4,"forks":1,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-05-26T10:37:16Z","pushedAt":"2026-07-09T21:29:26Z","archived":false,"owner":{"login":"a3mc","name":"art3mis.cloud","type":"Organization","url":"https://github.com/a3mc","location":"Virgin Islands, British","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "8e00a5480a5150b7",
-"updatedAt": "2026-12-28T10:59:22.718Z",
+"contentHash": "ff8973f02a539f9c",
+"updatedAt": "2026-12-28T19:56:19.193Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-28T10:59:22.718Z"
+"generatedAt": "2026-12-28T19:56:19.193Z"
 }

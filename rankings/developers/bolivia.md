@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/EdsonAP1"><img src="https://avatars.githubusercontent.com/u/155203145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdsonAP1"><b>ed4r</b></a><br><sub>&#64;EdsonAP1</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">28</td>
+<td align="right"><b>173</b></td>
+<td align="right">27</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
@@ -878,8 +878,8 @@
 | 244 | [Alejandro Monasterios](https://github.com/alemonas) <sub>&#64;alemonas</sub> | **16** | 62 | <sub>La Paz, Bolivia</sub> |
 | 245 | [Ariel Chura](https://github.com/arielscc) <sub>&#64;arielscc</sub> | **16** | 61 | <sub>La Paz, Bolivia</sub> |
 | 246 | [David Manuel](https://github.com/davidmanueldev) <sub>&#64;davidmanueldev</sub> | **16** | 58 | <sub>Bolivia</sub> |
-| 247 | [Ubaldino Zurita](https://github.com/ubaldino) <sub>&#64;ubaldino</sub> | **16** | 53 | <sub>Bolivia - Tarija</sub> |
-| 248 | [Jean Paul Luna Flores](https://github.com/Max-Power-7) <sub>&#64;Max-Power-7</sub> | **16** | 48 | <sub>Bolivia</sub> |
+| 247 | [Jean Paul Luna Flores](https://github.com/Max-Power-7) <sub>&#64;Max-Power-7</sub> | **16** | 54 | <sub>Bolivia</sub> |
+| 248 | [Ubaldino Zurita](https://github.com/ubaldino) <sub>&#64;ubaldino</sub> | **16** | 53 | <sub>Bolivia - Tarija</sub> |
 | 249 | [Johan Fernandez](https://github.com/JorcelMahan) <sub>&#64;JorcelMahan</sub> | **16** | 42 | <sub>Bolivia</sub> |
 | 250 | [Andres Jordan Zeballos](https://github.com/andresjordanze) <sub>&#64;andresjordanze</sub> | **16** | 32 | <sub>Cochabamba, Bolivia</sub> |
 
@@ -1053,7 +1053,7 @@
 | 411 | [Diego Pardo Blacutt](https://github.com/parduccinward) <sub>&#64;parduccinward</sub> | **10** | 36 | <sub>Bolivia</sub> |
 | 412 | [Kaya](https://github.com/Amancaya) <sub>&#64;Amancaya</sub> | **10** | 35 | <sub>Bolivia</sub> |
 | 413 | [Alejandro Carrasco C.](https://github.com/CarrascoAlejandro) <sub>&#64;CarrascoAlejandro</sub> | **10** | 35 | <sub>La Paz, Bolivia</sub> |
-| 414 | [José Antonio Campero Morales](https://github.com/CamperoJose) <sub>&#64;CamperoJose</sub> | **10** | 32 | <sub>La Paz, Bolivia</sub> |
+| 414 | [José Antonio Campero Morales](https://github.com/CamperoJose) <sub>&#64;CamperoJose</sub> | **10** | 33 | <sub>La Paz, Bolivia</sub> |
 | 415 | [Alvaro Renato Paredes Flores](https://github.com/alvarorpf) <sub>&#64;alvarorpf</sub> | **10** | 30 | <sub>La Paz - Bolivia</sub> |
 | 416 | [Rodrigo Ledezma](https://github.com/The-Rigo) <sub>&#64;The-Rigo</sub> | **10** | 26 | <sub>Cochabamba, Bolivia</sub> |
 | 417 | [Alex Quiroga](https://github.com/Aper-ux) <sub>&#64;Aper-ux</sub> | **10** | 24 | <sub>La Paz, Bolivia</sub> |

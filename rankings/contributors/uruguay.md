@@ -377,6 +377,15 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/MNoya"><img src="https://avatars.githubusercontent.com/u/401423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MNoya"><b>Martin Noya</b></a><br><sub>&#64;MNoya · 127 followers</sub></td>
+<td align="right"><b>1,680</b></td>
+<td align="right">1,660</td>
+<td align="right">13</td>
+<td align="right">3</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/yanquisalexander"><img src="https://avatars.githubusercontent.com/u/53713818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yanquisalexander"><b>Alexander Barrios</b></a><br><sub>&#64;yanquisalexander · 21 followers</sub></td>
 <td align="right"><b>1,631</b></td>
 <td align="right">1,619</td>
@@ -385,22 +394,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/matiasmoranc"><img src="https://avatars.githubusercontent.com/u/83555127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiasmoranc"><b>Matias Morán</b></a><br><sub>&#64;matiasmoranc · 0 followers</sub></td>
 <td align="right"><b>1,604</b></td>
 <td align="right">1,518</td>
 <td align="right">68</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/MNoya"><img src="https://avatars.githubusercontent.com/u/401423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MNoya"><b>Martin Noya</b></a><br><sub>&#64;MNoya · 127 followers</sub></td>
-<td align="right"><b>1,596</b></td>
-<td align="right">1,577</td>
-<td align="right">13</td>
-<td align="right">3</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -1040,12 +1040,12 @@
 | 204 | [Cecilia Perdomo](https://github.com/CeciliaBPerdomo) <sub>&#64;CeciliaBPerdomo</sub> | **247** | 204 | 16 | 0 | 14 |
 | 205 | [Carolina](https://github.com/gingerheart86) <sub>&#64;gingerheart86</sub> | **245** | 239 | 1 | 0 | 0 |
 | 206 | [Pablo Montaña](https://github.com/pablodmconti) <sub>&#64;pablodmconti</sub> | **245** | 226 | 8 | 3 | 0 |
-| 207 | [Gaston Festari](https://github.com/cilindrox) <sub>&#64;cilindrox</sub> | **243** | 178 | 49 | 9 | 0 |
-| 208 | [Máximo Mussini](https://github.com/ElMassimo) <sub>&#64;ElMassimo</sub> | **242** | 186 | 45 | 2 | 2 |
-| 209 | [Lucio Durán](https://github.com/lucioduran) <sub>&#64;lucioduran</sub> | **239** | 209 | 0 | 0 | 0 |
-| 210 | [Emiliano Pereira Flores](https://github.com/pereiramemo) <sub>&#64;pereiramemo</sub> | **238** | 230 | 1 | 0 | 4 |
-| 211 | [Ignacio Larrañaga](https://github.com/ignaciolarranaga) <sub>&#64;ignaciolarranaga</sub> | **238** | 174 | 48 | 7 | 0 |
-| 212 | [Agus Zubiaga](https://github.com/agu-z) <sub>&#64;agu-z</sub> | **238** | 131 | 70 | 35 | 0 |
+| 207 | [Agus Zubiaga](https://github.com/agu-z) <sub>&#64;agu-z</sub> | **245** | 141 | 67 | 35 | 0 |
+| 208 | [Gaston Festari](https://github.com/cilindrox) <sub>&#64;cilindrox</sub> | **243** | 178 | 49 | 9 | 0 |
+| 209 | [Máximo Mussini](https://github.com/ElMassimo) <sub>&#64;ElMassimo</sub> | **242** | 186 | 45 | 2 | 2 |
+| 210 | [Lucio Durán](https://github.com/lucioduran) <sub>&#64;lucioduran</sub> | **239** | 209 | 0 | 0 | 0 |
+| 211 | [Emiliano Pereira Flores](https://github.com/pereiramemo) <sub>&#64;pereiramemo</sub> | **238** | 230 | 1 | 0 | 4 |
+| 212 | [Ignacio Larrañaga](https://github.com/ignaciolarranaga) <sub>&#64;ignaciolarranaga</sub> | **238** | 174 | 48 | 7 | 0 |
 | 213 | [Algoritmos-uy / Willans Junes](https://github.com/Algoritmos-uy) <sub>&#64;Algoritmos-uy</sub> | **234** | 225 | 0 | 0 | 0 |
 | 214 | [Eduardo](https://github.com/edos21) <sub>&#64;edos21</sub> | **232** | 129 | 32 | 0 | 69 |
 | 215 | [Federico Imparatta](https://github.com/federicoimparatta) <sub>&#64;federicoimparatta</sub> | **231** | 189 | 26 | 0 | 0 |
@@ -1232,8 +1232,8 @@
 | 388 | [Maximiliano José Sorribas](https://github.com/mjsorribas) <sub>&#64;mjsorribas</sub> | **92** | 20 | 2 | 13 | 0 |
 | 389 | [Mauro](https://github.com/Maypoo) <sub>&#64;Maypoo</sub> | **90** | 86 | 0 | 0 | 0 |
 | 390 | [Guillermo Moncecchi](https://github.com/gmonce) <sub>&#64;gmonce</sub> | **87** | 86 | 0 | 0 | 0 |
-| 391 | [Rodrigo Turell](https://github.com/Rturell) <sub>&#64;Rturell</sub> | **87** | 65 | 21 | 0 | 0 |
-| 392 | [Mauro Eldritch](https://github.com/MauroEldritch) <sub>&#64;MauroEldritch</sub> | **86** | 84 | 0 | 0 | 0 |
+| 391 | [Mauro Eldritch](https://github.com/MauroEldritch) <sub>&#64;MauroEldritch</sub> | **87** | 85 | 0 | 0 | 0 |
+| 392 | [Rodrigo Turell](https://github.com/Rturell) <sub>&#64;Rturell</sub> | **87** | 65 | 21 | 0 | 0 |
 | 393 | [Nicolás Gonzálvez](https://github.com/ngonzalvez) <sub>&#64;ngonzalvez</sub> | **84** | 78 | 0 | 0 | 0 |
 | 394 | [Paulina Crespi](https://github.com/PauliCrespi) <sub>&#64;PauliCrespi</sub> | **84** | 31 | 31 | 13 | 9 |
 | 395 | [Daniel Susviela](https://github.com/dsusviela) <sub>&#64;dsusviela</sub> | **83** | 80 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,238 discovered developers (938 awaiting measurement).
+- **Measured:** 1,300 of 2,279 discovered developers (979 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 12 of 80 in round 1.

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>388</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>388</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SS.json">JSON</a>
 
 </div>
 
@@ -739,10 +739,10 @@
 | 105 | [Eng. Ireneo](https://github.com/ireneokon) <sub>&#64;ireneokon</sub> | **1** | 4 | <sub>South Sudan</sub> |
 | 106 | [Jacob Deu Bior](https://github.com/jacobdeu) <sub>&#64;jacobdeu</sub> | **1** | 4 | <sub>Juba, South Sudan</sub> |
 | 107 | [Babiker Boo](https://github.com/Boobr2) <sub>&#64;Boobr2</sub> | **1** | 3 | <sub>south sudan</sub> |
-| 108 | [Deng Joseph](https://github.com/Deng111456) <sub>&#64;Deng111456</sub> | **1** | 3 | <sub>South Sudan</sub> |
-| 109 | [Oryem Joseph Peter Achire](https://github.com/Oryem75) <sub>&#64;Oryem75</sub> | **1** | 3 | <sub>Juba, South Sudan</sub> |
-| 110 | [Akol Albino Akol](https://github.com/Akolalbino) <sub>&#64;Akolalbino</sub> | **1** | 2 | <sub>Aweil, South Sudan</sub> |
-| 111 | [Chol Magook Kur](https://github.com/cholditkur-creator) <sub>&#64;cholditkur-creator</sub> | **1** | 2 | <sub>Juba, South Sudan</sub> |
+| 108 | [Chol Magook Kur](https://github.com/cholditkur-creator) <sub>&#64;cholditkur-creator</sub> | **1** | 3 | <sub>Juba, South Sudan</sub> |
+| 109 | [Deng Joseph](https://github.com/Deng111456) <sub>&#64;Deng111456</sub> | **1** | 3 | <sub>South Sudan</sub> |
+| 110 | [Oryem Joseph Peter Achire](https://github.com/Oryem75) <sub>&#64;Oryem75</sub> | **1** | 3 | <sub>Juba, South Sudan</sub> |
+| 111 | [Akol Albino Akol](https://github.com/Akolalbino) <sub>&#64;Akolalbino</sub> | **1** | 2 | <sub>Aweil, South Sudan</sub> |
 | 112 | [Dokish](https://github.com/jDokish) <sub>&#64;jDokish</sub> | **1** | 2 | <sub>Juba, South Sudan</sub> |
 | 113 | [Lotiango](https://github.com/Lotiango) <sub>&#64;Lotiango</sub> | **1** | 2 | <sub>Juba , South Sudan</sub> |
 | 114 | [Methcushite](https://github.com/methcushite) <sub>&#64;methcushite</sub> | **1** | 2 | <sub>South Sudan 🇸🇸</sub> |

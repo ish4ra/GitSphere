@@ -957,7 +957,7 @@
 | 315 | [Darius](https://github.com/gugas) <sub>&#64;gugas</sub> | **28** | 0 | <sub>Vilnius, Lithuania</sub> |
 | 316 | [Karolis Masiulis](https://github.com/masiulis) <sub>&#64;masiulis</sub> | **28** | 0 | <sub>Lithuania</sub> |
 | 317 | [Rolandas](https://github.com/rolka) <sub>&#64;rolka</sub> | **27** | 512 | <sub>Klaipeda, Lithuania</sub> |
-| 318 | [Vytenis](https://github.com/FDiskas) <sub>&#64;FDiskas</sub> | **27** | 230 | <sub>Lithuania</sub> |
+| 318 | [Vytenis](https://github.com/FDiskas) <sub>&#64;FDiskas</sub> | **27** | 231 | <sub>Lithuania</sub> |
 | 319 | [Mantas Masalskis](https://github.com/mantas) <sub>&#64;mantas</sub> | **27** | 52 | <sub>Vilnius, Lithuania</sub> |
 | 320 | [Arminas Keršys](https://github.com/arminask) <sub>&#64;arminask</sub> | **27** | 48 | <sub>Lithuania</sub> |
 | 321 | [Pranas Kiziela](https://github.com/pranas) <sub>&#64;pranas</sub> | **27** | 43 | <sub>Vilnius, Lithuania</sub> |

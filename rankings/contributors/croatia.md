@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;349k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;350k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HR.json">JSON</a>
 
 </div>
 
@@ -494,6 +494,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/PCrnjak"><img src="https://avatars.githubusercontent.com/u/30388414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PCrnjak"><b>Source Robotics</b></a><br><sub>&#64;PCrnjak · 994 followers</sub></td>
+<td align="right"><b>1,302</b></td>
+<td align="right">1,195</td>
+<td align="right">77</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/stsrki"><img src="https://avatars.githubusercontent.com/u/900302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stsrki"><b>Mladen Macanović</b></a><br><sub>&#64;stsrki · 615 followers</sub></td>
 <td align="right"><b>1,285</b></td>
 <td align="right">797</td>
@@ -502,7 +511,7 @@
 <td align="right">110</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/davorrunje"><img src="https://avatars.githubusercontent.com/u/24715380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davorrunje"><b>Davor Runje</b></a><br><sub>&#64;davorrunje · 116 followers</sub></td>
 <td align="right"><b>1,283</b></td>
 <td align="right">864</td>
@@ -511,22 +520,13 @@
 <td align="right">111</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/dmarion"><img src="https://avatars.githubusercontent.com/u/534553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmarion"><b>Damjan Marion</b></a><br><sub>&#64;dmarion · 30 followers</sub></td>
 <td align="right"><b>1,274</b></td>
 <td align="right">1,264</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/PCrnjak"><img src="https://avatars.githubusercontent.com/u/30388414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PCrnjak"><b>Source Robotics</b></a><br><sub>&#64;PCrnjak · 994 followers</sub></td>
-<td align="right"><b>1,257</b></td>
-<td align="right">1,156</td>
-<td align="right">71</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -539,21 +539,21 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/mkruselj"><img src="https://avatars.githubusercontent.com/u/2393720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkruselj"><b>EvilDragon</b></a><br><sub>&#64;mkruselj · 105 followers</sub></td>
+<td align="right"><b>1,193</b></td>
+<td align="right">603</td>
+<td align="right">401</td>
+<td align="right">6</td>
+<td align="right">177</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/nitodeco"><img src="https://avatars.githubusercontent.com/u/98180436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nitodeco"><b>Nico</b></a><br><sub>&#64;nitodeco · 11 followers</sub></td>
 <td align="right"><b>1,161</b></td>
 <td align="right">981</td>
 <td align="right">144</td>
 <td align="right">6</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/mkruselj"><img src="https://avatars.githubusercontent.com/u/2393720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkruselj"><b>EvilDragon</b></a><br><sub>&#64;mkruselj · 105 followers</sub></td>
-<td align="right"><b>1,144</b></td>
-<td align="right">573</td>
-<td align="right">388</td>
-<td align="right">6</td>
-<td align="right">171</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,167 discovered developers (867 awaiting measurement).
+- **Measured:** 1,300 of 2,169 discovered developers (869 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 36 of 145 in round 1.

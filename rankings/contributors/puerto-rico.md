@@ -72,10 +72,10 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/rnegron"><img src="https://avatars.githubusercontent.com/u/4153103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rnegron"><b>Raúl Negrón-Otero</b></a><br><sub>&#64;rnegron · 114 followers</sub></td>
-<td align="right"><b>3,951</b></td>
-<td align="right">1,673</td>
-<td align="right">1,248</td>
-<td align="right">1,020</td>
+<td align="right"><b>3,948</b></td>
+<td align="right">1,653</td>
+<td align="right">1,252</td>
+<td align="right">1,034</td>
 <td align="right">3</td>
 </tr>
 <tr>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/dylanb"><img src="https://avatars.githubusercontent.com/u/79245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dylanb"><b>Dylan Barrell</b></a><br><sub>&#64;dylanb · 103 followers</sub></td>
+<td><a href="https://github.com/dylanb"><img src="https://avatars.githubusercontent.com/u/79245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dylanb"><b>Dylan Barrell</b></a><br><sub>&#64;dylanb · 102 followers</sub></td>
 <td align="right"><b>1,067</b></td>
 <td align="right">720</td>
 <td align="right">219</td>
@@ -1625,7 +1625,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Brett Heap](https://github.com/brettheap) <sub>&#64;brettheap</sub> | **4,084** | #1 |
 | 🥈 | [John Anderson](https://github.com/sontek) <sub>&#64;sontek</sub> | **2,848** | #3 |
-| 🥉 | [Raúl Negrón-Otero](https://github.com/rnegron) <sub>&#64;rnegron</sub> | **1,248** | #6 |
+| 🥉 | [Raúl Negrón-Otero](https://github.com/rnegron) <sub>&#64;rnegron</sub> | **1,252** | #6 |
 | 4 | [Fabián Vélez Vicente](https://github.com/eresfavolosx) <sub>&#64;eresfavolosx</sub> | **699** | #10 |
 | 5 | [Edward Thompson](https://github.com/edwardlthompson) <sub>&#64;edwardlthompson</sub> | **490** | #5 |
 | 6 | [Théophile Delmas](https://github.com/thdelmas) <sub>&#64;thdelmas</sub> | **446** | #16 |
@@ -1641,7 +1641,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Raúl Negrón-Otero](https://github.com/rnegron) <sub>&#64;rnegron</sub> | **1,020** | #6 |
+| 🥇 | [Raúl Negrón-Otero](https://github.com/rnegron) <sub>&#64;rnegron</sub> | **1,034** | #6 |
 | 🥈 | [Taimara Colón López](https://github.com/TaimaraColon) <sub>&#64;TaimaraColon</sub> | **188** | #114 |
 | 🥉 | [Chi Zhang](https://github.com/vermouth1992) <sub>&#64;vermouth1992</sub> | **125** | #125 |
 | 4 | [Harry Ruiz-Figueroa](https://github.com/harryto1) <sub>&#64;harryto1</sub> | **98** | #132 |

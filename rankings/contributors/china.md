@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai · 24,436 followers</sub></td>
+<td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai · 24,437 followers</sub></td>
 <td align="right"><b>38,587</b></td>
 <td align="right">35,415</td>
 <td align="right">2,699</td>
@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/jaywcjlove"><img src="https://avatars.githubusercontent.com/u/1680273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaywcjlove"><b>小弟调调</b></a><br><sub>&#64;jaywcjlove · 9,604 followers</sub></td>
+<td><a href="https://github.com/jaywcjlove"><img src="https://avatars.githubusercontent.com/u/1680273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaywcjlove"><b>小弟调调</b></a><br><sub>&#64;jaywcjlove · 9,605 followers</sub></td>
 <td align="right"><b>8,662</b></td>
 <td align="right">8,482</td>
 <td align="right">19</td>
@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/he-yufeng"><img src="https://avatars.githubusercontent.com/u/40085740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/he-yufeng"><b>Yufeng He</b></a><br><sub>&#64;he-yufeng · 811 followers</sub></td>
+<td><a href="https://github.com/he-yufeng"><img src="https://avatars.githubusercontent.com/u/40085740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/he-yufeng"><b>Yufeng He</b></a><br><sub>&#64;he-yufeng · 810 followers</sub></td>
 <td align="right"><b>5,541</b></td>
 <td align="right">2,783</td>
 <td align="right">2,020</td>
@@ -1463,17 +1463,17 @@
 | 611 | [Javy](https://github.com/javyxu) <sub>&#64;javyxu</sub> | **78** | 37 | 4 | 2 | 0 |
 | 612 | [Yang Liu](https://github.com/foamliu) <sub>&#64;foamliu</sub> | **74** | 61 | 1 | 0 | 1 |
 | 613 | [Yujun Lian](https://github.com/arlionn) <sub>&#64;arlionn</sub> | **74** | 58 | 1 | 0 | 0 |
-| 614 | [ncnynl](https://github.com/ncnynl) <sub>&#64;ncnynl</sub> | **74** | 3 | 0 | 0 | 3 |
-| 615 | [JustSong](https://github.com/songquanpeng) <sub>&#64;songquanpeng</sub> | **72** | 69 | 0 | 0 | 0 |
-| 616 | [xyliao](https://github.com/L1aoXingyu) <sub>&#64;L1aoXingyu</sub> | **72** | 62 | 2 | 0 | 1 |
-| 617 | [Fang Lu](https://github.com/huzhengen) <sub>&#64;huzhengen</sub> | **71** | 67 | 0 | 0 | 0 |
-| 618 | [xiaodao](https://github.com/daog1) <sub>&#64;daog1</sub> | **71** | 55 | 8 | 0 | 0 |
-| 619 | [yuuang](https://github.com/zhangyuang) <sub>&#64;zhangyuang</sub> | **70** | 63 | 5 | 0 | 0 |
-| 620 | [Kui Xu](https://github.com/kuixu) <sub>&#64;kuixu</sub> | **68** | 66 | 0 | 0 | 2 |
-| 621 | [Wason](https://github.com/wangshub) <sub>&#64;wangshub</sub> | **68** | 62 | 0 | 0 | 0 |
-| 622 | [JsonChao](https://github.com/JsonChao) <sub>&#64;JsonChao</sub> | **67** | 53 | 0 | 0 | 0 |
-| 623 | [Johnny Chen](https://github.com/johnnychen94) <sub>&#64;johnnychen94</sub> | **67** | 40 | 18 | 2 | 3 |
-| 624 | [Swain](https://github.com/PaParaZz1) <sub>&#64;PaParaZz1</sub> | **67** | 24 | 6 | 37 | 0 |
+| 614 | [JustSong](https://github.com/songquanpeng) <sub>&#64;songquanpeng</sub> | **72** | 69 | 0 | 0 | 0 |
+| 615 | [xyliao](https://github.com/L1aoXingyu) <sub>&#64;L1aoXingyu</sub> | **72** | 62 | 2 | 0 | 1 |
+| 616 | [Fang Lu](https://github.com/huzhengen) <sub>&#64;huzhengen</sub> | **71** | 67 | 0 | 0 | 0 |
+| 617 | [xiaodao](https://github.com/daog1) <sub>&#64;daog1</sub> | **71** | 55 | 8 | 0 | 0 |
+| 618 | [yuuang](https://github.com/zhangyuang) <sub>&#64;zhangyuang</sub> | **70** | 63 | 5 | 0 | 0 |
+| 619 | [Kui Xu](https://github.com/kuixu) <sub>&#64;kuixu</sub> | **68** | 66 | 0 | 0 | 2 |
+| 620 | [Wason](https://github.com/wangshub) <sub>&#64;wangshub</sub> | **68** | 62 | 0 | 0 | 0 |
+| 621 | [JsonChao](https://github.com/JsonChao) <sub>&#64;JsonChao</sub> | **67** | 53 | 0 | 0 | 0 |
+| 622 | [Johnny Chen](https://github.com/johnnychen94) <sub>&#64;johnnychen94</sub> | **67** | 40 | 18 | 2 | 3 |
+| 623 | [Swain](https://github.com/PaParaZz1) <sub>&#64;PaParaZz1</sub> | **67** | 24 | 6 | 37 | 0 |
+| 624 | [ncnynl](https://github.com/ncnynl) <sub>&#64;ncnynl</sub> | **67** | 3 | 0 | 0 | 2 |
 | 625 | [Frank Fang](https://github.com/FrankFang) <sub>&#64;FrankFang</sub> | **66** | 51 | 2 | 0 | 1 |
 | 626 | [Zayn Hao](https://github.com/EryouHao) <sub>&#64;EryouHao</sub> | **66** | 48 | 1 | 0 | 0 |
 | 627 | [Sharpiless](https://github.com/Sharpiless) <sub>&#64;Sharpiless</sub> | **65** | 58 | 1 | 0 | 0 |

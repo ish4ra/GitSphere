@@ -1150,15 +1150,15 @@
 | 306 | [Adam Shand](https://github.com/adamshand) <sub>&#64;adamshand</sub> | **398** | 353 | 6 | 0 | 12 |
 | 307 | [Paul Oliver](https://github.com/puzza007) <sub>&#64;puzza007</sub> | **398** | 257 | 125 | 1 | 0 |
 | 308 | [George Dewar](https://github.com/GeorgeDewar) <sub>&#64;GeorgeDewar</sub> | **397** | 387 | 1 | 0 | 1 |
-| 309 | [Guo Qiao](https://github.com/guoqiao) <sub>&#64;guoqiao</sub> | **393** | 378 | 0 | 1 | 0 |
-| 310 | [Arie Joe](https://github.com/ariedotcodotnz) <sub>&#64;ariedotcodotnz</sub> | **392** | 344 | 20 | 0 | 2 |
-| 311 | [Matt Collecutt](https://github.com/mattcollie) <sub>&#64;mattcollie</sub> | **392** | 238 | 111 | 1 | 39 |
-| 312 | [Jeff Hanson](https://github.com/jeffreyhanson) <sub>&#64;jeffreyhanson</sub> | **390** | 322 | 37 | 2 | 25 |
-| 313 | [Martin Lawrence M. Caringal](https://github.com/CaringalML) <sub>&#64;CaringalML</sub> | **387** | 380 | 0 | 0 | 0 |
-| 314 | [Brendan Hay](https://github.com/brendanhay) <sub>&#64;brendanhay</sub> | **386** | 376 | 5 | 2 | 0 |
-| 315 | [Rowan Savage](https://github.com/ro-savage) <sub>&#64;ro-savage</sub> | **385** | 368 | 2 | 7 | 1 |
-| 316 | [Kawai Wong](https://github.com/fancycoconut) <sub>&#64;fancycoconut</sub> | **384** | 331 | 45 | 0 | 0 |
-| 317 | [Orion Edwards](https://github.com/borland) <sub>&#64;borland</sub> | **383** | 165 | 57 | 129 | 28 |
+| 309 | [Arie Joe](https://github.com/ariedotcodotnz) <sub>&#64;ariedotcodotnz</sub> | **392** | 344 | 20 | 0 | 2 |
+| 310 | [Matt Collecutt](https://github.com/mattcollie) <sub>&#64;mattcollie</sub> | **392** | 238 | 111 | 1 | 39 |
+| 311 | [Jeff Hanson](https://github.com/jeffreyhanson) <sub>&#64;jeffreyhanson</sub> | **390** | 322 | 37 | 2 | 25 |
+| 312 | [Martin Lawrence M. Caringal](https://github.com/CaringalML) <sub>&#64;CaringalML</sub> | **387** | 380 | 0 | 0 | 0 |
+| 313 | [Brendan Hay](https://github.com/brendanhay) <sub>&#64;brendanhay</sub> | **386** | 376 | 5 | 2 | 0 |
+| 314 | [Rowan Savage](https://github.com/ro-savage) <sub>&#64;ro-savage</sub> | **385** | 368 | 2 | 7 | 1 |
+| 315 | [Kawai Wong](https://github.com/fancycoconut) <sub>&#64;fancycoconut</sub> | **384** | 331 | 45 | 0 | 0 |
+| 316 | [Orion Edwards](https://github.com/borland) <sub>&#64;borland</sub> | **383** | 165 | 57 | 129 | 28 |
+| 317 | [Guo Qiao](https://github.com/guoqiao) <sub>&#64;guoqiao</sub> | **381** | 368 | 0 | 1 | 0 |
 | 318 | [Robert](https://github.com/penguinpowernz) <sub>&#64;penguinpowernz</sub> | **379** | 349 | 7 | 2 | 7 |
 | 319 | [Andrew Mackross](https://github.com/mackross) <sub>&#64;mackross</sub> | **372** | 272 | 39 | 16 | 26 |
 | 320 | [James(Lithial)](https://github.com/Lithial) <sub>&#64;Lithial</sub> | **370** | 333 | 18 | 0 | 0 |

@@ -898,10 +898,10 @@
 | 256 | [Ihor Kalnytskyi](https://github.com/ikalnytskyi) <sub>&#64;ikalnytskyi</sub> | **167** | 37 | <sub>Ukraine</sub> |
 | 257 | [Team](https://github.com/Team-on) <sub>&#64;Team-on</sub> | **167** | 20 | <sub>Kyiv, Ukraine</sub> |
 | 258 | [Andrii Hulenko](https://github.com/shelooks16) <sub>&#64;shelooks16</sub> | **167** | 15 | <sub>Ukraine</sub> |
-| 259 | [0x000cb](https://github.com/0x000cb) <sub>&#64;0x000cb</sub> | **167** | 0 | <sub>Ukraine, Kiev</sub> |
-| 260 | [Olha](https://github.com/MountbattenPink) <sub>&#64;MountbattenPink</sub> | **165** | 23 | <sub>Kyiv, Ukraine</sub> |
-| 261 | [ludmila](https://github.com/ludmila51) <sub>&#64;ludmila51</sub> | **165** | 5 | <sub>ukraine</sub> |
-| 262 | [MarcaDian](https://github.com/MarcaDian) <sub>&#64;MarcaDian</sub> | **165** | 2 | <sub>Ukraine</sub> |
+| 259 | [MarcaDian](https://github.com/MarcaDian) <sub>&#64;MarcaDian</sub> | **167** | 2 | <sub>Ukraine</sub> |
+| 260 | [0x000cb](https://github.com/0x000cb) <sub>&#64;0x000cb</sub> | **167** | 0 | <sub>Ukraine, Kiev</sub> |
+| 261 | [Olha](https://github.com/MountbattenPink) <sub>&#64;MountbattenPink</sub> | **165** | 23 | <sub>Kyiv, Ukraine</sub> |
+| 262 | [ludmila](https://github.com/ludmila51) <sub>&#64;ludmila51</sub> | **165** | 5 | <sub>ukraine</sub> |
 | 263 | [Alex Kozack](https://github.com/cawa-93) <sub>&#64;cawa-93</sub> | **164** | 136 | <sub>Ukraine</sub> |
 | 264 | [Yurii Kuznietsov](https://github.com/yurikuzn) <sub>&#64;yurikuzn</sub> | **164** | 29 | <sub>Ukraine, Chernivtsi</sub> |
 | 265 | [and184](https://github.com/and184) <sub>&#64;and184</sub> | **164** | 10 | <sub>KYIV</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"VI","name":"U.S. Virgin Islands","slug":"u-s-virgin-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":88,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":14,"terms":24,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":88,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":17,"terms":24,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGLOQvQ","name":"POV-BrightStar5","nameWithOwner":"CousinRicky/POV-BrightStar5","url":"https://github.com/CousinRicky/POV-BrightStar5","description":"Selected data derived from the Yale Bright Star Catalogue, preliminary 5th ed., converted to POV-Ray SDL.","stars":2,"forks":2,"primaryLanguage":"POV-Ray SDL","license":{"spdxId":"LGPL-3.0"},"createdAt":"2021-10-07T01:11:26Z","pushedAt":"2025-10-05T20:02:59Z","archived":false,"owner":{"login":"CousinRicky","name":"Richard Callwood III","type":"User","url":"https://github.com/CousinRicky","location":"St. Thomas, U.S. Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOKBOPUQ","name":"POV-MakeSpectrum","nameWithOwner":"CousinRicky/POV-MakeSpectrum","url":"https://github.com/CousinRicky/POV-MakeSpectrum","description":"A spectral power distrubution generator for POV-Ray","stars":2,"forks":0,"primaryLanguage":"POV-Ray SDL","license":{"spdxId":"LGPL-3.0"},"createdAt":"2023-07-29T21:01:56Z","pushedAt":"2026-07-27T00:27:45Z","archived":false,"owner":{"login":"CousinRicky","name":"Richard Callwood III","type":"User","url":"https://github.com/CousinRicky","location":"St. Thomas, U.S. Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -96,8 +96,8 @@
   {"rank":87,"id":"R_kgDOUV9OpQ","name":"suzunaopensource","nameWithOwner":"suzunaxyzz/suzunaopensource","url":"https://github.com/suzunaxyzz/suzunaopensource","description":"A Open source launcher for the revival suzuna.xyz","stars":0,"forks":0,"primaryLanguage":"Go","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-09-11T02:11:21Z","pushedAt":"2026-09-18T16:19:54Z","archived":false,"owner":{"login":"suzunaxyzz","name":null,"type":"User","url":"https://github.com/suzunaxyzz","location":"U.S Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"},
   {"rank":88,"id":"R_kgDOUgX5hQ","name":"test12321451325","nameWithOwner":"suzunaxyzz/test12321451325","url":"https://github.com/suzunaxyzz/test12321451325","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-09-18T16:16:14Z","pushedAt":"2026-09-18T16:16:15Z","archived":false,"owner":{"login":"suzunaxyzz","name":null,"type":"User","url":"https://github.com/suzunaxyzz","location":"U.S Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "0a83271f5c86c615",
-"updatedAt": "2026-12-28T10:59:22.718Z",
+"contentHash": "ec2566fa4844ed81",
+"updatedAt": "2026-12-28T19:56:19.193Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-28T10:59:22.718Z"
+"generatedAt": "2026-12-28T19:56:19.193Z"
 }

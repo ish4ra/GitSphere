@@ -86,7 +86,7 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 | :-- | --: | --: | --: | --: |
 | 🇳🇬 <a href="../nigeria.md">Nigeria</a> | 🟢 <a href="../nigeria.md">100</a> | 138k | 🟡 <a href="../developers/nigeria.md">1,000</a> | 🟡 <a href="../contributors/nigeria.md">1,000</a> |
 | 🇬🇭 <a href="../ghana.md">Ghana</a> | 🟡 <a href="../ghana.md">100</a> | 18k | 🟡 <a href="../developers/ghana.md">1,000</a> | 🟡 <a href="../contributors/ghana.md">1,000</a> |
-| 🇸🇳 <a href="../senegal.md">Senegal</a> | 🟡 <a href="../senegal.md">100</a> | 17k | 🟡 <a href="../developers/senegal.md">1,000</a> | 🟡 <a href="../contributors/senegal.md">1,000</a> |
+| 🇸🇳 <a href="../senegal.md">Senegal</a> | 🟡 <a href="../senegal.md">100</a> | 17k | 🟢 <a href="../developers/senegal.md">1,000</a> | 🟡 <a href="../contributors/senegal.md">1,000</a> |
 | 🇧🇯 <a href="../benin.md">Benin</a> | 🟡 <a href="../benin.md">100</a> | 15k | 🟢 <a href="../developers/benin.md">1,000</a> | 🟡 <a href="../contributors/benin.md">1,000</a> |
 | 🇨🇻 <a href="../cape-verde.md">Cape Verde</a> | 🟡 <a href="../cape-verde.md">100</a> | 8.4k | 🟢 <a href="../developers/cape-verde.md">443</a> | 🟢 <a href="../contributors/cape-verde.md">212</a> |
 | 🇨🇮 <a href="../cote-d-ivoire.md">Côte d&#39;Ivoire</a> | 🟡 <a href="../cote-d-ivoire.md">100</a> | 3.6k | 🟡 <a href="../developers/cote-d-ivoire.md">1,000</a> | 🟡 <a href="../contributors/cote-d-ivoire.md">1,000</a> |
@@ -99,7 +99,7 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 | 🇬🇳 <a href="../guinea.md">Guinea</a> | 🟡 <a href="../guinea.md">100</a> | 627 | 🟢 <a href="../developers/guinea.md">530</a> | 🟢 <a href="../contributors/guinea.md">248</a> |
 | 🇲🇱 <a href="../mali.md">Mali</a> | 🟡 <a href="../mali.md">100</a> | 507 | 🟢 <a href="../developers/mali.md">777</a> | 🟢 <a href="../contributors/mali.md">377</a> |
 | 🇬🇲 <a href="../gambia.md">Gambia</a> | 🟡 <a href="../gambia.md">100</a> | 430 | 🟢 <a href="../developers/gambia.md">442</a> | 🟢 <a href="../contributors/gambia.md">185</a> |
-| 🇸🇭 <a href="../st-helena.md">St. Helena</a> | 🟢 <a href="../st-helena.md">100</a> | 136 | 🟢 <a href="../developers/st-helena.md">38</a> | 🟢 <a href="../contributors/st-helena.md">14</a> |
+| 🇸🇭 <a href="../st-helena.md">St. Helena</a> | 🟢 <a href="../st-helena.md">100</a> | 137 | 🟢 <a href="../developers/st-helena.md">38</a> | 🟢 <a href="../contributors/st-helena.md">14</a> |
 | 🇬🇼 <a href="../guinea-bissau.md">Guinea-Bissau</a> | 🟢 <a href="../guinea-bissau.md">100</a> | 42 | 🟢 <a href="../developers/guinea-bissau.md">61</a> | 🟢 <a href="../contributors/guinea-bissau.md">26</a> |
 
 ### Middle Africa

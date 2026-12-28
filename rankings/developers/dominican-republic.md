@@ -866,7 +866,7 @@
 | 232 | [Max](https://github.com/maxalmonte14) <sub>&#64;maxalmonte14</sub> | **27** | 19 | <sub>República Dominicana</sub> |
 | 233 | [.Randy](https://github.com/RandyPJ) <sub>&#64;RandyPJ</sub> | **27** | 15 | <sub>Dominican Republic</sub> |
 | 234 | [intellisys](https://github.com/intellisys) <sub>&#64;intellisys</sub> | **27** | 3 | <sub>Santiago De Los Caballeros, Dom…</sub> |
-| 235 | [Raffy Rodriguez](https://github.com/RaffyRod) <sub>&#64;RaffyRod</sub> | **26** | 140 | <sub>Dominican Republic</sub> |
+| 235 | [Raffy Rodriguez](https://github.com/RaffyRod) <sub>&#64;RaffyRod</sub> | **26** | 141 | <sub>Dominican Republic</sub> |
 | 236 | [Miguel](https://github.com/miguel550) <sub>&#64;miguel550</sub> | **26** | 105 | <sub>Dominican Republic</sub> |
 | 237 | [Fermin Perdomo](https://github.com/masterfermin02) <sub>&#64;masterfermin02</sub> | **26** | 86 | <sub>Dominican Republic</sub> |
 | 238 | [Commander of Israel: Reyo / Reynald R.](https://github.com/soyReynald) <sub>&#64;soyReynald</sub> | **26** | 77 | <sub>Dominican Republic</sub> |
@@ -936,7 +936,7 @@
 | 294 | [Alex Cueto](https://github.com/iCueto) <sub>&#64;iCueto</sub> | **22** | 54 | <sub>Dominican Republic</sub> |
 | 295 | [José Gabriel González](https://github.com/JG0328) <sub>&#64;JG0328</sub> | **22** | 47 | <sub>Dominican Republic</sub> |
 | 296 | [Ansël E. Corona Coste](https://github.com/anselcorona) <sub>&#64;anselcorona</sub> | **22** | 45 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 297 | [Jeremy de la Cruz](https://github.com/je7remy) <sub>&#64;je7remy</sub> | **22** | 36 | <sub>La Vega, República Dominicana</sub> |
+| 297 | [Jeremy de la Cruz](https://github.com/je7remy) <sub>&#64;je7remy</sub> | **22** | 37 | <sub>La Vega, República Dominicana</sub> |
 | 298 | [andres-pcg](https://github.com/andres-pcg) <sub>&#64;andres-pcg</sub> | **22** | 31 | <sub>Dominican Republic</sub> |
 | 299 | [Dylan Minaya](https://github.com/dylanminaya) <sub>&#64;dylanminaya</sub> | **22** | 25 | <sub>Dominican Republic</sub> |
 | 300 | [Alejandro Encarnación](https://github.com/aledeltoro) <sub>&#64;aledeltoro</sub> | **22** | 20 | <sub>Santo Domingo, Dominican Republ…</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>443</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>443</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CV.json">JSON</a>
 
 </div>
 
@@ -740,7 +740,7 @@
 | 106 | [Eril TS Carvalho](https://github.com/erilshackle) <sub>&#64;erilshackle</sub> | **6** | 34 | <sub>Cape Verde</sub> |
 | 107 | [Rogerio Silva](https://github.com/rogys88) <sub>&#64;rogys88</sub> | **6** | 19 | <sub>Praia, Cape Verde</sub> |
 | 108 | [Danildo Silva](https://github.com/DanildoSilva) <sub>&#64;DanildoSilva</sub> | **6** | 12 | <sub>Cape Verde</sub> |
-| 109 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **6** | 5 | <sub>Mindelo, São Vicente, Cabo Verde</sub> |
+| 109 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **6** | 6 | <sub>Mindelo, São Vicente, Cabo Verde</sub> |
 | 110 | [Marcel Yekini](https://github.com/IMarcelF) <sub>&#64;IMarcelF</sub> | **6** | 2 | <sub>Praia, Cape Verde</sub> |
 | 111 | [Elias](https://github.com/EliasTuga98) <sub>&#64;EliasTuga98</sub> | **5** | 18 | <sub>Cape Verde</sub> |
 | 112 | [silvinosg](https://github.com/SG-Silvino) <sub>&#64;SG-Silvino</sub> | **5** | 16 | <sub>Cabo Verde</sub> |

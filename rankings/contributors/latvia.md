@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/DEgITx"><img src="https://avatars.githubusercontent.com/u/207785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEgITx"><b>Alexey Kasyanchuk</b></a><br><sub>&#64;DEgITx · 103 followers</sub></td>
+<td align="right"><b>1,655</b></td>
+<td align="right">1,640</td>
+<td align="right">5</td>
+<td align="right">2</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/ampatspell"><img src="https://avatars.githubusercontent.com/u/7923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ampatspell"><b>Arnis Vuskans</b></a><br><sub>&#64;ampatspell · 27 followers</sub></td>
 <td align="right"><b>1,568</b></td>
 <td align="right">1,498</td>
@@ -259,22 +268,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Qaevix"><img src="https://avatars.githubusercontent.com/u/159261663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qaevix"><b>Qaevix</b></a><br><sub>&#64;Qaevix · 11 followers</sub></td>
 <td align="right"><b>1,539</b></td>
 <td align="right">1,519</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/DEgITx"><img src="https://avatars.githubusercontent.com/u/207785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEgITx"><b>Alexey Kasyanchuk</b></a><br><sub>&#64;DEgITx · 103 followers</sub></td>
-<td align="right"><b>1,533</b></td>
-<td align="right">1,518</td>
-<td align="right">5</td>
-<td align="right">3</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">29</td>

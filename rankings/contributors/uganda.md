@@ -557,15 +557,6 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judeotine"><b>Judeotine</b></a><br><sub>&#64;judeotine · 922 followers</sub></td>
-<td align="right"><b>965</b></td>
-<td align="right">951</td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/Muta-Jonathan"><img src="https://avatars.githubusercontent.com/u/86114366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muta-Jonathan"><b>Mutagubya Jonathan</b></a><br><sub>&#64;Muta-Jonathan · 19 followers</sub></td>
 <td align="right"><b>932</b></td>
 <td align="right">583</td>
@@ -574,7 +565,7 @@
 <td align="right">42</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Ssemaganda-George"><img src="https://avatars.githubusercontent.com/u/126936654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ssemaganda-George"><b>Ssemaganda George</b></a><br><sub>&#64;Ssemaganda-George · 3 followers</sub></td>
 <td align="right"><b>928</b></td>
 <td align="right">919</td>
@@ -583,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Peter-Kintu"><img src="https://avatars.githubusercontent.com/u/131260086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Peter-Kintu"><b>Kintu Peter</b></a><br><sub>&#64;Peter-Kintu · 17 followers</sub></td>
 <td align="right"><b>927</b></td>
 <td align="right">922</td>
@@ -592,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/AskTiba"><img src="https://avatars.githubusercontent.com/u/132336450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AskTiba"><b>Tibamwenda Anthony</b></a><br><sub>&#64;AskTiba · 23 followers</sub></td>
 <td align="right"><b>919</b></td>
 <td align="right">866</td>
@@ -601,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Egonyu"><img src="https://avatars.githubusercontent.com/u/24682769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Egonyu"><b>Egonyu Daniel</b></a><br><sub>&#64;Egonyu · 8 followers</sub></td>
 <td align="right"><b>915</b></td>
 <td align="right">870</td>
@@ -610,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/edengilbertus"><img src="https://avatars.githubusercontent.com/u/190255031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edengilbertus"><b>Eden Gilbert Kiseka</b></a><br><sub>&#64;edengilbertus · 39 followers</sub></td>
 <td align="right"><b>895</b></td>
 <td align="right">743</td>
@@ -619,7 +610,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/kusaasira"><img src="https://avatars.githubusercontent.com/u/10392992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kusaasira"><b>Joshua Kusaasira</b></a><br><sub>&#64;kusaasira · 25 followers</sub></td>
 <td align="right"><b>892</b></td>
 <td align="right">842</td>
@@ -628,7 +619,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/kiwanacollins"><img src="https://avatars.githubusercontent.com/u/75697180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiwanacollins"><b>Kiwana Collins</b></a><br><sub>&#64;kiwanacollins · 40 followers</sub></td>
 <td align="right"><b>875</b></td>
 <td align="right">840</td>
@@ -637,7 +628,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/StackKens"><img src="https://avatars.githubusercontent.com/u/192003922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StackKens"><b>StackKens</b></a><br><sub>&#64;StackKens · 10 followers</sub></td>
 <td align="right"><b>865</b></td>
 <td align="right">835</td>
@@ -646,7 +637,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Solomantalgo"><img src="https://avatars.githubusercontent.com/u/167140416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Solomantalgo"><b>Solomantalgo</b></a><br><sub>&#64;Solomantalgo · 1 followers</sub></td>
 <td align="right"><b>863</b></td>
 <td align="right">832</td>
@@ -655,13 +646,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/v1b3m"><img src="https://avatars.githubusercontent.com/u/39791369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v1b3m"><b>Benjamin Mayanja</b></a><br><sub>&#64;v1b3m · 39 followers</sub></td>
 <td align="right"><b>857</b></td>
 <td align="right">742</td>
 <td align="right">83</td>
 <td align="right">1</td>
 <td align="right">15</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judeotine"><b>Judeotine</b></a><br><sub>&#64;judeotine · 923 followers</sub></td>
+<td align="right"><b>846</b></td>
+<td align="right">834</td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 1,840 discovered developers (540 awaiting measurement).
+- **Measured:** 1,300 of 1,841 discovered developers (541 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 26 of 169 in round 1.
+- **Location discovery:** term 28 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

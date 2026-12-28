@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:14:31.405Z",
 "terms": {"count":145,"fingerprint":"145:8dc5bbcf"},
-"termIndex": 43,
+"termIndex": 44,
 "specIndex": 0,
-"active": {"term":"Zanzibar","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-28T10:38:37.079Z","stats":{"pages":1}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":438,"pages":377,"accounts":12580},
-"updatedAt": "2026-12-28T10:38:37.079Z"
+"stats": {"requests":444,"pages":383,"accounts":12819},
+"updatedAt": "2026-12-28T19:30:56.673Z"
 }

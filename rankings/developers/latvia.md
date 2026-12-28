@@ -748,12 +748,12 @@
 | 114 | [Martins Upitis](https://github.com/martinsh) <sub>&#64;martinsh</sub> | **48** | 22 | <sub>Riga, Latvia</sub> |
 | 115 | [racenis](https://github.com/racenis) <sub>&#64;racenis</sub> | **47** | 41 | <sub>Riga, Latvia</sub> |
 | 116 | [Valters](https://github.com/valters-tomsons) <sub>&#64;valters-tomsons</sub> | **46** | 40 | <sub>Latvia</sub> |
-| 117 | [Aivis Silins](https://github.com/aivis) <sub>&#64;aivis</sub> | **46** | 15 | <sub>Latvia</sub> |
-| 118 | [Uldis Rinkevichs](https://github.com/UldisRinkevichs) <sub>&#64;UldisRinkevichs</sub> | **46** | 7 | <sub>Latvia</sub> |
-| 119 | [Oleg Semenov](https://github.com/zyr3x) <sub>&#64;zyr3x</sub> | **45** | 69 | <sub>Latvia, Riga</sub> |
-| 120 | [Raivis Dejus](https://github.com/raivisdejus) <sub>&#64;raivisdejus</sub> | **45** | 26 | <sub>Riga, Latvia</sub> |
-| 121 | [Alfreds Genkins](https://github.com/alfredsgenkins) <sub>&#64;alfredsgenkins</sub> | **45** | 22 | <sub>Riga, Latvia</sub> |
-| 122 | [Ingus Skaistkalns](https://github.com/IngusSkaistkalns) <sub>&#64;IngusSkaistkalns</sub> | **45** | 22 | <sub>Latvia</sub> |
+| 117 | [Ingus Skaistkalns](https://github.com/IngusSkaistkalns) <sub>&#64;IngusSkaistkalns</sub> | **46** | 22 | <sub>Latvia</sub> |
+| 118 | [Aivis Silins](https://github.com/aivis) <sub>&#64;aivis</sub> | **46** | 15 | <sub>Latvia</sub> |
+| 119 | [Uldis Rinkevichs](https://github.com/UldisRinkevichs) <sub>&#64;UldisRinkevichs</sub> | **46** | 7 | <sub>Latvia</sub> |
+| 120 | [Oleg Semenov](https://github.com/zyr3x) <sub>&#64;zyr3x</sub> | **45** | 69 | <sub>Latvia, Riga</sub> |
+| 121 | [Raivis Dejus](https://github.com/raivisdejus) <sub>&#64;raivisdejus</sub> | **45** | 26 | <sub>Riga, Latvia</sub> |
+| 122 | [Alfreds Genkins](https://github.com/alfredsgenkins) <sub>&#64;alfredsgenkins</sub> | **45** | 22 | <sub>Riga, Latvia</sub> |
 | 123 | [FalseSharing](https://github.com/FalseSharing) <sub>&#64;FalseSharing</sub> | **45** | 20 | <sub>Latvia</sub> |
 | 124 | [andrejs](https://github.com/andrcuns) <sub>&#64;andrcuns</sub> | **45** | 18 | <sub>Latvia</sub> |
 | 125 | [Toms Tumshais](https://github.com/tomstumshais) <sub>&#64;tomstumshais</sub> | **45** | 9 | <sub>Latvia</sub> |

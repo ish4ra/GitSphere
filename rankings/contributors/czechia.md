@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomasVotruba"><b>Tomas Votruba</b></a><br><sub>&#64;TomasVotruba · 1,646 followers</sub></td>
+<td><a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomasVotruba"><b>Tomas Votruba</b></a><br><sub>&#64;TomasVotruba · 1,647 followers</sub></td>
 <td align="right"><b>17,984</b></td>
 <td align="right">11,555</td>
 <td align="right">6,021</td>
@@ -1284,7 +1284,7 @@
 | 440 | [Jan Kundrát](https://github.com/jktjkt) <sub>&#64;jktjkt</sub> | **517** | 418 | 45 | 7 | 34 |
 | 441 | [Vojtěch Divoký](https://github.com/Divocaak) <sub>&#64;Divocaak</sub> | **514** | 322 | 55 | 0 | 132 |
 | 442 | [Václav Slavík](https://github.com/vslavik) <sub>&#64;vslavik</sub> | **509** | 479 | 22 | 4 | 1 |
-| 443 | [Petr Messner](https://github.com/messa) <sub>&#64;messa</sub> | **506** | 406 | 82 | 9 | 3 |
+| 443 | [Petr Messner](https://github.com/messa) <sub>&#64;messa</sub> | **503** | 405 | 82 | 9 | 2 |
 | 444 | [ScrewTSW](https://github.com/ScrewTSW) <sub>&#64;ScrewTSW</sub> | **501** | 235 | 85 | 53 | 112 |
 | 445 | [Viacheslav](https://github.com/lymagics) <sub>&#64;lymagics</sub> | **500** | 54 | 270 | 3 | 157 |
 | 446 | [Danol](https://github.com/CZDanol) <sub>&#64;CZDanol</sub> | **499** | 403 | 41 | 39 | 4 |

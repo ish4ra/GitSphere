@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/manuelernesto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manuelernesto/meu_kumbu"><b>manuelernesto/meu&#95;kumbu</b></a><br><sub>💵Meu Kumbu 💰 (Means My Money) is a template app that people can use to build their owns Wallet 🤑 or a mobile 🏦 bank…</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">13</td>
+<td align="right">12</td>
 <td>Kotlin</td>
 </tr>
 <tr>

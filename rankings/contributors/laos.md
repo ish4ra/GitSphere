@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/nirankoon"><img src="https://avatars.githubusercontent.com/u/2618132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirankoon"><b>nirankoon</b></a><br><sub>&#64;nirankoon · 8 followers</sub></td>
+<td><a href="https://github.com/nirankoon"><img src="https://avatars.githubusercontent.com/u/2618132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirankoon"><b>nirankoon</b></a><br><sub>&#64;nirankoon · 7 followers</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">208</td>
 <td align="right">0</td>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/xone-sps"><img src="https://avatars.githubusercontent.com/u/38064812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xone-sps"><b>xone</b></a><br><sub>&#64;xone-sps · 2 followers</sub></td>
+<td><a href="https://github.com/xone-sps"><img src="https://avatars.githubusercontent.com/u/38064812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xone-sps"><b>xone</b></a><br><sub>&#64;xone-sps · 1 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">78</td>
 <td align="right">0</td>

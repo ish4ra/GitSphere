@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;483k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;484k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UZ.json">JSON</a>
 
 </div>
 
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/enytax"><img src="https://avatars.githubusercontent.com/u/236811873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enytax"><b>Dilshod Sattarov</b></a><br><sub>&#64;enytax · 28 followers</sub></td>
+<td><a href="https://github.com/enytax"><img src="https://avatars.githubusercontent.com/u/236811873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enytax"><b>Dilshod Sattarov</b></a><br><sub>&#64;enytax · 29 followers</sub></td>
 <td align="right"><b>12,590</b></td>
 <td align="right">12,489</td>
 <td align="right">0</td>
@@ -854,6 +854,15 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/muzaffarbekmustafayev"><img src="https://avatars.githubusercontent.com/u/122152231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muzaffarbekmustafayev"><b>Muzaffarbek Mustafayev</b></a><br><sub>&#64;muzaffarbekmustafayev · 106 followers</sub></td>
+<td align="right"><b>626</b></td>
+<td align="right">572</td>
+<td align="right">6</td>
+<td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/ruzibaev921"><img src="https://avatars.githubusercontent.com/u/80573464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruzibaev921"><b>Jakhongir Ruzibaev</b></a><br><sub>&#64;ruzibaev921 · 10 followers</sub></td>
 <td align="right"><b>625</b></td>
 <td align="right">610</td>
@@ -862,21 +871,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Bobur-Boboyev"><img src="https://avatars.githubusercontent.com/u/217163833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bobur-Boboyev"><b>Bobur Boboyev</b></a><br><sub>&#64;Bobur-Boboyev · 11 followers</sub></td>
 <td align="right"><b>623</b></td>
 <td align="right">506</td>
 <td align="right">34</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/muzaffarbekmustafayev"><img src="https://avatars.githubusercontent.com/u/122152231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muzaffarbekmustafayev"><b>Muzaffarbek Mustafayev</b></a><br><sub>&#64;muzaffarbekmustafayev · 106 followers</sub></td>
-<td align="right"><b>611</b></td>
-<td align="right">557</td>
-<td align="right">6</td>
-<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>

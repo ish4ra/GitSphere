@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/Bakhtyar25"><img src="https://avatars.githubusercontent.com/u/73172248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bakhtyar25"><b>Bakhtyar</b></a><br><sub>&#64;Bakhtyar25</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">17</td>
 <td><sub>Darbandikhan,Sulaymaniyah, Iraq</sub></td>
 </tr>

@@ -549,23 +549,23 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/bitgetwallet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitgetwallet/download"><b>bitgetwallet/download</b></a><br><sub>Bitget Wallet Logos</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">68</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/saulhdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saulhdev/ZimLX"><b>saulhdev/ZimLX</b></a> <sub>archived</sub><br><sub>Open Source and free launcher for Android</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">26</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/elastic-docker"><b>xeraa/elastic-docker</b></a><br><sub>Development setups for Elasticsearch and Kibana with docker-compose</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">70</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/bitgetwallet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitgetwallet/download"><b>bitgetwallet/download</b></a><br><sub>Bitget Wallet Logos</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">68</td>
 <td>—</td>
 </tr>
 <tr>

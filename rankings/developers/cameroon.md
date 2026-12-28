@@ -812,11 +812,11 @@
 | 178 | [Tanyu Brandon](https://github.com/brandontanyu) <sub>&#64;brandontanyu</sub> | **36** | 23 | <sub>Bamenda,Cameroon</sub> |
 | 179 | [Lars Alexander Blumberg](https://github.com/larsblumberg) <sub>&#64;larsblumberg</sub> | **36** | 23 | <sub>Yaounde, Cameroon</sub> |
 | 180 | [ngodi albert](https://github.com/ngodi) <sub>&#64;ngodi</sub> | **36** | 17 | <sub>Douala, Cameroon</sub> |
-| 181 | [Frank kamgang](https://github.com/FrankamDev) <sub>&#64;FrankamDev</sub> | **35** | 176 | <sub>cameroon</sub> |
-| 182 | [Mihndim Julius](https://github.com/Mihndim2020) <sub>&#64;Mihndim2020</sub> | **35** | 140 | <sub>Cameroon</sub> |
-| 183 | [Descartes Fowo](https://github.com/Descartes310) <sub>&#64;Descartes310</sub> | **35** | 6 | <sub>Douala, Cameroon</sub> |
-| 184 | [Tata Brian David Kongnyuy](https://github.com/kongnyuy) <sub>&#64;kongnyuy</sub> | **35** | 4 | <sub>Yaounde, Cameroon</sub> |
-| 185 | [Afuh Flynn](https://github.com/afuhflynn) <sub>&#64;afuhflynn</sub> | **34** | 186 | <sub>Yaounde, Cameroon</sub> |
+| 181 | [Afuh Flynn](https://github.com/afuhflynn) <sub>&#64;afuhflynn</sub> | **35** | 189 | <sub>Yaounde, Cameroon</sub> |
+| 182 | [Frank kamgang](https://github.com/FrankamDev) <sub>&#64;FrankamDev</sub> | **35** | 176 | <sub>cameroon</sub> |
+| 183 | [Mihndim Julius](https://github.com/Mihndim2020) <sub>&#64;Mihndim2020</sub> | **35** | 140 | <sub>Cameroon</sub> |
+| 184 | [Descartes Fowo](https://github.com/Descartes310) <sub>&#64;Descartes310</sub> | **35** | 6 | <sub>Douala, Cameroon</sub> |
+| 185 | [Tata Brian David Kongnyuy](https://github.com/kongnyuy) <sub>&#64;kongnyuy</sub> | **35** | 4 | <sub>Yaounde, Cameroon</sub> |
 | 186 | [Delia Ayoko](https://github.com/de-lia) <sub>&#64;de-lia</sub> | **34** | 72 | <sub>Bambili, North West, Cameroon</sub> |
 | 187 | [Djoufson CHE BENE](https://github.com/djoufson) <sub>&#64;djoufson</sub> | **34** | 72 | <sub>Douala &#124; CAMEROUN</sub> |
 | 188 | [Yaya Mamoudou](https://github.com/yaya-mamoudou) <sub>&#64;yaya-mamoudou</sub> | **34** | 69 | <sub>Buea-Cameroon</sub> |

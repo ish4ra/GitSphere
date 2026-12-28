@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/xangcastle"><img src="https://avatars.githubusercontent.com/u/13787208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xangcastle"><b>Cesar Abel</b></a><br><sub>&#64;xangcastle · 20 followers</sub></td>
+<td><a href="https://github.com/xangcastle"><img src="https://avatars.githubusercontent.com/u/13787208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xangcastle"><b>Cesar Abel</b></a><br><sub>&#64;xangcastle · 21 followers</sub></td>
 <td align="right"><b>1,115</b></td>
 <td align="right">416</td>
 <td align="right">302</td>

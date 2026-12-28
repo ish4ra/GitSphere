@@ -5,7 +5,7 @@
 "country": {"code":"RE","name":"Réunion","slug":"reunion"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":459,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":24,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":459,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":9,"terms":24,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQyMzI3","login":"pquentin","name":"Quentin Pradet","url":"https://github.com/pquentin","avatarUrl":"https://avatars.githubusercontent.com/u/42327?s=80&v=4","followers":192,"publicRepos":205,"location":"La Réunion","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjI0MzYwMQ==","login":"fvsch","name":"Florens Verschelde","url":"https://github.com/fvsch","avatarUrl":"https://avatars.githubusercontent.com/u/243601?s=80&v=4","followers":163,"publicRepos":16,"location":"Réunion","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -467,8 +467,8 @@
   {"rank":458,"id":"MDQ6VXNlcjgwNDQxNzc3","login":"zepingue","name":"Patrice L","url":"https://github.com/zepingue","avatarUrl":"https://avatars.githubusercontent.com/u/80441777?s=80&v=4","followers":0,"publicRepos":0,"location":"Réunion","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":459,"id":"U_kgDOEFIyng","login":"zhobbitone-hue","name":"TheYab974","url":"https://github.com/zhobbitone-hue","avatarUrl":"https://avatars.githubusercontent.com/u/273822366?s=80&v=4","followers":0,"publicRepos":0,"location":"Réunion","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "8367b887290896f6",
-"updatedAt": "2026-12-28T18:26:50.786Z",
+"contentHash": "d927552083b52be9",
+"updatedAt": "2026-12-28T19:56:19.193Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-28T18:26:50.786Z"
+"generatedAt": "2026-12-28T19:56:19.193Z"
 }

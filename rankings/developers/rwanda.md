@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/habibundayishimiye"><img src="https://avatars.githubusercontent.com/u/108430936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibundayishimiye"><b>SPM&#95;Habibu</b></a><br><sub>&#64;habibundayishimiye</sub></td>
-<td align="right"><b>1,429</b></td>
+<td align="right"><b>1,428</b></td>
 <td align="right">48</td>
 <td><sub>Kigali Rwanda</sub></td>
 </tr>
@@ -823,16 +823,16 @@
 | 189 | [Marie Grâce Bahati](https://github.com/mariegrace31) <sub>&#64;mariegrace31</sub> | **56** | 61 | <sub>Kigali</sub> |
 | 190 | [Nishimwe Prince](https://github.com/nishimweprince) <sub>&#64;nishimweprince</sub> | **56** | 50 | <sub>Kigali, Rwanda</sub> |
 | 191 | [Samuel Wanza](https://github.com/Samuelwanza) <sub>&#64;Samuelwanza</sub> | **55** | 97 | <sub>Rwanda</sub> |
-| 192 | [D Regis](https://github.com/cielo-b) <sub>&#64;cielo-b</sub> | **54** | 171 | <sub>Kigali - Rwanda</sub> |
-| 193 | [Cynthia Iradukunda](https://github.com/ciradu2204) <sub>&#64;ciradu2204</sub> | **54** | 109 | <sub>Rwanda</sub> |
-| 194 | [Samuel Nishimwe](https://github.com/ceelogre) <sub>&#64;ceelogre</sub> | **54** | 85 | <sub>Rwanda</sub> |
-| 195 | [Benjamin](https://github.com/Aurumdev952) <sub>&#64;Aurumdev952</sub> | **54** | 64 | <sub>Rwanda</sub> |
-| 196 | [Gloire Mutaliko (Salva)](https://github.com/GloireMutaliko21) <sub>&#64;GloireMutaliko21</sub> | **54** | 46 | <sub>Kigali, Rwanda</sub> |
-| 197 | [Yakin-dev](https://github.com/Yakin-dev) <sub>&#64;Yakin-dev</sub> | **54** | 3 | <sub>Kigali-Masoro</sub> |
-| 198 | [Donat Uwamahoro](https://github.com/uwadonat) <sub>&#64;uwadonat</sub> | **53** | 61 | <sub>Rwanda, Kigali</sub> |
-| 199 | [KIBONGO Simon Peter](https://github.com/kibongos40) <sub>&#64;kibongos40</sub> | **53** | 25 | <sub>Kigali, Rwanda</sub> |
-| 200 | [Reconfort Daniel](https://github.com/Reconfort) <sub>&#64;Reconfort</sub> | **53** | 19 | <sub>Kigali- Rwanda</sub> |
-| 201 | [Gad Iradufasha](https://github.com/Gadrawingz) <sub>&#64;Gadrawingz</sub> | **52** | 239 | <sub>Rwanda, East Side</sub> |
+| 192 | [Gad Iradufasha](https://github.com/Gadrawingz) <sub>&#64;Gadrawingz</sub> | **54** | 239 | <sub>Rwanda, East Side</sub> |
+| 193 | [D Regis](https://github.com/cielo-b) <sub>&#64;cielo-b</sub> | **54** | 171 | <sub>Kigali - Rwanda</sub> |
+| 194 | [Cynthia Iradukunda](https://github.com/ciradu2204) <sub>&#64;ciradu2204</sub> | **54** | 109 | <sub>Rwanda</sub> |
+| 195 | [Samuel Nishimwe](https://github.com/ceelogre) <sub>&#64;ceelogre</sub> | **54** | 85 | <sub>Rwanda</sub> |
+| 196 | [Benjamin](https://github.com/Aurumdev952) <sub>&#64;Aurumdev952</sub> | **54** | 64 | <sub>Rwanda</sub> |
+| 197 | [Gloire Mutaliko (Salva)](https://github.com/GloireMutaliko21) <sub>&#64;GloireMutaliko21</sub> | **54** | 46 | <sub>Kigali, Rwanda</sub> |
+| 198 | [Yakin-dev](https://github.com/Yakin-dev) <sub>&#64;Yakin-dev</sub> | **54** | 3 | <sub>Kigali-Masoro</sub> |
+| 199 | [Donat Uwamahoro](https://github.com/uwadonat) <sub>&#64;uwadonat</sub> | **53** | 61 | <sub>Rwanda, Kigali</sub> |
+| 200 | [KIBONGO Simon Peter](https://github.com/kibongos40) <sub>&#64;kibongos40</sub> | **53** | 25 | <sub>Kigali, Rwanda</sub> |
+| 201 | [Reconfort Daniel](https://github.com/Reconfort) <sub>&#64;Reconfort</sub> | **53** | 19 | <sub>Kigali- Rwanda</sub> |
 | 202 | [Bertrand Mutangana Ishimwe](https://github.com/BertrandConxy) <sub>&#64;BertrandConxy</sub> | **52** | 119 | <sub>Kigali, Rwanda</sub> |
 | 203 | [Divin Prince](https://github.com/DivinPrince) <sub>&#64;DivinPrince</sub> | **52** | 118 | <sub>Rwanda</sub> |
 | 204 | [habimanasharif](https://github.com/habimanasharif) <sub>&#64;habimanasharif</sub> | **52** | 65 | <sub>Kigali Rwanda</sub> |
@@ -1672,7 +1672,7 @@
 | Kigali - Rwanda | 28 | ▍ | #147 <a href="https://github.com/u-leslie">&#64;u-leslie</a> |
 | Musanze | 9 | ▏ | #54 <a href="https://github.com/josue12554">&#64;josue12554</a> |
 | Rwanda - Kigali | 6 | ▏ | #79 <a href="https://github.com/Remy1010">&#64;Remy1010</a> |
-| Kigali- Rwanda | 6 | ▏ | #200 <a href="https://github.com/Reconfort">&#64;Reconfort</a> |
+| Kigali- Rwanda | 6 | ▏ | #201 <a href="https://github.com/Reconfort">&#64;Reconfort</a> |
 | Rwanda-Kigali | 5 | ▏ | #16 <a href="https://github.com/Goal651">&#64;Goal651</a> |
 | Nyabihu | 5 | ▏ | #73 <a href="https://github.com/irisakellia">&#64;irisakellia</a> |
 | Rwanda Kigali | 5 | ▏ | #153 <a href="https://github.com/ZLouisMiguel">&#64;ZLouisMiguel</a> |
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,381 attributed developers are tracked; the cutoff is 12 followers.
-- **Location discovery:** term 32 of 36 in round 1.
+- **Location discovery:** term 35 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

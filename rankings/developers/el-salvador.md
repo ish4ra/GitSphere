@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/ever1509"><img src="https://avatars.githubusercontent.com/u/2957653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ever1509"><b>Ever Orellana</b></a><br><sub>&#64;ever1509</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">31</td>
 <td><sub>El Salvador</sub></td>
 </tr>
@@ -556,24 +556,24 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/saulhdev"><img src="https://avatars.githubusercontent.com/u/6044050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saulhdev"><b>Saul Henriquez</b></a><br><sub>&#64;saulhdev</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">13</td>
+<td><sub>El Salvador</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/deviantfero"><img src="https://avatars.githubusercontent.com/u/11150153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deviantfero"><b>Fernando Vásquez</b></a><br><sub>&#64;deviantfero</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">46</td>
 <td><sub>Santa Tecla, El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/racsoraul"><img src="https://avatars.githubusercontent.com/u/5303740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/racsoraul"><b>Raúl Pleitez</b></a><br><sub>&#64;racsoraul</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">33</td>
 <td><sub>San Salvador, El Salvador</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/saulhdev"><img src="https://avatars.githubusercontent.com/u/6044050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saulhdev"><b>Saul Henriquez</b></a><br><sub>&#64;saulhdev</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">13</td>
-<td><sub>El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1674,7 +1674,7 @@
 | San Miguel | 9 | ▊ | #32 <a href="https://github.com/chepecarlos">&#64;chepecarlos</a> |
 | Virginia | 7 | ▌ | #28 <a href="https://github.com/grempe">&#64;grempe</a> |
 | La Libertad | 7 | ▌ | #121 <a href="https://github.com/dashfuentes">&#64;dashfuentes</a> |
-| Santa Tecla | 5 | ▍ | #77 <a href="https://github.com/deviantfero">&#64;deviantfero</a> |
+| Santa Tecla | 5 | ▍ | #78 <a href="https://github.com/deviantfero">&#64;deviantfero</a> |
 | San José Costa Rica | 4 | ▎ | #374 <a href="https://github.com/dannysequeira-dev">&#64;dannysequeira-dev</a> |
 | Zacatecoluca | 3 | ▎ | #232 <a href="https://github.com/MaggyBernal95">&#64;MaggyBernal95</a> |
 | El Salvador 🇸🇻 | 3 | ▎ | #565 <a href="https://github.com/jlsn2007">&#64;jlsn2007</a> |

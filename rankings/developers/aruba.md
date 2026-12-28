@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../aruba.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 159</sub> | <a href="../contributors/aruba.md">🔥<br><sub>Contributors</sub><br><sub>🟢 52</sub></a> |
+| <a href="../aruba.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 158</sub> | <a href="../contributors/aruba.md">🔥<br><sub>Contributors</sub><br><sub>🟢 51</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>159</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;251 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>158</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;251 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AW.json">JSON</a>
 
 </div>
 
@@ -725,10 +725,10 @@
 </tbody>
 </table>
 
-### Ranks 101–159
+### Ranks 101–158
 
 <details>
-<summary><b>Ranks 101–159</b></summary>
+<summary><b>Ranks 101–158</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -764,33 +764,32 @@
 | 130 | [Jean Carlos Winterdaal](https://github.com/elreydelanillo) <sub>&#64;elreydelanillo</sub> | **0** | 0 | <sub>ARUBA</sub> |
 | 131 | [Jean Carlos Winterdaal](https://github.com/ELREYDELUNIVERSO) <sub>&#64;ELREYDELUNIVERSO</sub> | **0** | 0 | <sub>Aruba</sub> |
 | 132 | [Eonich](https://github.com/Eonich) <sub>&#64;Eonich</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 133 | [f3sa](https://github.com/f3sa) <sub>&#64;f3sa</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 134 | [frank terry](https://github.com/frankterry) <sub>&#64;frankterry</sub> | **0** | 0 | <sub>Am in aruba</sub> |
-| 135 | [Jose de Jesus](https://github.com/GITS-JJ) <sub>&#64;GITS-JJ</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 136 | [Derrick](https://github.com/Gr4vitysouth) <sub>&#64;Gr4vitysouth</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 137 | [Giovanni Wester](https://github.com/gwester-gamma) <sub>&#64;gwester-gamma</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 138 | [Jazz](https://github.com/holacomoestoy) <sub>&#64;holacomoestoy</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 139 | [Jai&#39;rus Barry](https://github.com/jairusbarry) <sub>&#64;jairusbarry</sub> | **0** | 0 | <sub>San Nicolas, Aruba</sub> |
-| 140 | [Kermit Real Estate](https://github.com/kermitaruba) <sub>&#64;kermitaruba</sub> | **0** | 0 | <sub>L.G Smith Boulevard nr.330, Aru…</sub> |
-| 141 | [Kitirumba](https://github.com/Kitirumba) <sub>&#64;Kitirumba</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 142 | [KiwanisPB](https://github.com/KiwanisPB) <sub>&#64;KiwanisPB</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 143 | [korotheredpanda](https://github.com/korotheredpanda) <sub>&#64;korotheredpanda</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 144 | [Mammaloes](https://github.com/mammaloes) <sub>&#64;mammaloes</sub> | **0** | 0 | <sub>Balashi 24 B, Santa Cruz, Aruba</sub> |
-| 145 | [Kim Jeremy Franklin Lue](https://github.com/MBO-LOI) <sub>&#64;MBO-LOI</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 146 | [Michael Victor Lance](https://github.com/michael-growthapp) <sub>&#64;michael-growthapp</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 147 | [Manuel Balza](https://github.com/mjbalza) <sub>&#64;mjbalza</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 148 | [MKM](https://github.com/MKMfzanv) <sub>&#64;MKMfzanv</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 149 | [proitzehn](https://github.com/proitzehn) <sub>&#64;proitzehn</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 150 | [Power Systems Website Design](https://github.com/PS-Aruba) <sub>&#64;PS-Aruba</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 151 | [Dima](https://github.com/savdmi) <sub>&#64;savdmi</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 152 | [Shiva&#39;s Gold and Gems](https://github.com/shivas-gold-gems) <sub>&#64;shivas-gold-gems</sub> | **0** | 0 | <sub>L.G. Smith Blvd (Sasakiweg) 94,…</sub> |
-| 153 | [Shuciel](https://github.com/Shuciel) <sub>&#64;Shuciel</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 154 | [tatatromp](https://github.com/tatatromp) <sub>&#64;tatatromp</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 155 | [Unknown-1208](https://github.com/Unknown-1208) <sub>&#64;Unknown-1208</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 156 | [vivinastrachan](https://github.com/vivinastrachan) <sub>&#64;vivinastrachan</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 157 | [Rachele Friesen](https://github.com/whl842667976) <sub>&#64;whl842667976</sub> | **0** | 0 | <sub>071 ,Ernser Haven ,Millerland ,…</sub> |
-| 158 | [MrOxygen](https://github.com/xXhanxy) <sub>&#64;xXhanxy</sub> | **0** | 0 | <sub>Aruba</sub> |
-| 159 | [Geert van Mil](https://github.com/yjaruba) <sub>&#64;yjaruba</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 133 | [frank terry](https://github.com/frankterry) <sub>&#64;frankterry</sub> | **0** | 0 | <sub>Am in aruba</sub> |
+| 134 | [Jose de Jesus](https://github.com/GITS-JJ) <sub>&#64;GITS-JJ</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 135 | [Derrick](https://github.com/Gr4vitysouth) <sub>&#64;Gr4vitysouth</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 136 | [Giovanni Wester](https://github.com/gwester-gamma) <sub>&#64;gwester-gamma</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 137 | [Jazz](https://github.com/holacomoestoy) <sub>&#64;holacomoestoy</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 138 | [Jai&#39;rus Barry](https://github.com/jairusbarry) <sub>&#64;jairusbarry</sub> | **0** | 0 | <sub>San Nicolas, Aruba</sub> |
+| 139 | [Kermit Real Estate](https://github.com/kermitaruba) <sub>&#64;kermitaruba</sub> | **0** | 0 | <sub>L.G Smith Boulevard nr.330, Aru…</sub> |
+| 140 | [Kitirumba](https://github.com/Kitirumba) <sub>&#64;Kitirumba</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 141 | [KiwanisPB](https://github.com/KiwanisPB) <sub>&#64;KiwanisPB</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 142 | [korotheredpanda](https://github.com/korotheredpanda) <sub>&#64;korotheredpanda</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 143 | [Mammaloes](https://github.com/mammaloes) <sub>&#64;mammaloes</sub> | **0** | 0 | <sub>Balashi 24 B, Santa Cruz, Aruba</sub> |
+| 144 | [Kim Jeremy Franklin Lue](https://github.com/MBO-LOI) <sub>&#64;MBO-LOI</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 145 | [Michael Victor Lance](https://github.com/michael-growthapp) <sub>&#64;michael-growthapp</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 146 | [Manuel Balza](https://github.com/mjbalza) <sub>&#64;mjbalza</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 147 | [MKM](https://github.com/MKMfzanv) <sub>&#64;MKMfzanv</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 148 | [proitzehn](https://github.com/proitzehn) <sub>&#64;proitzehn</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 149 | [Power Systems Website Design](https://github.com/PS-Aruba) <sub>&#64;PS-Aruba</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 150 | [Dima](https://github.com/savdmi) <sub>&#64;savdmi</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 151 | [Shiva&#39;s Gold and Gems](https://github.com/shivas-gold-gems) <sub>&#64;shivas-gold-gems</sub> | **0** | 0 | <sub>L.G. Smith Blvd (Sasakiweg) 94,…</sub> |
+| 152 | [Shuciel](https://github.com/Shuciel) <sub>&#64;Shuciel</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 153 | [tatatromp](https://github.com/tatatromp) <sub>&#64;tatatromp</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 154 | [Unknown-1208](https://github.com/Unknown-1208) <sub>&#64;Unknown-1208</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 155 | [vivinastrachan](https://github.com/vivinastrachan) <sub>&#64;vivinastrachan</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 156 | [Rachele Friesen](https://github.com/whl842667976) <sub>&#64;whl842667976</sub> | **0** | 0 | <sub>071 ,Ernser Haven ,Millerland ,…</sub> |
+| 157 | [MrOxygen](https://github.com/xXhanxy) <sub>&#64;xXhanxy</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 158 | [Geert van Mil](https://github.com/yjaruba) <sub>&#64;yjaruba</sub> | **0** | 0 | <sub>Aruba</sub> |
 
 </details>
 
@@ -799,7 +798,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 159 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 158 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 26 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/NagyVikt"><img src="https://avatars.githubusercontent.com/u/137165288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NagyVikt"><b>Viktor Nagy</b></a><br><sub>&#64;NagyVikt · 33 followers</sub></td>
+<td><a href="https://github.com/NagyVikt"><img src="https://avatars.githubusercontent.com/u/137165288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NagyVikt"><b>Viktor Nagy</b></a><br><sub>&#64;NagyVikt · 34 followers</sub></td>
 <td align="right"><b>4,476</b></td>
 <td align="right">2,358</td>
 <td align="right">1,638</td>
@@ -983,9 +983,9 @@
 | 147 | [Jozef Gajdoš](https://github.com/harrison314) <sub>&#64;harrison314</sub> | **585** | 513 | 34 | 0 | 28 |
 | 148 | [Michal Repčík](https://github.com/rm-a0) <sub>&#64;rm-a0</sub> | **574** | 533 | 27 | 0 | 4 |
 | 149 | [Arnošt Dobrucký](https://github.com/Arnost55) <sub>&#64;Arnost55</sub> | **573** | 498 | 37 | 3 | 10 |
-| 150 | [Peter Bednarčík](https://github.com/pbednarcik) <sub>&#64;pbednarcik</sub> | **571** | 406 | 108 | 0 | 41 |
-| 151 | [Pavel Potapenko](https://github.com/Pavel404-dev) <sub>&#64;Pavel404-dev</sub> | **571** | 226 | 191 | 0 | 149 |
-| 152 | [Mikulas Florek](https://github.com/nem0) <sub>&#64;nem0</sub> | **569** | 557 | 3 | 0 | 4 |
+| 150 | [Mikulas Florek](https://github.com/nem0) <sub>&#64;nem0</sub> | **571** | 557 | 3 | 0 | 4 |
+| 151 | [Peter Bednarčík](https://github.com/pbednarcik) <sub>&#64;pbednarcik</sub> | **571** | 406 | 108 | 0 | 41 |
+| 152 | [Pavel Potapenko](https://github.com/Pavel404-dev) <sub>&#64;Pavel404-dev</sub> | **571** | 226 | 191 | 0 | 149 |
 | 153 | [Viktor Jančík](https://github.com/vjancik) <sub>&#64;vjancik</sub> | **568** | 532 | 5 | 0 | 21 |
 | 154 | [Mayer Attila](https://github.com/MayerAttila) <sub>&#64;MayerAttila</sub> | **564** | 541 | 6 | 0 | 0 |
 | 155 | [Samuel](https://github.com/samuelpatro) <sub>&#64;samuelpatro</sub> | **564** | 255 | 215 | 9 | 49 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,301 of 2,406 discovered developers (1,105 awaiting measurement).
+- **Measured:** 1,301 of 2,419 discovered developers (1,118 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 20 of 150 in round 1.

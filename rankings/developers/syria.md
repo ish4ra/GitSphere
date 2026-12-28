@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/simabilony"><img src="https://avatars.githubusercontent.com/u/115995955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simabilony"><b>Sima Bilony</b></a><br><sub>&#64;simabilony</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">45</td>
 <td><sub>Syria/Aleppo</sub></td>
 </tr>
@@ -765,15 +765,15 @@
 | 131 | [Iyad Alanssary](https://github.com/IyadAlanssary) <sub>&#64;IyadAlanssary</sub> | **20** | 6 | <sub>Damascus, Syria</sub> |
 | 132 | [youssef h malla](https://github.com/Youssefmalla777) <sub>&#64;Youssefmalla777</sub> | **20** | 6 | <sub>alhasakah-syria</sub> |
 | 133 | [Lana](https://github.com/lana-alghobari) <sub>&#64;lana-alghobari</sub> | **20** | 5 | <sub>Syria</sub> |
-| 134 | [Philip Droubi](https://github.com/Philip-Droubi) <sub>&#64;Philip-Droubi</sub> | **19** | 58 | <sub>Damascuse, Syria</sub> |
-| 135 | [Mouiad](https://github.com/Mouiad-JRA) <sub>&#64;Mouiad-JRA</sub> | **19** | 41 | <sub>Syria</sub> |
-| 136 | [Huda Shakir](https://github.com/Huda-sh) <sub>&#64;Huda-sh</sub> | **19** | 31 | <sub>Damascus, Syria</sub> |
-| 137 | [Mouaz Alkhodari](https://github.com/mouazAlkhodari) <sub>&#64;mouazAlkhodari</sub> | **19** | 22 | <sub>Damascus, Syria</sub> |
-| 138 | [Nawaf Mahsoun](https://github.com/NawafMahs) <sub>&#64;NawafMahs</sub> | **19** | 21 | <sub>Syria,Aleppo</sub> |
-| 139 | [Khaled Marwan Khaled](https://github.com/KhaledMarwanKh) <sub>&#64;KhaledMarwanKh</sub> | **19** | 17 | <sub>Syria</sub> |
-| 140 | [Abdulrahman Nahhas](https://github.com/AbdulrahmanNahhas) <sub>&#64;AbdulrahmanNahhas</sub> | **19** | 12 | <sub>Syria</sub> |
-| 141 | [Mohammad Al Hallaq](https://github.com/moHaHa) <sub>&#64;moHaHa</sub> | **18** | 126 | <sub>Syria</sub> |
-| 142 | [Nidal Bakir](https://github.com/Nidal-Bakir) <sub>&#64;Nidal-Bakir</sub> | **18** | 99 | <sub>Syria</sub> |
+| 134 | [Nidal Bakir](https://github.com/Nidal-Bakir) <sub>&#64;Nidal-Bakir</sub> | **19** | 99 | <sub>Syria</sub> |
+| 135 | [Philip Droubi](https://github.com/Philip-Droubi) <sub>&#64;Philip-Droubi</sub> | **19** | 58 | <sub>Damascuse, Syria</sub> |
+| 136 | [Mouiad](https://github.com/Mouiad-JRA) <sub>&#64;Mouiad-JRA</sub> | **19** | 41 | <sub>Syria</sub> |
+| 137 | [Huda Shakir](https://github.com/Huda-sh) <sub>&#64;Huda-sh</sub> | **19** | 31 | <sub>Damascus, Syria</sub> |
+| 138 | [Mouaz Alkhodari](https://github.com/mouazAlkhodari) <sub>&#64;mouazAlkhodari</sub> | **19** | 22 | <sub>Damascus, Syria</sub> |
+| 139 | [Nawaf Mahsoun](https://github.com/NawafMahs) <sub>&#64;NawafMahs</sub> | **19** | 21 | <sub>Syria,Aleppo</sub> |
+| 140 | [Khaled Marwan Khaled](https://github.com/KhaledMarwanKh) <sub>&#64;KhaledMarwanKh</sub> | **19** | 17 | <sub>Syria</sub> |
+| 141 | [Abdulrahman Nahhas](https://github.com/AbdulrahmanNahhas) <sub>&#64;AbdulrahmanNahhas</sub> | **19** | 12 | <sub>Syria</sub> |
+| 142 | [Mohammad Al Hallaq](https://github.com/moHaHa) <sub>&#64;moHaHa</sub> | **18** | 126 | <sub>Syria</sub> |
 | 143 | [Wassem Keddah](https://github.com/wnabil) <sub>&#64;wnabil</sub> | **18** | 24 | <sub>Damascus, Syria</sub> |
 | 144 | [Abd Alrzaq Najieb](https://github.com/ABDALRZAQ345) <sub>&#64;ABDALRZAQ345</sub> | **18** | 18 | <sub>Damascus , Syria</sub> |
 | 145 | [Saeed N. Altout](https://github.com/Saeed-Altout) <sub>&#64;Saeed-Altout</sub> | **18** | 16 | <sub>Damascus, Syria</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,962 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 102 of 136 in round 1.
+- **Location discovery:** term 105 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

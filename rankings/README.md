@@ -104,7 +104,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 51 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 100 | 278 | <sub>Njabulo240/InventorySystem · ★ 39</sub> |
 | 52 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 100 | 158 | <sub>moustapha-aden/sakinah · ★ 10</sub> |
 | 53 | 🇪🇭 [Western Sahara](./western-sahara.md) | 🟢 100 | 150 | <sub>tecmie/rettiwt · ★ 71</sub> |
-| 54 | 🇸🇭 [St. Helena](./st-helena.md) | 🟢 100 | 136 | <sub>Gabegi/entity-framework-core-reposi… · ★ 34</sub> |
+| 54 | 🇸🇭 [St. Helena](./st-helena.md) | 🟢 100 | 137 | <sub>Gabegi/entity-framework-core-reposi… · ★ 34</sub> |
 | 55 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟢 100 | 66 | <sub>benildebonfim/Proj&#95;Apresentacao · ★ 2</sub> |
 | 56 | 🇾🇹 [Mayotte](./mayotte.md) | 🟢 100 | 59 | <sub>ssrb/mega-structure · ★ 18</sub> |
 | 57 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 100 | 42 | <sub>nibblesoft/dictionary-thesaurus · ★ 9</sub> |
@@ -266,7 +266,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 30 | 🇦🇼 [Aruba](./aruba.md) | 🟢 100 | 392 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 123</sub> |
 | 31 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 100 | 391 | <sub>peakshift/bitcoin-ux · ★ 41</sub> |
 | 32 | 🇲🇸 [Montserrat](./montserrat.md) | 🟢 100 | 214 | <sub>m3f157O/combine&#95;harvester · ★ 109</sub> |
-| 33 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟢 100 | 190 | <sub>findonflow/find · ★ 33</sub> |
+| 33 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟢 100 | 191 | <sub>findonflow/find · ★ 33</sub> |
 | 34 | 🇹🇨 [Turks &amp; Caicos Islands](./turks-caicos-islands.md) | 🟢 100 | 159 | <sub>doobeh/Flask-S3-Uploader · ★ 97</sub> |
 | 35 | 🇩🇲 [Dominica](./dominica.md) | 🟢 100 | 89 | <sub>bigmountainideas/socializr · ★ 12</sub> |
 | 36 | 🇦🇮 [Anguilla](./anguilla.md) | 🟢 89 | 67 | <sub>datahaven-net/epp-python-client · ★ 20</sub> |

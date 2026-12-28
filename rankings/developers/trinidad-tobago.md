@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/kyledef"><img src="https://avatars.githubusercontent.com/u/2001345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyledef"><b>Kyle E DeFreitas</b></a><br><sub>&#64;kyledef</sub></td>
 <td align="right"><b>70</b></td>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><sub>Canda / Trinidad and Tobago / St Vincent and th…</sub></td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>530</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>530</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GN.json">JSON</a>
 
 </div>
 
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Ibrahima2487"><img src="https://avatars.githubusercontent.com/u/154575588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ibrahima2487"><b>Ibrahima Sory Diallo</b></a><br><sub>&#64;Ibrahima2487</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">4</td>
-<td><sub>Guinée, Conakry</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/sudomarc"><img src="https://avatars.githubusercontent.com/u/177128114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudomarc"><b>marco&#95;</b></a><br><sub>&#64;sudomarc</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">23</td>
 <td><sub>Conakry, Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/Ibrahima2487"><img src="https://avatars.githubusercontent.com/u/154575588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ibrahima2487"><b>Ibrahima Sory Diallo</b></a><br><sub>&#64;Ibrahima2487</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">4</td>
+<td><sub>Guinée, Conakry</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>

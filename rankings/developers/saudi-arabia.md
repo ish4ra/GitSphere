@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FarisHijazi"><b>Faris Hijazi</b></a><br><sub>&#64;FarisHijazi</sub></td>
 <td align="right"><b>164</b></td>
-<td align="right">146</td>
+<td align="right">147</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
@@ -812,11 +812,11 @@
 | 178 | [Saad Elsabahy](https://github.com/saadelsabahy) <sub>&#64;saadelsabahy</sub> | **80** | 41 | <sub>Riyadh, Saudi Arabia</sub> |
 | 179 | [WindVChen](https://github.com/WindVChen) <sub>&#64;WindVChen</sub> | **80** | 15 | <sub>Saudi Arabia</sub> |
 | 180 | [Diefunction](https://github.com/Diefunction) <sub>&#64;Diefunction</sub> | **80** | 12 | <sub>Saudi Arabia</sub> |
-| 181 | [Mustafa](https://github.com/mustafaskyer) <sub>&#64;mustafaskyer</sub> | **79** | 353 | <sub>Riyadh, Saudi Arabia</sub> |
-| 182 | [Sheng Wang](https://github.com/realbigws) <sub>&#64;realbigws</sub> | **79** | 21 | <sub>Thuwal, 23955, Saudi Arabia</sub> |
-| 183 | [Daif Alazmi](https://github.com/daif) <sub>&#64;daif</sub> | **79** | 20 | <sub>Saudi Arabia</sub> |
-| 184 | [Hadi Alsinan](https://github.com/Hadi-Alsinan) <sub>&#64;Hadi-Alsinan</sub> | **79** | 14 | <sub>Saudi Arabia</sub> |
-| 185 | [Ali Al-aish](https://github.com/0xhades) <sub>&#64;0xhades</sub> | **78** | 28 | <sub>Saudi Arabia</sub> |
+| 181 | [Sheng Wang](https://github.com/realbigws) <sub>&#64;realbigws</sub> | **79** | 21 | <sub>Thuwal, 23955, Saudi Arabia</sub> |
+| 182 | [Daif Alazmi](https://github.com/daif) <sub>&#64;daif</sub> | **79** | 20 | <sub>Saudi Arabia</sub> |
+| 183 | [Hadi Alsinan](https://github.com/Hadi-Alsinan) <sub>&#64;Hadi-Alsinan</sub> | **79** | 14 | <sub>Saudi Arabia</sub> |
+| 184 | [Ali Al-aish](https://github.com/0xhades) <sub>&#64;0xhades</sub> | **78** | 28 | <sub>Saudi Arabia</sub> |
+| 185 | [Mustafa](https://github.com/mustafaskyer) <sub>&#64;mustafaskyer</sub> | **77** | 354 | <sub>Riyadh, Saudi Arabia</sub> |
 | 186 | [Robert Hoehndorf](https://github.com/leechuck) <sub>&#64;leechuck</sub> | **77** | 69 | <sub>KAUST, Thuwal, Kingdom of Saudi…</sub> |
 | 187 | [Abdulrahman Alsuhaibi](https://github.com/alsuhaibi96) <sub>&#64;alsuhaibi96</sub> | **77** | 46 | <sub>Saudi Arabia - Riyadh</sub> |
 | 188 | [az7rb](https://github.com/az7rb) <sub>&#64;az7rb</sub> | **77** | 36 | <sub>saudi arabia</sub> |
@@ -987,7 +987,7 @@
 | 345 | [Sultan](https://github.com/CalledSTRIKER) <sub>&#64;CalledSTRIKER</sub> | **42** | 12 | <sub>Saudi Arabia</sub> |
 | 346 | [Amal](https://github.com/anamallay) <sub>&#64;anamallay</sub> | **42** | 3 | <sub>Saudi Arabia</sub> |
 | 347 | [Ahmed Bani](https://github.com/tazjel) <sub>&#64;tazjel</sub> | **42** | 1 | <sub>Saudi Arabia</sub> |
-| 348 | [Hamza Zahidul Islam](https://github.com/hamzazahidulislam) <sub>&#64;hamzazahidulislam</sub> | **41** | 324 | <sub>Saudi Arabia</sub> |
+| 348 | [Hamza Zahidul Islam](https://github.com/hamzazahidulislam) <sub>&#64;hamzazahidulislam</sub> | **41** | 326 | <sub>Saudi Arabia</sub> |
 | 349 | [Ahmed AbdElhak](https://github.com/Ahabdelhak) <sub>&#64;Ahabdelhak</sub> | **41** | 123 | <sub>Riyadh, Saudi Arabia</sub> |
 | 350 | [ِAiman Salamahِ](https://github.com/AimanSalamah) <sub>&#64;AimanSalamah</sub> | **41** | 20 | <sub>Saudi Arabia</sub> |
 | 351 | [Ahmad Ibarahim Alhamad](https://github.com/alhamad8) <sub>&#64;alhamad8</sub> | **41** | 19 | <sub>Riyadh-Saudi Arabia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

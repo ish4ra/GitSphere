@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>474</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>474</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MR.json">JSON</a>
 
 </div>
 
@@ -894,13 +894,13 @@
 | 252 | [Abdellahi Elemin vall](https://github.com/AbEl22041) <sub>&#64;AbEl22041</sub> | **1** | 9 | <sub>Nouakchott, Mauritania</sub> |
 | 253 | [Saddam Sidi Mohamed](https://github.com/sadimov) <sub>&#64;sadimov</sub> | **1** | 8 | <sub>Nouakchott, Mauritanie</sub> |
 | 254 | [Cheikh2005](https://github.com/Cheikh2005) <sub>&#64;Cheikh2005</sub> | **1** | 7 | <sub>Nouakchott</sub> |
-| 255 | [Abdallahisouvi](https://github.com/abdallahisouvi) <sub>&#64;abdallahisouvi</sub> | **1** | 6 | <sub>Nouakchott mauritanie</sub> |
-| 256 | [ouldbedy](https://github.com/ouldbedy) <sub>&#64;ouldbedy</sub> | **1** | 6 | <sub>mauritania</sub> |
-| 257 | [scripts sniper](https://github.com/scriptssniper) <sub>&#64;scriptssniper</sub> | **1** | 6 | <sub>mauritania</sub> |
-| 258 | [Sidi Eyel](https://github.com/SidiEyel) <sub>&#64;SidiEyel</sub> | **1** | 6 | <sub>Mauritania</sub> |
-| 259 | [Ahmedou Moulaye IDRISS](https://github.com/amdriss6) <sub>&#64;amdriss6</sub> | **1** | 5 | <sub>Nouakchott - Mauritania</sub> |
-| 260 | [Elmoustapha Houeibib](https://github.com/ehoueibib) <sub>&#64;ehoueibib</sub> | **1** | 5 | <sub>Nouakchott</sub> |
-| 261 | [jo ho](https://github.com/hezoo) <sub>&#64;hezoo</sub> | **1** | 5 | <sub>30189 ,Levi Valleys ,East Vedat…</sub> |
+| 255 | [jo ho](https://github.com/hezoo) <sub>&#64;hezoo</sub> | **1** | 7 | <sub>30189 ,Levi Valleys ,East Vedat…</sub> |
+| 256 | [Abdallahisouvi](https://github.com/abdallahisouvi) <sub>&#64;abdallahisouvi</sub> | **1** | 6 | <sub>Nouakchott mauritanie</sub> |
+| 257 | [ouldbedy](https://github.com/ouldbedy) <sub>&#64;ouldbedy</sub> | **1** | 6 | <sub>mauritania</sub> |
+| 258 | [scripts sniper](https://github.com/scriptssniper) <sub>&#64;scriptssniper</sub> | **1** | 6 | <sub>mauritania</sub> |
+| 259 | [Sidi Eyel](https://github.com/SidiEyel) <sub>&#64;SidiEyel</sub> | **1** | 6 | <sub>Mauritania</sub> |
+| 260 | [Ahmedou Moulaye IDRISS](https://github.com/amdriss6) <sub>&#64;amdriss6</sub> | **1** | 5 | <sub>Nouakchott - Mauritania</sub> |
+| 261 | [Elmoustapha Houeibib](https://github.com/ehoueibib) <sub>&#64;ehoueibib</sub> | **1** | 5 | <sub>Nouakchott</sub> |
 | 262 | [Emine CHEIKH](https://github.com/Kassatay) <sub>&#64;Kassatay</sub> | **1** | 5 | <sub>Mauritania</sub> |
 | 263 | [mahvoud-kebrou](https://github.com/mahtech149) <sub>&#64;mahtech149</sub> | **1** | 5 | <sub>mauritania</sub> |
 | 264 | [Mohameden Saadna](https://github.com/mohamedensaadna) <sub>&#64;mohamedensaadna</sub> | **1** | 5 | <sub>Nouakchott-Mauritanie</sub> |
@@ -1134,7 +1134,7 @@
 | Nouakchott Mauritania | 5 | ▎ | #2 <a href="https://github.com/AymanMady">&#64;AymanMady</a> |
 | Nouakchott - Mauritanie | 3 | ▏ | #9 <a href="https://github.com/ErgeibiMed">&#64;ErgeibiMed</a> |
 | NOUAKCHOT | 3 | ▏ | #52 <a href="https://github.com/FOFANA12">&#64;FOFANA12</a> |
-| Nouakchott Mauritanie | 3 | ▏ | #255 <a href="https://github.com/abdallahisouvi">&#64;abdallahisouvi</a> |
+| Nouakchott Mauritanie | 3 | ▏ | #256 <a href="https://github.com/abdallahisouvi">&#64;abdallahisouvi</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

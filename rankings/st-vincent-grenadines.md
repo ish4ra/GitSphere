@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;190 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;191 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VC.json">JSON</a>
 
 </div>
 
@@ -416,311 +416,311 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/livecoded.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/livecoded/spyderOS"><b>livecoded/spyderOS</b></a><br><sub>spyderOS: A NixOS &quot;distro&quot;</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Nix</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/rocketx-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rocketx-labs/rocketx-logs"><b>rocketx-labs/rocketx-logs</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/SEBRP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEBRP/gmod_actions"><b>SEBRP/gmod&#95;actions</b></a><br><sub>Github Actions useful for Garrysmod</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/tomaaslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomaaslabs/tomaas-next-app"><b>tomaaslabs/tomaas-next-app</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/Golos-Exchange"><b>GrapheneLab/Golos-Exchange</b></a><br><sub>New UI for exchange based on Golos Blockchain</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/findlabs-api"><b>findonflow/findlabs-api</b></a><br><sub>Api doc site for findlabs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/GoPeanutGames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoPeanutGames/GameDashboard"><b>GoPeanutGames/GameDashboard</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/GoPeanutGames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoPeanutGames/peanuhub-nodejs-test"><b>GoPeanutGames/peanuhub-nodejs-test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/DCD_vesting_BEP-20"><b>GrapheneLab/DCD&#95;vesting&#95;BEP-20</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/gravity-testnet-docker"><b>GrapheneLab/gravity-testnet-docker</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/karmajs_sandbox"><b>GrapheneLab/karmajs&#95;sandbox</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/Poker_contract"><b>GrapheneLab/Poker&#95;contract</b></a><br><sub>Smartcontract of fully onchain Poker</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/xzen-core"><b>GrapheneLab/xzen-core</b></a><br><sub>XZEN blockchain - https://xzen.io/</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/karimcambridge"><b>karimcambridge/karimcambridge</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/rocketx-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rocketx-labs/integration_reference"><b>rocketx-labs/integration&#95;reference</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/rocketx-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rocketx-labs/swap-lib"><b>rocketx-labs/swap-lib</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/adafa"><b>2Remus/adafa</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/Adafaify"><b>2Remus/Adafaify</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/archi_web"><b>2Remus/archi&#95;web</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/cellgrowth"><b>2Remus/cellgrowth</b></a><br><sub>simulating the survival of genes responsible for agressivness and cooperative-ness in a danger filled world</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/cse210-hw"><b>2Remus/cse210-hw</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/cse212"><b>2Remus/cse212</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/distrubuted-monitoring-and-logging"><b>2Remus/distrubuted-monitoring-and-logging</b></a><br><sub>Mointoring and logging system for microservices</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/help-desk"><b>2Remus/help-desk</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/Helpdesk-backend"><b>2Remus/Helpdesk-backend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/minceraft2"><b>2Remus/minceraft2</b></a><br><sub>minecraft clone writtin in C++ because</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/Pharmacy-Form"><b>2Remus/Pharmacy-Form</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/project2"><b>2Remus/project2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/rag_pipeline"><b>2Remus/rag&#95;pipeline</b></a><br><sub>A rag pipeline built in rust for (BLAZING FAST!!!) effciency</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/reverse_eng"><b>2Remus/reverse&#95;eng</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/rosetta"><b>2Remus/rosetta</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/rshell"><b>2Remus/rshell</b></a><br><sub>Custom shell written in rust with a few commands</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/small-interpreter"><b>2Remus/small-interpreter</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/socially"><b>2Remus/socially</b></a><br><sub>Small social media platform</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/socially-backend"><b>2Remus/socially-backend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/training-backend"><b>2Remus/training-backend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/vswift-support"><b>2Remus/vswift-support</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/vue-ai-chat"><b>2Remus/vue-ai-chat</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/vue-exercises"><b>2Remus/vue-exercises</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/wdd130"><b>2Remus/wdd130</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/wdd131"><b>2Remus/wdd131</b></a><br><sub>School</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/wdd231"><b>2Remus/wdd231</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/weather-dashboard"><b>2Remus/weather-dashboard</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/2Remus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2Remus/worktimer"><b>2Remus/worktimer</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/3rdeye784.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3rdeye784/Design784"><b>3rdeye784/Design784</b></a><br><sub>Just getting started on my coding journey</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,13 +728,13 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by JavaScript (21 repositories)</summary>
+<summary><b>20 languages</b> — led by JavaScript (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 21 | ████████ | 27 | #11 <a href="https://github.com/moinetworkllc/airdrop-web">moinetworkllc/airdrop-web</a> |
-| No language detected | 13 | █████ | 14 | #12 <a href="https://github.com/GrapheneLab/PokerChained">GrapheneLab/PokerChained</a> |
 | Vue | 13 | █████ | 8 | #5 <a href="https://github.com/2Remus/Beacon">2Remus/Beacon</a> |
+| No language detected | 12 | ████▋ | 14 | #12 <a href="https://github.com/GrapheneLab/PokerChained">GrapheneLab/PokerChained</a> |
 | Python | 7 | ██▋ | 5 | #7 <a href="https://github.com/geniphi/findig">geniphi/findig</a> |
 | C++ | 7 | ██▋ | 3 | #24 <a href="https://github.com/GrapheneLab/karma-core">GrapheneLab/karma-core</a> |
 | HTML | 6 | ██▎ | 4 | #23 <a href="https://github.com/Kascique/ratings_bar">Kascique/ratings&#95;bar</a> |
@@ -747,10 +747,11 @@
 | Go | 3 | █▏ | 3 | #34 <a href="https://github.com/findonflow/event-finder">findonflow/event-finder</a> |
 | Cadence | 2 | ▊ | 34 | #1 <a href="https://github.com/findonflow/find">findonflow/find</a> |
 | Java | 2 | ▊ | 2 | #25 <a href="https://github.com/azeldaniel/automarker">azeldaniel/automarker</a> |
-| Kotlin | 2 | ▊ | 0 | #80 <a href="https://github.com/2Remus/Helpdesk-backend">2Remus/Helpdesk-backend</a> |
+| Kotlin | 2 | ▊ | 0 | #81 <a href="https://github.com/2Remus/Helpdesk-backend">2Remus/Helpdesk-backend</a> |
 | Lua | 1 | ▍ | 20 | #3 <a href="https://github.com/SEBRP/gmod_instances">SEBRP/gmod&#95;instances</a> |
 | C | 1 | ▍ | 1 | #44 <a href="https://github.com/Kascique/C">Kascique/C</a> |
-| Solidity | 1 | ▍ | 0 | #64 <a href="https://github.com/GrapheneLab/DCD_vesting_BEP-20">GrapheneLab/DCD&#95;vesting&#95;BEP-20</a> |
+| Nix | 1 | ▍ | 1 | #57 <a href="https://github.com/livecoded/spyderOS">livecoded/spyderOS</a> |
+| Solidity | 1 | ▍ | 0 | #65 <a href="https://github.com/GrapheneLab/DCD_vesting_BEP-20">GrapheneLab/DCD&#95;vesting&#95;BEP-20</a> |
 
 </details>
 

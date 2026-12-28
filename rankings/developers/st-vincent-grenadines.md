@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;190 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;190 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VC.json">JSON</a>
 
 </div>
 
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/ScubaSourceCode"><img src="https://avatars.githubusercontent.com/u/79027847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScubaSourceCode"><b>Noel Adams</b></a><br><sub>&#64;ScubaSourceCode</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
@@ -199,52 +199,52 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/donrickgarnes"><img src="https://avatars.githubusercontent.com/u/55724805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donrickgarnes"><b>donrickgarnes</b></a><br><sub>&#64;donrickgarnes</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Saint Vincent and The Grenadines</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/JIGGYTZ"><img src="https://avatars.githubusercontent.com/u/295885718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JIGGYTZ"><b>Chesley (Josh) Bobb</b></a><br><sub>&#64;JIGGYTZ</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/managerdigimarketing-byte"><img src="https://avatars.githubusercontent.com/u/276346640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/managerdigimarketing-byte"><b>Nyorkia Cupid</b></a><br><sub>&#64;managerdigimarketing-byte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/stalkrdancingman"><img src="https://avatars.githubusercontent.com/u/183162187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stalkrdancingman"><b>stalkrdancingman</b></a><br><sub>&#64;stalkrdancingman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>St. Vincent &amp; Grenadines (VC)</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/ALASKACorporation"><img src="https://avatars.githubusercontent.com/u/177580567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALASKACorporation"><b>ALASKA Corporation</b></a><br><sub>&#64;ALASKACorporation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/corenodesvc-cyber"><img src="https://avatars.githubusercontent.com/u/268216784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corenodesvc-cyber"><b>CoreNodes.vc</b></a><br><sub>&#64;corenodesvc-cyber</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent &amp; the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Dominic577"><img src="https://avatars.githubusercontent.com/u/186504254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dominic577"><b>KoolCreeper64</b></a><br><sub>&#64;Dominic577</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/donrickgarnes"><img src="https://avatars.githubusercontent.com/u/55724805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donrickgarnes"><b>donrickgarnes</b></a><br><sub>&#64;donrickgarnes</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Vincent and The Grenadines</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

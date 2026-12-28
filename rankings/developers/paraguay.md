@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><a href="https://github.com/mathiasgrimm"><img src="https://avatars.githubusercontent.com/u/450069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathiasgrimm"><b>Mathias Grimm</b></a><br><sub>&#64;mathiasgrimm</sub></td>
 <td align="right"><b>94</b></td>
-<td align="right">49</td>
+<td align="right">52</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
@@ -1063,7 +1063,7 @@
 | 421 | [Rodolfo Rojas Giménez](https://github.com/rodolrojas) <sub>&#64;rodolrojas</sub> | **15** | 10 | <sub>Asunción, Paraguay</sub> |
 | 422 | [Pedro Narváez](https://github.com/PedroNarvaez) <sub>&#64;PedroNarvaez</sub> | **15** | 5 | <sub>Luque, Paraguay</sub> |
 | 423 | [Gabriel Peralta](https://github.com/kunumigab) <sub>&#64;kunumigab</sub> | **15** | 4 | <sub>Paraguay</sub> |
-| 424 | [fernicar](https://github.com/fernicar) <sub>&#64;fernicar</sub> | **14** | 232 | <sub>Paraguay</sub> |
+| 424 | [fernicar](https://github.com/fernicar) <sub>&#64;fernicar</sub> | **14** | 233 | <sub>Paraguay</sub> |
 | 425 | [Meliton Levy](https://github.com/LevyDeSales) <sub>&#64;LevyDeSales</sub> | **14** | 88 | <sub>Asunción, Paraguay</sub> |
 | 426 | [Enrique Chenu](https://github.com/enchenu) <sub>&#64;enchenu</sub> | **14** | 52 | <sub>Ciudad del Este - Paraguay</sub> |
 | 427 | [Irvin Cardozo](https://github.com/irvinmarceloc) <sub>&#64;irvinmarceloc</sub> | **14** | 52 | <sub>Paraguay</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;98 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;98 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SH.json">JSON</a>
 
 </div>
 
@@ -171,24 +171,24 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/neverzov1337"><img src="https://avatars.githubusercontent.com/u/230760057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neverzov1337"><b>neverzov</b></a><br><sub>&#64;neverzov1337</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Tristan-da-Cunha</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/termitvirgintanks"><img src="https://avatars.githubusercontent.com/u/183274156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/termitvirgintanks"><b>termitvirgintanks</b></a><br><sub>&#64;termitvirgintanks</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sint-Helena (SH)</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/joaogabrielromanha-jpg"><img src="https://avatars.githubusercontent.com/u/226394255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joaogabrielromanha-jpg"><b>João Gabriel</b></a><br><sub>&#64;joaogabrielromanha-jpg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Tristan da Cunha</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/neverzov1337"><img src="https://avatars.githubusercontent.com/u/230760057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neverzov1337"><b>neverzov</b></a><br><sub>&#64;neverzov1337</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Tristan-da-Cunha</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>

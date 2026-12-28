@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerasw"><b>sameerasw.com</b></a><br><sub>&#64;sameerasw</sub></td>
-<td align="right"><b>1,180</b></td>
+<td align="right"><b>1,182</b></td>
 <td align="right">136</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -742,9 +742,9 @@
 | 108 | [Theekshana Jayasinghe](https://github.com/DaVe-Smith-89) <sub>&#64;DaVe-Smith-89</sub> | **176** | 16 | <sub>Kurunegala, Sri lanka</sub> |
 | 109 | [Janindu Malshan](https://github.com/ImJanindu) <sub>&#64;ImJanindu</sub> | **173** | 33 | <sub>Matara, Sri Lanka</sub> |
 | 110 | [Mithushan Jalangan](https://github.com/octalpixel) <sub>&#64;octalpixel</sub> | **172** | 317 | <sub>Sri Lanka</sub> |
-| 111 | [Dhanesha Manorathne](https://github.com/dhane1210) <sub>&#64;dhane1210</sub> | **172** | 13 | <sub>Colombo Sri Lanka</sub> |
-| 112 | [Ashen&#95;Wijesingha](https://github.com/AshenWijesingha) <sub>&#64;AshenWijesingha</sub> | **171** | 325 | <sub>Colombo, Sri Lanka</sub> |
-| 113 | [Janith Niroshan](https://github.com/neroIJN) <sub>&#64;neroIJN</sub> | **170** | 30 | <sub>Horana, Kaluthara, Sri Lanka</sub> |
+| 111 | [Ashen&#95;Wijesingha](https://github.com/AshenWijesingha) <sub>&#64;AshenWijesingha</sub> | **171** | 325 | <sub>Colombo, Sri Lanka</sub> |
+| 112 | [Janith Niroshan](https://github.com/neroIJN) <sub>&#64;neroIJN</sub> | **170** | 30 | <sub>Horana, Kaluthara, Sri Lanka</sub> |
+| 113 | [Dhanesha Manorathne](https://github.com/dhane1210) <sub>&#64;dhane1210</sub> | **170** | 13 | <sub>Colombo Sri Lanka</sub> |
 | 114 | [Trevin Rodrigo](https://github.com/Trevin07) <sub>&#64;Trevin07</sub> | **166** | 23 | <sub>Sri Lanka</sub> |
 | 115 | [MohomedFarhan07](https://github.com/MohomedFarhan07) <sub>&#64;MohomedFarhan07</sub> | **163** | 19 | <sub>Sri Lanka</sub> |
 | 116 | [Kavindu Samarasinghe](https://github.com/KavinduAkash) <sub>&#64;KavinduAkash</sub> | **159** | 78 | <sub>Sri Lanka</sub> |
@@ -1648,14 +1648,14 @@
 | 990 | [Sajith Madhusankha](https://github.com/Sajith-Madhusankha) <sub>&#64;Sajith-Madhusankha</sub> | **35** | 10 | <sub>Sri Lanka</sub> |
 | 991 | [Kavindu Sri](https://github.com/KavinduSri) <sub>&#64;KavinduSri</sub> | **35** | 9 | <sub>Sri Lanka, Anuradhapura</sub> |
 | 992 | [Vidura Akalanka](https://github.com/viduraakalanka) <sub>&#64;viduraakalanka</sub> | **35** | 9 | <sub>Sri Lanka</sub> |
-| 993 | [Thusitha Wijethunga](https://github.com/thusithawijethunga) <sub>&#64;thusithawijethunga</sub> | **34** | 487 | <sub>Sri Lanka</sub> |
-| 994 | [Darshana Senevirathna](https://github.com/Darshana97) <sub>&#64;Darshana97</sub> | **34** | 134 | <sub>Kandy, Sri Lanka</sub> |
-| 995 | [Ashen Chathuranga](https://github.com/ktauchathuranga) <sub>&#64;ktauchathuranga</sub> | **34** | 83 | <sub>Sri Lanka</sub> |
-| 996 | [Sajith Herath](https://github.com/sajithdherath) <sub>&#64;sajithdherath</sub> | **34** | 77 | <sub>Colombo, Sri Lanka</sub> |
-| 997 | [Tharindu Wijayarathna](https://github.com/TharinduWijayarathna) <sub>&#64;TharinduWijayarathna</sub> | **34** | 74 | <sub>Kandy, Sri Lanka</sub> |
-| 998 | [Dark Killer](https://github.com/ImDarkK0) <sub>&#64;ImDarkK0</sub> | **34** | 68 | <sub>Sri Lanka</sub> |
-| 999 | [Haritha Hasathcharu](https://github.com/hasathcharu) <sub>&#64;hasathcharu</sub> | **34** | 65 | <sub>Colombo, Sri Lanka</sub> |
-| 1000 | [Theekshana Kasthuriarachchi](https://github.com/theekshanak) <sub>&#64;theekshanak</sub> | **34** | 57 | <sub>Colombo, Sri Lanka</sub> |
+| 993 | [Darshana Senevirathna](https://github.com/Darshana97) <sub>&#64;Darshana97</sub> | **34** | 134 | <sub>Kandy, Sri Lanka</sub> |
+| 994 | [Ashen Chathuranga](https://github.com/ktauchathuranga) <sub>&#64;ktauchathuranga</sub> | **34** | 83 | <sub>Sri Lanka</sub> |
+| 995 | [Sajith Herath](https://github.com/sajithdherath) <sub>&#64;sajithdherath</sub> | **34** | 77 | <sub>Colombo, Sri Lanka</sub> |
+| 996 | [Tharindu Wijayarathna](https://github.com/TharinduWijayarathna) <sub>&#64;TharinduWijayarathna</sub> | **34** | 74 | <sub>Kandy, Sri Lanka</sub> |
+| 997 | [Dark Killer](https://github.com/ImDarkK0) <sub>&#64;ImDarkK0</sub> | **34** | 68 | <sub>Sri Lanka</sub> |
+| 998 | [Haritha Hasathcharu](https://github.com/hasathcharu) <sub>&#64;hasathcharu</sub> | **34** | 65 | <sub>Colombo, Sri Lanka</sub> |
+| 999 | [Theekshana Kasthuriarachchi](https://github.com/theekshanak) <sub>&#64;theekshanak</sub> | **34** | 57 | <sub>Colombo, Sri Lanka</sub> |
+| 1000 | [Thisaru Dilshan](https://github.com/ThisaruD) <sub>&#64;ThisaruD</sub> | **34** | 51 | <sub>Gampaha, Sri Lanka</sub> |
 
 </details>
 
@@ -1670,7 +1670,7 @@
 | Galle | 35 | █▎ | #25 <a href="https://github.com/Scar1109">&#64;Scar1109</a> |
 | Matara | 28 | █ | #4 <a href="https://github.com/RazorKenway">&#64;RazorKenway</a> |
 | Kandy | 27 | █ | #46 <a href="https://github.com/YoshithaRathnayake">&#64;YoshithaRathnayake</a> |
-| Gampaha | 17 | ▋ | #17 <a href="https://github.com/lynx7843">&#64;lynx7843</a> |
+| Gampaha | 18 | ▋ | #17 <a href="https://github.com/lynx7843">&#64;lynx7843</a> |
 | Jaffna | 8 | ▎ | #132 <a href="https://github.com/sahithyandev">&#64;sahithyandev</a> |
 | Kurunegala | 7 | ▎ | #93 <a href="https://github.com/darkalphaxteam">&#64;darkalphaxteam</a> |
 | Kalutara | 6 | ▎ | #80 <a href="https://github.com/chamithgithub">&#64;chamithgithub</a> |

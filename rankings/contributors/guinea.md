@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/Ibrahima2487"><img src="https://avatars.githubusercontent.com/u/154575588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ibrahima2487"><b>Ibrahima Sory Diallo</b></a><br><sub>&#64;Ibrahima2487 · 15 followers</sub></td>
+<td><a href="https://github.com/Ibrahima2487"><img src="https://avatars.githubusercontent.com/u/154575588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ibrahima2487"><b>Ibrahima Sory Diallo</b></a><br><sub>&#64;Ibrahima2487 · 14 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">34</td>
 <td align="right">0</td>

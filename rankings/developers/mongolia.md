@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><a href="https://github.com/WBhlietue"><img src="https://avatars.githubusercontent.com/u/65863035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WBhlietue"><b>HakuRan</b></a><br><sub>&#64;WBhlietue</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">104</td>
+<td align="right">106</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>

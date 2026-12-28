@@ -283,36 +283,36 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/atlekbai"><img src="https://avatars.githubusercontent.com/u/29381624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atlekbai"><b>Ali Tlekbai</b></a><br><sub>&#64;atlekbai</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">54</td>
+<td><sub>Astana, Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/novakand"><img src="https://avatars.githubusercontent.com/u/45287302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novakand"><b>Andrey</b></a><br><sub>&#64;novakand</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">173</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
-<td><a href="https://github.com/atlekbai"><img src="https://avatars.githubusercontent.com/u/29381624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atlekbai"><b>Ali Tlekbai</b></a><br><sub>&#64;atlekbai</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">54</td>
-<td><sub>Astana, Kazakhstan</sub></td>
+<td align="right">40</td>
+<td><a href="https://github.com/kefir500"><img src="https://avatars.githubusercontent.com/u/3617499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kefir500"><b>Alexander Gorishnyak</b></a><br><sub>&#64;kefir500</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">13</td>
+<td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/rodion-m"><img src="https://avatars.githubusercontent.com/u/36400912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodion-m"><b>Rodion Mostovoi</b></a><br><sub>&#64;rodion-m</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">143</td>
 <td><sub>Almaty</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><a href="https://github.com/kefir500"><img src="https://avatars.githubusercontent.com/u/3617499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kefir500"><b>Alexander Gorishnyak</b></a><br><sub>&#64;kefir500</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">13</td>
-<td><sub>Almaty, Kazakhstan</sub></td>
-</tr>
-<tr>
 <td align="right">42</td>
 <td><a href="https://github.com/HmnDev-Tech"><img src="https://avatars.githubusercontent.com/u/256042304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HmnDev-Tech"><b>hamondev</b></a><br><sub>&#64;HmnDev-Tech</sub></td>
-<td align="right"><b>159</b></td>
+<td align="right"><b>161</b></td>
 <td align="right">15</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -776,8 +776,8 @@
 | 142 | [Pavel Pimenov](https://github.com/pavel-pimenov) <sub>&#64;pavel-pimenov</sub> | **58** | 0 | <sub>Karaganda</sub> |
 | 143 | [Nikolay Raspopov](https://github.com/raspopov) <sub>&#64;raspopov</sub> | **57** | 55 | <sub>Kazakhstan</sub> |
 | 144 | [Chapaev Dauren](https://github.com/chapayevdauren) <sub>&#64;chapayevdauren</sub> | **56** | 48 | <sub>Almaty, Kazakhstan</sub> |
-| 145 | [Nurevsan Ozturan](https://github.com/nurevs) <sub>&#64;nurevs</sub> | **56** | 7 | <sub>Kazakhstan</sub> |
-| 146 | [Jarasar](https://github.com/ZhQriks) <sub>&#64;ZhQriks</sub> | **55** | 36 | <sub>Astana, Kazakhstan</sub> |
+| 145 | [Jarasar](https://github.com/ZhQriks) <sub>&#64;ZhQriks</sub> | **56** | 36 | <sub>Astana, Kazakhstan</sub> |
+| 146 | [Nurevsan Ozturan](https://github.com/nurevs) <sub>&#64;nurevs</sub> | **56** | 7 | <sub>Kazakhstan</sub> |
 | 147 | [Ali Sultan](https://github.com/shotorouu) <sub>&#64;shotorouu</sub> | **55** | 15 | <sub>Kazakhstan, Karaganda</sub> |
 | 148 | [Ilya Gulya](https://github.com/IlyaGulya) <sub>&#64;IlyaGulya</sub> | **54** | 323 | <sub>Almaty</sub> |
 | 149 | [Alexey Kostromin](https://github.com/alexkmbk) <sub>&#64;alexkmbk</sub> | **54** | 45 | <sub>Kazakhstan</sub> |

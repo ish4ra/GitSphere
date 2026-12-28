@@ -431,21 +431,21 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebelchris"><b>Chris Bongers</b></a><br><sub>&#64;rebelchris · 893 followers</sub></td>
-<td align="right"><b>1,908</b></td>
-<td align="right">867</td>
-<td align="right">719</td>
-<td align="right">295</td>
-<td align="right">12</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/awinogradov"><img src="https://avatars.githubusercontent.com/u/982072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awinogradov"><b>Anton Vinogradov</b></a><br><sub>&#64;awinogradov · 149 followers</sub></td>
 <td align="right"><b>1,891</b></td>
 <td align="right">997</td>
 <td align="right">578</td>
 <td align="right">13</td>
 <td align="right">293</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebelchris"><b>Chris Bongers</b></a><br><sub>&#64;rebelchris · 893 followers</sub></td>
+<td align="right"><b>1,847</b></td>
+<td align="right">847</td>
+<td align="right">692</td>
+<td align="right">280</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -719,21 +719,21 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmojaki"><b>Alex Hall</b></a><br><sub>&#64;alexmojaki · 963 followers</sub></td>
+<td align="right"><b>1,358</b></td>
+<td align="right">492</td>
+<td align="right">522</td>
+<td align="right">291</td>
+<td align="right">49</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/jchademwiri"><img src="https://avatars.githubusercontent.com/u/26515322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jchademwiri"><b>Jacob Chademwiri</b></a><br><sub>&#64;jchademwiri · 21 followers</sub></td>
 <td align="right"><b>1,356</b></td>
 <td align="right">1,116</td>
 <td align="right">223</td>
 <td align="right">1</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmojaki"><b>Alex Hall</b></a><br><sub>&#64;alexmojaki · 963 followers</sub></td>
-<td align="right"><b>1,316</b></td>
-<td align="right">472</td>
-<td align="right">500</td>
-<td align="right">291</td>
-<td align="right">50</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1888,8 +1888,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Danny Kopping](https://github.com/dannykopping) <sub>&#64;dannykopping</sub> | **395** | #130 |
 | 🥈 | [Matthew Hagemann](https://github.com/matthew-hagemann) <sub>&#64;matthew-hagemann</sub> | **306** | #158 |
-| 🥉 | [Chris Bongers](https://github.com/rebelchris) <sub>&#64;rebelchris</sub> | **295** | #46 |
-| 4 | [Alex Hall](https://github.com/alexmojaki) <sub>&#64;alexmojaki</sub> | **291** | #79 |
+| 🥉 | [Alex Hall](https://github.com/alexmojaki) <sub>&#64;alexmojaki</sub> | **291** | #78 |
+| 4 | [Chris Bongers](https://github.com/rebelchris) <sub>&#64;rebelchris</sub> | **280** | #47 |
 | 5 | [Koketso Raphasha](https://github.com/Raphasha27) <sub>&#64;Raphasha27</sub> | **277** | #21 |
 | 6 | [Rameez Khan](https://github.com/rameezk) <sub>&#64;rameezk</sub> | **273** | #35 |
 | 7 | [Keegan Carruthers-Smith](https://github.com/keegancsmith) <sub>&#64;keegancsmith</sub> | **268** | #111 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,454 discovered developers (1,154 awaiting measurement).
+- **Measured:** 1,300 of 2,456 discovered developers (1,156 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

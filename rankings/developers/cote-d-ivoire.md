@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/Mr-KAM"><img src="https://avatars.githubusercontent.com/u/67423679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-KAM"><b>Anicet Cyrille KAMBOU</b></a><br><sub>&#64;Mr-KAM</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
@@ -879,9 +879,9 @@
 | 245 | [ADZASU KOFFI DAVID](https://github.com/davtechci2) <sub>&#64;davtechci2</sub> | **9** | 0 | <sub>Côte d&#39;ivoire, Abidjan</sub> |
 | 246 | [Hosein](https://github.com/Hoseinbadrlo) <sub>&#64;Hoseinbadrlo</sub> | **9** | 0 | <sub>Zanzan</sub> |
 | 247 | [Patrick N&#39;DRI](https://github.com/nionsisre) <sub>&#64;nionsisre</sub> | **8** | 305 | <sub>Côte d&#39;Ivoire</sub> |
-| 248 | [Patrick Dagouaga](https://github.com/pentest225) <sub>&#64;pentest225</sub> | **8** | 100 | <sub>Abidjan</sub> |
-| 249 | [Al Moustapha](https://github.com/AlMoustapha01) <sub>&#64;AlMoustapha01</sub> | **8** | 56 | <sub>Cocody, Abidjan, Côte d&#39;Ivoire</sub> |
-| 250 | [N&#39;GUESSAN Omaël](https://github.com/omaelnguessan) <sub>&#64;omaelnguessan</sub> | **8** | 56 | <sub>Abidjan</sub> |
+| 248 | [bigdahaut](https://github.com/bigdahaut) <sub>&#64;bigdahaut</sub> | **8** | 293 | <sub>côte d&#39;ivoire</sub> |
+| 249 | [Patrick Dagouaga](https://github.com/pentest225) <sub>&#64;pentest225</sub> | **8** | 100 | <sub>Abidjan</sub> |
+| 250 | [Al Moustapha](https://github.com/AlMoustapha01) <sub>&#64;AlMoustapha01</sub> | **8** | 56 | <sub>Cocody, Abidjan, Côte d&#39;Ivoire</sub> |
 
 </details>
 
@@ -890,16 +890,16 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Kamosis](https://github.com/MedyOsef) <sub>&#64;MedyOsef</sub> | **8** | 39 | <sub>Abidjan, Côte d&#39;ivoire</sub> |
-| 252 | [Godwill](https://github.com/Youngyz1) <sub>&#64;Youngyz1</sub> | **8** | 31 | <sub>Abidjan Côte d&#39;Ivoire</sub> |
-| 253 | [Kouakou Neiba Aristide](https://github.com/guyaristide) <sub>&#64;guyaristide</sub> | **8** | 29 | <sub>Abidjan</sub> |
-| 254 | [Akoua&#95;Orsot](https://github.com/aorsot1) <sub>&#64;aorsot1</sub> | **8** | 14 | <sub>Abidjan, Ivory Coast</sub> |
-| 255 | [modalaiso](https://github.com/modalaiso) <sub>&#64;modalaiso</sub> | **8** | 13 | <sub>Côte d&#39;Ivoire</sub> |
-| 256 | [paulemxx](https://github.com/paulemxx) <sub>&#64;paulemxx</sub> | **8** | 10 | <sub>Abidjan</sub> |
-| 257 | [YannCotan](https://github.com/YannCotan) <sub>&#64;YannCotan</sub> | **8** | 9 | <sub>Abidjan Côte d&#39;ivoire</sub> |
-| 258 | [4-4°2°pŗθđųc†įÖή®](https://github.com/Angy-Carte) <sub>&#64;Angy-Carte</sub> | **8** | 6 | <sub>Côte d&#39;Ivoire</sub> |
-| 259 | [Naïss Haïr SAID ALI](https://github.com/NaissHairOff) <sub>&#64;NaissHairOff</sub> | **8** | 4 | <sub>Côte d&#39;Ivoire</sub> |
-| 260 | [bigdahaut](https://github.com/bigdahaut) <sub>&#64;bigdahaut</sub> | **7** | 290 | <sub>côte d&#39;ivoire</sub> |
+| 251 | [N&#39;GUESSAN Omaël](https://github.com/omaelnguessan) <sub>&#64;omaelnguessan</sub> | **8** | 56 | <sub>Abidjan</sub> |
+| 252 | [Kamosis](https://github.com/MedyOsef) <sub>&#64;MedyOsef</sub> | **8** | 39 | <sub>Abidjan, Côte d&#39;ivoire</sub> |
+| 253 | [Godwill](https://github.com/Youngyz1) <sub>&#64;Youngyz1</sub> | **8** | 31 | <sub>Abidjan Côte d&#39;Ivoire</sub> |
+| 254 | [Kouakou Neiba Aristide](https://github.com/guyaristide) <sub>&#64;guyaristide</sub> | **8** | 29 | <sub>Abidjan</sub> |
+| 255 | [Akoua&#95;Orsot](https://github.com/aorsot1) <sub>&#64;aorsot1</sub> | **8** | 14 | <sub>Abidjan, Ivory Coast</sub> |
+| 256 | [modalaiso](https://github.com/modalaiso) <sub>&#64;modalaiso</sub> | **8** | 13 | <sub>Côte d&#39;Ivoire</sub> |
+| 257 | [paulemxx](https://github.com/paulemxx) <sub>&#64;paulemxx</sub> | **8** | 10 | <sub>Abidjan</sub> |
+| 258 | [YannCotan](https://github.com/YannCotan) <sub>&#64;YannCotan</sub> | **8** | 9 | <sub>Abidjan Côte d&#39;ivoire</sub> |
+| 259 | [4-4°2°pŗθđųc†įÖή®](https://github.com/Angy-Carte) <sub>&#64;Angy-Carte</sub> | **8** | 6 | <sub>Côte d&#39;Ivoire</sub> |
+| 260 | [Naïss Haïr SAID ALI](https://github.com/NaissHairOff) <sub>&#64;NaissHairOff</sub> | **8** | 4 | <sub>Côte d&#39;Ivoire</sub> |
 | 261 | [ISSOUF FOFANA](https://github.com/issouf-fofana) <sub>&#64;issouf-fofana</sub> | **7** | 65 | <sub>abidjan</sub> |
 | 262 | [Ismaël Koné](https://github.com/iskode) <sub>&#64;iskode</sub> | **7** | 64 | <sub>Yamoussoukro, Côte d&#39;Ivoire</sub> |
 | 263 | [CEDRIC EMMANUEL GBELE](https://github.com/gbelecedric) <sub>&#64;gbelecedric</sub> | **7** | 62 | <sub>Abidjan , Côte D&#39;Ivoire</sub> |
@@ -1677,7 +1677,7 @@
 | Grand Bassam | 3 | ▏ | #73 <a href="https://github.com/luuuc">&#64;luuuc</a> |
 | Abidjan (Côte d&#39;Ivoire) | 3 | ▏ | #77 <a href="https://github.com/mxdjo">&#64;mxdjo</a> |
 | Abidjan (Ivory Coast) | 3 | ▏ | #227 <a href="https://github.com/felver-dev">&#64;felver-dev</a> |
-| Cocody | 3 | ▏ | #249 <a href="https://github.com/AlMoustapha01">&#64;AlMoustapha01</a> |
+| Cocody | 3 | ▏ | #250 <a href="https://github.com/AlMoustapha01">&#64;AlMoustapha01</a> |
 | Abidjan-Côte d&#39;Ivoire | 3 | ▏ | #266 <a href="https://github.com/AndersonKouadioDev">&#64;AndersonKouadioDev</a> |
 | Côte d&#39;Ivoire (Abidjan) | 3 | ▏ | #281 <a href="https://github.com/NoelyNguessan">&#64;NoelyNguessan</a> |
 

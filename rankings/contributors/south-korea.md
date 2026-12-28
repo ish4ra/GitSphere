@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/dahlia"><img src="https://avatars.githubusercontent.com/u/12431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dahlia"><b>Hong Minhee (洪 民憙)</b></a><br><sub>&#64;dahlia · 1,381 followers</sub></td>
-<td align="right"><b>19,399</b></td>
-<td align="right">16,362</td>
-<td align="right">1,053</td>
-<td align="right">558</td>
-<td align="right">1,319</td>
+<td align="right"><b>19,370</b></td>
+<td align="right">16,350</td>
+<td align="right">1,063</td>
+<td align="right">539</td>
+<td align="right">1,312</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -170,6 +170,15 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/developer0hye"><img src="https://avatars.githubusercontent.com/u/35001605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer0hye"><b>Yonghye Kwon</b></a><br><sub>&#64;developer0hye · 278 followers</sub></td>
+<td align="right"><b>13,570</b></td>
+<td align="right">9,055</td>
+<td align="right">2,781</td>
+<td align="right">20</td>
+<td align="right">1,656</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/ahas"><img src="https://avatars.githubusercontent.com/u/16285749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahas"><b>ahas</b></a><br><sub>&#64;ahas · 21 followers</sub></td>
 <td align="right"><b>13,279</b></td>
 <td align="right">13,218</td>
@@ -178,7 +187,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/jiunbae"><img src="https://avatars.githubusercontent.com/u/7712538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiunbae"><b>Jiun Bae(June)</b></a><br><sub>&#64;jiunbae · 190 followers</sub></td>
 <td align="right"><b>13,110</b></td>
 <td align="right">10,790</td>
@@ -187,22 +196,13 @@
 <td align="right">38</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/lesomnus"><img src="https://avatars.githubusercontent.com/u/10667035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesomnus"><b>Seunghyun Hwang</b></a><br><sub>&#64;lesomnus · 13 followers</sub></td>
 <td align="right"><b>12,983</b></td>
 <td align="right">9,484</td>
 <td align="right">2,448</td>
 <td align="right">95</td>
 <td align="right">904</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/developer0hye"><img src="https://avatars.githubusercontent.com/u/35001605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer0hye"><b>Yonghye Kwon</b></a><br><sub>&#64;developer0hye · 278 followers</sub></td>
-<td align="right"><b>12,942</b></td>
-<td align="right">8,754</td>
-<td align="right">2,619</td>
-<td align="right">20</td>
-<td align="right">1,491</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -1059,14 +1059,14 @@
 | 223 | [PleahMaCaka](https://github.com/pleahmacaka) <sub>&#64;pleahmacaka</sub> | **1,350** | 1,290 | 24 | 0 | 0 |
 | 224 | [Justin Yoo](https://github.com/justinyoo) <sub>&#64;justinyoo</sub> | **1,322** | 852 | 310 | 49 | 69 |
 | 225 | [Nabiev Azamat](https://github.com/Ali747711) <sub>&#64;Ali747711</sub> | **1,320** | 1,228 | 43 | 0 | 0 |
-| 226 | [JaeSeong Oh](https://github.com/rojae) <sub>&#64;rojae</sub> | **1,284** | 1,100 | 169 | 0 | 4 |
-| 227 | [Homin Lee](https://github.com/suapapa) <sub>&#64;suapapa</sub> | **1,277** | 1,213 | 9 | 0 | 1 |
-| 228 | [AcrylicShrimp](https://github.com/AcrylicShrimp) <sub>&#64;AcrylicShrimp</sub> | **1,274** | 1,260 | 2 | 2 | 1 |
-| 229 | [Dean](https://github.com/YoonKeumJae) <sub>&#64;YoonKeumJae</sub> | **1,274** | 920 | 277 | 3 | 46 |
-| 230 | [insub](https://github.com/insub4067) <sub>&#64;insub4067</sub> | **1,266** | 1,198 | 62 | 0 | 0 |
-| 231 | [Tabber (인병윤)](https://github.com/ITlearning) <sub>&#64;ITlearning</sub> | **1,261** | 1,113 | 130 | 1 | 0 |
-| 232 | [JakeB-5](https://github.com/JakeB-5) <sub>&#64;JakeB-5</sub> | **1,251** | 928 | 106 | 57 | 80 |
-| 233 | [Lee JaeHyun](https://github.com/IndieGameMaker) <sub>&#64;IndieGameMaker</sub> | **1,247** | 1,199 | 2 | 0 | 0 |
+| 226 | [Lee JaeHyun](https://github.com/IndieGameMaker) <sub>&#64;IndieGameMaker</sub> | **1,303** | 1,244 | 4 | 0 | 7 |
+| 227 | [JaeSeong Oh](https://github.com/rojae) <sub>&#64;rojae</sub> | **1,284** | 1,100 | 169 | 0 | 4 |
+| 228 | [Homin Lee](https://github.com/suapapa) <sub>&#64;suapapa</sub> | **1,277** | 1,213 | 9 | 0 | 1 |
+| 229 | [AcrylicShrimp](https://github.com/AcrylicShrimp) <sub>&#64;AcrylicShrimp</sub> | **1,274** | 1,260 | 2 | 2 | 1 |
+| 230 | [Dean](https://github.com/YoonKeumJae) <sub>&#64;YoonKeumJae</sub> | **1,274** | 920 | 277 | 3 | 46 |
+| 231 | [insub](https://github.com/insub4067) <sub>&#64;insub4067</sub> | **1,266** | 1,198 | 62 | 0 | 0 |
+| 232 | [Tabber (인병윤)](https://github.com/ITlearning) <sub>&#64;ITlearning</sub> | **1,261** | 1,113 | 130 | 1 | 0 |
+| 233 | [JakeB-5](https://github.com/JakeB-5) <sub>&#64;JakeB-5</sub> | **1,251** | 928 | 106 | 57 | 80 |
 | 234 | [Jay](https://github.com/kjaylee) <sub>&#64;kjaylee</sub> | **1,238** | 1,173 | 34 | 0 | 2 |
 | 235 | [Jinny You](https://github.com/tinyjin) <sub>&#64;tinyjin</sub> | **1,233** | 714 | 361 | 102 | 45 |
 | 236 | [Chanhee Lee](https://github.com/iamchanii) <sub>&#64;iamchanii</sub> | **1,224** | 607 | 569 | 25 | 18 |
