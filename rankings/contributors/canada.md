@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/lemire"><img src="https://avatars.githubusercontent.com/u/391987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemire"><b>Daniel Lemire</b></a><br><sub>&#64;lemire · 8,513 followers</sub></td>
+<td><a href="https://github.com/lemire"><img src="https://avatars.githubusercontent.com/u/391987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemire"><b>Daniel Lemire</b></a><br><sub>&#64;lemire · 8,514 followers</sub></td>
 <td align="right"><b>4,281</b></td>
 <td align="right">3,204</td>
 <td align="right">816</td>
@@ -828,8 +828,8 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/hpssjellis"><img src="https://avatars.githubusercontent.com/u/5605614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hpssjellis"><b>Jeremy Ellis</b></a><br><sub>&#64;hpssjellis · 302 followers</sub></td>
-<td align="right"><b>4,152</b></td>
-<td align="right">4,095</td>
+<td align="right"><b>4,133</b></td>
+<td align="right">4,077</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">4</td>
@@ -1178,14 +1178,14 @@
 | 334 | [Dan Kelley](https://github.com/dankelley) <sub>&#64;dankelley</sub> | **1,010** | 900 | 0 | 2 | 107 |
 | 335 | [Jean-David Moisan](https://github.com/Apostolique) <sub>&#64;Apostolique</sub> | **1,000** | 973 | 3 | 0 | 15 |
 | 336 | [Charlie Drage](https://github.com/cdrage) <sub>&#64;cdrage</sub> | **991** | 227 | 155 | 311 | 273 |
-| 337 | [Ariel Rokem](https://github.com/arokem) <sub>&#64;arokem</sub> | **978** | 693 | 132 | 82 | 44 |
-| 338 | [Roman Gonzalez](https://github.com/roman) <sub>&#64;roman</sub> | **971** | 948 | 6 | 2 | 1 |
-| 339 | [Justin Martin](https://github.com/TheFrozenFire) <sub>&#64;TheFrozenFire</sub> | **971** | 833 | 20 | 1 | 88 |
-| 340 | [Dustin Lang](https://github.com/dstndstn) <sub>&#64;dstndstn</sub> | **970** | 917 | 30 | 4 | 13 |
-| 341 | [Riley Shaw](https://github.com/rileyjshaw) <sub>&#64;rileyjshaw</sub> | **961** | 936 | 8 | 0 | 2 |
-| 342 | [Chaser Huang](https://github.com/chaserhkj) <sub>&#64;chaserhkj</sub> | **951** | 866 | 26 | 0 | 35 |
-| 343 | [Dheepak Krishnamurthy](https://github.com/kdheepak) <sub>&#64;kdheepak</sub> | **949** | 818 | 74 | 25 | 15 |
-| 344 | [William Ashley](https://github.com/WilliamAshley2019) <sub>&#64;WilliamAshley2019</sub> | **948** | 864 | 0 | 0 | 0 |
+| 337 | [Roman Gonzalez](https://github.com/roman) <sub>&#64;roman</sub> | **971** | 948 | 6 | 2 | 1 |
+| 338 | [Justin Martin](https://github.com/TheFrozenFire) <sub>&#64;TheFrozenFire</sub> | **971** | 833 | 20 | 1 | 88 |
+| 339 | [Dustin Lang](https://github.com/dstndstn) <sub>&#64;dstndstn</sub> | **970** | 917 | 30 | 4 | 13 |
+| 340 | [Riley Shaw](https://github.com/rileyjshaw) <sub>&#64;rileyjshaw</sub> | **961** | 936 | 8 | 0 | 2 |
+| 341 | [Chaser Huang](https://github.com/chaserhkj) <sub>&#64;chaserhkj</sub> | **951** | 866 | 26 | 0 | 35 |
+| 342 | [Dheepak Krishnamurthy](https://github.com/kdheepak) <sub>&#64;kdheepak</sub> | **949** | 818 | 74 | 25 | 15 |
+| 343 | [William Ashley](https://github.com/WilliamAshley2019) <sub>&#64;WilliamAshley2019</sub> | **948** | 864 | 0 | 0 | 0 |
+| 344 | [Ariel Rokem](https://github.com/arokem) <sub>&#64;arokem</sub> | **948** | 667 | 129 | 86 | 40 |
 | 345 | [David Guida](https://github.com/mizrael) <sub>&#64;mizrael</sub> | **946** | 773 | 152 | 3 | 12 |
 | 346 | [Nicholas Morey](https://github.com/morey-tech) <sub>&#64;morey-tech</sub> | **937** | 769 | 61 | 12 | 87 |
 | 347 | [Kyle Geske](https://github.com/stungeye) <sub>&#64;stungeye</sub> | **936** | 890 | 5 | 0 | 15 |

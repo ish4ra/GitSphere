@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AF.json">JSON</a>
 
 </div>
 
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/SarwarEbrahimi01"><img src="https://avatars.githubusercontent.com/u/202443636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SarwarEbrahimi01"><b>Sarwar Ebrahimi</b></a><br><sub>&#64;SarwarEbrahimi01</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">33</td>
 <td><sub>Kabul , Afghanistan</sub></td>
 </tr>
@@ -136,16 +136,16 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/ab-noori"><img src="https://avatars.githubusercontent.com/u/111179533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ab-noori"><b>Abdulali Noori</b></a><br><sub>&#64;ab-noori</sub></td>
+<td><a href="https://github.com/MashalSarwari"><img src="https://avatars.githubusercontent.com/u/132499040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MashalSarwari"><b>Mohammad Mashal Sarwari</b></a><br><sub>&#64;MashalSarwari</sub></td>
 <td align="right"><b>143</b></td>
-<td align="right">70</td>
+<td align="right">2</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/MashalSarwari"><img src="https://avatars.githubusercontent.com/u/132499040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MashalSarwari"><b>Mohammad Mashal Sarwari</b></a><br><sub>&#64;MashalSarwari</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">2</td>
+<td><a href="https://github.com/ab-noori"><img src="https://avatars.githubusercontent.com/u/111179533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ab-noori"><b>Abdulali Noori</b></a><br><sub>&#64;ab-noori</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">70</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
@@ -1639,16 +1639,16 @@
 | 981 | [KingGZX](https://github.com/KingGZX) <sub>&#64;KingGZX</sub> | **3** | 17 | <sub>Afghanistan</sub> |
 | 982 | [zmaryalaiali](https://github.com/zmaryalaiali) <sub>&#64;zmaryalaiali</sub> | **3** | 16 | <sub>kandahar , Afghanistan</sub> |
 | 983 | [Abdullah Rahimee](https://github.com/abdullahrahimee) <sub>&#64;abdullahrahimee</sub> | **3** | 15 | <sub>Afghanistan</sub> |
-| 984 | [M. Jalal Ahmadi](https://github.com/jalal1379) <sub>&#64;jalal1379</sub> | **3** | 15 | <sub>Kabul Afghanistan</sub> |
-| 985 | [Shakila Mohammadi](https://github.com/shakila2022) <sub>&#64;shakila2022</sub> | **3** | 15 | <sub>Kabul Afghanistan</sub> |
-| 986 | [Abulfazl Amiri](https://github.com/abulfazl-amiri) <sub>&#64;abulfazl-amiri</sub> | **3** | 14 | <sub>Afghanistan</sub> |
-| 987 | [Sayed Ashraf Arefi](https://github.com/Arefi123) <sub>&#64;Arefi123</sub> | **3** | 14 | <sub>Herat, Afghanistan</sub> |
-| 988 | [Mohammad Hasham Hashimi](https://github.com/Mohammad-Hasham) <sub>&#64;Mohammad-Hasham</sub> | **3** | 14 | <sub>Afghanistan</sub> |
-| 989 | [Shamsullah Fayzi](https://github.com/shamsullahfayzi) <sub>&#64;shamsullahfayzi</sub> | **3** | 14 | <sub>Kabul , Afghanistan</sub> |
-| 990 | [Mohammad Yasir Sahibzada](https://github.com/2020Yasir-Sahibzada) <sub>&#64;2020Yasir-Sahibzada</sub> | **3** | 13 | <sub>Kabul</sub> |
-| 991 | [Abdullah Hussaini](https://github.com/abdullah-2019) <sub>&#64;abdullah-2019</sub> | **3** | 13 | <sub>kabul afghanistan</sub> |
-| 992 | [Ahmad Sina Saeedi](https://github.com/AhmadSinaSaeedi) <sub>&#64;AhmadSinaSaeedi</sub> | **3** | 13 | <sub>Afghanistan, Herat</sub> |
-| 993 | [ZoRa Tech](https://github.com/zoratech64) <sub>&#64;zoratech64</sub> | **3** | 13 | <sub>Herat, Afghanistan</sub> |
+| 984 | [Ahmad Sina Saeedi](https://github.com/AhmadSinaSaeedi) <sub>&#64;AhmadSinaSaeedi</sub> | **3** | 15 | <sub>Afghanistan, Herat</sub> |
+| 985 | [M. Jalal Ahmadi](https://github.com/jalal1379) <sub>&#64;jalal1379</sub> | **3** | 15 | <sub>Kabul Afghanistan</sub> |
+| 986 | [Shakila Mohammadi](https://github.com/shakila2022) <sub>&#64;shakila2022</sub> | **3** | 15 | <sub>Kabul Afghanistan</sub> |
+| 987 | [ZoRa Tech](https://github.com/zoratech64) <sub>&#64;zoratech64</sub> | **3** | 15 | <sub>Herat, Afghanistan</sub> |
+| 988 | [Abulfazl Amiri](https://github.com/abulfazl-amiri) <sub>&#64;abulfazl-amiri</sub> | **3** | 14 | <sub>Afghanistan</sub> |
+| 989 | [Sayed Ashraf Arefi](https://github.com/Arefi123) <sub>&#64;Arefi123</sub> | **3** | 14 | <sub>Herat, Afghanistan</sub> |
+| 990 | [Mohammad Hasham Hashimi](https://github.com/Mohammad-Hasham) <sub>&#64;Mohammad-Hasham</sub> | **3** | 14 | <sub>Afghanistan</sub> |
+| 991 | [Shamsullah Fayzi](https://github.com/shamsullahfayzi) <sub>&#64;shamsullahfayzi</sub> | **3** | 14 | <sub>Kabul , Afghanistan</sub> |
+| 992 | [Mohammad Yasir Sahibzada](https://github.com/2020Yasir-Sahibzada) <sub>&#64;2020Yasir-Sahibzada</sub> | **3** | 13 | <sub>Kabul</sub> |
+| 993 | [Abdullah Hussaini](https://github.com/abdullah-2019) <sub>&#64;abdullah-2019</sub> | **3** | 13 | <sub>kabul afghanistan</sub> |
 | 994 | [Haroon Naib Khail](https://github.com/haroon-khan786) <sub>&#64;haroon-khan786</sub> | **3** | 12 | <sub>Kabul, Afghanistan</sub> |
 | 995 | [Ahmad Khalid Safi](https://github.com/khalidsafi-cmd) <sub>&#64;khalidsafi-cmd</sub> | **3** | 12 | <sub>Kabul, Afghanistan</sub> |
 | 996 | [мя wafi](https://github.com/mr-wafi) <sub>&#64;mr-wafi</sub> | **3** | 12 | <sub>Afghanistan</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,087 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 78 of 171 in round 1.
+- **Location discovery:** term 81 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

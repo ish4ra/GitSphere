@@ -305,6 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/dansiegel"><img src="https://avatars.githubusercontent.com/u/3860573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dansiegel"><b>Dan Siegel</b></a><br><sub>&#64;dansiegel · 514 followers</sub></td>
+<td align="right"><b>846</b></td>
+<td align="right">638</td>
+<td align="right">136</td>
+<td align="right">11</td>
+<td align="right">55</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/esdrasclth"><img src="https://avatars.githubusercontent.com/u/40879225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esdrasclth"><b>Esdras Clother</b></a><br><sub>&#64;esdrasclth · 17 followers</sub></td>
 <td align="right"><b>823</b></td>
 <td align="right">808</td>
@@ -313,22 +322,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/JoseAFlores777"><img src="https://avatars.githubusercontent.com/u/65737946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoseAFlores777"><b>José Izaguirre</b></a><br><sub>&#64;JoseAFlores777 · 11 followers</sub></td>
 <td align="right"><b>823</b></td>
 <td align="right">785</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">15</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/dansiegel"><img src="https://avatars.githubusercontent.com/u/3860573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dansiegel"><b>Dan Siegel</b></a><br><sub>&#64;dansiegel · 514 followers</sub></td>
-<td align="right"><b>804</b></td>
-<td align="right">604</td>
-<td align="right">128</td>
-<td align="right">11</td>
-<td align="right">55</td>
 </tr>
 <tr>
 <td align="right">35</td>

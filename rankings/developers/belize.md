@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/Dmartinbz"><img src="https://avatars.githubusercontent.com/u/70300963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dmartinbz"><b>Devan Martinez</b></a><br><sub>&#64;Dmartinbz</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Belize City</sub></td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TG.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/kpidiba"><img src="https://avatars.githubusercontent.com/u/61798569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpidiba"><b>KaizenCoder</b></a><br><sub>&#64;kpidiba</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">55</td>
 <td><sub>Lomé-Togo</sub></td>
 </tr>
@@ -1151,14 +1151,14 @@
 | 501 | [Kodjo Gilles GNAMAVO](https://github.com/w4lk17) <sub>&#64;w4lk17</sub> | **2** | 9 | <sub>lomé, togo</sub> |
 | 502 | [yakoubou](https://github.com/yazeyna) <sub>&#64;yazeyna</sub> | **2** | 9 | <sub>Sokode-TOGO</sub> |
 | 503 | [Wona York Jean-Fabre](https://github.com/Yorkay11) <sub>&#64;Yorkay11</sub> | **2** | 9 | <sub>Lomé</sub> |
-| 504 | [Darealnorbert](https://github.com/Darealnorbert) <sub>&#64;Darealnorbert</sub> | **2** | 8 | <sub>Togo</sub> |
-| 505 | [KUEVI Ekoué Adelin](https://github.com/djehuti2023) <sub>&#64;djehuti2023</sub> | **2** | 8 | <sub>LOME / TOGO</sub> |
-| 506 | [Gildas29-tech](https://github.com/Gildas29-tech) <sub>&#64;Gildas29-tech</sub> | **2** | 8 | <sub>Lomé, Togo</sub> |
-| 507 | [Jonathan Premier](https://github.com/jonaarthur-12) <sub>&#64;jonaarthur-12</sub> | **2** | 8 | <sub>Vakpossito, Lomé-TOGO</sub> |
-| 508 | [Robert Kokou AZIAKESSE](https://github.com/SpeedBoy1) <sub>&#64;SpeedBoy1</sub> | **2** | 8 | <sub>Togo</sub> |
-| 509 | [Adevou Fera EKPEH](https://github.com/zoomwebstudio) <sub>&#64;zoomwebstudio</sub> | **2** | 8 | <sub>Lomé, Togo</sub> |
-| 510 | [Afi Aimée Azianti](https://github.com/aime-azianti) <sub>&#64;aime-azianti</sub> | **2** | 7 | <sub>Lomé-Togo</sub> |
-| 511 | [Gild&#95;13](https://github.com/BonaventureGildas) <sub>&#64;BonaventureGildas</sub> | **2** | 7 | <sub>Togo</sub> |
+| 504 | [Gild&#95;13](https://github.com/BonaventureGildas) <sub>&#64;BonaventureGildas</sub> | **2** | 8 | <sub>Togo</sub> |
+| 505 | [Darealnorbert](https://github.com/Darealnorbert) <sub>&#64;Darealnorbert</sub> | **2** | 8 | <sub>Togo</sub> |
+| 506 | [KUEVI Ekoué Adelin](https://github.com/djehuti2023) <sub>&#64;djehuti2023</sub> | **2** | 8 | <sub>LOME / TOGO</sub> |
+| 507 | [Gildas29-tech](https://github.com/Gildas29-tech) <sub>&#64;Gildas29-tech</sub> | **2** | 8 | <sub>Lomé, Togo</sub> |
+| 508 | [Jonathan Premier](https://github.com/jonaarthur-12) <sub>&#64;jonaarthur-12</sub> | **2** | 8 | <sub>Vakpossito, Lomé-TOGO</sub> |
+| 509 | [Robert Kokou AZIAKESSE](https://github.com/SpeedBoy1) <sub>&#64;SpeedBoy1</sub> | **2** | 8 | <sub>Togo</sub> |
+| 510 | [Adevou Fera EKPEH](https://github.com/zoomwebstudio) <sub>&#64;zoomwebstudio</sub> | **2** | 8 | <sub>Lomé, Togo</sub> |
+| 511 | [Afi Aimée Azianti](https://github.com/aime-azianti) <sub>&#64;aime-azianti</sub> | **2** | 7 | <sub>Lomé-Togo</sub> |
 | 512 | [Eric Dodji](https://github.com/ericlight) <sub>&#64;ericlight</sub> | **2** | 7 | <sub>Lomé</sub> |
 | 513 | [Time Tempest](https://github.com/gUlrichTJ) <sub>&#64;gUlrichTJ</sub> | **2** | 7 | <sub>Togo</sub> |
 | 514 | [Saramba Yohann YAWO](https://github.com/Sokka04) <sub>&#64;Sokka04</sub> | **2** | 7 | <sub>Lome, Togo</sub> |

@@ -599,128 +599,128 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/codeitlikemiley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeitlikemiley/DSA"><b>codeitlikemiley/DSA</b></a><br><sub>Free Premium Books For Learning Data Structure and Algorithm</sub></td>
-<td align="right"><b>438</b></td>
+<td align="right"><b>440</b></td>
 <td align="right">220</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/Gloriagroup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gloriagroup/prometheus-prompts"><b>Gloriagroup/prometheus-prompts</b></a><br><sub>Prometheus Prompts; structured prompt library for AI workflows; versioned templates, variable substitution and reusable…</sub></td>
+<td align="right"><b>440</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/jimenezlaura9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jimenezlaura9/softube-tube-tech-cl-1b-mk-ii"><b>jimenezlaura9/softube-tube-tech-cl-1b-mk-ii</b></a><br><sub>For mixing engineers, Softube Tube-Tech CL 1B Mk II is the Windows plugin that emulates the classic optical compressor…</sub></td>
+<td align="right"><b>437</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/queryapistone58.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/queryapistone58/cherry-audio-quadra"><b>queryapistone58/cherry-audio-quadra</b></a><br><sub>For synth collectors and sound designers, Cherry Audio Quadra is the Windows plugin that recreates the ARP Quadra polys…</sub></td>
+<td align="right"><b>437</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/Johngoel2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johngoel2000/ragas"><b>Johngoel2000/ragas</b></a><br><sub>Ragas is an evaluation framework for LLM applications that scores retrieval and generation quality against test dataset…</sub></td>
+<td align="right"><b>434</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/brooksnnamdi5029.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brooksnnamdi5029/softube-sds-drum-suite"><b>brooksnnamdi5029/softube-sds-drum-suite</b></a><br><sub>Softube&#39;s SDS Drum Suite collects the company&#39;s drum synthesis and sample tools for Windows producers, with dedicated k…</sub></td>
+<td align="right"><b>432</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/Jisheikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jisheikh/waves-v-eq-4"><b>Jisheikh/waves-v-eq-4</b></a><br><sub>For mix engineers, Waves V EQ 4 is the Windows plugin that models classic analog equalizer curves for tone shaping.</sub></td>
+<td align="right"><b>432</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/geeofree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geeofree/kalendaryo"><b>geeofree/kalendaryo</b></a><br><sub>An unopinionated React date component :atom&#95;symbol: + :date:fns</sub></td>
 <td align="right"><b>425</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Alexis12119.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexis12119/nvim-config"><b>Alexis12119/nvim-config</b></a><br><sub>Perfect for developers seeking a single, unified environment for web development, backend systems, mobile apps, and com…</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">35</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">92</td>
 <td><img src="https://github.com/nedpals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nedpals/supabase-go"><b>nedpals/supabase-go</b></a><br><sub>Unofficial Supabase client library for Go.</sub></td>
 <td align="right"><b>418</b></td>
 <td align="right">74</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">93</td>
 <td><img src="https://github.com/AeolusUX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AeolusUX/R36S-DTB"><b>AeolusUX/R36S-DTB</b></a><br><sub>RetroBox Console / Game Station / Game Console R33S/R35S/R36S/PowKiddy RGB20S with Functional Function (FN) Button</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">85</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">94</td>
 <td><img src="https://github.com/AlizerUncaged.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlizerUncaged/desktop-waifu"><b>AlizerUncaged/desktop-waifu</b></a><br><sub>Desktop Waifu!</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Sterling-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sterling-Technologies/eden"><b>Sterling-Technologies/eden</b></a><br><sub>Eden PHP library</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">98</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">96</td>
 <td><img src="https://github.com/kennyfrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kennyfrc/cami.js"><b>kennyfrc/cami.js</b></a><br><sub>Cami.js is a simple yet powerful toolkit for interactive islands in web applications. No build step required.</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">97</td>
 <td><img src="https://github.com/ivanceras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanceras/diwata"><b>ivanceras/diwata</b></a> <sub>archived</sub><br><sub>A user-friendly database interface</sub></td>
 <td align="right"><b>394</b></td>
 <td align="right">12</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Annarivera34.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Annarivera34/strezov-sampling-thunder-ensemble-brass"><b>Annarivera34/strezov-sampling-thunder-ensemble-brass</b></a><br><sub>Strezov Sampling Thunder Ensemble Brass; cinematic brass ensemble library for the Windows desktop; layered low brass se…</sub></td>
 <td align="right"><b>394</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">99</td>
 <td><img src="https://github.com/martinjohn08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinjohn08/adobe-photoshop-elements-2026"><b>martinjohn08/adobe-photoshop-elements-2026</b></a><br><sub>Adobe Photoshop Elements 2026 is consumer photo editing software that organizes, retouches, and shares images from a si…</sub></td>
 <td align="right"><b>394</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">100</td>
 <td><img src="https://github.com/AnimMouse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnimMouse/ffmpeg-autobuild"><b>AnimMouse/ffmpeg-autobuild</b></a><br><sub>Automated nonfree builds of FFmpeg for Windows using GitHub Actions</sub></td>
 <td align="right"><b>386</b></td>
 <td align="right">27</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/warengonzaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warengonzaga/css-text-portrait-builder"><b>warengonzaga/css-text-portrait-builder</b></a><br><sub>A popular pure CSS text portrait builder for your loved ones. 🥰</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">79</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/goldcoders-corp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldcoders-corp/vuetified"><b>goldcoders-corp/vuetified</b></a><br><sub>Laravel Starter App Using Vue ,Vuetify, and InertiaJS.</sub></td>
-<td align="right"><b>373</b></td>
-<td align="right">80</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/icedman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icedman/dash2dock-lite"><b>icedman/dash2dock-lite</b></a><br><sub>A minimal and animated implementation of dash to dock</sub></td>
-<td align="right"><b>373</b></td>
-<td align="right">79</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/mamertofabian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamertofabian/mcp-everything-search"><b>mamertofabian/mcp-everything-search</b></a></td>
-<td align="right"><b>373</b></td>
-<td align="right">42</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/gambitph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gambitph/Titan-Framework"><b>gambitph/Titan-Framework</b></a><br><sub>The easiest to use WordPress option framework.</sub></td>
-<td align="right"><b>371</b></td>
-<td align="right">127</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/macalinao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macalinao/ghfollowers"><b>macalinao/ghfollowers</b></a><br><sub>:octocat: Get GitHub followers.</sub></td>
-<td align="right"><b>370</b></td>
-<td align="right">11</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,26 +728,26 @@
 ## 🧩 By language
 
 <details>
-<summary><b>25 languages</b> — led by JavaScript (18 repositories)</summary>
+<summary><b>25 languages</b> — led by JavaScript (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 18 | ████████ | 21k | #8 <a href="https://github.com/mikeric/rivets">mikeric/rivets</a> |
-| TypeScript | 14 | ██████▎ | 12k | #14 <a href="https://github.com/lodev09/react-native-true-sheet">lodev09/react-native-true-sheet</a> |
-| No language detected | 10 | ████▌ | 18k | #1 <a href="https://github.com/audreyfeldroy/favicon-cheat-sheet">audreyfeldroy/favicon-cheat-sheet</a> |
-| PHP | 10 | ████▌ | 11k | #3 <a href="https://github.com/yajra/laravel-datatables">yajra/laravel-datatables</a> |
-| Rust | 9 | ████ | 14k | #5 <a href="https://github.com/ivanceras/svgbob">ivanceras/svgbob</a> |
-| Python | 5 | ██▎ | 7.2k | #4 <a href="https://github.com/audreyfeldroy/cookiecutter-pypackage">audreyfeldroy/cookiecutter-pypackage</a> |
-| C# | 4 | █▊ | 2.1k | #64 <a href="https://github.com/accntech/shad-ui">accntech/shad-ui</a> |
-| HTML | 3 | █▍ | 3.4k | #17 <a href="https://github.com/AeolusUX/ArkOS-R3XS">AeolusUX/ArkOS-R3XS</a> |
-| CSS | 3 | █▍ | 3.1k | #23 <a href="https://github.com/kleo/evilportals">kleo/evilportals</a> |
-| C | 3 | █▍ | 2.5k | #26 <a href="https://github.com/Lameguy64/PSn00bSDK">Lameguy64/PSn00bSDK</a> |
-| Jupyter Notebook | 2 | ▉ | 6.5k | #2 <a href="https://github.com/pageman/sutskever-30-implementations">pageman/sutskever-30-implementations</a> |
-| Lua | 2 | ▉ | 3.1k | #10 <a href="https://github.com/eromatiya/the-glorious-dotfiles">eromatiya/the-glorious-dotfiles</a> |
-| C++ | 2 | ▉ | 1.7k | #27 <a href="https://github.com/smoochiee/Bluetooth-jammer-esp32">smoochiee/Bluetooth-jammer-esp32</a> |
-| Java | 2 | ▉ | 1.6k | #29 <a href="https://github.com/adonespitogo/AdoBot">adonespitogo/AdoBot</a> |
-| Go | 2 | ▉ | 1.2k | #40 <a href="https://github.com/angelofallars/htmx-go">angelofallars/htmx-go</a> |
-| Ruby | 2 | ▉ | 1.1k | #63 <a href="https://github.com/kbparagua/paloma">kbparagua/paloma</a> |
+| JavaScript | 15 | ████████ | 19k | #8 <a href="https://github.com/mikeric/rivets">mikeric/rivets</a> |
+| Rust | 15 | ████████ | 16k | #5 <a href="https://github.com/ivanceras/svgbob">ivanceras/svgbob</a> |
+| TypeScript | 14 | ███████▌ | 12k | #14 <a href="https://github.com/lodev09/react-native-true-sheet">lodev09/react-native-true-sheet</a> |
+| No language detected | 10 | █████▍ | 18k | #1 <a href="https://github.com/audreyfeldroy/favicon-cheat-sheet">audreyfeldroy/favicon-cheat-sheet</a> |
+| PHP | 8 | ████▎ | 10k | #3 <a href="https://github.com/yajra/laravel-datatables">yajra/laravel-datatables</a> |
+| Python | 4 | ██▏ | 6.9k | #4 <a href="https://github.com/audreyfeldroy/cookiecutter-pypackage">audreyfeldroy/cookiecutter-pypackage</a> |
+| C# | 4 | ██▏ | 2.1k | #64 <a href="https://github.com/accntech/shad-ui">accntech/shad-ui</a> |
+| HTML | 3 | █▋ | 3.4k | #17 <a href="https://github.com/AeolusUX/ArkOS-R3XS">AeolusUX/ArkOS-R3XS</a> |
+| CSS | 3 | █▋ | 3.1k | #23 <a href="https://github.com/kleo/evilportals">kleo/evilportals</a> |
+| C | 3 | █▋ | 2.5k | #26 <a href="https://github.com/Lameguy64/PSn00bSDK">Lameguy64/PSn00bSDK</a> |
+| Jupyter Notebook | 2 | █▏ | 6.5k | #2 <a href="https://github.com/pageman/sutskever-30-implementations">pageman/sutskever-30-implementations</a> |
+| Lua | 2 | █▏ | 3.1k | #10 <a href="https://github.com/eromatiya/the-glorious-dotfiles">eromatiya/the-glorious-dotfiles</a> |
+| C++ | 2 | █▏ | 1.7k | #27 <a href="https://github.com/smoochiee/Bluetooth-jammer-esp32">smoochiee/Bluetooth-jammer-esp32</a> |
+| Java | 2 | █▏ | 1.6k | #29 <a href="https://github.com/adonespitogo/AdoBot">adonespitogo/AdoBot</a> |
+| Go | 2 | █▏ | 1.2k | #40 <a href="https://github.com/angelofallars/htmx-go">angelofallars/htmx-go</a> |
+| Ruby | 2 | █▏ | 1.1k | #63 <a href="https://github.com/kbparagua/paloma">kbparagua/paloma</a> |
 | Kotlin | 1 | ▌ | 2.4k | #12 <a href="https://github.com/tyron12233/CodeAssist">tyron12233/CodeAssist</a> |
 | Astro | 1 | ▌ | 1.5k | #18 <a href="https://github.com/bryllim/workout-guide">bryllim/workout-guide</a> |
 | Vue | 1 | ▌ | 1.1k | #30 <a href="https://github.com/markterence/discord-quest-completer">markterence/discord-quest-completer</a> |
@@ -765,7 +765,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 370 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 386 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

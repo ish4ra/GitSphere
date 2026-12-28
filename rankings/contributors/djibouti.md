@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/dayib77"><img src="https://avatars.githubusercontent.com/u/50323375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dayib77"><b>Dayib Osman</b></a><br><sub>&#64;dayib77 · 1 followers</sub></td>
+<td><a href="https://github.com/dayib77"><img src="https://avatars.githubusercontent.com/u/50323375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dayib77"><b>Dayib Osman</b></a><br><sub>&#64;dayib77 · 2 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">68</td>
 <td align="right">0</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/bassim18ramad"><img src="https://avatars.githubusercontent.com/u/85810945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bassim18ramad"><b>BassimRH</b></a><br><sub>&#64;bassim18ramad · 37 followers</sub></td>
+<td><a href="https://github.com/bassim18ramad"><img src="https://avatars.githubusercontent.com/u/85810945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bassim18ramad"><b>BassimRH</b></a><br><sub>&#64;bassim18ramad · 32 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
 <td align="right">1</td>

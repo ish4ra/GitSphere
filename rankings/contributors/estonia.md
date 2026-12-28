@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/angryziber"><img src="https://avatars.githubusercontent.com/u/882016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angryziber"><b>Anton Keks</b></a><br><sub>&#64;angryziber · 648 followers</sub></td>
+<td><a href="https://github.com/angryziber"><img src="https://avatars.githubusercontent.com/u/882016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angryziber"><b>Anton Keks</b></a><br><sub>&#64;angryziber · 649 followers</sub></td>
 <td align="right"><b>2,252</b></td>
 <td align="right">2,219</td>
 <td align="right">0</td>
@@ -1052,9 +1052,9 @@
 | 216 | [Braffolk](https://github.com/Braffolk) <sub>&#64;Braffolk</sub> | **380** | 357 | 13 | 0 | 4 |
 | 217 | [Samuel Eiche](https://github.com/samueleiche) <sub>&#64;samueleiche</sub> | **379** | 362 | 7 | 5 | 4 |
 | 218 | [Felipe Millan](https://github.com/felipemillan) <sub>&#64;felipemillan</sub> | **373** | 350 | 13 | 0 | 1 |
-| 219 | [Denys Smirnov](https://github.com/dennwc) <sub>&#64;dennwc</sub> | **372** | 132 | 112 | 119 | 0 |
-| 220 | [Maksims](https://github.com/maksmas) <sub>&#64;maksmas</sub> | **371** | 343 | 19 | 1 | 4 |
-| 221 | [Martti Raavel](https://github.com/mrtrvl) <sub>&#64;mrtrvl</sub> | **367** | 309 | 29 | 0 | 24 |
+| 219 | [Maksims](https://github.com/maksmas) <sub>&#64;maksmas</sub> | **371** | 343 | 19 | 1 | 4 |
+| 220 | [Martti Raavel](https://github.com/mrtrvl) <sub>&#64;mrtrvl</sub> | **367** | 309 | 29 | 0 | 24 |
+| 221 | [Denys Smirnov](https://github.com/dennwc) <sub>&#64;dennwc</sub> | **365** | 131 | 110 | 115 | 0 |
 | 222 | [Ivan](https://github.com/KRAKENN8) <sub>&#64;KRAKENN8</sub> | **363** | 246 | 12 | 0 | 87 |
 | 223 | [Jaanus Sellin](https://github.com/sjaanus) <sub>&#64;sjaanus</sub> | **360** | 102 | 105 | 153 | 0 |
 | 224 | [Erik Uus](https://github.com/erikuus) <sub>&#64;erikuus</sub> | **355** | 346 | 2 | 1 | 1 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,319 of 2,026 discovered developers (707 awaiting measurement).
+- **Measured:** 1,319 of 2,029 discovered developers (710 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 38 of 142 in round 1.

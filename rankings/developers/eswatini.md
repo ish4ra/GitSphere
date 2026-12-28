@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>369</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;858 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>369</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;857 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
 
 </div>
 
@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Wandile-cyber"><img src="https://avatars.githubusercontent.com/u/71272656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wandile-cyber"><b>Wandile Ralph Dlamini</b></a><br><sub>&#64;Wandile-cyber</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">28</td>
-<td><sub>Mbabane, Swaziland</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/Dwaynemaster007"><img src="https://avatars.githubusercontent.com/u/174906480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dwaynemaster007"><b>Thubelihle Dlamini</b></a><br><sub>&#64;Dwaynemaster007</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">76</td>
 <td><sub>Eswatini</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/Wandile-cyber"><img src="https://avatars.githubusercontent.com/u/71272656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wandile-cyber"><b>Wandile Ralph Dlamini</b></a><br><sub>&#64;Wandile-cyber</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">28</td>
+<td><sub>Mbabane, Swaziland</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>

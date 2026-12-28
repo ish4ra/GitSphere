@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/pjdurden"><img src="https://avatars.githubusercontent.com/u/48603194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjdurden"><b>Prajjwal Chittori</b></a><br><sub>&#64;pjdurden · 149 followers</sub></td>
+<td><a href="https://github.com/pjdurden"><img src="https://avatars.githubusercontent.com/u/48603194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjdurden"><b>Prajjwal Chittori</b></a><br><sub>&#64;pjdurden · 151 followers</sub></td>
 <td align="right"><b>2,332</b></td>
 <td align="right">1,679</td>
 <td align="right">329</td>
@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/renannery"><img src="https://avatars.githubusercontent.com/u/5533431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renannery"><b>Nery</b></a><br><sub>&#64;renannery · 17 followers</sub></td>
+<td><a href="https://github.com/renannery"><img src="https://avatars.githubusercontent.com/u/5533431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renannery"><b>Nery</b></a><br><sub>&#64;renannery · 16 followers</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">349</td>
 <td align="right">34</td>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/lhermoso"><img src="https://avatars.githubusercontent.com/u/99146184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lhermoso"><b>Leo Hermoso</b></a><br><sub>&#64;lhermoso · 56 followers</sub></td>
+<td><a href="https://github.com/lhermoso"><img src="https://avatars.githubusercontent.com/u/99146184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lhermoso"><b>Leo Hermoso</b></a><br><sub>&#64;lhermoso · 55 followers</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">83</td>
 <td align="right">17</td>

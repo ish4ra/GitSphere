@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KW.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/NYAN-x-CAT"><img src="https://avatars.githubusercontent.com/u/32758426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NYAN-x-CAT"><b>NYAN CAT</b></a><br><sub>&#64;NYAN-x-CAT</sub></td>
-<td align="right"><b>3,193</b></td>
+<td align="right"><b>3,194</b></td>
 <td align="right">33</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/dmakwt"><img src="https://avatars.githubusercontent.com/u/24327781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmakwt"><b>Dhari</b></a><br><sub>&#64;dmakwt</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">126</td>
 <td><sub>Kuwait</sub></td>
 </tr>

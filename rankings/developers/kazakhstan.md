@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/0xAX"><img src="https://avatars.githubusercontent.com/u/2699235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xAX"><b>Alex Kuleshov</b></a><br><sub>&#64;0xAX</sub></td>
-<td align="right"><b>3,816</b></td>
+<td align="right"><b>3,817</b></td>
 <td align="right">37</td>
 <td><sub>Kazakhstan, Astana</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ykmnkmi"><img src="https://avatars.githubusercontent.com/u/53435297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ykmnkmi"><b>Olzhas Suleimen</b></a><br><sub>&#64;ykmnkmi</sub></td>
-<td align="right"><b>432</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">97</td>
 <td><sub>Kazakhstan, Almaty</sub></td>
 </tr>
@@ -325,24 +325,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/vasyapym"><img src="https://avatars.githubusercontent.com/u/76589061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasyapym"><b>Vasily Argounov</b></a><br><sub>&#64;vasyapym</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">23</td>
+<td><sub>Almaty, Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/ws-jm"><img src="https://avatars.githubusercontent.com/u/117026294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ws-jm"><b>wb-jm</b></a><br><sub>&#64;ws-jm</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">33</td>
 <td><sub>Kostanay, Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/uroboros-st36"><img src="https://avatars.githubusercontent.com/u/230621597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uroboros-st36"><b>Serjik Akhmetov</b></a><br><sub>&#64;uroboros-st36</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">25</td>
 <td><sub>Poperechnoye, Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/vasyapym"><img src="https://avatars.githubusercontent.com/u/76589061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasyapym"><b>Vasily Argounov</b></a><br><sub>&#64;vasyapym</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">21</td>
-<td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1670,7 +1670,7 @@
 | Astana | 180 | ████▉ | #5 <a href="https://github.com/mikonyaa">&#64;mikonyaa</a> |
 | Nur-Sultan | 8 | ▎ | #89 <a href="https://github.com/justadlet">&#64;justadlet</a> |
 | Karaganda | 8 | ▎ | #98 <a href="https://github.com/khssnv">&#64;khssnv</a> |
-| Kostanay | 5 | ▏ | #44 <a href="https://github.com/ws-jm">&#64;ws-jm</a> |
+| Kostanay | 5 | ▏ | #45 <a href="https://github.com/ws-jm">&#64;ws-jm</a> |
 | Shymkent | 4 | ▏ | #56 <a href="https://github.com/Skobeltsyn">&#64;Skobeltsyn</a> |
 | Atyrau | 4 | ▏ | #58 <a href="https://github.com/Rocknrostov">&#64;Rocknrostov</a> |
 | Kazakhstan Astana | 4 | ▏ | #319 <a href="https://github.com/maratbekovaidar">&#64;maratbekovaidar</a> |

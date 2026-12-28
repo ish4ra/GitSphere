@@ -783,9 +783,9 @@
 | 149 | [Sergios Karagiannakos](https://github.com/SergiosKar) <sub>&#64;SergiosKar</sub> | **154** | 43 | <sub>Athens, Greece</sub> |
 | 150 | [Hlöðver Sigurðsson](https://github.com/hlolli) <sub>&#64;hlolli</sub> | **152** | 160 | <sub>Athens Greece</sub> |
 | 151 | [Panagiotis Vryonis](https://github.com/vrypan) <sub>&#64;vrypan</sub> | **151** | 113 | <sub>Athens, Greece</sub> |
-| 152 | [Nick Palladinos](https://github.com/palladin) <sub>&#64;palladin</sub> | **149** | 47 | <sub>Greece</sub> |
-| 153 | [Alchemy](https://github.com/AlchemyTweaks) <sub>&#64;AlchemyTweaks</sub> | **147** | 10 | <sub>Greece</sub> |
-| 154 | [Pierros Papadeas](https://github.com/ppapadeas) <sub>&#64;ppapadeas</sub> | **146** | 94 | <sub>Athens, Greece</sub> |
+| 152 | [Nick Palladinos](https://github.com/palladin) <sub>&#64;palladin</sub> | **149** | 48 | <sub>Greece</sub> |
+| 153 | [Alchemy Tweaks](https://github.com/AlchemyTweaks) <sub>&#64;AlchemyTweaks</sub> | **147** | 10 | <sub>Greece</sub> |
+| 154 | [Pierros Papadeas](https://github.com/ppapadeas) <sub>&#64;ppapadeas</sub> | **146** | 95 | <sub>Athens, Greece</sub> |
 | 155 | [GFOSS Developers](https://github.com/ellakdev) <sub>&#64;ellakdev</sub> | **146** | 17 | <sub>Athens, Greece</sub> |
 | 156 | [Antonis Kalipetis](https://github.com/akalipetis) <sub>&#64;akalipetis</sub> | **144** | 118 | <sub>Athens, Greece</sub> |
 | 157 | [Zoe Paraskevopoulou](https://github.com/zoep) <sub>&#64;zoep</sub> | **144** | 29 | <sub>Athens, Greece</sub> |
@@ -925,8 +925,8 @@
 | 283 | [Aggis Panagiotis](https://github.com/Panos32gr) <sub>&#64;Panos32gr</sub> | **89** | 7 | <sub>Kavala, Greece</sub> |
 | 284 | [George Prokopakis](https://github.com/gprok) <sub>&#64;gprok</sub> | **88** | 44 | <sub>Athens, Greece</sub> |
 | 285 | [Dimosthenis Kaponis](https://github.com/cosmix) <sub>&#64;cosmix</sub> | **88** | 37 | <sub>Athens, Greece</sub> |
-| 286 | [Tasos Latsas](https://github.com/tlatsas) <sub>&#64;tlatsas</sub> | **87** | 87 | <sub>Greece</sub> |
-| 287 | [Stelios Elaiotrivaris](https://github.com/Vivecstel) <sub>&#64;Vivecstel</sub> | **87** | 9 | <sub>Athens Greece</sub> |
+| 286 | [Stelios Elaiotrivaris](https://github.com/Vivecstel) <sub>&#64;Vivecstel</sub> | **88** | 9 | <sub>Athens Greece</sub> |
+| 287 | [Tasos Latsas](https://github.com/tlatsas) <sub>&#64;tlatsas</sub> | **87** | 87 | <sub>Greece</sub> |
 | 288 | [Damian](https://github.com/dk-raw) <sub>&#64;dk-raw</sub> | **86** | 55 | <sub>Greece</sub> |
 | 289 | [Michael Constantine Dimopoulos](https://github.com/MichaelDim02) <sub>&#64;MichaelDim02</sub> | **86** | 55 | <sub>Thessaloniki, Greece</sub> |
 | 290 | [DamMarin](https://github.com/DamMarin) <sub>&#64;DamMarin</sub> | **86** | 27 | <sub>Athens, Greece</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;661 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;662 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BT.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/bhutanio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhutanio/anon.to"><b>bhutanio/anon.to</b></a><br><sub>Anonymous url redirector and shortener</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">38</td>
 <td>Blade</td>
 </tr>
@@ -745,7 +745,7 @@
 | Shell | 2 | ▊ | 29 | #8 <a href="https://github.com/yesheytenzin/live-wallpaper">yesheytenzin/live-wallpaper</a> |
 | Rust | 2 | ▊ | 8 | #22 <a href="https://github.com/Joi/jilog">Joi/jilog</a> |
 | Java | 2 | ▊ | 5 | #47 <a href="https://github.com/sonam-yoezer/movie-ticketing-system">sonam-yoezer/movie-ticketing-system</a> |
-| Blade | 1 | ▍ | 119 | #1 <a href="https://github.com/bhutanio/anon.to">bhutanio/anon.to</a> |
+| Blade | 1 | ▍ | 120 | #1 <a href="https://github.com/bhutanio/anon.to">bhutanio/anon.to</a> |
 | TeX | 1 | ▍ | 48 | #2 <a href="https://github.com/Joi/phd-dissertation">Joi/phd-dissertation</a> |
 | D2 | 1 | ▍ | 9 | #11 <a href="https://github.com/Joi/ai-agent-learnings">Joi/ai-agent-learnings</a> |
 | Pascal | 1 | ▍ | 5 | #23 <a href="https://github.com/bhutanio/nettime">bhutanio/nettime</a> |

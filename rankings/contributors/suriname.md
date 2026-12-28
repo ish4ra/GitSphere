@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/rafageist"><img src="https://avatars.githubusercontent.com/u/25892480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafageist"><b>Rafa Rodríguez</b></a><br><sub>&#64;rafageist · 27 followers</sub></td>
+<td><a href="https://github.com/rafageist"><img src="https://avatars.githubusercontent.com/u/25892480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafageist"><b>Rafa Rodríguez</b></a><br><sub>&#64;rafageist · 25 followers</sub></td>
 <td align="right"><b>35,912</b></td>
 <td align="right">31,018</td>
 <td align="right">4,511</td>

@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/garbas"><img src="https://avatars.githubusercontent.com/u/20208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garbas"><b>Rok Garbas</b></a><br><sub>&#64;garbas · 242 followers</sub></td>
-<td align="right"><b>12,099</b></td>
-<td align="right">2,158</td>
-<td align="right">429</td>
-<td align="right">9,481</td>
-<td align="right">23</td>
+<td align="right"><b>12,481</b></td>
+<td align="right">2,499</td>
+<td align="right">471</td>
+<td align="right">9,469</td>
+<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -764,6 +764,15 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/zmilan"><img src="https://avatars.githubusercontent.com/u/302135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zmilan"><b>Milan Zivkovic</b></a><br><sub>&#64;zmilan · 104 followers</sub></td>
+<td align="right"><b>849</b></td>
+<td align="right">482</td>
+<td align="right">346</td>
+<td align="right">1</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/HaythamSaba"><img src="https://avatars.githubusercontent.com/u/104620852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaythamSaba"><b>Haytham</b></a><br><sub>&#64;HaythamSaba · 3 followers</sub></td>
 <td align="right"><b>839</b></td>
 <td align="right">823</td>
@@ -772,22 +781,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/tommysqueak"><img src="https://avatars.githubusercontent.com/u/623057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommysqueak"><b>Tom Philip</b></a><br><sub>&#64;tommysqueak · 19 followers</sub></td>
 <td align="right"><b>834</b></td>
 <td align="right">783</td>
 <td align="right">40</td>
 <td align="right">6</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/zmilan"><img src="https://avatars.githubusercontent.com/u/302135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zmilan"><b>Milan Zivkovic</b></a><br><sub>&#64;zmilan · 103 followers</sub></td>
-<td align="right"><b>833</b></td>
-<td align="right">469</td>
-<td align="right">344</td>
-<td align="right">1</td>
-<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -1886,7 +1886,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Rok Garbas](https://github.com/garbas) <sub>&#64;garbas</sub> | **9,481** | #3 |
+| 🥇 | [Rok Garbas](https://github.com/garbas) <sub>&#64;garbas</sub> | **9,469** | #3 |
 | 🥈 | [Štefan Baebler](https://github.com/stefanb) <sub>&#64;stefanb</sub> | **3,416** | #14 |
 | 🥉 | [Igor](https://github.com/igorpecovnik) <sub>&#64;igorpecovnik</sub> | **1,903** | #4 |
 | 4 | [Crt Ahlin](https://github.com/crtahlin) <sub>&#64;crtahlin</sub> | **692** | #5 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 1,944 discovered developers (644 awaiting measurement).
+- **Measured:** 1,300 of 1,945 discovered developers (645 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 92 of 220 in round 1.

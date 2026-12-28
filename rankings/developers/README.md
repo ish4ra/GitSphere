@@ -11,7 +11,7 @@ Discover GitHub users ranked by followers.
 
 **250** countries and territories · **168,377** developers ranked
 
-<sub>🟢 156 published · 🟡 94 provisional</sub>
+<sub>🟢 157 published · 🟡 93 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -47,7 +47,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🌍 Africa
 
-<sub>59 countries and territories · 59 with results · 🟢 41 published · 🟡 18 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>59 countries and territories · 59 with results · 🟢 42 published · 🟡 17 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -67,7 +67,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 14 | 🇲🇼 [Malawi](./malawi.md) | 🟢 1,000 | 14k | <sub>&#64;Iankulani · 2.9k</sub> |
 | 15 | 🇲🇬 [Madagascar](./madagascar.md) | 🟡 1,000 | 13k | <sub>&#64;Kenainy-aizen · 1.2k</sub> |
 | 16 | 🇦🇴 [Angola](./angola.md) | 🟡 1,000 | 12k | <sub>&#64;ismaely · 1.1k</sub> |
-| 17 | 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟡 1,000 | 11k | <sub>&#64;sehmaluva · 1.3k</sub> |
+| 17 | 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟢 1,000 | 11k | <sub>&#64;sehmaluva · 1.3k</sub> |
 | 18 | 🇸🇴 [Somalia](./somalia.md) | 🟢 1,000 | 10k | <sub>&#64;CanoGel · 780</sub> |
 | 19 | 🇸🇳 [Senegal](./senegal.md) | 🟡 1,000 | 9.7k | <sub>&#64;ManuSquall · 528</sub> |
 | 20 | 🇧🇯 [Benin](./benin.md) | 🟢 1,000 | 9.7k | <sub>&#64;JideGuru · 2.2k</sub> |
@@ -97,9 +97,9 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 567 | 1.4k | <sub>&#64;KamoheloKoali · 255</sub> |
 | 45 | 🇬🇲 [Gambia](./gambia.md) | 🟢 442 | 1.1k | <sub>&#64;tamsirdev · 89</sub> |
 | 46 | 🇹🇩 [Chad](./chad.md) | 🟢 337 | 943 | <sub>&#64;Helionux · 225</sub> |
-| 47 | 🇸🇿 [Eswatini](./eswatini.md) | 🟢 369 | 824 | <sub>&#64;wandilemawelela · 197</sub> |
+| 47 | 🇸🇿 [Eswatini](./eswatini.md) | 🟢 369 | 823 | <sub>&#64;wandilemawelela · 197</sub> |
 | 48 | 🇸🇨 [Seychelles](./seychelles.md) | 🟢 195 | 470 | <sub>&#64;PandaVPN · 129</sub> |
-| 49 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 203 | 299 | <sub>&#64;bassim18ramad · 37</sub> |
+| 49 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 203 | 295 | <sub>&#64;bassim18ramad · 32</sub> |
 | 50 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 61 | 146 | <sub>&#64;snrpato · 103</sub> |
 | 51 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 88 | 143 | <sub>&#64;gracycode · 55</sub> |
 | 52 | 🇨🇫 [Central African Republic](./central-african-republic.md) | 🟢 33 | 139 | <sub>&#64;xusenlin · 129</sub> |
@@ -320,7 +320,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 15 | 🇳🇷 [Nauru](./nauru.md) | 🟢 16 | 133 | <sub>&#64;Melonbwead · 113</sub> |
 | 16 | 🇼🇸 [Samoa](./samoa.md) | 🟢 45 | 106 | <sub>&#64;Green-Ranger11 · 33</sub> |
 | 17 | 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟢 16 | 102 | <sub>&#64;IiDxmon · 89</sub> |
-| 18 | 🇫🇲 [Micronesia](./micronesia.md) | 🟢 26 | 83 | <sub>&#64;MotherSphere · 61</sub> |
+| 18 | 🇫🇲 [Micronesia](./micronesia.md) | 🟢 26 | 90 | <sub>&#64;MotherSphere · 68</sub> |
 | 19 | 🇻🇺 [Vanuatu](./vanuatu.md) | 🟢 80 | 66 | <sub>&#64;alfnitacoder · 16</sub> |
 | 20 | 🇲🇵 [Northern Mariana Islands](./northern-mariana-islands.md) | 🟢 18 | 61 | <sub>&#64;donnaada · 27</sub> |
 | 21 | 🇹🇻 [Tuvalu](./tuvalu.md) | 🟢 26 | 59 | <sub>&#64;enaros · 20</sub> |

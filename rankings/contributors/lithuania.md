@@ -324,10 +324,10 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/ton31337"><img src="https://avatars.githubusercontent.com/u/3352707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ton31337"><b>Donatas Abraitis</b></a><br><sub>&#64;ton31337 · 144 followers</sub></td>
-<td align="right"><b>1,619</b></td>
-<td align="right">914</td>
+<td align="right"><b>1,593</b></td>
+<td align="right">881</td>
 <td align="right">275</td>
-<td align="right">424</td>
+<td align="right">431</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -350,21 +350,21 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/p12tic"><img src="https://avatars.githubusercontent.com/u/1056711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p12tic"><b>Povilas Kanapickas</b></a><br><sub>&#64;p12tic · 256 followers</sub></td>
-<td align="right"><b>1,509</b></td>
-<td align="right">1,140</td>
-<td align="right">106</td>
-<td align="right">229</td>
-<td align="right">22</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/bykovas"><img src="https://avatars.githubusercontent.com/u/5182049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bykovas"><b>Denisas Bykovas</b></a><br><sub>&#64;bykovas · 2 followers</sub></td>
 <td align="right"><b>1,508</b></td>
 <td align="right">1,455</td>
 <td align="right">45</td>
 <td align="right">0</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/p12tic"><img src="https://avatars.githubusercontent.com/u/1056711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p12tic"><b>Povilas Kanapickas</b></a><br><sub>&#64;p12tic · 256 followers</sub></td>
+<td align="right"><b>1,504</b></td>
+<td align="right">1,138</td>
+<td align="right">106</td>
+<td align="right">227</td>
+<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1876,7 +1876,7 @@
 | 4 | [Mangirdas Judeikis](https://github.com/mjudeikis) <sub>&#64;mjudeikis</sub> | **746** | #10 |
 | 5 | [Aliaksandr Samatyia](https://github.com/qweered) <sub>&#64;qweered</sub> | **692** | #14 |
 | 6 | [Mikael Korpela](https://github.com/simison) <sub>&#64;simison</sub> | **565** | #13 |
-| 7 | [Donatas Abraitis](https://github.com/ton31337) <sub>&#64;ton31337</sub> | **424** | #34 |
+| 7 | [Donatas Abraitis](https://github.com/ton31337) <sub>&#64;ton31337</sub> | **431** | #34 |
 | 8 | [Keith Hall](https://github.com/keith-hall) <sub>&#64;keith-hall</sub> | **376** | #27 |
 | 9 | [Domas](https://github.com/domasx2) <sub>&#64;domasx2</sub> | **342** | #84 |
 | 10 | [Povilas Staskus](https://github.com/staskus) <sub>&#64;staskus</sub> | **340** | #11 |
@@ -1905,7 +1905,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,116 discovered developers (816 awaiting measurement).
+- **Measured:** 1,300 of 2,121 discovered developers (821 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 26 of 135 in round 1.

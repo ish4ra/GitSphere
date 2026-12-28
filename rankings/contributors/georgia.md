@@ -1097,7 +1097,7 @@
 | 253 | [Alexander Tsamalashvili](https://github.com/AlexTsamala) <sub>&#64;AlexTsamala</sub> | **271** | 263 | 0 | 0 | 0 |
 | 254 | [Giorgi](https://github.com/giorgiabes) <sub>&#64;giorgiabes</sub> | **270** | 245 | 0 | 0 | 0 |
 | 255 | [Dmitry Luzanov](https://github.com/luzanovdm) <sub>&#64;luzanovdm</sub> | **269** | 195 | 43 | 0 | 0 |
-| 256 | [Otar Zakalashvili](https://github.com/otarza) <sub>&#64;otarza</sub> | **262** | 230 | 24 | 0 | 0 |
+| 256 | [Otar Zakalashvili](https://github.com/otarza) <sub>&#64;otarza</sub> | **265** | 233 | 24 | 0 | 0 |
 | 257 | [Sergei Shornikov](https://github.com/ShorSerj) <sub>&#64;ShorSerj</sub> | **259** | 136 | 121 | 0 | 0 |
 | 258 | [Levan Natsvlishvili](https://github.com/LevanNatsvlishvili) <sub>&#64;LevanNatsvlishvili</sub> | **257** | 246 | 1 | 0 | 0 |
 | 259 | [RatiRukhadze](https://github.com/Heyosseus) <sub>&#64;Heyosseus</sub> | **249** | 151 | 87 | 0 | 0 |

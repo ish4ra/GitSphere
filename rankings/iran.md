@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/MatrixTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatrixTM/OutlookGen"><b>MatrixTM/OutlookGen</b></a><br><sub>✨ Outlook Account Generator Written in Python ✨</sub></td>
-<td align="right"><b>445</b></td>
+<td align="right"><b>446</b></td>
 <td align="right">95</td>
 <td>Python</td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/saeedmasoudie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeedmasoudie/pywarp"><b>saeedmasoudie/pywarp</b></a><br><sub>PyWarp is an unofficial, open-source desktop interface for the Cloudflare WARP client (warp-cli), combining all standar…</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>434</b></td>
 <td align="right">35</td>
 <td>QML</td>
 </tr>
@@ -749,7 +749,7 @@
 | C | 1 | ▌ | 1.3k | #15 <a href="https://github.com/KaisenAmin/c_std">KaisenAmin/c&#95;std</a> |
 | Lua | 1 | ▌ | 905 | #24 <a href="https://github.com/artart222/CodeArt">artart222/CodeArt</a> |
 | Rust | 1 | ▌ | 486 | #59 <a href="https://github.com/hkalbasi/zngur">hkalbasi/zngur</a> |
-| QML | 1 | ▌ | 435 | #74 <a href="https://github.com/saeedmasoudie/pywarp">saeedmasoudie/pywarp</a> |
+| QML | 1 | ▌ | 434 | #74 <a href="https://github.com/saeedmasoudie/pywarp">saeedmasoudie/pywarp</a> |
 | GDScript | 1 | ▌ | 432 | #75 <a href="https://github.com/maktoobgar/scene_manager">maktoobgar/scene&#95;manager</a> |
 | Markdown | 1 | ▌ | 400 | #83 <a href="https://github.com/mthri/dfp-persian">mthri/dfp-persian</a> |
 

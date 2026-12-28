@@ -958,7 +958,7 @@
 | 122 | [Sergei Blinov](https://github.com/awnion) <sub>&#64;awnion</sub> | **856** | 782 | 44 | 3 | 0 |
 | 123 | [Milan Jovanović](https://github.com/m-jovanovic) <sub>&#64;m-jovanovic</sub> | **842** | 786 | 48 | 0 | 0 |
 | 124 | [Aleksandar Popovic](https://github.com/alekpopovic) <sub>&#64;alekpopovic</sub> | **835** | 803 | 9 | 10 | 0 |
-| 125 | [Ivan Nemytchenko](https://github.com/inem) <sub>&#64;inem</sub> | **835** | 488 | 174 | 24 | 142 |
+| 125 | [Ivan Nemytchenko](https://github.com/inem) <sub>&#64;inem</sub> | **835** | 491 | 173 | 24 | 142 |
 | 126 | [Dmitry Zhavoronkov](https://github.com/DimazzzZ) <sub>&#64;DimazzzZ</sub> | **832** | 492 | 317 | 2 | 10 |
 | 127 | [Pavel Čief](https://github.com/ciefp) <sub>&#64;ciefp</sub> | **815** | 790 | 0 | 2 | 0 |
 | 128 | [Rastko Andonov](https://github.com/bowman025) <sub>&#64;bowman025</sub> | **812** | 788 | 0 | 0 | 0 |

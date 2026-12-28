@@ -73,8 +73,8 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
 | 🇪🇬 <a href="../egypt.md">Egypt</a> | 🟢 <a href="../egypt.md">100</a> | 284k | 🟡 <a href="../developers/egypt.md">1,000</a> | 🟡 <a href="../contributors/egypt.md">1,000</a> |
-| 🇲🇦 <a href="../morocco.md">Morocco</a> | 🟢 <a href="../morocco.md">100</a> | 119k | 🟡 <a href="../developers/morocco.md">1,000</a> | 🟡 <a href="../contributors/morocco.md">1,000</a> |
-| 🇹🇳 <a href="../tunisia.md">Tunisia</a> | 🟢 <a href="../tunisia.md">100</a> | 54k | 🟡 <a href="../developers/tunisia.md">1,000</a> | 🟡 <a href="../contributors/tunisia.md">1,000</a> |
+| 🇲🇦 <a href="../morocco.md">Morocco</a> | 🟢 <a href="../morocco.md">100</a> | 120k | 🟡 <a href="../developers/morocco.md">1,000</a> | 🟡 <a href="../contributors/morocco.md">1,000</a> |
+| 🇹🇳 <a href="../tunisia.md">Tunisia</a> | 🟢 <a href="../tunisia.md">100</a> | 55k | 🟡 <a href="../developers/tunisia.md">1,000</a> | 🟡 <a href="../contributors/tunisia.md">1,000</a> |
 | 🇩🇿 <a href="../algeria.md">Algeria</a> | 🟢 <a href="../algeria.md">100</a> | 54k | 🟡 <a href="../developers/algeria.md">1,000</a> | 🟡 <a href="../contributors/algeria.md">1,000</a> |
 | 🇱🇾 <a href="../libya.md">Libya</a> | 🟡 <a href="../libya.md">100</a> | 3.6k | 🟢 <a href="../developers/libya.md">1,000</a> | 🟢 <a href="../contributors/libya.md">681</a> |
 | 🇸🇩 <a href="../sudan.md">Sudan</a> | 🟡 <a href="../sudan.md">100</a> | 2.9k | 🟢 <a href="../developers/sudan.md">1,000</a> | 🟡 <a href="../contributors/sudan.md">615</a> |
@@ -84,9 +84,9 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇳🇬 <a href="../nigeria.md">Nigeria</a> | 🟢 <a href="../nigeria.md">100</a> | 137k | 🟡 <a href="../developers/nigeria.md">1,000</a> | 🟡 <a href="../contributors/nigeria.md">1,000</a> |
+| 🇳🇬 <a href="../nigeria.md">Nigeria</a> | 🟢 <a href="../nigeria.md">100</a> | 138k | 🟡 <a href="../developers/nigeria.md">1,000</a> | 🟡 <a href="../contributors/nigeria.md">1,000</a> |
+| 🇬🇭 <a href="../ghana.md">Ghana</a> | 🟡 <a href="../ghana.md">100</a> | 18k | 🟡 <a href="../developers/ghana.md">1,000</a> | 🟡 <a href="../contributors/ghana.md">1,000</a> |
 | 🇸🇳 <a href="../senegal.md">Senegal</a> | 🟡 <a href="../senegal.md">100</a> | 17k | 🟡 <a href="../developers/senegal.md">1,000</a> | 🟡 <a href="../contributors/senegal.md">1,000</a> |
-| 🇬🇭 <a href="../ghana.md">Ghana</a> | 🟡 <a href="../ghana.md">100</a> | 17k | 🟡 <a href="../developers/ghana.md">1,000</a> | 🟡 <a href="../contributors/ghana.md">1,000</a> |
 | 🇧🇯 <a href="../benin.md">Benin</a> | 🟡 <a href="../benin.md">100</a> | 15k | 🟢 <a href="../developers/benin.md">1,000</a> | 🟡 <a href="../contributors/benin.md">1,000</a> |
 | 🇨🇻 <a href="../cape-verde.md">Cape Verde</a> | 🟡 <a href="../cape-verde.md">100</a> | 8.4k | 🟢 <a href="../developers/cape-verde.md">443</a> | 🟢 <a href="../contributors/cape-verde.md">212</a> |
 | 🇨🇮 <a href="../cote-d-ivoire.md">Côte d&#39;Ivoire</a> | 🟡 <a href="../cote-d-ivoire.md">100</a> | 3.6k | 🟡 <a href="../developers/cote-d-ivoire.md">1,000</a> | 🟡 <a href="../contributors/cote-d-ivoire.md">1,000</a> |
@@ -129,7 +129,7 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 | 🇷🇼 <a href="../rwanda.md">Rwanda</a> | 🟡 <a href="../rwanda.md">100</a> | 8.9k | 🟡 <a href="../developers/rwanda.md">1,000</a> | 🟡 <a href="../contributors/rwanda.md">1,000</a> |
 | 🇲🇬 <a href="../madagascar.md">Madagascar</a> | 🟡 <a href="../madagascar.md">100</a> | 8.7k | 🟡 <a href="../developers/madagascar.md">1,000</a> | 🟡 <a href="../contributors/madagascar.md">1,000</a> |
 | 🇿🇲 <a href="../zambia.md">Zambia</a> | 🟡 <a href="../zambia.md">100</a> | 7.7k | 🟢 <a href="../developers/zambia.md">1,000</a> | 🟡 <a href="../contributors/zambia.md">1,000</a> |
-| 🇿🇼 <a href="../zimbabwe.md">Zimbabwe</a> | 🟡 <a href="../zimbabwe.md">100</a> | 7.5k | 🟡 <a href="../developers/zimbabwe.md">1,000</a> | 🟡 <a href="../contributors/zimbabwe.md">1,000</a> |
+| 🇿🇼 <a href="../zimbabwe.md">Zimbabwe</a> | 🟡 <a href="../zimbabwe.md">100</a> | 7.5k | 🟢 <a href="../developers/zimbabwe.md">1,000</a> | 🟡 <a href="../contributors/zimbabwe.md">1,000</a> |
 | 🇲🇿 <a href="../mozambique.md">Mozambique</a> | 🟡 <a href="../mozambique.md">100</a> | 5.7k | 🟢 <a href="../developers/mozambique.md">1,000</a> | 🟡 <a href="../contributors/mozambique.md">934</a> |
 | 🇸🇴 <a href="../somalia.md">Somalia</a> | 🟡 <a href="../somalia.md">100</a> | 3.7k | 🟢 <a href="../developers/somalia.md">1,000</a> | 🟡 <a href="../contributors/somalia.md">894</a> |
 | 🇷🇪 <a href="../reunion.md">Réunion</a> | 🟡 <a href="../reunion.md">100</a> | 2.7k | 🟢 <a href="../developers/reunion.md">442</a> | 🟢 <a href="../contributors/reunion.md">185</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LB.json">JSON</a>
 
 </div>
 
@@ -978,7 +978,7 @@
 | 336 | [Layth Ayache](https://github.com/laythayache) <sub>&#64;laythayache</sub> | **14** | 28 | <sub>Beirut, Lebanon</sub> |
 | 337 | [nfakih](https://github.com/fakihnourzahraa) <sub>&#64;fakihnourzahraa</sub> | **14** | 25 | <sub>Beirut, Lebanon</sub> |
 | 338 | [Raja Baz](https://github.com/raja-baz) <sub>&#64;raja-baz</sub> | **14** | 24 | <sub>Beirut, Lebanon</sub> |
-| 339 | [Hussein Nasrallah](https://github.com/Husein81) <sub>&#64;Husein81</sub> | **14** | 22 | <sub>Lebanon</sub> |
+| 339 | [Hussein Nasrallah](https://github.com/Husein81) <sub>&#64;Husein81</sub> | **14** | 23 | <sub>Lebanon</sub> |
 | 340 | [Marwan](https://github.com/marwanmoub) <sub>&#64;marwanmoub</sub> | **14** | 21 | <sub>Lebanon</sub> |
 | 341 | [Gaby Karam](https://github.com/karamgaby) <sub>&#64;karamgaby</sub> | **14** | 20 | <sub>Beirut, Lebanon</sub> |
 | 342 | [Mira Wehbe](https://github.com/Mira-Wehbe) <sub>&#64;Mira-Wehbe</sub> | **14** | 20 | <sub>lebanon</sub> |

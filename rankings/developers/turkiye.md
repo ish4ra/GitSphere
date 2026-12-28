@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/alicankiraz1"><img src="https://avatars.githubusercontent.com/u/167613664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alicankiraz1"><b>Alican Kiraz</b></a><br><sub>&#64;alicankiraz1</sub></td>
-<td align="right"><b>962</b></td>
+<td align="right"><b>963</b></td>
 <td align="right">28</td>
 <td><sub>Istanbul</sub></td>
 </tr>
@@ -894,10 +894,10 @@
 | 252 | [Alper Hankendi](https://github.com/alperhankendi) <sub>&#64;alperhankendi</sub> | **407** | 65 | <sub>Turkey,Istanbul</sub> |
 | 253 | [Ergenekon Yiğit](https://github.com/ergenekonyigit) <sub>&#64;ergenekonyigit</sub> | **406** | 97 | <sub>Turkey</sub> |
 | 254 | [Ahmet Tekçe](https://github.com/ahmettekce) <sub>&#64;ahmettekce</sub> | **404** | 10 | <sub>Gaziantep</sub> |
-| 255 | [Hakan Sinal](https://github.com/TheLastKhan) <sub>&#64;TheLastKhan</sub> | **402** | 28 | <sub>İzmir</sub> |
-| 256 | [2.8Ghz](https://github.com/2800mhz) <sub>&#64;2800mhz</sub> | **402** | 15 | <sub>İzmir,Türkiye</sub> |
-| 257 | [Ahmet Can Güven](https://github.com/Acanguven) <sub>&#64;Acanguven</sub> | **401** | 97 | <sub>Istanbul, Turkey</sub> |
-| 258 | [Ömer](https://github.com/ruwiss) <sub>&#64;ruwiss</sub> | **401** | 93 | <sub>Turkey</sub> |
+| 255 | [Ömer](https://github.com/ruwiss) <sub>&#64;ruwiss</sub> | **402** | 93 | <sub>Turkey</sub> |
+| 256 | [Hakan Sinal](https://github.com/TheLastKhan) <sub>&#64;TheLastKhan</sub> | **402** | 28 | <sub>İzmir</sub> |
+| 257 | [2.8Ghz](https://github.com/2800mhz) <sub>&#64;2800mhz</sub> | **402** | 15 | <sub>İzmir,Türkiye</sub> |
+| 258 | [Ahmet Can Güven](https://github.com/Acanguven) <sub>&#64;Acanguven</sub> | **401** | 97 | <sub>Istanbul, Turkey</sub> |
 | 259 | [Ali 🎯](https://github.com/alicalimli) <sub>&#64;alicalimli</sub> | **400** | 36 | <sub>Turkey</sub> |
 | 260 | [Hüseyin ASLAN](https://github.com/haslan82) <sub>&#64;haslan82</sub> | **397** | 60 | <sub>Beykoz / İSTANBUL</sub> |
 | 261 | [Rıza Sabuncu](https://github.com/riza) <sub>&#64;riza</sub> | **397** | 58 | <sub>İzmir, Turkey</sub> |
@@ -1275,8 +1275,8 @@
 | 625 | [Fatih Çınar](https://github.com/thefatihcinar) <sub>&#64;thefatihcinar</sub> | **230** | 27 | <sub>Ankara,Turkey</sub> |
 | 626 | [Barış Yerlikaya](https://github.com/byerlikaya) <sub>&#64;byerlikaya</sub> | **230** | 14 | <sub>Antalya, Turkey</sub> |
 | 627 | [Kenan BAŞDEMİR](https://github.com/kenanbasdemir) <sub>&#64;kenanbasdemir</sub> | **230** | 13 | <sub>Sivas</sub> |
-| 628 | [Kadir Belkuyu](https://github.com/kadirbelkuyu) <sub>&#64;kadirbelkuyu</sub> | **229** | 51 | <sub>Turkey</sub> |
-| 629 | [İlteriş Kaan PEHLİVAN](https://github.com/ikpehlivan) <sub>&#64;ikpehlivan</sub> | **228** | 1,390 | <sub>Istanbul/Turkey</sub> |
+| 628 | [İlteriş Kaan PEHLİVAN](https://github.com/ikpehlivan) <sub>&#64;ikpehlivan</sub> | **229** | 1,390 | <sub>Istanbul/Turkey</sub> |
+| 629 | [Kadir Belkuyu](https://github.com/kadirbelkuyu) <sub>&#64;kadirbelkuyu</sub> | **229** | 51 | <sub>Turkey</sub> |
 | 630 | [AhmetUtkuPelen](https://github.com/AhmetUtkuPelen) <sub>&#64;AhmetUtkuPelen</sub> | **228** | 56 | <sub>Izmir / Turkey</sub> |
 | 631 | [muhammed kasım oğuz](https://github.com/kasimoguzz) <sub>&#64;kasimoguzz</sub> | **228** | 24 | <sub>istanbul , Turkey</sub> |
 | 632 | [Tolgahan ÜZÜN](https://github.com/tolgahanuzun) <sub>&#64;tolgahanuzun</sub> | **227** | 53 | <sub>İzmir</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,444 attributed developers are tracked; the cutoff is 167 followers.
+- Organizations are excluded. 2,448 attributed developers are tracked; the cutoff is 167 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

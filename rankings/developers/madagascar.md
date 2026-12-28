@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MG.json">JSON</a>
 
 </div>
 
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Tombosoa"><img src="https://avatars.githubusercontent.com/u/127602403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tombosoa"><b>Nantenaina Ramanatombosoa</b></a><br><sub>&#64;Tombosoa</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">68</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Ryuka25"><img src="https://avatars.githubusercontent.com/u/38151310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ryuka25"><b>Lovanirina</b></a><br><sub>&#64;Ryuka25</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">29</td>
 <td><sub>Madagascar, Antananarivo</sub></td>
 </tr>
@@ -451,31 +451,31 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/tonymushah"><img src="https://avatars.githubusercontent.com/u/95529016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonymushah"><b>Dirk Tony</b></a><br><sub>&#64;tonymushah</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">120</td>
+<td><sub>Anosy Avaratra - Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/krishna2206"><img src="https://avatars.githubusercontent.com/u/86867653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krishna2206"><b>ANHY Krishna Narayana Fitiavana</b></a><br><sub>&#64;krishna2206</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">111</td>
 <td><sub>Fianarantsoa, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Tiavina22"><img src="https://avatars.githubusercontent.com/u/80424305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tiavina22"><b>Tiavina Ramilison</b></a><br><sub>&#64;Tiavina22</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">45</td>
 <td><sub>Antananarivo</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Nandrianina8888"><img src="https://avatars.githubusercontent.com/u/71405050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nandrianina8888"><b>Nandrianina Margaux</b></a><br><sub>&#64;Nandrianina8888</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">4</td>
 <td><sub>Antananarivo</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/tonymushah"><img src="https://avatars.githubusercontent.com/u/95529016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonymushah"><b>Dirk Tony</b></a><br><sub>&#64;tonymushah</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">120</td>
-<td><sub>Anosy Avaratra - Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

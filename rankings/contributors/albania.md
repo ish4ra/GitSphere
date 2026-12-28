@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/iris18102006"><img src="https://avatars.githubusercontent.com/u/238843251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iris18102006"><b>iris</b></a><br><sub>&#64;iris18102006 · 6 followers</sub></td>
+<td><a href="https://github.com/iris18102006"><img src="https://avatars.githubusercontent.com/u/238843251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iris18102006"><b>iris</b></a><br><sub>&#64;iris18102006 · 10 followers</sub></td>
 <td align="right"><b>2,803</b></td>
 <td align="right">2,758</td>
 <td align="right">5</td>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orgito1015"><b>PR0F3550R1</b></a><br><sub>&#64;orgito1015 · 86 followers</sub></td>
+<td><a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orgito1015"><b>PR0F3550R1</b></a><br><sub>&#64;orgito1015 · 90 followers</sub></td>
 <td align="right"><b>950</b></td>
 <td align="right">774</td>
 <td align="right">15</td>
@@ -1042,11 +1042,11 @@
 | 206 | [Enireida Reci](https://github.com/Enireida) <sub>&#64;Enireida</sub> | **95** | 90 | 0 | 0 | 0 |
 | 207 | [Anastasiia Pavlenko](https://github.com/pavnastia) <sub>&#64;pavnastia</sub> | **93** | 81 | 0 | 0 | 0 |
 | 208 | [Neim Sinaj](https://github.com/SNERIS) <sub>&#64;SNERIS</sub> | **93** | 79 | 9 | 0 | 0 |
-| 209 | [Franko Prifti](https://github.com/frankoprifti) <sub>&#64;frankoprifti</sub> | **91** | 80 | 0 | 0 | 4 |
-| 210 | [Indrit Breti](https://github.com/omega0verride) <sub>&#64;omega0verride</sub> | **90** | 84 | 1 | 0 | 0 |
-| 211 | [Omar Havari](https://github.com/omar-havari) <sub>&#64;omar-havari</sub> | **90** | 52 | 1 | 0 | 31 |
-| 212 | [gol&#95;d&#95;elio](https://github.com/mareliobejko-netizen) <sub>&#64;mareliobejko-netizen</sub> | **89** | 85 | 0 | 0 | 0 |
-| 213 | [Denis Papara](https://github.com/DenDev712) <sub>&#64;DenDev712</sub> | **89** | 83 | 1 | 0 | 0 |
+| 209 | [Denis Papara](https://github.com/DenDev712) <sub>&#64;DenDev712</sub> | **91** | 85 | 1 | 0 | 0 |
+| 210 | [Franko Prifti](https://github.com/frankoprifti) <sub>&#64;frankoprifti</sub> | **91** | 80 | 0 | 0 | 4 |
+| 211 | [Indrit Breti](https://github.com/omega0verride) <sub>&#64;omega0verride</sub> | **90** | 84 | 1 | 0 | 0 |
+| 212 | [Omar Havari](https://github.com/omar-havari) <sub>&#64;omar-havari</sub> | **90** | 52 | 1 | 0 | 31 |
+| 213 | [gol&#95;d&#95;elio](https://github.com/mareliobejko-netizen) <sub>&#64;mareliobejko-netizen</sub> | **89** | 85 | 0 | 0 | 0 |
 | 214 | [Mateo Hysa](https://github.com/mateohysa) <sub>&#64;mateohysa</sub> | **89** | 68 | 8 | 0 | 2 |
 | 215 | [Jurgen Gjonçari](https://github.com/jurgengjoncari) <sub>&#64;jurgengjoncari</sub> | **86** | 85 | 0 | 0 | 0 |
 | 216 | [Fatjon Rrapaj](https://github.com/FatjonRrapaj) <sub>&#64;FatjonRrapaj</sub> | **86** | 84 | 0 | 0 | 0 |
@@ -1862,7 +1862,7 @@
 - **Measured:** 1,399 of 1,695 discovered developers (296 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 115 of 141 in round 1.
+- **Location discovery:** term 118 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

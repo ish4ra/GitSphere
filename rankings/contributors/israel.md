@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal · 2,588 followers</sub></td>
+<td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal · 2,587 followers</sub></td>
 <td align="right"><b>8,287</b></td>
 <td align="right">6,755</td>
 <td align="right">1,195</td>
@@ -297,11 +297,11 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/t0mer"><img src="https://avatars.githubusercontent.com/u/4478920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t0mer"><b>Tomer Klein</b></a><br><sub>&#64;t0mer · 213 followers</sub></td>
-<td align="right"><b>5,391</b></td>
-<td align="right">4,690</td>
-<td align="right">593</td>
+<td align="right"><b>5,382</b></td>
+<td align="right">4,694</td>
+<td align="right">587</td>
 <td align="right">1</td>
-<td align="right">19</td>
+<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/shai-almog"><img src="https://avatars.githubusercontent.com/u/67850168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shai-almog"><b>Shai Almog</b></a><br><sub>&#64;shai-almog · 150 followers</sub></td>
+<td><a href="https://github.com/shai-almog"><img src="https://avatars.githubusercontent.com/u/67850168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shai-almog"><b>Shai Almog</b></a><br><sub>&#64;shai-almog · 151 followers</sub></td>
 <td align="right"><b>3,634</b></td>
 <td align="right">2,026</td>
 <td align="right">1,507</td>
@@ -1563,14 +1563,14 @@
 | 711 | [Eyal Cohen](https://github.com/eyalcohen4) <sub>&#64;eyalcohen4</sub> | **78** | 57 | 14 | 6 | 0 |
 | 712 | [Ohad Schneider](https://github.com/ohadschn) <sub>&#64;ohadschn</sub> | **78** | 20 | 11 | 0 | 43 |
 | 713 | [Aviv Ben Ezra](https://github.com/AvivBE-IS) <sub>&#64;AvivBE-IS</sub> | **77** | 64 | 5 | 0 | 0 |
-| 714 | [Moaad Amer](https://github.com/MoaadAmer) <sub>&#64;MoaadAmer</sub> | **77** | 50 | 10 | 0 | 15 |
-| 715 | [Guy Maliar](https://github.com/gmaliar) <sub>&#64;gmaliar</sub> | **76** | 68 | 8 | 0 | 0 |
-| 716 | [Niv Kaufman](https://github.com/nivkman) <sub>&#64;nivkman</sub> | **76** | 68 | 0 | 0 | 0 |
-| 717 | [Efim Zabarsky](https://github.com/zzfima) <sub>&#64;zzfima</sub> | **76** | 59 | 7 | 0 | 0 |
-| 718 | [Doron Tsur](https://github.com/qballer) <sub>&#64;qballer</sub> | **76** | 58 | 13 | 2 | 0 |
-| 719 | [Amit Palomo](https://github.com/amitpdev) <sub>&#64;amitpdev</sub> | **74** | 65 | 1 | 1 | 1 |
-| 720 | [Stas](https://github.com/mastas3) <sub>&#64;mastas3</sub> | **74** | 63 | 0 | 0 | 1 |
-| 721 | [Muhamad Dzikri Maulana](https://github.com/Hexamouse) <sub>&#64;Hexamouse</sub> | **74** | 54 | 1 | 0 | 0 |
+| 714 | [Muhamad Dzikri Maulana](https://github.com/Hexamouse) <sub>&#64;Hexamouse</sub> | **77** | 56 | 1 | 0 | 0 |
+| 715 | [Moaad Amer](https://github.com/MoaadAmer) <sub>&#64;MoaadAmer</sub> | **77** | 50 | 10 | 0 | 15 |
+| 716 | [Guy Maliar](https://github.com/gmaliar) <sub>&#64;gmaliar</sub> | **76** | 68 | 8 | 0 | 0 |
+| 717 | [Niv Kaufman](https://github.com/nivkman) <sub>&#64;nivkman</sub> | **76** | 68 | 0 | 0 | 0 |
+| 718 | [Efim Zabarsky](https://github.com/zzfima) <sub>&#64;zzfima</sub> | **76** | 59 | 7 | 0 | 0 |
+| 719 | [Doron Tsur](https://github.com/qballer) <sub>&#64;qballer</sub> | **76** | 58 | 13 | 2 | 0 |
+| 720 | [Amit Palomo](https://github.com/amitpdev) <sub>&#64;amitpdev</sub> | **74** | 65 | 1 | 1 | 1 |
+| 721 | [Stas](https://github.com/mastas3) <sub>&#64;mastas3</sub> | **74** | 63 | 0 | 0 | 1 |
 | 722 | [Idan Levi](https://github.com/idanlevi1) <sub>&#64;idanlevi1</sub> | **74** | 42 | 15 | 0 | 6 |
 | 723 | [Ivan Rubinson](https://github.com/soryy708) <sub>&#64;soryy708</sub> | **73** | 68 | 0 | 1 | 3 |
 | 724 | [Pierre LEMON](https://github.com/lemonecit) <sub>&#64;lemonecit</sub> | **73** | 60 | 10 | 0 | 0 |

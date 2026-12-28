@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;434k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;435k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SA.json">JSON</a>
 
 </div>
 
@@ -422,6 +422,15 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/ketch"><img src="https://avatars.githubusercontent.com/u/697763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ketch"><b>David Ketcheson</b></a><br><sub>&#64;ketch · 239 followers</sub></td>
+<td align="right"><b>1,186</b></td>
+<td align="right">1,111</td>
+<td align="right">42</td>
+<td align="right">2</td>
+<td align="right">22</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/Sol0420"><img src="https://avatars.githubusercontent.com/u/276679400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sol0420"><b>Senior Backend &amp; Distributed Systems Engineer &#124; Senior AI/ML Software Engineer</b></a><br><sub>&#64;Sol0420 · 473 followers</sub></td>
 <td align="right"><b>1,168</b></td>
 <td align="right">1,156</td>
@@ -430,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/Abdel-RahmanSaied"><img src="https://avatars.githubusercontent.com/u/53219573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdel-RahmanSaied"><b>Abdel-Rahman Saied</b></a><br><sub>&#64;Abdel-RahmanSaied · 29 followers</sub></td>
 <td align="right"><b>1,093</b></td>
 <td align="right">910</td>
@@ -439,22 +448,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/pkmbilal"><img src="https://avatars.githubusercontent.com/u/77882264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkmbilal"><b>CodeSudio</b></a><br><sub>&#64;pkmbilal · 4 followers</sub></td>
 <td align="right"><b>1,081</b></td>
 <td align="right">847</td>
 <td align="right">215</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/ketch"><img src="https://avatars.githubusercontent.com/u/697763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ketch"><b>David Ketcheson</b></a><br><sub>&#64;ketch · 239 followers</sub></td>
-<td align="right"><b>1,056</b></td>
-<td align="right">982</td>
-<td align="right">42</td>
-<td align="right">2</td>
-<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">49</td>

@@ -359,21 +359,21 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/Artur-"><img src="https://avatars.githubusercontent.com/u/260340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artur-"><b>Artur Signell</b></a><br><sub>&#64;Artur- · 186 followers</sub></td>
+<td align="right"><b>4,275</b></td>
+<td align="right">1,407</td>
+<td align="right">991</td>
+<td align="right">1,791</td>
+<td align="right">66</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/larseggert"><img src="https://avatars.githubusercontent.com/u/200328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larseggert"><b>Lars Eggert</b></a><br><sub>&#64;larseggert · 274 followers</sub></td>
 <td align="right"><b>4,240</b></td>
 <td align="right">2,400</td>
 <td align="right">1,146</td>
 <td align="right">527</td>
 <td align="right">149</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/Artur-"><img src="https://avatars.githubusercontent.com/u/260340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artur-"><b>Artur Signell</b></a><br><sub>&#64;Artur- · 186 followers</sub></td>
-<td align="right"><b>4,240</b></td>
-<td align="right">1,422</td>
-<td align="right">1,001</td>
-<td align="right">1,728</td>
-<td align="right">67</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -943,10 +943,10 @@
 | 107 | [Aarni Koskela](https://github.com/akx) <sub>&#64;akx</sub> | **1,685** | 875 | 469 | 244 | 28 |
 | 108 | [Eero af Heurlin](https://github.com/rambo) <sub>&#64;rambo</sub> | **1,674** | 1,356 | 225 | 56 | 34 |
 | 109 | [Martti Malmi](https://github.com/mmalmi) <sub>&#64;mmalmi</sub> | **1,666** | 1,406 | 163 | 34 | 3 |
-| 110 | [Matti Luukkainen](https://github.com/mluukkai) <sub>&#64;mluukkai</sub> | **1,665** | 1,325 | 23 | 165 | 145 |
-| 111 | [Jarkko Saltiola](https://github.com/jasalt) <sub>&#64;jasalt</sub> | **1,651** | 1,126 | 57 | 6 | 382 |
-| 112 | [Sami Farin](https://github.com/Safari77) <sub>&#64;Safari77</sub> | **1,641** | 1,481 | 21 | 0 | 39 |
-| 113 | [Reactorcore](https://github.com/ReactorcoreGames) <sub>&#64;ReactorcoreGames</sub> | **1,636** | 1,566 | 2 | 0 | 16 |
+| 110 | [Jarkko Saltiola](https://github.com/jasalt) <sub>&#64;jasalt</sub> | **1,651** | 1,126 | 57 | 6 | 382 |
+| 111 | [Sami Farin](https://github.com/Safari77) <sub>&#64;Safari77</sub> | **1,641** | 1,481 | 21 | 0 | 39 |
+| 112 | [Reactorcore](https://github.com/ReactorcoreGames) <sub>&#64;ReactorcoreGames</sub> | **1,636** | 1,566 | 2 | 0 | 16 |
+| 113 | [Matti Luukkainen](https://github.com/mluukkai) <sub>&#64;mluukkai</sub> | **1,630** | 1,297 | 23 | 157 | 146 |
 | 114 | [Samir B K](https://github.com/Samir-BK) <sub>&#64;Samir-BK</sub> | **1,619** | 1,558 | 9 | 0 | 11 |
 | 115 | [Kalle Ilves](https://github.com/Kaltsoon) <sub>&#64;Kaltsoon</sub> | **1,618** | 1,582 | 5 | 7 | 20 |
 | 116 | [Riku Rouvila](https://github.com/rikukissa) <sub>&#64;rikukissa</sub> | **1,605** | 936 | 118 | 307 | 244 |
@@ -1889,8 +1889,8 @@
 | 🥇 | [Ismo Vuorinen](https://github.com/ivuorinen) <sub>&#64;ivuorinen</sub> | **3,224** | #24 |
 | 🥈 | [Lennart Jern](https://github.com/lentzi90) <sub>&#64;lentzi90</sub> | **1,976** | #52 |
 | 🥉 | [Juan Antonio Osorio](https://github.com/JAORMX) <sub>&#64;JAORMX</sub> | **1,927** | #26 |
-| 4 | [Oleksandr (Alex) Sosnovshchenko](https://github.com/alexsosn) <sub>&#64;alexsosn</sub> | **1,762** | #4 |
-| 5 | [Artur Signell](https://github.com/Artur-) <sub>&#64;Artur-</sub> | **1,728** | #39 |
+| 4 | [Artur Signell](https://github.com/Artur-) <sub>&#64;Artur-</sub> | **1,791** | #38 |
+| 5 | [Oleksandr (Alex) Sosnovshchenko](https://github.com/alexsosn) <sub>&#64;alexsosn</sub> | **1,762** | #4 |
 | 6 | [Jussi Kukkonen](https://github.com/jku) <sub>&#64;jku</sub> | **1,458** | #56 |
 | 7 | [Lari Hotari](https://github.com/lhotari) <sub>&#64;lhotari</sub> | **1,117** | #44 |
 | 8 | [Tulir Asokan](https://github.com/tulir) <sub>&#64;tulir</sub> | **1,111** | #34 |

@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/gg582"><img src="https://avatars.githubusercontent.com/u/168180007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gg582"><b>이윤진(Lee Yunjin)</b></a><br><sub>&#64;gg582 · 148 followers</sub></td>
+<td><a href="https://github.com/gg582"><img src="https://avatars.githubusercontent.com/u/168180007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gg582"><b>이윤진(Lee Yunjin)</b></a><br><sub>&#64;gg582 · 147 followers</sub></td>
 <td align="right"><b>10,461</b></td>
 <td align="right">8,220</td>
 <td align="right">977</td>
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/disjukr"><img src="https://avatars.githubusercontent.com/u/690661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/disjukr"><b>JongChan Choi (Rieul)</b></a><br><sub>&#64;disjukr · 515 followers</sub></td>
+<td><a href="https://github.com/disjukr"><img src="https://avatars.githubusercontent.com/u/690661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/disjukr"><b>JongChan Choi (Rieul)</b></a><br><sub>&#64;disjukr · 516 followers</sub></td>
 <td align="right"><b>4,524</b></td>
 <td align="right">4,165</td>
 <td align="right">221</td>
@@ -953,8 +953,8 @@
 | 117 | [Roy](https://github.com/Roy-wonji) <sub>&#64;Roy-wonji</sub> | **3,103** | 1,270 | 1,164 | 22 | 643 |
 | 118 | [gosunuts](https://github.com/gosunuts) <sub>&#64;gosunuts</sub> | **3,086** | 1,731 | 462 | 391 | 491 |
 | 119 | [Sanghoon Han(Joseph)](https://github.com/joshephan) <sub>&#64;joshephan</sub> | **3,064** | 3,038 | 10 | 0 | 3 |
-| 120 | [Jinwoo Kim](https://github.com/pookjw) <sub>&#64;pookjw</sub> | **3,055** | 2,922 | 78 | 33 | 12 |
-| 121 | [Gihun Ham](https://github.com/progh2) <sub>&#64;progh2</sub> | **3,044** | 1,374 | 463 | 0 | 1,133 |
+| 120 | [Gihun Ham](https://github.com/progh2) <sub>&#64;progh2</sub> | **3,058** | 1,387 | 463 | 0 | 1,133 |
+| 121 | [Jinwoo Kim](https://github.com/pookjw) <sub>&#64;pookjw</sub> | **3,055** | 2,922 | 78 | 33 | 12 |
 | 122 | [Kuesung Park](https://github.com/guesung) <sub>&#64;guesung</sub> | **2,976** | 2,330 | 635 | 2 | 4 |
 | 123 | [Outsider](https://github.com/outsideris) <sub>&#64;outsideris</sub> | **2,960** | 2,943 | 2 | 0 | 9 |
 | 124 | [roach](https://github.com/tmdgusya) <sub>&#64;tmdgusya</sub> | **2,902** | 2,666 | 151 | 3 | 29 |

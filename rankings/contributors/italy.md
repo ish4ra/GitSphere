@@ -269,21 +269,21 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/francescobianco"><img src="https://avatars.githubusercontent.com/u/472171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francescobianco"><b>Francesco Bianco (yafb)</b></a><br><sub>&#64;francescobianco · 214 followers</sub></td>
+<td align="right"><b>6,360</b></td>
+<td align="right">5,902</td>
+<td align="right">74</td>
+<td align="right">10</td>
+<td align="right">164</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/pigreco"><img src="https://avatars.githubusercontent.com/u/7631137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pigreco"><b>Salvatore Fiandaca</b></a><br><sub>&#64;pigreco · 118 followers</sub></td>
 <td align="right"><b>6,325</b></td>
 <td align="right">6,138</td>
 <td align="right">87</td>
 <td align="right">0</td>
 <td align="right">81</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/francescobianco"><img src="https://avatars.githubusercontent.com/u/472171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francescobianco"><b>Francesco Bianco (yafb)</b></a><br><sub>&#64;francescobianco · 214 followers</sub></td>
-<td align="right"><b>6,236</b></td>
-<td align="right">5,787</td>
-<td align="right">74</td>
-<td align="right">10</td>
-<td align="right">162</td>
 </tr>
 <tr>
 <td align="right">30</td>

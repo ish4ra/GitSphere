@@ -248,86 +248,86 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/KMemphis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KMemphis/YotsubaShader"><b>KMemphis/YotsubaShader</b></a><br><sub>Yotsuba Shader is an SDK for writing shaders in C# and compiling them to SPIR-V, HLSL, GLSL, GLSL ES, MSL, CUDA, and sp…</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">5</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/juliourena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juliourena/CursoIntroHacking"><b>juliourena/CursoIntroHacking</b></a><br><sub>Curso de Introducción al Hacking</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">36</td>
 <td>Batchfile</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/gavilanch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gavilanch/BlazorMovies"><b>gavilanch/BlazorMovies</b></a></td>
 <td align="right"><b>142</b></td>
 <td align="right">116</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/morpheums.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morpheums/Binance.API.Csharp.Client"><b>morpheums/Binance.API.Csharp.Client</b></a><br><sub>C#.NET client for Binance Exchange API.</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">77</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/cesarParra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesarParra/apexdocs"><b>cesarParra/apexdocs</b></a><br><sub>Generate documentation for your Salesforce Apex Classes.</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/GianCastle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GianCastle/FiraMonaco"><b>GianCastle/FiraMonaco</b></a><br><sub>Monaco Font with Firacode ligatures and patched for Powerline 📝</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">15</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/thacuber2a03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thacuber2a03/BlockDate"><b>thacuber2a03/BlockDate</b></a> <sub>archived</sub><br><sub>A random tetrimino game made for the Playdate console.</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">11</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/rmariuzzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmariuzzo/checkboxes.js"><b>rmariuzzo/checkboxes.js</b></a><br><sub>☑️ A jQuery plugin that gives you nice powers over your checkboxes.</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Gr3gorywolf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gr3gorywolf/Yamata-launcher"><b>Gr3gorywolf/Yamata-launcher</b></a><br><sub>Yamata Launcher is a multi-platform game launcher designed to unify game catalogs, downloads, and libraries from multip…</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/xhit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhit/go-str2duration"><b>xhit/go-str2duration</b></a><br><sub>Convert string to duration in golang</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">12</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/alanhamlett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alanhamlett/readtime"><b>alanhamlett/readtime</b></a><br><sub>Calculates the time some text takes the average human to read, based on Medium&#39;s read time forumula.</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/valentineg8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valentineg8/PlacesApp"><b>valentineg8/PlacesApp</b></a></td>
 <td align="right"><b>120</b></td>
 <td align="right">44</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/KMemphis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KMemphis/YotsubaShader"><b>KMemphis/YotsubaShader</b></a><br><sub>Yotsuba Shader is an SDK for writing shaders in C# and compiling them to SPIR-V, HLSL, GLSL, GLSL ES, MSL, CUDA, and sp…</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -740,14 +740,14 @@
 | C++ | 4 | █▏ | 330 | #53 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
 | Vue | 3 | ▊ | 945 | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
 | Go | 3 | ▊ | 912 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
-| No language detected | 3 | ▊ | 260 | #37 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
+| No language detected | 3 | ▊ | 260 | #38 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
 | Shell | 2 | ▌ | 673 | #12 <a href="https://github.com/edwin170/downr1n">edwin170/downr1n</a> |
 | Lua | 2 | ▌ | 302 | #31 <a href="https://github.com/piXelicidio/locas-ants">piXelicidio/locas-ants</a> |
-| Dart | 2 | ▌ | 187 | #40 <a href="https://github.com/Gr3gorywolf/Yamata-launcher">Gr3gorywolf/Yamata-launcher</a> |
+| Dart | 2 | ▌ | 187 | #41 <a href="https://github.com/Gr3gorywolf/Yamata-launcher">Gr3gorywolf/Yamata-launcher</a> |
 | HTML | 1 | ▎ | 376 | #11 <a href="https://github.com/sgermosen/DocumentosUniversitarios">sgermosen/DocumentosUniversitarios</a> |
 | PowerShell | 1 | ▎ | 183 | #28 <a href="https://github.com/juliourena/plaintext">juliourena/plaintext</a> |
 | Objective-C | 1 | ▎ | 162 | #32 <a href="https://github.com/gbaldera/ShoppingCartExample">gbaldera/ShoppingCartExample</a> |
-| Batchfile | 1 | ▎ | 149 | #33 <a href="https://github.com/juliourena/CursoIntroHacking">juliourena/CursoIntroHacking</a> |
+| Batchfile | 1 | ▎ | 149 | #34 <a href="https://github.com/juliourena/CursoIntroHacking">juliourena/CursoIntroHacking</a> |
 | Dockerfile | 1 | ▎ | 110 | #48 <a href="https://github.com/iterativo-git/dockerdoo">iterativo-git/dockerdoo</a> |
 | Java | 1 | ▎ | 99 | #55 <a href="https://github.com/sgermosen/Spacegame">sgermosen/Spacegame</a> |
 | Elixir | 1 | ▎ | 95 | #58 <a href="https://github.com/elixirprogrammer/InstagramClonePETAL">elixirprogrammer/InstagramClonePETAL</a> |

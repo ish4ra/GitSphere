@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CM.json">JSON</a>
 
 </div>
 
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/tegha-romeo"><img src="https://avatars.githubusercontent.com/u/180978410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tegha-romeo"><b>tegha-romeo</b></a><br><sub>&#64;tegha-romeo</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">37</td>
 <td><sub>Bangante, Cameroon</sub></td>
 </tr>
@@ -249,23 +249,23 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/konraddissake1808"><img src="https://avatars.githubusercontent.com/u/87385034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konraddissake1808"><b>Konrad Dissake</b></a><br><sub>&#64;konraddissake1808</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>143</b></td>
 <td align="right">28</td>
 <td><sub>Douala, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/mystroken"><img src="https://avatars.githubusercontent.com/u/9021722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mystroken"><b>Mystro Ken</b></a><br><sub>&#64;mystroken</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">60</td>
+<td><sub>Yaounde, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/micheal-ndoh"><img src="https://avatars.githubusercontent.com/u/180943047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micheal-ndoh"><b>Micheal Ndoh</b></a><br><sub>&#64;micheal-ndoh</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">80</td>
 <td><sub>Bangante, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/mystroken"><img src="https://avatars.githubusercontent.com/u/9021722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mystroken"><b>Mystro Ken</b></a><br><sub>&#64;mystroken</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">60</td>
-<td><sub>Yaounde, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -521,24 +521,24 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/ivan-14-dev"><img src="https://avatars.githubusercontent.com/u/193777947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-14-dev"><b>BAYIGA BOGMIS Ivan</b></a><br><sub>&#64;ivan-14-dev</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">40</td>
+<td><sub>Cameroun</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/djantche"><img src="https://avatars.githubusercontent.com/u/165845809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djantche"><b>Djantche Ngamo</b></a><br><sub>&#64;djantche</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">13</td>
 <td><sub>Yaoundé, Cameroon.</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Idadelveloper"><img src="https://avatars.githubusercontent.com/u/56026636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Idadelveloper"><b>Ida</b></a><br><sub>&#64;Idadelveloper</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">119</td>
 <td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/ivan-14-dev"><img src="https://avatars.githubusercontent.com/u/193777947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-14-dev"><b>BAYIGA BOGMIS Ivan</b></a><br><sub>&#64;ivan-14-dev</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">40</td>
-<td><sub>Cameroun</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -1671,7 +1671,7 @@
 | Yaounde | 76 | ███▊ | #31 <a href="https://github.com/ken-morel">&#64;ken-morel</a> |
 | Yaoundé | 73 | ███▋ | #9 <a href="https://github.com/sangafabrice">&#64;sangafabrice</a> |
 | Bamenda | 42 | ██▏ | #11 <a href="https://github.com/donaldte">&#64;donaldte</a> |
-| Cameroun | 41 | ██ | #74 <a href="https://github.com/ivan-14-dev">&#64;ivan-14-dev</a> |
+| Cameroun | 41 | ██ | #72 <a href="https://github.com/ivan-14-dev">&#64;ivan-14-dev</a> |
 | Yaounde Cameroon | 14 | ▊ | #24 <a href="https://github.com/Clovremix">&#64;Clovremix</a> |
 | Douala Cameroon | 12 | ▋ | #19 <a href="https://github.com/patrick-thadeus01">&#64;patrick-thadeus01</a> |
 | Buea Cameroon | 12 | ▋ | #246 <a href="https://github.com/alicendeh">&#64;alicendeh</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EE.json">JSON</a>
 
 </div>
 
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/angryziber"><img src="https://avatars.githubusercontent.com/u/882016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angryziber"><b>Anton Keks</b></a><br><sub>&#64;angryziber</sub></td>
-<td align="right"><b>648</b></td>
+<td align="right"><b>649</b></td>
 <td align="right">37</td>
 <td><sub>Estonia</sub></td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/hellwolf"><img src="https://avatars.githubusercontent.com/u/186660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellwolf"><b>Miao ZhiCheng</b></a><br><sub>&#64;hellwolf</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">70</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/EricMujjona"><img src="https://avatars.githubusercontent.com/u/130629472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EricMujjona"><b>Eric Mujjona</b></a><br><sub>&#64;EricMujjona</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">11</td>
 <td><sub>Tallinn, Estonia.</sub></td>
 </tr>
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,026 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,029 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 38 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

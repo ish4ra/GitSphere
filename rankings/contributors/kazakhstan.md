@@ -414,10 +414,10 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/anuveyatsu"><img src="https://avatars.githubusercontent.com/u/17809581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anuveyatsu"><b>Anuar Ustayev (aka Anu)</b></a><br><sub>&#64;anuveyatsu · 97 followers</sub></td>
-<td align="right"><b>1,662</b></td>
-<td align="right">1,141</td>
+<td align="right"><b>1,660</b></td>
+<td align="right">1,137</td>
 <td align="right">486</td>
-<td align="right">30</td>
+<td align="right">32</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/0xAX"><img src="https://avatars.githubusercontent.com/u/2699235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xAX"><b>Alex Kuleshov</b></a><br><sub>&#64;0xAX · 3,816 followers</sub></td>
+<td><a href="https://github.com/0xAX"><img src="https://avatars.githubusercontent.com/u/2699235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xAX"><b>Alex Kuleshov</b></a><br><sub>&#64;0xAX · 3,817 followers</sub></td>
 <td align="right"><b>740</b></td>
 <td align="right">549</td>
 <td align="right">151</td>
@@ -1152,10 +1152,10 @@
 | 308 | [Akimzhan Aiganym](https://github.com/Aiganym-Akimzhan) <sub>&#64;Aiganym-Akimzhan</sub> | **197** | 72 | 29 | 22 | 0 |
 | 309 | [Andrey Khalov](https://github.com/andkhalov) <sub>&#64;andkhalov</sub> | **195** | 181 | 0 | 0 | 0 |
 | 310 | [Evgeny Shchekoldin](https://github.com/regimentor) <sub>&#64;regimentor</sub> | **195** | 161 | 22 | 0 | 1 |
-| 311 | [Olzhas Suleimen](https://github.com/ykmnkmi) <sub>&#64;ykmnkmi</sub> | **194** | 162 | 6 | 0 | 12 |
-| 312 | [Bisenali Almas](https://github.com/ba-mirza) <sub>&#64;ba-mirza</sub> | **193** | 170 | 14 | 1 | 0 |
-| 313 | [Jacqueline Franchella](https://github.com/JICako) <sub>&#64;JICako</sub> | **193** | 154 | 2 | 0 | 0 |
-| 314 | [Тоха Лис](https://github.com/ToxesFoxes) <sub>&#64;ToxesFoxes</sub> | **193** | 129 | 22 | 0 | 24 |
+| 311 | [Bisenali Almas](https://github.com/ba-mirza) <sub>&#64;ba-mirza</sub> | **193** | 170 | 14 | 1 | 0 |
+| 312 | [Jacqueline Franchella](https://github.com/JICako) <sub>&#64;JICako</sub> | **193** | 154 | 2 | 0 | 0 |
+| 313 | [Тоха Лис](https://github.com/ToxesFoxes) <sub>&#64;ToxesFoxes</sub> | **193** | 129 | 22 | 0 | 24 |
+| 314 | [Olzhas Suleimen](https://github.com/ykmnkmi) <sub>&#64;ykmnkmi</sub> | **192** | 163 | 6 | 0 | 11 |
 | 315 | [Pavel Korolev](https://github.com/pavelkorolevxyz) <sub>&#64;pavelkorolevxyz</sub> | **191** | 176 | 7 | 1 | 0 |
 | 316 | [Alar Akilbekov](https://github.com/alarxx) <sub>&#64;alarxx</sub> | **190** | 181 | 1 | 0 | 0 |
 | 317 | [Yegor Sheiko](https://github.com/QwaQ-dev) <sub>&#64;QwaQ-dev</sub> | **190** | 172 | 4 | 7 | 0 |

@@ -995,17 +995,17 @@
 | 159 | [Edvaldo Afonso](https://github.com/eadafonso) <sub>&#64;eadafonso</sub> | **201** | 112 | 79 | 2 | 5 |
 | 160 | [Pedro Edilásio Araújo Lopes](https://github.com/PEAL-26) <sub>&#64;PEAL-26</sub> | **199** | 172 | 9 | 0 | 0 |
 | 161 | [Omar Rodrigues](https://github.com/omariscode) <sub>&#64;omariscode</sub> | **198** | 172 | 5 | 0 | 2 |
-| 162 | [Francisco André](https://github.com/Mr-Francisco) <sub>&#64;Mr-Francisco</sub> | **196** | 192 | 0 | 0 | 0 |
-| 163 | [Ricardo Cayoca](https://github.com/luby404) <sub>&#64;luby404</sub> | **195** | 176 | 0 | 1 | 1 |
-| 164 | [Paulo Fernandes](https://github.com/PauloHelder) <sub>&#64;PauloHelder</sub> | **194** | 178 | 0 | 0 | 0 |
-| 165 | [José Mbenga da Costa](https://github.com/josembengacosta) <sub>&#64;josembengacosta</sub> | **191** | 181 | 0 | 0 | 0 |
-| 166 | [Gaspar Francisco Gulungo](https://github.com/gasparfranciscogulungo) <sub>&#64;gasparfranciscogulungo</sub> | **188** | 188 | 0 | 0 | 0 |
-| 167 | [Mário Salembe](https://github.com/mariosalembe23) <sub>&#64;mariosalembe23</sub> | **188** | 184 | 1 | 0 | 0 |
-| 168 | [Feliciano Domingos](https://github.com/N0736086) <sub>&#64;N0736086</sub> | **187** | 183 | 1 | 0 | 0 |
-| 169 | [Adão D. Nicolau](https://github.com/Nicolaspz) <sub>&#64;Nicolaspz</sub> | **186** | 164 | 14 | 1 | 0 |
-| 170 | [Nuno Mendes](https://github.com/nunoom) <sub>&#64;nunoom</sub> | **184** | 165 | 1 | 1 | 6 |
-| 171 | [Eclesiaste Vaz](https://github.com/EclesiasteVaz) <sub>&#64;EclesiasteVaz</sub> | **184** | 158 | 15 | 0 | 6 |
-| 172 | [Eufránio Diogo](https://github.com/EufranioDiogo) <sub>&#64;EufranioDiogo</sub> | **182** | 178 | 0 | 0 | 0 |
+| 162 | [Eufránio Diogo](https://github.com/EufranioDiogo) <sub>&#64;EufranioDiogo</sub> | **196** | 192 | 0 | 0 | 0 |
+| 163 | [Francisco André](https://github.com/Mr-Francisco) <sub>&#64;Mr-Francisco</sub> | **196** | 192 | 0 | 0 | 0 |
+| 164 | [Ricardo Cayoca](https://github.com/luby404) <sub>&#64;luby404</sub> | **195** | 176 | 0 | 1 | 1 |
+| 165 | [Paulo Fernandes](https://github.com/PauloHelder) <sub>&#64;PauloHelder</sub> | **194** | 178 | 0 | 0 | 0 |
+| 166 | [José Mbenga da Costa](https://github.com/josembengacosta) <sub>&#64;josembengacosta</sub> | **191** | 181 | 0 | 0 | 0 |
+| 167 | [Gaspar Francisco Gulungo](https://github.com/gasparfranciscogulungo) <sub>&#64;gasparfranciscogulungo</sub> | **188** | 188 | 0 | 0 | 0 |
+| 168 | [Mário Salembe](https://github.com/mariosalembe23) <sub>&#64;mariosalembe23</sub> | **188** | 184 | 1 | 0 | 0 |
+| 169 | [Feliciano Domingos](https://github.com/N0736086) <sub>&#64;N0736086</sub> | **187** | 183 | 1 | 0 | 0 |
+| 170 | [Adão D. Nicolau](https://github.com/Nicolaspz) <sub>&#64;Nicolaspz</sub> | **186** | 164 | 14 | 1 | 0 |
+| 171 | [Nuno Mendes](https://github.com/nunoom) <sub>&#64;nunoom</sub> | **184** | 165 | 1 | 1 | 6 |
+| 172 | [Eclesiaste Vaz](https://github.com/EclesiasteVaz) <sub>&#64;EclesiasteVaz</sub> | **184** | 158 | 15 | 0 | 6 |
 | 173 | [affonso](https://github.com/afonso1724) <sub>&#64;afonso1724</sub> | **182** | 166 | 0 | 0 | 0 |
 | 174 | [robson-rtp](https://github.com/robson-rp) <sub>&#64;robson-rp</sub> | **181** | 173 | 1 | 0 | 0 |
 | 175 | [Roger Agostinho](https://github.com/rogeragostinho) <sub>&#64;rogeragostinho</sub> | **181** | 169 | 2 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,411 of 2,332 discovered developers (921 awaiting measurement).
+- **Measured:** 1,411 of 2,336 discovered developers (925 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 48 of 134 in round 1.
+- **Location discovery:** term 50 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,293 followers</sub></td>
+<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,295 followers</sub></td>
 <td align="right"><b>1,001</b></td>
 <td align="right">934</td>
 <td align="right">63</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/azizbecha"><img src="https://avatars.githubusercontent.com/u/63454940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azizbecha"><b>Aziz Becha</b></a><br><sub>&#64;azizbecha · 150 followers</sub></td>
+<td><a href="https://github.com/azizbecha"><img src="https://avatars.githubusercontent.com/u/63454940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azizbecha"><b>Aziz Becha</b></a><br><sub>&#64;azizbecha · 151 followers</sub></td>
 <td align="right"><b>605</b></td>
 <td align="right">394</td>
 <td align="right">143</td>
@@ -1028,12 +1028,12 @@
 | 192 | [Raid Thabet](https://github.com/RaidThabet) <sub>&#64;RaidThabet</sub> | **278** | 220 | 22 | 2 | 9 |
 | 193 | [Imen Frigui](https://github.com/Imen-Frigui) <sub>&#64;Imen-Frigui</sub> | **277** | 276 | 1 | 0 | 0 |
 | 194 | [Krimi Ayoub](https://github.com/AyKrimino) <sub>&#64;AyKrimino</sub> | **277** | 264 | 5 | 0 | 0 |
-| 195 | [Naim Benjedou](https://github.com/BenjedouNaim) <sub>&#64;BenjedouNaim</sub> | **276** | 148 | 40 | 0 | 72 |
-| 196 | [nizar-ing](https://github.com/nizar-ing) <sub>&#64;nizar-ing</sub> | **274** | 267 | 0 | 0 | 1 |
-| 197 | [Yassine BenYahia](https://github.com/YassineBen-Yahia) <sub>&#64;YassineBen-Yahia</sub> | **272** | 254 | 1 | 0 | 0 |
-| 198 | [Zuhayr Barhoumi](https://github.com/zuhayrb) <sub>&#64;zuhayrb</sub> | **267** | 261 | 0 | 0 | 0 |
-| 199 | [Omar khecharem](https://github.com/Omar-khecharem) <sub>&#64;Omar-khecharem</sub> | **266** | 222 | 17 | 0 | 0 |
-| 200 | [Khalil Lakhdhar](https://github.com/khalillakhdhar) <sub>&#64;khalillakhdhar</sub> | **265** | 219 | 2 | 0 | 0 |
+| 195 | [Khalil Lakhdhar](https://github.com/khalillakhdhar) <sub>&#64;khalillakhdhar</sub> | **276** | 229 | 2 | 0 | 0 |
+| 196 | [Naim Benjedou](https://github.com/BenjedouNaim) <sub>&#64;BenjedouNaim</sub> | **276** | 148 | 40 | 0 | 72 |
+| 197 | [nizar-ing](https://github.com/nizar-ing) <sub>&#64;nizar-ing</sub> | **274** | 267 | 0 | 0 | 1 |
+| 198 | [Yassine BenYahia](https://github.com/YassineBen-Yahia) <sub>&#64;YassineBen-Yahia</sub> | **272** | 254 | 1 | 0 | 0 |
+| 199 | [Zuhayr Barhoumi](https://github.com/zuhayrb) <sub>&#64;zuhayrb</sub> | **267** | 261 | 0 | 0 | 0 |
+| 200 | [Omar khecharem](https://github.com/Omar-khecharem) <sub>&#64;Omar-khecharem</sub> | **266** | 222 | 17 | 0 | 0 |
 | 201 | [Ahmed BENABDALLAH](https://github.com/ahmadbenabdallah) <sub>&#64;ahmadbenabdallah</sub> | **263** | 103 | 61 | 0 | 0 |
 | 202 | [Mohamed Mehdi Gara](https://github.com/mohamedmehdigara) <sub>&#64;mohamedmehdigara</sub> | **261** | 238 | 1 | 0 | 0 |
 | 203 | [Tbini Mustapha Amin](https://github.com/Pablo-100) <sub>&#64;Pablo-100</sub> | **261** | 232 | 0 | 1 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,300 of 2,275 discovered developers (975 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 3 of 154 in round 1.
+- **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

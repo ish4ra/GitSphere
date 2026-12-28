@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DZ.json">JSON</a>
 
 </div>
 
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><a href="https://github.com/ousszizou"><img src="https://avatars.githubusercontent.com/u/26632567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ousszizou"><b>oussama djaidri</b></a><br><sub>&#64;ousszizou</sub></td>
 <td align="right"><b>191</b></td>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
@@ -736,15 +736,15 @@
 | 102 | [Toumi abderrahmane](https://github.com/abderrahmaneMustapha) <sub>&#64;abderrahmaneMustapha</sub> | **152** | 59 | <sub>Algeria</sub> |
 | 103 | [Amel Khiri](https://github.com/algerina) <sub>&#64;algerina</sub> | **150** | 125 | <sub>Algeria</sub> |
 | 104 | [Dhiya Kellouche](https://github.com/proXDhiya) <sub>&#64;proXDhiya</sub> | **150** | 32 | <sub>algeria-Chlef</sub> |
-| 105 | [Nedjwa Bouraiou](https://github.com/nedjwab) <sub>&#64;nedjwab</sub> | **150** | 31 | <sub>constantine algeria</sub> |
+| 105 | [Nedjwa Bouraiou](https://github.com/nedjwab) <sub>&#64;nedjwab</sub> | **149** | 31 | <sub>constantine algeria</sub> |
 | 106 | [MHD](https://github.com/mhdcodes) <sub>&#64;mhdcodes</sub> | **149** | 18 | <sub>Algeria</sub> |
 | 107 | [Ahmed Yacine Bouchouareb](https://github.com/chechna9) <sub>&#64;chechna9</sub> | **147** | 45 | <sub>Algeria</sub> |
 | 108 | [Rafa Houssam](https://github.com/rafa-houssam) <sub>&#64;rafa-houssam</sub> | **145** | 30 | <sub>Algeria</sub> |
 | 109 | [Rayan allali](https://github.com/Rayan-Allali) <sub>&#64;Rayan-Allali</sub> | **145** | 17 | <sub>Algiers</sub> |
 | 110 | [Habib ouldmoussa](https://github.com/Habibouldmoussa) <sub>&#64;Habibouldmoussa</sub> | **144** | 32 | <sub>Alger</sub> |
-| 111 | [Khaldi Ameur](https://github.com/KhaldiAmer) <sub>&#64;KhaldiAmer</sub> | **143** | 31 | <sub>Algeria</sub> |
-| 112 | [Dina Taklit](https://github.com/DinaTaklit) <sub>&#64;DinaTaklit</sub> | **142** | 112 | <sub>Setif, Algeria</sub> |
-| 113 | [BAHRI Abdelhak](https://github.com/Abdelhak-Bahri) <sub>&#64;Abdelhak-Bahri</sub> | **141** | 73 | <sub>Algiers</sub> |
+| 111 | [BAHRI Abdelhak](https://github.com/Abdelhak-Bahri) <sub>&#64;Abdelhak-Bahri</sub> | **143** | 73 | <sub>Algiers</sub> |
+| 112 | [Khaldi Ameur](https://github.com/KhaldiAmer) <sub>&#64;KhaldiAmer</sub> | **143** | 32 | <sub>Algeria</sub> |
+| 113 | [Dina Taklit](https://github.com/DinaTaklit) <sub>&#64;DinaTaklit</sub> | **142** | 112 | <sub>Setif, Algeria</sub> |
 | 114 | [Abderaouf Louggani](https://github.com/rx0f) <sub>&#64;rx0f</sub> | **141** | 22 | <sub>Bouira, Algeria</sub> |
 | 115 | [Mohammed Benotmane](https://github.com/Mohammed-Benotmane) <sub>&#64;Mohammed-Benotmane</sub> | **139** | 52 | <sub>Oran,Algeria</sub> |
 | 116 | [Abdallah Mehiz](https://github.com/abdallahmehiz) <sub>&#64;abdallahmehiz</sub> | **139** | 29 | <sub>Algeria</sub> |
@@ -1670,7 +1670,7 @@
 | Oran | 36 | ██▌ | #115 <a href="https://github.com/Mohammed-Benotmane">&#64;Mohammed-Benotmane</a> |
 | Constantine | 12 | ▉ | #20 <a href="https://github.com/nacerkraa">&#64;nacerkraa</a> |
 | Bejaia | 12 | ▉ | #99 <a href="https://github.com/mondher0">&#64;mondher0</a> |
-| Setif | 12 | ▉ | #112 <a href="https://github.com/DinaTaklit">&#64;DinaTaklit</a> |
+| Setif | 12 | ▉ | #113 <a href="https://github.com/DinaTaklit">&#64;DinaTaklit</a> |
 | Tiaret | 10 | ▊ | #9 <a href="https://github.com/Younes-Charfaoui">&#64;Younes-Charfaoui</a> |
 | Annaba | 10 | ▊ | #32 <a href="https://github.com/01walid">&#64;01walid</a> |
 | Batna | 8 | ▌ | #287 <a href="https://github.com/BadreddineZatout">&#64;BadreddineZatout</a> |

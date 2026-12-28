@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ME.json">JSON</a>
 
 </div>
 
@@ -1197,10 +1197,10 @@
 | 547 | [Viktor Nesic](https://github.com/vikktorn) <sub>&#64;vikktorn</sub> | **2** | 7 | <sub>Herceg Novi</sub> |
 | 548 | [Alexander F.](https://github.com/alexander-fetisov) <sub>&#64;alexander-fetisov</sub> | **2** | 6 | <sub>Montenegro</sub> |
 | 549 | [Александра Ищенко](https://github.com/AlexanderaIshchenko) <sub>&#64;AlexanderaIshchenko</sub> | **2** | 6 | <sub>Montenegro</sub> |
-| 550 | [Dmitry Kostrikin](https://github.com/kartinich) <sub>&#64;kartinich</sub> | **2** | 6 | <sub>Montenegro</sub> |
-| 551 | [Egor Uporov](https://github.com/Norfend) <sub>&#64;Norfend</sub> | **2** | 6 | <sub>Montenegro</sub> |
-| 552 | [Roman Sharafetdinov](https://github.com/romasharf) <sub>&#64;romasharf</sub> | **2** | 6 | <sub>Bar, Montenegro</sub> |
-| 553 | [Azzky](https://github.com/azzky) <sub>&#64;azzky</sub> | **2** | 5 | <sub>Bar. Montenegro</sub> |
+| 550 | [Azzky](https://github.com/azzky) <sub>&#64;azzky</sub> | **2** | 6 | <sub>Bar. Montenegro</sub> |
+| 551 | [Dmitry Kostrikin](https://github.com/kartinich) <sub>&#64;kartinich</sub> | **2** | 6 | <sub>Montenegro</sub> |
+| 552 | [Egor Uporov](https://github.com/Norfend) <sub>&#64;Norfend</sub> | **2** | 6 | <sub>Montenegro</sub> |
+| 553 | [Roman Sharafetdinov](https://github.com/romasharf) <sub>&#64;romasharf</sub> | **2** | 6 | <sub>Bar, Montenegro</sub> |
 | 554 | [Egor Rodygin](https://github.com/crayday) <sub>&#64;crayday</sub> | **2** | 5 | <sub>Montenegro, Budva</sub> |
 | 555 | [luka999](https://github.com/LukaMugosa) <sub>&#64;LukaMugosa</sub> | **2** | 5 | <sub>Podgorica, Montenegro</sub> |
 | 556 | [Maksim Zaikov](https://github.com/makscraft) <sub>&#64;makscraft</sub> | **2** | 5 | <sub>Budva, Montenegro</sub> |

@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/marian2js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marian2js/opengoat"><b>marian2js/opengoat</b></a><br><sub>Build organizations of OpenClaw agents that coordinate work across Codex, Claude Code, Cursor, OpenCode, and more 🐐 🐐…</sub></td>
 <td align="right"><b>436</b></td>
-<td align="right">54</td>
+<td align="right">53</td>
 <td>TypeScript</td>
 </tr>
 <tr>

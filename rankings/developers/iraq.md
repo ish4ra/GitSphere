@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Ha3MrX"><img src="https://avatars.githubusercontent.com/u/33704360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ha3MrX"><b>Ha3MrX</b></a><br><sub>&#64;Ha3MrX</sub></td>
-<td align="right"><b>2,095</b></td>
+<td align="right"><b>2,094</b></td>
 <td align="right">14</td>
 <td><sub>Iraq</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/broosk1993"><img src="https://avatars.githubusercontent.com/u/5348148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/broosk1993"><b>Brusk Awat</b></a><br><sub>&#64;broosk1993</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">31</td>
 <td><sub>Sulaymaniyah, Iraq</sub></td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/somarkn99"><img src="https://avatars.githubusercontent.com/u/44697004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/somarkn99"><b>Somar Kesen</b></a><br><sub>&#64;somarkn99</sub></td>
 <td align="right"><b>119</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><sub>Iraq, Erbil</sub></td>
 </tr>
 <tr>

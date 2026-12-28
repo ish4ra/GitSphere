@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/WorldEdit-BE"><b>SIsilicon/WorldEdit-BE</b></a><br><sub>A Minecraft Bedrock addon port of the famous WorldEdit mod for Minecraft: Java Edition.</sub></td>
 <td align="right"><b>439</b></td>
-<td align="right">61</td>
+<td align="right">62</td>
 <td>TypeScript</td>
 </tr>
 <tr>

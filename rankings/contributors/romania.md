@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/liviuepure"><img src="https://avatars.githubusercontent.com/u/154281278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liviuepure"><b>Liviu Epure</b></a><br><sub>&#64;liviuepure · 142 followers</sub></td>
+<td><a href="https://github.com/liviuepure"><img src="https://avatars.githubusercontent.com/u/154281278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liviuepure"><b>Liviu Epure</b></a><br><sub>&#64;liviuepure · 143 followers</sub></td>
 <td align="right"><b>2,883</b></td>
 <td align="right">2,858</td>
 <td align="right">16</td>
@@ -943,7 +943,7 @@
 | 107 | [gabimoncha](https://github.com/gabimoncha) <sub>&#64;gabimoncha</sub> | **1,255** | 928 | 240 | 5 | 53 |
 | 108 | [Cristian Bidea](https://github.com/phaser) <sub>&#64;phaser</sub> | **1,250** | 688 | 283 | 0 | 266 |
 | 109 | [Melcher Robert](https://github.com/meroxdotdev) <sub>&#64;meroxdotdev</sub> | **1,230** | 1,215 | 2 | 0 | 0 |
-| 110 | [Laurențiu Nicola](https://github.com/lnicola) <sub>&#64;lnicola</sub> | **1,206** | 896 | 120 | 112 | 54 |
+| 110 | [Laurențiu Nicola](https://github.com/lnicola) <sub>&#64;lnicola</sub> | **1,195** | 882 | 121 | 113 | 57 |
 | 111 | [Flavius Cojocaru](https://github.com/flvvius) <sub>&#64;flvvius</sub> | **1,193** | 1,073 | 100 | 7 | 1 |
 | 112 | [Tiberiu Ichim](https://github.com/tiberiuichim) <sub>&#64;tiberiuichim</sub> | **1,192** | 938 | 209 | 30 | 2 |
 | 113 | [Ghiță Bizău](https://github.com/GhitaB) <sub>&#64;GhitaB</sub> | **1,192** | 779 | 218 | 193 | 0 |
@@ -1190,14 +1190,14 @@
 | 346 | [WillYum](https://github.com/WillYuum) <sub>&#64;WillYuum</sub> | **221** | 204 | 8 | 0 | 1 |
 | 347 | [Alexandru S.](https://github.com/rainbowdashh) <sub>&#64;rainbowdashh</sub> | **221** | 192 | 0 | 0 | 0 |
 | 348 | [Adrian Florescu](https://github.com/adyz) <sub>&#64;adyz</sub> | **221** | 176 | 44 | 0 | 0 |
-| 349 | [Cezar Halmagean](https://github.com/chalmagean) <sub>&#64;chalmagean</sub> | **220** | 211 | 1 | 0 | 3 |
-| 350 | [Claudiu Padure](https://github.com/zKlau) <sub>&#64;zKlau</sub> | **217** | 132 | 21 | 24 | 24 |
-| 351 | [Paul Negoescu](https://github.com/PaulNegoescu) <sub>&#64;PaulNegoescu</sub> | **215** | 177 | 34 | 0 | 0 |
-| 352 | [v.andriichuk](https://github.com/vvandriichuk) <sub>&#64;vvandriichuk</sub> | **215** | 157 | 7 | 0 | 2 |
-| 353 | [Pastin Maria](https://github.com/ivopastin) <sub>&#64;ivopastin</sub> | **214** | 203 | 8 | 0 | 0 |
-| 354 | [Cristian Bica](https://github.com/cristianbica) <sub>&#64;cristianbica</sub> | **212** | 205 | 3 | 0 | 0 |
-| 355 | [Evgeni Rusev](https://github.com/evgenirusev) <sub>&#64;evgenirusev</sub> | **207** | 202 | 0 | 0 | 0 |
-| 356 | [Alex Morega](https://github.com/mgax) <sub>&#64;mgax</sub> | **207** | 160 | 20 | 12 | 4 |
+| 349 | [Alex Morega](https://github.com/mgax) <sub>&#64;mgax</sub> | **221** | 173 | 20 | 12 | 4 |
+| 350 | [Cezar Halmagean](https://github.com/chalmagean) <sub>&#64;chalmagean</sub> | **220** | 211 | 1 | 0 | 3 |
+| 351 | [Claudiu Padure](https://github.com/zKlau) <sub>&#64;zKlau</sub> | **217** | 132 | 21 | 24 | 24 |
+| 352 | [Paul Negoescu](https://github.com/PaulNegoescu) <sub>&#64;PaulNegoescu</sub> | **215** | 177 | 34 | 0 | 0 |
+| 353 | [v.andriichuk](https://github.com/vvandriichuk) <sub>&#64;vvandriichuk</sub> | **215** | 157 | 7 | 0 | 2 |
+| 354 | [Pastin Maria](https://github.com/ivopastin) <sub>&#64;ivopastin</sub> | **214** | 203 | 8 | 0 | 0 |
+| 355 | [Cristian Bica](https://github.com/cristianbica) <sub>&#64;cristianbica</sub> | **212** | 205 | 3 | 0 | 0 |
+| 356 | [Evgeni Rusev](https://github.com/evgenirusev) <sub>&#64;evgenirusev</sub> | **207** | 202 | 0 | 0 | 0 |
 | 357 | [Bogdan Stirbat](https://github.com/BogdanStirbat) <sub>&#64;BogdanStirbat</sub> | **206** | 204 | 0 | 0 | 0 |
 | 358 | [Madalin Ilie](https://github.com/ludovicianul) <sub>&#64;ludovicianul</sub> | **206** | 199 | 5 | 0 | 1 |
 | 359 | [Maksym Stepanenko](https://github.com/mstepan) <sub>&#64;mstepan</sub> | **206** | 194 | 3 | 0 | 0 |

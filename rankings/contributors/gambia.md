@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/stepskeita"><img src="https://avatars.githubusercontent.com/u/71987741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepskeita"><b>STEPS KEITA</b></a><br><sub>&#64;stepskeita · 30 followers</sub></td>
+<td><a href="https://github.com/stepskeita"><img src="https://avatars.githubusercontent.com/u/71987741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepskeita"><b>STEPS KEITA</b></a><br><sub>&#64;stepskeita · 31 followers</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">76</td>
 <td align="right">3</td>

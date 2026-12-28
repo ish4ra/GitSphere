@@ -668,59 +668,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/lata-hub-43.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lata-hub-43/eventide-h9-max-plugin-bundle"><b>lata-hub-43/eventide-h9-max-plugin-bundle</b></a><br><sub>Eventide H9 Max Plugin Bundle is an audio effects suite that runs the H9 algorithm collection inside VST, AU, and AAX h…</sub></td>
+<td align="right"><b>435</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/annadelgado23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/annadelgado23/audio-ease-indoor"><b>annadelgado23/audio-ease-indoor</b></a><br><sub>Audio Ease Indoor is a convolution reverb plugin for adding room and space ambience on Windows. Includes impulse respon…</sub></td>
+<td align="right"><b>434</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/rain-star71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rain-star71/inspect-ai"><b>rain-star71/inspect-ai</b></a><br><sub>For ML teams auditing model behavior, Inspect AI is the Python framework that runs structured evaluations and logs ever…</sub></td>
+<td align="right"><b>433</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/noeldelgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noeldelgado/gemini-scrollbar"><b>noeldelgado/gemini-scrollbar</b></a><br><sub>:first&#95;quarter&#95;moon: Custom overlay-scrollbars with native scrolling mechanism for web applications</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">61</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/AlexandroMtzG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexandroMtzG/remix-page-blocks"><b>AlexandroMtzG/remix-page-blocks</b></a><br><sub>Simple page block editor with Remix and Tailwind CSS.</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">54</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/marcosrivasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosrivasr/bootstrap5-website"><b>marcosrivasr/bootstrap5-website</b></a><br><sub>Archivos para poder seguir el tutorial para crear tu primer sitio web con Boostrap 5</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">289</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/aMarCruz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aMarCruz/react-native-text-size"><b>aMarCruz/react-native-text-size</b></a><br><sub>Measure text accurately before laying it out and get font information from your App.</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">107</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/firefox-nordic-theme"><b>EliverLara/firefox-nordic-theme</b></a><br><sub>:snowflake: A dark theme for firefox theme created using the awesome Nord color palette.</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">19</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/coderdiaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderdiaz/vue-datasource"><b>coderdiaz/vue-datasource</b></a> <sub>archived</sub><br><sub>A vue.js component to create dynamic tables</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">91</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/LeonidasEsteban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeonidasEsteban/easybank-learning-sass"><b>LeonidasEsteban/easybank-learning-sass</b></a><br><sub>I&#39;m learning sass in a live streaming</sub></td>
-<td align="right"><b>402</b></td>
-<td align="right">27</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ONElua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONElua/AdrenalineBubbleManager"><b>ONElua/AdrenalineBubbleManager</b></a><br><sub>Create and organize your direct adrenaline bubbles.</sub></td>
-<td align="right"><b>400</b></td>
-<td align="right">32</td>
-<td>Lua</td>
 </tr>
 </tbody>
 </table>
@@ -728,28 +728,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by JavaScript (14 repositories)</summary>
+<summary><b>24 languages</b> — led by JavaScript (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 14 | ████████ | 16k | #7 <a href="https://github.com/BoxFactura/pulltorefresh.js">BoxFactura/pulltorefresh.js</a> |
-| Python | 13 | ███████▍ | 12k | #13 <a href="https://github.com/AdrMXR/KitHack">AdrMXR/KitHack</a> |
-| No language detected | 9 | █████▏ | 29k | #1 <a href="https://github.com/FavioVazquez/ds-cheatsheets">FavioVazquez/ds-cheatsheets</a> |
-| C# | 7 | ████ | 18k | #4 <a href="https://github.com/Live-Charts/Live-Charts">Live-Charts/Live-Charts</a> |
-| CSS | 6 | ███▍ | 7.1k | #9 <a href="https://github.com/EliverLara/Nordic">EliverLara/Nordic</a> |
-| Shell | 5 | ██▉ | 14k | #2 <a href="https://github.com/sstephenson/bats">sstephenson/bats</a> |
-| TypeScript | 5 | ██▉ | 4.7k | #12 <a href="https://github.com/alfonsobries/vue-tailwind">alfonsobries/vue-tailwind</a> |
-| HTML | 5 | ██▉ | 2.7k | #50 <a href="https://github.com/foobar404/wave.js">foobar404/wave.js</a> |
-| Ruby | 4 | ██▎ | 2.8k | #38 <a href="https://github.com/crowdint/rails3-jquery-autocomplete">crowdint/rails3-jquery-autocomplete</a> |
-| Objective-C | 4 | ██▎ | 2.7k | #41 <a href="https://github.com/christianroman/CRGradientNavigationBar">christianroman/CRGradientNavigationBar</a> |
-| Lua | 4 | ██▎ | 2.5k | #33 <a href="https://github.com/cldrn/nmap-nse-scripts">cldrn/nmap-nse-scripts</a> |
-| C++ | 3 | █▊ | 2.7k | #17 <a href="https://github.com/Nitrux/maui-shell">Nitrux/maui-shell</a> |
-| QML | 3 | █▊ | 2.4k | #21 <a href="https://github.com/luisbocanegra/plasma-panel-colorizer">luisbocanegra/plasma-panel-colorizer</a> |
-| Java | 3 | █▊ | 1.9k | #44 <a href="https://github.com/ByoxCode/DrawView">ByoxCode/DrawView</a> |
-| Rust | 3 | █▊ | 1.8k | #60 <a href="https://github.com/alicesystems66/pymol">alicesystems66/pymol</a> |
-| CoffeeScript | 2 | █▏ | 2.7k | #15 <a href="https://github.com/sstephenson/eco">sstephenson/eco</a> |
-| Assembly | 2 | █▏ | 2.7k | #11 <a href="https://github.com/nanochess/bootOS">nanochess/bootOS</a> |
-| PHP | 2 | █▏ | 1.3k | #52 <a href="https://github.com/marcosrivasr/Curso-PHP-MySQL">marcosrivasr/Curso-PHP-MySQL</a> |
+| JavaScript | 13 | ████████ | 15k | #7 <a href="https://github.com/BoxFactura/pulltorefresh.js">BoxFactura/pulltorefresh.js</a> |
+| Python | 13 | ████████ | 12k | #13 <a href="https://github.com/AdrMXR/KitHack">AdrMXR/KitHack</a> |
+| No language detected | 9 | █████▌ | 29k | #1 <a href="https://github.com/FavioVazquez/ds-cheatsheets">FavioVazquez/ds-cheatsheets</a> |
+| C# | 7 | ████▎ | 18k | #4 <a href="https://github.com/Live-Charts/Live-Charts">Live-Charts/Live-Charts</a> |
+| CSS | 6 | ███▊ | 7.1k | #9 <a href="https://github.com/EliverLara/Nordic">EliverLara/Nordic</a> |
+| Rust | 6 | ███▊ | 3.1k | #60 <a href="https://github.com/alicesystems66/pymol">alicesystems66/pymol</a> |
+| Shell | 5 | ███▏ | 14k | #2 <a href="https://github.com/sstephenson/bats">sstephenson/bats</a> |
+| TypeScript | 5 | ███▏ | 4.7k | #12 <a href="https://github.com/alfonsobries/vue-tailwind">alfonsobries/vue-tailwind</a> |
+| Ruby | 4 | ██▌ | 2.8k | #38 <a href="https://github.com/crowdint/rails3-jquery-autocomplete">crowdint/rails3-jquery-autocomplete</a> |
+| Objective-C | 4 | ██▌ | 2.7k | #41 <a href="https://github.com/christianroman/CRGradientNavigationBar">christianroman/CRGradientNavigationBar</a> |
+| HTML | 4 | ██▌ | 2.3k | #50 <a href="https://github.com/foobar404/wave.js">foobar404/wave.js</a> |
+| C++ | 3 | █▉ | 2.7k | #17 <a href="https://github.com/Nitrux/maui-shell">Nitrux/maui-shell</a> |
+| QML | 3 | █▉ | 2.4k | #21 <a href="https://github.com/luisbocanegra/plasma-panel-colorizer">luisbocanegra/plasma-panel-colorizer</a> |
+| Lua | 3 | █▉ | 2.1k | #33 <a href="https://github.com/cldrn/nmap-nse-scripts">cldrn/nmap-nse-scripts</a> |
+| Java | 3 | █▉ | 1.9k | #44 <a href="https://github.com/ByoxCode/DrawView">ByoxCode/DrawView</a> |
+| CoffeeScript | 2 | █▎ | 2.7k | #15 <a href="https://github.com/sstephenson/eco">sstephenson/eco</a> |
+| Assembly | 2 | █▎ | 2.7k | #11 <a href="https://github.com/nanochess/bootOS">nanochess/bootOS</a> |
+| PHP | 2 | █▎ | 1.3k | #52 <a href="https://github.com/marcosrivasr/Curso-PHP-MySQL">marcosrivasr/Curso-PHP-MySQL</a> |
 | SCSS | 1 | ▋ | 1.3k | #22 <a href="https://github.com/eddiesigner/liebling">eddiesigner/liebling</a> |
 | Swift | 1 | ▋ | 1.1k | #28 <a href="https://github.com/ronaldo-avalos/Maya">ronaldo-avalos/Maya</a> |
 | Go | 1 | ▋ | 704 | #51 <a href="https://github.com/gbrayhan/microservices-go">gbrayhan/microservices-go</a> |
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 400 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 408 stars; 150 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

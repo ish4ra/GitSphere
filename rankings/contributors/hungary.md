@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/l1x"><img src="https://avatars.githubusercontent.com/u/20079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l1x"><b>Istvan</b></a><br><sub>&#64;l1x · 144 followers</sub></td>
+<td><a href="https://github.com/l1x"><img src="https://avatars.githubusercontent.com/u/20079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l1x"><b>Istvan</b></a><br><sub>&#64;l1x · 143 followers</sub></td>
 <td align="right"><b>4,856</b></td>
 <td align="right">4,038</td>
 <td align="right">329</td>

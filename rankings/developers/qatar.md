@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/QA.json">JSON</a>
 
 </div>
 
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/nirzaf"><img src="https://avatars.githubusercontent.com/u/18024930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirzaf"><b>M.F.M Fazrin</b></a><br><sub>&#64;nirzaf</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">1,262</td>
 <td><sub>Doha - Qatar</sub></td>
 </tr>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/s4rv4d"><img src="https://avatars.githubusercontent.com/u/28919497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s4rv4d"><b>serverConnected</b></a><br><sub>&#64;s4rv4d</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">151</td>
+<td align="right"><b>86</b></td>
+<td align="right">152</td>
 <td><sub>Doha,Qatar</sub></td>
 </tr>
 <tr>
@@ -825,26 +825,26 @@
 | 191 | [Amir Nasr](https://github.com/VoidZero69) <sub>&#64;VoidZero69</sub> | **10** | 13 | <sub>Qatar</sub> |
 | 192 | [Fathima.P](https://github.com/fathihh) <sub>&#64;fathihh</sub> | **10** | 12 | <sub>DOHA,QATAR</sub> |
 | 193 | [Aly Soliman](https://github.com/zkander) <sub>&#64;zkander</sub> | **10** | 12 | <sub>Doha, Qatar</sub> |
-| 194 | [Layan Alwattar](https://github.com/Layan-Alwattar) <sub>&#64;Layan-Alwattar</sub> | **10** | 9 | <sub>Asia/Qatar</sub> |
-| 195 | [Muhammad Asif Khan](https://github.com/muasifk) <sub>&#64;muasifk</sub> | **10** | 8 | <sub>Qatar</sub> |
-| 196 | [Syed Zubair](https://github.com/syedz9) <sub>&#64;syedz9</sub> | **10** | 6 | <sub>Doha, Qatar</sub> |
-| 197 | [Akshay Ravikumar](https://github.com/akshxy12) <sub>&#64;akshxy12</sub> | **10** | 5 | <sub>Doha, Qatar</sub> |
-| 198 | [Anas](https://github.com/anasrustom) <sub>&#64;anasrustom</sub> | **10** | 5 | <sub>Doha, Qatar</sub> |
-| 199 | [Omar Almafalani](https://github.com/omaralmafalani) <sub>&#64;omaralmafalani</sub> | **10** | 3 | <sub>Qatar</sub> |
-| 200 | [MD RASEL HOSSEN](https://github.com/mdraselhossen) <sub>&#64;mdraselhossen</sub> | **9** | 180 | <sub>Doha,Qatar</sub> |
-| 201 | [Sami Elkady](https://github.com/unixsam) <sub>&#64;unixsam</sub> | **9** | 109 | <sub>Doha, Qatar</sub> |
-| 202 | [Snowy](https://github.com/Snowy7x) <sub>&#64;Snowy7x</sub> | **9** | 78 | <sub>Qatar</sub> |
-| 203 | [meldaw](https://github.com/meldaw84) <sub>&#64;meldaw84</sub> | **9** | 75 | <sub>Qatar</sub> |
-| 204 | [Bekir S. Ciftler](https://github.com/bsciftler) <sub>&#64;bsciftler</sub> | **9** | 61 | <sub>Doha, Qatar</sub> |
-| 205 | [Abiola Martins](https://github.com/Abmart0803) <sub>&#64;Abmart0803</sub> | **9** | 60 | <sub>Doha, Qatar</sub> |
-| 206 | [MD MEHERAJ HOSSEN](https://github.com/MdMeherajHossen1) <sub>&#64;MdMeherajHossen1</sub> | **9** | 50 | <sub>DOHA, QATAR</sub> |
-| 207 | [Aadil Khalifa](https://github.com/aadilkhalifa) <sub>&#64;aadilkhalifa</sub> | **9** | 28 | <sub>Doha, Qatar</sub> |
-| 208 | [Islam Hafez](https://github.com/islamhafez0) <sub>&#64;islamhafez0</sub> | **9** | 20 | <sub>Qatar, Doha</sub> |
-| 209 | [Reza Moghaddam](https://github.com/rm1dev) <sub>&#64;rm1dev</sub> | **9** | 20 | <sub>Qatar</sub> |
-| 210 | [Vyshnav Rajesh](https://github.com/vyshnvv) <sub>&#64;vyshnvv</sub> | **9** | 19 | <sub>Doha, Qatar</sub> |
-| 211 | [Mohamed Ghoul](https://github.com/mohamedghoul) <sub>&#64;mohamedghoul</sub> | **9** | 18 | <sub>Doha, Qatar</sub> |
-| 212 | [Rana Ayman](https://github.com/RanaAymann) <sub>&#64;RanaAymann</sub> | **9** | 13 | <sub>Doha, Qatar</sub> |
-| 213 | [Aysha Sithara](https://github.com/Aysha-sithara) <sub>&#64;Aysha-sithara</sub> | **9** | 9 | <sub>Qatar</sub> |
+| 194 | [Aysha Sithara](https://github.com/Aysha-sithara) <sub>&#64;Aysha-sithara</sub> | **10** | 9 | <sub>Qatar</sub> |
+| 195 | [Layan Alwattar](https://github.com/Layan-Alwattar) <sub>&#64;Layan-Alwattar</sub> | **10** | 9 | <sub>Asia/Qatar</sub> |
+| 196 | [Muhammad Asif Khan](https://github.com/muasifk) <sub>&#64;muasifk</sub> | **10** | 8 | <sub>Qatar</sub> |
+| 197 | [Syed Zubair](https://github.com/syedz9) <sub>&#64;syedz9</sub> | **10** | 6 | <sub>Doha, Qatar</sub> |
+| 198 | [Akshay Ravikumar](https://github.com/akshxy12) <sub>&#64;akshxy12</sub> | **10** | 5 | <sub>Doha, Qatar</sub> |
+| 199 | [Anas](https://github.com/anasrustom) <sub>&#64;anasrustom</sub> | **10** | 5 | <sub>Doha, Qatar</sub> |
+| 200 | [Omar Almafalani](https://github.com/omaralmafalani) <sub>&#64;omaralmafalani</sub> | **10** | 3 | <sub>Qatar</sub> |
+| 201 | [MD RASEL HOSSEN](https://github.com/mdraselhossen) <sub>&#64;mdraselhossen</sub> | **9** | 180 | <sub>Doha,Qatar</sub> |
+| 202 | [Sami Elkady](https://github.com/unixsam) <sub>&#64;unixsam</sub> | **9** | 109 | <sub>Doha, Qatar</sub> |
+| 203 | [Snowy](https://github.com/Snowy7x) <sub>&#64;Snowy7x</sub> | **9** | 78 | <sub>Qatar</sub> |
+| 204 | [meldaw](https://github.com/meldaw84) <sub>&#64;meldaw84</sub> | **9** | 75 | <sub>Qatar</sub> |
+| 205 | [Bekir S. Ciftler](https://github.com/bsciftler) <sub>&#64;bsciftler</sub> | **9** | 61 | <sub>Doha, Qatar</sub> |
+| 206 | [Abiola Martins](https://github.com/Abmart0803) <sub>&#64;Abmart0803</sub> | **9** | 60 | <sub>Doha, Qatar</sub> |
+| 207 | [MD MEHERAJ HOSSEN](https://github.com/MdMeherajHossen1) <sub>&#64;MdMeherajHossen1</sub> | **9** | 50 | <sub>DOHA, QATAR</sub> |
+| 208 | [Aadil Khalifa](https://github.com/aadilkhalifa) <sub>&#64;aadilkhalifa</sub> | **9** | 28 | <sub>Doha, Qatar</sub> |
+| 209 | [Islam Hafez](https://github.com/islamhafez0) <sub>&#64;islamhafez0</sub> | **9** | 20 | <sub>Qatar, Doha</sub> |
+| 210 | [Reza Moghaddam](https://github.com/rm1dev) <sub>&#64;rm1dev</sub> | **9** | 20 | <sub>Qatar</sub> |
+| 211 | [Vyshnav Rajesh](https://github.com/vyshnvv) <sub>&#64;vyshnvv</sub> | **9** | 19 | <sub>Doha, Qatar</sub> |
+| 212 | [Mohamed Ghoul](https://github.com/mohamedghoul) <sub>&#64;mohamedghoul</sub> | **9** | 18 | <sub>Doha, Qatar</sub> |
+| 213 | [Rana Ayman](https://github.com/RanaAymann) <sub>&#64;RanaAymann</sub> | **9** | 13 | <sub>Doha, Qatar</sub> |
 | 214 | [Tra Bui](https://github.com/tpbui) <sub>&#64;tpbui</sub> | **9** | 8 | <sub>Doha, Qatar</sub> |
 | 215 | [SawSan.Othman](https://github.com/SawSanOthman) <sub>&#64;SawSanOthman</sub> | **9** | 7 | <sub>Qatar</sub> |
 | 216 | [Jad](https://github.com/jnh12) <sub>&#64;jnh12</sub> | **9** | 2 | <sub>Doha, Qatar</sub> |
@@ -983,8 +983,8 @@
 | 341 | [Ameen Abdul Salam](https://github.com/ameenclick) <sub>&#64;ameenclick</sub> | **5** | 42 | <sub>Doha, Qatar</sub> |
 | 342 | [Jomy Sebastian](https://github.com/jomyseb811) <sub>&#64;jomyseb811</sub> | **5** | 38 | <sub>Al-wakrah</sub> |
 | 343 | [Tamer](https://github.com/Tamoura) <sub>&#64;Tamoura</sub> | **5** | 37 | <sub>Qatar</sub> |
-| 344 | [Albaraa M](https://github.com/AlbaraaAloush) <sub>&#64;AlbaraaAloush</sub> | **5** | 27 | <sub>Doha, Qatar</sub> |
-| 345 | [Abdelaziz Nour](https://github.com/abdelaziz-nour) <sub>&#64;abdelaziz-nour</sub> | **5** | 26 | <sub>Qatar</sub> |
+| 344 | [Abdelaziz Nour](https://github.com/abdelaziz-nour) <sub>&#64;abdelaziz-nour</sub> | **5** | 27 | <sub>Qatar</sub> |
+| 345 | [Albaraa M](https://github.com/AlbaraaAloush) <sub>&#64;AlbaraaAloush</sub> | **5** | 27 | <sub>Doha, Qatar</sub> |
 | 346 | [Sidi Chaikh](https://github.com/sidi34308) <sub>&#64;sidi34308</sub> | **5** | 26 | <sub>Doha, Qatar</sub> |
 | 347 | [Bassil Elshenawy](https://github.com/basil9584) <sub>&#64;basil9584</sub> | **5** | 24 | <sub>Doha, Qatar</sub> |
 | 348 | [Tasir](https://github.com/boss2236) <sub>&#64;boss2236</sub> | **5** | 20 | <sub>Doha, Qatar</sub> |

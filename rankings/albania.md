@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AL.json">JSON</a>
 
 </div>
 
@@ -178,52 +178,52 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/orgito1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orgito1015/free-cybersecurity-certifications"><b>orgito1015/free-cybersecurity-certifications</b></a><br><sub>In this repository, you will find a collection of free cybersecurity courses, each offering a certificate upon completi…</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">20</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/gutogalego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gutogalego/roadmap-dev"><b>gutogalego/roadmap-dev</b></a></td>
 <td align="right"><b>176</b></td>
 <td align="right">37</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/bet-blocker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bet-blocker/bet-blocker"><b>bet-blocker/bet-blocker</b></a><br><sub>A ideia desse software e servidor como um bloqueador de sites de apostas</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/fadion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadion/Maneuver"><b>fadion/Maneuver</b></a><br><sub>Easily deploy Laravel projects via FTP or SFTP, using Git for versioning</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">24</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/edisonneza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edisonneza/jspdf-invoice-template"><b>edisonneza/jspdf-invoice-template</b></a><br><sub>PDF template created to generate invoices based on props object. Using jsPDF library.</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">43</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/eneajaho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eneajaho/ngx-isr"><b>eneajaho/ngx-isr</b></a> <sub>archived</sub><br><sub>Incremental Static Regeneration for Angular</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/tiktok-autouploader"><b>redianmarku/tiktok-autouploader</b></a><br><sub>A python script that can automatically upload in Tiktok.</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">45</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/orgito1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orgito1015/free-cybersecurity-certifications"><b>orgito1015/free-cybersecurity-certifications</b></a><br><sub>In this repository, you will find a collection of free cybersecurity courses, each offering a certificate upon completi…</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">14</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -737,7 +737,7 @@
 | Python | 15 | ███████ | 1.2k | #18 <a href="https://github.com/redianmarku/Django-Twitter-Clone">redianmarku/Django-Twitter-Clone</a> |
 | PHP | 9 | ████▎ | 1.9k | #4 <a href="https://github.com/banago/PHPloy">banago/PHPloy</a> |
 | Shell | 6 | ██▉ | 2.0k | #3 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |
-| No language detected | 6 | ██▉ | 443 | #29 <a href="https://github.com/orgito1015/free-cybersecurity-certifications">orgito1015/free-cybersecurity-certifica…</a> |
+| No language detected | 6 | ██▉ | 509 | #23 <a href="https://github.com/orgito1015/free-cybersecurity-certifications">orgito1015/free-cybersecurity-certifica…</a> |
 | Go | 4 | █▉ | 815 | #9 <a href="https://github.com/satellity/satellity">satellity/satellity</a> |
 | HTML | 3 | █▍ | 604 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
 | CSS | 3 | █▍ | 441 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 26 stars; 150 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
-- **Location discovery:** term 115 of 141 in round 1.
+- **Location discovery:** term 118 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

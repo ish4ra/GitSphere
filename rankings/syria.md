@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ahmed-alnassif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-alnassif/GKID-Kernels"><b>ahmed-alnassif/GKID-Kernels</b></a><br><sub>Blazing-fast GKI kernels with KernelSU / ReSukiSU + SUSFS, Baseband Guard, 300Hz, BBRv3, MGLRU &amp; battery/performance op…</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">70</td>
+<td align="right"><b>115</b></td>
+<td align="right">71</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | Blade | 6 | ██▌ | 201 | #51 <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise">Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;dia…</a> |
 | C++ | 5 | ██▏ | 301 | #24 <a href="https://github.com/YamanQD/AntWare">YamanQD/AntWare</a> |
 | PHP | 5 | ██▏ | 154 | #49 <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-ERP-private">Eng-Hasan-Hajjar/gg-repository-ERP-priv…</a> |
-| Shell | 4 | █▋ | 357 | #10 <a href="https://github.com/firasuke/mussel">firasuke/mussel</a> |
+| Shell | 4 | █▋ | 358 | #10 <a href="https://github.com/firasuke/mussel">firasuke/mussel</a> |
 | NetLogo | 2 | ▉ | 66 | #72 <a href="https://github.com/Eng-Hasan-Hajjar/Simulating-Concurrent-and-Balanced-Forces-in-Dynamic-Systems-Using-NetLogo">Eng-Hasan-Hajjar/Simulating-Concurrent-…</a> |
 | C# | 2 | ▉ | 55 | #89 <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven">omar-mahfouz/Evolution-of-Deep-Neural-N…</a> |
 | Jupyter Notebook | 1 | ▍ | 4.3k | #1 <a href="https://github.com/evoiz/Agentic-Design-Patterns">evoiz/Agentic-Design-Patterns</a> |
@@ -763,7 +763,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
-- **Location discovery:** term 87 of 136 in round 1.
+- **Location discovery:** term 90 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

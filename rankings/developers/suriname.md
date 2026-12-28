@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/rafageist"><img src="https://avatars.githubusercontent.com/u/25892480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafageist"><b>Rafa Rodríguez</b></a><br><sub>&#64;rafageist</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">46</td>
-<td><sub>Paramaribo, Suriname</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/JhonatanJavierDev"><img src="https://avatars.githubusercontent.com/u/74806674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JhonatanJavierDev"><b>Jhonatan Javier Corella Pérez</b></a><br><sub>&#64;JhonatanJavierDev</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">33</td>
 <td><sub>Paramaribo</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/rafageist"><img src="https://avatars.githubusercontent.com/u/25892480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafageist"><b>Rafa Rodríguez</b></a><br><sub>&#64;rafageist</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">47</td>
+<td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>

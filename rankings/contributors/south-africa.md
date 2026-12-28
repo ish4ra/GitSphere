@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;514k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;515k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
 
 </div>
 
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/leonvanzyl"><img src="https://avatars.githubusercontent.com/u/78896180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonvanzyl"><b>Leon van Zyl</b></a><br><sub>&#64;leonvanzyl · 823 followers</sub></td>
+<td><a href="https://github.com/leonvanzyl"><img src="https://avatars.githubusercontent.com/u/78896180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonvanzyl"><b>Leon van Zyl</b></a><br><sub>&#64;leonvanzyl · 824 followers</sub></td>
 <td align="right"><b>2,560</b></td>
 <td align="right">1,523</td>
 <td align="right">559</td>
@@ -377,15 +377,6 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/roryp"><img src="https://avatars.githubusercontent.com/u/6388864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roryp"><b>Rory Preddy</b></a><br><sub>&#64;roryp · 255 followers</sub></td>
-<td align="right"><b>2,230</b></td>
-<td align="right">1,825</td>
-<td align="right">233</td>
-<td align="right">6</td>
-<td align="right">118</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/netbek"><img src="https://avatars.githubusercontent.com/u/1008866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netbek"><b>Hein Bekker</b></a><br><sub>&#64;netbek · 25 followers</sub></td>
 <td align="right"><b>2,219</b></td>
 <td align="right">1,830</td>
@@ -394,13 +385,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">41</td>
+<td><a href="https://github.com/roryp"><img src="https://avatars.githubusercontent.com/u/6388864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roryp"><b>Rory Preddy</b></a><br><sub>&#64;roryp · 255 followers</sub></td>
+<td align="right"><b>2,174</b></td>
+<td align="right">1,765</td>
+<td align="right">229</td>
+<td align="right">6</td>
+<td align="right">123</td>
+</tr>
+<tr>
 <td align="right">42</td>
 <td><a href="https://github.com/BioGeek"><img src="https://avatars.githubusercontent.com/u/59344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BioGeek"><b>Jeroen Van Goey</b></a><br><sub>&#64;BioGeek · 214 followers</sub></td>
-<td align="right"><b>2,094</b></td>
-<td align="right">1,554</td>
-<td align="right">255</td>
+<td align="right"><b>2,159</b></td>
+<td align="right">1,611</td>
+<td align="right">261</td>
 <td align="right">48</td>
-<td align="right">185</td>
+<td align="right">186</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmojaki"><b>Alex Hall</b></a><br><sub>&#64;alexmojaki · 961 followers</sub></td>
+<td><a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmojaki"><b>Alex Hall</b></a><br><sub>&#64;alexmojaki · 962 followers</sub></td>
 <td align="right"><b>1,316</b></td>
 <td align="right">472</td>
 <td align="right">500</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,466 discovered developers (1,166 awaiting measurement).
+- **Measured:** 1,300 of 2,469 discovered developers (1,169 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

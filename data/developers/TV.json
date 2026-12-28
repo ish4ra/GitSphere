@@ -5,7 +5,7 @@
 "country": {"code":"TV","name":"Tuvalu","slug":"tuvalu"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":26,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":3,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":26,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":21,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQyMTI0Njc=","login":"enaros","name":"Emiliano","url":"https://github.com/enaros","avatarUrl":"https://avatars.githubusercontent.com/u/4212467?s=80&v=4","followers":20,"publicRepos":55,"location":"Tuvalu","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":2,"id":"MDQ6VXNlcjQ0NjkzOTg=","login":"xubeiyan","name":"xubeiyan","url":"https://github.com/xubeiyan","avatarUrl":"https://avatars.githubusercontent.com/u/4469398?s=80&v=4","followers":20,"publicRepos":35,"location":"Chenhai, Tuvalu(图瓦卢，辰海市)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
@@ -34,8 +34,8 @@
   {"rank":25,"id":"U_kgDOD2_rHg","login":"openjuno","name":"juno","url":"https://github.com/openjuno","avatarUrl":"https://avatars.githubusercontent.com/u/258992926?s=80&v=4","followers":0,"publicRepos":0,"location":"Funafuti, Tuvalu","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
   {"rank":26,"id":"MDQ6VXNlcjUwMDMxNDM1","login":"Peachsr","name":null,"url":"https://github.com/Peachsr","avatarUrl":"https://avatars.githubusercontent.com/u/50031435?s=80&v=4","followers":0,"publicRepos":0,"location":"Tuvalu","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "a30d141342b8d898",
-"updatedAt": "2026-12-27T20:24:43.645Z",
+"contentHash": "fe50b007c4aa1ee3",
+"updatedAt": "2026-12-28T00:31:31.110Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-27T20:24:43.645Z"
+"generatedAt": "2026-12-28T00:31:31.110Z"
 }

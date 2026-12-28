@@ -201,13 +201,13 @@
 <td align="right">26</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/sales-outreach-automation-langgraph"><b>kaymen99/sales-outreach-automation-langgraph</b></a><br><sub>Automate lead research, qualification, and outreach with AI agents and Langgraph, creating personalized messaging and c…</sub></td>
 <td align="right"><b>426</b></td>
-<td align="right">99</td>
+<td align="right">100</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/yuroyami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuroyami/syncplay-mobile"><b>yuroyami/syncplay-mobile</b></a><br><sub>📱 Syncplay Mobile (now Synkplay) is a Syncplay client app for Android and iOS. Watch stuff in sync with your friends.…</sub></td>
-<td align="right"><b>422</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -705,7 +705,7 @@
 <td align="right">98</td>
 <td><img src="https://github.com/Kind-Unes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kind-Unes/HabitNow"><b>Kind-Unes/HabitNow</b></a><br><sub>Free, open-source Flutter app for Android and iOS that combines a habit tracker, a to-do list, recurring tasks and a fo…</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">42</td>
+<td align="right">41</td>
 <td>Dart</td>
 </tr>
 <tr>

@@ -611,6 +611,15 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/prolic"><img src="https://avatars.githubusercontent.com/u/394428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prolic"><b>Sascha-Oliver Prolić</b></a><br><sub>&#64;prolic · 201 followers</sub></td>
+<td align="right"><b>477</b></td>
+<td align="right">429</td>
+<td align="right">36</td>
+<td align="right">0</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/FrancoCazal"><img src="https://avatars.githubusercontent.com/u/141985578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancoCazal"><b>Franco Cazal</b></a><br><sub>&#64;FrancoCazal · 12 followers</sub></td>
 <td align="right"><b>476</b></td>
 <td align="right">439</td>
@@ -619,7 +628,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/googolplex"><img src="https://avatars.githubusercontent.com/u/622201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/googolplex"><b>googolplex</b></a><br><sub>&#64;googolplex · 8 followers</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">462</td>
@@ -628,22 +637,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/rubenminarro"><img src="https://avatars.githubusercontent.com/u/2458755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenminarro"><b>Rubén Miñarro</b></a><br><sub>&#64;rubenminarro · 2 followers</sub></td>
 <td align="right"><b>473</b></td>
 <td align="right">264</td>
 <td align="right">205</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/prolic"><img src="https://avatars.githubusercontent.com/u/394428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prolic"><b>Sascha-Oliver Prolić</b></a><br><sub>&#64;prolic · 200 followers</sub></td>
-<td align="right"><b>465</b></td>
-<td align="right">422</td>
-<td align="right">33</td>
-<td align="right">0</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/katherinevarela775"><img src="https://avatars.githubusercontent.com/u/246607856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katherinevarela775"><b>Katherine Varela</b></a><br><sub>&#64;katherinevarela775 · 20 followers</sub></td>
+<td><a href="https://github.com/katherinevarela775"><img src="https://avatars.githubusercontent.com/u/246607856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katherinevarela775"><b>Katherine Varela</b></a><br><sub>&#64;katherinevarela775 · 19 followers</sub></td>
 <td align="right"><b>402</b></td>
 <td align="right">371</td>
 <td align="right">4</td>

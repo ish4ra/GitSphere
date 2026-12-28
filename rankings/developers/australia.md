@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/acantril"><img src="https://avatars.githubusercontent.com/u/15226029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acantril"><b>Adrian Cantrill</b></a><br><sub>&#64;acantril</sub></td>
-<td align="right"><b>5,274</b></td>
+<td align="right"><b>5,275</b></td>
 <td align="right">22</td>
 <td><sub>Brisbane</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/hakluke"><img src="https://avatars.githubusercontent.com/u/13975395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hakluke"><b>Luke Stephens (hakluke)</b></a><br><sub>&#64;hakluke</sub></td>
-<td align="right"><b>3,508</b></td>
+<td align="right"><b>3,509</b></td>
 <td align="right">69</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/tysoncung"><img src="https://avatars.githubusercontent.com/u/45380903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tysoncung"><b>Tyson Cung</b></a><br><sub>&#64;tysoncung</sub></td>
-<td align="right"><b>1,182</b></td>
+<td align="right"><b>1,185</b></td>
 <td align="right">464</td>
 <td><sub>Perth, WA</sub></td>
 </tr>
@@ -1047,9 +1047,9 @@
 | 405 | [Stuart Douglas](https://github.com/stuartwdouglas) <sub>&#64;stuartwdouglas</sub> | **341** | 310 | <sub>Orange NSW Australia</sub> |
 | 406 | [Brad](https://github.com/beeradmoore) <sub>&#64;beeradmoore</sub> | **341** | 184 | <sub>Melbourne</sub> |
 | 407 | [Adam Scarr](https://github.com/vektah) <sub>&#64;vektah</sub> | **341** | 73 | <sub>Melbourne, Australia</sub> |
-| 408 | [Austin Huang](https://github.com/lemonadesaltbagel) <sub>&#64;lemonadesaltbagel</sub> | **341** | 35 | <sub>Sydney, Australia</sub> |
-| 409 | [Jacqui Lough](https://github.com/jacqui) <sub>&#64;jacqui</sub> | **340** | 138 | <sub>Melbourne</sub> |
-| 410 | [Thushan Ganegedara](https://github.com/thushv89) <sub>&#64;thushv89</sub> | **340** | 68 | <sub>Sydney</sub> |
+| 408 | [Thushan Ganegedara](https://github.com/thushv89) <sub>&#64;thushv89</sub> | **341** | 68 | <sub>Sydney</sub> |
+| 409 | [Austin Huang](https://github.com/lemonadesaltbagel) <sub>&#64;lemonadesaltbagel</sub> | **341** | 35 | <sub>Sydney, Australia</sub> |
+| 410 | [Jacqui Lough](https://github.com/jacqui) <sub>&#64;jacqui</sub> | **340** | 138 | <sub>Melbourne</sub> |
 | 411 | [luisdoros](https://github.com/luisdoros) <sub>&#64;luisdoros</sub> | **340** | 10 | <sub>Sydney</sub> |
 | 412 | [Rose O&#39;Neill](https://github.com/risetothetop2127) <sub>&#64;risetothetop2127</sub> | **339** | 14 | <sub>Australia</sub> |
 | 413 | [Conrad Pankoff](https://github.com/deoxxa) <sub>&#64;deoxxa</sub> | **338** | 356 | <sub>Melbourne, Australia</sub> |

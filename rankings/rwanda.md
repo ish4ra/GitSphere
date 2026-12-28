@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/DivinPrince.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DivinPrince/quickinbox"><b>DivinPrince/quickinbox</b></a><br><sub>Quickinbox — self-hosted web mail client on Cloudflare Workers.</sub></td>
 <td align="right"><b>449</b></td>
-<td align="right">77</td>
+<td align="right">78</td>
 <td>TypeScript</td>
 </tr>
 <tr>

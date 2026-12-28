@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;794k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;795k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IE.json">JSON</a>
 
 </div>
 
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/kevinheavey"><img src="https://avatars.githubusercontent.com/u/24635973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinheavey"><b>Kevin Heavey</b></a><br><sub>&#64;kevinheavey · 345 followers</sub></td>
+<td><a href="https://github.com/kevinheavey"><img src="https://avatars.githubusercontent.com/u/24635973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinheavey"><b>Kevin Heavey</b></a><br><sub>&#64;kevinheavey · 346 followers</sub></td>
 <td align="right"><b>20,015</b></td>
 <td align="right">19,937</td>
 <td align="right">58</td>
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/pjfanning"><img src="https://avatars.githubusercontent.com/u/11783444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjfanning"><b>PJ Fanning</b></a><br><sub>&#64;pjfanning · 235 followers</sub></td>
+<td align="right"><b>10,694</b></td>
+<td align="right">2,960</td>
+<td align="right">2,911</td>
+<td align="right">4,408</td>
+<td align="right">358</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/notheotherben"><img src="https://avatars.githubusercontent.com/u/1760260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/notheotherben"><b>Benjamin Pannell</b></a><br><sub>&#64;notheotherben · 62 followers</sub></td>
 <td align="right"><b>9,746</b></td>
 <td align="right">5,672</td>
 <td align="right">1,046</td>
 <td align="right">3,020</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/pjfanning"><img src="https://avatars.githubusercontent.com/u/11783444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjfanning"><b>PJ Fanning</b></a><br><sub>&#64;pjfanning · 235 followers</sub></td>
-<td align="right"><b>9,632</b></td>
-<td align="right">2,712</td>
-<td align="right">2,632</td>
-<td align="right">3,888</td>
-<td align="right">344</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/conorluddy"><img src="https://avatars.githubusercontent.com/u/846373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conorluddy"><b>Conor</b></a><br><sub>&#64;conorluddy · 141 followers</sub></td>
+<td><a href="https://github.com/conorluddy"><img src="https://avatars.githubusercontent.com/u/846373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conorluddy"><b>Conor</b></a><br><sub>&#64;conorluddy · 142 followers</sub></td>
 <td align="right"><b>2,023</b></td>
 <td align="right">1,153</td>
 <td align="right">625</td>
@@ -1872,8 +1872,8 @@
 | 🥈 | [Richard Rodger](https://github.com/rjrodger) <sub>&#64;rjrodger</sub> | **7,629** | #2 |
 | 🥉 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **5,013** | #3 |
 | 4 | [Martin Kleinberger](https://github.com/kleinbem) <sub>&#64;kleinbem</sub> | **3,075** | #13 |
-| 5 | [Paul Stack](https://github.com/stack72) <sub>&#64;stack72</sub> | **2,902** | #21 |
-| 6 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **2,632** | #12 |
+| 5 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **2,911** | #11 |
+| 6 | [Paul Stack](https://github.com/stack72) <sub>&#64;stack72</sub> | **2,902** | #21 |
 | 7 | [Paul Campbell](https://github.com/paulca) <sub>&#64;paulca</sub> | **2,234** | #17 |
 | 8 | [Alice V.](https://github.com/oisee) <sub>&#64;oisee</sub> | **2,116** | #9 |
 | 9 | [aSafeLobotomy](https://github.com/asafelobotomy) <sub>&#64;asafelobotomy</sub> | **1,969** | #19 |
@@ -1887,8 +1887,8 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Guilherme Branco Stracini](https://github.com/guibranco) <sub>&#64;guibranco</sub> | **7,694** | #10 |
-| 🥈 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **3,888** | #12 |
-| 🥉 | [Benjamin Pannell](https://github.com/notheotherben) <sub>&#64;notheotherben</sub> | **3,020** | #11 |
+| 🥈 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **4,408** | #11 |
+| 🥉 | [Benjamin Pannell](https://github.com/notheotherben) <sub>&#64;notheotherben</sub> | **3,020** | #12 |
 | 4 | [Emanuele Stoppa](https://github.com/ematipico) <sub>&#64;ematipico</sub> | **2,375** | #26 |
 | 5 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **2,250** | #15 |
 | 6 | [Matheus Pimenta](https://github.com/matheuscscp) <sub>&#64;matheuscscp</sub> | **1,800** | #16 |

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/pjdurden"><img src="https://avatars.githubusercontent.com/u/48603194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjdurden"><b>Prajjwal Chittori</b></a><br><sub>&#64;pjdurden</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>151</b></td>
 <td align="right">182</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/lhermoso"><img src="https://avatars.githubusercontent.com/u/99146184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lhermoso"><b>Leo Hermoso</b></a><br><sub>&#64;lhermoso</sub></td>
-<td align="right"><b>56</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">44</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
@@ -122,24 +122,24 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/renannery"><img src="https://avatars.githubusercontent.com/u/5533431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renannery"><b>Nery</b></a><br><sub>&#64;renannery</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">41</td>
-<td><sub>Cayman Islands</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/HamoonSoleimani"><img src="https://avatars.githubusercontent.com/u/24842101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HamoonSoleimani"><b>Hamoon Soleimani</b></a><br><sub>&#64;HamoonSoleimani</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">27</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/tamebadger"><img src="https://avatars.githubusercontent.com/u/3920785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamebadger"><b>Rupert Klopper</b></a><br><sub>&#64;tamebadger</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">22</td>
 <td><sub>Grand Cayman, Cayman Islands</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/renannery"><img src="https://avatars.githubusercontent.com/u/5533431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renannery"><b>Nery</b></a><br><sub>&#64;renannery</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">41</td>
+<td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -956,7 +956,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Grand Cayman | 27 | ████████ | #17 <a href="https://github.com/tamebadger">&#64;tamebadger</a> |
+| Grand Cayman | 27 | ████████ | #16 <a href="https://github.com/tamebadger">&#64;tamebadger</a> |
 | George Town | 12 | ███▌ | #3 <a href="https://github.com/DelaneyM">&#64;DelaneyM</a> |
 | 开曼群岛 | 4 | █▏ | #21 <a href="https://github.com/zhuangjinxin">&#64;zhuangjinxin</a> |
 | The Cayman Islands | 3 | ▉ | #38 <a href="https://github.com/kiorq">&#64;kiorq</a> |

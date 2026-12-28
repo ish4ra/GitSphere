@@ -171,24 +171,24 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/IncredibleAaron"><img src="https://avatars.githubusercontent.com/u/13446113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IncredibleAaron"><b>Aaron</b></a><br><sub>&#64;IncredibleAaron</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">37</td>
-<td><sub>Vaduz</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/niklasfrick"><img src="https://avatars.githubusercontent.com/u/19509178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niklasfrick"><b>Niklas Frick</b></a><br><sub>&#64;niklasfrick</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">28</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/archham"><img src="https://avatars.githubusercontent.com/u/166602325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/archham"><b>Nicolas Eberle</b></a><br><sub>&#64;archham</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">59</td>
 <td><sub>Liechtenstein</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/IncredibleAaron"><img src="https://avatars.githubusercontent.com/u/13446113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IncredibleAaron"><b>Aaron</b></a><br><sub>&#64;IncredibleAaron</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">37</td>
+<td><sub>Vaduz</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>

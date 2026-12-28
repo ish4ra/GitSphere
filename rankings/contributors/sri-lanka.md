@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/sahithyandev"><img src="https://avatars.githubusercontent.com/u/29434759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahithyandev"><b>Sahithyan Kandathasan</b></a><br><sub>&#64;sahithyandev · 150 followers</sub></td>
+<td><a href="https://github.com/sahithyandev"><img src="https://avatars.githubusercontent.com/u/29434759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahithyandev"><b>Sahithyan Kandathasan</b></a><br><sub>&#64;sahithyandev · 151 followers</sub></td>
 <td align="right"><b>2,231</b></td>
 <td align="right">2,025</td>
 <td align="right">70</td>
@@ -1157,7 +1157,7 @@
 | 313 | [Thamindu Aluthwala](https://github.com/ThaminduR) <sub>&#64;ThaminduR</sub> | **443** | 137 | 86 | 196 | 10 |
 | 314 | [Shaheer Ahamed](https://github.com/spicybirsge) <sub>&#64;spicybirsge</sub> | **441** | 368 | 53 | 0 | 8 |
 | 315 | [Kanchana Walagambahu](https://github.com/KanchanaSW) <sub>&#64;KanchanaSW</sub> | **440** | 350 | 18 | 0 | 0 |
-| 316 | [Proto Vision Lab](https://github.com/charithmadhuranga) <sub>&#64;charithmadhuranga</sub> | **435** | 359 | 0 | 0 | 0 |
+| 316 | [Proto Vision Lab](https://github.com/charithmadhuranga) <sub>&#64;charithmadhuranga</sub> | **438** | 361 | 0 | 0 | 0 |
 | 317 | [Lashini Jayasekara](https://github.com/lashinijay) <sub>&#64;lashinijay</sub> | **435** | 199 | 94 | 96 | 22 |
 | 318 | [Sadeesha Perera](https://github.com/SadeeshaPerera) <sub>&#64;SadeeshaPerera</sub> | **434** | 350 | 69 | 6 | 1 |
 | 319 | [Janiru Hansaga Perera](https://github.com/janiruhansaga) <sub>&#64;janiruhansaga</sub> | **432** | 388 | 0 | 0 | 0 |

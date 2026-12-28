@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Mdx2025.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mdx2025/prisma-render"><b>Mdx2025/prisma-render</b></a></td>
-<td align="right"><b>448</b></td>
-<td align="right">34</td>
+<td align="right"><b>464</b></td>
+<td align="right">35</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/gforcada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gforcada/flake8-builtins"><b>gforcada/flake8-builtins</b></a><br><sub>Check for python builtins being used as variables or parameters</sub></td>
 <td align="right"><b>117</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>

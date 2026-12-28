@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>203</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;299 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>203</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;295 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DJ.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/bassim18ramad"><img src="https://avatars.githubusercontent.com/u/85810945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bassim18ramad"><b>BassimRH</b></a><br><sub>&#64;bassim18ramad</sub></td>
-<td align="right"><b>37</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">14</td>
 <td><sub>Djibouti</sub></td>
 </tr>
@@ -262,65 +262,65 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/dayib77"><img src="https://avatars.githubusercontent.com/u/50323375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dayib77"><b>Dayib Osman</b></a><br><sub>&#64;dayib77</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">15</td>
+<td><sub>Djibouti</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/AbdiR-pixel"><img src="https://avatars.githubusercontent.com/u/192503515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdiR-pixel"><b>Abdirahim</b></a><br><sub>&#64;AbdiR-pixel</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Djibouti</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/nullbyte-low"><img src="https://avatars.githubusercontent.com/u/244079627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nullbyte-low"><b>Sébastien</b></a><br><sub>&#64;nullbyte-low</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Djibouti</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/ChirehITMO22"><img src="https://avatars.githubusercontent.com/u/102182141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChirehITMO22"><b>chireh mohamed abdi</b></a><br><sub>&#64;ChirehITMO22</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Djibouti</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/hamze-idriss-guelleh"><img src="https://avatars.githubusercontent.com/u/244375092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamze-idriss-guelleh"><b>Hamze Idriss Guelleh</b></a><br><sub>&#64;hamze-idriss-guelleh</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Djibouti</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/javas-dev"><img src="https://avatars.githubusercontent.com/u/76901479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javas-dev"><b>hmze ahmd</b></a><br><sub>&#64;javas-dev</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Djibouti</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Medladieh"><img src="https://avatars.githubusercontent.com/u/54269388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Medladieh"><b>Mohamed Ladieh</b></a><br><sub>&#64;Medladieh</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Djibouti</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/abdowi1290-a11y"><img src="https://avatars.githubusercontent.com/u/253414802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdowi1290-a11y"><b>Abdo Idris</b></a><br><sub>&#64;abdowi1290-a11y</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Djibouti</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/AminHassanDouale"><img src="https://avatars.githubusercontent.com/u/117340710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AminHassanDouale"><b>AminHsn</b></a><br><sub>&#64;AminHassanDouale</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">19</td>
-<td><sub>Djibouti</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/dayib77"><img src="https://avatars.githubusercontent.com/u/50323375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dayib77"><b>Dayib Osman</b></a><br><sub>&#64;dayib77</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">15</td>
 <td><sub>Djibouti</sub></td>
 </tr>
 <tr>

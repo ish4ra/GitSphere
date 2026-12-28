@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/naurissteins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naurissteins/Kwybars"><b>naurissteins/Kwybars</b></a><br><sub>Audio visualizer that renders real-time audio bars on your screen</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">7</td>
 <td>Rust</td>
 </tr>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/cmd2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cmd2001/build-edk2-gvtd"><b>cmd2001/build-edk2-gvtd</b></a><br><sub>Automatically Build GVT-d Ready OVMF and OpROM</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">21</td>
+<td align="right">20</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -743,7 +743,7 @@
 | CSS | 4 | █▋ | 10 | #55 <a href="https://github.com/AlierPM/myFirstCapstoneProject">AlierPM/myFirstCapstoneProject</a> |
 | Zig | 3 | █▎ | 375 | #6 <a href="https://github.com/RshaCuDeVidro/larperCord">RshaCuDeVidro/larperCord</a> |
 | C++ | 3 | █▎ | 10 | #46 <a href="https://github.com/cmd2001/TicketSystem-2020">cmd2001/TicketSystem-2020</a> |
-| Rust | 2 | ▉ | 225 | #12 <a href="https://github.com/naurissteins/Kwybars">naurissteins/Kwybars</a> |
+| Rust | 2 | ▉ | 226 | #12 <a href="https://github.com/naurissteins/Kwybars">naurissteins/Kwybars</a> |
 | Dart | 2 | ▉ | 25 | #27 <a href="https://github.com/Maiz27/zim">Maiz27/zim</a> |
 | Ruby | 2 | ▉ | 4 | #87 <a href="https://github.com/AlierPM/blog">AlierPM/blog</a> |
 | CoffeeScript | 1 | ▍ | 63 | #18 <a href="https://github.com/samccone/marionette-behaviors">samccone/marionette-behaviors</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
 
 </div>
 
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/szhorvat"><img src="https://avatars.githubusercontent.com/u/1212871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szhorvat"><b>Szabolcs Horvát</b></a><br><sub>&#64;szhorvat</sub></td>
 <td align="right"><b>218</b></td>
-<td align="right">143</td>
+<td align="right">145</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/T00DLZ"><img src="https://avatars.githubusercontent.com/u/181496981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T00DLZ"><b>𓆟- 𝕄𝕌𝕃𝕋𝕀𝔽𝔸ℕ𝔻𝕆𝕄 -౨ৎ</b></a><br><sub>&#64;T00DLZ</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">0</td>
 <td><sub>𝘿𝙤𝙘𝙠𝙨 , 𝙄𝙨𝙡𝙖𝙣𝙙 , (𝘼𝙣𝙮 𝙛𝙖𝙣𝙙𝙤�…</sub></td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/sayapakailinuxpak"><img src="https://avatars.githubusercontent.com/u/55786451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sayapakailinuxpak"><b>Eldis Simone</b></a><br><sub>&#64;sayapakailinuxpak</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">21</td>
 <td><sub>Tanjungpinang, Riau Island</sub></td>
 </tr>
@@ -919,13 +919,13 @@
 | 277 | [kXmb](https://github.com/z33ro-kxmb) <sub>&#64;z33ro-kxmb</sub> | **35** | 0 | <sub>Island of #####</sub> |
 | 278 | [Gunnlaugur Thor Briem](https://github.com/gthb) <sub>&#64;gthb</sub> | **34** | 145 | <sub>Reykjavík, Iceland</sub> |
 | 279 | [vostok](https://github.com/V8ST8K) <sub>&#64;V8ST8K</sub> | **34** | 84 | <sub>Iceland, Reykyavik</sub> |
-| 280 | [Hugi Thordarson](https://github.com/hugithordarson) <sub>&#64;hugithordarson</sub> | **34** | 21 | <sub>Rekjavik, Iceland</sub> |
-| 281 | [꣑୧ miché-sama](https://github.com/hetamyu) <sub>&#64;hetamyu</sub> | **34** | 1 | <sub>hetarea, party island</sub> |
-| 282 | [flower&#95;elf](https://github.com/flower-elf) <sub>&#64;flower-elf</sub> | **33** | 70 | <sub>Sky Island</sub> |
-| 283 | [Gísli Kristjánsson](https://github.com/gislik) <sub>&#64;gislik</sub> | **33** | 57 | <sub>Reykjavik, Iceland</sub> |
-| 284 | [ℳιуα](https://github.com/Miyaku) <sub>&#64;Miyaku</sub> | **33** | 45 | <sub>Borneo Island</sub> |
-| 285 | [Obed Garcia](https://github.com/vlari) <sub>&#64;vlari</sub> | **33** | 29 | <sub>on a small Island</sub> |
-| 286 | [Sulaiman Oboody](https://github.com/LSafer) <sub>&#64;LSafer</sub> | **33** | 28 | <sub>Iceland</sub> |
+| 280 | [Sulaiman Oboody](https://github.com/LSafer) <sub>&#64;LSafer</sub> | **34** | 28 | <sub>Iceland</sub> |
+| 281 | [Hugi Thordarson](https://github.com/hugithordarson) <sub>&#64;hugithordarson</sub> | **34** | 21 | <sub>Rekjavik, Iceland</sub> |
+| 282 | [꣑୧ miché-sama](https://github.com/hetamyu) <sub>&#64;hetamyu</sub> | **34** | 1 | <sub>hetarea, party island</sub> |
+| 283 | [flower&#95;elf](https://github.com/flower-elf) <sub>&#64;flower-elf</sub> | **33** | 70 | <sub>Sky Island</sub> |
+| 284 | [Gísli Kristjánsson](https://github.com/gislik) <sub>&#64;gislik</sub> | **33** | 57 | <sub>Reykjavik, Iceland</sub> |
+| 285 | [ℳιуα](https://github.com/Miyaku) <sub>&#64;Miyaku</sub> | **33** | 45 | <sub>Borneo Island</sub> |
+| 286 | [Obed Garcia](https://github.com/vlari) <sub>&#64;vlari</sub> | **33** | 29 | <sub>on a small Island</sub> |
 | 287 | [Kristinn Sigurðsson](https://github.com/kris-sigur) <sub>&#64;kris-sigur</sub> | **33** | 26 | <sub>Iceland</sub> |
 | 288 | [Nia Catlin](https://github.com/ncatlin) <sub>&#64;ncatlin</sub> | **33** | 25 | <sub>Cake-filled grey old island</sub> |
 | 289 | [Hjalti Magnússon](https://github.com/hjalti) <sub>&#64;hjalti</sub> | **33** | 24 | <sub>Iceland</sub> |
@@ -1076,25 +1076,25 @@
 | 434 | [Adam Norðfjörð Viðarsson](https://github.com/ro0t) <sub>&#64;ro0t</sub> | **19** | 31 | <sub>Iceland</sub> |
 | 435 | [raice](https://github.com/RiceTheDev) <sub>&#64;RiceTheDev</sub> | **19** | 27 | <sub>Wuhu Island</sub> |
 | 436 | [Sigurður Snær Eiríksson](https://github.com/sse87) <sub>&#64;sse87</sub> | **19** | 23 | <sub>Iceland</sub> |
-| 437 | [Jenifer De Figueiredo](https://github.com/jendefig) <sub>&#64;jendefig</sub> | **19** | 21 | <sub>Johns Island, SC</sub> |
-| 438 | [Svana Björg](https://github.com/SvanaBirgis) <sub>&#64;SvanaBirgis</sub> | **19** | 19 | <sub>Iceland</sub> |
-| 439 | [Amine Boukhari](https://github.com/AmineTech21) <sub>&#64;AmineTech21</sub> | **19** | 16 | <sub>On a secret island</sub> |
-| 440 | [Amy Zyck](https://github.com/amyzyck) <sub>&#64;amyzyck</sub> | **19** | 12 | <sub>University of Rhode Island</sub> |
-| 441 | [nashnet1](https://github.com/engkunasya) <sub>&#64;engkunasya</sub> | **19** | 12 | <sub>Penang Island</sub> |
-| 442 | [Melkorka Mjöll Jóhönnudóttir](https://github.com/melkorkamj) <sub>&#64;melkorkamj</sub> | **19** | 9 | <sub>Reykjavík, Iceland</sub> |
-| 443 | [Richard Allen](https://github.com/richard-allen) <sub>&#64;richard-allen</sub> | **19** | 7 | <sub>Iceland</sub> |
-| 444 | [Henning Ulfarsson](https://github.com/ulfarsson) <sub>&#64;ulfarsson</sub> | **19** | 7 | <sub>Iceland</sub> |
-| 445 | [⁴⁰⁴](https://github.com/silvrghst) <sub>&#64;silvrghst</sub> | **19** | 2 | <sub>‿̩͙⊱༻ Bakery , Library , Island…</sub> |
-| 446 | [⭒ millie .ᐟ ౨ৎ](https://github.com/drunkenpastels) <sub>&#64;drunkenpastels</sub> | **19** | 1 | <sub>tdi area , library , mlp area,…</sub> |
-| 447 | [Eythor R Eiriksson](https://github.com/ereh) <sub>&#64;ereh</sub> | **19** | 1 | <sub>Iceland</sub> |
-| 448 | [phighterfifteen](https://github.com/phighterfifteen) <sub>&#64;phighterfifteen</sub> | **19** | 1 | <sub>roblox areas or party island</sub> |
-| 449 | [Bjossi](https://github.com/BjornGunnarsson) <sub>&#64;BjornGunnarsson</sub> | **19** | 0 | <sub>Iceland</sub> |
-| 450 | [Sigmar Stefansson](https://github.com/sigmarkarl) <sub>&#64;sigmarkarl</sub> | **18** | 79 | <sub>Reykjavik, Iceland</sub> |
-| 451 | [Naga Chaitanya Varma](https://github.com/Chay2203) <sub>&#64;Chay2203</sub> | **18** | 78 | <sub>Paradis Island</sub> |
-| 452 | [Arnar Yngvason](https://github.com/demux) <sub>&#64;demux</sub> | **18** | 49 | <sub>Reykjavík, Iceland</sub> |
-| 453 | [samxkim](https://github.com/samxkim) <sub>&#64;samxkim</sub> | **18** | 33 | <sub>Club Penguin Island</sub> |
-| 454 | [KIANCHONGYT](https://github.com/KIANCHONGYT) <sub>&#64;KIANCHONGYT</sub> | **18** | 32 | <sub>Penang Island</sub> |
-| 455 | [N0rther](https://github.com/N0rther) <sub>&#64;N0rther</sub> | **18** | 28 | <sub>Iceland</sub> |
+| 437 | [Svana Björg](https://github.com/SvanaBirgis) <sub>&#64;SvanaBirgis</sub> | **19** | 19 | <sub>Iceland</sub> |
+| 438 | [Amine Boukhari](https://github.com/AmineTech21) <sub>&#64;AmineTech21</sub> | **19** | 16 | <sub>On a secret island</sub> |
+| 439 | [Amy Zyck](https://github.com/amyzyck) <sub>&#64;amyzyck</sub> | **19** | 12 | <sub>University of Rhode Island</sub> |
+| 440 | [nashnet1](https://github.com/engkunasya) <sub>&#64;engkunasya</sub> | **19** | 12 | <sub>Penang Island</sub> |
+| 441 | [Melkorka Mjöll Jóhönnudóttir](https://github.com/melkorkamj) <sub>&#64;melkorkamj</sub> | **19** | 9 | <sub>Reykjavík, Iceland</sub> |
+| 442 | [Richard Allen](https://github.com/richard-allen) <sub>&#64;richard-allen</sub> | **19** | 7 | <sub>Iceland</sub> |
+| 443 | [Henning Ulfarsson](https://github.com/ulfarsson) <sub>&#64;ulfarsson</sub> | **19** | 7 | <sub>Iceland</sub> |
+| 444 | [⁴⁰⁴](https://github.com/silvrghst) <sub>&#64;silvrghst</sub> | **19** | 2 | <sub>‿̩͙⊱༻ Bakery , Library , Island…</sub> |
+| 445 | [⭒ millie .ᐟ ౨ৎ](https://github.com/drunkenpastels) <sub>&#64;drunkenpastels</sub> | **19** | 1 | <sub>tdi area , library , mlp area,…</sub> |
+| 446 | [Eythor R Eiriksson](https://github.com/ereh) <sub>&#64;ereh</sub> | **19** | 1 | <sub>Iceland</sub> |
+| 447 | [phighterfifteen](https://github.com/phighterfifteen) <sub>&#64;phighterfifteen</sub> | **19** | 1 | <sub>roblox areas or party island</sub> |
+| 448 | [Bjossi](https://github.com/BjornGunnarsson) <sub>&#64;BjornGunnarsson</sub> | **19** | 0 | <sub>Iceland</sub> |
+| 449 | [Sigmar Stefansson](https://github.com/sigmarkarl) <sub>&#64;sigmarkarl</sub> | **18** | 79 | <sub>Reykjavik, Iceland</sub> |
+| 450 | [Naga Chaitanya Varma](https://github.com/Chay2203) <sub>&#64;Chay2203</sub> | **18** | 78 | <sub>Paradis Island</sub> |
+| 451 | [Arnar Yngvason](https://github.com/demux) <sub>&#64;demux</sub> | **18** | 49 | <sub>Reykjavík, Iceland</sub> |
+| 452 | [samxkim](https://github.com/samxkim) <sub>&#64;samxkim</sub> | **18** | 33 | <sub>Club Penguin Island</sub> |
+| 453 | [KIANCHONGYT](https://github.com/KIANCHONGYT) <sub>&#64;KIANCHONGYT</sub> | **18** | 32 | <sub>Penang Island</sub> |
+| 454 | [N0rther](https://github.com/N0rther) <sub>&#64;N0rther</sub> | **18** | 28 | <sub>Iceland</sub> |
+| 455 | [Jenifer De Figueiredo](https://github.com/jendefig) <sub>&#64;jendefig</sub> | **18** | 21 | <sub>Johns Island, SC</sub> |
 | 456 | [puss inboots](https://github.com/pussinboot) <sub>&#64;pussinboot</sub> | **18** | 20 | <sub>OGEL Island</sub> |
 | 457 | [bronya5th](https://github.com/bronya5th) <sub>&#64;bronya5th</sub> | **18** | 9 | <sub>Want to Live in&#64;Jeju Island</sub> |
 | 458 | [forinti0](https://github.com/forinti0) <sub>&#64;forinti0</sub> | **18** | 9 | <sub>Scare Island</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,142 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,146 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 40 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/CleoMenezesJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CleoMenezesJr/MosaicWM"><b>CleoMenezesJr/MosaicWM</b></a><br><sub>Rethinking window management for GNOME Shell</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">26</td>
 <td>JavaScript</td>
 </tr>

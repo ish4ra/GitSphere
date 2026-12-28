@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/AlexR1712"><img src="https://avatars.githubusercontent.com/u/8460736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexR1712"><b>Alexander J. Rodriguez D.</b></a><br><sub>&#64;AlexR1712</sub></td>
-<td align="right"><b>228</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">197</td>
 <td><sub>Barquisimeto, Lara, Venezuela</sub></td>
 </tr>
@@ -748,9 +748,9 @@
 | 114 | [Abraham Perez](https://github.com/abraham-j-p-f) <sub>&#64;abraham-j-p-f</sub> | **58** | 9 | <sub>Venezuela</sub> |
 | 115 | [Julio Lugo](https://github.com/juliolugo96) <sub>&#64;juliolugo96</sub> | **57** | 40 | <sub>Mérida, Venezuela</sub> |
 | 116 | [MasDinerOnline](https://github.com/MasDinerOnline) <sub>&#64;MasDinerOnline</sub> | **57** | 2 | <sub>Venezuela</sub> |
-| 117 | [Argenis Osorio](https://github.com/argenisosorio) <sub>&#64;argenisosorio</sub> | **56** | 203 | <sub>Venezuela</sub> |
-| 118 | [Angel Orozco](https://github.com/orozCoding) <sub>&#64;orozCoding</sub> | **56** | 63 | <sub>Venezuela</sub> |
-| 119 | [Gil Forcada Codinachs](https://github.com/gforcada) <sub>&#64;gforcada</sub> | **56** | 0 | <sub>Berlin / Barcelona</sub> |
+| 117 | [Gil Forcada Codinachs](https://github.com/gforcada) <sub>&#64;gforcada</sub> | **57** | 0 | <sub>Berlin / Barcelona</sub> |
+| 118 | [Argenis Osorio](https://github.com/argenisosorio) <sub>&#64;argenisosorio</sub> | **56** | 203 | <sub>Venezuela</sub> |
+| 119 | [Angel Orozco](https://github.com/orozCoding) <sub>&#64;orozCoding</sub> | **56** | 63 | <sub>Venezuela</sub> |
 | 120 | [Jose Alvarado](https://github.com/josealvaradoo) <sub>&#64;josealvaradoo</sub> | **55** | 68 | <sub>Venezuela</sub> |
 | 121 | [Jonathan Briceño](https://github.com/brimanz) <sub>&#64;brimanz</sub> | **55** | 58 | <sub>Trujillo, Venezuela</sub> |
 | 122 | [David Jaimes](https://github.com/henrzven) <sub>&#64;henrzven</sub> | **55** | 35 | <sub>Caracas, Venezuela</sub> |
@@ -827,12 +827,12 @@
 | 193 | [Ehiber Graterol](https://github.com/ehiber) <sub>&#64;ehiber</sub> | **39** | 113 | <sub>Venezuela</sub> |
 | 194 | [Jose Andres](https://github.com/andresjosehr) <sub>&#64;andresjosehr</sub> | **39** | 87 | <sub>Maturin - Venezuela</sub> |
 | 195 | [Anthony Dugarte](https://github.com/AnthonyDugarte) <sub>&#64;AnthonyDugarte</sub> | **39** | 51 | <sub>Venezuela</sub> |
-| 196 | [Diango Gavidia](https://github.com/diangogav) <sub>&#64;diangogav</sub> | **39** | 44 | <sub>Caracas-Venezuela</sub> |
-| 197 | [Jonathan Araul](https://github.com/jonathanaraul) <sub>&#64;jonathanaraul</sub> | **39** | 31 | <sub>Venezuela</sub> |
-| 198 | [Rubén](https://github.com/quiKieSamus) <sub>&#64;quiKieSamus</sub> | **39** | 20 | <sub>Maracaibo, Venezuela</sub> |
-| 199 | [Luis André Mendoza Colmenares](https://github.com/AnDev2804) <sub>&#64;AnDev2804</sub> | **39** | 4 | <sub>Venezuela, Miranda, San Antonio…</sub> |
-| 200 | [Julio Gonzalez](https://github.com/GokoshiJr) <sub>&#64;GokoshiJr</sub> | **38** | 55 | <sub>Venezuela</sub> |
-| 201 | [Leandro Araque](https://github.com/leanaraque) <sub>&#64;leanaraque</sub> | **38** | 48 | <sub>Building insight with ♥ From Ve…</sub> |
+| 196 | [Leandro Araque](https://github.com/leanaraque) <sub>&#64;leanaraque</sub> | **39** | 48 | <sub>Building insight with ♥ From Ve…</sub> |
+| 197 | [Diango Gavidia](https://github.com/diangogav) <sub>&#64;diangogav</sub> | **39** | 44 | <sub>Caracas-Venezuela</sub> |
+| 198 | [Jonathan Araul](https://github.com/jonathanaraul) <sub>&#64;jonathanaraul</sub> | **39** | 31 | <sub>Venezuela</sub> |
+| 199 | [Rubén](https://github.com/quiKieSamus) <sub>&#64;quiKieSamus</sub> | **39** | 20 | <sub>Maracaibo, Venezuela</sub> |
+| 200 | [Luis André Mendoza Colmenares](https://github.com/AnDev2804) <sub>&#64;AnDev2804</sub> | **39** | 4 | <sub>Venezuela, Miranda, San Antonio…</sub> |
+| 201 | [Julio Gonzalez](https://github.com/GokoshiJr) <sub>&#64;GokoshiJr</sub> | **38** | 55 | <sub>Venezuela</sub> |
 | 202 | [Alejandro Lopez](https://github.com/alejandro0619) <sub>&#64;alejandro0619</sub> | **38** | 46 | <sub>Maracaibo, Venezuela</sub> |
 | 203 | [William Páez](https://github.com/willez88) <sub>&#64;willez88</sub> | **38** | 27 | <sub>Mérida, Venezuela</sub> |
 | 204 | [Manuel Guillermo Gil Bermudez](https://github.com/manuelguillegil) <sub>&#64;manuelguillegil</sub> | **38** | 26 | <sub>Caracas. Venezuela</sub> |

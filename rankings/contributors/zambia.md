@@ -206,19 +206,19 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/cath365"><img src="https://avatars.githubusercontent.com/u/230852992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cath365"><b>Emmanuel inambao</b></a><br><sub>&#64;cath365 · 0 followers</sub></td>
-<td align="right"><b>767</b></td>
-<td align="right">672</td>
-<td align="right">81</td>
+<td><a href="https://github.com/marksikaundi"><img src="https://avatars.githubusercontent.com/u/58531374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marksikaundi"><b>Mark Sikaundi</b></a><br><sub>&#64;marksikaundi · 219 followers</sub></td>
+<td align="right"><b>795</b></td>
+<td align="right">774</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/marksikaundi"><img src="https://avatars.githubusercontent.com/u/58531374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marksikaundi"><b>Mark Sikaundi</b></a><br><sub>&#64;marksikaundi · 219 followers</sub></td>
-<td align="right"><b>764</b></td>
-<td align="right">744</td>
-<td align="right">7</td>
+<td><a href="https://github.com/cath365"><img src="https://avatars.githubusercontent.com/u/230852992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cath365"><b>Emmanuel inambao</b></a><br><sub>&#64;cath365 · 0 followers</sub></td>
+<td align="right"><b>767</b></td>
+<td align="right">672</td>
+<td align="right">81</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

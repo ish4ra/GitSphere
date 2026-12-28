@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><a href="https://github.com/guehinadje-IC"><img src="https://avatars.githubusercontent.com/u/277123314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guehinadje-IC"><b>Nadjé</b></a><br><sub>&#64;guehinadje-IC</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Le Gosier (Guadeloupe)</sub></td>
 </tr>
 </tbody>

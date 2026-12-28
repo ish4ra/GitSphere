@@ -13,23 +13,23 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>916</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;140k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>916</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;142k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/QA.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/nirzaf"><img src="https://avatars.githubusercontent.com/u/18024930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirzaf"><b>M.F.M Fazrin</b></a><br><sub>&#64;nirzaf · 130 followers</sub></td>
-<td align="right"><b>11,063</b></td>
-<td align="right">10,107</td>
-<td align="right">528</td>
+<td><a href="https://github.com/nirzaf"><img src="https://avatars.githubusercontent.com/u/18024930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirzaf"><b>M.F.M Fazrin</b></a><br><sub>&#64;nirzaf · 131 followers</sub></td>
+<td align="right"><b>12,576</b></td>
+<td align="right">11,476</td>
+<td align="right">666</td>
 <td align="right">2</td>
 <td align="right">398</td>
 </tr>
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/Aysha-sithara"><img src="https://avatars.githubusercontent.com/u/142292528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aysha-sithara"><b>Aysha Sithara</b></a><br><sub>&#64;Aysha-sithara · 9 followers</sub></td>
+<td><a href="https://github.com/Aysha-sithara"><img src="https://avatars.githubusercontent.com/u/142292528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aysha-sithara"><b>Aysha Sithara</b></a><br><sub>&#64;Aysha-sithara · 10 followers</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">203</td>
 <td align="right">38</td>
@@ -944,11 +944,11 @@
 | 108 | [Tasneem](https://github.com/tasneem04) <sub>&#64;tasneem04</sub> | **198** | 195 | 0 | 0 | 0 |
 | 109 | [ini](https://github.com/inioluwaoaji) <sub>&#64;inioluwaoaji</sub> | **198** | 195 | 0 | 0 | 0 |
 | 110 | [Omar Selim](https://github.com/OMARSELIM) <sub>&#64;OMARSELIM</sub> | **193** | 137 | 0 | 0 | 0 |
-| 111 | [ABHISHEK PATHAK](https://github.com/myofficework000) <sub>&#64;myofficework000</sub> | **187** | 160 | 9 | 4 | 1 |
-| 112 | [Caleb Ruth](https://github.com/caleb-ruth) <sub>&#64;caleb-ruth</sub> | **185** | 184 | 0 | 0 | 0 |
-| 113 | [Muhammad Yousif](https://github.com/Aboidrees) <sub>&#64;Aboidrees</sub> | **184** | 154 | 21 | 0 | 0 |
-| 114 | [Suleman Shahjahan](https://github.com/sulemanshahjahan) <sub>&#64;sulemanshahjahan</sub> | **183** | 179 | 0 | 0 | 0 |
-| 115 | [Haajar Archer](https://github.com/haaj-1) <sub>&#64;haaj-1</sub> | **183** | 176 | 2 | 0 | 0 |
+| 111 | [Caleb Ruth](https://github.com/caleb-ruth) <sub>&#64;caleb-ruth</sub> | **185** | 184 | 0 | 0 | 0 |
+| 112 | [Muhammad Yousif](https://github.com/Aboidrees) <sub>&#64;Aboidrees</sub> | **184** | 154 | 21 | 0 | 0 |
+| 113 | [Suleman Shahjahan](https://github.com/sulemanshahjahan) <sub>&#64;sulemanshahjahan</sub> | **183** | 179 | 0 | 0 | 0 |
+| 114 | [Haajar Archer](https://github.com/haaj-1) <sub>&#64;haaj-1</sub> | **183** | 176 | 2 | 0 | 0 |
+| 115 | [ABHISHEK PATHAK](https://github.com/myofficework000) <sub>&#64;myofficework000</sub> | **183** | 161 | 5 | 4 | 1 |
 | 116 | [Muhammad Ejaz](https://github.com/ejazmustafavi-DataAnalyst) <sub>&#64;ejazmustafavi-DataAnalyst</sub> | **180** | 166 | 0 | 0 | 0 |
 | 117 | [Muhammad Umair Ansar](https://github.com/umairansar) <sub>&#64;umairansar</sub> | **178** | 176 | 0 | 0 | 0 |
 | 118 | [Abdulmajid Abdurrahim](https://github.com/emmjaymedia) <sub>&#64;emmjaymedia</sub> | **177** | 148 | 10 | 0 | 0 |
@@ -1789,10 +1789,10 @@
 | 🥉 | [Erastus Kirui](https://github.com/Engineersticity) <sub>&#64;Engineersticity</sub> | **898** | #13 |
 | 4 | [Rana Aurangzaib](https://github.com/aurangzaib048) <sub>&#64;aurangzaib048</sub> | **766** | #6 |
 | 5 | [Hussain Aminu](https://github.com/hussain4real) <sub>&#64;hussain4real</sub> | **698** | #8 |
-| 6 | [Snowy](https://github.com/Snowy7) <sub>&#64;Snowy7</sub> | **646** | #3 |
-| 7 | [Tamer](https://github.com/Tamoura) <sub>&#64;Tamoura</sub> | **593** | #10 |
-| 8 | [louay kashkool](https://github.com/kashkoool) <sub>&#64;kashkoool</sub> | **585** | #16 |
-| 9 | [M.F.M Fazrin](https://github.com/nirzaf) <sub>&#64;nirzaf</sub> | **528** | #1 |
+| 6 | [M.F.M Fazrin](https://github.com/nirzaf) <sub>&#64;nirzaf</sub> | **666** | #1 |
+| 7 | [Snowy](https://github.com/Snowy7) <sub>&#64;Snowy7</sub> | **646** | #3 |
+| 8 | [Tamer](https://github.com/Tamoura) <sub>&#64;Tamoura</sub> | **593** | #10 |
+| 9 | [louay kashkool](https://github.com/kashkoool) <sub>&#64;kashkoool</sub> | **585** | #16 |
 | 10 | [Rafat A. Al Khashan](https://github.com/rafatahmed) <sub>&#64;rafatahmed</sub> | **251** | #9 |
 
 </details>

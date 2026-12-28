@@ -5,12 +5,12 @@
 "country": {"code":"WF","name":"Wallis & Futuna","slug":"wallis-futuna"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":9,"measuredAccounts":9,"measurementBacklog":0,"window":{"from":"2025-12-21T19:00:00Z","to":"2026-12-21T19:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":21,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":9,"measuredAccounts":9,"measurementBacklog":0,"window":{"from":"2025-12-21T19:00:00Z","to":"2026-12-21T19:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":9,"terms":21,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOBlocSA","login":"strategos-nzr","name":"Nick","url":"https://github.com/strategos-nzr","avatarUrl":"https://avatars.githubusercontent.com/u/106568776?s=80&v=4","followers":4,"publicRepos":13,"location":"Wallis and Futuna","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27","contributions":{"public":8,"commits":4,"pullRequests":0,"reviews":0,"issues":2,"repositories":2,"windowFrom":"2025-12-21T19:00:00Z","windowTo":"2026-12-21T19:00:00Z","measuredOn":"2026-12-21"}}
 ],
-"contentHash": "5831bd8e018440b3",
-"updatedAt": "2026-12-27T15:54:34.964Z",
+"contentHash": "2cda741b3f678bfb",
+"updatedAt": "2026-12-28T00:31:31.110Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-27T15:54:34.964Z"
+"generatedAt": "2026-12-28T00:31:31.110Z"
 }

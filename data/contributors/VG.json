@@ -5,7 +5,7 @@
 "country": {"code":"VG","name":"British Virgin Islands","slug":"british-virgin-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":87,"measuredAccounts":84,"measurementBacklog":3,"window":{"from":"2025-12-23T07:00:00Z","to":"2026-12-23T07:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":4,"terms":19,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":87,"measuredAccounts":84,"measurementBacklog":3,"window":{"from":"2025-12-23T07:00:00Z","to":"2026-12-23T07:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":7,"terms":19,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOBv6zYw","login":"AI-Isaiah","name":null,"url":"https://github.com/AI-Isaiah","avatarUrl":"https://avatars.githubusercontent.com/u/117355363?s=80&v=4","followers":4,"publicRepos":26,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27","contributions":{"public":4617,"commits":3091,"pullRequests":1477,"reviews":0,"issues":44,"repositories":5,"windowFrom":"2025-12-23T07:00:00Z","windowTo":"2026-12-23T07:00:00Z","measuredOn":"2026-12-23"}},
   {"rank":2,"id":"MDQ6VXNlcjUzMjMz","login":"justmoon","name":"Stefan Thomas","url":"https://github.com/justmoon","avatarUrl":"https://avatars.githubusercontent.com/u/53233?s=80&v=4","followers":558,"publicRepos":156,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27","contributions":{"public":1859,"commits":1859,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-24T09:00:00Z","windowTo":"2026-12-24T09:00:00Z","measuredOn":"2026-12-24"}},
@@ -26,8 +26,8 @@
   {"rank":17,"id":"U_kgDOERvHaQ","login":"cryptsurf","name":"CryptSurf VPN","url":"https://github.com/cryptsurf","avatarUrl":"https://avatars.githubusercontent.com/u/287033193?s=80&v=4","followers":0,"publicRepos":1,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27","contributions":{"public":2,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-21T19:00:00Z","windowTo":"2026-12-21T19:00:00Z","measuredOn":"2026-12-21"}},
   {"rank":18,"id":"U_kgDOFN-VXw","login":"arvexoHQ","name":"Arvexo","url":"https://github.com/arvexoHQ","avatarUrl":"https://avatars.githubusercontent.com/u/350197087?s=80&v=4","followers":0,"publicRepos":0,"location":"Road Town, Tortola, British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-21T19:00:00Z","windowTo":"2026-12-21T19:00:00Z","measuredOn":"2026-12-21"}}
 ],
-"contentHash": "70a4f7ba7028004e",
-"updatedAt": "2026-12-27T15:54:34.964Z",
+"contentHash": "43a4d0bb3d2b0bfb",
+"updatedAt": "2026-12-28T00:31:31.110Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-27T15:54:34.964Z"
+"generatedAt": "2026-12-28T00:31:31.110Z"
 }

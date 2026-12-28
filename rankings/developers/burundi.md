@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>680</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>680</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/gatarelib"><img src="https://avatars.githubusercontent.com/u/29035759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatarelib"><b>Gatare Libère</b></a><br><sub>&#64;gatarelib</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">555</td>
 <td><sub>Burundi</sub></td>
 </tr>
@@ -855,10 +855,10 @@
 | 221 | [Emmadiblo Uwizeyimana](https://github.com/emmadiblo257) <sub>&#64;emmadiblo257</sub> | **2** | 14 | <sub>Burundi</sub> |
 | 222 | [Shriver&#64;cyber](https://github.com/CyberShriver) <sub>&#64;CyberShriver</sub> | **2** | 13 | <sub>Bujumbura</sub> |
 | 223 | [heir](https://github.com/Heirbdi) <sub>&#64;Heirbdi</sub> | **2** | 13 | <sub>BUJUMBURA, BURUNDI</sub> |
-| 224 | [Yan Hozanam Mbonyumugisha](https://github.com/Yanhozanam) <sub>&#64;Yanhozanam</sub> | **2** | 12 | <sub>Burundi</sub> |
-| 225 | [HAKIZIMANA Jean Claude](https://github.com/yohannesclaudealvin) <sub>&#64;yohannesclaudealvin</sub> | **2** | 12 | <sub>burundi</sub> |
-| 226 | [iamNGT](https://github.com/iamNGT) <sub>&#64;iamNGT</sub> | **2** | 11 | <sub>Burundi</sub> |
-| 227 | [Merveu Bitangimana](https://github.com/MerveuBit) <sub>&#64;MerveuBit</sub> | **2** | 10 | <sub>Burundi</sub> |
+| 224 | [Merveu Bitangimana](https://github.com/MerveuBit) <sub>&#64;MerveuBit</sub> | **2** | 12 | <sub>Burundi</sub> |
+| 225 | [Yan Hozanam Mbonyumugisha](https://github.com/Yanhozanam) <sub>&#64;Yanhozanam</sub> | **2** | 12 | <sub>Burundi</sub> |
+| 226 | [HAKIZIMANA Jean Claude](https://github.com/yohannesclaudealvin) <sub>&#64;yohannesclaudealvin</sub> | **2** | 12 | <sub>burundi</sub> |
+| 227 | [iamNGT](https://github.com/iamNGT) <sub>&#64;iamNGT</sub> | **2** | 11 | <sub>Burundi</sub> |
 | 228 | [Sampras KUBUNTU](https://github.com/samk257) <sub>&#64;samk257</sub> | **2** | 10 | <sub>Bujumbura,Burundi</sub> |
 | 229 | [Benny KAZIMA](https://github.com/bennykazima) <sub>&#64;bennykazima</sub> | **2** | 9 | <sub>Bujumbura, Burundi</sub> |
 | 230 | [IRANGABIYE Chrétien Marcel](https://github.com/chretienMarcel) <sub>&#64;chretienMarcel</sub> | **2** | 9 | <sub>BURUNDI BUJUMBURA</sub> |

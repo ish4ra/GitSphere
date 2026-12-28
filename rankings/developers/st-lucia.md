@@ -297,24 +297,24 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/jamalinks758"><img src="https://avatars.githubusercontent.com/u/270175113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamalinks758"><b>Jamal</b></a><br><sub>&#64;jamalinks758</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">23</td>
-<td><sub>Vieux-Fort, St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/marcelpamphile"><img src="https://avatars.githubusercontent.com/u/5272395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelpamphile"><b>Marcel Pamphile</b></a><br><sub>&#64;marcelpamphile</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">18</td>
 <td><sub>St Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Pierre-D-G"><img src="https://avatars.githubusercontent.com/u/26191179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pierre-D-G"><b>Gamil Pierre</b></a><br><sub>&#64;Pierre-D-G</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">16</td>
 <td><sub>Saint Lucia</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/jamalinks758"><img src="https://avatars.githubusercontent.com/u/270175113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamalinks758"><b>Jamal</b></a><br><sub>&#64;jamalinks758</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">12</td>
+<td><sub>Vieux-Fort, St Lucia</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>

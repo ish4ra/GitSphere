@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HN.json">JSON</a>
 
 </div>
 
@@ -750,7 +750,7 @@
 | 116 | [Misael Landero](https://github.com/Misael1998) <sub>&#64;Misael1998</sub> | **17** | 32 | <sub>Tegucigalpa, Honduras</sub> |
 | 117 | [Jose Antonio Aguilar](https://github.com/jaguilar992) <sub>&#64;jaguilar992</sub> | **17** | 30 | <sub>Honduras</sub> |
 | 118 | [Marcelo Martínez](https://github.com/marcelomrtnz) <sub>&#64;marcelomrtnz</sub> | **17** | 20 | <sub>San Pedro Sula, Honduras</sub> |
-| 119 | [Esdras Clother](https://github.com/esdrasclth) <sub>&#64;esdrasclth</sub> | **17** | 15 | <sub>San Pedro Sula, Honduras</sub> |
+| 119 | [Esdras Clother](https://github.com/esdrasclth) <sub>&#64;esdrasclth</sub> | **17** | 12 | <sub>San Pedro Sula, Honduras</sub> |
 | 120 | [Denzell Griffith](https://github.com/EnriqueDll) <sub>&#64;EnriqueDll</sub> | **17** | 0 | <sub>Tegucigalpa, Honduras</sub> |
 | 121 | [Walter Velasquez](https://github.com/Sirvelasque) <sub>&#64;Sirvelasque</sub> | **16** | 41 | <sub>Honduras, Francisco Morazan, Te…</sub> |
 | 122 | [Francisco Pagoaga](https://github.com/FranciscoPagoaga) <sub>&#64;FranciscoPagoaga</sub> | **16** | 22 | <sub>Honduras</sub> |

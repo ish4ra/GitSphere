@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/somastllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somastllc/somali-nlp-corpus"><b>somastllc/somali-nlp-corpus</b></a><br><sub>Somali NLP Corpus is an open, high-quality Somali text corpus designed to support research and development in Natural L…</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">8</td>
+<td align="right"><b>117</b></td>
+<td align="right">9</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | Python | 16 | ██████▊ | 789 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
 | TypeScript | 11 | ████▋ | 275 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
 | Dart | 11 | ████▋ | 160 | #20 <a href="https://github.com/BigO-Moha/Telegram-DropperRat">BigO-Moha/Telegram-DropperRat</a> |
-| Rust | 9 | ███▊ | 562 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
+| Rust | 9 | ███▊ | 563 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
 | Jupyter Notebook | 4 | █▋ | 408 | #5 <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026">somastllc/Jun-ds-ml-bootcamp-2026</a> |
 | HTML | 4 | █▋ | 35 | #67 <a href="https://github.com/khalidhussein957/Header">khalidhussein957/Header</a> |
 | PHP | 3 | █▎ | 267 | #2 <a href="https://github.com/rgranadino/mage2_vagrant">rgranadino/mage2&#95;vagrant</a> |

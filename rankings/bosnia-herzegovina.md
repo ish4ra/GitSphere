@@ -215,13 +215,13 @@
 <td align="right">28</td>
 <td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/remix-hook-form"><b>code-forge-io/remix-hook-form</b></a><br><sub>Open source wrapper for react-hook-form aimed at Remix.run</sub></td>
 <td align="right"><b>451</b></td>
-<td align="right">44</td>
+<td align="right">43</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/vladimir-cicovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladimir-cicovic/wifi_pass"><b>vladimir-cicovic/wifi&#95;pass</b></a><br><sub>Collection of passwords from torrents/dumps/others - uniq, sorted, removed length bellow 8 for wifi cracking</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">57</td>
 <td>Shell</td>
 </tr>
@@ -460,7 +460,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/serverless-docker-image-resize"><b>adnanrahic/serverless-docker-image-resize</b></a><br><sub>Simple serverless image resize on-the-fly - Deploy with one command - Built with AWS Lambda and S3</sub></td>
 <td align="right"><b>123</b></td>
-<td align="right">27</td>
+<td align="right">26</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
 - 95 multi-repository owners are queued for expansion.
-- **Location discovery:** term 32 of 123 in round 1.
+- **Location discovery:** term 35 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

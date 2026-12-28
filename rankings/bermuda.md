@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1"><b>DesktopECHO/Pi-Hole-for-WSL1</b></a><br><sub>Ad-blocking DNS server for Windows • Unbound pre-configured • Deploy in minutes • Does not require hypervisor or docker</sub></td>
-<td align="right"><b>444</b></td>
+<td align="right"><b>445</b></td>
 <td align="right">64</td>
 <td>Batchfile</td>
 </tr>
@@ -109,9 +109,9 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/trixie.apk"><b>DesktopECHO/trixie.apk</b></a><br><sub>Debian 13 (Trixie) Server/Desktop container for rooted Android 5.0+ devices</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">5</td>
-<td>Java</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -737,12 +737,12 @@
 | No language detected | 11 | ██████▊ | 843 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
 | Shell | 8 | ████▉ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
 | Python | 7 | ████▎ | 287 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
-| Java | 6 | ███▊ | 566 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
 | Batchfile | 5 | ███▏ | 1.1k | #4 <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1">DesktopECHO/Pi-Hole-for-WSL1</a> |
+| C | 5 | ███▏ | 625 | #5 <a href="https://github.com/404name/winter">404name/winter</a> |
+| Java | 5 | ███▏ | 448 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
 | C++ | 5 | ███▏ | 318 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
 | R | 5 | ███▏ | 222 | #14 <a href="https://github.com/nvelden/geneviewer">nvelden/geneviewer</a> |
 | HTML | 5 | ███▏ | 82 | #34 <a href="https://github.com/OwshenNetwork/OwshenNetwork.github.io">OwshenNetwork/OwshenNetwork.github.io</a> |
-| C | 4 | ██▌ | 506 | #5 <a href="https://github.com/404name/winter">404name/winter</a> |
 | JavaScript | 4 | ██▌ | 115 | #25 <a href="https://github.com/colinbate/redux-form-submit-saga">colinbate/redux-form-submit-saga</a> |
 | Rust | 2 | █▎ | 2.0k | #1 <a href="https://github.com/OwshenNetwork/owshen">OwshenNetwork/owshen</a> |
 | Svelte | 2 | █▎ | 78 | #21 <a href="https://github.com/colinbate/svelte-ts-tailwind-template">colinbate/svelte-ts-tailwind-template</a> |

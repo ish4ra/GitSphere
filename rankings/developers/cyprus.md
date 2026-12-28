@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CY.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/blackhatethicalhacking"><img src="https://avatars.githubusercontent.com/u/13942386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackhatethicalhacking"><b>Black Hat Ethical Hacking</b></a><br><sub>&#64;blackhatethicalhacking</sub></td>
-<td align="right"><b>2,185</b></td>
+<td align="right"><b>2,186</b></td>
 <td align="right">366</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/chromealex"><img src="https://avatars.githubusercontent.com/u/5654506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chromealex"><b>Alex Silaev</b></a><br><sub>&#64;chromealex</sub></td>
 <td align="right"><b>214</b></td>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><sub>Paphos, Cyprus</sub></td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/demiurg906"><img src="https://avatars.githubusercontent.com/u/14974409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demiurg906"><b>Dmitriy Novozhilov</b></a><br><sub>&#64;demiurg906</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">26</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -1269,8 +1269,8 @@
 | 619 | [MarilynHb](https://github.com/MarilynHb) <sub>&#64;MarilynHb</sub> | **14** | 29 | <sub>Cyprus</sub> |
 | 620 | [Evgeny Abramov](https://github.com/evgenabramov) <sub>&#64;evgenabramov</sub> | **14** | 28 | <sub>Limassol, Cyprus</sub> |
 | 621 | [Rafael Glikis](https://github.com/rafaelglikis) <sub>&#64;rafaelglikis</sub> | **14** | 27 | <sub>Paphos, Cyprus</sub> |
-| 622 | [Sonko Dmitry](https://github.com/SonkoDmitry) <sub>&#64;SonkoDmitry</sub> | **14** | 26 | <sub>Limassol, Cyprus</sub> |
-| 623 | [Olgu Değirmenci](https://github.com/OlguD) <sub>&#64;OlguD</sub> | **14** | 25 | <sub>Cyprus</sub> |
+| 622 | [Olgu Değirmenci](https://github.com/OlguD) <sub>&#64;OlguD</sub> | **14** | 26 | <sub>Cyprus</sub> |
+| 623 | [Sonko Dmitry](https://github.com/SonkoDmitry) <sub>&#64;SonkoDmitry</sub> | **14** | 26 | <sub>Limassol, Cyprus</sub> |
 | 624 | [Leonid Skorospelov](https://github.com/LeoSko) <sub>&#64;LeoSko</sub> | **14** | 24 | <sub>Limassol, Cyprus</sub> |
 | 625 | [Serge](https://github.com/sergey-zakharov) <sub>&#64;sergey-zakharov</sub> | **14** | 24 | <sub>Paphos, Cyprus</sub> |
 | 626 | [Kamil Erguler](https://github.com/kerguler) <sub>&#64;kerguler</sub> | **14** | 22 | <sub>Cyprus</sub> |

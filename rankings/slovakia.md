@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/araghon007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/araghon007/X1nput"><b>araghon007/X1nput</b></a><br><sub>Xinput hook for Impulse Trigger emulation</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">39</td>
 <td>C#</td>
 </tr>

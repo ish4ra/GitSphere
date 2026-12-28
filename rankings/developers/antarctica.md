@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AQ.json">JSON</a>
 
 </div>
 
@@ -1503,7 +1503,7 @@
 | 845 | [Julia](https://github.com/nossde) <sub>&#64;nossde</sub> | **0** | 1 | <sub>Antarctica</sub> |
 | 846 | [Nulligence](https://github.com/nulligence) <sub>&#64;nulligence</sub> | **0** | 1 | <sub>Antarctica</sub> |
 | 847 | [owen](https://github.com/owen-ccolon) <sub>&#64;owen-ccolon</sub> | **0** | 1 | <sub>Antarctica</sub> |
-| 848 | [A Penguin](https://github.com/Penguinkills) <sub>&#64;Penguinkills</sub> | **0** | 1 | <sub>Antarctica</sub> |
+| 848 | [A Penguin](https://github.com/PenguinJustAte) <sub>&#64;PenguinJustAte</sub> | **0** | 1 | <sub>Antarctica</sub> |
 | 849 | [PengwinSol](https://github.com/pengwinonsol) <sub>&#64;pengwinonsol</sub> | **0** | 1 | <sub>Antarctica</sub> |
 | 850 | [SKW](https://github.com/Piano-Master) <sub>&#64;Piano-Master</sub> | **0** | 1 | <sub>Antarctica</sub> |
 | 851 | [Weedy](https://github.com/playboiweedy) <sub>&#64;playboiweedy</sub> | **0** | 1 | <sub>antarctica</sub> |

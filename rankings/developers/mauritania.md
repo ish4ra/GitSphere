@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><a href="https://github.com/MohamedAhmeddiye"><img src="https://avatars.githubusercontent.com/u/107327320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedAhmeddiye"><b>Mohamed Ahmed</b></a><br><sub>&#64;MohamedAhmeddiye</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
@@ -777,7 +777,7 @@
 | 143 | [Apprentice](https://github.com/0xSoliditydoes) <sub>&#64;0xSoliditydoes</sub> | **4** | 0 | <sub>Mauritania</sub> |
 | 144 | [Med Vall](https://github.com/Habale7) <sub>&#64;Habale7</sub> | **4** | 0 | <sub>Mauritania</sub> |
 | 145 | [Yahya MACIRE](https://github.com/yahyamacire) <sub>&#64;yahyamacire</sub> | **4** | 0 | <sub>Mauritanie</sub> |
-| 146 | [saeedbark](https://github.com/saeedbark) <sub>&#64;saeedbark</sub> | **3** | 74 | <sub>mauritania</sub> |
+| 146 | [Saeed Bark](https://github.com/saeedbark) <sub>&#64;saeedbark</sub> | **3** | 74 | <sub>mauritania</sub> |
 | 147 | [Mbaye Adboul Kalidou](https://github.com/Mbaye01) <sub>&#64;Mbaye01</sub> | **3** | 53 | <sub>Mauritania</sub> |
 | 148 | [Mohamed Elgheith](https://github.com/cheikhtourad19) <sub>&#64;cheikhtourad19</sub> | **3** | 49 | <sub>Mauritania</sub> |
 | 149 | [Abdrazagh babana](https://github.com/AbdouNavaa) <sub>&#64;AbdouNavaa</sub> | **3** | 43 | <sub>Arafat Nouakchott Sud Mauritania</sub> |

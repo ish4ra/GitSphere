@@ -5,7 +5,7 @@
 "country": {"code":"VG","name":"British Virgin Islands","slug":"british-virgin-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":87,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":4,"terms":19,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":87,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":7,"terms":19,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjUzMjMz","login":"justmoon","name":"Stefan Thomas","url":"https://github.com/justmoon","avatarUrl":"https://avatars.githubusercontent.com/u/53233?s=80&v=4","followers":558,"publicRepos":156,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":2,"id":"U_kgDOBhakFg","login":"BazaarsBZR","name":"Bazaars","url":"https://github.com/BazaarsBZR","avatarUrl":"https://avatars.githubusercontent.com/u/102147094?s=80&v=4","followers":86,"publicRepos":3,"location":"Bazaars Limited, Intershore Chambers, Road Town, Tortola, British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
@@ -95,8 +95,8 @@
   {"rank":86,"id":"U_kgDODdNbKw","login":"Web3Widget","name":"CryptoWijit","url":"https://github.com/Web3Widget","avatarUrl":"https://avatars.githubusercontent.com/u/231955243?s=80&v=4","followers":0,"publicRepos":0,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":87,"id":"U_kgDOCKmGTA","login":"xltrade","name":"XLTRADE","url":"https://github.com/xltrade","avatarUrl":"https://avatars.githubusercontent.com/u/145327692?s=80&v=4","followers":0,"publicRepos":0,"location":"Tortola, British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "cfd0e4e694253de0",
-"updatedAt": "2026-12-27T15:54:34.964Z",
+"contentHash": "312d6805eaa96b78",
+"updatedAt": "2026-12-28T00:31:31.110Z",
 "verifiedOn": "2026-12-27",
-"generatedAt": "2026-12-27T15:54:34.964Z"
+"generatedAt": "2026-12-28T00:31:31.110Z"
 }

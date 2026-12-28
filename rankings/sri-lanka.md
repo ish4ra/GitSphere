@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/s1n7ax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s1n7ax/nvim-window-picker"><b>s1n7ax/nvim-window-picker</b></a><br><sub>This plugins prompts the user to pick a window and returns the window id of the picked window</sub></td>
 <td align="right"><b>461</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/dropcreations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dropcreations/Manzana-Apple-Music-Downloader"><b>dropcreations/Manzana-Apple-Music-Downloader</b></a><br><sub>A python program to download albums and songs with AAC codec in .m4a container format and music-videos up to 4K in AVC…</sub></td>
-<td align="right"><b>420</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">51</td>
 <td>Python</td>
 </tr>

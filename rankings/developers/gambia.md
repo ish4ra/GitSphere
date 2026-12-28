@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/stepskeita"><img src="https://avatars.githubusercontent.com/u/71987741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepskeita"><b>STEPS KEITA</b></a><br><sub>&#64;stepskeita</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">51</td>
+<td><sub>The Gambia, GMB.</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/laminbarrow"><img src="https://avatars.githubusercontent.com/u/199055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laminbarrow"><b>Lamin Barrow</b></a><br><sub>&#64;laminbarrow</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">49</td>
 <td><sub>Bakoteh, Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/stepskeita"><img src="https://avatars.githubusercontent.com/u/71987741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepskeita"><b>STEPS KEITA</b></a><br><sub>&#64;stepskeita</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">51</td>
-<td><sub>The Gambia, GMB.</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/Sjallow"><img src="https://avatars.githubusercontent.com/u/34775682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sjallow"><b>Sering jallow</b></a><br><sub>&#64;Sjallow</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/Massay"><img src="https://avatars.githubusercontent.com/u/6600405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Massay"><b>Massay Bah</b></a><br><sub>&#64;Massay</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><sub>The Gambia, Banjul</sub></td>
 </tr>
 <tr>
@@ -813,7 +813,7 @@
 | 179 | [Muhammed Dibbasey](https://github.com/muhammeddibbasey) <sub>&#64;muhammeddibbasey</sub> | **1** | 0 | <sub>Busumbala</sub> |
 | 180 | [Alieu Gaye](https://github.com/saidina89) <sub>&#64;saidina89</sub> | **1** | 0 | <sub>Kairaba Avenue Banjul, The Gamb…</sub> |
 | 181 | [Amadou Sowe](https://github.com/sowepulloh) <sub>&#64;sowepulloh</sub> | **1** | 0 | <sub>The Gambia</sub> |
-| 182 | [Ansu Singhateh](https://github.com/silkysingz94-oss) <sub>&#64;silkysingz94-oss</sub> | **0** | 133 | <sub>The Gambia</sub> |
+| 182 | [Ansu Singhateh](https://github.com/silkysingz94-oss) <sub>&#64;silkysingz94-oss</sub> | **0** | 138 | <sub>The Gambia</sub> |
 | 183 | [Emmanuel N. gbetu](https://github.com/codenyakeh) <sub>&#64;codenyakeh</sub> | **0** | 45 | <sub>Gambia</sub> |
 | 184 | [Abdoulie Jallow](https://github.com/marijawo) <sub>&#64;marijawo</sub> | **0** | 25 | <sub>Gambia</sub> |
 | 185 | [Yusupha Darboe](https://github.com/yusuf22-u) <sub>&#64;yusuf22-u</sub> | **0** | 22 | <sub>The Gambia</sub> |

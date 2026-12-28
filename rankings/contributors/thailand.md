@@ -959,7 +959,7 @@
 | 123 | [kxma-blazi](https://github.com/kxma-blazi) <sub>&#64;kxma-blazi</sub> | **1,218** | 1,197 | 1 | 0 | 0 |
 | 124 | [Dheerapat Tookkane](https://github.com/dheerapat) <sub>&#64;dheerapat</sub> | **1,216** | 1,114 | 38 | 0 | 13 |
 | 125 | [Sompote](https://github.com/Sompote) <sub>&#64;Sompote</sub> | **1,203** | 1,136 | 5 | 0 | 0 |
-| 126 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **1,193** | 633 | 12 | 464 | 2 |
+| 126 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **1,197** | 638 | 12 | 463 | 2 |
 | 127 | [Isaman sangbumrung](https://github.com/tao-Isaman) <sub>&#64;tao-Isaman</sub> | **1,184** | 972 | 190 | 3 | 2 |
 | 128 | [Mongkonchai Priyachiwa](https://github.com/m00p1ng) <sub>&#64;m00p1ng</sub> | **1,167** | 1,159 | 0 | 0 | 0 |
 | 129 | [Markus Moenig](https://github.com/markusmoenig) <sub>&#64;markusmoenig</sub> | **1,153** | 1,139 | 0 | 0 | 2 |
@@ -1164,22 +1164,22 @@
 | 320 | [Heinn Htet Zan](https://github.com/Koheinn) <sub>&#64;Koheinn</sub> | **342** | 267 | 7 | 0 | 18 |
 | 321 | [Wirun Wetsiri](https://github.com/wirunw) <sub>&#64;wirunw</sub> | **338** | 255 | 0 | 0 | 0 |
 | 322 | [Supachai-ja](https://github.com/supachai-j) <sub>&#64;supachai-j</sub> | **336** | 270 | 25 | 0 | 1 |
-| 323 | [Samit Koyom](https://github.com/iamsamitdev) <sub>&#64;iamsamitdev</sub> | **334** | 241 | 10 | 0 | 2 |
-| 324 | [Wisit Paewkratok](https://github.com/Wisit) <sub>&#64;Wisit</sub> | **330** | 303 | 0 | 0 | 0 |
-| 325 | [Frank](https://github.com/basedhound) <sub>&#64;basedhound</sub> | **329** | 308 | 0 | 0 | 0 |
-| 326 | [Siwakorn Phimpanit](https://github.com/SiwakornPhimpanit) <sub>&#64;SiwakornPhimpanit</sub> | **328** | 222 | 5 | 0 | 0 |
-| 327 | [Pallat Anchaleechamaikorn](https://github.com/pallat) <sub>&#64;pallat</sub> | **326** | 319 | 0 | 0 | 0 |
-| 328 | [Kasidis Satangmongkol](https://github.com/toyeiei) <sub>&#64;toyeiei</sub> | **326** | 309 | 0 | 0 | 0 |
-| 329 | [Nonprawich Intakaew](https://github.com/npwitk) <sub>&#64;npwitk</sub> | **326** | 284 | 5 | 1 | 0 |
-| 330 | [Teerapong Ladlee](https://github.com/xemoe) <sub>&#64;xemoe</sub> | **322** | 282 | 32 | 0 | 1 |
-| 331 | [Aditya Bharti](https://github.com/dormeneur) <sub>&#64;dormeneur</sub> | **321** | 281 | 18 | 1 | 1 |
-| 332 | [Lin Myat Phyo](https://github.com/Reon1917) <sub>&#64;Reon1917</sub> | **319** | 255 | 43 | 0 | 0 |
-| 333 | [Vladimir Rudnykh](https://github.com/dreadatour) <sub>&#64;dreadatour</sub> | **316** | 83 | 88 | 140 | 2 |
-| 334 | [Jittat Fakcharoenphol](https://github.com/jittat) <sub>&#64;jittat</sub> | **315** | 313 | 0 | 0 | 0 |
-| 335 | [Jirayu Kaewsing](https://github.com/StrixzIV) <sub>&#64;StrixzIV</sub> | **312** | 293 | 5 | 0 | 0 |
-| 336 | [Borworntat Dendumrongkul](https://github.com/MasterIceZ) <sub>&#64;MasterIceZ</sub> | **312** | 281 | 10 | 6 | 0 |
-| 337 | [Sahasawat-Boss](https://github.com/Sahasawat-Boss) <sub>&#64;Sahasawat-Boss</sub> | **310** | 265 | 0 | 0 | 0 |
-| 338 | [Preeti Yuankrathok](https://github.com/earthpyy) <sub>&#64;earthpyy</sub> | **307** | 251 | 44 | 0 | 3 |
+| 323 | [Wisit Paewkratok](https://github.com/Wisit) <sub>&#64;Wisit</sub> | **330** | 303 | 0 | 0 | 0 |
+| 324 | [Frank](https://github.com/basedhound) <sub>&#64;basedhound</sub> | **329** | 308 | 0 | 0 | 0 |
+| 325 | [Siwakorn Phimpanit](https://github.com/SiwakornPhimpanit) <sub>&#64;SiwakornPhimpanit</sub> | **328** | 222 | 5 | 0 | 0 |
+| 326 | [Pallat Anchaleechamaikorn](https://github.com/pallat) <sub>&#64;pallat</sub> | **326** | 319 | 0 | 0 | 0 |
+| 327 | [Kasidis Satangmongkol](https://github.com/toyeiei) <sub>&#64;toyeiei</sub> | **326** | 309 | 0 | 0 | 0 |
+| 328 | [Nonprawich Intakaew](https://github.com/npwitk) <sub>&#64;npwitk</sub> | **326** | 284 | 5 | 1 | 0 |
+| 329 | [Teerapong Ladlee](https://github.com/xemoe) <sub>&#64;xemoe</sub> | **322** | 282 | 32 | 0 | 1 |
+| 330 | [Aditya Bharti](https://github.com/dormeneur) <sub>&#64;dormeneur</sub> | **321** | 281 | 18 | 1 | 1 |
+| 331 | [Lin Myat Phyo](https://github.com/Reon1917) <sub>&#64;Reon1917</sub> | **319** | 255 | 43 | 0 | 0 |
+| 332 | [Vladimir Rudnykh](https://github.com/dreadatour) <sub>&#64;dreadatour</sub> | **316** | 83 | 88 | 140 | 2 |
+| 333 | [Jittat Fakcharoenphol](https://github.com/jittat) <sub>&#64;jittat</sub> | **315** | 313 | 0 | 0 | 0 |
+| 334 | [Jirayu Kaewsing](https://github.com/StrixzIV) <sub>&#64;StrixzIV</sub> | **312** | 293 | 5 | 0 | 0 |
+| 335 | [Borworntat Dendumrongkul](https://github.com/MasterIceZ) <sub>&#64;MasterIceZ</sub> | **312** | 281 | 10 | 6 | 0 |
+| 336 | [Sahasawat-Boss](https://github.com/Sahasawat-Boss) <sub>&#64;Sahasawat-Boss</sub> | **310** | 265 | 0 | 0 | 0 |
+| 337 | [Preeti Yuankrathok](https://github.com/earthpyy) <sub>&#64;earthpyy</sub> | **307** | 251 | 44 | 0 | 3 |
+| 338 | [Samit Koyom](https://github.com/iamsamitdev) <sub>&#64;iamsamitdev</sub> | **307** | 214 | 10 | 0 | 2 |
 | 339 | [Chakkrit Termritthikun](https://github.com/chakkritte) <sub>&#64;chakkritte</sub> | **305** | 291 | 1 | 0 | 0 |
 | 340 | [Nakuya](https://github.com/nack098) <sub>&#64;nack098</sub> | **303** | 258 | 16 | 13 | 0 |
 | 341 | [Ayuth Mangmesap](https://github.com/ayuthmang) <sub>&#64;ayuthmang</sub> | **303** | 209 | 91 | 0 | 0 |
@@ -1890,7 +1890,7 @@
 | 🥈 | [AJ](https://github.com/necessarylion) <sub>&#64;necessarylion</sub> | **1,107** | #43 |
 | 🥉 | [Phoomparin Mano](https://github.com/heypoom) <sub>&#64;heypoom</sub> | **608** | #17 |
 | 4 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **601** | #38 |
-| 5 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **464** | #126 |
+| 5 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **463** | #126 |
 | 6 | [Mahatthana (Kelvin) Nomsawadi](https://github.com/WiNloSt) <sub>&#64;WiNloSt</sub> | **453** | #174 |
 | 7 | [Siriwat K](https://github.com/siriwatknp) <sub>&#64;siriwatknp</sub> | **240** | #153 |
 | 8 | [Kamontat Chantrachirathumrong](https://github.com/kamontat) <sub>&#64;kamontat</sub> | **224** | #24 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,311 of 2,405 discovered developers (1,094 awaiting measurement).
+- **Measured:** 1,311 of 2,418 discovered developers (1,107 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

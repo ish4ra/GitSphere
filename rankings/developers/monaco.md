@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/Akira98000"><img src="https://avatars.githubusercontent.com/u/75495075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akira98000"><b>Santhakumaran Akira</b></a><br><sub>&#64;Akira98000</sub></td>
 <td align="right"><b>38</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>

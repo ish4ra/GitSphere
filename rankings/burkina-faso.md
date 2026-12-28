@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Sopur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sopur/Discord-user-bots"><b>Sopur/Discord-user-bots</b></a><br><sub>Working discord user bots library.</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">40</td>
 <td>JavaScript</td>
 </tr>
@@ -736,7 +736,7 @@
 | Python | 18 | █████▊ | 198 | #7 <a href="https://github.com/jomvick/design-oracle">jomvick/design-oracle</a> |
 | TypeScript | 9 | ██▉ | 75 | #17 <a href="https://github.com/tky0065/springdocs-mcp">tky0065/springdocs-mcp</a> |
 | No language detected | 8 | ██▌ | 471 | #4 <a href="https://github.com/Yonaba/awesome-one-person-games">Yonaba/awesome-one-person-games</a> |
-| JavaScript | 6 | █▉ | 157 | #5 <a href="https://github.com/Sopur/Discord-user-bots">Sopur/Discord-user-bots</a> |
+| JavaScript | 6 | █▉ | 158 | #5 <a href="https://github.com/Sopur/Discord-user-bots">Sopur/Discord-user-bots</a> |
 | PHP | 6 | █▉ | 60 | #13 <a href="https://github.com/faso-dev/orange-money-burkina-sdk">faso-dev/orange-money-burkina-sdk</a> |
 | HTML | 6 | █▉ | 54 | #14 <a href="https://github.com/ArielShadrac/Tigmi">ArielShadrac/Tigmi</a> |
 | Dart | 5 | █▋ | 71 | #9 <a href="https://github.com/ouedyan/flutter-mobile-app-template">ouedyan/flutter-mobile-app-template</a> |

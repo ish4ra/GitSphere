@@ -126,9 +126,9 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/firasuke"><img src="https://avatars.githubusercontent.com/u/46160727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firasuke"><b>Firas Khana</b></a><br><sub>&#64;firasuke · 225 followers</sub></td>
-<td align="right"><b>1,286</b></td>
-<td align="right">1,248</td>
-<td align="right">11</td>
+<td align="right"><b>1,271</b></td>
+<td align="right">1,240</td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/Mohakerdi"><img src="https://avatars.githubusercontent.com/u/151771382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohakerdi"><b>Mohammad Kerdi</b></a><br><sub>&#64;Mohakerdi · 24 followers</sub></td>
+<td><a href="https://github.com/Mohakerdi"><img src="https://avatars.githubusercontent.com/u/151771382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohakerdi"><b>Mohammad Kerdi</b></a><br><sub>&#64;Mohakerdi · 23 followers</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">316</td>
 <td align="right">21</td>
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,303 of 1,970 discovered developers (667 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 87 of 136 in round 1.
+- **Location discovery:** term 90 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

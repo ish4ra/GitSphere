@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>900</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.6M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>900</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.6M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CN.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai · 24,431 followers</sub></td>
+<td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai · 24,432 followers</sub></td>
 <td align="right"><b>38,587</b></td>
 <td align="right">35,415</td>
 <td align="right">2,699</td>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phodal"><b>Fengda Huang</b></a><br><sub>&#64;phodal · 20,871 followers</sub></td>
+<td><a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phodal"><b>Fengda Huang</b></a><br><sub>&#64;phodal · 20,872 followers</sub></td>
 <td align="right"><b>12,965</b></td>
 <td align="right">12,011</td>
 <td align="right">521</td>
@@ -1184,16 +1184,16 @@
 | 340 | [Akase Haruka](https://github.com/lightsing) <sub>&#64;lightsing</sub> | **552** | 251 | 257 | 22 | 10 |
 | 341 | [Ray Yan](https://github.com/yongman) <sub>&#64;yongman</sub> | **551** | 161 | 147 | 165 | 58 |
 | 342 | [Yuge Zhang](https://github.com/ultmaster) <sub>&#64;ultmaster</sub> | **548** | 437 | 53 | 20 | 28 |
-| 343 | [heige](https://github.com/daheige) <sub>&#64;daheige</sub> | **538** | 496 | 1 | 0 | 1 |
-| 344 | [elliotxx](https://github.com/elliotxx) <sub>&#64;elliotxx</sub> | **537** | 492 | 12 | 20 | 2 |
-| 345 | [Howard Wu](https://github.com/Howard20181) <sub>&#64;Howard20181</sub> | **531** | 443 | 40 | 1 | 9 |
-| 346 | [IsboyJC](https://github.com/isboyjc) <sub>&#64;isboyjc</sub> | **526** | 454 | 37 | 1 | 3 |
-| 347 | [windWheel](https://github.com/kaori-seasons) <sub>&#64;kaori-seasons</sub> | **524** | 488 | 10 | 1 | 7 |
-| 348 | [Lei](https://github.com/zce) <sub>&#64;zce</sub> | **524** | 289 | 156 | 11 | 54 |
-| 349 | [Jeffrey Hu](https://github.com/zhiwehu) <sub>&#64;zhiwehu</sub> | **522** | 478 | 21 | 0 | 0 |
-| 350 | [Kinfey](https://github.com/kinfey) <sub>&#64;kinfey</sub> | **518** | 439 | 36 | 3 | 1 |
-| 351 | [07akioni](https://github.com/07akioni) <sub>&#64;07akioni</sub> | **515** | 509 | 2 | 0 | 0 |
-| 352 | [Yangkai.Shen](https://github.com/xkcoding) <sub>&#64;xkcoding</sub> | **510** | 451 | 41 | 0 | 6 |
+| 343 | [elliotxx](https://github.com/elliotxx) <sub>&#64;elliotxx</sub> | **537** | 492 | 12 | 20 | 2 |
+| 344 | [Howard Wu](https://github.com/Howard20181) <sub>&#64;Howard20181</sub> | **531** | 443 | 40 | 1 | 9 |
+| 345 | [IsboyJC](https://github.com/isboyjc) <sub>&#64;isboyjc</sub> | **526** | 454 | 37 | 1 | 3 |
+| 346 | [windWheel](https://github.com/kaori-seasons) <sub>&#64;kaori-seasons</sub> | **524** | 488 | 10 | 1 | 7 |
+| 347 | [Lei](https://github.com/zce) <sub>&#64;zce</sub> | **524** | 289 | 156 | 11 | 54 |
+| 348 | [Jeffrey Hu](https://github.com/zhiwehu) <sub>&#64;zhiwehu</sub> | **522** | 478 | 21 | 0 | 0 |
+| 349 | [Kinfey](https://github.com/kinfey) <sub>&#64;kinfey</sub> | **518** | 439 | 36 | 3 | 1 |
+| 350 | [07akioni](https://github.com/07akioni) <sub>&#64;07akioni</sub> | **515** | 509 | 2 | 0 | 0 |
+| 351 | [Yangkai.Shen](https://github.com/xkcoding) <sub>&#64;xkcoding</sub> | **510** | 451 | 41 | 0 | 6 |
+| 352 | [heige](https://github.com/daheige) <sub>&#64;daheige</sub> | **508** | 465 | 1 | 0 | 1 |
 | 353 | [I am ne zha / Jeskson](https://github.com/webVueBlog) <sub>&#64;webVueBlog</sub> | **505** | 472 | 1 | 0 | 17 |
 | 354 | [Nadeshiko Manju](https://github.com/Zheaoli) <sub>&#64;Zheaoli</sub> | **494** | 363 | 122 | 1 | 1 |
 | 355 | [Maxiee](https://github.com/maxiee) <sub>&#64;maxiee</sub> | **488** | 483 | 0 | 0 | 0 |
