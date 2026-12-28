@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ktappdev"><img src="https://avatars.githubusercontent.com/u/66100652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ktappdev"><b>Ken Andrew Taylor</b></a><br><sub>&#64;ktappdev · 6 followers</sub></td>
-<td align="right"><b>1,403</b></td>
-<td align="right">1,241</td>
+<td align="right"><b>1,408</b></td>
+<td align="right">1,246</td>
 <td align="right">87</td>
 <td align="right">0</td>
 <td align="right">15</td>
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/blackMastery"><img src="https://avatars.githubusercontent.com/u/9532587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackMastery"><b>kevon Cadogan</b></a><br><sub>&#64;blackMastery · 7 followers</sub></td>
-<td align="right"><b>420</b></td>
-<td align="right">405</td>
+<td align="right"><b>419</b></td>
+<td align="right">404</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/aG00Dtime"><img src="https://avatars.githubusercontent.com/u/77511476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aG00Dtime"><b>David Henry</b></a><br><sub>&#64;aG00Dtime · 1 followers</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">301</td>
 <td align="right">6</td>
 <td align="right">0</td>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/sp2ke"><img src="https://avatars.githubusercontent.com/u/292654603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sp2ke"><b>sp2ke</b></a><br><sub>&#64;sp2ke · 444 followers</sub></td>
+<td><a href="https://github.com/sp2ke"><img src="https://avatars.githubusercontent.com/u/292654603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sp2ke"><b>sp2ke</b></a><br><sub>&#64;sp2ke · 445 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">91</td>
 <td align="right">0</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC · 534 followers</sub></td>
+<td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC · 536 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">58</td>
 <td align="right">0</td>

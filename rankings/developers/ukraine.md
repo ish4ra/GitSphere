@@ -460,7 +460,7 @@
 <td align="right">63</td>
 <td><a href="https://github.com/denji"><img src="https://avatars.githubusercontent.com/u/3759759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denji"><b>Denys Denysov</b></a><br><sub>&#64;denji</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">542</td>
+<td align="right">543</td>
 <td><sub>Kyiv, UA</sub></td>
 </tr>
 <tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/Top-coin"><img src="https://avatars.githubusercontent.com/u/237757115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Top-coin"><b>Valeriy Kostyuk</b></a><br><sub>&#64;Top-coin</sub></td>
-<td align="right"><b>504</b></td>
+<td align="right"><b>505</b></td>
 <td align="right">9</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/web-padawan"><img src="https://avatars.githubusercontent.com/u/10589913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/web-padawan"><b>Serhii Kulykov</b></a><br><sub>&#64;web-padawan</sub></td>
-<td align="right"><b>495</b></td>
+<td align="right"><b>496</b></td>
 <td align="right">109</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -571,14 +571,14 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/ToyLess78"><img src="https://avatars.githubusercontent.com/u/121128928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ToyLess78"><b>Tania Bilenko</b></a><br><sub>&#64;ToyLess78</sub></td>
-<td align="right"><b>458</b></td>
+<td align="right"><b>456</b></td>
 <td align="right">78</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/makasim"><img src="https://avatars.githubusercontent.com/u/143206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makasim"><b>Max Kotliar</b></a><br><sub>&#64;makasim</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">155</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -605,23 +605,23 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/pavlohushuliak"><img src="https://avatars.githubusercontent.com/u/210390187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavlohushuliak"><b>Pavlo Hushuliak</b></a><br><sub>&#64;pavlohushuliak</sub></td>
+<td align="right"><b>419</b></td>
+<td align="right">8</td>
+<td><sub>Ukraine</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/olton"><img src="https://avatars.githubusercontent.com/u/365108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olton"><b>Serhii Pimenov</b></a><br><sub>&#64;olton</sub></td>
 <td align="right"><b>418</b></td>
 <td align="right">145</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/LyoSU"><img src="https://avatars.githubusercontent.com/u/37080625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LyoSU"><b>Yuri Ly</b></a><br><sub>&#64;LyoSU</sub></td>
 <td align="right"><b>418</b></td>
 <td align="right">53</td>
-<td><sub>Ukraine</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/pavlohushuliak"><img src="https://avatars.githubusercontent.com/u/210390187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavlohushuliak"><b>Pavlo Hushuliak</b></a><br><sub>&#64;pavlohushuliak</sub></td>
-<td align="right"><b>418</b></td>
-<td align="right">8</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

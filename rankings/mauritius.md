@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/mscraftsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mscraftsman/generative-ai"><b>mscraftsman/generative-ai</b></a><br><sub>Gemini SDK for .NET and ASP.NET Core enables developers to use Google&#39;s state-of-the-art generative AI models to build…</sub></td>
-<td align="right"><b>215</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">43</td>
 <td>C#</td>
 </tr>
@@ -736,7 +736,7 @@
 | No language detected | 12 | ███ | 1.5k | #2 <a href="https://github.com/thatstraw/Cybersecurity-Roadmap">thatstraw/Cybersecurity-Roadmap</a> |
 | Shell | 8 | ██ | 1.7k | #1 <a href="https://github.com/rahul-thakoor/balena-rpiplay">rahul-thakoor/balena-rpiplay</a> |
 | JavaScript | 8 | ██ | 777 | #4 <a href="https://github.com/SiZapPaaiGwat/inhuman-cpc.github.io">SiZapPaaiGwat/inhuman-cpc.github.io</a> |
-| C# | 7 | █▊ | 537 | #16 <a href="https://github.com/mscraftsman/generative-ai">mscraftsman/generative-ai</a> |
+| C# | 7 | █▊ | 538 | #16 <a href="https://github.com/mscraftsman/generative-ai">mscraftsman/generative-ai</a> |
 | Rust | 7 | █▊ | 413 | #13 <a href="https://github.com/rahul-thakoor/rust_gpiozero">rahul-thakoor/rust&#95;gpiozero</a> |
 | PHP | 6 | █▌ | 662 | #3 <a href="https://github.com/alcaeus/mongo-php-adapter">alcaeus/mongo-php-adapter</a> |
 | Go | 4 | █ | 420 | #11 <a href="https://github.com/eznix86/docker-registry-ui">eznix86/docker-registry-ui</a> |

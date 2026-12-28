@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/catchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catchain/tonscan"><b>catchain/tonscan</b></a><br><sub>The Open Network explorer</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>217</b></td>
 <td align="right">69</td>
 <td>Vue</td>
 </tr>
@@ -746,7 +746,7 @@
 | Kotlin | 3 | █▉ | 59 | #20 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
 | C++ | 3 | █▉ | 37 | #29 <a href="https://github.com/kingcortex/pic_in_pic">kingcortex/pic&#95;in&#95;pic</a> |
 | Shell | 3 | █▉ | 29 | #46 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
-| Vue | 2 | █▎ | 281 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
+| Vue | 2 | █▎ | 282 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
 | C | 2 | █▎ | 218 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
 | MDX | 2 | █▎ | 55 | #17 <a href="https://github.com/lomiafrica/lomi.">lomiafrica/lomi.</a> |
 | V | 2 | █▎ | 22 | #42 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |

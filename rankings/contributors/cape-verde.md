@@ -81,38 +81,38 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/anaximeno"><img src="https://avatars.githubusercontent.com/u/63073056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anaximeno"><b>Anaxímeno Brito</b></a><br><sub>&#64;anaximeno · 21 followers</sub></td>
-<td align="right"><b>677</b></td>
-<td align="right">573</td>
+<td align="right"><b>772</b></td>
+<td align="right">673</td>
 <td align="right">71</td>
 <td align="right">8</td>
-<td align="right">15</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/erilshackle"><img src="https://avatars.githubusercontent.com/u/74083037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erilshackle"><b>Eril TS Carvalho</b></a><br><sub>&#64;erilshackle · 6 followers</sub></td>
-<td align="right"><b>586</b></td>
-<td align="right">566</td>
+<td align="right"><b>569</b></td>
+<td align="right">550</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/Coyas"><img src="https://avatars.githubusercontent.com/u/8118827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coyas"><b>Ailton Duarte</b></a><br><sub>&#64;Coyas · 13 followers</sub></td>
+<td align="right"><b>550</b></td>
+<td align="right">536</td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/Benjaminsoosay"><img src="https://avatars.githubusercontent.com/u/210160654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benjaminsoosay"><b>Benjamin C. Soosay Iwuchukwu</b></a><br><sub>&#64;Benjaminsoosay · 2 followers</sub></td>
 <td align="right"><b>547</b></td>
 <td align="right">436</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">63</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/Coyas"><img src="https://avatars.githubusercontent.com/u/8118827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coyas"><b>Ailton Duarte</b></a><br><sub>&#64;Coyas · 13 followers</sub></td>
-<td align="right"><b>527</b></td>
-<td align="right">513</td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1094,11 +1094,11 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **74** | #4 |
 | 🥈 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **71** | #2 |
-| 🥉 | [Benjamin C. Soosay Iwuchukwu](https://github.com/Benjaminsoosay) <sub>&#64;Benjaminsoosay</sub> | **63** | #9 |
+| 🥉 | [Benjamin C. Soosay Iwuchukwu](https://github.com/Benjaminsoosay) <sub>&#64;Benjaminsoosay</sub> | **63** | #10 |
 | 4 | [Alexsander Hamir](https://github.com/AlexsanderHamir) <sub>&#64;AlexsanderHamir</sub> | **37** | #1 |
 | 5 | [Nicolay Santos](https://github.com/Madbug1401) <sub>&#64;Madbug1401</sub> | **37** | #14 |
 | 6 | [Raphaël Vigée](https://github.com/raphaelvigee) <sub>&#64;raphaelvigee</sub> | **24** | #3 |
-| 7 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **15** | #7 |
+| 7 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **9** | #7 |
 | 8 | [Tiago Pires](https://github.com/tiagorspires) <sub>&#64;tiagorspires</sub> | **8** | #56 |
 | 9 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **7** | #6 |
 | 10 | [Nelson Djony Ramalho Alves Oliveira](https://github.com/netchon) <sub>&#64;netchon</sub> | **7** | #142 |

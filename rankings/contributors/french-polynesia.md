@@ -13,19 +13,28 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>22 Dec 2025</b> to <b>22 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/Chelsea486MHz"><img src="https://avatars.githubusercontent.com/u/12125422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chelsea486MHz"><b>Chelsea Murgia</b></a><br><sub>&#64;Chelsea486MHz · 74 followers</sub></td>
+<td align="right"><b>2,559</b></td>
+<td align="right">1,279</td>
+<td align="right">1,280</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ferrucci-franco"><img src="https://avatars.githubusercontent.com/u/49470755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferrucci-franco"><b>Franco N. Ferrucci</b></a><br><sub>&#64;ferrucci-franco · 2 followers</sub></td>
 <td align="right"><b>2,551</b></td>
 <td align="right">1,724</td>
@@ -34,20 +43,11 @@
 <td align="right">96</td>
 </tr>
 <tr>
-<td align="right">🥈</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/ono7"><img src="https://avatars.githubusercontent.com/u/20385388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ono7"><b>ono7</b></a><br><sub>&#64;ono7 · 1 followers</sub></td>
 <td align="right"><b>1,499</b></td>
 <td align="right">1,495</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">🥉</td>
-<td><a href="https://github.com/Chelsea486MHz"><img src="https://avatars.githubusercontent.com/u/12125422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chelsea486MHz"><b>Chelsea Murgia</b></a><br><sub>&#64;Chelsea486MHz · 74 followers</sub></td>
-<td align="right"><b>1,443</b></td>
-<td align="right">739</td>
-<td align="right">704</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -565,8 +565,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **727** | #1 |
-| 🥈 | [Chelsea Murgia](https://github.com/Chelsea486MHz) <sub>&#64;Chelsea486MHz</sub> | **704** | #3 |
+| 🥇 | [Chelsea Murgia](https://github.com/Chelsea486MHz) <sub>&#64;Chelsea486MHz</sub> | **1,280** | #1 |
+| 🥈 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **727** | #2 |
 | 🥉 | [jburckel](https://github.com/jburckel) <sub>&#64;jburckel</sub> | **221** | #5 |
 | 4 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **216** | #4 |
 | 5 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **149** | #14 |
@@ -600,7 +600,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **96** | #1 |
+| 🥇 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **96** | #2 |
 | 🥈 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **33** | #6 |
 | 🥉 | [Didier Corbière](https://github.com/marsender) <sub>&#64;marsender</sub> | **27** | #9 |
 | 4 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **26** | #14 |

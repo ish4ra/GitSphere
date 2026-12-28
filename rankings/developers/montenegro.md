@@ -33,13 +33,13 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/dchest"><img src="https://avatars.githubusercontent.com/u/52677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dchest"><b>Dmitry Chestnykh</b></a><br><sub>&#64;dchest</sub></td>
 <td align="right"><b>554</b></td>
-<td align="right">212</td>
+<td align="right">213</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/1v4n4"><img src="https://avatars.githubusercontent.com/u/65791349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1v4n4"><b>1v4n4</b></a><br><sub>&#64;1v4n4</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>512</b></td>
 <td align="right">32</td>
 <td><sub>Montenegro</sub></td>
 </tr>

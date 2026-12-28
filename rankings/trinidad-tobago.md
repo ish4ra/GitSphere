@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/echo-contrib"><b>labstack/echo-contrib</b></a><br><sub>Echo community contribution</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">100</td>
 <td>Go</td>
 </tr>

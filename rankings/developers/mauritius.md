@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/percymamedy"><img src="https://avatars.githubusercontent.com/u/11259669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/percymamedy"><b>Percy Mamedy</b></a><br><sub>&#64;percymamedy</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">69</td>
+<td><sub>Port Louis Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/Chatur27"><img src="https://avatars.githubusercontent.com/u/69016406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chatur27"><b>Chaturparsad Baijnath (Main)</b></a><br><sub>&#64;Chatur27</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">33</td>
 <td><sub>Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/percymamedy"><img src="https://avatars.githubusercontent.com/u/11259669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/percymamedy"><b>Percy Mamedy</b></a><br><sub>&#64;percymamedy</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">69</td>
-<td><sub>Port Louis Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -1679,7 +1679,7 @@
 | Port-Louis | 4 | ██▏ | #92 <a href="https://github.com/rc0j">&#64;rc0j</a> |
 | Quatre Bornes | 4 | ██▏ | #102 <a href="https://github.com/KingshukChatterjee007">&#64;KingshukChatterjee007</a> |
 | Moka | 4 | ██▏ | #218 <a href="https://github.com/DONALDBZR">&#64;DONALDBZR</a> |
-| Port Louis Mauritius | 3 | █▋ | #27 <a href="https://github.com/percymamedy">&#64;percymamedy</a> |
+| Port Louis Mauritius | 3 | █▋ | #26 <a href="https://github.com/percymamedy">&#64;percymamedy</a> |
 | Ile Maurice | 3 | █▋ | #256 <a href="https://github.com/nam4dev">&#64;nam4dev</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/hectormenendez"><img src="https://avatars.githubusercontent.com/u/154102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hectormenendez"><b>Hector Menendez</b></a><br><sub>&#64;hectormenendez</sub></td>
-<td align="right"><b>514</b></td>
+<td align="right"><b>513</b></td>
 <td align="right">8</td>
 <td><sub>Merida, Mexico</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/carlosjaime"><img src="https://avatars.githubusercontent.com/u/5743626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosjaime"><b>Carlos Jaime López Martínez (JIMMY)</b></a><br><sub>&#64;carlosjaime</sub></td>
-<td align="right"><b>490</b></td>
+<td align="right"><b>492</b></td>
 <td align="right">317</td>
 <td><sub>Hidalgo,Mexico</sub></td>
 </tr>
@@ -396,14 +396,14 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/elf-pavlik"><img src="https://avatars.githubusercontent.com/u/876431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elf-pavlik"><b>elf Pavlik</b></a><br><sub>&#64;elf-pavlik</sub></td>
-<td align="right"><b>468</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">298</td>
 <td><sub>Tepoztlán, Mesoamerica</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/cogitovsmachina"><img src="https://avatars.githubusercontent.com/u/290864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cogitovsmachina"><b>Kike Diaz</b></a><br><sub>&#64;cogitovsmachina</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">358</td>
 <td><sub>Mexico City</sub></td>
 </tr>
@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/JuanCrg90"><img src="https://avatars.githubusercontent.com/u/2718753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanCrg90"><b>Juan Carlos Ruiz</b></a><br><sub>&#64;JuanCrg90</sub></td>
-<td align="right"><b>446</b></td>
-<td align="right">35</td>
+<td align="right"><b>445</b></td>
+<td align="right">34</td>
 <td><sub>Leon, Gto. Mexico</sub></td>
 </tr>
 <tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/gh0stzk"><img src="https://avatars.githubusercontent.com/u/67278339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gh0stzk"><b>gh0stzk</b></a><br><sub>&#64;gh0stzk</sub></td>
-<td align="right"><b>414</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">5</td>
 <td><sub>Mexico City</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

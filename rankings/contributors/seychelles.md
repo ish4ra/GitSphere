@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/chairmanoftheboardeg"><img src="https://avatars.githubusercontent.com/u/217366707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chairmanoftheboardeg"><b>Tyler Nicholas</b></a><br><sub>&#64;chairmanoftheboardeg · 0 followers</sub></td>
-<td align="right"><b>1,442</b></td>
-<td align="right">1,419</td>
-<td align="right">1</td>
+<td align="right"><b>1,433</b></td>
+<td align="right">1,407</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/BernardSeychelles"><img src="https://avatars.githubusercontent.com/u/157277780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BernardSeychelles"><b>Bernard</b></a><br><sub>&#64;BernardSeychelles · 1 followers</sub></td>
-<td align="right"><b>350</b></td>
-<td align="right">350</td>
+<td align="right"><b>343</b></td>
+<td align="right">343</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -526,10 +526,10 @@
 | 4 | [Julien Lebranchu](https://github.com/JulienLebranchu) <sub>&#64;JulienLebranchu</sub> | **12** | #12 |
 | 5 | [Olivier Cornu](https://github.com/ocornu) <sub>&#64;ocornu</sub> | **8** | #18 |
 | 6 | [Garry Mounac](https://github.com/Attica-oss) <sub>&#64;Attica-oss</sub> | **5** | #7 |
-| 7 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **3** | #19 |
-| 8 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **3** | #22 |
-| 9 | [Seychelles](https://github.com/SeychellesDev) <sub>&#64;SeychellesDev</sub> | **2** | #3 |
-| 10 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
+| 7 | [Tyler Nicholas](https://github.com/chairmanoftheboardeg) <sub>&#64;chairmanoftheboardeg</sub> | **4** | #1 |
+| 8 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **3** | #19 |
+| 9 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **3** | #22 |
+| 10 | [Seychelles](https://github.com/SeychellesDev) <sub>&#64;SeychellesDev</sub> | **2** | #3 |
 
 </details>
 

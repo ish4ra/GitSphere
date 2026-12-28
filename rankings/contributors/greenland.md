@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Mango-pomelo-sago"><img src="https://avatars.githubusercontent.com/u/231398346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mango-pomelo-sago"><b>Mango-pomelo-sago</b></a><br><sub>&#64;Mango-pomelo-sago · 1 followers</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">81</td>
+<td align="right"><b>111</b></td>
+<td align="right">95</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/FandyHanz"><img src="https://avatars.githubusercontent.com/u/144306680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FandyHanz"><b>General Tenzen Yamauchi</b></a><br><sub>&#64;FandyHanz · 81 followers</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">86</td>
+<td align="right"><b>92</b></td>
+<td align="right">82</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -152,15 +152,6 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/adarshdev2"><img src="https://avatars.githubusercontent.com/u/115486472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adarshdev2"><b>ADARSH</b></a><br><sub>&#64;adarshdev2 · 5 followers</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">63</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/Naxela"><img src="https://avatars.githubusercontent.com/u/5429817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naxela"><b>Alexander Kleemann</b></a><br><sub>&#64;Naxela · 58 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">58</td>
@@ -169,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/parsamd1"><img src="https://avatars.githubusercontent.com/u/123897802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/parsamd1"><b>Parsa</b></a><br><sub>&#64;parsamd1 · 0 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">63</td>
@@ -178,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Nelson-Cheung"><img src="https://avatars.githubusercontent.com/u/48144250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nelson-Cheung"><b>Nelson Cheung</b></a><br><sub>&#64;Nelson-Cheung · 89 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">58</td>
@@ -187,9 +178,18 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/grottski"><img src="https://avatars.githubusercontent.com/u/198843879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grottski"><b>grottski</b></a><br><sub>&#64;grottski · 0 followers</sub></td>
 <td align="right"><b>56</b></td>
+<td align="right">48</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/adarshdev2"><img src="https://avatars.githubusercontent.com/u/115486472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adarshdev2"><b>ADARSH</b></a><br><sub>&#64;adarshdev2 · 5 followers</sub></td>
+<td align="right"><b>52</b></td>
 <td align="right">48</td>
 <td align="right">0</td>
 <td align="right">0</td>

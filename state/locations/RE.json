@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-14T01:33:10.558Z",
 "terms": {"count":24,"fingerprint":"24:d901ca9c"},
-"termIndex": 0,
+"termIndex": 3,
 "specIndex": 0,
-"active": {"term":"Réunion","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-28T01:37:29.010Z","stats":{"pages":10}},
+"active": null,
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-24T01:08:16.682Z","completedAt":"2026-12-14T01:33:10.558Z","terms":24,"unresolved":0}
 ],
-"stats": {"requests":67,"pages":67,"accounts":1046},
-"updatedAt": "2026-12-14T01:33:10.558Z"
+"stats": {"requests":73,"pages":73,"accounts":1087},
+"updatedAt": "2026-12-28T08:03:08.777Z"
 }

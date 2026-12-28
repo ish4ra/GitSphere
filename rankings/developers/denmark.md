@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/davidpdrsn"><img src="https://avatars.githubusercontent.com/u/718941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidpdrsn"><b>David Pedersen</b></a><br><sub>&#64;davidpdrsn</sub></td>
-<td align="right"><b>1,751</b></td>
+<td align="right"><b>1,752</b></td>
 <td align="right">187</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/LazarShockX"><img src="https://avatars.githubusercontent.com/u/119409854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LazarShockX"><b>LazarShockX</b></a><br><sub>&#64;LazarShockX</sub></td>
-<td align="right"><b>455</b></td>
-<td align="right">23</td>
-<td><sub>Copenhagen, Denmark</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/alexanmtz"><img src="https://avatars.githubusercontent.com/u/88840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanmtz"><b>Alexandre Magno</b></a><br><sub>&#64;alexanmtz</sub></td>
 <td align="right"><b>453</b></td>
 <td align="right">85</td>
 <td><sub>Copenhagen</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/LazarShockX"><img src="https://avatars.githubusercontent.com/u/119409854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LazarShockX"><b>LazarShockX</b></a><br><sub>&#64;LazarShockX</sub></td>
+<td align="right"><b>453</b></td>
+<td align="right">23</td>
+<td><sub>Copenhagen, Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/Shiva108"><img src="https://avatars.githubusercontent.com/u/13223532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shiva108"><b>Shiv4x6c</b></a><br><sub>&#64;Shiva108</sub></td>
-<td align="right"><b>440</b></td>
+<td align="right"><b>441</b></td>
 <td align="right">74</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/steffanjensen"><img src="https://avatars.githubusercontent.com/u/13394970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steffanjensen"><b>Steffan Jensen</b></a><br><sub>&#64;steffanjensen</sub></td>
+<td align="right"><b>421</b></td>
+<td align="right">121</td>
+<td><sub>Denmark</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/porsager"><img src="https://avatars.githubusercontent.com/u/1288405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/porsager"><b>Rasmus Porsager</b></a><br><sub>&#64;porsager</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">132</td>
 <td><sub>Copenhagen</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/steffanjensen"><img src="https://avatars.githubusercontent.com/u/13394970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steffanjensen"><b>Steffan Jensen</b></a><br><sub>&#64;steffanjensen</sub></td>
-<td align="right"><b>419</b></td>
-<td align="right">121</td>
-<td><sub>Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,450 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,446 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

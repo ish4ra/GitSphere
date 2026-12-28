@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Natanael-Exe"><img src="https://avatars.githubusercontent.com/u/42002702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Natanael-Exe"><b>Exe Natanael</b></a><br><sub>&#64;Natanael-Exe · 4 followers</sub></td>
-<td align="right"><b>697</b></td>
-<td align="right">582</td>
-<td align="right">111</td>
+<td align="right"><b>738</b></td>
+<td align="right">619</td>
+<td align="right">115</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1180,7 +1180,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **1,479** | #1 |
 | 🥈 | [Blondel Mondesir](https://github.com/deldesir) <sub>&#64;deldesir</sub> | **756** | #3 |
-| 🥉 | [Exe Natanael](https://github.com/Natanael-Exe) <sub>&#64;Natanael-Exe</sub> | **111** | #5 |
+| 🥉 | [Exe Natanael](https://github.com/Natanael-Exe) <sub>&#64;Natanael-Exe</sub> | **115** | #5 |
 | 4 | [Louis Midson Lajeanty](https://github.com/midsonlajeanty) <sub>&#64;midsonlajeanty</sub> | **79** | #2 |
 | 5 | [Pierre Robentz CASSION](https://github.com/thecassion) <sub>&#64;thecassion</sub> | **61** | #17 |
 | 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **53** | #11 |

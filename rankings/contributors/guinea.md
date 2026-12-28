@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>248</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>248</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouleymaneSy7"><b>Souleymane Sy</b></a><br><sub>&#64;SouleymaneSy7 · 468 followers</sub></td>
-<td align="right"><b>2,041</b></td>
-<td align="right">2,039</td>
+<td align="right"><b>2,025</b></td>
+<td align="right">2,023</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -45,17 +45,17 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/GYOM15"><img src="https://avatars.githubusercontent.com/u/116668599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GYOM15"><b>Guy Olivier Millimouno</b></a><br><sub>&#64;GYOM15 · 8 followers</sub></td>
-<td align="right"><b>1,267</b></td>
-<td align="right">982</td>
-<td align="right">257</td>
+<td align="right"><b>1,269</b></td>
+<td align="right">980</td>
+<td align="right">264</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sitatec"><img src="https://avatars.githubusercontent.com/u/62622509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitatec"><b>Sita Bérété</b></a><br><sub>&#64;sitatec · 43 followers</sub></td>
-<td align="right"><b>1,002</b></td>
-<td align="right">973</td>
+<td align="right"><b>728</b></td>
+<td align="right">700</td>
 <td align="right">8</td>
 <td align="right">3</td>
 <td align="right">6</td>
@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/ftd6435"><img src="https://avatars.githubusercontent.com/u/89343482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ftd6435"><b>Pathé PK Diallo</b></a><br><sub>&#64;ftd6435 · 2 followers</sub></td>
-<td align="right"><b>407</b></td>
-<td align="right">360</td>
-<td align="right">18</td>
+<td align="right"><b>385</b></td>
+<td align="right">345</td>
+<td align="right">13</td>
 <td align="right">10</td>
 <td align="right">0</td>
 </tr>
@@ -134,19 +134,19 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Alfredveve"><img src="https://avatars.githubusercontent.com/u/128948530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfredveve"><b>BEAVOGUI</b></a><br><sub>&#64;Alfredveve · 2 followers</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">301</td>
+<td><a href="https://github.com/ouberete"><img src="https://avatars.githubusercontent.com/u/64087892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouberete"><b>Oumar BERETE</b></a><br><sub>&#64;ouberete · 7 followers</sub></td>
+<td align="right"><b>293</b></td>
+<td align="right">290</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/ouberete"><img src="https://avatars.githubusercontent.com/u/64087892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouberete"><b>Oumar BERETE</b></a><br><sub>&#64;ouberete · 7 followers</sub></td>
-<td align="right"><b>293</b></td>
-<td align="right">290</td>
-<td align="right">2</td>
+<td><a href="https://github.com/Alfredveve"><img src="https://avatars.githubusercontent.com/u/128948530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfredveve"><b>BEAVOGUI</b></a><br><sub>&#64;Alfredveve · 2 followers</sub></td>
+<td align="right"><b>268</b></td>
+<td align="right">261</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1093,15 +1093,15 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **716** | #1 |
-| 🥈 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **257** | #3 |
+| 🥈 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **264** | #3 |
 | 🥉 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **126** | #7 |
 | 4 | [Condé Moriba](https://github.com/moribac27-netizen) <sub>&#64;moribac27-netizen</sub> | **118** | #5 |
 | 5 | [MARX](https://github.com/Mrmara32) <sub>&#64;Mrmara32</sub> | **104** | #11 |
 | 6 | [Amadou Doumbouya](https://github.com/amadou11doumbouya10-lgtm) <sub>&#64;amadou11doumbouya10-lgtm</sub> | **40** | #12 |
 | 7 | [CelKa](https://github.com/kantecellou70-hub) <sub>&#64;kantecellou70-hub</sub> | **21** | #21 |
 | 8 | [H&#64;ssan&#95;GS](https://github.com/Alhassane62) <sub>&#64;Alhassane62</sub> | **19** | #44 |
-| 9 | [Pathé PK Diallo](https://github.com/ftd6435) <sub>&#64;ftd6435</sub> | **18** | #10 |
-| 10 | [Youssouf](https://github.com/DialloYoussef) <sub>&#64;DialloYoussef</sub> | **16** | #15 |
+| 9 | [Youssouf](https://github.com/DialloYoussef) <sub>&#64;DialloYoussef</sub> | **16** | #15 |
+| 10 | [Harouna Diallo](https://github.com/hadpro24) <sub>&#64;hadpro24</sub> | **15** | #36 |
 
 </details>
 

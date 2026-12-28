@@ -995,37 +995,37 @@
 | 159 | [Michael John Peña](https://github.com/mjtpena) <sub>&#64;mjtpena</sub> | **2,512** | 1,901 | 181 | 0 | 339 |
 | 160 | [Alec Thomas](https://github.com/alecthomas) <sub>&#64;alecthomas</sub> | **2,497** | 1,444 | 410 | 581 | 46 |
 | 161 | [Ben Richardson](https://github.com/ben-gy) <sub>&#64;ben-gy</sub> | **2,460** | 2,033 | 297 | 0 | 49 |
-| 162 | [Dave Cheney](https://github.com/davecheney) <sub>&#64;davecheney</sub> | **2,455** | 983 | 944 | 362 | 141 |
-| 163 | [David Barri](https://github.com/japgolly) <sub>&#64;japgolly</sub> | **2,453** | 2,314 | 87 | 9 | 31 |
-| 164 | [Peter Wilson](https://github.com/peterwilsoncc) <sub>&#64;peterwilsoncc</sub> | **2,429** | 1,731 | 268 | 305 | 108 |
-| 165 | [Justin Mclean](https://github.com/justinmclean) <sub>&#64;justinmclean</sub> | **2,428** | 1,475 | 557 | 83 | 229 |
-| 166 | [Jules Ivanic](https://github.com/guizmaii) <sub>&#64;guizmaii</sub> | **2,397** | 647 | 1,274 | 236 | 220 |
-| 167 | [Dan Rosser](https://github.com/danoli3) <sub>&#64;danoli3</sub> | **2,391** | 1,684 | 603 | 27 | 35 |
-| 168 | [Logan Campbell](https://github.com/logaan) <sub>&#64;logaan</sub> | **2,387** | 2,288 | 75 | 1 | 5 |
-| 169 | [Daniel Vianna](https://github.com/pasunboneleve) <sub>&#64;pasunboneleve</sub> | **2,378** | 2,172 | 179 | 1 | 0 |
-| 170 | [Chris Butler](https://github.com/butler54) <sub>&#64;butler54</sub> | **2,375** | 1,352 | 715 | 84 | 193 |
-| 171 | [deki](https://github.com/jaylikesbunda) <sub>&#64;jaylikesbunda</sub> | **2,341** | 2,210 | 48 | 11 | 43 |
-| 172 | [Simon Nguyen](https://github.com/cobeo2004) <sub>&#64;cobeo2004</sub> | **2,334** | 1,968 | 269 | 1 | 72 |
-| 173 | [Jason Pell](https://github.com/pellcorp) <sub>&#64;pellcorp</sub> | **2,319** | 1,222 | 728 | 61 | 287 |
-| 174 | [Ash Kyd](https://github.com/AshKyd) <sub>&#64;AshKyd</sub> | **2,314** | 2,092 | 132 | 54 | 16 |
-| 175 | [Arjun Komath](https://github.com/arjunkomath) <sub>&#64;arjunkomath</sub> | **2,300** | 1,849 | 429 | 6 | 1 |
-| 176 | [Luis Pedro Coelho](https://github.com/luispedro) <sub>&#64;luispedro</sub> | **2,281** | 2,199 | 29 | 28 | 3 |
-| 177 | [Simon Hartcher](https://github.com/deevus) <sub>&#64;deevus</sub> | **2,263** | 1,802 | 221 | 40 | 171 |
-| 178 | [Tobin C. Harding](https://github.com/tcharding) <sub>&#64;tcharding</sub> | **2,263** | 644 | 276 | 1,088 | 217 |
-| 179 | [Brett Hallen](https://github.com/BrettHallen) <sub>&#64;BrettHallen</sub> | **2,246** | 2,192 | 2 | 0 | 2 |
-| 180 | [Martin Thomson](https://github.com/martinthomson) <sub>&#64;martinthomson</sub> | **2,237** | 1,117 | 337 | 547 | 205 |
-| 181 | [Brendan Allan](https://github.com/Brendonovich) <sub>&#64;Brendonovich</sub> | **2,232** | 1,445 | 710 | 39 | 23 |
-| 182 | [Robbie Cronin](https://github.com/robert-cronin) <sub>&#64;robert-cronin</sub> | **2,193** | 1,298 | 413 | 183 | 268 |
-| 183 | [Josh Peak](https://github.com/neozenith) <sub>&#64;neozenith</sub> | **2,186** | 1,517 | 372 | 23 | 236 |
-| 184 | [Tom McKeesick](https://github.com/tmck-code) <sub>&#64;tmck-code</sub> | **2,177** | 1,913 | 234 | 17 | 0 |
-| 185 | [Thanh Ba Nguyen](https://github.com/btnguyen2k) <sub>&#64;btnguyen2k</sub> | **2,173** | 1,923 | 233 | 2 | 2 |
-| 186 | [Benjamin Arntzen](https://github.com/Zorlin) <sub>&#64;Zorlin</sub> | **2,163** | 1,943 | 152 | 1 | 61 |
-| 187 | [Tushar Pokle](https://github.com/pokle) <sub>&#64;pokle</sub> | **2,162** | 1,134 | 884 | 4 | 133 |
-| 188 | [Maddy Guthridge](https://github.com/MaddyGuthridge) <sub>&#64;MaddyGuthridge</sub> | **2,148** | 1,871 | 119 | 10 | 121 |
-| 189 | [Parsa Yazdani](https://github.com/QuixThe2nd) <sub>&#64;QuixThe2nd</sub> | **2,121** | 1,054 | 1,039 | 0 | 4 |
-| 190 | [Robert Massaioli](https://github.com/robertmassaioli) <sub>&#64;robertmassaioli</sub> | **2,107** | 1,962 | 114 | 5 | 5 |
-| 191 | [Simon Biggs](https://github.com/SimonBiggs) <sub>&#64;SimonBiggs</sub> | **2,103** | 2,098 | 1 | 0 | 3 |
-| 192 | [Eric Guo](https://github.com/Eric-Guo) <sub>&#64;Eric-Guo</sub> | **2,098** | 2,009 | 57 | 1 | 14 |
+| 162 | [Eric Guo](https://github.com/Eric-Guo) <sub>&#64;Eric-Guo</sub> | **2,455** | 2,367 | 53 | 1 | 14 |
+| 163 | [Dave Cheney](https://github.com/davecheney) <sub>&#64;davecheney</sub> | **2,455** | 983 | 944 | 362 | 141 |
+| 164 | [David Barri](https://github.com/japgolly) <sub>&#64;japgolly</sub> | **2,453** | 2,314 | 87 | 9 | 31 |
+| 165 | [Peter Wilson](https://github.com/peterwilsoncc) <sub>&#64;peterwilsoncc</sub> | **2,429** | 1,731 | 268 | 305 | 108 |
+| 166 | [Justin Mclean](https://github.com/justinmclean) <sub>&#64;justinmclean</sub> | **2,428** | 1,475 | 557 | 83 | 229 |
+| 167 | [Jules Ivanic](https://github.com/guizmaii) <sub>&#64;guizmaii</sub> | **2,397** | 647 | 1,274 | 236 | 220 |
+| 168 | [Dan Rosser](https://github.com/danoli3) <sub>&#64;danoli3</sub> | **2,391** | 1,684 | 603 | 27 | 35 |
+| 169 | [Logan Campbell](https://github.com/logaan) <sub>&#64;logaan</sub> | **2,387** | 2,288 | 75 | 1 | 5 |
+| 170 | [Daniel Vianna](https://github.com/pasunboneleve) <sub>&#64;pasunboneleve</sub> | **2,378** | 2,172 | 179 | 1 | 0 |
+| 171 | [Chris Butler](https://github.com/butler54) <sub>&#64;butler54</sub> | **2,375** | 1,352 | 715 | 84 | 193 |
+| 172 | [deki](https://github.com/jaylikesbunda) <sub>&#64;jaylikesbunda</sub> | **2,341** | 2,210 | 48 | 11 | 43 |
+| 173 | [Simon Nguyen](https://github.com/cobeo2004) <sub>&#64;cobeo2004</sub> | **2,334** | 1,968 | 269 | 1 | 72 |
+| 174 | [Jason Pell](https://github.com/pellcorp) <sub>&#64;pellcorp</sub> | **2,319** | 1,222 | 728 | 61 | 287 |
+| 175 | [Ash Kyd](https://github.com/AshKyd) <sub>&#64;AshKyd</sub> | **2,314** | 2,092 | 132 | 54 | 16 |
+| 176 | [Arjun Komath](https://github.com/arjunkomath) <sub>&#64;arjunkomath</sub> | **2,300** | 1,849 | 429 | 6 | 1 |
+| 177 | [Luis Pedro Coelho](https://github.com/luispedro) <sub>&#64;luispedro</sub> | **2,281** | 2,199 | 29 | 28 | 3 |
+| 178 | [Simon Hartcher](https://github.com/deevus) <sub>&#64;deevus</sub> | **2,263** | 1,802 | 221 | 40 | 171 |
+| 179 | [Tobin C. Harding](https://github.com/tcharding) <sub>&#64;tcharding</sub> | **2,263** | 644 | 276 | 1,088 | 217 |
+| 180 | [Brett Hallen](https://github.com/BrettHallen) <sub>&#64;BrettHallen</sub> | **2,246** | 2,192 | 2 | 0 | 2 |
+| 181 | [Martin Thomson](https://github.com/martinthomson) <sub>&#64;martinthomson</sub> | **2,237** | 1,117 | 337 | 547 | 205 |
+| 182 | [Brendan Allan](https://github.com/Brendonovich) <sub>&#64;Brendonovich</sub> | **2,232** | 1,445 | 710 | 39 | 23 |
+| 183 | [Robbie Cronin](https://github.com/robert-cronin) <sub>&#64;robert-cronin</sub> | **2,193** | 1,298 | 413 | 183 | 268 |
+| 184 | [Josh Peak](https://github.com/neozenith) <sub>&#64;neozenith</sub> | **2,186** | 1,517 | 372 | 23 | 236 |
+| 185 | [Tom McKeesick](https://github.com/tmck-code) <sub>&#64;tmck-code</sub> | **2,177** | 1,913 | 234 | 17 | 0 |
+| 186 | [Thanh Ba Nguyen](https://github.com/btnguyen2k) <sub>&#64;btnguyen2k</sub> | **2,173** | 1,923 | 233 | 2 | 2 |
+| 187 | [Benjamin Arntzen](https://github.com/Zorlin) <sub>&#64;Zorlin</sub> | **2,163** | 1,943 | 152 | 1 | 61 |
+| 188 | [Tushar Pokle](https://github.com/pokle) <sub>&#64;pokle</sub> | **2,162** | 1,134 | 884 | 4 | 133 |
+| 189 | [Maddy Guthridge](https://github.com/MaddyGuthridge) <sub>&#64;MaddyGuthridge</sub> | **2,148** | 1,871 | 119 | 10 | 121 |
+| 190 | [Parsa Yazdani](https://github.com/QuixThe2nd) <sub>&#64;QuixThe2nd</sub> | **2,121** | 1,054 | 1,039 | 0 | 4 |
+| 191 | [Robert Massaioli](https://github.com/robertmassaioli) <sub>&#64;robertmassaioli</sub> | **2,107** | 1,962 | 114 | 5 | 5 |
+| 192 | [Simon Biggs](https://github.com/SimonBiggs) <sub>&#64;SimonBiggs</sub> | **2,103** | 2,098 | 1 | 0 | 3 |
 | 193 | [James Karefylakis](https://github.com/jamylak) <sub>&#64;jamylak</sub> | **2,091** | 1,958 | 59 | 2 | 17 |
 | 194 | [Peter Lieverdink](https://github.com/cafuego) <sub>&#64;cafuego</sub> | **2,073** | 1,250 | 367 | 452 | 2 |
 | 195 | [darcy](https://github.com/dxrcy) <sub>&#64;dxrcy</sub> | **2,056** | 2,006 | 22 | 1 | 9 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,359 of 2,500 discovered developers (1,141 awaiting measurement).
+- **Measured:** 1,359 of 2,495 discovered developers (1,136 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 124 in round 1.

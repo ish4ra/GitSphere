@@ -73,24 +73,24 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/artichokeee"><img src="https://avatars.githubusercontent.com/u/110253971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artichokeee"><b>Artsiom Rusau</b></a><br><sub>&#64;artichokeee</sub></td>
-<td align="right"><b>482</b></td>
-<td align="right">52</td>
-<td><sub>Tbilisi</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/gokadzev"><img src="https://avatars.githubusercontent.com/u/79704324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokadzev"><b>Valeri Gokadze</b></a><br><sub>&#64;gokadzev</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">12</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/rlidwka"><img src="https://avatars.githubusercontent.com/u/999113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rlidwka"><b>Alex Kocharin</b></a><br><sub>&#64;rlidwka</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">140</td>
 <td><sub>Tbilisi, Georgia</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/artichokeee"><img src="https://avatars.githubusercontent.com/u/110253971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artichokeee"><b>Artsiom Rusau</b></a><br><sub>&#64;artichokeee</sub></td>
+<td align="right"><b>482</b></td>
+<td align="right">52</td>
+<td><sub>Tbilisi</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1315,7 +1315,7 @@
 | 665 | [Beka Bumbeishvili](https://github.com/beqa-bumbeishvili) <sub>&#64;beqa-bumbeishvili</sub> | **16** | 72 | <sub>Tbilisi</sub> |
 | 666 | [Omari Jalagania](https://github.com/omarijalagania) <sub>&#64;omarijalagania</sub> | **16** | 68 | <sub>kutaisi</sub> |
 | 667 | [Davit Matchakhelidze](https://github.com/devius) <sub>&#64;devius</sub> | **16** | 58 | <sub>Tbilisi, Georgia</sub> |
-| 668 | [Giorgi Beriashvili](https://github.com/bero285) <sub>&#64;bero285</sub> | **16** | 47 | <sub>Tbilisi, Goergia</sub> |
+| 668 | [Giorgi Beriashvili](https://github.com/bero285) <sub>&#64;bero285</sub> | **16** | 49 | <sub>Tbilisi, Goergia</sub> |
 | 669 | [daniel](https://github.com/danielabramiani) <sub>&#64;danielabramiani</sub> | **16** | 47 | <sub>Tbilisi, Georgia</sub> |
 | 670 | [Misho Shubitidze](https://github.com/mshubitidze) <sub>&#64;mshubitidze</sub> | **16** | 38 | <sub>Tbilisi, Georgia</sub> |
 | 671 | [Sasha Pakulev](https://github.com/sashasashasasha151) <sub>&#64;sashasashasasha151</sub> | **16** | 38 | <sub>Tbilisi</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,399 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,394 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 65 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Whapi-Cloud"><img src="https://avatars.githubusercontent.com/u/143504978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Whapi-Cloud"><b>WhatsApp API for developers</b></a><br><sub>&#64;Whapi-Cloud</sub></td>
-<td align="right"><b>535</b></td>
-<td align="right">24</td>
-<td><sub>Romania</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/Gagniuc"><img src="https://avatars.githubusercontent.com/u/88835962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gagniuc"><b>Paul A. Gagniuc</b></a><br><sub>&#64;Gagniuc</sub></td>
 <td align="right"><b>534</b></td>
 <td align="right">134</td>
 <td><sub>Bucharest, Romania</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/Whapi-Cloud"><img src="https://avatars.githubusercontent.com/u/143504978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Whapi-Cloud"><b>WhatsApp API for developers</b></a><br><sub>&#64;Whapi-Cloud</sub></td>
+<td align="right"><b>534</b></td>
+<td align="right">24</td>
+<td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/ionutms"><img src="https://avatars.githubusercontent.com/u/41343543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ionutms"><b>Mihai Ionut Suciu</b></a><br><sub>&#64;ionutms</sub></td>
-<td align="right"><b>437</b></td>
+<td align="right"><b>439</b></td>
 <td align="right">52</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
 </tr>
@@ -1057,17 +1057,17 @@
 | 415 | [Horia Coman](https://github.com/horia141) <sub>&#64;horia141</sub> | **56** | 43 | <sub>Bucharest, Romania</sub> |
 | 416 | [Constantinescu Gabriel](https://github.com/iceeye7gabi) <sub>&#64;iceeye7gabi</sub> | **56** | 22 | <sub>Iasi, Romania</sub> |
 | 417 | [Calin](https://github.com/botofancalin) <sub>&#64;botofancalin</sub> | **56** | 18 | <sub>Romania</sub> |
-| 418 | [Andrei Oros](https://github.com/orosandrei) <sub>&#64;orosandrei</sub> | **56** | 10 | <sub>Timisoara, Romania, EU</sub> |
-| 419 | [Pibee - C++](https://github.com/Pibee08) <sub>&#64;Pibee08</sub> | **56** | 8 | <sub>Romania</sub> |
-| 420 | [Sebastian Tecsi](https://github.com/sebastiantecsi) <sub>&#64;sebastiantecsi</sub> | **55** | 84 | <sub>Cluj-Napoca, Transylvania, Roma…</sub> |
-| 421 | [Ovidiu (Ovi)](https://github.com/ovidiubute) <sub>&#64;ovidiubute</sub> | **55** | 79 | <sub>Bucharest, Romania</sub> |
-| 422 | [Boga Sebastian Nicolae](https://github.com/sebiboga) <sub>&#64;sebiboga</sub> | **55** | 69 | <sub>Cluj-Napoca</sub> |
-| 423 | [Vadim Radu](https://github.com/vd-rd) <sub>&#64;vd-rd</sub> | **55** | 60 | <sub>Bucharest, Romania</sub> |
-| 424 | [Tiberiu Boros](https://github.com/tiberiu44) <sub>&#64;tiberiu44</sub> | **55** | 37 | <sub>Bucharest, Romania</sub> |
-| 425 | [Daniel Traian Pele](https://github.com/danpele) <sub>&#64;danpele</sub> | **55** | 34 | <sub>Bucharest, Romania</sub> |
-| 426 | [Lucian Bicsi](https://github.com/bicsi) <sub>&#64;bicsi</sub> | **55** | 32 | <sub>Bucharest, Romania</sub> |
-| 427 | [Dogaru Mihail Danut](https://github.com/Matoka26) <sub>&#64;Matoka26</sub> | **55** | 20 | <sub>Bucharest, Romania</sub> |
-| 428 | [Vicențiu-Marian Ciorbaru](https://github.com/cvicentiu) <sub>&#64;cvicentiu</sub> | **55** | 14 | <sub>Bucharest Romania</sub> |
+| 418 | [Pibee - C++](https://github.com/Pibee08) <sub>&#64;Pibee08</sub> | **56** | 8 | <sub>Romania</sub> |
+| 419 | [Sebastian Tecsi](https://github.com/sebastiantecsi) <sub>&#64;sebastiantecsi</sub> | **55** | 84 | <sub>Cluj-Napoca, Transylvania, Roma…</sub> |
+| 420 | [Ovidiu (Ovi)](https://github.com/ovidiubute) <sub>&#64;ovidiubute</sub> | **55** | 79 | <sub>Bucharest, Romania</sub> |
+| 421 | [Boga Sebastian Nicolae](https://github.com/sebiboga) <sub>&#64;sebiboga</sub> | **55** | 69 | <sub>Cluj-Napoca</sub> |
+| 422 | [Vadim Radu](https://github.com/vd-rd) <sub>&#64;vd-rd</sub> | **55** | 60 | <sub>Bucharest, Romania</sub> |
+| 423 | [Tiberiu Boros](https://github.com/tiberiu44) <sub>&#64;tiberiu44</sub> | **55** | 37 | <sub>Bucharest, Romania</sub> |
+| 424 | [Daniel Traian Pele](https://github.com/danpele) <sub>&#64;danpele</sub> | **55** | 34 | <sub>Bucharest, Romania</sub> |
+| 425 | [Lucian Bicsi](https://github.com/bicsi) <sub>&#64;bicsi</sub> | **55** | 32 | <sub>Bucharest, Romania</sub> |
+| 426 | [Dogaru Mihail Danut](https://github.com/Matoka26) <sub>&#64;Matoka26</sub> | **55** | 20 | <sub>Bucharest, Romania</sub> |
+| 427 | [Vicențiu-Marian Ciorbaru](https://github.com/cvicentiu) <sub>&#64;cvicentiu</sub> | **55** | 14 | <sub>Bucharest Romania</sub> |
+| 428 | [Andrei Oros](https://github.com/orosandrei) <sub>&#64;orosandrei</sub> | **55** | 10 | <sub>Timisoara, Romania, EU</sub> |
 | 429 | [Eduard Suica](https://github.com/eduardsui) <sub>&#64;eduardsui</sub> | **55** | 8 | <sub>Romania</sub> |
 | 430 | [Zeno Popovici](https://github.com/zenopopovici) <sub>&#64;zenopopovici</sub> | **55** | 3 | <sub>Sibiu, Romania</sub> |
 | 431 | [Horațiu Mlendea](https://github.com/hmlendea) <sub>&#64;hmlendea</sub> | **54** | 220 | <sub>Romania 🇷🇴</sub> |
@@ -1304,28 +1304,28 @@
 | 654 | [Alex Fikl](https://github.com/alexfikl) <sub>&#64;alexfikl</sub> | **38** | 123 | <sub>Romania</sub> |
 | 655 | [Andrei Telteu](https://github.com/AndreiTelteu) <sub>&#64;AndreiTelteu</sub> | **38** | 82 | <sub>Constanta, Romania</sub> |
 | 656 | [Andrei Damian](https://github.com/xTachyon) <sub>&#64;xTachyon</sub> | **38** | 57 | <sub>Romania</sub> |
-| 657 | [Alexandru Ionut Bujdei](https://github.com/ionutab) <sub>&#64;ionutab</sub> | **38** | 43 | <sub>Iasi, Romania</sub> |
-| 658 | [Ionut](https://github.com/Blitz-Cloud) <sub>&#64;Blitz-Cloud</sub> | **38** | 41 | <sub>Focsani,Vrancea,Romania</sub> |
-| 659 | [Alexandru Bularca](https://github.com/Clokze) <sub>&#64;Clokze</sub> | **38** | 38 | <sub>Bucharest, Romania</sub> |
-| 660 | [return1101](https://github.com/return1101) <sub>&#64;return1101</sub> | **38** | 31 | <sub>Romania</sub> |
-| 661 | [Dragos Holban](https://github.com/dragosholban) <sub>&#64;dragosholban</sub> | **38** | 28 | <sub>Iasi, Romania</sub> |
-| 662 | [Aart van Baren](https://github.com/amvanbaren) <sub>&#64;amvanbaren</sub> | **38** | 27 | <sub>Bucharest, Romania</sub> |
-| 663 | [Victor Holotescu](https://github.com/victorholo) <sub>&#64;victorholo</sub> | **38** | 27 | <sub>Romania</sub> |
-| 664 | [Mihai M.](https://github.com/hopingsteam) <sub>&#64;hopingsteam</sub> | **38** | 25 | <sub>Timisoara, Romania</sub> |
-| 665 | [Ioan Ghip](https://github.com/e1ioan) <sub>&#64;e1ioan</sub> | **38** | 23 | <sub>Romania</sub> |
-| 666 | [Hickensa](https://github.com/HickerDicker) <sub>&#64;HickerDicker</sub> | **38** | 18 | <sub>Romania</sub> |
-| 667 | [WebDev SHORTS](https://github.com/WebDevSHORTS) <sub>&#64;WebDevSHORTS</sub> | **38** | 13 | <sub>Romania</sub> |
-| 668 | [Mihai](https://github.com/assasin007-24) <sub>&#64;assasin007-24</sub> | **38** | 12 | <sub>Romania</sub> |
-| 669 | [Robert Ștefan Stănescu](https://github.com/robertstefan) <sub>&#64;robertstefan</sub> | **38** | 12 | <sub>Romania</sub> |
-| 670 | [Haralambie Vochitoiu](https://github.com/Haralambie-Vochitoiu) <sub>&#64;Haralambie-Vochitoiu</sub> | **38** | 4 | <sub>Romania</sub> |
-| 671 | [Catalin Zmole](https://github.com/czmole) <sub>&#64;czmole</sub> | **37** | 259 | <sub>Oradea, Romania</sub> |
-| 672 | [Alexandru Sisu](https://github.com/alexsisu) <sub>&#64;alexsisu</sub> | **37** | 132 | <sub>Romania</sub> |
-| 673 | [Ionel Condor](https://github.com/icondor) <sub>&#64;icondor</sub> | **37** | 121 | <sub>Cluj-Napoca, Romania</sub> |
-| 674 | [Alexandru Cretu](https://github.com/alxcrt) <sub>&#64;alxcrt</sub> | **37** | 98 | <sub>Romania</sub> |
-| 675 | [Andrei Lupu](https://github.com/andreilupu) <sub>&#64;andreilupu</sub> | **37** | 60 | <sub>Iasi, Romania</sub> |
-| 676 | [Vlad Olaru](https://github.com/vladolaru) <sub>&#64;vladolaru</sub> | **37** | 51 | <sub>Iasi, Romania</sub> |
-| 677 | [Tomescu Vlad-Costin](https://github.com/DoubleNico) <sub>&#64;DoubleNico</sub> | **37** | 44 | <sub>Romania</sub> |
-| 678 | [Flavius Mosneagu](https://github.com/evilvodun) <sub>&#64;evilvodun</sub> | **37** | 44 | <sub>Romania</sub> |
+| 657 | [Flavius Mosneagu](https://github.com/evilvodun) <sub>&#64;evilvodun</sub> | **38** | 44 | <sub>Romania</sub> |
+| 658 | [Alexandru Ionut Bujdei](https://github.com/ionutab) <sub>&#64;ionutab</sub> | **38** | 43 | <sub>Iasi, Romania</sub> |
+| 659 | [Ionut](https://github.com/Blitz-Cloud) <sub>&#64;Blitz-Cloud</sub> | **38** | 41 | <sub>Focsani,Vrancea,Romania</sub> |
+| 660 | [Alexandru Bularca](https://github.com/Clokze) <sub>&#64;Clokze</sub> | **38** | 38 | <sub>Bucharest, Romania</sub> |
+| 661 | [return1101](https://github.com/return1101) <sub>&#64;return1101</sub> | **38** | 31 | <sub>Romania</sub> |
+| 662 | [Dragos Holban](https://github.com/dragosholban) <sub>&#64;dragosholban</sub> | **38** | 28 | <sub>Iasi, Romania</sub> |
+| 663 | [Aart van Baren](https://github.com/amvanbaren) <sub>&#64;amvanbaren</sub> | **38** | 27 | <sub>Bucharest, Romania</sub> |
+| 664 | [Victor Holotescu](https://github.com/victorholo) <sub>&#64;victorholo</sub> | **38** | 27 | <sub>Romania</sub> |
+| 665 | [Mihai M.](https://github.com/hopingsteam) <sub>&#64;hopingsteam</sub> | **38** | 25 | <sub>Timisoara, Romania</sub> |
+| 666 | [Ioan Ghip](https://github.com/e1ioan) <sub>&#64;e1ioan</sub> | **38** | 23 | <sub>Romania</sub> |
+| 667 | [Hickensa](https://github.com/HickerDicker) <sub>&#64;HickerDicker</sub> | **38** | 18 | <sub>Romania</sub> |
+| 668 | [WebDev SHORTS](https://github.com/WebDevSHORTS) <sub>&#64;WebDevSHORTS</sub> | **38** | 13 | <sub>Romania</sub> |
+| 669 | [Mihai](https://github.com/assasin007-24) <sub>&#64;assasin007-24</sub> | **38** | 12 | <sub>Romania</sub> |
+| 670 | [Robert Ștefan Stănescu](https://github.com/robertstefan) <sub>&#64;robertstefan</sub> | **38** | 12 | <sub>Romania</sub> |
+| 671 | [Haralambie Vochitoiu](https://github.com/Haralambie-Vochitoiu) <sub>&#64;Haralambie-Vochitoiu</sub> | **38** | 4 | <sub>Romania</sub> |
+| 672 | [Catalin Zmole](https://github.com/czmole) <sub>&#64;czmole</sub> | **37** | 259 | <sub>Oradea, Romania</sub> |
+| 673 | [Alexandru Sisu](https://github.com/alexsisu) <sub>&#64;alexsisu</sub> | **37** | 132 | <sub>Romania</sub> |
+| 674 | [Ionel Condor](https://github.com/icondor) <sub>&#64;icondor</sub> | **37** | 121 | <sub>Cluj-Napoca, Romania</sub> |
+| 675 | [Alexandru Cretu](https://github.com/alxcrt) <sub>&#64;alxcrt</sub> | **37** | 98 | <sub>Romania</sub> |
+| 676 | [Andrei Lupu](https://github.com/andreilupu) <sub>&#64;andreilupu</sub> | **37** | 60 | <sub>Iasi, Romania</sub> |
+| 677 | [Vlad Olaru](https://github.com/vladolaru) <sub>&#64;vladolaru</sub> | **37** | 51 | <sub>Iasi, Romania</sub> |
+| 678 | [Tomescu Vlad-Costin](https://github.com/DoubleNico) <sub>&#64;DoubleNico</sub> | **37** | 44 | <sub>Romania</sub> |
 | 679 | [Alexandru Talnaci](https://github.com/r0neko) <sub>&#64;r0neko</sub> | **37** | 32 | <sub>Romania</sub> |
 | 680 | [Mihai Anton](https://github.com/MihaiAnton) <sub>&#64;MihaiAnton</sub> | **37** | 29 | <sub>Cluj-Napoca, Romania</sub> |
 | 681 | [Iancu Aurel](https://github.com/awrelll) <sub>&#64;awrelll</sub> | **37** | 25 | <sub>Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -430,24 +430,24 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/amarabamba"><img src="https://avatars.githubusercontent.com/u/54863836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amarabamba"><b>Amara Bamba</b></a><br><sub>&#64;amarabamba</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">27</td>
+<td><sub>Abidjan</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/stephanekonan"><img src="https://avatars.githubusercontent.com/u/87937961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephanekonan"><b>Stéphane Konan</b></a><br><sub>&#64;stephanekonan</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">26</td>
 <td><sub>Abidjan, Ivory Cost</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/sidevesh"><img src="https://avatars.githubusercontent.com/u/17254413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidevesh"><b>Swapnil Devesh</b></a><br><sub>&#64;sidevesh</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Zeo</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/amarabamba"><img src="https://avatars.githubusercontent.com/u/54863836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amarabamba"><b>Amara Bamba</b></a><br><sub>&#64;amarabamba</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">27</td>
-<td><sub>Abidjan</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

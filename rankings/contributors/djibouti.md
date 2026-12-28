@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DJ.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/djama77"><img src="https://avatars.githubusercontent.com/u/218698209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djama77"><b>Djama Ali Houssein</b></a><br><sub>&#64;djama77 · 3 followers</sub></td>
-<td align="right"><b>648</b></td>
-<td align="right">518</td>
-<td align="right">108</td>
+<td align="right"><b>1,006</b></td>
+<td align="right">823</td>
+<td align="right">157</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Obelisk999"><img src="https://avatars.githubusercontent.com/u/127316981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Obelisk999"><b>Abdoulrazak</b></a><br><sub>&#64;Obelisk999 · 10 followers</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">149</td>
+<td align="right"><b>216</b></td>
+<td align="right">199</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -808,7 +808,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Djama Ali Houssein](https://github.com/djama77) <sub>&#64;djama77</sub> | **108** | #1 |
+| 🥇 | [Djama Ali Houssein](https://github.com/djama77) <sub>&#64;djama77</sub> | **157** | #1 |
 | 🥈 | [Amadou Bah](https://github.com/Ama-dou) <sub>&#64;Ama-dou</sub> | **36** | #22 |
 | 🥉 | [Naeemali](https://github.com/Naeemalis) <sub>&#64;Naeemalis</sub> | **29** | #2 |
 | 4 | [YACIN YOUSSOUF](https://github.com/YACIN-DEV-100) <sub>&#64;YACIN-DEV-100</sub> | **22** | #25 |

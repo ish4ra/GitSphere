@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/MelanieGault"><img src="https://avatars.githubusercontent.com/u/7109856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelanieGault"><b>Mélanie</b></a><br><sub>&#64;MelanieGault · 4 followers</sub></td>
-<td align="right"><b>7,617</b></td>
-<td align="right">4,501</td>
-<td align="right">2,697</td>
+<td align="right"><b>7,979</b></td>
+<td align="right">4,761</td>
+<td align="right">2,799</td>
 <td align="right">1</td>
 <td align="right">418</td>
 </tr>
@@ -44,39 +44,39 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/adriens"><img src="https://avatars.githubusercontent.com/u/5235127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriens"><b>SALES</b></a><br><sub>&#64;adriens · 79 followers</sub></td>
-<td align="right"><b>3,455</b></td>
-<td align="right">2,814</td>
-<td align="right">302</td>
+<td><a href="https://github.com/adriens"><img src="https://avatars.githubusercontent.com/u/5235127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriens"><b>SALES</b></a><br><sub>&#64;adriens · 80 followers</sub></td>
+<td align="right"><b>3,428</b></td>
+<td align="right">2,782</td>
+<td align="right">306</td>
 <td align="right">15</td>
-<td align="right">293</td>
+<td align="right">294</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/kyuhank"><img src="https://avatars.githubusercontent.com/u/51262923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyuhank"><b>Kyuhan Kim</b></a><br><sub>&#64;kyuhank · 3 followers</sub></td>
-<td align="right"><b>3,023</b></td>
-<td align="right">2,995</td>
-<td align="right">10</td>
+<td align="right"><b>3,140</b></td>
+<td align="right">3,105</td>
+<td align="right">17</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/gvdr"><img src="https://avatars.githubusercontent.com/u/4627111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gvdr"><b>Giulio Valentino Dalla Riva</b></a><br><sub>&#64;gvdr · 56 followers</sub></td>
+<td align="right"><b>1,619</b></td>
+<td align="right">1,052</td>
+<td align="right">397</td>
+<td align="right">8</td>
+<td align="right">152</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/tom333"><img src="https://avatars.githubusercontent.com/u/132428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tom333"><b>tom333</b></a><br><sub>&#64;tom333 · 8 followers</sub></td>
 <td align="right"><b>1,573</b></td>
 <td align="right">1,515</td>
 <td align="right">49</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/gvdr"><img src="https://avatars.githubusercontent.com/u/4627111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gvdr"><b>Giulio Valentino Dalla Riva</b></a><br><sub>&#64;gvdr · 56 followers</sub></td>
-<td align="right"><b>1,414</b></td>
-<td align="right">979</td>
-<td align="right">359</td>
-<td align="right">8</td>
-<td align="right">58</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -980,16 +980,16 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **2,697** | #1 |
+| 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **2,799** | #1 |
 | 🥈 | [Berry-Mappemonde](https://github.com/NAVIGUIDE-for-Berry-Mappemonde) <sub>&#64;NAVIGUIDE-for-Berry-Mappemonde</sub> | **650** | #2 |
-| 🥉 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **359** | #6 |
-| 4 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **302** | #3 |
+| 🥉 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **397** | #5 |
+| 4 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **306** | #3 |
 | 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **234** | #7 |
 | 6 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **136** | #12 |
 | 7 | [Guillaume COURTOT](https://github.com/Nem0oo) <sub>&#64;Nem0oo</sub> | **106** | #11 |
 | 8 | [JoKSo](https://github.com/Humira40mg) <sub>&#64;Humira40mg</sub> | **62** | #20 |
 | 9 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **52** | #9 |
-| 10 | [tom333](https://github.com/tom333) <sub>&#64;tom333</sub> | **49** | #5 |
+| 10 | [tom333](https://github.com/tom333) <sub>&#64;tom333</sub> | **49** | #6 |
 
 </details>
 
@@ -1004,7 +1004,7 @@
 | 4 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **15** | #3 |
 | 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **12** | #7 |
 | 6 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **11** | #12 |
-| 7 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **8** | #6 |
+| 7 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **8** | #5 |
 | 8 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **4** | #10 |
 | 9 | [Laurent Schaeffer](https://github.com/lschaeffer313) <sub>&#64;lschaeffer313</sub> | **2** | #77 |
 | 10 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **1** | #1 |
@@ -1017,9 +1017,9 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **418** | #1 |
-| 🥈 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **293** | #3 |
+| 🥈 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **294** | #3 |
 | 🥉 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **247** | #7 |
-| 4 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **58** | #6 |
+| 4 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **152** | #5 |
 | 5 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **40** | #10 |
 | 6 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #19 |
 | 7 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **19** | #9 |

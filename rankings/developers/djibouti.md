@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/Obelisk999"><img src="https://avatars.githubusercontent.com/u/127316981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Obelisk999"><b>Abdoulrazak</b></a><br><sub>&#64;Obelisk999</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">14</td>
+<td align="right">19</td>
 <td><sub>Djibouti</sub></td>
 </tr>
 <tr>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/djama77"><img src="https://avatars.githubusercontent.com/u/218698209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djama77"><b>Djama Ali Houssein</b></a><br><sub>&#64;djama77</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">21</td>
+<td align="right">25</td>
 <td><sub>Djibouti</sub></td>
 </tr>
 <tr>

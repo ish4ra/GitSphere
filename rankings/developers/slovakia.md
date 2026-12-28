@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/radovankavicky"><img src="https://avatars.githubusercontent.com/u/11967712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radovankavicky"><b>Radovan Kavicky</b></a><br><sub>&#64;radovankavicky</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>449</b></td>
 <td align="right">1,655</td>
 <td><sub>Bratislava, Slovakia</sub></td>
 </tr>
@@ -1058,7 +1058,7 @@
 | 416 | [rachel](https://github.com/RichardKanshen) <sub>&#64;RichardKanshen</sub> | **23** | 37 | <sub>Slovakia</sub> |
 | 417 | [Nicker](https://github.com/nickersk) <sub>&#64;nickersk</sub> | **23** | 36 | <sub>Slovakia</sub> |
 | 418 | [Patrik Šimanský](https://github.com/Gmod4phun) <sub>&#64;Gmod4phun</sub> | **23** | 33 | <sub>Nitra, Slovakia</sub> |
-| 419 | [F4nat1c](https://github.com/FanaticExplorer) <sub>&#64;FanaticExplorer</sub> | **23** | 29 | <sub>Nitra, Slovakia</sub> |
+| 419 | [F4nat1c](https://github.com/FanaticExplorer) <sub>&#64;FanaticExplorer</sub> | **23** | 31 | <sub>Nitra, Slovakia</sub> |
 | 420 | [Marek Mahanský](https://github.com/mahansky) <sub>&#64;mahansky</sub> | **23** | 28 | <sub>Slovakia</sub> |
 | 421 | [Lukáš Porubčan](https://github.com/Luc3as) <sub>&#64;Luc3as</sub> | **23** | 27 | <sub>Dubnica nad Vahom, Slovakia</sub> |
 | 422 | [korzo](https://github.com/korzo) <sub>&#64;korzo</sub> | **23** | 26 | <sub>Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,385 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,401 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 20 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -45,35 +45,35 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/silkysingz94-oss"><img src="https://avatars.githubusercontent.com/u/345361927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silkysingz94-oss"><b>Ansu Singhateh</b></a><br><sub>&#64;silkysingz94-oss · 0 followers</sub></td>
-<td align="right"><b>891</b></td>
-<td align="right">789</td>
+<td align="right"><b>916</b></td>
+<td align="right">814</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Mamadou8bah"><img src="https://avatars.githubusercontent.com/u/167534888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamadou8bah"><b>Mamadou Bah</b></a><br><sub>&#64;Mamadou8bah · 11 followers</sub></td>
-<td align="right"><b>612</b></td>
-<td align="right">576</td>
-<td align="right">17</td>
-<td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">5</td>
 <td><a href="https://github.com/Dawdaborje"><img src="https://avatars.githubusercontent.com/u/99279232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dawdaborje"><b>Dawda Börje Kujabi</b></a><br><sub>&#64;Dawdaborje · 16 followers</sub></td>
-<td align="right"><b>573</b></td>
-<td align="right">506</td>
-<td align="right">25</td>
+<td align="right"><b>587</b></td>
+<td align="right">515</td>
+<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
+<td align="right">5</td>
+<td><a href="https://github.com/Mamadou8bah"><img src="https://avatars.githubusercontent.com/u/167534888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamadou8bah"><b>Mamadou Bah</b></a><br><sub>&#64;Mamadou8bah · 11 followers</sub></td>
+<td align="right"><b>568</b></td>
+<td align="right">539</td>
+<td align="right">14</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">6</td>
 <td><a href="https://github.com/bahsulayman689-hash"><img src="https://avatars.githubusercontent.com/u/266060040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahsulayman689-hash"><b>sulayman bah</b></a><br><sub>&#64;bahsulayman689-hash · 1 followers</sub></td>
-<td align="right"><b>538</b></td>
-<td align="right">468</td>
+<td align="right"><b>541</b></td>
+<td align="right">471</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1037,8 +1037,8 @@
 | 6 | [ebrima touray](https://github.com/touraye) <sub>&#64;touraye</sub> | **42** | #12 |
 | 7 | [Ubah Delight Godson Okechukwu](https://github.com/delightverse) <sub>&#64;delightverse</sub> | **41** | #28 |
 | 8 | [Musa Jawo](https://github.com/Musbi8788) <sub>&#64;Musbi8788</sub> | **32** | #19 |
-| 9 | [Momodou khan](https://github.com/khanmomodou101) <sub>&#64;khanmomodou101</sub> | **26** | #16 |
-| 10 | [Dawda Börje Kujabi](https://github.com/Dawdaborje) <sub>&#64;Dawdaborje</sub> | **25** | #5 |
+| 9 | [Dawda Börje Kujabi](https://github.com/Dawdaborje) <sub>&#64;Dawdaborje</sub> | **30** | #4 |
+| 10 | [Momodou khan](https://github.com/khanmomodou101) <sub>&#64;khanmomodou101</sub> | **26** | #16 |
 
 </details>
 
@@ -1052,7 +1052,7 @@
 | 🥉 | [Karim MANE](https://github.com/Karim-Mane) <sub>&#64;Karim-Mane</sub> | **8** | #49 |
 | 4 | [ebrima touray](https://github.com/touraye) <sub>&#64;touraye</sub> | **4** | #12 |
 | 5 | [Ebrima S Jallow](https://github.com/C-Jalloh) <sub>&#64;C-Jalloh</sub> | **2** | #13 |
-| 6 | [Mamadou Bah](https://github.com/Mamadou8bah) <sub>&#64;Mamadou8bah</sub> | **1** | #4 |
+| 6 | [Mamadou Bah](https://github.com/Mamadou8bah) <sub>&#64;Mamadou8bah</sub> | **1** | #5 |
 | 7 | [Touray Mahammed](https://github.com/medmaha) <sub>&#64;medmaha</sub> | **1** | #10 |
 | 8 | [YUSUPHA JAMMEH](https://github.com/yusuphajammeh) <sub>&#64;yusuphajammeh</sub> | **1** | #43 |
 | 9 | [Modou Lamin](https://github.com/jattanjie21) <sub>&#64;jattanjie21</sub> | **1** | #53 |

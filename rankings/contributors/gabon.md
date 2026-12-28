@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ggboykxz"><b>Mr. ROBOT</b></a><br><sub>&#64;Ggboykxz · 31 followers</sub></td>
-<td align="right"><b>4,643</b></td>
-<td align="right">2,926</td>
+<td align="right"><b>4,646</b></td>
+<td align="right">2,929</td>
 <td align="right">1,470</td>
 <td align="right">23</td>
 <td align="right">54</td>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Crazynotdev"><img src="https://avatars.githubusercontent.com/u/186198574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crazynotdev"><b>ZynXx</b></a><br><sub>&#64;Crazynotdev · 16 followers</sub></td>
-<td align="right"><b>697</b></td>
-<td align="right">644</td>
+<td align="right"><b>670</b></td>
+<td align="right">620</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Gnzikoune"><img src="https://avatars.githubusercontent.com/u/100915453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gnzikoune"><b>Gildas Nzikouné</b></a><br><sub>&#64;Gnzikoune · 2 followers</sub></td>
-<td align="right"><b>651</b></td>
-<td align="right">492</td>
+<td align="right"><b>654</b></td>
+<td align="right">495</td>
 <td align="right">100</td>
 <td align="right">17</td>
 <td align="right">26</td>
@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/EbenEzer-MOMBO"><img src="https://avatars.githubusercontent.com/u/120035192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EbenEzer-MOMBO"><b>MOMBO Eben</b></a><br><sub>&#64;EbenEzer-MOMBO · 11 followers</sub></td>
-<td align="right"><b>616</b></td>
-<td align="right">494</td>
-<td align="right">110</td>
+<td align="right"><b>637</b></td>
+<td align="right">507</td>
+<td align="right">118</td>
 <td align="right">2</td>
 <td align="right">0</td>
 </tr>
@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/jealife"><img src="https://avatars.githubusercontent.com/u/83034287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jealife"><b>JEaLiFe</b></a><br><sub>&#64;jealife · 8 followers</sub></td>
-<td align="right"><b>438</b></td>
+<td align="right"><b>440</b></td>
 <td align="right">427</td>
-<td align="right">0</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1016,7 +1016,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mr. ROBOT](https://github.com/Ggboykxz) <sub>&#64;Ggboykxz</sub> | **1,470** | #1 |
-| 🥈 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **110** | #6 |
+| 🥈 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **118** | #6 |
 | 🥉 | [Sevan Kedesh IKISSA PENDY](https://github.com/Kedesh11) <sub>&#64;Kedesh11</sub> | **109** | #7 |
 | 4 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **100** | #4 |
 | 5 | [M.G.N CodeWave](https://github.com/mgncodewave) <sub>&#64;mgncodewave</sub> | **79** | #14 |

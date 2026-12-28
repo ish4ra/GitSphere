@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/huevangxp"><img src="https://avatars.githubusercontent.com/u/58817289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huevangxp"><b>Hue Vang</b></a><br><sub>&#64;huevangxp · 21 followers</sub></td>
-<td align="right"><b>2,681</b></td>
-<td align="right">2,667</td>
+<td align="right"><b>2,673</b></td>
+<td align="right">2,659</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -45,17 +45,17 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jan-jao"><img src="https://avatars.githubusercontent.com/u/18229355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jan-jao"><b>Jan Jao</b></a><br><sub>&#64;jan-jao · 43 followers</sub></td>
-<td align="right"><b>1,695</b></td>
-<td align="right">1,451</td>
-<td align="right">238</td>
+<td align="right"><b>1,783</b></td>
+<td align="right">1,536</td>
+<td align="right">241</td>
 <td align="right">0</td>
 <td align="right">5</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SouksavathPMS"><img src="https://avatars.githubusercontent.com/u/91107096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouksavathPMS"><b>KYE</b></a><br><sub>&#64;SouksavathPMS · 3 followers</sub></td>
-<td align="right"><b>1,305</b></td>
-<td align="right">1,238</td>
+<td align="right"><b>1,482</b></td>
+<td align="right">1,416</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">47</td>
@@ -71,6 +71,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/tavanhvannala677-beep"><img src="https://avatars.githubusercontent.com/u/231209872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tavanhvannala677-beep"><b>Tavanh-jr</b></a><br><sub>&#64;tavanhvannala677-beep · 1 followers</sub></td>
+<td align="right"><b>714</b></td>
+<td align="right">695</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/tyecode"><img src="https://avatars.githubusercontent.com/u/102734704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyecode"><b>Sengphachanh CHANTHAVONG</b></a><br><sub>&#64;tyecode · 8 followers</sub></td>
 <td align="right"><b>614</b></td>
 <td align="right">606</td>
@@ -79,7 +88,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/Kanika-Lmnt"><img src="https://avatars.githubusercontent.com/u/258555509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kanika-Lmnt"><b>Kar&#39;s Tech zone</b></a><br><sub>&#64;Kanika-Lmnt · 1 followers</sub></td>
 <td align="right"><b>535</b></td>
 <td align="right">480</td>
@@ -88,22 +97,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/Detkongkham"><img src="https://avatars.githubusercontent.com/u/141489232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Detkongkham"><b>Mr Detkongkham SOUKCHALEUNE</b></a><br><sub>&#64;Detkongkham · 2 followers</sub></td>
 <td align="right"><b>519</b></td>
 <td align="right">504</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/tavanhvannala677-beep"><img src="https://avatars.githubusercontent.com/u/231209872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tavanhvannala677-beep"><b>Tavanh-jr</b></a><br><sub>&#64;tavanhvannala677-beep · 1 followers</sub></td>
-<td align="right"><b>482</b></td>
-<td align="right">465</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1049,12 +1049,12 @@
 | 213 | [Lê Thanh Dũng](https://github.com/LethDz) <sub>&#64;LethDz</sub> | **2** | 1 | 0 | 0 | 0 |
 | 214 | [CTech](https://github.com/ctechitdev) <sub>&#64;ctechitdev</sub> | **2** | 1 | 0 | 0 | 0 |
 | 215 | [Yotsawang Sorangkoun](https://github.com/F0x45N) <sub>&#64;F0x45N</sub> | **2** | 1 | 0 | 0 | 0 |
-| 216 | [GH3a](https://github.com/GH3a) <sub>&#64;GH3a</sub> | **2** | 1 | 0 | 0 | 0 |
-| 217 | [Moonlight](https://github.com/Sengphachanh10) <sub>&#64;Sengphachanh10</sub> | **2** | 1 | 0 | 0 | 0 |
+| 216 | [Moonlight](https://github.com/Sengphachanh10) <sub>&#64;Sengphachanh10</sub> | **2** | 1 | 0 | 0 | 0 |
+| 217 | [GH3a](https://github.com/GH3a) <sub>&#64;GH3a</sub> | **2** | 1 | 0 | 0 | 0 |
 | 218 | [Oudomsak PHABOUDY](https://github.com/Oudomsak5566) <sub>&#64;Oudomsak5566</sub> | **2** | 1 | 0 | 0 | 0 |
-| 219 | [Mr. Vadsalasack VORLAVONGSOR](https://github.com/tikgithub) <sub>&#64;tikgithub</sub> | **2** | 1 | 0 | 0 | 0 |
-| 220 | [JOHNNY CHAYISAN](https://github.com/Johnnychayisan) <sub>&#64;Johnnychayisan</sub> | **2** | 1 | 0 | 0 | 0 |
-| 221 | [Nick03082001](https://github.com/nick03082001) <sub>&#64;nick03082001</sub> | **2** | 1 | 0 | 0 | 0 |
+| 219 | [JOHNNY CHAYISAN](https://github.com/Johnnychayisan) <sub>&#64;Johnnychayisan</sub> | **2** | 1 | 0 | 0 | 0 |
+| 220 | [Nick03082001](https://github.com/nick03082001) <sub>&#64;nick03082001</sub> | **2** | 1 | 0 | 0 | 0 |
+| 221 | [Mr. Vadsalasack VORLAVONGSOR](https://github.com/tikgithub) <sub>&#64;tikgithub</sub> | **2** | 1 | 0 | 0 | 0 |
 | 222 | [Yong Phetsane](https://github.com/ypadmin) <sub>&#64;ypadmin</sub> | **2** | 1 | 0 | 0 | 0 |
 | 223 | [Sengthavong Philavong](https://github.com/Jackk-Doe) <sub>&#64;Jackk-Doe</sub> | **2** | 0 | 0 | 0 | 0 |
 | 224 | [Phoudthaxay Sisomboun](https://github.com/phoudthaxaysisomboun) <sub>&#64;phoudthaxaysisomboun</sub> | **2** | 0 | 1 | 0 | 0 |
@@ -1133,10 +1133,10 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **724** | #2 |
-| 🥈 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **238** | #3 |
+| 🥈 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **241** | #3 |
 | 🥉 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **77** | #10 |
 | 4 | [永田彰 (Akira NAGATA)](https://github.com/hiramoto) <sub>&#64;hiramoto</sub> | **61** | #21 |
-| 5 | [Kar&#39;s Tech zone](https://github.com/Kanika-Lmnt) <sub>&#64;Kanika-Lmnt</sub> | **50** | #7 |
+| 5 | [Kar&#39;s Tech zone](https://github.com/Kanika-Lmnt) <sub>&#64;Kanika-Lmnt</sub> | **50** | #8 |
 | 6 | [Vongsi](https://github.com/Vongsi) <sub>&#64;Vongsi</sub> | **46** | #26 |
 | 7 | [JarnNoy](https://github.com/noyphouthid) <sub>&#64;noyphouthid</sub> | **29** | #22 |
 | 8 | [Bobby Sills](https://github.com/bobby-sills) <sub>&#64;bobby-sills</sub> | **28** | #5 |

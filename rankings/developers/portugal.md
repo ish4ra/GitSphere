@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/EDGI9"><img src="https://avatars.githubusercontent.com/u/24766085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EDGI9"><b>Edgar Dias</b></a><br><sub>&#64;EDGI9</sub></td>
-<td align="right"><b>554</b></td>
+<td align="right"><b>555</b></td>
 <td align="right">18</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -605,23 +605,23 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/bastos88"><img src="https://avatars.githubusercontent.com/u/74212269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastos88"><b>Leonardo Bastos</b></a><br><sub>&#64;bastos88</sub></td>
-<td align="right"><b>432</b></td>
-<td align="right">23</td>
-<td><sub>Porto, Portugal</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/bgcngm"><img src="https://avatars.githubusercontent.com/u/1696148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgcngm"><b>Bruno Martins</b></a><br><sub>&#64;bgcngm</sub></td>
 <td align="right"><b>431</b></td>
 <td align="right">40</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
 <tr>
+<td align="right">85</td>
+<td><a href="https://github.com/bastos88"><img src="https://avatars.githubusercontent.com/u/74212269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastos88"><b>Leonardo Bastos</b></a><br><sub>&#64;bastos88</sub></td>
+<td align="right"><b>429</b></td>
+<td align="right">23</td>
+<td><sub>Porto, Portugal</sub></td>
+</tr>
+<tr>
 <td align="right">86</td>
 <td><a href="https://github.com/danieljvsa"><img src="https://avatars.githubusercontent.com/u/36199541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieljvsa"><b>Daniel Sá</b></a><br><sub>&#64;danieljvsa</sub></td>
-<td align="right"><b>426</b></td>
-<td align="right">52</td>
+<td align="right"><b>427</b></td>
+<td align="right">53</td>
 <td><sub>Porto - Portugal</sub></td>
 </tr>
 <tr>
@@ -846,9 +846,9 @@
 | 212 | [Mathijs de Bruin](https://github.com/dokterbob) <sub>&#64;dokterbob</sub> | **195** | 190 | <sub>Portugal</sub> |
 | 213 | [Pedro Sousa](https://github.com/pedrosousa) <sub>&#64;pedrosousa</sub> | **193** | 13 | <sub>Portugal</sub> |
 | 214 | [Fernando Braz](https://github.com/feremabraz) <sub>&#64;feremabraz</sub> | **191** | 30 | <sub>Portugal</sub> |
-| 215 | [DaOfficialWizard](https://github.com/ZanzyTHEbar) <sub>&#64;ZanzyTHEbar</sub> | **190** | 223 | <sub>Portugal</sub> |
-| 216 | [Luís Ferreira](https://github.com/ljmf00) <sub>&#64;ljmf00</sub> | **190** | 182 | <sub>Leiria, Portugal</sub> |
-| 217 | [Alex Southgate](https://github.com/southgate) <sub>&#64;southgate</sub> | **190** | 57 | <sub>Lisbon, PT</sub> |
+| 215 | [Luís Ferreira](https://github.com/ljmf00) <sub>&#64;ljmf00</sub> | **190** | 182 | <sub>Leiria, Portugal</sub> |
+| 216 | [Alex Southgate](https://github.com/southgate) <sub>&#64;southgate</sub> | **190** | 57 | <sub>Lisbon, PT</sub> |
+| 217 | [DaOfficialWizard](https://github.com/ZanzyTHEbar) <sub>&#64;ZanzyTHEbar</sub> | **189** | 223 | <sub>Portugal</sub> |
 | 218 | [Luís Couto](https://github.com/couto) <sub>&#64;couto</sub> | **189** | 138 | <sub>Aveiro, Portugal</sub> |
 | 219 | [João Paulo Leite Nascimento](https://github.com/joaopaulolndev) <sub>&#64;joaopaulolndev</sub> | **189** | 37 | <sub>Lisbon - Portugal</sub> |
 | 220 | [Iury Figueredo](https://github.com/IuryFigueredo) <sub>&#64;IuryFigueredo</sub> | **189** | 1 | <sub>Ovar, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

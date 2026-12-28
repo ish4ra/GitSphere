@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/M-IYAAADH"><img src="https://avatars.githubusercontent.com/u/169442737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M-IYAAADH"><b>Mohamed Iyaadh</b></a><br><sub>&#64;M-IYAAADH · 2 followers</sub></td>
-<td align="right"><b>431</b></td>
-<td align="right">419</td>
+<td align="right"><b>429</b></td>
+<td align="right">417</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -305,15 +305,6 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/imadeous"><img src="https://avatars.githubusercontent.com/u/20029603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imadeous"><b>Mohamed Imad</b></a><br><sub>&#64;imadeous · 11 followers</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">245</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/xahiru"><img src="https://avatars.githubusercontent.com/u/766198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xahiru"><b>Ahmed Zahir</b></a><br><sub>&#64;xahiru · 45 followers</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">161</td>
@@ -322,13 +313,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/itsyvintsyspider"><img src="https://avatars.githubusercontent.com/u/140888807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsyvintsyspider"><b>Vints</b></a><br><sub>&#64;itsyvintsyspider · 2 followers</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">234</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/imadeous"><img src="https://avatars.githubusercontent.com/u/20029603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imadeous"><b>Mohamed Imad</b></a><br><sub>&#64;imadeous · 11 followers</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">212</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -449,6 +449,15 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/BlazeMV"><img src="https://avatars.githubusercontent.com/u/24711991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlazeMV"><b>Adam Dawood</b></a><br><sub>&#64;BlazeMV · 1 followers</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">135</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/xihuny"><img src="https://avatars.githubusercontent.com/u/16811618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xihuny"><b>Ali</b></a><br><sub>&#64;xihuny · 29 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">130</td>
@@ -457,22 +466,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/hicka"><img src="https://avatars.githubusercontent.com/u/19439535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hicka"><b>F. Ahmed</b></a><br><sub>&#64;hicka · 11 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">106</td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/BlazeMV"><img src="https://avatars.githubusercontent.com/u/24711991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlazeMV"><b>Adam Dawood</b></a><br><sub>&#64;BlazeMV · 1 followers</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">129</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -1232,7 +1232,7 @@
 | 5 | [Hussain Faruhaan](https://github.com/TheRealFaruhaan) <sub>&#64;TheRealFaruhaan</sub> | **132** | #7 |
 | 6 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **123** | #16 |
 | 7 | [Asadh Shujau](https://github.com/asadhshujau) <sub>&#64;asadhshujau</sub> | **73** | #28 |
-| 8 | [Ahmed Zahir](https://github.com/xahiru) <sub>&#64;xahiru</sub> | **62** | #33 |
+| 8 | [Ahmed Zahir](https://github.com/xahiru) <sub>&#64;xahiru</sub> | **62** | #32 |
 | 9 | [72](https://github.com/72sevenzy2) <sub>&#64;72sevenzy2</sub> | **53** | #4 |
 | 10 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **47** | #15 |
 

@@ -746,11 +746,11 @@
 | 112 | [Alex Casalboni](https://github.com/alexcasalboni) <sub>&#64;alexcasalboni</sub> | **584** | 77 | <sub>Bologna, Italy</sub> |
 | 113 | [Daniela Brozzoni](https://github.com/danielabrozzoni) <sub>&#64;danielabrozzoni</sub> | **582** | 92 | <sub>Italy</sub> |
 | 114 | [Emanuele Faranda](https://github.com/emanuele-f) <sub>&#64;emanuele-f</sub> | **577** | 100 | <sub>Italy</sub> |
-| 115 | [Marco Minerva](https://github.com/marcominerva) <sub>&#64;marcominerva</sub> | **556** | 146 | <sub>Taggia, Italy</sub> |
-| 116 | [Alex Pate](https://github.com/alexpate) <sub>&#64;alexpate</sub> | **555** | 58 | <sub>Milan, IT</sub> |
-| 117 | [Mirko Brombin](https://github.com/mirkobrombin) <sub>&#64;mirkobrombin</sub> | **553** | 352 | <sub>Italy, Milan</sub> |
+| 115 | [Mirko Brombin](https://github.com/mirkobrombin) <sub>&#64;mirkobrombin</sub> | **556** | 352 | <sub>Italy, Milan</sub> |
+| 116 | [Marco Minerva](https://github.com/marcominerva) <sub>&#64;marcominerva</sub> | **556** | 146 | <sub>Taggia, Italy</sub> |
+| 117 | [Alex Pate](https://github.com/alexpate) <sub>&#64;alexpate</sub> | **555** | 58 | <sub>Milan, IT</sub> |
 | 118 | [Stefano Fiorucci](https://github.com/anakin87) <sub>&#64;anakin87</sub> | **548** | 57 | <sub>Italy</sub> |
-| 119 | [Riccardo Zanutta](https://github.com/Riccardo-Zanutta) <sub>&#64;Riccardo-Zanutta</sub> | **545** | 8 | <sub>Italia</sub> |
+| 119 | [Riccardo Zanutta](https://github.com/Riccardo-Zanutta) <sub>&#64;Riccardo-Zanutta</sub> | **544** | 8 | <sub>Italia</sub> |
 | 120 | [Giuseppe Scrivano](https://github.com/giuseppe) <sub>&#64;giuseppe</sub> | **536** | 179 | <sub>Rome, Italy</sub> |
 | 121 | [Fabio Biondi](https://github.com/fabiobiondi) <sub>&#64;fabiobiondi</sub> | **536** | 64 | <sub>Trieste - Italy</sub> |
 | 122 | [Michele Saba](https://github.com/pymike00) <sub>&#64;pymike00</sub> | **534** | 21 | <sub>Italy</sub> |
@@ -772,7 +772,7 @@
 | 138 | [Arturo Filastò](https://github.com/hellais) <sub>&#64;hellais</sub> | **473** | 206 | <sub>Rome, Italy</sub> |
 | 139 | [Dan](https://github.com/delivrance) <sub>&#64;delivrance</sub> | **473** | 5 | <sub>Italy</sub> |
 | 140 | [Marco Fugaro](https://github.com/marcofugaro) <sub>&#64;marcofugaro</sub> | **472** | 121 | <sub>Lecce, Italy</sub> |
-| 141 | [Luca Lullo](https://github.com/lucalullo) <sub>&#64;lucalullo</sub> | **472** | 25 | <sub>Italy</sub> |
+| 141 | [Luca Lullo](https://github.com/lucalullo) <sub>&#64;lucalullo</sub> | **472** | 27 | <sub>Italy</sub> |
 | 142 | [ADeltaX](https://github.com/ADeltaX) <sub>&#64;ADeltaX</sub> | **471** | 29 | <sub>Italy</sub> |
 | 143 | [Manuel Spigolon](https://github.com/Eomm) <sub>&#64;Eomm</sub> | **467** | 300 | <sub>Italy</sub> |
 | 144 | [Andrea Aime](https://github.com/aaime) <sub>&#64;aaime</sub> | **466** | 78 | <sub>Italy</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 97 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 97 followers.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Equim-chan"><img src="https://avatars.githubusercontent.com/u/17795845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Equim-chan"><b>Equim</b></a><br><sub>&#64;Equim-chan</sub></td>
-<td align="right"><b>449</b></td>
+<td align="right"><b>450</b></td>
 <td align="right">84</td>
 <td><sub>GF(2)</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Hanaasagi"><img src="https://avatars.githubusercontent.com/u/9482395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanaasagi"><b>Hanaasagi</b></a><br><sub>&#64;Hanaasagi</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>448</b></td>
 <td align="right">156</td>
 <td><sub>GF(2)</sub></td>
 </tr>

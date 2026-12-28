@@ -256,14 +256,14 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/gabime"><img src="https://avatars.githubusercontent.com/u/6052198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabime"><b>Gabi Melman</b></a><br><sub>&#64;gabime</sub></td>
-<td align="right"><b>519</b></td>
+<td align="right"><b>520</b></td>
 <td align="right">6</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/puzrin"><img src="https://avatars.githubusercontent.com/u/319465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puzrin"><b>Vitaly Puzrin</b></a><br><sub>&#64;puzrin</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>490</b></td>
 <td align="right">9</td>
 <td><sub>Israel, Nof haGalil</sub></td>
 </tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/LeoNatan"><img src="https://avatars.githubusercontent.com/u/2270433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeoNatan"><b>Léo Natan</b></a><br><sub>&#64;LeoNatan</sub></td>
 <td align="right"><b>472</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><sub>Ramat HaSharon, Israel</sub></td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/mayashavin"><img src="https://avatars.githubusercontent.com/u/6650139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayashavin"><b>Maya Shavin</b></a><br><sub>&#64;mayashavin</sub></td>
-<td align="right"><b>428</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">78</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/adamcohenhillel"><img src="https://avatars.githubusercontent.com/u/633840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamcohenhillel"><b>Adam Cohen Hillel</b></a><br><sub>&#64;adamcohenhillel</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">57</td>
 <td><sub>San Francisco &lt;&gt; Israel</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/TaronVardanyan"><img src="https://avatars.githubusercontent.com/u/87315789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaronVardanyan"><b>Taron Vardanyan</b></a><br><sub>&#64;TaronVardanyan</sub></td>
-<td align="right"><b>1,105</b></td>
+<td align="right"><b>1,106</b></td>
 <td align="right">32</td>
 <td><sub>Yerevan</sub></td>
 </tr>
@@ -893,10 +893,10 @@
 | 251 | [Sasha Sorokin](https://github.com/alsorokin) <sub>&#64;alsorokin</sub> | **33** | 32 | <sub>Armenia</sub> |
 | 252 | [Nonna Arzumanyan](https://github.com/NonnaArzumanyan2024) <sub>&#64;NonnaArzumanyan2024</sub> | **33** | 31 | <sub>Yerevan, Armenia</sub> |
 | 253 | [Slavic](https://github.com/JustSlavic) <sub>&#64;JustSlavic</sub> | **33** | 23 | <sub>Armenia</sub> |
-| 254 | [Ismael Azaran](https://github.com/iazaran) <sub>&#64;iazaran</sub> | **33** | 11 | <sub>Armenia</sub> |
-| 255 | [Sharipov Ruslan](https://github.com/sharipov-ru) <sub>&#64;sharipov-ru</sub> | **32** | 38 | <sub>Yerevan, Armenia</sub> |
-| 256 | [Alex Kraiz](https://github.com/lobotomoe) <sub>&#64;lobotomoe</sub> | **32** | 31 | <sub>Yerevan</sub> |
-| 257 | [Henrik Aleksanian](https://github.com/shokdot) <sub>&#64;shokdot</sub> | **32** | 18 | <sub>Armenia</sub> |
+| 254 | [Sharipov Ruslan](https://github.com/sharipov-ru) <sub>&#64;sharipov-ru</sub> | **32** | 38 | <sub>Yerevan, Armenia</sub> |
+| 255 | [Alex Kraiz](https://github.com/lobotomoe) <sub>&#64;lobotomoe</sub> | **32** | 31 | <sub>Yerevan</sub> |
+| 256 | [Henrik Aleksanian](https://github.com/shokdot) <sub>&#64;shokdot</sub> | **32** | 18 | <sub>Armenia</sub> |
+| 257 | [Ismael Azaran](https://github.com/iazaran) <sub>&#64;iazaran</sub> | **32** | 11 | <sub>Armenia</sub> |
 | 258 | [ExpertOfCrypto](https://github.com/ExpertOfCrypto) <sub>&#64;ExpertOfCrypto</sub> | **32** | 6 | <sub>Armenia</sub> |
 | 259 | [Pavel Akhrameev](https://github.com/Akhrameev) <sub>&#64;Akhrameev</sub> | **31** | 250 | <sub>Yerevan, Armenia</sub> |
 | 260 | [Vladimir Bataev](https://github.com/artbataev) <sub>&#64;artbataev</sub> | **31** | 61 | <sub>Armenia, Yerevan</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 27 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

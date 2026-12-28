@@ -1322,7 +1322,7 @@
 | 672 | [Ernest HAGUMA KWIZERA](https://github.com/Zeden12) <sub>&#64;Zeden12</sub> | **19** | 33 | <sub>Kigali, Rwanda</sub> |
 | 673 | [Shema Romeo Axel](https://github.com/ShemaAxel) <sub>&#64;ShemaAxel</sub> | **19** | 32 | <sub>Rwanda</sub> |
 | 674 | [Rutagengwa Eric](https://github.com/rutagengwaeric) <sub>&#64;rutagengwaeric</sub> | **19** | 30 | <sub>Kigali, Rwanda</sub> |
-| 675 | [MASENGESHO Pacifique](https://github.com/pabon25) <sub>&#64;pabon25</sub> | **19** | 28 | <sub>Rwanda</sub> |
+| 675 | [MASENGESHO Pacifique](https://github.com/pabon25) <sub>&#64;pabon25</sub> | **19** | 29 | <sub>Rwanda</sub> |
 | 676 | [AMOS THIBAULT BIKARI](https://github.com/1amos9) <sub>&#64;1amos9</sub> | **19** | 20 | <sub>Rwanda / Kigali</sub> |
 | 677 | [Christian Munezero](https://github.com/kaitcham) <sub>&#64;kaitcham</sub> | **19** | 12 | <sub>Kigali - Rwanda</sub> |
 | 678 | [Issa Jean Marie](https://github.com/issajeanmarie) <sub>&#64;issajeanmarie</sub> | **19** | 10 | <sub>Kigali,Rwanda</sub> |
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,387 attributed developers are tracked; the cutoff is 12 followers.
-- **Location discovery:** term 26 of 36 in round 1.
+- **Location discovery:** term 29 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

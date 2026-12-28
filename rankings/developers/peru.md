@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Lionous"><img src="https://avatars.githubusercontent.com/u/111304665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lionous"><b>Henry Leon</b></a><br><sub>&#64;Lionous</sub></td>
-<td align="right"><b>507</b></td>
+<td align="right"><b>508</b></td>
 <td align="right">14</td>
 <td><sub>Apurímac, Perú</sub></td>
 </tr>
@@ -221,8 +221,8 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/BracoZS"><img src="https://avatars.githubusercontent.com/u/100613002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BracoZS"><b>BracoZS</b></a><br><sub>&#64;BracoZS</sub></td>
-<td align="right"><b>415</b></td>
-<td align="right">33</td>
+<td align="right"><b>416</b></td>
+<td align="right">34</td>
 <td><sub>Peru</sub></td>
 </tr>
 <tr>
@@ -783,7 +783,7 @@
 | 149 | [Bregy Malpartida](https://github.com/bregydoc) <sub>&#64;bregydoc</sub> | **99** | 130 | <sub>Peru</sub> |
 | 150 | [Raymi Saldomando](https://github.com/raymi-sm) <sub>&#64;raymi-sm</sub> | **99** | 40 | <sub>Lima, Peru</sub> |
 | 151 | [Nikole](https://github.com/MistyBlunch) <sub>&#64;MistyBlunch</sub> | **98** | 71 | <sub>Peru</sub> |
-| 152 | [Edgar Marca](https://github.com/matiskay) <sub>&#64;matiskay</sub> | **97** | 61 | <sub>Arequipa, Perú</sub> |
+| 152 | [Edgar Marca](https://github.com/matiskay) <sub>&#64;matiskay</sub> | **98** | 61 | <sub>Arequipa, Perú</sub> |
 | 153 | [Gustavo Joaquin](https://github.com/gustavojoaquin) <sub>&#64;gustavojoaquin</sub> | **96** | 40 | <sub>Peru</sub> |
 | 154 | [Jhony Vega](https://github.com/jhony-v) <sub>&#64;jhony-v</sub> | **95** | 163 | <sub>Peru</sub> |
 | 155 | [Carlos Igreda](https://github.com/CarlosIgreda) <sub>&#64;CarlosIgreda</sub> | **95** | 32 | <sub>Peru</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,280 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,276 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

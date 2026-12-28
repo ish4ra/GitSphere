@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/PhiLouGii"><img src="https://avatars.githubusercontent.com/u/125802100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhiLouGii"><b>Philippa Louise Giibwa</b></a><br><sub>&#64;PhiLouGii · 10 followers</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">469</td>
+<td align="right"><b>476</b></td>
+<td align="right">473</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Zwane71"><img src="https://avatars.githubusercontent.com/u/178647738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zwane71"><b>Themba Makhohlisa</b></a><br><sub>&#64;Zwane71 · 0 followers</sub></td>
-<td align="right"><b>274</b></td>
-<td align="right">271</td>
+<td align="right"><b>276</b></td>
+<td align="right">273</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ntholi"><img src="https://avatars.githubusercontent.com/u/19797741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntholi"><b>Ntholi Nkhatho</b></a><br><sub>&#64;ntholi · 32 followers</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">191</td>
+<td align="right"><b>188</b></td>
+<td align="right">187</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -152,15 +152,6 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/DevnProgg"><img src="https://avatars.githubusercontent.com/u/128149241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevnProgg"><b>Khalapa Lauren Qokolo</b></a><br><sub>&#64;DevnProgg · 0 followers</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">158</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/Mampheteng"><img src="https://avatars.githubusercontent.com/u/142802300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mampheteng"><b>Mampheteng Koote</b></a><br><sub>&#64;Mampheteng · 5 followers</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">163</td>
@@ -169,13 +160,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/kgatman"><img src="https://avatars.githubusercontent.com/u/2890883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kgatman"><b>kgatman</b></a><br><sub>&#64;kgatman · 8 followers</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">140</td>
 <td align="right">24</td>
 <td align="right">0</td>
 <td align="right">7</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/DevnProgg"><img src="https://avatars.githubusercontent.com/u/128149241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevnProgg"><b>Khalapa Lauren Qokolo</b></a><br><sub>&#64;DevnProgg · 0 followers</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">143</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -1074,14 +1074,14 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Lebajoa Mphatsi](https://github.com/lmphatsi) <sub>&#64;lmphatsi</sub> | **62** | #20 |
-| 🥈 | [kgatman](https://github.com/kgatman) <sub>&#64;kgatman</sub> | **24** | #17 |
+| 🥈 | [kgatman](https://github.com/kgatman) <sub>&#64;kgatman</sub> | **24** | #16 |
 | 🥉 | [Leeto Motloheloa](https://github.com/LeetoMotloheloaJoseph40) <sub>&#64;LeetoMotloheloaJoseph40</sub> | **21** | #18 |
 | 4 | [Bonzy Salesman](https://github.com/bonzysalesman) <sub>&#64;bonzysalesman</sub> | **11** | #19 |
 | 5 | [SechabaLaptopTracker](https://github.com/hitman1c) <sub>&#64;hitman1c</sub> | **11** | #21 |
 | 6 | [Thabo ليكوبي](https://github.com/ThaboBot) <sub>&#64;ThaboBot</sub> | **11** | #40 |
 | 7 | [Simon Thoabala](https://github.com/SimonThoabaladev) <sub>&#64;SimonThoabaladev</sub> | **10** | #63 |
 | 8 | [Thabo Lekoba](https://github.com/ThaboXiaomi) <sub>&#64;ThaboXiaomi</sub> | **10** | #109 |
-| 9 | [Khalapa Lauren Qokolo](https://github.com/DevnProgg) <sub>&#64;DevnProgg</sub> | **9** | #15 |
+| 9 | [Khalapa Lauren Qokolo](https://github.com/DevnProgg) <sub>&#64;DevnProgg</sub> | **9** | #17 |
 | 10 | [Thapelo Sekhonyana](https://github.com/AguelDawma) <sub>&#64;AguelDawma</sub> | **9** | #36 |
 
 </details>
@@ -1110,7 +1110,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Dikopo Sello](https://github.com/dikoposello-dk) <sub>&#64;dikoposello-dk</sub> | **37** | #56 |
 | 🥈 | [Leeto Motloheloa](https://github.com/LeetoMotloheloaJoseph40) <sub>&#64;LeetoMotloheloaJoseph40</sub> | **14** | #18 |
-| 🥉 | [kgatman](https://github.com/kgatman) <sub>&#64;kgatman</sub> | **7** | #17 |
+| 🥉 | [kgatman](https://github.com/kgatman) <sub>&#64;kgatman</sub> | **7** | #16 |
 | 4 | [Rethabile Mabaso](https://github.com/rethabile-mabaso) <sub>&#64;rethabile-mabaso</sub> | **3** | #49 |
 | 5 | [Khauta Maliehe](https://github.com/khauta) <sub>&#64;khauta</sub> | **1** | #24 |
 | 6 | [Mufarowashe Muringani](https://github.com/Techmo29) <sub>&#64;Techmo29</sub> | **1** | #29 |

@@ -198,10 +198,10 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov · 21,916 followers</sub></td>
-<td align="right"><b>4,800</b></td>
-<td align="right">2,147</td>
-<td align="right">823</td>
-<td align="right">1,778</td>
+<td align="right"><b>5,062</b></td>
+<td align="right">2,399</td>
+<td align="right">859</td>
+<td align="right">1,753</td>
 <td align="right">23</td>
 </tr>
 <tr>
@@ -964,7 +964,7 @@
 | 128 | [Byurhan Nurula](https://github.com/byurhannurula) <sub>&#64;byurhannurula</sub> | **925** | 870 | 36 | 1 | 2 |
 | 129 | [Николай Данаилов](https://github.com/frostblooded) <sub>&#64;frostblooded</sub> | **909** | 434 | 290 | 0 | 183 |
 | 130 | [A.Stoychev](https://github.com/AStoychev) <sub>&#64;AStoychev</sub> | **904** | 904 | 0 | 0 | 0 |
-| 131 | [Marin Atanasov](https://github.com/tyxla) <sub>&#64;tyxla</sub> | **886** | 392 | 104 | 378 | 10 |
+| 131 | [Marin Atanasov](https://github.com/tyxla) <sub>&#64;tyxla</sub> | **869** | 386 | 103 | 368 | 10 |
 | 132 | [Jegor Kitškerkin](https://github.com/jegork) <sub>&#64;jegork</sub> | **860** | 578 | 189 | 0 | 75 |
 | 133 | [Ivan Rusanov](https://github.com/irusanov) <sub>&#64;irusanov</sub> | **858** | 840 | 12 | 0 | 4 |
 | 134 | [Nikolay Kostov](https://github.com/NikolayIT) <sub>&#64;NikolayIT</sub> | **844** | 814 | 7 | 0 | 21 |
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Rumen Damyanov](https://github.com/RumenDamyanov) <sub>&#64;RumenDamyanov</sub> | **1,908** | #24 |
-| 🥈 | [Georgi Gerganov](https://github.com/ggerganov) <sub>&#64;ggerganov</sub> | **1,778** | #20 |
+| 🥈 | [Georgi Gerganov](https://github.com/ggerganov) <sub>&#64;ggerganov</sub> | **1,753** | #20 |
 | 🥉 | [Nikolay Vitkov](https://github.com/Lightning00Blade) <sub>&#64;Lightning00Blade</sub> | **907** | #47 |
 | 4 | [Mykhailo Bobrovskyi](https://github.com/mbobrovskyi) <sub>&#64;mbobrovskyi</sub> | **825** | #51 |
 | 5 | [Mihail Stoykov](https://github.com/mstoykov) <sub>&#64;mstoykov</sub> | **803** | #72 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,336 of 2,500 discovered developers (1,164 awaiting measurement).
+- **Measured:** 1,337 of 2,496 discovered developers (1,159 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 140 in round 1.

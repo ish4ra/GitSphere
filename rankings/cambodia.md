@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/awesome-khmer-language"><b>seanghay/awesome-khmer-language</b></a><br><sub>A large collection of Khmer language resources. Khmer is a language used by Cambodia.</sub></td>
-<td align="right"><b>212</b></td>
-<td align="right">45</td>
+<td align="right"><b>213</b></td>
+<td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>

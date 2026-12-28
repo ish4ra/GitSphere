@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/mo9a7i"><img src="https://avatars.githubusercontent.com/u/1753262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mo9a7i"><b>Mohannad Faihan Otaibi</b></a><br><sub>&#64;mo9a7i</sub></td>
-<td align="right"><b>429</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">53</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
@@ -804,12 +804,12 @@
 | 170 | [Saleh Alanazi](https://github.com/Sal7one) <sub>&#64;Sal7one</sub> | **85** | 72 | <sub>Saudi Arabia</sub> |
 | 171 | [Usman Bashir](https://github.com/usmanbashir) <sub>&#64;usmanbashir</sub> | **84** | 37 | <sub>Riyadh, Saudi Arabia</sub> |
 | 172 | [Emran AlHaddad](https://github.com/emran-alhaddad) <sub>&#64;emran-alhaddad</sub> | **84** | 16 | <sub>Saudi Arabia - Jeddah</sub> |
-| 173 | [Saad Elsabahy](https://github.com/saadelsabahy) <sub>&#64;saadelsabahy</sub> | **83** | 41 | <sub>Riyadh, Saudi Arabia</sub> |
-| 174 | [Jehad Alqurashi](https://github.com/JehadAlqurashi) <sub>&#64;JehadAlqurashi</sub> | **83** | 29 | <sub>Saudi Arabia</sub> |
-| 175 | [Rana Alharbi](https://github.com/JustRana) <sub>&#64;JustRana</sub> | **83** | 5 | <sub>Saudi Arabia</sub> |
-| 176 | [Nmsh](https://github.com/nm1-Dev) <sub>&#64;nm1-Dev</sub> | **81** | 32 | <sub>Saudi Arabia</sub> |
-| 177 | [Mohannad Najjar](https://github.com/MohannadNaj) <sub>&#64;MohannadNaj</sub> | **81** | 1 | <sub>Saudi Arabia</sub> |
-| 178 | [Abdullah Alansari](https://github.com/ahimta) <sub>&#64;ahimta</sub> | **80** | 48 | <sub>Riyadh, Saudi Arabia</sub> |
+| 173 | [Jehad Alqurashi](https://github.com/JehadAlqurashi) <sub>&#64;JehadAlqurashi</sub> | **83** | 29 | <sub>Saudi Arabia</sub> |
+| 174 | [Rana Alharbi](https://github.com/JustRana) <sub>&#64;JustRana</sub> | **83** | 5 | <sub>Saudi Arabia</sub> |
+| 175 | [Nmsh](https://github.com/nm1-Dev) <sub>&#64;nm1-Dev</sub> | **81** | 32 | <sub>Saudi Arabia</sub> |
+| 176 | [Mohannad Najjar](https://github.com/MohannadNaj) <sub>&#64;MohannadNaj</sub> | **81** | 1 | <sub>Saudi Arabia</sub> |
+| 177 | [Abdullah Alansari](https://github.com/ahimta) <sub>&#64;ahimta</sub> | **80** | 48 | <sub>Riyadh, Saudi Arabia</sub> |
+| 178 | [Saad Elsabahy](https://github.com/saadelsabahy) <sub>&#64;saadelsabahy</sub> | **80** | 41 | <sub>Riyadh, Saudi Arabia</sub> |
 | 179 | [WindVChen](https://github.com/WindVChen) <sub>&#64;WindVChen</sub> | **80** | 15 | <sub>Saudi Arabia</sub> |
 | 180 | [Diefunction](https://github.com/Diefunction) <sub>&#64;Diefunction</sub> | **80** | 12 | <sub>Saudi Arabia</sub> |
 | 181 | [Mustafa](https://github.com/mustafaskyer) <sub>&#64;mustafaskyer</sub> | **79** | 353 | <sub>Riyadh, Saudi Arabia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

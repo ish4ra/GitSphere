@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>328</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>328</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BI.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yvartpro"><img src="https://avatars.githubusercontent.com/u/176985172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvartpro"><b>Nshemezimana Yves</b></a><br><sub>&#64;yvartpro · 6 followers</sub></td>
-<td align="right"><b>1,625</b></td>
-<td align="right">1,578</td>
+<td align="right"><b>1,628</b></td>
+<td align="right">1,581</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -53,9 +53,9 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/blasius"><img src="https://avatars.githubusercontent.com/u/14139534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blasius"><b>Blaise NDUWIMANA</b></a><br><sub>&#64;blasius · 100 followers</sub></td>
-<td align="right"><b>623</b></td>
-<td align="right">616</td>
+<td><a href="https://github.com/blasius"><img src="https://avatars.githubusercontent.com/u/14139534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blasius"><b>Blaise NDUWIMANA</b></a><br><sub>&#64;blasius · 99 followers</sub></td>
+<td align="right"><b>617</b></td>
+<td align="right">610</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -80,28 +80,28 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/allyelvis"><img src="https://avatars.githubusercontent.com/u/155692151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allyelvis"><b>Ally Elvis Nzeyimana</b></a><br><sub>&#64;allyelvis · 16 followers</sub></td>
-<td align="right"><b>509</b></td>
-<td align="right">66</td>
-<td align="right">427</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/srugano"><img src="https://avatars.githubusercontent.com/u/4678996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srugano"><b>Allan Stockman RUGANO</b></a><br><sub>&#64;srugano · 87 followers</sub></td>
-<td align="right"><b>506</b></td>
-<td align="right">359</td>
-<td align="right">87</td>
+<td align="right"><b>499</b></td>
+<td align="right">352</td>
+<td align="right">88</td>
 <td align="right">57</td>
 <td align="right">1</td>
 </tr>
 <tr>
+<td align="right">8</td>
+<td><a href="https://github.com/allyelvis"><img src="https://avatars.githubusercontent.com/u/155692151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allyelvis"><b>Ally Elvis Nzeyimana</b></a><br><sub>&#64;allyelvis · 16 followers</sub></td>
+<td align="right"><b>488</b></td>
+<td align="right">64</td>
+<td align="right">408</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Janeirohurley"><img src="https://avatars.githubusercontent.com/u/93239335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Janeirohurley"><b>Janeiro Hurley</b></a><br><sub>&#64;Janeirohurley · 21 followers</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">436</td>
-<td align="right">1</td>
+<td align="right"><b>477</b></td>
+<td align="right">439</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -1180,8 +1180,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ally Elvis Nzeyimana](https://github.com/allyelvis) <sub>&#64;allyelvis</sub> | **427** | #7 |
-| 🥈 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **87** | #8 |
+| 🥇 | [Ally Elvis Nzeyimana](https://github.com/allyelvis) <sub>&#64;allyelvis</sub> | **408** | #8 |
+| 🥈 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **88** | #7 |
 | 🥉 | [Fleury](https://github.com/butofleury) <sub>&#64;butofleury</sub> | **56** | #6 |
 | 4 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **34** | #5 |
 | 5 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **30** | #18 |
@@ -1198,7 +1198,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **57** | #8 |
+| 🥇 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **57** | #7 |
 | 🥈 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **25** | #18 |
 | 🥉 | [Fleury](https://github.com/butofleury) <sub>&#64;butofleury</sub> | **21** | #6 |
 | 4 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **7** | #5 |
@@ -1223,7 +1223,7 @@
 | 5 | [MrSimon](https://github.com/SI-tech-bit) <sub>&#64;SI-tech-bit</sub> | **2** | #106 |
 | 6 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **2** | #131 |
 | 7 | [ALi Golden](https://github.com/danichatup-stack) <sub>&#64;danichatup-stack</sub> | **2** | #197 |
-| 8 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **1** | #8 |
+| 8 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **1** | #7 |
 | 9 | [Janeiro Hurley](https://github.com/Janeirohurley) <sub>&#64;Janeirohurley</sub> | **1** | #9 |
 | 10 | [Ahmadfils](https://github.com/Ahmadfils) <sub>&#64;Ahmadfils</sub> | **1** | #26 |
 

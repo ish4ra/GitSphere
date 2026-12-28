@@ -19,34 +19,34 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/pjdurden"><img src="https://avatars.githubusercontent.com/u/48603194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjdurden"><b>Prajjwal Chittori</b></a><br><sub>&#64;pjdurden · 151 followers</sub></td>
-<td align="right"><b>2,332</b></td>
-<td align="right">1,679</td>
-<td align="right">329</td>
-<td align="right">32</td>
-<td align="right">207</td>
+<td><a href="https://github.com/pjdurden"><img src="https://avatars.githubusercontent.com/u/48603194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjdurden"><b>Prajjwal Chittori</b></a><br><sub>&#64;pjdurden · 152 followers</sub></td>
+<td align="right"><b>2,468</b></td>
+<td align="right">1,703</td>
+<td align="right">353</td>
+<td align="right">58</td>
+<td align="right">259</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yannickrocks"><img src="https://avatars.githubusercontent.com/u/3679671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yannickrocks"><b>Yannick Mermet</b></a><br><sub>&#64;yannickrocks · 3 followers</sub></td>
-<td align="right"><b>1,424</b></td>
-<td align="right">1,309</td>
-<td align="right">99</td>
+<td align="right"><b>1,349</b></td>
+<td align="right">1,213</td>
+<td align="right">109</td>
 <td align="right">1</td>
-<td align="right">11</td>
+<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/dcimring"><img src="https://avatars.githubusercontent.com/u/3776891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcimring"><b>Daniel</b></a><br><sub>&#64;dcimring · 15 followers</sub></td>
-<td align="right"><b>1,145</b></td>
-<td align="right">1,104</td>
+<td align="right"><b>1,141</b></td>
+<td align="right">1,101</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -63,17 +63,17 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/0xpanicError"><img src="https://avatars.githubusercontent.com/u/107622640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xpanicError"><b>Yash Saraswat</b></a><br><sub>&#64;0xpanicError · 86 followers</sub></td>
-<td align="right"><b>744</b></td>
-<td align="right">620</td>
-<td align="right">81</td>
-<td align="right">40</td>
+<td align="right"><b>751</b></td>
+<td align="right">618</td>
+<td align="right">88</td>
+<td align="right">42</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/RaisinBread42"><img src="https://avatars.githubusercontent.com/u/16444113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaisinBread42"><b>Shannon Williams</b></a><br><sub>&#64;RaisinBread42 · 2 followers</sub></td>
-<td align="right"><b>647</b></td>
-<td align="right">322</td>
+<td align="right"><b>632</b></td>
+<td align="right">308</td>
 <td align="right">160</td>
 <td align="right">0</td>
 <td align="right">155</td>
@@ -827,10 +827,10 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **410** | #4 |
-| 🥈 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **329** | #1 |
+| 🥈 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **353** | #1 |
 | 🥉 | [Shannon Williams](https://github.com/RaisinBread42) <sub>&#64;RaisinBread42</sub> | **160** | #6 |
-| 4 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **99** | #2 |
-| 5 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **81** | #5 |
+| 4 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **109** | #2 |
+| 5 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **88** | #5 |
 | 6 | [Mohit Talniya](https://github.com/SuperMohit) <sub>&#64;SuperMohit</sub> | **70** | #17 |
 | 7 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **56** | #7 |
 | 8 | [Nery](https://github.com/renannery) <sub>&#64;renannery</sub> | **34** | #10 |
@@ -845,9 +845,9 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **169** | #4 |
-| 🥈 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **48** | #7 |
-| 🥉 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **40** | #5 |
-| 4 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **32** | #1 |
+| 🥈 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **58** | #1 |
+| 🥉 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **48** | #7 |
+| 4 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **42** | #5 |
 | 5 | [André Ogle](https://github.com/andreogle) <sub>&#64;andreogle</sub> | **10** | #11 |
 | 6 | [Paras Jain](https://github.com/shinchann221) <sub>&#64;shinchann221</sub> | **8** | #31 |
 | 7 | [Damola Olutoke](https://github.com/Adedamola18) <sub>&#64;Adedamola18</sub> | **3** | #12 |
@@ -862,12 +862,12 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **207** | #1 |
+| 🥇 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **259** | #1 |
 | 🥈 | [Shannon Williams](https://github.com/RaisinBread42) <sub>&#64;RaisinBread42</sub> | **155** | #6 |
 | 🥉 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **88** | #4 |
 | 4 | [suhanovs](https://github.com/suhanovs) <sub>&#64;suhanovs</sub> | **23** | #35 |
-| 5 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **12** | #19 |
-| 6 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **11** | #2 |
+| 5 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **22** | #2 |
+| 6 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **12** | #19 |
 | 7 | [Kryptonian](https://github.com/0xKryptonian) <sub>&#64;0xKryptonian</sub> | **10** | #15 |
 | 8 | [James Tarr](https://github.com/tarrific) <sub>&#64;tarrific</sub> | **8** | #48 |
 | 9 | [Adam Masters](https://github.com/AdamMasters) <sub>&#64;AdamMasters</sub> | **6** | #33 |

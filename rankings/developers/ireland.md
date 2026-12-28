@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/rjrodger"><img src="https://avatars.githubusercontent.com/u/138608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rjrodger"><b>Richard Rodger</b></a><br><sub>&#64;rjrodger</sub></td>
-<td align="right"><b>555</b></td>
+<td align="right"><b>556</b></td>
 <td align="right">136</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/abdelazeem201"><img src="https://avatars.githubusercontent.com/u/58098260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelazeem201"><b>Ahmed Abdelazeem</b></a><br><sub>&#64;abdelazeem201</sub></td>
 <td align="right"><b>506</b></td>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><sub>Dublin, Ireland.</sub></td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/enty8080"><img src="https://avatars.githubusercontent.com/u/54115104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enty8080"><b>Ivan Nikolskiy</b></a><br><sub>&#64;enty8080</sub></td>
-<td align="right"><b>499</b></td>
+<td align="right"><b>498</b></td>
 <td align="right">39</td>
 <td><sub>Ireland, Carlow</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/hmikihth"><img src="https://avatars.githubusercontent.com/u/79752640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmikihth"><b>Miklos Horvath</b></a><br><sub>&#64;hmikihth</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">243</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/Umutplvn"><img src="https://avatars.githubusercontent.com/u/120283584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Umutplvn"><b>Umut</b></a><br><sub>&#64;Umutplvn</sub></td>
-<td align="right"><b>460</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">79</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/i1idan"><img src="https://avatars.githubusercontent.com/u/61593022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i1idan"><b>Maryam Saeedi</b></a><br><sub>&#64;i1idan</sub></td>
-<td align="right"><b>454</b></td>
+<td align="right"><b>453</b></td>
 <td align="right">86</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -486,16 +486,16 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
-<td align="right"><b>422</b></td>
-<td align="right">57</td>
+<td><a href="https://github.com/goenning"><img src="https://avatars.githubusercontent.com/u/94755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goenning"><b>Guilherme Oenning</b></a><br><sub>&#64;goenning</sub></td>
+<td align="right"><b>421</b></td>
+<td align="right">182</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/goenning"><img src="https://avatars.githubusercontent.com/u/94755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goenning"><b>Guilherme Oenning</b></a><br><sub>&#64;goenning</sub></td>
+<td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
 <td align="right"><b>421</b></td>
-<td align="right">182</td>
+<td align="right">57</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

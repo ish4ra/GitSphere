@@ -1023,7 +1023,7 @@
 | 187 | [Radman Bayatzadeh](https://github.com/RadmanBZ) <sub>&#64;RadmanBZ</sub> | **150** | 144 | 0 | 0 | 0 |
 | 188 | [Ekramy Kholosy](https://github.com/ekramykh) <sub>&#64;ekramykh</sub> | **150** | 110 | 36 | 0 | 0 |
 | 189 | [Ashwanth Udayakumar](https://github.com/AshwanthUdayakumar) <sub>&#64;AshwanthUdayakumar</sub> | **150** | 78 | 0 | 0 | 0 |
-| 190 | [Sharoouq Al-Badi](https://github.com/Sharouq2512) <sub>&#64;Sharouq2512</sub> | **148** | 121 | 0 | 0 | 0 |
+| 190 | [Sharoouq Al-Badi](https://github.com/Sharouq2512) <sub>&#64;Sharouq2512</sub> | **149** | 123 | 0 | 0 | 0 |
 | 191 | [Soufiane Arbib](https://github.com/ArbibSoufiane) <sub>&#64;ArbibSoufiane</sub> | **147** | 143 | 0 | 0 | 0 |
 | 192 | [Mayank Sanghi](https://github.com/mdsanghi) <sub>&#64;mdsanghi</sub> | **145** | 111 | 27 | 0 | 0 |
 | 193 | [Hamda Essa Alblushi](https://github.com/hamda-alblushi) <sub>&#64;hamda-alblushi</sub> | **142** | 113 | 16 | 0 | 11 |
@@ -1802,7 +1802,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,382 of 1,426 discovered developers (44 awaiting measurement).
+- **Measured:** 1,384 of 1,424 discovered developers (40 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 22 Dec 2026.

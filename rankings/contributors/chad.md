@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>152</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>152</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/adoumouangnamouemmanuel"><img src="https://avatars.githubusercontent.com/u/125479958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adoumouangnamouemmanuel"><b>Emmanuel Adoum</b></a><br><sub>&#64;adoumouangnamouemmanuel · 28 followers</sub></td>
-<td align="right"><b>2,156</b></td>
-<td align="right">2,081</td>
+<td align="right"><b>2,154</b></td>
+<td align="right">2,079</td>
 <td align="right">16</td>
 <td align="right">1</td>
 <td align="right">42</td>
@@ -45,17 +45,17 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/yayayou47"><img src="https://avatars.githubusercontent.com/u/251191616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yayayou47"><b>Yaya Youssouf Yaya</b></a><br><sub>&#64;yayayou47 · 1 followers</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">345</td>
+<td align="right"><b>359</b></td>
+<td align="right">350</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Sanusihassan"><img src="https://avatars.githubusercontent.com/u/60857931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanusihassan"><b>Sanusi Hassan</b></a><br><sub>&#64;Sanusihassan · 6 followers</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">291</td>
+<td><a href="https://github.com/TomkerDev"><img src="https://avatars.githubusercontent.com/u/168757921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomkerDev"><b>TOMTE Hassane</b></a><br><sub>&#64;TomkerDev · 3 followers</sub></td>
+<td align="right"><b>259</b></td>
+<td align="right">241</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -63,17 +63,17 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/hamidbong"><img src="https://avatars.githubusercontent.com/u/117206678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamidbong"><b>Hamid Bong Brahim</b></a><br><sub>&#64;hamidbong · 1 followers</sub></td>
-<td align="right"><b>269</b></td>
-<td align="right">262</td>
+<td align="right"><b>251</b></td>
+<td align="right">245</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/TomkerDev"><img src="https://avatars.githubusercontent.com/u/168757921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomkerDev"><b>TOMTE Hassane</b></a><br><sub>&#64;TomkerDev · 3 followers</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">241</td>
+<td><a href="https://github.com/Sanusihassan"><img src="https://avatars.githubusercontent.com/u/60857931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanusihassan"><b>Sanusi Hassan</b></a><br><sub>&#64;Sanusihassan · 6 followers</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">235</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

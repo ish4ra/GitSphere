@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/prabinpanta0"><img src="https://avatars.githubusercontent.com/u/87630026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prabinpanta0"><b>Prabin Panta</b></a><br><sub>&#64;prabinpanta0</sub></td>
-<td align="right"><b>557</b></td>
+<td align="right"><b>554</b></td>
 <td align="right">62</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/prabhashj07"><img src="https://avatars.githubusercontent.com/u/76786287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prabhashj07"><b>Prabhash Kumar Jha</b></a><br><sub>&#64;prabhashj07</sub></td>
-<td align="right"><b>547</b></td>
+<td align="right"><b>546</b></td>
 <td align="right">51</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/erluxman"><img src="https://avatars.githubusercontent.com/u/6260014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erluxman"><b>Laxman Bhattarai</b></a><br><sub>&#64;erluxman</sub></td>
 <td align="right"><b>265</b></td>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><sub>Kathmandu Nepal</sub></td>
 </tr>
 <tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

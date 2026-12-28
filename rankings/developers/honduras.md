@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 902</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 904</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/RoyGeova07"><img src="https://avatars.githubusercontent.com/u/169411859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoyGeova07"><b>Roy Umaña</b></a><br><sub>&#64;RoyGeova07</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
@@ -1157,13 +1157,13 @@
 | 507 | [David Porcel](https://github.com/d-porcel) <sub>&#64;d-porcel</sub> | **5** | 16 | <sub>Tegucigalpa, Honduras</sub> |
 | 508 | [Ariel Palma](https://github.com/EliteArmy) <sub>&#64;EliteArmy</sub> | **5** | 16 | <sub>Honduras</sub> |
 | 509 | [Sarah Handal](https://github.com/Seri-han) <sub>&#64;Seri-han</sub> | **5** | 15 | <sub>Honduras</sub> |
-| 510 | [Kristopher López](https://github.com/Equinox984) <sub>&#64;Equinox984</sub> | **5** | 14 | <sub>Honduras</sub> |
-| 511 | [Josue Daniel Euceda](https://github.com/eucedajosue) <sub>&#64;eucedajosue</sub> | **5** | 14 | <sub>Honduras</sub> |
-| 512 | [José Di Gregorio](https://github.com/JDiGregorio) <sub>&#64;JDiGregorio</sub> | **5** | 14 | <sub>La Ceiba, Honduras</sub> |
-| 513 | [lionkanzen](https://github.com/lionkanzen) <sub>&#64;lionkanzen</sub> | **5** | 13 | <sub>Honduras</sub> |
-| 514 | [Tulio Tercero AKA NerdyPunkDev](https://github.com/nerdypunk) <sub>&#64;nerdypunk</sub> | **5** | 13 | <sub>Tegucigalpa, Honduras</sub> |
-| 515 | [Oscar Mejia](https://github.com/StrScr) <sub>&#64;StrScr</sub> | **5** | 13 | <sub>Honduras</sub> |
-| 516 | [Roque Castillo](https://github.com/chryosun) <sub>&#64;chryosun</sub> | **5** | 12 | <sub>Honduras</sub> |
+| 510 | [Josue Daniel Euceda](https://github.com/eucedajosue) <sub>&#64;eucedajosue</sub> | **5** | 14 | <sub>Honduras</sub> |
+| 511 | [José Di Gregorio](https://github.com/JDiGregorio) <sub>&#64;JDiGregorio</sub> | **5** | 14 | <sub>La Ceiba, Honduras</sub> |
+| 512 | [lionkanzen](https://github.com/lionkanzen) <sub>&#64;lionkanzen</sub> | **5** | 13 | <sub>Honduras</sub> |
+| 513 | [Tulio Tercero AKA NerdyPunkDev](https://github.com/nerdypunk) <sub>&#64;nerdypunk</sub> | **5** | 13 | <sub>Tegucigalpa, Honduras</sub> |
+| 514 | [Oscar Mejia](https://github.com/StrScr) <sub>&#64;StrScr</sub> | **5** | 13 | <sub>Honduras</sub> |
+| 515 | [Roque Castillo](https://github.com/chryosun) <sub>&#64;chryosun</sub> | **5** | 12 | <sub>Honduras</sub> |
+| 516 | [Kristopher López](https://github.com/Equinox984) <sub>&#64;Equinox984</sub> | **5** | 12 | <sub>Honduras</sub> |
 | 517 | [Maynor Aguilera](https://github.com/maguilera4323) <sub>&#64;maguilera4323</sub> | **5** | 12 | <sub>Honduras</sub> |
 | 518 | [María Jhosé García Munguía](https://github.com/marygmunguia) <sub>&#64;marygmunguia</sub> | **5** | 12 | <sub>Honduras</sub> |
 | 519 | [Alejandra León](https://github.com/alecorleonis) <sub>&#64;alecorleonis</sub> | **5** | 11 | <sub>Honduras</sub> |

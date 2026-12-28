@@ -157,16 +157,16 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/xiaden"><img src="https://avatars.githubusercontent.com/u/3605480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaden"><b>Lucian Hardy</b></a><br><sub>&#64;xiaden</sub></td>
+<td><a href="https://github.com/nshoemake"><img src="https://avatars.githubusercontent.com/u/90182862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nshoemake"><b>Nick Shoemake</b></a><br><sub>&#64;nshoemake</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">22</td>
+<td align="right">7</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/nshoemake"><img src="https://avatars.githubusercontent.com/u/90182862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nshoemake"><b>Nick Shoemake</b></a><br><sub>&#64;nshoemake</sub></td>
+<td><a href="https://github.com/xiaden"><img src="https://avatars.githubusercontent.com/u/3605480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaden"><b>Lucian Hardy</b></a><br><sub>&#64;xiaden</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>

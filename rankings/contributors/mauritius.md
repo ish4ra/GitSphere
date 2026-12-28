@@ -683,15 +683,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/astroseger"><img src="https://avatars.githubusercontent.com/u/3442052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astroseger"><b>Sergey Rodionov</b></a><br><sub>&#64;astroseger · 27 followers</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">202</td>
+<td align="right">26</td>
+<td align="right">1</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/rc0j"><img src="https://avatars.githubusercontent.com/u/30076491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc0j"><b>Raif COONJAH</b></a><br><sub>&#64;rc0j · 20 followers</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">216</td>
-<td align="right">11</td>
+<td align="right"><b>230</b></td>
+<td align="right">214</td>
+<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/mervinhemaraju"><img src="https://avatars.githubusercontent.com/u/115166315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mervinhemaraju"><b>Mervin Hemaraju</b></a><br><sub>&#64;mervinhemaraju · 1 followers</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">199</td>
@@ -700,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/djamseed"><img src="https://avatars.githubusercontent.com/u/678377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djamseed"><b>Djamseed Khodabocus</b></a><br><sub>&#64;djamseed · 5 followers</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">223</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/netsiteweaver"><img src="https://avatars.githubusercontent.com/u/19675977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netsiteweaver"><b>Reeaz Ramoly</b></a><br><sub>&#64;netsiteweaver · 0 followers</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">216</td>
@@ -718,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/previnus"><img src="https://avatars.githubusercontent.com/u/34059717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/previnus"><b>Previn K Appadu</b></a><br><sub>&#64;previnus · 0 followers</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">204</td>
@@ -727,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/cbillowes"><img src="https://avatars.githubusercontent.com/u/4352871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbillowes"><b>Clarice Bouwer</b></a><br><sub>&#64;cbillowes · 63 followers</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">220</td>
@@ -736,22 +745,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/isalotra"><img src="https://avatars.githubusercontent.com/u/69400143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isalotra"><b>Isalotra RAKOTONIAINA</b></a><br><sub>&#64;isalotra · 6 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">216</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/astroseger"><img src="https://avatars.githubusercontent.com/u/3442052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astroseger"><b>Sergey Rodionov</b></a><br><sub>&#64;astroseger · 27 followers</sub></td>
-<td align="right"><b>213</b></td>
-<td align="right">185</td>
-<td align="right">20</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">82</td>

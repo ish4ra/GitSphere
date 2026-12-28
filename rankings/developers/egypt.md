@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/amElnagdy"><img src="https://avatars.githubusercontent.com/u/7650147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amElnagdy"><b>Ahmed Nagdy</b></a><br><sub>&#64;amElnagdy</sub></td>
-<td align="right"><b>1,405</b></td>
+<td align="right"><b>1,407</b></td>
 <td align="right">31</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/Abdo-Mohammed-10"><img src="https://avatars.githubusercontent.com/u/125462586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdo-Mohammed-10"><b>Abdulrahman Mohammed</b></a><br><sub>&#64;Abdo-Mohammed-10</sub></td>
-<td align="right"><b>522</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">31</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/SoftEng-Islam"><img src="https://avatars.githubusercontent.com/u/142545372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoftEng-Islam"><b>Islam Ahmed</b></a><br><sub>&#64;SoftEng-Islam</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>486</b></td>
 <td align="right">84</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/imohamedsayed"><img src="https://avatars.githubusercontent.com/u/77249736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imohamedsayed"><b>Mohamed Sayed</b></a><br><sub>&#64;imohamedsayed</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">71</td>
 <td><sub>Assiut, Assiut, Egypt</sub></td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/malak-sisar"><img src="https://avatars.githubusercontent.com/u/213843759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malak-sisar"><b>malak abu al roos 🇵🇸</b></a><br><sub>&#64;malak-sisar</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>440</b></td>
 <td align="right">7</td>
 <td><sub>Gaza ,PalestineI currently live in Cairo, Egypt</sub></td>
 </tr>
@@ -1655,7 +1655,7 @@
 | 997 | [Ahmed Barakat](https://github.com/ahmedbarakat2007) <sub>&#64;ahmedbarakat2007</sub> | **78** | 41 | <sub>Egypt</sub> |
 | 998 | [Ahmed Adel](https://github.com/Deffo0) <sub>&#64;Deffo0</sub> | **78** | 40 | <sub>Alexandria, Egypt</sub> |
 | 999 | [MohamedSameh](https://github.com/MohamedSamehMohamed) <sub>&#64;MohamedSamehMohamed</sub> | **78** | 37 | <sub>Egypt - Menofia</sub> |
-| 1000 | [Sherif Azb](https://github.com/SherifAzb) <sub>&#64;SherifAzb</sub> | **78** | 29 | <sub>Egypt</sub> |
+| 1000 | [Waleed El-Badry](https://github.com/wbadry) <sub>&#64;wbadry</sub> | **78** | 28 | <sub>Egypt</sub> |
 
 </details>
 
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -143,19 +143,19 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/sultonzoda2011"><img src="https://avatars.githubusercontent.com/u/217959061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sultonzoda2011"><b>Sultonzoda Abdulloh</b></a><br><sub>&#64;sultonzoda2011 · 8 followers</sub></td>
-<td align="right"><b>1,069</b></td>
-<td align="right">887</td>
-<td align="right">180</td>
+<td><a href="https://github.com/NazirovJr"><img src="https://avatars.githubusercontent.com/u/69512372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazirovJr"><b>Nazirov Ilhomjon</b></a><br><sub>&#64;NazirovJr · 13 followers</sub></td>
+<td align="right"><b>1,067</b></td>
+<td align="right">993</td>
+<td align="right">62</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/NazirovJr"><img src="https://avatars.githubusercontent.com/u/69512372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazirovJr"><b>Nazirov Ilhomjon</b></a><br><sub>&#64;NazirovJr · 13 followers</sub></td>
-<td align="right"><b>1,067</b></td>
-<td align="right">993</td>
-<td align="right">62</td>
+<td><a href="https://github.com/sultonzoda2011"><img src="https://avatars.githubusercontent.com/u/217959061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sultonzoda2011"><b>Sultonzoda Abdulloh</b></a><br><sub>&#64;sultonzoda2011 · 8 followers</sub></td>
+<td align="right"><b>1,059</b></td>
+<td align="right">854</td>
+<td align="right">203</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -206,6 +206,15 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/UMARJO9"><img src="https://avatars.githubusercontent.com/u/147089850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UMARJO9"><b>Умарджон Нурмадов</b></a><br><sub>&#64;UMARJO9 · 15 followers</sub></td>
+<td align="right"><b>840</b></td>
+<td align="right">821</td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/podshoevbunyod16-sketch"><img src="https://avatars.githubusercontent.com/u/229948984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/podshoevbunyod16-sketch"><b>Bunyod</b></a><br><sub>&#64;podshoevbunyod16-sketch · 1 followers</sub></td>
 <td align="right"><b>808</b></td>
 <td align="right">733</td>
@@ -214,20 +223,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/komilovsg"><img src="https://avatars.githubusercontent.com/u/130964745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/komilovsg"><b>Shakhron Komilov</b></a><br><sub>&#64;komilovsg · 12 followers</sub></td>
 <td align="right"><b>805</b></td>
 <td align="right">653</td>
 <td align="right">109</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/UMARJO9"><img src="https://avatars.githubusercontent.com/u/147089850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UMARJO9"><b>Умарджон Нурмадов</b></a><br><sub>&#64;UMARJO9 · 15 followers</sub></td>
-<td align="right"><b>775</b></td>
-<td align="right">757</td>
-<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1562,8 +1562,8 @@
 | 5 | [Nick](https://github.com/horexdev) <sub>&#64;horexdev</sub> | **368** | #6 |
 | 6 | [Bakhtovar Gulomov](https://github.com/GulomovCreative) <sub>&#64;GulomovCreative</sub> | **288** | #13 |
 | 7 | [KOMIL MUMINOV](https://github.com/Komil-Muminov) <sub>&#64;Komil-Muminov</sub> | **269** | #12 |
-| 8 | [Bunyod Lutfulloev](https://github.com/bunyodl) <sub>&#64;bunyodl</sub> | **189** | #9 |
-| 9 | [Sultonzoda Abdulloh](https://github.com/sultonzoda2011) <sub>&#64;sultonzoda2011</sub> | **180** | #14 |
+| 8 | [Sultonzoda Abdulloh](https://github.com/sultonzoda2011) <sub>&#64;sultonzoda2011</sub> | **203** | #15 |
+| 9 | [Bunyod Lutfulloev](https://github.com/bunyodl) <sub>&#64;bunyodl</sub> | **189** | #9 |
 | 10 | [Ismoil Vakhidov](https://github.com/ismoil77) <sub>&#64;ismoil77</sub> | **171** | #25 |
 
 </details>

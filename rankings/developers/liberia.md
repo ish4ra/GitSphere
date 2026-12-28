@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/ryanmsartor"><img src="https://avatars.githubusercontent.com/u/89538678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryanmsartor"><b>Ryan Sartor</b></a><br><sub>&#64;ryanmsartor</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">38</td>
+<td align="right">42</td>
 <td><sub>SE Louisiana</sub></td>
 </tr>
 <tr>

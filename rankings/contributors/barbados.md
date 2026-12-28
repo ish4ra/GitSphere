@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 376</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 139</sub> |
+| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 376</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 144</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>139</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
@@ -927,52 +927,57 @@
 </tbody>
 </table>
 
-### Ranks 101–139
+### Ranks 101–144
 
 <details>
-<summary><b>Ranks 101–139</b></summary>
+<summary><b>Ranks 101–144</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [0xKeNroM](https://github.com/Bajankenrom) <sub>&#64;Bajankenrom</sub> | **4** | 0 | 0 | 0 | 0 |
-| 102 | [Sl0hly](https://github.com/Sl0hly) <sub>&#64;Sl0hly</sub> | **4** | 0 | 0 | 0 | 0 |
-| 103 | [FishingNet](https://github.com/kaku2015) <sub>&#64;kaku2015</sub> | **3** | 3 | 0 | 0 | 0 |
-| 104 | [Rich Prosper](https://github.com/RichProsper) <sub>&#64;RichProsper</sub> | **3** | 3 | 0 | 0 | 0 |
-| 105 | [Amelia](https://github.com/amelia188) <sub>&#64;amelia188</sub> | **2** | 2 | 0 | 0 | 0 |
-| 106 | [Kimberly Adams](https://github.com/0xkimberly) <sub>&#64;0xkimberly</sub> | **2** | 1 | 0 | 0 | 0 |
-| 107 | [DariusThorpe](https://github.com/DariusThorpe) <sub>&#64;DariusThorpe</sub> | **2** | 1 | 0 | 0 | 0 |
-| 108 | [Floyd](https://github.com/ptcoach) <sub>&#64;ptcoach</sub> | **2** | 1 | 0 | 0 | 0 |
-| 109 | [Jonathan Clarke](https://github.com/jnthnclrk) <sub>&#64;jnthnclrk</sub> | **2** | 0 | 0 | 0 | 2 |
-| 110 | [Liliana](https://github.com/kFurukawa068) <sub>&#64;kFurukawa068</sub> | **2** | 0 | 0 | 0 | 0 |
-| 111 | [Jaidon Nelson](https://github.com/codencereal) <sub>&#64;codencereal</sub> | **1** | 1 | 0 | 0 | 0 |
-| 112 | [Kyle Roach](https://github.com/iRoachie) <sub>&#64;iRoachie</sub> | **1** | 0 | 0 | 0 | 1 |
-| 113 | [kitjishayne](https://github.com/sguz3m4n) <sub>&#64;sguz3m4n</sub> | **1** | 0 | 0 | 0 | 0 |
-| 114 | [Javon Webster](https://github.com/javonwebster) <sub>&#64;javonwebster</sub> | **1** | 0 | 0 | 0 | 0 |
-| 115 | [gingingin100](https://github.com/gingingin100) <sub>&#64;gingingin100</sub> | **1** | 0 | 0 | 0 | 1 |
-| 116 | [Rachaun Holland](https://github.com/RachaunH) <sub>&#64;RachaunH</sub> | **1** | 0 | 0 | 0 | 0 |
-| 117 | [Donald Adib](https://github.com/adib01715) <sub>&#64;adib01715</sub> | **1** | 0 | 0 | 0 | 0 |
-| 118 | [Alyssa Olivia L Jordan](https://github.com/alyssaolivia) <sub>&#64;alyssaolivia</sub> | **1** | 0 | 0 | 0 | 0 |
-| 119 | [Dale Edwards](https://github.com/DLEGolf) <sub>&#64;DLEGolf</sub> | **1** | 0 | 0 | 0 | 0 |
-| 120 | [Malaquias Mandiocão](https://github.com/malaquiasmandiocao69) <sub>&#64;malaquiasmandiocao69</sub> | **1** | 0 | 0 | 0 | 0 |
-| 121 | [Adrian T](https://github.com/bamboofloat-spec) <sub>&#64;bamboofloat-spec</sub> | **1** | 0 | 0 | 0 | 0 |
-| 122 | [Ange](https://github.com/BARADONTSTOP) <sub>&#64;BARADONTSTOP</sub> | **1** | 0 | 0 | 0 | 0 |
-| 123 | [BimOSCreator](https://github.com/Bim-OS) <sub>&#64;Bim-OS</sub> | **1** | 0 | 0 | 0 | 0 |
-| 124 | [J Malcolm Patrick](https://github.com/cruisin1) <sub>&#64;cruisin1</sub> | **1** | 0 | 0 | 0 | 1 |
-| 125 | [Dainia](https://github.com/daynajames288-cell) <sub>&#64;daynajames288-cell</sub> | **1** | 0 | 0 | 0 | 0 |
-| 126 | [Drive Barbados](https://github.com/drivebarbados85) <sub>&#64;drivebarbados85</sub> | **1** | 0 | 0 | 0 | 0 |
-| 127 | [Fallon](https://github.com/fallonbest) <sub>&#64;fallonbest</sub> | **1** | 0 | 0 | 0 | 0 |
-| 128 | [Gwinn James](https://github.com/gwinnjames) <sub>&#64;gwinnjames</sub> | **1** | 0 | 0 | 0 | 0 |
-| 129 | [IanB](https://github.com/ianb-advisor) <sub>&#64;ianb-advisor</sub> | **1** | 0 | 0 | 0 | 0 |
-| 130 | [iTee Webee](https://github.com/iteewebee) <sub>&#64;iteewebee</sub> | **1** | 0 | 0 | 0 | 0 |
-| 131 | [Justin](https://github.com/JayyWong4x) <sub>&#64;JayyWong4x</sub> | **1** | 0 | 0 | 0 | 0 |
-| 132 | [Jeremy Stephen](https://github.com/jeremystephen) <sub>&#64;jeremystephen</sub> | **1** | 0 | 0 | 0 | 0 |
-| 133 | [Karl Goddard](https://github.com/Karlculations) <sub>&#64;Karlculations</sub> | **1** | 0 | 0 | 0 | 0 |
-| 134 | [Lil Blinga](https://github.com/lil-blinga13) <sub>&#64;lil-blinga13</sub> | **1** | 0 | 0 | 0 | 0 |
-| 135 | [Mario Parris](https://github.com/marioparris-qless) <sub>&#64;marioparris-qless</sub> | **1** | 0 | 0 | 0 | 0 |
-| 136 | [Quennel Greaves](https://github.com/qology-dotbb) <sub>&#64;qology-dotbb</sub> | **1** | 0 | 0 | 0 | 0 |
-| 137 | [Sachin Ellcock](https://github.com/Rj246) <sub>&#64;Rj246</sub> | **1** | 0 | 0 | 0 | 0 |
-| 138 | [Rodwell](https://github.com/Roddie45) <sub>&#64;Roddie45</sub> | **1** | 0 | 0 | 0 | 0 |
-| 139 | [Rhea Simmons](https://github.com/SheWhoTroubleshoots) <sub>&#64;SheWhoTroubleshoots</sub> | **1** | 0 | 0 | 0 | 0 |
+| 101 | [Stevan Antrobus](https://github.com/joshantro-max) <sub>&#64;joshantro-max</sub> | **4** | 2 | 0 | 0 | 0 |
+| 102 | [0xKeNroM](https://github.com/Bajankenrom) <sub>&#64;Bajankenrom</sub> | **4** | 0 | 0 | 0 | 0 |
+| 103 | [Sl0hly](https://github.com/Sl0hly) <sub>&#64;Sl0hly</sub> | **4** | 0 | 0 | 0 | 0 |
+| 104 | [FishingNet](https://github.com/kaku2015) <sub>&#64;kaku2015</sub> | **3** | 3 | 0 | 0 | 0 |
+| 105 | [Rich Prosper](https://github.com/RichProsper) <sub>&#64;RichProsper</sub> | **3** | 3 | 0 | 0 | 0 |
+| 106 | [Ian Wade](https://github.com/dracanima) <sub>&#64;dracanima</sub> | **3** | 2 | 0 | 0 | 0 |
+| 107 | [Amelia](https://github.com/amelia188) <sub>&#64;amelia188</sub> | **2** | 2 | 0 | 0 | 0 |
+| 108 | [Kimberly Adams](https://github.com/0xkimberly) <sub>&#64;0xkimberly</sub> | **2** | 1 | 0 | 0 | 0 |
+| 109 | [DariusThorpe](https://github.com/DariusThorpe) <sub>&#64;DariusThorpe</sub> | **2** | 1 | 0 | 0 | 0 |
+| 110 | [Floyd](https://github.com/ptcoach) <sub>&#64;ptcoach</sub> | **2** | 1 | 0 | 0 | 0 |
+| 111 | [Jonathan Clarke](https://github.com/jnthnclrk) <sub>&#64;jnthnclrk</sub> | **2** | 0 | 0 | 0 | 2 |
+| 112 | [CRRCSim](https://github.com/crrcsim) <sub>&#64;crrcsim</sub> | **2** | 0 | 0 | 0 | 0 |
+| 113 | [Liliana](https://github.com/kFurukawa068) <sub>&#64;kFurukawa068</sub> | **2** | 0 | 0 | 0 | 0 |
+| 114 | [Jaidon Nelson](https://github.com/codencereal) <sub>&#64;codencereal</sub> | **1** | 1 | 0 | 0 | 0 |
+| 115 | [Kyle Roach](https://github.com/iRoachie) <sub>&#64;iRoachie</sub> | **1** | 0 | 0 | 0 | 1 |
+| 116 | [kitjishayne](https://github.com/sguz3m4n) <sub>&#64;sguz3m4n</sub> | **1** | 0 | 0 | 0 | 0 |
+| 117 | [Javon Webster](https://github.com/javonwebster) <sub>&#64;javonwebster</sub> | **1** | 0 | 0 | 0 | 0 |
+| 118 | [gingingin100](https://github.com/gingingin100) <sub>&#64;gingingin100</sub> | **1** | 0 | 0 | 0 | 1 |
+| 119 | [Rachaun Holland](https://github.com/RachaunH) <sub>&#64;RachaunH</sub> | **1** | 0 | 0 | 0 | 0 |
+| 120 | [Donald Adib](https://github.com/adib01715) <sub>&#64;adib01715</sub> | **1** | 0 | 0 | 0 | 0 |
+| 121 | [Alyssa Olivia L Jordan](https://github.com/alyssaolivia) <sub>&#64;alyssaolivia</sub> | **1** | 0 | 0 | 0 | 0 |
+| 122 | [Dale Edwards](https://github.com/DLEGolf) <sub>&#64;DLEGolf</sub> | **1** | 0 | 0 | 0 | 0 |
+| 123 | [Malaquias Mandiocão](https://github.com/malaquiasmandiocao69) <sub>&#64;malaquiasmandiocao69</sub> | **1** | 0 | 0 | 0 | 0 |
+| 124 | [Adrian T](https://github.com/bamboofloat-spec) <sub>&#64;bamboofloat-spec</sub> | **1** | 0 | 0 | 0 | 0 |
+| 125 | [Ange](https://github.com/BARADONTSTOP) <sub>&#64;BARADONTSTOP</sub> | **1** | 0 | 0 | 0 | 0 |
+| 126 | [BimOSCreator](https://github.com/Bim-OS) <sub>&#64;Bim-OS</sub> | **1** | 0 | 0 | 0 | 0 |
+| 127 | [Caleb](https://github.com/Caleb-Pellucidit) <sub>&#64;Caleb-Pellucidit</sub> | **1** | 0 | 0 | 0 | 0 |
+| 128 | [J Malcolm Patrick](https://github.com/cruisin1) <sub>&#64;cruisin1</sub> | **1** | 0 | 0 | 0 | 1 |
+| 129 | [Dainia](https://github.com/daynajames288-cell) <sub>&#64;daynajames288-cell</sub> | **1** | 0 | 0 | 0 | 0 |
+| 130 | [Drive Barbados](https://github.com/drivebarbados85) <sub>&#64;drivebarbados85</sub> | **1** | 0 | 0 | 0 | 0 |
+| 131 | [Fallon](https://github.com/fallonbest) <sub>&#64;fallonbest</sub> | **1** | 0 | 0 | 0 | 0 |
+| 132 | [Gwinn James](https://github.com/gwinnjames) <sub>&#64;gwinnjames</sub> | **1** | 0 | 0 | 0 | 0 |
+| 133 | [IanB](https://github.com/ianb-advisor) <sub>&#64;ianb-advisor</sub> | **1** | 0 | 0 | 0 | 0 |
+| 134 | [iTee Webee](https://github.com/iteewebee) <sub>&#64;iteewebee</sub> | **1** | 0 | 0 | 0 | 0 |
+| 135 | [Justin](https://github.com/JayyWong4x) <sub>&#64;JayyWong4x</sub> | **1** | 0 | 0 | 0 | 0 |
+| 136 | [Jeremy Stephen](https://github.com/jeremystephen) <sub>&#64;jeremystephen</sub> | **1** | 0 | 0 | 0 | 0 |
+| 137 | [Karl Goddard](https://github.com/Karlculations) <sub>&#64;Karlculations</sub> | **1** | 0 | 0 | 0 | 0 |
+| 138 | [Lil Blinga](https://github.com/lil-blinga13) <sub>&#64;lil-blinga13</sub> | **1** | 0 | 0 | 0 | 0 |
+| 139 | [Mario Parris](https://github.com/marioparris-qless) <sub>&#64;marioparris-qless</sub> | **1** | 0 | 0 | 0 | 0 |
+| 140 | [Mark Goodridge](https://github.com/mgdridge) <sub>&#64;mgdridge</sub> | **1** | 0 | 0 | 0 | 0 |
+| 141 | [Quennel Greaves](https://github.com/qology-dotbb) <sub>&#64;qology-dotbb</sub> | **1** | 0 | 0 | 0 | 0 |
+| 142 | [Sachin Ellcock](https://github.com/Rj246) <sub>&#64;Rj246</sub> | **1** | 0 | 0 | 0 | 0 |
+| 143 | [Rodwell](https://github.com/Roddie45) <sub>&#64;Roddie45</sub> | **1** | 0 | 0 | 0 | 0 |
+| 144 | [Rhea Simmons](https://github.com/SheWhoTroubleshoots) <sub>&#64;SheWhoTroubleshoots</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1036,7 +1041,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 369 of 376 discovered developers (7 awaiting measurement).
+- **Measured:** 374 of 376 discovered developers (2 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

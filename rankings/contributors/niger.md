@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,19 +27,19 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Yacine-ai-tech"><img src="https://avatars.githubusercontent.com/u/146183381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yacine-ai-tech"><b>Seybou Siddo Yacine</b></a><br><sub>&#64;Yacine-ai-tech · 5 followers</sub></td>
-<td align="right"><b>7,051</b></td>
-<td align="right">6,188</td>
-<td align="right">498</td>
+<td align="right"><b>7,073</b></td>
+<td align="right">6,206</td>
+<td align="right">502</td>
 <td align="right">41</td>
 <td align="right">288</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akaletekoffilevis"><b>akaletekoffilevis</b></a><br><sub>&#64;akaletekoffilevis · 60 followers</sub></td>
-<td align="right"><b>2,267</b></td>
-<td align="right">2,045</td>
-<td align="right">117</td>
-<td align="right">3</td>
+<td><a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akaletekoffilevis"><b>akaletekoffilevis</b></a><br><sub>&#64;akaletekoffilevis · 59 followers</sub></td>
+<td align="right"><b>2,410</b></td>
+<td align="right">2,170</td>
+<td align="right">133</td>
+<td align="right">4</td>
 <td align="right">15</td>
 </tr>
 <tr>
@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/debugAyo"><img src="https://avatars.githubusercontent.com/u/209979037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debugAyo"><b>Ayomide Olajide</b></a><br><sub>&#64;debugAyo · 5 followers</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">295</td>
+<td align="right"><b>377</b></td>
+<td align="right">331</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -152,15 +152,6 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Chaibouu"><img src="https://avatars.githubusercontent.com/u/124494962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chaibouu"><b>Chaibouu</b></a><br><sub>&#64;Chaibouu · 31 followers</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">162</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/abbuss11"><img src="https://avatars.githubusercontent.com/u/104237146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbuss11"><b>ABBA</b></a><br><sub>&#64;abbuss11 · 8 followers</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">145</td>
@@ -169,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/kodjodevf"><img src="https://avatars.githubusercontent.com/u/107993382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodjodevf"><b>Moustapha Kodjo Amadou</b></a><br><sub>&#64;kodjodevf · 246 followers</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">149</td>
@@ -178,13 +169,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Life-Is-Nothing"><img src="https://avatars.githubusercontent.com/u/124459726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Life-Is-Nothing"><b>Mohamed Adoungouss Ibrahim</b></a><br><sub>&#64;Life-Is-Nothing · 1 followers</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">115</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/Chaibouu"><img src="https://avatars.githubusercontent.com/u/124494962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chaibouu"><b>Chaibouu</b></a><br><sub>&#64;Chaibouu · 31 followers</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">146</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -1075,10 +1075,10 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **498** | #1 |
+| 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **502** | #1 |
 | 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **174** | #10 |
-| 🥉 | [NETMORPHUS](https://github.com/netmophus) <sub>&#64;netmophus</sub> | **130** | #6 |
-| 4 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **117** | #2 |
+| 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **133** | #2 |
+| 4 | [NETMORPHUS](https://github.com/netmophus) <sub>&#64;netmophus</sub> | **130** | #6 |
 | 5 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **95** | #7 |
 | 6 | [Moh Assane](https://github.com/blakro) <sub>&#64;blakro</sub> | **95** | #12 |
 | 7 | [Aboubacar Sidik Moussa Garba](https://github.com/kidasniger) <sub>&#64;kidasniger</sub> | **88** | #3 |
@@ -1095,9 +1095,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **41** | #1 |
 | 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **26** | #10 |
-| 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **3** | #2 |
+| 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **4** | #2 |
 | 4 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **2** | #7 |
-| 5 | [Moustapha Kodjo Amadou](https://github.com/kodjodevf) <sub>&#64;kodjodevf</sub> | **2** | #17 |
+| 5 | [Moustapha Kodjo Amadou](https://github.com/kodjodevf) <sub>&#64;kodjodevf</sub> | **2** | #16 |
 | 6 | [Djibo Hamani Abdoulkarim](https://github.com/ABDOULKARIM56) <sub>&#64;ABDOULKARIM56</sub> | **2** | #46 |
 | 7 | [Maman Lawali](https://github.com/MLMD93) <sub>&#64;MLMD93</sub> | **1** | #47 |
 

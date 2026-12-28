@@ -5,7 +5,7 @@
 "country": {"code":"SH","name":"St. Helena","slug":"st-helena"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":38,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":11,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":38,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":14,"terms":22,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjU3NTk2NjQx","login":"Gabegi","name":"Downloading","url":"https://github.com/Gabegi","avatarUrl":"https://avatars.githubusercontent.com/u/57596641?s=80&v=4","followers":27,"publicRepos":46,"location":"Cat Hill St Helena, Ascension and Tristan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":2,"id":"MDQ6VXNlcjI2MjA2MDUy","login":"tfnaves","name":"Thiago Naves","url":"https://github.com/tfnaves","avatarUrl":"https://avatars.githubusercontent.com/u/26206052?s=80&v=4","followers":19,"publicRepos":2,"location":"Prolongamento Rua Cerejeira s/n, Bairro São Luiz, Santa Helena - PR. Zip Code 85892-000..","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
@@ -34,7 +34,7 @@
   {"rank":25,"id":"U_kgDOD45Y2A","login":"openprojectlabs","name":"Open Projects","url":"https://github.com/openprojectlabs","avatarUrl":"https://avatars.githubusercontent.com/u/260987096?s=80&v=4","followers":0,"publicRepos":3,"location":"St. Helena","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":26,"id":"U_kgDOCtMnOQ","login":"megacrafthoney","name":null,"url":"https://github.com/megacrafthoney","avatarUrl":"https://avatars.githubusercontent.com/u/181610297?s=80&v=4","followers":0,"publicRepos":2,"location":"Sint-Helena (SH)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":27,"id":"U_kgDOBYOTtQ","login":"joruhan","name":"Joruhan de wit","url":"https://github.com/joruhan","avatarUrl":"https://avatars.githubusercontent.com/u/92509109?s=80&v=4","followers":0,"publicRepos":1,"location":"St Helena Bay","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
-  {"rank":28,"id":"U_kgDOFeemmg","login":"Napolean-2608","name":"Napoleon Bonaparte","url":"https://github.com/Napolean-2608","avatarUrl":"https://avatars.githubusercontent.com/u/367503002?s=80&v=4","followers":0,"publicRepos":1,"location":"Longwood, Saint Helena","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
+  {"rank":28,"id":"U_kgDOFeemmg","login":"Napolean-2608","name":"Napoleon Bonaparte","url":"https://github.com/Napolean-2608","avatarUrl":"https://avatars.githubusercontent.com/u/367503002?s=80&v=4","followers":0,"publicRepos":1,"location":"Longwood, Saint Helena","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":29,"id":"U_kgDOBapVgQ","login":"NapoleonOfTheNow","name":null,"url":"https://github.com/NapoleonOfTheNow","avatarUrl":"https://avatars.githubusercontent.com/u/95049089?s=80&v=4","followers":0,"publicRepos":1,"location":"St. Helena","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":30,"id":"U_kgDOBiyXMw","login":"Nycollas-777","name":"Vulgo cachorrão","url":"https://github.com/Nycollas-777","avatarUrl":"https://avatars.githubusercontent.com/u/103585587?s=80&v=4","followers":0,"publicRepos":1,"location":"Santa Helena","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":31,"id":"MDQ6VXNlcjg2MDg2NDY4","login":"ToastPiggy","name":null,"url":"https://github.com/ToastPiggy","avatarUrl":"https://avatars.githubusercontent.com/u/86086468?s=80&v=4","followers":0,"publicRepos":1,"location":"Tristan Da Cunha","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
@@ -46,8 +46,8 @@
   {"rank":37,"id":"U_kgDODphd0Q","login":"sloptrack","name":"sloptrack","url":"https://github.com/sloptrack","avatarUrl":"https://avatars.githubusercontent.com/u/244866513?s=80&v=4","followers":0,"publicRepos":0,"location":"Tristan da Cunha","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
   {"rank":38,"id":"MDQ6VXNlcjQ5MzYwNzcy","login":"Syldarine","name":"Syl","url":"https://github.com/Syldarine","avatarUrl":"https://avatars.githubusercontent.com/u/49360772?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Helena, St. Helena","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "950c09b63efa5509",
-"updatedAt": "2026-12-28T04:55:53.135Z",
+"contentHash": "073b00c2b6e4546b",
+"updatedAt": "2026-12-28T08:25:35.023Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T04:55:53.135Z"
+"generatedAt": "2026-12-28T08:25:35.023Z"
 }

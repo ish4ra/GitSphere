@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>91</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;46k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>91</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;48k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SR.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,20 +27,20 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/rafageist"><img src="https://avatars.githubusercontent.com/u/25892480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafageist"><b>Rafa Rodríguez</b></a><br><sub>&#64;rafageist · 25 followers</sub></td>
-<td align="right"><b>35,912</b></td>
-<td align="right">31,018</td>
-<td align="right">4,511</td>
+<td align="right"><b>37,754</b></td>
+<td align="right">32,043</td>
+<td align="right">5,323</td>
 <td align="right">11</td>
-<td align="right">371</td>
+<td align="right">375</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ragnarok22"><img src="https://avatars.githubusercontent.com/u/8838803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ragnarok22"><b>Reinier Hernández</b></a><br><sub>&#64;ragnarok22 · 117 followers</sub></td>
-<td align="right"><b>3,195</b></td>
-<td align="right">2,846</td>
-<td align="right">156</td>
+<td align="right"><b>3,508</b></td>
+<td align="right">3,128</td>
+<td align="right">167</td>
 <td align="right">2</td>
-<td align="right">148</td>
+<td align="right">168</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -853,9 +853,9 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **4,511** | #1 |
+| 🥇 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **5,323** | #1 |
 | 🥈 | [SuriRent N.V.](https://github.com/SuriRent) <sub>&#64;SuriRent</sub> | **199** | #4 |
-| 🥉 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **156** | #2 |
+| 🥉 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **167** | #2 |
 | 4 | [Maya Parbhoe](https://github.com/MeABzZz) <sub>&#64;MeABzZz</sub> | **107** | #8 |
 | 5 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **32** | #10 |
 | 6 | [Gianni Sanrochman](https://github.com/giannisanni) <sub>&#64;giannisanni</sub> | **21** | #5 |
@@ -888,8 +888,8 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mario S.](https://github.com/SynoSoftware) <sub>&#64;SynoSoftware</sub> | **824** | #3 |
-| 🥈 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **371** | #1 |
-| 🥉 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **148** | #2 |
+| 🥈 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **375** | #1 |
+| 🥉 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **168** | #2 |
 | 4 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **33** | #9 |
 | 5 | [Rahammetoela Toekiman](https://github.com/Fuseteam) <sub>&#64;Fuseteam</sub> | **9** | #19 |
 | 6 | [Gianni Sanrochman](https://github.com/giannisanni) <sub>&#64;giannisanni</sub> | **8** | #5 |

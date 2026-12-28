@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/durran"><img src="https://avatars.githubusercontent.com/u/9030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/durran"><b>Durran Jordan</b></a><br><sub>&#64;durran</sub></td>
-<td align="right"><b>484</b></td>
+<td align="right"><b>485</b></td>
 <td align="right">60</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -1360,26 +1360,26 @@
 | 710 | [Mameaw](https://github.com/mameaw14) <sub>&#64;mameaw14</sub> | **48** | 62 | <sub>Bangkok, Thailand</sub> |
 | 711 | [Setthawut Sukmuang](https://github.com/assetthawut) <sub>&#64;assetthawut</sub> | **48** | 57 | <sub>Chonburi,Thailand</sub> |
 | 712 | [Thanapon Johdee](https://github.com/yokeTH) <sub>&#64;yokeTH</sub> | **48** | 55 | <sub>Bangkok, Thailand</sub> |
-| 713 | [Ruslan](https://github.com/khakimov) <sub>&#64;khakimov</sub> | **48** | 48 | <sub>Bangkok, Thailand</sub> |
-| 714 | [Patsagorn Y.](https://github.com/ptsgrn) <sub>&#64;ptsgrn</sub> | **48** | 38 | <sub>Bangkok, Thailand</sub> |
-| 715 | [Morakot Choetkiertikul](https://github.com/morakotch) <sub>&#64;morakotch</sub> | **48** | 35 | <sub>Thailand</sub> |
-| 716 | [Ferizad](https://github.com/Ferizad) <sub>&#64;Ferizad</sub> | **48** | 28 | <sub>Thailand</sub> |
-| 717 | [Ben S. Stahlhood II](https://github.com/bstahlhood) <sub>&#64;bstahlhood</sub> | **48** | 27 | <sub>Phuket, Thailand</sub> |
-| 718 | [Theeradon Sakpetch](https://github.com/ChampInMyThought) <sub>&#64;ChampInMyThought</sub> | **48** | 20 | <sub>Bangkok, Thailand</sub> |
-| 719 | [Nyan Lin Aung](https://github.com/blaze-nyan) <sub>&#64;blaze-nyan</sub> | **48** | 16 | <sub>Thailand</sub> |
-| 720 | [AlexDev](https://github.com/AlexDev-TH) <sub>&#64;AlexDev-TH</sub> | **48** | 15 | <sub>Thailand</sub> |
-| 721 | [Mark Langovoi](https://github.com/langovoi) <sub>&#64;langovoi</sub> | **48** | 12 | <sub>Thailand</sub> |
-| 722 | [Phumin Maliwan](https://github.com/mantvmass) <sub>&#64;mantvmass</sub> | **48** | 12 | <sub>Thailand</sub> |
-| 723 | [Makkhawan Voraboot](https://github.com/itoonx) <sub>&#64;itoonx</sub> | **47** | 211 | <sub>Thailand, Bangkok</sub> |
-| 724 | [Apirak Panatkool](https://github.com/apirak) <sub>&#64;apirak</sub> | **47** | 104 | <sub>Bangkok / Thailand</sub> |
-| 725 | [Artit Kiuwilai](https://github.com/first087) <sub>&#64;first087</sub> | **47** | 102 | <sub>Pathum Thani, Thailand</sub> |
-| 726 | [wuttinanhi](https://github.com/wuttinanhi) <sub>&#64;wuttinanhi</sub> | **47** | 96 | <sub>Thailand</sub> |
-| 727 | [Phapoom Saksri](https://github.com/blueskychan-dev) <sub>&#64;blueskychan-dev</sub> | **47** | 86 | <sub>Thailand, Nonthaburi</sub> |
-| 728 | [Wai Yan Min Lwin](https://github.com/wyMinLwin) <sub>&#64;wyMinLwin</sub> | **47** | 80 | <sub>Bangkok, Thailand</sub> |
-| 729 | [Nonthapat Kaewamporn](https://github.com/nkaewam) <sub>&#64;nkaewam</sub> | **47** | 71 | <sub>Bangkok, Thailand</sub> |
-| 730 | [Kasem Saikhuedong](https://github.com/redevrx) <sub>&#64;redevrx</sub> | **47** | 70 | <sub>Thailand</sub> |
-| 731 | [Supaluck Singjan](https://github.com/SupaluckSingjan) <sub>&#64;SupaluckSingjan</sub> | **47** | 53 | <sub>Thailand</sub> |
-| 732 | [Jon Randy](https://github.com/jonrandy) <sub>&#64;jonrandy</sub> | **47** | 50 | <sub>Bangkok</sub> |
+| 713 | [Jon Randy](https://github.com/jonrandy) <sub>&#64;jonrandy</sub> | **48** | 50 | <sub>Bangkok</sub> |
+| 714 | [Ruslan](https://github.com/khakimov) <sub>&#64;khakimov</sub> | **48** | 48 | <sub>Bangkok, Thailand</sub> |
+| 715 | [Patsagorn Y.](https://github.com/ptsgrn) <sub>&#64;ptsgrn</sub> | **48** | 38 | <sub>Bangkok, Thailand</sub> |
+| 716 | [Morakot Choetkiertikul](https://github.com/morakotch) <sub>&#64;morakotch</sub> | **48** | 35 | <sub>Thailand</sub> |
+| 717 | [Ferizad](https://github.com/Ferizad) <sub>&#64;Ferizad</sub> | **48** | 28 | <sub>Thailand</sub> |
+| 718 | [Ben S. Stahlhood II](https://github.com/bstahlhood) <sub>&#64;bstahlhood</sub> | **48** | 27 | <sub>Phuket, Thailand</sub> |
+| 719 | [Theeradon Sakpetch](https://github.com/ChampInMyThought) <sub>&#64;ChampInMyThought</sub> | **48** | 20 | <sub>Bangkok, Thailand</sub> |
+| 720 | [Nyan Lin Aung](https://github.com/blaze-nyan) <sub>&#64;blaze-nyan</sub> | **48** | 16 | <sub>Thailand</sub> |
+| 721 | [AlexDev](https://github.com/AlexDev-TH) <sub>&#64;AlexDev-TH</sub> | **48** | 15 | <sub>Thailand</sub> |
+| 722 | [Mark Langovoi](https://github.com/langovoi) <sub>&#64;langovoi</sub> | **48** | 12 | <sub>Thailand</sub> |
+| 723 | [Phumin Maliwan](https://github.com/mantvmass) <sub>&#64;mantvmass</sub> | **48** | 12 | <sub>Thailand</sub> |
+| 724 | [Makkhawan Voraboot](https://github.com/itoonx) <sub>&#64;itoonx</sub> | **47** | 211 | <sub>Thailand, Bangkok</sub> |
+| 725 | [Apirak Panatkool](https://github.com/apirak) <sub>&#64;apirak</sub> | **47** | 104 | <sub>Bangkok / Thailand</sub> |
+| 726 | [Artit Kiuwilai](https://github.com/first087) <sub>&#64;first087</sub> | **47** | 102 | <sub>Pathum Thani, Thailand</sub> |
+| 727 | [wuttinanhi](https://github.com/wuttinanhi) <sub>&#64;wuttinanhi</sub> | **47** | 96 | <sub>Thailand</sub> |
+| 728 | [Phapoom Saksri](https://github.com/blueskychan-dev) <sub>&#64;blueskychan-dev</sub> | **47** | 86 | <sub>Thailand, Nonthaburi</sub> |
+| 729 | [Wai Yan Min Lwin](https://github.com/wyMinLwin) <sub>&#64;wyMinLwin</sub> | **47** | 80 | <sub>Bangkok, Thailand</sub> |
+| 730 | [Nonthapat Kaewamporn](https://github.com/nkaewam) <sub>&#64;nkaewam</sub> | **47** | 71 | <sub>Bangkok, Thailand</sub> |
+| 731 | [Kasem Saikhuedong](https://github.com/redevrx) <sub>&#64;redevrx</sub> | **47** | 70 | <sub>Thailand</sub> |
+| 732 | [Supaluck Singjan](https://github.com/SupaluckSingjan) <sub>&#64;SupaluckSingjan</sub> | **47** | 53 | <sub>Thailand</sub> |
 | 733 | [nutorbit](https://github.com/nutorbit) <sub>&#64;nutorbit</sub> | **47** | 42 | <sub>Thailand</sub> |
 | 734 | [Pich Chaya](https://github.com/pichaya07) <sub>&#64;pichaya07</sub> | **47** | 41 | <sub>Thailand</sub> |
 | 735 | [Kullawat Chaowanawatee](https://github.com/e29qwg) <sub>&#64;e29qwg</sub> | **47** | 29 | <sub>Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,431 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,434 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

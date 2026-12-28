@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/blasius"><img src="https://avatars.githubusercontent.com/u/14139534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blasius"><b>Blaise NDUWIMANA</b></a><br><sub>&#64;blasius</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>99</b></td>
 <td align="right">82</td>
 <td><sub>Bujumbura</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/dondelice257"><img src="https://avatars.githubusercontent.com/u/107407612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dondelice257"><b>Don Delice Dushime</b></a><br><sub>&#64;dondelice257</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">54</td>
 <td><sub>Burundi</sub></td>
 </tr>

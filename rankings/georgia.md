@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/Samukashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samukashvili/LUMEN-PS"><b>Samukashvili/LUMEN-PS</b></a><br><sub>Flatbed-scanner photometric stereo for generating normal, albedo, height, and alpha texture maps.</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/jkomyno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkomyno/react-native-user-inactivity"><b>jkomyno/react-native-user-inactivity</b></a><br><sub>Simple component that alerts when the user is inactive (i.e. when the App surface hasn&#39;t been touched for X ms)</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">53</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Samukashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samukashvili/LUMEN-PS"><b>Samukashvili/LUMEN-PS</b></a><br><sub>Flatbed-scanner photometric stereo for generating normal, albedo, height, and alpha texture maps.</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">13</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>

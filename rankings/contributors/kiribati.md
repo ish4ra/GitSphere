@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 41</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 16</sub> |
+| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 41</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 17</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>17</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KI.json">JSON</a>
 
 </div>
 
@@ -125,6 +125,15 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/pinguiweb5-code"><img src="https://avatars.githubusercontent.com/u/369082805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinguiweb5-code"><b>Tratadores</b></a><br><sub>&#64;pinguiweb5-code · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/rakobubauro-beep"><img src="https://avatars.githubusercontent.com/u/245166333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakobubauro-beep"><b>KT-LAM SERVICES KIRITIMATI</b></a><br><sub>&#64;rakobubauro-beep · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -133,7 +142,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/jormguy"><img src="https://avatars.githubusercontent.com/u/171606591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jormguy"><b>jorm</b></a><br><sub>&#64;jormguy · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -142,7 +151,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/awesomebehnam-collab"><img src="https://avatars.githubusercontent.com/u/259205737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awesomebehnam-collab"><b>behnam asady</b></a><br><sub>&#64;awesomebehnam-collab · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -151,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/karotu"><img src="https://avatars.githubusercontent.com/u/40752981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karotu"><b>Karotu Tannang</b></a><br><sub>&#64;karotu · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/marukiyoko"><img src="https://avatars.githubusercontent.com/u/17765027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marukiyoko"><b>Aleksandr</b></a><br><sub>&#64;marukiyoko · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -190,20 +199,20 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [jorm](https://github.com/jormguy) <sub>&#64;jormguy</sub> | **2** | #13 |
+| 🥇 | [jorm](https://github.com/jormguy) <sub>&#64;jormguy</sub> | **2** | #14 |
 | 🥈 | [Daniil](https://github.com/Lambdius) <sub>&#64;Lambdius</sub> | **1** | #1 |
 | 🥉 | [truneosprinter](https://github.com/truneosprinter) <sub>&#64;truneosprinter</sub> | **1** | #7 |
 | 4 | [hellopir2](https://github.com/hellopir2) <sub>&#64;hellopir2</sub> | **1** | #9 |
 | 5 | [Riteta Rimon](https://github.com/riteta-rimon) <sub>&#64;riteta-rimon</sub> | **1** | #11 |
-| 6 | [Aleksandr](https://github.com/marukiyoko) <sub>&#64;marukiyoko</sub> | **1** | #16 |
+| 6 | [Aleksandr](https://github.com/marukiyoko) <sub>&#64;marukiyoko</sub> | **1** | #17 |
 
 </details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 39 of 41 discovered developers (2 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 41 of 41 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

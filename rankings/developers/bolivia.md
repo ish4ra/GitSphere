@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/darvein"><img src="https://avatars.githubusercontent.com/u/12852802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darvein"><b>Dennis Ruiz</b></a><br><sub>&#64;darvein</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">29</td>
 <td><sub>Bolivia</sub></td>
 </tr>
@@ -1017,10 +1017,10 @@
 | 375 | [Freddy Machaca](https://github.com/FreddyMachaca) <sub>&#64;FreddyMachaca</sub> | **11** | 44 | <sub>Bolivia</sub> |
 | 376 | [Marcelo Vargas](https://github.com/Marcelo0920) <sub>&#64;Marcelo0920</sub> | **11** | 43 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 377 | [David Antezana](https://github.com/rats4final) <sub>&#64;rats4final</sub> | **11** | 35 | <sub>La Paz, Bolivia</sub> |
-| 378 | [Marko&lt;3](https://github.com/Dauphinsss) <sub>&#64;Dauphinsss</sub> | **11** | 34 | <sub>Bolivia</sub> |
-| 379 | [Radomir Vladislavić](https://github.com/RadoV18) <sub>&#64;RadoV18</sub> | **11** | 34 | <sub>La Paz, Bolivia</sub> |
-| 380 | [Bruno Bulacia](https://github.com/bulacia-bruno) <sub>&#64;bulacia-bruno</sub> | **11** | 31 | <sub>Santa Cruz, Bolivia</sub> |
-| 381 | [Frank Gaspar](https://github.com/fradevgb) <sub>&#64;fradevgb</sub> | **11** | 30 | <sub>Bolivia</sub> |
+| 378 | [Radomir Vladislavić](https://github.com/RadoV18) <sub>&#64;RadoV18</sub> | **11** | 34 | <sub>La Paz, Bolivia</sub> |
+| 379 | [Bruno Bulacia](https://github.com/bulacia-bruno) <sub>&#64;bulacia-bruno</sub> | **11** | 31 | <sub>Santa Cruz, Bolivia</sub> |
+| 380 | [Frank Gaspar](https://github.com/fradevgb) <sub>&#64;fradevgb</sub> | **11** | 30 | <sub>Bolivia</sub> |
+| 381 | [Marcos Velasquez Vela](https://github.com/Dauphinsss) <sub>&#64;Dauphinsss</sub> | **11** | 29 | <sub>Bolivia</sub> |
 | 382 | [Diego Andrés Fernández Romero](https://github.com/Apsael) <sub>&#64;Apsael</sub> | **11** | 28 | <sub>Santa Cruz - Bolivia</sub> |
 | 383 | [Steven Joel Ramos Salazar](https://github.com/Stevenjoelrs) <sub>&#64;Stevenjoelrs</sub> | **11** | 28 | <sub>Cochabamba, Bolivia</sub> |
 | 384 | [Julio Cesar Lapaca Martinez](https://github.com/jclm-rt) <sub>&#64;jclm-rt</sub> | **11** | 25 | <sub>Santa Cruz de la Sierra</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,205 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,202 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 75 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

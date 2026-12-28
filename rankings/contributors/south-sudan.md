@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/davelee001"><img src="https://avatars.githubusercontent.com/u/209218865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davelee001"><b>David Leek</b></a><br><sub>&#64;davelee001 · 8 followers</sub></td>
-<td align="right"><b>5,796</b></td>
-<td align="right">5,777</td>
+<td align="right"><b>5,750</b></td>
+<td align="right">5,732</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/riek27"><img src="https://avatars.githubusercontent.com/u/206612708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riek27"><b>Riek Gatluak Geka Reat</b></a><br><sub>&#64;riek27 · 1 followers</sub></td>
-<td align="right"><b>2,453</b></td>
-<td align="right">2,427</td>
+<td align="right"><b>2,212</b></td>
+<td align="right">2,191</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -80,12 +80,12 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maiz27"><b>Maged Faiz</b></a><br><sub>&#64;Maiz27 · 444 followers</sub></td>
-<td align="right"><b>1,348</b></td>
-<td align="right">1,183</td>
-<td align="right">82</td>
+<td><a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maiz27"><b>Maged Faiz</b></a><br><sub>&#64;Maiz27 · 442 followers</sub></td>
+<td align="right"><b>1,374</b></td>
+<td align="right">1,204</td>
+<td align="right">84</td>
 <td align="right">3</td>
-<td align="right">79</td>
+<td align="right">82</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -1020,7 +1020,7 @@
 | 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **1,738** | #3 |
 | 🥈 | [Stephen Victor](https://github.com/stephen-morlex) <sub>&#64;stephen-morlex</sub> | **177** | #9 |
 | 🥉 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **159** | #12 |
-| 4 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **82** | #7 |
+| 4 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **84** | #7 |
 | 5 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **56** | #10 |
 | 6 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **19** | #34 |
 | 7 | [James Wol](https://github.com/jameswol-ai) <sub>&#64;jameswol-ai</sub> | **15** | #4 |
@@ -1050,7 +1050,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **79** | #7 |
+| 🥇 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **82** | #7 |
 | 🥈 | [Nhial Cham](https://github.com/nhial-cham) <sub>&#64;nhial-cham</sub> | **18** | #18 |
 | 🥉 | [GUBBBBBBBBBBBBBBBY](https://github.com/chunkyhunky12) <sub>&#64;chunkyhunky12</sub> | **13** | #64 |
 | 4 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **6** | #3 |

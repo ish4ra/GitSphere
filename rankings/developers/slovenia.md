@@ -955,8 +955,8 @@
 | 313 | [Anton Luka Šijanec](https://github.com/sijanec) <sub>&#64;sijanec</sub> | **25** | 32 | <sub>Ljubljana, Slovenia</sub> |
 | 314 | [Bojan Šernek](https://github.com/baadc0de) <sub>&#64;baadc0de</sub> | **25** | 29 | <sub>Ljubljana, Slovenia</sub> |
 | 315 | [Din Mušić](https://github.com/MusicDin) <sub>&#64;MusicDin</sub> | **25** | 28 | <sub>Ljubljana</sub> |
-| 316 | [Dragan B.](https://github.com/draganbojkov94) <sub>&#64;draganbojkov94</sub> | **25** | 26 | <sub>Slovenia</sub> |
-| 317 | [Blaž](https://github.com/BlazZupan) <sub>&#64;BlazZupan</sub> | **25** | 25 | <sub>Slovenia</sub> |
+| 316 | [Blaž](https://github.com/BlazZupan) <sub>&#64;BlazZupan</sub> | **25** | 27 | <sub>Slovenia</sub> |
+| 317 | [Dragan B.](https://github.com/draganbojkov94) <sub>&#64;draganbojkov94</sub> | **25** | 26 | <sub>Slovenia</sub> |
 | 318 | [Matija Teršek](https://github.com/tersekmatija) <sub>&#64;tersekmatija</sub> | **25** | 25 | <sub>Slovenia</sub> |
 | 319 | [Nejc Rogelšek](https://github.com/nejcrogelsek) <sub>&#64;nejcrogelsek</sub> | **25** | 22 | <sub>Slovenia</sub> |
 | 320 | [Peter Zlatnar](https://github.com/peterz) <sub>&#64;peterz</sub> | **25** | 21 | <sub>Slovenia</sub> |
@@ -1224,9 +1224,9 @@
 | 574 | [Filip Muki Dobranic](https://github.com/muki) <sub>&#64;muki</sub> | **14** | 28 | <sub>Ljubljana, Slovenia</sub> |
 | 575 | [Blaž Cigale](https://github.com/sikhub) <sub>&#64;sikhub</sub> | **14** | 28 | <sub>Slovenia</sub> |
 | 576 | [Tobija Žuntar](https://github.com/tzuntar) <sub>&#64;tzuntar</sub> | **14** | 28 | <sub>Ljubljana, Slovenia</sub> |
-| 577 | [Nadja Nolte](https://github.com/nadjano) <sub>&#64;nadjano</sub> | **14** | 26 | <sub>Ljubljana, Slovenia</sub> |
-| 578 | [Uros Jovanovic](https://github.com/urosj) <sub>&#64;urosj</sub> | **14** | 26 | <sub>Slovenia</sub> |
-| 579 | [Domen Žagar](https://github.com/Domen988) <sub>&#64;Domen988</sub> | **14** | 25 | <sub>Ljubljana, Slovenia</sub> |
+| 577 | [Domen Žagar](https://github.com/Domen988) <sub>&#64;Domen988</sub> | **14** | 26 | <sub>Ljubljana, Slovenia</sub> |
+| 578 | [Nadja Nolte](https://github.com/nadjano) <sub>&#64;nadjano</sub> | **14** | 26 | <sub>Ljubljana, Slovenia</sub> |
+| 579 | [Uros Jovanovic](https://github.com/urosj) <sub>&#64;urosj</sub> | **14** | 26 | <sub>Slovenia</sub> |
 | 580 | [alsar](https://github.com/alsar) <sub>&#64;alsar</sub> | **14** | 22 | <sub>Slovenia</sub> |
 | 581 | [Bojan Mazej](https://github.com/bojangles-m) <sub>&#64;bojangles-m</sub> | **14** | 21 | <sub>Slovenia</sub> |
 | 582 | [Ilija Chrchev](https://github.com/ilijachrchev) <sub>&#64;ilijachrchev</sub> | **14** | 21 | <sub>Koper, Slovenia</sub> |
@@ -1685,8 +1685,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,200 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 93 of 220 in round 1.
+- Organizations are excluded. 2,196 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 95 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

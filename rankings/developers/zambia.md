@@ -753,11 +753,11 @@
 | 119 | [Tamani Phiri](https://github.com/TamaniPhiri) <sub>&#64;TamaniPhiri</sub> | **36** | 99 | <sub>lusaka Zambia</sub> |
 | 120 | [Sunga Thawethe](https://github.com/sunga12) <sub>&#64;sunga12</sub> | **36** | 72 | <sub>Zambia</sub> |
 | 121 | [Fredrick Mwepu](https://github.com/FreDrickMwepu) <sub>&#64;FreDrickMwepu</sub> | **35** | 66 | <sub>Lusaka, Zambia</sub> |
-| 122 | [Kampamba Shula](https://github.com/kampambashula) <sub>&#64;kampambashula</sub> | **35** | 40 | <sub>Lusaka</sub> |
-| 123 | [Lackson Munthali](https://github.com/lacksonmunthali) <sub>&#64;lacksonmunthali</sub> | **35** | 16 | <sub>Lusaka, Zambia</sub> |
-| 124 | [Mwansa Mwansa](https://github.com/Mwansasquared) <sub>&#64;Mwansasquared</sub> | **35** | 14 | <sub>Zambia</sub> |
-| 125 | [Aggrey Chinthalima](https://github.com/killian-coder) <sub>&#64;killian-coder</sub> | **34** | 56 | <sub>Lusaka Zambia</sub> |
-| 126 | [Nandila Mulilalila](https://github.com/NandiLov) <sub>&#64;NandiLov</sub> | **34** | 43 | <sub>Zambia</sub> |
+| 122 | [Lackson Munthali](https://github.com/lacksonmunthali) <sub>&#64;lacksonmunthali</sub> | **35** | 16 | <sub>Lusaka, Zambia</sub> |
+| 123 | [Mwansa Mwansa](https://github.com/Mwansasquared) <sub>&#64;Mwansasquared</sub> | **35** | 14 | <sub>Zambia</sub> |
+| 124 | [Aggrey Chinthalima](https://github.com/killian-coder) <sub>&#64;killian-coder</sub> | **34** | 56 | <sub>Lusaka Zambia</sub> |
+| 125 | [Nandila Mulilalila](https://github.com/NandiLov) <sub>&#64;NandiLov</sub> | **34** | 43 | <sub>Zambia</sub> |
+| 126 | [Kampamba Shula](https://github.com/kampambashula) <sub>&#64;kampambashula</sub> | **34** | 40 | <sub>Lusaka</sub> |
 | 127 | [YoramGondwe](https://github.com/YoramGondwe) <sub>&#64;YoramGondwe</sub> | **34** | 25 | <sub>Lusaka,Zambia</sub> |
 | 128 | [Sonick Mumba](https://github.com/Sonickmumba) <sub>&#64;Sonickmumba</sub> | **33** | 86 | <sub>Lusaka, Zambia</sub> |
 | 129 | [Chanda Mulenga](https://github.com/stctheproducer) <sub>&#64;stctheproducer</sub> | **33** | 79 | <sub>Lusaka, Zambia</sub> |
@@ -939,8 +939,8 @@
 | 297 | [Jeh](https://github.com/JehkTech) <sub>&#64;JehkTech</sub> | **12** | 30 | <sub>Lusaka, Zambia</sub> |
 | 298 | [Ernest Sakala](https://github.com/Ernest-Sakala) <sub>&#64;Ernest-Sakala</sub> | **12** | 27 | <sub>Lusaka Zambia</sub> |
 | 299 | [Kanyanta M. Makasa](https://github.com/KanyantaM) <sub>&#64;KanyantaM</sub> | **12** | 27 | <sub>Lusaka, Zambia</sub> |
-| 300 | [Andrew Masiye](https://github.com/amasiye) <sub>&#64;amasiye</sub> | **12** | 26 | <sub>Lusaka, Zambia</sub> |
-| 301 | [Chot](https://github.com/TheChot) <sub>&#64;TheChot</sub> | **12** | 26 | <sub>Lusaka</sub> |
+| 300 | [Chot](https://github.com/TheChot) <sub>&#64;TheChot</sub> | **12** | 27 | <sub>Lusaka</sub> |
+| 301 | [Andrew Masiye](https://github.com/amasiye) <sub>&#64;amasiye</sub> | **12** | 26 | <sub>Lusaka, Zambia</sub> |
 | 302 | [Moshi](https://github.com/musukwamoshi) <sub>&#64;musukwamoshi</sub> | **12** | 25 | <sub>Lusaka,Zambia</sub> |
 | 303 | [Charles Mtonga](https://github.com/ziangani) <sub>&#64;ziangani</sub> | **12** | 23 | <sub>Lusaka, Zambia</sub> |
 | 304 | [faithchulu](https://github.com/faithchulu) <sub>&#64;faithchulu</sub> | **12** | 21 | <sub>Lusaka, Zambia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,858 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,856 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 27 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

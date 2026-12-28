@@ -746,6 +746,15 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/Amm-ar"><img src="https://avatars.githubusercontent.com/u/87528816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amm-ar"><b>Ammar</b></a><br><sub>&#64;Amm-ar · 3 followers</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">101</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/m-HARD"><img src="https://avatars.githubusercontent.com/u/36130021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-HARD"><b>Musab Mohammed</b></a><br><sub>&#64;m-HARD · 12 followers</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">120</td>
@@ -754,7 +763,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/ArtisanCloud-0"><img src="https://avatars.githubusercontent.com/u/188489521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArtisanCloud-0"><b>Osama Abdelrahman</b></a><br><sub>&#64;ArtisanCloud-0 · 0 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">122</td>
@@ -763,7 +772,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/mohammedalkanzi8"><img src="https://avatars.githubusercontent.com/u/40832970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammedalkanzi8"><b>Mohamed Kanzi</b></a><br><sub>&#64;mohammedalkanzi8 · 1 followers</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">121</td>
@@ -772,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/mortada1199"><img src="https://avatars.githubusercontent.com/u/96249895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortada1199"><b>murtada abd algalil</b></a><br><sub>&#64;mortada1199 · 36 followers</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">113</td>
@@ -781,7 +790,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/ranone99"><img src="https://avatars.githubusercontent.com/u/62593544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ranone99"><b>Mustafa Mohamed</b></a><br><sub>&#64;ranone99 · 0 followers</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">115</td>
@@ -790,7 +799,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/MozaffarMotwakil"><img src="https://avatars.githubusercontent.com/u/190303351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MozaffarMotwakil"><b>Mozaffar Motwakil Khider</b></a><br><sub>&#64;MozaffarMotwakil · 9 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">112</td>
@@ -799,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/nezo93"><img src="https://avatars.githubusercontent.com/u/281731272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nezo93"><b>Nezo</b></a><br><sub>&#64;nezo93 · 0 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">112</td>
@@ -808,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/HuzaifaMohammed00"><img src="https://avatars.githubusercontent.com/u/216819251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HuzaifaMohammed00"><b>Huzaifa Mohammed</b></a><br><sub>&#64;HuzaifaMohammed00 · 3 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">92</td>
@@ -817,20 +826,11 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Abbasawad25"><img src="https://avatars.githubusercontent.com/u/88461556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abbasawad25"><b>Abbas Awad عباس عوض</b></a><br><sub>&#64;Abbasawad25 · 14 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">94</td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/Amm-ar"><img src="https://avatars.githubusercontent.com/u/87528816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amm-ar"><b>Ammar</b></a><br><sub>&#64;Amm-ar · 3 followers</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">90</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1528,7 +1528,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,389 of 1,454 discovered developers (65 awaiting measurement).
+- **Measured:** 1,393 of 1,454 discovered developers (61 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

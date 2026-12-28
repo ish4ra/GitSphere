@@ -45,17 +45,17 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/The-Red-Serpent"><img src="https://avatars.githubusercontent.com/u/189882747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/The-Red-Serpent"><b>The&#95;Red&#95;Serpent</b></a><br><sub>&#64;The-Red-Serpent · 20 followers</sub></td>
-<td align="right"><b>1,571</b></td>
-<td align="right">1,549</td>
-<td align="right">0</td>
+<td align="right"><b>1,594</b></td>
+<td align="right">1,571</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/iam-orsu"><img src="https://avatars.githubusercontent.com/u/96541358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iam-orsu"><b>Vamsi Krishna</b></a><br><sub>&#64;iam-orsu · 7 followers</sub></td>
-<td align="right"><b>563</b></td>
-<td align="right">511</td>
+<td align="right"><b>559</b></td>
+<td align="right">509</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/renxiaoyaoo"><img src="https://avatars.githubusercontent.com/u/35550993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renxiaoyaoo"><b>renxiaoyao</b></a><br><sub>&#64;renxiaoyaoo · 3 followers</sub></td>
-<td align="right"><b>531</b></td>
-<td align="right">518</td>
+<td align="right"><b>528</b></td>
+<td align="right">515</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

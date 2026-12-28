@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,17 +27,17 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Akokonunes"><img src="https://avatars.githubusercontent.com/u/46332131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akokonunes"><b>Roberto Nunes</b></a><br><sub>&#64;Akokonunes · 77 followers</sub></td>
-<td align="right"><b>2,463</b></td>
-<td align="right">1,480</td>
-<td align="right">330</td>
-<td align="right">642</td>
+<td align="right"><b>2,493</b></td>
+<td align="right">1,498</td>
+<td align="right">332</td>
+<td align="right">652</td>
 <td align="right">5</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/juliaomartins"><img src="https://avatars.githubusercontent.com/u/240831788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliaomartins"><b>Julião Martins</b></a><br><sub>&#64;juliaomartins · 3 followers</sub></td>
-<td align="right"><b>2,114</b></td>
-<td align="right">2,082</td>
+<td align="right"><b>2,422</b></td>
+<td align="right">2,390</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -45,20 +45,20 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Noro18"><img src="https://avatars.githubusercontent.com/u/162452103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noro18"><b>Ezequiel Vieira Gonzaga Macedo</b></a><br><sub>&#64;Noro18 · 32 followers</sub></td>
-<td align="right"><b>1,568</b></td>
-<td align="right">1,160</td>
-<td align="right">173</td>
+<td align="right"><b>1,590</b></td>
+<td align="right">1,172</td>
+<td align="right">180</td>
 <td align="right">64</td>
-<td align="right">126</td>
+<td align="right">128</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/joshbrooks"><img src="https://avatars.githubusercontent.com/u/4409570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshbrooks"><b>Joshua Brooks</b></a><br><sub>&#64;joshbrooks · 6 followers</sub></td>
-<td align="right"><b>1,517</b></td>
-<td align="right">814</td>
-<td align="right">445</td>
+<td align="right"><b>1,499</b></td>
+<td align="right">786</td>
+<td align="right">460</td>
 <td align="right">13</td>
-<td align="right">242</td>
+<td align="right">237</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -736,9 +736,9 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **445** | #4 |
-| 🥈 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **330** | #1 |
-| 🥉 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **173** | #3 |
+| 🥇 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **460** | #4 |
+| 🥈 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **332** | #1 |
+| 🥉 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **180** | #3 |
 | 4 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **171** | #5 |
 | 5 | [Florentino Pinto](https://github.com/Floren-pinto) <sub>&#64;Floren-pinto</sub> | **38** | #13 |
 | 6 | [Onorio de Jesus Afonso](https://github.com/marobo) <sub>&#64;marobo</sub> | **34** | #8 |
@@ -754,7 +754,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **642** | #1 |
+| 🥇 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **652** | #1 |
 | 🥈 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **86** | #5 |
 | 🥉 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **64** | #3 |
 | 4 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **13** | #4 |
@@ -766,8 +766,8 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **242** | #4 |
-| 🥈 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **126** | #3 |
+| 🥇 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **237** | #4 |
+| 🥈 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **128** | #3 |
 | 🥉 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **53** | #5 |
 | 4 | [Aersida](https://github.com/aersida) <sub>&#64;aersida</sub> | **10** | #20 |
 | 5 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **5** | #1 |

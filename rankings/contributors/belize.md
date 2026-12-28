@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/andreshungbz"><img src="https://avatars.githubusercontent.com/u/115679125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreshungbz"><b>Andres Hung</b></a><br><sub>&#64;andreshungbz · 16 followers</sub></td>
-<td align="right"><b>1,508</b></td>
-<td align="right">1,456</td>
+<td align="right"><b>1,514</b></td>
+<td align="right">1,462</td>
 <td align="right">12</td>
 <td align="right">3</td>
 <td align="right">8</td>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/DrianeDiojanPerez"><img src="https://avatars.githubusercontent.com/u/103059421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrianeDiojanPerez"><b>Driane Diojan Perez</b></a><br><sub>&#64;DrianeDiojanPerez · 2 followers</sub></td>
-<td align="right"><b>1,396</b></td>
-<td align="right">1,368</td>
+<td align="right"><b>1,419</b></td>
+<td align="right">1,390</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -90,11 +90,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/AlexDev404"><img src="https://avatars.githubusercontent.com/u/34188635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexDev404"><b>Immanuel Daviel A. Garcia</b></a><br><sub>&#64;AlexDev404 · 107 followers</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">337</td>
+<td align="right"><b>479</b></td>
+<td align="right">342</td>
 <td align="right">53</td>
 <td align="right">12</td>
-<td align="right">6</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -1014,8 +1014,8 @@
 | 6 | [CharliePlett](https://github.com/CharliePlett) <sub>&#64;CharliePlett</sub> | **32** | #29 |
 | 7 | [Jeremiah Hammond](https://github.com/JerryHamm) <sub>&#64;JerryHamm</sub> | **23** | #22 |
 | 8 | [Andres Hung](https://github.com/andreshungbz) <sub>&#64;andreshungbz</sub> | **8** | #2 |
-| 9 | [Reynerio Samos](https://github.com/ReynerioSamos) <sub>&#64;ReynerioSamos</sub> | **7** | #15 |
-| 10 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **6** | #8 |
+| 9 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **7** | #8 |
+| 10 | [Reynerio Samos](https://github.com/ReynerioSamos) <sub>&#64;ReynerioSamos</sub> | **7** | #15 |
 
 </details>
 

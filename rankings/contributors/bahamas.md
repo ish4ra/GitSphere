@@ -36,17 +36,17 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Reheight"><img src="https://avatars.githubusercontent.com/u/49356068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Reheight"><b>Reheight</b></a><br><sub>&#64;Reheight · 7 followers</sub></td>
-<td align="right"><b>739</b></td>
-<td align="right">735</td>
-<td align="right">0</td>
+<td align="right"><b>742</b></td>
+<td align="right">736</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JayRKyd"><b>Jay Knowles</b></a><br><sub>&#64;JayRKyd · 6 followers</sub></td>
-<td align="right"><b>563</b></td>
-<td align="right">552</td>
+<td align="right"><b>566</b></td>
+<td align="right">555</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/gtsbahamas"><img src="https://avatars.githubusercontent.com/u/164244816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gtsbahamas"><b>Ty Wells</b></a><br><sub>&#64;gtsbahamas · 6 followers</sub></td>
-<td align="right"><b>467</b></td>
-<td align="right">432</td>
-<td align="right">22</td>
+<td align="right"><b>503</b></td>
+<td align="right">466</td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -965,8 +965,8 @@
 | 🥇 | [Lorant](https://github.com/lorant-one) <sub>&#64;lorant-one</sub> | **844** | #1 |
 | 🥈 | [Just&#95;Nardo](https://github.com/justnardo) <sub>&#64;justnardo</sub> | **125** | #6 |
 | 🥉 | [samsam](https://github.com/itzzzryze) <sub>&#64;itzzzryze</sub> | **29** | #8 |
-| 4 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **23** | #32 |
-| 5 | [Ty Wells](https://github.com/gtsbahamas) <sub>&#64;gtsbahamas</sub> | **22** | #5 |
+| 4 | [Ty Wells](https://github.com/gtsbahamas) <sub>&#64;gtsbahamas</sub> | **24** | #5 |
+| 5 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **23** | #32 |
 | 6 | [Caynetic](https://github.com/caynetic) <sub>&#64;caynetic</sub> | **17** | #33 |
 | 7 | [dbraganca](https://github.com/dbraganca) <sub>&#64;dbraganca</sub> | **7** | #43 |
 | 8 | [OppnedKatt](https://github.com/OppnedKatt) <sub>&#64;OppnedKatt</sub> | **6** | #15 |

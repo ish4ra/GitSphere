@@ -269,21 +269,21 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/srix"><img src="https://avatars.githubusercontent.com/u/5801636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srix"><b>Srix</b></a><br><sub>&#64;srix · 21 followers</sub></td>
-<td align="right"><b>297</b></td>
-<td align="right">264</td>
-<td align="right">21</td>
-<td align="right">0</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/rezziemaven"><img src="https://avatars.githubusercontent.com/u/31511822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rezziemaven"><b>Sherezz Grant</b></a><br><sub>&#64;rezziemaven · 19 followers</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">269</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">12</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/srix"><img src="https://avatars.githubusercontent.com/u/5801636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srix"><b>Srix</b></a><br><sub>&#64;srix · 21 followers</sub></td>
+<td align="right"><b>272</b></td>
+<td align="right">240</td>
+<td align="right">21</td>
+<td align="right">0</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -342,9 +342,9 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/hyusap"><img src="https://avatars.githubusercontent.com/u/61765149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hyusap"><b>Ayush Paul</b></a><br><sub>&#64;hyusap · 77 followers</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">156</td>
-<td align="right">23</td>
+<td align="right"><b>208</b></td>
+<td align="right">159</td>
+<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>

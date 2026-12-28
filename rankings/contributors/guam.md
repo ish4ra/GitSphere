@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GU.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,23 +27,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/leonshimizu"><img src="https://avatars.githubusercontent.com/u/89651523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonshimizu"><b>Leon Shimizu</b></a><br><sub>&#64;leonshimizu · 5 followers</sub></td>
-<td align="right"><b>28,607</b></td>
-<td align="right">22,285</td>
-<td align="right">5,375</td>
-<td align="right">32</td>
-<td align="right">914</td>
+<td align="right"><b>32,661</b></td>
+<td align="right">25,423</td>
+<td align="right">6,063</td>
+<td align="right">44</td>
+<td align="right">1,130</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/xiaden"><img src="https://avatars.githubusercontent.com/u/3605480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaden"><b>Lucian Hardy</b></a><br><sub>&#64;xiaden · 3 followers</sub></td>
-<td align="right"><b>1,374</b></td>
-<td align="right">948</td>
-<td align="right">21</td>
-<td align="right">15</td>
-<td align="right">374</td>
-</tr>
-<tr>
-<td align="right">🥉</td>
 <td><a href="https://github.com/LloydBurris985"><img src="https://avatars.githubusercontent.com/u/222756941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LloydBurris985"><b>Lloyd Burris</b></a><br><sub>&#64;LloydBurris985 · 0 followers</sub></td>
 <td align="right"><b>947</b></td>
 <td align="right">946</td>
@@ -52,13 +43,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/dannikate"><img src="https://avatars.githubusercontent.com/u/71364766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dannikate"><b>Dannika</b></a><br><sub>&#64;dannikate · 9 followers</sub></td>
 <td align="right"><b>654</b></td>
 <td align="right">620</td>
 <td align="right">22</td>
 <td align="right">7</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td><a href="https://github.com/xiaden"><img src="https://avatars.githubusercontent.com/u/3605480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaden"><b>Lucian Hardy</b></a><br><sub>&#64;xiaden · 3 followers</sub></td>
+<td align="right"><b>338</b></td>
+<td align="right">320</td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -358,10 +358,10 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **5,375** | #1 |
+| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **6,063** | #1 |
 | 🥈 | [Tim](https://github.com/StoneyTi) <sub>&#64;StoneyTi</sub> | **23** | #6 |
-| 🥉 | [Dannika](https://github.com/dannikate) <sub>&#64;dannikate</sub> | **22** | #4 |
-| 4 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **21** | #2 |
+| 🥉 | [Dannika](https://github.com/dannikate) <sub>&#64;dannikate</sub> | **22** | #3 |
+| 4 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **10** | #4 |
 | 5 | [David Gogue](https://github.com/dagogue671) <sub>&#64;dagogue671</sub> | **4** | #8 |
 | 6 | [Renante B Baniaga](https://github.com/ReyBan82) <sub>&#64;ReyBan82</sub> | **3** | #15 |
 | 7 | [cidne](https://github.com/cidne) <sub>&#64;cidne</sub> | **2** | #22 |
@@ -376,10 +376,9 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **32** | #1 |
+| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **44** | #1 |
 | 🥈 | [Guam Hydrologic Survey](https://github.com/WERI-GHS) <sub>&#64;WERI-GHS</sub> | **21** | #9 |
-| 🥉 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **15** | #2 |
-| 4 | [Dannika](https://github.com/dannikate) <sub>&#64;dannikate</sub> | **7** | #4 |
+| 🥉 | [Dannika](https://github.com/dannikate) <sub>&#64;dannikate</sub> | **7** | #3 |
 
 </details>
 
@@ -388,10 +387,10 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **914** | #1 |
-| 🥈 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **374** | #2 |
-| 🥉 | [Chovin](https://github.com/Chovin) <sub>&#64;Chovin</sub> | **44** | #5 |
-| 4 | [Alexander Xavier](https://github.com/lexxiBlue) <sub>&#64;lexxiBlue</sub> | **9** | #21 |
+| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **1,130** | #1 |
+| 🥈 | [Chovin](https://github.com/Chovin) <sub>&#64;Chovin</sub> | **44** | #5 |
+| 🥉 | [Alexander Xavier](https://github.com/lexxiBlue) <sub>&#64;lexxiBlue</sub> | **9** | #21 |
+| 4 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **2** | #4 |
 | 5 | [Renante B Baniaga](https://github.com/ReyBan82) <sub>&#64;ReyBan82</sub> | **1** | #15 |
 | 6 | [Notfooledbyallyou](https://github.com/Duplexx52) <sub>&#64;Duplexx52</sub> | **1** | #27 |
 | 7 | [Oddbrother](https://github.com/Oddbrother) <sub>&#64;Oddbrother</sub> | **1** | #28 |

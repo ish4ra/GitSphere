@@ -36,26 +36,26 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Kzoeps"><img src="https://avatars.githubusercontent.com/u/36099147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kzoeps"><b>Karma Zoepa Yoezer</b></a><br><sub>&#64;Kzoeps · 31 followers</sub></td>
-<td align="right"><b>3,794</b></td>
-<td align="right">3,017</td>
-<td align="right">648</td>
+<td align="right"><b>3,980</b></td>
+<td align="right">3,160</td>
+<td align="right">691</td>
 <td align="right">69</td>
 <td align="right">43</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Joi"><img src="https://avatars.githubusercontent.com/u/19930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joi"><b>Joi Ito</b></a><br><sub>&#64;Joi · 131 followers</sub></td>
-<td align="right"><b>2,215</b></td>
-<td align="right">1,716</td>
-<td align="right">271</td>
+<td align="right"><b>2,210</b></td>
+<td align="right">1,710</td>
+<td align="right">272</td>
 <td align="right">3</td>
-<td align="right">187</td>
+<td align="right">189</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/yesheytenzin"><img src="https://avatars.githubusercontent.com/u/133156653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesheytenzin"><b>Yeshey Tenzin</b></a><br><sub>&#64;yesheytenzin · 19 followers</sub></td>
-<td align="right"><b>1,332</b></td>
-<td align="right">1,200</td>
+<td><a href="https://github.com/yesheytenzin"><img src="https://avatars.githubusercontent.com/u/133156653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesheytenzin"><b>Yeshey Tenzin</b></a><br><sub>&#64;yesheytenzin · 20 followers</sub></td>
+<td align="right"><b>1,389</b></td>
+<td align="right">1,256</td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">46</td>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/sangayt1997"><img src="https://avatars.githubusercontent.com/u/59992112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangayt1997"><b>Sangay Thinley</b></a><br><sub>&#64;sangayt1997 · 32 followers</sub></td>
-<td align="right"><b>732</b></td>
-<td align="right">566</td>
+<td align="right"><b>735</b></td>
+<td align="right">569</td>
 <td align="right">140</td>
 <td align="right">0</td>
 <td align="right">17</td>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Tshewang2022"><img src="https://avatars.githubusercontent.com/u/118587238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tshewang2022"><b>Tshewang Gyaltshen</b></a><br><sub>&#64;Tshewang2022 · 3 followers</sub></td>
+<td><a href="https://github.com/Tshewang2022"><img src="https://avatars.githubusercontent.com/u/118587238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tshewang2022"><b>Tshewang Gyaltshen</b></a><br><sub>&#64;Tshewang2022 · 4 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">105</td>
 <td align="right">1</td>
@@ -1172,8 +1172,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Karma Zoepa Yoezer](https://github.com/Kzoeps) <sub>&#64;Kzoeps</sub> | **648** | #2 |
-| 🥈 | [Joi Ito](https://github.com/Joi) <sub>&#64;Joi</sub> | **271** | #3 |
+| 🥇 | [Karma Zoepa Yoezer](https://github.com/Kzoeps) <sub>&#64;Kzoeps</sub> | **691** | #2 |
+| 🥈 | [Joi Ito](https://github.com/Joi) <sub>&#64;Joi</sub> | **272** | #3 |
 | 🥉 | [Sundra Builds](https://github.com/Bomjan) <sub>&#64;Bomjan</sub> | **200** | #5 |
 | 4 | [Sangay Thinley](https://github.com/sangayt1997) <sub>&#64;sangayt1997</sub> | **140** | #7 |
 | 5 | [Choedra Gyamtsho](https://github.com/Choedra) <sub>&#64;Choedra</sub> | **126** | #8 |
@@ -1208,7 +1208,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Joi Ito](https://github.com/Joi) <sub>&#64;Joi</sub> | **187** | #3 |
+| 🥇 | [Joi Ito](https://github.com/Joi) <sub>&#64;Joi</sub> | **189** | #3 |
 | 🥈 | [Yeshey Tenzin](https://github.com/yesheytenzin) <sub>&#64;yesheytenzin</sub> | **46** | #4 |
 | 🥉 | [Karma Zoepa Yoezer](https://github.com/Kzoeps) <sub>&#64;Kzoeps</sub> | **43** | #2 |
 | 4 | [Sangay Thinley](https://github.com/sangayt1997) <sub>&#64;sangayt1997</sub> | **17** | #7 |

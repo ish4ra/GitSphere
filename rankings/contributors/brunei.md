@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/DannyRidz"><img src="https://avatars.githubusercontent.com/u/215490395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DannyRidz"><b>Daniel Ridzwan Bin Mohamad</b></a><br><sub>&#64;DannyRidz · 0 followers</sub></td>
-<td align="right"><b>693</b></td>
-<td align="right">619</td>
+<td align="right"><b>698</b></td>
+<td align="right">624</td>
 <td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -72,16 +72,16 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Qoyyuum"><img src="https://avatars.githubusercontent.com/u/971309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qoyyuum"><b>Abdul Qoyyuum</b></a><br><sub>&#64;Qoyyuum · 54 followers</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">284</td>
 <td align="right">38</td>
 <td align="right">4</td>
-<td align="right">28</td>
+<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/danialothman"><img src="https://avatars.githubusercontent.com/u/10879981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danialothman"><b>Danial Othman</b></a><br><sub>&#64;danialothman · 13 followers</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">196</td>
 <td align="right">100</td>
 <td align="right">0</td>
@@ -984,7 +984,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **28** | #6 |
+| 🥇 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **27** | #6 |
 | 🥈 | [Amirul Menjeni](https://github.com/amirulmenjeni) <sub>&#64;amirulmenjeni</sub> | **23** | #5 |
 | 🥉 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **12** | #21 |
 | 4 | [Badli Al Rashid](https://github.com/theothernighttheotherday) <sub>&#64;theothernighttheotherday</sub> | **10** | #63 |

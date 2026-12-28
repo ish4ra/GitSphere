@@ -410,8 +410,8 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/AndyMik90"><img src="https://avatars.githubusercontent.com/u/119136210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndyMik90"><b>André Mikalsen</b></a><br><sub>&#64;AndyMik90</sub></td>
-<td align="right"><b>563</b></td>
-<td align="right">3</td>
+<td align="right"><b>562</b></td>
+<td align="right">4</td>
 <td><sub>Norway</sub></td>
 </tr>
 <tr>
@@ -460,7 +460,7 @@
 <td align="right">63</td>
 <td><a href="https://github.com/LukasMosser"><img src="https://avatars.githubusercontent.com/u/4195648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LukasMosser"><b>Lukas Mosser</b></a><br><sub>&#64;LukasMosser</sub></td>
 <td align="right"><b>496</b></td>
-<td align="right">79</td>
+<td align="right">84</td>
 <td><sub>Stavanger, Norway</sub></td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/evenstensberg"><img src="https://avatars.githubusercontent.com/u/16735925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evenstensberg"><b>Even Stensberg</b></a><br><sub>&#64;evenstensberg</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">150</td>
 <td><sub>🇳🇴</sub></td>
 </tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

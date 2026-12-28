@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/pjdurden"><img src="https://avatars.githubusercontent.com/u/48603194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjdurden"><b>Prajjwal Chittori</b></a><br><sub>&#64;pjdurden</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">182</td>
+<td align="right"><b>152</b></td>
+<td align="right">183</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>

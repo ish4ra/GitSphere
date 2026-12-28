@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/bengris32"><img src="https://avatars.githubusercontent.com/u/74118785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bengris32"><b>Ben</b></a><br><sub>&#64;bengris32 · 243 followers</sub></td>
-<td align="right"><b>6,810</b></td>
-<td align="right">6,799</td>
+<td align="right"><b>6,830</b></td>
+<td align="right">6,819</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/PerpetualBeta"><img src="https://avatars.githubusercontent.com/u/532210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerpetualBeta"><b>Jonathan M. Hollin</b></a><br><sub>&#64;PerpetualBeta · 16 followers</sub></td>
-<td align="right"><b>942</b></td>
-<td align="right">842</td>
+<td align="right"><b>943</b></td>
+<td align="right">843</td>
 <td align="right">43</td>
 <td align="right">2</td>
 <td align="right">6</td>
@@ -72,10 +72,10 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/bllbtnd"><img src="https://avatars.githubusercontent.com/u/61012751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bllbtnd"><b>Balla Botond</b></a><br><sub>&#64;bllbtnd · 7 followers</sub></td>
-<td align="right"><b>699</b></td>
-<td align="right">654</td>
-<td align="right">10</td>
-<td align="right">9</td>
+<td align="right"><b>714</b></td>
+<td align="right">665</td>
+<td align="right">12</td>
+<td align="right">11</td>
 <td align="right">5</td>
 </tr>
 <tr>
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/craigiswayne"><img src="https://avatars.githubusercontent.com/u/5500952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craigiswayne"><b>Craig Wayne</b></a><br><sub>&#64;craigiswayne · 13 followers</sub></td>
-<td align="right"><b>650</b></td>
-<td align="right">558</td>
+<td align="right"><b>627</b></td>
+<td align="right">535</td>
 <td align="right">84</td>
 <td align="right">4</td>
 <td align="right">1</td>
@@ -1005,7 +1005,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Dan Stacey](https://github.com/stacedan) <sub>&#64;stacedan</sub> | **30** | #24 |
 | 🥈 | [Jason Callister](https://github.com/manxjason) <sub>&#64;manxjason</sub> | **21** | #60 |
-| 🥉 | [Balla Botond](https://github.com/bllbtnd) <sub>&#64;bllbtnd</sub> | **9** | #6 |
+| 🥉 | [Balla Botond](https://github.com/bllbtnd) <sub>&#64;bllbtnd</sub> | **11** | #6 |
 | 4 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **4** | #8 |
 | 5 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **2** | #4 |
 | 6 | [Maycon Douglas](https://github.com/mayconht) <sub>&#64;mayconht</sub> | **2** | #46 |

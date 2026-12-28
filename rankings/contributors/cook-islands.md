@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../cook-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 35</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 11</sub> |
+| <a href="../cook-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 35</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 12</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>11</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;126 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>12</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;174 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CK.json">JSON</a>
 
 </div>
 
@@ -35,6 +35,15 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><a href="https://github.com/orderoflightministry"><img src="https://avatars.githubusercontent.com/u/308154327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orderoflightministry"><b>Order of Light Ministry</b></a><br><sub>&#64;orderoflightministry · 0 followers</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">22</td>
+<td align="right">23</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><a href="https://github.com/niejiangnangithub"><img src="https://avatars.githubusercontent.com/u/26460902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niejiangnangithub"><b>JIANGNAN NIE</b></a><br><sub>&#64;niejiangnangithub · 0 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
@@ -43,7 +52,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
 <td><a href="https://github.com/weareomniscienti"><img src="https://avatars.githubusercontent.com/u/285826812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weareomniscienti"><b>omniscienti.com</b></a><br><sub>&#64;weareomniscienti · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -52,7 +61,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/FriedKhan"><img src="https://avatars.githubusercontent.com/u/19413019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FriedKhan"><b>Fried</b></a><br><sub>&#64;FriedKhan · 4 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -61,7 +70,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/tumunu"><img src="https://avatars.githubusercontent.com/u/64875065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tumunu"><b>Tumunu Collective</b></a><br><sub>&#64;tumunu · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -70,7 +79,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/SchanielDiffmann"><img src="https://avatars.githubusercontent.com/u/170527406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SchanielDiffmann"><b>BenLaurinFranz</b></a><br><sub>&#64;SchanielDiffmann · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -79,7 +88,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/AMarkets1"><img src="https://avatars.githubusercontent.com/u/345753979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AMarkets1"><b>AMarkets</b></a><br><sub>&#64;AMarkets1 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -88,7 +97,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/AMarkets12"><img src="https://avatars.githubusercontent.com/u/354893935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AMarkets12"><b>AMarkets</b></a><br><sub>&#64;AMarkets12 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -97,7 +106,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/ano-tisam"><img src="https://avatars.githubusercontent.com/u/172625196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ano-tisam"><b>Ano Tisam</b></a><br><sub>&#64;ano-tisam · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -106,7 +115,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/git2010-code"><img src="https://avatars.githubusercontent.com/u/265501307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/git2010-code"><b>Rebeka Buchanan</b></a><br><sub>&#64;git2010-code · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -115,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/VibeWorX"><img src="https://avatars.githubusercontent.com/u/258183663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VibeWorX"><b>VibeWorX</b></a><br><sub>&#64;VibeWorX · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -133,7 +142,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [cacamelio](https://github.com/cacamelio) <sub>&#64;cacamelio</sub> | **7** | #1 |
+| 🥇 | [Order of Light Ministry](https://github.com/orderoflightministry) <sub>&#64;orderoflightministry</sub> | **23** | #2 |
+| 🥈 | [cacamelio](https://github.com/cacamelio) <sub>&#64;cacamelio</sub> | **7** | #1 |
 
 </details>
 
@@ -149,8 +159,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 34 of 35 discovered developers (1 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 35 of 35 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

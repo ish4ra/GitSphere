@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,27 +27,27 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/miohtama"><img src="https://avatars.githubusercontent.com/u/49922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miohtama"><b>Mikko Ohtamaa</b></a><br><sub>&#64;miohtama · 572 followers</sub></td>
-<td align="right"><b>6,363</b></td>
-<td align="right">4,086</td>
-<td align="right">2,234</td>
-<td align="right">7</td>
-<td align="right">33</td>
+<td align="right"><b>6,432</b></td>
+<td align="right">4,115</td>
+<td align="right">2,263</td>
+<td align="right">8</td>
+<td align="right">43</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Industrial"><img src="https://avatars.githubusercontent.com/u/3317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Industrial"><b>Tom Wieland</b></a><br><sub>&#64;Industrial · 70 followers</sub></td>
-<td align="right"><b>4,550</b></td>
-<td align="right">2,979</td>
-<td align="right">807</td>
+<td align="right"><b>5,019</b></td>
+<td align="right">3,140</td>
+<td align="right">957</td>
 <td align="right">1</td>
-<td align="right">750</td>
+<td align="right">902</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/sproates"><img src="https://avatars.githubusercontent.com/u/218187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sproates"><b>sproates</b></a><br><sub>&#64;sproates · 4 followers</sub></td>
-<td align="right"><b>2,702</b></td>
-<td align="right">1,184</td>
-<td align="right">1,352</td>
+<td align="right"><b>2,820</b></td>
+<td align="right">1,228</td>
+<td align="right">1,426</td>
 <td align="right">27</td>
 <td align="right">127</td>
 </tr>
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ajedrezpremium"><img src="https://avatars.githubusercontent.com/u/233552082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajedrezpremium"><b>Ajedrez Premium</b></a><br><sub>&#64;ajedrezpremium · 1 followers</sub></td>
-<td align="right"><b>660</b></td>
-<td align="right">643</td>
+<td align="right"><b>741</b></td>
+<td align="right">724</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -745,9 +745,9 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **2,234** | #1 |
-| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **1,352** | #3 |
-| 🥉 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **807** | #2 |
+| 🥇 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **2,263** | #1 |
+| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **1,426** | #3 |
+| 🥉 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **957** | #2 |
 | 4 | [Harry Northam](https://github.com/harrynortham) <sub>&#64;harrynortham</sub> | **541** | #4 |
 | 5 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **80** | #8 |
 | 6 | [Artem Soldatkin](https://github.com/ArtemSoldatkin) <sub>&#64;ArtemSoldatkin</sub> | **73** | #6 |
@@ -765,7 +765,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **27** | #3 |
 | 🥈 | [Natalie Mclaren](https://github.com/nats12) <sub>&#64;nats12</sub> | **21** | #21 |
-| 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **7** | #1 |
+| 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **8** | #1 |
 | 4 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **2** | #8 |
 | 5 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **1** | #2 |
 | 6 | [Andrew](https://github.com/ElAndy94) <sub>&#64;ElAndy94</sub> | **1** | #60 |
@@ -777,9 +777,9 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **750** | #2 |
+| 🥇 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **902** | #2 |
 | 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **127** | #3 |
-| 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **33** | #1 |
+| 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **43** | #1 |
 | 4 | [Kieren](https://github.com/kierennicolas) <sub>&#64;kierennicolas</sub> | **13** | #19 |
 | 5 | [James Caruana](https://github.com/jcaruana09) <sub>&#64;jcaruana09</sub> | **11** | #22 |
 | 6 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **8** | #8 |

@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/koromaalhajiabu"><img src="https://avatars.githubusercontent.com/u/207446783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koromaalhajiabu"><b>Alhaji Abu Koroma</b></a><br><sub>&#64;koromaalhajiabu · 0 followers</sub></td>
-<td align="right"><b>6,815</b></td>
-<td align="right">6,481</td>
-<td align="right">313</td>
+<td align="right"><b>7,133</b></td>
+<td align="right">6,798</td>
+<td align="right">314</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1259,7 +1259,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Momodu Kamara-Kolleh](https://github.com/mkk2026) <sub>&#64;mkk2026</sub> | **505** | #11 |
 | 🥈 | [MatMove](https://github.com/matmovesl-oss) <sub>&#64;matmovesl-oss</sub> | **338** | #6 |
-| 🥉 | [Alhaji Abu Koroma](https://github.com/koromaalhajiabu) <sub>&#64;koromaalhajiabu</sub> | **313** | #1 |
+| 🥉 | [Alhaji Abu Koroma](https://github.com/koromaalhajiabu) <sub>&#64;koromaalhajiabu</sub> | **314** | #1 |
 | 4 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **256** | #5 |
 | 5 | [Hawa Kallon](https://github.com/HawaKallon) <sub>&#64;HawaKallon</sub> | **168** | #3 |
 | 6 | [Saidu](https://github.com/saidubundukamara) <sub>&#64;saidubundukamara</sub> | **158** | #2 |
