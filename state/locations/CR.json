@@ -6,9 +6,9 @@
 "terms": {"count":58,"fingerprint":"58:ac17d7be"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Costa Rica","kind":"organizations","queue":[{"metric":[48,95],"created":null,"cursor":null,"page":1},{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T00:25:04.133Z","stats":{"splits":21,"leaves":20,"pages":20}},
+"active": {"term":"Costa Rica","kind":"organizations","queue":[{"metric":[6,11],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T00:25:04.133Z","stats":{"splits":24,"leaves":23,"pages":23}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":414,"pages":348,"accounts":14832},
+"stats": {"requests":420,"pages":351,"accounts":14913},
 "updatedAt": "2026-12-26T00:25:04.133Z"
 }

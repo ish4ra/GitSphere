@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;482k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;480k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UZ.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/CodesByUmar"><img src="https://avatars.githubusercontent.com/u/193395601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodesByUmar"><b>Muhammad Umar Asatillayev</b></a><br><sub>&#64;CodesByUmar · 159 followers</sub></td>
-<td align="right"><b>68,009</b></td>
-<td align="right">67,918</td>
+<td align="right"><b>66,504</b></td>
+<td align="right">66,415</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -125,19 +125,19 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/abbosch1k"><img src="https://avatars.githubusercontent.com/u/205307435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbosch1k"><b>tasher</b></a><br><sub>&#64;abbosch1k · 160 followers</sub></td>
-<td align="right"><b>3,041</b></td>
-<td align="right">2,938</td>
-<td align="right">2</td>
+<td><a href="https://github.com/phanthom335"><img src="https://avatars.githubusercontent.com/u/244536535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phanthom335"><b>phanthom</b></a><br><sub>&#64;phanthom335 · 150 followers</sub></td>
+<td align="right"><b>2,935</b></td>
+<td align="right">2,837</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/phanthom335"><img src="https://avatars.githubusercontent.com/u/244536535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phanthom335"><b>phanthom</b></a><br><sub>&#64;phanthom335 · 150 followers</sub></td>
-<td align="right"><b>2,935</b></td>
-<td align="right">2,837</td>
-<td align="right">0</td>
+<td><a href="https://github.com/abbosch1k"><img src="https://avatars.githubusercontent.com/u/205307435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbosch1k"><b>tasher</b></a><br><sub>&#64;abbosch1k · 160 followers</sub></td>
+<td align="right"><b>2,891</b></td>
+<td align="right">2,788</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

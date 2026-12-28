@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/americo"><img src="https://avatars.githubusercontent.com/u/62674418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/americo"><b>Américo Júnior</b></a><br><sub>&#64;americo</sub></td>
-<td align="right"><b>153</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">61</td>
 <td><sub>Mozambique</sub></td>
 </tr>
@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/IvanBila"><img src="https://avatars.githubusercontent.com/u/13482373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IvanBila"><b>Connoisseur</b></a><br><sub>&#64;IvanBila</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">7</td>
+<td align="right"><b>136</b></td>
+<td align="right">8</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>

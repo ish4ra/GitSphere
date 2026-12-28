@@ -270,21 +270,21 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/T4z4r"><img src="https://avatars.githubusercontent.com/u/121530115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T4z4r"><b>Baltazar Christian</b></a><br><sub>&#64;T4z4r</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">104</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/EvilmaxSec"><img src="https://avatars.githubusercontent.com/u/190258466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvilmaxSec"><b>Evil-Maximum-Security</b></a><br><sub>&#64;EvilmaxSec</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">4</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/BaharaJr"><img src="https://avatars.githubusercontent.com/u/41388684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaharaJr"><b>Bennett Benedict</b></a><br><sub>&#64;BaharaJr</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">176</td>
 <td><sub>Dar Es Salaam, Tanzania</sub></td>
 </tr>

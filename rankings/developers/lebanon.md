@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/rafeasaayfan"><img src="https://avatars.githubusercontent.com/u/137558795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafeasaayfan"><b>Rafeh Saayfan</b></a><br><sub>&#64;rafeasaayfan</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">9</td>
 <td><sub>lebanon</sub></td>
 </tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/Moemen12"><img src="https://avatars.githubusercontent.com/u/99843903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moemen12"><b>moemen saadeh</b></a><br><sub>&#64;Moemen12</sub></td>
 <td align="right"><b>61</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>

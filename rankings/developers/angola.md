@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/eliezerantonio"><img src="https://avatars.githubusercontent.com/u/47981638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliezerantonio"><b>Eliezer António</b></a><br><sub>&#64;eliezerantonio</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">202</td>
 <td><sub>Angola-Huíla</sub></td>
 </tr>
@@ -283,23 +283,23 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/PedroMakengo"><img src="https://avatars.githubusercontent.com/u/61626420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PedroMakengo"><b>Pedro Makengo</b></a><br><sub>&#64;PedroMakengo</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">209</td>
+<td><sub>Angola</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/luteroelavoco"><img src="https://avatars.githubusercontent.com/u/40244138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luteroelavoco"><b>Lutero Elavoco</b></a><br><sub>&#64;luteroelavoco</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">53</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/ricardocamisa"><img src="https://avatars.githubusercontent.com/u/70891837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricardocamisa"><b>Ricardo Camisa</b></a><br><sub>&#64;ricardocamisa</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">23</td>
-<td><sub>Angola</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/PedroMakengo"><img src="https://avatars.githubusercontent.com/u/61626420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PedroMakengo"><b>Pedro Makengo</b></a><br><sub>&#64;PedroMakengo</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">208</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>

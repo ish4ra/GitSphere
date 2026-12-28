@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/issaiass"><img src="https://avatars.githubusercontent.com/u/4116031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/issaiass"><b>Rangel Isaías Alvarado Walles</b></a><br><sub>&#64;issaiass</sub></td>
 <td align="right"><b>93</b></td>
-<td align="right">125</td>
+<td align="right">127</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/Commandtechno"><img src="https://avatars.githubusercontent.com/u/68407783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Commandtechno"><b>Techno</b></a><br><sub>&#64;Commandtechno</sub></td>
 <td align="right"><b>49</b></td>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><sub>David, Panama</sub></td>
 </tr>
 <tr>

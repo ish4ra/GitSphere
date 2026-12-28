@@ -276,16 +276,16 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/dgerardoflores"><img src="https://avatars.githubusercontent.com/u/30551778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgerardoflores"><b>Gerardo Flores</b></a><br><sub>&#64;dgerardoflores</sub></td>
+<td><a href="https://github.com/Alejandroq12"><img src="https://avatars.githubusercontent.com/u/95459740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alejandroq12"><b>Julio Quezada</b></a><br><sub>&#64;Alejandroq12</sub></td>
 <td align="right"><b>131</b></td>
-<td align="right">14</td>
+<td align="right">12</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Alejandroq12"><img src="https://avatars.githubusercontent.com/u/95459740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alejandroq12"><b>Julio Quezada</b></a><br><sub>&#64;Alejandroq12</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">12</td>
+<td><a href="https://github.com/dgerardoflores"><img src="https://avatars.githubusercontent.com/u/30551778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgerardoflores"><b>Gerardo Flores</b></a><br><sub>&#64;dgerardoflores</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">15</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>

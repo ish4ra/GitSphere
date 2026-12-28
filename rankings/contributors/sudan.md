@@ -939,9 +939,9 @@
 | 103 | [sam](https://github.com/sameryousif) <sub>&#64;sameryousif</sub> | **89** | 85 | 1 | 1 | 1 |
 | 104 | [Osman Addoma](https://github.com/osmanadamaddoma) <sub>&#64;osmanadamaddoma</sub> | **89** | 85 | 0 | 0 | 0 |
 | 105 | [Ass&#64;d](https://github.com/assadabdo) <sub>&#64;assadabdo</sub> | **88** | 74 | 0 | 0 | 0 |
-| 106 | [mohamed&#95;anwer](https://github.com/wdanwer99) <sub>&#64;wdanwer99</sub> | **87** | 78 | 0 | 0 | 0 |
-| 107 | [Mohammed Mubarak](https://github.com/mmubarak0) <sub>&#64;mmubarak0</sub> | **86** | 78 | 5 | 0 | 0 |
-| 108 | [Mahmoud Hassan Ahmed](https://github.com/DrRoot85) <sub>&#64;DrRoot85</sub> | **86** | 61 | 3 | 0 | 1 |
+| 106 | [Mahmoud Hassan Ahmed](https://github.com/DrRoot85) <sub>&#64;DrRoot85</sub> | **88** | 61 | 3 | 0 | 2 |
+| 107 | [mohamed&#95;anwer](https://github.com/wdanwer99) <sub>&#64;wdanwer99</sub> | **87** | 78 | 0 | 0 | 0 |
+| 108 | [Mohammed Mubarak](https://github.com/mmubarak0) <sub>&#64;mmubarak0</sub> | **86** | 78 | 5 | 0 | 0 |
 | 109 | [&#95;&#95;YoxiF&#95;&#95;](https://github.com/YoussifCodes) <sub>&#64;YoussifCodes</sub> | **84** | 78 | 0 | 0 | 0 |
 | 110 | [Musab Mohamed](https://github.com/Musab333) <sub>&#64;Musab333</sub> | **84** | 73 | 0 | 0 | 0 |
 | 111 | [Harith Siddiq](https://github.com/harithsiddiq) <sub>&#64;harithsiddiq</sub> | **84** | 61 | 9 | 0 | 0 |

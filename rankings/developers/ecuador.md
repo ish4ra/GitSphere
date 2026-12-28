@@ -143,16 +143,16 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/yjot-dev"><img src="https://avatars.githubusercontent.com/u/65629345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjot-dev"><b>YASSER ORTIZ T.</b></a><br><sub>&#64;yjot-dev</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">14</td>
+<td><a href="https://github.com/br-programmer"><img src="https://avatars.githubusercontent.com/u/30538983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/br-programmer"><b>Brayan Cantos</b></a><br><sub>&#64;br-programmer</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">33</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/br-programmer"><img src="https://avatars.githubusercontent.com/u/30538983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/br-programmer"><b>Brayan Cantos</b></a><br><sub>&#64;br-programmer</sub></td>
+<td><a href="https://github.com/yjot-dev"><img src="https://avatars.githubusercontent.com/u/65629345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjot-dev"><b>YASSER ORTIZ T.</b></a><br><sub>&#64;yjot-dev</sub></td>
 <td align="right"><b>133</b></td>
-<td align="right">33</td>
+<td align="right">14</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
@@ -256,8 +256,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/bayasdev"><img src="https://avatars.githubusercontent.com/u/49411169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayasdev"><b>Victor Bayas</b></a><br><sub>&#64;bayasdev</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">21</td>
+<td align="right"><b>96</b></td>
+<td align="right">22</td>
 <td><sub>Quito</sub></td>
 </tr>
 <tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/elkuku"><img src="https://avatars.githubusercontent.com/u/33978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elkuku"><b>Nikolai Plath</b></a><br><sub>&#64;elkuku</sub></td>
 <td align="right"><b>92</b></td>
-<td align="right">202</td>
+<td align="right">205</td>
 <td><sub>Atacames - Ecuador</sub></td>
 </tr>
 <tr>

@@ -216,10 +216,10 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Jaxelr"><img src="https://avatars.githubusercontent.com/u/5913008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jaxelr"><b>Jaxel Rojas Lopez</b></a><br><sub>&#64;Jaxelr · 57 followers</sub></td>
-<td align="right"><b>1,186</b></td>
-<td align="right">1,001</td>
+<td align="right"><b>1,201</b></td>
+<td align="right">1,012</td>
 <td align="right">78</td>
-<td align="right">57</td>
+<td align="right">60</td>
 <td align="right">30</td>
 </tr>
 <tr>
@@ -948,11 +948,11 @@
 | 112 | [AJ Yawn](https://github.com/ajy0127) <sub>&#64;ajy0127</sub> | **226** | 108 | 97 | 10 | 2 |
 | 113 | [J. Enrique Peraza, MEngEE](https://github.com/perazaharmonics) <sub>&#64;perazaharmonics</sub> | **224** | 220 | 1 | 0 | 0 |
 | 114 | [Taimara Colón López](https://github.com/TaimaraColon) <sub>&#64;TaimaraColon</sub> | **224** | 7 | 5 | 188 | 7 |
-| 115 | [Armando Jimenez](https://github.com/armandojimenez) <sub>&#64;armandojimenez</sub> | **221** | 196 | 0 | 0 | 0 |
-| 116 | [fjfontanez](https://github.com/fjfontanez) <sub>&#64;fjfontanez</sub> | **216** | 155 | 29 | 0 | 30 |
-| 117 | [Alexander Rivas](https://github.com/acrcpr21) <sub>&#64;acrcpr21</sub> | **212** | 202 | 3 | 0 | 0 |
-| 118 | [Rikion](https://github.com/Trukitro) <sub>&#64;Trukitro</sub> | **205** | 184 | 10 | 0 | 0 |
-| 119 | [Roberto Rodriguez](https://github.com/prfiredragon) <sub>&#64;prfiredragon</sub> | **203** | 159 | 16 | 1 | 1 |
+| 115 | [Roberto Rodriguez](https://github.com/prfiredragon) <sub>&#64;prfiredragon</sub> | **223** | 178 | 16 | 1 | 1 |
+| 116 | [Armando Jimenez](https://github.com/armandojimenez) <sub>&#64;armandojimenez</sub> | **221** | 196 | 0 | 0 | 0 |
+| 117 | [fjfontanez](https://github.com/fjfontanez) <sub>&#64;fjfontanez</sub> | **216** | 155 | 29 | 0 | 30 |
+| 118 | [Alexander Rivas](https://github.com/acrcpr21) <sub>&#64;acrcpr21</sub> | **212** | 202 | 3 | 0 | 0 |
+| 119 | [Rikion](https://github.com/Trukitro) <sub>&#64;Trukitro</sub> | **205** | 184 | 10 | 0 | 0 |
 | 120 | [JP](https://github.com/diydigitaldreams) <sub>&#64;diydigitaldreams</sub> | **202** | 174 | 14 | 0 | 1 |
 | 121 | [Juan González Ramos](https://github.com/lebaguette123) <sub>&#64;lebaguette123</sub> | **200** | 167 | 1 | 1 | 0 |
 | 122 | [Charles Crain](https://github.com/charlescrain) <sub>&#64;charlescrain</sub> | **199** | 127 | 61 | 10 | 0 |
@@ -1635,7 +1635,7 @@
 | 5 | [Jean P. I. Sánchez](https://github.com/JeanSanchezFelix) <sub>&#64;JeanSanchezFelix</sub> | **89** | #74 |
 | 6 | [Brett Heap](https://github.com/brettheap) <sub>&#64;brettheap</sub> | **76** | #1 |
 | 7 | [Shawn Tabrizi](https://github.com/shawntabrizi) <sub>&#64;shawntabrizi</sub> | **63** | #9 |
-| 8 | [Jaxel Rojas Lopez](https://github.com/Jaxelr) <sub>&#64;Jaxelr</sub> | **57** | #22 |
+| 8 | [Jaxel Rojas Lopez](https://github.com/Jaxelr) <sub>&#64;Jaxelr</sub> | **60** | #22 |
 | 9 | [Yamilette C. Alemañy Vázquez](https://github.com/yamilette-alemany) <sub>&#64;yamilette-alemany</sub> | **47** | #158 |
 | 10 | [Leanelys González Orama](https://github.com/leanelys) <sub>&#64;leanelys</sub> | **41** | #229 |
 

@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/wannaphong"><img src="https://avatars.githubusercontent.com/u/8536487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wannaphong"><b>Wannaphong Phatthiyaphaibun</b></a><br><sub>&#64;wannaphong</sub></td>
-<td align="right"><b>400</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">695</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -792,9 +792,9 @@
 | 158 | [Ben](https://github.com/zfben) <sub>&#64;zfben</sub> | **158** | 101 | <sub>Bangkok, Thailand</sub> |
 | 159 | [Ye Lwin Oo](https://github.com/YeLwinOo-Steve) <sub>&#64;YeLwinOo-Steve</sub> | **157** | 68 | <sub>Thailand</sub> |
 | 160 | [Juk - Chukkrit V.](https://github.com/jukbot) <sub>&#64;jukbot</sub> | **156** | 245 | <sub>Bangkok, Thailand</sub> |
-| 161 | [OCR-tech](https://github.com/OCR-tech) <sub>&#64;OCR-tech</sub> | **156** | 9 | <sub>Bangkok, Thailand</sub> |
-| 162 | [Piyush Chauhan](https://github.com/piyushchauhan2011) <sub>&#64;piyushchauhan2011</sub> | **155** | 361 | <sub>Bangkok, Thailand</sub> |
-| 163 | [Sudo](https://github.com/sudoingX) <sub>&#64;sudoingX</sub> | **155** | 16 | <sub>Bangkok</sub> |
+| 161 | [Sudo](https://github.com/sudoingX) <sub>&#64;sudoingX</sub> | **156** | 16 | <sub>Bangkok</sub> |
+| 162 | [OCR-tech](https://github.com/OCR-tech) <sub>&#64;OCR-tech</sub> | **156** | 9 | <sub>Bangkok, Thailand</sub> |
+| 163 | [Piyush Chauhan](https://github.com/piyushchauhan2011) <sub>&#64;piyushchauhan2011</sub> | **155** | 361 | <sub>Bangkok, Thailand</sub> |
 | 164 | [Vee Satayamas](https://github.com/veer66) <sub>&#64;veer66</sub> | **154** | 318 | <sub>Thailand</sub> |
 | 165 | [Prawee Wongsa](https://github.com/prawee) <sub>&#64;prawee</sub> | **153** | 439 | <sub>LakSi , Bangkok , Thailand</sub> |
 | 166 | [Nathachai Thongniran](https://github.com/jojoee) <sub>&#64;jojoee</sub> | **153** | 98 | <sub>Bangkok Thailand</sub> |
@@ -825,8 +825,8 @@
 | 191 | [LongCat](https://github.com/pich4ya) <sub>&#64;pich4ya</sub> | **139** | 51 | <sub>Bangkok, Thailand</sub> |
 | 192 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **138** | 4 | <sub>bangkok</sub> |
 | 193 | [Theeraphol Wattanavekin](https://github.com/parnurzeal) <sub>&#64;parnurzeal</sub> | **137** | 126 | <sub>Bangkok</sub> |
-| 194 | [Kitpipat Jaritwong](https://github.com/Gusb3ll) <sub>&#64;Gusb3ll</sub> | **136** | 82 | <sub>Thailand</sub> |
-| 195 | [Parinthapat Pengpun](https://github.com/parinzee) <sub>&#64;parinzee</sub> | **136** | 54 | <sub>Thailand</sub> |
+| 194 | [Parinthapat Pengpun](https://github.com/parinzee) <sub>&#64;parinzee</sub> | **137** | 54 | <sub>Thailand</sub> |
+| 195 | [Kitpipat Jaritwong](https://github.com/Gusb3ll) <sub>&#64;Gusb3ll</sub> | **136** | 82 | <sub>Thailand</sub> |
 | 196 | [Whaletrucker Reef](https://github.com/scutuatua-crypto) <sub>&#64;scutuatua-crypto</sub> | **136** | 39 | <sub>Koh tao Thailand</sub> |
 | 197 | [Watchakorn Buddeewong](https://github.com/watchakorn-18k) <sub>&#64;watchakorn-18k</sub> | **135** | 169 | <sub>Pak Chong, Nakhon Ratchasima, T…</sub> |
 | 198 | [WORXKiT](https://github.com/WORXKiT) <sub>&#64;WORXKiT</sub> | **135** | 95 | <sub>Thailand</sub> |
@@ -1412,7 +1412,7 @@
 | 754 | [Chalermporn Posoppitakwong](https://github.com/chalermporn) <sub>&#64;chalermporn</sub> | **45** | 592 | <sub>Bangkok, Thailand</sub> |
 | 755 | [Lance Linder](https://github.com/llinder) <sub>&#64;llinder</sub> | **45** | 178 | <sub>UnitedStates / Thailand</sub> |
 | 756 | [Wanpat Anantapan](https://github.com/oneplus1000) <sub>&#64;oneplus1000</sub> | **45** | 91 | <sub>Thailand</sub> |
-| 757 | [Chanwit Settavongsin](https://github.com/max180643) <sub>&#64;max180643</sub> | **45** | 85 | <sub>Thailand</sub> |
+| 757 | [Chanwit Settavongsin](https://github.com/max180643) <sub>&#64;max180643</sub> | **45** | 86 | <sub>Thailand</sub> |
 | 758 | [Rom&#39;s](https://github.com/Roms1383) <sub>&#64;Roms1383</sub> | **45** | 78 | <sub>Chiang Mai, Thailand</sub> |
 | 759 | [Khemmathiti Wangsaptawee](https://github.com/t0ngk) <sub>&#64;t0ngk</sub> | **45** | 62 | <sub>Bangkok, Thailand</sub> |
 | 760 | [sittichok Ouamsiri](https://github.com/ThisTine) <sub>&#64;ThisTine</sub> | **45** | 56 | <sub>Thailand</sub> |

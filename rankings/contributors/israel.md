@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/veltzer"><img src="https://avatars.githubusercontent.com/u/528278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veltzer"><b>Mark Veltzer</b></a><br><sub>&#64;veltzer · 163 followers</sub></td>
-<td align="right"><b>31,938</b></td>
-<td align="right">31,899</td>
+<td align="right"><b>31,082</b></td>
+<td align="right">31,046</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -1131,9 +1131,9 @@
 | 287 | [Dan Ofer](https://github.com/ddofer) <sub>&#64;ddofer</sub> | **556** | 524 | 9 | 1 | 16 |
 | 288 | [Nimrod Gutman](https://github.com/ngutman) <sub>&#64;ngutman</sub> | **554** | 349 | 177 | 1 | 2 |
 | 289 | [Aviv Klasquin Komissar](https://github.com/avivklas) <sub>&#64;avivklas</sub> | **553** | 420 | 118 | 0 | 1 |
-| 290 | [Daniel Cohen Gindi](https://github.com/danielgindi) <sub>&#64;danielgindi</sub> | **550** | 541 | 7 | 0 | 0 |
-| 291 | [Liad Yosef](https://github.com/liady) <sub>&#64;liady</sub> | **541** | 275 | 210 | 21 | 23 |
-| 292 | [Raz Luvaton](https://github.com/rluvaton) <sub>&#64;rluvaton</sub> | **528** | 232 | 156 | 85 | 41 |
+| 290 | [Liad Yosef](https://github.com/liady) <sub>&#64;liady</sub> | **541** | 275 | 210 | 21 | 23 |
+| 291 | [Raz Luvaton](https://github.com/rluvaton) <sub>&#64;rluvaton</sub> | **528** | 232 | 156 | 85 | 41 |
+| 292 | [Daniel Cohen Gindi](https://github.com/danielgindi) <sub>&#64;danielgindi</sub> | **526** | 517 | 7 | 0 | 0 |
 | 293 | [Costa Shulyupin](https://github.com/makelinux) <sub>&#64;makelinux</sub> | **525** | 476 | 31 | 2 | 4 |
 | 294 | [Or Buskila](https://github.com/orbuskila) <sub>&#64;orbuskila</sub> | **523** | 15 | 443 | 0 | 9 |
 | 295 | [Oz Tamir](https://github.com/OzTamir) <sub>&#64;OzTamir</sub> | **520** | 447 | 59 | 0 | 1 |
@@ -1390,10 +1390,10 @@
 | 538 | [Roy Coren &#124; Cisoeynu](https://github.com/CISOeynu) <sub>&#64;CISOeynu</sub> | **165** | 71 | 67 | 0 | 0 |
 | 539 | [Yaakov Hatam](https://github.com/YaakovHatam) <sub>&#64;YaakovHatam</sub> | **164** | 163 | 0 | 0 | 0 |
 | 540 | [Amos Weiskopf](https://github.com/amosWeiskopf) <sub>&#64;amosWeiskopf</sub> | **164** | 31 | 63 | 0 | 2 |
-| 541 | [Benjamin Gruenbaum](https://github.com/benjamingr) <sub>&#64;benjamingr</sub> | **161** | 57 | 28 | 68 | 1 |
-| 542 | [Josh Weisman](https://github.com/jweisman) <sub>&#64;jweisman</sub> | **160** | 53 | 39 | 0 | 65 |
-| 543 | [Eitan Sela](https://github.com/eitansela) <sub>&#64;eitansela</sub> | **158** | 143 | 10 | 1 | 1 |
-| 544 | [Lior Yantovski MSFT](https://github.com/lyantovski) <sub>&#64;lyantovski</sub> | **158** | 111 | 18 | 1 | 2 |
+| 541 | [Josh Weisman](https://github.com/jweisman) <sub>&#64;jweisman</sub> | **160** | 53 | 39 | 0 | 65 |
+| 542 | [Eitan Sela](https://github.com/eitansela) <sub>&#64;eitansela</sub> | **158** | 143 | 10 | 1 | 1 |
+| 543 | [Lior Yantovski MSFT](https://github.com/lyantovski) <sub>&#64;lyantovski</sub> | **158** | 111 | 18 | 1 | 2 |
+| 544 | [Benjamin Gruenbaum](https://github.com/benjamingr) <sub>&#64;benjamingr</sub> | **157** | 57 | 28 | 64 | 1 |
 | 545 | [Oz Sayag](https://github.com/ozsay) <sub>&#64;ozsay</sub> | **157** | 0 | 115 | 26 | 8 |
 | 546 | [Matan Shaviro](https://github.com/matan3sh) <sub>&#64;matan3sh</sub> | **156** | 146 | 8 | 0 | 0 |
 | 547 | [Oren](https://github.com/orenyomtov) <sub>&#64;orenyomtov</sub> | **156** | 103 | 15 | 1 | 5 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,358 of 2,459 discovered developers (1,101 awaiting measurement).
+- **Measured:** 1,358 of 2,475 discovered developers (1,117 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

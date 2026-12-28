@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/Danziger"><img src="https://avatars.githubusercontent.com/u/6564894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danziger"><b>Dani Gámez Franco</b></a><br><sub>&#64;Danziger · 137 followers</sub></td>
+<td><a href="https://github.com/Danziger"><img src="https://avatars.githubusercontent.com/u/6564894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danziger"><b>Dani Gámez Franco</b></a><br><sub>&#64;Danziger · 138 followers</sub></td>
 <td align="right"><b>996</b></td>
 <td align="right">348</td>
 <td align="right">221</td>

@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/B3hnamR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B3hnamR/XHTTPRelayECO"><b>B3hnamR/XHTTPRelayECO</b></a><br><sub>Low-overhead hardened XHTTP relay on Vercel Node runtime</sub></td>
-<td align="right"><b>414</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">201</td>
 <td>PowerShell</td>
 </tr>
@@ -745,7 +745,7 @@
 | Java | 3 | █▋ | 3.3k | #7 <a href="https://github.com/The404Hacking/AndroRAT">The404Hacking/AndroRAT</a> |
 | Jupyter Notebook | 2 | █▏ | 1.1k | #42 <a href="https://github.com/irbigdata/data-dockerfiles">irbigdata/data-dockerfiles</a> |
 | Dart | 2 | █▏ | 979 | #52 <a href="https://github.com/Ali-Azmoud/flutter_xlider">Ali-Azmoud/flutter&#95;xlider</a> |
-| PowerShell | 2 | █▏ | 961 | #46 <a href="https://github.com/B3hnamR/PsiphonOverMITM">B3hnamR/PsiphonOverMITM</a> |
+| PowerShell | 2 | █▏ | 960 | #46 <a href="https://github.com/B3hnamR/PsiphonOverMITM">B3hnamR/PsiphonOverMITM</a> |
 | C | 1 | ▌ | 1.3k | #15 <a href="https://github.com/KaisenAmin/c_std">KaisenAmin/c&#95;std</a> |
 | Lua | 1 | ▌ | 905 | #24 <a href="https://github.com/artart222/CodeArt">artart222/CodeArt</a> |
 | Rust | 1 | ▌ | 486 | #59 <a href="https://github.com/hkalbasi/zngur">hkalbasi/zngur</a> |

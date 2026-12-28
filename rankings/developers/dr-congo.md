@@ -785,16 +785,16 @@
 | 151 | [James Badibanga (Criho James)](https://github.com/CrihoJamesB) <sub>&#64;CrihoJamesB</sub> | **20** | 14 | <sub>DRC / Kinshasa</sub> |
 | 152 | [Kevin Armache](https://github.com/KevinArmache) <sub>&#64;KevinArmache</sub> | **20** | 12 | <sub>Kinshasa</sub> |
 | 153 | [minganda](https://github.com/jeereq) <sub>&#64;jeereq</sub> | **19** | 68 | <sub>rdc/kinshasa</sub> |
-| 154 | [Valentin Nasibu](https://github.com/ItVal) <sub>&#64;ItVal</sub> | **19** | 52 | <sub>Goma, DR Congo</sub> |
-| 155 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **19** | 49 | <sub>Butembo, DRC</sub> |
-| 156 | [Alphonse Kazadi](https://github.com/alphonsekazadi) <sub>&#64;alphonsekazadi</sub> | **19** | 44 | <sub>Mbujimayi , DRC</sub> |
-| 157 | [Victoire Mupikano](https://github.com/victoiremupikano) <sub>&#64;victoiremupikano</sub> | **19** | 36 | <sub>Butembo, DRC</sub> |
-| 158 | [Aggestor](https://github.com/aggestor) <sub>&#64;aggestor</sub> | **19** | 16 | <sub>Butembo, DRC</sub> |
-| 159 | [Amani Bisimwa](https://github.com/amanibisimwa) <sub>&#64;amanibisimwa</sub> | **19** | 15 | <sub>Bukavu, DR Congo</sub> |
-| 160 | [ernesto lavigueur](https://github.com/Ernesto-IntControl) <sub>&#64;Ernesto-IntControl</sub> | **19** | 7 | <sub>Kolwezi, Republique Democratiqu…</sub> |
-| 161 | [Daniel Assani](https://github.com/asddaniel) <sub>&#64;asddaniel</sub> | **18** | 113 | <sub>DRC/Lubumbashi</sub> |
-| 162 | [Francis Nduba Numbi](https://github.com/francisnnumbi) <sub>&#64;francisnnumbi</sub> | **18** | 80 | <sub>Lubumbashi</sub> |
-| 163 | [justice](https://github.com/ChrisJustice600) <sub>&#64;ChrisJustice600</sub> | **18** | 61 | <sub>Kinshasa</sub> |
+| 154 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **19** | 49 | <sub>Butembo, DRC</sub> |
+| 155 | [Alphonse Kazadi](https://github.com/alphonsekazadi) <sub>&#64;alphonsekazadi</sub> | **19** | 44 | <sub>Mbujimayi , DRC</sub> |
+| 156 | [Victoire Mupikano](https://github.com/victoiremupikano) <sub>&#64;victoiremupikano</sub> | **19** | 36 | <sub>Butembo, DRC</sub> |
+| 157 | [Aggestor](https://github.com/aggestor) <sub>&#64;aggestor</sub> | **19** | 16 | <sub>Butembo, DRC</sub> |
+| 158 | [Amani Bisimwa](https://github.com/amanibisimwa) <sub>&#64;amanibisimwa</sub> | **19** | 15 | <sub>Bukavu, DR Congo</sub> |
+| 159 | [ernesto lavigueur](https://github.com/Ernesto-IntControl) <sub>&#64;Ernesto-IntControl</sub> | **19** | 7 | <sub>Kolwezi, Republique Democratiqu…</sub> |
+| 160 | [Daniel Assani](https://github.com/asddaniel) <sub>&#64;asddaniel</sub> | **18** | 114 | <sub>DRC/Lubumbashi</sub> |
+| 161 | [Francis Nduba Numbi](https://github.com/francisnnumbi) <sub>&#64;francisnnumbi</sub> | **18** | 80 | <sub>Lubumbashi</sub> |
+| 162 | [justice](https://github.com/ChrisJustice600) <sub>&#64;ChrisJustice600</sub> | **18** | 61 | <sub>Kinshasa</sub> |
+| 163 | [Valentin Nasibu](https://github.com/ItVal) <sub>&#64;ItVal</sub> | **18** | 52 | <sub>Goma, DR Congo</sub> |
 | 164 | [Antares](https://github.com/AntaresMugisho) <sub>&#64;AntaresMugisho</sub> | **18** | 39 | <sub>Goma, DR Congo</sub> |
 | 165 | [Jordie Lutundula](https://github.com/jordie-droid) <sub>&#64;jordie-droid</sub> | **18** | 37 | <sub>RDC/KINSHASA</sub> |
 | 166 | [Onesime Mbulayi](https://github.com/Onesime243) <sub>&#64;Onesime243</sub> | **18** | 36 | <sub>Lemba-Kinshasa</sub> |

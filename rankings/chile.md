@@ -409,318 +409,318 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/aochagavia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aochagavia/rocket_wasm"><b>aochagavia/rocket&#95;wasm</b></a><br><sub>The Rocket game, now compiling to WASM</sub></td>
+<td align="right"><b>420</b></td>
+<td align="right">38</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/juribeparada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juribeparada/MMDVM_HS"><b>juribeparada/MMDVM&#95;HS</b></a><br><sub>MMDVM HotSpot: firmware for ZUMspot or MMDVM&#95;HS based boards (D-Star, DMR, YSF, P25, NXDN and POCSAG)</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">184</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/marcelog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcelog/PAMI"><b>marcelog/PAMI</b></a><br><sub>PHP Asterisk Manager Interface ( AMI ) supports synchronous command ( action )/ responses and asynchronous events using…</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">295</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/rhobuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhobuild/runpool"><b>rhobuild/runpool</b></a><br><sub>Self-hosted GitHub Actions runners that scale on a single Docker host: a fresh runner for every job, without Kubernetes.</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/clbustos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clbustos/statsample"><b>clbustos/statsample</b></a><br><sub>A suite for basic and advanced statistics on Ruby.</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">92</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Laragear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laragear/WebAuthn"><b>Laragear/WebAuthn</b></a> <sub>archived</sub><br><sub>Authenticate users with Passkeys: fingerprints, patterns and biometric data.</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">42</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/gperdomor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gperdomor/oss"><b>gperdomor/oss</b></a><br><sub>Nx Workspaces builders and tools</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">58</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/CoffeSiberian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoffeSiberian/truck-tools"><b>CoffeSiberian/truck-tools</b></a><br><sub>Edit your saves game in Euro Truck Simulator 2 and American Truck Simulator with this simple Desktop App</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/RRUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RRUZ/vcl-styles-utils"><b>RRUZ/vcl-styles-utils</b></a><br><sub>Extend and improve the Delphi VCL Styles</sub></td>
 <td align="right"><b>365</b></td>
 <td align="right">124</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/dccuchile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dccuchile/spanish-word-embeddings"><b>dccuchile/spanish-word-embeddings</b></a><br><sub>Spanish word embeddings computed with different methods and from different corpora</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">81</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/jakeajames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jakeajames/rootlessJB3"><b>jakeajames/rootlessJB3</b></a><br><sub>hahh</sub></td>
 <td align="right"><b>361</b></td>
 <td align="right">130</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/lopezjurip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lopezjurip/ReactNativeTS"><b>lopezjurip/ReactNativeTS</b></a> <sub>archived</sub><br><sub>Boilerplate of a React Native project in Typescript.</sub></td>
 <td align="right"><b>361</b></td>
 <td align="right">44</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/opensaludlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensaludlab/ciencia_datos"><b>opensaludlab/ciencia&#95;datos</b></a><br><sub>El curso en español, de acceso abierto y gratuito más grande del mundo sobre Ciencia de Datos en salud.</sub></td>
 <td align="right"><b>360</b></td>
 <td align="right">107</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/oxfist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oxfist/night-owl.nvim"><b>oxfist/night-owl.nvim</b></a><br><sub>🦉 🌌 Night Owl colorscheme implementation for Neovim with support for Treesitter and semantic tokens</sub></td>
 <td align="right"><b>353</b></td>
 <td align="right">32</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">60</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/vinavfx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinavfx/ComfyUI-for-Nuke"><b>vinavfx/ComfyUI-for-Nuke</b></a><br><sub>API to be able to use ComfyUI nodes within nuke, only using the ComfyUI server</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/ColdGrub1384.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColdGrub1384/LibTerm-Packages"><b>ColdGrub1384/LibTerm-Packages</b></a><br><sub>A repo where put Python scripts installable in LibTerm</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">88</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Mjrovai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mjrovai/XIAO-ESP32S3-Sense"><b>Mjrovai/XIAO-ESP32S3-Sense</b></a><br><sub>Seeed Studio XIAO ESP32S3 Sense integrates a camera sensor, digital microphone, and SD card support. Combining embedded…</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">61</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/felipeleivav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/felipeleivav/yboard"><b>felipeleivav/yboard</b></a><br><sub>Yboard is a multiplayer desktop-like workspace based on Yjs</sub></td>
 <td align="right"><b>343</b></td>
 <td align="right">15</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/warfares.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warfares/pretty-json"><b>warfares/pretty-json</b></a><br><sub>Simple library to render/format a JS obj to an HTML view.</sub></td>
 <td align="right"><b>341</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Laragear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laragear/TwoFactor"><b>Laragear/TwoFactor</b></a><br><sub>Two-Factor Authentication for all your users out-of-the-box.</sub></td>
 <td align="right"><b>340</b></td>
 <td align="right">24</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/coyarzun89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coyarzun89/FabTransitionActivity"><b>coyarzun89/FabTransitionActivity</b></a><br><sub>Example of fab animation</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">57</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/rgcl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rgcl/jsonpack"><b>rgcl/jsonpack</b></a><br><sub>A compression algorithm for JSON</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/grisuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grisuno/LazyOwn"><b>grisuno/LazyOwn</b></a><br><sub>1101 CLI commands. Multi-operator C2. 838 MCP tools for AI agents. The First OSS C2 with Linux native c BOF support + b…</sub></td>
 <td align="right"><b>315</b></td>
 <td align="right">67</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/dinorip"><b>maria-rcks/dinorip</b></a><br><sub>Free &amp; Open Source Texture Ripper</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/jgpavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgpavez/LSTM---Stock-prediction"><b>jgpavez/LSTM---Stock-prediction</b></a><br><sub>A long term short term memory recurrent neural network to predict forex data time series</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">151</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/FxxMorgan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxxMorgan/anime1v-api"><b>FxxMorgan/anime1v-api</b></a><br><sub>Sistema de API para scraping de anime desde AnimeAV1.com totalmente open source, de fans para fans.</sub></td>
 <td align="right"><b>309</b></td>
 <td align="right">59</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/gepd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gepd/Deviot"><b>gepd/Deviot</b></a><br><sub>Sublime Text plugin for IoT development based in PlatformIO ecosystem (Arduino IDE)</sub></td>
 <td align="right"><b>309</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/jakeajames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jakeajames/rootlessJB"><b>jakeajames/rootlessJB</b></a></td>
 <td align="right"><b>308</b></td>
 <td align="right">78</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/bidah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bidah/react-native-vercel-ai"><b>bidah/react-native-vercel-ai</b></a><br><sub>🤖 ⚛️ Run Vercel AI package on React Native and Expo universal native apps (Mobile and web)</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/diegoulloao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegoulloao/ioquake3-mac-install"><b>diegoulloao/ioquake3-mac-install</b></a><br><sub>install ioquake3 on macOs in one command (apple silicon support)</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">38</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/GNSB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"><b>GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS</b></a><br><sub>EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">68</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/mfuentesg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mfuentesg/SyncSettings"><b>mfuentesg/SyncSettings</b></a> <sub>archived</sub><br><sub>Sync Settings - The cross-platform solution to keep Sublime Text configuration synchronized</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/nicolasparada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicolasparada/nakama"><b>nicolasparada/nakama</b></a><br><sub>The next social network for anime fans uwu</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/pb3lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pb3lab/ibm3202"><b>pb3lab/ibm3202</b></a><br><sub>Google Colab Tutorials for IBM3202</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">92</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/EstebanFuentealba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstebanFuentealba/MALVEKE-Flipper-Zero"><b>EstebanFuentealba/MALVEKE-Flipper-Zero</b></a><br><sub>GAME BOY Tools for Flipper Zero. The perfect companion for your Flipper Zero. Equipped with ESP32-S2 for WiFi. MALVEKE…</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">8</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/bidah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bidah/skill-set"><b>bidah/skill-set</b></a><br><sub>Collection of Claude Code skills</sub></td>
 <td align="right"><b>278</b></td>
 <td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ecaminero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ecaminero/nestjs-ddd"><b>ecaminero/nestjs-ddd</b></a><br><sub>Nestjs DDD</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">37</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/freshworkstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freshworkstudio/gps-tracking-nodejs"><b>freshworkstudio/gps-tracking-nodejs</b></a><br><sub>Let you work with some GPS trackers that connects through tcp.</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">161</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/dccuchile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dccuchile/CC6205"><b>dccuchile/CC6205</b></a><br><sub>Natural Language Processing</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">75</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Laragear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laragear/CacheQuery"><b>Laragear/CacheQuery</b></a><br><sub>Remember your query results using only one method. Yes, only one.</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">16</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/DarkGhostHunter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarkGhostHunter/Laraguard"><b>DarkGhostHunter/Laraguard</b></a> <sub>archived</sub><br><sub>&quot;On-premises 2FA Authentication for all your users out-of-the-box</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">24</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/juanbrujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanbrujo/jQuery-Timelinr"><b>juanbrujo/jQuery-Timelinr</b></a><br><sub>Dando vida al tiempo / Giving life to time</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">100</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/dccuchile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dccuchile/CC5205"><b>dccuchile/CC5205</b></a><br><sub>Introducción a la Minería de Datos</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">61</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/andrewcooke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewcooke/simple-crypt"><b>andrewcooke/simple-crypt</b></a><br><sub>Simple, secure encryption and decryption for Python 2.7 and 3</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">73</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/jakeajames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jakeajames/jelbrekLib"><b>jakeajames/jelbrekLib</b></a><br><sub>Give me tfp0, I give you jelbrek</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">58</td>
-<td>C</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by Python (14 repositories)</summary>
+<summary><b>25 languages</b> — led by Python (14 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -740,22 +740,23 @@
 | C++ | 7 | ████ | 4.2k | #17 <a href="https://github.com/ColdGrub1384/Pyto">ColdGrub1384/Pyto</a> |
 | Go | 4 | ██▎ | 2.5k | #18 <a href="https://github.com/eliukblau/pixterm">eliukblau/pixterm</a> |
 | Jupyter Notebook | 4 | ██▎ | 1.7k | #27 <a href="https://github.com/hollowstrawberry/kohya-colab">hollowstrawberry/kohya-colab</a> |
-| C | 4 | ██▎ | 1.2k | #65 <a href="https://github.com/jakeajames/rootlessJB3">jakeajames/rootlessJB3</a> |
 | Swift | 3 | █▊ | 2.9k | #6 <a href="https://github.com/Lord-Kamina/SwiftDefaultApps">Lord-Kamina/SwiftDefaultApps</a> |
 | Ruby | 3 | █▊ | 2.2k | #14 <a href="https://github.com/michelson/lazy_high_charts">michelson/lazy&#95;high&#95;charts</a> |
 | Objective-C | 3 | █▊ | 2.0k | #21 <a href="https://github.com/matmartinez/MMNumberKeyboard">matmartinez/MMNumberKeyboard</a> |
+| C | 3 | █▊ | 949 | #66 <a href="https://github.com/jakeajames/rootlessJB3">jakeajames/rootlessJB3</a> |
 | Java | 2 | █▏ | 1.2k | #25 <a href="https://github.com/asystat/Final-Android-Resizer">asystat/Final-Android-Resizer</a> |
 | Pascal | 2 | █▏ | 1.1k | #35 <a href="https://github.com/RRUZ/delphi-ide-theme-editor">RRUZ/delphi-ide-theme-editor</a> |
-| HTML | 2 | █▏ | 621 | #67 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
+| HTML | 2 | █▏ | 621 | #68 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
 | GDScript | 1 | ▋ | 993 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
 | R | 1 | ▋ | 742 | #30 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |
 | PowerShell | 1 | ▋ | 586 | #42 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
 | CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
-| Lua | 1 | ▋ | 353 | #68 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
-| Dart | 1 | ▋ | 350 | #69 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
-| Vue | 1 | ▋ | 343 | #73 <a href="https://github.com/felipeleivav/yboard">felipeleivav/yboard</a> |
-| Shell | 1 | ▋ | 292 | #85 <a href="https://github.com/diegoulloao/ioquake3-mac-install">diegoulloao/ioquake3-mac-install</a> |
-| TeX | 1 | ▋ | 272 | #94 <a href="https://github.com/dccuchile/CC6205">dccuchile/CC6205</a> |
+| Rust | 1 | ▋ | 420 | #56 <a href="https://github.com/aochagavia/rocket_wasm">aochagavia/rocket&#95;wasm</a> |
+| Lua | 1 | ▋ | 353 | #69 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
+| Dart | 1 | ▋ | 350 | #70 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
+| Vue | 1 | ▋ | 343 | #74 <a href="https://github.com/felipeleivav/yboard">felipeleivav/yboard</a> |
+| Shell | 1 | ▋ | 292 | #86 <a href="https://github.com/diegoulloao/ioquake3-mac-install">diegoulloao/ioquake3-mac-install</a> |
+| TeX | 1 | ▋ | 272 | #95 <a href="https://github.com/dccuchile/CC6205">dccuchile/CC6205</a> |
 
 </details>
 

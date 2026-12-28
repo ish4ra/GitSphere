@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/acwilan"><img src="https://avatars.githubusercontent.com/u/317590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acwilan"><b>Andres Rovira</b></a><br><sub>&#64;acwilan · 94 followers</sub></td>
+<td><a href="https://github.com/acwilan"><img src="https://avatars.githubusercontent.com/u/317590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acwilan"><b>Andres Rovira</b></a><br><sub>&#64;acwilan · 92 followers</sub></td>
 <td align="right"><b>1,240</b></td>
 <td align="right">695</td>
 <td align="right">433</td>
@@ -1451,26 +1451,26 @@
 | 599 | [Yovany Morales](https://github.com/yovany-dev) <sub>&#64;yovany-dev</sub> | **32** | 31 | 0 | 0 | 0 |
 | 600 | [Rene Alejandro Yuman Barco](https://github.com/Alejandro-Yuman) <sub>&#64;Alejandro-Yuman</sub> | **32** | 30 | 0 | 0 | 0 |
 | 601 | [Christian O. Arana Navas](https://github.com/COANelmejor) <sub>&#64;COANelmejor</sub> | **32** | 29 | 0 | 0 | 0 |
-| 602 | [Ronald Montenegro](https://github.com/rodmontgt) <sub>&#64;rodmontgt</sub> | **32** | 23 | 1 | 0 | 0 |
-| 603 | [Fredy Reyes](https://github.com/DanielReyes03) <sub>&#64;DanielReyes03</sub> | **32** | 22 | 2 | 0 | 0 |
-| 604 | [Jorge Figueroa (Guate)](https://github.com/JorgeFi18) <sub>&#64;JorgeFi18</sub> | **32** | 21 | 7 | 0 | 0 |
-| 605 | [Daniel](https://github.com/danielxiquin) <sub>&#64;danielxiquin</sub> | **32** | 20 | 7 | 0 | 0 |
-| 606 | [Octavio Corzo](https://github.com/octavio-corzo) <sub>&#64;octavio-corzo</sub> | **31** | 31 | 0 | 0 | 0 |
-| 607 | [Rafael Granados](https://github.com/xrgranados) <sub>&#64;xrgranados</sub> | **31** | 29 | 0 | 1 | 0 |
-| 608 | [Wilmer Monterrozo](https://github.com/Wharem85) <sub>&#64;Wharem85</sub> | **31** | 29 | 0 | 0 | 0 |
-| 609 | [Jurgen Ramirez](https://github.com/jurgenramirez) <sub>&#64;jurgenramirez</sub> | **31** | 28 | 0 | 0 | 0 |
-| 610 | [Henry Díaz](https://github.com/intelguasoft) <sub>&#64;intelguasoft</sub> | **31** | 27 | 0 | 0 | 0 |
-| 611 | [Alessandro Morales](https://github.com/Alssdev) <sub>&#64;Alssdev</sub> | **31** | 27 | 1 | 0 | 0 |
-| 612 | [Josue Chavez](https://github.com/jchaveeez23) <sub>&#64;jchaveeez23</sub> | **31** | 27 | 1 | 0 | 0 |
-| 613 | [L. Angel Tórtola](https://github.com/Tortolala) <sub>&#64;Tortolala</sub> | **31** | 26 | 0 | 0 | 0 |
-| 614 | [Alexxus](https://github.com/AlexisOl) <sub>&#64;AlexisOl</sub> | **31** | 24 | 0 | 0 | 0 |
-| 615 | [Roberto Juarez](https://github.com/robertodevs) <sub>&#64;robertodevs</sub> | **31** | 22 | 6 | 0 | 0 |
-| 616 | [Javier Castillo](https://github.com/JavierC11) <sub>&#64;JavierC11</sub> | **31** | 21 | 0 | 0 | 0 |
-| 617 | [Marco Chávez](https://github.com/MacoChave) <sub>&#64;MacoChave</sub> | **31** | 17 | 5 | 0 | 0 |
-| 618 | [Rodrigo Hernández](https://github.com/rodrialeh01) <sub>&#64;rodrialeh01</sub> | **31** | 14 | 9 | 0 | 4 |
-| 619 | [Angel Sique](https://github.com/ASique-4) <sub>&#64;ASique-4</sub> | **30** | 29 | 0 | 0 | 0 |
-| 620 | [Alejandra Gudiel](https://github.com/alegudiel) <sub>&#64;alegudiel</sub> | **30** | 27 | 0 | 0 | 0 |
-| 621 | [Alvaro Socop](https://github.com/Alvaro-SP) <sub>&#64;Alvaro-SP</sub> | **30** | 26 | 0 | 0 | 0 |
+| 602 | [Alvaro Socop](https://github.com/Alvaro-SP) <sub>&#64;Alvaro-SP</sub> | **32** | 28 | 0 | 0 | 0 |
+| 603 | [Ronald Montenegro](https://github.com/rodmontgt) <sub>&#64;rodmontgt</sub> | **32** | 23 | 1 | 0 | 0 |
+| 604 | [Fredy Reyes](https://github.com/DanielReyes03) <sub>&#64;DanielReyes03</sub> | **32** | 22 | 2 | 0 | 0 |
+| 605 | [Jorge Figueroa (Guate)](https://github.com/JorgeFi18) <sub>&#64;JorgeFi18</sub> | **32** | 21 | 7 | 0 | 0 |
+| 606 | [Daniel](https://github.com/danielxiquin) <sub>&#64;danielxiquin</sub> | **32** | 20 | 7 | 0 | 0 |
+| 607 | [Octavio Corzo](https://github.com/octavio-corzo) <sub>&#64;octavio-corzo</sub> | **31** | 31 | 0 | 0 | 0 |
+| 608 | [Rafael Granados](https://github.com/xrgranados) <sub>&#64;xrgranados</sub> | **31** | 29 | 0 | 1 | 0 |
+| 609 | [Wilmer Monterrozo](https://github.com/Wharem85) <sub>&#64;Wharem85</sub> | **31** | 29 | 0 | 0 | 0 |
+| 610 | [Jurgen Ramirez](https://github.com/jurgenramirez) <sub>&#64;jurgenramirez</sub> | **31** | 28 | 0 | 0 | 0 |
+| 611 | [Henry Díaz](https://github.com/intelguasoft) <sub>&#64;intelguasoft</sub> | **31** | 27 | 0 | 0 | 0 |
+| 612 | [Alessandro Morales](https://github.com/Alssdev) <sub>&#64;Alssdev</sub> | **31** | 27 | 1 | 0 | 0 |
+| 613 | [Josue Chavez](https://github.com/jchaveeez23) <sub>&#64;jchaveeez23</sub> | **31** | 27 | 1 | 0 | 0 |
+| 614 | [L. Angel Tórtola](https://github.com/Tortolala) <sub>&#64;Tortolala</sub> | **31** | 26 | 0 | 0 | 0 |
+| 615 | [Alexxus](https://github.com/AlexisOl) <sub>&#64;AlexisOl</sub> | **31** | 24 | 0 | 0 | 0 |
+| 616 | [Roberto Juarez](https://github.com/robertodevs) <sub>&#64;robertodevs</sub> | **31** | 22 | 6 | 0 | 0 |
+| 617 | [Javier Castillo](https://github.com/JavierC11) <sub>&#64;JavierC11</sub> | **31** | 21 | 0 | 0 | 0 |
+| 618 | [Marco Chávez](https://github.com/MacoChave) <sub>&#64;MacoChave</sub> | **31** | 17 | 5 | 0 | 0 |
+| 619 | [Rodrigo Hernández](https://github.com/rodrialeh01) <sub>&#64;rodrialeh01</sub> | **31** | 14 | 9 | 0 | 4 |
+| 620 | [Angel Sique](https://github.com/ASique-4) <sub>&#64;ASique-4</sub> | **30** | 29 | 0 | 0 | 0 |
+| 621 | [Alejandra Gudiel](https://github.com/alegudiel) <sub>&#64;alegudiel</sub> | **30** | 27 | 0 | 0 | 0 |
 | 622 | [Miguel Matul](https://github.com/MigueMat4) <sub>&#64;MigueMat4</sub> | **29** | 27 | 1 | 0 | 0 |
 | 623 | [Dennis Ramirez](https://github.com/fLeonel) <sub>&#64;fLeonel</sub> | **29** | 27 | 0 | 0 | 0 |
 | 624 | [Luis Sucuc](https://github.com/LuisSucuc) <sub>&#64;LuisSucuc</sub> | **29** | 26 | 0 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,308 of 2,017 discovered developers (709 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 85 of 115 in round 1.
+- **Location discovery:** term 88 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

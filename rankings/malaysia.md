@@ -584,24 +584,24 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/Kiyoraka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kiyoraka/Project-AI-MemoryCore"><b>Kiyoraka/Project-AI-MemoryCore</b></a></td>
-<td align="right"><b>392</b></td>
-<td align="right">120</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><img src="https://github.com/jamesssooi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamesssooi/Croppr.js"><b>jamesssooi/Croppr.js</b></a><br><sub>A vanilla JavaScript image cropper that&#39;s lightweight, awesome, and has absolutely zero dependencies.</sub></td>
 <td align="right"><b>392</b></td>
 <td align="right">89</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/patchslow7594.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patchslow7594/blackmagic-atem-software-control"><b>patchslow7594/blackmagic-atem-software-control</b></a><br><sub>Blackmagic Atem Software Control; live production switcher control for the Windows desktop; multiviewer monitoring, vis…</sub></td>
 <td align="right"><b>392</b></td>
 <td align="right">0</td>
 <td>Rust</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/Kiyoraka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kiyoraka/Project-AI-MemoryCore"><b>Kiyoraka/Project-AI-MemoryCore</b></a></td>
+<td align="right"><b>391</b></td>
+<td align="right">121</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">84</td>

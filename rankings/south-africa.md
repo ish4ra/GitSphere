@@ -683,8 +683,8 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/executing"><b>alexmojaki/executing</b></a><br><sub>Get information about what a Python frame is currently doing, particularly the AST node being executed</sub></td>
-<td align="right"><b>406</b></td>
-<td align="right">43</td>
+<td align="right"><b>407</b></td>
+<td align="right">44</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/Teamcode96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teamcode96/autodesk-docs"><b>Teamcode96/autodesk-docs</b></a><br><sub>Autodesk Docs; cloud document management for construction teams; drawing sets, version control and review workflows. Pr…</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/xXxTheDarkprogramerxXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xXxTheDarkprogramerxXx/PS4_Tools"><b>xXxTheDarkprogramerxXx/PS4&#95;Tools</b></a><br><sub>Collection Of Open Source PS4 Tools all in one Library All Written in C#</sub></td>
-<td align="right"><b>381</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">47</td>
 <td>Java</td>
 </tr>
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 381 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 383 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

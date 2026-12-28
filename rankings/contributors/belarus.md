@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb · 29,009 followers</sub></td>
+<td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb · 29,010 followers</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">363</td>
 <td align="right">0</td>
@@ -1141,8 +1141,8 @@
 | 297 | [Anton Vasiliuk](https://github.com/knnfmx) <sub>&#64;knnfmx</sub> | **78** | 45 | 15 | 0 | 0 |
 | 298 | [Max](https://github.com/Cit1zeN4) <sub>&#64;Cit1zeN4</sub> | **76** | 53 | 9 | 1 | 10 |
 | 299 | [Danil Kazakov](https://github.com/Vindicativva) <sub>&#64;Vindicativva</sub> | **76** | 48 | 5 | 0 | 19 |
-| 300 | [Serhey Davydovich](https://github.com/Duff89) <sub>&#64;Duff89</sub> | **75** | 65 | 5 | 1 | 2 |
-| 301 | [Snega](https://github.com/SnezhanaKorsak) <sub>&#64;SnezhanaKorsak</sub> | **74** | 72 | 0 | 0 | 0 |
+| 300 | [Snega](https://github.com/SnezhanaKorsak) <sub>&#64;SnezhanaKorsak</sub> | **74** | 72 | 0 | 0 | 0 |
+| 301 | [Serhey Davydovich](https://github.com/Duff89) <sub>&#64;Duff89</sub> | **74** | 64 | 5 | 1 | 2 |
 | 302 | [Ilia Valchenko](https://github.com/ilia-valchenko) <sub>&#64;ilia-valchenko</sub> | **73** | 70 | 0 | 0 | 0 |
 | 303 | [lina&#95;gritsel](https://github.com/lina-gritsel) <sub>&#64;lina-gritsel</sub> | **73** | 66 | 1 | 0 | 0 |
 | 304 | [Pavel Krutko](https://github.com/krutko77) <sub>&#64;krutko77</sub> | **73** | 66 | 0 | 0 | 0 |

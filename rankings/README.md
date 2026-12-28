@@ -252,7 +252,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 16 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 100 | 5.9k | <sub>cake-tech/cake&#95;wallet · ★ 2.1k</sub> |
 | 17 | 🇨🇺 [Cuba](./cuba.md) | 🟡 100 | 4.9k | <sub>swl-x/MystiQ · ★ 596</sub> |
 | 18 | 🇭🇳 [Honduras](./honduras.md) | 🟡 100 | 4.8k | <sub>Siumauricio/rippleui · ★ 1.0k</sub> |
-| 19 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 100 | 4.5k | <sub>miaru3d/FacebookBot · ★ 412</sub> |
+| 19 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 100 | 4.5k | <sub>miaru3d/FacebookBot · ★ 413</sub> |
 | 20 | 🇬🇱 [Greenland](./greenland.md) | 🟡 100 | 3.9k | <sub>Jiiks/BetterDiscordApp · ★ 1.3k</sub> |
 | 21 | 🇧🇧 [Barbados](./barbados.md) | 🟡 100 | 3.4k | <sub>kaku2015/ColorfulNews · ★ 1.3k</sub> |
 | 22 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟡 100 | 2.8k | <sub>justmoon/node-bignum · ★ 417</sub> |
@@ -285,7 +285,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 1 | 🇧🇷 [Brazil](./brazil.md) | 🟢 100 | 1.2M | <sub>avelino/awesome-go · ★ 202k</sub> |
 | 2 | 🇦🇷 [Argentina](./argentina.md) | 🟢 100 | 266k | <sub>aseprite/aseprite · ★ 42k</sub> |
 | 3 | 🇨🇴 [Colombia](./colombia.md) | 🟢 100 | 82k | <sub>nodesource/distributions · ★ 14k</sub> |
-| 4 | 🇵🇪 [Peru](./peru.md) | 🟢 100 | 74k | <sub>hpneo/gmaps · ★ 7.0k</sub> |
+| 4 | 🇵🇪 [Peru](./peru.md) | 🟢 100 | 75k | <sub>hpneo/gmaps · ★ 7.0k</sub> |
 | 5 | 🇺🇾 [Uruguay](./uruguay.md) | 🟢 100 | 71k | <sub>diegomura/react-pdf · ★ 17k</sub> |
 | 6 | 🇨🇱 [Chile](./chile.md) | 🟢 100 | 68k | <sub>chaskiq/chaskiq · ★ 3.6k</sub> |
 | 7 | 🇪🇨 [Ecuador](./ecuador.md) | 🟢 100 | 56k | <sub>eythaann/Seelen-UI · ★ 19k</sub> |
@@ -320,7 +320,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 15 | 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟢 100 | 104 | <sub>realjarvis69/NintenDeck · ★ 25</sub> |
 | 16 | 🇵🇳 [Pitcairn Islands](./pitcairn-islands.md) | 🟢 62 | 99 | <sub>gsouf/google-url · ★ 57</sub> |
 | 17 | 🇼🇸 [Samoa](./samoa.md) | 🟢 100 | 79 | <sub>njustup70/Reactor70 · ★ 8</sub> |
-| 18 | 🇨🇰 [Cook Islands](./cook-islands.md) | 🟢 100 | 62 | <sub>cacamelio/fatality-source-fixed · ★ 24</sub> |
+| 18 | 🇨🇰 [Cook Islands](./cook-islands.md) | 🟢 100 | 61 | <sub>cacamelio/fatality-source-fixed · ★ 23</sub> |
 | 19 | 🇹🇻 [Tuvalu](./tuvalu.md) | 🟢 96 | 56 | <sub>maid-zone/soundcloak · ★ 27</sub> |
 | 20 | 🇻🇺 [Vanuatu](./vanuatu.md) | 🟢 100 | 54 | <sub>alfnitacoder/FB-AutoPasswordGen-Bru… · ★ 31</sub> |
 | 21 | 🇵🇼 [Palau](./palau.md) | 🟢 79 | 36 | <sub>tekinged/missing · ★ 8</sub> |

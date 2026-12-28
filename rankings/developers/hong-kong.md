@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann</sub></td>
-<td align="right"><b>10,933</b></td>
+<td align="right"><b>10,937</b></td>
 <td align="right">154</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/lixin4ever"><img src="https://avatars.githubusercontent.com/u/18526640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lixin4ever"><b>LI XIN</b></a><br><sub>&#64;lixin4ever</sub></td>
-<td align="right"><b>468</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">36</td>
 <td><sub>Shatin, N.T., HKSAR</sub></td>
 </tr>
@@ -946,7 +946,7 @@
 | 304 | [Junxue Zhang](https://github.com/snowzjx) <sub>&#64;snowzjx</sub> | **140** | 29 | <sub>Hong Kong</sub> |
 | 305 | [Litao Zhou](https://github.com/ltzone) <sub>&#64;ltzone</sub> | **140** | 28 | <sub>Hong Kong</sub> |
 | 306 | [Louis Law, louiscklaw](https://github.com/louiscklaw) <sub>&#64;louiscklaw</sub> | **139** | 1,137 | <sub>Hong Kong</sub> |
-| 307 | [VoldeSec](https://github.com/VoldeSec) <sub>&#64;VoldeSec</sub> | **139** | 17 | <sub>Hong Kong</sub> |
+| 307 | [VoldeSec](https://github.com/VoldeSec) <sub>&#64;VoldeSec</sub> | **139** | 18 | <sub>Hong Kong</sub> |
 | 308 | [Philip R. Zhang](https://github.com/rphilipzhang) <sub>&#64;rphilipzhang</sub> | **138** | 128 | <sub>Hong Kong, Beijing, Shenzhen</sub> |
 | 309 | [WhiteNoise](https://github.com/davidqw) <sub>&#64;davidqw</sub> | **138** | 72 | <sub>HongKong</sub> |
 | 310 | [Tianhe Wu](https://github.com/TianheWu) <sub>&#64;TianheWu</sub> | **138** | 51 | <sub>Hong Kong</sub> |
@@ -964,11 +964,11 @@
 | 322 | [Xiangtao Kong](https://github.com/Xiangtaokong) <sub>&#64;Xiangtaokong</sub> | **134** | 26 | <sub>HongKong</sub> |
 | 323 | [Andrew Byrd](https://github.com/abyrd) <sub>&#64;abyrd</sub> | **133** | 33 | <sub>Hong Kong</sub> |
 | 324 | [Alex Young](https://github.com/foray1010) <sub>&#64;foray1010</sub> | **133** | 23 | <sub>Hong Kong</sub> |
-| 325 | [Yuchong Xie](https://github.com/Yu3H0) <sub>&#64;Yu3H0</sub> | **133** | 19 | <sub>Hong Kong</sub> |
-| 326 | [Hui Zeng](https://github.com/HuiZeng) <sub>&#64;HuiZeng</sub> | **133** | 7 | <sub>Hong Kong</sub> |
-| 327 | [IchHabeKeineNamen](https://github.com/Banyc) <sub>&#64;Banyc</sub> | **132** | 244 | <sub>Hong Kong</sub> |
-| 328 | [Lingyun Yang](https://github.com/mental2008) <sub>&#64;mental2008</sub> | **132** | 48 | <sub>Hangzhou ⇌ Hong Kong</sub> |
-| 329 | [ozlinex](https://github.com/ozline) <sub>&#64;ozline</sub> | **131** | 33 | <sub>Hong Kong</sub> |
+| 325 | [Hui Zeng](https://github.com/HuiZeng) <sub>&#64;HuiZeng</sub> | **133** | 7 | <sub>Hong Kong</sub> |
+| 326 | [IchHabeKeineNamen](https://github.com/Banyc) <sub>&#64;Banyc</sub> | **132** | 244 | <sub>Hong Kong</sub> |
+| 327 | [Lingyun Yang](https://github.com/mental2008) <sub>&#64;mental2008</sub> | **132** | 48 | <sub>Hangzhou ⇌ Hong Kong</sub> |
+| 328 | [ozlinex](https://github.com/ozline) <sub>&#64;ozline</sub> | **131** | 33 | <sub>Hong Kong</sub> |
+| 329 | [Yuchong Xie](https://github.com/Yu3H0) <sub>&#64;Yu3H0</sub> | **131** | 19 | <sub>Hong Kong</sub> |
 | 330 | [Tavakkulzade](https://github.com/Tavakkulzade) <sub>&#64;Tavakkulzade</sub> | **131** | 0 | <sub>Hong Kong</sub> |
 | 331 | [Weiyang Jin](https://github.com/WayneJin0918) <sub>&#64;WayneJin0918</sub> | **130** | 40 | <sub>Hongkong</sub> |
 | 332 | [scliu](https://github.com/scliubit) <sub>&#64;scliubit</sub> | **130** | 15 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,444 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

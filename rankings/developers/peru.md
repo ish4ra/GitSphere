@@ -661,31 +661,31 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/lsaldanach"><img src="https://avatars.githubusercontent.com/u/282051213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lsaldanach"><b>Leonardo Saldaña</b></a><br><sub>&#64;lsaldanach</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">5</td>
-<td><sub>Lima, Peru</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/santiagourdaneta"><img src="https://avatars.githubusercontent.com/u/11304918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santiagourdaneta"><b>Santiago Urdaneta</b></a><br><sub>&#64;santiagourdaneta</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">209</td>
-<td><sub>Peru</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/rafnixg"><img src="https://avatars.githubusercontent.com/u/10915285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafnixg"><b>Rafnix Guzman</b></a><br><sub>&#64;rafnixg</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">104</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">93</td>
+<td><a href="https://github.com/lsaldanach"><img src="https://avatars.githubusercontent.com/u/282051213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lsaldanach"><b>Leonardo Saldaña</b></a><br><sub>&#64;lsaldanach</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">5</td>
+<td><sub>Lima, Peru</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/collectivecloudperu"><img src="https://avatars.githubusercontent.com/u/11830789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/collectivecloudperu"><b>Nube Colectiva</b></a><br><sub>&#64;collectivecloudperu</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">299</td>
 <td><sub>Lima - Perú</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/santiagourdaneta"><img src="https://avatars.githubusercontent.com/u/11304918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santiagourdaneta"><b>Santiago Urdaneta</b></a><br><sub>&#64;santiagourdaneta</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">209</td>
+<td><sub>Peru</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><a href="https://github.com/jgcamiloaga"><img src="https://avatars.githubusercontent.com/u/99489785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgcamiloaga"><b>Johann Camiloaga</b></a><br><sub>&#64;jgcamiloaga</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">15</td>
+<td><sub>Lima/ Perú</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><a href="https://github.com/diegomc365"><img src="https://avatars.githubusercontent.com/u/31108731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegomc365"><b>Diego Matienzo</b></a><br><sub>&#64;diegomc365</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">13</td>
 <td><sub>Lima-Perú</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/cuevaio"><img src="https://avatars.githubusercontent.com/u/83598208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuevaio"><b>anthony</b></a><br><sub>&#64;cuevaio</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">159</td>
-<td><sub>Lima</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Johann Camiloaga](https://github.com/jgcamiloaga) <sub>&#64;jgcamiloaga</sub> | **131** | 15 | <sub>Lima/ Perú</sub> |
+| 101 | [anthony](https://github.com/cuevaio) <sub>&#64;cuevaio</sub> | **131** | 159 | <sub>Lima</sub> |
 | 102 | [Janet Porras](https://github.com/ljporras) <sub>&#64;ljporras</sub> | **130** | 20 | <sub>Lima, Peru</sub> |
 | 103 | [Roberto Andres Condezo Monge](https://github.com/andres-condezo) <sub>&#64;andres-condezo</sub> | **129** | 119 | <sub>Perú, Huancayo</sub> |
 | 104 | [Martín Josemaría](https://github.com/zodiacfireworks) <sub>&#64;zodiacfireworks</sub> | **129** | 77 | <sub>Lima - Perú</sub> |

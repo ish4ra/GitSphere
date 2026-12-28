@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/jgcamiloaga"><img src="https://avatars.githubusercontent.com/u/99489785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgcamiloaga"><b>Johann Camiloaga</b></a><br><sub>&#64;jgcamiloaga · 131 followers</sub></td>
+<td><a href="https://github.com/jgcamiloaga"><img src="https://avatars.githubusercontent.com/u/99489785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgcamiloaga"><b>Johann Camiloaga</b></a><br><sub>&#64;jgcamiloaga · 132 followers</sub></td>
 <td align="right"><b>775</b></td>
 <td align="right">682</td>
 <td align="right">87</td>
@@ -1015,7 +1015,7 @@
 | 179 | [Miguel Castro](https://github.com/miguelcastroe) <sub>&#64;miguelcastroe</sub> | **379** | 332 | 29 | 0 | 0 |
 | 180 | [Maycol Acuña](https://github.com/MaycolPGR-aduch) <sub>&#64;MaycolPGR-aduch</sub> | **378** | 346 | 13 | 0 | 0 |
 | 181 | [AdminLTR](https://github.com/adminLTR) <sub>&#64;adminLTR</sub> | **376** | 355 | 8 | 0 | 0 |
-| 182 | [Ivan Medina](https://github.com/ivandevp) <sub>&#64;ivandevp</sub> | **366** | 152 | 139 | 37 | 37 |
+| 182 | [Ivan Medina](https://github.com/ivandevp) <sub>&#64;ivandevp</sub> | **371** | 153 | 142 | 38 | 37 |
 | 183 | [Vadick Palomino](https://github.com/vadickpb) <sub>&#64;vadickpb</sub> | **358** | 177 | 180 | 0 | 0 |
 | 184 | [Kaleb](https://github.com/KalZambrano) <sub>&#64;KalZambrano</sub> | **357** | 317 | 26 | 0 | 1 |
 | 185 | [Jorge Alarcon](https://github.com/jorgeav527) <sub>&#64;jorgeav527</sub> | **351** | 332 | 0 | 0 | 0 |
@@ -1123,7 +1123,7 @@
 | 279 | [jesus-bazan-entel](https://github.com/jesus-bazan-entel) <sub>&#64;jesus-bazan-entel</sub> | **205** | 184 | 3 | 0 | 0 |
 | 280 | [Gilberth](https://github.com/gilberth) <sub>&#64;gilberth</sub> | **204** | 119 | 43 | 0 | 0 |
 | 281 | [Richar Romero](https://github.com/RicharRomero123) <sub>&#64;RicharRomero123</sub> | **202** | 171 | 7 | 0 | 0 |
-| 282 | [Programación para aprender](https://github.com/programacionparaaprender) <sub>&#64;programacionparaaprender</sub> | **202** | 169 | 0 | 0 | 7 |
+| 282 | [Programación para aprender](https://github.com/programacionparaaprender) <sub>&#64;programacionparaaprender</sub> | **202** | 170 | 0 | 0 | 7 |
 | 283 | [Juanjo](https://github.com/juanleondev) <sub>&#64;juanleondev</sub> | **202** | 152 | 43 | 0 | 0 |
 | 284 | [Miguel Mamani](https://github.com/coder-pe) <sub>&#64;coder-pe</sub> | **202** | 134 | 38 | 0 | 0 |
 | 285 | [Jair Huaman Bellido](https://github.com/JairHuamanBellido) <sub>&#64;JairHuamanBellido</sub> | **201** | 74 | 56 | 0 | 65 |

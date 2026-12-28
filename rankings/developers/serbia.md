@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/m-jovanovic"><img src="https://avatars.githubusercontent.com/u/34191235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-jovanovic"><b>Milan Jovanović</b></a><br><sub>&#64;m-jovanovic</sub></td>
-<td align="right"><b>5,176</b></td>
+<td align="right"><b>5,179</b></td>
 <td align="right">46</td>
 <td><sub>Niš, Serbia</sub></td>
 </tr>
@@ -738,14 +738,14 @@
 | 104 | [Hajime Yamasaki Vukelic](https://github.com/foxbunny) <sub>&#64;foxbunny</sub> | **141** | 141 | <sub>Belgrade, Serbia</sub> |
 | 105 | [Goran Mekić](https://github.com/mekanix) <sub>&#64;mekanix</sub> | **140** | 230 | <sub>Europe, Serbia, Vojvodina, Novi…</sub> |
 | 106 | [Slobodan Mirić](https://github.com/slobodanmiric) <sub>&#64;slobodanmiric</sub> | **139** | 64 | <sub>Novi Sad Serbia</sub> |
-| 107 | [Dušan D. Majkić](https://github.com/dmajkic) <sub>&#64;dmajkic</sub> | **136** | 30 | <sub>Belgrade</sub> |
-| 108 | [Zeljko Hrcek](https://github.com/hzeljko) <sub>&#64;hzeljko</sub> | **136** | 3 | <sub>Belgrade, Serbia</sub> |
-| 109 | [Aleksandar Djordjevic](https://github.com/DeeJayElly) <sub>&#64;DeeJayElly</sub> | **135** | 91 | <sub>Belgrade, Serbia</sub> |
+| 107 | [Zeljko Hrcek](https://github.com/hzeljko) <sub>&#64;hzeljko</sub> | **137** | 3 | <sub>Belgrade, Serbia</sub> |
+| 108 | [Aleksandar Djordjevic](https://github.com/DeeJayElly) <sub>&#64;DeeJayElly</sub> | **136** | 91 | <sub>Belgrade, Serbia</sub> |
+| 109 | [Dušan D. Majkić](https://github.com/dmajkic) <sub>&#64;dmajkic</sub> | **136** | 30 | <sub>Belgrade</sub> |
 | 110 | [Mladen Jovanović](https://github.com/mladenjovanovic) <sub>&#64;mladenjovanovic</sub> | **134** | 16 | <sub>Belgrade, Serbia</sub> |
 | 111 | [Igor Dejanović](https://github.com/igordejanovic) <sub>&#64;igordejanovic</sub> | **133** | 56 | <sub>Novi Sad, Serbia</sub> |
 | 112 | [Marko Jocić](https://github.com/jocicmarko) <sub>&#64;jocicmarko</sub> | **133** | 2 | <sub>Novi Sad, Serbia</sub> |
-| 113 | [Marko Njegomir](https://github.com/njmarko) <sub>&#64;njmarko</sub> | **132** | 45 | <sub>Novi Sad, Serbia</sub> |
-| 114 | [Aleksandar Goševski](https://github.com/aleksandargosevski) <sub>&#64;aleksandargosevski</sub> | **131** | 32 | <sub>Belgrade, Serbia</sub> |
+| 113 | [Aleksandar Goševski](https://github.com/aleksandargosevski) <sub>&#64;aleksandargosevski</sub> | **131** | 32 | <sub>Belgrade, Serbia</sub> |
+| 114 | [Marko Njegomir](https://github.com/njmarko) <sub>&#64;njmarko</sub> | **130** | 45 | <sub>Novi Sad, Serbia</sub> |
 | 115 | [Leodanis Pozo Ramos](https://github.com/lpozo) <sub>&#64;lpozo</sub> | **130** | 11 | <sub>Belgrade, Serbia</sub> |
 | 116 | [KonH](https://github.com/KonH) <sub>&#64;KonH</sub> | **127** | 225 | <sub>Novi Sad, Serbia</sub> |
 | 117 | [Marko Tadic](https://github.com/tadija) <sub>&#64;tadija</sub> | **126** | 68 | <sub>Belgrade</sub> |
@@ -837,8 +837,8 @@
 | 203 | [Momcilo Popov](https://github.com/Momciloo) <sub>&#64;Momciloo</sub> | **85** | 25 | <sub>Serbia</sub> |
 | 204 | [Boris Zivkovic](https://github.com/boriszv) <sub>&#64;boriszv</sub> | **85** | 8 | <sub>Serbia</sub> |
 | 205 | [Dimitrije Randjelovic](https://github.com/M1z23R) <sub>&#64;M1z23R</sub> | **84** | 31 | <sub>Nis, Serbia</sub> |
-| 206 | [Alexander Gomzyakov](https://github.com/gomzyakov) <sub>&#64;gomzyakov</sub> | **84** | 15 | <sub>Belgrade, Serbia</sub> |
-| 207 | [Nemanja Rogic](https://github.com/nemanjarogic) <sub>&#64;nemanjarogic</sub> | **84** | 13 | <sub>Serbia</sub> |
+| 206 | [Nemanja Rogic](https://github.com/nemanjarogic) <sub>&#64;nemanjarogic</sub> | **84** | 13 | <sub>Serbia</sub> |
+| 207 | [Alexander Gomzyakov](https://github.com/gomzyakov) <sub>&#64;gomzyakov</sub> | **83** | 15 | <sub>Belgrade, Serbia</sub> |
 | 208 | [Vojin Pavlovic](https://github.com/vojinpavlovic) <sub>&#64;vojinpavlovic</sub> | **83** | 9 | <sub>Serbia</sub> |
 | 209 | [Pavle](https://github.com/V381) <sub>&#64;V381</sub> | **82** | 50 | <sub>Serbia</sub> |
 | 210 | [Nikola Marčetić](https://github.com/nmarcetic) <sub>&#64;nmarcetic</sub> | **82** | 19 | <sub>Novi Sad, Serbia, Europe</sub> |

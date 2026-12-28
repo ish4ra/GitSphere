@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/Lakshan-Madushanka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lakshan-Madushanka/laravel-comments"><b>Lakshan-Madushanka/laravel-comments</b></a><br><sub>Integrate seamless commenting functionality into your Laravel project</sub></td>
+<td><img src="https://github.com/Lakshan-Madushanka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lakshan-Madushanka/laravel-comments"><b>Lakshan-Madushanka/laravel-comments</b></a><br><sub>Commenter — a feature-rich, self-hosted commenting system for Laravel (Livewire + Alpine.js) with guest mode, reactions…</sub></td>
 <td align="right"><b>403</b></td>
 <td align="right">22</td>
 <td>PHP</td>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/arunoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arunoda/node-usage"><b>arunoda/node-usage</b></a><br><sub>process usage lookup with nodejs</sub></td>
-<td align="right"><b>387</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">50</td>
 <td>JavaScript</td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/PehanIn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PehanIn/ISO-27001-2022-Toolkit"><b>PehanIn/ISO-27001-2022-Toolkit</b></a><br><sub>This repository provides an ISO 27001:2022 Toolkit, including templates, checklists, and policies to help organizations…</sub></td>
-<td align="right"><b>382</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">162</td>
 <td>—</td>
 </tr>

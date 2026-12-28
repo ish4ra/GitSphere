@@ -1003,12 +1003,12 @@
 | 167 | [Evan Lin](https://github.com/kkdai) <sub>&#64;kkdai</sub> | **1,741** | 1,171 | 245 | 5 | 281 |
 | 168 | [Yushun](https://github.com/YC815) <sub>&#64;YC815</sub> | **1,738** | 1,664 | 59 | 0 | 0 |
 | 169 | [Richard Kuo](https://github.com/rkuo2000) <sub>&#64;rkuo2000</sub> | **1,732** | 1,681 | 0 | 0 | 11 |
-| 170 | [Shihyu](https://github.com/shihyuho) <sub>&#64;shihyuho</sub> | **1,714** | 1,351 | 181 | 41 | 118 |
-| 171 | [Kewang](https://github.com/kewang) <sub>&#64;kewang</sub> | **1,656** | 1,518 | 19 | 7 | 110 |
-| 172 | [Neo&#95;Chen (BU4AK)](https://github.com/NeoChen1024) <sub>&#64;NeoChen1024</sub> | **1,648** | 1,603 | 7 | 1 | 7 |
-| 173 | [Daniel Schaefer](https://github.com/JohnAZoidberg) <sub>&#64;JohnAZoidberg</sub> | **1,648** | 1,211 | 290 | 86 | 11 |
-| 174 | [Che-Wei Lin](https://github.com/John-Lin) <sub>&#64;John-Lin</sub> | **1,615** | 1,323 | 263 | 4 | 5 |
-| 175 | [林博仁 Buo-ren Lin](https://github.com/brlin-tw) <sub>&#64;brlin-tw</sub> | **1,608** | 1,216 | 90 | 20 | 181 |
+| 170 | [林博仁 Buo-ren Lin](https://github.com/brlin-tw) <sub>&#64;brlin-tw</sub> | **1,716** | 1,326 | 88 | 20 | 181 |
+| 171 | [Shihyu](https://github.com/shihyuho) <sub>&#64;shihyuho</sub> | **1,714** | 1,351 | 181 | 41 | 118 |
+| 172 | [Kewang](https://github.com/kewang) <sub>&#64;kewang</sub> | **1,656** | 1,518 | 19 | 7 | 110 |
+| 173 | [Neo&#95;Chen (BU4AK)](https://github.com/NeoChen1024) <sub>&#64;NeoChen1024</sub> | **1,648** | 1,603 | 7 | 1 | 7 |
+| 174 | [Daniel Schaefer](https://github.com/JohnAZoidberg) <sub>&#64;JohnAZoidberg</sub> | **1,648** | 1,211 | 290 | 86 | 11 |
+| 175 | [Che-Wei Lin](https://github.com/John-Lin) <sub>&#64;John-Lin</sub> | **1,615** | 1,323 | 263 | 4 | 5 |
 | 176 | [Han](https://github.com/han0110) <sub>&#64;han0110</sub> | **1,605** | 988 | 468 | 89 | 24 |
 | 177 | [dboyliao](https://github.com/dboyliao) <sub>&#64;dboyliao</sub> | **1,596** | 1,118 | 323 | 144 | 0 |
 | 178 | [philipz](https://github.com/philipz) <sub>&#64;philipz</sub> | **1,596** | 1,114 | 295 | 8 | 153 |

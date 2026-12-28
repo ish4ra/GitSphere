@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;422k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;423k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MX.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/mnaoumov"><img src="https://avatars.githubusercontent.com/u/735878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnaoumov"><b>Michael Naumov</b></a><br><sub>&#64;mnaoumov · 138 followers</sub></td>
+<td><a href="https://github.com/mnaoumov"><img src="https://avatars.githubusercontent.com/u/735878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnaoumov"><b>Michael Naumov</b></a><br><sub>&#64;mnaoumov · 139 followers</sub></td>
 <td align="right"><b>32,252</b></td>
 <td align="right">31,948</td>
 <td align="right">138</td>
@@ -350,6 +350,15 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/AngelMunoz"><img src="https://avatars.githubusercontent.com/u/8684875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelMunoz"><b>Angel D. Munoz</b></a><br><sub>&#64;AngelMunoz · 226 followers</sub></td>
+<td align="right"><b>2,234</b></td>
+<td align="right">1,795</td>
+<td align="right">307</td>
+<td align="right">4</td>
+<td align="right">100</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/abimaelmartell"><img src="https://avatars.githubusercontent.com/u/1450169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abimaelmartell"><b>Abimael Martell</b></a><br><sub>&#64;abimaelmartell · 291 followers</sub></td>
 <td align="right"><b>2,232</b></td>
 <td align="right">1,226</td>
@@ -358,16 +367,16 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><a href="https://github.com/AngelMunoz"><img src="https://avatars.githubusercontent.com/u/8684875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelMunoz"><b>Angel D. Munoz</b></a><br><sub>&#64;AngelMunoz · 226 followers</sub></td>
-<td align="right"><b>2,131</b></td>
-<td align="right">1,711</td>
-<td align="right">294</td>
-<td align="right">5</td>
-<td align="right">93</td>
+<td align="right">39</td>
+<td><a href="https://github.com/domix"><img src="https://avatars.githubusercontent.com/u/21805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domix"><b>Domingo Suarez Torres</b></a><br><sub>&#64;domix · 356 followers</sub></td>
+<td align="right"><b>2,182</b></td>
+<td align="right">1,463</td>
+<td align="right">375</td>
+<td align="right">97</td>
+<td align="right">243</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/mariochavez"><img src="https://avatars.githubusercontent.com/u/59967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariochavez"><b>Mario Alberto Chávez</b></a><br><sub>&#64;mariochavez · 276 followers</sub></td>
 <td align="right"><b>2,112</b></td>
 <td align="right">1,821</td>
@@ -376,22 +385,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/bet0x"><img src="https://avatars.githubusercontent.com/u/778862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bet0x"><b>Alberto Ferrer</b></a><br><sub>&#64;bet0x · 52 followers</sub></td>
 <td align="right"><b>2,109</b></td>
 <td align="right">1,742</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">272</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/domix"><img src="https://avatars.githubusercontent.com/u/21805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domix"><b>Domingo Suarez Torres</b></a><br><sub>&#64;domix · 356 followers</sub></td>
-<td align="right"><b>2,065</b></td>
-<td align="right">1,390</td>
-<td align="right">343</td>
-<td align="right">95</td>
-<td align="right">231</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1873,7 +1873,7 @@
 | 🥉 | [Douwe Maan](https://github.com/DouweM) <sub>&#64;DouweM</sub> | **2,256** | #10 |
 | 4 | [Sami Shukri](https://github.com/Shooksie) <sub>&#64;Shooksie</sub> | **1,370** | #8 |
 | 5 | [Ismael Marín](https://github.com/igmarin) <sub>&#64;igmarin</sub> | **986** | #15 |
-| 6 | [Abimael Martell](https://github.com/abimaelmartell) <sub>&#64;abimaelmartell</sub> | **921** | #37 |
+| 6 | [Abimael Martell](https://github.com/abimaelmartell) <sub>&#64;abimaelmartell</sub> | **921** | #38 |
 | 7 | [MauricioPerera](https://github.com/MauricioPerera) <sub>&#64;MauricioPerera</sub> | **862** | #4 |
 | 8 | [Brandon G. Neri](https://github.com/arcanite24) <sub>&#64;arcanite24</sub> | **820** | #14 |
 | 9 | [Renich Bon Ciric](https://github.com/renich) <sub>&#64;renich</sub> | **749** | #36 |
@@ -1911,7 +1911,7 @@
 | 5 | [Adrian](https://github.com/JoseAdrianRodriguezGonzalez) <sub>&#64;JoseAdrianRodriguezGonzalez</sub> | **538** | #60 |
 | 6 | [Carlos Solares](https://github.com/mixcas) <sub>&#64;mixcas</sub> | **349** | #69 |
 | 7 | [aivrar](https://github.com/aivrar) <sub>&#64;aivrar</sub> | **320** | #21 |
-| 8 | [Alberto Ferrer](https://github.com/bet0x) <sub>&#64;bet0x</sub> | **272** | #40 |
+| 8 | [Alberto Ferrer](https://github.com/bet0x) <sub>&#64;bet0x</sub> | **272** | #41 |
 | 9 | [Juan Vásquez](https://github.com/JuanVqz) <sub>&#64;JuanVqz</sub> | **270** | #28 |
 | 10 | [MauricioPerera](https://github.com/MauricioPerera) <sub>&#64;MauricioPerera</sub> | **248** | #4 |
 

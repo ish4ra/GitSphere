@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;864k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;867k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VN.json">JSON</a>
 
 </div>
 
@@ -71,6 +71,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/KennyDizi"><img src="https://avatars.githubusercontent.com/u/16578966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KennyDizi"><b>Kenny Dizi</b></a><br><sub>&#64;KennyDizi · 197 followers</sub></td>
+<td align="right"><b>12,657</b></td>
+<td align="right">11,378</td>
+<td align="right">1,181</td>
+<td align="right">4</td>
+<td align="right">50</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/kevintruong"><img src="https://avatars.githubusercontent.com/u/10044906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevintruong"><b>Kevin Truong</b></a><br><sub>&#64;kevintruong · 26 followers</sub></td>
 <td align="right"><b>11,905</b></td>
 <td align="right">11,635</td>
@@ -79,7 +88,7 @@
 <td align="right">24</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/hoangtuanqn"><img src="https://avatars.githubusercontent.com/u/138322214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoangtuanqn"><b>Hoàng Tuấn</b></a><br><sub>&#64;hoangtuanqn · 19 followers</sub></td>
 <td align="right"><b>11,083</b></td>
 <td align="right">9,829</td>
@@ -88,22 +97,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/simonpham"><img src="https://avatars.githubusercontent.com/u/8846657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonpham"><b>Simon Pham</b></a><br><sub>&#64;simonpham · 115 followers</sub></td>
 <td align="right"><b>10,371</b></td>
 <td align="right">9,763</td>
 <td align="right">98</td>
 <td align="right">18</td>
 <td align="right">479</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/KennyDizi"><img src="https://avatars.githubusercontent.com/u/16578966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KennyDizi"><b>Kenny Dizi</b></a><br><sub>&#64;KennyDizi · 197 followers</sub></td>
-<td align="right"><b>10,143</b></td>
-<td align="right">8,918</td>
-<td align="right">1,124</td>
-<td align="right">4</td>
-<td align="right">52</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1803,12 +1803,12 @@
 | 943 | [Jason Factor](https://github.com/anhfactor) <sub>&#64;anhfactor</sub> | **17** | 6 | 5 | 0 | 0 |
 | 944 | [Phuong Nam](https://github.com/phuongnam0907) <sub>&#64;phuongnam0907</sub> | **17** | 6 | 5 | 0 | 0 |
 | 945 | [Nghia Le](https://github.com/trongnghia203) <sub>&#64;trongnghia203</sub> | **17** | 6 | 0 | 0 | 0 |
-| 946 | [VU PHI CO](https://github.com/darkcompet) <sub>&#64;darkcompet</sub> | **16** | 13 | 0 | 0 | 0 |
-| 947 | [Khoa Nguyen](https://github.com/thangngoc89) <sub>&#64;thangngoc89</sub> | **16** | 12 | 0 | 0 | 0 |
-| 948 | [Lệ Ngư Hà](https://github.com/AMBE1203) <sub>&#64;AMBE1203</sub> | **16** | 9 | 0 | 0 | 0 |
-| 949 | [Henry Vu](https://github.com/hungran) <sub>&#64;hungran</sub> | **16** | 7 | 3 | 2 | 2 |
-| 950 | [Hao Huynh](https://github.com/huynhnhathao) <sub>&#64;huynhnhathao</sub> | **16** | 2 | 0 | 0 | 1 |
-| 951 | [Tuan Anh Nguyen](https://github.com/KbaHaxor) <sub>&#64;KbaHaxor</sub> | **16** | 0 | 8 | 0 | 1 |
+| 946 | [Tuan Anh Nguyen](https://github.com/KbaHaxor) <sub>&#64;KbaHaxor</sub> | **17** | 0 | 8 | 0 | 1 |
+| 947 | [VU PHI CO](https://github.com/darkcompet) <sub>&#64;darkcompet</sub> | **16** | 13 | 0 | 0 | 0 |
+| 948 | [Khoa Nguyen](https://github.com/thangngoc89) <sub>&#64;thangngoc89</sub> | **16** | 12 | 0 | 0 | 0 |
+| 949 | [Lệ Ngư Hà](https://github.com/AMBE1203) <sub>&#64;AMBE1203</sub> | **16** | 9 | 0 | 0 | 0 |
+| 950 | [Henry Vu](https://github.com/hungran) <sub>&#64;hungran</sub> | **16** | 7 | 3 | 2 | 2 |
+| 951 | [Hao Huynh](https://github.com/huynhnhathao) <sub>&#64;huynhnhathao</sub> | **16** | 2 | 0 | 0 | 1 |
 | 952 | [MARTIN CECE THEA](https://github.com/cecethea) <sub>&#64;cecethea</sub> | **16** | 0 | 0 | 0 | 0 |
 | 953 | [Long Dao](https://github.com/longcongduoi) <sub>&#64;longcongduoi</sub> | **15** | 14 | 0 | 0 | 0 |
 | 954 | [Jasmine](https://github.com/nguyetvo) <sub>&#64;nguyetvo</sub> | **15** | 14 | 0 | 0 | 0 |
@@ -1876,7 +1876,7 @@
 | 6 | [Duc](https://github.com/vanducng) <sub>&#64;vanducng</sub> | **1,594** | #19 |
 | 7 | [Jang Trịnh](https://github.com/jangtrinh) <sub>&#64;jangtrinh</sub> | **1,561** | #17 |
 | 8 | [Chánh Đại](https://github.com/ncdai) <sub>&#64;ncdai</sub> | **1,249** | #28 |
-| 9 | [Hoàng Tuấn](https://github.com/hoangtuanqn) <sub>&#64;hoangtuanqn</sub> | **1,225** | #7 |
+| 9 | [Hoàng Tuấn](https://github.com/hoangtuanqn) <sub>&#64;hoangtuanqn</sub> | **1,225** | #8 |
 | 10 | [Daniil Pokrovsky](https://github.com/danii1) <sub>&#64;danii1</sub> | **1,186** | #32 |
 
 </details>

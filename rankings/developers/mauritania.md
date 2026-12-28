@@ -779,7 +779,7 @@
 | 145 | [Yahya MACIRE](https://github.com/yahyamacire) <sub>&#64;yahyamacire</sub> | **4** | 0 | <sub>Mauritanie</sub> |
 | 146 | [Saeed Bark](https://github.com/saeedbark) <sub>&#64;saeedbark</sub> | **3** | 74 | <sub>mauritania</sub> |
 | 147 | [Mbaye Adboul Kalidou](https://github.com/Mbaye01) <sub>&#64;Mbaye01</sub> | **3** | 53 | <sub>Mauritania</sub> |
-| 148 | [Mohamed Elgheith](https://github.com/cheikhtourad19) <sub>&#64;cheikhtourad19</sub> | **3** | 49 | <sub>Mauritania</sub> |
+| 148 | [Mohamed Elgheith](https://github.com/cheikhtourad19) <sub>&#64;cheikhtourad19</sub> | **3** | 50 | <sub>Mauritania</sub> |
 | 149 | [Abdrazagh babana](https://github.com/AbdouNavaa) <sub>&#64;AbdouNavaa</sub> | **3** | 43 | <sub>Arafat Nouakchott Sud Mauritania</sub> |
 | 150 | [CHAIEB Adel](https://github.com/chaieb-adel) <sub>&#64;chaieb-adel</sub> | **3** | 35 | <sub>Nouakchott : Mauritania</sub> |
 | 151 | [sidattBelkhair](https://github.com/sidattBelkhair) <sub>&#64;sidattBelkhair</sub> | **3** | 35 | <sub>Nuakchott , Mauritanie</sub> |

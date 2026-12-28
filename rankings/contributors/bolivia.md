@@ -351,10 +351,10 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Lotiel-Dev"><img src="https://avatars.githubusercontent.com/u/180131103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lotiel-Dev"><b>Carlos Antonio Gutierrez Copara</b></a><br><sub>&#64;Lotiel-Dev · 163 followers</sub></td>
-<td align="right"><b>1,082</b></td>
-<td align="right">1,075</td>
+<td align="right"><b>1,077</b></td>
+<td align="right">1,073</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1023,13 +1023,13 @@
 | 187 | [Abraham Villca](https://github.com/VicoVillca) <sub>&#64;VicoVillca</sub> | **290** | 256 | 4 | 0 | 4 |
 | 188 | [William Humberto Callao Lopez](https://github.com/WilliamCallao) <sub>&#64;WilliamCallao</sub> | **290** | 251 | 28 | 0 | 10 |
 | 189 | [Santiago Quiroga Turdera](https://github.com/sanqui-94) <sub>&#64;sanqui-94</sub> | **289** | 199 | 60 | 1 | 11 |
-| 190 | [Leonel Zeballos Aldunate](https://github.com/zzebnell) <sub>&#64;zzebnell</sub> | **285** | 170 | 50 | 56 | 0 |
-| 191 | [Ariel Javier Felix Murillo De La Barra](https://github.com/ArielM457) <sub>&#64;ArielM457</sub> | **283** | 246 | 14 | 0 | 1 |
-| 192 | [Pitter Quenallata - Mallku](https://github.com/PitterQuenallata) <sub>&#64;PitterQuenallata</sub> | **282** | 269 | 6 | 0 | 0 |
-| 193 | [Arturo Silva](https://github.com/dasilvabalautaro) <sub>&#64;dasilvabalautaro</sub> | **280** | 270 | 0 | 0 | 0 |
-| 194 | [Diego Zambrana](https://github.com/diegozambrana) <sub>&#64;diegozambrana</sub> | **279** | 215 | 60 | 0 | 0 |
-| 195 | [Yerko](https://github.com/YerkoQT) <sub>&#64;YerkoQT</sub> | **279** | 182 | 0 | 0 | 90 |
-| 196 | [ed4r](https://github.com/EdsonAP1) <sub>&#64;EdsonAP1</sub> | **277** | 248 | 2 | 0 | 1 |
+| 190 | [ed4r](https://github.com/EdsonAP1) <sub>&#64;EdsonAP1</sub> | **287** | 256 | 2 | 0 | 1 |
+| 191 | [Leonel Zeballos Aldunate](https://github.com/zzebnell) <sub>&#64;zzebnell</sub> | **285** | 170 | 50 | 56 | 0 |
+| 192 | [Ariel Javier Felix Murillo De La Barra](https://github.com/ArielM457) <sub>&#64;ArielM457</sub> | **283** | 246 | 14 | 0 | 1 |
+| 193 | [Pitter Quenallata - Mallku](https://github.com/PitterQuenallata) <sub>&#64;PitterQuenallata</sub> | **282** | 269 | 6 | 0 | 0 |
+| 194 | [Arturo Silva](https://github.com/dasilvabalautaro) <sub>&#64;dasilvabalautaro</sub> | **280** | 270 | 0 | 0 | 0 |
+| 195 | [Diego Zambrana](https://github.com/diegozambrana) <sub>&#64;diegozambrana</sub> | **279** | 215 | 60 | 0 | 0 |
+| 196 | [Yerko](https://github.com/YerkoQT) <sub>&#64;YerkoQT</sub> | **279** | 182 | 0 | 0 | 90 |
 | 197 | [Hanserm](https://github.com/Hans3010) <sub>&#64;Hans3010</sub> | **277** | 215 | 28 | 28 | 0 |
 | 198 | [JorgeLuisTorrezGarcia](https://github.com/JorgeLuisTorrezGarcia) <sub>&#64;JorgeLuisTorrezGarcia</sub> | **276** | 254 | 2 | 0 | 0 |
 | 199 | [Gustavo Pinedo](https://github.com/gus-pi) <sub>&#64;gus-pi</sub> | **276** | 221 | 39 | 0 | 0 |

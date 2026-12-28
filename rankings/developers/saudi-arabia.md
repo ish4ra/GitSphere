@@ -690,23 +690,23 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/Ali-Hassan-Ali"><img src="https://avatars.githubusercontent.com/u/69222334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-Hassan-Ali"><b>Ali Hassan Ali</b></a><br><sub>&#64;Ali-Hassan-Ali</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">60</td>
 <td><sub>Riyadh, Kingdom of Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/0ss"><img src="https://avatars.githubusercontent.com/u/73670999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0ss"><b>Salah Alboijan</b></a><br><sub>&#64;0ss</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">24</td>
+<td><sub>Kingdom Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/0xhatim"><img src="https://avatars.githubusercontent.com/u/28990906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xhatim"><b>Hatim alotebi</b></a><br><sub>&#64;0xhatim</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">18</td>
 <td><sub>Khobar</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/0ss"><img src="https://avatars.githubusercontent.com/u/73670999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0ss"><b>Salah Alboijan</b></a><br><sub>&#64;0ss</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">24</td>
-<td><sub>Kingdom Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>

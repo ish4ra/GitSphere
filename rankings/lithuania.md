@@ -550,8 +550,8 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/TriRamirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TriRamirez/distrokid-desktop"><b>TriRamirez/distrokid-desktop</b></a><br><sub>Distrokid Desktop is a music distribution app for releasing tracks to streaming platforms from Windows. Includes releas…</sub></td>
-<td align="right"><b>395</b></td>
-<td align="right">0</td>
+<td align="right"><b>396</b></td>
+<td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>

@@ -629,21 +629,21 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/jirevwe"><img src="https://avatars.githubusercontent.com/u/5263355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jirevwe"><b>Raymond Tukpe</b></a><br><sub>&#64;jirevwe · 242 followers</sub></td>
-<td align="right"><b>418</b></td>
-<td align="right">328</td>
-<td align="right">38</td>
-<td align="right">46</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/davgal27"><img src="https://avatars.githubusercontent.com/u/119041022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davgal27"><b>Dave Galea</b></a><br><sub>&#64;davgal27 · 9 followers</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">400</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/jirevwe"><img src="https://avatars.githubusercontent.com/u/5263355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jirevwe"><b>Raymond Tukpe</b></a><br><sub>&#64;jirevwe · 242 followers</sub></td>
+<td align="right"><b>408</b></td>
+<td align="right">323</td>
+<td align="right">33</td>
+<td align="right">46</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">70</td>

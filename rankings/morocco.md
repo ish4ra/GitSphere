@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/zakaziko99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakaziko99/agnosterzak-ohmyzsh-theme"><b>zakaziko99/agnosterzak-ohmyzsh-theme</b></a><br><sub>An oh-my-zsh theme based on Powerline Vim &amp; Agnoster theme</sub></td>
-<td align="right"><b>406</b></td>
+<td align="right"><b>405</b></td>
 <td align="right">77</td>
 <td>Shell</td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/DianeMorris07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DianeMorris07/nemetschek-vectorworks-spotlight-2026"><b>DianeMorris07/nemetschek-vectorworks-spotlight-2026</b></a><br><sub>Nemetschek Vectorworks Spotlight 2026; entertainment design and lighting CAD for Windows desktop; fixture libraries, pl…</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>395</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/Santofer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Santofer/Remindian"><b>Santofer/Remindian</b></a><br><sub>Sync Obsidian Tasks or TaskNotes with Apple Reminders or Things 3 — two-way sync, surgical edits, tag mapping, menu-bar…</sub></td>
 <td align="right"><b>383</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td>Swift</td>
 </tr>
 <tr>

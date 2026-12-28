@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/MCUdude"><img src="https://avatars.githubusercontent.com/u/3238730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MCUdude"><b>Hans</b></a><br><sub>&#64;MCUdude</sub></td>
-<td align="right"><b>800</b></td>
+<td align="right"><b>799</b></td>
 <td align="right">35</td>
 <td><sub>Norway</sub></td>
 </tr>

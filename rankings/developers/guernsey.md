@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../guernsey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 149</sub> | <a href="../contributors/guernsey.md">🔥<br><sub>Contributors</sub><br><sub>🟢 50</sub></a> |
+| <a href="../guernsey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 153</sub> | <a href="../contributors/guernsey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 50</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>153</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GG.json">JSON</a>
 
 </div>
 
@@ -108,16 +108,16 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/mh0lt"><img src="https://avatars.githubusercontent.com/u/135143369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mh0lt"><b>Mark Holt</b></a><br><sub>&#64;mh0lt</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">2</td>
+<td><a href="https://github.com/YuriGuernsey"><img src="https://avatars.githubusercontent.com/u/7033558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuriGuernsey"><b>Yuri Alves</b></a><br><sub>&#64;YuriGuernsey</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">51</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/YuriGuernsey"><img src="https://avatars.githubusercontent.com/u/7033558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuriGuernsey"><b>Yuri Alves</b></a><br><sub>&#64;YuriGuernsey</sub></td>
+<td><a href="https://github.com/mh0lt"><img src="https://avatars.githubusercontent.com/u/135143369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mh0lt"><b>Mark Holt</b></a><br><sub>&#64;mh0lt</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">51</td>
+<td align="right">3</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
@@ -185,80 +185,80 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/IanGSY"><img src="https://avatars.githubusercontent.com/u/8972687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IanGSY"><b>IanGSY</b></a><br><sub>&#64;IanGSY</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td><sub>Guernsey</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/adrianritchie"><img src="https://avatars.githubusercontent.com/u/5040523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianritchie"><b>adrianritchie</b></a><br><sub>&#64;adrianritchie</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">34</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/charlie-ogier"><img src="https://avatars.githubusercontent.com/u/18631108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charlie-ogier"><b>Charlie Ogier</b></a><br><sub>&#64;charlie-ogier</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">22</td>
 <td><sub>Guernsey, Channel Islands</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/tomupson"><img src="https://avatars.githubusercontent.com/u/30987275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomupson"><b>Tom Upson</b></a><br><sub>&#64;tomupson</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">13</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/ZiwKerman"><img src="https://avatars.githubusercontent.com/u/11242352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZiwKerman"><b>Stepan Andreev</b></a><br><sub>&#64;ZiwKerman</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/theModrzew"><img src="https://avatars.githubusercontent.com/u/22216645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theModrzew"><b>Patryk</b></a><br><sub>&#64;theModrzew</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/admassey"><img src="https://avatars.githubusercontent.com/u/24720407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admassey"><b>Adrian Massey</b></a><br><sub>&#64;admassey</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/davidgoy"><img src="https://avatars.githubusercontent.com/u/48857727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidgoy"><b>David Goy</b></a><br><sub>&#64;davidgoy</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey, Channel Islands</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/kerryguard"><img src="https://avatars.githubusercontent.com/u/5779379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kerryguard"><b>Kerry</b></a><br><sub>&#64;kerryguard</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/dridley191"><img src="https://avatars.githubusercontent.com/u/2380056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dridley191"><b>Daniel Ridley</b></a><br><sub>&#64;dridley191</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/PeteHaK"><img src="https://avatars.githubusercontent.com/u/40563986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeteHaK"><b>Pete Johnson</b></a><br><sub>&#64;PeteHaK</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Guernsey/London</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/IanGSY"><img src="https://avatars.githubusercontent.com/u/8972687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IanGSY"><b>IanGSY</b></a><br><sub>&#64;IanGSY</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td><sub>Guernsey</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -395,14 +395,14 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Geelhem"><img src="https://avatars.githubusercontent.com/u/63026023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geelhem"><b>Geelhem</b></a><br><sub>&#64;Geelhem</sub></td>
+<td><a href="https://github.com/DigeratiDesign"><img src="https://avatars.githubusercontent.com/u/127671144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DigeratiDesign"><b>Digerati</b></a><br><sub>&#64;DigeratiDesign</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/DigeratiDesign"><img src="https://avatars.githubusercontent.com/u/127671144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DigeratiDesign"><b>Digerati</b></a><br><sub>&#64;DigeratiDesign</sub></td>
+<td><a href="https://github.com/Geelhem"><img src="https://avatars.githubusercontent.com/u/63026023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geelhem"><b>Geelhem</b></a><br><sub>&#64;Geelhem</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Guernsey</sub></td>
@@ -556,231 +556,235 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/DigitalAssetsGuernsey"><img src="https://avatars.githubusercontent.com/u/34046866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DigitalAssetsGuernsey"><b>Peter A Lawson</b></a><br><sub>&#64;DigitalAssetsGuernsey</sub></td>
+<td><a href="https://github.com/derickvanzutphen"><img src="https://avatars.githubusercontent.com/u/219555710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/derickvanzutphen"><b>Derick</b></a><br><sub>&#64;derickvanzutphen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/Eddyag"><img src="https://avatars.githubusercontent.com/u/66142925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eddyag"><b>Edward Gaudion</b></a><br><sub>&#64;Eddyag</sub></td>
+<td><a href="https://github.com/DigitalAssetsGuernsey"><img src="https://avatars.githubusercontent.com/u/34046866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DigitalAssetsGuernsey"><b>Peter A Lawson</b></a><br><sub>&#64;DigitalAssetsGuernsey</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/FinleyGomez"><img src="https://avatars.githubusercontent.com/u/25120572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FinleyGomez"><b>Finley Gomez</b></a><br><sub>&#64;FinleyGomez</sub></td>
+<td><a href="https://github.com/Eddyag"><img src="https://avatars.githubusercontent.com/u/66142925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eddyag"><b>Edward Gaudion</b></a><br><sub>&#64;Eddyag</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/fronkdev"><img src="https://avatars.githubusercontent.com/u/169464425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fronkdev"><b>Frank</b></a><br><sub>&#64;fronkdev</sub></td>
+<td><a href="https://github.com/FinleyGomez"><img src="https://avatars.githubusercontent.com/u/25120572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FinleyGomez"><b>Finley Gomez</b></a><br><sub>&#64;FinleyGomez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/Hitth3targ3tl"><img src="https://avatars.githubusercontent.com/u/189988075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hitth3targ3tl"><b>Pallet</b></a><br><sub>&#64;Hitth3targ3tl</sub></td>
+<td><a href="https://github.com/fronkdev"><img src="https://avatars.githubusercontent.com/u/169464425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fronkdev"><b>Frank</b></a><br><sub>&#64;fronkdev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/IanGSYOLD"><img src="https://avatars.githubusercontent.com/u/2441417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IanGSYOLD"><b>IanGSYOLD</b></a><br><sub>&#64;IanGSYOLD</sub></td>
+<td><a href="https://github.com/Hitth3targ3tl"><img src="https://avatars.githubusercontent.com/u/189988075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hitth3targ3tl"><b>Pallet</b></a><br><sub>&#64;Hitth3targ3tl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/IanGSYOLD"><img src="https://avatars.githubusercontent.com/u/2441417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IanGSYOLD"><b>IanGSYOLD</b></a><br><sub>&#64;IanGSYOLD</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Guernsey</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/orgrant"><img src="https://avatars.githubusercontent.com/u/7201034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orgrant"><b>Oniel Grant</b></a><br><sub>&#64;orgrant</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>St. andrew</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/RossR"><img src="https://avatars.githubusercontent.com/u/13355914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RossR"><b>Ross Reynolds</b></a><br><sub>&#64;RossR</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/TokenCanvasIO"><img src="https://avatars.githubusercontent.com/u/227257583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TokenCanvasIO"><b>TokenCanvasIO</b></a><br><sub>&#64;TokenCanvasIO</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/watersideCO"><img src="https://avatars.githubusercontent.com/u/19599175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/watersideCO"><b>Waterside</b></a><br><sub>&#64;watersideCO</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey, Channel Islands</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/cameron-allett"><img src="https://avatars.githubusercontent.com/u/183799806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cameron-allett"><b>Cameron</b></a><br><sub>&#64;cameron-allett</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guernsey!</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Channel-jet-services"><img src="https://avatars.githubusercontent.com/u/166550085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Channel-jet-services"><b>Channel-island-jet-services</b></a><br><sub>&#64;Channel-jet-services</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/danieltmihalache"><img src="https://avatars.githubusercontent.com/u/29828255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieltmihalache"><b>Daniel T. Mihalache</b></a><br><sub>&#64;danieltmihalache</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/david-richards-specsavers"><img src="https://avatars.githubusercontent.com/u/103633638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david-richards-specsavers"><b>David Richards</b></a><br><sub>&#64;david-richards-specsavers</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/FleenFleen"><img src="https://avatars.githubusercontent.com/u/196798940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FleenFleen"><b>Fleen</b></a><br><sub>&#64;FleenFleen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Hingy94"><img src="https://avatars.githubusercontent.com/u/18054037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hingy94"><b>Hingy94</b></a><br><sub>&#64;Hingy94</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guernsey, Channel Islands</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/jligtas"><img src="https://avatars.githubusercontent.com/u/293803422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jligtas"><b>Jundie</b></a><br><sub>&#64;jligtas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/jrgsy"><img src="https://avatars.githubusercontent.com/u/44094998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrgsy"><b>Joachim Rabenau</b></a><br><sub>&#64;jrgsy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/MrPOGCHAMP23ALT"><img src="https://avatars.githubusercontent.com/u/154284424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrPOGCHAMP23ALT"><b>MrPOGCHAMP23ALT</b></a><br><sub>&#64;MrPOGCHAMP23ALT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>St. Peter Port</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/navrecs"><img src="https://avatars.githubusercontent.com/u/334958070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/navrecs"><b>NavRecs</b></a><br><sub>&#64;navrecs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/QCas369"><img src="https://avatars.githubusercontent.com/u/228908073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QCas369"><b>Cas Lovering</b></a><br><sub>&#64;QCas369</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/sarcasticsystems"><img src="https://avatars.githubusercontent.com/u/34713342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarcasticsystems"><b>Sarcastic Systems</b></a><br><sub>&#64;sarcasticsystems</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guernsey (low taxes)</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/sundown-barrows-3t"><img src="https://avatars.githubusercontent.com/u/272502042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sundown-barrows-3t"><b>Syndakat</b></a><br><sub>&#64;sundown-barrows-3t</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sark</sub></td>
 </tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/5t9j6rfx9n-arch"><img src="https://avatars.githubusercontent.com/u/241645408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5t9j6rfx9n-arch"><b>Refreshgg</b></a><br><sub>&#64;5t9j6rfx9n-arch</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Guernsey</sub></td>
-</tr>
 </tbody>
 </table>
 
-### Ranks 101–149
+### Ranks 101–153
 
 <details>
-<summary><b>Ranks 101–149</b></summary>
+<summary><b>Ranks 101–153</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Andrew K Strachan](https://github.com/950xl) <sub>&#64;950xl</sub> | **0** | 0 | <sub>Alderney</sub> |
-| 102 | [Alan Robin](https://github.com/ajrobin) <sub>&#64;ajrobin</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 103 | [Alasdair A Milroy](https://github.com/alasdairmilroy-ui) <sub>&#64;alasdairmilroy-ui</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 104 | [Anthony Glennon](https://github.com/anthonyglennon866) <sub>&#64;anthonyglennon866</sub> | **0** | 0 | <sub>Guernsey, Channel Islands</sub> |
-| 105 | [Andrew Bartie](https://github.com/awbgsy) <sub>&#64;awbgsy</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 106 | [camer1](https://github.com/camer-1) <sub>&#64;camer-1</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 107 | [Charles](https://github.com/Cyzimur) <sub>&#64;Cyzimur</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 108 | [Danny Giles](https://github.com/dannygiles) <sub>&#64;dannygiles</sub> | **0** | 0 | <sub>Guernsey, Channel Islands</sub> |
-| 109 | [Julius Murigi](https://github.com/devmurigi) <sub>&#64;devmurigi</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 110 | [Dominic Naermont](https://github.com/dominicnaermont) <sub>&#64;dominicnaermont</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 111 | [Simon](https://github.com/DuforestAI) <sub>&#64;DuforestAI</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 112 | [Duforest Systems](https://github.com/DuforestSystems) <sub>&#64;DuforestSystems</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 113 | [Emma Le Page](https://github.com/emms1989) <sub>&#64;emms1989</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 114 | [Simon Davey](https://github.com/ExGeordie) <sub>&#64;ExGeordie</sub> | **0** | 0 | <sub>Guernsey, Channel Islands</sub> |
-| 115 | [Jordan Tough](https://github.com/Eyovin) <sub>&#64;Eyovin</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 116 | [Fundline](https://github.com/fundlineuk) <sub>&#64;fundlineuk</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 117 | [Danny Gillyweed](https://github.com/gillyweed17) <sub>&#64;gillyweed17</sub> | **0** | 0 | <sub>Guernsey, Channel Islands</sub> |
-| 118 | [Grathicks](https://github.com/Grathicks) <sub>&#64;Grathicks</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 119 | [Jonathan](https://github.com/GsyBRC) <sub>&#64;GsyBRC</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 120 | [GuernseyZoo](https://github.com/GuernseyZoo) <sub>&#64;GuernseyZoo</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 121 | [Bethel Kutch-Abbott](https://github.com/guinusmain) <sub>&#64;guinusmain</sub> | **0** | 0 | <sub>Aidenboro, Guernsey</sub> |
-| 122 | [Gustavo Rodrigues](https://github.com/gustavo-rodrigues-specsavers) <sub>&#64;gustavo-rodrigues-specsavers</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 123 | [hamiltonbrooke](https://github.com/hamiltonbrooke) <sub>&#64;hamiltonbrooke</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 124 | [Chris Singer](https://github.com/ieb-chris) <sub>&#64;ieb-chris</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 125 | [JamesDev](https://github.com/JamesDevGuernsey) <sub>&#64;JamesDevGuernsey</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 126 | [Joe O&#39;Malley](https://github.com/joeomalley) <sub>&#64;joeomalley</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 127 | [Dini Koehler](https://github.com/Koehlerdini) <sub>&#64;Koehlerdini</sub> | **0** | 0 | <sub>Guernsey,SK</sub> |
-| 128 | [Ben Batiste](https://github.com/kungfulemonade) <sub>&#64;kungfulemonade</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 129 | [Matt Hale](https://github.com/Matt-H1972) <sub>&#64;Matt-H1972</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 130 | [MattDJ](https://github.com/mattdujardin) <sub>&#64;mattdujardin</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 131 | [Matt Le Noury](https://github.com/mattlenoury) <sub>&#64;mattlenoury</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 132 | [Karen Wickham](https://github.com/misty46) <sub>&#64;misty46</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 133 | [Karen Wickham](https://github.com/misty4630) <sub>&#64;misty4630</sub> | **0** | 0 | <sub>Guernsey, Channel Islands</sub> |
-| 134 | [MurkyTech](https://github.com/MurkyTech) <sub>&#64;MurkyTech</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 135 | [Jessi Jennings](https://github.com/NatureCommission) <sub>&#64;NatureCommission</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 136 | [Paul Guillou](https://github.com/otapgsy) <sub>&#64;otapgsy</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 137 | [pitanjogu8-tech](https://github.com/pitanjogu8-tech) <sub>&#64;pitanjogu8-tech</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 138 | [PJ Ninnim](https://github.com/pjninnim) <sub>&#64;pjninnim</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 139 | [David Richards](https://github.com/rydeen1039) <sub>&#64;rydeen1039</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 140 | [seanjohnsonci](https://github.com/seanjohnsonci) <sub>&#64;seanjohnsonci</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 141 | [Sean Johnson](https://github.com/seanjohnsonclarity) <sub>&#64;seanjohnsonclarity</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 142 | [simoncampbell-tpa](https://github.com/simoncampbell-tpa) <sub>&#64;simoncampbell-tpa</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 143 | [Simon Julou](https://github.com/simonjulou) <sub>&#64;simonjulou</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 144 | [Matt du Jardin](https://github.com/subtonefm) <sub>&#64;subtonefm</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 145 | [Suziegg](https://github.com/Suziegg) <sub>&#64;Suziegg</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 146 | [Kraken](https://github.com/TheDaemonKraken) <sub>&#64;TheDaemonKraken</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 147 | [Andrea arnold](https://github.com/topsta) <sub>&#64;topsta</sub> | **0** | 0 | <sub>St Andrew</sub> |
-| 148 | [Wireframe Games Guernsey](https://github.com/WireframeGG) <sub>&#64;WireframeGG</sub> | **0** | 0 | <sub>Guernsey</sub> |
-| 149 | [Phil Trouteaud](https://github.com/WobbleGsy) <sub>&#64;WobbleGsy</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 101 | [Refreshgg](https://github.com/5t9j6rfx9n-arch) <sub>&#64;5t9j6rfx9n-arch</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 102 | [Andrew K Strachan](https://github.com/950xl) <sub>&#64;950xl</sub> | **0** | 0 | <sub>Alderney</sub> |
+| 103 | [Alan Robin](https://github.com/ajrobin) <sub>&#64;ajrobin</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 104 | [Alasdair A Milroy](https://github.com/alasdairmilroy-ui) <sub>&#64;alasdairmilroy-ui</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 105 | [Anthony Glennon](https://github.com/anthonyglennon866) <sub>&#64;anthonyglennon866</sub> | **0** | 0 | <sub>Guernsey, Channel Islands</sub> |
+| 106 | [Shane Rouget](https://github.com/Artemis-Shane) <sub>&#64;Artemis-Shane</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 107 | [Andrew Bartie](https://github.com/awbgsy) <sub>&#64;awbgsy</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 108 | [camer1](https://github.com/camer-1) <sub>&#64;camer-1</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 109 | [Charles](https://github.com/Cyzimur) <sub>&#64;Cyzimur</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 110 | [Dan](https://github.com/Dangg3) <sub>&#64;Dangg3</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 111 | [Danny Giles](https://github.com/dannygiles) <sub>&#64;dannygiles</sub> | **0** | 0 | <sub>Guernsey, Channel Islands</sub> |
+| 112 | [Dan Armsden](https://github.com/darmsden-dy) <sub>&#64;darmsden-dy</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 113 | [Julius Murigi](https://github.com/devmurigi) <sub>&#64;devmurigi</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 114 | [Dominic Naermont](https://github.com/dominicnaermont) <sub>&#64;dominicnaermont</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 115 | [Simon](https://github.com/DuforestAI) <sub>&#64;DuforestAI</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 116 | [Duforest Systems](https://github.com/DuforestSystems) <sub>&#64;DuforestSystems</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 117 | [Emma Le Page](https://github.com/emms1989) <sub>&#64;emms1989</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 118 | [Simon Davey](https://github.com/ExGeordie) <sub>&#64;ExGeordie</sub> | **0** | 0 | <sub>Guernsey, Channel Islands</sub> |
+| 119 | [Jordan Tough](https://github.com/Eyovin) <sub>&#64;Eyovin</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 120 | [Fundline](https://github.com/fundlineuk) <sub>&#64;fundlineuk</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 121 | [Danny Gillyweed](https://github.com/gillyweed17) <sub>&#64;gillyweed17</sub> | **0** | 0 | <sub>Guernsey, Channel Islands</sub> |
+| 122 | [Grathicks](https://github.com/Grathicks) <sub>&#64;Grathicks</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 123 | [Jonathan](https://github.com/GsyBRC) <sub>&#64;GsyBRC</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 124 | [GuernseyZoo](https://github.com/GuernseyZoo) <sub>&#64;GuernseyZoo</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 125 | [Bethel Kutch-Abbott](https://github.com/guinusmain) <sub>&#64;guinusmain</sub> | **0** | 0 | <sub>Aidenboro, Guernsey</sub> |
+| 126 | [Gustavo Rodrigues](https://github.com/gustavo-rodrigues-specsavers) <sub>&#64;gustavo-rodrigues-specsavers</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 127 | [hamiltonbrooke](https://github.com/hamiltonbrooke) <sub>&#64;hamiltonbrooke</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 128 | [Chris Singer](https://github.com/ieb-chris) <sub>&#64;ieb-chris</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 129 | [JamesDev](https://github.com/JamesDevGuernsey) <sub>&#64;JamesDevGuernsey</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 130 | [Joe O&#39;Malley](https://github.com/joeomalley) <sub>&#64;joeomalley</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 131 | [Dini Koehler](https://github.com/Koehlerdini) <sub>&#64;Koehlerdini</sub> | **0** | 0 | <sub>Guernsey,SK</sub> |
+| 132 | [Ben Batiste](https://github.com/kungfulemonade) <sub>&#64;kungfulemonade</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 133 | [Matt Hale](https://github.com/Matt-H1972) <sub>&#64;Matt-H1972</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 134 | [MattDJ](https://github.com/mattdujardin) <sub>&#64;mattdujardin</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 135 | [Matt Le Noury](https://github.com/mattlenoury) <sub>&#64;mattlenoury</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 136 | [Karen Wickham](https://github.com/misty46) <sub>&#64;misty46</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 137 | [Karen Wickham](https://github.com/misty4630) <sub>&#64;misty4630</sub> | **0** | 0 | <sub>Guernsey, Channel Islands</sub> |
+| 138 | [MurkyTech](https://github.com/MurkyTech) <sub>&#64;MurkyTech</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 139 | [Jessi Jennings](https://github.com/NatureCommission) <sub>&#64;NatureCommission</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 140 | [Paul Guillou](https://github.com/otapgsy) <sub>&#64;otapgsy</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 141 | [pitanjogu8-tech](https://github.com/pitanjogu8-tech) <sub>&#64;pitanjogu8-tech</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 142 | [PJ Ninnim](https://github.com/pjninnim) <sub>&#64;pjninnim</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 143 | [David Richards](https://github.com/rydeen1039) <sub>&#64;rydeen1039</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 144 | [seanjohnsonci](https://github.com/seanjohnsonci) <sub>&#64;seanjohnsonci</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 145 | [Sean Johnson](https://github.com/seanjohnsonclarity) <sub>&#64;seanjohnsonclarity</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 146 | [simoncampbell-tpa](https://github.com/simoncampbell-tpa) <sub>&#64;simoncampbell-tpa</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 147 | [Simon Julou](https://github.com/simonjulou) <sub>&#64;simonjulou</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 148 | [Matt du Jardin](https://github.com/subtonefm) <sub>&#64;subtonefm</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 149 | [Suziegg](https://github.com/Suziegg) <sub>&#64;Suziegg</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 150 | [Kraken](https://github.com/TheDaemonKraken) <sub>&#64;TheDaemonKraken</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 151 | [Andrea arnold](https://github.com/topsta) <sub>&#64;topsta</sub> | **0** | 0 | <sub>St Andrew</sub> |
+| 152 | [Wireframe Games Guernsey](https://github.com/WireframeGG) <sub>&#64;WireframeGG</sub> | **0** | 0 | <sub>Guernsey</sub> |
+| 153 | [Phil Trouteaud](https://github.com/WobbleGsy) <sub>&#64;WobbleGsy</sub> | **0** | 0 | <sub>Guernsey</sub> |
 
 </details>
 
@@ -803,7 +807,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 149 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 153 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

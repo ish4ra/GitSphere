@@ -108,11 +108,11 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Zaid-maker"><img src="https://avatars.githubusercontent.com/u/53424436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zaid-maker"><b>Zaid Hafeez</b></a><br><sub>&#64;Zaid-maker · 229 followers</sub></td>
-<td align="right"><b>4,964</b></td>
-<td align="right">4,799</td>
-<td align="right">99</td>
-<td align="right">6</td>
-<td align="right">37</td>
+<td align="right"><b>4,959</b></td>
+<td align="right">4,800</td>
+<td align="right">96</td>
+<td align="right">7</td>
+<td align="right">35</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/asadullah48"><img src="https://avatars.githubusercontent.com/u/161634653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asadullah48"><b>ASADULLAH SHAFIQUE</b></a><br><sub>&#64;asadullah48 · 138 followers</sub></td>
+<td><a href="https://github.com/asadullah48"><img src="https://avatars.githubusercontent.com/u/161634653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asadullah48"><b>ASADULLAH SHAFIQUE</b></a><br><sub>&#64;asadullah48 · 137 followers</sub></td>
 <td align="right"><b>1,441</b></td>
 <td align="right">1,259</td>
 <td align="right">97</td>

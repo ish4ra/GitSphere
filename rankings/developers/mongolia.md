@@ -186,8 +186,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/mchigm"><img src="https://avatars.githubusercontent.com/u/91188641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mchigm"><b>Yueming CHEN</b></a><br><sub>&#64;mchigm</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">71</td>
+<td align="right"><b>57</b></td>
+<td align="right">72</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
@@ -894,10 +894,10 @@
 | 252 | [Gantulga](https://github.com/gantulgats) <sub>&#64;gantulgats</sub> | **7** | 7 | <sub>UB, Mongolia</sub> |
 | 253 | [Khash-Erdene Bolor-Erdene](https://github.com/khasherdene-b) <sub>&#64;khasherdene-b</sub> | **7** | 7 | <sub>Ulaanbaatar Mongolia</sub> |
 | 254 | [Amarjargal](https://github.com/amarjargal) <sub>&#64;amarjargal</sub> | **7** | 6 | <sub>Mongolia</sub> |
-| 255 | [Enkhjargal Purev](https://github.com/Enkh60gal) <sub>&#64;Enkh60gal</sub> | **7** | 6 | <sub>Mongolia Ulaanbaatar</sub> |
-| 256 | [gu xun](https://github.com/guxun79) <sub>&#64;guxun79</sub> | **7** | 6 | <sub>Ulaanbaatar</sub> |
-| 257 | [khebe](https://github.com/khebe) <sub>&#64;khebe</sub> | **7** | 6 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 258 | [Bilguun Tegshbaikh](https://github.com/Bilguunzen) <sub>&#64;Bilguunzen</sub> | **7** | 5 | <sub>Mongolia</sub> |
+| 255 | [Bilguun Tegshbaikh](https://github.com/Bilguunzen) <sub>&#64;Bilguunzen</sub> | **7** | 6 | <sub>Mongolia</sub> |
+| 256 | [Enkhjargal Purev](https://github.com/Enkh60gal) <sub>&#64;Enkh60gal</sub> | **7** | 6 | <sub>Mongolia Ulaanbaatar</sub> |
+| 257 | [gu xun](https://github.com/guxun79) <sub>&#64;guxun79</sub> | **7** | 6 | <sub>Ulaanbaatar</sub> |
+| 258 | [khebe](https://github.com/khebe) <sub>&#64;khebe</sub> | **7** | 6 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 259 | [burentogs](https://github.com/burentogs) <sub>&#64;burentogs</sub> | **7** | 3 | <sub>Mongolia, Khovsgol province, Mo…</sub> |
 | 260 | [Khongorzul Munkhbat](https://github.com/khongorzulmunkhbat) <sub>&#64;khongorzulmunkhbat</sub> | **7** | 3 | <sub>Ulaanbaatar, MN</sub> |
 | 261 | [Nymka OR Yagaanaa](https://github.com/mglzneel) <sub>&#64;mglzneel</sub> | **7** | 3 | <sub>Mongolia</sub> |

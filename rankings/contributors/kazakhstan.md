@@ -539,21 +539,21 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/rodion-m"><img src="https://avatars.githubusercontent.com/u/36400912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodion-m"><b>Rodion Mostovoi</b></a><br><sub>&#64;rodion-m · 161 followers</sub></td>
+<td align="right"><b>1,278</b></td>
+<td align="right">1,161</td>
+<td align="right">43</td>
+<td align="right">0</td>
+<td align="right">37</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/beriktassuly"><img src="https://avatars.githubusercontent.com/u/108051441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beriktassuly"><b>Mukhammedali Beriktassuly</b></a><br><sub>&#64;beriktassuly · 42 followers</sub></td>
 <td align="right"><b>1,245</b></td>
 <td align="right">1,069</td>
 <td align="right">116</td>
 <td align="right">5</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/rodion-m"><img src="https://avatars.githubusercontent.com/u/36400912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodion-m"><b>Rodion Mostovoi</b></a><br><sub>&#64;rodion-m · 161 followers</sub></td>
-<td align="right"><b>1,242</b></td>
-<td align="right">1,131</td>
-<td align="right">41</td>
-<td align="right">0</td>
-<td align="right">34</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1383,11 +1383,11 @@
 | 531 | [Natalia](https://github.com/natanchik) <sub>&#64;natanchik</sub> | **77** | 31 | 4 | 40 | 1 |
 | 532 | [Vladimir Afonin](https://github.com/stoarch) <sub>&#64;stoarch</sub> | **76** | 67 | 4 | 0 | 3 |
 | 533 | [Yeraly](https://github.com/Eraly-ml) <sub>&#64;Eraly-ml</sub> | **76** | 51 | 4 | 0 | 4 |
-| 534 | [Aleksey Mikhailov](https://github.com/Alex009) <sub>&#64;Alex009</sub> | **76** | 50 | 9 | 15 | 1 |
-| 535 | [Ernur Torekul](https://github.com/ernurtorekul) <sub>&#64;ernurtorekul</sub> | **75** | 71 | 0 | 0 | 0 |
-| 536 | [Dauren Shalabayev](https://github.com/dauren-shalabayev) <sub>&#64;dauren-shalabayev</sub> | **75** | 69 | 0 | 0 | 0 |
-| 537 | [Aidar Maratbekov](https://github.com/maratbekovaidar) <sub>&#64;maratbekovaidar</sub> | **75** | 64 | 1 | 0 | 0 |
-| 538 | [Dias Nygman](https://github.com/Dias074) <sub>&#64;Dias074</sub> | **75** | 54 | 13 | 0 | 0 |
+| 534 | [Ernur Torekul](https://github.com/ernurtorekul) <sub>&#64;ernurtorekul</sub> | **75** | 71 | 0 | 0 | 0 |
+| 535 | [Dauren Shalabayev](https://github.com/dauren-shalabayev) <sub>&#64;dauren-shalabayev</sub> | **75** | 69 | 0 | 0 | 0 |
+| 536 | [Aidar Maratbekov](https://github.com/maratbekovaidar) <sub>&#64;maratbekovaidar</sub> | **75** | 64 | 1 | 0 | 0 |
+| 537 | [Dias Nygman](https://github.com/Dias074) <sub>&#64;Dias074</sub> | **75** | 54 | 13 | 0 | 0 |
+| 538 | [Aleksey Mikhailov](https://github.com/Alex009) <sub>&#64;Alex009</sub> | **75** | 49 | 9 | 15 | 1 |
 | 539 | [Ali Tlekbai](https://github.com/atlekbai) <sub>&#64;atlekbai</sub> | **75** | 46 | 10 | 0 | 5 |
 | 540 | [Arlan Balguzhin](https://github.com/mrarlander-boop) <sub>&#64;mrarlander-boop</sub> | **75** | 45 | 0 | 0 | 0 |
 | 541 | [Eugene Nazirov](https://github.com/eugenenazirov) <sub>&#64;eugenenazirov</sub> | **74** | 73 | 0 | 0 | 0 |

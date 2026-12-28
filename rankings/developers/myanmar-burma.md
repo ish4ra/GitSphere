@@ -745,10 +745,10 @@
 | 111 | [MyoThet](https://github.com/mrmyothet) <sub>&#64;mrmyothet</sub> | **55** | 154 | <sub>Yangon, Myanmar</sub> |
 | 112 | [Kam Khan Sang](https://github.com/r1skkam) <sub>&#64;r1skkam</sub> | **55** | 134 | <sub>Yangon, Myanmar (Burma)</sub> |
 | 113 | [Zay Yar Lin Tun](https://github.com/Zayar-12) <sub>&#64;Zayar-12</sub> | **55** | 27 | <sub>Taunggyi, Shan State , Myanmar</sub> |
-| 114 | [Sean Lin](https://github.com/seanlin) <sub>&#64;seanlin</sub> | **55** | 25 | <sub>Myanmar</sub> |
-| 115 | [Kaung Htet](https://github.com/mg-kh) <sub>&#64;mg-kh</sub> | **55** | 12 | <sub>Myanmar</sub> |
-| 116 | [Ye Min Thu](https://github.com/mryeminthu) <sub>&#64;mryeminthu</sub> | **54** | 57 | <sub>Yangon, Myanmar</sub> |
-| 117 | [Ye Myint Soe](https://github.com/yemyintsoe) <sub>&#64;yemyintsoe</sub> | **54** | 35 | <sub>Yangon</sub> |
+| 114 | [Kaung Htet](https://github.com/mg-kh) <sub>&#64;mg-kh</sub> | **55** | 12 | <sub>Myanmar</sub> |
+| 115 | [Ye Min Thu](https://github.com/mryeminthu) <sub>&#64;mryeminthu</sub> | **54** | 57 | <sub>Yangon, Myanmar</sub> |
+| 116 | [Ye Myint Soe](https://github.com/yemyintsoe) <sub>&#64;yemyintsoe</sub> | **54** | 35 | <sub>Yangon</sub> |
+| 117 | [Sean Lin](https://github.com/seanlin) <sub>&#64;seanlin</sub> | **54** | 25 | <sub>Myanmar</sub> |
 | 118 | [Hein Ko Zin](https://github.com/HeinKoZin) <sub>&#64;HeinKoZin</sub> | **53** | 78 | <sub>Myanmar</sub> |
 | 119 | [Ye Htun (hENRY)](https://github.com/yehtunaung) <sub>&#64;yehtunaung</sub> | **52** | 39 | <sub>Yangon</sub> |
 | 120 | [Win Ko Ko](https://github.com/WinKoKo91) <sub>&#64;WinKoKo91</sub> | **52** | 35 | <sub>Yangon</sub> |

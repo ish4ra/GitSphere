@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/EddyKubwimana"><img src="https://avatars.githubusercontent.com/u/92218436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EddyKubwimana"><b>Eddy Kubwimana</b></a><br><sub>&#64;EddyKubwimana</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">96</td>
 <td><sub>Burundi</sub></td>
 </tr>
@@ -1028,7 +1028,7 @@
 | 386 | [MUHIRE](https://github.com/muhireAsyst) <sub>&#64;muhireAsyst</sub> | **1** | 0 | <sub>Bujumbura</sub> |
 | 387 | [Optimal digitizer](https://github.com/optimal-digitizer) <sub>&#64;optimal-digitizer</sub> | **1** | 0 | <sub>Bujumbura</sub> |
 | 388 | [Speedy](https://github.com/speedynkezimana) <sub>&#64;speedynkezimana</sub> | **1** | 0 | <sub>Bujumbura, Burundi</sub> |
-| 389 | [Jean Lionel](https://github.com/Jean-Lionel) <sub>&#64;Jean-Lionel</sub> | **0** | 162 | <sub>Bujumbura-Burundi</sub> |
+| 389 | [Jean Lionel](https://github.com/Jean-Lionel) <sub>&#64;Jean-Lionel</sub> | **0** | 163 | <sub>Bujumbura-Burundi</sub> |
 | 390 | [Abdoul Karim](https://github.com/Check-karim) <sub>&#64;Check-karim</sub> | **0** | 55 | <sub>BURUNDI,Bujumbura</sub> |
 | 391 | [Amos NDAYIKEZA](https://github.com/amosndayikeza-dev) <sub>&#64;amosndayikeza-dev</sub> | **0** | 43 | <sub>Bujumbura,Burundi</sub> |
 | 392 | [Olivier Rukabo](https://github.com/olivierAsyst) <sub>&#64;olivierAsyst</sub> | **0** | 32 | <sub>Bujumbura</sub> |

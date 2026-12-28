@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;961k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;962k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TR.json">JSON</a>
 
 </div>
 
@@ -332,19 +332,19 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/WhiteSymmetry"><img src="https://avatars.githubusercontent.com/u/5471497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WhiteSymmetry"><b>Mehmet Keçeci</b></a><br><sub>&#64;WhiteSymmetry · 1,007 followers</sub></td>
-<td align="right"><b>4,579</b></td>
-<td align="right">4,565</td>
-<td align="right">2</td>
+<td><a href="https://github.com/thealper2"><img src="https://avatars.githubusercontent.com/u/96011403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thealper2"><b>Alper Karaca</b></a><br><sub>&#64;thealper2 · 214 followers</sub></td>
+<td align="right"><b>4,612</b></td>
+<td align="right">4,503</td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/thealper2"><img src="https://avatars.githubusercontent.com/u/96011403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thealper2"><b>Alper Karaca</b></a><br><sub>&#64;thealper2 · 214 followers</sub></td>
-<td align="right"><b>4,409</b></td>
-<td align="right">4,300</td>
-<td align="right">10</td>
+<td><a href="https://github.com/WhiteSymmetry"><img src="https://avatars.githubusercontent.com/u/5471497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WhiteSymmetry"><b>Mehmet Keçeci</b></a><br><sub>&#64;WhiteSymmetry · 1,007 followers</sub></td>
+<td align="right"><b>4,579</b></td>
+<td align="right">4,565</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
@@ -996,30 +996,30 @@
 | 160 | [Dogukan](https://github.com/dknalp) <sub>&#64;dknalp</sub> | **1,037** | 892 | 100 | 0 | 12 |
 | 161 | [Onyedika Christopher Agada](https://github.com/Techris93) <sub>&#64;Techris93</sub> | **1,026** | 802 | 208 | 0 | 1 |
 | 162 | [ibrahim agrud](https://github.com/ibrahimAgrud-2) <sub>&#64;ibrahimAgrud-2</sub> | **1,020** | 993 | 2 | 0 | 0 |
-| 163 | [Mutlu Polatcan](https://github.com/mpolatcan) <sub>&#64;mpolatcan</sub> | **992** | 905 | 75 | 0 | 2 |
-| 164 | [Zekeriya Koc](https://github.com/zekzekus) <sub>&#64;zekzekus</sub> | **987** | 934 | 14 | 0 | 37 |
-| 165 | [Olcay Taner Yıldız](https://github.com/olcaytaner) <sub>&#64;olcaytaner</sub> | **986** | 970 | 1 | 1 | 1 |
-| 166 | [Eren KIRMIZI](https://github.com/Eren-KIRMIZI) <sub>&#64;Eren-KIRMIZI</sub> | **980** | 936 | 0 | 0 | 0 |
-| 167 | [Özkan Sezer](https://github.com/sezero) <sub>&#64;sezero</sub> | **977** | 675 | 91 | 175 | 30 |
-| 168 | [Mustafa Özkan](https://github.com/leongrphc) <sub>&#64;leongrphc</sub> | **945** | 896 | 11 | 0 | 0 |
-| 169 | [Ramazan Sancar](https://github.com/ramazansancar) <sub>&#64;ramazansancar</sub> | **935** | 396 | 55 | 17 | 416 |
-| 170 | [Burak](https://github.com/burakbehlull) <sub>&#64;burakbehlull</sub> | **924** | 907 | 8 | 0 | 0 |
-| 171 | [Yusuf Efe](https://github.com/yuefdev) <sub>&#64;yuefdev</sub> | **924** | 394 | 420 | 1 | 13 |
-| 172 | [Riaz Mirzaianov](https://github.com/mirzaianov) <sub>&#64;mirzaianov</sub> | **921** | 763 | 150 | 1 | 0 |
-| 173 | [Ali Ok](https://github.com/aliok) <sub>&#64;aliok</sub> | **921** | 519 | 122 | 101 | 150 |
-| 174 | [Murat Mirgün ERCAN](https://github.com/muratmirgun) <sub>&#64;muratmirgun</sub> | **919** | 758 | 62 | 26 | 51 |
-| 175 | [Engincan VESKE](https://github.com/EngincanV) <sub>&#64;EngincanV</sub> | **911** | 527 | 72 | 308 | 3 |
-| 176 | [Kıraç Armağan Önal](https://github.com/TheArmagan) <sub>&#64;TheArmagan</sub> | **900** | 871 | 4 | 0 | 1 |
-| 177 | [osman - オスマン](https://github.com/osbm) <sub>&#64;osbm</sub> | **891** | 787 | 0 | 8 | 93 |
-| 178 | [İbrahim Hakkı Ergin](https://github.com/06ergin06) <sub>&#64;06ergin06</sub> | **885** | 852 | 10 | 1 | 1 |
-| 179 | [Abdullah Ilgaz](https://github.com/theilgaz) <sub>&#64;theilgaz</sub> | **880** | 772 | 59 | 5 | 14 |
-| 180 | [İbrahim Süren](https://github.com/ibrahimsn98) <sub>&#64;ibrahimsn98</sub> | **865** | 764 | 65 | 7 | 2 |
-| 181 | [Berkin Gürcan](https://github.com/berkingurcan) <sub>&#64;berkingurcan</sub> | **863** | 786 | 57 | 1 | 1 |
-| 182 | [dawn](https://github.com/90-008) <sub>&#64;90-008</sub> | **856** | 841 | 3 | 0 | 4 |
-| 183 | [Fatih Kaya](https://github.com/fatihky) <sub>&#64;fatihky</sub> | **852** | 818 | 8 | 0 | 6 |
-| 184 | [Ali](https://github.com/Xetera) <sub>&#64;Xetera</sub> | **851** | 761 | 50 | 28 | 4 |
-| 185 | [JEAN REGIS](https://github.com/Jean-Regis-M) <sub>&#64;Jean-Regis-M</sub> | **851** | 360 | 177 | 227 | 37 |
-| 186 | [Ali Can Yücel](https://github.com/alicanyucel) <sub>&#64;alicanyucel</sub> | **849** | 757 | 0 | 0 | 0 |
+| 163 | [Ali Can Yücel](https://github.com/alicanyucel) <sub>&#64;alicanyucel</sub> | **994** | 901 | 1 | 0 | 0 |
+| 164 | [Mutlu Polatcan](https://github.com/mpolatcan) <sub>&#64;mpolatcan</sub> | **992** | 905 | 75 | 0 | 2 |
+| 165 | [Zekeriya Koc](https://github.com/zekzekus) <sub>&#64;zekzekus</sub> | **987** | 934 | 14 | 0 | 37 |
+| 166 | [Olcay Taner Yıldız](https://github.com/olcaytaner) <sub>&#64;olcaytaner</sub> | **986** | 970 | 1 | 1 | 1 |
+| 167 | [Eren KIRMIZI](https://github.com/Eren-KIRMIZI) <sub>&#64;Eren-KIRMIZI</sub> | **980** | 936 | 0 | 0 | 0 |
+| 168 | [Özkan Sezer](https://github.com/sezero) <sub>&#64;sezero</sub> | **977** | 675 | 91 | 175 | 30 |
+| 169 | [Mustafa Özkan](https://github.com/leongrphc) <sub>&#64;leongrphc</sub> | **945** | 896 | 11 | 0 | 0 |
+| 170 | [Ramazan Sancar](https://github.com/ramazansancar) <sub>&#64;ramazansancar</sub> | **935** | 396 | 55 | 17 | 416 |
+| 171 | [Burak](https://github.com/burakbehlull) <sub>&#64;burakbehlull</sub> | **924** | 907 | 8 | 0 | 0 |
+| 172 | [Yusuf Efe](https://github.com/yuefdev) <sub>&#64;yuefdev</sub> | **924** | 394 | 420 | 1 | 13 |
+| 173 | [Riaz Mirzaianov](https://github.com/mirzaianov) <sub>&#64;mirzaianov</sub> | **921** | 763 | 150 | 1 | 0 |
+| 174 | [Ali Ok](https://github.com/aliok) <sub>&#64;aliok</sub> | **921** | 519 | 122 | 101 | 150 |
+| 175 | [Murat Mirgün ERCAN](https://github.com/muratmirgun) <sub>&#64;muratmirgun</sub> | **919** | 758 | 62 | 26 | 51 |
+| 176 | [Engincan VESKE](https://github.com/EngincanV) <sub>&#64;EngincanV</sub> | **911** | 527 | 72 | 308 | 3 |
+| 177 | [Kıraç Armağan Önal](https://github.com/TheArmagan) <sub>&#64;TheArmagan</sub> | **900** | 871 | 4 | 0 | 1 |
+| 178 | [osman - オスマン](https://github.com/osbm) <sub>&#64;osbm</sub> | **891** | 787 | 0 | 8 | 93 |
+| 179 | [İbrahim Hakkı Ergin](https://github.com/06ergin06) <sub>&#64;06ergin06</sub> | **885** | 852 | 10 | 1 | 1 |
+| 180 | [Abdullah Ilgaz](https://github.com/theilgaz) <sub>&#64;theilgaz</sub> | **880** | 772 | 59 | 5 | 14 |
+| 181 | [İbrahim Süren](https://github.com/ibrahimsn98) <sub>&#64;ibrahimsn98</sub> | **865** | 764 | 65 | 7 | 2 |
+| 182 | [Berkin Gürcan](https://github.com/berkingurcan) <sub>&#64;berkingurcan</sub> | **863** | 786 | 57 | 1 | 1 |
+| 183 | [dawn](https://github.com/90-008) <sub>&#64;90-008</sub> | **856** | 841 | 3 | 0 | 4 |
+| 184 | [Fatih Kaya](https://github.com/fatihky) <sub>&#64;fatihky</sub> | **852** | 818 | 8 | 0 | 6 |
+| 185 | [Ali](https://github.com/Xetera) <sub>&#64;Xetera</sub> | **851** | 761 | 50 | 28 | 4 |
+| 186 | [JEAN REGIS](https://github.com/Jean-Regis-M) <sub>&#64;Jean-Regis-M</sub> | **851** | 360 | 177 | 227 | 37 |
 | 187 | [onurhan](https://github.com/onurhan1337) <sub>&#64;onurhan1337</sub> | **845** | 381 | 9 | 0 | 1 |
 | 188 | [Ekrem Seren](https://github.com/havan) <sub>&#64;havan</sub> | **842** | 726 | 90 | 8 | 7 |
 | 189 | [BURAKBEY](https://github.com/BUR4KBEY) <sub>&#64;BUR4KBEY</sub> | **818** | 594 | 169 | 0 | 34 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,448 discovered developers (1,148 awaiting measurement).
+- **Measured:** 1,300 of 2,449 discovered developers (1,149 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 169 in round 2.

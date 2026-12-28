@@ -593,21 +593,21 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/andriyor"><img src="https://avatars.githubusercontent.com/u/11459840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andriyor"><b>Andrii Oriekhov</b></a><br><sub>&#64;andriyor · 205 followers</sub></td>
+<td align="right"><b>1,808</b></td>
+<td align="right">1,574</td>
+<td align="right">111</td>
+<td align="right">0</td>
+<td align="right">56</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/cjvnjde"><img src="https://avatars.githubusercontent.com/u/68147661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjvnjde"><b>Vitalij Nykyforenko</b></a><br><sub>&#64;cjvnjde · 4 followers</sub></td>
 <td align="right"><b>1,804</b></td>
 <td align="right">1,753</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/ViktorSvertoka"><img src="https://avatars.githubusercontent.com/u/115661003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ViktorSvertoka"><b>Viktor Svertoka</b></a><br><sub>&#64;ViktorSvertoka · 746 followers</sub></td>
-<td align="right"><b>1,801</b></td>
-<td align="right">1,216</td>
-<td align="right">285</td>
-<td align="right">180</td>
-<td align="right">101</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -638,12 +638,12 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/andriyor"><img src="https://avatars.githubusercontent.com/u/11459840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andriyor"><b>Andrii Oriekhov</b></a><br><sub>&#64;andriyor · 205 followers</sub></td>
-<td align="right"><b>1,747</b></td>
-<td align="right">1,511</td>
-<td align="right">111</td>
-<td align="right">0</td>
-<td align="right">58</td>
+<td><a href="https://github.com/ViktorSvertoka"><img src="https://avatars.githubusercontent.com/u/115661003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ViktorSvertoka"><b>Viktor Svertoka</b></a><br><sub>&#64;ViktorSvertoka · 746 followers</sub></td>
+<td align="right"><b>1,749</b></td>
+<td align="right">1,194</td>
+<td align="right">279</td>
+<td align="right">156</td>
+<td align="right">102</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/mourner"><img src="https://avatars.githubusercontent.com/u/25395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourner"><b>Volodymyr Agafonkin</b></a><br><sub>&#64;mourner · 6,321 followers</sub></td>
+<td><a href="https://github.com/mourner"><img src="https://avatars.githubusercontent.com/u/25395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourner"><b>Volodymyr Agafonkin</b></a><br><sub>&#64;mourner · 6,320 followers</sub></td>
 <td align="right"><b>1,589</b></td>
 <td align="right">1,172</td>
 <td align="right">128</td>

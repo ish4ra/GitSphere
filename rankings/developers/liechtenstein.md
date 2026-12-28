@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/gufertum"><img src="https://avatars.githubusercontent.com/u/550133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gufertum"><b>gufertum</b></a><br><sub>&#64;gufertum</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>

@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/CreateThrive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CreateThrive/react-firebase-admin"><b>CreateThrive/react-firebase-admin</b></a><br><sub>React ⚛️ starter kit with Firebase 🔥 and Bulma for setting up an admin dashboard - Highly scalable, PWA, Serverless</sub></td>
-<td align="right"><b>415</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">99</td>
 <td>JavaScript</td>
 </tr>

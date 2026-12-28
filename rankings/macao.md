@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/speedtest.net-CN-ID"><b>spiritLHLS/speedtest.net-CN-ID</b></a><br><sub>speedtest.net部分地区的测速节点合集(数据每天更新一次)</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>384</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>

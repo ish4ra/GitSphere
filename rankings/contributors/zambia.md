@@ -701,15 +701,6 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/boniface"><img src="https://avatars.githubusercontent.com/u/550236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boniface"><b>Boniface Kabaso</b></a><br><sub>&#64;boniface · 191 followers</sub></td>
-<td align="right"><b>293</b></td>
-<td align="right">223</td>
-<td align="right">53</td>
-<td align="right">5</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/a1inani"><img src="https://avatars.githubusercontent.com/u/4775245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a1inani"><b>Alinani Simukanga</b></a><br><sub>&#64;a1inani · 9 followers</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">270</td>
@@ -718,7 +709,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Dicedex"><img src="https://avatars.githubusercontent.com/u/37540086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dicedex"><b>Kakinda Mwaanga</b></a><br><sub>&#64;Dicedex · 0 followers</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">283</td>
@@ -727,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/csiwale"><img src="https://avatars.githubusercontent.com/u/8067364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csiwale"><b>Chisanga Louis Siwale</b></a><br><sub>&#64;csiwale · 13 followers</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">268</td>
@@ -736,13 +727,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/blessedjasonmwanza"><img src="https://avatars.githubusercontent.com/u/35315311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blessedjasonmwanza"><b>Blessed Jason Mwanza</b></a><br><sub>&#64;blessedjasonmwanza · 105 followers</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">267</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/boniface"><img src="https://avatars.githubusercontent.com/u/550236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boniface"><b>Boniface Kabaso</b></a><br><sub>&#64;boniface · 191 followers</sub></td>
+<td align="right"><b>276</b></td>
+<td align="right">207</td>
+<td align="right">53</td>
+<td align="right">5</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">81</td>

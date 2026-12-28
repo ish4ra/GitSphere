@@ -1385,18 +1385,18 @@
 | 735 | [yclin1209](https://github.com/yclin1209) <sub>&#64;yclin1209</sub> | **92** | 24 | <sub>Taiwan</sub> |
 | 736 | [Jesse Huang](https://github.com/jaidTw) <sub>&#64;jaidTw</sub> | **92** | 18 | <sub>Taipei, Taiwan</sub> |
 | 737 | [xTaiwanPingLord](https://github.com/xTaiwanPingLord) <sub>&#64;xTaiwanPingLord</sub> | **92** | 14 | <sub>Taoyuan City, Taiwan</sub> |
-| 738 | [Han-Tai Chen](https://github.com/CatxFish) <sub>&#64;CatxFish</sub> | **92** | 8 | <sub>Taiwan</sub> |
-| 739 | [Jung-Chi Wang](https://github.com/snowwolf725) <sub>&#64;snowwolf725</sub> | **92** | 0 | <sub>Taipei</sub> |
-| 740 | [Che-Chia (David) Chang](https://github.com/chechiachang) <sub>&#64;chechiachang</sub> | **91** | 210 | <sub>Taiwan</sub> |
-| 741 | [kaka](https://github.com/kaka-lin) <sub>&#64;kaka-lin</sub> | **91** | 130 | <sub>Taipei, Taiwan</sub> |
-| 742 | [白雲](https://github.com/phillychi3) <sub>&#64;phillychi3</sub> | **91** | 108 | <sub>Taiwan</sub> |
-| 743 | [ppodds](https://github.com/ppodds) <sub>&#64;ppodds</sub> | **91** | 82 | <sub>Taiwan</sub> |
-| 744 | [kazma](https://github.com/kazmatw) <sub>&#64;kazmatw</sub> | **91** | 39 | <sub>Taiwan</sub> |
-| 745 | [Tony Hsu](https://github.com/sunprinceS) <sub>&#64;sunprinceS</sub> | **91** | 38 | <sub>Taipei, Taiwan</sub> |
-| 746 | [Moofon Li](https://github.com/MoofonLi) <sub>&#64;MoofonLi</sub> | **91** | 28 | <sub>Taiwan, Taipei</sub> |
-| 747 | [Fedor Korshunov](https://github.com/fedor) <sub>&#64;fedor</sub> | **91** | 18 | <sub>Taiwan</sub> |
-| 748 | [Kyle Lin](https://github.com/lyhcode) <sub>&#64;lyhcode</sub> | **91** | 15 | <sub>Taiwan</sub> |
-| 749 | [Chien-Chi Kao](https://github.com/Mickey0521) <sub>&#64;Mickey0521</sub> | **91** | 9 | <sub>Taiwan</sub> |
+| 738 | [Chien-Chi Kao](https://github.com/Mickey0521) <sub>&#64;Mickey0521</sub> | **92** | 9 | <sub>Taiwan</sub> |
+| 739 | [Han-Tai Chen](https://github.com/CatxFish) <sub>&#64;CatxFish</sub> | **92** | 8 | <sub>Taiwan</sub> |
+| 740 | [Jung-Chi Wang](https://github.com/snowwolf725) <sub>&#64;snowwolf725</sub> | **92** | 0 | <sub>Taipei</sub> |
+| 741 | [Che-Chia (David) Chang](https://github.com/chechiachang) <sub>&#64;chechiachang</sub> | **91** | 210 | <sub>Taiwan</sub> |
+| 742 | [kaka](https://github.com/kaka-lin) <sub>&#64;kaka-lin</sub> | **91** | 130 | <sub>Taipei, Taiwan</sub> |
+| 743 | [白雲](https://github.com/phillychi3) <sub>&#64;phillychi3</sub> | **91** | 108 | <sub>Taiwan</sub> |
+| 744 | [ppodds](https://github.com/ppodds) <sub>&#64;ppodds</sub> | **91** | 82 | <sub>Taiwan</sub> |
+| 745 | [kazma](https://github.com/kazmatw) <sub>&#64;kazmatw</sub> | **91** | 39 | <sub>Taiwan</sub> |
+| 746 | [Tony Hsu](https://github.com/sunprinceS) <sub>&#64;sunprinceS</sub> | **91** | 38 | <sub>Taipei, Taiwan</sub> |
+| 747 | [Moofon Li](https://github.com/MoofonLi) <sub>&#64;MoofonLi</sub> | **91** | 28 | <sub>Taiwan, Taipei</sub> |
+| 748 | [Fedor Korshunov](https://github.com/fedor) <sub>&#64;fedor</sub> | **91** | 18 | <sub>Taiwan</sub> |
+| 749 | [Kyle Lin](https://github.com/lyhcode) <sub>&#64;lyhcode</sub> | **91** | 15 | <sub>Taiwan</sub> |
 | 750 | [Kai-Chu Chung](https://github.com/cage1016) <sub>&#64;cage1016</sub> | **90** | 225 | <sub>Taipei</sub> |
 
 </details>
@@ -1625,7 +1625,7 @@
 | 967 | [Veck Hsiao](https://github.com/fbukevin) <sub>&#64;fbukevin</sub> | **70** | 149 | <sub>Taipei, Taiwan</sub> |
 | 968 | [JerryLiu](https://github.com/j7-dev) <sub>&#64;j7-dev</sub> | **70** | 131 | <sub>Taiwan</sub> |
 | 969 | [York lin](https://github.com/superj80820) <sub>&#64;superj80820</sub> | **70** | 116 | <sub>Taiwan</sub> |
-| 970 | [TinXie-易致](https://github.com/s2339956) <sub>&#64;s2339956</sub> | **70** | 106 | <sub>台灣/Taiwan</sub> |
+| 970 | [TinXie-易致](https://github.com/s2339956) <sub>&#64;s2339956</sub> | **70** | 108 | <sub>台灣/Taiwan</sub> |
 | 971 | [Joye Lin](https://github.com/y12studio) <sub>&#64;y12studio</sub> | **70** | 105 | <sub>Taichung, Taiwan</sub> |
 | 972 | [Shihyu](https://github.com/shihyuho) <sub>&#64;shihyuho</sub> | **70** | 98 | <sub>Taipei, Taiwan</sub> |
 | 973 | [lantw44](https://github.com/lantw44) <sub>&#64;lantw44</sub> | **70** | 64 | <sub>Taiwan</sub> |

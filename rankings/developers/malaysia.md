@@ -751,18 +751,18 @@
 | 117 | [TM Lee](https://github.com/tmlee) <sub>&#64;tmlee</sub> | **138** | 81 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 118 | [Farhan Syah](https://github.com/farhan-syah) <sub>&#64;farhan-syah</sub> | **138** | 41 | <sub>Malaysia</sub> |
 | 119 | [&#91;email&#93;](https://github.com/X601169957911) <sub>&#64;X601169957911</sub> | **138** | 10 | <sub>Malaysia</sub> |
-| 120 | [ORCHORDS.COM](https://github.com/ORCHORDS) <sub>&#64;ORCHORDS</sub> | **138** | 2 | <sub>Malaysia</sub> |
-| 121 | [Yong Shean](https://github.com/yshean) <sub>&#64;yshean</sub> | **137** | 60 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 122 | [Thevesh Theva](https://github.com/Thevesh) <sub>&#64;Thevesh</sub> | **137** | 18 | <sub>Kuala Lumpur</sub> |
-| 123 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **135** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 124 | [Zakria Al murissi](https://github.com/zakriaalmorissi) <sub>&#64;zakriaalmorissi</sub> | **135** | 7 | <sub>malaysia</sub> |
-| 125 | [Pendakwah Teknologi](https://github.com/pendakwahteknologi) <sub>&#64;pendakwahteknologi</sub> | **134** | 24 | <sub>Malaysia</sub> |
-| 126 | [rocketscream](https://github.com/rocketscream) <sub>&#64;rocketscream</sub> | **133** | 29 | <sub>Malaysia</sub> |
-| 127 | [Eugene Goh](https://github.com/EugeneGohh) <sub>&#64;EugeneGohh</sub> | **132** | 44 | <sub>Kuala Lumpur &#124; Malaysia</sub> |
-| 128 | [Rozilawati Dollah &#64; Md Zain](https://github.com/rozilawati) <sub>&#64;rozilawati</sub> | **132** | 17 | <sub>UTM, Skudai, Johor</sub> |
-| 129 | [Howard13KamMunFu](https://github.com/Howard13Kam) <sub>&#64;Howard13Kam</sub> | **132** | 8 | <sub>No31 JALAN TAS 26 TAMAN TAS 251…</sub> |
-| 130 | [Muhammad Norzariman Razari](https://github.com/shiburagi) <sub>&#64;shiburagi</sub> | **131** | 104 | <sub>Petaling Jaya, Selangor, Malays…</sub> |
-| 131 | [Awis](https://github.com/qir4ni) <sub>&#64;qir4ni</sub> | **131** | 35 | <sub>Malaysia</sub> |
+| 120 | [Yong Shean](https://github.com/yshean) <sub>&#64;yshean</sub> | **137** | 60 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 121 | [Thevesh Theva](https://github.com/Thevesh) <sub>&#64;Thevesh</sub> | **137** | 18 | <sub>Kuala Lumpur</sub> |
+| 122 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **136** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 123 | [ORCHORDS.COM](https://github.com/ORCHORDS) <sub>&#64;ORCHORDS</sub> | **136** | 2 | <sub>Malaysia</sub> |
+| 124 | [Pendakwah Teknologi](https://github.com/pendakwahteknologi) <sub>&#64;pendakwahteknologi</sub> | **135** | 24 | <sub>Malaysia</sub> |
+| 125 | [Zakria Al murissi](https://github.com/zakriaalmorissi) <sub>&#64;zakriaalmorissi</sub> | **134** | 7 | <sub>malaysia</sub> |
+| 126 | [Awis](https://github.com/qir4ni) <sub>&#64;qir4ni</sub> | **133** | 35 | <sub>Malaysia</sub> |
+| 127 | [rocketscream](https://github.com/rocketscream) <sub>&#64;rocketscream</sub> | **133** | 29 | <sub>Malaysia</sub> |
+| 128 | [Eugene Goh](https://github.com/EugeneGohh) <sub>&#64;EugeneGohh</sub> | **132** | 44 | <sub>Kuala Lumpur &#124; Malaysia</sub> |
+| 129 | [Rozilawati Dollah &#64; Md Zain](https://github.com/rozilawati) <sub>&#64;rozilawati</sub> | **132** | 17 | <sub>UTM, Skudai, Johor</sub> |
+| 130 | [Howard13KamMunFu](https://github.com/Howard13Kam) <sub>&#64;Howard13Kam</sub> | **132** | 8 | <sub>No31 JALAN TAS 26 TAMAN TAS 251…</sub> |
+| 131 | [Muhammad Norzariman Razari](https://github.com/shiburagi) <sub>&#64;shiburagi</sub> | **131** | 104 | <sub>Petaling Jaya, Selangor, Malays…</sub> |
 | 132 | [Shahril Hamzan](https://github.com/shahrilhamzan) <sub>&#64;shahrilhamzan</sub> | **131** | 2 | <sub>Kota Bharu, Kelantan, Malaysia</sub> |
 | 133 | [Gajenes](https://github.com/Gajeee) <sub>&#64;Gajeee</sub> | **130** | 35 | <sub>Malaysia</sub> |
 | 134 | [&#64;Capcon Asia I Headhunter I Executive S…](https://github.com/Capcon-Asia) <sub>&#64;Capcon-Asia</sub> | **130** | 2 | <sub>Kuala Lumpur</sub> |
@@ -1644,8 +1644,8 @@
 | 986 | [Ahmed](https://github.com/Khnaz35) <sub>&#64;Khnaz35</sub> | **23** | 287 | <sub>Malaysia</sub> |
 | 987 | [Tuan Iswan (TIJ)](https://github.com/iswanj) <sub>&#64;iswanj</sub> | **23** | 109 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 988 | [Tan Yong Sheng](https://github.com/tan-yong-sheng) <sub>&#64;tan-yong-sheng</sub> | **23** | 96 | <sub>Batu Pahat, Johore, Malaysia</sub> |
-| 989 | [Naqib](https://github.com/naqibasri) <sub>&#64;naqibasri</sub> | **23** | 58 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 990 | [Pisyek K.](https://github.com/pisyek) <sub>&#64;pisyek</sub> | **23** | 58 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 989 | [Pisyek K.](https://github.com/pisyek) <sub>&#64;pisyek</sub> | **23** | 59 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 990 | [Naqib](https://github.com/naqibasri) <sub>&#64;naqibasri</sub> | **23** | 58 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 991 | [Badiru](https://github.com/Badiru27) <sub>&#64;Badiru27</sub> | **23** | 57 | <sub>Malaysia</sub> |
 | 992 | [Niyaz Jamal](https://github.com/jniyaz) <sub>&#64;jniyaz</sub> | **23** | 57 | <sub>Malaysia</sub> |
 | 993 | [Hendrik Lammers](https://github.com/hendriklammers) <sub>&#64;hendriklammers</sub> | **23** | 56 | <sub>Kuala Lumpur, Malaysia</sub> |

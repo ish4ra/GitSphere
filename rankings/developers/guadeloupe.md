@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../guadeloupe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 273</sub> | <a href="../contributors/guadeloupe.md">🔥<br><sub>Contributors</sub><br><sub>🟢 84</sub></a> |
+| <a href="../guadeloupe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 279</sub> | <a href="../contributors/guadeloupe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 84</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>273</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;780 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>279</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;780 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GP.json">JSON</a>
 
 </div>
 
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><a href="https://github.com/teetee971"><img src="https://avatars.githubusercontent.com/u/95961170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teetee971"><b>teetee971</b></a><br><sub>&#64;teetee971</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><sub>guadeloupe</sub></td>
 </tr>
 <tr>
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–273
+### Ranks 101–279
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -741,13 +741,13 @@
 | 107 | [Nicolas VEDRINE](https://github.com/nicolas-vedrine) <sub>&#64;nicolas-vedrine</sub> | **0** | 9 | <sub>Guadeloupe</sub> |
 | 108 | [Claudia AARON](https://github.com/noraa-code) <sub>&#64;noraa-code</sub> | **0** | 9 | <sub>Guadeloupe</sub> |
 | 109 | [Ama](https://github.com/AmaelN) <sub>&#64;AmaelN</sub> | **0** | 7 | <sub>Guadeloupe</sub> |
-| 110 | [Jérémy Vidocin](https://github.com/jeremyvidocin) <sub>&#64;jeremyvidocin</sub> | **0** | 7 | <sub>Guadeloupe</sub> |
-| 111 | [AndsumNerd](https://github.com/AndsumNerd) <sub>&#64;AndsumNerd</sub> | **0** | 6 | <sub>Guadeloupe</sub> |
-| 112 | [Gamo971](https://github.com/Gamo971) <sub>&#64;Gamo971</sub> | **0** | 6 | <sub>Guadeloupe</sub> |
+| 110 | [Gamo971](https://github.com/Gamo971) <sub>&#64;Gamo971</sub> | **0** | 7 | <sub>Guadeloupe</sub> |
+| 111 | [Jérémy Vidocin](https://github.com/jeremyvidocin) <sub>&#64;jeremyvidocin</sub> | **0** | 7 | <sub>Guadeloupe</sub> |
+| 112 | [AndsumNerd](https://github.com/AndsumNerd) <sub>&#64;AndsumNerd</sub> | **0** | 6 | <sub>Guadeloupe</sub> |
 | 113 | [kevin L](https://github.com/kevino0) <sub>&#64;kevino0</sub> | **0** | 6 | <sub>guadeloupe</sub> |
 | 114 | [DUBLIN ANNE-LOUISE](https://github.com/MarcusAnneLouise) <sub>&#64;MarcusAnneLouise</sub> | **0** | 6 | <sub>Guadeloupe</sub> |
-| 115 | [EDGAR J. M. G.](https://github.com/EdgarMireles13) <sub>&#64;EdgarMireles13</sub> | **0** | 5 | <sub>GUADALUPE</sub> |
-| 116 | [Mégane LADJYN](https://github.com/meganemmladjyn-cmyk) <sub>&#64;meganemmladjyn-cmyk</sub> | **0** | 5 | <sub>Guadeloupe</sub> |
+| 115 | [Mégane LADJYN](https://github.com/meganemmladjyn-cmyk) <sub>&#64;meganemmladjyn-cmyk</sub> | **0** | 6 | <sub>Guadeloupe</sub> |
+| 116 | [EDGAR J. M. G.](https://github.com/EdgarMireles13) <sub>&#64;EdgarMireles13</sub> | **0** | 5 | <sub>GUADALUPE</sub> |
 | 117 | [staplestopblogger](https://github.com/staplestopblogger) <sub>&#64;staplestopblogger</sub> | **0** | 5 | <sub>Guadeloupe (GP)</sub> |
 | 118 | [A.Poillot](https://github.com/WebDevApoillot) <sub>&#64;WebDevApoillot</sub> | **0** | 5 | <sub>Guadeloupe</sub> |
 | 119 | [Alex HUBERT](https://github.com/AlexHub971) <sub>&#64;AlexHub971</sub> | **0** | 4 | <sub>Guadeloupe</sub> |
@@ -759,160 +759,166 @@
 | 125 | [Jika97](https://github.com/Jika97) <sub>&#64;Jika97</sub> | **0** | 4 | <sub>Guadeloupe</sub> |
 | 126 | [Barnecki Spirits Development](https://github.com/Barnecki) <sub>&#64;Barnecki</sub> | **0** | 3 | <sub>Guadeloupe</sub> |
 | 127 | [Cartophyl](https://github.com/cartophyl) <sub>&#64;cartophyl</sub> | **0** | 3 | <sub>Guadeloupe (FWI)</sub> |
-| 128 | [Dexter971](https://github.com/Dexter971) <sub>&#64;Dexter971</sub> | **0** | 3 | <sub>Guadeloupe</sub> |
-| 129 | [EURLCCC](https://github.com/EURLCCC) <sub>&#64;EURLCCC</sub> | **0** | 3 | <sub>Guadeloupe</sub> |
-| 130 | [Sandro](https://github.com/imsxndro) <sub>&#64;imsxndro</sub> | **0** | 3 | <sub>La Rochelle &#124; Guadeloupe</sub> |
-| 131 | [jpsiou](https://github.com/jpsiou) <sub>&#64;jpsiou</sub> | **0** | 3 | <sub>Paris / Guadeloupe</sub> |
-| 132 | [Julie Galendo](https://github.com/juliegalendo-cpu) <sub>&#64;juliegalendo-cpu</sub> | **0** | 3 | <sub>Guadeloupe</sub> |
-| 133 | [Jean-Victor](https://github.com/jvsaibou) <sub>&#64;jvsaibou</sub> | **0** | 3 | <sub>Guadeloupe</sub> |
-| 134 | [Swan MESGUEN](https://github.com/Mizzashi) <sub>&#64;Mizzashi</sub> | **0** | 3 | <sub>Guadeloupe</sub> |
-| 135 | [rockbackfunnystar](https://github.com/rockbackfunnystar) <sub>&#64;rockbackfunnystar</sub> | **0** | 3 | <sub>Guadeloupe (GP)</sub> |
-| 136 | [Amadou339](https://github.com/Amadou339) <sub>&#64;Amadou339</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 137 | [A. JOSEPH-LOKEL](https://github.com/andrewjosephlokel) <sub>&#64;andrewjosephlokel</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 138 | [Scottie Web Design](https://github.com/AXELLAB971) <sub>&#64;AXELLAB971</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 139 | [Jo K.](https://github.com/Biya) <sub>&#64;Biya</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 140 | [CarlaFotia](https://github.com/CarlaFotia) <sub>&#64;CarlaFotia</sub> | **0** | 2 | <sub>guadeloupe</sub> |
-| 141 | [Cyril banaias](https://github.com/cyrilbanaias) <sub>&#64;cyrilbanaias</sub> | **0** | 2 | <sub>Baie-mahault Guadeloupe</sub> |
-| 142 | [Jonathan](https://github.com/edobxt) <sub>&#64;edobxt</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 143 | [HDurizot](https://github.com/HDurizot) <sub>&#64;HDurizot</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 144 | [JimmySouama](https://github.com/JimmySouama) <sub>&#64;JimmySouama</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 145 | [Julia](https://github.com/JWieczorek2) <sub>&#64;JWieczorek2</sub> | **0** | 2 | <sub>gwadelupa</sub> |
-| 146 | [Keith NICOLAS](https://github.com/klmntech) <sub>&#64;klmntech</sub> | **0** | 2 | <sub>Guadeloupe, FWI</sub> |
-| 147 | [Leah Bibrac](https://github.com/lapuce-creates) <sub>&#64;lapuce-creates</sub> | **0** | 2 | <sub>guadeloupe</sub> |
-| 148 | [Lionel](https://github.com/liofancraze) <sub>&#64;liofancraze</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 149 | [xX&#95;CHAPARRO&#95;Xx](https://github.com/Loubloop) <sub>&#64;Loubloop</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 150 | [Bordeciel Creative](https://github.com/ParLeCiel) <sub>&#64;ParLeCiel</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 151 | [Sebastien LENOIR](https://github.com/sebastienlenoir) <sub>&#64;sebastienlenoir</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 152 | [Shadow Tech Studio](https://github.com/ShadowTechStudio) <sub>&#64;ShadowTechStudio</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 153 | [Tanya Jivvca](https://github.com/tanya-jivvca) <sub>&#64;tanya-jivvca</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 154 | [Nobody](https://github.com/TearsOfCloud) <sub>&#64;TearsOfCloud</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 155 | [Xavier NICOLZA](https://github.com/xavier-n) <sub>&#64;xavier-n</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 156 | [kawuk](https://github.com/yeyeneln) <sub>&#64;yeyeneln</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 157 | [Baptiste Doyat](https://github.com/Baptistever) <sub>&#64;Baptistever</sub> | **0** | 1 | <sub>Saint-Claude, Guadeloupe</sub> |
-| 158 | [Bitin](https://github.com/Bitin) <sub>&#64;Bitin</sub> | **0** | 1 | <sub>La Désirade</sub> |
-| 159 | [CarribbeanFriend](https://github.com/CarribbeanFriend) <sub>&#64;CarribbeanFriend</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 160 | [moses-jeanclaude](https://github.com/cybermoses1) <sub>&#64;cybermoses1</sub> | **0** | 1 | <sub>guadeloupe</sub> |
-| 161 | [Hudson Joseph](https://github.com/deanvoy) <sub>&#64;deanvoy</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 162 | [DevOPS CETI Frei José Apicella](https://github.com/desenvolvimentoceepru-cloud) <sub>&#64;desenvolvimentoceepru-cloud</sub> | **0** | 1 | <sub>Guadalupe</sub> |
-| 163 | [Thierry Charlès](https://github.com/fractalyss) <sub>&#64;fractalyss</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 164 | [Frenchieman](https://github.com/frenchieman971) <sub>&#64;frenchieman971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 165 | [Jessica Ambron](https://github.com/g6k) <sub>&#64;g6k</sub> | **0** | 1 | <sub>Le Gosier</sub> |
-| 166 | [GPMailbox](https://github.com/GPMailbox) <sub>&#64;GPMailbox</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 167 | [Jean-Louis JERSIER](https://github.com/janlwi971) <sub>&#64;janlwi971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 168 | [FAGOTIN Keryann](https://github.com/keryannfagotin2312-dot) <sub>&#64;keryannfagotin2312-dot</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 169 | [Khalil TABBAL](https://github.com/khalil-noviris) <sub>&#64;khalil-noviris</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 170 | [LIDICE ANTOINE](https://github.com/lilipn971) <sub>&#64;lilipn971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 171 | [Danquin](https://github.com/LisaD-971) <sub>&#64;LisaD-971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 172 | [Loic PIERRE-ELIES](https://github.com/loicpe9) <sub>&#64;loicpe9</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 173 | [Machedouvan Concept](https://github.com/MACHEDOUVAN) <sub>&#64;MACHEDOUVAN</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 174 | [Chathuant](https://github.com/Matrice971) <sub>&#64;Matrice971</sub> | **0** | 1 | <sub>guadeloupe</sub> |
-| 175 | [my atelier](https://github.com/mon-atelier) <sub>&#64;mon-atelier</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 176 | [OhannaP](https://github.com/OhannaP) <sub>&#64;OhannaP</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 177 | [Patrice Borda](https://github.com/patriceborda) <sub>&#64;patriceborda</sub> | **0** | 1 | <sub>GUadeloupe</sub> |
-| 178 | [Didier SAINT-AURET](https://github.com/stheos-dsa) <sub>&#64;stheos-dsa</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 179 | [Teyrence THALUS](https://github.com/TeyrenceTHA) <sub>&#64;TeyrenceTHA</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 180 | [Bernard DIVIALLE](https://github.com/ThrYxne) <sub>&#64;ThrYxne</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 181 | [Tsinapah](https://github.com/Tsinapah) <sub>&#64;Tsinapah</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 182 | [Tyffany RENNELA](https://github.com/tyffanyalys-png) <sub>&#64;tyffanyalys-png</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 183 | [WonderGwen](https://github.com/WonderGwen) <sub>&#64;WonderGwen</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 184 | [Kessy Cassand](https://github.com/yssekdnassac) <sub>&#64;yssekdnassac</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 185 | [Zoban](https://github.com/Zoban971) <sub>&#64;Zoban971</sub> | **0** | 1 | <sub>Pointe-à-pitre , Guadeloupe</sub> |
-| 186 | [ADJILBE](https://github.com/Adjilbe) <sub>&#64;Adjilbe</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 187 | [Alain Alari](https://github.com/Alain-Alari) <sub>&#64;Alain-Alari</sub> | **0** | 0 | <sub>Pointe-A-Pitre, Guadeloupe</sub> |
-| 188 | [Alain D-R](https://github.com/Alaindr) <sub>&#64;Alaindr</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 189 | [Alexandre Jamet](https://github.com/alidegwada) <sub>&#64;alidegwada</sub> | **0** | 0 | <sub>Les Abymes, Guadeloupe</sub> |
-| 190 | [Anthony ROYER](https://github.com/Anthooo971) <sub>&#64;Anthooo971</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 191 | [Antony Bernard](https://github.com/antony-bernard) <sub>&#64;antony-bernard</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 192 | [PIERRE Jackson](https://github.com/atignetwork) <sub>&#64;atignetwork</sub> | **0** | 0 | <sub>Guadeloupe / St Martin</sub> |
-| 193 | [Alain BTP ATP](https://github.com/ATP97) <sub>&#64;ATP97</sub> | **0** | 0 | <sub>Deshaies</sub> |
-| 194 | [Ruben JEAURAT](https://github.com/Bebendu971) <sub>&#64;Bebendu971</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 195 | [Bowlead](https://github.com/Bowlead) <sub>&#64;Bowlead</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 196 | [Brigitte Larenzo](https://github.com/BrigitteLarenzo) <sub>&#64;BrigitteLarenzo</sub> | **0** | 0 | <sub>Les Abymes, Guadeloupe, France</sub> |
-| 197 | [DevByJosue](https://github.com/CamanJosue) <sub>&#64;CamanJosue</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 198 | [Camille Bernard](https://github.com/CamilleGuadeloupe) <sub>&#64;CamilleGuadeloupe</sub> | **0** | 0 | <sub>Aéroport Guadeloupe</sub> |
-| 199 | [CaribbeanConsult.Com](https://github.com/CaribbeanConsultCom) <sub>&#64;CaribbeanConsultCom</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 200 | [NYLLS](https://github.com/CHAMPARENY) <sub>&#64;CHAMPARENY</sub> | **0** | 0 | <sub>GUADELOUPE</sub> |
-| 201 | [Me Charles J. Nicolas](https://github.com/charlesnicolas) <sub>&#64;charlesnicolas</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 202 | [chenry97](https://github.com/chenry97) <sub>&#64;chenry97</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 203 | [Christiane Valejo](https://github.com/christianevalejo) <sub>&#64;christianevalejo</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 204 | [cuadrado](https://github.com/cryptogwadloup) <sub>&#64;cryptogwadloup</sub> | **0** | 0 | <sub>guadeloupe</sub> |
-| 205 | [danajamescreative-creator](https://github.com/danajamescreative-creator) <sub>&#64;danajamescreative-creator</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 206 | [Danyle](https://github.com/Danyle) <sub>&#64;Danyle</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 207 | [SYLVAIN PORLON](https://github.com/Dizalty) <sub>&#64;Dizalty</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 208 | [KAZAJAHSTUDIO](https://github.com/djhallmann) <sub>&#64;djhallmann</sub> | **0** | 0 | <sub>guadeloupe</sub> |
-| 209 | [Dominick A.](https://github.com/domazin) <sub>&#64;domazin</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 210 | [DOQUET Sébastien](https://github.com/doquet) <sub>&#64;doquet</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 211 | [dominique curnillon](https://github.com/douminou) <sub>&#64;douminou</sub> | **0** | 0 | <sub>guadeloupe</sub> |
-| 212 | [dsteeven](https://github.com/dsteeven) <sub>&#64;dsteeven</sub> | **0** | 0 | <sub>guadeloupe</sub> |
-| 213 | [Eric Nautica](https://github.com/Ericnautica) <sub>&#64;Ericnautica</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 214 | [Euphtalinda](https://github.com/Euphtalinda) <sub>&#64;Euphtalinda</sub> | **0** | 0 | <sub>Le moule</sub> |
-| 215 | [FREDERIC ASDRUBAL](https://github.com/fasdrubal971) <sub>&#64;fasdrubal971</sub> | **0** | 0 | <sub>guadeloupe</sub> |
-| 216 | [Francys Eliana Saavedra Mendoza](https://github.com/francys-sm) <sub>&#64;francys-sm</sub> | **0** | 0 | <sub>Guadalupe</sub> |
-| 217 | [GIDM Support](https://github.com/GIDM-Support) <sub>&#64;GIDM-Support</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 218 | [GMEY11](https://github.com/GMEY11) <sub>&#64;GMEY11</sub> | **0** | 0 | <sub>GUADELOUPE</sub> |
-| 219 | [Elie Fryszman](https://github.com/Gottvergessen) <sub>&#64;Gottvergessen</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 220 | [GUADELOUPE ISLANDS](https://github.com/Guadeloupe-islands) <sub>&#64;Guadeloupe-islands</sub> | **0** | 0 | <sub>GUADELOUPE</sub> |
-| 221 | [Guillaume HERNAULT](https://github.com/guillaum-h) <sub>&#64;guillaum-h</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 222 | [Steve SAHA](https://github.com/gwadantilles) <sub>&#64;gwadantilles</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 223 | [Hovyla](https://github.com/Hovyla) <sub>&#64;Hovyla</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 224 | [in-ti](https://github.com/in-ti) <sub>&#64;in-ti</sub> | **0** | 0 | <sub>Guadalupe</sub> |
-| 225 | [innovsupply](https://github.com/innovsupply) <sub>&#64;innovsupply</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 226 | [inrae-asset](https://github.com/inrae-asset) <sub>&#64;inrae-asset</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 227 | [Isabelle](https://github.com/isabelledpr) <sub>&#64;isabelledpr</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 228 | [REMY Juliano](https://github.com/J2RConsulting) <sub>&#64;J2RConsulting</sub> | **0** | 0 | <sub>GUADELOUPE</sub> |
-| 229 | [Jean-Christophe Martinez](https://github.com/jcmartinez971) <sub>&#64;jcmartinez971</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 230 | [Jesus Davila](https://github.com/Jesuda) <sub>&#64;Jesuda</sub> | **0** | 0 | <sub>Guadalupe</sub> |
-| 231 | [juliettema](https://github.com/juliettema) <sub>&#64;juliettema</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 232 | [Jacques-Yves MAILLARD](https://github.com/jymail) <sub>&#64;jymail</sub> | **0** | 0 | <sub>Guadeloupe (FWI)</sub> |
-| 233 | [Kéry Kancel](https://github.com/KeryMiage) <sub>&#64;KeryMiage</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 234 | [kevin-tabar](https://github.com/kevin-tabar) <sub>&#64;kevin-tabar</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 235 | [Keith NICOLAS](https://github.com/knicolas971sd) <sub>&#64;knicolas971sd</sub> | **0** | 0 | <sub>Guadeloupe, FWI</sub> |
-| 236 | [Valerie](https://github.com/kotesit) <sub>&#64;kotesit</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 237 | [Kriptonik](https://github.com/Kriptonik971) <sub>&#64;Kriptonik971</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 238 | [Laurence BAPTISTE](https://github.com/lbaptiste971) <sub>&#64;lbaptiste971</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 239 | [Lilian LAMBOURDIERE](https://github.com/LilianLmB) <sub>&#64;LilianLmB</sub> | **0** | 0 | <sub>guadeloupe</sub> |
-| 240 | [RentaCars Guadeloupe](https://github.com/lisaotely) <sub>&#64;lisaotely</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 241 | [LLongueville](https://github.com/LLongueville) <sub>&#64;LLongueville</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 242 | [Llunn](https://github.com/Llunnarium) <sub>&#64;Llunnarium</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 243 | [Louise Ravier](https://github.com/louiseravier) <sub>&#64;louiseravier</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 244 | [Me Bernard](https://github.com/Lucie971) <sub>&#64;Lucie971</sub> | **0** | 0 | <sub>Pointe-à-Pitre</sub> |
-| 245 | [Mano Deshaies](https://github.com/Mano971) <sub>&#64;Mano971</sub> | **0** | 0 | <sub>Deshaies, Guadeloupe</sub> |
-| 246 | [Manuel Debar-Monclair](https://github.com/ManuelEtsol) <sub>&#64;ManuelEtsol</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 247 | [Marc Dell](https://github.com/MarcDell) <sub>&#64;MarcDell</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 248 | [Marie Brossarty](https://github.com/Mariebrossarty) <sub>&#64;Mariebrossarty</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 249 | [Mathxs.dev](https://github.com/Mathxs-dev) <sub>&#64;Mathxs-dev</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 250 | [Crakau](https://github.com/maxia-peuply) <sub>&#64;maxia-peuply</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 128 | [CORALIE CORP.](https://github.com/coraliecorp) <sub>&#64;coraliecorp</sub> | **0** | 3 | <sub>Guadeloupe</sub> |
+| 129 | [Dexter971](https://github.com/Dexter971) <sub>&#64;Dexter971</sub> | **0** | 3 | <sub>Guadeloupe</sub> |
+| 130 | [EURLCCC](https://github.com/EURLCCC) <sub>&#64;EURLCCC</sub> | **0** | 3 | <sub>Guadeloupe</sub> |
+| 131 | [Sandro](https://github.com/imsxndro) <sub>&#64;imsxndro</sub> | **0** | 3 | <sub>La Rochelle &#124; Guadeloupe</sub> |
+| 132 | [jpsiou](https://github.com/jpsiou) <sub>&#64;jpsiou</sub> | **0** | 3 | <sub>Paris / Guadeloupe</sub> |
+| 133 | [Julie Galendo](https://github.com/juliegalendo-cpu) <sub>&#64;juliegalendo-cpu</sub> | **0** | 3 | <sub>Guadeloupe</sub> |
+| 134 | [Jean-Victor](https://github.com/jvsaibou) <sub>&#64;jvsaibou</sub> | **0** | 3 | <sub>Guadeloupe</sub> |
+| 135 | [Swan MESGUEN](https://github.com/Mizzashi) <sub>&#64;Mizzashi</sub> | **0** | 3 | <sub>Guadeloupe</sub> |
+| 136 | [rockbackfunnystar](https://github.com/rockbackfunnystar) <sub>&#64;rockbackfunnystar</sub> | **0** | 3 | <sub>Guadeloupe (GP)</sub> |
+| 137 | [Amadou339](https://github.com/Amadou339) <sub>&#64;Amadou339</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 138 | [A. JOSEPH-LOKEL](https://github.com/andrewjosephlokel) <sub>&#64;andrewjosephlokel</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 139 | [Scottie Web Design](https://github.com/AXELLAB971) <sub>&#64;AXELLAB971</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 140 | [Jo K.](https://github.com/Biya) <sub>&#64;Biya</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 141 | [CarlaFotia](https://github.com/CarlaFotia) <sub>&#64;CarlaFotia</sub> | **0** | 2 | <sub>guadeloupe</sub> |
+| 142 | [Cyril banaias](https://github.com/cyrilbanaias) <sub>&#64;cyrilbanaias</sub> | **0** | 2 | <sub>Baie-mahault Guadeloupe</sub> |
+| 143 | [Jonathan](https://github.com/edobxt) <sub>&#64;edobxt</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 144 | [HDurizot](https://github.com/HDurizot) <sub>&#64;HDurizot</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 145 | [JimmySouama](https://github.com/JimmySouama) <sub>&#64;JimmySouama</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 146 | [Julia](https://github.com/JWieczorek2) <sub>&#64;JWieczorek2</sub> | **0** | 2 | <sub>gwadelupa</sub> |
+| 147 | [Keith NICOLAS](https://github.com/klmntech) <sub>&#64;klmntech</sub> | **0** | 2 | <sub>Guadeloupe, FWI</sub> |
+| 148 | [Leah Bibrac](https://github.com/lapuce-creates) <sub>&#64;lapuce-creates</sub> | **0** | 2 | <sub>guadeloupe</sub> |
+| 149 | [Lionel](https://github.com/liofancraze) <sub>&#64;liofancraze</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 150 | [xX&#95;CHAPARRO&#95;Xx](https://github.com/Loubloop) <sub>&#64;Loubloop</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 151 | [Bordeciel Creative](https://github.com/ParLeCiel) <sub>&#64;ParLeCiel</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 152 | [Sebastien LENOIR](https://github.com/sebastienlenoir) <sub>&#64;sebastienlenoir</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 153 | [Shadow Tech Studio](https://github.com/ShadowTechStudio) <sub>&#64;ShadowTechStudio</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 154 | [Tanya Jivvca](https://github.com/tanya-jivvca) <sub>&#64;tanya-jivvca</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 155 | [Nobody](https://github.com/TearsOfCloud) <sub>&#64;TearsOfCloud</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 156 | [Xavier NICOLZA](https://github.com/xavier-n) <sub>&#64;xavier-n</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 157 | [kawuk](https://github.com/yeyeneln) <sub>&#64;yeyeneln</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 158 | [Baptiste Doyat](https://github.com/Baptistever) <sub>&#64;Baptistever</sub> | **0** | 1 | <sub>Saint-Claude, Guadeloupe</sub> |
+| 159 | [Bitin](https://github.com/Bitin) <sub>&#64;Bitin</sub> | **0** | 1 | <sub>La Désirade</sub> |
+| 160 | [CarribbeanFriend](https://github.com/CarribbeanFriend) <sub>&#64;CarribbeanFriend</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 161 | [cnngphotography](https://github.com/cnngphotography-web) <sub>&#64;cnngphotography-web</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 162 | [moses-jeanclaude](https://github.com/cybermoses1) <sub>&#64;cybermoses1</sub> | **0** | 1 | <sub>guadeloupe</sub> |
+| 163 | [Hudson Joseph](https://github.com/deanvoy) <sub>&#64;deanvoy</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 164 | [DevOPS CETI Frei José Apicella](https://github.com/desenvolvimentoceepru-cloud) <sub>&#64;desenvolvimentoceepru-cloud</sub> | **0** | 1 | <sub>Guadalupe</sub> |
+| 165 | [Thierry Charlès](https://github.com/fractalyss) <sub>&#64;fractalyss</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 166 | [Frenchieman](https://github.com/frenchieman971) <sub>&#64;frenchieman971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 167 | [Jessica Ambron](https://github.com/g6k) <sub>&#64;g6k</sub> | **0** | 1 | <sub>Le Gosier</sub> |
+| 168 | [GPMailbox](https://github.com/GPMailbox) <sub>&#64;GPMailbox</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 169 | [Jean-Louis JERSIER](https://github.com/janlwi971) <sub>&#64;janlwi971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 170 | [Karib link](https://github.com/kariblink971) <sub>&#64;kariblink971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 171 | [FAGOTIN Keryann](https://github.com/keryannfagotin2312-dot) <sub>&#64;keryannfagotin2312-dot</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 172 | [Khalil TABBAL](https://github.com/khalil-noviris) <sub>&#64;khalil-noviris</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 173 | [LIDICE ANTOINE](https://github.com/lilipn971) <sub>&#64;lilipn971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 174 | [Danquin](https://github.com/LisaD-971) <sub>&#64;LisaD-971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 175 | [Loic PIERRE-ELIES](https://github.com/loicpe9) <sub>&#64;loicpe9</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 176 | [Machedouvan Concept](https://github.com/MACHEDOUVAN) <sub>&#64;MACHEDOUVAN</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 177 | [Chathuant](https://github.com/Matrice971) <sub>&#64;Matrice971</sub> | **0** | 1 | <sub>guadeloupe</sub> |
+| 178 | [Crakau](https://github.com/maxia-peuply) <sub>&#64;maxia-peuply</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 179 | [my atelier](https://github.com/mon-atelier) <sub>&#64;mon-atelier</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 180 | [OhannaP](https://github.com/OhannaP) <sub>&#64;OhannaP</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 181 | [Patrice Borda](https://github.com/patriceborda) <sub>&#64;patriceborda</sub> | **0** | 1 | <sub>GUadeloupe</sub> |
+| 182 | [Didier SAINT-AURET](https://github.com/stheos-dsa) <sub>&#64;stheos-dsa</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 183 | [Teyrence THALUS](https://github.com/TeyrenceTHA) <sub>&#64;TeyrenceTHA</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 184 | [Bernard DIVIALLE](https://github.com/ThrYxne) <sub>&#64;ThrYxne</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 185 | [Tsinapah](https://github.com/Tsinapah) <sub>&#64;Tsinapah</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 186 | [Tyffany RENNELA](https://github.com/tyffanyalys-png) <sub>&#64;tyffanyalys-png</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 187 | [WonderGwen](https://github.com/WonderGwen) <sub>&#64;WonderGwen</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 188 | [Kessy Cassand](https://github.com/yssekdnassac) <sub>&#64;yssekdnassac</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 189 | [Zoban](https://github.com/Zoban971) <sub>&#64;Zoban971</sub> | **0** | 1 | <sub>Pointe-à-pitre , Guadeloupe</sub> |
+| 190 | [ADJILBE](https://github.com/Adjilbe) <sub>&#64;Adjilbe</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 191 | [Alain Alari](https://github.com/Alain-Alari) <sub>&#64;Alain-Alari</sub> | **0** | 0 | <sub>Pointe-A-Pitre, Guadeloupe</sub> |
+| 192 | [Alain D-R](https://github.com/Alaindr) <sub>&#64;Alaindr</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 193 | [Alexandre Jamet](https://github.com/alidegwada) <sub>&#64;alidegwada</sub> | **0** | 0 | <sub>Les Abymes, Guadeloupe</sub> |
+| 194 | [Anthony ROYER](https://github.com/Anthooo971) <sub>&#64;Anthooo971</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 195 | [Antony Bernard](https://github.com/antony-bernard) <sub>&#64;antony-bernard</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 196 | [PIERRE Jackson](https://github.com/atignetwork) <sub>&#64;atignetwork</sub> | **0** | 0 | <sub>Guadeloupe / St Martin</sub> |
+| 197 | [Alain BTP ATP](https://github.com/ATP97) <sub>&#64;ATP97</sub> | **0** | 0 | <sub>Deshaies</sub> |
+| 198 | [Ruben JEAURAT](https://github.com/Bebendu971) <sub>&#64;Bebendu971</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 199 | [Bowlead](https://github.com/Bowlead) <sub>&#64;Bowlead</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 200 | [Brigitte Larenzo](https://github.com/BrigitteLarenzo) <sub>&#64;BrigitteLarenzo</sub> | **0** | 0 | <sub>Les Abymes, Guadeloupe, France</sub> |
+| 201 | [DevByJosue](https://github.com/CamanJosue) <sub>&#64;CamanJosue</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 202 | [Camille Bernard](https://github.com/CamilleGuadeloupe) <sub>&#64;CamilleGuadeloupe</sub> | **0** | 0 | <sub>Aéroport Guadeloupe</sub> |
+| 203 | [CaribbeanConsult.Com](https://github.com/CaribbeanConsultCom) <sub>&#64;CaribbeanConsultCom</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 204 | [NYLLS](https://github.com/CHAMPARENY) <sub>&#64;CHAMPARENY</sub> | **0** | 0 | <sub>GUADELOUPE</sub> |
+| 205 | [Me Charles J. Nicolas](https://github.com/charlesnicolas) <sub>&#64;charlesnicolas</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 206 | [chenry97](https://github.com/chenry97) <sub>&#64;chenry97</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 207 | [Christiane Valejo](https://github.com/christianevalejo) <sub>&#64;christianevalejo</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 208 | [cuadrado](https://github.com/cryptogwadloup) <sub>&#64;cryptogwadloup</sub> | **0** | 0 | <sub>guadeloupe</sub> |
+| 209 | [danajamescreative-creator](https://github.com/danajamescreative-creator) <sub>&#64;danajamescreative-creator</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 210 | [Danyle](https://github.com/Danyle) <sub>&#64;Danyle</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 211 | [SYLVAIN PORLON](https://github.com/Dizalty) <sub>&#64;Dizalty</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 212 | [KAZAJAHSTUDIO](https://github.com/djhallmann) <sub>&#64;djhallmann</sub> | **0** | 0 | <sub>guadeloupe</sub> |
+| 213 | [Dominick A.](https://github.com/domazin) <sub>&#64;domazin</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 214 | [DOQUET Sébastien](https://github.com/doquet) <sub>&#64;doquet</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 215 | [dominique curnillon](https://github.com/douminou) <sub>&#64;douminou</sub> | **0** | 0 | <sub>guadeloupe</sub> |
+| 216 | [dsteeven](https://github.com/dsteeven) <sub>&#64;dsteeven</sub> | **0** | 0 | <sub>guadeloupe</sub> |
+| 217 | [Biiscuit](https://github.com/El-Biiscuit) <sub>&#64;El-Biiscuit</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 218 | [Eric Nautica](https://github.com/Ericnautica) <sub>&#64;Ericnautica</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 219 | [Euphtalinda](https://github.com/Euphtalinda) <sub>&#64;Euphtalinda</sub> | **0** | 0 | <sub>Le moule</sub> |
+| 220 | [FREDERIC ASDRUBAL](https://github.com/fasdrubal971) <sub>&#64;fasdrubal971</sub> | **0** | 0 | <sub>guadeloupe</sub> |
+| 221 | [Francys Eliana Saavedra Mendoza](https://github.com/francys-sm) <sub>&#64;francys-sm</sub> | **0** | 0 | <sub>Guadalupe</sub> |
+| 222 | [GIDM Support](https://github.com/GIDM-Support) <sub>&#64;GIDM-Support</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 223 | [GMEY11](https://github.com/GMEY11) <sub>&#64;GMEY11</sub> | **0** | 0 | <sub>GUADELOUPE</sub> |
+| 224 | [Elie Fryszman](https://github.com/Gottvergessen) <sub>&#64;Gottvergessen</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 225 | [GUADELOUPE ISLANDS](https://github.com/Guadeloupe-islands) <sub>&#64;Guadeloupe-islands</sub> | **0** | 0 | <sub>GUADELOUPE</sub> |
+| 226 | [Guillaume HERNAULT](https://github.com/guillaum-h) <sub>&#64;guillaum-h</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 227 | [Steve SAHA](https://github.com/gwadantilles) <sub>&#64;gwadantilles</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 228 | [Hovyla](https://github.com/Hovyla) <sub>&#64;Hovyla</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 229 | [Philippe Carrere](https://github.com/ikar0415) <sub>&#64;ikar0415</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 230 | [in-ti](https://github.com/in-ti) <sub>&#64;in-ti</sub> | **0** | 0 | <sub>Guadalupe</sub> |
+| 231 | [innovsupply](https://github.com/innovsupply) <sub>&#64;innovsupply</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 232 | [inrae-asset](https://github.com/inrae-asset) <sub>&#64;inrae-asset</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 233 | [Isabelle](https://github.com/isabelledpr) <sub>&#64;isabelledpr</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 234 | [REMY Juliano](https://github.com/J2RConsulting) <sub>&#64;J2RConsulting</sub> | **0** | 0 | <sub>GUADELOUPE</sub> |
+| 235 | [Jean-Christophe Martinez](https://github.com/jcmartinez971) <sub>&#64;jcmartinez971</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 236 | [Jesus Davila](https://github.com/Jesuda) <sub>&#64;Jesuda</sub> | **0** | 0 | <sub>Guadalupe</sub> |
+| 237 | [juliettema](https://github.com/juliettema) <sub>&#64;juliettema</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 238 | [Jacques-Yves MAILLARD](https://github.com/jymail) <sub>&#64;jymail</sub> | **0** | 0 | <sub>Guadeloupe (FWI)</sub> |
+| 239 | [Kartel Koncept](https://github.com/kartelkoncept) <sub>&#64;kartelkoncept</sub> | **0** | 0 | <sub>Guadeloupe, French West Indies</sub> |
+| 240 | [Kéry Kancel](https://github.com/KeryMiage) <sub>&#64;KeryMiage</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 241 | [kevin-tabar](https://github.com/kevin-tabar) <sub>&#64;kevin-tabar</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 242 | [Keith NICOLAS](https://github.com/knicolas971sd) <sub>&#64;knicolas971sd</sub> | **0** | 0 | <sub>Guadeloupe, FWI</sub> |
+| 243 | [Valerie](https://github.com/kotesit) <sub>&#64;kotesit</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 244 | [Kriptonik](https://github.com/Kriptonik971) <sub>&#64;Kriptonik971</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 245 | [Laurence BAPTISTE](https://github.com/lbaptiste971) <sub>&#64;lbaptiste971</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 246 | [Lilian LAMBOURDIERE](https://github.com/LilianLmB) <sub>&#64;LilianLmB</sub> | **0** | 0 | <sub>guadeloupe</sub> |
+| 247 | [RentaCars Guadeloupe](https://github.com/lisaotely) <sub>&#64;lisaotely</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 248 | [LLongueville](https://github.com/LLongueville) <sub>&#64;LLongueville</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 249 | [Llunn](https://github.com/Llunnarium) <sub>&#64;Llunnarium</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 250 | [Louise Ravier](https://github.com/louiseravier) <sub>&#64;louiseravier</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 251–273</b></summary>
+<summary><b>Ranks 251–279</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [MERISTEMJURIS](https://github.com/MERISTEMJURIS) <sub>&#64;MERISTEMJURIS</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 252 | [michel taix](https://github.com/MitcheBZHPACA) <sub>&#64;MitcheBZHPACA</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 253 | [MARTINE](https://github.com/moisemartine3cx-jpg) <sub>&#64;moisemartine3cx-jpg</sub> | **0** | 0 | <sub>GUADELOUPE</sub> |
-| 254 | [Nadia Lomson](https://github.com/nadialomson) <sub>&#64;nadialomson</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 255 | [NeedlŌ](https://github.com/needlo-app) <sub>&#64;needlo-app</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 256 | [Nicolas Milon](https://github.com/NicolasMilon) <sub>&#64;NicolasMilon</sub> | **0** | 0 | <sub>Deshaies, Guadeloupe, France</sub> |
-| 257 | [Pam Molly](https://github.com/PamMolly) <sub>&#64;PamMolly</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 258 | [ppreter](https://github.com/ppreter) <sub>&#64;ppreter</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 259 | [robert barvaut](https://github.com/robertbarvaut) <sub>&#64;robertbarvaut</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 260 | [RockinGwad](https://github.com/RockinGwad) <sub>&#64;RockinGwad</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 261 | [Sarah Berger](https://github.com/Sarahberger) <sub>&#64;Sarahberger</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 262 | [sergey909](https://github.com/sergey909) <sub>&#64;sergey909</sub> | **0** | 0 | <sub>guadeloupe</sub> |
-| 263 | [Shen](https://github.com/Shen97128) <sub>&#64;Shen97128</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 264 | [Simon Baumann](https://github.com/Simon-etu) <sub>&#64;Simon-etu</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 265 | [Gael Gastin](https://github.com/Sledge1848) <sub>&#64;Sledge1848</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 266 | [Solène](https://github.com/SoleneGuillaume) <sub>&#64;SoleneGuillaume</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 267 | [noumenal](https://github.com/stepgrandchild-colonitis) <sub>&#64;stepgrandchild-colonitis</sub> | **0** | 0 | <sub>Capesterre-Belle-Eau</sub> |
-| 268 | [Stephane-Cormier](https://github.com/Stephane-Cormier) <sub>&#64;Stephane-Cormier</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 269 | [Stéphane Beauport](https://github.com/StephaneBeauport) <sub>&#64;StephaneBeauport</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 270 | [tbelhaj](https://github.com/tbelhaj) <sub>&#64;tbelhaj</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 271 | [Jessy](https://github.com/wildlec) <sub>&#64;wildlec</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 272 | [Wilfrid DUNTER](https://github.com/Wilel0) <sub>&#64;Wilel0</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 273 | [zandoligwada](https://github.com/zandoligwada) <sub>&#64;zandoligwada</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 251 | [Me Bernard](https://github.com/Lucie971) <sub>&#64;Lucie971</sub> | **0** | 0 | <sub>Pointe-à-Pitre</sub> |
+| 252 | [Mano Deshaies](https://github.com/Mano971) <sub>&#64;Mano971</sub> | **0** | 0 | <sub>Deshaies, Guadeloupe</sub> |
+| 253 | [Manuel Debar-Monclair](https://github.com/ManuelEtsol) <sub>&#64;ManuelEtsol</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 254 | [Marc Dell](https://github.com/MarcDell) <sub>&#64;MarcDell</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 255 | [Marie Brossarty](https://github.com/Mariebrossarty) <sub>&#64;Mariebrossarty</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 256 | [Mathxs.dev](https://github.com/Mathxs-dev) <sub>&#64;Mathxs-dev</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 257 | [MERISTEMJURIS](https://github.com/MERISTEMJURIS) <sub>&#64;MERISTEMJURIS</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 258 | [michel taix](https://github.com/MitcheBZHPACA) <sub>&#64;MitcheBZHPACA</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 259 | [MARTINE](https://github.com/moisemartine3cx-jpg) <sub>&#64;moisemartine3cx-jpg</sub> | **0** | 0 | <sub>GUADELOUPE</sub> |
+| 260 | [Nadia Lomson](https://github.com/nadialomson) <sub>&#64;nadialomson</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 261 | [NeedlŌ](https://github.com/needlo-app) <sub>&#64;needlo-app</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 262 | [Nicolas Milon](https://github.com/NicolasMilon) <sub>&#64;NicolasMilon</sub> | **0** | 0 | <sub>Deshaies, Guadeloupe, France</sub> |
+| 263 | [Pam Molly](https://github.com/PamMolly) <sub>&#64;PamMolly</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 264 | [ppreter](https://github.com/ppreter) <sub>&#64;ppreter</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 265 | [robert barvaut](https://github.com/robertbarvaut) <sub>&#64;robertbarvaut</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 266 | [RockinGwad](https://github.com/RockinGwad) <sub>&#64;RockinGwad</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 267 | [Sarah Berger](https://github.com/Sarahberger) <sub>&#64;Sarahberger</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 268 | [sergey909](https://github.com/sergey909) <sub>&#64;sergey909</sub> | **0** | 0 | <sub>guadeloupe</sub> |
+| 269 | [Shen](https://github.com/Shen97128) <sub>&#64;Shen97128</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 270 | [Simon Baumann](https://github.com/Simon-etu) <sub>&#64;Simon-etu</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 271 | [Gael Gastin](https://github.com/Sledge1848) <sub>&#64;Sledge1848</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 272 | [Solène](https://github.com/SoleneGuillaume) <sub>&#64;SoleneGuillaume</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 273 | [noumenal](https://github.com/stepgrandchild-colonitis) <sub>&#64;stepgrandchild-colonitis</sub> | **0** | 0 | <sub>Capesterre-Belle-Eau</sub> |
+| 274 | [Stephane-Cormier](https://github.com/Stephane-Cormier) <sub>&#64;Stephane-Cormier</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 275 | [Stéphane Beauport](https://github.com/StephaneBeauport) <sub>&#64;StephaneBeauport</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 276 | [tbelhaj](https://github.com/tbelhaj) <sub>&#64;tbelhaj</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 277 | [Jessy](https://github.com/wildlec) <sub>&#64;wildlec</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 278 | [Wilfrid DUNTER](https://github.com/Wilel0) <sub>&#64;Wilel0</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 279 | [zandoligwada](https://github.com/zandoligwada) <sub>&#64;zandoligwada</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
 
 </details>
 
@@ -927,7 +933,7 @@
 | Les Abymes | 4 | ████▋ | #27 <a href="https://github.com/SuperNours7">&#64;SuperNours7</a> |
 | Le Moule | 3 | ███▍ | #6 <a href="https://github.com/BLVCK971">&#64;BLVCK971</a> |
 | Guadeloupe (FWI) | 3 | ███▍ | #17 <a href="https://github.com/Gaelle-charles">&#64;Gaelle-charles</a> |
-| Deshaies | 3 | ███▍ | #193 <a href="https://github.com/ATP97">&#64;ATP97</a> |
+| Deshaies | 3 | ███▍ | #197 <a href="https://github.com/ATP97">&#64;ATP97</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -938,7 +944,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 273 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 279 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

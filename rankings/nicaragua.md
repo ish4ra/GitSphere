@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/miaru3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miaru3d/FacebookBot"><b>miaru3d/FacebookBot</b></a><br><sub>A facebook bot to scrap, post, spam and more without the facebook API</sub></td>
-<td align="right"><b>412</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">123</td>
 <td>Python</td>
 </tr>

@@ -917,12 +917,12 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/narze"><img src="https://avatars.githubusercontent.com/u/248741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narze"><b>Manassarn &quot;Noom&quot; Manoonchai</b></a><br><sub>&#64;narze · 822 followers</sub></td>
-<td align="right"><b>1,447</b></td>
-<td align="right">1,057</td>
-<td align="right">293</td>
-<td align="right">19</td>
-<td align="right">19</td>
+<td><a href="https://github.com/wannaphong"><img src="https://avatars.githubusercontent.com/u/8536487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wannaphong"><b>Wannaphong Phatthiyaphaibun</b></a><br><sub>&#64;wannaphong · 401 followers</sub></td>
+<td align="right"><b>1,448</b></td>
+<td align="right">1,103</td>
+<td align="right">56</td>
+<td align="right">84</td>
+<td align="right">140</td>
 </tr>
 </tbody>
 </table>
@@ -934,8 +934,8 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Ja Nakh](https://github.com/janakhpon) <sub>&#64;janakhpon</sub> | **1,440** | 1,210 | 208 | 0 | 0 |
-| 102 | [Wannaphong Phatthiyaphaibun](https://github.com/wannaphong) <sub>&#64;wannaphong</sub> | **1,422** | 1,087 | 56 | 73 | 141 |
+| 101 | [Manassarn &quot;Noom&quot; Manoonchai](https://github.com/narze) <sub>&#64;narze</sub> | **1,447** | 1,057 | 293 | 19 | 19 |
+| 102 | [Ja Nakh](https://github.com/janakhpon) <sub>&#64;janakhpon</sub> | **1,440** | 1,210 | 208 | 0 | 0 |
 | 103 | [Tê Chinh](https://github.com/beamMiter) <sub>&#64;beamMiter</sub> | **1,421** | 1,045 | 245 | 61 | 0 |
 | 104 | [Saran Thongplong](https://github.com/lolipuru) <sub>&#64;lolipuru</sub> | **1,398** | 1,364 | 0 | 1 | 0 |
 | 105 | [Anuchit Chalothorn](https://github.com/anoochit) <sub>&#64;anoochit</sub> | **1,383** | 1,339 | 2 | 0 | 0 |

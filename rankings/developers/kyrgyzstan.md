@@ -514,24 +514,24 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/bilolidin-dev"><img src="https://avatars.githubusercontent.com/u/230121896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilolidin-dev"><b>BILOLIDIN</b></a><br><sub>&#64;bilolidin-dev</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">43</td>
-<td><sub>Bishkek</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/SergeyKishenin"><img src="https://avatars.githubusercontent.com/u/512703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergeyKishenin"><b>Sergey Kishenin</b></a><br><sub>&#64;SergeyKishenin</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">19</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/gantu"><img src="https://avatars.githubusercontent.com/u/122715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gantu"><b>Mirlan Ipasov</b></a><br><sub>&#64;gantu</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">86</td>
 <td><sub>Bishkek/Kyrgyzstan</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/bilolidin-dev"><img src="https://avatars.githubusercontent.com/u/230121896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilolidin-dev"><b>BILOLIDIN</b></a><br><sub>&#64;bilolidin-dev</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">43</td>
+<td><sub>Bishkek</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><a href="https://github.com/baitemir-a"><img src="https://avatars.githubusercontent.com/u/65547734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baitemir-a"><b>Baitemir</b></a><br><sub>&#64;baitemir-a</sub></td>
 <td align="right"><b>38</b></td>
-<td align="right">52</td>
+<td align="right">49</td>
 <td><sub>Bishkek</sub></td>
 </tr>
 <tr>
@@ -775,7 +775,7 @@
 | 141 | [Nurmukhammed Kalmamatov](https://github.com/chalshik) <sub>&#64;chalshik</sub> | **26** | 18 | <sub>Kyrgyzstan</sub> |
 | 142 | [Arzybek](https://github.com/arzybekb) <sub>&#64;arzybekb</sub> | **26** | 14 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 143 | [Omurbek Dulatov](https://github.com/oma256) <sub>&#64;oma256</sub> | **26** | 0 | <sub>Bishkek</sub> |
-| 144 | [Timmbaland](https://github.com/halzey-ilc) <sub>&#64;halzey-ilc</sub> | **25** | 56 | <sub>Bishkek</sub> |
+| 144 | [Timmbaland](https://github.com/halzey-ilc) <sub>&#64;halzey-ilc</sub> | **25** | 51 | <sub>Bishkek</sub> |
 | 145 | [Zh Beknazar](https://github.com/bekishh) <sub>&#64;bekishh</sub> | **25** | 49 | <sub>Kyrgystan, Bishkek</sub> |
 | 146 | [Ruslan](https://github.com/Rolandsonn) <sub>&#64;Rolandsonn</sub> | **25** | 46 | <sub>Bishkek</sub> |
 | 147 | [Rinat Tuhvatshin](https://github.com/Rinatius) <sub>&#64;Rinatius</sub> | **25** | 40 | <sub>Bishkek</sub> |

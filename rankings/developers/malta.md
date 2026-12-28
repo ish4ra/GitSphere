@@ -619,37 +619,37 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/iferrant"><img src="https://avatars.githubusercontent.com/u/579796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iferrant"><b>Iván Ferrant</b></a><br><sub>&#64;iferrant</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/stevedotmt"><img src="https://avatars.githubusercontent.com/u/9993446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevedotmt"><b>Steve Xuereb</b></a><br><sub>&#64;stevedotmt</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">8</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/info4vadi"><img src="https://avatars.githubusercontent.com/u/159659164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/info4vadi"><b>Vadym Syzov</b></a><br><sub>&#64;info4vadi</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">1</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/olljanat"><img src="https://avatars.githubusercontent.com/u/6213926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olljanat"><b>Olli Janatuinen</b></a><br><sub>&#64;olljanat</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">201</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/semcelik"><img src="https://avatars.githubusercontent.com/u/25296714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/semcelik"><b>Semih Celik</b></a><br><sub>&#64;semcelik</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">13</td>
+<td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/iferrant"><img src="https://avatars.githubusercontent.com/u/579796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iferrant"><b>Iván Ferrant</b></a><br><sub>&#64;iferrant</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">8</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>

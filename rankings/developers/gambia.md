@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/Baraski-jr"><img src="https://avatars.githubusercontent.com/u/78673626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baraski-jr"><b>Omar Barra</b></a><br><sub>&#64;Baraski-jr</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>

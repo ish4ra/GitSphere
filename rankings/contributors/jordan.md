@@ -539,21 +539,21 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/MohammadShehadeh"><img src="https://avatars.githubusercontent.com/u/60213956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammadShehadeh"><b>Mohammad Shehadeh</b></a><br><sub>&#64;MohammadShehadeh · 117 followers</sub></td>
+<td align="right"><b>585</b></td>
+<td align="right">322</td>
+<td align="right">210</td>
+<td align="right">2</td>
+<td align="right">39</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/khaledAlzeer"><img src="https://avatars.githubusercontent.com/u/174632543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledAlzeer"><b>Khaled Alzeer</b></a><br><sub>&#64;khaledAlzeer · 106 followers</sub></td>
 <td align="right"><b>582</b></td>
 <td align="right">505</td>
 <td align="right">23</td>
 <td align="right">1</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/MohammadShehadeh"><img src="https://avatars.githubusercontent.com/u/60213956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammadShehadeh"><b>Mohammad Shehadeh</b></a><br><sub>&#64;MohammadShehadeh · 117 followers</sub></td>
-<td align="right"><b>579</b></td>
-<td align="right">321</td>
-<td align="right">205</td>
-<td align="right">2</td>
-<td align="right">39</td>
 </tr>
 <tr>
 <td align="right">60</td>

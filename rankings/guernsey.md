@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guernsey.md">👥<br><sub>Developers</sub><br><sub>🟢 149</sub></a> | <a href="./contributors/guernsey.md">🔥<br><sub>Contributors</sub><br><sub>🟢 50</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guernsey.md">👥<br><sub>Developers</sub><br><sub>🟢 153</sub></a> | <a href="./contributors/guernsey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 50</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,31 +206,31 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/ormermodular.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ormermodular/shoal"><b>ormermodular/shoal</b></a><br><sub>8-track generative melody sequencer for the Expert Sleepers disting NT and VCV Rack.</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/github-scripting"><b>damieng/github-scripting</b></a> <sub>archived</sub><br><sub>Small scripts and samples for automating GitHub operations</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/font-creation-tools"><b>damieng/font-creation-tools</b></a><br><sub>Various simple tools and scripts for making fonts.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/graveyard"><b>damieng/graveyard</b></a> <sub>archived</sub><br><sub>A collection of old tools for old systems.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Pascal</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/ormermodular.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ormermodular/shoal"><b>ormermodular/shoal</b></a><br><sub>8-track generative melody sequencer for the Expert Sleepers disting NT and VCV Rack.</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -736,12 +736,12 @@
 | PHP | 10 | ███▋ | 116 | #9 <a href="https://github.com/RicLeP/laravel-storyblok">RicLeP/laravel-storyblok</a> |
 | TypeScript | 10 | ███▋ | 52 | #18 <a href="https://github.com/damieng/electron-typescript-vscode">damieng/electron-typescript-vscode</a> |
 | No language detected | 8 | ██▉ | 318 | #4 <a href="https://github.com/patsytau/anki_german_a1_vocab">patsytau/anki&#95;german&#95;a1&#95;vocab</a> |
-| Python | 8 | ██▉ | 16 | #28 <a href="https://github.com/damieng/font-creation-tools">damieng/font-creation-tools</a> |
+| Python | 8 | ██▉ | 16 | #29 <a href="https://github.com/damieng/font-creation-tools">damieng/font-creation-tools</a> |
 | HTML | 7 | ██▌ | 30 | #13 <a href="https://github.com/damieng/jekyll-blog-comments">damieng/jekyll-blog-comments</a> |
 | JavaScript | 5 | █▉ | 51 | #11 <a href="https://github.com/damieng/silk-companion">damieng/silk-companion</a> |
 | Lua | 4 | █▌ | 1.9k | #1 <a href="https://github.com/tris203/precognition.nvim">tris203/precognition.nvim</a> |
 | C | 3 | █▏ | 193 | #6 <a href="https://github.com/damieng/setledsmac">damieng/setledsmac</a> |
-| C++ | 3 | █▏ | 7 | #30 <a href="https://github.com/ormermodular/shoal">ormermodular/shoal</a> |
+| C++ | 3 | █▏ | 8 | #27 <a href="https://github.com/ormermodular/shoal">ormermodular/shoal</a> |
 | Ruby | 3 | █▏ | 3 | #63 <a href="https://github.com/jasemagee/chart-global-temp">jasemagee/chart-global-temp</a> |
 | Pascal | 2 | ▊ | 95 | #7 <a href="https://github.com/damieng-zx/DiskImageManager">damieng-zx/DiskImageManager</a> |
 | Shell | 2 | ▊ | 9 | #23 <a href="https://github.com/damieng/BBCMicroTools">damieng/BBCMicroTools</a> |
@@ -764,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 59 multi-repository owners are queued for expansion.
+- 60 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

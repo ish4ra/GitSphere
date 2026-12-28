@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/SvetlanaZheng3950.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvetlanaZheng3950/foundry-colorway-2"><b>SvetlanaZheng3950/foundry-colorway-2</b></a><br><sub>For designers building color systems, Foundry Colorway 2 is the app that generates accessible palettes and exports them…</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>

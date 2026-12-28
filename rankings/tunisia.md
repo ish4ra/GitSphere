@@ -256,15 +256,15 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
-<td align="right"><b>412</b></td>
-<td align="right">95</td>
+<td align="right"><b>417</b></td>
+<td align="right">98</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/TFAGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TFAGaming/DiscordJS-V14-Bot-Template"><b>TFAGaming/DiscordJS-V14-Bot-Template</b></a> <sub>archived</sub><br><sub>A Discord bot with commands, components and events handler based on the latest discord.js v14 and fully written in Java…</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">199</td>
+<td align="right"><b>404</b></td>
+<td align="right">198</td>
 <td>JavaScript</td>
 </tr>
 <tr>

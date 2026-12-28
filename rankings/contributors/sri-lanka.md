@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/octalpixel"><img src="https://avatars.githubusercontent.com/u/30002284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/octalpixel"><b>Mithushan Jalangan</b></a><br><sub>&#64;octalpixel · 172 followers</sub></td>
-<td align="right"><b>5,089</b></td>
-<td align="right">4,616</td>
-<td align="right">233</td>
+<td align="right"><b>5,245</b></td>
+<td align="right">4,771</td>
+<td align="right">234</td>
 <td align="right">0</td>
 <td align="right">227</td>
 </tr>
@@ -305,21 +305,21 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/AshenWijesingha"><img src="https://avatars.githubusercontent.com/u/66056859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AshenWijesingha"><b>Ashen&#95;Wijesingha</b></a><br><sub>&#64;AshenWijesingha · 171 followers</sub></td>
-<td align="right"><b>3,190</b></td>
-<td align="right">2,313</td>
-<td align="right">382</td>
-<td align="right">221</td>
-<td align="right">193</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/3hal0n"><img src="https://avatars.githubusercontent.com/u/164470858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3hal0n"><b>Shalon Fernando</b></a><br><sub>&#64;3hal0n · 37 followers</sub></td>
 <td align="right"><b>3,162</b></td>
 <td align="right">2,935</td>
 <td align="right">188</td>
 <td align="right">22</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/AshenWijesingha"><img src="https://avatars.githubusercontent.com/u/66056859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AshenWijesingha"><b>Ashen&#95;Wijesingha</b></a><br><sub>&#64;AshenWijesingha · 171 followers</sub></td>
+<td align="right"><b>3,144</b></td>
+<td align="right">2,264</td>
+<td align="right">413</td>
+<td align="right">196</td>
+<td align="right">190</td>
 </tr>
 <tr>
 <td align="right">34</td>

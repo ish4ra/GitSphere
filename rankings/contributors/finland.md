@@ -251,21 +251,21 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/JAORMX"><img src="https://avatars.githubusercontent.com/u/145564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAORMX"><b>Juan Antonio Osorio</b></a><br><sub>&#64;JAORMX · 202 followers</sub></td>
-<td align="right"><b>6,539</b></td>
-<td align="right">2,949</td>
-<td align="right">1,051</td>
-<td align="right">1,927</td>
-<td align="right">574</td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/HTenkanen"><img src="https://avatars.githubusercontent.com/u/6659534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HTenkanen"><b>Henrikki Tenkanen</b></a><br><sub>&#64;HTenkanen · 262 followers</sub></td>
 <td align="right"><b>6,467</b></td>
 <td align="right">4,149</td>
 <td align="right">1,936</td>
 <td align="right">87</td>
 <td align="right">294</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/JAORMX"><img src="https://avatars.githubusercontent.com/u/145564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAORMX"><b>Juan Antonio Osorio</b></a><br><sub>&#64;JAORMX · 202 followers</sub></td>
+<td align="right"><b>6,364</b></td>
+<td align="right">2,900</td>
+<td align="right">1,050</td>
+<td align="right">1,802</td>
+<td align="right">574</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -296,21 +296,21 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/datakurre"><img src="https://avatars.githubusercontent.com/u/160447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datakurre"><b>Asko Soukka</b></a><br><sub>&#64;datakurre · 161 followers</sub></td>
+<td align="right"><b>5,311</b></td>
+<td align="right">4,695</td>
+<td align="right">294</td>
+<td align="right">12</td>
+<td align="right">280</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/brylie"><img src="https://avatars.githubusercontent.com/u/17307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brylie"><b>Brylie</b></a><br><sub>&#64;brylie · 327 followers</sub></td>
 <td align="right"><b>5,284</b></td>
 <td align="right">2,760</td>
 <td align="right">1,102</td>
 <td align="right">60</td>
 <td align="right">1,312</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/datakurre"><img src="https://avatars.githubusercontent.com/u/160447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datakurre"><b>Asko Soukka</b></a><br><sub>&#64;datakurre · 161 followers</sub></td>
-<td align="right"><b>5,073</b></td>
-<td align="right">4,506</td>
-<td align="right">242</td>
-<td align="right">12</td>
-<td align="right">280</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -441,8 +441,8 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/esamattis"><img src="https://avatars.githubusercontent.com/u/225712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esamattis"><b>Esa-Matti Suuronen</b></a><br><sub>&#64;esamattis · 366 followers</sub></td>
-<td align="right"><b>3,601</b></td>
-<td align="right">3,516</td>
+<td align="right"><b>3,639</b></td>
+<td align="right">3,554</td>
 <td align="right">44</td>
 <td align="right">0</td>
 <td align="right">29</td>
@@ -1888,7 +1888,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Ismo Vuorinen](https://github.com/ivuorinen) <sub>&#64;ivuorinen</sub> | **3,224** | #24 |
 | 🥈 | [Lennart Jern](https://github.com/lentzi90) <sub>&#64;lentzi90</sub> | **1,976** | #52 |
-| 🥉 | [Juan Antonio Osorio](https://github.com/JAORMX) <sub>&#64;JAORMX</sub> | **1,927** | #26 |
+| 🥉 | [Juan Antonio Osorio](https://github.com/JAORMX) <sub>&#64;JAORMX</sub> | **1,802** | #27 |
 | 4 | [Artur Signell](https://github.com/Artur-) <sub>&#64;Artur-</sub> | **1,791** | #38 |
 | 5 | [Oleksandr (Alex) Sosnovshchenko](https://github.com/alexsosn) <sub>&#64;alexsosn</sub> | **1,762** | #4 |
 | 6 | [Jussi Kukkonen](https://github.com/jku) <sub>&#64;jku</sub> | **1,458** | #56 |
@@ -1909,7 +1909,7 @@
 | 🥉 | [Matti Airas](https://github.com/mairas) <sub>&#64;mairas</sub> | **1,844** | #3 |
 | 4 | [Tomi P. Hakala](https://github.com/tphakala) <sub>&#64;tphakala</sub> | **1,642** | #7 |
 | 5 | [Oleksandr (Alex) Sosnovshchenko](https://github.com/alexsosn) <sub>&#64;alexsosn</sub> | **1,565** | #4 |
-| 6 | [Brylie](https://github.com/brylie) <sub>&#64;brylie</sub> | **1,312** | #31 |
+| 6 | [Brylie](https://github.com/brylie) <sub>&#64;brylie</sub> | **1,312** | #32 |
 | 7 | [Tomi Toivio (ψ/acc)](https://github.com/TomiToivio) <sub>&#64;TomiToivio</sub> | **1,200** | #5 |
 | 8 | [Jussi Saurio](https://github.com/jussisaurio) <sub>&#64;jussisaurio</sub> | **991** | #13 |
 | 9 | [Marko Lahma](https://github.com/lahma) <sub>&#64;lahma</sub> | **970** | #14 |

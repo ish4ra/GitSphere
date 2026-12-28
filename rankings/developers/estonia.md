@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/cyberalien"><img src="https://avatars.githubusercontent.com/u/822287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberalien"><b>CyberAlien</b></a><br><sub>&#64;cyberalien</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>321</b></td>
 <td align="right">62</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/pearu"><img src="https://avatars.githubusercontent.com/u/402156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pearu"><b>Pearu Peterson</b></a><br><sub>&#64;pearu</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">52</td>
 <td><sub>Estonia</sub></td>
 </tr>
@@ -453,21 +453,21 @@
 <td align="right">62</td>
 <td><a href="https://github.com/rtammekivi"><img src="https://avatars.githubusercontent.com/u/1191779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtammekivi"><b>Rudolf Tammekivi</b></a><br><sub>&#64;rtammekivi</sub></td>
 <td align="right"><b>137</b></td>
-<td align="right">21</td>
-<td><sub>Tallinn, Estonia</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/ozasadnyy"><img src="https://avatars.githubusercontent.com/u/2954281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozasadnyy"><b>Oleh Zasadnyy</b></a><br><sub>&#64;ozasadnyy</sub></td>
-<td align="right"><b>136</b></td>
 <td align="right">22</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Siim"><img src="https://avatars.githubusercontent.com/u/44247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siim"><b>Siim Haugas</b></a><br><sub>&#64;Siim</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">85</td>
+<td><sub>Tallinn, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/ozasadnyy"><img src="https://avatars.githubusercontent.com/u/2954281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozasadnyy"><b>Oleh Zasadnyy</b></a><br><sub>&#64;ozasadnyy</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">22</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,029 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 38 of 142 in round 1.
+- Organizations are excluded. 2,041 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 41 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

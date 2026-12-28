@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 34</sub></a> | <a href="./contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 11</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 35</sub></a> | <a href="./contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 11</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;62 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;61 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CK.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/cacamelio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cacamelio/fatality-source-fixed"><b>cacamelio/fatality-source-fixed</b></a></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>23</b></td>
 <td align="right">7</td>
 <td>C++</td>
 </tr>
@@ -735,7 +735,7 @@
 | No language detected | 34 | ████████ | 8 | #2 <a href="https://github.com/kortizol2/contrib-pool-3-694">kortizol2/contrib-pool-3-694</a> |
 | Python | 13 | ███ | 6 | #9 <a href="https://github.com/Freakybob-Team-Games/Banana-Simulator">Freakybob-Team-Games/Banana-Simulator</a> |
 | HTML | 12 | ██▉ | 1 | #10 <a href="https://github.com/Freakybob-Team-Games/murderbobadvanced">Freakybob-Team-Games/murderbobadvanced</a> |
-| C++ | 9 | ██▏ | 33 | #1 <a href="https://github.com/cacamelio/fatality-source-fixed">cacamelio/fatality-source-fixed</a> |
+| C++ | 9 | ██▏ | 32 | #1 <a href="https://github.com/cacamelio/fatality-source-fixed">cacamelio/fatality-source-fixed</a> |
 | Java | 7 | █▋ | 3 | #4 <a href="https://github.com/Freakybob-Team-Games/MurderBob">Freakybob-Team-Games/MurderBob</a> |
 | C | 4 | █ | 7 | #3 <a href="https://github.com/cacamelio/weave-v3-csgo-and-cs2">cacamelio/weave-v3-csgo-and-cs2</a> |
 | C# | 3 | ▊ | 0 | #46 <a href="https://github.com/btangatakino/Ben-George">btangatakino/Ben-George</a> |

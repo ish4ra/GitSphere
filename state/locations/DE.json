@@ -6,9 +6,9 @@
 "terms": {"count":137,"fingerprint":"137:35b3b1cb"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Germany","kind":"users","queue":[{"metric":[24,24],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:34.890Z","stats":{"splits":42,"leaves":41,"pages":372}},
+"active": {"term":"Germany","kind":"users","queue":[{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:34.890Z","stats":{"splits":42,"leaves":42,"pages":378}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":414,"pages":372,"accounts":17168},
+"stats": {"requests":420,"pages":378,"accounts":17462},
 "updatedAt": "2026-11-22T22:02:34.890Z"
 }

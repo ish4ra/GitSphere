@@ -170,6 +170,15 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/SudiDav"><img src="https://avatars.githubusercontent.com/u/18256136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SudiDav"><b>Sudi David</b></a><br><sub>&#64;SudiDav · 17 followers</sub></td>
+<td align="right"><b>1,043</b></td>
+<td align="right">788</td>
+<td align="right">246</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/musanzi"><img src="https://avatars.githubusercontent.com/u/121388088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musanzi"><b>musanzi</b></a><br><sub>&#64;musanzi · 8 followers</sub></td>
 <td align="right"><b>1,033</b></td>
 <td align="right">1,029</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/VATSU-tech"><img src="https://avatars.githubusercontent.com/u/179384838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VATSU-tech"><b>VATSU MALAMBO</b></a><br><sub>&#64;VATSU-tech · 6 followers</sub></td>
 <td align="right"><b>1,004</b></td>
 <td align="right">949</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/martinbitha5"><img src="https://avatars.githubusercontent.com/u/204991679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinbitha5"><b>Martin Bitha</b></a><br><sub>&#64;martinbitha5 · 1 followers</sub></td>
 <td align="right"><b>992</b></td>
 <td align="right">969</td>
@@ -196,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Eliezermga"><img src="https://avatars.githubusercontent.com/u/127545012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eliezermga"><b>ELIEZER MUNUNGA</b></a><br><sub>&#64;Eliezermga · 22 followers</sub></td>
 <td align="right"><b>922</b></td>
 <td align="right">668</td>
@@ -205,22 +214,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/lupete3"><img src="https://avatars.githubusercontent.com/u/44710169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lupete3"><b>Lupete Placide</b></a><br><sub>&#64;lupete3 · 1 followers</sub></td>
 <td align="right"><b>921</b></td>
 <td align="right">782</td>
 <td align="right">106</td>
 <td align="right">12</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/SudiDav"><img src="https://avatars.githubusercontent.com/u/18256136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SudiDav"><b>Sudi David</b></a><br><sub>&#64;SudiDav · 17 followers</sub></td>
-<td align="right"><b>911</b></td>
-<td align="right">688</td>
-<td align="right">214</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -1076,8 +1076,8 @@
 | 240 | [Theophile M.](https://github.com/THEOPHILEACHIZA) <sub>&#64;THEOPHILEACHIZA</sub> | **117** | 44 | 0 | 0 | 72 |
 | 241 | [Kankisingi](https://github.com/GermsM) <sub>&#64;GermsM</sub> | **116** | 110 | 0 | 0 | 0 |
 | 242 | [Charly Mbambi](https://github.com/delombre23) <sub>&#64;delombre23</sub> | **115** | 112 | 0 | 0 | 0 |
-| 243 | [&#95;.Jeydi](https://github.com/jeydi243) <sub>&#64;jeydi243</sub> | **114** | 110 | 0 | 0 | 1 |
-| 244 | [Daniel Assani](https://github.com/asddaniel) <sub>&#64;asddaniel</sub> | **114** | 106 | 0 | 0 | 0 |
+| 243 | [Daniel Assani](https://github.com/asddaniel) <sub>&#64;asddaniel</sub> | **115** | 107 | 0 | 0 | 0 |
+| 244 | [&#95;.Jeydi](https://github.com/jeydi243) <sub>&#64;jeydi243</sub> | **114** | 110 | 0 | 0 | 1 |
 | 245 | [Ben](https://github.com/ANORAK-MATTFLY) <sub>&#64;ANORAK-MATTFLY</sub> | **114** | 37 | 46 | 0 | 28 |
 | 246 | [John Moka](https://github.com/johnmoka111) <sub>&#64;johnmoka111</sub> | **112** | 98 | 0 | 0 | 0 |
 | 247 | [Jospin Ndagano](https://github.com/Jospin6) <sub>&#64;Jospin6</sub> | **111** | 95 | 0 | 0 | 0 |
@@ -1871,9 +1871,9 @@
 | 🥇 | [minganda](https://github.com/jeereq) <sub>&#64;jeereq</sub> | **742** | #3 |
 | 🥈 | [Fordi Malanda](https://github.com/fordimalanda) <sub>&#64;fordimalanda</sub> | **276** | #4 |
 | 🥉 | [ElieOko](https://github.com/ElieOko) <sub>&#64;ElieOko</sub> | **271** | #8 |
-| 4 | [Mumbere Mahamba Grace](https://github.com/grace-mahamba-243) <sub>&#64;grace-mahamba-243</sub> | **225** | #38 |
-| 5 | [Sudi David](https://github.com/SudiDav) <sub>&#64;SudiDav</sub> | **214** | #22 |
-| 6 | [ELIEZER MUNUNGA](https://github.com/Eliezermga) <sub>&#64;Eliezermga</sub> | **199** | #20 |
+| 4 | [Sudi David](https://github.com/SudiDav) <sub>&#64;SudiDav</sub> | **246** | #17 |
+| 5 | [Mumbere Mahamba Grace](https://github.com/grace-mahamba-243) <sub>&#64;grace-mahamba-243</sub> | **225** | #38 |
+| 6 | [ELIEZER MUNUNGA](https://github.com/Eliezermga) <sub>&#64;Eliezermga</sub> | **199** | #21 |
 | 7 | [Baraka Ntwali Baba](https://github.com/baraka-cmd) <sub>&#64;baraka-cmd</sub> | **197** | #37 |
 | 8 | [Josue Isamuna Nkembo](https://github.com/josamuna) <sub>&#64;josamuna</sub> | **157** | #25 |
 | 9 | [Victoire Bake](https://github.com/vickbk) <sub>&#64;vickbk</sub> | **153** | #6 |
@@ -1886,7 +1886,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [ELIEZER MUNUNGA](https://github.com/Eliezermga) <sub>&#64;Eliezermga</sub> | **49** | #20 |
+| 🥇 | [ELIEZER MUNUNGA](https://github.com/Eliezermga) <sub>&#64;Eliezermga</sub> | **49** | #21 |
 | 🥈 | [Credo Kanumbedi](https://github.com/Credok12) <sub>&#64;Credok12</sub> | **39** | #171 |
 | 🥉 | [José Okitandende Okungu](https://github.com/joseokungu) <sub>&#64;joseokungu</sub> | **36** | #76 |
 | 4 | [Samuel BITINGINGWA](https://github.com/Samuel11s) <sub>&#64;Samuel11s</sub> | **25** | #58 |

@@ -521,28 +521,28 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/zhbozkurt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhbozkurt/toon-boom-harmony-24-advanced"><b>zhbozkurt/toon-boom-harmony-24-advanced</b></a><br><sub>Toon Boom Animation&#39;s Harmony 24 Advanced provides 2D rigging and frame-by-frame animation for studios, with deformatio…</sub></td>
+<td align="right"><b>399</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/rodrigo-arenas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodrigo-arenas/Sklearn-genetic-opt"><b>rodrigo-arenas/Sklearn-genetic-opt</b></a><br><sub>Genetic-algorithm hyperparameter tuning and feature selection for scikit-learn. Drop-in GridSearchCV / RandomizedSearch…</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">147</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Edu4rdSHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edu4rdSHL/unimap"><b>Edu4rdSHL/unimap</b></a><br><sub>Scan only once by IP address and reduce scan times with Nmap for large amounts of data.</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">41</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">74</td>
-<td><img src="https://github.com/Laur403.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laur403/ujam-virtual-bassist-rowdy-2"><b>Laur403/ujam-virtual-bassist-rowdy-2</b></a><br><sub>Plays fingerstyle and pick bass lines driven by MIDI patterns in the Windows plugin Ujam Virtual Bassist Rowdy 2.</sub></td>
-<td align="right"><b>398</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">75</td>
-<td><img src="https://github.com/zhbozkurt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhbozkurt/toon-boom-harmony-24-advanced"><b>zhbozkurt/toon-boom-harmony-24-advanced</b></a><br><sub>Toon Boom Animation&#39;s Harmony 24 Advanced provides 2D rigging and frame-by-frame animation for studios, with deformatio…</sub></td>
+<td><img src="https://github.com/Laur403.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laur403/ujam-virtual-bassist-rowdy-2"><b>Laur403/ujam-virtual-bassist-rowdy-2</b></a><br><sub>Plays fingerstyle and pick bass lines driven by MIDI patterns in the Windows plugin Ujam Virtual Bassist Rowdy 2.</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">0</td>
 <td>Rust</td>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/LukmanDogan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukmanDogan/adobe-substance-3d-designer-2026"><b>LukmanDogan/adobe-substance-3d-designer-2026</b></a><br><sub>Adobe Substance 3D Designer 2026; procedural material authoring tool for Windows desktop; node-based graph editing, PBR…</sub></td>
-<td align="right"><b>392</b></td>
+<td align="right"><b>393</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>

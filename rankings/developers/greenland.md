@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/tmuncks"><img src="https://avatars.githubusercontent.com/u/9822186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmuncks"><b>Thomas M Steenholdt</b></a><br><sub>&#64;tmuncks</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>

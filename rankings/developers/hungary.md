@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/kissgyorgy"><img src="https://avatars.githubusercontent.com/u/244203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kissgyorgy"><b>György Kiss</b></a><br><sub>&#64;kissgyorgy</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">55</td>
+<td><sub>Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/vmiklos"><img src="https://avatars.githubusercontent.com/u/13838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmiklos"><b>Miklos Vajna</b></a><br><sub>&#64;vmiklos</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">96</td>
 <td><sub>Budapest, Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/kissgyorgy"><img src="https://avatars.githubusercontent.com/u/244203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kissgyorgy"><b>György Kiss</b></a><br><sub>&#64;kissgyorgy</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">55</td>
-<td><sub>Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -675,16 +675,16 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/tibkiss"><img src="https://avatars.githubusercontent.com/u/113485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tibkiss"><b>Tibor Kiss</b></a><br><sub>&#64;tibkiss</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">76</td>
+<td><a href="https://github.com/PumpkinSeed"><img src="https://avatars.githubusercontent.com/u/5867522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PumpkinSeed"><b>Ferenc Fabian</b></a><br><sub>&#64;PumpkinSeed</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">132</td>
 <td><sub>Budapest</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/PumpkinSeed"><img src="https://avatars.githubusercontent.com/u/5867522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PumpkinSeed"><b>Ferenc Fabian</b></a><br><sub>&#64;PumpkinSeed</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">132</td>
+<td><a href="https://github.com/tibkiss"><img src="https://avatars.githubusercontent.com/u/113485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tibkiss"><b>Tibor Kiss</b></a><br><sub>&#64;tibkiss</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">76</td>
 <td><sub>Budapest</sub></td>
 </tr>
 <tr>
@@ -790,10 +790,10 @@
 | 156 | [CST1229](https://github.com/CST1229) <sub>&#64;CST1229</sub> | **94** | 66 | <sub>Hungary</sub> |
 | 157 | [Ferenc Pintér](https://github.com/pinterf) <sub>&#64;pinterf</sub> | **94** | 45 | <sub>Hungary</sub> |
 | 158 | [Bajusz Tamás](https://github.com/gbtami) <sub>&#64;gbtami</sub> | **93** | 243 | <sub>Hungary</sub> |
-| 159 | [Judit Acs](https://github.com/juditacs) <sub>&#64;juditacs</sub> | **92** | 55 | <sub>Budapest, Hungary</sub> |
-| 160 | [Zsolt Váradi](https://github.com/vzsg) <sub>&#64;vzsg</sub> | **92** | 41 | <sub>Budapest, Hungary</sub> |
-| 161 | [Attila Gyöngyösi](https://github.com/attilagyongyosi) <sub>&#64;attilagyongyosi</sub> | **92** | 12 | <sub>Debrecen, Hungary</sub> |
-| 162 | [Imre Kaloz](https://github.com/kaloz) <sub>&#64;kaloz</sub> | **92** | 9 | <sub>Budapest, Hungary</sub> |
+| 159 | [Imre Kaloz](https://github.com/kaloz) <sub>&#64;kaloz</sub> | **93** | 9 | <sub>Budapest, Hungary</sub> |
+| 160 | [Judit Acs](https://github.com/juditacs) <sub>&#64;juditacs</sub> | **92** | 55 | <sub>Budapest, Hungary</sub> |
+| 161 | [Zsolt Váradi](https://github.com/vzsg) <sub>&#64;vzsg</sub> | **92** | 41 | <sub>Budapest, Hungary</sub> |
+| 162 | [Attila Gyöngyösi](https://github.com/attilagyongyosi) <sub>&#64;attilagyongyosi</sub> | **92** | 12 | <sub>Debrecen, Hungary</sub> |
 | 163 | [Attila Györffy](https://github.com/attilagyorffy) <sub>&#64;attilagyorffy</sub> | **88** | 247 | <sub>Budapest, Hungary</sub> |
 | 164 | [Attila Lendvai](https://github.com/attila-lendvai) <sub>&#64;attila-lendvai</sub> | **88** | 12 | <sub>Budapest, Central Europe</sub> |
 | 165 | [Mészáros Mihály](https://github.com/misi) <sub>&#64;misi</sub> | **88** | 8 | <sub>Debrecen, Hungary</sub> |
@@ -855,13 +855,13 @@
 | 221 | [György Balássy](https://github.com/balassy) <sub>&#64;balassy</sub> | **66** | 69 | <sub>Budapest</sub> |
 | 222 | [Richard Kovacs](https://github.com/mhmxs) <sub>&#64;mhmxs</sub> | **66** | 53 | <sub>Kecskemet, Hungary</sub> |
 | 223 | [Lőrik Levente](https://github.com/Levminer) <sub>&#64;Levminer</sub> | **66** | 32 | <sub>Hungary</sub> |
-| 224 | [Huba Tuba](https://github.com/floxay) <sub>&#64;floxay</sub> | **66** | 9 | <sub>Hungary</sub> |
-| 225 | [Boros Sandor](https://github.com/borossandor27) <sub>&#64;borossandor27</sub> | **65** | 171 | <sub>Hungary</sub> |
-| 226 | [boa](https://github.com/boapps) <sub>&#64;boapps</sub> | **65** | 58 | <sub>Budapest, Hungary</sub> |
-| 227 | [George Szabo](https://github.com/Gismo8) <sub>&#64;Gismo8</sub> | **65** | 47 | <sub>Hungary</sub> |
-| 228 | [Dániel Zolnai](https://github.com/dzolnai) <sub>&#64;dzolnai</sub> | **65** | 42 | <sub>Budapest</sub> |
-| 229 | [Andras Fuchs](https://github.com/andrasfuchs) <sub>&#64;andrasfuchs</sub> | **65** | 34 | <sub>Hungary</sub> |
-| 230 | [Levente Orban](https://github.com/polaroi8d) <sub>&#64;polaroi8d</sub> | **65** | 21 | <sub>Hungary</sub> |
+| 224 | [Levente Orban](https://github.com/polaroi8d) <sub>&#64;polaroi8d</sub> | **66** | 21 | <sub>Hungary</sub> |
+| 225 | [Huba Tuba](https://github.com/floxay) <sub>&#64;floxay</sub> | **66** | 9 | <sub>Hungary</sub> |
+| 226 | [Boros Sandor](https://github.com/borossandor27) <sub>&#64;borossandor27</sub> | **65** | 171 | <sub>Hungary</sub> |
+| 227 | [boa](https://github.com/boapps) <sub>&#64;boapps</sub> | **65** | 58 | <sub>Budapest, Hungary</sub> |
+| 228 | [George Szabo](https://github.com/Gismo8) <sub>&#64;Gismo8</sub> | **65** | 47 | <sub>Hungary</sub> |
+| 229 | [Dániel Zolnai](https://github.com/dzolnai) <sub>&#64;dzolnai</sub> | **65** | 42 | <sub>Budapest</sub> |
+| 230 | [Andras Fuchs](https://github.com/andrasfuchs) <sub>&#64;andrasfuchs</sub> | **65** | 34 | <sub>Hungary</sub> |
 | 231 | [Mark Molnar](https://github.com/molnarmark) <sub>&#64;molnarmark</sub> | **64** | 76 | <sub>Hungary</sub> |
 | 232 | [wigy](https://github.com/wigy-opensource-developer) <sub>&#64;wigy-opensource-developer</sub> | **64** | 55 | <sub>Budapest, Hungary</sub> |
 | 233 | [Ruzsinszki Gábor](https://github.com/webmaster442) <sub>&#64;webmaster442</sub> | **63** | 77 | <sub>Szeged, Hungary</sub> |

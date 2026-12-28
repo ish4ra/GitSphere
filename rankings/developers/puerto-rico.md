@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/Jaxelr"><img src="https://avatars.githubusercontent.com/u/5913008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jaxelr"><b>Jaxel Rojas Lopez</b></a><br><sub>&#64;Jaxelr</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">147</td>
+<td align="right">148</td>
 <td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 <tr>

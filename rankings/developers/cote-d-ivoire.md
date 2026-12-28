@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/boyeClaude"><img src="https://avatars.githubusercontent.com/u/25248586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boyeClaude"><b>Frederic Boye</b></a><br><sub>&#64;boyeClaude</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">11</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>
@@ -241,16 +241,16 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Soro08"><img src="https://avatars.githubusercontent.com/u/45294128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Soro08"><b>Soro</b></a><br><sub>&#64;Soro08</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">141</td>
+<td><a href="https://github.com/Tz-dev0"><img src="https://avatars.githubusercontent.com/u/112016586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tz-dev0"><b>Abdoul Aziz</b></a><br><sub>&#64;Tz-dev0</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">29</td>
 <td><sub>Abidjan</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Tz-dev0"><img src="https://avatars.githubusercontent.com/u/112016586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tz-dev0"><b>Abdoul Aziz</b></a><br><sub>&#64;Tz-dev0</sub></td>
+<td><a href="https://github.com/Soro08"><img src="https://avatars.githubusercontent.com/u/45294128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Soro08"><b>Soro</b></a><br><sub>&#64;Soro08</sub></td>
 <td align="right"><b>47</b></td>
-<td align="right">29</td>
+<td align="right">141</td>
 <td><sub>Abidjan</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,783 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 110 of 151 in round 1.
+- **Location discovery:** term 113 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

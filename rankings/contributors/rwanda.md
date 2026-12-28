@@ -225,10 +225,10 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/ndizeyedavid"><img src="https://avatars.githubusercontent.com/u/126089767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndizeyedavid"><b>David Ndizeye</b></a><br><sub>&#64;ndizeyedavid · 163 followers</sub></td>
-<td align="right"><b>2,000</b></td>
-<td align="right">1,855</td>
-<td align="right">66</td>
-<td align="right">28</td>
+<td align="right"><b>1,862</b></td>
+<td align="right">1,738</td>
+<td align="right">47</td>
+<td align="right">27</td>
 <td align="right">5</td>
 </tr>
 <tr>
@@ -251,9 +251,9 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/kkipngenokoech"><img src="https://avatars.githubusercontent.com/u/84391547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kkipngenokoech"><b>kkipngenokoech</b></a><br><sub>&#64;kkipngenokoech · 129 followers</sub></td>
-<td align="right"><b>1,798</b></td>
-<td align="right">463</td>
+<td><a href="https://github.com/kkipngenokoech"><img src="https://avatars.githubusercontent.com/u/84391547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kkipngenokoech"><b>kkipngenokoech</b></a><br><sub>&#64;kkipngenokoech · 131 followers</sub></td>
+<td align="right"><b>1,807</b></td>
+<td align="right">471</td>
 <td align="right">73</td>
 <td align="right">1</td>
 <td align="right">1,214</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide · 132 followers</sub></td>
+<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide · 134 followers</sub></td>
 <td align="right"><b>1,286</b></td>
 <td align="right">1,268</td>
 <td align="right">3</td>

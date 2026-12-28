@@ -752,13 +752,13 @@
 | 118 | [BlackBaroness](https://github.com/BlackBaroness) <sub>&#64;BlackBaroness</sub> | **24** | 62 | <sub>Moldova</sub> |
 | 119 | [Igor Clemencov](https://github.com/clemencov) <sub>&#64;clemencov</sub> | **24** | 17 | <sub>Moldova, Chisinau</sub> |
 | 120 | [ivanm696](https://github.com/ivanm696) <sub>&#64;ivanm696</sub> | **23** | 157 | <sub>Moldova</sub> |
-| 121 | [Constantin Lungu](https://github.com/nemesis) <sub>&#64;nemesis</sub> | **23** | 51 | <sub>Moldova, Republic Of</sub> |
-| 122 | [Stojoc Vladimir](https://github.com/tokyo-s) <sub>&#64;tokyo-s</sub> | **23** | 43 | <sub>Chisinau, Moldova</sub> |
-| 123 | [Maxim Bîrcu](https://github.com/maximbircu) <sub>&#64;maximbircu</sub> | **23** | 32 | <sub>Moldova, Chisinau</sub> |
-| 124 | [Ilya Ghirici](https://github.com/Ilya-Gh) <sub>&#64;Ilya-Gh</sub> | **23** | 19 | <sub>Moldova</sub> |
-| 125 | [Artur Spatari](https://github.com/aspatari) <sub>&#64;aspatari</sub> | **23** | 16 | <sub>Republic of Moldova</sub> |
-| 126 | [Galina](https://github.com/galinapush) <sub>&#64;galinapush</sub> | **23** | 1 | <sub>Moldova</sub> |
-| 127 | [Badarau Petru](https://github.com/smart--petea) <sub>&#64;smart--petea</sub> | **22** | 137 | <sub>Republic of Moldova, Balti</sub> |
+| 121 | [Badarau Petru](https://github.com/smart--petea) <sub>&#64;smart--petea</sub> | **23** | 137 | <sub>Republic of Moldova, Balti</sub> |
+| 122 | [Constantin Lungu](https://github.com/nemesis) <sub>&#64;nemesis</sub> | **23** | 51 | <sub>Moldova, Republic Of</sub> |
+| 123 | [Stojoc Vladimir](https://github.com/tokyo-s) <sub>&#64;tokyo-s</sub> | **23** | 43 | <sub>Chisinau, Moldova</sub> |
+| 124 | [Maxim Bîrcu](https://github.com/maximbircu) <sub>&#64;maximbircu</sub> | **23** | 32 | <sub>Moldova, Chisinau</sub> |
+| 125 | [Ilya Ghirici](https://github.com/Ilya-Gh) <sub>&#64;Ilya-Gh</sub> | **23** | 19 | <sub>Moldova</sub> |
+| 126 | [Artur Spatari](https://github.com/aspatari) <sub>&#64;aspatari</sub> | **23** | 16 | <sub>Republic of Moldova</sub> |
+| 127 | [Galina](https://github.com/galinapush) <sub>&#64;galinapush</sub> | **23** | 1 | <sub>Moldova</sub> |
 | 128 | [Alex Metreniuc](https://github.com/metreniuk) <sub>&#64;metreniuk</sub> | **22** | 66 | <sub>Republic of Moldova</sub> |
 | 129 | [Dmitri Suvorov](https://github.com/suvjunmd) <sub>&#64;suvjunmd</sub> | **22** | 60 | <sub>Moldova</sub> |
 | 130 | [Sergiu Postolachi](https://github.com/psergicv) <sub>&#64;psergicv</sub> | **22** | 22 | <sub>Moldova</sub> |
