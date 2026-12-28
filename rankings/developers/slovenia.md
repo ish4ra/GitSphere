@@ -381,24 +381,24 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/brodul"><img src="https://avatars.githubusercontent.com/u/204514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brodul"><b>Andraz Brodnik</b></a><br><sub>&#64;brodul</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">132</td>
+<td><sub>Ljubljana, Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/kostko"><img src="https://avatars.githubusercontent.com/u/543739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kostko"><b>Jernej Kos</b></a><br><sub>&#64;kostko</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">52</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/tomazzaman"><img src="https://avatars.githubusercontent.com/u/10770386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomazzaman"><b>Tomaž Zaman</b></a><br><sub>&#64;tomazzaman</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">2</td>
 <td><sub>Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/brodul"><img src="https://avatars.githubusercontent.com/u/204514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brodul"><b>Andraz Brodnik</b></a><br><sub>&#64;brodul</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">132</td>
-<td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

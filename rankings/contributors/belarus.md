@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>861</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;192k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>861</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;192k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
 
 </div>
 
@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar · 1,808 followers</sub></td>
+<td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar · 1,811 followers</sub></td>
 <td align="right"><b>3,845</b></td>
 <td align="right">3,722</td>
 <td align="right">86</td>
@@ -1137,8 +1137,8 @@
 | 293 | [Alex Shkor](https://github.com/AlexShkor) <sub>&#64;AlexShkor</sub> | **81** | 53 | 0 | 0 | 27 |
 | 294 | [Ullian Yunakh](https://github.com/UlyanYunakh) <sub>&#64;UlyanYunakh</sub> | **79** | 74 | 2 | 0 | 0 |
 | 295 | [Pavel Harmaza](https://github.com/NepravdaP) <sub>&#64;NepravdaP</sub> | **79** | 55 | 21 | 0 | 0 |
-| 296 | [Aliaksei Urbanski](https://github.com/Jamim) <sub>&#64;Jamim</sub> | **78** | 56 | 10 | 2 | 5 |
-| 297 | [Anton Vasiliuk](https://github.com/knnfmx) <sub>&#64;knnfmx</sub> | **78** | 45 | 15 | 0 | 0 |
+| 296 | [Anton Vasiliuk](https://github.com/knnfmx) <sub>&#64;knnfmx</sub> | **78** | 45 | 15 | 0 | 0 |
+| 297 | [Aliaksei Urbanski](https://github.com/Jamim) <sub>&#64;Jamim</sub> | **76** | 54 | 10 | 2 | 5 |
 | 298 | [Max](https://github.com/Cit1zeN4) <sub>&#64;Cit1zeN4</sub> | **76** | 53 | 9 | 1 | 10 |
 | 299 | [Danil Kazakov](https://github.com/Vindicativva) <sub>&#64;Vindicativva</sub> | **76** | 48 | 5 | 0 | 19 |
 | 300 | [Snega](https://github.com/SnezhanaKorsak) <sub>&#64;SnezhanaKorsak</sub> | **74** | 72 | 0 | 0 | 0 |

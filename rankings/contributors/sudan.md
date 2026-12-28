@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>615</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>615</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
 
 </div>
 
@@ -81,11 +81,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/adonese"><img src="https://avatars.githubusercontent.com/u/13869876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adonese"><b>Mohamed Yousif</b></a><br><sub>&#64;adonese · 110 followers</sub></td>
-<td align="right"><b>827</b></td>
-<td align="right">820</td>
+<td align="right"><b>837</b></td>
+<td align="right">825</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -432,7 +432,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/amolood"><img src="https://avatars.githubusercontent.com/u/8304924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amolood"><b>ABDALRAHMAN MOLOOD</b></a><br><sub>&#64;amolood · 151 followers</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">147</td>
 <td align="right">11</td>
 <td align="right">0</td>

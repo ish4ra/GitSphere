@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>998</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.0M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>998</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.0M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BR.json">JSON</a>
 
 </div>
 
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/noghartt"><img src="https://avatars.githubusercontent.com/u/47952043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noghartt"><b>Guilherme</b></a><br><sub>&#64;noghartt · 465 followers</sub></td>
+<td><a href="https://github.com/noghartt"><img src="https://avatars.githubusercontent.com/u/47952043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noghartt"><b>Guilherme</b></a><br><sub>&#64;noghartt · 468 followers</sub></td>
 <td align="right"><b>2,200</b></td>
 <td align="right">2,182</td>
 <td align="right">8</td>
@@ -1429,11 +1429,11 @@
 | 577 | [Diego Antunes](https://github.com/drantunes) <sub>&#64;drantunes</sub> | **132** | 88 | 33 | 0 | 2 |
 | 578 | [Matheus Battisti - Hora de Codar](https://github.com/matheusbattisti) <sub>&#64;matheusbattisti</sub> | **132** | 82 | 4 | 0 | 4 |
 | 579 | [Thiago Lima](https://github.com/codethi) <sub>&#64;codethi</sub> | **131** | 122 | 0 | 0 | 0 |
-| 580 | [Renato Lucena](https://github.com/lucenarenato) <sub>&#64;lucenarenato</sub> | **131** | 91 | 7 | 0 | 0 |
-| 581 | [Glauco Todesco](https://github.com/glaucotodesco) <sub>&#64;glaucotodesco</sub> | **131** | 75 | 2 | 0 | 28 |
-| 582 | [Jose Donizetti](https://github.com/josedonizetti) <sub>&#64;josedonizetti</sub> | **130** | 36 | 33 | 60 | 1 |
-| 583 | [Danilo Filitto](https://github.com/dfilitto) <sub>&#64;dfilitto</sub> | **129** | 105 | 0 | 0 | 11 |
-| 584 | [Thiago](https://github.com/thiiagoms) <sub>&#64;thiiagoms</sub> | **129** | 75 | 27 | 6 | 0 |
+| 580 | [Glauco Todesco](https://github.com/glaucotodesco) <sub>&#64;glaucotodesco</sub> | **131** | 75 | 2 | 0 | 28 |
+| 581 | [Jose Donizetti](https://github.com/josedonizetti) <sub>&#64;josedonizetti</sub> | **130** | 36 | 33 | 60 | 1 |
+| 582 | [Danilo Filitto](https://github.com/dfilitto) <sub>&#64;dfilitto</sub> | **129** | 105 | 0 | 0 | 11 |
+| 583 | [Thiago](https://github.com/thiiagoms) <sub>&#64;thiiagoms</sub> | **129** | 75 | 27 | 6 | 0 |
+| 584 | [Renato Lucena](https://github.com/lucenarenato) <sub>&#64;lucenarenato</sub> | **128** | 89 | 7 | 0 | 0 |
 | 585 | [Júlia Ramos Guedes](https://github.com/juliaramosguedes) <sub>&#64;juliaramosguedes</sub> | **126** | 109 | 5 | 4 | 0 |
 | 586 | [Willian R Angelo](https://github.com/movibe) <sub>&#64;movibe</sub> | **126** | 100 | 18 | 0 | 0 |
 | 587 | [Lais Frigério](https://github.com/laisfrigerio) <sub>&#64;laisfrigerio</sub> | **126** | 95 | 25 | 0 | 0 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;423k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;424k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NP.json">JSON</a>
 
 </div>
 
@@ -179,6 +179,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/pawanpaudel93"><img src="https://avatars.githubusercontent.com/u/11836100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pawanpaudel93"><b>Pawan Paudel</b></a><br><sub>&#64;pawanpaudel93 · 141 followers</sub></td>
+<td align="right"><b>2,996</b></td>
+<td align="right">2,906</td>
+<td align="right">66</td>
+<td align="right">15</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/twlite"><img src="https://avatars.githubusercontent.com/u/46562212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twlite"><b>Twilight</b></a><br><sub>&#64;twlite · 367 followers</sub></td>
 <td align="right"><b>2,983</b></td>
 <td align="right">2,698</td>
@@ -187,22 +196,13 @@
 <td align="right">32</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/sushant-me"><img src="https://avatars.githubusercontent.com/u/215148952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sushant-me"><b>Sushant Poudel</b></a><br><sub>&#64;sushant-me · 15 followers</sub></td>
 <td align="right"><b>2,894</b></td>
 <td align="right">2,581</td>
 <td align="right">165</td>
 <td align="right">24</td>
 <td align="right">29</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/pawanpaudel93"><img src="https://avatars.githubusercontent.com/u/11836100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pawanpaudel93"><b>Pawan Paudel</b></a><br><sub>&#64;pawanpaudel93 · 141 followers</sub></td>
-<td align="right"><b>2,766</b></td>
-<td align="right">2,672</td>
-<td align="right">70</td>
-<td align="right">15</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -1071,12 +1071,12 @@
 | 235 | [Saurav Adhikari](https://github.com/n3rdkid) <sub>&#64;n3rdkid</sub> | **365** | 364 | 0 | 0 | 0 |
 | 236 | [Er. Prasiddha Khadka](https://github.com/PrasiddhaKhadka) <sub>&#64;PrasiddhaKhadka</sub> | **365** | 329 | 0 | 0 | 0 |
 | 237 | [Amit Pant](https://github.com/amitpant7) <sub>&#64;amitpant7</sub> | **363** | 358 | 1 | 0 | 0 |
-| 238 | [Ayush Bhattarai](https://github.com/aaxyat) <sub>&#64;aaxyat</sub> | **359** | 309 | 7 | 0 | 2 |
-| 239 | [Chasseur Agace(Ajay Dahal)](https://github.com/chasseuragace) <sub>&#64;chasseuragace</sub> | **355** | 329 | 1 | 0 | 2 |
-| 240 | [Pankaj Basnet](https://github.com/pankaj-basnet) <sub>&#64;pankaj-basnet</sub> | **355** | 281 | 34 | 0 | 4 |
-| 241 | [Amrit Ghimire](https://github.com/amritghimire) <sub>&#64;amritghimire</sub> | **352** | 192 | 81 | 64 | 7 |
-| 242 | [Gaurav Phuyal](https://github.com/phuyalgaurav) <sub>&#64;phuyalgaurav</sub> | **348** | 335 | 3 | 1 | 2 |
-| 243 | [Siddhant Bhattarai](https://github.com/siddhantbhattarai) <sub>&#64;siddhantbhattarai</sub> | **346** | 311 | 1 | 0 | 0 |
+| 238 | [Siddhant Bhattarai](https://github.com/siddhantbhattarai) <sub>&#64;siddhantbhattarai</sub> | **360** | 325 | 1 | 0 | 0 |
+| 239 | [Ayush Bhattarai](https://github.com/aaxyat) <sub>&#64;aaxyat</sub> | **359** | 309 | 7 | 0 | 2 |
+| 240 | [Chasseur Agace(Ajay Dahal)](https://github.com/chasseuragace) <sub>&#64;chasseuragace</sub> | **355** | 329 | 1 | 0 | 2 |
+| 241 | [Pankaj Basnet](https://github.com/pankaj-basnet) <sub>&#64;pankaj-basnet</sub> | **355** | 281 | 34 | 0 | 4 |
+| 242 | [Amrit Ghimire](https://github.com/amritghimire) <sub>&#64;amritghimire</sub> | **352** | 192 | 81 | 64 | 7 |
+| 243 | [Gaurav Phuyal](https://github.com/phuyalgaurav) <sub>&#64;phuyalgaurav</sub> | **348** | 335 | 3 | 1 | 2 |
 | 244 | [Anish Dangol](https://github.com/dangol-anish) <sub>&#64;dangol-anish</sub> | **345** | 327 | 1 | 0 | 0 |
 | 245 | [Mukunda Parajuli](https://github.com/mukundaparajuli) <sub>&#64;mukundaparajuli</sub> | **344** | 317 | 13 | 0 | 0 |
 | 246 | [Roshan Chaudhary](https://github.com/Roshanchau) <sub>&#64;Roshanchau</sub> | **344** | 281 | 50 | 2 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,363 of 2,443 discovered developers (1,080 awaiting measurement).
+- **Measured:** 1,363 of 2,453 discovered developers (1,090 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

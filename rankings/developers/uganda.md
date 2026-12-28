@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/rukundob451"><img src="https://avatars.githubusercontent.com/u/67878128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rukundob451"><b>Benjamin Rukundo</b></a><br><sub>&#64;rukundob451</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">109</td>
-<td><sub>Kampala, Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/Hussseinkizz"><img src="https://avatars.githubusercontent.com/u/59565430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hussseinkizz"><b>Hussein Kizz ★</b></a><br><sub>&#64;Hussseinkizz</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">197</td>
 <td><sub>Kampala Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/rukundob451"><img src="https://avatars.githubusercontent.com/u/67878128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rukundob451"><b>Benjamin Rukundo</b></a><br><sub>&#64;rukundob451</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">109</td>
+<td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Kampala | 437 | ████████ | #1 <a href="https://github.com/Arison99">&#64;Arison99</a> |
-| Kampala Uganda | 96 | █▊ | #45 <a href="https://github.com/Hussseinkizz">&#64;Hussseinkizz</a> |
+| Kampala Uganda | 96 | █▊ | #44 <a href="https://github.com/Hussseinkizz">&#64;Hussseinkizz</a> |
 | Kampala - Uganda | 18 | ▍ | #80 <a href="https://github.com/Ernestbent">&#64;Ernestbent</a> |
 | Kampala-Uganda | 17 | ▎ | #66 <a href="https://github.com/Debas-31">&#64;Debas-31</a> |
 | Mbarara | 11 | ▎ | #26 <a href="https://github.com/kimrichies">&#64;kimrichies</a> |

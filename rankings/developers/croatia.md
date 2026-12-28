@@ -479,24 +479,24 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/dottyboy"><img src="https://avatars.githubusercontent.com/u/15633926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottyboy"><b>Dottyboy</b></a><br><sub>&#64;dottyboy</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">33</td>
+<td><sub>Croatia</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/retro"><img src="https://avatars.githubusercontent.com/u/20320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/retro"><b>Mihael Konjević</b></a><br><sub>&#64;retro</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">109</td>
 <td><sub>Zagreb</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/mpetrunic"><img src="https://avatars.githubusercontent.com/u/8836210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mpetrunic"><b>Marin Petrunić</b></a><br><sub>&#64;mpetrunic</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">104</td>
 <td><sub>Zagreb, CRO</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/dottyboy"><img src="https://avatars.githubusercontent.com/u/15633926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottyboy"><b>Dottyboy</b></a><br><sub>&#64;dottyboy</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">33</td>
-<td><sub>Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>

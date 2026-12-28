@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/camerax-demo"><b>robertlevonyan/camerax-demo</b></a><br><sub>A sample camera app with CameraX API from Android Jetpack</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">97</td>
 <td>Kotlin</td>
 </tr>

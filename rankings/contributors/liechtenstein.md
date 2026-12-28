@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 287</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 105</sub> |
+| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 291</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 105</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
 
 </div>
 
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/anonymouslyanonymous1"><img src="https://avatars.githubusercontent.com/u/99310000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonymouslyanonymous1"><b>Anonymously Anonymous</b></a><br><sub>&#64;anonymouslyanonymous1 · 15 followers</sub></td>
+<td><a href="https://github.com/anonymouslyanonymous1"><img src="https://avatars.githubusercontent.com/u/99310000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonymouslyanonymous1"><b>Anonymously Anonymous</b></a><br><sub>&#64;anonymouslyanonymous1 · 14 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">32</td>
 <td align="right">1</td>
@@ -1001,8 +1001,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 287 of 287 discovered developers (0 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 287 of 291 discovered developers (4 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

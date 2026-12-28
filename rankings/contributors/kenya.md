@@ -117,9 +117,9 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/eodenyire"><img src="https://avatars.githubusercontent.com/u/61192633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eodenyire"><b>Emmanuel Odenyire</b></a><br><sub>&#64;eodenyire · 157 followers</sub></td>
-<td align="right"><b>4,315</b></td>
-<td align="right">4,073</td>
-<td align="right">119</td>
+<td align="right"><b>4,437</b></td>
+<td align="right">4,192</td>
+<td align="right">123</td>
 <td align="right">54</td>
 <td align="right">0</td>
 </tr>
@@ -1151,7 +1151,7 @@
 | 307 | [wawerusamuel](https://github.com/blackhammer2000) <sub>&#64;blackhammer2000</sub> | **239** | 143 | 6 | 0 | 1 |
 | 308 | [Mutai Mwiti](https://github.com/mutaimwiti) <sub>&#64;mutaimwiti</sub> | **239** | 120 | 85 | 0 | 12 |
 | 309 | [Sammy Mwangangi](https://github.com/sammymwangangi) <sub>&#64;sammymwangangi</sub> | **238** | 228 | 6 | 0 | 0 |
-| 310 | [joseph](https://github.com/josephbill) <sub>&#64;josephbill</sub> | **238** | 201 | 0 | 0 | 0 |
+| 310 | [joseph](https://github.com/josephbill) <sub>&#64;josephbill</sub> | **236** | 200 | 1 | 0 | 0 |
 | 311 | [heroManga48](https://github.com/koometrust) <sub>&#64;koometrust</sub> | **235** | 230 | 1 | 0 | 0 |
 | 312 | [Edwin](https://github.com/bytecod3) <sub>&#64;bytecod3</sub> | **235** | 209 | 3 | 0 | 10 |
 | 313 | [Brian Mumo](https://github.com/BrianMumo) <sub>&#64;BrianMumo</sub> | **234** | 222 | 0 | 0 | 0 |
@@ -1325,10 +1325,10 @@
 | 481 | [Paul webo](https://github.com/xi9d) <sub>&#64;xi9d</sub> | **121** | 78 | 6 | 1 | 4 |
 | 482 | [Tonny Bett](https://github.com/Bett-001) <sub>&#64;Bett-001</sub> | **121** | 69 | 1 | 0 | 1 |
 | 483 | [Kelvin Ng&#39;eno Ndumia](https://github.com/Ngenome) <sub>&#64;Ngenome</sub> | **120** | 102 | 0 | 0 | 0 |
-| 484 | [MUCHIRA JUNIOR](https://github.com/muchirajunior) <sub>&#64;muchirajunior</sub> | **119** | 109 | 0 | 0 | 1 |
-| 485 | [kwepo](https://github.com/Kelvin-Wepo) <sub>&#64;Kelvin-Wepo</sub> | **119** | 104 | 4 | 1 | 2 |
-| 486 | [Azhar Ahmed](https://github.com/AzharAhmed-bot) <sub>&#64;AzharAhmed-bot</sub> | **119** | 100 | 4 | 3 | 3 |
-| 487 | [Ramon Gitau](https://github.com/ramongitau) <sub>&#64;ramongitau</sub> | **119** | 23 | 2 | 0 | 1 |
+| 484 | [Ramon Gitau](https://github.com/ramongitau) <sub>&#64;ramongitau</sub> | **120** | 23 | 2 | 0 | 1 |
+| 485 | [MUCHIRA JUNIOR](https://github.com/muchirajunior) <sub>&#64;muchirajunior</sub> | **119** | 109 | 0 | 0 | 1 |
+| 486 | [kwepo](https://github.com/Kelvin-Wepo) <sub>&#64;Kelvin-Wepo</sub> | **119** | 104 | 4 | 1 | 2 |
+| 487 | [Azhar Ahmed](https://github.com/AzharAhmed-bot) <sub>&#64;AzharAhmed-bot</sub> | **119** | 100 | 4 | 3 | 3 |
 | 488 | [Ian Ramy](https://github.com/ianramy) <sub>&#64;ianramy</sub> | **118** | 115 | 0 | 0 | 0 |
 | 489 | [Jane Njeri Njuguna](https://github.com/janejeshen) <sub>&#64;janejeshen</sub> | **118** | 99 | 0 | 0 | 0 |
 | 490 | [Rodgers Gitau](https://github.com/rodgersgitau) <sub>&#64;rodgersgitau</sub> | **118** | 23 | 0 | 0 | 0 |

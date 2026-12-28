@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/anestisb"><img src="https://avatars.githubusercontent.com/u/428644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anestisb"><b>Anestis Bechtsoudis</b></a><br><sub>&#64;anestisb</sub></td>
-<td align="right"><b>373</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">24</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -820,9 +820,9 @@
 | 186 | [Roi Peker](https://github.com/roipeker) <sub>&#64;roipeker</sub> | **128** | 63 | <sub>Buenos Aires &amp; Athens, Greece</sub> |
 | 187 | [kava4](https://github.com/Kava4) <sub>&#64;Kava4</sub> | **127** | 12 | <sub>f = open(&#39;/Greece/Thessaloniki&#39;)</sub> |
 | 188 | [Grigoris&#95;Dimitroulakos](https://github.com/GDimitroulakos) <sub>&#64;GDimitroulakos</sub> | **127** | 11 | <sub>Tripoli, Arkadia, Greece</sub> |
-| 189 | [Theodore Tsirpanis](https://github.com/teo-tsirpanis) <sub>&#64;teo-tsirpanis</sub> | **125** | 162 | <sub>Greece</sub> |
-| 190 | [Alexander Papageorgiou](https://github.com/alex-ppg) <sub>&#64;alex-ppg</sub> | **125** | 47 | <sub>Athens, Greece</sub> |
-| 191 | [Andreas Loupasakis](https://github.com/alup) <sub>&#64;alup</sub> | **125** | 40 | <sub>Athens, Greece</sub> |
+| 189 | [Theodore Tsirpanis](https://github.com/teo-tsirpanis) <sub>&#64;teo-tsirpanis</sub> | **126** | 162 | <sub>Greece</sub> |
+| 190 | [Andreas Loupasakis](https://github.com/alup) <sub>&#64;alup</sub> | **126** | 40 | <sub>Athens, Greece</sub> |
+| 191 | [Alexander Papageorgiou](https://github.com/alex-ppg) <sub>&#64;alex-ppg</sub> | **125** | 47 | <sub>Athens, Greece</sub> |
 | 192 | [Salih Emin](https://github.com/cerebrux) <sub>&#64;cerebrux</sub> | **124** | 50 | <sub>Greece</sub> |
 | 193 | [Markos Gogoulos](https://github.com/mgogoulos) <sub>&#64;mgogoulos</sub> | **123** | 62 | <sub>Athens, Greece</sub> |
 | 194 | [George Delaportas (ViR4X)](https://github.com/g0d) <sub>&#64;g0d</sub> | **123** | 51 | <sub>Greece</sub> |

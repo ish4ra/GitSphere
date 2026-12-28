@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/ethanmorrot"><img src="https://avatars.githubusercontent.com/u/319941151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethanmorrot"><b>Ahmed</b></a><br><sub>&#64;ethanmorrot</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">2</td>
-<td><sub>Doha, Qatar</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/m2ncef"><img src="https://avatars.githubusercontent.com/u/98907255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m2ncef"><b>Moncef Guezzi</b></a><br><sub>&#64;m2ncef</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">7</td>
 <td><sub>Qatar</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/ethanmorrot"><img src="https://avatars.githubusercontent.com/u/319941151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethanmorrot"><b>Ahmed</b></a><br><sub>&#64;ethanmorrot</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">2</td>
+<td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/miguelgrinberg"><img src="https://avatars.githubusercontent.com/u/2715854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelgrinberg"><b>Miguel Grinberg</b></a><br><sub>&#64;miguelgrinberg</sub></td>
-<td align="right"><b>12,971</b></td>
+<td align="right"><b>12,972</b></td>
 <td align="right">206</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/lmammino"><img src="https://avatars.githubusercontent.com/u/205629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmammino"><b>Luciano Mammino</b></a><br><sub>&#64;lmammino</sub></td>
-<td align="right"><b>1,634</b></td>
+<td align="right"><b>1,635</b></td>
 <td align="right">359</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -841,10 +841,10 @@
 | 207 | [Ruben Bartelink](https://github.com/bartelink) <sub>&#64;bartelink</sub> | **163** | 84 | <sub>Dublin, Ireland</sub> |
 | 208 | [Brian Quinn](https://github.com/BDQ) <sub>&#64;BDQ</sub> | **163** | 79 | <sub>Dublin, Ireland</sub> |
 | 209 | [Lucas Rabelo](https://github.com/marreapato) <sub>&#64;marreapato</sub> | **163** | 65 | <sub>Ireland</sub> |
-| 210 | [GoldenSky](https://github.com/Gamr13) <sub>&#64;Gamr13</sub> | **163** | 30 | <sub>Ireland</sub> |
-| 211 | [Jim Duggan](https://github.com/JimDuggan) <sub>&#64;JimDuggan</sub> | **162** | 88 | <sub>Galway, Ireland.</sub> |
-| 212 | [Harry van Haaren](https://github.com/harryhaaren) <sub>&#64;harryhaaren</sub> | **162** | 59 | <sub>Ireland</sub> |
-| 213 | [cybercoder](https://github.com/Barqawiz) <sub>&#64;Barqawiz</sub> | **162** | 51 | <sub>Dublin</sub> |
+| 210 | [cybercoder](https://github.com/Barqawiz) <sub>&#64;Barqawiz</sub> | **163** | 51 | <sub>Dublin</sub> |
+| 211 | [GoldenSky](https://github.com/Gamr13) <sub>&#64;Gamr13</sub> | **163** | 30 | <sub>Ireland</sub> |
+| 212 | [Jim Duggan](https://github.com/JimDuggan) <sub>&#64;JimDuggan</sub> | **162** | 88 | <sub>Galway, Ireland.</sub> |
+| 213 | [Harry van Haaren](https://github.com/harryhaaren) <sub>&#64;harryhaaren</sub> | **162** | 59 | <sub>Ireland</sub> |
 | 214 | [Christian Ledermann](https://github.com/cleder) <sub>&#64;cleder</sub> | **161** | 73 | <sub>Tuam, Ireland</sub> |
 | 215 | [Andrew Pruski](https://github.com/dbafromthecold) <sub>&#64;dbafromthecold</sub> | **161** | 53 | <sub>Ireland</sub> |
 | 216 | [Chris Manson](https://github.com/mansona) <sub>&#64;mansona</sub> | **160** | 338 | <sub>Wicklow, Ireland</sub> |

@@ -444,16 +444,16 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelpatro"><b>Samuel</b></a><br><sub>&#64;samuelpatro</sub></td>
+<td><a href="https://github.com/jsarenik"><img src="https://avatars.githubusercontent.com/u/244565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsarenik"><b>Ján Sáreník</b></a><br><sub>&#64;jsarenik</sub></td>
 <td align="right"><b>125</b></td>
-<td align="right">67</td>
+<td align="right">152</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/jsarenik"><img src="https://avatars.githubusercontent.com/u/244565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsarenik"><b>Ján Sáreník</b></a><br><sub>&#64;jsarenik</sub></td>
+<td><a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelpatro"><b>Samuel</b></a><br><sub>&#64;samuelpatro</sub></td>
 <td align="right"><b>124</b></td>
-<td align="right">152</td>
+<td align="right">68</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>

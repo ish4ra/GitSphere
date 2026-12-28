@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.4M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.4M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PH.json">JSON</a>
 
 </div>
 
@@ -1043,15 +1043,15 @@
 | 207 | [Arjay Angeles](https://github.com/yajra) <sub>&#64;yajra</sub> | **719** | 540 | 58 | 107 | 0 |
 | 208 | [Danilo Casim Jr.](https://github.com/danilocasim) <sub>&#64;danilocasim</sub> | **717** | 643 | 20 | 0 | 2 |
 | 209 | [Earvin](https://github.com/earvingemenez) <sub>&#64;earvingemenez</sub> | **717** | 307 | 391 | 0 | 17 |
-| 210 | [John Andrei Tacujan](https://github.com/DreiDev04) <sub>&#64;DreiDev04</sub> | **702** | 479 | 202 | 0 | 16 |
-| 211 | [Will Santos](https://github.com/ahzzano) <sub>&#64;ahzzano</sub> | **697** | 596 | 29 | 1 | 47 |
-| 212 | [Prince Carlo Juguilon](https://github.com/princejoogie) <sub>&#64;princejoogie</sub> | **694** | 648 | 26 | 0 | 1 |
-| 213 | [Jed Lordy Legaspo](https://github.com/llegaspo) <sub>&#64;llegaspo</sub> | **688** | 485 | 68 | 34 | 44 |
-| 214 | [Jasper Gabriel](https://github.com/jdg2896) <sub>&#64;jdg2896</sub> | **686** | 481 | 117 | 1 | 75 |
-| 215 | [Cerino Ligutom III](https://github.com/cerinoligutom) <sub>&#64;cerinoligutom</sub> | **685** | 224 | 228 | 0 | 232 |
-| 216 | [Francis Eugene Casibu](https://github.com/fcasibu) <sub>&#64;fcasibu</sub> | **684** | 522 | 78 | 62 | 0 |
-| 217 | [Zherish Galvin Mayordo](https://github.com/zhrssh) <sub>&#64;zhrssh</sub> | **684** | 506 | 61 | 1 | 94 |
-| 218 | [Kier Borromeo](https://github.com/srph) <sub>&#64;srph</sub> | **682** | 671 | 2 | 2 | 2 |
+| 210 | [Kier Borromeo](https://github.com/srph) <sub>&#64;srph</sub> | **712** | 701 | 2 | 2 | 2 |
+| 211 | [John Andrei Tacujan](https://github.com/DreiDev04) <sub>&#64;DreiDev04</sub> | **702** | 479 | 202 | 0 | 16 |
+| 212 | [Will Santos](https://github.com/ahzzano) <sub>&#64;ahzzano</sub> | **697** | 596 | 29 | 1 | 47 |
+| 213 | [Prince Carlo Juguilon](https://github.com/princejoogie) <sub>&#64;princejoogie</sub> | **694** | 648 | 26 | 0 | 1 |
+| 214 | [Jed Lordy Legaspo](https://github.com/llegaspo) <sub>&#64;llegaspo</sub> | **688** | 485 | 68 | 34 | 44 |
+| 215 | [Jasper Gabriel](https://github.com/jdg2896) <sub>&#64;jdg2896</sub> | **686** | 481 | 117 | 1 | 75 |
+| 216 | [Cerino Ligutom III](https://github.com/cerinoligutom) <sub>&#64;cerinoligutom</sub> | **685** | 224 | 228 | 0 | 232 |
+| 217 | [Francis Eugene Casibu](https://github.com/fcasibu) <sub>&#64;fcasibu</sub> | **684** | 522 | 78 | 62 | 0 |
+| 218 | [Zherish Galvin Mayordo](https://github.com/zhrssh) <sub>&#64;zhrssh</sub> | **684** | 506 | 61 | 1 | 94 |
 | 219 | [Neiell Care L. Paradiang](https://github.com/koneb71) <sub>&#64;koneb71</sub> | **682** | 633 | 34 | 1 | 0 |
 | 220 | [John Kennedy Haringa Peña](https://github.com/GDjkhp) <sub>&#64;GDjkhp</sub> | **680** | 615 | 39 | 0 | 5 |
 | 221 | [je&#95;888](https://github.com/jeryldev) <sub>&#64;jeryldev</sub> | **678** | 654 | 12 | 0 | 0 |
@@ -1560,8 +1560,8 @@
 | 708 | [Ruel Nopal](https://github.com/raketbizdev) <sub>&#64;raketbizdev</sub> | **88** | 80 | 0 | 0 | 0 |
 | 709 | [Alexander R Torrijos](https://github.com/stormwild) <sub>&#64;stormwild</sub> | **88** | 6 | 3 | 0 | 1 |
 | 710 | [sethonne](https://github.com/sethonne) <sub>&#64;sethonne</sub> | **87** | 65 | 3 | 17 | 0 |
-| 711 | [Peter Pardo](https://github.com/peterpardo) <sub>&#64;peterpardo</sub> | **85** | 83 | 0 | 0 | 0 |
-| 712 | [David Yu](https://github.com/dyu) <sub>&#64;dyu</sub> | **85** | 28 | 0 | 0 | 0 |
+| 711 | [David Yu](https://github.com/dyu) <sub>&#64;dyu</sub> | **87** | 28 | 0 | 0 | 0 |
+| 712 | [Peter Pardo](https://github.com/peterpardo) <sub>&#64;peterpardo</sub> | **85** | 83 | 0 | 0 | 0 |
 | 713 | [Kian Gabriel Arambulo](https://github.com/iuse4rchbtw) <sub>&#64;iuse4rchbtw</sub> | **84** | 77 | 0 | 0 | 3 |
 | 714 | [Mark Edzel Potane](https://github.com/mpotane) <sub>&#64;mpotane</sub> | **84** | 73 | 5 | 0 | 1 |
 | 715 | [egubi](https://github.com/egubi) <sub>&#64;egubi</sub> | **84** | 71 | 0 | 0 | 1 |

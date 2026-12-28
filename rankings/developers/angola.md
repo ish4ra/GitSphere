@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/NzolaKiampava"><img src="https://avatars.githubusercontent.com/u/81561091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NzolaKiampava"><b>Nzola Kiampava</b></a><br><sub>&#64;NzolaKiampava</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">118</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Antonio-Gabriel"><img src="https://avatars.githubusercontent.com/u/69061087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Gabriel"><b>Antonio Gabriel</b></a><br><sub>&#64;Antonio-Gabriel</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">173</td>
 <td><sub>Luanda-Angola</sub></td>
 </tr>

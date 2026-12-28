@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 382</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 144</sub> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 389</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 144</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
 
 </div>
 
@@ -951,7 +951,7 @@
 | 115 | [bastien-weezago](https://github.com/bastien-weezago) <sub>&#64;bastien-weezago</sub> | **1** | 0 | 0 | 0 | 0 |
 | 116 | [Bumer](https://github.com/Bumer-12) <sub>&#64;Bumer-12</sub> | **1** | 0 | 0 | 0 | 0 |
 | 117 | [Mica&#95;L](https://github.com/iDboxMc) <sub>&#64;iDboxMc</sub> | **1** | 0 | 0 | 0 | 0 |
-| 118 | [idontfeelsafe](https://github.com/idontfeelsafe) <sub>&#64;idontfeelsafe</sub> | **1** | 0 | 0 | 0 | 0 |
+| 118 | [dom](https://github.com/idontfeelsafe) <sub>&#64;idontfeelsafe</sub> | **1** | 0 | 0 | 0 | 0 |
 | 119 | [impact2014MC](https://github.com/impact2014MC) <sub>&#64;impact2014MC</sub> | **1** | 0 | 0 | 0 | 0 |
 | 120 | [IT Monaco](https://github.com/itmonaco98-dot) <sub>&#64;itmonaco98-dot</sub> | **1** | 0 | 0 | 0 | 0 |
 | 121 | [Jeremiah Allchin](https://github.com/JeremiahAllchin) <sub>&#64;JeremiahAllchin</sub> | **1** | 0 | 0 | 0 | 0 |
@@ -1039,8 +1039,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 382 of 382 discovered developers (0 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 382 of 389 discovered developers (7 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

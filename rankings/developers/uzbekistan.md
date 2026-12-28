@@ -668,23 +668,23 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/elmurod5676"><img src="https://avatars.githubusercontent.com/u/139940319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmurod5676"><b>Elmurod</b></a><br><sub>&#64;elmurod5676</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">19</td>
-<td><sub>Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/ramziddinolimov"><img src="https://avatars.githubusercontent.com/u/77951829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramziddinolimov"><b>Ramziddin Olimov</b></a><br><sub>&#64;ramziddinolimov</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">67</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
+<td align="right">94</td>
+<td><a href="https://github.com/elmurod5676"><img src="https://avatars.githubusercontent.com/u/139940319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmurod5676"><b>Elmurod</b></a><br><sub>&#64;elmurod5676</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">19</td>
+<td><sub>Uzbekistan</sub></td>
+</tr>
+<tr>
 <td align="right">95</td>
 <td><a href="https://github.com/AHEKOT"><img src="https://avatars.githubusercontent.com/u/119136212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHEKOT"><b>MiuProject</b></a><br><sub>&#64;AHEKOT</sub></td>
 <td align="right"><b>123</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>

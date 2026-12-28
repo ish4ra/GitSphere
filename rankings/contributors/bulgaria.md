@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/bbatsov"><img src="https://avatars.githubusercontent.com/u/103882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbatsov"><b>Bozhidar Batsov</b></a><br><sub>&#64;bbatsov · 4,832 followers</sub></td>
+<td><a href="https://github.com/bbatsov"><img src="https://avatars.githubusercontent.com/u/103882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbatsov"><b>Bozhidar Batsov</b></a><br><sub>&#64;bbatsov · 4,833 followers</sub></td>
 <td align="right"><b>9,881</b></td>
 <td align="right">7,005</td>
 <td align="right">2,462</td>
@@ -1256,8 +1256,8 @@
 | 412 | [Georgi Mitrev](https://github.com/gmitrev) <sub>&#64;gmitrev</sub> | **184** | 183 | 0 | 0 | 0 |
 | 413 | [Mariyan Dimitrov](https://github.com/merkata) <sub>&#64;merkata</sub> | **184** | 175 | 2 | 0 | 0 |
 | 414 | [Ognyan Genev](https://github.com/ogenev) <sub>&#64;ogenev</sub> | **184** | 171 | 5 | 0 | 1 |
-| 415 | [Trifon Trifonov](https://github.com/triffon) <sub>&#64;triffon</sub> | **184** | 158 | 1 | 0 | 14 |
-| 416 | [Raya Petkova](https://github.com/rayapetkova) <sub>&#64;rayapetkova</sub> | **181** | 172 | 0 | 3 | 1 |
+| 415 | [Raya Petkova](https://github.com/rayapetkova) <sub>&#64;rayapetkova</sub> | **181** | 172 | 0 | 3 | 1 |
+| 416 | [Trifon Trifonov](https://github.com/triffon) <sub>&#64;triffon</sub> | **181** | 155 | 1 | 0 | 14 |
 | 417 | [Anton Petrov](https://github.com/antonpetrovmain) <sub>&#64;antonpetrovmain</sub> | **181** | 150 | 0 | 0 | 0 |
 | 418 | [Berran Remzi](https://github.com/BerranRemzi) <sub>&#64;BerranRemzi</sub> | **180** | 144 | 13 | 1 | 0 |
 | 419 | [Serge Vinterman](https://github.com/vinter-man) <sub>&#64;vinter-man</sub> | **179** | 170 | 1 | 0 | 0 |

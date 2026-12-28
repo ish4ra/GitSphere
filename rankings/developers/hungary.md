@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/oroszgy"><img src="https://avatars.githubusercontent.com/u/145334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oroszgy"><b>György Orosz</b></a><br><sub>&#64;oroszgy</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">144</td>
+<td><sub>Budapest, Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/arsekil"><img src="https://avatars.githubusercontent.com/u/20362038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsekil"><b>Ciocan Paul Andrei</b></a><br><sub>&#64;arsekil</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">53</td>
 <td><sub>Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/oroszgy"><img src="https://avatars.githubusercontent.com/u/145334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oroszgy"><b>György Orosz</b></a><br><sub>&#64;oroszgy</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">144</td>
-<td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -742,7 +742,7 @@
 | 108 | [Lajos Papp](https://github.com/lalyos) <sub>&#64;lalyos</sub> | **122** | 510 | <sub>Budapest</sub> |
 | 109 | [András Polgár](https://github.com/azazdeaz) <sub>&#64;azazdeaz</sub> | **122** | 101 | <sub>Budapest, Hungary</sub> |
 | 110 | [Attila Bagossy](https://github.com/battila7) <sub>&#64;battila7</sub> | **120** | 79 | <sub>Hungary</sub> |
-| 111 | [Timur Kristóf](https://github.com/Venemo) <sub>&#64;Venemo</sub> | **119** | 26 | <sub>Budapest, Hungary</sub> |
+| 111 | [Timur Kristóf](https://github.com/Venemo) <sub>&#64;Venemo</sub> | **120** | 26 | <sub>Budapest, Hungary</sub> |
 | 112 | [Laszlo Fogas](https://github.com/laszlocph) <sub>&#64;laszlocph</sub> | **118** | 108 | <sub>Budapest</sub> |
 | 113 | [Szujó János](https://github.com/Szujo-Janos) <sub>&#64;Szujo-Janos</sub> | **118** | 16 | <sub>Hungary</sub> |
 | 114 | [Raffy E.](https://github.com/Raffy27) <sub>&#64;Raffy27</sub> | **117** | 20 | <sub>Hungary</sub> |

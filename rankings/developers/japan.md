@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>41,478</b></td>
+<td align="right"><b>41,479</b></td>
 <td align="right">392</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
@@ -916,8 +916,8 @@
 | 274 | [JF Bastien](https://github.com/jfbastien) <sub>&#64;jfbastien</sub> | **626** | 71 | <sub>Tokyo, Japan</sub> |
 | 275 | [Yusuke Yamamoto](https://github.com/yusuke) <sub>&#64;yusuke</sub> | **625** | 174 | <sub>Tokyo, Japan</sub> |
 | 276 | [Soichiro Kashima](https://github.com/ksoichiro) <sub>&#64;ksoichiro</sub> | **625** | 114 | <sub>Japan</sub> |
-| 277 | [Shohei Ueda](https://github.com/peaceiris) <sub>&#64;peaceiris</sub> | **622** | 262 | <sub>Japan</sub> |
-| 278 | [Jamie Birch](https://github.com/shirakaba) <sub>&#64;shirakaba</sub> | **622** | 211 | <sub>Tokyo, Japan</sub> |
+| 277 | [Jamie Birch](https://github.com/shirakaba) <sub>&#64;shirakaba</sub> | **623** | 211 | <sub>Tokyo, Japan</sub> |
+| 278 | [Shohei Ueda](https://github.com/peaceiris) <sub>&#64;peaceiris</sub> | **622** | 262 | <sub>Japan</sub> |
 | 279 | [Daito Manabe](https://github.com/daitomanabe) <sub>&#64;daitomanabe</sub> | **620** | 429 | <sub>Tokyo</sub> |
 | 280 | [Renaud Rohlinger](https://github.com/RenaudRohlinger) <sub>&#64;RenaudRohlinger</sub> | **620** | 47 | <sub>Japan</sub> |
 | 281 | [Takumi](https://github.com/Heaven-TS) <sub>&#64;Heaven-TS</sub> | **618** | 10 | <sub>Osaka, Japan</sub> |
@@ -1091,8 +1091,8 @@
 | 449 | [ふぁ](https://github.com/fa0311) <sub>&#64;fa0311</sub> | **424** | 325 | <sub>Kanagawa-ken, Japan</sub> |
 | 450 | [Atsushi Eno](https://github.com/atsushieno) <sub>&#64;atsushieno</sub> | **424** | 304 | <sub>Tokyo</sub> |
 | 451 | [John Mettraux](https://github.com/jmettraux) <sub>&#64;jmettraux</sub> | **423** | 244 | <sub>Hiroshima</sub> |
-| 452 | [剧毒的KCN](https://github.com/JDDKCN) <sub>&#64;JDDKCN</sub> | **422** | 31 | <sub>Tokyo</sub> |
-| 453 | [Tyler](https://github.com/dshukertjr) <sub>&#64;dshukertjr</sub> | **421** | 160 | <sub>Tokyo</sub> |
+| 452 | [Tyler](https://github.com/dshukertjr) <sub>&#64;dshukertjr</sub> | **422** | 160 | <sub>Tokyo</sub> |
+| 453 | [剧毒的KCN](https://github.com/JDDKCN) <sub>&#64;JDDKCN</sub> | **422** | 31 | <sub>Tokyo</sub> |
 | 454 | [Yuki Toyoda](https://github.com/yuk1ty) <sub>&#64;yuk1ty</sub> | **421** | 156 | <sub>Tokyo, Japan</sub> |
 | 455 | [Shohei Yokoyama](https://github.com/shoheiyokoyama) <sub>&#64;shoheiyokoyama</sub> | **421** | 87 | <sub>Japan</sub> |
 | 456 | [Isra Ferrer Camacho](https://github.com/rallat) <sub>&#64;rallat</sub> | **420** | 92 | <sub>Tokyo</sub> |

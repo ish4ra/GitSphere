@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Interested-Deving-1896"><img src="https://avatars.githubusercontent.com/u/202036334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Interested-Deving-1896"><b>Interested Deving</b></a><br><sub>&#64;Interested-Deving-1896 · 155 followers</sub></td>
-<td align="right"><b>151,285</b></td>
-<td align="right">147,866</td>
-<td align="right">2,655</td>
-<td align="right">22</td>
-<td align="right">639</td>
+<td align="right"><b>152,181</b></td>
+<td align="right">148,310</td>
+<td align="right">3,026</td>
+<td align="right">24</td>
+<td align="right">717</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Bobliuuu"><img src="https://avatars.githubusercontent.com/u/54565411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bobliuuu"><b>Jerry Zhu</b></a><br><sub>&#64;Bobliuuu · 129 followers</sub></td>
+<td><a href="https://github.com/Bobliuuu"><img src="https://avatars.githubusercontent.com/u/54565411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bobliuuu"><b>Jerry Zhu</b></a><br><sub>&#64;Bobliuuu · 128 followers</sub></td>
 <td align="right"><b>9,060</b></td>
 <td align="right">8,268</td>
 <td align="right">493</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/richardsondx"><img src="https://avatars.githubusercontent.com/u/812376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richardsondx"><b>Richardson Dackam</b></a><br><sub>&#64;richardsondx · 129 followers</sub></td>
+<td><a href="https://github.com/richardsondx"><img src="https://avatars.githubusercontent.com/u/812376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richardsondx"><b>Richardson Dackam</b></a><br><sub>&#64;richardsondx · 130 followers</sub></td>
 <td align="right"><b>4,302</b></td>
 <td align="right">4,033</td>
 <td align="right">125</td>
@@ -1551,19 +1551,19 @@
 | 699 | [Sadegh Hayeri](https://github.com/SadeghHayeri) <sub>&#64;SadeghHayeri</sub> | **146** | 93 | 23 | 0 | 4 |
 | 700 | [Jacob Paris](https://github.com/jacobparis) <sub>&#64;jacobparis</sub> | **145** | 90 | 31 | 0 | 1 |
 | 701 | [Justin Collins](https://github.com/presidentbeef) <sub>&#64;presidentbeef</sub> | **144** | 111 | 23 | 4 | 0 |
-| 702 | [Amin Roosta](https://github.com/aminroosta) <sub>&#64;aminroosta</sub> | **140** | 120 | 0 | 0 | 1 |
-| 703 | [Bibek Shrestha](https://github.com/bibstha) <sub>&#64;bibstha</sub> | **139** | 118 | 6 | 0 | 0 |
-| 704 | [Tomasz Dysinski](https://github.com/bunnybones1) <sub>&#64;bunnybones1</sub> | **139** | 113 | 16 | 1 | 1 |
-| 705 | [Paul Bovbel](https://github.com/paulbovbel) <sub>&#64;paulbovbel</sub> | **138** | 99 | 13 | 6 | 3 |
-| 706 | [Tom Wenzheng Tang](https://github.com/Xmader) <sub>&#64;Xmader</sub> | **135** | 126 | 3 | 4 | 1 |
-| 707 | [Khaja Minhajuddin](https://github.com/minhajuddin) <sub>&#64;minhajuddin</sub> | **135** | 106 | 6 | 6 | 2 |
-| 708 | [Julia Naomi](https://github.com/naomijub) <sub>&#64;naomijub</sub> | **134** | 66 | 42 | 8 | 4 |
-| 709 | [Eric](https://github.com/MKme) <sub>&#64;MKme</sub> | **133** | 123 | 2 | 0 | 0 |
-| 710 | [Dave Vasilevsky](https://github.com/vasi) <sub>&#64;vasi</sub> | **133** | 96 | 14 | 1 | 6 |
-| 711 | [Omer Quadri](https://github.com/Quadrified) <sub>&#64;Quadrified</sub> | **131** | 93 | 32 | 0 | 0 |
-| 712 | [Jesus Federico](https://github.com/jfederico) <sub>&#64;jfederico</sub> | **131** | 72 | 35 | 2 | 12 |
-| 713 | [Tilo Mitra](https://github.com/tilomitra) <sub>&#64;tilomitra</sub> | **128** | 102 | 23 | 0 | 0 |
-| 714 | [Val Neekman](https://github.com/un33k) <sub>&#64;un33k</sub> | **128** | 72 | 43 | 0 | 2 |
+| 702 | [Val Neekman](https://github.com/un33k) <sub>&#64;un33k</sub> | **142** | 81 | 47 | 0 | 3 |
+| 703 | [Amin Roosta](https://github.com/aminroosta) <sub>&#64;aminroosta</sub> | **140** | 120 | 0 | 0 | 1 |
+| 704 | [Bibek Shrestha](https://github.com/bibstha) <sub>&#64;bibstha</sub> | **139** | 118 | 6 | 0 | 0 |
+| 705 | [Tomasz Dysinski](https://github.com/bunnybones1) <sub>&#64;bunnybones1</sub> | **139** | 113 | 16 | 1 | 1 |
+| 706 | [Paul Bovbel](https://github.com/paulbovbel) <sub>&#64;paulbovbel</sub> | **138** | 99 | 13 | 6 | 3 |
+| 707 | [Tom Wenzheng Tang](https://github.com/Xmader) <sub>&#64;Xmader</sub> | **135** | 126 | 3 | 4 | 1 |
+| 708 | [Khaja Minhajuddin](https://github.com/minhajuddin) <sub>&#64;minhajuddin</sub> | **135** | 106 | 6 | 6 | 2 |
+| 709 | [Julia Naomi](https://github.com/naomijub) <sub>&#64;naomijub</sub> | **134** | 66 | 42 | 8 | 4 |
+| 710 | [Eric](https://github.com/MKme) <sub>&#64;MKme</sub> | **133** | 123 | 2 | 0 | 0 |
+| 711 | [Dave Vasilevsky](https://github.com/vasi) <sub>&#64;vasi</sub> | **133** | 96 | 14 | 1 | 6 |
+| 712 | [Omer Quadri](https://github.com/Quadrified) <sub>&#64;Quadrified</sub> | **131** | 93 | 32 | 0 | 0 |
+| 713 | [Jesus Federico](https://github.com/jfederico) <sub>&#64;jfederico</sub> | **131** | 72 | 35 | 2 | 12 |
+| 714 | [Tilo Mitra](https://github.com/tilomitra) <sub>&#64;tilomitra</sub> | **128** | 102 | 23 | 0 | 0 |
 | 715 | [Alex Chan](https://github.com/alexanderchan) <sub>&#64;alexanderchan</sub> | **127** | 110 | 9 | 2 | 0 |
 | 716 | [Frederic Charette](https://github.com/fed135) <sub>&#64;fed135</sub> | **127** | 70 | 21 | 0 | 34 |
 | 717 | [Ali Faraji](https://github.com/alifa98) <sub>&#64;alifa98</sub> | **126** | 114 | 2 | 5 | 0 |
@@ -1876,8 +1876,8 @@
 | 6 | [Dj](https://github.com/DjDeveloperr) <sub>&#64;DjDeveloperr</sub> | **3,417** | #16 |
 | 7 | [Ilia Alshanetsky](https://github.com/iliaal) <sub>&#64;iliaal</sub> | **3,173** | #28 |
 | 8 | [Rudi Grinberg](https://github.com/rgrinberg) <sub>&#64;rgrinberg</sub> | **3,079** | #48 |
-| 9 | [Delano](https://github.com/delano) <sub>&#64;delano</sub> | **2,766** | #14 |
-| 10 | [Bartek Kus](https://github.com/bartekus) <sub>&#64;bartekus</sub> | **2,703** | #39 |
+| 9 | [Interested Deving](https://github.com/Interested-Deving-1896) <sub>&#64;Interested-Deving-1896</sub> | **3,026** | #2 |
+| 10 | [Delano](https://github.com/delano) <sub>&#64;delano</sub> | **2,766** | #14 |
 
 </details>
 

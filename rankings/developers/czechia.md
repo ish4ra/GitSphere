@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Borda"><img src="https://avatars.githubusercontent.com/u/6035284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Borda"><b>Jirka Borovec</b></a><br><sub>&#64;Borda</sub></td>
-<td align="right"><b>4,106</b></td>
+<td align="right"><b>4,109</b></td>
 <td align="right">140</td>
 <td><sub>Prague</sub></td>
 </tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/nohwnd"><img src="https://avatars.githubusercontent.com/u/5735905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nohwnd"><b>Jakub Jareš</b></a><br><sub>&#64;nohwnd</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">247</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
@@ -808,7 +808,7 @@
 | 174 | [Daniel Alder (formerly Hnyk)](https://github.com/hnykda) <sub>&#64;hnykda</sub> | **182** | 81 | <sub>Czech Republic</sub> |
 | 175 | [Petr Gotthard](https://github.com/gotthardp) <sub>&#64;gotthardp</sub> | **181** | 53 | <sub>Brno, Czech Republic</sub> |
 | 176 | [EvgenyLukyanenko](https://github.com/EvgenyLukyanenko) <sub>&#64;EvgenyLukyanenko</sub> | **181** | 29 | <sub>Boreal Kingdom, Czech Republic</sub> |
-| 177 | [Jaromir Hamala](https://github.com/jerrinot) <sub>&#64;jerrinot</sub> | **180** | 235 | <sub>Brno, Czechia</sub> |
+| 177 | [Jaromir Hamala](https://github.com/jerrinot) <sub>&#64;jerrinot</sub> | **180** | 236 | <sub>Brno, Czechia</sub> |
 | 178 | [sepezho](https://github.com/sepezho) <sub>&#64;sepezho</sub> | **180** | 76 | <sub>Czech Republic</sub> |
 | 179 | [Václav Vančura](https://github.com/vancura) <sub>&#64;vancura</sub> | **179** | 35 | <sub>Prague</sub> |
 | 180 | [Steve](https://github.com/salutesh) <sub>&#64;salutesh</sub> | **179** | 17 | <sub>Prague</sub> |
@@ -926,7 +926,7 @@
 | 284 | [Alexander Sosedkin](https://github.com/t184256) <sub>&#64;t184256</sub> | **126** | 146 | <sub>Brno, Czech Republic</sub> |
 | 285 | [VixikHD](https://github.com/GamakCZ) <sub>&#64;GamakCZ</sub> | **126** | 19 | <sub>Czech Republic</sub> |
 | 286 | [Martin Hub](https://github.com/hubmartin) <sub>&#64;hubmartin</sub> | **124** | 100 | <sub>Zlin, Czech Republic</sub> |
-| 287 | [Görkem Hacıoğlu](https://github.com/gorkemhacioglu) <sub>&#64;gorkemhacioglu</sub> | **124** | 27 | <sub>Prague</sub> |
+| 287 | [Görkem Hacıoğlu](https://github.com/gorkemhacioglu) <sub>&#64;gorkemhacioglu</sub> | **124** | 28 | <sub>Prague</sub> |
 | 288 | [Pavel &#39;Strajk&#39; Dolecek](https://github.com/Strajk) <sub>&#64;Strajk</sub> | **123** | 108 | <sub>Brno, Czech Republc</sub> |
 | 289 | [Jan Jones](https://github.com/jjonescz) <sub>&#64;jjonescz</sub> | **123** | 85 | <sub>Prague, Czech Republic</sub> |
 | 290 | [Jonáš Kulhánek](https://github.com/jkulhanek) <sub>&#64;jkulhanek</sub> | **123** | 80 | <sub>Prague</sub> |

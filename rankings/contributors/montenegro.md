@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>656</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;156k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>656</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;156k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
 
 </div>
 
@@ -1076,14 +1076,14 @@
 | 240 | [Radovan](https://github.com/4lucard1) <sub>&#64;4lucard1</sub> | **47** | 40 | 0 | 0 | 0 |
 | 241 | [Ivan](https://github.com/ivannikcevicc) <sub>&#64;ivannikcevicc</sub> | **47** | 35 | 1 | 1 | 0 |
 | 242 | [Ruslan](https://github.com/TLSGROUP) <sub>&#64;TLSGROUP</sub> | **47** | 35 | 1 | 0 | 0 |
-| 243 | [Maksim Dubinin](https://github.com/dubininme) <sub>&#64;dubininme</sub> | **46** | 40 | 1 | 0 | 0 |
-| 244 | [Ksenia Safronova](https://github.com/KseniaSafronova5) <sub>&#64;KseniaSafronova5</sub> | **46** | 39 | 0 | 0 | 0 |
-| 245 | [Semyon Tatarinov](https://github.com/stSanta) <sub>&#64;stSanta</sub> | **46** | 33 | 0 | 0 | 0 |
-| 246 | [Yury Egorenkov](https://github.com/yury-egorenkov) <sub>&#64;yury-egorenkov</sub> | **45** | 40 | 0 | 0 | 0 |
-| 247 | [Petar Vujović](https://github.com/petarvujovic98) <sub>&#64;petarvujovic98</sub> | **45** | 20 | 20 | 5 | 0 |
-| 248 | [Vladan](https://github.com/myNameIsVladan) <sub>&#64;myNameIsVladan</sub> | **44** | 40 | 0 | 0 | 0 |
-| 249 | [Filip Golovic](https://github.com/FiGo123) <sub>&#64;FiGo123</sub> | **43** | 42 | 0 | 0 | 0 |
-| 250 | [Ivan](https://github.com/janisivanoov) <sub>&#64;janisivanoov</sub> | **43** | 40 | 0 | 0 | 0 |
+| 243 | [Ivan](https://github.com/janisivanoov) <sub>&#64;janisivanoov</sub> | **46** | 43 | 0 | 0 | 0 |
+| 244 | [Maksim Dubinin](https://github.com/dubininme) <sub>&#64;dubininme</sub> | **46** | 40 | 1 | 0 | 0 |
+| 245 | [Ksenia Safronova](https://github.com/KseniaSafronova5) <sub>&#64;KseniaSafronova5</sub> | **46** | 39 | 0 | 0 | 0 |
+| 246 | [Semyon Tatarinov](https://github.com/stSanta) <sub>&#64;stSanta</sub> | **46** | 33 | 0 | 0 | 0 |
+| 247 | [Yury Egorenkov](https://github.com/yury-egorenkov) <sub>&#64;yury-egorenkov</sub> | **45** | 40 | 0 | 0 | 0 |
+| 248 | [Petar Vujović](https://github.com/petarvujovic98) <sub>&#64;petarvujovic98</sub> | **45** | 20 | 20 | 5 | 0 |
+| 249 | [Vladan](https://github.com/myNameIsVladan) <sub>&#64;myNameIsVladan</sub> | **44** | 40 | 0 | 0 | 0 |
+| 250 | [Filip Golovic](https://github.com/FiGo123) <sub>&#64;FiGo123</sub> | **43** | 42 | 0 | 0 | 0 |
 
 </details>
 

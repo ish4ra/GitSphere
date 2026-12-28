@@ -851,7 +851,7 @@
 | 217 | [bogia](https://github.com/vothien001) <sub>&#64;vothien001</sub> | **187** | 3 | <sub>Vietnam</sub> |
 | 218 | [Le Dien Phuc](https://github.com/phucledien) <sub>&#64;phucledien</sub> | **186** | 412 | <sub>Ho Chi Minh city, Vietnam</sub> |
 | 219 | [Duy Huynh](https://github.com/vndee) <sub>&#64;vndee</sub> | **186** | 144 | <sub>Vietnam</sub> |
-| 220 | [CuongIT](https://github.com/Cuongyd196) <sub>&#64;Cuongyd196</sub> | **184** | 72 | <sub>Thanh Hoa</sub> |
+| 220 | [CuongIT](https://github.com/Cuongyd196) <sub>&#64;Cuongyd196</sub> | **185** | 72 | <sub>Thanh Hoa</sub> |
 | 221 | [AlbertoM](https://github.com/AlbertoMontalesi) <sub>&#64;AlbertoMontalesi</sub> | **184** | 45 | <sub>Ho Chi Minh City</sub> |
 | 222 | [Dyno Nguyen](https://github.com/dynonguyen) <sub>&#64;dynonguyen</sub> | **184** | 35 | <sub>Ho Chi Minh, Viet Nam</sub> |
 | 223 | [Danh Nguyen](https://github.com/Minhnhatnguyenvn) <sub>&#64;Minhnhatnguyenvn</sub> | **184** | 1 | <sub>vietnam</sub> |
@@ -1007,19 +1007,19 @@
 | 365 | [nhducit](https://github.com/nhducit) <sub>&#64;nhducit</sub> | **127** | 174 | <sub>Ho Chi Minh</sub> |
 | 366 | [Tom Huynh](https://github.com/TomHuynhSG) <sub>&#64;TomHuynhSG</sub> | **127** | 129 | <sub>Saigon, Vietnam.</sub> |
 | 367 | [Hiển Đào Vinh](https://github.com/hiendv) <sub>&#64;hiendv</sub> | **127** | 30 | <sub>Vietnam</sub> |
-| 368 | [Vinh](https://github.com/vinhweb) <sub>&#64;vinhweb</sub> | **126** | 90 | <sub>Ha Noi, Viet Nam</sub> |
-| 369 | [Quan Dang](https://github.com/quan-dang) <sub>&#64;quan-dang</sub> | **126** | 58 | <sub>Vietnam</sub> |
-| 370 | [Son Tran](https://github.com/tranthaison1231) <sub>&#64;tranthaison1231</sub> | **125** | 159 | <sub>Viet Nam</sub> |
-| 371 | [Truong Nguyen](https://github.com/truongnh1992) <sub>&#64;truongnh1992</sub> | **125** | 69 | <sub>Hanoi, Vietnam</sub> |
-| 372 | [Cuong Quach Chi](https://github.com/cuongquach) <sub>&#64;cuongquach</sub> | **125** | 25 | <sub>Ho Chi Minh City</sub> |
-| 373 | [messifan](https://github.com/naruto9554) <sub>&#64;naruto9554</sub> | **125** | 20 | <sub>Vietnam</sub> |
-| 374 | [3000](https://github.com/wayneLe2004) <sub>&#64;wayneLe2004</sub> | **125** | 1 | <sub>HCMC</sub> |
+| 368 | [3000](https://github.com/wayneLe2004) <sub>&#64;wayneLe2004</sub> | **127** | 1 | <sub>HCMC</sub> |
+| 369 | [Son Tran](https://github.com/tranthaison1231) <sub>&#64;tranthaison1231</sub> | **126** | 159 | <sub>Viet Nam</sub> |
+| 370 | [Vinh](https://github.com/vinhweb) <sub>&#64;vinhweb</sub> | **126** | 90 | <sub>Ha Noi, Viet Nam</sub> |
+| 371 | [Quan Dang](https://github.com/quan-dang) <sub>&#64;quan-dang</sub> | **126** | 58 | <sub>Vietnam</sub> |
+| 372 | [Truong Nguyen](https://github.com/truongnh1992) <sub>&#64;truongnh1992</sub> | **125** | 69 | <sub>Hanoi, Vietnam</sub> |
+| 373 | [Cuong Quach Chi](https://github.com/cuongquach) <sub>&#64;cuongquach</sub> | **125** | 25 | <sub>Ho Chi Minh City</sub> |
+| 374 | [messifan](https://github.com/naruto9554) <sub>&#64;naruto9554</sub> | **125** | 20 | <sub>Vietnam</sub> |
 | 375 | [Jin](https://github.com/minhhungit) <sub>&#64;minhhungit</sub> | **124** | 469 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 376 | [Ho Duc Vu](https://github.com/HODUCVU) <sub>&#64;HODUCVU</sub> | **124** | 57 | <sub>Danang, Vietnam</sub> |
-| 377 | [windwp](https://github.com/windwp) <sub>&#64;windwp</sub> | **124** | 44 | <sub>VietNam</sub> |
-| 378 | [Grosse](https://github.com/RFS-ADRENO) <sub>&#64;RFS-ADRENO</sub> | **124** | 35 | <sub>Vietnam</sub> |
-| 379 | [Kyaw Zay Ya Lin Tun](https://github.com/KyawTheMonkey) <sub>&#64;KyawTheMonkey</sub> | **123** | 99 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 380 | [PhuocLe](https://github.com/phuocle) <sub>&#64;phuocle</sub> | **123** | 82 | <sub>Hồ Chí Minh</sub> |
+| 376 | [PhuocLe](https://github.com/phuocle) <sub>&#64;phuocle</sub> | **124** | 82 | <sub>Hồ Chí Minh</sub> |
+| 377 | [Ho Duc Vu](https://github.com/HODUCVU) <sub>&#64;HODUCVU</sub> | **124** | 57 | <sub>Danang, Vietnam</sub> |
+| 378 | [windwp](https://github.com/windwp) <sub>&#64;windwp</sub> | **124** | 44 | <sub>VietNam</sub> |
+| 379 | [Grosse](https://github.com/RFS-ADRENO) <sub>&#64;RFS-ADRENO</sub> | **124** | 35 | <sub>Vietnam</sub> |
+| 380 | [Kyaw Zay Ya Lin Tun](https://github.com/KyawTheMonkey) <sub>&#64;KyawTheMonkey</sub> | **123** | 99 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 381 | [Harry Ha](https://github.com/hieuha) <sub>&#64;hieuha</sub> | **123** | 60 | <sub>Hanoi, Vietnam</sub> |
 | 382 | [Nguyễn Thảo](https://github.com/Nguyen-Thao-HR) <sub>&#64;Nguyen-Thao-HR</sub> | **123** | 1 | <sub>Vietnam</sub> |
 | 383 | [AHappySlime(Bonmiuken)](https://github.com/Bonmiuken) <sub>&#64;Bonmiuken</sub> | **123** | 0 | <sub>Vietnam,Hanoi</sub> |

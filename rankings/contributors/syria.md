@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;140k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;140k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SY.json">JSON</a>
 
 </div>
 
@@ -486,8 +486,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/AmmarCodes"><img src="https://avatars.githubusercontent.com/u/351256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmmarCodes"><b>Ammar Alakkad</b></a><br><sub>&#64;AmmarCodes · 103 followers</sub></td>
-<td align="right"><b>544</b></td>
-<td align="right">500</td>
+<td align="right"><b>539</b></td>
+<td align="right">495</td>
 <td align="right">19</td>
 <td align="right">6</td>
 <td align="right">8</td>

@@ -13,34 +13,34 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;504k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;506k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GR.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>27 Dec 2025</b> to <b>27 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/pablof7z"><img src="https://avatars.githubusercontent.com/u/779813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pablof7z"><b>Pablo Fernandez</b></a><br><sub>&#64;pablof7z · 566 followers</sub></td>
+<td align="right"><b>24,900</b></td>
+<td align="right">18,899</td>
+<td align="right">3,901</td>
+<td align="right">16</td>
+<td align="right">2,028</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gakonst"><b>Georgios Konstantopoulos</b></a><br><sub>&#64;gakonst · 5,737 followers</sub></td>
 <td align="right"><b>24,503</b></td>
 <td align="right">19,655</td>
 <td align="right">4,570</td>
 <td align="right">111</td>
 <td align="right">98</td>
-</tr>
-<tr>
-<td align="right">🥈</td>
-<td><a href="https://github.com/pablof7z"><img src="https://avatars.githubusercontent.com/u/779813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pablof7z"><b>Pablo Fernandez</b></a><br><sub>&#64;pablof7z · 566 followers</sub></td>
-<td align="right"><b>22,763</b></td>
-<td align="right">16,682</td>
-<td align="right">3,948</td>
-<td align="right">22</td>
-<td align="right">2,052</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -1869,8 +1869,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Baltzakis Themistoklis](https://github.com/Themis128) <sub>&#64;Themis128</sub> | **6,475** | #4 |
-| 🥈 | [Georgios Konstantopoulos](https://github.com/gakonst) <sub>&#64;gakonst</sub> | **4,570** | #1 |
-| 🥉 | [Pablo Fernandez](https://github.com/pablof7z) <sub>&#64;pablof7z</sub> | **3,948** | #2 |
+| 🥈 | [Georgios Konstantopoulos](https://github.com/gakonst) <sub>&#64;gakonst</sub> | **4,570** | #2 |
+| 🥉 | [Pablo Fernandez](https://github.com/pablof7z) <sub>&#64;pablof7z</sub> | **3,901** | #1 |
 | 4 | [Stef Karyotidis](https://github.com/stef-k) <sub>&#64;stef-k</sub> | **1,446** | #7 |
 | 5 | [Hlöðver Sigurðsson](https://github.com/hlolli) <sub>&#64;hlolli</sub> | **1,103** | #20 |
 | 6 | [Παναγιώτης Γεωργακόπουλος](https://github.com/pankgeorg) <sub>&#64;pankgeorg</sub> | **983** | #19 |
@@ -1904,7 +1904,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Pablo Fernandez](https://github.com/pablof7z) <sub>&#64;pablof7z</sub> | **2,052** | #2 |
+| 🥇 | [Pablo Fernandez](https://github.com/pablof7z) <sub>&#64;pablof7z</sub> | **2,028** | #1 |
 | 🥈 | [Adam Karafyllidis](https://github.com/AkisArou) <sub>&#64;AkisArou</sub> | **1,235** | #3 |
 | 🥉 | [Stef Karyotidis](https://github.com/stef-k) <sub>&#64;stef-k</sub> | **1,198** | #7 |
 | 4 | [Antonis Geralis](https://github.com/planetis-m) <sub>&#64;planetis-m</sub> | **1,133** | #18 |

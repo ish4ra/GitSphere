@@ -346,24 +346,24 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/primecount"><b>kimwalisch/primecount</b></a><br><sub>🚀 Fast prime counting function library</sub></td>
+<td align="right"><b>371</b></td>
+<td align="right">51</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/libpopcnt"><b>kimwalisch/libpopcnt</b></a><br><sub>🚀 Fast C/C++ bit population count library</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">42</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/pymoveit2"><b>AndrejOrsula/pymoveit2</b></a><br><sub>Python interface for MoveIt 2</sub></td>
 <td align="right"><b>370</b></td>
 <td align="right">113</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/primecount"><b>kimwalisch/primecount</b></a><br><sub>🚀 Fast prime counting function library</sub></td>
-<td align="right"><b>370</b></td>
-<td align="right">51</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 174 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 102 of 144 in round 1.
+- **Location discovery:** term 105 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

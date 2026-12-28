@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar</sub></td>
-<td align="right"><b>1,808</b></td>
+<td align="right"><b>1,811</b></td>
 <td align="right">30</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/KubanovValentin"><img src="https://avatars.githubusercontent.com/u/79686793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KubanovValentin"><b>Valentin</b></a><br><sub>&#64;KubanovValentin</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">41</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -795,10 +795,10 @@
 | 161 | [SergeyKovalchuk](https://github.com/SergeyKovalchuk) <sub>&#64;SergeyKovalchuk</sub> | **35** | 55 | <sub>Minsk, Belarus</sub> |
 | 162 | [eao197](https://github.com/eao197) <sub>&#64;eao197</sub> | **35** | 39 | <sub>Homyel, Belarus</sub> |
 | 163 | [Artsiom-Mazurkevich](https://github.com/Artsiom-Mazurkevich) <sub>&#64;Artsiom-Mazurkevich</sub> | **35** | 24 | <sub>Belarus</sub> |
-| 164 | [Aliaksandr Kliujeŭ](https://github.com/PlagaMedicum) <sub>&#64;PlagaMedicum</sub> | **34** | 39 | <sub>Belarus</sub> |
-| 165 | [Nick Pupko](https://github.com/npupko) <sub>&#64;npupko</sub> | **34** | 24 | <sub>Belarus, Minsk</sub> |
-| 166 | [Alexander Mohorev](https://github.com/mohorev) <sub>&#64;mohorev</sub> | **34** | 15 | <sub>Belarus, Minsk</sub> |
-| 167 | [Chichikaylo Vitaliy](https://github.com/Briclyaz) <sub>&#64;Briclyaz</sub> | **34** | 7 | <sub>Belarus</sub> |
+| 164 | [Chichikaylo Vitaliy](https://github.com/Briclyaz) <sub>&#64;Briclyaz</sub> | **35** | 7 | <sub>Belarus</sub> |
+| 165 | [Aliaksandr Kliujeŭ](https://github.com/PlagaMedicum) <sub>&#64;PlagaMedicum</sub> | **34** | 39 | <sub>Belarus</sub> |
+| 166 | [Nick Pupko](https://github.com/npupko) <sub>&#64;npupko</sub> | **34** | 24 | <sub>Belarus, Minsk</sub> |
+| 167 | [Alexander Mohorev](https://github.com/mohorev) <sub>&#64;mohorev</sub> | **34** | 15 | <sub>Belarus, Minsk</sub> |
 | 168 | [Alex Shkor](https://github.com/AlexShkor) <sub>&#64;AlexShkor</sub> | **33** | 73 | <sub>Minsk, Belarus</sub> |
 | 169 | [Aliaksei](https://github.com/roadhump) <sub>&#64;roadhump</sub> | **33** | 47 | <sub>Belarus, Minsk</sub> |
 | 170 | [Andrew Avdeev](https://github.com/aandrewww) <sub>&#64;aandrewww</sub> | **33** | 37 | <sub>Belarus</sub> |

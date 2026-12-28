@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/sajxraj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sajxraj/InventoryManagementSystem"><b>sajxraj/InventoryManagementSystem</b></a><br><sub>A software developed using Java SE which provides as easy way to track the products, suppliers, customers as well as pu…</sub></td>
 <td align="right"><b>348</b></td>
-<td align="right">153</td>
+<td align="right">152</td>
 <td>Java</td>
 </tr>
 <tr>

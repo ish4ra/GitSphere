@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;321k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;321k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
 
 </div>
 
@@ -234,11 +234,11 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/santimattius"><img src="https://avatars.githubusercontent.com/u/22333101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santimattius"><b>Santiago Mattiauda</b></a><br><sub>&#64;santimattius · 150 followers</sub></td>
-<td align="right"><b>2,154</b></td>
-<td align="right">1,398</td>
-<td align="right">624</td>
+<td align="right"><b>2,207</b></td>
+<td align="right">1,478</td>
+<td align="right">603</td>
 <td align="right">4</td>
-<td align="right">106</td>
+<td align="right">104</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -1276,10 +1276,10 @@
 | 432 | [Nicolas Santos](https://github.com/nsantos16) <sub>&#64;nsantos16</sub> | **62** | 56 | 1 | 3 | 0 |
 | 433 | [Santiago Salinas](https://github.com/santiago-salinas) <sub>&#64;santiago-salinas</sub> | **61** | 49 | 10 | 0 | 0 |
 | 434 | [Gonzalo Duarte](https://github.com/duartegonzaloariel) <sub>&#64;duartegonzaloariel</sub> | **61** | 49 | 0 | 0 | 0 |
-| 435 | [Victor Gil](https://github.com/baskeboler) <sub>&#64;baskeboler</sub> | **61** | 39 | 3 | 0 | 8 |
-| 436 | [sansil](https://github.com/sansil) <sub>&#64;sansil</sub> | **61** | 14 | 23 | 0 | 1 |
-| 437 | [Emanuel Lopez](https://github.com/emalopezperez) <sub>&#64;emalopezperez</sub> | **60** | 55 | 0 | 0 | 0 |
-| 438 | [Yubisel Vega A.](https://github.com/Yubisel) <sub>&#64;Yubisel</sub> | **60** | 55 | 0 | 0 | 0 |
+| 435 | [sansil](https://github.com/sansil) <sub>&#64;sansil</sub> | **61** | 14 | 23 | 0 | 1 |
+| 436 | [Emanuel Lopez](https://github.com/emalopezperez) <sub>&#64;emalopezperez</sub> | **60** | 55 | 0 | 0 | 0 |
+| 437 | [Yubisel Vega A.](https://github.com/Yubisel) <sub>&#64;Yubisel</sub> | **60** | 55 | 0 | 0 | 0 |
+| 438 | [Victor Gil](https://github.com/baskeboler) <sub>&#64;baskeboler</sub> | **60** | 39 | 3 | 0 | 8 |
 | 439 | [Ricardo Castillo](https://github.com/blackweaver) <sub>&#64;blackweaver</sub> | **60** | 36 | 17 | 0 | 0 |
 | 440 | [Ignacio Francisco Ramírez Paulino](https://github.com/nacho-pancho) <sub>&#64;nacho-pancho</sub> | **58** | 56 | 0 | 0 | 0 |
 | 441 | [FRSpro](https://github.com/FacuRScode) <sub>&#64;FacuRScode</sub> | **58** | 41 | 16 | 0 | 0 |

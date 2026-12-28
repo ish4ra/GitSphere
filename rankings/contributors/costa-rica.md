@@ -395,15 +395,6 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/thoughtpunch"><img src="https://avatars.githubusercontent.com/u/140802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thoughtpunch"><b>Dan Barrett</b></a><br><sub>&#64;thoughtpunch · 153 followers</sub></td>
-<td align="right"><b>1,461</b></td>
-<td align="right">1,354</td>
-<td align="right">64</td>
-<td align="right">0</td>
-<td align="right">17</td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/full-stack-dev-johncastrosanabria"><img src="https://avatars.githubusercontent.com/u/277602170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/full-stack-dev-johncastrosanabria"><b>John Castro Sanabria</b></a><br><sub>&#64;full-stack-dev-johncastrosanabria · 12 followers</sub></td>
 <td align="right"><b>1,438</b></td>
 <td align="right">1,302</td>
@@ -412,13 +403,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/asoto59g"><img src="https://avatars.githubusercontent.com/u/203207232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asoto59g"><b>ALEJANDRO SOTO BARQUERO</b></a><br><sub>&#64;asoto59g · 3 followers</sub></td>
 <td align="right"><b>1,421</b></td>
 <td align="right">1,351</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/thoughtpunch"><img src="https://avatars.githubusercontent.com/u/140802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thoughtpunch"><b>Dan Barrett</b></a><br><sub>&#64;thoughtpunch · 153 followers</sub></td>
+<td align="right"><b>1,402</b></td>
+<td align="right">1,297</td>
+<td align="right">64</td>
+<td align="right">0</td>
+<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -1052,8 +1052,8 @@
 | 216 | [KERIL VALLE VASQUEZ](https://github.com/Keril-valle) <sub>&#64;Keril-valle</sub> | **294** | 211 | 63 | 0 | 0 |
 | 217 | [Jonatan Chaverri](https://github.com/Jonatan-Chaverri) <sub>&#64;Jonatan-Chaverri</sub> | **293** | 273 | 13 | 0 | 0 |
 | 218 | [Wilfredo BH](https://github.com/liwBh) <sub>&#64;liwBh</sub> | **291** | 276 | 12 | 0 | 0 |
-| 219 | [Edwin Dalorzo](https://github.com/edalorzo) <sub>&#64;edalorzo</sub> | **290** | 142 | 99 | 0 | 48 |
-| 220 | [Cristopher Rodríguez](https://github.com/Crisrod0912) <sub>&#64;Crisrod0912</sub> | **284** | 251 | 10 | 0 | 0 |
+| 219 | [Cristopher Rodríguez](https://github.com/Crisrod0912) <sub>&#64;Crisrod0912</sub> | **290** | 257 | 10 | 0 | 0 |
+| 220 | [Edwin Dalorzo](https://github.com/edalorzo) <sub>&#64;edalorzo</sub> | **290** | 142 | 99 | 0 | 48 |
 | 221 | [Adrian Piedra.](https://github.com/sandfall74) <sub>&#64;sandfall74</sub> | **281** | 210 | 64 | 0 | 2 |
 | 222 | [Luis Bossa](https://github.com/luisbossa) <sub>&#64;luisbossa</sub> | **278** | 264 | 1 | 0 | 0 |
 | 223 | [Kevin Aguilar](https://github.com/KaguilarA) <sub>&#64;KaguilarA</sub> | **278** | 247 | 8 | 0 | 0 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;602k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;604k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GH.json">JSON</a>
 
 </div>
 
@@ -80,6 +80,15 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/1mrnewton"><img src="https://avatars.githubusercontent.com/u/87974207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1mrnewton"><b>Emmanuel Aidoo</b></a><br><sub>&#64;1mrnewton · 174 followers</sub></td>
+<td align="right"><b>7,981</b></td>
+<td align="right">7,194</td>
+<td align="right">131</td>
+<td align="right">2</td>
+<td align="right">638</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/1mos-droid"><img src="https://avatars.githubusercontent.com/u/225914462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1mos-droid"><b>Kumesi Moses Mawulolo</b></a><br><sub>&#64;1mos-droid · 80 followers</sub></td>
 <td align="right"><b>7,035</b></td>
 <td align="right">6,935</td>
@@ -88,7 +97,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/ghwmelite-dotcom"><img src="https://avatars.githubusercontent.com/u/233619808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghwmelite-dotcom"><b>OsbornH</b></a><br><sub>&#64;ghwmelite-dotcom · 4 followers</sub></td>
 <td align="right"><b>6,822</b></td>
 <td align="right">6,449</td>
@@ -97,22 +106,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/wsuits6"><img src="https://avatars.githubusercontent.com/u/165529918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wsuits6"><b>wsuits6</b></a><br><sub>&#64;wsuits6 · 51 followers</sub></td>
 <td align="right"><b>6,370</b></td>
 <td align="right">6,286</td>
 <td align="right">34</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/1mrnewton"><img src="https://avatars.githubusercontent.com/u/87974207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1mrnewton"><b>Emmanuel Aidoo</b></a><br><sub>&#64;1mrnewton · 174 followers</sub></td>
-<td align="right"><b>5,562</b></td>
-<td align="right">4,788</td>
-<td align="right">117</td>
-<td align="right">2</td>
-<td align="right">638</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1904,7 +1904,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Emmanuel Aidoo](https://github.com/1mrnewton) <sub>&#64;1mrnewton</sub> | **638** | #10 |
+| 🥇 | [Emmanuel Aidoo](https://github.com/1mrnewton) <sub>&#64;1mrnewton</sub> | **638** | #7 |
 | 🥈 | [Romeo Nutifafa Folie](https://github.com/romeo-folie) <sub>&#64;romeo-folie</sub> | **563** | #11 |
 | 🥉 | [Moses Gameli](https://github.com/mosesgameli) <sub>&#64;mosesgameli</sub> | **500** | #14 |
 | 4 | [Edward Twumasi](https://github.com/teckedd-code2save) <sub>&#64;teckedd-code2save</sub> | **401** | #27 |

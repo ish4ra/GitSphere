@@ -603,11 +603,11 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/ewilderj"><img src="https://avatars.githubusercontent.com/u/9475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ewilderj"><b>Edd Wilder-James</b></a><br><sub>&#64;ewilderj · 244 followers</sub></td>
-<td align="right"><b>709</b></td>
-<td align="right">658</td>
+<td align="right"><b>715</b></td>
+<td align="right">665</td>
 <td align="right">18</td>
 <td align="right">1</td>
-<td align="right">12</td>
+<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -836,21 +836,21 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/chepecarlos"><img src="https://avatars.githubusercontent.com/u/1410988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chepecarlos"><b>Jose Carlos Garcia Diaz</b></a><br><sub>&#64;chepecarlos · 155 followers</sub></td>
+<td align="right"><b>481</b></td>
+<td align="right">453</td>
+<td align="right">20</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/js3rr4n0"><img src="https://avatars.githubusercontent.com/u/79113995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/js3rr4n0"><b>Julio César Serrano Sandoval</b></a><br><sub>&#64;js3rr4n0 · 0 followers</sub></td>
 <td align="right"><b>478</b></td>
 <td align="right">439</td>
 <td align="right">26</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/chepecarlos"><img src="https://avatars.githubusercontent.com/u/1410988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chepecarlos"><b>Jose Carlos Garcia Diaz</b></a><br><sub>&#64;chepecarlos · 155 followers</sub></td>
-<td align="right"><b>475</b></td>
-<td align="right">449</td>
-<td align="right">20</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">93</td>

@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/effectussoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/effectussoftware/react-custom-roulette"><b>effectussoftware/react-custom-roulette</b></a><br><sub>Repository for the react-custom-roulette library</sub></td>
 <td align="right"><b>363</b></td>
-<td align="right">141</td>
+<td align="right">140</td>
 <td>TypeScript</td>
 </tr>
 <tr>

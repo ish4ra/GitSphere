@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;178k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;178k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GT.json">JSON</a>
 
 </div>
 
@@ -242,6 +242,24 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/eylles"><img src="https://avatars.githubusercontent.com/u/33670677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eylles"><b>eylles</b></a><br><sub>&#64;eylles · 71 followers</sub></td>
+<td align="right"><b>1,280</b></td>
+<td align="right">1,246</td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/acwilan"><img src="https://avatars.githubusercontent.com/u/317590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acwilan"><b>Andres Rovira</b></a><br><sub>&#64;acwilan · 92 followers</sub></td>
+<td align="right"><b>1,278</b></td>
+<td align="right">718</td>
+<td align="right">446</td>
+<td align="right">0</td>
+<td align="right">81</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/pablo-mald03"><img src="https://avatars.githubusercontent.com/u/222632864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pablo-mald03"><b>Pablo&#95;Maldonado</b></a><br><sub>&#64;pablo-mald03 · 0 followers</sub></td>
 <td align="right"><b>1,260</b></td>
 <td align="right">1,090</td>
@@ -250,31 +268,13 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><a href="https://github.com/acwilan"><img src="https://avatars.githubusercontent.com/u/317590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acwilan"><b>Andres Rovira</b></a><br><sub>&#64;acwilan · 92 followers</sub></td>
-<td align="right"><b>1,240</b></td>
-<td align="right">695</td>
-<td align="right">433</td>
-<td align="right">0</td>
-<td align="right">80</td>
-</tr>
-<tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Carlosmarroquin20"><img src="https://avatars.githubusercontent.com/u/60626200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carlosmarroquin20"><b>Ema322</b></a><br><sub>&#64;Carlosmarroquin20 · 11 followers</sub></td>
 <td align="right"><b>1,211</b></td>
 <td align="right">1,143</td>
 <td align="right">54</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/eylles"><img src="https://avatars.githubusercontent.com/u/33670677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eylles"><b>eylles</b></a><br><sub>&#64;eylles · 71 followers</sub></td>
-<td align="right"><b>1,165</b></td>
-<td align="right">1,132</td>
-<td align="right">19</td>
-<td align="right">0</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -1872,7 +1872,7 @@
 | 🥈 | [HC Destroyer](https://github.com/HCDestroyer) <sub>&#64;HCDestroyer</sub> | **835** | #10 |
 | 🥉 | [Stefani Fabiola Sanchez Perez](https://github.com/steff-360) <sub>&#64;steff-360</sub> | **727** | #24 |
 | 4 | [Carlos Elias Tzoy](https://github.com/Velasco-c) <sub>&#64;Velasco-c</sub> | **460** | #34 |
-| 5 | [Andres Rovira](https://github.com/acwilan) <sub>&#64;acwilan</sub> | **433** | #26 |
+| 5 | [Andres Rovira](https://github.com/acwilan) <sub>&#64;acwilan</sub> | **446** | #26 |
 | 6 | [AlexGallardo](https://github.com/Alex-Gallardo) <sub>&#64;Alex-Gallardo</sub> | **431** | #12 |
 | 7 | [Allan Gallo](https://github.com/aogallo) <sub>&#64;aogallo</sub> | **319** | #50 |
 | 8 | [Hugo Escobar](https://github.com/carloshugoeg) <sub>&#64;carloshugoeg</sub> | **295** | #16 |

@@ -734,9 +734,9 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Khatab Wedatalla](https://github.com/khatabwedaa) <sub>&#64;khatabwedaa</sub> | **126** | 20 | <sub>Riyadh, Saudi Arabia</sub> |
 | 102 | [Timofey Mukha](https://github.com/timofeymukha) <sub>&#64;timofeymukha</sub> | **125** | 51 | <sub>Thuwal</sub> |
-| 103 | [BrCraft131313 🇸🇦](https://github.com/BrCraft131313) <sub>&#64;BrCraft131313</sub> | **125** | 21 | <sub>Saudi Arabia</sub> |
-| 104 | [Rayed Alrashed](https://github.com/rayed) <sub>&#64;rayed</sub> | **125** | 21 | <sub>Riyadh Saudi Arabia</sub> |
-| 105 | [zeeshan](https://github.com/Zeeshan138063) <sub>&#64;Zeeshan138063</sub> | **124** | 361 | <sub>Saudi Arabia</sub> |
+| 103 | [Rayed Alrashed](https://github.com/rayed) <sub>&#64;rayed</sub> | **125** | 21 | <sub>Riyadh Saudi Arabia</sub> |
+| 104 | [zeeshan](https://github.com/Zeeshan138063) <sub>&#64;Zeeshan138063</sub> | **124** | 361 | <sub>Saudi Arabia</sub> |
+| 105 | [BrCraft131313 🇸🇦](https://github.com/BrCraft131313) <sub>&#64;BrCraft131313</sub> | **124** | 21 | <sub>Saudi Arabia</sub> |
 | 106 | [Ahmed Sayed](https://github.com/Ahmed525-12) <sub>&#64;Ahmed525-12</sub> | **123** | 75 | <sub>Al Madinah Al Munawara , Saudi…</sub> |
 | 107 | [Hamoud Alhoqbani](https://github.com/alhoqbani) <sub>&#64;alhoqbani</sub> | **122** | 125 | <sub>Jeddah, Saudi Arabia</sub> |
 | 108 | [Abdullah Alhaider](https://github.com/cs4alhaider) <sub>&#64;cs4alhaider</sub> | **121** | 112 | <sub>Riyadh, Saudi Arabia</sub> |
@@ -1676,7 +1676,7 @@
 | Al Khobar | 7 | ▎ | #160 <a href="https://github.com/alioh">&#64;alioh</a> |
 | Saudi Arabia - Jeddah | 7 | ▎ | #172 <a href="https://github.com/emran-alhaddad">&#64;emran-alhaddad</a> |
 | Khobar | 6 | ▏ | #33 <a href="https://github.com/vinayakumarr">&#64;vinayakumarr</a> |
-| Riyadh Saudi Arabia | 6 | ▏ | #104 <a href="https://github.com/rayed">&#64;rayed</a> |
+| Riyadh Saudi Arabia | 6 | ▏ | #103 <a href="https://github.com/rayed">&#64;rayed</a> |
 | Makkah | 5 | ▏ | #376 <a href="https://github.com/mikbalarikan">&#64;mikbalarikan</a> |
 | Kingdom Saudi Arabia | 4 | ▏ | #20 <a href="https://github.com/u0pattern">&#64;u0pattern</a> |
 | Mecca | 3 | ▏ | #9 <a href="https://github.com/amoola1992">&#64;amoola1992</a> |

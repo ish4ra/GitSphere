@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/VizzleTF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VizzleTF/luci-theme-footstrap"><b>VizzleTF/luci-theme-footstrap</b></a><br><sub>A faster, better-looking LuCI. Theme for OpenWrt 24.10+ with SPA navigation and real mobile layout</sub></td>
 <td align="right"><b>363</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -661,17 +661,17 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/gomitmproxy"><b>AdguardTeam/gomitmproxy</b></a><br><sub>Simple golang mitm proxy implementation</sub></td>
-<td align="right"><b>350</b></td>
-<td align="right">70</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><img src="https://github.com/dgutov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgutov/mmm-mode"><b>dgutov/mmm-mode</b></a><br><sub>New official home for mmm-mode, fixed for Emacs &gt;= 23</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">35</td>
 <td>Emacs Lisp</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/gomitmproxy"><b>AdguardTeam/gomitmproxy</b></a><br><sub>Simple golang mitm proxy implementation</sub></td>
+<td align="right"><b>349</b></td>
+<td align="right">70</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">94</td>

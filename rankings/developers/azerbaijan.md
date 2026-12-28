@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/Maharramoff"><img src="https://avatars.githubusercontent.com/u/9804406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maharramoff"><b>Maharramoff</b></a><br><sub>&#64;Maharramoff</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">87</td>
+<td align="right"><b>128</b></td>
+<td align="right">88</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
 <tr>

@@ -6,11 +6,11 @@
 "terms": {"count":23,"fingerprint":"23:9b1b1029"},
 "termIndex": 0,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Monaco","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-28T01:33:44.933Z","stats":{"pages":6}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-23T12:47:00.644Z","completedAt":"2026-12-14T00:48:50.345Z","terms":23,"unresolved":0}
 ],
-"stats": {"requests":55,"pages":55,"accounts":498},
+"stats": {"requests":61,"pages":61,"accounts":798},
 "updatedAt": "2026-12-14T00:48:50.345Z"
 }

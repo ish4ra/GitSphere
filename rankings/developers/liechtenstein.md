@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 287</sub> | <a href="../contributors/liechtenstein.md">🔥<br><sub>Contributors</sub><br><sub>🟢 105</sub></a> |
+| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 291</sub> | <a href="../contributors/liechtenstein.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>287</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>291</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LI.json">JSON</a>
 
 </div>
 
@@ -59,14 +59,14 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/masteradhoc"><img src="https://avatars.githubusercontent.com/u/6242098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masteradhoc"><b>Brian</b></a><br><sub>&#64;masteradhoc</sub></td>
+<td><a href="https://github.com/danheron"><img src="https://avatars.githubusercontent.com/u/51314385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danheron"><b>Dan Heron</b></a><br><sub>&#64;danheron</sub></td>
 <td align="right"><b>30</b></td>
-<td align="right">13</td>
+<td align="right">10</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/danheron"><img src="https://avatars.githubusercontent.com/u/51314385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danheron"><b>Dan Heron</b></a><br><sub>&#64;danheron</sub></td>
+<td><a href="https://github.com/masteradhoc"><img src="https://avatars.githubusercontent.com/u/6242098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masteradhoc"><b>Brian</b></a><br><sub>&#64;masteradhoc</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">10</td>
 <td><sub>Liechtenstein</sub></td>
@@ -136,16 +136,16 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/anonymouslyanonymous1"><img src="https://avatars.githubusercontent.com/u/99310000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonymouslyanonymous1"><b>Anonymously Anonymous</b></a><br><sub>&#64;anonymouslyanonymous1</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">12</td>
+<td><a href="https://github.com/oscardvs"><img src="https://avatars.githubusercontent.com/u/59517821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscardvs"><b>Oscar Devos</b></a><br><sub>&#64;oscardvs</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">26</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/oscardvs"><img src="https://avatars.githubusercontent.com/u/59517821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscardvs"><b>Oscar Devos</b></a><br><sub>&#64;oscardvs</sub></td>
+<td><a href="https://github.com/anonymouslyanonymous1"><img src="https://avatars.githubusercontent.com/u/99310000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonymouslyanonymous1"><b>Anonymously Anonymous</b></a><br><sub>&#64;anonymouslyanonymous1</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">26</td>
+<td align="right">12</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/xenok69"><img src="https://avatars.githubusercontent.com/u/97119602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xenok69"><b>xenok1</b></a><br><sub>&#64;xenok69</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–287
+### Ranks 101–291
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -756,177 +756,181 @@
 | 122 | [Ilusha](https://github.com/ArtifexIlya) <sub>&#64;ArtifexIlya</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
 | 123 | [maybe](https://github.com/blahajar) <sub>&#64;blahajar</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
 | 124 | [Cassian Sanzo](https://github.com/cassian-sanzo) <sub>&#64;cassian-sanzo</sub> | **1** | 0 | <sub>Triesen, Liechtenstein</sub> |
-| 125 | [fmatt06](https://github.com/fmatt006) <sub>&#64;fmatt006</sub> | **1** | 0 | <sub>Eschen</sub> |
-| 126 | [Alexander Gstöhl](https://github.com/Lomsor) <sub>&#64;Lomsor</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
-| 127 | [Oponion](https://github.com/Oponion-tech) <sub>&#64;Oponion-tech</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
-| 128 | [Patrick](https://github.com/paedi18) <sub>&#64;paedi18</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
-| 129 | [chernping](https://github.com/PrimisterPing) <sub>&#64;PrimisterPing</sub> | **1** | 0 | <sub>Vaduz,Liechtensten</sub> |
-| 130 | [Raphael Seiler](https://github.com/Raphael-Seiler) <sub>&#64;Raphael-Seiler</sub> | **1** | 0 | <sub>Vaduz</sub> |
-| 131 | [Team-Upcraft](https://github.com/Team-Upcraft) <sub>&#64;Team-Upcraft</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
-| 132 | [Christian Zippo](https://github.com/Xalei490) <sub>&#64;Xalei490</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
-| 133 | [Coinetic AI Security - Windows Firewall…](https://github.com/Coinetic-AI-Security) <sub>&#64;Coinetic-AI-Security</sub> | **0** | 12 | <sub>Liechtenstein</sub> |
-| 134 | [Andreas Kafkis-Eberle](https://github.com/AndreasEberle) <sub>&#64;AndreasEberle</sub> | **0** | 11 | <sub>Balzers, Liechtenstein</sub> |
-| 135 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **0** | 10 | <sub>Liechtenstein</sub> |
-| 136 | [Fabian Peischl](https://github.com/FabianPeischl) <sub>&#64;FabianPeischl</sub> | **0** | 9 | <sub>Vaduz, Liechtenstein</sub> |
-| 137 | [Leonidas](https://github.com/node300-net) <sub>&#64;node300-net</sub> | **0** | 9 | <sub>Liechtenstein</sub> |
-| 138 | [毛毛怪](https://github.com/FurryMAO) <sub>&#64;FurryMAO</sub> | **0** | 8 | <sub>Liechtenstein</sub> |
-| 139 | [Elizabet Sanyal](https://github.com/sanyalelizabet) <sub>&#64;sanyalelizabet</sub> | **0** | 7 | <sub>Liechtenstein</sub> |
-| 140 | [Zachariah Green](https://github.com/theezachyg) <sub>&#64;theezachyg</sub> | **0** | 7 | <sub>Vaduz, Liechtenstein</sub> |
-| 141 | [icelookmaratkozlov](https://github.com/icelookmaratkozlov) <sub>&#64;icelookmaratkozlov</sub> | **0** | 5 | <sub>Liechtenstein (LI)</sub> |
-| 142 | [LunaLilienSparda](https://github.com/LunaLilienSparda) <sub>&#64;LunaLilienSparda</sub> | **0** | 5 | <sub>Liechtenstein</sub> |
-| 143 | [Axel Wachter](https://github.com/waax71) <sub>&#64;waax71</sub> | **0** | 5 | <sub>Liechtenstein</sub> |
-| 144 | [Lea](https://github.com/zzLea) <sub>&#64;zzLea</sub> | **0** | 5 | <sub>Liechtenstein</sub> |
-| 145 | [Marcus Zann](https://github.com/BigRicArc) <sub>&#64;BigRicArc</sub> | **0** | 4 | <sub>Vaduz, Liechtenstein</sub> |
-| 146 | [Cornelius](https://github.com/corbolt) <sub>&#64;corbolt</sub> | **0** | 4 | <sub>Liechtenstein</sub> |
-| 147 | [Jiayuan Chen](https://github.com/hudsonjychen) <sub>&#64;hudsonjychen</sub> | **0** | 4 | <sub>Vaduz</sub> |
-| 148 | [intospaceelk](https://github.com/intospaceelk) <sub>&#64;intospaceelk</sub> | **0** | 4 | <sub>Liechtenstein (LI)</sub> |
-| 149 | [Roger Winkler](https://github.com/rogerwinkler) <sub>&#64;rogerwinkler</sub> | **0** | 4 | <sub>Balzers, Liechtenstein</sub> |
-| 150 | [Eugen B. Russ](https://github.com/russeb85) <sub>&#64;russeb85</sub> | **0** | 4 | <sub>Ruggell</sub> |
-| 151 | [Stefan](https://github.com/STFRADU) <sub>&#64;STFRADU</sub> | **0** | 4 | <sub>Vaduz</sub> |
-| 152 | [Cornelius](https://github.com/vass-cornelius) <sub>&#64;vass-cornelius</sub> | **0** | 4 | <sub>Liechtenstein</sub> |
-| 153 | [bladewoodmrproper](https://github.com/bladewoodmrproper) <sub>&#64;bladewoodmrproper</sub> | **0** | 3 | <sub>Liechtenstein (LI)</sub> |
-| 154 | [ccaatties](https://github.com/ccaatties) <sub>&#64;ccaatties</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
-| 155 | [CocoGames](https://github.com/CoCoGames-1000) <sub>&#64;CoCoGames-1000</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
-| 156 | [Dario](https://github.com/DarioClasadonte) <sub>&#64;DarioClasadonte</sub> | **0** | 3 | <sub>Triesen</sub> |
-| 157 | [Julian](https://github.com/julian1887) <sub>&#64;julian1887</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
-| 158 | [Thomas Oehri](https://github.com/thomasoehri) <sub>&#64;thomasoehri</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
-| 159 | [d+&#95;+b](https://github.com/VengeanceDivine) <sub>&#64;VengeanceDivine</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
-| 160 | [Daniel](https://github.com/Zazaniel) <sub>&#64;Zazaniel</sub> | **0** | 3 | <sub>Triesen</sub> |
-| 161 | [Marco](https://github.com/123-Marco) <sub>&#64;123-Marco</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
-| 162 | [Adrian Laurence](https://github.com/alaure) <sub>&#64;alaure</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
-| 163 | [Andrew Krivonosov](https://github.com/AndreewAK) <sub>&#64;AndreewAK</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
-| 164 | [Coobx](https://github.com/coobx) <sub>&#64;coobx</sub> | **0** | 2 | <sub>Balzers, Liechtenstein</sub> |
-| 165 | [Denise da Cruz Campitelli](https://github.com/Denise5151) <sub>&#64;Denise5151</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
-| 166 | [Entity](https://github.com/enttechnologies) <sub>&#64;enttechnologies</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
-| 167 | [Adrian Bettag](https://github.com/GuerreroAzteca) <sub>&#64;GuerreroAzteca</sub> | **0** | 2 | <sub>Vaduz, Liechtenstein</sub> |
-| 168 | [Uwe Seeske](https://github.com/Innovationscoach) <sub>&#64;Innovationscoach</sub> | **0** | 2 | <sub>Ruggell, Liechtenstein</sub> |
-| 169 | [Palu](https://github.com/Khithar) <sub>&#64;Khithar</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
-| 170 | [lucamcwood](https://github.com/lucamcwood) <sub>&#64;lucamcwood</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
-| 171 | [Mahshid Narimani Kenari](https://github.com/MahshidNK) <sub>&#64;MahshidNK</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
-| 172 | [danielkaufmann](https://github.com/danielkaufmann) <sub>&#64;danielkaufmann</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 173 | [Dani Manevich](https://github.com/DaniM05) <sub>&#64;DaniM05</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 174 | [Kurt](https://github.com/doriumteam) <sub>&#64;doriumteam</sub> | **0** | 1 | <sub>Vaduz, Liechtenstein</sub> |
-| 175 | [Engin Can Erköseoglu](https://github.com/enginmon) <sub>&#64;enginmon</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 176 | [Maximilian Meyer](https://github.com/Faiint) <sub>&#64;Faiint</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 177 | [Florin Schädler](https://github.com/fschadler) <sub>&#64;fschadler</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 178 | [Hardy](https://github.com/HardySch) <sub>&#64;HardySch</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 179 | [Helmuth Rieger](https://github.com/Helix78) <sub>&#64;Helix78</sub> | **0** | 1 | <sub>Vaduz</sub> |
-| 180 | [Bernhard Zoebl](https://github.com/IF-BZ) <sub>&#64;IF-BZ</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 181 | [INNOFORCE DEV](https://github.com/innoforce-dev) <sub>&#64;innoforce-dev</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 182 | [Elrico Tschann](https://github.com/insolutionat) <sub>&#64;insolutionat</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 183 | [Stefan Neyer](https://github.com/jabba79) <sub>&#64;jabba79</sub> | **0** | 1 | <sub>LIECHTENSTEIN</sub> |
-| 184 | [jb-1337](https://github.com/jb-1337) <sub>&#64;jb-1337</sub> | **0** | 1 | <sub>Vaduz, Liechtenstein</sub> |
-| 185 | [Julian Bärtschi](https://github.com/jbaertsc) <sub>&#64;jbaertsc</sub> | **0** | 1 | <sub>Vaduz, Liechtenstein</sub> |
-| 186 | [MAGNAT](https://github.com/magnat-fund) <sub>&#64;magnat-fund</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 187 | [Manuel Stadelmann](https://github.com/manuel-stadelmann) <sub>&#64;manuel-stadelmann</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 188 | [Martin Bundschuh](https://github.com/martinbundschuh2017) <sub>&#64;martinbundschuh2017</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 189 | [Tobias Beck](https://github.com/namua12) <sub>&#64;namua12</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 190 | [pathwrit](https://github.com/pathwrit) <sub>&#64;pathwrit</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 191 | [MaGra](https://github.com/RedBlueCrown) <sub>&#64;RedBlueCrown</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 192 | [Marcel Ritter](https://github.com/ritter1) <sub>&#64;ritter1</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 193 | [Levin](https://github.com/Slyear) <sub>&#64;Slyear</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 194 | [雷喵嗷呜](https://github.com/ThunderBiltz) <sub>&#64;ThunderBiltz</sub> | **0** | 1 | <sub>列支敦士登</sub> |
-| 195 | [Alex Berezovskyi](https://github.com/trendda) <sub>&#64;trendda</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 196 | [vulpi00](https://github.com/vulpi00) <sub>&#64;vulpi00</sub> | **0** | 1 | <sub>Schaan</sub> |
-| 197 | [w512work](https://github.com/w512work) <sub>&#64;w512work</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
-| 198 | [Emmanuel Leonidas](https://github.com/xArchitekt) <sub>&#64;xArchitekt</sub> | **0** | 1 | <sub>LIECHTENSTEIN</sub> |
-| 199 | [Neox](https://github.com/01001110011001010110111101111000) <sub>&#64;01001110011001010110111101111000</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 200 | [Pascal Rossi](https://github.com/21ilab-pro) <sub>&#64;21ilab-pro</sub> | **0** | 0 | <sub>Vaduz</sub> |
-| 201 | [Adensys-code](https://github.com/Adensys-code) <sub>&#64;Adensys-code</sub> | **0** | 0 | <sub>Triesen, Liechtenstein</sub> |
-| 202 | [AIS-CLI](https://github.com/AIS-CLI) <sub>&#64;AIS-CLI</sub> | **0** | 0 | <sub>City of Schaan, Schaan, Arctisc…</sub> |
-| 203 | [AlexanderWiesenegger](https://github.com/AlexWiese98) <sub>&#64;AlexWiese98</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 204 | [ALPBELE](https://github.com/ALPBELE) <sub>&#64;ALPBELE</sub> | **0** | 0 | <sub>Vaduz</sub> |
-| 205 | [Alperen Mertek](https://github.com/alperenm28) <sub>&#64;alperenm28</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 206 | [A. Groß](https://github.com/arndgross) <sub>&#64;arndgross</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 207 | [AYSOLI](https://github.com/aysoli) <sub>&#64;aysoli</sub> | **0** | 0 | <sub>Vaduz</sub> |
-| 208 | [Bernhard Widmann](https://github.com/BE-WID) <sub>&#64;BE-WID</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 209 | [Bernardo Pinto Machado Portugal Sequeira](https://github.com/bernaspmpsconvexis) <sub>&#64;bernaspmpsconvexis</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 210 | [Sven Delmoitié](https://github.com/bonyf) <sub>&#64;bonyf</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 211 | [Christoph Baeck](https://github.com/ChristophBaeck) <sub>&#64;ChristophBaeck</sub> | **0** | 0 | <sub>Vaduz</sub> |
-| 212 | [core-chain](https://github.com/core-chain) <sub>&#64;core-chain</sub> | **0** | 0 | <sub>Vaduz</sub> |
-| 213 | [Demelza](https://github.com/CryptoPhD) <sub>&#64;CryptoPhD</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 214 | [cryptostable](https://github.com/cryptostable) <sub>&#64;cryptostable</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 215 | [Deon](https://github.com/deonberishaa) <sub>&#64;deonberishaa</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 216 | [Hajer Ben Ghalloum](https://github.com/DjoHaj) <sub>&#64;DjoHaj</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 217 | [Pieter van Ysseldijk](https://github.com/ERMESH-Coop) <sub>&#64;ERMESH-Coop</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 218 | [Robert Seyfert](https://github.com/eternalyst-architect) <sub>&#64;eternalyst-architect</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 219 | [CTO &#124; Eternalyst AG](https://github.com/eternalyst-cto) <sub>&#64;eternalyst-cto</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 220 | [EWO](https://github.com/ewo-bsserv) <sub>&#64;ewo-bsserv</sub> | **0** | 0 | <sub>Bendern</sub> |
-| 221 | [Fabian Rührnschopf](https://github.com/fabirueh) <sub>&#64;fabirueh</sub> | **0** | 0 | <sub>Vaduz, Liechtenstein</sub> |
-| 222 | [Florian Gopp](https://github.com/floriangopp) <sub>&#64;floriangopp</sub> | **0** | 0 | <sub>Ruggell, Liechtenstein</sub> |
-| 223 | [franzallmayer](https://github.com/franzallmayer) <sub>&#64;franzallmayer</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 224 | [Gerhard Schober](https://github.com/gerhard-DCE) <sub>&#64;gerhard-DCE</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 225 | [Janny](https://github.com/GH0ST74) <sub>&#64;GH0ST74</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 226 | [Luca Scupola](https://github.com/GOODBOYEE) <sub>&#64;GOODBOYEE</sub> | **0** | 0 | <sub>Ruggell</sub> |
-| 227 | [Herm Banzer](https://github.com/herm89) <sub>&#64;herm89</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 228 | [herrvogt](https://github.com/herrvogt) <sub>&#64;herrvogt</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 229 | [hmoritz](https://github.com/hmoritz) <sub>&#64;hmoritz</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 230 | [Anton Kikels](https://github.com/interumaki) <sub>&#64;interumaki</sub> | **0** | 0 | <sub>Schaan, Liechtenstein</sub> |
-| 231 | [Daniel Walch](https://github.com/IvoDaWa) <sub>&#64;IvoDaWa</sub> | **0** | 0 | <sub>Schaan</sub> |
-| 232 | [Jan Philippin](https://github.com/JanPhilippin) <sub>&#64;JanPhilippin</sub> | **0** | 0 | <sub>Vaduz</sub> |
-| 233 | [Jess-Glitch](https://github.com/jessschaedler-glitch) <sub>&#64;jessschaedler-glitch</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 234 | [Jhara](https://github.com/JharaNet) <sub>&#64;JharaNet</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 235 | [Johanna](https://github.com/Joaenna) <sub>&#64;Joaenna</sub> | **0** | 0 | <sub>Vaduz</sub> |
-| 236 | [JohnnyTribi](https://github.com/JohnnyTribi) <sub>&#64;JohnnyTribi</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 237 | [Karl Schwärzler](https://github.com/karl1961) <sub>&#64;karl1961</sub> | **0** | 0 | <sub>Schaan</sub> |
-| 238 | [Klaus Flatz](https://github.com/kfl-phios) <sub>&#64;kfl-phios</sub> | **0** | 0 | <sub>Ruggell</sub> |
-| 239 | [kitaputa](https://github.com/kitaputa) <sub>&#64;kitaputa</sub> | **0** | 0 | <sub>liechtenstein</sub> |
-| 240 | [LarianTech](https://github.com/LarianTech) <sub>&#64;LarianTech</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 241 | [Lazybone666](https://github.com/Lazybone666) <sub>&#64;Lazybone666</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 242 | [liech86](https://github.com/liech86) <sub>&#64;liech86</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 243 | [LieGeo](https://github.com/LieGeo) <sub>&#64;LieGeo</sub> | **0** | 0 | <sub>Vaduz</sub> |
-| 244 | [Andre R.](https://github.com/LieGEOruad) <sub>&#64;LieGEOruad</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 245 | [Ola Skowronska](https://github.com/Lonszalke) <sub>&#64;Lonszalke</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 246 | [Raul](https://github.com/Luarkfkfkfkfkfkf) <sub>&#64;Luarkfkfkfkfkfkf</sub> | **0** | 0 | <sub>Vaduz</sub> |
-| 247 | [Maria Semenova](https://github.com/m4r1y4s3m4n) <sub>&#64;m4r1y4s3m4n</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 248 | [Manawel](https://github.com/manawel) <sub>&#64;manawel</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 249 | [Marcel Portmann](https://github.com/MarcelPortmann73) <sub>&#64;MarcelPortmann73</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 250 | [Markus Sprenger](https://github.com/markussprenger-plugin-engineering) <sub>&#64;markussprenger-plugin-engineering</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 125 | [Dominik Natter](https://github.com/DerDominikNatter) <sub>&#64;DerDominikNatter</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
+| 126 | [fmatt06](https://github.com/fmatt006) <sub>&#64;fmatt006</sub> | **1** | 0 | <sub>Eschen</sub> |
+| 127 | [Alexander Gstöhl](https://github.com/Lomsor) <sub>&#64;Lomsor</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
+| 128 | [Oponion](https://github.com/Oponion-tech) <sub>&#64;Oponion-tech</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
+| 129 | [Patrick](https://github.com/paedi18) <sub>&#64;paedi18</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
+| 130 | [chernping](https://github.com/PrimisterPing) <sub>&#64;PrimisterPing</sub> | **1** | 0 | <sub>Vaduz,Liechtensten</sub> |
+| 131 | [Raphael Seiler](https://github.com/Raphael-Seiler) <sub>&#64;Raphael-Seiler</sub> | **1** | 0 | <sub>Vaduz</sub> |
+| 132 | [Team-Upcraft](https://github.com/Team-Upcraft) <sub>&#64;Team-Upcraft</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
+| 133 | [Christian Zippo](https://github.com/Xalei490) <sub>&#64;Xalei490</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
+| 134 | [Coinetic AI Security - Windows Firewall…](https://github.com/Coinetic-AI-Security) <sub>&#64;Coinetic-AI-Security</sub> | **0** | 12 | <sub>Liechtenstein</sub> |
+| 135 | [Andreas Kafkis-Eberle](https://github.com/AndreasEberle) <sub>&#64;AndreasEberle</sub> | **0** | 11 | <sub>Balzers, Liechtenstein</sub> |
+| 136 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **0** | 10 | <sub>Liechtenstein</sub> |
+| 137 | [Fabian Peischl](https://github.com/FabianPeischl) <sub>&#64;FabianPeischl</sub> | **0** | 9 | <sub>Vaduz, Liechtenstein</sub> |
+| 138 | [Leonidas](https://github.com/node300-net) <sub>&#64;node300-net</sub> | **0** | 9 | <sub>Liechtenstein</sub> |
+| 139 | [毛毛怪](https://github.com/FurryMAO) <sub>&#64;FurryMAO</sub> | **0** | 8 | <sub>Liechtenstein</sub> |
+| 140 | [Elizabet Sanyal](https://github.com/sanyalelizabet) <sub>&#64;sanyalelizabet</sub> | **0** | 7 | <sub>Liechtenstein</sub> |
+| 141 | [Zachariah Green](https://github.com/theezachyg) <sub>&#64;theezachyg</sub> | **0** | 7 | <sub>Vaduz, Liechtenstein</sub> |
+| 142 | [Cornelius](https://github.com/corbolt) <sub>&#64;corbolt</sub> | **0** | 5 | <sub>Liechtenstein</sub> |
+| 143 | [icelookmaratkozlov](https://github.com/icelookmaratkozlov) <sub>&#64;icelookmaratkozlov</sub> | **0** | 5 | <sub>Liechtenstein (LI)</sub> |
+| 144 | [LunaLilienSparda](https://github.com/LunaLilienSparda) <sub>&#64;LunaLilienSparda</sub> | **0** | 5 | <sub>Liechtenstein</sub> |
+| 145 | [Axel Wachter](https://github.com/waax71) <sub>&#64;waax71</sub> | **0** | 5 | <sub>Liechtenstein</sub> |
+| 146 | [Lea](https://github.com/zzLea) <sub>&#64;zzLea</sub> | **0** | 5 | <sub>Liechtenstein</sub> |
+| 147 | [Marcus Zann](https://github.com/BigRicArc) <sub>&#64;BigRicArc</sub> | **0** | 4 | <sub>Vaduz, Liechtenstein</sub> |
+| 148 | [Jiayuan Chen](https://github.com/hudsonjychen) <sub>&#64;hudsonjychen</sub> | **0** | 4 | <sub>Vaduz</sub> |
+| 149 | [intospaceelk](https://github.com/intospaceelk) <sub>&#64;intospaceelk</sub> | **0** | 4 | <sub>Liechtenstein (LI)</sub> |
+| 150 | [Roger Winkler](https://github.com/rogerwinkler) <sub>&#64;rogerwinkler</sub> | **0** | 4 | <sub>Balzers, Liechtenstein</sub> |
+| 151 | [Eugen B. Russ](https://github.com/russeb85) <sub>&#64;russeb85</sub> | **0** | 4 | <sub>Ruggell</sub> |
+| 152 | [Stefan](https://github.com/STFRADU) <sub>&#64;STFRADU</sub> | **0** | 4 | <sub>Vaduz</sub> |
+| 153 | [Cornelius](https://github.com/vass-cornelius) <sub>&#64;vass-cornelius</sub> | **0** | 4 | <sub>Liechtenstein</sub> |
+| 154 | [bladewoodmrproper](https://github.com/bladewoodmrproper) <sub>&#64;bladewoodmrproper</sub> | **0** | 3 | <sub>Liechtenstein (LI)</sub> |
+| 155 | [ccaatties](https://github.com/ccaatties) <sub>&#64;ccaatties</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
+| 156 | [CocoGames](https://github.com/CoCoGames-1000) <sub>&#64;CoCoGames-1000</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
+| 157 | [Dario](https://github.com/DarioClasadonte) <sub>&#64;DarioClasadonte</sub> | **0** | 3 | <sub>Triesen</sub> |
+| 158 | [Julian](https://github.com/julian1887) <sub>&#64;julian1887</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
+| 159 | [Thomas Oehri](https://github.com/thomasoehri) <sub>&#64;thomasoehri</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
+| 160 | [d+&#95;+b](https://github.com/VengeanceDivine) <sub>&#64;VengeanceDivine</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
+| 161 | [Daniel](https://github.com/Zazaniel) <sub>&#64;Zazaniel</sub> | **0** | 3 | <sub>Triesen</sub> |
+| 162 | [Marco](https://github.com/123-Marco) <sub>&#64;123-Marco</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
+| 163 | [Adrian Laurence](https://github.com/alaure) <sub>&#64;alaure</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
+| 164 | [Andrew Krivonosov](https://github.com/AndreewAK) <sub>&#64;AndreewAK</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
+| 165 | [Coobx](https://github.com/coobx) <sub>&#64;coobx</sub> | **0** | 2 | <sub>Balzers, Liechtenstein</sub> |
+| 166 | [Denise da Cruz Campitelli](https://github.com/Denise5151) <sub>&#64;Denise5151</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
+| 167 | [Entity](https://github.com/enttechnologies) <sub>&#64;enttechnologies</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
+| 168 | [Adrian Bettag](https://github.com/GuerreroAzteca) <sub>&#64;GuerreroAzteca</sub> | **0** | 2 | <sub>Vaduz, Liechtenstein</sub> |
+| 169 | [Uwe Seeske](https://github.com/Innovationscoach) <sub>&#64;Innovationscoach</sub> | **0** | 2 | <sub>Ruggell, Liechtenstein</sub> |
+| 170 | [Palu](https://github.com/Khithar) <sub>&#64;Khithar</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
+| 171 | [lucamcwood](https://github.com/lucamcwood) <sub>&#64;lucamcwood</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
+| 172 | [Mahshid Narimani Kenari](https://github.com/MahshidNK) <sub>&#64;MahshidNK</sub> | **0** | 2 | <sub>Liechtenstein</sub> |
+| 173 | [danielkaufmann](https://github.com/danielkaufmann) <sub>&#64;danielkaufmann</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 174 | [Dani Manevich](https://github.com/DaniM05) <sub>&#64;DaniM05</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 175 | [Kurt](https://github.com/doriumteam) <sub>&#64;doriumteam</sub> | **0** | 1 | <sub>Vaduz, Liechtenstein</sub> |
+| 176 | [Engin Can Erköseoglu](https://github.com/enginmon) <sub>&#64;enginmon</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 177 | [Maximilian Meyer](https://github.com/Faiint) <sub>&#64;Faiint</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 178 | [Florin Schädler](https://github.com/fschadler) <sub>&#64;fschadler</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 179 | [Hardy](https://github.com/HardySch) <sub>&#64;HardySch</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 180 | [Helmuth Rieger](https://github.com/Helix78) <sub>&#64;Helix78</sub> | **0** | 1 | <sub>Vaduz</sub> |
+| 181 | [Bernhard Zoebl](https://github.com/IF-BZ) <sub>&#64;IF-BZ</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 182 | [INNOFORCE DEV](https://github.com/innoforce-dev) <sub>&#64;innoforce-dev</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 183 | [Elrico Tschann](https://github.com/insolutionat) <sub>&#64;insolutionat</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 184 | [Stefan Neyer](https://github.com/jabba79) <sub>&#64;jabba79</sub> | **0** | 1 | <sub>LIECHTENSTEIN</sub> |
+| 185 | [jb-1337](https://github.com/jb-1337) <sub>&#64;jb-1337</sub> | **0** | 1 | <sub>Vaduz, Liechtenstein</sub> |
+| 186 | [Julian Bärtschi](https://github.com/jbaertsc) <sub>&#64;jbaertsc</sub> | **0** | 1 | <sub>Vaduz, Liechtenstein</sub> |
+| 187 | [MAGNAT](https://github.com/magnat-fund) <sub>&#64;magnat-fund</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 188 | [Manuel Stadelmann](https://github.com/manuel-stadelmann) <sub>&#64;manuel-stadelmann</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 189 | [Martin Bundschuh](https://github.com/martinbundschuh2017) <sub>&#64;martinbundschuh2017</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 190 | [Tobias Beck](https://github.com/namua12) <sub>&#64;namua12</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 191 | [pathwrit](https://github.com/pathwrit) <sub>&#64;pathwrit</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 192 | [MaGra](https://github.com/RedBlueCrown) <sub>&#64;RedBlueCrown</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 193 | [Marcel Ritter](https://github.com/ritter1) <sub>&#64;ritter1</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 194 | [Levin](https://github.com/Slyear) <sub>&#64;Slyear</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 195 | [雷喵嗷呜](https://github.com/ThunderBiltz) <sub>&#64;ThunderBiltz</sub> | **0** | 1 | <sub>列支敦士登</sub> |
+| 196 | [Alex Berezovskyi](https://github.com/trendda) <sub>&#64;trendda</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 197 | [vulpi00](https://github.com/vulpi00) <sub>&#64;vulpi00</sub> | **0** | 1 | <sub>Schaan</sub> |
+| 198 | [w512work](https://github.com/w512work) <sub>&#64;w512work</sub> | **0** | 1 | <sub>Liechtenstein</sub> |
+| 199 | [Emmanuel Leonidas](https://github.com/xArchitekt) <sub>&#64;xArchitekt</sub> | **0** | 1 | <sub>LIECHTENSTEIN</sub> |
+| 200 | [Neox](https://github.com/01001110011001010110111101111000) <sub>&#64;01001110011001010110111101111000</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 201 | [Pascal Rossi](https://github.com/21ilab-pro) <sub>&#64;21ilab-pro</sub> | **0** | 0 | <sub>Vaduz</sub> |
+| 202 | [Adensys-code](https://github.com/Adensys-code) <sub>&#64;Adensys-code</sub> | **0** | 0 | <sub>Triesen, Liechtenstein</sub> |
+| 203 | [AIS-CLI](https://github.com/AIS-CLI) <sub>&#64;AIS-CLI</sub> | **0** | 0 | <sub>City of Schaan, Schaan, Arctisc…</sub> |
+| 204 | [AlexanderWiesenegger](https://github.com/AlexWiese98) <sub>&#64;AlexWiese98</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 205 | [ALPBELE](https://github.com/ALPBELE) <sub>&#64;ALPBELE</sub> | **0** | 0 | <sub>Vaduz</sub> |
+| 206 | [Alperen Mertek](https://github.com/alperenm28) <sub>&#64;alperenm28</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 207 | [A. Groß](https://github.com/arndgross) <sub>&#64;arndgross</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 208 | [Duneira Enterprises Limited PCC](https://github.com/artofwealthinstitute) <sub>&#64;artofwealthinstitute</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 209 | [AYSOLI](https://github.com/aysoli) <sub>&#64;aysoli</sub> | **0** | 0 | <sub>Vaduz</sub> |
+| 210 | [Bernhard Widmann](https://github.com/BE-WID) <sub>&#64;BE-WID</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 211 | [Bernardo Pinto Machado Portugal Sequeira](https://github.com/bernaspmpsconvexis) <sub>&#64;bernaspmpsconvexis</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 212 | [Sven Delmoitié](https://github.com/bonyf) <sub>&#64;bonyf</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 213 | [Christoph Baeck](https://github.com/ChristophBaeck) <sub>&#64;ChristophBaeck</sub> | **0** | 0 | <sub>Vaduz</sub> |
+| 214 | [core-chain](https://github.com/core-chain) <sub>&#64;core-chain</sub> | **0** | 0 | <sub>Vaduz</sub> |
+| 215 | [Demelza](https://github.com/CryptoPhD) <sub>&#64;CryptoPhD</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 216 | [cryptostable](https://github.com/cryptostable) <sub>&#64;cryptostable</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 217 | [Deon](https://github.com/deonberishaa) <sub>&#64;deonberishaa</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 218 | [Hajer Ben Ghalloum](https://github.com/DjoHaj) <sub>&#64;DjoHaj</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 219 | [Pieter van Ysseldijk](https://github.com/ERMESH-Coop) <sub>&#64;ERMESH-Coop</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 220 | [Robert Seyfert](https://github.com/eternalyst-architect) <sub>&#64;eternalyst-architect</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 221 | [CTO &#124; Eternalyst AG](https://github.com/eternalyst-cto) <sub>&#64;eternalyst-cto</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 222 | [EWO](https://github.com/ewo-bsserv) <sub>&#64;ewo-bsserv</sub> | **0** | 0 | <sub>Bendern</sub> |
+| 223 | [Fabian Rührnschopf](https://github.com/fabirueh) <sub>&#64;fabirueh</sub> | **0** | 0 | <sub>Vaduz, Liechtenstein</sub> |
+| 224 | [Florian Gopp](https://github.com/floriangopp) <sub>&#64;floriangopp</sub> | **0** | 0 | <sub>Ruggell, Liechtenstein</sub> |
+| 225 | [franzallmayer](https://github.com/franzallmayer) <sub>&#64;franzallmayer</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 226 | [Gerhard Schober](https://github.com/gerhard-DCE) <sub>&#64;gerhard-DCE</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 227 | [Janny](https://github.com/GH0ST74) <sub>&#64;GH0ST74</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 228 | [Luca Scupola](https://github.com/GOODBOYEE) <sub>&#64;GOODBOYEE</sub> | **0** | 0 | <sub>Ruggell</sub> |
+| 229 | [Herm Banzer](https://github.com/herm89) <sub>&#64;herm89</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 230 | [herrvogt](https://github.com/herrvogt) <sub>&#64;herrvogt</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 231 | [hmoritz](https://github.com/hmoritz) <sub>&#64;hmoritz</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 232 | [Jonas](https://github.com/iam-jonas) <sub>&#64;iam-jonas</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 233 | [imt8-tech](https://github.com/iMT8-Tech) <sub>&#64;iMT8-Tech</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 234 | [Anton Kikels](https://github.com/interumaki) <sub>&#64;interumaki</sub> | **0** | 0 | <sub>Schaan, Liechtenstein</sub> |
+| 235 | [Daniel Walch](https://github.com/IvoDaWa) <sub>&#64;IvoDaWa</sub> | **0** | 0 | <sub>Schaan</sub> |
+| 236 | [Jan Philippin](https://github.com/JanPhilippin) <sub>&#64;JanPhilippin</sub> | **0** | 0 | <sub>Vaduz</sub> |
+| 237 | [Jess-Glitch](https://github.com/jessschaedler-glitch) <sub>&#64;jessschaedler-glitch</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 238 | [Jhara](https://github.com/JharaNet) <sub>&#64;JharaNet</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 239 | [Johanna](https://github.com/Joaenna) <sub>&#64;Joaenna</sub> | **0** | 0 | <sub>Vaduz</sub> |
+| 240 | [JohnnyTribi](https://github.com/JohnnyTribi) <sub>&#64;JohnnyTribi</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 241 | [Karl Schwärzler](https://github.com/karl1961) <sub>&#64;karl1961</sub> | **0** | 0 | <sub>Schaan</sub> |
+| 242 | [Klaus Flatz](https://github.com/kfl-phios) <sub>&#64;kfl-phios</sub> | **0** | 0 | <sub>Ruggell</sub> |
+| 243 | [kitaputa](https://github.com/kitaputa) <sub>&#64;kitaputa</sub> | **0** | 0 | <sub>liechtenstein</sub> |
+| 244 | [LarianTech](https://github.com/LarianTech) <sub>&#64;LarianTech</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 245 | [Lazybone666](https://github.com/Lazybone666) <sub>&#64;Lazybone666</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 246 | [liech86](https://github.com/liech86) <sub>&#64;liech86</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 247 | [LieGeo](https://github.com/LieGeo) <sub>&#64;LieGeo</sub> | **0** | 0 | <sub>Vaduz</sub> |
+| 248 | [Andre R.](https://github.com/LieGEOruad) <sub>&#64;LieGEOruad</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 249 | [Ola Skowronska](https://github.com/Lonszalke) <sub>&#64;Lonszalke</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 250 | [Raul](https://github.com/Luarkfkfkfkfkfkf) <sub>&#64;Luarkfkfkfkfkfkf</sub> | **0** | 0 | <sub>Vaduz</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 251–287</b></summary>
+<summary><b>Ranks 251–291</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Marvin Delgardo](https://github.com/marvindelgardo) <sub>&#64;marvindelgardo</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 252 | [Mike](https://github.com/MikeGubser) <sub>&#64;MikeGubser</sub> | **0** | 0 | <sub>Vaduz</sub> |
-| 253 | [Michael Schmid](https://github.com/MikeLiechtenstein) <sub>&#64;MikeLiechtenstein</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 254 | [monexadmins](https://github.com/monexadmins) <sub>&#64;monexadmins</sub> | **0** | 0 | <sub>Balzers</sub> |
-| 255 | [Jason Monroe](https://github.com/monrjas) <sub>&#64;monrjas</sub> | **0** | 0 | <sub>Schann, Liechtenstein</sub> |
-| 256 | [Monty C. M. Metzger](https://github.com/montymetzger) <sub>&#64;montymetzger</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 257 | [mrTF007](https://github.com/mrTF007) <sub>&#64;mrTF007</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 258 | [Paul Atreides](https://github.com/Muaddib64) <sub>&#64;Muaddib64</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 259 | [Niklas Frick](https://github.com/nfsparq) <sub>&#64;nfsparq</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 260 | [Noah Gassner](https://github.com/noahgassner) <sub>&#64;noahgassner</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 261 | [Norbert Seeger Liechtenstein](https://github.com/norbert-seeger-liechtenstein) <sub>&#64;norbert-seeger-liechtenstein</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 262 | [palemorrow](https://github.com/palemorrow) <sub>&#64;palemorrow</sub> | **0** | 0 | <sub>Vaduz, Liechtenstein</sub> |
-| 263 | [Peter Gantenbein](https://github.com/PeterGantenbein) <sub>&#64;PeterGantenbein</sub> | **0** | 0 | <sub>SChaan</sub> |
-| 264 | [Peter Ritzer](https://github.com/PeterRitzer) <sub>&#64;PeterRitzer</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 265 | [Philipp Wittwer](https://github.com/philippwittwer) <sub>&#64;philippwittwer</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 266 | [Daniel Müller](https://github.com/phios-daniel-mueller) <sub>&#64;phios-daniel-mueller</sub> | **0** | 0 | <sub>Ruggell, Liechtenstein</sub> |
-| 267 | [PL DEV](https://github.com/PLDevelopment) <sub>&#64;PLDevelopment</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 268 | [Plectar](https://github.com/Plectar) <sub>&#64;Plectar</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 269 | [possessivamaluca](https://github.com/possessivamaluca) <sub>&#64;possessivamaluca</sub> | **0** | 0 | <sub>liechtenstein</sub> |
-| 270 | [Alfred Halbeisen](https://github.com/punkt3) <sub>&#64;punkt3</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 271 | [Sean Koch](https://github.com/SeanKoch) <sub>&#64;SeanKoch</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 272 | [Sven Gröschel](https://github.com/sgroeschel) <sub>&#64;sgroeschel</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 273 | [Shoaib Ashraf](https://github.com/ShoaibAshraf9909) <sub>&#64;ShoaibAshraf9909</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 274 | [Siriusstar18](https://github.com/Siriusstar18) <sub>&#64;Siriusstar18</sub> | **0** | 0 | <sub>vaduz</sub> |
-| 275 | [Sitewalk](https://github.com/SitewalkAdmin) <sub>&#64;SitewalkAdmin</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 276 | [Violence](https://github.com/SkuLzi) <sub>&#64;SkuLzi</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 277 | [SmartPlacesProtocol.io](https://github.com/SmartPlacesProtocol) <sub>&#64;SmartPlacesProtocol</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 278 | [stevenschubert](https://github.com/stevenschubert) <sub>&#64;stevenschubert</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 279 | [Steve Zimmer](https://github.com/stevezimmer) <sub>&#64;stevezimmer</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 280 | [Thomas Stocker](https://github.com/sto-io-market-com) <sub>&#64;sto-io-market-com</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 281 | [Kami Blues](https://github.com/stromer71-cmd) <sub>&#64;stromer71-cmd</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 282 | [SVedana](https://github.com/svedana) <sub>&#64;svedana</sub> | **0** | 0 | <sub>Eschen, LIE</sub> |
-| 283 | [Sven Sauter](https://github.com/svesa) <sub>&#64;svesa</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 284 | [Tanja Kirn](https://github.com/tkirn) <sub>&#64;tkirn</sub> | **0** | 0 | <sub>Vaduz</sub> |
-| 285 | [tomschaepper](https://github.com/tomschaepper) <sub>&#64;tomschaepper</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
-| 286 | [ZedeFire](https://github.com/ZedeFire) <sub>&#64;ZedeFire</sub> | **0** | 0 | <sub>Vaduz</sub> |
-| 287 | [Jerik Eakins](https://github.com/Zombie-Ciao) <sub>&#64;Zombie-Ciao</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 251 | [Maria Semenova](https://github.com/m4r1y4s3m4n) <sub>&#64;m4r1y4s3m4n</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 252 | [Manawel](https://github.com/manawel) <sub>&#64;manawel</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 253 | [Marcel Portmann](https://github.com/MarcelPortmann73) <sub>&#64;MarcelPortmann73</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 254 | [Markus Sprenger](https://github.com/markussprenger-plugin-engineering) <sub>&#64;markussprenger-plugin-engineering</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 255 | [Marvin Delgardo](https://github.com/marvindelgardo) <sub>&#64;marvindelgardo</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 256 | [Mike](https://github.com/MikeGubser) <sub>&#64;MikeGubser</sub> | **0** | 0 | <sub>Vaduz</sub> |
+| 257 | [Michael Schmid](https://github.com/MikeLiechtenstein) <sub>&#64;MikeLiechtenstein</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 258 | [monexadmins](https://github.com/monexadmins) <sub>&#64;monexadmins</sub> | **0** | 0 | <sub>Balzers</sub> |
+| 259 | [Jason Monroe](https://github.com/monrjas) <sub>&#64;monrjas</sub> | **0** | 0 | <sub>Schann, Liechtenstein</sub> |
+| 260 | [Monty C. M. Metzger](https://github.com/montymetzger) <sub>&#64;montymetzger</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 261 | [mrTF007](https://github.com/mrTF007) <sub>&#64;mrTF007</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 262 | [Paul Atreides](https://github.com/Muaddib64) <sub>&#64;Muaddib64</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 263 | [Niklas Frick](https://github.com/nfsparq) <sub>&#64;nfsparq</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 264 | [Noah Gassner](https://github.com/noahgassner) <sub>&#64;noahgassner</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 265 | [Norbert Seeger Liechtenstein](https://github.com/norbert-seeger-liechtenstein) <sub>&#64;norbert-seeger-liechtenstein</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 266 | [palemorrow](https://github.com/palemorrow) <sub>&#64;palemorrow</sub> | **0** | 0 | <sub>Vaduz, Liechtenstein</sub> |
+| 267 | [Peter Gantenbein](https://github.com/PeterGantenbein) <sub>&#64;PeterGantenbein</sub> | **0** | 0 | <sub>SChaan</sub> |
+| 268 | [Peter Ritzer](https://github.com/PeterRitzer) <sub>&#64;PeterRitzer</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 269 | [Philipp Wittwer](https://github.com/philippwittwer) <sub>&#64;philippwittwer</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 270 | [Daniel Müller](https://github.com/phios-daniel-mueller) <sub>&#64;phios-daniel-mueller</sub> | **0** | 0 | <sub>Ruggell, Liechtenstein</sub> |
+| 271 | [PL DEV](https://github.com/PLDevelopment) <sub>&#64;PLDevelopment</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 272 | [Plectar](https://github.com/Plectar) <sub>&#64;Plectar</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 273 | [possessivamaluca](https://github.com/possessivamaluca) <sub>&#64;possessivamaluca</sub> | **0** | 0 | <sub>liechtenstein</sub> |
+| 274 | [Alfred Halbeisen](https://github.com/punkt3) <sub>&#64;punkt3</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 275 | [Sean Koch](https://github.com/SeanKoch) <sub>&#64;SeanKoch</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 276 | [Sven Gröschel](https://github.com/sgroeschel) <sub>&#64;sgroeschel</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 277 | [Shoaib Ashraf](https://github.com/ShoaibAshraf9909) <sub>&#64;ShoaibAshraf9909</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 278 | [Siriusstar18](https://github.com/Siriusstar18) <sub>&#64;Siriusstar18</sub> | **0** | 0 | <sub>vaduz</sub> |
+| 279 | [Sitewalk](https://github.com/SitewalkAdmin) <sub>&#64;SitewalkAdmin</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 280 | [Violence](https://github.com/SkuLzi) <sub>&#64;SkuLzi</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 281 | [SmartPlacesProtocol.io](https://github.com/SmartPlacesProtocol) <sub>&#64;SmartPlacesProtocol</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 282 | [stevenschubert](https://github.com/stevenschubert) <sub>&#64;stevenschubert</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 283 | [Steve Zimmer](https://github.com/stevezimmer) <sub>&#64;stevezimmer</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 284 | [Thomas Stocker](https://github.com/sto-io-market-com) <sub>&#64;sto-io-market-com</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 285 | [Kami Blues](https://github.com/stromer71-cmd) <sub>&#64;stromer71-cmd</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 286 | [SVedana](https://github.com/svedana) <sub>&#64;svedana</sub> | **0** | 0 | <sub>Eschen, LIE</sub> |
+| 287 | [Sven Sauter](https://github.com/svesa) <sub>&#64;svesa</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 288 | [Tanja Kirn](https://github.com/tkirn) <sub>&#64;tkirn</sub> | **0** | 0 | <sub>Vaduz</sub> |
+| 289 | [tomschaepper](https://github.com/tomschaepper) <sub>&#64;tomschaepper</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
+| 290 | [ZedeFire](https://github.com/ZedeFire) <sub>&#64;ZedeFire</sub> | **0** | 0 | <sub>Vaduz</sub> |
+| 291 | [Jerik Eakins](https://github.com/Zombie-Ciao) <sub>&#64;Zombie-Ciao</sub> | **0** | 0 | <sub>Liechtenstein</sub> |
 
 </details>
 
@@ -943,7 +947,7 @@
 | Triesen | 6 | █▏ | #9 <a href="https://github.com/tinatsina">&#64;tinatsina</a> |
 | Balzers | 5 | ▉ | #48 <a href="https://github.com/gitant83">&#64;gitant83</a> |
 | Eschen | 3 | ▌ | #99 <a href="https://github.com/catbears">&#64;catbears</a> |
-| Liechtenstein (LI) | 3 | ▌ | #141 <a href="https://github.com/icelookmaratkozlov">&#64;icelookmaratkozlov</a> |
+| Liechtenstein (LI) | 3 | ▌ | #143 <a href="https://github.com/icelookmaratkozlov">&#64;icelookmaratkozlov</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -954,7 +958,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 287 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 291 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/eylles"><img src="https://avatars.githubusercontent.com/u/33670677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eylles"><b>eylles</b></a><br><sub>&#64;eylles</sub></td>
 <td align="right"><b>71</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>

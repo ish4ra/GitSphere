@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>959</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;238k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>959</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;238k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MD.json">JSON</a>
 
 </div>
 
@@ -188,21 +188,21 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Aragas"><img src="https://avatars.githubusercontent.com/u/5411011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aragas"><b>Vitalii Mikhailov</b></a><br><sub>&#64;Aragas · 65 followers</sub></td>
-<td align="right"><b>2,353</b></td>
-<td align="right">1,334</td>
-<td align="right">422</td>
-<td align="right">586</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/alexandrmotologa"><img src="https://avatars.githubusercontent.com/u/68332976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandrmotologa"><b>Alexandr Motologa</b></a><br><sub>&#64;alexandrmotologa · 9 followers</sub></td>
 <td align="right"><b>2,312</b></td>
 <td align="right">2,208</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/Aragas"><img src="https://avatars.githubusercontent.com/u/5411011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aragas"><b>Vitalii Mikhailov</b></a><br><sub>&#64;Aragas · 65 followers</sub></td>
+<td align="right"><b>2,305</b></td>
+<td align="right">1,290</td>
+<td align="right">418</td>
+<td align="right">579</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -342,9 +342,9 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/maximmasiutin"><img src="https://avatars.githubusercontent.com/u/25011752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximmasiutin"><b>Maxim Masiutin</b></a><br><sub>&#64;maximmasiutin · 64 followers</sub></td>
-<td align="right"><b>1,294</b></td>
-<td align="right">541</td>
-<td align="right">703</td>
+<td align="right"><b>1,274</b></td>
+<td align="right">525</td>
+<td align="right">700</td>
 <td align="right">1</td>
 <td align="right">29</td>
 </tr>
@@ -1832,7 +1832,7 @@
 | 🥉 | [Soryn](https://github.com/50rayn) <sub>&#64;50rayn</sub> | **918** | #14 |
 | 4 | [Vitaliy Unguryan](https://github.com/Magistrus) <sub>&#64;Magistrus</sub> | **851** | #8 |
 | 5 | [ivanm696](https://github.com/ivanm696) <sub>&#64;ivanm696</sub> | **705** | #12 |
-| 6 | [Maxim Masiutin](https://github.com/maximmasiutin) <sub>&#64;maximmasiutin</sub> | **703** | #36 |
+| 6 | [Maxim Masiutin](https://github.com/maximmasiutin) <sub>&#64;maximmasiutin</sub> | **700** | #36 |
 | 7 | [Peter Radilov](https://github.com/Nemo-Illusionist) <sub>&#64;Nemo-Illusionist</sub> | **619** | #23 |
 | 8 | [Serghei](https://github.com/xyrolle) <sub>&#64;xyrolle</sub> | **590** | #24 |
 | 9 | [Ion Căliman](https://github.com/icaliman) <sub>&#64;icaliman</sub> | **531** | #9 |
@@ -1845,7 +1845,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Vitalii Mikhailov](https://github.com/Aragas) <sub>&#64;Aragas</sub> | **586** | #19 |
+| 🥇 | [Vitalii Mikhailov](https://github.com/Aragas) <sub>&#64;Aragas</sub> | **579** | #20 |
 | 🥈 | [Alexandru Sclearuc](https://github.com/asclearuc) <sub>&#64;asclearuc</sub> | **474** | #37 |
 | 🥉 | [Victor Maleca](https://github.com/powersemmi) <sub>&#64;powersemmi</sub> | **394** | #10 |
 | 4 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **392** | #45 |
@@ -1883,7 +1883,7 @@
 - **Measured:** 1,300 of 1,758 discovered developers (458 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 111 of 126 in round 2.
+- **Location discovery:** term 114 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

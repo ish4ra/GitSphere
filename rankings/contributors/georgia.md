@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;398k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;399k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GE.json">JSON</a>
 
 </div>
 
@@ -80,6 +80,15 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roxblnfk"><b>Aleksei Gagarin</b></a><br><sub>&#64;roxblnfk · 161 followers</sub></td>
+<td align="right"><b>7,935</b></td>
+<td align="right">4,922</td>
+<td align="right">2,067</td>
+<td align="right">442</td>
+<td align="right">465</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkomyno"><b>Alberto Schiabel</b></a><br><sub>&#64;jkomyno · 408 followers</sub></td>
 <td align="right"><b>7,497</b></td>
 <td align="right">5,668</td>
@@ -88,22 +97,13 @@
 <td align="right">34</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/zadykian"><img src="https://avatars.githubusercontent.com/u/42942521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zadykian"><b>Aleksandr Zadykian</b></a><br><sub>&#64;zadykian · 5 followers</sub></td>
 <td align="right"><b>7,010</b></td>
 <td align="right">3,819</td>
 <td align="right">2,144</td>
 <td align="right">311</td>
 <td align="right">727</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roxblnfk"><b>Aleksei Gagarin</b></a><br><sub>&#64;roxblnfk · 161 followers</sub></td>
-<td align="right"><b>6,675</b></td>
-<td align="right">4,143</td>
-<td align="right">1,682</td>
-<td align="right">392</td>
-<td align="right">419</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -773,20 +773,20 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/kalashnikovisme"><img src="https://avatars.githubusercontent.com/u/2001025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalashnikovisme"><b>Pavel Kalashnikov</b></a><br><sub>&#64;kalashnikovisme · 156 followers</sub></td>
-<td align="right"><b>976</b></td>
-<td align="right">857</td>
-<td align="right">107</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/magdachikhr-hub"><img src="https://avatars.githubusercontent.com/u/248456040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/magdachikhr-hub"><b>Magda Chikhradze</b></a><br><sub>&#64;magdachikhr-hub · 1 followers</sub></td>
 <td align="right"><b>972</b></td>
 <td align="right">865</td>
 <td align="right">7</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/kalashnikovisme"><img src="https://avatars.githubusercontent.com/u/2001025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalashnikovisme"><b>Pavel Kalashnikov</b></a><br><sub>&#64;kalashnikovisme · 156 followers</sub></td>
+<td align="right"><b>965</b></td>
+<td align="right">848</td>
+<td align="right">105</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1136,7 +1136,7 @@
 | 292 | [Rubo Vermishayn](https://github.com/RuVerr) <sub>&#64;RuVerr</sub> | **205** | 195 | 6 | 0 | 0 |
 | 293 | [Anano Kutchava](https://github.com/xranano) <sub>&#64;xranano</sub> | **203** | 169 | 17 | 1 | 0 |
 | 294 | [Aslan Dukaev](https://github.com/dukaev) <sub>&#64;dukaev</sub> | **202** | 172 | 26 | 0 | 0 |
-| 295 | [Pavel Evstigneev](https://github.com/Paxa) <sub>&#64;Paxa</sub> | **200** | 172 | 8 | 2 | 9 |
+| 295 | [Pavel Evstigneev](https://github.com/Paxa) <sub>&#64;Paxa</sub> | **200** | 173 | 8 | 2 | 8 |
 | 296 | [Anri Gogitidze](https://github.com/anrex019) <sub>&#64;anrex019</sub> | **200** | 136 | 62 | 0 | 0 |
 | 297 | [Anri Begeladze](https://github.com/4RN1) <sub>&#64;4RN1</sub> | **197** | 191 | 1 | 0 | 0 |
 | 298 | [Levan](https://github.com/LevanJokhadze) <sub>&#64;LevanJokhadze</sub> | **197** | 93 | 97 | 0 | 0 |
@@ -1869,15 +1869,15 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [David Meister](https://github.com/thedavidmeister) <sub>&#64;thedavidmeister</sub> | **4,057** | #2 |
-| 🥈 | [Aleksandr Zadykian](https://github.com/zadykian) <sub>&#64;zadykian</sub> | **2,144** | #8 |
+| 🥈 | [Aleksandr Zadykian](https://github.com/zadykian) <sub>&#64;zadykian</sub> | **2,144** | #9 |
 | 🥉 | [Aleksei Sviridkin](https://github.com/lexfrei) <sub>&#64;lexfrei</sub> | **2,071** | #3 |
 | 4 | [Darafei Praliaskouski](https://github.com/Komzpa) <sub>&#64;Komzpa</sub> | **2,069** | #6 |
-| 5 | [Nikita Pochaev](https://github.com/po4yka) <sub>&#64;po4yka</sub> | **1,804** | #1 |
-| 6 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **1,682** | #9 |
+| 5 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **2,067** | #7 |
+| 6 | [Nikita Pochaev](https://github.com/po4yka) <sub>&#64;po4yka</sub> | **1,804** | #1 |
 | 7 | [Ivan](https://github.com/ivanopcode) <sub>&#64;ivanopcode</sub> | **1,527** | #4 |
 | 8 | [Boris Kudriashov](https://github.com/yeroo) <sub>&#64;yeroo</sub> | **1,352** | #5 |
 | 9 | [Dmitry Zakharov](https://github.com/DZakh) <sub>&#64;DZakh</sub> | **1,195** | #31 |
-| 10 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **1,142** | #7 |
+| 10 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **1,142** | #8 |
 
 </details>
 
@@ -1890,12 +1890,12 @@
 | 🥈 | [Aleksei Sviridkin](https://github.com/lexfrei) <sub>&#64;lexfrei</sub> | **1,055** | #3 |
 | 🥉 | [George Mamadashvili](https://github.com/Mamaduka) <sub>&#64;Mamaduka</sub> | **1,017** | #17 |
 | 4 | [Drew Smirnoff](https://github.com/andrinoff) <sub>&#64;andrinoff</sub> | **769** | #12 |
-| 5 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **623** | #7 |
+| 5 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **623** | #8 |
 | 6 | [Rustam Akhmetov](https://github.com/taiberium) <sub>&#64;taiberium</sub> | **589** | #73 |
 | 7 | [Oleg Balunenko](https://github.com/obalunenko) <sub>&#64;obalunenko</sub> | **451** | #109 |
-| 8 | [Denis Makarov](https://github.com/limitofzero) <sub>&#64;limitofzero</sub> | **442** | #56 |
-| 9 | [Giorgi Khatiashvili](https://github.com/giorgikh93) <sub>&#64;giorgikh93</sub> | **401** | #76 |
-| 10 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **392** | #9 |
+| 8 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **442** | #7 |
+| 9 | [Denis Makarov](https://github.com/limitofzero) <sub>&#64;limitofzero</sub> | **442** | #56 |
+| 10 | [Giorgi Khatiashvili](https://github.com/giorgikh93) <sub>&#64;giorgikh93</sub> | **401** | #76 |
 
 </details>
 
@@ -1909,10 +1909,10 @@
 | 🥉 | [Boris Kudriashov](https://github.com/yeroo) <sub>&#64;yeroo</sub> | **1,570** | #5 |
 | 4 | [Dmitry Afonchenko](https://github.com/Undermove) <sub>&#64;Undermove</sub> | **794** | #20 |
 | 5 | [Drew Smirnoff](https://github.com/andrinoff) <sub>&#64;andrinoff</sub> | **761** | #12 |
-| 6 | [Aleksandr Zadykian](https://github.com/zadykian) <sub>&#64;zadykian</sub> | **727** | #8 |
+| 6 | [Aleksandr Zadykian](https://github.com/zadykian) <sub>&#64;zadykian</sub> | **727** | #9 |
 | 7 | [Renat Sarymsakov](https://github.com/ragnor-rs) <sub>&#64;ragnor-rs</sub> | **549** | #25 |
-| 8 | [David Chincharashvili](https://github.com/DavidTbilisi) <sub>&#64;DavidTbilisi</sub> | **438** | #13 |
-| 9 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **419** | #9 |
+| 8 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **465** | #7 |
+| 9 | [David Chincharashvili](https://github.com/DavidTbilisi) <sub>&#64;DavidTbilisi</sub> | **438** | #13 |
 | 10 | [Skuli Dropek](https://github.com/skulidropek) <sub>&#64;skulidropek</sub> | **248** | #30 |
 
 </details>

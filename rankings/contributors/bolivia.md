@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;242k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;243k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BO.json">JSON</a>
 
 </div>
 
@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/alphaonex86"><img src="https://avatars.githubusercontent.com/u/778581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alphaonex86"><b>BRULE Herman Jacques Roger</b></a><br><sub>&#64;alphaonex86 · 73 followers</sub></td>
-<td align="right"><b>2,547</b></td>
-<td align="right">2,516</td>
+<td align="right"><b>2,571</b></td>
+<td align="right">2,540</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -557,19 +557,19 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/TaniaPerezD"><img src="https://avatars.githubusercontent.com/u/160441663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaniaPerezD"><b>Tania Morelia Pérez Dick</b></a><br><sub>&#64;TaniaPerezD · 3 followers</sub></td>
-<td align="right"><b>701</b></td>
-<td align="right">544</td>
-<td align="right">141</td>
+<td><a href="https://github.com/cchura94"><img src="https://avatars.githubusercontent.com/u/15663327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cchura94"><b>Cristian Chura Poma</b></a><br><sub>&#64;cchura94 · 64 followers</sub></td>
+<td align="right"><b>702</b></td>
+<td align="right">599</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/cchura94"><img src="https://avatars.githubusercontent.com/u/15663327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cchura94"><b>Cristian Chura Poma</b></a><br><sub>&#64;cchura94 · 64 followers</sub></td>
-<td align="right"><b>695</b></td>
-<td align="right">592</td>
-<td align="right">2</td>
+<td><a href="https://github.com/TaniaPerezD"><img src="https://avatars.githubusercontent.com/u/160441663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaniaPerezD"><b>Tania Morelia Pérez Dick</b></a><br><sub>&#64;TaniaPerezD · 3 followers</sub></td>
+<td align="right"><b>701</b></td>
+<td align="right">544</td>
+<td align="right">141</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

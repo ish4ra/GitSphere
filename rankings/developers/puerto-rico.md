@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/thdelmas"><img src="https://avatars.githubusercontent.com/u/49293011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thdelmas"><b>Théophile Delmas</b></a><br><sub>&#64;thdelmas</sub></td>
 <td align="right"><b>123</b></td>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><sub>Paris / Barcelona</sub></td>
 </tr>
 <tr>

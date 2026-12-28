@@ -73,15 +73,15 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/Ricardolab01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ricardolab01/denise-audio-the-king"><b>Ricardolab01/denise-audio-the-king</b></a><br><sub>Denise Audio The King; dynamic EQ and saturation plugin for Windows desktop; per-band compression, harmonic drive and m…</sub></td>
-<td align="right"><b>610</b></td>
+<td><img src="https://github.com/firehillsnow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firehillsnow/strongdm"><b>firehillsnow/strongdm</b></a><br><sub>StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy with…</sub></td>
+<td align="right"><b>623</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/firehillsnow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firehillsnow/strongdm"><b>firehillsnow/strongdm</b></a><br><sub>StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy with…</sub></td>
-<td align="right"><b>606</b></td>
+<td><img src="https://github.com/Ricardolab01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ricardolab01/denise-audio-the-king"><b>Ricardolab01/denise-audio-the-king</b></a><br><sub>Denise Audio The King; dynamic EQ and saturation plugin for Windows desktop; per-band compression, harmonic drive and m…</sub></td>
+<td align="right"><b>610</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 62 stars; 150 attributed candidates are tracked.
-- 78 multi-repository owners are queued for expansion.
+- 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

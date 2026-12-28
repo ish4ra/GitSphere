@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/auser"><img src="https://avatars.githubusercontent.com/u/529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/auser"><b>Ari</b></a><br><sub>&#64;auser · 1,100 followers</sub></td>
+<td><a href="https://github.com/auser"><img src="https://avatars.githubusercontent.com/u/529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/auser"><b>Ari</b></a><br><sub>&#64;auser · 1,101 followers</sub></td>
 <td align="right"><b>16,256</b></td>
 <td align="right">9,271</td>
 <td align="right">5,683</td>
@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/kitlangton"><img src="https://avatars.githubusercontent.com/u/7587245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitlangton"><b>Kit Langton</b></a><br><sub>&#64;kitlangton · 2,857 followers</sub></td>
+<td><a href="https://github.com/kitlangton"><img src="https://avatars.githubusercontent.com/u/7587245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitlangton"><b>Kit Langton</b></a><br><sub>&#64;kitlangton · 2,865 followers</sub></td>
 <td align="right"><b>15,579</b></td>
 <td align="right">10,249</td>
 <td align="right">4,704</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/dmarx"><img src="https://avatars.githubusercontent.com/u/1466881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmarx"><b>David Marx</b></a><br><sub>&#64;dmarx · 580 followers</sub></td>
+<td><a href="https://github.com/dmarx"><img src="https://avatars.githubusercontent.com/u/1466881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmarx"><b>David Marx</b></a><br><sub>&#64;dmarx · 579 followers</sub></td>
 <td align="right"><b>13,009</b></td>
 <td align="right">3,159</td>
 <td align="right">2,075</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentcdodds"><b>Kent C. Dodds</b></a><br><sub>&#64;kentcdodds · 36,357 followers</sub></td>
+<td><a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentcdodds"><b>Kent C. Dodds</b></a><br><sub>&#64;kentcdodds · 36,359 followers</sub></td>
 <td align="right"><b>12,922</b></td>
 <td align="right">7,893</td>
 <td align="right">4,808</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw · 18,689 followers</sub></td>
+<td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw · 18,690 followers</sub></td>
 <td align="right"><b>7,515</b></td>
 <td align="right">5,970</td>
 <td align="right">965</td>

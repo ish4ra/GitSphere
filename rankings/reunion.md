@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 442</sub></a> | <a href="./contributors/reunion.md">🔥<br><sub>Contributors</sub><br><sub>🟢 185</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 444</sub></a> | <a href="./contributors/reunion.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/snip"><b>edouard-claude/snip</b></a><br><sub>CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rt…</sub></td>
-<td align="right"><b>495</b></td>
+<td align="right"><b>496</b></td>
 <td align="right">54</td>
 <td>Go</td>
 </tr>
@@ -332,80 +332,80 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/theo-futol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theo-futol/xAdminV2"><b>theo-futol/xAdminV2</b></a> <sub>archived</sub><br><sub>Admin menu RUI V2 opti 0.01ms.</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>Lua</td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><img src="https://github.com/fvsch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fvsch/servitsy"><b>fvsch/servitsy</b></a><br><sub>Small, local HTTP server for static files</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Yato97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yato97/XmlParseur"><b>Yato97/XmlParseur</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><img src="https://github.com/elmarco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elmarco/freerdp-rs"><b>elmarco/freerdp-rs</b></a><br><sub>FreeRDP</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">17</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><img src="https://github.com/ludochane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ludochane/docker-atlas-hbase-solr-zookeeper"><b>ludochane/docker-atlas-hbase-solr-zookeeper</b></a><br><sub>Docker containers for Apache Atlas, HBase, Solr and Zookeeper</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><img src="https://github.com/SimplonReunion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimplonReunion/developpeur-web"><b>SimplonReunion/developpeur-web</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><img src="https://github.com/jeromejaglale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeromejaglale/laravel-github-webhook"><b>jeromejaglale/laravel-github-webhook</b></a><br><sub>Using a GitHub webhook with Laravel</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><img src="https://github.com/neil-the-nice-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neil-the-nice-dev/Crypto-data-downloader"><b>neil-the-nice-dev/Crypto-data-downloader</b></a><br><sub>This repository contains a Python script that allows users to fetch historical OHLCV (Open, High, Low, Close, Volume) d…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><img src="https://github.com/theo-futol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theo-futol/xImpots"><b>theo-futol/xImpots</b></a> <sub>archived</sub><br><sub>Script d&#39;impôts opti 0.00ms.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><img src="https://github.com/0x346e3730.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x346e3730/DayZ-BigBrother"><b>0x346e3730/DayZ-BigBrother</b></a><br><sub>Discord bot that reports DayZ admin logs to a specific text channel</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/instagram-bot"><b>edouard-claude/instagram-bot</b></a><br><sub>Another Instagram Bot to increase your followers in Golang</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/theo-futol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theo-futol/xAdminV2"><b>theo-futol/xAdminV2</b></a> <sub>archived</sub><br><sub>Admin menu RUI V2 opti 0.01ms.</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td>Lua</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -738,10 +738,10 @@
 | PHP | 8 | ████▋ | 333 | #6 <a href="https://github.com/fvsch/kirby-staticbuilder">fvsch/kirby-staticbuilder</a> |
 | Java | 7 | ████ | 137 | #7 <a href="https://github.com/alwyn974/MinecraftBOT">alwyn974/MinecraftBOT</a> |
 | No language detected | 6 | ███▍ | 351 | #3 <a href="https://github.com/Diablolend/Alternative-A2DP-Driver">Diablolend/Alternative-A2DP-Driver</a> |
-| Go | 4 | ██▎ | 516 | #1 <a href="https://github.com/edouard-claude/snip">edouard-claude/snip</a> |
+| Go | 4 | ██▎ | 517 | #1 <a href="https://github.com/edouard-claude/snip">edouard-claude/snip</a> |
 | Haskell | 4 | ██▎ | 106 | #10 <a href="https://github.com/guibou/PyF">guibou/PyF</a> |
 | CSS | 4 | ██▎ | 24 | #65 <a href="https://github.com/fvsch/sass-mq-build">fvsch/sass-mq-build</a> |
-| Lua | 4 | ██▎ | 24 | #45 <a href="https://github.com/theo-futol/xAdminV2">theo-futol/xAdminV2</a> |
+| Lua | 4 | ██▎ | 23 | #52 <a href="https://github.com/theo-futol/xImpots">theo-futol/xImpots</a> |
 | HTML | 3 | █▊ | 118 | #9 <a href="https://github.com/jonathan-pyt/pepite">jonathan-pyt/pepite</a> |
 | Perl | 3 | █▊ | 44 | #18 <a href="https://github.com/DSIMB/SWORD2">DSIMB/SWORD2</a> |
 | Jupyter Notebook | 3 | █▊ | 31 | #24 <a href="https://github.com/DSIMB/PoincareMSA">DSIMB/PoincareMSA</a> |

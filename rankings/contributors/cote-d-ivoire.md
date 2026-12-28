@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papac"><b>Franck DAKIA</b></a><br><sub>&#64;papac · 141 followers</sub></td>
-<td align="right"><b>918</b></td>
-<td align="right">726</td>
-<td align="right">186</td>
-<td align="right">2</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/keuming"><img src="https://avatars.githubusercontent.com/u/118872733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keuming"><b>TOMA KEUMINGO REMI</b></a><br><sub>&#64;keuming · 0 followers</sub></td>
 <td align="right"><b>896</b></td>
 <td align="right">880</td>
@@ -223,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/moasko"><img src="https://avatars.githubusercontent.com/u/42101671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moasko"><b>moasko.dev</b></a><br><sub>&#64;moasko · 113 followers</sub></td>
 <td align="right"><b>894</b></td>
 <td align="right">785</td>
@@ -232,13 +223,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Komoe-ctrl"><img src="https://avatars.githubusercontent.com/u/184369311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Komoe-ctrl"><b>Komoe Komoe Emile</b></a><br><sub>&#64;Komoe-ctrl · 9 followers</sub></td>
 <td align="right"><b>850</b></td>
 <td align="right">620</td>
 <td align="right">215</td>
 <td align="right">0</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papac"><b>Franck DAKIA</b></a><br><sub>&#64;papac · 141 followers</sub></td>
+<td align="right"><b>847</b></td>
+<td align="right">671</td>
+<td align="right">170</td>
+<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -1443,18 +1443,18 @@
 | 591 | [K.Gauthier kader wilfried](https://github.com/Gauthier7312) <sub>&#64;Gauthier7312</sub> | **23** | 15 | 1 | 0 | 0 |
 | 592 | [AMIAN ATTOBRA JEAN CHARLY](https://github.com/Chaarly15) <sub>&#64;Chaarly15</sub> | **23** | 14 | 3 | 0 | 0 |
 | 593 | [Emmanuel Kouame](https://github.com/emmanuelkouame1321) <sub>&#64;emmanuelkouame1321</sub> | **23** | 14 | 0 | 0 | 0 |
-| 594 | [Frederic Boye](https://github.com/boyeClaude) <sub>&#64;boyeClaude</sub> | **23** | 12 | 3 | 1 | 0 |
-| 595 | [Expedit ALAGBE](https://github.com/esacodebj) <sub>&#64;esacodebj</sub> | **22** | 20 | 0 | 0 | 0 |
-| 596 | [MAËL YAO](https://github.com/Mael-Yao03) <sub>&#64;Mael-Yao03</sub> | **22** | 20 | 0 | 0 | 0 |
-| 597 | [Konan Koffi Innocent](https://github.com/Innocentkonan93) <sub>&#64;Innocentkonan93</sub> | **22** | 20 | 0 | 0 | 0 |
-| 598 | [lechefescargot](https://github.com/lechefescargot) <sub>&#64;lechefescargot</sub> | **22** | 20 | 0 | 0 | 0 |
-| 599 | [Aziz Soulé](https://github.com/azizsoule) <sub>&#64;azizsoule</sub> | **22** | 19 | 2 | 0 | 0 |
-| 600 | [Gérald M&#39;Bahia](https://github.com/yobright) <sub>&#64;yobright</sub> | **22** | 18 | 0 | 0 | 0 |
-| 601 | [armandloukou36-bot](https://github.com/armandloukou36-bot) <sub>&#64;armandloukou36-bot</sub> | **22** | 18 | 0 | 0 | 0 |
-| 602 | [JHL](https://github.com/Jadi225) <sub>&#64;Jadi225</sub> | **22** | 18 | 0 | 0 | 0 |
-| 603 | [Lionel KOUAKOU](https://github.com/Casper225) <sub>&#64;Casper225</sub> | **22** | 17 | 0 | 0 | 0 |
-| 604 | [Gue Arthur](https://github.com/GueArthurGildas) <sub>&#64;GueArthurGildas</sub> | **22** | 17 | 0 | 0 | 0 |
-| 605 | [Eliphaz](https://github.com/eliphhaz) <sub>&#64;eliphhaz</sub> | **22** | 15 | 0 | 0 | 0 |
+| 594 | [Expedit ALAGBE](https://github.com/esacodebj) <sub>&#64;esacodebj</sub> | **22** | 20 | 0 | 0 | 0 |
+| 595 | [MAËL YAO](https://github.com/Mael-Yao03) <sub>&#64;Mael-Yao03</sub> | **22** | 20 | 0 | 0 | 0 |
+| 596 | [Konan Koffi Innocent](https://github.com/Innocentkonan93) <sub>&#64;Innocentkonan93</sub> | **22** | 20 | 0 | 0 | 0 |
+| 597 | [lechefescargot](https://github.com/lechefescargot) <sub>&#64;lechefescargot</sub> | **22** | 20 | 0 | 0 | 0 |
+| 598 | [Aziz Soulé](https://github.com/azizsoule) <sub>&#64;azizsoule</sub> | **22** | 19 | 2 | 0 | 0 |
+| 599 | [Gérald M&#39;Bahia](https://github.com/yobright) <sub>&#64;yobright</sub> | **22** | 18 | 0 | 0 | 0 |
+| 600 | [armandloukou36-bot](https://github.com/armandloukou36-bot) <sub>&#64;armandloukou36-bot</sub> | **22** | 18 | 0 | 0 | 0 |
+| 601 | [JHL](https://github.com/Jadi225) <sub>&#64;Jadi225</sub> | **22** | 18 | 0 | 0 | 0 |
+| 602 | [Lionel KOUAKOU](https://github.com/Casper225) <sub>&#64;Casper225</sub> | **22** | 17 | 0 | 0 | 0 |
+| 603 | [Gue Arthur](https://github.com/GueArthurGildas) <sub>&#64;GueArthurGildas</sub> | **22** | 17 | 0 | 0 | 0 |
+| 604 | [Eliphaz](https://github.com/eliphhaz) <sub>&#64;eliphhaz</sub> | **22** | 15 | 0 | 0 | 0 |
+| 605 | [Frederic Boye](https://github.com/boyeClaude) <sub>&#64;boyeClaude</sub> | **22** | 11 | 3 | 1 | 0 |
 | 606 | [Oura Max-Joel Affi](https://github.com/OMaxJoel) <sub>&#64;OMaxJoel</sub> | **22** | 10 | 0 | 0 | 0 |
 | 607 | [BrouYao](https://github.com/marcEml) <sub>&#64;marcEml</sub> | **21** | 19 | 0 | 0 | 0 |
 | 608 | [sidoumark](https://github.com/oumark) <sub>&#64;oumark</sub> | **21** | 18 | 0 | 0 | 0 |
@@ -1877,7 +1877,7 @@
 | 7 | [PATRICK](https://github.com/SOMET1010) <sub>&#64;SOMET1010</sub> | **358** | #3 |
 | 8 | [Luc B. Perussault-Diallo](https://github.com/luuuc) <sub>&#64;luuuc</sub> | **263** | #6 |
 | 9 | [KOUADIO Houphouët](https://github.com/houphouet) <sub>&#64;houphouet</sub> | **241** | #36 |
-| 10 | [Komoe Komoe Emile](https://github.com/Komoe-ctrl) <sub>&#64;Komoe-ctrl</sub> | **215** | #24 |
+| 10 | [Komoe Komoe Emile](https://github.com/Komoe-ctrl) <sub>&#64;Komoe-ctrl</sub> | **215** | #23 |
 
 </details>
 

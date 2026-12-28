@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/manulthanura"><img src="https://avatars.githubusercontent.com/u/91767649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manulthanura"><b>Manul Thanura</b></a><br><sub>&#64;manulthanura</sub></td>
-<td align="right"><b>1,083</b></td>
+<td align="right"><b>1,082</b></td>
 <td align="right">45</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/kasvith"><img src="https://avatars.githubusercontent.com/u/13379595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasvith"><b>Kasun Vithanage</b></a><br><sub>&#64;kasvith</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">269</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -797,9 +797,9 @@
 | 163 | [VehanRajintha](https://github.com/VehanRajintha) <sub>&#64;VehanRajintha</sub> | **130** | 46 | <sub>Colombo Sri Lanka</sub> |
 | 164 | [Lahiru heshan](https://github.com/Heshan-Lahiru) <sub>&#64;Heshan-Lahiru</sub> | **130** | 35 | <sub>Sri Lanka</sub> |
 | 165 | [John Kener](https://github.com/John-kener) <sub>&#64;John-kener</sub> | **129** | 23 | <sub>Sri Lanka</sub> |
-| 166 | [Udyogi Siphara](https://github.com/udyogi-siphara) <sub>&#64;udyogi-siphara</sub> | **128** | 17 | <sub>Bibile.Sri Lanka</sub> |
-| 167 | [Kesavan Selvarajah](https://github.com/KesavanSelvarajah) <sub>&#64;KesavanSelvarajah</sub> | **128** | 8 | <sub>Kelaniya, SriLanka</sub> |
-| 168 | [Ahaz Fernando](https://github.com/ahazfernando) <sub>&#64;ahazfernando</sub> | **127** | 67 | <sub>Kandy, Sri Lanka</sub> |
+| 166 | [Ahaz Fernando](https://github.com/ahazfernando) <sub>&#64;ahazfernando</sub> | **128** | 67 | <sub>Kandy, Sri Lanka</sub> |
+| 167 | [Udyogi Siphara](https://github.com/udyogi-siphara) <sub>&#64;udyogi-siphara</sub> | **128** | 17 | <sub>Bibile.Sri Lanka</sub> |
+| 168 | [Kesavan Selvarajah](https://github.com/KesavanSelvarajah) <sub>&#64;KesavanSelvarajah</sub> | **128** | 8 | <sub>Kelaniya, SriLanka</sub> |
 | 169 | [Chatura Dilan](https://github.com/chaturadilan) <sub>&#64;chaturadilan</sub> | **127** | 56 | <sub>Colombo, Sri Lanka</sub> |
 | 170 | [Theena Kumaragurunathan](https://github.com/MiragianCycle) <sub>&#64;MiragianCycle</sub> | **127** | 56 | <sub>Sri Lanka</sub> |
 | 171 | [Suran Sandeepa](https://github.com/SuranSandeepa) <sub>&#64;SuranSandeepa</sub> | **126** | 95 | <sub>Sri Lanka</sub> |
@@ -813,9 +813,9 @@
 | 179 | [Parimalakanthan Sajeevan](https://github.com/rjsajee) <sub>&#64;rjsajee</sub> | **124** | 19 | <sub>Vavuniya, Srilanka</sub> |
 | 180 | [waZath](https://github.com/WasathTheekshana) <sub>&#64;WasathTheekshana</sub> | **123** | 114 | <sub>Sri Lanka</sub> |
 | 181 | [Chandula Janith](https://github.com/RedEdge967) <sub>&#64;RedEdge967</sub> | **123** | 68 | <sub>Colombo, Sri Lanka</sub> |
-| 182 | [Dilshan G.A.M](https://github.com/DilshanGAM) <sub>&#64;DilshanGAM</sub> | **122** | 71 | <sub>Galle, Sri Lanka.</sub> |
-| 183 | [Thilina Jayamal](https://github.com/ThilinaJayamal) <sub>&#64;ThilinaJayamal</sub> | **122** | 51 | <sub>Matara, Sri Lanka</sub> |
-| 184 | [Yasantha Hettiarachchi](https://github.com/yasantha) <sub>&#64;yasantha</sub> | **122** | 11 | <sub>SriLanka</sub> |
+| 182 | [Thilina Jayamal](https://github.com/ThilinaJayamal) <sub>&#64;ThilinaJayamal</sub> | **123** | 51 | <sub>Matara, Sri Lanka</sub> |
+| 183 | [Yasantha Hettiarachchi](https://github.com/yasantha) <sub>&#64;yasantha</sub> | **123** | 11 | <sub>SriLanka</sub> |
+| 184 | [Dilshan G.A.M](https://github.com/DilshanGAM) <sub>&#64;DilshanGAM</sub> | **122** | 71 | <sub>Galle, Sri Lanka.</sub> |
 | 185 | [Chamodi Jayathilaka](https://github.com/chamodi08jaya) <sub>&#64;chamodi08jaya</sub> | **121** | 159 | <sub>Colombo, Sri Lanka</sub> |
 | 186 | [Yohan Malshika](https://github.com/yohanym95) <sub>&#64;yohanym95</sub> | **121** | 146 | <sub>Kalutara</sub> |
 | 187 | [Shamodha Sahan](https://github.com/shamodhas) <sub>&#64;shamodhas</sub> | **121** | 139 | <sub>Panadura, Sri Lanka</sub> |

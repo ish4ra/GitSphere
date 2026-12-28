@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/Arcadio-1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arcadio-1/Taraneh_v1"><b>Arcadio-1/Taraneh&#95;v1</b></a><br><sub>Digikala-style e-commerce &amp; blog built with Next.js 14, TypeScript, Tailwind, Prisma, MongoDB, Redis, NextAuth, Zod, Re…</sub></td>
-<td align="right"><b>381</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
@@ -677,50 +677,50 @@
 <td align="right">94</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Server"><b>IRNova/Nova-Server</b></a><br><sub>Self-hosted, censorship-resistant proxy server with an all-in-one admin panel for Xray-core, sing-box, Hysteria2, and A…</sub></td>
 <td align="right"><b>367</b></td>
-<td align="right">91</td>
+<td align="right">92</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/ali-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ali-master/rule-engine"><b>ali-master/rule-engine</b></a><br><sub>The ultimate JSON-based rule engine that turns complex business logic into declarative configurations. Built for develo…</sub></td>
+<td align="right"><b>367</b></td>
+<td align="right">9</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/Mds92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mds92/MD.BootstrapPersianDateTimePicker"><b>Mds92/MD.BootstrapPersianDateTimePicker</b></a><br><sub>Bootstrap Persian/Gregorian Date Time Picker</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">103</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/EPPlus.Core"><b>VahidN/EPPlus.Core</b></a> <sub>archived</sub><br><sub>EPPlus.Core is an unofficial port of the EPPlus library to .NET Core</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">87</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/cf-ip-scanner-py"><b>vfarid/cf-ip-scanner-py</b></a><br><sub>Cloudflare&#39;s IP Scanner in Python</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">72</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ehsan-mohammadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ehsan-mohammadi/Aim-IK"><b>ehsan-mohammadi/Aim-IK</b></a><br><sub>A Unity package, to procedurally orientate the character&#39;s head (and spine) in a direction without using any animation…</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">30</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ghost1372.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghost1372/DevWinUI"><b>ghost1372/DevWinUI</b></a><br><sub>DevWinUI is a collection of useful classes, controls, styles, and codes for WinUI 3. Create a WinUI app in less than a…</sub></td>
 <td align="right"><b>357</b></td>
-<td align="right">39</td>
+<td align="right">38</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/kavaan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kavaan/awesome-clean-code-projects-across-languages-and-framework"><b>kavaan/awesome-clean-code-projects-across-languages-and-framework</b></a><br><sub>Explore a curated list of awesome clean code projects across various programming languages and frameworks. Perfect for…</sub></td>
-<td align="right"><b>354</b></td>
-<td align="right">70</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -734,10 +734,10 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 15 | ████████ | 26k | #2 <a href="https://github.com/MatrixTM/MHDDoS">MatrixTM/MHDDoS</a> |
 | C# | 12 | ██████▍ | 9.0k | #8 <a href="https://github.com/bezzad/Downloader">bezzad/Downloader</a> |
+| TypeScript | 10 | █████▍ | 5.8k | #10 <a href="https://github.com/vfarid/v2ray-worker">vfarid/v2ray-worker</a> |
 | JavaScript | 9 | ████▊ | 8.3k | #5 <a href="https://github.com/IRNova/NovaWorker">IRNova/NovaWorker</a> |
-| TypeScript | 9 | ████▊ | 5.4k | #10 <a href="https://github.com/vfarid/v2ray-worker">vfarid/v2ray-worker</a> |
 | PHP | 9 | ████▊ | 5.0k | #21 <a href="https://github.com/shetabit/payment">shetabit/payment</a> |
-| No language detected | 8 | ████▎ | 19k | #3 <a href="https://github.com/rzashakeri/beautify-github-profile">rzashakeri/beautify-github-profile</a> |
+| No language detected | 7 | ███▊ | 19k | #3 <a href="https://github.com/rzashakeri/beautify-github-profile">rzashakeri/beautify-github-profile</a> |
 | HTML | 6 | ███▎ | 9.5k | #4 <a href="https://github.com/ultrasecurity/Storm-Breaker">ultrasecurity/Storm-Breaker</a> |
 | Go | 6 | ███▎ | 3.6k | #26 <a href="https://github.com/IRNova/Nova-Proxy-App">IRNova/Nova-Proxy-App</a> |
 | Shell | 6 | ███▎ | 3.3k | #16 <a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller">HirbodBehnam/MTProtoProxyInstaller</a> |
@@ -760,7 +760,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 354 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 357 stars; 150 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

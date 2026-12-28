@@ -5,7 +5,7 @@
 "country": {"code":"JE","name":"Jersey","slug":"jersey"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":68,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":17,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":68,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":17,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDY1NjAzMg==","name":"java","nameWithOwner":"structurizr/java","url":"https://github.com/structurizr/java","description":"Structurizr for Java","stars":1135,"forks":320,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-06-09T17:44:57Z","pushedAt":"2026-02-01T14:29:40Z","archived":true,"owner":{"login":"structurizr","name":"Structurizr","type":"Organization","url":"https://github.com/structurizr","location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOWKbWJw","name":"atlas","nameWithOwner":"papapitufo/atlas","url":"https://github.com/papapitufo/atlas","description":"Claude Code plugin: see a codebase as nested boxes, and what changed","stars":1004,"forks":78,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2026-12-07T16:42:54Z","pushedAt":"2026-12-24T03:45:50Z","archived":false,"owner":{"login":"papapitufo","name":"Roberto Moller","type":"User","url":"https://github.com/papapitufo","location":"North Jersey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNDA0NDg5Mzc=","name":"vebraaltowrapper","nameWithOwner":"Jegard/vebraaltowrapper","url":"https://github.com/Jegard/vebraaltowrapper","description":"DEPRECATED - Import properties from the estate agency software Vebra Alto into Craft CMS 3","stars":4,"forks":4,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2018-07-10T15:00:26Z","pushedAt":"2023-01-09T16:50:06Z","archived":false,"owner":{"login":"Jegard","name":"Luca Jégard","type":"User","url":"https://github.com/Jegard","location":"Jersey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk5NTg5MTc0OA==","name":"citypay-pan-search","nameWithOwner":"citypay/citypay-pan-search","url":"https://github.com/citypay/citypay-pan-search","description":"CityPay's PAN search is a Scala/Java sensitive data discovery tool for searching locations for the existence of sensitive primary cardholder data.","stars":4,"forks":2,"primaryLanguage":"Scala","license":{"spdxId":"MIT"},"createdAt":"2017-06-30T13:38:30Z","pushedAt":"2018-06-29T11:00:42Z","archived":false,"owner":{"login":"citypay","name":"CityPay","type":"Organization","url":"https://github.com/citypay","location":"Jersey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "38ff192c932bffa2",
-"updatedAt": "2026-12-28T00:31:31.110Z",
+"contentHash": "66ac30831b461adb",
+"updatedAt": "2026-12-28T02:00:44.244Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-28T00:31:31.110Z"
+"generatedAt": "2026-12-28T02:00:44.244Z"
 }

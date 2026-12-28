@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;170k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;170k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MM.json">JSON</a>
 
 </div>
 
@@ -117,17 +117,17 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/mixin27"><img src="https://avatars.githubusercontent.com/u/12999232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mixin27"><b>Kyaw Zayar Tun</b></a><br><sub>&#64;mixin27 · 154 followers</sub></td>
-<td align="right"><b>2,229</b></td>
-<td align="right">1,778</td>
-<td align="right">361</td>
+<td align="right"><b>2,242</b></td>
+<td align="right">1,773</td>
+<td align="right">378</td>
 <td align="right">0</td>
 <td align="right">42</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/thixpin"><img src="https://avatars.githubusercontent.com/u/6492082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thixpin"><b>Soe Thura &#64; thixpin</b></a><br><sub>&#64;thixpin · 156 followers</sub></td>
-<td align="right"><b>2,110</b></td>
-<td align="right">2,082</td>
+<td align="right"><b>2,116</b></td>
+<td align="right">2,088</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">5</td>
@@ -449,6 +449,15 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/ROM-robotics"><img src="https://avatars.githubusercontent.com/u/26279204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ROM-robotics"><b>ROM Robotics</b></a><br><sub>&#64;ROM-robotics · 154 followers</sub></td>
+<td align="right"><b>674</b></td>
+<td align="right">590</td>
+<td align="right">4</td>
+<td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/ath1t"><img src="https://avatars.githubusercontent.com/u/62309592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ath1t"><b>Thio</b></a><br><sub>&#64;ath1t · 0 followers</sub></td>
 <td align="right"><b>668</b></td>
 <td align="right">565</td>
@@ -457,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/minthanthtoo"><img src="https://avatars.githubusercontent.com/u/4547614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minthanthtoo"><b>Min Thant Htoo</b></a><br><sub>&#64;minthanthtoo · 11 followers</sub></td>
 <td align="right"><b>659</b></td>
 <td align="right">616</td>
@@ -466,21 +475,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/Biak18"><img src="https://avatars.githubusercontent.com/u/158708724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Biak18"><b>Chan Toe Whan</b></a><br><sub>&#64;Biak18 · 13 followers</sub></td>
 <td align="right"><b>656</b></td>
 <td align="right">613</td>
 <td align="right">27</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/ROM-robotics"><img src="https://avatars.githubusercontent.com/u/26279204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ROM-robotics"><b>ROM Robotics</b></a><br><sub>&#64;ROM-robotics · 154 followers</sub></td>
-<td align="right"><b>646</b></td>
-<td align="right">556</td>
-<td align="right">4</td>
-<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1872,7 +1872,7 @@
 | 🥈 | [Aung Pyae Sone](https://github.com/AungPyaeSoneUCS) <sub>&#64;AungPyaeSoneUCS</sub> | **1,024** | #5 |
 | 🥉 | [Kyaw Wanna](https://github.com/KyawWannaBL) <sub>&#64;KyawWannaBL</sub> | **480** | #7 |
 | 4 | [Aung Phone Khant](https://github.com/Morris-Zin) <sub>&#64;Morris-Zin</sub> | **420** | #13 |
-| 5 | [Kyaw Zayar Tun](https://github.com/mixin27) <sub>&#64;mixin27</sub> | **361** | #11 |
+| 5 | [Kyaw Zayar Tun](https://github.com/mixin27) <sub>&#64;mixin27</sub> | **378** | #11 |
 | 6 | [Thura Htet Aung](https://github.com/thurahtetaung) <sub>&#64;thurahtetaung</sub> | **329** | #39 |
 | 7 | [Thant Htoo Aung](https://github.com/thanthtooaung-coding) <sub>&#64;thanthtooaung-coding</sub> | **228** | #21 |
 | 8 | [Myo Myint Aung](https://github.com/myomyintaung512) <sub>&#64;myomyintaung512</sub> | **226** | #154 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,382 discovered developers (1,082 awaiting measurement).
+- **Measured:** 1,300 of 2,385 discovered developers (1,085 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 43 of 161 in round 1.
+- **Location discovery:** term 46 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;159k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;159k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PS.json">JSON</a>
 
 </div>
 
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/mhmdio"><img src="https://avatars.githubusercontent.com/u/11231023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhmdio"><b>Mohammed Almusaddar</b></a><br><sub>&#64;mhmdio · 123 followers</sub></td>
+<td><a href="https://github.com/mhmdio"><img src="https://avatars.githubusercontent.com/u/11231023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhmdio"><b>Mohammed Almusaddar</b></a><br><sub>&#64;mhmdio · 124 followers</sub></td>
 <td align="right"><b>386</b></td>
 <td align="right">272</td>
 <td align="right">81</td>
@@ -958,7 +958,7 @@
 | 122 | [Mohammed Salem](https://github.com/mohammedsalem1) <sub>&#64;mohammedsalem1</sub> | **299** | 228 | 52 | 1 | 13 |
 | 123 | [Jibreel Burnat](https://github.com/jibreel1122) <sub>&#64;jibreel1122</sub> | **298** | 264 | 4 | 0 | 0 |
 | 124 | [Marah Zaid](https://github.com/MarahZaid) <sub>&#64;MarahZaid</sub> | **298** | 251 | 23 | 0 | 0 |
-| 125 | [Mohammed Naji](https://github.com/mohammed-naji) <sub>&#64;mohammed-naji</sub> | **297** | 270 | 1 | 0 | 0 |
+| 125 | [Mohammed Naji](https://github.com/mohammed-naji) <sub>&#64;mohammed-naji</sub> | **295** | 268 | 1 | 0 | 0 |
 | 126 | [Yousef Shabib](https://github.com/YousefShabib) <sub>&#64;YousefShabib</sub> | **294** | 254 | 24 | 0 | 0 |
 | 127 | [Montaser Hussam](https://github.com/Montaser778) <sub>&#64;Montaser778</sub> | **291** | 280 | 0 | 0 | 0 |
 | 128 | [Osama Abu Saleh](https://github.com/osaod73) <sub>&#64;osaod73</sub> | **289** | 270 | 0 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,300 of 1,867 discovered developers (567 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 113 of 141 in round 1.
+- **Location discovery:** term 116 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

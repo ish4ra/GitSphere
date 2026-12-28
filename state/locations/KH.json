@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T18:21:37.692Z",
 "terms": {"count":174,"fingerprint":"174:3acc9df8"},
-"termIndex": 32,
+"termIndex": 33,
 "specIndex": 0,
-"active": {"term":"Phnom Penh","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T15:45:10Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T07:30:20.297Z","stats":{"splits":30,"leaves":30,"pages":107}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":372,"pages":312,"accounts":10110},
-"updatedAt": "2026-12-23T07:30:20.297Z"
+"stats": {"requests":378,"pages":318,"accounts":10383},
+"updatedAt": "2026-12-28T01:32:03.099Z"
 }

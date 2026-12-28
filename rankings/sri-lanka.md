@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralino.js"><b>neutralinojs/neutralino.js</b></a><br><sub>JavaScript API for Neutralinojs</sub></td>
 <td align="right"><b>356</b></td>
-<td align="right">140</td>
+<td align="right">142</td>
 <td>TypeScript</td>
 </tr>
 <tr>

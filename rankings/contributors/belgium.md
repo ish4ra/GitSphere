@@ -405,11 +405,11 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/snicoll"><img src="https://avatars.githubusercontent.com/u/490484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snicoll"><b>Stéphane Nicoll</b></a><br><sub>&#64;snicoll · 2,547 followers</sub></td>
-<td align="right"><b>5,326</b></td>
-<td align="right">3,405</td>
+<td align="right"><b>5,161</b></td>
+<td align="right">3,289</td>
 <td align="right">6</td>
-<td align="right">18</td>
-<td align="right">1,891</td>
+<td align="right">14</td>
+<td align="right">1,846</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -810,11 +810,11 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/ja7ad"><img src="https://avatars.githubusercontent.com/u/56496801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ja7ad"><b>Javad Rajabzadeh</b></a><br><sub>&#64;ja7ad · 571 followers</sub></td>
-<td align="right"><b>2,799</b></td>
-<td align="right">2,446</td>
-<td align="right">166</td>
-<td align="right">124</td>
-<td align="right">32</td>
+<td align="right"><b>2,774</b></td>
+<td align="right">2,421</td>
+<td align="right">165</td>
+<td align="right">125</td>
+<td align="right">33</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -846,11 +846,11 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/nojaf"><img src="https://avatars.githubusercontent.com/u/2621499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nojaf"><b>Florian Verdonck</b></a><br><sub>&#64;nojaf · 147 followers</sub></td>
-<td align="right"><b>2,722</b></td>
-<td align="right">1,790</td>
-<td align="right">418</td>
-<td align="right">289</td>
-<td align="right">185</td>
+<td align="right"><b>2,729</b></td>
+<td align="right">1,796</td>
+<td align="right">419</td>
+<td align="right">284</td>
+<td align="right">191</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -1910,7 +1910,7 @@
 | 4 | [Philippe Matray](https://github.com/phmatray) <sub>&#64;phmatray</sub> | **2,735** | #6 |
 | 5 | [Serge van Ginderachter](https://github.com/srgvg) <sub>&#64;srgvg</sub> | **2,359** | #5 |
 | 6 | [Sebastien Dubois](https://github.com/dsebastien) <sub>&#64;dsebastien</sub> | **2,034** | #19 |
-| 7 | [Stéphane Nicoll](https://github.com/snicoll) <sub>&#64;snicoll</sub> | **1,891** | #43 |
+| 7 | [Stéphane Nicoll](https://github.com/snicoll) <sub>&#64;snicoll</sub> | **1,846** | #43 |
 | 8 | [Éloi Strée](https://github.com/EloiStree) <sub>&#64;EloiStree</sub> | **1,789** | #31 |
 | 9 | [Sam Dumont](https://github.com/sam-dumont) <sub>&#64;sam-dumont</sub> | **1,553** | #32 |
 | 10 | [R.G. Lefever](https://github.com/rgfaber) <sub>&#64;rgfaber</sub> | **1,473** | #7 |

@@ -9,9 +9,9 @@ Discover GitHub users ranked by public contribution activity.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | <a href="../developers/README.md">👥<br><sub>Developers</sub></a> | 🔥<br><sub><b>Contributors</b></sub> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **144,694** contributors ranked
+**250** countries and territories · **144,692** contributors ranked
 
-<sub>🟢 108 published · 🟡 142 provisional</sub>
+<sub>🟢 104 published · 🟡 146 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -36,10 +36,10 @@ Ranked by the combined public contributions of each country’s top 100 contribu
 | 9 | 🇳🇱 <a href="./netherlands.md">Netherlands</a> | **1.1M** | █████▏ | <sub>&#64;saberzero1 · 288k</sub> |
 | 10 | 🇦🇺 <a href="./australia.md">Australia</a> | **1.0M** | ████▋ | <sub>&#64;kim-em · 67k</sub> |
 | 11 | 🇰🇷 <a href="./south-korea.md">South Korea</a> | **945k** | ████▍ | <sub>&#64;code-yeongyu · 84k</sub> |
-| 12 | 🇫🇷 <a href="./france.md">France</a> | **877k** | ████ | <sub>&#64;nicolas-grekas · 30k</sub> |
+| 12 | 🇫🇷 <a href="./france.md">France</a> | **875k** | ████ | <sub>&#64;nicolas-grekas · 30k</sub> |
 | 13 | 🇹🇼 <a href="./taiwan.md">Taiwan</a> | **822k** | ███▊ | <sub>&#64;dzackgarza · 62k</sub> |
 | 14 | 🇪🇸 <a href="./spain.md">Spain</a> | **813k** | ███▊ | <sub>&#64;noahgift · 50k</sub> |
-| 15 | 🇸🇪 <a href="./sweden.md">Sweden</a> | **750k** | ███▌ | <sub>&#64;yeager · 64k</sub> |
+| 15 | 🇸🇪 <a href="./sweden.md">Sweden</a> | **752k** | ███▌ | <sub>&#64;yeager · 64k</sub> |
 
 ## 🌐 Browse by region
 
@@ -47,12 +47,12 @@ Countries are grouped by region and sorted by the combined public contributions 
 
 ### 🌍 Africa
 
-<sub>59 countries and territories · 59 with results · 🟢 30 published · 🟡 29 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>59 countries and territories · 59 with results · 🟢 29 published · 🟡 30 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Contributors | Combined contributions | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇳🇬 [Nigeria](./nigeria.md) | 🟡 1,000 | 556k | <sub>&#64;Wealthometer · 153k</sub> |
-| 2 | 🇬🇭 [Ghana](./ghana.md) | 🟡 1,000 | 459k | <sub>&#64;0x15BA88FF · 189k</sub> |
+| 2 | 🇬🇭 [Ghana](./ghana.md) | 🟡 1,000 | 461k | <sub>&#64;0x15BA88FF · 189k</sub> |
 | 3 | 🇹🇿 [Tanzania](./tanzania.md) | 🟡 1,000 | 357k | <sub>&#64;nyandajr · 102k</sub> |
 | 4 | 🇿🇦 [South Africa](./south-africa.md) | 🟡 1,000 | 352k | <sub>&#64;Uwami-Mgxekwa · 38k</sub> |
 | 5 | 🇰🇪 [Kenya](./kenya.md) | 🟡 1,000 | 227k | <sub>&#64;forinda · 16k</sub> |
@@ -60,7 +60,7 @@ Countries are grouped by region and sorted by the combined public contributions 
 | 7 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 1,000 | 210k | <sub>&#64;AlineHub-tech · 25k</sub> |
 | 8 | 🇹🇳 [Tunisia](./tunisia.md) | 🟡 1,000 | 201k | <sub>&#64;haythemgalelem · 26k</sub> |
 | 9 | 🇱🇾 [Libya](./libya.md) | 🟢 681 | 201k | <sub>&#64;Abdlrrahman · 162k</sub> |
-| 10 | 🇪🇹 [Ethiopia](./ethiopia.md) | 🟡 1,000 | 198k | <sub>&#64;HayreBuilds · 17k</sub> |
+| 10 | 🇪🇹 [Ethiopia](./ethiopia.md) | 🟡 1,000 | 199k | <sub>&#64;HayreBuilds · 17k</sub> |
 | 11 | 🇲🇦 [Morocco](./morocco.md) | 🟡 1,000 | 180k | <sub>&#64;rarevimthee · 21k</sub> |
 | 12 | 🇩🇿 [Algeria](./algeria.md) | 🟡 1,000 | 166k | <sub>&#64;yuroyami · 13k</sub> |
 | 13 | 🇨🇲 [Cameroon](./cameroon.md) | 🟡 1,000 | 163k | <sub>&#64;hotschmoe · 11k</sub> |
@@ -70,7 +70,7 @@ Countries are grouped by region and sorted by the combined public contributions 
 | 17 | 🇧🇯 [Benin](./benin.md) | 🟡 1,000 | 111k | <sub>&#64;SteveAsterAfovo · 17k</sub> |
 | 18 | 🇸🇳 [Senegal](./senegal.md) | 🟡 1,000 | 93k | <sub>&#64;utachicodes · 3.9k</sub> |
 | 19 | 🇦🇴 [Angola](./angola.md) | 🟡 1,000 | 80k | <sub>&#64;Keybachira · 5.7k</sub> |
-| 20 | 🇹🇬 [Togo](./togo.md) | 🟢 853 | 79k | <sub>&#64;MaximeKELI · 7.1k</sub> |
+| 20 | 🇹🇬 [Togo](./togo.md) | 🟢 852 | 79k | <sub>&#64;MaximeKELI · 7.1k</sub> |
 | 21 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 1,000 | 76k | <sub>&#64;angenor · 4.4k</sub> |
 | 22 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟡 1,000 | 74k | <sub>&#64;Theodorebinda · 3.3k</sub> |
 | 23 | 🇲🇺 [Mauritius](./mauritius.md) | 🟢 644 | 72k | <sub>&#64;EdgarEldy · 14k</sub> |
@@ -86,7 +86,7 @@ Countries are grouped by region and sorted by the combined public contributions 
 | 33 | 🇧🇼 [Botswana](./botswana.md) | 🟡 609 | 32k | <sub>&#64;rasali535 · 3.0k</sub> |
 | 34 | 🇲🇱 [Mali](./mali.md) | 🟢 377 | 29k | <sub>&#64;koneke55 · 5.9k</sub> |
 | 35 | 🇸🇩 [Sudan](./sudan.md) | 🟡 615 | 29k | <sub>&#64;almhdy24 · 1.5k</sub> |
-| 36 | 🇷🇪 [Réunion](./reunion.md) | 🟢 185 | 29k | <sub>&#64;PhilDL · 3.6k</sub> |
+| 36 | 🇷🇪 [Réunion](./reunion.md) | 🟡 185 | 29k | <sub>&#64;PhilDL · 3.6k</sub> |
 | 37 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟢 212 | 26k | <sub>&#64;AlexsanderHamir · 5.7k</sub> |
 | 38 | 🇲🇷 [Mauritania](./mauritania.md) | 🟡 257 | 23k | <sub>&#64;mohameden19961 · 4.2k</sub> |
 | 39 | 🇳🇪 [Niger](./niger.md) | 🟢 231 | 21k | <sub>&#64;Yacine-ai-tech · 7.1k</sub> |
@@ -129,7 +129,7 @@ Countries are grouped by region and sorted by the combined public contributions 
 | 10 | 🇮🇳 [India](./india.md) | 🟡 929 | 667k | <sub>&#64;senamakel · 136k</sub> |
 | 11 | 🇮🇩 [Indonesia](./indonesia.md) | 🟡 1,000 | 667k | <sub>&#64;xsrazy · 207k</sub> |
 | 12 | 🇻🇳 [Vietnam](./vietnam.md) | 🟡 1,000 | 605k | <sub>&#64;tamnd · 102k</sub> |
-| 13 | 🇮🇱 [Israel](./israel.md) | 🟡 1,000 | 563k | <sub>&#64;veltzer · 31k</sub> |
+| 13 | 🇮🇱 [Israel](./israel.md) | 🟡 1,000 | 564k | <sub>&#64;veltzer · 31k</sub> |
 | 14 | 🇹🇭 [Thailand](./thailand.md) | 🟡 1,000 | 465k | <sub>&#64;gHashTag · 29k</sub> |
 | 15 | 🇴🇲 [Oman](./oman.md) | 🟡 881 | 420k | <sub>&#64;Dippp10-ally · 260k</sub> |
 | 16 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟡 1,000 | 417k | <sub>&#64;HavenDV · 41k</sub> |
@@ -140,13 +140,13 @@ Countries are grouped by region and sorted by the combined public contributions 
 | 21 | 🇨🇾 [Cyprus](./cyprus.md) | 🟡 1,000 | 336k | <sub>&#64;andre-kuzminykh · 34k</sub> |
 | 22 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟡 1,000 | 325k | <sub>&#64;mah-shamim · 42k</sub> |
 | 23 | 🇲🇾 [Malaysia](./malaysia.md) | 🟡 1,000 | 296k | <sub>&#64;farhan-syah · 16k</sub> |
-| 24 | 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟡 1,000 | 284k | <sub>&#64;rldyourmnd · 36k</sub> |
-| 25 | 🇬🇪 [Georgia](./georgia.md) | 🟡 1,000 | 278k | <sub>&#64;po4yka · 33k</sub> |
+| 24 | 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟡 1,000 | 285k | <sub>&#64;rldyourmnd · 36k</sub> |
+| 25 | 🇬🇪 [Georgia](./georgia.md) | 🟡 1,000 | 279k | <sub>&#64;po4yka · 33k</sub> |
 | 26 | 🇳🇵 [Nepal](./nepal.md) | 🟡 1,000 | 262k | <sub>&#64;Azathothas · 33k</sub> |
 | 27 | 🇦🇲 [Armenia](./armenia.md) | 🟡 1,000 | 223k | <sub>&#64;dannote · 21k</sub> |
 | 28 | 🇯🇴 [Jordan](./jordan.md) | 🟡 845 | 188k | <sub>&#64;Mutasem-mk4 · 45k</sub> |
 | 29 | 🇦🇿 [Azerbaijan](./azerbaijan.md) | 🟡 1,000 | 158k | <sub>&#64;martian56 · 13k</sub> |
-| 30 | 🇰🇭 [Cambodia](./cambodia.md) | 🟡 1,000 | 148k | <sub>&#64;RithyBondeth · 9.3k</sub> |
+| 30 | 🇰🇭 [Cambodia](./cambodia.md) | 🟡 1,000 | 149k | <sub>&#64;RithyBondeth · 9.3k</sub> |
 | 31 | 🇾🇪 [Yemen](./yemen.md) | 🟡 1,000 | 144k | <sub>&#64;YounisDany · 43k</sub> |
 | 32 | 🇦🇫 [Afghanistan](./afghanistan.md) | 🟡 1,000 | 126k | <sub>&#64;ahmadullahmukhlis · 33k</sub> |
 | 33 | 🇱🇧 [Lebanon](./lebanon.md) | 🟡 1,000 | 124k | <sub>&#64;1homsi · 12k</sub> |
@@ -171,36 +171,36 @@ Countries are grouped by region and sorted by the combined public contributions 
 
 ### 🌍 Europe
 
-<sub>52 countries and territories · 52 with results · 🟢 11 published · 🟡 41 provisional · <a href="../regions/europe.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>52 countries and territories · 52 with results · 🟢 9 published · 🟡 43 provisional · <a href="../regions/europe.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Contributors | Combined contributions | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇩🇪 [Germany](./germany.md) | 🟡 1,000 | 1.2M | <sub>&#64;dereuromark · 53k</sub> |
 | 2 | 🇬🇧 [United Kingdom](./united-kingdom.md) | 🟡 1,000 | 1.2M | <sub>&#64;hyperpolymath · 80k</sub> |
 | 3 | 🇳🇱 [Netherlands](./netherlands.md) | 🟡 1,000 | 1.1M | <sub>&#64;saberzero1 · 288k</sub> |
-| 4 | 🇫🇷 [France](./france.md) | 🟡 1,000 | 877k | <sub>&#64;nicolas-grekas · 30k</sub> |
+| 4 | 🇫🇷 [France](./france.md) | 🟡 1,000 | 875k | <sub>&#64;nicolas-grekas · 30k</sub> |
 | 5 | 🇪🇸 [Spain](./spain.md) | 🟡 1,000 | 813k | <sub>&#64;noahgift · 50k</sub> |
-| 6 | 🇸🇪 [Sweden](./sweden.md) | 🟡 1,000 | 750k | <sub>&#64;yeager · 64k</sub> |
-| 7 | 🇩🇰 [Denmark](./denmark.md) | 🟡 1,000 | 737k | <sub>&#64;kjuulh · 186k</sub> |
+| 6 | 🇸🇪 [Sweden](./sweden.md) | 🟡 1,000 | 752k | <sub>&#64;yeager · 64k</sub> |
+| 7 | 🇩🇰 [Denmark](./denmark.md) | 🟡 1,000 | 739k | <sub>&#64;kjuulh · 186k</sub> |
 | 8 | 🇨🇭 [Switzerland](./switzerland.md) | 🟡 1,000 | 723k | <sub>&#64;anulum · 42k</sub> |
 | 9 | 🇧🇪 [Belgium](./belgium.md) | 🟡 1,000 | 700k | <sub>&#64;HyawiiGithub · 54k</sub> |
-| 10 | 🇳🇴 [Norway](./norway.md) | 🟡 1,000 | 688k | <sub>&#64;marcusramberg · 48k</sub> |
+| 10 | 🇳🇴 [Norway](./norway.md) | 🟡 1,000 | 682k | <sub>&#64;marcusramberg · 43k</sub> |
 | 11 | 🇦🇹 [Austria](./austria.md) | 🟡 1,000 | 649k | <sub>&#64;krystophny · 46k</sub> |
 | 12 | 🇵🇱 [Poland](./poland.md) | 🟡 1,000 | 648k | <sub>&#64;mgorny · 40k</sub> |
 | 13 | 🇮🇹 [Italy](./italy.md) | 🟡 1,000 | 624k | <sub>&#64;Emasoft · 28k</sub> |
-| 14 | 🇨🇿 [Czechia](./czechia.md) | 🟡 1,000 | 617k | <sub>&#64;martinmodrak · 52k</sub> |
-| 15 | 🇵🇹 [Portugal](./portugal.md) | 🟡 1,000 | 583k | <sub>&#64;pirapira · 88k</sub> |
+| 14 | 🇨🇿 [Czechia](./czechia.md) | 🟡 1,000 | 619k | <sub>&#64;martinmodrak · 52k</sub> |
+| 15 | 🇵🇹 [Portugal](./portugal.md) | 🟡 1,000 | 584k | <sub>&#64;pirapira · 88k</sub> |
 | 16 | 🇮🇪 [Ireland](./ireland.md) | 🟡 1,000 | 551k | <sub>&#64;levindixon · 45k</sub> |
-| 17 | 🇫🇮 [Finland](./finland.md) | 🟡 1,000 | 531k | <sub>&#64;xet7 · 54k</sub> |
+| 17 | 🇫🇮 [Finland](./finland.md) | 🟡 1,000 | 532k | <sub>&#64;xet7 · 54k</sub> |
 | 18 | 🇧🇬 [Bulgaria](./bulgaria.md) | 🟡 1,000 | 415k | <sub>&#64;stoykovstoyk · 42k</sub> |
 | 19 | 🇪🇪 [Estonia](./estonia.md) | 🟡 1,000 | 384k | <sub>&#64;ersinkoc · 57k</sub> |
 | 20 | 🇷🇴 [Romania](./romania.md) | 🟡 1,000 | 364k | <sub>&#64;eliandoran · 16k</sub> |
 | 21 | 🇷🇺 [Russia](./russia.md) | 🟡 1,000 | 336k | <sub>&#64;SoundBlaster · 21k</sub> |
-| 22 | 🇬🇷 [Greece](./greece.md) | 🟡 1,000 | 333k | <sub>&#64;gakonst · 25k</sub> |
-| 23 | 🇷🇸 [Serbia](./serbia.md) | 🟡 1,000 | 326k | <sub>&#64;botantony · 26k</sub> |
-| 24 | 🇺🇦 [Ukraine](./ukraine.md) | 🟡 1,000 | 309k | <sub>&#64;gotthejuicee · 24k</sub> |
+| 22 | 🇬🇷 [Greece](./greece.md) | 🟡 1,000 | 335k | <sub>&#64;pablof7z · 25k</sub> |
+| 23 | 🇷🇸 [Serbia](./serbia.md) | 🟡 1,000 | 327k | <sub>&#64;botantony · 26k</sub> |
+| 24 | 🇺🇦 [Ukraine](./ukraine.md) | 🟡 1,000 | 310k | <sub>&#64;gotthejuicee · 24k</sub> |
 | 25 | 🇭🇺 [Hungary](./hungary.md) | 🟡 1,000 | 300k | <sub>&#64;danko-david · 37k</sub> |
-| 26 | 🇮🇸 [Iceland](./iceland.md) | 🟡 968 | 296k | <sub>&#64;HaoZeke · 92k</sub> |
+| 26 | 🇮🇸 [Iceland](./iceland.md) | 🟡 968 | 298k | <sub>&#64;HaoZeke · 92k</sub> |
 | 27 | 🇸🇮 [Slovenia](./slovenia.md) | 🟡 1,000 | 244k | <sub>&#64;AtmaOVictu · 15k</sub> |
 | 28 | 🇭🇷 [Croatia](./croatia.md) | 🟡 1,000 | 236k | <sub>&#64;ivanjuras · 24k</sub> |
 | 29 | 🇱🇹 [Lithuania](./lithuania.md) | 🟡 984 | 231k | <sub>&#64;kibertoad · 35k</sub> |
@@ -212,17 +212,17 @@ Countries are grouped by region and sorted by the combined public contributions 
 | 35 | 🇲🇪 [Montenegro](./montenegro.md) | 🟢 656 | 138k | <sub>&#64;winternewt · 14k</sub> |
 | 36 | 🇲🇹 [Malta](./malta.md) | 🟡 824 | 120k | <sub>&#64;ksazid · 6.8k</sub> |
 | 37 | 🇦🇩 [Andorra](./andorra.md) | 🟢 221 | 105k | <sub>&#64;ericrisco · 60k</sub> |
-| 38 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟡 922 | 102k | <sub>&#64;MaidCorbic · 8.4k</sub> |
+| 38 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟡 922 | 103k | <sub>&#64;MaidCorbic · 8.4k</sub> |
 | 39 | 🇦🇱 [Albania](./albania.md) | 🟡 938 | 89k | <sub>&#64;fadion · 8.4k</sub> |
 | 40 | 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟡 904 | 85k | <sub>&#64;Delemangi · 6.5k</sub> |
-| 41 | 🇽🇰 [Kosovo](./kosovo.md) | 🟢 713 | 50k | <sub>&#64;ebrardushullovcii · 5.8k</sub> |
+| 41 | 🇽🇰 [Kosovo](./kosovo.md) | 🟢 712 | 50k | <sub>&#64;ebrardushullovcii · 5.8k</sub> |
 | 42 | 🇯🇪 [Jersey](./jersey.md) | 🟡 238 | 43k | <sub>&#64;kuro-claw · 20k</sub> |
 | 43 | 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟢 141 | 21k | <sub>&#64;bengris32 · 6.8k</sub> |
 | 44 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟢 79 | 20k | <sub>&#64;miohtama · 6.4k</sub> |
 | 45 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 61 | 15k | <sub>&#64;TestingWithEdd · 6.6k</sub> |
-| 46 | 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟢 105 | 12k | <sub>&#64;oscardvs · 2.2k</sub> |
+| 46 | 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟡 105 | 12k | <sub>&#64;oscardvs · 2.2k</sub> |
 | 47 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟢 68 | 11k | <sub>&#64;hermanwjacobsen · 2.0k</sub> |
-| 48 | 🇲🇨 [Monaco](./monaco.md) | 🟢 144 | 10k | <sub>&#64;KristofM854 · 1.8k</sub> |
+| 48 | 🇲🇨 [Monaco](./monaco.md) | 🟡 144 | 10k | <sub>&#64;KristofM854 · 1.8k</sub> |
 | 49 | 🇸🇲 [San Marino](./san-marino.md) | 🟡 58 | 7.6k | <sub>&#64;agustingianni · 2.3k</sub> |
 | 50 | 🇬🇬 [Guernsey](./guernsey.md) | 🟡 50 | 6.9k | <sub>&#64;damieng · 3.3k</sub> |
 | 51 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟢 30 | 4.4k | <sub>&#64;PrinsFrank · 1.5k</sub> |
@@ -230,7 +230,7 @@ Countries are grouped by region and sorted by the combined public contributions 
 
 ### 🌎 North America
 
-<sub>41 countries and territories · 41 with results · 🟢 24 published · 🟡 17 provisional · <a href="../regions/north-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>41 countries and territories · 41 with results · 🟢 23 published · 🟡 18 provisional · <a href="../regions/north-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Contributors | Combined contributions | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -269,7 +269,7 @@ Countries are grouped by region and sorted by the combined public contributions 
 | 33 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟢 15 | 850 | <sub>&#64;2Remus · 292</sub> |
 | 34 | 🇦🇮 [Anguilla](./anguilla.md) | 🟢 8 | 701 | <sub>&#64;vincecate · 267</sub> |
 | 35 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 11 | 687 | <sub>&#64;debruijn · 230</sub> |
-| 36 | 🇵🇲 [St. Pierre &amp; Miquelon](./st-pierre-miquelon.md) | 🟢 5 | 489 | <sub>&#64;yanreitman · 453</sub> |
+| 36 | 🇵🇲 [St. Pierre &amp; Miquelon](./st-pierre-miquelon.md) | 🟡 5 | 489 | <sub>&#64;yanreitman · 453</sub> |
 | 37 | 🇸🇽 [Sint Maarten](./sint-maarten.md) | 🟢 6 | 376 | <sub>&#64;kyepai · 142</sub> |
 | 38 | 🇲🇫 [St. Martin](./st-martin.md) | 🟢 4 | 106 | <sub>&#64;maham-kayani · 62</sub> |
 | 39 | 🇹🇨 [Turks &amp; Caicos Islands](./turks-caicos-islands.md) | 🟢 10 | 100 | <sub>&#64;haktanpolatt · 84</sub> |
@@ -304,7 +304,7 @@ Countries are grouped by region and sorted by the combined public contributions 
 | # | Country | Contributors | Combined contributions | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇦🇺 [Australia](./australia.md) | 🟡 1,000 | 1.0M | <sub>&#64;kim-em · 67k</sub> |
-| 2 | 🇳🇿 [New Zealand](./new-zealand.md) | 🟡 1,000 | 484k | <sub>&#64;ryanbr · 64k</sub> |
+| 2 | 🇳🇿 [New Zealand](./new-zealand.md) | 🟡 1,000 | 485k | <sub>&#64;ryanbr · 64k</sub> |
 | 3 | 🇬🇺 [Guam](./guam.md) | 🟢 36 | 32k | <sub>&#64;leonshimizu · 29k</sub> |
 | 4 | 🇳🇨 [New Caledonia](./new-caledonia.md) | 🟢 136 | 31k | <sub>&#64;MelanieGault · 7.6k</sub> |
 | 5 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟢 314 | 22k | <sub>&#64;Emmanue707 · 5.2k</sub> |

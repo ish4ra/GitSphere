@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/samirdjelal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samirdjelal/mail-dev"><b>samirdjelal/mail-dev</b></a><br><sub>Cross-platform, Local SMTP Server For Email Testing/Debugging</sub></td>
 <td align="right"><b>360</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>

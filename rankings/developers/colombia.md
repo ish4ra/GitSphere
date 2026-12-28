@@ -840,22 +840,22 @@
 | 206 | [Daniel Gomez](https://github.com/danielgomezrico) <sub>&#64;danielgomezrico</sub> | **128** | 203 | <sub>Medellin, Colombia</sub> |
 | 207 | [4SoftwareDevelopers](https://github.com/4SoftwareDevelopers) <sub>&#64;4SoftwareDevelopers</sub> | **128** | 54 | <sub>Colombia</sub> |
 | 208 | [KingDarBoja](https://github.com/KingDarBoja) <sub>&#64;KingDarBoja</sub> | **127** | 87 | <sub>Colombia</sub> |
-| 209 | [Hernando Abella](https://github.com/hernandoabella) <sub>&#64;hernandoabella</sub> | **127** | 62 | <sub>Santa Marta, Colombia</sub> |
-| 210 | [Jamlfy](https://github.com/jamlfy) <sub>&#64;jamlfy</sub> | **127** | 56 | <sub>Colombia</sub> |
-| 211 | [Pablo Vallejo-Medina](https://github.com/pableres) <sub>&#64;pableres</sub> | **127** | 32 | <sub>Colombia</sub> |
-| 212 | [Arley Garzon](https://github.com/xrl3y) <sub>&#64;xrl3y</sub> | **127** | 18 | <sub>Bogota D.C.</sub> |
-| 213 | [Gustavo](https://github.com/gsalgadotoledo) <sub>&#64;gsalgadotoledo</sub> | **127** | 10 | <sub>Medellín, Colombia</sub> |
-| 214 | [Fabio Lex Castro](https://github.com/fabiolexcastro) <sub>&#64;fabiolexcastro</sub> | **126** | 194 | <sub>Cali - Valle</sub> |
-| 215 | [Juan](https://github.com/pacgrafica) <sub>&#64;pacgrafica</sub> | **126** | 190 | <sub>Bogotá</sub> |
-| 216 | [Antonio Pagano](https://github.com/paganotoni) <sub>&#64;paganotoni</sub> | **126** | 118 | <sub>Barranquilla / Colombia</sub> |
-| 217 | [David Cuadrado](https://github.com/dcu) <sub>&#64;dcu</sub> | **126** | 107 | <sub>Bogota, Colombia</sub> |
-| 218 | [Yeison Daza](https://github.com/yeion7) <sub>&#64;yeion7</sub> | **126** | 88 | <sub>Bogota, Colombia</sub> |
+| 209 | [Jamlfy](https://github.com/jamlfy) <sub>&#64;jamlfy</sub> | **127** | 57 | <sub>Colombia</sub> |
+| 210 | [Pablo Vallejo-Medina](https://github.com/pableres) <sub>&#64;pableres</sub> | **127** | 32 | <sub>Colombia</sub> |
+| 211 | [Arley Garzon](https://github.com/xrl3y) <sub>&#64;xrl3y</sub> | **127** | 18 | <sub>Bogota D.C.</sub> |
+| 212 | [Gustavo](https://github.com/gsalgadotoledo) <sub>&#64;gsalgadotoledo</sub> | **127** | 10 | <sub>Medellín, Colombia</sub> |
+| 213 | [Fabio Lex Castro](https://github.com/fabiolexcastro) <sub>&#64;fabiolexcastro</sub> | **126** | 194 | <sub>Cali - Valle</sub> |
+| 214 | [Juan](https://github.com/pacgrafica) <sub>&#64;pacgrafica</sub> | **126** | 190 | <sub>Bogotá</sub> |
+| 215 | [Antonio Pagano](https://github.com/paganotoni) <sub>&#64;paganotoni</sub> | **126** | 118 | <sub>Barranquilla / Colombia</sub> |
+| 216 | [David Cuadrado](https://github.com/dcu) <sub>&#64;dcu</sub> | **126** | 107 | <sub>Bogota, Colombia</sub> |
+| 217 | [Yeison Daza](https://github.com/yeion7) <sub>&#64;yeion7</sub> | **126** | 88 | <sub>Bogota, Colombia</sub> |
+| 218 | [Hernando Abella](https://github.com/hernandoabella) <sub>&#64;hernandoabella</sub> | **126** | 61 | <sub>Santa Marta, Colombia</sub> |
 | 219 | [Shara García Betancur](https://github.com/SharaGB) <sub>&#64;SharaGB</sub> | **124** | 40 | <sub>Medellín, Colombia</sub> |
-| 220 | [Fabian Gutierrez](https://github.com/fega) <sub>&#64;fega</sub> | **123** | 81 | <sub>Colombia</sub> |
-| 221 | [Esteban David](https://github.com/Esteban1891) <sub>&#64;Esteban1891</sub> | **123** | 74 | <sub>Medellín</sub> |
-| 222 | [Luis Miguel Mejía Suárez](https://github.com/BalmungSan) <sub>&#64;BalmungSan</sub> | **123** | 47 | <sub>Medellin, Colombia</sub> |
-| 223 | [Vera](https://github.com/cansadadeserfeliz) <sub>&#64;cansadadeserfeliz</sub> | **123** | 38 | <sub>Bogotá</sub> |
-| 224 | [Da](https://github.com/winos) <sub>&#64;winos</sub> | **122** | 169 | <sub>Colombia</sub> |
+| 220 | [Da](https://github.com/winos) <sub>&#64;winos</sub> | **123** | 169 | <sub>Colombia</sub> |
+| 221 | [Fabian Gutierrez](https://github.com/fega) <sub>&#64;fega</sub> | **123** | 81 | <sub>Colombia</sub> |
+| 222 | [Esteban David](https://github.com/Esteban1891) <sub>&#64;Esteban1891</sub> | **123** | 74 | <sub>Medellín</sub> |
+| 223 | [Luis Miguel Mejía Suárez](https://github.com/BalmungSan) <sub>&#64;BalmungSan</sub> | **123** | 47 | <sub>Medellin, Colombia</sub> |
+| 224 | [Vera](https://github.com/cansadadeserfeliz) <sub>&#64;cansadadeserfeliz</sub> | **123** | 38 | <sub>Bogotá</sub> |
 | 225 | [Luis Toscano](https://github.com/talcual) <sub>&#64;talcual</sub> | **122** | 109 | <sub>Barranquilla, Colombia</sub> |
 | 226 | [Jesus Estrada](https://github.com/jestrade) <sub>&#64;jestrade</sub> | **122** | 79 | <sub>Barranquilla, Colombia</sub> |
 | 227 | [Alejandro Quintero Mejía](https://github.com/HX-AQuintero) <sub>&#64;HX-AQuintero</sub> | **122** | 78 | <sub>Medellín, Colombia</sub> |

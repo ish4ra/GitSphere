@@ -1162,14 +1162,14 @@
 | 318 | [Hexa&#95;73](https://github.com/aymenbikou01-tech) <sub>&#64;aymenbikou01-tech</sub> | **166** | 139 | 0 | 0 | 2 |
 | 319 | [Samer Mohamed Anis](https://github.com/An1-sxd) <sub>&#64;An1-sxd</sub> | **165** | 139 | 2 | 0 | 0 |
 | 320 | [Randa LAKAB](https://github.com/Randa-Lakab) <sub>&#64;Randa-Lakab</sub> | **165** | 129 | 6 | 0 | 2 |
-| 321 | [Taher Amine ELHOUARI](https://github.com/MrTaherAmine) <sub>&#64;MrTaherAmine</sub> | **164** | 154 | 0 | 0 | 0 |
-| 322 | [Younes Ferradji](https://github.com/Younesfdj) <sub>&#64;Younesfdj</sub> | **164** | 149 | 12 | 0 | 0 |
-| 323 | [Elhaithem Said Berarma](https://github.com/ElhaithemSaidBerarma) <sub>&#64;ElhaithemSaidBerarma</sub> | **163** | 147 | 0 | 0 | 0 |
-| 324 | [Cybersecurity engineer 💻🔒](https://github.com/Lak-MedRida027) <sub>&#64;Lak-MedRida027</sub> | **163** | 126 | 11 | 0 | 0 |
-| 325 | [Samir Akram OUNIS](https://github.com/akramoo) <sub>&#64;akramoo</sub> | **162** | 136 | 0 | 0 | 24 |
-| 326 | [Houssam Miliani](https://github.com/N0rmalizer) <sub>&#64;N0rmalizer</sub> | **162** | 95 | 42 | 1 | 0 |
-| 327 | [TahaTeber47](https://github.com/Tahateber95) <sub>&#64;Tahateber95</sub> | **161** | 159 | 0 | 0 | 0 |
-| 328 | [Hadim anes](https://github.com/Anes-Hadim) <sub>&#64;Anes-Hadim</sub> | **161** | 138 | 13 | 0 | 0 |
+| 321 | [Younes Ferradji](https://github.com/Younesfdj) <sub>&#64;Younesfdj</sub> | **164** | 149 | 12 | 0 | 0 |
+| 322 | [Elhaithem Said Berarma](https://github.com/ElhaithemSaidBerarma) <sub>&#64;ElhaithemSaidBerarma</sub> | **163** | 147 | 0 | 0 | 0 |
+| 323 | [Cybersecurity engineer 💻🔒](https://github.com/Lak-MedRida027) <sub>&#64;Lak-MedRida027</sub> | **163** | 126 | 11 | 0 | 0 |
+| 324 | [Samir Akram OUNIS](https://github.com/akramoo) <sub>&#64;akramoo</sub> | **162** | 136 | 0 | 0 | 24 |
+| 325 | [Houssam Miliani](https://github.com/N0rmalizer) <sub>&#64;N0rmalizer</sub> | **162** | 95 | 42 | 1 | 0 |
+| 326 | [TahaTeber47](https://github.com/Tahateber95) <sub>&#64;Tahateber95</sub> | **161** | 159 | 0 | 0 | 0 |
+| 327 | [Hadim anes](https://github.com/Anes-Hadim) <sub>&#64;Anes-Hadim</sub> | **161** | 138 | 13 | 0 | 0 |
+| 328 | [Taher Amine ELHOUARI](https://github.com/MrTaherAmine) <sub>&#64;MrTaherAmine</sub> | **160** | 150 | 0 | 0 | 0 |
 | 329 | [Nadjem eddine](https://github.com/Nadjem-47) <sub>&#64;Nadjem-47</sub> | **160** | 107 | 50 | 0 | 0 |
 | 330 | [Anes Hamidi](https://github.com/anes-hamidi) <sub>&#64;anes-hamidi</sub> | **159** | 148 | 0 | 0 | 0 |
 | 331 | [Yakoub Ould bouchiba](https://github.com/yakoubOuldbouchiba) <sub>&#64;yakoubOuldbouchiba</sub> | **158** | 149 | 7 | 0 | 0 |

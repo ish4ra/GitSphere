@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papac"><b>Franck DAKIA</b></a><br><sub>&#64;papac</sub></td>
 <td align="right"><b>141</b></td>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><sub>Abidjan, CI</sub></td>
 </tr>
 <tr>

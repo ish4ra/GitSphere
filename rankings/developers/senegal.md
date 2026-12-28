@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/tonux"><img src="https://avatars.githubusercontent.com/u/882254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonux"><b>Tonux SAMB</b></a><br><sub>&#64;tonux</sub></td>
 <td align="right"><b>129</b></td>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><sub>Dakar, Sénégal</sub></td>
 </tr>
 <tr>

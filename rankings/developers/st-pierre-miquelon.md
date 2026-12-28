@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../st-pierre-miquelon.md">⭐<br><sub>Repositories</sub><br><sub>🟢 41</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 24</sub> | <a href="../contributors/st-pierre-miquelon.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| <a href="../st-pierre-miquelon.md">⭐<br><sub>Repositories</sub><br><sub>🟢 41</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 25</sub> | <a href="../contributors/st-pierre-miquelon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>24</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;0 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>25</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;0 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PM.json">JSON</a>
 
 </div>
 
@@ -178,13 +178,20 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/Spmflight"><img src="https://avatars.githubusercontent.com/u/328394347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Spmflight"><b>Spmflight</b></a><br><sub>&#64;Spmflight</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Saint Pierre et Miquelon</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/Yann-BC"><img src="https://avatars.githubusercontent.com/u/82453787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yann-BC"><b>Yann-BC</b></a><br><sub>&#64;Yann-BC</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint-Pierre et Miquelon</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Zax975"><img src="https://avatars.githubusercontent.com/u/91169399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zax975"><b>✘avier DETCHEVERRY</b></a><br><sub>&#64;Zax975</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -196,12 +203,13 @@
 ## 📍 By city
 
 <details>
-<summary><b>Top 2 cities</b> — from the location developers write on their profiles</summary>
+<summary><b>Top 3 cities</b> — from the location developers write on their profiles</summary>
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | St Pierre &amp; Miquelon (PM) | 4 | ████████ | #3 <a href="https://github.com/iamzadrotmrproper">&#64;iamzadrotmrproper</a> |
 | Saint-Pierre et Miquelon | 4 | ████████ | #11 <a href="https://github.com/YamaCrible">&#64;YamaCrible</a> |
+| Saint Pierre et Miquelon | 3 | ██████ | #17 <a href="https://github.com/MatyW31">&#64;MatyW31</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -212,7 +220,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 24 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 25 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

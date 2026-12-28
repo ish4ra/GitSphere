@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHTikTok"><b>BandarHL/BHTikTok</b></a><br><sub>An awesome tweak for TikTok!</sub></td>
 <td align="right"><b>366</b></td>
-<td align="right">201</td>
+<td align="right">202</td>
 <td>Objective-C</td>
 </tr>
 <tr>

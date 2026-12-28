@@ -290,16 +290,16 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/KirilDev"><img src="https://avatars.githubusercontent.com/u/126055944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KirilDev"><b>Kirill</b></a><br><sub>&#64;KirilDev</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">8</td>
+<td><a href="https://github.com/ugisozols"><img src="https://avatars.githubusercontent.com/u/148708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ugisozols"><b>Uģis Ozols</b></a><br><sub>&#64;ugisozols</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">42</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/ugisozols"><img src="https://avatars.githubusercontent.com/u/148708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ugisozols"><b>Uģis Ozols</b></a><br><sub>&#64;ugisozols</sub></td>
+<td><a href="https://github.com/KirilDev"><img src="https://avatars.githubusercontent.com/u/126055944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KirilDev"><b>Kirill</b></a><br><sub>&#64;KirilDev</sub></td>
 <td align="right"><b>125</b></td>
-<td align="right">42</td>
+<td align="right">9</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,319 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,348 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 43 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

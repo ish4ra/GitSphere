@@ -828,8 +828,8 @@
 | 194 | [Joshua Hibbert](https://github.com/joshnh) <sub>&#64;joshnh</sub> | **597** | 19 | <sub>Australia</sub> |
 | 195 | [hendrik swanepoel](https://github.com/hendrikswan) <sub>&#64;hendrikswan</sub> | **596** | 102 | <sub>Sydney, Australia</sub> |
 | 196 | [Tiago Matos](https://github.com/tiagomatosweb) <sub>&#64;tiagomatosweb</sub> | **594** | 89 | <sub>Sydney - NSW - Australia</sub> |
-| 197 | [Rick Davidson](https://github.com/rickdavidson) <sub>&#64;rickdavidson</sub> | **594** | 1 | <sub>Australia</sub> |
-| 198 | [Oliver](https://github.com/SchrodingersGat) <sub>&#64;SchrodingersGat</sub> | **592** | 30 | <sub>Australia</sub> |
+| 197 | [Oliver](https://github.com/SchrodingersGat) <sub>&#64;SchrodingersGat</sub> | **594** | 30 | <sub>Australia</sub> |
+| 198 | [Rick Davidson](https://github.com/rickdavidson) <sub>&#64;rickdavidson</sub> | **594** | 1 | <sub>Australia</sub> |
 | 199 | [Jason Zaugg](https://github.com/retronym) <sub>&#64;retronym</sub> | **591** | 301 | <sub>Brisbane, Australia</sub> |
 | 200 | [Tim Riley](https://github.com/timriley) <sub>&#64;timriley</sub> | **591** | 49 | <sub>Canberra, Australia</sub> |
 | 201 | [Abdulla Kamar](https://github.com/abdulla) <sub>&#64;abdulla</sub> | **589** | 2 | <sub>Sydney, Australia</sub> |

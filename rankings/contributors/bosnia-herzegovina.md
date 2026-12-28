@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>922</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;144k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>922</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;144k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BA.json">JSON</a>
 
 </div>
 
@@ -126,11 +126,11 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/xiprox"><img src="https://avatars.githubusercontent.com/u/2550945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiprox"><b>İhsan Işık</b></a><br><sub>&#64;xiprox · 122 followers</sub></td>
-<td align="right"><b>1,761</b></td>
-<td align="right">1,706</td>
+<td align="right"><b>2,245</b></td>
+<td align="right">2,188</td>
 <td align="right">27</td>
 <td align="right">2</td>
-<td align="right">15</td>
+<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -270,8 +270,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/kimamovic21"><img src="https://avatars.githubusercontent.com/u/79793398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimamovic21"><b>Kerim Imamović</b></a><br><sub>&#64;kimamovic21 · 30 followers</sub></td>
-<td align="right"><b>1,034</b></td>
-<td align="right">917</td>
+<td align="right"><b>974</b></td>
+<td align="right">856</td>
 <td align="right">107</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/hernad"><img src="https://avatars.githubusercontent.com/u/10255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hernad"><b>Ernad Husremović</b></a><br><sub>&#64;hernad · 59 followers</sub></td>
-<td align="right"><b>738</b></td>
-<td align="right">717</td>
+<td align="right"><b>735</b></td>
+<td align="right">714</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">20</td>

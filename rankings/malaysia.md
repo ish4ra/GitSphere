@@ -612,24 +612,24 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/cayden970207.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cayden970207/nb3-pixel-scene-craft"><b>cayden970207/nb3-pixel-scene-craft</b></a><br><sub>🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled…</sub></td>
+<td align="right"><b>362</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/boonsuen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boonsuen/process-scheduling-solver"><b>boonsuen/process-scheduling-solver</b></a><br><sub>Generate gantt chart and calculate turnaround time and waiting time for various CPU scheduling algorithms.</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">62</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/huseinzol05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huseinzol05/Gather-Deployment"><b>huseinzol05/Gather-Deployment</b></a> <sub>archived</sub><br><sub>Gathers Python deployment, infrastructure and practices.</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">95</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/cayden970207.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cayden970207/nb3-pixel-scene-craft"><b>cayden970207/nb3-pixel-scene-craft</b></a><br><sub>🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled…</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">37</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>

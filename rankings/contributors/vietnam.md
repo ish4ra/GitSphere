@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;867k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;867k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VN.json">JSON</a>
 
 </div>
 
@@ -674,6 +674,15 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/hunghg255"><img src="https://avatars.githubusercontent.com/u/42096908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hunghg255"><b>Hung Hoang</b></a><br><sub>&#64;hunghg255 · 379 followers</sub></td>
+<td align="right"><b>2,039</b></td>
+<td align="right">1,654</td>
+<td align="right">302</td>
+<td align="right">1</td>
+<td align="right">22</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/HuongNV13"><img src="https://avatars.githubusercontent.com/u/11548406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HuongNV13"><b>Huong Nguyen</b></a><br><sub>&#64;HuongNV13 · 32 followers</sub></td>
 <td align="right"><b>1,904</b></td>
 <td align="right">1,833</td>
@@ -682,7 +691,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/shadichy"><img src="https://avatars.githubusercontent.com/u/60534636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadichy"><b>Shadichy</b></a><br><sub>&#64;shadichy · 45 followers</sub></td>
 <td align="right"><b>1,883</b></td>
 <td align="right">1,833</td>
@@ -691,7 +700,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/thuyphuocthinh"><img src="https://avatars.githubusercontent.com/u/104757603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thuyphuocthinh"><b>Thủy Phước Thịnh</b></a><br><sub>&#64;thuyphuocthinh · 48 followers</sub></td>
 <td align="right"><b>1,880</b></td>
 <td align="right">1,610</td>
@@ -700,7 +709,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/minhhungit"><img src="https://avatars.githubusercontent.com/u/2279508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minhhungit"><b>Jin</b></a><br><sub>&#64;minhhungit · 124 followers</sub></td>
 <td align="right"><b>1,875</b></td>
 <td align="right">1,815</td>
@@ -709,7 +718,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/hashcott"><img src="https://avatars.githubusercontent.com/u/29016691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hashcott"><b>Nguyen Duc Hanh</b></a><br><sub>&#64;hashcott · 27 followers</sub></td>
 <td align="right"><b>1,843</b></td>
 <td align="right">1,819</td>
@@ -718,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/trannamtrung1st"><img src="https://avatars.githubusercontent.com/u/40495531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trannamtrung1st"><b>Trung Tran</b></a><br><sub>&#64;trannamtrung1st · 27 followers</sub></td>
 <td align="right"><b>1,816</b></td>
 <td align="right">1,789</td>
@@ -727,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/HSGamer"><img src="https://avatars.githubusercontent.com/u/25300232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HSGamer"><b>Huynh Tien</b></a><br><sub>&#64;HSGamer · 72 followers</sub></td>
 <td align="right"><b>1,811</b></td>
 <td align="right">1,739</td>
@@ -736,7 +745,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/minhlucvan"><img src="https://avatars.githubusercontent.com/u/11575076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minhlucvan"><b>Minh Luc Van</b></a><br><sub>&#64;minhlucvan · 84 followers</sub></td>
 <td align="right"><b>1,788</b></td>
 <td align="right">1,537</td>
@@ -745,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/kinten108101"><img src="https://avatars.githubusercontent.com/u/55516702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinten108101"><b>Kinten Le</b></a><br><sub>&#64;kinten108101 · 5 followers</sub></td>
 <td align="right"><b>1,781</b></td>
 <td align="right">1,628</td>
@@ -754,7 +763,7 @@
 <td align="right">132</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/vkaylee"><img src="https://avatars.githubusercontent.com/u/37606192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vkaylee"><b>Lee Tuan</b></a><br><sub>&#64;vkaylee · 5 followers</sub></td>
 <td align="right"><b>1,768</b></td>
 <td align="right">1,681</td>
@@ -763,16 +772,16 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/xuan2261"><img src="https://avatars.githubusercontent.com/u/17797687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xuan2261"><b>Bui Thanh Xuan</b></a><br><sub>&#64;xuan2261 · 139 followers</sub></td>
-<td align="right"><b>1,758</b></td>
-<td align="right">1,422</td>
-<td align="right">203</td>
+<td align="right"><b>1,764</b></td>
+<td align="right">1,427</td>
+<td align="right">206</td>
 <td align="right">7</td>
-<td align="right">30</td>
+<td align="right">28</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/thanhtunguet"><img src="https://avatars.githubusercontent.com/u/22119727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thanhtunguet"><b>Thanh Tùng Phạm</b></a><br><sub>&#64;thanhtunguet · 29 followers</sub></td>
 <td align="right"><b>1,742</b></td>
 <td align="right">1,680</td>
@@ -781,7 +790,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/huynxtb"><img src="https://avatars.githubusercontent.com/u/70305505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huynxtb"><b>Harry Nguyen</b></a><br><sub>&#64;huynxtb · 30 followers</sub></td>
 <td align="right"><b>1,736</b></td>
 <td align="right">1,691</td>
@@ -790,7 +799,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/latuannetnam"><img src="https://avatars.githubusercontent.com/u/8220373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/latuannetnam"><b>Le Anh Tuan</b></a><br><sub>&#64;latuannetnam · 13 followers</sub></td>
 <td align="right"><b>1,725</b></td>
 <td align="right">1,703</td>
@@ -799,7 +808,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/dieutx"><img src="https://avatars.githubusercontent.com/u/84611148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dieutx"><b>dieu tran</b></a><br><sub>&#64;dieutx · 32 followers</sub></td>
 <td align="right"><b>1,702</b></td>
 <td align="right">1,060</td>
@@ -808,7 +817,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/dungngminh"><img src="https://avatars.githubusercontent.com/u/63831488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dungngminh"><b>Dzung Nguyen Minh</b></a><br><sub>&#64;dungngminh · 153 followers</sub></td>
 <td align="right"><b>1,682</b></td>
 <td align="right">1,555</td>
@@ -817,7 +826,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/nquangit"><img src="https://avatars.githubusercontent.com/u/50787038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nquangit"><b>Huỳnh Ngọc Quang</b></a><br><sub>&#64;nquangit · 35 followers</sub></td>
 <td align="right"><b>1,661</b></td>
 <td align="right">1,257</td>
@@ -826,22 +835,13 @@
 <td align="right">162</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/MCPEngu"><img src="https://avatars.githubusercontent.com/u/73783232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MCPEngu"><b>Hai Tran</b></a><br><sub>&#64;MCPEngu · 35 followers</sub></td>
 <td align="right"><b>1,657</b></td>
 <td align="right">818</td>
 <td align="right">369</td>
 <td align="right">28</td>
 <td align="right">431</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/hunghg255"><img src="https://avatars.githubusercontent.com/u/42096908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hunghg255"><b>Hung Hoang</b></a><br><sub>&#64;hunghg255 · 379 followers</sub></td>
-<td align="right"><b>1,653</b></td>
-<td align="right">1,407</td>
-<td align="right">163</td>
-<td align="right">1</td>
-<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">92</td>

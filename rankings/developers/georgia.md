@@ -73,24 +73,24 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/artichokeee"><img src="https://avatars.githubusercontent.com/u/110253971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artichokeee"><b>Artsiom Rusau</b></a><br><sub>&#64;artichokeee</sub></td>
+<td align="right"><b>482</b></td>
+<td align="right">52</td>
+<td><sub>Tbilisi</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/gokadzev"><img src="https://avatars.githubusercontent.com/u/79704324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokadzev"><b>Valeri Gokadze</b></a><br><sub>&#64;gokadzev</sub></td>
 <td align="right"><b>482</b></td>
 <td align="right">12</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/rlidwka"><img src="https://avatars.githubusercontent.com/u/999113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rlidwka"><b>Alex Kocharin</b></a><br><sub>&#64;rlidwka</sub></td>
 <td align="right"><b>481</b></td>
 <td align="right">140</td>
 <td><sub>Tbilisi, Georgia</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/artichokeee"><img src="https://avatars.githubusercontent.com/u/110253971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artichokeee"><b>Artsiom Rusau</b></a><br><sub>&#64;artichokeee</sub></td>
-<td align="right"><b>481</b></td>
-<td align="right">52</td>
-<td><sub>Tbilisi</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><a href="https://github.com/anageguchadze"><img src="https://avatars.githubusercontent.com/u/150351586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anageguchadze"><b>Ana</b></a><br><sub>&#64;anageguchadze</sub></td>
 <td align="right"><b>127</b></td>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
 <tr>

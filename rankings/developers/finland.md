@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/youssefHosni"><img src="https://avatars.githubusercontent.com/u/72076328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youssefHosni"><b>Youssef Hosni</b></a><br><sub>&#64;youssefHosni</sub></td>
-<td align="right"><b>4,094</b></td>
+<td align="right"><b>4,095</b></td>
 <td align="right">80</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/pkainulainen"><img src="https://avatars.githubusercontent.com/u/701283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkainulainen"><b>Petri Kainulainen</b></a><br><sub>&#64;pkainulainen</sub></td>
-<td align="right"><b>859</b></td>
-<td align="right">24</td>
-<td><sub>Tampere, Finland</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/jeffhammond"><img src="https://avatars.githubusercontent.com/u/406118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffhammond"><b>Jeff Hammond</b></a><br><sub>&#64;jeffhammond</sub></td>
 <td align="right"><b>858</b></td>
 <td align="right">165</td>
 <td><sub>Helsinki, Finland</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/pkainulainen"><img src="https://avatars.githubusercontent.com/u/701283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkainulainen"><b>Petri Kainulainen</b></a><br><sub>&#64;pkainulainen</sub></td>
+<td align="right"><b>858</b></td>
+<td align="right">24</td>
+<td><sub>Tampere, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -933,18 +933,18 @@
 | 291 | [Matias Piipari](https://github.com/mz2) <sub>&#64;mz2</sub> | **131** | 275 | <sub>Espoo, FI</sub> |
 | 292 | [Joonas Pääkkö](https://github.com/joonaspaakko) <sub>&#64;joonaspaakko</sub> | **131** | 28 | <sub>Finland</sub> |
 | 293 | [Boris Gazur](https://github.com/barlukh) <sub>&#64;barlukh</sub> | **131** | 2 | <sub>Finland</sub> |
-| 294 | [Amirhossein](https://github.com/CleanAmirHosseinDev) <sub>&#64;CleanAmirHosseinDev</sub> | **130** | 27 | <sub>Finland</sub> |
-| 295 | [Kalle Valo](https://github.com/kvalo) <sub>&#64;kvalo</sub> | **130** | 5 | <sub>Finland</sub> |
-| 296 | [Matti Paksula](https://github.com/matti) <sub>&#64;matti</sub> | **129** | 654 | <sub>Helsinki</sub> |
-| 297 | [Muhammad Awais](https://github.com/muhammadawaisshaikh) <sub>&#64;muhammadawaisshaikh</sub> | **129** | 259 | <sub>Finland</sub> |
-| 298 | [Pete Nykänen](https://github.com/petetnt) <sub>&#64;petetnt</sub> | **129** | 212 | <sub>Finland</sub> |
+| 294 | [Muhammad Awais](https://github.com/muhammadawaisshaikh) <sub>&#64;muhammadawaisshaikh</sub> | **130** | 260 | <sub>Finland</sub> |
+| 295 | [Pete Nykänen](https://github.com/petetnt) <sub>&#64;petetnt</sub> | **130** | 212 | <sub>Finland</sub> |
+| 296 | [Amirhossein](https://github.com/CleanAmirHosseinDev) <sub>&#64;CleanAmirHosseinDev</sub> | **130** | 27 | <sub>Finland</sub> |
+| 297 | [Kalle Valo](https://github.com/kvalo) <sub>&#64;kvalo</sub> | **130** | 5 | <sub>Finland</sub> |
+| 298 | [Matti Paksula](https://github.com/matti) <sub>&#64;matti</sub> | **129** | 654 | <sub>Helsinki</sub> |
 | 299 | [Klaus Nygård](https://github.com/nygardk) <sub>&#64;nygardk</sub> | **129** | 22 | <sub>Helsinki, Finland</sub> |
 | 300 | [Sami](https://github.com/Lak3) <sub>&#64;Lak3</sub> | **129** | 12 | <sub>Finland</sub> |
 | 301 | [Andrei Markeev](https://github.com/andrei-markeev) <sub>&#64;andrei-markeev</sub> | **128** | 39 | <sub>Helsinki</sub> |
 | 302 | [Jukka Kurkela](https://github.com/kurkle) <sub>&#64;kurkle</sub> | **128** | 37 | <sub>Finland</sub> |
-| 303 | [Yazan Al Halabi](https://github.com/YazanAlhalabi) <sub>&#64;YazanAlhalabi</sub> | **128** | 32 | <sub>Finland</sub> |
+| 303 | [Yazan Al Halabi](https://github.com/YazanAlhalabi) <sub>&#64;YazanAlhalabi</sub> | **128** | 33 | <sub>Finland</sub> |
 | 304 | [Mike Solomon](https://github.com/mikesol) <sub>&#64;mikesol</sub> | **127** | 305 | <sub>Helsinki</sub> |
-| 305 | [Martin Vysny](https://github.com/mvysny) <sub>&#64;mvysny</sub> | **127** | 128 | <sub>Helsinki</sub> |
+| 305 | [Martin Vysny](https://github.com/mvysny) <sub>&#64;mvysny</sub> | **126** | 129 | <sub>Helsinki</sub> |
 | 306 | [Joseph Coffland](https://github.com/jcoffland) <sub>&#64;jcoffland</sub> | **126** | 22 | <sub>Helsinki, Finland</sub> |
 | 307 | [Toni Wilen](https://github.com/tonioni) <sub>&#64;tonioni</sub> | **126** | 6 | <sub>Finland</sub> |
 | 308 | [Andres Mariscal](https://github.com/SerialDev) <sub>&#64;SerialDev</sub> | **125** | 44 | <sub>Helsinki, Finland</sub> |

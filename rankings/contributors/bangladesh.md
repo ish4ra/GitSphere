@@ -966,10 +966,10 @@
 | 130 | [Sahinur](https://github.com/SahinurDEV) <sub>&#64;SahinurDEV</sub> | **1,082** | 705 | 257 | 2 | 32 |
 | 131 | [Jillur Rahman](https://github.com/developerjillur) <sub>&#64;developerjillur</sub> | **1,080** | 933 | 81 | 0 | 9 |
 | 132 | [Abu Naser Rifat](https://github.com/Naser-Rifat) <sub>&#64;Naser-Rifat</sub> | **1,077** | 1,062 | 3 | 0 | 0 |
-| 133 | [FARHAN MUH TASIM](https://github.com/Gtajisan) <sub>&#64;Gtajisan</sub> | **1,065** | 720 | 250 | 1 | 8 |
-| 134 | [Md.Rizwan Uddin](https://github.com/RizwanSuvo99) <sub>&#64;RizwanSuvo99</sub> | **1,053** | 1,040 | 0 | 0 | 0 |
-| 135 | [Abdullah All Mojahid](https://github.com/mojahidmamu) <sub>&#64;mojahidmamu</sub> | **1,052** | 1,033 | 0 | 0 | 0 |
-| 136 | [Sawradip Saha](https://github.com/sawradip) <sub>&#64;sawradip</sub> | **1,050** | 868 | 158 | 15 | 2 |
+| 133 | [Md.Rizwan Uddin](https://github.com/RizwanSuvo99) <sub>&#64;RizwanSuvo99</sub> | **1,053** | 1,040 | 0 | 0 | 0 |
+| 134 | [Abdullah All Mojahid](https://github.com/mojahidmamu) <sub>&#64;mojahidmamu</sub> | **1,052** | 1,033 | 0 | 0 | 0 |
+| 135 | [Sawradip Saha](https://github.com/sawradip) <sub>&#64;sawradip</sub> | **1,050** | 868 | 158 | 15 | 2 |
+| 136 | [FARHAN MUH TASIM](https://github.com/Gtajisan) <sub>&#64;Gtajisan</sub> | **1,047** | 711 | 249 | 1 | 8 |
 | 137 | [Md. Jasim](https://github.com/ismailjosim) <sub>&#64;ismailjosim</sub> | **1,044** | 970 | 42 | 2 | 0 |
 | 138 | [ehzawad](https://github.com/ehzawad) <sub>&#64;ehzawad</sub> | **1,040** | 892 | 100 | 1 | 9 |
 | 139 | [Parmita](https://github.com/0xparomita) <sub>&#64;0xparomita</sub> | **1,039** | 933 | 4 | 0 | 1 |

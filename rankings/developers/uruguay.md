@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/n1colasf"><img src="https://avatars.githubusercontent.com/u/82982815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1colasf"><b>Nicolas</b></a><br><sub>&#64;n1colasf</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">33</td>
 <td><sub>Uruguay</sub></td>
 </tr>
@@ -388,24 +388,24 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/baskeboler"><img src="https://avatars.githubusercontent.com/u/2041346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baskeboler"><b>Victor Gil</b></a><br><sub>&#64;baskeboler</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">216</td>
+<td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/ignacionr"><img src="https://avatars.githubusercontent.com/u/1210985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ignacionr"><b>Ignacio Rodríguez</b></a><br><sub>&#64;ignacionr</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">116</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/gianfrancopapa"><img src="https://avatars.githubusercontent.com/u/63058517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gianfrancopapa"><b>Gianfranco Papa</b></a><br><sub>&#64;gianfrancopapa</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">17</td>
 <td><sub>Montevideo, Uruguay.</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/baskeboler"><img src="https://avatars.githubusercontent.com/u/2041346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baskeboler"><b>Victor Gil</b></a><br><sub>&#64;baskeboler</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">216</td>
-<td><sub>Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
