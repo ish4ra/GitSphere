@@ -950,9 +950,9 @@
 | 114 | [Katja](https://github.com/Hatshepsuth) <sub>&#64;Hatshepsuth</sub> | **160** | 124 | 34 | 0 | 0 |
 | 115 | [Max Kramarenko](https://github.com/McSim85) <sub>&#64;McSim85</sub> | **158** | 69 | 70 | 11 | 4 |
 | 116 | [Yurii Pasternak](https://github.com/yurii-ssv) <sub>&#64;yurii-ssv</sub> | **156** | 0 | 70 | 85 | 0 |
-| 117 | [İbrahim İbrahimli](https://github.com/ibrahimibrahimli) <sub>&#64;ibrahimibrahimli</sub> | **153** | 150 | 0 | 0 | 0 |
-| 118 | [Mihailo Drobnjak](https://github.com/MihailoDrobnjak) <sub>&#64;MihailoDrobnjak</sub> | **153** | 100 | 18 | 27 | 0 |
-| 119 | [Max Filatov](https://github.com/maxcoffer) <sub>&#64;maxcoffer</sub> | **151** | 114 | 37 | 0 | 0 |
+| 117 | [Max Filatov](https://github.com/maxcoffer) <sub>&#64;maxcoffer</sub> | **155** | 117 | 38 | 0 | 0 |
+| 118 | [İbrahim İbrahimli](https://github.com/ibrahimibrahimli) <sub>&#64;ibrahimibrahimli</sub> | **153** | 150 | 0 | 0 | 0 |
+| 119 | [Mihailo Drobnjak](https://github.com/MihailoDrobnjak) <sub>&#64;MihailoDrobnjak</sub> | **153** | 100 | 18 | 27 | 0 |
 | 120 | [JadeRemi](https://github.com/JadeRemi) <sub>&#64;JadeRemi</sub> | **148** | 120 | 24 | 0 | 0 |
 | 121 | [Andrei Arkhipov](https://github.com/arkhipov-lab) <sub>&#64;arkhipov-lab</sub> | **147** | 74 | 69 | 0 | 0 |
 | 122 | [Iurii Pototskii](https://github.com/KAHUKYJlbl) <sub>&#64;KAHUKYJlbl</sub> | **145** | 34 | 19 | 1 | 90 |
@@ -988,13 +988,13 @@
 | 152 | [KISELEV VASILII](https://github.com/neo37) <sub>&#64;neo37</sub> | **94** | 41 | 22 | 2 | 1 |
 | 153 | [Matheus Goetz](https://github.com/MatheusGoetz) <sub>&#64;MatheusGoetz</sub> | **92** | 78 | 6 | 0 | 0 |
 | 154 | [Nikola Bulatovic](https://github.com/nikolabul) <sub>&#64;nikolabul</sub> | **91** | 91 | 0 | 0 | 0 |
-| 155 | [SergeiF](https://github.com/SiniePalcy) <sub>&#64;SiniePalcy</sub> | **91** | 87 | 1 | 0 | 0 |
-| 156 | [Talia Protasova](https://github.com/talia-protasova) <sub>&#64;talia-protasova</sub> | **90** | 70 | 10 | 0 | 0 |
-| 157 | [George Popovic](https://github.com/g-popovic) <sub>&#64;g-popovic</sub> | **89** | 86 | 0 | 0 | 0 |
-| 158 | [Vera Vlasova](https://github.com/VeraVLVlas) <sub>&#64;VeraVLVlas</sub> | **89** | 81 | 0 | 0 | 0 |
-| 159 | [Roman Andreev](https://github.com/voodooism) <sub>&#64;voodooism</sub> | **88** | 76 | 4 | 7 | 0 |
-| 160 | [Nikola Milović](https://github.com/nikolamilovic1) <sub>&#64;nikolamilovic1</sub> | **87** | 83 | 0 | 0 | 0 |
-| 161 | [Arslan Vlahovljak](https://github.com/ArslanVmne) <sub>&#64;ArslanVmne</sub> | **86** | 83 | 0 | 0 | 0 |
+| 155 | [Arslan Vlahovljak](https://github.com/ArslanVmne) <sub>&#64;ArslanVmne</sub> | **91** | 87 | 1 | 0 | 0 |
+| 156 | [SergeiF](https://github.com/SiniePalcy) <sub>&#64;SiniePalcy</sub> | **91** | 87 | 1 | 0 | 0 |
+| 157 | [Talia Protasova](https://github.com/talia-protasova) <sub>&#64;talia-protasova</sub> | **90** | 70 | 10 | 0 | 0 |
+| 158 | [George Popovic](https://github.com/g-popovic) <sub>&#64;g-popovic</sub> | **89** | 86 | 0 | 0 | 0 |
+| 159 | [Vera Vlasova](https://github.com/VeraVLVlas) <sub>&#64;VeraVLVlas</sub> | **89** | 81 | 0 | 0 | 0 |
+| 160 | [Roman Andreev](https://github.com/voodooism) <sub>&#64;voodooism</sub> | **88** | 76 | 4 | 7 | 0 |
+| 161 | [Nikola Milović](https://github.com/nikolamilovic1) <sub>&#64;nikolamilovic1</sub> | **87** | 83 | 0 | 0 | 0 |
 | 162 | [Enis Kraja](https://github.com/NissiKraja) <sub>&#64;NissiKraja</sub> | **86** | 77 | 0 | 0 | 0 |
 | 163 | [Nordin Nikaj](https://github.com/NordicsSys) <sub>&#64;NordicsSys</sub> | **86** | 58 | 13 | 0 | 2 |
 | 164 | [Dmitrii Kapustin](https://github.com/dmitriikapustin) <sub>&#64;dmitriikapustin</sub> | **85** | 79 | 3 | 0 | 0 |
@@ -1027,8 +1027,8 @@
 | 191 | [Oleg Koval](https://github.com/olegkoval) <sub>&#64;olegkoval</sub> | **69** | 66 | 0 | 1 | 0 |
 | 192 | [thisisgreathill](https://github.com/thisisgreathill) <sub>&#64;thisisgreathill</sub> | **69** | 48 | 2 | 0 | 0 |
 | 193 | [Vuk B.](https://github.com/vuk-bez) <sub>&#64;vuk-bez</sub> | **68** | 64 | 0 | 0 | 0 |
-| 194 | [Poligon](https://github.com/Poligoning) <sub>&#64;Poligoning</sub> | **68** | 61 | 6 | 0 | 0 |
-| 195 | [HolyDiana](https://github.com/H0lyDiana) <sub>&#64;H0lyDiana</sub> | **67** | 61 | 0 | 0 | 0 |
+| 194 | [HolyDiana](https://github.com/H0lyDiana) <sub>&#64;H0lyDiana</sub> | **68** | 62 | 0 | 0 | 0 |
+| 195 | [Poligon](https://github.com/Poligoning) <sub>&#64;Poligoning</sub> | **68** | 61 | 6 | 0 | 0 |
 | 196 | [Aleksandar Dlabač](https://github.com/adlabac) <sub>&#64;adlabac</sub> | **66** | 63 | 0 | 0 | 0 |
 | 197 | [LooNuH](https://github.com/LooNuH-dev) <sub>&#64;LooNuH-dev</sub> | **66** | 60 | 0 | 0 | 1 |
 | 198 | [Vladimir Ignatev](https://github.com/vladignatyev) <sub>&#64;vladignatyev</sub> | **66** | 47 | 4 | 0 | 4 |

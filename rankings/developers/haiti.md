@@ -813,9 +813,9 @@
 | 179 | [Jean Renel Fanfan](https://github.com/jrfanfan) <sub>&#64;jrfanfan</sub> | **3** | 27 | <sub>Haiti</sub> |
 | 180 | [David Kernizan](https://github.com/daknizan) <sub>&#64;daknizan</sub> | **3** | 24 | <sub>Port-Au-Prince - Haiti</sub> |
 | 181 | [wadson joseph](https://github.com/wadson333) <sub>&#64;wadson333</sub> | **3** | 17 | <sub>Haiti</sub> |
-| 182 | [NOBLESS TECH INC](https://github.com/noblessoperator) <sub>&#64;noblessoperator</sub> | **3** | 16 | <sub>Haiti</sub> |
-| 183 | [Mc](https://github.com/Cmackeydev) <sub>&#64;Cmackeydev</sub> | **3** | 15 | <sub>Port-au-Prince , Haïti</sub> |
-| 184 | [Jeremie Christopher](https://github.com/jeremiechristopher11-svg) <sub>&#64;jeremiechristopher11-svg</sub> | **3** | 15 | <sub>Haiti</sub> |
+| 182 | [Jeremie Christopher](https://github.com/jeremiechristopher11-svg) <sub>&#64;jeremiechristopher11-svg</sub> | **3** | 16 | <sub>Haiti</sub> |
+| 183 | [NOBLESS TECH INC](https://github.com/noblessoperator) <sub>&#64;noblessoperator</sub> | **3** | 16 | <sub>Haiti</sub> |
+| 184 | [Mc](https://github.com/Cmackeydev) <sub>&#64;Cmackeydev</sub> | **3** | 15 | <sub>Port-au-Prince , Haïti</sub> |
 | 185 | [WelspiritsonMarcelus](https://github.com/wels9) <sub>&#64;wels9</sub> | **3** | 15 | <sub>Port-au-Prince Haiti</sub> |
 | 186 | [Prince](https://github.com/ZOKOU-M) <sub>&#64;ZOKOU-M</sub> | **3** | 15 | <sub>Mirebalais</sub> |
 | 187 | [Hergy JEAN BAPTISTE](https://github.com/Hergy123) <sub>&#64;Hergy123</sub> | **3** | 14 | <sub>Port-Au-Prince</sub> |

@@ -44,10 +44,10 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n30dyn4m1c"><b>Neo Malesa</b></a><br><sub>&#64;n30dyn4m1c · 25 followers</sub></td>
-<td align="right"><b>2,274</b></td>
-<td align="right">1,951</td>
-<td align="right">288</td>
+<td><a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n30dyn4m1c"><b>Neo Malesa</b></a><br><sub>&#64;n30dyn4m1c · 26 followers</sub></td>
+<td align="right"><b>2,452</b></td>
+<td align="right">2,102</td>
+<td align="right">315</td>
 <td align="right">0</td>
 <td align="right">9</td>
 </tr>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BruinGrowly"><b>Wellington Taureka</b></a><br><sub>&#64;BruinGrowly · 258 followers</sub></td>
+<td><a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BruinGrowly"><b>Wellington Taureka</b></a><br><sub>&#64;BruinGrowly · 259 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">96</td>
 <td align="right">13</td>
@@ -1165,7 +1165,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Neo Malesa](https://github.com/n30dyn4m1c) <sub>&#64;n30dyn4m1c</sub> | **288** | #3 |
+| 🥇 | [Neo Malesa](https://github.com/n30dyn4m1c) <sub>&#64;n30dyn4m1c</sub> | **315** | #3 |
 | 🥈 | [PowerX](https://github.com/Learnx-Admin) <sub>&#64;Learnx-Admin</sub> | **158** | #8 |
 | 🥉 | [Jimmy Moses](https://github.com/jm0535) <sub>&#64;jm0535</sub> | **61** | #4 |
 | 4 | [Seth Sam](https://github.com/Sethsam675) <sub>&#64;Sethsam675</sub> | **56** | #11 |

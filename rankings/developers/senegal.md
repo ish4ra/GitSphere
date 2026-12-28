@@ -1469,11 +1469,11 @@
 | 811 | [tapha21](https://github.com/tapha21) <sub>&#64;tapha21</sub> | **3** | 32 | <sub>senegal</sub> |
 | 812 | [Serigne Falilou Gueye](https://github.com/Lilou110) <sub>&#64;Lilou110</sub> | **3** | 31 | <sub>Dakar</sub> |
 | 813 | [Boubacar Ndiaye](https://github.com/boubacar26) <sub>&#64;boubacar26</sub> | **3** | 30 | <sub>Dakar, Senegal</sub> |
-| 814 | [AK-SIDIBE](https://github.com/abdou-karim) <sub>&#64;abdou-karim</sub> | **3** | 29 | <sub>DAKAR/SENEGAL</sub> |
-| 815 | [Momar](https://github.com/blvckpvblo) <sub>&#64;blvckpvblo</sub> | **3** | 29 | <sub>Dakar</sub> |
-| 816 | [Habib MBOW](https://github.com/HabibMbow94) <sub>&#64;HabibMbow94</sub> | **3** | 29 | <sub>Senegal</sub> |
-| 817 | [Hamza](https://github.com/hamza-sougou) <sub>&#64;hamza-sougou</sub> | **3** | 29 | <sub>Dakar, Senegal</sub> |
-| 818 | [Mamadou Sy](https://github.com/mamadoujuniorsy) <sub>&#64;mamadoujuniorsy</sub> | **3** | 29 | <sub>Sénégal/Dakar</sub> |
+| 814 | [Mamadou Sy](https://github.com/mamadoujuniorsy) <sub>&#64;mamadoujuniorsy</sub> | **3** | 30 | <sub>Sénégal/Dakar</sub> |
+| 815 | [AK-SIDIBE](https://github.com/abdou-karim) <sub>&#64;abdou-karim</sub> | **3** | 29 | <sub>DAKAR/SENEGAL</sub> |
+| 816 | [Momar](https://github.com/blvckpvblo) <sub>&#64;blvckpvblo</sub> | **3** | 29 | <sub>Dakar</sub> |
+| 817 | [Habib MBOW](https://github.com/HabibMbow94) <sub>&#64;HabibMbow94</sub> | **3** | 29 | <sub>Senegal</sub> |
+| 818 | [Hamza](https://github.com/hamza-sougou) <sub>&#64;hamza-sougou</sub> | **3** | 29 | <sub>Dakar, Senegal</sub> |
 | 819 | [Uriel-Ondo](https://github.com/Uriel-Ondo) <sub>&#64;Uriel-Ondo</sub> | **3** | 29 | <sub>Dakar/Sénégal</sub> |
 | 820 | [Kany Sy Boye](https://github.com/kanyfa) <sub>&#64;kanyfa</sub> | **3** | 27 | <sub>Dakar/Senegal</sub> |
 | 821 | [Aboubacar DIAW](https://github.com/babsD221) <sub>&#64;babsD221</sub> | **3** | 26 | <sub>Senegal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,749 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,746 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 119 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

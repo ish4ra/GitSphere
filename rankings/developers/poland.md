@@ -924,12 +924,12 @@
 | 282 | [Ania Warzecha](https://github.com/aniav) <sub>&#64;aniav</sub> | **275** | 49 | <sub>Wrocław, Poland</sub> |
 | 283 | [Tomkovich](https://github.com/tomkovich) <sub>&#64;tomkovich</sub> | **274** | 29 | <sub>Poland</sub> |
 | 284 | [Nevzat](https://github.com/nevzatcelik) <sub>&#64;nevzatcelik</sub> | **272** | 43 | <sub>Poland</sub> |
-| 285 | [Tymoteusz Miller](https://github.com/TyMill) <sub>&#64;TyMill</sub> | **272** | 40 | <sub>Poland</sub> |
+| 285 | [Tymoteusz Miller](https://github.com/TyMill) <sub>&#64;TyMill</sub> | **272** | 41 | <sub>Poland</sub> |
 | 286 | [Jędrzej Chałubek](https://github.com/jedrzejchalubek) <sub>&#64;jedrzejchalubek</sub> | **271** | 9 | <sub>Poznań, Poland</sub> |
 | 287 | [Dominic Lubanski](https://github.com/Dominic6018) <sub>&#64;Dominic6018</sub> | **271** | 6 | <sub>Warsaw, Poland</sub> |
-| 288 | [Piotr Błażejewicz (Peter Blazejewicz)](https://github.com/peterblazejewicz) <sub>&#64;peterblazejewicz</sub> | **270** | 1,064 | <sub>Warsaw/Poland</sub> |
-| 289 | [Igor Davydenko](https://github.com/playpauseandstop) <sub>&#64;playpauseandstop</sub> | **269** | 27 | <sub>Kraków, Poland</sub> |
-| 290 | [Aleksander Nowakowski](https://github.com/philips77) <sub>&#64;philips77</sub> | **269** | 11 | <sub>Warsaw, Poland</sub> |
+| 288 | [Aleksander Nowakowski](https://github.com/philips77) <sub>&#64;philips77</sub> | **270** | 11 | <sub>Warsaw, Poland</sub> |
+| 289 | [Piotr Błażejewicz (Peter Blazejewicz)](https://github.com/peterblazejewicz) <sub>&#64;peterblazejewicz</sub> | **269** | 1,064 | <sub>Warsaw/Poland</sub> |
+| 290 | [Igor Davydenko](https://github.com/playpauseandstop) <sub>&#64;playpauseandstop</sub> | **269** | 27 | <sub>Kraków, Poland</sub> |
 | 291 | [Wolf Garbe](https://github.com/wolfgarbe) <sub>&#64;wolfgarbe</sub> | **268** | 27 | <sub>Warsaw, Poland</sub> |
 | 292 | [Carlo Callo](https://github.com/mickey951112) <sub>&#64;mickey951112</sub> | **268** | 21 | <sub>Poland</sub> |
 | 293 | [Kasper Mikiewicz](https://github.com/Idered) <sub>&#64;Idered</sub> | **267** | 89 | <sub>Białystok, Poland</sub> |
@@ -938,7 +938,7 @@
 | 296 | [Olaf Sulich](https://github.com/olafsulich) <sub>&#64;olafsulich</sub> | **263** | 47 | <sub>Poland</sub> |
 | 297 | [Krzysztof Piaskowy](https://github.com/piaskowyk) <sub>&#64;piaskowyk</sub> | **262** | 106 | <sub>Poland</sub> |
 | 298 | [Dmitriy Akulov](https://github.com/jimaek) <sub>&#64;jimaek</sub> | **262** | 81 | <sub>Poland</sub> |
-| 299 | [Rafał Wabik](https://github.com/4IceG) <sub>&#64;4IceG</sub> | **262** | 54 | <sub>Radom, 🇵🇱 Poland</sub> |
+| 299 | [Rafał Wabik](https://github.com/4IceG) <sub>&#64;4IceG</sub> | **262** | 55 | <sub>Radom, 🇵🇱 Poland</sub> |
 | 300 | [Oleg Kyrylchuk](https://github.com/okyrylchuk) <sub>&#64;okyrylchuk</sub> | **261** | 16 | <sub>Poland</sub> |
 | 301 | [Michał Nieścior](https://github.com/NiesciorMichal) <sub>&#64;NiesciorMichal</sub> | **259** | 16 | <sub>Gliwice</sub> |
 | 302 | [Juby210](https://github.com/Juby210) <sub>&#64;Juby210</sub> | **258** | 100 | <sub>Lower Silesia, Poland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

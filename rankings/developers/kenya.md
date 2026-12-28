@@ -789,32 +789,32 @@
 | 155 | [Erick Otuoma](https://github.com/devotuoma) <sub>&#64;devotuoma</sub> | **279** | 57 | <sub>Nairobi</sub> |
 | 156 | [monkey](https://github.com/achingachris) <sub>&#64;achingachris</sub> | **278** | 496 | <sub>Kenya</sub> |
 | 157 | [Ebenezer R.](https://github.com/Itsfoss0) <sub>&#64;Itsfoss0</sub> | **275** | 61 | <sub>Nairobi</sub> |
-| 158 | [Francis Mwaniki](https://github.com/Francis-Mwaniki) <sub>&#64;Francis-Mwaniki</sub> | **274** | 206 | <sub>Nairobi</sub> |
-| 159 | [Rodgers Omondi](https://github.com/omondi8399) <sub>&#64;omondi8399</sub> | **274** | 105 | <sub>Nairobi ,Kenya</sub> |
-| 160 | [Maxwel .E. Khadambi](https://github.com/Epaphrus) <sub>&#64;Epaphrus</sub> | **272** | 34 | <sub>Kenya</sub> |
-| 161 | [Nick](https://github.com/nicknjagi) <sub>&#64;nicknjagi</sub> | **271** | 40 | <sub>Nairobi, Kenya.</sub> |
+| 158 | [Rodgers Omondi](https://github.com/omondi8399) <sub>&#64;omondi8399</sub> | **274** | 105 | <sub>Nairobi ,Kenya</sub> |
+| 159 | [Francis Mwaniki](https://github.com/Francis-Mwaniki) <sub>&#64;Francis-Mwaniki</sub> | **273** | 206 | <sub>Nairobi</sub> |
+| 160 | [Nick](https://github.com/nicknjagi) <sub>&#64;nicknjagi</sub> | **271** | 40 | <sub>Nairobi, Kenya.</sub> |
+| 161 | [Maxwel .E. Khadambi](https://github.com/Epaphrus) <sub>&#64;Epaphrus</sub> | **271** | 34 | <sub>Kenya</sub> |
 | 162 | [Kirinyet Brian](https://github.com/KirinyetBrian) <sub>&#64;KirinyetBrian</sub> | **270** | 79 | <sub>Nairobi</sub> |
 | 163 | [Arnold Kebaso](https://github.com/ArnoldKebaso) <sub>&#64;ArnoldKebaso</sub> | **268** | 57 | <sub>Nairobi,Kenya</sub> |
-| 164 | [Majok-Bol](https://github.com/Majok-Bol) <sub>&#64;Majok-Bol</sub> | **267** | 40 | <sub>Nairobi,Kenya</sub> |
+| 164 | [Majok-Bol](https://github.com/Majok-Bol) <sub>&#64;Majok-Bol</sub> | **266** | 40 | <sub>Nairobi,Kenya</sub> |
 | 165 | [Steve Tom](https://github.com/Raccoon254) <sub>&#64;Raccoon254</sub> | **265** | 21 | <sub>Nairobi</sub> |
 | 166 | [Frankie Okoth](https://github.com/frankieokoth) <sub>&#64;frankieokoth</sub> | **265** | 2 | <sub>Nairobi</sub> |
 | 167 | [Lincolin Angaya](https://github.com/LincolinAngaya) <sub>&#64;LincolinAngaya</sub> | **263** | 342 | <sub>Karen</sub> |
 | 168 | [Kelvin Mutunga Muithya](https://github.com/kelvinmutunga) <sub>&#64;kelvinmutunga</sub> | **262** | 16 | <sub>Nairobi</sub> |
-| 169 | [Kayongo Johnson Brian](https://github.com/kaybrian) <sub>&#64;kaybrian</sub> | **260** | 194 | <sub>Kenya</sub> |
-| 170 | [Stephen Ajulu](https://github.com/stephenajulu) <sub>&#64;stephenajulu</sub> | **260** | 161 | <sub>Nairobi, Kenya</sub> |
+| 169 | [TermuxX &#124; Ai Ethical Hacking](https://github.com/salma1877) <sub>&#64;salma1877</sub> | **262** | 9 | <sub>Nairobi Kenya</sub> |
+| 170 | [Stephen Ajulu](https://github.com/stephenajulu) <sub>&#64;stephenajulu</sub> | **260** | 162 | <sub>Nairobi, Kenya</sub> |
 | 171 | [Antony](https://github.com/jeshi2) <sub>&#64;jeshi2</sub> | **260** | 67 | <sub>Kenya</sub> |
-| 172 | [Susan Wairimu](https://github.com/Susan56789) <sub>&#64;Susan56789</sub> | **260** | 49 | <sub>Kenya</sub> |
-| 173 | [0x01](https://github.com/MurungaOwen) <sub>&#64;MurungaOwen</sub> | **259** | 107 | <sub>Nairobi</sub> |
-| 174 | [vincent munywoki](https://github.com/vincentMunywoki) <sub>&#64;vincentMunywoki</sub> | **259** | 71 | <sub>Kenya</sub> |
-| 175 | [Eddy](https://github.com/melau-eddy) <sub>&#64;melau-eddy</sub> | **259** | 54 | <sub>Nairobi</sub> |
-| 176 | [Julia Muiruri](https://github.com/juliamuiruri4) <sub>&#64;juliamuiruri4</sub> | **259** | 53 | <sub>Nairobi, Kenya</sub> |
-| 177 | [TermuxX &#124; Ai Ethical Hacking](https://github.com/salma1877) <sub>&#64;salma1877</sub> | **259** | 9 | <sub>Nairobi Kenya</sub> |
+| 172 | [Eddy](https://github.com/melau-eddy) <sub>&#64;melau-eddy</sub> | **260** | 54 | <sub>Nairobi</sub> |
+| 173 | [Susan Wairimu](https://github.com/Susan56789) <sub>&#64;Susan56789</sub> | **260** | 49 | <sub>Kenya</sub> |
+| 174 | [Kayongo Johnson Brian](https://github.com/kaybrian) <sub>&#64;kaybrian</sub> | **259** | 194 | <sub>Kenya</sub> |
+| 175 | [0x01](https://github.com/MurungaOwen) <sub>&#64;MurungaOwen</sub> | **259** | 107 | <sub>Nairobi</sub> |
+| 176 | [vincent munywoki](https://github.com/vincentMunywoki) <sub>&#64;vincentMunywoki</sub> | **259** | 71 | <sub>Kenya</sub> |
+| 177 | [Julia Muiruri](https://github.com/juliamuiruri4) <sub>&#64;juliamuiruri4</sub> | **259** | 53 | <sub>Nairobi, Kenya</sub> |
 | 178 | [Njuguna Samwel Mugo](https://github.com/lewmas9152) <sub>&#64;lewmas9152</sub> | **257** | 61 | <sub>nyeri</sub> |
-| 179 | [Erick Mutua](https://github.com/Mechantchulo) <sub>&#64;Mechantchulo</sub> | **256** | 72 | <sub>Nakuru</sub> |
-| 180 | [JENTAH REHEMA](https://github.com/remmy300) <sub>&#64;remmy300</sub> | **256** | 22 | <sub>Nairobi Kenya</sub> |
+| 179 | [JENTAH REHEMA](https://github.com/remmy300) <sub>&#64;remmy300</sub> | **255** | 22 | <sub>Nairobi Kenya</sub> |
+| 180 | [Erick Mutua](https://github.com/Mechantchulo) <sub>&#64;Mechantchulo</sub> | **254** | 72 | <sub>Nakuru</sub> |
 | 181 | [David Lemayian](https://github.com/DavidLemayian) <sub>&#64;DavidLemayian</sub> | **254** | 56 | <sub>Nairobi, Kenya</sub> |
 | 182 | [ValentineRutto](https://github.com/valentineRutto) <sub>&#64;valentineRutto</sub> | **253** | 172 | <sub>nairobi,kenya</sub> |
-| 183 | [wathika](https://github.com/wathika-eng) <sub>&#64;wathika-eng</sub> | **252** | 40 | <sub>Kenya</sub> |
+| 183 | [wathika](https://github.com/wathika-eng) <sub>&#64;wathika-eng</sub> | **252** | 41 | <sub>Kenya</sub> |
 | 184 | [mikey](https://github.com/mikeyhodl) <sub>&#64;mikeyhodl</sub> | **251** | 1,607 | <sub>Kenya</sub> |
 | 185 | [Clement Ochieng](https://github.com/Oclemy) <sub>&#64;Oclemy</sub> | **250** | 501 | <sub>Nairobi,Kenya</sub> |
 | 186 | [Maye Edwin](https://github.com/mayeedwin) <sub>&#64;mayeedwin</sub> | **249** | 8 | <sub>Nairobi, Kenya</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 75 followers.
+- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 75 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

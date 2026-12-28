@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/SharCodin"><img src="https://avatars.githubusercontent.com/u/66864721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharCodin"><b>Code Crafters Corner</b></a><br><sub>&#64;SharCodin</sub></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">61</td>
 <td><sub>Mauritius</sub></td>
 </tr>

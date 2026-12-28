@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 944</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 947</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/orgito1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orgito1015/free-cybersecurity-certifications"><b>orgito1015/free-cybersecurity-certifications</b></a><br><sub>In this repository, you will find a collection of free cybersecurity courses, each offering a certificate upon completi…</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">20</td>
 <td>—</td>
 </tr>
@@ -737,7 +737,7 @@
 | Python | 15 | ███████ | 1.2k | #18 <a href="https://github.com/redianmarku/Django-Twitter-Clone">redianmarku/Django-Twitter-Clone</a> |
 | PHP | 9 | ████▎ | 1.9k | #4 <a href="https://github.com/banago/PHPloy">banago/PHPloy</a> |
 | Shell | 6 | ██▉ | 2.0k | #3 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |
-| No language detected | 6 | ██▉ | 509 | #23 <a href="https://github.com/orgito1015/free-cybersecurity-certifications">orgito1015/free-cybersecurity-certifica…</a> |
+| No language detected | 6 | ██▉ | 510 | #23 <a href="https://github.com/orgito1015/free-cybersecurity-certifications">orgito1015/free-cybersecurity-certifica…</a> |
 | Go | 4 | █▉ | 815 | #9 <a href="https://github.com/satellity/satellity">satellity/satellity</a> |
 | HTML | 3 | █▍ | 604 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
 | CSS | 3 | █▍ | 441 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |

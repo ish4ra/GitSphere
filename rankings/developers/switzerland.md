@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/IDouble"><img src="https://avatars.githubusercontent.com/u/18186995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a><br><sub>&#64;IDouble</sub></td>
-<td align="right"><b>64,040</b></td>
+<td align="right"><b>64,047</b></td>
 <td align="right">61</td>
 <td><sub>Alpen, Schweiz</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/antonmedv"><img src="https://avatars.githubusercontent.com/u/141232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonmedv"><b>Anton Medvedev</b></a><br><sub>&#64;antonmedv</sub></td>
-<td align="right"><b>3,251</b></td>
+<td align="right"><b>3,252</b></td>
 <td align="right">71</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -933,8 +933,8 @@
 | 291 | [Jan Hohenheim](https://github.com/janhohenheim) <sub>&#64;janhohenheim</sub> | **270** | 154 | <sub>Zurich, Switzerland</sub> |
 | 292 | [Oliver Beattie](https://github.com/obeattie) <sub>&#64;obeattie</sub> | **270** | 89 | <sub>Zürich 🇨🇭</sub> |
 | 293 | [Jiayi Hu](https://github.com/jiayihu) <sub>&#64;jiayihu</sub> | **270** | 71 | <sub>Zürich, Switzerland</sub> |
-| 294 | [Bas van Dijk](https://github.com/basvandijk) <sub>&#64;basvandijk</sub> | **269** | 209 | <sub>Zürich, Switzerland</sub> |
-| 295 | [Henry Krupp](https://github.com/doobidoo) <sub>&#64;doobidoo</sub> | **269** | 53 | <sub>Kreuzlingen</sub> |
+| 294 | [Henry Krupp](https://github.com/doobidoo) <sub>&#64;doobidoo</sub> | **270** | 53 | <sub>Kreuzlingen</sub> |
+| 295 | [Bas van Dijk](https://github.com/basvandijk) <sub>&#64;basvandijk</sub> | **269** | 209 | <sub>Zürich, Switzerland</sub> |
 | 296 | [Marc Bachmann](https://github.com/marcbachmann) <sub>&#64;marcbachmann</sub> | **268** | 136 | <sub>Zurich, Switzerland</sub> |
 | 297 | [Patrick Stadler](https://github.com/pstadler) <sub>&#64;pstadler</sub> | **268** | 40 | <sub>Zürich, Switzerland</sub> |
 | 298 | [Cornelius Roemer](https://github.com/corneliusroemer) <sub>&#64;corneliusroemer</sub> | **267** | 303 | <sub>Switzerland</sub> |
@@ -1070,11 +1070,11 @@
 | 428 | [Ioannis Christodoulakis](https://github.com/ioch96) <sub>&#64;ioch96</sub> | **192** | 11 | <sub>Switzerland</sub> |
 | 429 | [Simon Kallweit](https://github.com/westlicht) <sub>&#64;westlicht</sub> | **191** | 62 | <sub>Switzerland</sub> |
 | 430 | [Patrick Zippenfenig](https://github.com/patrick-zippenfenig) <sub>&#64;patrick-zippenfenig</sub> | **191** | 36 | <sub>Switzerland</sub> |
-| 431 | [Philipp Baumann](https://github.com/philipp-baumann) <sub>&#64;philipp-baumann</sub> | **190** | 286 | <sub>Bern, Switzerland</sub> |
-| 432 | [Armando Lüscher](https://github.com/noplanman) <sub>&#64;noplanman</sub> | **190** | 160 | <sub>Switzerland</sub> |
-| 433 | [David Sulc](https://github.com/davidsulc) <sub>&#64;davidsulc</sub> | **190** | 89 | <sub>Switzerland</sub> |
-| 434 | [Andrea Lattuada](https://github.com/utaal) <sub>&#64;utaal</sub> | **190** | 82 | <sub>Zürich, Switzerland</sub> |
-| 435 | [Elias Schneider](https://github.com/stonith404) <sub>&#64;stonith404</sub> | **190** | 17 | <sub>Switzerland</sub> |
+| 431 | [Elias Schneider](https://github.com/stonith404) <sub>&#64;stonith404</sub> | **191** | 17 | <sub>Switzerland</sub> |
+| 432 | [Philipp Baumann](https://github.com/philipp-baumann) <sub>&#64;philipp-baumann</sub> | **190** | 286 | <sub>Bern, Switzerland</sub> |
+| 433 | [Armando Lüscher](https://github.com/noplanman) <sub>&#64;noplanman</sub> | **190** | 160 | <sub>Switzerland</sub> |
+| 434 | [David Sulc](https://github.com/davidsulc) <sub>&#64;davidsulc</sub> | **190** | 89 | <sub>Switzerland</sub> |
+| 435 | [Andrea Lattuada](https://github.com/utaal) <sub>&#64;utaal</sub> | **190** | 82 | <sub>Zürich, Switzerland</sub> |
 | 436 | [Markus Eicher](https://github.com/MarkusEicher) <sub>&#64;MarkusEicher</sub> | **189** | 52 | <sub>Switzerland</sub> |
 | 437 | [Simon Duerr](https://github.com/duerrsimon) <sub>&#64;duerrsimon</sub> | **188** | 70 | <sub>Lausanne</sub> |
 | 438 | [Teo Stocco](https://github.com/zifeo) <sub>&#64;zifeo</sub> | **188** | 42 | <sub>Switzerland</sub> |
@@ -1680,7 +1680,7 @@
 | Valais | 3 | ▏ | #58 <a href="https://github.com/pschatzmann">&#64;pschatzmann</a> |
 | Schweiz | 3 | ▏ | #90 <a href="https://github.com/dr4k0nia">&#64;dr4k0nia</a> |
 | Ticino | 3 | ▏ | #176 <a href="https://github.com/makevoid">&#64;makevoid</a> |
-| Kreuzlingen | 3 | ▏ | #295 <a href="https://github.com/doobidoo">&#64;doobidoo</a> |
+| Kreuzlingen | 3 | ▏ | #294 <a href="https://github.com/doobidoo">&#64;doobidoo</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

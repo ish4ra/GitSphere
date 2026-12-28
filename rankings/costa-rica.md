@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/r0r0x-xx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0r0x-xx/OSEP-Pre"><b>r0r0x-xx/OSEP-Pre</b></a><br><sub>This repository contains previous material necessary to opt for the OSEP (Evasion Techniques and Breaching Defenses) ce…</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>187</b></td>
 <td align="right">31</td>
 <td>—</td>
 </tr>

@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/rebane2001"><img src="https://avatars.githubusercontent.com/u/6316541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebane2001"><b>Lyra Rebane</b></a><br><sub>&#64;rebane2001</sub></td>
-<td align="right"><b>902</b></td>
+<td align="right"><b>903</b></td>
 <td align="right">82</td>
 <td><sub>Estonia</sub></td>
 </tr>
@@ -1033,15 +1033,15 @@
 | 391 | [Enis Kurtay YILMAZ](https://github.com/eniskurtayyilmaz) <sub>&#64;eniskurtayyilmaz</sub> | **31** | 64 | <sub>Tallinn, Estonia</sub> |
 | 392 | [Mark Brocato](https://github.com/markbrocato) <sub>&#64;markbrocato</sub> | **31** | 62 | <sub>Tallinn, Estonia</sub> |
 | 393 | [Karl Martin Teras](https://github.com/kmteras) <sub>&#64;kmteras</sub> | **31** | 38 | <sub>Tartu, Estonia</sub> |
-| 394 | [Roger Andersen](https://github.com/hexjelly) <sub>&#64;hexjelly</sub> | **31** | 33 | <sub>Tallinn, Estonia</sub> |
-| 395 | [Nika Mgaloblishvili](https://github.com/nmgalo) <sub>&#64;nmgalo</sub> | **31** | 31 | <sub>Estonia</sub> |
-| 396 | [Marko Klopets](https://github.com/mklopets) <sub>&#64;mklopets</sub> | **31** | 28 | <sub>Tallinn, Estonia</sub> |
-| 397 | [Ott Tooming](https://github.com/otttooming) <sub>&#64;otttooming</sub> | **31** | 23 | <sub>Tallinn, Estonia</sub> |
-| 398 | [Erik Uus](https://github.com/erikuus) <sub>&#64;erikuus</sub> | **31** | 19 | <sub>Estonia</sub> |
-| 399 | [Mamdouh El-Nakeeb](https://github.com/MamdouhRElNakeeb) <sub>&#64;MamdouhRElNakeeb</sub> | **30** | 57 | <sub>Tallinn, Estonia</sub> |
-| 400 | [Sergei Vizel](https://github.com/cravler) <sub>&#64;cravler</sub> | **30** | 49 | <sub>Tallinn, Estonia</sub> |
-| 401 | [Nazmul Basher](https://github.com/nazmulb) <sub>&#64;nazmulb</sub> | **30** | 42 | <sub>Tallinn, Estonia</sub> |
-| 402 | [Lauri Rooden](https://github.com/lauriro) <sub>&#64;lauriro</sub> | **30** | 41 | <sub>Tallinn, Estonia</sub> |
+| 394 | [Nika Mgaloblishvili](https://github.com/nmgalo) <sub>&#64;nmgalo</sub> | **31** | 31 | <sub>Estonia</sub> |
+| 395 | [Marko Klopets](https://github.com/mklopets) <sub>&#64;mklopets</sub> | **31** | 28 | <sub>Tallinn, Estonia</sub> |
+| 396 | [Ott Tooming](https://github.com/otttooming) <sub>&#64;otttooming</sub> | **31** | 23 | <sub>Tallinn, Estonia</sub> |
+| 397 | [Erik Uus](https://github.com/erikuus) <sub>&#64;erikuus</sub> | **31** | 19 | <sub>Estonia</sub> |
+| 398 | [Mamdouh El-Nakeeb](https://github.com/MamdouhRElNakeeb) <sub>&#64;MamdouhRElNakeeb</sub> | **30** | 57 | <sub>Tallinn, Estonia</sub> |
+| 399 | [Sergei Vizel](https://github.com/cravler) <sub>&#64;cravler</sub> | **30** | 49 | <sub>Tallinn, Estonia</sub> |
+| 400 | [Nazmul Basher](https://github.com/nazmulb) <sub>&#64;nazmulb</sub> | **30** | 42 | <sub>Tallinn, Estonia</sub> |
+| 401 | [Lauri Rooden](https://github.com/lauriro) <sub>&#64;lauriro</sub> | **30** | 41 | <sub>Tallinn, Estonia</sub> |
+| 402 | [Roger Andersen](https://github.com/hexjelly) <sub>&#64;hexjelly</sub> | **30** | 33 | <sub>Tallinn, Estonia</sub> |
 | 403 | [Emilia Kond](https://github.com/rymiel) <sub>&#64;rymiel</sub> | **30** | 28 | <sub>Estonia</sub> |
 | 404 | [Jazib Sawar](https://github.com/jazibsawar) <sub>&#64;jazibsawar</sub> | **30** | 27 | <sub>Tartu, Estonia</sub> |
 | 405 | [Miša Dunaev](https://github.com/mdunaev) <sub>&#64;mdunaev</sub> | **30** | 25 | <sub>Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,042 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,039 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 50 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -749,11 +749,11 @@
 | 115 | [Yves Amani](https://github.com/Yves97) <sub>&#64;Yves97</sub> | **19** | 37 | <sub>Abidjan</sub> |
 | 116 | [Michael Oguidan](https://github.com/Oguidan) <sub>&#64;Oguidan</sub> | **19** | 30 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 117 | [Fawaz Adisa](https://github.com/adisaf) <sub>&#64;adisaf</sub> | **19** | 28 | <sub>Abidjan</sub> |
-| 118 | [Guy Alexis](https://github.com/tg-alexis) <sub>&#64;tg-alexis</sub> | **19** | 23 | <sub>Abidjan</sub> |
-| 119 | [José Amani](https://github.com/saintjose) <sub>&#64;saintjose</sub> | **19** | 4 | <sub>Côte d&#39;ivoire</sub> |
-| 120 | [Da Sié Roger](https://github.com/roomdada) <sub>&#64;roomdada</sub> | **18** | 56 | <sub>Abidjan, treichville</sub> |
-| 121 | [Assouman GBANÉ](https://github.com/gbaneassouman) <sub>&#64;gbaneassouman</sub> | **18** | 51 | <sub>Abidjan</sub> |
-| 122 | [Mugabo Kamonyo](https://github.com/oynomak) <sub>&#64;oynomak</sub> | **18** | 49 | <sub>Abidjan</sub> |
+| 118 | [José Amani](https://github.com/saintjose) <sub>&#64;saintjose</sub> | **19** | 4 | <sub>Côte d&#39;ivoire</sub> |
+| 119 | [Da Sié Roger](https://github.com/roomdada) <sub>&#64;roomdada</sub> | **18** | 56 | <sub>Abidjan, treichville</sub> |
+| 120 | [Assouman GBANÉ](https://github.com/gbaneassouman) <sub>&#64;gbaneassouman</sub> | **18** | 51 | <sub>Abidjan</sub> |
+| 121 | [Mugabo Kamonyo](https://github.com/oynomak) <sub>&#64;oynomak</sub> | **18** | 49 | <sub>Abidjan</sub> |
+| 122 | [Guy Alexis](https://github.com/tg-alexis) <sub>&#64;tg-alexis</sub> | **18** | 23 | <sub>Abidjan</sub> |
 | 123 | [Olivier Yao](https://github.com/yjolivier) <sub>&#64;yjolivier</sub> | **18** | 19 | <sub>Côte d&#39;Ivoire, Abidjan</sub> |
 | 124 | [N&#39;guettia Atta Jean Anselme](https://github.com/Anse-dev) <sub>&#64;Anse-dev</sub> | **17** | 65 | <sub>Ivory Coast</sub> |
 | 125 | [Tosten Kouya](https://github.com/Tostenn) <sub>&#64;Tostenn</sub> | **17** | 49 | <sub>Abidjan, Ivory Coast</sub> |
@@ -1457,14 +1457,14 @@
 | 799 | [N&#39;guessan Orlane](https://github.com/orlane111) <sub>&#64;orlane111</sub> | **1** | 25 | <sub>abidjan , Côte d&#39;Ivoire</sub> |
 | 800 | [rochdane](https://github.com/rocdane) <sub>&#64;rocdane</sub> | **1** | 25 | <sub>Abidjan</sub> |
 | 801 | [StefComSoft](https://github.com/stefcomsoft) <sub>&#64;stefcomsoft</sub> | **1** | 25 | <sub>ABIDJAN</sub> |
-| 802 | [0xSidik](https://github.com/0xSidik) <sub>&#64;0xSidik</sub> | **1** | 24 | <sub>Abidjan</sub> |
-| 803 | [Jean David Gobey](https://github.com/hbdaz) <sub>&#64;hbdaz</sub> | **1** | 24 | <sub>Abidjan, Cote d&#39;Ivoire</sub> |
-| 804 | [Ulrich](https://github.com/Vector22) <sub>&#64;Vector22</sub> | **1** | 24 | <sub>Abidjan-Cote d&#39;ivoire</sub> |
-| 805 | [Sandrine Yapo](https://github.com/chambo14) <sub>&#64;chambo14</sub> | **1** | 23 | <sub>Abidjan</sub> |
-| 806 | [Christ&#95;Emmanuel](https://github.com/christe36) <sub>&#64;christe36</sub> | **1** | 23 | <sub>BINGERVILLE</sub> |
-| 807 | [Marx N&#39;Guessan](https://github.com/emkey-dev) <sub>&#64;emkey-dev</sub> | **1** | 23 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 808 | [Anderson Koffi N&#39;da](https://github.com/miysterA) <sub>&#64;miysterA</sub> | **1** | 23 | <sub>Côte d&#39;ivoire/Abidjan</sub> |
-| 809 | [Roch](https://github.com/RochArmel) <sub>&#64;RochArmel</sub> | **1** | 23 | <sub>West Africa (Ivory Coast)</sub> |
+| 802 | [Jean David Gobey](https://github.com/hbdaz) <sub>&#64;hbdaz</sub> | **1** | 24 | <sub>Abidjan, Cote d&#39;Ivoire</sub> |
+| 803 | [Ulrich](https://github.com/Vector22) <sub>&#64;Vector22</sub> | **1** | 24 | <sub>Abidjan-Cote d&#39;ivoire</sub> |
+| 804 | [Sandrine Yapo](https://github.com/chambo14) <sub>&#64;chambo14</sub> | **1** | 23 | <sub>Abidjan</sub> |
+| 805 | [Christ&#95;Emmanuel](https://github.com/christe36) <sub>&#64;christe36</sub> | **1** | 23 | <sub>BINGERVILLE</sub> |
+| 806 | [Marx N&#39;Guessan](https://github.com/emkey-dev) <sub>&#64;emkey-dev</sub> | **1** | 23 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 807 | [Anderson Koffi N&#39;da](https://github.com/miysterA) <sub>&#64;miysterA</sub> | **1** | 23 | <sub>Côte d&#39;ivoire/Abidjan</sub> |
+| 808 | [Roch](https://github.com/RochArmel) <sub>&#64;RochArmel</sub> | **1** | 23 | <sub>West Africa (Ivory Coast)</sub> |
+| 809 | [0xSidik](https://github.com/0xSidik) <sub>&#64;0xSidik</sub> | **1** | 22 | <sub>Abidjan</sub> |
 | 810 | [BALIGUINI Dimitri](https://github.com/Baliguini-dimi) <sub>&#64;Baliguini-dimi</sub> | **1** | 22 | <sub>Côte d&#39;ivoire</sub> |
 | 811 | [Christian KOUACOU](https://github.com/christiankouacou) <sub>&#64;christiankouacou</sub> | **1** | 22 | <sub>Abidjan - Côte d&#39;ivoire</sub> |
 | 812 | [Diaby Aboubacar Sidik](https://github.com/Abou-diaby) <sub>&#64;Abou-diaby</sub> | **1** | 21 | <sub>Ivory Coast, Abidjan</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,783 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,778 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 122 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

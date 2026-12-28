@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fordimalanda"><b>Fordi Malanda</b></a><br><sub>&#64;fordimalanda</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">23</td>
 <td><sub>Kinshasa, DRC</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,783 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,780 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>185</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>185</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
 
 </div>
 
@@ -629,20 +629,20 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/asembereng"><img src="https://avatars.githubusercontent.com/u/62030115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asembereng"><b>Momodou Jarju</b></a><br><sub>&#64;asembereng · 1 followers</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">28</td>
-<td align="right">0</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/sheriff-gaye"><img src="https://avatars.githubusercontent.com/u/72280294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheriff-gaye"><b>Sheriff Gaye</b></a><br><sub>&#64;sheriff-gaye · 15 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">30</td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/asembereng"><img src="https://avatars.githubusercontent.com/u/62030115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asembereng"><b>Momodou Jarju</b></a><br><sub>&#64;asembereng · 1 followers</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">25</td>
+<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1056,7 +1056,7 @@
 | 7 | [Touray Mahammed](https://github.com/medmaha) <sub>&#64;medmaha</sub> | **1** | #11 |
 | 8 | [YUSUPHA JAMMEH](https://github.com/yusuphajammeh) <sub>&#64;yusuphajammeh</sub> | **1** | #43 |
 | 9 | [Modou Lamin](https://github.com/jattanjie21) <sub>&#64;jattanjie21</sub> | **1** | #53 |
-| 10 | [Momodou Jarju](https://github.com/asembereng) <sub>&#64;asembereng</sub> | **1** | #68 |
+| 10 | [Momodou Jarju](https://github.com/asembereng) <sub>&#64;asembereng</sub> | **1** | #69 |
 
 </details>
 

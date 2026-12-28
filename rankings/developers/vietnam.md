@@ -762,17 +762,17 @@
 | 128 | [Bazzi Tr](https://github.com/bazzi24) <sub>&#64;bazzi24</sub> | **286** | 34 | <sub>Vietnam</sub> |
 | 129 | [Dư Thanh Được](https://github.com/duthanhduoc) <sub>&#64;duthanhduoc</sub> | **286** | 26 | <sub>Đà Nẵng</sub> |
 | 130 | [Pham Nguyen Ngoc Bao](https://github.com/pnnbao97) <sub>&#64;pnnbao97</sub> | **286** | 18 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 131 | [vinkay215](https://github.com/vinkay215) <sub>&#64;vinkay215</sub> | **284** | 68 | <sub>Da Nang, Viet Nam</sub> |
+| 131 | [vinkay215](https://github.com/vinkay215) <sub>&#64;vinkay215</sub> | **283** | 68 | <sub>Da Nang, Viet Nam</sub> |
 | 132 | [Nguyen Van Ro](https://github.com/nguyenvanro) <sub>&#64;nguyenvanro</sub> | **283** | 26 | <sub>Vietnam</sub> |
 | 133 | [Tung Leo](https://github.com/tungbq) <sub>&#64;tungbq</sub> | **281** | 251 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 134 | [Nguyễn Đức Chiến](https://github.com/nobiit) <sub>&#64;nobiit</sub> | **281** | 123 | <sub>Vietnam</sub> |
 | 135 | [fatDuck](https://github.com/itsfatduck) <sub>&#64;itsfatduck</sub> | **276** | 6 | <sub>Vietnam</sub> |
-| 136 | [Elaina Da Catto](https://github.com/Elaina69) <sub>&#64;Elaina69</sub> | **270** | 37 | <sub>Viet Nam</sub> |
-| 137 | [Tran Khanh](https://github.com/khanh779-9) <sub>&#64;khanh779-9</sub> | **269** | 28 | <sub>Vietnam</sub> |
+| 136 | [Tran Khanh](https://github.com/khanh779-9) <sub>&#64;khanh779-9</sub> | **273** | 28 | <sub>Vietnam</sub> |
+| 137 | [Elaina Da Catto](https://github.com/Elaina69) <sub>&#64;Elaina69</sub> | **271** | 37 | <sub>Viet Nam</sub> |
 | 138 | [Nguyen Duy](https://github.com/nomi-san) <sub>&#64;nomi-san</sub> | **268** | 51 | <sub>Vietnam</sub> |
 | 139 | [Anh Tran](https://github.com/rilwis) <sub>&#64;rilwis</sub> | **268** | 18 | <sub>Hanoi, Vietnam</sub> |
 | 140 | [Hồng Thất Công](https://github.com/HongThatCong) <sub>&#64;HongThatCong</sub> | **267** | 36 | <sub>Việt Nam</sub> |
-| 141 | [Hoang Hong Quan](https://github.com/lzhoang2801) <sub>&#64;lzhoang2801</sub> | **264** | 17 | <sub>Vietnam</sub> |
+| 141 | [Hoang Hong Quan](https://github.com/lzhoang2801) <sub>&#64;lzhoang2801</sub> | **265** | 17 | <sub>Vietnam</sub> |
 | 142 | [Bing](https://github.com/nvbinh) <sub>&#64;nvbinh</sub> | **263** | 67 | <sub>Vietnam</sub> |
 | 143 | [Hai, Nguyen Hoang](https://github.com/nguyenhoanghai1605) <sub>&#64;nguyenhoanghai1605</sub> | **262** | 121 | <sub>227 Nguyễn Văn Cừ, Quận 5, TPHCM</sub> |
 | 144 | [Long Le](https://github.com/longld) <sub>&#64;longld</sub> | **260** | 2 | <sub>Vietnam</sub> |
@@ -782,7 +782,7 @@
 | 148 | [Nam PHAM](https://github.com/NamPNQ) <sub>&#64;NamPNQ</sub> | **257** | 209 | <sub>Ho Chi Minh</sub> |
 | 149 | [Hieu Nguyen](https://github.com/ngvahieu) <sub>&#64;ngvahieu</sub> | **256** | 4 | <sub>Da Nang</sub> |
 | 150 | [⋆˚࿔ Treat 𝜗𝜚˚⋆](https://github.com/SillyTreat) <sub>&#64;SillyTreat</sub> | **255** | 1 | <sub>vietnam</sub> |
-| 151 | [Tran Quang Huy](https://github.com/tranquanghuy-09) <sub>&#64;tranquanghuy-09</sub> | **252** | 56 | <sub>Ho Chi Minh City</sub> |
+| 151 | [Tran Quang Huy](https://github.com/tranquanghuy-09) <sub>&#64;tranquanghuy-09</sub> | **251** | 56 | <sub>Ho Chi Minh City</sub> |
 | 152 | [Doan Bui](https://github.com/bxdoan) <sub>&#64;bxdoan</sub> | **248** | 115 | <sub>Vietnam</sub> |
 | 153 | [Khang](https://github.com/khang-nd) <sub>&#64;khang-nd</sub> | **248** | 54 | <sub>Ho Chi Minh, Vietnam</sub> |
 | 154 | [Bao-Hiep Le](https://github.com/hieplpvip) <sub>&#64;hieplpvip</sub> | **246** | 51 | <sub>Ho Chi Minh City, Vietnam</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

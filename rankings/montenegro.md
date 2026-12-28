@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/M1ck0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1ck0/halcyon"><b>M1ck0/halcyon</b></a><br><sub>Themes, cards, device panels and a pop-up for Home Assistant, with a matching look for its own pages</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>184</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>

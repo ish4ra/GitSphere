@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/elmarco"><img src="https://avatars.githubusercontent.com/u/9381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmarco"><b>Marc-André Lureau</b></a><br><sub>&#64;elmarco · 96 followers</sub></td>
-<td align="right"><b>1,211</b></td>
-<td align="right">1,091</td>
-<td align="right">74</td>
+<td align="right"><b>1,207</b></td>
+<td align="right">1,081</td>
+<td align="right">77</td>
 <td align="right">6</td>
-<td align="right">10</td>
+<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -116,11 +116,11 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/pquentin"><img src="https://avatars.githubusercontent.com/u/42327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pquentin"><b>Quentin Pradet</b></a><br><sub>&#64;pquentin · 191 followers</sub></td>
-<td align="right"><b>617</b></td>
-<td align="right">156</td>
+<td><a href="https://github.com/pquentin"><img src="https://avatars.githubusercontent.com/u/42327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pquentin"><b>Quentin Pradet</b></a><br><sub>&#64;pquentin · 192 followers</sub></td>
+<td align="right"><b>615</b></td>
+<td align="right">155</td>
 <td align="right">183</td>
-<td align="right">267</td>
+<td align="right">266</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Jlr97470"><img src="https://avatars.githubusercontent.com/u/204227346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jlr97470"><b>jlr97442</b></a><br><sub>&#64;Jlr97470 · 0 followers</sub></td>
-<td align="right"><b>463</b></td>
-<td align="right">429</td>
+<td align="right"><b>455</b></td>
+<td align="right">422</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -279,8 +279,8 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/pjsebastien"><img src="https://avatars.githubusercontent.com/u/77431104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjsebastien"><b>sebastien PIERREJEAN</b></a><br><sub>&#64;pjsebastien · 1 followers</sub></td>
-<td align="right"><b>283</b></td>
-<td align="right">260</td>
+<td align="right"><b>287</b></td>
+<td align="right">263</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1062,7 +1062,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **267** | #11 |
+| 🥇 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **266** | #11 |
 | 🥈 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **115** | #25 |
 | 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **51** | #20 |
 | 4 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **41** | #1 |

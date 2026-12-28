@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/wiresock"><img src="https://avatars.githubusercontent.com/u/20592735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiresock"><b>Vadim Smirnov</b></a><br><sub>&#64;wiresock</sub></td>
 <td align="right"><b>282</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Zlatibor</sub></td>
 </tr>
 <tr>
@@ -855,8 +855,8 @@
 | 221 | [Vladan](https://github.com/vladannovi1234) <sub>&#64;vladannovi1234</sub> | **78** | 56 | <sub>Serbia</sub> |
 | 222 | [Filip Parag](https://github.com/filiparag) <sub>&#64;filiparag</sub> | **78** | 20 | <sub>Serbia</sub> |
 | 223 | [Viktor Sokolov](https://github.com/gzigzigzeo) <sub>&#64;gzigzigzeo</sub> | **77** | 73 | <sub>Serbia</sub> |
-| 224 | [Goran S. Milovanović](https://github.com/GoranMilovanovic) <sub>&#64;GoranMilovanovic</sub> | **77** | 40 | <sub>Belgrade, Serbia</sub> |
-| 225 | [D.K.](https://github.com/a13) <sub>&#64;a13</sub> | **76** | 78 | <sub>Belgrade, Serbia</sub> |
+| 224 | [D.K.](https://github.com/a13) <sub>&#64;a13</sub> | **76** | 78 | <sub>Belgrade, Serbia</sub> |
+| 225 | [Goran S. Milovanović](https://github.com/GoranMilovanovic) <sub>&#64;GoranMilovanovic</sub> | **76** | 40 | <sub>Belgrade, Serbia</sub> |
 | 226 | [Nikola Pantelic](https://github.com/NikolaPantel) <sub>&#64;NikolaPantel</sub> | **76** | 32 | <sub>Belgrade, Serbia</sub> |
 | 227 | [Vladimir Khil](https://github.com/VladimirKhil) <sub>&#64;VladimirKhil</sub> | **76** | 14 | <sub>Novi Sad</sub> |
 | 228 | [Dusan Danilovic](https://github.com/ddanilovic) <sub>&#64;ddanilovic</sub> | **75** | 42 | <sub>Belgrade, Serbia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

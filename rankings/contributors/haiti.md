@@ -414,8 +414,8 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/EdManDev"><img src="https://avatars.githubusercontent.com/u/29899463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdManDev"><b>EdManDev</b></a><br><sub>&#64;EdManDev · 44 followers</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">103</td>
+<td align="right"><b>117</b></td>
+<td align="right">102</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -495,7 +495,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/jeremiechristopher11-svg"><img src="https://avatars.githubusercontent.com/u/238864790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeremiechristopher11-svg"><b>Jeremie Christopher</b></a><br><sub>&#64;jeremiechristopher11-svg · 3 followers</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">81</td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -764,6 +764,15 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/itzmars"><img src="https://avatars.githubusercontent.com/u/134649410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itzmars"><b>Mars Doulens</b></a><br><sub>&#64;itzmars · 6 followers</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">41</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/Jeanfrancoisjoubert"><img src="https://avatars.githubusercontent.com/u/354024055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeanfrancoisjoubert"><b>Jean francois joubert</b></a><br><sub>&#64;Jeanfrancoisjoubert · 0 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">40</td>
@@ -772,19 +781,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/bmarcco4412-boop"><img src="https://avatars.githubusercontent.com/u/235580633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmarcco4412-boop"><b>WsMx</b></a><br><sub>&#64;bmarcco4412-boop · 1 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">40</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/itzmars"><img src="https://avatars.githubusercontent.com/u/134649410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itzmars"><b>Mars Doulens</b></a><br><sub>&#64;itzmars · 6 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">38</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -757,7 +757,7 @@
 | 123 | [Mauri García](https://github.com/maurigarciavg) <sub>&#64;maurigarciavg</sub> | **18** | 40 | <sub>Granada</sub> |
 | 124 | [jose Pimentel Mesones](https://github.com/jopime) <sub>&#64;jopime</sub> | **18** | 27 | <sub>Granada</sub> |
 | 125 | [Ignacio Martínez Rodríguez](https://github.com/igna1998) <sub>&#64;igna1998</sub> | **18** | 2 | <sub>Granada</sub> |
-| 126 | [Rafa Leblic](https://github.com/malfario) <sub>&#64;malfario</sub> | **17** | 96 | <sub>Granada</sub> |
+| 126 | [Rafa Leblic](https://github.com/malfario) <sub>&#64;malfario</sub> | **17** | 97 | <sub>Granada</sub> |
 | 127 | [José Manuel](https://github.com/jluque0101) <sub>&#64;jluque0101</sub> | **17** | 50 | <sub>Granada</sub> |
 | 128 | [Joscha Meyer](https://github.com/schnipseljagd) <sub>&#64;schnipseljagd</sub> | **17** | 42 | <sub>Granada</sub> |
 | 129 | [Gonzalo](https://github.com/GonzaloTorreras) <sub>&#64;GonzaloTorreras</sub> | **17** | 41 | <sub>Granada</sub> |
@@ -1256,9 +1256,9 @@
 | 606 | [Juan Carlos García Muñoz](https://github.com/juancarlosgm480) <sub>&#64;juancarlosgm480</sub> | **3** | 16 | <sub>Granada</sub> |
 | 607 | [Carlos Javier Navarro](https://github.com/kampax) <sub>&#64;kampax</sub> | **3** | 16 | <sub>Granada</sub> |
 | 608 | [Alberto](https://github.com/Alberuto) <sub>&#64;Alberuto</sub> | **3** | 15 | <sub>Granada</sub> |
-| 609 | [Oscar Martin](https://github.com/OscarMartinCarrillo) <sub>&#64;OscarMartinCarrillo</sub> | **3** | 14 | <sub>Granada</sub> |
-| 610 | [David Padilla M.](https://github.com/Pacalor) <sub>&#64;Pacalor</sub> | **3** | 14 | <sub>Granada</sub> |
-| 611 | [Vicente](https://github.com/vicente914) <sub>&#64;vicente914</sub> | **3** | 14 | <sub>Granada</sub> |
+| 609 | [Vicente](https://github.com/vicente914) <sub>&#64;vicente914</sub> | **3** | 15 | <sub>Granada</sub> |
+| 610 | [Oscar Martin](https://github.com/OscarMartinCarrillo) <sub>&#64;OscarMartinCarrillo</sub> | **3** | 14 | <sub>Granada</sub> |
+| 611 | [David Padilla M.](https://github.com/Pacalor) <sub>&#64;Pacalor</sub> | **3** | 14 | <sub>Granada</sub> |
 | 612 | [JosmaDevs](https://github.com/byjosegrc) <sub>&#64;byjosegrc</sub> | **3** | 13 | <sub>Granada</sub> |
 | 613 | [Darío](https://github.com/dariusexe) <sub>&#64;dariusexe</sub> | **3** | 13 | <sub>Granada</sub> |
 | 614 | [Diego](https://github.com/DRodero) <sub>&#64;DRodero</sub> | **3** | 13 | <sub>Granada</sub> |

@@ -777,14 +777,14 @@
 | 143 | [Meredith L. Patterson](https://github.com/abiggerhammer) <sub>&#64;abiggerhammer</sub> | **263** | 43 | <sub>Belgium</sub> |
 | 144 | [Tim Van Damme](https://github.com/maxvoltar) <sub>&#64;maxvoltar</sub> | **263** | 8 | <sub>Belgium</sub> |
 | 145 | [kasper](https://github.com/azumarilled) <sub>&#64;azumarilled</sub> | **261** | 0 | <sub>spa / port servers - safe serve…</sub> |
-| 146 | [Jeroen Desloovere](https://github.com/jeroendesloovere) <sub>&#64;jeroendesloovere</sub> | **258** | 142 | <sub>Belgium / Waregem</sub> |
+| 146 | [Jeroen Desloovere](https://github.com/jeroendesloovere) <sub>&#64;jeroendesloovere</sub> | **259** | 142 | <sub>Belgium / Waregem</sub> |
 | 147 | [Frédéric Descamps](https://github.com/lefred) <sub>&#64;lefred</sub> | **257** | 193 | <sub>Belgium</sub> |
 | 148 | [Bert Jansen](https://github.com/jansenbe) <sub>&#64;jansenbe</sub> | **256** | 12 | <sub>Belgium</sub> |
 | 149 | [Plancke](https://github.com/Plancke) <sub>&#64;Plancke</sub> | **255** | 9 | <sub>Belgium</sub> |
 | 150 | [Xander Steenbrugge](https://github.com/aiXander) <sub>&#64;aiXander</sub> | **251** | 49 | <sub>Ghent, Belgium</sub> |
 | 151 | [Sebastien Dubois](https://github.com/dsebastien) <sub>&#64;dsebastien</sub> | **250** | 212 | <sub>Belgium</sub> |
 | 152 | [norswap](https://github.com/norswap) <sub>&#64;norswap</sub> | **249** | 48 | <sub>Belgium</sub> |
-| 153 | [Igor K](https://github.com/Laymer) <sub>&#64;Laymer</sub> | **248** | 514 | <sub>Belgium</sub> |
+| 153 | [Igor K](https://github.com/Laymer) <sub>&#64;Laymer</sub> | **248** | 515 | <sub>Belgium</sub> |
 | 154 | [Steffest](https://github.com/steffest) <sub>&#64;steffest</sub> | **247** | 45 | <sub>Antwerp - Belgium</sub> |
 | 155 | [Frederik De Bleser](https://github.com/fdb) <sub>&#64;fdb</sub> | **246** | 237 | <sub>Belgium</sub> |
 | 156 | [Chris Browet](https://github.com/koying) <sub>&#64;koying</sub> | **244** | 181 | <sub>Brussels, Belgium</sub> |
@@ -831,7 +831,7 @@
 | 197 | [Alexander Matern](https://github.com/Sn0wfreezeDev) <sub>&#64;Sn0wfreezeDev</sub> | **206** | 40 | <sub>Brussels, Belgium</sub> |
 | 198 | [Brecht Sanders](https://github.com/brechtsanders) <sub>&#64;brechtsanders</sub> | **206** | 35 | <sub>Belgium</sub> |
 | 199 | [jwijffels](https://github.com/jwijffels) <sub>&#64;jwijffels</sub> | **203** | 156 | <sub>Brussels, Belgium</sub> |
-| 200 | [RedByte](https://github.com/RedByte1337) <sub>&#64;RedByte1337</sub> | **201** | 8 | <sub>Belgium</sub> |
+| 200 | [RedByte](https://github.com/RedByte1337) <sub>&#64;RedByte1337</sub> | **202** | 8 | <sub>Belgium</sub> |
 | 201 | [Geert Baeke](https://github.com/gbaeke) <sub>&#64;gbaeke</sub> | **200** | 183 | <sub>Belgium</sub> |
 | 202 | [Gijs Rogé](https://github.com/gijsroge) <sub>&#64;gijsroge</sub> | **200** | 79 | <sub>Belgium</sub> |
 | 203 | [Ignace Maes](https://github.com/IgnaceMaes) <sub>&#64;IgnaceMaes</sub> | **199** | 106 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -767,7 +767,7 @@
 | 133 | [Ivan Chan TF](https://github.com/ivanchantf) <sub>&#64;ivanchantf</sub> | **272** | 25 | <sub>Hong Kong</sub> |
 | 134 | [Jinlong Zhang](https://github.com/helixcn) <sub>&#64;helixcn</sub> | **271** | 283 | <sub>Hong Kong SAR</sub> |
 | 135 | [Shengchao Liu](https://github.com/chao1224) <sub>&#64;chao1224</sub> | **266** | 112 | <sub>Hong Kong</sub> |
-| 136 | [Wenchao DING](https://github.com/WenchaoDing) <sub>&#64;WenchaoDing</sub> | **266** | 26 | <sub>Hong Kong</sub> |
+| 136 | [Wenchao DING](https://github.com/WenchaoDing) <sub>&#64;WenchaoDing</sub> | **265** | 26 | <sub>Hong Kong</sub> |
 | 137 | [Yilun Chen](https://github.com/chenyilun95) <sub>&#64;chenyilun95</sub> | **265** | 14 | <sub>Hong Kong</sub> |
 | 138 | [Zhijian Qiao](https://github.com/qiaozhijian) <sub>&#64;qiaozhijian</sub> | **264** | 127 | <sub>Hong Kong</sub> |
 | 139 | [Nathan Hammond](https://github.com/nathanhammond) <sub>&#64;nathanhammond</sub> | **264** | 116 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,469 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,460 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

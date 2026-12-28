@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/winhtut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/winhtut/For-Scholarcharship-Dip-2"><b>winhtut/For-Scholarcharship-Dip-2</b></a><br><sub>Scholarship ကျောင်းသား ကျောင်းသူ များအတွက် သင်ပေးထားသော source code များ ဖြစ်ပြီး မည်သူမဆို အခမဲ့ လွတ်လပ်စွာ သုံးနိုင်ပ…</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/K4UNG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/K4UNG/svelte-otp"><b>K4UNG/svelte-otp</b></a><br><sub>A lightweight, customizable OTP input component for Svelte</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">8</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/myanmar-text-breaker"><b>eimg/myanmar-text-breaker</b></a><br><sub>Syllable and word, breaker/boundary-segmentation for Myanmar text in JavaScript</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/burma-project-ideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/burma-project-ideas/min-thein-kha-lat-htauk-bay-din"><b>burma-project-ideas/min-thein-kha-lat-htauk-bay-din</b></a><br><sub>Min Thein Kha - Lat Htauk Bay Din</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Walker-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Walker-00/sswm"><b>Walker-00/sswm</b></a><br><sub>Minimal, flexible &amp; user-friendly X and Wayland tiling window manager with rust</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Thant998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thant998/OnlineBookStore"><b>Thant998/OnlineBookStore</b></a><br><sub>The Online Book Shopping Store to manage, buy, add, remove and sell books. Book name and Quantity selection, auto recei…</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">91</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/burmese-text-classifier"><b>eimg/burmese-text-classifier</b></a><br><sub>A neural network based text classification system for Burmese</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/pndaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pndaza/tesseract-myanmar"><b>pndaza/tesseract-myanmar</b></a> <sub>archived</sub><br><sub>Tesseract OCR - Myanmar</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/trhura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trhura/paytan"><b>trhura/paytan</b></a><br><sub>Collections of algorithms for Myanmar language processing</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/phyohtetarkar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phyohtetarkar/hope-elearning-web"><b>phyohtetarkar/hope-elearning-web</b></a><br><sub>E-learning frontend project using micro-frontend architecture</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/knwin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knwin/OpenTopography-DEM-Downloader-qgis-plugin"><b>knwin/OpenTopography-DEM-Downloader-qgis-plugin</b></a><br><sub>QGIS plugin to dwonload DEMs from OpenTopography.org</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">14</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 16 | ████████ | 1.3k | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
 | TypeScript | 13 | ██████▌ | 1.1k | #13 <a href="https://github.com/channyeintun/next-editor">channyeintun/next-editor</a> |
-| Python | 12 | ██████ | 805 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
+| Python | 12 | ██████ | 808 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
 | JavaScript | 10 | █████ | 1.5k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
 | C | 7 | ███▌ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
 | Java | 5 | ██▌ | 1.4k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
@@ -754,7 +754,7 @@
 | CSS | 1 | ▌ | 45 | #71 <a href="https://github.com/eimg/tinymvc">eimg/tinymvc</a> |
 | C# | 1 | ▌ | 41 | #77 <a href="https://github.com/sannlynnhtun-coding/DotNetTrainingBatch4">sannlynnhtun-coding/DotNetTrainingBatch4</a> |
 | Batchfile | 1 | ▌ | 38 | #83 <a href="https://github.com/sailay1996/SECOMN_EoP">sailay1996/SECOMN&#95;EoP</a> |
-| Svelte | 1 | ▌ | 36 | #91 <a href="https://github.com/K4UNG/svelte-otp">K4UNG/svelte-otp</a> |
+| Svelte | 1 | ▌ | 36 | #92 <a href="https://github.com/K4UNG/svelte-otp">K4UNG/svelte-otp</a> |
 
 </details>
 
@@ -764,8 +764,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 33 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
-- **Location discovery:** term 52 of 161 in round 1.
+- 94 multi-repository owners are queued for expansion.
+- **Location discovery:** term 55 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

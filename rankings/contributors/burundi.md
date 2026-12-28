@@ -836,6 +836,15 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/muco-rolle"><img src="https://avatars.githubusercontent.com/u/43722815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muco-rolle"><b>Trésor Muco</b></a><br><sub>&#64;muco-rolle · 101 followers</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">5</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">11</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/Wilfrid-Web-Pro"><img src="https://avatars.githubusercontent.com/u/84922003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilfrid-Web-Pro"><b>Wilfrid CUBAHIRO</b></a><br><sub>&#64;Wilfrid-Web-Pro · 4 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">26</td>
@@ -844,7 +853,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/sameerkapour1"><img src="https://avatars.githubusercontent.com/u/319557707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerkapour1"><b>Sameer HASHAM</b></a><br><sub>&#64;sameerkapour1 · 3 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">26</td>
@@ -853,7 +862,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/mukunde800"><img src="https://avatars.githubusercontent.com/u/153305666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mukunde800"><b>Mukunde Bienvenu</b></a><br><sub>&#64;mukunde800 · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">26</td>
@@ -862,22 +871,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/gazos-one"><img src="https://avatars.githubusercontent.com/u/74292579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gazos-one"><b>Ntwari Raoul</b></a><br><sub>&#64;gazos-one · 0 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">32</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/muco-rolle"><img src="https://avatars.githubusercontent.com/u/43722815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muco-rolle"><b>Trésor Muco</b></a><br><sub>&#64;muco-rolle · 101 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">5</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -997,11 +997,11 @@
 | 161 | [gadiel francky](https://github.com/gadiel-3) <sub>&#64;gadiel-3</sub> | **13** | 10 | 0 | 0 | 0 |
 | 162 | [Thierry NIYOKWIZIGIRWA](https://github.com/ThierryStatPro111) <sub>&#64;ThierryStatPro111</sub> | **13** | 9 | 0 | 0 | 0 |
 | 163 | [Ntwari Joshua](https://github.com/mufasa-cybercode) <sub>&#64;mufasa-cybercode</sub> | **13** | 6 | 0 | 0 | 0 |
-| 164 | [Dan Karl](https://github.com/niydankarl) <sub>&#64;niydankarl</sub> | **12** | 9 | 0 | 0 | 0 |
-| 165 | [Schamgar Mbiya](https://github.com/Schamgar45) <sub>&#64;Schamgar45</sub> | **12** | 8 | 0 | 0 | 0 |
-| 166 | [mikamulamba](https://github.com/mikamulamba) <sub>&#64;mikamulamba</sub> | **12** | 6 | 0 | 0 | 0 |
-| 167 | [KATEMBO KIGHEMBE MALACHIE](https://github.com/Malachiekighembe) <sub>&#64;Malachiekighembe</sub> | **12** | 5 | 1 | 0 | 0 |
-| 168 | [Gatare Libère](https://github.com/gatarelib) <sub>&#64;gatarelib</sub> | **12** | 1 | 0 | 0 | 0 |
+| 164 | [Gatare Libère](https://github.com/gatarelib) <sub>&#64;gatarelib</sub> | **13** | 1 | 0 | 0 | 0 |
+| 165 | [Dan Karl](https://github.com/niydankarl) <sub>&#64;niydankarl</sub> | **12** | 9 | 0 | 0 | 0 |
+| 166 | [Schamgar Mbiya](https://github.com/Schamgar45) <sub>&#64;Schamgar45</sub> | **12** | 8 | 0 | 0 | 0 |
+| 167 | [mikamulamba](https://github.com/mikamulamba) <sub>&#64;mikamulamba</sub> | **12** | 6 | 0 | 0 | 0 |
+| 168 | [KATEMBO KIGHEMBE MALACHIE](https://github.com/Malachiekighembe) <sub>&#64;Malachiekighembe</sub> | **12** | 5 | 1 | 0 | 0 |
 | 169 | [Mugisho Lwango Cédric](https://github.com/chriscedrick) <sub>&#64;chriscedrick</sub> | **11** | 11 | 0 | 0 | 0 |
 | 170 | [BitDevs Gitega](https://github.com/bitdevsgtga) <sub>&#64;bitdevsgtga</sub> | **11** | 11 | 0 | 0 | 0 |
 | 171 | [Mr ardin](https://github.com/Welcomeardin) <sub>&#64;Welcomeardin</sub> | **11** | 11 | 0 | 0 | 0 |
@@ -1218,7 +1218,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **61** | #5 |
 | 🥈 | [Burundi Optimization &amp; Intelligence (BO…](https://github.com/Boi2026) <sub>&#64;Boi2026</sub> | **11** | #27 |
-| 🥉 | [Trésor Muco](https://github.com/muco-rolle) <sub>&#64;muco-rolle</sub> | **11** | #95 |
+| 🥉 | [Trésor Muco](https://github.com/muco-rolle) <sub>&#64;muco-rolle</sub> | **11** | #91 |
 | 4 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **6** | #19 |
 | 5 | [MrSimon](https://github.com/SI-tech-bit) <sub>&#64;SI-tech-bit</sub> | **2** | #106 |
 | 6 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **2** | #131 |

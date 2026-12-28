@@ -253,8 +253,8 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 17 | 🇨🇺 [Cuba](./cuba.md) | 🟡 100 | 4.9k | <sub>swl-x/MystiQ · ★ 596</sub> |
 | 18 | 🇭🇳 [Honduras](./honduras.md) | 🟡 100 | 4.8k | <sub>Siumauricio/rippleui · ★ 1.0k</sub> |
 | 19 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 100 | 4.5k | <sub>miaru3d/FacebookBot · ★ 413</sub> |
-| 20 | 🇬🇱 [Greenland](./greenland.md) | 🟡 100 | 3.9k | <sub>Jiiks/BetterDiscordApp · ★ 1.3k</sub> |
-| 21 | 🇧🇧 [Barbados](./barbados.md) | 🟡 100 | 3.7k | <sub>kaku2015/ColorfulNews · ★ 1.3k</sub> |
+| 20 | 🇧🇧 [Barbados](./barbados.md) | 🟡 100 | 3.9k | <sub>kaku2015/ColorfulNews · ★ 1.3k</sub> |
+| 21 | 🇬🇱 [Greenland](./greenland.md) | 🟡 100 | 3.9k | <sub>Jiiks/BetterDiscordApp · ★ 1.3k</sub> |
 | 22 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟡 100 | 2.8k | <sub>justmoon/node-bignum · ★ 417</sub> |
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟡 100 | 2.4k | <sub>iamcryptoki/snowden-archive · ★ 1.4k</sub> |
 | 24 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 951 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |

@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/danburzo"><img src="https://avatars.githubusercontent.com/u/205375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danburzo"><b>Dan Burzo</b></a><br><sub>&#64;danburzo</sub></td>
+<td align="right"><b>276</b></td>
+<td align="right">31</td>
+<td><sub>Cluj, Romania</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/corsicanu"><img src="https://avatars.githubusercontent.com/u/6254131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corsicanu"><b>Razvan</b></a><br><sub>&#64;corsicanu</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">66</td>
 <td><sub>Bucharest</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/danburzo"><img src="https://avatars.githubusercontent.com/u/205375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danburzo"><b>Dan Burzo</b></a><br><sub>&#64;danburzo</sub></td>
-<td align="right"><b>275</b></td>
-<td align="right">31</td>
-<td><sub>Cluj, Romania</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1023,7 +1023,7 @@
 | 381 | [Clain](https://github.com/racoltacalin) <sub>&#64;racoltacalin</sub> | **60** | 546 | <sub>Cluj-Napoca, Cluj, Romania</sub> |
 | 382 | [Molnar Emese](https://github.com/Mesi21) <sub>&#64;Mesi21</sub> | **60** | 98 | <sub>Romania</sub> |
 | 383 | [Andrei Maxim](https://github.com/andreimaxim) <sub>&#64;andreimaxim</sub> | **60** | 73 | <sub>Bucharest, Romania</sub> |
-| 384 | [Codrin Iftimie](https://github.com/codrin-iftimie) <sub>&#64;codrin-iftimie</sub> | **60** | 48 | <sub>Iasi, Romania</sub> |
+| 384 | [Codrin Iftimie](https://github.com/codrin-iftimie) <sub>&#64;codrin-iftimie</sub> | **60** | 50 | <sub>Iasi, Romania</sub> |
 | 385 | [Attila Tőkés](https://github.com/bluetiger9) <sub>&#64;bluetiger9</sub> | **60** | 42 | <sub>Cluj</sub> |
 | 386 | [Ionuț Jula](https://github.com/ijula) <sub>&#64;ijula</sub> | **60** | 34 | <sub>Cluj-Napoca, Romania, Planet Ea…</sub> |
 | 387 | [Radu-Sebastian Amarie](https://github.com/eek) <sub>&#64;eek</sub> | **60** | 29 | <sub>Bucharest, Romania</sub> |
@@ -1672,7 +1672,7 @@
 | Iasi | 40 | █ | #13 <a href="https://github.com/RomulusMirauta">&#64;RomulusMirauta</a> |
 | Sibiu | 18 | ▌ | #118 <a href="https://github.com/eliandoran">&#64;eliandoran</a> |
 | Brasov | 13 | ▍ | #28 <a href="https://github.com/dangeabunea">&#64;dangeabunea</a> |
-| Cluj | 9 | ▎ | #73 <a href="https://github.com/danburzo">&#64;danburzo</a> |
+| Cluj | 9 | ▎ | #72 <a href="https://github.com/danburzo">&#64;danburzo</a> |
 | Timișoara | 9 | ▎ | #109 <a href="https://github.com/dragostis">&#64;dragostis</a> |
 | Iași | 7 | ▏ | #82 <a href="https://github.com/alinaduca">&#64;alinaduca</a> |
 | Oradea | 7 | ▏ | #229 <a href="https://github.com/alexaandru">&#64;alexaandru</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

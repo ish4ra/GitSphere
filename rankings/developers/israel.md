@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/AmitMY"><img src="https://avatars.githubusercontent.com/u/5757359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmitMY"><b>Amit Moryossef</b></a><br><sub>&#64;AmitMY</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">97</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/Hiro420"><img src="https://avatars.githubusercontent.com/u/84511935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hiro420"><b>Hiro</b></a><br><sub>&#64;Hiro420</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">139</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

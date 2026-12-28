@@ -1825,39 +1825,39 @@
 | 965 | [Bunnet PHOUNG](https://github.com/P-Bunnet) <sub>&#64;P-Bunnet</sub> | **17** | 16 | 0 | 0 | 0 |
 | 966 | [Ly Sreypich](https://github.com/Sreypich183) <sub>&#64;Sreypich183</sub> | **17** | 15 | 0 | 0 | 0 |
 | 967 | [RaThida](https://github.com/RaThida) <sub>&#64;RaThida</sub> | **17** | 14 | 0 | 0 | 0 |
-| 968 | [Va Theara](https://github.com/vatheara) <sub>&#64;vatheara</sub> | **17** | 13 | 2 | 0 | 0 |
-| 969 | [SeLa](https://github.com/zcodex-dev) <sub>&#64;zcodex-dev</sub> | **17** | 11 | 0 | 0 | 0 |
-| 970 | [យក់ សារិន](https://github.com/Fadonald) <sub>&#64;Fadonald</sub> | **17** | 11 | 3 | 0 | 0 |
-| 971 | [Soklong HIM](https://github.com/himsoklong) <sub>&#64;himsoklong</sub> | **17** | 8 | 2 | 0 | 0 |
-| 972 | [Sovantharoth](https://github.com/MeasSovantharoth) <sub>&#64;MeasSovantharoth</sub> | **17** | 0 | 0 | 0 | 0 |
-| 973 | [Tao Liheng](https://github.com/Taoliheng) <sub>&#64;Taoliheng</sub> | **17** | 0 | 0 | 0 | 0 |
-| 974 | [Khiev Boraty](https://github.com/tykhiev) <sub>&#64;tykhiev</sub> | **16** | 14 | 0 | 0 | 0 |
-| 975 | [Meas Samrong](https://github.com/meassamrong) <sub>&#64;meassamrong</sub> | **16** | 13 | 0 | 0 | 0 |
-| 976 | [Chea Channrithy](https://github.com/Cheachannrithy) <sub>&#64;Cheachannrithy</sub> | **16** | 11 | 0 | 0 | 0 |
-| 977 | [MOEURN Lykheang](https://github.com/lykheang1) <sub>&#64;lykheang1</sub> | **16** | 8 | 0 | 0 | 0 |
-| 978 | [SOPHANITH](https://github.com/msophanith) <sub>&#64;msophanith</sub> | **16** | 5 | 4 | 0 | 0 |
-| 979 | [Theara](https://github.com/Theara10) <sub>&#64;Theara10</sub> | **15** | 15 | 0 | 0 | 0 |
-| 980 | [Setha Va](https://github.com/SethaVa) <sub>&#64;SethaVa</sub> | **15** | 11 | 0 | 0 | 0 |
-| 981 | [Cheuchheang Sear](https://github.com/cheuchheang) <sub>&#64;cheuchheang</sub> | **15** | 11 | 1 | 0 | 1 |
-| 982 | [RADY](https://github.com/dydy5555) <sub>&#64;dydy5555</sub> | **15** | 11 | 0 | 0 | 0 |
-| 983 | [MR.KIM SAN](https://github.com/kimmsan) <sub>&#64;kimmsan</sub> | **15** | 10 | 0 | 0 | 0 |
-| 984 | [Ros socheath](https://github.com/rossocheath) <sub>&#64;rossocheath</sub> | **15** | 10 | 1 | 0 | 0 |
-| 985 | [Sam Sokunsreypich](https://github.com/Sam-Sokunsreypich) <sub>&#64;Sam-Sokunsreypich</sub> | **15** | 9 | 1 | 0 | 0 |
-| 986 | [Tun Layheang](https://github.com/tunlayheang) <sub>&#64;tunlayheang</sub> | **15** | 9 | 1 | 0 | 1 |
-| 987 | [art vandeth](https://github.com/Art-Vanndeth) <sub>&#64;Art-Vanndeth</sub> | **15** | 6 | 0 | 0 | 0 |
-| 988 | [PhathDeveloper](https://github.com/PhathDeveloper) <sub>&#64;PhathDeveloper</sub> | **15** | 5 | 0 | 0 | 0 |
-| 989 | [theavuth](https://github.com/theavuthnhel) <sub>&#64;theavuthnhel</sub> | **15** | 2 | 0 | 0 | 0 |
-| 990 | [Likim](https://github.com/Likim6) <sub>&#64;Likim6</sub> | **14** | 13 | 0 | 0 | 0 |
-| 991 | [Phansivang Cheng](https://github.com/phansivang) <sub>&#64;phansivang</sub> | **14** | 12 | 0 | 0 | 0 |
-| 992 | [Vorn Sina](https://github.com/Sinavorn) <sub>&#64;Sinavorn</sub> | **14** | 12 | 0 | 0 | 0 |
-| 993 | [Leng Sambath](https://github.com/LSB2994) <sub>&#64;LSB2994</sub> | **14** | 8 | 0 | 0 | 0 |
-| 994 | [#东皇 “ &#64;hwhpay ”](https://github.com/donghuangya) <sub>&#64;donghuangya</sub> | **14** | 0 | 3 | 1 | 2 |
-| 995 | [coin](https://github.com/newVkDing2) <sub>&#64;newVkDing2</sub> | **14** | 0 | 0 | 0 | 0 |
-| 996 | [Tontan Hak](https://github.com/Tontan-Hak) <sub>&#64;Tontan-Hak</sub> | **13** | 11 | 0 | 0 | 0 |
-| 997 | [YeeAhNis](https://github.com/Socheapheaktra) <sub>&#64;Socheapheaktra</sub> | **13** | 11 | 0 | 0 | 0 |
-| 998 | [EchheanChhour3](https://github.com/EchheanChhour3) <sub>&#64;EchheanChhour3</sub> | **13** | 11 | 0 | 0 | 0 |
-| 999 | [Sodara Sou](https://github.com/SodaraSou) <sub>&#64;SodaraSou</sub> | **13** | 10 | 0 | 0 | 0 |
-| 1000 | [Chankrissna Poch](https://github.com/cpoch06) <sub>&#64;cpoch06</sub> | **13** | 10 | 1 | 0 | 0 |
+| 968 | [Huot Lysokheng](https://github.com/lysokheng) <sub>&#64;lysokheng</sub> | **17** | 14 | 0 | 0 | 0 |
+| 969 | [Va Theara](https://github.com/vatheara) <sub>&#64;vatheara</sub> | **17** | 13 | 2 | 0 | 0 |
+| 970 | [SeLa](https://github.com/zcodex-dev) <sub>&#64;zcodex-dev</sub> | **17** | 11 | 0 | 0 | 0 |
+| 971 | [យក់ សារិន](https://github.com/Fadonald) <sub>&#64;Fadonald</sub> | **17** | 11 | 3 | 0 | 0 |
+| 972 | [Soklong HIM](https://github.com/himsoklong) <sub>&#64;himsoklong</sub> | **17** | 8 | 2 | 0 | 0 |
+| 973 | [Sovantharoth](https://github.com/MeasSovantharoth) <sub>&#64;MeasSovantharoth</sub> | **17** | 0 | 0 | 0 | 0 |
+| 974 | [Tao Liheng](https://github.com/Taoliheng) <sub>&#64;Taoliheng</sub> | **17** | 0 | 0 | 0 | 0 |
+| 975 | [Khiev Boraty](https://github.com/tykhiev) <sub>&#64;tykhiev</sub> | **16** | 14 | 0 | 0 | 0 |
+| 976 | [Meas Samrong](https://github.com/meassamrong) <sub>&#64;meassamrong</sub> | **16** | 13 | 0 | 0 | 0 |
+| 977 | [Chea Channrithy](https://github.com/Cheachannrithy) <sub>&#64;Cheachannrithy</sub> | **16** | 11 | 0 | 0 | 0 |
+| 978 | [MOEURN Lykheang](https://github.com/lykheang1) <sub>&#64;lykheang1</sub> | **16** | 8 | 0 | 0 | 0 |
+| 979 | [SOPHANITH](https://github.com/msophanith) <sub>&#64;msophanith</sub> | **16** | 5 | 4 | 0 | 0 |
+| 980 | [Theara](https://github.com/Theara10) <sub>&#64;Theara10</sub> | **15** | 15 | 0 | 0 | 0 |
+| 981 | [Setha Va](https://github.com/SethaVa) <sub>&#64;SethaVa</sub> | **15** | 11 | 0 | 0 | 0 |
+| 982 | [Cheuchheang Sear](https://github.com/cheuchheang) <sub>&#64;cheuchheang</sub> | **15** | 11 | 1 | 0 | 1 |
+| 983 | [RADY](https://github.com/dydy5555) <sub>&#64;dydy5555</sub> | **15** | 11 | 0 | 0 | 0 |
+| 984 | [MR.KIM SAN](https://github.com/kimmsan) <sub>&#64;kimmsan</sub> | **15** | 10 | 0 | 0 | 0 |
+| 985 | [Ros socheath](https://github.com/rossocheath) <sub>&#64;rossocheath</sub> | **15** | 10 | 1 | 0 | 0 |
+| 986 | [Sam Sokunsreypich](https://github.com/Sam-Sokunsreypich) <sub>&#64;Sam-Sokunsreypich</sub> | **15** | 9 | 1 | 0 | 0 |
+| 987 | [Tun Layheang](https://github.com/tunlayheang) <sub>&#64;tunlayheang</sub> | **15** | 9 | 1 | 0 | 1 |
+| 988 | [art vandeth](https://github.com/Art-Vanndeth) <sub>&#64;Art-Vanndeth</sub> | **15** | 6 | 0 | 0 | 0 |
+| 989 | [PhathDeveloper](https://github.com/PhathDeveloper) <sub>&#64;PhathDeveloper</sub> | **15** | 5 | 0 | 0 | 0 |
+| 990 | [theavuth](https://github.com/theavuthnhel) <sub>&#64;theavuthnhel</sub> | **15** | 2 | 0 | 0 | 0 |
+| 991 | [Likim](https://github.com/Likim6) <sub>&#64;Likim6</sub> | **14** | 13 | 0 | 0 | 0 |
+| 992 | [Phansivang Cheng](https://github.com/phansivang) <sub>&#64;phansivang</sub> | **14** | 12 | 0 | 0 | 0 |
+| 993 | [Vorn Sina](https://github.com/Sinavorn) <sub>&#64;Sinavorn</sub> | **14** | 12 | 0 | 0 | 0 |
+| 994 | [Leng Sambath](https://github.com/LSB2994) <sub>&#64;LSB2994</sub> | **14** | 8 | 0 | 0 | 0 |
+| 995 | [#东皇 “ &#64;hwhpay ”](https://github.com/donghuangya) <sub>&#64;donghuangya</sub> | **14** | 0 | 3 | 1 | 2 |
+| 996 | [coin](https://github.com/newVkDing2) <sub>&#64;newVkDing2</sub> | **14** | 0 | 0 | 0 | 0 |
+| 997 | [Tontan Hak](https://github.com/Tontan-Hak) <sub>&#64;Tontan-Hak</sub> | **13** | 11 | 0 | 0 | 0 |
+| 998 | [YeeAhNis](https://github.com/Socheapheaktra) <sub>&#64;Socheapheaktra</sub> | **13** | 11 | 0 | 0 | 0 |
+| 999 | [EchheanChhour3](https://github.com/EchheanChhour3) <sub>&#64;EchheanChhour3</sub> | **13** | 11 | 0 | 0 | 0 |
+| 1000 | [Sodara Sou](https://github.com/SodaraSou) <sub>&#64;SodaraSou</sub> | **13** | 10 | 0 | 0 | 0 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,387 of 2,497 discovered developers (1,110 awaiting measurement).
+- **Measured:** 1,389 of 2,490 discovered developers (1,101 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 39 of 174 in round 2.

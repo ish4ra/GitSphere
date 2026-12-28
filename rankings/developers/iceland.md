@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 974</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 980</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -802,15 +802,15 @@
 | 168 | [Naoki Nishida](https://github.com/domitry) <sub>&#64;domitry</sub> | **61** | 49 | <sub>cats&#39; island</sub> |
 | 169 | [Hjalti Jakobsson](https://github.com/hjaltij) <sub>&#64;hjaltij</sub> | **61** | 19 | <sub>Reykjavík, Iceland</sub> |
 | 170 | [$](https://github.com/0x24char36) <sub>&#64;0x24char36</sub> | **61** | 4 | <sub>Iceland</sub> |
-| 171 | [Kichi !!](https://github.com/Kazusbikeshop) <sub>&#64;Kazusbikeshop</sub> | **60** | 2 | <sub>Jabberwock Island</sub> |
-| 172 | [Hlynur Sigurþórsson](https://github.com/hlysig) <sub>&#64;hlysig</sub> | **60** | 0 | <sub>Iceland, Reykjavík</sub> |
-| 173 | [Lena](https://github.com/adryzz) <sub>&#64;adryzz</sub> | **59** | 204 | <sub>BLÅHAJ Island</sub> |
-| 174 | [Valtýr Örn Kjartansson](https://github.com/valtyr) <sub>&#64;valtyr</sub> | **59** | 73 | <sub>Reykjavík, Iceland</sub> |
-| 175 | [Ansel Santosa](https://github.com/anstosa) <sub>&#64;anstosa</sub> | **59** | 35 | <sub>Whidbey Island, WA</sub> |
-| 176 | [Jacob Neumann](https://github.com/jacobneu) <sub>&#64;jacobneu</sub> | **59** | 16 | <sub>Reykjavik, Iceland</sub> |
-| 177 | [Daryl Richter](https://github.com/ngzax) <sub>&#64;ngzax</sub> | **59** | 13 | <sub>Pawleys Island, SC</sub> |
-| 178 | [Alfred Hall](https://github.com/ahall) <sub>&#64;ahall</sub> | **59** | 6 | <sub>Iceland</sub> |
-| 179 | [Lieutenant ︵₊ Aaron](https://github.com/Lieutenant-VS) <sub>&#64;Lieutenant-VS</sub> | **59** | 5 | <sub>🎖# Anywhere. 「 Mostly in Islan…</sub> |
+| 171 | [Lieutenant ︵₊ Aaron](https://github.com/Lieutenant-VS) <sub>&#64;Lieutenant-VS</sub> | **60** | 5 | <sub>🎖# Anywhere. 「 Mostly in Islan…</sub> |
+| 172 | [Kichi !!](https://github.com/Kazusbikeshop) <sub>&#64;Kazusbikeshop</sub> | **60** | 2 | <sub>Jabberwock Island</sub> |
+| 173 | [Hlynur Sigurþórsson](https://github.com/hlysig) <sub>&#64;hlysig</sub> | **60** | 0 | <sub>Iceland, Reykjavík</sub> |
+| 174 | [Lena](https://github.com/adryzz) <sub>&#64;adryzz</sub> | **59** | 204 | <sub>BLÅHAJ Island</sub> |
+| 175 | [Valtýr Örn Kjartansson](https://github.com/valtyr) <sub>&#64;valtyr</sub> | **59** | 73 | <sub>Reykjavík, Iceland</sub> |
+| 176 | [Ansel Santosa](https://github.com/anstosa) <sub>&#64;anstosa</sub> | **59** | 35 | <sub>Whidbey Island, WA</sub> |
+| 177 | [Jacob Neumann](https://github.com/jacobneu) <sub>&#64;jacobneu</sub> | **59** | 16 | <sub>Reykjavik, Iceland</sub> |
+| 178 | [Daryl Richter](https://github.com/ngzax) <sub>&#64;ngzax</sub> | **59** | 13 | <sub>Pawleys Island, SC</sub> |
+| 179 | [Alfred Hall](https://github.com/ahall) <sub>&#64;ahall</sub> | **59** | 6 | <sub>Iceland</sub> |
 | 180 | [Joohee Lee](https://github.com/zoohee) <sub>&#64;zoohee</sub> | **58** | 11 | <sub>Dynamic Island</sub> |
 | 181 | [lvii](https://github.com/hyp3rdeath) <sub>&#64;hyp3rdeath</sub> | **58** | 3 | <sub>depends - sometimes in PH! area…</sub> |
 | 182 | [Vera💗/Luna](https://github.com/VeraTomato) <sub>&#64;VeraTomato</sub> | **58** | 3 | <sub>pony town! (will often be at is…</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,129 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,120 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 52 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

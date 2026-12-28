@@ -772,20 +772,20 @@
 | 138 | [elrebelde21](https://github.com/elrebelde21) <sub>&#64;elrebelde21</sub> | **277** | 17 | <sub>Argentina</sub> |
 | 139 | [salrashid123](https://github.com/salrashid123) <sub>&#64;salrashid123</sub> | **273** | 275 | <sub>ushuaia, someday</sub> |
 | 140 | [Eugenio](https://github.com/eugenioclrc) <sub>&#64;eugenioclrc</sub> | **273** | 259 | <sub>Argentina</sub> |
-| 141 | [Mariano Iglesias](https://github.com/mariano) <sub>&#64;mariano</sub> | **272** | 52 | <sub>Buenos Aires, Argentina</sub> |
+| 141 | [Mariano Iglesias](https://github.com/mariano) <sub>&#64;mariano</sub> | **273** | 52 | <sub>Buenos Aires, Argentina</sub> |
 | 142 | [Electgpl](https://github.com/electgpl) <sub>&#64;electgpl</sub> | **272** | 49 | <sub>Argentina</sub> |
 | 143 | [JoseAlz](https://github.com/JoseAlz) <sub>&#64;JoseAlz</sub> | **270** | 219 | <sub>Buenos Aires Argentina</sub> |
 | 144 | [Leonardo Javier Russo](https://github.com/lrusso) <sub>&#64;lrusso</sub> | **270** | 121 | <sub>Argentina, Buenos Aires</sub> |
 | 145 | [Pablo Conte](https://github.com/contepablod) <sub>&#64;contepablod</sub> | **270** | 40 | <sub>Argentina</sub> |
 | 146 | [Ezequiel Cortés](https://github.com/codelando) <sub>&#64;codelando</sub> | **267** | 35 | <sub>Buenos Aires, Argentina</sub> |
-| 147 | [Guille Gomez](https://github.com/ggEz75) <sub>&#64;ggEz75</sub> | **267** | 5 | <sub>Corrientes, Argentina</sub> |
-| 148 | [Brian J. Cardiff](https://github.com/bcardiff) <sub>&#64;bcardiff</sub> | **266** | 168 | <sub>Buenos Aires, Argentina</sub> |
+| 147 | [Brian J. Cardiff](https://github.com/bcardiff) <sub>&#64;bcardiff</sub> | **266** | 168 | <sub>Buenos Aires, Argentina</sub> |
+| 148 | [Guille Gomez](https://github.com/ggEz75) <sub>&#64;ggEz75</sub> | **266** | 5 | <sub>Corrientes, Argentina</sub> |
 | 149 | [Enzo Notario](https://github.com/enzonotario) <sub>&#64;enzonotario</sub> | **265** | 70 | <sub>Salta, Argentina</sub> |
 | 150 | [Tomás](https://github.com/TomasSorgetti) <sub>&#64;TomasSorgetti</sub> | **265** | 69 | <sub>Argentina, Buenos Aires</sub> |
 | 151 | [Juani Gallo](https://github.com/juanigallo) <sub>&#64;juanigallo</sub> | **263** | 106 | <sub>Buenos Aires - Argentina</sub> |
 | 152 | [Franco Arza](https://github.com/arzafran) <sub>&#64;arzafran</sub> | **262** | 100 | <sub>Argentina</sub> |
-| 153 | [Igor Somov](https://github.com/DonPrus) <sub>&#64;DonPrus</sub> | **258** | 18 | <sub>Buenos Aires</sub> |
-| 154 | [Jonatan E. Salas](https://github.com/JonatanSalas) <sub>&#64;JonatanSalas</sub> | **257** | 379 | <sub>Costa Chica, Buenos Aires, Arge…</sub> |
+| 153 | [Jonatan E. Salas](https://github.com/JonatanSalas) <sub>&#64;JonatanSalas</sub> | **259** | 379 | <sub>Costa Chica, Buenos Aires, Arge…</sub> |
+| 154 | [Igor Somov](https://github.com/DonPrus) <sub>&#64;DonPrus</sub> | **258** | 18 | <sub>Buenos Aires</sub> |
 | 155 | [Gus](https://github.com/garagon) <sub>&#64;garagon</sub> | **256** | 34 | <sub>Argentina</sub> |
 | 156 | [Leandro Torrez](https://github.com/leotorrez) <sub>&#64;leotorrez</sub> | **256** | 29 | <sub>Santiago del Estero, Argentina</sub> |
 | 157 | [Fidel Castro](https://github.com/Fidelcastro24) <sub>&#64;Fidelcastro24</sub> | **256** | 20 | <sub>Buenos Aires Argentina</sub> |
@@ -793,7 +793,7 @@
 | 159 | [Horacio Gutierrez](https://github.com/HoracioGutierrez) <sub>&#64;HoracioGutierrez</sub> | **254** | 31 | <sub>Buenos Aires, Argentina</sub> |
 | 160 | [ángel](https://github.com/abr4xas) <sub>&#64;abr4xas</sub> | **253** | 79 | <sub>Buenos Aires, Argentina</sub> |
 | 161 | [Juan Bono](https://github.com/juanbono) <sub>&#64;juanbono</sub> | **252** | 172 | <sub>Buenos Aires, Argentina</sub> |
-| 162 | [Ezequiel Maraschio](https://github.com/emaraschio) <sub>&#64;emaraschio</sub> | **251** | 58 | <sub>Buenos Aires, Argentina</sub> |
+| 162 | [Ezequiel Maraschio](https://github.com/emaraschio) <sub>&#64;emaraschio</sub> | **252** | 58 | <sub>Buenos Aires, Argentina</sub> |
 | 163 | [Mariano Montone](https://github.com/mmontone) <sub>&#64;mmontone</sub> | **246** | 105 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
 | 164 | [Julian Benegas](https://github.com/julianbenegas) <sub>&#64;julianbenegas</sub> | **246** | 78 | <sub>Buenos Aires, Argentina</sub> |
 | 165 | [Matías Guaymas](https://github.com/MatiasGuaymas) <sub>&#64;MatiasGuaymas</sub> | **245** | 35 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"RW","name":"Rwanda","slug":"rwanda"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":70,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":70,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":36,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOWR2mWw","name":"exoside-quad-remesher","nameWithOwner":"Hawk-north-long/exoside-quad-remesher","url":"https://github.com/Hawk-north-long/exoside-quad-remesher","description":"For 3D artists retopologizing scanned or sculpted meshes, Exoside Quad Remesher is the Windows tool that converts triangle soups into clean quad-based topology.","stars":604,"forks":0,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-12-13T14:23:57Z","pushedAt":"2026-12-24T15:32:03Z","archived":false,"owner":{"login":"Hawk-north-long","name":null,"type":"User","url":"https://github.com/Hawk-north-long","location":"Kigali","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"R_kgDOWR1jLw","name":"siemens-wincc","nameWithOwner":"Devzhu1987/siemens-wincc","url":"https://github.com/Devzhu1987/siemens-wincc","description":"Siemens WinCC is SCADA software that connects industrial machines and process data to a Windows control system for plant operators.","stars":603,"forks":0,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-12-13T14:07:29Z","pushedAt":"2026-12-24T19:19:57Z","archived":false,"owner":{"login":"Devzhu1987","name":null,"type":"User","url":"https://github.com/Devzhu1987","location":"Kigali","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-23"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOIwOZbQ","name":"chatBot","nameWithOwner":"cielo-b/chatBot","url":"https://github.com/cielo-b/chatBot","description":null,"stars":19,"forks":0,"primaryLanguage":"PHP","license":null,"createdAt":"2023-01-10T18:50:56Z","pushedAt":"2026-08-24T14:48:38Z","archived":false,"owner":{"login":"cielo-b","name":"D Regis","type":"User","url":"https://github.com/cielo-b","location":"Kigali - Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-25"},
   {"rank":100,"id":"R_kgDOSoTkvQ","name":"DAB_Solution","nameWithOwner":"CyizereDev/DAB_Solution","url":"https://github.com/CyizereDev/DAB_Solution","description":null,"stars":19,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2026-05-26T12:25:49Z","pushedAt":"2026-06-02T12:08:00Z","archived":false,"owner":{"login":"CyizereDev","name":"CyizereDev","type":"User","url":"https://github.com/CyizereDev","location":"Kigali","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "39e10355d5be9cf6",
-"updatedAt": "2026-12-28T09:43:20.446Z",
+"contentHash": "713ff4a277ee8176",
+"updatedAt": "2026-12-28T10:21:49.507Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T09:43:20.446Z"
+"generatedAt": "2026-12-28T10:21:49.507Z"
 }

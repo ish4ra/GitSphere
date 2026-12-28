@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/mclintprojects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mclintprojects/actioncable-vue"><b>mclintprojects/actioncable-vue</b></a><br><sub>A Vue plugin that makes integrating Rails Action Cable dead-easy.</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">37</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><img src="https://github.com/otatechie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/otatechie/guacpanel-tailwind"><b>otatechie/guacpanel-tailwind</b></a><br><sub>An opinionated Laravel starter kit built with Vue.js, Inertia.js, and Tailwind CSS including authentication, admin dash…</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">6</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/mclintprojects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mclintprojects/actioncable-vue"><b>mclintprojects/actioncable-vue</b></a><br><sub>A Vue plugin that makes integrating Rails Action Cable dead-easy.</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">37</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">29</td>

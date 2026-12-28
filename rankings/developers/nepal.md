@@ -360,17 +360,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/Greycode009"><img src="https://avatars.githubusercontent.com/u/180158752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Greycode009"><b>Dipesh Malla</b></a><br><sub>&#64;Greycode009</sub></td>
+<td><a href="https://github.com/Parajulibkrm"><img src="https://avatars.githubusercontent.com/u/39263700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Parajulibkrm"><b>Bikram Parajuli</b></a><br><sub>&#64;Parajulibkrm</sub></td>
 <td align="right"><b>262</b></td>
-<td align="right">31</td>
-<td><sub>Nepalgunj, Banke</sub></td>
+<td align="right">56</td>
+<td><sub>Pokhara</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/Parajulibkrm"><img src="https://avatars.githubusercontent.com/u/39263700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Parajulibkrm"><b>Bikram Parajuli</b></a><br><sub>&#64;Parajulibkrm</sub></td>
+<td><a href="https://github.com/Greycode009"><img src="https://avatars.githubusercontent.com/u/180158752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Greycode009"><b>Dipesh Malla</b></a><br><sub>&#64;Greycode009</sub></td>
 <td align="right"><b>261</b></td>
-<td align="right">56</td>
-<td><sub>Pokhara</sub></td>
+<td align="right">31</td>
+<td><sub>Nepalgunj, Banke</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/kzwkt"><img src="https://avatars.githubusercontent.com/u/9437935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kzwkt"><b>kzwkt</b></a><br><sub>&#64;kzwkt</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">1,230</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -1573,7 +1573,7 @@
 | 915 | [Ram Jonchhen](https://github.com/Ramjonchhen) <sub>&#64;Ramjonchhen</sub> | **33** | 73 | <sub>Bhaktapur,Nepal</sub> |
 | 916 | [Ishan Dongol](https://github.com/ishandongol) <sub>&#64;ishandongol</sub> | **33** | 72 | <sub>Sanobharyang, Kathmandu, Nepal</sub> |
 | 917 | [Sawjan Gurung](https://github.com/saw-jan) <sub>&#64;saw-jan</sub> | **33** | 67 | <sub>Pokhara, Nepal</sub> |
-| 918 | [Arun Khatri](https://github.com/errunlee) <sub>&#64;errunlee</sub> | **33** | 63 | <sub>Kathmandu,Nepal</sub> |
+| 918 | [Arun Khatri](https://github.com/errunlee) <sub>&#64;errunlee</sub> | **33** | 64 | <sub>Kathmandu,Nepal</sub> |
 | 919 | [Suman Shah](https://github.com/suman-shah) <sub>&#64;suman-shah</sub> | **33** | 61 | <sub>Nepal</sub> |
 | 920 | [Dinesh Bala](https://github.com/dnesbala) <sub>&#64;dnesbala</sub> | **33** | 60 | <sub>Nepal</sub> |
 | 921 | [Sijan Bhandari](https://github.com/sijanstu) <sub>&#64;sijanstu</sub> | **33** | 53 | <sub>Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,464 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

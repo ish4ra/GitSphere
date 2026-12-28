@@ -696,17 +696,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/lingxiankong"><img src="https://avatars.githubusercontent.com/u/4410121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lingxiankong"><b>Lingxian Kong</b></a><br><sub>&#64;lingxiankong</sub></td>
+<td align="right"><b>283</b></td>
+<td align="right">39</td>
+<td><sub>Wellington, New Zealand</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/royalosyin"><img src="https://avatars.githubusercontent.com/u/18584202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/royalosyin"><b>Chonghua Yin</b></a><br><sub>&#64;royalosyin</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">72</td>
 <td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/lingxiankong"><img src="https://avatars.githubusercontent.com/u/4410121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lingxiankong"><b>Lingxian Kong</b></a><br><sub>&#64;lingxiankong</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">39</td>
-<td><sub>Wellington, New Zealand</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><a href="https://github.com/cyplx"><img src="https://avatars.githubusercontent.com/u/86808954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyplx"><b>cyplx</b></a><br><sub>&#64;cyplx</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">9</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -735,7 +735,7 @@
 | 101 | [Xiliang Chen](https://github.com/xlc) <sub>&#64;xlc</sub> | **279** | 116 | <sub>Auckland</sub> |
 | 102 | [Daniel Scott-Raynsford](https://github.com/PlagueHO) <sub>&#64;PlagueHO</sub> | **277** | 131 | <sub>Auckland, New Zealand</sub> |
 | 103 | [Josh King](https://github.com/Windos) <sub>&#64;Windos</sub> | **275** | 63 | <sub>New Zealand</sub> |
-| 104 | [Chan Meng](https://github.com/ChanMeng666) <sub>&#64;ChanMeng666</sub> | **272** | 92 | <sub>New Zealand</sub> |
+| 104 | [Chan Meng](https://github.com/ChanMeng666) <sub>&#64;ChanMeng666</sub> | **273** | 92 | <sub>New Zealand</sub> |
 | 105 | [Schell Carl Scivally](https://github.com/schell) <sub>&#64;schell</sub> | **269** | 266 | <sub>Nelson, New Zealand</sub> |
 | 106 | [Chelsea Farley](https://github.com/chelseafarley) <sub>&#64;chelseafarley</sub> | **260** | 158 | <sub>Auckland</sub> |
 | 107 | [Adam Clark](https://github.com/saddam213) <sub>&#64;saddam213</sub> | **258** | 14 | <sub>New Zealand</sub> |
@@ -744,7 +744,7 @@
 | 110 | [Robert O&#39;Callahan](https://github.com/rocallahan) <sub>&#64;rocallahan</sub> | **251** | 33 | <sub>Auckland, New Zealand</sub> |
 | 111 | [Chandoo](https://github.com/chandoo-org) <sub>&#64;chandoo-org</sub> | **250** | 6 | <sub>Wellington, New Zealand</sub> |
 | 112 | [Dylan McKay](https://github.com/dylanmckay) <sub>&#64;dylanmckay</sub> | **249** | 102 | <sub>Wellington, New Zealand</sub> |
-| 113 | [howzus](https://github.com/dreamineering) <sub>&#64;dreamineering</sub> | **245** | 112 | <sub>New Zealand</sub> |
+| 113 | [howzus](https://github.com/dreamineering) <sub>&#64;dreamineering</sub> | **246** | 112 | <sub>New Zealand</sub> |
 | 114 | [Juri Hahn](https://github.com/ur5us) <sub>&#64;ur5us</sub> | **242** | 81 | <sub>Auckland, NZ</sub> |
 | 115 | [Brendan Hay](https://github.com/brendanhay) <sub>&#64;brendanhay</sub> | **242** | 67 | <sub>Christchurch, New Zealand</sub> |
 | 116 | [Natalia Panferova](https://github.com/nataliapanferova) <sub>&#64;nataliapanferova</sub> | **242** | 7 | <sub>Alexandra, New Zealand</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,384 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,402 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

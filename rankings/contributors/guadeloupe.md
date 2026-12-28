@@ -341,18 +341,18 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/khalil-tabbal"><img src="https://avatars.githubusercontent.com/u/417641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalil-tabbal"><b>Khalil TABBAL</b></a><br><sub>&#64;khalil-tabbal · 36 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">20</td>
+<td><a href="https://github.com/Rangassamy"><img src="https://avatars.githubusercontent.com/u/162192480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rangassamy"><b>Rangassamy</b></a><br><sub>&#64;Rangassamy · 1 followers</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Rangassamy"><img src="https://avatars.githubusercontent.com/u/162192480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rangassamy"><b>Rangassamy</b></a><br><sub>&#64;Rangassamy · 1 followers</sub></td>
+<td><a href="https://github.com/khalil-tabbal"><img src="https://avatars.githubusercontent.com/u/417641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalil-tabbal"><b>Khalil TABBAL</b></a><br><sub>&#64;khalil-tabbal · 36 followers</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">21</td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

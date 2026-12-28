@@ -748,8 +748,8 @@
 | 114 | [Lovro Zagar](https://github.com/lovrozagar) <sub>&#64;lovrozagar</sub> | **87** | 90 | <sub>Zagreb, Croatia</sub> |
 | 115 | [Mario Loncarek](https://github.com/marioloncarek) <sub>&#64;marioloncarek</sub> | **85** | 12 | <sub>Zagreb, Croatia</sub> |
 | 116 | [Dalibor Karlović](https://github.com/dkarlovi) <sub>&#64;dkarlovi</sub> | **83** | 118 | <sub>Zagreb, Croatia</sub> |
-| 117 | [Ante Barić](https://github.com/capJavert) <sub>&#64;capJavert</sub> | **80** | 108 | <sub>Croatia</sub> |
-| 118 | [Robert Vaser](https://github.com/rvaser) <sub>&#64;rvaser</sub> | **80** | 13 | <sub>Croatia</sub> |
+| 117 | [Robert Vaser](https://github.com/rvaser) <sub>&#64;rvaser</sub> | **81** | 13 | <sub>Croatia</sub> |
+| 118 | [Ante Barić](https://github.com/capJavert) <sub>&#64;capJavert</sub> | **80** | 108 | <sub>Croatia</sub> |
 | 119 | [Ratimir Matana](https://github.com/ratimir-matana) <sub>&#64;ratimir-matana</sub> | **79** | 11 | <sub>Zagreb, Croatia</sub> |
 | 120 | [Zdravko Curic](https://github.com/zcuric) <sub>&#64;zcuric</sub> | **78** | 63 | <sub>Split, Croatia</sub> |
 | 121 | [Ivan Ficko](https://github.com/DynamicsNinja) <sub>&#64;DynamicsNinja</sub> | **78** | 53 | <sub>Zagreb, Croatia</sub> |
@@ -777,9 +777,9 @@
 | 143 | [Matej](https://github.com/dekadentno) <sub>&#64;dekadentno</sub> | **69** | 28 | <sub>Croatia</sub> |
 | 144 | [Mladen Golo](https://github.com/kernel-dev) <sub>&#64;kernel-dev</sub> | **69** | 18 | <sub>Zagreb, Croatia</sub> |
 | 145 | [Marko Milos](https://github.com/MarkoMilos) <sub>&#64;MarkoMilos</sub> | **69** | 6 | <sub>Zagreb, Croatia</sub> |
-| 146 | [Marko Budiselić](https://github.com/gitbuda) <sub>&#64;gitbuda</sub> | **68** | 20 | <sub>Zagreb, Croatia</sub> |
-| 147 | [Tomislav Capan](https://github.com/zappan) <sub>&#64;zappan</sub> | **67** | 69 | <sub>Zagreb, Croatia</sub> |
-| 148 | [Igor Anić](https://github.com/ianic) <sub>&#64;ianic</sub> | **67** | 68 | <sub>Croatia</sub> |
+| 146 | [Igor Anić](https://github.com/ianic) <sub>&#64;ianic</sub> | **68** | 68 | <sub>Croatia</sub> |
+| 147 | [Marko Budiselić](https://github.com/gitbuda) <sub>&#64;gitbuda</sub> | **68** | 20 | <sub>Zagreb, Croatia</sub> |
+| 148 | [Tomislav Capan](https://github.com/zappan) <sub>&#64;zappan</sub> | **67** | 69 | <sub>Zagreb, Croatia</sub> |
 | 149 | [Rudi Aj](https://github.com/rudiaj) <sub>&#64;rudiaj</sub> | **67** | 32 | <sub>Rijeka, Croatia</sub> |
 | 150 | [Dino Perovic](https://github.com/dinoperovic) <sub>&#64;dinoperovic</sub> | **67** | 23 | <sub>Rijeka, Croatia</sub> |
 | 151 | [Marin Basic](https://github.com/MarinX) <sub>&#64;MarinX</sub> | **66** | 97 | <sub>Zagreb, Croatia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,180 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,171 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 36 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

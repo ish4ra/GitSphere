@@ -472,31 +472,31 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/ahmeta2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmeta2/vmix-call"><b>ahmeta2/vmix-call</b></a><br><sub>Routes live video calls into studio mixes and outputs them as NDI, SRT or virtual camera feeds in the Windows app Vmix…</sub></td>
+<td align="right"><b>398</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/notika"><b>puikinsh/notika</b></a><br><sub>Free Bootstrap admin dashboard</sub></td>
 <td align="right"><b>394</b></td>
 <td align="right">224</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/web-apps"><b>ONLYOFFICE/web-apps</b></a><br><sub>The frontend for ONLYOFFICE Document Server which builds the program interface</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">454</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/denis-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denis-g/windows10-latency-optimization"><b>denis-g/windows10-latency-optimization</b></a><br><sub>:rocket: Windows 10/11 Latency Optimization – гайд про оптимизацию Windows и уменьшение задержек (latency, input-lag, t…</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">29</td>
 <td>Batchfile</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/ahmeta2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmeta2/vmix-call"><b>ahmeta2/vmix-call</b></a><br><sub>Routes live video calls into studio mixes and outputs them as NDI, SRT or virtual camera feeds in the Windows app Vmix…</sub></td>
-<td align="right"><b>389</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -752,7 +752,7 @@
 | Ruby | 1 | ▌ | 570 | #49 <a href="https://github.com/rsim/oracle-enhanced">rsim/oracle-enhanced</a> |
 | PowerShell | 1 | ▌ | 453 | #54 <a href="https://github.com/Crypt32/PSPKI">Crypt32/PSPKI</a> |
 | Kotlin | 1 | ▌ | 407 | #62 <a href="https://github.com/ChiliLabs/ChiliPhotoPicker">ChiliLabs/ChiliPhotoPicker</a> |
-| Batchfile | 1 | ▌ | 389 | #67 <a href="https://github.com/denis-g/windows10-latency-optimization">denis-g/windows10-latency-optimization</a> |
+| Batchfile | 1 | ▌ | 389 | #68 <a href="https://github.com/denis-g/windows10-latency-optimization">denis-g/windows10-latency-optimization</a> |
 | Handlebars | 1 | ▌ | 339 | #74 <a href="https://github.com/DashboardPack/architectui-html-theme-free">DashboardPack/architectui-html-theme-fr…</a> |
 | Objective-C | 1 | ▌ | 299 | #85 <a href="https://github.com/emoRaivis/MacMorpheus">emoRaivis/MacMorpheus</a> |
 

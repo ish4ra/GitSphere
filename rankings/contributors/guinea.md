@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>248</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>248</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
 
 </div>
 
@@ -962,9 +962,9 @@
 | 126 | [Moïse fara Kourouma](https://github.com/moisefarakourouma088-cmd) <sub>&#64;moisefarakourouma088-cmd</sub> | **11** | 6 | 1 | 0 | 0 |
 | 127 | [Ibrahima Sory Siby](https://github.com/juniorcodex7-ctrl) <sub>&#64;juniorcodex7-ctrl</sub> | **11** | 4 | 0 | 0 | 0 |
 | 128 | [Mohamed Diarra](https://github.com/mohdiarra) <sub>&#64;mohdiarra</sub> | **10** | 10 | 0 | 0 | 0 |
-| 129 | [Thierno Diallo](https://github.com/diallo-source) <sub>&#64;diallo-source</sub> | **10** | 7 | 0 | 0 | 0 |
-| 130 | [Josh](https://github.com/Jos675) <sub>&#64;Jos675</sub> | **10** | 4 | 1 | 0 | 0 |
-| 131 | [Mory Mirco Koulibaly](https://github.com/Morymirco) <sub>&#64;Morymirco</sub> | **9** | 9 | 0 | 0 | 0 |
+| 129 | [Mory Mirco Koulibaly](https://github.com/Morymirco) <sub>&#64;Morymirco</sub> | **10** | 9 | 0 | 0 | 0 |
+| 130 | [Thierno Diallo](https://github.com/diallo-source) <sub>&#64;diallo-source</sub> | **10** | 7 | 0 | 0 | 0 |
+| 131 | [Josh](https://github.com/Jos675) <sub>&#64;Jos675</sub> | **10** | 4 | 1 | 0 | 0 |
 | 132 | [Alhassane Bah](https://github.com/Adbrim) <sub>&#64;Adbrim</sub> | **9** | 8 | 0 | 0 | 0 |
 | 133 | [Soware Bangaly Abubakar](https://github.com/bangalyabubakarsoware-arch) <sub>&#64;bangalyabubakarsoware-arch</sub> | **9** | 7 | 0 | 0 | 0 |
 | 134 | [Oumar](https://github.com/diallooumar224) <sub>&#64;diallooumar224</sub> | **9** | 6 | 0 | 0 | 0 |

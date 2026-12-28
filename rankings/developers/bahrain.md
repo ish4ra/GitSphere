@@ -991,11 +991,11 @@
 | 349 | [Tehzeeb Shaikh](https://github.com/Tehzeeb07) <sub>&#64;Tehzeeb07</sub> | **3** | 7 | <sub>Bahrain</sub> |
 | 350 | [Muhannad Hasan](https://github.com/XMoCloud) <sub>&#64;XMoCloud</sub> | **3** | 7 | <sub>Bahrain</sub> |
 | 351 | [Burglar99](https://github.com/ali-afk) <sub>&#64;ali-afk</sub> | **3** | 6 | <sub>Bahrain</sub> |
-| 352 | [hbudalama](https://github.com/hbudalama) <sub>&#64;hbudalama</sub> | **3** | 6 | <sub>Bahrain</sub> |
-| 353 | [Youssef Mohamed Ibrahim](https://github.com/joe7mohamed) <sub>&#64;joe7mohamed</sub> | **3** | 6 | <sub>Bahrain</sub> |
-| 354 | [CodeGuru](https://github.com/naveed786shahid) <sub>&#64;naveed786shahid</sub> | **3** | 6 | <sub>Bahrain</sub> |
-| 355 | [Ahmed Awachi](https://github.com/ahmedawachi) <sub>&#64;ahmedawachi</sub> | **3** | 5 | <sub>Manama, Bahrain</sub> |
-| 356 | [Anas Omari](https://github.com/anasOmari) <sub>&#64;anasOmari</sub> | **3** | 5 | <sub>Bahrain</sub> |
+| 352 | [Anas Omari](https://github.com/anasOmari) <sub>&#64;anasOmari</sub> | **3** | 6 | <sub>Bahrain</sub> |
+| 353 | [hbudalama](https://github.com/hbudalama) <sub>&#64;hbudalama</sub> | **3** | 6 | <sub>Bahrain</sub> |
+| 354 | [Youssef Mohamed Ibrahim](https://github.com/joe7mohamed) <sub>&#64;joe7mohamed</sub> | **3** | 6 | <sub>Bahrain</sub> |
+| 355 | [CodeGuru](https://github.com/naveed786shahid) <sub>&#64;naveed786shahid</sub> | **3** | 6 | <sub>Bahrain</sub> |
+| 356 | [Ahmed Awachi](https://github.com/ahmedawachi) <sub>&#64;ahmedawachi</sub> | **3** | 5 | <sub>Manama, Bahrain</sub> |
 | 357 | [Mohammed Ashaz Shams](https://github.com/AshazDev) <sub>&#64;AshazDev</sub> | **3** | 5 | <sub>Bahrain</sub> |
 | 358 | [Sara AlKhabbaz](https://github.com/OddSparrow) <sub>&#64;OddSparrow</sub> | **3** | 5 | <sub>Bahrain</sub> |
 | 359 | [ByKleeva](https://github.com/realkaliiva) <sub>&#64;realkaliiva</sub> | **3** | 5 | <sub>BAHRAIN</sub> |

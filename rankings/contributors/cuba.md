@@ -6,26 +6,35 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 1,000</sub> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 1,000</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;182k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;184k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CU.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>27 Dec 2025</b> to <b>27 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/yasmramos"><img src="https://avatars.githubusercontent.com/u/105381224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasmramos"><b>Yasmany Ramos García</b></a><br><sub>&#64;yasmramos · 8 followers</sub></td>
+<td align="right"><b>14,628</b></td>
+<td align="right">11,897</td>
+<td align="right">2,440</td>
+<td align="right">103</td>
+<td align="right">164</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/apiad"><img src="https://avatars.githubusercontent.com/u/1778204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apiad"><b>Alejandro Piad</b></a><br><sub>&#64;apiad · 459 followers</sub></td>
 <td align="right"><b>14,056</b></td>
 <td align="right">11,294</td>
@@ -34,20 +43,11 @@
 <td align="right">1,414</td>
 </tr>
 <tr>
-<td align="right">🥈</td>
-<td><a href="https://github.com/yasmramos"><img src="https://avatars.githubusercontent.com/u/105381224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasmramos"><b>Yasmany Ramos García</b></a><br><sub>&#64;yasmramos · 8 followers</sub></td>
-<td align="right"><b>13,814</b></td>
-<td align="right">11,495</td>
-<td align="right">2,098</td>
-<td align="right">103</td>
-<td align="right">91</td>
-</tr>
-<tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/AgenciaSeniors"><img src="https://avatars.githubusercontent.com/u/247913550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgenciaSeniors"><b>Eduardo Daniel Pérez Ruiz</b></a><br><sub>&#64;AgenciaSeniors · 1 followers</sub></td>
-<td align="right"><b>5,377</b></td>
-<td align="right">3,409</td>
-<td align="right">1,946</td>
+<td align="right"><b>5,664</b></td>
+<td align="right">3,406</td>
+<td align="right">2,236</td>
 <td align="right">2</td>
 <td align="right">1</td>
 </tr>
@@ -80,15 +80,24 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/rafaelrdgz"><img src="https://avatars.githubusercontent.com/u/98201904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafaelrdgz"><b>Rafael Rodríguez Pérez</b></a><br><sub>&#64;rafaelrdgz · 12 followers</sub></td>
+<td align="right"><b>3,064</b></td>
+<td align="right">3,058</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/MiguelAntonioRS"><img src="https://avatars.githubusercontent.com/u/159189630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelAntonioRS"><b>Miguel</b></a><br><sub>&#64;MiguelAntonioRS · 29 followers</sub></td>
-<td align="right"><b>3,038</b></td>
-<td align="right">3,031</td>
+<td align="right"><b>3,005</b></td>
+<td align="right">2,998</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/josePereiro"><img src="https://avatars.githubusercontent.com/u/44244693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josePereiro"><b>Jose Antonio Pereiro Morejon</b></a><br><sub>&#64;josePereiro · 22 followers</sub></td>
 <td align="right"><b>2,980</b></td>
 <td align="right">2,971</td>
@@ -97,16 +106,16 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">9</td>
-<td><a href="https://github.com/rafaelrdgz"><img src="https://avatars.githubusercontent.com/u/98201904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafaelrdgz"><b>Rafael Rodríguez Pérez</b></a><br><sub>&#64;rafaelrdgz · 12 followers</sub></td>
-<td align="right"><b>2,971</b></td>
-<td align="right">2,965</td>
+<td align="right">10</td>
+<td><a href="https://github.com/danielitoCode"><img src="https://avatars.githubusercontent.com/u/243254741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielitoCode"><b>Daniel Imbert</b></a><br><sub>&#64;danielitoCode · 25 followers</sub></td>
+<td align="right"><b>2,956</b></td>
+<td align="right">2,797</td>
+<td align="right">137</td>
+<td align="right">0</td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/Lacho00"><img src="https://avatars.githubusercontent.com/u/109485638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lacho00"><b>Lacho</b></a><br><sub>&#64;Lacho00 · 0 followers</sub></td>
 <td align="right"><b>2,536</b></td>
 <td align="right">1,987</td>
@@ -115,7 +124,7 @@
 <td align="right">33</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/kaelthasmanu"><img src="https://avatars.githubusercontent.com/u/39976595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaelthasmanu"><b>Manuel Gorrin</b></a><br><sub>&#64;kaelthasmanu · 28 followers</sub></td>
 <td align="right"><b>2,128</b></td>
 <td align="right">2,012</td>
@@ -124,22 +133,13 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><a href="https://github.com/web23456"><img src="https://avatars.githubusercontent.com/u/246184711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/web23456"><b>Primera Mano</b></a><br><sub>&#64;web23456 · 0 followers</sub></td>
-<td align="right"><b>2,056</b></td>
-<td align="right">2,049</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">13</td>
-<td><a href="https://github.com/danielitoCode"><img src="https://avatars.githubusercontent.com/u/243254741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielitoCode"><b>Daniel Imbert</b></a><br><sub>&#64;danielitoCode · 25 followers</sub></td>
-<td align="right"><b>1,976</b></td>
-<td align="right">1,820</td>
-<td align="right">131</td>
+<td><a href="https://github.com/web23456"><img src="https://avatars.githubusercontent.com/u/246184711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/web23456"><b>Primera Mano</b></a><br><sub>&#64;web23456 · 0 followers</sub></td>
+<td align="right"><b>2,100</b></td>
+<td align="right">2,092</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1868,11 +1868,11 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Yasmany Ramos García](https://github.com/yasmramos) <sub>&#64;yasmramos</sub> | **2,098** | #2 |
-| 🥈 | [Eduardo Daniel Pérez Ruiz](https://github.com/AgenciaSeniors) <sub>&#64;AgenciaSeniors</sub> | **1,946** | #3 |
-| 🥉 | [Alejandro Piad](https://github.com/apiad) <sub>&#64;apiad</sub> | **1,327** | #1 |
+| 🥇 | [Yasmany Ramos García](https://github.com/yasmramos) <sub>&#64;yasmramos</sub> | **2,440** | #1 |
+| 🥈 | [Eduardo Daniel Pérez Ruiz](https://github.com/AgenciaSeniors) <sub>&#64;AgenciaSeniors</sub> | **2,236** | #3 |
+| 🥉 | [Alejandro Piad](https://github.com/apiad) <sub>&#64;apiad</sub> | **1,327** | #2 |
 | 4 | [Juan Pablo Ramirez Echevarria](https://github.com/Gothan15) <sub>&#64;Gothan15</sub> | **509** | #17 |
-| 5 | [Lacho](https://github.com/Lacho00) <sub>&#64;Lacho00</sub> | **508** | #10 |
+| 5 | [Lacho](https://github.com/Lacho00) <sub>&#64;Lacho00</sub> | **508** | #11 |
 | 6 | [Alex Sánchez](https://github.com/AlexSanchez-bit) <sub>&#64;AlexSanchez-bit</sub> | **426** | #35 |
 | 7 | [Engels Rodriguez Capote](https://github.com/engelsrc) <sub>&#64;engelsrc</sub> | **348** | #30 |
 | 8 | [Yordenis Correoso L](https://github.com/yordenis91) <sub>&#64;yordenis91</sub> | **311** | #23 |
@@ -1888,7 +1888,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Rolando Pérez Rebollo](https://github.com/rrebollo) <sub>&#64;rrebollo</sub> | **281** | #50 |
 | 🥈 | [Enrique Gonzalez Moreira](https://github.com/QuiquiMatCom2004) <sub>&#64;QuiquiMatCom2004</sub> | **191** | #24 |
-| 🥉 | [Yasmany Ramos García](https://github.com/yasmramos) <sub>&#64;yasmramos</sub> | **103** | #2 |
+| 🥉 | [Yasmany Ramos García](https://github.com/yasmramos) <sub>&#64;yasmramos</sub> | **103** | #1 |
 | 4 | [Aliet Expósito García](https://github.com/plinkr) <sub>&#64;plinkr</sub> | **87** | #114 |
 | 5 | [Gabriel Pérez Suárez](https://github.com/GaboPS1016) <sub>&#64;GaboPS1016</sub> | **42** | #182 |
 | 6 | [Marcos Avila](https://github.com/markospy) <sub>&#64;markospy</sub> | **29** | #258 |
@@ -1904,14 +1904,14 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Alejandro Piad](https://github.com/apiad) <sub>&#64;apiad</sub> | **1,414** | #1 |
+| 🥇 | [Alejandro Piad](https://github.com/apiad) <sub>&#64;apiad</sub> | **1,414** | #2 |
 | 🥈 | [Engels Rodriguez Capote](https://github.com/engelsrc) <sub>&#64;engelsrc</sub> | **231** | #30 |
 | 🥉 | [Enrique Gonzalez Moreira](https://github.com/QuiquiMatCom2004) <sub>&#64;QuiquiMatCom2004</sub> | **182** | #24 |
-| 4 | [Yudivián Almeida Cruz](https://github.com/yudivian) <sub>&#64;yudivian</sub> | **131** | #34 |
-| 5 | [Brian Martínez Rodríguez](https://github.com/brianmrdev) <sub>&#64;brianmrdev</sub> | **131** | #245 |
-| 6 | [Alex Sánchez](https://github.com/AlexSanchez-bit) <sub>&#64;AlexSanchez-bit</sub> | **127** | #35 |
-| 7 | [x80486](https://github.com/x80486) <sub>&#64;x80486</sub> | **99** | #246 |
-| 8 | [Yasmany Ramos García](https://github.com/yasmramos) <sub>&#64;yasmramos</sub> | **91** | #2 |
+| 4 | [Yasmany Ramos García](https://github.com/yasmramos) <sub>&#64;yasmramos</sub> | **164** | #1 |
+| 5 | [Yudivián Almeida Cruz](https://github.com/yudivian) <sub>&#64;yudivian</sub> | **131** | #34 |
+| 6 | [Brian Martínez Rodríguez](https://github.com/brianmrdev) <sub>&#64;brianmrdev</sub> | **131** | #245 |
+| 7 | [Alex Sánchez](https://github.com/AlexSanchez-bit) <sub>&#64;AlexSanchez-bit</sub> | **127** | #35 |
+| 8 | [x80486](https://github.com/x80486) <sub>&#64;x80486</sub> | **99** | #246 |
 | 9 | [Dariel Angel Arro Moreno](https://github.com/DarielAngel) <sub>&#64;DarielAngel</sub> | **91** | #170 |
 | 10 | [Enrique Almeida Maldonado](https://github.com/ealmeida1225) <sub>&#64;ealmeida1225</sub> | **88** | #101 |
 
@@ -1920,8 +1920,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,472 of 1,473 discovered developers (1 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 1,472 of 1,472 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

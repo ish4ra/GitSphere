@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
 
 </div>
 
@@ -548,6 +548,15 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/nwdaudt"><img src="https://avatars.githubusercontent.com/u/72047174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nwdaudt"><b>Nicholas W Daudt</b></a><br><sub>&#64;nwdaudt · 7 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/morgancarre"><img src="https://avatars.githubusercontent.com/u/113399166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morgancarre"><b>CARRE</b></a><br><sub>&#64;morgancarre · 3 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">17</td>
@@ -556,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/6pheR"><img src="https://avatars.githubusercontent.com/u/26140030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6pheR"><b>CipheR&#95;</b></a><br><sub>&#64;6pheR · 8 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">14</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/bpouzet"><img src="https://avatars.githubusercontent.com/u/1146675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpouzet"><b>Benoît Pouzet</b></a><br><sub>&#64;bpouzet · 2 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">11</td>
@@ -574,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Anth-Rak"><img src="https://avatars.githubusercontent.com/u/274680046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anth-Rak"><b>Anth-Rak</b></a><br><sub>&#64;Anth-Rak · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">16</td>
@@ -583,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/fitnessbg"><img src="https://avatars.githubusercontent.com/u/72287887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitnessbg"><b>Solana on chain trading tool for retail</b></a><br><sub>&#64;fitnessbg · 0 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">16</td>
@@ -592,19 +601,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Guerison"><img src="https://avatars.githubusercontent.com/u/104477585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Guerison"><b>Lucas</b></a><br><sub>&#64;Guerison · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/nwdaudt"><img src="https://avatars.githubusercontent.com/u/72047174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nwdaudt"><b>Nicholas W Daudt</b></a><br><sub>&#64;nwdaudt · 7 followers</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

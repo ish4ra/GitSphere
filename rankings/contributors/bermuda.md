@@ -251,15 +251,6 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/wuwenrufeng"><img src="https://avatars.githubusercontent.com/u/45844514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wuwenrufeng"><b>wuwenrufeng</b></a><br><sub>&#64;wuwenrufeng · 9 followers</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">47</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/blancobercial"><img src="https://avatars.githubusercontent.com/u/48219176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blancobercial"><b>Leocadio Blanco-Bercial</b></a><br><sub>&#64;blancobercial · 15 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">55</td>
@@ -268,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/brianerdelyi"><img src="https://avatars.githubusercontent.com/u/10991944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianerdelyi"><b>Brian Erdelyi</b></a><br><sub>&#64;brianerdelyi · 5 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">47</td>
@@ -277,11 +268,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">28</td>
+<td><a href="https://github.com/wuwenrufeng"><img src="https://avatars.githubusercontent.com/u/45844514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wuwenrufeng"><b>wuwenrufeng</b></a><br><sub>&#64;wuwenrufeng · 9 followers</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">44</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
 <td align="right">29</td>
 <td><a href="https://github.com/mananispiwpiw"><img src="https://avatars.githubusercontent.com/u/69857679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mananispiwpiw"><b>Muhammad Rafi Raihandika</b></a><br><sub>&#64;mananispiwpiw · 10 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">33</td>
-<td align="right">2</td>
+<td align="right"><b>37</b></td>
+<td align="right">32</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

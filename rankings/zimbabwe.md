@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/zim-bot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zim-bot/zimbot-v3"><b>zim-bot/zimbot-v3</b></a><br><sub>whatsapp bot with precious cool features zim bot</sub></td>
 <td align="right"><b>188</b></td>
-<td align="right">571</td>
+<td align="right">570</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/tinrab"><img src="https://avatars.githubusercontent.com/u/6238910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinrab"><b>Tin Rabzelj</b></a><br><sub>&#64;tinrab</sub></td>
+<td align="right"><b>286</b></td>
+<td align="right">146</td>
+<td><sub>Ljubljana, Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/AndrewStetsenko"><img src="https://avatars.githubusercontent.com/u/2838582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewStetsenko"><b>AndrewStetsenko</b></a><br><sub>&#64;AndrewStetsenko</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">9</td>
 <td><sub>Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/tinrab"><img src="https://avatars.githubusercontent.com/u/6238910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinrab"><b>Tin Rabzelj</b></a><br><sub>&#64;tinrab</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">146</td>
-<td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -696,17 +696,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/KlemenDEV"><img src="https://avatars.githubusercontent.com/u/16374228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KlemenDEV"><b>Klemen</b></a><br><sub>&#64;KlemenDEV</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">24</td>
+<td><sub>Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/timkmecl"><img src="https://avatars.githubusercontent.com/u/49208260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timkmecl"><b>Tim Kmecl</b></a><br><sub>&#64;timkmecl</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">35</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/KlemenDEV"><img src="https://avatars.githubusercontent.com/u/16374228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KlemenDEV"><b>Klemen</b></a><br><sub>&#64;KlemenDEV</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">24</td>
-<td><sub>Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -760,9 +760,9 @@
 | 126 | [Peter Us](https://github.com/ptrus) <sub>&#64;ptrus</sub> | **57** | 44 | <sub>Slovenia</sub> |
 | 127 | [Matjaž Bravc](https://github.com/matjaz-bravc-ctg) <sub>&#64;matjaz-bravc-ctg</sub> | **57** | 33 | <sub>Maribor, Slovenia</sub> |
 | 128 | [Žan Anderle](https://github.com/zanderle) <sub>&#64;zanderle</sub> | **56** | 24 | <sub>Slovenia</sub> |
-| 129 | [Peter Pisljar](https://github.com/ppisljar) <sub>&#64;ppisljar</sub> | **55** | 59 | <sub>Slovenia</sub> |
-| 130 | [Rok Novosel](https://github.com/novoselrok) <sub>&#64;novoselrok</sub> | **55** | 33 | <sub>Slovenia</sub> |
-| 131 | [writemonkey](https://github.com/writemonkey) <sub>&#64;writemonkey</sub> | **55** | 3 | <sub>Ljubljana, Slovenia</sub> |
+| 129 | [writemonkey](https://github.com/writemonkey) <sub>&#64;writemonkey</sub> | **56** | 3 | <sub>Ljubljana, Slovenia</sub> |
+| 130 | [Peter Pisljar](https://github.com/ppisljar) <sub>&#64;ppisljar</sub> | **55** | 59 | <sub>Slovenia</sub> |
+| 131 | [Rok Novosel](https://github.com/novoselrok) <sub>&#64;novoselrok</sub> | **55** | 33 | <sub>Slovenia</sub> |
 | 132 | [Jernej Strasner](https://github.com/jernejstrasner) <sub>&#64;jernejstrasner</sub> | **54** | 52 | <sub>Ljubljana, Slovenia</sub> |
 | 133 | [Taj Tkalec](https://github.com/tfourj) <sub>&#64;tfourj</sub> | **54** | 39 | <sub>Slovenia</sub> |
 | 134 | [Luka Zakrajšek](https://github.com/bancek) <sub>&#64;bancek</sub> | **53** | 158 | <sub>Ljubljana, Slovenia</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,193 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,189 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 95 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

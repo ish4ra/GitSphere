@@ -444,45 +444,45 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/Fillonit"><img src="https://avatars.githubusercontent.com/u/34984304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fillonit"><b>Fillonit Ibishi</b></a><br><sub>&#64;Fillonit</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">4</td>
+<td><sub>Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/IbrahimGerbiqi"><img src="https://avatars.githubusercontent.com/u/34714009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbrahimGerbiqi"><b>Ibrahim Gerbiqi</b></a><br><sub>&#64;IbrahimGerbiqi</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/gashiartim"><img src="https://avatars.githubusercontent.com/u/73635267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gashiartim"><b>Artim Gashi</b></a><br><sub>&#64;gashiartim</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">28</td>
 <td><sub>Kosovo, Prishtina</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/abitsalihu"><img src="https://avatars.githubusercontent.com/u/94648837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abitsalihu"><b>Abit Salihu</b></a><br><sub>&#64;abitsalihu</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">17</td>
 <td><sub>Prishtine, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Art-Jashari"><img src="https://avatars.githubusercontent.com/u/116293673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Art-Jashari"><b>Art Jashari</b></a><br><sub>&#64;Art-Jashari</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">13</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/prolazydev"><img src="https://avatars.githubusercontent.com/u/63060376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prolazydev"><b>Flamur</b></a><br><sub>&#64;prolazydev</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
 <td><sub>Ferizaj</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/Fillonit"><img src="https://avatars.githubusercontent.com/u/34984304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fillonit"><b>Fillonit Ibishi</b></a><br><sub>&#64;Fillonit</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">4</td>
-<td><sub>Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -1672,7 +1672,7 @@
 | Prishtine | 36 | ██▎ | #59 <a href="https://github.com/partini">&#64;partini</a> |
 | Gjilan | 27 | █▋ | #42 <a href="https://github.com/albeniskerqeli10">&#64;albeniskerqeli10</a> |
 | Prizren | 26 | █▋ | #10 <a href="https://github.com/sallmin">&#64;sallmin</a> |
-| Ferizaj | 20 | █▎ | #65 <a href="https://github.com/prolazydev">&#64;prolazydev</a> |
+| Ferizaj | 20 | █▎ | #66 <a href="https://github.com/prolazydev">&#64;prolazydev</a> |
 | Prishtinë | 17 | █ | #18 <a href="https://github.com/BlendArifaj">&#64;BlendArifaj</a> |
 | Vushtrri | 11 | ▋ | #435 <a href="https://github.com/LaurentMaxhuni">&#64;LaurentMaxhuni</a> |
 | Mitrovica | 10 | ▋ | #36 <a href="https://github.com/vedatapuk">&#64;vedatapuk</a> |

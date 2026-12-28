@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/kaffonso"><img src="https://avatars.githubusercontent.com/u/75212367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaffonso"><b>Kenny Afonso</b></a><br><sub>&#64;kaffonso</sub></td>
-<td align="right"><b>41</b></td>
+<td align="right"><b>40</b></td>
 <td align="right">40</td>
 <td><sub>São Vicente - Cabo Verde</sub></td>
 </tr>

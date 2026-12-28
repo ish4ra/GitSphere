@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/lab-cosmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab-cosmo/chemiscope"><b>lab-cosmo/chemiscope</b></a><br><sub>An interactive structure/property explorer for materials and molecules</sub></td>
 <td align="right"><b>188</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td>TypeScript</td>
 </tr>
 <tr>

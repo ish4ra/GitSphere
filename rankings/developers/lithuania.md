@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 996</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -915,17 +915,17 @@
 | 273 | [Valdas](https://github.com/valdas) <sub>&#64;valdas</sub> | **31** | 67 | <sub>Vilnius, Lithuania</sub> |
 | 274 | [Rytis Karpuška](https://github.com/Jauler) <sub>&#64;Jauler</sub> | **31** | 40 | <sub>Vilnius, Lithuania</sub> |
 | 275 | [Anthony Borushko](https://github.com/twinpixxx) <sub>&#64;twinpixxx</sub> | **31** | 31 | <sub>Vilnius, Lithuania</sub> |
-| 276 | [Tautvidas Sipavičius](https://github.com/flakas) <sub>&#64;flakas</sub> | **31** | 26 | <sub>Lithuania</sub> |
-| 277 | [Giedrius](https://github.com/4Giedrius) <sub>&#64;4Giedrius</sub> | **31** | 22 | <sub>Lithuania</sub> |
-| 278 | [Lázaro](https://github.com/lazaropower) <sub>&#64;lazaropower</sub> | **31** | 21 | <sub>Lithuania</sub> |
-| 279 | [Konradas Bunikis](https://github.com/konradasb) <sub>&#64;konradasb</sub> | **31** | 8 | <sub>Lithuania, Kaunas</sub> |
-| 280 | [Exocharts.com](https://github.com/Exocharts) <sub>&#64;Exocharts</sub> | **31** | 2 | <sub>Lithuania</sub> |
-| 281 | [Mindaugas Jacionis](https://github.com/Mindaugas-Jacionis) <sub>&#64;Mindaugas-Jacionis</sub> | **30** | 116 | <sub>Vilnius, Lithuania</sub> |
-| 282 | [Maksim Norkin](https://github.com/mnorkin) <sub>&#64;mnorkin</sub> | **30** | 53 | <sub>Vilnius, Lithuania</sub> |
-| 283 | [Wait What](https://github.com/wait-what) <sub>&#64;wait-what</sub> | **30** | 42 | <sub>Lithuania</sub> |
-| 284 | [Samuel Shaibu](https://github.com/samietex) <sub>&#64;samietex</sub> | **30** | 39 | <sub>Vilnius, Lithuania</sub> |
-| 285 | [Jonas Kubilius](https://github.com/qbilius) <sub>&#64;qbilius</sub> | **30** | 33 | <sub>Vilnius, Lithuania</sub> |
-| 286 | [Rimas Misevičius](https://github.com/rmisev) <sub>&#64;rmisev</sub> | **30** | 30 | <sub>Lithuania</sub> |
+| 276 | [Rimas Misevičius](https://github.com/rmisev) <sub>&#64;rmisev</sub> | **31** | 30 | <sub>Lithuania</sub> |
+| 277 | [Tautvidas Sipavičius](https://github.com/flakas) <sub>&#64;flakas</sub> | **31** | 26 | <sub>Lithuania</sub> |
+| 278 | [Giedrius](https://github.com/4Giedrius) <sub>&#64;4Giedrius</sub> | **31** | 22 | <sub>Lithuania</sub> |
+| 279 | [Lázaro](https://github.com/lazaropower) <sub>&#64;lazaropower</sub> | **31** | 21 | <sub>Lithuania</sub> |
+| 280 | [Konradas Bunikis](https://github.com/konradasb) <sub>&#64;konradasb</sub> | **31** | 8 | <sub>Lithuania, Kaunas</sub> |
+| 281 | [Exocharts.com](https://github.com/Exocharts) <sub>&#64;Exocharts</sub> | **31** | 2 | <sub>Lithuania</sub> |
+| 282 | [Mindaugas Jacionis](https://github.com/Mindaugas-Jacionis) <sub>&#64;Mindaugas-Jacionis</sub> | **30** | 116 | <sub>Vilnius, Lithuania</sub> |
+| 283 | [Maksim Norkin](https://github.com/mnorkin) <sub>&#64;mnorkin</sub> | **30** | 53 | <sub>Vilnius, Lithuania</sub> |
+| 284 | [Wait What](https://github.com/wait-what) <sub>&#64;wait-what</sub> | **30** | 42 | <sub>Lithuania</sub> |
+| 285 | [Samuel Shaibu](https://github.com/samietex) <sub>&#64;samietex</sub> | **30** | 39 | <sub>Vilnius, Lithuania</sub> |
+| 286 | [Jonas Kubilius](https://github.com/qbilius) <sub>&#64;qbilius</sub> | **30** | 33 | <sub>Vilnius, Lithuania</sub> |
 | 287 | [Eugenijus Radlinskas](https://github.com/eugenijusr) <sub>&#64;eugenijusr</sub> | **30** | 29 | <sub>Vilnius, Lithuania</sub> |
 | 288 | [Laurynas Četyrkinas](https://github.com/stnby) <sub>&#64;stnby</sub> | **30** | 29 | <sub>Vilnius, Lithuania</sub> |
 | 289 | [Mikhail Khvoinitsky](https://github.com/m-khvoinitsky) <sub>&#64;m-khvoinitsky</sub> | **30** | 20 | <sub>Vilnius, Lithuania</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,302 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,364 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 26 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
