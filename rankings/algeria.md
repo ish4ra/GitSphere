@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/aymendn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aymendn/quran-app"><b>aymendn/quran-app</b></a><br><sub>Application of Holy Quran book of Muslims, developed using Flutter &amp; Dart</sub></td>
 <td align="right"><b>133</b></td>
-<td align="right">22</td>
+<td align="right">21</td>
 <td>Dart</td>
 </tr>
 <tr>

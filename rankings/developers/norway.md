@@ -1498,19 +1498,19 @@
 | 840 | [Thomas Flemming](https://github.com/thomasfl) <sub>&#64;thomasfl</sub> | **53** | 86 | <sub>Oslo, Norway</sub> |
 | 841 | [Einar W. Høst](https://github.com/einarwh) <sub>&#64;einarwh</sub> | **53** | 77 | <sub>Oslo</sub> |
 | 842 | [Jonas Myrlund](https://github.com/myrlund) <sub>&#64;myrlund</sub> | **53** | 63 | <sub>Oslo, Norway</sub> |
-| 843 | [Wallace Sidhrée](https://github.com/dreamyguy) <sub>&#64;dreamyguy</sub> | **53** | 50 | <sub>Oslo, Norway</sub> |
-| 844 | [Alexander Lundervold](https://github.com/alu042) <sub>&#64;alu042</sub> | **53** | 48 | <sub>Bergen, Norway</sub> |
-| 845 | [Eirik S](https://github.com/eiriks) <sub>&#64;eiriks</sub> | **53** | 36 | <sub>Oslo, Norway</sub> |
-| 846 | [Tri Tac Le](https://github.com/TriTacLe) <sub>&#64;TriTacLe</sub> | **53** | 33 | <sub>Norway</sub> |
-| 847 | [Eik Hvattum Røgeberg](https://github.com/eikhr) <sub>&#64;eikhr</sub> | **53** | 30 | <sub>Norway</sub> |
-| 848 | [Almaz Ermilov](https://github.com/AlmazErmilov) <sub>&#64;AlmazErmilov</sub> | **53** | 23 | <sub>Oslo, Norway</sub> |
-| 849 | [mumblingdrunkard](https://github.com/mumblingdrunkard) <sub>&#64;mumblingdrunkard</sub> | **53** | 21 | <sub>Trondheim, Norway</sub> |
-| 850 | [Gerhard Sletten](https://github.com/gerhardsletten) <sub>&#64;gerhardsletten</sub> | **53** | 20 | <sub>Oslo, Norway</sub> |
-| 851 | [Vinícius Carvalho](https://github.com/vrcarva) <sub>&#64;vrcarva</sub> | **53** | 7 | <sub>Oslo, NO</sub> |
-| 852 | [Lars Falk-Petersen](https://github.com/ways) <sub>&#64;ways</sub> | **52** | 82 | <sub>Norway</sub> |
-| 853 | [Hallvard Nygård](https://github.com/HNygard) <sub>&#64;HNygard</sub> | **52** | 69 | <sub>Norway</sub> |
-| 854 | [Daniel Cherubini](https://github.com/danielcherubini) <sub>&#64;danielcherubini</sub> | **52** | 60 | <sub>Oslo, Norway</sub> |
-| 855 | [Fosse](https://github.com/godgutten) <sub>&#64;godgutten</sub> | **52** | 60 | <sub>Norway, Bergen</sub> |
+| 843 | [Fosse](https://github.com/godgutten) <sub>&#64;godgutten</sub> | **53** | 60 | <sub>Norway, Bergen</sub> |
+| 844 | [Wallace Sidhrée](https://github.com/dreamyguy) <sub>&#64;dreamyguy</sub> | **53** | 50 | <sub>Oslo, Norway</sub> |
+| 845 | [Alexander Lundervold](https://github.com/alu042) <sub>&#64;alu042</sub> | **53** | 48 | <sub>Bergen, Norway</sub> |
+| 846 | [Eirik S](https://github.com/eiriks) <sub>&#64;eiriks</sub> | **53** | 36 | <sub>Oslo, Norway</sub> |
+| 847 | [Tri Tac Le](https://github.com/TriTacLe) <sub>&#64;TriTacLe</sub> | **53** | 33 | <sub>Norway</sub> |
+| 848 | [Eik Hvattum Røgeberg](https://github.com/eikhr) <sub>&#64;eikhr</sub> | **53** | 30 | <sub>Norway</sub> |
+| 849 | [Almaz Ermilov](https://github.com/AlmazErmilov) <sub>&#64;AlmazErmilov</sub> | **53** | 23 | <sub>Oslo, Norway</sub> |
+| 850 | [mumblingdrunkard](https://github.com/mumblingdrunkard) <sub>&#64;mumblingdrunkard</sub> | **53** | 21 | <sub>Trondheim, Norway</sub> |
+| 851 | [Gerhard Sletten](https://github.com/gerhardsletten) <sub>&#64;gerhardsletten</sub> | **53** | 20 | <sub>Oslo, Norway</sub> |
+| 852 | [Vinícius Carvalho](https://github.com/vrcarva) <sub>&#64;vrcarva</sub> | **53** | 7 | <sub>Oslo, NO</sub> |
+| 853 | [Lars Falk-Petersen](https://github.com/ways) <sub>&#64;ways</sub> | **52** | 82 | <sub>Norway</sub> |
+| 854 | [Hallvard Nygård](https://github.com/HNygard) <sub>&#64;HNygard</sub> | **52** | 69 | <sub>Norway</sub> |
+| 855 | [Daniel Cherubini](https://github.com/danielcherubini) <sub>&#64;danielcherubini</sub> | **52** | 60 | <sub>Oslo, Norway</sub> |
 | 856 | [Stefan Magnus Landrø](https://github.com/landro) <sub>&#64;landro</sub> | **52** | 57 | <sub>Oslo, Norway</sub> |
 | 857 | [Maxim Tkachenko](https://github.com/MaximTkachenko) <sub>&#64;MaximTkachenko</sub> | **52** | 47 | <sub>Stavanger, Norway</sub> |
 | 858 | [Nikolai Heum](https://github.com/heumn) <sub>&#64;heumn</sub> | **52** | 45 | <sub>Oslo, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

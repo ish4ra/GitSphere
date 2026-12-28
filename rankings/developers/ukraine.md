@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/dbunt1tled"><img src="https://avatars.githubusercontent.com/u/16355486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbunt1tled"><b>deni</b></a><br><sub>&#64;dbunt1tled</sub></td>
-<td align="right"><b>13,250</b></td>
+<td align="right"><b>13,248</b></td>
 <td align="right">54</td>
 <td><sub>Kharkiv, Ukraine</sub></td>
 </tr>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/luxplanjay"><img src="https://avatars.githubusercontent.com/u/17479434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luxplanjay"><b>Alexander Repeta</b></a><br><sub>&#64;luxplanjay</sub></td>
 <td align="right"><b>5,106</b></td>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/tailhook"><img src="https://avatars.githubusercontent.com/u/321799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tailhook"><b>Paul Colomiets</b></a><br><sub>&#64;tailhook</sub></td>
-<td align="right"><b>523</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">251</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -844,8 +844,8 @@
 | 210 | [Alex Dragokas](https://github.com/dragokas) <sub>&#64;dragokas</sub> | **200** | 71 | <sub>Ukraine</sub> |
 | 211 | [Vladyslav Skopenko](https://github.com/VladSkopenko) <sub>&#64;VladSkopenko</sub> | **199** | 85 | <sub>Odesa, Ukraine</sub> |
 | 212 | [Dmytro Dumanskiy](https://github.com/doom369) <sub>&#64;doom369</sub> | **198** | 7 | <sub>Kyiv, Ukraine</sub> |
-| 213 | [Yevhenii Chykalov](https://github.com/bloodybaker) <sub>&#64;bloodybaker</sub> | **197** | 47 | <sub>Ukraine</sub> |
-| 214 | [Ruslan Shevchenko](https://github.com/rssh) <sub>&#64;rssh</sub> | **196** | 131 | <sub>Kiev, Ukraine</sub> |
+| 213 | [Ruslan Shevchenko](https://github.com/rssh) <sub>&#64;rssh</sub> | **197** | 131 | <sub>Kiev, Ukraine</sub> |
+| 214 | [Yevhenii Chykalov](https://github.com/bloodybaker) <sub>&#64;bloodybaker</sub> | **197** | 47 | <sub>Ukraine</sub> |
 | 215 | [Oleksii Demedetskyi](https://github.com/oleksii-demedetskyi) <sub>&#64;oleksii-demedetskyi</sub> | **196** | 50 | <sub>Ivano-Frankivsk</sub> |
 | 216 | [Eugene Zaretsky](https://github.com/ujinius) <sub>&#64;ujinius</sub> | **196** | 7 | <sub>Ukraine, Dnipro</sub> |
 | 217 | [Mikhail Kashkin](https://github.com/xen) <sub>&#64;xen</sub> | **195** | 100 | <sub>Ukraine</sub> |

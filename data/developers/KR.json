@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDQ6VXNlcjY5ODc4","login":"youknowone","name":"Jeong, YunWon","url":"https://github.com/youknowone","avatarUrl":"https://avatars.githubusercontent.com/u/69878?s=80&v=4","followers":660,"publicRepos":244,"location":"Seoul, The Republic of Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":100,"id":"MDQ6VXNlcjQ3MzgzNDUy","login":"0xk1h0","name":"Kiho Lee","url":"https://github.com/0xk1h0","avatarUrl":"https://avatars.githubusercontent.com/u/47383452?s=80&v=4","followers":658,"publicRepos":56,"location":"Daejeon, South Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":101,"id":"MDQ6VXNlcjQwMTEwNjQ5","login":"choiis","name":"Insung Choi","url":"https://github.com/choiis","avatarUrl":"https://avatars.githubusercontent.com/u/40110649?s=80&v=4","followers":653,"publicRepos":18,"location":"South Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
-  {"rank":102,"id":"MDQ6VXNlcjU0NTE4OTI1","login":"l2hyunwoo","name":"HyunWoo Lee (Nunu Lee)","url":"https://github.com/l2hyunwoo","avatarUrl":"https://avatars.githubusercontent.com/u/54518925?s=80&v=4","followers":639,"publicRepos":263,"location":"Seoul","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
-  {"rank":103,"id":"MDQ6VXNlcjMwNjk0OTM=","login":"hkjang","name":"hkjang","url":"https://github.com/hkjang","avatarUrl":"https://avatars.githubusercontent.com/u/3069493?s=80&v=4","followers":638,"publicRepos":253,"location":"Seoul, South Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
+  {"rank":102,"id":"MDQ6VXNlcjU0NTE4OTI1","login":"l2hyunwoo","name":"HyunWoo Lee (Nunu Lee)","url":"https://github.com/l2hyunwoo","avatarUrl":"https://avatars.githubusercontent.com/u/54518925?s=80&v=4","followers":640,"publicRepos":265,"location":"Seoul","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
+  {"rank":103,"id":"MDQ6VXNlcjMwNjk0OTM=","login":"hkjang","name":"hkjang","url":"https://github.com/hkjang","avatarUrl":"https://avatars.githubusercontent.com/u/3069493?s=80&v=4","followers":637,"publicRepos":253,"location":"Seoul, South Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":104,"id":"MDQ6VXNlcjE3MzgzMjU=","login":"seominjoon","name":"Minjoon Seo","url":"https://github.com/seominjoon","avatarUrl":"https://avatars.githubusercontent.com/u/1738325?s=80&v=4","followers":632,"publicRepos":30,"location":"Seoul, Republic of Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":105,"id":"MDQ6VXNlcjc0MTM4ODA=","login":"BasixKOR","name":"Sung Jeon","url":"https://github.com/BasixKOR","avatarUrl":"https://avatars.githubusercontent.com/u/7413880?s=80&v=4","followers":624,"publicRepos":313,"location":"Seoul, Republic of Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":106,"id":"MDQ6VXNlcjE5Mjg1ODEx","login":"rohjs","name":"Woohyeon","url":"https://github.com/rohjs","avatarUrl":"https://avatars.githubusercontent.com/u/19285811?s=80&v=4","followers":622,"publicRepos":55,"location":"Seoul, Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBbN4mA","login":"itsaslanov","name":"Azizbek Aslanov","url":"https://github.com/itsaslanov","avatarUrl":"https://avatars.githubusercontent.com/u/95647896?s=80&v=4","followers":149,"publicRepos":8,"location":"Busan, South Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjExMzQxOTY2","login":"fabichoi","name":"Fabi H. Choi","url":"https://github.com/fabichoi","avatarUrl":"https://avatars.githubusercontent.com/u/11341966?s=80&v=4","followers":149,"publicRepos":4,"location":"Seoul, Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "890b5d9348a6f027",
-"updatedAt": "2026-12-28T20:41:11.087Z",
+"contentHash": "a8eebdf71f28eec3",
+"updatedAt": "2026-12-28T22:09:18.584Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2026-12-28T20:41:11.087Z"
+"generatedAt": "2026-12-28T22:09:18.584Z"
 }

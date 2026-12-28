@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/00xcyd"><img src="https://avatars.githubusercontent.com/u/183819322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/00xcyd"><b>00xcyd</b></a><br><sub>&#64;00xcyd</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">47</td>
 <td><sub>Ghana</sub></td>
 </tr>

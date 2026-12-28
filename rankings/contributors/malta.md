@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/terranc"><img src="https://avatars.githubusercontent.com/u/224353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terranc"><b>Terran</b></a><br><sub>&#64;terranc · 59 followers</sub></td>
+<td><a href="https://github.com/terranc"><img src="https://avatars.githubusercontent.com/u/224353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terranc"><b>Terran</b></a><br><sub>&#64;terranc · 60 followers</sub></td>
 <td align="right"><b>2,841</b></td>
 <td align="right">2,748</td>
 <td align="right">4</td>
@@ -1073,12 +1073,12 @@
 | 237 | [Arthur Rodrigues](https://github.com/ArthurSMR) <sub>&#64;ArthurSMR</sub> | **64** | 60 | 0 | 1 | 0 |
 | 238 | [Joseph DeBono](https://github.com/zeppu) <sub>&#64;zeppu</sub> | **64** | 45 | 17 | 0 | 1 |
 | 239 | [Shaun Tabone](https://github.com/xontab) <sub>&#64;xontab</sub> | **63** | 52 | 6 | 0 | 2 |
-| 240 | [Garfield](https://github.com/Garfield-Chen) <sub>&#64;Garfield-Chen</sub> | **63** | 0 | 0 | 0 | 0 |
-| 241 | [Aaron Debattista](https://github.com/aarondebbs) <sub>&#64;aarondebbs</sub> | **62** | 58 | 0 | 0 | 0 |
-| 242 | [Matt](https://github.com/Zapirio) <sub>&#64;Zapirio</sub> | **62** | 58 | 0 | 0 | 0 |
-| 243 | [𝕘𝕦𝕤𝕥𝕒𝕧𝕠](https://github.com/gustavoflw) <sub>&#64;gustavoflw</sub> | **61** | 57 | 2 | 0 | 0 |
-| 244 | [Fredrik Fredriksson](https://github.com/FredrikFredriksson) <sub>&#64;FredrikFredriksson</sub> | **61** | 56 | 1 | 0 | 0 |
-| 245 | [Andrea Rizzo](https://github.com/andrearizzomt) <sub>&#64;andrearizzomt</sub> | **61** | 41 | 19 | 0 | 0 |
+| 240 | [Aaron Debattista](https://github.com/aarondebbs) <sub>&#64;aarondebbs</sub> | **62** | 58 | 0 | 0 | 0 |
+| 241 | [Matt](https://github.com/Zapirio) <sub>&#64;Zapirio</sub> | **62** | 58 | 0 | 0 | 0 |
+| 242 | [𝕘𝕦𝕤𝕥𝕒𝕧𝕠](https://github.com/gustavoflw) <sub>&#64;gustavoflw</sub> | **61** | 57 | 2 | 0 | 0 |
+| 243 | [Fredrik Fredriksson](https://github.com/FredrikFredriksson) <sub>&#64;FredrikFredriksson</sub> | **61** | 56 | 1 | 0 | 0 |
+| 244 | [Andrea Rizzo](https://github.com/andrearizzomt) <sub>&#64;andrearizzomt</sub> | **61** | 41 | 19 | 0 | 0 |
+| 245 | [Garfield](https://github.com/Garfield-Chen) <sub>&#64;Garfield-Chen</sub> | **61** | 0 | 0 | 0 | 0 |
 | 246 | [RiocodeX](https://github.com/Riocodex) <sub>&#64;Riocodex</sub> | **59** | 53 | 1 | 0 | 0 |
 | 247 | [SaiKrishna Chilukuru](https://github.com/chilukuru-saikrishna) <sub>&#64;chilukuru-saikrishna</sub> | **59** | 48 | 0 | 0 | 0 |
 | 248 | [balop3e](https://github.com/balop3e) <sub>&#64;balop3e</sub> | **59** | 29 | 5 | 1 | 3 |

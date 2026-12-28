@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/Amsurur"><img src="https://avatars.githubusercontent.com/u/138652787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amsurur"><b>Muhammadsurur Abdulloev</b></a><br><sub>&#64;Amsurur</sub></td>
 <td align="right"><b>133</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Dushanbe</sub></td>
 </tr>
 <tr>

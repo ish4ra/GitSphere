@@ -549,9 +549,9 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/ilirhushi"><img src="https://avatars.githubusercontent.com/u/10850562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilirhushi"><b>Ilir Hushi</b></a><br><sub>&#64;ilirhushi · 45 followers</sub></td>
-<td align="right"><b>402</b></td>
-<td align="right">357</td>
-<td align="right">38</td>
+<td align="right"><b>415</b></td>
+<td align="right">368</td>
+<td align="right">40</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>

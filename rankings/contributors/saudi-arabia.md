@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;437k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;426k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SA.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Saleh7"><img src="https://avatars.githubusercontent.com/u/5176469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saleh7"><b>~/Saleh</b></a><br><sub>&#64;Saleh7 · 162 followers</sub></td>
-<td align="right"><b>147,373</b></td>
-<td align="right">147,372</td>
+<td align="right"><b>135,760</b></td>
+<td align="right">135,759</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/mo9a7i"><img src="https://avatars.githubusercontent.com/u/1753262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mo9a7i"><b>Mohannad Faihan Otaibi</b></a><br><sub>&#64;mo9a7i · 431 followers</sub></td>
-<td align="right"><b>21,251</b></td>
+<td align="right"><b>21,252</b></td>
 <td align="right">6,643</td>
 <td align="right">2,344</td>
 <td align="right">2,343</td>
-<td align="right">9,915</td>
+<td align="right">9,916</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -1904,7 +1904,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mohannad Faihan Otaibi](https://github.com/mo9a7i) <sub>&#64;mo9a7i</sub> | **9,915** | #3 |
+| 🥇 | [Mohannad Faihan Otaibi](https://github.com/mo9a7i) <sub>&#64;mo9a7i</sub> | **9,916** | #3 |
 | 🥈 | [Syeda Juveria Afreen](https://github.com/sja-thedude) <sub>&#64;sja-thedude</sub> | **1,410** | #19 |
 | 🥉 | [Jack Wu](https://github.com/a-green-hand-jack) <sub>&#64;a-green-hand-jack</sub> | **649** | #9 |
 | 4 | [Fahad Yousuf](https://github.com/fahadysf) <sub>&#64;fahadysf</sub> | **410** | #15 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,499 discovered developers (1,199 awaiting measurement).
+- **Measured:** 1,300 of 2,500 discovered developers (1,200 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 141 in round 1.

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/tahaak67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tahaak67/ShowcaseLayoutCompose"><b>tahaak67/ShowcaseLayoutCompose</b></a><br><sub>Showcase Layout allows you to easily showcase and explain Compose UI elements to users works on Android, IOS, Desktop a…</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">8</td>
 <td>Kotlin</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 644 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
 | No language detected | 14 | █████▉ | 288 | #14 <a href="https://github.com/absholi7ly/Bypass-authentication-GitHub-Enterprise-Server">absholi7ly/Bypass-authentication-GitHub…</a> |
-| Kotlin | 8 | ███▍ | 537 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
+| Kotlin | 8 | ███▍ | 538 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
 | JavaScript | 8 | ███▍ | 171 | #15 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
 | Dart | 8 | ███▍ | 135 | #41 <a href="https://github.com/Nojaid-Ad/Nojaid-Ad-Calorie">Nojaid-Ad/Nojaid-Ad-Calorie</a> |
 | PHP | 7 | ███ | 140 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |

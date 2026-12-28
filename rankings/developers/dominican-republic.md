@@ -949,7 +949,7 @@
 | 307 | [Lord RNA](https://github.com/LordRNA) <sub>&#64;LordRNA</sub> | **22** | 3 | <sub>Dominican Republic</sub> |
 | 308 | [Jossy Devers](https://github.com/JossyDevers) <sub>&#64;JossyDevers</sub> | **22** | 0 | <sub>Republica Dominicana, Santo Dom…</sub> |
 | 309 | [Rogelio Morey](https://github.com/SparoHawk) <sub>&#64;SparoHawk</sub> | **22** | 0 | <sub>Dominican Republic</sub> |
-| 310 | [Alex Castillo González](https://github.com/pcbeingused33) <sub>&#64;pcbeingused33</sub> | **21** | 1,576 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 310 | [Alex Castillo González](https://github.com/pcbeingused33) <sub>&#64;pcbeingused33</sub> | **21** | 1,581 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 311 | [Fhillip G. Castillo](https://github.com/fhillipgcastillo) <sub>&#64;fhillipgcastillo</sub> | **21** | 82 | <sub>dominican republic</sub> |
 | 312 | [Sparkmod](https://github.com/Sparkymod) <sub>&#64;Sparkymod</sub> | **21** | 50 | <sub>Dominican Republic</sub> |
 | 313 | [Ian Pichardo](https://github.com/DevGreem) <sub>&#64;DevGreem</sub> | **21** | 46 | <sub>Dominican Republic</sub> |

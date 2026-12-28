@@ -1144,12 +1144,12 @@
 | 300 | [Harry](https://github.com/EdiBulb) <sub>&#64;EdiBulb</sub> | **407** | 379 | 11 | 0 | 0 |
 | 301 | [kshepherd](https://github.com/kshepherd) <sub>&#64;kshepherd</sub> | **406** | 291 | 55 | 53 | 5 |
 | 302 | [Devarsh](https://github.com/imdevarsh) <sub>&#64;imdevarsh</sub> | **404** | 329 | 58 | 8 | 1 |
-| 303 | [Shiva Prasad](https://github.com/shiv19) <sub>&#64;shiv19</sub> | **401** | 364 | 16 | 1 | 12 |
-| 304 | [Michael Standen](https://github.com/ScreamingHawk) <sub>&#64;ScreamingHawk</sub> | **401** | 253 | 106 | 32 | 0 |
-| 305 | [Stuart Thomson](https://github.com/s-thom) <sub>&#64;s-thom</sub> | **400** | 396 | 0 | 3 | 1 |
-| 306 | [Adam Shand](https://github.com/adamshand) <sub>&#64;adamshand</sub> | **398** | 353 | 6 | 0 | 12 |
-| 307 | [Paul Oliver](https://github.com/puzza007) <sub>&#64;puzza007</sub> | **398** | 257 | 125 | 1 | 0 |
-| 308 | [George Dewar](https://github.com/GeorgeDewar) <sub>&#64;GeorgeDewar</sub> | **397** | 387 | 1 | 0 | 1 |
+| 303 | [Michael Standen](https://github.com/ScreamingHawk) <sub>&#64;ScreamingHawk</sub> | **401** | 253 | 106 | 32 | 0 |
+| 304 | [Stuart Thomson](https://github.com/s-thom) <sub>&#64;s-thom</sub> | **400** | 396 | 0 | 3 | 1 |
+| 305 | [Adam Shand](https://github.com/adamshand) <sub>&#64;adamshand</sub> | **398** | 353 | 6 | 0 | 12 |
+| 306 | [Paul Oliver](https://github.com/puzza007) <sub>&#64;puzza007</sub> | **398** | 257 | 125 | 1 | 0 |
+| 307 | [George Dewar](https://github.com/GeorgeDewar) <sub>&#64;GeorgeDewar</sub> | **397** | 387 | 1 | 0 | 1 |
+| 308 | [Shiva Prasad](https://github.com/shiv19) <sub>&#64;shiv19</sub> | **395** | 358 | 16 | 1 | 12 |
 | 309 | [Arie Joe](https://github.com/ariedotcodotnz) <sub>&#64;ariedotcodotnz</sub> | **392** | 344 | 20 | 0 | 2 |
 | 310 | [Matt Collecutt](https://github.com/mattcollie) <sub>&#64;mattcollie</sub> | **392** | 238 | 111 | 1 | 39 |
 | 311 | [Jeff Hanson](https://github.com/jeffreyhanson) <sub>&#64;jeffreyhanson</sub> | **390** | 322 | 37 | 2 | 25 |
@@ -1320,16 +1320,16 @@
 | 476 | [Michael Dilger](https://github.com/mikedilger) <sub>&#64;mikedilger</sub> | **171** | 161 | 1 | 0 | 5 |
 | 477 | [LambDev](https://github.com/lambdv) <sub>&#64;lambdv</sub> | **171** | 149 | 4 | 0 | 0 |
 | 478 | [Peter Son](https://github.com/sonpeterweb) <sub>&#64;sonpeterweb</sub> | **171** | 129 | 41 | 0 | 0 |
-| 479 | [George Pollard](https://github.com/Porges) <sub>&#64;Porges</sub> | **170** | 155 | 3 | 1 | 6 |
-| 480 | [ExecuteAutomation](https://github.com/executeautomation) <sub>&#64;executeautomation</sub> | **170** | 103 | 35 | 0 | 15 |
-| 481 | [Dominic Scheirlinck](https://github.com/dominics) <sub>&#64;dominics</sub> | **168** | 106 | 45 | 11 | 1 |
-| 482 | [CyberFlame](https://github.com/CyberFlameGO) <sub>&#64;CyberFlameGO</sub> | **167** | 62 | 8 | 2 | 3 |
-| 483 | [deku](https://github.com/wolfcutie-alt) <sub>&#64;wolfcutie-alt</sub> | **166** | 158 | 4 | 0 | 1 |
-| 484 | [Otis Sutton](https://github.com/chopfitzroy) <sub>&#64;chopfitzroy</sub> | **164** | 102 | 26 | 1 | 25 |
-| 485 | [Travis Holton](https://github.com/heytrav) <sub>&#64;heytrav</sub> | **163** | 108 | 50 | 0 | 3 |
-| 486 | [RHHEN122](https://github.com/rhhen122) <sub>&#64;rhhen122</sub> | **162** | 151 | 3 | 0 | 0 |
-| 487 | [Paulo Almeida](https://github.com/PauloMigAlmeida) <sub>&#64;PauloMigAlmeida</sub> | **161** | 160 | 0 | 0 | 0 |
-| 488 | [Hady Osman](https://github.com/hadynz) <sub>&#64;hadynz</sub> | **161** | 157 | 0 | 0 | 1 |
+| 479 | [ExecuteAutomation](https://github.com/executeautomation) <sub>&#64;executeautomation</sub> | **170** | 103 | 35 | 0 | 15 |
+| 480 | [Dominic Scheirlinck](https://github.com/dominics) <sub>&#64;dominics</sub> | **168** | 106 | 45 | 11 | 1 |
+| 481 | [CyberFlame](https://github.com/CyberFlameGO) <sub>&#64;CyberFlameGO</sub> | **167** | 62 | 8 | 2 | 3 |
+| 482 | [deku](https://github.com/wolfcutie-alt) <sub>&#64;wolfcutie-alt</sub> | **166** | 158 | 4 | 0 | 1 |
+| 483 | [Otis Sutton](https://github.com/chopfitzroy) <sub>&#64;chopfitzroy</sub> | **164** | 102 | 26 | 1 | 25 |
+| 484 | [Travis Holton](https://github.com/heytrav) <sub>&#64;heytrav</sub> | **163** | 108 | 50 | 0 | 3 |
+| 485 | [RHHEN122](https://github.com/rhhen122) <sub>&#64;rhhen122</sub> | **162** | 151 | 3 | 0 | 0 |
+| 486 | [Paulo Almeida](https://github.com/PauloMigAlmeida) <sub>&#64;PauloMigAlmeida</sub> | **161** | 160 | 0 | 0 | 0 |
+| 487 | [Hady Osman](https://github.com/hadynz) <sub>&#64;hadynz</sub> | **161** | 157 | 0 | 0 | 1 |
+| 488 | [George Pollard](https://github.com/Porges) <sub>&#64;Porges</sub> | **160** | 149 | 2 | 1 | 6 |
 | 489 | [Jed Laundry](https://github.com/jlaundry) <sub>&#64;jlaundry</sub> | **160** | 135 | 10 | 5 | 4 |
 | 490 | [MR-Spagetty](https://github.com/MR-Spagetty) <sub>&#64;MR-Spagetty</sub> | **160** | 121 | 5 | 0 | 29 |
 | 491 | [Matthew Yasul](https://github.com/myasul) <sub>&#64;myasul</sub> | **159** | 153 | 5 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,346 of 2,412 discovered developers (1,066 awaiting measurement).
+- **Measured:** 1,346 of 2,424 discovered developers (1,078 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

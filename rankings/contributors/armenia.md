@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Armen5570"><img src="https://avatars.githubusercontent.com/u/286051936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Armen5570"><b>Programmer</b></a><br><sub>&#64;Armen5570 · 37 followers</sub></td>
+<td><a href="https://github.com/Armen5570"><img src="https://avatars.githubusercontent.com/u/286051936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Armen5570"><b>Programmer</b></a><br><sub>&#64;Armen5570 · 41 followers</sub></td>
 <td align="right"><b>8,348</b></td>
 <td align="right">529</td>
 <td align="right">358</td>
@@ -1211,11 +1211,11 @@
 | 367 | [Daniil](https://github.com/sodiqit) <sub>&#64;sodiqit</sub> | **118** | 79 | 38 | 0 | 0 |
 | 368 | [Roman Saykin](https://github.com/Powertr1p) <sub>&#64;Powertr1p</sub> | **117** | 112 | 3 | 0 | 0 |
 | 369 | [Grigor Aleksanyan](https://github.com/grigdevelop) <sub>&#64;grigdevelop</sub> | **117** | 98 | 3 | 0 | 12 |
-| 370 | [Mikayel Dadayan](https://github.com/mikdadayan) <sub>&#64;mikdadayan</sub> | **116** | 96 | 18 | 0 | 0 |
-| 371 | [Ara Avetisyan](https://github.com/ara-avetisyan-git) <sub>&#64;ara-avetisyan-git</sub> | **115** | 101 | 0 | 0 | 0 |
-| 372 | [Dav Karamyan](https://github.com/naymaraq) <sub>&#64;naymaraq</sub> | **115** | 35 | 49 | 28 | 1 |
-| 373 | [Rafael Muradyan](https://github.com/rafaelmrdyn) <sub>&#64;rafaelmrdyn</sub> | **114** | 21 | 46 | 0 | 6 |
-| 374 | [Michael Balyan](https://github.com/MichaelBalyan) <sub>&#64;MichaelBalyan</sub> | **112** | 104 | 0 | 0 | 0 |
+| 370 | [Michael Balyan](https://github.com/MichaelBalyan) <sub>&#64;MichaelBalyan</sub> | **116** | 107 | 0 | 0 | 0 |
+| 371 | [Mikayel Dadayan](https://github.com/mikdadayan) <sub>&#64;mikdadayan</sub> | **116** | 96 | 18 | 0 | 0 |
+| 372 | [Ara Avetisyan](https://github.com/ara-avetisyan-git) <sub>&#64;ara-avetisyan-git</sub> | **115** | 101 | 0 | 0 | 0 |
+| 373 | [Dav Karamyan](https://github.com/naymaraq) <sub>&#64;naymaraq</sub> | **115** | 35 | 49 | 28 | 1 |
+| 374 | [Rafael Muradyan](https://github.com/rafaelmrdyn) <sub>&#64;rafaelmrdyn</sub> | **114** | 21 | 46 | 0 | 6 |
 | 375 | [Vahan Arubjanyan](https://github.com/Vahan04) <sub>&#64;Vahan04</sub> | **111** | 82 | 1 | 0 | 0 |
 | 376 | [oblogin](https://github.com/oblogin) <sub>&#64;oblogin</sub> | **110** | 99 | 0 | 0 | 0 |
 | 377 | [Vahan Galstyan](https://github.com/Vahan-23) <sub>&#64;Vahan-23</sub> | **109** | 102 | 0 | 0 | 0 |

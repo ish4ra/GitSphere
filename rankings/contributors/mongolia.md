@@ -323,6 +323,15 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/munkhdorj-m"><img src="https://avatars.githubusercontent.com/u/64317250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munkhdorj-m"><b>Munkhdorj Munkhbaatar</b></a><br><sub>&#64;munkhdorj-m · 1 followers</sub></td>
+<td align="right"><b>530</b></td>
+<td align="right">480</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/ItsKrovy"><img src="https://avatars.githubusercontent.com/u/184911530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ItsKrovy"><b>Nergui Adiyakhuu</b></a><br><sub>&#64;ItsKrovy · 0 followers</sub></td>
 <td align="right"><b>529</b></td>
 <td align="right">498</td>
@@ -331,7 +340,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/unenbat623"><img src="https://avatars.githubusercontent.com/u/145327688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unenbat623"><b>Unnbt</b></a><br><sub>&#64;unenbat623 · 8 followers</sub></td>
 <td align="right"><b>525</b></td>
 <td align="right">473</td>
@@ -340,7 +349,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/anhaa0219"><img src="https://avatars.githubusercontent.com/u/290763042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anhaa0219"><b>Ankhbayar Munkhbaatar</b></a><br><sub>&#64;anhaa0219 · 2 followers</sub></td>
 <td align="right"><b>522</b></td>
 <td align="right">385</td>
@@ -349,22 +358,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/ZERO1zx1"><img src="https://avatars.githubusercontent.com/u/196294269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZERO1zx1"><b>ZEROzx1</b></a><br><sub>&#64;ZERO1zx1 · 2 followers</sub></td>
 <td align="right"><b>521</b></td>
 <td align="right">457</td>
 <td align="right">44</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/munkhdorj-m"><img src="https://avatars.githubusercontent.com/u/64317250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munkhdorj-m"><b>Munkhdorj Munkhbaatar</b></a><br><sub>&#64;munkhdorj-m · 1 followers</sub></td>
-<td align="right"><b>518</b></td>
-<td align="right">469</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1705,7 +1705,7 @@
 | 6 | [Amartuvshin Surenjav](https://github.com/Amartuvshins0404) <sub>&#64;Amartuvshins0404</sub> | **57** | #11 |
 | 7 | [Dulguun](https://github.com/dullee) <sub>&#64;dullee</sub> | **54** | #19 |
 | 8 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **50** | #126 |
-| 9 | [Ankhbayar Munkhbaatar](https://github.com/anhaa0219) <sub>&#64;anhaa0219</sub> | **49** | #36 |
+| 9 | [Ankhbayar Munkhbaatar](https://github.com/anhaa0219) <sub>&#64;anhaa0219</sub> | **49** | #37 |
 | 10 | [Temuulen](https://github.com/Temka-tec) <sub>&#64;Temka-tec</sub> | **47** | #98 |
 
 </details>
@@ -1735,7 +1735,7 @@
 - **Measured:** 1,368 of 1,774 discovered developers (406 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 129 of 152 in round 1.
+- **Location discovery:** term 132 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

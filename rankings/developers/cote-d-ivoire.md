@@ -900,8 +900,8 @@
 | 258 | [YannCotan](https://github.com/YannCotan) <sub>&#64;YannCotan</sub> | **8** | 9 | <sub>Abidjan Côte d&#39;ivoire</sub> |
 | 259 | [4-4°2°pŗθđųc†įÖή®](https://github.com/Angy-Carte) <sub>&#64;Angy-Carte</sub> | **8** | 6 | <sub>Côte d&#39;Ivoire</sub> |
 | 260 | [Naïss Haïr SAID ALI](https://github.com/NaissHairOff) <sub>&#64;NaissHairOff</sub> | **8** | 4 | <sub>Côte d&#39;Ivoire</sub> |
-| 261 | [ISSOUF FOFANA](https://github.com/issouf-fofana) <sub>&#64;issouf-fofana</sub> | **7** | 65 | <sub>abidjan</sub> |
-| 262 | [Ismaël Koné](https://github.com/iskode) <sub>&#64;iskode</sub> | **7** | 64 | <sub>Yamoussoukro, Côte d&#39;Ivoire</sub> |
+| 261 | [Ismaël Koné](https://github.com/iskode) <sub>&#64;iskode</sub> | **7** | 65 | <sub>Yamoussoukro, Côte d&#39;Ivoire</sub> |
+| 262 | [ISSOUF FOFANA](https://github.com/issouf-fofana) <sub>&#64;issouf-fofana</sub> | **7** | 65 | <sub>abidjan</sub> |
 | 263 | [CEDRIC EMMANUEL GBELE](https://github.com/gbelecedric) <sub>&#64;gbelecedric</sub> | **7** | 62 | <sub>Abidjan , Côte D&#39;Ivoire</sub> |
 | 264 | [Koumaré Abdoulaye](https://github.com/abd-koumare) <sub>&#64;abd-koumare</sub> | **7** | 52 | <sub>Côte D&#39;Ivoire</sub> |
 | 265 | [Coulromaric](https://github.com/smartromaric) <sub>&#64;smartromaric</sub> | **7** | 48 | <sub>Abidjan</sub> |

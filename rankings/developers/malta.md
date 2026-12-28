@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/terranc"><img src="https://avatars.githubusercontent.com/u/224353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terranc"><b>Terran</b></a><br><sub>&#64;terranc</sub></td>
-<td align="right"><b>59</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">197</td>
 <td><sub>Malta</sub></td>
 </tr>

@@ -503,15 +503,6 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/mardous"><img src="https://avatars.githubusercontent.com/u/37917778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mardous"><b>Christian</b></a><br><sub>&#64;mardous · 172 followers</sub></td>
-<td align="right"><b>942</b></td>
-<td align="right">894</td>
-<td align="right">29</td>
-<td align="right">10</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/abelserradev"><img src="https://avatars.githubusercontent.com/u/67439753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abelserradev"><b>Abel Serra</b></a><br><sub>&#64;abelserradev · 13 followers</sub></td>
 <td align="right"><b>916</b></td>
 <td align="right">535</td>
@@ -520,13 +511,22 @@
 <td align="right">36</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/rgomezs2000"><img src="https://avatars.githubusercontent.com/u/22135190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rgomezs2000"><b>Roger Alejandro Gomez Sanabria</b></a><br><sub>&#64;rgomezs2000 · 0 followers</sub></td>
 <td align="right"><b>871</b></td>
 <td align="right">714</td>
 <td align="right">134</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/mardous"><img src="https://avatars.githubusercontent.com/u/37917778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mardous"><b>Christian</b></a><br><sub>&#64;mardous · 172 followers</sub></td>
+<td align="right"><b>867</b></td>
+<td align="right">824</td>
+<td align="right">24</td>
+<td align="right">11</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">57</td>

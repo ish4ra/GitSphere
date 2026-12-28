@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/dottyboy"><img src="https://avatars.githubusercontent.com/u/15633926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottyboy"><b>Dottyboy</b></a><br><sub>&#64;dottyboy</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">33</td>
 <td><sub>Croatia</sub></td>
 </tr>

@@ -9,9 +9,9 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,439** developers ranked
+**250** countries and territories · **168,440** developers ranked
 
-<sub>🟢 162 published · 🟡 88 provisional</sub>
+<sub>🟢 163 published · 🟡 87 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -47,7 +47,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🌍 Africa
 
-<sub>59 countries and territories · 59 with results · 🟢 43 published · 🟡 16 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>59 countries and territories · 59 with results · 🟢 44 published · 🟡 15 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -59,7 +59,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 6 | 🇪🇹 [Ethiopia](./ethiopia.md) | 🟡 1,000 | 47k | <sub>&#64;Ambesawi · 3.6k</sub> |
 | 7 | 🇹🇳 [Tunisia](./tunisia.md) | 🟡 1,000 | 44k | <sub>&#64;chahe-dridi · 3.6k</sub> |
 | 8 | 🇩🇿 [Algeria](./algeria.md) | 🟡 1,000 | 43k | <sub>&#64;bencheayoub · 2.3k</sub> |
-| 9 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 1,000 | 27k | <sub>&#64;Edouard144 · 1.9k</sub> |
+| 9 | 🇷🇼 [Rwanda](./rwanda.md) | 🟢 1,000 | 27k | <sub>&#64;Edouard144 · 1.9k</sub> |
 | 10 | 🇬🇭 [Ghana](./ghana.md) | 🟡 1,000 | 25k | <sub>&#64;ortonb110 · 1.6k</sub> |
 | 11 | 🇹🇿 [Tanzania](./tanzania.md) | 🟡 1,000 | 21k | <sub>&#64;dexflare · 2.5k</sub> |
 | 12 | 🇺🇬 [Uganda](./uganda.md) | 🟡 1,000 | 20k | <sub>&#64;Arison99 · 1.8k</sub> |
@@ -92,7 +92,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 39 | 🇲🇱 [Mali](./mali.md) | 🟢 777 | 2.0k | <sub>&#64;ibrahimkelly · 203</sub> |
 | 40 | 🇱🇷 [Liberia](./liberia.md) | 🟢 893 | 1.9k | <sub>&#64;mdsomah · 298</sub> |
 | 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 530 | 1.8k | <sub>&#64;SouleymaneSy7 · 468</sub> |
-| 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 459 | 1.6k | <sub>&#64;pquentin · 192</sub> |
+| 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 460 | 1.6k | <sub>&#64;pquentin · 192</sub> |
 | 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 362 | 1.4k | <sub>&#64;yvan-ngoahitsi · 125</sub> |
 | 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 567 | 1.4k | <sub>&#64;KamoheloKoali · 255</sub> |
 | 45 | 🇬🇲 [Gambia](./gambia.md) | 🟢 442 | 1.1k | <sub>&#64;tamsirdev · 89</sub> |
@@ -274,7 +274,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 38 | 🇦🇮 [Anguilla](./anguilla.md) | 🟢 25 | 32 | <sub>&#64;KleinKodes · 11</sub> |
 | 39 | 🇸🇽 [Sint Maarten](./sint-maarten.md) | 🟢 28 | 16 | <sub>&#64;SxMAbel · 9</sub> |
 | 40 | 🇧🇱 [St. Barthélemy](./st-barthelemy.md) | 🟢 15 | 9 | <sub>&#64;cadiou · 7</sub> |
-| 41 | 🇵🇲 [St. Pierre &amp; Miquelon](./st-pierre-miquelon.md) | 🟢 25 | — | <sub>&#64;netviolet · 0</sub> |
+| 41 | 🇵🇲 [St. Pierre &amp; Miquelon](./st-pierre-miquelon.md) | 🟢 25 | 1 | <sub>&#64;Paul-BDT · 1</sub> |
 
 ### 🌎 South America
 

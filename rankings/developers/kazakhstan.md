@@ -843,11 +843,11 @@
 | 209 | [Stanislav Gumeniuk](https://github.com/gumeniukcom) <sub>&#64;gumeniukcom</sub> | **40** | 80 | <sub>Astana, Kazakhstan</sub> |
 | 210 | [Alexander Nefedov](https://github.com/montreal91) <sub>&#64;montreal91</sub> | **40** | 53 | <sub>Astana, Kazakhstan</sub> |
 | 211 | [Viktor Suprun](https://github.com/POPSuL) <sub>&#64;POPSuL</sub> | **40** | 52 | <sub>Aktau, Kazakhstan</sub> |
-| 212 | [Shakhizat Nurgaliyev](https://github.com/shahizat) <sub>&#64;shahizat</sub> | **40** | 33 | <sub>Kazakhstan</sub> |
-| 213 | [Zharaskhan Aman](https://github.com/Zharaskhan) <sub>&#64;Zharaskhan</sub> | **40** | 13 | <sub>Almaty, Kazakhstan</sub> |
-| 214 | [Jeka](https://github.com/Jazeero) <sub>&#64;Jazeero</sub> | **40** | 5 | <sub>Kazakhstan</sub> |
-| 215 | [Sultan Arziyev](https://github.com/sultan99) <sub>&#64;sultan99</sub> | **40** | 0 | <sub>Almaty</sub> |
-| 216 | [Владислав Сухов](https://github.com/Vladislav4KZ) <sub>&#64;Vladislav4KZ</sub> | **39** | 44 | <sub>Казахстан</sub> |
+| 212 | [Zharaskhan Aman](https://github.com/Zharaskhan) <sub>&#64;Zharaskhan</sub> | **40** | 13 | <sub>Almaty, Kazakhstan</sub> |
+| 213 | [Jeka](https://github.com/Jazeero) <sub>&#64;Jazeero</sub> | **40** | 5 | <sub>Kazakhstan</sub> |
+| 214 | [Sultan Arziyev](https://github.com/sultan99) <sub>&#64;sultan99</sub> | **40** | 0 | <sub>Almaty</sub> |
+| 215 | [Владислав Сухов](https://github.com/Vladislav4KZ) <sub>&#64;Vladislav4KZ</sub> | **39** | 44 | <sub>Казахстан</sub> |
+| 216 | [Shakhizat Nurgaliyev](https://github.com/shahizat) <sub>&#64;shahizat</sub> | **39** | 33 | <sub>Kazakhstan</sub> |
 | 217 | [Akbota Kurmangazhyyeva](https://github.com/akbota-kurmangazhyyeva) <sub>&#64;akbota-kurmangazhyyeva</sub> | **39** | 26 | <sub>Astana, Kazakhstan</sub> |
 | 218 | [demilloncenc](https://github.com/demilloncenc) <sub>&#64;demilloncenc</sub> | **39** | 17 | <sub>Kazakhstan</sub> |
 | 219 | [Denis Kalinochkin](https://github.com/kalinochkind) <sub>&#64;kalinochkind</sub> | **39** | 12 | <sub>Almaty, Kazakhstan</sub> |

@@ -234,8 +234,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/lucifron28"><img src="https://avatars.githubusercontent.com/u/151751739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucifron28"><b>Ron Vincent Cada</b></a><br><sub>&#64;lucifron28 · 378 followers</sub></td>
-<td align="right"><b>5,551</b></td>
-<td align="right">4,945</td>
+<td align="right"><b>5,523</b></td>
+<td align="right">4,917</td>
 <td align="right">558</td>
 <td align="right">20</td>
 <td align="right">0</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Aicyraa"><img src="https://avatars.githubusercontent.com/u/182109647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aicyraa"><b>Jee Daguman</b></a><br><sub>&#64;Aicyraa · 134 followers</sub></td>
+<td><a href="https://github.com/Aicyraa"><img src="https://avatars.githubusercontent.com/u/182109647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aicyraa"><b>Jee Daguman</b></a><br><sub>&#64;Aicyraa · 133 followers</sub></td>
 <td align="right"><b>2,582</b></td>
 <td align="right">2,389</td>
 <td align="right">53</td>
@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/tyron12233"><img src="https://avatars.githubusercontent.com/u/74818961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyron12233"><b>tyron</b></a><br><sub>&#64;tyron12233 · 608 followers</sub></td>
+<td><a href="https://github.com/tyron12233"><img src="https://avatars.githubusercontent.com/u/74818961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyron12233"><b>tyron</b></a><br><sub>&#64;tyron12233 · 610 followers</sub></td>
 <td align="right"><b>2,451</b></td>
 <td align="right">2,424</td>
 <td align="right">10</td>
@@ -900,10 +900,10 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/carlocab"><img src="https://avatars.githubusercontent.com/u/30379873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlocab"><b>Carlo Cabrera</b></a><br><sub>&#64;carlocab · 237 followers</sub></td>
-<td align="right"><b>1,683</b></td>
-<td align="right">375</td>
-<td align="right">58</td>
-<td align="right">1,238</td>
+<td align="right"><b>1,679</b></td>
+<td align="right">366</td>
+<td align="right">56</td>
+<td align="right">1,243</td>
 <td align="right">3</td>
 </tr>
 <tr>
@@ -1013,12 +1013,12 @@
 | 177 | [Sherwin](https://github.com/owenlim225) <sub>&#64;owenlim225</sub> | **860** | 681 | 71 | 1 | 69 |
 | 178 | [Jariel Balberona](https://github.com/jarielbalberona) <sub>&#64;jarielbalberona</sub> | **859** | 841 | 12 | 1 | 0 |
 | 179 | [Rasty Espartero](https://github.com/RastyFullStaxx) <sub>&#64;RastyFullStaxx</sub> | **852** | 834 | 1 | 0 | 1 |
-| 180 | [Andrew Loable](https://github.com/andrewloable) <sub>&#64;andrewloable</sub> | **845** | 798 | 25 | 0 | 0 |
-| 181 | [Harukiro](https://github.com/itsmeharuki) <sub>&#64;itsmeharuki</sub> | **834** | 805 | 7 | 0 | 1 |
-| 182 | [Johan Thorén](https://github.com/johanthoren) <sub>&#64;johanthoren</sub> | **822** | 474 | 126 | 0 | 211 |
-| 183 | [Boctulus](https://github.com/boctulus) <sub>&#64;boctulus</sub> | **821** | 801 | 3 | 0 | 0 |
-| 184 | [Mizu](https://github.com/Mizumo-prjkt) <sub>&#64;Mizumo-prjkt</sub> | **818** | 785 | 7 | 0 | 9 |
-| 185 | [Mark Joseph Potot](https://github.com/Mark20042) <sub>&#64;Mark20042</sub> | **816** | 715 | 26 | 1 | 0 |
+| 180 | [Mark Joseph Potot](https://github.com/Mark20042) <sub>&#64;Mark20042</sub> | **851** | 749 | 28 | 1 | 0 |
+| 181 | [Andrew Loable](https://github.com/andrewloable) <sub>&#64;andrewloable</sub> | **845** | 798 | 25 | 0 | 0 |
+| 182 | [Harukiro](https://github.com/itsmeharuki) <sub>&#64;itsmeharuki</sub> | **834** | 805 | 7 | 0 | 1 |
+| 183 | [Johan Thorén](https://github.com/johanthoren) <sub>&#64;johanthoren</sub> | **822** | 474 | 126 | 0 | 211 |
+| 184 | [Boctulus](https://github.com/boctulus) <sub>&#64;boctulus</sub> | **821** | 801 | 3 | 0 | 0 |
+| 185 | [Mizu](https://github.com/Mizumo-prjkt) <sub>&#64;Mizumo-prjkt</sub> | **818** | 785 | 7 | 0 | 9 |
 | 186 | [jayemscript](https://github.com/jayemscript) <sub>&#64;jayemscript</sub> | **815** | 728 | 29 | 0 | 4 |
 | 187 | [Mark Bello](https://github.com/m4rkbello) <sub>&#64;m4rkbello</sub> | **812** | 788 | 0 | 0 | 0 |
 | 188 | [Samson D. Recluta Jr.](https://github.com/ssr0016) <sub>&#64;ssr0016</sub> | **811** | 758 | 8 | 0 | 1 |
@@ -1110,7 +1110,7 @@
 | 266 | [Koleen BP](https://github.com/KBPsystem777) <sub>&#64;KBPsystem777</sub> | **550** | 526 | 8 | 2 | 0 |
 | 267 | [Mhel Angelo](https://github.com/5kydriven) <sub>&#64;5kydriven</sub> | **546** | 484 | 46 | 0 | 3 |
 | 268 | [janleeisapanda](https://github.com/engrpanda) <sub>&#64;engrpanda</sub> | **543** | 532 | 0 | 0 | 0 |
-| 269 | [Jeffrey Carandang](https://github.com/phpbits) <sub>&#64;phpbits</sub> | **538** | 388 | 124 | 24 | 0 |
+| 269 | [Jeffrey Carandang](https://github.com/phpbits) <sub>&#64;phpbits</sub> | **541** | 389 | 126 | 24 | 0 |
 | 270 | [Marc Austin](https://github.com/MarcAusss) <sub>&#64;MarcAusss</sub> | **537** | 503 | 8 | 0 | 0 |
 | 271 | [Adriel Magalona](https://github.com/adr1el-m) <sub>&#64;adr1el-m</sub> | **535** | 508 | 3 | 0 | 1 |
 | 272 | [Jansen Cruz](https://github.com/jansencruz23) <sub>&#64;jansencruz23</sub> | **533** | 514 | 5 | 0 | 3 |
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [John Aerial J. Azcune](https://github.com/STICKnoLOGIC) <sub>&#64;STICKnoLOGIC</sub> | **3,724** | #21 |
-| 🥈 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **1,238** | #98 |
+| 🥈 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **1,243** | #98 |
 | 🥉 | [Chael Gutierrez](https://github.com/michaeljymsgutierrez) <sub>&#64;michaeljymsgutierrez</sub> | **597** | #95 |
 | 4 | [Alexis H. Munsayac](https://github.com/lxsmnsyc) <sub>&#64;lxsmnsyc</sub> | **484** | #4 |
 | 5 | [Jhon Keneth Namias](https://github.com/PP-Namias) <sub>&#64;PP-Namias</sub> | **246** | #33 |

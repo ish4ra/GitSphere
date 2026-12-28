@@ -1158,7 +1158,7 @@
 | 508 | [Lin, Yong Xiang](https://github.com/r888800009) <sub>&#64;r888800009</sub> | **134** | 154 | <sub>Taiwan</sub> |
 | 509 | [Naetw](https://github.com/Naetw) <sub>&#64;Naetw</sub> | **134** | 24 | <sub>Hsinchu/Taiwan</sub> |
 | 510 | [DottedSign (eSignature)](https://github.com/DottedSign) <sub>&#64;DottedSign</sub> | **134** | 0 | <sub>Taiwan</sub> |
-| 511 | [Davy](https://github.com/davy-tw) <sub>&#64;davy-tw</sub> | **133** | 158 | <sub>Taiwan, Taipei</sub> |
+| 511 | [Davy](https://github.com/davy-tw) <sub>&#64;davy-tw</sub> | **133** | 159 | <sub>Taiwan, Taipei</sub> |
 | 512 | [Bruce Chen](https://github.com/kkbruce) <sub>&#64;kkbruce</sub> | **133** | 105 | <sub>Taiwan</sub> |
 | 513 | [Mon](https://github.com/mon-jai) <sub>&#64;mon-jai</sub> | **133** | 61 | <sub>Taiwan</sub> |
 | 514 | [Lee](https://github.com/jessy1092) <sub>&#64;jessy1092</sub> | **132** | 112 | <sub>Taipei, Taiwan</sub> |

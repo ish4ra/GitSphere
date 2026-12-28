@@ -5,7 +5,7 @@
 "country": {"code":"TO","name":"Tonga","slug":"tonga"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":115,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":3,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":115,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":29,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjg1MDkzNjg=","login":"Cartus","name":"Zhijiang","url":"https://github.com/Cartus","avatarUrl":"https://avatars.githubusercontent.com/u/8509368?s=80&v=4","followers":131,"publicRepos":8,"location":"Tonga","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjcxNTU0Nw==","login":"heberholanda","name":"Heber Holanda","url":"https://github.com/heberholanda","avatarUrl":"https://avatars.githubusercontent.com/u/715547?s=80&v=4","followers":20,"publicRepos":41,"location":"EUA","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
@@ -123,8 +123,8 @@
   {"rank":114,"id":"U_kgDOEvmyug","login":"vibearticles","name":"VibeArticles","url":"https://github.com/vibearticles","avatarUrl":"https://avatars.githubusercontent.com/u/318354106?s=80&v=4","followers":0,"publicRepos":0,"location":"EUA","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":115,"id":"U_kgDOEbqE0Q","login":"viki617","name":"Viki","url":"https://github.com/viki617","avatarUrl":"https://avatars.githubusercontent.com/u/297436369?s=80&v=4","followers":0,"publicRepos":0,"location":"Tonga","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "cf0e0c8e0b2b5564",
-"updatedAt": "2026-12-28T19:56:19.193Z",
+"contentHash": "34821e3ddc90dd5c",
+"updatedAt": "2026-12-28T22:09:18.584Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-28T19:56:19.193Z"
+"generatedAt": "2026-12-28T22:09:18.584Z"
 }

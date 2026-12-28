@@ -845,15 +845,6 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/bastien-winant"><img src="https://avatars.githubusercontent.com/u/218741453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastien-winant"><b>Bastien Winant</b></a><br><sub>&#64;bastien-winant · 0 followers</sub></td>
-<td align="right"><b>681</b></td>
-<td align="right">648</td>
-<td align="right">22</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/Vaibhavkkm"><img src="https://avatars.githubusercontent.com/u/66873251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vaibhavkkm"><b>Vaibhav Mangroliya</b></a><br><sub>&#64;Vaibhavkkm · 18 followers</sub></td>
 <td align="right"><b>681</b></td>
 <td align="right">512</td>
@@ -862,13 +853,22 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/SignedAdam"><img src="https://avatars.githubusercontent.com/u/6258311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SignedAdam"><b>adam</b></a><br><sub>&#64;SignedAdam · 17 followers</sub></td>
 <td align="right"><b>679</b></td>
 <td align="right">646</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/bastien-winant"><img src="https://avatars.githubusercontent.com/u/218741453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastien-winant"><b>Bastien Winant</b></a><br><sub>&#64;bastien-winant · 0 followers</sub></td>
+<td align="right"><b>671</b></td>
+<td align="right">638</td>
+<td align="right">22</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">95</td>

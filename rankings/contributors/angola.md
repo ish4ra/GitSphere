@@ -315,8 +315,8 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Wolf-Quiteque"><img src="https://avatars.githubusercontent.com/u/33323596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wolf-Quiteque"><b>Marcio Ragy Daveiga Quiteque</b></a><br><sub>&#64;Wolf-Quiteque · 4 followers</sub></td>
-<td align="right"><b>680</b></td>
-<td align="right">597</td>
+<td align="right"><b>667</b></td>
+<td align="right">587</td>
 <td align="right">41</td>
 <td align="right">0</td>
 <td align="right">0</td>

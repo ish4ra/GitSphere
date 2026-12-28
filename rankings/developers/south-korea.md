@@ -733,8 +733,8 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Insung Choi](https://github.com/choiis) <sub>&#64;choiis</sub> | **653** | 18 | <sub>South Korea</sub> |
-| 102 | [HyunWoo Lee (Nunu Lee)](https://github.com/l2hyunwoo) <sub>&#64;l2hyunwoo</sub> | **639** | 263 | <sub>Seoul</sub> |
-| 103 | [hkjang](https://github.com/hkjang) <sub>&#64;hkjang</sub> | **638** | 253 | <sub>Seoul, South Korea</sub> |
+| 102 | [HyunWoo Lee (Nunu Lee)](https://github.com/l2hyunwoo) <sub>&#64;l2hyunwoo</sub> | **640** | 265 | <sub>Seoul</sub> |
+| 103 | [hkjang](https://github.com/hkjang) <sub>&#64;hkjang</sub> | **637** | 253 | <sub>Seoul, South Korea</sub> |
 | 104 | [Minjoon Seo](https://github.com/seominjoon) <sub>&#64;seominjoon</sub> | **632** | 30 | <sub>Seoul, Republic of Korea</sub> |
 | 105 | [Sung Jeon](https://github.com/BasixKOR) <sub>&#64;BasixKOR</sub> | **624** | 313 | <sub>Seoul, Republic of Korea</sub> |
 | 106 | [Woohyeon](https://github.com/rohjs) <sub>&#64;rohjs</sub> | **622** | 55 | <sub>Seoul, Korea</sub> |

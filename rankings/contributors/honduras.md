@@ -540,8 +540,8 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/Asterki"><img src="https://avatars.githubusercontent.com/u/69395859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asterki"><b>Fernando Rivera</b></a><br><sub>&#64;Asterki · 56 followers</sub></td>
-<td align="right"><b>511</b></td>
-<td align="right">475</td>
+<td align="right"><b>519</b></td>
+<td align="right">483</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">16</td>

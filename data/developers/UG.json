@@ -5,7 +5,7 @@
 "country": {"code":"UG","name":"Uganda","slug":"uganda"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":1841,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":169,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":1843,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":31,"terms":169,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCTi7JA","login":"Arison99","name":"B. Arison","url":"https://github.com/Arison99","avatarUrl":"https://avatars.githubusercontent.com/u/154712868?s=80&v=4","followers":1778,"publicRepos":72,"location":"Kampala","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"U_kgDOB7x-IA","login":"uthumany","name":"Uthuman Moody","url":"https://github.com/uthumany","avatarUrl":"https://avatars.githubusercontent.com/u/129793568?s=80&v=4","followers":1051,"publicRepos":157,"location":"uthuman 7H6P+H8, Kampala","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBfbisg","login":"Asiimwe-Mark","name":"Asiimwe Mark","url":"https://github.com/Asiimwe-Mark","avatarUrl":"https://avatars.githubusercontent.com/u/100065970?s=80&v=4","followers":8,"publicRepos":54,"location":"Kampala , Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
   {"rank":1000,"id":"MDQ6VXNlcjI1Nzg1ODcy","login":"xtianmpimbaza","name":"Eng Christian","url":"https://github.com/xtianmpimbaza","avatarUrl":"https://avatars.githubusercontent.com/u/25785872?s=80&v=4","followers":8,"publicRepos":54,"location":"Kampala Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "d8db5828f4f85a0d",
-"updatedAt": "2026-12-28T21:25:22.424Z",
+"contentHash": "bfc5a8eda9db7fb4",
+"updatedAt": "2026-12-28T22:09:18.584Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T21:25:22.424Z"
+"generatedAt": "2026-12-28T22:09:18.584Z"
 }

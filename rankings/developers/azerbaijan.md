@@ -817,10 +817,10 @@
 | 183 | [hamed danesh](https://github.com/hameddanesh) <sub>&#64;hameddanesh</sub> | **59** | 3 | <sub>azerbaijan, tabriz</sub> |
 | 184 | [Huseyn Huseynzade](https://github.com/huseynhk) <sub>&#64;huseynhk</sub> | **58** | 72 | <sub>Baku</sub> |
 | 185 | [Murad Rustamzade](https://github.com/muradddd) <sub>&#64;muradddd</sub> | **58** | 20 | <sub>Baku, Azerbaijan</sub> |
-| 186 | [Rafael Salimov](https://github.com/thesaintraphael) <sub>&#64;thesaintraphael</sub> | **57** | 83 | <sub>Baku, Azerbaijan</sub> |
-| 187 | [Tural Novruzov](https://github.com/tural777) <sub>&#64;tural777</sub> | **57** | 38 | <sub>Baku Azerbaijan</sub> |
-| 188 | [Rail Jannatov](https://github.com/RailJannatov) <sub>&#64;RailJannatov</sub> | **57** | 27 | <sub>Baku</sub> |
-| 189 | [Rasul Osmanbayli](https://github.com/RasulOs) <sub>&#64;RasulOs</sub> | **57** | 15 | <sub>Baku</sub> |
+| 186 | [Rasul Osmanbayli](https://github.com/RasulOs) <sub>&#64;RasulOs</sub> | **58** | 15 | <sub>Baku</sub> |
+| 187 | [Rafael Salimov](https://github.com/thesaintraphael) <sub>&#64;thesaintraphael</sub> | **57** | 83 | <sub>Baku, Azerbaijan</sub> |
+| 188 | [Tural Novruzov](https://github.com/tural777) <sub>&#64;tural777</sub> | **57** | 38 | <sub>Baku Azerbaijan</sub> |
+| 189 | [Rail Jannatov](https://github.com/RailJannatov) <sub>&#64;RailJannatov</sub> | **57** | 27 | <sub>Baku</sub> |
 | 190 | [Telman H.](https://github.com/telmanhaji) <sub>&#64;telmanhaji</sub> | **57** | 12 | <sub>Baku, Azerbaijan</sub> |
 | 191 | [Javid Aliyev](https://github.com/cavid-aliyev) <sub>&#64;cavid-aliyev</sub> | **56** | 46 | <sub>Baku Azerbaijan</sub> |
 | 192 | [Jahana Sultan](https://github.com/JahanaSultan) <sub>&#64;JahanaSultan</sub> | **55** | 59 | <sub>Baku, Azerbaijan</sub> |

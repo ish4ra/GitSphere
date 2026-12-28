@@ -668,24 +668,24 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/lsaldanach"><img src="https://avatars.githubusercontent.com/u/282051213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lsaldanach"><b>Leonardo Saldaña</b></a><br><sub>&#64;lsaldanach</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">5</td>
-<td><sub>Lima, Peru</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/collectivecloudperu"><img src="https://avatars.githubusercontent.com/u/11830789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/collectivecloudperu"><b>Nube Colectiva</b></a><br><sub>&#64;collectivecloudperu</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">299</td>
 <td><sub>Lima - Perú</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/santiagourdaneta"><img src="https://avatars.githubusercontent.com/u/11304918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santiagourdaneta"><b>Santiago Urdaneta</b></a><br><sub>&#64;santiagourdaneta</sub></td>
 <td align="right"><b>136</b></td>
-<td align="right">209</td>
+<td align="right">210</td>
 <td><sub>Peru</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/lsaldanach"><img src="https://avatars.githubusercontent.com/u/282051213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lsaldanach"><b>Leonardo Saldaña</b></a><br><sub>&#64;lsaldanach</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">5</td>
+<td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,250 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 0 of 118 in round 1.
+- **Location discovery:** term 2 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

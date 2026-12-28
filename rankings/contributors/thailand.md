@@ -836,6 +836,15 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/mightyiam"><img src="https://avatars.githubusercontent.com/u/635591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mightyiam"><b>Shahar &quot;Dawn&quot; Or</b></a><br><sub>&#64;mightyiam · 446 followers</sub></td>
+<td align="right"><b>1,605</b></td>
+<td align="right">1,288</td>
+<td align="right">111</td>
+<td align="right">80</td>
+<td align="right">93</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/LoneExile"><img src="https://avatars.githubusercontent.com/u/82561297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LoneExile"><b>Apinant.u</b></a><br><sub>&#64;LoneExile · 24 followers</sub></td>
 <td align="right"><b>1,603</b></td>
 <td align="right">1,412</td>
@@ -844,7 +853,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Ratimon"><img src="https://avatars.githubusercontent.com/u/22450628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ratimon"><b>rati.eth</b></a><br><sub>&#64;Ratimon · 73 followers</sub></td>
 <td align="right"><b>1,602</b></td>
 <td align="right">1,585</td>
@@ -853,22 +862,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/prawee"><img src="https://avatars.githubusercontent.com/u/3203937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prawee"><b>Prawee Wongsa</b></a><br><sub>&#64;prawee · 153 followers</sub></td>
 <td align="right"><b>1,591</b></td>
 <td align="right">1,214</td>
 <td align="right">330</td>
 <td align="right">0</td>
 <td align="right">6</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/mightyiam"><img src="https://avatars.githubusercontent.com/u/635591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mightyiam"><b>Shahar &quot;Dawn&quot; Or</b></a><br><sub>&#64;mightyiam · 446 followers</sub></td>
-<td align="right"><b>1,558</b></td>
-<td align="right">1,246</td>
-<td align="right">112</td>
-<td align="right">74</td>
-<td align="right">91</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1831,16 +1831,16 @@
 | 971 | [Issaret Prachitmutita](https://github.com/Ima8) <sub>&#64;Ima8</sub> | **19** | 11 | 3 | 0 | 0 |
 | 972 | [KaladinB4](https://github.com/KaladinB4) <sub>&#64;KaladinB4</sub> | **19** | 10 | 0 | 0 | 0 |
 | 973 | [Kiattisak Chantharamaneechote](https://github.com/nutkiattisak) <sub>&#64;nutkiattisak</sub> | **19** | 9 | 4 | 0 | 0 |
-| 974 | [Khaled](https://github.com/77daa97f222972fd10ec816c2e406fc7) <sub>&#64;77daa97f222972fd10ec816c2e406fc7</sub> | **19** | 3 | 0 | 0 | 1 |
-| 975 | [Teerut Srithongdee](https://github.com/Teerut26) <sub>&#64;Teerut26</sub> | **18** | 17 | 0 | 0 | 0 |
-| 976 | [Sila Pakdeewong](https://github.com/misterfocusth) <sub>&#64;misterfocusth</sub> | **18** | 15 | 0 | 0 | 0 |
-| 977 | [Jakkrit Junrat](https://github.com/NickyBall) <sub>&#64;NickyBall</sub> | **18** | 14 | 0 | 0 | 0 |
-| 978 | [n0nz](https://github.com/n0nz) <sub>&#64;n0nz</sub> | **18** | 13 | 0 | 0 | 0 |
-| 979 | [Khris Bharmmano](https://github.com/khris-xp) <sub>&#64;khris-xp</sub> | **18** | 11 | 6 | 0 | 0 |
-| 980 | [Jasda Singhapooti](https://github.com/JASDA0000) <sub>&#64;JASDA0000</sub> | **18** | 11 | 6 | 0 | 0 |
-| 981 | [trong](https://github.com/kitravee) <sub>&#64;kitravee</sub> | **18** | 8 | 5 | 0 | 0 |
-| 982 | [Wiput Pootong](https://github.com/wiput1999) <sub>&#64;wiput1999</sub> | **18** | 6 | 0 | 0 | 10 |
-| 983 | [Ches Martin](https://github.com/ches) <sub>&#64;ches</sub> | **18** | 4 | 4 | 2 | 5 |
+| 974 | [Teerut Srithongdee](https://github.com/Teerut26) <sub>&#64;Teerut26</sub> | **18** | 17 | 0 | 0 | 0 |
+| 975 | [Sila Pakdeewong](https://github.com/misterfocusth) <sub>&#64;misterfocusth</sub> | **18** | 15 | 0 | 0 | 0 |
+| 976 | [Jakkrit Junrat](https://github.com/NickyBall) <sub>&#64;NickyBall</sub> | **18** | 14 | 0 | 0 | 0 |
+| 977 | [n0nz](https://github.com/n0nz) <sub>&#64;n0nz</sub> | **18** | 13 | 0 | 0 | 0 |
+| 978 | [Khris Bharmmano](https://github.com/khris-xp) <sub>&#64;khris-xp</sub> | **18** | 11 | 6 | 0 | 0 |
+| 979 | [Jasda Singhapooti](https://github.com/JASDA0000) <sub>&#64;JASDA0000</sub> | **18** | 11 | 6 | 0 | 0 |
+| 980 | [trong](https://github.com/kitravee) <sub>&#64;kitravee</sub> | **18** | 8 | 5 | 0 | 0 |
+| 981 | [Wiput Pootong](https://github.com/wiput1999) <sub>&#64;wiput1999</sub> | **18** | 6 | 0 | 0 | 10 |
+| 982 | [Ches Martin](https://github.com/ches) <sub>&#64;ches</sub> | **18** | 4 | 4 | 2 | 5 |
+| 983 | [Khaled](https://github.com/77daa97f222972fd10ec816c2e406fc7) <sub>&#64;77daa97f222972fd10ec816c2e406fc7</sub> | **18** | 3 | 0 | 0 | 0 |
 | 984 | [Yassine Belmamoun](https://github.com/yassinebelmamoun) <sub>&#64;yassinebelmamoun</sub> | **17** | 17 | 0 | 0 | 0 |
 | 985 | [nontapat](https://github.com/addicola) <sub>&#64;addicola</sub> | **17** | 15 | 1 | 0 | 0 |
 | 986 | [Artem Zubkov](https://github.com/artzub) <sub>&#64;artzub</sub> | **17** | 12 | 2 | 0 | 2 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,335 of 2,452 discovered developers (1,117 awaiting measurement).
+- **Measured:** 1,335 of 2,462 discovered developers (1,127 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

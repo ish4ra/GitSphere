@@ -39,8 +39,8 @@
   {"rank":30,"id":"MDQ6VXNlcjk5MTA0Ng==","login":"JonathanSalwan","name":"Jonathan Salwan","url":"https://github.com/JonathanSalwan","avatarUrl":"https://avatars.githubusercontent.com/u/991046?s=80&v=4","followers":3105,"publicRepos":14,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":31,"id":"MDQ6VXNlcjIxNjA4OQ==","login":"AliSoftware","name":"Olivier Halligon","url":"https://github.com/AliSoftware","avatarUrl":"https://avatars.githubusercontent.com/u/216089?s=80&v=4","followers":3091,"publicRepos":89,"location":"Rennes, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":32,"id":"MDQ6VXNlcjEwNDEyOTI=","login":"LaurentMazare","name":"Laurent Mazare","url":"https://github.com/LaurentMazare","avatarUrl":"https://avatars.githubusercontent.com/u/1041292?s=80&v=4","followers":2851,"publicRepos":104,"location":"Paris, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":33,"id":"MDQ6VXNlcjI1Mjk2Mg==","login":"jeromeetienne","name":"Jerome Etienne","url":"https://github.com/jeromeetienne","avatarUrl":"https://avatars.githubusercontent.com/u/252962?s=80&v=4","followers":2823,"publicRepos":363,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
-  {"rank":34,"id":"MDQ6VXNlcjE5NTE4NjY=","login":"crazy-max","name":"CrazyMax","url":"https://github.com/crazy-max","avatarUrl":"https://avatars.githubusercontent.com/u/1951866?s=80&v=4","followers":2823,"publicRepos":281,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":33,"id":"MDQ6VXNlcjE5NTE4NjY=","login":"crazy-max","name":"CrazyMax","url":"https://github.com/crazy-max","avatarUrl":"https://avatars.githubusercontent.com/u/1951866?s=80&v=4","followers":2825,"publicRepos":281,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":34,"id":"MDQ6VXNlcjI1Mjk2Mg==","login":"jeromeetienne","name":"Jerome Etienne","url":"https://github.com/jeromeetienne","avatarUrl":"https://avatars.githubusercontent.com/u/252962?s=80&v=4","followers":2823,"publicRepos":363,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":35,"id":"MDQ6VXNlcjE2NTg2NDQ=","login":"LeCoupa","name":"Julien Le Coupanec","url":"https://github.com/LeCoupa","avatarUrl":"https://avatars.githubusercontent.com/u/1658644?s=80&v=4","followers":2805,"publicRepos":9,"location":"Orléans, France.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":36,"id":"MDQ6VXNlcjEyODAxMzA=","login":"4ian","name":"Florian Rival","url":"https://github.com/4ian","avatarUrl":"https://avatars.githubusercontent.com/u/1280130?s=80&v=4","followers":2767,"publicRepos":62,"location":"Paris, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":37,"id":"MDQ6VXNlcjI0NDc2MDkz","login":"JingMatrix","name":"JingMatrix","url":"https://github.com/JingMatrix","avatarUrl":"https://avatars.githubusercontent.com/u/24476093?s=80&v=4","followers":2763,"publicRepos":89,"location":"Toulouse, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjMwNjY5MjA5","login":"bugsounet","name":"Bugsounet - Cédric","url":"https://github.com/bugsounet","avatarUrl":"https://avatars.githubusercontent.com/u/30669209?s=80&v=4","followers":219,"publicRepos":5,"location":"France","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjE3NjMzMTE=","login":"Romakita","name":"Romain Lenzotti","url":"https://github.com/Romakita","avatarUrl":"https://avatars.githubusercontent.com/u/1763311?s=80&v=4","followers":218,"publicRepos":195,"location":"Ile-de-france, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "359a5f12634a6a4a",
-"updatedAt": "2026-12-28T21:25:22.424Z",
+"contentHash": "ae27be520b01d519",
+"updatedAt": "2026-12-28T22:09:18.584Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-28T21:25:22.424Z"
+"generatedAt": "2026-12-28T22:09:18.584Z"
 }

@@ -954,7 +954,7 @@
 | 118 | [Hiram K.](https://github.com/IdelsTak) <sub>&#64;IdelsTak</sub> | **655** | 344 | 152 | 8 | 121 |
 | 119 | [kaysee clintone](https://github.com/kc-clintone) <sub>&#64;kc-clintone</sub> | **653** | 511 | 65 | 3 | 17 |
 | 120 | [wachira](https://github.com/tesh254) <sub>&#64;tesh254</sub> | **650** | 504 | 132 | 0 | 1 |
-| 121 | [Joseph Ridge](https://github.com/JosephRidge) <sub>&#64;JosephRidge</sub> | **634** | 530 | 24 | 1 | 10 |
+| 121 | [Joseph Ridge](https://github.com/JosephRidge) <sub>&#64;JosephRidge</sub> | **635** | 530 | 25 | 1 | 10 |
 | 122 | [Philip Mutua](https://github.com/pmutua) <sub>&#64;pmutua</sub> | **634** | 527 | 32 | 0 | 55 |
 | 123 | [Michael Gichia](https://github.com/michaelgichia) <sub>&#64;michaelgichia</sub> | **631** | 585 | 44 | 0 | 0 |
 | 124 | [Collins Omwenga](https://github.com/geekswagg) <sub>&#64;geekswagg</sub> | **631** | 9 | 587 | 1 | 8 |

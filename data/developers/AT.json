@@ -37,7 +37,7 @@
   {"rank":28,"id":"MDQ6VXNlcjM4OTA5NDU=","login":"DavidXanatos","name":null,"url":"https://github.com/DavidXanatos","avatarUrl":"https://avatars.githubusercontent.com/u/3890945?s=80&v=4","followers":986,"publicRepos":44,"location":"Vienna","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
   {"rank":29,"id":"MDQ6VXNlcjIwMjkwNw==","login":"krasserm","name":"Martin Krasser","url":"https://github.com/krasserm","avatarUrl":"https://avatars.githubusercontent.com/u/202907?s=80&v=4","followers":971,"publicRepos":64,"location":"Vienna, Austria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":30,"id":"MDQ6VXNlcjYyNzU5NTI=","login":"michaelbromley","name":"Michael Bromley","url":"https://github.com/michaelbromley","avatarUrl":"https://avatars.githubusercontent.com/u/6275952?s=80&v=4","followers":969,"publicRepos":76,"location":"Vienna, Austria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":31,"id":"MDQ6VXNlcjUxODIxMDI4","login":"eversinc33","name":"eversinc33","url":"https://github.com/eversinc33","avatarUrl":"https://avatars.githubusercontent.com/u/51821028?s=80&v=4","followers":928,"publicRepos":80,"location":"Vienna","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
+  {"rank":31,"id":"MDQ6VXNlcjUxODIxMDI4","login":"eversinc33","name":"eversinc33","url":"https://github.com/eversinc33","avatarUrl":"https://avatars.githubusercontent.com/u/51821028?s=80&v=4","followers":930,"publicRepos":80,"location":"Vienna","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
   {"rank":32,"id":"MDQ6VXNlcjM4NDk4MDQ2","login":"asjadnaqvi","name":"Asjad Naqvi","url":"https://github.com/asjadnaqvi","avatarUrl":"https://avatars.githubusercontent.com/u/38498046?s=80&v=4","followers":906,"publicRepos":57,"location":"Vienna","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
   {"rank":33,"id":"MDQ6VXNlcjM3MjYyNzg4","login":"kleiton0x00","name":"kleiton0x00","url":"https://github.com/kleiton0x00","avatarUrl":"https://avatars.githubusercontent.com/u/37262788?s=80&v=4","followers":860,"publicRepos":17,"location":"Austria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":34,"id":"MDQ6VXNlcjI5MzE=","login":"michael","name":"Michael Aufreiter","url":"https://github.com/michael","avatarUrl":"https://avatars.githubusercontent.com/u/2931?s=80&v=4","followers":838,"publicRepos":94,"location":"Linz, Austria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQ1Nzg4MQ==","login":"stefanct","name":"Stefan Tauner","url":"https://github.com/stefanct","avatarUrl":"https://avatars.githubusercontent.com/u/457881?s=80&v=4","followers":49,"publicRepos":142,"location":"Vienna, Austria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjgwOTk4Nw==","login":"hsitter","name":"Harald Sitter","url":"https://github.com/hsitter","avatarUrl":"https://avatars.githubusercontent.com/u/809987?s=80&v=4","followers":49,"publicRepos":124,"location":"Austria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "6a62f70528cb3a11",
-"updatedAt": "2026-12-28T21:25:22.424Z",
+"contentHash": "7aba62a6cc2b32f4",
+"updatedAt": "2026-12-28T22:09:18.584Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T21:25:22.424Z"
+"generatedAt": "2026-12-28T22:09:18.584Z"
 }

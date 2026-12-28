@@ -503,21 +503,21 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/demiurg906"><img src="https://avatars.githubusercontent.com/u/14974409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demiurg906"><b>Dmitriy Novozhilov</b></a><br><sub>&#64;demiurg906 · 142 followers</sub></td>
-<td align="right"><b>1,567</b></td>
-<td align="right">1,052</td>
-<td align="right">150</td>
-<td align="right">361</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/aleksey925"><img src="https://avatars.githubusercontent.com/u/10485763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleksey925"><b>Aleksey Petrunnik</b></a><br><sub>&#64;aleksey925 · 6 followers</sub></td>
 <td align="right"><b>1,561</b></td>
 <td align="right">1,470</td>
 <td align="right">79</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/demiurg906"><img src="https://avatars.githubusercontent.com/u/14974409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demiurg906"><b>Dmitriy Novozhilov</b></a><br><sub>&#64;demiurg906 · 142 followers</sub></td>
+<td align="right"><b>1,558</b></td>
+<td align="right">1,031</td>
+<td align="right">152</td>
+<td align="right">371</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -1890,7 +1890,7 @@
 | 🥈 | [Pavel Sergeev](https://github.com/dzhioev) <sub>&#64;dzhioev</sub> | **555** | #71 |
 | 🥉 | [Dmitry Lavrinovich](https://github.com/dmlvr) <sub>&#64;dmlvr</sub> | **532** | #86 |
 | 4 | [Richard Solomou](https://github.com/richardsolomou) <sub>&#64;richardsolomou</sub> | **521** | #2 |
-| 5 | [Dmitriy Novozhilov](https://github.com/demiurg906) <sub>&#64;demiurg906</sub> | **361** | #54 |
+| 5 | [Dmitriy Novozhilov](https://github.com/demiurg906) <sub>&#64;demiurg906</sub> | **371** | #55 |
 | 6 | [Waqas Ahmed](https://github.com/wakqasahmed) <sub>&#64;wakqasahmed</sub> | **347** | #34 |
 | 7 | [Sergey Yakovlev](https://github.com/selfuryon) <sub>&#64;selfuryon</sub> | **209** | #75 |
 | 8 | [Levan Chikvaidze](https://github.com/svojsu) <sub>&#64;svojsu</sub> | **176** | #50 |

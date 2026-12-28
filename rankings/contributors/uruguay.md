@@ -936,12 +936,12 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Daniel Graña](https://github.com/dangra) <sub>&#64;dangra</sub> | **690** | 382 | 248 | 51 | 6 |
 | 102 | [Nicolás Seijas](https://github.com/nicoseijas) <sub>&#64;nicoseijas</sub> | **684** | 547 | 54 | 0 | 65 |
-| 103 | [Fermín Ares](https://github.com/ferares) <sub>&#64;ferares</sub> | **673** | 670 | 0 | 0 | 0 |
-| 104 | [David](https://github.com/3dgiordano) <sub>&#64;3dgiordano</sub> | **660** | 458 | 134 | 54 | 12 |
-| 105 | [Alejandro Lopez Osornio](https://github.com/alopezo) <sub>&#64;alopezo</sub> | **643** | 622 | 9 | 0 | 0 |
-| 106 | [Yoannis Sánchez Soto](https://github.com/yossdotpro) <sub>&#64;yossdotpro</sub> | **640** | 584 | 39 | 0 | 13 |
-| 107 | [Martin M.](https://github.com/skydiver) <sub>&#64;skydiver</sub> | **637** | 600 | 16 | 1 | 0 |
-| 108 | [Alejandro Revilla](https://github.com/ar) <sub>&#64;ar</sub> | **634** | 553 | 34 | 18 | 25 |
+| 103 | [Alejandro Revilla](https://github.com/ar) <sub>&#64;ar</sub> | **679** | 588 | 41 | 17 | 29 |
+| 104 | [Fermín Ares](https://github.com/ferares) <sub>&#64;ferares</sub> | **673** | 670 | 0 | 0 | 0 |
+| 105 | [David](https://github.com/3dgiordano) <sub>&#64;3dgiordano</sub> | **660** | 458 | 134 | 54 | 12 |
+| 106 | [Alejandro Lopez Osornio](https://github.com/alopezo) <sub>&#64;alopezo</sub> | **643** | 622 | 9 | 0 | 0 |
+| 107 | [Yoannis Sánchez Soto](https://github.com/yossdotpro) <sub>&#64;yossdotpro</sub> | **640** | 584 | 39 | 0 | 13 |
+| 108 | [Martin M.](https://github.com/skydiver) <sub>&#64;skydiver</sub> | **637** | 600 | 16 | 1 | 0 |
 | 109 | [Cyan Ogilvie](https://github.com/cyanogilvie) <sub>&#64;cyanogilvie</sub> | **626** | 594 | 18 | 0 | 8 |
 | 110 | [federico goncalvez](https://github.com/fedegonc) <sub>&#64;fedegonc</sub> | **625** | 610 | 3 | 0 | 1 |
 | 111 | [Tincho](https://github.com/MBerguer) <sub>&#64;MBerguer</sub> | **611** | 572 | 22 | 3 | 3 |

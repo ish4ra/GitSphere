@@ -125,15 +125,6 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/gonzalezulises"><img src="https://avatars.githubusercontent.com/u/7233165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gonzalezulises"><b>Ulises Gonzalez</b></a><br><sub>&#64;gonzalezulises · 12 followers</sub></td>
-<td align="right"><b>1,735</b></td>
-<td align="right">1,624</td>
-<td align="right">89</td>
-<td align="right">0</td>
-<td align="right">9</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/nandocdev"><img src="https://avatars.githubusercontent.com/u/18200511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nandocdev"><b>Fernando Castillo Valdés</b></a><br><sub>&#64;nandocdev · 7 followers</sub></td>
 <td align="right"><b>1,697</b></td>
 <td align="right">1,667</td>
@@ -142,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/kingg22"><img src="https://avatars.githubusercontent.com/u/89825425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingg22"><b>Rey</b></a><br><sub>&#64;kingg22 · 12 followers</sub></td>
 <td align="right"><b>1,684</b></td>
 <td align="right">1,429</td>
@@ -151,13 +142,22 @@
 <td align="right">105</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/kelvinhe04"><img src="https://avatars.githubusercontent.com/u/91310516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelvinhe04"><b>Kelvin He Wu</b></a><br><sub>&#64;kelvinhe04 · 8 followers</sub></td>
 <td align="right"><b>1,591</b></td>
 <td align="right">1,099</td>
 <td align="right">217</td>
 <td align="right">13</td>
 <td align="right">247</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/gonzalezulises"><img src="https://avatars.githubusercontent.com/u/7233165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gonzalezulises"><b>Ulises Gonzalez</b></a><br><sub>&#64;gonzalezulises · 12 followers</sub></td>
+<td align="right"><b>1,551</b></td>
+<td align="right">1,439</td>
+<td align="right">90</td>
+<td align="right">0</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -279,11 +279,11 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/notSoEliel"><img src="https://avatars.githubusercontent.com/u/73372783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/notSoEliel"><b>Eliel García</b></a><br><sub>&#64;notSoEliel · 2 followers</sub></td>
-<td align="right"><b>786</b></td>
-<td align="right">517</td>
-<td align="right">128</td>
+<td align="right"><b>858</b></td>
+<td align="right">526</td>
+<td align="right">130</td>
 <td align="right">3</td>
-<td align="right">132</td>
+<td align="right">192</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1703,7 +1703,7 @@
 | 5 | [Demostenes Garcia G.](https://github.com/demogar) <sub>&#64;demogar</sub> | **294** | #27 |
 | 6 | [Angel Nereira](https://github.com/angelnereira) <sub>&#64;angelnereira</sub> | **249** | #7 |
 | 7 | [Freddy Urbano](https://github.com/freddan58) <sub>&#64;freddan58</sub> | **236** | #66 |
-| 8 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **217** | #15 |
+| 8 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **217** | #14 |
 | 9 | [Noel Moreno Lemus](https://github.com/nmlemus) <sub>&#64;nmlemus</sub> | **215** | #10 |
 | 10 | [Pablo Gonzalez Robles](https://github.com/pangoro24) <sub>&#64;pangoro24</sub> | **187** | #50 |
 
@@ -1737,9 +1737,9 @@
 | 🥉 | [Jim Phillips](https://github.com/ergofobe) <sub>&#64;ergofobe</sub> | **529** | #5 |
 | 4 | [Isaac Mendoza](https://github.com/hiulett) <sub>&#64;hiulett</sub> | **284** | #32 |
 | 5 | [Angel Nereira](https://github.com/angelnereira) <sub>&#64;angelnereira</sub> | **253** | #7 |
-| 6 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **247** | #15 |
-| 7 | [Demostenes Garcia G.](https://github.com/demogar) <sub>&#64;demogar</sub> | **153** | #27 |
-| 8 | [Eliel García](https://github.com/notSoEliel) <sub>&#64;notSoEliel</sub> | **132** | #29 |
+| 6 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **247** | #14 |
+| 7 | [Eliel García](https://github.com/notSoEliel) <sub>&#64;notSoEliel</sub> | **192** | #29 |
+| 8 | [Demostenes Garcia G.](https://github.com/demogar) <sub>&#64;demogar</sub> | **153** | #27 |
 | 9 | [Juan V. Guerrero](https://github.com/coredumped) <sub>&#64;coredumped</sub> | **120** | #47 |
 | 10 | [Matt Berryhill](https://github.com/berryhill) <sub>&#64;berryhill</sub> | **117** | #49 |
 

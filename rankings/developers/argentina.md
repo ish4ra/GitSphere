@@ -959,9 +959,9 @@
 | 317 | [Juan Martín Sotuyo Dodero](https://github.com/jsotuyod) <sub>&#64;jsotuyod</sub> | **137** | 6 | <sub>Buenos Aires, Argentina</sub> |
 | 318 | [Laura Carelli](https://github.com/lccarelli) <sub>&#64;lccarelli</sub> | **136** | 72 | <sub>Argentina</sub> |
 | 319 | [Hernán Vignolo](https://github.com/hvignolo87) <sub>&#64;hvignolo87</sub> | **136** | 12 | <sub>Buenos Aires, Argentina</sub> |
-| 320 | [Karina Kozlowski](https://github.com/karinakozlowski) <sub>&#64;karinakozlowski</sub> | **136** | 9 | <sub>Argentina</sub> |
-| 321 | [Demian Ferreiro](https://github.com/epidemian) <sub>&#64;epidemian</sub> | **135** | 62 | <sub>Bariloche, Argentina</sub> |
-| 322 | [Andrea Gomez Vargas](https://github.com/SoyAndrea) <sub>&#64;SoyAndrea</sub> | **135** | 54 | <sub>Buenos Aires</sub> |
+| 320 | [Demian Ferreiro](https://github.com/epidemian) <sub>&#64;epidemian</sub> | **135** | 62 | <sub>Bariloche, Argentina</sub> |
+| 321 | [Andrea Gomez Vargas](https://github.com/SoyAndrea) <sub>&#64;SoyAndrea</sub> | **135** | 54 | <sub>Buenos Aires</sub> |
+| 322 | [Karina Kozlowski](https://github.com/karinakozlowski) <sub>&#64;karinakozlowski</sub> | **135** | 9 | <sub>Argentina</sub> |
 | 323 | [Martin Ribelotta](https://github.com/martinribelotta) <sub>&#64;martinribelotta</sub> | **134** | 86 | <sub>Argentina</sub> |
 | 324 | [Fernandez Lucas](https://github.com/LucasFernandez11) <sub>&#64;LucasFernandez11</sub> | **134** | 35 | <sub>Argentina, Buenos Aires</sub> |
 | 325 | [Nicolas Jafelle](https://github.com/nicolasjafelle) <sub>&#64;nicolasjafelle</sub> | **134** | 21 | <sub>Buenos Aires, Argentina</sub> |
@@ -973,11 +973,11 @@
 | 331 | [luzlloveras](https://github.com/luzlloveras) <sub>&#64;luzlloveras</sub> | **132** | 15 | <sub>Buenos Aires, Argentina</sub> |
 | 332 | [Lisandro Alarcón](https://github.com/allkern) <sub>&#64;allkern</sub> | **131** | 56 | <sub>Argentina</sub> |
 | 333 | [Mister](https://github.com/thanksmister) <sub>&#64;thanksmister</sub> | **131** | 33 | <sub>Buenos Aires, Argentina</sub> |
-| 334 | [Ezequiel](https://github.com/EzequielEdOjeda) <sub>&#64;EzequielEdOjeda</sub> | **131** | 24 | <sub>Argentina</sub> |
-| 335 | [Luke](https://github.com/lucasromerodb) <sub>&#64;lucasromerodb</sub> | **131** | 20 | <sub>Buenos Aires, Argentina</sub> |
-| 336 | [Juan Torchia](https://github.com/JuanTorchia) <sub>&#64;JuanTorchia</sub> | **130** | 130 | <sub>Buenos Aires, Argentina</sub> |
-| 337 | [Patricio Mac Adden](https://github.com/patriciomacadden) <sub>&#64;patriciomacadden</sub> | **130** | 96 | <sub>City Bell, Argentina</sub> |
-| 338 | [Luca Lombardo](https://github.com/Lucacux) <sub>&#64;Lucacux</sub> | **130** | 34 | <sub>Buenos Aires, Argentina.</sub> |
+| 334 | [Luke](https://github.com/lucasromerodb) <sub>&#64;lucasromerodb</sub> | **131** | 20 | <sub>Buenos Aires, Argentina</sub> |
+| 335 | [Juan Torchia](https://github.com/JuanTorchia) <sub>&#64;JuanTorchia</sub> | **130** | 131 | <sub>Buenos Aires, Argentina</sub> |
+| 336 | [Patricio Mac Adden](https://github.com/patriciomacadden) <sub>&#64;patriciomacadden</sub> | **130** | 96 | <sub>City Bell, Argentina</sub> |
+| 337 | [Luca Lombardo](https://github.com/Lucacux) <sub>&#64;Lucacux</sub> | **130** | 34 | <sub>Buenos Aires, Argentina.</sub> |
+| 338 | [Ezequiel](https://github.com/EzequielEdOjeda) <sub>&#64;EzequielEdOjeda</sub> | **130** | 24 | <sub>Argentina</sub> |
 | 339 | [Cristian Gadea](https://github.com/CrisGadea) <sub>&#64;CrisGadea</sub> | **129** | 92 | <sub>Buenos Aires</sub> |
 | 340 | [Alejandro Di Battista](https://github.com/AlejandroDiBattista) <sub>&#64;AlejandroDiBattista</sub> | **129** | 50 | <sub>San Miguel de Tucuman, Argentina</sub> |
 | 341 | [Estefanía Santana](https://github.com/tefsantana) <sub>&#64;tefsantana</sub> | **129** | 43 | <sub>Argentina</sub> |

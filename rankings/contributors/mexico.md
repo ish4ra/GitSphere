@@ -305,6 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/psehgaft"><img src="https://avatars.githubusercontent.com/u/17887605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psehgaft"><b>Heber Romero Tellez</b></a><br><sub>&#64;psehgaft · 42 followers</sub></td>
+<td align="right"><b>2,470</b></td>
+<td align="right">1,952</td>
+<td align="right">370</td>
+<td align="right">1</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/zedfauji"><img src="https://avatars.githubusercontent.com/u/1310981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zedfauji"><b>Girish Dudhwal</b></a><br><sub>&#64;zedfauji · 7 followers</sub></td>
 <td align="right"><b>2,429</b></td>
 <td align="right">2,412</td>
@@ -313,7 +322,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/jerolan"><img src="https://avatars.githubusercontent.com/u/11675668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerolan"><b>Jerome Olvera</b></a><br><sub>&#64;jerolan · 256 followers</sub></td>
 <td align="right"><b>2,425</b></td>
 <td align="right">1,795</td>
@@ -322,7 +331,7 @@
 <td align="right">591</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/RetaxMaster"><img src="https://avatars.githubusercontent.com/u/48848312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RetaxMaster"><b>Carlos Gómez</b></a><br><sub>&#64;RetaxMaster · 421 followers</sub></td>
 <td align="right"><b>2,420</b></td>
 <td align="right">2,408</td>
@@ -331,22 +340,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
-<td><a href="https://github.com/psehgaft"><img src="https://avatars.githubusercontent.com/u/17887605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psehgaft"><b>Heber Romero Tellez</b></a><br><sub>&#64;psehgaft · 42 followers</sub></td>
-<td align="right"><b>2,384</b></td>
-<td align="right">1,878</td>
-<td align="right">358</td>
-<td align="right">1</td>
-<td align="right">2</td>
-</tr>
-<tr>
 <td align="right">36</td>
 <td><a href="https://github.com/renich"><img src="https://avatars.githubusercontent.com/u/225115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renich"><b>Renich Bon Ciric</b></a><br><sub>&#64;renich · 112 followers</sub></td>
-<td align="right"><b>2,260</b></td>
-<td align="right">1,344</td>
-<td align="right">749</td>
-<td align="right">7</td>
-<td align="right">90</td>
+<td align="right"><b>2,353</b></td>
+<td align="right">1,423</td>
+<td align="right">753</td>
+<td align="right">8</td>
+<td align="right">99</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/louzt"><img src="https://avatars.githubusercontent.com/u/179385168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louzt"><b>David Mireles</b></a><br><sub>&#64;louzt · 138 followers</sub></td>
+<td><a href="https://github.com/louzt"><img src="https://avatars.githubusercontent.com/u/179385168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louzt"><b>David Mireles</b></a><br><sub>&#64;louzt · 136 followers</sub></td>
 <td align="right"><b>1,137</b></td>
 <td align="right">729</td>
 <td align="right">254</td>
@@ -1876,7 +1876,7 @@
 | 6 | [Abimael Martell](https://github.com/abimaelmartell) <sub>&#64;abimaelmartell</sub> | **921** | #38 |
 | 7 | [MauricioPerera](https://github.com/MauricioPerera) <sub>&#64;MauricioPerera</sub> | **862** | #4 |
 | 8 | [Brandon G. Neri](https://github.com/arcanite24) <sub>&#64;arcanite24</sub> | **820** | #14 |
-| 9 | [Renich Bon Ciric](https://github.com/renich) <sub>&#64;renich</sub> | **749** | #36 |
+| 9 | [Renich Bon Ciric](https://github.com/renich) <sub>&#64;renich</sub> | **753** | #36 |
 | 10 | [Karen Rebeca Ortiz](https://github.com/karenrebecag) <sub>&#64;karenrebecag</sub> | **730** | #23 |
 
 </details>
@@ -1907,7 +1907,7 @@
 | 🥇 | [Douwe Maan](https://github.com/DouweM) <sub>&#64;DouweM</sub> | **2,126** | #5 |
 | 🥈 | [Ismael Marín](https://github.com/igmarin) <sub>&#64;igmarin</sub> | **779** | #15 |
 | 🥉 | [Iván Montiel Cardona](https://github.com/begeistert) <sub>&#64;begeistert</sub> | **654** | #6 |
-| 4 | [Jerome Olvera](https://github.com/jerolan) <sub>&#64;jerolan</sub> | **591** | #33 |
+| 4 | [Jerome Olvera](https://github.com/jerolan) <sub>&#64;jerolan</sub> | **591** | #34 |
 | 5 | [Adrian](https://github.com/JoseAdrianRodriguezGonzalez) <sub>&#64;JoseAdrianRodriguezGonzalez</sub> | **538** | #60 |
 | 6 | [Carlos Solares](https://github.com/mixcas) <sub>&#64;mixcas</sub> | **349** | #70 |
 | 7 | [aivrar](https://github.com/aivrar) <sub>&#64;aivrar</sub> | **320** | #21 |

@@ -959,20 +959,20 @@
 | 123 | [Ibrahim Elrouby](https://github.com/Ibrahim-3d) <sub>&#64;Ibrahim-3d</sub> | **860** | 729 | 84 | 7 | 17 |
 | 124 | [Arif Rachim](https://github.com/arif-rachim) <sub>&#64;arif-rachim</sub> | **852** | 511 | 204 | 0 | 108 |
 | 125 | [Geraldo Ribeiro](https://github.com/geraldolsribeiro) <sub>&#64;geraldolsribeiro</sub> | **842** | 718 | 35 | 0 | 68 |
-| 126 | [Yassin Ragab](https://github.com/yvs1n) <sub>&#64;yvs1n</sub> | **835** | 789 | 23 | 1 | 0 |
-| 127 | [Rohin Gosling](https://github.com/rohingosling) <sub>&#64;rohingosling</sub> | **809** | 749 | 5 | 0 | 2 |
-| 128 | [Hashem Aldhaheri](https://github.com/aenawi) <sub>&#64;aenawi</sub> | **807** | 408 | 204 | 0 | 146 |
-| 129 | [Elsayed Aboulila](https://github.com/eaboulila) <sub>&#64;eaboulila</sub> | **802** | 533 | 261 | 0 | 0 |
-| 130 | [Daniel Neris](https://github.com/DanielNeris) <sub>&#64;DanielNeris</sub> | **795** | 610 | 143 | 0 | 5 |
-| 131 | [Verónica López](https://github.com/Verolop) <sub>&#64;Verolop</sub> | **771** | 208 | 125 | 389 | 44 |
-| 132 | [Anup Aglawe](https://github.com/anup-a) <sub>&#64;anup-a</sub> | **759** | 554 | 173 | 0 | 2 |
-| 133 | [Sonny Sangha](https://github.com/sonnysangha) <sub>&#64;sonnysangha</sub> | **749** | 607 | 71 | 21 | 1 |
-| 134 | [Roderik van der Veer](https://github.com/roderik) <sub>&#64;roderik</sub> | **732** | 435 | 256 | 1 | 32 |
-| 135 | [ONEIROS](https://github.com/xONEIROS) <sub>&#64;xONEIROS</sub> | **717** | 717 | 0 | 0 | 0 |
-| 136 | [Ankur Dubey](https://github.com/ankurdubey521) <sub>&#64;ankurdubey521</sub> | **712** | 650 | 41 | 20 | 0 |
-| 137 | [Atef Ataya](https://github.com/atef-ataya) <sub>&#64;atef-ataya</sub> | **704** | 596 | 76 | 0 | 13 |
-| 138 | [Roman Kazantsev](https://github.com/rkazants) <sub>&#64;rkazants</sub> | **704** | 82 | 63 | 557 | 0 |
-| 139 | [Anjan Roy](https://github.com/itzmeanjan) <sub>&#64;itzmeanjan</sub> | **700** | 646 | 34 | 2 | 12 |
+| 126 | [Anjan Roy](https://github.com/itzmeanjan) <sub>&#64;itzmeanjan</sub> | **836** | 767 | 40 | 2 | 20 |
+| 127 | [Yassin Ragab](https://github.com/yvs1n) <sub>&#64;yvs1n</sub> | **835** | 789 | 23 | 1 | 0 |
+| 128 | [Rohin Gosling](https://github.com/rohingosling) <sub>&#64;rohingosling</sub> | **809** | 749 | 5 | 0 | 2 |
+| 129 | [Hashem Aldhaheri](https://github.com/aenawi) <sub>&#64;aenawi</sub> | **807** | 408 | 204 | 0 | 146 |
+| 130 | [Elsayed Aboulila](https://github.com/eaboulila) <sub>&#64;eaboulila</sub> | **802** | 533 | 261 | 0 | 0 |
+| 131 | [Daniel Neris](https://github.com/DanielNeris) <sub>&#64;DanielNeris</sub> | **795** | 610 | 143 | 0 | 5 |
+| 132 | [Verónica López](https://github.com/Verolop) <sub>&#64;Verolop</sub> | **771** | 208 | 125 | 389 | 44 |
+| 133 | [Anup Aglawe](https://github.com/anup-a) <sub>&#64;anup-a</sub> | **759** | 554 | 173 | 0 | 2 |
+| 134 | [Sonny Sangha](https://github.com/sonnysangha) <sub>&#64;sonnysangha</sub> | **749** | 607 | 71 | 21 | 1 |
+| 135 | [Roderik van der Veer](https://github.com/roderik) <sub>&#64;roderik</sub> | **732** | 435 | 256 | 1 | 32 |
+| 136 | [ONEIROS](https://github.com/xONEIROS) <sub>&#64;xONEIROS</sub> | **717** | 717 | 0 | 0 | 0 |
+| 137 | [Ankur Dubey](https://github.com/ankurdubey521) <sub>&#64;ankurdubey521</sub> | **712** | 650 | 41 | 20 | 0 |
+| 138 | [Atef Ataya](https://github.com/atef-ataya) <sub>&#64;atef-ataya</sub> | **704** | 596 | 76 | 0 | 13 |
+| 139 | [Roman Kazantsev](https://github.com/rkazants) <sub>&#64;rkazants</sub> | **704** | 82 | 63 | 557 | 0 |
 | 140 | [Yaroslav Markin](https://github.com/yaroslav) <sub>&#64;yaroslav</sub> | **694** | 615 | 59 | 1 | 2 |
 | 141 | [Paul Nercessian](https://github.com/Bouwles) <sub>&#64;Bouwles</sub> | **693** | 641 | 16 | 0 | 0 |
 | 142 | [Muhammad Aizaz Khan](https://github.com/aizaz6241) <sub>&#64;aizaz6241</sub> | **679** | 637 | 26 | 0 | 0 |
@@ -1230,8 +1230,8 @@
 | 386 | [Mohammed Thariq](https://github.com/thariqdev) <sub>&#64;thariqdev</sub> | **159** | 152 | 0 | 0 | 0 |
 | 387 | [Samyukth Kalathil](https://github.com/samm12331231) <sub>&#64;samm12331231</sub> | **159** | 148 | 2 | 0 | 0 |
 | 388 | [Stan](https://github.com/Testudinate) <sub>&#64;Testudinate</sub> | **157** | 119 | 34 | 0 | 0 |
-| 389 | [Chaojie Zhu](https://github.com/spytensor) <sub>&#64;spytensor</sub> | **157** | 115 | 21 | 1 | 8 |
-| 390 | [Anugrah Kizhakke Veedu](https://github.com/Anugrahkv) <sub>&#64;Anugrahkv</sub> | **156** | 145 | 0 | 0 | 0 |
+| 389 | [Anugrah Kizhakke Veedu](https://github.com/Anugrahkv) <sub>&#64;Anugrahkv</sub> | **156** | 145 | 0 | 0 | 0 |
+| 390 | [Chaojie Zhu](https://github.com/spytensor) <sub>&#64;spytensor</sub> | **156** | 115 | 21 | 1 | 8 |
 | 391 | [Aman Raj](https://github.com/AmanRaj1608) <sub>&#64;AmanRaj1608</sub> | **156** | 107 | 35 | 10 | 0 |
 | 392 | [Raj KB](https://github.com/MagePsycho) <sub>&#64;MagePsycho</sub> | **155** | 129 | 8 | 1 | 1 |
 | 393 | [Rasal Rahman A P](https://github.com/rasal361) <sub>&#64;rasal361</sub> | **155** | 124 | 10 | 0 | 0 |
@@ -1888,13 +1888,13 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Konstantin S.](https://github.com/HavenDV) <sub>&#64;HavenDV</sub> | **2,549** | #1 |
 | 🥈 | [Arsenii Kulikov](https://github.com/klkvr) <sub>&#64;klkvr</sub> | **1,060** | #47 |
-| 🥉 | [Roman Kazantsev](https://github.com/rkazants) <sub>&#64;rkazants</sub> | **557** | #138 |
+| 🥉 | [Roman Kazantsev](https://github.com/rkazants) <sub>&#64;rkazants</sub> | **557** | #139 |
 | 4 | [nihalpasham](https://github.com/nihalpasham) <sub>&#64;nihalpasham</sub> | **545** | #63 |
 | 5 | [Jyoti Puri](https://github.com/jpuri) <sub>&#64;jpuri</sub> | **494** | #75 |
 | 6 | [Cyyber Ttechno](https://github.com/cyyber) <sub>&#64;cyyber</sub> | **477** | #59 |
 | 7 | [Oleksandr Zarudnyi](https://github.com/hedgar2017) <sub>&#64;hedgar2017</sub> | **443** | #85 |
 | 8 | [Muhsin Keloth](https://github.com/muhsin-k) <sub>&#64;muhsin-k</sub> | **409** | #107 |
-| 9 | [Verónica López](https://github.com/Verolop) <sub>&#64;Verolop</sub> | **389** | #131 |
+| 9 | [Verónica López](https://github.com/Verolop) <sub>&#64;Verolop</sub> | **389** | #132 |
 | 10 | [Teppei Fukuda](https://github.com/knqyf263) <sub>&#64;knqyf263</sub> | **347** | #45 |
 
 </details>

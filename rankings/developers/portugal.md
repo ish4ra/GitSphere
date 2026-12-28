@@ -696,24 +696,24 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/louisedesadeleer"><img src="https://avatars.githubusercontent.com/u/54376811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louisedesadeleer"><b>Louise de Sadeleer</b></a><br><sub>&#64;louisedesadeleer</sub></td>
+<td align="right"><b>373</b></td>
+<td align="right">14</td>
+<td><sub>Lisbon, Portugal</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/andresilva"><img src="https://avatars.githubusercontent.com/u/123550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresilva"><b>André Silva</b></a><br><sub>&#64;andresilva</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">153</td>
 <td><sub>Porto, Portugal</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/caiodev"><img src="https://avatars.githubusercontent.com/u/20802238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caiodev"><b>Caio Costa 🇧🇷🇵🇹</b></a><br><sub>&#64;caiodev</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">8</td>
 <td><sub>Portugal</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/louisedesadeleer"><img src="https://avatars.githubusercontent.com/u/54376811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louisedesadeleer"><b>Louise de Sadeleer</b></a><br><sub>&#64;louisedesadeleer</sub></td>
-<td align="right"><b>370</b></td>
-<td align="right">14</td>
-<td><sub>Lisbon, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -993,14 +993,14 @@
 | 351 | [Ricardo Tavares](https://github.com/ricardotavaresit) <sub>&#64;ricardotavaresit</sub> | **133** | 12 | <sub>Portugal</sub> |
 | 352 | [Diogo Ferreira](https://github.com/defer) <sub>&#64;defer</sub> | **132** | 103 | <sub>Lisbon, Portugal</sub> |
 | 353 | [Alexey Zakhlestin](https://github.com/indeyets) <sub>&#64;indeyets</sub> | **132** | 90 | <sub>Lisbon, Portugal</sub> |
-| 354 | [David Steckler](https://github.com/stecklerdav) <sub>&#64;stecklerdav</sub> | **132** | 17 | <sub>Barcelos, Braga</sub> |
-| 355 | [Conie Menezes](https://github.com/coniemenezes) <sub>&#64;coniemenezes</sub> | **132** | 16 | <sub>Lisboa, Portugal</sub> |
-| 356 | [Adolfo Usier](https://github.com/adolfousier) <sub>&#64;adolfousier</sub> | **131** | 146 | <sub>Coimbra, Portugal</sub> |
-| 357 | [Nuno Facha](https://github.com/nfacha) <sub>&#64;nfacha</sub> | **131** | 133 | <sub>Azores, Portugal</sub> |
-| 358 | [Manindra Rana Magar](https://github.com/manindrarana) <sub>&#64;manindrarana</sub> | **131** | 15 | <sub>Portugal,Braganca</sub> |
-| 359 | [João Reis](https://github.com/joaocgreis) <sub>&#64;joaocgreis</sub> | **130** | 47 | <sub>Portugal</sub> |
-| 360 | [Diogo Fernandes](https://github.com/diogotvf7) <sub>&#64;diogotvf7</sub> | **130** | 35 | <sub>Portugal</sub> |
-| 361 | [Kofhisho](https://github.com/secp192k1) <sub>&#64;secp192k1</sub> | **130** | 27 | <sub>Lisbon, Portugal</sub> |
+| 354 | [Conie Menezes](https://github.com/coniemenezes) <sub>&#64;coniemenezes</sub> | **132** | 16 | <sub>Lisboa, Portugal</sub> |
+| 355 | [Adolfo Usier](https://github.com/adolfousier) <sub>&#64;adolfousier</sub> | **131** | 146 | <sub>Coimbra, Portugal</sub> |
+| 356 | [Nuno Facha](https://github.com/nfacha) <sub>&#64;nfacha</sub> | **131** | 133 | <sub>Azores, Portugal</sub> |
+| 357 | [Kofhisho](https://github.com/secp192k1) <sub>&#64;secp192k1</sub> | **131** | 28 | <sub>Lisbon, Portugal</sub> |
+| 358 | [David Steckler](https://github.com/stecklerdav) <sub>&#64;stecklerdav</sub> | **131** | 17 | <sub>Barcelos, Braga</sub> |
+| 359 | [Manindra Rana Magar](https://github.com/manindrarana) <sub>&#64;manindrarana</sub> | **131** | 15 | <sub>Portugal,Braganca</sub> |
+| 360 | [João Reis](https://github.com/joaocgreis) <sub>&#64;joaocgreis</sub> | **130** | 47 | <sub>Portugal</sub> |
+| 361 | [Diogo Fernandes](https://github.com/diogotvf7) <sub>&#64;diogotvf7</sub> | **130** | 35 | <sub>Portugal</sub> |
 | 362 | [Catarina Machado](https://github.com/catarinamachado) <sub>&#64;catarinamachado</sub> | **130** | 22 | <sub>Portugal</sub> |
 | 363 | [Acidiney Dias](https://github.com/acidiney) <sub>&#64;acidiney</sub> | **129** | 140 | <sub>Aveiro, Portugal</sub> |
 | 364 | [Tomás Pinho](https://github.com/tomaspinho) <sub>&#64;tomaspinho</sub> | **129** | 67 | <sub>Portugal</sub> |

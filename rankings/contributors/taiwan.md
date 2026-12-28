@@ -278,6 +278,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/hydai"><img src="https://avatars.githubusercontent.com/u/2776756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hydai"><b>hydai</b></a><br><sub>&#64;hydai · 423 followers</sub></td>
+<td align="right"><b>8,065</b></td>
+<td align="right">6,148</td>
+<td align="right">942</td>
+<td align="right">751</td>
+<td align="right">155</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/VdustR"><img src="https://avatars.githubusercontent.com/u/29639463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VdustR"><b>ViPro (京京)</b></a><br><sub>&#64;VdustR · 92 followers</sub></td>
 <td align="right"><b>7,896</b></td>
 <td align="right">6,264</td>
@@ -286,7 +295,7 @@
 <td align="right">274</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/cctsao1008"><img src="https://avatars.githubusercontent.com/u/543608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cctsao1008"><b>Cheng</b></a><br><sub>&#64;cctsao1008 · 45 followers</sub></td>
 <td align="right"><b>7,858</b></td>
 <td align="right">6,772</td>
@@ -295,22 +304,13 @@
 <td align="right">833</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jserv"><b>Jim Huang</b></a><br><sub>&#64;jserv · 4,517 followers</sub></td>
 <td align="right"><b>7,797</b></td>
 <td align="right">5,837</td>
 <td align="right">1,055</td>
 <td align="right">791</td>
 <td align="right">106</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/hydai"><img src="https://avatars.githubusercontent.com/u/2776756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hydai"><b>hydai</b></a><br><sub>&#64;hydai · 423 followers</sub></td>
-<td align="right"><b>7,403</b></td>
-<td align="right">5,553</td>
-<td align="right">883</td>
-<td align="right">747</td>
-<td align="right">150</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -1911,7 +1911,7 @@
 | 5 | [Chun-Yu Wang](https://github.com/wicanr2) <sub>&#64;wicanr2</sub> | **1,550** | #6 |
 | 6 | [秀吉](https://github.com/thc1006) <sub>&#64;thc1006</sub> | **1,234** | #7 |
 | 7 | [suzuke](https://github.com/suzuke) <sub>&#64;suzuke</sub> | **843** | #23 |
-| 8 | [Cheng](https://github.com/cctsao1008) <sub>&#64;cctsao1008</sub> | **833** | #30 |
+| 8 | [Cheng](https://github.com/cctsao1008) <sub>&#64;cctsao1008</sub> | **833** | #31 |
 | 9 | [Bestian Tang](https://github.com/bestian) <sub>&#64;bestian</sub> | **655** | #79 |
 | 10 | [Sergey Fedorov](https://github.com/barracuda156) <sub>&#64;barracuda156</sub> | **647** | #24 |
 

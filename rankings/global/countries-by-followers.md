@@ -21,13 +21,13 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | --: | :-- | :-- | --: | --: | --: |
 | 🥇 | 🇺🇸 <a href="../developers/united-states.md">United States</a> | ████████ | 12M | **2.4M** | 1.9M |
 | 🥈 | 🇨🇳 <a href="../developers/china.md">China</a> | ████▏ | 5.4M | **1.2M** | 1.2M |
-| 🥉 | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> | ██▌ | 1.2M | **734k** | 713k |
+| 🥉 | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> | ██▌ | 1.2M | **734k** | 714k |
 | 4 | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> | ██▎ | 3.2M | **674k** | 1.2M |
 | 5 | 🇮🇳 <a href="../developers/india.md">India</a> | ██ | 2.3M | **602k** | 675k |
 | 6 | 🇨🇦 <a href="../developers/canada.md">Canada</a> | █▌ | 2.1M | **458k** | 1.5M |
 | 7 | 🇩🇪 <a href="../developers/germany.md">Germany</a> | █▌ | 2.9M | **436k** | 1.2M |
 | 8 | 🇯🇵 <a href="../developers/japan.md">Japan</a> | █▍ | 1.2M | **413k** | 1.4M |
-| 9 | 🇸🇬 <a href="../developers/singapore.md">Singapore</a> | █▏ | 1.9M | **344k** | 672k |
+| 9 | 🇸🇬 <a href="../developers/singapore.md">Singapore</a> | █▏ | 1.9M | **344k** | 673k |
 | 10 | 🇫🇷 <a href="../developers/france.md">France</a> | █▏ | 2.0M | **338k** | 878k |
 | 11 | 🇹🇷 <a href="../developers/turkiye.md">Türkiye</a> | █ | 686k | **278k** | 707k |
 | 12 | 🇦🇺 <a href="../developers/australia.md">Australia</a> | ▉ | 1.4M | **255k** | 1.0M |
@@ -35,12 +35,12 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 14 | 🇳🇱 <a href="../developers/netherlands.md">Netherlands</a> | ▊ | 1.6M | **216k** | 1.1M |
 | 15 | 🇨🇭 <a href="../developers/switzerland.md">Switzerland</a> | ▊ | 847k | **216k** | 735k |
 | 16 | 🇮🇹 <a href="../developers/italy.md">Italy</a> | ▋ | 938k | **198k** | 627k |
-| 17 | 🇸🇪 <a href="../developers/sweden.md">Sweden</a> | ▋ | 1.1M | **196k** | 761k |
+| 17 | 🇸🇪 <a href="../developers/sweden.md">Sweden</a> | ▋ | 1.1M | **196k** | 767k |
 | 18 | 🇧🇩 <a href="../developers/bangladesh.md">Bangladesh</a> | ▋ | 170k | **185k** | 330k |
 | 19 | 🇵🇱 <a href="../developers/poland.md">Poland</a> | ▋ | 1.1M | **167k** | 657k |
 | 20 | 🇰🇪 <a href="../developers/kenya.md">Kenya</a> | ▌ | 74k | **158k** | 227k |
-| 21 | 🇰🇷 <a href="../developers/south-korea.md">South Korea</a> | ▌ | 981k | **152k** | 949k |
-| 22 | 🇵🇹 <a href="../developers/portugal.md">Portugal</a> | ▌ | 311k | **145k** | 590k |
+| 21 | 🇰🇷 <a href="../developers/south-korea.md">South Korea</a> | ▌ | 981k | **152k** | 951k |
+| 22 | 🇵🇹 <a href="../developers/portugal.md">Portugal</a> | ▌ | 311k | **145k** | 591k |
 | 23 | 🇮🇷 <a href="../developers/iran.md">Iran</a> | ▌ | 123k | **143k** | 417k |
 | 24 | 🇮🇩 <a href="../developers/indonesia.md">Indonesia</a> | ▌ | 287k | **143k** | 667k |
 | 25 | 🇹🇼 <a href="../developers/taiwan.md">Taiwan</a> | ▌ | 893k | **140k** | 831k |
@@ -54,7 +54,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 33 | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> | ▍ | 284k | **104k** | 220k |
 | 34 | 🇳🇴 <a href="../developers/norway.md">Norway</a> | ▍ | 608k | **104k** | 684k |
 | 35 | 🇭🇰 <a href="../developers/hong-kong.md">Hong Kong</a> | ▍ | 1.3M | **101k** | 396k |
-| 36 | 🇮🇪 <a href="../developers/ireland.md">Ireland</a> | ▍ | 521k | **98k** | 556k |
+| 36 | 🇮🇪 <a href="../developers/ireland.md">Ireland</a> | ▍ | 521k | **98k** | 555k |
 | 37 | 🇳🇿 <a href="../developers/new-zealand.md">New Zealand</a> | ▍ | 393k | **96k** | 491k |
 | 38 | 🇻🇳 <a href="../developers/vietnam.md">Vietnam</a> | ▍ | 505k | **94k** | 606k |
 | 39 | 🇦🇪 <a href="../developers/united-arab-emirates.md">United Arab Emirates</a> | ▍ | 264k | **93k** | 423k |
@@ -66,7 +66,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 45 | 🇨🇴 <a href="../developers/colombia.md">Colombia</a> | ▎ | 82k | **82k** | 287k |
 | 46 | 🇳🇬 <a href="../developers/nigeria.md">Nigeria</a> | ▎ | 138k | **79k** | 556k |
 | 47 | 🇲🇽 <a href="../developers/mexico.md">Mexico</a> | ▎ | 132k | **79k** | 286k |
-| 48 | 🇭🇷 <a href="../developers/croatia.md">Croatia</a> | ▎ | 216k | **74k** | 245k |
+| 48 | 🇭🇷 <a href="../developers/croatia.md">Croatia</a> | ▎ | 216k | **74k** | 246k |
 | 49 | 🇮🇱 <a href="../developers/israel.md">Israel</a> | ▎ | 824k | **68k** | 566k |
 | 50 | 🇬🇷 <a href="../developers/greece.md">Greece</a> | ▎ | 413k | **66k** | 343k |
 | 51 | 🇵🇭 <a href="../developers/philippines.md">Philippines</a> | ▎ | 118k | **63k** | 2.2M |
@@ -74,24 +74,24 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 53 | 🇲🇦 <a href="../developers/morocco.md">Morocco</a> | ▎ | 120k | **60k** | 181k |
 | 54 | 🇷🇸 <a href="../developers/serbia.md">Serbia</a> | ▎ | 166k | **58k** | 333k |
 | 55 | 🇱🇰 <a href="../developers/sri-lanka.md">Sri Lanka</a> | ▏ | 90k | **53k** | 691k |
-| 56 | 🇿🇦 <a href="../developers/south-africa.md">South Africa</a> | ▏ | 127k | **52k** | 356k |
+| 56 | 🇿🇦 <a href="../developers/south-africa.md">South Africa</a> | ▏ | 127k | **52k** | 347k |
 | 57 | 🇧🇾 <a href="../developers/belarus.md">Belarus</a> | ▏ | 135k | **47k** | 147k |
 | 58 | 🇪🇹 <a href="../developers/ethiopia.md">Ethiopia</a> | ▏ | 21k | **47k** | 201k |
-| 59 | 🇭🇺 <a href="../developers/hungary.md">Hungary</a> | ▏ | 184k | **44k** | 302k |
-| 60 | 🇹🇳 <a href="../developers/tunisia.md">Tunisia</a> | ▏ | 55k | **44k** | 183k |
+| 59 | 🇹🇳 <a href="../developers/tunisia.md">Tunisia</a> | ▏ | 55k | **44k** | 183k |
+| 60 | 🇭🇺 <a href="../developers/hungary.md">Hungary</a> | ▏ | 184k | **44k** | 302k |
 | 61 | 🇩🇿 <a href="../developers/algeria.md">Algeria</a> | ▏ | 54k | **43k** | 166k |
 | 62 | 🇵🇪 <a href="../developers/peru.md">Peru</a> | ▏ | 75k | **42k** | 246k |
 | 63 | 🇲🇾 <a href="../developers/malaysia.md">Malaysia</a> | ▏ | 113k | **39k** | 297k |
 | 64 | 🇮🇸 <a href="../developers/iceland.md">Iceland</a> | ▏ | 165k | **38k** | 298k |
 | 65 | 🇰🇿 <a href="../developers/kazakhstan.md">Kazakhstan</a> | ▏ | 128k | **38k** | 301k |
-| 66 | 🇸🇦 <a href="../developers/saudi-arabia.md">Saudi Arabia</a> | ▏ | 46k | **35k** | 360k |
+| 66 | 🇸🇦 <a href="../developers/saudi-arabia.md">Saudi Arabia</a> | ▏ | 46k | **35k** | 349k |
 | 67 | 🇨🇱 <a href="../developers/chile.md">Chile</a> | ▏ | 68k | **34k** | 354k |
 | 68 | 🇨🇾 <a href="../developers/cyprus.md">Cyprus</a> | ▏ | 197k | **33k** | 337k |
 | 69 | 🇺🇿 <a href="../developers/uzbekistan.md">Uzbekistan</a> | ▏ | 40k | **32k** | 374k |
 | 70 | 🇪🇪 <a href="../developers/estonia.md">Estonia</a> | ▏ | 229k | **32k** | 388k |
 | 71 | 🇬🇪 <a href="../developers/georgia.md">Georgia</a> | ▏ | 79k | **29k** | 286k |
 | 72 | 🇨🇷 <a href="../developers/costa-rica.md">Costa Rica</a> | ▏ | 22k | **28k** | 195k |
-| 73 | 🇮🇶 <a href="../developers/iraq.md">Iraq</a> | ▏ | 27k | **27k** | 84k |
+| 73 | 🇮🇶 <a href="../developers/iraq.md">Iraq</a> | ▏ | 27k | **27k** | 86k |
 | 74 | 🇷🇼 <a href="../developers/rwanda.md">Rwanda</a> | ▏ | 8.9k | **27k** | 211k |
 | 75 | 🇬🇭 <a href="../developers/ghana.md">Ghana</a> | ▏ | 18k | **25k** | 460k |
 | 76 | 🇸🇮 <a href="../developers/slovenia.md">Slovenia</a> | ▏ | 222k | **24k** | 247k |
@@ -103,9 +103,9 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 82 | 🇸🇻 <a href="../developers/el-salvador.md">El Salvador</a> | ▏ | 92k | **22k** | 140k |
 | 83 | 🇹🇿 <a href="../developers/tanzania.md">Tanzania</a> | ▏ | 24k | **21k** | 386k |
 | 84 | 🇱🇹 <a href="../developers/lithuania.md">Lithuania</a> | ▏ | 108k | **21k** | 233k |
-| 85 | 🇺🇬 <a href="../developers/uganda.md">Uganda</a> | ▏ | 12k | **20k** | 153k |
+| 85 | 🇺🇬 <a href="../developers/uganda.md">Uganda</a> | ▏ | 12k | **20k** | 154k |
 | 86 | 🇾🇪 <a href="../developers/yemen.md">Yemen</a> | ▏ | 5.3k | **20k** | 144k |
-| 87 | 🇩🇴 <a href="../developers/dominican-republic.md">Dominican Republic</a> | ▏ | 21k | **19k** | 199k |
+| 87 | 🇩🇴 <a href="../developers/dominican-republic.md">Dominican Republic</a> | ▏ | 21k | **19k** | 203k |
 | 88 | 🇨🇲 <a href="../developers/cameroon.md">Cameroon</a> | ▏ | 18k | **18k** | 164k |
 | 89 | 🇱🇧 <a href="../developers/lebanon.md">Lebanon</a> | ▏ | 19k | **18k** | 124k |
 | 90 | 🇺🇾 <a href="../developers/uruguay.md">Uruguay</a> | ▏ | 71k | **17k** | 241k |
@@ -131,8 +131,8 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 110 | 🇯🇲 <a href="../developers/jamaica.md">Jamaica</a> | ▏ | 21k | **10k** | 64k |
 | 111 | 🇰🇬 <a href="../developers/kyrgyzstan.md">Kyrgyzstan</a> | ▏ | 9.4k | **10k** | 103k |
 | 112 | 🇸🇴 <a href="../developers/somalia.md">Somalia</a> | ▏ | 3.7k | **10k** | 50k |
-| 113 | 🇲🇰 <a href="../developers/north-macedonia.md">North Macedonia</a> | ▏ | 28k | **10.0k** | 86k |
-| 114 | 🇧🇦 <a href="../developers/bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> | ▏ | 60k | **10.0k** | 104k |
+| 113 | 🇲🇰 <a href="../developers/north-macedonia.md">North Macedonia</a> | ▏ | 28k | **10.0k** | 87k |
+| 114 | 🇧🇦 <a href="../developers/bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> | ▏ | 60k | **10.0k** | 105k |
 | 115 | 🇸🇳 <a href="../developers/senegal.md">Senegal</a> | ▏ | 17k | **9.8k** | 93k |
 | 116 | 🇧🇯 <a href="../developers/benin.md">Benin</a> | ▏ | 15k | **9.7k** | 111k |
 | 117 | 🇰🇼 <a href="../developers/kuwait.md">Kuwait</a> | ▏ | 27k | **9.3k** | 92k |
@@ -268,8 +268,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 247 | 🇼🇫 <a href="../developers/wallis-futuna.md">Wallis &amp; Futuna</a> | ▏ | 2 | **13** | 8 |
 | 248 | 🇧🇱 <a href="../developers/st-barthelemy.md">St. Barthélemy</a> | ▏ | 19 | **9** | 55 |
 | 249 | 🇳🇫 <a href="../developers/norfolk-island.md">Norfolk Island</a> | ▏ | 11 | **6** | 618 |
-
-<sub><b>No developers ranked yet (1):</b> 🇵🇲 <a href="../developers/st-pierre-miquelon.md">St. Pierre &amp; Miquelon</a></sub>
+| 250 | 🇵🇲 <a href="../developers/st-pierre-miquelon.md">St. Pierre &amp; Miquelon</a> | ▏ | — | **1** | 490 |
 
 
 ---

@@ -1001,13 +1001,13 @@
 | 165 | [Amdy Diop](https://github.com/amdyCode) <sub>&#64;amdyCode</sub> | **240** | 224 | 4 | 0 | 0 |
 | 166 | [Mohamed Bathily](https://github.com/mhdev-x) <sub>&#64;mhdev-x</sub> | **238** | 228 | 0 | 0 | 0 |
 | 167 | [Makhtar Diop](https://github.com/mkrdiop) <sub>&#64;mkrdiop</sub> | **238** | 182 | 37 | 7 | 0 |
-| 168 | [Mouhamed Sylla](https://github.com/mouhamedsylla) <sub>&#64;mouhamedsylla</sub> | **236** | 223 | 2 | 0 | 0 |
-| 169 | [Jeremie Mabiala](https://github.com/jnlandu) <sub>&#64;jnlandu</sub> | **235** | 149 | 60 | 3 | 0 |
-| 170 | [Mamadou Mb. Dione](https://github.com/mbayedione10) <sub>&#64;mbayedione10</sub> | **234** | 224 | 4 | 0 | 5 |
-| 171 | [Bachir Sy](https://github.com/bachMo) <sub>&#64;bachMo</sub> | **234** | 201 | 24 | 0 | 0 |
-| 172 | [Youssouf BB](https://github.com/j2B237) <sub>&#64;j2B237</sub> | **233** | 221 | 0 | 0 | 0 |
-| 173 | [Stephanos Langate](https://github.com/St5p85n) <sub>&#64;St5p85n</sub> | **233** | 172 | 26 | 0 | 4 |
-| 174 | [Jukoo](https://github.com/Jukoo) <sub>&#64;Jukoo</sub> | **233** | 170 | 49 | 1 | 3 |
+| 168 | [Jeremie Mabiala](https://github.com/jnlandu) <sub>&#64;jnlandu</sub> | **235** | 149 | 60 | 3 | 0 |
+| 169 | [Mamadou Mb. Dione](https://github.com/mbayedione10) <sub>&#64;mbayedione10</sub> | **234** | 224 | 4 | 0 | 5 |
+| 170 | [Bachir Sy](https://github.com/bachMo) <sub>&#64;bachMo</sub> | **234** | 201 | 24 | 0 | 0 |
+| 171 | [Youssouf BB](https://github.com/j2B237) <sub>&#64;j2B237</sub> | **233** | 221 | 0 | 0 | 0 |
+| 172 | [Stephanos Langate](https://github.com/St5p85n) <sub>&#64;St5p85n</sub> | **233** | 172 | 26 | 0 | 4 |
+| 173 | [Jukoo](https://github.com/Jukoo) <sub>&#64;Jukoo</sub> | **233** | 170 | 49 | 1 | 3 |
+| 174 | [Mouhamed Sylla](https://github.com/mouhamedsylla) <sub>&#64;mouhamedsylla</sub> | **232** | 220 | 2 | 0 | 0 |
 | 175 | [Al hussein Khouma/Full Stack Developper](https://github.com/moustapha96) <sub>&#64;moustapha96</sub> | **231** | 220 | 1 | 0 | 0 |
 | 176 | [Moussa Sow](https://github.com/Sow221) <sub>&#64;Sow221</sub> | **230** | 206 | 15 | 0 | 0 |
 | 177 | [Baye Lahad Dia](https://github.com/baye333) <sub>&#64;baye333</sub> | **230** | 180 | 3 | 0 | 0 |

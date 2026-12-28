@@ -5,7 +5,7 @@
 "country": {"code":"TO","name":"Tonga","slug":"tonga"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":3,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":29,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzODQ0NDgxMTk=","name":"Automated-Fact-Checking-Resources","nameWithOwner":"Cartus/Automated-Fact-Checking-Resources","url":"https://github.com/Cartus/Automated-Fact-Checking-Resources","description":"Links to conference/journal publications in automated fact-checking (resources for the TACL22/EMNLP23 paper).","stars":579,"forks":63,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2021-07-09T13:38:36Z","pushedAt":"2025-02-23T07:56:47Z","archived":false,"owner":{"login":"Cartus","name":"Zhijiang","type":"User","url":"https://github.com/Cartus","location":"Tonga","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxODgzNzkyMzE=","name":"AGGCN","nameWithOwner":"Cartus/AGGCN","url":"https://github.com/Cartus/AGGCN","description":"Attention Guided Graph Convolutional Networks for Relation Extraction (authors' PyTorch implementation for the ACL19 paper)","stars":435,"forks":88,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2019-05-24T07:59:48Z","pushedAt":"2022-03-22T18:07:16Z","archived":false,"owner":{"login":"Cartus","name":"Zhijiang","type":"User","url":"https://github.com/Cartus","location":"Tonga","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDONmhA1w","name":"mosip-tonga-admin-services","nameWithOwner":"Digital-Transformation-Tonga/mosip-tonga-admin-services","url":"https://github.com/Digital-Transformation-Tonga/mosip-tonga-admin-services","description":null,"stars":0,"forks":0,"primaryLanguage":"Java","license":{"spdxId":"MPL-2.0"},"createdAt":"2025-01-06T12:27:47Z","pushedAt":"2025-01-07T10:17:51Z","archived":false,"owner":{"login":"Digital-Transformation-Tonga","name":"Digital Transformation Tonga","type":"Organization","url":"https://github.com/Digital-Transformation-Tonga","location":"Tonga","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"},
   {"rank":100,"id":"R_kgDOOeY73g","name":"mosip-tonga-esignet","nameWithOwner":"Digital-Transformation-Tonga/mosip-tonga-esignet","url":"https://github.com/Digital-Transformation-Tonga/mosip-tonga-esignet","description":null,"stars":0,"forks":0,"primaryLanguage":"Java","license":{"spdxId":"MPL-2.0"},"createdAt":"2025-04-23T12:59:30Z","pushedAt":"2026-11-03T10:12:11Z","archived":false,"owner":{"login":"Digital-Transformation-Tonga","name":"Digital Transformation Tonga","type":"Organization","url":"https://github.com/Digital-Transformation-Tonga","location":"Tonga","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "c15f2edfadc56044",
-"updatedAt": "2026-12-28T19:56:19.193Z",
+"contentHash": "c189372149f46823",
+"updatedAt": "2026-12-28T22:09:18.584Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-28T19:56:19.193Z"
+"generatedAt": "2026-12-28T22:09:18.584Z"
 }

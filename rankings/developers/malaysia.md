@@ -753,9 +753,9 @@
 | 119 | [Farhan Syah](https://github.com/farhan-syah) <sub>&#64;farhan-syah</sub> | **138** | 41 | <sub>Malaysia</sub> |
 | 120 | [&#91;email&#93;](https://github.com/X601169957911) <sub>&#64;X601169957911</sub> | **138** | 10 | <sub>Malaysia</sub> |
 | 121 | [Yong Shean](https://github.com/yshean) <sub>&#64;yshean</sub> | **137** | 60 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 122 | [Thevesh Theva](https://github.com/Thevesh) <sub>&#64;Thevesh</sub> | **137** | 18 | <sub>Kuala Lumpur</sub> |
-| 123 | [ORCHORDS.COM](https://github.com/ORCHORDS) <sub>&#64;ORCHORDS</sub> | **136** | 2 | <sub>Malaysia</sub> |
-| 124 | [Pendakwah Teknologi](https://github.com/pendakwahteknologi) <sub>&#64;pendakwahteknologi</sub> | **135** | 24 | <sub>Malaysia</sub> |
+| 122 | [Pendakwah Teknologi](https://github.com/pendakwahteknologi) <sub>&#64;pendakwahteknologi</sub> | **137** | 24 | <sub>Malaysia</sub> |
+| 123 | [Thevesh Theva](https://github.com/Thevesh) <sub>&#64;Thevesh</sub> | **137** | 18 | <sub>Kuala Lumpur</sub> |
+| 124 | [ORCHORDS.COM](https://github.com/ORCHORDS) <sub>&#64;ORCHORDS</sub> | **137** | 2 | <sub>Malaysia</sub> |
 | 125 | [Zakria Al murissi](https://github.com/zakriaalmorissi) <sub>&#64;zakriaalmorissi</sub> | **134** | 7 | <sub>malaysia</sub> |
 | 126 | [Awis](https://github.com/qir4ni) <sub>&#64;qir4ni</sub> | **133** | 35 | <sub>Malaysia</sub> |
 | 127 | [rocketscream](https://github.com/rocketscream) <sub>&#64;rocketscream</sub> | **133** | 29 | <sub>Malaysia</sub> |

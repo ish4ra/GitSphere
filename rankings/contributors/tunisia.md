@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,298 followers</sub></td>
+<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,297 followers</sub></td>
 <td align="right"><b>1,068</b></td>
 <td align="right">988</td>
 <td align="right">75</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/Goodnight77"><img src="https://avatars.githubusercontent.com/u/117648012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goodnight77"><b>Mohamed Arbi</b></a><br><sub>&#64;Goodnight77 · 109 followers</sub></td>
+<td><a href="https://github.com/Goodnight77"><img src="https://avatars.githubusercontent.com/u/117648012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goodnight77"><b>Mohamed Arbi</b></a><br><sub>&#64;Goodnight77 · 110 followers</sub></td>
 <td align="right"><b>858</b></td>
 <td align="right">468</td>
 <td align="right">229</td>
@@ -983,11 +983,11 @@
 | 147 | [Dhia Ben Hamouda](https://github.com/Dhia-dbh) <sub>&#64;Dhia-dbh</sub> | **370** | 313 | 28 | 0 | 23 |
 | 148 | [Yousri Meftah](https://github.com/yousri-meftah) <sub>&#64;yousri-meftah</sub> | **369** | 350 | 8 | 0 | 1 |
 | 149 | [Ahmed Manai](https://github.com/Ahmed-Manai) <sub>&#64;Ahmed-Manai</sub> | **366** | 242 | 59 | 9 | 32 |
-| 150 | [Jaafar Harabi](https://github.com/jaafar-harabi) <sub>&#64;jaafar-harabi</sub> | **365** | 333 | 28 | 0 | 0 |
-| 151 | [Ahmed Attafi](https://github.com/Attafii) <sub>&#64;Attafii</sub> | **363** | 347 | 3 | 0 | 0 |
-| 152 | [Yassine Jedidi](https://github.com/Yassine-Jedidi) <sub>&#64;Yassine-Jedidi</sub> | **361** | 343 | 13 | 0 | 0 |
-| 153 | [Ayoub Nasraoui](https://github.com/Ayoub-45) <sub>&#64;Ayoub-45</sub> | **360** | 283 | 24 | 10 | 29 |
-| 154 | [Badii Boutar](https://github.com/Xdabier) <sub>&#64;Xdabier</sub> | **357** | 262 | 18 | 2 | 62 |
+| 150 | [Ahmed Attafi](https://github.com/Attafii) <sub>&#64;Attafii</sub> | **363** | 347 | 3 | 0 | 0 |
+| 151 | [Yassine Jedidi](https://github.com/Yassine-Jedidi) <sub>&#64;Yassine-Jedidi</sub> | **361** | 343 | 13 | 0 | 0 |
+| 152 | [Ayoub Nasraoui](https://github.com/Ayoub-45) <sub>&#64;Ayoub-45</sub> | **360** | 283 | 24 | 10 | 29 |
+| 153 | [Badii Boutar](https://github.com/Xdabier) <sub>&#64;Xdabier</sub> | **357** | 262 | 18 | 2 | 62 |
+| 154 | [Jaafar Harabi](https://github.com/jaafar-harabi) <sub>&#64;jaafar-harabi</sub> | **353** | 321 | 28 | 0 | 0 |
 | 155 | [Irad Bouzidi](https://github.com/irad-bouzidi) <sub>&#64;irad-bouzidi</sub> | **351** | 192 | 146 | 0 | 0 |
 | 156 | [Amjad Ben Hedhili](https://github.com/AmjadHD) <sub>&#64;AmjadHD</sub> | **349** | 164 | 124 | 2 | 52 |
 | 157 | [Soltani Ghaith](https://github.com/ghaithsoltani) <sub>&#64;ghaithsoltani</sub> | **345** | 264 | 11 | 0 | 17 |
@@ -1269,17 +1269,17 @@
 | 425 | [Adem Mami](https://github.com/AdemMami123) <sub>&#64;AdemMami123</sub> | **90** | 80 | 0 | 0 | 0 |
 | 426 | [amen2211](https://github.com/amen2211) <sub>&#64;amen2211</sub> | **89** | 71 | 0 | 0 | 0 |
 | 427 | [Yahia Mabrouk](https://github.com/yahiaelmabrouk) <sub>&#64;yahiaelmabrouk</sub> | **89** | 66 | 4 | 0 | 0 |
-| 428 | [Souhail Segni](https://github.com/souhailsegni) <sub>&#64;souhailsegni</sub> | **87** | 77 | 1 | 0 | 0 |
-| 429 | [Abdallah Ben Salem](https://github.com/AbdallahBS) <sub>&#64;AbdallahBS</sub> | **87** | 75 | 0 | 0 | 0 |
-| 430 | [Rayen Korbi](https://github.com/korbirayen) <sub>&#64;korbirayen</sub> | **87** | 72 | 2 | 3 | 0 |
-| 431 | [NourKaroui](https://github.com/nour-karoui) <sub>&#64;nour-karoui</sub> | **87** | 63 | 17 | 6 | 0 |
-| 432 | [Ismael Moctar Abbas](https://github.com/abbas001900) <sub>&#64;abbas001900</sub> | **86** | 74 | 0 | 0 | 0 |
-| 433 | [Med Mahdi Maarouf](https://github.com/medmahdimaarouf) <sub>&#64;medmahdimaarouf</sub> | **86** | 67 | 0 | 0 | 0 |
-| 434 | [Med Nour 24](https://github.com/MedNour24) <sub>&#64;MedNour24</sub> | **86** | 61 | 12 | 0 | 0 |
-| 435 | [Mehdi M&#39;tir](https://github.com/mehdi-mtir) <sub>&#64;mehdi-mtir</sub> | **86** | 52 | 0 | 0 | 0 |
-| 436 | [Mohamed Yassin Souid](https://github.com/Yassx00) <sub>&#64;Yassx00</sub> | **86** | 52 | 0 | 0 | 0 |
-| 437 | [achreftlili](https://github.com/achreftlili) <sub>&#64;achreftlili</sub> | **86** | 50 | 1 | 0 | 3 |
-| 438 | [Lilia Sfaxi](https://github.com/liliasfaxi) <sub>&#64;liliasfaxi</sub> | **85** | 76 | 2 | 0 | 2 |
+| 428 | [Lilia Sfaxi](https://github.com/liliasfaxi) <sub>&#64;liliasfaxi</sub> | **87** | 77 | 2 | 0 | 2 |
+| 429 | [Souhail Segni](https://github.com/souhailsegni) <sub>&#64;souhailsegni</sub> | **87** | 77 | 1 | 0 | 0 |
+| 430 | [Abdallah Ben Salem](https://github.com/AbdallahBS) <sub>&#64;AbdallahBS</sub> | **87** | 75 | 0 | 0 | 0 |
+| 431 | [Rayen Korbi](https://github.com/korbirayen) <sub>&#64;korbirayen</sub> | **87** | 72 | 2 | 3 | 0 |
+| 432 | [NourKaroui](https://github.com/nour-karoui) <sub>&#64;nour-karoui</sub> | **87** | 63 | 17 | 6 | 0 |
+| 433 | [Ismael Moctar Abbas](https://github.com/abbas001900) <sub>&#64;abbas001900</sub> | **86** | 74 | 0 | 0 | 0 |
+| 434 | [Med Mahdi Maarouf](https://github.com/medmahdimaarouf) <sub>&#64;medmahdimaarouf</sub> | **86** | 67 | 0 | 0 | 0 |
+| 435 | [Med Nour 24](https://github.com/MedNour24) <sub>&#64;MedNour24</sub> | **86** | 61 | 12 | 0 | 0 |
+| 436 | [Mehdi M&#39;tir](https://github.com/mehdi-mtir) <sub>&#64;mehdi-mtir</sub> | **86** | 52 | 0 | 0 | 0 |
+| 437 | [Mohamed Yassin Souid](https://github.com/Yassx00) <sub>&#64;Yassx00</sub> | **86** | 52 | 0 | 0 | 0 |
+| 438 | [achreftlili](https://github.com/achreftlili) <sub>&#64;achreftlili</sub> | **86** | 50 | 1 | 0 | 3 |
 | 439 | [Hela SA](https://github.com/helasaoudi) <sub>&#64;helasaoudi</sub> | **85** | 70 | 6 | 2 | 0 |
 | 440 | [Khalil Daoudi](https://github.com/KoLDXr00T) <sub>&#64;KoLDXr00T</sub> | **85** | 33 | 22 | 0 | 2 |
 | 441 | [Ghassen Ben Zahra](https://github.com/ghassenbenzahra123) <sub>&#64;ghassenbenzahra123</sub> | **85** | 5 | 72 | 3 | 1 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,244 discovered developers (944 awaiting measurement).
+- **Measured:** 1,300 of 2,245 discovered developers (945 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 5 of 154 in round 1.

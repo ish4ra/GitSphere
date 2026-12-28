@@ -108,10 +108,10 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/rubiin"><img src="https://avatars.githubusercontent.com/u/8222059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubiin"><b>Rubin Bhandari</b></a><br><sub>&#64;rubiin · 366 followers</sub></td>
-<td align="right"><b>4,919</b></td>
-<td align="right">4,674</td>
+<td align="right"><b>5,007</b></td>
+<td align="right">4,764</td>
 <td align="right">113</td>
-<td align="right">93</td>
+<td align="right">91</td>
 <td align="right">20</td>
 </tr>
 <tr>
@@ -1564,23 +1564,23 @@
 | 712 | [Prashant Karna](https://github.com/imprashant98) <sub>&#64;imprashant98</sub> | **62** | 47 | 0 | 0 | 0 |
 | 713 | [Kushal Niroula](https://github.com/niroula-kushal) <sub>&#64;niroula-kushal</sub> | **62** | 33 | 11 | 3 | 10 |
 | 714 | [Chhatra Bikram](https://github.com/shahchhatru) <sub>&#64;shahchhatru</sub> | **61** | 52 | 0 | 0 | 0 |
-| 715 | [NepMods](https://github.com/NepMods) <sub>&#64;NepMods</sub> | **61** | 47 | 7 | 0 | 1 |
-| 716 | [Binit Rupakheti](https://github.com/rupakhetibinit) <sub>&#64;rupakhetibinit</sub> | **61** | 45 | 6 | 0 | 4 |
-| 717 | [Suraj Basnet](https://github.com/SurajBasnet-developer) <sub>&#64;SurajBasnet-developer</sub> | **61** | 44 | 0 | 0 | 0 |
-| 718 | [Prashant Bhandari](https://github.com/PrashDev425) <sub>&#64;PrashDev425</sub> | **61** | 42 | 0 | 0 | 0 |
-| 719 | [Dhiraj Kafle](https://github.com/47dhiraj) <sub>&#64;47dhiraj</sub> | **60** | 57 | 0 | 0 | 0 |
-| 720 | [Pradip Dhakal](https://github.com/dhpradeep) <sub>&#64;dhpradeep</sub> | **60** | 53 | 0 | 0 | 0 |
-| 721 | [Laxman Jonchhen](https://github.com/LaxmanJonchhen12) <sub>&#64;LaxmanJonchhen12</sub> | **60** | 38 | 0 | 1 | 19 |
-| 722 | [Saugat Tiwari](https://github.com/saugat86) <sub>&#64;saugat86</sub> | **59** | 52 | 0 | 0 | 0 |
-| 723 | [Rohit Sharma](https://github.com/rohitaryal) <sub>&#64;rohitaryal</sub> | **59** | 51 | 3 | 0 | 2 |
-| 724 | [Rohan Thapa](https://github.com/rohanthapa123) <sub>&#64;rohanthapa123</sub> | **59** | 50 | 1 | 0 | 0 |
-| 725 | [shreedev sharma](https://github.com/shreedev706) <sub>&#64;shreedev706</sub> | **59** | 38 | 1 | 1 | 0 |
-| 726 | [Roshan Parajuli](https://github.com/0xrpj) <sub>&#64;0xrpj</sub> | **59** | 35 | 16 | 0 | 4 |
-| 727 | [Siddhartha joshi](https://github.com/cimplesid) <sub>&#64;cimplesid</sub> | **58** | 54 | 1 | 0 | 0 |
-| 728 | [rms-sth](https://github.com/rms-sth) <sub>&#64;rms-sth</sub> | **58** | 54 | 0 | 0 | 0 |
-| 729 | [Dipendra Bahadur Chand](https://github.com/dealbisac) <sub>&#64;dealbisac</sub> | **58** | 53 | 0 | 0 | 0 |
-| 730 | [Saral Bajracharya](https://github.com/saralbjr) <sub>&#64;saralbjr</sub> | **58** | 53 | 0 | 0 | 0 |
-| 731 | [Lalit Puri](https://github.com/laleet008) <sub>&#64;laleet008</sub> | **58** | 47 | 2 | 0 | 0 |
+| 715 | [Binit Rupakheti](https://github.com/rupakhetibinit) <sub>&#64;rupakhetibinit</sub> | **61** | 45 | 6 | 0 | 4 |
+| 716 | [Suraj Basnet](https://github.com/SurajBasnet-developer) <sub>&#64;SurajBasnet-developer</sub> | **61** | 44 | 0 | 0 | 0 |
+| 717 | [Prashant Bhandari](https://github.com/PrashDev425) <sub>&#64;PrashDev425</sub> | **61** | 42 | 0 | 0 | 0 |
+| 718 | [Dhiraj Kafle](https://github.com/47dhiraj) <sub>&#64;47dhiraj</sub> | **60** | 57 | 0 | 0 | 0 |
+| 719 | [Pradip Dhakal](https://github.com/dhpradeep) <sub>&#64;dhpradeep</sub> | **60** | 53 | 0 | 0 | 0 |
+| 720 | [Laxman Jonchhen](https://github.com/LaxmanJonchhen12) <sub>&#64;LaxmanJonchhen12</sub> | **60** | 38 | 0 | 1 | 19 |
+| 721 | [Saugat Tiwari](https://github.com/saugat86) <sub>&#64;saugat86</sub> | **59** | 52 | 0 | 0 | 0 |
+| 722 | [Rohit Sharma](https://github.com/rohitaryal) <sub>&#64;rohitaryal</sub> | **59** | 51 | 3 | 0 | 2 |
+| 723 | [Rohan Thapa](https://github.com/rohanthapa123) <sub>&#64;rohanthapa123</sub> | **59** | 50 | 1 | 0 | 0 |
+| 724 | [shreedev sharma](https://github.com/shreedev706) <sub>&#64;shreedev706</sub> | **59** | 38 | 1 | 1 | 0 |
+| 725 | [Roshan Parajuli](https://github.com/0xrpj) <sub>&#64;0xrpj</sub> | **59** | 35 | 16 | 0 | 4 |
+| 726 | [Siddhartha joshi](https://github.com/cimplesid) <sub>&#64;cimplesid</sub> | **58** | 54 | 1 | 0 | 0 |
+| 727 | [rms-sth](https://github.com/rms-sth) <sub>&#64;rms-sth</sub> | **58** | 54 | 0 | 0 | 0 |
+| 728 | [Dipendra Bahadur Chand](https://github.com/dealbisac) <sub>&#64;dealbisac</sub> | **58** | 53 | 0 | 0 | 0 |
+| 729 | [Saral Bajracharya](https://github.com/saralbjr) <sub>&#64;saralbjr</sub> | **58** | 53 | 0 | 0 | 0 |
+| 730 | [Lalit Puri](https://github.com/laleet008) <sub>&#64;laleet008</sub> | **58** | 47 | 2 | 0 | 0 |
+| 731 | [NepMods](https://github.com/NepMods) <sub>&#64;NepMods</sub> | **58** | 44 | 7 | 0 | 1 |
 | 732 | [Ronak Raj Rauniyar](https://github.com/Ronakkkkk) <sub>&#64;Ronakkkkk</sub> | **58** | 44 | 12 | 0 | 0 |
 | 733 | [Krishesh shrestha](https://github.com/Krishesh) <sub>&#64;Krishesh</sub> | **58** | 41 | 3 | 0 | 0 |
 | 734 | [Arun Bhandari](https://github.com/bhandariarun) <sub>&#64;bhandariarun</sub> | **58** | 20 | 9 | 0 | 5 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,378 of 2,488 discovered developers (1,110 awaiting measurement).
+- **Measured:** 1,378 of 2,493 discovered developers (1,115 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

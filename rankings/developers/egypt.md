@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/BitTheByte"><img src="https://avatars.githubusercontent.com/u/16452985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BitTheByte"><b>Ahmed Ezzat</b></a><br><sub>&#64;BitTheByte</sub></td>
-<td align="right"><b>418</b></td>
+<td align="right"><b>419</b></td>
 <td align="right">40</td>
 <td><sub>Cairo , Egypt</sub></td>
 </tr>
@@ -1125,8 +1125,8 @@
 | 483 | [Aisha Tarek](https://github.com/Aishatarek) <sub>&#64;Aishatarek</sub> | **131** | 65 | <sub>Egypt</sub> |
 | 484 | [Mohamed Ahmed Gwiada](https://github.com/mohaamedahmed204-jpg) <sub>&#64;mohaamedahmed204-jpg</sub> | **131** | 29 | <sub>Alexandria, Egypt</sub> |
 | 485 | [Bassant Yasser](https://github.com/Bassantyasser043) <sub>&#64;Bassantyasser043</sub> | **131** | 27 | <sub>Alexandria, Egypt</sub> |
-| 486 | [Ahmed Elrefaey](https://github.com/a7medev) <sub>&#64;a7medev</sub> | **130** | 61 | <sub>Cairo, Egypt</sub> |
-| 487 | [Pavly Gerges (pavl&#95;g)](https://github.com/pavly-gerges) <sub>&#64;pavly-gerges</sub> | **129** | 158 | <sub>Cairo, Egypt</sub> |
+| 486 | [Pavly Gerges (pavl&#95;g)](https://github.com/pavly-gerges) <sub>&#64;pavly-gerges</sub> | **130** | 158 | <sub>Cairo, Egypt</sub> |
+| 487 | [Ahmed Elrefaey](https://github.com/a7medev) <sub>&#64;a7medev</sub> | **130** | 61 | <sub>Cairo, Egypt</sub> |
 | 488 | [Ahmed Moustafa](https://github.com/geekahmed) <sub>&#64;geekahmed</sub> | **129** | 130 | <sub>Cairo, Egypt</sub> |
 | 489 | [Abdulrahman Badawy](https://github.com/abdoBadawy74) <sub>&#64;abdoBadawy74</sub> | **129** | 120 | <sub>Beni suef</sub> |
 | 490 | [Moataz Badawy](https://github.com/MoatazBadawy) <sub>&#64;MoatazBadawy</sub> | **129** | 71 | <sub>Cairo</sub> |

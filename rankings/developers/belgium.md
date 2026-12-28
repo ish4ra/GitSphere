@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/jenssegers"><img src="https://avatars.githubusercontent.com/u/194377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jenssegers"><b>Jens Segers</b></a><br><sub>&#64;jenssegers</sub></td>
-<td align="right"><b>1,777</b></td>
+<td align="right"><b>1,778</b></td>
 <td align="right">55</td>
 <td><sub>Ghent, Belgium</sub></td>
 </tr>

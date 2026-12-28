@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/slikts"><img src="https://avatars.githubusercontent.com/u/137872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slikts"><b>Reinis Ivanovs</b></a><br><sub>&#64;slikts</sub></td>
 <td align="right"><b>136</b></td>
-<td align="right">231</td>
+<td align="right">232</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>

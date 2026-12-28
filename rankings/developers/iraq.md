@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><a href="https://github.com/ultradevx"><img src="https://avatars.githubusercontent.com/u/77267002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ultradevx"><b>Mohammed Khalid</b></a><br><sub>&#64;ultradevx</sub></td>
 <td align="right"><b>75</b></td>
-<td align="right">42</td>
+<td align="right">45</td>
 <td><sub>Iraq, Krd, Erbil</sub></td>
 </tr>
 <tr>

@@ -107,7 +107,7 @@
   {"rank":98,"id":"MDQ6VXNlcjEwMzY0MDEy","login":"abuti","name":"Besufekad Negussie Gebregziabher","url":"https://github.com/abuti","avatarUrl":"https://avatars.githubusercontent.com/u/10364012?s=80&v=4","followers":138,"publicRepos":23,"location":"Ethiopia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":99,"id":"MDQ6VXNlcjQ0MTkwMDIz","login":"baydisng13","name":"Theodore Negusu","url":"https://github.com/baydisng13","avatarUrl":"https://avatars.githubusercontent.com/u/44190023?s=80&v=4","followers":137,"publicRepos":62,"location":"Ethiopia, A.A","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":100,"id":"MDQ6VXNlcjY0ODExNDMz","login":"Besufikad17","name":"Besufikad Micheal","url":"https://github.com/Besufikad17","avatarUrl":"https://avatars.githubusercontent.com/u/64811433?s=80&v=4","followers":132,"publicRepos":98,"location":"Addis Ababa, Ethiopia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":101,"id":"MDQ6VXNlcjY1OTQ4MTE0","login":"kumsa-Mergia","name":"Kumsa Mergia","url":"https://github.com/kumsa-Mergia","avatarUrl":"https://avatars.githubusercontent.com/u/65948114?s=80&v=4","followers":132,"publicRepos":41,"location":"Addis Ababa, Ethiopia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
+  {"rank":101,"id":"MDQ6VXNlcjY1OTQ4MTE0","login":"kumsa-Mergia","name":"Kumsa Mergia","url":"https://github.com/kumsa-Mergia","avatarUrl":"https://avatars.githubusercontent.com/u/65948114?s=80&v=4","followers":132,"publicRepos":42,"location":"Addis Ababa, Ethiopia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":102,"id":"U_kgDOBoyEew","login":"iamTadaeltadi","name":"Tadaeel Shewarega","url":"https://github.com/iamTadaeltadi","avatarUrl":"https://avatars.githubusercontent.com/u/109872251?s=80&v=4","followers":131,"publicRepos":47,"location":"Ethiopia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":103,"id":"MDQ6VXNlcjY2MTc4MjI1","login":"Manuel-heav","name":"Amanuael Kebede","url":"https://github.com/Manuel-heav","avatarUrl":"https://avatars.githubusercontent.com/u/66178225?s=80&v=4","followers":123,"publicRepos":108,"location":"Addis Ababa, Ethiopia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":104,"id":"MDQ6VXNlcjg4NDYwNTE0","login":"mrnpro","name":"Natnael Fikadu","url":"https://github.com/mrnpro","avatarUrl":"https://avatars.githubusercontent.com/u/88460514?s=80&v=4","followers":123,"publicRepos":89,"location":"Ethiopia , Addis Ababa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCAtK1g","login":"Leta-Asefa","name":"Leta Asefa","url":"https://github.com/Leta-Asefa","avatarUrl":"https://avatars.githubusercontent.com/u/134957782?s=80&v=4","followers":17,"publicRepos":44,"location":"Ethiopia - Addis Ababa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"MDQ6VXNlcjYxNTQ2MzA0","login":"AtoBrightSide","name":"Abel Mesele","url":"https://github.com/AtoBrightSide","avatarUrl":"https://avatars.githubusercontent.com/u/61546304?s=80&v=4","followers":17,"publicRepos":41,"location":"Addis Ababa, Ethiopia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "18362acae9c34fed",
-"updatedAt": "2026-12-28T21:25:22.424Z",
+"contentHash": "b28d5acd64da3445",
+"updatedAt": "2026-12-28T22:09:18.584Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T21:25:22.424Z"
+"generatedAt": "2026-12-28T22:09:18.584Z"
 }

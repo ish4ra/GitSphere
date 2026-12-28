@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/bwhaley"><img src="https://avatars.githubusercontent.com/u/503816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bwhaley"><b>Ben Whaley</b></a><br><sub>&#64;bwhaley</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">86</td>
+<td><sub>Here, now</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/shayanheidari01"><img src="https://avatars.githubusercontent.com/u/119259115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shayanheidari01"><b>Shayan Heidari</b></a><br><sub>&#64;shayanheidari01</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">28</td>
 <td><sub>Afghanistan/Kabul</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/bwhaley"><img src="https://avatars.githubusercontent.com/u/503816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bwhaley"><b>Ben Whaley</b></a><br><sub>&#64;bwhaley</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">86</td>
-<td><sub>Here, now</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -1679,7 +1679,7 @@
 | Khost | 5 | ▏ | #33 <a href="https://github.com/Hussain-hamim">&#64;Hussain-hamim</a> |
 | Afghanistan-Herat | 4 | ▏ | #2 <a href="https://github.com/sghr-sdqi">&#64;sghr-sdqi</a> |
 | Nangarhar | 4 | ▏ | #150 <a href="https://github.com/walid-mashal">&#64;walid-mashal</a> |
-| Here | 3 | ▏ | #20 <a href="https://github.com/bwhaley">&#64;bwhaley</a> |
+| Here | 3 | ▏ | #19 <a href="https://github.com/bwhaley">&#64;bwhaley</a> |
 | Kandahar Afghanistan | 3 | ▏ | #512 <a href="https://github.com/fazalullahibrahimi">&#64;fazalullahibrahimi</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

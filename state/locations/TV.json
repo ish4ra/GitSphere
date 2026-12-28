@@ -1,15 +1,16 @@
 {
 "schemaVersion": 3,
 "country": "TV",
-"round": 2,
-"roundStartedAt": "2026-12-13T05:27:34.820Z",
+"round": 3,
+"roundStartedAt": "2026-12-28T21:46:10.126Z",
 "terms": {"count":21,"fingerprint":"21:9e0b4d19"},
-"termIndex": 21,
+"termIndex": 0,
 "specIndex": 0,
 "active": null,
 "unresolved": [],
 "completedRounds": [
-  {"round":1,"startedAt":"2026-11-24T11:14:12.071Z","completedAt":"2026-12-13T05:27:34.820Z","terms":21,"unresolved":0}
+  {"round":1,"startedAt":"2026-11-24T11:14:12.071Z","completedAt":"2026-12-13T05:27:34.820Z","terms":21,"unresolved":0},
+  {"round":2,"startedAt":"2026-12-13T05:27:34.820Z","completedAt":"2026-12-28T21:46:10.126Z","terms":21,"unresolved":0}
 ],
 "stats": {"requests":84,"pages":84,"accounts":78},
 "updatedAt": "2026-12-28T19:30:27.282Z"

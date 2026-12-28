@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;281k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;285k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DO.json">JSON</a>
 
 </div>
 
@@ -35,6 +35,15 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><a href="https://github.com/pcbeingused33"><img src="https://avatars.githubusercontent.com/u/82875882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pcbeingused33"><b>Alex Castillo González</b></a><br><sub>&#64;pcbeingused33 · 21 followers</sub></td>
+<td align="right"><b>14,821</b></td>
+<td align="right">6,013</td>
+<td align="right">8,266</td>
+<td align="right">2</td>
+<td align="right">438</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><a href="https://github.com/dkropachev"><img src="https://avatars.githubusercontent.com/u/40304587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dkropachev"><b>Dmitry Kropachev</b></a><br><sub>&#64;dkropachev · 15 followers</sub></td>
 <td align="right"><b>12,718</b></td>
 <td align="right">4,813</td>
@@ -43,22 +52,13 @@
 <td align="right">2,325</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
 <td><a href="https://github.com/kaioken"><img src="https://avatars.githubusercontent.com/u/118385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaioken"><b>Max Castro</b></a><br><sub>&#64;kaioken · 84 followers</sub></td>
 <td align="right"><b>11,459</b></td>
 <td align="right">7,548</td>
 <td align="right">2,913</td>
 <td align="right">996</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/pcbeingused33"><img src="https://avatars.githubusercontent.com/u/82875882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pcbeingused33"><b>Alex Castillo González</b></a><br><sub>&#64;pcbeingused33 · 21 followers</sub></td>
-<td align="right"><b>10,891</b></td>
-<td align="right">4,201</td>
-<td align="right">6,191</td>
-<td align="right">2</td>
-<td align="right">395</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -1868,9 +1868,9 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Alex Castillo González](https://github.com/pcbeingused33) <sub>&#64;pcbeingused33</sub> | **6,191** | #4 |
-| 🥈 | [Dmitry Kropachev](https://github.com/dkropachev) <sub>&#64;dkropachev</sub> | **4,006** | #2 |
-| 🥉 | [Max Castro](https://github.com/kaioken) <sub>&#64;kaioken</sub> | **2,913** | #3 |
+| 🥇 | [Alex Castillo González](https://github.com/pcbeingused33) <sub>&#64;pcbeingused33</sub> | **8,266** | #2 |
+| 🥈 | [Dmitry Kropachev](https://github.com/dkropachev) <sub>&#64;dkropachev</sub> | **4,006** | #3 |
+| 🥉 | [Max Castro](https://github.com/kaioken) <sub>&#64;kaioken</sub> | **2,913** | #4 |
 | 4 | [Adel Rodríguez](https://github.com/adelrodriguez) <sub>&#64;adelrodriguez</sub> | **1,234** | #12 |
 | 5 | [Eduardo Burgos](https://github.com/eburgos) <sub>&#64;eburgos</sub> | **949** | #8 |
 | 6 | [James Pichardo](https://github.com/ubercylon8) <sub>&#64;ubercylon8</sub> | **922** | #6 |
@@ -1886,8 +1886,8 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Dmitry Kropachev](https://github.com/dkropachev) <sub>&#64;dkropachev</sub> | **1,541** | #2 |
-| 🥈 | [Max Castro](https://github.com/kaioken) <sub>&#64;kaioken</sub> | **996** | #3 |
+| 🥇 | [Dmitry Kropachev](https://github.com/dkropachev) <sub>&#64;dkropachev</sub> | **1,541** | #3 |
+| 🥈 | [Max Castro](https://github.com/kaioken) <sub>&#64;kaioken</sub> | **996** | #4 |
 | 🥉 | [xeno097](https://github.com/xeno097) <sub>&#64;xeno097</sub> | **574** | #50 |
 | 4 | [Jadhiel Vélez](https://github.com/Jadhielv) <sub>&#64;Jadhielv</sub> | **280** | #48 |
 | 5 | [Jason Guo](https://github.com/Xaroz) <sub>&#64;Xaroz</sub> | **254** | #97 |
@@ -1904,11 +1904,11 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Dmitry Kropachev](https://github.com/dkropachev) <sub>&#64;dkropachev</sub> | **2,325** | #2 |
+| 🥇 | [Dmitry Kropachev](https://github.com/dkropachev) <sub>&#64;dkropachev</sub> | **2,325** | #3 |
 | 🥈 | [José Saúl Burgos](https://github.com/Osmait) <sub>&#64;Osmait</sub> | **869** | #14 |
 | 🥉 | [Cervantes Hernandez](https://github.com/cervantesh) <sub>&#64;cervantesh</sub> | **615** | #9 |
 | 4 | [Adel Rodríguez](https://github.com/adelrodriguez) <sub>&#64;adelrodriguez</sub> | **446** | #12 |
-| 5 | [Alex Castillo González](https://github.com/pcbeingused33) <sub>&#64;pcbeingused33</sub> | **395** | #4 |
+| 5 | [Alex Castillo González](https://github.com/pcbeingused33) <sub>&#64;pcbeingused33</sub> | **438** | #2 |
 | 6 | [Henfry De Los Santos](https://github.com/henfrydls) <sub>&#64;henfrydls</sub> | **319** | #10 |
 | 7 | [Adrian Alvarez Gonzalez](https://github.com/AlvaGonz) <sub>&#64;AlvaGonz</sub> | **306** | #22 |
 | 8 | [Victor Rosario](https://github.com/Victor1890) <sub>&#64;Victor1890</sub> | **298** | #36 |

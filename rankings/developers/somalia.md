@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><a href="https://github.com/engabdullah-2024"><img src="https://avatars.githubusercontent.com/u/173546517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engabdullah-2024"><b>Abdullah Ali</b></a><br><sub>&#64;engabdullah-2024</sub></td>
 <td align="right"><b>137</b></td>
-<td align="right">174</td>
+<td align="right">173</td>
 <td><sub>Somalia</sub></td>
 </tr>
 <tr>

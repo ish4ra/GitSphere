@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;256k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;257k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UG.json">JSON</a>
 
 </div>
 
@@ -71,6 +71,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/PerezChris99"><img src="https://avatars.githubusercontent.com/u/48088622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerezChris99"><b>Perez Chris</b></a><br><sub>&#64;PerezChris99 · 203 followers</sub></td>
+<td align="right"><b>3,804</b></td>
+<td align="right">3,368</td>
+<td align="right">386</td>
+<td align="right">42</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/CalvinMagezi"><img src="https://avatars.githubusercontent.com/u/30309553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CalvinMagezi"><b>Calvin Magezi</b></a><br><sub>&#64;CalvinMagezi · 26 followers</sub></td>
 <td align="right"><b>3,560</b></td>
 <td align="right">1,977</td>
@@ -79,7 +88,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/afuchat1"><img src="https://avatars.githubusercontent.com/u/213298548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afuchat1"><b>afuchat</b></a><br><sub>&#64;afuchat1 · 5 followers</sub></td>
 <td align="right"><b>3,541</b></td>
 <td align="right">3,321</td>
@@ -88,7 +97,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/khanblair"><img src="https://avatars.githubusercontent.com/u/116626135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khanblair"><b>Blair Khan</b></a><br><sub>&#64;khanblair · 5 followers</sub></td>
 <td align="right"><b>3,010</b></td>
 <td align="right">2,653</td>
@@ -97,7 +106,7 @@
 <td align="right">170</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/Marcelofury"><img src="https://avatars.githubusercontent.com/u/183498535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcelofury"><b>BUTERA MARCEL</b></a><br><sub>&#64;Marcelofury · 36 followers</sub></td>
 <td align="right"><b>2,863</b></td>
 <td align="right">2,776</td>
@@ -106,7 +115,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/has2k1"><img src="https://avatars.githubusercontent.com/u/780341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/has2k1"><b>Hassan Kibirige</b></a><br><sub>&#64;has2k1 · 305 followers</sub></td>
 <td align="right"><b>2,844</b></td>
 <td align="right">2,251</td>
@@ -115,22 +124,13 @@
 <td align="right">24</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/jabahum"><img src="https://avatars.githubusercontent.com/u/24471994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jabahum"><b>Jabar Jeremy</b></a><br><sub>&#64;jabahum · 84 followers</sub></td>
 <td align="right"><b>2,823</b></td>
 <td align="right">1,812</td>
 <td align="right">886</td>
 <td align="right">98</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/PerezChris99"><img src="https://avatars.githubusercontent.com/u/48088622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerezChris99"><b>Perez Chris</b></a><br><sub>&#64;PerezChris99 · 203 followers</sub></td>
-<td align="right"><b>2,780</b></td>
-<td align="right">2,415</td>
-<td align="right">319</td>
-<td align="right">41</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -1868,16 +1868,16 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Calvin Magezi](https://github.com/CalvinMagezi) <sub>&#64;CalvinMagezi</sub> | **1,546** | #6 |
-| 🥈 | [Jabar Jeremy](https://github.com/jabahum) <sub>&#64;jabahum</sub> | **886** | #11 |
+| 🥇 | [Calvin Magezi](https://github.com/CalvinMagezi) <sub>&#64;CalvinMagezi</sub> | **1,546** | #7 |
+| 🥈 | [Jabar Jeremy](https://github.com/jabahum) <sub>&#64;jabahum</sub> | **886** | #12 |
 | 🥉 | [Herman Muhereza](https://github.com/mherman22) <sub>&#64;mherman22</sub> | **823** | #16 |
 | 4 | [G-kirira](https://github.com/GaspardKirira) <sub>&#64;GaspardKirira</sub> | **767** | #2 |
-| 5 | [Hassan Kibirige](https://github.com/has2k1) <sub>&#64;has2k1</sub> | **537** | #10 |
+| 5 | [Hassan Kibirige](https://github.com/has2k1) <sub>&#64;has2k1</sub> | **537** | #11 |
 | 6 | [jnsereko](https://github.com/jnsereko) <sub>&#64;jnsereko</sub> | **499** | #25 |
 | 7 | [Tibesigwa Dankan](https://github.com/Tibz-Dankan) <sub>&#64;Tibz-Dankan</sub> | **403** | #36 |
 | 8 | [Charles Olupot](https://github.com/carapai) <sub>&#64;carapai</sub> | **401** | #19 |
-| 9 | [Alex Kiyingi](https://github.com/AlexanderKiyingi) <sub>&#64;AlexanderKiyingi</sub> | **374** | #17 |
-| 10 | [Maku Mazakpe](https://github.com/ma-za-kpe) <sub>&#64;ma-za-kpe</sub> | **368** | #41 |
+| 9 | [Perez Chris](https://github.com/PerezChris99) <sub>&#64;PerezChris99</sub> | **386** | #6 |
+| 10 | [Alex Kiyingi](https://github.com/AlexanderKiyingi) <sub>&#64;AlexanderKiyingi</sub> | **374** | #17 |
 
 </details>
 
@@ -1892,7 +1892,7 @@
 | 4 | [Herman Muhereza](https://github.com/mherman22) <sub>&#64;mherman22</sub> | **190** | #16 |
 | 5 | [Edwin P. Magezi](https://github.com/edwinmp) <sub>&#64;edwinmp</sub> | **160** | #315 |
 | 6 | [APIPAWE KATOTO](https://github.com/Katotodan) <sub>&#64;Katotodan</sub> | **110** | #55 |
-| 7 | [Jabar Jeremy](https://github.com/jabahum) <sub>&#64;jabahum</sub> | **98** | #11 |
+| 7 | [Jabar Jeremy](https://github.com/jabahum) <sub>&#64;jabahum</sub> | **98** | #12 |
 | 8 | [BAGOMBEKA JOB](https://github.com/BAGOMBEKA-JOB-DEV) <sub>&#64;BAGOMBEKA-JOB-DEV</sub> | **90** | #3 |
 | 9 | [Pius Rubangakene](https://github.com/pirupius) <sub>&#64;pirupius</sub> | **84** | #98 |
 | 10 | [MAKOBA REAGAN PATRICK](https://github.com/reagan-meant) <sub>&#64;reagan-meant</sub> | **79** | #159 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 1,841 discovered developers (541 awaiting measurement).
+- **Measured:** 1,300 of 1,843 discovered developers (543 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 28 of 169 in round 1.
+- **Location discovery:** term 31 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

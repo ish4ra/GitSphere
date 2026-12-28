@@ -101,7 +101,7 @@
   {"rank":92,"id":"MDQ6VXNlcjYzNTY4MDkw","login":"RedHatPentester","name":"Nana Sei Anyemedu","url":"https://github.com/RedHatPentester","avatarUrl":"https://avatars.githubusercontent.com/u/63568090?s=80&v=4","followers":144,"publicRepos":8,"location":"Accra Ghana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":93,"id":"U_kgDOBhz9xg","login":"Aristocratjnr","name":"Obuobi Ayim David","url":"https://github.com/Aristocratjnr","avatarUrl":"https://avatars.githubusercontent.com/u/102563270?s=80&v=4","followers":138,"publicRepos":65,"location":"Accra , Ghana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":94,"id":"MDQ6VXNlcjczNDY0OTIx","login":"DavidLivingstoneHini","name":"Livingstone David Kwame Hini","url":"https://github.com/DavidLivingstoneHini","avatarUrl":"https://avatars.githubusercontent.com/u/73464921?s=80&v=4","followers":138,"publicRepos":50,"location":"Accra, Ghana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":95,"id":"U_kgDOCvTcOg","login":"00xcyd","name":"00xcyd","url":"https://github.com/00xcyd","avatarUrl":"https://avatars.githubusercontent.com/u/183819322?s=80&v=4","followers":138,"publicRepos":47,"location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":95,"id":"U_kgDOCvTcOg","login":"00xcyd","name":"00xcyd","url":"https://github.com/00xcyd","avatarUrl":"https://avatars.githubusercontent.com/u/183819322?s=80&v=4","followers":137,"publicRepos":47,"location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":96,"id":"MDQ6VXNlcjM5ODE0NTQy","login":"MoQuayson","name":"Moses Quayson","url":"https://github.com/MoQuayson","avatarUrl":"https://avatars.githubusercontent.com/u/39814542?s=80&v=4","followers":136,"publicRepos":26,"location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":97,"id":"U_kgDODMgwoQ","login":"kojowiafe-dev","name":"𐌊ꝊᏝꝊ...〄","url":"https://github.com/kojowiafe-dev","avatarUrl":"https://avatars.githubusercontent.com/u/214446241?s=80&v=4","followers":134,"publicRepos":31,"location":"Accra, Ghana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":98,"id":"U_kgDOBZSZZA","login":"RealHope1","name":"Gideon_Opoku","url":"https://github.com/RealHope1","avatarUrl":"https://avatars.githubusercontent.com/u/93624676?s=80&v=4","followers":132,"publicRepos":20,"location":"GHANA","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCJDPjA","login":"Edem-Amet","name":"Ametepeh Edem Emmanuel","url":"https://github.com/Edem-Amet","avatarUrl":"https://avatars.githubusercontent.com/u/143708044?s=80&v=4","followers":22,"publicRepos":20,"location":"Accra, Ghana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":1000,"id":"MDQ6VXNlcjU4MzExMjI=","login":"kermakaze","name":"Elvis","url":"https://github.com/kermakaze","avatarUrl":"https://avatars.githubusercontent.com/u/5831122?s=80&v=4","followers":22,"publicRepos":18,"location":"Accra Ghana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "e2f421b28fa7dd03",
-"updatedAt": "2026-12-28T20:41:11.087Z",
+"contentHash": "1cf7c6f38ca5a503",
+"updatedAt": "2026-12-28T22:09:18.584Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T20:41:11.087Z"
+"generatedAt": "2026-12-28T22:09:18.584Z"
 }

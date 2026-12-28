@@ -5,7 +5,7 @@
 "country": {"code":"TF","name":"French Southern Territories","slug":"french-southern-territories"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":48,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":15,"terms":27,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":48,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":18,"terms":27,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2ODQwODk1Mw==","name":"jus","nameWithOwner":"seeschloss/jus","url":"https://github.com/seeschloss/jus","description":"jus - Just Upload Stuff","stars":17,"forks":2,"primaryLanguage":"PHP","license":{"spdxId":"GPL-3.0"},"createdAt":"2016-09-16T19:28:12Z","pushedAt":"2026-10-21T15:11:11Z","archived":false,"owner":{"login":"seeschloss","name":"SeeSchloß","type":"User","url":"https://github.com/seeschloss","location":"Port-aux-Français","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTgxMjExNg==","name":"francedom","nameWithOwner":"seeschloss/francedom","url":"https://github.com/seeschloss/francedom","description":"Projection D3js avec France + DOM + TOM","stars":10,"forks":2,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2013-08-01T08:44:03Z","pushedAt":"2015-05-06T08:42:45Z","archived":false,"owner":{"login":"seeschloss","name":"SeeSchloß","type":"User","url":"https://github.com/seeschloss","location":"Port-aux-Français","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"},
@@ -56,8 +56,8 @@
   {"rank":47,"id":"R_kgDOLAO6zw","name":"python-","nameWithOwner":"Zzl-0/python-","url":"https://github.com/Zzl-0/python-","description":"个人学习使用的爬虫案例","stars":0,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2024-01-03T08:33:33Z","pushedAt":"2024-01-03T08:44:40Z","archived":false,"owner":{"login":"Zzl-0","name":"Zzl_like","type":"User","url":"https://github.com/Zzl-0","location":"31076 ,Breitenberg Tunnel ,Port Alannaberg ,Connecticut ,French Southern Territories","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"},
   {"rank":48,"id":"R_kgDOJoIWmg","name":"WeChatAPP_faceRecognition","nameWithOwner":"Zzl-0/WeChatAPP_faceRecognition","url":"https://github.com/Zzl-0/WeChatAPP_faceRecognition","description":null,"stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-05-27T06:42:39Z","pushedAt":"2023-05-27T07:38:17Z","archived":false,"owner":{"login":"Zzl-0","name":"Zzl_like","type":"User","url":"https://github.com/Zzl-0","location":"31076 ,Breitenberg Tunnel ,Port Alannaberg ,Connecticut ,French Southern Territories","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "35c2dfe31fb8a3b1",
-"updatedAt": "2026-12-28T19:56:19.193Z",
+"contentHash": "b671a2950d5c7a93",
+"updatedAt": "2026-12-28T22:09:18.584Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-28T19:56:19.193Z"
+"generatedAt": "2026-12-28T22:09:18.584Z"
 }
