@@ -783,7 +783,7 @@
 | 149 | [Samuel Twumasi](https://github.com/samtuga1) <sub>&#64;samtuga1</sub> | **103** | 106 | <sub>Ghana</sub> |
 | 150 | [Christian Agyapong](https://github.com/ChristianAgyapong) <sub>&#64;ChristianAgyapong</sub> | **103** | 61 | <sub>Accra Newtown, Greater Accra, G…</sub> |
 | 151 | [Braswell Kenneth Azu Junior](https://github.com/braswelljr) <sub>&#64;braswelljr</sub> | **102** | 57 | <sub>Ghana</sub> |
-| 152 | [Packet Dismantler](https://github.com/kobbycyber) <sub>&#64;kobbycyber</sub> | **100** | 708 | <sub>Ghana</sub> |
+| 152 | [Packet Dismantler](https://github.com/kobbycyber) <sub>&#64;kobbycyber</sub> | **101** | 708 | <sub>Ghana</sub> |
 | 153 | [Kennedy Owusu](https://github.com/kennedyowusu) <sub>&#64;kennedyowusu</sub> | **100** | 147 | <sub>Accra, Ghana</sub> |
 | 154 | [Alex Teye Ametepey](https://github.com/aa-Teye) <sub>&#64;aa-Teye</sub> | **100** | 40 | <sub>Ghana</sub> |
 | 155 | [Kojo Nhyira](https://github.com/KojoNhyira) <sub>&#64;KojoNhyira</sub> | **100** | 3 | <sub>Ghana</sub> |

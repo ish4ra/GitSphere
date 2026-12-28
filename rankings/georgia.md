@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/omarchy-spaces"><b>tornikegomareli/omarchy-spaces</b></a><br><sub>See what runs on every workspace. An Omarchy bar widget that shows the apps open on each workspace.</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>268</b></td>
 <td align="right">47</td>
 <td>JavaScript</td>
 </tr>

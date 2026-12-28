@@ -5,7 +5,7 @@
 "country": {"code":"UM","name":"U.S. Outlying Islands","slug":"u-s-outlying-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":16,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":3,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":16,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":29,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCArewA","login":"IiDxmon","name":"Isolated Island Demon 𓄋","url":"https://github.com/IiDxmon","avatarUrl":"https://avatars.githubusercontent.com/u/134930112?s=80&v=4","followers":89,"publicRepos":1,"location":"Wake Island","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjcyNjE4ODg=","login":"OgJAkFy8","name":"Erik JA","url":"https://github.com/OgJAkFy8","avatarUrl":"https://avatars.githubusercontent.com/u/7261888?s=80&v=4","followers":4,"publicRepos":12,"location":"Navassa Island","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-27"},
@@ -24,8 +24,8 @@
   {"rank":15,"id":"MDQ6VXNlcjIyMzk4MjM5","login":"kaylie30","name":"Schmidt","url":"https://github.com/kaylie30","avatarUrl":"https://avatars.githubusercontent.com/u/22398239?s=80&v=4","followers":0,"publicRepos":0,"location":"United States Minor Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":16,"id":"U_kgDOBdv9yQ","login":"session96706","name":"Jordan S.","url":"https://github.com/session96706","avatarUrl":"https://avatars.githubusercontent.com/u/98303433?s=80&v=4","followers":0,"publicRepos":0,"location":"U.S. Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "045a5a88e39ad7a0",
-"updatedAt": "2026-12-28T03:27:49.862Z",
+"contentHash": "fbcfa01b04702800",
+"updatedAt": "2026-12-28T04:55:53.135Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-28T03:27:49.862Z"
+"generatedAt": "2026-12-28T04:55:53.135Z"
 }

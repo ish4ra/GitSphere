@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yujincheng08"><img src="https://avatars.githubusercontent.com/u/5022927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yujincheng08"><b>LoveSy</b></a><br><sub>&#64;yujincheng08</sub></td>
-<td align="right"><b>5,882</b></td>
+<td align="right"><b>5,884</b></td>
 <td align="right">124</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/roboticcam"><img src="https://avatars.githubusercontent.com/u/13326498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roboticcam"><b>Prof Richard Xu 徐亦达教授</b></a><br><sub>&#64;roboticcam</sub></td>
-<td align="right"><b>5,514</b></td>
+<td align="right"><b>5,515</b></td>
 <td align="right">17</td>
 <td><sub>Hong Kong</sub></td>
 </tr>

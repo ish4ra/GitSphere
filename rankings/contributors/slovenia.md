@@ -987,14 +987,14 @@
 | 151 | [Jaka Černetič](https://github.com/jakecernet) <sub>&#64;jakecernet</sub> | **445** | 412 | 4 | 2 | 19 |
 | 152 | [Tadej Golobic](https://github.com/golobitch) <sub>&#64;golobitch</sub> | **445** | 402 | 11 | 15 | 12 |
 | 153 | [Marko Šterk](https://github.com/MarkoSterk) <sub>&#64;MarkoSterk</sub> | **433** | 423 | 2 | 0 | 0 |
-| 154 | [Filip Štamcar](https://github.com/filips123) <sub>&#64;filips123</sub> | **433** | 349 | 32 | 8 | 28 |
-| 155 | [Aura](https://github.com/AuraDvin) <sub>&#64;AuraDvin</sub> | **431** | 399 | 2 | 0 | 29 |
-| 156 | [Maj Plenjšek](https://github.com/majcek210) <sub>&#64;majcek210</sub> | **430** | 361 | 53 | 0 | 0 |
-| 157 | [jantomec](https://github.com/jantomec) <sub>&#64;jantomec</sub> | **428** | 411 | 3 | 0 | 2 |
-| 158 | [Iztok Jeras](https://github.com/jeras) <sub>&#64;jeras</sub> | **424** | 342 | 31 | 1 | 28 |
-| 159 | [Kokan Malenko](https://github.com/Kokanm) <sub>&#64;Kokanm</sub> | **419** | 299 | 117 | 0 | 0 |
-| 160 | [Jubast](https://github.com/Jubast) <sub>&#64;Jubast</sub> | **415** | 244 | 116 | 0 | 47 |
-| 161 | [Luka Zakrajšek](https://github.com/bancek) <sub>&#64;bancek</sub> | **414** | 389 | 14 | 3 | 0 |
+| 154 | [Aura](https://github.com/AuraDvin) <sub>&#64;AuraDvin</sub> | **431** | 399 | 2 | 0 | 29 |
+| 155 | [Maj Plenjšek](https://github.com/majcek210) <sub>&#64;majcek210</sub> | **430** | 361 | 53 | 0 | 0 |
+| 156 | [jantomec](https://github.com/jantomec) <sub>&#64;jantomec</sub> | **428** | 411 | 3 | 0 | 2 |
+| 157 | [Iztok Jeras](https://github.com/jeras) <sub>&#64;jeras</sub> | **424** | 342 | 31 | 1 | 28 |
+| 158 | [Kokan Malenko](https://github.com/Kokanm) <sub>&#64;Kokanm</sub> | **419** | 299 | 117 | 0 | 0 |
+| 159 | [Jubast](https://github.com/Jubast) <sub>&#64;Jubast</sub> | **415** | 244 | 116 | 0 | 47 |
+| 160 | [Luka Zakrajšek](https://github.com/bancek) <sub>&#64;bancek</sub> | **414** | 389 | 14 | 3 | 0 |
+| 161 | [Filip Štamcar](https://github.com/filips123) <sub>&#64;filips123</sub> | **413** | 329 | 32 | 8 | 28 |
 | 162 | [Robert Rostohar](https://github.com/RobertRostohar) <sub>&#64;RobertRostohar</sub> | **411** | 145 | 37 | 209 | 11 |
 | 163 | [Zan Emersic](https://github.com/zanemersic) <sub>&#64;zanemersic</sub> | **408** | 349 | 38 | 0 | 5 |
 | 164 | [Andrew Poženel](https://github.com/anderlli0053) <sub>&#64;anderlli0053</sub> | **408** | 161 | 43 | 0 | 150 |
@@ -1511,18 +1511,18 @@
 | 659 | [Lukas Kugler](https://github.com/lkugler) <sub>&#64;lkugler</sub> | **28** | 25 | 0 | 0 | 1 |
 | 660 | [Žan Mervič](https://github.com/ZanMervic) <sub>&#64;ZanMervic</sub> | **28** | 25 | 0 | 0 | 0 |
 | 661 | [Gregor Stamac](https://github.com/gstamac) <sub>&#64;gstamac</sub> | **28** | 24 | 1 | 0 | 0 |
-| 662 | [Vid Kersic](https://github.com/Vid201) <sub>&#64;Vid201</sub> | **28** | 23 | 1 | 0 | 1 |
-| 663 | [Filip Muki Dobranic](https://github.com/muki) <sub>&#64;muki</sub> | **28** | 20 | 7 | 0 | 0 |
-| 664 | [Anton Luka Šijanec](https://github.com/sijanec) <sub>&#64;sijanec</sub> | **28** | 19 | 0 | 0 | 7 |
-| 665 | [David Vidmar](https://github.com/davidvidmar) <sub>&#64;davidvidmar</sub> | **28** | 15 | 2 | 0 | 4 |
-| 666 | [Matija Mazi](https://github.com/mmazi) <sub>&#64;mmazi</sub> | **27** | 26 | 0 | 0 | 0 |
-| 667 | [Toni Dezman](https://github.com/tonidezman) <sub>&#64;tonidezman</sub> | **27** | 24 | 0 | 0 | 0 |
-| 668 | [Žiga Žlogar](https://github.com/zigazl) <sub>&#64;zigazl</sub> | **27** | 20 | 2 | 0 | 0 |
-| 669 | [Mitja Jančič](https://github.com/distractor) <sub>&#64;distractor</sub> | **27** | 15 | 4 | 0 | 7 |
-| 670 | [Mateja Verlic Bruncic](https://github.com/sparkica) <sub>&#64;sparkica</sub> | **27** | 9 | 0 | 0 | 1 |
-| 671 | [Blaž Kristan](https://github.com/blazoncek) <sub>&#64;blazoncek</sub> | **27** | 5 | 8 | 4 | 7 |
-| 672 | [Andrej Radović](https://github.com/randrej) <sub>&#64;randrej</sub> | **27** | 4 | 3 | 0 | 16 |
-| 673 | [Nejc Kozjek](https://github.com/kozjekn) <sub>&#64;kozjekn</sub> | **26** | 22 | 1 | 1 | 0 |
+| 662 | [Filip Muki Dobranic](https://github.com/muki) <sub>&#64;muki</sub> | **28** | 20 | 7 | 0 | 0 |
+| 663 | [Anton Luka Šijanec](https://github.com/sijanec) <sub>&#64;sijanec</sub> | **28** | 19 | 0 | 0 | 7 |
+| 664 | [David Vidmar](https://github.com/davidvidmar) <sub>&#64;davidvidmar</sub> | **28** | 15 | 2 | 0 | 4 |
+| 665 | [Matija Mazi](https://github.com/mmazi) <sub>&#64;mmazi</sub> | **27** | 26 | 0 | 0 | 0 |
+| 666 | [Toni Dezman](https://github.com/tonidezman) <sub>&#64;tonidezman</sub> | **27** | 24 | 0 | 0 | 0 |
+| 667 | [Žiga Žlogar](https://github.com/zigazl) <sub>&#64;zigazl</sub> | **27** | 20 | 2 | 0 | 0 |
+| 668 | [Mitja Jančič](https://github.com/distractor) <sub>&#64;distractor</sub> | **27** | 15 | 4 | 0 | 7 |
+| 669 | [Mateja Verlic Bruncic](https://github.com/sparkica) <sub>&#64;sparkica</sub> | **27** | 9 | 0 | 0 | 1 |
+| 670 | [Blaž Kristan](https://github.com/blazoncek) <sub>&#64;blazoncek</sub> | **27** | 5 | 8 | 4 | 7 |
+| 671 | [Andrej Radović](https://github.com/randrej) <sub>&#64;randrej</sub> | **27** | 4 | 3 | 0 | 16 |
+| 672 | [Nejc Kozjek](https://github.com/kozjekn) <sub>&#64;kozjekn</sub> | **26** | 22 | 1 | 1 | 0 |
+| 673 | [Vid Kersic](https://github.com/Vid201) <sub>&#64;Vid201</sub> | **26** | 21 | 1 | 0 | 1 |
 | 674 | [Žan Fras (FrozenSpirit)](https://github.com/frasza) <sub>&#64;frasza</sub> | **26** | 21 | 1 | 0 | 0 |
 | 675 | [Demir Halilbašić](https://github.com/demirhalilbasic) <sub>&#64;demirhalilbasic</sub> | **26** | 19 | 0 | 0 | 0 |
 | 676 | [Matevz Leskovsek](https://github.com/mleskovsek) <sub>&#64;mleskovsek</sub> | **26** | 18 | 0 | 0 | 2 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,060 discovered developers (760 awaiting measurement).
+- **Measured:** 1,300 of 2,200 discovered developers (900 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 93 of 220 in round 1.

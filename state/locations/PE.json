@@ -6,9 +6,9 @@
 "terms": {"count":118,"fingerprint":"118:20a0d4d2"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Peru","kind":"organizations","queue":[{"metric":[0,0],"created":["2024-07-29T19:29:38Z","2026-12-24T22:16:42Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2022-03-04T16:42:33Z","2024-07-29T19:29:37Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-13T11:08:22Z","2022-03-04T16:42:32Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-13T11:08:21Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-24T22:16:42.704Z","stats":{"splits":30,"leaves":27,"pages":62}},
+"active": {"term":"Peru","kind":"organizations","queue":[{"metric":[0,0],"created":["2024-07-29T19:29:38Z","2026-12-24T22:16:42Z"],"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0},{"metric":[0,0],"created":["2022-03-04T16:42:33Z","2024-07-29T19:29:37Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-13T11:08:22Z","2022-03-04T16:42:32Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-13T11:08:21Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-24T22:16:42.704Z","stats":{"splits":30,"leaves":27,"pages":68}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":420,"pages":350,"accounts":14715},
+"stats": {"requests":426,"pages":356,"accounts":15015},
 "updatedAt": "2026-12-24T22:16:42.704Z"
 }

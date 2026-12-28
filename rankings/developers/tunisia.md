@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chahe-dridi"><b>chaher dridi</b></a><br><sub>&#64;chahe-dridi</sub></td>
-<td align="right"><b>3,638</b></td>
+<td align="right"><b>3,636</b></td>
 <td align="right">57</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -779,11 +779,11 @@
 | 145 | [Sayed Hamdi](https://github.com/sayedhamdi) <sub>&#64;sayedhamdi</sub> | **103** | 111 | <sub>Tunisia</sub> |
 | 146 | [Abdelbacet Mhamdi](https://github.com/a-mhamdi) <sub>&#64;a-mhamdi</sub> | **103** | 49 | <sub>Tunisia</sub> |
 | 147 | [Hamza Boulahia](https://github.com/Hmzbo) <sub>&#64;Hmzbo</sub> | **102** | 33 | <sub>Tunisia, Tunis</sub> |
-| 148 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 513 | <sub>Tunisia</sub> |
+| 148 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 516 | <sub>Tunisia</sub> |
 | 149 | [Kira Aziz](https://github.com/kiraaziz) <sub>&#64;kiraaziz</sub> | **101** | 43 | <sub>Tunisia</sub> |
 | 150 | [Skander Blaiti](https://github.com/blaiti) <sub>&#64;blaiti</sub> | **101** | 14 | <sub>Tunisia</sub> |
-| 151 | [Shukri AlGhunmi](https://github.com/chokri29) <sub>&#64;chokri29</sub> | **100** | 5 | <sub>Tunisia</sub> |
-| 152 | [AhmedGrati](https://github.com/AhmedGrati) <sub>&#64;AhmedGrati</sub> | **99** | 81 | <sub>Tunisia</sub> |
+| 151 | [AhmedGrati](https://github.com/AhmedGrati) <sub>&#64;AhmedGrati</sub> | **100** | 81 | <sub>Tunisia</sub> |
+| 152 | [Shukri AlGhunmi](https://github.com/chokri29) <sub>&#64;chokri29</sub> | **100** | 5 | <sub>Tunisia</sub> |
 | 153 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **99** | 67 | <sub>Tunisia, Monastir</sub> |
 | 154 | [matrix](https://github.com/issam2021) <sub>&#64;issam2021</sub> | **97** | 57 | <sub>tunisia</sub> |
 | 155 | [Ahmed Rebai](https://github.com/AhmedRebai) <sub>&#64;AhmedRebai</sub> | **97** | 49 | <sub>Tunis Tunisia</sub> |

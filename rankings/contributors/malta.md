@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar · 4,152 followers</sub></td>
+<td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar · 4,154 followers</sub></td>
 <td align="right"><b>3,844</b></td>
 <td align="right">2,579</td>
 <td align="right">643</td>
@@ -170,21 +170,21 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/marian2js"><img src="https://avatars.githubusercontent.com/u/4909681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marian2js"><b>Mariano Pardo</b></a><br><sub>&#64;marian2js · 56 followers</sub></td>
-<td align="right"><b>2,342</b></td>
-<td align="right">2,315</td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/arogan178"><img src="https://avatars.githubusercontent.com/u/25248102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arogan178"><b>Andrea Bugeja</b></a><br><sub>&#64;arogan178 · 20 followers</sub></td>
 <td align="right"><b>2,331</b></td>
 <td align="right">2,016</td>
 <td align="right">293</td>
 <td align="right">0</td>
 <td align="right">7</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/marian2js"><img src="https://avatars.githubusercontent.com/u/4909681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marian2js"><b>Mariano Pardo</b></a><br><sub>&#64;marian2js · 56 followers</sub></td>
+<td align="right"><b>2,327</b></td>
+<td align="right">2,300</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -952,8 +952,8 @@
 | 116 | [Damain Peter Ramsajan](https://github.com/DamainRamsajan) <sub>&#64;DamainRamsajan</sub> | **215** | 209 | 0 | 0 | 0 |
 | 117 | [Matthew Camilleri](https://github.com/mattcam98) <sub>&#64;mattcam98</sub> | **215** | 209 | 0 | 0 | 0 |
 | 118 | [Imoh Etuk](https://github.com/imohweb) <sub>&#64;imohweb</sub> | **215** | 159 | 20 | 0 | 9 |
-| 119 | [Johnny Kessler](https://github.com/jhKessler) <sub>&#64;jhKessler</sub> | **210** | 168 | 40 | 0 | 0 |
-| 120 | [Neil Mallia](https://github.com/siko001) <sub>&#64;siko001</sub> | **209** | 189 | 3 | 0 | 0 |
+| 119 | [Neil Mallia](https://github.com/siko001) <sub>&#64;siko001</sub> | **213** | 192 | 3 | 0 | 0 |
+| 120 | [Johnny Kessler](https://github.com/jhKessler) <sub>&#64;jhKessler</sub> | **210** | 168 | 40 | 0 | 0 |
 | 121 | [LionTech](https://github.com/TykoDev) <sub>&#64;TykoDev</sub> | **208** | 142 | 50 | 0 | 3 |
 | 122 | [Black Scientist](https://github.com/DevelopmentScientist420) <sub>&#64;DevelopmentScientist420</sub> | **207** | 191 | 9 | 0 | 0 |
 | 123 | [Quentin Falzon](https://github.com/qjstuart) <sub>&#64;qjstuart</sub> | **206** | 186 | 0 | 0 | 17 |
@@ -1005,7 +1005,7 @@
 | 169 | [William Muñoz](https://github.com/william62185) <sub>&#64;william62185</sub> | **115** | 108 | 0 | 0 | 0 |
 | 170 | [SMM Ahsan](https://github.com/smm-ahsan) <sub>&#64;smm-ahsan</sub> | **115** | 64 | 0 | 0 | 0 |
 | 171 | [Bishoy Samaan](https://github.com/BISAM20) <sub>&#64;BISAM20</sub> | **113** | 98 | 9 | 0 | 0 |
-| 172 | [Juxhin](https://github.com/JuxhinDB) <sub>&#64;JuxhinDB</sub> | **112** | 61 | 35 | 15 | 1 |
+| 172 | [Juxhin](https://github.com/JuxhinDB) <sub>&#64;JuxhinDB</sub> | **110** | 60 | 34 | 15 | 1 |
 | 173 | [Giacomo Liberio](https://github.com/Jappomo) <sub>&#64;Jappomo</sub> | **109** | 88 | 16 | 0 | 0 |
 | 174 | [Gerry](https://github.com/Gerry-Malta) <sub>&#64;Gerry-Malta</sub> | **108** | 92 | 9 | 0 | 0 |
 | 175 | [Novikov Maksim](https://github.com/MrKalister) <sub>&#64;MrKalister</sub> | **108** | 83 | 20 | 0 | 0 |

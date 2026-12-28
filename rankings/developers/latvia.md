@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/GrayMamoru"><img src="https://avatars.githubusercontent.com/u/161590789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GrayMamoru"><b>GrayMamoru</b></a><br><sub>&#64;GrayMamoru</sub></td>
-<td align="right"><b>5,194</b></td>
+<td align="right"><b>5,192</b></td>
 <td align="right">5</td>
 <td><sub>Riga</sub></td>
 </tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><a href="https://github.com/DEgITx"><img src="https://avatars.githubusercontent.com/u/207785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEgITx"><b>Alexey Kasyanchuk</b></a><br><sub>&#64;DEgITx</sub></td>
 <td align="right"><b>103</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>

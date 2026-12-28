@@ -458,6 +458,15 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/wmoralesdev"><img src="https://avatars.githubusercontent.com/u/45005491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wmoralesdev"><b>Walter Morales</b></a><br><sub>&#64;wmoralesdev · 74 followers</sub></td>
+<td align="right"><b>902</b></td>
+<td align="right">742</td>
+<td align="right">130</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/pats2sats"><img src="https://avatars.githubusercontent.com/u/5664617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pats2sats"><b>Patrick Geyer</b></a><br><sub>&#64;pats2sats · 19 followers</sub></td>
 <td align="right"><b>890</b></td>
 <td align="right">849</td>
@@ -466,22 +475,13 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/oscar503sv"><img src="https://avatars.githubusercontent.com/u/47469379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar503sv"><b>Oscar Aragón</b></a><br><sub>&#64;oscar503sv · 8 followers</sub></td>
 <td align="right"><b>889</b></td>
 <td align="right">793</td>
 <td align="right">72</td>
 <td align="right">2</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/wmoralesdev"><img src="https://avatars.githubusercontent.com/u/45005491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wmoralesdev"><b>Walter Morales</b></a><br><sub>&#64;wmoralesdev · 74 followers</sub></td>
-<td align="right"><b>877</b></td>
-<td align="right">718</td>
-<td align="right">129</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -584,21 +584,21 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/Skalas"><img src="https://avatars.githubusercontent.com/u/5437081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skalas"><b>Miguel Angel Escalante</b></a><br><sub>&#64;Skalas · 87 followers</sub></td>
+<td align="right"><b>744</b></td>
+<td align="right">198</td>
+<td align="right">174</td>
+<td align="right">0</td>
+<td align="right">356</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/cjrdz"><img src="https://avatars.githubusercontent.com/u/66096909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjrdz"><b>Jonathan Rdz</b></a><br><sub>&#64;cjrdz · 5 followers</sub></td>
 <td align="right"><b>733</b></td>
 <td align="right">547</td>
 <td align="right">175</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/Skalas"><img src="https://avatars.githubusercontent.com/u/5437081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skalas"><b>Miguel Angel Escalante</b></a><br><sub>&#64;Skalas · 87 followers</sub></td>
-<td align="right"><b>726</b></td>
-<td align="right">191</td>
-<td align="right">166</td>
-<td align="right">0</td>
-<td align="right">354</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1021,10 +1021,10 @@
 | 185 | [Ivan Hernandez](https://github.com/IvanEliseoDev) <sub>&#64;IvanEliseoDev</sub> | **224** | 185 | 7 | 1 | 1 |
 | 186 | [Fabricio Ramirez](https://github.com/cFabricio23r) <sub>&#64;cFabricio23r</sub> | **223** | 190 | 26 | 0 | 0 |
 | 187 | [Tiffany Meléndez](https://github.com/tiff001) <sub>&#64;tiff001</sub> | **222** | 193 | 15 | 0 | 0 |
-| 188 | [Danny Sequeira](https://github.com/dannysequeira-dev) <sub>&#64;dannysequeira-dev</sub> | **221** | 181 | 31 | 0 | 2 |
-| 189 | [Mike Jumper](https://github.com/mike-jumper) <sub>&#64;mike-jumper</sub> | **221** | 141 | 26 | 52 | 1 |
-| 190 | [Josue Alexander Vasquez Portillo](https://github.com/JosueVasquez2305) <sub>&#64;JosueVasquez2305</sub> | **219** | 183 | 0 | 0 | 1 |
-| 191 | [Exequiel Miranda](https://github.com/exequiel-miranda) <sub>&#64;exequiel-miranda</sub> | **219** | 182 | 0 | 0 | 17 |
+| 188 | [Exequiel Miranda](https://github.com/exequiel-miranda) <sub>&#64;exequiel-miranda</sub> | **221** | 184 | 0 | 0 | 17 |
+| 189 | [Danny Sequeira](https://github.com/dannysequeira-dev) <sub>&#64;dannysequeira-dev</sub> | **221** | 181 | 31 | 0 | 2 |
+| 190 | [Mike Jumper](https://github.com/mike-jumper) <sub>&#64;mike-jumper</sub> | **221** | 141 | 26 | 52 | 1 |
+| 191 | [Josue Alexander Vasquez Portillo](https://github.com/JosueVasquez2305) <sub>&#64;JosueVasquez2305</sub> | **219** | 183 | 0 | 0 | 1 |
 | 192 | [Kevin Mendez](https://github.com/DesKevinMendez) <sub>&#64;DesKevinMendez</sub> | **218** | 184 | 29 | 0 | 0 |
 | 193 | [José](https://github.com/Sherartsu) <sub>&#64;Sherartsu</sub> | **218** | 166 | 34 | 4 | 4 |
 | 194 | [Guillermo Eguizabal](https://github.com/cgeguizabal) <sub>&#64;cgeguizabal</sub> | **215** | 207 | 3 | 0 | 0 |
@@ -1892,7 +1892,7 @@
 | 4 | [Alfredo España](https://github.com/alfespa17) <sub>&#64;alfespa17</sub> | **334** | #32 |
 | 5 | [Esun Kim](https://github.com/veblush) <sub>&#64;veblush</sub> | **121** | #56 |
 | 6 | [Ever Morales](https://github.com/TheBlackBit) <sub>&#64;TheBlackBit</sub> | **100** | #89 |
-| 7 | [Mike Jumper](https://github.com/mike-jumper) <sub>&#64;mike-jumper</sub> | **52** | #189 |
+| 7 | [Mike Jumper](https://github.com/mike-jumper) <sub>&#64;mike-jumper</sub> | **52** | #190 |
 | 8 | [Luis Navarro](https://github.com/lu1tr0n) <sub>&#64;lu1tr0n</sub> | **51** | #106 |
 | 9 | [Ricardo Merino](https://github.com/masmerino13) <sub>&#64;masmerino13</sub> | **48** | #384 |
 | 10 | [Mars Hall](https://github.com/mars) <sub>&#64;mars</sub> | **40** | #297 |
@@ -1906,7 +1906,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Roberto Flores](https://github.com/robert-flo) <sub>&#64;robert-flo</sub> | **679** | #4 |
 | 🥈 | [Jams](https://github.com/jams286) <sub>&#64;jams286</sub> | **403** | #34 |
-| 🥉 | [Miguel Angel Escalante](https://github.com/Skalas) <sub>&#64;Skalas</sub> | **354** | #64 |
+| 🥉 | [Miguel Angel Escalante](https://github.com/Skalas) <sub>&#64;Skalas</sub> | **356** | #63 |
 | 4 | [Bryan Mendoza](https://github.com/b-mendoza) <sub>&#64;b-mendoza</sub> | **346** | #2 |
 | 5 | [Carlos Cativo](https://github.com/cativo23) <sub>&#64;cativo23</sub> | **239** | #3 |
 | 6 | [sovtech](https://github.com/SovereignTechnology) <sub>&#64;SovereignTechnology</sub> | **228** | #5 |

@@ -495,8 +495,8 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/ske-ci"><img src="https://avatars.githubusercontent.com/u/62618356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ske-ci"><b>SIGUI Kessé Emmanuel</b></a><br><sub>&#64;ske-ci · 28 followers</sub></td>
-<td align="right"><b>433</b></td>
-<td align="right">419</td>
+<td align="right"><b>432</b></td>
+<td align="right">418</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -1331,15 +1331,15 @@
 | 487 | [Beh Aboudramane TRAORE](https://github.com/trabrouss1) <sub>&#64;trabrouss1</sub> | **34** | 27 | 1 | 0 | 0 |
 | 488 | [Mamadou Kamara](https://github.com/mamadou-kamara) <sub>&#64;mamadou-kamara</sub> | **34** | 27 | 0 | 0 | 0 |
 | 489 | [YOUL SANSAN FULGENCE](https://github.com/youlsansan123-cloud) <sub>&#64;youlsansan123-cloud</sub> | **34** | 25 | 0 | 0 | 0 |
-| 490 | [Menachem Elhim](https://github.com/Menachem225) <sub>&#64;Menachem225</sub> | **34** | 0 | 0 | 0 | 0 |
-| 491 | [Kone Lassina](https://github.com/KoneLassinaGRC) <sub>&#64;KoneLassinaGRC</sub> | **33** | 30 | 0 | 0 | 0 |
-| 492 | [Dan Gnaly](https://github.com/legendaire95) <sub>&#64;legendaire95</sub> | **33** | 29 | 0 | 0 | 0 |
-| 493 | [Fodjo Arnaud](https://github.com/fodjo-arnaud) <sub>&#64;fodjo-arnaud</sub> | **33** | 29 | 0 | 0 | 0 |
-| 494 | [Koffi Oi Juste Maxime](https://github.com/Koffijuste) <sub>&#64;Koffijuste</sub> | **33** | 26 | 0 | 0 | 0 |
-| 495 | [FOFANA](https://github.com/yayafofana584-prog) <sub>&#64;yayafofana584-prog</sub> | **33** | 25 | 0 | 0 | 0 |
-| 496 | [Fawaz Adisa](https://github.com/adisaf) <sub>&#64;adisaf</sub> | **33** | 24 | 7 | 0 | 1 |
-| 497 | [fanigu&#39;s](https://github.com/fanigus) <sub>&#64;fanigus</sub> | **33** | 18 | 11 | 0 | 0 |
-| 498 | [Ernest KOUASSI](https://github.com/ernestkouassi) <sub>&#64;ernestkouassi</sub> | **33** | 9 | 21 | 0 | 0 |
+| 490 | [Kone Lassina](https://github.com/KoneLassinaGRC) <sub>&#64;KoneLassinaGRC</sub> | **33** | 30 | 0 | 0 | 0 |
+| 491 | [Dan Gnaly](https://github.com/legendaire95) <sub>&#64;legendaire95</sub> | **33** | 29 | 0 | 0 | 0 |
+| 492 | [Fodjo Arnaud](https://github.com/fodjo-arnaud) <sub>&#64;fodjo-arnaud</sub> | **33** | 29 | 0 | 0 | 0 |
+| 493 | [Koffi Oi Juste Maxime](https://github.com/Koffijuste) <sub>&#64;Koffijuste</sub> | **33** | 26 | 0 | 0 | 0 |
+| 494 | [FOFANA](https://github.com/yayafofana584-prog) <sub>&#64;yayafofana584-prog</sub> | **33** | 25 | 0 | 0 | 0 |
+| 495 | [Fawaz Adisa](https://github.com/adisaf) <sub>&#64;adisaf</sub> | **33** | 24 | 7 | 0 | 1 |
+| 496 | [fanigu&#39;s](https://github.com/fanigus) <sub>&#64;fanigus</sub> | **33** | 18 | 11 | 0 | 0 |
+| 497 | [Ernest KOUASSI](https://github.com/ernestkouassi) <sub>&#64;ernestkouassi</sub> | **33** | 9 | 21 | 0 | 0 |
+| 498 | [Menachem Elhim](https://github.com/Menachem225) <sub>&#64;Menachem225</sub> | **33** | 0 | 0 | 0 | 0 |
 | 499 | [WALLY DARIUS ©️](https://github.com/Alidouwarma09) <sub>&#64;Alidouwarma09</sub> | **32** | 29 | 0 | 0 | 0 |
 | 500 | [radar2](https://github.com/radar2) <sub>&#64;radar2</sub> | **32** | 27 | 1 | 0 | 0 |
 

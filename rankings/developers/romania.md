@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/florinpop17"><img src="https://avatars.githubusercontent.com/u/6692364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florinpop17"><b>Florin Pop</b></a><br><sub>&#64;florinpop17</sub></td>
-<td align="right"><b>16,003</b></td>
+<td align="right"><b>16,004</b></td>
 <td align="right">100</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/eugenp"><img src="https://avatars.githubusercontent.com/u/1022859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eugenp"><b>Eugen</b></a><br><sub>&#64;eugenp</sub></td>
-<td align="right"><b>10,889</b></td>
+<td align="right"><b>10,891</b></td>
 <td align="right">3</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -847,8 +847,8 @@
 | 213 | [Cristi Pufu](https://github.com/cristipufu) <sub>&#64;cristipufu</sub> | **106** | 23 | <sub>Bucharest</sub> |
 | 214 | [Andrei Diaconu](https://github.com/andreidiaconu) <sub>&#64;andreidiaconu</sub> | **105** | 43 | <sub>Iasi, Romania</sub> |
 | 215 | [Oana Dima](https://github.com/DimaOanaTeodora) <sub>&#64;DimaOanaTeodora</sub> | **104** | 38 | <sub>Bucharest, Romania</sub> |
-| 216 | [Daniel Baluta](https://github.com/dbaluta) <sub>&#64;dbaluta</sub> | **104** | 34 | <sub>Bucharest</sub> |
-| 217 | [Vlad Tomoiagă](https://github.com/tvlad1234) <sub>&#64;tvlad1234</sub> | **103** | 60 | <sub>Cluj-Napoca, Romania</sub> |
+| 216 | [Vlad Tomoiagă](https://github.com/tvlad1234) <sub>&#64;tvlad1234</sub> | **103** | 60 | <sub>Cluj-Napoca, Romania</sub> |
+| 217 | [Daniel Baluta](https://github.com/dbaluta) <sub>&#64;dbaluta</sub> | **103** | 34 | <sub>Bucharest</sub> |
 | 218 | [Costin Pal](https://github.com/YouGotHitByGunner) <sub>&#64;YouGotHitByGunner</sub> | **103** | 12 | <sub>Bucharest, Romania</sub> |
 | 219 | [Baransel](https://github.com/kaex) <sub>&#64;kaex</sub> | **103** | 8 | <sub>Romania</sub> |
 | 220 | [Marius](https://github.com/ciotlosm) <sub>&#64;ciotlosm</sub> | **103** | 6 | <sub>Cluj-Napoca</sub> |
@@ -858,7 +858,7 @@
 | 224 | [Adrian Ocneanu](https://github.com/aocneanu) <sub>&#64;aocneanu</sub> | **101** | 26 | <sub>Bucharest</sub> |
 | 225 | [Popescu Dan](https://github.com/pdanpdan) <sub>&#64;pdanpdan</sub> | **101** | 17 | <sub>Bucharest, Romania</sub> |
 | 226 | [Cojoc Adrian](https://github.com/CojocAdrian) <sub>&#64;CojocAdrian</sub> | **101** | 5 | <sub>Suceava</sub> |
-| 227 | [Radu Marias](https://github.com/radumarias) <sub>&#64;radumarias</sub> | **100** | 85 | <sub>Romania</sub> |
+| 227 | [Radu Marias](https://github.com/radumarias) <sub>&#64;radumarias</sub> | **100** | 88 | <sub>Romania</sub> |
 | 228 | [Șandor Sergiu](https://github.com/micku7zu) <sub>&#64;micku7zu</sub> | **100** | 22 | <sub>Cluj-Napoca</sub> |
 | 229 | [Alexandru Ungur](https://github.com/alexaandru) <sub>&#64;alexaandru</sub> | **100** | 20 | <sub>Oradea, Romania</sub> |
 | 230 | [Narcis-Eusebiu Morong](https://github.com/morong34) <sub>&#64;morong34</sub> | **100** | 3 | <sub>Timisoara</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

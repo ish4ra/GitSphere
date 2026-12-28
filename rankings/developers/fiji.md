@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/GeekTR"><img src="https://avatars.githubusercontent.com/u/13369103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeekTR"><b>Rui Tang</b></a><br><sub>&#64;GeekTR</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">14</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>

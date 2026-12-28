@@ -696,17 +696,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/gsamat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamat/amanu"><b>gsamat/amanu</b></a><br><sub>Records and transcribes online meetings. Automatically</sub></td>
+<td align="right"><b>272</b></td>
+<td align="right">53</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice.github.io"><b>ONLYOFFICE/onlyoffice.github.io</b></a><br><sub>ONLYOFFICE plugins. Code, resources, and styling for the Plugin Marketplace and Plugins Manager.</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">518</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/gsamat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamat/amanu"><b>gsamat/amanu</b></a><br><sub>Records and transcribes online meetings. Automatically</sub></td>
-<td align="right"><b>271</b></td>
-<td align="right">53</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">99</td>

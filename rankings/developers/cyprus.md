@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/beytekindavut"><img src="https://avatars.githubusercontent.com/u/102835710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beytekindavut"><b>Davut BEYTEKIN</b></a><br><sub>&#64;beytekindavut</sub></td>
-<td align="right"><b>3,136</b></td>
+<td align="right"><b>3,135</b></td>
 <td align="right">9</td>
 <td><sub>Cyprus - Mağosa</sub></td>
 </tr>

@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Zorig"><img src="https://avatars.githubusercontent.com/u/1277672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zorig"><b>Zorig</b></a><br><sub>&#64;Zorig</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">29</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>

@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/Skalas"><img src="https://avatars.githubusercontent.com/u/5437081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skalas"><b>Miguel Angel Escalante</b></a><br><sub>&#64;Skalas</sub></td>
 <td align="right"><b>87</b></td>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><sub>San Salvador, El Salvador</sub></td>
 </tr>
 <tr>

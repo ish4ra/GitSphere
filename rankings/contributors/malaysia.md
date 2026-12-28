@@ -108,11 +108,11 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/melvinchia3636"><img src="https://avatars.githubusercontent.com/u/64565584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melvinchia3636"><b>Melvin Chia</b></a><br><sub>&#64;melvinchia3636 · 115 followers</sub></td>
-<td align="right"><b>7,395</b></td>
-<td align="right">7,306</td>
-<td align="right">32</td>
+<td align="right"><b>7,501</b></td>
+<td align="right">7,422</td>
+<td align="right">27</td>
 <td align="right">8</td>
-<td align="right">19</td>
+<td align="right">13</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -963,11 +963,11 @@
 | 127 | [Subashanan Nair](https://github.com/SubaashNair) <sub>&#64;SubaashNair</sub> | **708** | 545 | 114 | 11 | 8 |
 | 128 | [Amree Zaid](https://github.com/amree) <sub>&#64;amree</sub> | **702** | 694 | 1 | 1 | 0 |
 | 129 | [zag](https://github.com/danishayman) <sub>&#64;danishayman</sub> | **702** | 649 | 17 | 1 | 7 |
-| 130 | [A.Hakim Noor](https://github.com/a-hakim) <sub>&#64;a-hakim</sub> | **697** | 692 | 1 | 0 | 0 |
-| 131 | [Izat Emir](https://github.com/pearlxcore) <sub>&#64;pearlxcore</sub> | **688** | 660 | 5 | 0 | 1 |
-| 132 | [Azri Ismail](https://github.com/az-iar) <sub>&#64;az-iar</sub> | **675** | 434 | 139 | 24 | 73 |
-| 133 | [Kazi Ashik](https://github.com/kaziashik) <sub>&#64;kaziashik</sub> | **671** | 632 | 4 | 0 | 1 |
-| 134 | [Lars Boegild Thomsen](https://github.com/lbthomsen) <sub>&#64;lbthomsen</sub> | **670** | 653 | 0 | 0 | 4 |
+| 130 | [Lars Boegild Thomsen](https://github.com/lbthomsen) <sub>&#64;lbthomsen</sub> | **701** | 684 | 0 | 0 | 4 |
+| 131 | [A.Hakim Noor](https://github.com/a-hakim) <sub>&#64;a-hakim</sub> | **697** | 692 | 1 | 0 | 0 |
+| 132 | [Izat Emir](https://github.com/pearlxcore) <sub>&#64;pearlxcore</sub> | **688** | 660 | 5 | 0 | 1 |
+| 133 | [Azri Ismail](https://github.com/az-iar) <sub>&#64;az-iar</sub> | **675** | 434 | 139 | 24 | 73 |
+| 134 | [Kazi Ashik](https://github.com/kaziashik) <sub>&#64;kaziashik</sub> | **671** | 632 | 4 | 0 | 1 |
 | 135 | [Ahsan Malik](https://github.com/iamAhsanMalik) <sub>&#64;iamAhsanMalik</sub> | **667** | 536 | 120 | 0 | 2 |
 | 136 | [Yip Rui Fung](https://github.com/ruifung) <sub>&#64;ruifung</sub> | **665** | 635 | 5 | 0 | 14 |
 | 137 | [Selfi Irawan](https://github.com/selfiirawan) <sub>&#64;selfiirawan</sub> | **665** | 634 | 0 | 0 | 0 |
@@ -1624,22 +1624,22 @@
 | 764 | [khaidinggg](https://github.com/khaidinggg) <sub>&#64;khaidinggg</sub> | **36** | 25 | 0 | 0 | 0 |
 | 765 | [Nine Chen](https://github.com/chenhuaizhe) <sub>&#64;chenhuaizhe</sub> | **36** | 24 | 2 | 0 | 3 |
 | 766 | [Jenn Wah](https://github.com/jennwah) <sub>&#64;jennwah</sub> | **36** | 23 | 0 | 0 | 0 |
-| 767 | [Muhammad Laziem Shafie](https://github.com/muhdlaziem) <sub>&#64;muhdlaziem</sub> | **36** | 18 | 18 | 0 | 0 |
-| 768 | [Amirul Asyraf](https://github.com/asyraffff) <sub>&#64;asyraffff</sub> | **35** | 33 | 0 | 0 | 0 |
-| 769 | [Athran Rahman](https://github.com/AliceCengal) <sub>&#64;AliceCengal</sub> | **35** | 33 | 0 | 0 | 0 |
-| 770 | [Imtiaz Hossain Emu](https://github.com/imtiaz-emu) <sub>&#64;imtiaz-emu</sub> | **35** | 31 | 1 | 0 | 0 |
-| 771 | [Julian Foo Siang Sen](https://github.com/julianfssen) <sub>&#64;julianfssen</sub> | **35** | 31 | 0 | 1 | 1 |
-| 772 | [Joshua James Scott](https://github.com/Gelegrimbor) <sub>&#64;Gelegrimbor</sub> | **35** | 29 | 0 | 0 | 0 |
-| 773 | [Heiswayi Nrird](https://github.com/heiswayi) <sub>&#64;heiswayi</sub> | **35** | 24 | 0 | 0 | 0 |
-| 774 | [Abdule Y.](https://github.com/abdule-yo) <sub>&#64;abdule-yo</sub> | **35** | 24 | 1 | 0 | 1 |
-| 775 | [ST Chiew](https://github.com/stchiew) <sub>&#64;stchiew</sub> | **35** | 23 | 7 | 0 | 0 |
-| 776 | [rizalramly](https://github.com/rizalramly) <sub>&#64;rizalramly</sub> | **35** | 21 | 3 | 0 | 0 |
-| 777 | [Muhammad Taha](https://github.com/taham655) <sub>&#64;taham655</sub> | **35** | 19 | 4 | 0 | 0 |
-| 778 | [Ali Ilman](https://github.com/thealiilman) <sub>&#64;thealiilman</sub> | **34** | 31 | 0 | 0 | 0 |
-| 779 | [Shawn Law](https://github.com/badgersmans) <sub>&#64;badgersmans</sub> | **34** | 30 | 0 | 0 | 0 |
-| 780 | [Hoe Jiun Tian](https://github.com/jiuntian) <sub>&#64;jiuntian</sub> | **34** | 25 | 1 | 0 | 1 |
-| 781 | [hecongqing](https://github.com/hecongqing) <sub>&#64;hecongqing</sub> | **34** | 22 | 6 | 1 | 1 |
-| 782 | [Johnson](https://github.com/superoo7) <sub>&#64;superoo7</sub> | **34** | 22 | 4 | 0 | 0 |
+| 767 | [Johnson](https://github.com/superoo7) <sub>&#64;superoo7</sub> | **36** | 22 | 5 | 0 | 0 |
+| 768 | [Muhammad Laziem Shafie](https://github.com/muhdlaziem) <sub>&#64;muhdlaziem</sub> | **36** | 18 | 18 | 0 | 0 |
+| 769 | [Amirul Asyraf](https://github.com/asyraffff) <sub>&#64;asyraffff</sub> | **35** | 33 | 0 | 0 | 0 |
+| 770 | [Athran Rahman](https://github.com/AliceCengal) <sub>&#64;AliceCengal</sub> | **35** | 33 | 0 | 0 | 0 |
+| 771 | [Imtiaz Hossain Emu](https://github.com/imtiaz-emu) <sub>&#64;imtiaz-emu</sub> | **35** | 31 | 1 | 0 | 0 |
+| 772 | [Julian Foo Siang Sen](https://github.com/julianfssen) <sub>&#64;julianfssen</sub> | **35** | 31 | 0 | 1 | 1 |
+| 773 | [Joshua James Scott](https://github.com/Gelegrimbor) <sub>&#64;Gelegrimbor</sub> | **35** | 29 | 0 | 0 | 0 |
+| 774 | [Heiswayi Nrird](https://github.com/heiswayi) <sub>&#64;heiswayi</sub> | **35** | 24 | 0 | 0 | 0 |
+| 775 | [Abdule Y.](https://github.com/abdule-yo) <sub>&#64;abdule-yo</sub> | **35** | 24 | 1 | 0 | 1 |
+| 776 | [ST Chiew](https://github.com/stchiew) <sub>&#64;stchiew</sub> | **35** | 23 | 7 | 0 | 0 |
+| 777 | [rizalramly](https://github.com/rizalramly) <sub>&#64;rizalramly</sub> | **35** | 21 | 3 | 0 | 0 |
+| 778 | [Muhammad Taha](https://github.com/taham655) <sub>&#64;taham655</sub> | **35** | 19 | 4 | 0 | 0 |
+| 779 | [Ali Ilman](https://github.com/thealiilman) <sub>&#64;thealiilman</sub> | **34** | 31 | 0 | 0 | 0 |
+| 780 | [Shawn Law](https://github.com/badgersmans) <sub>&#64;badgersmans</sub> | **34** | 30 | 0 | 0 | 0 |
+| 781 | [Hoe Jiun Tian](https://github.com/jiuntian) <sub>&#64;jiuntian</sub> | **34** | 25 | 1 | 0 | 1 |
+| 782 | [hecongqing](https://github.com/hecongqing) <sub>&#64;hecongqing</sub> | **34** | 22 | 6 | 1 | 1 |
 | 783 | [Mohamad Taufiq](https://github.com/tfqnet) <sub>&#64;tfqnet</sub> | **34** | 22 | 0 | 0 | 0 |
 | 784 | [Tuan Iswan (TIJ)](https://github.com/iswanj) <sub>&#64;iswanj</sub> | **33** | 30 | 0 | 0 | 0 |
 | 785 | [Riadul Islam Rabbi](https://github.com/dragontea72) <sub>&#64;dragontea72</sub> | **33** | 27 | 0 | 0 | 0 |

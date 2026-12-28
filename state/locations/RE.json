@@ -6,11 +6,11 @@
 "terms": {"count":24,"fingerprint":"24:d901ca9c"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Réunion","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-28T01:37:29.010Z","stats":{"pages":4}},
+"active": {"term":"Réunion","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-28T01:37:29.010Z","stats":{"pages":10}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-24T01:08:16.682Z","completedAt":"2026-12-14T01:33:10.558Z","terms":24,"unresolved":0}
 ],
-"stats": {"requests":61,"pages":61,"accounts":746},
+"stats": {"requests":67,"pages":67,"accounts":1046},
 "updatedAt": "2026-12-14T01:33:10.558Z"
 }

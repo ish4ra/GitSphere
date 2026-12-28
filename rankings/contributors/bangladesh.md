@@ -1184,9 +1184,9 @@
 | 340 | [Fojle Rabbi](https://github.com/FojleRabbiRabib) <sub>&#64;FojleRabbiRabib</sub> | **434** | 385 | 20 | 1 | 2 |
 | 341 | [Raihanul Alam Hridoy](https://github.com/hridoy100) <sub>&#64;hridoy100</sub> | **433** | 400 | 18 | 1 | 0 |
 | 342 | [Khondakar Afridi](https://github.com/WorkWithAfridi) <sub>&#64;WorkWithAfridi</sub> | **431** | 415 | 0 | 0 | 0 |
-| 343 | [Syed Ashik Mahmud Pullock](https://github.com/Pullock4981) <sub>&#64;Pullock4981</sub> | **430** | 404 | 0 | 0 | 0 |
-| 344 | [MD SHAMIUL ISLAM](https://github.com/mdsamiulislam54) <sub>&#64;mdsamiulislam54</sub> | **428** | 408 | 0 | 0 | 0 |
-| 345 | [Mohammod Hasib Hasan](https://github.com/HasibCoderLab) <sub>&#64;HasibCoderLab</sub> | **426** | 365 | 0 | 0 | 0 |
+| 343 | [Mohammod Hasib Hasan](https://github.com/HasibCoderLab) <sub>&#64;HasibCoderLab</sub> | **431** | 372 | 1 | 0 | 0 |
+| 344 | [Syed Ashik Mahmud Pullock](https://github.com/Pullock4981) <sub>&#64;Pullock4981</sub> | **430** | 404 | 0 | 0 | 0 |
+| 345 | [MD SHAMIUL ISLAM](https://github.com/mdsamiulislam54) <sub>&#64;mdsamiulislam54</sub> | **428** | 408 | 0 | 0 | 0 |
 | 346 | [SHAHNAWAZ SAZID](https://github.com/Sazid60) <sub>&#64;Sazid60</sub> | **426** | 329 | 61 | 0 | 0 |
 | 347 | [Afiur Rahman Fahim](https://github.com/faahim) <sub>&#64;faahim</sub> | **425** | 315 | 47 | 0 | 1 |
 | 348 | [Shamsul Haq Bhuyan](https://github.com/bmshamsul) <sub>&#64;bmshamsul</sub> | **422** | 371 | 28 | 0 | 0 |

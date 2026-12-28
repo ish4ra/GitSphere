@@ -1102,9 +1102,9 @@
 | 258 | [Christian Regnante](https://github.com/Christian-Regnante) <sub>&#64;Christian-Regnante</sub> | **394** | 339 | 10 | 3 | 0 |
 | 259 | [James Jok Dut Akuei](https://github.com/James-Jok-Akuei) <sub>&#64;James-Jok-Akuei</sub> | **393** | 377 | 2 | 0 | 0 |
 | 260 | [Emmanuel Bolarinwa](https://github.com/GbotemiB) <sub>&#64;GbotemiB</sub> | **393** | 299 | 31 | 26 | 22 |
-| 261 | [Niyonkuru2](https://github.com/Niyonkuru2) <sub>&#64;Niyonkuru2</sub> | **390** | 385 | 0 | 0 | 0 |
-| 262 | [rwema](https://github.com/RWEMAISINGIZWENorbert) <sub>&#64;RWEMAISINGIZWENorbert</sub> | **390** | 344 | 9 | 0 | 0 |
-| 263 | [LEANDRE ALLY](https://github.com/leandreAlly) <sub>&#64;leandreAlly</sub> | **389** | 328 | 41 | 1 | 2 |
+| 261 | [LEANDRE ALLY](https://github.com/leandreAlly) <sub>&#64;leandreAlly</sub> | **391** | 329 | 41 | 1 | 2 |
+| 262 | [Niyonkuru2](https://github.com/Niyonkuru2) <sub>&#64;Niyonkuru2</sub> | **390** | 385 | 0 | 0 | 0 |
+| 263 | [rwema](https://github.com/RWEMAISINGIZWENorbert) <sub>&#64;RWEMAISINGIZWENorbert</sub> | **390** | 344 | 9 | 0 | 0 |
 | 264 | [Elie Kuradusenge](https://github.com/elijahladdie) <sub>&#64;elijahladdie</sub> | **388** | 317 | 54 | 1 | 9 |
 | 265 | [frank ndanyuzwe](https://github.com/Franklin-pro) <sub>&#64;Franklin-pro</sub> | **388** | 281 | 97 | 0 | 0 |
 | 266 | [Justice Chukwuonye](https://github.com/Justice00000) <sub>&#64;Justice00000</sub> | **386** | 379 | 0 | 0 | 0 |
@@ -1422,12 +1422,12 @@
 | 570 | [Uwacu&#95;lewis](https://github.com/u-lewis) <sub>&#64;u-lewis</sub> | **130** | 126 | 0 | 0 | 0 |
 | 571 | [TUYISINGIZE BENJAMIN](https://github.com/tbenjamin1) <sub>&#64;tbenjamin1</sub> | **130** | 102 | 26 | 0 | 0 |
 | 572 | [Tekleab Gebremedhin](https://github.com/Tekleab15) <sub>&#64;Tekleab15</sub> | **130** | 98 | 15 | 5 | 0 |
-| 573 | [HIRWA Jean Eric](https://github.com/hirwajeaneric) <sub>&#64;hirwajeaneric</sub> | **129** | 120 | 3 | 0 | 0 |
-| 574 | [Hirwa Auguste](https://github.com/benconte) <sub>&#64;benconte</sub> | **128** | 96 | 13 | 0 | 0 |
-| 575 | [igor ntwali](https://github.com/igorntwari) <sub>&#64;igorntwari</sub> | **128** | 95 | 19 | 2 | 0 |
-| 576 | [Gatwaza](https://github.com/Gatwaza) <sub>&#64;Gatwaza</sub> | **127** | 119 | 0 | 0 | 1 |
-| 577 | [Hirwa Blessing](https://github.com/hirwablessing) <sub>&#64;hirwablessing</sub> | **125** | 120 | 0 | 4 | 0 |
-| 578 | [Yaé Ulrich Gaba](https://github.com/gabayae) <sub>&#64;gabayae</sub> | **125** | 119 | 0 | 0 | 0 |
+| 573 | [Hirwa Auguste](https://github.com/benconte) <sub>&#64;benconte</sub> | **128** | 96 | 13 | 0 | 0 |
+| 574 | [igor ntwali](https://github.com/igorntwari) <sub>&#64;igorntwari</sub> | **128** | 95 | 19 | 2 | 0 |
+| 575 | [Gatwaza](https://github.com/Gatwaza) <sub>&#64;Gatwaza</sub> | **127** | 119 | 0 | 0 | 1 |
+| 576 | [Hirwa Blessing](https://github.com/hirwablessing) <sub>&#64;hirwablessing</sub> | **125** | 120 | 0 | 4 | 0 |
+| 577 | [Yaé Ulrich Gaba](https://github.com/gabayae) <sub>&#64;gabayae</sub> | **125** | 119 | 0 | 0 | 0 |
+| 578 | [HIRWA Jean Eric](https://github.com/hirwajeaneric) <sub>&#64;hirwajeaneric</sub> | **124** | 117 | 3 | 0 | 0 |
 | 579 | [Dushime Brother](https://github.com/Diibro) <sub>&#64;Diibro</sub> | **123** | 113 | 1 | 0 | 0 |
 | 580 | [Shema Collins](https://github.com/shetou07) <sub>&#64;shetou07</sub> | **122** | 105 | 3 | 0 | 0 |
 | 581 | [Shadrach Jimice Jr](https://github.com/SHA-DRACH) <sub>&#64;SHA-DRACH</sub> | **122** | 105 | 1 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,330 of 2,387 discovered developers (1,057 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 23 of 36 in round 1.
+- **Location discovery:** term 26 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

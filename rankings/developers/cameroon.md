@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/micheal-ndoh"><img src="https://avatars.githubusercontent.com/u/180943047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micheal-ndoh"><b>Micheal Ndoh</b></a><br><sub>&#64;micheal-ndoh</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">80</td>
 <td><sub>Bangante, Cameroon</sub></td>
 </tr>

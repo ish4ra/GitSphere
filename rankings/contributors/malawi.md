@@ -1282,16 +1282,16 @@
 | 438 | [Yankho Funsani](https://github.com/yankhofunsani) <sub>&#64;yankhofunsani</sub> | **24** | 19 | 0 | 0 | 0 |
 | 439 | [Yankho-Kamtukulo](https://github.com/Yvnkho) <sub>&#64;Yvnkho</sub> | **24** | 18 | 3 | 0 | 0 |
 | 440 | [Wells Sohaya Mzati](https://github.com/wellsmzati-create) <sub>&#64;wellsmzati-create</sub> | **24** | 18 | 0 | 0 | 0 |
-| 441 | [Kelvin Tumbikani Munyimbili](https://github.com/KelCapiten) <sub>&#64;KelCapiten</sub> | **23** | 22 | 0 | 0 | 0 |
-| 442 | [King Lemani](https://github.com/kinglemani) <sub>&#64;kinglemani</sub> | **23** | 22 | 0 | 0 | 0 |
-| 443 | [⦻ 𝐉𝐔𝐃𝐀𝐒 𝐕𝐀𝐋 ⦻](https://github.com/lapfoxtrax) <sub>&#64;lapfoxtrax</sub> | **23** | 21 | 0 | 0 | 0 |
-| 444 | [Mtegha](https://github.com/mte7ha) <sub>&#64;mte7ha</sub> | **23** | 21 | 0 | 0 | 0 |
-| 445 | [Brian Mvula](https://github.com/bryan445) <sub>&#64;bryan445</sub> | **23** | 21 | 0 | 0 | 0 |
-| 446 | [Praize&#95;afk](https://github.com/PraiseTembo) <sub>&#64;PraiseTembo</sub> | **23** | 20 | 0 | 0 | 0 |
-| 447 | [Yewo Mhango](https://github.com/YewoMhango) <sub>&#64;YewoMhango</sub> | **23** | 19 | 1 | 0 | 1 |
-| 448 | [Alpha Leave](https://github.com/Alphanthali) <sub>&#64;Alphanthali</sub> | **23** | 19 | 0 | 0 | 0 |
-| 449 | [Kenneth vinkhumbo Chaula](https://github.com/Kennie410) <sub>&#64;Kennie410</sub> | **23** | 19 | 0 | 0 | 0 |
-| 450 | [Jones Thukuta](https://github.com/thukutaJones) <sub>&#64;thukutaJones</sub> | **23** | 16 | 0 | 0 | 0 |
+| 441 | [Jones Thukuta](https://github.com/thukutaJones) <sub>&#64;thukutaJones</sub> | **24** | 16 | 0 | 0 | 0 |
+| 442 | [Kelvin Tumbikani Munyimbili](https://github.com/KelCapiten) <sub>&#64;KelCapiten</sub> | **23** | 22 | 0 | 0 | 0 |
+| 443 | [King Lemani](https://github.com/kinglemani) <sub>&#64;kinglemani</sub> | **23** | 22 | 0 | 0 | 0 |
+| 444 | [⦻ 𝐉𝐔𝐃𝐀𝐒 𝐕𝐀𝐋 ⦻](https://github.com/lapfoxtrax) <sub>&#64;lapfoxtrax</sub> | **23** | 21 | 0 | 0 | 0 |
+| 445 | [Mtegha](https://github.com/mte7ha) <sub>&#64;mte7ha</sub> | **23** | 21 | 0 | 0 | 0 |
+| 446 | [Brian Mvula](https://github.com/bryan445) <sub>&#64;bryan445</sub> | **23** | 21 | 0 | 0 | 0 |
+| 447 | [Praize&#95;afk](https://github.com/PraiseTembo) <sub>&#64;PraiseTembo</sub> | **23** | 20 | 0 | 0 | 0 |
+| 448 | [Yewo Mhango](https://github.com/YewoMhango) <sub>&#64;YewoMhango</sub> | **23** | 19 | 1 | 0 | 1 |
+| 449 | [Alpha Leave](https://github.com/Alphanthali) <sub>&#64;Alphanthali</sub> | **23** | 19 | 0 | 0 | 0 |
+| 450 | [Kenneth vinkhumbo Chaula](https://github.com/Kennie410) <sub>&#64;Kennie410</sub> | **23** | 19 | 0 | 0 | 0 |
 | 451 | [Stuart Sydney Chitsulo](https://github.com/stuartschitsulo) <sub>&#64;stuartschitsulo</sub> | **23** | 15 | 0 | 0 | 0 |
 | 452 | [AaronAmasi265](https://github.com/BinaryAaron265) <sub>&#64;BinaryAaron265</sub> | **23** | 14 | 0 | 0 | 0 |
 | 453 | [Mzati Tembo](https://github.com/mzati-paychangu) <sub>&#64;mzati-paychangu</sub> | **23** | 12 | 5 | 0 | 0 |

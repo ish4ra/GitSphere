@@ -1012,18 +1012,18 @@
 | 176 | [Iván Arcuschin](https://github.com/FlyingPumba) <sub>&#64;FlyingPumba</sub> | **773** | 755 | 3 | 0 | 1 |
 | 177 | [Sebastian Favaron](https://github.com/sebasfavaron) <sub>&#64;sebasfavaron</sub> | **769** | 677 | 52 | 2 | 13 |
 | 178 | [Laura Carelli](https://github.com/lccarelli) <sub>&#64;lccarelli</sub> | **769** | 523 | 171 | 4 | 45 |
-| 179 | [EduMMoreno](https://github.com/EduMMorenolp) <sub>&#64;EduMMorenolp</sub> | **765** | 716 | 20 | 0 | 0 |
-| 180 | [Ivan](https://github.com/rasca) <sub>&#64;rasca</sub> | **762** | 613 | 114 | 5 | 13 |
-| 181 | [Galeed Gutierrez](https://github.com/GaleedGutierrez) <sub>&#64;GaleedGutierrez</sub> | **762** | 584 | 160 | 0 | 14 |
-| 182 | [Daniel Alejandro Ojeda](https://github.com/DanielOjeda25) <sub>&#64;DanielOjeda25</sub> | **760** | 750 | 0 | 0 | 0 |
-| 183 | [TomyR](https://github.com/TomyRioss) <sub>&#64;TomyRioss</sub> | **742** | 684 | 12 | 0 | 4 |
-| 184 | [Matías Nápoli](https://github.com/mnapo) <sub>&#64;mnapo</sub> | **742** | 670 | 63 | 0 | 0 |
-| 185 | [Pablo Misael Peloc](https://github.com/pmpeloc) <sub>&#64;pmpeloc</sub> | **737** | 658 | 45 | 23 | 0 |
-| 186 | [Leonardo Puebla](https://github.com/Leonardo-Robot-PostRock) <sub>&#64;Leonardo-Robot-PostRock</sub> | **734** | 725 | 0 | 0 | 0 |
-| 187 | [Damian Martinelli](https://github.com/damianmarti) <sub>&#64;damianmarti</sub> | **731** | 444 | 177 | 87 | 16 |
-| 188 | [Elias](https://github.com/tzero86) <sub>&#64;tzero86</sub> | **726** | 640 | 73 | 0 | 0 |
-| 189 | [Edgar Espina](https://github.com/jknack) <sub>&#64;jknack</sub> | **722** | 589 | 42 | 28 | 61 |
-| 190 | [Fabio D. Argañaraz A.](https://github.com/FabioDrizZt) <sub>&#64;FabioDrizZt</sub> | **718** | 547 | 3 | 0 | 112 |
+| 179 | [Fabio D. Argañaraz A.](https://github.com/FabioDrizZt) <sub>&#64;FabioDrizZt</sub> | **768** | 589 | 3 | 0 | 124 |
+| 180 | [EduMMoreno](https://github.com/EduMMorenolp) <sub>&#64;EduMMorenolp</sub> | **765** | 716 | 20 | 0 | 0 |
+| 181 | [Ivan](https://github.com/rasca) <sub>&#64;rasca</sub> | **762** | 613 | 114 | 5 | 13 |
+| 182 | [Galeed Gutierrez](https://github.com/GaleedGutierrez) <sub>&#64;GaleedGutierrez</sub> | **762** | 584 | 160 | 0 | 14 |
+| 183 | [Daniel Alejandro Ojeda](https://github.com/DanielOjeda25) <sub>&#64;DanielOjeda25</sub> | **760** | 750 | 0 | 0 | 0 |
+| 184 | [TomyR](https://github.com/TomyRioss) <sub>&#64;TomyRioss</sub> | **742** | 684 | 12 | 0 | 4 |
+| 185 | [Matías Nápoli](https://github.com/mnapo) <sub>&#64;mnapo</sub> | **742** | 670 | 63 | 0 | 0 |
+| 186 | [Pablo Misael Peloc](https://github.com/pmpeloc) <sub>&#64;pmpeloc</sub> | **737** | 658 | 45 | 23 | 0 |
+| 187 | [Leonardo Puebla](https://github.com/Leonardo-Robot-PostRock) <sub>&#64;Leonardo-Robot-PostRock</sub> | **734** | 725 | 0 | 0 | 0 |
+| 188 | [Damian Martinelli](https://github.com/damianmarti) <sub>&#64;damianmarti</sub> | **731** | 444 | 177 | 87 | 16 |
+| 189 | [Elias](https://github.com/tzero86) <sub>&#64;tzero86</sub> | **726** | 640 | 73 | 0 | 0 |
+| 190 | [Edgar Espina](https://github.com/jknack) <sub>&#64;jknack</sub> | **722** | 589 | 42 | 28 | 61 |
 | 191 | [Leonardo Alvarez](https://github.com/alvarezleonardo) <sub>&#64;alvarezleonardo</sub> | **715** | 516 | 165 | 0 | 0 |
 | 192 | [Matias](https://github.com/Magamex) <sub>&#64;Magamex</sub> | **711** | 709 | 0 | 0 | 0 |
 | 193 | [Pértile Franco Giuliano](https://github.com/francofgp) <sub>&#64;francofgp</sub> | **702** | 489 | 127 | 0 | 74 |
@@ -1380,7 +1380,7 @@
 | 528 | [Patricio Mac Adden](https://github.com/patriciomacadden) <sub>&#64;patriciomacadden</sub> | **187** | 150 | 28 | 4 | 0 |
 | 529 | [Nahuel](https://github.com/ncostamagna) <sub>&#64;ncostamagna</sub> | **187** | 139 | 1 | 6 | 24 |
 | 530 | [Dario Ruellan](https://github.com/druellan) <sub>&#64;druellan</sub> | **186** | 143 | 16 | 0 | 13 |
-| 531 | [Valentina V.](https://github.com/shirosweets) <sub>&#64;shirosweets</sub> | **186** | 83 | 12 | 3 | 0 |
+| 531 | [Valentina V.](https://github.com/shirosweets) <sub>&#64;shirosweets</sub> | **184** | 83 | 12 | 3 | 0 |
 | 532 | [Valentina Koniukhova](https://github.com/Yahhi) <sub>&#64;Yahhi</sub> | **184** | 50 | 9 | 0 | 109 |
 | 533 | [Sebastián Mestre](https://github.com/SebastianMestre) <sub>&#64;SebastianMestre</sub> | **182** | 162 | 7 | 1 | 0 |
 | 534 | [emi](https://github.com/emiliorizzo) <sub>&#64;emiliorizzo</sub> | **182** | 119 | 26 | 37 | 0 |

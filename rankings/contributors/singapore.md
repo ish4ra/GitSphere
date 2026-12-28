@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/alfredang"><img src="https://avatars.githubusercontent.com/u/13286312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfredang"><b>Dr. Alfred Ang</b></a><br><sub>&#64;alfredang · 95 followers</sub></td>
+<td><a href="https://github.com/alfredang"><img src="https://avatars.githubusercontent.com/u/13286312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfredang"><b>Dr. Alfred Ang</b></a><br><sub>&#64;alfredang · 100 followers</sub></td>
 <td align="right"><b>11,755</b></td>
 <td align="right">11,511</td>
 <td align="right">113</td>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/fengmk2"><img src="https://avatars.githubusercontent.com/u/156269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fengmk2"><b>MK (fengmk2)</b></a><br><sub>&#64;fengmk2 · 8,423 followers</sub></td>
+<td><a href="https://github.com/fengmk2"><img src="https://avatars.githubusercontent.com/u/156269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fengmk2"><b>MK (fengmk2)</b></a><br><sub>&#64;fengmk2 · 8,424 followers</sub></td>
 <td align="right"><b>9,613</b></td>
 <td align="right">2,678</td>
 <td align="right">4,535</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brooooooklyn"><b>LongYinan</b></a><br><sub>&#64;Brooooooklyn · 5,137 followers</sub></td>
+<td><a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brooooooklyn"><b>LongYinan</b></a><br><sub>&#64;Brooooooklyn · 5,136 followers</sub></td>
 <td align="right"><b>6,207</b></td>
 <td align="right">3,212</td>
 <td align="right">2,242</td>
@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/matthiasgoergens"><img src="https://avatars.githubusercontent.com/u/57026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matthiasgoergens"><b>Matthias Görgens</b></a><br><sub>&#64;matthiasgoergens · 101 followers</sub></td>
+<td><a href="https://github.com/matthiasgoergens"><img src="https://avatars.githubusercontent.com/u/57026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matthiasgoergens"><b>Matthias Görgens</b></a><br><sub>&#64;matthiasgoergens · 100 followers</sub></td>
 <td align="right"><b>2,834</b></td>
 <td align="right">2,270</td>
 <td align="right">357</td>
@@ -1696,10 +1696,10 @@
 | 836 | [Maxim Sukharev](https://github.com/smacker) <sub>&#64;smacker</sub> | **47** | 40 | 6 | 0 | 0 |
 | 837 | [Rajiv Reddy](https://github.com/rajivreddy) <sub>&#64;rajivreddy</sub> | **46** | 36 | 1 | 0 | 2 |
 | 838 | [huiminlim](https://github.com/huiminlim) <sub>&#64;huiminlim</sub> | **46** | 35 | 9 | 0 | 0 |
-| 839 | [rainbend](https://github.com/rainbend) <sub>&#64;rainbend</sub> | **46** | 23 | 11 | 0 | 5 |
-| 840 | [Dongsen](https://github.com/mutoe) <sub>&#64;mutoe</sub> | **46** | 20 | 14 | 0 | 9 |
-| 841 | [Bryan Lim](https://github.com/ytbryan) <sub>&#64;ytbryan</sub> | **45** | 37 | 0 | 0 | 0 |
-| 842 | [thinkpoet](https://github.com/hongshibao) <sub>&#64;hongshibao</sub> | **45** | 30 | 6 | 0 | 0 |
+| 839 | [thinkpoet](https://github.com/hongshibao) <sub>&#64;hongshibao</sub> | **46** | 32 | 6 | 0 | 0 |
+| 840 | [rainbend](https://github.com/rainbend) <sub>&#64;rainbend</sub> | **46** | 23 | 11 | 0 | 5 |
+| 841 | [Dongsen](https://github.com/mutoe) <sub>&#64;mutoe</sub> | **46** | 20 | 14 | 0 | 9 |
+| 842 | [Bryan Lim](https://github.com/ytbryan) <sub>&#64;ytbryan</sub> | **45** | 37 | 0 | 0 | 0 |
 | 843 | [Cheah Eng Teong](https://github.com/ceteongvanness) <sub>&#64;ceteongvanness</sub> | **45** | 20 | 0 | 0 | 0 |
 | 844 | [Xiaogang Zhou](https://github.com/zhougit86) <sub>&#64;zhougit86</sub> | **45** | 9 | 24 | 0 | 4 |
 | 845 | [Maka Sitaram](https://github.com/satyaram413) <sub>&#64;satyaram413</sub> | **44** | 38 | 0 | 0 | 0 |

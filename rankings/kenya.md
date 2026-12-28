@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX-Ultra"><b>Dark-Xploit/CypherX-Ultra</b></a><br><sub>Mini Version of CypherX which is very lightweight and has multi-session support</sub></td>
 <td align="right"><b>257</b></td>
-<td align="right">947</td>
+<td align="right">948</td>
 <td>JavaScript</td>
 </tr>
 <tr>

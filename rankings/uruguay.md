@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/gmonce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmonce/scikit-learn-book"><b>gmonce/scikit-learn-book</b></a><br><sub>Source code for the &quot;Learning scikit-learn: Machine Learning in Python&quot;</sub></td>
-<td align="right"><b>1,030</b></td>
-<td align="right">343</td>
+<td align="right"><b>1,043</b></td>
+<td align="right">344</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/httpdss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/httpdss/collectd-web"><b>httpdss/collectd-web</b></a><br><sub>Modern, customizable web frontend for Collectd. Visualize system metrics through a responsive dashboard, deploy in minu…</sub></td>
+<td align="right"><b>258</b></td>
+<td align="right">72</td>
+<td>Perl</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/spastorino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spastorino/dynosaur"><b>spastorino/dynosaur</b></a></td>
 <td align="right"><b>258</b></td>
 <td align="right">14</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/httpdss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/httpdss/collectd-web"><b>httpdss/collectd-web</b></a><br><sub>Modern, customizable web frontend for Collectd. Visualize system metrics through a responsive dashboard, deploy in minu…</sub></td>
-<td align="right"><b>257</b></td>
-<td align="right">72</td>
-<td>Perl</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/santimattius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/santimattius/structured-coroutines"><b>santimattius/structured-coroutines</b></a><br><sub>The definitive toolkit for enforcing safety, predictability, and efficiency in Kotlin Coroutines.</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
@@ -744,13 +744,13 @@
 | HTML | 3 | █▍ | 1.1k | #18 <a href="https://github.com/zzseba78/Kick-Off">zzseba78/Kick-Off</a> |
 | Jupyter Notebook | 2 | ▉ | 1.8k | #15 <a href="https://github.com/gmonce/scikit-learn-book">gmonce/scikit-learn-book</a> |
 | C++ | 2 | ▉ | 860 | #22 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |
-| Kotlin | 2 | ▉ | 405 | #69 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
+| Kotlin | 2 | ▉ | 406 | #69 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
 | Clojure | 2 | ▉ | 365 | #85 <a href="https://github.com/jpmonettas/clograms">jpmonettas/clograms</a> |
 | Dart | 1 | ▌ | 1.4k | #10 <a href="https://github.com/SongTube/SongTube-App">SongTube/SongTube-App</a> |
 | Batchfile | 1 | ▌ | 816 | #17 <a href="https://github.com/Vextil/Wwise-Unpacker">Vextil/Wwise-Unpacker</a> |
 | PHP | 1 | ▌ | 683 | #21 <a href="https://github.com/andres-montanez/Magallanes">andres-montanez/Magallanes</a> |
 | Pascal | 1 | ▌ | 477 | #29 <a href="https://github.com/URUWorks/TeroSubtitler">URUWorks/TeroSubtitler</a> |
-| Perl | 1 | ▌ | 257 | #62 <a href="https://github.com/httpdss/collectd-web">httpdss/collectd-web</a> |
+| Perl | 1 | ▌ | 258 | #61 <a href="https://github.com/httpdss/collectd-web">httpdss/collectd-web</a> |
 | Groovy | 1 | ▌ | 208 | #76 <a href="https://github.com/ppazos/cabolabs-ehrserver">ppazos/cabolabs-ehrserver</a> |
 | Assembly | 1 | ▌ | 195 | #83 <a href="https://github.com/matiaszanolli/sega-vr-disasm">matiaszanolli/sega-vr-disasm</a> |
 | SCSS | 1 | ▌ | 190 | #84 <a href="https://github.com/matifandy8/NeoBrutalismCSS">matifandy8/NeoBrutalismCSS</a> |
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 162 stars; 150 attributed candidates are tracked.
-- 83 multi-repository owners are queued for expansion.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

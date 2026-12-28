@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/web3bothub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/web3bothub/gradient-bot"><b>web3bothub/gradient-bot</b></a><br><sub>https://app.gradient.network/signup?code=EK8G9A</sub></td>
 <td align="right"><b>101</b></td>
-<td align="right">61</td>
+<td align="right">60</td>
 <td>JavaScript</td>
 </tr>
 <tr>

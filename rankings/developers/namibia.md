@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Kacelo"><img src="https://avatars.githubusercontent.com/u/49986005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kacelo"><b>Vernon Kacelo</b></a><br><sub>&#64;Kacelo</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>92</b></td>
 <td align="right">44</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/themaxempire23"><img src="https://avatars.githubusercontent.com/u/83220484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themaxempire23"><b>MAX</b></a><br><sub>&#64;themaxempire23</sub></td>
-<td align="right"><b>25</b></td>
+<td align="right"><b>24</b></td>
 <td align="right">48</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>

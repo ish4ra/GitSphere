@@ -647,16 +647,16 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/inejc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inejc/painters"><b>inejc/painters</b></a><br><sub>:art: Winning solution for the Painter by Numbers competition on Kaggle.</sub></td>
+<td><img src="https://github.com/IRNAS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNAS/ppk2-api-python"><b>IRNAS/ppk2-api-python</b></a><br><sub>Power Profiling Kit 2 unofficial python api.</sub></td>
 <td align="right"><b>263</b></td>
-<td align="right">55</td>
+<td align="right">71</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/IRNAS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNAS/ppk2-api-python"><b>IRNAS/ppk2-api-python</b></a><br><sub>Power Profiling Kit 2 unofficial python api.</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">71</td>
+<td><img src="https://github.com/inejc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inejc/painters"><b>inejc/painters</b></a><br><sub>:art: Winning solution for the Painter by Numbers competition on Kaggle.</sub></td>
+<td align="right"><b>263</b></td>
+<td align="right">55</td>
 <td>Python</td>
 </tr>
 <tr>

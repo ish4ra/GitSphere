@@ -845,15 +845,6 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/DMouayad"><img src="https://avatars.githubusercontent.com/u/82384138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DMouayad"><b>Mouayad Alhamwi</b></a><br><sub>&#64;DMouayad · 43 followers</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">266</td>
-<td align="right">28</td>
-<td align="right">3</td>
-<td align="right">19</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/khadijheh"><img src="https://avatars.githubusercontent.com/u/187930268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadijheh"><b>Khadijhe Hassoun</b></a><br><sub>&#64;khadijheh · 3 followers</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">156</td>
@@ -862,13 +853,22 @@
 <td align="right">72</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/ghaitharoudaki"><img src="https://avatars.githubusercontent.com/u/196682162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghaitharoudaki"><b>Ghaith Aroudaki</b></a><br><sub>&#64;ghaitharoudaki · 4 followers</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">243</td>
 <td align="right">48</td>
 <td align="right">0</td>
 <td align="right">11</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/DMouayad"><img src="https://avatars.githubusercontent.com/u/82384138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DMouayad"><b>Mouayad Alhamwi</b></a><br><sub>&#64;DMouayad · 42 followers</sub></td>
+<td align="right"><b>313</b></td>
+<td align="right">235</td>
+<td align="right">30</td>
+<td align="right">3</td>
+<td align="right">36</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1888,7 +1888,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Abdo](https://github.com/abdnh) <sub>&#64;abdnh</sub> | **419** | #5 |
 | 🥈 | [marah222](https://github.com/marah222) <sub>&#64;marah222</sub> | **58** | #135 |
-| 🥉 | [Khadijhe Hassoun](https://github.com/khadijheh) <sub>&#64;khadijheh</sub> | **43** | #93 |
+| 🥉 | [Khadijhe Hassoun](https://github.com/khadijheh) <sub>&#64;khadijheh</sub> | **43** | #92 |
 | 4 | [Abdulkader Shanbour](https://github.com/abd-shan) <sub>&#64;abd-shan</sub> | **33** | #86 |
 | 5 | [Ola Morad](https://github.com/OlaMorad) <sub>&#64;OlaMorad</sub> | **26** | #204 |
 | 6 | [Majd Alkatan](https://github.com/MajdAlkatan) <sub>&#64;MajdAlkatan</sub> | **20** | #333 |
@@ -1910,10 +1910,10 @@
 | 4 | [Ammar Zerouk](https://github.com/amurru) <sub>&#64;amurru</sub> | **90** | #16 |
 | 5 | [Abdulrahman Nahhas](https://github.com/AbdulrahmanNahhas) <sub>&#64;AbdulrahmanNahhas</sub> | **78** | #17 |
 | 6 | [Ahmad Jumaa Zabadneh](https://github.com/ahmadjz) <sub>&#64;ahmadjz</sub> | **73** | #47 |
-| 7 | [Khadijhe Hassoun](https://github.com/khadijheh) <sub>&#64;khadijheh</sub> | **72** | #93 |
+| 7 | [Khadijhe Hassoun](https://github.com/khadijheh) <sub>&#64;khadijheh</sub> | **72** | #92 |
 | 8 | [Sam Ghazaleh](https://github.com/sam-a1a) <sub>&#64;sam-a1a</sub> | **71** | #37 |
 | 9 | [Dr Abdulmalek Al-Husseini](https://github.com/DrAbdulmalek) <sub>&#64;DrAbdulmalek</sub> | **63** | #4 |
-| 10 | [Samir Ajaj](https://github.com/samirajaj) <sub>&#64;samirajaj</sub> | **28** | #163 |
+| 10 | [Mouayad Alhamwi](https://github.com/DMouayad) <sub>&#64;DMouayad</sub> | **36** | #94 |
 
 </details>
 
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,303 of 1,973 discovered developers (670 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 93 of 136 in round 1.
+- **Location discovery:** term 96 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

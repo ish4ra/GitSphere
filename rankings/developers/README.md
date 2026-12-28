@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,408** developers ranked
+**250** countries and territories · **168,421** developers ranked
 
 <sub>🟢 159 published · 🟡 91 provisional</sub>
 
@@ -92,7 +92,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 39 | 🇲🇱 [Mali](./mali.md) | 🟢 777 | 2.0k | <sub>&#64;ibrahimkelly · 202</sub> |
 | 40 | 🇱🇷 [Liberia](./liberia.md) | 🟢 893 | 1.9k | <sub>&#64;mdsomah · 298</sub> |
 | 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 530 | 1.8k | <sub>&#64;SouleymaneSy7 · 468</sub> |
-| 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 444 | 1.6k | <sub>&#64;pquentin · 191</sub> |
+| 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 457 | 1.6k | <sub>&#64;pquentin · 191</sub> |
 | 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 362 | 1.4k | <sub>&#64;yvan-ngoahitsi · 125</sub> |
 | 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 567 | 1.4k | <sub>&#64;KamoheloKoali · 255</sub> |
 | 45 | 🇬🇲 [Gambia](./gambia.md) | 🟢 442 | 1.1k | <sub>&#64;tamsirdev · 89</sub> |
@@ -122,7 +122,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 3 | 🇯🇵 [Japan](./japan.md) | 🟢 1,000 | 413k | <sub>&#64;antfu · 41k</sub> |
 | 4 | 🇸🇬 [Singapore](./singapore.md) | 🟡 1,000 | 344k | <sub>&#64;yyx990803 · 111k</sub> |
 | 5 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 1,000 | 278k | <sub>&#64;metatimeofficial · 18k</sub> |
-| 6 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟡 1,000 | 184k | <sub>&#64;htr-tech · 13k</sub> |
+| 6 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟡 1,000 | 185k | <sub>&#64;htr-tech · 13k</sub> |
 | 7 | 🇰🇷 [South Korea](./south-korea.md) | 🟢 1,000 | 152k | <sub>&#64;jojoldu · 6.7k</sub> |
 | 8 | 🇮🇷 [Iran](./iran.md) | 🟢 1,000 | 143k | <sub>&#64;Ali-hey-0 · 14k</sub> |
 | 9 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 1,000 | 143k | <sub>&#64;sandhikagalih · 19k</sub> |
@@ -185,7 +185,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 8 | 🇸🇪 [Sweden](./sweden.md) | 🟡 1,000 | 196k | <sub>&#64;hakimel · 13k</sub> |
 | 9 | 🇵🇱 [Poland](./poland.md) | 🟡 1,000 | 167k | <sub>&#64;josevalim · 16k</sub> |
 | 10 | 🇵🇹 [Portugal](./portugal.md) | 🟡 1,000 | 145k | <sub>&#64;jonasschmedtmann · 29k</sub> |
-| 11 | 🇷🇺 [Russia](./russia.md) | 🟡 1,000 | 134k | <sub>&#64;Kwynto · 15k</sub> |
+| 11 | 🇷🇺 [Russia](./russia.md) | 🟡 1,000 | 135k | <sub>&#64;Kwynto · 15k</sub> |
 | 12 | 🇦🇹 [Austria](./austria.md) | 🟡 1,000 | 128k | <sub>&#64;mitsuhiko · 27k</sub> |
 | 13 | 🇫🇮 [Finland](./finland.md) | 🟡 1,000 | 126k | <sub>&#64;Asabeneh · 23k</sub> |
 | 14 | 🇩🇰 [Denmark](./denmark.md) | 🟡 1,000 | 119k | <sub>&#64;SebLague · 25k</sub> |

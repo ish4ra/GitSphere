@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64</sub></td>
-<td align="right"><b>8,608</b></td>
-<td align="right">10</td>
+<td align="right"><b>8,609</b></td>
+<td align="right">9</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>

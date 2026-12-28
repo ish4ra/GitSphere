@@ -494,14 +494,14 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/nmrr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nmrr/flipperzero-geigercounter"><b>nmrr/flipperzero-geigercounter</b></a><br><sub>☢☢ A geiger counter application for the Flipper Zero ☢☢</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>261</b></td>
 <td align="right">6</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/eurostat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eurostat/searoute"><b>eurostat/searoute</b></a><br><sub>Compute shortest maritime routes between ports</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">48</td>
 <td>HTML</td>
 </tr>
@@ -748,7 +748,7 @@
 | CSS | 2 | ▉ | 1.3k | #18 <a href="https://github.com/morteza/bootstrap-rtl">morteza/bootstrap-rtl</a> |
 | Pascal | 2 | ▉ | 634 | #52 <a href="https://github.com/hgourvest/superobject">hgourvest/superobject</a> |
 | Dockerfile | 2 | ▉ | 515 | #62 <a href="https://github.com/qdm12/godevcontainer">qdm12/godevcontainer</a> |
-| HTML | 2 | ▉ | 480 | #69 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
+| HTML | 2 | ▉ | 481 | #69 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
 | PowerShell | 1 | ▍ | 593 | #26 <a href="https://github.com/kmkz/Pentesting">kmkz/Pentesting</a> |
 | Elixir | 1 | ▍ | 455 | #32 <a href="https://github.com/lalabuy948/PhoenixAnalytics">lalabuy948/PhoenixAnalytics</a> |
 | Solidity | 1 | ▍ | 270 | #67 <a href="https://github.com/TokenySolutions/T-REX">TokenySolutions/T-REX</a> |

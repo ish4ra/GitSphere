@@ -592,8 +592,8 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/hexlet-components.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hexlet-components/ru-my-first-pullrequest"><b>hexlet-components/ru-my-first-pullrequest</b></a><br><sub>Репозиторий, который автоматически мержит пулреквесты. Создан для тренировки в курсе по git</sub></td>
-<td align="right"><b>256</b></td>
-<td align="right">4,060</td>
+<td align="right"><b>258</b></td>
+<td align="right">4,062</td>
 <td>Python</td>
 </tr>
 <tr>

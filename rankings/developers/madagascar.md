@@ -284,14 +284,14 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/tokiniaina9"><img src="https://avatars.githubusercontent.com/u/49941500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokiniaina9"><b>Toky</b></a><br><sub>&#64;tokiniaina9</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">23</td>
 <td><sub>Antananarivo</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/yunisuthn"><img src="https://avatars.githubusercontent.com/u/47241138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunisuthn"><b>Onisoa Tahina</b></a><br><sub>&#64;yunisuthn</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">5</td>
 <td><sub>Madagascar</sub></td>
 </tr>

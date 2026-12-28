@@ -756,8 +756,8 @@
 | 122 | [Egecan Akıncıoğlu](https://github.com/egecanakincioglu) <sub>&#64;egecanakincioglu</sub> | **29** | 16 | <sub>Macedonia, Tetovo</sub> |
 | 123 | [Zero Science Lab](https://github.com/zeroscience) <sub>&#64;zeroscience</sub> | **29** | 12 | <sub>Macedonia</sub> |
 | 124 | [Omer Tairi](https://github.com/omertairi04) <sub>&#64;omertairi04</sub> | **28** | 74 | <sub>Kumanovo , North Macedonia</sub> |
-| 125 | [Kristijan Gjoshev](https://github.com/Crypter) <sub>&#64;Crypter</sub> | **28** | 53 | <sub>Skopje, Macedonia</sub> |
-| 126 | [Boris Barbulovski](https://github.com/bokic) <sub>&#64;bokic</sub> | **28** | 52 | <sub>North Macedonia</sub> |
+| 125 | [Boris Barbulovski](https://github.com/bokic) <sub>&#64;bokic</sub> | **28** | 53 | <sub>North Macedonia</sub> |
+| 126 | [Kristijan Gjoshev](https://github.com/Crypter) <sub>&#64;Crypter</sub> | **28** | 53 | <sub>Skopje, Macedonia</sub> |
 | 127 | [Haled Odat](https://github.com/HalidOdat) <sub>&#64;HalidOdat</sub> | **28** | 38 | <sub>North Macedonia</sub> |
 | 128 | [Bojan Milevski](https://github.com/bojanmilevski) <sub>&#64;bojanmilevski</sub> | **28** | 2 | <sub>Skopje, Macedonia</sub> |
 | 129 | [Blagojce Bill Kolicoski](https://github.com/bkolicoski) <sub>&#64;bkolicoski</sub> | **27** | 43 | <sub>Macedonia</sub> |

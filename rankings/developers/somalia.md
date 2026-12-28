@@ -796,16 +796,16 @@
 | 162 | [Mohamed Mohamud Ahmed](https://github.com/Mosomali) <sub>&#64;Mosomali</sub> | **16** | 23 | <sub>Mogadishu somalia</sub> |
 | 163 | [JOHN DOE](https://github.com/romalukin777) <sub>&#64;romalukin777</sub> | **16** | 16 | <sub>SOMALIA</sub> |
 | 164 | [Abdirahman Ahmed](https://github.com/gadeed) <sub>&#64;gadeed</sub> | **16** | 3 | <sub>Mogadisho,Somalia</sub> |
-| 165 | [Salim Abukar Ahmed](https://github.com/Saliim242) <sub>&#64;Saliim242</sub> | **15** | 61 | <sub>Somali , Mogdisho</sub> |
-| 166 | [Mohamud Abdikarim](https://github.com/mohamudabdikarin) <sub>&#64;mohamudabdikarin</sub> | **15** | 59 | <sub>Somalia</sub> |
-| 167 | [Faysal-Maxamed](https://github.com/Faysal-Maxamed) <sub>&#64;Faysal-Maxamed</sub> | **15** | 44 | <sub>Mogadishu,somalia</sub> |
-| 168 | [Hibo Alasow](https://github.com/HiboCalasow) <sub>&#64;HiboCalasow</sub> | **15** | 39 | <sub>Somalia</sub> |
-| 169 | [Maxamett Bashir](https://github.com/mohamedbashirnux) <sub>&#64;mohamedbashirnux</sub> | **15** | 39 | <sub>Mogadishu-Somalia</sub> |
-| 170 | [Muna Ahmed](https://github.com/White-butterfly) <sub>&#64;White-butterfly</sub> | **15** | 33 | <sub>Laascaanood</sub> |
-| 171 | [Ahmed Unshur](https://github.com/ahmedunshur) <sub>&#64;ahmedunshur</sub> | **15** | 21 | <sub>Mogadishu, Somalia</sub> |
-| 172 | [Eng. Abdikadir Dayib Hassan](https://github.com/CabdiQaadir1) <sub>&#64;CabdiQaadir1</sub> | **15** | 15 | <sub>Hargiesa&#39; Somalia</sub> |
-| 173 | [Ahmed Abdikhalif Mohamed Farah](https://github.com/imHaadi) <sub>&#64;imHaadi</sub> | **15** | 3 | <sub>Mogadishu - Somalia</sub> |
-| 174 | [Abdiaziz Ahmed](https://github.com/abdiaziz2112) <sub>&#64;abdiaziz2112</sub> | **14** | 76 | <sub>Somalia</sub> |
+| 165 | [Abdiaziz Ahmed](https://github.com/abdiaziz2112) <sub>&#64;abdiaziz2112</sub> | **15** | 76 | <sub>Somalia</sub> |
+| 166 | [Salim Abukar Ahmed](https://github.com/Saliim242) <sub>&#64;Saliim242</sub> | **15** | 61 | <sub>Somali , Mogdisho</sub> |
+| 167 | [Mohamud Abdikarim](https://github.com/mohamudabdikarin) <sub>&#64;mohamudabdikarin</sub> | **15** | 59 | <sub>Somalia</sub> |
+| 168 | [Faysal-Maxamed](https://github.com/Faysal-Maxamed) <sub>&#64;Faysal-Maxamed</sub> | **15** | 44 | <sub>Mogadishu,somalia</sub> |
+| 169 | [Hibo Alasow](https://github.com/HiboCalasow) <sub>&#64;HiboCalasow</sub> | **15** | 39 | <sub>Somalia</sub> |
+| 170 | [Maxamett Bashir](https://github.com/mohamedbashirnux) <sub>&#64;mohamedbashirnux</sub> | **15** | 39 | <sub>Mogadishu-Somalia</sub> |
+| 171 | [Muna Ahmed](https://github.com/White-butterfly) <sub>&#64;White-butterfly</sub> | **15** | 33 | <sub>Laascaanood</sub> |
+| 172 | [Ahmed Unshur](https://github.com/ahmedunshur) <sub>&#64;ahmedunshur</sub> | **15** | 21 | <sub>Mogadishu, Somalia</sub> |
+| 173 | [Eng. Abdikadir Dayib Hassan](https://github.com/CabdiQaadir1) <sub>&#64;CabdiQaadir1</sub> | **15** | 15 | <sub>Hargiesa&#39; Somalia</sub> |
+| 174 | [Ahmed Abdikhalif Mohamed Farah](https://github.com/imHaadi) <sub>&#64;imHaadi</sub> | **15** | 3 | <sub>Mogadishu - Somalia</sub> |
 | 175 | [amein abdi](https://github.com/ameinabdi) <sub>&#64;ameinabdi</sub> | **14** | 51 | <sub>Mogadishu, Somalia</sub> |
 | 176 | [Abdimalik Osman Hassan](https://github.com/Abdimalik-Osman) <sub>&#64;Abdimalik-Osman</sub> | **14** | 48 | <sub>mogadishu-somalia</sub> |
 | 177 | [Abdimalik Abdirahman Mohamed](https://github.com/abdimalik2004) <sub>&#64;abdimalik2004</sub> | **14** | 48 | <sub>Mogadisho-Somalia</sub> |

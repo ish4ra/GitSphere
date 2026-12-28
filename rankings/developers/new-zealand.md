@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ageron"><img src="https://avatars.githubusercontent.com/u/76661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ageron"><b>Aurélien Geron</b></a><br><sub>&#64;ageron</sub></td>
-<td align="right"><b>18,114</b></td>
+<td align="right"><b>18,119</b></td>
 <td align="right">111</td>
 <td><sub>Auckland</sub></td>
 </tr>
@@ -962,9 +962,9 @@
 | 320 | [Thorsten Böttger](https://github.com/alto) <sub>&#64;alto</sub> | **101** | 65 | <sub>Wellington, New Zealand</sub> |
 | 321 | [Evan Liu](https://github.com/evan-liu) <sub>&#64;evan-liu</sub> | **101** | 53 | <sub>Auckland, New Zealand</sub> |
 | 322 | [LeonZhou](https://github.com/b1412) <sub>&#64;b1412</sub> | **101** | 32 | <sub>Auckland,NewZealand</sub> |
-| 323 | [Neil Blake](https://github.com/neibla) <sub>&#64;neibla</sub> | **101** | 11 | <sub>Auckland, New Zealand</sub> |
-| 324 | [Jacob Torrey](https://github.com/ranok) <sub>&#64;ranok</sub> | **100** | 65 | <sub>NZ</sub> |
-| 325 | [Hamish MacDonald](https://github.com/kormyen) <sub>&#64;kormyen</sub> | **100** | 16 | <sub>New Zealand</sub> |
+| 323 | [Jacob Torrey](https://github.com/ranok) <sub>&#64;ranok</sub> | **100** | 65 | <sub>NZ</sub> |
+| 324 | [Hamish MacDonald](https://github.com/kormyen) <sub>&#64;kormyen</sub> | **100** | 16 | <sub>New Zealand</sub> |
+| 325 | [Neil Blake](https://github.com/neibla) <sub>&#64;neibla</sub> | **100** | 11 | <sub>Auckland, New Zealand</sub> |
 | 326 | [Frank Mullenger](https://github.com/frankmullenger) <sub>&#64;frankmullenger</sub> | **99** | 44 | <sub>Auckland, New Zealand</sub> |
 | 327 | [Charlie Coppinger](https://github.com/coppinger) <sub>&#64;coppinger</sub> | **98** | 86 | <sub>Wellington, New Zealand</sub> |
 | 328 | [𝑺𝒚𝒔𝒕𝒆𝒎𝒗𝑬𝒓𝒓𝒐𝒓](https://github.com/SystemvError) <sub>&#64;SystemvError</sub> | **98** | 3 | <sub>New Zealand</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,378 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,388 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

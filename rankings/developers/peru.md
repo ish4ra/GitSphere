@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/escueladigital"><img src="https://avatars.githubusercontent.com/u/10574326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/escueladigital"><b>EDteam</b></a><br><sub>&#64;escueladigital</sub></td>
-<td align="right"><b>1,014</b></td>
+<td align="right"><b>1,015</b></td>
 <td align="right">18</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>

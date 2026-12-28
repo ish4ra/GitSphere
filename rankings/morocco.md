@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/souhaildev0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/souhaildev0/modifio"><b>souhaildev0/modifio</b></a><br><sub>Convert unlimited files locally on your browser using wasm and ffmpeg</sub></td>
-<td align="right"><b>263</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">108</td>
 <td>TypeScript</td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/ai-template"><b>yezz123/ai-template</b></a><br><sub>Multi-tenant SaaS boilerplate built on FastAPI &amp; Authx :sparkles:</sub></td>
 <td align="right"><b>258</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td>Python</td>
 </tr>
 <tr>

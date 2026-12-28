@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/aurorascharff"><img src="https://avatars.githubusercontent.com/u/66901228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aurorascharff"><b>Aurora Scharff</b></a><br><sub>&#64;aurorascharff</sub></td>
-<td align="right"><b>1,428</b></td>
+<td align="right"><b>1,429</b></td>
 <td align="right">82</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>

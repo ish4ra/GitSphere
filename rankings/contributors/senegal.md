@@ -1355,24 +1355,24 @@
 | 503 | [ML.Diatta](https://github.com/ZolamJr) <sub>&#64;ZolamJr</sub> | **51** | 44 | 1 | 0 | 0 |
 | 504 | [Gnawé Parfait](https://github.com/gnaweparfait) <sub>&#64;gnaweparfait</sub> | **51** | 42 | 0 | 0 | 0 |
 | 505 | [Libasse THIAM](https://github.com/lmtlibass) <sub>&#64;lmtlibass</sub> | **51** | 40 | 0 | 0 | 0 |
-| 506 | [Kepson Diaz](https://github.com/Kepsondiaz) <sub>&#64;Kepsondiaz</sub> | **51** | 39 | 4 | 0 | 1 |
-| 507 | [Rokhaya NDIAYE](https://github.com/rokhayandiaye47-sys) <sub>&#64;rokhayandiaye47-sys</sub> | **51** | 36 | 0 | 0 | 0 |
-| 508 | [MDIALLO](https://github.com/BIGMOUSSA) <sub>&#64;BIGMOUSSA</sub> | **51** | 31 | 1 | 0 | 0 |
-| 509 | [Ndaao](https://github.com/BabacarNdaoKgl) <sub>&#64;BabacarNdaoKgl</sub> | **50** | 48 | 0 | 0 | 0 |
-| 510 | [Dthekplus](https://github.com/Naibeye) <sub>&#64;Naibeye</sub> | **50** | 44 | 1 | 0 | 0 |
-| 511 | [M.M.Mardochée KIKIGBAGBAN](https://github.com/CHRISTMardochee) <sub>&#64;CHRISTMardochee</sub> | **50** | 40 | 0 | 0 | 0 |
-| 512 | [Tekiyath AMOUSSA](https://github.com/TekyAms) <sub>&#64;TekyAms</sub> | **50** | 39 | 0 | 0 | 0 |
-| 513 | [Abdoul Aziz Dione](https://github.com/221geek) <sub>&#64;221geek</sub> | **50** | 38 | 1 | 0 | 0 |
-| 514 | [maguette](https://github.com/mafallseye) <sub>&#64;mafallseye</sub> | **50** | 33 | 10 | 0 | 1 |
-| 515 | [Zacharia Thomas Mansal](https://github.com/zacharia-mansal) <sub>&#64;zacharia-mansal</sub> | **50** | 25 | 8 | 0 | 0 |
-| 516 | [Moustapha Dieye](https://github.com/Dieye-code) <sub>&#64;Dieye-code</sub> | **49** | 48 | 0 | 0 | 0 |
-| 517 | [Abdoulaye Diaw](https://github.com/Laye1997) <sub>&#64;Laye1997</sub> | **48** | 45 | 0 | 0 | 0 |
-| 518 | [Ndeye Ramatoulaye Ndoye FALL](https://github.com/Vimdie) <sub>&#64;Vimdie</sub> | **48** | 40 | 0 | 0 | 0 |
-| 519 | [Docko](https://github.com/dockoS) <sub>&#64;dockoS</sub> | **48** | 34 | 13 | 0 | 0 |
-| 520 | [Aderonke Ajefolakemi](https://github.com/Ronkecrown) <sub>&#64;Ronkecrown</sub> | **47** | 44 | 2 | 0 | 0 |
-| 521 | [Alla NIANG](https://github.com/niangalla) <sub>&#64;niangalla</sub> | **47** | 41 | 0 | 0 | 0 |
-| 522 | [Babacar Diop](https://github.com/DiopBabacarEdu) <sub>&#64;DiopBabacarEdu</sub> | **47** | 40 | 0 | 0 | 0 |
-| 523 | [Espéra AWO](https://github.com/esperaking81) <sub>&#64;esperaking81</sub> | **47** | 37 | 0 | 0 | 1 |
+| 506 | [Rokhaya NDIAYE](https://github.com/rokhayandiaye47-sys) <sub>&#64;rokhayandiaye47-sys</sub> | **51** | 36 | 0 | 0 | 0 |
+| 507 | [MDIALLO](https://github.com/BIGMOUSSA) <sub>&#64;BIGMOUSSA</sub> | **51** | 31 | 1 | 0 | 0 |
+| 508 | [Ndaao](https://github.com/BabacarNdaoKgl) <sub>&#64;BabacarNdaoKgl</sub> | **50** | 48 | 0 | 0 | 0 |
+| 509 | [Dthekplus](https://github.com/Naibeye) <sub>&#64;Naibeye</sub> | **50** | 44 | 1 | 0 | 0 |
+| 510 | [M.M.Mardochée KIKIGBAGBAN](https://github.com/CHRISTMardochee) <sub>&#64;CHRISTMardochee</sub> | **50** | 40 | 0 | 0 | 0 |
+| 511 | [Tekiyath AMOUSSA](https://github.com/TekyAms) <sub>&#64;TekyAms</sub> | **50** | 39 | 0 | 0 | 0 |
+| 512 | [Abdoul Aziz Dione](https://github.com/221geek) <sub>&#64;221geek</sub> | **50** | 38 | 1 | 0 | 0 |
+| 513 | [maguette](https://github.com/mafallseye) <sub>&#64;mafallseye</sub> | **50** | 33 | 10 | 0 | 1 |
+| 514 | [Zacharia Thomas Mansal](https://github.com/zacharia-mansal) <sub>&#64;zacharia-mansal</sub> | **50** | 25 | 8 | 0 | 0 |
+| 515 | [Moustapha Dieye](https://github.com/Dieye-code) <sub>&#64;Dieye-code</sub> | **49** | 48 | 0 | 0 | 0 |
+| 516 | [Abdoulaye Diaw](https://github.com/Laye1997) <sub>&#64;Laye1997</sub> | **48** | 45 | 0 | 0 | 0 |
+| 517 | [Ndeye Ramatoulaye Ndoye FALL](https://github.com/Vimdie) <sub>&#64;Vimdie</sub> | **48** | 40 | 0 | 0 | 0 |
+| 518 | [Docko](https://github.com/dockoS) <sub>&#64;dockoS</sub> | **48** | 34 | 13 | 0 | 0 |
+| 519 | [Aderonke Ajefolakemi](https://github.com/Ronkecrown) <sub>&#64;Ronkecrown</sub> | **47** | 44 | 2 | 0 | 0 |
+| 520 | [Alla NIANG](https://github.com/niangalla) <sub>&#64;niangalla</sub> | **47** | 41 | 0 | 0 | 0 |
+| 521 | [Babacar Diop](https://github.com/DiopBabacarEdu) <sub>&#64;DiopBabacarEdu</sub> | **47** | 40 | 0 | 0 | 0 |
+| 522 | [Espéra AWO](https://github.com/esperaking81) <sub>&#64;esperaking81</sub> | **47** | 37 | 0 | 0 | 1 |
+| 523 | [Kepson Diaz](https://github.com/Kepsondiaz) <sub>&#64;Kepsondiaz</sub> | **47** | 35 | 4 | 0 | 1 |
 | 524 | [Mamadou GAYE](https://github.com/DoudouGaye) <sub>&#64;DoudouGaye</sub> | **47** | 30 | 0 | 0 | 0 |
 | 525 | [K.L](https://github.com/Darkos23) <sub>&#64;Darkos23</sub> | **46** | 43 | 0 | 0 | 0 |
 | 526 | [Saer Ben Cheikh Senghor](https://github.com/bencheikh00) <sub>&#64;bencheikh00</sub> | **46** | 39 | 0 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,336 of 1,758 discovered developers (422 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 113 of 124 in round 1.
+- **Location discovery:** term 116 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

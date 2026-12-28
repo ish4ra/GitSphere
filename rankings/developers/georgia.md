@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/xavierlepretre"><img src="https://avatars.githubusercontent.com/u/5309374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xavierlepretre"><b>Xavier Leprêtre</b></a><br><sub>&#64;xavierlepretre</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">52</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>

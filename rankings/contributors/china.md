@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone · 12,609 followers</sub></td>
+<td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone · 12,619 followers</sub></td>
 <td align="right"><b>17,135</b></td>
 <td align="right">13,193</td>
 <td align="right">280</td>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/wenshao"><img src="https://avatars.githubusercontent.com/u/1166785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wenshao"><b>Shaojin Wen</b></a><br><sub>&#64;wenshao · 4,155 followers</sub></td>
+<td><a href="https://github.com/wenshao"><img src="https://avatars.githubusercontent.com/u/1166785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wenshao"><b>Shaojin Wen</b></a><br><sub>&#64;wenshao · 4,154 followers</sub></td>
 <td align="right"><b>13,244</b></td>
 <td align="right">6,776</td>
 <td align="right">3,637</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,250 followers</sub></td>
+<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,252 followers</sub></td>
 <td align="right"><b>9,336</b></td>
 <td align="right">7,130</td>
 <td align="right">1,655</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjavac"><b>迷渡</b></a><br><sub>&#64;justjavac · 17,296 followers</sub></td>
+<td><a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjavac"><b>迷渡</b></a><br><sub>&#64;justjavac · 17,309 followers</sub></td>
 <td align="right"><b>4,346</b></td>
 <td align="right">3,606</td>
 <td align="right">644</td>

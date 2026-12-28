@@ -548,21 +548,21 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/sadsfae"><img src="https://avatars.githubusercontent.com/u/3940978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadsfae"><b>Will Foster</b></a><br><sub>&#64;sadsfae · 112 followers</sub></td>
-<td align="right"><b>2,610</b></td>
-<td align="right">1,594</td>
-<td align="right">579</td>
-<td align="right">54</td>
-<td align="right">283</td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/johnpooch"><img src="https://avatars.githubusercontent.com/u/11095240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnpooch"><b>John McDowell</b></a><br><sub>&#64;johnpooch · 11 followers</sub></td>
 <td align="right"><b>2,575</b></td>
 <td align="right">966</td>
 <td align="right">740</td>
 <td align="right">154</td>
 <td align="right">686</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/sadsfae"><img src="https://avatars.githubusercontent.com/u/3940978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadsfae"><b>Will Foster</b></a><br><sub>&#64;sadsfae · 112 followers</sub></td>
+<td align="right"><b>2,565</b></td>
+<td align="right">1,541</td>
+<td align="right">576</td>
+<td align="right">54</td>
+<td align="right">294</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -951,18 +951,18 @@
 | 115 | [Brian Dombrowski](https://github.com/bdombro) <sub>&#64;bdombro</sub> | **1,428** | 1,370 | 23 | 0 | 1 |
 | 116 | [John O&#39;Reilly](https://github.com/joreilly) <sub>&#64;joreilly</sub> | **1,423** | 951 | 465 | 2 | 0 |
 | 117 | [Cian Butler](https://github.com/butlerx) <sub>&#64;butlerx</sub> | **1,412** | 1,176 | 115 | 115 | 1 |
-| 118 | [Shelton Cyril](https://github.com/sheltoncyril) <sub>&#64;sheltoncyril</sub> | **1,392** | 461 | 326 | 565 | 1 |
-| 119 | [Victor Martin](https://github.com/vmleon) <sub>&#64;vmleon</sub> | **1,388** | 1,366 | 3 | 0 | 0 |
-| 120 | [Utpal Mishra](https://github.com/Utpal-Mishra) <sub>&#64;Utpal-Mishra</sub> | **1,378** | 1,094 | 272 | 0 | 3 |
-| 121 | [Gordon Murray](https://github.com/gordonmurray) <sub>&#64;gordonmurray</sub> | **1,355** | 700 | 384 | 4 | 250 |
-| 122 | [Aaron Clauson](https://github.com/sipsorcery) <sub>&#64;sipsorcery</sub> | **1,353** | 674 | 469 | 181 | 23 |
-| 123 | [AC](https://github.com/sealad886) <sub>&#64;sealad886</sub> | **1,344** | 980 | 268 | 5 | 47 |
-| 124 | [ChefBingbong](https://github.com/ChefBingbong) <sub>&#64;ChefBingbong</sub> | **1,342** | 850 | 487 | 0 | 0 |
-| 125 | [Christian Ledermann](https://github.com/cleder) <sub>&#64;cleder</sub> | **1,340** | 1,118 | 109 | 16 | 85 |
-| 126 | [Mahdi Dibaiee](https://github.com/mdibaiee) <sub>&#64;mdibaiee</sub> | **1,309** | 709 | 292 | 224 | 78 |
-| 127 | [Sergey Beryozkin](https://github.com/sberyozkin) <sub>&#64;sberyozkin</sub> | **1,281** | 566 | 163 | 470 | 69 |
-| 128 | [Alanis](https://github.com/allanice001) <sub>&#64;allanice001</sub> | **1,272** | 758 | 452 | 33 | 18 |
-| 129 | [Stephen Finucane](https://github.com/stephenfin) <sub>&#64;stephenfin</sub> | **1,243** | 647 | 341 | 197 | 18 |
+| 118 | [Stephen Finucane](https://github.com/stephenfin) <sub>&#64;stephenfin</sub> | **1,398** | 737 | 385 | 216 | 20 |
+| 119 | [Shelton Cyril](https://github.com/sheltoncyril) <sub>&#64;sheltoncyril</sub> | **1,392** | 461 | 326 | 565 | 1 |
+| 120 | [Victor Martin](https://github.com/vmleon) <sub>&#64;vmleon</sub> | **1,388** | 1,366 | 3 | 0 | 0 |
+| 121 | [Utpal Mishra](https://github.com/Utpal-Mishra) <sub>&#64;Utpal-Mishra</sub> | **1,378** | 1,094 | 272 | 0 | 3 |
+| 122 | [Gordon Murray](https://github.com/gordonmurray) <sub>&#64;gordonmurray</sub> | **1,355** | 700 | 384 | 4 | 250 |
+| 123 | [Aaron Clauson](https://github.com/sipsorcery) <sub>&#64;sipsorcery</sub> | **1,353** | 674 | 469 | 181 | 23 |
+| 124 | [AC](https://github.com/sealad886) <sub>&#64;sealad886</sub> | **1,344** | 980 | 268 | 5 | 47 |
+| 125 | [ChefBingbong](https://github.com/ChefBingbong) <sub>&#64;ChefBingbong</sub> | **1,342** | 850 | 487 | 0 | 0 |
+| 126 | [Christian Ledermann](https://github.com/cleder) <sub>&#64;cleder</sub> | **1,340** | 1,118 | 109 | 16 | 85 |
+| 127 | [Mahdi Dibaiee](https://github.com/mdibaiee) <sub>&#64;mdibaiee</sub> | **1,309** | 709 | 292 | 224 | 78 |
+| 128 | [Sergey Beryozkin](https://github.com/sberyozkin) <sub>&#64;sberyozkin</sub> | **1,281** | 566 | 163 | 470 | 69 |
+| 129 | [Alanis](https://github.com/allanice001) <sub>&#64;allanice001</sub> | **1,272** | 758 | 452 | 33 | 18 |
 | 130 | [LucasZF](https://github.com/lucas-zimerman) <sub>&#64;lucas-zimerman</sub> | **1,242** | 432 | 241 | 494 | 64 |
 | 131 | [Ian Hunter](https://github.com/ianfhunter) <sub>&#64;ianfhunter</sub> | **1,227** | 709 | 260 | 20 | 207 |
 | 132 | [jaypopat](https://github.com/jaypopat) <sub>&#64;jaypopat</sub> | **1,226** | 1,017 | 90 | 55 | 31 |

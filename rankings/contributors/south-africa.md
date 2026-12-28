@@ -233,6 +233,15 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/pierredup"><img src="https://avatars.githubusercontent.com/u/144858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pierredup"><b>Pierre du Plessis</b></a><br><sub>&#64;pierredup · 109 followers</sub></td>
+<td align="right"><b>3,318</b></td>
+<td align="right">2,620</td>
+<td align="right">538</td>
+<td align="right">21</td>
+<td align="right">117</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/NkgoloL"><img src="https://avatars.githubusercontent.com/u/63960198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NkgoloL"><b>NkgoloL</b></a><br><sub>&#64;NkgoloL · 3 followers</sub></td>
 <td align="right"><b>3,294</b></td>
 <td align="right">2,787</td>
@@ -241,22 +250,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/elviscgn"><img src="https://avatars.githubusercontent.com/u/96030189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elviscgn"><b>Elvis</b></a><br><sub>&#64;elviscgn · 47 followers</sub></td>
 <td align="right"><b>3,254</b></td>
 <td align="right">2,825</td>
 <td align="right">193</td>
 <td align="right">48</td>
 <td align="right">151</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/pierredup"><img src="https://avatars.githubusercontent.com/u/144858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pierredup"><b>Pierre du Plessis</b></a><br><sub>&#64;pierredup · 109 followers</sub></td>
-<td align="right"><b>3,111</b></td>
-<td align="right">2,446</td>
-<td align="right">502</td>
-<td align="right">21</td>
-<td align="right">118</td>
 </tr>
 <tr>
 <td align="right">27</td>

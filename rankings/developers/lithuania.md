@@ -444,24 +444,24 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/stylemistake"><img src="https://avatars.githubusercontent.com/u/1516236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stylemistake"><b>Aleksej Komarov</b></a><br><sub>&#64;stylemistake</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">54</td>
+<td><sub>Lithuania, Vilnius</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/smartapant"><img src="https://avatars.githubusercontent.com/u/3674348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smartapant"><b>Andrei Hrabouski</b></a><br><sub>&#64;smartapant</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">27</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/nickapic"><img src="https://avatars.githubusercontent.com/u/43927184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickapic"><b>Aniket Chauhan</b></a><br><sub>&#64;nickapic</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">54</td>
 <td><sub>Vilnius</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/stylemistake"><img src="https://avatars.githubusercontent.com/u/1516236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stylemistake"><b>Aleksej Komarov</b></a><br><sub>&#64;stylemistake</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">54</td>
-<td><sub>Lithuania, Vilnius</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>

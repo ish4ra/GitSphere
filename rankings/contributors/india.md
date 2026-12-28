@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/marketcalls"><img src="https://avatars.githubusercontent.com/u/8728989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marketcalls"><b>Marketcalls</b></a><br><sub>&#64;marketcalls · 1,258 followers</sub></td>
+<td><a href="https://github.com/marketcalls"><img src="https://avatars.githubusercontent.com/u/8728989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marketcalls"><b>Marketcalls</b></a><br><sub>&#64;marketcalls · 1,259 followers</sub></td>
 <td align="right"><b>11,476</b></td>
 <td align="right">10,527</td>
 <td align="right">619</td>
@@ -1002,41 +1002,41 @@
 | 166 | [Anbarasu](https://github.com/DarkPhoenix2704) <sub>&#64;DarkPhoenix2704</sub> | **1,083** | 773 | 103 | 178 | 22 |
 | 167 | [PRITHIV SAKTHI U R](https://github.com/PRITHIVSAKTHIUR) <sub>&#64;PRITHIVSAKTHIUR</sub> | **1,066** | 1,005 | 8 | 0 | 0 |
 | 168 | [Prateek SU](https://github.com/prateekmedia) <sub>&#64;prateekmedia</sub> | **1,065** | 890 | 90 | 64 | 7 |
-| 169 | [K. Siva Prasad Reddy](https://github.com/sivaprasadreddy) <sub>&#64;sivaprasadreddy</sub> | **1,046** | 928 | 24 | 12 | 52 |
-| 170 | [Manthan Ankolekar](https://github.com/manthanank) <sub>&#64;manthanank</sub> | **1,043** | 1,003 | 4 | 0 | 12 |
-| 171 | [Debayan Kar](https://github.com/kardebayan) <sub>&#64;kardebayan</sub> | **1,036** | 979 | 14 | 0 | 3 |
-| 172 | [Ashutoshh Singh](https://github.com/redashu) <sub>&#64;redashu</sub> | **1,031** | 997 | 1 | 1 | 0 |
-| 173 | [Ashwin Kumar](https://github.com/ashwin31) <sub>&#64;ashwin31</sub> | **1,028** | 630 | 227 | 2 | 87 |
-| 174 | [Sayan Biswas](https://github.com/Dank-del) <sub>&#64;Dank-del</sub> | **1,025** | 959 | 53 | 0 | 1 |
-| 175 | [Prince Mendiratta](https://github.com/Prince-Mendiratta) <sub>&#64;Prince-Mendiratta</sub> | **1,021** | 1,015 | 0 | 1 | 2 |
-| 176 | [Rishi Giri](https://github.com/CodeDotJS) <sub>&#64;CodeDotJS</sub> | **1,018** | 929 | 57 | 0 | 22 |
-| 177 | [Hassan Kazi](https://github.com/ANDROIDHASSAN) <sub>&#64;ANDROIDHASSAN</sub> | **1,018** | 594 | 270 | 2 | 64 |
-| 178 | [Sandeep Srinivasa](https://github.com/sandys) <sub>&#64;sandys</sub> | **1,013** | 979 | 10 | 0 | 8 |
-| 179 | [Rajat Sandeep](https://github.com/rajatsandeepsen) <sub>&#64;rajatsandeepsen</sub> | **1,012** | 972 | 12 | 0 | 2 |
-| 180 | [Abhishek Thakur](https://github.com/abhiTronix) <sub>&#64;abhiTronix</sub> | **1,011** | 882 | 68 | 2 | 59 |
-| 181 | [Anantha Raju C](https://github.com/AnanthaRajuC) <sub>&#64;AnanthaRajuC</sub> | **1,011** | 749 | 258 | 0 | 0 |
-| 182 | [Shreyansh Singh](https://github.com/shreyansh26) <sub>&#64;shreyansh26</sub> | **1,006** | 953 | 26 | 0 | 0 |
-| 183 | [Tarun Tomar](https://github.com/TarunTomar122) <sub>&#64;TarunTomar122</sub> | **997** | 897 | 42 | 1 | 1 |
-| 184 | [Laxmi Kant](https://github.com/laxmimerit) <sub>&#64;laxmimerit</sub> | **988** | 925 | 19 | 2 | 9 |
-| 185 | [Kunal Singh](https://github.com/KunalSin9h) <sub>&#64;KunalSin9h</sub> | **986** | 530 | 241 | 136 | 59 |
-| 186 | [Viswanatha Swamy P K](https://github.com/vishipayyallore) <sub>&#64;vishipayyallore</sub> | **979** | 532 | 429 | 0 | 0 |
-| 187 | [Ayush](https://github.com/heyAyushh) <sub>&#64;heyAyushh</sub> | **976** | 892 | 51 | 1 | 3 |
-| 188 | [Birju Vachhani](https://github.com/BirjuVachhani) <sub>&#64;BirjuVachhani</sub> | **975** | 925 | 7 | 0 | 15 |
-| 189 | [Abhishek Sai Allena](https://github.com/avs-abhishek123) <sub>&#64;avs-abhishek123</sub> | **951** | 949 | 0 | 0 | 0 |
-| 190 | [Siddhartha Gadgil](https://github.com/siddhartha-gadgil) <sub>&#64;siddhartha-gadgil</sub> | **942** | 884 | 25 | 8 | 11 |
-| 191 | [Nitish Kumar](https://github.com/nitishfy) <sub>&#64;nitishfy</sub> | **936** | 166 | 99 | 651 | 15 |
-| 192 | [Ekansh Gupta](https://github.com/eKuG) <sub>&#64;eKuG</sub> | **929** | 604 | 56 | 238 | 5 |
-| 193 | [Ishan Dutta](https://github.com/ishandutta0098) <sub>&#64;ishandutta0098</sub> | **928** | 893 | 21 | 0 | 0 |
-| 194 | [Mohammed Rabil](https://github.com/rabilrbl) <sub>&#64;rabilrbl</sub> | **927** | 707 | 77 | 107 | 11 |
-| 195 | [Gaurav Tewari](https://github.com/tewarig) <sub>&#64;tewarig</sub> | **926** | 376 | 321 | 201 | 11 |
-| 196 | [Kushashwa Ravi Shrimali](https://github.com/krshrimali) <sub>&#64;krshrimali</sub> | **917** | 862 | 22 | 4 | 2 |
-| 197 | [Yashaswi Kumar Mishra](https://github.com/pixperk) <sub>&#64;pixperk</sub> | **915** | 883 | 9 | 0 | 0 |
-| 198 | [Ashutosh kumar](https://github.com/Ashukr321) <sub>&#64;Ashukr321</sub> | **915** | 802 | 44 | 2 | 1 |
-| 199 | [Vairamuthu M](https://github.com/vmmuthu31) <sub>&#64;vmmuthu31</sub> | **906** | 874 | 8 | 0 | 0 |
-| 200 | [Vijay Soni](https://github.com/vs4vijay) <sub>&#64;vs4vijay</sub> | **904** | 826 | 49 | 6 | 12 |
-| 201 | [Agney Menon](https://github.com/agneym) <sub>&#64;agneym</sub> | **891** | 654 | 90 | 1 | 124 |
-| 202 | [Pankaj Chouhan (Code with Pankaj)](https://github.com/Pankaj-Str) <sub>&#64;Pankaj-Str</sub> | **874** | 869 | 1 | 0 | 1 |
-| 203 | [Satyam Rana](https://github.com/satyamranatc) <sub>&#64;satyamranatc</sub> | **868** | 777 | 1 | 0 | 0 |
+| 169 | [Satyam Rana](https://github.com/satyamranatc) <sub>&#64;satyamranatc</sub> | **1,053** | 961 | 2 | 0 | 0 |
+| 170 | [K. Siva Prasad Reddy](https://github.com/sivaprasadreddy) <sub>&#64;sivaprasadreddy</sub> | **1,046** | 928 | 24 | 12 | 52 |
+| 171 | [Manthan Ankolekar](https://github.com/manthanank) <sub>&#64;manthanank</sub> | **1,043** | 1,003 | 4 | 0 | 12 |
+| 172 | [Debayan Kar](https://github.com/kardebayan) <sub>&#64;kardebayan</sub> | **1,036** | 979 | 14 | 0 | 3 |
+| 173 | [Ashutoshh Singh](https://github.com/redashu) <sub>&#64;redashu</sub> | **1,031** | 997 | 1 | 1 | 0 |
+| 174 | [Ashwin Kumar](https://github.com/ashwin31) <sub>&#64;ashwin31</sub> | **1,028** | 630 | 227 | 2 | 87 |
+| 175 | [Sayan Biswas](https://github.com/Dank-del) <sub>&#64;Dank-del</sub> | **1,025** | 959 | 53 | 0 | 1 |
+| 176 | [Prince Mendiratta](https://github.com/Prince-Mendiratta) <sub>&#64;Prince-Mendiratta</sub> | **1,021** | 1,015 | 0 | 1 | 2 |
+| 177 | [Rishi Giri](https://github.com/CodeDotJS) <sub>&#64;CodeDotJS</sub> | **1,018** | 929 | 57 | 0 | 22 |
+| 178 | [Hassan Kazi](https://github.com/ANDROIDHASSAN) <sub>&#64;ANDROIDHASSAN</sub> | **1,018** | 594 | 270 | 2 | 64 |
+| 179 | [Sandeep Srinivasa](https://github.com/sandys) <sub>&#64;sandys</sub> | **1,013** | 979 | 10 | 0 | 8 |
+| 180 | [Rajat Sandeep](https://github.com/rajatsandeepsen) <sub>&#64;rajatsandeepsen</sub> | **1,012** | 972 | 12 | 0 | 2 |
+| 181 | [Abhishek Thakur](https://github.com/abhiTronix) <sub>&#64;abhiTronix</sub> | **1,011** | 882 | 68 | 2 | 59 |
+| 182 | [Anantha Raju C](https://github.com/AnanthaRajuC) <sub>&#64;AnanthaRajuC</sub> | **1,011** | 749 | 258 | 0 | 0 |
+| 183 | [Shreyansh Singh](https://github.com/shreyansh26) <sub>&#64;shreyansh26</sub> | **1,006** | 953 | 26 | 0 | 0 |
+| 184 | [Tarun Tomar](https://github.com/TarunTomar122) <sub>&#64;TarunTomar122</sub> | **997** | 897 | 42 | 1 | 1 |
+| 185 | [Laxmi Kant](https://github.com/laxmimerit) <sub>&#64;laxmimerit</sub> | **988** | 925 | 19 | 2 | 9 |
+| 186 | [Kunal Singh](https://github.com/KunalSin9h) <sub>&#64;KunalSin9h</sub> | **986** | 530 | 241 | 136 | 59 |
+| 187 | [Viswanatha Swamy P K](https://github.com/vishipayyallore) <sub>&#64;vishipayyallore</sub> | **979** | 532 | 429 | 0 | 0 |
+| 188 | [Ayush](https://github.com/heyAyushh) <sub>&#64;heyAyushh</sub> | **976** | 892 | 51 | 1 | 3 |
+| 189 | [Birju Vachhani](https://github.com/BirjuVachhani) <sub>&#64;BirjuVachhani</sub> | **975** | 925 | 7 | 0 | 15 |
+| 190 | [Abhishek Sai Allena](https://github.com/avs-abhishek123) <sub>&#64;avs-abhishek123</sub> | **951** | 949 | 0 | 0 | 0 |
+| 191 | [Siddhartha Gadgil](https://github.com/siddhartha-gadgil) <sub>&#64;siddhartha-gadgil</sub> | **942** | 884 | 25 | 8 | 11 |
+| 192 | [Nitish Kumar](https://github.com/nitishfy) <sub>&#64;nitishfy</sub> | **936** | 166 | 99 | 651 | 15 |
+| 193 | [Ekansh Gupta](https://github.com/eKuG) <sub>&#64;eKuG</sub> | **929** | 604 | 56 | 238 | 5 |
+| 194 | [Ishan Dutta](https://github.com/ishandutta0098) <sub>&#64;ishandutta0098</sub> | **928** | 893 | 21 | 0 | 0 |
+| 195 | [Mohammed Rabil](https://github.com/rabilrbl) <sub>&#64;rabilrbl</sub> | **927** | 707 | 77 | 107 | 11 |
+| 196 | [Gaurav Tewari](https://github.com/tewarig) <sub>&#64;tewarig</sub> | **926** | 376 | 321 | 201 | 11 |
+| 197 | [Kushashwa Ravi Shrimali](https://github.com/krshrimali) <sub>&#64;krshrimali</sub> | **917** | 862 | 22 | 4 | 2 |
+| 198 | [Yashaswi Kumar Mishra](https://github.com/pixperk) <sub>&#64;pixperk</sub> | **915** | 883 | 9 | 0 | 0 |
+| 199 | [Ashutosh kumar](https://github.com/Ashukr321) <sub>&#64;Ashukr321</sub> | **915** | 802 | 44 | 2 | 1 |
+| 200 | [Vairamuthu M](https://github.com/vmmuthu31) <sub>&#64;vmmuthu31</sub> | **906** | 874 | 8 | 0 | 0 |
+| 201 | [Vijay Soni](https://github.com/vs4vijay) <sub>&#64;vs4vijay</sub> | **904** | 826 | 49 | 6 | 12 |
+| 202 | [Agney Menon](https://github.com/agneym) <sub>&#64;agneym</sub> | **891** | 654 | 90 | 1 | 124 |
+| 203 | [Pankaj Chouhan (Code with Pankaj)](https://github.com/Pankaj-Str) <sub>&#64;Pankaj-Str</sub> | **874** | 869 | 1 | 0 | 1 |
 | 204 | [Prashant Gahlot](https://github.com/percy-g2) <sub>&#64;percy-g2</sub> | **858** | 711 | 102 | 36 | 0 |
 | 205 | [Avi Vashishta](https://github.com/AVIVASHISHTA29) <sub>&#64;AVIVASHISHTA29</sub> | **843** | 812 | 27 | 0 | 0 |
 | 206 | [Sarat Chandra](https://github.com/iamd3vil) <sub>&#64;iamd3vil</sub> | **831** | 725 | 71 | 5 | 5 |
@@ -1147,23 +1147,23 @@
 | 303 | [Discover Devops](https://github.com/discover-devops) <sub>&#64;discover-devops</sub> | **446** | 384 | 8 | 0 | 0 |
 | 304 | [Himanshu](https://github.com/himanshu007-creator) <sub>&#64;himanshu007-creator</sub> | **445** | 369 | 39 | 4 | 8 |
 | 305 | [Ritesh Yadav](https://github.com/DARK-art108) <sub>&#64;DARK-art108</sub> | **442** | 428 | 0 | 0 | 1 |
-| 306 | [Vicky Kumar](https://github.com/imvickykumar999) <sub>&#64;imvickykumar999</sub> | **442** | 406 | 1 | 0 | 0 |
-| 307 | [Rajiv Singh](https://github.com/iamrajiv) <sub>&#64;iamrajiv</sub> | **442** | 186 | 33 | 159 | 20 |
-| 308 | [Kameshwara Pavan Kumar Mantha](https://github.com/pavanjava) <sub>&#64;pavanjava</sub> | **438** | 228 | 147 | 25 | 3 |
-| 309 | [Krutik Raut](https://github.com/krutikkkkkkkkk) <sub>&#64;krutikkkkkkkkk</sub> | **436** | 366 | 49 | 0 | 0 |
-| 310 | [Akshay Nandwana](https://github.com/anandwana001) <sub>&#64;anandwana001</sub> | **435** | 290 | 79 | 14 | 18 |
-| 311 | [Anurag Sharma](https://github.com/aedorado) <sub>&#64;aedorado</sub> | **433** | 412 | 0 | 0 | 0 |
-| 312 | [Narasimha Reddy](https://github.com/narasimhareddyprostack) <sub>&#64;narasimhareddyprostack</sub> | **431** | 387 | 0 | 0 | 0 |
-| 313 | [Joydip Roy](https://github.com/rjoydip) <sub>&#64;rjoydip</sub> | **425** | 246 | 149 | 0 | 4 |
-| 314 | [Zaid Mukaddam](https://github.com/zaidmukaddam) <sub>&#64;zaidmukaddam</sub> | **424** | 383 | 16 | 3 | 4 |
-| 315 | [Yashovardhan Agrawal](https://github.com/yashovardhan) <sub>&#64;yashovardhan</sub> | **422** | 270 | 89 | 36 | 4 |
-| 316 | [Viraj Trivedi](https://github.com/inf3cti0n95) <sub>&#64;inf3cti0n95</sub> | **420** | 407 | 6 | 0 | 5 |
+| 306 | [Rajiv Singh](https://github.com/iamrajiv) <sub>&#64;iamrajiv</sub> | **442** | 186 | 33 | 159 | 20 |
+| 307 | [Kameshwara Pavan Kumar Mantha](https://github.com/pavanjava) <sub>&#64;pavanjava</sub> | **438** | 228 | 147 | 25 | 3 |
+| 308 | [Krutik Raut](https://github.com/krutikkkkkkkkk) <sub>&#64;krutikkkkkkkkk</sub> | **436** | 366 | 49 | 0 | 0 |
+| 309 | [Akshay Nandwana](https://github.com/anandwana001) <sub>&#64;anandwana001</sub> | **435** | 290 | 79 | 14 | 18 |
+| 310 | [Anurag Sharma](https://github.com/aedorado) <sub>&#64;aedorado</sub> | **433** | 412 | 0 | 0 | 0 |
+| 311 | [Narasimha Reddy](https://github.com/narasimhareddyprostack) <sub>&#64;narasimhareddyprostack</sub> | **431** | 387 | 0 | 0 | 0 |
+| 312 | [Joydip Roy](https://github.com/rjoydip) <sub>&#64;rjoydip</sub> | **425** | 246 | 149 | 0 | 4 |
+| 313 | [Zaid Mukaddam](https://github.com/zaidmukaddam) <sub>&#64;zaidmukaddam</sub> | **424** | 383 | 16 | 3 | 4 |
+| 314 | [Yashovardhan Agrawal](https://github.com/yashovardhan) <sub>&#64;yashovardhan</sub> | **422** | 270 | 89 | 36 | 4 |
+| 315 | [Viraj Trivedi](https://github.com/inf3cti0n95) <sub>&#64;inf3cti0n95</sub> | **420** | 407 | 6 | 0 | 5 |
+| 316 | [Aishwarya Phatak](https://github.com/aishwarya-phatak) <sub>&#64;aishwarya-phatak</sub> | **419** | 319 | 0 | 0 | 0 |
 | 317 | [Gautam krishna R](https://github.com/gautamkrishnar) <sub>&#64;gautamkrishnar</sub> | **418** | 367 | 16 | 5 | 8 |
 | 318 | [Pavan kumar](https://github.com/Pavankumar07s) <sub>&#64;Pavankumar07s</sub> | **417** | 370 | 4 | 1 | 3 |
 | 319 | [Prashant Jagtap](https://github.com/prashantjagtap2909) <sub>&#64;prashantjagtap2909</sub> | **414** | 403 | 0 | 0 | 0 |
-| 320 | [Aryan Sinha](https://github.com/techyminati) <sub>&#64;techyminati</sub> | **412** | 382 | 11 | 1 | 7 |
-| 321 | [Prateek Chanda](https://github.com/prateekiiest) <sub>&#64;prateekiiest</sub> | **410** | 384 | 21 | 1 | 0 |
-| 322 | [Aishwarya Phatak](https://github.com/aishwarya-phatak) <sub>&#64;aishwarya-phatak</sub> | **409** | 310 | 0 | 0 | 0 |
+| 320 | [Vicky Kumar](https://github.com/imvickykumar999) <sub>&#64;imvickykumar999</sub> | **413** | 379 | 1 | 0 | 0 |
+| 321 | [Aryan Sinha](https://github.com/techyminati) <sub>&#64;techyminati</sub> | **412** | 382 | 11 | 1 | 7 |
+| 322 | [Prateek Chanda](https://github.com/prateekiiest) <sub>&#64;prateekiiest</sub> | **410** | 384 | 21 | 1 | 0 |
 | 323 | [Navaneeth Malingan](https://github.com/nivu) <sub>&#64;nivu</sub> | **406** | 336 | 67 | 0 | 0 |
 | 324 | [Hari K T](https://github.com/harikt) <sub>&#64;harikt</sub> | **404** | 197 | 184 | 4 | 11 |
 | 325 | [Venugopal Burli](https://github.com/ABVenu) <sub>&#64;ABVenu</sub> | **402** | 393 | 0 | 0 | 0 |
@@ -1702,18 +1702,18 @@
 | 842 | [Arbaz Hussain](https://github.com/arbazkiraak) <sub>&#64;arbazkiraak</sub> | **8** | 5 | 0 | 0 | 0 |
 | 843 | [Francis Alexander](https://github.com/torque59) <sub>&#64;torque59</sub> | **8** | 5 | 0 | 0 | 0 |
 | 844 | [Rejah Rehim](https://github.com/rejahrehim) <sub>&#64;rejahrehim</sub> | **8** | 2 | 0 | 0 | 6 |
-| 845 | [Harshal Shende](https://github.com/HarshalShende) <sub>&#64;HarshalShende</sub> | **8** | 2 | 0 | 0 | 0 |
-| 846 | [Aayushi Mittal](https://github.com/Aayushi-Mittal) <sub>&#64;Aayushi-Mittal</sub> | **8** | 2 | 1 | 0 | 0 |
-| 847 | [Dheeraj Singh](https://github.com/dheeraj-thedev) <sub>&#64;dheeraj-thedev</sub> | **8** | 1 | 0 | 0 | 6 |
-| 848 | [Shivam Kumar Jha](https://github.com/thealphadollar) <sub>&#64;thealphadollar</sub> | **8** | 0 | 2 | 0 | 1 |
-| 849 | [Sagar](https://github.com/Sagar0-0) <sub>&#64;Sagar0-0</sub> | **7** | 7 | 0 | 0 | 0 |
-| 850 | [Harman Manchanda](https://github.com/IamManchanda) <sub>&#64;IamManchanda</sub> | **7** | 6 | 0 | 0 | 0 |
-| 851 | [Ishaq Mohammed](https://github.com/security-prince) <sub>&#64;security-prince</sub> | **7** | 5 | 1 | 0 | 0 |
-| 852 | [Kuldeep](https://github.com/kiok46) <sub>&#64;kiok46</sub> | **7** | 5 | 1 | 0 | 1 |
-| 853 | [Smrutiranjan Sahu](https://github.com/smrjans) <sub>&#64;smrjans</sub> | **7** | 4 | 0 | 0 | 0 |
-| 854 | [Rossyn](https://github.com/AndroidWithRossyn) <sub>&#64;AndroidWithRossyn</sub> | **7** | 4 | 0 | 0 | 0 |
-| 855 | [Jay](https://github.com/jay3dec) <sub>&#64;jay3dec</sub> | **6** | 3 | 0 | 0 | 0 |
-| 856 | [Vivek Kumar Singh](https://github.com/viveksyngh) <sub>&#64;viveksyngh</sub> | **6** | 2 | 3 | 0 | 0 |
+| 845 | [Aayushi Mittal](https://github.com/Aayushi-Mittal) <sub>&#64;Aayushi-Mittal</sub> | **8** | 2 | 1 | 0 | 0 |
+| 846 | [Dheeraj Singh](https://github.com/dheeraj-thedev) <sub>&#64;dheeraj-thedev</sub> | **8** | 1 | 0 | 0 | 6 |
+| 847 | [Shivam Kumar Jha](https://github.com/thealphadollar) <sub>&#64;thealphadollar</sub> | **8** | 0 | 2 | 0 | 1 |
+| 848 | [Sagar](https://github.com/Sagar0-0) <sub>&#64;Sagar0-0</sub> | **7** | 7 | 0 | 0 | 0 |
+| 849 | [Harman Manchanda](https://github.com/IamManchanda) <sub>&#64;IamManchanda</sub> | **7** | 6 | 0 | 0 | 0 |
+| 850 | [Ishaq Mohammed](https://github.com/security-prince) <sub>&#64;security-prince</sub> | **7** | 5 | 1 | 0 | 0 |
+| 851 | [Kuldeep](https://github.com/kiok46) <sub>&#64;kiok46</sub> | **7** | 5 | 1 | 0 | 1 |
+| 852 | [Smrutiranjan Sahu](https://github.com/smrjans) <sub>&#64;smrjans</sub> | **7** | 4 | 0 | 0 | 0 |
+| 853 | [Rossyn](https://github.com/AndroidWithRossyn) <sub>&#64;AndroidWithRossyn</sub> | **7** | 4 | 0 | 0 | 0 |
+| 854 | [Jay](https://github.com/jay3dec) <sub>&#64;jay3dec</sub> | **6** | 3 | 0 | 0 | 0 |
+| 855 | [Vivek Kumar Singh](https://github.com/viveksyngh) <sub>&#64;viveksyngh</sub> | **6** | 2 | 3 | 0 | 0 |
+| 856 | [Harshal Shende](https://github.com/HarshalShende) <sub>&#64;HarshalShende</sub> | **6** | 1 | 0 | 0 | 0 |
 | 857 | [AKSHITA GUPTA](https://github.com/akshitagupta15june) <sub>&#64;akshitagupta15june</sub> | **6** | 0 | 6 | 0 | 0 |
 | 858 | [Nishant Kumar](https://github.com/nishant-666) <sub>&#64;nishant-666</sub> | **6** | 0 | 6 | 0 | 0 |
 | 859 | [Karndeep Singh](https://github.com/karndeepsingh) <sub>&#64;karndeepsingh</sub> | **6** | 0 | 0 | 0 | 0 |
@@ -1820,7 +1820,7 @@
 | 🥉 | [Sai Yashwanth](https://github.com/theyashwanthsai) <sub>&#64;theyashwanthsai</sub> | **1,013** | #38 |
 | 4 | [Sayak Paul](https://github.com/sayakpaul) <sub>&#64;sayakpaul</sub> | **1,011** | #67 |
 | 5 | [Manaswini Das](https://github.com/manaswinidas) <sub>&#64;manaswinidas</sub> | **873** | #125 |
-| 6 | [Nitish Kumar](https://github.com/nitishfy) <sub>&#64;nitishfy</sub> | **651** | #191 |
+| 6 | [Nitish Kumar](https://github.com/nitishfy) <sub>&#64;nitishfy</sub> | **651** | #192 |
 | 7 | [Agriya Khetarpal](https://github.com/agriyakhetarpal) <sub>&#64;agriyakhetarpal</sub> | **594** | #70 |
 | 8 | [Siddhant Khare](https://github.com/Siddhant-K-code) <sub>&#64;Siddhant-K-code</sub> | **582** | #45 |
 | 9 | [Keshav Bhatt](https://github.com/keshavbhatt) <sub>&#64;keshavbhatt</sub> | **533** | #49 |

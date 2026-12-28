@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/syrianzone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syrianzone/syrianzone"><b>syrianzone/syrianzone</b></a><br><sub>جهد تعاوني مفتوح المصدر يهدف إلى توفير أدوات وموارد متنوعة تتعلق بالشأن السوري. يهدف المشروع إلى أن يكون مساحة للمشاريع…</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">30</td>
 <td>TypeScript</td>
 </tr>
@@ -735,7 +735,7 @@
 | Python | 19 | ████████ | 1.7k | #2 <a href="https://github.com/yaser01/mkv-muxing-batch-gui">yaser01/mkv-muxing-batch-gui</a> |
 | JavaScript | 13 | █████▌ | 994 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
 | No language detected | 12 | █████ | 1.3k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
-| TypeScript | 8 | ███▍ | 590 | #15 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
+| TypeScript | 8 | ███▍ | 592 | #15 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
 | HTML | 8 | ███▍ | 394 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
 | Dart | 7 | ███ | 380 | #16 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
 | Blade | 6 | ██▌ | 201 | #51 <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise">Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;dia…</a> |
@@ -763,7 +763,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
-- **Location discovery:** term 93 of 136 in round 1.
+- **Location discovery:** term 96 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

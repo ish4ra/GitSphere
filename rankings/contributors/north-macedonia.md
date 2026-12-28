@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/bokic"><img src="https://avatars.githubusercontent.com/u/5620944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bokic"><b>Boris Barbulovski</b></a><br><sub>&#64;bokic · 28 followers</sub></td>
-<td align="right"><b>2,599</b></td>
-<td align="right">2,572</td>
+<td align="right"><b>2,471</b></td>
+<td align="right">2,443</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -1095,11 +1095,11 @@
 | 251 | [Ognen Trajkovski](https://github.com/ognentrajkovski) <sub>&#64;ognentrajkovski</sub> | **93** | 83 | 0 | 0 | 0 |
 | 252 | [Bojan Popovski](https://github.com/Booyan15) <sub>&#64;Booyan15</sub> | **93** | 83 | 1 | 0 | 0 |
 | 253 | [Nikola Tanurovski](https://github.com/nikolavrtikola) <sub>&#64;nikolavrtikola</sub> | **93** | 77 | 5 | 0 | 0 |
-| 254 | [Goran Nushkov](https://github.com/nushkovg) <sub>&#64;nushkovg</sub> | **92** | 60 | 23 | 1 | 1 |
-| 255 | [klisarov](https://github.com/klisarov) <sub>&#64;klisarov</sub> | **91** | 88 | 0 | 0 | 0 |
-| 256 | [Blerand Çupi](https://github.com/blerandd) <sub>&#64;blerandd</sub> | **91** | 83 | 1 | 0 | 0 |
-| 257 | [Mila Kirovski](https://github.com/milakirovski) <sub>&#64;milakirovski</sub> | **91** | 78 | 7 | 0 | 0 |
-| 258 | [Branko](https://github.com/branko572) <sub>&#64;branko572</sub> | **90** | 76 | 5 | 0 | 0 |
+| 254 | [klisarov](https://github.com/klisarov) <sub>&#64;klisarov</sub> | **91** | 88 | 0 | 0 | 0 |
+| 255 | [Blerand Çupi](https://github.com/blerandd) <sub>&#64;blerandd</sub> | **91** | 83 | 1 | 0 | 0 |
+| 256 | [Mila Kirovski](https://github.com/milakirovski) <sub>&#64;milakirovski</sub> | **91** | 78 | 7 | 0 | 0 |
+| 257 | [Branko](https://github.com/branko572) <sub>&#64;branko572</sub> | **90** | 76 | 5 | 0 | 0 |
+| 258 | [Goran Nushkov](https://github.com/nushkovg) <sub>&#64;nushkovg</sub> | **90** | 58 | 24 | 1 | 1 |
 | 259 | [Martin M.](https://github.com/MartinTheCreator) <sub>&#64;MartinTheCreator</sub> | **89** | 87 | 0 | 0 | 0 |
 | 260 | [Antonio Pavic](https://github.com/pavich5) <sub>&#64;pavich5</sub> | **89** | 84 | 1 | 0 | 0 |
 | 261 | [Petar Nikolov](https://github.com/PetarNikolov101) <sub>&#64;PetarNikolov101</sub> | **89** | 79 | 0 | 0 | 0 |

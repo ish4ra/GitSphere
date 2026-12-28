@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Carrington-dev"><img src="https://avatars.githubusercontent.com/u/79579279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carrington-dev"><b>Carrington Muleya</b></a><br><sub>&#64;Carrington-dev</sub></td>
-<td align="right"><b>3,778</b></td>
+<td align="right"><b>3,777</b></td>
 <td align="right">35</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -861,12 +861,12 @@
 | 227 | [Boitumelo Rakobeloa](https://github.com/Boitumellow012) <sub>&#64;Boitumellow012</sub> | **103** | 47 | <sub>South Africa</sub> |
 | 228 | [Nyasha Hama](https://github.com/nyashahama) <sub>&#64;nyashahama</sub> | **103** | 30 | <sub>South Africa</sub> |
 | 229 | [Spike](https://github.com/looxonline) <sub>&#64;looxonline</sub> | **103** | 24 | <sub>South Africa</sub> |
-| 230 | [matdelusion](https://github.com/MasemeneMatlakanaBenny) <sub>&#64;MasemeneMatlakanaBenny</sub> | **103** | 7 | <sub>Polokwane, South Africa</sub> |
-| 231 | [Jennifer Hull](https://github.com/JennHull-builds) <sub>&#64;JennHull-builds</sub> | **103** | 5 | <sub>KZN Midlands, South Africa</sub> |
-| 232 | [WJeanSmith](https://github.com/WJeanSmith) <sub>&#64;WJeanSmith</sub> | **102** | 135 | <sub>South Africa</sub> |
-| 233 | [Ernest Bhekizwe Shongwe](https://github.com/bshongwe) <sub>&#64;bshongwe</sub> | **101** | 321 | <sub>Johannesburg, South Africa</sub> |
-| 234 | [Sean Dylan Patterson](https://github.com/SeanDylan1982) <sub>&#64;SeanDylan1982</sub> | **101** | 97 | <sub>Johannesburg, South Africa</sub> |
-| 235 | [Arnold](https://github.com/ArnoldT01) <sub>&#64;ArnoldT01</sub> | **101** | 22 | <sub>Pretoria, Gauteng, South Africa</sub> |
+| 230 | [Jennifer Hull](https://github.com/JennHull-builds) <sub>&#64;JennHull-builds</sub> | **103** | 5 | <sub>KZN Midlands, South Africa</sub> |
+| 231 | [WJeanSmith](https://github.com/WJeanSmith) <sub>&#64;WJeanSmith</sub> | **102** | 135 | <sub>South Africa</sub> |
+| 232 | [Arnold](https://github.com/ArnoldT01) <sub>&#64;ArnoldT01</sub> | **102** | 22 | <sub>Pretoria, Gauteng, South Africa</sub> |
+| 233 | [matdelusion](https://github.com/MasemeneMatlakanaBenny) <sub>&#64;MasemeneMatlakanaBenny</sub> | **102** | 7 | <sub>Polokwane, South Africa</sub> |
+| 234 | [Ernest Bhekizwe Shongwe](https://github.com/bshongwe) <sub>&#64;bshongwe</sub> | **101** | 322 | <sub>Johannesburg, South Africa</sub> |
+| 235 | [Sean Dylan Patterson](https://github.com/SeanDylan1982) <sub>&#64;SeanDylan1982</sub> | **101** | 97 | <sub>Johannesburg, South Africa</sub> |
 | 236 | [Nico Katzke](https://github.com/Nicktz) <sub>&#64;Nicktz</sub> | **101** | 16 | <sub>Cape Town</sub> |
 | 237 | [Smangaliso Mahlwani](https://github.com/mahlwanismangaliso67-art) <sub>&#64;mahlwanismangaliso67-art</sub> | **101** | 13 | <sub>Pretoria, South Africa</sub> |
 | 238 | [officialheartwell](https://github.com/officialheartwell) <sub>&#64;officialheartwell</sub> | **101** | 13 | <sub>Johannesburg, South Africa</sub> |

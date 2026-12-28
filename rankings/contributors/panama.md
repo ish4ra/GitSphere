@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/nmlemus"><img src="https://avatars.githubusercontent.com/u/7611853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nmlemus"><b>Noel Moreno Lemus</b></a><br><sub>&#64;nmlemus · 3 followers</sub></td>
-<td align="right"><b>2,140</b></td>
-<td align="right">1,804</td>
-<td align="right">216</td>
+<td align="right"><b>2,176</b></td>
+<td align="right">1,842</td>
+<td align="right">215</td>
 <td align="right">0</td>
 <td align="right">102</td>
 </tr>
@@ -377,6 +377,15 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/tanDivina"><img src="https://avatars.githubusercontent.com/u/206440299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanDivina"><b>Dorien</b></a><br><sub>&#64;tanDivina · 0 followers</sub></td>
+<td align="right"><b>646</b></td>
+<td align="right">609</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/abdiellzz"><img src="https://avatars.githubusercontent.com/u/230663955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdiellzz"><b>Abdieel</b></a><br><sub>&#64;abdiellzz · 1 followers</sub></td>
 <td align="right"><b>644</b></td>
 <td align="right">591</td>
@@ -385,22 +394,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/msb70"><img src="https://avatars.githubusercontent.com/u/20778963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msb70"><b>Miguel Spina</b></a><br><sub>&#64;msb70 · 0 followers</sub></td>
 <td align="right"><b>619</b></td>
 <td align="right">503</td>
 <td align="right">100</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/tanDivina"><img src="https://avatars.githubusercontent.com/u/206440299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanDivina"><b>Dorien</b></a><br><sub>&#64;tanDivina · 0 followers</sub></td>
-<td align="right"><b>614</b></td>
-<td align="right">580</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -1698,7 +1698,7 @@
 | 6 | [Angel Nereira](https://github.com/angelnereira) <sub>&#64;angelnereira</sub> | **249** | #7 |
 | 7 | [Freddy Urbano](https://github.com/freddan58) <sub>&#64;freddan58</sub> | **236** | #65 |
 | 8 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **217** | #15 |
-| 9 | [Noel Moreno Lemus](https://github.com/nmlemus) <sub>&#64;nmlemus</sub> | **216** | #10 |
+| 9 | [Noel Moreno Lemus](https://github.com/nmlemus) <sub>&#64;nmlemus</sub> | **215** | #10 |
 | 10 | [Pablo Gonzalez Robles](https://github.com/pangoro24) <sub>&#64;pangoro24</sub> | **187** | #49 |
 
 </details>
@@ -1743,7 +1743,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,393 of 1,425 discovered developers (32 awaiting measurement).
+- **Measured:** 1,393 of 1,426 discovered developers (33 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

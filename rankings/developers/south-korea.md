@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Yeachan-Heo"><img src="https://avatars.githubusercontent.com/u/54757707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yeachan-Heo"><b>Bellman</b></a><br><sub>&#64;Yeachan-Heo</sub></td>
-<td align="right"><b>4,862</b></td>
+<td align="right"><b>4,864</b></td>
 <td align="right">73</td>
 <td><sub>Seoul</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Gezine"><img src="https://avatars.githubusercontent.com/u/30000519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gezine"><b>Gezine</b></a><br><sub>&#64;Gezine</sub></td>
-<td align="right"><b>4,607</b></td>
+<td align="right"><b>4,609</b></td>
 <td align="right">6</td>
 <td><sub>Seoul, South Korea</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/ndb796"><img src="https://avatars.githubusercontent.com/u/16822641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndb796"><b>Dongbin Na / 나동빈</b></a><br><sub>&#64;ndb796</sub></td>
-<td align="right"><b>3,910</b></td>
+<td align="right"><b>3,909</b></td>
 <td align="right">226</td>
 <td><sub>Korea, Republic of</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/taki0112"><img src="https://avatars.githubusercontent.com/u/26713992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taki0112"><b>Junho Kim</b></a><br><sub>&#64;taki0112</sub></td>
-<td align="right"><b>1,962</b></td>
+<td align="right"><b>1,963</b></td>
 <td align="right">106</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/arter97"><img src="https://avatars.githubusercontent.com/u/5400990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arter97"><b>Juhyung Park</b></a><br><sub>&#64;arter97</sub></td>
-<td align="right"><b>791</b></td>
-<td align="right">227</td>
-<td><sub>Daegu, South Korea</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/chris-chris"><img src="https://avatars.githubusercontent.com/u/3013964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chris-chris"><b>Chris Hoyean Song</b></a><br><sub>&#64;chris-chris</sub></td>
 <td align="right"><b>791</b></td>
 <td align="right">192</td>
 <td><sub>Korea</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/arter97"><img src="https://avatars.githubusercontent.com/u/5400990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arter97"><b>Juhyung Park</b></a><br><sub>&#64;arter97</sub></td>
+<td align="right"><b>789</b></td>
+<td align="right">227</td>
+<td><sub>Daegu, South Korea</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>

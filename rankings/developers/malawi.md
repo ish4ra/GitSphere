@@ -793,7 +793,7 @@
 | 159 | [Bernie Kawamba Hamie](https://github.com/Bernard411) <sub>&#64;Bernard411</sub> | **22** | 15 | <sub>lilongwe malawi</sub> |
 | 160 | [Ericlyndert](https://github.com/lyndertmanani) <sub>&#64;lyndertmanani</sub> | **22** | 2 | <sub>Blantyre, Malawi</sub> |
 | 161 | [Evan Chimwaza](https://github.com/finalSay9) <sub>&#64;finalSay9</sub> | **21** | 52 | <sub>Lilongwe, Malawi</sub> |
-| 162 | [Jones Thukuta](https://github.com/thukutaJones) <sub>&#64;thukutaJones</sub> | **21** | 46 | <sub>Malawi</sub> |
+| 162 | [Jones Thukuta](https://github.com/thukutaJones) <sub>&#64;thukutaJones</sub> | **21** | 47 | <sub>Malawi</sub> |
 | 163 | [Immanuel matewere](https://github.com/riley071) <sub>&#64;riley071</sub> | **21** | 35 | <sub>Blantyre, malawi</sub> |
 | 164 | [carlxx0405](https://github.com/carlxx0405) <sub>&#64;carlxx0405</sub> | **21** | 16 | <sub>Malawi</sub> |
 | 165 | [Promise Mphoola](https://github.com/Mphoola) <sub>&#64;Mphoola</sub> | **21** | 12 | <sub>Blantyre, Malawi</sub> |

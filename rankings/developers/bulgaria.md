@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ip681"><img src="https://avatars.githubusercontent.com/u/48838737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ip681"><b>Ivo Petkov</b></a><br><sub>&#64;ip681</sub></td>
-<td align="right"><b>7,445</b></td>
+<td align="right"><b>7,443</b></td>
 <td align="right">20</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/NikolayIT"><img src="https://avatars.githubusercontent.com/u/3106986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikolayIT"><b>Nikolay Kostov</b></a><br><sub>&#64;NikolayIT</sub></td>
-<td align="right"><b>2,070</b></td>
+<td align="right"><b>2,071</b></td>
 <td align="right">28</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/erusev"><img src="https://avatars.githubusercontent.com/u/184170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erusev"><b>Emanuil Rusev</b></a><br><sub>&#64;erusev</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">26</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -466,8 +466,8 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/wqweto"><img src="https://avatars.githubusercontent.com/u/987963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wqweto"><b>Vladimir Vissoultchev</b></a><br><sub>&#64;wqweto</sub></td>
-<td align="right"><b>258</b></td>
-<td align="right">84</td>
+<td align="right"><b>257</b></td>
+<td align="right">85</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>

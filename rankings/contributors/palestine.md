@@ -1010,8 +1010,8 @@
 | 174 | [Abdallah A. Zaqout](https://github.com/zaqoutabed) <sub>&#64;zaqoutabed</sub> | **228** | 152 | 62 | 0 | 1 |
 | 175 | [Mohammed Elkarsh](https://github.com/mohammedelkarsh) <sub>&#64;mohammedelkarsh</sub> | **228** | 142 | 46 | 0 | 12 |
 | 176 | [Leyan Buirat](https://github.com/layanbuirat) <sub>&#64;layanbuirat</sub> | **226** | 192 | 0 | 0 | 0 |
-| 177 | [nada khairaldin](https://github.com/nada-khairaldin) <sub>&#64;nada-khairaldin</sub> | **221** | 211 | 4 | 0 | 0 |
-| 178 | [Ahmed M. Al-Shaikh Khalil](https://github.com/a7med1st) <sub>&#64;a7med1st</sub> | **220** | 216 | 2 | 0 | 0 |
+| 177 | [Ahmed M. Al-Shaikh Khalil](https://github.com/a7med1st) <sub>&#64;a7med1st</sub> | **221** | 217 | 2 | 0 | 0 |
+| 178 | [nada khairaldin](https://github.com/nada-khairaldin) <sub>&#64;nada-khairaldin</sub> | **221** | 211 | 4 | 0 | 0 |
 | 179 | [Ayman Ismail](https://github.com/aymanbismail) <sub>&#64;aymanbismail</sub> | **218** | 178 | 15 | 16 | 2 |
 | 180 | [Asma Bzoor](https://github.com/assma122) <sub>&#64;assma122</sub> | **217** | 199 | 10 | 0 | 0 |
 | 181 | [Mohammad Abddelfattah](https://github.com/mohammadimad) <sub>&#64;mohammadimad</sub> | **217** | 182 | 16 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,300 of 1,867 discovered developers (567 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 116 of 141 in round 1.
+- **Location discovery:** term 119 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

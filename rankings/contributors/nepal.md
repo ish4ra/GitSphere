@@ -783,10 +783,10 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/theoctober19th"><img src="https://avatars.githubusercontent.com/u/25663267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theoctober19th"><b>Bikalpa Dhakal</b></a><br><sub>&#64;theoctober19th · 203 followers</sub></td>
-<td align="right"><b>994</b></td>
-<td align="right">180</td>
+<td align="right"><b>997</b></td>
+<td align="right">182</td>
 <td align="right">227</td>
-<td align="right">535</td>
+<td align="right">536</td>
 <td align="right">43</td>
 </tr>
 <tr>
@@ -1004,20 +1004,20 @@
 | 168 | [Abhinav Gupta](https://github.com/avinrique) <sub>&#64;avinrique</sub> | **531** | 488 | 6 | 0 | 0 |
 | 169 | [Nabin Khair](https://github.com/nabinkhair42) <sub>&#64;nabinkhair42</sub> | **528** | 470 | 25 | 1 | 6 |
 | 170 | [Jenik Shrestha](https://github.com/jenishs524) <sub>&#64;jenishs524</sub> | **525** | 438 | 0 | 0 | 0 |
-| 171 | [Pragyan Thapaliya](https://github.com/pragyann007) <sub>&#64;pragyann007</sub> | **522** | 440 | 12 | 0 | 0 |
-| 172 | [Bibek Pandey](https://github.com/bewakes) <sub>&#64;bewakes</sub> | **517** | 184 | 82 | 250 | 1 |
-| 173 | [Aashutosh Chaudhary](https://github.com/aashutoshchy) <sub>&#64;aashutoshchy</sub> | **511** | 456 | 13 | 0 | 0 |
-| 174 | [Rajendra Chaudhary](https://github.com/rajendrachy) <sub>&#64;rajendrachy</sub> | **507** | 489 | 0 | 0 | 0 |
-| 175 | [Sudarshan Dhakal](https://github.com/realsudarshan) <sub>&#64;realsudarshan</sub> | **506** | 410 | 71 | 1 | 4 |
-| 176 | [Prakash](https://github.com/poudelprakash) <sub>&#64;poudelprakash</sub> | **505** | 452 | 12 | 5 | 17 |
-| 177 | [Laxman Pokhrel](https://github.com/laxmanpokhrel) <sub>&#64;laxmanpokhrel</sub> | **503** | 478 | 14 | 0 | 6 |
-| 178 | [Dipesh Dulal](https://github.com/dipeshdulal) <sub>&#64;dipeshdulal</sub> | **502** | 481 | 15 | 2 | 0 |
-| 179 | [Nikhil Bhagat](https://github.com/NikeGunn) <sub>&#64;NikeGunn</sub> | **502** | 424 | 43 | 3 | 14 |
-| 180 | [Naresh Bohara](https://github.com/Naresh-Bohara) <sub>&#64;Naresh-Bohara</sub> | **501** | 471 | 1 | 0 | 0 |
-| 181 | [Hemanta Pokharel](https://github.com/hemantapkh) <sub>&#64;hemantapkh</sub> | **498** | 489 | 3 | 1 | 0 |
-| 182 | [Bibek Ray](https://github.com/bibekkrayx) <sub>&#64;bibekkrayx</sub> | **490** | 467 | 4 | 0 | 0 |
-| 183 | [Kishor Mainali](https://github.com/kishormainali) <sub>&#64;kishormainali</sub> | **484** | 442 | 20 | 1 | 1 |
-| 184 | [Madhav Poudel](https://github.com/l3lackcurtains) <sub>&#64;l3lackcurtains</sub> | **483** | 442 | 18 | 0 | 0 |
+| 171 | [Madhav Poudel](https://github.com/l3lackcurtains) <sub>&#64;l3lackcurtains</sub> | **523** | 481 | 18 | 0 | 0 |
+| 172 | [Pragyan Thapaliya](https://github.com/pragyann007) <sub>&#64;pragyann007</sub> | **522** | 440 | 12 | 0 | 0 |
+| 173 | [Bibek Pandey](https://github.com/bewakes) <sub>&#64;bewakes</sub> | **517** | 184 | 82 | 250 | 1 |
+| 174 | [Aashutosh Chaudhary](https://github.com/aashutoshchy) <sub>&#64;aashutoshchy</sub> | **511** | 456 | 13 | 0 | 0 |
+| 175 | [Rajendra Chaudhary](https://github.com/rajendrachy) <sub>&#64;rajendrachy</sub> | **507** | 489 | 0 | 0 | 0 |
+| 176 | [Sudarshan Dhakal](https://github.com/realsudarshan) <sub>&#64;realsudarshan</sub> | **506** | 410 | 71 | 1 | 4 |
+| 177 | [Prakash](https://github.com/poudelprakash) <sub>&#64;poudelprakash</sub> | **505** | 452 | 12 | 5 | 17 |
+| 178 | [Laxman Pokhrel](https://github.com/laxmanpokhrel) <sub>&#64;laxmanpokhrel</sub> | **503** | 478 | 14 | 0 | 6 |
+| 179 | [Dipesh Dulal](https://github.com/dipeshdulal) <sub>&#64;dipeshdulal</sub> | **502** | 481 | 15 | 2 | 0 |
+| 180 | [Nikhil Bhagat](https://github.com/NikeGunn) <sub>&#64;NikeGunn</sub> | **502** | 424 | 43 | 3 | 14 |
+| 181 | [Naresh Bohara](https://github.com/Naresh-Bohara) <sub>&#64;Naresh-Bohara</sub> | **501** | 471 | 1 | 0 | 0 |
+| 182 | [Hemanta Pokharel](https://github.com/hemantapkh) <sub>&#64;hemantapkh</sub> | **498** | 489 | 3 | 1 | 0 |
+| 183 | [Bibek Ray](https://github.com/bibekkrayx) <sub>&#64;bibekkrayx</sub> | **490** | 467 | 4 | 0 | 0 |
+| 184 | [Kishor Mainali](https://github.com/kishormainali) <sub>&#64;kishormainali</sub> | **484** | 442 | 20 | 1 | 1 |
 | 185 | [Sangam Singh Dhami](https://github.com/Sangam941) <sub>&#64;Sangam941</sub> | **481** | 433 | 12 | 0 | 0 |
 | 186 | [Basab Jha](https://github.com/comethrusws) <sub>&#64;comethrusws</sub> | **480** | 444 | 12 | 1 | 0 |
 | 187 | [Arjun Yonjan](https://github.com/arjunyonjan) <sub>&#64;arjunyonjan</sub> | **479** | 449 | 0 | 0 | 0 |
@@ -1889,12 +1889,12 @@
 | 🥇 | [Phil Davis](https://github.com/phil-davis) <sub>&#64;phil-davis</sub> | **1,958** | #17 |
 | 🥈 | [Sawjan Gurung](https://github.com/saw-jan) <sub>&#64;saw-jan</sub> | **571** | #62 |
 | 🥉 | [RahulGautamSingh](https://github.com/RahulGautamSingh) <sub>&#64;RahulGautamSingh</sub> | **536** | #40 |
-| 4 | [Bikalpa Dhakal](https://github.com/theoctober19th) <sub>&#64;theoctober19th</sub> | **535** | #85 |
+| 4 | [Bikalpa Dhakal](https://github.com/theoctober19th) <sub>&#64;theoctober19th</sub> | **536** | #85 |
 | 5 | [Shreemaan Abhishek](https://github.com/shreemaan-abhishek) <sub>&#64;shreemaan-abhishek</sub> | **522** | #46 |
 | 6 | [Nilambar Sharma](https://github.com/ernilambar) <sub>&#64;ernilambar</sub> | **444** | #14 |
 | 7 | [Bhimraj Yadav](https://github.com/bhimrazy) <sub>&#64;bhimrazy</sub> | **317** | #24 |
 | 8 | [Rajil Bajracharya](https://github.com/Rajil1213) <sub>&#64;Rajil1213</sub> | **312** | #65 |
-| 9 | [Bibek Pandey](https://github.com/bewakes) <sub>&#64;bewakes</sub> | **250** | #172 |
+| 9 | [Bibek Pandey](https://github.com/bewakes) <sub>&#64;bewakes</sub> | **250** | #173 |
 | 10 | [Darshan Paudyal](https://github.com/Darshan808) <sub>&#64;Darshan808</sub> | **220** | #76 |
 
 </details>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,363 of 2,453 discovered developers (1,090 awaiting measurement).
+- **Measured:** 1,363 of 2,462 discovered developers (1,099 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

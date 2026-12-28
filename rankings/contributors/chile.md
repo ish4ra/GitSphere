@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/lnds"><img src="https://avatars.githubusercontent.com/u/515492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lnds"><b>Eduardo Díaz</b></a><br><sub>&#64;lnds · 113 followers</sub></td>
-<td align="right"><b>15,471</b></td>
-<td align="right">10,704</td>
-<td align="right">2,953</td>
+<td align="right"><b>15,673</b></td>
+<td align="right">10,764</td>
+<td align="right">3,023</td>
 <td align="right">17</td>
-<td align="right">1,746</td>
+<td align="right">1,818</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -539,21 +539,21 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/felipealfonsog"><img src="https://avatars.githubusercontent.com/u/7793517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felipealfonsog"><b>Felipe Alfonso González</b></a><br><sub>&#64;felipealfonsog · 109 followers</sub></td>
+<td align="right"><b>1,687</b></td>
+<td align="right">1,641</td>
+<td align="right">26</td>
+<td align="right">1</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/marcelodevops"><img src="https://avatars.githubusercontent.com/u/36630326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelodevops"><b>marcelodevops</b></a><br><sub>&#64;marcelodevops · 68 followers</sub></td>
 <td align="right"><b>1,685</b></td>
 <td align="right">1,336</td>
 <td align="right">297</td>
 <td align="right">2</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/felipealfonsog"><img src="https://avatars.githubusercontent.com/u/7793517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felipealfonsog"><b>Felipe Alfonso González</b></a><br><sub>&#64;felipealfonsog · 109 followers</sub></td>
-<td align="right"><b>1,674</b></td>
-<td align="right">1,639</td>
-<td align="right">22</td>
-<td align="right">1</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1871,7 +1871,7 @@
 | 🥇 | [Grisuno](https://github.com/grisuno) <sub>&#64;grisuno</sub> | **9,558** | #3 |
 | 🥈 | [Felipe Santibáñez-Leal](https://github.com/fsantibanezleal) <sub>&#64;fsantibanezleal</sub> | **5,111** | #1 |
 | 🥉 | [Nicolas Mora Bowen](https://github.com/nmorabowen) <sub>&#64;nmorabowen</sub> | **3,880** | #6 |
-| 4 | [Eduardo Díaz](https://github.com/lnds) <sub>&#64;lnds</sub> | **2,953** | #4 |
+| 4 | [Eduardo Díaz](https://github.com/lnds) <sub>&#64;lnds</sub> | **3,023** | #4 |
 | 5 | [aarón montoya-moraga](https://github.com/montoyamoraga) <sub>&#64;montoyamoraga</sub> | **2,930** | #7 |
 | 6 | [Wilmer Arambula](https://github.com/terabytesoftw) <sub>&#64;terabytesoftw</sub> | **2,360** | #13 |
 | 7 | [Manuel Alejandro de Brito Fontes](https://github.com/aledbf) <sub>&#64;aledbf</sub> | **1,967** | #9 |
@@ -1904,8 +1904,8 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Felipe Santibáñez-Leal](https://github.com/fsantibanezleal) <sub>&#64;fsantibanezleal</sub> | **1,776** | #1 |
-| 🥈 | [Eduardo Díaz](https://github.com/lnds) <sub>&#64;lnds</sub> | **1,746** | #4 |
+| 🥇 | [Eduardo Díaz](https://github.com/lnds) <sub>&#64;lnds</sub> | **1,818** | #4 |
+| 🥈 | [Felipe Santibáñez-Leal](https://github.com/fsantibanezleal) <sub>&#64;fsantibanezleal</sub> | **1,776** | #1 |
 | 🥉 | [Nicolas Mora Bowen](https://github.com/nmorabowen) <sub>&#64;nmorabowen</sub> | **1,511** | #6 |
 | 4 | [Franco Valerio](https://github.com/francovp) <sub>&#64;francovp</sub> | **762** | #40 |
 | 5 | [M4ss1ck](https://github.com/M4ss1ck) <sub>&#64;M4ss1ck</sub> | **700** | #21 |

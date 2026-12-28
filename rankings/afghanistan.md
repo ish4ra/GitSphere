@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/ahmadjoya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter"><b>ahmadjoya/typescript-express-mongoose-starter</b></a><br><sub>The TypeScript Express Mongoose Starter is a powerful boilerplate for TypeScript web applications. It combines Express.…</sub></td>
 <td align="right"><b>101</b></td>
-<td align="right">31</td>
+<td align="right">30</td>
 <td>TypeScript</td>
 </tr>
 <tr>

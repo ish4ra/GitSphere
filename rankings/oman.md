@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/ozyern.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozyern/exhale"><b>ozyern/exhale</b></a><br><sub>Free, open-source music player for Android and Windows. Hi-Res Lossless FLAC, bit-perfect USB DAC output, word-synced l…</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">8</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/Aslemammad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aslemammad/react-worker-components-plugin"><b>Aslemammad/react-worker-components-plugin</b></a><br><sub>⚡ Something like react server components, but web workers instead of a server</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/ozyern.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozyern/exhale"><b>ozyern/exhale</b></a><br><sub>A breath of fresh air for your music. A premium, open-source Android music player featuring a fluid Liquid Glass UI.</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">7</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">18</td>

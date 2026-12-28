@@ -549,31 +549,31 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/Emmanuel-Melon"><img src="https://avatars.githubusercontent.com/u/21015204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuel-Melon"><b>Emmanuel Gatwech</b></a><br><sub>&#64;Emmanuel-Melon</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">116</td>
-<td><sub>Kigali, Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/Remy1010"><img src="https://avatars.githubusercontent.com/u/276074275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Remy1010"><b>CYUSA REMY ISHIMWE</b></a><br><sub>&#64;Remy1010</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">5</td>
-<td><sub>Rwanda - Kigali</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/claranceliberi"><img src="https://avatars.githubusercontent.com/u/60586899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claranceliberi"><b>Clarance Liberiste Ntwari</b></a><br><sub>&#64;claranceliberi</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">163</td>
 <td><sub>Kigali,Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">77</td>
+<td><a href="https://github.com/Emmanuel-Melon"><img src="https://avatars.githubusercontent.com/u/21015204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuel-Melon"><b>Emmanuel Gatwech</b></a><br><sub>&#64;Emmanuel-Melon</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">117</td>
+<td><sub>Kigali, Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/mucyomiller"><img src="https://avatars.githubusercontent.com/u/11447549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mucyomiller"><b>Mucyo Fred</b></a><br><sub>&#64;mucyomiller</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">100</td>
 <td><sub>Kigali,Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/Remy1010"><img src="https://avatars.githubusercontent.com/u/276074275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Remy1010"><b>CYUSA REMY ISHIMWE</b></a><br><sub>&#64;Remy1010</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">5</td>
+<td><sub>Rwanda - Kigali</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1671,7 +1671,7 @@
 | Kigali-Rwanda | 53 | ▊ | #15 <a href="https://github.com/Mucyo-chris">&#64;Mucyo-chris</a> |
 | Kigali - Rwanda | 28 | ▍ | #147 <a href="https://github.com/u-leslie">&#64;u-leslie</a> |
 | Musanze | 9 | ▏ | #54 <a href="https://github.com/josue12554">&#64;josue12554</a> |
-| Rwanda - Kigali | 6 | ▏ | #77 <a href="https://github.com/Remy1010">&#64;Remy1010</a> |
+| Rwanda - Kigali | 6 | ▏ | #79 <a href="https://github.com/Remy1010">&#64;Remy1010</a> |
 | Kigali- Rwanda | 6 | ▏ | #200 <a href="https://github.com/Reconfort">&#64;Reconfort</a> |
 | Rwanda-Kigali | 5 | ▏ | #16 <a href="https://github.com/Goal651">&#64;Goal651</a> |
 | Nyabihu | 5 | ▏ | #73 <a href="https://github.com/irisakellia">&#64;irisakellia</a> |
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,387 attributed developers are tracked; the cutoff is 12 followers.
-- **Location discovery:** term 23 of 36 in round 1.
+- **Location discovery:** term 26 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

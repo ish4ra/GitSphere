@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/elbereth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elbereth/DragonUnPACKer"><b>elbereth/DragonUnPACKer</b></a><br><sub>Free/Open source game file resource explorer/unpacking tool made easy!</sub></td>
 <td align="right"><b>264</b></td>
-<td align="right">24</td>
+<td align="right">23</td>
 <td>Pascal</td>
 </tr>
 <tr>

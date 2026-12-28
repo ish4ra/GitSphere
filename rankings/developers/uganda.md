@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/uthagency"><img src="https://avatars.githubusercontent.com/u/186066882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uthagency"><b>UTHAGENCY</b></a><br><sub>&#64;uthagency</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">33</td>
 <td><sub>uthuman &amp; co masajja Division, Kampala</sub></td>
 </tr>
@@ -773,16 +773,16 @@
 | 139 | [Simon Peter Ojok](https://github.com/simonpojok) <sub>&#64;simonpojok</sub> | **54** | 207 | <sub>Kampala - Uganda</sub> |
 | 140 | [Fanny](https://github.com/Nyayic) <sub>&#64;Nyayic</sub> | **54** | 128 | <sub>Kampala, Uganda</sub> |
 | 141 | [Mwaka Ambrose](https://github.com/mwakaambrose) <sub>&#64;mwakaambrose</sub> | **54** | 120 | <sub>Kampala, Uganda</sub> |
-| 142 | [Joseph Balikuddembe](https://github.com/baliksjosay) <sub>&#64;baliksjosay</sub> | **54** | 54 | <sub>Kampala, uganda</sub> |
-| 143 | [Allan Nuwamanya](https://github.com/allannuwamanya) <sub>&#64;allannuwamanya</sub> | **54** | 53 | <sub>Uganda</sub> |
-| 144 | [Buyinza David](https://github.com/davidgoodson) <sub>&#64;davidgoodson</sub> | **54** | 36 | <sub>Uganda,Wakiso,Kitende</sub> |
-| 145 | [Arthur Kalule](https://github.com/kalsmic) <sub>&#64;kalsmic</sub> | **53** | 193 | <sub>Uganda</sub> |
-| 146 | [Martin Joseph Lubowa](https://github.com/martin-creator) <sub>&#64;martin-creator</sub> | **53** | 172 | <sub>Kampala-Uganda</sub> |
-| 147 | [Isaac Obella](https://github.com/wizlif) <sub>&#64;wizlif</sub> | **53** | 107 | <sub>Uganda</sub> |
-| 148 | [francis Murungi](https://github.com/francis951) <sub>&#64;francis951</sub> | **53** | 64 | <sub>entebbe, Uganda</sub> |
-| 149 | [Eng. Atwijukire](https://github.com/eng-atwijukire) <sub>&#64;eng-atwijukire</sub> | **52** | 130 | <sub>Kabale, Uganda</sub> |
-| 150 | [Mugoya Dihfahsih](https://github.com/Dihfahsih1) <sub>&#64;Dihfahsih1</sub> | **52** | 112 | <sub>Kampala, Uganda</sub> |
-| 151 | [Tumusiime Ezra](https://github.com/jet2018) <sub>&#64;jet2018</sub> | **52** | 93 | <sub>Kampala Uganda</sub> |
+| 142 | [Allan Nuwamanya](https://github.com/allannuwamanya) <sub>&#64;allannuwamanya</sub> | **54** | 53 | <sub>Uganda</sub> |
+| 143 | [Buyinza David](https://github.com/davidgoodson) <sub>&#64;davidgoodson</sub> | **54** | 36 | <sub>Uganda,Wakiso,Kitende</sub> |
+| 144 | [Arthur Kalule](https://github.com/kalsmic) <sub>&#64;kalsmic</sub> | **53** | 193 | <sub>Uganda</sub> |
+| 145 | [Martin Joseph Lubowa](https://github.com/martin-creator) <sub>&#64;martin-creator</sub> | **53** | 172 | <sub>Kampala-Uganda</sub> |
+| 146 | [Isaac Obella](https://github.com/wizlif) <sub>&#64;wizlif</sub> | **53** | 107 | <sub>Uganda</sub> |
+| 147 | [francis Murungi](https://github.com/francis951) <sub>&#64;francis951</sub> | **53** | 64 | <sub>entebbe, Uganda</sub> |
+| 148 | [Eng. Atwijukire](https://github.com/eng-atwijukire) <sub>&#64;eng-atwijukire</sub> | **52** | 130 | <sub>Kabale, Uganda</sub> |
+| 149 | [Mugoya Dihfahsih](https://github.com/Dihfahsih1) <sub>&#64;Dihfahsih1</sub> | **52** | 112 | <sub>Kampala, Uganda</sub> |
+| 150 | [Tumusiime Ezra](https://github.com/jet2018) <sub>&#64;jet2018</sub> | **52** | 93 | <sub>Kampala Uganda</sub> |
+| 151 | [Joseph Balikuddembe](https://github.com/baliksjosay) <sub>&#64;baliksjosay</sub> | **52** | 54 | <sub>Kampala, uganda</sub> |
 | 152 | [Peter Bukama Mulinzi](https://github.com/pbmulinzi) <sub>&#64;pbmulinzi</sub> | **51** | 2 | <sub>Kampala Uganda</sub> |
 | 153 | [Leader Ruvuna](https://github.com/leaderruvuna) <sub>&#64;leaderruvuna</sub> | **51** | 0 | <sub>kampala</sub> |
 | 154 | [emmilly immaculate](https://github.com/maqamylee0) <sub>&#64;maqamylee0</sub> | **50** | 202 | <sub>Uganda</sub> |
@@ -1671,12 +1671,12 @@
 | Kampala - Uganda | 18 | ▍ | #80 <a href="https://github.com/Ernestbent">&#64;Ernestbent</a> |
 | Kampala-Uganda | 17 | ▎ | #66 <a href="https://github.com/Debas-31">&#64;Debas-31</a> |
 | Mbarara | 11 | ▎ | #26 <a href="https://github.com/kimrichies">&#64;kimrichies</a> |
-| Entebbe | 10 | ▏ | #148 <a href="https://github.com/francis951">&#64;francis951</a> |
+| Entebbe | 10 | ▏ | #147 <a href="https://github.com/francis951">&#64;francis951</a> |
 | Uganda kampala | 7 | ▏ | #96 <a href="https://github.com/Kyomuhe">&#64;Kyomuhe</a> |
 | Uganda-Kampala | 4 | ▏ | #186 <a href="https://github.com/Balikuddembe">&#64;Balikuddembe</a> |
 | Kampala- Uganda | 4 | ▏ | #284 <a href="https://github.com/Daniel-Kigozi">&#64;Daniel-Kigozi</a> |
 | Kampala -Uganda | 3 | ▏ | #13 <a href="https://github.com/MUKE-coder">&#64;MUKE-coder</a> |
-| Kabale | 3 | ▏ | #149 <a href="https://github.com/eng-atwijukire">&#64;eng-atwijukire</a> |
+| Kabale | 3 | ▏ | #148 <a href="https://github.com/eng-atwijukire">&#64;eng-atwijukire</a> |
 | Mbarara Uganda | 3 | ▏ | #617 <a href="https://github.com/KeithMuwanguzi">&#64;KeithMuwanguzi</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,864 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,866 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 26 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

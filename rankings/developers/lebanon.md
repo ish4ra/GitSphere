@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SaraSoueidan"><img src="https://avatars.githubusercontent.com/u/2527933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaraSoueidan"><b>Sara Soueidan</b></a><br><sub>&#64;SaraSoueidan</sub></td>
-<td align="right"><b>4,401</b></td>
+<td align="right"><b>4,402</b></td>
 <td align="right">4</td>
 <td><sub>Lebanon</sub></td>
 </tr>
@@ -206,38 +206,38 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/hassanaboukhalil"><img src="https://avatars.githubusercontent.com/u/95862728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassanaboukhalil"><b>hassan abou khalil</b></a><br><sub>&#64;hassanaboukhalil</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">29</td>
+<td><sub>Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/hibabdelk"><img src="https://avatars.githubusercontent.com/u/60704772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hibabdelk"><b>Hiba Abdel Karim</b></a><br><sub>&#64;hibabdelk</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">110</td>
 <td><sub>lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Omar7tech"><img src="https://avatars.githubusercontent.com/u/130991308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Omar7tech"><b>Omar Abi Farraj</b></a><br><sub>&#64;Omar7tech</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">108</td>
 <td><sub>Beirut</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/EliasTamer"><img src="https://avatars.githubusercontent.com/u/93489117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EliasTamer"><b>Elias Tamer</b></a><br><sub>&#64;EliasTamer</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">51</td>
 <td><sub>Lebanon - Beirut</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Sahar-AbdelSamad"><img src="https://avatars.githubusercontent.com/u/87965534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sahar-AbdelSamad"><b>Sahar Abdel Samad</b></a><br><sub>&#64;Sahar-AbdelSamad</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">50</td>
 <td><sub>Beirut-Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/hassanaboukhalil"><img src="https://avatars.githubusercontent.com/u/95862728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassanaboukhalil"><b>hassan abou khalil</b></a><br><sub>&#64;hassanaboukhalil</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">29</td>
-<td><sub>Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -1672,8 +1672,8 @@
 | Beirut Lebanon | 10 | ▎ | #7 <a href="https://github.com/mhdhaidarah">&#64;mhdhaidarah</a> |
 | Byblos | 8 | ▎ | #54 <a href="https://github.com/harmanani">&#64;harmanani</a> |
 | Saida | 5 | ▏ | #5 <a href="https://github.com/anasty17">&#64;anasty17</a> |
-| Beirut-Lebanon | 5 | ▏ | #30 <a href="https://github.com/Sahar-AbdelSamad">&#64;Sahar-AbdelSamad</a> |
-| Lebanon - Beirut | 4 | ▏ | #29 <a href="https://github.com/EliasTamer">&#64;EliasTamer</a> |
+| Beirut-Lebanon | 5 | ▏ | #31 <a href="https://github.com/Sahar-AbdelSamad">&#64;Sahar-AbdelSamad</a> |
+| Lebanon - Beirut | 4 | ▏ | #30 <a href="https://github.com/EliasTamer">&#64;EliasTamer</a> |
 | Jounieh | 4 | ▏ | #323 <a href="https://github.com/elieandraos">&#64;elieandraos</a> |
 | Aley | 3 | ▏ | #112 <a href="https://github.com/maya-fakih">&#64;maya-fakih</a> |
 | Lebanon - Tripoli | 3 | ▏ | #258 <a href="https://github.com/Marwan-Kanaan">&#64;Marwan-Kanaan</a> |

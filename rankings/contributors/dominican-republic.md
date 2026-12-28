@@ -386,6 +386,15 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/Rudxain"><img src="https://avatars.githubusercontent.com/u/76864299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rudxain"><b>Ricardo Fernández Serrata</b></a><br><sub>&#64;Rudxain · 91 followers</sub></td>
+<td align="right"><b>1,153</b></td>
+<td align="right">967</td>
+<td align="right">51</td>
+<td align="right">26</td>
+<td align="right">88</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/DevGreem"><img src="https://avatars.githubusercontent.com/u/106708916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevGreem"><b>Ian Pichardo</b></a><br><sub>&#64;DevGreem · 21 followers</sub></td>
 <td align="right"><b>1,135</b></td>
 <td align="right">1,001</td>
@@ -394,7 +403,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/jorgecuesta"><img src="https://avatars.githubusercontent.com/u/9866992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgecuesta"><b>Jorge S. Cuesta</b></a><br><sub>&#64;jorgecuesta · 10 followers</sub></td>
 <td align="right"><b>1,135</b></td>
 <td align="right">775</td>
@@ -403,7 +412,7 @@
 <td align="right">79</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/xlCyanz"><img src="https://avatars.githubusercontent.com/u/48423877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xlCyanz"><b>Johan Sierra</b></a><br><sub>&#64;xlCyanz · 10 followers</sub></td>
 <td align="right"><b>1,125</b></td>
 <td align="right">590</td>
@@ -412,22 +421,13 @@
 <td align="right">217</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/HitogiDev"><img src="https://avatars.githubusercontent.com/u/31047609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HitogiDev"><b>HitogiDev</b></a><br><sub>&#64;HitogiDev · 14 followers</sub></td>
 <td align="right"><b>1,120</b></td>
 <td align="right">906</td>
 <td align="right">77</td>
 <td align="right">1</td>
 <td align="right">126</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/Rudxain"><img src="https://avatars.githubusercontent.com/u/76864299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rudxain"><b>Ricardo Fernández Serrata</b></a><br><sub>&#64;Rudxain · 91 followers</sub></td>
-<td align="right"><b>1,083</b></td>
-<td align="right">896</td>
-<td align="right">55</td>
-<td align="right">25</td>
-<td align="right">85</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/xeno097"><img src="https://avatars.githubusercontent.com/u/42520800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeno097"><b>xeno097</b></a><br><sub>&#64;xeno097 · 101 followers</sub></td>
+<td><a href="https://github.com/xeno097"><img src="https://avatars.githubusercontent.com/u/42520800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeno097"><b>xeno097</b></a><br><sub>&#64;xeno097 · 102 followers</sub></td>
 <td align="right"><b>993</b></td>
 <td align="right">187</td>
 <td align="right">220</td>
@@ -1891,7 +1891,7 @@
 | 🥉 | [xeno097](https://github.com/xeno097) <sub>&#64;xeno097</sub> | **585** | #50 |
 | 4 | [Jadhiel Vélez](https://github.com/Jadhielv) <sub>&#64;Jadhielv</sub> | **280** | #48 |
 | 5 | [Jason Guo](https://github.com/Xaroz) <sub>&#64;Xaroz</sub> | **254** | #97 |
-| 6 | [Jorge S. Cuesta](https://github.com/jorgecuesta) <sub>&#64;jorgecuesta</sub> | **86** | #42 |
+| 6 | [Jorge S. Cuesta](https://github.com/jorgecuesta) <sub>&#64;jorgecuesta</sub> | **86** | #43 |
 | 7 | [Sebastian De Jesus Peguero Herrera](https://github.com/SebasPeguero) <sub>&#64;SebasPeguero</sub> | **79** | #92 |
 | 8 | [Frederick Peñalo](https://github.com/FredPeal) <sub>&#64;FredPeal</sub> | **69** | #24 |
 | 9 | [Moises Benzan](https://github.com/moisesbenzan) <sub>&#64;moisesbenzan</sub> | **69** | #261 |

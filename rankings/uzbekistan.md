@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/humanizer-ru"><b>smixs/humanizer-ru</b></a><br><sub>Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и про…</sub></td>
+<td align="right"><b>271</b></td>
+<td align="right">41</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/getspherelabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/getspherelabs/anypass-kmp"><b>getspherelabs/anypass-kmp</b></a><br><sub>AnyPass: A Compose Multiplatform app for your all-in-one password manager</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">32</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/humanizer-ru"><b>smixs/humanizer-ru</b></a><br><sub>Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и про…</sub></td>
-<td align="right"><b>270</b></td>
-<td align="right">41</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -735,7 +735,7 @@
 | Python | 27 | ████████ | 13k | #1 <a href="https://github.com/keylase/nvidia-patch">keylase/nvidia-patch</a> |
 | Rust | 21 | ██████▎ | 8.1k | #15 <a href="https://github.com/cliproxykernel2005/bentley-contextcapture">cliproxykernel2005/bentley-contextcaptu…</a> |
 | No language detected | 6 | █▊ | 1.4k | #11 <a href="https://github.com/ramziddin/solid-skills">ramziddin/solid-skills</a> |
-| Kotlin | 6 | █▊ | 988 | #44 <a href="https://github.com/getspherelabs/anypass-kmp">getspherelabs/anypass-kmp</a> |
+| Kotlin | 6 | █▊ | 988 | #45 <a href="https://github.com/getspherelabs/anypass-kmp">getspherelabs/anypass-kmp</a> |
 | JavaScript | 5 | █▌ | 4.2k | #2 <a href="https://github.com/AHEKOT/ComfyUI_VNCCS">AHEKOT/ComfyUI&#95;VNCCS</a> |
 | TypeScript | 4 | █▏ | 2.5k | #6 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
 | Java | 4 | █▏ | 2.4k | #5 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 81 stars; 150 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

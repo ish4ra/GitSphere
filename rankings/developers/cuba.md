@@ -486,31 +486,31 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/Chichimokers"><img src="https://avatars.githubusercontent.com/u/87203631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chichimokers"><b>Ernesto Rodriguez Castillo</b></a><br><sub>&#64;Chichimokers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">83</td>
-<td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/cccaballero"><img src="https://avatars.githubusercontent.com/u/3727802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cccaballero"><b>Carlos Cesar Caballero Díaz</b></a><br><sub>&#64;cccaballero</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">60</td>
 <td><sub>Cienfuegos, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/soniaseuc"><img src="https://avatars.githubusercontent.com/u/60791273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soniaseuc"><b>Sonia Seuc</b></a><br><sub>&#64;soniaseuc</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">10</td>
 <td><sub>Habana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Tachirilmrv"><img src="https://avatars.githubusercontent.com/u/70451608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tachirilmrv"><b>Lazaro Michel Reyes Valdes</b></a><br><sub>&#64;Tachirilmrv</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">10</td>
 <td><sub>Havana, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/Chichimokers"><img src="https://avatars.githubusercontent.com/u/87203631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chichimokers"><b>Ernesto Rodriguez Castillo</b></a><br><sub>&#64;Chichimokers</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">83</td>
+<td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -1673,7 +1673,7 @@
 | Santiago de Cuba | 14 | ▋ | #22 <a href="https://github.com/RoldanIsaac">&#64;RoldanIsaac</a> |
 | Santa Clara | 14 | ▋ | #58 <a href="https://github.com/reneespinosa">&#64;reneespinosa</a> |
 | Holguín | 12 | ▌ | #16 <a href="https://github.com/saulin18">&#64;saulin18</a> |
-| Cienfuegos | 12 | ▌ | #68 <a href="https://github.com/cccaballero">&#64;cccaballero</a> |
+| Cienfuegos | 12 | ▌ | #67 <a href="https://github.com/cccaballero">&#64;cccaballero</a> |
 | Havana - Cuba | 11 | ▌ | #261 <a href="https://github.com/H4XG0D">&#64;H4XG0D</a> |
 | Camagüey | 9 | ▍ | #21 <a href="https://github.com/stdevPavelmc">&#64;stdevPavelmc</a> |
 | La Havana | 7 | ▎ | #102 <a href="https://github.com/SuperiomEx">&#64;SuperiomEx</a> |

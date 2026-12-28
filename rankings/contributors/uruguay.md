@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/emiliano-go"><img src="https://avatars.githubusercontent.com/u/104856039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emiliano-go"><b>Emiliano G.O.</b></a><br><sub>&#64;emiliano-go · 97 followers</sub></td>
+<td><a href="https://github.com/emiliano-go"><img src="https://avatars.githubusercontent.com/u/104856039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emiliano-go"><b>Emiliano G.O.</b></a><br><sub>&#64;emiliano-go · 96 followers</sub></td>
 <td align="right"><b>9,650</b></td>
 <td align="right">8,867</td>
 <td align="right">380</td>
@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/sebastianlujan"><img src="https://avatars.githubusercontent.com/u/1333184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastianlujan"><b>Sebastian</b></a><br><sub>&#64;sebastianlujan · 97 followers</sub></td>
+<td><a href="https://github.com/sebastianlujan"><img src="https://avatars.githubusercontent.com/u/1333184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastianlujan"><b>Sebastian</b></a><br><sub>&#64;sebastianlujan · 96 followers</sub></td>
 <td align="right"><b>2,405</b></td>
 <td align="right">1,326</td>
 <td align="right">674</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/facundominguez"><img src="https://avatars.githubusercontent.com/u/1200667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/facundominguez"><b>Facundo Domínguez</b></a><br><sub>&#64;facundominguez · 92 followers</sub></td>
+<td><a href="https://github.com/facundominguez"><img src="https://avatars.githubusercontent.com/u/1200667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/facundominguez"><b>Facundo Domínguez</b></a><br><sub>&#64;facundominguez · 93 followers</sub></td>
 <td align="right"><b>1,000</b></td>
 <td align="right">733</td>
 <td align="right">153</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,200 discovered developers (900 awaiting measurement).
+- **Measured:** 1,300 of 2,208 discovered developers (908 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 12 of 80 in round 1.

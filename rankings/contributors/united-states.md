@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/steipete"><img src="https://avatars.githubusercontent.com/u/58493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steipete"><b>Peter Steinberger</b></a><br><sub>&#64;steipete · 53,977 followers</sub></td>
+<td><a href="https://github.com/steipete"><img src="https://avatars.githubusercontent.com/u/58493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steipete"><b>Peter Steinberger</b></a><br><sub>&#64;steipete · 53,979 followers</sub></td>
 <td align="right"><b>112,012</b></td>
 <td align="right">98,916</td>
 <td align="right">9,190</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/colemancda"><img src="https://avatars.githubusercontent.com/u/3419766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colemancda"><b>Alsey Coleman Miller</b></a><br><sub>&#64;colemancda · 410 followers</sub></td>
+<td><a href="https://github.com/colemancda"><img src="https://avatars.githubusercontent.com/u/3419766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colemancda"><b>Alsey Coleman Miller</b></a><br><sub>&#64;colemancda · 409 followers</sub></td>
 <td align="right"><b>44,320</b></td>
 <td align="right">42,081</td>
 <td align="right">2,131</td>
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/richlander"><img src="https://avatars.githubusercontent.com/u/2608468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richlander"><b>Rich Lander</b></a><br><sub>&#64;richlander · 1,635 followers</sub></td>
+<td><a href="https://github.com/richlander"><img src="https://avatars.githubusercontent.com/u/2608468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richlander"><b>Rich Lander</b></a><br><sub>&#64;richlander · 1,636 followers</sub></td>
 <td align="right"><b>23,401</b></td>
 <td align="right">11,151</td>
 <td align="right">7,808</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/giswqs"><img src="https://avatars.githubusercontent.com/u/5016453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giswqs"><b>Qiusheng Wu</b></a><br><sub>&#64;giswqs · 8,566 followers</sub></td>
+<td><a href="https://github.com/giswqs"><img src="https://avatars.githubusercontent.com/u/5016453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giswqs"><b>Qiusheng Wu</b></a><br><sub>&#64;giswqs · 8,568 followers</sub></td>
 <td align="right"><b>21,279</b></td>
 <td align="right">12,076</td>
 <td align="right">6,491</td>
@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/kitlangton"><img src="https://avatars.githubusercontent.com/u/7587245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitlangton"><b>Kit Langton</b></a><br><sub>&#64;kitlangton · 2,871 followers</sub></td>
+<td><a href="https://github.com/kitlangton"><img src="https://avatars.githubusercontent.com/u/7587245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitlangton"><b>Kit Langton</b></a><br><sub>&#64;kitlangton · 2,878 followers</sub></td>
 <td align="right"><b>15,579</b></td>
 <td align="right">10,249</td>
 <td align="right">4,704</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/natew"><img src="https://avatars.githubusercontent.com/u/12100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natew"><b>Nate Wienert</b></a><br><sub>&#64;natew · 1,197 followers</sub></td>
+<td><a href="https://github.com/natew"><img src="https://avatars.githubusercontent.com/u/12100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natew"><b>Nate Wienert</b></a><br><sub>&#64;natew · 1,198 followers</sub></td>
 <td align="right"><b>15,067</b></td>
 <td align="right">13,923</td>
 <td align="right">1,034</td>

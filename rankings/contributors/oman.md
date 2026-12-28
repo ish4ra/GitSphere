@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/ozyern"><img src="https://avatars.githubusercontent.com/u/239429285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozyern"><b>Aditya Jha</b></a><br><sub>&#64;ozyern · 38 followers</sub></td>
+<td><a href="https://github.com/ozyern"><img src="https://avatars.githubusercontent.com/u/239429285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozyern"><b>Aditya Jha</b></a><br><sub>&#64;ozyern · 39 followers</sub></td>
 <td align="right"><b>1,380</b></td>
 <td align="right">1,355</td>
 <td align="right">6</td>
@@ -548,6 +548,15 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/zubinqayam"><img src="https://avatars.githubusercontent.com/u/221898115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zubinqayam"><b>Zubin Qayam</b></a><br><sub>&#64;zubinqayam · 11 followers</sub></td>
+<td align="right"><b>618</b></td>
+<td align="right">418</td>
+<td align="right">73</td>
+<td align="right">82</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/Abdullah-AlShamsi"><img src="https://avatars.githubusercontent.com/u/166281840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdullah-AlShamsi"><b>Abdullah Al Shamsi</b></a><br><sub>&#64;Abdullah-AlShamsi · 3 followers</sub></td>
 <td align="right"><b>615</b></td>
 <td align="right">495</td>
@@ -556,22 +565,13 @@
 <td align="right">56</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pylover"><b>Vahid</b></a><br><sub>&#64;pylover · 429 followers</sub></td>
 <td align="right"><b>611</b></td>
 <td align="right">598</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/zubinqayam"><img src="https://avatars.githubusercontent.com/u/221898115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zubinqayam"><b>Zubin Qayam</b></a><br><sub>&#64;zubinqayam · 11 followers</sub></td>
-<td align="right"><b>611</b></td>
-<td align="right">415</td>
-<td align="right">72</td>
-<td align="right">80</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">62</td>

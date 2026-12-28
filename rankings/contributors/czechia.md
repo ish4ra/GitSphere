@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/matej21"><img src="https://avatars.githubusercontent.com/u/1276059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matej21"><b>David Matějka</b></a><br><sub>&#64;matej21 · 100 followers</sub></td>
+<td><a href="https://github.com/matej21"><img src="https://avatars.githubusercontent.com/u/1276059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matej21"><b>David Matějka</b></a><br><sub>&#64;matej21 · 101 followers</sub></td>
 <td align="right"><b>17,584</b></td>
 <td align="right">15,901</td>
 <td align="right">1,602</td>
@@ -942,15 +942,15 @@
 | 106 | [Jan Martiska](https://github.com/jmartisk) <sub>&#64;jmartisk</sub> | **1,982** | 497 | 594 | 806 | 72 |
 | 107 | [Marek Fišera](https://github.com/maraf) <sub>&#64;maraf</sub> | **1,973** | 802 | 399 | 485 | 278 |
 | 108 | [Adam Cvikl](https://github.com/Adamekka) <sub>&#64;Adamekka</sub> | **1,960** | 1,883 | 30 | 0 | 0 |
-| 109 | [Ondřej Mottl](https://github.com/OndrejMottl) <sub>&#64;OndrejMottl</sub> | **1,943** | 977 | 691 | 17 | 245 |
-| 110 | [Yuri Nezdemkovski](https://github.com/nezdemkovski) <sub>&#64;nezdemkovski</sub> | **1,927** | 1,793 | 101 | 1 | 2 |
-| 111 | [Petr Jašek](https://github.com/petrjasek) <sub>&#64;petrjasek</sub> | **1,919** | 1,167 | 399 | 350 | 1 |
-| 112 | [Jakub Scholz](https://github.com/scholzj) <sub>&#64;scholzj</sub> | **1,911** | 513 | 414 | 857 | 101 |
-| 113 | [Jaroslav Urbánek](https://github.com/jurby) <sub>&#64;jurby</sub> | **1,899** | 1,650 | 127 | 0 | 21 |
-| 114 | [IYUANWEIZE](https://github.com/yuanweize) <sub>&#64;yuanweize</sub> | **1,897** | 1,585 | 177 | 5 | 51 |
-| 115 | [Martin Kouba](https://github.com/mkouba) <sub>&#64;mkouba</sub> | **1,886** | 1,041 | 493 | 256 | 83 |
-| 116 | [Alexey Gladkov](https://github.com/legionus) <sub>&#64;legionus</sub> | **1,876** | 1,840 | 11 | 18 | 2 |
-| 117 | [Jakub Vrána](https://github.com/vrana) <sub>&#64;vrana</sub> | **1,841** | 1,746 | 55 | 0 | 6 |
+| 109 | [Jakub Scholz](https://github.com/scholzj) <sub>&#64;scholzj</sub> | **1,957** | 541 | 442 | 846 | 102 |
+| 110 | [Ondřej Mottl](https://github.com/OndrejMottl) <sub>&#64;OndrejMottl</sub> | **1,943** | 977 | 691 | 17 | 245 |
+| 111 | [Yuri Nezdemkovski](https://github.com/nezdemkovski) <sub>&#64;nezdemkovski</sub> | **1,927** | 1,793 | 101 | 1 | 2 |
+| 112 | [Petr Jašek](https://github.com/petrjasek) <sub>&#64;petrjasek</sub> | **1,919** | 1,167 | 399 | 350 | 1 |
+| 113 | [Jakub Vrána](https://github.com/vrana) <sub>&#64;vrana</sub> | **1,905** | 1,792 | 57 | 0 | 21 |
+| 114 | [Jaroslav Urbánek](https://github.com/jurby) <sub>&#64;jurby</sub> | **1,899** | 1,650 | 127 | 0 | 21 |
+| 115 | [IYUANWEIZE](https://github.com/yuanweize) <sub>&#64;yuanweize</sub> | **1,897** | 1,585 | 177 | 5 | 51 |
+| 116 | [Martin Kouba](https://github.com/mkouba) <sub>&#64;mkouba</sub> | **1,886** | 1,041 | 493 | 256 | 83 |
+| 117 | [Alexey Gladkov](https://github.com/legionus) <sub>&#64;legionus</sub> | **1,876** | 1,840 | 11 | 18 | 2 |
 | 118 | [Dominik Jelínek](https://github.com/djelinek) <sub>&#64;djelinek</sub> | **1,828** | 552 | 461 | 653 | 157 |
 | 119 | [Filip Pytloun](https://github.com/fpytloun) <sub>&#64;fpytloun</sub> | **1,825** | 1,777 | 34 | 1 | 2 |
 | 120 | [Roman Y](https://github.com/obsessixnv) <sub>&#64;obsessixnv</sub> | **1,807** | 1,355 | 324 | 12 | 114 |

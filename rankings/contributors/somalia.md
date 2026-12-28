@@ -1330,18 +1330,18 @@
 | 486 | [Said-Omar](https://github.com/said-omar4) <sub>&#64;said-omar4</sub> | **17** | 13 | 0 | 0 | 0 |
 | 487 | [Aisha Abdirahman](https://github.com/engaisha1) <sub>&#64;engaisha1</sub> | **17** | 13 | 0 | 0 | 0 |
 | 488 | [Hussein Mohamed Omar](https://github.com/HusseinTheCoder) <sub>&#64;HusseinTheCoder</sub> | **17** | 13 | 0 | 0 | 0 |
-| 489 | [Abdiaziz Ahmed](https://github.com/abdiaziz2112) <sub>&#64;abdiaziz2112</sub> | **17** | 12 | 0 | 0 | 0 |
-| 490 | [KHAALID AHMED](https://github.com/khalidahassn) <sub>&#64;khalidahassn</sub> | **17** | 12 | 1 | 0 | 0 |
-| 491 | [ChowLin](https://github.com/YuanZhou314) <sub>&#64;YuanZhou314</sub> | **17** | 11 | 0 | 0 | 1 |
-| 492 | [Sayid](https://github.com/hersiesse96-code) <sub>&#64;hersiesse96-code</sub> | **17** | 10 | 0 | 0 | 0 |
-| 493 | [Mohamed Abdi Amiin](https://github.com/mohamedmoallimabdi-svg) <sub>&#64;mohamedmoallimabdi-svg</sub> | **17** | 10 | 0 | 0 | 0 |
-| 494 | [Najma](https://github.com/najmacabdiwali888-tech) <sub>&#64;najmacabdiwali888-tech</sub> | **17** | 10 | 0 | 0 | 0 |
-| 495 | [Abdifatah Mohamed](https://github.com/mrblunts) <sub>&#64;mrblunts</sub> | **17** | 9 | 0 | 0 | 0 |
-| 496 | [Dr. Jama Musse Jama](https://github.com/jamamusse) <sub>&#64;jamamusse</sub> | **16** | 15 | 0 | 0 | 0 |
-| 497 | [Hanad Shariif Ali Kaar](https://github.com/MrHanad-Shariif) <sub>&#64;MrHanad-Shariif</sub> | **16** | 14 | 0 | 0 | 0 |
-| 498 | [muna](https://github.com/munaaweys) <sub>&#64;munaaweys</sub> | **16** | 14 | 0 | 0 | 0 |
-| 499 | [Nour Salepan](https://github.com/Nour-salepan) <sub>&#64;Nour-salepan</sub> | **16** | 13 | 0 | 0 | 0 |
-| 500 | [Hasina Goosaar](https://github.com/Hasina-Mohamed) <sub>&#64;Hasina-Mohamed</sub> | **16** | 12 | 0 | 0 | 0 |
+| 489 | [KHAALID AHMED](https://github.com/khalidahassn) <sub>&#64;khalidahassn</sub> | **17** | 12 | 1 | 0 | 0 |
+| 490 | [ChowLin](https://github.com/YuanZhou314) <sub>&#64;YuanZhou314</sub> | **17** | 11 | 0 | 0 | 1 |
+| 491 | [Sayid](https://github.com/hersiesse96-code) <sub>&#64;hersiesse96-code</sub> | **17** | 10 | 0 | 0 | 0 |
+| 492 | [Mohamed Abdi Amiin](https://github.com/mohamedmoallimabdi-svg) <sub>&#64;mohamedmoallimabdi-svg</sub> | **17** | 10 | 0 | 0 | 0 |
+| 493 | [Najma](https://github.com/najmacabdiwali888-tech) <sub>&#64;najmacabdiwali888-tech</sub> | **17** | 10 | 0 | 0 | 0 |
+| 494 | [Abdifatah Mohamed](https://github.com/mrblunts) <sub>&#64;mrblunts</sub> | **17** | 9 | 0 | 0 | 0 |
+| 495 | [Dr. Jama Musse Jama](https://github.com/jamamusse) <sub>&#64;jamamusse</sub> | **16** | 15 | 0 | 0 | 0 |
+| 496 | [Hanad Shariif Ali Kaar](https://github.com/MrHanad-Shariif) <sub>&#64;MrHanad-Shariif</sub> | **16** | 14 | 0 | 0 | 0 |
+| 497 | [muna](https://github.com/munaaweys) <sub>&#64;munaaweys</sub> | **16** | 14 | 0 | 0 | 0 |
+| 498 | [Nour Salepan](https://github.com/Nour-salepan) <sub>&#64;Nour-salepan</sub> | **16** | 13 | 0 | 0 | 0 |
+| 499 | [Hasina Goosaar](https://github.com/Hasina-Mohamed) <sub>&#64;Hasina-Mohamed</sub> | **16** | 12 | 0 | 0 | 0 |
+| 500 | [Sharmake Said](https://github.com/Sharmarke-Said) <sub>&#64;Sharmarke-Said</sub> | **16** | 11 | 1 | 0 | 0 |
 
 </details>
 
@@ -1350,18 +1350,18 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [Sharmake Said](https://github.com/Sharmarke-Said) <sub>&#64;Sharmarke-Said</sub> | **16** | 11 | 1 | 0 | 0 |
-| 502 | [Mohamed Ahmed Isack](https://github.com/mowiilow) <sub>&#64;mowiilow</sub> | **16** | 11 | 0 | 0 | 0 |
-| 503 | [ahmed abdi yusuf](https://github.com/Ahmednuur1221) <sub>&#64;Ahmednuur1221</sub> | **16** | 9 | 0 | 0 | 0 |
-| 504 | [abdikariim omar](https://github.com/duceesane04-gif) <sub>&#64;duceesane04-gif</sub> | **16** | 8 | 0 | 0 | 0 |
-| 505 | [The Legend Azhar](https://github.com/azharSaiph) <sub>&#64;azharSaiph</sub> | **16** | 6 | 1 | 0 | 0 |
-| 506 | [Mohamed Isaac Abdullah](https://github.com/Mohamedisaac) <sub>&#64;Mohamedisaac</sub> | **16** | 2 | 0 | 0 | 6 |
-| 507 | [Eng Ubax Omar](https://github.com/UbaxOmar) <sub>&#64;UbaxOmar</sub> | **15** | 14 | 0 | 0 | 0 |
-| 508 | [Mukhtar Ibrahim](https://github.com/shiin450) <sub>&#64;shiin450</sub> | **15** | 14 | 0 | 0 | 0 |
-| 509 | [Abdullahi Suleiman](https://github.com/abdullahi40) <sub>&#64;abdullahi40</sub> | **15** | 13 | 0 | 0 | 0 |
-| 510 | [awwsalah](https://github.com/awwsalah) <sub>&#64;awwsalah</sub> | **15** | 13 | 0 | 0 | 0 |
-| 511 | [Mohamed Salad](https://github.com/afkiqabe) <sub>&#64;afkiqabe</sub> | **15** | 13 | 0 | 0 | 0 |
-| 512 | [Husein Hashi](https://github.com/huseinhashi) <sub>&#64;huseinhashi</sub> | **15** | 12 | 0 | 0 | 0 |
+| 501 | [Mohamed Ahmed Isack](https://github.com/mowiilow) <sub>&#64;mowiilow</sub> | **16** | 11 | 0 | 0 | 0 |
+| 502 | [ahmed abdi yusuf](https://github.com/Ahmednuur1221) <sub>&#64;Ahmednuur1221</sub> | **16** | 9 | 0 | 0 | 0 |
+| 503 | [abdikariim omar](https://github.com/duceesane04-gif) <sub>&#64;duceesane04-gif</sub> | **16** | 8 | 0 | 0 | 0 |
+| 504 | [The Legend Azhar](https://github.com/azharSaiph) <sub>&#64;azharSaiph</sub> | **16** | 6 | 1 | 0 | 0 |
+| 505 | [Mohamed Isaac Abdullah](https://github.com/Mohamedisaac) <sub>&#64;Mohamedisaac</sub> | **16** | 2 | 0 | 0 | 6 |
+| 506 | [Eng Ubax Omar](https://github.com/UbaxOmar) <sub>&#64;UbaxOmar</sub> | **15** | 14 | 0 | 0 | 0 |
+| 507 | [Mukhtar Ibrahim](https://github.com/shiin450) <sub>&#64;shiin450</sub> | **15** | 14 | 0 | 0 | 0 |
+| 508 | [Abdullahi Suleiman](https://github.com/abdullahi40) <sub>&#64;abdullahi40</sub> | **15** | 13 | 0 | 0 | 0 |
+| 509 | [awwsalah](https://github.com/awwsalah) <sub>&#64;awwsalah</sub> | **15** | 13 | 0 | 0 | 0 |
+| 510 | [Mohamed Salad](https://github.com/afkiqabe) <sub>&#64;afkiqabe</sub> | **15** | 13 | 0 | 0 | 0 |
+| 511 | [Husein Hashi](https://github.com/huseinhashi) <sub>&#64;huseinhashi</sub> | **15** | 12 | 0 | 0 | 0 |
+| 512 | [Abdiaziz Ahmed](https://github.com/abdiaziz2112) <sub>&#64;abdiaziz2112</sub> | **15** | 11 | 0 | 0 | 0 |
 | 513 | [Abdulkadir Farah](https://github.com/abdulkadir-codes) <sub>&#64;abdulkadir-codes</sub> | **15** | 11 | 0 | 0 | 0 |
 | 514 | [Layli Skills](https://github.com/LayliSkills) <sub>&#64;LayliSkills</sub> | **15** | 11 | 0 | 0 | 0 |
 | 515 | [Abdikani](https://github.com/DIO86342) <sub>&#64;DIO86342</sub> | **15** | 10 | 0 | 0 | 0 |

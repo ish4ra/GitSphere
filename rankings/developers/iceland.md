@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/COUNTRY-HUMANS"><img src="https://avatars.githubusercontent.com/u/191070696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COUNTRY-HUMANS"><b>⎯ EVELEEN.⠀⭐</b></a><br><sub>&#64;COUNTRY-HUMANS</sub></td>
-<td align="right"><b>6,393</b></td>
+<td align="right"><b>6,397</b></td>
 <td align="right">16</td>
 <td><sub>──★ ˙☀ SAFE SERV ONLY, my tree or island(rarely…</sub></td>
 </tr>
@@ -777,9 +777,9 @@
 | 143 | [Ibrahim Almalki](https://github.com/theiphoner) <sub>&#64;theiphoner</sub> | **72** | 104 | <sub>Vancouver Island</sub> |
 | 144 | [Eugene Mamin](https://github.com/TheDZhon) <sub>&#64;TheDZhon</sub> | **71** | 26 | <sub>Null island</sub> |
 | 145 | [⋆⑅˚₊ TeaHue ! ⚡︎](https://github.com/Teatimehue) <sub>&#64;Teatimehue</sub> | **71** | 0 | <sub>⚝ . - mostly at mcyt area / isl…</sub> |
-| 146 | [clark](https://github.com/twinked) <sub>&#64;twinked</sub> | **70** | 3 | <sub>18+/safe, party island, or wher…</sub> |
-| 147 | [.𝐀ncient.𝐟ossil.﹌﹌ᥬᩤ﹌﹌](https://github.com/RoseVienn) <sub>&#64;RoseVienn</sub> | **70** | 1 | <sub>· Mostly near Forsaken Area/Isl…</sub> |
-| 148 | [Þorvaldur Tumi Baldursson](https://github.com/ofurtumi) <sub>&#64;ofurtumi</sub> | **69** | 81 | <sub>Iceland</sub> |
+| 146 | [Þorvaldur Tumi Baldursson](https://github.com/ofurtumi) <sub>&#64;ofurtumi</sub> | **70** | 81 | <sub>Iceland</sub> |
+| 147 | [clark](https://github.com/twinked) <sub>&#64;twinked</sub> | **70** | 3 | <sub>18+/safe, party island, or wher…</sub> |
+| 148 | [.𝐀ncient.𝐟ossil.﹌﹌ᥬᩤ﹌﹌](https://github.com/RoseVienn) <sub>&#64;RoseVienn</sub> | **70** | 1 | <sub>· Mostly near Forsaken Area/Isl…</sub> |
 | 149 | [Tryggvi Björgvinsson](https://github.com/trickvi) <sub>&#64;trickvi</sub> | **69** | 58 | <sub>Iceland</sub> |
 | 150 | [✚ ᛪ༙ KICHI ࿐ྂ。 ๋](https://github.com/KOKICHI0UMA) <sub>&#64;KOKICHI0UMA</sub> | **69** | 1 | <sub>Mainly DR area or island</sub> |
 | 151 | [★ yue](https://github.com/bIoodheart) <sub>&#64;bIoodheart</sub> | **69** | 0 | <sub>════════════════════ mostly at…</sub> |
@@ -868,14 +868,14 @@
 | 234 | [Már Örlygsson](https://github.com/maranomynet) <sub>&#64;maranomynet</sub> | **42** | 46 | <sub>Iceland</sub> |
 | 235 | [zorudikku](https://github.com/robertveloso) <sub>&#64;robertveloso</sub> | **42** | 25 | <sub>hunter island</sub> |
 | 236 | [❤︎ Vincent ! ﹒ ◡◡ ƙׁׅ֑haos #1 fan](https://github.com/strwberryfields) <sub>&#64;strwberryfields</sub> | **42** | 2 | <sub>୭ ˚. ᵎᵎ : bakery , beatles area…</sub> |
-| 237 | [Ιερεμίας](https://github.com/Jayprecode) <sub>&#64;Jayprecode</sub> | **41** | 289 | <sub>Null Island</sub> |
-| 238 | [Brynjolfur Gauti Jónsson](https://github.com/bgautijonsson) <sub>&#64;bgautijonsson</sub> | **41** | 161 | <sub>Reykjavík, Iceland</sub> |
-| 239 | [♡ ˖ ࣪ ‹ VINNY ✧ ALICE ⁺˖ ⸝⸝](https://github.com/cutevampirevinnie) <sub>&#64;cutevampirevinnie</sub> | **41** | 1 | <sub>݁₊ ⊹ . ݁ usually in dr area , o…</sub> |
-| 240 | [Hodl Club](https://github.com/hodl-club) <sub>&#64;hodl-club</sub> | **41** | 1 | <sub>Iceland</sub> |
-| 241 | [Ruben Zagon](https://github.com/RubenZagon) <sub>&#64;RubenZagon</sub> | **40** | 61 | <sub>Canary Island</sub> |
-| 242 | [SHsuperCM](https://github.com/SHsuperCM) <sub>&#64;SHsuperCM</sub> | **40** | 19 | <sub>Corkus Island</sub> |
-| 243 | [Iserila](https://github.com/Iserila) <sub>&#64;Iserila</sub> | **40** | 8 | <sub>Mistake Island</sub> |
-| 244 | [꒰,,wuba♡꒱](https://github.com/wubabweebil) <sub>&#64;wubabweebil</sub> | **40** | 1 | <sub>Dw area ♡ Bakery ♡ Island</sub> |
+| 237 | [Brynjolfur Gauti Jónsson](https://github.com/bgautijonsson) <sub>&#64;bgautijonsson</sub> | **41** | 161 | <sub>Reykjavík, Iceland</sub> |
+| 238 | [♡ ˖ ࣪ ‹ VINNY ✧ ALICE ⁺˖ ⸝⸝](https://github.com/cutevampirevinnie) <sub>&#64;cutevampirevinnie</sub> | **41** | 1 | <sub>݁₊ ⊹ . ݁ usually in dr area , o…</sub> |
+| 239 | [Hodl Club](https://github.com/hodl-club) <sub>&#64;hodl-club</sub> | **41** | 1 | <sub>Iceland</sub> |
+| 240 | [Ruben Zagon](https://github.com/RubenZagon) <sub>&#64;RubenZagon</sub> | **40** | 61 | <sub>Canary Island</sub> |
+| 241 | [SHsuperCM](https://github.com/SHsuperCM) <sub>&#64;SHsuperCM</sub> | **40** | 19 | <sub>Corkus Island</sub> |
+| 242 | [Iserila](https://github.com/Iserila) <sub>&#64;Iserila</sub> | **40** | 8 | <sub>Mistake Island</sub> |
+| 243 | [꒰,,wuba♡꒱](https://github.com/wubabweebil) <sub>&#64;wubabweebil</sub> | **40** | 1 | <sub>Dw area ♡ Bakery ♡ Island</sub> |
+| 244 | [Ιερεμίας](https://github.com/Jayprecode) <sub>&#64;Jayprecode</sub> | **39** | 289 | <sub>Null Island</sub> |
 | 245 | [Kristjan Broder Lund](https://github.com/MiniGod) <sub>&#64;MiniGod</sub> | **39** | 94 | <sub>Iceland</sub> |
 | 246 | [Baldur Kristinsson](https://github.com/bk) <sub>&#64;bk</sub> | **39** | 66 | <sub>Iceland</sub> |
 | 247 | [Tryggvi Larusson](https://github.com/tryggvil) <sub>&#64;tryggvil</sub> | **39** | 62 | <sub>Reykjavik, Iceland</sub> |
@@ -1677,7 +1677,7 @@
 | docks | 6 | ▍ | #6 <a href="https://github.com/eggchann">&#64;eggchann</a> |
 | Rhodes Island | 6 | ▍ | #70 <a href="https://github.com/AlvISsReimu">&#64;AlvISsReimu</a> |
 | Turtle Island | 6 | ▍ | #213 <a href="https://github.com/joshseyda">&#64;joshseyda</a> |
-| Canary Island | 6 | ▍ | #241 <a href="https://github.com/RubenZagon">&#64;RubenZagon</a> |
+| Canary Island | 6 | ▍ | #240 <a href="https://github.com/RubenZagon">&#64;RubenZagon</a> |
 | Reykjavik Iceland | 5 | ▍ | #272 <a href="https://github.com/dcashpeterson">&#64;dcashpeterson</a> |
 | North Sentinel Island | 5 | ▍ | #417 <a href="https://github.com/emilydaemon">&#64;emilydaemon</a> |
 | Reykjavík Iceland | 4 | ▎ | #155 <a href="https://github.com/gusthavosouza">&#64;gusthavosouza</a> |

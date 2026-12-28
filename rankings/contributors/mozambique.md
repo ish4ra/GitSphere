@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mabuie-test"><img src="https://avatars.githubusercontent.com/u/210995547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mabuie-test"><b>Jorge Augusto Mabuie</b></a><br><sub>&#64;mabuie-test · 3 followers</sub></td>
-<td align="right"><b>1,334</b></td>
-<td align="right">967</td>
-<td align="right">341</td>
+<td align="right"><b>1,331</b></td>
+<td align="right">966</td>
+<td align="right">340</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -386,6 +386,15 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenGoncalves"><b>Keven Gonçalves</b></a><br><sub>&#64;KevenGoncalves · 31 followers</sub></td>
+<td align="right"><b>426</b></td>
+<td align="right">375</td>
+<td align="right">9</td>
+<td align="right">2</td>
+<td align="right">26</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/Edson-Mambo"><img src="https://avatars.githubusercontent.com/u/137262257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edson-Mambo"><b>Edson Mambo</b></a><br><sub>&#64;Edson-Mambo · 5 followers</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">416</td>
@@ -394,22 +403,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Muiria814"><img src="https://avatars.githubusercontent.com/u/247764556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muiria814"><b>Eleuterio Raul</b></a><br><sub>&#64;Muiria814 · 1 followers</sub></td>
 <td align="right"><b>419</b></td>
 <td align="right">415</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenGoncalves"><b>Keven Gonçalves</b></a><br><sub>&#64;KevenGoncalves · 31 followers</sub></td>
-<td align="right"><b>409</b></td>
-<td align="right">358</td>
-<td align="right">9</td>
-<td align="right">2</td>
-<td align="right">26</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1805,7 +1805,7 @@
 | 🥇 | [Imre Eilertsen](https://github.com/DandelionSprout) <sub>&#64;DandelionSprout</sub> | **2,307** | #1 |
 | 🥈 | [Pitch dev](https://github.com/hc12r) <sub>&#64;hc12r</sub> | **1,058** | #5 |
 | 🥉 | [Enoque Macanda](https://github.com/enoqueJonas) <sub>&#64;enoqueJonas</sub> | **425** | #3 |
-| 4 | [Jorge Augusto Mabuie](https://github.com/mabuie-test) <sub>&#64;mabuie-test</sub> | **341** | #6 |
+| 4 | [Jorge Augusto Mabuie](https://github.com/mabuie-test) <sub>&#64;mabuie-test</sub> | **340** | #6 |
 | 5 | [Teofilo Chichume](https://github.com/nhatofo) <sub>&#64;nhatofo</sub> | **172** | #56 |
 | 6 | [Estandar](https://github.com/EstandarMustaq) <sub>&#64;EstandarMustaq</sub> | **167** | #25 |
 | 7 | [Mário Moiane](https://github.com/imariom) <sub>&#64;imariom</sub> | **129** | #24 |

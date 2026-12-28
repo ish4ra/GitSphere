@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/muhammedelsami"><img src="https://avatars.githubusercontent.com/u/69201829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammedelsami"><b>Muhammed Elşami</b></a><br><sub>&#64;muhammedelsami</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">35</td>
-<td><sub>Sivas, Syria</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/evoiz"><img src="https://avatars.githubusercontent.com/u/22682669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evoiz"><b>Elias Al-bittar</b></a><br><sub>&#64;evoiz</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">31</td>
 <td><sub>Homs, Syria</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/muhammedelsami"><img src="https://avatars.githubusercontent.com/u/69201829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammedelsami"><b>Muhammed Elşami</b></a><br><sub>&#64;muhammedelsami</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">35</td>
+<td><sub>Sivas, Syria</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -416,23 +416,23 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/DMouayad"><img src="https://avatars.githubusercontent.com/u/82384138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DMouayad"><b>Mouayad Alhamwi</b></a><br><sub>&#64;DMouayad</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">47</td>
-<td><sub>Damascus, Syria</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/HaniHankoul"><img src="https://avatars.githubusercontent.com/u/221813013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaniHankoul"><b>Hani&#95;1030</b></a><br><sub>&#64;HaniHankoul</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">13</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/HasanMothaffar"><img src="https://avatars.githubusercontent.com/u/60794869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HasanMothaffar"><b>Hasan Mothaffar</b></a><br><sub>&#64;HasanMothaffar</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">13</td>
+<td><sub>Damascus, Syria</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/DMouayad"><img src="https://avatars.githubusercontent.com/u/82384138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DMouayad"><b>Mouayad Alhamwi</b></a><br><sub>&#64;DMouayad</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">48</td>
 <td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
@@ -1669,7 +1669,7 @@
 | Damascus | 242 | ████████ | #4 <a href="https://github.com/SedrAlex">&#64;SedrAlex</a> |
 | Aleppo | 39 | █▎ | #6 <a href="https://github.com/Loay-zeid">&#64;Loay-zeid</a> |
 | Syria - Damascus | 18 | ▋ | #95 <a href="https://github.com/AbdAlrahmanShammout">&#64;AbdAlrahmanShammout</a> |
-| Homs | 17 | ▌ | #28 <a href="https://github.com/evoiz">&#64;evoiz</a> |
+| Homs | 17 | ▌ | #27 <a href="https://github.com/evoiz">&#64;evoiz</a> |
 | Damascus - Syria | 14 | ▌ | #52 <a href="https://github.com/MohammedAbdelkarem">&#64;MohammedAbdelkarem</a> |
 | Damascus-Syria | 14 | ▌ | #74 <a href="https://github.com/k-alaya9">&#64;k-alaya9</a> |
 | Syria-Aleppo | 10 | ▍ | #219 <a href="https://github.com/karammaarouf">&#64;karammaarouf</a> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,973 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 93 of 136 in round 1.
+- **Location discovery:** term 96 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

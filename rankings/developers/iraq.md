@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Aziz-AXG"><img src="https://avatars.githubusercontent.com/u/74980212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-AXG"><b>Aziz falah</b></a><br><sub>&#64;Aziz-AXG</sub></td>
-<td align="right"><b>3,585</b></td>
+<td align="right"><b>3,584</b></td>
 <td align="right">23</td>
 <td><sub>Baghdad, Iraq</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/yousifnimah"><img src="https://avatars.githubusercontent.com/u/16071412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousifnimah"><b>Yousif N. Abbas</b></a><br><sub>&#64;yousifnimah</sub></td>
-<td align="right"><b>470</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">29</td>
 <td><sub>Iraq</sub></td>
 </tr>

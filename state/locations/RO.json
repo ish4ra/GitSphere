@@ -6,9 +6,9 @@
 "terms": {"count":154,"fingerprint":"154:ada5fb83"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Romania","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T12:51:27Z","2022-09-16T02:23:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T00:34:18Z","2022-02-09T12:51:26Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:34:17Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:08:34.884Z","stats":{"splits":48,"leaves":46,"pages":367}},
+"active": {"term":"Romania","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T12:51:27Z","2022-09-16T02:23:35Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2017-04-28T00:34:18Z","2022-02-09T12:51:26Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:34:17Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:08:34.884Z","stats":{"splits":48,"leaves":46,"pages":373}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":415,"pages":367,"accounts":16858},
+"stats": {"requests":421,"pages":373,"accounts":17158},
 "updatedAt": "2026-11-24T01:08:34.884Z"
 }

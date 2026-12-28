@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/curso-VSCode"><b>Klerith/curso-VSCode</b></a><br><sub>El repositorio del curso donde trabajaremos para mejorar el uso de VSCode</sub></td>
-<td align="right"><b>257</b></td>
-<td align="right">247</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><img src="https://github.com/calirojas506.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calirojas506/vue-inspector"><b>calirojas506/vue-inspector</b></a><br><sub>Vue.js Inspector for Mobile Devices</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/curso-VSCode"><b>Klerith/curso-VSCode</b></a><br><sub>El repositorio del curso donde trabajaremos para mejorar el uso de VSCode</sub></td>
+<td align="right"><b>256</b></td>
+<td align="right">247</td>
+<td>CSS</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/nest-teslo-shop"><b>Klerith/nest-teslo-shop</b></a><br><sub>Repositorio del proyecto de TesloShop de mi curso de NestJS</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">148</td>
+<td align="right">149</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -746,7 +746,7 @@
 | Rust | 3 | █▎ | 303 | #44 <a href="https://github.com/ixpantia/faucet">ixpantia/faucet</a> |
 | Jupyter Notebook | 2 | ▉ | 545 | #12 <a href="https://github.com/improbabilidades/PyX">improbabilidades/PyX</a> |
 | Go | 2 | ▉ | 435 | #28 <a href="https://github.com/ctreminiom/go-atlassian">ctreminiom/go-atlassian</a> |
-| CSS | 2 | ▉ | 387 | #23 <a href="https://github.com/Klerith/curso-VSCode">Klerith/curso-VSCode</a> |
+| CSS | 2 | ▉ | 386 | #24 <a href="https://github.com/Klerith/curso-VSCode">Klerith/curso-VSCode</a> |
 | Lua | 2 | ▉ | 290 | #33 <a href="https://github.com/datwaft/bubbly.nvim">datwaft/bubbly.nvim</a> |
 | Vue | 2 | ▉ | 179 | #84 <a href="https://github.com/simovilab/infobus-web">simovilab/infobus-web</a> |
 | CoffeeScript | 1 | ▍ | 492 | #8 <a href="https://github.com/darkguy2008/parallelshell">darkguy2008/parallelshell</a> |

@@ -90,11 +90,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Bayselonarrend"><img src="https://avatars.githubusercontent.com/u/105596284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bayselonarrend"><b>Anton Titovets</b></a><br><sub>&#64;Bayselonarrend · 149 followers</sub></td>
-<td align="right"><b>3,726</b></td>
-<td align="right">3,704</td>
+<td align="right"><b>3,775</b></td>
+<td align="right">3,750</td>
 <td align="right">6</td>
 <td align="right">1</td>
-<td align="right">9</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">9</td>

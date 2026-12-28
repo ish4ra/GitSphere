@@ -1340,7 +1340,7 @@
 | 496 | [ahmed dhafer](https://github.com/ahmeddhaferr) <sub>&#64;ahmeddhaferr</sub> | **31** | 27 | 0 | 0 | 0 |
 | 497 | [Abdullah Alwardi](https://github.com/abdullahalwardi) <sub>&#64;abdullahalwardi</sub> | **31** | 26 | 0 | 0 | 0 |
 | 498 | [Ali Ayad](https://github.com/ali-ayad) <sub>&#64;ali-ayad</sub> | **31** | 26 | 3 | 0 | 0 |
-| 499 | [Brusk Awat](https://github.com/broosk1993) <sub>&#64;broosk1993</sub> | **31** | 20 | 0 | 8 | 2 |
+| 499 | [Brusk Awat](https://github.com/broosk1993) <sub>&#64;broosk1993</sub> | **31** | 21 | 1 | 6 | 2 |
 | 500 | [Ali Ammar](https://github.com/Ali1Ammar) <sub>&#64;Ali1Ammar</sub> | **31** | 17 | 3 | 0 | 1 |
 
 </details>
@@ -1891,7 +1891,7 @@
 | 🥉 | [Zainab Alnajjar](https://github.com/ZainabAlnajjar) <sub>&#64;ZainabAlnajjar</sub> | **44** | #168 |
 | 4 | [Sadiq](https://github.com/pageton) <sub>&#64;pageton</sub> | **10** | #2 |
 | 5 | [Ren Tatsumoto](https://github.com/tatsumoto-ren) <sub>&#64;tatsumoto-ren</sub> | **8** | #4 |
-| 6 | [Brusk Awat](https://github.com/broosk1993) <sub>&#64;broosk1993</sub> | **8** | #499 |
+| 6 | [Brusk Awat](https://github.com/broosk1993) <sub>&#64;broosk1993</sub> | **6** | #499 |
 | 7 | [HaoyangLiu](https://github.com/HaoyangLiu) <sub>&#64;HaoyangLiu</sub> | **6** | #580 |
 | 8 | [Baraa Abdulrahman](https://github.com/baraa0abd) <sub>&#64;baraa0abd</sub> | **5** | #135 |
 | 9 | [Muzaffer Dler Rashad](https://github.com/jellywiz) <sub>&#64;jellywiz</sub> | **5** | #265 |
