@@ -66,7 +66,7 @@
   {"rank":57,"id":"MDQ6VXNlcjU2ODUxMDg=","login":"ElDominio","name":"AlphaX","url":"https://github.com/ElDominio","avatarUrl":"https://avatars.githubusercontent.com/u/5685108?s=80&v=4","followers":45,"publicRepos":27,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":58,"id":"U_kgDOEGw6tg","login":"egmtm","name":"EGM™","url":"https://github.com/egmtm","avatarUrl":"https://avatars.githubusercontent.com/u/275528374?s=80&v=4","followers":45,"publicRepos":2,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":59,"id":"MDQ6VXNlcjEwMDI3ODM=","login":"rebelinux","name":"Jonathan Colon","url":"https://github.com/rebelinux","avatarUrl":"https://avatars.githubusercontent.com/u/1002783?s=80&v=4","followers":44,"publicRepos":98,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
-  {"rank":60,"id":"MDQ6VXNlcjQwMzQ2NzI0","login":"Keinta15","name":"Mika","url":"https://github.com/Keinta15","avatarUrl":"https://avatars.githubusercontent.com/u/40346724?s=80&v=4","followers":44,"publicRepos":36,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
+  {"rank":60,"id":"MDQ6VXNlcjQwMzQ2NzI0","login":"Keinta15","name":"Mika","url":"https://github.com/Keinta15","avatarUrl":"https://avatars.githubusercontent.com/u/40346724?s=80&v=4","followers":44,"publicRepos":36,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":61,"id":"U_kgDODty3Vw","login":"drosadocastro-bit","name":"Danny Rosado Castro (Drakus)","url":"https://github.com/drosadocastro-bit","avatarUrl":"https://avatars.githubusercontent.com/u/249345879?s=80&v=4","followers":44,"publicRepos":21,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":62,"id":"MDQ6VXNlcjYwNzA2MDI=","login":"SolAZDev","name":"Carlos Orama","url":"https://github.com/SolAZDev","avatarUrl":"https://avatars.githubusercontent.com/u/6070602?s=80&v=4","followers":43,"publicRepos":14,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":63,"id":"MDQ6VXNlcjQ0MDc1NDI=","login":"SeanJCasey","name":"Sean Casey","url":"https://github.com/SeanJCasey","avatarUrl":"https://avatars.githubusercontent.com/u/4407542?s=80&v=4","followers":40,"publicRepos":30,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjU4NDk2NTYy","login":"gadr1on","name":"Gadrion","url":"https://github.com/gadr1on","avatarUrl":"https://avatars.githubusercontent.com/u/58496562?s=80&v=4","followers":1,"publicRepos":8,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"U_kgDOCNo9kA","login":"JanNievesCedeno","name":"Jan Nieves Cedeño","url":"https://github.com/JanNievesCedeno","avatarUrl":"https://avatars.githubusercontent.com/u/148520336?s=80&v=4","followers":1,"publicRepos":8,"location":"Yauco, Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "9e4e16166bfe72ec",
-"updatedAt": "2026-12-28T20:41:11.087Z",
+"contentHash": "d6a467a35cb36010",
+"updatedAt": "2026-12-28T21:25:22.424Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T20:41:11.087Z"
+"generatedAt": "2026-12-28T21:25:22.424Z"
 }

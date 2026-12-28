@@ -1016,8 +1016,8 @@
 | 180 | [Narek Hakobyan](https://github.com/NarHakobyan) <sub>&#64;NarHakobyan</sub> | **350** | 312 | 17 | 8 | 10 |
 | 181 | [Sergei Karasev](https://github.com/ahiipsa) <sub>&#64;ahiipsa</sub> | **350** | 227 | 1 | 0 | 119 |
 | 182 | [Grigor Tonikyan](https://github.com/GrigorTonikyan) <sub>&#64;GrigorTonikyan</sub> | **346** | 326 | 4 | 0 | 6 |
-| 183 | [David Malkhassyan](https://github.com/DavidMalkhasyan) <sub>&#64;DavidMalkhasyan</sub> | **340** | 268 | 60 | 2 | 0 |
-| 184 | [Arman Abrahamyan](https://github.com/armcyb) <sub>&#64;armcyb</sub> | **337** | 313 | 15 | 0 | 0 |
+| 183 | [Arman Abrahamyan](https://github.com/armcyb) <sub>&#64;armcyb</sub> | **344** | 318 | 17 | 0 | 0 |
+| 184 | [David Malkhassyan](https://github.com/DavidMalkhasyan) <sub>&#64;DavidMalkhasyan</sub> | **340** | 268 | 60 | 2 | 0 |
 | 185 | [Levi](https://github.com/darthLeviN) <sub>&#64;darthLeviN</sub> | **335** | 303 | 22 | 0 | 2 |
 | 186 | [Vlad Serebrennikov](https://github.com/Endilll) <sub>&#64;Endilll</sub> | **335** | 113 | 38 | 140 | 41 |
 | 187 | [Tigran Yavroyan](https://github.com/TigranYavroyan) <sub>&#64;TigranYavroyan</sub> | **334** | 327 | 3 | 0 | 0 |

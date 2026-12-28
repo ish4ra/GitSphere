@@ -217,7 +217,7 @@
   {"rank":208,"id":"MDQ6VXNlcjYyMjM5NTY=","login":"daudmabena","name":"Daud Abas","url":"https://github.com/daudmabena","avatarUrl":"https://avatars.githubusercontent.com/u/6223956?s=80&v=4","followers":38,"publicRepos":346,"location":"Dar es salaam, Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":209,"id":"MDQ6VXNlcjI4Nzg3NTU0","login":"GwamakaCharles","name":"Gwamaka","url":"https://github.com/GwamakaCharles","avatarUrl":"https://avatars.githubusercontent.com/u/28787554?s=80&v=4","followers":38,"publicRepos":253,"location":"Tanzania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":210,"id":"MDQ6VXNlcjczNTI2NTE5","login":"pbijampola","name":"PATRICK BIJAMPOLA","url":"https://github.com/pbijampola","avatarUrl":"https://avatars.githubusercontent.com/u/73526519?s=80&v=4","followers":38,"publicRepos":117,"location":"Dar es Salaam, Dar es Salaam","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-23"},
-  {"rank":211,"id":"MDQ6VXNlcjQxMjE0MjQ5","login":"racka98","name":"rackadev","url":"https://github.com/racka98","avatarUrl":"https://avatars.githubusercontent.com/u/41214249?s=80&v=4","followers":38,"publicRepos":61,"location":"Dar Es Salaam","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-27"},
+  {"rank":211,"id":"MDQ6VXNlcjQxMjE0MjQ5","login":"racka98","name":"rackadev","url":"https://github.com/racka98","avatarUrl":"https://avatars.githubusercontent.com/u/41214249?s=80&v=4","followers":38,"publicRepos":61,"location":"Dar Es Salaam","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
   {"rank":212,"id":"MDQ6VXNlcjkwODI5MzU5","login":"Ramadhanmkoma","name":"Ramadhan Mohammed Mkoma","url":"https://github.com/Ramadhanmkoma","avatarUrl":"https://avatars.githubusercontent.com/u/90829359?s=80&v=4","followers":38,"publicRepos":34,"location":"Tanzania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":213,"id":"U_kgDOBfjIdA","login":"JacksonKitundu","name":"Jackson Kitundu","url":"https://github.com/JacksonKitundu","avatarUrl":"https://avatars.githubusercontent.com/u/100190324?s=80&v=4","followers":38,"publicRepos":11,"location":"Dar es Salaam, Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":214,"id":"U_kgDOB3c5BQ","login":"Butawantemi","name":"Japhet Paul","url":"https://github.com/Butawantemi","avatarUrl":"https://avatars.githubusercontent.com/u/125253893?s=80&v=4","followers":38,"publicRepos":8,"location":"Arusha-Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjUwNDM0NTM4","login":"vesmalek","name":"Ismail Malik","url":"https://github.com/vesmalek","avatarUrl":"https://avatars.githubusercontent.com/u/50434538?s=80&v=4","followers":7,"publicRepos":48,"location":"Dar es Salaam, Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"MDQ6VXNlcjgzMzY0NA==","login":"realneo","name":"Nadhir Mubarak Bahayan","url":"https://github.com/realneo","avatarUrl":"https://avatars.githubusercontent.com/u/833644?s=80&v=4","followers":7,"publicRepos":47,"location":"Dar es salaam","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "9d95114af241395b",
-"updatedAt": "2026-12-28T20:41:11.087Z",
+"contentHash": "e95c7259a132b2e9",
+"updatedAt": "2026-12-28T21:25:22.424Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T20:41:11.087Z"
+"generatedAt": "2026-12-28T21:25:22.424Z"
 }

@@ -1025,7 +1025,7 @@
 | 383 | [Franck MIGONE](https://github.com/fmigone) <sub>&#64;fmigone</sub> | **4** | 242 | <sub>Abidjan</sub> |
 | 384 | [Fatayo Opeyemi Sodiki Aderemi](https://github.com/Opeyemi19) <sub>&#64;Opeyemi19</sub> | **4** | 80 | <sub>Abidjan</sub> |
 | 385 | [Alexandre Kanga](https://github.com/alexkanga) <sub>&#64;alexkanga</sub> | **4** | 78 | <sub>Ivory Coast</sub> |
-| 386 | [Student](https://github.com/DanielShofela) <sub>&#64;DanielShofela</sub> | **4** | 68 | <sub>abidjan, Côte d&#39;Ivoire</sub> |
+| 386 | [Student](https://github.com/DanielShofela) <sub>&#64;DanielShofela</sub> | **4** | 69 | <sub>abidjan, Côte d&#39;Ivoire</sub> |
 | 387 | [Doumbia vamoussa](https://github.com/devvamoussa) <sub>&#64;devvamoussa</sub> | **4** | 60 | <sub>Abidjan</sub> |
 | 388 | [KODJO TAMEGNON ELISEE HENOC](https://github.com/henoceli3) <sub>&#64;henoceli3</sub> | **4** | 59 | <sub>Cote d&#39;ivoire Abidjan</sub> |
 | 389 | [Hubert Tecleky](https://github.com/ShiroTeky) <sub>&#64;ShiroTeky</sub> | **4** | 58 | <sub>Ivory Coast</sub> |

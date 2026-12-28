@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ivpusic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpusic/react-native-image-crop-picker"><b>ivpusic/react-native-image-crop-picker</b></a><br><sub>iOS/Android image picker with support for camera, video, configurable compression, multiple images and cropping</sub></td>
-<td align="right"><b>6,343</b></td>
+<td align="right"><b>6,344</b></td>
 <td align="right">1,607</td>
 <td>Objective-C</td>
 </tr>
@@ -256,8 +256,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/aerkalov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aerkalov/ebooklib"><b>aerkalov/ebooklib</b></a><br><sub>A versatile Python library for EPUB2/EPUB3 manipulation and processing.</sub></td>
-<td align="right"><b>1,828</b></td>
-<td align="right">290</td>
+<td align="right"><b>1,831</b></td>
+<td align="right">291</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -500,23 +500,23 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/karlomikus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlomikus/bar-assistant"><b>karlomikus/bar-assistant</b></a><br><sub>Bar assistant is a all-in-one solution for managing your home bar</sub></td>
+<td align="right"><b>1,135</b></td>
+<td align="right">61</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/judge0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judge0/ide"><b>judge0/ide</b></a><br><sub>✨ Simple, free and open-source online code editor.</sub></td>
 <td align="right"><b>1,133</b></td>
 <td align="right">410</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/teamtnt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teamtnt/laravel-scout-tntsearch-driver"><b>teamtnt/laravel-scout-tntsearch-driver</b></a><br><sub>Driver for Laravel Scout search package based on https://github.com/teamtnt/tntsearch</sub></td>
 <td align="right"><b>1,133</b></td>
 <td align="right">143</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/karlomikus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlomikus/bar-assistant"><b>karlomikus/bar-assistant</b></a><br><sub>Bar assistant is a all-in-one solution for managing your home bar</sub></td>
-<td align="right"><b>1,133</b></td>
-<td align="right">60</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/dkorunic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkorunic/betteralign"><b>dkorunic/betteralign</b></a><br><sub>Detect and fix suboptimal struct field layout in Go: reduces padding and GC pointer bytes, rewrites files while preserv…</sub></td>
 <td align="right"><b>1,089</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -760,7 +760,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 775 stars; 150 attributed candidates are tracked.
-- 116 multi-repository owners are queued for expansion.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 36 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

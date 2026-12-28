@@ -305,21 +305,21 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/jbkunst"><img src="https://avatars.githubusercontent.com/u/56481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbkunst"><b>Joshua Kunst</b></a><br><sub>&#64;jbkunst · 519 followers</sub></td>
+<td align="right"><b>3,038</b></td>
+<td align="right">2,855</td>
+<td align="right">139</td>
+<td align="right">0</td>
+<td align="right">29</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/cotocisternas"><img src="https://avatars.githubusercontent.com/u/464819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cotocisternas"><b>Coto Cisternas</b></a><br><sub>&#64;cotocisternas · 21 followers</sub></td>
 <td align="right"><b>2,985</b></td>
 <td align="right">2,377</td>
 <td align="right">276</td>
 <td align="right">1</td>
 <td align="right">321</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/jbkunst"><img src="https://avatars.githubusercontent.com/u/56481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbkunst"><b>Joshua Kunst</b></a><br><sub>&#64;jbkunst · 519 followers</sub></td>
-<td align="right"><b>2,978</b></td>
-<td align="right">2,795</td>
-<td align="right">139</td>
-<td align="right">0</td>
-<td align="right">29</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -1912,7 +1912,7 @@
 | 6 | [Manuel Alejandro de Brito Fontes](https://github.com/aledbf) <sub>&#64;aledbf</sub> | **614** | #9 |
 | 7 | [Evgenii Perminov](https://github.com/HugeLetters) <sub>&#64;HugeLetters</sub> | **572** | #41 |
 | 8 | [Felipe Aros](https://github.com/felipearosr) <sub>&#64;felipearosr</sub> | **567** | #19 |
-| 9 | [Coto Cisternas](https://github.com/cotocisternas) <sub>&#64;cotocisternas</sub> | **321** | #32 |
+| 9 | [Coto Cisternas](https://github.com/cotocisternas) <sub>&#64;cotocisternas</sub> | **321** | #33 |
 | 10 | [Joaquin Cuevas M.](https://github.com/Joaquincuevas) <sub>&#64;Joaquincuevas</sub> | **300** | #50 |
 
 </details>

@@ -854,6 +854,15 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/vasyapym"><img src="https://avatars.githubusercontent.com/u/76589061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasyapym"><b>Vasily Argounov</b></a><br><sub>&#64;vasyapym · 148 followers</sub></td>
+<td align="right"><b>771</b></td>
+<td align="right">722</td>
+<td align="right">28</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/0xAX"><img src="https://avatars.githubusercontent.com/u/2699235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xAX"><b>Alex Kuleshov</b></a><br><sub>&#64;0xAX · 3,817 followers</sub></td>
 <td align="right"><b>752</b></td>
 <td align="right">560</td>
@@ -862,7 +871,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Yeleup"><img src="https://avatars.githubusercontent.com/u/10289602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yeleup"><b>Yeleup Magzhan</b></a><br><sub>&#64;Yeleup · 11 followers</sub></td>
 <td align="right"><b>743</b></td>
 <td align="right">541</td>
@@ -871,7 +880,7 @@
 <td align="right">98</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/4ry1337"><img src="https://avatars.githubusercontent.com/u/52571621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4ry1337"><b>Rakhat Yskak</b></a><br><sub>&#64;4ry1337 · 14 followers</sub></td>
 <td align="right"><b>741</b></td>
 <td align="right">732</td>
@@ -880,7 +889,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/InfectedDuck"><img src="https://avatars.githubusercontent.com/u/167887395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InfectedDuck"><b>Toktar Kametay</b></a><br><sub>&#64;InfectedDuck · 7 followers</sub></td>
 <td align="right"><b>734</b></td>
 <td align="right">713</td>
@@ -889,7 +898,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/d1maash"><img src="https://avatars.githubusercontent.com/u/95427380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d1maash"><b>Dinmukhanbet (Dimash) Aizharykov</b></a><br><sub>&#64;d1maash · 13 followers</sub></td>
 <td align="right"><b>732</b></td>
 <td align="right">615</td>
@@ -898,7 +907,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/HmnDev-Tech"><img src="https://avatars.githubusercontent.com/u/256042304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HmnDev-Tech"><b>hamondev</b></a><br><sub>&#64;HmnDev-Tech · 161 followers</sub></td>
 <td align="right"><b>707</b></td>
 <td align="right">583</td>
@@ -907,22 +916,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/unsaiddream"><img src="https://avatars.githubusercontent.com/u/65087815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unsaiddream"><b>Sanzhar Karaulov</b></a><br><sub>&#64;unsaiddream · 1 followers</sub></td>
 <td align="right"><b>700</b></td>
 <td align="right">563</td>
 <td align="right">105</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/colorfulfool"><img src="https://avatars.githubusercontent.com/u/1292290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colorfulfool"><b>Anton</b></a><br><sub>&#64;colorfulfool · 8 followers</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">660</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">9</td>
 </tr>
 </tbody>
 </table>
@@ -934,12 +934,12 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Sanzhar Kuandyk](https://github.com/SanzharKuandyk) <sub>&#64;SanzharKuandyk</sub> | **690** | 640 | 11 | 3 | 6 |
-| 102 | [Yeraly Abutalifuly](https://github.com/overloooooord) <sub>&#64;overloooooord</sub> | **686** | 637 | 4 | 0 | 8 |
-| 103 | [Tom OC](https://github.com/Tom-Opencart) <sub>&#64;Tom-Opencart</sub> | **668** | 630 | 8 | 0 | 2 |
-| 104 | [geragk](https://github.com/ggkguelensan) <sub>&#64;ggkguelensan</sub> | **665** | 538 | 62 | 0 | 23 |
-| 105 | [Eric Joldasov](https://github.com/BratishkaErik) <sub>&#64;BratishkaErik</sub> | **650** | 575 | 48 | 6 | 4 |
-| 106 | [Vasily Argounov](https://github.com/vasyapym) <sub>&#64;vasyapym</sub> | **642** | 600 | 27 | 0 | 1 |
+| 101 | [Anton](https://github.com/colorfulfool) <sub>&#64;colorfulfool</sub> | **696** | 660 | 6 | 0 | 9 |
+| 102 | [Sanzhar Kuandyk](https://github.com/SanzharKuandyk) <sub>&#64;SanzharKuandyk</sub> | **690** | 640 | 11 | 3 | 6 |
+| 103 | [Yeraly Abutalifuly](https://github.com/overloooooord) <sub>&#64;overloooooord</sub> | **686** | 637 | 4 | 0 | 8 |
+| 104 | [Tom OC](https://github.com/Tom-Opencart) <sub>&#64;Tom-Opencart</sub> | **668** | 630 | 8 | 0 | 2 |
+| 105 | [geragk](https://github.com/ggkguelensan) <sub>&#64;ggkguelensan</sub> | **665** | 538 | 62 | 0 | 23 |
+| 106 | [Eric Joldasov](https://github.com/BratishkaErik) <sub>&#64;BratishkaErik</sub> | **650** | 575 | 48 | 6 | 4 |
 | 107 | [Alikhan Bissakov 🇰🇿](https://github.com/bissakov) <sub>&#64;bissakov</sub> | **640** | 407 | 203 | 0 | 24 |
 | 108 | [Alexanderius](https://github.com/i4004) <sub>&#64;i4004</sub> | **637** | 613 | 3 | 6 | 10 |
 | 109 | [Sevastyan](https://github.com/jeezdredd) <sub>&#64;jeezdredd</sub> | **635** | 599 | 26 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,300 of 2,500 discovered developers (1,200 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 8 of 144 in round 2.
+- **Location discovery:** term 9 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

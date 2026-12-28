@@ -89,6 +89,15 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/l1x"><img src="https://avatars.githubusercontent.com/u/20079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l1x"><b>Istvan</b></a><br><sub>&#64;l1x · 143 followers</sub></td>
+<td align="right"><b>5,550</b></td>
+<td align="right">4,509</td>
+<td align="right">487</td>
+<td align="right">3</td>
+<td align="right">541</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/joeinnes"><img src="https://avatars.githubusercontent.com/u/4704069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joeinnes"><b>Joe Innes</b></a><br><sub>&#64;joeinnes · 14 followers</sub></td>
 <td align="right"><b>5,426</b></td>
 <td align="right">4,323</td>
@@ -97,7 +106,7 @@
 <td align="right">79</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/ZoliQua"><img src="https://avatars.githubusercontent.com/u/456454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZoliQua"><b>Zoltan Dul, PhD</b></a><br><sub>&#64;ZoliQua · 33 followers</sub></td>
 <td align="right"><b>5,389</b></td>
 <td align="right">4,029</td>
@@ -106,22 +115,13 @@
 <td align="right">529</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/sarahelsaig"><img src="https://avatars.githubusercontent.com/u/4007293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarahelsaig"><b>Sára El-Saig</b></a><br><sub>&#64;sarahelsaig · 8 followers</sub></td>
 <td align="right"><b>5,354</b></td>
 <td align="right">4,858</td>
 <td align="right">345</td>
 <td align="right">116</td>
 <td align="right">27</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/l1x"><img src="https://avatars.githubusercontent.com/u/20079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l1x"><b>Istvan</b></a><br><sub>&#64;l1x · 143 followers</sub></td>
-<td align="right"><b>4,856</b></td>
-<td align="right">4,038</td>
-<td align="right">329</td>
-<td align="right">3</td>
-<td align="right">474</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -800,21 +800,21 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/isoos"><img src="https://avatars.githubusercontent.com/u/4778111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isoos"><b>István Soós</b></a><br><sub>&#64;isoos · 182 followers</sub></td>
+<td align="right"><b>1,202</b></td>
+<td align="right">480</td>
+<td align="right">436</td>
+<td align="right">275</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/szabosteve"><img src="https://avatars.githubusercontent.com/u/22324794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szabosteve"><b>István Zoltán Szabó</b></a><br><sub>&#64;szabosteve · 20 followers</sub></td>
 <td align="right"><b>1,195</b></td>
 <td align="right">711</td>
 <td align="right">222</td>
 <td align="right">234</td>
 <td align="right">27</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/isoos"><img src="https://avatars.githubusercontent.com/u/4778111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isoos"><b>István Soós</b></a><br><sub>&#64;isoos · 182 followers</sub></td>
-<td align="right"><b>1,176</b></td>
-<td align="right">471</td>
-<td align="right">430</td>
-<td align="right">264</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -1131,12 +1131,12 @@
 | 287 | [Peter Czibik](https://github.com/peteyycz) <sub>&#64;peteyycz</sub> | **329** | 313 | 4 | 0 | 0 |
 | 288 | [Norbert Szikora](https://github.com/SziNo) <sub>&#64;SziNo</sub> | **329** | 264 | 45 | 0 | 0 |
 | 289 | [PÁLI Gábor János](https://github.com/pgj) <sub>&#64;pgj</sub> | **327** | 146 | 104 | 73 | 0 |
-| 290 | [Mei Romney](https://github.com/MeiRomney) <sub>&#64;MeiRomney</sub> | **322** | 310 | 2 | 0 | 0 |
-| 291 | [Nagi Nagiyev](https://github.com/naginagiyev) <sub>&#64;naginagiyev</sub> | **320** | 301 | 4 | 0 | 1 |
-| 292 | [József Vesza](https://github.com/jozsef-vesza) <sub>&#64;jozsef-vesza</sub> | **319** | 95 | 101 | 123 | 0 |
-| 293 | [Marton Tasnadi](https://github.com/kistasi) <sub>&#64;kistasi</sub> | **318** | 296 | 3 | 0 | 7 |
-| 294 | [Laszlo Szathmary](https://github.com/jabbalaci) <sub>&#64;jabbalaci</sub> | **316** | 265 | 15 | 0 | 27 |
-| 295 | [Kendi J](https://github.com/KendiJ) <sub>&#64;KendiJ</sub> | **313** | 190 | 70 | 9 | 35 |
+| 290 | [Kendi J](https://github.com/KendiJ) <sub>&#64;KendiJ</sub> | **324** | 198 | 73 | 9 | 35 |
+| 291 | [Mei Romney](https://github.com/MeiRomney) <sub>&#64;MeiRomney</sub> | **322** | 310 | 2 | 0 | 0 |
+| 292 | [Nagi Nagiyev](https://github.com/naginagiyev) <sub>&#64;naginagiyev</sub> | **320** | 301 | 4 | 0 | 1 |
+| 293 | [József Vesza](https://github.com/jozsef-vesza) <sub>&#64;jozsef-vesza</sub> | **319** | 95 | 101 | 123 | 0 |
+| 294 | [Marton Tasnadi](https://github.com/kistasi) <sub>&#64;kistasi</sub> | **318** | 296 | 3 | 0 | 7 |
+| 295 | [Laszlo Szathmary](https://github.com/jabbalaci) <sub>&#64;jabbalaci</sub> | **316** | 265 | 15 | 0 | 27 |
 | 296 | [SlejmUr](https://github.com/SlejmUr) <sub>&#64;SlejmUr</sub> | **311** | 275 | 17 | 12 | 2 |
 | 297 | [Roland Füst](https://github.com/fustroli) <sub>&#64;fustroli</sub> | **309** | 98 | 104 | 0 | 104 |
 | 298 | [Bobur Yusupov](https://github.com/bobur-yusupov) <sub>&#64;bobur-yusupov</sub> | **307** | 247 | 15 | 0 | 37 |
@@ -1309,27 +1309,27 @@
 | 465 | [Gabor Daniel Nagy](https://github.com/ngdgabi) <sub>&#64;ngdgabi</sub> | **157** | 84 | 6 | 0 | 1 |
 | 466 | [Milán](https://github.com/drazoxXD) <sub>&#64;drazoxXD</sub> | **156** | 150 | 0 | 0 | 0 |
 | 467 | [mantis](https://github.com/morauszkia) <sub>&#64;morauszkia</sub> | **156** | 148 | 1 | 0 | 0 |
-| 468 | [mastership980](https://github.com/mastership980) <sub>&#64;mastership980</sub> | **155** | 54 | 0 | 0 | 0 |
-| 469 | [Lehoczky Zoltán](https://github.com/Lehoczky) <sub>&#64;Lehoczky</sub> | **153** | 142 | 6 | 3 | 1 |
-| 470 | [Zsuró Tibor](https://github.com/Dgzt) <sub>&#64;Dgzt</sub> | **152** | 129 | 13 | 0 | 2 |
-| 471 | [smileyhead](https://github.com/smileyhead) <sub>&#64;smileyhead</sub> | **151** | 96 | 14 | 1 | 27 |
-| 472 | [Márton Bán](https://github.com/martonban) <sub>&#64;martonban</sub> | **150** | 139 | 0 | 0 | 6 |
-| 473 | [Micó Papp](https://github.com/pmamico) <sub>&#64;pmamico</sub> | **150** | 133 | 1 | 0 | 1 |
-| 474 | [Lóránt Pintér](https://github.com/lptr) <sub>&#64;lptr</sub> | **150** | 96 | 23 | 2 | 25 |
-| 475 | [Máté Kovács-Nagy](https://github.com/knagymate) <sub>&#64;knagymate</sub> | **150** | 88 | 0 | 0 | 2 |
-| 476 | [Márton Torner](https://github.com/martontorner) <sub>&#64;martontorner</sub> | **149** | 140 | 0 | 7 | 0 |
-| 477 | [György Balássy](https://github.com/balassy) <sub>&#64;balassy</sub> | **149** | 137 | 2 | 0 | 7 |
-| 478 | [Peter Gombos](https://github.com/petergombos) <sub>&#64;petergombos</sub> | **148** | 142 | 3 | 0 | 1 |
-| 479 | [Mohammad Shoeb](https://github.com/shoebUnideb) <sub>&#64;shoebUnideb</sub> | **148** | 132 | 1 | 0 | 0 |
-| 480 | [Fábián Gábor](https://github.com/FabianGabor) <sub>&#64;FabianGabor</sub> | **148** | 106 | 27 | 0 | 12 |
-| 481 | [Sonkoly Bence](https://github.com/shie1) <sub>&#64;shie1</sub> | **146** | 138 | 2 | 1 | 0 |
-| 482 | [SunStorm](https://github.com/MrExplode) <sub>&#64;MrExplode</sub> | **145** | 144 | 0 | 0 | 0 |
-| 483 | [Mate Valko](https://github.com/vmatt) <sub>&#64;vmatt</sub> | **145** | 68 | 63 | 1 | 5 |
-| 484 | [Horváth Máté](https://github.com/mahte007) <sub>&#64;mahte007</sub> | **144** | 119 | 20 | 0 | 0 |
-| 485 | [Peter Karakas](https://github.com/peti2001) <sub>&#64;peti2001</sub> | **144** | 2 | 0 | 0 | 140 |
-| 486 | [Geri Máté](https://github.com/gerimate) <sub>&#64;gerimate</sub> | **141** | 119 | 12 | 1 | 0 |
-| 487 | [Adam Nagy](https://github.com/adamnnagy) <sub>&#64;adamnnagy</sub> | **140** | 140 | 0 | 0 | 0 |
-| 488 | [Janos Erdos](https://github.com/erdos) <sub>&#64;erdos</sub> | **140** | 128 | 8 | 0 | 0 |
+| 468 | [Janos Erdos](https://github.com/erdos) <sub>&#64;erdos</sub> | **155** | 142 | 8 | 0 | 0 |
+| 469 | [mastership980](https://github.com/mastership980) <sub>&#64;mastership980</sub> | **155** | 54 | 0 | 0 | 0 |
+| 470 | [Lehoczky Zoltán](https://github.com/Lehoczky) <sub>&#64;Lehoczky</sub> | **153** | 142 | 6 | 3 | 1 |
+| 471 | [Zsuró Tibor](https://github.com/Dgzt) <sub>&#64;Dgzt</sub> | **152** | 129 | 13 | 0 | 2 |
+| 472 | [smileyhead](https://github.com/smileyhead) <sub>&#64;smileyhead</sub> | **151** | 96 | 14 | 1 | 27 |
+| 473 | [Márton Bán](https://github.com/martonban) <sub>&#64;martonban</sub> | **150** | 139 | 0 | 0 | 6 |
+| 474 | [Micó Papp](https://github.com/pmamico) <sub>&#64;pmamico</sub> | **150** | 133 | 1 | 0 | 1 |
+| 475 | [Lóránt Pintér](https://github.com/lptr) <sub>&#64;lptr</sub> | **150** | 96 | 23 | 2 | 25 |
+| 476 | [Máté Kovács-Nagy](https://github.com/knagymate) <sub>&#64;knagymate</sub> | **150** | 88 | 0 | 0 | 2 |
+| 477 | [Márton Torner](https://github.com/martontorner) <sub>&#64;martontorner</sub> | **149** | 140 | 0 | 7 | 0 |
+| 478 | [György Balássy](https://github.com/balassy) <sub>&#64;balassy</sub> | **149** | 137 | 2 | 0 | 7 |
+| 479 | [Peter Gombos](https://github.com/petergombos) <sub>&#64;petergombos</sub> | **148** | 142 | 3 | 0 | 1 |
+| 480 | [Mohammad Shoeb](https://github.com/shoebUnideb) <sub>&#64;shoebUnideb</sub> | **148** | 132 | 1 | 0 | 0 |
+| 481 | [Fábián Gábor](https://github.com/FabianGabor) <sub>&#64;FabianGabor</sub> | **148** | 106 | 27 | 0 | 12 |
+| 482 | [Sonkoly Bence](https://github.com/shie1) <sub>&#64;shie1</sub> | **146** | 138 | 2 | 1 | 0 |
+| 483 | [SunStorm](https://github.com/MrExplode) <sub>&#64;MrExplode</sub> | **145** | 144 | 0 | 0 | 0 |
+| 484 | [Mate Valko](https://github.com/vmatt) <sub>&#64;vmatt</sub> | **145** | 68 | 63 | 1 | 5 |
+| 485 | [Horváth Máté](https://github.com/mahte007) <sub>&#64;mahte007</sub> | **144** | 119 | 20 | 0 | 0 |
+| 486 | [Peter Karakas](https://github.com/peti2001) <sub>&#64;peti2001</sub> | **144** | 2 | 0 | 0 | 140 |
+| 487 | [Geri Máté](https://github.com/gerimate) <sub>&#64;gerimate</sub> | **141** | 119 | 12 | 1 | 0 |
+| 488 | [Adam Nagy](https://github.com/adamnnagy) <sub>&#64;adamnnagy</sub> | **140** | 140 | 0 | 0 | 0 |
 | 489 | [Alireza Falah](https://github.com/alirezafalah) <sub>&#64;alirezafalah</sub> | **140** | 125 | 0 | 0 | 1 |
 | 490 | [Zsolt Takács](https://github.com/tzs007) <sub>&#64;tzs007</sub> | **139** | 135 | 1 | 0 | 0 |
 | 491 | [Marcell Pünkösd](https://github.com/marcsello) <sub>&#64;marcsello</sub> | **138** | 112 | 5 | 7 | 11 |
@@ -1520,32 +1520,32 @@
 | 668 | [Peter Till](https://github.com/petertill) <sub>&#64;petertill</sub> | **62** | 59 | 0 | 0 | 2 |
 | 669 | [Reun](https://github.com/Reun85) <sub>&#64;Reun85</sub> | **62** | 51 | 0 | 0 | 0 |
 | 670 | [Attila Szucs](https://github.com/medvekoma) <sub>&#64;medvekoma</sub> | **62** | 42 | 12 | 0 | 1 |
-| 671 | [ImreSamu](https://github.com/ImreSamu) <sub>&#64;ImreSamu</sub> | **62** | 28 | 18 | 6 | 6 |
-| 672 | [Benedek Dévényi](https://github.com/rdbende) <sub>&#64;rdbende</sub> | **61** | 51 | 9 | 0 | 0 |
-| 673 | [András Veres-Szentkirályi](https://github.com/dnet) <sub>&#64;dnet</sub> | **61** | 42 | 8 | 0 | 3 |
-| 674 | [Arpad Berta](https://github.com/arppy) <sub>&#64;arppy</sub> | **60** | 58 | 0 | 0 | 0 |
-| 675 | [Zoltan Balogh](https://github.com/zbalogh) <sub>&#64;zbalogh</sub> | **60** | 57 | 0 | 0 | 0 |
-| 676 | [David Breuer](https://github.com/dbreuer) <sub>&#64;dbreuer</sub> | **60** | 57 | 2 | 0 | 0 |
-| 677 | [Daniel Bencz](https://github.com/DaniBencz) <sub>&#64;DaniBencz</sub> | **59** | 51 | 1 | 0 | 0 |
-| 678 | [Georgiy Iakunenko](https://github.com/GeorgiyIakunenko) <sub>&#64;GeorgiyIakunenko</sub> | **59** | 40 | 9 | 5 | 0 |
-| 679 | [Andras Schaffer](https://github.com/EosBandi) <sub>&#64;EosBandi</sub> | **59** | 38 | 10 | 1 | 0 |
-| 680 | [Levente Botos](https://github.com/LeventeBotos) <sub>&#64;LeventeBotos</sub> | **59** | 29 | 17 | 0 | 2 |
-| 681 | [Zsolt Cserna](https://github.com/csernazs) <sub>&#64;csernazs</sub> | **59** | 27 | 22 | 5 | 3 |
-| 682 | [Zoltán Farkas](https://github.com/fzoli) <sub>&#64;fzoli</sub> | **58** | 56 | 0 | 0 | 0 |
-| 683 | [Tamás Halasi](https://github.com/tamashalasi) <sub>&#64;tamashalasi</sub> | **58** | 52 | 0 | 0 | 1 |
-| 684 | [Balázs Eszes](https://github.com/c4deszes) <sub>&#64;c4deszes</sub> | **57** | 44 | 11 | 0 | 0 |
-| 685 | [Szabó-Király Farkas Tamás](https://github.com/SzFarkas32) <sub>&#64;SzFarkas32</sub> | **57** | 38 | 2 | 0 | 0 |
-| 686 | [Fazekas Bálint](https://github.com/Fazekas-Balint) <sub>&#64;Fazekas-Balint</sub> | **57** | 31 | 3 | 0 | 0 |
-| 687 | [Zih Csongor](https://github.com/daem-on) <sub>&#64;daem-on</sub> | **56** | 52 | 0 | 0 | 0 |
-| 688 | [M.K. Abdullahi](https://github.com/mkabdullahi) <sub>&#64;mkabdullahi</sub> | **56** | 42 | 8 | 0 | 0 |
-| 689 | [Abdul Wahab](https://github.com/Wahab901278) <sub>&#64;Wahab901278</sub> | **56** | 41 | 2 | 0 | 0 |
-| 690 | [Geri](https://github.com/NotGeri) <sub>&#64;NotGeri</sub> | **56** | 39 | 14 | 0 | 0 |
-| 691 | [verebelyicsaba](https://github.com/rannien) <sub>&#64;rannien</sub> | **56** | 29 | 22 | 0 | 0 |
-| 692 | [Viktor Nagy](https://github.com/nagyv) <sub>&#64;nagyv</sub> | **56** | 19 | 10 | 1 | 12 |
-| 693 | [Pintér Pál](https://github.com/palpinter) <sub>&#64;palpinter</sub> | **55** | 49 | 0 | 0 | 0 |
-| 694 | [Bálint Stiegelmayer](https://github.com/stigibalint) <sub>&#64;stigibalint</sub> | **55** | 48 | 0 | 0 | 0 |
-| 695 | [Robert Fiko](https://github.com/robertfiko) <sub>&#64;robertfiko</sub> | **55** | 45 | 8 | 0 | 0 |
-| 696 | [Richárd Mészáros](https://github.com/66Gramms) <sub>&#64;66Gramms</sub> | **55** | 44 | 1 | 0 | 5 |
+| 671 | [Benedek Dévényi](https://github.com/rdbende) <sub>&#64;rdbende</sub> | **61** | 51 | 9 | 0 | 0 |
+| 672 | [András Veres-Szentkirályi](https://github.com/dnet) <sub>&#64;dnet</sub> | **61** | 42 | 8 | 0 | 3 |
+| 673 | [Arpad Berta](https://github.com/arppy) <sub>&#64;arppy</sub> | **60** | 58 | 0 | 0 | 0 |
+| 674 | [Zoltan Balogh](https://github.com/zbalogh) <sub>&#64;zbalogh</sub> | **60** | 57 | 0 | 0 | 0 |
+| 675 | [David Breuer](https://github.com/dbreuer) <sub>&#64;dbreuer</sub> | **60** | 57 | 2 | 0 | 0 |
+| 676 | [Daniel Bencz](https://github.com/DaniBencz) <sub>&#64;DaniBencz</sub> | **59** | 51 | 1 | 0 | 0 |
+| 677 | [Georgiy Iakunenko](https://github.com/GeorgiyIakunenko) <sub>&#64;GeorgiyIakunenko</sub> | **59** | 40 | 9 | 5 | 0 |
+| 678 | [Andras Schaffer](https://github.com/EosBandi) <sub>&#64;EosBandi</sub> | **59** | 38 | 10 | 1 | 0 |
+| 679 | [Levente Botos](https://github.com/LeventeBotos) <sub>&#64;LeventeBotos</sub> | **59** | 29 | 17 | 0 | 2 |
+| 680 | [Zsolt Cserna](https://github.com/csernazs) <sub>&#64;csernazs</sub> | **59** | 27 | 22 | 5 | 3 |
+| 681 | [Zoltán Farkas](https://github.com/fzoli) <sub>&#64;fzoli</sub> | **58** | 56 | 0 | 0 | 0 |
+| 682 | [Tamás Halasi](https://github.com/tamashalasi) <sub>&#64;tamashalasi</sub> | **58** | 52 | 0 | 0 | 1 |
+| 683 | [Balázs Eszes](https://github.com/c4deszes) <sub>&#64;c4deszes</sub> | **57** | 44 | 11 | 0 | 0 |
+| 684 | [Szabó-Király Farkas Tamás](https://github.com/SzFarkas32) <sub>&#64;SzFarkas32</sub> | **57** | 38 | 2 | 0 | 0 |
+| 685 | [Fazekas Bálint](https://github.com/Fazekas-Balint) <sub>&#64;Fazekas-Balint</sub> | **57** | 31 | 3 | 0 | 0 |
+| 686 | [Zih Csongor](https://github.com/daem-on) <sub>&#64;daem-on</sub> | **56** | 52 | 0 | 0 | 0 |
+| 687 | [M.K. Abdullahi](https://github.com/mkabdullahi) <sub>&#64;mkabdullahi</sub> | **56** | 42 | 8 | 0 | 0 |
+| 688 | [Abdul Wahab](https://github.com/Wahab901278) <sub>&#64;Wahab901278</sub> | **56** | 41 | 2 | 0 | 0 |
+| 689 | [Geri](https://github.com/NotGeri) <sub>&#64;NotGeri</sub> | **56** | 39 | 14 | 0 | 0 |
+| 690 | [verebelyicsaba](https://github.com/rannien) <sub>&#64;rannien</sub> | **56** | 29 | 22 | 0 | 0 |
+| 691 | [Viktor Nagy](https://github.com/nagyv) <sub>&#64;nagyv</sub> | **56** | 19 | 10 | 1 | 12 |
+| 692 | [Pintér Pál](https://github.com/palpinter) <sub>&#64;palpinter</sub> | **55** | 49 | 0 | 0 | 0 |
+| 693 | [Bálint Stiegelmayer](https://github.com/stigibalint) <sub>&#64;stigibalint</sub> | **55** | 48 | 0 | 0 | 0 |
+| 694 | [Robert Fiko](https://github.com/robertfiko) <sub>&#64;robertfiko</sub> | **55** | 45 | 8 | 0 | 0 |
+| 695 | [Richárd Mészáros](https://github.com/66Gramms) <sub>&#64;66Gramms</sub> | **55** | 44 | 1 | 0 | 5 |
+| 696 | [ImreSamu](https://github.com/ImreSamu) <sub>&#64;ImreSamu</sub> | **55** | 22 | 18 | 6 | 5 |
 | 697 | [Janos Hardi](https://github.com/yaanno) <sub>&#64;yaanno</sub> | **54** | 48 | 4 | 0 | 0 |
 | 698 | [Kiss Áron](https://github.com/aron123) <sub>&#64;aron123</sub> | **54** | 48 | 0 | 0 | 3 |
 | 699 | [Tamas Csizmadia](https://github.com/tcsizmadia) <sub>&#64;tcsizmadia</sub> | **54** | 47 | 2 | 0 | 1 |
@@ -1877,7 +1877,7 @@
 | 7 | [Sancho](https://github.com/sanchomuzax) <sub>&#64;sanchomuzax</sub> | **1,068** | #16 |
 | 8 | [Robert Csakany](https://github.com/robertcsakany) <sub>&#64;robertcsakany</sub> | **964** | #14 |
 | 9 | [Balázs Vágvölgyi](https://github.com/vb2007) <sub>&#64;vb2007</sub> | **940** | #5 |
-| 10 | [Joe Innes](https://github.com/joeinnes) <sub>&#64;joeinnes</sub> | **939** | #8 |
+| 10 | [Joe Innes](https://github.com/joeinnes) <sub>&#64;joeinnes</sub> | **939** | #9 |
 
 </details>
 
@@ -1909,8 +1909,8 @@
 | 🥉 | [Sancho](https://github.com/sanchomuzax) <sub>&#64;sanchomuzax</sub> | **943** | #16 |
 | 4 | [Zoltan Kochan](https://github.com/zkochan) <sub>&#64;zkochan</sub> | **708** | #3 |
 | 5 | [Balázs Vágvölgyi](https://github.com/vb2007) <sub>&#64;vb2007</sub> | **674** | #5 |
-| 6 | [Zoltan Dul, PhD](https://github.com/ZoliQua) <sub>&#64;ZoliQua</sub> | **529** | #9 |
-| 7 | [Istvan](https://github.com/l1x) <sub>&#64;l1x</sub> | **474** | #11 |
+| 6 | [Istvan](https://github.com/l1x) <sub>&#64;l1x</sub> | **541** | #8 |
+| 7 | [Zoltan Dul, PhD](https://github.com/ZoliQua) <sub>&#64;ZoliQua</sub> | **529** | #10 |
 | 8 | [Krisztián Kőrösi](https://github.com/Koeroesi86) <sub>&#64;Koeroesi86</sub> | **464** | #24 |
 | 9 | [Gabor Szabo](https://github.com/w7-mgfcode) <sub>&#64;w7-mgfcode</sub> | **386** | #56 |
 | 10 | [Daniel Vigovszky](https://github.com/vigoo) <sub>&#64;vigoo</sub> | **271** | #7 |

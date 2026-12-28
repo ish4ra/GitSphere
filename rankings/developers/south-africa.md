@@ -786,7 +786,7 @@
 | 152 | [Siyabulela Mathe](https://github.com/SiyaMathe) <sub>&#64;SiyaMathe</sub> | **137** | 28 | <sub>uMhlanga, Durban.</sub> |
 | 153 | [Greg Kempe](https://github.com/longhotsummer) <sub>&#64;longhotsummer</sub> | **137** | 27 | <sub>Cape Town, South Africa</sub> |
 | 154 | [Mashy](https://github.com/Mashiane) <sub>&#64;Mashiane</sub> | **136** | 625 | <sub>South Africa</sub> |
-| 155 | [Telmon Maluleka](https://github.com/telmon95) <sub>&#64;telmon95</sub> | **136** | 111 | <sub>Pretoria</sub> |
+| 155 | [Telmon Maluleka](https://github.com/telmon95) <sub>&#64;telmon95</sub> | **136** | 112 | <sub>Pretoria</sub> |
 | 156 | [Andy Tudhope](https://github.com/andytudhope) <sub>&#64;andytudhope</sub> | **135** | 105 | <sub>South Africa</sub> |
 | 157 | [Duane Scheepers](https://github.com/DuaneScheepersWebDeveloper) <sub>&#64;DuaneScheepersWebDeveloper</sub> | **134** | 84 | <sub>Alberton Johannessburg Gauteng…</sub> |
 | 158 | [teboo.dev](https://github.com/tebohonthako) <sub>&#64;tebohonthako</sub> | **134** | 62 | <sub>South Africa</sub> |

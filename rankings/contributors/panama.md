@@ -594,9 +594,9 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/Kenth06"><img src="https://avatars.githubusercontent.com/u/83135116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenth06"><b>Kenneth Rios</b></a><br><sub>&#64;Kenth06 · 57 followers</sub></td>
-<td align="right"><b>393</b></td>
-<td align="right">346</td>
-<td align="right">16</td>
+<td align="right"><b>394</b></td>
+<td align="right">348</td>
+<td align="right">17</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -988,8 +988,8 @@
 | 152 | [Jhovan Watson](https://github.com/Rosakops) <sub>&#64;Rosakops</sub> | **137** | 128 | 1 | 0 | 0 |
 | 153 | [Juan Estrada](https://github.com/hp1crmserver) <sub>&#64;hp1crmserver</sub> | **134** | 118 | 0 | 0 | 0 |
 | 154 | [Erick Agrazal](https://github.com/ErickAgrazal) <sub>&#64;ErickAgrazal</sub> | **133** | 63 | 55 | 5 | 5 |
-| 155 | [GoldenFrog](https://github.com/Eribertoruiz1) <sub>&#64;Eribertoruiz1</sub> | **129** | 108 | 16 | 0 | 0 |
-| 156 | [Joe](https://github.com/joeonthesound) <sub>&#64;joeonthesound</sub> | **129** | 95 | 0 | 0 | 0 |
+| 155 | [Joe](https://github.com/joeonthesound) <sub>&#64;joeonthesound</sub> | **132** | 98 | 0 | 0 | 0 |
+| 156 | [GoldenFrog](https://github.com/Eribertoruiz1) <sub>&#64;Eribertoruiz1</sub> | **129** | 108 | 16 | 0 | 0 |
 | 157 | [Mark Onyschuk](https://github.com/mark-onyschuk) <sub>&#64;mark-onyschuk</sub> | **124** | 121 | 1 | 0 | 1 |
 | 158 | [Andres Solenzal](https://github.com/asolenzal) <sub>&#64;asolenzal</sub> | **121** | 119 | 0 | 0 | 0 |
 | 159 | [its.&#95;xluix](https://github.com/x-lui-x-16) <sub>&#64;x-lui-x-16</sub> | **121** | 119 | 0 | 0 | 0 |

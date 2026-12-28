@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/ricardious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricardious/liquid-glass-sandbox"><b>ricardious/liquid-glass-sandbox</b></a></td>
+<td align="right"><b>67</b></td>
+<td align="right">0</td>
+<td>Astro</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/robertodevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertodevs/zeplin-flutter-extended"><b>robertodevs/zeplin-flutter-extended</b></a><br><sub>This is about a Flutter Extension for Zeplin program, we can select layers, font Styles and color from our Zeplin Proje…</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/ricardious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricardious/liquid-glass-sandbox"><b>ricardious/liquid-glass-sandbox</b></a></td>
-<td align="right"><b>65</b></td>
-<td align="right">0</td>
-<td>Astro</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -744,7 +744,7 @@
 | Shell | 4 | ██ | 134 | #47 <a href="https://github.com/JoseLorenzana272/fortress-in-a-box">JoseLorenzana272/fortress-in-a-box</a> |
 | Dart | 3 | █▌ | 1.7k | #1 <a href="https://github.com/robertodevs/flutter_ecommerce_template">robertodevs/flutter&#95;ecommerce&#95;template</a> |
 | Objective-C | 3 | █▌ | 567 | #10 <a href="https://github.com/deivuh/DODropletManager-OSX">deivuh/DODropletManager-OSX</a> |
-| Astro | 3 | █▌ | 330 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
+| Astro | 3 | █▌ | 332 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
 | HTML | 3 | █▌ | 208 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |
 | Vim Script | 2 | █ | 570 | #13 <a href="https://github.com/wuelnerdotexe/vim-enfocado">wuelnerdotexe/vim-enfocado</a> |
 | Rust | 2 | █ | 524 | #9 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
@@ -771,7 +771,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
-- **Location discovery:** term 100 of 115 in round 1.
+- **Location discovery:** term 103 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

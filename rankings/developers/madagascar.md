@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/DMikaia"><img src="https://avatars.githubusercontent.com/u/113358191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DMikaia"><b>Daniel Mikaia</b></a><br><sub>&#64;DMikaia</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">26</td>
+<td><sub>Antananarivo, Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/FunnyVazoniaina"><img src="https://avatars.githubusercontent.com/u/144912456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FunnyVazoniaina"><b>Funny VAZONIAINA</b></a><br><sub>&#64;FunnyVazoniaina</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">41</td>
 <td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/DMikaia"><img src="https://avatars.githubusercontent.com/u/113358191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DMikaia"><b>Daniel Mikaia</b></a><br><sub>&#64;DMikaia</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">26</td>
-<td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/Stephan30206"><img src="https://avatars.githubusercontent.com/u/184386435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephan30206"><b>Stéphan ANDRIAMITANTSOA</b></a><br><sub>&#64;Stephan30206</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">33</td>
 <td><sub>Antananarivo</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,029 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 112 of 174 in round 1.
+- **Location discovery:** term 115 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

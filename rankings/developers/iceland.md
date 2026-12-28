@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/sveinbjornt"><img src="https://avatars.githubusercontent.com/u/654045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sveinbjornt"><b>Sveinbjorn Thordarson</b></a><br><sub>&#64;sveinbjornt</sub></td>
-<td align="right"><b>610</b></td>
+<td align="right"><b>611</b></td>
 <td align="right">42</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
@@ -759,7 +759,7 @@
 | 125 | [Róbert Viðar Bjarnason](https://github.com/rbjarnason) <sub>&#64;rbjarnason</sub> | **80** | 104 | <sub>Iceland</sub> |
 | 126 | [🐾](https://github.com/RANDOMLEEUH) <sub>&#64;RANDOMLEEUH</sub> | **80** | 4 | <sub>roblox spot, near bakery / lake…</sub> |
 | 127 | [⸝⸝ GUEST 666](https://github.com/666s-World) <sub>&#64;666s-World</sub> | **80** | 0 | <sub>forsaken area , if not there ei…</sub> |
-| 128 | [Borgar](https://github.com/borgar) <sub>&#64;borgar</sub> | **79** | 43 | <sub>Reykjavik, Iceland</sub> |
+| 128 | [Borgar](https://github.com/borgar) <sub>&#64;borgar</sub> | **79** | 44 | <sub>Reykjavik, Iceland</sub> |
 | 129 | [wadi / V / Vee](https://github.com/w4div) <sub>&#64;w4div</sub> | **79** | 2 | <sub>safe 1 - dw / fsk / aph area ,…</sub> |
 | 130 | [Matt Riggott](https://github.com/flother) <sub>&#64;flother</sub> | **78** | 45 | <sub>Reykjavík, Iceland</sub> |
 | 131 | [Cherishao](https://github.com/Cherishao) <sub>&#64;Cherishao</sub> | **78** | 0 | <sub>Ísland</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,116 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 55 of 107 in round 1.
+- Organizations are excluded. 2,121 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 58 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

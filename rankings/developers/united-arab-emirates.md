@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/techwithtim"><img src="https://avatars.githubusercontent.com/u/35348871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techwithtim"><b>Tim Ruscica</b></a><br><sub>&#64;techwithtim</sub></td>
-<td align="right"><b>25,339</b></td>
+<td align="right"><b>25,340</b></td>
 <td align="right">234</td>
 <td><sub>Dubai</sub></td>
 </tr>
@@ -893,10 +893,10 @@
 | 251 | [Zilvinas Kucinskas](https://github.com/ZilvinasKucinskas) <sub>&#64;ZilvinasKucinskas</sub> | **143** | 82 | <sub>Dubai, UAE</sub> |
 | 252 | [Yehia Elghaly](https://github.com/yehia-mamdouh) <sub>&#64;yehia-mamdouh</sub> | **143** | 13 | <sub>United Arab Emirates</sub> |
 | 253 | [Amal Shehu](https://github.com/amalshehu) <sub>&#64;amalshehu</sub> | **140** | 140 | <sub>Dubai</sub> |
-| 254 | [Moideen Mashad](https://github.com/moideen-mashad) <sub>&#64;moideen-mashad</sub> | **140** | 37 | <sub>Dubai, United Arab Emirites</sub> |
-| 255 | [senthilkumar2185](https://github.com/sk2185) <sub>&#64;sk2185</sub> | **139** | 25 | <sub>AbuDhabi, United Arab Emirates</sub> |
-| 256 | [elrakabawi](https://github.com/elrakabawi) <sub>&#64;elrakabawi</sub> | **138** | 123 | <sub>Dubai, UAE</sub> |
-| 257 | [Dhruvin Sarkar](https://github.com/dhruvin-sarkar) <sub>&#64;dhruvin-sarkar</sub> | **138** | 44 | <sub>Dubai</sub> |
+| 254 | [senthilkumar2185](https://github.com/sk2185) <sub>&#64;sk2185</sub> | **139** | 25 | <sub>AbuDhabi, United Arab Emirates</sub> |
+| 255 | [elrakabawi](https://github.com/elrakabawi) <sub>&#64;elrakabawi</sub> | **138** | 123 | <sub>Dubai, UAE</sub> |
+| 256 | [Dhruvin Sarkar](https://github.com/dhruvin-sarkar) <sub>&#64;dhruvin-sarkar</sub> | **138** | 44 | <sub>Dubai</sub> |
+| 257 | [Moideen Mashad](https://github.com/moideen-mashad) <sub>&#64;moideen-mashad</sub> | **138** | 37 | <sub>Dubai, United Arab Emirites</sub> |
 | 258 | [ChristinRaju](https://github.com/ChristinRaju) <sub>&#64;ChristinRaju</sub> | **138** | 35 | <sub>Dubai, UAE</sub> |
 | 259 | [Anas Nakawa](https://github.com/anasnakawa) <sub>&#64;anasnakawa</sub> | **137** | 45 | <sub>Dubai, UAE</sub> |
 | 260 | [Aleksandr Tarasov](https://github.com/aatarasoff) <sub>&#64;aatarasoff</sub> | **136** | 53 | <sub>Dubai, UAE</sub> |

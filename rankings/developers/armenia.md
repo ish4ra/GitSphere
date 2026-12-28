@@ -312,14 +312,14 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/geeksesi"><img src="https://avatars.githubusercontent.com/u/28778964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geeksesi"><b>Mohammad Javad Ghasemy</b></a><br><sub>&#64;geeksesi</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">105</td>
 <td><sub>Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/Armen12345"><img src="https://avatars.githubusercontent.com/u/122392528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Armen12345"><b>Armen Mkrtchyan</b></a><br><sub>&#64;Armen12345</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">6</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/urumo"><img src="https://avatars.githubusercontent.com/u/25629578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urumo"><b>urumo</b></a><br><sub>&#64;urumo</sub></td>
 <td align="right"><b>141</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Armenia, Yerevan</sub></td>
 </tr>
 <tr>

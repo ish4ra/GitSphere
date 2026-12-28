@@ -626,101 +626,101 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/iOSStore"><b>WindySha/iOSStore</b></a><br><sub>Search, browse and download iOS apps from the App Store on Android, decrypt them offline with a FairPlay authorization,…</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">16</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/vagrant-elastic-stack"><b>xeraa/vagrant-elastic-stack</b></a><br><sub>Giving the Elastic Stack a try in Vagrant</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">43</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/xposed_module_loader"><b>WindySha/xposed&#95;module&#95;loader</b></a><br><sub>This is a library that can load installed xposed modules and load xposed modules by file path. And native libraries in…</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">53</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/bypassHiddenApiRestriction"><b>WindySha/bypassHiddenApiRestriction</b></a><br><sub>This is a library that can bypass the hidden api restriction on Android 9-12.</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">32</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/slash-commands-gui"><b>Androz2091/slash-commands-gui</b></a><br><sub>GUI tool to explore Slash Commands of your bot, built on Vue 3 and TailwindCSS 🚀</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">22</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/calio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calio/ragel-cheat-sheet"><b>calio/ragel-cheat-sheet</b></a><br><sub>ragel cheat sheet</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">15</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/microservice-monitoring"><b>xeraa/microservice-monitoring</b></a> <sub>archived</sub><br><sub>Monitor your Spring Boot application with the Elastic Stack all around</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">39</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/immoonancient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/immoonancient/YTSubtitles"><b>immoonancient/YTSubtitles</b></a><br><sub>Contribute English subtitles for Chinese Youtubers</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">38</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/xposed-tool-app"><b>WindySha/xposed-tool-app</b></a><br><sub>This is the app based on Xpatch.</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/dumpus-app"><b>Androz2091/dumpus-app</b></a><br><sub>Get detailed insights and stats for your Discord account</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/jesseward.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseward/discogs-oauth-example"><b>jesseward/discogs-oauth-example</b></a><br><sub>discogs-oauth-example was created to provide a very basic but functioning example of how a developer may utilize the py…</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">28</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/grooveshark"><b>sosedoff/grooveshark</b></a><br><sub>Grooveshark.com unofficial API library</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">24</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/tarnfeld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarnfeld/PusherChat-Rails"><b>tarnfeld/PusherChat-Rails</b></a><br><sub>A simple implementation of PusherApp with Ruby on Rails</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">43</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/honghaoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/honghaoz/AutoKeyboardScrollView"><b>honghaoz/AutoKeyboardScrollView</b></a><br><sub>AutoKeyboardScrollView is an UIScrollView subclass which makes showing and dismissing keyboard for UITextFields much ea…</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">19</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/calio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calio/form-input-nginx-module"><b>calio/form-input-nginx-module</b></a><br><sub>This is a nginx module that reads HTTP POST and PUT request body encoded in &quot;application/x-www-form-urlencoded&quot;, and pa…</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">36</td>
-<td>Perl</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>25 languages</b> — led by JavaScript (12 repositories)</summary>
+<summary><b>24 languages</b> — led by JavaScript (12 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -748,6 +748,7 @@
 | Liquid | 2 | █▍ | 722 | #30 <a href="https://github.com/allejo/jekyll-toc">allejo/jekyll-toc</a> |
 | Vue | 2 | █▍ | 489 | #40 <a href="https://github.com/Androz2091/scratch-for-discord">Androz2091/scratch-for-discord</a> |
 | CSS | 2 | █▍ | 398 | #61 <a href="https://github.com/huytd/azeroth-js">huytd/azeroth-js</a> |
+| C++ | 2 | █▍ | 278 | #87 <a href="https://github.com/WindySha/iOSStore">WindySha/iOSStore</a> |
 | Less | 1 | ▋ | 921 | #18 <a href="https://github.com/Androz2091/AtlantaBot">Androz2091/AtlantaBot</a> |
 | Svelte | 1 | ▋ | 867 | #20 <a href="https://github.com/Androz2091/discord-data-package-explorer">Androz2091/discord-data-package-explorer</a> |
 | Vim Script | 1 | ▋ | 737 | #23 <a href="https://github.com/liangxianzhe/oh-my-vim">liangxianzhe/oh-my-vim</a> |
@@ -755,8 +756,6 @@
 | Elm | 1 | ▋ | 308 | #44 <a href="https://github.com/huytd/kanelm">huytd/kanelm</a> |
 | Dart | 1 | ▋ | 210 | #62 <a href="https://github.com/liangxianzhe/creator">liangxianzhe/creator</a> |
 | Assembly | 1 | ▋ | 202 | #65 <a href="https://github.com/jmwilson/oshw-active-probe">jmwilson/oshw-active-probe</a> |
-| C++ | 1 | ▋ | 137 | #89 <a href="https://github.com/WindySha/bypassHiddenApiRestriction">WindySha/bypassHiddenApiRestriction</a> |
-| Perl | 1 | ▋ | 119 | #100 <a href="https://github.com/calio/form-input-nginx-module">calio/form-input-nginx-module</a> |
 
 </details>
 
@@ -765,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 119 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 122 stars; 150 attributed candidates are tracked.
 - 138 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 24 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

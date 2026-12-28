@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/ismoilovdevml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoilovdevml/devops-journey"><b>ismoilovdevml/devops-journey</b></a><br><sub>DevOps Journey is an open-source educational platform dedicated to advancing the DevOps industry.</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">29</td>
+<td>MDX</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/mukammal-bot-paid"><b>anvarnarz/mukammal-bot-paid</b></a><br><sub>Mukammal telegram bot kursi darslari</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">146</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/ismoilovdevml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoilovdevml/devops-journey"><b>ismoilovdevml/devops-journey</b></a><br><sub>DevOps Journey is an open-source educational platform dedicated to advancing the DevOps industry.</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">29</td>
-<td>MDX</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -522,8 +522,8 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">8</td>
+<td align="right"><b>139</b></td>
+<td align="right">9</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -750,8 +750,8 @@
 | FreeBASIC | 1 | ▎ | 236 | #47 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | PLpgSQL | 1 | ▎ | 185 | #57 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
 | Jupyter Notebook | 1 | ▎ | 169 | #61 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
-| MDX | 1 | ▎ | 142 | #69 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |
-| Swift | 1 | ▎ | 138 | #72 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
+| MDX | 1 | ▎ | 143 | #68 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |
+| Swift | 1 | ▎ | 139 | #72 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
 | Dart | 1 | ▎ | 136 | #73 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | Erlang | 1 | ▎ | 130 | #76 <a href="https://github.com/selectel/yawndb">selectel/yawndb</a> |
 | HTML | 1 | ▎ | 129 | #77 <a href="https://github.com/aislam23/links">aislam23/links</a> |

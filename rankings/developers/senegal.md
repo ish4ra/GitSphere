@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/khossdev"><img src="https://avatars.githubusercontent.com/u/90140491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khossdev"><b>Alpha Diop</b></a><br><sub>&#64;khossdev</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">77</td>
+<td><sub>Dakar, Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/MdCode002"><img src="https://avatars.githubusercontent.com/u/111018812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MdCode002"><b>Mouhamed Diouf</b></a><br><sub>&#64;MdCode002</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">39</td>
 <td><sub>Senegal-Dakar</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/khossdev"><img src="https://avatars.githubusercontent.com/u/90140491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khossdev"><b>Alpha Diop</b></a><br><sub>&#64;khossdev</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">77</td>
-<td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>

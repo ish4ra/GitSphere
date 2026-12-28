@@ -180,10 +180,10 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/andrejsshell"><img src="https://avatars.githubusercontent.com/u/44305048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrejsshell"><b>Andrej</b></a><br><sub>&#64;andrejsshell · 183 followers</sub></td>
-<td align="right"><b>1,283</b></td>
-<td align="right">1,067</td>
+<td align="right"><b>1,253</b></td>
+<td align="right">1,039</td>
 <td align="right">143</td>
-<td align="right">57</td>
+<td align="right">55</td>
 <td align="right">10</td>
 </tr>
 <tr>
@@ -1080,10 +1080,10 @@
 | 244 | [Stojan Dimitrovski](https://github.com/hf) <sub>&#64;hf</sub> | **97** | 22 | 17 | 56 | 0 |
 | 245 | [Dijedon](https://github.com/dijedontahiri) <sub>&#64;dijedontahiri</sub> | **97** | 10 | 57 | 0 | 13 |
 | 246 | [Ilija Boshkov](https://github.com/iboshkov) <sub>&#64;iboshkov</sub> | **96** | 79 | 1 | 5 | 10 |
-| 247 | [David Stojkov](https://github.com/ScipioDS) <sub>&#64;ScipioDS</sub> | **96** | 74 | 18 | 0 | 0 |
-| 248 | [Igor Dimcevski](https://github.com/sumarsky) <sub>&#64;sumarsky</sub> | **95** | 91 | 0 | 0 | 2 |
-| 249 | [Vedran Ilievski](https://github.com/githubdood21) <sub>&#64;githubdood21</sub> | **95** | 86 | 0 | 0 | 0 |
-| 250 | [Kristijan Kofiloski](https://github.com/Kofiloski) <sub>&#64;Kofiloski</sub> | **95** | 82 | 2 | 1 | 0 |
+| 247 | [Igor Dimcevski](https://github.com/sumarsky) <sub>&#64;sumarsky</sub> | **95** | 91 | 0 | 0 | 2 |
+| 248 | [Vedran Ilievski](https://github.com/githubdood21) <sub>&#64;githubdood21</sub> | **95** | 86 | 0 | 0 | 0 |
+| 249 | [Kristijan Kofiloski](https://github.com/Kofiloski) <sub>&#64;Kofiloski</sub> | **95** | 82 | 2 | 1 | 0 |
+| 250 | [Ognen Trajkovski](https://github.com/ognentrajkovski) <sub>&#64;ognentrajkovski</sub> | **93** | 83 | 0 | 0 | 0 |
 
 </details>
 
@@ -1092,18 +1092,18 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Ognen Trajkovski](https://github.com/ognentrajkovski) <sub>&#64;ognentrajkovski</sub> | **93** | 83 | 0 | 0 | 0 |
-| 252 | [Bojan Popovski](https://github.com/Booyan15) <sub>&#64;Booyan15</sub> | **93** | 83 | 1 | 0 | 0 |
-| 253 | [Nikola Tanurovski](https://github.com/nikolavrtikola) <sub>&#64;nikolavrtikola</sub> | **93** | 77 | 5 | 0 | 0 |
-| 254 | [Miki Jankov](https://github.com/Mixajlo) <sub>&#64;Mixajlo</sub> | **92** | 88 | 3 | 0 | 0 |
-| 255 | [klisarov](https://github.com/klisarov) <sub>&#64;klisarov</sub> | **91** | 88 | 0 | 0 | 0 |
-| 256 | [Blerand Çupi](https://github.com/blerandd) <sub>&#64;blerandd</sub> | **91** | 83 | 1 | 0 | 0 |
-| 257 | [Mila Kirovski](https://github.com/milakirovski) <sub>&#64;milakirovski</sub> | **91** | 78 | 7 | 0 | 0 |
-| 258 | [Branko](https://github.com/branko572) <sub>&#64;branko572</sub> | **90** | 76 | 5 | 0 | 0 |
-| 259 | [Goran Nushkov](https://github.com/nushkovg) <sub>&#64;nushkovg</sub> | **90** | 58 | 24 | 1 | 1 |
-| 260 | [Martin M.](https://github.com/MartinTheCreator) <sub>&#64;MartinTheCreator</sub> | **89** | 87 | 0 | 0 | 0 |
-| 261 | [Antonio Pavic](https://github.com/pavich5) <sub>&#64;pavich5</sub> | **89** | 84 | 1 | 0 | 0 |
-| 262 | [Petar Nikolov](https://github.com/PetarNikolov101) <sub>&#64;PetarNikolov101</sub> | **89** | 79 | 0 | 0 | 0 |
+| 251 | [Bojan Popovski](https://github.com/Booyan15) <sub>&#64;Booyan15</sub> | **93** | 83 | 1 | 0 | 0 |
+| 252 | [Nikola Tanurovski](https://github.com/nikolavrtikola) <sub>&#64;nikolavrtikola</sub> | **93** | 77 | 5 | 0 | 0 |
+| 253 | [Miki Jankov](https://github.com/Mixajlo) <sub>&#64;Mixajlo</sub> | **92** | 88 | 3 | 0 | 0 |
+| 254 | [klisarov](https://github.com/klisarov) <sub>&#64;klisarov</sub> | **91** | 88 | 0 | 0 | 0 |
+| 255 | [Blerand Çupi](https://github.com/blerandd) <sub>&#64;blerandd</sub> | **91** | 83 | 1 | 0 | 0 |
+| 256 | [Mila Kirovski](https://github.com/milakirovski) <sub>&#64;milakirovski</sub> | **91** | 78 | 7 | 0 | 0 |
+| 257 | [Branko](https://github.com/branko572) <sub>&#64;branko572</sub> | **90** | 76 | 5 | 0 | 0 |
+| 258 | [Goran Nushkov](https://github.com/nushkovg) <sub>&#64;nushkovg</sub> | **90** | 58 | 24 | 1 | 1 |
+| 259 | [Martin M.](https://github.com/MartinTheCreator) <sub>&#64;MartinTheCreator</sub> | **89** | 87 | 0 | 0 | 0 |
+| 260 | [Antonio Pavic](https://github.com/pavich5) <sub>&#64;pavich5</sub> | **89** | 84 | 1 | 0 | 0 |
+| 261 | [Petar Nikolov](https://github.com/PetarNikolov101) <sub>&#64;PetarNikolov101</sub> | **89** | 79 | 0 | 0 | 0 |
+| 262 | [David Stojkov](https://github.com/ScipioDS) <sub>&#64;ScipioDS</sub> | **89** | 69 | 15 | 0 | 0 |
 | 263 | [Dino Ringov](https://github.com/4429j6vmn4-lgtm) <sub>&#64;4429j6vmn4-lgtm</sub> | **89** | 67 | 0 | 0 | 0 |
 | 264 | [Daut Zaimi](https://github.com/dutiz) <sub>&#64;dutiz</sub> | **88** | 86 | 0 | 0 | 0 |
 | 265 | [Filip Trajanovikj](https://github.com/FilipTrajanovik) <sub>&#64;FilipTrajanovik</sub> | **88** | 79 | 3 | 0 | 0 |
@@ -1232,16 +1232,16 @@
 | 388 | [Ertan Curri](https://github.com/ertancurr1) <sub>&#64;ertancurr1</sub> | **49** | 45 | 1 | 0 | 0 |
 | 389 | [Damjan Miloshevski](https://github.com/iamdamjanmiloshevski) <sub>&#64;iamdamjanmiloshevski</sub> | **49** | 43 | 5 | 0 | 0 |
 | 390 | [Daniel Kalevski](https://github.com/kalevski) <sub>&#64;kalevski</sub> | **47** | 41 | 2 | 0 | 0 |
-| 391 | [Ron Rustemi](https://github.com/ronrustemi123) <sub>&#64;ronrustemi123</sub> | **47** | 39 | 0 | 0 | 0 |
-| 392 | [Filip Dimitrijeski](https://github.com/DimitrijeskiF) <sub>&#64;DimitrijeskiF</sub> | **47** | 38 | 2 | 0 | 0 |
-| 393 | [mIDnight](https://github.com/EVOLCORE) <sub>&#64;EVOLCORE</sub> | **46** | 35 | 2 | 0 | 2 |
-| 394 | [Erdi](https://github.com/erdi-exe) <sub>&#64;erdi-exe</sub> | **46** | 35 | 0 | 0 | 0 |
-| 395 | [Sanie Adili](https://github.com/Sanie19) <sub>&#64;Sanie19</sub> | **46** | 33 | 1 | 0 | 0 |
-| 396 | [Korab ahmeti](https://github.com/PicartWeb) <sub>&#64;PicartWeb</sub> | **46** | 28 | 0 | 0 | 0 |
-| 397 | [Gjorgjioski Hristijan](https://github.com/HristijanGjorgjioski) <sub>&#64;HristijanGjorgjioski</sub> | **45** | 39 | 0 | 0 | 0 |
-| 398 | [Mile Stanislavov](https://github.com/MStanislavov) <sub>&#64;MStanislavov</sub> | **45** | 38 | 0 | 0 | 0 |
-| 399 | [Martin Kalco](https://github.com/kalco) <sub>&#64;kalco</sub> | **45** | 38 | 0 | 0 | 0 |
-| 400 | [Marko Arsov](https://github.com/MarkoArsov) <sub>&#64;MarkoArsov</sub> | **45** | 38 | 0 | 0 | 0 |
+| 391 | [Marko Arsov](https://github.com/MarkoArsov) <sub>&#64;MarkoArsov</sub> | **47** | 40 | 0 | 0 | 0 |
+| 392 | [Ron Rustemi](https://github.com/ronrustemi123) <sub>&#64;ronrustemi123</sub> | **47** | 39 | 0 | 0 | 0 |
+| 393 | [Filip Dimitrijeski](https://github.com/DimitrijeskiF) <sub>&#64;DimitrijeskiF</sub> | **47** | 38 | 2 | 0 | 0 |
+| 394 | [mIDnight](https://github.com/EVOLCORE) <sub>&#64;EVOLCORE</sub> | **46** | 35 | 2 | 0 | 2 |
+| 395 | [Erdi](https://github.com/erdi-exe) <sub>&#64;erdi-exe</sub> | **46** | 35 | 0 | 0 | 0 |
+| 396 | [Sanie Adili](https://github.com/Sanie19) <sub>&#64;Sanie19</sub> | **46** | 33 | 1 | 0 | 0 |
+| 397 | [Korab ahmeti](https://github.com/PicartWeb) <sub>&#64;PicartWeb</sub> | **46** | 28 | 0 | 0 | 0 |
+| 398 | [Gjorgjioski Hristijan](https://github.com/HristijanGjorgjioski) <sub>&#64;HristijanGjorgjioski</sub> | **45** | 39 | 0 | 0 | 0 |
+| 399 | [Mile Stanislavov](https://github.com/MStanislavov) <sub>&#64;MStanislavov</sub> | **45** | 38 | 0 | 0 | 0 |
+| 400 | [Martin Kalco](https://github.com/kalco) <sub>&#64;kalco</sub> | **45** | 38 | 0 | 0 | 0 |
 | 401 | [Milan Mitrevski](https://github.com/milanmitrevski) <sub>&#64;milanmitrevski</sub> | **45** | 37 | 0 | 0 | 0 |
 | 402 | [Elena](https://github.com/elena-risteska) <sub>&#64;elena-risteska</sub> | **44** | 42 | 0 | 0 | 0 |
 | 403 | [Martin Bozinovski](https://github.com/martinbozinovski) <sub>&#64;martinbozinovski</sub> | **44** | 42 | 0 | 0 | 0 |
@@ -1837,7 +1837,7 @@
 - **Measured:** 1,300 of 2,282 discovered developers (982 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 94 of 142 in round 1.
+- **Location discovery:** term 97 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

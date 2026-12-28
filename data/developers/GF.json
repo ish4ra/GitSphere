@@ -5,7 +5,7 @@
 "country": {"code":"GF","name":"French Guiana","slug":"french-guiana"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":81,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":2,"terms":35,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":81,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":5,"terms":35,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE3Nzk1ODQ1","login":"Equim-chan","name":"Equim","url":"https://github.com/Equim-chan","avatarUrl":"https://avatars.githubusercontent.com/u/17795845?s=80&v=4","followers":450,"publicRepos":84,"location":"GF(2)","attribution":{"confidence":"medium","evidence":"country-code"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjk0ODIzOTU=","login":"Hanaasagi","name":null,"url":"https://github.com/Hanaasagi","avatarUrl":"https://avatars.githubusercontent.com/u/9482395?s=80&v=4","followers":448,"publicRepos":156,"location":"GF(2)","attribution":{"confidence":"medium","evidence":"country-code"},"verifiedOn":"2026-12-28"},
@@ -89,8 +89,8 @@
   {"rank":80,"id":"MDQ6VXNlcjI5ODM2MjA4","login":"t-launay","name":"Thierry Launay","url":"https://github.com/t-launay","avatarUrl":"https://avatars.githubusercontent.com/u/29836208?s=80&v=4","followers":0,"publicRepos":0,"location":"Cayenne, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":81,"id":"U_kgDODniKUg","login":"ygparker11-sys","name":"YG parker","url":"https://github.com/ygparker11-sys","avatarUrl":"https://avatars.githubusercontent.com/u/242780754?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint-Laurent-du-Maroni, Guyane française","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "1deec8d10a8e62ea",
-"updatedAt": "2026-12-28T19:56:19.193Z",
+"contentHash": "7ef7b822aab3366f",
+"updatedAt": "2026-12-28T21:25:22.424Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-28T19:56:19.193Z"
+"generatedAt": "2026-12-28T21:25:22.424Z"
 }

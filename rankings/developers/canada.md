@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/lemire"><img src="https://avatars.githubusercontent.com/u/391987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemire"><b>Daniel Lemire</b></a><br><sub>&#64;lemire</sub></td>
-<td align="right"><b>8,514</b></td>
+<td align="right"><b>8,515</b></td>
 <td align="right">419</td>
 <td><sub>Montreal, Quebec, Canada</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/himself65"><img src="https://avatars.githubusercontent.com/u/14026360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/himself65"><b>Alex Yang</b></a><br><sub>&#64;himself65</sub></td>
-<td align="right"><b>6,394</b></td>
+<td align="right"><b>6,395</b></td>
 <td align="right">421</td>
 <td><sub>Toronto, Canada</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/jennybc"><img src="https://avatars.githubusercontent.com/u/599454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jennybc"><b>Jennifer (Jenny) Bryan</b></a><br><sub>&#64;jennybc</sub></td>
-<td align="right"><b>5,702</b></td>
+<td align="right"><b>5,703</b></td>
 <td align="right">278</td>
 <td><sub>Vancouver, BC, Canada</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/sirupsen"><img src="https://avatars.githubusercontent.com/u/97400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirupsen"><b>Simon Eskildsen</b></a><br><sub>&#64;sirupsen</sub></td>
-<td align="right"><b>3,125</b></td>
+<td align="right"><b>3,126</b></td>
 <td align="right">129</td>
 <td><sub>Ottawa, ON</sub></td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/ajinabraham"><img src="https://avatars.githubusercontent.com/u/4301109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajinabraham"><b>Ajin Abraham</b></a><br><sub>&#64;ajinabraham</sub></td>
-<td align="right"><b>1,951</b></td>
+<td align="right"><b>1,954</b></td>
 <td align="right">151</td>
 <td><sub>Vancouver, Canada</sub></td>
 </tr>
@@ -1097,10 +1097,10 @@
 | 455 | [Vincent Biret](https://github.com/baywet) <sub>&#64;baywet</sub> | **480** | 72 | <sub>Montreal, QC, Canada</sub> |
 | 456 | [Dave Henderson](https://github.com/hairyhenderson) <sub>&#64;hairyhenderson</sub> | **478** | 192 | <sub>Ottawa, Canada</sub> |
 | 457 | [Richard Zampieri](https://github.com/rsaz) <sub>&#64;rsaz</sub> | **478** | 35 | <sub>B.C Canada</sub> |
-| 458 | [antoyo](https://github.com/antoyo) <sub>&#64;antoyo</sub> | **477** | 99 | <sub>Québec</sub> |
-| 459 | [Nate Butler](https://github.com/iamnbutler) <sub>&#64;iamnbutler</sub> | **477** | 70 | <sub>Toronto</sub> |
-| 460 | [DroneBot Workshop](https://github.com/DroneBotWorkshop) <sub>&#64;DroneBotWorkshop</sub> | **477** | 31 | <sub>Canada</sub> |
-| 461 | [Martin Durant](https://github.com/martindurant) <sub>&#64;martindurant</sub> | **476** | 174 | <sub>Toronto</sub> |
+| 458 | [Nate Butler](https://github.com/iamnbutler) <sub>&#64;iamnbutler</sub> | **477** | 70 | <sub>Toronto</sub> |
+| 459 | [DroneBot Workshop](https://github.com/DroneBotWorkshop) <sub>&#64;DroneBotWorkshop</sub> | **477** | 31 | <sub>Canada</sub> |
+| 460 | [Martin Durant](https://github.com/martindurant) <sub>&#64;martindurant</sub> | **476** | 174 | <sub>Toronto</sub> |
+| 461 | [antoyo](https://github.com/antoyo) <sub>&#64;antoyo</sub> | **476** | 99 | <sub>Québec</sub> |
 | 462 | [Youness Alaoui](https://github.com/kakaroto) <sub>&#64;kakaroto</sub> | **476** | 81 | <sub>Montreal</sub> |
 | 463 | [Evert Timberg](https://github.com/etimberg) <sub>&#64;etimberg</sub> | **472** | 35 | <sub>Toronto</sub> |
 | 464 | [Arianne Dee](https://github.com/ariannedee) <sub>&#64;ariannedee</sub> | **471** | 49 | <sub>Vancouver, BC, Canada</sub> |

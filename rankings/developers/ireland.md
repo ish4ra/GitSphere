@@ -893,8 +893,8 @@
 | 251 | [Walther Lalk](https://github.com/dakota) <sub>&#64;dakota</sub> | **145** | 175 | <sub>Wexford, Ireland</sub> |
 | 252 | [Yuan](https://github.com/zhouyuan) <sub>&#64;zhouyuan</sub> | **143** | 130 | <sub>Dublin</sub> |
 | 253 | [Thomas May](https://github.com/WamWooWam) <sub>&#64;WamWooWam</sub> | **143** | 100 | <sub>Ireland</sub> |
-| 254 | [Lucas Souza](https://github.com/lucasas) <sub>&#64;lucasas</sub> | **143** | 57 | <sub>Dublin</sub> |
-| 255 | [Conor](https://github.com/conorluddy) <sub>&#64;conorluddy</sub> | **142** | 95 | <sub>Dublin, Ireland</sub> |
+| 254 | [Conor](https://github.com/conorluddy) <sub>&#64;conorluddy</sub> | **143** | 95 | <sub>Dublin, Ireland</sub> |
+| 255 | [Lucas Souza](https://github.com/lucasas) <sub>&#64;lucasas</sub> | **143** | 57 | <sub>Dublin</sub> |
 | 256 | [Aviral Dasgupta](https://github.com/aviraldg) <sub>&#64;aviraldg</sub> | **142** | 87 | <sub>Dublin, Ireland</sub> |
 | 257 | [Shane O&#39;Sullivan](https://github.com/shaneosullivan) <sub>&#64;shaneosullivan</sub> | **142** | 57 | <sub>Dublin, Ireland</sub> |
 | 258 | [George Berezhnoy](https://github.com/gohabereg) <sub>&#64;gohabereg</sub> | **142** | 29 | <sub>Dublin</sub> |

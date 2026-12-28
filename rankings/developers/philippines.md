@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/xiv3r"><img src="https://avatars.githubusercontent.com/u/117867334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiv3r"><b>𝑹𝒂𝒇𝒇 𝑨𝒍𝒅𝒔</b></a><br><sub>&#64;xiv3r</sub></td>
-<td align="right"><b>842</b></td>
+<td align="right"><b>843</b></td>
 <td align="right">469</td>
 <td><sub>Malaybalay City Philippines</sub></td>
 </tr>
@@ -837,7 +837,7 @@
 | 203 | [Rix Mape](https://github.com/rixmape) <sub>&#64;rixmape</sub> | **142** | 27 | <sub>Philippines</sub> |
 | 204 | [Julius Leonardo](https://github.com/leonardojulius) <sub>&#64;leonardojulius</sub> | **142** | 20 | <sub>localhost/Philippines</sub> |
 | 205 | [⋆. ୨ ALEXAৎ🎀](https://github.com/badlything) <sub>&#64;badlything</sub> | **142** | 15 | <sub>Philippines</sub> |
-| 206 | [Jeio](https://github.com/jeio-dev) <sub>&#64;jeio-dev</sub> | **141** | 5 | <sub>Philippines</sub> |
+| 206 | [Jeio](https://github.com/jeio-dev) <sub>&#64;jeio-dev</sub> | **142** | 5 | <sub>Philippines</sub> |
 | 207 | [Steven Ferrer](https://github.com/stevenferrer) <sub>&#64;stevenferrer</sub> | **140** | 144 | <sub>Manila</sub> |
 | 208 | [Dale Moncayo](https://github.com/dalemoncayo) <sub>&#64;dalemoncayo</sub> | **140** | 17 | <sub>Philippines</sub> |
 | 209 | [cr4shcod3](https://github.com/cr4shcod3) <sub>&#64;cr4shcod3</sub> | **140** | 2 | <sub>Philippines</sub> |

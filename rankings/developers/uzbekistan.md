@@ -556,31 +556,31 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/vyacheslavhere"><img src="https://avatars.githubusercontent.com/u/91011801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vyacheslavhere"><b>Vyacheslav</b></a><br><sub>&#64;vyacheslavhere</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">45</td>
+<td><sub>Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/ramziddin"><img src="https://avatars.githubusercontent.com/u/11088609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramziddin"><b>Ramziddin Makhmudov</b></a><br><sub>&#64;ramziddin</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">21</td>
 <td><sub>Uzbekistan, Tashkent</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><a href="https://github.com/vyacheslavhere"><img src="https://avatars.githubusercontent.com/u/91011801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vyacheslavhere"><b>Vyacheslav</b></a><br><sub>&#64;vyacheslavhere</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">45</td>
-<td><sub>Uzbekistan</sub></td>
+<td align="right">79</td>
+<td><a href="https://github.com/Qoxxoraliyev"><img src="https://avatars.githubusercontent.com/u/209769000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qoxxoraliyev"><b>Muhammadali</b></a><br><sub>&#64;Qoxxoraliyev</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">16</td>
+<td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/javokhirm"><img src="https://avatars.githubusercontent.com/u/61313887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javokhirm"><b>Javokhir Meliev</b></a><br><sub>&#64;javokhirm</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">3</td>
 <td><sub>Tashkent</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/Qoxxoraliyev"><img src="https://avatars.githubusercontent.com/u/209769000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qoxxoraliyev"><b>Muhammadali</b></a><br><sub>&#64;Qoxxoraliyev</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">16</td>
-<td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

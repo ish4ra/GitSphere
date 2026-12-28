@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ahmed-alnassif"><img src="https://avatars.githubusercontent.com/u/106261231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-alnassif"><b>Ahmed Al-Nassif</b></a><br><sub>&#64;ahmed-alnassif</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">62</td>
 <td><sub>Syria</sub></td>
 </tr>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/ahmadabdelbary2001"><img src="https://avatars.githubusercontent.com/u/140412929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadabdelbary2001"><b>Ahmad Abdelbary</b></a><br><sub>&#64;ahmadabdelbary2001</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">26</td>
-<td><sub>Damascus ,Syria</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/ashraftryfie"><img src="https://avatars.githubusercontent.com/u/108266434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashraftryfie"><b>Ashraf Tryfie</b></a><br><sub>&#64;ashraftryfie</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">41</td>
 <td><sub>Damascus, Syria</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/ahmadabdelbary2001"><img src="https://avatars.githubusercontent.com/u/140412929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadabdelbary2001"><b>Ahmad Abdelbary</b></a><br><sub>&#64;ahmadabdelbary2001</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">26</td>
+<td><sub>Damascus ,Syria</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>

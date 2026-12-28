@@ -61,7 +61,7 @@
   {"rank":52,"id":"MDQ6VXNlcjYwMDcwMzE=","login":"gesifred","name":"Wilfred V","url":"https://github.com/gesifred","avatarUrl":"https://avatars.githubusercontent.com/u/6007031?s=80&v=4","followers":101,"publicRepos":32,"location":"Maracay","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
   {"rank":53,"id":"MDQ6VXNlcjg3MzUzMjU5","login":"tty503","name":"Christian Marquez","url":"https://github.com/tty503","avatarUrl":"https://avatars.githubusercontent.com/u/87353259?s=80&v=4","followers":100,"publicRepos":1,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":54,"id":"MDQ6VXNlcjIzNjM1NQ==","login":"davidhdz","name":"David Hernández","url":"https://github.com/davidhdz","avatarUrl":"https://avatars.githubusercontent.com/u/236355?s=80&v=4","followers":99,"publicRepos":31,"location":"Merida, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":55,"id":"U_kgDOB1n17A","login":"danielzespitia","name":"Daniel Espitia","url":"https://github.com/danielzespitia","avatarUrl":"https://avatars.githubusercontent.com/u/123336172?s=80&v=4","followers":98,"publicRepos":14,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":55,"id":"U_kgDOB1n17A","login":"danielzespitia","name":"Daniel Espitia","url":"https://github.com/danielzespitia","avatarUrl":"https://avatars.githubusercontent.com/u/123336172?s=80&v=4","followers":98,"publicRepos":14,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":56,"id":"MDQ6VXNlcjQwODgwNjg2","login":"DtxdF","name":"DtxdF","url":"https://github.com/DtxdF","avatarUrl":"https://avatars.githubusercontent.com/u/40880686?s=80&v=4","followers":97,"publicRepos":83,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":57,"id":"MDQ6VXNlcjE5MTkzMTg0","login":"zhanglichao","name":"Lichao","url":"https://github.com/zhanglichao","avatarUrl":"https://avatars.githubusercontent.com/u/19193184?s=80&v=4","followers":95,"location":"Campus UAB, Edifici O, s/n, 08193 Cerdanyola del Vallès, Barcelona","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-28"},
   {"rank":58,"id":"U_kgDOCftZvw","login":"DaniDev-19","name":"Jesus Daniel Perdomo Ramirez","url":"https://github.com/DaniDev-19","avatarUrl":"https://avatars.githubusercontent.com/u/167467455?s=80&v=4","followers":94,"publicRepos":41,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjIyNDc5NzAw","login":"juanteran","name":"Juan Carlos Terán","url":"https://github.com/juanteran","avatarUrl":"https://avatars.githubusercontent.com/u/22479700?s=80&v=4","followers":11,"publicRepos":17,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"U_kgDOBmUMQA","login":"rwxdan","name":"Daniel Castro","url":"https://github.com/rwxdan","avatarUrl":"https://avatars.githubusercontent.com/u/107285568?s=80&v=4","followers":11,"publicRepos":17,"location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "7eddd39e23d13ebb",
-"updatedAt": "2026-12-28T20:41:11.087Z",
+"contentHash": "781d272684ebf31e",
+"updatedAt": "2026-12-28T21:25:22.424Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T20:41:11.087Z"
+"generatedAt": "2026-12-28T21:25:22.424Z"
 }

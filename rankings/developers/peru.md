@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/OmarUTEC"><img src="https://avatars.githubusercontent.com/u/91240794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarUTEC"><b>Om&#64;r</b></a><br><sub>&#64;OmarUTEC</sub></td>
+<td align="right"><b>672</b></td>
+<td align="right">103</td>
+<td><sub>Lima, Perú</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/joelibaceta"><img src="https://avatars.githubusercontent.com/u/864790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joelibaceta"><b>Joel Ibaceta</b></a><br><sub>&#64;joelibaceta</sub></td>
 <td align="right"><b>670</b></td>
 <td align="right">550</td>
 <td><sub>Lima, Peru</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/OmarUTEC"><img src="https://avatars.githubusercontent.com/u/91240794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarUTEC"><b>Om&#64;r</b></a><br><sub>&#64;OmarUTEC</sub></td>
-<td align="right"><b>670</b></td>
-<td align="right">103</td>
-<td><sub>Lima, Perú</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/alexcorvi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexcorvi/apexo"><b>alexcorvi/apexo</b></a><br><sub>A web/desktop application to manage your dental clinic practice.</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">54</td>
+<td align="right"><b>141</b></td>
+<td align="right">55</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -318,80 +318,80 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/mo7AmMeD64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mo7AmMeD64/cloudSTREAM3"><b>mo7AmMeD64/cloudSTREAM3</b></a><br><sub>Cloudstream with Material 3 Expressive interface</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">8</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/Sakd99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sakd99/llm-price-performance-dataset"><b>Sakd99/llm-price-performance-dataset</b></a><br><sub>Open dataset: specs, API pricing &amp; intelligence scores for 30+ AI models (LLMs). Hand-verified, CC-BY-4.0. Powers convl…</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/illegalvoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/illegalvoid/termux-build-apps"><b>illegalvoid/termux-build-apps</b></a><br><sub>build APKs with Termux without needing proot.</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">18</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/McDaived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/McDaived/NoRecoil-CS2"><b>McDaived/NoRecoil-CS2</b></a><br><sub>A simple script AutoHotKey NoRecoil for CS2 &amp; CSGO</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">7</td>
 <td>AutoHotkey</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/Emailbomb"><b>Ha3MrX/Emailbomb</b></a><br><sub>There are three ways to create an email bomb Mass mailing</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/ZeroIQs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroIQs/Zerohub"><b>ZeroIQs/Zerohub</b></a></td>
 <td align="right"><b>70</b></td>
 <td align="right">1</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/husseinphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/husseinphp/web-archive"><b>husseinphp/web-archive</b></a></td>
 <td align="right"><b>69</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/raf-4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raf-4/kali-Linux-android"><b>raf-4/kali-Linux-android</b></a></td>
 <td align="right"><b>68</b></td>
 <td align="right">24</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/FinNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinNLP/synonyms"><b>FinNLP/synonyms</b></a><br><sub>📦 JavaScript library to return the synonyms of the word ~ 27779 words</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/OmarAlesharie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmarAlesharie/Fighting-Survival"><b>OmarAlesharie/Fighting-Survival</b></a><br><sub>3D Fighting game simple prototype game in Unity</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">22</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/IRAQ-hacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRAQ-hacker/hack-instagram"><b>IRAQ-hacker/hack-instagram</b></a><br><sub>thia tool hack instagram from attack password and fund password no block</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">8</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/mo7AmMeD64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mo7AmMeD64/cloudSTREAM3"><b>mo7AmMeD64/cloudSTREAM3</b></a><br><sub>Cloudstream with Material 3 Expressive interface</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">7</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -741,7 +741,7 @@
 | No language detected | 6 | ██▍ | 564 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
 | PHP | 5 | ██ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | C++ | 5 | ██ | 454 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
-| Kotlin | 5 | ██ | 378 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
+| Kotlin | 5 | ██ | 386 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
 | Java | 4 | █▋ | 260 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Swift | 3 | █▎ | 300 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
@@ -749,8 +749,8 @@
 | HTML | 2 | ▊ | 79 | #78 <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io">tatsumoto-ren/tatsumoto-ren.github.io</a> |
 | Rust | 1 | ▍ | 1.2k | #6 <a href="https://github.com/Xoshbin/asyar">Xoshbin/asyar</a> |
 | Objective-C | 1 | ▍ | 725 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
-| AutoHotkey | 1 | ▍ | 72 | #45 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
-| PowerShell | 1 | ▍ | 70 | #47 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
+| AutoHotkey | 1 | ▍ | 72 | #46 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
+| PowerShell | 1 | ▍ | 70 | #48 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
 | Jupyter Notebook | 1 | ▍ | 49 | #68 <a href="https://github.com/TheAIDojo/Machine_Learning_Bootcamp">TheAIDojo/Machine&#95;Learning&#95;Bootcamp</a> |
 | Hack | 1 | ▍ | 48 | #69 <a href="https://github.com/JUSTSAIF/SNAPCHAT-SPAM">JUSTSAIF/SNAPCHAT-SPAM</a> |
 | Go | 1 | ▍ | 36 | #91 <a href="https://github.com/ahsifer/goxdp">ahsifer/goxdp</a> |

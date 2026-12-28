@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/penberg"><img src="https://avatars.githubusercontent.com/u/81939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/penberg"><b>Pekka Enberg</b></a><br><sub>&#64;penberg</sub></td>
-<td align="right"><b>2,053</b></td>
+<td align="right"><b>2,054</b></td>
 <td align="right">47</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -900,18 +900,18 @@
 | 258 | [Jarmo Isotalo](https://github.com/jamo) <sub>&#64;jamo</sub> | **144** | 154 | <sub>Helsinki, Finland</sub> |
 | 259 | [Daniela Guerrato](https://github.com/daniguerrato) <sub>&#64;daniguerrato</sub> | **144** | 3 | <sub>Finland</sub> |
 | 260 | [Sampo Kivistö](https://github.com/Havunen) <sub>&#64;Havunen</sub> | **143** | 149 | <sub>Finland</sub> |
-| 261 | [Eetu Tuomala](https://github.com/laardee) <sub>&#64;laardee</sub> | **143** | 83 | <sub>Helsinki, Finland</sub> |
-| 262 | [Tomi Paananen](https://github.com/tompaana) <sub>&#64;tompaana</sub> | **143** | 29 | <sub>Tampere, Finland</sub> |
-| 263 | [Kissa](https://github.com/Meckazin) <sub>&#64;Meckazin</sub> | **143** | 7 | <sub>Finland</sub> |
-| 264 | [Houssem MENHOUR](https://github.com/husmen) <sub>&#64;husmen</sub> | **142** | 86 | <sub>Helsinki, Finland</sub> |
+| 261 | [Houssem MENHOUR](https://github.com/husmen) <sub>&#64;husmen</sub> | **143** | 86 | <sub>Helsinki, Finland</sub> |
+| 262 | [Eetu Tuomala](https://github.com/laardee) <sub>&#64;laardee</sub> | **143** | 83 | <sub>Helsinki, Finland</sub> |
+| 263 | [Tomi Paananen](https://github.com/tompaana) <sub>&#64;tompaana</sub> | **143** | 29 | <sub>Tampere, Finland</sub> |
+| 264 | [Kissa](https://github.com/Meckazin) <sub>&#64;Meckazin</sub> | **143** | 7 | <sub>Finland</sub> |
 | 265 | [Martin Kankaanranta](https://github.com/norkator) <sub>&#64;norkator</sub> | **142** | 43 | <sub>Finland</sub> |
 | 266 | [Joosua Santasalo](https://github.com/jsa2) <sub>&#64;jsa2</sub> | **142** | 26 | <sub>Finland</sub> |
 | 267 | [Mike Arvela](https://github.com/mieky) <sub>&#64;mieky</sub> | **141** | 53 | <sub>Tampere, Finland</sub> |
 | 268 | [Thiago Ferreira](https://github.com/ThiagoFerreir4) <sub>&#64;ThiagoFerreir4</sub> | **141** | 39 | <sub>Helsinki, Finland</sub> |
 | 269 | [Dave Whipp](https://github.com/davewhipp) <sub>&#64;davewhipp</sub> | **141** | 22 | <sub>Helsinki, Finland</sub> |
-| 270 | [Jaakko Luttinen](https://github.com/jluttine) <sub>&#64;jluttine</sub> | **140** | 112 | <sub>Finland</sub> |
-| 271 | [Sami Männistö](https://github.com/smannist) <sub>&#64;smannist</sub> | **139** | 26 | <sub>Helsinki, Finland</sub> |
-| 272 | [Krisjanis Rijnieks](https://github.com/kr15h) <sub>&#64;kr15h</sub> | **138** | 160 | <sub>Helsinki, Finland</sub> |
+| 270 | [Jaakko Luttinen](https://github.com/jluttine) <sub>&#64;jluttine</sub> | **140** | 113 | <sub>Finland</sub> |
+| 271 | [Krisjanis Rijnieks](https://github.com/kr15h) <sub>&#64;kr15h</sub> | **138** | 160 | <sub>Helsinki, Finland</sub> |
+| 272 | [Sami Männistö](https://github.com/smannist) <sub>&#64;smannist</sub> | **138** | 26 | <sub>Helsinki, Finland</sub> |
 | 273 | [Jouni Koivuviita](https://github.com/jouni) <sub>&#64;jouni</sub> | **137** | 29 | <sub>Turku, Finland</sub> |
 | 274 | [Teemu Hakala](https://github.com/teemu-hakala) <sub>&#64;teemu-hakala</sub> | **137** | 20 | <sub>Helsinki, Finland</sub> |
 | 275 | [Vesa Laakso](https://github.com/valscion) <sub>&#64;valscion</sub> | **136** | 136 | <sub>Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,463 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,466 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

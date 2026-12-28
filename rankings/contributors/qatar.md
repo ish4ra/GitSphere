@@ -1330,14 +1330,14 @@
 | 486 | [wassim abouda](https://github.com/aboudawassim) <sub>&#64;aboudawassim</sub> | **23** | 16 | 0 | 0 | 0 |
 | 487 | [Motasim Emad](https://github.com/MotasimEmad) <sub>&#64;MotasimEmad</sub> | **23** | 15 | 1 | 0 | 0 |
 | 488 | [Rofhiwa Nekhudzhiga](https://github.com/RofhiwaKN) <sub>&#64;RofhiwaKN</sub> | **23** | 12 | 0 | 0 | 0 |
-| 489 | [Mahalli Labs](https://github.com/hamdatn) <sub>&#64;hamdatn</sub> | **22** | 21 | 0 | 0 | 0 |
-| 490 | [Muhammad Ahmed](https://github.com/macyy17) <sub>&#64;macyy17</sub> | **22** | 20 | 0 | 0 | 0 |
-| 491 | [DAVID OLUWASEGUN OGUNSANWO](https://github.com/DAVID-OLU) <sub>&#64;DAVID-OLU</sub> | **22** | 19 | 0 | 0 | 0 |
-| 492 | [Shishira Sathish](https://github.com/shishirasathish98-dotcom) <sub>&#64;shishirasathish98-dotcom</sub> | **22** | 18 | 0 | 0 | 0 |
-| 493 | [Amir Nasr](https://github.com/VoidZero69) <sub>&#64;VoidZero69</sub> | **22** | 17 | 0 | 0 | 0 |
-| 494 | [Suzain75](https://github.com/Suzain75) <sub>&#64;Suzain75</sub> | **22** | 17 | 0 | 0 | 0 |
-| 495 | [Manzoor Rumi](https://github.com/ManzoorRumi) <sub>&#64;ManzoorRumi</sub> | **22** | 12 | 2 | 0 | 0 |
-| 496 | [Aa&#95;dhil](https://github.com/Aadhil728) <sub>&#64;Aadhil728</sub> | **22** | 8 | 4 | 0 | 0 |
+| 489 | [Aa&#95;dhil](https://github.com/Aadhil728) <sub>&#64;Aadhil728</sub> | **23** | 8 | 4 | 0 | 0 |
+| 490 | [Mahalli Labs](https://github.com/hamdatn) <sub>&#64;hamdatn</sub> | **22** | 21 | 0 | 0 | 0 |
+| 491 | [Muhammad Ahmed](https://github.com/macyy17) <sub>&#64;macyy17</sub> | **22** | 20 | 0 | 0 | 0 |
+| 492 | [DAVID OLUWASEGUN OGUNSANWO](https://github.com/DAVID-OLU) <sub>&#64;DAVID-OLU</sub> | **22** | 19 | 0 | 0 | 0 |
+| 493 | [Shishira Sathish](https://github.com/shishirasathish98-dotcom) <sub>&#64;shishirasathish98-dotcom</sub> | **22** | 18 | 0 | 0 | 0 |
+| 494 | [Amir Nasr](https://github.com/VoidZero69) <sub>&#64;VoidZero69</sub> | **22** | 17 | 0 | 0 | 0 |
+| 495 | [Suzain75](https://github.com/Suzain75) <sub>&#64;Suzain75</sub> | **22** | 17 | 0 | 0 | 0 |
+| 496 | [Manzoor Rumi](https://github.com/ManzoorRumi) <sub>&#64;ManzoorRumi</sub> | **22** | 12 | 2 | 0 | 0 |
 | 497 | [Rajkumar Ramasamy](https://github.com/rajkumarr1977) <sub>&#64;rajkumarr1977</sub> | **22** | 7 | 0 | 0 | 0 |
 | 498 | [Karyl Anne Melendres](https://github.com/krlanmlnrs) <sub>&#64;krlanmlnrs</sub> | **21** | 20 | 0 | 0 | 0 |
 | 499 | [Ebenezer Binfor](https://github.com/Binforeben) <sub>&#64;Binforeben</sub> | **21** | 19 | 0 | 0 | 0 |
@@ -1416,20 +1416,20 @@
 | 564 | [Favian Mauricio Varela Gutierrez](https://github.com/favianvarela) <sub>&#64;favianvarela</sub> | **15** | 12 | 0 | 0 | 0 |
 | 565 | [Aysar A Hirz Allah](https://github.com/Hirzo0o) <sub>&#64;Hirzo0o</sub> | **15** | 11 | 1 | 0 | 0 |
 | 566 | [Shalini Senthil](https://github.com/shalini-senthil) <sub>&#64;shalini-senthil</sub> | **15** | 11 | 0 | 0 | 0 |
-| 567 | [Wesam Alaeldin Mohamed Mohamed Ahmed](https://github.com/WesamA73) <sub>&#64;WesamA73</sub> | **15** | 10 | 0 | 0 | 0 |
-| 568 | [Saieed Rahman](https://github.com/sr-massum) <sub>&#64;sr-massum</sub> | **15** | 9 | 1 | 0 | 0 |
-| 569 | [Sruthy S Rajan](https://github.com/sruthysrajan) <sub>&#64;sruthysrajan</sub> | **15** | 8 | 6 | 0 | 0 |
-| 570 | [Nazeer Abdulrahiman](https://github.com/nabdulrahiman) <sub>&#64;nabdulrahiman</sub> | **15** | 3 | 0 | 0 | 0 |
-| 571 | [M7Ray](https://github.com/M7Ray) <sub>&#64;M7Ray</sub> | **14** | 14 | 0 | 0 | 0 |
-| 572 | [Omar Shafie](https://github.com/OmarShafie) <sub>&#64;OmarShafie</sub> | **14** | 12 | 1 | 0 | 0 |
-| 573 | [Romaan Khan](https://github.com/romaan-khan) <sub>&#64;romaan-khan</sub> | **14** | 12 | 0 | 0 | 0 |
-| 574 | [Yaseen Ali Shah](https://github.com/yaseenkhattak90) <sub>&#64;yaseenkhattak90</sub> | **14** | 12 | 0 | 0 | 0 |
-| 575 | [Mohammadh Umair](https://github.com/MohammadhUmair) <sub>&#64;MohammadhUmair</sub> | **14** | 11 | 0 | 0 | 0 |
-| 576 | [Ezekiel Oladejo](https://github.com/iamwebwiz) <sub>&#64;iamwebwiz</sub> | **14** | 10 | 2 | 1 | 0 |
-| 577 | [Karsten Suhre](https://github.com/karstensuhre) <sub>&#64;karstensuhre</sub> | **14** | 10 | 1 | 0 | 1 |
-| 578 | [iyad-salameh](https://github.com/iyad-salameh) <sub>&#64;iyad-salameh</sub> | **14** | 10 | 0 | 0 | 0 |
-| 579 | [Muhammed Ashmil](https://github.com/Ashmil1110) <sub>&#64;Ashmil1110</sub> | **14** | 10 | 0 | 0 | 0 |
-| 580 | [muhammed adnaj](https://github.com/Adnaj) <sub>&#64;Adnaj</sub> | **14** | 9 | 0 | 0 | 0 |
+| 567 | [muhammed adnaj](https://github.com/Adnaj) <sub>&#64;Adnaj</sub> | **15** | 10 | 0 | 0 | 0 |
+| 568 | [Wesam Alaeldin Mohamed Mohamed Ahmed](https://github.com/WesamA73) <sub>&#64;WesamA73</sub> | **15** | 10 | 0 | 0 | 0 |
+| 569 | [Saieed Rahman](https://github.com/sr-massum) <sub>&#64;sr-massum</sub> | **15** | 9 | 1 | 0 | 0 |
+| 570 | [Sruthy S Rajan](https://github.com/sruthysrajan) <sub>&#64;sruthysrajan</sub> | **15** | 8 | 6 | 0 | 0 |
+| 571 | [Nazeer Abdulrahiman](https://github.com/nabdulrahiman) <sub>&#64;nabdulrahiman</sub> | **15** | 3 | 0 | 0 | 0 |
+| 572 | [M7Ray](https://github.com/M7Ray) <sub>&#64;M7Ray</sub> | **14** | 14 | 0 | 0 | 0 |
+| 573 | [Omar Shafie](https://github.com/OmarShafie) <sub>&#64;OmarShafie</sub> | **14** | 12 | 1 | 0 | 0 |
+| 574 | [Romaan Khan](https://github.com/romaan-khan) <sub>&#64;romaan-khan</sub> | **14** | 12 | 0 | 0 | 0 |
+| 575 | [Yaseen Ali Shah](https://github.com/yaseenkhattak90) <sub>&#64;yaseenkhattak90</sub> | **14** | 12 | 0 | 0 | 0 |
+| 576 | [Mohammadh Umair](https://github.com/MohammadhUmair) <sub>&#64;MohammadhUmair</sub> | **14** | 11 | 0 | 0 | 0 |
+| 577 | [Ezekiel Oladejo](https://github.com/iamwebwiz) <sub>&#64;iamwebwiz</sub> | **14** | 10 | 2 | 1 | 0 |
+| 578 | [Karsten Suhre](https://github.com/karstensuhre) <sub>&#64;karstensuhre</sub> | **14** | 10 | 1 | 0 | 1 |
+| 579 | [iyad-salameh](https://github.com/iyad-salameh) <sub>&#64;iyad-salameh</sub> | **14** | 10 | 0 | 0 | 0 |
+| 580 | [Muhammed Ashmil](https://github.com/Ashmil1110) <sub>&#64;Ashmil1110</sub> | **14** | 10 | 0 | 0 | 0 |
 | 581 | [Francis Simy Nazareth](https://github.com/francisnazareth) <sub>&#64;francisnazareth</sub> | **14** | 7 | 0 | 0 | 0 |
 | 582 | [Ibrahim Hamad](https://github.com/IbrahimHamad97) <sub>&#64;IbrahimHamad97</sub> | **14** | 7 | 0 | 0 | 0 |
 | 583 | [mohamed ayman yeddes](https://github.com/ayyans) <sub>&#64;ayyans</sub> | **14** | 6 | 2 | 0 | 0 |

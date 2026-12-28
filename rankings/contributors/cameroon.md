@@ -602,21 +602,21 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/ken-morel"><img src="https://avatars.githubusercontent.com/u/137279923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken-morel"><b>Engon Ken Morel</b></a><br><sub>&#64;ken-morel · 147 followers</sub></td>
-<td align="right"><b>880</b></td>
-<td align="right">798</td>
-<td align="right">33</td>
-<td align="right">0</td>
-<td align="right">30</td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/EdwinTchakounte"><img src="https://avatars.githubusercontent.com/u/121841802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdwinTchakounte"><b>TCHAMBA TCHAKOUNTE</b></a><br><sub>&#64;EdwinTchakounte · 0 followers</sub></td>
 <td align="right"><b>875</b></td>
 <td align="right">809</td>
 <td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/ken-morel"><img src="https://avatars.githubusercontent.com/u/137279923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken-morel"><b>Engon Ken Morel</b></a><br><sub>&#64;ken-morel · 147 followers</sub></td>
+<td align="right"><b>865</b></td>
+<td align="right">753</td>
+<td align="right">29</td>
+<td align="right">0</td>
+<td align="right">66</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -1153,9 +1153,9 @@
 | 309 | [Gédéon Rodrigue Poudjoum Leutcho](https://github.com/poudjoum) <sub>&#64;poudjoum</sub> | **203** | 151 | 51 | 0 | 0 |
 | 310 | [Paul Mairo](https://github.com/RMPR) <sub>&#64;RMPR</sub> | **203** | 137 | 27 | 25 | 3 |
 | 311 | [Boris Mbarga](https://github.com/elhmn) <sub>&#64;elhmn</sub> | **203** | 129 | 37 | 21 | 15 |
-| 312 | [ENOW EWEH MAC BRENDA](https://github.com/Enow-brenda) <sub>&#64;Enow-brenda</sub> | **201** | 179 | 10 | 0 | 0 |
-| 313 | [Yopa Nelly](https://github.com/YopaNelly) <sub>&#64;YopaNelly</sub> | **201** | 178 | 4 | 0 | 5 |
-| 314 | [Muyah Gaious Angwe](https://github.com/MUYAHGaious) <sub>&#64;MUYAHGaious</sub> | **200** | 185 | 2 | 0 | 0 |
+| 312 | [Yopa Nelly](https://github.com/YopaNelly) <sub>&#64;YopaNelly</sub> | **201** | 178 | 4 | 0 | 5 |
+| 313 | [Muyah Gaious Angwe](https://github.com/MUYAHGaious) <sub>&#64;MUYAHGaious</sub> | **200** | 185 | 2 | 0 | 0 |
+| 314 | [ENOW EWEH MAC BRENDA](https://github.com/Enow-brenda) <sub>&#64;Enow-brenda</sub> | **200** | 179 | 10 | 0 | 0 |
 | 315 | [Stéphane Armand](https://github.com/stephane888) <sub>&#64;stephane888</sub> | **199** | 199 | 0 | 0 | 0 |
 | 316 | [Tchouala Nodem Borel](https://github.com/NodemBorel) <sub>&#64;NodemBorel</sub> | **199** | 196 | 0 | 0 | 0 |
 | 317 | [jameskl237](https://github.com/jameskl237) <sub>&#64;jameskl237</sub> | **199** | 163 | 25 | 0 | 0 |

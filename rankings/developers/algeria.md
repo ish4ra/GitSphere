@@ -744,8 +744,8 @@
 | 110 | [Habib ouldmoussa](https://github.com/Habibouldmoussa) <sub>&#64;Habibouldmoussa</sub> | **144** | 32 | <sub>Alger</sub> |
 | 111 | [BAHRI Abdelhak](https://github.com/Abdelhak-Bahri) <sub>&#64;Abdelhak-Bahri</sub> | **143** | 73 | <sub>Algiers</sub> |
 | 112 | [Khaldi Ameur](https://github.com/KhaldiAmer) <sub>&#64;KhaldiAmer</sub> | **143** | 32 | <sub>Algeria</sub> |
-| 113 | [Dina Taklit](https://github.com/DinaTaklit) <sub>&#64;DinaTaklit</sub> | **142** | 112 | <sub>Setif, Algeria</sub> |
-| 114 | [Abderaouf Louggani](https://github.com/rx0f) <sub>&#64;rx0f</sub> | **141** | 22 | <sub>Bouira, Algeria</sub> |
+| 113 | [Abderaouf Louggani](https://github.com/rx0f) <sub>&#64;rx0f</sub> | **143** | 22 | <sub>Bouira, Algeria</sub> |
+| 114 | [Dina Taklit](https://github.com/DinaTaklit) <sub>&#64;DinaTaklit</sub> | **142** | 112 | <sub>Setif, Algeria</sub> |
 | 115 | [Mohammed Benotmane](https://github.com/Mohammed-Benotmane) <sub>&#64;Mohammed-Benotmane</sub> | **139** | 52 | <sub>Oran,Algeria</sub> |
 | 116 | [Abdallah Mehiz](https://github.com/abdallahmehiz) <sub>&#64;abdallahmehiz</sub> | **139** | 29 | <sub>Algeria</sub> |
 | 117 | [Ayman Nedjmeddine](https://github.com/IOAyman) <sub>&#64;IOAyman</sub> | **137** | 118 | <sub>Algeria</sub> |
@@ -1670,7 +1670,7 @@
 | Oran | 36 | ██▌ | #115 <a href="https://github.com/Mohammed-Benotmane">&#64;Mohammed-Benotmane</a> |
 | Constantine | 12 | ▉ | #20 <a href="https://github.com/nacerkraa">&#64;nacerkraa</a> |
 | Bejaia | 12 | ▉ | #99 <a href="https://github.com/mondher0">&#64;mondher0</a> |
-| Setif | 12 | ▉ | #113 <a href="https://github.com/DinaTaklit">&#64;DinaTaklit</a> |
+| Setif | 12 | ▉ | #114 <a href="https://github.com/DinaTaklit">&#64;DinaTaklit</a> |
 | Tiaret | 10 | ▊ | #9 <a href="https://github.com/Younes-Charfaoui">&#64;Younes-Charfaoui</a> |
 | Annaba | 10 | ▊ | #32 <a href="https://github.com/01walid">&#64;01walid</a> |
 | Batna | 8 | ▌ | #287 <a href="https://github.com/BadreddineZatout">&#64;BadreddineZatout</a> |

@@ -5,7 +5,7 @@
 "country": {"code":"GF","name":"French Guiana","slug":"french-guiana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":81,"measuredAccounts":80,"measurementBacklog":1,"window":{"from":"2025-12-23T07:00:00Z","to":"2026-12-23T07:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":2,"terms":35,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":81,"measuredAccounts":80,"measurementBacklog":1,"window":{"from":"2025-12-23T07:00:00Z","to":"2026-12-23T07:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":5,"terms":35,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjUwMjk1NTc3","login":"R3n1er","name":"Alban R3nR","url":"https://github.com/R3n1er","avatarUrl":"https://avatars.githubusercontent.com/u/50295577?s=80&v=4","followers":0,"publicRepos":31,"location":"Cayenne, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28","contributions":{"public":552,"commits":429,"pullRequests":122,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-23T07:00:00Z","windowTo":"2026-12-23T07:00:00Z","measuredOn":"2026-12-23"}},
   {"rank":2,"id":"MDQ6VXNlcjc5NDQ2MDQ=","login":"highotutorn","name":"Dawn Alexander","url":"https://github.com/highotutorn","avatarUrl":"https://avatars.githubusercontent.com/u/7944604?s=80&v=4","followers":4,"publicRepos":17,"location":"Elizabethberg, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28","contributions":{"public":351,"commits":349,"pullRequests":2,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-24T09:00:00Z","windowTo":"2026-12-24T09:00:00Z","measuredOn":"2026-12-24"}},
@@ -40,8 +40,8 @@
   {"rank":31,"id":"U_kgDOCdZJow","login":"Nathanski973","name":"Nathan Morel","url":"https://github.com/Nathanski973","avatarUrl":"https://avatars.githubusercontent.com/u/165038499?s=80&v=4","followers":1,"publicRepos":1,"location":"French Guiana, Cayenne","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28","contributions":{"public":1,"commits":0,"pullRequests":1,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-22T19:00:00Z","windowTo":"2026-12-22T19:00:00Z","measuredOn":"2026-12-22"}},
   {"rank":32,"id":"U_kgDOEa0y9w","login":"aesdra83","name":"Esdra ALEXIS","url":"https://github.com/aesdra83","avatarUrl":"https://avatars.githubusercontent.com/u/296563447?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint-Laurent-du-Maroni, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-22T14:00:00Z","windowTo":"2026-12-22T14:00:00Z","measuredOn":"2026-12-22"}}
 ],
-"contentHash": "079ab0d72d0357e6",
-"updatedAt": "2026-12-28T19:56:19.193Z",
+"contentHash": "1cde134013f4f50a",
+"updatedAt": "2026-12-28T21:25:22.424Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T19:56:19.193Z"
+"generatedAt": "2026-12-28T21:25:22.424Z"
 }

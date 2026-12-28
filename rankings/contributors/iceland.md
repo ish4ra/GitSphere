@@ -692,6 +692,15 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/borgar"><img src="https://avatars.githubusercontent.com/u/21862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borgar"><b>Borgar</b></a><br><sub>&#64;borgar · 79 followers</sub></td>
+<td align="right"><b>778</b></td>
+<td align="right">603</td>
+<td align="right">93</td>
+<td align="right">57</td>
+<td align="right">22</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/sageapgeorgei"><img src="https://avatars.githubusercontent.com/u/35295404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sageapgeorgei"><b>sageapgeorgei</b></a><br><sub>&#64;sageapgeorgei · 0 followers</sub></td>
 <td align="right"><b>761</b></td>
 <td align="right">728</td>
@@ -700,7 +709,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Max77788"><img src="https://avatars.githubusercontent.com/u/103368224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Max77788"><b>Max Mat</b></a><br><sub>&#64;Max77788 · 7 followers</sub></td>
 <td align="right"><b>759</b></td>
 <td align="right">731</td>
@@ -709,22 +718,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/max-privatevoid"><img src="https://avatars.githubusercontent.com/u/55053574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/max-privatevoid"><b>Max</b></a><br><sub>&#64;max-privatevoid · 63 followers</sub></td>
 <td align="right"><b>753</b></td>
 <td align="right">631</td>
 <td align="right">53</td>
 <td align="right">37</td>
 <td align="right">29</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/borgar"><img src="https://avatars.githubusercontent.com/u/21862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borgar"><b>Borgar</b></a><br><sub>&#64;borgar · 79 followers</sub></td>
-<td align="right"><b>747</b></td>
-<td align="right">576</td>
-<td align="right">90</td>
-<td align="right">57</td>
-<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -881,15 +881,6 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/sveinbjornt"><img src="https://avatars.githubusercontent.com/u/654045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sveinbjornt"><b>Sveinbjorn Thordarson</b></a><br><sub>&#64;sveinbjornt · 610 followers</sub></td>
-<td align="right"><b>588</b></td>
-<td align="right">565</td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">5</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/seungminbluebox"><img src="https://avatars.githubusercontent.com/u/178783106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seungminbluebox"><b>박승민</b></a><br><sub>&#64;seungminbluebox · 1 followers</sub></td>
 <td align="right"><b>586</b></td>
 <td align="right">550</td>
@@ -898,7 +889,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/dalps"><img src="https://avatars.githubusercontent.com/u/96267363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalps"><b>Federico Dal Pio Luogo</b></a><br><sub>&#64;dalps · 20 followers</sub></td>
 <td align="right"><b>586</b></td>
 <td align="right">525</td>
@@ -907,7 +898,7 @@
 <td align="right">20</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/sigurdurhaukur"><img src="https://avatars.githubusercontent.com/u/56935611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sigurdurhaukur"><b>Sigurdur Haukur Birgisson</b></a><br><sub>&#64;sigurdurhaukur · 8 followers</sub></td>
 <td align="right"><b>583</b></td>
 <td align="right">479</td>
@@ -916,13 +907,22 @@
 <td align="right">37</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/ekasatriabahari"><img src="https://avatars.githubusercontent.com/u/39932698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ekasatriabahari"><b>Eka Satria Bahari</b></a><br><sub>&#64;ekasatriabahari · 0 followers</sub></td>
 <td align="right"><b>576</b></td>
 <td align="right">563</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/Harukili0321"><img src="https://avatars.githubusercontent.com/u/228295432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Harukili0321"><b>Harukili</b></a><br><sub>&#64;Harukili0321 · 2 followers</sub></td>
+<td align="right"><b>576</b></td>
+<td align="right">327</td>
+<td align="right">165</td>
+<td align="right">5</td>
+<td align="right">59</td>
 </tr>
 </tbody>
 </table>
@@ -934,7 +934,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Harukili](https://github.com/Harukili0321) <sub>&#64;Harukili0321</sub> | **576** | 327 | 165 | 5 | 59 |
+| 101 | [Sveinbjorn Thordarson](https://github.com/sveinbjornt) <sub>&#64;sveinbjornt</sub> | **575** | 553 | 17 | 0 | 4 |
 | 102 | [jalciné](https://github.com/jalcine) <sub>&#64;jalcine</sub> | **573** | 391 | 66 | 30 | 73 |
 | 103 | [Abolfazl](https://github.com/TheMRVX) <sub>&#64;TheMRVX</sub> | **555** | 380 | 95 | 2 | 63 |
 | 104 | [Ásdís Erna Guðmundsdóttir](https://github.com/disaerna) <sub>&#64;disaerna</sub> | **555** | 131 | 154 | 270 | 0 |
@@ -1903,10 +1903,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,116 discovered developers (816 awaiting measurement).
+- **Measured:** 1,300 of 2,121 discovered developers (821 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 55 of 107 in round 1.
+- **Location discovery:** term 58 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

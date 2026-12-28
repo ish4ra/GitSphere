@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/MuhammadiMirzo"><img src="https://avatars.githubusercontent.com/u/99860630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhammadiMirzo"><b>Muhammadjon Mirzoev</b></a><br><sub>&#64;MuhammadiMirzo</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">37</td>
 <td><sub>Dushanbe,Tajikistan</sub></td>
 </tr>

@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/mihai209"><img src="https://avatars.githubusercontent.com/u/251850463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mihai209"><b>Mihai</b></a><br><sub>&#64;mihai209</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">105</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -779,8 +779,8 @@
 | 145 | [Richard Vencu](https://github.com/rvencu) <sub>&#64;rvencu</sub> | **153** | 29 | <sub>Sibiu, Romania</sub> |
 | 146 | [Roland Bogosi](https://github.com/RoliSoft) <sub>&#64;RoliSoft</sub> | **152** | 32 | <sub>Târgu Mureș, Romania</sub> |
 | 147 | [Constantin Câmpean](https://github.com/costinEEST) <sub>&#64;costinEEST</sub> | **150** | 148 | <sub>Bucharest</sub> |
-| 148 | [Decebal Suiu](https://github.com/decebals) <sub>&#64;decebals</sub> | **147** | 37 | <sub>Bucharest</sub> |
-| 149 | [Daniel Gafni](https://github.com/danielgafni) <sub>&#64;danielgafni</sub> | **146** | 72 | <sub>Bucharest</sub> |
+| 148 | [Daniel Gafni](https://github.com/danielgafni) <sub>&#64;danielgafni</sub> | **147** | 72 | <sub>Bucharest</sub> |
+| 149 | [Decebal Suiu](https://github.com/decebals) <sub>&#64;decebals</sub> | **147** | 37 | <sub>Bucharest</sub> |
 | 150 | [Ihuoma NKechi Bridget](https://github.com/bridgetthnkechi87-cloud) <sub>&#64;bridgetthnkechi87-cloud</sub> | **146** | 32 | <sub>Cluj-Napoca Romania</sub> |
 | 151 | [CRISTIAN CIUREA](https://github.com/cristianciurea) <sub>&#64;cristianciurea</sub> | **144** | 3 | <sub>Bucharest, Romania</sub> |
 | 152 | [Liviu Epure](https://github.com/liviuepure) <sub>&#64;liviuepure</sub> | **143** | 336 | <sub>Romania</sub> |

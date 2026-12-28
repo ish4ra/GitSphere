@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/EVOLCORE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EVOLCORE/FalconEye-FPV"><b>EVOLCORE/FalconEye-FPV</b></a><br><sub>Autonomous AI FPV Drone System: Edge AI vision (YOLO11/TensorRT), visual tracking &amp; collision intercept, multi-drone ai…</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
@@ -767,7 +767,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 60 multi-repository owners are queued for expansion.
-- **Location discovery:** term 94 of 142 in round 1.
+- **Location discovery:** term 97 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

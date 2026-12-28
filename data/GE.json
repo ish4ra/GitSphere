@@ -5,7 +5,7 @@
 "country": {"code":"GE","name":"Georgia","slug":"georgia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":211,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":78,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":71,"terms":166,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":211,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":78,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":74,"terms":166,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOO2m7cw","name":"databasus","nameWithOwner":"databasus/databasus","url":"https://github.com/databasus/databasus","description":"PostgreSQL backup tool with Point-In-Time-Recovery and restore verification","stars":9520,"forks":638,"primaryLanguage":"Go","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-06-05T13:10:03Z","pushedAt":"2026-12-25T18:05:43Z","archived":false,"owner":{"login":"databasus","name":"Databasus","type":"User","url":"https://github.com/databasus","location":"Tbilisi, Georgin","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDIxNDU0MA==","name":"sinopia","nameWithOwner":"rlidwka/sinopia","url":"https://github.com/rlidwka/sinopia","description":"Private npm repository server","stars":5465,"forks":627,"primaryLanguage":"JavaScript","license":null,"createdAt":"2013-05-22T07:41:29Z","pushedAt":"2024-02-25T06:23:49Z","archived":false,"owner":{"login":"rlidwka","name":"Alex Kocharin","type":"User","url":"https://github.com/rlidwka","location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk5NzI0MzUyOA==","name":"react-native-user-inactivity","nameWithOwner":"jkomyno/react-native-user-inactivity","url":"https://github.com/jkomyno/react-native-user-inactivity","description":"Simple component that alerts when the user is inactive (i.e. when the App surface hasn't been touched for X ms)","stars":217,"forks":53,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2017-07-14T14:40:12Z","pushedAt":"2024-05-30T05:41:19Z","archived":false,"owner":{"login":"jkomyno","name":"Alberto Schiabel","type":"User","url":"https://github.com/jkomyno","location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNjQyNTU0NTI=","name":"homebrew-docker-virtualbox","nameWithOwner":"serhiicherepanov/homebrew-docker-virtualbox","url":"https://github.com/serhiicherepanov/homebrew-docker-virtualbox","description":"Docker workaround for Ryzentosh (AMD based Hackintosh)","stars":211,"forks":18,"primaryLanguage":"Shell","license":null,"createdAt":"2020-05-15T17:22:18Z","pushedAt":"2026-02-01T23:18:36Z","archived":false,"owner":{"login":"serhiicherepanov","name":"S.Cherepanov","type":"User","url":"https://github.com/serhiicherepanov","location":"Batumi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "7faeea2387210b49",
-"updatedAt": "2026-12-28T18:26:50.786Z",
+"contentHash": "6b7d9839584b1b19",
+"updatedAt": "2026-12-28T21:25:22.424Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T18:26:50.786Z"
+"generatedAt": "2026-12-28T21:25:22.424Z"
 }

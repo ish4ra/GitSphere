@@ -367,7 +367,7 @@
   {"rank":358,"id":"MDQ6VXNlcjE5MzMxNDA5","login":"constantinosgeorgiou","name":"Constantinos Georgiou","url":"https://github.com/constantinosgeorgiou","avatarUrl":"https://avatars.githubusercontent.com/u/19331409?s=80&v=4","followers":25,"publicRepos":71,"location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":359,"id":"MDQ6VXNlcjExOTM4MTc=","login":"Mavrin","name":"Konstantin Krivlenia","url":"https://github.com/Mavrin","avatarUrl":"https://avatars.githubusercontent.com/u/1193817?s=80&v=4","followers":25,"publicRepos":71,"location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":360,"id":"MDQ6VXNlcjE4MDA4OTk=","login":"MontakOleg","name":null,"url":"https://github.com/MontakOleg","avatarUrl":"https://avatars.githubusercontent.com/u/1800899?s=80&v=4","followers":25,"publicRepos":66,"location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":361,"id":"MDQ6VXNlcjcwMDE0Mg==","login":"AyumuKasuga","name":"Andrei Kostakov","url":"https://github.com/AyumuKasuga","avatarUrl":"https://avatars.githubusercontent.com/u/700142?s=80&v=4","followers":25,"publicRepos":49,"location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
+  {"rank":361,"id":"MDQ6VXNlcjcwMDE0Mg==","login":"AyumuKasuga","name":"Andrei Kostakov","url":"https://github.com/AyumuKasuga","avatarUrl":"https://avatars.githubusercontent.com/u/700142?s=80&v=4","followers":25,"publicRepos":49,"location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":362,"id":"MDQ6VXNlcjIzMzk1NQ==","login":"atr0t0s","name":"George Violaris","url":"https://github.com/atr0t0s","avatarUrl":"https://avatars.githubusercontent.com/u/233955?s=80&v=4","followers":25,"publicRepos":44,"location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":363,"id":"MDQ6VXNlcjExOTY2MTU3","login":"artuskg","name":"Artus Krohn-Grimberghe","url":"https://github.com/artuskg","avatarUrl":"https://avatars.githubusercontent.com/u/11966157?s=80&v=4","followers":25,"publicRepos":43,"location":"Larnaca, Cyprus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":364,"id":"MDQ6VXNlcjMwOTgxNDEz","login":"lounah","name":"Maxim","url":"https://github.com/lounah","avatarUrl":"https://avatars.githubusercontent.com/u/30981413?s=80&v=4","followers":25,"publicRepos":42,"location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjMzMTQy","login":"matteo107","name":"Matteo B","url":"https://github.com/matteo107","avatarUrl":"https://avatars.githubusercontent.com/u/33142?s=80&v=4","followers":8,"publicRepos":44,"location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":1000,"id":"MDQ6VXNlcjU4OTgzOTA=","login":"OlegPanfyorov","name":"Oleg Panfyorov","url":"https://github.com/OlegPanfyorov","avatarUrl":"https://avatars.githubusercontent.com/u/5898390?s=80&v=4","followers":8,"publicRepos":42,"location":"Cyprus, Limassol","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "a9b352275e0a36f6",
-"updatedAt": "2026-12-28T20:41:11.087Z",
+"contentHash": "bedecb5fb5095864",
+"updatedAt": "2026-12-28T21:25:22.424Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T20:41:11.087Z"
+"generatedAt": "2026-12-28T21:25:22.424Z"
 }

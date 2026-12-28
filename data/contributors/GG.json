@@ -5,7 +5,7 @@
 "country": {"code":"GG","name":"Guernsey","slug":"guernsey"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":153,"measuredAccounts":153,"measurementBacklog":0,"window":{"from":"2025-12-23T07:00:00Z","to":"2026-12-23T07:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":13,"terms":24,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":153,"measuredAccounts":153,"measurementBacklog":0,"window":{"from":"2025-12-23T07:00:00Z","to":"2026-12-23T07:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":16,"terms":24,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjExODk1MQ==","login":"damieng","name":"Damien Guard","url":"https://github.com/damieng","avatarUrl":"https://avatars.githubusercontent.com/u/118951?s=80&v=4","followers":776,"publicRepos":44,"location":"Guernsey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28","contributions":{"public":3267,"commits":2840,"pullRequests":296,"reviews":119,"issues":6,"repositories":5,"windowFrom":"2025-12-23T07:00:00Z","windowTo":"2026-12-23T07:00:00Z","measuredOn":"2026-12-23"}},
   {"rank":2,"id":"U_kgDOBYkB8g","login":"AndyRKeys","name":"Andy Keys","url":"https://github.com/AndyRKeys","avatarUrl":"https://avatars.githubusercontent.com/u/92865010?s=80&v=4","followers":0,"publicRepos":10,"location":"Guernsey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28","contributions":{"public":1494,"commits":818,"pullRequests":339,"reviews":13,"issues":322,"repositories":2,"windowFrom":"2025-12-23T07:00:00Z","windowTo":"2026-12-23T07:00:00Z","measuredOn":"2026-12-23"}},
@@ -61,8 +61,8 @@
   {"rank":52,"id":"U_kgDOD16_vg","login":"subtonefm","name":"Matt du Jardin","url":"https://github.com/subtonefm","avatarUrl":"https://avatars.githubusercontent.com/u/257867710?s=80&v=4","followers":0,"publicRepos":0,"location":"Guernsey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-22T14:00:00Z","windowTo":"2026-12-22T14:00:00Z","measuredOn":"2026-12-22"}},
   {"rank":53,"id":"U_kgDOC_EUOA","login":"xenopathie","name":"Guest","url":"https://github.com/xenopathie","avatarUrl":"https://avatars.githubusercontent.com/u/200348728?s=80&v=4","followers":0,"publicRepos":5,"location":"Guernesey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-28T08:00:00Z","windowTo":"2026-12-28T08:00:00Z","measuredOn":"2026-12-28"}}
 ],
-"contentHash": "8c3336116d36717f",
-"updatedAt": "2026-12-28T18:26:50.786Z",
+"contentHash": "6084953adac97063",
+"updatedAt": "2026-12-28T21:25:22.424Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T18:26:50.786Z"
+"generatedAt": "2026-12-28T21:25:22.424Z"
 }

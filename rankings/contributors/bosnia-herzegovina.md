@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/pr0h0"><img src="https://avatars.githubusercontent.com/u/33128352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pr0h0"><b>Abdulah Proho</b></a><br><sub>&#64;pr0h0 · 11 followers</sub></td>
-<td align="right"><b>4,424</b></td>
-<td align="right">3,646</td>
-<td align="right">748</td>
+<td align="right"><b>4,464</b></td>
+<td align="right">3,659</td>
+<td align="right">775</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -521,6 +521,15 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/hllvc"><img src="https://avatars.githubusercontent.com/u/10849058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hllvc"><b>Adis</b></a><br><sub>&#64;hllvc · 18 followers</sub></td>
+<td align="right"><b>503</b></td>
+<td align="right">472</td>
+<td align="right">22</td>
+<td align="right">3</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/CamdzicAlden"><img src="https://avatars.githubusercontent.com/u/213781947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CamdzicAlden"><b>Alden</b></a><br><sub>&#64;CamdzicAlden · 9 followers</sub></td>
 <td align="right"><b>478</b></td>
 <td align="right">420</td>
@@ -529,7 +538,7 @@
 <td align="right">48</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Haris0059"><img src="https://avatars.githubusercontent.com/u/183728070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Haris0059"><b>Haris Skeledžija</b></a><br><sub>&#64;Haris0059 · 6 followers</sub></td>
 <td align="right"><b>476</b></td>
 <td align="right">438</td>
@@ -538,7 +547,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mstijak"><b>Marko Stijak</b></a><br><sub>&#64;mstijak · 39 followers</sub></td>
 <td align="right"><b>473</b></td>
 <td align="right">392</td>
@@ -547,7 +556,7 @@
 <td align="right">24</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/ZlatanOmerovic"><img src="https://avatars.githubusercontent.com/u/9628486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZlatanOmerovic"><b>Zlatan Omerović</b></a><br><sub>&#64;ZlatanOmerovic · 11 followers</sub></td>
 <td align="right"><b>470</b></td>
 <td align="right">428</td>
@@ -556,7 +565,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Aydhiny"><img src="https://avatars.githubusercontent.com/u/114747386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aydhiny"><b>Ajdin Mehmedović</b></a><br><sub>&#64;Aydhiny · 112 followers</sub></td>
 <td align="right"><b>467</b></td>
 <td align="right">444</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/admir23"><img src="https://avatars.githubusercontent.com/u/24646544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admir23"><b>Admir Kurtovic</b></a><br><sub>&#64;admir23 · 9 followers</sub></td>
 <td align="right"><b>466</b></td>
 <td align="right">464</td>
@@ -574,22 +583,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/ahmed-razic"><img src="https://avatars.githubusercontent.com/u/23383845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-razic"><b>Ahmed Razic</b></a><br><sub>&#64;ahmed-razic · 0 followers</sub></td>
 <td align="right"><b>464</b></td>
 <td align="right">428</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/hllvc"><img src="https://avatars.githubusercontent.com/u/10849058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hllvc"><b>Adis</b></a><br><sub>&#64;hllvc · 18 followers</sub></td>
-<td align="right"><b>460</b></td>
-<td align="right">431</td>
-<td align="right">20</td>
-<td align="right">3</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -956,9 +956,9 @@
 | 120 | [Enis Adilović](https://github.com/eadilovic1) <sub>&#64;eadilovic1</sub> | **255** | 213 | 37 | 2 | 0 |
 | 121 | [Redzad Bakalovic — Workflow Alpha](https://github.com/Reggiebro) <sub>&#64;Reggiebro</sub> | **255** | 117 | 72 | 0 | 11 |
 | 122 | [Elvira Delić](https://github.com/elviradelic) <sub>&#64;elviradelic</sub> | **253** | 203 | 30 | 0 | 0 |
-| 123 | [Emrah Veladžić](https://github.com/EmrahVeladzic) <sub>&#64;EmrahVeladzic</sub> | **250** | 237 | 12 | 0 | 0 |
-| 124 | [Faris](https://github.com/GoodmanFaris) <sub>&#64;GoodmanFaris</sub> | **250** | 236 | 0 | 0 | 0 |
-| 125 | [Leo Petrović](https://github.com/mapokapo) <sub>&#64;mapokapo</sub> | **249** | 237 | 2 | 3 | 1 |
+| 123 | [Leo Petrović](https://github.com/mapokapo) <sub>&#64;mapokapo</sub> | **252** | 239 | 2 | 3 | 1 |
+| 124 | [Emrah Veladžić](https://github.com/EmrahVeladzic) <sub>&#64;EmrahVeladzic</sub> | **250** | 237 | 12 | 0 | 0 |
+| 125 | [Faris](https://github.com/GoodmanFaris) <sub>&#64;GoodmanFaris</sub> | **250** | 236 | 0 | 0 | 0 |
 | 126 | [Sead Mulahasanović](https://github.com/mulahasanovic) <sub>&#64;mulahasanovic</sub> | **247** | 149 | 18 | 7 | 72 |
 | 127 | [Hajrudin Imamovic](https://github.com/hajruuudin) <sub>&#64;hajruuudin</sub> | **244** | 201 | 35 | 0 | 1 |
 | 128 | [Anur Zjakić](https://github.com/AnurZ) <sub>&#64;AnurZ</sub> | **243** | 208 | 31 | 0 | 0 |
@@ -1811,7 +1811,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Maid Čorbić](https://github.com/MaidCorbic) <sub>&#64;MaidCorbic</sub> | **1,382** | #1 |
 | 🥈 | [Abdagić Hamza](https://github.com/ghostrider0470) <sub>&#64;ghostrider0470</sub> | **887** | #7 |
-| 🥉 | [Abdulah Proho](https://github.com/pr0h0) <sub>&#64;pr0h0</sub> | **748** | #4 |
+| 🥉 | [Abdulah Proho](https://github.com/pr0h0) <sub>&#64;pr0h0</sub> | **775** | #4 |
 | 4 | [Kerim Sabic](https://github.com/Kerim-Sabic) <sub>&#64;Kerim-Sabic</sub> | **432** | #2 |
 | 5 | [Omar Zunic](https://github.com/omznc) <sub>&#64;omznc</sub> | **361** | #11 |
 | 6 | [Sakib Hadžiavdić](https://github.com/sake92) <sub>&#64;sake92</sub> | **309** | #3 |

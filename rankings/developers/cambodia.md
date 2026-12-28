@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/longmenyoeung"><img src="https://avatars.githubusercontent.com/u/198239724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longmenyoeung"><b>Long Menyoeung</b></a><br><sub>&#64;longmenyoeung</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">36</td>
-<td><sub>cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/Than-Soryapongs"><img src="https://avatars.githubusercontent.com/u/138644897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Than-Soryapongs"><b>Soryapongs Than</b></a><br><sub>&#64;Than-Soryapongs</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">37</td>
 <td><sub>Phnom Penh</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/longmenyoeung"><img src="https://avatars.githubusercontent.com/u/198239724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longmenyoeung"><b>Long Menyoeung</b></a><br><sub>&#64;longmenyoeung</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">36</td>
+<td><sub>cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -444,38 +444,38 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/RaksaOC"><img src="https://avatars.githubusercontent.com/u/123465277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaksaOC"><b>Chanraksa Ory</b></a><br><sub>&#64;RaksaOC</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">36</td>
+<td><sub>Phnom Penh, Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/hassothea"><img src="https://avatars.githubusercontent.com/u/62893090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassothea"><b>Sothea</b></a><br><sub>&#64;hassothea</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">26</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/sophada"><img src="https://avatars.githubusercontent.com/u/65668798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sophada"><b>San Sophada</b></a><br><sub>&#64;sophada</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">10</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/petsereypanha"><img src="https://avatars.githubusercontent.com/u/104156851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petsereypanha"><b>SEREYPANHA</b></a><br><sub>&#64;petsereypanha</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">48</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/yuuslokrobjakkroval"><img src="https://avatars.githubusercontent.com/u/108858022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuuslokrobjakkroval"><b>iiTzKyuuu</b></a><br><sub>&#64;yuuslokrobjakkroval</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">6</td>
 <td><sub>Phnom Penh</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/RaksaOC"><img src="https://avatars.githubusercontent.com/u/123465277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaksaOC"><b>Chanraksa Ory</b></a><br><sub>&#64;RaksaOC</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">34</td>
-<td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -1681,7 +1681,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 42 of 174 in round 2.
+- **Location discovery:** term 45 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

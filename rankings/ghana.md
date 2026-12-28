@@ -291,8 +291,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/cutlass"><b>1mrnewton/cutlass</b></a><br><sub>A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in AI agent a…</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">25</td>
+<td align="right"><b>141</b></td>
+<td align="right">26</td>
 <td>Rust</td>
 </tr>
 <tr>

@@ -841,8 +841,8 @@
 | 207 | [Juan José Scarafía](https://github.com/jjscarafia) <sub>&#64;jjscarafia</sub> | **202** | 62 | <sub>Rosario, Argentina</sub> |
 | 208 | [Bastian Greshake Tzovaras](https://github.com/gedankenstuecke) <sub>&#64;gedankenstuecke</sub> | **201** | 171 | <sub>Argentina</sub> |
 | 209 | [feliam](https://github.com/feliam) <sub>&#64;feliam</sub> | **201** | 31 | <sub>Argentina</sub> |
-| 210 | [PH Reda](https://github.com/phreda4) <sub>&#64;phreda4</sub> | **200** | 24 | <sub>Argentina</sub> |
-| 211 | [Fer Alarcon](https://github.com/feralarcon1995) <sub>&#64;feralarcon1995</sub> | **199** | 95 | <sub>Ramos Mejia, Buenos Aires , Arg…</sub> |
+| 210 | [Fer Alarcon](https://github.com/feralarcon1995) <sub>&#64;feralarcon1995</sub> | **199** | 95 | <sub>Ramos Mejia, Buenos Aires , Arg…</sub> |
+| 211 | [PH Reda](https://github.com/phreda4) <sub>&#64;phreda4</sub> | **199** | 24 | <sub>Argentina</sub> |
 | 212 | [Agustín Bergé](https://github.com/K-ballo) <sub>&#64;K-ballo</sub> | **199** | 13 | <sub>Bahía Blanca, Argentina</sub> |
 | 213 | [Damián Suárez](https://github.com/retrofox) <sub>&#64;retrofox</sub> | **197** | 83 | <sub>Centenario, Neuquen, Argentina</sub> |
 | 214 | [Jeremías](https://github.com/JerePrograma) <sub>&#64;JerePrograma</sub> | **196** | 59 | <sub>Argentina</sub> |
@@ -947,8 +947,8 @@
 | 305 | [Martin-Molinero](https://github.com/Martin-Molinero) <sub>&#64;Martin-Molinero</sub> | **143** | 14 | <sub>Argentina</sub> |
 | 306 | [Guido Contreras Woda](https://github.com/guiwoda) <sub>&#64;guiwoda</sub> | **142** | 86 | <sub>Buenos Aires</sub> |
 | 307 | [Santiago Santana](https://github.com/Santiago-j-s) <sub>&#64;Santiago-j-s</sub> | **142** | 82 | <sub>Argentina, Buenos Aires</sub> |
-| 308 | [Guillermo Moral](https://github.com/gmoral) <sub>&#64;gmoral</sub> | **142** | 7 | <sub>Argentina</sub> |
-| 309 | [Stefano](https://github.com/stef4no1) <sub>&#64;stef4no1</sub> | **141** | 102 | <sub>Córdoba, Argentina.</sub> |
+| 308 | [Stefano](https://github.com/stef4no1) <sub>&#64;stef4no1</sub> | **141** | 102 | <sub>Córdoba, Argentina.</sub> |
+| 309 | [Guillermo Moral](https://github.com/gmoral) <sub>&#64;gmoral</sub> | **141** | 7 | <sub>Argentina</sub> |
 | 310 | [Maria Blanco](https://github.com/MosbyLeia) <sub>&#64;MosbyLeia</sub> | **140** | 17 | <sub>Buenos Aires, Argentina</sub> |
 | 311 | [Hugo Ruscitti](https://github.com/hugoruscitti) <sub>&#64;hugoruscitti</sub> | **139** | 179 | <sub>Buenos Aires, Argentina</sub> |
 | 312 | [GEIKHA](https://github.com/geikha) <sub>&#64;geikha</sub> | **139** | 33 | <sub>Buenos Aires, Argentina</sub> |

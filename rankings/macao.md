@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/SciImage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SciImage/zotero-attachment-scanner"><b>SciImage/zotero-attachment-scanner</b></a><br><sub>Attachment scanner (for Zotero v.7.0+)</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>138</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
