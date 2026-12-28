@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatixntsoa"><b>Hatix Ntsoa</b></a><br><sub>&#64;hatixntsoa</sub></td>
-<td align="right"><b>406</b></td>
+<td align="right"><b>404</b></td>
 <td align="right">77</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/TsitouhRanjafy"><img src="https://avatars.githubusercontent.com/u/133124263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsitouhRanjafy"><b>Tsitohaina</b></a><br><sub>&#64;TsitouhRanjafy</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>334</b></td>
 <td align="right">48</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -830,13 +830,13 @@
 | 196 | [DERANDRAINY Marie Martinot De Salles](https://github.com/Dera2Salles) <sub>&#64;Dera2Salles</sub> | **25** | 47 | <sub>madagascar</sub> |
 | 197 | [Sylvain](https://github.com/TahianSylvain) <sub>&#64;TahianSylvain</sub> | **25** | 47 | <sub>Tana Madagascar</sub> |
 | 198 | [Mihajasoa Alain](https://github.com/MihajasoaAlain) <sub>&#64;MihajasoaAlain</sub> | **25** | 46 | <sub>Madagascar</sub> |
-| 199 | [Manoary Sarobidy RANDRIAHAVANA](https://github.com/ManoarySarobidy) <sub>&#64;ManoarySarobidy</sub> | **25** | 27 | <sub>Antananarivo, Madagascar</sub> |
-| 200 | [TSIRIHERIVONJY Flavien](https://github.com/rivon0507) <sub>&#64;rivon0507</sub> | **25** | 23 | <sub>Fianarantsoa,Madagascar</sub> |
-| 201 | [Doneli Dzyanino](https://github.com/dzyanino) <sub>&#64;dzyanino</sub> | **25** | 8 | <sub>Madagascar</sub> |
-| 202 | [Meva Soavina RAVELO](https://github.com/RaveloMevaSoavina) <sub>&#64;RaveloMevaSoavina</sub> | **24** | 109 | <sub>Madagascar</sub> |
-| 203 | [TsilaAllaoui](https://github.com/TsilaAllaoui) <sub>&#64;TsilaAllaoui</sub> | **24** | 93 | <sub>Madagascar</sub> |
-| 204 | [Janny Rakotoarimanana](https://github.com/jmRakoto) <sub>&#64;jmRakoto</sub> | **24** | 45 | <sub>madagascar</sub> |
-| 205 | [Hery Nirintsoa](https://github.com/heryTz) <sub>&#64;heryTz</sub> | **24** | 39 | <sub>Antananarivo</sub> |
+| 199 | [Hery Nirintsoa](https://github.com/heryTz) <sub>&#64;heryTz</sub> | **25** | 39 | <sub>Antananarivo</sub> |
+| 200 | [Manoary Sarobidy RANDRIAHAVANA](https://github.com/ManoarySarobidy) <sub>&#64;ManoarySarobidy</sub> | **25** | 27 | <sub>Antananarivo, Madagascar</sub> |
+| 201 | [TSIRIHERIVONJY Flavien](https://github.com/rivon0507) <sub>&#64;rivon0507</sub> | **25** | 23 | <sub>Fianarantsoa,Madagascar</sub> |
+| 202 | [Doneli Dzyanino](https://github.com/dzyanino) <sub>&#64;dzyanino</sub> | **25** | 8 | <sub>Madagascar</sub> |
+| 203 | [Meva Soavina RAVELO](https://github.com/RaveloMevaSoavina) <sub>&#64;RaveloMevaSoavina</sub> | **24** | 109 | <sub>Madagascar</sub> |
+| 204 | [TsilaAllaoui](https://github.com/TsilaAllaoui) <sub>&#64;TsilaAllaoui</sub> | **24** | 93 | <sub>Madagascar</sub> |
+| 205 | [Janny Rakotoarimanana](https://github.com/jmRakoto) <sub>&#64;jmRakoto</sub> | **24** | 45 | <sub>madagascar</sub> |
 | 206 | [Favian Ibra Yanuarta](https://github.com/FavianIbra) <sub>&#64;FavianIbra</sub> | **24** | 36 | <sub>Madagascar</sub> |
 | 207 | [Steven](https://github.com/REHARINAAngeSteven) <sub>&#64;REHARINAAngeSteven</sub> | **24** | 13 | <sub>Madagascar</sub> |
 | 208 | [Tony RAKOTONIRINA](https://github.com/TonyRak) <sub>&#64;TonyRak</sub> | **24** | 7 | <sub>Madagascar</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,029 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,028 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 106 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

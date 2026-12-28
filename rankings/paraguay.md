@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Karlheinzniebuhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karlheinzniebuhr/LiquidityMapperFast"><b>Karlheinzniebuhr/LiquidityMapperFast</b></a><br><sub>Free, open-source live liquidity heatmap, order book and footprint for Bitcoin and ~150 coins across 11 spot and perpet…</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">98</td>
 <td>TypeScript</td>
 </tr>

@@ -6,26 +6,35 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../bermuda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bermuda.md">👥<br><sub>Developers</sub><br><sub>🟢 281</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 89</sub> |
+| <a href="../bermuda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bermuda.md">👥<br><sub>Developers</sub><br><sub>🟢 281</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 90</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>89</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>90</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BM.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>23 Dec 2025</b> to <b>23 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/Vaibhav-S-Gowda"><img src="https://avatars.githubusercontent.com/u/162559841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vaibhav-S-Gowda"><b>Vaibhav S Gowda</b></a><br><sub>&#64;Vaibhav-S-Gowda · 16 followers</sub></td>
+<td align="right"><b>2,308</b></td>
+<td align="right">2,238</td>
+<td align="right">46</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/louie1066"><img src="https://avatars.githubusercontent.com/u/25401331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louie1066"><b>Mark N</b></a><br><sub>&#64;louie1066 · 0 followers</sub></td>
 <td align="right"><b>1,907</b></td>
 <td align="right">956</td>
@@ -34,16 +43,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">🥈</td>
-<td><a href="https://github.com/Vaibhav-S-Gowda"><img src="https://avatars.githubusercontent.com/u/162559841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vaibhav-S-Gowda"><b>Vaibhav S Gowda</b></a><br><sub>&#64;Vaibhav-S-Gowda · 16 followers</sub></td>
-<td align="right"><b>1,790</b></td>
-<td align="right">1,730</td>
-<td align="right">39</td>
-<td align="right">0</td>
+<td align="right">🥉</td>
+<td><a href="https://github.com/DesktopECHO"><img src="https://avatars.githubusercontent.com/u/33142753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DesktopECHO"><b>DesktopECHO</b></a><br><sub>&#64;DesktopECHO · 212 followers</sub></td>
+<td align="right"><b>1,624</b></td>
+<td align="right">1,606</td>
+<td align="right">5</td>
 <td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
 <td><a href="https://github.com/nvelden"><img src="https://avatars.githubusercontent.com/u/45127542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvelden"><b>nvelden</b></a><br><sub>&#64;nvelden · 50 followers</sub></td>
 <td align="right"><b>1,539</b></td>
 <td align="right">1,412</td>
@@ -52,20 +61,11 @@
 <td align="right">79</td>
 </tr>
 <tr>
-<td align="right">4</td>
-<td><a href="https://github.com/DesktopECHO"><img src="https://avatars.githubusercontent.com/u/33142753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DesktopECHO"><b>DesktopECHO</b></a><br><sub>&#64;DesktopECHO · 212 followers</sub></td>
-<td align="right"><b>1,515</b></td>
-<td align="right">1,497</td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">5</td>
 <td><a href="https://github.com/raggi"><img src="https://avatars.githubusercontent.com/u/348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raggi"><b>James Tucker</b></a><br><sub>&#64;raggi · 911 followers</sub></td>
-<td align="right"><b>763</b></td>
+<td align="right"><b>764</b></td>
 <td align="right">281</td>
-<td align="right">261</td>
+<td align="right">262</td>
 <td align="right">164</td>
 <td align="right">37</td>
 </tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/colinbate"><img src="https://avatars.githubusercontent.com/u/1060912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colinbate"><b>Colin Bate</b></a><br><sub>&#64;colinbate · 22 followers</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">452</td>
+<td align="right"><b>477</b></td>
+<td align="right">457</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/littleblack111"><img src="https://avatars.githubusercontent.com/u/97672521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/littleblack111"><b>littleblack111</b></a><br><sub>&#64;littleblack111 · 17 followers</sub></td>
-<td align="right"><b>372</b></td>
-<td align="right">316</td>
+<td align="right"><b>379</b></td>
+<td align="right">323</td>
 <td align="right">21</td>
 <td align="right">0</td>
 <td align="right">10</td>
@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Dauriel"><img src="https://avatars.githubusercontent.com/u/16428925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dauriel"><b>Dauriel</b></a><br><sub>&#64;Dauriel · 17 followers</sub></td>
-<td align="right"><b>345</b></td>
-<td align="right">174</td>
+<td align="right"><b>362</b></td>
+<td align="right">191</td>
 <td align="right">120</td>
 <td align="right">0</td>
-<td align="right">38</td>
+<td align="right">37</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -825,6 +825,15 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/Tradewave-hub"><img src="https://avatars.githubusercontent.com/u/355763690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tradewave-hub"><b>David</b></a><br><sub>&#64;Tradewave-hub · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -835,13 +844,13 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mark N](https://github.com/louie1066) <sub>&#64;louie1066</sub> | **947** | #1 |
-| 🥈 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **261** | #5 |
+| 🥇 | [Mark N](https://github.com/louie1066) <sub>&#64;louie1066</sub> | **947** | #2 |
+| 🥈 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **262** | #5 |
 | 🥉 | [Dauriel](https://github.com/Dauriel) <sub>&#64;Dauriel</sub> | **120** | #9 |
 | 4 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **54** | #11 |
-| 5 | [djrarky](https://github.com/djrarky) <sub>&#64;djrarky</sub> | **43** | #16 |
-| 6 | [nvelden](https://github.com/nvelden) <sub>&#64;nvelden</sub> | **40** | #3 |
-| 7 | [Vaibhav S Gowda](https://github.com/Vaibhav-S-Gowda) <sub>&#64;Vaibhav-S-Gowda</sub> | **39** | #2 |
+| 5 | [Vaibhav S Gowda](https://github.com/Vaibhav-S-Gowda) <sub>&#64;Vaibhav-S-Gowda</sub> | **46** | #1 |
+| 6 | [djrarky](https://github.com/djrarky) <sub>&#64;djrarky</sub> | **43** | #16 |
+| 7 | [nvelden](https://github.com/nvelden) <sub>&#64;nvelden</sub> | **40** | #4 |
 | 8 | [Sondai Smith](https://github.com/sondaismith) <sub>&#64;sondaismith</sub> | **34** | #17 |
 | 9 | [Calvin Taylor](https://github.com/kolvin) <sub>&#64;kolvin</sub> | **22** | #22 |
 | 10 | [littleblack111](https://github.com/littleblack111) <sub>&#64;littleblack111</sub> | **21** | #8 |
@@ -856,7 +865,7 @@
 | 🥇 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **164** | #5 |
 | 🥈 | [Augusto Proiete](https://github.com/augustoproiete) <sub>&#64;augustoproiete</sub> | **14** | #33 |
 | 🥉 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **11** | #11 |
-| 4 | [DesktopECHO](https://github.com/DesktopECHO) <sub>&#64;DesktopECHO</sub> | **1** | #4 |
+| 4 | [DesktopECHO](https://github.com/DesktopECHO) <sub>&#64;DesktopECHO</sub> | **1** | #3 |
 | 5 | [404name](https://github.com/404name) <sub>&#64;404name</sub> | **1** | #25 |
 
 </details>
@@ -866,9 +875,9 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [nvelden](https://github.com/nvelden) <sub>&#64;nvelden</sub> | **79** | #3 |
-| 🥈 | [Dauriel](https://github.com/Dauriel) <sub>&#64;Dauriel</sub> | **38** | #9 |
-| 🥉 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **37** | #5 |
+| 🥇 | [nvelden](https://github.com/nvelden) <sub>&#64;nvelden</sub> | **79** | #4 |
+| 🥈 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **37** | #5 |
+| 🥉 | [Dauriel](https://github.com/Dauriel) <sub>&#64;Dauriel</sub> | **37** | #9 |
 | 4 | [Sondai Smith](https://github.com/sondaismith) <sub>&#64;sondaismith</sub> | **31** | #17 |
 | 5 | [James Robinson](https://github.com/etothepii) <sub>&#64;etothepii</sub> | **13** | #19 |
 | 6 | [littleblack111](https://github.com/littleblack111) <sub>&#64;littleblack111</sub> | **10** | #8 |
@@ -882,8 +891,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 280 of 281 discovered developers (1 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 281 of 281 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

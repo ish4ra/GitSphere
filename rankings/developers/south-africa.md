@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/NickiMash17"><img src="https://avatars.githubusercontent.com/u/190922533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickiMash17"><b>Nicolette Mashaba</b></a><br><sub>&#64;NickiMash17</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>412</b></td>
 <td align="right">70</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/MISHOW2"><img src="https://avatars.githubusercontent.com/u/142320731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MISHOW2"><b>MTS-Codes</b></a><br><sub>&#64;MISHOW2</sub></td>
-<td align="right"><b>409</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">11</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/KodEx-SA"><img src="https://avatars.githubusercontent.com/u/156515533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KodEx-SA"><b>Ashley K Motsie</b></a><br><sub>&#64;KodEx-SA</sub></td>
-<td align="right"><b>375</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">114</td>
 <td><sub>South Africa, Rustenburg</sub></td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/leonard1thecoder"><img src="https://avatars.githubusercontent.com/u/220202642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonard1thecoder"><b>Sizolwakhe Leonard Mthimunye</b></a><br><sub>&#64;leonard1thecoder</sub></td>
-<td align="right"><b>350</b></td>
+<td align="right"><b>349</b></td>
 <td align="right">3</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -361,23 +361,23 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/keegancsmith"><img src="https://avatars.githubusercontent.com/u/187831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keegancsmith"><b>Keegan Carruthers-Smith</b></a><br><sub>&#64;keegancsmith</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">114</td>
 <td><sub>Cape Town, South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/Nkosinathi-dev1"><img src="https://avatars.githubusercontent.com/u/69791210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkosinathi-dev1"><b>Nkosinathi Ngele</b></a><br><sub>&#64;Nkosinathi-dev1</sub></td>
+<td align="right"><b>331</b></td>
+<td align="right">52</td>
+<td><sub>South Africa, Gauteng, Johannesburg, Midrand</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/karlie-moyo"><img src="https://avatars.githubusercontent.com/u/110098940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karlie-moyo"><b>Karlie Moyo</b></a><br><sub>&#64;karlie-moyo</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">34</td>
 <td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/Nkosinathi-dev1"><img src="https://avatars.githubusercontent.com/u/69791210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkosinathi-dev1"><b>Nkosinathi Ngele</b></a><br><sub>&#64;Nkosinathi-dev1</sub></td>
-<td align="right"><b>329</b></td>
-<td align="right">52</td>
-<td><sub>South Africa, Gauteng, Johannesburg, Midrand</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

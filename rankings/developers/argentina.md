@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><a href="https://github.com/eordano"><img src="https://avatars.githubusercontent.com/u/42750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eordano"><b>Esteban Ordano</b></a><br><sub>&#64;eordano</sub></td>
 <td align="right"><b>400</b></td>
-<td align="right">140</td>
+<td align="right">141</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | 102 | [Pablo Impallari](https://github.com/impallari) <sub>&#64;impallari</sub> | **359** | 26 | <sub>Rosario, Argentina</sub> |
 | 103 | [Yanina Bellini Saibene](https://github.com/yabellini) <sub>&#64;yabellini</sub> | **354** | 131 | <sub>Santa Rosa, La Pampa, Argentina</sub> |
 | 104 | [Gabriel Calcagni](https://github.com/solidsnk86) <sub>&#64;solidsnk86</sub> | **352** | 54 | <sub>Concarán, San luis, Argentina.</sub> |
-| 105 | [Pablo López](https://github.com/PabloLopez23) <sub>&#64;PabloLopez23</sub> | **347** | 11 | <sub>Corrientes, Argentina</sub> |
+| 105 | [Pablo López](https://github.com/PabloLopez23) <sub>&#64;PabloLopez23</sub> | **346** | 11 | <sub>Corrientes, Argentina</sub> |
 | 106 | [Matías Raúl Ibarra](https://github.com/MatiasRaulIbarra) <sub>&#64;MatiasRaulIbarra</sub> | **343** | 55 | <sub>Córdoba-Argentina</sub> |
 | 107 | [Lucas Dalto (Cursito)](https://github.com/soydaltogit) <sub>&#64;soydaltogit</sub> | **339** | 4 | <sub>Buenos Aires</sub> |
 | 108 | [Pablo Martín Rovira](https://github.com/sairov) <sub>&#64;sairov</sub> | **330** | 36 | <sub>Argentina</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><a href="https://github.com/louisedesadeleer"><img src="https://avatars.githubusercontent.com/u/54376811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louisedesadeleer"><b>Louise de Sadeleer</b></a><br><sub>&#64;louisedesadeleer</sub></td>
+<td align="right"><b>370</b></td>
+<td align="right">14</td>
+<td><sub>Lisbon, Portugal</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><a href="https://github.com/rmarinho"><img src="https://avatars.githubusercontent.com/u/1235097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmarinho"><b>Rui Marinho</b></a><br><sub>&#64;rmarinho</sub></td>
 <td align="right"><b>369</b></td>
 <td align="right">170</td>
 <td><sub>Portugal</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/methodmissing"><img src="https://avatars.githubusercontent.com/u/379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/methodmissing"><b>Lourens Naudé</b></a><br><sub>&#64;methodmissing</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">110</td>
-<td><sub>Funchal, Madeira, Portugal</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,22 +732,22 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Louise de Sadeleer](https://github.com/louisedesadeleer) <sub>&#64;louisedesadeleer</sub> | **369** | 14 | <sub>Lisbon, Portugal</sub> |
-| 102 | [Daniil Baida](https://github.com/DaniilBaida) <sub>&#64;DaniilBaida</sub> | **369** | 3 | <sub>Barreiro, Portugal</sub> |
-| 103 | [Roberto Cortez](https://github.com/radcortez) <sub>&#64;radcortez</sub> | **368** | 149 | <sub>Coimbra, Portugal</sub> |
-| 104 | [Alcides Fonseca](https://github.com/alcides) <sub>&#64;alcides</sub> | **358** | 126 | <sub>Lisboa, Portugal</sub> |
+| 101 | [Lourens Naudé](https://github.com/methodmissing) <sub>&#64;methodmissing</sub> | **369** | 110 | <sub>Funchal, Madeira, Portugal</sub> |
+| 102 | [Roberto Cortez](https://github.com/radcortez) <sub>&#64;radcortez</sub> | **368** | 149 | <sub>Coimbra, Portugal</sub> |
+| 103 | [Daniil Baida](https://github.com/DaniilBaida) <sub>&#64;DaniilBaida</sub> | **368** | 3 | <sub>Barreiro, Portugal</sub> |
+| 104 | [Alcides Fonseca](https://github.com/alcides) <sub>&#64;alcides</sub> | **359** | 126 | <sub>Lisboa, Portugal</sub> |
 | 105 | [Pedro Dias](https://github.com/apocas) <sub>&#64;apocas</sub> | **355** | 92 | <sub>Portugal</sub> |
-| 106 | [Wenceslau Neto](https://github.com/wenceslau) <sub>&#64;wenceslau</sub> | **354** | 77 | <sub>Porto - Portugal</sub> |
+| 106 | [Wenceslau Neto](https://github.com/wenceslau) <sub>&#64;wenceslau</sub> | **353** | 77 | <sub>Porto - Portugal</sub> |
 | 107 | [Michel Pomerantzeff](https://github.com/MichelPomerantzeff) <sub>&#64;MichelPomerantzeff</sub> | **351** | 30 | <sub>Paços de Ferreira, Portugal</sub> |
 | 108 | [Vitalii Rudnykh](https://github.com/a2u) <sub>&#64;a2u</sub> | **349** | 14 | <sub>Portugal</sub> |
 | 109 | [E L E A N D R O](https://github.com/e200) <sub>&#64;e200</sub> | **348** | 45 | <sub>Bragança, Portugal</sub> |
 | 110 | [Maria Rey](https://github.com/malerey) <sub>&#64;malerey</sub> | **344** | 415 | <sub>Lisboa, Portugal</sub> |
-| 111 | [JarbasAI](https://github.com/JarbasAl) <sub>&#64;JarbasAl</sub> | **343** | 40 | <sub>Portugal</sub> |
+| 111 | [JarbasAI](https://github.com/JarbasAl) <sub>&#64;JarbasAl</sub> | **343** | 41 | <sub>Portugal</sub> |
 | 112 | [Diego Arthur](https://github.com/digoarthur) <sub>&#64;digoarthur</sub> | **342** | 77 | <sub>Portugal</sub> |
 | 113 | [João Ribeiro](https://github.com/sys4soft) <sub>&#64;sys4soft</sub> | **341** | 21 | <sub>Portugal</sub> |
 | 114 | [Fabrícia Diniz](https://github.com/FabriciaDiniz) <sub>&#64;FabriciaDiniz</sub> | **339** | 29 | <sub>Fiães</sub> |
 | 115 | [Ani](https://github.com/AniLeo) <sub>&#64;AniLeo</sub> | **335** | 23 | <sub>Portugal</sub> |
-| 116 | [Celso Martinho](https://github.com/celso) <sub>&#64;celso</sub> | **333** | 38 | <sub>Lisbon, Portugal</sub> |
+| 116 | [Celso Martinho](https://github.com/celso) <sub>&#64;celso</sub> | **332** | 38 | <sub>Lisbon, Portugal</sub> |
 | 117 | [Daniel Cukier](https://github.com/danicuki) <sub>&#64;danicuki</sub> | **324** | 165 | <sub>Portugal</sub> |
 | 118 | [Francisco Madeira](https://github.com/xiCO2k) <sub>&#64;xiCO2k</sub> | **322** | 145 | <sub>Portugal</sub> |
 | 119 | [Gabriel Melo](https://github.com/melogabriel) <sub>&#64;melogabriel</sub> | **322** | 28 | <sub>Portugal</sub> |
@@ -1671,7 +1671,7 @@
 | Braga | 43 | █▊ | #8 <a href="https://github.com/nelsonic">&#64;nelsonic</a> |
 | Lisboa | 28 | █▏ | #17 <a href="https://github.com/sgolemon">&#64;sgolemon</a> |
 | Aveiro | 24 | █ | #92 <a href="https://github.com/dgomes">&#64;dgomes</a> |
-| Coimbra | 18 | ▊ | #103 <a href="https://github.com/radcortez">&#64;radcortez</a> |
+| Coimbra | 18 | ▊ | #102 <a href="https://github.com/radcortez">&#64;radcortez</a> |
 | Porto - Portugal | 9 | ▍ | #86 <a href="https://github.com/danieljvsa">&#64;danieljvsa</a> |
 | Leiria | 8 | ▍ | #135 <a href="https://github.com/raamcosta">&#64;raamcosta</a> |
 | Faro | 6 | ▎ | #1 <a href="https://github.com/jonasschmedtmann">&#64;jonasschmedtmann</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

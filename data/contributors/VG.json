@@ -5,7 +5,7 @@
 "country": {"code":"VG","name":"British Virgin Islands","slug":"british-virgin-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":87,"measuredAccounts":87,"measurementBacklog":0,"window":{"from":"2025-12-23T07:00:00Z","to":"2026-12-23T07:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":12,"terms":19,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":87,"measuredAccounts":87,"measurementBacklog":0,"window":{"from":"2025-12-23T07:00:00Z","to":"2026-12-23T07:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":15,"terms":19,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOBv6zYw","login":"AI-Isaiah","name":null,"url":"https://github.com/AI-Isaiah","avatarUrl":"https://avatars.githubusercontent.com/u/117355363?s=80&v=4","followers":4,"publicRepos":26,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28","contributions":{"public":4617,"commits":3091,"pullRequests":1477,"reviews":0,"issues":44,"repositories":5,"windowFrom":"2025-12-23T07:00:00Z","windowTo":"2026-12-23T07:00:00Z","measuredOn":"2026-12-23"}},
   {"rank":2,"id":"MDQ6VXNlcjUzMjMz","login":"justmoon","name":"Stefan Thomas","url":"https://github.com/justmoon","avatarUrl":"https://avatars.githubusercontent.com/u/53233?s=80&v=4","followers":559,"publicRepos":156,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28","contributions":{"public":1859,"commits":1859,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-24T09:00:00Z","windowTo":"2026-12-24T09:00:00Z","measuredOn":"2026-12-24"}},
@@ -28,8 +28,8 @@
   {"rank":19,"id":"U_kgDOEdt16g","login":"cedarequityven","name":"Cedar Equity Ventures","url":"https://github.com/cedarequityven","avatarUrl":"https://avatars.githubusercontent.com/u/299595242?s=80&v=4","followers":0,"publicRepos":0,"location":"Virgin Islands, British","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-28T08:00:00Z","windowTo":"2026-12-28T08:00:00Z","measuredOn":"2026-12-28"}},
   {"rank":20,"id":"U_kgDOFgsYVw","login":"KayCeeDaKid","name":"Keshema Thomas","url":"https://github.com/KayCeeDaKid","avatarUrl":"https://avatars.githubusercontent.com/u/369825879?s=80&v=4","followers":0,"publicRepos":0,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-28T08:00:00Z","windowTo":"2026-12-28T08:00:00Z","measuredOn":"2026-12-28"}}
 ],
-"contentHash": "6027befe9d2539c4",
-"updatedAt": "2026-12-28T08:25:35.023Z",
+"contentHash": "0703d8a918562e40",
+"updatedAt": "2026-12-28T09:04:09.194Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T08:25:35.023Z"
+"generatedAt": "2026-12-28T09:04:09.194Z"
 }

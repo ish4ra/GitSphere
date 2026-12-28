@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/jigmetnamgyal"><img src="https://avatars.githubusercontent.com/u/48254704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jigmetnamgyal"><b>Jigme Namgyal</b></a><br><sub>&#64;jigmetnamgyal</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/bugloper"><img src="https://avatars.githubusercontent.com/u/92887110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugloper"><b>Nima Yonten</b></a><br><sub>&#64;bugloper</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">113</td>
+<td align="right">115</td>
 <td><sub>Thimphu Babesa</sub></td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Sonam Jigme Yoezer](https://github.com/sonam-yoezer) <sub>&#64;sonam-yoezer</sub> | **5** | 16 | <sub>Thimphu, Bhutan</sub> |
+| 101 | [Sonam Jigme Yoezer](https://github.com/sonam-yoezer) <sub>&#64;sonam-yoezer</sub> | **5** | 17 | <sub>Thimphu, Bhutan</sub> |
 | 102 | [Chimi Tshering](https://github.com/ChimTshering) <sub>&#64;ChimTshering</sub> | **5** | 15 | <sub>Bhutan</sub> |
 | 103 | [Tsheltrim Pemo](https://github.com/TsheltrimPemo04) <sub>&#64;TsheltrimPemo04</sub> | **5** | 14 | <sub>Thimphu, Bhutan</sub> |
 | 104 | [Darshan](https://github.com/deeKodar) <sub>&#64;deeKodar</sub> | **5** | 13 | <sub>Thimphu</sub> |

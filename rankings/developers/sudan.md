@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/demonbell3"><img src="https://avatars.githubusercontent.com/u/243238607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demonbell3"><b>❤️ . 𝓒𝓱𝓪𝓻𝓵𝓸𝓽𝓽𝓮 ⸝⸝ &gt;ᴗ&lt;</b></a><br><sub>&#64;demonbell3</sub></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">3</td>
 <td><sub>Hellaverse, Forsaken/DW, CRK or Fnaf ! &#124; 🌈</sub></td>
 </tr>
@@ -737,15 +737,15 @@
 | 103 | [Mohamed Ibrahem](https://github.com/JermineJunior) <sub>&#64;JermineJunior</sub> | **16** | 44 | <sub>khartoum , sudan</sub> |
 | 104 | [Alzubair Mhmoud](https://github.com/AlzubairMohammed) <sub>&#64;AlzubairMohammed</sub> | **16** | 40 | <sub>Sudan</sub> |
 | 105 | [Omer Taha](https://github.com/Sudani-Coder) <sub>&#64;Sudani-Coder</sub> | **16** | 6 | <sub>Khartoum, Sudan</sub> |
-| 106 | [Mohamed Abobakr](https://github.com/Mohamedcoder35) <sub>&#64;Mohamedcoder35</sub> | **16** | 4 | <sub>Sudan</sub> |
-| 107 | [Ahmed Abd Elrhman](https://github.com/almaystroOo) <sub>&#64;almaystroOo</sub> | **15** | 79 | <sub>Sudan</sub> |
-| 108 | [mohannad waheed](https://github.com/mohannadprogrammer) <sub>&#64;mohannadprogrammer</sub> | **15** | 63 | <sub>sudan , Omdurman ,</sub> |
-| 109 | [Hamza Banga](https://github.com/hamzoooz) <sub>&#64;hamzoooz</sub> | **15** | 53 | <sub>Sudan</sub> |
-| 110 | [Yasin Ahmed Mohamed Alhadi](https://github.com/YasinAlhadi) <sub>&#64;YasinAlhadi</sub> | **15** | 50 | <sub>Sudan</sub> |
-| 111 | [Daroat jalal](https://github.com/Jalalnx) <sub>&#64;Jalalnx</sub> | **15** | 24 | <sub>Africa-sudan</sub> |
-| 112 | [Tagwa Warrag](https://github.com/toktok911) <sub>&#64;toktok911</sub> | **15** | 12 | <sub>Khartoum - Sudan</sub> |
-| 113 | [&#124;&#124;kubur&#124;&#124;](https://github.com/mamoun-kubur) <sub>&#64;mamoun-kubur</sub> | **15** | 11 | <sub>sudan</sub> |
-| 114 | [Mohammed Ammar](https://github.com/Junior7000) <sub>&#64;Junior7000</sub> | **15** | 4 | <sub>Sudan</sub> |
+| 106 | [Ahmed Abd Elrhman](https://github.com/almaystroOo) <sub>&#64;almaystroOo</sub> | **15** | 79 | <sub>Sudan</sub> |
+| 107 | [mohannad waheed](https://github.com/mohannadprogrammer) <sub>&#64;mohannadprogrammer</sub> | **15** | 63 | <sub>sudan , Omdurman ,</sub> |
+| 108 | [Hamza Banga](https://github.com/hamzoooz) <sub>&#64;hamzoooz</sub> | **15** | 53 | <sub>Sudan</sub> |
+| 109 | [Yasin Ahmed Mohamed Alhadi](https://github.com/YasinAlhadi) <sub>&#64;YasinAlhadi</sub> | **15** | 50 | <sub>Sudan</sub> |
+| 110 | [Daroat jalal](https://github.com/Jalalnx) <sub>&#64;Jalalnx</sub> | **15** | 24 | <sub>Africa-sudan</sub> |
+| 111 | [Tagwa Warrag](https://github.com/toktok911) <sub>&#64;toktok911</sub> | **15** | 12 | <sub>Khartoum - Sudan</sub> |
+| 112 | [&#124;&#124;kubur&#124;&#124;](https://github.com/mamoun-kubur) <sub>&#64;mamoun-kubur</sub> | **15** | 11 | <sub>sudan</sub> |
+| 113 | [Mohammed Ammar](https://github.com/Junior7000) <sub>&#64;Junior7000</sub> | **15** | 4 | <sub>Sudan</sub> |
+| 114 | [Mohamed Abobakr](https://github.com/Mohamedcoder35) <sub>&#64;Mohamedcoder35</sub> | **15** | 4 | <sub>Sudan</sub> |
 | 115 | [Amin Omer](https://github.com/AminOmer) <sub>&#64;AminOmer</sub> | **15** | 3 | <sub>Khartoum, Sudan</sub> |
 | 116 | [Mohaned salim](https://github.com/mndsalim) <sub>&#64;mndsalim</sub> | **15** | 3 | <sub>Kassala, Sudan</sub> |
 | 117 | [Ali Khalid](https://github.com/hola14) <sub>&#64;hola14</sub> | **15** | 2 | <sub>Sudan</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,454 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,452 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

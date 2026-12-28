@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/abiosoft"><img src="https://avatars.githubusercontent.com/u/240448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abiosoft"><b>Abiola Ibrahim</b></a><br><sub>&#64;abiosoft</sub></td>
-<td align="right"><b>1,668</b></td>
+<td align="right"><b>1,667</b></td>
 <td align="right">129</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/DataScienceNigeria"><img src="https://avatars.githubusercontent.com/u/40419106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DataScienceNigeria"><b>DataScience Nigeria</b></a><br><sub>&#64;DataScienceNigeria</sub></td>
-<td align="right"><b>408</b></td>
+<td align="right"><b>409</b></td>
 <td align="right">71</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/influx6"><img src="https://avatars.githubusercontent.com/u/131629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/influx6"><b>Ewetumo Alexander</b></a><br><sub>&#64;influx6</sub></td>
-<td align="right"><b>383</b></td>
+<td align="right"><b>384</b></td>
 <td align="right">754</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
@@ -535,22 +535,22 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/dohoudaniel"><img src="https://avatars.githubusercontent.com/u/106144737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dohoudaniel"><b>Daniel Favour Dohou</b></a><br><sub>&#64;dohoudaniel</sub></td>
-<td align="right"><b>377</b></td>
-<td align="right">160</td>
-<td><sub>Nigeria</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/Bigsnack7"><img src="https://avatars.githubusercontent.com/u/287245995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bigsnack7"><b>Oludemi Joshua</b></a><br><sub>&#64;Bigsnack7</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">7</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
+<td align="right">75</td>
+<td><a href="https://github.com/dohoudaniel"><img src="https://avatars.githubusercontent.com/u/106144737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dohoudaniel"><b>Daniel Favour Dohou</b></a><br><sub>&#64;dohoudaniel</sub></td>
+<td align="right"><b>376</b></td>
+<td align="right">160</td>
+<td><sub>Nigeria</sub></td>
+</tr>
+<tr>
 <td align="right">76</td>
 <td><a href="https://github.com/danielikechukwu"><img src="https://avatars.githubusercontent.com/u/93231944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielikechukwu"><b>Daniel Okwukwe Ikechukwu</b></a><br><sub>&#64;danielikechukwu</sub></td>
-<td align="right"><b>374</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">127</td>
 <td><sub>Abuja (FCT), Nigeria</sub></td>
 </tr>
@@ -584,38 +584,38 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/Nwokike"><img src="https://avatars.githubusercontent.com/u/194400238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nwokike"><b>Onyeka Nwokike</b></a><br><sub>&#64;Nwokike</sub></td>
+<td align="right"><b>359</b></td>
+<td align="right">30</td>
+<td><sub>Enugu, Nigeria</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/Mastersam07"><img src="https://avatars.githubusercontent.com/u/31275429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mastersam07"><b>Samuel Abada</b></a><br><sub>&#64;Mastersam07</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">103</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
-<td><a href="https://github.com/Nwokike"><img src="https://avatars.githubusercontent.com/u/194400238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nwokike"><b>Onyeka Nwokike</b></a><br><sub>&#64;Nwokike</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">30</td>
-<td><sub>Enugu, Nigeria</sub></td>
+<td align="right">83</td>
+<td><a href="https://github.com/libracoder"><img src="https://avatars.githubusercontent.com/u/32944039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/libracoder"><b>Precious Okwu</b></a><br><sub>&#64;libracoder</sub></td>
+<td align="right"><b>354</b></td>
+<td align="right">57</td>
+<td><sub>Abuja, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/IbroTao"><img src="https://avatars.githubusercontent.com/u/137963603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbroTao"><b>Ibrahim Taofeek</b></a><br><sub>&#64;IbroTao</sub></td>
 <td align="right"><b>353</b></td>
 <td align="right">48</td>
 <td><sub>Abuja, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Youngestdev"><img src="https://avatars.githubusercontent.com/u/31009679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Youngestdev"><b>Abdulazeez Abdulazeez Adeshina</b></a><br><sub>&#64;Youngestdev</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">146</td>
 <td><sub>Lagos, Nigeria.</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/libracoder"><img src="https://avatars.githubusercontent.com/u/32944039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/libracoder"><b>Precious Okwu</b></a><br><sub>&#64;libracoder</sub></td>
-<td align="right"><b>352</b></td>
-<td align="right">56</td>
-<td><sub>Abuja, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/othreecodes"><img src="https://avatars.githubusercontent.com/u/18391371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/othreecodes"><b>Obi Uchenna David</b></a><br><sub>&#64;othreecodes</sub></td>
-<td align="right"><b>345</b></td>
+<td align="right"><b>344</b></td>
 <td align="right">153</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
@@ -1672,7 +1672,7 @@
 | Port Harcourt | 13 | ▎ | #16 <a href="https://github.com/BrightDaniel">&#64;BrightDaniel</a> |
 | Ibadan | 13 | ▎ | #42 <a href="https://github.com/Schedrach">&#64;Schedrach</a> |
 | Kaduna | 9 | ▎ | #226 <a href="https://github.com/dalsn">&#64;dalsn</a> |
-| Enugu | 7 | ▏ | #82 <a href="https://github.com/Nwokike">&#64;Nwokike</a> |
+| Enugu | 7 | ▏ | #81 <a href="https://github.com/Nwokike">&#64;Nwokike</a> |
 | Lagos State | 7 | ▏ | #109 <a href="https://github.com/tosinchukwu">&#64;tosinchukwu</a> |
 | Ilorin | 6 | ▏ | #156 <a href="https://github.com/jalasem">&#64;jalasem</a> |
 | Kano | 6 | ▏ | #205 <a href="https://github.com/techadam">&#64;techadam</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

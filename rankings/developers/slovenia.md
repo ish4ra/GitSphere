@@ -1468,8 +1468,8 @@
 | 810 | [Luka Tavčer](https://github.com/lukatavcer) <sub>&#64;lukatavcer</sub> | **9** | 30 | <sub>Ljubljana, Slovenia</sub> |
 | 811 | [Miha Pleško](https://github.com/miha-plesko) <sub>&#64;miha-plesko</sub> | **9** | 30 | <sub>Slovenia</sub> |
 | 812 | [&#91;email&#93;](https://github.com/Shooshte) <sub>&#64;Shooshte</sub> | **9** | 28 | <sub>Slovenia</sub> |
-| 813 | [Uros Majeric](https://github.com/umajeric) <sub>&#64;umajeric</sub> | **9** | 26 | <sub>Slovenia</sub> |
-| 814 | [Jani Bangiev](https://github.com/Term164) <sub>&#64;Term164</sub> | **9** | 25 | <sub>Ljubljana, Slovenia</sub> |
+| 813 | [Jani Bangiev](https://github.com/Term164) <sub>&#64;Term164</sub> | **9** | 27 | <sub>Ljubljana, Slovenia</sub> |
+| 814 | [Uros Majeric](https://github.com/umajeric) <sub>&#64;umajeric</sub> | **9** | 26 | <sub>Slovenia</sub> |
 | 815 | [Matic Čuk Mikeln](https://github.com/Maticcm) <sub>&#64;Maticcm</sub> | **9** | 24 | <sub>Ravne na Koroškem</sub> |
 | 816 | [Nikola](https://github.com/NikolaM4) <sub>&#64;NikolaM4</sub> | **9** | 24 | <sub>Maribor, Slovenia</sub> |
 | 817 | [Bogdan Petrović](https://github.com/b0gdanp3trovic) <sub>&#64;b0gdanp3trovic</sub> | **9** | 23 | <sub>Ljubljana, Slovenia</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,196 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,194 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 95 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

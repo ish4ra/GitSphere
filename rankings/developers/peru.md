@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/gustarting"><img src="https://avatars.githubusercontent.com/u/89204234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustarting"><b>Gustavo Mamani</b></a><br><sub>&#64;gustarting</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">33</td>
 <td><sub>Arequipa, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/gianbdev"><img src="https://avatars.githubusercontent.com/u/174745552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gianbdev"><b>Giancarlo Silva</b></a><br><sub>&#64;gianbdev</sub></td>
-<td align="right"><b>342</b></td>
+<td align="right"><b>341</b></td>
 <td align="right">36</td>
 <td><sub>Peru</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,276 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,268 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

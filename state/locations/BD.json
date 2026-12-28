@@ -6,9 +6,9 @@
 "terms": {"count":172,"fingerprint":"172:f807d498"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Bangladesh","kind":"users","queue":[{"metric":[6,6],"created":["2019-09-30T02:56:11Z","2022-02-22T13:07:24Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[6,6],"created":["2017-05-06T16:44:57Z","2019-09-30T02:56:10Z"],"cursor":null,"page":1},{"metric":[6,6],"created":["2007-10-01T00:00:00Z","2017-05-06T16:44:56Z"],"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-11T09:29:52.481Z","stats":{"splits":45,"leaves":42,"pages":345}},
+"active": {"term":"Bangladesh","kind":"users","queue":[{"metric":[6,6],"created":["2019-09-30T02:56:11Z","2022-02-22T13:07:24Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[6,6],"created":["2017-05-06T16:44:57Z","2019-09-30T02:56:10Z"],"cursor":null,"page":1},{"metric":[6,6],"created":["2007-10-01T00:00:00Z","2017-05-06T16:44:56Z"],"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-11T09:29:52.481Z","stats":{"splits":45,"leaves":42,"pages":351}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":390,"pages":345,"accounts":15896},
+"stats": {"requests":396,"pages":351,"accounts":16196},
 "updatedAt": "2026-12-11T09:29:52.481Z"
 }

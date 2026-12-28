@@ -612,45 +612,45 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/CharlesFaye"><img src="https://avatars.githubusercontent.com/u/160646013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CharlesFaye"><b>Charles Faye</b></a><br><sub>&#64;CharlesFaye</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">30</td>
+<td><sub>Dakar</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/diamankayero"><img src="https://avatars.githubusercontent.com/u/131212748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diamankayero"><b>Yéro Diamanka</b></a><br><sub>&#64;diamankayero</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">30</td>
 <td><sub>Gueule Tappée, Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Diallomm"><img src="https://avatars.githubusercontent.com/u/18742692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diallomm"><b>Mamadou</b></a><br><sub>&#64;Diallomm</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">14</td>
 <td><sub>Sénégal,Dakar</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/Denver-sn"><img src="https://avatars.githubusercontent.com/u/50638006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denver-sn"><b>DℰℕVℰℛ</b></a><br><sub>&#64;Denver-sn</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">108</td>
 <td><sub>Senegal,Dakar</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/pape-medoune"><img src="https://avatars.githubusercontent.com/u/80828135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pape-medoune"><b>Mouhamedoune Fall</b></a><br><sub>&#64;pape-medoune</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">59</td>
 <td><sub>DAKAR SENEGAL</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Sidibedev"><img src="https://avatars.githubusercontent.com/u/22649096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sidibedev"><b>Mohamed Aly Sidibe</b></a><br><sub>&#64;Sidibedev</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">59</td>
 <td><sub>Keur Massar , Dakar , Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/CharlesFaye"><img src="https://avatars.githubusercontent.com/u/160646013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CharlesFaye"><b>Charles Faye</b></a><br><sub>&#64;CharlesFaye</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">30</td>
-<td><sub>Dakar</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1465,8 +1465,8 @@
 | 807 | [moustapha ndiaye](https://github.com/moustaphandiaye22) <sub>&#64;moustaphandiaye22</sub> | **3** | 36 | <sub>Dakar Senegal</sub> |
 | 808 | [da5atar](https://github.com/da5atar) <sub>&#64;da5atar</sub> | **3** | 35 | <sub>Dakar</sub> |
 | 809 | [Maguette Sall](https://github.com/Maxonemon) <sub>&#64;Maxonemon</sub> | **3** | 34 | <sub>Dakar, Senegal</sub> |
-| 810 | [tapha21](https://github.com/tapha21) <sub>&#64;tapha21</sub> | **3** | 32 | <sub>senegal</sub> |
-| 811 | [Kani Bouebassihou](https://github.com/kboueb) <sub>&#64;kboueb</sub> | **3** | 31 | <sub>Dakar</sub> |
+| 810 | [Kani Bouebassihou](https://github.com/kboueb) <sub>&#64;kboueb</sub> | **3** | 32 | <sub>Dakar</sub> |
+| 811 | [tapha21](https://github.com/tapha21) <sub>&#64;tapha21</sub> | **3** | 32 | <sub>senegal</sub> |
 | 812 | [Serigne Falilou Gueye](https://github.com/Lilou110) <sub>&#64;Lilou110</sub> | **3** | 31 | <sub>Dakar</sub> |
 | 813 | [Boubacar Ndiaye](https://github.com/boubacar26) <sub>&#64;boubacar26</sub> | **3** | 30 | <sub>Dakar, Senegal</sub> |
 | 814 | [AK-SIDIBE](https://github.com/abdou-karim) <sub>&#64;abdou-karim</sub> | **3** | 29 | <sub>DAKAR/SENEGAL</sub> |
@@ -1671,7 +1671,7 @@
 | Thies | 11 | ▏ | #36 <a href="https://github.com/Gblack98">&#64;Gblack98</a> |
 | Dakar - Senegal | 10 | ▏ | #18 <a href="https://github.com/ridwanediallo">&#64;ridwanediallo</a> |
 | Dakar Sénégal | 10 | ▏ | #19 <a href="https://github.com/kasali">&#64;kasali</a> |
-| Dakar Senegal | 8 | ▏ | #88 <a href="https://github.com/pape-medoune">&#64;pape-medoune</a> |
+| Dakar Senegal | 8 | ▏ | #89 <a href="https://github.com/pape-medoune">&#64;pape-medoune</a> |
 | Dakar - Sénégal | 7 | ▏ | #20 <a href="https://github.com/ngorseck">&#64;ngorseck</a> |
 | Dakar-Senegal | 7 | ▏ | #334 <a href="https://github.com/Bouba6">&#64;Bouba6</a> |
 | Dakar-Sénégal | 5 | ▏ | #203 <a href="https://github.com/NgallaJuke">&#64;NgallaJuke</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,757 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,754 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 119 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/toomastahves"><img src="https://avatars.githubusercontent.com/u/7262443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toomastahves"><b>Toomas Tahves</b></a><br><sub>&#64;toomastahves</sub></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>387</b></td>
 <td align="right">1</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -812,8 +812,8 @@
 | 178 | [Mikhail Akopov](https://github.com/wacumov) <sub>&#64;wacumov</sub> | **62** | 110 | <sub>Tallinn, Estonia</sub> |
 | 179 | [Kristjan](https://github.com/pepzwee) <sub>&#64;pepzwee</sub> | **62** | 42 | <sub>Estonia</sub> |
 | 180 | [Emre](https://github.com/memishood) <sub>&#64;memishood</sub> | **62** | 17 | <sub>Tallinn, Estonia</sub> |
-| 181 | [Dmitri Korobtsov](https://github.com/dkorobtsov) <sub>&#64;dkorobtsov</sub> | **61** | 15 | <sub>Estonia</sub> |
-| 182 | [Marti Raudsepp](https://github.com/intgr) <sub>&#64;intgr</sub> | **60** | 129 | <sub>Estonia</sub> |
+| 181 | [Marti Raudsepp](https://github.com/intgr) <sub>&#64;intgr</sub> | **61** | 129 | <sub>Estonia</sub> |
+| 182 | [Dmitri Korobtsov](https://github.com/dkorobtsov) <sub>&#64;dkorobtsov</sub> | **61** | 15 | <sub>Estonia</sub> |
 | 183 | [Vladimir Mikryukov](https://github.com/vmikk) <sub>&#64;vmikk</sub> | **60** | 105 | <sub>Tartu, Estonia</sub> |
 | 184 | [Ragnar Rebase](https://github.com/rrebase) <sub>&#64;rrebase</sub> | **60** | 49 | <sub>Estonia</sub> |
 | 185 | [Kaspar Kallas](https://github.com/kasparkallas) <sub>&#64;kasparkallas</sub> | **60** | 35 | <sub>Estonia, Tallinn</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,043 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,041 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 47 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

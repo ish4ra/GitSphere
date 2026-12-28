@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">78</td>
-<td><sub>Yaoundé, CM</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><img src="https://avatars.githubusercontent.com/u/180976800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><b>&#64;Nkwenti &#64;Severian</b></a><br><sub>&#64;Nkwenti-Severian-Ndongtsop</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">64</td>
 <td><sub>Cameroon, Bangangte</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice</sub></td>
+<td align="right"><b>355</b></td>
+<td align="right">78</td>
+<td><sub>Yaoundé, CM</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1564,7 +1564,7 @@
 | 906 | [Florian Tchomga](https://github.com/flocod) <sub>&#64;flocod</sub> | **6** | 141 | <sub>Douala, Cameroon</sub> |
 | 907 | [ef](https://github.com/vernyuy) <sub>&#64;vernyuy</sub> | **6** | 106 | <sub>Buea-Cameroon</sub> |
 | 908 | [Clint Jason](https://github.com/clintjason) <sub>&#64;clintjason</sub> | **6** | 90 | <sub>Buea</sub> |
-| 909 | [Ako Bate Emmanuel](https://github.com/Abate-Mony) <sub>&#64;Abate-Mony</sub> | **6** | 88 | <sub>BUEA</sub> |
+| 909 | [Ako Bate Emmanuel](https://github.com/Abate-Mony) <sub>&#64;Abate-Mony</sub> | **6** | 89 | <sub>BUEA</sub> |
 | 910 | [Wilson Ngahemeni](https://github.com/Wilson635) <sub>&#64;Wilson635</sub> | **6** | 83 | <sub>Douala, Yassa, Cameroun</sub> |
 | 911 | [phanuel tsopze](https://github.com/alibia-phanuel) <sub>&#64;alibia-phanuel</sub> | **6** | 79 | <sub>douala</sub> |
 | 912 | [Landry BELLA](https://github.com/bellandry) <sub>&#64;bellandry</sub> | **6** | 79 | <sub>Cameroon</sub> |
@@ -1669,7 +1669,7 @@
 | Douala | 159 | ████████ | #23 <a href="https://github.com/yunweneric">&#64;yunweneric</a> |
 | Buea | 100 | █████ | #12 <a href="https://github.com/wisdom2608">&#64;wisdom2608</a> |
 | Yaounde | 75 | ███▊ | #31 <a href="https://github.com/ken-morel">&#64;ken-morel</a> |
-| Yaoundé | 71 | ███▋ | #9 <a href="https://github.com/sangafabrice">&#64;sangafabrice</a> |
+| Yaoundé | 71 | ███▋ | #10 <a href="https://github.com/sangafabrice">&#64;sangafabrice</a> |
 | Bamenda | 42 | ██▏ | #11 <a href="https://github.com/donaldte">&#64;donaldte</a> |
 | Cameroun | 35 | █▊ | #72 <a href="https://github.com/ivan-14-dev">&#64;ivan-14-dev</a> |
 | Yaounde Cameroon | 14 | ▊ | #24 <a href="https://github.com/Clovremix">&#64;Clovremix</a> |

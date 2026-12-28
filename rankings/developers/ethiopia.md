@@ -1204,8 +1204,8 @@
 | 554 | [Ermias Wakgari Yadeta](https://github.com/ERMIASWAKGARI) <sub>&#64;ERMIASWAKGARI</sub> | **30** | 41 | <sub>Jimma, Ethiopia</sub> |
 | 555 | [Noah Chernet](https://github.com/noahchernet) <sub>&#64;noahchernet</sub> | **30** | 39 | <sub>Addis Ababa, Ethiopia</sub> |
 | 556 | [Addisu Hailemariam](https://github.com/addispupi) <sub>&#64;addispupi</sub> | **30** | 38 | <sub>Addis Ababa, Ethiopia</sub> |
-| 557 | [Yabets Maregn](https://github.com/yab3ts) <sub>&#64;yab3ts</sub> | **30** | 36 | <sub>Ethiopia</sub> |
-| 558 | [Million Sharbe](https://github.com/abbumillion) <sub>&#64;abbumillion</sub> | **30** | 35 | <sub>Ethiopia</sub> |
+| 557 | [Million Sharbe](https://github.com/abbumillion) <sub>&#64;abbumillion</sub> | **30** | 35 | <sub>Ethiopia</sub> |
+| 558 | [Yabets Maregn](https://github.com/yab3ts) <sub>&#64;yab3ts</sub> | **30** | 35 | <sub>Ethiopia</sub> |
 | 559 | [Mikiyas Lemlemu](https://github.com/mikiyasET) <sub>&#64;mikiyasET</sub> | **30** | 33 | <sub>Addis Ababa, Ethiopia</sub> |
 | 560 | [Natnael Ayele](https://github.com/flavnat) <sub>&#64;flavnat</sub> | **30** | 31 | <sub>Ethiopia</sub> |
 | 561 | [Abenezer Fekadu Tefera](https://github.com/Abenezer-Fekadu) <sub>&#64;Abenezer-Fekadu</sub> | **30** | 30 | <sub>Ethiopia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,242 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,240 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 15 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

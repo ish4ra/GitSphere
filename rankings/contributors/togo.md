@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/GRIIINDER"><img src="https://avatars.githubusercontent.com/u/130259804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GRIIINDER"><b>CREDO AHIAFOR</b></a><br><sub>&#64;GRIIINDER · 7 followers</sub></td>
+<td><a href="https://github.com/GRIIINDER"><img src="https://avatars.githubusercontent.com/u/130259804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GRIIINDER"><b>CREDO AHIAFOR</b></a><br><sub>&#64;GRIIINDER · 8 followers</sub></td>
 <td align="right"><b>734</b></td>
 <td align="right">728</td>
 <td align="right">0</td>
@@ -934,20 +934,20 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [KONDO Ibrahim](https://github.com/ibraum) <sub>&#64;ibraum</sub> | **209** | 196 | 4 | 1 | 0 |
-| 102 | [Béni APATIO](https://github.com/MindJust) <sub>&#64;MindJust</sub> | **206** | 199 | 0 | 0 | 0 |
-| 103 | [Blaise Mouné Tchoubou](https://github.com/Mounix756) <sub>&#64;Mounix756</sub> | **203** | 186 | 0 | 0 | 0 |
-| 104 | [Omar Scheph](https://github.com/Scheph-96) <sub>&#64;Scheph-96</sub> | **202** | 200 | 0 | 0 | 0 |
-| 105 | [Dieu donné K. Jules MILEGNE](https://github.com/Godwin-Jules) <sub>&#64;Godwin-Jules</sub> | **199** | 181 | 4 | 0 | 0 |
+| 101 | [Dieu donné K. Jules MILEGNE](https://github.com/Godwin-Jules) <sub>&#64;Godwin-Jules</sub> | **210** | 190 | 4 | 0 | 0 |
+| 102 | [KONDO Ibrahim](https://github.com/ibraum) <sub>&#64;ibraum</sub> | **209** | 196 | 4 | 1 | 0 |
+| 103 | [Béni APATIO](https://github.com/MindJust) <sub>&#64;MindJust</sub> | **206** | 199 | 0 | 0 | 0 |
+| 104 | [Blaise Mouné Tchoubou](https://github.com/Mounix756) <sub>&#64;Mounix756</sub> | **203** | 186 | 0 | 0 | 0 |
+| 105 | [Omar Scheph](https://github.com/Scheph-96) <sub>&#64;Scheph-96</sub> | **202** | 200 | 0 | 0 | 0 |
 | 106 | [Patrice Akotse](https://github.com/geonidas6) <sub>&#64;geonidas6</sub> | **199** | 170 | 2 | 0 | 0 |
 | 107 | [Paguiyedou SAKPANI](https://github.com/SAKPANI) <sub>&#64;SAKPANI</sub> | **197** | 180 | 0 | 0 | 1 |
 | 108 | [Abosse Kodjo Astrid](https://github.com/abostridev) <sub>&#64;abostridev</sub> | **196** | 172 | 13 | 0 | 0 |
 | 109 | [ADJOGBLE Kossi Bernard Etonam](https://github.com/HACKER2025998) <sub>&#64;HACKER2025998</sub> | **196** | 148 | 10 | 0 | 10 |
 | 110 | [DIFEZI T. Chissou](https://github.com/Spawin) <sub>&#64;Spawin</sub> | **194** | 187 | 1 | 0 | 0 |
 | 111 | [TOFA Emmanuel Evamé](https://github.com/0xManusdev) <sub>&#64;0xManusdev</sub> | **191** | 159 | 2 | 0 | 0 |
-| 112 | [NTK](https://github.com/NouvelleTechnologie) <sub>&#64;NouvelleTechnologie</sub> | **186** | 181 | 1 | 0 | 0 |
-| 113 | [WOROU Koffi Jude Prudencio](https://github.com/J-Cicero) <sub>&#64;J-Cicero</sub> | **186** | 156 | 6 | 8 | 0 |
-| 114 | [EDOH BEDI Komi Godwin](https://github.com/Godwin-creator) <sub>&#64;Godwin-creator</sub> | **183** | 145 | 7 | 0 | 0 |
+| 112 | [EDOH BEDI Komi Godwin](https://github.com/Godwin-creator) <sub>&#64;Godwin-creator</sub> | **191** | 151 | 7 | 0 | 0 |
+| 113 | [NTK](https://github.com/NouvelleTechnologie) <sub>&#64;NouvelleTechnologie</sub> | **186** | 181 | 1 | 0 | 0 |
+| 114 | [WOROU Koffi Jude Prudencio](https://github.com/J-Cicero) <sub>&#64;J-Cicero</sub> | **186** | 156 | 6 | 8 | 0 |
 | 115 | [Daryl LADJO](https://github.com/zawarudo-coder) <sub>&#64;zawarudo-coder</sub> | **182** | 127 | 22 | 0 | 0 |
 | 116 | [Yao Gervais Amoah](https://github.com/gervais-amoah) <sub>&#64;gervais-amoah</sub> | **179** | 155 | 13 | 1 | 0 |
 | 117 | [hèzou BEKE](https://github.com/hezouBeke) <sub>&#64;hezouBeke</sub> | **177** | 169 | 5 | 0 | 0 |
@@ -1745,7 +1745,7 @@
 | 5 | [Josué HOUNKPATI](https://github.com/JOJO165556) <sub>&#64;JOJO165556</sub> | **24** | #31 |
 | 6 | [Kodjo Touglo](https://github.com/KodjoTouglo) <sub>&#64;KodjoTouglo</sub> | **11** | #55 |
 | 7 | [paulpascal](https://github.com/paulpascal) <sub>&#64;paulpascal</sub> | **9** | #252 |
-| 8 | [WOROU Koffi Jude Prudencio](https://github.com/J-Cicero) <sub>&#64;J-Cicero</sub> | **8** | #113 |
+| 8 | [WOROU Koffi Jude Prudencio](https://github.com/J-Cicero) <sub>&#64;J-Cicero</sub> | **8** | #114 |
 | 9 | [Tech Pastor](https://github.com/Docteur-Parfait) <sub>&#64;Docteur-Parfait</sub> | **7** | #16 |
 | 10 | [Hack Le Dev](https://github.com/Sourouya-Abdoulaye) <sub>&#64;Sourouya-Abdoulaye</sub> | **7** | #123 |
 

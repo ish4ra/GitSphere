@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/etano"><img src="https://avatars.githubusercontent.com/u/868962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/etano"><b>Ethan Brown</b></a><br><sub>&#64;etano</sub></td>
 <td align="right"><b>80</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><sub>SFO</sub></td>
 </tr>
 <tr>

@@ -953,17 +953,17 @@
 | 311 | [Abdulaziz Alawshan](https://github.com/3zcs) <sub>&#64;3zcs</sub> | **48** | 8 | <sub>Saudi Arabia</sub> |
 | 312 | [Jehaad Aljohani](https://github.com/jehaad1) <sub>&#64;jehaad1</sub> | **48** | 6 | <sub>Saudi Arabia - Jeddah</sub> |
 | 313 | [Amr Ez Eldin Elsayed Rashed](https://github.com/amrrashed) <sub>&#64;amrrashed</sub> | **48** | 0 | <sub>saudi arabia</sub> |
-| 314 | [Abdullah Dahmash](https://github.com/AbdullahDahmash) <sub>&#64;AbdullahDahmash</sub> | **47** | 41 | <sub>Saudi Arabia</sub> |
-| 315 | [sahal-alzubair](https://github.com/Mastagoon) <sub>&#64;Mastagoon</sub> | **47** | 38 | <sub>Saudi Arabia, Riyadh</sub> |
-| 316 | [Apple&#95;Nati0n](https://github.com/AppleNati0n) <sub>&#64;AppleNati0n</sub> | **47** | 7 | <sub>Saudi Arabia</sub> |
-| 317 | [mohammed abdulrahman idrees](https://github.com/bu7maydAbdu) <sub>&#64;bu7maydAbdu</sub> | **46** | 57 | <sub>jeddah, saudi arabia</sub> |
-| 318 | [ayoub cherguelaine](https://github.com/AyoubCherguelaine) <sub>&#64;AyoubCherguelaine</sub> | **46** | 50 | <sub>Saudi Arabia, Riyadh</sub> |
-| 319 | [Abdulellah](https://github.com/AbdulellahMoj) <sub>&#64;AbdulellahMoj</sub> | **46** | 27 | <sub>Saudi Arabia, Jeddah</sub> |
-| 320 | [Mohammad Albuainain](https://github.com/DevMohammad-SA) <sub>&#64;DevMohammad-SA</sub> | **46** | 25 | <sub>Saudi Arabia</sub> |
-| 321 | [sharjeel](https://github.com/sharjeel) <sub>&#64;sharjeel</sub> | **46** | 18 | <sub>Saudi Arabia</sub> |
-| 322 | [Mohamed Radwan](https://github.com/MohamedBnRadwan) <sub>&#64;MohamedBnRadwan</sub> | **46** | 14 | <sub>Al Khobar, Saudi Arabia · Open…</sub> |
-| 323 | [Xiaopeng Xu](https://github.com/charlesxu90) <sub>&#64;charlesxu90</sub> | **45** | 78 | <sub>Thuwal, Saudi Arabia</sub> |
-| 324 | [Sameer Alsabea](https://github.com/Sameer-13) <sub>&#64;Sameer-13</sub> | **45** | 44 | <sub>Saudi Arabia, Dhahran</sub> |
+| 314 | [sahal-alzubair](https://github.com/Mastagoon) <sub>&#64;Mastagoon</sub> | **47** | 38 | <sub>Saudi Arabia, Riyadh</sub> |
+| 315 | [Apple&#95;Nati0n](https://github.com/AppleNati0n) <sub>&#64;AppleNati0n</sub> | **47** | 7 | <sub>Saudi Arabia</sub> |
+| 316 | [mohammed abdulrahman idrees](https://github.com/bu7maydAbdu) <sub>&#64;bu7maydAbdu</sub> | **46** | 57 | <sub>jeddah, saudi arabia</sub> |
+| 317 | [ayoub cherguelaine](https://github.com/AyoubCherguelaine) <sub>&#64;AyoubCherguelaine</sub> | **46** | 50 | <sub>Saudi Arabia, Riyadh</sub> |
+| 318 | [Abdulellah](https://github.com/AbdulellahMoj) <sub>&#64;AbdulellahMoj</sub> | **46** | 27 | <sub>Saudi Arabia, Jeddah</sub> |
+| 319 | [Mohammad Albuainain](https://github.com/DevMohammad-SA) <sub>&#64;DevMohammad-SA</sub> | **46** | 25 | <sub>Saudi Arabia</sub> |
+| 320 | [sharjeel](https://github.com/sharjeel) <sub>&#64;sharjeel</sub> | **46** | 18 | <sub>Saudi Arabia</sub> |
+| 321 | [Mohamed Radwan](https://github.com/MohamedBnRadwan) <sub>&#64;MohamedBnRadwan</sub> | **46** | 14 | <sub>Al Khobar, Saudi Arabia · Open…</sub> |
+| 322 | [Xiaopeng Xu](https://github.com/charlesxu90) <sub>&#64;charlesxu90</sub> | **45** | 78 | <sub>Thuwal, Saudi Arabia</sub> |
+| 323 | [Sameer Alsabea](https://github.com/Sameer-13) <sub>&#64;Sameer-13</sub> | **45** | 44 | <sub>Saudi Arabia, Dhahran</sub> |
+| 324 | [Abdullah Dahmash](https://github.com/AbdullahDahmash) <sub>&#64;AbdullahDahmash</sub> | **45** | 41 | <sub>Saudi Arabia</sub> |
 | 325 | [Syed Abdul Waheed](https://github.com/abdulwaheedsyed) <sub>&#64;abdulwaheedsyed</sub> | **45** | 10 | <sub>Al Khobar, Saudi Arabia</sub> |
 | 326 | [yousef](https://github.com/J0eBinary) <sub>&#64;J0eBinary</sub> | **45** | 6 | <sub>Saudi Arabia</sub> |
 | 327 | [Mohammad Al-Safadi](https://github.com/mPhpMaster) <sub>&#64;mPhpMaster</sub> | **44** | 103 | <sub>Saudi Arabia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 904</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 908</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1481,17 +1481,17 @@
 | 823 | [Emanuel Licona](https://github.com/Smolder98) <sub>&#64;Smolder98</sub> | **2** | 17 | <sub>Honduras, La Ceiba</sub> |
 | 824 | [Ariel Sierra](https://github.com/arielsierra) <sub>&#64;arielsierra</sub> | **2** | 16 | <sub>San Pedro Sula, Honduras</sub> |
 | 825 | [Armando Villafranca](https://github.com/mvillafranca98) <sub>&#64;mvillafranca98</sub> | **2** | 16 | <sub>Honduras</sub> |
-| 826 | [Sofía Ramirez](https://github.com/SofiaRam2304) <sub>&#64;SofiaRam2304</sub> | **2** | 16 | <sub>Honduras</sub> |
-| 827 | [Abner Izaguirre](https://github.com/Abneriz) <sub>&#64;Abneriz</sub> | **2** | 15 | <sub>San Marcos de Colón, Choluteca,…</sub> |
-| 828 | [Chris Fiallos](https://github.com/Athroscf) <sub>&#64;Athroscf</sub> | **2** | 15 | <sub>Siguatepeque, Comayagua HN</sub> |
-| 829 | [Edgar Eliam Santos](https://github.com/eliam96) <sub>&#64;eliam96</sub> | **2** | 15 | <sub>Honduras</sub> |
-| 830 | [Samuel Fernandez](https://github.com/Sam-jy) <sub>&#64;Sam-jy</sub> | **2** | 15 | <sub>San Pedro Sula</sub> |
-| 831 | [Victor A. Lacayo](https://github.com/valc93) <sub>&#64;valc93</sub> | **2** | 15 | <sub>Honduras</sub> |
-| 832 | [Cristopher Letrop](https://github.com/cletrop) <sub>&#64;cletrop</sub> | **2** | 14 | <sub>Honduras</sub> |
-| 833 | [Brayan Jose Peña Perez](https://github.com/DmGowther) <sub>&#64;DmGowther</sub> | **2** | 14 | <sub>Honduras</sub> |
-| 834 | [Flavio Carmona](https://github.com/fcarmonab) <sub>&#64;fcarmonab</sub> | **2** | 14 | <sub>Honduras</sub> |
-| 835 | [Luis Booth](https://github.com/luisbooth7) <sub>&#64;luisbooth7</sub> | **2** | 14 | <sub>Honduras</sub> |
-| 836 | [Ricardo Escobar Barrios](https://github.com/REscobar) <sub>&#64;REscobar</sub> | **2** | 14 | <sub>Honduras</sub> |
+| 826 | [Ricardo Escobar Barrios](https://github.com/REscobar) <sub>&#64;REscobar</sub> | **2** | 16 | <sub>Honduras</sub> |
+| 827 | [Sofía Ramirez](https://github.com/SofiaRam2304) <sub>&#64;SofiaRam2304</sub> | **2** | 16 | <sub>Honduras</sub> |
+| 828 | [Abner Izaguirre](https://github.com/Abneriz) <sub>&#64;Abneriz</sub> | **2** | 15 | <sub>San Marcos de Colón, Choluteca,…</sub> |
+| 829 | [Chris Fiallos](https://github.com/Athroscf) <sub>&#64;Athroscf</sub> | **2** | 15 | <sub>Siguatepeque, Comayagua HN</sub> |
+| 830 | [Edgar Eliam Santos](https://github.com/eliam96) <sub>&#64;eliam96</sub> | **2** | 15 | <sub>Honduras</sub> |
+| 831 | [Samuel Fernandez](https://github.com/Sam-jy) <sub>&#64;Sam-jy</sub> | **2** | 15 | <sub>San Pedro Sula</sub> |
+| 832 | [Victor A. Lacayo](https://github.com/valc93) <sub>&#64;valc93</sub> | **2** | 15 | <sub>Honduras</sub> |
+| 833 | [Cristopher Letrop](https://github.com/cletrop) <sub>&#64;cletrop</sub> | **2** | 14 | <sub>Honduras</sub> |
+| 834 | [Brayan Jose Peña Perez](https://github.com/DmGowther) <sub>&#64;DmGowther</sub> | **2** | 14 | <sub>Honduras</sub> |
+| 835 | [Flavio Carmona](https://github.com/fcarmonab) <sub>&#64;fcarmonab</sub> | **2** | 14 | <sub>Honduras</sub> |
+| 836 | [Luis Booth](https://github.com/luisbooth7) <sub>&#64;luisbooth7</sub> | **2** | 14 | <sub>Honduras</sub> |
 | 837 | [Emiliano Agurcia](https://github.com/Emiliano-Agurcia) <sub>&#64;Emiliano-Agurcia</sub> | **2** | 13 | <sub>Honduras</sub> |
 | 838 | [Hacknel](https://github.com/Hacknel) <sub>&#64;Hacknel</sub> | **2** | 13 | <sub>Honduras</sub> |
 | 839 | [Jeral Pineda](https://github.com/JCPMBHC) <sub>&#64;JCPMBHC</sub> | **2** | 13 | <sub>Tegucigalpa</sub> |

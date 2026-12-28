@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jamilhelal37"><img src="https://avatars.githubusercontent.com/u/239214190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamilhelal37"><b>Jamil Helal</b></a><br><sub>&#64;jamilhelal37</sub></td>
-<td align="right"><b>375</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">8</td>
 <td><sub>SYRIA - ALEPPO</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/WaelTarabishi"><img src="https://avatars.githubusercontent.com/u/110033974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelTarabishi"><b>Wael Tarabishi</b></a><br><sub>&#64;WaelTarabishi</sub></td>
-<td align="right"><b>329</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">62</td>
 <td><sub>Syria</sub></td>
 </tr>

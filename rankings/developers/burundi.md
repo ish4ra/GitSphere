@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/JovinMtl"><img src="https://avatars.githubusercontent.com/u/57398530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovinMtl"><b>Nsanzumukiza Thierry</b></a><br><sub>&#64;JovinMtl</sub></td>
-<td align="right"><b>374</b></td>
+<td align="right"><b>373</b></td>
 <td align="right">34</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/Ndikuma"><img src="https://avatars.githubusercontent.com/u/114569011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ndikuma"><b>Idris Ndikumana</b></a><br><sub>&#64;Ndikuma</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/JubuNiyokoDev"><img src="https://avatars.githubusercontent.com/u/134217666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JubuNiyokoDev"><b>Jubu Niyoko Dev</b></a><br><sub>&#64;JubuNiyokoDev</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>

@@ -82,16 +82,16 @@
 <td align="right">7</td>
 <td><a href="https://github.com/pankajjagtapp"><img src="https://avatars.githubusercontent.com/u/89507661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pankajjagtapp"><b>Pankaj Jagtap</b></a><br><sub>&#64;pankajjagtapp · 16 followers</sub></td>
 <td align="right"><b>576</b></td>
-<td align="right">471</td>
-<td align="right">56</td>
+<td align="right">463</td>
+<td align="right">64</td>
 <td align="right">48</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/southeelgordmxo"><img src="https://avatars.githubusercontent.com/u/23520056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/southeelgordmxo"><b>Zach Smith</b></a><br><sub>&#64;southeelgordmxo · 2 followers</sub></td>
-<td align="right"><b>527</b></td>
-<td align="right">498</td>
+<td align="right"><b>506</b></td>
+<td align="right">477</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -143,6 +143,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/marine-ecologist"><img src="https://avatars.githubusercontent.com/u/93563980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marine-ecologist"><b>George Roff</b></a><br><sub>&#64;marine-ecologist · 14 followers</sub></td>
+<td align="right"><b>270</b></td>
+<td align="right">248</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/Gise345"><img src="https://avatars.githubusercontent.com/u/165144397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gise345"><b>Giselle Johnson</b></a><br><sub>&#64;Gise345 · 1 followers</sub></td>
 <td align="right"><b>250</b></td>
 <td align="right">248</td>
@@ -151,28 +160,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/0xKryptonian"><img src="https://avatars.githubusercontent.com/u/101751723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xKryptonian"><b>Kryptonian</b></a><br><sub>&#64;0xKryptonian · 2 followers</sub></td>
-<td align="right"><b>211</b></td>
-<td align="right">192</td>
+<td align="right"><b>193</b></td>
+<td align="right">174</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">16</td>
-<td><a href="https://github.com/marine-ecologist"><img src="https://avatars.githubusercontent.com/u/93563980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marine-ecologist"><b>George Roff</b></a><br><sub>&#64;marine-ecologist · 14 followers</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">169</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
 <td align="right">17</td>
 <td><a href="https://github.com/SuperMohit"><img src="https://avatars.githubusercontent.com/u/7871501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuperMohit"><b>Mohit Talniya</b></a><br><sub>&#64;SuperMohit · 11 followers</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">85</td>
+<td align="right"><b>173</b></td>
+<td align="right">87</td>
 <td align="right">70</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -832,7 +832,7 @@
 | 4 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **109** | #2 |
 | 5 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **88** | #5 |
 | 6 | [Mohit Talniya](https://github.com/SuperMohit) <sub>&#64;SuperMohit</sub> | **70** | #17 |
-| 7 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **56** | #7 |
+| 7 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **64** | #7 |
 | 8 | [Nery](https://github.com/renannery) <sub>&#64;renannery</sub> | **34** | #10 |
 | 9 | [Damola Olutoke](https://github.com/Adedamola18) <sub>&#64;Adedamola18</sub> | **33** | #12 |
 | 10 | [Orin](https://github.com/saviro-orin) <sub>&#64;saviro-orin</sub> | **22** | #28 |
@@ -868,7 +868,7 @@
 | 4 | [suhanovs](https://github.com/suhanovs) <sub>&#64;suhanovs</sub> | **23** | #35 |
 | 5 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **22** | #2 |
 | 6 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **12** | #19 |
-| 7 | [Kryptonian](https://github.com/0xKryptonian) <sub>&#64;0xKryptonian</sub> | **10** | #15 |
+| 7 | [Kryptonian](https://github.com/0xKryptonian) <sub>&#64;0xKryptonian</sub> | **10** | #16 |
 | 8 | [James Tarr](https://github.com/tarrific) <sub>&#64;tarrific</sub> | **8** | #48 |
 | 9 | [Adam Masters](https://github.com/AdamMasters) <sub>&#64;AdamMasters</sub> | **6** | #33 |
 | 10 | [martin-saldinger](https://github.com/martin-saldinger) <sub>&#64;martin-saldinger</sub> | **3** | #29 |

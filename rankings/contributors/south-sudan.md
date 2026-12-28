@@ -126,9 +126,9 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/WANI12"><img src="https://avatars.githubusercontent.com/u/26743344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WANI12"><b>wani geoffrey</b></a><br><sub>&#64;WANI12 · 11 followers</sub></td>
-<td align="right"><b>486</b></td>
-<td align="right">314</td>
-<td align="right">159</td>
+<td align="right"><b>490</b></td>
+<td align="right">316</td>
+<td align="right">161</td>
 <td align="right">2</td>
 <td align="right">0</td>
 </tr>
@@ -1019,7 +1019,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **1,738** | #3 |
 | 🥈 | [Stephen Victor](https://github.com/stephen-morlex) <sub>&#64;stephen-morlex</sub> | **177** | #9 |
-| 🥉 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **159** | #12 |
+| 🥉 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **161** | #12 |
 | 4 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **84** | #7 |
 | 5 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **56** | #10 |
 | 6 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **19** | #34 |

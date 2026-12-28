@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,41 +27,32 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/glefait"><img src="https://avatars.githubusercontent.com/u/7490317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glefait"><b>Guillem Lefait</b></a><br><sub>&#64;glefait · 7 followers</sub></td>
-<td align="right"><b>4,900</b></td>
-<td align="right">304</td>
+<td align="right"><b>4,854</b></td>
+<td align="right">299</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">4,595</td>
+<td align="right">4,554</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/pyleglise"><img src="https://avatars.githubusercontent.com/u/101606260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pyleglise"><b>Pierre-Yves Léglise</b></a><br><sub>&#64;pyleglise · 2 followers</sub></td>
-<td align="right"><b>4,687</b></td>
+<td align="right"><b>4,672</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">4,685</td>
+<td align="right">4,670</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/diasjorge"><img src="https://avatars.githubusercontent.com/u/2731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diasjorge"><b>Jorge Dias</b></a><br><sub>&#64;diasjorge · 84 followers</sub></td>
-<td align="right"><b>1,207</b></td>
-<td align="right">739</td>
-<td align="right">294</td>
+<td align="right"><b>1,189</b></td>
+<td align="right">729</td>
+<td align="right">288</td>
 <td align="right">9</td>
-<td align="right">160</td>
+<td align="right">158</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/p4cm4n972"><img src="https://avatars.githubusercontent.com/u/22406456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p4cm4n972"><b>Manuel ADELE</b></a><br><sub>&#64;p4cm4n972 · 4 followers</sub></td>
-<td align="right"><b>582</b></td>
-<td align="right">574</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">5</td>
 <td><a href="https://github.com/blazux"><img src="https://avatars.githubusercontent.com/u/16634590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blazux"><b>Vincent B.</b></a><br><sub>&#64;blazux · 27 followers</sub></td>
 <td align="right"><b>541</b></td>
 <td align="right">537</td>
@@ -70,31 +61,40 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">5</td>
+<td><a href="https://github.com/p4cm4n972"><img src="https://avatars.githubusercontent.com/u/22406456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p4cm4n972"><b>Manuel ADELE</b></a><br><sub>&#64;p4cm4n972 · 4 followers</sub></td>
+<td align="right"><b>516</b></td>
+<td align="right">510</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">6</td>
 <td><a href="https://github.com/docVoid"><img src="https://avatars.githubusercontent.com/u/81415427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/docVoid"><b>void216</b></a><br><sub>&#64;docVoid · 4 followers</sub></td>
-<td align="right"><b>447</b></td>
-<td align="right">319</td>
-<td align="right">86</td>
+<td align="right"><b>439</b></td>
+<td align="right">316</td>
+<td align="right">84</td>
 <td align="right">18</td>
-<td align="right">11</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/esrid"><img src="https://avatars.githubusercontent.com/u/132313796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esrid"><b>ADS</b></a><br><sub>&#64;esrid · 4 followers</sub></td>
+<td align="right"><b>423</b></td>
+<td align="right">397</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/ricard33"><img src="https://avatars.githubusercontent.com/u/1162576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricard33"><b>Cédric RICARD</b></a><br><sub>&#64;ricard33 · 3 followers</sub></td>
 <td align="right"><b>416</b></td>
 <td align="right">392</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/esrid"><img src="https://avatars.githubusercontent.com/u/132313796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esrid"><b>ADS</b></a><br><sub>&#64;esrid · 4 followers</sub></td>
-<td align="right"><b>395</b></td>
-<td align="right">371</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -781,12 +781,12 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **294** | #3 |
-| 🥈 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **86** | #6 |
+| 🥇 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **288** | #3 |
+| 🥈 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **84** | #6 |
 | 🥉 | [Marie-Angélique PIED](https://github.com/marieangeliquepied) <sub>&#64;marieangeliquepied</sub> | **45** | #14 |
 | 4 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **20** | #11 |
 | 5 | [Célia JEAN-BART](https://github.com/Jb-Analytics) <sub>&#64;Jb-Analytics</sub> | **18** | #16 |
-| 6 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **13** | #7 |
+| 6 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **13** | #8 |
 | 7 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **9** | #15 |
 | 8 | [Xavier GRANDJEAN](https://github.com/xgrandjean) <sub>&#64;xgrandjean</sub> | **8** | #18 |
 | 9 | [Anthony nosibor](https://github.com/anthony-nosibor) <sub>&#64;anthony-nosibor</sub> | **5** | #36 |
@@ -813,16 +813,16 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Pierre-Yves Léglise](https://github.com/pyleglise) <sub>&#64;pyleglise</sub> | **4,685** | #2 |
-| 🥈 | [Guillem Lefait](https://github.com/glefait) <sub>&#64;glefait</sub> | **4,595** | #1 |
-| 🥉 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **160** | #3 |
+| 🥇 | [Pierre-Yves Léglise](https://github.com/pyleglise) <sub>&#64;pyleglise</sub> | **4,670** | #2 |
+| 🥈 | [Guillem Lefait](https://github.com/glefait) <sub>&#64;glefait</sub> | **4,554** | #1 |
+| 🥉 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **158** | #3 |
 | 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **27** | #30 |
 | 5 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **12** | #11 |
-| 6 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **11** | #6 |
-| 7 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **4** | #7 |
+| 6 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **8** | #6 |
+| 7 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **4** | #8 |
 | 8 | [Jayyy ⋆˚✿˖°](https://github.com/kodzukye) <sub>&#64;kodzukye</sub> | **4** | #20 |
 | 9 | [Hervé de CHAVIGNY](https://github.com/vevedh) <sub>&#64;vevedh</sub> | **3** | #12 |
-| 10 | [ADS](https://github.com/esrid) <sub>&#64;esrid</sub> | **2** | #8 |
+| 10 | [ADS](https://github.com/esrid) <sub>&#64;esrid</sub> | **2** | #7 |
 
 </details>
 

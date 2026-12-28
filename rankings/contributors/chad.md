@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/IDontAName"><img src="https://avatars.githubusercontent.com/u/193642604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IDontAName"><b>IDontAName</b></a><br><sub>&#64;IDontAName · 1 followers</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">183</td>
+<td align="right"><b>193</b></td>
+<td align="right">186</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helionux"><b>Deoule-Allah Madjitoloum Heliodore</b></a><br><sub>&#64;Helionux · 225 followers</sub></td>
-<td align="right"><b>179</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">152</td>
 <td align="right">5</td>
 <td align="right">0</td>
@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/abelmohsinmahamat-crypto"><img src="https://avatars.githubusercontent.com/u/266070729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abelmohsinmahamat-crypto"><b>ABDELMOHSIN MAHAMAT</b></a><br><sub>&#64;abelmohsinmahamat-crypto · 1 followers</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">66</td>
+<td align="right"><b>136</b></td>
+<td align="right">68</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -188,19 +188,19 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Djerade"><img src="https://avatars.githubusercontent.com/u/70259653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djerade"><b>Djeradé Golbé Parfait</b></a><br><sub>&#64;Djerade · 8 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">73</td>
-<td align="right">3</td>
+<td><a href="https://github.com/Djamnone"><img src="https://avatars.githubusercontent.com/u/149690265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djamnone"><b>Djamnone</b></a><br><sub>&#64;Djamnone · 1 followers</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">84</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/Djamnone"><img src="https://avatars.githubusercontent.com/u/149690265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djamnone"><b>Djamnone</b></a><br><sub>&#64;Djamnone · 1 followers</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">84</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Djerade"><img src="https://avatars.githubusercontent.com/u/70259653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djerade"><b>Djeradé Golbé Parfait</b></a><br><sub>&#64;Djerade · 8 followers</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">66</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/SpySioutis"><img src="https://avatars.githubusercontent.com/u/92426132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpySioutis"><b>Spyridon Sioutis</b></a><br><sub>&#64;SpySioutis</sub></td>
-<td align="right"><b>382</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">17</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -1168,19 +1168,19 @@
 | 518 | [Michael Petychakis](https://github.com/mpetyx) <sub>&#64;mpetyx</sub> | **53** | 129 | <sub>Athens - Greece</sub> |
 | 519 | [Bill Sideris](https://github.com/bill88t) <sub>&#64;bill88t</sub> | **53** | 77 | <sub>Athens, Greece</sub> |
 | 520 | [MiliasV](https://github.com/MiliasV) <sub>&#64;MiliasV</sub> | **53** | 44 | <sub>Athens, Greece</sub> |
-| 521 | [Christos Hadjichristofi](https://github.com/ChristosHadjichristofi) <sub>&#64;ChristosHadjichristofi</sub> | **53** | 40 | <sub>Greece</sub> |
-| 522 | [Jason Athanasoglou](https://github.com/themetalfleece) <sub>&#64;themetalfleece</sub> | **53** | 38 | <sub>Athens, Greece</sub> |
-| 523 | [Nikitas Theodoropoulos](https://github.com/nikitas-theo) <sub>&#64;nikitas-theo</sub> | **53** | 28 | <sub>Athens / Greece</sub> |
-| 524 | [Yannis Maliaras](https://github.com/Learus) <sub>&#64;Learus</sub> | **53** | 18 | <sub>Athens, Greece</sub> |
-| 525 | [Spiros Chavlis](https://github.com/spirosChv) <sub>&#64;spirosChv</sub> | **53** | 17 | <sub>Greece</sub> |
-| 526 | [George Kiagiadakis](https://github.com/gkiagia) <sub>&#64;gkiagia</sub> | **53** | 10 | <sub>Greece</sub> |
-| 527 | [Maria-Anastasia Moustaka](https://github.com/mariamou7) <sub>&#64;mariamou7</sub> | **53** | 10 | <sub>Greece</sub> |
-| 528 | [Elena Mountzia](https://github.com/elenamountz) <sub>&#64;elenamountz</sub> | **53** | 8 | <sub>Larissa, Greece</sub> |
-| 529 | [Alexandros Vavakos](https://github.com/eksperience) <sub>&#64;eksperience</sub> | **53** | 5 | <sub>Athens, Greece</sub> |
-| 530 | [Joshua McNeese](https://github.com/jmcneese) <sub>&#64;jmcneese</sub> | **53** | 5 | <sub>Crete, Greece</sub> |
-| 531 | [Constantinos Patsakis](https://github.com/kpatsakis) <sub>&#64;kpatsakis</sub> | **52** | 55 | <sub>Greece</sub> |
-| 532 | [Bill Panagiotopoulos](https://github.com/billp) <sub>&#64;billp</sub> | **52** | 53 | <sub>Greece, Thessaloniki</sub> |
-| 533 | [Napoleon-Christos Oikonomou](https://github.com/iamnapo) <sub>&#64;iamnapo</sub> | **52** | 45 | <sub>Ioannina, Greece</sub> |
+| 521 | [Jason Athanasoglou](https://github.com/themetalfleece) <sub>&#64;themetalfleece</sub> | **53** | 38 | <sub>Athens, Greece</sub> |
+| 522 | [Nikitas Theodoropoulos](https://github.com/nikitas-theo) <sub>&#64;nikitas-theo</sub> | **53** | 28 | <sub>Athens / Greece</sub> |
+| 523 | [Yannis Maliaras](https://github.com/Learus) <sub>&#64;Learus</sub> | **53** | 18 | <sub>Athens, Greece</sub> |
+| 524 | [Spiros Chavlis](https://github.com/spirosChv) <sub>&#64;spirosChv</sub> | **53** | 17 | <sub>Greece</sub> |
+| 525 | [George Kiagiadakis](https://github.com/gkiagia) <sub>&#64;gkiagia</sub> | **53** | 10 | <sub>Greece</sub> |
+| 526 | [Maria-Anastasia Moustaka](https://github.com/mariamou7) <sub>&#64;mariamou7</sub> | **53** | 10 | <sub>Greece</sub> |
+| 527 | [Elena Mountzia](https://github.com/elenamountz) <sub>&#64;elenamountz</sub> | **53** | 8 | <sub>Larissa, Greece</sub> |
+| 528 | [Alexandros Vavakos](https://github.com/eksperience) <sub>&#64;eksperience</sub> | **53** | 5 | <sub>Athens, Greece</sub> |
+| 529 | [Joshua McNeese](https://github.com/jmcneese) <sub>&#64;jmcneese</sub> | **53** | 5 | <sub>Crete, Greece</sub> |
+| 530 | [Constantinos Patsakis](https://github.com/kpatsakis) <sub>&#64;kpatsakis</sub> | **52** | 55 | <sub>Greece</sub> |
+| 531 | [Bill Panagiotopoulos](https://github.com/billp) <sub>&#64;billp</sub> | **52** | 53 | <sub>Greece, Thessaloniki</sub> |
+| 532 | [Napoleon-Christos Oikonomou](https://github.com/iamnapo) <sub>&#64;iamnapo</sub> | **52** | 45 | <sub>Ioannina, Greece</sub> |
+| 533 | [Christos Hadjichristofi](https://github.com/ChristosHadjichristofi) <sub>&#64;ChristosHadjichristofi</sub> | **52** | 40 | <sub>Greece</sub> |
 | 534 | [Prof. Nikolaos Korfiatis](https://github.com/nkorf) <sub>&#64;nkorf</sub> | **52** | 23 | <sub>Corfu, Greece</sub> |
 | 535 | [Apostolis Economou](https://github.com/apoeco) <sub>&#64;apoeco</sub> | **52** | 21 | <sub>Athens, Greece</sub> |
 | 536 | [George Giannakopoulos](https://github.com/ggianna) <sub>&#64;ggianna</sub> | **52** | 21 | <sub>Greece</sub> |
@@ -1515,7 +1515,7 @@
 | 857 | [Tassos Marinos](https://github.com/tassosm) <sub>&#64;tassosm</sub> | **35** | 1 | <sub>Kos Greece</sub> |
 | 858 | [Jonny Heggheim](https://github.com/hegjon) <sub>&#64;hegjon</sub> | **34** | 116 | <sub>Greece</sub> |
 | 859 | [Angelopoulos Konstantinos](https://github.com/KonstantinosAng) <sub>&#64;KonstantinosAng</sub> | **34** | 49 | <sub>Athens, Greece</sub> |
-| 860 | [Heracles](https://github.com/Arty2) <sub>&#64;Arty2</sub> | **34** | 40 | <sub>Athens, Greece</sub> |
+| 860 | [Heracles](https://github.com/Arty2) <sub>&#64;Arty2</sub> | **34** | 44 | <sub>Athens, Greece</sub> |
 | 861 | [John Pourdanis](https://github.com/jpourdanis) <sub>&#64;jpourdanis</sub> | **34** | 39 | <sub>Thessaloniki, Greece</sub> |
 | 862 | [Dimitris Sotirakis](https://github.com/dsotirakis) <sub>&#64;dsotirakis</sub> | **34** | 35 | <sub>Thessaloniki, Greece</sub> |
 | 863 | [Christos Chryssochoidis](https://github.com/christosc) <sub>&#64;christosc</sub> | **34** | 27 | <sub>Athens, Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

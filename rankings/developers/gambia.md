@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/Musbi8788"><img src="https://avatars.githubusercontent.com/u/187058040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Musbi8788"><b>Musa Jawo</b></a><br><sub>&#64;Musbi8788</sub></td>
 <td align="right"><b>42</b></td>
-<td align="right">99</td>
+<td align="right">101</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>

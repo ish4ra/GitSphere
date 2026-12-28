@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/brandanpratt"><img src="https://avatars.githubusercontent.com/u/64559404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandanpratt"><b>Brandan Pratt</b></a><br><sub>&#64;brandanpratt</sub></td>
-<td align="right"><b>98</b></td>
+<td align="right"><b>99</b></td>
 <td align="right">28</td>
 <td><sub>The Bahamas</sub></td>
 </tr>

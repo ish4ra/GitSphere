@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/westjoao12"><img src="https://avatars.githubusercontent.com/u/136602112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/westjoao12"><b>West João</b></a><br><sub>&#64;westjoao12</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">41</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
@@ -1042,7 +1042,7 @@
 | 400 | [Josemar Martins](https://github.com/josemarmartins21) <sub>&#64;josemarmartins21</sub> | **17** | 74 | <sub>Angola, Luanda, Camama</sub> |
 | 401 | [Adão Pedro](https://github.com/adaopedro) <sub>&#64;adaopedro</sub> | **17** | 72 | <sub>Luanda, Angola</sub> |
 | 402 | [Flávio Coutinho](https://github.com/Flavio-coutinho) <sub>&#64;Flavio-coutinho</sub> | **17** | 66 | <sub>Angola/Luanda</sub> |
-| 403 | [Cafu Dev](https://github.com/Emicy963) <sub>&#64;Emicy963</sub> | **17** | 59 | <sub>Huambo, Angola</sub> |
+| 403 | [Cafu Dev](https://github.com/Emicy963) <sub>&#64;Emicy963</sub> | **17** | 60 | <sub>Huambo, Angola</sub> |
 | 404 | [Rafael Marcos](https://github.com/Tesla-J) <sub>&#64;Tesla-J</sub> | **17** | 56 | <sub>Angola</sub> |
 | 405 | [Hernany Simão](https://github.com/HernanySimao) <sub>&#64;HernanySimao</sub> | **17** | 37 | <sub>Angola, Luanda</sub> |
 | 406 | [Alfredo-capitia](https://github.com/Alfredo-capitia) <sub>&#64;Alfredo-capitia</sub> | **17** | 35 | <sub>Angola/luanda</sub> |
@@ -1689,8 +1689,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,334 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 56 of 134 in round 1.
+- Organizations are excluded. 2,332 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 59 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

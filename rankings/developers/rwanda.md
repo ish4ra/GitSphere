@@ -123,21 +123,21 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Mucyo-chris"><img src="https://avatars.githubusercontent.com/u/183734587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mucyo-chris"><b>Christian MUCYO</b></a><br><sub>&#64;Mucyo-chris</sub></td>
-<td align="right"><b>392</b></td>
+<td align="right"><b>391</b></td>
 <td align="right">20</td>
 <td><sub>KIGALI-RWANDA</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Goal651"><img src="https://avatars.githubusercontent.com/u/151470917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goal651"><b>Wilson Goal BUGIRI</b></a><br><sub>&#64;Goal651</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">60</td>
 <td><sub>Rwanda-Kigali</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/regis-mucyo"><img src="https://avatars.githubusercontent.com/u/176018348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/regis-mucyo"><b>Regis Mucyo</b></a><br><sub>&#64;regis-mucyo</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">32</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,387 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,385 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 29 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

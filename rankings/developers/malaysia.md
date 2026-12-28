@@ -1505,8 +1505,8 @@
 | 847 | [devlim](https://github.com/devlim) <sub>&#64;devlim</sub> | **27** | 58 | <sub>Johor Bahru, Malaysia</sub> |
 | 848 | [Daniel &quot;St. Pinkie&quot; Anthony](https://github.com/stpinkie) <sub>&#64;stpinkie</sub> | **27** | 56 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 849 | [Justin Tan](https://github.com/justin8ty) <sub>&#64;justin8ty</sub> | **27** | 54 | <sub>Malaysia</sub> |
-| 850 | [Hema](https://github.com/mshemadarshini) <sub>&#64;mshemadarshini</sub> | **27** | 36 | <sub>Malaysia</sub> |
-| 851 | [Bishen Patel](https://github.com/patelzz007) <sub>&#64;patelzz007</sub> | **27** | 35 | <sub>Petaling Jaya, Selangor, Malays…</sub> |
+| 850 | [Bishen Patel](https://github.com/patelzz007) <sub>&#64;patelzz007</sub> | **27** | 38 | <sub>Petaling Jaya, Selangor, Malays…</sub> |
+| 851 | [Hema](https://github.com/mshemadarshini) <sub>&#64;mshemadarshini</sub> | **27** | 36 | <sub>Malaysia</sub> |
 | 852 | [Soh Zhe Hong](https://github.com/SohZHong) <sub>&#64;SohZHong</sub> | **27** | 31 | <sub>Malaysia</sub> |
 | 853 | [Prof Madya Dr Rohayanti Hassan](https://github.com/rohayanti) <sub>&#64;rohayanti</sub> | **27** | 27 | <sub>Malaysia</sub> |
 | 854 | [Ashik Salahudeen](https://github.com/aashiks) <sub>&#64;aashiks</sub> | **27** | 25 | <sub>Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,420 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,419 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

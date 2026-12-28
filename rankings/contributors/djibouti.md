@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Abdoul-Hakim101"><img src="https://avatars.githubusercontent.com/u/85031017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoul-Hakim101"><b>Abdihakim Mohamed</b></a><br><sub>&#64;Abdoul-Hakim101 · 6 followers</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">115</td>
-<td align="right">2</td>
+<td align="right"><b>133</b></td>
+<td align="right">121</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/ali12mou"><img src="https://avatars.githubusercontent.com/u/106056450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali12mou"><b>geosom tech</b></a><br><sub>&#64;ali12mou · 0 followers</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">97</td>
+<td align="right"><b>111</b></td>
+<td align="right">100</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -143,15 +143,6 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/sammed384"><img src="https://avatars.githubusercontent.com/u/182732033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammed384"><b>Samatar Mohamed Ali</b></a><br><sub>&#64;sammed384 · 4 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">58</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/Captain-iiro"><img src="https://avatars.githubusercontent.com/u/104092245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Captain-iiro"><b>Captain iiro (Abdourahman)</b></a><br><sub>&#64;Captain-iiro · 26 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">23</td>
@@ -160,7 +151,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/rahimamem03-debug"><img src="https://avatars.githubusercontent.com/u/251786027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahimamem03-debug"><b>Rahima Moussoulouhou Eddine</b></a><br><sub>&#64;rahimamem03-debug · 1 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">49</td>
@@ -169,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/yahyenanti22"><img src="https://avatars.githubusercontent.com/u/236158824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yahyenanti22"><b>Nanti22</b></a><br><sub>&#64;yahyenanti22 · 0 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">48</td>
@@ -178,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/fathia09"><img src="https://avatars.githubusercontent.com/u/183228285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fathia09"><b>fathia abdourahman mohamed</b></a><br><sub>&#64;fathia09 · 3 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">35</td>
@@ -187,10 +178,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/adena977"><img src="https://avatars.githubusercontent.com/u/181829852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adena977"><b>Ali aden</b></a><br><sub>&#64;adena977 · 1 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">45</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/sammed384"><img src="https://avatars.githubusercontent.com/u/182732033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammed384"><b>Samatar Mohamed Ali</b></a><br><sub>&#64;sammed384 · 4 followers</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">43</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -812,10 +812,10 @@
 | 🥈 | [Amadou Bah](https://github.com/Ama-dou) <sub>&#64;Ama-dou</sub> | **36** | #22 |
 | 🥉 | [Naeemali](https://github.com/Naeemalis) <sub>&#64;Naeemalis</sub> | **29** | #2 |
 | 4 | [YACIN YOUSSOUF](https://github.com/YACIN-DEV-100) <sub>&#64;YACIN-DEV-100</sub> | **22** | #25 |
-| 5 | [fathia abdourahman mohamed](https://github.com/fathia09) <sub>&#64;fathia09</sub> | **15** | #18 |
+| 5 | [fathia abdourahman mohamed](https://github.com/fathia09) <sub>&#64;fathia09</sub> | **15** | #17 |
 | 6 | [Mohamed Cheikh](https://github.com/jibo-zz) <sub>&#64;jibo-zz</sub> | **9** | #10 |
-| 7 | [Ahmed Mohamed Ismael](https://github.com/AhmedMedIsmael) <sub>&#64;AhmedMedIsmael</sub> | **4** | #47 |
-| 8 | [Abdihakim Mohamed](https://github.com/Abdoul-Hakim101) <sub>&#64;Abdoul-Hakim101</sub> | **2** | #7 |
+| 7 | [Abdihakim Mohamed](https://github.com/Abdoul-Hakim101) <sub>&#64;Abdoul-Hakim101</sub> | **4** | #7 |
+| 8 | [Ahmed Mohamed Ismael](https://github.com/AhmedMedIsmael) <sub>&#64;AhmedMedIsmael</sub> | **4** | #47 |
 | 9 | [MOUSTAPHA ADEN DIRIYEH](https://github.com/moustapha-aden) <sub>&#64;moustapha-aden</sub> | **2** | #11 |
 | 10 | [Abdoulrazak](https://github.com/Obelisk999) <sub>&#64;Obelisk999</sub> | **1** | #4 |
 
@@ -839,7 +839,7 @@
 | 🥈 | [Abdourahman A.Daher](https://github.com/LuxusIX) <sub>&#64;LuxusIX</sub> | **4** | #28 |
 | 🥉 | [Hamoud Abass](https://github.com/hamoudabass) <sub>&#64;hamoudabass</sub> | **2** | #3 |
 | 4 | [YAHYA IDRISS IBRAHIM](https://github.com/yahyaidrissibrahim-cell) <sub>&#64;yahyaidrissibrahim-cell</sub> | **2** | #34 |
-| 5 | [Captain iiro (Abdourahman)](https://github.com/Captain-iiro) <sub>&#64;Captain-iiro</sub> | **1** | #15 |
+| 5 | [Captain iiro (Abdourahman)](https://github.com/Captain-iiro) <sub>&#64;Captain-iiro</sub> | **1** | #14 |
 | 6 | [Yacoub Ibrahim](https://github.com/yacoubibrahim0979-lang) <sub>&#64;yacoubibrahim0979-lang</sub> | **1** | #52 |
 
 </details>

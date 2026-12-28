@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/devmuaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmuaz/CoreDeck"><b>devmuaz/CoreDeck</b></a><br><sub>Engineered for fast, low-overhead workflows, CoreDeck brings a sleek C++20 desktop interface to official Android SDK to…</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">18</td>
 <td>C++</td>
 </tr>
@@ -740,7 +740,7 @@
 | Dart | 6 | ██▍ | 870 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
 | No language detected | 6 | ██▍ | 563 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
 | PHP | 5 | ██ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
-| C++ | 5 | ██ | 452 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
+| C++ | 5 | ██ | 454 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
 | Kotlin | 5 | ██ | 372 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
 | Java | 4 | █▋ | 259 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Swift | 3 | █▎ | 300 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |

@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/alexlib"><img src="https://avatars.githubusercontent.com/u/747110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexlib"><b>Alex Liberzon</b></a><br><sub>&#64;alexlib</sub></td>
+<td align="right"><b>357</b></td>
+<td align="right">912</td>
+<td><sub>Tel Aviv, Israel</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/hoodini"><img src="https://avatars.githubusercontent.com/u/48050809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoodini"><b>Yuval Avidani</b></a><br><sub>&#64;hoodini</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">149</td>
 <td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/alexlib"><img src="https://avatars.githubusercontent.com/u/747110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexlib"><b>Alex Liberzon</b></a><br><sub>&#64;alexlib</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">912</td>
-<td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/ormizj"><img src="https://avatars.githubusercontent.com/u/81110074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ormizj"><b>Or Mizrahi</b></a><br><sub>&#64;ormizj</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>332</b></td>
 <td align="right">49</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

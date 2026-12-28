@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/benny-png"><img src="https://avatars.githubusercontent.com/u/84841669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benny-png"><b>Benjamin Maziku Mashimba</b></a><br><sub>&#64;benny-png</sub></td>
-<td align="right"><b>381</b></td>
+<td align="right"><b>382</b></td>
 <td align="right">229</td>
 <td><sub>Dar Es Salaam, TANZANIA</sub></td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/Juma-creator"><img src="https://avatars.githubusercontent.com/u/85199024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juma-creator"><b>Ariel369369</b></a><br><sub>&#64;Juma-creator</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">19</td>
 <td><sub>Tanzania, Tanga, Lushoto.</sub></td>
 </tr>
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,363 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 37 of 145 in round 1.
+- Organizations are excluded. 2,360 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 40 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

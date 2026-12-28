@@ -256,14 +256,14 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/immortal71"><img src="https://avatars.githubusercontent.com/u/222581772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/immortal71"><b>Aashish kharel</b></a><br><sub>&#64;immortal71</sub></td>
-<td align="right"><b>364</b></td>
+<td align="right"><b>363</b></td>
 <td align="right">57</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/SuprimOjha"><img src="https://avatars.githubusercontent.com/u/219619277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuprimOjha"><b>Suprim Ojha</b></a><br><sub>&#64;SuprimOjha</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>344</b></td>
 <td align="right">23</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -825,8 +825,8 @@
 | 191 | [Basab Jha](https://github.com/comethrusws) <sub>&#64;comethrusws</sub> | **100** | 94 | <sub>Bhaktapur, Nepal</sub> |
 | 192 | [Ganesh Tiwari](https://github.com/gtiwari333) <sub>&#64;gtiwari333</sub> | **100** | 82 | <sub>Nepal</sub> |
 | 193 | [(void &#42;)0x0](https://github.com/BijanRegmi) <sub>&#64;BijanRegmi</sub> | **100** | 48 | <sub>Nepal</sub> |
-| 194 | [Sabin Subedi](https://github.com/Sabin-Subedi) <sub>&#64;Sabin-Subedi</sub> | **98** | 112 | <sub>kathmandu,Nepal</sub> |
-| 195 | [Shooman Khatri](https://github.com/ShoomanKhatri) <sub>&#64;ShoomanKhatri</sub> | **97** | 142 | <sub>Kathmandu, Nepal</sub> |
+| 194 | [Shooman Khatri](https://github.com/ShoomanKhatri) <sub>&#64;ShoomanKhatri</sub> | **97** | 142 | <sub>Kathmandu, Nepal</sub> |
+| 195 | [Sabin Subedi](https://github.com/Sabin-Subedi) <sub>&#64;Sabin-Subedi</sub> | **97** | 112 | <sub>kathmandu,Nepal</sub> |
 | 196 | [Neeraj Lamsal](https://github.com/objecthuman) <sub>&#64;objecthuman</sub> | **97** | 69 | <sub>Kathmandu,Nepal</sub> |
 | 197 | [Jeet Saru](https://github.com/JeetSaru) <sub>&#64;JeetSaru</sub> | **97** | 16 | <sub>Butwal, Nepal</sub> |
 | 198 | [Hridaya Prajapati](https://github.com/hridaya2004) <sub>&#64;hridaya2004</sub> | **97** | 12 | <sub>Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

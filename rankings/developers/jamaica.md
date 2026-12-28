@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/jondoescoding"><img src="https://avatars.githubusercontent.com/u/53925371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jondoescoding"><b>Jonathan White</b></a><br><sub>&#64;jondoescoding</sub></td>
 <td align="right"><b>38</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
@@ -742,12 +742,12 @@
 | 108 | [Khalspi](https://github.com/Khalspi) <sub>&#64;Khalspi</sub> | **17** | 0 | <sub>Jamaica</sub> |
 | 109 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **16** | 51 | <sub>Jamaica</sub> |
 | 110 | [Keno C](https://github.com/dons20) <sub>&#64;dons20</sub> | **16** | 38 | <sub>Jamaica</sub> |
-| 111 | [Alex Stewart](https://github.com/alexstewartja) <sub>&#64;alexstewartja</sub> | **15** | 44 | <sub>Jamaica</sub> |
-| 112 | [Cosmos Bennett](https://github.com/iCosmosNeuroverse) <sub>&#64;iCosmosNeuroverse</sub> | **15** | 41 | <sub>Jamaica</sub> |
-| 113 | [Simon Maxwell](https://github.com/SDevM) <sub>&#64;SDevM</sub> | **15** | 21 | <sub>Jamaica</sub> |
-| 114 | [Kyle Howard](https://github.com/howkyle) <sub>&#64;howkyle</sub> | **15** | 20 | <sub>Jamaica</sub> |
-| 115 | [Justin Brown](https://github.com/JayDbb) <sub>&#64;JayDbb</sub> | **15** | 13 | <sub>Jamaica</sub> |
-| 116 | [Debra-Kaye](https://github.com/debrakayeelliott) <sub>&#64;debrakayeelliott</sub> | **15** | 4 | <sub>Jamaica, West Indies</sub> |
+| 111 | [Debra-Kaye](https://github.com/debrakayeelliott) <sub>&#64;debrakayeelliott</sub> | **16** | 4 | <sub>Jamaica, West Indies</sub> |
+| 112 | [Alex Stewart](https://github.com/alexstewartja) <sub>&#64;alexstewartja</sub> | **15** | 44 | <sub>Jamaica</sub> |
+| 113 | [Cosmos Bennett](https://github.com/iCosmosNeuroverse) <sub>&#64;iCosmosNeuroverse</sub> | **15** | 41 | <sub>Jamaica</sub> |
+| 114 | [Simon Maxwell](https://github.com/SDevM) <sub>&#64;SDevM</sub> | **15** | 21 | <sub>Jamaica</sub> |
+| 115 | [Kyle Howard](https://github.com/howkyle) <sub>&#64;howkyle</sub> | **15** | 20 | <sub>Jamaica</sub> |
+| 116 | [Justin Brown](https://github.com/JayDbb) <sub>&#64;JayDbb</sub> | **15** | 13 | <sub>Jamaica</sub> |
 | 117 | [JoshTheNerd](https://github.com/JoshTheDeveloperr) <sub>&#64;JoshTheDeveloperr</sub> | **15** | 4 | <sub>Jamaica</sub> |
 | 118 | [Stephen Gentles](https://github.com/stephengentles) <sub>&#64;stephengentles</sub> | **15** | 4 | <sub>Kingston, Jamaica</sub> |
 | 119 | [Natasha Williams](https://github.com/NCCW24) <sub>&#64;NCCW24</sub> | **15** | 0 | <sub>Jamaica</sub> |

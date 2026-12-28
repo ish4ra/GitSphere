@@ -89,6 +89,15 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/zemalay"><img src="https://avatars.githubusercontent.com/u/11711338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zemalay"><b>Geovannio Frederico de Jesus Vinhas</b></a><br><sub>&#64;zemalay · 13 followers</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">198</td>
+<td align="right">39</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/marobo"><img src="https://avatars.githubusercontent.com/u/12780301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marobo"><b>Onorio de Jesus Afonso</b></a><br><sub>&#64;marobo · 1 followers</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">193</td>
@@ -97,20 +106,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/JabesNelma"><img src="https://avatars.githubusercontent.com/u/211218107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JabesNelma"><b>Jay</b></a><br><sub>&#64;JabesNelma · 5 followers</sub></td>
-<td align="right"><b>231</b></td>
+<td align="right"><b>230</b></td>
 <td align="right">184</td>
 <td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/zemalay"><img src="https://avatars.githubusercontent.com/u/11711338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zemalay"><b>Geovannio Frederico de Jesus Vinhas</b></a><br><sub>&#64;zemalay · 13 followers</sub></td>
-<td align="right"><b>230</b></td>
-<td align="right">199</td>
-<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -126,9 +126,9 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Odoly23"><img src="https://avatars.githubusercontent.com/u/213057228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Odoly23"><b>Onósio Aleixo da Conceição</b></a><br><sub>&#64;Odoly23 · 0 followers</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">138</td>
-<td align="right">30</td>
+<td align="right"><b>207</b></td>
+<td align="right">146</td>
+<td align="right">31</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Celio-err"><img src="https://avatars.githubusercontent.com/u/239068681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Celio-err"><b>Celio de Deus Francisco Lirio Sousa Silva</b></a><br><sub>&#64;Celio-err · 4 followers</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">149</td>
+<td align="right"><b>171</b></td>
+<td align="right">161</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -740,11 +740,11 @@
 | 🥈 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **332** | #1 |
 | 🥉 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **180** | #3 |
 | 4 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **171** | #5 |
-| 5 | [Florentino Pinto](https://github.com/Floren-pinto) <sub>&#64;Floren-pinto</sub> | **38** | #13 |
-| 6 | [Onorio de Jesus Afonso](https://github.com/marobo) <sub>&#64;marobo</sub> | **34** | #8 |
-| 7 | [Hugo Moniz do Rego](https://github.com/hugomonizdorego) <sub>&#64;hugomonizdorego</sub> | **32** | #15 |
-| 8 | [Geovannio Frederico de Jesus Vinhas](https://github.com/zemalay) <sub>&#64;zemalay</sub> | **30** | #10 |
-| 9 | [Onósio Aleixo da Conceição](https://github.com/Odoly23) <sub>&#64;Odoly23</sub> | **30** | #12 |
+| 5 | [Geovannio Frederico de Jesus Vinhas](https://github.com/zemalay) <sub>&#64;zemalay</sub> | **39** | #8 |
+| 6 | [Florentino Pinto](https://github.com/Floren-pinto) <sub>&#64;Floren-pinto</sub> | **38** | #13 |
+| 7 | [Onorio de Jesus Afonso](https://github.com/marobo) <sub>&#64;marobo</sub> | **34** | #9 |
+| 8 | [Hugo Moniz do Rego](https://github.com/hugomonizdorego) <sub>&#64;hugomonizdorego</sub> | **32** | #15 |
+| 9 | [Onósio Aleixo da Conceição](https://github.com/Odoly23) <sub>&#64;Odoly23</sub> | **31** | #12 |
 | 10 | [Julião Martins](https://github.com/juliaomartins) <sub>&#64;juliaomartins</sub> | **13** | #2 |
 
 </details>

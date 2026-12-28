@@ -5,9 +5,9 @@
 "country": {"code":"PA","name":"Panama","slug":"panama"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1425,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":81,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1420,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":81,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDOBag1PQ","login":"alebeta06","name":"Alejandro Betancourt","url":"https://github.com/alebeta06","avatarUrl":"https://avatars.githubusercontent.com/u/94909757?s=80&v=4","followers":358,"publicRepos":65,"location":"Panamá","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
+  {"rank":1,"id":"U_kgDOBag1PQ","login":"alebeta06","name":"Alejandro Betancourt","url":"https://github.com/alebeta06","avatarUrl":"https://avatars.githubusercontent.com/u/94909757?s=80&v=4","followers":358,"publicRepos":65,"location":"Panamá","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"U_kgDOCAMAjQ","login":"AvaoCore","name":"Avao Foundation - Core","url":"https://github.com/AvaoCore","avatarUrl":"https://avatars.githubusercontent.com/u/134414477?s=80&v=4","followers":224,"publicRepos":7,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":3,"id":"MDQ6VXNlcjI0NjkzMzE=","login":"ErickAgrazal","name":"Erick Agrazal","url":"https://github.com/ErickAgrazal","avatarUrl":"https://avatars.githubusercontent.com/u/2469331?s=80&v=4","followers":204,"publicRepos":59,"location":"Panamá, Panamá","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":4,"id":"MDQ6VXNlcjk1NDQ1ODA=","login":"migueesc123","name":"Miguel Escobar","url":"https://github.com/migueesc123","avatarUrl":"https://avatars.githubusercontent.com/u/9544580?s=80&v=4","followers":133,"publicRepos":13,"location":"Panamá","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -1005,11 +1005,11 @@
   {"rank":996,"id":"MDQ6VXNlcjE3MjYwMjAy","login":"karosemena","name":"Keylor Arosemena","url":"https://github.com/karosemena","avatarUrl":"https://avatars.githubusercontent.com/u/17260202?s=80&v=4","followers":1,"publicRepos":0,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":997,"id":"MDQ6VXNlcjMxMjIwMzk2","login":"keylimetec","name":"Rafi Turgman","url":"https://github.com/keylimetec","avatarUrl":"https://avatars.githubusercontent.com/u/31220396?s=80&v=4","followers":1,"publicRepos":0,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":998,"id":"MDQ6VXNlcjQ1NjI3OTA4","login":"lanbozhou","name":"K","url":"https://github.com/lanbozhou","avatarUrl":"https://avatars.githubusercontent.com/u/45627908?s=80&v=4","followers":1,"publicRepos":0,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
-  {"rank":999,"id":"U_kgDODC7Wew","login":"LauraLeyton27","name":"Laura Leyton","url":"https://github.com/LauraLeyton27","avatarUrl":"https://avatars.githubusercontent.com/u/204396155?s=80&v=4","followers":1,"publicRepos":0,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":1000,"id":"U_kgDOCeBTAw","login":"lcastillo2024","name":"Luis Castillo","url":"https://github.com/lcastillo2024","avatarUrl":"https://avatars.githubusercontent.com/u/165696259?s=80&v=4","followers":1,"publicRepos":0,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
+  {"rank":999,"id":"U_kgDODC7Wew","login":"LauraLeyton27","name":"Laura Leyton","url":"https://github.com/LauraLeyton27","avatarUrl":"https://avatars.githubusercontent.com/u/204396155?s=80&v=4","followers":1,"publicRepos":0,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":1000,"id":"U_kgDOCeBTAw","login":"lcastillo2024","name":"Luis Castillo","url":"https://github.com/lcastillo2024","avatarUrl":"https://avatars.githubusercontent.com/u/165696259?s=80&v=4","followers":1,"publicRepos":0,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "de24e496b08ca71e",
-"updatedAt": "2026-12-28T08:25:35.023Z",
+"contentHash": "e14d931f64fa4ea1",
+"updatedAt": "2026-12-28T09:04:09.194Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T08:25:35.023Z"
+"generatedAt": "2026-12-28T09:04:09.194Z"
 }

@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/Raccoon254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raccoon254/Aviator-Automated-Betika-Bot"><b>Raccoon254/Aviator-Automated-Betika-Bot</b></a><br><sub>Automated Aviator Betting Bot for Betika, Spribe &amp; Other Aviator-style sites &#124; Node.js + Puppeteer &#124; Smart bankroll &amp; M…</sub></td>
+<td align="right"><b>206</b></td>
+<td align="right">169</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/alanorth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alanorth/hugo-theme-bootstrap4-blog"><b>alanorth/hugo-theme-bootstrap4-blog</b></a><br><sub>A blogging-centric Bootstrap v4 theme for the Hugo static site generator.</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">124</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/Raccoon254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raccoon254/Aviator-Automated-Betika-Bot"><b>Raccoon254/Aviator-Automated-Betika-Bot</b></a><br><sub>Automated Aviator Betting Bot for Betika, Spribe &amp; Other Aviator-style sites &#124; Node.js + Puppeteer &#124; Smart bankroll &amp; M…</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">169</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">95</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 896</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,24 +332,24 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/sharmakeAli"><img src="https://avatars.githubusercontent.com/u/100495868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharmakeAli"><b>Sharmake Ali Kahie</b></a><br><sub>&#64;sharmakeAli</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">13</td>
+<td><sub>Mogadishu</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/Nasrah-muse"><img src="https://avatars.githubusercontent.com/u/172561895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nasrah-muse"><b>Nasro Muuse</b></a><br><sub>&#64;Nasrah-muse</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">26</td>
 <td><sub>somalia</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/abdirizak-alaaja"><img src="https://avatars.githubusercontent.com/u/102373033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdirizak-alaaja"><b>Abdirisak abdullahi hussein</b></a><br><sub>&#64;abdirizak-alaaja</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">22</td>
 <td><sub>Mogadishu , Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/sharmakeAli"><img src="https://avatars.githubusercontent.com/u/100495868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharmakeAli"><b>Sharmake Ali Kahie</b></a><br><sub>&#64;sharmakeAli</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">13</td>
-<td><sub>Mogadishu</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -847,7 +847,7 @@
 | 213 | [Ibrahim Saed Abdalla](https://github.com/softwarepioneers) <sub>&#64;softwarepioneers</sub> | **11** | 378 | <sub>Somalia</sub> |
 | 214 | [Abdirahman Dirie](https://github.com/AbdirahmanDirie) <sub>&#64;AbdirahmanDirie</sub> | **11** | 60 | <sub>somalia</sub> |
 | 215 | [Abdullahi Khalif](https://github.com/AbdullahiKhalif) <sub>&#64;AbdullahiKhalif</sub> | **11** | 51 | <sub>Mogdisho,banadir,somalia</sub> |
-| 216 | [Abdilaahi Mowliid Dhaqane](https://github.com/Dhaqane-00) <sub>&#64;Dhaqane-00</sub> | **11** | 44 | <sub>Mogadishu</sub> |
+| 216 | [Abdilaahi Mowliid Dhaqane](https://github.com/Dhaqane-00) <sub>&#64;Dhaqane-00</sub> | **11** | 45 | <sub>Mogadishu</sub> |
 | 217 | [Ahmed Sahal](https://github.com/kabuur) <sub>&#64;kabuur</sub> | **11** | 39 | <sub>Mogadishu/Somalia</sub> |
 | 218 | [Umalkhair Abdirahman](https://github.com/umal-Rozi) <sub>&#64;umal-Rozi</sub> | **11** | 35 | <sub>hargeisa ,somalia</sub> |
 | 219 | [marshaale](https://github.com/marshaale) <sub>&#64;marshaale</sub> | **11** | 29 | <sub>Somalia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,651 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,646 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

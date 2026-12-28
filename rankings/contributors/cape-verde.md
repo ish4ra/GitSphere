@@ -135,9 +135,9 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/jotap1101"><img src="https://avatars.githubusercontent.com/u/101819753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jotap1101"><b>João</b></a><br><sub>&#64;jotap1101 · 73 followers</sub></td>
-<td align="right"><b>349</b></td>
-<td align="right">337</td>
-<td align="right">5</td>
+<td align="right"><b>361</b></td>
+<td align="right">343</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -152,21 +152,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Brocy"><img src="https://avatars.githubusercontent.com/u/7512554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brocy"><b>Brocy Centeio</b></a><br><sub>&#64;Brocy · 22 followers</sub></td>
-<td align="right"><b>235</b></td>
-<td align="right">160</td>
-<td align="right">74</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Maky189"><img src="https://avatars.githubusercontent.com/u/121188751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maky189"><b>Marcos Gomes</b></a><br><sub>&#64;Maky189 · 28 followers</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">182</td>
+<td align="right">29</td>
+<td align="right">1</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Maky189"><img src="https://avatars.githubusercontent.com/u/121188751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maky189"><b>Marcos Gomes</b></a><br><sub>&#64;Maky189 · 28 followers</sub></td>
-<td align="right"><b>219</b></td>
+<td><a href="https://github.com/Brocy"><img src="https://avatars.githubusercontent.com/u/7512554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brocy"><b>Brocy Centeio</b></a><br><sub>&#64;Brocy · 22 followers</sub></td>
+<td align="right"><b>239</b></td>
 <td align="right">160</td>
-<td align="right">29</td>
-<td align="right">2</td>
-<td align="right">3</td>
+<td align="right">78</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -261,8 +261,8 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/Siqsuruq"><img src="https://avatars.githubusercontent.com/u/1771692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siqsuruq"><b>Maksym Zinchenko</b></a><br><sub>&#64;Siqsuruq · 8 followers</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">142</td>
+<td align="right"><b>150</b></td>
+<td align="right">141</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Jorgegabrielsantos"><img src="https://avatars.githubusercontent.com/u/214547348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jorgegabrielsantos"><b>Jorge Gabriel</b></a><br><sub>&#64;Jorgegabrielsantos · 358 followers</sub></td>
+<td><a href="https://github.com/Jorgegabrielsantos"><img src="https://avatars.githubusercontent.com/u/214547348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jorgegabrielsantos"><b>Jorge Gabriel</b></a><br><sub>&#64;Jorgegabrielsantos · 356 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">80</td>
 <td align="right">0</td>
@@ -1062,7 +1062,7 @@
 | 4 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **191** | #6 |
 | 5 | [Nuno Lima](https://github.com/NunoLima10) <sub>&#64;NunoLima10</sub> | **145** | #11 |
 | 6 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **85** | #4 |
-| 7 | [Brocy Centeio](https://github.com/Brocy) <sub>&#64;Brocy</sub> | **74** | #15 |
+| 7 | [Brocy Centeio](https://github.com/Brocy) <sub>&#64;Brocy</sub> | **78** | #16 |
 | 8 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **71** | #7 |
 | 9 | [Cliff Crosland](https://github.com/cliffcrosland) <sub>&#64;cliffcrosland</sub> | **43** | #30 |
 | 10 | [Arthur Henrique](https://github.com/arthurhenrique) <sub>&#64;arthurhenrique</sub> | **42** | #38 |

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/the-divine-feminine"><img src="https://avatars.githubusercontent.com/u/190650565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-divine-feminine"><b>saiko</b></a><br><sub>&#64;the-divine-feminine</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>399</b></td>
 <td align="right">2</td>
 <td><sub>docks ⠀⠀ down spawn ⠀⠀w/ friends</sub></td>
 </tr>
@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><a href="https://github.com/deonthomasgy"><img src="https://avatars.githubusercontent.com/u/150036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deonthomasgy"><b>Deon Thomas</b></a><br><sub>&#64;deonthomasgy</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">51</td>
+<td align="right">55</td>
 <td><sub>SA, Guyana, E.C.D, Atlantic Gardens</sub></td>
 </tr>
 <tr>
@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><a href="https://github.com/rayonhunte"><img src="https://avatars.githubusercontent.com/u/5769425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rayonhunte"><b>Rayon Hunte</b></a><br><sub>&#64;rayonhunte</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><sub>Georgetown Guyana</sub></td>
 </tr>
 <tr>

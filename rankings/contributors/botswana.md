@@ -233,21 +233,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/justindotdevv"><img src="https://avatars.githubusercontent.com/u/154703003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justindotdevv"><b>justin</b></a><br><sub>&#64;justindotdevv · 8 followers</sub></td>
-<td align="right"><b>382</b></td>
-<td align="right">316</td>
-<td align="right">21</td>
-<td align="right">0</td>
-<td align="right">29</td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/EmekaOlaraonye"><img src="https://avatars.githubusercontent.com/u/98522311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmekaOlaraonye"><b>Chukwuemeka Olaraonye</b></a><br><sub>&#64;EmekaOlaraonye · 2 followers</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">374</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/justindotdevv"><img src="https://avatars.githubusercontent.com/u/154703003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justindotdevv"><b>justin</b></a><br><sub>&#64;justindotdevv · 8 followers</sub></td>
+<td align="right"><b>381</b></td>
+<td align="right">316</td>
+<td align="right">21</td>
+<td align="right">0</td>
+<td align="right">28</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1509,8 +1509,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mehdi Acho](https://github.com/mehdiacho) <sub>&#64;mehdiacho</sub> | **185** | #4 |
 | 🥈 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **42** | #20 |
-| 🥉 | [justin](https://github.com/justindotdevv) <sub>&#64;justindotdevv</sub> | **29** | #24 |
-| 4 | [Jesutomiwo Ogundare](https://github.com/Stormmzyy) <sub>&#64;Stormmzyy</sub> | **28** | #14 |
+| 🥉 | [Jesutomiwo Ogundare](https://github.com/Stormmzyy) <sub>&#64;Stormmzyy</sub> | **28** | #14 |
+| 4 | [justin](https://github.com/justindotdevv) <sub>&#64;justindotdevv</sub> | **28** | #25 |
 | 5 | [Malcolm](https://github.com/iam-malc) <sub>&#64;iam-malc</sub> | **27** | #195 |
 | 6 | [Allen G Meti](https://github.com/AllenGMeti) <sub>&#64;AllenGMeti</sub> | **17** | #39 |
 | 7 | [Alakanani Itireleng](https://github.com/alakanani) <sub>&#64;alakanani</sub> | **11** | #53 |

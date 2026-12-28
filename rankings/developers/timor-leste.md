@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/zemalay"><img src="https://avatars.githubusercontent.com/u/11711338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zemalay"><b>Geovannio Frederico de Jesus Vinhas</b></a><br><sub>&#64;zemalay</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">32</td>
+<td><sub>Dili, Timor-Leste</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/sergiojosevalente"><img src="https://avatars.githubusercontent.com/u/74915846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiojosevalente"><b>Sergio Jose Valente Da Cruz</b></a><br><sub>&#64;sergiojosevalente</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">31</td>
 <td><sub>Timor-Leste</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/zemalay"><img src="https://avatars.githubusercontent.com/u/11711338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zemalay"><b>Geovannio Frederico de Jesus Vinhas</b></a><br><sub>&#64;zemalay</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">31</td>
-<td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>

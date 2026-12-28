@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glennNTM"><b>Glenn Ntoutoume</b></a><br><sub>&#64;glennNTM · 8 followers</sub></td>
-<td align="right"><b>362</b></td>
-<td align="right">301</td>
+<td align="right"><b>354</b></td>
+<td align="right">295</td>
 <td align="right">41</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -116,19 +116,19 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/MeylandMan"><img src="https://avatars.githubusercontent.com/u/125752061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeylandMan"><b>M.Meyland</b></a><br><sub>&#64;MeylandMan · 7 followers</sub></td>
-<td align="right"><b>274</b></td>
-<td align="right">265</td>
-<td align="right">4</td>
+<td><a href="https://github.com/Lichtensteiner"><img src="https://avatars.githubusercontent.com/u/132758588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lichtensteiner"><b>Lichtensteiner Stawikowski</b></a><br><sub>&#64;Lichtensteiner · 10 followers</sub></td>
+<td align="right"><b>290</b></td>
+<td align="right">267</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Lichtensteiner"><img src="https://avatars.githubusercontent.com/u/132758588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lichtensteiner"><b>Lichtensteiner Stawikowski</b></a><br><sub>&#64;Lichtensteiner · 10 followers</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">239</td>
-<td align="right">0</td>
+<td><a href="https://github.com/MeylandMan"><img src="https://avatars.githubusercontent.com/u/125752061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeylandMan"><b>M.Meyland</b></a><br><sub>&#64;MeylandMan · 7 followers</sub></td>
+<td align="right"><b>274</b></td>
+<td align="right">265</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -161,21 +161,21 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yusufibin"><b>Youssouf ⚜️</b></a><br><sub>&#64;Yusufibin · 19 followers</sub></td>
-<td align="right"><b>240</b></td>
-<td align="right">192</td>
-<td align="right">30</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/Dylan245-droid"><img src="https://avatars.githubusercontent.com/u/67437542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan245-droid"><b>Dylan ONDO</b></a><br><sub>&#64;Dylan245-droid · 20 followers</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">210</td>
+<td align="right"><b>236</b></td>
+<td align="right">215</td>
 <td align="right">10</td>
 <td align="right">3</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yusufibin"><b>Youssouf ⚜️</b></a><br><sub>&#64;Yusufibin · 19 followers</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">188</td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/mendoc"><img src="https://avatars.githubusercontent.com/u/19912551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mendoc"><b>Dimitri ONGOUA</b></a><br><sub>&#64;mendoc · 65 followers</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">87</td>
+<td align="right"><b>197</b></td>
+<td align="right">81</td>
 <td align="right">69</td>
 <td align="right">3</td>
 <td align="right">37</td>
@@ -1024,7 +1024,7 @@
 | 7 | [waly le dev](https://github.com/waly2020) <sub>&#64;waly2020</sub> | **45** | #25 |
 | 8 | [Glenn Ntoutoume](https://github.com/glennNTM) <sub>&#64;glennNTM</sub> | **41** | #9 |
 | 9 | [orphee NGOUESSI](https://github.com/Orphee19) <sub>&#64;Orphee19</sub> | **40** | #23 |
-| 10 | [Youssouf ⚜️](https://github.com/Yusufibin) <sub>&#64;Yusufibin</sub> | **30** | #16 |
+| 10 | [Youssouf ⚜️](https://github.com/Yusufibin) <sub>&#64;Yusufibin</sub> | **30** | #17 |
 
 </details>
 
@@ -1036,7 +1036,7 @@
 | 🥇 | [Mr. ROBOT](https://github.com/Ggboykxz) <sub>&#64;Ggboykxz</sub> | **23** | #1 |
 | 🥈 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **17** | #4 |
 | 🥉 | [Yannick ABOH](https://github.com/yannickaboh) <sub>&#64;yannickaboh</sub> | **14** | #64 |
-| 4 | [Dylan ONDO](https://github.com/Dylan245-droid) <sub>&#64;Dylan245-droid</sub> | **3** | #17 |
+| 4 | [Dylan ONDO](https://github.com/Dylan245-droid) <sub>&#64;Dylan245-droid</sub> | **3** | #16 |
 | 5 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **3** | #21 |
 | 6 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **2** | #6 |
 | 7 | [Joan-Yves Darys ANGUILET](https://github.com/Darys21) <sub>&#64;Darys21</sub> | **2** | #10 |
@@ -1055,7 +1055,7 @@
 | 4 | [WORA SOUAMY Louis Martin](https://github.com/lmlouis) <sub>&#64;lmlouis</sub> | **15** | #27 |
 | 5 | [Florent Mouele](https://github.com/moueleflorent423196-png) <sub>&#64;moueleflorent423196-png</sub> | **3** | #104 |
 | 6 | [Michel NGWA AYI](https://github.com/Kezayi) <sub>&#64;Kezayi</sub> | **1** | #2 |
-| 7 | [Youssouf ⚜️](https://github.com/Yusufibin) <sub>&#64;Yusufibin</sub> | **1** | #16 |
+| 7 | [Youssouf ⚜️](https://github.com/Yusufibin) <sub>&#64;Yusufibin</sub> | **1** | #17 |
 | 8 | [2155X](https://github.com/Mantas-2155X) <sub>&#64;Mantas-2155X</sub> | **1** | #33 |
 | 9 | [Cedric Megnie N.](https://github.com/stoneC0der) <sub>&#64;stoneC0der</sub> | **1** | #47 |
 | 10 | [Nospi Nick](https://github.com/nospi510) <sub>&#64;nospi510</sub> | **1** | #52 |

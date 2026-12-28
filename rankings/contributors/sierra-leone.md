@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Macpernamcfarna"><img src="https://avatars.githubusercontent.com/u/175408018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Macpernamcfarna"><b>Macperna Mcfarna</b></a><br><sub>&#64;Macpernamcfarna · 30 followers</sub></td>
+<td><a href="https://github.com/Macpernamcfarna"><img src="https://avatars.githubusercontent.com/u/175408018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Macpernamcfarna"><b>Macperna Mcfarna</b></a><br><sub>&#64;Macpernamcfarna · 29 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">117</td>
 <td align="right">2</td>
@@ -539,15 +539,6 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/solomonx-star"><img src="https://avatars.githubusercontent.com/u/105060839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomonx-star"><b>Solomon kanu</b></a><br><sub>&#64;solomonx-star · 18 followers</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">45</td>
-<td align="right">39</td>
-<td align="right">0</td>
-<td align="right">35</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/iamdontolo"><img src="https://avatars.githubusercontent.com/u/102341373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamdontolo"><b>Maxwell Osman Kamara</b></a><br><sub>&#64;iamdontolo · 2 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">117</td>
@@ -556,13 +547,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/BarrieLAJ"><img src="https://avatars.githubusercontent.com/u/41100890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BarrieLAJ"><b>Alhaji Abubakarr Barrie</b></a><br><sub>&#64;BarrieLAJ · 20 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">113</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/solomonx-star"><img src="https://avatars.githubusercontent.com/u/105060839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomonx-star"><b>Solomon kanu</b></a><br><sub>&#64;solomonx-star · 18 followers</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">43</td>
+<td align="right">39</td>
+<td align="right">0</td>
+<td align="right">35</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -1294,7 +1294,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Saidu](https://github.com/saidubundukamara) <sub>&#64;saidubundukamara</sub> | **110** | #2 |
-| 🥈 | [Solomon kanu](https://github.com/solomonx-star) <sub>&#64;solomonx-star</sub> | **35** | #58 |
+| 🥈 | [Solomon kanu](https://github.com/solomonx-star) <sub>&#64;solomonx-star</sub> | **35** | #60 |
 | 🥉 | [Mitch](https://github.com/stElmitchay) <sub>&#64;stElmitchay</sub> | **30** | #10 |
 | 4 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **27** | #5 |
 | 5 | [Jinjon](https://github.com/adewoleeugene) <sub>&#64;adewoleeugene</sub> | **15** | #26 |

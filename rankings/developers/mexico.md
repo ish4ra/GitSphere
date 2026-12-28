@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/vamper424"><img src="https://avatars.githubusercontent.com/u/72722013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vamper424"><b>Jesus Francisco Urias Garcia.</b></a><br><sub>&#64;vamper424</sub></td>
-<td align="right"><b>404</b></td>
+<td align="right"><b>405</b></td>
 <td align="right">20</td>
 <td><sub>Los Mochis Ahome Sinaloa Mexico.</sub></td>
 </tr>
@@ -570,31 +570,31 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/ricalanis"><img src="https://avatars.githubusercontent.com/u/3820751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricalanis"><b>Ricardo Alanis</b></a><br><sub>&#64;ricalanis</sub></td>
+<td align="right"><b>357</b></td>
+<td align="right">162</td>
+<td><sub>Monterrey, México</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/domix"><img src="https://avatars.githubusercontent.com/u/21805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domix"><b>Domingo Suarez Torres</b></a><br><sub>&#64;domix</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">276</td>
 <td><sub>Mexico City</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
-<td><a href="https://github.com/ricalanis"><img src="https://avatars.githubusercontent.com/u/3820751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricalanis"><b>Ricardo Alanis</b></a><br><sub>&#64;ricalanis</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">161</td>
-<td><sub>Monterrey, México</sub></td>
-</tr>
-<tr>
 <td align="right">81</td>
-<td><a href="https://github.com/mig21010"><img src="https://avatars.githubusercontent.com/u/23622784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mig21010"><b>Miguel Angel Escamilla</b></a><br><sub>&#64;mig21010</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">20</td>
-<td><sub>Mexico</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/ZLCube"><img src="https://avatars.githubusercontent.com/u/116672365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZLCube"><b>Cube</b></a><br><sub>&#64;ZLCube</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">48</td>
 <td><sub>México</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/mig21010"><img src="https://avatars.githubusercontent.com/u/23622784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mig21010"><b>Miguel Angel Escamilla</b></a><br><sub>&#64;mig21010</sub></td>
+<td align="right"><b>354</b></td>
+<td align="right">20</td>
+<td><sub>Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -640,17 +640,17 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/YouDevs"><img src="https://avatars.githubusercontent.com/u/20060274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YouDevs"><b>Carlos Hernández</b></a><br><sub>&#64;YouDevs</sub></td>
+<td align="right"><b>333</b></td>
+<td align="right">41</td>
+<td><sub>Guadalajara Jalisco, México.</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/David-Lazaro-Fernandez"><img src="https://avatars.githubusercontent.com/u/57787993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/David-Lazaro-Fernandez"><b>David Lázaro Fernández</b></a><br><sub>&#64;David-Lazaro-Fernandez</sub></td>
 <td align="right"><b>332</b></td>
 <td align="right">161</td>
 <td><sub>Cuauhtemoc, Mexico City</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/YouDevs"><img src="https://avatars.githubusercontent.com/u/20060274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YouDevs"><b>Carlos Hernández</b></a><br><sub>&#64;YouDevs</sub></td>
-<td align="right"><b>332</b></td>
-<td align="right">41</td>
-<td><sub>Guadalajara Jalisco, México.</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1166,25 +1166,25 @@
 | 516 | [Rogelio Alatorre](https://github.com/Ilyeo) <sub>&#64;Ilyeo</sub> | **82** | 56 | <sub>Aguascalientes, Mexico.</sub> |
 | 517 | [Milene Gomes Jannetti](https://github.com/MileneGJ) <sub>&#64;MileneGJ</sub> | **82** | 54 | <sub>Mexico</sub> |
 | 518 | [Saul Gustavo A. S.](https://github.com/saul-gustavo) <sub>&#64;saul-gustavo</sub> | **82** | 41 | <sub>Mexico City</sub> |
-| 519 | [Edgar G &#64;hunk](https://github.com/hunk) <sub>&#64;hunk</sub> | **82** | 29 | <sub>Mexico City</sub> |
-| 520 | [Erika Flores](https://github.com/daedraMex) <sub>&#64;daedraMex</sub> | **81** | 383 | <sub>Mexico City</sub> |
-| 521 | [Aldo Caamal](https://github.com/AldoHub) <sub>&#64;AldoHub</sub> | **81** | 260 | <sub>Chetumal, Quintana Roo, Mexico</sub> |
-| 522 | [David Malpica](https://github.com/david-malpica) <sub>&#64;david-malpica</sub> | **81** | 53 | <sub>Mexico</sub> |
-| 523 | [Manuel de la Torre](https://github.com/manuelmhtr) <sub>&#64;manuelmhtr</sub> | **81** | 36 | <sub>Guadalajara, MX</sub> |
-| 524 | [Andy Zamorano](https://github.com/Dachrono) <sub>&#64;Dachrono</sub> | **81** | 28 | <sub>Mexico-city</sub> |
-| 525 | [Angel Baez](https://github.com/baezor) <sub>&#64;baezor</sub> | **81** | 21 | <sub>Cancun, Mexico</sub> |
-| 526 | [Guennadi Maximov C](https://github.com/DrKJeff16) <sub>&#64;DrKJeff16</sub> | **80** | 138 | <sub>Mexico</sub> |
-| 527 | [Travis H](https://github.com/tphdev) <sub>&#64;tphdev</sub> | **80** | 97 | <sub>Mexico City</sub> |
-| 528 | [Antonio Sandoval](https://github.com/archr) <sub>&#64;archr</sub> | **80** | 73 | <sub>Mexico</sub> |
-| 529 | [Eric Magar](https://github.com/emagar) <sub>&#64;emagar</sub> | **80** | 53 | <sub>Mexico City</sub> |
-| 530 | [Guillermo Cruz](https://github.com/webjunkie01) <sub>&#64;webjunkie01</sub> | **80** | 29 | <sub>Mexico</sub> |
-| 531 | [Christophe Morisset](https://github.com/Morisset) <sub>&#64;Morisset</sub> | **80** | 27 | <sub>Mexico</sub> |
-| 532 | [Javier Alejandro Torres](https://github.com/javierat) <sub>&#64;javierat</sub> | **80** | 26 | <sub>Zapopan, Jalisco, Mexico</sub> |
-| 533 | [AlexGarrixen](https://github.com/AlexGarrixen) <sub>&#64;AlexGarrixen</sub> | **80** | 15 | <sub>México, Puebla</sub> |
-| 534 | [Ahmed Glez](https://github.com/ahmedglez) <sub>&#64;ahmedglez</sub> | **80** | 11 | <sub>Mexico</sub> |
-| 535 | [Carlos Haro](https://github.com/h1sort) <sub>&#64;h1sort</sub> | **79** | 58 | <sub>Mexico City</sub> |
-| 536 | [Mily Puente M.](https://github.com/Milypm) <sub>&#64;Milypm</sub> | **79** | 47 | <sub>Mexico</sub> |
-| 537 | [Victor RH](https://github.com/vicrodh) <sub>&#64;vicrodh</sub> | **79** | 41 | <sub>Mexico City, Mexico</sub> |
+| 519 | [Victor RH](https://github.com/vicrodh) <sub>&#64;vicrodh</sub> | **82** | 41 | <sub>Mexico City, Mexico</sub> |
+| 520 | [Edgar G &#64;hunk](https://github.com/hunk) <sub>&#64;hunk</sub> | **82** | 29 | <sub>Mexico City</sub> |
+| 521 | [Erika Flores](https://github.com/daedraMex) <sub>&#64;daedraMex</sub> | **81** | 383 | <sub>Mexico City</sub> |
+| 522 | [Aldo Caamal](https://github.com/AldoHub) <sub>&#64;AldoHub</sub> | **81** | 260 | <sub>Chetumal, Quintana Roo, Mexico</sub> |
+| 523 | [David Malpica](https://github.com/david-malpica) <sub>&#64;david-malpica</sub> | **81** | 53 | <sub>Mexico</sub> |
+| 524 | [Manuel de la Torre](https://github.com/manuelmhtr) <sub>&#64;manuelmhtr</sub> | **81** | 36 | <sub>Guadalajara, MX</sub> |
+| 525 | [Andy Zamorano](https://github.com/Dachrono) <sub>&#64;Dachrono</sub> | **81** | 28 | <sub>Mexico-city</sub> |
+| 526 | [Angel Baez](https://github.com/baezor) <sub>&#64;baezor</sub> | **81** | 21 | <sub>Cancun, Mexico</sub> |
+| 527 | [Guennadi Maximov C](https://github.com/DrKJeff16) <sub>&#64;DrKJeff16</sub> | **80** | 138 | <sub>Mexico</sub> |
+| 528 | [Travis H](https://github.com/tphdev) <sub>&#64;tphdev</sub> | **80** | 97 | <sub>Mexico City</sub> |
+| 529 | [Antonio Sandoval](https://github.com/archr) <sub>&#64;archr</sub> | **80** | 73 | <sub>Mexico</sub> |
+| 530 | [Eric Magar](https://github.com/emagar) <sub>&#64;emagar</sub> | **80** | 53 | <sub>Mexico City</sub> |
+| 531 | [Guillermo Cruz](https://github.com/webjunkie01) <sub>&#64;webjunkie01</sub> | **80** | 29 | <sub>Mexico</sub> |
+| 532 | [Christophe Morisset](https://github.com/Morisset) <sub>&#64;Morisset</sub> | **80** | 27 | <sub>Mexico</sub> |
+| 533 | [Javier Alejandro Torres](https://github.com/javierat) <sub>&#64;javierat</sub> | **80** | 26 | <sub>Zapopan, Jalisco, Mexico</sub> |
+| 534 | [AlexGarrixen](https://github.com/AlexGarrixen) <sub>&#64;AlexGarrixen</sub> | **80** | 15 | <sub>México, Puebla</sub> |
+| 535 | [Ahmed Glez](https://github.com/ahmedglez) <sub>&#64;ahmedglez</sub> | **80** | 11 | <sub>Mexico</sub> |
+| 536 | [Carlos Haro](https://github.com/h1sort) <sub>&#64;h1sort</sub> | **79** | 58 | <sub>Mexico City</sub> |
+| 537 | [Mily Puente M.](https://github.com/Milypm) <sub>&#64;Milypm</sub> | **79** | 47 | <sub>Mexico</sub> |
 | 538 | [Katia Guzmán Martínez](https://github.com/guzmart) <sub>&#64;guzmart</sub> | **79** | 0 | <sub>CDMX</sub> |
 | 539 | [vitalspace](https://github.com/vitalspace) <sub>&#64;vitalspace</sub> | **78** | 176 | <sub>Mexico</sub> |
 | 540 | [Manuel Vidaurre](https://github.com/mvidaurre) <sub>&#64;mvidaurre</sub> | **78** | 77 | <sub>Queretaro, Mexico</sub> |
@@ -1670,7 +1670,7 @@
 | México | 83 | ██▉ | #3 <a href="https://github.com/jonmircha">&#64;jonmircha</a> |
 | Guadalajara | 31 | █▏ | #11 <a href="https://github.com/sergiornelas">&#64;sergiornelas</a> |
 | CDMX | 28 | █ | #9 <a href="https://github.com/FernandaOchoa">&#64;FernandaOchoa</a> |
-| Monterrey | 22 | ▊ | #80 <a href="https://github.com/ricalanis">&#64;ricalanis</a> |
+| Monterrey | 22 | ▊ | #79 <a href="https://github.com/ricalanis">&#64;ricalanis</a> |
 | Puebla | 18 | ▋ | #216 <a href="https://github.com/lapanquecita">&#64;lapanquecita</a> |
 | Ciudad de México | 14 | ▌ | #1 <a href="https://github.com/LeonidasEsteban">&#64;LeonidasEsteban</a> |
 | Tijuana | 13 | ▌ | #77 <a href="https://github.com/IoTeacher">&#64;IoTeacher</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

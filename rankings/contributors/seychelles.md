@@ -90,10 +90,10 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/0xMasayoshi"><img src="https://avatars.githubusercontent.com/u/82962873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xMasayoshi"><b>Masayoshi</b></a><br><sub>&#64;0xMasayoshi · 25 followers</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">152</td>
 <td align="right">33</td>
-<td align="right">15</td>
+<td align="right">14</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/lauval"><img src="https://avatars.githubusercontent.com/u/63460706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauval"><b>Laurent Valentin</b></a><br><sub>&#64;lauval · 6 followers</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">112</td>
+<td align="right"><b>116</b></td>
+<td align="right">105</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -538,7 +538,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Masayoshi](https://github.com/0xMasayoshi) <sub>&#64;0xMasayoshi</sub> | **15** | #8 |
+| 🥇 | [Masayoshi](https://github.com/0xMasayoshi) <sub>&#64;0xMasayoshi</sub> | **14** | #8 |
 | 🥈 | [Olivier Cornu](https://github.com/ocornu) <sub>&#64;ocornu</sub> | **3** | #18 |
 | 🥉 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
 

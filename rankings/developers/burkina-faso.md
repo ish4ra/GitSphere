@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/bsrodrigue"><img src="https://avatars.githubusercontent.com/u/50233108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsrodrigue"><b>Badini Rachid Rodrigue</b></a><br><sub>&#64;bsrodrigue</sub></td>
-<td align="right"><b>96</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">16</td>
 <td><sub>Burkina Faso - Ouagadougou</sub></td>
 </tr>
@@ -486,31 +486,31 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/Rafik226"><img src="https://avatars.githubusercontent.com/u/130479987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rafik226"><b>Oumar Abdoul Rafik Sawadogo</b></a><br><sub>&#64;Rafik226</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">16</td>
+<td><sub>Burkina Faso, Kadiogo, Ouagadougou</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/ouedraogojudicael227-blip"><img src="https://avatars.githubusercontent.com/u/230753714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouedraogojudicael227-blip"><b>Judicaël OUEDRAOGO</b></a><br><sub>&#64;ouedraogojudicael227-blip</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Aziz-dev-disign"><img src="https://avatars.githubusercontent.com/u/61060643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-dev-disign"><b>Abdoul Aziz BANDE</b></a><br><sub>&#64;Aziz-dev-disign</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">31</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/germainodg"><img src="https://avatars.githubusercontent.com/u/99972275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/germainodg"><b>Germain OUEDRAOGO</b></a><br><sub>&#64;germainodg</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">30</td>
 <td><sub>OUAGADOUGOU</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/Rafik226"><img src="https://avatars.githubusercontent.com/u/130479987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rafik226"><b>Oumar Abdoul Rafik Sawadogo</b></a><br><sub>&#64;Rafik226</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">16</td>
-<td><sub>Burkina Faso, Kadiogo, Ouagadougou</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>

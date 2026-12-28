@@ -234,8 +234,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/khauta"><img src="https://avatars.githubusercontent.com/u/32849264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khauta"><b>Khauta Maliehe</b></a><br><sub>&#64;khauta · 40 followers</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">80</td>
+<td align="right"><b>132</b></td>
+<td align="right">92</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -450,7 +450,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/Sithembiso2002"><img src="https://avatars.githubusercontent.com/u/187326715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sithembiso2002"><b>Sithembiso2002</b></a><br><sub>&#64;Sithembiso2002 · 0 followers</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">45</td>
 <td align="right">0</td>
 <td align="right">0</td>

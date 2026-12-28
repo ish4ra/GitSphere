@@ -935,7 +935,7 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Skeptiqality](https://github.com/Skeptiqality) <sub>&#64;Skeptiqality</sub> | **113** | 106 | 0 | 0 | 0 |
-| 102 | [Zachary Brandt](https://github.com/zbrandt) <sub>&#64;zbrandt</sub> | **111** | 110 | 0 | 0 | 0 |
+| 102 | [Zachary Brandt](https://github.com/zbrandt) <sub>&#64;zbrandt</sub> | **108** | 107 | 0 | 0 | 0 |
 | 103 | [pipl](https://github.com/piplup7575) <sub>&#64;piplup7575</sub> | **104** | 102 | 0 | 1 | 0 |
 | 104 | [K](https://github.com/blipk) <sub>&#64;blipk</sub> | **104** | 100 | 0 | 0 | 0 |
 | 105 | [ExcaliBeaR](https://github.com/rpxgit) <sub>&#64;rpxgit</sub> | **102** | 92 | 2 | 0 | 0 |
@@ -948,23 +948,23 @@
 | 112 | [Zerogoki00](https://github.com/Zerogoki00) <sub>&#64;Zerogoki00</sub> | **93** | 86 | 1 | 0 | 2 |
 | 113 | [Catrious](https://github.com/Catrious) <sub>&#64;Catrious</sub> | **93** | 74 | 0 | 0 | 8 |
 | 114 | [Jeff](https://github.com/TheJeff) <sub>&#64;TheJeff</sub> | **91** | 79 | 5 | 0 | 0 |
-| 115 | [Paxton](https://github.com/PaxtonPenguin) <sub>&#64;PaxtonPenguin</sub> | **90** | 79 | 0 | 0 | 6 |
-| 116 | [Alarich Winterhalter](https://github.com/Jagirium) <sub>&#64;Jagirium</sub> | **89** | 88 | 0 | 0 | 0 |
+| 115 | [Alarich Winterhalter](https://github.com/Jagirium) <sub>&#64;Jagirium</sub> | **89** | 88 | 0 | 0 | 0 |
+| 116 | [Paxton](https://github.com/PaxtonPenguin) <sub>&#64;PaxtonPenguin</sub> | **89** | 78 | 0 | 0 | 6 |
 | 117 | [Li Kaiwen](https://github.com/Yutu0k) <sub>&#64;Yutu0k</sub> | **88** | 76 | 10 | 0 | 0 |
 | 118 | [Private Use](https://github.com/0x92) <sub>&#64;0x92</sub> | **88** | 65 | 8 | 0 | 1 |
 | 119 | [Nawin Ray Martin](https://github.com/cosalt) <sub>&#64;cosalt</sub> | **87** | 66 | 4 | 0 | 0 |
 | 120 | [qerathil](https://github.com/zen69542-ship-it) <sub>&#64;zen69542-ship-it</sub> | **86** | 71 | 0 | 0 | 0 |
 | 121 | [acb3688](https://github.com/acb3688) <sub>&#64;acb3688</sub> | **84** | 80 | 0 | 0 | 2 |
 | 122 | [Felix](https://github.com/eliasfelis) <sub>&#64;eliasfelis</sub> | **82** | 79 | 0 | 0 | 0 |
-| 123 | [Friday](https://github.com/synttx) <sub>&#64;synttx</sub> | **80** | 36 | 1 | 0 | 19 |
-| 124 | [R4SAS](https://github.com/r4sas) <sub>&#64;r4sas</sub> | **79** | 76 | 3 | 0 | 0 |
-| 125 | [Bran](https://github.com/wubran) <sub>&#64;wubran</sub> | **79** | 76 | 0 | 0 | 0 |
-| 126 | [whystars](https://github.com/whystars) <sub>&#64;whystars</sub> | **79** | 71 | 0 | 0 | 0 |
-| 127 | [Ruadhan](https://github.com/RU4DH4N) <sub>&#64;RU4DH4N</sub> | **79** | 70 | 6 | 0 | 0 |
-| 128 | [NeoDoggy](https://github.com/NeoDoggy) <sub>&#64;NeoDoggy</sub> | **79** | 60 | 9 | 1 | 1 |
+| 123 | [FLUSIKS](https://github.com/FLUSIKS) <sub>&#64;FLUSIKS</sub> | **81** | 52 | 0 | 0 | 28 |
+| 124 | [Friday](https://github.com/synttx) <sub>&#64;synttx</sub> | **80** | 36 | 1 | 0 | 19 |
+| 125 | [R4SAS](https://github.com/r4sas) <sub>&#64;r4sas</sub> | **79** | 76 | 3 | 0 | 0 |
+| 126 | [Bran](https://github.com/wubran) <sub>&#64;wubran</sub> | **79** | 76 | 0 | 0 | 0 |
+| 127 | [whystars](https://github.com/whystars) <sub>&#64;whystars</sub> | **79** | 71 | 0 | 0 | 0 |
+| 128 | [Ruadhan](https://github.com/RU4DH4N) <sub>&#64;RU4DH4N</sub> | **79** | 70 | 6 | 0 | 0 |
 | 129 | [Pancake2021](https://github.com/Pancake2021) <sub>&#64;Pancake2021</sub> | **79** | 52 | 10 | 0 | 0 |
-| 130 | [Kit](https://github.com/ritkit) <sub>&#64;ritkit</sub> | **78** | 50 | 27 | 1 | 0 |
-| 131 | [FLUSIKS](https://github.com/FLUSIKS) <sub>&#64;FLUSIKS</sub> | **78** | 49 | 0 | 0 | 28 |
+| 130 | [NeoDoggy](https://github.com/NeoDoggy) <sub>&#64;NeoDoggy</sub> | **78** | 58 | 9 | 2 | 1 |
+| 131 | [Kit](https://github.com/ritkit) <sub>&#64;ritkit</sub> | **78** | 50 | 27 | 1 | 0 |
 | 132 | [Giordano Bruno](https://github.com/hairetikos) <sub>&#64;hairetikos</sub> | **78** | 38 | 33 | 0 | 1 |
 | 133 | [Vorapol Rinsatitnon](https://github.com/thongtech) <sub>&#64;thongtech</sub> | **77** | 73 | 4 | 0 | 0 |
 | 134 | [dave&#95;](https://github.com/Desyntax) <sub>&#64;Desyntax</sub> | **77** | 73 | 0 | 0 | 0 |

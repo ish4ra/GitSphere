@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/Kixunil"><img src="https://avatars.githubusercontent.com/u/1178779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kixunil"><b>Martin Habovštiak</b></a><br><sub>&#64;Kixunil</sub></td>
 <td align="right"><b>399</b></td>
-<td align="right">226</td>
+<td align="right">227</td>
 <td><sub>Bratislava</sub></td>
 </tr>
 <tr>
@@ -1115,8 +1115,8 @@
 | 473 | [Filip Hanes](https://github.com/filiphanes) <sub>&#64;filiphanes</sub> | **20** | 38 | <sub>Slovakia</sub> |
 | 474 | [Mykhailo Sichkaruk](https://github.com/Mykhailo-Sichkaruk) <sub>&#64;Mykhailo-Sichkaruk</sub> | **20** | 31 | <sub>Bratislava, Slovakia</sub> |
 | 475 | [Heorhii Sanchenko](https://github.com/Jorge3129) <sub>&#64;Jorge3129</sub> | **20** | 30 | <sub>Bratislava</sub> |
-| 476 | [Jaroslav Louma](https://github.com/loumadev) <sub>&#64;loumadev</sub> | **20** | 29 | <sub>Michalovce, Slovakia</sub> |
-| 477 | [Marek Wadinger](https://github.com/MarekWadinger) <sub>&#64;MarekWadinger</sub> | **20** | 29 | <sub>Slovakia</sub> |
+| 476 | [Marek Wadinger](https://github.com/MarekWadinger) <sub>&#64;MarekWadinger</sub> | **20** | 30 | <sub>Slovakia</sub> |
+| 477 | [Jaroslav Louma](https://github.com/loumadev) <sub>&#64;loumadev</sub> | **20** | 29 | <sub>Michalovce, Slovakia</sub> |
 | 478 | [Natasha Sharma](https://github.com/nssharmaofficial) <sub>&#64;nssharmaofficial</sub> | **20** | 25 | <sub>Bratislava</sub> |
 | 479 | [Yeet](https://github.com/YeeetSK) <sub>&#64;YeeetSK</sub> | **20** | 25 | <sub>Slovakia</sub> |
 | 480 | [emenems](https://github.com/emenems) <sub>&#64;emenems</sub> | **20** | 21 | <sub>Bratislava</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,401 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,393 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 20 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

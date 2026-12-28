@@ -598,24 +598,24 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/var77"><img src="https://avatars.githubusercontent.com/u/17221195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/var77"><b>Varik Matevosyan</b></a><br><sub>&#64;var77</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">55</td>
+<td><sub>Armenia</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/sargissargsyan"><img src="https://avatars.githubusercontent.com/u/2853535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sargissargsyan"><b>Sargis Sargsyan</b></a><br><sub>&#64;sargissargsyan</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">30</td>
 <td><sub>Yerevan</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/HenrikKarapetyan"><img src="https://avatars.githubusercontent.com/u/6862455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HenrikKarapetyan"><b>Henrik Karapetyan</b></a><br><sub>&#64;HenrikKarapetyan</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">24</td>
 <td><sub>Yerevan</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/var77"><img src="https://avatars.githubusercontent.com/u/17221195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/var77"><b>Varik Matevosyan</b></a><br><sub>&#64;var77</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">55</td>
-<td><sub>Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -1681,8 +1681,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 27 of 135 in round 1.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 9 followers.
+- **Location discovery:** term 30 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

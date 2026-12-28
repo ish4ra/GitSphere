@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>326</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>326</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HT.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,29 +27,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/uael"><img src="https://avatars.githubusercontent.com/u/22837557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uael"><b>Abel Lucas</b></a><br><sub>&#64;uael · 114 followers</sub></td>
-<td align="right"><b>2,913</b></td>
-<td align="right">1,358</td>
-<td align="right">1,479</td>
-<td align="right">10</td>
+<td align="right"><b>9,338</b></td>
+<td align="right">7,666</td>
+<td align="right">1,564</td>
+<td align="right">11</td>
 <td align="right">44</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/midsonlajeanty"><img src="https://avatars.githubusercontent.com/u/63215721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/midsonlajeanty"><b>Louis Midson Lajeanty</b></a><br><sub>&#64;midsonlajeanty · 40 followers</sub></td>
-<td align="right"><b>2,411</b></td>
-<td align="right">2,306</td>
-<td align="right">79</td>
+<td align="right"><b>2,434</b></td>
+<td align="right">2,327</td>
+<td align="right">81</td>
 <td align="right">2</td>
 <td align="right">2</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/deldesir"><img src="https://avatars.githubusercontent.com/u/16546989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deldesir"><b>Blondel Mondesir</b></a><br><sub>&#64;deldesir · 48 followers</sub></td>
-<td align="right"><b>1,134</b></td>
-<td align="right">137</td>
-<td align="right">756</td>
-<td align="right">15</td>
-<td align="right">185</td>
+<td><a href="https://github.com/deldesir"><img src="https://avatars.githubusercontent.com/u/16546989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deldesir"><b>Blondel Mondesir</b></a><br><sub>&#64;deldesir · 49 followers</sub></td>
+<td align="right"><b>1,429</b></td>
+<td align="right">160</td>
+<td align="right">877</td>
+<td align="right">18</td>
+<td align="right">333</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -89,20 +89,20 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/jecode93"><img src="https://avatars.githubusercontent.com/u/45808742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jecode93"><b>Jean Emmanuel Cadet</b></a><br><sub>&#64;jecode93 · 28 followers</sub></td>
+<td align="right"><b>454</b></td>
+<td align="right">234</td>
+<td align="right">0</td>
+<td align="right">219</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/ritchartconcept"><img src="https://avatars.githubusercontent.com/u/93392448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchartconcept"><b>Fritzner Richard</b></a><br><sub>&#64;ritchartconcept · 1 followers</sub></td>
 <td align="right"><b>441</b></td>
 <td align="right">437</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/jecode93"><img src="https://avatars.githubusercontent.com/u/45808742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jecode93"><b>Jean Emmanuel Cadet</b></a><br><sub>&#64;jecode93 · 28 followers</sub></td>
-<td align="right"><b>434</b></td>
-<td align="right">224</td>
-<td align="right">0</td>
-<td align="right">209</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -387,8 +387,8 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/frantzsolaguerre17"><img src="https://avatars.githubusercontent.com/u/44315281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frantzsolaguerre17"><b>Frantzso Laguerre</b></a><br><sub>&#64;frantzsolaguerre17 · 1 followers</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">117</td>
+<td align="right"><b>130</b></td>
+<td align="right">118</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1178,10 +1178,10 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **1,479** | #1 |
-| 🥈 | [Blondel Mondesir](https://github.com/deldesir) <sub>&#64;deldesir</sub> | **756** | #3 |
+| 🥇 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **1,564** | #1 |
+| 🥈 | [Blondel Mondesir](https://github.com/deldesir) <sub>&#64;deldesir</sub> | **877** | #3 |
 | 🥉 | [Exe Natanael](https://github.com/Natanael-Exe) <sub>&#64;Natanael-Exe</sub> | **115** | #5 |
-| 4 | [Louis Midson Lajeanty](https://github.com/midsonlajeanty) <sub>&#64;midsonlajeanty</sub> | **79** | #2 |
+| 4 | [Louis Midson Lajeanty](https://github.com/midsonlajeanty) <sub>&#64;midsonlajeanty</sub> | **81** | #2 |
 | 5 | [Pierre Robentz CASSION](https://github.com/thecassion) <sub>&#64;thecassion</sub> | **61** | #17 |
 | 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **53** | #11 |
 | 7 | [Odilson W. Italis](https://github.com/odilson-dev) <sub>&#64;odilson-dev</sub> | **41** | #16 |
@@ -1196,10 +1196,10 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Jean Emmanuel Cadet](https://github.com/jecode93) <sub>&#64;jecode93</sub> | **209** | #9 |
-| 🥈 | [Blondel Mondesir](https://github.com/deldesir) <sub>&#64;deldesir</sub> | **15** | #3 |
+| 🥇 | [Jean Emmanuel Cadet](https://github.com/jecode93) <sub>&#64;jecode93</sub> | **219** | #8 |
+| 🥈 | [Blondel Mondesir](https://github.com/deldesir) <sub>&#64;deldesir</sub> | **18** | #3 |
 | 🥉 | [Jean-Paul Louidor](https://github.com/louidorjp) <sub>&#64;louidorjp</sub> | **15** | #45 |
-| 4 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **10** | #1 |
+| 4 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **11** | #1 |
 | 5 | [Louis Midson Lajeanty](https://github.com/midsonlajeanty) <sub>&#64;midsonlajeanty</sub> | **2** | #2 |
 | 6 | [Larry](https://github.com/creaturefeaturelarry) <sub>&#64;creaturefeaturelarry</sub> | **2** | #56 |
 | 7 | [Keitel Jovin](https://github.com/KeitelDOG) <sub>&#64;KeitelDOG</sub> | **1** | #90 |
@@ -1211,7 +1211,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Blondel Mondesir](https://github.com/deldesir) <sub>&#64;deldesir</sub> | **185** | #3 |
+| 🥇 | [Blondel Mondesir](https://github.com/deldesir) <sub>&#64;deldesir</sub> | **333** | #3 |
 | 🥈 | [Celo-HaiTi &amp; FreClean](https://github.com/CeloHaiTiFreClean) <sub>&#64;CeloHaiTiFreClean</sub> | **68** | #10 |
 | 🥉 | [Alexandro Disla](https://github.com/AD0791) <sub>&#64;AD0791</sub> | **50** | #18 |
 | 4 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **44** | #1 |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 376</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 144</sub> |
+| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 376</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 145</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ianhambleton"><img src="https://avatars.githubusercontent.com/u/14220962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianhambleton"><b>Ian Hambleton</b></a><br><sub>&#64;ianhambleton · 3 followers</sub></td>
-<td align="right"><b>617</b></td>
-<td align="right">410</td>
-<td align="right">24</td>
+<td align="right"><b>629</b></td>
+<td align="right">418</td>
+<td align="right">28</td>
 <td align="right">0</td>
 <td align="right">183</td>
 </tr>
@@ -72,41 +72,32 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/hammertoe"><img src="https://avatars.githubusercontent.com/u/1651303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hammertoe"><b>Matt Hamilton</b></a><br><sub>&#64;hammertoe · 84 followers</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">451</td>
 <td align="right">4</td>
 <td align="right">0</td>
-<td align="right">15</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/caritechsolutions"><img src="https://avatars.githubusercontent.com/u/20524583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caritechsolutions"><b>caritechsolutions</b></a><br><sub>&#64;caritechsolutions · 3 followers</sub></td>
-<td align="right"><b>333</b></td>
-<td align="right">234</td>
-<td align="right">88</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/jlayne246"><img src="https://avatars.githubusercontent.com/u/159025400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlayne246"><b>Joshua Layne</b></a><br><sub>&#64;jlayne246 · 3 followers</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">241</td>
-<td align="right">26</td>
+<td align="right"><b>320</b></td>
+<td align="right">248</td>
+<td align="right">31</td>
 <td align="right">3</td>
 <td align="right">35</td>
 </tr>
 <tr>
-<td align="right">9</td>
-<td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley · 541 followers</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">137</td>
-<td align="right">41</td>
-<td align="right">53</td>
-<td align="right">15</td>
+<td align="right">8</td>
+<td><a href="https://github.com/caritechsolutions"><img src="https://avatars.githubusercontent.com/u/20524583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caritechsolutions"><b>caritechsolutions</b></a><br><sub>&#64;caritechsolutions · 3 followers</sub></td>
+<td align="right"><b>296</b></td>
+<td align="right">206</td>
+<td align="right">78</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/BlueRoyy"><img src="https://avatars.githubusercontent.com/u/14985608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlueRoyy"><b>Kenroy Ronnie Roach</b></a><br><sub>&#64;BlueRoyy · 1 followers</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">230</td>
@@ -115,7 +106,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><a href="https://github.com/Taggs"><img src="https://avatars.githubusercontent.com/u/477924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taggs"><b>Neil Taggart</b></a><br><sub>&#64;Taggs · 2 followers</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">128</td>
@@ -124,16 +115,16 @@
 <td align="right">38</td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><a href="https://github.com/lukehefson"><img src="https://avatars.githubusercontent.com/u/1469659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukehefson"><b>Luke Hefson</b></a><br><sub>&#64;lukehefson · 274 followers</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">162</td>
-<td align="right">25</td>
-<td align="right">1</td>
-<td align="right">16</td>
+<td align="right">11</td>
+<td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley · 541 followers</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">111</td>
+<td align="right">41</td>
+<td align="right">40</td>
+<td align="right">15</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/d-alleyne"><img src="https://avatars.githubusercontent.com/u/31164683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d-alleyne"><b>Damien Alleyne</b></a><br><sub>&#64;d-alleyne · 4 followers</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">174</td>
@@ -142,7 +133,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/toonkii"><img src="https://avatars.githubusercontent.com/u/1540302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toonkii"><b>Thomas Clarke</b></a><br><sub>&#64;toonkii · 0 followers</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">167</td>
@@ -151,7 +142,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/JaradInniss"><img src="https://avatars.githubusercontent.com/u/147532034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaradInniss"><b>Jarad Inniss</b></a><br><sub>&#64;JaradInniss · 0 followers</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">121</td>
@@ -160,7 +151,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/dario-j-c"><img src="https://avatars.githubusercontent.com/u/70281924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dario-j-c"><b>Dario J C</b></a><br><sub>&#64;dario-j-c · 7 followers</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">115</td>
@@ -169,7 +160,7 @@
 <td align="right">20</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/sramharack"><img src="https://avatars.githubusercontent.com/u/61942664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sramharack"><b>Shankar Ramharack</b></a><br><sub>&#64;sramharack · 12 followers</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">123</td>
@@ -178,7 +169,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/baebranch"><img src="https://avatars.githubusercontent.com/u/66740223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baebranch"><b>Brian Branch</b></a><br><sub>&#64;baebranch · 2 followers</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">118</td>
@@ -187,7 +178,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/jasonals"><img src="https://avatars.githubusercontent.com/u/589928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasonals"><b>Jason Als</b></a><br><sub>&#64;jasonals · 18 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">144</td>
@@ -196,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/AlexBridgeman"><img src="https://avatars.githubusercontent.com/u/184187145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexBridgeman"><b>Alex Bridgeman</b></a><br><sub>&#64;AlexBridgeman · 0 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">104</td>
@@ -205,13 +196,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/ShamarKellman"><img src="https://avatars.githubusercontent.com/u/4120411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShamarKellman"><b>Shamar Kellman</b></a><br><sub>&#64;ShamarKellman · 8 followers</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">120</td>
 <td align="right">11</td>
 <td align="right">1</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/lukehefson"><img src="https://avatars.githubusercontent.com/u/1469659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukehefson"><b>Luke Hefson</b></a><br><sub>&#64;lukehefson · 274 followers</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">90</td>
+<td align="right">17</td>
+<td align="right">1</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–144
+### Ranks 101–145
 
 <details>
-<summary><b>Ranks 101–144</b></summary>
+<summary><b>Ranks 101–145</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -977,7 +977,8 @@
 | 141 | [Quennel Greaves](https://github.com/qology-dotbb) <sub>&#64;qology-dotbb</sub> | **1** | 0 | 0 | 0 | 0 |
 | 142 | [Sachin Ellcock](https://github.com/Rj246) <sub>&#64;Rj246</sub> | **1** | 0 | 0 | 0 | 0 |
 | 143 | [Rodwell](https://github.com/Roddie45) <sub>&#64;Roddie45</sub> | **1** | 0 | 0 | 0 | 0 |
-| 144 | [Rhea Simmons](https://github.com/SheWhoTroubleshoots) <sub>&#64;SheWhoTroubleshoots</sub> | **1** | 0 | 0 | 0 | 0 |
+| 144 | [Sekou Mascoll](https://github.com/sekoutjmascoll-sys) <sub>&#64;sekoutjmascoll-sys</sub> | **1** | 0 | 0 | 0 | 0 |
+| 145 | [Rhea Simmons](https://github.com/SheWhoTroubleshoots) <sub>&#64;SheWhoTroubleshoots</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -990,14 +991,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Stan Jardani](https://github.com/stojan211287) <sub>&#64;stojan211287</sub> | **3,304** | #1 |
 | 🥈 | [Lacro59](https://github.com/Lacro59) <sub>&#64;Lacro59</sub> | **114** | #2 |
-| 🥉 | [caritechsolutions](https://github.com/caritechsolutions) <sub>&#64;caritechsolutions</sub> | **88** | #7 |
+| 🥉 | [caritechsolutions](https://github.com/caritechsolutions) <sub>&#64;caritechsolutions</sub> | **78** | #8 |
 | 4 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **69** | #4 |
-| 5 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **61** | #11 |
-| 6 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **41** | #9 |
-| 7 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **36** | #20 |
+| 5 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **61** | #10 |
+| 6 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **41** | #11 |
+| 7 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **36** | #19 |
 | 8 | [NexusPlatform](https://github.com/BobbyCave246) <sub>&#64;BobbyCave246</sub> | **36** | #27 |
-| 9 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **27** | #28 |
-| 10 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **26** | #8 |
+| 9 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **31** | #7 |
+| 10 | [Ian Hambleton](https://github.com/ianhambleton) <sub>&#64;ianhambleton</sub> | **28** | #3 |
 
 </details>
 
@@ -1007,14 +1008,14 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **184** | #4 |
-| 🥈 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **53** | #9 |
+| 🥈 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **40** | #11 |
 | 🥉 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **4** | #28 |
 | 4 | [Luke](https://github.com/intricate) <sub>&#64;intricate</sub> | **4** | #34 |
-| 5 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **3** | #8 |
+| 5 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **3** | #7 |
 | 6 | [Lacro59](https://github.com/Lacro59) <sub>&#64;Lacro59</sub> | **1** | #2 |
-| 7 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **1** | #12 |
-| 8 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **1** | #16 |
-| 9 | [Shamar Kellman](https://github.com/ShamarKellman) <sub>&#64;ShamarKellman</sub> | **1** | #21 |
+| 7 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **1** | #15 |
+| 8 | [Shamar Kellman](https://github.com/ShamarKellman) <sub>&#64;ShamarKellman</sub> | **1** | #20 |
+| 9 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **1** | #21 |
 | 10 | [Adde Defreitas](https://github.com/adefreitas246) <sub>&#64;adefreitas246</sub> | **1** | #39 |
 
 </details>
@@ -1025,13 +1026,13 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ian Hambleton](https://github.com/ianhambleton) <sub>&#64;ianhambleton</sub> | **183** | #3 |
-| 🥈 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **38** | #11 |
-| 🥉 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **35** | #8 |
-| 4 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **20** | #16 |
-| 5 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **16** | #12 |
-| 6 | [Matt Hamilton](https://github.com/hammertoe) <sub>&#64;hammertoe</sub> | **15** | #6 |
-| 7 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **15** | #9 |
-| 8 | [Shankar Ramharack](https://github.com/sramharack) <sub>&#64;sramharack</sub> | **11** | #17 |
+| 🥈 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **38** | #10 |
+| 🥉 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **35** | #7 |
+| 4 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **20** | #15 |
+| 5 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **15** | #11 |
+| 6 | [Matt Hamilton](https://github.com/hammertoe) <sub>&#64;hammertoe</sub> | **14** | #6 |
+| 7 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **14** | #21 |
+| 8 | [Shankar Ramharack](https://github.com/sramharack) <sub>&#64;sramharack</sub> | **11** | #16 |
 | 9 | [Lacro59](https://github.com/Lacro59) <sub>&#64;Lacro59</sub> | **6** | #2 |
 | 10 | [Philip Belgrave-Herbert](https://github.com/positivelymade) <sub>&#64;positivelymade</sub> | **5** | #95 |
 
@@ -1040,8 +1041,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 374 of 376 discovered developers (2 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 376 of 376 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

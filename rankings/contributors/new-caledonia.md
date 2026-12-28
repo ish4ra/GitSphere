@@ -99,35 +99,35 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/loxK"><img src="https://avatars.githubusercontent.com/u/136687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loxK"><b>Laurent Dinclaux</b></a><br><sub>&#64;loxK · 57 followers</sub></td>
-<td align="right"><b>597</b></td>
-<td align="right">514</td>
-<td align="right">52</td>
+<td align="right"><b>608</b></td>
+<td align="right">518</td>
+<td align="right">59</td>
 <td align="right">0</td>
 <td align="right">19</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/FreddieJH"><img src="https://avatars.githubusercontent.com/u/30920629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreddieJH"><b>Freddie J. Heather</b></a><br><sub>&#64;FreddieJH · 13 followers</sub></td>
-<td align="right"><b>515</b></td>
-<td align="right">431</td>
-<td align="right">39</td>
+<td align="right"><b>547</b></td>
+<td align="right">454</td>
+<td align="right">44</td>
 <td align="right">4</td>
-<td align="right">40</td>
+<td align="right">44</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Nem0oo"><img src="https://avatars.githubusercontent.com/u/3356265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nem0oo"><b>Guillaume COURTOT</b></a><br><sub>&#64;Nem0oo · 7 followers</sub></td>
-<td align="right"><b>495</b></td>
+<td align="right"><b>497</b></td>
 <td align="right">371</td>
-<td align="right">106</td>
+<td align="right">108</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/ahyolia"><img src="https://avatars.githubusercontent.com/u/176019406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahyolia"><b>Camélia AMIN HANDOYO</b></a><br><sub>&#64;ahyolia · 4 followers</sub></td>
-<td align="right"><b>471</b></td>
-<td align="right">312</td>
+<td align="right"><b>487</b></td>
+<td align="right">328</td>
 <td align="right">136</td>
 <td align="right">11</td>
 <td align="right">0</td>
@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/ellisp"><img src="https://avatars.githubusercontent.com/u/5740570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ellisp"><b>Peter Ellis</b></a><br><sub>&#64;ellisp · 236 followers</sub></td>
-<td align="right"><b>295</b></td>
-<td align="right">272</td>
+<td align="right"><b>304</b></td>
+<td align="right">281</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">16</td>
@@ -986,9 +986,9 @@
 | 4 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **306** | #3 |
 | 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **234** | #7 |
 | 6 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **136** | #12 |
-| 7 | [Guillaume COURTOT](https://github.com/Nem0oo) <sub>&#64;Nem0oo</sub> | **106** | #11 |
+| 7 | [Guillaume COURTOT](https://github.com/Nem0oo) <sub>&#64;Nem0oo</sub> | **108** | #11 |
 | 8 | [JoKSo](https://github.com/Humira40mg) <sub>&#64;Humira40mg</sub> | **62** | #20 |
-| 9 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **52** | #9 |
+| 9 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **59** | #9 |
 | 10 | [tom333](https://github.com/tom333) <sub>&#64;tom333</sub> | **49** | #6 |
 
 </details>
@@ -1020,7 +1020,7 @@
 | 🥈 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **294** | #3 |
 | 🥉 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **247** | #7 |
 | 4 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **152** | #5 |
-| 5 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **40** | #10 |
+| 5 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **44** | #10 |
 | 6 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #19 |
 | 7 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **19** | #9 |
 | 8 | [Peter Ellis](https://github.com/ellisp) <sub>&#64;ellisp</sub> | **16** | #18 |

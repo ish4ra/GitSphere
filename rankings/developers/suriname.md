@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/Beefy-py"><img src="https://avatars.githubusercontent.com/u/52549888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Beefy-py"><b>Kenny Hoft</b></a><br><sub>&#64;Beefy-py</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><sub>Commwijne, Suriname</sub></td>
 </tr>
 <tr>

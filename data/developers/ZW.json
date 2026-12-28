@@ -5,7 +5,7 @@
 "country": {"code":"ZW","name":"Zimbabwe","slug":"zimbabwe"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":3,"candidates":2154,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":66,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":3,"candidates":2146,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":66,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCCSyhg","login":"sehmaluva","name":"Malvin T. Machingura","url":"https://github.com/sehmaluva","avatarUrl":"https://avatars.githubusercontent.com/u/136622726?s=80&v=4","followers":1303,"publicRepos":40,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"U_kgDODElJQQ","login":"mrfr8nk","name":"𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡","url":"https://github.com/mrfr8nk","avatarUrl":"https://avatars.githubusercontent.com/u/206129473?s=80&v=4","followers":626,"publicRepos":111,"location":"Zimbabwe, Harare","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -191,7 +191,7 @@
   {"rank":182,"id":"MDQ6VXNlcjg3NDg0ODQ0","login":"Chengetanaim","name":"Chengetanai Mukanhairi","url":"https://github.com/Chengetanaim","avatarUrl":"https://avatars.githubusercontent.com/u/87484844?s=80&v=4","followers":22,"publicRepos":47,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":183,"id":"MDQ6VXNlcjcwNjI3ODcx","login":"sicelo17","name":"Sicelo Sitsha","url":"https://github.com/sicelo17","avatarUrl":"https://avatars.githubusercontent.com/u/70627871?s=80&v=4","followers":22,"publicRepos":40,"location":"Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":184,"id":"MDQ6VXNlcjE0ODE2OTk0","login":"leslieongit","name":"Leslie Nyahwa","url":"https://github.com/leslieongit","avatarUrl":"https://avatars.githubusercontent.com/u/14816994?s=80&v=4","followers":22,"publicRepos":28,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
-  {"rank":185,"id":"MDQ6VXNlcjQ2MjYxOTkw","login":"Loydtafireyi","name":"Loyd Tafireyi","url":"https://github.com/Loydtafireyi","avatarUrl":"https://avatars.githubusercontent.com/u/46261990?s=80&v=4","followers":22,"publicRepos":17,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
+  {"rank":185,"id":"MDQ6VXNlcjQ2MjYxOTkw","login":"Loydtafireyi","name":"Loyd Tafireyi","url":"https://github.com/Loydtafireyi","avatarUrl":"https://avatars.githubusercontent.com/u/46261990?s=80&v=4","followers":22,"publicRepos":17,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":186,"id":"U_kgDOCrmUGg","login":"Bezy427","name":null,"url":"https://github.com/Bezy427","avatarUrl":"https://avatars.githubusercontent.com/u/179934234?s=80&v=4","followers":22,"publicRepos":16,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":187,"id":"MDQ6VXNlcjUxMDI3MDgx","login":"trixxmanaty","name":"Kuda Zafevere","url":"https://github.com/trixxmanaty","avatarUrl":"https://avatars.githubusercontent.com/u/51027081?s=80&v=4","followers":22,"publicRepos":15,"location":"Harare","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
   {"rank":188,"id":"U_kgDOBkmliA","login":"Shewart","name":"Shewart","url":"https://github.com/Shewart","avatarUrl":"https://avatars.githubusercontent.com/u/105489800?s=80&v=4","followers":21,"publicRepos":302,"location":"Harare","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjc4OTM4OTQ3","login":"walt199","name":"Walter Kuziva Sagonda","url":"https://github.com/walt199","avatarUrl":"https://avatars.githubusercontent.com/u/78938947?s=80&v=4","followers":3,"publicRepos":2,"location":"Harare Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"MDQ6VXNlcjYyODQ2MzQ3","login":"collengura","name":"Collen Gura","url":"https://github.com/collengura","avatarUrl":"https://avatars.githubusercontent.com/u/62846347?s=80&v=4","followers":3,"publicRepos":1,"location":"Chakari, Mashonaland West Province, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "96f137d2086d2c5a",
-"updatedAt": "2026-12-28T08:25:35.023Z",
+"contentHash": "cf05e607af3974d1",
+"updatedAt": "2026-12-28T09:04:09.194Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T08:25:35.023Z"
+"generatedAt": "2026-12-28T09:04:09.194Z"
 }

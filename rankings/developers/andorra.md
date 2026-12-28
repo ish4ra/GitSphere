@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 502</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟢 224</sub></a> |
+| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 507</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟢 227</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>502</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>507</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AD.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–502
+### Ranks 101–507
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -957,199 +957,204 @@
 | 315 | [Vikoxkis](https://github.com/oxkis) <sub>&#64;oxkis</sub> | **0** | 2 | <sub>Andorra</sub> |
 | 316 | [Boris Gertsovsky](https://github.com/Sattores) <sub>&#64;Sattores</sub> | **0** | 2 | <sub>Andorra</sub> |
 | 317 | [Sergi Buendia](https://github.com/sergibuendia) <sub>&#64;sergibuendia</sub> | **0** | 2 | <sub>Barcelona / Andorra</sub> |
-| 318 | [Susana-Gouveia](https://github.com/Susana-Gouveia) <sub>&#64;Susana-Gouveia</sub> | **0** | 2 | <sub>Andorra</sub> |
-| 319 | [tank bush](https://github.com/TANK1900) <sub>&#64;TANK1900</sub> | **0** | 2 | <sub>安道尔</sub> |
-| 320 | [QuadForge](https://github.com/teamquadforge) <sub>&#64;teamquadforge</sub> | **0** | 2 | <sub>Andorra</sub> |
-| 321 | [Vefects](https://github.com/vefects) <sub>&#64;vefects</sub> | **0** | 2 | <sub>Andorra</sub> |
-| 322 | [Joel Ribera](https://github.com/xoelriby) <sub>&#64;xoelriby</sub> | **0** | 2 | <sub>Andorra</sub> |
-| 323 | [Andre Filipe Sousa Morais](https://github.com/xRaionx) <sub>&#64;xRaionx</sub> | **0** | 2 | <sub>Andorra La Vella</sub> |
-| 324 | [zapherymk](https://github.com/zapherymk) <sub>&#64;zapherymk</sub> | **0** | 2 | <sub>Andorra</sub> |
-| 325 | [all-andorra](https://github.com/all-andorra) <sub>&#64;all-andorra</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 326 | [Andorrà de l&#39;any](https://github.com/andorradelany) <sub>&#64;andorradelany</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 327 | [Bruno Carvalho](https://github.com/bcarvalhob) <sub>&#64;bcarvalhob</sub> | **0** | 1 | <sub>Andorra, Andorra la Vella</sub> |
-| 328 | [Olivier](https://github.com/Bracque) <sub>&#64;Bracque</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 329 | [Cithery](https://github.com/Cithery) <sub>&#64;Cithery</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 330 | [Miquel Giné](https://github.com/clowdray) <sub>&#64;clowdray</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 331 | [CursedGirl](https://github.com/CursedGirl) <sub>&#64;CursedGirl</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 332 | [David PEYRONNE](https://github.com/davidpeyronne) <sub>&#64;davidpeyronne</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 333 | [Diego Nunes De Carvalho](https://github.com/Diego9912) <sub>&#64;Diego9912</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 334 | [Mia Whitewood](https://github.com/DragonForceQueen) <sub>&#64;DragonForceQueen</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 335 | [Josu Adanez](https://github.com/elhijodelfonk) <sub>&#64;elhijodelfonk</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 336 | [Oscar Hurtado](https://github.com/EliteAtleta) <sub>&#64;EliteAtleta</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 337 | [endaco](https://github.com/endaco) <sub>&#64;endaco</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 338 | [FERRAN MARTINEZ](https://github.com/ferran13) <sub>&#64;ferran13</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 339 | [Gabriel Barios](https://github.com/gbarios) <sub>&#64;gbarios</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 340 | [helapie&#95;GitH](https://github.com/helapie) <sub>&#64;helapie</sub> | **0** | 1 | <sub>Andorra La Vella, Andorra</sub> |
-| 341 | [Maya Brooks](https://github.com/iyimawk) <sub>&#64;iyimawk</sub> | **0** | 1 | <sub>Andorra la Vella</sub> |
-| 342 | [Jared Villanueva](https://github.com/jaredvillanueva) <sub>&#64;jaredvillanueva</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 343 | [Jorge Gomes](https://github.com/JgomesAT) <sub>&#64;JgomesAT</sub> | **0** | 1 | <sub>Santa Coloma, Andorra</sub> |
-| 344 | [Jose A. Reina](https://github.com/jreina30) <sub>&#64;jreina30</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 345 | [jrguillaumet](https://github.com/jrguillaumet) <sub>&#64;jrguillaumet</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 346 | [Jaime Ontoria Arauzo](https://github.com/Kalimero704) <sub>&#64;Kalimero704</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 347 | [Karpify](https://github.com/KARPIFY-GITHUB) <sub>&#64;KARPIFY-GITHUB</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 348 | [Katlyn Agramunt](https://github.com/katgramnt) <sub>&#64;katgramnt</sub> | **0** | 1 | <sub>Encamp, Andorra</sub> |
-| 349 | [Kenneth Zhang](https://github.com/kennethzhang0106) <sub>&#64;kennethzhang0106</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 350 | [Xavier Ruiz](https://github.com/KUK15) <sub>&#64;KUK15</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 351 | [Jordi Bit24](https://github.com/Lopskos) <sub>&#64;Lopskos</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 352 | [ltrapero](https://github.com/ltrapero) <sub>&#64;ltrapero</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 353 | [Mario](https://github.com/luihwgefiyt72ir) <sub>&#64;luihwgefiyt72ir</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 354 | [Marc Ortega](https://github.com/mortegaj) <sub>&#64;mortegaj</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 355 | [Napoleon Dynamite](https://github.com/napoleon-dynamite) <sub>&#64;napoleon-dynamite</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 356 | [rg-softwares](https://github.com/rg-softwares) <sub>&#64;rg-softwares</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 357 | [Meritxell Ruiz](https://github.com/Ryu-Studio) <sub>&#64;Ryu-Studio</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 358 | [Samuel Pimenta](https://github.com/Samuel1366) <sub>&#64;Samuel1366</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 359 | [Steve Rackley](https://github.com/SteveRackley) <sub>&#64;SteveRackley</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 360 | [DAVID MARTIN](https://github.com/StoneWarrior) <sub>&#64;StoneWarrior</sub> | **0** | 1 | <sub>ANDORRA</sub> |
-| 361 | [SverreRojgard](https://github.com/SverreRojgard) <sub>&#64;SverreRojgard</sub> | **0** | 1 | <sub>Andorra, the city of dreams 🤠</sub> |
-| 362 | [Solucions EV](https://github.com/SysSolucions) <sub>&#64;SysSolucions</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 363 | [Tikalsk](https://github.com/tikalsk) <sub>&#64;tikalsk</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 364 | [VirgiMary](https://github.com/VirginiaMara) <sub>&#64;VirginiaMara</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 365 | [Xkrox67](https://github.com/Xkrox67) <sub>&#64;Xkrox67</sub> | **0** | 1 | <sub>Andorra</sub> |
-| 366 | [Oleg Makarova](https://github.com/0l3n4mkrov) <sub>&#64;0l3n4mkrov</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 367 | [autism](https://github.com/4autism) <sub>&#64;4autism</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 368 | [Buscometge](https://github.com/AdastrabyJeff) <sub>&#64;AdastrabyJeff</sub> | **0** | 0 | <sub>Andorre</sub> |
-| 369 | [Adria Lechantre prats](https://github.com/adriaaprats) <sub>&#64;adriaaprats</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 370 | [Anna](https://github.com/afuste12) <sub>&#64;afuste12</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 371 | [Alaya Davis](https://github.com/alayadavis) <sub>&#64;alayadavis</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
-| 372 | [AlbertoAgora](https://github.com/AlbertoAgora) <sub>&#64;AlbertoAgora</sub> | **0** | 0 | <sub>andorra</sub> |
-| 373 | [alexboyes3000](https://github.com/alexboyes3000) <sub>&#64;alexboyes3000</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 374 | [Alex](https://github.com/alexxsavina) <sub>&#64;alexxsavina</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 375 | [AlfonsMiralles](https://github.com/alfonsmiralles) <sub>&#64;alfonsmiralles</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 376 | [amirodev](https://github.com/amirodev) <sub>&#64;amirodev</sub> | **0** | 0 | <sub>ANDORRA</sub> |
-| 377 | [André Caçador](https://github.com/andrewagmi) <sub>&#64;andrewagmi</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 378 | [Andro Sani](https://github.com/androsani) <sub>&#64;androsani</sub> | **0** | 0 | <sub>andorra</sub> |
-| 379 | [Arcady-qunundrum](https://github.com/Arcady-qunundrum) <sub>&#64;Arcady-qunundrum</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 380 | [ASegarra](https://github.com/asegarra-countellis) <sub>&#64;asegarra-countellis</sub> | **0** | 0 | <sub>ANDORRA</sub> |
-| 381 | [Philippe Barre](https://github.com/asptecnic) <sub>&#64;asptecnic</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 382 | [asegarra](https://github.com/ast3388) <sub>&#64;ast3388</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 383 | [astCountellis](https://github.com/astCountellis) <sub>&#64;astCountellis</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 384 | [Aurora &#64; Kwapso](https://github.com/aurora-kwapso) <sub>&#64;aurora-kwapso</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 385 | [Marc Vinyes](https://github.com/avizoreyesoftware-cloud) <sub>&#64;avizoreyesoftware-cloud</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 386 | [JuniorBD](https://github.com/bertellojs) <sub>&#64;bertellojs</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 387 | [Bitwise12](https://github.com/Bitwise12) <sub>&#64;Bitwise12</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 388 | [Joao Santos](https://github.com/Bladeck16) <sub>&#64;Bladeck16</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 389 | [bloodyroar02](https://github.com/bloodyroar02) <sub>&#64;bloodyroar02</sub> | **0** | 0 | <sub>La Massana, Andorra</sub> |
-| 390 | [Benjy](https://github.com/bnj2789) <sub>&#64;bnj2789</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 391 | [CAPTAIN BOB](https://github.com/Bobbysou) <sub>&#64;Bobbysou</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 392 | [BracqueOlivier](https://github.com/BracqueOlivier) <sub>&#64;BracqueOlivier</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 393 | [BrauStorm26](https://github.com/BrauStorm26) <sub>&#64;BrauStorm26</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 394 | [Bruno G.](https://github.com/brunoNFTn) <sub>&#64;brunoNFTn</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 395 | [Ruben Cordeiro](https://github.com/bytepitch-ruben-cordeiro) <sub>&#64;bytepitch-ruben-cordeiro</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 396 | [Carlos Rincón Marin](https://github.com/CarlosRinconMarin) <sub>&#64;CarlosRinconMarin</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 397 | [SoftSite](https://github.com/carloxx) <sub>&#64;carloxx</sub> | **0** | 0 | <sub>Andora</sub> |
-| 398 | [CDCC](https://github.com/CDCCAD) <sub>&#64;CDCCAD</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 399 | [Cellab CDMO](https://github.com/cellabregenera) <sub>&#64;cellabregenera</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 400 | [Charlie Quetstroey](https://github.com/charliecub3) <sub>&#64;charliecub3</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 401 | [Claudi Amorim](https://github.com/claudi-amorim) <sub>&#64;claudi-amorim</sub> | **0** | 0 | <sub>Andorra La Vella</sub> |
-| 402 | [Carlos Mun](https://github.com/cmunmas) <sub>&#64;cmunmas</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 403 | [CotxeAndorra](https://github.com/cotxeandorra-bot) <sub>&#64;cotxeandorra-bot</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 404 | [David Castillo](https://github.com/davidcastillop) <sub>&#64;davidcastillop</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 405 | [Palo Seco](https://github.com/DevPaloSeco) <sub>&#64;DevPaloSeco</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 406 | [David Fernandez](https://github.com/dfernandezmartinez1) <sub>&#64;dfernandezmartinez1</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
-| 407 | [DoX](https://github.com/dox-nerazim) <sub>&#64;dox-nerazim</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
-| 408 | [Morten Due](https://github.com/DueGlobal) <sub>&#64;DueGlobal</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 409 | [Eric Alba](https://github.com/ealbavich) <sub>&#64;ealbavich</sub> | **0** | 0 | <sub>Andorra la Vella, Andorra</sub> |
-| 410 | [Eleven360](https://github.com/eleven360) <sub>&#64;eleven360</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 411 | [Eduard Pagès Riberaygua](https://github.com/epagesr) <sub>&#64;epagesr</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 412 | [Eric JEAN](https://github.com/ericjeanaegis) <sub>&#64;ericjeanaegis</sub> | **0** | 0 | <sub>ANDORRA</sub> |
-| 413 | [Etelätär Innovation](https://github.com/Etelatar-Innovation) <sub>&#64;Etelatar-Innovation</sub> | **0** | 0 | <sub>Tallinn, Brussels, Andorra</sub> |
-| 414 | [Etienne](https://github.com/Eti-Canons) <sub>&#64;Eti-Canons</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 415 | [Etienne G.](https://github.com/EtienneGELAS) <sub>&#64;EtienneGELAS</sub> | **0** | 0 | <sub>Andorra La Vella</sub> |
-| 416 | [Farmacia Guerrero](https://github.com/FarmaciaGuerrero) <sub>&#64;FarmaciaGuerrero</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 417 | [Joan Marc Fisa Gol](https://github.com/fisagol) <sub>&#64;fisagol</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 418 | [jacques](https://github.com/freemindtronic-sl) <sub>&#64;freemindtronic-sl</sub> | **0** | 0 | <sub>andorre</sub> |
-| 419 | [genimac](https://github.com/genimac) <sub>&#64;genimac</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 420 | [GilbertoCv](https://github.com/GilbertoCv) <sub>&#64;GilbertoCv</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 421 | [Gonza](https://github.com/Gokotoba) <sub>&#64;Gokotoba</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 422 | [GoldvTV](https://github.com/GoldvTV) <sub>&#64;GoldvTV</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 423 | [Ghost](https://github.com/Gracza) <sub>&#64;Gracza</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 424 | [Joan Grau](https://github.com/GRAU-AD) <sub>&#64;GRAU-AD</sub> | **0** | 0 | <sub>SANT JULIA DE LORIA. ANDORRA.</sub> |
-| 425 | [David Saborido Pérez](https://github.com/GrupoNovoDavid) <sub>&#64;GrupoNovoDavid</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 426 | [GTAZoneHub](https://github.com/GTAZoneHub) <sub>&#64;GTAZoneHub</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 427 | [Adel](https://github.com/hardadams2-ops) <sub>&#64;hardadams2-ops</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 428 | [Adrià Ferran Fernández Laxio](https://github.com/Harlock-cyb) <sub>&#64;Harlock-cyb</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 429 | [Hèctor](https://github.com/hectorprincipat) <sub>&#64;hectorprincipat</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 430 | [Helio](https://github.com/hmirandajr) <sub>&#64;hmirandajr</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 431 | [Hugo Sadofschi](https://github.com/hsad10) <sub>&#64;hsad10</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 432 | [ignasi-git](https://github.com/ignasi-git) <sub>&#64;ignasi-git</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 433 | [Marcos](https://github.com/IndraOtsu) <sub>&#64;IndraOtsu</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 434 | [Artem Samoylov](https://github.com/inspotAndorra) <sub>&#64;inspotAndorra</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 435 | [Internationalyachtscharterandbrokerage](https://github.com/internationalyachtscharterandbroekrage) <sub>&#64;internationalyachtscharterandbroekrage</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 436 | [Iván Fresneda](https://github.com/ivanfc) <sub>&#64;ivanfc</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
-| 437 | [Gascuel Jacques](https://github.com/JacquesGascuel) <sub>&#64;JacquesGascuel</sub> | **0** | 0 | <sub>Andorre</sub> |
-| 438 | [Jaime Molina](https://github.com/JaimeMolina87) <sub>&#64;JaimeMolina87</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
-| 439 | [Jordi J. Recort](https://github.com/jjrecort) <sub>&#64;jjrecort</sub> | **0** | 0 | <sub>Ordino, Andorra</sub> |
-| 440 | [Jordi Blanco Lopez](https://github.com/JordiBlancoSinzerAD) <sub>&#64;JordiBlancoSinzerAD</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 441 | [Jose A Reina](https://github.com/josearh30) <sub>&#64;josearh30</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 442 | [Josep Capell](https://github.com/josepcapell-83) <sub>&#64;josepcapell-83</sub> | **0** | 0 | <sub>Escaldes-Engordany</sub> |
-| 443 | [VBF PRO](https://github.com/jpamvdd) <sub>&#64;jpamvdd</sub> | **0** | 0 | <sub>andorra</sub> |
-| 444 | [Jorge D. Pérez López](https://github.com/jperezl18) <sub>&#64;jperezl18</sub> | **0** | 0 | <sub>Santa Coloma, Andorra</sub> |
-| 445 | [Kakapox](https://github.com/Kakapox) <sub>&#64;Kakapox</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 446 | [Kationz](https://github.com/Kationz17) <sub>&#64;Kationz17</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 447 | [KEDECS](https://github.com/KEDECS) <sub>&#64;KEDECS</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 448 | [Marc Obregon Pantebre](https://github.com/korfak-qvasar) <sub>&#64;korfak-qvasar</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 449 | [Latitud42](https://github.com/Latitud42) <sub>&#64;Latitud42</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 450 | [Limbit.io](https://github.com/LimbitIO) <sub>&#64;LimbitIO</sub> | **0** | 0 | <sub>Andorra / Barcelona</sub> |
-| 451 | [Marcos Junior Amorim Lima](https://github.com/MarcosJAmorimLima) <sub>&#64;MarcosJAmorimLima</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 452 | [Marco T](https://github.com/marcotorguet) <sub>&#64;marcotorguet</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 453 | [Marius Budin](https://github.com/MariusBudin-Beat) <sub>&#64;MariusBudin-Beat</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 454 | [Markiniii](https://github.com/Markiniii) <sub>&#64;Markiniii</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 455 | [Martí Albert](https://github.com/martialbert02-collab) <sub>&#64;martialbert02-collab</sub> | **0** | 0 | <sub>Andorra / Barcelona</sub> |
-| 456 | [Merkaxat](https://github.com/Merkaxat) <sub>&#64;Merkaxat</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 457 | [Mes X Menys, SL](https://github.com/MesXMenys) <sub>&#64;MesXMenys</sub> | **0** | 0 | <sub>Encamp, Andorra</sub> |
-| 458 | [Goran Vidakovic](https://github.com/MidnightSmarts) <sub>&#64;MidnightSmarts</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 459 | [Mile](https://github.com/Mileneko) <sub>&#64;Mileneko</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 460 | [Alex Hevia](https://github.com/Murdockone) <sub>&#64;Murdockone</sub> | **0** | 0 | <sub>ANDORRA</sub> |
-| 461 | [m/\zzy](https://github.com/mzzy-x) <sub>&#64;mzzy-x</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 462 | [Núria Bonet i Rafart](https://github.com/nbonet) <sub>&#64;nbonet</sub> | **0** | 0 | <sub>Solsona · Andorra</sub> |
-| 463 | [Napoleon Dynamite](https://github.com/NDioWealthAmp) <sub>&#64;NDioWealthAmp</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 464 | [Aidecis](https://github.com/neilwebers) <sub>&#64;neilwebers</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 465 | [Nexa Vision](https://github.com/nexavisionai) <sub>&#64;nexavisionai</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 466 | [Wacho](https://github.com/Nii2116) <sub>&#64;Nii2116</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 467 | [NixHugo](https://github.com/NixHugo) <sub>&#64;NixHugo</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 468 | [Novask Aya Global SA](https://github.com/NovaskAyaSA) <sub>&#64;NovaskAyaSA</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 469 | [Oliver Bocanegra](https://github.com/OliverBocanegraMM) <sub>&#64;OliverBocanegraMM</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 470 | [Oliver Bocanegra](https://github.com/OliverTOP) <sub>&#64;OliverTOP</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 471 | [Fit Generation Ops](https://github.com/ops824) <sub>&#64;ops824</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
-| 472 | [Oriol Balestra Roman](https://github.com/Oriol20051) <sub>&#64;Oriol20051</sub> | **0** | 0 | <sub>Pas de la Casa</sub> |
-| 473 | [Adrian Paniagua](https://github.com/paniaguadrian) <sub>&#64;paniaguadrian</sub> | **0** | 0 | <sub>Andorre</sub> |
-| 474 | [Owen Kellogg](https://github.com/Prospef) <sub>&#64;Prospef</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 475 | [Ninguna](https://github.com/putogithub) <sub>&#64;putogithub</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 476 | [Ricard](https://github.com/rbausili-intecom) <sub>&#64;rbausili-intecom</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 477 | [Yisus.](https://github.com/RealSrYisuS) <sub>&#64;RealSrYisuS</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 478 | [remintuu](https://github.com/remintuu) <sub>&#64;remintuu</sub> | **0** | 0 | <sub>Andorra, Carrer dels Barrers, 4…</sub> |
-| 479 | [rl-soadco](https://github.com/rl-soadco) <sub>&#64;rl-soadco</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 480 | [RoberVe](https://github.com/roverve) <sub>&#64;roverve</sub> | **0** | 0 | <sub>Arinsal</sub> |
-| 481 | [Samuel Pimenta](https://github.com/SamuelPimenta1988) <sub>&#64;SamuelPimenta1988</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 482 | [Gerard Sentís](https://github.com/santeloi-gerardsentis) <sub>&#64;santeloi-gerardsentis</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 483 | [Shiro Makoo](https://github.com/ShiroMakoo) <sub>&#64;ShiroMakoo</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 484 | [SOADCO S.L.](https://github.com/soadco-developers) <sub>&#64;soadco-developers</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 485 | [Stanislav B.](https://github.com/spbm) <sub>&#64;spbm</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
-| 486 | [Gabriel Hernandez](https://github.com/suprimeeccc) <sub>&#64;suprimeeccc</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 487 | [TABMA, S.A.](https://github.com/tabmagroup) <sub>&#64;tabmagroup</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 488 | [Teoria Diagonal](https://github.com/TeoriaDiagonal) <sub>&#64;TeoriaDiagonal</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 489 | [Michael Freitag](https://github.com/the-segler) <sub>&#64;the-segler</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 490 | [Ticand](https://github.com/Ticand-dev) <sub>&#64;Ticand-dev</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 491 | [TortillaVoladora](https://github.com/TortillaVoladora) <sub>&#64;TortillaVoladora</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 492 | [Valeri](https://github.com/ValeriYukka) <sub>&#64;ValeriYukka</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 493 | [Vicente Nieto](https://github.com/vicente-nieto) <sub>&#64;vicente-nieto</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 494 | [Vicente Nieto](https://github.com/vicente86nr) <sub>&#64;vicente86nr</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 495 | [Viro Major](https://github.com/Viro-Major) <sub>&#64;Viro-Major</sub> | **0** | 0 | <sub>La Massana, Andorra</sub> |
-| 496 | [wisesam323](https://github.com/wisesam323) <sub>&#64;wisesam323</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 497 | [Wouter Meijboom](https://github.com/Wouter-Montandor) <sub>&#64;Wouter-Montandor</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 498 | [Simon Sidorov](https://github.com/wSycro) <sub>&#64;wSycro</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
-| 499 | [Xus Boya](https://github.com/xboya-ulab) <sub>&#64;xboya-ulab</sub> | **0** | 0 | <sub>Andorra</sub> |
-| 500 | [Yani](https://github.com/yanisitax) <sub>&#64;yanisitax</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 318 | [Soilen](https://github.com/soilengreen) <sub>&#64;soilengreen</sub> | **0** | 2 | <sub>Andorra</sub> |
+| 319 | [Susana-Gouveia](https://github.com/Susana-Gouveia) <sub>&#64;Susana-Gouveia</sub> | **0** | 2 | <sub>Andorra</sub> |
+| 320 | [tank bush](https://github.com/TANK1900) <sub>&#64;TANK1900</sub> | **0** | 2 | <sub>安道尔</sub> |
+| 321 | [QuadForge](https://github.com/teamquadforge) <sub>&#64;teamquadforge</sub> | **0** | 2 | <sub>Andorra</sub> |
+| 322 | [Vefects](https://github.com/vefects) <sub>&#64;vefects</sub> | **0** | 2 | <sub>Andorra</sub> |
+| 323 | [Joel Ribera](https://github.com/xoelriby) <sub>&#64;xoelriby</sub> | **0** | 2 | <sub>Andorra</sub> |
+| 324 | [Andre Filipe Sousa Morais](https://github.com/xRaionx) <sub>&#64;xRaionx</sub> | **0** | 2 | <sub>Andorra La Vella</sub> |
+| 325 | [zapherymk](https://github.com/zapherymk) <sub>&#64;zapherymk</sub> | **0** | 2 | <sub>Andorra</sub> |
+| 326 | [all-andorra](https://github.com/all-andorra) <sub>&#64;all-andorra</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 327 | [Andorrà de l&#39;any](https://github.com/andorradelany) <sub>&#64;andorradelany</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 328 | [Bruno Carvalho](https://github.com/bcarvalhob) <sub>&#64;bcarvalhob</sub> | **0** | 1 | <sub>Andorra, Andorra la Vella</sub> |
+| 329 | [Olivier](https://github.com/Bracque) <sub>&#64;Bracque</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 330 | [buenodigital](https://github.com/bueno-digital) <sub>&#64;bueno-digital</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 331 | [Cithery](https://github.com/Cithery) <sub>&#64;Cithery</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 332 | [Miquel Giné](https://github.com/clowdray) <sub>&#64;clowdray</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 333 | [CursedGirl](https://github.com/CursedGirl) <sub>&#64;CursedGirl</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 334 | [David PEYRONNE](https://github.com/davidpeyronne) <sub>&#64;davidpeyronne</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 335 | [Diego Nunes De Carvalho](https://github.com/Diego9912) <sub>&#64;Diego9912</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 336 | [Mia Whitewood](https://github.com/DragonForceQueen) <sub>&#64;DragonForceQueen</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 337 | [Josu Adanez](https://github.com/elhijodelfonk) <sub>&#64;elhijodelfonk</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 338 | [Oscar Hurtado](https://github.com/EliteAtleta) <sub>&#64;EliteAtleta</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 339 | [endaco](https://github.com/endaco) <sub>&#64;endaco</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 340 | [FERRAN MARTINEZ](https://github.com/ferran13) <sub>&#64;ferran13</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 341 | [Gabriel Barios](https://github.com/gbarios) <sub>&#64;gbarios</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 342 | [helapie&#95;GitH](https://github.com/helapie) <sub>&#64;helapie</sub> | **0** | 1 | <sub>Andorra La Vella, Andorra</sub> |
+| 343 | [Maya Brooks](https://github.com/iyimawk) <sub>&#64;iyimawk</sub> | **0** | 1 | <sub>Andorra la Vella</sub> |
+| 344 | [Jared Villanueva](https://github.com/jaredvillanueva) <sub>&#64;jaredvillanueva</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 345 | [Jorge Gomes](https://github.com/JgomesAT) <sub>&#64;JgomesAT</sub> | **0** | 1 | <sub>Santa Coloma, Andorra</sub> |
+| 346 | [Jose A. Reina](https://github.com/jreina30) <sub>&#64;jreina30</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 347 | [jrguillaumet](https://github.com/jrguillaumet) <sub>&#64;jrguillaumet</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 348 | [Jaime Ontoria Arauzo](https://github.com/Kalimero704) <sub>&#64;Kalimero704</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 349 | [Karpify](https://github.com/KARPIFY-GITHUB) <sub>&#64;KARPIFY-GITHUB</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 350 | [Katlyn Agramunt](https://github.com/katgramnt) <sub>&#64;katgramnt</sub> | **0** | 1 | <sub>Encamp, Andorra</sub> |
+| 351 | [Kenneth Zhang](https://github.com/kennethzhang0106) <sub>&#64;kennethzhang0106</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 352 | [Xavier Ruiz](https://github.com/KUK15) <sub>&#64;KUK15</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 353 | [Jordi Bit24](https://github.com/Lopskos) <sub>&#64;Lopskos</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 354 | [ltrapero](https://github.com/ltrapero) <sub>&#64;ltrapero</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 355 | [Mario](https://github.com/luihwgefiyt72ir) <sub>&#64;luihwgefiyt72ir</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 356 | [Marc Ortega](https://github.com/mortegaj) <sub>&#64;mortegaj</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 357 | [Napoleon Dynamite](https://github.com/napoleon-dynamite) <sub>&#64;napoleon-dynamite</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 358 | [rg-softwares](https://github.com/rg-softwares) <sub>&#64;rg-softwares</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 359 | [Meritxell Ruiz](https://github.com/Ryu-Studio) <sub>&#64;Ryu-Studio</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 360 | [Samuel Pimenta](https://github.com/Samuel1366) <sub>&#64;Samuel1366</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 361 | [Steve Rackley](https://github.com/SteveRackley) <sub>&#64;SteveRackley</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 362 | [DAVID MARTIN](https://github.com/StoneWarrior) <sub>&#64;StoneWarrior</sub> | **0** | 1 | <sub>ANDORRA</sub> |
+| 363 | [SverreRojgard](https://github.com/SverreRojgard) <sub>&#64;SverreRojgard</sub> | **0** | 1 | <sub>Andorra, the city of dreams 🤠</sub> |
+| 364 | [Solucions EV](https://github.com/SysSolucions) <sub>&#64;SysSolucions</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 365 | [Tikalsk](https://github.com/tikalsk) <sub>&#64;tikalsk</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 366 | [VirgiMary](https://github.com/VirginiaMara) <sub>&#64;VirginiaMara</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 367 | [Xkrox67](https://github.com/Xkrox67) <sub>&#64;Xkrox67</sub> | **0** | 1 | <sub>Andorra</sub> |
+| 368 | [Oleg Makarova](https://github.com/0l3n4mkrov) <sub>&#64;0l3n4mkrov</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 369 | [autism](https://github.com/4autism) <sub>&#64;4autism</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 370 | [Buscometge](https://github.com/AdastrabyJeff) <sub>&#64;AdastrabyJeff</sub> | **0** | 0 | <sub>Andorre</sub> |
+| 371 | [Adria Lechantre prats](https://github.com/adriaaprats) <sub>&#64;adriaaprats</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 372 | [Anna](https://github.com/afuste12) <sub>&#64;afuste12</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 373 | [Alaya Davis](https://github.com/alayadavis) <sub>&#64;alayadavis</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
+| 374 | [AlbertoAgora](https://github.com/AlbertoAgora) <sub>&#64;AlbertoAgora</sub> | **0** | 0 | <sub>andorra</sub> |
+| 375 | [alexboyes3000](https://github.com/alexboyes3000) <sub>&#64;alexboyes3000</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 376 | [Alex](https://github.com/alexxsavina) <sub>&#64;alexxsavina</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 377 | [AlfonsMiralles](https://github.com/alfonsmiralles) <sub>&#64;alfonsmiralles</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 378 | [amirodev](https://github.com/amirodev) <sub>&#64;amirodev</sub> | **0** | 0 | <sub>ANDORRA</sub> |
+| 379 | [André Caçador](https://github.com/andrewagmi) <sub>&#64;andrewagmi</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 380 | [Andro Sani](https://github.com/androsani) <sub>&#64;androsani</sub> | **0** | 0 | <sub>andorra</sub> |
+| 381 | [Arcady-qunundrum](https://github.com/Arcady-qunundrum) <sub>&#64;Arcady-qunundrum</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 382 | [ASegarra](https://github.com/asegarra-countellis) <sub>&#64;asegarra-countellis</sub> | **0** | 0 | <sub>ANDORRA</sub> |
+| 383 | [Philippe Barre](https://github.com/asptecnic) <sub>&#64;asptecnic</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 384 | [asegarra](https://github.com/ast3388) <sub>&#64;ast3388</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 385 | [astCountellis](https://github.com/astCountellis) <sub>&#64;astCountellis</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 386 | [Aurora &#64; Kwapso](https://github.com/aurora-kwapso) <sub>&#64;aurora-kwapso</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 387 | [Marc Vinyes](https://github.com/avizoreyesoftware-cloud) <sub>&#64;avizoreyesoftware-cloud</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 388 | [JuniorBD](https://github.com/bertellojs) <sub>&#64;bertellojs</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 389 | [Bitwise12](https://github.com/Bitwise12) <sub>&#64;Bitwise12</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 390 | [Joao Santos](https://github.com/Bladeck16) <sub>&#64;Bladeck16</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 391 | [bloodyroar02](https://github.com/bloodyroar02) <sub>&#64;bloodyroar02</sub> | **0** | 0 | <sub>La Massana, Andorra</sub> |
+| 392 | [Benjy](https://github.com/bnj2789) <sub>&#64;bnj2789</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 393 | [CAPTAIN BOB](https://github.com/Bobbysou) <sub>&#64;Bobbysou</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 394 | [BracqueOlivier](https://github.com/BracqueOlivier) <sub>&#64;BracqueOlivier</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 395 | [BrauStorm26](https://github.com/BrauStorm26) <sub>&#64;BrauStorm26</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 396 | [Bruno G.](https://github.com/brunoNFTn) <sub>&#64;brunoNFTn</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 397 | [Ruben Cordeiro](https://github.com/bytepitch-ruben-cordeiro) <sub>&#64;bytepitch-ruben-cordeiro</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 398 | [Carlos Rincón Marin](https://github.com/CarlosRinconMarin) <sub>&#64;CarlosRinconMarin</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 399 | [SoftSite](https://github.com/carloxx) <sub>&#64;carloxx</sub> | **0** | 0 | <sub>Andora</sub> |
+| 400 | [CDCC](https://github.com/CDCCAD) <sub>&#64;CDCCAD</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 401 | [Cellab CDMO](https://github.com/cellabregenera) <sub>&#64;cellabregenera</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 402 | [Charlie Quetstroey](https://github.com/charliecub3) <sub>&#64;charliecub3</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 403 | [Claudi Amorim](https://github.com/claudi-amorim) <sub>&#64;claudi-amorim</sub> | **0** | 0 | <sub>Andorra La Vella</sub> |
+| 404 | [Carlos Mun](https://github.com/cmunmas) <sub>&#64;cmunmas</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 405 | [CotxeAndorra](https://github.com/cotxeandorra-bot) <sub>&#64;cotxeandorra-bot</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 406 | [David Castillo](https://github.com/davidcastillop) <sub>&#64;davidcastillop</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 407 | [Palo Seco](https://github.com/DevPaloSeco) <sub>&#64;DevPaloSeco</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 408 | [David Fernandez](https://github.com/dfernandezmartinez1) <sub>&#64;dfernandezmartinez1</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
+| 409 | [DoX](https://github.com/dox-nerazim) <sub>&#64;dox-nerazim</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
+| 410 | [Morten Due](https://github.com/DueGlobal) <sub>&#64;DueGlobal</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 411 | [Eric Alba](https://github.com/ealbavich) <sub>&#64;ealbavich</sub> | **0** | 0 | <sub>Andorra la Vella, Andorra</sub> |
+| 412 | [Eleven360](https://github.com/eleven360) <sub>&#64;eleven360</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 413 | [Eduard Pagès Riberaygua](https://github.com/epagesr) <sub>&#64;epagesr</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 414 | [Eric JEAN](https://github.com/ericjeanaegis) <sub>&#64;ericjeanaegis</sub> | **0** | 0 | <sub>ANDORRA</sub> |
+| 415 | [Etelätär Innovation](https://github.com/Etelatar-Innovation) <sub>&#64;Etelatar-Innovation</sub> | **0** | 0 | <sub>Tallinn, Brussels, Andorra</sub> |
+| 416 | [Etienne](https://github.com/Eti-Canons) <sub>&#64;Eti-Canons</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 417 | [Etienne G.](https://github.com/EtienneGELAS) <sub>&#64;EtienneGELAS</sub> | **0** | 0 | <sub>Andorra La Vella</sub> |
+| 418 | [Farmacia Guerrero](https://github.com/FarmaciaGuerrero) <sub>&#64;FarmaciaGuerrero</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 419 | [Joan Marc Fisa Gol](https://github.com/fisagol) <sub>&#64;fisagol</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 420 | [jacques](https://github.com/freemindtronic-sl) <sub>&#64;freemindtronic-sl</sub> | **0** | 0 | <sub>andorre</sub> |
+| 421 | [genimac](https://github.com/genimac) <sub>&#64;genimac</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 422 | [GilbertoCv](https://github.com/GilbertoCv) <sub>&#64;GilbertoCv</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 423 | [Gonza](https://github.com/Gokotoba) <sub>&#64;Gokotoba</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 424 | [GoldvTV](https://github.com/GoldvTV) <sub>&#64;GoldvTV</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 425 | [Ghost](https://github.com/Gracza) <sub>&#64;Gracza</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 426 | [Joan Grau](https://github.com/GRAU-AD) <sub>&#64;GRAU-AD</sub> | **0** | 0 | <sub>SANT JULIA DE LORIA. ANDORRA.</sub> |
+| 427 | [David Saborido Pérez](https://github.com/GrupoNovoDavid) <sub>&#64;GrupoNovoDavid</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 428 | [GTAZoneHub](https://github.com/GTAZoneHub) <sub>&#64;GTAZoneHub</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 429 | [Adel](https://github.com/hardadams2-ops) <sub>&#64;hardadams2-ops</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 430 | [Adrià Ferran Fernández Laxio](https://github.com/Harlock-cyb) <sub>&#64;Harlock-cyb</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 431 | [Hèctor](https://github.com/hectorprincipat) <sub>&#64;hectorprincipat</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 432 | [Helio](https://github.com/hmirandajr) <sub>&#64;hmirandajr</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 433 | [Hugo Sadofschi](https://github.com/hsad10) <sub>&#64;hsad10</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 434 | [ignasi-git](https://github.com/ignasi-git) <sub>&#64;ignasi-git</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 435 | [Marcos](https://github.com/IndraOtsu) <sub>&#64;IndraOtsu</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 436 | [Artem Samoylov](https://github.com/inspotAndorra) <sub>&#64;inspotAndorra</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 437 | [Internationalyachtscharterandbrokerage](https://github.com/internationalyachtscharterandbroekrage) <sub>&#64;internationalyachtscharterandbroekrage</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 438 | [Iván Fresneda](https://github.com/ivanfc) <sub>&#64;ivanfc</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
+| 439 | [Gascuel Jacques](https://github.com/JacquesGascuel) <sub>&#64;JacquesGascuel</sub> | **0** | 0 | <sub>Andorre</sub> |
+| 440 | [Jaime Molina](https://github.com/JaimeMolina87) <sub>&#64;JaimeMolina87</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
+| 441 | [Jordi J. Recort](https://github.com/jjrecort) <sub>&#64;jjrecort</sub> | **0** | 0 | <sub>Ordino, Andorra</sub> |
+| 442 | [Jordi Blanco Lopez](https://github.com/JordiBlancoSinzerAD) <sub>&#64;JordiBlancoSinzerAD</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 443 | [Jose A Reina](https://github.com/josearh30) <sub>&#64;josearh30</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 444 | [Josep Capell](https://github.com/josepcapell-83) <sub>&#64;josepcapell-83</sub> | **0** | 0 | <sub>Escaldes-Engordany</sub> |
+| 445 | [VBF PRO](https://github.com/jpamvdd) <sub>&#64;jpamvdd</sub> | **0** | 0 | <sub>andorra</sub> |
+| 446 | [Jorge D. Pérez López](https://github.com/jperezl18) <sub>&#64;jperezl18</sub> | **0** | 0 | <sub>Santa Coloma, Andorra</sub> |
+| 447 | [Kakapox](https://github.com/Kakapox) <sub>&#64;Kakapox</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 448 | [Kationz](https://github.com/Kationz17) <sub>&#64;Kationz17</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 449 | [KEDECS](https://github.com/KEDECS) <sub>&#64;KEDECS</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 450 | [Marc Obregon Pantebre](https://github.com/korfak-qvasar) <sub>&#64;korfak-qvasar</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 451 | [Latitud42](https://github.com/Latitud42) <sub>&#64;Latitud42</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 452 | [Limbit.io](https://github.com/LimbitIO) <sub>&#64;LimbitIO</sub> | **0** | 0 | <sub>Andorra / Barcelona</sub> |
+| 453 | [Marcos Junior Amorim Lima](https://github.com/MarcosJAmorimLima) <sub>&#64;MarcosJAmorimLima</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 454 | [Marco T](https://github.com/marcotorguet) <sub>&#64;marcotorguet</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 455 | [Marius Budin](https://github.com/MariusBudin-Beat) <sub>&#64;MariusBudin-Beat</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 456 | [Markiniii](https://github.com/Markiniii) <sub>&#64;Markiniii</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 457 | [Martí Albert](https://github.com/martialbert02-collab) <sub>&#64;martialbert02-collab</sub> | **0** | 0 | <sub>Andorra / Barcelona</sub> |
+| 458 | [Merkaxat](https://github.com/Merkaxat) <sub>&#64;Merkaxat</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 459 | [Mes X Menys, SL](https://github.com/MesXMenys) <sub>&#64;MesXMenys</sub> | **0** | 0 | <sub>Encamp, Andorra</sub> |
+| 460 | [Goran Vidakovic](https://github.com/MidnightSmarts) <sub>&#64;MidnightSmarts</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 461 | [Mile](https://github.com/Mileneko) <sub>&#64;Mileneko</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 462 | [Alex Hevia](https://github.com/Murdockone) <sub>&#64;Murdockone</sub> | **0** | 0 | <sub>ANDORRA</sub> |
+| 463 | [m/\zzy](https://github.com/mzzy-x) <sub>&#64;mzzy-x</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 464 | [Núria Bonet i Rafart](https://github.com/nbonet) <sub>&#64;nbonet</sub> | **0** | 0 | <sub>Solsona · Andorra</sub> |
+| 465 | [Napoleon Dynamite](https://github.com/NDioWealthAmp) <sub>&#64;NDioWealthAmp</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 466 | [Aidecis](https://github.com/neilwebers) <sub>&#64;neilwebers</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 467 | [Nexa Vision](https://github.com/nexavisionai) <sub>&#64;nexavisionai</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 468 | [Wacho](https://github.com/Nii2116) <sub>&#64;Nii2116</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 469 | [NixHugo](https://github.com/NixHugo) <sub>&#64;NixHugo</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 470 | [Novask Aya Global SA](https://github.com/NovaskAyaSA) <sub>&#64;NovaskAyaSA</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 471 | [Toni Castro](https://github.com/ntncstr) <sub>&#64;ntncstr</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 472 | [Oliver Bocanegra](https://github.com/OliverBocanegraMM) <sub>&#64;OliverBocanegraMM</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 473 | [Oliver Bocanegra](https://github.com/OliverTOP) <sub>&#64;OliverTOP</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 474 | [Fit Generation Ops](https://github.com/ops824) <sub>&#64;ops824</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
+| 475 | [Oriol Balestra Roman](https://github.com/Oriol20051) <sub>&#64;Oriol20051</sub> | **0** | 0 | <sub>Pas de la Casa</sub> |
+| 476 | [Adrian Paniagua](https://github.com/paniaguadrian) <sub>&#64;paniaguadrian</sub> | **0** | 0 | <sub>Andorre</sub> |
+| 477 | [Owen Kellogg](https://github.com/Prospef) <sub>&#64;Prospef</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 478 | [Ninguna](https://github.com/putogithub) <sub>&#64;putogithub</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 479 | [Ricard](https://github.com/rbausili-intecom) <sub>&#64;rbausili-intecom</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 480 | [Yisus.](https://github.com/RealSrYisuS) <sub>&#64;RealSrYisuS</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 481 | [remintuu](https://github.com/remintuu) <sub>&#64;remintuu</sub> | **0** | 0 | <sub>Andorra, Carrer dels Barrers, 4…</sub> |
+| 482 | [rl-soadco](https://github.com/rl-soadco) <sub>&#64;rl-soadco</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 483 | [RoberVe](https://github.com/roverve) <sub>&#64;roverve</sub> | **0** | 0 | <sub>Arinsal</sub> |
+| 484 | [Samuel Pimenta](https://github.com/SamuelPimenta1988) <sub>&#64;SamuelPimenta1988</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 485 | [Gerard Sentís](https://github.com/santeloi-gerardsentis) <sub>&#64;santeloi-gerardsentis</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 486 | [Shiro Makoo](https://github.com/ShiroMakoo) <sub>&#64;ShiroMakoo</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 487 | [SOADCO S.L.](https://github.com/soadco-developers) <sub>&#64;soadco-developers</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 488 | [Stanislav B.](https://github.com/spbm) <sub>&#64;spbm</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
+| 489 | [Gabriel Hernandez](https://github.com/suprimeeccc) <sub>&#64;suprimeeccc</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 490 | [TABMA, S.A.](https://github.com/tabmagroup) <sub>&#64;tabmagroup</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 491 | [Teoria Diagonal](https://github.com/TeoriaDiagonal) <sub>&#64;TeoriaDiagonal</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 492 | [Michael Freitag](https://github.com/the-segler) <sub>&#64;the-segler</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 493 | [Ticand](https://github.com/Ticand-dev) <sub>&#64;Ticand-dev</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 494 | [TortillaVoladora](https://github.com/TortillaVoladora) <sub>&#64;TortillaVoladora</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 495 | [Valeri](https://github.com/ValeriYukka) <sub>&#64;ValeriYukka</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 496 | [Vicente Nieto](https://github.com/vicente-nieto) <sub>&#64;vicente-nieto</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 497 | [Vicente Nieto](https://github.com/vicente86nr) <sub>&#64;vicente86nr</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 498 | [Viro Major](https://github.com/Viro-Major) <sub>&#64;Viro-Major</sub> | **0** | 0 | <sub>La Massana, Andorra</sub> |
+| 499 | [wisesam323](https://github.com/wisesam323) <sub>&#64;wisesam323</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 500 | [Wouter Meijboom](https://github.com/Wouter-Montandor) <sub>&#64;Wouter-Montandor</sub> | **0** | 0 | <sub>Andorra</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 501–502</b></summary>
+<summary><b>Ranks 501–507</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [PowerIsEdible](https://github.com/ZennyFuuko) <sub>&#64;ZennyFuuko</sub> | **0** | 0 | <sub>Andorra La Vella</sub> |
-| 502 | [Zero](https://github.com/Zerodevpro) <sub>&#64;Zerodevpro</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 501 | [Simon Sidorov](https://github.com/wSycro) <sub>&#64;wSycro</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
+| 502 | [Xus Boya](https://github.com/xboya-ulab) <sub>&#64;xboya-ulab</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 503 | [David](https://github.com/xPolimata) <sub>&#64;xPolimata</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 504 | [Yani](https://github.com/yanisitax) <sub>&#64;yanisitax</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 505 | [PowerIsEdible](https://github.com/ZennyFuuko) <sub>&#64;ZennyFuuko</sub> | **0** | 0 | <sub>Andorra La Vella</sub> |
+| 506 | [Zero](https://github.com/Zerodevpro) <sub>&#64;Zerodevpro</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 507 | [zeus10010](https://github.com/zeus10010) <sub>&#64;zeus10010</sub> | **0** | 0 | <sub>Andorra</sub> |
 
 </details>
 
@@ -1179,7 +1184,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 502 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 507 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -45,29 +45,29 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/niklasfrick"><img src="https://avatars.githubusercontent.com/u/19509178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niklasfrick"><b>Niklas Frick</b></a><br><sub>&#64;niklasfrick · 11 followers</sub></td>
-<td align="right"><b>1,132</b></td>
-<td align="right">887</td>
-<td align="right">173</td>
+<td align="right"><b>1,148</b></td>
+<td align="right">895</td>
+<td align="right">181</td>
 <td align="right">2</td>
 <td align="right">62</td>
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/masteradhoc"><img src="https://avatars.githubusercontent.com/u/6242098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masteradhoc"><b>Brian</b></a><br><sub>&#64;masteradhoc · 30 followers</sub></td>
+<td align="right"><b>868</b></td>
+<td align="right">514</td>
+<td align="right">152</td>
+<td align="right">105</td>
+<td align="right">91</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/iwhp"><img src="https://avatars.githubusercontent.com/u/1591872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iwhp"><b>Harry Pfleger</b></a><br><sub>&#64;iwhp · 10 followers</sub></td>
 <td align="right"><b>835</b></td>
 <td align="right">818</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">17</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/masteradhoc"><img src="https://avatars.githubusercontent.com/u/6242098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masteradhoc"><b>Brian</b></a><br><sub>&#64;masteradhoc · 30 followers</sub></td>
-<td align="right"><b>824</b></td>
-<td align="right">505</td>
-<td align="right">147</td>
-<td align="right">79</td>
-<td align="right">84</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/PhilippHGerber"><img src="https://avatars.githubusercontent.com/u/6642798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhilippHGerber"><b>Philipp H. Gerber</b></a><br><sub>&#64;PhilippHGerber · 13 followers</sub></td>
-<td align="right"><b>600</b></td>
-<td align="right">580</td>
+<td align="right"><b>613</b></td>
+<td align="right">593</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">13</td>
@@ -90,7 +90,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/archham"><img src="https://avatars.githubusercontent.com/u/166602325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/archham"><b>Nicolas Eberle</b></a><br><sub>&#64;archham · 10 followers</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">292</td>
 <td align="right">11</td>
 <td align="right">127</td>
@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/msanft"><img src="https://avatars.githubusercontent.com/u/58110325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msanft"><b>Moritz Sanft</b></a><br><sub>&#64;msanft · 287 followers</sub></td>
-<td align="right"><b>381</b></td>
-<td align="right">219</td>
+<td align="right"><b>378</b></td>
+<td align="right">216</td>
 <td align="right">46</td>
 <td align="right">101</td>
 <td align="right">9</td>
@@ -953,8 +953,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **486** | #2 |
-| 🥈 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **173** | #3 |
-| 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **147** | #5 |
+| 🥈 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **181** | #3 |
+| 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **152** | #4 |
 | 4 | [denkfabrik-li](https://github.com/denkfabrik-li) <sub>&#64;denkfabrik-li</sub> | **92** | #14 |
 | 5 | [Oscar Devos](https://github.com/oscardvs) <sub>&#64;oscardvs</sub> | **86** | #1 |
 | 6 | [anon.li](https://github.com/anondotli) <sub>&#64;anondotli</sub> | **58** | #6 |
@@ -971,8 +971,8 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Nicolas Eberle](https://github.com/archham) <sub>&#64;archham</sub> | **127** | #8 |
-| 🥈 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **101** | #9 |
-| 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **79** | #5 |
+| 🥈 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **105** | #4 |
+| 🥉 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **101** | #9 |
 | 4 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **20** | #2 |
 | 5 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **8** | #12 |
 | 6 | [IronWallet-admin](https://github.com/ironwallet-admin) <sub>&#64;ironwallet-admin</sub> | **7** | #28 |
@@ -988,10 +988,10 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **84** | #5 |
+| 🥇 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **91** | #4 |
 | 🥈 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **62** | #3 |
 | 🥉 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **57** | #12 |
-| 4 | [Harry Pfleger](https://github.com/iwhp) <sub>&#64;iwhp</sub> | **17** | #4 |
+| 4 | [Harry Pfleger](https://github.com/iwhp) <sub>&#64;iwhp</sub> | **17** | #5 |
 | 5 | [Philipp H. Gerber](https://github.com/PhilippHGerber) <sub>&#64;PhilippHGerber</sub> | **13** | #7 |
 | 6 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **9** | #2 |
 | 7 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **9** | #9 |

@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/unigib"><img src="https://avatars.githubusercontent.com/u/229180236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unigib"><b>University of Gibraltar</b></a><br><sub>&#64;unigib</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
@@ -460,7 +460,7 @@
 <td align="right">63</td>
 <td><a href="https://github.com/heaventree"><img src="https://avatars.githubusercontent.com/u/37344972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heaventree"><b>Heaventree Digital</b></a><br><sub>&#64;heaventree</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">262</td>
+<td align="right">263</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>

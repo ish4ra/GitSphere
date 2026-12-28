@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/heaventree"><img src="https://avatars.githubusercontent.com/u/37344972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heaventree"><b>Heaventree Digital</b></a><br><sub>&#64;heaventree · 1 followers</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">179</td>
-<td align="right">80</td>
+<td align="right"><b>318</b></td>
+<td align="right">176</td>
+<td align="right">83</td>
 <td align="right">2</td>
 <td align="right">8</td>
 </tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/unigib"><img src="https://avatars.githubusercontent.com/u/229180236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unigib"><b>University of Gibraltar</b></a><br><sub>&#64;unigib · 5 followers</sub></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">162</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/llmora"><img src="https://avatars.githubusercontent.com/u/5354429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llmora"><b>Lluis Mora</b></a><br><sub>&#64;llmora · 4 followers</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">112</td>
+<td align="right"><b>132</b></td>
+<td align="right">113</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -749,7 +749,7 @@
 | 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **1,426** | #3 |
 | 🥉 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **957** | #2 |
 | 4 | [Harry Northam](https://github.com/harrynortham) <sub>&#64;harrynortham</sub> | **541** | #4 |
-| 5 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **80** | #8 |
+| 5 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **83** | #8 |
 | 6 | [Artem Soldatkin](https://github.com/ArtemSoldatkin) <sub>&#64;ArtemSoldatkin</sub> | **73** | #6 |
 | 7 | [ZedsArcade](https://github.com/ZedsArcade) <sub>&#64;ZedsArcade</sub> | **72** | #12 |
 | 8 | [Lluis Mora](https://github.com/llmora) <sub>&#64;llmora</sub> | **15** | #14 |

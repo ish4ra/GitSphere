@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/mcspronko"><img src="https://avatars.githubusercontent.com/u/3740515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcspronko"><b>Max Pronko</b></a><br><sub>&#64;mcspronko</sub></td>
+<td align="right"><b>376</b></td>
+<td align="right">56</td>
+<td><sub>Dublin, Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/finnvoor"><img src="https://avatars.githubusercontent.com/u/8284016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/finnvoor"><b>Finn Voorhees</b></a><br><sub>&#64;finnvoor</sub></td>
 <td align="right"><b>375</b></td>
 <td align="right">80</td>
 <td><sub>Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/mcspronko"><img src="https://avatars.githubusercontent.com/u/3740515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcspronko"><b>Max Pronko</b></a><br><sub>&#64;mcspronko</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">56</td>
-<td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/wsdo"><img src="https://avatars.githubusercontent.com/u/9738969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wsdo"><b>Xishu</b></a><br><sub>&#64;wsdo</sub></td>
+<td align="right"><b>356</b></td>
+<td align="right">6</td>
+<td><sub>Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/LotteMakesStuff"><img src="https://avatars.githubusercontent.com/u/25138110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LotteMakesStuff"><b>LotteMakesStuff</b></a><br><sub>&#64;LotteMakesStuff</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">12</td>
 <td><sub>That Dublin they have in Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/wsdo"><img src="https://avatars.githubusercontent.com/u/9738969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wsdo"><b>Xishu</b></a><br><sub>&#64;wsdo</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">6</td>
-<td><sub>Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

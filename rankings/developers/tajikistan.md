@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/itsisoev"><img src="https://avatars.githubusercontent.com/u/100797336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsisoev"><b>Daler</b></a><br><sub>&#64;itsisoev</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><sub>Dushanbe</sub></td>
 </tr>
 <tr>

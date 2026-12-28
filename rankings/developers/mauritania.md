@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/babasahi"><img src="https://avatars.githubusercontent.com/u/77709362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babasahi"><b>Babe Saleh Dahi</b></a><br><sub>&#64;babasahi</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/LeminEly"><img src="https://avatars.githubusercontent.com/u/208537302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeminEly"><b>Lemin</b></a><br><sub>&#64;LeminEly</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>

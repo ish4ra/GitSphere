@@ -117,14 +117,14 @@
 <td align="right">14</td>
 <td><a href="https://github.com/winter0x11"><img src="https://avatars.githubusercontent.com/u/169273572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winter0x11"><b>𝓦𝓲𝓷𝓽𝓮𝓻</b></a><br><sub>&#64;winter0x11</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/aquacash5"><img src="https://avatars.githubusercontent.com/u/10753165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aquacash5"><b>Kyle Bloom</b></a><br><sub>&#64;aquacash5</sub></td>
 <td align="right"><b>40</b></td>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><sub>Douglas, Isle of Man</sub></td>
 </tr>
 <tr>
