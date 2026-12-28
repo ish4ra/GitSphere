@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiodxa"><b>Sergio Xalambrí</b></a><br><sub>&#64;sergiodxa</sub></td>
-<td align="right"><b>2,199</b></td>
+<td align="right"><b>2,200</b></td>
 <td align="right">156</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>
@@ -102,35 +102,35 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/hexed-AAL1X"><img src="https://avatars.githubusercontent.com/u/205622515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hexed-AAL1X"><b>AAL1X</b></a><br><sub>&#64;hexed-AAL1X</sub></td>
-<td align="right"><b>835</b></td>
+<td align="right"><b>832</b></td>
 <td align="right">30</td>
 <td><sub>Perú/Lima</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/apholdings"><img src="https://avatars.githubusercontent.com/u/44477388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apholdings"><b>SoloPython</b></a><br><sub>&#64;apholdings</sub></td>
-<td align="right"><b>691</b></td>
+<td align="right"><b>692</b></td>
 <td align="right">55</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/joelibaceta"><img src="https://avatars.githubusercontent.com/u/864790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joelibaceta"><b>Joel Ibaceta</b></a><br><sub>&#64;joelibaceta</sub></td>
-<td align="right"><b>669</b></td>
+<td align="right"><b>670</b></td>
 <td align="right">550</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/OmarUTEC"><img src="https://avatars.githubusercontent.com/u/91240794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarUTEC"><b>Om&#64;r</b></a><br><sub>&#64;OmarUTEC</sub></td>
-<td align="right"><b>669</b></td>
+<td align="right"><b>670</b></td>
 <td align="right">103</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/jorgemunozl"><img src="https://avatars.githubusercontent.com/u/133463267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgemunozl"><b>jorge-munoz-lar</b></a><br><sub>&#64;jorgemunozl</sub></td>
-<td align="right"><b>666</b></td>
+<td align="right"><b>664</b></td>
 <td align="right">24</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/UskoKruM"><img src="https://avatars.githubusercontent.com/u/11650755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UskoKruM"><b>Oscar Alejandro Flavio García Fuentes</b></a><br><sub>&#64;UskoKruM</sub></td>
-<td align="right"><b>633</b></td>
+<td align="right"><b>632</b></td>
 <td align="right">94</td>
 <td><sub>Chiclayo, Perú</sub></td>
 </tr>
@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/joedayz"><img src="https://avatars.githubusercontent.com/u/1118135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joedayz"><b>José Díaz</b></a><br><sub>&#64;joedayz</sub></td>
 <td align="right"><b>620</b></td>
-<td align="right">303</td>
+<td align="right">304</td>
 <td><sub>Lima - Perú</sub></td>
 </tr>
 <tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/csaybar"><img src="https://avatars.githubusercontent.com/u/16768318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csaybar"><b>Cesar Aybar</b></a><br><sub>&#64;csaybar</sub></td>
 <td align="right"><b>582</b></td>
-<td align="right">122</td>
+<td align="right">121</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>

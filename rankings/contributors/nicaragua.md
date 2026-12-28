@@ -539,6 +539,15 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/felixicaza"><img src="https://avatars.githubusercontent.com/u/38303370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixicaza"><b>Felix Icaza</b></a><br><sub>&#64;felixicaza · 75 followers</sub></td>
+<td align="right"><b>585</b></td>
+<td align="right">472</td>
+<td align="right">64</td>
+<td align="right">25</td>
+<td align="right">11</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/fernnwe"><img src="https://avatars.githubusercontent.com/u/165358619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fernnwe"><b>Fernando Aguirre</b></a><br><sub>&#64;fernnwe · 4 followers</sub></td>
 <td align="right"><b>581</b></td>
 <td align="right">566</td>
@@ -547,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/sea2horses"><img src="https://avatars.githubusercontent.com/u/142750834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sea2horses"><b>animal crossing</b></a><br><sub>&#64;sea2horses · 13 followers</sub></td>
 <td align="right"><b>578</b></td>
 <td align="right">525</td>
@@ -556,7 +565,7 @@
 <td align="right">16</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/angelgarciasolorzano"><img src="https://avatars.githubusercontent.com/u/156849177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelgarciasolorzano"><b>Ángel Noe García Solorzano</b></a><br><sub>&#64;angelgarciasolorzano · 4 followers</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">461</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/joswil05"><img src="https://avatars.githubusercontent.com/u/162650516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joswil05"><b>Joswill Espinoza</b></a><br><sub>&#64;joswil05 · 0 followers</sub></td>
 <td align="right"><b>558</b></td>
 <td align="right">543</td>
@@ -574,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/GUMADESARROLLO"><img src="https://avatars.githubusercontent.com/u/16418704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GUMADESARROLLO"><b>Guma Desarrollo</b></a><br><sub>&#64;GUMADESARROLLO · 4 followers</sub></td>
 <td align="right"><b>555</b></td>
 <td align="right">539</td>
@@ -583,22 +592,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/diegoxd12wee436"><img src="https://avatars.githubusercontent.com/u/207622253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegoxd12wee436"><b>Diego Alejandro Morales</b></a><br><sub>&#64;diegoxd12wee436 · 6 followers</sub></td>
 <td align="right"><b>551</b></td>
 <td align="right">478</td>
 <td align="right">29</td>
 <td align="right">4</td>
 <td align="right">14</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/felixicaza"><img src="https://avatars.githubusercontent.com/u/38303370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixicaza"><b>Felix Icaza</b></a><br><sub>&#64;felixicaza · 75 followers</sub></td>
-<td align="right"><b>540</b></td>
-<td align="right">434</td>
-<td align="right">52</td>
-<td align="right">29</td>
-<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1845,8 +1845,8 @@
 | 6 | [Venancio Orozco](https://github.com/v3nant) <sub>&#64;v3nant</sub> | **59** | #245 |
 | 7 | [Johnny](https://github.com/SeqLaz) <sub>&#64;SeqLaz</sub> | **48** | #66 |
 | 8 | [Roberto Fabio Tercero](https://github.com/robertofabiot) <sub>&#64;robertofabiot</sub> | **29** | #21 |
-| 9 | [Felix Icaza](https://github.com/felixicaza) <sub>&#64;felixicaza</sub> | **29** | #64 |
-| 10 | [Ezone](https://github.com/ErvingMiranda) <sub>&#64;ErvingMiranda</sub> | **27** | #14 |
+| 9 | [Ezone](https://github.com/ErvingMiranda) <sub>&#64;ErvingMiranda</sub> | **27** | #14 |
+| 10 | [Felix Icaza](https://github.com/felixicaza) <sub>&#64;felixicaza</sub> | **25** | #58 |
 
 </details>
 

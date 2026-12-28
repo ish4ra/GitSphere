@@ -872,10 +872,10 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/MARSFOREVER472"><img src="https://avatars.githubusercontent.com/u/69094327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MARSFOREVER472"><b>Marcelo Andrés ॐ</b></a><br><sub>&#64;MARSFOREVER472 · 547 followers</sub></td>
-<td align="right"><b>1,128</b></td>
-<td align="right">1,112</td>
-<td align="right">12</td>
+<td><a href="https://github.com/MARSFOREVER472"><img src="https://avatars.githubusercontent.com/u/69094327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MARSFOREVER472"><b>Marcelo Andrés ॐ</b></a><br><sub>&#64;MARSFOREVER472 · 548 followers</sub></td>
+<td align="right"><b>1,115</b></td>
+<td align="right">1,099</td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -962,7 +962,7 @@
 | 126 | [Felipe](https://github.com/modicl) <sub>&#64;modicl</sub> | **841** | 709 | 79 | 24 | 0 |
 | 127 | [Jorge Saud](https://github.com/Giorgiosaud) <sub>&#64;Giorgiosaud</sub> | **840** | 702 | 118 | 1 | 16 |
 | 128 | [Richard Peña B.](https://github.com/richardhapb) <sub>&#64;richardhapb</sub> | **819** | 752 | 23 | 5 | 12 |
-| 129 | [Andrés Riedemann](https://github.com/longemen3000) <sub>&#64;longemen3000</sub> | **801** | 643 | 60 | 56 | 30 |
+| 129 | [Andrés Riedemann](https://github.com/longemen3000) <sub>&#64;longemen3000</sub> | **798** | 632 | 61 | 60 | 33 |
 | 130 | [Johnny J. Huirilef Millán](https://github.com/johnnyhuirilef) <sub>&#64;johnnyhuirilef</sub> | **792** | 491 | 142 | 6 | 122 |
 | 131 | [Sebastián Osvaldo Rodríguez Zapata](https://github.com/sorodriguezz) <sub>&#64;sorodriguezz</sub> | **786** | 743 | 4 | 3 | 0 |
 | 132 | [Diego Muñoz](https://github.com/Awerito) <sub>&#64;Awerito</sub> | **752** | 723 | 0 | 0 | 2 |
@@ -1175,9 +1175,9 @@
 | 331 | [Alejandro Exequiel Hernández Lara](https://github.com/Alejandrehl) <sub>&#64;Alejandrehl</sub> | **240** | 212 | 23 | 0 | 2 |
 | 332 | [José Fredes](https://github.com/JoseFredes) <sub>&#64;JoseFredes</sub> | **240** | 197 | 26 | 2 | 3 |
 | 333 | [Maca](https://github.com/sappy666) <sub>&#64;sappy666</sub> | **237** | 224 | 0 | 0 | 0 |
-| 334 | [Alonso Astroza Tagle](https://github.com/aastroza) <sub>&#64;aastroza</sub> | **235** | 214 | 7 | 0 | 0 |
-| 335 | [Gaspar](https://github.com/gasparnd) <sub>&#64;gasparnd</sub> | **235** | 200 | 29 | 0 | 0 |
-| 336 | [Fernando](https://github.com/fernandosmither) <sub>&#64;fernandosmither</sub> | **235** | 197 | 11 | 0 | 3 |
+| 334 | [Gaspar](https://github.com/gasparnd) <sub>&#64;gasparnd</sub> | **235** | 200 | 29 | 0 | 0 |
+| 335 | [Fernando](https://github.com/fernandosmither) <sub>&#64;fernandosmither</sub> | **235** | 197 | 11 | 0 | 3 |
+| 336 | [Alonso Astroza Tagle](https://github.com/aastroza) <sub>&#64;aastroza</sub> | **233** | 213 | 7 | 0 | 0 |
 | 337 | [Gabriel Cuchacovich](https://github.com/gacuchac) <sub>&#64;gacuchac</sub> | **232** | 140 | 85 | 2 | 0 |
 | 338 | [Felipe Bravo-Marquez](https://github.com/felipebravom) <sub>&#64;felipebravom</sub> | **231** | 231 | 0 | 0 | 0 |
 | 339 | [CESAR RIVAS](https://github.com/andesdevroot) <sub>&#64;andesdevroot</sub> | **231** | 223 | 1 | 0 | 0 |

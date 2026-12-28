@@ -60,9 +60,9 @@
 | 5 | <img src="https://avatars.githubusercontent.com/u/8311671?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/fsantibanezleal"><b>Felipe Santibáñez-Leal</b></a> <sub>&#64;fsantibanezleal</sub> | <b>29,304</b> | 🇨🇱 <a href="../contributors/chile.md">Chile</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/569014?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/unbalancedparentheses"><b>Federico Carrone</b></a> <sub>&#64;unbalancedparentheses</sub> | <b>27,841</b> | 🇦🇷 <a href="../contributors/argentina.md">Argentina</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/4073304?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/claudioed"><b>Claudio Eduardo de Oliveira</b></a> <sub>&#64;claudioed</sub> | <b>27,706</b> | 🇧🇷 <a href="../contributors/brazil.md">Brazil</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/44058491?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/cdvelop"><b>César Solís</b></a> <sub>&#64;cdvelop</sub> | <b>25,726</b> | 🇨🇱 <a href="../contributors/chile.md">Chile</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/892112?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/AndyIbanez"><b>Andy Ibanez</b></a> <sub>&#64;AndyIbanez</sub> | <b>25,094</b> | 🇧🇴 <a href="../contributors/bolivia.md">Bolivia</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/17727170?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ulises-jeremias"><b>Ulises Jeremias</b></a> <sub>&#64;ulises-jeremias</sub> | <b>23,908</b> | 🇦🇷 <a href="../contributors/argentina.md">Argentina</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/17727170?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ulises-jeremias"><b>Ulises Jeremias</b></a> <sub>&#64;ulises-jeremias</sub> | <b>26,129</b> | 🇦🇷 <a href="../contributors/argentina.md">Argentina</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/44058491?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/cdvelop"><b>César Solís</b></a> <sub>&#64;cdvelop</sub> | <b>25,726</b> | 🇨🇱 <a href="../contributors/chile.md">Chile</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/892112?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/AndyIbanez"><b>Andy Ibanez</b></a> <sub>&#64;AndyIbanez</sub> | <b>25,094</b> | 🇧🇴 <a href="../contributors/bolivia.md">Bolivia</a> |
 
 ## 📋 Compare countries
 

@@ -1199,15 +1199,15 @@
 | 355 | [Suheib Abdirahman](https://github.com/suheybabdirahman10) <sub>&#64;suheybabdirahman10</sub> | **32** | 26 | 0 | 0 | 0 |
 | 356 | [Abshir Adan Hassan](https://github.com/AbshirAdan) <sub>&#64;AbshirAdan</sub> | **32** | 24 | 0 | 0 | 0 |
 | 357 | [Aisha Abdi](https://github.com/AishaKeyf) <sub>&#64;AishaKeyf</sub> | **32** | 21 | 5 | 0 | 1 |
-| 358 | [Jamal Abdirahim](https://github.com/jamaal-Abdirahem) <sub>&#64;jamaal-Abdirahem</sub> | **32** | 20 | 1 | 0 | 0 |
-| 359 | [EdPwn1](https://github.com/EdPwn1) <sub>&#64;EdPwn1</sub> | **32** | 19 | 0 | 0 | 0 |
-| 360 | [Sayid ALi](https://github.com/sayidlibaax) <sub>&#64;sayidlibaax</sub> | **32** | 17 | 0 | 0 | 0 |
-| 361 | [Ismail Abdirahman](https://github.com/ImIsmaiel) <sub>&#64;ImIsmaiel</sub> | **31** | 28 | 0 | 0 | 0 |
-| 362 | [Eminee](https://github.com/AlwaysDageyra) <sub>&#64;AlwaysDageyra</sub> | **31** | 27 | 1 | 0 | 0 |
-| 363 | [Mohamed Adan Mohamud](https://github.com/Mohamed-Dacar) <sub>&#64;Mohamed-Dacar</sub> | **31** | 27 | 0 | 0 | 0 |
-| 364 | [Deeq Mohamed Afrika](https://github.com/DeeqAfrika) <sub>&#64;DeeqAfrika</sub> | **31** | 25 | 1 | 0 | 0 |
-| 365 | [Eid Ubahle](https://github.com/EidUbahle) <sub>&#64;EidUbahle</sub> | **31** | 25 | 0 | 0 | 0 |
-| 366 | [Abdifatah Yasin Yusuf](https://github.com/AbdifatahYasin1) <sub>&#64;AbdifatahYasin1</sub> | **31** | 22 | 0 | 0 | 0 |
+| 358 | [EdPwn1](https://github.com/EdPwn1) <sub>&#64;EdPwn1</sub> | **32** | 19 | 0 | 0 | 0 |
+| 359 | [Sayid ALi](https://github.com/sayidlibaax) <sub>&#64;sayidlibaax</sub> | **32** | 17 | 0 | 0 | 0 |
+| 360 | [Ismail Abdirahman](https://github.com/ImIsmaiel) <sub>&#64;ImIsmaiel</sub> | **31** | 28 | 0 | 0 | 0 |
+| 361 | [Eminee](https://github.com/AlwaysDageyra) <sub>&#64;AlwaysDageyra</sub> | **31** | 27 | 1 | 0 | 0 |
+| 362 | [Mohamed Adan Mohamud](https://github.com/Mohamed-Dacar) <sub>&#64;Mohamed-Dacar</sub> | **31** | 27 | 0 | 0 | 0 |
+| 363 | [Deeq Mohamed Afrika](https://github.com/DeeqAfrika) <sub>&#64;DeeqAfrika</sub> | **31** | 25 | 1 | 0 | 0 |
+| 364 | [Eid Ubahle](https://github.com/EidUbahle) <sub>&#64;EidUbahle</sub> | **31** | 25 | 0 | 0 | 0 |
+| 365 | [Abdifatah Yasin Yusuf](https://github.com/AbdifatahYasin1) <sub>&#64;AbdifatahYasin1</sub> | **31** | 22 | 0 | 0 | 0 |
+| 366 | [Jamal Abdirahim](https://github.com/jamaal-Abdirahem) <sub>&#64;jamaal-Abdirahem</sub> | **31** | 20 | 0 | 0 | 0 |
 | 367 | [Ibrahim A. Ahmed](https://github.com/himarbi) <sub>&#64;himarbi</sub> | **30** | 28 | 0 | 0 | 0 |
 | 368 | [Abdukadir Ibrahim Hilowle](https://github.com/icabduqaadir12) <sub>&#64;icabduqaadir12</sub> | **30** | 28 | 0 | 0 | 0 |
 | 369 | [Ahmed Muse](https://github.com/ahmedmuse-dev) <sub>&#64;ahmedmuse-dev</sub> | **30** | 26 | 0 | 0 | 1 |

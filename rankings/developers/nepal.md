@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/HeyIamMarasiniAmrit"><img src="https://avatars.githubusercontent.com/u/101445427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeyIamMarasiniAmrit"><b>Amrit Marasini</b></a><br><sub>&#64;HeyIamMarasiniAmrit</sub></td>
-<td align="right"><b>835</b></td>
+<td align="right"><b>832</b></td>
 <td align="right">131</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -165,14 +165,14 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/SajanGhimire1"><img src="https://avatars.githubusercontent.com/u/122589374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SajanGhimire1"><b>Sajan Ghimire</b></a><br><sub>&#64;SajanGhimire1</sub></td>
-<td align="right"><b>748</b></td>
+<td align="right"><b>746</b></td>
 <td align="right">84</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/pawansahaniofficial"><img src="https://avatars.githubusercontent.com/u/195305586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pawansahaniofficial"><b>Developer PawaN</b></a><br><sub>&#64;pawansahaniofficial</sub></td>
-<td align="right"><b>652</b></td>
+<td align="right"><b>651</b></td>
 <td align="right">20</td>
 <td><sub>Birgunj,Nepal</sub></td>
 </tr>

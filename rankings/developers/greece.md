@@ -179,14 +179,14 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/sisyphus-dev-ai"><img src="https://avatars.githubusercontent.com/u/238992291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sisyphus-dev-ai"><b>Dori</b></a><br><sub>&#64;sisyphus-dev-ai</sub></td>
-<td align="right"><b>671</b></td>
+<td align="right"><b>674</b></td>
 <td align="right">0</td>
 <td><sub>Ephyra, Thesprotia</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/stevsharp"><img src="https://avatars.githubusercontent.com/u/1948318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevsharp"><b>Spyros Ponaris</b></a><br><sub>&#64;stevsharp</sub></td>
-<td align="right"><b>668</b></td>
+<td align="right"><b>670</b></td>
 <td align="right">134</td>
 <td><sub>Athens Greece</sub></td>
 </tr>
@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
+<td align="right"><b>327</b></td>
+<td align="right">28,953</td>
+<td><sub>Greece</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/pavlospt"><img src="https://avatars.githubusercontent.com/u/1070871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavlospt"><b>Pavlos-Petros Tournaris</b></a><br><sub>&#64;pavlospt</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">59</td>
 <td><sub>Athens, Greece</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
-<td align="right"><b>325</b></td>
-<td align="right">28,953</td>
-<td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,468 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

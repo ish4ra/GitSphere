@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;268k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;267k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DZ.json">JSON</a>
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/bkader"><img src="https://avatars.githubusercontent.com/u/4732702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bkader"><b>Kader Bouyakoub</b></a><br><sub>&#64;bkader · 226 followers</sub></td>
-<td align="right"><b>10,350</b></td>
-<td align="right">10,343</td>
+<td align="right"><b>10,090</b></td>
+<td align="right">10,083</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1045,13 +1045,13 @@
 | 209 | [CHAREN hemmem](https://github.com/1hemmem) <sub>&#64;1hemmem</sub> | **270** | 241 | 20 | 0 | 1 |
 | 210 | [Ismail Zouaoui](https://github.com/ZSmain) <sub>&#64;ZSmain</sub> | **269** | 216 | 37 | 0 | 14 |
 | 211 | [Mohamed Seddiki](https://github.com/Mohamed6seddiki) <sub>&#64;Mohamed6seddiki</sub> | **267** | 238 | 13 | 2 | 0 |
-| 212 | [Ahmed Belmehnouf](https://github.com/Untitled-Master) <sub>&#64;Untitled-Master</sub> | **264** | 185 | 36 | 1 | 8 |
-| 213 | [karim menna](https://github.com/chiefkarim) <sub>&#64;chiefkarim</sub> | **261** | 243 | 0 | 0 | 1 |
-| 214 | [Merouanos](https://github.com/Merouanos) <sub>&#64;Merouanos</sub> | **260** | 240 | 8 | 0 | 1 |
-| 215 | [Salah Eddine Medkour](https://github.com/salahmed-ctrlz) <sub>&#64;salahmed-ctrlz</sub> | **258** | 244 | 11 | 0 | 0 |
-| 216 | [Bennamane Mourad](https://github.com/xactprint) <sub>&#64;xactprint</sub> | **258** | 169 | 13 | 0 | 1 |
-| 217 | [Ariho Seth](https://github.com/Ariho-Seth) <sub>&#64;Ariho-Seth</sub> | **258** | 166 | 80 | 1 | 6 |
-| 218 | [Nazih Boudaakkar](https://github.com/Spounka) <sub>&#64;Spounka</sub> | **257** | 244 | 8 | 0 | 2 |
+| 212 | [karim menna](https://github.com/chiefkarim) <sub>&#64;chiefkarim</sub> | **261** | 243 | 0 | 0 | 1 |
+| 213 | [Merouanos](https://github.com/Merouanos) <sub>&#64;Merouanos</sub> | **260** | 240 | 8 | 0 | 1 |
+| 214 | [Salah Eddine Medkour](https://github.com/salahmed-ctrlz) <sub>&#64;salahmed-ctrlz</sub> | **258** | 244 | 11 | 0 | 0 |
+| 215 | [Bennamane Mourad](https://github.com/xactprint) <sub>&#64;xactprint</sub> | **258** | 169 | 13 | 0 | 1 |
+| 216 | [Ariho Seth](https://github.com/Ariho-Seth) <sub>&#64;Ariho-Seth</sub> | **258** | 166 | 80 | 1 | 6 |
+| 217 | [Nazih Boudaakkar](https://github.com/Spounka) <sub>&#64;Spounka</sub> | **257** | 244 | 8 | 0 | 2 |
+| 218 | [Ahmed Belmehnouf](https://github.com/Untitled-Master) <sub>&#64;Untitled-Master</sub> | **257** | 181 | 34 | 1 | 8 |
 | 219 | [Zakaria LOURGHI](https://github.com/ZakLr) <sub>&#64;ZakLr</sub> | **256** | 242 | 0 | 0 | 0 |
 | 220 | [Khouchane Mahmoud](https://github.com/kh-mahmoud) <sub>&#64;kh-mahmoud</sub> | **251** | 244 | 0 | 0 | 0 |
 | 221 | [Younes Hebaiche](https://github.com/0xYurii) <sub>&#64;0xYurii</sub> | **251** | 239 | 3 | 0 | 1 |

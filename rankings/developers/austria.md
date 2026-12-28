@@ -367,30 +367,30 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/adokhugi"><img src="https://avatars.githubusercontent.com/u/49327712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adokhugi"><b>Claus Volko</b></a><br><sub>&#64;adokhugi</sub></td>
-<td align="right"><b>598</b></td>
-<td align="right">22</td>
-<td><sub>Vienna, Austria, Europe</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/enyo"><img src="https://avatars.githubusercontent.com/u/133277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enyo"><b>Mat Simon</b></a><br><sub>&#64;enyo</sub></td>
 <td align="right"><b>596</b></td>
 <td align="right">167</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
 <tr>
+<td align="right">51</td>
+<td><a href="https://github.com/adokhugi"><img src="https://avatars.githubusercontent.com/u/49327712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adokhugi"><b>Claus Volko</b></a><br><sub>&#64;adokhugi</sub></td>
+<td align="right"><b>595</b></td>
+<td align="right">22</td>
+<td><sub>Vienna, Austria, Europe</sub></td>
+</tr>
+<tr>
 <td align="right">52</td>
-<td><a href="https://github.com/triska"><img src="https://avatars.githubusercontent.com/u/7482140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/triska"><b>Markus Triska</b></a><br><sub>&#64;triska</sub></td>
-<td align="right"><b>593</b></td>
-<td align="right">17</td>
+<td><a href="https://github.com/rooootdev"><img src="https://avatars.githubusercontent.com/u/103732419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rooootdev"><b>roooot</b></a><br><sub>&#64;rooootdev</sub></td>
+<td align="right"><b>594</b></td>
+<td align="right">20</td>
 <td><sub>Vienna</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/rooootdev"><img src="https://avatars.githubusercontent.com/u/103732419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rooootdev"><b>roooot</b></a><br><sub>&#64;rooootdev</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">20</td>
+<td><a href="https://github.com/triska"><img src="https://avatars.githubusercontent.com/u/7482140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/triska"><b>Markus Triska</b></a><br><sub>&#64;triska</sub></td>
+<td align="right"><b>593</b></td>
+<td align="right">17</td>
 <td><sub>Vienna</sub></td>
 </tr>
 <tr>

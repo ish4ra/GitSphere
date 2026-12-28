@@ -107,21 +107,21 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/elct9620"><img src="https://avatars.githubusercontent.com/u/887984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elct9620"><b>蒼時弦也</b></a><br><sub>&#64;elct9620 · 392 followers</sub></td>
+<td align="right"><b>15,336</b></td>
+<td align="right">13,737</td>
+<td align="right">95</td>
+<td align="right">1,401</td>
+<td align="right">71</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/pulipulichen"><img src="https://avatars.githubusercontent.com/u/2345913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pulipulichen"><b>Pulipuli Chen</b></a><br><sub>&#64;pulipulichen · 148 followers</sub></td>
 <td align="right"><b>15,148</b></td>
 <td align="right">14,925</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">160</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/elct9620"><img src="https://avatars.githubusercontent.com/u/887984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elct9620"><b>蒼時弦也</b></a><br><sub>&#64;elct9620 · 392 followers</sub></td>
-<td align="right"><b>15,039</b></td>
-<td align="right">13,511</td>
-<td align="right">67</td>
-<td align="right">1,357</td>
-<td align="right">71</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pan93412"><b>Yi-Jyun Pan</b></a><br><sub>&#64;pan93412 · 711 followers</sub></td>
+<td><a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pan93412"><b>Yi-Jyun Pan</b></a><br><sub>&#64;pan93412 · 712 followers</sub></td>
 <td align="right"><b>10,038</b></td>
 <td align="right">4,761</td>
 <td align="right">2,967</td>
@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/yuaanlin"><img src="https://avatars.githubusercontent.com/u/21105863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuaanlin"><b>Yuanlin Lin</b></a><br><sub>&#64;yuaanlin · 812 followers</sub></td>
+<td><a href="https://github.com/yuaanlin"><img src="https://avatars.githubusercontent.com/u/21105863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuaanlin"><b>Yuanlin Lin</b></a><br><sub>&#64;yuaanlin · 813 followers</sub></td>
 <td align="right"><b>9,396</b></td>
 <td align="right">3,622</td>
 <td align="right">3,611</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Yukaii"><img src="https://avatars.githubusercontent.com/u/4230968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yukaii"><b>Yukai Huang</b></a><br><sub>&#64;Yukaii · 562 followers</sub></td>
+<td><a href="https://github.com/Yukaii"><img src="https://avatars.githubusercontent.com/u/4230968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yukaii"><b>Yukai Huang</b></a><br><sub>&#64;Yukaii · 563 followers</sub></td>
 <td align="right"><b>5,608</b></td>
 <td align="right">4,830</td>
 <td align="right">508</td>
@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/asika32764"><img src="https://avatars.githubusercontent.com/u/1639206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asika32764"><b>Simon Asika</b></a><br><sub>&#64;asika32764 · 159 followers</sub></td>
+<td><a href="https://github.com/asika32764"><img src="https://avatars.githubusercontent.com/u/1639206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asika32764"><b>Simon Asika</b></a><br><sub>&#64;asika32764 · 158 followers</sub></td>
 <td align="right"><b>3,429</b></td>
 <td align="right">2,881</td>
 <td align="right">32</td>
@@ -952,10 +952,10 @@
 | 116 | [Daniel Kao](https://github.com/plateaukao) <sub>&#64;plateaukao</sub> | **2,695** | 2,597 | 32 | 1 | 7 |
 | 117 | [Jonathan Knowles](https://github.com/jonathanknowles) <sub>&#64;jonathanknowles</sub> | **2,623** | 2,161 | 341 | 0 | 102 |
 | 118 | [Oberon Lai](https://github.com/oberonlai) <sub>&#64;oberonlai</sub> | **2,607** | 1,438 | 663 | 0 | 448 |
-| 119 | [Shih-Yuan Lee](https://github.com/fourdollars) <sub>&#64;fourdollars</sub> | **2,557** | 2,511 | 12 | 14 | 2 |
-| 120 | [Michael Wang](https://github.com/EastSun5566) <sub>&#64;EastSun5566</sub> | **2,535** | 1,670 | 588 | 30 | 222 |
-| 121 | [クエン酸](https://github.com/kuanyui) <sub>&#64;kuanyui</sub> | **2,525** | 2,505 | 4 | 0 | 3 |
-| 122 | [zbryikt](https://github.com/zbryikt) <sub>&#64;zbryikt</sub> | **2,511** | 2,470 | 11 | 0 | 1 |
+| 119 | [zbryikt](https://github.com/zbryikt) <sub>&#64;zbryikt</sub> | **2,570** | 2,529 | 11 | 0 | 1 |
+| 120 | [Shih-Yuan Lee](https://github.com/fourdollars) <sub>&#64;fourdollars</sub> | **2,557** | 2,511 | 12 | 14 | 2 |
+| 121 | [Michael Wang](https://github.com/EastSun5566) <sub>&#64;EastSun5566</sub> | **2,535** | 1,670 | 588 | 30 | 222 |
+| 122 | [クエン酸](https://github.com/kuanyui) <sub>&#64;kuanyui</sub> | **2,525** | 2,505 | 4 | 0 | 3 |
 | 123 | [Syue Siang Su](https://github.com/qazbnm456) <sub>&#64;qazbnm456</sub> | **2,486** | 2,463 | 5 | 1 | 8 |
 | 124 | [TonyQ Wang](https://github.com/tony1223) <sub>&#64;tony1223</sub> | **2,473** | 2,431 | 4 | 2 | 25 |
 | 125 | [JacobLinCool](https://github.com/JacobLinCool) <sub>&#64;JacobLinCool</sub> | **2,454** | 1,993 | 233 | 8 | 157 |
@@ -1889,7 +1889,7 @@
 | 🥇 | [Derek Su](https://github.com/derekbit) <sub>&#64;derekbit</sub> | **3,012** | #53 |
 | 🥈 | [Tsou, Dong-You](https://github.com/dytsou) <sub>&#64;dytsou</sub> | **2,216** | #27 |
 | 🥉 | [Bryant](https://github.com/Chisanan232) <sub>&#64;Chisanan232</sub> | **2,022** | #2 |
-| 4 | [蒼時弦也](https://github.com/elct9620) <sub>&#64;elct9620</sub> | **1,357** | #11 |
+| 4 | [蒼時弦也](https://github.com/elct9620) <sub>&#64;elct9620</sub> | **1,401** | #10 |
 | 5 | [freeze](https://github.com/Vicente-Cheng) <sub>&#64;Vicente-Cheng</sub> | **1,238** | #129 |
 | 6 | [Kudo Chien](https://github.com/Kudo) <sub>&#64;Kudo</sub> | **1,195** | #134 |
 | 7 | [Kevin Su](https://github.com/pingsutw) <sub>&#64;pingsutw</sub> | **1,000** | #159 |

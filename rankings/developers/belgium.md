@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/maleadt"><img src="https://avatars.githubusercontent.com/u/383068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maleadt"><b>Tim Besard</b></a><br><sub>&#64;maleadt</sub></td>
 <td align="right"><b>700</b></td>
-<td align="right">277</td>
+<td align="right">280</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
@@ -950,10 +950,10 @@
 | 308 | [David Delabassée](https://github.com/delabassee) <sub>&#64;delabassee</sub> | **139** | 97 | <sub>Tournai Belgium</sub> |
 | 309 | [Mike Kestemont](https://github.com/mikekestemont) <sub>&#64;mikekestemont</sub> | **139** | 95 | <sub>Brussels, Belgium</sub> |
 | 310 | [Pablo Huijse](https://github.com/phuijse) <sub>&#64;phuijse</sub> | **139** | 40 | <sub>Belgium</sub> |
-| 311 | [Simone Chiaretta](https://github.com/simonech) <sub>&#64;simonech</sub> | **139** | 17 | <sub>Bruxelles, Belgium</sub> |
-| 312 | [Mattias Buelens](https://github.com/MattiasBuelens) <sub>&#64;MattiasBuelens</sub> | **138** | 135 | <sub>Belgium</sub> |
-| 313 | [bartbutenaers](https://github.com/bartbutenaers) <sub>&#64;bartbutenaers</sub> | **138** | 124 | <sub>Belgium</sub> |
-| 314 | [setyamickala](https://github.com/setyamickala) <sub>&#64;setyamickala</sub> | **138** | 34 | <sub>Belgia</sub> |
+| 311 | [setyamickala](https://github.com/setyamickala) <sub>&#64;setyamickala</sub> | **139** | 34 | <sub>Belgia</sub> |
+| 312 | [Simone Chiaretta](https://github.com/simonech) <sub>&#64;simonech</sub> | **139** | 17 | <sub>Bruxelles, Belgium</sub> |
+| 313 | [Mattias Buelens](https://github.com/MattiasBuelens) <sub>&#64;MattiasBuelens</sub> | **138** | 135 | <sub>Belgium</sub> |
+| 314 | [bartbutenaers](https://github.com/bartbutenaers) <sub>&#64;bartbutenaers</sub> | **138** | 124 | <sub>Belgium</sub> |
 | 315 | [Devoxx4Kids](https://github.com/devoxx4kids) <sub>&#64;devoxx4kids</sub> | **138** | 2 | <sub>Belgium</sub> |
 | 316 | [Linux Fish](https://github.com/m0h4x) <sub>&#64;m0h4x</sub> | **137** | 79 | <sub>Belgium</sub> |
 | 317 | [Ridan Vandenbergh](https://github.com/zeroeightysix) <sub>&#64;zeroeightysix</sub> | **137** | 55 | <sub>Holsbeek, Belgium</sub> |

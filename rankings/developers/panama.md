@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/Rolilink"><img src="https://avatars.githubusercontent.com/u/1035546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rolilink"><b>Rolando Perez</b></a><br><sub>&#64;Rolilink</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">56</td>
+<td align="right">59</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
@@ -1117,13 +1117,13 @@
 | 475 | [Dioris Moreno](https://github.com/dioris-moreno) <sub>&#64;dioris-moreno</sub> | **3** | 10 | <sub>Panama</sub> |
 | 476 | [Alexis Rivas](https://github.com/jrivasromi) <sub>&#64;jrivasromi</sub> | **3** | 10 | <sub>Panama City, Panama</sub> |
 | 477 | [A.C](https://github.com/Kronekuto507) <sub>&#64;Kronekuto507</sub> | **3** | 10 | <sub>Panama</sub> |
-| 478 | [David Gómez](https://github.com/DavidGomez3) <sub>&#64;DavidGomez3</sub> | **3** | 9 | <sub>City of Panama</sub> |
-| 479 | [Jose Gutiérrez](https://github.com/ElTitox) <sub>&#64;ElTitox</sub> | **3** | 9 | <sub>Panama City, Panama</sub> |
-| 480 | [Jose Gregorio Leon](https://github.com/Gonko040) <sub>&#64;Gonko040</sub> | **3** | 9 | <sub>Panama</sub> |
-| 481 | [kieviceb](https://github.com/kieviceb) <sub>&#64;kieviceb</sub> | **3** | 9 | <sub>Panama</sub> |
-| 482 | [Mike Hanono](https://github.com/mike-hanono) <sub>&#64;mike-hanono</sub> | **3** | 9 | <sub>Panama</sub> |
-| 483 | [Roddy P](https://github.com/rpcarnell) <sub>&#64;rpcarnell</sub> | **3** | 9 | <sub>Panama</sub> |
-| 484 | [Alessandro Javier Olivares Velarde](https://github.com/x-aolivares) <sub>&#64;x-aolivares</sub> | **3** | 9 | <sub>Panama</sub> |
+| 478 | [Alessandro Javier Olivares Velarde](https://github.com/x-aolivares) <sub>&#64;x-aolivares</sub> | **3** | 10 | <sub>Panama</sub> |
+| 479 | [David Gómez](https://github.com/DavidGomez3) <sub>&#64;DavidGomez3</sub> | **3** | 9 | <sub>City of Panama</sub> |
+| 480 | [Jose Gutiérrez](https://github.com/ElTitox) <sub>&#64;ElTitox</sub> | **3** | 9 | <sub>Panama City, Panama</sub> |
+| 481 | [Jose Gregorio Leon](https://github.com/Gonko040) <sub>&#64;Gonko040</sub> | **3** | 9 | <sub>Panama</sub> |
+| 482 | [kieviceb](https://github.com/kieviceb) <sub>&#64;kieviceb</sub> | **3** | 9 | <sub>Panama</sub> |
+| 483 | [Mike Hanono](https://github.com/mike-hanono) <sub>&#64;mike-hanono</sub> | **3** | 9 | <sub>Panama</sub> |
+| 484 | [Roddy P](https://github.com/rpcarnell) <sub>&#64;rpcarnell</sub> | **3** | 9 | <sub>Panama</sub> |
 | 485 | [Anell](https://github.com/AnellSkill) <sub>&#64;AnellSkill</sub> | **3** | 8 | <sub>Panama</sub> |
 | 486 | [Diogenes Ardines](https://github.com/cheposki) <sub>&#64;cheposki</sub> | **3** | 8 | <sub>panama</sub> |
 | 487 | [DannBlake](https://github.com/DannBlake) <sub>&#64;DannBlake</sub> | **3** | 8 | <sub>Panama</sub> |

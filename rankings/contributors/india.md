@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/niks-nikhil-anand"><img src="https://avatars.githubusercontent.com/u/137920494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niks-nikhil-anand"><b>Nikhil Anand</b></a><br><sub>&#64;niks-nikhil-anand · 562 followers</sub></td>
+<td><a href="https://github.com/niks-nikhil-anand"><img src="https://avatars.githubusercontent.com/u/137920494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niks-nikhil-anand"><b>Nikhil Anand</b></a><br><sub>&#64;niks-nikhil-anand · 563 followers</sub></td>
 <td align="right"><b>7,390</b></td>
 <td align="right">7,331</td>
 <td align="right">11</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/UtsavBalar1231"><img src="https://avatars.githubusercontent.com/u/32286881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UtsavBalar1231"><b>Utsav Balar</b></a><br><sub>&#64;UtsavBalar1231 · 182 followers</sub></td>
+<td><a href="https://github.com/UtsavBalar1231"><img src="https://avatars.githubusercontent.com/u/32286881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UtsavBalar1231"><b>Utsav Balar</b></a><br><sub>&#64;UtsavBalar1231 · 180 followers</sub></td>
 <td align="right"><b>3,015</b></td>
 <td align="right">2,828</td>
 <td align="right">102</td>

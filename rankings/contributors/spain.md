@@ -1018,10 +1018,10 @@
 | 182 | [Antonio](https://github.com/Desvelao) <sub>&#64;Desvelao</sub> | **1,665** | 671 | 302 | 541 | 101 |
 | 183 | [Andre Miras](https://github.com/AndreMiras) <sub>&#64;AndreMiras</sub> | **1,654** | 1,317 | 144 | 175 | 10 |
 | 184 | [Marcos Castro](https://github.com/marcoscv-work) <sub>&#64;marcoscv-work</sub> | **1,650** | 1,472 | 133 | 15 | 0 |
-| 185 | [Mario Macias](https://github.com/mariomac) <sub>&#64;mariomac</sub> | **1,646** | 446 | 251 | 913 | 28 |
-| 186 | [Iskander Sierra](https://github.com/iskandersierra) <sub>&#64;iskandersierra</sub> | **1,640** | 1,306 | 153 | 6 | 151 |
-| 187 | [Sergio Gasquez Arcos](https://github.com/SergioGasquez) <sub>&#64;SergioGasquez</sub> | **1,637** | 842 | 443 | 233 | 109 |
-| 188 | [Horacio Herrera](https://github.com/horacioh) <sub>&#64;horacioh</sub> | **1,636** | 1,004 | 508 | 11 | 91 |
+| 185 | [Horacio Herrera](https://github.com/horacioh) <sub>&#64;horacioh</sub> | **1,649** | 1,001 | 525 | 10 | 91 |
+| 186 | [Mario Macias](https://github.com/mariomac) <sub>&#64;mariomac</sub> | **1,646** | 446 | 251 | 913 | 28 |
+| 187 | [Iskander Sierra](https://github.com/iskandersierra) <sub>&#64;iskandersierra</sub> | **1,640** | 1,306 | 153 | 6 | 151 |
+| 188 | [Sergio Gasquez Arcos](https://github.com/SergioGasquez) <sub>&#64;SergioGasquez</sub> | **1,637** | 842 | 443 | 233 | 109 |
 | 189 | [Joaquín Sánchez](https://github.com/userquin) <sub>&#64;userquin</sub> | **1,635** | 881 | 415 | 262 | 56 |
 | 190 | [Pedro La Rosa](https://github.com/PedroLaRosa) <sub>&#64;PedroLaRosa</sub> | **1,619** | 1,471 | 121 | 4 | 6 |
 | 191 | [Francisco A. Lozano](https://github.com/flozano) <sub>&#64;flozano</sub> | **1,614** | 959 | 558 | 1 | 71 |
@@ -1182,15 +1182,15 @@
 | 338 | [Maksym Bilan](https://github.com/maximbilan) <sub>&#64;maximbilan</sub> | **851** | 464 | 351 | 8 | 1 |
 | 339 | [Michael Nedokushev](https://github.com/grouzen) <sub>&#64;grouzen</sub> | **850** | 419 | 355 | 60 | 8 |
 | 340 | [Gabriel Prates](https://github.com/gabsprates) <sub>&#64;gabsprates</sub> | **848** | 610 | 103 | 130 | 0 |
-| 341 | [José Carlos Chávez](https://github.com/jcchavezs) <sub>&#64;jcchavezs</sub> | **847** | 361 | 296 | 50 | 41 |
-| 342 | [Miguel Ángel Luque Fernández](https://github.com/migariane) <sub>&#64;migariane</sub> | **844** | 792 | 4 | 1 | 0 |
-| 343 | [Sergio Sánchez](https://github.com/sergio11) <sub>&#64;sergio11</sub> | **843** | 833 | 0 | 0 | 0 |
-| 344 | [Carles Tubio](https://github.com/ctubio) <sub>&#64;ctubio</sub> | **841** | 839 | 0 | 0 | 0 |
-| 345 | [Steven de Salas](https://github.com/sdesalas) <sub>&#64;sdesalas</sub> | **840** | 561 | 115 | 104 | 44 |
-| 346 | [David Berenstein](https://github.com/davidberenstein1957) <sub>&#64;davidberenstein1957</sub> | **832** | 357 | 253 | 131 | 83 |
-| 347 | [Gabriel Galán Pelayo](https://github.com/ggalancs) <sub>&#64;ggalancs</sub> | **831** | 787 | 16 | 0 | 0 |
-| 348 | [Adrian Tineo](https://github.com/atineoSE) <sub>&#64;atineoSE</sub> | **829** | 805 | 4 | 0 | 2 |
-| 349 | [Ferran Basora](https://github.com/fcsonline) <sub>&#64;fcsonline</sub> | **826** | 650 | 109 | 42 | 10 |
+| 341 | [Miguel Ángel Luque Fernández](https://github.com/migariane) <sub>&#64;migariane</sub> | **844** | 792 | 4 | 1 | 0 |
+| 342 | [Sergio Sánchez](https://github.com/sergio11) <sub>&#64;sergio11</sub> | **843** | 833 | 0 | 0 | 0 |
+| 343 | [Carles Tubio](https://github.com/ctubio) <sub>&#64;ctubio</sub> | **841** | 839 | 0 | 0 | 0 |
+| 344 | [Steven de Salas](https://github.com/sdesalas) <sub>&#64;sdesalas</sub> | **840** | 561 | 115 | 104 | 44 |
+| 345 | [David Berenstein](https://github.com/davidberenstein1957) <sub>&#64;davidberenstein1957</sub> | **832** | 357 | 253 | 131 | 83 |
+| 346 | [Gabriel Galán Pelayo](https://github.com/ggalancs) <sub>&#64;ggalancs</sub> | **831** | 787 | 16 | 0 | 0 |
+| 347 | [Adrian Tineo](https://github.com/atineoSE) <sub>&#64;atineoSE</sub> | **829** | 805 | 4 | 0 | 2 |
+| 348 | [Ferran Basora](https://github.com/fcsonline) <sub>&#64;fcsonline</sub> | **826** | 650 | 109 | 42 | 10 |
+| 349 | [José Carlos Chávez](https://github.com/jcchavezs) <sub>&#64;jcchavezs</sub> | **824** | 351 | 289 | 45 | 40 |
 | 350 | [Carlos Granados](https://github.com/carlos-granados) <sub>&#64;carlos-granados</sub> | **822** | 475 | 196 | 126 | 16 |
 | 351 | [Jacobo de Vera](https://github.com/jdevera) <sub>&#64;jdevera</sub> | **820** | 652 | 33 | 0 | 109 |
 | 352 | [Guido García](https://github.com/palmerabollo) <sub>&#64;palmerabollo</sub> | **819** | 813 | 1 | 3 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,331 of 2,499 discovered developers (1,168 awaiting measurement).
+- **Measured:** 1,331 of 2,500 discovered developers (1,169 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 125 in round 1.

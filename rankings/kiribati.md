@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 39</sub></a> | <a href="./contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟢 16</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 41</sub></a> | <a href="./contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟡 16</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -661,63 +661,63 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/rakobubauro-beep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakobubauro-beep/KT-LAM-SERVICES-KIRITIMATI-"><b>rakobubauro-beep/KT-LAM-SERVICES-KIRITIMATI-</b></a><br><sub>Te tabo n bobwai ibukiia kaain Kiribati</sub></td>
+<td><img src="https://github.com/pinguiweb5-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pinguiweb5-code/tratodemasa"><b>pinguiweb5-code/tratodemasa</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/riteta-rimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riteta-rimon/poolkj"><b>riteta-rimon/poolkj</b></a></td>
+<td><img src="https://github.com/rakobubauro-beep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakobubauro-beep/KT-LAM-SERVICES-KIRITIMATI-"><b>rakobubauro-beep/KT-LAM-SERVICES-KIRITIMATI-</b></a><br><sub>Te tabo n bobwai ibukiia kaain Kiribati</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/s11189926.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s11189926/Tekiaa_s11189926"><b>s11189926/Tekiaa&#95;s11189926</b></a></td>
+<td><img src="https://github.com/riteta-rimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riteta-rimon/poolkj"><b>riteta-rimon/poolkj</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/arduino-esp"><b>Sahur-PTU/arduino-esp</b></a><br><sub>тут будут публиковаться небольше DIY проекты на arduino и esp контроллерах</sub></td>
+<td><img src="https://github.com/s11189926.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s11189926/Tekiaa_s11189926"><b>s11189926/Tekiaa&#95;s11189926</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/arduino-esp"><b>Sahur-PTU/arduino-esp</b></a><br><sub>тут будут публиковаться небольше DIY проекты на arduino и esp контроллерах</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-analytics"><b>Sahur-PTU/sahur-analytics</b></a><br><sub>Sahur Analytics - программа отображающая актуальное время, пинг, инфо о диске и курсы валют. есть в консольном и оконно…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-chat"><b>Sahur-PTU/sahur-chat</b></a><br><sub>Консольный мессенджер, который позволяет вам: общаться, настраивать, и контролировать его как угодно. подключайте его к…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-system-1"><b>Sahur-PTU/sahur-system-1</b></a><br><sub>Автозапуск процессов с приколдесным меню, CLI управлением и записью сессий. Актуальные функции: открытие папок/файлов,…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-timer"><b>Sahur-PTU/sahur-timer</b></a><br><sub>Простой таймер считающий дни, часы, минуты и секунды. Управление CLI / Запись данных в json делается</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-ToDo"><b>Sahur-PTU/sahur-ToDo</b></a></td>
+<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-timer"><b>Sahur-PTU/sahur-timer</b></a><br><sub>Простой таймер считающий дни, часы, минуты и секунды. Управление CLI / Запись данных в json делается</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | HTML | 26 | ████████ | 12 | #3 <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-biodata">bekarakaranabutae-oss/kevin-taake-bioda…</a> |
-| No language detected | 22 | ██████▊ | 1 | #8 <a href="https://github.com/bekarakaranabutae-oss/BAAUA-RINIKARAWA-">bekarakaranabutae-oss/BAAUA-RINIKARAWA-</a> |
-| Python | 11 | ███▍ | 0 | #27 <a href="https://github.com/Lambdius/mof-bandgap">Lambdius/mof-bandgap</a> |
+| No language detected | 23 | ███████▏ | 1 | #8 <a href="https://github.com/bekarakaranabutae-oss/BAAUA-RINIKARAWA-">bekarakaranabutae-oss/BAAUA-RINIKARAWA-</a> |
+| Python | 10 | ███▏ | 0 | #27 <a href="https://github.com/Lambdius/mof-bandgap">Lambdius/mof-bandgap</a> |
 | C | 9 | ██▊ | 4 | #19 <a href="https://github.com/Minecraft-COMiC/COMiC">Minecraft-COMiC/COMiC</a> |
 | JavaScript | 9 | ██▊ | 1 | #9 <a href="https://github.com/bekarakaranabutae-oss/KEVIN-ADMIN-PANEL-KEY">bekarakaranabutae-oss/KEVIN-ADMIN-PANEL…</a> |
 | TypeScript | 8 | ██▌ | 1 | #11 <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-ai">bekarakaranabutae-oss/kevin-taake-ai</a> |
@@ -754,7 +754,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 131 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 132 attributed candidates are tracked.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

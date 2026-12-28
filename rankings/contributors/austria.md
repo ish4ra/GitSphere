@@ -377,21 +377,21 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/pbek"><img src="https://avatars.githubusercontent.com/u/1798101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pbek"><b>Patrizio Bekerle</b></a><br><sub>&#64;pbek · 354 followers</sub></td>
+<td align="right"><b>5,658</b></td>
+<td align="right">5,258</td>
+<td align="right">57</td>
+<td align="right">129</td>
+<td align="right">198</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/mkurz"><img src="https://avatars.githubusercontent.com/u/644927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkurz"><b>Matthias Kurz</b></a><br><sub>&#64;mkurz · 216 followers</sub></td>
 <td align="right"><b>5,586</b></td>
 <td align="right">3,791</td>
 <td align="right">1,476</td>
 <td align="right">139</td>
 <td align="right">75</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/pbek"><img src="https://avatars.githubusercontent.com/u/1798101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pbek"><b>Patrizio Bekerle</b></a><br><sub>&#64;pbek · 354 followers</sub></td>
-<td align="right"><b>5,555</b></td>
-<td align="right">5,160</td>
-<td align="right">53</td>
-<td align="right">129</td>
-<td align="right">198</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -611,15 +611,6 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrousavy"><b>Marc Rousavy</b></a><br><sub>&#64;mrousavy · 5,336 followers</sub></td>
-<td align="right"><b>3,364</b></td>
-<td align="right">1,636</td>
-<td align="right">1,370</td>
-<td align="right">192</td>
-<td align="right">149</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/BierDav"><img src="https://avatars.githubusercontent.com/u/46626041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BierDav"><b>David Emanuel Bieregger</b></a><br><sub>&#64;BierDav · 13 followers</sub></td>
 <td align="right"><b>3,333</b></td>
 <td align="right">2,130</td>
@@ -628,7 +619,7 @@
 <td align="right">164</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/wachterjohannes"><img src="https://avatars.githubusercontent.com/u/1464615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wachterjohannes"><b>Johannes Wachter</b></a><br><sub>&#64;wachterjohannes · 77 followers</sub></td>
 <td align="right"><b>3,330</b></td>
 <td align="right">2,020</td>
@@ -637,13 +628,22 @@
 <td align="right">103</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/bernhardmgruber"><img src="https://avatars.githubusercontent.com/u/1224051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernhardmgruber"><b>Bernhard Manfred Gruber</b></a><br><sub>&#64;bernhardmgruber · 154 followers</sub></td>
 <td align="right"><b>3,305</b></td>
 <td align="right">1,190</td>
 <td align="right">616</td>
 <td align="right">1,265</td>
 <td align="right">232</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrousavy"><b>Marc Rousavy</b></a><br><sub>&#64;mrousavy · 5,336 followers</sub></td>
+<td align="right"><b>3,303</b></td>
+<td align="right">1,582</td>
+<td align="right">1,363</td>
+<td align="right">193</td>
+<td align="right">148</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -1107,7 +1107,7 @@
 | 263 | [Moritz Tanner](https://github.com/WanzenBug) <sub>&#64;WanzenBug</sub> | **957** | 621 | 164 | 149 | 15 |
 | 264 | [Markus Reiter](https://github.com/reitermarkus) <sub>&#64;reitermarkus</sub> | **946** | 520 | 153 | 237 | 14 |
 | 265 | [Alexander](https://github.com/alwx) <sub>&#64;alwx</sub> | **941** | 352 | 195 | 329 | 59 |
-| 266 | [Juliano Petronetto](https://github.com/petronetto) <sub>&#64;petronetto</sub> | **936** | 932 | 1 | 0 | 0 |
+| 266 | [Juliano Petronetto](https://github.com/petronetto) <sub>&#64;petronetto</sub> | **931** | 927 | 1 | 0 | 0 |
 | 267 | [Aaron Helton](https://github.com/aaronhelton) <sub>&#64;aaronhelton</sub> | **930** | 613 | 240 | 5 | 71 |
 | 268 | [Danilian Akhmedzianov](https://github.com/pokatomnik) <sub>&#64;pokatomnik</sub> | **930** | 562 | 199 | 1 | 141 |
 | 269 | [Mateus Strappazzon](https://github.com/m-stpz) <sub>&#64;m-stpz</sub> | **924** | 917 | 0 | 0 | 0 |
@@ -1134,9 +1134,9 @@
 | 290 | [Philipp Spiess](https://github.com/philipp-spiess) <sub>&#64;philipp-spiess</sub> | **859** | 820 | 15 | 5 | 2 |
 | 291 | [Simon Fischer](https://github.com/SimonFischer04) <sub>&#64;SimonFischer04</sub> | **859** | 414 | 254 | 45 | 121 |
 | 292 | [Florian Freitag](https://github.com/flofriday) <sub>&#64;flofriday</sub> | **855** | 531 | 160 | 78 | 74 |
-| 293 | [Andrii Soldatenko](https://github.com/andriisoldatenko) <sub>&#64;andriisoldatenko</sub> | **843** | 176 | 134 | 515 | 14 |
-| 294 | [Stephan Bösch-Plepelits](https://github.com/plepe) <sub>&#64;plepe</sub> | **841** | 826 | 2 | 0 | 2 |
-| 295 | [r-cemper](https://github.com/r-cemper) <sub>&#64;r-cemper</sub> | **841** | 756 | 2 | 0 | 68 |
+| 293 | [Stephan Bösch-Plepelits](https://github.com/plepe) <sub>&#64;plepe</sub> | **841** | 826 | 2 | 0 | 2 |
+| 294 | [r-cemper](https://github.com/r-cemper) <sub>&#64;r-cemper</sub> | **841** | 756 | 2 | 0 | 68 |
+| 295 | [Andrii Soldatenko](https://github.com/andriisoldatenko) <sub>&#64;andriisoldatenko</sub> | **839** | 175 | 134 | 512 | 14 |
 | 296 | [Alexander Selzer](https://github.com/arselzer) <sub>&#64;arselzer</sub> | **835** | 824 | 0 | 0 | 1 |
 | 297 | [Stefan Marr](https://github.com/smarr) <sub>&#64;smarr</sub> | **834** | 658 | 145 | 10 | 15 |
 | 298 | [Alex Richards](https://github.com/ElectrodeYT) <sub>&#64;ElectrodeYT</sub> | **829** | 802 | 11 | 9 | 1 |
@@ -1894,7 +1894,7 @@
 | 6 | [Andrei](https://github.com/andreiborza) <sub>&#64;andreiborza</sub> | **1,386** | #82 |
 | 7 | [Lukas Stracke](https://github.com/Lms24) <sub>&#64;Lms24</sub> | **1,350** | #88 |
 | 8 | [Edouard Maleix](https://github.com/getlarge) <sub>&#64;getlarge</sub> | **1,324** | #46 |
-| 9 | [Bernhard Manfred Gruber](https://github.com/bernhardmgruber) <sub>&#64;bernhardmgruber</sub> | **1,265** | #69 |
+| 9 | [Bernhard Manfred Gruber](https://github.com/bernhardmgruber) <sub>&#64;bernhardmgruber</sub> | **1,265** | #68 |
 | 10 | [Dominik Dorfmeister 🔮](https://github.com/TkDodo) <sub>&#64;TkDodo</sub> | **1,178** | #75 |
 
 </details>

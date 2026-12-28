@@ -102,21 +102,21 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/icebob"><img src="https://avatars.githubusercontent.com/u/306521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icebob"><b>Icebob</b></a><br><sub>&#64;icebob</sub></td>
-<td align="right"><b>827</b></td>
+<td align="right"><b>826</b></td>
 <td align="right">143</td>
 <td><sub>Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Csaba79-coder"><img src="https://avatars.githubusercontent.com/u/77699103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Csaba79-coder"><b>Csaba Vadász MSc</b></a><br><sub>&#64;Csaba79-coder</sub></td>
-<td align="right"><b>780</b></td>
+<td align="right"><b>778</b></td>
 <td align="right">437</td>
 <td><sub>Budakalasz, Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/kisvegabor"><img src="https://avatars.githubusercontent.com/u/7599318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kisvegabor"><b>Gabor Kiss-Vamosi</b></a><br><sub>&#64;kisvegabor</sub></td>
-<td align="right"><b>734</b></td>
+<td align="right"><b>735</b></td>
 <td align="right">23</td>
 <td><sub>Hungary, Budapest</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Kapitany777"><img src="https://avatars.githubusercontent.com/u/18589932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kapitany777"><b>Viktor Török</b></a><br><sub>&#64;Kapitany777</sub></td>
-<td align="right"><b>646</b></td>
+<td align="right"><b>644</b></td>
 <td align="right">82</td>
 <td><sub>Hungary</sub></td>
 </tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/Aayush9029"><img src="https://avatars.githubusercontent.com/u/43297314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aayush9029"><b>Aayush</b></a><br><sub>&#64;Aayush9029</sub></td>
 <td align="right"><b>265</b></td>
-<td align="right">121</td>
+<td align="right">119</td>
 <td><sub>SF / NY / TO</sub></td>
 </tr>
 <tr>

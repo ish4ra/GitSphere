@@ -1144,12 +1144,12 @@
 | 300 | [Carlos Sanchez](https://github.com/Forze9dark) <sub>&#64;Forze9dark</sub> | **128** | 64 | 11 | 0 | 50 |
 | 301 | [Alexander Montilla Rivera](https://github.com/alexandermontillarivera) <sub>&#64;alexandermontillarivera</sub> | **127** | 86 | 30 | 0 | 1 |
 | 302 | [Daniel Valdes](https://github.com/SrSoarDev) <sub>&#64;SrSoarDev</sub> | **127** | 18 | 15 | 2 | 88 |
-| 303 | [Isaias Baez](https://github.com/RaptorX) <sub>&#64;RaptorX</sub> | **126** | 112 | 2 | 0 | 10 |
-| 304 | [Adán Estévez](https://github.com/rafacovez) <sub>&#64;rafacovez</sub> | **126** | 80 | 11 | 0 | 32 |
-| 305 | [Jorge Gabriel Cabrera](https://github.com/llilli123) <sub>&#64;llilli123</sub> | **126** | 72 | 40 | 0 | 0 |
-| 306 | [Bladimir Antonio Ventura Paniagua](https://github.com/Bladimir0607) <sub>&#64;Bladimir0607</sub> | **125** | 107 | 7 | 0 | 0 |
-| 307 | [Eury Sosa Garcia](https://github.com/watercubz) <sub>&#64;watercubz</sub> | **125** | 101 | 13 | 1 | 1 |
-| 308 | [Alvaro Acevedo](https://github.com/varocode) <sub>&#64;varocode</sub> | **125** | 91 | 1 | 0 | 1 |
+| 303 | [Adán Estévez](https://github.com/rafacovez) <sub>&#64;rafacovez</sub> | **126** | 80 | 11 | 0 | 32 |
+| 304 | [Jorge Gabriel Cabrera](https://github.com/llilli123) <sub>&#64;llilli123</sub> | **126** | 72 | 40 | 0 | 0 |
+| 305 | [Bladimir Antonio Ventura Paniagua](https://github.com/Bladimir0607) <sub>&#64;Bladimir0607</sub> | **125** | 107 | 7 | 0 | 0 |
+| 306 | [Eury Sosa Garcia](https://github.com/watercubz) <sub>&#64;watercubz</sub> | **125** | 101 | 13 | 1 | 1 |
+| 307 | [Alvaro Acevedo](https://github.com/varocode) <sub>&#64;varocode</sub> | **125** | 91 | 1 | 0 | 1 |
+| 308 | [Isaias Baez](https://github.com/RaptorX) <sub>&#64;RaptorX</sub> | **124** | 111 | 2 | 0 | 9 |
 | 309 | [Carlos José Aracena Sosa](https://github.com/aracenasosa) <sub>&#64;aracenasosa</sub> | **123** | 119 | 0 | 0 | 0 |
 | 310 | [Felix Veras](https://github.com/FelixAVeras) <sub>&#64;FelixAVeras</sub> | **123** | 113 | 0 | 0 | 0 |
 | 311 | [Edisson Mata](https://github.com/edmataDotDev) <sub>&#64;edmataDotDev</sub> | **123** | 108 | 4 | 0 | 1 |

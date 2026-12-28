@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Mardo-k12"><img src="https://avatars.githubusercontent.com/u/193703333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mardo-k12"><b>Mardo</b></a><br><sub>&#64;Mardo-k12</sub></td>
-<td align="right"><b>697</b></td>
+<td align="right"><b>695</b></td>
 <td align="right">10</td>
 <td><sub>kinshasa</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Destin-Lupaya"><img src="https://avatars.githubusercontent.com/u/84081391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Destin-Lupaya"><b>Destin Kabote Lupaya</b></a><br><sub>&#64;Destin-Lupaya</sub></td>
-<td align="right"><b>79</b></td>
+<td align="right"><b>78</b></td>
 <td align="right">29</td>
 <td><sub>Goma, North Kivu</sub></td>
 </tr>
@@ -827,16 +827,16 @@
 | 193 | [Jamel kahusi](https://github.com/jamelnfinic) <sub>&#64;jamelnfinic</sub> | **16** | 18 | <sub>Goma/DRC</sub> |
 | 194 | [Yannick Boteti Makwenge](https://github.com/Yannick-M243) <sub>&#64;Yannick-M243</sub> | **16** | 13 | <sub>Lubumbashi</sub> |
 | 195 | [Gloriane Kingolo](https://github.com/gloriane98) <sub>&#64;gloriane98</sub> | **16** | 9 | <sub>Kinshasa</sub> |
-| 196 | [Brandon](https://github.com/BrandonPatauli) <sub>&#64;BrandonPatauli</sub> | **16** | 7 | <sub>Kinshasa</sub> |
-| 197 | [Peniel SHAKO](https://github.com/Peniel-Shakers) <sub>&#64;Peniel-Shakers</sub> | **16** | 1 | <sub>Kinshasa</sub> |
-| 198 | [Osee Oscar Mukaya](https://github.com/mukaya) <sub>&#64;mukaya</sub> | **15** | 58 | <sub>Kinshasa - DRC</sub> |
-| 199 | [Christian Mwamba](https://github.com/natdiv9) <sub>&#64;natdiv9</sub> | **15** | 47 | <sub>Lubumbashi</sub> |
-| 200 | [Peter Ndengo](https://github.com/Frdrcpeter007) <sub>&#64;Frdrcpeter007</sub> | **15** | 40 | <sub>Kinshasa</sub> |
-| 201 | [Jonathan Monkila](https://github.com/JoeM1990) <sub>&#64;JoeM1990</sub> | **15** | 36 | <sub>kinshasa,RDC</sub> |
-| 202 | [&#95;tegrakmd](https://github.com/tegrakmd) <sub>&#64;tegrakmd</sub> | **15** | 35 | <sub>DRC 🇨🇩</sub> |
-| 203 | [Sombre Mael](https://github.com/Sombre-mael) <sub>&#64;Sombre-mael</sub> | **15** | 20 | <sub>Lubumbashi, RDC</sub> |
-| 204 | [Rebecca Tshikadile](https://github.com/beckyo6) <sub>&#64;beckyo6</sub> | **15** | 10 | <sub>DRC</sub> |
-| 205 | [Bienv VASIMA](https://github.com/bienv-007) <sub>&#64;bienv-007</sub> | **15** | 8 | <sub>Butembo, DRC</sub> |
+| 196 | [Peniel SHAKO](https://github.com/Peniel-Shakers) <sub>&#64;Peniel-Shakers</sub> | **16** | 1 | <sub>Kinshasa</sub> |
+| 197 | [Osee Oscar Mukaya](https://github.com/mukaya) <sub>&#64;mukaya</sub> | **15** | 58 | <sub>Kinshasa - DRC</sub> |
+| 198 | [Christian Mwamba](https://github.com/natdiv9) <sub>&#64;natdiv9</sub> | **15** | 47 | <sub>Lubumbashi</sub> |
+| 199 | [Peter Ndengo](https://github.com/Frdrcpeter007) <sub>&#64;Frdrcpeter007</sub> | **15** | 40 | <sub>Kinshasa</sub> |
+| 200 | [Jonathan Monkila](https://github.com/JoeM1990) <sub>&#64;JoeM1990</sub> | **15** | 36 | <sub>kinshasa,RDC</sub> |
+| 201 | [&#95;tegrakmd](https://github.com/tegrakmd) <sub>&#64;tegrakmd</sub> | **15** | 35 | <sub>DRC 🇨🇩</sub> |
+| 202 | [Sombre Mael](https://github.com/Sombre-mael) <sub>&#64;Sombre-mael</sub> | **15** | 20 | <sub>Lubumbashi, RDC</sub> |
+| 203 | [Rebecca Tshikadile](https://github.com/beckyo6) <sub>&#64;beckyo6</sub> | **15** | 10 | <sub>DRC</sub> |
+| 204 | [Bienv VASIMA](https://github.com/bienv-007) <sub>&#64;bienv-007</sub> | **15** | 8 | <sub>Butembo, DRC</sub> |
+| 205 | [Brandon](https://github.com/BrandonPatauli) <sub>&#64;BrandonPatauli</sub> | **15** | 7 | <sub>Kinshasa</sub> |
 | 206 | [Ben Kanku Barthélemy](https://github.com/VirgoCoachman) <sub>&#64;VirgoCoachman</sub> | **14** | 68 | <sub>Lubumbashi, Haut-Katanga, DRC</sub> |
 | 207 | [docre](https://github.com/docre170) <sub>&#64;docre170</sub> | **14** | 39 | <sub>kinshasa/RDC</sub> |
 | 208 | [Exousia KASEKA](https://github.com/duc243) <sub>&#64;duc243</sub> | **14** | 39 | <sub>Kinshasa - DRC</sub> |

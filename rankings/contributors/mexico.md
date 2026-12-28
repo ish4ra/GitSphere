@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DouweM"><b>Douwe Maan</b></a><br><sub>&#64;DouweM · 724 followers</sub></td>
+<td><a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DouweM"><b>Douwe Maan</b></a><br><sub>&#64;DouweM · 728 followers</sub></td>
 <td align="right"><b>6,556</b></td>
 <td align="right">2,324</td>
 <td align="right">2,256</td>
@@ -368,21 +368,21 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/mariochavez"><img src="https://avatars.githubusercontent.com/u/59967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariochavez"><b>Mario Alberto Chávez</b></a><br><sub>&#64;mariochavez · 276 followers</sub></td>
+<td align="right"><b>2,230</b></td>
+<td align="right">1,918</td>
+<td align="right">302</td>
+<td align="right">0</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/domix"><img src="https://avatars.githubusercontent.com/u/21805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domix"><b>Domingo Suarez Torres</b></a><br><sub>&#64;domix · 356 followers</sub></td>
 <td align="right"><b>2,182</b></td>
 <td align="right">1,463</td>
 <td align="right">375</td>
 <td align="right">97</td>
 <td align="right">243</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/mariochavez"><img src="https://avatars.githubusercontent.com/u/59967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariochavez"><b>Mario Alberto Chávez</b></a><br><sub>&#64;mariochavez · 276 followers</sub></td>
-<td align="right"><b>2,112</b></td>
-<td align="right">1,821</td>
-<td align="right">279</td>
-<td align="right">0</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -1621,14 +1621,14 @@
 | 761 | [David Bárcenas](https://github.com/DavidBarcenas) <sub>&#64;DavidBarcenas</sub> | **30** | 28 | 0 | 0 | 0 |
 | 762 | [Oscar Montes](https://github.com/oscarlolero) <sub>&#64;oscarlolero</sub> | **30** | 28 | 0 | 0 | 0 |
 | 763 | [Barriguete Hector](https://github.com/BarrigueteHector) <sub>&#64;BarrigueteHector</sub> | **30** | 27 | 0 | 0 | 0 |
-| 764 | [Edmundo Andrade](https://github.com/edmon1024) <sub>&#64;edmon1024</sub> | **30** | 22 | 5 | 0 | 0 |
-| 765 | [Alfredo Vazquez](https://github.com/fredo09) <sub>&#64;fredo09</sub> | **30** | 21 | 2 | 0 | 0 |
-| 766 | [Jose Antonio Orizaga Trejo](https://github.com/jaorizaga) <sub>&#64;jaorizaga</sub> | **30** | 0 | 0 | 0 | 0 |
-| 767 | [Eloy Hernández](https://github.com/eloyhz) <sub>&#64;eloyhz</sub> | **29** | 28 | 0 | 0 | 0 |
-| 768 | [ZM](https://github.com/TsukiZombina) <sub>&#64;TsukiZombina</sub> | **29** | 26 | 0 | 0 | 0 |
-| 769 | [Eloy Chavez](https://github.com/EloyChavezDev) <sub>&#64;EloyChavezDev</sub> | **29** | 25 | 0 | 0 | 0 |
-| 770 | [Bryan Madzilla](https://github.com/bryanromeromtz) <sub>&#64;bryanromeromtz</sub> | **29** | 25 | 0 | 0 | 0 |
-| 771 | [Eduardo Ismael García Pérez](https://github.com/eduardogpg) <sub>&#64;eduardogpg</sub> | **29** | 23 | 2 | 0 | 0 |
+| 764 | [Eduardo Ismael García Pérez](https://github.com/eduardogpg) <sub>&#64;eduardogpg</sub> | **30** | 23 | 2 | 1 | 0 |
+| 765 | [Edmundo Andrade](https://github.com/edmon1024) <sub>&#64;edmon1024</sub> | **30** | 22 | 5 | 0 | 0 |
+| 766 | [Alfredo Vazquez](https://github.com/fredo09) <sub>&#64;fredo09</sub> | **30** | 21 | 2 | 0 | 0 |
+| 767 | [Jose Antonio Orizaga Trejo](https://github.com/jaorizaga) <sub>&#64;jaorizaga</sub> | **30** | 0 | 0 | 0 | 0 |
+| 768 | [Eloy Hernández](https://github.com/eloyhz) <sub>&#64;eloyhz</sub> | **29** | 28 | 0 | 0 | 0 |
+| 769 | [ZM](https://github.com/TsukiZombina) <sub>&#64;TsukiZombina</sub> | **29** | 26 | 0 | 0 | 0 |
+| 770 | [Eloy Chavez](https://github.com/EloyChavezDev) <sub>&#64;EloyChavezDev</sub> | **29** | 25 | 0 | 0 | 0 |
+| 771 | [Bryan Madzilla](https://github.com/bryanromeromtz) <sub>&#64;bryanromeromtz</sub> | **29** | 25 | 0 | 0 | 0 |
 | 772 | [okadath](https://github.com/okadath) <sub>&#64;okadath</sub> | **28** | 26 | 0 | 0 | 0 |
 | 773 | [Daniel Alvarez](https://github.com/alvareztech) <sub>&#64;alvareztech</sub> | **28** | 25 | 1 | 0 | 0 |
 | 774 | [JOSE RM](https://github.com/joramot) <sub>&#64;joramot</sub> | **28** | 25 | 0 | 0 | 0 |

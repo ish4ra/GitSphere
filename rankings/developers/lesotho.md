@@ -821,8 +821,8 @@
 | 187 | [Alpho Junior](https://github.com/Raseabi) <sub>&#64;Raseabi</sub> | **0** | 37 | <sub>Lesotho</sub> |
 | 188 | [Liau Constantinus Libetoe](https://github.com/clibetoe) <sub>&#64;clibetoe</sub> | **0** | 36 | <sub>Maseru, Lesotho</sub> |
 | 189 | [Kat Kherehloa](https://github.com/goldenkat213) <sub>&#64;goldenkat213</sub> | **0** | 34 | <sub>Lesotho Maseru</sub> |
-| 190 | [Ts&#39;epe Mosebo](https://github.com/Mosebo11) <sub>&#64;Mosebo11</sub> | **0** | 32 | <sub>Lesotho</sub> |
-| 191 | [Sithembiso2002](https://github.com/Sithembiso2002) <sub>&#64;Sithembiso2002</sub> | **0** | 32 | <sub>maseru</sub> |
+| 190 | [Sithembiso2002](https://github.com/Sithembiso2002) <sub>&#64;Sithembiso2002</sub> | **0** | 33 | <sub>maseru</sub> |
+| 191 | [Ts&#39;epe Mosebo](https://github.com/Mosebo11) <sub>&#64;Mosebo11</sub> | **0** | 32 | <sub>Lesotho</sub> |
 | 192 | [Thato Rammoko](https://github.com/Technifyaf) <sub>&#64;Technifyaf</sub> | **0** | 31 | <sub>Maseru, Lesotho</sub> |
 | 193 | [Khalapa Lauren Qokolo](https://github.com/DevnProgg) <sub>&#64;DevnProgg</sub> | **0** | 30 | <sub>Maseru, Lesotho</sub> |
 | 194 | [Thulo](https://github.com/LocalLso) <sub>&#64;LocalLso</sub> | **0** | 30 | <sub>Maseru, Lesotho</sub> |

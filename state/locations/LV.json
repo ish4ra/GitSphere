@@ -6,9 +6,9 @@
 "terms": {"count":136,"fingerprint":"136:76da565a"},
 "termIndex": 43,
 "specIndex": 0,
-"active": {"term":"Riga","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-13T14:43:10Z","2026-12-25T05:26:18Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-13T14:43:09Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T05:26:18.732Z","stats":{"splits":28,"leaves":27,"pages":62}},
+"active": {"term":"Riga","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-30T01:45:32Z","2026-12-25T05:26:18Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,0],"created":["2022-03-04T22:04:45Z","2024-07-30T01:45:31Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-13T14:43:10Z","2022-03-04T22:04:44Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-13T14:43:09Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T05:26:18.732Z","stats":{"splits":30,"leaves":27,"pages":66}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":423,"pages":343,"accounts":9681},
+"stats": {"requests":429,"pages":347,"accounts":9881},
 "updatedAt": "2026-12-25T03:28:34.806Z"
 }

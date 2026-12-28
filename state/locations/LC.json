@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-14T04:25:13.528Z",
 "terms": {"count":30,"fingerprint":"30:ce052954"},
-"termIndex": 0,
+"termIndex": 1,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Saint Lucia","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-28T07:21:24.404Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-23T12:44:31.016Z","completedAt":"2026-12-14T04:25:13.528Z","terms":30,"unresolved":0}
 ],
-"stats": {"requests":65,"pages":65,"accounts":394},
-"updatedAt": "2026-12-14T04:25:13.528Z"
+"stats": {"requests":71,"pages":71,"accounts":617},
+"updatedAt": "2026-12-28T07:21:24.404Z"
 }

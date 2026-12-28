@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>369</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;857 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>369</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;855 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
 
 </div>
 
@@ -150,31 +150,31 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/BhutiiMlamuli"><img src="https://avatars.githubusercontent.com/u/128972665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BhutiiMlamuli"><b>Mlamuli Sibandze</b></a><br><sub>&#64;BhutiiMlamuli</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">17</td>
-<td><sub>Swaziland</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/allGhostAnon"><img src="https://avatars.githubusercontent.com/u/31858980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allGhostAnon"><b>Lwazi Dlamini</b></a><br><sub>&#64;allGhostAnon</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td><sub>Mbabane, Swaziland</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Annis-Monadjem"><img src="https://avatars.githubusercontent.com/u/13934141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Annis-Monadjem"><b>Annis Monadjem</b></a><br><sub>&#64;Annis-Monadjem</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td><sub>Swaziland</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Oscah3"><img src="https://avatars.githubusercontent.com/u/12936460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oscah3"><b>Siphesihle Malinga</b></a><br><sub>&#64;Oscah3</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td><sub>Manzini, Eswatini</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/BhutiiMlamuli"><img src="https://avatars.githubusercontent.com/u/128972665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BhutiiMlamuli"><b>Mlamuli Sibandze</b></a><br><sub>&#64;BhutiiMlamuli</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">17</td>
+<td><sub>Swaziland</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/djacmarg"><img src="https://avatars.githubusercontent.com/u/29577561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djacmarg"><b>Durotoye Oyerinde</b></a><br><sub>&#64;djacmarg</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Manzini, Swaziland</sub></td>
 </tr>
 <tr>

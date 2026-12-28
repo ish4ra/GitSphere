@@ -109,21 +109,21 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/zoran-horvat"><img src="https://avatars.githubusercontent.com/u/6756672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoran-horvat"><b>Zoran Horvat</b></a><br><sub>&#64;zoran-horvat</sub></td>
-<td align="right"><b>740</b></td>
+<td align="right"><b>741</b></td>
 <td align="right">36</td>
 <td><sub>Belgrade</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Anonymous6598"><img src="https://avatars.githubusercontent.com/u/121385046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anonymous6598"><b>Viktor Ilić</b></a><br><sub>&#64;Anonymous6598</sub></td>
-<td align="right"><b>726</b></td>
+<td align="right"><b>725</b></td>
 <td align="right">22</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/vdumitraskovic"><img src="https://avatars.githubusercontent.com/u/6537892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vdumitraskovic"><b>Vladimir Dumitraskovic</b></a><br><sub>&#64;vdumitraskovic</sub></td>
-<td align="right"><b>718</b></td>
+<td align="right"><b>717</b></td>
 <td align="right">26</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>

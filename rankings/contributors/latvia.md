@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;217k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;218k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LV.json">JSON</a>
 
 </div>
 
@@ -855,9 +855,9 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/gsamat"><img src="https://avatars.githubusercontent.com/u/705006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsamat"><b>Samat Galimov</b></a><br><sub>&#64;gsamat · 168 followers</sub></td>
-<td align="right"><b>579</b></td>
-<td align="right">526</td>
-<td align="right">35</td>
+<td align="right"><b>601</b></td>
+<td align="right">544</td>
+<td align="right">37</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
@@ -1044,15 +1044,15 @@
 | 208 | [Mike](https://github.com/tankf33der) <sub>&#64;tankf33der</sub> | **210** | 105 | 41 | 0 | 29 |
 | 209 | [Kristaps](https://github.com/rkistaps) <sub>&#64;rkistaps</sub> | **208** | 136 | 32 | 0 | 37 |
 | 210 | [Intars Voitkevičs](https://github.com/integersys) <sub>&#64;integersys</sub> | **207** | 195 | 0 | 0 | 0 |
-| 211 | [Jānis Miezītis](https://github.com/janjiss) <sub>&#64;janjiss</sub> | **203** | 194 | 0 | 0 | 0 |
-| 212 | [oginskis](https://github.com/oginskis) <sub>&#64;oginskis</sub> | **203** | 192 | 0 | 0 | 7 |
-| 213 | [ANJALI SHIBU](https://github.com/anjalii-s) <sub>&#64;anjalii-s</sub> | **202** | 189 | 0 | 0 | 0 |
-| 214 | [Gints Murāns](https://github.com/gintsmurans) <sub>&#64;gintsmurans</sub> | **200** | 194 | 1 | 0 | 1 |
-| 215 | [Raimonds Simanovskis](https://github.com/rsim) <sub>&#64;rsim</sub> | **195** | 152 | 20 | 23 | 0 |
-| 216 | [Gustavs Iljuconoks](https://github.com/GustavsIljuconoks) <sub>&#64;GustavsIljuconoks</sub> | **195** | 139 | 46 | 0 | 0 |
-| 217 | [Simranjit Singh](https://github.com/simranjit02) <sub>&#64;simranjit02</sub> | **193** | 141 | 40 | 1 | 0 |
-| 218 | [Mārtiņš Briedis](https://github.com/briedis) <sub>&#64;briedis</sub> | **192** | 190 | 0 | 0 | 0 |
-| 219 | [Raitis Stengrevics](https://github.com/daGrevis) <sub>&#64;daGrevis</sub> | **191** | 189 | 0 | 0 | 1 |
+| 211 | [Raitis Stengrevics](https://github.com/daGrevis) <sub>&#64;daGrevis</sub> | **204** | 202 | 0 | 0 | 1 |
+| 212 | [Jānis Miezītis](https://github.com/janjiss) <sub>&#64;janjiss</sub> | **203** | 194 | 0 | 0 | 0 |
+| 213 | [oginskis](https://github.com/oginskis) <sub>&#64;oginskis</sub> | **203** | 192 | 0 | 0 | 7 |
+| 214 | [ANJALI SHIBU](https://github.com/anjalii-s) <sub>&#64;anjalii-s</sub> | **202** | 189 | 0 | 0 | 0 |
+| 215 | [Gints Murāns](https://github.com/gintsmurans) <sub>&#64;gintsmurans</sub> | **200** | 194 | 1 | 0 | 1 |
+| 216 | [Raimonds Simanovskis](https://github.com/rsim) <sub>&#64;rsim</sub> | **195** | 152 | 20 | 23 | 0 |
+| 217 | [Gustavs Iljuconoks](https://github.com/GustavsIljuconoks) <sub>&#64;GustavsIljuconoks</sub> | **195** | 139 | 46 | 0 | 0 |
+| 218 | [Simranjit Singh](https://github.com/simranjit02) <sub>&#64;simranjit02</sub> | **193** | 141 | 40 | 1 | 0 |
+| 219 | [Mārtiņš Briedis](https://github.com/briedis) <sub>&#64;briedis</sub> | **192** | 190 | 0 | 0 | 0 |
 | 220 | [Rolands Laucis](https://github.com/Rolands-Laucis) <sub>&#64;Rolands-Laucis</sub> | **191** | 189 | 0 | 0 | 0 |
 | 221 | [Eric Kevrel](https://github.com/0x2E757) <sub>&#64;0x2E757</sub> | **191** | 182 | 0 | 0 | 0 |
 | 222 | [Artem](https://github.com/imunhatep) <sub>&#64;imunhatep</sub> | **191** | 152 | 18 | 8 | 6 |

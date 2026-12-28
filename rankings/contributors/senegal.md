@@ -1292,14 +1292,14 @@
 | 448 | [Dan Joris](https://github.com/danmats05) <sub>&#64;danmats05</sub> | **64** | 56 | 0 | 0 | 0 |
 | 449 | [Gilbert Nadieline](https://github.com/Gillo1212) <sub>&#64;Gillo1212</sub> | **64** | 55 | 0 | 0 | 0 |
 | 450 | [Ndagua](https://github.com/Ndagua) <sub>&#64;Ndagua</sub> | **64** | 47 | 2 | 0 | 0 |
-| 451 | [Razacki Lazare Kounasso](https://github.com/Olakouns) <sub>&#64;Olakouns</sub> | **63** | 62 | 0 | 0 | 0 |
-| 452 | [Papa Bécaye FALL](https://github.com/Papa-Becaye) <sub>&#64;Papa-Becaye</sub> | **63** | 57 | 0 | 0 | 0 |
-| 453 | [Mactar Diallo](https://github.com/diallomamadoumactar-wq) <sub>&#64;diallomamadoumactar-wq</sub> | **63** | 47 | 0 | 0 | 0 |
-| 454 | [Lamine THIAM](https://github.com/laminethiam02) <sub>&#64;laminethiam02</sub> | **63** | 47 | 2 | 0 | 0 |
-| 455 | [Ahmed Franck-Aubin Gbadamassi](https://github.com/ahmedfranck) <sub>&#64;ahmedfranck</sub> | **63** | 45 | 3 | 0 | 0 |
-| 456 | [Afdel Desmond KOMBOU](https://github.com/Afdel11) <sub>&#64;Afdel11</sub> | **62** | 58 | 0 | 0 | 0 |
-| 457 | [Uriel-Ondo](https://github.com/Uriel-Ondo) <sub>&#64;Uriel-Ondo</sub> | **62** | 53 | 0 | 0 | 0 |
-| 458 | [THIARE](https://github.com/thiareMohamed) <sub>&#64;thiareMohamed</sub> | **62** | 44 | 12 | 0 | 0 |
+| 451 | [THIARE](https://github.com/thiareMohamed) <sub>&#64;thiareMohamed</sub> | **64** | 46 | 12 | 0 | 0 |
+| 452 | [Razacki Lazare Kounasso](https://github.com/Olakouns) <sub>&#64;Olakouns</sub> | **63** | 62 | 0 | 0 | 0 |
+| 453 | [Papa Bécaye FALL](https://github.com/Papa-Becaye) <sub>&#64;Papa-Becaye</sub> | **63** | 57 | 0 | 0 | 0 |
+| 454 | [Mactar Diallo](https://github.com/diallomamadoumactar-wq) <sub>&#64;diallomamadoumactar-wq</sub> | **63** | 47 | 0 | 0 | 0 |
+| 455 | [Lamine THIAM](https://github.com/laminethiam02) <sub>&#64;laminethiam02</sub> | **63** | 47 | 2 | 0 | 0 |
+| 456 | [Ahmed Franck-Aubin Gbadamassi](https://github.com/ahmedfranck) <sub>&#64;ahmedfranck</sub> | **63** | 45 | 3 | 0 | 0 |
+| 457 | [Afdel Desmond KOMBOU](https://github.com/Afdel11) <sub>&#64;Afdel11</sub> | **62** | 58 | 0 | 0 | 0 |
+| 458 | [Uriel-Ondo](https://github.com/Uriel-Ondo) <sub>&#64;Uriel-Ondo</sub> | **62** | 53 | 0 | 0 | 0 |
 | 459 | [Abdouroihamane](https://github.com/Abdouroihamane-S) <sub>&#64;Abdouroihamane-S</sub> | **62** | 43 | 2 | 0 | 0 |
 | 460 | [ndiaya](https://github.com/sallndiaya) <sub>&#64;sallndiaya</sub> | **61** | 53 | 0 | 0 | 0 |
 | 461 | [yavoucko youri](https://github.com/youriyav) <sub>&#64;youriyav</sub> | **61** | 53 | 0 | 0 | 0 |

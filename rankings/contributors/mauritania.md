@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/MoustaphaCheikhJidou"><img src="https://avatars.githubusercontent.com/u/115373052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoustaphaCheikhJidou"><b>EL Moustapha Cheikh Jiddou</b></a><br><sub>&#64;MoustaphaCheikhJidou · 9 followers</sub></td>
+<td><a href="https://github.com/MoustaphaCheikhJidou"><img src="https://avatars.githubusercontent.com/u/115373052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoustaphaCheikhJidou"><b>EL Moustapha Cheikh Jiddou</b></a><br><sub>&#64;MoustaphaCheikhJidou · 10 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">53</td>
 <td align="right">1</td>

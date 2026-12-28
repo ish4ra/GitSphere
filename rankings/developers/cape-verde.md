@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/jotap1101"><img src="https://avatars.githubusercontent.com/u/101819753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jotap1101"><b>João</b></a><br><sub>&#64;jotap1101</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">42</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
@@ -742,21 +742,21 @@
 | 108 | [Danildo Silva](https://github.com/DanildoSilva) <sub>&#64;DanildoSilva</sub> | **6** | 12 | <sub>Cape Verde</sub> |
 | 109 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **6** | 5 | <sub>Mindelo, São Vicente, Cabo Verde</sub> |
 | 110 | [Marcel Yekini](https://github.com/IMarcelF) <sub>&#64;IMarcelF</sub> | **6** | 2 | <sub>Praia, Cape Verde</sub> |
-| 111 | [Angelo Semedo](https://github.com/asemedo9715654) <sub>&#64;asemedo9715654</sub> | **5** | 34 | <sub>Praia - Cabo Verde</sub> |
-| 112 | [Elias](https://github.com/EliasTuga98) <sub>&#64;EliasTuga98</sub> | **5** | 18 | <sub>Cape Verde</sub> |
-| 113 | [silvinosg](https://github.com/SG-Silvino) <sub>&#64;SG-Silvino</sub> | **5** | 16 | <sub>Cabo Verde</sub> |
-| 114 | [Stiven Dias](https://github.com/SDStiven) <sub>&#64;SDStiven</sub> | **5** | 14 | <sub>cabo Verde</sub> |
-| 115 | [MarcoFortes](https://github.com/MarcoFortes) <sub>&#64;MarcoFortes</sub> | **5** | 12 | <sub>São Vicente - Cabo Verde</sub> |
-| 116 | [Eric Tavares](https://github.com/eric-martial) <sub>&#64;eric-martial</sub> | **5** | 11 | <sub>Cape-Verde</sub> |
-| 117 | [Leonardo Sabino](https://github.com/Leonardo-Sabino) <sub>&#64;Leonardo-Sabino</sub> | **5** | 11 | <sub>Cape Verde</sub> |
-| 118 | [&#64;da&#95;anticraest](https://github.com/danticraest) <sub>&#64;danticraest</sub> | **5** | 5 | <sub>Cabo Verde</sub> |
-| 119 | [Joelson Spinola](https://github.com/JoelsonSpinolaDev) <sub>&#64;JoelsonSpinolaDev</sub> | **5** | 3 | <sub>Cabo Verde</sub> |
-| 120 | [Juary Lima](https://github.com/Juary22) <sub>&#64;Juary22</sub> | **5** | 3 | <sub>Mindelo, São Vicente Cabo Verde</sub> |
-| 121 | [Danilo Oliveira](https://github.com/danilooliveiradev) <sub>&#64;danilooliveiradev</sub> | **5** | 2 | <sub>cabo verde</sub> |
-| 122 | [Lidneu Pires](https://github.com/LPFOXX) <sub>&#64;LPFOXX</sub> | **5** | 1 | <sub>Mindelo, Cape Verde</sub> |
-| 123 | [Policia Nacional](https://github.com/PoliciaNacional) <sub>&#64;PoliciaNacional</sub> | **5** | 1 | <sub>Cape Verde, Santiago, Praia</sub> |
-| 124 | [Souleymane Maman Nouri Souley](https://github.com/halieute) <sub>&#64;halieute</sub> | **4** | 92 | <sub>Madeiralzinho, Mindelo</sub> |
-| 125 | [Erickson de Carvalho Vaz](https://github.com/EricksonVaz) <sub>&#64;EricksonVaz</sub> | **4** | 53 | <sub>Praia-Santiago-Cabo Verde</sub> |
+| 111 | [Elias](https://github.com/EliasTuga98) <sub>&#64;EliasTuga98</sub> | **5** | 18 | <sub>Cape Verde</sub> |
+| 112 | [silvinosg](https://github.com/SG-Silvino) <sub>&#64;SG-Silvino</sub> | **5** | 16 | <sub>Cabo Verde</sub> |
+| 113 | [Stiven Dias](https://github.com/SDStiven) <sub>&#64;SDStiven</sub> | **5** | 14 | <sub>cabo Verde</sub> |
+| 114 | [MarcoFortes](https://github.com/MarcoFortes) <sub>&#64;MarcoFortes</sub> | **5** | 12 | <sub>São Vicente - Cabo Verde</sub> |
+| 115 | [Eric Tavares](https://github.com/eric-martial) <sub>&#64;eric-martial</sub> | **5** | 11 | <sub>Cape-Verde</sub> |
+| 116 | [Leonardo Sabino](https://github.com/Leonardo-Sabino) <sub>&#64;Leonardo-Sabino</sub> | **5** | 11 | <sub>Cape Verde</sub> |
+| 117 | [&#64;da&#95;anticraest](https://github.com/danticraest) <sub>&#64;danticraest</sub> | **5** | 5 | <sub>Cabo Verde</sub> |
+| 118 | [Joelson Spinola](https://github.com/JoelsonSpinolaDev) <sub>&#64;JoelsonSpinolaDev</sub> | **5** | 3 | <sub>Cabo Verde</sub> |
+| 119 | [Juary Lima](https://github.com/Juary22) <sub>&#64;Juary22</sub> | **5** | 3 | <sub>Mindelo, São Vicente Cabo Verde</sub> |
+| 120 | [Danilo Oliveira](https://github.com/danilooliveiradev) <sub>&#64;danilooliveiradev</sub> | **5** | 2 | <sub>cabo verde</sub> |
+| 121 | [Lidneu Pires](https://github.com/LPFOXX) <sub>&#64;LPFOXX</sub> | **5** | 1 | <sub>Mindelo, Cape Verde</sub> |
+| 122 | [Policia Nacional](https://github.com/PoliciaNacional) <sub>&#64;PoliciaNacional</sub> | **5** | 1 | <sub>Cape Verde, Santiago, Praia</sub> |
+| 123 | [Souleymane Maman Nouri Souley](https://github.com/halieute) <sub>&#64;halieute</sub> | **4** | 92 | <sub>Madeiralzinho, Mindelo</sub> |
+| 124 | [Erickson de Carvalho Vaz](https://github.com/EricksonVaz) <sub>&#64;EricksonVaz</sub> | **4** | 53 | <sub>Praia-Santiago-Cabo Verde</sub> |
+| 125 | [Angelo Semedo](https://github.com/asemedo9715654) <sub>&#64;asemedo9715654</sub> | **4** | 34 | <sub>Praia - Cabo Verde</sub> |
 | 126 | [Dalton](https://github.com/DJNBats) <sub>&#64;DJNBats</sub> | **4** | 20 | <sub>Cabo Verde, São Vicente</sub> |
 | 127 | [António Canto](https://github.com/antoniodocanto5) <sub>&#64;antoniodocanto5</sub> | **4** | 14 | <sub>Praia, Cabo Verde</sub> |
 | 128 | [RodyDaCruz](https://github.com/rodydacruz) <sub>&#64;rodydacruz</sub> | **4** | 13 | <sub>Praia, Cabo Verde</sub> |

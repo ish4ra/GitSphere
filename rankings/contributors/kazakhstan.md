@@ -809,6 +809,15 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/0xAX"><img src="https://avatars.githubusercontent.com/u/2699235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xAX"><b>Alex Kuleshov</b></a><br><sub>&#64;0xAX · 3,817 followers</sub></td>
+<td align="right"><b>752</b></td>
+<td align="right">560</td>
+<td align="right">151</td>
+<td align="right">33</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/Yeleup"><img src="https://avatars.githubusercontent.com/u/10289602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yeleup"><b>Yeleup Magzhan</b></a><br><sub>&#64;Yeleup · 11 followers</sub></td>
 <td align="right"><b>743</b></td>
 <td align="right">541</td>
@@ -817,22 +826,13 @@
 <td align="right">98</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/4ry1337"><img src="https://avatars.githubusercontent.com/u/52571621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4ry1337"><b>Rakhat Yskak</b></a><br><sub>&#64;4ry1337 · 14 followers</sub></td>
 <td align="right"><b>741</b></td>
 <td align="right">732</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/0xAX"><img src="https://avatars.githubusercontent.com/u/2699235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xAX"><b>Alex Kuleshov</b></a><br><sub>&#64;0xAX · 3,817 followers</sub></td>
-<td align="right"><b>740</b></td>
-<td align="right">549</td>
-<td align="right">151</td>
-<td align="right">32</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1079,11 +1079,11 @@
 | 243 | [Nurzhan Zhumabekov](https://github.com/Nurzhan-Zhumabekov) <sub>&#64;Nurzhan-Zhumabekov</sub> | **273** | 218 | 19 | 1 | 0 |
 | 244 | [Илья](https://github.com/creewick) <sub>&#64;creewick</sub> | **270** | 267 | 0 | 0 | 0 |
 | 245 | [Arulmurugan Ramu](https://github.com/arulmr0) <sub>&#64;arulmr0</sub> | **267** | 191 | 6 | 0 | 54 |
-| 246 | [Adil Akhmetov](https://github.com/weeebdev) <sub>&#64;weeebdev</sub> | **265** | 209 | 8 | 0 | 20 |
-| 247 | [Antony I](https://github.com/aiiddqd) <sub>&#64;aiiddqd</sub> | **263** | 225 | 28 | 5 | 2 |
-| 248 | [Yeldos Adetbekov](https://github.com/adetbekov) <sub>&#64;adetbekov</sub> | **263** | 118 | 120 | 9 | 10 |
-| 249 | [DanIII ~](https://github.com/Fsoky) <sub>&#64;Fsoky</sub> | **262** | 256 | 0 | 0 | 0 |
-| 250 | [Bauyrzhan](https://github.com/Baukaalm) <sub>&#64;Baukaalm</sub> | **262** | 195 | 58 | 0 | 2 |
+| 246 | [Antony I](https://github.com/aiiddqd) <sub>&#64;aiiddqd</sub> | **263** | 225 | 28 | 5 | 2 |
+| 247 | [Yeldos Adetbekov](https://github.com/adetbekov) <sub>&#64;adetbekov</sub> | **263** | 118 | 120 | 9 | 10 |
+| 248 | [DanIII ~](https://github.com/Fsoky) <sub>&#64;Fsoky</sub> | **262** | 256 | 0 | 0 | 0 |
+| 249 | [Bauyrzhan](https://github.com/Baukaalm) <sub>&#64;Baukaalm</sub> | **262** | 195 | 58 | 0 | 2 |
+| 250 | [Daniyar Auyezkhan](https://github.com/bl1nkker) <sub>&#64;bl1nkker</sub> | **261** | 203 | 39 | 14 | 0 |
 
 </details>
 
@@ -1092,9 +1092,9 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Daniyar Auyezkhan](https://github.com/bl1nkker) <sub>&#64;bl1nkker</sub> | **261** | 203 | 39 | 14 | 0 |
-| 252 | [Alikhan Baglanov](https://github.com/abglnv) <sub>&#64;abglnv</sub> | **261** | 199 | 35 | 0 | 13 |
-| 253 | [Atudinov Dias](https://github.com/diasatudinov) <sub>&#64;diasatudinov</sub> | **259** | 221 | 0 | 0 | 0 |
+| 251 | [Alikhan Baglanov](https://github.com/abglnv) <sub>&#64;abglnv</sub> | **261** | 199 | 35 | 0 | 13 |
+| 252 | [Atudinov Dias](https://github.com/diasatudinov) <sub>&#64;diasatudinov</sub> | **259** | 221 | 0 | 0 | 0 |
+| 253 | [Adil Akhmetov](https://github.com/weeebdev) <sub>&#64;weeebdev</sub> | **259** | 206 | 8 | 0 | 20 |
 | 254 | [Askhat Molkenov](https://github.com/trigremm) <sub>&#64;trigremm</sub> | **258** | 204 | 44 | 0 | 0 |
 | 255 | [Pavel Bannikov](https://github.com/paulpogoda) <sub>&#64;paulpogoda</sub> | **257** | 204 | 9 | 0 | 29 |
 | 256 | [Bolat Mukashev](https://github.com/BolatMukashev) <sub>&#64;BolatMukashev</sub> | **256** | 232 | 0 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,437 discovered developers (1,137 awaiting measurement).
+- **Measured:** 1,300 of 2,459 discovered developers (1,159 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 4 of 144 in round 2.
+- **Location discovery:** term 5 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

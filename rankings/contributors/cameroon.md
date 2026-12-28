@@ -1309,23 +1309,23 @@
 | 465 | [Lembou Pharel](https://github.com/lemboupharel) <sub>&#64;lemboupharel</sub> | **117** | 99 | 1 | 0 | 1 |
 | 466 | [Glenn Tanze](https://github.com/G4EVA-dev) <sub>&#64;G4EVA-dev</sub> | **117** | 99 | 5 | 0 | 0 |
 | 467 | [NOUTCHEU LIBERT](https://github.com/noutcheu1) <sub>&#64;noutcheu1</sub> | **117** | 93 | 22 | 0 | 0 |
-| 468 | [KIMBOH LOVETTE](https://github.com/Kimbohlovette) <sub>&#64;Kimbohlovette</sub> | **117** | 91 | 7 | 6 | 1 |
-| 469 | [Dan LOUBOVE](https://github.com/dloubove) <sub>&#64;dloubove</sub> | **117** | 65 | 25 | 0 | 0 |
-| 470 | [Mahamat Legrand](https://github.com/black-code1) <sub>&#64;black-code1</sub> | **117** | 56 | 59 | 0 | 0 |
-| 471 | [Franck ALPHA](https://github.com/FranckALPHA) <sub>&#64;FranckALPHA</sub> | **116** | 87 | 0 | 0 | 0 |
-| 472 | [TIWA DELAN NDIKA](https://github.com/TIWASTRANGE) <sub>&#64;TIWASTRANGE</sub> | **116** | 84 | 29 | 0 | 0 |
-| 473 | [Tony-Clex](https://github.com/tony-clex) <sub>&#64;tony-clex</sub> | **115** | 59 | 44 | 5 | 0 |
-| 474 | [NGUE UM](https://github.com/Ngue-Um) <sub>&#64;Ngue-Um</sub> | **114** | 110 | 0 | 0 | 0 |
-| 475 | [Fomonyuytar Joseph](https://github.com/Fomonyuytar-Joseph) <sub>&#64;Fomonyuytar-Joseph</sub> | **113** | 108 | 0 | 0 | 0 |
-| 476 | [Bassilekin jean simonet](https://github.com/BassilekinJean) <sub>&#64;BassilekinJean</sub> | **113** | 96 | 5 | 1 | 4 |
-| 477 | [Nditsi Paul P.](https://github.com/nditsi-paul) <sub>&#64;nditsi-paul</sub> | **113** | 87 | 0 | 0 | 0 |
-| 478 | [bravie06](https://github.com/Bravie06) <sub>&#64;Bravie06</sub> | **113** | 32 | 17 | 0 | 0 |
-| 479 | [Ouatedem Yvan](https://github.com/overskilled) <sub>&#64;overskilled</sub> | **112** | 97 | 0 | 0 | 0 |
-| 480 | [The Alchemist](https://github.com/Ahmedsalim90) <sub>&#64;Ahmedsalim90</sub> | **112** | 88 | 1 | 0 | 0 |
-| 481 | [Konrad Dissake](https://github.com/konraddissake1808) <sub>&#64;konraddissake1808</sub> | **111** | 107 | 0 | 0 | 0 |
-| 482 | [Ze pat](https://github.com/lepatlamass) <sub>&#64;lepatlamass</sub> | **111** | 99 | 5 | 0 | 0 |
-| 483 | [HUGORD DITA](https://github.com/HUGORDdev) <sub>&#64;HUGORDdev</sub> | **110** | 94 | 0 | 0 | 0 |
-| 484 | [Awa Kinason](https://github.com/akinason) <sub>&#64;akinason</sub> | **109** | 109 | 0 | 0 | 0 |
+| 468 | [Dan LOUBOVE](https://github.com/dloubove) <sub>&#64;dloubove</sub> | **117** | 65 | 25 | 0 | 0 |
+| 469 | [Mahamat Legrand](https://github.com/black-code1) <sub>&#64;black-code1</sub> | **117** | 56 | 59 | 0 | 0 |
+| 470 | [Franck ALPHA](https://github.com/FranckALPHA) <sub>&#64;FranckALPHA</sub> | **116** | 87 | 0 | 0 | 0 |
+| 471 | [TIWA DELAN NDIKA](https://github.com/TIWASTRANGE) <sub>&#64;TIWASTRANGE</sub> | **116** | 84 | 29 | 0 | 0 |
+| 472 | [Tony-Clex](https://github.com/tony-clex) <sub>&#64;tony-clex</sub> | **115** | 59 | 44 | 5 | 0 |
+| 473 | [NGUE UM](https://github.com/Ngue-Um) <sub>&#64;Ngue-Um</sub> | **114** | 110 | 0 | 0 | 0 |
+| 474 | [Fomonyuytar Joseph](https://github.com/Fomonyuytar-Joseph) <sub>&#64;Fomonyuytar-Joseph</sub> | **113** | 108 | 0 | 0 | 0 |
+| 475 | [Bassilekin jean simonet](https://github.com/BassilekinJean) <sub>&#64;BassilekinJean</sub> | **113** | 96 | 5 | 1 | 4 |
+| 476 | [Nditsi Paul P.](https://github.com/nditsi-paul) <sub>&#64;nditsi-paul</sub> | **113** | 87 | 0 | 0 | 0 |
+| 477 | [bravie06](https://github.com/Bravie06) <sub>&#64;Bravie06</sub> | **113** | 32 | 17 | 0 | 0 |
+| 478 | [Ouatedem Yvan](https://github.com/overskilled) <sub>&#64;overskilled</sub> | **112** | 97 | 0 | 0 | 0 |
+| 479 | [The Alchemist](https://github.com/Ahmedsalim90) <sub>&#64;Ahmedsalim90</sub> | **112** | 88 | 1 | 0 | 0 |
+| 480 | [Konrad Dissake](https://github.com/konraddissake1808) <sub>&#64;konraddissake1808</sub> | **111** | 107 | 0 | 0 | 0 |
+| 481 | [Ze pat](https://github.com/lepatlamass) <sub>&#64;lepatlamass</sub> | **111** | 99 | 5 | 0 | 0 |
+| 482 | [HUGORD DITA](https://github.com/HUGORDdev) <sub>&#64;HUGORDdev</sub> | **110** | 94 | 0 | 0 | 0 |
+| 483 | [Awa Kinason](https://github.com/akinason) <sub>&#64;akinason</sub> | **109** | 109 | 0 | 0 | 0 |
+| 484 | [KIMBOH LOVETTE](https://github.com/Kimbohlovette) <sub>&#64;Kimbohlovette</sub> | **109** | 85 | 6 | 6 | 0 |
 | 485 | [OKU DEREK-DUO](https://github.com/DUOmatrix-dev) <sub>&#64;DUOmatrix-dev</sub> | **109** | 85 | 3 | 0 | 0 |
 | 486 | [Eyong Kevin](https://github.com/Eyongkevin) <sub>&#64;Eyongkevin</sub> | **109** | 71 | 32 | 0 | 0 |
 | 487 | [MedSoft-Tech](https://github.com/Davila-Zonko) <sub>&#64;Davila-Zonko</sub> | **109** | 66 | 0 | 0 | 0 |

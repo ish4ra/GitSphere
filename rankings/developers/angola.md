@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/EmenegildoMarques0"><img src="https://avatars.githubusercontent.com/u/161217126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmenegildoMarques0"><b>Emenegildo Marques</b></a><br><sub>&#64;EmenegildoMarques0</sub></td>
-<td align="right"><b>571</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">27</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
@@ -1545,15 +1545,15 @@
 | 887 | [Josafat Da Costa](https://github.com/Quiluangedacosta12) <sub>&#64;Quiluangedacosta12</sub> | **7** | 11 | <sub>Angola Luanda</sub> |
 | 888 | [Anabelmo Feijó](https://github.com/anabelmofeijo) <sub>&#64;anabelmofeijo</sub> | **7** | 10 | <sub>Angola - Luanda</sub> |
 | 889 | [William Dev3](https://github.com/devwilliam904-maker) <sub>&#64;devwilliam904-maker</sub> | **7** | 9 | <sub>Angola/Namibe/Moçâmedes</sub> |
-| 890 | [Alberto Jone João](https://github.com/alberto-jone) <sub>&#64;alberto-jone</sub> | **7** | 8 | <sub>Angola</sub> |
-| 891 | [Amâncio Sassamba](https://github.com/AmancioSass) <sub>&#64;AmancioSass</sub> | **7** | 8 | <sub>Luanda, Angola</sub> |
-| 892 | [Aparecido Manuel](https://github.com/CiprianoAp) <sub>&#64;CiprianoAp</sub> | **7** | 8 | <sub>Luanda, Angola.</sub> |
-| 893 | [Martinho Nascimento](https://github.com/Magia19) <sub>&#64;Magia19</sub> | **7** | 8 | <sub>Angola,Benguela,Lobito</sub> |
-| 894 | [Vagne Zau Lelo](https://github.com/VagneLelo) <sub>&#64;VagneLelo</sub> | **7** | 8 | <sub>Lubango, Angola</sub> |
-| 895 | [Bráulio Dos Santos](https://github.com/braulio-dos-santos) <sub>&#64;braulio-dos-santos</sub> | **7** | 7 | <sub>Angola, Luanda</sub> |
-| 896 | [Fernando Nunes FN](https://github.com/fernandonunes-fn) <sub>&#64;fernandonunes-fn</sub> | **7** | 7 | <sub>Luanda, Angola</sub> |
-| 897 | [Isaías Sebastião](https://github.com/isaiassebastiao) <sub>&#64;isaiassebastiao</sub> | **7** | 7 | <sub>Luanda</sub> |
-| 898 | [jda-cost](https://github.com/jda-cost) <sub>&#64;jda-cost</sub> | **7** | 7 | <sub>Angola</sub> |
+| 890 | [Joana da Costa](https://github.com/jda-cost) <sub>&#64;jda-cost</sub> | **7** | 9 | <sub>Angola</sub> |
+| 891 | [Alberto Jone João](https://github.com/alberto-jone) <sub>&#64;alberto-jone</sub> | **7** | 8 | <sub>Angola</sub> |
+| 892 | [Amâncio Sassamba](https://github.com/AmancioSass) <sub>&#64;AmancioSass</sub> | **7** | 8 | <sub>Luanda, Angola</sub> |
+| 893 | [Aparecido Manuel](https://github.com/CiprianoAp) <sub>&#64;CiprianoAp</sub> | **7** | 8 | <sub>Luanda, Angola.</sub> |
+| 894 | [Martinho Nascimento](https://github.com/Magia19) <sub>&#64;Magia19</sub> | **7** | 8 | <sub>Angola,Benguela,Lobito</sub> |
+| 895 | [Vagne Zau Lelo](https://github.com/VagneLelo) <sub>&#64;VagneLelo</sub> | **7** | 8 | <sub>Lubango, Angola</sub> |
+| 896 | [Bráulio Dos Santos](https://github.com/braulio-dos-santos) <sub>&#64;braulio-dos-santos</sub> | **7** | 7 | <sub>Angola, Luanda</sub> |
+| 897 | [Fernando Nunes FN](https://github.com/fernandonunes-fn) <sub>&#64;fernandonunes-fn</sub> | **7** | 7 | <sub>Luanda, Angola</sub> |
+| 898 | [Isaías Sebastião](https://github.com/isaiassebastiao) <sub>&#64;isaiassebastiao</sub> | **7** | 7 | <sub>Luanda</sub> |
 | 899 | [José Fernando](https://github.com/joseavfernando) <sub>&#64;joseavfernando</sub> | **7** | 7 | <sub>Luanda</sub> |
 | 900 | [Kluivert Gaspar Germano](https://github.com/kluivertgermano) <sub>&#64;kluivertgermano</sub> | **7** | 7 | <sub>Angola, Luanda</sub> |
 | 901 | [Amaral Salgado](https://github.com/amaralsalgado) <sub>&#64;amaralsalgado</sub> | **7** | 6 | <sub>Angola</sub> |

@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/dgfigueroa29"><img src="https://avatars.githubusercontent.com/u/19398268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgfigueroa29"><b>David Figueroa</b></a><br><sub>&#64;dgfigueroa29</sub></td>
-<td align="right"><b>889</b></td>
+<td align="right"><b>887</b></td>
 <td align="right">27</td>
 <td><sub>Mendoza, Argentina</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/deanmlittle"><img src="https://avatars.githubusercontent.com/u/10921578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deanmlittle"><b>Dean 利迪恩</b></a><br><sub>&#64;deanmlittle</sub></td>
-<td align="right"><b>842</b></td>
+<td align="right"><b>843</b></td>
 <td align="right">125</td>
 <td><sub>Formosa</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/LucioFex"><img src="https://avatars.githubusercontent.com/u/63211038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LucioFex"><b>Luciano Esteban</b></a><br><sub>&#64;LucioFex</sub></td>
-<td align="right"><b>790</b></td>
+<td align="right"><b>789</b></td>
 <td align="right">69</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -235,21 +235,21 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/fedebayer"><img src="https://avatars.githubusercontent.com/u/89879671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fedebayer"><b>Fedebayer</b></a><br><sub>&#64;fedebayer</sub></td>
-<td align="right"><b>724</b></td>
+<td align="right"><b>721</b></td>
 <td align="right">25</td>
 <td><sub>Tandil, Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/palonza"><img src="https://avatars.githubusercontent.com/u/192836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/palonza"><b>Jоsé P. Alоnza</b></a><br><sub>&#64;palonza</sub></td>
-<td align="right"><b>704</b></td>
+<td align="right"><b>706</b></td>
 <td align="right">87</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/imlauera"><img src="https://avatars.githubusercontent.com/u/44532811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imlauera"><b>Andrés Imlauer</b></a><br><sub>&#64;imlauera</sub></td>
-<td align="right"><b>695</b></td>
+<td align="right"><b>696</b></td>
 <td align="right">74</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/alexiarstein"><img src="https://avatars.githubusercontent.com/u/88803801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexiarstein"><b>Alexia</b></a><br><sub>&#64;alexiarstein</sub></td>
-<td align="right"><b>683</b></td>
+<td align="right"><b>684</b></td>
 <td align="right">35</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Axel-07"><img src="https://avatars.githubusercontent.com/u/69872620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Axel-07"><b>Axel Riveros</b></a><br><sub>&#64;Axel-07</sub></td>
-<td align="right"><b>666</b></td>
+<td align="right"><b>665</b></td>
 <td align="right">32</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -305,14 +305,14 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/asterite"><img src="https://avatars.githubusercontent.com/u/209371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asterite"><b>Ary Borenszweig</b></a><br><sub>&#64;asterite</sub></td>
-<td align="right"><b>634</b></td>
+<td align="right"><b>635</b></td>
 <td align="right">117</td>
 <td><sub>Córdoba, Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/62Javi"><img src="https://avatars.githubusercontent.com/u/115485014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/62Javi"><b>Castro Cope Sixto Javier</b></a><br><sub>&#64;62Javi</sub></td>
-<td align="right"><b>616</b></td>
+<td align="right"><b>614</b></td>
 <td align="right">3</td>
 <td><sub>Buenos Aires</sub></td>
 </tr>
@@ -346,24 +346,24 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/mateolafalce"><img src="https://avatars.githubusercontent.com/u/98977436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mateolafalce"><b>Mateo Lafalce</b></a><br><sub>&#64;mateolafalce</sub></td>
-<td align="right"><b>586</b></td>
-<td align="right">86</td>
-<td><sub>Argentina</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/valpackett"><img src="https://avatars.githubusercontent.com/u/208340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valpackett"><b>Val Packett</b></a><br><sub>&#64;valpackett</sub></td>
 <td align="right"><b>585</b></td>
 <td align="right">405</td>
 <td><sub>Argentina ⭐⭐⭐</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Drako01"><img src="https://avatars.githubusercontent.com/u/88512335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Drako01"><b>Alejandro Daniel Di Stefano</b></a><br><sub>&#64;Drako01</sub></td>
 <td align="right"><b>583</b></td>
 <td align="right">158</td>
 <td><sub>Quilmes</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/mateolafalce"><img src="https://avatars.githubusercontent.com/u/98977436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mateolafalce"><b>Mateo Lafalce</b></a><br><sub>&#64;mateolafalce</sub></td>
+<td align="right"><b>583</b></td>
+<td align="right">87</td>
+<td><sub>Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>

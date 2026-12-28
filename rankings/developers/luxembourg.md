@@ -912,15 +912,15 @@
 | 270 | [Gavin Panella](https://github.com/allenap) <sub>&#64;allenap</sub> | **24** | 38 | <sub>Luxembourg</sub> |
 | 271 | [buse](https://github.com/busedagidir) <sub>&#64;busedagidir</sub> | **24** | 37 | <sub>Luxembourg</sub> |
 | 272 | [Marcos Vinicius Thibes Kemer](https://github.com/mircothibes) <sub>&#64;mircothibes</sub> | **24** | 28 | <sub>Luxembourg</sub> |
-| 273 | [Jason Rebelo](https://github.com/igotinfected) <sub>&#64;igotinfected</sub> | **24** | 19 | <sub>Luxembourg</sub> |
-| 274 | [Grégory Nain](https://github.com/gnain) <sub>&#64;gnain</sub> | **24** | 14 | <sub>Luxembourg, Luxembourg</sub> |
-| 275 | [Süleyman GÜNDÜZ](https://github.com/suleymangunduzz) <sub>&#64;suleymangunduzz</sub> | **24** | 11 | <sub>Luxembourg</sub> |
-| 276 | [Djessy Engo](https://github.com/fixiple) <sub>&#64;fixiple</sub> | **24** | 4 | <sub>Luxembourg</sub> |
-| 277 | [Gabriel Pellegrino da Silva](https://github.com/gpspelle) <sub>&#64;gpspelle</sub> | **23** | 66 | <sub>Luxembourg, Luxembourg</sub> |
-| 278 | [Sarp Güney Başaraner](https://github.com/sgbasaraner) <sub>&#64;sgbasaraner</sub> | **23** | 58 | <sub>Luxembourg</sub> |
-| 279 | [Sam Afshari](https://github.com/samafshari) <sub>&#64;samafshari</sub> | **23** | 55 | <sub>Luxembourg</sub> |
-| 280 | [Ali AZARY](https://github.com/ali-azary) <sub>&#64;ali-azary</sub> | **23** | 36 | <sub>Luxembourg</sub> |
-| 281 | [Prasan Yapa](https://github.com/CyraxSector) <sub>&#64;CyraxSector</sub> | **23** | 28 | <sub>Luxembourg</sub> |
+| 273 | [Grégory Nain](https://github.com/gnain) <sub>&#64;gnain</sub> | **24** | 14 | <sub>Luxembourg, Luxembourg</sub> |
+| 274 | [Süleyman GÜNDÜZ](https://github.com/suleymangunduzz) <sub>&#64;suleymangunduzz</sub> | **24** | 11 | <sub>Luxembourg</sub> |
+| 275 | [Djessy Engo](https://github.com/fixiple) <sub>&#64;fixiple</sub> | **24** | 4 | <sub>Luxembourg</sub> |
+| 276 | [Gabriel Pellegrino da Silva](https://github.com/gpspelle) <sub>&#64;gpspelle</sub> | **23** | 66 | <sub>Luxembourg, Luxembourg</sub> |
+| 277 | [Sarp Güney Başaraner](https://github.com/sgbasaraner) <sub>&#64;sgbasaraner</sub> | **23** | 58 | <sub>Luxembourg</sub> |
+| 278 | [Sam Afshari](https://github.com/samafshari) <sub>&#64;samafshari</sub> | **23** | 55 | <sub>Luxembourg</sub> |
+| 279 | [Ali AZARY](https://github.com/ali-azary) <sub>&#64;ali-azary</sub> | **23** | 36 | <sub>Luxembourg</sub> |
+| 280 | [Prasan Yapa](https://github.com/CyraxSector) <sub>&#64;CyraxSector</sub> | **23** | 28 | <sub>Luxembourg</sub> |
+| 281 | [Jason Rebelo](https://github.com/igotinfected) <sub>&#64;igotinfected</sub> | **23** | 19 | <sub>Luxembourg</sub> |
 | 282 | [Michel Barnich](https://github.com/michelbarnich) <sub>&#64;michelbarnich</sub> | **23** | 17 | <sub>Luxembourg</sub> |
 | 283 | [Xavi](https://github.com/xavion-lux) <sub>&#64;xavion-lux</sub> | **23** | 16 | <sub>Luxembourg</sub> |
 | 284 | [Yves Thommes](https://github.com/wickeddoc) <sub>&#64;wickeddoc</sub> | **23** | 15 | <sub>Luxembourg</sub> |
@@ -1680,8 +1680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,718 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 108 of 144 in round 1.
+- Organizations are excluded. 1,719 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 111 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

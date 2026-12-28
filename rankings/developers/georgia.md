@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/muladz3gio"><img src="https://avatars.githubusercontent.com/u/153388774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muladz3gio"><b>muladz3gio</b></a><br><sub>&#64;muladz3gio</sub></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>738</b></td>
 <td align="right">14</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/dachi-khelashvili"><img src="https://avatars.githubusercontent.com/u/147818014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dachi-khelashvili"><b>Dachi Khelashvili</b></a><br><sub>&#64;dachi-khelashvili</sub></td>
-<td align="right"><b>732</b></td>
+<td align="right"><b>733</b></td>
 <td align="right">24</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -1683,7 +1683,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,399 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 62 of 166 in round 2.
+- **Location discovery:** term 65 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/anefzaoui"><img src="https://avatars.githubusercontent.com/u/1832078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anefzaoui"><b>Ahmed Nefzaoui</b></a><br><sub>&#64;anefzaoui · 679 followers</sub></td>
+<td><a href="https://github.com/anefzaoui"><img src="https://avatars.githubusercontent.com/u/1832078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anefzaoui"><b>Ahmed Nefzaoui</b></a><br><sub>&#64;anefzaoui · 686 followers</sub></td>
 <td align="right"><b>3,077</b></td>
 <td align="right">1,423</td>
 <td align="right">1,087</td>
@@ -946,13 +946,13 @@
 | 110 | [Mohamed Adam](https://github.com/Ramahadam) <sub>&#64;Ramahadam</sub> | **965** | 650 | 128 | 5 | 173 |
 | 111 | [Ahmed Haitham](https://github.com/Ahmed-HA-RE) <sub>&#64;Ahmed-HA-RE</sub> | **963** | 951 | 6 | 0 | 0 |
 | 112 | [Yasmeen&#95;Azmat](https://github.com/yasmeenmh90-beep) <sub>&#64;yasmeenmh90-beep</sub> | **949** | 882 | 22 | 0 | 0 |
-| 113 | [Ar3love](https://github.com/arelove) <sub>&#64;arelove</sub> | **941** | 714 | 190 | 16 | 4 |
-| 114 | [Kareem Elbahrawy](https://github.com/kareemaly) <sub>&#64;kareemaly</sub> | **928** | 922 | 1 | 0 | 0 |
-| 115 | [Lalman](https://github.com/lalman-dev) <sub>&#64;lalman-dev</sub> | **925** | 894 | 11 | 0 | 0 |
-| 116 | [Zuhair Halawa](https://github.com/zuhairhalawa) <sub>&#64;zuhairhalawa</sub> | **908** | 616 | 208 | 6 | 0 |
-| 117 | [Ziron Pro](https://github.com/zironpro) <sub>&#64;zironpro</sub> | **897** | 854 | 4 | 0 | 0 |
-| 118 | [Skyf0l](https://github.com/skyf0l) <sub>&#64;skyf0l</sub> | **882** | 634 | 179 | 3 | 35 |
-| 119 | [Ercin Dedeoglu](https://github.com/ErcinDedeoglu) <sub>&#64;ErcinDedeoglu</sub> | **874** | 782 | 26 | 0 | 35 |
+| 113 | [Ercin Dedeoglu](https://github.com/ErcinDedeoglu) <sub>&#64;ErcinDedeoglu</sub> | **941** | 848 | 26 | 0 | 38 |
+| 114 | [Ar3love](https://github.com/arelove) <sub>&#64;arelove</sub> | **941** | 714 | 190 | 16 | 4 |
+| 115 | [Kareem Elbahrawy](https://github.com/kareemaly) <sub>&#64;kareemaly</sub> | **928** | 922 | 1 | 0 | 0 |
+| 116 | [Lalman](https://github.com/lalman-dev) <sub>&#64;lalman-dev</sub> | **925** | 894 | 11 | 0 | 0 |
+| 117 | [Zuhair Halawa](https://github.com/zuhairhalawa) <sub>&#64;zuhairhalawa</sub> | **908** | 616 | 208 | 6 | 0 |
+| 118 | [Ziron Pro](https://github.com/zironpro) <sub>&#64;zironpro</sub> | **897** | 854 | 4 | 0 | 0 |
+| 119 | [Skyf0l](https://github.com/skyf0l) <sub>&#64;skyf0l</sub> | **882** | 634 | 179 | 3 | 35 |
 | 120 | [akshat sharma](https://github.com/akshatcoder-hash) <sub>&#64;akshatcoder-hash</sub> | **866** | 726 | 81 | 2 | 16 |
 | 121 | [Furqan Khan](https://github.com/fk219) <sub>&#64;fk219</sub> | **860** | 832 | 10 | 0 | 0 |
 | 122 | [Ibrahim Elrouby](https://github.com/Ibrahim-3d) <sub>&#64;Ibrahim-3d</sub> | **860** | 729 | 84 | 7 | 17 |

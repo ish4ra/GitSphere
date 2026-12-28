@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/tuanductran"><img src="https://avatars.githubusercontent.com/u/69758022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuanductran"><b>Tuan Duc Tran</b></a><br><sub>&#64;tuanductran · 608 followers</sub></td>
+<td><a href="https://github.com/tuanductran"><img src="https://avatars.githubusercontent.com/u/69758022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuanductran"><b>Tuan Duc Tran</b></a><br><sub>&#64;tuanductran · 607 followers</sub></td>
 <td align="right"><b>3,679</b></td>
 <td align="right">2,294</td>
 <td align="right">1,127</td>
@@ -952,10 +952,10 @@
 | 116 | [Đào Hoàng Sơn](https://github.com/daohoangson) <sub>&#64;daohoangson</sub> | **1,340** | 1,201 | 102 | 18 | 5 |
 | 117 | [Duy Huynh](https://github.com/vndee) <sub>&#64;vndee</sub> | **1,337** | 1,201 | 104 | 2 | 11 |
 | 118 | [Hulk](https://github.com/Huc06) <sub>&#64;Huc06</sub> | **1,314** | 1,010 | 218 | 4 | 59 |
-| 119 | [Pham Thi Quynh Anh](https://github.com/anh0701) <sub>&#64;anh0701</sub> | **1,291** | 1,140 | 105 | 0 | 18 |
-| 120 | [Đỗ Khắc Gia Khoa](https://github.com/Dokhacgiakhoa) <sub>&#64;Dokhacgiakhoa</sub> | **1,290** | 1,089 | 61 | 10 | 80 |
-| 121 | [Pham Thanh Tu](https://github.com/tubackkhoa) <sub>&#64;tubackkhoa</sub> | **1,287** | 1,264 | 5 | 2 | 0 |
-| 122 | [Huy Doan](https://github.com/ba0f3) <sub>&#64;ba0f3</sub> | **1,279** | 828 | 305 | 6 | 73 |
+| 119 | [Huy Doan](https://github.com/ba0f3) <sub>&#64;ba0f3</sub> | **1,299** | 845 | 307 | 6 | 73 |
+| 120 | [Pham Thi Quynh Anh](https://github.com/anh0701) <sub>&#64;anh0701</sub> | **1,291** | 1,140 | 105 | 0 | 18 |
+| 121 | [Đỗ Khắc Gia Khoa](https://github.com/Dokhacgiakhoa) <sub>&#64;Dokhacgiakhoa</sub> | **1,290** | 1,089 | 61 | 10 | 80 |
+| 122 | [Pham Thanh Tu](https://github.com/tubackkhoa) <sub>&#64;tubackkhoa</sub> | **1,287** | 1,264 | 5 | 2 | 0 |
 | 123 | [Orange Pi Vietnam](https://github.com/thanhtantran) <sub>&#64;thanhtantran</sub> | **1,262** | 575 | 20 | 1 | 610 |
 | 124 | [Trieu Nguyen](https://github.com/trieu) <sub>&#64;trieu</sub> | **1,235** | 1,164 | 25 | 20 | 0 |
 | 125 | [Ngoc Quach (Bono)](https://github.com/ngocxxu) <sub>&#64;ngocxxu</sub> | **1,235** | 994 | 92 | 2 | 140 |
@@ -1070,11 +1070,11 @@
 | 234 | [LE VAN THANH](https://github.com/zerolethanh) <sub>&#64;zerolethanh</sub> | **686** | 630 | 22 | 0 | 1 |
 | 235 | [nguyenhothanhtam](https://github.com/nguyenhothanhtam0709) <sub>&#64;nguyenhothanhtam0709</sub> | **677** | 399 | 259 | 0 | 1 |
 | 236 | [Dương Xuân Bách](https://github.com/DngBack) <sub>&#64;DngBack</sub> | **676** | 550 | 32 | 0 | 0 |
-| 237 | [nhattran998](https://github.com/nhattran998) <sub>&#64;nhattran998</sub> | **675** | 571 | 39 | 15 | 15 |
-| 238 | [stdpi](https://github.com/hUwUtao) <sub>&#64;hUwUtao</sub> | **674** | 603 | 36 | 0 | 2 |
-| 239 | [Tan T](https://github.com/tant) <sub>&#64;tant</sub> | **672** | 574 | 30 | 0 | 30 |
-| 240 | [Kristen T. Tran](https://github.com/kristentr) <sub>&#64;kristentr</sub> | **667** | 152 | 430 | 28 | 11 |
-| 241 | [Nhật Minh(OnTop)](https://github.com/ontopcommunity) <sub>&#64;ontopcommunity</sub> | **666** | 606 | 0 | 0 | 0 |
+| 237 | [stdpi](https://github.com/hUwUtao) <sub>&#64;hUwUtao</sub> | **674** | 603 | 36 | 0 | 2 |
+| 238 | [Tan T](https://github.com/tant) <sub>&#64;tant</sub> | **672** | 574 | 30 | 0 | 30 |
+| 239 | [Kristen T. Tran](https://github.com/kristentr) <sub>&#64;kristentr</sub> | **667** | 152 | 430 | 28 | 11 |
+| 240 | [Nhật Minh(OnTop)](https://github.com/ontopcommunity) <sub>&#64;ontopcommunity</sub> | **666** | 606 | 0 | 0 | 0 |
+| 241 | [nhattran998](https://github.com/nhattran998) <sub>&#64;nhattran998</sub> | **666** | 570 | 39 | 15 | 14 |
 | 242 | [Bang Nguyen](https://github.com/khanhbang03) <sub>&#64;khanhbang03</sub> | **661** | 560 | 0 | 0 | 0 |
 | 243 | [Tuan Anh Tran](https://github.com/tuananh) <sub>&#64;tuananh</sub> | **660** | 618 | 6 | 0 | 6 |
 | 244 | [Em Dinh](https://github.com/ace53thntu) <sub>&#64;ace53thntu</sub> | **658** | 330 | 324 | 0 | 0 |

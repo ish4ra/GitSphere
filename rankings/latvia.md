@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/cliweb84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cliweb84/bakoma-tex"><b>cliweb84/bakoma-tex</b></a><br><sub>Bakoma Tex; LaTeX and TeX document editor for Windows; syntax highlighting, spell checking, PDF export, project managem…</sub></td>
-<td align="right"><b>608</b></td>
+<td align="right"><b>631</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -739,7 +739,7 @@
 | Shell | 7 | ███▊ | 12k | #6 <a href="https://github.com/ONLYOFFICE/DocumentServer">ONLYOFFICE/DocumentServer</a> |
 | PHP | 7 | ███▊ | 6.0k | #15 <a href="https://github.com/YahnisElsts/plugin-update-checker">YahnisElsts/plugin-update-checker</a> |
 | C++ | 6 | ███▎ | 3.5k | #27 <a href="https://github.com/elnormous/ouzel">elnormous/ouzel</a> |
-| Rust | 6 | ███▎ | 2.9k | #41 <a href="https://github.com/yarlson/lnk">yarlson/lnk</a> |
+| Rust | 6 | ███▎ | 3.0k | #41 <a href="https://github.com/yarlson/lnk">yarlson/lnk</a> |
 | Swift | 5 | ██▋ | 4.7k | #9 <a href="https://github.com/ChiliLabs/CHIPageControl">ChiliLabs/CHIPageControl</a> |
 | Go | 4 | ██▏ | 2.2k | #19 <a href="https://github.com/joomcode/errorx">joomcode/errorx</a> |
 | C | 3 | █▋ | 5.3k | #13 <a href="https://github.com/tostercx/GTAO_Booster_PoC">tostercx/GTAO&#95;Booster&#95;PoC</a> |
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 266 stars; 150 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 43 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

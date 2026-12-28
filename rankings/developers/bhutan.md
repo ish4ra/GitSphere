@@ -831,8 +831,8 @@
 | 197 | [Dependra Basnet](https://github.com/dependrabas) <sub>&#64;dependrabas</sub> | **1** | 63 | <sub>Thimphu</sub> |
 | 198 | [Ngawang](https://github.com/ntdorji) <sub>&#64;ntdorji</sub> | **1** | 42 | <sub>Thimphu, Bhutan</sub> |
 | 199 | [Jigme Tharchen](https://github.com/Jigme96-BHU) <sub>&#64;Jigme96-BHU</sub> | **1** | 39 | <sub>Thimphu</sub> |
-| 200 | [Pramod Tamang](https://github.com/pramodtng) <sub>&#64;pramodtng</sub> | **1** | 36 | <sub>Thimphu, Bhutan</sub> |
-| 201 | [JigmeZ](https://github.com/JigmeZ) <sub>&#64;JigmeZ</sub> | **1** | 35 | <sub>Thimphu, Bhutan</sub> |
+| 200 | [JigmeZ](https://github.com/JigmeZ) <sub>&#64;JigmeZ</sub> | **1** | 36 | <sub>Thimphu, Bhutan</sub> |
+| 201 | [Pramod Tamang](https://github.com/pramodtng) <sub>&#64;pramodtng</sub> | **1** | 36 | <sub>Thimphu, Bhutan</sub> |
 | 202 | [Yogesh Sharma](https://github.com/Y0geshsharma) <sub>&#64;Y0geshsharma</sub> | **1** | 34 | <sub>Samtse,Bhutan</sub> |
 | 203 | [Tashi](https://github.com/tsheringtashi) <sub>&#64;tsheringtashi</sub> | **1** | 32 | <sub>Bhutan</sub> |
 | 204 | [Ugyen Norbu](https://github.com/UgyenNorbu) <sub>&#64;UgyenNorbu</sub> | **1** | 25 | <sub>Thimphu</sub> |

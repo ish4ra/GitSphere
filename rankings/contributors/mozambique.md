@@ -350,19 +350,19 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Antonio-Sitoe"><img src="https://avatars.githubusercontent.com/u/72309855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Sitoe"><b>Antonio Sitoe</b></a><br><sub>&#64;Antonio-Sitoe · 92 followers</sub></td>
-<td align="right"><b>459</b></td>
-<td align="right">441</td>
-<td align="right">7</td>
+<td><a href="https://github.com/ArcidesFerrao"><img src="https://avatars.githubusercontent.com/u/124885214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArcidesFerrao"><b>Arcides Ferrao</b></a><br><sub>&#64;ArcidesFerrao · 4 followers</sub></td>
+<td align="right"><b>458</b></td>
+<td align="right">437</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/ArcidesFerrao"><img src="https://avatars.githubusercontent.com/u/124885214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArcidesFerrao"><b>Arcides Ferrao</b></a><br><sub>&#64;ArcidesFerrao · 4 followers</sub></td>
-<td align="right"><b>458</b></td>
-<td align="right">437</td>
-<td align="right">3</td>
+<td><a href="https://github.com/Antonio-Sitoe"><img src="https://avatars.githubusercontent.com/u/72309855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Sitoe"><b>Antonio Sitoe</b></a><br><sub>&#64;Antonio-Sitoe · 92 followers</sub></td>
+<td align="right"><b>452</b></td>
+<td align="right">436</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

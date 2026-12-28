@@ -761,7 +761,7 @@
 | 127 | [Torfik07](https://github.com/Torfik07) <sub>&#64;Torfik07</sub> | **2** | 0 | <sub>Niger</sub> |
 | 128 | [zeud](https://github.com/zeud) <sub>&#64;zeud</sub> | **1** | 61 | <sub>Niamey/Niger</sub> |
 | 129 | [Omar Farouk](https://github.com/Phnix01) <sub>&#64;Phnix01</sub> | **1** | 46 | <sub>Niger</sub> |
-| 130 | [Mohamed Adoungouss Ibrahim](https://github.com/Life-Is-Nothing) <sub>&#64;Life-Is-Nothing</sub> | **1** | 42 | <sub>Niamey, Niger</sub> |
+| 130 | [Mohamed Adoungouss Ibrahim](https://github.com/Life-Is-Nothing) <sub>&#64;Life-Is-Nothing</sub> | **1** | 43 | <sub>Niamey, Niger</sub> |
 | 131 | [NETMORPHUS](https://github.com/netmophus) <sub>&#64;netmophus</sub> | **1** | 42 | <sub>Niamey</sub> |
 | 132 | [Souleymane Abdou](https://github.com/ahsouleymane) <sub>&#64;ahsouleymane</sub> | **1** | 41 | <sub>Banifandou, Niamey</sub> |
 | 133 | [Aboubacar Youssif](https://github.com/youss-uiux) <sub>&#64;youss-uiux</sub> | **1** | 35 | <sub>Niamey Niger</sub> |

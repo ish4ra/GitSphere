@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/amosjyng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amosjyng/langchain-visualizer"><b>amosjyng/langchain-visualizer</b></a><br><sub>Visualization and debugging tool for LangChain workflows</sub></td>
-<td align="right"><b>736</b></td>
+<td align="right"><b>737</b></td>
 <td align="right">48</td>
 <td>Python</td>
 </tr>
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 42 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 36 of 174 in round 2.
+- **Location discovery:** term 38 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

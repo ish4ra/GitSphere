@@ -135,11 +135,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/tacheraSasi"><img src="https://avatars.githubusercontent.com/u/141908385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tacheraSasi"><b>Tach</b></a><br><sub>&#64;tacheraSasi · 94 followers</sub></td>
-<td align="right"><b>3,904</b></td>
-<td align="right">3,148</td>
-<td align="right">246</td>
-<td align="right">37</td>
-<td align="right">387</td>
+<td align="right"><b>3,800</b></td>
+<td align="right">3,053</td>
+<td align="right">247</td>
+<td align="right">32</td>
+<td align="right">383</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -161,20 +161,20 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/APKnation"><b>apknation</b></a><br><sub>&#64;APKnation · 117 followers</sub></td>
+<td align="right"><b>3,441</b></td>
+<td align="right">3,371</td>
+<td align="right">20</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/klaus-gudy"><img src="https://avatars.githubusercontent.com/u/84222795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klaus-gudy"><b>Goodluck Madadi</b></a><br><sub>&#64;klaus-gudy · 23 followers</sub></td>
 <td align="right"><b>3,305</b></td>
 <td align="right">3,285</td>
 <td align="right">1</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/APKnation"><b>apknation</b></a><br><sub>&#64;APKnation · 117 followers</sub></td>
-<td align="right"><b>3,256</b></td>
-<td align="right">3,204</td>
-<td align="right">5</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1874,7 +1874,7 @@
 | 4 | [Mwijay Davie](https://github.com/mwijay12) <sub>&#64;mwijay12</sub> | **346** | #20 |
 | 5 | [Gideonamani A. Marress](https://github.com/Gideonamani) <sub>&#64;Gideonamani</sub> | **338** | #23 |
 | 6 | [festomanolo](https://github.com/festomanolo) <sub>&#64;festomanolo</sub> | **319** | #7 |
-| 7 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **246** | #13 |
+| 7 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **247** | #13 |
 | 8 | [MANENO ABDALLAH MGWAMI](https://github.com/mgwman006) <sub>&#64;mgwman006</sub> | **246** | #106 |
 | 9 | [Alpha Kihega](https://github.com/Kihega) <sub>&#64;Kihega</sub> | **205** | #59 |
 | 10 | [Oscar Olotu](https://github.com/Olaw2jr) <sub>&#64;Olaw2jr</sub> | **200** | #119 |
@@ -1895,7 +1895,7 @@
 | 7 | [Ayubu Kayange](https://github.com/Kayange123) <sub>&#64;Kayange123</sub> | **58** | #75 |
 | 8 | [RONALD HENRY CHAULA](https://github.com/ronaldchaula) <sub>&#64;ronaldchaula</sub> | **44** | #107 |
 | 9 | [robertanold](https://github.com/robertanold36) <sub>&#64;robertanold36</sub> | **39** | #234 |
-| 10 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **37** | #13 |
+| 10 | [Emmanuel Evance](https://github.com/mtuchi) <sub>&#64;mtuchi</sub> | **36** | #264 |
 
 </details>
 
@@ -1905,7 +1905,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Felix Haule](https://github.com/felix202422) <sub>&#64;felix202422</sub> | **400** | #61 |
-| 🥈 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **387** | #13 |
+| 🥈 | [Tach](https://github.com/tacheraSasi) <sub>&#64;tacheraSasi</sub> | **383** | #13 |
 | 🥉 | [Gideonamani A. Marress](https://github.com/Gideonamani) <sub>&#64;Gideonamani</sub> | **278** | #23 |
 | 4 | [festomanolo](https://github.com/festomanolo) <sub>&#64;festomanolo</sub> | **232** | #7 |
 | 5 | [Dotto Mtundu](https://github.com/mtundudev) <sub>&#64;mtundudev</sub> | **124** | #93 |

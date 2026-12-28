@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/techyourchance"><img src="https://avatars.githubusercontent.com/u/12713429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techyourchance"><b>TechYourChance</b></a><br><sub>&#64;techyourchance</sub></td>
-<td align="right"><b>711</b></td>
+<td align="right"><b>710</b></td>
 <td align="right">26</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/goldshtn"><img src="https://avatars.githubusercontent.com/u/1685437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goldshtn"><b>Sasha Goldshtein</b></a><br><sub>&#64;goldshtn</sub></td>
-<td align="right"><b>591</b></td>
+<td align="right"><b>590</b></td>
 <td align="right">50</td>
 <td><sub>Kfar Saba, Israel</sub></td>
 </tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaypal5"><b>Shay Palachy-Affek</b></a><br><sub>&#64;shaypal5</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>252</b></td>
 <td align="right">75</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -1085,15 +1085,15 @@
 | 443 | [Sasha Khamkov](https://github.com/sanusart) <sub>&#64;sanusart</sub> | **61** | 52 | <sub>Jerusalem, Israel</sub> |
 | 444 | [Ariel Ben-Yehuda](https://github.com/arielb1) <sub>&#64;arielb1</sub> | **61** | 46 | <sub>Israel</sub> |
 | 445 | [Nertigel](https://github.com/nertigel) <sub>&#64;nertigel</sub> | **61** | 39 | <sub>Israel</sub> |
-| 446 | [Ron Melkhior](https://github.com/RonMelkhior) <sub>&#64;RonMelkhior</sub> | **61** | 10 | <sub>Israel</sub> |
-| 447 | [Andrey Mavlyanov](https://github.com/amavlyanov) <sub>&#64;amavlyanov</sub> | **61** | 2 | <sub>Rishon LeZion, Israel</sub> |
-| 448 | [Ant Weiss](https://github.com/antweiss) <sub>&#64;antweiss</sub> | **60** | 140 | <sub>Israel</sub> |
-| 449 | [Chayim](https://github.com/chayim) <sub>&#64;chayim</sub> | **60** | 117 | <sub>Israel</sub> |
-| 450 | [Anton Drukh](https://github.com/adrukh) <sub>&#64;adrukh</sub> | **60** | 53 | <sub>Tel Aviv, Israel</sub> |
-| 451 | [Shilo Magen](https://github.com/shilomagen) <sub>&#64;shilomagen</sub> | **60** | 46 | <sub>Tel Aviv, Israel</sub> |
-| 452 | [Helton Wernik](https://github.com/heltonWernik) <sub>&#64;heltonWernik</sub> | **60** | 35 | <sub>Israel</sub> |
-| 453 | [Idan Adar](https://github.com/IdanAdar) <sub>&#64;IdanAdar</sub> | **60** | 17 | <sub>Israel</sub> |
-| 454 | [Rabeeh Khoury](https://github.com/rabeeh) <sub>&#64;rabeeh</sub> | **60** | 12 | <sub>Yokneam, Israel</sub> |
+| 446 | [Andrey Mavlyanov](https://github.com/amavlyanov) <sub>&#64;amavlyanov</sub> | **61** | 2 | <sub>Rishon LeZion, Israel</sub> |
+| 447 | [Ant Weiss](https://github.com/antweiss) <sub>&#64;antweiss</sub> | **60** | 140 | <sub>Israel</sub> |
+| 448 | [Chayim](https://github.com/chayim) <sub>&#64;chayim</sub> | **60** | 117 | <sub>Israel</sub> |
+| 449 | [Anton Drukh](https://github.com/adrukh) <sub>&#64;adrukh</sub> | **60** | 53 | <sub>Tel Aviv, Israel</sub> |
+| 450 | [Shilo Magen](https://github.com/shilomagen) <sub>&#64;shilomagen</sub> | **60** | 46 | <sub>Tel Aviv, Israel</sub> |
+| 451 | [Helton Wernik](https://github.com/heltonWernik) <sub>&#64;heltonWernik</sub> | **60** | 35 | <sub>Israel</sub> |
+| 452 | [Idan Adar](https://github.com/IdanAdar) <sub>&#64;IdanAdar</sub> | **60** | 17 | <sub>Israel</sub> |
+| 453 | [Rabeeh Khoury](https://github.com/rabeeh) <sub>&#64;rabeeh</sub> | **60** | 12 | <sub>Yokneam, Israel</sub> |
+| 454 | [Ron Melkhior](https://github.com/RonMelkhior) <sub>&#64;RonMelkhior</sub> | **60** | 10 | <sub>Israel</sub> |
 | 455 | [Ziv Cohen &#124; ReddCrow](https://github.com/ReddCrow12) <sub>&#64;ReddCrow12</sub> | **60** | 5 | <sub>Israel</sub> |
 | 456 | [Baruch Even](https://github.com/baruch) <sub>&#64;baruch</sub> | **59** | 120 | <sub>Israel</sub> |
 | 457 | [Regev Brody](https://github.com/regevbr) <sub>&#64;regevbr</sub> | **59** | 108 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

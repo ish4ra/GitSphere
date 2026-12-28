@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/josip0920-zz"><img src="https://avatars.githubusercontent.com/u/90056738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josip0920-zz"><b>Josip Neretljak</b></a><br><sub>&#64;josip0920-zz</sub></td>
-<td align="right"><b>819</b></td>
+<td align="right"><b>818</b></td>
 <td align="right">31</td>
 <td><sub>Rijeka, Croatia</sub></td>
 </tr>

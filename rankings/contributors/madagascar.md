@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/Dokja620"><img src="https://avatars.githubusercontent.com/u/126552855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dokja620"><b>Axel RAKOTOARIVAO</b></a><br><sub>&#64;Dokja620 · 17 followers</sub></td>
+<td><a href="https://github.com/Dokja620"><img src="https://avatars.githubusercontent.com/u/126552855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dokja620"><b>Axel RAKOTOARIVAO</b></a><br><sub>&#64;Dokja620 · 18 followers</sub></td>
 <td align="right"><b>3,331</b></td>
 <td align="right">3,269</td>
 <td align="right">10</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavFilsDev"><b>F. Miharisoa David Fils RATIANDRAIBE</b></a><br><sub>&#64;DavFilsDev · 629 followers</sub></td>
+<td><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavFilsDev"><b>F. Miharisoa David Fils RATIANDRAIBE</b></a><br><sub>&#64;DavFilsDev · 627 followers</sub></td>
 <td align="right"><b>3,289</b></td>
 <td align="right">2,990</td>
 <td align="right">239</td>
@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/ChristianMDG"><img src="https://avatars.githubusercontent.com/u/170805449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristianMDG"><b>Christian RAVELOJAONA</b></a><br><sub>&#64;ChristianMDG · 20 followers</sub></td>
+<td><a href="https://github.com/ChristianMDG"><img src="https://avatars.githubusercontent.com/u/170805449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristianMDG"><b>Christian RAVELOJAONA</b></a><br><sub>&#64;ChristianMDG · 21 followers</sub></td>
 <td align="right"><b>1,639</b></td>
 <td align="right">1,319</td>
 <td align="right">263</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/MamitianaAntonio"><img src="https://avatars.githubusercontent.com/u/170424306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamitianaAntonio"><b>Antonio</b></a><br><sub>&#64;MamitianaAntonio · 17 followers</sub></td>
+<td><a href="https://github.com/MamitianaAntonio"><img src="https://avatars.githubusercontent.com/u/170424306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamitianaAntonio"><b>Antonio</b></a><br><sub>&#64;MamitianaAntonio · 18 followers</sub></td>
 <td align="right"><b>1,353</b></td>
 <td align="right">878</td>
 <td align="right">414</td>
@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/M4STERPIECEE"><img src="https://avatars.githubusercontent.com/u/100802430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M4STERPIECEE"><b>Michaël RAMANAMPAMONJY</b></a><br><sub>&#64;M4STERPIECEE · 14 followers</sub></td>
+<td><a href="https://github.com/M4STERPIECEE"><img src="https://avatars.githubusercontent.com/u/100802430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M4STERPIECEE"><b>Michaël RAMANAMPAMONJY</b></a><br><sub>&#64;M4STERPIECEE · 13 followers</sub></td>
 <td align="right"><b>939</b></td>
 <td align="right">657</td>
 <td align="right">246</td>
@@ -567,8 +567,8 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/RDH36"><img src="https://avatars.githubusercontent.com/u/60923484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RDH36"><b>Raymond Dzery Hago</b></a><br><sub>&#64;RDH36 · 4 followers</sub></td>
-<td align="right"><b>810</b></td>
-<td align="right">788</td>
+<td align="right"><b>811</b></td>
+<td align="right">789</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>

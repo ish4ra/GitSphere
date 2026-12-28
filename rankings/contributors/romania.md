@@ -630,9 +630,9 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/alexandru"><img src="https://avatars.githubusercontent.com/u/11753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandru"><b>Alexandru Nedelcu</b></a><br><sub>&#64;alexandru · 841 followers</sub></td>
-<td align="right"><b>1,992</b></td>
-<td align="right">1,769</td>
-<td align="right">115</td>
+<td align="right"><b>1,976</b></td>
+<td align="right">1,755</td>
+<td align="right">113</td>
 <td align="right">39</td>
 <td align="right">45</td>
 </tr>
@@ -692,15 +692,6 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/Gagniuc"><img src="https://avatars.githubusercontent.com/u/88835962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gagniuc"><b>Paul A. Gagniuc</b></a><br><sub>&#64;Gagniuc · 534 followers</sub></td>
-<td align="right"><b>1,845</b></td>
-<td align="right">1,830</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/megheaiulian"><img src="https://avatars.githubusercontent.com/u/1788114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/megheaiulian"><b>Meghea Iulian</b></a><br><sub>&#64;megheaiulian · 15 followers</sub></td>
 <td align="right"><b>1,839</b></td>
 <td align="right">1,257</td>
@@ -709,13 +700,22 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/CesarPetrescu"><img src="https://avatars.githubusercontent.com/u/19715406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CesarPetrescu"><b>CesarPetrescu</b></a><br><sub>&#64;CesarPetrescu · 28 followers</sub></td>
 <td align="right"><b>1,836</b></td>
 <td align="right">1,629</td>
 <td align="right">154</td>
 <td align="right">1</td>
 <td align="right">9</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/Gagniuc"><img src="https://avatars.githubusercontent.com/u/88835962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gagniuc"><b>Paul A. Gagniuc</b></a><br><sub>&#64;Gagniuc · 534 followers</sub></td>
+<td align="right"><b>1,834</b></td>
+<td align="right">1,819</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">78</td>

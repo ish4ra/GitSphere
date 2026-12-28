@@ -811,7 +811,7 @@
 | 177 | [christian belly NIMPAYE](https://github.com/NIMPAYE) <sub>&#64;NIMPAYE</sub> | **4** | 1 | <sub>Burundi</sub> |
 | 178 | [ciza Wells](https://github.com/Cizawells) <sub>&#64;Cizawells</sub> | **3** | 69 | <sub>Burundi</sub> |
 | 179 | [IdrissM](https://github.com/IdrissMulenga) <sub>&#64;IdrissMulenga</sub> | **3** | 50 | <sub>Burundi</sub> |
-| 180 | [Aimé Arnauld IRANKUNDA](https://github.com/Arnauld-dev) <sub>&#64;Arnauld-dev</sub> | **3** | 40 | <sub>Bujumbura</sub> |
+| 180 | [Aimé Arnauld IRANKUNDA](https://github.com/Arnauld-dev) <sub>&#64;Arnauld-dev</sub> | **3** | 38 | <sub>Bujumbura</sub> |
 | 181 | [Wilfried ARAKAZA](https://github.com/wilfriedpapt89) <sub>&#64;wilfriedpapt89</sub> | **3** | 33 | <sub>Bujumbura</sub> |
 | 182 | [Eric Ndihokubwayo](https://github.com/ndieric) <sub>&#64;ndieric</sub> | **3** | 26 | <sub>Bujumbura, Burundi</sub> |
 | 183 | [Mercy Plaisir](https://github.com/mercyplaisir) <sub>&#64;mercyplaisir</sub> | **3** | 24 | <sub>Burundi</sub> |
@@ -1030,7 +1030,7 @@
 | 388 | [Speedy](https://github.com/speedynkezimana) <sub>&#64;speedynkezimana</sub> | **1** | 0 | <sub>Bujumbura, Burundi</sub> |
 | 389 | [Jean Lionel](https://github.com/Jean-Lionel) <sub>&#64;Jean-Lionel</sub> | **0** | 163 | <sub>Bujumbura-Burundi</sub> |
 | 390 | [Abdoul Karim](https://github.com/Check-karim) <sub>&#64;Check-karim</sub> | **0** | 55 | <sub>BURUNDI,Bujumbura</sub> |
-| 391 | [Amos NDAYIKEZA](https://github.com/amosndayikeza-dev) <sub>&#64;amosndayikeza-dev</sub> | **0** | 43 | <sub>Bujumbura,Burundi</sub> |
+| 391 | [Amos NDAYIKEZA](https://github.com/amosndayikeza-dev) <sub>&#64;amosndayikeza-dev</sub> | **0** | 45 | <sub>Bujumbura,Burundi</sub> |
 | 392 | [Olivier Rukabo](https://github.com/olivierAsyst) <sub>&#64;olivierAsyst</sub> | **0** | 32 | <sub>Bujumbura</sub> |
 | 393 | [Muco Tresor](https://github.com/Muco-Tresor) <sub>&#64;Muco-Tresor</sub> | **0** | 25 | <sub>Bujumbura</sub> |
 | 394 | [Dobingar Vincent](https://github.com/VincentDobingar) <sub>&#64;VincentDobingar</sub> | **0** | 23 | <sub>Burundi</sub> |

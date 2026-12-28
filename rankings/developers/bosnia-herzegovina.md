@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/omznc"><img src="https://avatars.githubusercontent.com/u/38432561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omznc"><b>Omar Zunic</b></a><br><sub>&#64;omznc</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">57</td>
-<td><sub>Bosnia &amp; Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/edi-sipka"><img src="https://avatars.githubusercontent.com/u/105216647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edi-sipka"><b>Edi Šipka</b></a><br><sub>&#64;edi-sipka</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">56</td>
 <td><sub>Sarajevo</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/omznc"><img src="https://avatars.githubusercontent.com/u/38432561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omznc"><b>Omar Zunic</b></a><br><sub>&#64;omznc</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">56</td>
+<td><sub>Bosnia &amp; Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

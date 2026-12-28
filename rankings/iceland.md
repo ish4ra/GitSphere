@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/carbonengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carbonengine/destiny"><b>carbonengine/destiny</b></a><br><sub>Core game world simulation engine for MMOs whose titles start with Eve.</sub></td>
 <td align="right"><b>228</b></td>
-<td align="right">62</td>
+<td align="right">63</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 208 stars; 150 attributed candidates are tracked.
 - 93 multi-repository owners are queued for expansion.
-- **Location discovery:** term 46 of 107 in round 1.
+- **Location discovery:** term 49 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

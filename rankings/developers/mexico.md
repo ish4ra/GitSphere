@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/condabeta"><img src="https://avatars.githubusercontent.com/u/61369488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/condabeta"><b>condabeta</b></a><br><sub>&#64;condabeta</sub></td>
-<td align="right"><b>880</b></td>
+<td align="right"><b>881</b></td>
 <td align="right">26</td>
 <td><sub>Mexico city</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/pepeangell5"><img src="https://avatars.githubusercontent.com/u/117491715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pepeangell5"><b>PepeAngell</b></a><br><sub>&#64;pepeangell5</sub></td>
-<td align="right"><b>864</b></td>
+<td align="right"><b>863</b></td>
 <td align="right">25</td>
 <td><sub>Los Mochis, Sinaloa, México</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/carlogilmar"><img src="https://avatars.githubusercontent.com/u/17634377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlogilmar"><b>Carlo</b></a><br><sub>&#64;carlogilmar</sub></td>
-<td align="right"><b>772</b></td>
+<td align="right"><b>773</b></td>
 <td align="right">257</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/powerhdeleon"><img src="https://avatars.githubusercontent.com/u/1091493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/powerhdeleon"><b>Héctor de León</b></a><br><sub>&#64;powerhdeleon</sub></td>
-<td align="right"><b>733</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">22</td>
 <td><sub>México</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DouweM"><b>Douwe Maan</b></a><br><sub>&#64;DouweM</sub></td>
-<td align="right"><b>724</b></td>
+<td align="right"><b>728</b></td>
 <td align="right">171</td>
 <td><sub>Mexico City</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/IgnacioAntonioCruzPerez"><img src="https://avatars.githubusercontent.com/u/262681588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IgnacioAntonioCruzPerez"><b>Ignacio Antonio Cruz Perez</b></a><br><sub>&#64;IgnacioAntonioCruzPerez</sub></td>
-<td align="right"><b>703</b></td>
+<td align="right"><b>704</b></td>
 <td align="right">27</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -270,14 +270,14 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/Mata13"><img src="https://avatars.githubusercontent.com/u/36939966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mata13"><b>Space Marc 🪐</b></a><br><sub>&#64;Mata13</sub></td>
-<td align="right"><b>643</b></td>
+<td align="right"><b>641</b></td>
 <td align="right">27</td>
 <td><sub>Mexico City, Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/edglaz"><img src="https://avatars.githubusercontent.com/u/48146403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edglaz"><b>edglaz</b></a><br><sub>&#64;edglaz</sub></td>
-<td align="right"><b>637</b></td>
+<td align="right"><b>639</b></td>
 <td align="right">10</td>
 <td><sub>Mexico City</sub></td>
 </tr>

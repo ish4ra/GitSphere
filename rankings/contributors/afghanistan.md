@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/imranmalakzai"><img src="https://avatars.githubusercontent.com/u/207894927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imranmalakzai"><b>Imran Malakzai</b></a><br><sub>&#64;imranmalakzai · 698 followers</sub></td>
+<td><a href="https://github.com/imranmalakzai"><img src="https://avatars.githubusercontent.com/u/207894927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imranmalakzai"><b>Imran Malakzai</b></a><br><sub>&#64;imranmalakzai · 696 followers</sub></td>
 <td align="right"><b>1,454</b></td>
 <td align="right">1,444</td>
 <td align="right">4</td>
@@ -947,13 +947,13 @@
 | 111 | [Max AI Bot](https://github.com/Jselyx) <sub>&#64;Jselyx</sub> | **240** | 231 | 1 | 0 | 0 |
 | 112 | [Abbas Hilal](https://github.com/Abbas463) <sub>&#64;Abbas463</sub> | **240** | 216 | 0 | 0 | 0 |
 | 113 | [Mustafa Arghandiwal](https://github.com/Mustafa-Arghandiwal) <sub>&#64;Mustafa-Arghandiwal</sub> | **238** | 233 | 0 | 0 | 0 |
-| 114 | [Shayan Heidari](https://github.com/shayanheidari01) <sub>&#64;shayanheidari01</sub> | **236** | 216 | 12 | 0 | 0 |
-| 115 | [Abdul Basit Ahmadzai](https://github.com/basit-ahmadzai) <sub>&#64;basit-ahmadzai</sub> | **233** | 227 | 2 | 0 | 0 |
-| 116 | [Faezah Ahmadi](https://github.com/faezahahmadi) <sub>&#64;faezahahmadi</sub> | **233** | 211 | 2 | 0 | 0 |
-| 117 | [Hafiz Rasa](https://github.com/hafiz1379) <sub>&#64;hafiz1379</sub> | **232** | 218 | 12 | 0 | 0 |
-| 118 | [Basir Naji](https://github.com/naji-basir) <sub>&#64;naji-basir</sub> | **231** | 203 | 22 | 0 | 0 |
-| 119 | [Enayatullah Haqqani](https://github.com/zadkiel9067-hash) <sub>&#64;zadkiel9067-hash</sub> | **230** | 223 | 0 | 0 | 0 |
-| 120 | [Ali Aref](https://github.com/Ali-Aref) <sub>&#64;Ali-Aref</sub> | **228** | 212 | 2 | 0 | 0 |
+| 114 | [Abdul Basit Ahmadzai](https://github.com/basit-ahmadzai) <sub>&#64;basit-ahmadzai</sub> | **233** | 227 | 2 | 0 | 0 |
+| 115 | [Faezah Ahmadi](https://github.com/faezahahmadi) <sub>&#64;faezahahmadi</sub> | **233** | 211 | 2 | 0 | 0 |
+| 116 | [Hafiz Rasa](https://github.com/hafiz1379) <sub>&#64;hafiz1379</sub> | **232** | 218 | 12 | 0 | 0 |
+| 117 | [Basir Naji](https://github.com/naji-basir) <sub>&#64;naji-basir</sub> | **231** | 203 | 22 | 0 | 0 |
+| 118 | [Enayatullah Haqqani](https://github.com/zadkiel9067-hash) <sub>&#64;zadkiel9067-hash</sub> | **230** | 223 | 0 | 0 | 0 |
+| 119 | [Ali Aref](https://github.com/Ali-Aref) <sub>&#64;Ali-Aref</sub> | **228** | 212 | 2 | 0 | 0 |
+| 120 | [Shayan Heidari](https://github.com/shayanheidari01) <sub>&#64;shayanheidari01</sub> | **227** | 208 | 12 | 0 | 0 |
 | 121 | [Mustafa](https://github.com/Mustafaamirzada) <sub>&#64;Mustafaamirzada</sub> | **221** | 203 | 0 | 0 | 0 |
 | 122 | [khaledsaifee](https://github.com/khaledsafee43) <sub>&#64;khaledsafee43</sub> | **221** | 192 | 12 | 0 | 0 |
 | 123 | [Hayatullah-Zaland](https://github.com/hayatullah-zaland) <sub>&#64;hayatullah-zaland</sub> | **219** | 212 | 0 | 0 | 0 |

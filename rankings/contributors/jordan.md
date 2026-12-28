@@ -946,7 +946,7 @@
 | 110 | [Yaser Al-Ananbeh](https://github.com/yaserananbeh) <sub>&#64;yaserananbeh</sub> | **325** | 317 | 1 | 0 | 1 |
 | 111 | [Ahmad Abu Yahia 🇵🇸](https://github.com/software-ace) <sub>&#64;software-ace</sub> | **325** | 288 | 5 | 0 | 24 |
 | 112 | [Jumana-ML](https://github.com/Jumana-ML) <sub>&#64;Jumana-ML</sub> | **324** | 166 | 97 | 22 | 1 |
-| 113 | [ASEEL](https://github.com/Aseelkhanfar19) <sub>&#64;Aseelkhanfar19</sub> | **317** | 305 | 2 | 0 | 3 |
+| 113 | [ASEEL](https://github.com/Aseelkhanfar19) <sub>&#64;Aseelkhanfar19</sub> | **319** | 307 | 2 | 0 | 3 |
 | 114 | [Rami Khalil](https://github.com/mhassanqjlh) <sub>&#64;mhassanqjlh</sub> | **315** | 252 | 31 | 0 | 0 |
 | 115 | [Othman Shahrouri](https://github.com/othmansh0) <sub>&#64;othmansh0</sub> | **313** | 273 | 37 | 0 | 0 |
 | 116 | [Kanan Lafi](https://github.com/Kan3nov) <sub>&#64;Kan3nov</sub> | **302** | 265 | 7 | 6 | 0 |
@@ -1766,7 +1766,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,426 discovered developers (1,126 awaiting measurement).
+- **Measured:** 1,300 of 2,435 discovered developers (1,135 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 14 of 106 in round 1.

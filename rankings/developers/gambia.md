@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/kebba-philip"><img src="https://avatars.githubusercontent.com/u/191925900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kebba-philip"><b>KEBBA NJIE</b></a><br><sub>&#64;kebba-philip</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/mfdiop"><img src="https://avatars.githubusercontent.com/u/79643457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfdiop"><b>Mouhamadou Fadel DIOP</b></a><br><sub>&#64;mfdiop</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>

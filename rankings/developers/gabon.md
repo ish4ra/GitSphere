@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><a href="https://github.com/eversDevMbini280"><img src="https://avatars.githubusercontent.com/u/173162292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eversDevMbini280"><b>Evers D MBINI</b></a><br><sub>&#64;eversDevMbini280</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Gabon/Estuaire/Libreville</sub></td>
 </tr>
 <tr>

@@ -19,18 +19,18 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/Islam-Raad-dev"><img src="https://avatars.githubusercontent.com/u/261770703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam-Raad-dev"><b>Islam Raad</b></a><br><sub>&#64;Islam-Raad-dev · 416 followers</sub></td>
-<td align="right"><b>5,447</b></td>
-<td align="right">5,413</td>
-<td align="right">5</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Islam-Raad-dev"><img src="https://avatars.githubusercontent.com/u/261770703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam-Raad-dev"><b>Islam Raad</b></a><br><sub>&#64;Islam-Raad-dev · 419 followers</sub></td>
+<td align="right"><b>5,649</b></td>
+<td align="right">5,582</td>
+<td align="right">27</td>
+<td align="right">9</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/tatsumoto-ren"><img src="https://avatars.githubusercontent.com/u/69171671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatsumoto-ren"><b>Ren Tatsumoto</b></a><br><sub>&#64;tatsumoto-ren · 795 followers</sub></td>
+<td><a href="https://github.com/tatsumoto-ren"><img src="https://avatars.githubusercontent.com/u/69171671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatsumoto-ren"><b>Ren Tatsumoto</b></a><br><sub>&#64;tatsumoto-ren · 794 followers</sub></td>
 <td align="right"><b>3,491</b></td>
 <td align="right">3,463</td>
 <td align="right">10</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/shahrryyar"><img src="https://avatars.githubusercontent.com/u/114818549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahrryyar"><b>Shahryar</b></a><br><sub>&#64;shahrryyar · 11 followers</sub></td>
+<td><a href="https://github.com/shahrryyar"><img src="https://avatars.githubusercontent.com/u/114818549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahrryyar"><b>Shahryar</b></a><br><sub>&#64;shahrryyar · 10 followers</sub></td>
 <td align="right"><b>323</b></td>
 <td align="right">277</td>
 <td align="right">17</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/IYanel-DEV"><img src="https://avatars.githubusercontent.com/u/226914375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IYanel-DEV"><b>Youniss</b></a><br><sub>&#64;IYanel-DEV · 10 followers</sub></td>
+<td><a href="https://github.com/IYanel-DEV"><img src="https://avatars.githubusercontent.com/u/226914375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IYanel-DEV"><b>Youniss</b></a><br><sub>&#64;IYanel-DEV · 8 followers</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">275</td>
 <td align="right">11</td>
@@ -1253,14 +1253,14 @@
 | 409 | [Dashty Frya](https://github.com/dashty94) <sub>&#64;dashty94</sub> | **46** | 43 | 2 | 0 | 0 |
 | 410 | [Alan Baban](https://github.com/alanbaban91) <sub>&#64;alanbaban91</sub> | **46** | 42 | 0 | 0 | 0 |
 | 411 | [Ahmed Majid](https://github.com/ahmedmajid92) <sub>&#64;ahmedmajid92</sub> | **46** | 37 | 2 | 0 | 0 |
-| 412 | [Hussein Abdullah](https://github.com/tokyojs1) <sub>&#64;tokyojs1</sub> | **46** | 33 | 3 | 0 | 1 |
-| 413 | [Noaman Monther](https://github.com/devnoaman) <sub>&#64;devnoaman</sub> | **46** | 13 | 10 | 1 | 5 |
-| 414 | [Mohammed Ahmed](https://github.com/mohammedlli) <sub>&#64;mohammedlli</sub> | **45** | 43 | 0 | 0 | 0 |
-| 415 | [Ali Saleh](https://github.com/aliSalehAbdulhadi) <sub>&#64;aliSalehAbdulhadi</sub> | **45** | 41 | 1 | 0 | 0 |
-| 416 | [Muaamar M. Abdullah](https://github.com/Mr1-Robot) <sub>&#64;Mr1-Robot</sub> | **45** | 40 | 1 | 0 | 1 |
-| 417 | [Zaid altai](https://github.com/zn-programer) <sub>&#64;zn-programer</sub> | **45** | 39 | 0 | 0 | 0 |
-| 418 | [Abdullah Ali Waleed Al-Bayati](https://github.com/Abdullah-Albayati) <sub>&#64;Abdullah-Albayati</sub> | **45** | 36 | 2 | 0 | 0 |
-| 419 | [Aziz falah](https://github.com/Aziz-AXG) <sub>&#64;Aziz-AXG</sub> | **45** | 35 | 3 | 0 | 0 |
+| 412 | [Aziz falah](https://github.com/Aziz-AXG) <sub>&#64;Aziz-AXG</sub> | **46** | 36 | 3 | 0 | 0 |
+| 413 | [Hussein Abdullah](https://github.com/tokyojs1) <sub>&#64;tokyojs1</sub> | **46** | 33 | 3 | 0 | 1 |
+| 414 | [Noaman Monther](https://github.com/devnoaman) <sub>&#64;devnoaman</sub> | **46** | 13 | 10 | 1 | 5 |
+| 415 | [Mohammed Ahmed](https://github.com/mohammedlli) <sub>&#64;mohammedlli</sub> | **45** | 43 | 0 | 0 | 0 |
+| 416 | [Ali Saleh](https://github.com/aliSalehAbdulhadi) <sub>&#64;aliSalehAbdulhadi</sub> | **45** | 41 | 1 | 0 | 0 |
+| 417 | [Muaamar M. Abdullah](https://github.com/Mr1-Robot) <sub>&#64;Mr1-Robot</sub> | **45** | 40 | 1 | 0 | 1 |
+| 418 | [Zaid altai](https://github.com/zn-programer) <sub>&#64;zn-programer</sub> | **45** | 39 | 0 | 0 | 0 |
+| 419 | [Abdullah Ali Waleed Al-Bayati](https://github.com/Abdullah-Albayati) <sub>&#64;Abdullah-Albayati</sub> | **45** | 36 | 2 | 0 | 0 |
 | 420 | [Karam Rasheed](https://github.com/karamiq) <sub>&#64;karamiq</sub> | **45** | 34 | 2 | 0 | 0 |
 | 421 | [Ali Ahmed](https://github.com/AliLtRP) <sub>&#64;AliLtRP</sub> | **45** | 29 | 6 | 0 | 0 |
 | 422 | [Zand Karim](https://github.com/zand98) <sub>&#64;zand98</sub> | **44** | 42 | 0 | 0 | 0 |
@@ -1890,12 +1890,12 @@
 | 🥈 | [Sako Ranj](https://github.com/sako-ranj) <sub>&#64;sako-ranj</sub> | **65** | #67 |
 | 🥉 | [Zainab Alnajjar](https://github.com/ZainabAlnajjar) <sub>&#64;ZainabAlnajjar</sub> | **44** | #168 |
 | 4 | [Sadiq](https://github.com/pageton) <sub>&#64;pageton</sub> | **10** | #2 |
-| 5 | [Ren Tatsumoto](https://github.com/tatsumoto-ren) <sub>&#64;tatsumoto-ren</sub> | **8** | #4 |
-| 6 | [Brusk Awat](https://github.com/broosk1993) <sub>&#64;broosk1993</sub> | **6** | #499 |
-| 7 | [HaoyangLiu](https://github.com/HaoyangLiu) <sub>&#64;HaoyangLiu</sub> | **6** | #580 |
-| 8 | [Baraa Abdulrahman](https://github.com/baraa0abd) <sub>&#64;baraa0abd</sub> | **5** | #135 |
-| 9 | [Muzaffer Dler Rashad](https://github.com/jellywiz) <sub>&#64;jellywiz</sub> | **5** | #265 |
-| 10 | [Asia sama](https://github.com/Asiasama710) <sub>&#64;Asiasama710</sub> | **5** | #434 |
+| 5 | [Islam Raad](https://github.com/Islam-Raad-dev) <sub>&#64;Islam-Raad-dev</sub> | **9** | #1 |
+| 6 | [Ren Tatsumoto](https://github.com/tatsumoto-ren) <sub>&#64;tatsumoto-ren</sub> | **8** | #4 |
+| 7 | [Brusk Awat](https://github.com/broosk1993) <sub>&#64;broosk1993</sub> | **6** | #499 |
+| 8 | [HaoyangLiu](https://github.com/HaoyangLiu) <sub>&#64;HaoyangLiu</sub> | **6** | #580 |
+| 9 | [Baraa Abdulrahman](https://github.com/baraa0abd) <sub>&#64;baraa0abd</sub> | **5** | #135 |
+| 10 | [Muzaffer Dler Rashad](https://github.com/jellywiz) <sub>&#64;jellywiz</sub> | **5** | #265 |
 
 </details>
 

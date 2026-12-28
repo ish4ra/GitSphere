@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T18:22:41.049Z",
 "terms": {"count":144,"fingerprint":"144:8302be46"},
-"termIndex": 4,
+"termIndex": 5,
 "specIndex": 0,
-"active": {"term":"Kazahstan","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-28T03:46:23.793Z","stats":{"pages":3}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":384,"pages":319,"accounts":12995},
-"updatedAt": "2026-12-28T03:46:23.793Z"
+"stats": {"requests":390,"pages":325,"accounts":13210},
+"updatedAt": "2026-12-28T07:21:16.890Z"
 }

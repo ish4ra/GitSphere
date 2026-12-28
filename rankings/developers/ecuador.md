@@ -276,30 +276,30 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/vasanza"><img src="https://avatars.githubusercontent.com/u/12642226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasanza"><b>vasanza</b></a><br><sub>&#64;vasanza</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">35</td>
-<td><sub>Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/elkuku"><img src="https://avatars.githubusercontent.com/u/33978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elkuku"><b>Nikolai Plath</b></a><br><sub>&#64;elkuku</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">205</td>
 <td><sub>Atacames - Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Alcatraz2033"><img src="https://avatars.githubusercontent.com/u/74221996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alcatraz2033"><b>AlcatrazTH</b></a><br><sub>&#64;Alcatraz2033</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">23</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/MarcoS9309"><img src="https://avatars.githubusercontent.com/u/217665993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcoS9309"><b>MarcoS9309</b></a><br><sub>&#64;MarcoS9309</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">74</td>
+<td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/vasanza"><img src="https://avatars.githubusercontent.com/u/12642226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasanza"><b>vasanza</b></a><br><sub>&#64;vasanza</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">35</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 39</sub> | <a href="../contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟢 16</sub></a> |
+| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 41</sub> | <a href="../contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟡 16</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>39</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;47 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>41</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;47 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KI.json">JSON</a>
 
 </div>
 
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/bekarakaranabutae-oss"><img src="https://avatars.githubusercontent.com/u/246492569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekarakaranabutae-oss"><b>KEVIN TAAKE EREKANA 🇰🇮</b></a><br><sub>&#64;bekarakaranabutae-oss</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">20</td>
+<td align="right">23</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
@@ -206,90 +206,104 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/pinguiweb5-code"><img src="https://avatars.githubusercontent.com/u/369082805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinguiweb5-code"><b>Tratadores</b></a><br><sub>&#64;pinguiweb5-code</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Kiribati</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/rakobubauro-beep"><img src="https://avatars.githubusercontent.com/u/245166333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakobubauro-beep"><b>KT-LAM SERVICES KIRITIMATI</b></a><br><sub>&#64;rakobubauro-beep</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kiribati, Christmas island Tabwakea2 KI0303 ,00</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/s11189926"><img src="https://avatars.githubusercontent.com/u/126543357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s11189926"><b>s11189926</b></a><br><sub>&#64;s11189926</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kiribati, Tarawa, Bairiki</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/awesomebehnam-collab"><img src="https://avatars.githubusercontent.com/u/259205737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awesomebehnam-collab"><b>behnam asady</b></a><br><sub>&#64;awesomebehnam-collab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Bobooh2409"><img src="https://avatars.githubusercontent.com/u/210648710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bobooh2409"><b>Borikabu Iareto</b></a><br><sub>&#64;Bobooh2409</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
+<td><a href="https://github.com/itsATD"><img src="https://avatars.githubusercontent.com/u/135495003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsATD"><b>itsATD</b></a><br><sub>&#64;itsATD</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Kiribati</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/Jbarekiau"><img src="https://avatars.githubusercontent.com/u/118096823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jbarekiau"><b>Jason</b></a><br><sub>&#64;Jbarekiau</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kiribati, Tarawa</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><a href="https://github.com/jormguy"><img src="https://avatars.githubusercontent.com/u/171606591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jormguy"><b>jorm</b></a><br><sub>&#64;jormguy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>kiribati banana village</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">35</td>
 <td><a href="https://github.com/kazik7"><img src="https://avatars.githubusercontent.com/u/29501452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kazik7"><b>k7</b></a><br><sub>&#64;kazik7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">36</td>
 <td><a href="https://github.com/kiatoakiakia"><img src="https://avatars.githubusercontent.com/u/213584312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiatoakiakia"><b>Kiatoa Kiakia</b></a><br><sub>&#64;kiatoakiakia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">37</td>
 <td><a href="https://github.com/MLHRD"><img src="https://avatars.githubusercontent.com/u/1719949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MLHRD"><b>Lachlan Simpson</b></a><br><sub>&#64;MLHRD</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">38</td>
 <td><a href="https://github.com/noelptrck"><img src="https://avatars.githubusercontent.com/u/101297443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noelptrck"><b>Noel Patrick</b></a><br><sub>&#64;noelptrck</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Teabike College, Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">39</td>
 <td><a href="https://github.com/ooo101"><img src="https://avatars.githubusercontent.com/u/106482545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ooo101"><b>feathers&#95;mccrow</b></a><br><sub>&#64;ooo101</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><a href="https://github.com/tbenitera"><img src="https://avatars.githubusercontent.com/u/76924618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbenitera"><b>Tabokai Benitera</b></a><br><sub>&#64;tbenitera</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><a href="https://github.com/xyyv"><img src="https://avatars.githubusercontent.com/u/243378136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xyyv"><b>cq</b></a><br><sub>&#64;xyyv</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -303,7 +317,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 39 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 41 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

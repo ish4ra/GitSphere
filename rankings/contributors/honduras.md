@@ -946,7 +946,7 @@
 | 110 | [Marcelo Molina](https://github.com/MirhallM) <sub>&#64;MirhallM</sub> | **260** | 170 | 38 | 9 | 37 |
 | 111 | [Ángel René Álvarez](https://github.com/aalvarezb9) <sub>&#64;aalvarezb9</sub> | **259** | 257 | 0 | 0 | 0 |
 | 112 | [Oscar](https://github.com/OsqY) <sub>&#64;OsqY</sub> | **255** | 233 | 8 | 0 | 3 |
-| 113 | [Saul Leiva](https://github.com/DarknesCloud) <sub>&#64;DarknesCloud</sub> | **253** | 243 | 7 | 0 | 0 |
+| 113 | [Saul Leiva](https://github.com/DarknesCloud) <sub>&#64;DarknesCloud</sub> | **252** | 242 | 7 | 0 | 0 |
 | 114 | [Bryan Martínez](https://github.com/thebryanmartinez) <sub>&#64;thebryanmartinez</sub> | **252** | 186 | 47 | 0 | 16 |
 | 115 | [Keyci Mariela Padilla Martinez](https://github.com/keyci1113) <sub>&#64;keyci1113</sub> | **249** | 190 | 58 | 0 | 0 |
 | 116 | [Ahmed Castro](https://github.com/Turupawn) <sub>&#64;Turupawn</sub> | **242** | 151 | 70 | 0 | 0 |

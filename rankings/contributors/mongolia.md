@@ -62,6 +62,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/zolbooo"><img src="https://avatars.githubusercontent.com/u/33338165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zolbooo"><b>Oleg</b></a><br><sub>&#64;zolbooo · 111 followers</sub></td>
+<td align="right"><b>1,808</b></td>
+<td align="right">1,763</td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/bsunduibazrr"><img src="https://avatars.githubusercontent.com/u/226437018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsunduibazrr"><b>mf</b></a><br><sub>&#64;bsunduibazrr · 3 followers</sub></td>
 <td align="right"><b>1,768</b></td>
 <td align="right">1,371</td>
@@ -70,7 +79,7 @@
 <td align="right">152</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/danny-oko"><img src="https://avatars.githubusercontent.com/u/123633815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danny-oko"><b>Danny Otgontsetseg</b></a><br><sub>&#64;danny-oko · 11 followers</sub></td>
 <td align="right"><b>1,709</b></td>
 <td align="right">1,053</td>
@@ -79,7 +88,7 @@
 <td align="right">260</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/themuuln"><img src="https://avatars.githubusercontent.com/u/75017829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themuuln"><b>themuuln</b></a><br><sub>&#64;themuuln · 41 followers</sub></td>
 <td align="right"><b>1,621</b></td>
 <td align="right">1,566</td>
@@ -88,22 +97,13 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/khangalll"><img src="https://avatars.githubusercontent.com/u/146336177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khangalll"><b>Khangal Enkhsaikhan</b></a><br><sub>&#64;khangalll · 0 followers</sub></td>
 <td align="right"><b>1,438</b></td>
 <td align="right">1,438</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/zolbooo"><img src="https://avatars.githubusercontent.com/u/33338165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zolbooo"><b>Oleg</b></a><br><sub>&#64;zolbooo · 111 followers</sub></td>
-<td align="right"><b>1,429</b></td>
-<td align="right">1,385</td>
-<td align="right">19</td>
-<td align="right">0</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1118,14 +1118,14 @@
 | 274 | [org.dg](https://github.com/orgithu) <sub>&#64;orgithu</sub> | **50** | 47 | 1 | 1 | 0 |
 | 275 | [Munkhuu Munkhuu](https://github.com/Munkhu-was-here) <sub>&#64;Munkhu-was-here</sub> | **50** | 42 | 0 | 0 | 0 |
 | 276 | [Nikolai Shatikhin](https://github.com/shatini) <sub>&#64;shatini</sub> | **50** | 41 | 2 | 0 | 0 |
-| 277 | [Kai Uuganbadrakh](https://github.com/baaska23) <sub>&#64;baaska23</sub> | **50** | 28 | 3 | 0 | 0 |
-| 278 | [Bolorbaatar-Gantugs](https://github.com/Bolorbaatar-Gantugs) <sub>&#64;Bolorbaatar-Gantugs</sub> | **49** | 44 | 1 | 0 | 0 |
-| 279 | [Dulguun](https://github.com/dulgx) <sub>&#64;dulgx</sub> | **49** | 43 | 2 | 0 | 0 |
-| 280 | [jonon&#95;tugu](https://github.com/mgljonon123) <sub>&#64;mgljonon123</sub> | **49** | 37 | 0 | 0 | 1 |
-| 281 | [Bill Bilguun](https://github.com/BilguunTs) <sub>&#64;BilguunTs</sub> | **48** | 44 | 1 | 0 | 0 |
-| 282 | [Lkhagvadorj Amarkhuu](https://github.com/Lkhagvadorj-3) <sub>&#64;Lkhagvadorj-3</sub> | **48** | 18 | 14 | 0 | 14 |
-| 283 | [Dembereltseren](https://github.com/DembereltserenD) <sub>&#64;DembereltserenD</sub> | **47** | 39 | 1 | 1 | 0 |
-| 284 | [Batmunkh Kharchin](https://github.com/batmunkh8969) <sub>&#64;batmunkh8969</sub> | **47** | 39 | 0 | 0 | 0 |
+| 277 | [Bolorbaatar-Gantugs](https://github.com/Bolorbaatar-Gantugs) <sub>&#64;Bolorbaatar-Gantugs</sub> | **49** | 44 | 1 | 0 | 0 |
+| 278 | [Dulguun](https://github.com/dulgx) <sub>&#64;dulgx</sub> | **49** | 43 | 2 | 0 | 0 |
+| 279 | [jonon&#95;tugu](https://github.com/mgljonon123) <sub>&#64;mgljonon123</sub> | **49** | 37 | 0 | 0 | 1 |
+| 280 | [Bill Bilguun](https://github.com/BilguunTs) <sub>&#64;BilguunTs</sub> | **48** | 44 | 1 | 0 | 0 |
+| 281 | [Lkhagvadorj Amarkhuu](https://github.com/Lkhagvadorj-3) <sub>&#64;Lkhagvadorj-3</sub> | **48** | 18 | 14 | 0 | 14 |
+| 282 | [Dembereltseren](https://github.com/DembereltserenD) <sub>&#64;DembereltserenD</sub> | **47** | 39 | 1 | 1 | 0 |
+| 283 | [Batmunkh Kharchin](https://github.com/batmunkh8969) <sub>&#64;batmunkh8969</sub> | **47** | 39 | 0 | 0 | 0 |
+| 284 | [Kai Uuganbadrakh](https://github.com/baaska23) <sub>&#64;baaska23</sub> | **47** | 25 | 3 | 0 | 0 |
 | 285 | [Munkhuu James](https://github.com/munkherdenex) <sub>&#64;munkherdenex</sub> | **46** | 40 | 2 | 0 | 0 |
 | 286 | [DulguunSt](https://github.com/DulguunOdgiiv123) <sub>&#64;DulguunOdgiiv123</sub> | **45** | 42 | 0 | 0 | 0 |
 | 287 | [Batkhuyag Enkhtuvshin](https://github.com/Batkhuyg) <sub>&#64;Batkhuyg</sub> | **45** | 42 | 0 | 0 | 0 |
@@ -1676,7 +1676,7 @@
 | 🥉 | [Bayarsaikhan Otgonbayar](https://github.com/craftzbay) <sub>&#64;craftzbay</sub> | **422** | #4 |
 | 4 | [B ZOLBAYAR](https://github.com/Zolb646) <sub>&#64;Zolb646</sub> | **410** | #14 |
 | 5 | [Бат-Орших](https://github.com/orshih6) <sub>&#64;orshih6</sub> | **380** | #13 |
-| 6 | [Danny Otgontsetseg](https://github.com/danny-oko) <sub>&#64;danny-oko</sub> | **261** | #6 |
+| 6 | [Danny Otgontsetseg](https://github.com/danny-oko) <sub>&#64;danny-oko</sub> | **261** | #7 |
 | 7 | [Tuguldur0107](https://github.com/Tuguldur0107) <sub>&#64;Tuguldur0107</sub> | **256** | #17 |
 | 8 | [Shady](https://github.com/shadyamaraa) <sub>&#64;shadyamaraa</sub> | **230** | #39 |
 | 9 | [Turtuvshin Byambaa](https://github.com/tortuvshin) <sub>&#64;tortuvshin</sub> | **221** | #3 |
@@ -1689,7 +1689,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Danny Otgontsetseg](https://github.com/danny-oko) <sub>&#64;danny-oko</sub> | **109** | #6 |
+| 🥇 | [Danny Otgontsetseg](https://github.com/danny-oko) <sub>&#64;danny-oko</sub> | **109** | #7 |
 | 🥈 | [Enkhee](https://github.com/Enkhee-iu) <sub>&#64;Enkhee-iu</sub> | **107** | #21 |
 | 🥉 | [Munkh-Orgil](https://github.com/mo131-yo) <sub>&#64;mo131-yo</sub> | **90** | #16 |
 | 4 | [Batbileg](https://github.com/Batbileg247) <sub>&#64;Batbileg247</sub> | **73** | #89 |
@@ -1708,8 +1708,8 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Aviddaram](https://github.com/darjss) <sub>&#64;darjss</sub> | **378** | #2 |
-| 🥈 | [Danny Otgontsetseg](https://github.com/danny-oko) <sub>&#64;danny-oko</sub> | **260** | #6 |
-| 🥉 | [mf](https://github.com/bsunduibazrr) <sub>&#64;bsunduibazrr</sub> | **152** | #5 |
+| 🥈 | [Danny Otgontsetseg](https://github.com/danny-oko) <sub>&#64;danny-oko</sub> | **260** | #7 |
+| 🥉 | [mf](https://github.com/bsunduibazrr) <sub>&#64;bsunduibazrr</sub> | **152** | #6 |
 | 4 | [BzY&#42;FuZy](https://github.com/bzyfuzy) <sub>&#64;bzyfuzy</sub> | **138** | #60 |
 | 5 | [Baasandorj Erdenebayar](https://github.com/BaskaLemon) <sub>&#64;BaskaLemon</sub> | **91** | #27 |
 | 6 | [Бат-Орших](https://github.com/orshih6) <sub>&#64;orshih6</sub> | **90** | #13 |

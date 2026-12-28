@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/isaksolheim"><img src="https://avatars.githubusercontent.com/u/42111513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaksolheim"><b>Isak Solheim</b></a><br><sub>&#64;isaksolheim</sub></td>
-<td align="right"><b>856</b></td>
+<td align="right"><b>858</b></td>
 <td align="right">51</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/mhjensen"><img src="https://avatars.githubusercontent.com/u/2732953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhjensen"><b>Morten Hjorth-Jensen</b></a><br><sub>&#64;mhjensen</sub></td>
-<td align="right"><b>711</b></td>
+<td align="right"><b>712</b></td>
 <td align="right">24</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/xyproto"><img src="https://avatars.githubusercontent.com/u/52813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xyproto"><b>Alexander F. Rødseth</b></a><br><sub>&#64;xyproto</sub></td>
 <td align="right"><b>687</b></td>
-<td align="right">635</td>
+<td align="right">636</td>
 <td><sub>Oslo</sub></td>
 </tr>
 <tr>
@@ -1131,15 +1131,15 @@
 | 489 | [Lars Tingelstad](https://github.com/tingelst) <sub>&#64;tingelst</sub> | **84** | 105 | <sub>Trondheim, Norway</sub> |
 | 490 | [Erlend Hamnaberg](https://github.com/hamnis) <sub>&#64;hamnis</sub> | **84** | 100 | <sub>Norway</sub> |
 | 491 | [Stian Veum Møllersen](https://github.com/mollerse) <sub>&#64;mollerse</sub> | **84** | 69 | <sub>Oslo, Norway</sub> |
-| 492 | [Bjarte Mehus Sunde](https://github.com/Bjarten) <sub>&#64;Bjarten</sub> | **84** | 68 | <sub>Bergen, Norway</sub> |
-| 493 | [Per-Kristian Nordnes](https://github.com/skogsmaskin) <sub>&#64;skogsmaskin</sub> | **84** | 46 | <sub>Oslo, Norway</sub> |
-| 494 | [Frederik Krautwald](https://github.com/Frikki) <sub>&#64;Frikki</sub> | **84** | 42 | <sub>Oslo, Norway</sub> |
-| 495 | [Einar Forselv](https://github.com/einarf) <sub>&#64;einarf</sub> | **84** | 35 | <sub>Norway</sub> |
-| 496 | [Hein Meling](https://github.com/meling) <sub>&#64;meling</sub> | **84** | 23 | <sub>Stavanger, Norway</sub> |
-| 497 | [Christopher Kolstad](https://github.com/chriswk) <sub>&#64;chriswk</sub> | **83** | 202 | <sub>Oslo, Norway</sub> |
-| 498 | [Øyvind Saltvik](https://github.com/fivethreeo) <sub>&#64;fivethreeo</sub> | **83** | 166 | <sub>Levanger, Norway</sub> |
-| 499 | [Richard Walker](https://github.com/digitalsadhu) <sub>&#64;digitalsadhu</sub> | **83** | 116 | <sub>Oslo, Norway</sub> |
-| 500 | [Marie Katrine Ekeberg](https://github.com/themkat) <sub>&#64;themkat</sub> | **83** | 82 | <sub>Oslo, Norway</sub> |
+| 492 | [Abdifatah A. Bashi](https://github.com/abdifatah-bashi) <sub>&#64;abdifatah-bashi</sub> | **84** | 68 | <sub>Oslo, Norway</sub> |
+| 493 | [Bjarte Mehus Sunde](https://github.com/Bjarten) <sub>&#64;Bjarten</sub> | **84** | 68 | <sub>Bergen, Norway</sub> |
+| 494 | [Per-Kristian Nordnes](https://github.com/skogsmaskin) <sub>&#64;skogsmaskin</sub> | **84** | 46 | <sub>Oslo, Norway</sub> |
+| 495 | [Frederik Krautwald](https://github.com/Frikki) <sub>&#64;Frikki</sub> | **84** | 42 | <sub>Oslo, Norway</sub> |
+| 496 | [Einar Forselv](https://github.com/einarf) <sub>&#64;einarf</sub> | **84** | 35 | <sub>Norway</sub> |
+| 497 | [Hein Meling](https://github.com/meling) <sub>&#64;meling</sub> | **84** | 23 | <sub>Stavanger, Norway</sub> |
+| 498 | [Christopher Kolstad](https://github.com/chriswk) <sub>&#64;chriswk</sub> | **83** | 202 | <sub>Oslo, Norway</sub> |
+| 499 | [Øyvind Saltvik](https://github.com/fivethreeo) <sub>&#64;fivethreeo</sub> | **83** | 166 | <sub>Levanger, Norway</sub> |
+| 500 | [Richard Walker](https://github.com/digitalsadhu) <sub>&#64;digitalsadhu</sub> | **83** | 116 | <sub>Oslo, Norway</sub> |
 
 </details>
 
@@ -1148,8 +1148,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Henrik Steen](https://github.com/henrist) <sub>&#64;henrist</sub> | **83** | 69 | <sub>Oslo, Norway</sub> |
-| 502 | [Abdifatah A. Bashi](https://github.com/abdifatah-bashi) <sub>&#64;abdifatah-bashi</sub> | **83** | 68 | <sub>Oslo, Norway</sub> |
+| 501 | [Marie Katrine Ekeberg](https://github.com/themkat) <sub>&#64;themkat</sub> | **83** | 82 | <sub>Oslo, Norway</sub> |
+| 502 | [Henrik Steen](https://github.com/henrist) <sub>&#64;henrist</sub> | **83** | 69 | <sub>Oslo, Norway</sub> |
 | 503 | [Kjetil Valle](https://github.com/kvalle) <sub>&#64;kvalle</sub> | **83** | 67 | <sub>Oslo, Norway</sub> |
 | 504 | [Kare Morstol](https://github.com/kareman) <sub>&#64;kareman</sub> | **83** | 55 | <sub>Ålesund, Norway</sub> |
 | 505 | [Trond Einar Snekvik](https://github.com/trond-snekvik) <sub>&#64;trond-snekvik</sub> | **83** | 46 | <sub>Trondheim, Norway</sub> |

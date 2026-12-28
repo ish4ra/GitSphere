@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/klsdfernando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klsdfernando/VoidTunnel"><b>klsdfernando/VoidTunnel</b></a><br><sub>A powerful Linux VPN/Proxy client (GUI) built with Python &amp; PyQt6. Uses Xray-core for VMess, VLESS, Trojan, Shadowsocks…</sub></td>
-<td align="right"><b>231</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>

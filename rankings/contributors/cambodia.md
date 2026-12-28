@@ -1239,10 +1239,10 @@
 | 395 | [Mengsroin HENG](https://github.com/hengmengsroin) <sub>&#64;hengmengsroin</sub> | **171** | 133 | 21 | 0 | 1 |
 | 396 | [ENG CHANTHOEURN](https://github.com/venengchanthoeurn-a11y) <sub>&#64;venengchanthoeurn-a11y</sub> | **169** | 165 | 0 | 0 | 0 |
 | 397 | [mint](https://github.com/Phumint) <sub>&#64;Phumint</sub> | **166** | 159 | 2 | 0 | 0 |
-| 398 | [Chao VanThoung](https://github.com/chaovanthoung168) <sub>&#64;chaovanthoung168</sub> | **166** | 141 | 3 | 0 | 0 |
-| 399 | [NOY CHHANUN](https://github.com/chhanun178) <sub>&#64;chhanun178</sub> | **166** | 136 | 7 | 0 | 0 |
-| 400 | [ChhemBunheng](https://github.com/chhembunheng) <sub>&#64;chhembunheng</sub> | **166** | 127 | 20 | 0 | 0 |
-| 401 | [Sengthai Te](https://github.com/sengthaite) <sub>&#64;sengthaite</sub> | **165** | 149 | 0 | 0 | 0 |
+| 398 | [NOY CHHANUN](https://github.com/chhanun178) <sub>&#64;chhanun178</sub> | **166** | 136 | 7 | 0 | 0 |
+| 399 | [ChhemBunheng](https://github.com/chhembunheng) <sub>&#64;chhembunheng</sub> | **166** | 127 | 20 | 0 | 0 |
+| 400 | [Sengthai Te](https://github.com/sengthaite) <sub>&#64;sengthaite</sub> | **165** | 149 | 0 | 0 | 0 |
+| 401 | [Chao VanThoung](https://github.com/chaovanthoung168) <sub>&#64;chaovanthoung168</sub> | **164** | 140 | 3 | 0 | 0 |
 | 402 | [Thoeng Mengseu](https://github.com/MengseuThoeng) <sub>&#64;MengseuThoeng</sub> | **163** | 146 | 3 | 0 | 0 |
 | 403 | [Ly Houleng](https://github.com/horlengg) <sub>&#64;horlengg</sub> | **163** | 142 | 0 | 0 | 0 |
 | 404 | [Sreypok DOEM](https://github.com/SreypokD) <sub>&#64;SreypokD</sub> | **162** | 154 | 3 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,378 of 2,500 discovered developers (1,122 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 36 of 174 in round 2.
+- **Location discovery:** term 38 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

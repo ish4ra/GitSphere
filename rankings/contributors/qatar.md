@@ -1033,9 +1033,9 @@
 | 197 | [Victor Olatunji](https://github.com/Victor-96-DA) <sub>&#64;Victor-96-DA</sub> | **97** | 90 | 0 | 0 | 0 |
 | 198 | [Husam Ahmed](https://github.com/HusamGI) <sub>&#64;HusamGI</sub> | **95** | 89 | 0 | 0 | 0 |
 | 199 | [Sreekumar Ramachandran](https://github.com/sreeramkaimal-007) <sub>&#64;sreeramkaimal-007</sub> | **94** | 87 | 0 | 0 | 0 |
-| 200 | [Ameen hasan](https://github.com/coderameen) <sub>&#64;coderameen</sub> | **94** | 77 | 0 | 0 | 0 |
-| 201 | [Peter Karanja Ng&#39;ang&#39;a](https://github.com/KaranjaP) <sub>&#64;KaranjaP</sub> | **93** | 88 | 0 | 0 | 0 |
-| 202 | [abdellatif gahen](https://github.com/SLOW429) <sub>&#64;SLOW429</sub> | **92** | 78 | 4 | 0 | 0 |
+| 200 | [Peter Karanja Ng&#39;ang&#39;a](https://github.com/KaranjaP) <sub>&#64;KaranjaP</sub> | **93** | 88 | 0 | 0 | 0 |
+| 201 | [abdellatif gahen](https://github.com/SLOW429) <sub>&#64;SLOW429</sub> | **92** | 78 | 4 | 0 | 0 |
+| 202 | [Ameen hasan](https://github.com/coderameen) <sub>&#64;coderameen</sub> | **92** | 76 | 0 | 0 | 0 |
 | 203 | [Saad Anis](https://github.com/saadanis) <sub>&#64;saadanis</sub> | **91** | 82 | 7 | 1 | 0 |
 | 204 | [Anas](https://github.com/anasrustom) <sub>&#64;anasrustom</sub> | **90** | 89 | 0 | 0 | 0 |
 | 205 | [Yunze Xiao](https://github.com/Algoroxyolo) <sub>&#64;Algoroxyolo</sub> | **90** | 83 | 4 | 0 | 0 |

@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/jotap1101"><img src="https://avatars.githubusercontent.com/u/101819753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jotap1101"><b>João</b></a><br><sub>&#64;jotap1101 · 75 followers</sub></td>
+<td><a href="https://github.com/jotap1101"><img src="https://avatars.githubusercontent.com/u/101819753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jotap1101"><b>João</b></a><br><sub>&#64;jotap1101 · 73 followers</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">337</td>
 <td align="right">5</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/asemedo9715654"><img src="https://avatars.githubusercontent.com/u/11893157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asemedo9715654"><b>Angelo Semedo</b></a><br><sub>&#64;asemedo9715654 · 5 followers</sub></td>
+<td><a href="https://github.com/asemedo9715654"><img src="https://avatars.githubusercontent.com/u/11893157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asemedo9715654"><b>Angelo Semedo</b></a><br><sub>&#64;asemedo9715654 · 4 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">108</td>
 <td align="right">0</td>

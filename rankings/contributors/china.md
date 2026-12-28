@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone · 12,619 followers</sub></td>
+<td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone · 12,629 followers</sub></td>
 <td align="right"><b>17,135</b></td>
 <td align="right">13,193</td>
 <td align="right">280</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,251 followers</sub></td>
+<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,252 followers</sub></td>
 <td align="right"><b>9,336</b></td>
 <td align="right">7,130</td>
 <td align="right">1,655</td>
@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/riba2534"><img src="https://avatars.githubusercontent.com/u/26398978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riba2534"><b>riba2534</b></a><br><sub>&#64;riba2534 · 724 followers</sub></td>
+<td><a href="https://github.com/riba2534"><img src="https://avatars.githubusercontent.com/u/26398978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riba2534"><b>riba2534</b></a><br><sub>&#64;riba2534 · 725 followers</sub></td>
 <td align="right"><b>7,669</b></td>
 <td align="right">7,002</td>
 <td align="right">408</td>
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/RockChinQ"><img src="https://avatars.githubusercontent.com/u/45992437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RockChinQ"><b>🍪</b></a><br><sub>&#64;RockChinQ · 683 followers</sub></td>
+<td><a href="https://github.com/RockChinQ"><img src="https://avatars.githubusercontent.com/u/45992437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RockChinQ"><b>🍪</b></a><br><sub>&#64;RockChinQ · 684 followers</sub></td>
 <td align="right"><b>5,553</b></td>
 <td align="right">3,845</td>
 <td align="right">1,556</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjavac"><b>迷渡</b></a><br><sub>&#64;justjavac · 17,348 followers</sub></td>
+<td><a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjavac"><b>迷渡</b></a><br><sub>&#64;justjavac · 17,350 followers</sub></td>
 <td align="right"><b>4,346</b></td>
 <td align="right">3,606</td>
 <td align="right">644</td>
@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/lsongdev"><img src="https://avatars.githubusercontent.com/u/1323768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lsongdev"><b>Lsong</b></a><br><sub>&#64;lsongdev · 662 followers</sub></td>
+<td><a href="https://github.com/lsongdev"><img src="https://avatars.githubusercontent.com/u/1323768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lsongdev"><b>Lsong</b></a><br><sub>&#64;lsongdev · 663 followers</sub></td>
 <td align="right"><b>4,071</b></td>
 <td align="right">3,938</td>
 <td align="right">57</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/fisker"><img src="https://avatars.githubusercontent.com/u/172584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fisker"><b>fisker Cheung</b></a><br><sub>&#64;fisker · 577 followers</sub></td>
+<td><a href="https://github.com/fisker"><img src="https://avatars.githubusercontent.com/u/172584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fisker"><b>fisker Cheung</b></a><br><sub>&#64;fisker · 579 followers</sub></td>
 <td align="right"><b>3,688</b></td>
 <td align="right">2,223</td>
 <td align="right">766</td>

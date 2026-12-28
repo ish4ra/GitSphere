@@ -311,37 +311,37 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/jyqalan"><img src="https://avatars.githubusercontent.com/u/7675267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jyqalan"><b>Dan Fu</b></a><br><sub>&#64;jyqalan</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>Seychelles</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/neowebsphere"><img src="https://avatars.githubusercontent.com/u/234758702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neowebsphere"><b>websphera</b></a><br><sub>&#64;neowebsphere</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/PhuketHolidayCoin"><img src="https://avatars.githubusercontent.com/u/77110963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhuketHolidayCoin"><b>Phuket Holiday Coin</b></a><br><sub>&#64;PhuketHolidayCoin</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/AbbeyKimora"><img src="https://avatars.githubusercontent.com/u/142593821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbbeyKimora"><b>Abbey Kimora</b></a><br><sub>&#64;AbbeyKimora</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Victoria, Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/BluebitFinance"><img src="https://avatars.githubusercontent.com/u/96361968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BluebitFinance"><b>BlueBit Finance</b></a><br><sub>&#64;BluebitFinance</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
+<td><sub>Seychelles</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/jyqalan"><img src="https://avatars.githubusercontent.com/u/7675267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jyqalan"><b>Dan Fu</b></a><br><sub>&#64;jyqalan</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">5</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>

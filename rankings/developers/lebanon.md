@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/samish-dev"><img src="https://avatars.githubusercontent.com/u/47642506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samish-dev"><b>Sami Shames El Deen</b></a><br><sub>&#64;samish-dev</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">12</td>
-<td><sub>Beirut, Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/yadferhad"><img src="https://avatars.githubusercontent.com/u/26698303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yadferhad"><b>Yad Fatah</b></a><br><sub>&#64;yadferhad</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">2</td>
 <td><sub>Beirut</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/samish-dev"><img src="https://avatars.githubusercontent.com/u/47642506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samish-dev"><b>Sami Shames El Deen</b></a><br><sub>&#64;samish-dev</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">12</td>
+<td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>

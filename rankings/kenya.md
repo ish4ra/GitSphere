@@ -613,8 +613,8 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/LTS-tech-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LTS-tech-community/data-science-resources"><b>LTS-tech-community/data-science-resources</b></a><br><sub>Data science, machine learning books and resources</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">71</td>
+<td align="right"><b>225</b></td>
+<td align="right">72</td>
 <td>—</td>
 </tr>
 <tr>

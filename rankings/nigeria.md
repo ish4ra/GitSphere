@@ -647,31 +647,31 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/cicerothoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cicerothoma/memhogs-android"><b>cicerothoma/memhogs-android</b></a><br><sub>Which apps are eating your phone&#39;s memory. Per-app breakdown via Shizuku, helpers grouped under the app that owns them.</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">6</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/Seunope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Seunope/aloc-endpoints"><b>Seunope/aloc-endpoints</b></a><br><sub>⚡ Evolved into ALOC Station (v1): Verified WAEC, JAMB (up to 2026), NECO &amp; Post-UTME API, L2 Curriculum Metadata, L3 AI…</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">74</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/adeolaadeoti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adeolaadeoti/adeolaadeoti-v2"><b>adeolaadeoti/adeolaadeoti-v2</b></a><br><sub>The second iteration of my portfolio</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/BrightDaniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrightDaniel/alx-low_level_programming"><b>BrightDaniel/alx-low&#95;level&#95;programming</b></a></td>
 <td align="right"><b>218</b></td>
 <td align="right">318</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/cicerothoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cicerothoma/memhogs-android"><b>cicerothoma/memhogs-android</b></a><br><sub>Which apps are eating your phone&#39;s memory. Per-app breakdown via Shizuku, helpers grouped under the app that owns them.</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">5</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -748,7 +748,7 @@
 | Assembly | 1 | ▌ | 275 | #73 <a href="https://github.com/Xor-el/HashLib4Pascal">Xor-el/HashLib4Pascal</a> |
 | Pascal | 1 | ▌ | 269 | #75 <a href="https://github.com/Xor-el/CryptoLib4Pascal">Xor-el/CryptoLib4Pascal</a> |
 | Java | 1 | ▌ | 239 | #86 <a href="https://github.com/timigod/android-chat-ui">timigod/android-chat-ui</a> |
-| Kotlin | 1 | ▌ | 218 | #93 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
+| Kotlin | 1 | ▌ | 230 | #90 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
 
 </details>
 

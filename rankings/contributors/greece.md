@@ -152,21 +152,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/kostis-codefresh"><img src="https://avatars.githubusercontent.com/u/39800303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kostis-codefresh"><b>Kostis (Octopus Deploy)</b></a><br><sub>&#64;kostis-codefresh · 276 followers</sub></td>
-<td align="right"><b>5,414</b></td>
-<td align="right">4,970</td>
-<td align="right">119</td>
-<td align="right">288</td>
-<td align="right">18</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/nickprotop"><img src="https://avatars.githubusercontent.com/u/45642111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickprotop"><b>Nikolaos Protopapas</b></a><br><sub>&#64;nickprotop · 15 followers</sub></td>
 <td align="right"><b>5,137</b></td>
 <td align="right">5,048</td>
 <td align="right">40</td>
 <td align="right">5</td>
 <td align="right">15</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/kostis-codefresh"><img src="https://avatars.githubusercontent.com/u/39800303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kostis-codefresh"><b>Kostis (Octopus Deploy)</b></a><br><sub>&#64;kostis-codefresh · 276 followers</sub></td>
+<td align="right"><b>4,899</b></td>
+<td align="right">4,452</td>
+<td align="right">119</td>
+<td align="right">291</td>
+<td align="right">18</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/pnezis"><img src="https://avatars.githubusercontent.com/u/1561963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pnezis"><b>Panagiotis Nezis</b></a><br><sub>&#64;pnezis · 23 followers</sub></td>
+<td><a href="https://github.com/pnezis"><img src="https://avatars.githubusercontent.com/u/1561963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pnezis"><b>Panagiotis Nezis</b></a><br><sub>&#64;pnezis · 24 followers</sub></td>
 <td align="right"><b>3,470</b></td>
 <td align="right">3,415</td>
 <td align="right">39</td>
@@ -423,8 +423,8 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/daviwil"><img src="https://avatars.githubusercontent.com/u/79405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daviwil"><b>David Wilson</b></a><br><sub>&#64;daviwil · 1,980 followers</sub></td>
-<td align="right"><b>2,204</b></td>
-<td align="right">2,132</td>
+<td align="right"><b>2,226</b></td>
+<td align="right">2,154</td>
 <td align="right">30</td>
 <td align="right">0</td>
 <td align="right">36</td>
@@ -485,21 +485,21 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/chrisvel"><img src="https://avatars.githubusercontent.com/u/2040900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisvel"><b>Chris</b></a><br><sub>&#64;chrisvel · 122 followers</sub></td>
+<td align="right"><b>1,851</b></td>
+<td align="right">924</td>
+<td align="right">733</td>
+<td align="right">31</td>
+<td align="right">113</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/sfortis"><img src="https://avatars.githubusercontent.com/u/15342157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sfortis"><b>Dionysis Fortis</b></a><br><sub>&#64;sfortis · 14 followers</sub></td>
 <td align="right"><b>1,850</b></td>
 <td align="right">1,774</td>
 <td align="right">44</td>
 <td align="right">2</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/chrisvel"><img src="https://avatars.githubusercontent.com/u/2040900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisvel"><b>Chris</b></a><br><sub>&#64;chrisvel · 122 followers</sub></td>
-<td align="right"><b>1,847</b></td>
-<td align="right">930</td>
-<td align="right">726</td>
-<td align="right">29</td>
-<td align="right">112</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -1874,9 +1874,9 @@
 | 4 | [Stef Karyotidis](https://github.com/stef-k) <sub>&#64;stef-k</sub> | **1,446** | #7 |
 | 5 | [Hlöðver Sigurðsson](https://github.com/hlolli) <sub>&#64;hlolli</sub> | **1,102** | #20 |
 | 6 | [Παναγιώτης Γεωργακόπουλος](https://github.com/pankgeorg) <sub>&#64;pankgeorg</sub> | **983** | #19 |
-| 7 | [XhmikosR](https://github.com/XhmikosR) <sub>&#64;XhmikosR</sub> | **732** | #30 |
-| 8 | [Zacharias Xenakis](https://github.com/Xarishark) <sub>&#64;Xarishark</sub> | **731** | #38 |
-| 9 | [Chris](https://github.com/chrisvel) <sub>&#64;chrisvel</sub> | **726** | #53 |
+| 7 | [Chris](https://github.com/chrisvel) <sub>&#64;chrisvel</sub> | **733** | #52 |
+| 8 | [XhmikosR](https://github.com/XhmikosR) <sub>&#64;XhmikosR</sub> | **732** | #30 |
+| 9 | [Zacharias Xenakis](https://github.com/Xarishark) <sub>&#64;Xarishark</sub> | **731** | #38 |
 | 10 | [Costa Tsaousis](https://github.com/ktsaou) <sub>&#64;ktsaou</sub> | **632** | #12 |
 
 </details>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,370 of 2,468 discovered developers (1,098 awaiting measurement).
+- **Measured:** 1,370 of 2,485 discovered developers (1,115 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 149 in round 1.

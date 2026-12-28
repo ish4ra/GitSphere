@@ -1034,21 +1034,21 @@
 | 198 | [DS Turki](https://github.com/turki013) <sub>&#64;turki013</sub> | **231** | 189 | 19 | 1 | 11 |
 | 199 | [Ahmad Alhindi](https://github.com/phdahmad) <sub>&#64;phdahmad</sub> | **230** | 198 | 1 | 0 | 0 |
 | 200 | [Mateeb Alharbi](https://github.com/Mateeb11) <sub>&#64;Mateeb11</sub> | **229** | 212 | 6 | 0 | 0 |
-| 201 | [DEV.Sumayyah](https://github.com/Semsemq) <sub>&#64;Semsemq</sub> | **229** | 31 | 185 | 3 | 2 |
-| 202 | [Khatab Wedatalla](https://github.com/khatabwedaa) <sub>&#64;khatabwedaa</sub> | **227** | 174 | 24 | 0 | 27 |
-| 203 | [Abdullah Sharef](https://github.com/Abdullah104) <sub>&#64;Abdullah104</sub> | **222** | 157 | 2 | 0 | 49 |
-| 204 | [Faisal hejary](https://github.com/Faisal-Hajari) <sub>&#64;Faisal-Hajari</sub> | **221** | 96 | 42 | 14 | 57 |
-| 205 | [NAIF ALHARBI](https://github.com/naif-alharbi22) <sub>&#64;naif-alharbi22</sub> | **220** | 146 | 68 | 1 | 0 |
-| 206 | [Muhammad Shehata](https://github.com/MohamedShehataAbdalla) <sub>&#64;MohamedShehataAbdalla</sub> | **218** | 190 | 0 | 0 | 0 |
-| 207 | [Mohammed Alkhalifa](https://github.com/Mohd6288) <sub>&#64;Mohd6288</sub> | **217** | 209 | 0 | 0 | 0 |
-| 208 | [Ahmed Elmahdy](https://github.com/a6e6s) <sub>&#64;a6e6s</sub> | **216** | 202 | 0 | 0 | 0 |
-| 209 | [Khaled Taymour](https://github.com/KhaledTaymour) <sub>&#64;KhaledTaymour</sub> | **212** | 179 | 21 | 1 | 1 |
-| 210 | [Hassan Badawy](https://github.com/hassanbadawy) <sub>&#64;hassanbadawy</sub> | **209** | 201 | 1 | 0 | 0 |
+| 201 | [Khatab Wedatalla](https://github.com/khatabwedaa) <sub>&#64;khatabwedaa</sub> | **227** | 174 | 24 | 0 | 27 |
+| 202 | [Abdullah Sharef](https://github.com/Abdullah104) <sub>&#64;Abdullah104</sub> | **222** | 157 | 2 | 0 | 49 |
+| 203 | [Faisal hejary](https://github.com/Faisal-Hajari) <sub>&#64;Faisal-Hajari</sub> | **221** | 96 | 42 | 14 | 57 |
+| 204 | [NAIF ALHARBI](https://github.com/naif-alharbi22) <sub>&#64;naif-alharbi22</sub> | **220** | 146 | 68 | 1 | 0 |
+| 205 | [Muhammad Shehata](https://github.com/MohamedShehataAbdalla) <sub>&#64;MohamedShehataAbdalla</sub> | **218** | 190 | 0 | 0 | 0 |
+| 206 | [Mohammed Alkhalifa](https://github.com/Mohd6288) <sub>&#64;Mohd6288</sub> | **217** | 209 | 0 | 0 | 0 |
+| 207 | [Ahmed Elmahdy](https://github.com/a6e6s) <sub>&#64;a6e6s</sub> | **216** | 202 | 0 | 0 | 0 |
+| 208 | [Khaled Taymour](https://github.com/KhaledTaymour) <sub>&#64;KhaledTaymour</sub> | **212** | 179 | 21 | 1 | 1 |
+| 209 | [Hassan Badawy](https://github.com/hassanbadawy) <sub>&#64;hassanbadawy</sub> | **209** | 201 | 1 | 0 | 0 |
+| 210 | [DEV.Sumayyah](https://github.com/Semsemq) <sub>&#64;Semsemq</sub> | **209** | 29 | 168 | 3 | 2 |
 | 211 | [Mohamed Ali](https://github.com/mohamedalifaragitiai) <sub>&#64;mohamedalifaragitiai</sub> | **207** | 199 | 0 | 0 | 0 |
 | 212 | [Usman Bashir](https://github.com/usmanbashir) <sub>&#64;usmanbashir</sub> | **207** | 193 | 8 | 0 | 3 |
-| 213 | [Nawaf Alsharqi](https://github.com/NawafSwe) <sub>&#64;NawafSwe</sub> | **207** | 167 | 31 | 0 | 2 |
-| 214 | [Murtada Altarouti](https://github.com/maltarouti) <sub>&#64;maltarouti</sub> | **204** | 172 | 12 | 2 | 16 |
-| 215 | [Reem Almezeal](https://github.com/Reem-Almezeal) <sub>&#64;Reem-Almezeal</sub> | **203** | 130 | 39 | 5 | 0 |
+| 213 | [Murtada Altarouti](https://github.com/maltarouti) <sub>&#64;maltarouti</sub> | **204** | 172 | 12 | 2 | 16 |
+| 214 | [Reem Almezeal](https://github.com/Reem-Almezeal) <sub>&#64;Reem-Almezeal</sub> | **203** | 130 | 39 | 5 | 0 |
+| 215 | [Nawaf Alsharqi](https://github.com/NawafSwe) <sub>&#64;NawafSwe</sub> | **202** | 166 | 29 | 0 | 2 |
 | 216 | [Abdullah Khan](https://github.com/abdullahkhan-data) <sub>&#64;abdullahkhan-data</sub> | **200** | 195 | 0 | 0 | 0 |
 | 217 | [damaoooo](https://github.com/damaoooo) <sub>&#64;damaoooo</sub> | **196** | 185 | 1 | 0 | 1 |
 | 218 | [Ahmed Bashir](https://github.com/rings-s) <sub>&#64;rings-s</sub> | **196** | 176 | 2 | 0 | 0 |

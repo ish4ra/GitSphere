@@ -5,7 +5,7 @@
 "country": {"code":"EE","name":"Estonia","slug":"estonia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":522,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":44,"terms":142,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":522,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":47,"terms":142,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNDk2NDQ3NQ==","name":"Avalonia","nameWithOwner":"AvaloniaUI/Avalonia","url":"https://github.com/AvaloniaUI/Avalonia","description":"Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI","stars":31994,"forks":2950,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2013-12-05T20:13:21Z","pushedAt":"2026-12-25T22:44:34Z","archived":false,"owner":{"login":"AvaloniaUI","name":"Avalonia UI","type":"Organization","url":"https://github.com/AvaloniaUI","location":"Estonia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOVmZZOQ","name":"phonebox","nameWithOwner":"ersinkoc/phonebox","url":"https://github.com/ersinkoc/phonebox","description":"Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quot…","stars":19993,"forks":1908,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2026-11-07T16:45:16Z","pushedAt":"2026-12-26T22:04:16Z","archived":false,"owner":{"login":"ersinkoc","name":"Ersin KOÇ","type":"User","url":"https://github.com/ersinkoc","location":"Tallinn","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNzYzNTI1MTg=","name":"matterport-dl","nameWithOwner":"rebane2001/matterport-dl","url":"https://github.com/rebane2001/matterport-dl","description":"A downloader for matterport virtual tours","stars":530,"forks":148,"primaryLanguage":"Python","license":{"spdxId":"Unlicense"},"createdAt":"2021-06-12T17:51:35Z","pushedAt":"2026-02-14T12:09:29Z","archived":false,"owner":{"login":"rebane2001","name":"Lyra Rebane","type":"User","url":"https://github.com/rebane2001","location":"Estonia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk0NTY5OTAy","name":"PETOOH","nameWithOwner":"Perdolique/PETOOH","url":"https://github.com/Perdolique/PETOOH","description":"( a fundamentally new programming language )>🐓","stars":522,"forks":41,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2012-06-06T07:31:49Z","pushedAt":"2023-12-04T15:43:36Z","archived":false,"owner":{"login":"Perdolique","name":"Pier Dolique","type":"User","url":"https://github.com/Perdolique","location":"Estonia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "5047188a443c098c",
-"updatedAt": "2026-12-28T03:27:49.862Z",
+"contentHash": "8bb8be983bf9b483",
+"updatedAt": "2026-12-28T07:44:23.463Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-28T03:27:49.862Z"
+"generatedAt": "2026-12-28T07:44:23.463Z"
 }
