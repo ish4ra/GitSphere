@@ -171,10 +171,10 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/phil-davis"><img src="https://avatars.githubusercontent.com/u/1535615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phil-davis"><b>Phil Davis</b></a><br><sub>&#64;phil-davis · 133 followers</sub></td>
-<td align="right"><b>3,094</b></td>
-<td align="right">756</td>
-<td align="right">416</td>
-<td align="right">1,878</td>
+<td align="right"><b>3,298</b></td>
+<td align="right">796</td>
+<td align="right">499</td>
+<td align="right">1,958</td>
 <td align="right">42</td>
 </tr>
 <tr>
@@ -1886,7 +1886,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Phil Davis](https://github.com/phil-davis) <sub>&#64;phil-davis</sub> | **1,878** | #17 |
+| 🥇 | [Phil Davis](https://github.com/phil-davis) <sub>&#64;phil-davis</sub> | **1,958** | #17 |
 | 🥈 | [Sawjan Gurung](https://github.com/saw-jan) <sub>&#64;saw-jan</sub> | **571** | #62 |
 | 🥉 | [RahulGautamSingh](https://github.com/RahulGautamSingh) <sub>&#64;RahulGautamSingh</sub> | **536** | #40 |
 | 4 | [Bikalpa Dhakal](https://github.com/theoctober19th) <sub>&#64;theoctober19th</sub> | **535** | #85 |

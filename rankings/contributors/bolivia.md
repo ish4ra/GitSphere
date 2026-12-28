@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;243k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;242k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BO.json">JSON</a>
 
 </div>
 
@@ -948,18 +948,18 @@
 | 112 | [Ignacio Jaldin](https://github.com/TheArrick) <sub>&#64;TheArrick</sub> | **448** | 264 | 81 | 96 | 1 |
 | 113 | [Juan Jonas Maidana Alvarado](https://github.com/Savitar465) <sub>&#64;Savitar465</sub> | **442** | 395 | 29 | 0 | 0 |
 | 114 | [Henrique Alvarez Corrales](https://github.com/ArtesanoWeb) <sub>&#64;ArtesanoWeb</sub> | **442** | 247 | 104 | 0 | 84 |
-| 115 | [Fernando Quinteros Gutierrez](https://github.com/devferx) <sub>&#64;devferx</sub> | **439** | 384 | 44 | 2 | 3 |
-| 116 | [Rodrigo Fernandez Testa](https://github.com/Coding-Rod) <sub>&#64;Coding-Rod</sub> | **438** | 398 | 17 | 3 | 16 |
-| 117 | [Antonio Miguel Natusch Zarco](https://github.com/antonionatusch) <sub>&#64;antonionatusch</sub> | **437** | 420 | 1 | 1 | 4 |
-| 118 | [joseAlejandro](https://github.com/skillparty) <sub>&#64;skillparty</sub> | **435** | 425 | 2 | 0 | 0 |
-| 119 | [Kevin Guzman](https://github.com/Kevinho71) <sub>&#64;Kevinho71</sub> | **435** | 348 | 68 | 0 | 0 |
-| 120 | [Pedro Carranza](https://github.com/draexx) <sub>&#64;draexx</sub> | **434** | 372 | 23 | 0 | 29 |
-| 121 | [Rodrigo Ricaldez Martinez](https://github.com/nadevrix) <sub>&#64;nadevrix</sub> | **428** | 388 | 8 | 0 | 3 |
-| 122 | [Javier Cruz Garcia](https://github.com/cruz-javi) <sub>&#64;cruz-javi</sub> | **424** | 402 | 4 | 0 | 0 |
-| 123 | [David Antezana](https://github.com/rats4final) <sub>&#64;rats4final</sub> | **421** | 408 | 0 | 0 | 10 |
-| 124 | [ChrysRalf](https://github.com/Chrystian-Calderon) <sub>&#64;Chrystian-Calderon</sub> | **418** | 354 | 54 | 0 | 0 |
-| 125 | [Karen Rocio Catari Calderon](https://github.com/KRocioCC) <sub>&#64;KRocioCC</sub> | **416** | 336 | 29 | 0 | 8 |
-| 126 | [Fernando Terrazas](https://github.com/FernandoTerrazasLl) <sub>&#64;FernandoTerrazasLl</sub> | **407** | 348 | 6 | 0 | 31 |
+| 115 | [Rodrigo Fernandez Testa](https://github.com/Coding-Rod) <sub>&#64;Coding-Rod</sub> | **438** | 398 | 17 | 3 | 16 |
+| 116 | [Antonio Miguel Natusch Zarco](https://github.com/antonionatusch) <sub>&#64;antonionatusch</sub> | **437** | 420 | 1 | 1 | 4 |
+| 117 | [joseAlejandro](https://github.com/skillparty) <sub>&#64;skillparty</sub> | **435** | 425 | 2 | 0 | 0 |
+| 118 | [Kevin Guzman](https://github.com/Kevinho71) <sub>&#64;Kevinho71</sub> | **435** | 348 | 68 | 0 | 0 |
+| 119 | [Pedro Carranza](https://github.com/draexx) <sub>&#64;draexx</sub> | **434** | 372 | 23 | 0 | 29 |
+| 120 | [Rodrigo Ricaldez Martinez](https://github.com/nadevrix) <sub>&#64;nadevrix</sub> | **428** | 388 | 8 | 0 | 3 |
+| 121 | [Javier Cruz Garcia](https://github.com/cruz-javi) <sub>&#64;cruz-javi</sub> | **424** | 402 | 4 | 0 | 0 |
+| 122 | [David Antezana](https://github.com/rats4final) <sub>&#64;rats4final</sub> | **421** | 408 | 0 | 0 | 10 |
+| 123 | [ChrysRalf](https://github.com/Chrystian-Calderon) <sub>&#64;Chrystian-Calderon</sub> | **418** | 354 | 54 | 0 | 0 |
+| 124 | [Karen Rocio Catari Calderon](https://github.com/KRocioCC) <sub>&#64;KRocioCC</sub> | **416** | 336 | 29 | 0 | 8 |
+| 125 | [Fernando Terrazas](https://github.com/FernandoTerrazasLl) <sub>&#64;FernandoTerrazasLl</sub> | **407** | 348 | 6 | 0 | 31 |
+| 126 | [Fernando Quinteros Gutierrez](https://github.com/devferx) <sub>&#64;devferx</sub> | **402** | 348 | 43 | 2 | 3 |
 | 127 | [Marcelo Javier Jaimes](https://github.com/LeizarM) <sub>&#64;LeizarM</sub> | **401** | 389 | 4 | 1 | 0 |
 | 128 | [Luis Gabriel Janco](https://github.com/LuiSauter) <sub>&#64;LuiSauter</sub> | **397** | 370 | 20 | 0 | 0 |
 | 129 | [Gualberto Cuiza](https://github.com/gualberto7) <sub>&#64;gualberto7</sub> | **394** | 310 | 31 | 1 | 46 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,381 of 2,204 discovered developers (823 awaiting measurement).
+- **Measured:** 1,381 of 2,205 discovered developers (824 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 69 of 125 in round 1.
+- **Location discovery:** term 72 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

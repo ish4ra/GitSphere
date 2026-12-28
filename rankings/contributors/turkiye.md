@@ -1069,21 +1069,21 @@
 | 233 | [Hazem Khaled](https://github.com/HazemKhaled) <sub>&#64;HazemKhaled</sub> | **620** | 411 | 168 | 24 | 9 |
 | 234 | [C.Barkın Özer](https://github.com/cbarkinozer) <sub>&#64;cbarkinozer</sub> | **615** | 596 | 8 | 0 | 1 |
 | 235 | [Berkay](https://github.com/berkayoztunc) <sub>&#64;berkayoztunc</sub> | **615** | 544 | 38 | 12 | 0 |
-| 236 | [Fevzi Ege Yurtsevenler](https://github.com/fevziegeyurtsevenler) <sub>&#64;fevziegeyurtsevenler</sub> | **606** | 493 | 11 | 10 | 3 |
-| 237 | [Arda Kılıçdağı](https://github.com/Ardakilic) <sub>&#64;Ardakilic</sub> | **604** | 373 | 194 | 0 | 12 |
-| 238 | [Anıl Soylu](https://github.com/anilsoylu) <sub>&#64;anilsoylu</sub> | **602** | 381 | 200 | 0 | 2 |
-| 239 | [Beytullah](https://github.com/X1NPAR1) <sub>&#64;X1NPAR1</sub> | **592** | 479 | 54 | 1 | 15 |
-| 240 | [Engin Dalga](https://github.com/EngindalgaMaku) <sub>&#64;EngindalgaMaku</sub> | **578** | 557 | 0 | 0 | 0 |
-| 241 | [Ömercan Balandı](https://github.com/obsfx) <sub>&#64;obsfx</sub> | **578** | 529 | 26 | 6 | 3 |
-| 242 | [MOHAMMED SALEH](https://github.com/Alansi775) <sub>&#64;Alansi775</sub> | **576** | 531 | 10 | 1 | 7 |
-| 243 | [Ali Cetinkaya](https://github.com/acetinkaya) <sub>&#64;acetinkaya</sub> | **572** | 559 | 0 | 0 | 0 |
-| 244 | [Burak Kaan Alkan](https://github.com/IKBAL812) <sub>&#64;IKBAL812</sub> | **571** | 191 | 313 | 0 | 5 |
-| 245 | [Hakan ÖZER](https://github.com/hakanozer) <sub>&#64;hakanozer</sub> | **566** | 514 | 0 | 0 | 0 |
-| 246 | [Caner Türe](https://github.com/cnrture) <sub>&#64;cnrture</sub> | **564** | 548 | 1 | 11 | 0 |
-| 247 | [Tugay Talha İçen](https://github.com/Tugaytalha) <sub>&#64;Tugaytalha</sub> | **545** | 532 | 3 | 0 | 0 |
-| 248 | [Özcan Oğuz](https://github.com/ooguz) <sub>&#64;ooguz</sub> | **542** | 505 | 16 | 1 | 3 |
-| 249 | [Samet](https://github.com/sametcodes) <sub>&#64;sametcodes</sub> | **530** | 349 | 135 | 42 | 2 |
-| 250 | [Emir](https://github.com/Zynvie) <sub>&#64;Zynvie</sub> | **527** | 509 | 2 | 0 | 0 |
+| 236 | [Veli Bacik](https://github.com/VB10) <sub>&#64;VB10</sub> | **614** | 390 | 70 | 65 | 76 |
+| 237 | [Fevzi Ege Yurtsevenler](https://github.com/fevziegeyurtsevenler) <sub>&#64;fevziegeyurtsevenler</sub> | **606** | 493 | 11 | 10 | 3 |
+| 238 | [Arda Kılıçdağı](https://github.com/Ardakilic) <sub>&#64;Ardakilic</sub> | **604** | 373 | 194 | 0 | 12 |
+| 239 | [Anıl Soylu](https://github.com/anilsoylu) <sub>&#64;anilsoylu</sub> | **602** | 381 | 200 | 0 | 2 |
+| 240 | [Beytullah](https://github.com/X1NPAR1) <sub>&#64;X1NPAR1</sub> | **592** | 479 | 54 | 1 | 15 |
+| 241 | [Engin Dalga](https://github.com/EngindalgaMaku) <sub>&#64;EngindalgaMaku</sub> | **578** | 557 | 0 | 0 | 0 |
+| 242 | [Ömercan Balandı](https://github.com/obsfx) <sub>&#64;obsfx</sub> | **578** | 529 | 26 | 6 | 3 |
+| 243 | [MOHAMMED SALEH](https://github.com/Alansi775) <sub>&#64;Alansi775</sub> | **576** | 531 | 10 | 1 | 7 |
+| 244 | [Ali Cetinkaya](https://github.com/acetinkaya) <sub>&#64;acetinkaya</sub> | **572** | 559 | 0 | 0 | 0 |
+| 245 | [Burak Kaan Alkan](https://github.com/IKBAL812) <sub>&#64;IKBAL812</sub> | **571** | 191 | 313 | 0 | 5 |
+| 246 | [Hakan ÖZER](https://github.com/hakanozer) <sub>&#64;hakanozer</sub> | **566** | 514 | 0 | 0 | 0 |
+| 247 | [Caner Türe](https://github.com/cnrture) <sub>&#64;cnrture</sub> | **564** | 548 | 1 | 11 | 0 |
+| 248 | [Tugay Talha İçen](https://github.com/Tugaytalha) <sub>&#64;Tugaytalha</sub> | **545** | 532 | 3 | 0 | 0 |
+| 249 | [Özcan Oğuz](https://github.com/ooguz) <sub>&#64;ooguz</sub> | **542** | 505 | 16 | 1 | 3 |
+| 250 | [Samet](https://github.com/sametcodes) <sub>&#64;sametcodes</sub> | **530** | 349 | 135 | 42 | 2 |
 
 </details>
 
@@ -1092,9 +1092,9 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Battlelamb](https://github.com/Battlelamb) <sub>&#64;Battlelamb</sub> | **527** | 404 | 46 | 0 | 33 |
-| 252 | [OpenSoftware-World](https://github.com/OpenSoftware-World) <sub>&#64;OpenSoftware-World</sub> | **525** | 489 | 13 | 0 | 2 |
-| 253 | [Veli Bacik](https://github.com/VB10) <sub>&#64;VB10</sub> | **521** | 315 | 54 | 64 | 75 |
+| 251 | [Emir](https://github.com/Zynvie) <sub>&#64;Zynvie</sub> | **527** | 509 | 2 | 0 | 0 |
+| 252 | [Battlelamb](https://github.com/Battlelamb) <sub>&#64;Battlelamb</sub> | **527** | 404 | 46 | 0 | 33 |
+| 253 | [OpenSoftware-World](https://github.com/OpenSoftware-World) <sub>&#64;OpenSoftware-World</sub> | **525** | 489 | 13 | 0 | 2 |
 | 254 | [Nurhayat Yurtaslan](https://github.com/NurhayatYurtaslan) <sub>&#64;NurhayatYurtaslan</sub> | **519** | 452 | 22 | 27 | 11 |
 | 255 | [Valerii](https://github.com/xdan) <sub>&#64;xdan</sub> | **513** | 471 | 8 | 2 | 2 |
 | 256 | [Burak Öner](https://github.com/burakoner) <sub>&#64;burakoner</sub> | **510** | 500 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,454 discovered developers (1,154 awaiting measurement).
+- **Measured:** 1,300 of 2,467 discovered developers (1,167 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 169 in round 2.

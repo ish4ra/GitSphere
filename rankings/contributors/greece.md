@@ -215,21 +215,21 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/sdroege"><img src="https://avatars.githubusercontent.com/u/301846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdroege"><b>Sebastian Dröge</b></a><br><sub>&#64;sdroege · 478 followers</sub></td>
+<td align="right"><b>3,851</b></td>
+<td align="right">3,241</td>
+<td align="right">224</td>
+<td align="right">309</td>
+<td align="right">59</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/ggozad"><img src="https://avatars.githubusercontent.com/u/183103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggozad"><b>Yiorgis Gozadinos</b></a><br><sub>&#64;ggozad · 191 followers</sub></td>
 <td align="right"><b>3,812</b></td>
 <td align="right">3,091</td>
 <td align="right">580</td>
 <td align="right">33</td>
 <td align="right">91</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/sdroege"><img src="https://avatars.githubusercontent.com/u/301846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdroege"><b>Sebastian Dröge</b></a><br><sub>&#64;sdroege · 478 followers</sub></td>
-<td align="right"><b>3,734</b></td>
-<td align="right">3,173</td>
-<td align="right">195</td>
-<td align="right">290</td>
-<td align="right">59</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -1895,7 +1895,7 @@
 | 7 | [Panos Koutsovasilis](https://github.com/pkoutsovasilis) <sub>&#64;pkoutsovasilis</sub> | **465** | #103 |
 | 8 | [Stavros](https://github.com/steveiliop56) <sub>&#64;steveiliop56</sub> | **348** | #81 |
 | 9 | [Thodoris Greasidis](https://github.com/thgreasi) <sub>&#64;thgreasi</sub> | **342** | #134 |
-| 10 | [Nikos](https://github.com/pountzas) <sub>&#64;pountzas</sub> | **300** | #26 |
+| 10 | [Sebastian Dröge](https://github.com/sdroege) <sub>&#64;sdroege</sub> | **309** | #22 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,370 of 2,457 discovered developers (1,087 awaiting measurement).
+- **Measured:** 1,370 of 2,468 discovered developers (1,098 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 149 in round 1.

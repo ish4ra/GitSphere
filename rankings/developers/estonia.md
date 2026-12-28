@@ -571,8 +571,8 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/alvarlaigna"><img src="https://avatars.githubusercontent.com/u/216535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarlaigna"><b>Alvar Laigna</b></a><br><sub>&#64;alvarlaigna</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">2,096</td>
+<td align="right"><b>115</b></td>
+<td align="right">2,101</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><a href="https://github.com/Wolg"><img src="https://avatars.githubusercontent.com/u/538630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wolg"><b>Stanislav Chistenko</b></a><br><sub>&#64;Wolg</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><sub>Tallinn</sub></td>
 </tr>
 <tr>
@@ -869,14 +869,14 @@
 | 235 | [Yasin Ergün](https://github.com/tuvaergun) <sub>&#64;tuvaergun</sub> | **49** | 223 | <sub>Estonia</sub> |
 | 236 | [Arseny Zarechnev](https://github.com/evindor) <sub>&#64;evindor</sub> | **49** | 94 | <sub>Tallinn</sub> |
 | 237 | [mitul&#95;manish](https://github.com/mitulmanish) <sub>&#64;mitulmanish</sub> | **49** | 70 | <sub>Tallinn, Estonia</sub> |
-| 238 | [Alican Sahin](https://github.com/alcnsahin) <sub>&#64;alcnsahin</sub> | **49** | 29 | <sub>Estonia</sub> |
-| 239 | [Chizitere](https://github.com/cezennia) <sub>&#64;cezennia</sub> | **49** | 20 | <sub>Tartu, Estonia</sub> |
-| 240 | [Joonas Trussmann](https://github.com/j005u) <sub>&#64;j005u</sub> | **49** | 14 | <sub>Tallinn, Estonia</sub> |
-| 241 | [Margus Waffa Meigo](https://github.com/Waffa) <sub>&#64;Waffa</sub> | **49** | 10 | <sub>Estonia</sub> |
-| 242 | [Jovany Leandro G.C](https://github.com/bit4bit) <sub>&#64;bit4bit</sub> | **48** | 193 | <sub>Estonia</sub> |
-| 243 | [Ёkaterina Krivich](https://github.com/kiote) <sub>&#64;kiote</sub> | **48** | 191 | <sub>Estonia, Tallinn</sub> |
-| 244 | [silentgameplays](https://github.com/silentgameplays) <sub>&#64;silentgameplays</sub> | **48** | 78 | <sub>Estonia Tallinn</sub> |
-| 245 | [Kirill Maltsev](https://github.com/maltsev) <sub>&#64;maltsev</sub> | **48** | 35 | <sub>Tallinn, Estonia</sub> |
+| 238 | [Kirill Maltsev](https://github.com/maltsev) <sub>&#64;maltsev</sub> | **49** | 35 | <sub>Tallinn, Estonia</sub> |
+| 239 | [Alican Sahin](https://github.com/alcnsahin) <sub>&#64;alcnsahin</sub> | **49** | 29 | <sub>Estonia</sub> |
+| 240 | [Chizitere](https://github.com/cezennia) <sub>&#64;cezennia</sub> | **49** | 20 | <sub>Tartu, Estonia</sub> |
+| 241 | [Joonas Trussmann](https://github.com/j005u) <sub>&#64;j005u</sub> | **49** | 14 | <sub>Tallinn, Estonia</sub> |
+| 242 | [Margus Waffa Meigo](https://github.com/Waffa) <sub>&#64;Waffa</sub> | **49** | 10 | <sub>Estonia</sub> |
+| 243 | [Jovany Leandro G.C](https://github.com/bit4bit) <sub>&#64;bit4bit</sub> | **48** | 193 | <sub>Estonia</sub> |
+| 244 | [Ёkaterina Krivich](https://github.com/kiote) <sub>&#64;kiote</sub> | **48** | 191 | <sub>Estonia, Tallinn</sub> |
+| 245 | [silentgameplays](https://github.com/silentgameplays) <sub>&#64;silentgameplays</sub> | **48** | 78 | <sub>Estonia Tallinn</sub> |
 | 246 | [Martin Tajur](https://github.com/martintajur) <sub>&#64;martintajur</sub> | **48** | 28 | <sub>Tallinn, Estonia</sub> |
 | 247 | [Dana Rocha](https://github.com/danarocha-br) <sub>&#64;danarocha-br</sub> | **48** | 11 | <sub>Tallinn, Estonia</sub> |
 | 248 | [Jon3 RuizZ](https://github.com/B1v000r) <sub>&#64;B1v000r</sub> | **48** | 3 | <sub>Tallinn, Estonia</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,042 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 41 of 142 in round 1.
+- Organizations are excluded. 2,043 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 44 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

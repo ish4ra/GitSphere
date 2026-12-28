@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/netdur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netdur/llama_cpp_dart"><b>netdur/llama&#95;cpp&#95;dart</b></a><br><sub>dart binding for llama.cpp</sub></td>
 <td align="right"><b>308</b></td>
-<td align="right">74</td>
+<td align="right">75</td>
 <td>Dart</td>
 </tr>
 <tr>

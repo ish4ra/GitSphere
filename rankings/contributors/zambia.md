@@ -1140,44 +1140,44 @@
 | 296 | [bulongo](https://github.com/bulongo) <sub>&#64;bulongo</sub> | **78** | 73 | 0 | 0 | 0 |
 | 297 | [chrisloux99](https://github.com/chrisloux99) <sub>&#64;chrisloux99</sub> | **78** | 67 | 0 | 0 | 0 |
 | 298 | [T043R](https://github.com/Mweenda) <sub>&#64;Mweenda</sub> | **78** | 62 | 1 | 0 | 0 |
-| 299 | [Kalolo Chola Lemba](https://github.com/KayLemba) <sub>&#64;KayLemba</sub> | **78** | 42 | 8 | 0 | 0 |
-| 300 | [MWANZA MUMBA](https://github.com/mwanzamumba) <sub>&#64;mwanzamumba</sub> | **77** | 70 | 0 | 0 | 0 |
-| 301 | [Waza Banda](https://github.com/wazabanda) <sub>&#64;wazabanda</sub> | **77** | 67 | 1 | 0 | 0 |
-| 302 | [glitch21-dev](https://github.com/glitch21-dev) <sub>&#64;glitch21-dev</sub> | **76** | 62 | 1 | 0 | 0 |
-| 303 | [Asher Mangala](https://github.com/ashmangala) <sub>&#64;ashmangala</sub> | **76** | 62 | 2 | 0 | 1 |
-| 304 | [Jeh](https://github.com/JehkTech) <sub>&#64;JehkTech</sub> | **76** | 60 | 9 | 1 | 0 |
-| 305 | [Naonga Gondwe](https://github.com/naongatjxe) <sub>&#64;naongatjxe</sub> | **76** | 60 | 2 | 0 | 6 |
-| 306 | [Peter Muny](https://github.com/petermuny58) <sub>&#64;petermuny58</sub> | **76** | 58 | 0 | 0 | 0 |
-| 307 | [Kenny🇨🇳 in Zambia🇿🇲](https://github.com/kavadream) <sub>&#64;kavadream</sub> | **76** | 58 | 1 | 0 | 8 |
-| 308 | [Matale Soko](https://github.com/matsoko9) <sub>&#64;matsoko9</sub> | **75** | 74 | 0 | 0 | 0 |
-| 309 | [Mulima Mulala](https://github.com/Mulimamulala) <sub>&#64;Mulimamulala</sub> | **75** | 71 | 0 | 0 | 0 |
-| 310 | [Kapansa Bwalya](https://github.com/Kapsab) <sub>&#64;Kapsab</sub> | **75** | 68 | 0 | 0 | 0 |
-| 311 | [Kondwani Nyirenda](https://github.com/kondwani0099) <sub>&#64;kondwani0099</sub> | **75** | 64 | 1 | 0 | 0 |
-| 312 | [Nicholas Mutale](https://github.com/Mutalenic) <sub>&#64;Mutalenic</sub> | **75** | 56 | 13 | 0 | 0 |
-| 313 | [Sarafina](https://github.com/Sarafina27) <sub>&#64;Sarafina27</sub> | **73** | 68 | 0 | 0 | 0 |
-| 314 | [Newton Mbazima](https://github.com/nmbazima) <sub>&#64;nmbazima</sub> | **73** | 59 | 9 | 0 | 0 |
-| 315 | [Sinkala Boyd](https://github.com/BTech20) <sub>&#64;BTech20</sub> | **72** | 70 | 1 | 0 | 0 |
-| 316 | [Peter Nyirongo](https://github.com/Peter-nyirongo) <sub>&#64;Peter-nyirongo</sub> | **72** | 52 | 0 | 0 | 0 |
-| 317 | [Madalitso Simbeye](https://github.com/madlabs-ally) <sub>&#64;madlabs-ally</sub> | **72** | 49 | 12 | 0 | 0 |
-| 318 | [Chanda Mulenga](https://github.com/stctheproducer) <sub>&#64;stctheproducer</sub> | **72** | 21 | 7 | 2 | 36 |
-| 319 | [Sipo Joe Mudenda](https://github.com/JojoBaPb) <sub>&#64;JojoBaPb</sub> | **71** | 67 | 1 | 0 | 0 |
-| 320 | [Musonda Kennedy](https://github.com/ICE-1000) <sub>&#64;ICE-1000</sub> | **71** | 54 | 2 | 0 | 0 |
-| 321 | [Bruce Nzala](https://github.com/brucenzala) <sub>&#64;brucenzala</sub> | **69** | 64 | 0 | 0 | 0 |
-| 322 | [Mwelwa](https://github.com/mwenku) <sub>&#64;mwenku</sub> | **69** | 60 | 4 | 0 | 0 |
-| 323 | [Ruel Mumba](https://github.com/reuelrmx) <sub>&#64;reuelrmx</sub> | **69** | 56 | 6 | 0 | 0 |
-| 324 | [Mwewa Nkandu](https://github.com/mwewankandu) <sub>&#64;mwewankandu</sub> | **69** | 55 | 6 | 0 | 1 |
-| 325 | [Hamusonde Muntanga](https://github.com/nosiemaker) <sub>&#64;nosiemaker</sub> | **68** | 61 | 4 | 0 | 0 |
-| 326 | [Niza Tembo](https://github.com/Mcwayz) <sub>&#64;Mcwayz</sub> | **68** | 60 | 6 | 0 | 0 |
-| 327 | [Mathews Musukuma](https://github.com/sikaili99) <sub>&#64;sikaili99</sub> | **68** | 57 | 2 | 0 | 0 |
-| 328 | [Elias Phiri](https://github.com/Elias504) <sub>&#64;Elias504</sub> | **68** | 41 | 1 | 3 | 17 |
-| 329 | [Nasalifya Simbeye](https://github.com/Nasalifya) <sub>&#64;Nasalifya</sub> | **67** | 62 | 0 | 0 | 0 |
-| 330 | [Mbaweme Liwakala](https://github.com/liwakalambaweme-code) <sub>&#64;liwakalambaweme-code</sub> | **67** | 60 | 1 | 0 | 0 |
-| 331 | [Denfas Simfukwe](https://github.com/Denfas-simfukwe202) <sub>&#64;Denfas-simfukwe202</sub> | **67** | 59 | 1 | 0 | 0 |
-| 332 | [Erick Namukolo](https://github.com/ericknamukolo) <sub>&#64;ericknamukolo</sub> | **67** | 54 | 9 | 0 | 0 |
-| 333 | [Dennis Chipman](https://github.com/Alpha-Male-Dennis) <sub>&#64;Alpha-Male-Dennis</sub> | **66** | 62 | 0 | 0 | 0 |
-| 334 | [Amorim Caculo](https://github.com/Amorinold) <sub>&#64;Amorinold</sub> | **66** | 55 | 0 | 0 | 0 |
-| 335 | [Caiaphas Chansa](https://github.com/CaiaphasHabasonda) <sub>&#64;CaiaphasHabasonda</sub> | **66** | 51 | 7 | 0 | 0 |
-| 336 | [MTRX INC](https://github.com/mtrxinc-cloud) <sub>&#64;mtrxinc-cloud</sub> | **66** | 51 | 0 | 0 | 0 |
+| 299 | [MWANZA MUMBA](https://github.com/mwanzamumba) <sub>&#64;mwanzamumba</sub> | **77** | 70 | 0 | 0 | 0 |
+| 300 | [Waza Banda](https://github.com/wazabanda) <sub>&#64;wazabanda</sub> | **77** | 67 | 1 | 0 | 0 |
+| 301 | [glitch21-dev](https://github.com/glitch21-dev) <sub>&#64;glitch21-dev</sub> | **76** | 62 | 1 | 0 | 0 |
+| 302 | [Asher Mangala](https://github.com/ashmangala) <sub>&#64;ashmangala</sub> | **76** | 62 | 2 | 0 | 1 |
+| 303 | [Jeh](https://github.com/JehkTech) <sub>&#64;JehkTech</sub> | **76** | 60 | 9 | 1 | 0 |
+| 304 | [Naonga Gondwe](https://github.com/naongatjxe) <sub>&#64;naongatjxe</sub> | **76** | 60 | 2 | 0 | 6 |
+| 305 | [Peter Muny](https://github.com/petermuny58) <sub>&#64;petermuny58</sub> | **76** | 58 | 0 | 0 | 0 |
+| 306 | [Kenny🇨🇳 in Zambia🇿🇲](https://github.com/kavadream) <sub>&#64;kavadream</sub> | **76** | 58 | 1 | 0 | 8 |
+| 307 | [Matale Soko](https://github.com/matsoko9) <sub>&#64;matsoko9</sub> | **75** | 74 | 0 | 0 | 0 |
+| 308 | [Mulima Mulala](https://github.com/Mulimamulala) <sub>&#64;Mulimamulala</sub> | **75** | 71 | 0 | 0 | 0 |
+| 309 | [Kapansa Bwalya](https://github.com/Kapsab) <sub>&#64;Kapsab</sub> | **75** | 68 | 0 | 0 | 0 |
+| 310 | [Kondwani Nyirenda](https://github.com/kondwani0099) <sub>&#64;kondwani0099</sub> | **75** | 64 | 1 | 0 | 0 |
+| 311 | [Nicholas Mutale](https://github.com/Mutalenic) <sub>&#64;Mutalenic</sub> | **75** | 56 | 13 | 0 | 0 |
+| 312 | [Sarafina](https://github.com/Sarafina27) <sub>&#64;Sarafina27</sub> | **73** | 68 | 0 | 0 | 0 |
+| 313 | [Newton Mbazima](https://github.com/nmbazima) <sub>&#64;nmbazima</sub> | **73** | 59 | 9 | 0 | 0 |
+| 314 | [Sinkala Boyd](https://github.com/BTech20) <sub>&#64;BTech20</sub> | **72** | 70 | 1 | 0 | 0 |
+| 315 | [Peter Nyirongo](https://github.com/Peter-nyirongo) <sub>&#64;Peter-nyirongo</sub> | **72** | 52 | 0 | 0 | 0 |
+| 316 | [Madalitso Simbeye](https://github.com/madlabs-ally) <sub>&#64;madlabs-ally</sub> | **72** | 49 | 12 | 0 | 0 |
+| 317 | [Chanda Mulenga](https://github.com/stctheproducer) <sub>&#64;stctheproducer</sub> | **72** | 21 | 7 | 2 | 36 |
+| 318 | [Sipo Joe Mudenda](https://github.com/JojoBaPb) <sub>&#64;JojoBaPb</sub> | **71** | 67 | 1 | 0 | 0 |
+| 319 | [Musonda Kennedy](https://github.com/ICE-1000) <sub>&#64;ICE-1000</sub> | **71** | 54 | 2 | 0 | 0 |
+| 320 | [Bruce Nzala](https://github.com/brucenzala) <sub>&#64;brucenzala</sub> | **69** | 64 | 0 | 0 | 0 |
+| 321 | [Mwelwa](https://github.com/mwenku) <sub>&#64;mwenku</sub> | **69** | 60 | 4 | 0 | 0 |
+| 322 | [Ruel Mumba](https://github.com/reuelrmx) <sub>&#64;reuelrmx</sub> | **69** | 56 | 6 | 0 | 0 |
+| 323 | [Mwewa Nkandu](https://github.com/mwewankandu) <sub>&#64;mwewankandu</sub> | **69** | 55 | 6 | 0 | 1 |
+| 324 | [Hamusonde Muntanga](https://github.com/nosiemaker) <sub>&#64;nosiemaker</sub> | **68** | 61 | 4 | 0 | 0 |
+| 325 | [Niza Tembo](https://github.com/Mcwayz) <sub>&#64;Mcwayz</sub> | **68** | 60 | 6 | 0 | 0 |
+| 326 | [Mathews Musukuma](https://github.com/sikaili99) <sub>&#64;sikaili99</sub> | **68** | 57 | 2 | 0 | 0 |
+| 327 | [Elias Phiri](https://github.com/Elias504) <sub>&#64;Elias504</sub> | **68** | 41 | 1 | 3 | 17 |
+| 328 | [Nasalifya Simbeye](https://github.com/Nasalifya) <sub>&#64;Nasalifya</sub> | **67** | 62 | 0 | 0 | 0 |
+| 329 | [Mbaweme Liwakala](https://github.com/liwakalambaweme-code) <sub>&#64;liwakalambaweme-code</sub> | **67** | 60 | 1 | 0 | 0 |
+| 330 | [Denfas Simfukwe](https://github.com/Denfas-simfukwe202) <sub>&#64;Denfas-simfukwe202</sub> | **67** | 59 | 1 | 0 | 0 |
+| 331 | [Erick Namukolo](https://github.com/ericknamukolo) <sub>&#64;ericknamukolo</sub> | **67** | 54 | 9 | 0 | 0 |
+| 332 | [Dennis Chipman](https://github.com/Alpha-Male-Dennis) <sub>&#64;Alpha-Male-Dennis</sub> | **66** | 62 | 0 | 0 | 0 |
+| 333 | [Amorim Caculo](https://github.com/Amorinold) <sub>&#64;Amorinold</sub> | **66** | 55 | 0 | 0 | 0 |
+| 334 | [Caiaphas Chansa](https://github.com/CaiaphasHabasonda) <sub>&#64;CaiaphasHabasonda</sub> | **66** | 51 | 7 | 0 | 0 |
+| 335 | [MTRX INC](https://github.com/mtrxinc-cloud) <sub>&#64;mtrxinc-cloud</sub> | **66** | 51 | 0 | 0 | 0 |
+| 336 | [Kalolo Chola Lemba](https://github.com/KayLemba) <sub>&#64;KayLemba</sub> | **66** | 36 | 7 | 0 | 0 |
 | 337 | [Peter Katebe](https://github.com/GlitchGuru19) <sub>&#64;GlitchGuru19</sub> | **65** | 54 | 0 | 0 | 0 |
 | 338 | [Ndame Sepete](https://github.com/Keep27) <sub>&#64;Keep27</sub> | **65** | 49 | 2 | 0 | 0 |
 | 339 | [kelvin](https://github.com/kel-coder) <sub>&#64;kel-coder</sub> | **65** | 14 | 41 | 1 | 4 |
@@ -1910,7 +1910,7 @@
 | 4 | [Elton chiwala](https://github.com/Slade-creator) <sub>&#64;Slade-creator</sub> | **58** | #46 |
 | 5 | [Chavic](https://github.com/chavic) <sub>&#64;chavic</sub> | **38** | #41 |
 | 6 | [CHISHIBE KABWE](https://github.com/chishibekabwe7) <sub>&#64;chishibekabwe7</sub> | **36** | #58 |
-| 7 | [Chanda Mulenga](https://github.com/stctheproducer) <sub>&#64;stctheproducer</sub> | **36** | #318 |
+| 7 | [Chanda Mulenga](https://github.com/stctheproducer) <sub>&#64;stctheproducer</sub> | **36** | #317 |
 | 8 | [Zyambo](https://github.com/sangwani-coder) <sub>&#64;sangwani-coder</sub> | **33** | #37 |
 | 9 | [Isaac Miti](https://github.com/ikayz) <sub>&#64;ikayz</sub> | **31** | #90 |
 | 10 | [Funduluka Shangala](https://github.com/fshangala) <sub>&#64;fshangala</sub> | **30** | #65 |

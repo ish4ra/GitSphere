@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/AladdinAlhazmi"><img src="https://avatars.githubusercontent.com/u/53558716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AladdinAlhazmi"><b>Aladdin Alhazmi</b></a><br><sub>&#64;AladdinAlhazmi</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">20</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/akramghaleb"><img src="https://avatars.githubusercontent.com/u/46090581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akramghaleb"><b>Akram Ghaleb</b></a><br><sub>&#64;akramghaleb</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">223</td>
 <td><sub>Yemen</sub></td>
 </tr>

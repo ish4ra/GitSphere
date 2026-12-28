@@ -1004,13 +1004,13 @@
 | 362 | [PIPΞ RUNNΞR](https://github.com/Pipe-Runner) <sub>&#64;Pipe-Runner</sub> | **116** | 57 | <sub>Oslo, Norway</sub> |
 | 363 | [Johan Sørensen](https://github.com/js) <sub>&#64;js</sub> | **116** | 50 | <sub>Oslo, Norway</sub> |
 | 364 | [NRKBeta](https://github.com/nrkbeta) <sub>&#64;nrkbeta</sub> | **116** | 8 | <sub>Oslo, Norway</sub> |
-| 365 | [Per Søderlind](https://github.com/soderlind) <sub>&#64;soderlind</sub> | **115** | 237 | <sub>Risør / Oslo, Norway</sub> |
+| 365 | [Per Søderlind](https://github.com/soderlind) <sub>&#64;soderlind</sub> | **115** | 238 | <sub>Risør / Oslo, Norway</sub> |
 | 366 | [Frode Solheim](https://github.com/FrodeSolheim) <sub>&#64;FrodeSolheim</sub> | **115** | 48 | <sub>Førde, Norway</sub> |
 | 367 | [Aleksander Heintz](https://github.com/Alxandr) <sub>&#64;Alxandr</sub> | **114** | 149 | <sub>Oslo, Norway</sub> |
-| 368 | [Ole A. Sjo Fasting](https://github.com/olefasting) <sub>&#64;olefasting</sub> | **114** | 45 | <sub>Sandnes, Norway</sub> |
-| 369 | [Andrey Parfenov](https://github.com/Andrey1994) <sub>&#64;Andrey1994</sub> | **114** | 6 | <sub>Trondheim,Norway</sub> |
-| 370 | [Christer Lien](https://github.com/pompel123) <sub>&#64;pompel123</sub> | **113** | 98 | <sub>Norway</sub> |
-| 371 | [Thomas Evensen](https://github.com/rsyncOSX) <sub>&#64;rsyncOSX</sub> | **113** | 36 | <sub>Norway</sub> |
+| 368 | [Christer Lien](https://github.com/pompel123) <sub>&#64;pompel123</sub> | **114** | 98 | <sub>Norway</sub> |
+| 369 | [Ole A. Sjo Fasting](https://github.com/olefasting) <sub>&#64;olefasting</sub> | **114** | 45 | <sub>Sandnes, Norway</sub> |
+| 370 | [Andrey Parfenov](https://github.com/Andrey1994) <sub>&#64;Andrey1994</sub> | **114** | 6 | <sub>Trondheim,Norway</sub> |
+| 371 | [Thomas Evensen](https://github.com/rsyncOSX) <sub>&#64;rsyncOSX</sub> | **113** | 34 | <sub>Norway</sub> |
 | 372 | [Eirik Stanghelle Morland](https://github.com/eiriksm) <sub>&#64;eiriksm</sub> | **112** | 447 | <sub>Trondheim, Norway</sub> |
 | 373 | [Eric Winther](https://github.com/erinther) <sub>&#64;erinther</sub> | **112** | 117 | <sub>Norway</sub> |
 | 374 | [G.Merve Ayaz](https://github.com/gulinmerve) <sub>&#64;gulinmerve</sub> | **112** | 78 | <sub>Norway</sub> |

@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/illhammf"><img src="https://avatars.githubusercontent.com/u/209790908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/illhammf"><b>Ilham Firmansyah</b></a><br><sub>&#64;illhammf · 111 followers</sub></td>
+<td><a href="https://github.com/illhammf"><img src="https://avatars.githubusercontent.com/u/209790908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/illhammf"><b>Ilham Firmansyah</b></a><br><sub>&#64;illhammf · 112 followers</sub></td>
 <td align="right"><b>4,127</b></td>
 <td align="right">4,030</td>
 <td align="right">7</td>
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/ismailsunni"><img src="https://avatars.githubusercontent.com/u/1421861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismailsunni"><b>Ismail Sunni</b></a><br><sub>&#64;ismailsunni · 111 followers</sub></td>
+<td><a href="https://github.com/ismailsunni"><img src="https://avatars.githubusercontent.com/u/1421861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismailsunni"><b>Ismail Sunni</b></a><br><sub>&#64;ismailsunni · 112 followers</sub></td>
 <td align="right"><b>2,825</b></td>
 <td align="right">2,542</td>
 <td align="right">143</td>
@@ -1010,12 +1010,12 @@
 | 174 | [Alam Wibowo](https://github.com/snipkode) <sub>&#64;snipkode</sub> | **1,203** | 1,149 | 4 | 0 | 5 |
 | 175 | [kongali1720](https://github.com/kongali1720) <sub>&#64;kongali1720</sub> | **1,199** | 1,081 | 54 | 0 | 4 |
 | 176 | [Muhamad Dzarel Alghifari](https://github.com/DzarelDeveloper) <sub>&#64;DzarelDeveloper</sub> | **1,178** | 1,148 | 7 | 0 | 0 |
-| 177 | [Robby Ilhamkusuma](https://github.com/robbytrujillo) <sub>&#64;robbytrujillo</sub> | **1,173** | 1,120 | 0 | 0 | 0 |
-| 178 | [Wahyu Akhmad Fadillah](https://github.com/fadilsflow) <sub>&#64;fadilsflow</sub> | **1,166** | 1,050 | 55 | 0 | 21 |
-| 179 | [Asep Indra Kurniawan](https://github.com/asepindrak) <sub>&#64;asepindrak</sub> | **1,165** | 1,122 | 9 | 0 | 0 |
-| 180 | [mocasus](https://github.com/mocasus) <sub>&#64;mocasus</sub> | **1,161** | 1,035 | 42 | 0 | 0 |
-| 181 | [Rizqy Eka Putra](https://github.com/rizqyep) <sub>&#64;rizqyep</sub> | **1,156** | 905 | 247 | 1 | 1 |
-| 182 | [Akhmad Khudri](https://github.com/mrbrightsides) <sub>&#64;mrbrightsides</sub> | **1,130** | 1,081 | 1 | 0 | 0 |
+| 177 | [Wahyu Akhmad Fadillah](https://github.com/fadilsflow) <sub>&#64;fadilsflow</sub> | **1,166** | 1,050 | 55 | 0 | 21 |
+| 178 | [Asep Indra Kurniawan](https://github.com/asepindrak) <sub>&#64;asepindrak</sub> | **1,165** | 1,122 | 9 | 0 | 0 |
+| 179 | [mocasus](https://github.com/mocasus) <sub>&#64;mocasus</sub> | **1,161** | 1,035 | 42 | 0 | 0 |
+| 180 | [Rizqy Eka Putra](https://github.com/rizqyep) <sub>&#64;rizqyep</sub> | **1,156** | 905 | 247 | 1 | 1 |
+| 181 | [Akhmad Khudri](https://github.com/mrbrightsides) <sub>&#64;mrbrightsides</sub> | **1,130** | 1,081 | 1 | 0 | 0 |
+| 182 | [Robby Ilhamkusuma](https://github.com/robbytrujillo) <sub>&#64;robbytrujillo</sub> | **1,130** | 1,076 | 0 | 0 | 0 |
 | 183 | [Risan Bagja Pradana](https://github.com/risan) <sub>&#64;risan</sub> | **1,125** | 1,009 | 106 | 0 | 0 |
 | 184 | [Reynaldi Chernando](https://github.com/reynaldichernando) <sub>&#64;reynaldichernando</sub> | **1,121** | 436 | 277 | 115 | 277 |
 | 185 | [Raihan Nismara](https://github.com/raihan71) <sub>&#64;raihan71</sub> | **1,107** | 70 | 1,008 | 1 | 8 |

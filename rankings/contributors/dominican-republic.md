@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;278k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;279k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DO.json">JSON</a>
 
 </div>
 
@@ -422,21 +422,21 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/SentenciaSQL"><img src="https://avatars.githubusercontent.com/u/24904492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SentenciaSQL"><b>Andrés Frías</b></a><br><sub>&#64;SentenciaSQL · 4 followers</sub></td>
-<td align="right"><b>1,094</b></td>
-<td align="right">774</td>
-<td align="right">270</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/Rudxain"><img src="https://avatars.githubusercontent.com/u/76864299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rudxain"><b>Ricardo Fernández Serrata</b></a><br><sub>&#64;Rudxain · 91 followers</sub></td>
 <td align="right"><b>1,083</b></td>
 <td align="right">896</td>
 <td align="right">55</td>
 <td align="right">25</td>
 <td align="right">85</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/SentenciaSQL"><img src="https://avatars.githubusercontent.com/u/24904492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SentenciaSQL"><b>Andrés Frías</b></a><br><sub>&#64;SentenciaSQL · 4 followers</sub></td>
+<td align="right"><b>1,079</b></td>
+<td align="right">758</td>
+<td align="right">271</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -939,28 +939,28 @@
 | 103 | [Alfredo Martínez](https://github.com/martin3zra) <sub>&#64;martin3zra</sub> | **537** | 462 | 66 | 0 | 0 |
 | 104 | [Sinver Vladimir Aguilo Flores](https://github.com/savaf) <sub>&#64;savaf</sub> | **533** | 286 | 232 | 0 | 10 |
 | 105 | [Jeremy Sánchez Cabrera](https://github.com/JeremySNL) <sub>&#64;JeremySNL</sub> | **525** | 427 | 51 | 0 | 29 |
-| 106 | [Albertson Terrero López](https://github.com/AlbertsonTL) <sub>&#64;AlbertsonTL</sub> | **498** | 399 | 27 | 4 | 56 |
-| 107 | [Gregory Cabral De Los Santos](https://github.com/Gr3gorywolf) <sub>&#64;Gr3gorywolf</sub> | **497** | 490 | 0 | 0 | 1 |
-| 108 | [Omar Suniaga](https://github.com/omarsuniaga) <sub>&#64;omarsuniaga</sub> | **492** | 449 | 34 | 0 | 4 |
-| 109 | [Luis Miguel González J.](https://github.com/LMiguelGJ) <sub>&#64;LMiguelGJ</sub> | **488** | 478 | 1 | 0 | 1 |
-| 110 | [Elvin Cooper](https://github.com/ElvinCooper) <sub>&#64;ElvinCooper</sub> | **488** | 436 | 9 | 0 | 29 |
-| 111 | [Samuel David De La Cruz](https://github.com/samueldaviddelacruz) <sub>&#64;samueldaviddelacruz</sub> | **484** | 220 | 100 | 1 | 161 |
-| 112 | [Starling Germosen](https://github.com/sgermosen) <sub>&#64;sgermosen</sub> | **476** | 424 | 29 | 0 | 13 |
-| 113 | [Christopher Méndez](https://github.com/mcmchris) <sub>&#64;mcmchris</sub> | **473** | 401 | 39 | 28 | 0 |
-| 114 | [Ramón Burgos](https://github.com/yemsy26) <sub>&#64;yemsy26</sub> | **463** | 426 | 9 | 0 | 0 |
-| 115 | [David Lafontant](https://github.com/david-lafontant) <sub>&#64;david-lafontant</sub> | **461** | 426 | 23 | 0 | 0 |
-| 116 | [Jorge Acosta](https://github.com/JLAcostaEC) <sub>&#64;JLAcostaEC</sub> | **454** | 241 | 104 | 1 | 99 |
-| 117 | [Luis A.Tavarez 🇩🇴](https://github.com/uppy19d0) <sub>&#64;uppy19d0</sub> | **449** | 347 | 80 | 6 | 0 |
-| 118 | [Amelia](https://github.com/amycatgirl) <sub>&#64;amycatgirl</sub> | **448** | 221 | 105 | 57 | 54 |
-| 119 | [Ordanis Sanchez](https://github.com/oldani) <sub>&#64;oldani</sub> | **441** | 436 | 0 | 0 | 0 |
-| 120 | [Sebastian Vargas](https://github.com/Szxro) <sub>&#64;Szxro</sub> | **436** | 379 | 44 | 0 | 9 |
-| 121 | [Fraimer](https://github.com/fraimerdev) <sub>&#64;fraimerdev</sub> | **432** | 411 | 18 | 0 | 0 |
-| 122 | [Michael Enrique Ramirez Alvarez](https://github.com/mettjs) <sub>&#64;mettjs</sub> | **431** | 414 | 1 | 0 | 0 |
-| 123 | [Jose Arturo Garcia](https://github.com/joseagrc) <sub>&#64;joseagrc</sub> | **429** | 390 | 5 | 0 | 0 |
-| 124 | [Josua](https://github.com/JosuaPerez) <sub>&#64;JosuaPerez</sub> | **428** | 299 | 114 | 1 | 7 |
-| 125 | [Kodake](https://github.com/Kodake) <sub>&#64;Kodake</sub> | **426** | 406 | 0 | 0 | 0 |
-| 126 | [Dipl.-Ing. (FH) Johannes Neugschwentner](https://github.com/joehannes) <sub>&#64;joehannes</sub> | **419** | 302 | 93 | 0 | 0 |
-| 127 | [Tommy Grullón Contreras](https://github.com/tommycontreras11) <sub>&#64;tommycontreras11</sub> | **418** | 388 | 6 | 0 | 0 |
+| 106 | [Tommy Grullón Contreras](https://github.com/tommycontreras11) <sub>&#64;tommycontreras11</sub> | **506** | 475 | 7 | 0 | 0 |
+| 107 | [Albertson Terrero López](https://github.com/AlbertsonTL) <sub>&#64;AlbertsonTL</sub> | **498** | 399 | 27 | 4 | 56 |
+| 108 | [Gregory Cabral De Los Santos](https://github.com/Gr3gorywolf) <sub>&#64;Gr3gorywolf</sub> | **497** | 490 | 0 | 0 | 1 |
+| 109 | [Omar Suniaga](https://github.com/omarsuniaga) <sub>&#64;omarsuniaga</sub> | **492** | 449 | 34 | 0 | 4 |
+| 110 | [Luis Miguel González J.](https://github.com/LMiguelGJ) <sub>&#64;LMiguelGJ</sub> | **488** | 478 | 1 | 0 | 1 |
+| 111 | [Elvin Cooper](https://github.com/ElvinCooper) <sub>&#64;ElvinCooper</sub> | **488** | 436 | 9 | 0 | 29 |
+| 112 | [Samuel David De La Cruz](https://github.com/samueldaviddelacruz) <sub>&#64;samueldaviddelacruz</sub> | **484** | 220 | 100 | 1 | 161 |
+| 113 | [Starling Germosen](https://github.com/sgermosen) <sub>&#64;sgermosen</sub> | **476** | 424 | 29 | 0 | 13 |
+| 114 | [Christopher Méndez](https://github.com/mcmchris) <sub>&#64;mcmchris</sub> | **473** | 401 | 39 | 28 | 0 |
+| 115 | [Ramón Burgos](https://github.com/yemsy26) <sub>&#64;yemsy26</sub> | **463** | 426 | 9 | 0 | 0 |
+| 116 | [David Lafontant](https://github.com/david-lafontant) <sub>&#64;david-lafontant</sub> | **461** | 426 | 23 | 0 | 0 |
+| 117 | [Jorge Acosta](https://github.com/JLAcostaEC) <sub>&#64;JLAcostaEC</sub> | **454** | 241 | 104 | 1 | 99 |
+| 118 | [Luis A.Tavarez 🇩🇴](https://github.com/uppy19d0) <sub>&#64;uppy19d0</sub> | **449** | 347 | 80 | 6 | 0 |
+| 119 | [Amelia](https://github.com/amycatgirl) <sub>&#64;amycatgirl</sub> | **448** | 221 | 105 | 57 | 54 |
+| 120 | [Ordanis Sanchez](https://github.com/oldani) <sub>&#64;oldani</sub> | **441** | 436 | 0 | 0 | 0 |
+| 121 | [Sebastian Vargas](https://github.com/Szxro) <sub>&#64;Szxro</sub> | **436** | 379 | 44 | 0 | 9 |
+| 122 | [Fraimer](https://github.com/fraimerdev) <sub>&#64;fraimerdev</sub> | **432** | 411 | 18 | 0 | 0 |
+| 123 | [Michael Enrique Ramirez Alvarez](https://github.com/mettjs) <sub>&#64;mettjs</sub> | **431** | 414 | 1 | 0 | 0 |
+| 124 | [Jose Arturo Garcia](https://github.com/joseagrc) <sub>&#64;joseagrc</sub> | **429** | 390 | 5 | 0 | 0 |
+| 125 | [Josua](https://github.com/JosuaPerez) <sub>&#64;JosuaPerez</sub> | **428** | 299 | 114 | 1 | 7 |
+| 126 | [Kodake](https://github.com/Kodake) <sub>&#64;Kodake</sub> | **426** | 406 | 0 | 0 | 0 |
+| 127 | [Dipl.-Ing. (FH) Johannes Neugschwentner](https://github.com/joehannes) <sub>&#64;joehannes</sub> | **419** | 302 | 93 | 0 | 0 |
 | 128 | [Fernando Cornielle](https://github.com/FCornielle) <sub>&#64;FCornielle</sub> | **410** | 395 | 2 | 0 | 0 |
 | 129 | [Erick Hernández Arias](https://github.com/erickherndza) <sub>&#64;erickherndza</sub> | **407** | 379 | 3 | 0 | 0 |
 | 130 | [David N. de la Rosa L.](https://github.com/DaviddelaRosa15) <sub>&#64;DaviddelaRosa15</sub> | **407** | 276 | 81 | 46 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,387 of 2,044 discovered developers (657 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 94 of 134 in round 1.
+- **Location discovery:** term 97 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/Luffi2539"><img src="https://avatars.githubusercontent.com/u/43149261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Luffi2539"><b>Viktor</b></a><br><sub>&#64;Luffi2539</sub></td>
-<td align="right"><b>96</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">46</td>
 <td><sub>Belarus</sub></td>
 </tr>

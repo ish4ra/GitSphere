@@ -1019,12 +1019,12 @@
 | 183 | [Saja Alkhatib](https://github.com/sajaalkhatib) <sub>&#64;sajaalkhatib</sub> | **180** | 169 | 0 | 0 | 0 |
 | 184 | [Mohammad Shoubash](https://github.com/moshoubash) <sub>&#64;moshoubash</sub> | **179** | 166 | 2 | 0 | 0 |
 | 185 | [malik7mb7](https://github.com/malik7mb7) <sub>&#64;malik7mb7</sub> | **178** | 137 | 0 | 0 | 0 |
-| 186 | [Zeyad AbuLaban](https://github.com/zAbuQasem) <sub>&#64;zAbuQasem</sub> | **177** | 155 | 12 | 0 | 1 |
-| 187 | [mqudah](https://github.com/mohammedgqudah) <sub>&#64;mohammedgqudah</sub> | **174** | 159 | 6 | 0 | 1 |
-| 188 | [Razan Srour](https://github.com/Srourrzan) <sub>&#64;Srourrzan</sub> | **172** | 159 | 0 | 0 | 0 |
-| 189 | [Muhammad Rafat Kurkar](https://github.com/mkurkar) <sub>&#64;mkurkar</sub> | **171** | 84 | 69 | 9 | 0 |
-| 190 | [Abd-Alkrhman Alkraien](https://github.com/abdalrhmanAlkraien) <sub>&#64;abdalrhmanAlkraien</sub> | **169** | 155 | 0 | 0 | 0 |
-| 191 | [Qusai Ismael](https://github.com/qusaismael) <sub>&#64;qusaismael</sub> | **169** | 131 | 26 | 1 | 1 |
+| 186 | [mqudah](https://github.com/mohammedgqudah) <sub>&#64;mohammedgqudah</sub> | **174** | 159 | 6 | 0 | 1 |
+| 187 | [Razan Srour](https://github.com/Srourrzan) <sub>&#64;Srourrzan</sub> | **172** | 159 | 0 | 0 | 0 |
+| 188 | [Muhammad Rafat Kurkar](https://github.com/mkurkar) <sub>&#64;mkurkar</sub> | **171** | 84 | 69 | 9 | 0 |
+| 189 | [Abd-Alkrhman Alkraien](https://github.com/abdalrhmanAlkraien) <sub>&#64;abdalrhmanAlkraien</sub> | **169** | 155 | 0 | 0 | 0 |
+| 190 | [Qusai Ismael](https://github.com/qusaismael) <sub>&#64;qusaismael</sub> | **169** | 131 | 26 | 1 | 1 |
+| 191 | [Zeyad AbuLaban](https://github.com/zAbuQasem) <sub>&#64;zAbuQasem</sub> | **168** | 157 | 3 | 0 | 1 |
 | 192 | [Yazan Tarifi](https://github.com/Yazan98) <sub>&#64;Yazan98</sub> | **167** | 162 | 4 | 0 | 0 |
 | 193 | [Joseph Botros](https://github.com/josephwasily) <sub>&#64;josephwasily</sub> | **166** | 149 | 5 | 0 | 6 |
 | 194 | [Abbas Aleinzy &#124; عباس العنزي](https://github.com/almgro7al3nzy) <sub>&#64;almgro7al3nzy</sub> | **165** | 162 | 0 | 0 | 0 |

@@ -353,16 +353,16 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/naingyeminn"><img src="https://avatars.githubusercontent.com/u/7280181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naingyeminn"><b>Naing Ye Minn</b></a><br><sub>&#64;naingyeminn</sub></td>
+<td><a href="https://github.com/IndieCoderMM"><img src="https://avatars.githubusercontent.com/u/72640048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IndieCoderMM"><b>Hein Thant</b></a><br><sub>&#64;IndieCoderMM</sub></td>
 <td align="right"><b>112</b></td>
-<td align="right">45</td>
+<td align="right">111</td>
 <td><sub>Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/IndieCoderMM"><img src="https://avatars.githubusercontent.com/u/72640048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IndieCoderMM"><b>Hein Thant</b></a><br><sub>&#64;IndieCoderMM</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">111</td>
+<td><a href="https://github.com/naingyeminn"><img src="https://avatars.githubusercontent.com/u/7280181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naingyeminn"><b>Naing Ye Minn</b></a><br><sub>&#64;naingyeminn</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">45</td>
 <td><sub>Myanmar</sub></td>
 </tr>
 <tr>
@@ -802,7 +802,7 @@
 | 168 | [ShinThantHtun](https://github.com/shinthanthtun) <sub>&#64;shinthanthtun</sub> | **38** | 21 | <sub>Myanmar</sub> |
 | 169 | [Htoo Aung Phyo Lwin](https://github.com/htooaungphyolwin) <sub>&#64;htooaungphyolwin</sub> | **38** | 7 | <sub>Mandalay, Myanmar</sub> |
 | 170 | [Moe Kyaw Soe](https://github.com/moekyawsoe) <sub>&#64;moekyawsoe</sub> | **37** | 114 | <sub>Myanmar, Arakanese</sub> |
-| 171 | [Yan Min Thwin](https://github.com/why-a-en) <sub>&#64;why-a-en</sub> | **37** | 75 | <sub>Yangon, Myanmar (Burma)</sub> |
+| 171 | [Yan Min Thwin](https://github.com/why-a-en) <sub>&#64;why-a-en</sub> | **37** | 74 | <sub>Yangon, Myanmar (Burma)</sub> |
 | 172 | [Htet Aung Lin](https://github.com/htetaunglin) <sub>&#64;htetaunglin</sub> | **37** | 36 | <sub>Myanmar</sub> |
 | 173 | [Han Moe Htet](https://github.com/HanMoeHtet) <sub>&#64;HanMoeHtet</sub> | **37** | 24 | <sub>Mandalay, Myanmar</sub> |
 | 174 | [Thaw Khant](https://github.com/thawkhant) <sub>&#64;thawkhant</sub> | **37** | 16 | <sub>Yangon</sub> |

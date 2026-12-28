@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Zephkek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zephkek/XStoreUnlocker"><b>Zephkek/XStoreUnlocker</b></a><br><sub>DLC unlocker for Microsoft Store and Xbox PC games.</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">25</td>
 <td>C++</td>
 </tr>
@@ -348,20 +348,20 @@
 <td align="right">47</td>
 <td><img src="https://github.com/SelimHorri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelimHorri/ecommerce-microservice-backend-app"><b>SelimHorri/ecommerce-microservice-backend-app</b></a><br><sub>Spring Boot microservices app with Spring Cloud, Robust and resilient backend managing e-Commerce app</sub></td>
 <td align="right"><b>315</b></td>
-<td align="right">283</td>
+<td align="right">282</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/TikTokStreamKeyGenerator"><b>Loukious/TikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">79</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/TheJustRun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheJustRun/PiraChest"><b>TheJustRun/PiraChest</b></a><br><sub>An all-in-one desktop app for discovering, downloading, and managing games, ROMs, music, anime, books, TV, YouTube vide…</sub></td>
-<td align="right"><b>303</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
@@ -751,7 +751,7 @@
 | ASL | 1 | ▋ | 1.0k | #11 <a href="https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive">Zephkek/Asus-ROG-Aml-Deep-Dive</a> |
 | Visual Basic .NET | 1 | ▋ | 376 | #42 <a href="https://github.com/X-SLAYER/Website-Cloner">X-SLAYER/Website-Cloner</a> |
 | CSS | 1 | ▋ | 350 | #45 <a href="https://github.com/Safouene1/support-palestine-banner">Safouene1/support-palestine-banner</a> |
-| C++ | 1 | ▋ | 319 | #46 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
+| C++ | 1 | ▋ | 318 | #46 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
 | Vue | 1 | ▋ | 185 | #69 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
 | Dockerfile | 1 | ▋ | 155 | #81 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
 

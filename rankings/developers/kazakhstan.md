@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/henrypp"><img src="https://avatars.githubusercontent.com/u/3902025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henrypp"><b>henrypp</b></a><br><sub>&#64;henrypp</sub></td>
-<td align="right"><b>1,991</b></td>
+<td align="right"><b>1,992</b></td>
 <td align="right">19</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
@@ -445,23 +445,23 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/silvermete0r"><img src="https://avatars.githubusercontent.com/u/108217670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silvermete0r"><b>Arman Zhalgasbayev</b></a><br><sub>&#64;silvermete0r</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">45</td>
 <td><sub>Kazakhstan, Almaty</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/rauanmayemir"><img src="https://avatars.githubusercontent.com/u/9691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rauanmayemir"><b>Rauan Mayemir</b></a><br><sub>&#64;rauanmayemir</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">21</td>
+<td><sub>Almaty, Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/AwesomeXjs"><img src="https://avatars.githubusercontent.com/u/146631458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AwesomeXjs"><b>AwesomeX</b></a><br><sub>&#64;AwesomeXjs</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">17</td>
 <td><sub>Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/rauanmayemir"><img src="https://avatars.githubusercontent.com/u/9691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rauanmayemir"><b>Rauan Mayemir</b></a><br><sub>&#64;rauanmayemir</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">21</td>
-<td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>

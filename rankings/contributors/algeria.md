@@ -1259,10 +1259,10 @@
 | 415 | [douaoouria rassim](https://github.com/Rassimdou) <sub>&#64;Rassimdou</sub> | **113** | 102 | 1 | 0 | 1 |
 | 416 | [IndigoWizard](https://github.com/IndigoWizard) <sub>&#64;IndigoWizard</sub> | **112** | 102 | 5 | 0 | 3 |
 | 417 | [Lyes Boudjabout](https://github.com/0xkryvon) <sub>&#64;0xkryvon</sub> | **112** | 67 | 12 | 18 | 0 |
-| 418 | [msaid mohamed el hadi](https://github.com/mohamedgb00714) <sub>&#64;mohamedgb00714</sub> | **111** | 108 | 0 | 0 | 0 |
-| 419 | [Youcef](https://github.com/Josephmh97) <sub>&#64;Josephmh97</sub> | **111** | 105 | 0 | 0 | 0 |
-| 420 | [Gaouaoui Kamel](https://github.com/Scorpion197) <sub>&#64;Scorpion197</sub> | **110** | 91 | 5 | 0 | 0 |
-| 421 | [Walid ZIOUCHE](https://github.com/01walid) <sub>&#64;01walid</sub> | **110** | 50 | 55 | 2 | 1 |
+| 418 | [Walid ZIOUCHE](https://github.com/01walid) <sub>&#64;01walid</sub> | **112** | 51 | 55 | 2 | 2 |
+| 419 | [msaid mohamed el hadi](https://github.com/mohamedgb00714) <sub>&#64;mohamedgb00714</sub> | **111** | 108 | 0 | 0 | 0 |
+| 420 | [Youcef](https://github.com/Josephmh97) <sub>&#64;Josephmh97</sub> | **111** | 105 | 0 | 0 | 0 |
+| 421 | [Gaouaoui Kamel](https://github.com/Scorpion197) <sub>&#64;Scorpion197</sub> | **110** | 91 | 5 | 0 | 0 |
 | 422 | [Ikram ALOUI](https://github.com/Aloui-Ikram) <sub>&#64;Aloui-Ikram</sub> | **110** | 38 | 27 | 1 | 8 |
 | 423 | [Abdelaziz Mokhnache](https://github.com/Abdelaziz18003) <sub>&#64;Abdelaziz18003</sub> | **110** | 7 | 23 | 0 | 79 |
 | 424 | [Massinissa Boussenou](https://github.com/massinissa92) <sub>&#64;massinissa92</sub> | **110** | 6 | 2 | 0 | 0 |

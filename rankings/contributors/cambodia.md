@@ -1162,14 +1162,14 @@
 | 318 | [HENG SENGTHAY](https://github.com/Thay32-Heng) <sub>&#64;Thay32-Heng</sub> | **229** | 175 | 26 | 0 | 5 |
 | 319 | [Raven Laing](https://github.com/DJ-Raven) <sub>&#64;DJ-Raven</sub> | **224** | 206 | 12 | 0 | 2 |
 | 320 | [Heng LOEM](https://github.com/hengloem) <sub>&#64;hengloem</sub> | **223** | 201 | 11 | 0 | 0 |
-| 321 | [LovKimtech](https://github.com/Tech41-beep) <sub>&#64;Tech41-beep</sub> | **223** | 168 | 2 | 0 | 0 |
-| 322 | [Rith Seyhak](https://github.com/R-Seyhak) <sub>&#64;R-Seyhak</sub> | **222** | 194 | 14 | 0 | 0 |
-| 323 | [Lot Los](https://github.com/loslot) <sub>&#64;loslot</sub> | **222** | 188 | 0 | 0 | 0 |
-| 324 | [Suoy Sovichea](https://github.com/sovichea99) <sub>&#64;sovichea99</sub> | **222** | 174 | 24 | 0 | 0 |
-| 325 | [Virakboth Soth](https://github.com/VirakbothSoth) <sub>&#64;VirakbothSoth</sub> | **221** | 207 | 0 | 0 | 0 |
-| 326 | [Solinda Cheab](https://github.com/solinda-cheab) <sub>&#64;solinda-cheab</sub> | **221** | 192 | 4 | 0 | 0 |
-| 327 | [Dach Dalin](https://github.com/dachdalin) <sub>&#64;dachdalin</sub> | **220** | 209 | 0 | 0 | 0 |
-| 328 | [Chantouch Sek](https://github.com/chantouchsek) <sub>&#64;chantouchsek</sub> | **220** | 182 | 28 | 2 | 8 |
+| 321 | [Chantouch Sek](https://github.com/chantouchsek) <sub>&#64;chantouchsek</sub> | **223** | 187 | 27 | 2 | 7 |
+| 322 | [LovKimtech](https://github.com/Tech41-beep) <sub>&#64;Tech41-beep</sub> | **223** | 168 | 2 | 0 | 0 |
+| 323 | [Rith Seyhak](https://github.com/R-Seyhak) <sub>&#64;R-Seyhak</sub> | **222** | 194 | 14 | 0 | 0 |
+| 324 | [Lot Los](https://github.com/loslot) <sub>&#64;loslot</sub> | **222** | 188 | 0 | 0 | 0 |
+| 325 | [Suoy Sovichea](https://github.com/sovichea99) <sub>&#64;sovichea99</sub> | **222** | 174 | 24 | 0 | 0 |
+| 326 | [Virakboth Soth](https://github.com/VirakbothSoth) <sub>&#64;VirakbothSoth</sub> | **221** | 207 | 0 | 0 | 0 |
+| 327 | [Solinda Cheab](https://github.com/solinda-cheab) <sub>&#64;solinda-cheab</sub> | **221** | 192 | 4 | 0 | 0 |
+| 328 | [Dach Dalin](https://github.com/dachdalin) <sub>&#64;dachdalin</sub> | **220** | 209 | 0 | 0 | 0 |
 | 329 | [Yuujin](https://github.com/Nikola-Limpet) <sub>&#64;Nikola-Limpet</sub> | **220** | 164 | 20 | 3 | 0 |
 | 330 | [BoyGame](https://github.com/boygamedev) <sub>&#64;boygamedev</sub> | **219** | 218 | 0 | 0 | 0 |
 | 331 | [Tmob](https://github.com/mrrtmob) <sub>&#64;mrrtmob</sub> | **219** | 188 | 17 | 0 | 3 |

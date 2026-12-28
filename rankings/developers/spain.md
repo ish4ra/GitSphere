@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mouredev"><img src="https://avatars.githubusercontent.com/u/17043402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouredev"><b>Brais Moure</b></a><br><sub>&#64;mouredev</sub></td>
-<td align="right"><b>38,377</b></td>
+<td align="right"><b>38,378</b></td>
 <td align="right">53</td>
 <td><sub>Building software with ♥ from Galicia (Spain) t…</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/javiereguiluz"><img src="https://avatars.githubusercontent.com/u/73419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javiereguiluz"><b>Javier Eguiluz</b></a><br><sub>&#64;javiereguiluz</sub></td>
-<td align="right"><b>1,680</b></td>
+<td align="right"><b>1,681</b></td>
 <td align="right">164</td>
 <td><sub>Vitoria-Gasteiz (Spain)</sub></td>
 </tr>
@@ -959,8 +959,8 @@
 | 317 | [Sergi Almar](https://github.com/salmar) <sub>&#64;salmar</sub> | **329** | 31 | <sub>Barcelona, Spain</sub> |
 | 318 | [Paula Derrenger](https://github.com/pderrenger) <sub>&#64;pderrenger</sub> | **329** | 6 | <sub>Madrid, Spain</sub> |
 | 319 | [Dominic Clifton](https://github.com/hydra) <sub>&#64;hydra</sub> | **328** | 99 | <sub>Malaga, Spain</sub> |
-| 320 | [Felix Ableitner](https://github.com/Nutomic) <sub>&#64;Nutomic</sub> | **328** | 59 | <sub>Spain</sub> |
-| 321 | [Irene RODRIGUEZ RODRIGUEZ](https://github.com/irenerodriguezrod) <sub>&#64;irenerodriguezrod</sub> | **328** | 16 | <sub>Ourense, Galicia, Spain</sub> |
+| 320 | [Irene RODRIGUEZ RODRIGUEZ](https://github.com/irenerodriguezrod) <sub>&#64;irenerodriguezrod</sub> | **328** | 16 | <sub>Ourense, Galicia, Spain</sub> |
+| 321 | [Felix Ableitner](https://github.com/Nutomic) <sub>&#64;Nutomic</sub> | **327** | 59 | <sub>Spain</sub> |
 | 322 | [Miguel Molina](https://github.com/erizocosmico) <sub>&#64;erizocosmico</sub> | **326** | 267 | <sub>Spain</sub> |
 | 323 | [Jack Vanlightly](https://github.com/Vanlightly) <sub>&#64;Vanlightly</sub> | **326** | 42 | <sub>Barcelona, Spain</sub> |
 | 324 | [Salvador Gomez](https://github.com/sgolivernet) <sub>&#64;sgolivernet</sub> | **325** | 8 | <sub>Spain</sub> |

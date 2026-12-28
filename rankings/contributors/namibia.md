@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/longsizhuo"><img src="https://avatars.githubusercontent.com/u/114939201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longsizhuo"><b>Siz Long</b></a><br><sub>&#64;longsizhuo · 138 followers</sub></td>
-<td align="right"><b>2,781</b></td>
-<td align="right">2,052</td>
-<td align="right">580</td>
+<td align="right"><b>2,805</b></td>
+<td align="right">2,046</td>
+<td align="right">609</td>
 <td align="right">66</td>
 <td align="right">64</td>
 </tr>
@@ -1518,7 +1518,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **1,503** | #1 |
 | 🥈 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **633** | #2 |
-| 🥉 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **580** | #4 |
+| 🥉 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **609** | #4 |
 | 4 | [Benjamin](https://github.com/yxbh) <sub>&#64;yxbh</sub> | **162** | #21 |
 | 5 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **131** | #13 |
 | 6 | [Primus Shetunyenga](https://github.com/Nurse-Prime) <sub>&#64;Nurse-Prime</sub> | **121** | #15 |

@@ -848,11 +848,11 @@
 | 214 | [Kirouane Ayoub](https://github.com/Kirouane-Ayoub) <sub>&#64;Kirouane-Ayoub</sub> | **115** | 143 | <sub>Greece</sub> |
 | 215 | [Orfeas Zafeiris](https://github.com/OrfeasZ) <sub>&#64;OrfeasZ</sub> | **115** | 100 | <sub>Greece</sub> |
 | 216 | [Papapetrou Patroklos](https://github.com/ppapapetrou76) <sub>&#64;ppapapetrou76</sub> | **115** | 70 | <sub>Thessaloniki, Greece</sub> |
-| 217 | [Ioannis Tsakpinis](https://github.com/Spasi) <sub>&#64;Spasi</sub> | **114** | 7 | <sub>Greece</sub> |
-| 218 | [Oskar Mathieu Gewalli](https://github.com/wallymathieu) <sub>&#64;wallymathieu</sub> | **113** | 225 | <sub>Greece</sub> |
-| 219 | [Michael Kolesidis](https://github.com/michaelkolesidis) <sub>&#64;michaelkolesidis</sub> | **113** | 127 | <sub>Greece</sub> |
-| 220 | [Dimitrios Filippou](https://github.com/jimfilippou) <sub>&#64;jimfilippou</sub> | **112** | 37 | <sub>Athens, Greece</sub> |
-| 221 | [Demetri Efffthimiou](https://github.com/dftm) <sub>&#64;dftm</sub> | **112** | 22 | <sub>Athens, GR</sub> |
+| 217 | [Demetri Efffthimiou](https://github.com/dftm) <sub>&#64;dftm</sub> | **115** | 22 | <sub>Athens, GR</sub> |
+| 218 | [Ioannis Tsakpinis](https://github.com/Spasi) <sub>&#64;Spasi</sub> | **114** | 7 | <sub>Greece</sub> |
+| 219 | [Oskar Mathieu Gewalli](https://github.com/wallymathieu) <sub>&#64;wallymathieu</sub> | **113** | 225 | <sub>Greece</sub> |
+| 220 | [Michael Kolesidis](https://github.com/michaelkolesidis) <sub>&#64;michaelkolesidis</sub> | **113** | 127 | <sub>Greece</sub> |
+| 221 | [Dimitrios Filippou](https://github.com/jimfilippou) <sub>&#64;jimfilippou</sub> | **112** | 37 | <sub>Athens, Greece</sub> |
 | 222 | [Nikos Katrakoulis](https://github.com/NikosKatrakoulis) <sub>&#64;NikosKatrakoulis</sub> | **112** | 5 | <sub>Athens, Greece</sub> |
 | 223 | [John Deliyiannis](https://github.com/johndel) <sub>&#64;johndel</sub> | **111** | 28 | <sub>Athens, Greece</sub> |
 | 224 | [Nikolas Andreou](https://github.com/Codeh4ck) <sub>&#64;Codeh4ck</sub> | **111** | 25 | <sub>Greece</sub> |
@@ -861,8 +861,8 @@
 | 227 | [Christos Trochalakis](https://github.com/ctrochalakis) <sub>&#64;ctrochalakis</sub> | **109** | 60 | <sub>Athens, Greece</sub> |
 | 228 | [Theodore Papamarkou](https://github.com/papamarkou) <sub>&#64;papamarkou</sub> | **109** | 41 | <sub>Athens, Greece</sub> |
 | 229 | [Dimitris &quot;Jimi&quot; Charalampidis](https://github.com/JimiC) <sub>&#64;JimiC</sub> | **109** | 24 | <sub>Athens, Greece</sub> |
-| 230 | [Antonios Chalkiopoulos](https://github.com/Antwnis) <sub>&#64;Antwnis</sub> | **108** | 18 | <sub>Athens, GR</sub> |
-| 231 | [Apostolos Alexiadis](https://github.com/apalexiadis7) <sub>&#64;apalexiadis7</sub> | **108** | 12 | <sub>Thessaloniki, Hellenic Republic</sub> |
+| 230 | [Apostolos Alexiadis](https://github.com/apalexiadis7) <sub>&#64;apalexiadis7</sub> | **109** | 12 | <sub>Thessaloniki, Hellenic Republic</sub> |
+| 231 | [Antonios Chalkiopoulos](https://github.com/Antwnis) <sub>&#64;Antwnis</sub> | **108** | 18 | <sub>Athens, GR</sub> |
 | 232 | [Vassilis Sioros](https://github.com/billsioros) <sub>&#64;billsioros</sub> | **107** | 58 | <sub>Athens, Greece</sub> |
 | 233 | [Dimitris Kontokostas](https://github.com/jimkont) <sub>&#64;jimkont</sub> | **107** | 35 | <sub>Greece</sub> |
 | 234 | [Vissarion Fisikopoulos](https://github.com/vissarion) <sub>&#64;vissarion</sub> | **106** | 42 | <sub>Athens, Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,468 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

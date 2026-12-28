@@ -934,30 +934,30 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Santiago Urdaneta](https://github.com/santiagourdaneta) <sub>&#64;santiagourdaneta</sub> | **771** | 637 | 67 | 0 | 5 |
-| 102 | [Victor Galvez](https://github.com/victorgalvez56) <sub>&#64;victorgalvez56</sub> | **764** | 656 | 79 | 0 | 2 |
-| 103 | [Jesús Valentín Niño Castañeda](https://github.com/Jvnc0503) <sub>&#64;Jvnc0503</sub> | **758** | 700 | 26 | 0 | 2 |
-| 104 | [Karla Agraz](https://github.com/csswoman) <sub>&#64;csswoman</sub> | **750** | 731 | 10 | 0 | 1 |
-| 105 | [Marwin Steiner](https://github.com/marwinsteiner) <sub>&#64;marwinsteiner</sub> | **748** | 627 | 34 | 0 | 51 |
-| 106 | [Eduardo Telaya](https://github.com/edutrul) <sub>&#64;edutrul</sub> | **747** | 395 | 140 | 1 | 130 |
-| 107 | [Raul Huertas](https://github.com/RaulHuertas) <sub>&#64;RaulHuertas</sub> | **743** | 689 | 5 | 0 | 0 |
-| 108 | [Andree Valle Campos](https://github.com/avallecam) <sub>&#64;avallecam</sub> | **741** | 513 | 98 | 27 | 85 |
-| 109 | [Diego Di Natale](https://github.com/dinatalediego) <sub>&#64;dinatalediego</sub> | **733** | 570 | 83 | 0 | 29 |
-| 110 | [Luis Fernando Ch R](https://github.com/Luis3Fernando) <sub>&#64;Luis3Fernando</sub> | **732** | 689 | 28 | 0 | 0 |
-| 111 | [Jose A. Quispe](https://github.com/pollitoconpapass) <sub>&#64;pollitoconpapass</sub> | **721** | 484 | 223 | 0 | 0 |
-| 112 | [Brian Rodriguez](https://github.com/brodriro) <sub>&#64;brodriro</sub> | **717** | 620 | 82 | 3 | 0 |
-| 113 | [Jhonnatan](https://github.com/jjhoncv) <sub>&#64;jjhoncv</sub> | **716** | 331 | 222 | 8 | 148 |
-| 114 | [Efrain Vitorino Marin](https://github.com/lovito99) <sub>&#64;lovito99</sub> | **713** | 598 | 80 | 1 | 0 |
-| 115 | [Eduardo](https://github.com/Anexsoft) <sub>&#64;Anexsoft</sub> | **710** | 707 | 1 | 0 | 0 |
-| 116 | [Oromion](https://github.com/carlosal1015) <sub>&#64;carlosal1015</sub> | **708** | 663 | 7 | 4 | 18 |
-| 117 | [charles paul requena palomino](https://github.com/chafarleston) <sub>&#64;chafarleston</sub> | **695** | 685 | 0 | 0 | 0 |
-| 118 | [Gh0st1608](https://github.com/gh0st1608) <sub>&#64;gh0st1608</sub> | **685** | 518 | 150 | 1 | 0 |
-| 119 | [Ariel Omar Carrión Alcocer](https://github.com/aomineDev) <sub>&#64;aomineDev</sub> | **677** | 411 | 102 | 62 | 99 |
-| 120 | [Gianella Coronel](https://github.com/gianellacoronel) <sub>&#64;gianellacoronel</sub> | **672** | 630 | 3 | 0 | 10 |
-| 121 | [Sebastian Bimbi](https://github.com/sebasbimbi) <sub>&#64;sebasbimbi</sub> | **669** | 465 | 79 | 28 | 45 |
-| 122 | [Adrian](https://github.com/ADRIAN0819) <sub>&#64;ADRIAN0819</sub> | **667** | 545 | 55 | 0 | 61 |
-| 123 | [rivacortezf2006](https://github.com/rivacortez) <sub>&#64;rivacortez</sub> | **656** | 585 | 57 | 5 | 0 |
-| 124 | [Kent](https://github.com/Bearserker10029) <sub>&#64;Bearserker10029</sub> | **653** | 565 | 26 | 0 | 0 |
+| 101 | [Victor Galvez](https://github.com/victorgalvez56) <sub>&#64;victorgalvez56</sub> | **764** | 656 | 79 | 0 | 2 |
+| 102 | [Jesús Valentín Niño Castañeda](https://github.com/Jvnc0503) <sub>&#64;Jvnc0503</sub> | **758** | 700 | 26 | 0 | 2 |
+| 103 | [Karla Agraz](https://github.com/csswoman) <sub>&#64;csswoman</sub> | **750** | 731 | 10 | 0 | 1 |
+| 104 | [Marwin Steiner](https://github.com/marwinsteiner) <sub>&#64;marwinsteiner</sub> | **748** | 627 | 34 | 0 | 51 |
+| 105 | [Eduardo Telaya](https://github.com/edutrul) <sub>&#64;edutrul</sub> | **747** | 395 | 140 | 1 | 130 |
+| 106 | [Raul Huertas](https://github.com/RaulHuertas) <sub>&#64;RaulHuertas</sub> | **743** | 689 | 5 | 0 | 0 |
+| 107 | [Andree Valle Campos](https://github.com/avallecam) <sub>&#64;avallecam</sub> | **741** | 513 | 98 | 27 | 85 |
+| 108 | [Diego Di Natale](https://github.com/dinatalediego) <sub>&#64;dinatalediego</sub> | **733** | 570 | 83 | 0 | 29 |
+| 109 | [Luis Fernando Ch R](https://github.com/Luis3Fernando) <sub>&#64;Luis3Fernando</sub> | **732** | 689 | 28 | 0 | 0 |
+| 110 | [Jose A. Quispe](https://github.com/pollitoconpapass) <sub>&#64;pollitoconpapass</sub> | **721** | 484 | 223 | 0 | 0 |
+| 111 | [Brian Rodriguez](https://github.com/brodriro) <sub>&#64;brodriro</sub> | **717** | 620 | 82 | 3 | 0 |
+| 112 | [Jhonnatan](https://github.com/jjhoncv) <sub>&#64;jjhoncv</sub> | **716** | 331 | 222 | 8 | 148 |
+| 113 | [Efrain Vitorino Marin](https://github.com/lovito99) <sub>&#64;lovito99</sub> | **713** | 598 | 80 | 1 | 0 |
+| 114 | [Eduardo](https://github.com/Anexsoft) <sub>&#64;Anexsoft</sub> | **710** | 707 | 1 | 0 | 0 |
+| 115 | [Oromion](https://github.com/carlosal1015) <sub>&#64;carlosal1015</sub> | **708** | 663 | 7 | 4 | 18 |
+| 116 | [charles paul requena palomino](https://github.com/chafarleston) <sub>&#64;chafarleston</sub> | **695** | 685 | 0 | 0 | 0 |
+| 117 | [Gh0st1608](https://github.com/gh0st1608) <sub>&#64;gh0st1608</sub> | **685** | 518 | 150 | 1 | 0 |
+| 118 | [Ariel Omar Carrión Alcocer](https://github.com/aomineDev) <sub>&#64;aomineDev</sub> | **677** | 411 | 102 | 62 | 99 |
+| 119 | [Gianella Coronel](https://github.com/gianellacoronel) <sub>&#64;gianellacoronel</sub> | **672** | 630 | 3 | 0 | 10 |
+| 120 | [Sebastian Bimbi](https://github.com/sebasbimbi) <sub>&#64;sebasbimbi</sub> | **669** | 465 | 79 | 28 | 45 |
+| 121 | [Adrian](https://github.com/ADRIAN0819) <sub>&#64;ADRIAN0819</sub> | **667** | 545 | 55 | 0 | 61 |
+| 122 | [rivacortezf2006](https://github.com/rivacortez) <sub>&#64;rivacortez</sub> | **656** | 585 | 57 | 5 | 0 |
+| 123 | [Kent](https://github.com/Bearserker10029) <sub>&#64;Bearserker10029</sub> | **653** | 565 | 26 | 0 | 0 |
+| 124 | [Santiago Urdaneta](https://github.com/santiagourdaneta) <sub>&#64;santiagourdaneta</sub> | **643** | 527 | 55 | 1 | 4 |
 | 125 | [Pablo](https://github.com/pablodz) <sub>&#64;pablodz</sub> | **641** | 514 | 72 | 0 | 25 |
 | 126 | [Elliot Leo Garamendi Sarmiento](https://github.com/elliotgaramendi) <sub>&#64;elliotgaramendi</sub> | **623** | 613 | 0 | 0 | 0 |
 | 127 | [Jerimy Pierre](https://github.com/Jerimy2021) <sub>&#64;Jerimy2021</sub> | **614** | 510 | 63 | 6 | 9 |
@@ -1894,7 +1894,7 @@
 | 6 | [Alain](https://github.com/alainm23) <sub>&#64;alainm23</sub> | **84** | #96 |
 | 7 | [Noel Moriano](https://github.com/elleon-dev) <sub>&#64;elleon-dev</sub> | **74** | #71 |
 | 8 | [Grover](https://github.com/groverongo) <sub>&#64;groverongo</sub> | **66** | #159 |
-| 9 | [Ariel Omar Carrión Alcocer](https://github.com/aomineDev) <sub>&#64;aomineDev</sub> | **62** | #119 |
+| 9 | [Ariel Omar Carrión Alcocer](https://github.com/aomineDev) <sub>&#64;aomineDev</sub> | **62** | #118 |
 | 10 | [Jorge Rodriguez](https://github.com/jjrodcast) <sub>&#64;jjrodcast</sub> | **60** | #218 |
 
 </details>
@@ -1913,7 +1913,7 @@
 | 7 | [Marcelo Vizcarra](https://github.com/mavix21) <sub>&#64;mavix21</sub> | **207** | #36 |
 | 8 | [Eliaz Bobadilla](https://github.com/UltiRequiem) <sub>&#64;UltiRequiem</sub> | **202** | #12 |
 | 9 | [Yade Bravo](https://github.com/YadeWira) <sub>&#64;YadeWira</sub> | **163** | #15 |
-| 10 | [Jhonnatan](https://github.com/jjhoncv) <sub>&#64;jjhoncv</sub> | **148** | #113 |
+| 10 | [Jhonnatan](https://github.com/jjhoncv) <sub>&#64;jjhoncv</sub> | **148** | #112 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,278 discovered developers (978 awaiting measurement).
+- **Measured:** 1,300 of 2,280 discovered developers (980 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 118 in round 1.

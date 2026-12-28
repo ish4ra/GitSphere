@@ -1126,13 +1126,13 @@
 | 282 | [Skryvon](https://github.com/Skryvon) <sub>&#64;Skryvon</sub> | **60** | 56 | 0 | 0 | 1 |
 | 283 | [Usman Sikander](https://github.com/Offensive-Panda) <sub>&#64;Offensive-Panda</sub> | **60** | 53 | 0 | 0 | 1 |
 | 284 | [Mohammad Sojib Hossain](https://github.com/sojibcreates-maker) <sub>&#64;sojibcreates-maker</sub> | **60** | 50 | 2 | 0 | 0 |
-| 285 | [Ameen Abdul Salam](https://github.com/ameenclick) <sub>&#64;ameenclick</sub> | **60** | 38 | 18 | 0 | 0 |
-| 286 | [Daniel Calabit](https://github.com/CypherChance) <sub>&#64;CypherChance</sub> | **59** | 57 | 0 | 0 | 0 |
-| 287 | [Abdul Hadi](https://github.com/abdulhadiasifhassan-coder) <sub>&#64;abdulhadiasifhassan-coder</sub> | **59** | 56 | 0 | 0 | 0 |
-| 288 | [Joshua Silva](https://github.com/JoshieeS) <sub>&#64;JoshieeS</sub> | **59** | 53 | 0 | 0 | 0 |
-| 289 | [Marv](https://github.com/marvdevelops) <sub>&#64;marvdevelops</sub> | **59** | 49 | 0 | 0 | 0 |
-| 290 | [Sanaullah Amanullah](https://github.com/SanaullahAmanullah) <sub>&#64;SanaullahAmanullah</sub> | **59** | 48 | 1 | 0 | 1 |
-| 291 | [Thouseef Hamza T P](https://github.com/thouseef-hamza) <sub>&#64;thouseef-hamza</sub> | **59** | 39 | 17 | 0 | 1 |
+| 285 | [Thouseef Hamza T P](https://github.com/thouseef-hamza) <sub>&#64;thouseef-hamza</sub> | **60** | 39 | 17 | 0 | 1 |
+| 286 | [Ameen Abdul Salam](https://github.com/ameenclick) <sub>&#64;ameenclick</sub> | **60** | 38 | 18 | 0 | 0 |
+| 287 | [Daniel Calabit](https://github.com/CypherChance) <sub>&#64;CypherChance</sub> | **59** | 57 | 0 | 0 | 0 |
+| 288 | [Abdul Hadi](https://github.com/abdulhadiasifhassan-coder) <sub>&#64;abdulhadiasifhassan-coder</sub> | **59** | 56 | 0 | 0 | 0 |
+| 289 | [Joshua Silva](https://github.com/JoshieeS) <sub>&#64;JoshieeS</sub> | **59** | 53 | 0 | 0 | 0 |
+| 290 | [Marv](https://github.com/marvdevelops) <sub>&#64;marvdevelops</sub> | **59** | 49 | 0 | 0 | 0 |
+| 291 | [Sanaullah Amanullah](https://github.com/SanaullahAmanullah) <sub>&#64;SanaullahAmanullah</sub> | **59** | 48 | 1 | 0 | 1 |
 | 292 | [M Zahid Choudhury](https://github.com/zahidchoudhury) <sub>&#64;zahidchoudhury</sub> | **58** | 57 | 0 | 0 | 0 |
 | 293 | [Riaz PA](https://github.com/riaz-pa) <sub>&#64;riaz-pa</sub> | **58** | 57 | 0 | 0 | 0 |
 | 294 | [Sakib Mahmud](https://github.com/Sakib1263) <sub>&#64;Sakib1263</sub> | **57** | 53 | 0 | 0 | 0 |

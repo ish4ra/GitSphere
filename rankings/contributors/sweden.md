@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/juliusmarminge"><img src="https://avatars.githubusercontent.com/u/51714798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliusmarminge"><b>Julius Marminge</b></a><br><sub>&#64;juliusmarminge · 4,493 followers</sub></td>
+<td><a href="https://github.com/juliusmarminge"><img src="https://avatars.githubusercontent.com/u/51714798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliusmarminge"><b>Julius Marminge</b></a><br><sub>&#64;juliusmarminge · 4,499 followers</sub></td>
 <td align="right"><b>22,307</b></td>
 <td align="right">13,117</td>
 <td align="right">8,559</td>
@@ -341,21 +341,21 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/PEZ"><img src="https://avatars.githubusercontent.com/u/30010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PEZ"><b>Peter Strömberg</b></a><br><sub>&#64;PEZ · 455 followers</sub></td>
-<td align="right"><b>5,887</b></td>
-<td align="right">5,672</td>
-<td align="right">66</td>
-<td align="right">40</td>
-<td align="right">90</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/sQVe"><img src="https://avatars.githubusercontent.com/u/2284724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sQVe"><b>Oskar Grunning</b></a><br><sub>&#64;sQVe · 45 followers</sub></td>
 <td align="right"><b>5,788</b></td>
 <td align="right">3,537</td>
 <td align="right">2,163</td>
 <td align="right">6</td>
 <td align="right">47</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/PEZ"><img src="https://avatars.githubusercontent.com/u/30010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PEZ"><b>Peter Strömberg</b></a><br><sub>&#64;PEZ · 455 followers</sub></td>
+<td align="right"><b>5,722</b></td>
+<td align="right">5,516</td>
+<td align="right">63</td>
+<td align="right">40</td>
+<td align="right">88</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -1220,15 +1220,15 @@
 | 376 | [Ludwig Magnusson](https://github.com/TheLudd) <sub>&#64;TheLudd</sub> | **583** | 558 | 18 | 4 | 0 |
 | 377 | [Antonio Lingårdsson](https://github.com/tonilingardsson) <sub>&#64;tonilingardsson</sub> | **581** | 504 | 60 | 0 | 0 |
 | 378 | [Nadim Khemir](https://github.com/nkh) <sub>&#64;nkh</sub> | **579** | 367 | 1 | 0 | 179 |
-| 379 | [David Vujic](https://github.com/DavidVujic) <sub>&#64;DavidVujic</sub> | **576** | 355 | 185 | 2 | 9 |
-| 380 | [Chuan-Yen Chiang](https://github.com/cychiang) <sub>&#64;cychiang</sub> | **575** | 411 | 125 | 6 | 2 |
-| 381 | [Karin Ekenberg](https://github.com/karinEkenberg) <sub>&#64;karinEkenberg</sub> | **574** | 396 | 63 | 28 | 73 |
-| 382 | [Orvar](https://github.com/0rvar) <sub>&#64;0rvar</sub> | **567** | 548 | 1 | 0 | 2 |
-| 383 | [Ludvig Gunne Lindström](https://github.com/ludviggunne) <sub>&#64;ludviggunne</sub> | **567** | 399 | 118 | 36 | 6 |
-| 384 | [Aanu Olakunle](https://github.com/Aanu1995) <sub>&#64;Aanu1995</sub> | **565** | 502 | 55 | 0 | 0 |
-| 385 | [Hazim](https://github.com/hazim1093) <sub>&#64;hazim1093</sub> | **565** | 363 | 182 | 5 | 10 |
-| 386 | [Ranieri Althoff](https://github.com/ranisalt) <sub>&#64;ranisalt</sub> | **561** | 424 | 25 | 100 | 1 |
-| 387 | [Henrik Feldt](https://github.com/haf) <sub>&#64;haf</sub> | **560** | 348 | 171 | 2 | 16 |
+| 379 | [Henrik Feldt](https://github.com/haf) <sub>&#64;haf</sub> | **578** | 359 | 178 | 2 | 16 |
+| 380 | [David Vujic](https://github.com/DavidVujic) <sub>&#64;DavidVujic</sub> | **576** | 355 | 185 | 2 | 9 |
+| 381 | [Chuan-Yen Chiang](https://github.com/cychiang) <sub>&#64;cychiang</sub> | **575** | 411 | 125 | 6 | 2 |
+| 382 | [Karin Ekenberg](https://github.com/karinEkenberg) <sub>&#64;karinEkenberg</sub> | **574** | 396 | 63 | 28 | 73 |
+| 383 | [Orvar](https://github.com/0rvar) <sub>&#64;0rvar</sub> | **567** | 548 | 1 | 0 | 2 |
+| 384 | [Ludvig Gunne Lindström](https://github.com/ludviggunne) <sub>&#64;ludviggunne</sub> | **567** | 399 | 118 | 36 | 6 |
+| 385 | [Aanu Olakunle](https://github.com/Aanu1995) <sub>&#64;Aanu1995</sub> | **565** | 502 | 55 | 0 | 0 |
+| 386 | [Hazim](https://github.com/hazim1093) <sub>&#64;hazim1093</sub> | **565** | 363 | 182 | 5 | 10 |
+| 387 | [Ranieri Althoff](https://github.com/ranisalt) <sub>&#64;ranisalt</sub> | **561** | 424 | 25 | 100 | 1 |
 | 388 | [Mats Törnberg](https://github.com/matst80) <sub>&#64;matst80</sub> | **556** | 504 | 40 | 0 | 0 |
 | 389 | [Maksim Ivanov](https://github.com/satansdeer) <sub>&#64;satansdeer</sub> | **555** | 390 | 58 | 4 | 94 |
 | 390 | [Vinö](https://github.com/ninpnin) <sub>&#64;ninpnin</sub> | **555** | 381 | 95 | 57 | 19 |

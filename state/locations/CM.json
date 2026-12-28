@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:00:46.505Z",
 "terms": {"count":115,"fingerprint":"115:624078a2"},
-"termIndex": 22,
-"specIndex": 1,
-"active": null,
+"termIndex": 23,
+"specIndex": 0,
+"active": {"term":"Buea","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-28T03:01:40.898Z","stats":{"pages":5}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":417,"pages":330,"accounts":11029},
-"updatedAt": "2026-12-28T00:46:54.099Z"
+"stats": {"requests":423,"pages":336,"accounts":11279},
+"updatedAt": "2026-12-28T03:01:40.898Z"
 }

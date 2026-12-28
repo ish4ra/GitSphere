@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/george0st"><img src="https://avatars.githubusercontent.com/u/95856749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/george0st"><b>jist</b></a><br><sub>&#64;george0st</sub></td>
-<td align="right"><b>13,648</b></td>
+<td align="right"><b>13,647</b></td>
 <td align="right">29</td>
 <td><sub>Europe, Czech Republic, Prague</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ducha-aiki"><img src="https://avatars.githubusercontent.com/u/4803565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ducha-aiki"><b>Dmytro Mishkin</b></a><br><sub>&#64;ducha-aiki</sub></td>
-<td align="right"><b>915</b></td>
+<td align="right"><b>920</b></td>
 <td align="right">166</td>
 <td><sub>Prague, Czechia</sub></td>
 </tr>
@@ -962,7 +962,7 @@
 | 320 | [Jan Forst](https://github.com/darosh) <sub>&#64;darosh</sub> | **114** | 80 | <sub>Brno</sub> |
 | 321 | [Alexey Ardov](https://github.com/ardov) <sub>&#64;ardov</sub> | **114** | 22 | <sub>Prague</sub> |
 | 322 | [Martin Kolárik](https://github.com/MartinKolarik) <sub>&#64;MartinKolarik</sub> | **113** | 104 | <sub>Prague, Czech Republic</sub> |
-| 323 | [Chleba](https://github.com/Chleba) <sub>&#64;Chleba</sub> | **113** | 72 | <sub>Prague</sub> |
+| 323 | [Chleba](https://github.com/Chleba) <sub>&#64;Chleba</sub> | **113** | 73 | <sub>Prague</sub> |
 | 324 | [Tomáš Znamenáček](https://github.com/zoul) <sub>&#64;zoul</sub> | **113** | 53 | <sub>Boskovice, Czech Republic</sub> |
 | 325 | [Chalupa Petr](https://github.com/pitr-ch) <sub>&#64;pitr-ch</sub> | **113** | 48 | <sub>Czech Republic</sub> |
 | 326 | [Filip Oščádal](https://github.com/mxdpeep) <sub>&#64;mxdpeep</sub> | **113** | 14 | <sub>Brno, Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,458 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

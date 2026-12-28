@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/tavaresevaristo"><img src="https://avatars.githubusercontent.com/u/118382424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tavaresevaristo"><b>Tavares Evaristo</b></a><br><sub>&#64;tavaresevaristo</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>114</b></td>
 <td align="right">3</td>
 <td><sub>Angola - Luanda</sub></td>
 </tr>
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noejunior299"><b>Noé Idagi</b></a><br><sub>&#64;noejunior299</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">98</td>
+<td align="right"><b>104</b></td>
+<td align="right">99</td>
 <td><sub>Angola/Luanda</sub></td>
 </tr>
 <tr>

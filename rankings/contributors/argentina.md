@@ -1149,13 +1149,13 @@
 | 305 | [Hugo Marcelo Del Negro](https://github.com/hmarcelodn) <sub>&#64;hmarcelodn</sub> | **418** | 403 | 13 | 0 | 0 |
 | 306 | [Gerardo Grimaldi](https://github.com/gerardogrimaldi) <sub>&#64;gerardogrimaldi</sub> | **417** | 399 | 2 | 0 | 0 |
 | 307 | [Lucas Jappert](https://github.com/LucasJappert) <sub>&#64;LucasJappert</sub> | **415** | 363 | 50 | 0 | 0 |
-| 308 | [Roni Bandini](https://github.com/ronibandini) <sub>&#64;ronibandini</sub> | **412** | 378 | 2 | 0 | 6 |
-| 309 | [Emmanuel M](https://github.com/EmmanuelMess) <sub>&#64;EmmanuelMess</sub> | **412** | 264 | 18 | 66 | 51 |
-| 310 | [Nicolas Picotto](https://github.com/NicoPicotto) <sub>&#64;NicoPicotto</sub> | **410** | 352 | 40 | 0 | 0 |
-| 311 | [Federico del Rincon](https://github.com/FededelRincon) <sub>&#64;FededelRincon</sub> | **409** | 404 | 0 | 0 | 0 |
-| 312 | [Franco Rapetti](https://github.com/frapeti) <sub>&#64;frapeti</sub> | **409** | 358 | 46 | 0 | 0 |
-| 313 | [Lautaro Pereyra](https://github.com/imlautaro) <sub>&#64;imlautaro</sub> | **408** | 400 | 4 | 0 | 1 |
-| 314 | [Brian J. Cardiff](https://github.com/bcardiff) <sub>&#64;bcardiff</sub> | **408** | 366 | 8 | 23 | 4 |
+| 308 | [Brian J. Cardiff](https://github.com/bcardiff) <sub>&#64;bcardiff</sub> | **413** | 369 | 8 | 25 | 4 |
+| 309 | [Roni Bandini](https://github.com/ronibandini) <sub>&#64;ronibandini</sub> | **412** | 378 | 2 | 0 | 6 |
+| 310 | [Emmanuel M](https://github.com/EmmanuelMess) <sub>&#64;EmmanuelMess</sub> | **412** | 264 | 18 | 66 | 51 |
+| 311 | [Nicolas Picotto](https://github.com/NicoPicotto) <sub>&#64;NicoPicotto</sub> | **410** | 352 | 40 | 0 | 0 |
+| 312 | [Federico del Rincon](https://github.com/FededelRincon) <sub>&#64;FededelRincon</sub> | **409** | 404 | 0 | 0 | 0 |
+| 313 | [Franco Rapetti](https://github.com/frapeti) <sub>&#64;frapeti</sub> | **409** | 358 | 46 | 0 | 0 |
+| 314 | [Lautaro Pereyra](https://github.com/imlautaro) <sub>&#64;imlautaro</sub> | **408** | 400 | 4 | 0 | 1 |
 | 315 | [Federico Gonzalez](https://github.com/FedeG) <sub>&#64;FedeG</sub> | **406** | 373 | 17 | 7 | 2 |
 | 316 | [Eibriel](https://github.com/EibrielInv) <sub>&#64;EibrielInv</sub> | **404** | 179 | 138 | 59 | 28 |
 | 317 | [Leonardo Galante](https://github.com/lndgalante) <sub>&#64;lndgalante</sub> | **402** | 346 | 15 | 13 | 9 |

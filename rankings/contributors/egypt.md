@@ -1042,8 +1042,8 @@
 | 206 | [Mohammed Zaghloul](https://github.com/msalahz) <sub>&#64;msalahz</sub> | **423** | 415 | 1 | 1 | 2 |
 | 207 | [Toka Ahmed Elshrkawy](https://github.com/tokaahmed345) <sub>&#64;tokaahmed345</sub> | **422** | 379 | 15 | 0 | 0 |
 | 208 | [Calvinnnn](https://github.com/Calvinnnn) <sub>&#64;Calvinnnn</sub> | **412** | 350 | 6 | 0 | 22 |
-| 209 | [Abanoub Hanna](https://github.com/abanoubha) <sub>&#64;abanoubha</sub> | **408** | 394 | 0 | 0 | 2 |
-| 210 | [NHA DEPI R1](https://github.com/nhahub) <sub>&#64;nhahub</sub> | **406** | 305 | 0 | 0 | 0 |
+| 209 | [NHA DEPI R1](https://github.com/nhahub) <sub>&#64;nhahub</sub> | **412** | 311 | 0 | 0 | 0 |
+| 210 | [Abanoub Hanna](https://github.com/abanoubha) <sub>&#64;abanoubha</sub> | **408** | 394 | 0 | 0 | 2 |
 | 211 | [Mahmoud Ashraf](https://github.com/mashrafdev) <sub>&#64;mashrafdev</sub> | **405** | 308 | 6 | 0 | 84 |
 | 212 | [Mohammed Al Ashaal](https://github.com/alash3al) <sub>&#64;alash3al</sub> | **404** | 399 | 0 | 0 | 0 |
 | 213 | [Omar](https://github.com/0marSalah) <sub>&#64;0marSalah</sub> | **404** | 327 | 73 | 0 | 1 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,369 of 2,499 discovered developers (1,130 awaiting measurement).
+- **Measured:** 1,369 of 2,500 discovered developers (1,131 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

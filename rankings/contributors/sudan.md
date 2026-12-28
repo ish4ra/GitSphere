@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/oovaa"><img src="https://avatars.githubusercontent.com/u/103980029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oovaa"><b>Omar</b></a><br><sub>&#64;oovaa · 113 followers</sub></td>
+<td><a href="https://github.com/oovaa"><img src="https://avatars.githubusercontent.com/u/103980029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oovaa"><b>Omar</b></a><br><sub>&#64;oovaa · 114 followers</sub></td>
 <td align="right"><b>1,120</b></td>
 <td align="right">1,016</td>
 <td align="right">34</td>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Mohammed-Moniem"><img src="https://avatars.githubusercontent.com/u/52127214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-Moniem"><b>Mohammed-Moniem</b></a><br><sub>&#64;Mohammed-Moniem · 7 followers</sub></td>
-<td align="right"><b>420</b></td>
-<td align="right">364</td>
+<td align="right"><b>422</b></td>
+<td align="right">365</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>

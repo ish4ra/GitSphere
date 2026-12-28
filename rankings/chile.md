@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/FxxMorgan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxxMorgan/anime1v-api"><b>FxxMorgan/anime1v-api</b></a><br><sub>Sistema de API para scraping de anime desde AnimeAV1.com totalmente open source, de fans para fans.</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">59</td>
 <td>JavaScript</td>
 </tr>

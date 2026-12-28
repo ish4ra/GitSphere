@@ -500,17 +500,17 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/sake92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sake92/hepek"><b>sake92/hepek</b></a><br><sub>Typesafe HTML templates and static site generator in pure Scala</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">11</td>
+<td>Scala</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/codaxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codaxy/dashboards"><b>codaxy/dashboards</b></a><br><sub>Drag &amp; drop dashboard builder!</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/sake92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sake92/hepek"><b>sake92/hepek</b></a><br><sub>Typesafe HTML templates and static site generator in pure Scala</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">11</td>
-<td>Scala</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -746,7 +746,7 @@
 | Rust | 2 | ▊ | 916 | #14 <a href="https://github.com/adnanademovic/rosrust">adnanademovic/rosrust</a> |
 | Swift | 2 | ▊ | 571 | #26 <a href="https://github.com/amerhukic/AHDownloadButton">amerhukic/AHDownloadButton</a> |
 | HTML | 2 | ▊ | 281 | #46 <a href="https://github.com/MS-WEB-BN/c41n">MS-WEB-BN/c41n</a> |
-| Scala | 2 | ▊ | 190 | #70 <a href="https://github.com/sake92/hepek">sake92/hepek</a> |
+| Scala | 2 | ▊ | 191 | #69 <a href="https://github.com/sake92/hepek">sake92/hepek</a> |
 | PowerShell | 1 | ▍ | 612 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |
 | Kotlin | 1 | ▍ | 558 | #21 <a href="https://github.com/xiprox/ErrorView">xiprox/ErrorView</a> |
 | CSS | 1 | ▍ | 302 | #37 <a href="https://github.com/ribice/kiss">ribice/kiss</a> |
@@ -764,7 +764,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
 - 95 multi-repository owners are queued for expansion.
-- **Location discovery:** term 35 of 123 in round 1.
+- **Location discovery:** term 38 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

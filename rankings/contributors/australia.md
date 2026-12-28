@@ -1013,10 +1013,10 @@
 | 177 | [Simon Hartcher](https://github.com/deevus) <sub>&#64;deevus</sub> | **2,263** | 1,802 | 221 | 40 | 171 |
 | 178 | [Tobin C. Harding](https://github.com/tcharding) <sub>&#64;tcharding</sub> | **2,263** | 644 | 276 | 1,088 | 217 |
 | 179 | [Brett Hallen](https://github.com/BrettHallen) <sub>&#64;BrettHallen</sub> | **2,246** | 2,192 | 2 | 0 | 2 |
-| 180 | [Brendan Allan](https://github.com/Brendonovich) <sub>&#64;Brendonovich</sub> | **2,232** | 1,445 | 710 | 39 | 23 |
-| 181 | [Robbie Cronin](https://github.com/robert-cronin) <sub>&#64;robert-cronin</sub> | **2,193** | 1,298 | 413 | 183 | 268 |
-| 182 | [Josh Peak](https://github.com/neozenith) <sub>&#64;neozenith</sub> | **2,186** | 1,517 | 372 | 23 | 236 |
-| 183 | [Martin Thomson](https://github.com/martinthomson) <sub>&#64;martinthomson</sub> | **2,182** | 1,079 | 324 | 544 | 205 |
+| 180 | [Martin Thomson](https://github.com/martinthomson) <sub>&#64;martinthomson</sub> | **2,237** | 1,117 | 337 | 547 | 205 |
+| 181 | [Brendan Allan](https://github.com/Brendonovich) <sub>&#64;Brendonovich</sub> | **2,232** | 1,445 | 710 | 39 | 23 |
+| 182 | [Robbie Cronin](https://github.com/robert-cronin) <sub>&#64;robert-cronin</sub> | **2,193** | 1,298 | 413 | 183 | 268 |
+| 183 | [Josh Peak](https://github.com/neozenith) <sub>&#64;neozenith</sub> | **2,186** | 1,517 | 372 | 23 | 236 |
 | 184 | [Tom McKeesick](https://github.com/tmck-code) <sub>&#64;tmck-code</sub> | **2,177** | 1,913 | 234 | 17 | 0 |
 | 185 | [Thanh Ba Nguyen](https://github.com/btnguyen2k) <sub>&#64;btnguyen2k</sub> | **2,173** | 1,923 | 233 | 2 | 2 |
 | 186 | [Benjamin Arntzen](https://github.com/Zorlin) <sub>&#64;Zorlin</sub> | **2,163** | 1,943 | 152 | 1 | 61 |
@@ -1561,10 +1561,10 @@
 | 709 | [Leigh Oliver](https://github.com/leighleighleigh) <sub>&#64;leighleighleigh</sub> | **220** | 160 | 38 | 2 | 1 |
 | 710 | [Ido Bar](https://github.com/IdoBar) <sub>&#64;IdoBar</sub> | **217** | 215 | 0 | 0 | 0 |
 | 711 | [Amin Abbaspour](https://github.com/abbaspour) <sub>&#64;abbaspour</sub> | **217** | 142 | 57 | 3 | 0 |
-| 712 | [Anthony Shaw](https://github.com/tonybaloney) <sub>&#64;tonybaloney</sub> | **217** | 102 | 44 | 22 | 24 |
-| 713 | [Udit Desai](https://github.com/desaiuditd) <sub>&#64;desaiuditd</sub> | **216** | 199 | 4 | 0 | 10 |
-| 714 | [Simon Kirkby](https://github.com/zignig) <sub>&#64;zignig</sub> | **215** | 205 | 0 | 0 | 3 |
-| 715 | [Chris Kruger](https://github.com/montdidier) <sub>&#64;montdidier</sub> | **214** | 133 | 63 | 3 | 1 |
+| 712 | [Udit Desai](https://github.com/desaiuditd) <sub>&#64;desaiuditd</sub> | **216** | 199 | 4 | 0 | 10 |
+| 713 | [Simon Kirkby](https://github.com/zignig) <sub>&#64;zignig</sub> | **215** | 205 | 0 | 0 | 3 |
+| 714 | [Chris Kruger](https://github.com/montdidier) <sub>&#64;montdidier</sub> | **214** | 133 | 63 | 3 | 1 |
+| 715 | [Anthony Shaw](https://github.com/tonybaloney) <sub>&#64;tonybaloney</sub> | **214** | 101 | 43 | 21 | 23 |
 | 716 | [琴梨梨OvO](https://github.com/qinlili23333) <sub>&#64;qinlili23333</sub> | **212** | 182 | 3 | 1 | 20 |
 | 717 | [Luke Thompson](https://github.com/luketn) <sub>&#64;luketn</sub> | **210** | 191 | 9 | 1 | 0 |
 | 718 | [Gayan Hewa](https://github.com/gayanhewa) <sub>&#64;gayanhewa</sub> | **209** | 181 | 8 | 0 | 2 |

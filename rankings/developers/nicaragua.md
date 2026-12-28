@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/KICKFURY"><img src="https://avatars.githubusercontent.com/u/92235575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KICKFURY"><b>Byron José Guzmán Duarte</b></a><br><sub>&#64;KICKFURY</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>114</b></td>
 <td align="right">15</td>
 <td><sub>Matagalpa - Nicaragua</sub></td>
 </tr>

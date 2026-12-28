@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/vanducng"><img src="https://avatars.githubusercontent.com/u/2980905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanducng"><b>Duc</b></a><br><sub>&#64;vanducng · 112 followers</sub></td>
+<td><a href="https://github.com/vanducng"><img src="https://avatars.githubusercontent.com/u/2980905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanducng"><b>Duc</b></a><br><sub>&#64;vanducng · 113 followers</sub></td>
 <td align="right"><b>5,775</b></td>
 <td align="right">4,015</td>
 <td align="right">1,594</td>
@@ -683,6 +683,15 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/minhhungit"><img src="https://avatars.githubusercontent.com/u/2279508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minhhungit"><b>Jin</b></a><br><sub>&#64;minhhungit · 124 followers</sub></td>
+<td align="right"><b>1,920</b></td>
+<td align="right">1,862</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/HuongNV13"><img src="https://avatars.githubusercontent.com/u/11548406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HuongNV13"><b>Huong Nguyen</b></a><br><sub>&#64;HuongNV13 · 32 followers</sub></td>
 <td align="right"><b>1,904</b></td>
 <td align="right">1,833</td>
@@ -691,7 +700,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/shadichy"><img src="https://avatars.githubusercontent.com/u/60534636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadichy"><b>Shadichy</b></a><br><sub>&#64;shadichy · 45 followers</sub></td>
 <td align="right"><b>1,883</b></td>
 <td align="right">1,833</td>
@@ -700,22 +709,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/thuyphuocthinh"><img src="https://avatars.githubusercontent.com/u/104757603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thuyphuocthinh"><b>Thủy Phước Thịnh</b></a><br><sub>&#64;thuyphuocthinh · 48 followers</sub></td>
 <td align="right"><b>1,880</b></td>
 <td align="right">1,610</td>
 <td align="right">248</td>
 <td align="right">0</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/minhhungit"><img src="https://avatars.githubusercontent.com/u/2279508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minhhungit"><b>Jin</b></a><br><sub>&#64;minhhungit · 124 followers</sub></td>
-<td align="right"><b>1,875</b></td>
-<td align="right">1,815</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">78</td>

@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/graydon"><img src="https://avatars.githubusercontent.com/u/14097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/graydon"><b>Graydon Hoare</b></a><br><sub>&#64;graydon</sub></td>
-<td align="right"><b>8,155</b></td>
+<td align="right"><b>8,156</b></td>
 <td align="right">620</td>
 <td><sub>Vancouver, BC</sub></td>
 </tr>
@@ -877,8 +877,8 @@
 | 243 | [Salim Benbouziyane](https://github.com/sb-ocr) <sub>&#64;sb-ocr</sub> | **833** | 13 | <sub>Montreal</sub> |
 | 244 | [Cluvex](https://github.com/CluvexStudio) <sub>&#64;CluvexStudio</sub> | **831** | 35 | <sub>Toronto, Canada</sub> |
 | 245 | [Geoff Goodman](https://github.com/ggoodman) <sub>&#64;ggoodman</sub> | **830** | 184 | <sub>Montreal, Canada</sub> |
-| 246 | [Logan](https://github.com/logan-markewich) <sub>&#64;logan-markewich</sub> | **828** | 56 | <sub>Saskatoon, Saskatchewan</sub> |
-| 247 | [Jeff Johnson](https://github.com/fpgadeveloper) <sub>&#64;fpgadeveloper</sub> | **827** | 81 | <sub>Quebec City</sub> |
+| 246 | [Jeff Johnson](https://github.com/fpgadeveloper) <sub>&#64;fpgadeveloper</sub> | **828** | 81 | <sub>Quebec City</sub> |
+| 247 | [Logan](https://github.com/logan-markewich) <sub>&#64;logan-markewich</sub> | **828** | 56 | <sub>Saskatoon, Saskatchewan</sub> |
 | 248 | [Josh Soref](https://github.com/jsoref) <sub>&#64;jsoref</sub> | **824** | 3,367 | <sub>Toronto</sub> |
 | 249 | [Emily](https://github.com/Marindra2001) <sub>&#64;Marindra2001</sub> | **824** | 47 | <sub>Toronto, Canada</sub> |
 | 250 | [Evan Debenham](https://github.com/00-Evan) <sub>&#64;00-Evan</sub> | **819** | 9 | <sub>Canada</sub> |
@@ -1080,8 +1080,8 @@
 | 438 | [Rom Grk](https://github.com/romgrk) <sub>&#64;romgrk</sub> | **500** | 203 | <sub>Montreal,QC</sub> |
 | 439 | [Emgu](https://github.com/emgucv) <sub>&#64;emgucv</sub> | **498** | 14 | <sub>Markham, Ontario, Canada</sub> |
 | 440 | [Helios Protocol](https://github.com/Helios-Protocol) <sub>&#64;Helios-Protocol</sub> | **497** | 15 | <sub>Vancouver, BC, Canada</sub> |
-| 441 | [Sixia &quot;Leask&quot; Huang](https://github.com/Leask) <sub>&#64;Leask</sub> | **495** | 203 | <sub>Ottawa, Ontario, Canada</sub> |
-| 442 | [Ziyi Wu](https://github.com/Wuziyi616) <sub>&#64;Wuziyi616</sub> | **495** | 22 | <sub>University of Toronto, Canada</sub> |
+| 441 | [Ziyi Wu](https://github.com/Wuziyi616) <sub>&#64;Wuziyi616</sub> | **496** | 22 | <sub>University of Toronto, Canada</sub> |
+| 442 | [Sixia &quot;Leask&quot; Huang](https://github.com/Leask) <sub>&#64;Leask</sub> | **495** | 203 | <sub>Ottawa, Ontario, Canada</sub> |
 | 443 | [Chris Penner](https://github.com/ChrisPenner) <sub>&#64;ChrisPenner</sub> | **492** | 195 | <sub>Victoria BC, CA</sub> |
 | 444 | [J. B. Rainsberger](https://github.com/jbrains) <sub>&#64;jbrains</sub> | **492** | 118 | <sub>Summerside, PEI, Canada</sub> |
 | 445 | [Dusty Phillips](https://github.com/dusty-phillips) <sub>&#64;dusty-phillips</sub> | **489** | 196 | <sub>New Brunswick, Canada</sub> |
@@ -1680,7 +1680,7 @@
 | Hamilton | 5 | ▏ | #1 <a href="https://github.com/wesbos">&#64;wesbos</a> |
 | Quebec City | 5 | ▏ | #110 <a href="https://github.com/aburkov">&#64;aburkov</a> |
 | Quebec | 5 | ▏ | #221 <a href="https://github.com/ldionne">&#64;ldionne</a> |
-| Saskatoon | 5 | ▏ | #246 <a href="https://github.com/logan-markewich">&#64;logan-markewich</a> |
+| Saskatoon | 5 | ▏ | #247 <a href="https://github.com/logan-markewich">&#64;logan-markewich</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

@@ -1011,13 +1011,13 @@
 | 175 | [Fredie Elibarick Ezra](https://github.com/FezChat) <sub>&#64;FezChat</sub> | **305** | 291 | 0 | 0 | 0 |
 | 176 | [Ezekiel Lemana](https://github.com/ezekiellemana) <sub>&#64;ezekiellemana</sub> | **305** | 288 | 7 | 0 | 0 |
 | 177 | [MLILA MUSA](https://github.com/MLILA17) <sub>&#64;MLILA17</sub> | **304** | 289 | 0 | 0 | 0 |
-| 178 | [David Anderson Ndaga](https://github.com/brainArt16) <sub>&#64;brainArt16</sub> | **299** | 275 | 15 | 0 | 1 |
-| 179 | [The larason](https://github.com/davidkivuyo) <sub>&#64;davidkivuyo</sub> | **299** | 220 | 46 | 0 | 2 |
-| 180 | [Hamisi Saidi](https://github.com/saidmtanzania) <sub>&#64;saidmtanzania</sub> | **298** | 267 | 16 | 0 | 0 |
-| 181 | [Samwel Ngusa](https://github.com/ngusadeep) <sub>&#64;ngusadeep</sub> | **294** | 248 | 12 | 0 | 0 |
-| 182 | [Philbert Malulu](https://github.com/philbertmaluu) <sub>&#64;philbertmaluu</sub> | **291** | 282 | 1 | 0 | 0 |
-| 183 | [Albogast Kiyogoma](https://github.com/Alkiyogoma) <sub>&#64;Alkiyogoma</sub> | **289** | 217 | 70 | 0 | 0 |
-| 184 | [&#64;EdwinPNchia](https://github.com/Edwingudfriend) <sub>&#64;Edwingudfriend</sub> | **289** | 124 | 135 | 0 | 0 |
+| 178 | [&#64;EdwinPNchia](https://github.com/Edwingudfriend) <sub>&#64;Edwingudfriend</sub> | **303** | 136 | 135 | 0 | 0 |
+| 179 | [David Anderson Ndaga](https://github.com/brainArt16) <sub>&#64;brainArt16</sub> | **299** | 275 | 15 | 0 | 1 |
+| 180 | [The larason](https://github.com/davidkivuyo) <sub>&#64;davidkivuyo</sub> | **299** | 220 | 46 | 0 | 2 |
+| 181 | [Hamisi Saidi](https://github.com/saidmtanzania) <sub>&#64;saidmtanzania</sub> | **298** | 267 | 16 | 0 | 0 |
+| 182 | [Samwel Ngusa](https://github.com/ngusadeep) <sub>&#64;ngusadeep</sub> | **294** | 248 | 12 | 0 | 0 |
+| 183 | [Philbert Malulu](https://github.com/philbertmaluu) <sub>&#64;philbertmaluu</sub> | **291** | 282 | 1 | 0 | 0 |
+| 184 | [Albogast Kiyogoma](https://github.com/Alkiyogoma) <sub>&#64;Alkiyogoma</sub> | **289** | 217 | 70 | 0 | 0 |
 | 185 | [Ezekiel Ezekiel](https://github.com/epro-tech-create) <sub>&#64;epro-tech-create</sub> | **288** | 274 | 0 | 0 | 0 |
 | 186 | [Samwel Wilson](https://github.com/samwel141) <sub>&#64;samwel141</sub> | **287** | 102 | 134 | 4 | 30 |
 | 187 | [necha-jm](https://github.com/necha-jm) <sub>&#64;necha-jm</sub> | **283** | 270 | 1 | 0 | 0 |
@@ -1141,8 +1141,8 @@
 | 297 | [SULEIMAN SALEH](https://github.com/sulers) <sub>&#64;sulers</sub> | **152** | 138 | 0 | 0 | 0 |
 | 298 | [Joe D](https://github.com/Allen739) <sub>&#64;Allen739</sub> | **152** | 125 | 9 | 0 | 0 |
 | 299 | [Switcherfaiz](https://github.com/Switcherfaiz) <sub>&#64;Switcherfaiz</sub> | **151** | 138 | 0 | 0 | 0 |
-| 300 | [SAM OCHU](https://github.com/SamSpeedX) <sub>&#64;SamSpeedX</sub> | **151** | 121 | 6 | 0 | 1 |
-| 301 | [Joshua Jayrous](https://github.com/JayrousJr) <sub>&#64;JayrousJr</sub> | **148** | 130 | 7 | 0 | 0 |
+| 300 | [Joshua Jayrous](https://github.com/JayrousJr) <sub>&#64;JayrousJr</sub> | **148** | 130 | 7 | 0 | 0 |
+| 301 | [SAM OCHU](https://github.com/SamSpeedX) <sub>&#64;SamSpeedX</sub> | **148** | 118 | 6 | 0 | 1 |
 | 302 | [Eliah](https://github.com/okedo01) <sub>&#64;okedo01</sub> | **147** | 144 | 0 | 0 | 0 |
 | 303 | [Dickson Fredy](https://github.com/Ferlsafer) <sub>&#64;Ferlsafer</sub> | **147** | 136 | 2 | 0 | 0 |
 | 304 | [Fatma Nassib](https://github.com/fatma-nassib) <sub>&#64;fatma-nassib</sub> | **145** | 129 | 3 | 0 | 0 |

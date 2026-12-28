@@ -248,23 +248,23 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/lubain"><img src="https://avatars.githubusercontent.com/u/156168338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lubain"><b>fadhel</b></a><br><sub>&#64;lubain</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">23</td>
+<td><sub>Antananarivo</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/Nick-Kevin"><img src="https://avatars.githubusercontent.com/u/105573289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-Kevin"><b>Nick Kevin RAZAFINIRINA</b></a><br><sub>&#64;Nick-Kevin</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">39</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
-<td><a href="https://github.com/lubain"><img src="https://avatars.githubusercontent.com/u/156168338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lubain"><b>fadhel</b></a><br><sub>&#64;lubain</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">23</td>
-<td><sub>Antananarivo</sub></td>
-</tr>
-<tr>
 <td align="right">35</td>
 <td><a href="https://github.com/Raherinotoavina"><img src="https://avatars.githubusercontent.com/u/114745728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raherinotoavina"><b>RAHERINOTOAVINA Safidy Mariel</b></a><br><sub>&#64;Raherinotoavina</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">26</td>
+<td align="right"><b>109</b></td>
+<td align="right">28</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>

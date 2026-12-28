@@ -153,9 +153,9 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/aliqasemzadeh"><img src="https://avatars.githubusercontent.com/u/26847446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliqasemzadeh"><b>Ali Qasemzadeh</b></a><br><sub>&#64;aliqasemzadeh · 134 followers</sub></td>
-<td align="right"><b>4,386</b></td>
-<td align="right">4,324</td>
-<td align="right">8</td>
+<td align="right"><b>4,365</b></td>
+<td align="right">4,305</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">29</td>
 </tr>
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/poria-dev"><img src="https://avatars.githubusercontent.com/u/258011306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poria-dev"><b>Pooria Rezaee</b></a><br><sub>&#64;poria-dev · 109 followers</sub></td>
+<td><a href="https://github.com/poria-dev"><img src="https://avatars.githubusercontent.com/u/258011306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poria-dev"><b>Pooria Rezaee</b></a><br><sub>&#64;poria-dev · 110 followers</sub></td>
 <td align="right"><b>848</b></td>
 <td align="right">785</td>
 <td align="right">15</td>

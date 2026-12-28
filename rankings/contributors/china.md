@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/majiayu000"><img src="https://avatars.githubusercontent.com/u/19658300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majiayu000"><b>lif</b></a><br><sub>&#64;majiayu000 · 567 followers</sub></td>
+<td><a href="https://github.com/majiayu000"><img src="https://avatars.githubusercontent.com/u/19658300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majiayu000"><b>lif</b></a><br><sub>&#64;majiayu000 · 568 followers</sub></td>
 <td align="right"><b>33,641</b></td>
 <td align="right">20,874</td>
 <td align="right">8,007</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone · 12,602 followers</sub></td>
+<td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone · 12,609 followers</sub></td>
 <td align="right"><b>17,135</b></td>
 <td align="right">13,193</td>
 <td align="right">280</td>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/FradSer"><img src="https://avatars.githubusercontent.com/u/1439628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FradSer"><b>Frad LEE</b></a><br><sub>&#64;FradSer · 282 followers</sub></td>
+<td><a href="https://github.com/FradSer"><img src="https://avatars.githubusercontent.com/u/1439628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FradSer"><b>Frad LEE</b></a><br><sub>&#64;FradSer · 283 followers</sub></td>
 <td align="right"><b>7,253</b></td>
 <td align="right">6,725</td>
 <td align="right">401</td>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/SukkaW"><img src="https://avatars.githubusercontent.com/u/40715044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SukkaW"><b>Sukka</b></a><br><sub>&#64;SukkaW · 4,355 followers</sub></td>
+<td><a href="https://github.com/SukkaW"><img src="https://avatars.githubusercontent.com/u/40715044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SukkaW"><b>Sukka</b></a><br><sub>&#64;SukkaW · 4,356 followers</sub></td>
 <td align="right"><b>3,908</b></td>
 <td align="right">3,507</td>
 <td align="right">139</td>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/smallnest"><img src="https://avatars.githubusercontent.com/u/865763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smallnest"><b>smallnest</b></a><br><sub>&#64;smallnest · 5,142 followers</sub></td>
+<td><a href="https://github.com/smallnest"><img src="https://avatars.githubusercontent.com/u/865763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smallnest"><b>smallnest</b></a><br><sub>&#64;smallnest · 5,143 followers</sub></td>
 <td align="right"><b>3,765</b></td>
 <td align="right">2,286</td>
 <td align="right">595</td>

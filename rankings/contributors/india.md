@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/HashNuke"><img src="https://avatars.githubusercontent.com/u/84005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HashNuke"><b>Akash Manohar</b></a><br><sub>&#64;HashNuke · 597 followers</sub></td>
+<td><a href="https://github.com/HashNuke"><img src="https://avatars.githubusercontent.com/u/84005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HashNuke"><b>Akash Manohar</b></a><br><sub>&#64;HashNuke · 599 followers</sub></td>
 <td align="right"><b>4,519</b></td>
 <td align="right">4,487</td>
 <td align="right">7</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/Siddhant-K-code"><img src="https://avatars.githubusercontent.com/u/55068936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siddhant-K-code"><b>Siddhant Khare</b></a><br><sub>&#64;Siddhant-K-code · 1,119 followers</sub></td>
+<td><a href="https://github.com/Siddhant-K-code"><img src="https://avatars.githubusercontent.com/u/55068936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siddhant-K-code"><b>Siddhant Khare</b></a><br><sub>&#64;Siddhant-K-code · 1,120 followers</sub></td>
 <td align="right"><b>3,769</b></td>
 <td align="right">1,715</td>
 <td align="right">1,200</td>

@@ -374,24 +374,24 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/Ali-Key"><img src="https://avatars.githubusercontent.com/u/96237528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-Key"><b>Ali Omar Abdi</b></a><br><sub>&#64;Ali-Key</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">102</td>
+<td><sub>Mogadishu-Somalia</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/baaslaawe"><img src="https://avatars.githubusercontent.com/u/13794466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baaslaawe"><b>Abdalla Hassan Awale</b></a><br><sub>&#64;baaslaawe</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">415</td>
 <td><sub>somalia</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/zayidmohamedy"><img src="https://avatars.githubusercontent.com/u/65617964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zayidmohamedy"><b>Mohamed Abdullahi Hassan</b></a><br><sub>&#64;zayidmohamedy</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">67</td>
 <td><sub>Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/Ali-Key"><img src="https://avatars.githubusercontent.com/u/96237528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-Key"><b>Ali Omar Abdi</b></a><br><sub>&#64;Ali-Key</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">102</td>
-<td><sub>Mogadishu-Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>

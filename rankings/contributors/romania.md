@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;557k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;559k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RO.json">JSON</a>
 
 </div>
 
@@ -107,21 +107,21 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/vtemian"><img src="https://avatars.githubusercontent.com/u/639771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtemian"><b>Vlad Temian</b></a><br><sub>&#64;vtemian · 193 followers</sub></td>
+<td align="right"><b>8,121</b></td>
+<td align="right">7,819</td>
+<td align="right">203</td>
+<td align="right">3</td>
+<td align="right">51</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/bogdaniel"><img src="https://avatars.githubusercontent.com/u/915848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bogdaniel"><b>Bogdan Olteanu</b></a><br><sub>&#64;bogdaniel · 13 followers</sub></td>
 <td align="right"><b>7,739</b></td>
 <td align="right">5,096</td>
 <td align="right">1,086</td>
 <td align="right">345</td>
 <td align="right">1,204</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/vtemian"><img src="https://avatars.githubusercontent.com/u/639771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtemian"><b>Vlad Temian</b></a><br><sub>&#64;vtemian · 193 followers</sub></td>
-<td align="right"><b>6,430</b></td>
-<td align="right">6,228</td>
-<td align="right">113</td>
-<td align="right">3</td>
-<td align="right">44</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -1877,7 +1877,7 @@
 | 7 | [Ionuț-Raul Bujor](https://github.com/b-ionut-r) <sub>&#64;b-ionut-r</sub> | **1,344** | #43 |
 | 8 | [Laurentiu Ciobanu](https://github.com/laurci) <sub>&#64;laurci</sub> | **1,325** | #15 |
 | 9 | [Tiberiu Tofan](https://github.com/tibtof) <sub>&#64;tibtof</sub> | **1,112** | #28 |
-| 10 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **1,086** | #10 |
+| 10 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **1,086** | #11 |
 
 </details>
 
@@ -1895,7 +1895,7 @@
 | 7 | [Vlad Frangu](https://github.com/vladfrangu) <sub>&#64;vladfrangu</sub> | **409** | #167 |
 | 8 | [Razvan Deaconescu](https://github.com/razvand) <sub>&#64;razvand</sub> | **404** | #172 |
 | 9 | [Vlad Stan](https://github.com/motorina0) <sub>&#64;motorina0</sub> | **349** | #50 |
-| 10 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **345** | #10 |
+| 10 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **345** | #11 |
 
 </details>
 
@@ -1906,7 +1906,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Cristian Uibar](https://github.com/cristianuibar) <sub>&#64;cristianuibar</sub> | **1,431** | #31 |
 | 🥈 | [Boga Sebastian Nicolae](https://github.com/sebiboga) <sub>&#64;sebiboga</sub> | **1,240** | #21 |
-| 🥉 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **1,204** | #10 |
+| 🥉 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **1,204** | #11 |
 | 4 | [Vlad Durdeu](https://github.com/DurdeuVlad) <sub>&#64;DurdeuVlad</sub> | **1,175** | #13 |
 | 5 | [Tiberiu Tofan](https://github.com/tibtof) <sub>&#64;tibtof</sub> | **1,159** | #28 |
 | 6 | [Vlad Iovanov](https://github.com/viovanov) <sub>&#64;viovanov</sub> | **674** | #114 |

@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/bolorundurowb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolorundurowb/dotenv.net"><b>bolorundurowb/dotenv.net</b></a><br><sub>🔐 A library to read .env files in a .NET Core environment</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">26</td>
 <td>C#</td>
 </tr>

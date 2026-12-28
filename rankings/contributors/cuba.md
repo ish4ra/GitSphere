@@ -144,9 +144,9 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/rodnye"><img src="https://avatars.githubusercontent.com/u/89946391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodnye"><b>Rodny Estrada León</b></a><br><sub>&#64;rodnye · 129 followers</sub></td>
-<td align="right"><b>1,710</b></td>
-<td align="right">1,568</td>
-<td align="right">67</td>
+<td align="right"><b>1,696</b></td>
+<td align="right">1,556</td>
+<td align="right">66</td>
 <td align="right">0</td>
 <td align="right">33</td>
 </tr>

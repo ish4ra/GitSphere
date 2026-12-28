@@ -549,16 +549,16 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/gusgard"><img src="https://avatars.githubusercontent.com/u/2577356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gusgard"><b>Gustavo Gard</b></a><br><sub>&#64;gusgard</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">83</td>
+<td><a href="https://github.com/leopiney"><img src="https://avatars.githubusercontent.com/u/15099524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leopiney"><b>Leonardo Piñeyro</b></a><br><sub>&#64;leopiney</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">37</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/leopiney"><img src="https://avatars.githubusercontent.com/u/15099524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leopiney"><b>Leonardo Piñeyro</b></a><br><sub>&#64;leopiney</sub></td>
+<td><a href="https://github.com/gusgard"><img src="https://avatars.githubusercontent.com/u/2577356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gusgard"><b>Gustavo Gard</b></a><br><sub>&#64;gusgard</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">37</td>
+<td align="right">83</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>

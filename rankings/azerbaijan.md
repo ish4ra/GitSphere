@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/abdullaabdullazade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullaabdullazade/mt7902_driver"><b>abdullaabdullazade/mt7902&#95;driver</b></a><br><sub>Linux driver for MediaTek MT7902 — WiFi + Bluetooth in one package.</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">4</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/doofzoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doofzoff/SIMURG"><b>doofzoff/SIMURG</b></a><br><sub>Zero-leak online detection of LLM decoding corruption and Free Web Search for your AI agents! Catch repetition loops, l…</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">15</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/abdullaabdullazade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullaabdullazade/mt7902_driver"><b>abdullaabdullazade/mt7902&#95;driver</b></a><br><sub>Linux driver for MediaTek MT7902 — WiFi + Bluetooth in one package.</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">4</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -741,7 +741,7 @@
 | C# | 7 | ██▍ | 807 | #21 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | Swift | 5 | █▊ | 431 | #37 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
 | Go | 4 | █▍ | 989 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
-| C | 4 | █▍ | 283 | #40 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
+| C | 4 | █▍ | 287 | #39 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | Astro | 3 | █ | 1.8k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
 | Kotlin | 3 | █ | 479 | #23 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Java | 3 | █ | 319 | #25 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |

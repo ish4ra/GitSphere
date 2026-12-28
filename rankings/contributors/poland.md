@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/dawidolko"><img src="https://avatars.githubusercontent.com/u/120188951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dawidolko"><b>Dawid Olko</b></a><br><sub>&#64;dawidolko · 3,872 followers</sub></td>
+<td><a href="https://github.com/dawidolko"><img src="https://avatars.githubusercontent.com/u/120188951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dawidolko"><b>Dawid Olko</b></a><br><sub>&#64;dawidolko · 3,871 followers</sub></td>
 <td align="right"><b>4,420</b></td>
 <td align="right">3,747</td>
 <td align="right">379</td>
@@ -494,21 +494,21 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/jcubic"><img src="https://avatars.githubusercontent.com/u/280241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcubic"><b>Jakub T. Jankiewicz</b></a><br><sub>&#64;jcubic · 625 followers</sub></td>
-<td align="right"><b>3,787</b></td>
-<td align="right">3,377</td>
-<td align="right">93</td>
-<td align="right">57</td>
-<td align="right">181</td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/lukaszsamson"><img src="https://avatars.githubusercontent.com/u/1078186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukaszsamson"><b>Łukasz Samson</b></a><br><sub>&#64;lukaszsamson · 116 followers</sub></td>
 <td align="right"><b>3,771</b></td>
 <td align="right">3,065</td>
 <td align="right">433</td>
 <td align="right">6</td>
 <td align="right">209</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/jcubic"><img src="https://avatars.githubusercontent.com/u/280241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcubic"><b>Jakub T. Jankiewicz</b></a><br><sub>&#64;jcubic · 625 followers</sub></td>
+<td align="right"><b>3,752</b></td>
+<td align="right">3,354</td>
+<td align="right">91</td>
+<td align="right">60</td>
+<td align="right">171</td>
 </tr>
 <tr>
 <td align="right">55</td>

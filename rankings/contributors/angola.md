@@ -296,6 +296,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noejunior299"><b>Noé Idagi</b></a><br><sub>&#64;noejunior299 · 104 followers</sub></td>
+<td align="right"><b>710</b></td>
+<td align="right">342</td>
+<td align="right">165</td>
+<td align="right">0</td>
+<td align="right">164</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/esdrasdasilva21"><img src="https://avatars.githubusercontent.com/u/199580123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esdrasdasilva21"><b>Esdras D&#39;Silva</b></a><br><sub>&#64;esdrasdasilva21 · 1 followers</sub></td>
 <td align="right"><b>702</b></td>
 <td align="right">665</td>
@@ -304,7 +313,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Wolf-Quiteque"><img src="https://avatars.githubusercontent.com/u/33323596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wolf-Quiteque"><b>Marcio Ragy Daveiga Quiteque</b></a><br><sub>&#64;Wolf-Quiteque · 4 followers</sub></td>
 <td align="right"><b>680</b></td>
 <td align="right">597</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/kamukotelo"><img src="https://avatars.githubusercontent.com/u/20567927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamukotelo"><b>Nsungu Kamukotelo</b></a><br><sub>&#64;kamukotelo · 2 followers</sub></td>
 <td align="right"><b>663</b></td>
 <td align="right">648</td>
@@ -322,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/fevunge"><img src="https://avatars.githubusercontent.com/u/191783694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fevunge"><b>Fernando Vunge</b></a><br><sub>&#64;fevunge · 20 followers</sub></td>
 <td align="right"><b>619</b></td>
 <td align="right">603</td>
@@ -331,7 +340,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/NadirFernanda"><img src="https://avatars.githubusercontent.com/u/124302865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NadirFernanda"><b>Fernanda</b></a><br><sub>&#64;NadirFernanda · 5 followers</sub></td>
 <td align="right"><b>616</b></td>
 <td align="right">609</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/SilveiraGomes"><img src="https://avatars.githubusercontent.com/u/133180220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SilveiraGomes"><b>Silveira Gomes</b></a><br><sub>&#64;SilveiraGomes · 0 followers</sub></td>
 <td align="right"><b>600</b></td>
 <td align="right">503</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/elisioLuamba"><img src="https://avatars.githubusercontent.com/u/213333672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elisioLuamba"><b>Mr.Robot</b></a><br><sub>&#64;elisioLuamba · 1 followers</sub></td>
 <td align="right"><b>599</b></td>
 <td align="right">568</td>
@@ -358,22 +367,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Alfredo-capitia"><img src="https://avatars.githubusercontent.com/u/165898019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfredo-capitia"><b>Alfredo-capitia</b></a><br><sub>&#64;Alfredo-capitia · 17 followers</sub></td>
 <td align="right"><b>587</b></td>
 <td align="right">384</td>
 <td align="right">152</td>
 <td align="right">5</td>
 <td align="right">24</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noejunior299"><b>Noé Idagi</b></a><br><sub>&#64;noejunior299 · 103 followers</sub></td>
-<td align="right"><b>583</b></td>
-<td align="right">259</td>
-<td align="right">107</td>
-<td align="right">89</td>
-<td align="right">100</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -1876,8 +1876,8 @@
 | 6 | [Domingos Nascimento](https://github.com/Adyllsxn) <sub>&#64;Adyllsxn</sub> | **230** | #49 |
 | 7 | [Eduardo Mena](https://github.com/edu-mena) <sub>&#64;edu-mena</sub> | **180** | #23 |
 | 8 | [João Tambue](https://github.com/joao-tambue) <sub>&#64;joao-tambue</sub> | **169** | #14 |
-| 9 | [Sebastião Dias Lutonda](https://github.com/lutonda) <sub>&#64;lutonda</sub> | **154** | #40 |
-| 10 | [Alfredo-capitia](https://github.com/Alfredo-capitia) <sub>&#64;Alfredo-capitia</sub> | **152** | #38 |
+| 9 | [Noé Idagi](https://github.com/noejunior299) <sub>&#64;noejunior299</sub> | **165** | #31 |
+| 10 | [Sebastião Dias Lutonda](https://github.com/lutonda) <sub>&#64;lutonda</sub> | **154** | #40 |
 
 </details>
 
@@ -1886,16 +1886,16 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Noé Idagi](https://github.com/noejunior299) <sub>&#64;noejunior299</sub> | **89** | #39 |
-| 🥈 | [Parcidio Andre](https://github.com/parcidio) <sub>&#64;parcidio</sub> | **50** | #252 |
-| 🥉 | [Hélder Maneco](https://github.com/Helder-Maneco) <sub>&#64;Helder-Maneco</sub> | **47** | #82 |
-| 4 | [Sebastião Dias Lutonda](https://github.com/lutonda) <sub>&#64;lutonda</sub> | **41** | #40 |
-| 5 | [Alexandre Landa](https://github.com/CreadorLanda) <sub>&#64;CreadorLanda</sub> | **32** | #8 |
-| 6 | [Bartolomeu Hangalo](https://github.com/jjhangalo) <sub>&#64;jjhangalo</sub> | **17** | #26 |
-| 7 | [Juciano Silva](https://github.com/JucianoSilva153) <sub>&#64;JucianoSilva153</sub> | **16** | #100 |
-| 8 | [Fridson Firmino](https://github.com/FridsonFirmino) <sub>&#64;FridsonFirmino</sub> | **14** | #68 |
-| 9 | [Nataniel Matondo](https://github.com/Helio-206) <sub>&#64;Helio-206</sub> | **11** | #22 |
-| 10 | [Manuel Pires Luis](https://github.com/ManuelPiresLuis01) <sub>&#64;ManuelPiresLuis01</sub> | **9** | #58 |
+| 🥇 | [Parcidio Andre](https://github.com/parcidio) <sub>&#64;parcidio</sub> | **50** | #252 |
+| 🥈 | [Hélder Maneco](https://github.com/Helder-Maneco) <sub>&#64;Helder-Maneco</sub> | **47** | #82 |
+| 🥉 | [Sebastião Dias Lutonda](https://github.com/lutonda) <sub>&#64;lutonda</sub> | **41** | #40 |
+| 4 | [Alexandre Landa](https://github.com/CreadorLanda) <sub>&#64;CreadorLanda</sub> | **32** | #8 |
+| 5 | [Bartolomeu Hangalo](https://github.com/jjhangalo) <sub>&#64;jjhangalo</sub> | **17** | #26 |
+| 6 | [Juciano Silva](https://github.com/JucianoSilva153) <sub>&#64;JucianoSilva153</sub> | **16** | #100 |
+| 7 | [Fridson Firmino](https://github.com/FridsonFirmino) <sub>&#64;FridsonFirmino</sub> | **14** | #68 |
+| 8 | [Nataniel Matondo](https://github.com/Helio-206) <sub>&#64;Helio-206</sub> | **11** | #22 |
+| 9 | [Manuel Pires Luis](https://github.com/ManuelPiresLuis01) <sub>&#64;ManuelPiresLuis01</sub> | **9** | #58 |
+| 10 | [AdilsonManuel1](https://github.com/AdilsonManuel1) <sub>&#64;AdilsonManuel1</sub> | **9** | #523 |
 
 </details>
 
@@ -1907,9 +1907,9 @@
 | 🥇 | [Sebastião Dias Lutonda](https://github.com/lutonda) <sub>&#64;lutonda</sub> | **357** | #40 |
 | 🥈 | [Alexandre Landa](https://github.com/CreadorLanda) <sub>&#64;CreadorLanda</sub> | **351** | #8 |
 | 🥉 | [Ndonda Daniel](https://github.com/NdondaDaniel2020) <sub>&#64;NdondaDaniel2020</sub> | **283** | #3 |
-| 4 | [Emanuel dos Santos](https://github.com/SW-Wanted) <sub>&#64;SW-Wanted</sub> | **158** | #11 |
-| 5 | [Geek Fabio](https://github.com/geekfabio) <sub>&#64;geekfabio</sub> | **103** | #56 |
-| 6 | [Noé Idagi](https://github.com/noejunior299) <sub>&#64;noejunior299</sub> | **100** | #39 |
+| 4 | [Noé Idagi](https://github.com/noejunior299) <sub>&#64;noejunior299</sub> | **164** | #31 |
+| 5 | [Emanuel dos Santos](https://github.com/SW-Wanted) <sub>&#64;SW-Wanted</sub> | **158** | #11 |
+| 6 | [Geek Fabio](https://github.com/geekfabio) <sub>&#64;geekfabio</sub> | **103** | #56 |
 | 7 | [Marcílio Fernando Domingos](https://github.com/Marcilio11-du) <sub>&#64;Marcilio11-du</sub> | **72** | #65 |
 | 8 | [Nataniel Matondo](https://github.com/Helio-206) <sub>&#64;Helio-206</sub> | **63** | #22 |
 | 9 | [Emanuel Malungo](https://github.com/emanuel-malungo) <sub>&#64;emanuel-malungo</sub> | **59** | #9 |

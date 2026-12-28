@@ -754,8 +754,8 @@
 | 120 | [Rivaldo Esteban](https://github.com/RivaldoEsteban) <sub>&#64;RivaldoEsteban</sub> | **115** | 87 | <sub>Perú</sub> |
 | 121 | [Moisés Cachay Tello](https://github.com/Xpktro) <sub>&#64;Xpktro</sub> | **115** | 70 | <sub>Lima - Perú</sub> |
 | 122 | [Erick Orlando ©](https://github.com/erickorlando) <sub>&#64;erickorlando</sub> | **114** | 78 | <sub>Peru</sub> |
-| 123 | [Codigo Cristo](https://github.com/CodigoCristo) <sub>&#64;CodigoCristo</sub> | **114** | 55 | <sub>Peru</sub> |
-| 124 | [Angel Chávez](https://github.com/angelchavez19) <sub>&#64;angelchavez19</sub> | **114** | 11 | <sub>Perú</sub> |
+| 123 | [Angel Chávez](https://github.com/angelchavez19) <sub>&#64;angelchavez19</sub> | **114** | 11 | <sub>Perú</sub> |
+| 124 | [Codigo Cristo](https://github.com/CodigoCristo) <sub>&#64;CodigoCristo</sub> | **113** | 55 | <sub>Peru</sub> |
 | 125 | [Danilo Britto](https://github.com/dbritto-dev) <sub>&#64;dbritto-dev</sub> | **111** | 177 | <sub>Lima, Perú</sub> |
 | 126 | [⏣ CIP N.° 310710](https://github.com/Omar-Tello) <sub>&#64;Omar-Tello</sub> | **111** | 74 | <sub>Perú</sub> |
 | 127 | [Gorky](https://github.com/GorkyFlorez) <sub>&#64;GorkyFlorez</sub> | **108** | 237 | <sub>Puerto Maldonado - Peru</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,278 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,280 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

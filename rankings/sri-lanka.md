@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-android"><b>sameerasw/airsync-android</b></a><br><sub>Android app for AirSync - Bring the forbidden mac continuity to Android</sub></td>
 <td align="right"><b>306</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/AathifMahir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AathifMahir/MauiIcons"><b>AathifMahir/MauiIcons</b></a><br><sub>MauiIcons is Icon Collection Library for .Net Maui</sub></td>
-<td align="right"><b>299</b></td>
+<td align="right"><b>300</b></td>
 <td align="right">22</td>
 <td>C#</td>
 </tr>

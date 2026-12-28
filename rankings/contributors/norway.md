@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Starefossen"><img src="https://avatars.githubusercontent.com/u/968267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Starefossen"><b>Hans Kristian Flaatten</b></a><br><sub>&#64;Starefossen · 399 followers</sub></td>
-<td align="right"><b>16,306</b></td>
-<td align="right">8,918</td>
-<td align="right">4,508</td>
-<td align="right">117</td>
-<td align="right">2,745</td>
+<td align="right"><b>16,381</b></td>
+<td align="right">8,942</td>
+<td align="right">4,538</td>
+<td align="right">114</td>
+<td align="right">2,769</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -1871,7 +1871,7 @@
 | 🥇 | [Eirik Stanghelle Morland](https://github.com/eiriksm) <sub>&#64;eiriksm</sub> | **8,463** | #22 |
 | 🥈 | [Harald Husum](https://github.com/harahu) <sub>&#64;harahu</sub> | **5,818** | #7 |
 | 🥉 | [Khaliq](https://github.com/khaliqgant) <sub>&#64;khaliqgant</sub> | **4,625** | #4 |
-| 4 | [Hans Kristian Flaatten](https://github.com/Starefossen) <sub>&#64;Starefossen</sub> | **4,508** | #6 |
+| 4 | [Hans Kristian Flaatten](https://github.com/Starefossen) <sub>&#64;Starefossen</sub> | **4,538** | #6 |
 | 5 | [LHagfoss](https://github.com/LHagfoss) <sub>&#64;LHagfoss</sub> | **4,274** | #15 |
 | 6 | [Geir O. Grønmo](https://github.com/grove) <sub>&#64;grove</sub> | **3,434** | #8 |
 | 7 | [Einar Ingebrigtsen](https://github.com/einari) <sub>&#64;einari</sub> | **3,250** | #2 |
@@ -1905,7 +1905,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Terje Christensen](https://github.com/terchris) <sub>&#64;terchris</sub> | **7,502** | #14 |
-| 🥈 | [Hans Kristian Flaatten](https://github.com/Starefossen) <sub>&#64;Starefossen</sub> | **2,745** | #6 |
+| 🥈 | [Hans Kristian Flaatten](https://github.com/Starefossen) <sub>&#64;Starefossen</sub> | **2,769** | #6 |
 | 🥉 | [André J](https://github.com/eonist) <sub>&#64;eonist</sub> | **2,633** | #11 |
 | 4 | [Einar Ingebrigtsen](https://github.com/einari) <sub>&#64;einari</sub> | **2,388** | #2 |
 | 5 | [LHagfoss](https://github.com/LHagfoss) <sub>&#64;LHagfoss</sub> | **1,299** | #15 |

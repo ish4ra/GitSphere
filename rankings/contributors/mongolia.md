@@ -827,18 +827,18 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/Syntax404-coder"><img src="https://avatars.githubusercontent.com/u/111761717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syntax404-coder"><b>Domenic Taganahan</b></a><br><sub>&#64;Syntax404-coder · 3 followers</sub></td>
-<td align="right"><b>272</b></td>
-<td align="right">258</td>
+<td><a href="https://github.com/qgmbek"><img src="https://avatars.githubusercontent.com/u/100270972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qgmbek"><b>Qogambek</b></a><br><sub>&#64;qgmbek · 1 followers</sub></td>
+<td align="right"><b>269</b></td>
+<td align="right">266</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/qgmbek"><img src="https://avatars.githubusercontent.com/u/100270972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qgmbek"><b>Qogambek</b></a><br><sub>&#64;qgmbek · 1 followers</sub></td>
+<td><a href="https://github.com/Syntax404-coder"><img src="https://avatars.githubusercontent.com/u/111761717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syntax404-coder"><b>Domenic Taganahan</b></a><br><sub>&#64;Syntax404-coder · 3 followers</sub></td>
 <td align="right"><b>269</b></td>
-<td align="right">266</td>
+<td align="right">257</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

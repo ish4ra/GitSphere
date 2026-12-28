@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/vtereshkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vtereshkov/xdpw"><b>vtereshkov/xdpw</b></a><br><sub>XD Pascal: A small embeddable self-hosting Pascal compiler for Windows. Supports Go-style methods and interfaces</sub></td>
 <td align="right"><b>297</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td>Pascal</td>
 </tr>
 <tr>

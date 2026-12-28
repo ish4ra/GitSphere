@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/CHEGEBB"><img src="https://avatars.githubusercontent.com/u/123733116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CHEGEBB"><b>&#64;BrianChege</b></a><br><sub>&#64;CHEGEBB · 1,045 followers</sub></td>
+<td><a href="https://github.com/CHEGEBB"><img src="https://avatars.githubusercontent.com/u/123733116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CHEGEBB"><b>&#64;BrianChege</b></a><br><sub>&#64;CHEGEBB · 1,044 followers</sub></td>
 <td align="right"><b>896</b></td>
 <td align="right">754</td>
 <td align="right">137</td>
@@ -941,8 +941,8 @@
 | 105 | [Stephen Ajulu](https://github.com/stephenajulu) <sub>&#64;stephenajulu</sub> | **738** | 705 | 2 | 0 | 2 |
 | 106 | [Manucho](https://github.com/kiidfreak) <sub>&#64;kiidfreak</sub> | **738** | 679 | 46 | 0 | 0 |
 | 107 | [&#95;bran](https://github.com/BransonGitomeh) <sub>&#64;BransonGitomeh</sub> | **737** | 735 | 0 | 0 | 0 |
-| 108 | [Irfan Ghat](https://github.com/irfanghat) <sub>&#64;irfanghat</sub> | **720** | 513 | 90 | 10 | 17 |
-| 109 | [Osborn Maja](https://github.com/Bornmajor) <sub>&#64;Bornmajor</sub> | **716** | 552 | 124 | 0 | 0 |
+| 108 | [Osborn Maja](https://github.com/Bornmajor) <sub>&#64;Bornmajor</sub> | **716** | 552 | 124 | 0 | 0 |
+| 109 | [Irfan Ghat](https://github.com/irfanghat) <sub>&#64;irfanghat</sub> | **710** | 506 | 90 | 9 | 16 |
 | 110 | [Joseph Gachuru](https://github.com/Jigishas) <sub>&#64;Jigishas</sub> | **702** | 668 | 3 | 0 | 0 |
 | 111 | [David Kamau](https://github.com/Pak-Man926) <sub>&#64;Pak-Man926</sub> | **699** | 642 | 26 | 4 | 1 |
 | 112 | [Emmanuel Mutisya](https://github.com/emmanuel-musau) <sub>&#64;emmanuel-musau</sub> | **697** | 314 | 150 | 28 | 193 |
@@ -1070,19 +1070,19 @@
 | 234 | [Belinda Ntinyari](https://github.com/Bel-94) <sub>&#64;Bel-94</sub> | **313** | 266 | 8 | 0 | 0 |
 | 235 | [George Ngigi](https://github.com/jetsup) <sub>&#64;jetsup</sub> | **313** | 265 | 20 | 0 | 0 |
 | 236 | [The Unplugged Alpha](https://github.com/samdev652) <sub>&#64;samdev652</sub> | **313** | 246 | 14 | 2 | 16 |
-| 237 | [Dennis Kimathi](https://github.com/DennohKim) <sub>&#64;DennohKim</sub> | **313** | 217 | 79 | 0 | 0 |
-| 238 | [Seb](https://github.com/astianmuchui) <sub>&#64;astianmuchui</sub> | **311** | 278 | 5 | 0 | 2 |
-| 239 | [EspiraMarvin](https://github.com/EspiraMarvin) <sub>&#64;EspiraMarvin</sub> | **311** | 232 | 68 | 0 | 0 |
-| 240 | [Felix &#95;Musyoka](https://github.com/felixmumo) <sub>&#64;felixmumo</sub> | **309** | 226 | 0 | 0 | 0 |
-| 241 | [Frankline Sable](https://github.com/Frankline-Sable) <sub>&#64;Frankline-Sable</sub> | **308** | 274 | 2 | 0 | 2 |
-| 242 | [Olive Bishop](https://github.com/olivebishop) <sub>&#64;olivebishop</sub> | **308** | 265 | 25 | 0 | 1 |
-| 243 | [Fredrick Kebaso](https://github.com/fredrickkebaso) <sub>&#64;fredrickkebaso</sub> | **305** | 303 | 0 | 0 | 0 |
-| 244 | [Linus Kipkemoi Langat](https://github.com/Developer-Linus) <sub>&#64;Developer-Linus</sub> | **304** | 193 | 65 | 1 | 29 |
-| 245 | [Jack Ndegwer](https://github.com/jackdevs-lab) <sub>&#64;jackdevs-lab</sub> | **303** | 217 | 1 | 0 | 0 |
-| 246 | [Malcolm Githuka](https://github.com/Malcolm-G) <sub>&#64;Malcolm-G</sub> | **302** | 294 | 0 | 0 | 0 |
-| 247 | [Dave](https://github.com/DevitoDbug) <sub>&#64;DevitoDbug</sub> | **302** | 284 | 1 | 0 | 2 |
-| 248 | [Peter Gatitu Mwangi](https://github.com/bellonbits) <sub>&#64;bellonbits</sub> | **302** | 251 | 0 | 0 | 0 |
-| 249 | [njange](https://github.com/njange) <sub>&#64;njange</sub> | **302** | 246 | 32 | 2 | 2 |
+| 237 | [Seb](https://github.com/astianmuchui) <sub>&#64;astianmuchui</sub> | **311** | 278 | 5 | 0 | 2 |
+| 238 | [EspiraMarvin](https://github.com/EspiraMarvin) <sub>&#64;EspiraMarvin</sub> | **311** | 232 | 68 | 0 | 0 |
+| 239 | [Felix &#95;Musyoka](https://github.com/felixmumo) <sub>&#64;felixmumo</sub> | **309** | 226 | 0 | 0 | 0 |
+| 240 | [Frankline Sable](https://github.com/Frankline-Sable) <sub>&#64;Frankline-Sable</sub> | **308** | 274 | 2 | 0 | 2 |
+| 241 | [Olive Bishop](https://github.com/olivebishop) <sub>&#64;olivebishop</sub> | **308** | 265 | 25 | 0 | 1 |
+| 242 | [Fredrick Kebaso](https://github.com/fredrickkebaso) <sub>&#64;fredrickkebaso</sub> | **305** | 303 | 0 | 0 | 0 |
+| 243 | [Linus Kipkemoi Langat](https://github.com/Developer-Linus) <sub>&#64;Developer-Linus</sub> | **304** | 193 | 65 | 1 | 29 |
+| 244 | [Jack Ndegwer](https://github.com/jackdevs-lab) <sub>&#64;jackdevs-lab</sub> | **303** | 217 | 1 | 0 | 0 |
+| 245 | [Malcolm Githuka](https://github.com/Malcolm-G) <sub>&#64;Malcolm-G</sub> | **302** | 294 | 0 | 0 | 0 |
+| 246 | [Dave](https://github.com/DevitoDbug) <sub>&#64;DevitoDbug</sub> | **302** | 284 | 1 | 0 | 2 |
+| 247 | [Peter Gatitu Mwangi](https://github.com/bellonbits) <sub>&#64;bellonbits</sub> | **302** | 251 | 0 | 0 | 0 |
+| 248 | [njange](https://github.com/njange) <sub>&#64;njange</sub> | **302** | 246 | 32 | 2 | 2 |
+| 249 | [Dennis Kimathi](https://github.com/DennohKim) <sub>&#64;DennohKim</sub> | **302** | 211 | 77 | 0 | 0 |
 | 250 | [Bezyl Mophat Otieno](https://github.com/Bezyl-Mophat-Otieno) <sub>&#64;Bezyl-Mophat-Otieno</sub> | **301** | 251 | 24 | 2 | 6 |
 
 </details>

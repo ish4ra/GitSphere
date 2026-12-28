@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/YasserShkeir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserShkeir/django-smart-ratelimit"><b>YasserShkeir/django-smart-ratelimit</b></a><br><sub>A flexible and efficient rate limiting library for Django applications</sub></td>
-<td align="right"><b>113</b></td>
+<td align="right"><b>114</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>

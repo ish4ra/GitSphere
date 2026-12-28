@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/drmakerr"><img src="https://avatars.githubusercontent.com/u/233486384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drmakerr"><b>Dr. Maker</b></a><br><sub>&#64;drmakerr</sub></td>
-<td align="right"><b>1,042</b></td>
+<td align="right"><b>1,046</b></td>
 <td align="right">6</td>
 <td><sub>Jeddah, Saudi Arabia</sub></td>
 </tr>
@@ -752,8 +752,8 @@
 | 118 | [Musaab Kubbi](https://github.com/MusaabK99) <sub>&#64;MusaabK99</sub> | **116** | 6 | <sub>Saudi Arabia</sub> |
 | 119 | [Barakat](https://github.com/Barakat) <sub>&#64;Barakat</sub> | **116** | 4 | <sub>Saudi Arabia</sub> |
 | 120 | [Ibraheam Alkhalifah](https://github.com/ibraheeamm) <sub>&#64;ibraheeamm</sub> | **114** | 59 | <sub>Saudi Arabia - Riyadh</sub> |
-| 121 | [Muhammad Attia](https://github.com/muhammadattia95) <sub>&#64;muhammadattia95</sub> | **113** | 64 | <sub>Riyadh-Ksa</sub> |
-| 122 | [Rayan Aldafas](https://github.com/iRayan7) <sub>&#64;iRayan7</sub> | **113** | 35 | <sub>Riyadh, Saudi Arabia</sub> |
+| 121 | [Rayan Aldafas](https://github.com/iRayan7) <sub>&#64;iRayan7</sub> | **114** | 35 | <sub>Riyadh, Saudi Arabia</sub> |
+| 122 | [Muhammad Attia](https://github.com/muhammadattia95) <sub>&#64;muhammadattia95</sub> | **113** | 64 | <sub>Riyadh-Ksa</sub> |
 | 123 | [Abdullah](https://github.com/vm32) <sub>&#64;vm32</sub> | **113** | 30 | <sub>Saudi Arabia</sub> |
 | 124 | [0xSaad](https://github.com/Saad711T) <sub>&#64;Saad711T</sub> | **112** | 82 | <sub>Taif , Saudi Arabia</sub> |
 | 125 | [Hawzen](https://github.com/Hawzen) <sub>&#64;Hawzen</sub> | **111** | 38 | <sub>Riyadh</sub> |

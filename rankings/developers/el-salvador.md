@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/fqnchina"><img src="https://avatars.githubusercontent.com/u/4562268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fqnchina"><b>Qingnan Fan</b></a><br><sub>&#64;fqnchina</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>239</b></td>
 <td align="right">22</td>
 <td><sub>California, US</sub></td>
 </tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,781 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,782 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 24 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

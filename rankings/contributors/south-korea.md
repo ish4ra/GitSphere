@@ -270,8 +270,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/JAICHANGPARK"><img src="https://avatars.githubusercontent.com/u/19484515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAICHANGPARK"><b>Dreamwalker</b></a><br><sub>&#64;JAICHANGPARK · 546 followers</sub></td>
-<td align="right"><b>10,086</b></td>
-<td align="right">9,975</td>
+<td align="right"><b>10,001</b></td>
+<td align="right">9,892</td>
 <td align="right">35</td>
 <td align="right">9</td>
 <td align="right">8</td>
@@ -1404,7 +1404,7 @@
 | 552 | [Hyeondong Lee](https://github.com/hyeondg) <sub>&#64;hyeondg</sub> | **256** | 224 | 8 | 1 | 0 |
 | 553 | [Christopher Nohall](https://github.com/cnohall) <sub>&#64;cnohall</sub> | **255** | 212 | 23 | 4 | 2 |
 | 554 | [Hyunmok Choi](https://github.com/hyunnnchoi) <sub>&#64;hyunnnchoi</sub> | **254** | 200 | 17 | 0 | 18 |
-| 555 | [Wondong Shin](https://github.com/wdshin) <sub>&#64;wdshin</sub> | **254** | 195 | 36 | 0 | 10 |
+| 555 | [Wondong Shin](https://github.com/wdshin) <sub>&#64;wdshin</sub> | **254** | 193 | 38 | 0 | 10 |
 | 556 | [Haseeb Raja](https://github.com/pytholic) <sub>&#64;pytholic</sub> | **250** | 227 | 7 | 0 | 0 |
 | 557 | [Evan LEE](https://github.com/jungwoo3490) <sub>&#64;jungwoo3490</sub> | **250** | 201 | 15 | 6 | 12 |
 | 558 | [Juyoung Suk](https://github.com/juyoungml) <sub>&#64;juyoungml</sub> | **249** | 226 | 8 | 0 | 1 |

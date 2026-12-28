@@ -1233,27 +1233,27 @@
 | 389 | [Maxamed jeeni](https://github.com/Maxamed-jeeni) <sub>&#64;Maxamed-jeeni</sub> | **28** | 26 | 0 | 0 | 0 |
 | 390 | [Abdiladhif Adam Jama](https://github.com/Dhiifbrown) <sub>&#64;Dhiifbrown</sub> | **28** | 25 | 0 | 0 | 0 |
 | 391 | [Ahmed Abdirahmaan](https://github.com/Ahmedeey40) <sub>&#64;Ahmedeey40</sub> | **28** | 24 | 0 | 0 | 0 |
-| 392 | [eng kawte](https://github.com/Abdullahi-abdiaziz) <sub>&#64;Abdullahi-abdiaziz</sub> | **28** | 22 | 0 | 0 | 0 |
-| 393 | [Yasir Hassan](https://github.com/Yaaya-byte) <sub>&#64;Yaaya-byte</sub> | **28** | 21 | 0 | 0 | 0 |
-| 394 | [Eng&#95;xade](https://github.com/Abdi-asiis-Abdullahi) <sub>&#64;Abdi-asiis-Abdullahi</sub> | **28** | 18 | 0 | 0 | 0 |
-| 395 | [Ahmed Raggeh](https://github.com/Raggeh) <sub>&#64;Raggeh</sub> | **27** | 25 | 0 | 0 | 0 |
-| 396 | [Nasteha Ibrahim Hussein](https://github.com/Nastehaibrahim) <sub>&#64;Nastehaibrahim</sub> | **27** | 22 | 0 | 0 | 0 |
-| 397 | [Abdirizak Abdullahi](https://github.com/Abdirsak) <sub>&#64;Abdirsak</sub> | **27** | 21 | 0 | 0 | 0 |
-| 398 | [Mohamed Apdifitah](https://github.com/Mohamed-apdi) <sub>&#64;Mohamed-apdi</sub> | **27** | 17 | 0 | 0 | 0 |
-| 399 | [Abdisalaam Salad Ali](https://github.com/Abdisalaam-12) <sub>&#64;Abdisalaam-12</sub> | **27** | 14 | 9 | 0 | 0 |
-| 400 | [Iman](https://github.com/iman0989) <sub>&#64;iman0989</sub> | **27** | 14 | 0 | 0 | 0 |
-| 401 | [Saleh&#95;Almaqtry](https://github.com/Almaqtry10) <sub>&#64;Almaqtry10</sub> | **26** | 23 | 0 | 0 | 0 |
-| 402 | [SayidCali-garas](https://github.com/amaanoA) <sub>&#64;amaanoA</sub> | **26** | 23 | 0 | 0 | 0 |
-| 403 | [Ahmed Khaliif Muumin](https://github.com/muuminbaargeele) <sub>&#64;muuminbaargeele</sub> | **26** | 20 | 3 | 0 | 0 |
-| 404 | [Eng. Yahye](https://github.com/YahyeMohamed31) <sub>&#64;YahyeMohamed31</sub> | **26** | 20 | 0 | 0 | 0 |
-| 405 | [Abdihakiim Abdikariim Ali](https://github.com/inshaar-Seylici) <sub>&#64;inshaar-Seylici</sub> | **26** | 17 | 0 | 0 | 0 |
-| 406 | [eng-ismacil](https://github.com/eng-ismacil23) <sub>&#64;eng-ismacil23</sub> | **26** | 11 | 10 | 0 | 0 |
-| 407 | [Mukhtaar Ismail](https://github.com/Mukhtar-is) <sub>&#64;Mukhtar-is</sub> | **25** | 24 | 0 | 0 | 0 |
-| 408 | [Ikraam Hassan Abdullahi](https://github.com/ikraamhazzan1-cyber) <sub>&#64;ikraamhazzan1-cyber</sub> | **25** | 21 | 0 | 0 | 0 |
-| 409 | [Abdull](https://github.com/abdullahinur1) <sub>&#64;abdullahinur1</sub> | **25** | 17 | 0 | 0 | 0 |
-| 410 | [engr rashka](https://github.com/engrashka88-source) <sub>&#64;engrashka88-source</sub> | **25** | 15 | 0 | 0 | 0 |
-| 411 | [salman](https://github.com/Ismalure12) <sub>&#64;Ismalure12</sub> | **24** | 21 | 0 | 0 | 0 |
-| 412 | [Dhaan Technology](https://github.com/Mohani121) <sub>&#64;Mohani121</sub> | **24** | 21 | 0 | 0 | 0 |
+| 392 | [Yasir Hassan](https://github.com/Yaaya-byte) <sub>&#64;Yaaya-byte</sub> | **28** | 21 | 0 | 0 | 0 |
+| 393 | [Eng&#95;xade](https://github.com/Abdi-asiis-Abdullahi) <sub>&#64;Abdi-asiis-Abdullahi</sub> | **28** | 18 | 0 | 0 | 0 |
+| 394 | [Ahmed Raggeh](https://github.com/Raggeh) <sub>&#64;Raggeh</sub> | **27** | 25 | 0 | 0 | 0 |
+| 395 | [Nasteha Ibrahim Hussein](https://github.com/Nastehaibrahim) <sub>&#64;Nastehaibrahim</sub> | **27** | 22 | 0 | 0 | 0 |
+| 396 | [Abdirizak Abdullahi](https://github.com/Abdirsak) <sub>&#64;Abdirsak</sub> | **27** | 21 | 0 | 0 | 0 |
+| 397 | [Mohamed Apdifitah](https://github.com/Mohamed-apdi) <sub>&#64;Mohamed-apdi</sub> | **27** | 17 | 0 | 0 | 0 |
+| 398 | [Abdisalaam Salad Ali](https://github.com/Abdisalaam-12) <sub>&#64;Abdisalaam-12</sub> | **27** | 14 | 9 | 0 | 0 |
+| 399 | [Iman](https://github.com/iman0989) <sub>&#64;iman0989</sub> | **27** | 14 | 0 | 0 | 0 |
+| 400 | [Saleh&#95;Almaqtry](https://github.com/Almaqtry10) <sub>&#64;Almaqtry10</sub> | **26** | 23 | 0 | 0 | 0 |
+| 401 | [SayidCali-garas](https://github.com/amaanoA) <sub>&#64;amaanoA</sub> | **26** | 23 | 0 | 0 | 0 |
+| 402 | [Ahmed Khaliif Muumin](https://github.com/muuminbaargeele) <sub>&#64;muuminbaargeele</sub> | **26** | 20 | 3 | 0 | 0 |
+| 403 | [Eng. Yahye](https://github.com/YahyeMohamed31) <sub>&#64;YahyeMohamed31</sub> | **26** | 20 | 0 | 0 | 0 |
+| 404 | [Abdihakiim Abdikariim Ali](https://github.com/inshaar-Seylici) <sub>&#64;inshaar-Seylici</sub> | **26** | 17 | 0 | 0 | 0 |
+| 405 | [eng-ismacil](https://github.com/eng-ismacil23) <sub>&#64;eng-ismacil23</sub> | **26** | 11 | 10 | 0 | 0 |
+| 406 | [Mukhtaar Ismail](https://github.com/Mukhtar-is) <sub>&#64;Mukhtar-is</sub> | **25** | 24 | 0 | 0 | 0 |
+| 407 | [Ikraam Hassan Abdullahi](https://github.com/ikraamhazzan1-cyber) <sub>&#64;ikraamhazzan1-cyber</sub> | **25** | 21 | 0 | 0 | 0 |
+| 408 | [Abdull](https://github.com/abdullahinur1) <sub>&#64;abdullahinur1</sub> | **25** | 17 | 0 | 0 | 0 |
+| 409 | [engr rashka](https://github.com/engrashka88-source) <sub>&#64;engrashka88-source</sub> | **25** | 15 | 0 | 0 | 0 |
+| 410 | [salman](https://github.com/Ismalure12) <sub>&#64;Ismalure12</sub> | **24** | 21 | 0 | 0 | 0 |
+| 411 | [Dhaan Technology](https://github.com/Mohani121) <sub>&#64;Mohani121</sub> | **24** | 21 | 0 | 0 | 0 |
+| 412 | [eng kawte](https://github.com/Abdullahi-abdiaziz) <sub>&#64;Abdullahi-abdiaziz</sub> | **24** | 19 | 0 | 0 | 0 |
 | 413 | [Dahir Hussein](https://github.com/Dahir16) <sub>&#64;Dahir16</sub> | **24** | 19 | 0 | 0 | 0 |
 | 414 | [Ibrahim M.Abshir](https://github.com/Longway-I) <sub>&#64;Longway-I</sub> | **24** | 18 | 0 | 0 | 0 |
 | 415 | [khaalid](https://github.com/khaalid-1) <sub>&#64;khaalid-1</sub> | **24** | 17 | 3 | 0 | 0 |

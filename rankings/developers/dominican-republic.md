@@ -269,23 +269,23 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/tommycontreras11"><img src="https://avatars.githubusercontent.com/u/50777319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommycontreras11"><b>Tommy Grullón Contreras</b></a><br><sub>&#64;tommycontreras11</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">89</td>
+<td><sub>Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/adonyssantos"><img src="https://avatars.githubusercontent.com/u/58638286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adonyssantos"><b>Adonys Santos</b></a><br><sub>&#64;adonyssantos</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">51</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/sperezm97"><img src="https://avatars.githubusercontent.com/u/26904782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sperezm97"><b>Sebastian Perez</b></a><br><sub>&#64;sperezm97</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">44</td>
-<td><sub>Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/tommycontreras11"><img src="https://avatars.githubusercontent.com/u/50777319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommycontreras11"><b>Tommy Grullón Contreras</b></a><br><sub>&#64;tommycontreras11</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">89</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,044 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 94 of 134 in round 1.
+- **Location discovery:** term 97 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

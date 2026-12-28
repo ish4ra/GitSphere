@@ -409,16 +409,16 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/DavidKarlas"><img src="https://avatars.githubusercontent.com/u/774791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidKarlas"><b>David Karlaš</b></a><br><sub>&#64;DavidKarlas</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">109</td>
+<td><a href="https://github.com/pavlin-policar"><img src="https://avatars.githubusercontent.com/u/5758119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavlin-policar"><b>Pavlin Poličar</b></a><br><sub>&#64;pavlin-policar</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">56</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/pavlin-policar"><img src="https://avatars.githubusercontent.com/u/5758119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavlin-policar"><b>Pavlin Poličar</b></a><br><sub>&#64;pavlin-policar</sub></td>
+<td><a href="https://github.com/DavidKarlas"><img src="https://avatars.githubusercontent.com/u/774791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidKarlas"><b>David Karlaš</b></a><br><sub>&#64;DavidKarlas</sub></td>
 <td align="right"><b>108</b></td>
-<td align="right">55</td>
+<td align="right">109</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>

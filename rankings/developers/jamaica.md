@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/tiannaparris"><img src="https://avatars.githubusercontent.com/u/104267981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiannaparris"><b>Tianna Parris</b></a><br><sub>&#64;tiannaparris</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>303</b></td>
 <td align="right">4</td>
 <td><sub>Jamaica</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>110</b></td>
 <td align="right">134</td>
 <td><sub>kingston, JM</sub></td>
 </tr>

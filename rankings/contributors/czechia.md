@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CZ.json">JSON</a>
 
 </div>
 
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/ducha-aiki"><img src="https://avatars.githubusercontent.com/u/4803565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ducha-aiki"><b>Dmytro Mishkin</b></a><br><sub>&#64;ducha-aiki · 915 followers</sub></td>
+<td><a href="https://github.com/ducha-aiki"><img src="https://avatars.githubusercontent.com/u/4803565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ducha-aiki"><b>Dmytro Mishkin</b></a><br><sub>&#64;ducha-aiki · 920 followers</sub></td>
 <td align="right"><b>4,971</b></td>
 <td align="right">1,777</td>
 <td align="right">721</td>
@@ -1100,20 +1100,20 @@
 | 256 | [Daniel Hlaváček](https://github.com/Hlavtox) <sub>&#64;Hlavtox</sub> | **953** | 306 | 145 | 459 | 39 |
 | 257 | [Jaromir Hamala](https://github.com/jerrinot) <sub>&#64;jerrinot</sub> | **952** | 547 | 218 | 86 | 72 |
 | 258 | [Rostislav Svoboda](https://github.com/rsvoboda) <sub>&#64;rsvoboda</sub> | **947** | 151 | 124 | 623 | 42 |
-| 259 | [Martin Pecka](https://github.com/peci1) <sub>&#64;peci1</sub> | **946** | 604 | 151 | 71 | 86 |
-| 260 | [Mariusz Kotas](https://github.com/Marfusios) <sub>&#64;Marfusios</sub> | **941** | 910 | 15 | 4 | 6 |
-| 261 | [Michal Jurosz](https://github.com/mj41) <sub>&#64;mj41</sub> | **939** | 918 | 6 | 0 | 1 |
-| 262 | [Ondřej Hruboš](https://github.com/hruboson) <sub>&#64;hruboson</sub> | **931** | 903 | 3 | 0 | 2 |
-| 263 | [Stefan Sitani](https://github.com/inoxx03) <sub>&#64;inoxx03</sub> | **931** | 838 | 79 | 5 | 5 |
-| 264 | [Vojtech Ruzicka](https://github.com/vojtechruz) <sub>&#64;vojtechruz</sub> | **930** | 840 | 72 | 7 | 0 |
-| 265 | [Jarda Snajdr](https://github.com/jsnajdr) <sub>&#64;jsnajdr</sub> | **930** | 547 | 174 | 199 | 8 |
-| 266 | [Max Sveshnikov](https://github.com/msveshnikov) <sub>&#64;msveshnikov</sub> | **924** | 899 | 6 | 0 | 0 |
-| 267 | [Jakub Bouček](https://github.com/jakubboucek) <sub>&#64;jakubboucek</sub> | **916** | 808 | 59 | 12 | 28 |
-| 268 | [Matej Kováč](https://github.com/K0V0) <sub>&#64;K0V0</sub> | **910** | 401 | 414 | 0 | 87 |
-| 269 | [Martin Stefanko](https://github.com/xstefank) <sub>&#64;xstefank</sub> | **908** | 373 | 153 | 348 | 14 |
-| 270 | [Petr Vaněk](https://github.com/arkamar) <sub>&#64;arkamar</sub> | **906** | 619 | 120 | 161 | 1 |
-| 271 | [Ladislav Prskavec](https://github.com/abtris) <sub>&#64;abtris</sub> | **903** | 527 | 264 | 98 | 5 |
-| 272 | [Miroslav Bauer](https://github.com/mirekys) <sub>&#64;mirekys</sub> | **902** | 250 | 207 | 418 | 23 |
+| 259 | [Mariusz Kotas](https://github.com/Marfusios) <sub>&#64;Marfusios</sub> | **941** | 910 | 15 | 4 | 6 |
+| 260 | [Michal Jurosz](https://github.com/mj41) <sub>&#64;mj41</sub> | **939** | 918 | 6 | 0 | 1 |
+| 261 | [Ondřej Hruboš](https://github.com/hruboson) <sub>&#64;hruboson</sub> | **931** | 903 | 3 | 0 | 2 |
+| 262 | [Stefan Sitani](https://github.com/inoxx03) <sub>&#64;inoxx03</sub> | **931** | 838 | 79 | 5 | 5 |
+| 263 | [Vojtech Ruzicka](https://github.com/vojtechruz) <sub>&#64;vojtechruz</sub> | **930** | 840 | 72 | 7 | 0 |
+| 264 | [Jarda Snajdr](https://github.com/jsnajdr) <sub>&#64;jsnajdr</sub> | **930** | 547 | 174 | 199 | 8 |
+| 265 | [Max Sveshnikov](https://github.com/msveshnikov) <sub>&#64;msveshnikov</sub> | **924** | 899 | 6 | 0 | 0 |
+| 266 | [Jakub Bouček](https://github.com/jakubboucek) <sub>&#64;jakubboucek</sub> | **916** | 808 | 59 | 12 | 28 |
+| 267 | [Matej Kováč](https://github.com/K0V0) <sub>&#64;K0V0</sub> | **910** | 401 | 414 | 0 | 87 |
+| 268 | [Martin Stefanko](https://github.com/xstefank) <sub>&#64;xstefank</sub> | **908** | 373 | 153 | 348 | 14 |
+| 269 | [Petr Vaněk](https://github.com/arkamar) <sub>&#64;arkamar</sub> | **906** | 619 | 120 | 161 | 1 |
+| 270 | [Ladislav Prskavec](https://github.com/abtris) <sub>&#64;abtris</sub> | **903** | 527 | 264 | 98 | 5 |
+| 271 | [Miroslav Bauer](https://github.com/mirekys) <sub>&#64;mirekys</sub> | **902** | 250 | 207 | 418 | 23 |
+| 272 | [Martin Pecka](https://github.com/peci1) <sub>&#64;peci1</sub> | **899** | 543 | 158 | 76 | 87 |
 | 273 | [M.](https://github.com/Martinfx) <sub>&#64;Martinfx</sub> | **898** | 762 | 100 | 0 | 18 |
 | 274 | [Adam Hlaváček](https://github.com/esoadamo) <sub>&#64;esoadamo</sub> | **891** | 857 | 16 | 9 | 0 |
 | 275 | [Andrew Klychkov](https://github.com/Andersson007) <sub>&#64;Andersson007</sub> | **889** | 368 | 232 | 237 | 41 |
@@ -1857,7 +1857,7 @@
 | 997 | [Lukas Foldyna](https://github.com/augard) <sub>&#64;augard</sub> | **54** | 39 | 10 | 0 | 0 |
 | 998 | [rk](https://github.com/rkraeher) <sub>&#64;rkraeher</sub> | **54** | 26 | 20 | 1 | 6 |
 | 999 | [Vít Ondruch](https://github.com/voxik) <sub>&#64;voxik</sub> | **54** | 13 | 11 | 2 | 25 |
-| 1000 | [Igor Raits](https://github.com/igor-raits) <sub>&#64;igor-raits</sub> | **54** | 9 | 16 | 6 | 16 |
+| 1000 | [Ondřej Plátek](https://github.com/oplatek) <sub>&#64;oplatek</sub> | **53** | 48 | 3 | 0 | 1 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,389 of 2,458 discovered developers (1,069 awaiting measurement).
+- **Measured:** 1,389 of 2,473 discovered developers (1,084 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 1 of 178 in round 1.

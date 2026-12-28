@@ -1044,7 +1044,7 @@
 | 208 | [Ivan Ocampos](https://github.com/IvanOcampos) <sub>&#64;IvanOcampos</sub> | **153** | 130 | 4 | 0 | 0 |
 | 209 | [Edmundo Francisco López Benitez](https://github.com/EdmundoLb) <sub>&#64;EdmundoLb</sub> | **151** | 140 | 1 | 0 | 0 |
 | 210 | [Christian Avalos](https://github.com/ChristianAvalos) <sub>&#64;ChristianAvalos</sub> | **150** | 147 | 0 | 0 | 0 |
-| 211 | [Gary Servin](https://github.com/garyservin) <sub>&#64;garyservin</sub> | **150** | 39 | 32 | 78 | 0 |
+| 211 | [Gary Servin](https://github.com/garyservin) <sub>&#64;garyservin</sub> | **149** | 39 | 31 | 78 | 0 |
 | 212 | [Alexis Fernández](https://github.com/Alexfernan98) <sub>&#64;Alexfernan98</sub> | **148** | 98 | 47 | 0 | 0 |
 | 213 | [Federico Alonso](https://github.com/FedericoAB) <sub>&#64;FedericoAB</sub> | **147** | 142 | 4 | 0 | 0 |
 | 214 | [Ana Rotela](https://github.com/anarotela18) <sub>&#64;anarotela18</sub> | **147** | 119 | 17 | 0 | 3 |

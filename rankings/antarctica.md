@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/infinity-core"><b>pancakeswap/infinity-core</b></a></td>
 <td align="right"><b>114</b></td>
-<td align="right">121</td>
+<td align="right">122</td>
 <td>Solidity</td>
 </tr>
 <tr>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/homebrew-tap"><b>ublue-os/homebrew-tap</b></a></td>
 <td align="right"><b>111</b></td>
-<td align="right">33</td>
+<td align="right">32</td>
 <td>Ruby</td>
 </tr>
 <tr>

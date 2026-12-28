@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/rokbenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokbenko/ai-playground"><b>rokbenko/ai-playground</b></a><br><sub>📽️ Code from tutorials presented on the &quot;Code AI with Rok&quot; YouTube channel</sub></td>
+<td align="right"><b>318</b></td>
+<td align="right">84</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/andrejbauer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrejbauer/homotopy-type-theory-course"><b>andrejbauer/homotopy-type-theory-course</b></a><br><sub>A course on homotopy theory and type theory, taught jointly with Jaka Smrekar</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">8</td>
 <td>TeX</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/rokbenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokbenko/ai-playground"><b>rokbenko/ai-playground</b></a><br><sub>📽️ Code from tutorials presented on the &quot;Code AI with Rok&quot; YouTube channel</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">84</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -752,7 +752,7 @@
 | Cuda | 1 | ▍ | 729 | #35 <a href="https://github.com/jzbontar/mc-cnn">jzbontar/mc-cnn</a> |
 | CoffeeScript | 1 | ▍ | 712 | #40 <a href="https://github.com/alekseykulikov/backbone-offline">alekseykulikov/backbone-offline</a> |
 | Pascal | 1 | ▍ | 516 | #53 <a href="https://github.com/gabr42/OmniThreadLibrary">gabr42/OmniThreadLibrary</a> |
-| TeX | 1 | ▍ | 318 | #75 <a href="https://github.com/andrejbauer/homotopy-type-theory-course">andrejbauer/homotopy-type-theory-course</a> |
+| TeX | 1 | ▍ | 318 | #76 <a href="https://github.com/andrejbauer/homotopy-type-theory-course">andrejbauer/homotopy-type-theory-course</a> |
 | Nix | 1 | ▍ | 295 | #81 <a href="https://github.com/xtruder/kubenix">xtruder/kubenix</a> |
 | Vim Script | 1 | ▍ | 238 | #100 <a href="https://github.com/cufarvid/lazy-idea">cufarvid/lazy-idea</a> |
 

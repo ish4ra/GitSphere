@@ -104,7 +104,7 @@ Every country of North America side by side. Select a count to open that ranking
 | 🇭🇹 <a href="../haiti.md">Haiti</a> | 🟡 <a href="../haiti.md">100</a> | 9.5k | 🟢 <a href="../developers/haiti.md">780</a> | 🟢 <a href="../contributors/haiti.md">326</a> |
 | 🇰🇳 <a href="../st-kitts-nevis.md">St. Kitts &amp; Nevis</a> | 🟢 <a href="../st-kitts-nevis.md">100</a> | 5.9k | 🟢 <a href="../developers/st-kitts-nevis.md">60</a> | 🟢 <a href="../contributors/st-kitts-nevis.md">21</a> |
 | 🇨🇺 <a href="../cuba.md">Cuba</a> | 🟡 <a href="../cuba.md">100</a> | 4.9k | 🟢 <a href="../developers/cuba.md">1,000</a> | 🟡 <a href="../contributors/cuba.md">1,000</a> |
-| 🇧🇧 <a href="../barbados.md">Barbados</a> | 🟡 <a href="../barbados.md">100</a> | 3.4k | 🟢 <a href="../developers/barbados.md">376</a> | 🟡 <a href="../contributors/barbados.md">139</a> |
+| 🇧🇧 <a href="../barbados.md">Barbados</a> | 🟡 <a href="../barbados.md">100</a> | 3.7k | 🟢 <a href="../developers/barbados.md">376</a> | 🟡 <a href="../contributors/barbados.md">139</a> |
 | 🇻🇬 <a href="../british-virgin-islands.md">British Virgin Islands</a> | 🟡 <a href="../british-virgin-islands.md">100</a> | 2.8k | 🟢 <a href="../developers/british-virgin-islands.md">87</a> | 🟡 <a href="../contributors/british-virgin-islands.md">18</a> |
 | 🇬🇵 <a href="../guadeloupe.md">Guadeloupe</a> | 🟡 <a href="../guadeloupe.md">100</a> | 2.4k | 🟢 <a href="../developers/guadeloupe.md">279</a> | 🟡 <a href="../contributors/guadeloupe.md">84</a> |
 | 🇨🇼 <a href="../curacao.md">Curaçao</a> | 🟡 <a href="../curacao.md">100</a> | 951 | 🟢 <a href="../developers/curacao.md">85</a> | 🟢 <a href="../contributors/curacao.md">38</a> |

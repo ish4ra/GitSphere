@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/Pronexsteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pronexsteam/deviload"><b>Pronexsteam/deviload</b></a><br><sub>Free desktop app for music and video. DevilMusic plays the YouTube Music catalog and your own files with synced lyrics,…</sub></td>
+<td align="right"><b>242</b></td>
+<td align="right">19</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/andreyvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreyvit/ScrollingMadness"><b>andreyvit/ScrollingMadness</b></a> <sub>archived</sub><br><sub>A catalog of UIScrollView samples (iPhone)</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">23</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/Pronexsteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pronexsteam/deviload"><b>Pronexsteam/deviload</b></a><br><sub>Free desktop app for music and video. DevilMusic plays the YouTube Music catalog and your own files with synced lyrics,…</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">19</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 211 stars; 150 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
-- **Location discovery:** term 59 of 166 in round 2.
+- **Location discovery:** term 62 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

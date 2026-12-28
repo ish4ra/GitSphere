@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/modouaicha023"><img src="https://avatars.githubusercontent.com/u/86145486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/modouaicha023"><b>Modou Aicha Diop</b></a><br><sub>&#64;modouaicha023</sub></td>
-<td align="right"><b>113</b></td>
+<td align="right"><b>114</b></td>
 <td align="right">16</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>

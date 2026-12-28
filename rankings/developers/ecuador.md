@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/LuisReinoso"><img src="https://avatars.githubusercontent.com/u/7484215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisReinoso"><b>Luis Reinoso</b></a><br><sub>&#64;LuisReinoso</sub></td>
 <td align="right"><b>99</b></td>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><sub>Quito, Ecuador</sub></td>
 </tr>
 <tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,319 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 0 of 117 in round 1.
+- **Location discovery:** term 3 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

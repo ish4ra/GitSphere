@@ -1548,14 +1548,14 @@
 | 696 | [Loay Hussein](https://github.com/loayhosen) <sub>&#64;loayhosen</sub> | **27** | 22 | 0 | 0 | 0 |
 | 697 | [Noorhaan Almohammed](https://github.com/noorhaan-almohammed) <sub>&#64;noorhaan-almohammed</sub> | **27** | 21 | 4 | 1 | 0 |
 | 698 | [Khalil ALJawabra](https://github.com/KHLYL01) <sub>&#64;KHLYL01</sub> | **27** | 21 | 0 | 0 | 0 |
-| 699 | [HazemMeqdad](https://github.com/HazemMeqdad) <sub>&#64;HazemMeqdad</sub> | **27** | 19 | 0 | 4 | 0 |
-| 700 | [Mazhar Jahjah](https://github.com/maz-is-blue) <sub>&#64;maz-is-blue</sub> | **27** | 18 | 0 | 0 | 0 |
-| 701 | [Tima Dawwa](https://github.com/Tima-Dawwa) <sub>&#64;Tima-Dawwa</sub> | **26** | 25 | 0 | 0 | 0 |
-| 702 | [SafaAhmedBakr](https://github.com/SafaBakr) <sub>&#64;SafaBakr</sub> | **26** | 25 | 0 | 0 | 0 |
-| 703 | [Ahmad Alnajjar](https://github.com/ADAR2002) <sub>&#64;ADAR2002</sub> | **26** | 25 | 0 | 0 | 0 |
-| 704 | [Haedra-Ayash](https://github.com/Hidra-Ayash) <sub>&#64;Hidra-Ayash</sub> | **26** | 25 | 0 | 0 | 0 |
-| 705 | [AmrBenshi](https://github.com/AmrBenshi) <sub>&#64;AmrBenshi</sub> | **26** | 23 | 0 | 0 | 0 |
-| 706 | [Mahmod Jnead](https://github.com/mahmodjnead) <sub>&#64;mahmodjnead</sub> | **26** | 22 | 0 | 0 | 0 |
+| 699 | [Mazhar Jahjah](https://github.com/maz-is-blue) <sub>&#64;maz-is-blue</sub> | **27** | 18 | 0 | 0 | 0 |
+| 700 | [Tima Dawwa](https://github.com/Tima-Dawwa) <sub>&#64;Tima-Dawwa</sub> | **26** | 25 | 0 | 0 | 0 |
+| 701 | [SafaAhmedBakr](https://github.com/SafaBakr) <sub>&#64;SafaBakr</sub> | **26** | 25 | 0 | 0 | 0 |
+| 702 | [Ahmad Alnajjar](https://github.com/ADAR2002) <sub>&#64;ADAR2002</sub> | **26** | 25 | 0 | 0 | 0 |
+| 703 | [Haedra-Ayash](https://github.com/Hidra-Ayash) <sub>&#64;Hidra-Ayash</sub> | **26** | 25 | 0 | 0 | 0 |
+| 704 | [AmrBenshi](https://github.com/AmrBenshi) <sub>&#64;AmrBenshi</sub> | **26** | 23 | 0 | 0 | 0 |
+| 705 | [Mahmod Jnead](https://github.com/mahmodjnead) <sub>&#64;mahmodjnead</sub> | **26** | 22 | 0 | 0 | 0 |
+| 706 | [HazemMeqdad](https://github.com/HazemMeqdad) <sub>&#64;HazemMeqdad</sub> | **26** | 19 | 0 | 3 | 0 |
 | 707 | [Majd Zain Al-Deen](https://github.com/majdzain) <sub>&#64;majdzain</sub> | **26** | 19 | 6 | 0 | 0 |
 | 708 | [Oubaida Awaw](https://github.com/OubaidaAwaw) <sub>&#64;OubaidaAwaw</sub> | **26** | 19 | 1 | 0 | 0 |
 | 709 | [mohammad aldaker](https://github.com/mohammadAldaker40) <sub>&#64;mohammadAldaker40</sub> | **26** | 16 | 3 | 0 | 0 |

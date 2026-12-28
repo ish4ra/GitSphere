@@ -451,16 +451,16 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/hbutau"><img src="https://avatars.githubusercontent.com/u/12784229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hbutau"><b>Humphrey Butau</b></a><br><sub>&#64;hbutau</sub></td>
+<td><a href="https://github.com/invincyx"><img src="https://avatars.githubusercontent.com/u/40611131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/invincyx"><b>Tatenda</b></a><br><sub>&#64;invincyx</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">105</td>
+<td align="right">17</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/invincyx"><img src="https://avatars.githubusercontent.com/u/40611131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/invincyx"><b>Tatenda</b></a><br><sub>&#64;invincyx</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">17</td>
+<td><a href="https://github.com/hbutau"><img src="https://avatars.githubusercontent.com/u/12784229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hbutau"><b>Humphrey Butau</b></a><br><sub>&#64;hbutau</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">105</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>

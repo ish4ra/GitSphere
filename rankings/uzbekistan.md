@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/python-darslar"><b>anvarnarz/python-darslar</b></a><br><sub>Dasturlash asoslari darslari</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">204</td>
 <td>Python</td>
 </tr>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/Erkinbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Erkinbek/bigtext"><b>Erkinbek/bigtext</b></a><br><sub>Free large file editor and log viewer for Windows, Linux and macOS. Opens, searches and edits 50 GB text, log, CSV and…</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">9</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/Muhammadali-Akbarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muhammadali-Akbarov/payme-pkg"><b>Muhammadali-Akbarov/payme-pkg</b></a><br><sub>🟢 Payme integratsiya (Paycom) — Merchant API va Subscribe API, Python va Django uchun &#124; Payme Merchant API integration</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">16</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/Erkinbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Erkinbek/bigtext"><b>Erkinbek/bigtext</b></a><br><sub>Free large file editor and log viewer for Windows, Linux and macOS. Opens, searches and edits 50 GB text, log, CSV and…</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">9</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">85</td>

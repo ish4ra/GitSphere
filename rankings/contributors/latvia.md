@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/mbrock"><img src="https://avatars.githubusercontent.com/u/8154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbrock"><b>Mikael Brockman</b></a><br><sub>&#64;mbrock · 202 followers</sub></td>
+<td><a href="https://github.com/mbrock"><img src="https://avatars.githubusercontent.com/u/8154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbrock"><b>Mikael Brockman</b></a><br><sub>&#64;mbrock · 204 followers</sub></td>
 <td align="right"><b>9,014</b></td>
 <td align="right">8,949</td>
 <td align="right">30</td>
@@ -899,15 +899,6 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/abdulhakim-altunkaya"><img src="https://avatars.githubusercontent.com/u/83095824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulhakim-altunkaya"><b>Abdulhakim</b></a><br><sub>&#64;abdulhakim-altunkaya · 131 followers</sub></td>
-<td align="right"><b>568</b></td>
-<td align="right">566</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/SamirSweden"><img src="https://avatars.githubusercontent.com/u/196527800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamirSweden"><b>Samir Azimov</b></a><br><sub>&#64;SamirSweden · 5 followers</sub></td>
 <td align="right"><b>564</b></td>
 <td align="right">541</td>
@@ -916,13 +907,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/JosefStack"><img src="https://avatars.githubusercontent.com/u/106512212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JosefStack"><b>Joseph Johnson</b></a><br><sub>&#64;JosefStack · 1 followers</sub></td>
 <td align="right"><b>556</b></td>
 <td align="right">438</td>
 <td align="right">103</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/idenisovs"><img src="https://avatars.githubusercontent.com/u/16684894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idenisovs"><b>Ilja Denisovs</b></a><br><sub>&#64;idenisovs · 14 followers</sub></td>
+<td align="right"><b>555</b></td>
+<td align="right">554</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 </tbody>
 </table>
@@ -934,8 +934,8 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Ilja Denisovs](https://github.com/idenisovs) <sub>&#64;idenisovs</sub> | **555** | 554 | 0 | 0 | 0 |
-| 102 | [Pēteris Caune](https://github.com/cuu508) <sub>&#64;cuu508</sub> | **545** | 511 | 15 | 2 | 10 |
+| 101 | [Pēteris Caune](https://github.com/cuu508) <sub>&#64;cuu508</sub> | **545** | 511 | 15 | 2 | 10 |
+| 102 | [Abdulhakim](https://github.com/abdulhakim-altunkaya) <sub>&#64;abdulhakim-altunkaya</sub> | **543** | 541 | 0 | 0 | 0 |
 | 103 | [Dmitrijs-Vasilevskis](https://github.com/Dmitrijs-Vasilevskis) <sub>&#64;Dmitrijs-Vasilevskis</sub> | **528** | 430 | 94 | 0 | 0 |
 | 104 | [Retro21](https://github.com/jekabso21) <sub>&#64;jekabso21</sub> | **527** | 509 | 3 | 0 | 0 |
 | 105 | [agris](https://github.com/agrism) <sub>&#64;agrism</sub> | **520** | 503 | 2 | 0 | 0 |

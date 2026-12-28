@@ -179,19 +179,19 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/arberzylyftari"><img src="https://avatars.githubusercontent.com/u/199138565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arberzylyftari"><b>Arber Zylyftari</b></a><br><sub>&#64;arberzylyftari · 0 followers</sub></td>
-<td align="right"><b>943</b></td>
-<td align="right">714</td>
-<td align="right">217</td>
+<td><a href="https://github.com/ezekaj"><img src="https://avatars.githubusercontent.com/u/109224674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezekaj"><b>Elvi Zekaj</b></a><br><sub>&#64;ezekaj · 32 followers</sub></td>
+<td align="right"><b>954</b></td>
+<td align="right">907</td>
+<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/ezekaj"><img src="https://avatars.githubusercontent.com/u/109224674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezekaj"><b>Elvi Zekaj</b></a><br><sub>&#64;ezekaj · 32 followers</sub></td>
-<td align="right"><b>940</b></td>
-<td align="right">895</td>
-<td align="right">17</td>
+<td><a href="https://github.com/arberzylyftari"><img src="https://avatars.githubusercontent.com/u/199138565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arberzylyftari"><b>Arber Zylyftari</b></a><br><sub>&#64;arberzylyftari · 0 followers</sub></td>
+<td align="right"><b>943</b></td>
+<td align="right">714</td>
+<td align="right">217</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1811,7 +1811,7 @@
 | 🥉 | [Kostandin Angjellari](https://github.com/kostandinang) <sub>&#64;kostandinang</sub> | **358** | #26 |
 | 4 | [Okan Erturan](https://github.com/okanerturan) <sub>&#64;okanerturan</sub> | **304** | #10 |
 | 5 | [Klesti Selimaj](https://github.com/selimaj-dev) <sub>&#64;selimaj-dev</sub> | **231** | #6 |
-| 6 | [Arber Zylyftari](https://github.com/arberzylyftari) <sub>&#64;arberzylyftari</sub> | **217** | #18 |
+| 6 | [Arber Zylyftari](https://github.com/arberzylyftari) <sub>&#64;arberzylyftari</sub> | **217** | #19 |
 | 7 | [Maruf Sharifi](https://github.com/marufsharifi) <sub>&#64;marufsharifi</sub> | **211** | #68 |
 | 8 | [Romarjo Balukja](https://github.com/rbalukja15) <sub>&#64;rbalukja15</sub> | **206** | #27 |
 | 9 | [Tarik Caykara](https://github.com/tarikcaykara) <sub>&#64;tarikcaykara</sub> | **182** | #43 |

@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/Grigore147"><img src="https://avatars.githubusercontent.com/u/574469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Grigore147"><b>Grigore Dutcovici</b></a><br><sub>&#64;Grigore147</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">71</td>
-<td><sub>Chisinau, Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/evisoft"><img src="https://avatars.githubusercontent.com/u/664064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evisoft"><b>Vitalie Esanu</b></a><br><sub>&#64;evisoft</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">135</td>
 <td><sub>Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/Grigore147"><img src="https://avatars.githubusercontent.com/u/574469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Grigore147"><b>Grigore Dutcovici</b></a><br><sub>&#64;Grigore147</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">71</td>
+<td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>

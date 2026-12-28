@@ -521,21 +521,21 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/rhamzeh"><img src="https://avatars.githubusercontent.com/u/536147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhamzeh"><b>Raghd Hamzeh</b></a><br><sub>&#64;rhamzeh · 102 followers</sub></td>
-<td align="right"><b>646</b></td>
-<td align="right">116</td>
-<td align="right">38</td>
-<td align="right">480</td>
-<td align="right">8</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/Mariam-Srour2003"><img src="https://avatars.githubusercontent.com/u/135387078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mariam-Srour2003"><b>Mariam Srour</b></a><br><sub>&#64;Mariam-Srour2003 · 6 followers</sub></td>
 <td align="right"><b>642</b></td>
 <td align="right">456</td>
 <td align="right">145</td>
 <td align="right">0</td>
 <td align="right">35</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/rhamzeh"><img src="https://avatars.githubusercontent.com/u/536147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhamzeh"><b>Raghd Hamzeh</b></a><br><sub>&#64;rhamzeh · 102 followers</sub></td>
+<td align="right"><b>639</b></td>
+<td align="right">113</td>
+<td align="right">38</td>
+<td align="right">476</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/YasserShkeir"><img src="https://avatars.githubusercontent.com/u/59066988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YasserShkeir"><b>Yasser Shkeir</b></a><br><sub>&#64;YasserShkeir · 24 followers</sub></td>
+<td><a href="https://github.com/YasserShkeir"><img src="https://avatars.githubusercontent.com/u/59066988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YasserShkeir"><b>Yasser Shkeir</b></a><br><sub>&#64;YasserShkeir · 25 followers</sub></td>
 <td align="right"><b>622</b></td>
 <td align="right">415</td>
 <td align="right">160</td>
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Shahed Nasser](https://github.com/shahednasser) <sub>&#64;shahednasser</sub> | **952** | #7 |
-| 🥈 | [Raghd Hamzeh](https://github.com/rhamzeh) <sub>&#64;rhamzeh</sub> | **480** | #56 |
+| 🥈 | [Raghd Hamzeh](https://github.com/rhamzeh) <sub>&#64;rhamzeh</sub> | **476** | #57 |
 | 🥉 | [Bassel Kanso](https://github.com/Bassel17) <sub>&#64;Bassel17</sub> | **143** | #131 |
 | 4 | [Mahmoud Chaer](https://github.com/mahmoudchaer) <sub>&#64;mahmoudchaer</sub> | **102** | #87 |
 | 5 | [Marc Hamamji](https://github.com/MarcHamamji) <sub>&#64;MarcHamamji</sub> | **98** | #42 |

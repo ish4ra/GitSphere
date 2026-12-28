@@ -5,7 +5,7 @@
 "country": {"code":"BB","name":"Barbados","slug":"barbados"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":376,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":5,"terms":20,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":376,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":8,"terms":20,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjMwMjQ3Nzcw","login":"daley-mottley","name":"Daley Mottley","url":"https://github.com/daley-mottley","avatarUrl":"https://avatars.githubusercontent.com/u/30247770?s=80&v=4","followers":541,"publicRepos":475,"location":"Barbados","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":2,"id":"MDQ6VXNlcjEyMTg1NDY1","login":"kaku2015","name":"FishingNet","url":"https://github.com/kaku2015","avatarUrl":"https://avatars.githubusercontent.com/u/12185465?s=80&v=4","followers":428,"publicRepos":34,"location":"Barbados","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -14,7 +14,7 @@
   {"rank":5,"id":"MDQ6VXNlcjUyNjE3NTk=","login":"Zangetsu38","name":"Zangetsu","url":"https://github.com/Zangetsu38","avatarUrl":"https://avatars.githubusercontent.com/u/5261759?s=80&v=4","followers":227,"publicRepos":8,"location":"French","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-27"},
   {"rank":6,"id":"U_kgDOCfkdyw","login":"AnalystLiv","name":"Liv 📊","url":"https://github.com/AnalystLiv","avatarUrl":"https://avatars.githubusercontent.com/u/167321035?s=80&v=4","followers":157,"publicRepos":1,"location":"Barbados 🇧🇧","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":7,"id":"U_kgDOCP8tlA","login":"yourbloodyvalentine","name":"𝗮𝗿𝗰𝗵𝗶𝗲","url":"https://github.com/yourbloodyvalentine","avatarUrl":"https://avatars.githubusercontent.com/u/150941076?s=80&v=4","followers":139,"publicRepos":1,"location":"graveyard","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
-  {"rank":8,"id":"MDQ6VXNlcjEyNDA1NA==","login":"Lacro59","name":null,"url":"https://github.com/Lacro59","avatarUrl":"https://avatars.githubusercontent.com/u/124054?s=80&v=4","followers":85,"publicRepos":32,"location":"French","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
+  {"rank":8,"id":"MDQ6VXNlcjEyNDA1NA==","login":"Lacro59","name":null,"url":"https://github.com/Lacro59","avatarUrl":"https://avatars.githubusercontent.com/u/124054?s=80&v=4","followers":85,"publicRepos":32,"location":"French","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
   {"rank":9,"id":"MDQ6VXNlcjE2NTEzMDM=","login":"hammertoe","name":"Matt Hamilton","url":"https://github.com/hammertoe","avatarUrl":"https://avatars.githubusercontent.com/u/1651303?s=80&v=4","followers":84,"publicRepos":83,"location":"Barbados","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":10,"id":"MDQ6VXNlcjQ1NTAyOA==","login":"adevbuildingstuff","name":"Owan Hunte","url":"https://github.com/adevbuildingstuff","avatarUrl":"https://avatars.githubusercontent.com/u/455028?s=80&v=4","followers":48,"publicRepos":8,"location":"Barbados","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":11,"id":"MDQ6VXNlcjk5NTQ4NA==","login":"shadeglare","name":"Max Koverdyaev","url":"https://github.com/shadeglare","avatarUrl":"https://avatars.githubusercontent.com/u/995484?s=80&v=4","followers":42,"publicRepos":15,"location":"Los Barbados","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
@@ -384,8 +384,8 @@
   {"rank":375,"id":"MDQ6VXNlcjE1NTIyNTI0","login":"WiConnect","name":"Byron Gibson","url":"https://github.com/WiConnect","avatarUrl":"https://avatars.githubusercontent.com/u/15522524?s=80&v=4","followers":0,"publicRepos":0,"location":"Barbados","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":376,"id":"MDQ6VXNlcjI2OTE5NTU0","login":"worthingcourt","name":"Michael Smith","url":"https://github.com/worthingcourt","avatarUrl":"https://avatars.githubusercontent.com/u/26919554?s=80&v=4","followers":0,"publicRepos":0,"location":"Barbados, West Indies","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "f17e44c00ce305e1",
-"updatedAt": "2026-12-28T01:16:00.796Z",
+"contentHash": "02c5acdba2c7c32a",
+"updatedAt": "2026-12-28T03:27:49.862Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-28T01:16:00.796Z"
+"generatedAt": "2026-12-28T03:27:49.862Z"
 }

@@ -179,6 +179,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/sja-thedude"><img src="https://avatars.githubusercontent.com/u/70269507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sja-thedude"><b>Syeda Juveria Afreen</b></a><br><sub>&#64;sja-thedude · 183 followers</sub></td>
+<td align="right"><b>1,978</b></td>
+<td align="right">530</td>
+<td align="right">19</td>
+<td align="right">1</td>
+<td align="right">1,410</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/Rami-0"><img src="https://avatars.githubusercontent.com/u/103904890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rami-0"><b>Rami shalabi</b></a><br><sub>&#64;Rami-0 · 5 followers</sub></td>
 <td align="right"><b>1,963</b></td>
 <td align="right">1,867</td>
@@ -187,22 +196,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/smashah"><img src="https://avatars.githubusercontent.com/u/5903821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smashah"><b>smashah</b></a><br><sub>&#64;smashah · 241 followers</sub></td>
 <td align="right"><b>1,918</b></td>
 <td align="right">1,447</td>
 <td align="right">174</td>
 <td align="right">3</td>
 <td align="right">274</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/sja-thedude"><img src="https://avatars.githubusercontent.com/u/70269507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sja-thedude"><b>Syeda Juveria Afreen</b></a><br><sub>&#64;sja-thedude · 183 followers</sub></td>
-<td align="right"><b>1,913</b></td>
-<td align="right">484</td>
-<td align="right">2</td>
-<td align="right">1</td>
-<td align="right">1,410</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -1008,12 +1008,12 @@
 | 172 | [Mohammed Hamid](https://github.com/mhamidawad) <sub>&#64;mhamidawad</sub> | **274** | 186 | 52 | 5 | 11 |
 | 173 | [🇲🇴🇭🇦🇲🇲🇪🇩 🇧🇮🇳 🇯🇺🇧🇦🇾🇷](https://github.com/PaTarY0t) <sub>&#64;PaTarY0t</sub> | **272** | 234 | 0 | 0 | 16 |
 | 174 | [Joinal Ahmed](https://github.com/joinalahmed) <sub>&#64;joinalahmed</sub> | **271** | 225 | 21 | 0 | 8 |
-| 175 | [zeeshan](https://github.com/Zeeshan138063) <sub>&#64;Zeeshan138063</sub> | **270** | 147 | 66 | 0 | 0 |
-| 176 | [Bilal Ur Rahman](https://github.com/bilalurrahman) <sub>&#64;bilalurrahman</sub> | **267** | 153 | 96 | 0 | 8 |
-| 177 | [Imad Hussain Khan](https://github.com/buildwithimad) <sub>&#64;buildwithimad</sub> | **265** | 246 | 1 | 0 | 0 |
-| 178 | [Nour Aldeen Tofi (نور الدين طفي)](https://github.com/nouraldeentofi) <sub>&#64;nouraldeentofi</sub> | **265** | 234 | 0 | 0 | 0 |
-| 179 | [Abdulrazak Othman](https://github.com/oxzak) <sub>&#64;oxzak</sub> | **264** | 242 | 0 | 0 | 21 |
-| 180 | [Mohammed Al-Fuhidy](https://github.com/Mofuhidy) <sub>&#64;Mofuhidy</sub> | **262** | 209 | 42 | 0 | 0 |
+| 175 | [Bilal Ur Rahman](https://github.com/bilalurrahman) <sub>&#64;bilalurrahman</sub> | **267** | 153 | 96 | 0 | 8 |
+| 176 | [Imad Hussain Khan](https://github.com/buildwithimad) <sub>&#64;buildwithimad</sub> | **265** | 246 | 1 | 0 | 0 |
+| 177 | [Nour Aldeen Tofi (نور الدين طفي)](https://github.com/nouraldeentofi) <sub>&#64;nouraldeentofi</sub> | **265** | 234 | 0 | 0 | 0 |
+| 178 | [Abdulrazak Othman](https://github.com/oxzak) <sub>&#64;oxzak</sub> | **264** | 242 | 0 | 0 | 21 |
+| 179 | [Mohammed Al-Fuhidy](https://github.com/Mofuhidy) <sub>&#64;Mofuhidy</sub> | **262** | 209 | 42 | 0 | 0 |
+| 180 | [zeeshan](https://github.com/Zeeshan138063) <sub>&#64;Zeeshan138063</sub> | **262** | 140 | 64 | 0 | 0 |
 | 181 | [Mohammed Bageri](https://github.com/mohammed-bageri) <sub>&#64;mohammed-bageri</sub> | **261** | 181 | 73 | 0 | 2 |
 | 182 | [Muaath Alqarni](https://github.com/Muaath5) <sub>&#64;Muaath5</sub> | **257** | 242 | 0 | 2 | 3 |
 | 183 | [Basil Alrashedi](https://github.com/Zeen1th) <sub>&#64;Zeen1th</sub> | **257** | 235 | 7 | 0 | 0 |
@@ -1905,13 +1905,13 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mohannad Faihan Otaibi](https://github.com/mo9a7i) <sub>&#64;mo9a7i</sub> | **9,915** | #3 |
-| 🥈 | [Syeda Juveria Afreen](https://github.com/sja-thedude) <sub>&#64;sja-thedude</sub> | **1,410** | #20 |
+| 🥈 | [Syeda Juveria Afreen](https://github.com/sja-thedude) <sub>&#64;sja-thedude</sub> | **1,410** | #18 |
 | 🥉 | [Jack Wu](https://github.com/a-green-hand-jack) <sub>&#64;a-green-hand-jack</sub> | **649** | #9 |
 | 4 | [Fahad Yousuf](https://github.com/fahadysf) <sub>&#64;fahadysf</sub> | **410** | #15 |
 | 5 | [Sultan Alsaif](https://github.com/iiDon) <sub>&#64;iiDon</sub> | **326** | #26 |
 | 6 | [NekoDaemon](https://github.com/Tonny-Gu) <sub>&#64;Tonny-Gu</sub> | **296** | #24 |
 | 7 | [Yousef Ashraf Abbas Hegazy](https://github.com/Yousef-Hegazy) <sub>&#64;Yousef-Hegazy</sub> | **289** | #60 |
-| 8 | [smashah](https://github.com/smashah) <sub>&#64;smashah</sub> | **274** | #19 |
+| 8 | [smashah](https://github.com/smashah) <sub>&#64;smashah</sub> | **274** | #20 |
 | 9 | [Maaz Ahmed](https://github.com/zmomz) <sub>&#64;zmomz</sub> | **256** | #63 |
 | 10 | [Yabish Arfath](https://github.com/Yabish) <sub>&#64;Yabish</sub> | **255** | #157 |
 

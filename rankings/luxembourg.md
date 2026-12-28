@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/dns"><b>qdm12/dns</b></a><br><sub>Docker DNS server on steroids to access DNS-over-TLS from Cloudflare, Google, Quad9, Quadrant or CleanBrowsing</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td>Go</td>
 </tr>
 <tr>
