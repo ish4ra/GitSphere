@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Ismael034"><img src="https://avatars.githubusercontent.com/u/42477828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ismael034"><b>Ismael</b></a><br><sub>&#64;Ismael034</sub></td>
-<td align="right"><b>60</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">16</td>
 <td><sub>Granada</sub></td>
 </tr>

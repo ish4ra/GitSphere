@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/egzonpllana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egzonpllana/interactive-image-view-ios"><b>egzonpllana/interactive-image-view-ios</b></a><br><sub>Simple UIView to interact with an Image view like scroll, zoom, pinch and crop.</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>50</b></td>
 <td align="right">3</td>
 <td>Swift</td>
 </tr>
@@ -737,7 +737,7 @@
 | PHP | 9 | ███▊ | 1.0k | #3 <a href="https://github.com/kutia-software-company/larafirebase">kutia-software-company/larafirebase</a> |
 | JavaScript | 9 | ███▊ | 496 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
 | C# | 7 | ███ | 283 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
-| Swift | 6 | ██▌ | 195 | #33 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |
+| Swift | 6 | ██▌ | 196 | #33 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |
 | CSS | 6 | ██▌ | 150 | #27 <a href="https://github.com/gentritabazi/vuejs-soft-ui-starter">gentritabazi/vuejs-soft-ui-starter</a> |
 | Go | 5 | ██▏ | 984 | #2 <a href="https://github.com/kujtimiihoxha/kit">kujtimiihoxha/kit</a> |
 | Java | 5 | ██▏ | 229 | #14 <a href="https://github.com/majlindavdylaj/ChatAppTutorial">majlindavdylaj/ChatAppTutorial</a> |

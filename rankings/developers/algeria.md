@@ -785,9 +785,9 @@
 | 151 | [Nassima Chelik](https://github.com/Chelik-Nassima) <sub>&#64;Chelik-Nassima</sub> | **110** | 6 | <sub>Algeria, Tiaret</sub> |
 | 152 | [Oussama Messabih](https://github.com/th3happybit) <sub>&#64;th3happybit</sub> | **109** | 80 | <sub>Algeria</sub> |
 | 153 | [Ali BOUZENA](https://github.com/bouzenaali) <sub>&#64;bouzenaali</sub> | **109** | 60 | <sub>Bejaia, Algeria</sub> |
-| 154 | [Abdelouahab Djoudi](https://github.com/djoudi) <sub>&#64;djoudi</sub> | **106** | 1,080 | <sub>Alger Algeria</sub> |
-| 155 | [benassloun abdallah](https://github.com/BenAbdou1001) <sub>&#64;BenAbdou1001</sub> | **106** | 25 | <sub>Algeria,Alger</sub> |
-| 156 | [Zakaria](https://github.com/zaki031) <sub>&#64;zaki031</sub> | **106** | 21 | <sub>Oran, Algeria</sub> |
+| 154 | [Zakaria](https://github.com/zaki031) <sub>&#64;zaki031</sub> | **107** | 21 | <sub>Oran, Algeria</sub> |
+| 155 | [Abdelouahab Djoudi](https://github.com/djoudi) <sub>&#64;djoudi</sub> | **106** | 1,080 | <sub>Alger Algeria</sub> |
+| 156 | [benassloun abdallah](https://github.com/BenAbdou1001) <sub>&#64;BenAbdou1001</sub> | **106** | 25 | <sub>Algeria,Alger</sub> |
 | 157 | [Abdessamed Britah](https://github.com/abdessamed-britah) <sub>&#64;abdessamed-britah</sub> | **106** | 13 | <sub>Algeria</sub> |
 | 158 | [Younes1](https://github.com/Younes1u) <sub>&#64;Younes1u</sub> | **105** | 7 | <sub>Algérie</sub> |
 | 159 | [Ahmed Belmehnouf](https://github.com/Untitled-Master) <sub>&#64;Untitled-Master</sub> | **104** | 162 | <sub>Algeria</sub> |

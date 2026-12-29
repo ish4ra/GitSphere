@@ -451,122 +451,122 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/yuzhang-zhong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuzhang-zhong/roblox-style-video"><b>yuzhang-zhong/roblox-style-video</b></a><br><sub>Make Roblox-style videos from a script. Free local MP4 rendering, R6/R15 character direction, storyboards, optional AI…</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">14</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/nezha_api_tgbot"><b>spiritLHLS/nezha&#95;api&#95;tgbot</b></a><br><sub>对接nezha面板API的个人TGBOT(Personal TGBOT connected to nezha panel API)</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">9</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/ApkInstaller"><b>1595901624/ApkInstaller</b></a><br><sub>一款可以在Windows上双击安装APK的软件</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">6</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/HansiChan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HansiChan/SoccerPredictor"><b>HansiChan/SoccerPredictor</b></a><br><sub>A goals prediction model based on Big-data and machine learning.</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/igarashikenshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igarashikenshin/Hackintosh-Asus-Prime-Z390P_i9-9900K_RX6800XT"><b>igarashikenshin/Hackintosh-Asus-Prime-Z390P&#95;i9-9900K&#95;RX6800XT</b></a> <sub>archived</sub><br><sub>Hackintosh-Asus-Prime-Z390P&#95;i9-9900K&#95;RX6800XT</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">12</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/GangLiLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GangLiLab/genekitr"><b>GangLiLab/genekitr</b></a><br><sub>🧬 Gene analysis toolkit based on R</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">7</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/traffmonetizer-one-click-command-installation"><b>spiritLHLS/traffmonetizer-one-click-command-installation</b></a><br><sub>Run the traffmonetizer client as a container on the Linux platform (ways to earn extra)</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">28</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/IMRL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMRL/ActiveLoopClosure"><b>IMRL/ActiveLoopClosure</b></a><br><sub>This is the code repository for the IROS&#39;24 paper &quot;Active Loop Closure for OSM-guided Robotic Mapping in Large-Scale Ur…</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/yczhou001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yczhou001/MAM"><b>yczhou001/MAM</b></a><br><sub>MAM: ModularMulti-Agent Framework for Multi-Modal Medical Diagnosis via Role-Specialized Collaboration</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Ruiyang-061X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruiyang-061X/Awesome-MLLM-Uncertainty"><b>Ruiyang-061X/Awesome-MLLM-Uncertainty</b></a><br><sub>✨A curated list of papers on the uncertainty in multi-modal large language model (MLLM).</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/zhiyzuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiyzuo/python-tutorial"><b>zhiyzuo/python-tutorial</b></a><br><sub>Python tutorial series</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">57</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/yangfengzzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yangfengzzz/Arche-webgpu"><b>yangfengzzz/Arche-webgpu</b></a><br><sub>Entity-Component Based Graphics Engine rendered by WebGPU(Dawn)</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">10</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/js-meter"><b>wahengchang/js-meter</b></a><br><sub>it is an tool of measuring performance of time, CPU, RAM and heap of javascript code</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/speedtest.cn-CN-ID"><b>spiritLHLS/speedtest.cn-CN-ID</b></a><br><sub>speedtest.cn部分地区的测速节点ID(每天更新一次)</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/IMRL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMRL/BHViT"><b>IMRL/BHViT</b></a><br><sub>This code is an implementation of CVPR‘25 work &quot;BHViT: Binarized Hybrid Vision Transformer.&quot;</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Ruiyang-061X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruiyang-061X/VL-Uncertainty"><b>Ruiyang-061X/VL-Uncertainty</b></a><br><sub>🔎Official code for our paper: &quot;VL-Uncertainty: Detecting Hallucination in Large Vision-Language Model via Uncertainty…</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/NetherXiaoYu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NetherXiaoYu/CloudTowerIDC"><b>NetherXiaoYu/CloudTowerIDC</b></a><br><sub>A highly customisable, open-sourced billing and management software for hosting business written in PHP</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">19</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/yuzhang-zhong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuzhang-zhong/roblox-style-video"><b>yuzhang-zhong/roblox-style-video</b></a><br><sub>Make Roblox-style videos from a script. Free local MP4 rendering, R6/R15 character direction, storyboards, optional AI…</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">14</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -740,7 +740,7 @@
 | HTML | 3 | █ | 1.8k | #5 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
 | TypeScript | 3 | █ | 328 | #27 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
 | Jupyter Notebook | 3 | █ | 289 | #26 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
-| C# | 3 | █ | 163 | #63 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
+| C# | 3 | █ | 163 | #64 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | C | 2 | ▋ | 4.0k | #2 <a href="https://github.com/Lienol/openwrt">Lienol/openwrt</a> |
 | Rust | 2 | ▋ | 861 | #7 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
 | TeX | 1 | ▍ | 175 | #24 <a href="https://github.com/dainachiba/RiichiBooks">dainachiba/RiichiBooks</a> |
@@ -748,8 +748,8 @@
 | Go | 1 | ▍ | 79 | #53 <a href="https://github.com/chenjy16/go-grpc-kit">chenjy16/go-grpc-kit</a> |
 | Java | 1 | ▍ | 75 | #56 <a href="https://github.com/chenjy16/gts">chenjy16/gts</a> |
 | Kotlin | 1 | ▍ | 71 | #58 <a href="https://github.com/chunyangnet/ComicPlus_Pure">chunyangnet/ComicPlus&#95;Pure</a> |
-| R | 1 | ▍ | 63 | #66 <a href="https://github.com/GangLiLab/genekitr">GangLiLab/genekitr</a> |
-| PHP | 1 | ▍ | 55 | #77 <a href="https://github.com/NetherXiaoYu/CloudTowerIDC">NetherXiaoYu/CloudTowerIDC</a> |
+| R | 1 | ▍ | 63 | #67 <a href="https://github.com/GangLiLab/genekitr">GangLiLab/genekitr</a> |
+| PHP | 1 | ▍ | 55 | #78 <a href="https://github.com/NetherXiaoYu/CloudTowerIDC">NetherXiaoYu/CloudTowerIDC</a> |
 
 </details>
 

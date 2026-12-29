@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/davcode92"><img src="https://avatars.githubusercontent.com/u/146979485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davcode92"><b>Davy Methe Nzeng</b></a><br><sub>&#64;davcode92</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">23</td>
 <td><sub>Gabon</sub></td>
 </tr>

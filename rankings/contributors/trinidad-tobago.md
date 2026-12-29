@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>326</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>326</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;45k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
 
 </div>
 
@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/dmcken"><img src="https://avatars.githubusercontent.com/u/4503053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmcken"><b>David Mc Ken</b></a><br><sub>&#64;dmcken · 2 followers</sub></td>
+<td align="right"><b>452</b></td>
+<td align="right">435</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/rishi-latchmepersad"><img src="https://avatars.githubusercontent.com/u/27012723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rishi-latchmepersad"><b>Rishi Latchmepersad</b></a><br><sub>&#64;rishi-latchmepersad · 2 followers</sub></td>
 <td align="right"><b>450</b></td>
 <td align="right">405</td>
 <td align="right">21</td>
 <td align="right">0</td>
 <td align="right">21</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/dmcken"><img src="https://avatars.githubusercontent.com/u/4503053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmcken"><b>David Mc Ken</b></a><br><sub>&#64;dmcken · 2 followers</sub></td>
-<td align="right"><b>441</b></td>
-<td align="right">424</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -188,6 +188,15 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/JadeOfMaar"><img src="https://avatars.githubusercontent.com/u/13386567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JadeOfMaar"><b>JadeOfMaar</b></a><br><sub>&#64;JadeOfMaar · 21 followers</sub></td>
+<td align="right"><b>381</b></td>
+<td align="right">351</td>
+<td align="right">24</td>
+<td align="right">1</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/KamiKitsune420"><img src="https://avatars.githubusercontent.com/u/66650605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamiKitsune420"><b>Adel Spence</b></a><br><sub>&#64;KamiKitsune420 · 30 followers</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">353</td>
@@ -196,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/AnthonyASBaptiste"><img src="https://avatars.githubusercontent.com/u/10904930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnthonyASBaptiste"><b>Anthony A.S Baptiste</b></a><br><sub>&#64;AnthonyASBaptiste · 1 followers</sub></td>
 <td align="right"><b>362</b></td>
 <td align="right">267</td>
@@ -205,7 +214,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/zbcdo"><img src="https://avatars.githubusercontent.com/u/13736270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zbcdo"><b>René</b></a><br><sub>&#64;zbcdo · 1 followers</sub></td>
 <td align="right"><b>361</b></td>
 <td align="right">312</td>
@@ -214,7 +223,7 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Somi-Project"><img src="https://avatars.githubusercontent.com/u/203526856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Somi-Project"><b>Somi</b></a><br><sub>&#64;Somi-Project · 2 followers</sub></td>
 <td align="right"><b>353</b></td>
 <td align="right">263</td>
@@ -223,30 +232,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
-<td><a href="https://github.com/JadeOfMaar"><img src="https://avatars.githubusercontent.com/u/13386567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JadeOfMaar"><b>JadeOfMaar</b></a><br><sub>&#64;JadeOfMaar · 21 followers</sub></td>
-<td align="right"><b>343</b></td>
-<td align="right">317</td>
-<td align="right">21</td>
-<td align="right">1</td>
-<td align="right">2</td>
-</tr>
-<tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Brandonbr1"><img src="https://avatars.githubusercontent.com/u/74426342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brandonbr1"><b>Java sauce</b></a><br><sub>&#64;Brandonbr1 · 12 followers</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>332</b></td>
 <td align="right">299</td>
 <td align="right">8</td>
 <td align="right">0</td>
-<td align="right">10</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/msanatan"><img src="https://avatars.githubusercontent.com/u/2119378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msanatan"><b>Marcus Sanatan</b></a><br><sub>&#64;msanatan · 96 followers</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">265</td>
+<td align="right"><b>326</b></td>
+<td align="right">273</td>
 <td align="right">29</td>
-<td align="right">13</td>
+<td align="right">12</td>
 <td align="right">7</td>
 </tr>
 <tr>
@@ -288,8 +288,8 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/martial-plains"><img src="https://avatars.githubusercontent.com/u/41553768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martial-plains"><b>Allister Isaiah Harvey</b></a><br><sub>&#64;martial-plains · 5 followers</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">214</td>
+<td align="right"><b>265</b></td>
+<td align="right">217</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">10</td>
@@ -351,8 +351,8 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/J4m331"><img src="https://avatars.githubusercontent.com/u/80857027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/J4m331"><b>Jameel Ali</b></a><br><sub>&#64;J4m331 · 10 followers</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">175</td>
+<td align="right"><b>196</b></td>
+<td align="right">174</td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1183,8 +1183,8 @@
 | 🥉 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **627** | #5 |
 | 4 | [Andreas Røsdal](https://github.com/andreasrosdalw) <sub>&#64;andreasrosdalw</sub> | **150** | #27 |
 | 5 | [Moses](https://github.com/MosesXD) <sub>&#64;MosesXD</sub> | **111** | #18 |
-| 6 | [Somi](https://github.com/Somi-Project) <sub>&#64;Somi-Project</sub> | **90** | #22 |
-| 7 | [Anthony A.S Baptiste](https://github.com/AnthonyASBaptiste) <sub>&#64;AnthonyASBaptiste</sub> | **85** | #20 |
+| 6 | [Somi](https://github.com/Somi-Project) <sub>&#64;Somi-Project</sub> | **90** | #23 |
+| 7 | [Anthony A.S Baptiste](https://github.com/AnthonyASBaptiste) <sub>&#64;AnthonyASBaptiste</sub> | **85** | #21 |
 | 8 | [TrinTech](https://github.com/trintechdigitaldefense) <sub>&#64;trintechdigitaldefense</sub> | **71** | #3 |
 | 9 | [Michael Garcia](https://github.com/michael-garcia-95) <sub>&#64;michael-garcia-95</sub> | **40** | #55 |
 | 10 | [Sergio Mattei](https://github.com/matteing) <sub>&#64;matteing</sub> | **37** | #17 |
@@ -1202,7 +1202,7 @@
 | 4 | [Liann Maicoo](https://github.com/LiannMaicoo) <sub>&#64;LiannMaicoo</sub> | **33** | #47 |
 | 5 | [アレクシス ジョサイア](https://github.com/JOSIAHTHEPROGRAMMER) <sub>&#64;JOSIAHTHEPROGRAMMER</sub> | **20** | #8 |
 | 6 | [Toni de la Fuente](https://github.com/toniblyx) <sub>&#64;toniblyx</sub> | **20** | #88 |
-| 7 | [Marcus Sanatan](https://github.com/msanatan) <sub>&#64;msanatan</sub> | **13** | #25 |
+| 7 | [Marcus Sanatan](https://github.com/msanatan) <sub>&#64;msanatan</sub> | **12** | #25 |
 | 8 | [Nicholas Grimes](https://github.com/0xNick404) <sub>&#64;0xNick404</sub> | **7** | #51 |
 | 9 | [Arnold Chand](https://github.com/creativenull) <sub>&#64;creativenull</sub> | **5** | #11 |
 | 10 | [Marcus Rodriguez](https://github.com/mrodriguez20020-tech) <sub>&#64;mrodriguez20020-tech</sub> | **5** | #112 |
@@ -1220,7 +1220,7 @@
 | 4 | [Joseph Singh](https://github.com/joes9987) <sub>&#64;joes9987</sub> | **49** | #32 |
 | 5 | [Yuvraj Manoo](https://github.com/YuvrajM108) <sub>&#64;YuvrajM108</sub> | **45** | #83 |
 | 6 | [Satyaan Daniel Maharaj](https://github.com/SatyaanM) <sub>&#64;SatyaanM</sub> | **24** | #90 |
-| 7 | [Rishi Latchmepersad](https://github.com/rishi-latchmepersad) <sub>&#64;rishi-latchmepersad</sub> | **21** | #14 |
+| 7 | [Rishi Latchmepersad](https://github.com/rishi-latchmepersad) <sub>&#64;rishi-latchmepersad</sub> | **21** | #15 |
 | 8 | [Ishika&#95;Gopie](https://github.com/IshikaGopie) <sub>&#64;IshikaGopie</sub> | **18** | #38 |
 | 9 | [Nkosi Lawrence](https://github.com/VocAddict) <sub>&#64;VocAddict</sub> | **17** | #116 |
 | 10 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **15** | #5 |

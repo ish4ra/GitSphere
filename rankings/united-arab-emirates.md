@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;264k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;265k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AE.json">JSON</a>
 
 </div>
 
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/anefzaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anefzaoui/misterdownloadmanager"><b>anefzaoui/misterdownloadmanager</b></a><br><sub>misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Wind…</sub></td>
-<td align="right"><b>27,358</b></td>
-<td align="right">2,243</td>
+<td align="right"><b>27,950</b></td>
+<td align="right">2,265</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/knqyf263.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knqyf263/pet"><b>knqyf263/pet</b></a><br><sub>Simple command-line snippet manager</sub></td>
-<td align="right"><b>5,405</b></td>
+<td align="right"><b>5,407</b></td>
 <td align="right">258</td>
 <td>Go</td>
 </tr>
@@ -123,22 +123,22 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Gictorbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gictorbit/photoshopCClinux"><b>Gictorbit/photoshopCClinux</b></a><br><sub>Photoshop CC v19 installer for Gnu/Linux</sub></td>
-<td align="right"><b>4,525</b></td>
+<td align="right"><b>4,527</b></td>
 <td align="right">317</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/dnmp"><b>garylab/dnmp</b></a><br><sub>Docker LNMP (Nginx, PHP7/PHP5, MySQL, Redis)</sub></td>
-<td align="right"><b>4,077</b></td>
-<td align="right">1,398</td>
+<td align="right"><b>4,079</b></td>
+<td align="right">1,399</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/TarrySingh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials"><b>TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials</b></a><br><sub>Synapsa Commons: free, hands-on AI courses that run anywhere (Colab, Kaggle, Binder, Codespaces, Jupyter). EU AI Act co…</sub></td>
-<td align="right"><b>4,043</b></td>
-<td align="right">1,615</td>
+<td align="right"><b>4,044</b></td>
+<td align="right">1,614</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -151,8 +151,8 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/wa0x6e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wa0x6e/cal-heatmap"><b>wa0x6e/cal-heatmap</b></a><br><sub>Cal-Heatmap is a javascript charting library to create a time-series calendar heatmap</sub></td>
-<td align="right"><b>3,130</b></td>
-<td align="right">305</td>
+<td align="right"><b>3,131</b></td>
+<td align="right">306</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/saleem-hadad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saleem-hadad/larecipe"><b>saleem-hadad/larecipe</b></a><br><sub>✏️ LaRecipe lives inside your Laravel app. Your coding agents write the docs and update them with every change. People…</sub></td>
-<td align="right"><b>2,530</b></td>
+<td align="right"><b>2,531</b></td>
 <td align="right">267</td>
 <td>PHP</td>
 </tr>
@@ -284,22 +284,22 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/FarazzShaikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FarazzShaikh/THREE-CustomShaderMaterial"><b>FarazzShaikh/THREE-CustomShaderMaterial</b></a><br><sub>🧩 Extend Three.js standard materials with your own shaders!</sub></td>
-<td align="right"><b>1,389</b></td>
-<td align="right">81</td>
+<td align="right"><b>1,392</b></td>
+<td align="right">82</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/reiniscimurs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reiniscimurs/DRL-robot-navigation"><b>reiniscimurs/DRL-robot-navigation</b></a><br><sub>Deep Reinforcement Learning for mobile robot navigation in ROS Gazebo simulator. Using Twin Delayed Deep Deterministic…</sub></td>
-<td align="right"><b>1,383</b></td>
-<td align="right">195</td>
+<td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/MakeMoneyWithAI"><b>garylab/MakeMoneyWithAI</b></a><br><sub>A list of open-source AI projects you can use to generate income easily.</sub></td>
+<td align="right"><b>1,391</b></td>
+<td align="right">200</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/MakeMoneyWithAI"><b>garylab/MakeMoneyWithAI</b></a><br><sub>A list of open-source AI projects you can use to generate income easily.</sub></td>
-<td align="right"><b>1,382</b></td>
-<td align="right">198</td>
+<td><img src="https://github.com/reiniscimurs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reiniscimurs/DRL-robot-navigation"><b>reiniscimurs/DRL-robot-navigation</b></a><br><sub>Deep Reinforcement Learning for mobile robot navigation in ROS Gazebo simulator. Using Twin Delayed Deep Deterministic…</sub></td>
+<td align="right"><b>1,384</b></td>
+<td align="right">195</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/echo724.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/echo724/notion2md"><b>echo724/notion2md</b></a><br><sub>Notion Markdown Exporter with Python Cli</sub></td>
-<td align="right"><b>759</b></td>
+<td align="right"><b>760</b></td>
 <td align="right">61</td>
 <td>Python</td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/graninas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graninas/cpp_functional_programming"><b>graninas/cpp&#95;functional&#95;programming</b></a><br><sub>List of materials about functional programming in C++</sub></td>
-<td align="right"><b>714</b></td>
+<td align="right"><b>713</b></td>
 <td align="right">64</td>
 <td>—</td>
 </tr>
@@ -741,7 +741,7 @@
 | Swift | 6 | ██▎ | 13k | #13 <a href="https://github.com/Ahmed-Ali/JSONExport">Ahmed-Ali/JSONExport</a> |
 | Shell | 4 | █▌ | 10k | #15 <a href="https://github.com/Gictorbit/photoshopCClinux">Gictorbit/photoshopCClinux</a> |
 | C# | 3 | █▏ | 3.1k | #49 <a href="https://github.com/leap71/PicoGK">leap71/PicoGK</a> |
-| Rust | 2 | ▊ | 29k | #2 <a href="https://github.com/anefzaoui/misterdownloadmanager">anefzaoui/misterdownloadmanager</a> |
+| Rust | 2 | ▊ | 30k | #2 <a href="https://github.com/anefzaoui/misterdownloadmanager">anefzaoui/misterdownloadmanager</a> |
 | Objective-C | 2 | ▊ | 7.6k | #6 <a href="https://github.com/swisspol/GCDWebServer">swisspol/GCDWebServer</a> |
 | C++ | 2 | ▊ | 1.9k | #56 <a href="https://github.com/d35ha/CallObfuscator">d35ha/CallObfuscator</a> |
 | Java | 2 | ▊ | 1.7k | #66 <a href="https://github.com/hieuvp/react-native-fingerprint-scanner">hieuvp/react-native-fingerprint-scanner</a> |
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 684 stars; 150 attributed candidates are tracked.
-- 128 multi-repository owners are queued for expansion.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

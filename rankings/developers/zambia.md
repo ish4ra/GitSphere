@@ -164,16 +164,16 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/blessedjasonmwanza"><img src="https://avatars.githubusercontent.com/u/35315311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blessedjasonmwanza"><b>Blessed Jason Mwanza</b></a><br><sub>&#64;blessedjasonmwanza</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">81</td>
+<td><a href="https://github.com/Eathorne2"><img src="https://avatars.githubusercontent.com/u/78135976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eathorne2"><b>Eathorne</b></a><br><sub>&#64;Eathorne2</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">13</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/Eathorne2"><img src="https://avatars.githubusercontent.com/u/78135976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eathorne2"><b>Eathorne</b></a><br><sub>&#64;Eathorne2</sub></td>
+<td><a href="https://github.com/blessedjasonmwanza"><img src="https://avatars.githubusercontent.com/u/35315311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blessedjasonmwanza"><b>Blessed Jason Mwanza</b></a><br><sub>&#64;blessedjasonmwanza</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">13</td>
+<td align="right">81</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>

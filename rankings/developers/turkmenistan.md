@@ -822,9 +822,9 @@
 | 188 | [Allaberdi Yazkhanov](https://github.com/yazkhanov93) <sub>&#64;yazkhanov93</sub> | **7** | 15 | <sub>Mary, Turkmenistan</sub> |
 | 189 | [Muhammet Ashirov](https://github.com/maaadOne) <sub>&#64;maaadOne</sub> | **7** | 14 | <sub>Ashgabat</sub> |
 | 190 | [Rowshen](https://github.com/luxx77) <sub>&#64;luxx77</sub> | **7** | 13 | <sub>Ashgabat</sub> |
-| 191 | [Orazow Oraz](https://github.com/mrxacker) <sub>&#64;mrxacker</sub> | **7** | 13 | <sub>Turkmenistan, Ashgabat</sub> |
-| 192 | [Yusup Charyyev](https://github.com/yusupcharyyev) <sub>&#64;yusupcharyyev</sub> | **7** | 13 | <sub>Turkmenistan</sub> |
-| 193 | [Abdyleziz Sopyyev](https://github.com/mad808) <sub>&#64;mad808</sub> | **7** | 12 | <sub>Ashgabat, Turkmenistan</sub> |
+| 191 | [Abdyleziz Sopyyev](https://github.com/mad808) <sub>&#64;mad808</sub> | **7** | 13 | <sub>Ashgabat, Turkmenistan</sub> |
+| 192 | [Orazow Oraz](https://github.com/mrxacker) <sub>&#64;mrxacker</sub> | **7** | 13 | <sub>Turkmenistan, Ashgabat</sub> |
+| 193 | [Yusup Charyyev](https://github.com/yusupcharyyev) <sub>&#64;yusupcharyyev</sub> | **7** | 13 | <sub>Turkmenistan</sub> |
 | 194 | [Ayshirin](https://github.com/Ayshyrin) <sub>&#64;Ayshyrin</sub> | **7** | 9 | <sub>Turkmenistan</sub> |
 | 195 | [Muhammetmyrat Shamuradov](https://github.com/cl0777) <sub>&#64;cl0777</sub> | **7** | 9 | <sub>169, Andalyp street, Ashgabat c…</sub> |
 | 196 | [Mergen Taganow](https://github.com/MergenTaganow) <sub>&#64;MergenTaganow</sub> | **7** | 9 | <sub>Ashgabat/Turkmenistan</sub> |

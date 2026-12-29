@@ -5,7 +5,7 @@
 "country": {"code":"AX","name":"Åland Islands","slug":"aland-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":136,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":4,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":136,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":7,"terms":33,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjY4MDg0MjU=","login":"rahulwagh","name":"Rahul Wagh","url":"https://github.com/rahulwagh","avatarUrl":"https://avatars.githubusercontent.com/u/6808425?s=80&v=4","followers":634,"publicRepos":76,"location":"Mariehamn, Åland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjUxMjE4MTc=","login":"sagarishere","name":null,"url":"https://github.com/sagarishere","avatarUrl":"https://avatars.githubusercontent.com/u/5121817?s=80&v=4","followers":60,"publicRepos":93,"location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -41,7 +41,7 @@
   {"rank":32,"id":"MDQ6VXNlcjMzNzE4MjM=","login":"viktor-sarge","name":"Viktor Sarge","url":"https://github.com/viktor-sarge","avatarUrl":"https://avatars.githubusercontent.com/u/3371823?s=80&v=4","followers":6,"publicRepos":31,"location":"Mariehamn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
   {"rank":33,"id":"MDQ6VXNlcjY5NzE1MjA2","login":"DanielssonThomas","name":"Thomas Danielsson","url":"https://github.com/DanielssonThomas","avatarUrl":"https://avatars.githubusercontent.com/u/69715206?s=80&v=4","followers":6,"publicRepos":29,"location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":34,"id":"U_kgDOBzh8IQ","login":"demonboat","name":"Demonboat","url":"https://github.com/demonboat","avatarUrl":"https://avatars.githubusercontent.com/u/121142305?s=80&v=4","followers":6,"publicRepos":5,"location":"Mariehamn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
-  {"rank":35,"id":"MDQ6VXNlcjc5MzA2Mw==","login":"hkarlstrom","name":"Henrik Karlström","url":"https://github.com/hkarlstrom","avatarUrl":"https://avatars.githubusercontent.com/u/793063?s=80&v=4","followers":6,"publicRepos":4,"location":"Åland Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":35,"id":"MDQ6VXNlcjc5MzA2Mw==","login":"hkarlstrom","name":"Henrik Karlström","url":"https://github.com/hkarlstrom","avatarUrl":"https://avatars.githubusercontent.com/u/793063?s=80&v=4","followers":6,"publicRepos":4,"location":"Åland Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":36,"id":"MDQ6VXNlcjE4MzMxNjc3","login":"eMakerStudio","name":"Barbara Hohensee","url":"https://github.com/eMakerStudio","avatarUrl":"https://avatars.githubusercontent.com/u/18331677?s=80&v=4","followers":5,"publicRepos":61,"location":"Mariehamn, Åland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":37,"id":"U_kgDOB5I2ZQ","login":"xrisc","name":"Dick Carstens","url":"https://github.com/xrisc","avatarUrl":"https://avatars.githubusercontent.com/u/127022693?s=80&v=4","followers":5,"publicRepos":0,"location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":38,"id":"U_kgDOC92dgg","login":"mavka1207","name":"Kateryna Ovsiienko","url":"https://github.com/mavka1207","avatarUrl":"https://avatars.githubusercontent.com/u/199073154?s=80&v=4","followers":4,"publicRepos":42,"location":"Mariehamn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
@@ -144,8 +144,8 @@
   {"rank":135,"id":"MDQ6VXNlcjM3MzY4MzI3","login":"suvkum","name":"Suvesh Kumar","url":"https://github.com/suvkum","avatarUrl":"https://avatars.githubusercontent.com/u/37368327?s=80&v=4","followers":0,"publicRepos":0,"location":"Mariehamn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":136,"id":"MDQ6VXNlcjMxMDYyMDY0","login":"TerriToniAX","name":"Toni Brandt","url":"https://github.com/TerriToniAX","avatarUrl":"https://avatars.githubusercontent.com/u/31062064?s=80&v=4","followers":0,"publicRepos":0,"location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "34159b3f0d8f77a8",
-"updatedAt": "2026-12-29T02:28:52.786Z",
+"contentHash": "69ee953275e9089d",
+"updatedAt": "2026-12-29T10:45:48.617Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T02:28:52.786Z"
+"generatedAt": "2026-12-29T10:45:48.617Z"
 }

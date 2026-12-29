@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/Loukious"><img src="https://avatars.githubusercontent.com/u/24696530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Loukious"><b>Loukious</b></a><br><sub>&#64;Loukious</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">121</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -1326,7 +1326,7 @@
 | 676 | [Erij Maherzia BEN BRAHIM](https://github.com/Erij-Maherzia-BEN-BRAHIM) <sub>&#64;Erij-Maherzia-BEN-BRAHIM</sub> | **25** | 48 | <sub>Tunisia</sub> |
 | 677 | [Mustapha Essouri](https://github.com/acathon) <sub>&#64;acathon</sub> | **25** | 46 | <sub>Tunis, Tunisia</sub> |
 | 678 | [Le Khairi](https://github.com/hammamikhairi) <sub>&#64;hammamikhairi</sub> | **25** | 46 | <sub>Tunisia</sub> |
-| 679 | [Ahmed Klabi](https://github.com/ahmedkltn) <sub>&#64;ahmedkltn</sub> | **25** | 40 | <sub>tunisia</sub> |
+| 679 | [Ahmed Klabi](https://github.com/ahmedkltn) <sub>&#64;ahmedkltn</sub> | **25** | 41 | <sub>tunisia</sub> |
 | 680 | [Iyed CHEBBI](https://github.com/Iyedchebbi) <sub>&#64;Iyedchebbi</sub> | **25** | 38 | <sub>Tunis,Tunisia</sub> |
 | 681 | [bouajilaProg](https://github.com/bouajilaProg) <sub>&#64;bouajilaProg</sub> | **25** | 37 | <sub>Bizerte ,Tunisia</sub> |
 | 682 | [Houssemeddine Bouachiri](https://github.com/houssemeddine-bouachiri) <sub>&#64;houssemeddine-bouachiri</sub> | **25** | 36 | <sub>Tunisia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,276 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,268 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

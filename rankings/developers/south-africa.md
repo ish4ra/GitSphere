@@ -898,9 +898,9 @@
 | 256 | [George Hlongwane](https://github.com/V-FOR-VEND3TTA) <sub>&#64;V-FOR-VEND3TTA</sub> | **95** | 342 | <sub>Johannesburg, South Africa</sub> |
 | 257 | [Stephen](https://github.com/WeebNetsu) <sub>&#64;WeebNetsu</sub> | **95** | 94 | <sub>South Africa</sub> |
 | 258 | [Glamour](https://github.com/Glamour95) <sub>&#64;Glamour95</sub> | **95** | 32 | <sub>south africa</sub> |
-| 259 | [Vernon Grant](https://github.com/VernonGrant) <sub>&#64;VernonGrant</sub> | **95** | 0 | <sub>Cape Town</sub> |
-| 260 | [RTT-Dev](https://github.com/NtokozoMkhwanazi) <sub>&#64;NtokozoMkhwanazi</sub> | **94** | 36 | <sub>Johannesburg, South Africa</sub> |
-| 261 | [Zane Dunn](https://github.com/dunndeft) <sub>&#64;dunndeft</sub> | **94** | 32 | <sub>Western Cape, South Africa</sub> |
+| 259 | [RTT-Dev](https://github.com/NtokozoMkhwanazi) <sub>&#64;NtokozoMkhwanazi</sub> | **94** | 36 | <sub>Johannesburg, South Africa</sub> |
+| 260 | [Zane Dunn](https://github.com/dunndeft) <sub>&#64;dunndeft</sub> | **94** | 32 | <sub>Western Cape, South Africa</sub> |
+| 261 | [Vernon Grant](https://github.com/VernonGrant) <sub>&#64;VernonGrant</sub> | **94** | 0 | <sub>Cape Town</sub> |
 | 262 | [datashaman](https://github.com/datashaman) <sub>&#64;datashaman</sub> | **93** | 334 | <sub>Cape Town, South Africa</sub> |
 | 263 | [Luca Liebenberg](https://github.com/lucaliebenberg) <sub>&#64;lucaliebenberg</sub> | **93** | 153 | <sub>Cape Town, South Africa</sub> |
 | 264 | [Vesta Nassone](https://github.com/Vesta-Nassone) <sub>&#64;Vesta-Nassone</sub> | **93** | 40 | <sub>Midrand, South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,447 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

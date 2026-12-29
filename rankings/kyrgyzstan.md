@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 895</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 899</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KG.json">JSON</a>
 
 </div>
 
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/auca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/auca/com.341"><b>auca/com.341</b></a><br><sub>Operating Systems (COM 341)</sub></td>
-<td align="right"><b>31</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 31 | ████████ | 3.0k | #3 <a href="https://github.com/dontsovcmc/waterius">dontsovcmc/waterius</a> |
-| No language detected | 13 | ███▍ | 352 | #39 <a href="https://github.com/auca/com.122-119">auca/com.122-119</a> |
+| No language detected | 13 | ███▍ | 353 | #39 <a href="https://github.com/auca/com.122-119">auca/com.122-119</a> |
 | JavaScript | 9 | ██▍ | 605 | #12 <a href="https://github.com/CyberLight/caninclude">CyberLight/caninclude</a> |
 | PHP | 6 | █▌ | 479 | #6 <a href="https://github.com/intelliants/subrion">intelliants/subrion</a> |
 | Dart | 5 | █▎ | 166 | #33 <a href="https://github.com/delletenebre/Yamus">delletenebre/Yamus</a> |

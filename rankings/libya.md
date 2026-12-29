@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/alti3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alti3/stk-mcp"><b>alti3/stk-mcp</b></a><br><sub>An MCP server allowing LLMs to interact with Ansys/AGI STK - Digital Mission Engineering Software</sub></td>
-<td align="right"><b>46</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/iskaa02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iskaa02/Taskkit"><b>iskaa02/Taskkit</b></a><br><sub>A Task management app for mobile written in react native</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><img src="https://github.com/mamon-aburawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamon-aburawi/Printer-KMP"><b>mamon-aburawi/Printer-KMP</b></a><br><sub>A lightweight Kotlin Multiplatform (KMP) library for ESC/POS thermal receipt printers. Supports USB/TCP connections, An…</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">5</td>
 <td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/iskaa02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iskaa02/Taskkit"><b>iskaa02/Taskkit</b></a><br><sub>A Task management app for mobile written in react native</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -290,52 +290,52 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/AldeabAhmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AldeabAhmed/Filza-27"><b>AldeabAhmed/Filza-27</b></a><br><sub>Modified Filza Jailed for iOS 27.x using the hotd0g / blobswap sandbox escape for mobile-owned /private/var access with…</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">7</td>
+<td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/attayeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/attayeb/snaq"><b>attayeb/snaq</b></a><br><sub>Qiime2 snakemake pipeline</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/absholi7ly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absholi7ly/TomcatKiller-CVE-2025-31650"><b>absholi7ly/TomcatKiller-CVE-2025-31650</b></a><br><sub>A tool designed to detect the vulnerability &#42;&#42;CVE-2025-31650&#42;&#42; in Apache Tomcat (versions 10.1.10 to 10.1.39)</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Nojaid-Ad-Calorie"><b>Nojaid-Ad/Nojaid-Ad-Calorie</b></a><br><sub>Calorie app developed by Nojaid-Ad</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/3shadow7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3shadow7/rock-paper-scissors-game"><b>3shadow7/rock-paper-scissors-game</b></a><br><sub>This game was made for fun , with a code i tried to explain well , i hope you enjoy it .</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Calorie-App"><b>Nojaid-Ad/Calorie-App</b></a><br><sub>Calorie app developed by Nojaid-Ad</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/BllurryDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BllurryDev/FreeFire-PubgMobile-Source-Code"><b>BllurryDev/FreeFire-PubgMobile-Source-Code</b></a><br><sub>This is not my sources It&#39;s made by other Modders, but I found this in my computer a long time ago, it&#39;s a vip sources…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">14</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/AldeabAhmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AldeabAhmed/Filza-27"><b>AldeabAhmed/Filza-27</b></a><br><sub>Modified Filza Jailed for iOS 27.x using the hotd0g / blobswap sandbox escape for mobile-owned /private/var access with…</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">7</td>
-<td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -732,13 +732,13 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 19 | ████████ | 644 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
+| Python | 19 | ████████ | 645 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
 | No language detected | 14 | █████▉ | 288 | #14 <a href="https://github.com/absholi7ly/Bypass-authentication-GitHub-Enterprise-Server">absholi7ly/Bypass-authentication-GitHub…</a> |
 | Kotlin | 8 | ███▍ | 538 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
 | JavaScript | 8 | ███▍ | 171 | #15 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
-| Dart | 8 | ███▍ | 135 | #41 <a href="https://github.com/Nojaid-Ad/Nojaid-Ad-Calorie">Nojaid-Ad/Nojaid-Ad-Calorie</a> |
+| Dart | 8 | ███▍ | 135 | #42 <a href="https://github.com/Nojaid-Ad/Nojaid-Ad-Calorie">Nojaid-Ad/Nojaid-Ad-Calorie</a> |
 | PHP | 7 | ███ | 140 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
-| TypeScript | 5 | ██▏ | 153 | #13 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
+| TypeScript | 5 | ██▏ | 152 | #13 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
 | HTML | 4 | █▋ | 127 | #8 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
 | Java | 4 | █▋ | 83 | #27 <a href="https://github.com/CyreneLauncher/CyreneLauncher">CyreneLauncher/CyreneLauncher</a> |
 | Shell | 3 | █▎ | 172 | #4 <a href="https://github.com/qw46478/BlackHacker">qw46478/BlackHacker</a> |
@@ -750,7 +750,7 @@
 | GLSL | 1 | ▍ | 63 | #10 <a href="https://github.com/IMYdev/OpenFPS">IMYdev/OpenFPS</a> |
 | Go | 1 | ▍ | 46 | #17 <a href="https://github.com/iskaa02/qalam">iskaa02/qalam</a> |
 | Dockerfile | 1 | ▍ | 22 | #35 <a href="https://github.com/sdekna/sveltekit-dockerfiles">sdekna/sveltekit-dockerfiles</a> |
-| Objective-C | 1 | ▍ | 19 | #45 <a href="https://github.com/AldeabAhmed/Filza-27">AldeabAhmed/Filza-27</a> |
+| Objective-C | 1 | ▍ | 20 | #39 <a href="https://github.com/AldeabAhmed/Filza-27">AldeabAhmed/Filza-27</a> |
 | Batchfile | 1 | ▍ | 17 | #59 <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker">K4PS3/ps4-dlc-unlocker-maker</a> |
 | MQL4 | 1 | ▍ | 14 | #77 <a href="https://github.com/ehabyahia/MT4-Martingale-Bot-With-Reinforcement-Learning">ehabyahia/MT4-Martingale-Bot-With-Reinf…</a> |
 | CSS | 1 | ▍ | 12 | #89 <a href="https://github.com/CODE-NAME-IN-B/FRP_MOBILE">CODE-NAME-IN-B/FRP&#95;MOBILE</a> |

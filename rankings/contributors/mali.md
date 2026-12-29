@@ -314,19 +314,19 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/mandjou-dama"><img src="https://avatars.githubusercontent.com/u/79732869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandjou-dama"><b>Mandjou Dama</b></a><br><sub>&#64;mandjou-dama · 9 followers</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">164</td>
-<td align="right">6</td>
+<td><a href="https://github.com/Jbriguel"><img src="https://avatars.githubusercontent.com/u/70860884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jbriguel"><b>Jbriguel</b></a><br><sub>&#64;Jbriguel · 6 followers</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">161</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/Jbriguel"><img src="https://avatars.githubusercontent.com/u/70860884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jbriguel"><b>Jbriguel</b></a><br><sub>&#64;Jbriguel · 6 followers</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">161</td>
-<td align="right">1</td>
+<td><a href="https://github.com/kalifa4y"><img src="https://avatars.githubusercontent.com/u/163609519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalifa4y"><b>kalifa4y</b></a><br><sub>&#64;kalifa4y · 4 followers</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">154</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -359,18 +359,18 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/sanogomamadou"><img src="https://avatars.githubusercontent.com/u/155233565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanogomamadou"><b>Mamadou Sanogo</b></a><br><sub>&#64;sanogomamadou · 2 followers</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">143</td>
-<td align="right">0</td>
+<td><a href="https://github.com/mandjou-dama"><img src="https://avatars.githubusercontent.com/u/79732869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandjou-dama"><b>Mandjou Dama</b></a><br><sub>&#64;mandjou-dama · 9 followers</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">146</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/kalifa4y"><img src="https://avatars.githubusercontent.com/u/163609519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalifa4y"><b>kalifa4y</b></a><br><sub>&#64;kalifa4y · 4 followers</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">134</td>
+<td><a href="https://github.com/sanogomamadou"><img src="https://avatars.githubusercontent.com/u/155233565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanogomamadou"><b>Mamadou Sanogo</b></a><br><sub>&#64;sanogomamadou · 2 followers</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">143</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -432,17 +432,17 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/KhalilSnaake"><img src="https://avatars.githubusercontent.com/u/7149341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhalilSnaake"><b>Khalil Snaake</b></a><br><sub>&#64;KhalilSnaake · 2 followers</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">98</td>
+<td align="right"><b>125</b></td>
+<td align="right">114</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/mkantem"><img src="https://avatars.githubusercontent.com/u/17012616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkantem"><b>Kante Mahamadou</b></a><br><sub>&#64;mkantem · 119 followers</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">91</td>
+<td><a href="https://github.com/mkantem"><img src="https://avatars.githubusercontent.com/u/17012616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkantem"><b>Kante Mahamadou</b></a><br><sub>&#64;mkantem · 120 followers</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">92</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">5</td>

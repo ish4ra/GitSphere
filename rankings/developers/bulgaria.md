@@ -824,10 +824,10 @@
 | 190 | [Rumen Damyanov](https://github.com/RumenDamyanov) <sub>&#64;RumenDamyanov</sub> | **108** | 74 | <sub>Bulgaria (EU)</sub> |
 | 191 | [Panayot Kindalov](https://github.com/pkindalov) <sub>&#64;pkindalov</sub> | **107** | 115 | <sub>Yambol, Bulgaria</sub> |
 | 192 | [Hristo Deshev](https://github.com/hdeshev) <sub>&#64;hdeshev</sub> | **107** | 96 | <sub>Sofia, Bulgaria</sub> |
-| 193 | [Daniel Georgiev](https://github.com/danielng01) <sub>&#64;danielng01</sub> | **107** | 12 | <sub>Sofia, Bulgaria</sub> |
-| 194 | [meddle](https://github.com/meddle0x53) <sub>&#64;meddle0x53</sub> | **106** | 76 | <sub>Sofia, Bulgaria</sub> |
-| 195 | [Viktor Maksimov](https://github.com/vmakksimov) <sub>&#64;vmakksimov</sub> | **106** | 50 | <sub>Sofia, Bulgaria</sub> |
-| 196 | [Stoyan Vellev](https://github.com/100yo) <sub>&#64;100yo</sub> | **106** | 7 | <sub>Sofia, Bulgaria</sub> |
+| 193 | [Daniel Georgiev](https://github.com/danielng01) <sub>&#64;danielng01</sub> | **107** | 13 | <sub>Sofia, Bulgaria</sub> |
+| 194 | [Stoyan Vellev](https://github.com/100yo) <sub>&#64;100yo</sub> | **107** | 7 | <sub>Sofia, Bulgaria</sub> |
+| 195 | [meddle](https://github.com/meddle0x53) <sub>&#64;meddle0x53</sub> | **106** | 76 | <sub>Sofia, Bulgaria</sub> |
+| 196 | [Viktor Maksimov](https://github.com/vmakksimov) <sub>&#64;vmakksimov</sub> | **106** | 50 | <sub>Sofia, Bulgaria</sub> |
 | 197 | [Radoslav Pavlinchov](https://github.com/RadoslavPavlinchov) <sub>&#64;RadoslavPavlinchov</sub> | **105** | 49 | <sub>Bulgaria</sub> |
 | 198 | [Kaloyan Kosev](https://github.com/superKalo) <sub>&#64;superKalo</sub> | **105** | 27 | <sub>Bulgaria</sub> |
 | 199 | [Georgi Stoimenov](https://github.com/Gesh4o) <sub>&#64;Gesh4o</sub> | **105** | 7 | <sub>Sofia,Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

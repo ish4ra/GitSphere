@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 974</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 976</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -94,17 +94,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/KICKFURY"><img src="https://avatars.githubusercontent.com/u/92235575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KICKFURY"><b>Byron José Guzmán Duarte</b></a><br><sub>&#64;KICKFURY</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">15</td>
-<td><sub>Matagalpa - Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/linuxmel27"><img src="https://avatars.githubusercontent.com/u/186744180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxmel27"><b>Melvin Pineda</b></a><br><sub>&#64;linuxmel27</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">0</td>
 <td><sub>Leon, Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/KICKFURY"><img src="https://avatars.githubusercontent.com/u/92235575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KICKFURY"><b>Byron José Guzmán Duarte</b></a><br><sub>&#64;KICKFURY</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">15</td>
+<td><sub>Matagalpa - Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -1673,7 +1673,7 @@
 | Nueva Guinea | 7 | ▎ | #45 <a href="https://github.com/darwinsalinas">&#64;darwinsalinas</a> |
 | León | 7 | ▎ | #57 <a href="https://github.com/slzno">&#64;slzno</a> |
 | Managua Nicaragua | 7 | ▎ | #127 <a href="https://github.com/williamjmorenor">&#64;williamjmorenor</a> |
-| Leon | 6 | ▏ | #12 <a href="https://github.com/linuxmel27">&#64;linuxmel27</a> |
+| Leon | 6 | ▏ | #11 <a href="https://github.com/linuxmel27">&#64;linuxmel27</a> |
 | Estelí | 6 | ▏ | #18 <a href="https://github.com/felixicaza">&#64;felixicaza</a> |
 | Chinandega | 6 | ▏ | #49 <a href="https://github.com/ruckonic">&#64;ruckonic</a> |
 | Matagalpa | 6 | ▏ | #135 <a href="https://github.com/RochaMoran">&#64;RochaMoran</a> |

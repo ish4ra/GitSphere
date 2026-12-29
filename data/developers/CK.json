@@ -5,7 +5,7 @@
 "country": {"code":"CK","name":"Cook Islands","slug":"cook-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":35,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":21,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":35,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":24,"terms":29,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCn07CA","login":"cacamelio","name":null,"url":"https://github.com/cacamelio","avatarUrl":"https://avatars.githubusercontent.com/u/175979272?s=80&v=4","followers":18,"publicRepos":35,"location":"Aitutaki, Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjQ5MjY2NDUy","login":"Jasielprogramador","name":"Asier","url":"https://github.com/Jasielprogramador","avatarUrl":"https://avatars.githubusercontent.com/u/49266452?s=80&v=4","followers":8,"publicRepos":108,"location":"Islas cook","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -43,8 +43,8 @@
   {"rank":34,"id":"MDQ6VXNlcjc4NjUzMTQ=","login":"tnapa","name":"Teariki Napa","url":"https://github.com/tnapa","avatarUrl":"https://avatars.githubusercontent.com/u/7865314?s=80&v=4","followers":0,"publicRepos":0,"location":"Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":35,"id":"U_kgDOD2OR7w","login":"VibeWorX","name":"VibeWorX","url":"https://github.com/VibeWorX","avatarUrl":"https://avatars.githubusercontent.com/u/258183663?s=80&v=4","followers":0,"publicRepos":0,"location":"Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "b8031ce9479c6c59",
-"updatedAt": "2026-12-29T02:28:52.786Z",
+"contentHash": "94228fb76cd7e3ce",
+"updatedAt": "2026-12-29T10:45:48.617Z",
 "verifiedOn": "2026-12-27",
-"generatedAt": "2026-12-29T02:28:52.786Z"
+"generatedAt": "2026-12-29T10:45:48.617Z"
 }

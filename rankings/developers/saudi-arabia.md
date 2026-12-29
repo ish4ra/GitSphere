@@ -761,12 +761,12 @@
 | 127 | [Ibraheam Alkhalifah](https://github.com/ibraheeamm) <sub>&#64;ibraheeamm</sub> | **109** | 59 | <sub>Saudi Arabia - Riyadh</sub> |
 | 128 | [Yasser Alshammari](https://github.com/YasserREED) <sub>&#64;YasserREED</sub> | **108** | 13 | <sub>Saudi Arabia, Riyadh</sub> |
 | 129 | [HitmanAlharbi](https://github.com/HitmanAlharbi) <sub>&#64;HitmanAlharbi</sub> | **108** | 10 | <sub>Saudi Arabia</sub> |
-| 130 | [Mutlaq Aldhubaib](https://github.com/MutlaqAldhbuiub) <sub>&#64;MutlaqAldhbuiub</sub> | **107** | 36 | <sub>Riyadh</sub> |
-| 131 | [Saleh AlDhobaie](https://github.com/SalehAlDhobaie) <sub>&#64;SalehAlDhobaie</sub> | **106** | 42 | <sub>Riyadh, Saudi Arabia</sub> |
-| 132 | [Mamdouh](https://github.com/Mamdouh66) <sub>&#64;Mamdouh66</sub> | **104** | 37 | <sub>Riyadh</sub> |
-| 133 | [Ruyuf Hussein Alhumaidi](https://github.com/Reyoof11) <sub>&#64;Reyoof11</sub> | **104** | 11 | <sub>Saudi arabia 🇸🇦</sub> |
-| 134 | [Muhammad Alrabeiah](https://github.com/malrabeiah) <sub>&#64;malrabeiah</sub> | **104** | 6 | <sub>Riyadh, Saudi Arabia</sub> |
-| 135 | [AYMEN](https://github.com/AYMENJD) <sub>&#64;AYMENJD</sub> | **103** | 27 | <sub>Jeddah, Kingdom of Saudi Arabia</sub> |
+| 130 | [Saleh AlDhobaie](https://github.com/SalehAlDhobaie) <sub>&#64;SalehAlDhobaie</sub> | **107** | 42 | <sub>Riyadh, Saudi Arabia</sub> |
+| 131 | [Mutlaq Aldhubaib](https://github.com/MutlaqAldhbuiub) <sub>&#64;MutlaqAldhbuiub</sub> | **107** | 36 | <sub>Riyadh</sub> |
+| 132 | [Mamdouh](https://github.com/Mamdouh66) <sub>&#64;Mamdouh66</sub> | **104** | 38 | <sub>Riyadh</sub> |
+| 133 | [AYMEN](https://github.com/AYMENJD) <sub>&#64;AYMENJD</sub> | **104** | 29 | <sub>Jeddah, Kingdom of Saudi Arabia</sub> |
+| 134 | [Ruyuf Hussein Alhumaidi](https://github.com/Reyoof11) <sub>&#64;Reyoof11</sub> | **104** | 11 | <sub>Saudi arabia 🇸🇦</sub> |
+| 135 | [Muhammad Alrabeiah](https://github.com/malrabeiah) <sub>&#64;malrabeiah</sub> | **104** | 6 | <sub>Riyadh, Saudi Arabia</sub> |
 | 136 | [Shahid Sarwar](https://github.com/shahidothman06-tech) <sub>&#64;shahidothman06-tech</sub> | **103** | 6 | <sub>Jeddah</sub> |
 | 137 | [🇲🇴🇭🇦🇲🇲🇪🇩 🇧🇮🇳 🇯🇺🇧🇦🇾🇷](https://github.com/PaTarY0t) <sub>&#64;PaTarY0t</sub> | **102** | 31 | <sub>saudi arabia</sub> |
 | 138 | [Dmitrii Khizbullin](https://github.com/dmitrii-khizbullin) <sub>&#64;dmitrii-khizbullin</sub> | **102** | 29 | <sub>KAUST, Saudi Arabia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

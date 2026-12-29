@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/1x000"><img src="https://avatars.githubusercontent.com/u/89715290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1x000"><b>平胖kiki</b></a><br><sub>&#64;1x000</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">28</td>
+<td align="right">30</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>

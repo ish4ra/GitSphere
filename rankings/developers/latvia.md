@@ -1238,8 +1238,8 @@
 | 588 | [Aleksejs Sergejevs](https://github.com/Quickz) <sub>&#64;Quickz</sub> | **11** | 53 | <sub>Latvia</sub> |
 | 589 | [Ivan Popov](https://github.com/wendel841) <sub>&#64;wendel841</sub> | **11** | 47 | <sub>Latvia, Riga</sub> |
 | 590 | [Jānis Kepulis](https://github.com/joniks) <sub>&#64;joniks</sub> | **11** | 46 | <sub>Latvia</sub> |
-| 591 | [Den/M22](https://github.com/Miha22) <sub>&#64;Miha22</sub> | **11** | 44 | <sub>Rīga, Latvija</sub> |
-| 592 | [Fill Quazy](https://github.com/drfill) <sub>&#64;drfill</sub> | **11** | 43 | <sub>Riga, Latvia</sub> |
+| 591 | [Fill Quazy](https://github.com/drfill) <sub>&#64;drfill</sub> | **11** | 43 | <sub>Riga, Latvia</sub> |
+| 592 | [Den/M22](https://github.com/Miha22) <sub>&#64;Miha22</sub> | **11** | 43 | <sub>Rīga, Latvija</sub> |
 | 593 | [Vilis Sviklis](https://github.com/sviklvil) <sub>&#64;sviklvil</sub> | **11** | 43 | <sub>Latvia</sub> |
 | 594 | [Eduards Mukans](https://github.com/emukans) <sub>&#64;emukans</sub> | **11** | 40 | <sub>Riga</sub> |
 | 595 | [Mihails Volkovs](https://github.com/volkovs) <sub>&#64;volkovs</sub> | **11** | 39 | <sub>Riga, Latvia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,422 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,413 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 43 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

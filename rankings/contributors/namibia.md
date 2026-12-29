@@ -6,20 +6,20 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 666</sub> |
+| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 667</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>666</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;60k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>667</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;60k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>20 Dec 2025</b> to <b>20 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>29 Dec 2025</b> to <b>29 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/dikuwa"><img src="https://avatars.githubusercontent.com/u/36168725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dikuwa"><b>Martin Mukoya</b></a><br><sub>&#64;dikuwa · 1 followers</sub></td>
-<td align="right"><b>9,128</b></td>
-<td align="right">7,137</td>
-<td align="right">1,503</td>
+<td align="right"><b>8,802</b></td>
+<td align="right">6,839</td>
+<td align="right">1,482</td>
 <td align="right">5</td>
-<td align="right">471</td>
+<td align="right">465</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/UnitBuilds"><img src="https://avatars.githubusercontent.com/u/287294885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UnitBuilds"><b>UnitBuilds</b></a><br><sub>&#64;UnitBuilds · 3 followers</sub></td>
-<td align="right"><b>3,575</b></td>
-<td align="right">3,537</td>
+<td align="right"><b>3,589</b></td>
+<td align="right">3,551</td>
 <td align="right">31</td>
 <td align="right">0</td>
 <td align="right">5</td>
@@ -63,11 +63,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/evertvorster"><img src="https://avatars.githubusercontent.com/u/12045269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evertvorster"><b>Evert Vorster</b></a><br><sub>&#64;evertvorster · 5 followers</sub></td>
-<td align="right"><b>2,509</b></td>
-<td align="right">2,321</td>
-<td align="right">105</td>
+<td align="right"><b>2,560</b></td>
+<td align="right">2,368</td>
+<td align="right">107</td>
 <td align="right">22</td>
-<td align="right">49</td>
+<td align="right">51</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/DeclanRiedel"><img src="https://avatars.githubusercontent.com/u/169495204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeclanRiedel"><b>Declan</b></a><br><sub>&#64;DeclanRiedel · 8 followers</sub></td>
+<td><a href="https://github.com/DeclanRiedel"><img src="https://avatars.githubusercontent.com/u/169495204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeclanRiedel"><b>Declan</b></a><br><sub>&#64;DeclanRiedel · 9 followers</sub></td>
 <td align="right"><b>2,139</b></td>
 <td align="right">2,103</td>
 <td align="right">9</td>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Rainexn0b"><img src="https://avatars.githubusercontent.com/u/217897447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rainexn0b"><b>Cyril Pascoe</b></a><br><sub>&#64;Rainexn0b · 1 followers</sub></td>
-<td align="right"><b>865</b></td>
-<td align="right">859</td>
+<td align="right"><b>856</b></td>
+<td align="right">851</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–666
+### Ranks 101–667
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–666</b></summary>
+<summary><b>Ranks 501–667</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1516,6 +1516,7 @@
 | 664 | [Whaillieson](https://github.com/wilricot-droid) <sub>&#64;wilricot-droid</sub> | **1** | 0 | 0 | 0 | 0 |
 | 665 | [k1&#95;llua](https://github.com/xsph0) <sub>&#64;xsph0</sub> | **1** | 0 | 0 | 0 | 0 |
 | 666 | [Joana Kaneza](https://github.com/yrcybergrl) <sub>&#64;yrcybergrl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 667 | [Zealous](https://github.com/ZealousNA) <sub>&#64;ZealousNA</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1526,13 +1527,13 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **1,503** | #1 |
+| 🥇 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **1,482** | #1 |
 | 🥈 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **633** | #2 |
 | 🥉 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **609** | #4 |
 | 4 | [Benjamin](https://github.com/yxbh) <sub>&#64;yxbh</sub> | **162** | #21 |
 | 5 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **131** | #13 |
 | 6 | [Primus Shetunyenga](https://github.com/Nurse-Prime) <sub>&#64;Nurse-Prime</sub> | **121** | #15 |
-| 7 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **105** | #5 |
+| 7 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **107** | #5 |
 | 8 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **96** | #8 |
 | 9 | [WesternJ](https://github.com/222020520) <sub>&#64;222020520</sub> | **76** | #18 |
 | 10 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **70** | #26 |
@@ -1562,13 +1563,13 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **471** | #1 |
+| 🥇 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **465** | #1 |
 | 🥈 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **254** | #8 |
 | 🥉 | [Calvin Moses](https://github.com/codeecal) <sub>&#64;codeecal</sub> | **96** | #92 |
 | 4 | [Luke Cloete](https://github.com/LukeCloete) <sub>&#64;LukeCloete</sub> | **66** | #41 |
 | 5 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **64** | #4 |
 | 6 | [Michael Sekhubede](https://github.com/sekhubede) <sub>&#64;sekhubede</sub> | **52** | #72 |
-| 7 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **49** | #5 |
+| 7 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **51** | #5 |
 | 8 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **36** | #2 |
 | 9 | [STITCH WORX INC.](https://github.com/holgarkotze-commits) <sub>&#64;holgarkotze-commits</sub> | **25** | #40 |
 | 10 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **23** | #13 |
@@ -1578,8 +1579,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,437 of 1,440 discovered developers (3 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 1,438 of 1,438 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

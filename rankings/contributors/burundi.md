@@ -966,12 +966,12 @@
 | 130 | [Ruphin Deluna](https://github.com/Ruphin406) <sub>&#64;Ruphin406</sub> | **22** | 15 | 0 | 0 | 0 |
 | 131 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **22** | 12 | 0 | 0 | 2 |
 | 132 | [WorkSmart Technology](https://github.com/Calvinawa) <sub>&#64;Calvinawa</sub> | **21** | 17 | 3 | 0 | 0 |
-| 133 | [NTWARI Siempre](https://github.com/ntwari-siempre) <sub>&#64;ntwari-siempre</sub> | **20** | 18 | 0 | 0 | 0 |
-| 134 | [Emeric Mugiraneza](https://github.com/emerick-pro) <sub>&#64;emerick-pro</sub> | **20** | 17 | 0 | 0 | 0 |
-| 135 | [Heir NDIREZE](https://github.com/Heir2050) <sub>&#64;Heir2050</sub> | **20** | 7 | 0 | 0 | 0 |
-| 136 | [Dushime Paul](https://github.com/Dushimepaul) <sub>&#64;Dushimepaul</sub> | **19** | 18 | 0 | 0 | 0 |
-| 137 | [albin tabara](https://github.com/albin488) <sub>&#64;albin488</sub> | **19** | 17 | 0 | 0 | 0 |
-| 138 | [Desos&#95;Wajos](https://github.com/Desire1990) <sub>&#64;Desire1990</sub> | **19** | 17 | 0 | 0 | 0 |
+| 133 | [Desos&#95;Wajos](https://github.com/Desire1990) <sub>&#64;Desire1990</sub> | **20** | 18 | 0 | 0 | 0 |
+| 134 | [NTWARI Siempre](https://github.com/ntwari-siempre) <sub>&#64;ntwari-siempre</sub> | **20** | 18 | 0 | 0 | 0 |
+| 135 | [Emeric Mugiraneza](https://github.com/emerick-pro) <sub>&#64;emerick-pro</sub> | **20** | 17 | 0 | 0 | 0 |
+| 136 | [Heir NDIREZE](https://github.com/Heir2050) <sub>&#64;Heir2050</sub> | **20** | 7 | 0 | 0 | 0 |
+| 137 | [Dushime Paul](https://github.com/Dushimepaul) <sub>&#64;Dushimepaul</sub> | **19** | 18 | 0 | 0 | 0 |
+| 138 | [albin tabara](https://github.com/albin488) <sub>&#64;albin488</sub> | **19** | 17 | 0 | 0 | 0 |
 | 139 | [gaudev](https://github.com/gaudev-pro) <sub>&#64;gaudev-pro</sub> | **19** | 16 | 0 | 0 | 0 |
 | 140 | [Franck Junior MURERANTWARI](https://github.com/franckj-hub) <sub>&#64;franckj-hub</sub> | **19** | 15 | 0 | 0 | 0 |
 | 141 | [JOSUE BYAMUNGU](https://github.com/JOSUEBYAMUNGU) <sub>&#64;JOSUEBYAMUNGU</sub> | **19** | 12 | 0 | 0 | 0 |
@@ -1027,26 +1027,26 @@
 | 191 | [Ikorineza Hervé Delice](https://github.com/Herve2iko) <sub>&#64;Herve2iko</sub> | **8** | 5 | 0 | 0 | 0 |
 | 192 | [Niyubuntu0199](https://github.com/Niyubuntu0199) <sub>&#64;Niyubuntu0199</sub> | **8** | 4 | 0 | 0 | 0 |
 | 193 | [Semushahu](https://github.com/Getro31) <sub>&#64;Getro31</sub> | **7** | 4 | 0 | 0 | 0 |
-| 194 | [ISABWE Béni Rayson](https://github.com/BeniRayson) <sub>&#64;BeniRayson</sub> | **7** | 4 | 0 | 0 | 0 |
-| 195 | [mraud2000](https://github.com/mraud2000) <sub>&#64;mraud2000</sub> | **7** | 4 | 0 | 0 | 0 |
-| 196 | [CHADRACK SHOP](https://github.com/nibituronsachadrack2005-source) <sub>&#64;nibituronsachadrack2005-source</sub> | **7** | 3 | 0 | 0 | 0 |
-| 197 | [ALi Golden](https://github.com/danichatup-stack) <sub>&#64;danichatup-stack</sub> | **7** | 2 | 0 | 0 | 2 |
-| 198 | [Edidja-Michelle](https://github.com/CodedInChrist) <sub>&#64;CodedInChrist</sub> | **6** | 4 | 0 | 0 | 0 |
-| 199 | [DJIKOLOUM JEAN-BAPTISTE M](https://github.com/bagaza88) <sub>&#64;bagaza88</sub> | **6** | 4 | 0 | 0 | 0 |
-| 200 | [Eloi Rukundo](https://github.com/Eloi-Rukundo) <sub>&#64;Eloi-Rukundo</sub> | **6** | 4 | 0 | 0 | 0 |
-| 201 | [kitara budju](https://github.com/kitarabudju4-prog) <sub>&#64;kitarabudju4-prog</sub> | **6** | 3 | 0 | 0 | 0 |
-| 202 | [NIYONKURU DIEUDONNE](https://github.com/didoduga) <sub>&#64;didoduga</sub> | **6** | 3 | 0 | 0 | 1 |
-| 203 | [Don de Dieu Iradukunda](https://github.com/Domg14) <sub>&#64;Domg14</sub> | **6** | 3 | 0 | 0 | 0 |
-| 204 | [Chrispin Mkangya](https://github.com/ChrispinMk) <sub>&#64;ChrispinMk</sub> | **6** | 2 | 0 | 0 | 0 |
-| 205 | [cincotech](https://github.com/cincotech) <sub>&#64;cincotech</sub> | **6** | 2 | 0 | 0 | 0 |
-| 206 | [XXIII](https://github.com/darksq13) <sub>&#64;darksq13</sub> | **5** | 5 | 0 | 0 | 0 |
-| 207 | [toussaint iradukunda](https://github.com/Toussaint-Coder) <sub>&#64;Toussaint-Coder</sub> | **5** | 4 | 0 | 0 | 0 |
-| 208 | [Zawadi Selemani](https://github.com/zawadi-selemani) <sub>&#64;zawadi-selemani</sub> | **5** | 4 | 0 | 0 | 0 |
-| 209 | [MICHAEL NDALE](https://github.com/michaelndale) <sub>&#64;michaelndale</sub> | **5** | 4 | 0 | 0 | 0 |
-| 210 | [David NISHIMWE](https://github.com/Davidhaston) <sub>&#64;Davidhaston</sub> | **5** | 4 | 0 | 0 | 0 |
-| 211 | [François](https://github.com/Franc324) <sub>&#64;Franc324</sub> | **5** | 4 | 0 | 0 | 0 |
-| 212 | [Twizy](https://github.com/twizy) <sub>&#64;twizy</sub> | **5** | 3 | 0 | 0 | 0 |
-| 213 | [Abdoul-razak Mwassa](https://github.com/dulladollar) <sub>&#64;dulladollar</sub> | **5** | 3 | 0 | 0 | 0 |
+| 194 | [mraud2000](https://github.com/mraud2000) <sub>&#64;mraud2000</sub> | **7** | 4 | 0 | 0 | 0 |
+| 195 | [CHADRACK SHOP](https://github.com/nibituronsachadrack2005-source) <sub>&#64;nibituronsachadrack2005-source</sub> | **7** | 3 | 0 | 0 | 0 |
+| 196 | [ALi Golden](https://github.com/danichatup-stack) <sub>&#64;danichatup-stack</sub> | **7** | 2 | 0 | 0 | 2 |
+| 197 | [Edidja-Michelle](https://github.com/CodedInChrist) <sub>&#64;CodedInChrist</sub> | **6** | 4 | 0 | 0 | 0 |
+| 198 | [DJIKOLOUM JEAN-BAPTISTE M](https://github.com/bagaza88) <sub>&#64;bagaza88</sub> | **6** | 4 | 0 | 0 | 0 |
+| 199 | [Eloi Rukundo](https://github.com/Eloi-Rukundo) <sub>&#64;Eloi-Rukundo</sub> | **6** | 4 | 0 | 0 | 0 |
+| 200 | [kitara budju](https://github.com/kitarabudju4-prog) <sub>&#64;kitarabudju4-prog</sub> | **6** | 3 | 0 | 0 | 0 |
+| 201 | [NIYONKURU DIEUDONNE](https://github.com/didoduga) <sub>&#64;didoduga</sub> | **6** | 3 | 0 | 0 | 1 |
+| 202 | [Don de Dieu Iradukunda](https://github.com/Domg14) <sub>&#64;Domg14</sub> | **6** | 3 | 0 | 0 | 0 |
+| 203 | [Chrispin Mkangya](https://github.com/ChrispinMk) <sub>&#64;ChrispinMk</sub> | **6** | 2 | 0 | 0 | 0 |
+| 204 | [cincotech](https://github.com/cincotech) <sub>&#64;cincotech</sub> | **6** | 2 | 0 | 0 | 0 |
+| 205 | [XXIII](https://github.com/darksq13) <sub>&#64;darksq13</sub> | **5** | 5 | 0 | 0 | 0 |
+| 206 | [toussaint iradukunda](https://github.com/Toussaint-Coder) <sub>&#64;Toussaint-Coder</sub> | **5** | 4 | 0 | 0 | 0 |
+| 207 | [Zawadi Selemani](https://github.com/zawadi-selemani) <sub>&#64;zawadi-selemani</sub> | **5** | 4 | 0 | 0 | 0 |
+| 208 | [MICHAEL NDALE](https://github.com/michaelndale) <sub>&#64;michaelndale</sub> | **5** | 4 | 0 | 0 | 0 |
+| 209 | [David NISHIMWE](https://github.com/Davidhaston) <sub>&#64;Davidhaston</sub> | **5** | 4 | 0 | 0 | 0 |
+| 210 | [François](https://github.com/Franc324) <sub>&#64;Franc324</sub> | **5** | 4 | 0 | 0 | 0 |
+| 211 | [Twizy](https://github.com/twizy) <sub>&#64;twizy</sub> | **5** | 3 | 0 | 0 | 0 |
+| 212 | [Abdoul-razak Mwassa](https://github.com/dulladollar) <sub>&#64;dulladollar</sub> | **5** | 3 | 0 | 0 | 0 |
+| 213 | [ISABWE Béni Rayson](https://github.com/BeniRayson) <sub>&#64;BeniRayson</sub> | **5** | 3 | 0 | 0 | 0 |
 | 214 | [Christian](https://github.com/cniyomwungere-dot) <sub>&#64;cniyomwungere-dot</sub> | **5** | 3 | 0 | 0 | 0 |
 | 215 | [Aubin IMUJIMBERE](https://github.com/imujimbereaubin-ui) <sub>&#64;imujimbereaubin-ui</sub> | **5** | 3 | 0 | 0 | 0 |
 | 216 | [Alex Irakoze](https://github.com/scottocaf) <sub>&#64;scottocaf</sub> | **5** | 3 | 0 | 0 | 0 |
@@ -1222,7 +1222,7 @@
 | 4 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **6** | #20 |
 | 5 | [MrSimon](https://github.com/SI-tech-bit) <sub>&#64;SI-tech-bit</sub> | **2** | #106 |
 | 6 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **2** | #131 |
-| 7 | [ALi Golden](https://github.com/danichatup-stack) <sub>&#64;danichatup-stack</sub> | **2** | #197 |
+| 7 | [ALi Golden](https://github.com/danichatup-stack) <sub>&#64;danichatup-stack</sub> | **2** | #196 |
 | 8 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **1** | #7 |
 | 9 | [Janeiro Hurley](https://github.com/Janeirohurley) <sub>&#64;Janeirohurley</sub> | **1** | #9 |
 | 10 | [Ahmadfils](https://github.com/Ahmadfils) <sub>&#64;Ahmadfils</sub> | **1** | #26 |

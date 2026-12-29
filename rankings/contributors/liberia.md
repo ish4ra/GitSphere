@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>369</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>369</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
 
 </div>
 
@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/FranklinD10"><img src="https://avatars.githubusercontent.com/u/54560710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranklinD10"><b>FrApps</b></a><br><sub>&#64;FranklinD10 · 2 followers</sub></td>
+<td align="right"><b>424</b></td>
+<td align="right">308</td>
+<td align="right">102</td>
+<td align="right">7</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/RA9"><img src="https://avatars.githubusercontent.com/u/20514920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RA9"><b>Carlos S. Nah</b></a><br><sub>&#64;RA9 · 101 followers</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">357</td>
@@ -115,31 +124,22 @@
 <td align="right">34</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
+<td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack · 156 followers</sub></td>
+<td align="right"><b>391</b></td>
+<td align="right">272</td>
+<td align="right">23</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/Byaxy"><img src="https://avatars.githubusercontent.com/u/84663523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Byaxy"><b>Charles Byakutaga</b></a><br><sub>&#64;Byaxy · 0 followers</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">341</td>
 <td align="right">30</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack · 157 followers</sub></td>
-<td align="right"><b>363</b></td>
-<td align="right">233</td>
-<td align="right">30</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/FranklinD10"><img src="https://avatars.githubusercontent.com/u/54560710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranklinD10"><b>FrApps</b></a><br><sub>&#64;FranklinD10 · 2 followers</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">225</td>
-<td align="right">102</td>
-<td align="right">7</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/FitzgeraldChallar"><img src="https://avatars.githubusercontent.com/u/67168506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FitzgeraldChallar"><b>Fitzgerald Challar</b></a><br><sub>&#64;FitzgeraldChallar · 1 followers</sub></td>
-<td align="right"><b>234</b></td>
-<td align="right">210</td>
+<td align="right"><b>232</b></td>
+<td align="right">208</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1226,7 +1226,7 @@
 | 🥉 | [Ryan Sartor](https://github.com/ryanmsartor) <sub>&#64;ryanmsartor</sub> | **188** | #1 |
 | 4 | [John Dalton Gibson](https://github.com/jdaltonll02) <sub>&#64;jdaltonll02</sub> | **107** | #6 |
 | 5 | [Karamba Zelany](https://github.com/Karam-0-Jasper) <sub>&#64;Karam-0-Jasper</sub> | **103** | #17 |
-| 6 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **102** | #13 |
+| 6 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **102** | #10 |
 | 7 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **65** | #7 |
 | 8 | [Carlos Talavera](https://github.com/Carlostala04) <sub>&#64;Carlostala04</sub> | **52** | #3 |
 | 9 | [Armando José Solís Villegas](https://github.com/armandosolisvillegas-max) <sub>&#64;armandosolisvillegas-max</sub> | **41** | #22 |
@@ -1241,9 +1241,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Ryan Sartor](https://github.com/ryanmsartor) <sub>&#64;ryanmsartor</sub> | **27** | #1 |
 | 🥈 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **12** | #7 |
-| 🥉 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **7** | #13 |
+| 🥉 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **7** | #10 |
 | 4 | [Liberia AI](https://github.com/Sellpayliberia) <sub>&#64;Sellpayliberia</sub> | **4** | #169 |
-| 5 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **3** | #10 |
+| 5 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **3** | #11 |
 | 6 | [Prince M Gbolon](https://github.com/princegbolon3-debu) <sub>&#64;princegbolon3-debu</sub> | **2** | #75 |
 | 7 | [Amasa T Nagbe](https://github.com/amasanagbe162-commits) <sub>&#64;amasanagbe162-commits</sub> | **2** | #97 |
 | 8 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **1** | #44 |
@@ -1256,15 +1256,15 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **34** | #10 |
+| 🥇 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **34** | #11 |
 | 🥈 | [Ryan Sartor](https://github.com/ryanmsartor) <sub>&#64;ryanmsartor</sub> | **20** | #1 |
 | 🥉 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **14** | #7 |
 | 4 | [Pastoreekahk S Arthur](https://github.com/pastoreekahk96) <sub>&#64;pastoreekahk96</sub> | **9** | #18 |
 | 5 | [Chris Octavius](https://github.com/ChrisOctavius) <sub>&#64;ChrisOctavius</sub> | **9** | #99 |
 | 6 | [Alton V. Kesselly](https://github.com/kessellyalton) <sub>&#64;kessellyalton</sub> | **5** | #67 |
-| 7 | [Martin M Sheriff](https://github.com/1989shack) <sub>&#64;1989shack</sub> | **4** | #12 |
-| 8 | [Armando José Solís Villegas](https://github.com/armandosolisvillegas-max) <sub>&#64;armandosolisvillegas-max</sub> | **4** | #22 |
-| 9 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **2** | #13 |
+| 7 | [Armando José Solís Villegas](https://github.com/armandosolisvillegas-max) <sub>&#64;armandosolisvillegas-max</sub> | **4** | #22 |
+| 8 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **2** | #10 |
+| 9 | [Martin M Sheriff](https://github.com/1989shack) <sub>&#64;1989shack</sub> | **1** | #12 |
 | 10 | [Jerry K. Roberts, III](https://github.com/robertsiiikumeh-code) <sub>&#64;robertsiiikumeh-code</sub> | **1** | #76 |
 
 </details>

@@ -1596,8 +1596,8 @@
 | 744 | [Zoljargal Gantumur](https://github.com/zoloogg) <sub>&#64;zoloogg</sub> | **1** | 1 | 0 | 0 | 0 |
 | 745 | [kyore](https://github.com/kyore) <sub>&#64;kyore</sub> | **1** | 1 | 0 | 0 | 0 |
 | 746 | [Элбэгсайхан](https://github.com/Elbegsaikhan) <sub>&#64;Elbegsaikhan</sub> | **1** | 1 | 0 | 0 | 0 |
-| 747 | [Saruulbuyan Munkhtur](https://github.com/Saruulbuyan-Munkhtur) <sub>&#64;Saruulbuyan-Munkhtur</sub> | **1** | 1 | 0 | 0 | 0 |
-| 748 | [Soyol-Orgil](https://github.com/Soyol) <sub>&#64;Soyol</sub> | **1** | 1 | 0 | 0 | 0 |
+| 747 | [Soyol-Orgil](https://github.com/Soyol) <sub>&#64;Soyol</sub> | **1** | 1 | 0 | 0 | 0 |
+| 748 | [Saruulbuyan Munkhtur](https://github.com/Saruulbuyan-Munkhtur) <sub>&#64;Saruulbuyan-Munkhtur</sub> | **1** | 1 | 0 | 0 | 0 |
 | 749 | [Jay](https://github.com/axinss) <sub>&#64;axinss</sub> | **1** | 1 | 0 | 0 | 0 |
 | 750 | [Chinguun](https://github.com/Chinguun19) <sub>&#64;Chinguun19</sub> | **1** | 1 | 0 | 0 | 0 |
 
@@ -1735,7 +1735,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,376 of 1,765 discovered developers (389 awaiting measurement).
+- **Measured:** 1,378 of 1,758 discovered developers (380 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 135 of 152 in round 1.

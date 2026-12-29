@@ -161,21 +161,21 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/KiarashMinoo"><img src="https://avatars.githubusercontent.com/u/53106285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KiarashMinoo"><b>Kiarash Minoo</b></a><br><sub>&#64;KiarashMinoo · 14 followers</sub></td>
-<td align="right"><b>2,145</b></td>
-<td align="right">1,392</td>
-<td align="right">359</td>
-<td align="right">3</td>
-<td align="right">378</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/WalaAlmawali"><img src="https://avatars.githubusercontent.com/u/272448450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WalaAlmawali"><b>Wala Almawali</b></a><br><sub>&#64;WalaAlmawali · 4 followers</sub></td>
 <td align="right"><b>2,129</b></td>
 <td align="right">2,063</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/KiarashMinoo"><img src="https://avatars.githubusercontent.com/u/53106285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KiarashMinoo"><b>Kiarash Minoo</b></a><br><sub>&#64;KiarashMinoo · 14 followers</sub></td>
+<td align="right"><b>2,110</b></td>
+<td align="right">1,353</td>
+<td align="right">362</td>
+<td align="right">5</td>
+<td align="right">377</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/azozmohd38"><img src="https://avatars.githubusercontent.com/u/296379860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azozmohd38"><b>Abdulaziz Mohammed</b></a><br><sub>&#64;azozmohd38 · 0 followers</sub></td>
-<td align="right"><b>1,775</b></td>
-<td align="right">1,732</td>
+<td align="right"><b>1,799</b></td>
+<td align="right">1,755</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -1763,7 +1763,7 @@
 | 🥉 | [Nasser Albusaidi](https://github.com/NasserAlbusaidi) <sub>&#64;NasserAlbusaidi</sub> | **1,025** | #5 |
 | 4 | [DIPIKA VAMAN KANTAPPA POOJARI](https://github.com/Dippp10-ally) <sub>&#64;Dippp10-ally</sub> | **432** | #1 |
 | 5 | [Arnaud](https://github.com/2-towns) <sub>&#64;2-towns</sub> | **373** | #11 |
-| 6 | [Kiarash Minoo](https://github.com/KiarashMinoo) <sub>&#64;KiarashMinoo</sub> | **359** | #16 |
+| 6 | [Kiarash Minoo](https://github.com/KiarashMinoo) <sub>&#64;KiarashMinoo</sub> | **362** | #17 |
 | 7 | [Abdulrahman](https://github.com/abdo92370707) <sub>&#64;abdo92370707</sub> | **288** | #34 |
 | 8 | [Akram](https://github.com/akramdotsh) <sub>&#64;akramdotsh</sub> | **268** | #6 |
 | 9 | [Maher Al Shokry](https://github.com/MaherAlShokry) <sub>&#64;MaherAlShokry</sub> | **204** | #45 |
@@ -1798,7 +1798,7 @@
 | 🥈 | [dhyabi2](https://github.com/dhyabi2) <sub>&#64;dhyabi2</sub> | **1,421** | #4 |
 | 🥉 | [Nasser Albusaidi](https://github.com/NasserAlbusaidi) <sub>&#64;NasserAlbusaidi</sub> | **624** | #5 |
 | 4 | [DIPIKA VAMAN KANTAPPA POOJARI](https://github.com/Dippp10-ally) <sub>&#64;Dippp10-ally</sub> | **425** | #1 |
-| 5 | [Kiarash Minoo](https://github.com/KiarashMinoo) <sub>&#64;KiarashMinoo</sub> | **378** | #16 |
+| 5 | [Kiarash Minoo](https://github.com/KiarashMinoo) <sub>&#64;KiarashMinoo</sub> | **377** | #17 |
 | 6 | [Maher Al Shokry](https://github.com/MaherAlShokry) <sub>&#64;MaherAlShokry</sub> | **271** | #45 |
 | 7 | [Omar Al-Kindi](https://github.com/omdezo) <sub>&#64;omdezo</sub> | **228** | #67 |
 | 8 | [Mohammed Al Abri](https://github.com/6qzr) <sub>&#64;6qzr</sub> | **221** | #22 |

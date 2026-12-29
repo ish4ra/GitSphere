@@ -1017,16 +1017,16 @@
 | 181 | [Jahongir](https://github.com/jahongirholmatov) <sub>&#64;jahongirholmatov</sub> | **63** | 58 | 0 | 0 | 0 |
 | 182 | [Firuz Dostiev](https://github.com/firuzd1) <sub>&#64;firuzd1</sub> | **61** | 39 | 11 | 0 | 0 |
 | 183 | [Firdavs](https://github.com/Valijonzoda) <sub>&#64;Valijonzoda</sub> | **60** | 55 | 0 | 0 | 0 |
-| 184 | [Zafarjon Makhsudov](https://github.com/Z4f4r) <sub>&#64;Z4f4r</sub> | **59** | 58 | 1 | 0 | 0 |
-| 185 | [Sheakplay](https://github.com/Sheakplay) <sub>&#64;Sheakplay</sub> | **59** | 53 | 0 | 0 | 1 |
-| 186 | [Marhabo](https://github.com/marhaboo) <sub>&#64;marhaboo</sub> | **59** | 46 | 9 | 0 | 0 |
-| 187 | [Khusrav-Muhammadi](https://github.com/Khusrav-Muhammadi) <sub>&#64;Khusrav-Muhammadi</sub> | **58** | 58 | 0 | 0 | 0 |
+| 184 | [Sheakplay](https://github.com/Sheakplay) <sub>&#64;Sheakplay</sub> | **59** | 53 | 0 | 0 | 1 |
+| 185 | [Marhabo](https://github.com/marhaboo) <sub>&#64;marhaboo</sub> | **59** | 46 | 9 | 0 | 0 |
+| 186 | [Khusrav-Muhammadi](https://github.com/Khusrav-Muhammadi) <sub>&#64;Khusrav-Muhammadi</sub> | **58** | 58 | 0 | 0 | 0 |
+| 187 | [Zafarjon Makhsudov](https://github.com/Z4f4r) <sub>&#64;Z4f4r</sub> | **58** | 57 | 1 | 0 | 0 |
 | 188 | [Umar Adilov](https://github.com/adilovcode) <sub>&#64;adilovcode</sub> | **58** | 56 | 1 | 0 | 0 |
 | 189 | [rahmonov9779](https://github.com/rahmonov9779) <sub>&#64;rahmonov9779</sub> | **58** | 53 | 0 | 0 | 0 |
-| 190 | [Muhammadali Saidov](https://github.com/saidovdev) <sub>&#64;saidovdev</sub> | **58** | 43 | 8 | 0 | 0 |
-| 191 | [Parviz](https://github.com/parviz-93) <sub>&#64;parviz-93</sub> | **58** | 27 | 11 | 4 | 15 |
-| 192 | [reprimand](https://github.com/reprimandundead) <sub>&#64;reprimandundead</sub> | **57** | 54 | 0 | 0 | 2 |
-| 193 | [Azambek Alimbaev](https://github.com/GostWarrir186) <sub>&#64;GostWarrir186</sub> | **57** | 45 | 0 | 0 | 3 |
+| 190 | [Parviz](https://github.com/parviz-93) <sub>&#64;parviz-93</sub> | **58** | 27 | 11 | 4 | 15 |
+| 191 | [reprimand](https://github.com/reprimandundead) <sub>&#64;reprimandundead</sub> | **57** | 54 | 0 | 0 | 2 |
+| 192 | [Azambek Alimbaev](https://github.com/GostWarrir186) <sub>&#64;GostWarrir186</sub> | **57** | 45 | 0 | 0 | 3 |
+| 193 | [Muhammadali Saidov](https://github.com/saidovdev) <sub>&#64;saidovdev</sub> | **57** | 43 | 8 | 0 | 0 |
 | 194 | [Eraj Sherov](https://github.com/Dzheka) <sub>&#64;Dzheka</sub> | **56** | 51 | 2 | 0 | 0 |
 | 195 | [Osim Sadulloev](https://github.com/osimmoapies) <sub>&#64;osimmoapies</sub> | **56** | 24 | 10 | 0 | 2 |
 | 196 | [Husenov Hasan](https://github.com/Thexasan) <sub>&#64;Thexasan</sub> | **55** | 51 | 1 | 0 | 0 |
@@ -1578,7 +1578,7 @@
 | 🥉 | [Rustam Nortadzhiev](https://github.com/nortadzhiev-rustam) <sub>&#64;nortadzhiev-rustam</sub> | **7** | #46 |
 | 4 | [Абдураҳмонов Хайём Орифхуҷаевич](https://github.com/Khayom1) <sub>&#64;Khayom1</sub> | **4** | #1 |
 | 5 | [Shekhov Ismoil](https://github.com/veyxov) <sub>&#64;veyxov</sub> | **4** | #6 |
-| 6 | [Parviz](https://github.com/parviz-93) <sub>&#64;parviz-93</sub> | **4** | #191 |
+| 6 | [Parviz](https://github.com/parviz-93) <sub>&#64;parviz-93</sub> | **4** | #190 |
 | 7 | [Ilyos Jabborov](https://github.com/jabborovilyos29) <sub>&#64;jabborovilyos29</sub> | **4** | #312 |
 | 8 | [Jamoliddin](https://github.com/beginwebdev2002) <sub>&#64;beginwebdev2002</sub> | **3** | #10 |
 | 9 | [Акбаров Акбар](https://github.com/GRUMM7506) <sub>&#64;GRUMM7506</sub> | **3** | #30 |
@@ -1600,7 +1600,7 @@
 | 7 | [Ismoil Vakhidov](https://github.com/ismoil77) <sub>&#64;ismoil77</sub> | **22** | #25 |
 | 8 | [Ilhomjon](https://github.com/IlhomBek-F) <sub>&#64;IlhomBek-F</sub> | **21** | #207 |
 | 9 | [Karimzoda Mustafo](https://github.com/karimzade4444) <sub>&#64;karimzade4444</sub> | **17** | #11 |
-| 10 | [Parviz](https://github.com/parviz-93) <sub>&#64;parviz-93</sub> | **15** | #191 |
+| 10 | [Parviz](https://github.com/parviz-93) <sub>&#64;parviz-93</sub> | **15** | #190 |
 
 </details>
 

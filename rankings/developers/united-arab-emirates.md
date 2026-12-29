@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/TarrySingh"><img src="https://avatars.githubusercontent.com/u/7202199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TarrySingh"><b>tarry.singh</b></a><br><sub>&#64;TarrySingh</sub></td>
-<td align="right"><b>1,430</b></td>
+<td align="right"><b>1,431</b></td>
 <td align="right">187</td>
 <td><sub>Assen &#91;NL&#93; &#124; Toronto &#91;CA&#93; &#124; Middle East &#91;UAE/OM&#93;</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/knqyf263"><img src="https://avatars.githubusercontent.com/u/2253692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knqyf263"><b>Teppei Fukuda</b></a><br><sub>&#64;knqyf263</sub></td>
-<td align="right"><b>1,009</b></td>
+<td align="right"><b>1,010</b></td>
 <td align="right">224</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/graninas"><img src="https://avatars.githubusercontent.com/u/828659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/graninas"><b>Alexander Granin</b></a><br><sub>&#64;graninas</sub></td>
 <td align="right"><b>819</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><sub>UAE, Dubai</sub></td>
 </tr>
 <tr>
@@ -192,23 +192,23 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/anefzaoui"><img src="https://avatars.githubusercontent.com/u/1832078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anefzaoui"><b>Ahmed Nefzaoui</b></a><br><sub>&#64;anefzaoui</sub></td>
+<td align="right"><b>693</b></td>
+<td align="right">133</td>
+<td><sub>Dubai, UAE</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/swisspol"><img src="https://avatars.githubusercontent.com/u/627915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swisspol"><b>Pierre-Olivier Latour</b></a><br><sub>&#64;swisspol</sub></td>
 <td align="right"><b>690</b></td>
 <td align="right">54</td>
 <td><sub>Dubai</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/FarazzShaikh"><img src="https://avatars.githubusercontent.com/u/55190601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FarazzShaikh"><b>Faraz Shaikh</b></a><br><sub>&#64;FarazzShaikh</sub></td>
 <td align="right"><b>690</b></td>
 <td align="right">51</td>
-<td><sub>Dubai, UAE</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/anefzaoui"><img src="https://avatars.githubusercontent.com/u/1832078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anefzaoui"><b>Ahmed Nefzaoui</b></a><br><sub>&#64;anefzaoui</sub></td>
-<td align="right"><b>688</b></td>
-<td align="right">133</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
 <tr>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/guilyx"><img src="https://avatars.githubusercontent.com/u/43545812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guilyx"><b>Erwin L.</b></a><br><sub>&#64;guilyx</sub></td>
 <td align="right"><b>480</b></td>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><sub>UAE</sub></td>
 </tr>
 <tr>
@@ -333,14 +333,14 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/abdulkareemm"><img src="https://avatars.githubusercontent.com/u/44200332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulkareemm"><b>Abdulkareem seefUldeen</b></a><br><sub>&#64;abdulkareemm</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">35</td>
 <td><sub>Mirdif-Dubai,UAE</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/mohadmn03"><img src="https://avatars.githubusercontent.com/u/91742203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohadmn03"><b>Mohammed Demmane</b></a><br><sub>&#64;mohadmn03</sub></td>
-<td align="right"><b>458</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">156</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/divyanshub024"><img src="https://avatars.githubusercontent.com/u/16731434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divyanshub024"><b>Divyanshu Bhargava</b></a><br><sub>&#64;divyanshub024</sub></td>
-<td align="right"><b>421</b></td>
+<td align="right"><b>422</b></td>
 <td align="right">49</td>
 <td><sub>Abu Dhabi, UAE</sub></td>
 </tr>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/nihalpasham"><img src="https://avatars.githubusercontent.com/u/20253082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihalpasham"><b>nihalpasham</b></a><br><sub>&#64;nihalpasham</sub></td>
+<td align="right"><b>383</b></td>
+<td align="right">45</td>
+<td><sub>Dubai, UAE</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/tschm"><img src="https://avatars.githubusercontent.com/u/2046079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tschm"><b>Thomas Schmelzer</b></a><br><sub>&#64;tschm</sub></td>
 <td align="right"><b>382</b></td>
 <td align="right">111</td>
 <td><sub>Abu Dhabi, United Arab Emirates</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/nihalpasham"><img src="https://avatars.githubusercontent.com/u/20253082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihalpasham"><b>nihalpasham</b></a><br><sub>&#64;nihalpasham</sub></td>
-<td align="right"><b>382</b></td>
-<td align="right">45</td>
-<td><sub>Dubai, UAE</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -612,57 +612,57 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Muhammad-Naveed704"><img src="https://avatars.githubusercontent.com/u/107260698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhammad-Naveed704"><b>Muhammad Naveed</b></a><br><sub>&#64;Muhammad-Naveed704</sub></td>
-<td align="right"><b>327</b></td>
-<td align="right">65</td>
-<td><sub>UAE</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/shalaka-silva"><img src="https://avatars.githubusercontent.com/u/60376231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shalaka-silva"><b>Shalaka Deshan Silva</b></a><br><sub>&#64;shalaka-silva</sub></td>
-<td align="right"><b>324</b></td>
+<td align="right"><b>325</b></td>
 <td align="right">59</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/ayush221b"><img src="https://avatars.githubusercontent.com/u/23174203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayush221b"><b>Ayush Shekhar</b></a><br><sub>&#64;ayush221b</sub></td>
 <td align="right"><b>323</b></td>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><sub>Dubai, UAE</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/Muhammad-Naveed704"><img src="https://avatars.githubusercontent.com/u/107260698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhammad-Naveed704"><b>Muhammad Naveed</b></a><br><sub>&#64;Muhammad-Naveed704</sub></td>
+<td align="right"><b>320</b></td>
+<td align="right">65</td>
+<td><sub>UAE</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/echo724"><img src="https://avatars.githubusercontent.com/u/50057022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/echo724"><b>Eun-chan Cho</b></a><br><sub>&#64;echo724</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">70</td>
-<td><sub>Dubai, UAE</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/weatherapicom"><img src="https://avatars.githubusercontent.com/u/56739192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weatherapicom"><b>weatherapi.com</b></a><br><sub>&#64;weatherapicom</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">17</td>
 <td><sub>Dubai</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/SabithPkcMnr"><img src="https://avatars.githubusercontent.com/u/19226563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SabithPkcMnr"><b>Sabith Pkc Mnr</b></a><br><sub>&#64;SabithPkcMnr</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">47</td>
 <td><sub>Abu Dhabi, UAE</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/emmanuel-martin"><img src="https://avatars.githubusercontent.com/u/28932225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuel-martin"><b>Emmanuel Martin</b></a><br><sub>&#64;emmanuel-martin</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">7</td>
 <td><sub>Dubai, United Arab Emirates</sub></td>
 </tr>
 <tr>
+<td align="right">91</td>
+<td><a href="https://github.com/echo724"><img src="https://avatars.githubusercontent.com/u/50057022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/echo724"><b>Eun-chan Cho</b></a><br><sub>&#64;echo724</sub></td>
+<td align="right"><b>317</b></td>
+<td align="right">70</td>
+<td><sub>Dubai, UAE</sub></td>
+</tr>
+<tr>
 <td align="right">92</td>
 <td><a href="https://github.com/JinyangWang27"><img src="https://avatars.githubusercontent.com/u/42408214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JinyangWang27"><b>Jinyang</b></a><br><sub>&#64;JinyangWang27</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>305</b></td>
 <td align="right">46</td>
 <td><sub>UAE</sub></td>
 </tr>
@@ -755,7 +755,7 @@
 | 121 | [Olamilekan Ibrahim](https://github.com/codinger41) <sub>&#64;codinger41</sub> | **251** | 68 | <sub>Dubai, UAE</sub> |
 | 122 | [Dhruv Bhanushali](https://github.com/dhruvkb) <sub>&#64;dhruvkb</sub> | **251** | 34 | <sub>Dubai, UAE</sub> |
 | 123 | [Rahul Sethuram](https://github.com/rhlsthrm) <sub>&#64;rhlsthrm</sub> | **250** | 83 | <sub>Dubai, UAE</sub> |
-| 124 | [Dhruv Baldawa](https://github.com/dhruvbaldawa) <sub>&#64;dhruvbaldawa</sub> | **248** | 92 | <sub>Dubai, UAE</sub> |
+| 124 | [Dhruv Baldawa](https://github.com/dhruvbaldawa) <sub>&#64;dhruvbaldawa</sub> | **248** | 93 | <sub>Dubai, UAE</sub> |
 | 125 | [DenizParlak](https://github.com/DenizParlak) <sub>&#64;DenizParlak</sub> | **247** | 46 | <sub>Dubai</sub> |
 | 126 | [Dani El-Ayyass](https://github.com/dayyass) <sub>&#64;dayyass</sub> | **246** | 38 | <sub>Dubai, UAE</sub> |
 | 127 | [TechRate](https://github.com/TechRate) <sub>&#64;TechRate</sub> | **246** | 2 | <sub>Dubai, UAE</sub> |
@@ -768,15 +768,15 @@
 | 134 | [Alan Binu](https://github.com/AlanBinu007) <sub>&#64;AlanBinu007</sub> | **236** | 196 | <sub>Dubai - United Arab Emirates</sub> |
 | 135 | [Essehemy](https://github.com/MohammedEssehemy) <sub>&#64;MohammedEssehemy</sub> | **235** | 115 | <sub>Dubai, UAE.</sub> |
 | 136 | [Louis Owen](https://github.com/louisowen6) <sub>&#64;louisowen6</sub> | **229** | 31 | <sub>Dubai, UAE</sub> |
-| 137 | [Bill Wang](https://github.com/billhhh) <sub>&#64;billhhh</sub> | **228** | 122 | <sub>UAE</sub> |
-| 138 | [Mikhail Melnik](https://github.com/ZumZoom) <sub>&#64;ZumZoom</sub> | **228** | 20 | <sub>UAE</sub> |
-| 139 | [Guendeli Omar](https://github.com/Guendeli) <sub>&#64;Guendeli</sub> | **227** | 68 | <sub>Abu Dhabi - UAE</sub> |
-| 140 | [Taha Debih](https://github.com/tahadebih) <sub>&#64;tahadebih</sub> | **227** | 23 | <sub>Dubai, UAE</sub> |
-| 141 | [Mohammad Abir Abbas aka uknowwhoab1r](https://github.com/mdabir1203) <sub>&#64;mdabir1203</sub> | **225** | 92 | <sub>Dubai</sub> |
-| 142 | [Ankit](https://github.com/codeaprendiz) <sub>&#64;codeaprendiz</sub> | **225** | 15 | <sub>Dubai</sub> |
-| 143 | [Rich Sonic](https://github.com/RICHSONIC) <sub>&#64;RICHSONIC</sub> | **224** | 15 | <sub>Dubai,AE</sub> |
-| 144 | [Kim Mintae](https://github.com/ibare) <sub>&#64;ibare</sub> | **223** | 153 | <sub>Dubai, UAE</sub> |
-| 145 | [Lin Kayser](https://github.com/LinKayser) <sub>&#64;LinKayser</sub> | **223** | 3 | <sub>Dubai, UAE</sub> |
+| 137 | [Mikhail Melnik](https://github.com/ZumZoom) <sub>&#64;ZumZoom</sub> | **229** | 20 | <sub>UAE</sub> |
+| 138 | [Bill Wang](https://github.com/billhhh) <sub>&#64;billhhh</sub> | **228** | 122 | <sub>UAE</sub> |
+| 139 | [Guendeli Omar](https://github.com/Guendeli) <sub>&#64;Guendeli</sub> | **227** | 65 | <sub>Abu Dhabi - UAE</sub> |
+| 140 | [Mohammad Abir Abbas aka uknowwhoab1r](https://github.com/mdabir1203) <sub>&#64;mdabir1203</sub> | **225** | 92 | <sub>Dubai</sub> |
+| 141 | [Ankit](https://github.com/codeaprendiz) <sub>&#64;codeaprendiz</sub> | **225** | 15 | <sub>Dubai</sub> |
+| 142 | [Rich Sonic](https://github.com/RICHSONIC) <sub>&#64;RICHSONIC</sub> | **224** | 15 | <sub>Dubai,AE</sub> |
+| 143 | [Kim Mintae](https://github.com/ibare) <sub>&#64;ibare</sub> | **223** | 153 | <sub>Dubai, UAE</sub> |
+| 144 | [Lin Kayser](https://github.com/LinKayser) <sub>&#64;LinKayser</sub> | **223** | 3 | <sub>Dubai, UAE</sub> |
+| 145 | [Taha Debih](https://github.com/tahadebih) <sub>&#64;tahadebih</sub> | **221** | 23 | <sub>Dubai, UAE</sub> |
 | 146 | [Sajjad hassanzadeh (Sage)](https://github.com/Hassanzadeh-sd) <sub>&#64;Hassanzadeh-sd</sub> | **220** | 39 | <sub>Dubai</sub> |
 | 147 | [Ar3love](https://github.com/arelove) <sub>&#64;arelove</sub> | **219** | 19 | <sub>dubai</sub> |
 | 148 | [Kumail Hunaid](https://github.com/kumailht) <sub>&#64;kumailht</sub> | **216** | 10 | <sub>Dubai, UAE</sub> |
@@ -968,20 +968,20 @@
 | 326 | [DeadPackets](https://github.com/DeadPackets) <sub>&#64;DeadPackets</sub> | **114** | 46 | <sub>Dubai, United Arab Emirates</sub> |
 | 327 | [de](https://github.com/de-pesh) <sub>&#64;de-pesh</sub> | **113** | 39 | <sub>Dubai</sub> |
 | 328 | [Ali Zahid](https://github.com/alizahid) <sub>&#64;alizahid</sub> | **112** | 50 | <sub>Dubai</sub> |
-| 329 | [Ralph Rallion Laynes](https://github.com/rallion90) <sub>&#64;rallion90</sub> | **112** | 17 | <sub>Dubai, United Arab Emirates</sub> |
-| 330 | [Ali H. Askar](https://github.com/alihaskar) <sub>&#64;alihaskar</sub> | **111** | 713 | <sub>Dubai</sub> |
-| 331 | [Matteo Gobbi](https://github.com/matteogobbi) <sub>&#64;matteogobbi</sub> | **111** | 95 | <sub>Dubai</sub> |
-| 332 | [Neil Jagdish Patel](https://github.com/njpatel) <sub>&#64;njpatel</sub> | **111** | 69 | <sub>Dubai, United Arab Emirates</sub> |
-| 333 | [Maxime](https://github.com/ctsmax) <sub>&#64;ctsmax</sub> | **111** | 3 | <sub>United Arab Emirates</sub> |
-| 334 | [Yousaf K Hamza](https://github.com/yousafkhamza) <sub>&#64;yousafkhamza</sub> | **109** | 84 | <sub>United Arab Emirates</sub> |
-| 335 | [Vanxh](https://github.com/vanxh) <sub>&#64;vanxh</sub> | **109** | 63 | <sub>Dubai</sub> |
-| 336 | [Gantavya Malviya](https://github.com/gantavyamalviya) <sub>&#64;gantavyamalviya</sub> | **109** | 33 | <sub>Dubai, UAE</sub> |
-| 337 | [Ghaiath Abdoush](https://github.com/Gab-182) <sub>&#64;Gab-182</sub> | **109** | 27 | <sub>Abu Dhabi, UAE</sub> |
-| 338 | [Miro Mannino](https://github.com/miromannino) <sub>&#64;miromannino</sub> | **109** | 23 | <sub>Dubai</sub> |
-| 339 | [khurrum qureshi](https://github.com/khurrumqureshi) <sub>&#64;khurrumqureshi</sub> | **109** | 14 | <sub>dubai,uae</sub> |
-| 340 | [Haonan Li](https://github.com/haonan-li) <sub>&#64;haonan-li</sub> | **109** | 10 | <sub>Abu Dhabi, UAE</sub> |
-| 341 | [Alex Kadyrov](https://github.com/gruz0) <sub>&#64;gruz0</sub> | **108** | 45 | <sub>Dubai</sub> |
-| 342 | [Abdullah Deshmukh](https://github.com/abd99) <sub>&#64;abd99</sub> | **108** | 34 | <sub>Dubai, UAE</sub> |
+| 329 | [Ali H. Askar](https://github.com/alihaskar) <sub>&#64;alihaskar</sub> | **111** | 713 | <sub>Dubai</sub> |
+| 330 | [Matteo Gobbi](https://github.com/matteogobbi) <sub>&#64;matteogobbi</sub> | **111** | 95 | <sub>Dubai</sub> |
+| 331 | [Neil Jagdish Patel](https://github.com/njpatel) <sub>&#64;njpatel</sub> | **111** | 69 | <sub>Dubai, United Arab Emirates</sub> |
+| 332 | [Maxime](https://github.com/ctsmax) <sub>&#64;ctsmax</sub> | **111** | 3 | <sub>United Arab Emirates</sub> |
+| 333 | [Yousaf K Hamza](https://github.com/yousafkhamza) <sub>&#64;yousafkhamza</sub> | **109** | 84 | <sub>United Arab Emirates</sub> |
+| 334 | [Vanxh](https://github.com/vanxh) <sub>&#64;vanxh</sub> | **109** | 63 | <sub>Dubai</sub> |
+| 335 | [Gantavya Malviya](https://github.com/gantavyamalviya) <sub>&#64;gantavyamalviya</sub> | **109** | 33 | <sub>Dubai, UAE</sub> |
+| 336 | [Ghaiath Abdoush](https://github.com/Gab-182) <sub>&#64;Gab-182</sub> | **109** | 27 | <sub>Abu Dhabi, UAE</sub> |
+| 337 | [Miro Mannino](https://github.com/miromannino) <sub>&#64;miromannino</sub> | **109** | 23 | <sub>Dubai</sub> |
+| 338 | [khurrum qureshi](https://github.com/khurrumqureshi) <sub>&#64;khurrumqureshi</sub> | **109** | 14 | <sub>dubai,uae</sub> |
+| 339 | [Haonan Li](https://github.com/haonan-li) <sub>&#64;haonan-li</sub> | **109** | 10 | <sub>Abu Dhabi, UAE</sub> |
+| 340 | [Alex Kadyrov](https://github.com/gruz0) <sub>&#64;gruz0</sub> | **108** | 45 | <sub>Dubai</sub> |
+| 341 | [Abdullah Deshmukh](https://github.com/abd99) <sub>&#64;abd99</sub> | **108** | 34 | <sub>Dubai, UAE</sub> |
+| 342 | [Ralph Rallion Laynes](https://github.com/rallion90) <sub>&#64;rallion90</sub> | **108** | 17 | <sub>Dubai, United Arab Emirates</sub> |
 | 343 | [Nikolai](https://github.com/khramkov) <sub>&#64;khramkov</sub> | **108** | 4 | <sub>UAE</sub> |
 | 344 | [Robson Cezario](https://github.com/robsoncezario) <sub>&#64;robsoncezario</sub> | **108** | 3 | <sub>United Arab Emirates</sub> |
 | 345 | [Moses Paul R](https://github.com/iammosespaulr) <sub>&#64;iammosespaulr</sub> | **106** | 316 | <sub>Dubai, UAE</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,215 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,212 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 1 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

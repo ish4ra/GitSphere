@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/V-i-x-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V-i-x-x/Offsec-Certification-Resources"><b>V-i-x-x/Offsec-Certification-Resources</b></a><br><sub>Learning resources and external resources to help you prepare for your offsec certifications</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">16</td>
 <td>PowerShell</td>
 </tr>
@@ -744,7 +744,7 @@
 | C | 4 | ██▏ | 310 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |
 | Swift | 3 | █▋ | 745 | #6 <a href="https://github.com/RaffiKian/RKCalendar">RaffiKian/RKCalendar</a> |
 | Jupyter Notebook | 3 | █▋ | 177 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |
-| PowerShell | 2 | █▏ | 463 | #8 <a href="https://github.com/V-i-x-x/AMSI-WRITE-RAID-BYPASS">V-i-x-x/AMSI-WRITE-RAID-BYPASS</a> |
+| PowerShell | 2 | █▏ | 464 | #8 <a href="https://github.com/V-i-x-x/AMSI-WRITE-RAID-BYPASS">V-i-x-x/AMSI-WRITE-RAID-BYPASS</a> |
 | Java | 2 | █▏ | 311 | #10 <a href="https://github.com/hadiidbouk/ChartProgressBar-Android">hadiidbouk/ChartProgressBar-Android</a> |
 | Objective-C | 2 | █▏ | 291 | #9 <a href="https://github.com/FouadRaheb/AppData">FouadRaheb/AppData</a> |
 | C# | 2 | █▏ | 241 | #17 <a href="https://github.com/jihadkhawaja/Egroo">jihadkhawaja/Egroo</a> |

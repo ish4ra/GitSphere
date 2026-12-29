@@ -951,34 +951,34 @@
 | 115 | [Sonam Wangchuk](https://github.com/SonamWangchuk77jr) <sub>&#64;SonamWangchuk77jr</sub> | **20** | 20 | 0 | 0 | 0 |
 | 116 | [Tshering Norphel](https://github.com/N0rphel) <sub>&#64;N0rphel</sub> | **20** | 15 | 1 | 0 | 0 |
 | 117 | [Sangay Wangchen](https://github.com/sangay84-leof) <sub>&#64;sangay84-leof</sub> | **20** | 14 | 0 | 0 | 0 |
-| 118 | [Nanda Kumar Gurung](https://github.com/Nanda-maker) <sub>&#64;Nanda-maker</sub> | **19** | 18 | 0 | 0 | 0 |
-| 119 | [Tenzin Jigme](https://github.com/tenzinjigme576) <sub>&#64;tenzinjigme576</sub> | **19** | 13 | 0 | 0 | 0 |
-| 120 | [Nidup Dorji](https://github.com/Nidup21) <sub>&#64;Nidup21</sub> | **19** | 6 | 0 | 0 | 0 |
-| 121 | [Tshering Nidup](https://github.com/nidupt8050-source) <sub>&#64;nidupt8050-source</sub> | **19** | 3 | 1 | 0 | 3 |
-| 122 | [palden](https://github.com/PaldenDuckpa) <sub>&#64;PaldenDuckpa</sub> | **18** | 18 | 0 | 0 | 0 |
-| 123 | [Budhi Man Gurung](https://github.com/budhi-98) <sub>&#64;budhi-98</sub> | **18** | 17 | 0 | 0 | 0 |
-| 124 | [Karma T.](https://github.com/ktyangden) <sub>&#64;ktyangden</sub> | **18** | 15 | 0 | 0 | 0 |
-| 125 | [Saidpiece Architects](https://github.com/saidpiecearchitect-jpg) <sub>&#64;saidpiecearchitect-jpg</sub> | **18** | 15 | 1 | 0 | 0 |
-| 126 | [Pema Dorji Sherpa](https://github.com/PemaRekdenDorjee) <sub>&#64;PemaRekdenDorjee</sub> | **18** | 13 | 0 | 0 | 0 |
-| 127 | [Dracula!](https://github.com/dorjithinley120-star) <sub>&#64;dorjithinley120-star</sub> | **18** | 12 | 0 | 0 | 0 |
-| 128 | [Pema Rinchen](https://github.com/PrimeRin) <sub>&#64;PrimeRin</sub> | **18** | 6 | 10 | 0 | 0 |
-| 129 | [Chokila](https://github.com/chokila) <sub>&#64;chokila</sub> | **17** | 16 | 0 | 0 | 0 |
-| 130 | [Sonam Dorji](https://github.com/sonamd55solution-maker) <sub>&#64;sonamd55solution-maker</sub> | **17** | 14 | 0 | 0 | 0 |
-| 131 | [Ugyen Wangda Gyeltshen](https://github.com/ugy420) <sub>&#64;ugy420</sub> | **17** | 13 | 0 | 0 | 0 |
-| 132 | [Ugyen Tshering](https://github.com/uksrim) <sub>&#64;uksrim</sub> | **17** | 12 | 0 | 0 | 0 |
-| 133 | [Sangay Wangdi](https://github.com/devsangay) <sub>&#64;devsangay</sub> | **16** | 14 | 0 | 0 | 0 |
-| 134 | [Bikash Pradhan](https://github.com/vkaaspradhan) <sub>&#64;vkaaspradhan</sub> | **16** | 11 | 0 | 0 | 0 |
-| 135 | [Kuenzang Choden](https://github.com/KuenzangChoden) <sub>&#64;KuenzangChoden</sub> | **16** | 0 | 0 | 15 | 0 |
-| 136 | [Tshering Nidup](https://github.com/Tshering-Nidup) <sub>&#64;Tshering-Nidup</sub> | **15** | 14 | 0 | 0 | 0 |
-| 137 | [Jigme Tenzin Chogyel](https://github.com/JigmeTenzinChogyel) <sub>&#64;JigmeTenzinChogyel</sub> | **15** | 13 | 0 | 0 | 0 |
-| 138 | [Ngawang Zepa](https://github.com/nzepatdb) <sub>&#64;nzepatdb</sub> | **15** | 12 | 3 | 0 | 0 |
-| 139 | [Pema Dorji](https://github.com/Payjri) <sub>&#64;Payjri</sub> | **15** | 11 | 1 | 0 | 0 |
-| 140 | [kesab pokrel](https://github.com/Kesabpokrel) <sub>&#64;Kesabpokrel</sub> | **15** | 8 | 0 | 0 | 0 |
-| 141 | [Ugyen Tshering](https://github.com/ugyenn-tsheringg) <sub>&#64;ugyenn-tsheringg</sub> | **14** | 11 | 0 | 0 | 0 |
-| 142 | [Fox Kong](https://github.com/Foxkongshoyoo) <sub>&#64;Foxkongshoyoo</sub> | **14** | 11 | 1 | 0 | 0 |
-| 143 | [KINZANG DORJI](https://github.com/kinzang2003) <sub>&#64;kinzang2003</sub> | **14** | 10 | 0 | 0 | 0 |
-| 144 | [Pema Thinley](https://github.com/pemathinley13) <sub>&#64;pemathinley13</sub> | **14** | 10 | 0 | 0 | 0 |
-| 145 | [Bhuwan Gurung](https://github.com/bhuwang279) <sub>&#64;bhuwang279</sub> | **13** | 12 | 0 | 0 | 0 |
+| 118 | [Tenzin Jigme](https://github.com/tenzinjigme576) <sub>&#64;tenzinjigme576</sub> | **19** | 13 | 0 | 0 | 0 |
+| 119 | [Nidup Dorji](https://github.com/Nidup21) <sub>&#64;Nidup21</sub> | **19** | 6 | 0 | 0 | 0 |
+| 120 | [Tshering Nidup](https://github.com/nidupt8050-source) <sub>&#64;nidupt8050-source</sub> | **19** | 3 | 1 | 0 | 3 |
+| 121 | [palden](https://github.com/PaldenDuckpa) <sub>&#64;PaldenDuckpa</sub> | **18** | 18 | 0 | 0 | 0 |
+| 122 | [Budhi Man Gurung](https://github.com/budhi-98) <sub>&#64;budhi-98</sub> | **18** | 17 | 0 | 0 | 0 |
+| 123 | [Karma T.](https://github.com/ktyangden) <sub>&#64;ktyangden</sub> | **18** | 15 | 0 | 0 | 0 |
+| 124 | [Saidpiece Architects](https://github.com/saidpiecearchitect-jpg) <sub>&#64;saidpiecearchitect-jpg</sub> | **18** | 15 | 1 | 0 | 0 |
+| 125 | [Pema Dorji Sherpa](https://github.com/PemaRekdenDorjee) <sub>&#64;PemaRekdenDorjee</sub> | **18** | 13 | 0 | 0 | 0 |
+| 126 | [Dracula!](https://github.com/dorjithinley120-star) <sub>&#64;dorjithinley120-star</sub> | **18** | 12 | 0 | 0 | 0 |
+| 127 | [Pema Rinchen](https://github.com/PrimeRin) <sub>&#64;PrimeRin</sub> | **18** | 6 | 10 | 0 | 0 |
+| 128 | [Chokila](https://github.com/chokila) <sub>&#64;chokila</sub> | **17** | 16 | 0 | 0 | 0 |
+| 129 | [Sonam Dorji](https://github.com/sonamd55solution-maker) <sub>&#64;sonamd55solution-maker</sub> | **17** | 14 | 0 | 0 | 0 |
+| 130 | [Ugyen Wangda Gyeltshen](https://github.com/ugy420) <sub>&#64;ugy420</sub> | **17** | 13 | 0 | 0 | 0 |
+| 131 | [Ugyen Tshering](https://github.com/uksrim) <sub>&#64;uksrim</sub> | **17** | 12 | 0 | 0 | 0 |
+| 132 | [Sangay Wangdi](https://github.com/devsangay) <sub>&#64;devsangay</sub> | **16** | 14 | 0 | 0 | 0 |
+| 133 | [Bikash Pradhan](https://github.com/vkaaspradhan) <sub>&#64;vkaaspradhan</sub> | **16** | 11 | 0 | 0 | 0 |
+| 134 | [Kuenzang Choden](https://github.com/KuenzangChoden) <sub>&#64;KuenzangChoden</sub> | **16** | 0 | 0 | 15 | 0 |
+| 135 | [Tshering Nidup](https://github.com/Tshering-Nidup) <sub>&#64;Tshering-Nidup</sub> | **15** | 14 | 0 | 0 | 0 |
+| 136 | [Jigme Tenzin Chogyel](https://github.com/JigmeTenzinChogyel) <sub>&#64;JigmeTenzinChogyel</sub> | **15** | 13 | 0 | 0 | 0 |
+| 137 | [Ngawang Zepa](https://github.com/nzepatdb) <sub>&#64;nzepatdb</sub> | **15** | 12 | 3 | 0 | 0 |
+| 138 | [Pema Dorji](https://github.com/Payjri) <sub>&#64;Payjri</sub> | **15** | 11 | 1 | 0 | 0 |
+| 139 | [kesab pokrel](https://github.com/Kesabpokrel) <sub>&#64;Kesabpokrel</sub> | **15** | 8 | 0 | 0 | 0 |
+| 140 | [Ugyen Tshering](https://github.com/ugyenn-tsheringg) <sub>&#64;ugyenn-tsheringg</sub> | **14** | 11 | 0 | 0 | 0 |
+| 141 | [Fox Kong](https://github.com/Foxkongshoyoo) <sub>&#64;Foxkongshoyoo</sub> | **14** | 11 | 1 | 0 | 0 |
+| 142 | [KINZANG DORJI](https://github.com/kinzang2003) <sub>&#64;kinzang2003</sub> | **14** | 10 | 0 | 0 | 0 |
+| 143 | [Pema Thinley](https://github.com/pemathinley13) <sub>&#64;pemathinley13</sub> | **14** | 10 | 0 | 0 | 0 |
+| 144 | [Bhuwan Gurung](https://github.com/bhuwang279) <sub>&#64;bhuwang279</sub> | **13** | 12 | 0 | 0 | 0 |
+| 145 | [Nanda Kumar Gurung](https://github.com/Nanda-maker) <sub>&#64;Nanda-maker</sub> | **13** | 12 | 0 | 0 | 0 |
 | 146 | [NAVIN KAFLAY](https://github.com/webnuk) <sub>&#64;webnuk</sub> | **13** | 12 | 0 | 0 | 0 |
 | 147 | [Pema Galey](https://github.com/pemagaley) <sub>&#64;pemagaley</sub> | **13** | 10 | 0 | 0 | 0 |
 | 148 | [Tenzin Chophel](https://github.com/chopheltenzin36) <sub>&#64;chopheltenzin36</sub> | **13** | 8 | 0 | 0 | 0 |
@@ -1192,7 +1192,7 @@
 | 🥇 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **226** | #11 |
 | 🥈 | [Karma Zoepa Yoezer](https://github.com/Kzoeps) <sub>&#64;Kzoeps</sub> | **69** | #2 |
 | 🥉 | [Nyendrak Yoezer Zangmo](https://github.com/Ny3ndrak) <sub>&#64;Ny3ndrak</sub> | **24** | #17 |
-| 4 | [Kuenzang Choden](https://github.com/KuenzangChoden) <sub>&#64;KuenzangChoden</sub> | **15** | #135 |
+| 4 | [Kuenzang Choden](https://github.com/KuenzangChoden) <sub>&#64;KuenzangChoden</sub> | **15** | #134 |
 | 5 | [Karma Wangchuk Titung](https://github.com/karma96-WT) <sub>&#64;karma96-WT</sub> | **13** | #25 |
 | 6 | [SALIM PRADHAN](https://github.com/salim-bt) <sub>&#64;salim-bt</sub> | **13** | #83 |
 | 7 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **4** | #40 |
@@ -1216,7 +1216,7 @@
 | 7 | [Karma Wangchuk Titung](https://github.com/karma96-WT) <sub>&#64;karma96-WT</sub> | **3** | #25 |
 | 8 | [Chetan Timsina](https://github.com/ChetanTimsina) <sub>&#64;ChetanTimsina</sub> | **3** | #30 |
 | 9 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **3** | #40 |
-| 10 | [Tshering Nidup](https://github.com/nidupt8050-source) <sub>&#64;nidupt8050-source</sub> | **3** | #121 |
+| 10 | [Tshering Nidup](https://github.com/nidupt8050-source) <sub>&#64;nidupt8050-source</sub> | **3** | #120 |
 
 </details>
 

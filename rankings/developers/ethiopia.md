@@ -753,19 +753,19 @@
 | 119 | [Sentayhu berhanu](https://github.com/sentayhu19) <sub>&#64;sentayhu19</sub> | **110** | 81 | <sub>Addis Ababa, Ethiopia</sub> |
 | 120 | [Jemal Tilahun](https://github.com/Jemal-Tilahun) <sub>&#64;Jemal-Tilahun</sub> | **110** | 18 | <sub>Ethiopia</sub> |
 | 121 | [Mejid](https://github.com/netcrawlerr) <sub>&#64;netcrawlerr</sub> | **109** | 38 | <sub>Addis Ababa</sub> |
-| 122 | [Bereket Gebredingle](https://github.com/Bereket-G) <sub>&#64;Bereket-G</sub> | **106** | 74 | <sub>Ethiopia</sub> |
-| 123 | [Yohannes Haile](https://github.com/yohannescodes) <sub>&#64;yohannescodes</sub> | **106** | 47 | <sub>Addis Ababa</sub> |
-| 124 | [natanim](https://github.com/natanim-kemal) <sub>&#64;natanim-kemal</sub> | **106** | 42 | <sub>Addis Ababa, Ethiopia</sub> |
-| 125 | [Mubarek Seid Juhar](https://github.com/mubareksd) <sub>&#64;mubareksd</sub> | **106** | 24 | <sub>Addis Ababa, Ethiopia</sub> |
-| 126 | [Tsegaselassie Tadesse](https://github.com/tsega) <sub>&#64;tsega</sub> | **105** | 66 | <sub>Addis Ababa, Ethiopia</sub> |
-| 127 | [Robel Biruk](https://github.com/Robibiruk) <sub>&#64;Robibiruk</sub> | **105** | 34 | <sub>Addis Ababa, Ethiopia</sub> |
-| 128 | [dagne aydenfu](https://github.com/DagneMan123) <sub>&#64;DagneMan123</sub> | **105** | 27 | <sub>Ethiopia</sub> |
+| 122 | [natanim](https://github.com/natanim-kemal) <sub>&#64;natanim-kemal</sub> | **107** | 42 | <sub>Addis Ababa, Ethiopia</sub> |
+| 123 | [Bereket Gebredingle](https://github.com/Bereket-G) <sub>&#64;Bereket-G</sub> | **106** | 74 | <sub>Ethiopia</sub> |
+| 124 | [Yohannes Haile](https://github.com/yohannescodes) <sub>&#64;yohannescodes</sub> | **106** | 47 | <sub>Addis Ababa</sub> |
+| 125 | [dagne aydenfu](https://github.com/DagneMan123) <sub>&#64;DagneMan123</sub> | **106** | 27 | <sub>Ethiopia</sub> |
+| 126 | [Mubarek Seid Juhar](https://github.com/mubareksd) <sub>&#64;mubareksd</sub> | **106** | 24 | <sub>Addis Ababa, Ethiopia</sub> |
+| 127 | [Aklilu Tamirat](https://github.com/ake144) <sub>&#64;ake144</sub> | **105** | 96 | <sub>Ethiopia</sub> |
+| 128 | [Tsegaselassie Tadesse](https://github.com/tsega) <sub>&#64;tsega</sub> | **105** | 66 | <sub>Addis Ababa, Ethiopia</sub> |
 | 129 | [Sifhoran Regassa](https://github.com/sidocoder) <sub>&#64;sidocoder</sub> | **105** | 26 | <sub>Adama,Ethiopia</sub> |
 | 130 | [Asmelash Girmay](https://github.com/agmesele) <sub>&#64;agmesele</sub> | **105** | 9 | <sub>Mekelle</sub> |
-| 131 | [Aklilu Tamirat](https://github.com/ake144) <sub>&#64;ake144</sub> | **104** | 96 | <sub>Ethiopia</sub> |
-| 132 | [Eyob Tariku](https://github.com/eyobofficial) <sub>&#64;eyobofficial</sub> | **103** | 76 | <sub>Addis Ababa, Ethiopia</sub> |
-| 133 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **103** | 72 | <sub>Ethiopia</sub> |
-| 134 | [sintayew gashaw](https://github.com/Sintayew4) <sub>&#64;Sintayew4</sub> | **103** | 40 | <sub>ethiopia</sub> |
+| 131 | [sintayew gashaw](https://github.com/Sintayew4) <sub>&#64;Sintayew4</sub> | **104** | 40 | <sub>ethiopia</sub> |
+| 132 | [Robel Biruk](https://github.com/Robibiruk) <sub>&#64;Robibiruk</sub> | **104** | 34 | <sub>Addis Ababa, Ethiopia</sub> |
+| 133 | [Eyob Tariku](https://github.com/eyobofficial) <sub>&#64;eyobofficial</sub> | **103** | 76 | <sub>Addis Ababa, Ethiopia</sub> |
+| 134 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **103** | 72 | <sub>Ethiopia</sub> |
 | 135 | [Henok Samson](https://github.com/enochCodes) <sub>&#64;enochCodes</sub> | **102** | 86 | <sub>Addis Ababa, Ethiopia</sub> |
 | 136 | [Fantahun Fekadu](https://github.com/FANIMAN) <sub>&#64;FANIMAN</sub> | **102** | 64 | <sub>Addis Ababa, Ethiopia</sub> |
 | 137 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,265 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,262 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 15 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

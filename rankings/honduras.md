@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 926</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/vl4dt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vl4dt/godot-skills"><b>vl4dt/godot-skills</b></a><br><sub>Godot 4.x game development skills for AI coding agents. 12 specialized skills covering GDScript, C#, physics, animation…</sub></td>
-<td align="right"><b>54</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>

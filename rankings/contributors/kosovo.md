@@ -1029,22 +1029,22 @@
 | 193 | [Eron Maksuti](https://github.com/EronMaksuti) <sub>&#64;EronMaksuti</sub> | **58** | 44 | 12 | 0 | 0 |
 | 194 | [mello](https://github.com/melloisaac) <sub>&#64;melloisaac</sub> | **57** | 50 | 6 | 0 | 0 |
 | 195 | [Drinor Berisha](https://github.com/drinorberisha) <sub>&#64;drinorberisha</sub> | **57** | 49 | 1 | 0 | 0 |
-| 196 | [Kastriot Aliu](https://github.com/askoti) <sub>&#64;askoti</sub> | **57** | 45 | 0 | 0 | 0 |
-| 197 | [Besiana Dauti](https://github.com/BesianaDauti) <sub>&#64;BesianaDauti</sub> | **57** | 43 | 5 | 0 | 0 |
+| 196 | [Enes Shala](https://github.com/enesshala) <sub>&#64;enesshala</sub> | **57** | 48 | 3 | 0 | 0 |
+| 197 | [Kastriot Aliu](https://github.com/askoti) <sub>&#64;askoti</sub> | **57** | 45 | 0 | 0 | 0 |
 | 198 | [Egzon Arifi](https://github.com/EgzonArifi) <sub>&#64;EgzonArifi</sub> | **57** | 38 | 10 | 5 | 1 |
 | 199 | [Benjamin Tahiri](https://github.com/benyal) <sub>&#64;benyal</sub> | **56** | 54 | 0 | 0 | 0 |
 | 200 | [Shkelqim Maxharraj](https://github.com/ShkelqimMaxh) <sub>&#64;ShkelqimMaxh</sub> | **56** | 53 | 0 | 0 | 0 |
-| 201 | [Enes Shala](https://github.com/enesshala) <sub>&#64;enesshala</sub> | **56** | 48 | 3 | 0 | 0 |
-| 202 | [Durim Kryeziu](https://github.com/durimkryeziu) <sub>&#64;durimkryeziu</sub> | **56** | 47 | 4 | 3 | 0 |
-| 203 | [Brutiv](https://github.com/brutiv) <sub>&#64;brutiv</sub> | **55** | 50 | 0 | 0 | 0 |
-| 204 | [Etnik Beqiri](https://github.com/etnikbeqiri1) <sub>&#64;etnikbeqiri1</sub> | **55** | 50 | 2 | 0 | 1 |
-| 205 | [fatlum bajrami](https://github.com/fatlumib) <sub>&#64;fatlumib</sub> | **55** | 46 | 5 | 1 | 0 |
-| 206 | [bardhideveloper](https://github.com/bardhideveloper) <sub>&#64;bardhideveloper</sub> | **54** | 52 | 0 | 0 | 0 |
-| 207 | [Adrian Mehaj](https://github.com/adrianmehaj) <sub>&#64;adrianmehaj</sub> | **54** | 51 | 0 | 0 | 0 |
+| 201 | [Durim Kryeziu](https://github.com/durimkryeziu) <sub>&#64;durimkryeziu</sub> | **56** | 47 | 4 | 3 | 0 |
+| 202 | [Brutiv](https://github.com/brutiv) <sub>&#64;brutiv</sub> | **55** | 50 | 0 | 0 | 0 |
+| 203 | [Etnik Beqiri](https://github.com/etnikbeqiri1) <sub>&#64;etnikbeqiri1</sub> | **55** | 50 | 2 | 0 | 1 |
+| 204 | [fatlum bajrami](https://github.com/fatlumib) <sub>&#64;fatlumib</sub> | **55** | 46 | 5 | 1 | 0 |
+| 205 | [bardhideveloper](https://github.com/bardhideveloper) <sub>&#64;bardhideveloper</sub> | **54** | 52 | 0 | 0 | 0 |
+| 206 | [Adrian Mehaj](https://github.com/adrianmehaj) <sub>&#64;adrianmehaj</sub> | **54** | 51 | 0 | 0 | 0 |
+| 207 | [Geart Bojaj](https://github.com/geartt01) <sub>&#64;geartt01</sub> | **54** | 46 | 0 | 0 | 0 |
 | 208 | [Roland Lluka](https://github.com/rolandlluka) <sub>&#64;rolandlluka</sub> | **54** | 44 | 3 | 1 | 0 |
 | 209 | [27collective](https://github.com/Arian-c27) <sub>&#64;Arian-c27</sub> | **53** | 52 | 0 | 0 | 0 |
 | 210 | [Endrit Vitija](https://github.com/endritvitija) <sub>&#64;endritvitija</sub> | **53** | 47 | 3 | 0 | 0 |
-| 211 | [Geart Bojaj](https://github.com/geartt01) <sub>&#64;geartt01</sub> | **53** | 45 | 0 | 0 | 0 |
+| 211 | [Besiana Dauti](https://github.com/BesianaDauti) <sub>&#64;BesianaDauti</sub> | **53** | 40 | 5 | 0 | 0 |
 | 212 | [DrenShala](https://github.com/drenshala17) <sub>&#64;drenshala17</sub> | **53** | 40 | 0 | 0 | 9 |
 | 213 | [Ergin K](https://github.com/ergini) <sub>&#64;ergini</sub> | **53** | 39 | 3 | 0 | 2 |
 | 214 | [Aldin Dugolli](https://github.com/aldindugolli) <sub>&#64;aldindugolli</sub> | **52** | 47 | 1 | 0 | 0 |

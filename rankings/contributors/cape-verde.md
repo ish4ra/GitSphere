@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/arthurhenrique"><img src="https://avatars.githubusercontent.com/u/3329711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurhenrique"><b>Arthur Henrique</b></a><br><sub>&#64;arthurhenrique · 105 followers</sub></td>
+<td><a href="https://github.com/arthurhenrique"><img src="https://avatars.githubusercontent.com/u/3329711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurhenrique"><b>Arthur Henrique</b></a><br><sub>&#64;arthurhenrique · 106 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">67</td>
 <td align="right">42</td>
@@ -958,27 +958,27 @@
 | 122 | [Kevin Andrade](https://github.com/mindelo-code) <sub>&#64;mindelo-code</sub> | **12** | 10 | 0 | 0 | 0 |
 | 123 | [Edson Lopes](https://github.com/edsonlopes-dev) <sub>&#64;edsonlopes-dev</sub> | **12** | 9 | 0 | 0 | 0 |
 | 124 | [IBS - Ilhas Business Software](https://github.com/IBScv) <sub>&#64;IBScv</sub> | **12** | 9 | 0 | 0 | 0 |
-| 125 | [Ricardo Oliveira](https://github.com/ricard0dev) <sub>&#64;ricard0dev</sub> | **10** | 10 | 0 | 0 | 0 |
-| 126 | [Edmilson](https://github.com/Edmilson-999) <sub>&#64;Edmilson-999</sub> | **10** | 10 | 0 | 0 | 0 |
-| 127 | [Elton Moreno](https://github.com/SilvaMoreno) <sub>&#64;SilvaMoreno</sub> | **10** | 8 | 0 | 0 | 0 |
-| 128 | [&#64;alexgeogis](https://github.com/alexgeogis) <sub>&#64;alexgeogis</sub> | **10** | 8 | 0 | 0 | 0 |
-| 129 | [tequ8](https://github.com/tequ8) <sub>&#64;tequ8</sub> | **9** | 8 | 0 | 0 | 0 |
-| 130 | [Ricardo Rodrigues](https://github.com/ricardoNCrodrigues) <sub>&#64;ricardoNCrodrigues</sub> | **9** | 6 | 0 | 0 | 0 |
-| 131 | [Adilson Fernandes Monteiro](https://github.com/AdilsonRTB) <sub>&#64;AdilsonRTB</sub> | **9** | 5 | 2 | 0 | 0 |
-| 132 | [Marvin Chantre](https://github.com/MarvinChantre) <sub>&#64;MarvinChantre</sub> | **9** | 5 | 0 | 0 | 0 |
-| 133 | [Lauro Silva](https://github.com/lauro-silva44) <sub>&#64;lauro-silva44</sub> | **9** | 4 | 1 | 0 | 0 |
-| 134 | [Scott Clasen](https://github.com/sclasen) <sub>&#64;sclasen</sub> | **8** | 7 | 0 | 0 | 0 |
-| 135 | [Elvix10](https://github.com/Elvix10) <sub>&#64;Elvix10</sub> | **8** | 7 | 0 | 0 | 0 |
-| 136 | [Paulo Mota](https://github.com/PauloJuniorMota) <sub>&#64;PauloJuniorMota</sub> | **8** | 6 | 0 | 0 | 0 |
-| 137 | [Lauro Miranda](https://github.com/Lauro1) <sub>&#64;Lauro1</sub> | **8** | 0 | 0 | 0 | 0 |
-| 138 | [GiovaniSantosDev](https://github.com/GiovaniSantos9) <sub>&#64;GiovaniSantos9</sub> | **7** | 7 | 0 | 0 | 0 |
-| 139 | [Janilson M. Semedo](https://github.com/monteironet1-png) <sub>&#64;monteironet1-png</sub> | **7** | 5 | 0 | 0 | 0 |
-| 140 | [Tiago Andrade](https://github.com/TiagoSALopes) <sub>&#64;TiagoSALopes</sub> | **7** | 5 | 0 | 0 | 0 |
-| 141 | [Bernaldino centeio Fernandes](https://github.com/DevBernaldino-Fernandes) <sub>&#64;DevBernaldino-Fernandes</sub> | **7** | 4 | 0 | 0 | 0 |
-| 142 | [Nelson Djony Ramalho Alves Oliveira](https://github.com/netchon) <sub>&#64;netchon</sub> | **7** | 0 | 0 | 0 | 7 |
-| 143 | [Andy Chen](https://github.com/amazingandyyy) <sub>&#64;amazingandyyy</sub> | **6** | 5 | 0 | 0 | 1 |
-| 144 | [Erickson de Carvalho Vaz](https://github.com/EricksonVaz) <sub>&#64;EricksonVaz</sub> | **6** | 5 | 0 | 0 | 0 |
-| 145 | [Pavan Kunchala](https://github.com/Pavankunchala) <sub>&#64;Pavankunchala</sub> | **6** | 2 | 2 | 0 | 0 |
+| 125 | [Pavan Kunchala](https://github.com/Pavankunchala) <sub>&#64;Pavankunchala</sub> | **12** | 8 | 2 | 0 | 0 |
+| 126 | [Lauro Silva](https://github.com/lauro-silva44) <sub>&#64;lauro-silva44</sub> | **11** | 6 | 1 | 0 | 0 |
+| 127 | [Ricardo Oliveira](https://github.com/ricard0dev) <sub>&#64;ricard0dev</sub> | **10** | 10 | 0 | 0 | 0 |
+| 128 | [Edmilson](https://github.com/Edmilson-999) <sub>&#64;Edmilson-999</sub> | **10** | 10 | 0 | 0 | 0 |
+| 129 | [Elton Moreno](https://github.com/SilvaMoreno) <sub>&#64;SilvaMoreno</sub> | **10** | 8 | 0 | 0 | 0 |
+| 130 | [&#64;alexgeogis](https://github.com/alexgeogis) <sub>&#64;alexgeogis</sub> | **10** | 8 | 0 | 0 | 0 |
+| 131 | [tequ8](https://github.com/tequ8) <sub>&#64;tequ8</sub> | **9** | 8 | 0 | 0 | 0 |
+| 132 | [Ricardo Rodrigues](https://github.com/ricardoNCrodrigues) <sub>&#64;ricardoNCrodrigues</sub> | **9** | 6 | 0 | 0 | 0 |
+| 133 | [Adilson Fernandes Monteiro](https://github.com/AdilsonRTB) <sub>&#64;AdilsonRTB</sub> | **9** | 5 | 2 | 0 | 0 |
+| 134 | [Marvin Chantre](https://github.com/MarvinChantre) <sub>&#64;MarvinChantre</sub> | **9** | 5 | 0 | 0 | 0 |
+| 135 | [Lauro Miranda](https://github.com/Lauro1) <sub>&#64;Lauro1</sub> | **9** | 0 | 0 | 0 | 0 |
+| 136 | [Scott Clasen](https://github.com/sclasen) <sub>&#64;sclasen</sub> | **8** | 7 | 0 | 0 | 0 |
+| 137 | [Elvix10](https://github.com/Elvix10) <sub>&#64;Elvix10</sub> | **8** | 7 | 0 | 0 | 0 |
+| 138 | [Paulo Mota](https://github.com/PauloJuniorMota) <sub>&#64;PauloJuniorMota</sub> | **8** | 6 | 0 | 0 | 0 |
+| 139 | [GiovaniSantosDev](https://github.com/GiovaniSantos9) <sub>&#64;GiovaniSantos9</sub> | **7** | 7 | 0 | 0 | 0 |
+| 140 | [Janilson M. Semedo](https://github.com/monteironet1-png) <sub>&#64;monteironet1-png</sub> | **7** | 5 | 0 | 0 | 0 |
+| 141 | [Tiago Andrade](https://github.com/TiagoSALopes) <sub>&#64;TiagoSALopes</sub> | **7** | 5 | 0 | 0 | 0 |
+| 142 | [Bernaldino centeio Fernandes](https://github.com/DevBernaldino-Fernandes) <sub>&#64;DevBernaldino-Fernandes</sub> | **7** | 4 | 0 | 0 | 0 |
+| 143 | [Nelson Djony Ramalho Alves Oliveira](https://github.com/netchon) <sub>&#64;netchon</sub> | **7** | 0 | 0 | 0 | 7 |
+| 144 | [Andy Chen](https://github.com/amazingandyyy) <sub>&#64;amazingandyyy</sub> | **6** | 5 | 0 | 0 | 1 |
+| 145 | [Erickson de Carvalho Vaz](https://github.com/EricksonVaz) <sub>&#64;EricksonVaz</sub> | **6** | 5 | 0 | 0 | 0 |
 | 146 | [MrSpinola](https://github.com/JoelsonSpinola) <sub>&#64;JoelsonSpinola</sub> | **5** | 5 | 0 | 0 | 0 |
 | 147 | [Rafael Pires](https://github.com/RafaelPires06) <sub>&#64;RafaelPires06</sub> | **5** | 4 | 0 | 0 | 0 |
 | 148 | [Ailson Moreira](https://github.com/AilsonEsi) <sub>&#64;AilsonEsi</sub> | **5** | 4 | 0 | 0 | 0 |
@@ -1101,7 +1101,7 @@
 | 7 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **9** | #7 |
 | 8 | [Tiago Pires](https://github.com/tiagorspires) <sub>&#64;tiagorspires</sub> | **8** | #52 |
 | 9 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **7** | #6 |
-| 10 | [Nelson Djony Ramalho Alves Oliveira](https://github.com/netchon) <sub>&#64;netchon</sub> | **7** | #142 |
+| 10 | [Nelson Djony Ramalho Alves Oliveira](https://github.com/netchon) <sub>&#64;netchon</sub> | **7** | #143 |
 
 </details>
 

@@ -178,16 +178,16 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/KudakwasheM"><img src="https://avatars.githubusercontent.com/u/36713559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KudakwasheM"><b>Kudakwashe Masaya</b></a><br><sub>&#64;KudakwasheM</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">20</td>
+<td><a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musungare-tanaka"><b>Tanaka Musungare Wonder</b></a><br><sub>&#64;musungare-tanaka</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">58</td>
 <td><sub>Harare</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musungare-tanaka"><b>Tanaka Musungare Wonder</b></a><br><sub>&#64;musungare-tanaka</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">57</td>
+<td><a href="https://github.com/KudakwasheM"><img src="https://avatars.githubusercontent.com/u/36713559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KudakwasheM"><b>Kudakwashe Masaya</b></a><br><sub>&#64;KudakwasheM</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">20</td>
 <td><sub>Harare</sub></td>
 </tr>
 <tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,113 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,105 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

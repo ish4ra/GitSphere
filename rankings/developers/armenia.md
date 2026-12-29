@@ -474,14 +474,14 @@
 <td align="right">65</td>
 <td><a href="https://github.com/mehdiraized"><img src="https://avatars.githubusercontent.com/u/4368004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mehdiraized"><b>Mehdi Rezaei</b></a><br><sub>&#64;mehdiraized</sub></td>
 <td align="right"><b>107</b></td>
-<td align="right">205</td>
+<td align="right">206</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/isnifer"><img src="https://avatars.githubusercontent.com/u/1788245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isnifer"><b>Anton Kuznetsov</b></a><br><sub>&#64;isnifer</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">164</td>
+<td align="right">165</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
@@ -1681,8 +1681,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 39 of 135 in round 1.
+- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 9 followers.
+- **Location discovery:** term 42 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -957,19 +957,19 @@
 | 121 | [Michael Jalloh](https://github.com/Michael-Jalloh) <sub>&#64;Michael-Jalloh</sub> | **9** | 7 | 0 | 0 | 0 |
 | 122 | [omanneh03-hash](https://github.com/omanneh03-hash) <sub>&#64;omanneh03-hash</sub> | **9** | 7 | 0 | 0 | 0 |
 | 123 | [Olive](https://github.com/OLIVE107) <sub>&#64;OLIVE107</sub> | **9** | 5 | 0 | 0 | 0 |
-| 124 | [A Kamariana](https://github.com/kamariana) <sub>&#64;kamariana</sub> | **8** | 7 | 0 | 0 | 0 |
-| 125 | [Sowepullo](https://github.com/alisowe4-web) <sub>&#64;alisowe4-web</sub> | **8** | 6 | 0 | 0 | 0 |
-| 126 | [Jallow Amadou Tijan](https://github.com/Amadou1700) <sub>&#64;Amadou1700</sub> | **8** | 5 | 0 | 0 | 1 |
-| 127 | [Abubacarr Sinera](https://github.com/abubacarrsinera) <sub>&#64;abubacarrsinera</sub> | **8** | 4 | 0 | 0 | 0 |
-| 128 | [Muhammed](https://github.com/Agent957) <sub>&#64;Agent957</sub> | **7** | 5 | 0 | 0 | 0 |
-| 129 | [Amie Camara](https://github.com/amiecamara) <sub>&#64;amiecamara</sub> | **7** | 3 | 0 | 0 | 0 |
-| 130 | [Sheriff Ahmed Fadil Sonko](https://github.com/Riff911) <sub>&#64;Riff911</sub> | **7** | 2 | 2 | 0 | 0 |
-| 131 | [Omar Jasseh](https://github.com/jassehomar) <sub>&#64;jassehomar</sub> | **6** | 5 | 0 | 0 | 0 |
-| 132 | [Haruna Kongiz](https://github.com/kongiz) <sub>&#64;kongiz</sub> | **6** | 5 | 0 | 0 | 0 |
-| 133 | [Alieu Ndimbalane](https://github.com/ndimzKM) <sub>&#64;ndimzKM</sub> | **6** | 3 | 0 | 0 | 0 |
-| 134 | [Ismaila Jallow](https://github.com/jallow1134) <sub>&#64;jallow1134</sub> | **6** | 3 | 0 | 0 | 0 |
-| 135 | [Demba](https://github.com/dembandow9-wq) <sub>&#64;dembandow9-wq</sub> | **6** | 2 | 0 | 0 | 0 |
-| 136 | [Amadou Barry](https://github.com/gambarry) <sub>&#64;gambarry</sub> | **6** | 0 | 0 | 0 | 0 |
+| 124 | [Amadou Barry](https://github.com/gambarry) <sub>&#64;gambarry</sub> | **9** | 0 | 0 | 0 | 0 |
+| 125 | [A Kamariana](https://github.com/kamariana) <sub>&#64;kamariana</sub> | **8** | 7 | 0 | 0 | 0 |
+| 126 | [Sowepullo](https://github.com/alisowe4-web) <sub>&#64;alisowe4-web</sub> | **8** | 6 | 0 | 0 | 0 |
+| 127 | [Jallow Amadou Tijan](https://github.com/Amadou1700) <sub>&#64;Amadou1700</sub> | **8** | 5 | 0 | 0 | 1 |
+| 128 | [Abubacarr Sinera](https://github.com/abubacarrsinera) <sub>&#64;abubacarrsinera</sub> | **8** | 4 | 0 | 0 | 0 |
+| 129 | [Muhammed](https://github.com/Agent957) <sub>&#64;Agent957</sub> | **7** | 5 | 0 | 0 | 0 |
+| 130 | [Amie Camara](https://github.com/amiecamara) <sub>&#64;amiecamara</sub> | **7** | 3 | 0 | 0 | 0 |
+| 131 | [Sheriff Ahmed Fadil Sonko](https://github.com/Riff911) <sub>&#64;Riff911</sub> | **7** | 2 | 2 | 0 | 0 |
+| 132 | [Omar Jasseh](https://github.com/jassehomar) <sub>&#64;jassehomar</sub> | **6** | 5 | 0 | 0 | 0 |
+| 133 | [Haruna Kongiz](https://github.com/kongiz) <sub>&#64;kongiz</sub> | **6** | 5 | 0 | 0 | 0 |
+| 134 | [Alieu Ndimbalane](https://github.com/ndimzKM) <sub>&#64;ndimzKM</sub> | **6** | 3 | 0 | 0 | 0 |
+| 135 | [Ismaila Jallow](https://github.com/jallow1134) <sub>&#64;jallow1134</sub> | **6** | 3 | 0 | 0 | 0 |
+| 136 | [Demba](https://github.com/dembandow9-wq) <sub>&#64;dembandow9-wq</sub> | **6** | 2 | 0 | 0 | 0 |
 | 137 | [Ndenneh Chubu](https://github.com/ndenneh-2025) <sub>&#64;ndenneh-2025</sub> | **6** | 0 | 1 | 0 | 0 |
 | 138 | [Mustapha Dibbasey](https://github.com/mdibba) <sub>&#64;mdibba</sub> | **5** | 5 | 0 | 0 | 0 |
 | 139 | [muhammed L.Daffeh](https://github.com/daffehebrahima-afk) <sub>&#64;daffehebrahima-afk</sub> | **5** | 3 | 0 | 0 | 0 |

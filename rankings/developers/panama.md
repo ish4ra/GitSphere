@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><a href="https://github.com/jjzcru"><img src="https://avatars.githubusercontent.com/u/2231310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jjzcru"><b>Jose J. Cruz</b></a><br><sub>&#64;jjzcru</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><sub>Panama, Panama</sub></td>
 </tr>
 <tr>
@@ -742,8 +742,8 @@
 | 108 | [Esteban Quezada](https://github.com/quezadaesteban) <sub>&#64;quezadaesteban</sub> | **17** | 2 | <sub>Panama</sub> |
 | 109 | [Johann González](https://github.com/johanngonzalez) <sub>&#64;johanngonzalez</sub> | **17** | 1 | <sub>Panama</sub> |
 | 110 | [Bryan Thomas](https://github.com/bryanjtc) <sub>&#64;bryanjtc</sub> | **16** | 73 | <sub>Panama</sub> |
-| 111 | [Sergio Barria](https://github.com/sergiobarria) <sub>&#64;sergiobarria</sub> | **16** | 57 | <sub>Panama, Panama</sub> |
-| 112 | [jason cai](https://github.com/jasoncai0) <sub>&#64;jasoncai0</sub> | **16** | 56 | <sub>8635 ,Jerold Knoll ,West Albert…</sub> |
+| 111 | [jason cai](https://github.com/jasoncai0) <sub>&#64;jasoncai0</sub> | **16** | 58 | <sub>8635 ,Jerold Knoll ,West Albert…</sub> |
+| 112 | [Sergio Barria](https://github.com/sergiobarria) <sub>&#64;sergiobarria</sub> | **16** | 57 | <sub>Panama, Panama</sub> |
 | 113 | [Fabrizio Sgura](https://github.com/xiloss) <sub>&#64;xiloss</sub> | **16** | 46 | <sub>Panama</sub> |
 | 114 | [Yusuf Rawat](https://github.com/Yusuf007R) <sub>&#64;Yusuf007R</sub> | **16** | 37 | <sub>Panama</sub> |
 | 115 | [Aaron C.](https://github.com/A-Cronnex) <sub>&#64;A-Cronnex</sub> | **16** | 18 | <sub>Panama</sub> |

@@ -80,16 +80,16 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Conway-s-Game-of-life---Python"><b>Josephbakulikira/Conway-s-Game-of-life---Python</b></a><br><sub>Conways game of life with pygame</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">12</td>
+<td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/3D-engine-from-scraph--pygame"><b>Josephbakulikira/3D-engine-from-scraph--pygame</b></a><br><sub>3D Engine from scratch with python using pygame</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/3D-engine-from-scraph--pygame"><b>Josephbakulikira/3D-engine-from-scraph--pygame</b></a><br><sub>3D Engine from scratch with python using pygame</sub></td>
+<td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Conway-s-Game-of-life---Python"><b>Josephbakulikira/Conway-s-Game-of-life---Python</b></a><br><sub>Conways game of life with pygame</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">8</td>
+<td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 38 | ████████ | 779 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
+| Python | 38 | ████████ | 780 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
 | JavaScript | 13 | ██▊ | 187 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
 | No language detected | 11 | ██▍ | 365 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
 | CSS | 10 | ██▏ | 104 | #37 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |

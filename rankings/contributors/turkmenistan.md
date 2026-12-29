@@ -360,7 +360,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/mad808"><img src="https://avatars.githubusercontent.com/u/172385199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mad808"><b>Abdyleziz Sopyyev</b></a><br><sub>&#64;mad808 · 7 followers</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">157</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -386,21 +386,21 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/hypergadam"><img src="https://avatars.githubusercontent.com/u/165657997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hypergadam"><b>Gadam Jumayev</b></a><br><sub>&#64;hypergadam · 89 followers</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">90</td>
+<td align="right">19</td>
+<td align="right">7</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/MerdanDev"><img src="https://avatars.githubusercontent.com/u/70772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerdanDev"><b>Merdan Atamyradow</b></a><br><sub>&#64;MerdanDev · 79 followers</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">147</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/hypergadam"><img src="https://avatars.githubusercontent.com/u/165657997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hypergadam"><b>Gadam Jumayev</b></a><br><sub>&#64;hypergadam · 89 followers</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">88</td>
-<td align="right">19</td>
-<td align="right">7</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -521,19 +521,19 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/aganepes"><img src="https://avatars.githubusercontent.com/u/82721519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aganepes"><b>Aganepes Ahmedow</b></a><br><sub>&#64;aganepes · 0 followers</sub></td>
+<td><a href="https://github.com/agamyratchariyev"><img src="https://avatars.githubusercontent.com/u/65080855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agamyratchariyev"><b>Agamyrat</b></a><br><sub>&#64;agamyratchariyev · 50 followers</sub></td>
 <td align="right"><b>111</b></td>
-<td align="right">74</td>
-<td align="right">2</td>
+<td align="right">95</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/agamyratchariyev"><img src="https://avatars.githubusercontent.com/u/65080855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agamyratchariyev"><b>Agamyrat</b></a><br><sub>&#64;agamyratchariyev · 50 followers</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">94</td>
-<td align="right">11</td>
+<td><a href="https://github.com/aganepes"><img src="https://avatars.githubusercontent.com/u/82721519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aganepes"><b>Aganepes Ahmedow</b></a><br><sub>&#64;aganepes · 0 followers</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">74</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1295,7 +1295,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,486** | #2 |
 | 🥈 | [Branko Sekulović](https://github.com/sekuchu) <sub>&#64;sekuchu</sub> | **38** | #21 |
-| 🥉 | [Gadam Jumayev](https://github.com/hypergadam) <sub>&#64;hypergadam</sub> | **7** | #42 |
+| 🥉 | [Gadam Jumayev](https://github.com/hypergadam) <sub>&#64;hypergadam</sub> | **7** | #41 |
 | 4 | [Dessan Hemrayev](https://github.com/dessanhemrayev) <sub>&#64;dessanhemrayev</sub> | **3** | #43 |
 | 5 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **2** | #4 |
 | 6 | [Erkin Ovlyagulyyev](https://github.com/erknvl) <sub>&#64;erknvl</sub> | **2** | #110 |

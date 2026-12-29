@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 726</sub> | <a href="../contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟢 239</sub></a> |
+| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 726</sub> | <a href="../contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟢 237</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/chrisbraddock"><img src="https://avatars.githubusercontent.com/u/130854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisbraddock"><b>Chris Braddock</b></a><br><sub>&#64;chrisbraddock</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">52</td>
-<td><sub>South Jersey</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/techtribesje"><img src="https://avatars.githubusercontent.com/u/3726761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techtribesje"><b>techtribes.je</b></a><br><sub>&#64;techtribesje</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">1</td>
 <td><sub>Jersey, Channel Islands</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/chrisbraddock"><img src="https://avatars.githubusercontent.com/u/130854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisbraddock"><b>Chris Braddock</b></a><br><sub>&#64;chrisbraddock</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">52</td>
+<td><sub>South Jersey</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -1384,7 +1384,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| South Jersey | 76 | ████████ | #7 <a href="https://github.com/chrisbraddock">&#64;chrisbraddock</a> |
+| South Jersey | 76 | ████████ | #8 <a href="https://github.com/chrisbraddock">&#64;chrisbraddock</a> |
 | Northern New Jersey | 37 | ███▉ | #24 <a href="https://github.com/Monkman06">&#64;Monkman06</a> |
 | Central New Jersey | 31 | ███▎ | #12 <a href="https://github.com/dmnapolitano">&#64;dmnapolitano</a> |
 | North Jersey | 22 | ██▍ | #41 <a href="https://github.com/papapitufo">&#64;papapitufo</a> |

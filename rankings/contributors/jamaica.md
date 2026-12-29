@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin · 110 followers</sub></td>
+<td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin · 105 followers</sub></td>
 <td align="right"><b>5,400</b></td>
 <td align="right">5,395</td>
 <td align="right">0</td>

@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Kwynto"><img src="https://avatars.githubusercontent.com/u/31433211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kwynto"><b>Constantine Zavezeon</b></a><br><sub>&#64;Kwynto</sub></td>
-<td align="right"><b>15,244</b></td>
+<td align="right"><b>15,240</b></td>
 <td align="right">20</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/DIMFLIX"><img src="https://avatars.githubusercontent.com/u/112165977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DIMFLIX"><b>DIMFLIX</b></a><br><sub>&#64;DIMFLIX</sub></td>
-<td align="right"><b>9,132</b></td>
+<td align="right"><b>9,139</b></td>
 <td align="right">26</td>
 <td><sub>Russia, Nizhny Novgorod</sub></td>
 </tr>
@@ -1050,12 +1050,12 @@
 | 408 | [Artem Abramovich](https://github.com/artikus11) <sub>&#64;artikus11</sub> | **149** | 105 | <sub>Saratov</sub> |
 | 409 | [Victor Nikitchuk](https://github.com/quen0n) <sub>&#64;quen0n</sub> | **149** | 19 | <sub>Moscow</sub> |
 | 410 | [Tatiana Summer](https://github.com/tanushshshka1) <sub>&#64;tanushshshka1</sub> | **149** | 5 | <sub>Russia</sub> |
-| 411 | [Стажировка Java Enterprise](https://github.com/JavaWebinar) <sub>&#64;JavaWebinar</sub> | **148** | 4 | <sub>Russia, St.Petersburg</sub> |
-| 412 | [Yurii Litvinov](https://github.com/yurii-litvinov) <sub>&#64;yurii-litvinov</sub> | **147** | 41 | <sub>St.Petersburg, Russia</sub> |
-| 413 | [Vitaly Zyuzin](https://github.com/juwain) <sub>&#64;juwain</sub> | **147** | 20 | <sub>Saint-Petersburg, Russia</sub> |
-| 414 | [Ilia Pirozhenko](https://github.com/sochix) <sub>&#64;sochix</sub> | **147** | 19 | <sub>Moscow</sub> |
-| 415 | [Mahach Imangazaliev](https://github.com/ImangazalievM) <sub>&#64;ImangazalievM</sub> | **147** | 18 | <sub>Russia</sub> |
-| 416 | [Anton Perk](https://github.com/perkthefox) <sub>&#64;perkthefox</sub> | **147** | 9 | <sub>Russia, Moscow</sub> |
+| 411 | [Anton Perk](https://github.com/perkthefox) <sub>&#64;perkthefox</sub> | **148** | 9 | <sub>Russia, Moscow</sub> |
+| 412 | [Стажировка Java Enterprise](https://github.com/JavaWebinar) <sub>&#64;JavaWebinar</sub> | **148** | 4 | <sub>Russia, St.Petersburg</sub> |
+| 413 | [Yurii Litvinov](https://github.com/yurii-litvinov) <sub>&#64;yurii-litvinov</sub> | **147** | 41 | <sub>St.Petersburg, Russia</sub> |
+| 414 | [Vitaly Zyuzin](https://github.com/juwain) <sub>&#64;juwain</sub> | **147** | 20 | <sub>Saint-Petersburg, Russia</sub> |
+| 415 | [Ilia Pirozhenko](https://github.com/sochix) <sub>&#64;sochix</sub> | **147** | 19 | <sub>Moscow</sub> |
+| 416 | [Mahach Imangazaliev](https://github.com/ImangazalievM) <sub>&#64;ImangazalievM</sub> | **147** | 18 | <sub>Russia</sub> |
 | 417 | [Aleksandr Stelmashenko](https://github.com/TerminusDeus) <sub>&#64;TerminusDeus</sub> | **146** | 98 | <sub>Ryazan, Russian Federation</sub> |
 | 418 | [Dmitry Zavalishin](https://github.com/dzavalishin) <sub>&#64;dzavalishin</sub> | **146** | 51 | <sub>Moscow, Russia</sub> |
 | 419 | [Филипченко Марина](https://github.com/MarinaPaley) <sub>&#64;MarinaPaley</sub> | **146** | 51 | <sub>Moscow</sub> |
@@ -1267,22 +1267,22 @@
 | 617 | [Irina Babkina](https://github.com/irreny) <sub>&#64;irreny</sub> | **105** | 28 | <sub>Russia, Rostov-on-Don</sub> |
 | 618 | [Timeweb Cloud](https://github.com/timeweb-cloud) <sub>&#64;timeweb-cloud</sub> | **105** | 13 | <sub>Санкт-Петербург</sub> |
 | 619 | [ansakharov](https://github.com/ansakharov) <sub>&#64;ansakharov</sub> | **105** | 12 | <sub>Moscow</sub> |
-| 620 | [Artem Bulgakov](https://github.com/ArtemSBulgakov) <sub>&#64;ArtemSBulgakov</sub> | **105** | 12 | <sub>Russia, Innopolis</sub> |
-| 621 | [Oleg Cheban](https://github.com/OlegCheban) <sub>&#64;OlegCheban</sub> | **105** | 11 | <sub>Moscow</sub> |
-| 622 | [Valentin Volkov](https://github.com/SadLiter) <sub>&#64;SadLiter</sub> | **105** | 8 | <sub>Russia, Moscow</sub> |
-| 623 | [Max Khizhinsky](https://github.com/khizmax) <sub>&#64;khizmax</sub> | **105** | 7 | <sub>Russia</sub> |
-| 624 | [Pavel](https://github.com/Pafnutiy) <sub>&#64;Pafnutiy</sub> | **105** | 7 | <sub>Russia</sub> |
-| 625 | [Ivan Evtuhovich](https://github.com/evtuhovich) <sub>&#64;evtuhovich</sub> | **105** | 3 | <sub>Moscow, Russia</sub> |
-| 626 | [Alexey Kucherenko](https://github.com/killmenot) <sub>&#64;killmenot</sub> | **104** | 184 | <sub>Taganrog, Russian Federation</sub> |
-| 627 | [Nikita Krapivin](https://github.com/nkrapivin) <sub>&#64;nkrapivin</sub> | **104** | 137 | <sub>Russia</sub> |
-| 628 | [Миша Тарачков](https://github.com/mrBelka) <sub>&#64;mrBelka</sub> | **104** | 93 | <sub>Калиниград, Россия</sub> |
-| 629 | [Ivan Yu. Bondarenko](https://github.com/bond005) <sub>&#64;bond005</sub> | **104** | 54 | <sub>Novosibirsk, Russia</sub> |
-| 630 | [Vladimir Gordeev](https://github.com/vladimir-vg) <sub>&#64;vladimir-vg</sub> | **104** | 48 | <sub>Innopolis, Russia</sub> |
-| 631 | [Nikita Tikhonov](https://github.com/nekitdev) <sub>&#64;nekitdev</sub> | **104** | 46 | <sub>Moscow, Russia</sub> |
-| 632 | [Stanislav Chernyshev](https://github.com/MADTeacher) <sub>&#64;MADTeacher</sub> | **104** | 41 | <sub>Saint Petersburg</sub> |
-| 633 | [Sergey V.](https://github.com/djkovrik) <sub>&#64;djkovrik</sub> | **104** | 37 | <sub>Krasnodar</sub> |
-| 634 | [Alexander Shkuraev](https://github.com/salexdv) <sub>&#64;salexdv</sub> | **104** | 28 | <sub>Voronezh</sub> |
-| 635 | [Alexander Ryzhov](https://github.com/ryzhovau) <sub>&#64;ryzhovau</sub> | **104** | 16 | <sub>Smolensk, Russia</sub> |
+| 620 | [Oleg Cheban](https://github.com/OlegCheban) <sub>&#64;OlegCheban</sub> | **105** | 11 | <sub>Moscow</sub> |
+| 621 | [Valentin Volkov](https://github.com/SadLiter) <sub>&#64;SadLiter</sub> | **105** | 8 | <sub>Russia, Moscow</sub> |
+| 622 | [Max Khizhinsky](https://github.com/khizmax) <sub>&#64;khizmax</sub> | **105** | 7 | <sub>Russia</sub> |
+| 623 | [Pavel](https://github.com/Pafnutiy) <sub>&#64;Pafnutiy</sub> | **105** | 7 | <sub>Russia</sub> |
+| 624 | [Ivan Evtuhovich](https://github.com/evtuhovich) <sub>&#64;evtuhovich</sub> | **105** | 3 | <sub>Moscow, Russia</sub> |
+| 625 | [Alexey Kucherenko](https://github.com/killmenot) <sub>&#64;killmenot</sub> | **104** | 184 | <sub>Taganrog, Russian Federation</sub> |
+| 626 | [Nikita Krapivin](https://github.com/nkrapivin) <sub>&#64;nkrapivin</sub> | **104** | 137 | <sub>Russia</sub> |
+| 627 | [Миша Тарачков](https://github.com/mrBelka) <sub>&#64;mrBelka</sub> | **104** | 93 | <sub>Калиниград, Россия</sub> |
+| 628 | [Ivan Yu. Bondarenko](https://github.com/bond005) <sub>&#64;bond005</sub> | **104** | 54 | <sub>Novosibirsk, Russia</sub> |
+| 629 | [Vladimir Gordeev](https://github.com/vladimir-vg) <sub>&#64;vladimir-vg</sub> | **104** | 48 | <sub>Innopolis, Russia</sub> |
+| 630 | [Nikita Tikhonov](https://github.com/nekitdev) <sub>&#64;nekitdev</sub> | **104** | 46 | <sub>Moscow, Russia</sub> |
+| 631 | [Stanislav Chernyshev](https://github.com/MADTeacher) <sub>&#64;MADTeacher</sub> | **104** | 42 | <sub>Saint Petersburg</sub> |
+| 632 | [Sergey V.](https://github.com/djkovrik) <sub>&#64;djkovrik</sub> | **104** | 37 | <sub>Krasnodar</sub> |
+| 633 | [Alexander Shkuraev](https://github.com/salexdv) <sub>&#64;salexdv</sub> | **104** | 28 | <sub>Voronezh</sub> |
+| 634 | [Alexander Ryzhov](https://github.com/ryzhovau) <sub>&#64;ryzhovau</sub> | **104** | 16 | <sub>Smolensk, Russia</sub> |
+| 635 | [Artem Bulgakov](https://github.com/ArtemSBulgakov) <sub>&#64;ArtemSBulgakov</sub> | **104** | 12 | <sub>Russia, Innopolis</sub> |
 | 636 | [Fyodor Svetlov](https://github.com/redheadesign) <sub>&#64;redheadesign</sub> | **104** | 8 | <sub>Vladimir, Russia · Remote</sub> |
 | 637 | [Nikita Titov](https://github.com/StrikerRUS) <sub>&#64;StrikerRUS</sub> | **104** | 4 | <sub>Moscow, Russia</sub> |
 | 638 | [acidicMercury8](https://github.com/acidicMercury8) <sub>&#64;acidicMercury8</sub> | **104** | 3 | <sub>Russian Federation</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

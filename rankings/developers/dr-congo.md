@@ -1279,16 +1279,16 @@
 | 629 | [JOEL](https://github.com/joe-6307) <sub>&#64;joe-6307</sub> | **3** | 7 | <sub>Butembo, DRC</sub> |
 | 630 | [Basilua kiantela Alain](https://github.com/kiantela) <sub>&#64;kiantela</sub> | **3** | 7 | <sub>Kinshasa,drc</sub> |
 | 631 | [ReaganRMF](https://github.com/ReaganRMF) <sub>&#64;ReaganRMF</sub> | **3** | 7 | <sub>Kinshasa, RDC</sub> |
-| 632 | [9.13 Group&#39;s](https://github.com/913groups) <sub>&#64;913groups</sub> | **3** | 6 | <sub>Kisangani</sub> |
-| 633 | [Nsadi F. Mbiapa](https://github.com/fidelensadi) <sub>&#64;fidelensadi</sub> | **3** | 6 | <sub>Kinshasa (RDC)</sub> |
-| 634 | [Ruben Mwanza](https://github.com/Ruben-the-dev) <sub>&#64;Ruben-the-dev</sub> | **3** | 6 | <sub>Kinshasa, DRC 🇨🇩</sub> |
-| 635 | [Theophile M.](https://github.com/THEOPHILEACHIZA) <sub>&#64;THEOPHILEACHIZA</sub> | **3** | 6 | <sub>Bukavu</sub> |
-| 636 | [YazzBongoy](https://github.com/YazzBongoy) <sub>&#64;YazzBongoy</sub> | **3** | 6 | <sub>Kinshasa, Limete</sub> |
-| 637 | [james balungidi baniakina](https://github.com/hardware007) <sub>&#64;hardware007</sub> | **3** | 5 | <sub>congo kinshasa</sub> |
-| 638 | [Henock Tshibanda](https://github.com/henochit) <sub>&#64;henochit</sub> | **3** | 5 | <sub>Kinshasa, RDC</sub> |
-| 639 | [J. Nzoyoum](https://github.com/N1to08) <sub>&#64;N1to08</sub> | **3** | 5 | <sub>Kinshasa</sub> |
-| 640 | [RAHEL LUKUNKU](https://github.com/R2G5-neverbeafraid) <sub>&#64;R2G5-neverbeafraid</sub> | **3** | 5 | <sub>Kinshasa</sub> |
-| 641 | [Mr&#95;CALEB](https://github.com/TokoClb) <sub>&#64;TokoClb</sub> | **3** | 5 | <sub>République Démocratique du Cong…</sub> |
+| 632 | [Nsadi F. Mbiapa](https://github.com/fidelensadi) <sub>&#64;fidelensadi</sub> | **3** | 6 | <sub>Kinshasa (RDC)</sub> |
+| 633 | [Ruben Mwanza](https://github.com/Ruben-the-dev) <sub>&#64;Ruben-the-dev</sub> | **3** | 6 | <sub>Kinshasa, DRC 🇨🇩</sub> |
+| 634 | [Theophile M.](https://github.com/THEOPHILEACHIZA) <sub>&#64;THEOPHILEACHIZA</sub> | **3** | 6 | <sub>Bukavu</sub> |
+| 635 | [YazzBongoy](https://github.com/YazzBongoy) <sub>&#64;YazzBongoy</sub> | **3** | 6 | <sub>Kinshasa, Limete</sub> |
+| 636 | [james balungidi baniakina](https://github.com/hardware007) <sub>&#64;hardware007</sub> | **3** | 5 | <sub>congo kinshasa</sub> |
+| 637 | [Henock Tshibanda](https://github.com/henochit) <sub>&#64;henochit</sub> | **3** | 5 | <sub>Kinshasa, RDC</sub> |
+| 638 | [J. Nzoyoum](https://github.com/N1to08) <sub>&#64;N1to08</sub> | **3** | 5 | <sub>Kinshasa</sub> |
+| 639 | [RAHEL LUKUNKU](https://github.com/R2G5-neverbeafraid) <sub>&#64;R2G5-neverbeafraid</sub> | **3** | 5 | <sub>Kinshasa</sub> |
+| 640 | [Mr&#95;CALEB](https://github.com/TokoClb) <sub>&#64;TokoClb</sub> | **3** | 5 | <sub>République Démocratique du Cong…</sub> |
+| 641 | [9.13 Group&#39;s](https://github.com/913groups) <sub>&#64;913groups</sub> | **3** | 4 | <sub>Kisangani</sub> |
 | 642 | [Élie Amani Ntanama](https://github.com/Airmanix) <sub>&#64;Airmanix</sub> | **3** | 4 | <sub>Bukavu, Sud-Kivu, RDC</sub> |
 | 643 | [PG Imani](https://github.com/gabykit) <sub>&#64;gabykit</sub> | **3** | 4 | <sub>Kinshasa, RDC</sub> |
 | 644 | [Mukendi](https://github.com/ghostcodelover) <sub>&#64;ghostcodelover</sub> | **3** | 4 | <sub>lubumbashi DRC</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,765 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,760 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

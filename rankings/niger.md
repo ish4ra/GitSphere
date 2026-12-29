@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;759 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;760 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NE.json">JSON</a>
 
 </div>
 
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/kodjodevf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kodjodevf/flutter_qjs"><b>kodjodevf/flutter&#95;qjs</b></a></td>
+<td align="right"><b>11</b></td>
+<td align="right">11</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/petrozavodsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petrozavodsky/wp-russia-regions-as-post-plugin"><b>petrozavodsky/wp-russia-regions-as-post-plugin</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/kodjodevf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kodjodevf/flutter_qjs"><b>kodjodevf/flutter&#95;qjs</b></a></td>
-<td align="right"><b>10</b></td>
-<td align="right">11</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -741,7 +741,7 @@
 | TypeScript | 6 | ██▌ | 37 | #17 <a href="https://github.com/mangayomi/mangayomi-sync">mangayomi/mangayomi-sync</a> |
 | C# | 3 | █▎ | 26 | #12 <a href="https://github.com/Giganiggua23/DiplomMultiplayerServers">Giganiggua23/DiplomMultiplayerServers</a> |
 | Kotlin | 3 | █▎ | 25 | #10 <a href="https://github.com/sabiou/depensy-app">sabiou/depensy-app</a> |
-| C | 3 | █▎ | 19 | #16 <a href="https://github.com/kodjodevf/flutter_qjs">kodjodevf/flutter&#95;qjs</a> |
+| C | 3 | █▎ | 20 | #15 <a href="https://github.com/kodjodevf/flutter_qjs">kodjodevf/flutter&#95;qjs</a> |
 | CSS | 2 | ▉ | 14 | #22 <a href="https://github.com/Mahamadou-Nouridine/My-Portfolio">Mahamadou-Nouridine/My-Portfolio</a> |
 | Java | 2 | ▉ | 11 | #30 <a href="https://github.com/sn115426/rip-nclient">sn115426/rip-nclient</a> |
 | Jupyter Notebook | 2 | ▉ | 10 | #26 <a href="https://github.com/FadelMamar/wildetect">FadelMamar/wildetect</a> |

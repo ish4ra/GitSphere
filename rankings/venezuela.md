@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/gforcada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gforcada/flake8-builtins"><b>gforcada/flake8-builtins</b></a><br><sub>Check for python builtins being used as variables or parameters</sub></td>
 <td align="right"><b>117</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/luisCartoGeo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisCartoGeo/QGIS_Dashboard"><b>luisCartoGeo/QGIS&#95;Dashboard</b></a><br><sub>Repositorio del código del plugin para la construcción de Dashboards en QGIS</sub></td>
+<td><img src="https://github.com/JellyBitz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JellyBitz/vSRO-ServerAddon"><b>JellyBitz/vSRO-ServerAddon</b></a> <sub>archived</sub><br><sub>Customize Silkroad Online server files (v1.188) through DLL injection.</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">17</td>
-<td>—</td>
+<td align="right">37</td>
+<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -734,10 +734,10 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 14 | ████████ | 1.4k | #28 <a href="https://github.com/gforcada/flake8-isort">gforcada/flake8-isort</a> |
 | Lua | 9 | █████▏ | 5.5k | #2 <a href="https://github.com/VonHeikemen/lsp-zero.nvim">VonHeikemen/lsp-zero.nvim</a> |
-| No language detected | 9 | █████▏ | 4.4k | #3 <a href="https://github.com/samuelmarina/is-even">samuelmarina/is-even</a> |
 | TypeScript | 9 | █████▏ | 1.6k | #7 <a href="https://github.com/marsidev/react-turnstile">marsidev/react-turnstile</a> |
+| C++ | 9 | █████▏ | 1.3k | #11 <a href="https://github.com/Mdx2025/prisma-render">Mdx2025/prisma-render</a> |
+| No language detected | 8 | ████▋ | 4.3k | #3 <a href="https://github.com/samuelmarina/is-even">samuelmarina/is-even</a> |
 | PHP | 8 | ████▋ | 1.5k | #9 <a href="https://github.com/Th3-822/rapidleech">Th3-822/rapidleech</a> |
-| C++ | 8 | ████▋ | 1.3k | #11 <a href="https://github.com/Mdx2025/prisma-render">Mdx2025/prisma-render</a> |
 | JavaScript | 7 | ████ | 994 | #20 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
 | C | 5 | ██▉ | 1.5k | #6 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
 | Shell | 5 | ██▉ | 550 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 46 stars; 150 attributed candidates are tracked.
-- 87 multi-repository owners are queued for expansion.
+- 85 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"BY","name":"Belarus","slug":"belarus"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":156,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":159,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":156,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":159,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOTs_xqg","name":"AnyPS5","nameWithOwner":"boykopovar/AnyPS5","url":"https://github.com/boykopovar/AnyPS5","description":"Tool for automatic PS5 executables porting to Linux and Windows","stars":64060,"forks":6218,"primaryLanguage":"C++","license":{"spdxId":"GPL-2.0"},"createdAt":"2026-08-03T21:30:25Z","pushedAt":"2026-12-26T22:22:06Z","archived":false,"owner":{"login":"boykopovar","name":null,"type":"User","url":"https://github.com/boykopovar","location":"Belarus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMTAzNDU1NQ==","name":"govalidator","nameWithOwner":"asaskevich/govalidator","url":"https://github.com/asaskevich/govalidator","description":"[Go] Package of validators and sanitizers for strings, numerics, slices and structs","stars":6192,"forks":575,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2014-06-20T10:45:23Z","pushedAt":"2026-12-23T18:35:35Z","archived":false,"owner":{"login":"asaskevich","name":"Aliaksei (Alex) Saskevich","type":"User","url":"https://github.com/asaskevich","location":"Belarus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNzg4NTUxMjA=","name":"fe-events-talks-meetups","nameWithOwner":"Semigradsky/fe-events-talks-meetups","url":"https://github.com/Semigradsky/fe-events-talks-meetups","description":"[RU] Frontend events, talks, meetups","stars":157,"forks":13,"primaryLanguage":"JavaScript","license":null,"createdAt":"2019-04-01T12:09:05Z","pushedAt":"2025-11-16T20:18:04Z","archived":false,"owner":{"login":"Semigradsky","name":"Dmitry Semigradsky","type":"User","url":"https://github.com/Semigradsky","location":"Minsk, Belarus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-27"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk0Mzc2NTgzMw==","name":"geocalc","nameWithOwner":"yltsrc/geocalc","url":"https://github.com/yltsrc/geocalc","description":"Geographic calculations for Elixir","stars":156,"forks":23,"primaryLanguage":"Elixir","license":{"spdxId":"MIT"},"createdAt":"2015-10-06T17:17:45Z","pushedAt":"2022-10-14T12:57:57Z","archived":false,"owner":{"login":"yltsrc","name":"Yura Tolstik","type":"User","url":"https://github.com/yltsrc","location":"Minsk, Belarus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "f43a23b083cb7656",
-"updatedAt": "2026-12-28T22:49:15.374Z",
+"contentHash": "86a07caf6e54dbb7",
+"updatedAt": "2026-12-29T10:45:48.617Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-28T22:49:15.374Z"
+"generatedAt": "2026-12-29T10:45:48.617Z"
 }

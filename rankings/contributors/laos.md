@@ -954,11 +954,11 @@
 | 118 | [Saikeo Kavhanxay](https://github.com/Saikeo) <sub>&#64;Saikeo</sub> | **18** | 17 | 0 | 0 | 0 |
 | 119 | [La](https://github.com/lanuxos) <sub>&#64;lanuxos</sub> | **18** | 14 | 0 | 0 | 0 |
 | 120 | [XAYYASONE](https://github.com/BOXAYYASONE) <sub>&#64;BOXAYYASONE</sub> | **17** | 15 | 0 | 0 | 0 |
-| 121 | [khampaserth XAYYAVONG](https://github.com/mindset-tt) <sub>&#64;mindset-tt</sub> | **17** | 12 | 1 | 0 | 0 |
-| 122 | [LadyFox Metiq](https://github.com/phonepadith) <sub>&#64;phonepadith</sub> | **17** | 10 | 0 | 0 | 0 |
+| 121 | [LadyFox Metiq](https://github.com/phonepadith) <sub>&#64;phonepadith</sub> | **17** | 10 | 0 | 0 | 0 |
+| 122 | [平胖kiki](https://github.com/1x000) <sub>&#64;1x000</sub> | **17** | 8 | 0 | 0 | 2 |
 | 123 | [Jalana Vongxay](https://github.com/jvongxay0308) <sub>&#64;jvongxay0308</sub> | **17** | 2 | 0 | 0 | 2 |
 | 124 | [Kop-san](https://github.com/kop-san) <sub>&#64;kop-san</sub> | **16** | 11 | 3 | 0 | 0 |
-| 125 | [平胖kiki](https://github.com/1x000) <sub>&#64;1x000</sub> | **16** | 8 | 0 | 0 | 2 |
+| 125 | [khampaserth XAYYAVONG](https://github.com/mindset-tt) <sub>&#64;mindset-tt</sub> | **16** | 11 | 1 | 0 | 0 |
 | 126 | [oxp&#95;tr125](https://github.com/MagicSoftDev0717) <sub>&#64;MagicSoftDev0717</sub> | **16** | 2 | 0 | 0 | 0 |
 | 127 | [NKC-Cyber](https://github.com/nkc-tools-corp) <sub>&#64;nkc-tools-corp</sub> | **15** | 13 | 0 | 0 | 0 |
 | 128 | [Souli](https://github.com/souliphounsalith-design) <sub>&#64;souliphounsalith-design</sub> | **15** | 11 | 0 | 0 | 0 |

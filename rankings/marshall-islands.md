@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-ai-plugins"><b>hashgraph-online/awesome-ai-plugins</b></a><br><sub>A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini,…</sub></td>
-<td align="right"><b>1,341</b></td>
-<td align="right">1,639</td>
+<td align="right"><b>1,371</b></td>
+<td align="right">1,692</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 40 | ████████ | 3.7k | #1 <a href="https://github.com/hashgraph-online/awesome-codex-plugins">hashgraph-online/awesome-codex-plugins</a> |
+| Python | 40 | ████████ | 3.8k | #1 <a href="https://github.com/hashgraph-online/awesome-codex-plugins">hashgraph-online/awesome-codex-plugins</a> |
 | TypeScript | 15 | ███ | 1.8k | #3 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
 | No language detected | 13 | ██▋ | 791 | #6 <a href="https://github.com/P20-ORG/P-20-Blockchain">P20-ORG/P-20-Blockchain</a> |
 | JavaScript | 9 | █▊ | 211 | #11 <a href="https://github.com/hashgraph-online/skill-publish">hashgraph-online/skill-publish</a> |

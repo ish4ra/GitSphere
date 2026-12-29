@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/duboviy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duboviy/algoholic"><b>duboviy/algoholic</b></a><br><sub>:game&#95;die: A sandbox for trying out algorithms from the coursera Princeton and Stanford courses, leetcode and codility</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">8</td>
+<td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>

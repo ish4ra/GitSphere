@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 985</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1287,7 +1287,7 @@
 | 637 | [Albot Ciprian](https://github.com/AlbotCiprian) <sub>&#64;AlbotCiprian</sub> | **5** | 14 | <sub>Moldova, Chisinau</sub> |
 | 638 | [Cyril Constantine](https://github.com/cyrilcon) <sub>&#64;cyrilcon</sub> | **5** | 14 | <sub>Chișinău, Moldova</sub> |
 | 639 | [Kris033](https://github.com/Kris033) <sub>&#64;Kris033</sub> | **5** | 14 | <sub>Moldova</sub> |
-| 640 | [Bivol Liviu](https://github.com/NUTSU7) <sub>&#64;NUTSU7</sub> | **5** | 14 | <sub>Ialoveni, Republic of Moldova</sub> |
+| 640 | [Bivol Liviu](https://github.com/LiviuN7) <sub>&#64;LiviuN7</sub> | **5** | 14 | <sub>Ialoveni, Republic of Moldova</sub> |
 | 641 | [Igor Cujba](https://github.com/ygricks) <sub>&#64;ygricks</sub> | **5** | 14 | <sub>Moldova</sub> |
 | 642 | [Alexandr Zani](https://github.com/zann1e) <sub>&#64;zann1e</sub> | **5** | 14 | <sub>Moldova</sub> |
 | 643 | [Valentin T.](https://github.com/vtean) <sub>&#64;vtean</sub> | **5** | 13 | <sub>Balti, Moldova</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,708 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,699 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

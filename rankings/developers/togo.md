@@ -786,10 +786,10 @@
 | 152 | [DJAKPA koffi tepé venougne](https://github.com/kof70) <sub>&#64;kof70</sub> | **11** | 41 | <sub>Lomé, Togo</sub> |
 | 153 | [Leroy Mataa-Hewa Abiguime](https://github.com/leroyabiguime) <sub>&#64;leroyabiguime</sub> | **11** | 35 | <sub>Togo, Lomé</sub> |
 | 154 | [SOSSOU Didi Orlog](https://github.com/KillingMaster) <sub>&#64;KillingMaster</sub> | **11** | 30 | <sub>Togo</sub> |
-| 155 | [Jean KPETSI](https://github.com/JeanJAKK) <sub>&#64;JeanJAKK</sub> | **11** | 28 | <sub>Lomé- Togo</sub> |
-| 156 | [Charles](https://github.com/mawena) <sub>&#64;mawena</sub> | **11** | 28 | <sub>Lomé</sub> |
-| 157 | [KOUMONDJI H. Timothée Klaus](https://github.com/timothee-klaus) <sub>&#64;timothee-klaus</sub> | **11** | 23 | <sub>Lomé, Togo</sub> |
-| 158 | [ASSIKPA-Izandine-dev](https://github.com/ASSIKPAIzandine-dev) <sub>&#64;ASSIKPAIzandine-dev</sub> | **11** | 22 | <sub>Sokodé-Togo</sub> |
+| 155 | [ASSIKPA-Izandine-dev](https://github.com/ASSIKPAIzandine-dev) <sub>&#64;ASSIKPAIzandine-dev</sub> | **11** | 28 | <sub>Sokodé-Togo</sub> |
+| 156 | [Jean KPETSI](https://github.com/JeanJAKK) <sub>&#64;JeanJAKK</sub> | **11** | 28 | <sub>Lomé- Togo</sub> |
+| 157 | [Charles](https://github.com/mawena) <sub>&#64;mawena</sub> | **11** | 28 | <sub>Lomé</sub> |
+| 158 | [KOUMONDJI H. Timothée Klaus](https://github.com/timothee-klaus) <sub>&#64;timothee-klaus</sub> | **11** | 23 | <sub>Lomé, Togo</sub> |
 | 159 | [AKPASSOU dieudonne](https://github.com/dieudonne06) <sub>&#64;dieudonne06</sub> | **11** | 17 | <sub>Togo</sub> |
 | 160 | [Hack Le Dev](https://github.com/Sourouya-Abdoulaye) <sub>&#64;Sourouya-Abdoulaye</sub> | **11** | 16 | <sub>Togo</sub> |
 | 161 | [Paguiyedou SAKPANI](https://github.com/SAKPANI) <sub>&#64;SAKPANI</sub> | **11** | 15 | <sub>Togo, lome</sub> |
@@ -1678,7 +1678,7 @@
 | Sokodé | 5 | ▏ | #360 <a href="https://github.com/mbaroland">&#64;mbaroland</a> |
 | Tsévié | 4 | ▏ | #338 <a href="https://github.com/urbainBalogou">&#64;urbainBalogou</a> |
 | Togo-lome | 4 | ▏ | #722 <a href="https://github.com/Abjr001">&#64;Abjr001</a> |
-| Sokodé-TOGO | 3 | ▏ | #158 <a href="https://github.com/ASSIKPAIzandine-dev">&#64;ASSIKPAIzandine-dev</a> |
+| Sokodé-TOGO | 3 | ▏ | #155 <a href="https://github.com/ASSIKPAIzandine-dev">&#64;ASSIKPAIzandine-dev</a> |
 | Lomé(Togo) | 3 | ▏ | #254 <a href="https://github.com/Elom2501">&#64;Elom2501</a> |
 | Sokode | 3 | ▏ | #324 <a href="https://github.com/socrate16">&#64;socrate16</a> |
 

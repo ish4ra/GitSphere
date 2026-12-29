@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/aziz0x00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aziz0x00/agent.sh"><b>aziz0x00/agent.sh</b></a><br><sub>minimalist/toy terminal agent harness written in bash</sub></td>
-<td align="right"><b>46</b></td>
+<td align="right"><b>45</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
@@ -736,7 +736,7 @@
 | No language detected | 17 | ███████▏ | 114 | #13 <a href="https://github.com/SidA7MD/blabla">SidA7MD/blabla</a> |
 | Python | 11 | ████▋ | 160 | #1 <a href="https://github.com/Ziyadsk/scc">Ziyadsk/scc</a> |
 | PHP | 7 | ███ | 145 | #2 <a href="https://github.com/medmahmoudhdaya/laravel-deadlock">medmahmoudhdaya/laravel-deadlock</a> |
-| Shell | 6 | ██▌ | 100 | #4 <a href="https://github.com/aziz0x00/agent.sh">aziz0x00/agent.sh</a> |
+| Shell | 6 | ██▌ | 99 | #4 <a href="https://github.com/aziz0x00/agent.sh">aziz0x00/agent.sh</a> |
 | CSS | 5 | ██▏ | 37 | #21 <a href="https://github.com/Ziyadsk/relaxCSS">Ziyadsk/relaxCSS</a> |
 | Jupyter Notebook | 5 | ██▏ | 33 | #20 <a href="https://github.com/Mohamed-94/SalesPrediction_For_SupplyChain">Mohamed-94/SalesPrediction&#95;For&#95;SupplyCh…</a> |
 | Dart | 5 | ██▏ | 25 | #35 <a href="https://github.com/LeminEly/mr-news">LeminEly/mr-news</a> |

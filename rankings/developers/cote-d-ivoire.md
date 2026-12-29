@@ -1322,14 +1322,14 @@
 | 672 | [Aimé Kouassi](https://github.com/AimeKouassi) <sub>&#64;AimeKouassi</sub> | **2** | 15 | <sub>Yamoussoukro</sub> |
 | 673 | [AndOs-03](https://github.com/AndOs-03) <sub>&#64;AndOs-03</sub> | **2** | 15 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 674 | [abdoulkarim18](https://github.com/abdoulkarim18) <sub>&#64;abdoulkarim18</sub> | **2** | 14 | <sub>Abidjan( Angré 8eme Tranche)</sub> |
-| 675 | [DARTPY DAX](https://github.com/thatsdaxdeveloper) <sub>&#64;thatsdaxdeveloper</sub> | **2** | 14 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 676 | [Jean-François](https://github.com/Jief27) <sub>&#64;Jief27</sub> | **2** | 13 | <sub>Abidjan</sub> |
-| 677 | [knj&#95;general](https://github.com/joel5065) <sub>&#64;joel5065</sub> | **2** | 13 | <sub>Abidjan</sub> |
-| 678 | [Néhémie](https://github.com/NEHEMIE19) <sub>&#64;NEHEMIE19</sub> | **2** | 13 | <sub>Abidjan</sub> |
-| 679 | [Dadié yann Stéphane](https://github.com/steph06-cmd) <sub>&#64;steph06-cmd</sub> | **2** | 13 | <sub>Abidjan, Côte d&#39;ivoire</sub> |
-| 680 | [ADEGBOLA Abiola Mansourou](https://github.com/AbiolaAdegbola) <sub>&#64;AbiolaAdegbola</sub> | **2** | 12 | <sub>Abidjan, cocody</sub> |
-| 681 | [Djama Mocke Joel](https://github.com/djamajo) <sub>&#64;djamajo</sub> | **2** | 12 | <sub>Abidjan - Cote d&#39;Ivoire</sub> |
-| 682 | [emaprogm](https://github.com/emaprogm) <sub>&#64;emaprogm</sub> | **2** | 12 | <sub>Abidjan</sub> |
+| 675 | [emaprogm](https://github.com/emaprogm) <sub>&#64;emaprogm</sub> | **2** | 14 | <sub>Abidjan</sub> |
+| 676 | [DARTPY DAX](https://github.com/thatsdaxdeveloper) <sub>&#64;thatsdaxdeveloper</sub> | **2** | 14 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 677 | [Jean-François](https://github.com/Jief27) <sub>&#64;Jief27</sub> | **2** | 13 | <sub>Abidjan</sub> |
+| 678 | [knj&#95;general](https://github.com/joel5065) <sub>&#64;joel5065</sub> | **2** | 13 | <sub>Abidjan</sub> |
+| 679 | [Néhémie](https://github.com/NEHEMIE19) <sub>&#64;NEHEMIE19</sub> | **2** | 13 | <sub>Abidjan</sub> |
+| 680 | [Dadié yann Stéphane](https://github.com/steph06-cmd) <sub>&#64;steph06-cmd</sub> | **2** | 13 | <sub>Abidjan, Côte d&#39;ivoire</sub> |
+| 681 | [ADEGBOLA Abiola Mansourou](https://github.com/AbiolaAdegbola) <sub>&#64;AbiolaAdegbola</sub> | **2** | 12 | <sub>Abidjan, cocody</sub> |
+| 682 | [Djama Mocke Joel](https://github.com/djamajo) <sub>&#64;djamajo</sub> | **2** | 12 | <sub>Abidjan - Cote d&#39;Ivoire</sub> |
 | 683 | [Alexandre Koffi](https://github.com/IamAlexKoffi225) <sub>&#64;IamAlexKoffi225</sub> | **2** | 11 | <sub>Abidjan</sub> |
 | 684 | [Yves Martial Boah](https://github.com/Martio-Martio) <sub>&#64;Martio-Martio</sub> | **2** | 11 | <sub>ABIDJAN</sub> |
 | 685 | [Mohamed Lamine Ouattara](https://github.com/mohamed6399) <sub>&#64;mohamed6399</sub> | **2** | 11 | <sub>Abidjan ,cote d&#39;ivoire</sub> |
@@ -1515,14 +1515,14 @@
 | 857 | [AKOUA BLANCHE LARISSA KOFFI](https://github.com/laryK01) <sub>&#64;laryK01</sub> | **1** | 14 | <sub>Abidjan - CÖTE D&#39;IVOIRE</sub> |
 | 858 | [Nanou Kakou](https://github.com/MisterJYPY) <sub>&#64;MisterJYPY</sub> | **1** | 14 | <sub>Abidjan, Cote d&#39;ivoire</sub> |
 | 859 | [Yoann Lasm](https://github.com/YOLS225) <sub>&#64;YOLS225</sub> | **1** | 14 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 860 | [Auriole Dion](https://github.com/DevCoder021) <sub>&#64;DevCoder021</sub> | **1** | 13 | <sub>Côte d’Ivoire, Bouaké</sub> |
-| 861 | [Cayeniga Anthelme Zakaria Coulibaly](https://github.com/hack1-z) <sub>&#64;hack1-z</sub> | **1** | 13 | <sub>Côte d&#39;Ivoire, Abidjan</sub> |
-| 862 | [K2TECH](https://github.com/K2ulrich) <sub>&#64;K2ulrich</sub> | **1** | 13 | <sub>Yamoussoukro</sub> |
-| 863 | [Linda Yesso](https://github.com/LinYesso) <sub>&#64;LinYesso</sub> | **1** | 13 | <sub>Abidjan Côte d&#39;Ivoire</sub> |
-| 864 | [Daniel Tossou](https://github.com/rexnigerdeus) <sub>&#64;rexnigerdeus</sub> | **1** | 13 | <sub>Abidjan</sub> |
-| 865 | [Vali Diomandé](https://github.com/validiom) <sub>&#64;validiom</sub> | **1** | 13 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 866 | [Djouekan joel armel](https://github.com/XcoderDJOUE) <sub>&#64;XcoderDJOUE</sub> | **1** | 13 | <sub>côte d&#39;ivoire</sub> |
-| 867 | [Norgil OUSSOU](https://github.com/5yn0r) <sub>&#64;5yn0r</sub> | **1** | 12 | <sub>Abidjan</sub> |
+| 860 | [Norgil OUSSOU](https://github.com/5yn0r) <sub>&#64;5yn0r</sub> | **1** | 13 | <sub>Abidjan</sub> |
+| 861 | [Auriole Dion](https://github.com/DevCoder021) <sub>&#64;DevCoder021</sub> | **1** | 13 | <sub>Côte d’Ivoire, Bouaké</sub> |
+| 862 | [Cayeniga Anthelme Zakaria Coulibaly](https://github.com/hack1-z) <sub>&#64;hack1-z</sub> | **1** | 13 | <sub>Côte d&#39;Ivoire, Abidjan</sub> |
+| 863 | [K2TECH](https://github.com/K2ulrich) <sub>&#64;K2ulrich</sub> | **1** | 13 | <sub>Yamoussoukro</sub> |
+| 864 | [Linda Yesso](https://github.com/LinYesso) <sub>&#64;LinYesso</sub> | **1** | 13 | <sub>Abidjan Côte d&#39;Ivoire</sub> |
+| 865 | [Daniel Tossou](https://github.com/rexnigerdeus) <sub>&#64;rexnigerdeus</sub> | **1** | 13 | <sub>Abidjan</sub> |
+| 866 | [Vali Diomandé](https://github.com/validiom) <sub>&#64;validiom</sub> | **1** | 13 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 867 | [Djouekan joel armel](https://github.com/XcoderDJOUE) <sub>&#64;XcoderDJOUE</sub> | **1** | 13 | <sub>côte d&#39;ivoire</sub> |
 | 868 | [ANDRIANAVALONA Tantely Hoby Hasina](https://github.com/athhise) <sub>&#64;athhise</sub> | **1** | 12 | <sub>Ivory coast (West Africa)</sub> |
 | 869 | [jobdecarlos](https://github.com/jobdecarlos) <sub>&#64;jobdecarlos</sub> | **1** | 12 | <sub>Abidjan</sub> |
 | 870 | [Konaté Samir](https://github.com/Madcod99) <sub>&#64;Madcod99</sub> | **1** | 12 | <sub>ivory coast</sub> |
@@ -1690,8 +1690,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,766 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 131 of 151 in round 1.
+- Organizations are excluded. 1,761 attributed developers are tracked; the cutoff is 1 followers.
+- **Location discovery:** term 134 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

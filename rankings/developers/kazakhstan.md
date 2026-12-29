@@ -493,31 +493,31 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/Ping-2o"><img src="https://avatars.githubusercontent.com/u/131540958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ping-2o"><b>Pauyedin Yedil</b></a><br><sub>&#64;Ping-2o</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">45</td>
+<td><sub>Astana</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/moddayz"><img src="https://avatars.githubusercontent.com/u/81351844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moddayz"><b>moddayz</b></a><br><sub>&#64;moddayz</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">10</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Shevchik"><img src="https://avatars.githubusercontent.com/u/1553020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shevchik"><b>Denis Shevchenko</b></a><br><sub>&#64;Shevchik</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">15</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Kirill8805"><img src="https://avatars.githubusercontent.com/u/126455983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kirill8805"><b>WebStudioPvl</b></a><br><sub>&#64;Kirill8805</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">22</td>
 <td><sub>Kazakstan</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/Ping-2o"><img src="https://avatars.githubusercontent.com/u/131540958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ping-2o"><b>Pauyedin Yedil</b></a><br><sub>&#64;Ping-2o</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">0</td>
-<td><sub>Astana</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1672,7 +1672,7 @@
 | Nur-Sultan | 8 | ▎ | #91 <a href="https://github.com/justadlet">&#64;justadlet</a> |
 | Karaganda | 8 | ▎ | #100 <a href="https://github.com/khssnv">&#64;khssnv</a> |
 | Kostanay | 6 | ▏ | #45 <a href="https://github.com/ws-jm">&#64;ws-jm</a> |
-| Kazakstan | 5 | ▏ | #70 <a href="https://github.com/Kirill8805">&#64;Kirill8805</a> |
+| Kazakstan | 5 | ▏ | #71 <a href="https://github.com/Kirill8805">&#64;Kirill8805</a> |
 | Shymkent | 4 | ▏ | #57 <a href="https://github.com/Skobeltsyn">&#64;Skobeltsyn</a> |
 | Atyrau | 4 | ▏ | #58 <a href="https://github.com/Rocknrostov">&#64;Rocknrostov</a> |
 | Казахстан | 4 | ▏ | #88 <a href="https://github.com/svetikzh">&#64;svetikzh</a> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 12 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

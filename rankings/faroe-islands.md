@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/awesome-bqn"><b>Brian-ED/awesome-bqn</b></a><br><sub>A list of awesome libraries for BQN</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>

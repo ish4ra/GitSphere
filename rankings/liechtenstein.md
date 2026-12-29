@@ -570,52 +570,52 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/oscardvs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oscardvs/robot-learning-book"><b>oscardvs/robot-learning-book</b></a><br><sub>Unofficial textbook compiled from ETH Zurich 263-5911-00L, Robot Learning: From Fundamentals to Foundation Models (Spri…</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">0</td>
+<td>MDX</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/mrmotchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrmotchy/keep-alive"><b>mrmotchy/keep-alive</b></a><br><sub>♻️ discord.js /python script to keep a discord bot 24/7 alive</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/go-byteballcore"><b>byteball/go-byteballcore</b></a><br><sub>Golang implementation of byteballcore</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/ParetoSecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParetoSecurity/aremykeyssafe"><b>ParetoSecurity/aremykeyssafe</b></a><br><sub>Find out if your SSH keys are safe!</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">6</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/niklasfrick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasfrick/zeroclaw-helm"><b>niklasfrick/zeroclaw-helm</b></a><br><sub>A Helm Chart for ZeroClaw to deploy on Kubernetes</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td>Go Template</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/TOLDOTECHNIK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TOLDOTECHNIK/avrdude-gpio-autoreset"><b>TOLDOTECHNIK/avrdude-gpio-autoreset</b></a><br><sub>avrdude auto reset capability when connecting an Arduino directly to ttyAMA0</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/jukindle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jukindle/aslaug3d_simulation"><b>jukindle/aslaug3d&#95;simulation</b></a><br><sub>OpenAI Gym environment for RoyalPanda, a Clearpath Ridgeback base with a Franka Emika manipulator.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/oscardvs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oscardvs/robot-learning-book"><b>oscardvs/robot-learning-book</b></a><br><sub>Unofficial textbook compiled from ETH Zurich 263-5911-00L, Robot Learning: From Fundamentals to Foundation Models (Spri…</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td>MDX</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -751,8 +751,8 @@
 | C | 1 | ▍ | 31 | #35 <a href="https://github.com/secures92/CADMouse">secures92/CADMouse</a> |
 | F# | 1 | ▍ | 30 | #37 <a href="https://github.com/OwnMarket/OwnBlockchain">OwnMarket/OwnBlockchain</a> |
 | TeX | 1 | ▍ | 27 | #42 <a href="https://github.com/aeternity/whitepaper">aeternity/whitepaper</a> |
-| Go Template | 1 | ▍ | 12 | #82 <a href="https://github.com/niklasfrick/zeroclaw-helm">niklasfrick/zeroclaw-helm</a> |
-| MDX | 1 | ▍ | 12 | #85 <a href="https://github.com/oscardvs/robot-learning-book">oscardvs/robot-learning-book</a> |
+| MDX | 1 | ▍ | 13 | #79 <a href="https://github.com/oscardvs/robot-learning-book">oscardvs/robot-learning-book</a> |
+| Go Template | 1 | ▍ | 12 | #83 <a href="https://github.com/niklasfrick/zeroclaw-helm">niklasfrick/zeroclaw-helm</a> |
 | HTML | 1 | ▍ | 11 | #88 <a href="https://github.com/danheron/Heron.MudTotalCalendar">danheron/Heron.MudTotalCalendar</a> |
 | PHP | 1 | ▍ | 10 | #96 <a href="https://github.com/teamniteo/spiderblocker">teamniteo/spiderblocker</a> |
 

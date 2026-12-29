@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/asjrx"><img src="https://avatars.githubusercontent.com/u/289467706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asjrx"><b>Ahmad Rashed</b></a><br><sub>&#64;asjrx · 33 followers</sub></td>
+<td><a href="https://github.com/asjrx"><img src="https://avatars.githubusercontent.com/u/289467706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asjrx"><b>Ahmad Rashed</b></a><br><sub>&#64;asjrx · 35 followers</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">157</td>
 <td align="right">0</td>
@@ -991,15 +991,15 @@
 | 155 | [Hassan](https://github.com/HassanAbdallah05) <sub>&#64;HassanAbdallah05</sub> | **77** | 72 | 1 | 0 | 0 |
 | 156 | [Nelson D&#39;Souza](https://github.com/nelsondsouza) <sub>&#64;nelsondsouza</sub> | **77** | 37 | 0 | 0 | 0 |
 | 157 | [Q8JAN](https://github.com/JARRAHNOUR) <sub>&#64;JARRAHNOUR</sub> | **76** | 74 | 0 | 0 | 0 |
-| 158 | [Don philip](https://github.com/Donphili) <sub>&#64;Donphili</sub> | **74** | 66 | 0 | 0 | 0 |
+| 158 | [Don philip](https://github.com/Donphili) <sub>&#64;Donphili</sub> | **75** | 67 | 0 | 0 | 0 |
 | 159 | [Abdullah Esmail](https://github.com/aesmail) <sub>&#64;aesmail</sub> | **74** | 27 | 45 | 0 | 0 |
 | 160 | [Shehan Sumudhitha](https://github.com/japndisal) <sub>&#64;japndisal</sub> | **73** | 58 | 0 | 0 | 0 |
 | 161 | [Abdulwahab](https://github.com/bosoud) <sub>&#64;bosoud</sub> | **72** | 58 | 3 | 0 | 7 |
 | 162 | [Abin Sasi](https://github.com/abin63) <sub>&#64;abin63</sub> | **72** | 57 | 2 | 0 | 3 |
 | 163 | [Dhari AL-Shammari](https://github.com/DHARI-ABDULLAH) <sub>&#64;DHARI-ABDULLAH</sub> | **70** | 65 | 0 | 0 | 0 |
-| 164 | [Anglo Saber](https://github.com/anglosaberdev) <sub>&#64;anglosaberdev</sub> | **70** | 57 | 0 | 0 | 0 |
-| 165 | [Mejren Al Mejren](https://github.com/mijren) <sub>&#64;mijren</sub> | **69** | 68 | 0 | 0 | 0 |
-| 166 | [Tsukiziro](https://github.com/tsukiziro) <sub>&#64;tsukiziro</sub> | **69** | 60 | 0 | 0 | 0 |
+| 164 | [Tsukiziro](https://github.com/tsukiziro) <sub>&#64;tsukiziro</sub> | **70** | 60 | 0 | 0 | 0 |
+| 165 | [Anglo Saber](https://github.com/anglosaberdev) <sub>&#64;anglosaberdev</sub> | **70** | 57 | 0 | 0 | 0 |
+| 166 | [Mejren Al Mejren](https://github.com/mijren) <sub>&#64;mijren</sub> | **69** | 68 | 0 | 0 | 0 |
 | 167 | [Abdul Khader](https://github.com/AbdulKhaderS) <sub>&#64;AbdulKhaderS</sub> | **69** | 45 | 5 | 0 | 0 |
 | 168 | [MhdFoaad](https://github.com/mhdFoaad) <sub>&#64;mhdFoaad</sub> | **68** | 47 | 0 | 0 | 0 |
 | 169 | [Nawaf Alsuwaiyed](https://github.com/elzeerx) <sub>&#64;elzeerx</sub> | **67** | 65 | 0 | 0 | 0 |

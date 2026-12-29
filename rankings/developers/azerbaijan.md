@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/MuradIsazade777"><img src="https://avatars.githubusercontent.com/u/202436042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuradIsazade777"><b>Murad</b></a><br><sub>&#64;MuradIsazade777</sub></td>
-<td align="right"><b>536</b></td>
+<td align="right"><b>527</b></td>
 <td align="right">38</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/IsrafilliRamin"><img src="https://avatars.githubusercontent.com/u/106513116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsrafilliRamin"><b>Israfilli Ramin</b></a><br><sub>&#64;IsrafilliRamin</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">63</td>
-<td><sub>Azerbaijan/Baku</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/rahimasalman"><img src="https://avatars.githubusercontent.com/u/64548507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahimasalman"><b>Rahima Salmanova</b></a><br><sub>&#64;rahimasalman</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">35</td>
 <td><sub>Baku, Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/IsrafilliRamin"><img src="https://avatars.githubusercontent.com/u/106513116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsrafilliRamin"><b>Israfilli Ramin</b></a><br><sub>&#64;IsrafilliRamin</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">63</td>
+<td><sub>Azerbaijan/Baku</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -745,9 +745,9 @@
 | 111 | [Idris Shabanli](https://github.com/idrissabanli) <sub>&#64;idrissabanli</sub> | **78** | 98 | <sub>Baku, Azerbaijan</sub> |
 | 112 | [Alvin Ahmadov](https://github.com/alvinahmadov) <sub>&#64;alvinahmadov</sub> | **78** | 25 | <sub>Baku</sub> |
 | 113 | [Danis](https://github.com/Voctl) <sub>&#64;Voctl</sub> | **77** | 61 | <sub>Azerbaijan</sub> |
-| 114 | [Rufat](https://github.com/rufat) <sub>&#64;rufat</sub> | **76** | 85 | <sub>Azerbaijan, Baku</sub> |
-| 115 | [hasancafarov](https://github.com/hasancafarov) <sub>&#64;hasancafarov</sub> | **76** | 62 | <sub>baku</sub> |
-| 116 | [Nijat Namazzade](https://github.com/iamnijat) <sub>&#64;iamnijat</sub> | **76** | 35 | <sub>Baku, Azerbaijan</sub> |
+| 114 | [Nijat Namazzade](https://github.com/iamnijat) <sub>&#64;iamnijat</sub> | **77** | 35 | <sub>Baku, Azerbaijan</sub> |
+| 115 | [Rufat](https://github.com/rufat) <sub>&#64;rufat</sub> | **76** | 85 | <sub>Azerbaijan, Baku</sub> |
+| 116 | [hasancafarov](https://github.com/hasancafarov) <sub>&#64;hasancafarov</sub> | **76** | 62 | <sub>baku</sub> |
 | 117 | [Zaur Sharifov](https://github.com/zaursharifov) <sub>&#64;zaursharifov</sub> | **76** | 1 | <sub>Baku, Azerbaijan</sub> |
 | 118 | [Rauf Asadov](https://github.com/rasadov) <sub>&#64;rasadov</sub> | **75** | 35 | <sub>Azerbaijan, Baku</sub> |
 | 119 | [Mahammad Sultanov](https://github.com/MahammadSultanov) <sub>&#64;MahammadSultanov</sub> | **74** | 90 | <sub>Baku, Azerbaijan</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,052 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,117 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 666</sub></a> |
+| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟢 667</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><a href="https://github.com/DeclanRiedel"><img src="https://avatars.githubusercontent.com/u/169495204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeclanRiedel"><b>Declan</b></a><br><sub>&#64;DeclanRiedel</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">27</td>
+<td><sub>Walvis Bay, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><a href="https://github.com/Jeckson77"><img src="https://avatars.githubusercontent.com/u/223662464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeckson77"><b>Gerhard Tuyoleni</b></a><br><sub>&#64;Jeckson77</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">11</td>
 <td><sub>Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/KRMaendo"><img src="https://avatars.githubusercontent.com/u/40663381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KRMaendo"><b>Kuizikee Raphael Maendo</b></a><br><sub>&#64;KRMaendo</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">11</td>
-<td><sub>Windhoek</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,20 +732,20 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [PascalMTK](https://github.com/PascalMTK) <sub>&#64;PascalMTK</sub> | **9** | 10 | <sub>Windhoek - Namibia</sub> |
-| 102 | [TangeniTheTechnician](https://github.com/Tiramimz) <sub>&#64;Tiramimz</sub> | **9** | 10 | <sub>Windhoek</sub> |
-| 103 | [Wilhelmina Onyothi](https://github.com/Onyothi) <sub>&#64;Onyothi</sub> | **9** | 7 | <sub>Namibia</sub> |
-| 104 | [Bec](https://github.com/Bb1978SBR) <sub>&#64;Bb1978SBR</sub> | **9** | 6 | <sub>Aus</sub> |
-| 105 | [Michael Tashiya Amutenya](https://github.com/TheTechKid03) <sub>&#64;TheTechKid03</sub> | **9** | 6 | <sub>Namibia</sub> |
-| 106 | [Gervasius Ishuuwa](https://github.com/ishuuwag) <sub>&#64;ishuuwag</sub> | **9** | 5 | <sub>Windhoek</sub> |
-| 107 | [Naatwilwe](https://github.com/naatwilwe) <sub>&#64;naatwilwe</sub> | **9** | 2 | <sub>Windhoek, Namibia</sub> |
-| 108 | [Selma](https://github.com/MisCandy) <sub>&#64;MisCandy</sub> | **9** | 0 | <sub>Windhoek</sub> |
-| 109 | [NodeJS Community Namibia](https://github.com/NodeJSNamibia) <sub>&#64;NodeJSNamibia</sub> | **9** | 0 | <sub>Windhoek, Namibia</sub> |
-| 110 | [Matheus Mulundu](https://github.com/iam-matheus) <sub>&#64;iam-matheus</sub> | **8** | 68 | <sub>Windhoek, Namibia</sub> |
-| 111 | [Christofine Hango](https://github.com/Tileni97) <sub>&#64;Tileni97</sub> | **8** | 46 | <sub>Namibia</sub> |
-| 112 | [Josua](https://github.com/Josua-dev) <sub>&#64;Josua-dev</sub> | **8** | 40 | <sub>Windhoek, Namibia</sub> |
-| 113 | [David Nasibu](https://github.com/saidinasibu) <sub>&#64;saidinasibu</sub> | **8** | 39 | <sub>Namibia</sub> |
-| 114 | [Declan](https://github.com/DeclanRiedel) <sub>&#64;DeclanRiedel</sub> | **8** | 27 | <sub>Walvis Bay, Namibia</sub> |
+| 101 | [Kuizikee Raphael Maendo](https://github.com/KRMaendo) <sub>&#64;KRMaendo</sub> | **9** | 11 | <sub>Windhoek</sub> |
+| 102 | [PascalMTK](https://github.com/PascalMTK) <sub>&#64;PascalMTK</sub> | **9** | 10 | <sub>Windhoek - Namibia</sub> |
+| 103 | [TangeniTheTechnician](https://github.com/Tiramimz) <sub>&#64;Tiramimz</sub> | **9** | 10 | <sub>Windhoek</sub> |
+| 104 | [Wilhelmina Onyothi](https://github.com/Onyothi) <sub>&#64;Onyothi</sub> | **9** | 7 | <sub>Namibia</sub> |
+| 105 | [Bec](https://github.com/Bb1978SBR) <sub>&#64;Bb1978SBR</sub> | **9** | 6 | <sub>Aus</sub> |
+| 106 | [Michael Tashiya Amutenya](https://github.com/TheTechKid03) <sub>&#64;TheTechKid03</sub> | **9** | 6 | <sub>Namibia</sub> |
+| 107 | [Gervasius Ishuuwa](https://github.com/ishuuwag) <sub>&#64;ishuuwag</sub> | **9** | 5 | <sub>Windhoek</sub> |
+| 108 | [Naatwilwe](https://github.com/naatwilwe) <sub>&#64;naatwilwe</sub> | **9** | 2 | <sub>Windhoek, Namibia</sub> |
+| 109 | [Selma](https://github.com/MisCandy) <sub>&#64;MisCandy</sub> | **9** | 0 | <sub>Windhoek</sub> |
+| 110 | [NodeJS Community Namibia](https://github.com/NodeJSNamibia) <sub>&#64;NodeJSNamibia</sub> | **9** | 0 | <sub>Windhoek, Namibia</sub> |
+| 111 | [Matheus Mulundu](https://github.com/iam-matheus) <sub>&#64;iam-matheus</sub> | **8** | 68 | <sub>Windhoek, Namibia</sub> |
+| 112 | [Christofine Hango](https://github.com/Tileni97) <sub>&#64;Tileni97</sub> | **8** | 46 | <sub>Namibia</sub> |
+| 113 | [Josua](https://github.com/Josua-dev) <sub>&#64;Josua-dev</sub> | **8** | 40 | <sub>Windhoek, Namibia</sub> |
+| 114 | [David Nasibu](https://github.com/saidinasibu) <sub>&#64;saidinasibu</sub> | **8** | 39 | <sub>Namibia</sub> |
 | 115 | [JUpani](https://github.com/JUpani) <sub>&#64;JUpani</sub> | **8** | 25 | <sub>Namibia</sub> |
 | 116 | [Rhys](https://github.com/rhysMallia) <sub>&#64;rhysMallia</sub> | **8** | 23 | <sub>Aus</sub> |
 | 117 | [Richard Plaatjes](https://github.com/RichieRich69) <sub>&#64;RichieRich69</sub> | **8** | 16 | <sub>Windhoek</sub> |
@@ -1034,11 +1034,11 @@
 | 392 | [Barlette Makuwe](https://github.com/barletteM) <sub>&#64;barletteM</sub> | **1** | 17 | <sub>Namibia</sub> |
 | 393 | [Okorie Tukwasichukwuobi Nelson](https://github.com/NelsonMandela-04) <sub>&#64;NelsonMandela-04</sub> | **1** | 17 | <sub>Windhoek, Namibia</sub> |
 | 394 | [Richard van Wyk](https://github.com/ShaneTeks) <sub>&#64;ShaneTeks</sub> | **1** | 17 | <sub>Namibia</sub> |
-| 395 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **1** | 15 | <sub>swakopmund, Namibia</sub> |
-| 396 | [Edna Alexandre](https://github.com/Edna-Silva) <sub>&#64;Edna-Silva</sub> | **1** | 15 | <sub>Namibia</sub> |
-| 397 | [mthobi mlilo](https://github.com/mthobim) <sub>&#64;mthobim</sub> | **1** | 15 | <sub>Windhoek, Namibia</sub> |
-| 398 | [Daniël](https://github.com/andriesdaniellouw) <sub>&#64;andriesdaniellouw</sub> | **1** | 14 | <sub>Windhoek, Namibia</sub> |
-| 399 | [Baptista Joao](https://github.com/baptista007) <sub>&#64;baptista007</sub> | **1** | 14 | <sub>Windhoek, Namibia</sub> |
+| 395 | [Edna Alexandre](https://github.com/Edna-Silva) <sub>&#64;Edna-Silva</sub> | **1** | 15 | <sub>Namibia</sub> |
+| 396 | [mthobi mlilo](https://github.com/mthobim) <sub>&#64;mthobim</sub> | **1** | 15 | <sub>Windhoek, Namibia</sub> |
+| 397 | [Daniël](https://github.com/andriesdaniellouw) <sub>&#64;andriesdaniellouw</sub> | **1** | 14 | <sub>Windhoek, Namibia</sub> |
+| 398 | [Baptista Joao](https://github.com/baptista007) <sub>&#64;baptista007</sub> | **1** | 14 | <sub>Windhoek, Namibia</sub> |
+| 399 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **1** | 14 | <sub>swakopmund, Namibia</sub> |
 | 400 | [Johannes Alfred](https://github.com/dukejohannesA) <sub>&#64;dukejohannesA</sub> | **1** | 14 | <sub>Windhoek, Namibia</sub> |
 | 401 | [fatt92](https://github.com/fatt92) <sub>&#64;fatt92</sub> | **1** | 14 | <sub>aus</sub> |
 | 402 | [Mike Muzenda](https://github.com/maimuzenda) <sub>&#64;maimuzenda</sub> | **1** | 14 | <sub>Windhoek</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,440 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,438 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/ned"><b>foxoman/ned</b></a><br><sub>A fast, safe code editor and Nim IDE for Termux and Linux</sub></td>
-<td align="right"><b>36</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">8</td>
 <td>Nim</td>
 </tr>
@@ -297,38 +297,38 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/retroui"><b>foxoman/retroui</b></a><br><sub>Windows 3.1 style UI toolkit for Nim</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">3</td>
+<td>Nim</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/HosseinShabani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HosseinShabani/pomodoro-app"><b>HosseinShabani/pomodoro-app</b></a><br><sub>PomodoroApp is a desktop cross-platform app built with Electron and Svelte.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/PhazeRoOman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce"><b>PhazeRoOman/thawani-for-woocommerce</b></a><br><sub>WooCommerce Thawani gateway integraration</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">17</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/restfulpy"><b>pylover/restfulpy</b></a><br><sub>A tool-chain for creating restful web applications.</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/asad-albadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asad-albadi/PixelCraft"><b>asad-albadi/PixelCraft</b></a><br><sub>Pixel art, sprites and animation, in a standalone desktop editor.</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">6</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/retroui"><b>foxoman/retroui</b></a><br><sub>Windows 3.1 style UI toolkit for Nim</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">3</td>
-<td>Nim</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -542,45 +542,45 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/qcivic"><b>foxoman/qcivic</b></a><br><sub>Qt Creator syntax theme inspired by Xcode 8&#39;s Civic theme.</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/mansourjabin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mansourjabin/cdn-ip-database"><b>mansourjabin/cdn-ip-database</b></a><br><sub>Curated, official CDN IP ranges (IPv4/IPv6) and ASNs with direct source URLs.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/AmirSbss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmirSbss/spotlight"><b>AmirSbss/spotlight</b></a><br><sub>Open-source Agent Skill that turns a website, phone clips or a CSV into a finished short video: launch videos, promo re…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/qzakwani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qzakwani/revmo"><b>qzakwani/revmo</b></a><br><sub>Blazing-fast, minimal app launcher.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/mann-e"><b>prp-e/mann-e</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/sajadevo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sajadevo/material-ripple-effects"><b>sajadevo/material-ripple-effects</b></a><br><sub>Material Design Ripple Effect</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/qcivic"><b>foxoman/qcivic</b></a><br><sub>Qt Creator syntax theme inspired by Xcode 8&#39;s Civic theme.</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">4</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -741,11 +741,11 @@
 | C# | 3 | █ | 98 | #30 <a href="https://github.com/tourist7r/Unity-Cube-Simulator-3x3x3">tourist7r/Unity-Cube-Simulator-3x3x3</a> |
 | TeX | 3 | █ | 81 | #34 <a href="https://github.com/sweelam/microservices-architecture-talks">sweelam/microservices-architecture-talks</a> |
 | Vue | 2 | ▋ | 1.3k | #3 <a href="https://github.com/Zerx0r/Kage">Zerx0r/Kage</a> |
-| Nim | 2 | ▋ | 68 | #38 <a href="https://github.com/foxoman/ned">foxoman/ned</a> |
-| HTML | 2 | ▋ | 67 | #40 <a href="https://github.com/HosseinShabani/pomodoro-app">HosseinShabani/pomodoro-app</a> |
-| Rust | 2 | ▋ | 53 | #43 <a href="https://github.com/asad-albadi/PixelCraft">asad-albadi/PixelCraft</a> |
+| Nim | 2 | ▋ | 72 | #38 <a href="https://github.com/foxoman/ned">foxoman/ned</a> |
+| HTML | 2 | ▋ | 67 | #41 <a href="https://github.com/HosseinShabani/pomodoro-app">HosseinShabani/pomodoro-app</a> |
+| Rust | 2 | ▋ | 53 | #44 <a href="https://github.com/asad-albadi/PixelCraft">asad-albadi/PixelCraft</a> |
 | Lua | 2 | ▋ | 52 | #56 <a href="https://github.com/zidhuss/neotest-minitest">zidhuss/neotest-minitest</a> |
-| PHP | 2 | ▋ | 50 | #41 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
+| PHP | 2 | ▋ | 50 | #42 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
 | C++ | 1 | ▍ | 326 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
 | Go | 1 | ▍ | 157 | #12 <a href="https://github.com/Zerx0r/dvenom">Zerx0r/dvenom</a> |
 | C | 1 | ▍ | 100 | #18 <a href="https://github.com/truthofmatthew/ronevis">truthofmatthew/ronevis</a> |

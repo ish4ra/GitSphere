@@ -122,87 +122,87 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Big AI models on your gaming PC, seriously fast. No shortcuts, no quality trade-offs, just exact math on an engine buil…</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">10</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/ExTBH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ExTBH/JodelEmproved"><b>ExTBH/JodelEmproved</b></a> <sub>archived</sub><br><sub>Customizing the Jodel app, Made In 🇧🇭</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">15</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/FnrDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FnrDev/slash-commands"><b>FnrDev/slash-commands</b></a><br><sub>slash commands handler to make your bot support slash commands.</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/MauiBMICalculator"><b>naweed/MauiBMICalculator</b></a><br><sub>MauiBMICalculator</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">33</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/AbRahman-ra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbRahman-ra/psql-notes"><b>AbRahman-ra/psql-notes</b></a><br><sub>These are my notes for learning PostgreSQL.</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/kelvindecosta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelvindecosta/alan"><b>kelvindecosta/alan</b></a><br><sub>:computer: A programming language for designing Turing Machines.</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/haqbany.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haqbany/Bigtreetouch-SKR-Mini-E3V3.0"><b>haqbany/Bigtreetouch-SKR-Mini-E3V3.0</b></a><br><sub>This is optimized firmware for 3D printers , BIGTREETECH SKR Mini E3 V3.0</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/Maui.Controls.RatingView"><b>naweed/Maui.Controls.RatingView</b></a><br><sub>A rating view control for .Net Maui</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/a7madev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a7madev/AndroidGlobalUtils"><b>a7madev/AndroidGlobalUtils</b></a><br><sub>Global Utilities for Android Developers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/f-9t9it.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f-9t9it/optic_store"><b>f-9t9it/optic&#95;store</b></a><br><sub>ERPNext App for Optical Store</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">64</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/sfoulad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sfoulad/midad-by-foulad"><b>sfoulad/midad-by-foulad</b></a><br><sub>Midad by Foulad — Arabic-first e-reader firmware for Xteink X4/X3. Fork of CrossPoint Reader with full Arabic UI, RTL,…</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">8</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/iamohd-zz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamohd-zz/laravel-settings"><b>iamohd-zz/laravel-settings</b></a><br><sub>App &amp; Models Settings for Laravel</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">2</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Fast, exact inference for mixture-of-experts models bigger than your GPU: experts split across VRAM, RAM and SSD, at 4…</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">6</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -395,38 +395,38 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/ShiftCalendar"><b>iTroy0/ShiftCalendar</b></a><br><sub>Free shift calendar for Android. Pick your rotation (2-2-2, 4-on 4-off, Panama, DuPont, Continental and more) and see e…</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/ExTBH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ExTBH/BenefitPay-tweak"><b>ExTBH/BenefitPay-tweak</b></a><br><sub>Bypassing Benefit&#39;s jailbreak detection</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/ExTBH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ExTBH/iOS14-fix-apple-pay"><b>ExTBH/iOS14-fix-apple-pay</b></a><br><sub>Making Apple Wallet work again on iOS 14</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/WDI-SEA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WDI-SEA/notes"><b>WDI-SEA/notes</b></a><br><sub>Gitbook Notes</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">71</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/FnrDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FnrDev/staff-application"><b>FnrDev/staff-application</b></a><br><sub>A discord bot for staff application using modal</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/ShiftCalendar"><b>iTroy0/ShiftCalendar</b></a><br><sub>Free shift calendar for Android. Pick your rotation (2-2-2, 4-on 4-off, Panama, DuPont, Continental and more) and see e…</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -732,22 +732,22 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 20 | ████████ | 301 | #16 <a href="https://github.com/FnrDev/slash-commands">FnrDev/slash-commands</a> |
+| JavaScript | 20 | ████████ | 301 | #17 <a href="https://github.com/FnrDev/slash-commands">FnrDev/slash-commands</a> |
 | Python | 15 | ██████ | 449 | #11 <a href="https://github.com/kelvindecosta/picharsso">kelvindecosta/picharsso</a> |
 | C# | 12 | ████▊ | 1.3k | #4 <a href="https://github.com/naweed/MauiTubePlayer">naweed/MauiTubePlayer</a> |
 | No language detected | 11 | ████▍ | 3.1k | #2 <a href="https://github.com/venomous0x/WhatsAPI">venomous0x/WhatsAPI</a> |
 | Dart | 5 | ██ | 70 | #34 <a href="https://github.com/sayed3li97/Flutter-Firestore-CRUD">sayed3li97/Flutter-Firestore-CRUD</a> |
-| PHP | 4 | █▋ | 81 | #25 <a href="https://github.com/iamohd-zz/laravel-settings">iamohd-zz/laravel-settings</a> |
+| PHP | 4 | █▋ | 81 | #26 <a href="https://github.com/iamohd-zz/laravel-settings">iamohd-zz/laravel-settings</a> |
 | HTML | 4 | █▋ | 49 | #44 <a href="https://github.com/xCuzSkillz/MusicBot-Premium-Website">xCuzSkillz/MusicBot-Premium-Website</a> |
 | Shell | 3 | █▎ | 4.7k | #1 <a href="https://github.com/walidshaari/Kubernetes-Certified-Administrator">walidshaari/Kubernetes-Certified-Admini…</a> |
 | C++ | 3 | █▎ | 242 | #6 <a href="https://github.com/a7md0/WakeOnLan">a7md0/WakeOnLan</a> |
-| C | 3 | █▎ | 94 | #24 <a href="https://github.com/sfoulad/midad-by-foulad">sfoulad/midad-by-foulad</a> |
-| Objective-C | 3 | █▎ | 83 | #15 <a href="https://github.com/ExTBH/JodelEmproved">ExTBH/JodelEmproved</a> |
+| C | 3 | █▎ | 94 | #25 <a href="https://github.com/sfoulad/midad-by-foulad">sfoulad/midad-by-foulad</a> |
+| Objective-C | 3 | █▎ | 83 | #16 <a href="https://github.com/ExTBH/JodelEmproved">ExTBH/JodelEmproved</a> |
 | Swift | 3 | █▎ | 30 | #52 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |
-| TypeScript | 2 | ▊ | 19 | #58 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
+| TypeScript | 2 | ▊ | 20 | #54 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
 | AGS Script | 1 | ▍ | 2.1k | #3 <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist">walidshaari/Certified-Kubernetes-Securi…</a> |
-| Java | 1 | ▍ | 47 | #22 <a href="https://github.com/a7madev/AndroidGlobalUtils">a7madev/AndroidGlobalUtils</a> |
-| Rust | 1 | ▍ | 40 | #26 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
+| Rust | 1 | ▍ | 64 | #15 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
+| Java | 1 | ▍ | 47 | #23 <a href="https://github.com/a7madev/AndroidGlobalUtils">a7madev/AndroidGlobalUtils</a> |
 | Solidity | 1 | ▍ | 22 | #33 <a href="https://github.com/nomanhaq/ReadingMaterial">nomanhaq/ReadingMaterial</a> |
 | Perl | 1 | ▍ | 16 | #42 <a href="https://github.com/sayedather/bootimg_tools">sayedather/bootimg&#95;tools</a> |
 | Go | 1 | ▍ | 12 | #60 <a href="https://github.com/eslam-allam/spring-initializer-go">eslam-allam/spring-initializer-go</a> |

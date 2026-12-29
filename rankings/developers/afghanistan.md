@@ -199,37 +199,37 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/Maryamahmadi2006"><img src="https://avatars.githubusercontent.com/u/207366056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maryamahmadi2006"><b>Maryam Ahmadi</b></a><br><sub>&#64;Maryamahmadi2006</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">17</td>
-<td><sub>Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/habibmhamadi"><img src="https://avatars.githubusercontent.com/u/34987353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibmhamadi"><b>Habibullah Mohammadi</b></a><br><sub>&#64;habibmhamadi</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">28</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/TheHadiAhmadi"><img src="https://avatars.githubusercontent.com/u/42554876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheHadiAhmadi"><b>Hadi Ahmadi</b></a><br><sub>&#64;TheHadiAhmadi</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">32</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/MahsumaRezai"><img src="https://avatars.githubusercontent.com/u/110189253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahsumaRezai"><b>Masoumeh Rezai</b></a><br><sub>&#64;MahsumaRezai</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">123</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Asmatullah-Elham190"><img src="https://avatars.githubusercontent.com/u/246938415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asmatullah-Elham190"><b>AsmatullahElham</b></a><br><sub>&#64;Asmatullah-Elham190</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">25</td>
+<td><sub>Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/Maryamahmadi2006"><img src="https://avatars.githubusercontent.com/u/207366056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maryamahmadi2006"><b>Maryam Ahmadi</b></a><br><sub>&#64;Maryamahmadi2006</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">17</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,081 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 99 of 171 in round 1.
+- **Location discovery:** term 102 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

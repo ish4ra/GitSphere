@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/athphane"><img src="https://avatars.githubusercontent.com/u/13810742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/athphane"><b>Athfan Khaleel</b></a><br><sub>&#64;athphane</sub></td>
 <td align="right"><b>68</b></td>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -410,8 +410,8 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/WovenCoast"><img src="https://avatars.githubusercontent.com/u/44475239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WovenCoast"><b>FlameXode</b></a><br><sub>&#64;WovenCoast</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">48</td>
+<td align="right"><b>24</b></td>
+<td align="right">49</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

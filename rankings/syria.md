@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ahmed-alnassif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-alnassif/GKID-Kernels"><b>ahmed-alnassif/GKID-Kernels</b></a><br><sub>Blazing-fast GKI kernels with KernelSU / ReSukiSU + SUSFS, Baseband Guard, 300Hz, BBRv3, MGLRU &amp; battery/performance op…</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">71</td>
+<td align="right"><b>114</b></td>
+<td align="right">72</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -354,247 +354,247 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/Hajjar_Estate"><b>Eng-Hasan-Hajjar/Hajjar&#95;Estate</b></a><br><sub>this app for all operates for estates such as rent, and selling .... using Laravel.</sub></td>
-<td align="right"><b>40</b></td>
+<td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-ERP-private"><b>Eng-Hasan-Hajjar/gg-repository-ERP-private</b></a><br><sub>gg-repository-ERP-private</sub></td>
-<td align="right"><b>39</b></td>
+<td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise"><b>Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;diagnoise</b></a><br><sub>laravel&#95;13&#95;cars&#95;ai&#95;diagnoise</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">0</td>
+<td>Blade</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/youzarsiph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youzarsiph/drf-redesign"><b>youzarsiph/drf-redesign</b></a><br><sub>Redesign of the browsable api of Django REST Framework using Bootstrap 5</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">51</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise"><b>Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;diagnoise</b></a><br><sub>laravel&#95;13&#95;cars&#95;ai&#95;diagnoise</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">0</td>
-<td>Blade</td>
-</tr>
-<tr>
 <td align="right">52</td>
 <td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/kids_school_education_laravel_11"><b>Eng-Hasan-Hajjar/kids&#95;school&#95;education&#95;laravel&#95;11</b></a><br><sub>kids&#95;school&#95;education&#95;laravel&#95;11 برنامج تعليمي لإدارة محتوى علمي لمدرسة أطفال باستخدام اللارافيل</sub></td>
-<td align="right"><b>36</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/py3-with-namaa"><b>Eng-Hasan-Hajjar/py3-with-namaa</b></a><br><sub>py3 with namaa</sub></td>
-<td align="right"><b>36</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/11"><b>Eng-Hasan-Hajjar/11</b></a><br><sub>11</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/analyst_data_with-python"><b>Eng-Hasan-Hajjar/analyst&#95;data&#95;with-python</b></a><br><sub>analyst&#95;data&#95;with python</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/mari-os2-python-threads-2026"><b>Eng-Hasan-Hajjar/mari-os2-python-threads-2026</b></a><br><sub>تجارب عملية لمقرر نظم التشغيل 2 في جامعة ماري باستخدام Python، تشمل Threads وConcurrency وSynchronization وProcess Mana…</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/glaucuslinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glaucuslinux/rad"><b>glaucuslinux/rad</b></a><br><sub>glaucus package builder</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">3</td>
 <td>Nim</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">58</td>
 <td><img src="https://github.com/abdnh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdnh/aw-watcher-anki"><b>abdnh/aw-watcher-anki</b></a><br><sub>ActivityWatch watcher for Anki</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/11"><b>Eng-Hasan-Hajjar/11</b></a><br><sub>11</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/analyst_data_with-python"><b>Eng-Hasan-Hajjar/analyst&#95;data&#95;with-python</b></a><br><sub>analyst&#95;data&#95;with python</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/mari-os2-python-threads-2026"><b>Eng-Hasan-Hajjar/mari-os2-python-threads-2026</b></a><br><sub>تجارب عملية لمقرر نظم التشغيل 2 في جامعة ماري باستخدام Python، تشمل Threads وConcurrency وSynchronization وProcess Mana…</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">59</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/deploma-for-namaa-prog7"><b>Eng-Hasan-Hajjar/deploma-for-namaa-prog7</b></a><br><sub>Front-End Development Diploma Repository by MA Academy. Contains lessons, assignments, projects, exercises, and source…</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">1</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/A-professional-Laravel-beauty-salon-project"><b>Eng-Hasan-Hajjar/A-professional-Laravel-beauty-salon-project</b></a><br><sub>A professional Laravel beauty salon project that uses professional designs and professional programming to organize thi…</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/contract_ai_python"><b>Eng-Hasan-Hajjar/contract&#95;ai&#95;python</b></a><br><sub>contract&#95;ai&#95;python</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/cpc-course-PY1"><b>Eng-Hasan-Hajjar/cpc-course-PY1</b></a><br><sub>cpc-course-PY1 الأكواد والمشاريع البرمجية في معهد ال cpc والجلسات</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/dr-wissam-maysar-dental-website"><b>Eng-Hasan-Hajjar/dr-wissam-maysar-dental-website</b></a><br><sub>موقع إلكتروني احترافي لعيادة د. وسام ميسر لطب وتجميل الأسنان في حلب، سوريا — تصميم حديث بأسلوب Glassmorphism داكن، مبني…</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/Ecommerce-Hajjar"><b>Eng-Hasan-Hajjar/Ecommerce-Hajjar</b></a><br><sub>this my Ecommerce to improve my skills in php-Laravel and apply all concepts in php-Laravel</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">0</td>
+<td>Blade</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_Job_Platform_-Eng-Hasan-Hajjar"><b>Eng-Hasan-Hajjar/laravel&#95;13&#95;Job&#95;Platform&#95;-Eng-Hasan-Hajjar</b></a><br><sub># 💼 Job Platform - منصة التوظيف ### Laravel 12 &#124; Dark/Light Mode &#124; Arabic/English &#124; Real-time Notifications &#124; AI CV An…</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">0</td>
+<td>Blade</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/volunteer_laravel_11"><b>Eng-Hasan-Hajjar/volunteer&#95;laravel&#95;11</b></a><br><sub>volunteer&#95;laravel&#95;11</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/ahmed-alnassif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-alnassif/Metasploit-Termux-Installer"><b>ahmed-alnassif/Metasploit-Termux-Installer</b></a><br><sub>The Metasploit-Termux-Installer script automates the setup of Metasploit Framework on Termux, enabling penetration test…</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">6</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">60</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/deploma-for-namaa-prog7"><b>Eng-Hasan-Hajjar/deploma-for-namaa-prog7</b></a><br><sub>Front-End Development Diploma Repository by MA Academy. Contains lessons, assignments, projects, exercises, and source…</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">1</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/A-professional-Laravel-beauty-salon-project"><b>Eng-Hasan-Hajjar/A-professional-Laravel-beauty-salon-project</b></a><br><sub>A professional Laravel beauty salon project that uses professional designs and professional programming to organize thi…</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/contract_ai_python"><b>Eng-Hasan-Hajjar/contract&#95;ai&#95;python</b></a><br><sub>contract&#95;ai&#95;python</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/cpc-course-PY1"><b>Eng-Hasan-Hajjar/cpc-course-PY1</b></a><br><sub>cpc-course-PY1 الأكواد والمشاريع البرمجية في معهد ال cpc والجلسات</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/dr-wissam-maysar-dental-website"><b>Eng-Hasan-Hajjar/dr-wissam-maysar-dental-website</b></a><br><sub>موقع إلكتروني احترافي لعيادة د. وسام ميسر لطب وتجميل الأسنان في حلب، سوريا — تصميم حديث بأسلوب Glassmorphism داكن، مبني…</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/Ecommerce-Hajjar"><b>Eng-Hasan-Hajjar/Ecommerce-Hajjar</b></a><br><sub>this my Ecommerce to improve my skills in php-Laravel and apply all concepts in php-Laravel</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">0</td>
-<td>Blade</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_Job_Platform_-Eng-Hasan-Hajjar"><b>Eng-Hasan-Hajjar/laravel&#95;13&#95;Job&#95;Platform&#95;-Eng-Hasan-Hajjar</b></a><br><sub># 💼 Job Platform - منصة التوظيف ### Laravel 12 &#124; Dark/Light Mode &#124; Arabic/English &#124; Real-time Notifications &#124; AI CV An…</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">0</td>
-<td>Blade</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/volunteer_laravel_11"><b>Eng-Hasan-Hajjar/volunteer&#95;laravel&#95;11</b></a><br><sub>volunteer&#95;laravel&#95;11</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">68</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/backend-asp-mvc-core-informatic-Aleppo-university-dotnet-8"><b>Eng-Hasan-Hajjar/backend-asp-mvc-core-informatic-Aleppo-university-dotnet-8</b></a><br><sub>backend asp mvc core informatic Aleppo university dotnet 8</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/laravel11_neuralguide"><b>Eng-Hasan-Hajjar/laravel11&#95;neuralguide</b></a><br><sub>laravel11&#95;neuralguide مشروع Laravel 12 عربي/RTL يساعد الباحثين والمبرمجين والطلاب على اختيار أنسب معمارية شبكة عصبية لم…</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/ML-.net-C-AI-classification-images"><b>Eng-Hasan-Hajjar/ML-.net-C-AI-classification-images</b></a></td>
+<td align="right"><b>34</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/Simulating-Concurrent-and-Balanced-Forces-in-Dynamic-Systems-Using-NetLogo"><b>Eng-Hasan-Hajjar/Simulating-Concurrent-and-Balanced-Forces-in-Dynamic-Systems-Using-NetLogo</b></a><br><sub>هذا المشروع يهدف إلى تصميم نموذج محاكاة تفاعلي يُظهِر تأثير القوى المتلاقية (المتزامنة) والمتوازنة على الأجسام في بيئة…</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">0</td>
+<td>NetLogo</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/Simulating-Pressure-and-Compressive-Forces-on-Sponge-like-Materials-Using-NetLogo"><b>Eng-Hasan-Hajjar/Simulating-Pressure-and-Compressive-Forces-on-Sponge-like-Materials-Using-NetLogo</b></a><br><sub>يهدف هذا المشروع إلى تصميم نموذج محاكاة تفاعلي في برنامج NetLogo لدراسة تأثير القوة الضاغطة والضغط على جسم مرن يشبه الإ…</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">0</td>
+<td>NetLogo</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/Smart-Blood-Donation-Platform"><b>Eng-Hasan-Hajjar/Smart-Blood-Donation-Platform</b></a><br><sub>نظام ذكي لإدارة بنوك الدم باستخدام C# و .NET لإدارة المتبرعين، أكياس الدم، الطلبات، والمشافي بشكل احترافي وفعّال.</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/AmmarCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarCodes/obsidian-quran-helper-plugin"><b>AmmarCodes/obsidian-quran-helper-plugin</b></a><br><sub>Obsidian plugin to find and insert any Quran Ayah (verse) in your notes</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/backend-asp-mvc-core-informatic-Aleppo-university-dotnet-8"><b>Eng-Hasan-Hajjar/backend-asp-mvc-core-informatic-Aleppo-university-dotnet-8</b></a><br><sub>backend asp mvc core informatic Aleppo university dotnet 8</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/laravel11_neuralguide"><b>Eng-Hasan-Hajjar/laravel11&#95;neuralguide</b></a><br><sub>laravel11&#95;neuralguide مشروع Laravel 12 عربي/RTL يساعد الباحثين والمبرمجين والطلاب على اختيار أنسب معمارية شبكة عصبية لم…</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/ML-.net-C-AI-classification-images"><b>Eng-Hasan-Hajjar/ML-.net-C-AI-classification-images</b></a></td>
-<td align="right"><b>33</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/Simulating-Concurrent-and-Balanced-Forces-in-Dynamic-Systems-Using-NetLogo"><b>Eng-Hasan-Hajjar/Simulating-Concurrent-and-Balanced-Forces-in-Dynamic-Systems-Using-NetLogo</b></a><br><sub>هذا المشروع يهدف إلى تصميم نموذج محاكاة تفاعلي يُظهِر تأثير القوى المتلاقية (المتزامنة) والمتوازنة على الأجسام في بيئة…</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">0</td>
-<td>NetLogo</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/Simulating-Pressure-and-Compressive-Forces-on-Sponge-like-Materials-Using-NetLogo"><b>Eng-Hasan-Hajjar/Simulating-Pressure-and-Compressive-Forces-on-Sponge-like-Materials-Using-NetLogo</b></a><br><sub>يهدف هذا المشروع إلى تصميم نموذج محاكاة تفاعلي في برنامج NetLogo لدراسة تأثير القوة الضاغطة والضغط على جسم مرن يشبه الإ…</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">0</td>
-<td>NetLogo</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/Smart-Blood-Donation-Platform"><b>Eng-Hasan-Hajjar/Smart-Blood-Donation-Platform</b></a><br><sub>نظام ذكي لإدارة بنوك الدم باستخدام C# و .NET لإدارة المتبرعين، أكياس الدم، الطلبات، والمشافي بشكل احترافي وفعّال.</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">75</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/estate_laravel_11_2025"><b>Eng-Hasan-Hajjar/estate&#95;laravel&#95;11&#95;2025</b></a><br><sub>estate&#95;laravel&#95;11&#95;2025 :تطبيق الويب لإدارة العقارات هو منصة شاملة تتيح بيع، شراء، تأجير، ورهن العقارات مع عرض تفاصيل دق…</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/auto_py_to_exe"><b>Eng-Hasan-Hajjar/auto&#95;py&#95;to&#95;exe</b></a><br><sub>auto&#95;py&#95;to&#95;exe</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">0</td>
+<td>Tcl</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/course-python-namaa-10-2024"><b>Eng-Hasan-Hajjar/course-python-namaa-10-2024</b></a><br><sub>course-python-namaa-10-2024</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-weslak"><b>Eng-Hasan-Hajjar/gg-repository-weslak</b></a><br><sub>gg-repository-weslak with Eng Kamel E commerce</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">0</td>
+<td>Blade</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/laravel12_volunteer_and_projects"><b>Eng-Hasan-Hajjar/laravel12&#95;volunteer&#95;and&#95;projects</b></a><br><sub>laravel12&#95;volunteer&#95;and&#95;projects</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">0</td>
+<td>Blade</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/laravel13_plane_ai_reservation"><b>Eng-Hasan-Hajjar/laravel13&#95;plane&#95;ai&#95;reservation</b></a><br><sub>laravel13&#95;plane&#95;ai&#95;reservation</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">0</td>
+<td>Blade</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/ahmadnourallah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmadnourallah/pysploit-framework"><b>ahmadnourallah/pysploit-framework</b></a><br><sub>free exploit framework written use python language version 3.3</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Syrian-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Syrian-Open-Source/laravel-package-template"><b>Syrian-Open-Source/laravel-package-template</b></a><br><sub>Laravel package template makes you build a high quality package with very good testing workflows and excellent and orga…</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">9</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/estate_laravel_11_2025"><b>Eng-Hasan-Hajjar/estate&#95;laravel&#95;11&#95;2025</b></a><br><sub>estate&#95;laravel&#95;11&#95;2025 :تطبيق الويب لإدارة العقارات هو منصة شاملة تتيح بيع، شراء، تأجير، ورهن العقارات مع عرض تفاصيل دق…</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/auto_py_to_exe"><b>Eng-Hasan-Hajjar/auto&#95;py&#95;to&#95;exe</b></a><br><sub>auto&#95;py&#95;to&#95;exe</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td>Tcl</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/course-python-namaa-10-2024"><b>Eng-Hasan-Hajjar/course-python-namaa-10-2024</b></a><br><sub>course-python-namaa-10-2024</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-weslak"><b>Eng-Hasan-Hajjar/gg-repository-weslak</b></a><br><sub>gg-repository-weslak with Eng Kamel E commerce</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td>Blade</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/laravel12_volunteer_and_projects"><b>Eng-Hasan-Hajjar/laravel12&#95;volunteer&#95;and&#95;projects</b></a><br><sub>laravel12&#95;volunteer&#95;and&#95;projects</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td>Blade</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/laravel13_plane_ai_reservation"><b>Eng-Hasan-Hajjar/laravel13&#95;plane&#95;ai&#95;reservation</b></a><br><sub>laravel13&#95;plane&#95;ai&#95;reservation</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td>Blade</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -733,23 +733,23 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 1.7k | #2 <a href="https://github.com/yaser01/mkv-muxing-batch-gui">yaser01/mkv-muxing-batch-gui</a> |
-| JavaScript | 13 | █████▌ | 998 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
+| JavaScript | 13 | █████▌ | 1.0k | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
 | No language detected | 12 | █████ | 1.3k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
 | TypeScript | 8 | ███▍ | 592 | #15 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
-| HTML | 8 | ███▍ | 394 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
+| HTML | 8 | ███▍ | 399 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
 | Dart | 7 | ███ | 380 | #16 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
-| Blade | 6 | ██▌ | 201 | #51 <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise">Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;dia…</a> |
+| Blade | 6 | ██▌ | 207 | #50 <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise">Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;dia…</a> |
 | C++ | 5 | ██▏ | 301 | #24 <a href="https://github.com/YamanQD/AntWare">YamanQD/AntWare</a> |
-| PHP | 5 | ██▏ | 154 | #49 <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-ERP-private">Eng-Hasan-Hajjar/gg-repository-ERP-priv…</a> |
-| Shell | 4 | █▋ | 358 | #10 <a href="https://github.com/firasuke/mussel">firasuke/mussel</a> |
-| NetLogo | 2 | ▉ | 66 | #72 <a href="https://github.com/Eng-Hasan-Hajjar/Simulating-Concurrent-and-Balanced-Forces-in-Dynamic-Systems-Using-NetLogo">Eng-Hasan-Hajjar/Simulating-Concurrent-…</a> |
+| PHP | 5 | ██▏ | 156 | #49 <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-ERP-private">Eng-Hasan-Hajjar/gg-repository-ERP-priv…</a> |
+| Shell | 4 | █▋ | 357 | #10 <a href="https://github.com/firasuke/mussel">firasuke/mussel</a> |
+| NetLogo | 2 | ▉ | 68 | #71 <a href="https://github.com/Eng-Hasan-Hajjar/Simulating-Concurrent-and-Balanced-Forces-in-Dynamic-Systems-Using-NetLogo">Eng-Hasan-Hajjar/Simulating-Concurrent-…</a> |
 | C# | 2 | ▉ | 55 | #89 <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven">omar-mahfouz/Evolution-of-Deep-Neural-N…</a> |
 | Jupyter Notebook | 1 | ▍ | 4.3k | #1 <a href="https://github.com/evoiz/Agentic-Design-Patterns">evoiz/Agentic-Design-Patterns</a> |
 | Swift | 1 | ▍ | 173 | #7 <a href="https://github.com/musamatini/WarpKey">musamatini/WarpKey</a> |
 | Kotlin | 1 | ▍ | 106 | #14 <a href="https://github.com/osamaalek/Kiosk-Launcher">osamaalek/Kiosk-Launcher</a> |
-| Nim | 1 | ▍ | 35 | #54 <a href="https://github.com/glaucuslinux/rad">glaucuslinux/rad</a> |
+| Nim | 1 | ▍ | 35 | #57 <a href="https://github.com/glaucuslinux/rad">glaucuslinux/rad</a> |
+| Tcl | 1 | ▍ | 33 | #76 <a href="https://github.com/Eng-Hasan-Hajjar/auto_py_to_exe">Eng-Hasan-Hajjar/auto&#95;py&#95;to&#95;exe</a> |
 | Go | 1 | ▍ | 32 | #84 <a href="https://github.com/Red1C3/go-pong">Red1C3/go-pong</a> |
-| Tcl | 1 | ▍ | 32 | #78 <a href="https://github.com/Eng-Hasan-Hajjar/auto_py_to_exe">Eng-Hasan-Hajjar/auto&#95;py&#95;to&#95;exe</a> |
 | MATLAB | 1 | ▍ | 30 | #88 <a href="https://github.com/maher-alndiwee/WSN-NSGA-III">maher-alndiwee/WSN-NSGA-III</a> |
 | Java | 1 | ▍ | 26 | #95 <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo">Blacktoviche/springboot-graphql-sqqr-jw…</a> |
 | Makefile | 1 | ▍ | 25 | #98 <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP">nebrassy/device&#95;xiaomi&#95;vayu-TWRP</a> |

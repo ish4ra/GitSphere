@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiasinsaurralde"><b>Matías Insaurralde</b></a><br><sub>&#64;matiasinsaurralde</sub></td>
-<td align="right"><b>2,059</b></td>
+<td align="right"><b>2,054</b></td>
 <td align="right">458</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -486,23 +486,23 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/oscar0pavon"><img src="https://avatars.githubusercontent.com/u/13213686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar0pavon"><b>Oscar Pavon</b></a><br><sub>&#64;oscar0pavon</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">73</td>
+<td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/maxwellweb"><img src="https://avatars.githubusercontent.com/u/55344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxwellweb"><b>Max Soares</b></a><br><sub>&#64;maxwellweb</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">26</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/the-dark-soldier"><img src="https://avatars.githubusercontent.com/u/28790924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-dark-soldier"><b>darksoldier</b></a><br><sub>&#64;the-dark-soldier</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">2</td>
-<td><sub>Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/oscar0pavon"><img src="https://avatars.githubusercontent.com/u/13213686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar0pavon"><b>Oscar Pavon</b></a><br><sub>&#64;oscar0pavon</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">73</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
@@ -1424,7 +1424,7 @@
 | 766 | [Raul Giucich](https://github.com/raulintosh) <sub>&#64;raulintosh</sub> | **7** | 18 | <sub>Asuncion, Paraguay</sub> |
 | 767 | [Caleb Trepowski](https://github.com/calebtrepowski) <sub>&#64;calebtrepowski</sub> | **7** | 17 | <sub>Asuncion, Paraguay</sub> |
 | 768 | [Henrique Anzoátegui](https://github.com/Hdanzo) <sub>&#64;Hdanzo</sub> | **7** | 17 | <sub>Paraguay</sub> |
-| 769 | [Antonio Lopez](https://github.com/antoniolopez1) <sub>&#64;antoniolopez1</sub> | **7** | 15 | <sub>Encarnación, Paraguay</sub> |
+| 769 | [Antonio Lopez](https://github.com/antoniolopez1) <sub>&#64;antoniolopez1</sub> | **7** | 16 | <sub>Encarnación, Paraguay</sub> |
 | 770 | [Lore Sanabria](https://github.com/Lore-code-dev) <sub>&#64;Lore-code-dev</sub> | **7** | 15 | <sub>Paraguay</sub> |
 | 771 | [David Matias Casco Lobos](https://github.com/matias-casco) <sub>&#64;matias-casco</sub> | **7** | 15 | <sub>Asunción, Paraguay</sub> |
 | 772 | [Maksim Zaitsev](https://github.com/7aitsev) <sub>&#64;7aitsev</sub> | **7** | 14 | <sub>Asunción, Paraguay</sub> |

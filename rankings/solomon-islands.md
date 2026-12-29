@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;490 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;491 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SB.json">JSON</a>
 
 </div>
 
@@ -115,45 +115,45 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/lininn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lininn/ds-bot-control"><b>lininn/ds-bot-control</b></a><br><sub>DS Bot: a team of long-lived Bots for DeepSeek Harness, with a phone web shell and a relay for remote control</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><img src="https://github.com/lininn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lininn/proxyip"><b>lininn/proxyip</b></a><br><sub>代理ip转存</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TSQL</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/sb-sb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sb-sb/smms-macos"><b>sb-sb/smms-macos</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/anikwai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anikwai/CCNA-200-301"><b>anikwai/CCNA-200-301</b></a><br><sub>CCNA Exam Blue Print Notes</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/sb-sb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sb-sb/nginx.io"><b>sb-sb/nginx.io</b></a> <sub>archived</sub><br><sub>https://nginx.io/</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/lininn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lininn/codex-proxy"><b>lininn/codex-proxy</b></a><br><sub>Forwarding Codex&#39;s response request to Chat or Anthropic api</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/lininn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lininn/ds-bot-control"><b>lininn/ds-bot-control</b></a><br><sub>DS Bot: a team of long-lived Bots for DeepSeek Harness, with a phone web shell and a relay for remote control</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 38 | ████████ | 65 | #4 <a href="https://github.com/sb-sb/sm-ms-app">sb-sb/sm-ms-app</a> |
-| JavaScript | 14 | ███ | 196 | #1 <a href="https://github.com/h-a-s-k/clewd">h-a-s-k/clewd</a> |
+| JavaScript | 14 | ███ | 197 | #1 <a href="https://github.com/h-a-s-k/clewd">h-a-s-k/clewd</a> |
 | Python | 12 | ██▌ | 57 | #5 <a href="https://github.com/latch-verified/bulk-rnaseq">latch-verified/bulk-rnaseq</a> |
 | TypeScript | 7 | █▌ | 94 | #2 <a href="https://github.com/lininn/openflow">lininn/openflow</a> |
 | HTML | 5 | █ | 5 | #25 <a href="https://github.com/rebays/rebays-website">rebays/rebays-website</a> |
@@ -744,7 +744,7 @@
 | Dockerfile | 2 | ▍ | 1 | #48 <a href="https://github.com/masachi/dockerfiles">masachi/dockerfiles</a> |
 | Jupyter Notebook | 2 | ▍ | 1 | #32 <a href="https://github.com/h-a-s-k/RWKV-Notebooks">h-a-s-k/RWKV-Notebooks</a> |
 | Lua | 1 | ▎ | 8 | #9 <a href="https://github.com/laloe74/rime-settings">laloe74/rime-settings</a> |
-| TSQL | 1 | ▎ | 4 | #14 <a href="https://github.com/lininn/proxyip">lininn/proxyip</a> |
+| TSQL | 1 | ▎ | 4 | #15 <a href="https://github.com/lininn/proxyip">lininn/proxyip</a> |
 | CSS | 1 | ▎ | 1 | #43 <a href="https://github.com/M4573RLYNX/familycarepharmacy-website">M4573RLYNX/familycarepharmacy-website</a> |
 | Go | 1 | ▎ | 1 | #50 <a href="https://github.com/masachi/leetcode">masachi/leetcode</a> |
 | MDX | 1 | ▎ | 1 | #42 <a href="https://github.com/M4573RLYNX/docs">M4573RLYNX/docs</a> |
