@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Y4NN777"><b>Ragnang-Newende Yanis Axel DABO</b></a><br><sub>&#64;Y4NN777</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">65</td>
+<td align="right">69</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/bsrodrigue"><img src="https://avatars.githubusercontent.com/u/50233108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsrodrigue"><b>Badini Rachid Rodrigue</b></a><br><sub>&#64;bsrodrigue</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>96</b></td>
 <td align="right">16</td>
 <td><sub>Burkina Faso - Ouagadougou</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Kodek-10"><img src="https://avatars.githubusercontent.com/u/212634139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kodek-10"><b>Israel Wa Nzambi NKUNA</b></a><br><sub>&#64;Kodek-10</sub></td>
-<td align="right"><b>17</b></td>
+<td align="right"><b>18</b></td>
 <td align="right">11</td>
 <td><sub>Koudougou, Burkina Faso</sub></td>
 </tr>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/traoreera"><b>Eliezer Traore</b></a><br><sub>&#64;traoreera</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>

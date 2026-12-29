@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/Gecka-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gecka-Apps/roundcube-ident_switch"><b>Gecka-Apps/roundcube-ident&#95;switch</b></a><br><sub>Switch between multiple IMAP accounts within a single Roundcube session.</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/TooFuW.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TooFuW/ChromeExtension_ChessComHelper"><b>TooFuW/ChromeExtension&#95;ChessComHelper</b></a><br><sub>ChessComHelper is a Chrome extension that highlights the threatened pieces on Chess.com. Whenever a piece is in danger…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/Gecka-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gecka-Apps/roundcube-ident_switch"><b>Gecka-Apps/roundcube-ident&#95;switch</b></a><br><sub>Switch between multiple IMAP accounts within a single Roundcube session.</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><img src="https://github.com/a-thomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-thomas/android-bootstrap"><b>a-thomas/android-bootstrap</b></a><br><sub>A template/bootstrap/boilerplate application that includes tons of great open source tools and frameworks.</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">1,102</td>
+<td align="right">1,101</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | C++ | 4 | █▋ | 29 | #22 <a href="https://github.com/loxK/android_device_htc_hero">loxK/android&#95;device&#95;htc&#95;hero</a> |
 | Java | 4 | █▋ | 25 | #35 <a href="https://github.com/adriens/schemacrawler-plugin-neo4j">adriens/schemacrawler-plugin-neo4j</a> |
 | Ruby | 4 | █▋ | 24 | #29 <a href="https://github.com/alexistoulotte/bundler_bash_completion">alexistoulotte/bundler&#95;bash&#95;completion</a> |
-| PHP | 3 | █▎ | 22 | #31 <a href="https://github.com/Gecka-Apps/roundcube-ident_switch">Gecka-Apps/roundcube-ident&#95;switch</a> |
+| PHP | 3 | █▎ | 22 | #30 <a href="https://github.com/Gecka-Apps/roundcube-ident_switch">Gecka-Apps/roundcube-ident&#95;switch</a> |
 | Jupyter Notebook | 3 | █▎ | 21 | #32 <a href="https://github.com/digitalearthpacific/depal">digitalearthpacific/depal</a> |
 | TypeScript | 3 | █▎ | 13 | #62 <a href="https://github.com/Jorire/homebridge-myfoxhc2">Jorire/homebridge-myfoxhc2</a> |
 | TeX | 2 | ▉ | 1.1k | #1 <a href="https://github.com/darwiin/yaac-another-awesome-cv">darwiin/yaac-another-awesome-cv</a> |

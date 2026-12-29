@@ -834,27 +834,27 @@
 | 200 | [RedByte](https://github.com/RedByte1337) <sub>&#64;RedByte1337</sub> | **202** | 8 | <sub>Belgium</sub> |
 | 201 | [Geert Baeke](https://github.com/gbaeke) <sub>&#64;gbaeke</sub> | **200** | 183 | <sub>Belgium</sub> |
 | 202 | [Ignace Maes](https://github.com/IgnaceMaes) <sub>&#64;IgnaceMaes</sub> | **199** | 106 | <sub>Belgium</sub> |
-| 203 | [Gijs Rogé](https://github.com/gijsroge) <sub>&#64;gijsroge</sub> | **199** | 79 | <sub>Belgium</sub> |
-| 204 | [Laila Bougria](https://github.com/lailabougria) <sub>&#64;lailabougria</sub> | **199** | 13 | <sub>Antwerp, Belgium</sub> |
-| 205 | [Philippe Modard](https://github.com/Philmod) <sub>&#64;Philmod</sub> | **198** | 104 | <sub>Brussels, Belgium</sub> |
+| 203 | [Philippe Modard](https://github.com/Philmod) <sub>&#64;Philmod</sub> | **199** | 104 | <sub>Brussels, Belgium</sub> |
+| 204 | [Gijs Rogé](https://github.com/gijsroge) <sub>&#64;gijsroge</sub> | **199** | 79 | <sub>Belgium</sub> |
+| 205 | [Laila Bougria](https://github.com/lailabougria) <sub>&#64;lailabougria</sub> | **199** | 13 | <sub>Antwerp, Belgium</sub> |
 | 206 | [Hadi Ahmadi](https://github.com/H-Ahmadi) <sub>&#64;H-Ahmadi</sub> | **198** | 8 | <sub>Belgium</sub> |
 | 207 | [Joris Gillis](https://github.com/jgillis) <sub>&#64;jgillis</sub> | **197** | 160 | <sub>Leuven</sub> |
 | 208 | [Robin Marx](https://github.com/rmarx) <sub>&#64;rmarx</sub> | **197** | 48 | <sub>Belgium</sub> |
-| 209 | [Steve Vandenbossche](https://github.com/ecomdesignbe) <sub>&#64;ecomdesignbe</sub> | **197** | 24 | <sub>Brussels</sub> |
-| 210 | [Stephan Janssen](https://github.com/stephanj) <sub>&#64;stephanj</sub> | **196** | 63 | <sub>Belgium</sub> |
-| 211 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **195** | 179 | <sub>Belgium</sub> |
+| 209 | [Stephan Janssen](https://github.com/stephanj) <sub>&#64;stephanj</sub> | **196** | 63 | <sub>Belgium</sub> |
+| 210 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **195** | 179 | <sub>Belgium</sub> |
+| 211 | [Jan Vandepitte](https://github.com/yenwel) <sub>&#64;yenwel</sub> | **195** | 94 | <sub>Evergem</sub> |
 | 212 | [Wouter](https://github.com/wouterds) <sub>&#64;wouterds</sub> | **194** | 147 | <sub>Ghent, Belgium</sub> |
-| 213 | [Jan Vandepitte](https://github.com/yenwel) <sub>&#64;yenwel</sub> | **194** | 94 | <sub>Evergem</sub> |
-| 214 | [Laura Durieux](https://github.com/Lauwed) <sub>&#64;Lauwed</sub> | **194** | 52 | <sub>Brussels</sub> |
-| 215 | [Stéphan Tulkens](https://github.com/stephantul) <sub>&#64;stephantul</sub> | **193** | 43 | <sub>Antwerp, Belgium</sub> |
-| 216 | [Sacha Hennaut](https://github.com/Pomdapis) <sub>&#64;Pomdapis</sub> | **193** | 19 | <sub>Belgium</sub> |
+| 213 | [Laura Durieux](https://github.com/Lauwed) <sub>&#64;Lauwed</sub> | **194** | 52 | <sub>Brussels</sub> |
+| 214 | [Stéphan Tulkens](https://github.com/stephantul) <sub>&#64;stephantul</sub> | **193** | 43 | <sub>Antwerp, Belgium</sub> |
+| 215 | [Sacha Hennaut](https://github.com/Pomdapis) <sub>&#64;Pomdapis</sub> | **193** | 19 | <sub>Belgium</sub> |
+| 216 | [Steve Vandenbossche](https://github.com/ecomdesignbe) <sub>&#64;ecomdesignbe</sub> | **190** | 24 | <sub>Brussels</sub> |
 | 217 | [Frank Delporte](https://github.com/FDelporte) <sub>&#64;FDelporte</sub> | **189** | 91 | <sub>Belgium</sub> |
 | 218 | [Karim Omrane (kaom)](https://github.com/karygauss03) <sub>&#64;karygauss03</sub> | **189** | 22 | <sub>Belgium</sub> |
 | 219 | [BILLXZY1215](https://github.com/BILLXZY1215) <sub>&#64;BILLXZY1215</sub> | **188** | 146 | <sub>Leuven, Belgium</sub> |
-| 220 | [Cyber Threat Defense Lab.](https://github.com/cybersecurity-dev) <sub>&#64;cybersecurity-dev</sub> | **186** | 309 | <sub>Belgium</sub> |
-| 221 | [Bart Jacobs](https://github.com/btj) <sub>&#64;btj</sub> | **186** | 244 | <sub>Leuven, Belgium</sub> |
-| 222 | [Filip Schouwenaars](https://github.com/filipsch) <sub>&#64;filipsch</sub> | **186** | 12 | <sub>Belgium</sub> |
-| 223 | [Paolo De Rosa](https://github.com/paolo-de-rosa) <sub>&#64;paolo-de-rosa</sub> | **185** | 14 | <sub>Brussels</sub> |
+| 220 | [Cyber Threat Defense Lab.](https://github.com/cybersecurity-dev) <sub>&#64;cybersecurity-dev</sub> | **187** | 309 | <sub>Belgium</sub> |
+| 221 | [Paolo De Rosa](https://github.com/paolo-de-rosa) <sub>&#64;paolo-de-rosa</sub> | **187** | 14 | <sub>Brussels</sub> |
+| 222 | [Bart Jacobs](https://github.com/btj) <sub>&#64;btj</sub> | **186** | 244 | <sub>Leuven, Belgium</sub> |
+| 223 | [Filip Schouwenaars](https://github.com/filipsch) <sub>&#64;filipsch</sub> | **186** | 12 | <sub>Belgium</sub> |
 | 224 | [Dries Augustyns](https://github.com/driaug) <sub>&#64;driaug</sub> | **185** | 13 | <sub>Belgium</sub> |
 | 225 | [Renato Cavalcanti](https://github.com/octonato) <sub>&#64;octonato</sub> | **183** | 280 | <sub>Belgium</sub> |
 | 226 | [Andreas Creten](https://github.com/andreascreten) <sub>&#64;andreascreten</sub> | **183** | 55 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

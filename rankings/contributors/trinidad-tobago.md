@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/trintechdigitaldefense"><img src="https://avatars.githubusercontent.com/u/282397890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trintechdigitaldefense"><b>TrinTech</b></a><br><sub>&#64;trintechdigitaldefense · 0 followers</sub></td>
-<td align="right"><b>1,963</b></td>
-<td align="right">1,872</td>
-<td align="right">71</td>
+<td align="right"><b>1,973</b></td>
+<td align="right">1,877</td>
+<td align="right">76</td>
 <td align="right">4</td>
 <td align="right">0</td>
 </tr>
@@ -261,9 +261,9 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/andreasrosdalw"><img src="https://avatars.githubusercontent.com/u/41650711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreasrosdalw"><b>Andreas Røsdal</b></a><br><sub>&#64;andreasrosdalw · 40 followers</sub></td>
-<td align="right"><b>298</b></td>
-<td align="right">138</td>
-<td align="right">150</td>
+<td align="right"><b>301</b></td>
+<td align="right">143</td>
+<td align="right">149</td>
 <td align="right">2</td>
 <td align="right">1</td>
 </tr>
@@ -1181,11 +1181,11 @@
 | 🥇 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **2,549** | #1 |
 | 🥈 | [Osei Fortune](https://github.com/triniwiz) <sub>&#64;triniwiz</sub> | **667** | #2 |
 | 🥉 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **627** | #5 |
-| 4 | [Andreas Røsdal](https://github.com/andreasrosdalw) <sub>&#64;andreasrosdalw</sub> | **150** | #27 |
+| 4 | [Andreas Røsdal](https://github.com/andreasrosdalw) <sub>&#64;andreasrosdalw</sub> | **149** | #27 |
 | 5 | [Moses](https://github.com/MosesXD) <sub>&#64;MosesXD</sub> | **111** | #18 |
 | 6 | [Somi](https://github.com/Somi-Project) <sub>&#64;Somi-Project</sub> | **90** | #23 |
 | 7 | [Anthony A.S Baptiste](https://github.com/AnthonyASBaptiste) <sub>&#64;AnthonyASBaptiste</sub> | **85** | #21 |
-| 8 | [TrinTech](https://github.com/trintechdigitaldefense) <sub>&#64;trintechdigitaldefense</sub> | **71** | #3 |
+| 8 | [TrinTech](https://github.com/trintechdigitaldefense) <sub>&#64;trintechdigitaldefense</sub> | **76** | #3 |
 | 9 | [Michael Garcia](https://github.com/michael-garcia-95) <sub>&#64;michael-garcia-95</sub> | **40** | #55 |
 | 10 | [Sergio Mattei](https://github.com/matteing) <sub>&#64;matteing</sub> | **37** | #17 |
 

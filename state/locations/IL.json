@@ -6,9 +6,9 @@
 "terms": {"count":150,"fingerprint":"150:aabe95c2"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Israel","kind":"users","queue":[{"metric":[0,0],"created":["2020-11-28T18:34:41Z","2021-07-05T07:25:20Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2019-09-18T16:53:21Z","2020-11-28T18:34:40Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T13:30:41Z","2019-09-18T16:53:20Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:30:40Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:01:20.446Z","stats":{"splits":52,"leaves":49,"pages":422}},
+"active": {"term":"Israel","kind":"users","queue":[{"metric":[0,0],"created":["2020-11-28T18:34:41Z","2021-07-05T07:25:20Z"],"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0},{"metric":[0,0],"created":["2019-09-18T16:53:21Z","2020-11-28T18:34:40Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T13:30:41Z","2019-09-18T16:53:20Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:30:40Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:01:20.446Z","stats":{"splits":52,"leaves":49,"pages":428}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":474,"pages":422,"accounts":19465},
+"stats": {"requests":480,"pages":428,"accounts":19765},
 "updatedAt": "2026-11-23T03:01:20.446Z"
 }

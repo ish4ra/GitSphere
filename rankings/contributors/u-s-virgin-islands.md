@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/JahNorr"><img src="https://avatars.githubusercontent.com/u/11946341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JahNorr"><b>John Orr</b></a><br><sub>&#64;JahNorr · 4 followers</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">101</td>
+<td align="right"><b>103</b></td>
+<td align="right">100</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/axl-vg"><img src="https://avatars.githubusercontent.com/u/116607335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axl-vg"><b>Axl</b></a><br><sub>&#64;axl-vg · 2 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">26</td>
+<td align="right"><b>37</b></td>
+<td align="right">32</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">3</td>

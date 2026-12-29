@@ -326,14 +326,14 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/kevien"><img src="https://avatars.githubusercontent.com/u/3909737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevien"><b>K3vin</b></a><br><sub>&#64;kevien</sub></td>
-<td align="right"><b>199</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">225</td>
 <td><sub>iceland</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/xooshi"><img src="https://avatars.githubusercontent.com/u/254213510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xooshi"><b>Xyl ‹𝟹</b></a><br><sub>&#64;xooshi</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">1</td>
 <td><sub>⤷ Always at 𝙃𝙮𝙫 area! Occasionally at 𝙝𝙖𝙧…</sub></td>
 </tr>
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,301 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 62 of 107 in round 1.
+- Organizations are excluded. 2,298 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 65 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

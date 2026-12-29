@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Dan16ssd"><img src="https://avatars.githubusercontent.com/u/91204027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dan16ssd"><b>Sinthanavanh Sinsamphanh</b></a><br><sub>&#64;Dan16ssd · 34 followers</sub></td>
+<td><a href="https://github.com/Dan16ssd"><img src="https://avatars.githubusercontent.com/u/91204027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dan16ssd"><b>Sinthanavanh Sinsamphanh</b></a><br><sub>&#64;Dan16ssd · 33 followers</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">405</td>
 <td align="right">4</td>
@@ -206,19 +206,19 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/hiramoto"><img src="https://avatars.githubusercontent.com/u/4223173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiramoto"><b>永田彰 (Akira NAGATA)</b></a><br><sub>&#64;hiramoto · 9 followers</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">106</td>
-<td align="right">61</td>
+<td><a href="https://github.com/noyphouthid"><img src="https://avatars.githubusercontent.com/u/52101338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noyphouthid"><b>JarnNoy</b></a><br><sub>&#64;noyphouthid · 2 followers</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">146</td>
+<td align="right">32</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/noyphouthid"><img src="https://avatars.githubusercontent.com/u/52101338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noyphouthid"><b>JarnNoy</b></a><br><sub>&#64;noyphouthid · 2 followers</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">136</td>
-<td align="right">29</td>
+<td><a href="https://github.com/hiramoto"><img src="https://avatars.githubusercontent.com/u/4223173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiramoto"><b>永田彰 (Akira NAGATA)</b></a><br><sub>&#64;hiramoto · 9 followers</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">106</td>
+<td align="right">61</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1135,11 +1135,11 @@
 | 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **742** | #1 |
 | 🥈 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **241** | #3 |
 | 🥉 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **77** | #10 |
-| 4 | [永田彰 (Akira NAGATA)](https://github.com/hiramoto) <sub>&#64;hiramoto</sub> | **61** | #21 |
+| 4 | [永田彰 (Akira NAGATA)](https://github.com/hiramoto) <sub>&#64;hiramoto</sub> | **61** | #22 |
 | 5 | [Kar&#39;s Tech zone](https://github.com/Kanika-Lmnt) <sub>&#64;Kanika-Lmnt</sub> | **50** | #8 |
 | 6 | [Vongsi](https://github.com/Vongsi) <sub>&#64;Vongsi</sub> | **46** | #26 |
-| 7 | [Bobby Sills](https://github.com/bobby-sills) <sub>&#64;bobby-sills</sub> | **30** | #5 |
-| 8 | [JarnNoy](https://github.com/noyphouthid) <sub>&#64;noyphouthid</sub> | **29** | #22 |
+| 7 | [JarnNoy](https://github.com/noyphouthid) <sub>&#64;noyphouthid</sub> | **32** | #21 |
+| 8 | [Bobby Sills](https://github.com/bobby-sills) <sub>&#64;bobby-sills</sub> | **30** | #5 |
 | 9 | [sophaLAO](https://github.com/sophamixay2018-eng) <sub>&#64;sophamixay2018-eng</sub> | **25** | #64 |
 | 10 | [Alex Saelao](https://github.com/iamlex01) <sub>&#64;iamlex01</sub> | **24** | #11 |
 

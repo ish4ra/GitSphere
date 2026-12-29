@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/twlite"><img src="https://avatars.githubusercontent.com/u/46562212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twlite"><b>Twilight</b></a><br><sub>&#64;twlite</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>368</b></td>
 <td align="right">494</td>
 <td><sub>Bhaktapur, Nepal</sub></td>
 </tr>
@@ -521,57 +521,57 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/sugam-pokhrel"><img src="https://avatars.githubusercontent.com/u/114973396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sugam-pokhrel"><b>Sugam Pokhrel</b></a><br><sub>&#64;sugam-pokhrel</sub></td>
+<td><a href="https://github.com/meravi"><img src="https://avatars.githubusercontent.com/u/35109316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meravi"><b>Developer Ravi</b></a><br><sub>&#64;meravi</sub></td>
 <td align="right"><b>203</b></td>
-<td align="right">69</td>
+<td align="right">43</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/meravi"><img src="https://avatars.githubusercontent.com/u/35109316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meravi"><b>Developer Ravi</b></a><br><sub>&#64;meravi</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">42</td>
-<td><sub>Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/n1rjal"><img src="https://avatars.githubusercontent.com/u/60036262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1rjal"><b>Nirjal Paudel</b></a><br><sub>&#64;n1rjal</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">95</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/RashikaKarki"><img src="https://avatars.githubusercontent.com/u/41114269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RashikaKarki"><b>Rashika Karki</b></a><br><sub>&#64;RashikaKarki</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">49</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/vijaydwivedi75"><img src="https://avatars.githubusercontent.com/u/17483519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vijaydwivedi75"><b>Vijay Prakash Dwivedi</b></a><br><sub>&#64;vijaydwivedi75</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">27</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
+<td align="right">76</td>
+<td><a href="https://github.com/sugam-pokhrel"><img src="https://avatars.githubusercontent.com/u/114973396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sugam-pokhrel"><b>Sugam Pokhrel</b></a><br><sub>&#64;sugam-pokhrel</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">69</td>
+<td><sub>Nepal</sub></td>
+</tr>
+<tr>
 <td align="right">77</td>
+<td><a href="https://github.com/bhimrazy"><img src="https://avatars.githubusercontent.com/u/46085301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bhimrazy"><b>Bhimraj Yadav</b></a><br><sub>&#64;bhimrazy</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">190</td>
+<td><sub>Kathmandu,NP</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/cimplesid"><img src="https://avatars.githubusercontent.com/u/29953052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cimplesid"><b>Siddhartha joshi</b></a><br><sub>&#64;cimplesid</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">82</td>
 <td><sub>Kathmandu,Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><a href="https://github.com/bhimrazy"><img src="https://avatars.githubusercontent.com/u/46085301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bhimrazy"><b>Bhimraj Yadav</b></a><br><sub>&#64;bhimrazy</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">190</td>
-<td><sub>Kathmandu,NP</sub></td>
-</tr>
-<tr>
 <td align="right">79</td>
 <td><a href="https://github.com/regmicmahesh"><img src="https://avatars.githubusercontent.com/u/64764773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/regmicmahesh"><b>Mahesh C. Regmi</b></a><br><sub>&#64;regmicmahesh</sub></td>
-<td align="right"><b>193</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">154</td>
 <td><sub>Thankot, Kathmandu</sub></td>
 </tr>
@@ -585,8 +585,8 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/Santoshkurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Santoshkurmi"><b>Santosh kurmi</b></a><br><sub>&#64;Santoshkurmi</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">68</td>
+<td align="right"><b>186</b></td>
+<td align="right">69</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
@@ -737,9 +737,9 @@
 | 103 | [Rehan Alam](https://github.com/mohmadalamansari) <sub>&#64;mohmadalamansari</sub> | **155** | 26 | <sub>NePal</sub> |
 | 104 | [Ankur Gajurel](https://github.com/ankurgajurel) <sub>&#64;ankurgajurel</sub> | **154** | 36 | <sub>Kathmandu, Nepal</sub> |
 | 105 | [Bibek Panthi](https://github.com/bpanthi977) <sub>&#64;bpanthi977</sub> | **152** | 76 | <sub>Nepal</sub> |
-| 106 | [Prashant Subedi](https://github.com/prashantsubedii) <sub>&#64;prashantsubedii</sub> | **152** | 13 | <sub>Chitwan, Nepal</sub> |
-| 107 | [Kakarot](https://github.com/kinahubofficial) <sub>&#64;kinahubofficial</sub> | **152** | 2 | <sub>Kathmandu,Nepal</sub> |
-| 108 | [Binit Acharya](https://github.com/BinitAcharya7) <sub>&#64;BinitAcharya7</sub> | **151** | 22 | <sub>Kathmandu, Nepal</sub> |
+| 106 | [Binit Acharya](https://github.com/BinitAcharya7) <sub>&#64;BinitAcharya7</sub> | **152** | 22 | <sub>Kathmandu, Nepal</sub> |
+| 107 | [Prashant Subedi](https://github.com/prashantsubedii) <sub>&#64;prashantsubedii</sub> | **152** | 13 | <sub>Chitwan, Nepal</sub> |
+| 108 | [Kakarot](https://github.com/kinahubofficial) <sub>&#64;kinahubofficial</sub> | **152** | 2 | <sub>Kathmandu,Nepal</sub> |
 | 109 | [Kshitij](https://github.com/kshitijrajsharma) <sub>&#64;kshitijrajsharma</sub> | **148** | 157 | <sub>Pokhara,Nepal</sub> |
 | 110 | [Nirmal Dahal - #Nittam](https://github.com/TheNittam) <sub>&#64;TheNittam</sub> | **147** | 7 | <sub>Kathmandu, Nepal</sub> |
 | 111 | [Adarsha Acharya](https://github.com/adarshaacharya) <sub>&#64;adarshaacharya</sub> | **145** | 70 | <sub>Kathmandu, Nepal</sub> |
@@ -1676,7 +1676,7 @@
 | Itahari | 8 | ▏ | #19 <a href="https://github.com/maheshbasnet089">&#64;maheshbasnet089</a> |
 | Biratnagar | 7 | ▏ | #127 <a href="https://github.com/mi5t4n">&#64;mi5t4n</a> |
 | Bharatpur | 6 | ▏ | #96 <a href="https://github.com/chdepz-dev">&#64;chdepz-dev</a> |
-| Chitwan | 5 | ▏ | #106 <a href="https://github.com/prashantsubedii">&#64;prashantsubedii</a> |
+| Chitwan | 5 | ▏ | #107 <a href="https://github.com/prashantsubedii">&#64;prashantsubedii</a> |
 | Dharan | 5 | ▏ | #271 <a href="https://github.com/achyutkneupane">&#64;achyutkneupane</a> |
 | Banepa | 4 | ▏ | #361 <a href="https://github.com/divyaswormakai">&#64;divyaswormakai</a> |
 | Birgunj | 3 | ▏ | #17 <a href="https://github.com/ritesh-chauhan0x1">&#64;ritesh-chauhan0x1</a> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

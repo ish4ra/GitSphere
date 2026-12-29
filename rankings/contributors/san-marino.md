@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>60</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>60</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/andreafabbri97"><img src="https://avatars.githubusercontent.com/u/209250101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreafabbri97"><b>Andrea Fabbri</b></a><br><sub>&#64;andreafabbri97 · 1 followers</sub></td>
-<td align="right"><b>1,155</b></td>
-<td align="right">1,148</td>
+<td align="right"><b>1,036</b></td>
+<td align="right">1,029</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -54,7 +54,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/simooooone"><img src="https://avatars.githubusercontent.com/u/926141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simooooone"><b>Simos</b></a><br><sub>&#64;simooooone · 6 followers</sub></td>
-<td align="right"><b>695</b></td>
+<td align="right"><b>694</b></td>
 <td align="right">694</td>
 <td align="right">0</td>
 <td align="right">0</td>

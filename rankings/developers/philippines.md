@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/smoochiee"><img src="https://avatars.githubusercontent.com/u/30816448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smoochiee"><b>IAm Smoochiee</b></a><br><sub>&#64;smoochiee</sub></td>
-<td align="right"><b>442</b></td>
+<td align="right"><b>443</b></td>
 <td align="right">10</td>
 <td><sub>philippines</sub></td>
 </tr>
@@ -761,19 +761,19 @@
 | 127 | [Dhellskiee](https://github.com/Dhellss) <sub>&#64;Dhellss</sub> | **208** | 30 | <sub>Philippines</sub> |
 | 128 | [Maria Delacruz](https://github.com/ifeanyokonkwo) <sub>&#64;ifeanyokonkwo</sub> | **207** | 30 | <sub>Manila, Philippines</sub> |
 | 129 | [Genesis Clark](https://github.com/genesist45) <sub>&#64;genesist45</sub> | **207** | 10 | <sub>Tagoloan, Misamis Oriental</sub> |
-| 130 | [Cent](https://github.com/hikusama) <sub>&#64;hikusama</sub> | **206** | 45 | <sub>Zamboanga City, Philippines</sub> |
-| 131 | [Jam C.](https://github.com/maiqxx) <sub>&#64;maiqxx</sub> | **205** | 10 | <sub>Philippines</sub> |
-| 132 | [John Dave Decano](https://github.com/johndavedecano) <sub>&#64;johndavedecano</sub> | **204** | 165 | <sub>Pasig, Philippines</sub> |
-| 133 | [JunDev](https://github.com/Junmarkchi97) <sub>&#64;Junmarkchi97</sub> | **204** | 38 | <sub>Philippines</sub> |
-| 134 | [Albert Diones](https://github.com/albertdiones) <sub>&#64;albertdiones</sub> | **203** | 53 | <sub>Philippines</sub> |
-| 135 | [Norhani Ayaon](https://github.com/Ayaon-Norhani) <sub>&#64;Ayaon-Norhani</sub> | **200** | 17 | <sub>Metro Manila, Philippines</sub> |
-| 136 | [Dave Patrick](https://github.com/SeaDve) <sub>&#64;SeaDve</sub> | **199** | 38 | <sub>Central Luzon, Philippines</sub> |
+| 130 | [John Dave Decano](https://github.com/johndavedecano) <sub>&#64;johndavedecano</sub> | **204** | 165 | <sub>Pasig, Philippines</sub> |
+| 131 | [JunDev](https://github.com/Junmarkchi97) <sub>&#64;Junmarkchi97</sub> | **204** | 38 | <sub>Philippines</sub> |
+| 132 | [Albert Diones](https://github.com/albertdiones) <sub>&#64;albertdiones</sub> | **203** | 53 | <sub>Philippines</sub> |
+| 133 | [Norhani Ayaon](https://github.com/Ayaon-Norhani) <sub>&#64;Ayaon-Norhani</sub> | **200** | 17 | <sub>Metro Manila, Philippines</sub> |
+| 134 | [Jam C.](https://github.com/maiqxx) <sub>&#64;maiqxx</sub> | **200** | 10 | <sub>Philippines</sub> |
+| 135 | [Cent](https://github.com/hikusama) <sub>&#64;hikusama</sub> | **199** | 45 | <sub>Zamboanga City, Philippines</sub> |
+| 136 | [Dave Patrick](https://github.com/SeaDve) <sub>&#64;SeaDve</sub> | **198** | 38 | <sub>Central Luzon, Philippines</sub> |
 | 137 | [Nathanne Isip](https://github.com/nthnn) <sub>&#64;nthnn</sub> | **197** | 98 | <sub>Philippines</sub> |
 | 138 | [darryl fernandez](https://github.com/darryldecode) <sub>&#64;darryldecode</sub> | **197** | 31 | <sub>Davao City, Philippines</sub> |
 | 139 | [Kier Borromeo](https://github.com/srph) <sub>&#64;srph</sub> | **196** | 241 | <sub>Cavite, Philippines</sub> |
 | 140 | [JemPH](https://github.com/JemPH) <sub>&#64;JemPH</sub> | **193** | 31 | <sub>Philippines</sub> |
 | 141 | [Clarke Plumo](https://github.com/clrke) <sub>&#64;clrke</sub> | **192** | 163 | <sub>Philippines</sub> |
-| 142 | [Jerome Villaruel](https://github.com/VeoScript) <sub>&#64;VeoScript</sub> | **192** | 91 | <sub>Leyte, Philippines</sub> |
+| 142 | [Jerome Villaruel](https://github.com/VeoScript) <sub>&#64;VeoScript</sub> | **191** | 91 | <sub>Leyte, Philippines</sub> |
 | 143 | [Francis Jesmar Montalbo](https://github.com/francismontalbo) <sub>&#64;francismontalbo</sub> | **188** | 106 | <sub>Philippines</sub> |
 | 144 | [Renzo Cabarios](https://github.com/renzocabarios) <sub>&#64;renzocabarios</sub> | **187** | 254 | <sub>Philippines, Taguig City</sub> |
 | 145 | [Paula Isabel Signo](https://github.com/paulaxisabel) <sub>&#64;paulaxisabel</sub> | **186** | 78 | <sub>Philippines</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

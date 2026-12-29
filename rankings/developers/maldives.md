@@ -164,23 +164,23 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/oreofreakshake"><img src="https://avatars.githubusercontent.com/u/53213763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oreofreakshake"><b>oreo</b></a><br><sub>&#64;oreofreakshake</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">11</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/Dharisd"><img src="https://avatars.githubusercontent.com/u/12870495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dharisd"><b>Dharisd</b></a><br><sub>&#64;Dharisd</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">60</td>
 <td><sub>maldives</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/ayarse"><img src="https://avatars.githubusercontent.com/u/1739113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayarse"><b>ayaz</b></a><br><sub>&#64;ayarse</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">50</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/oreofreakshake"><img src="https://avatars.githubusercontent.com/u/53213763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oreofreakshake"><b>oreo</b></a><br><sub>&#64;oreofreakshake</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">11</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

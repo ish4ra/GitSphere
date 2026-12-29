@@ -101,17 +101,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Bryan-M-Almeida"><img src="https://avatars.githubusercontent.com/u/187692907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bryan-M-Almeida"><b>Bryan</b></a><br><sub>&#64;Bryan-M-Almeida</sub></td>
-<td align="right"><b>207</b></td>
-<td align="right">21</td>
-<td><sub>Bolívia</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/Pericena"><img src="https://avatars.githubusercontent.com/u/24308878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pericena"><b>Luishiño</b></a><br><sub>&#64;Pericena</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">92</td>
 <td><sub>Bolivia, Santa Cruz</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/Bryan-M-Almeida"><img src="https://avatars.githubusercontent.com/u/187692907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bryan-M-Almeida"><b>Bryan</b></a><br><sub>&#64;Bryan-M-Almeida</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">21</td>
+<td><sub>Bolívia</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>

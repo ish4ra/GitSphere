@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;936k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;936k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FI.json">JSON</a>
 
 </div>
 
@@ -1453,9 +1453,9 @@
 | 601 | [Erik Finskas](https://github.com/OH2LAK) <sub>&#64;OH2LAK</sub> | **179** | 145 | 0 | 0 | 1 |
 | 602 | [Johny Alam](https://github.com/johnyalam) <sub>&#64;johnyalam</sub> | **179** | 141 | 18 | 0 | 0 |
 | 603 | [Denis Chaplygin](https://github.com/akashihi) <sub>&#64;akashihi</sub> | **178** | 156 | 18 | 0 | 0 |
-| 604 | [Masoud Shokrnezhad](https://github.com/mshokrnezhad) <sub>&#64;mshokrnezhad</sub> | **177** | 149 | 5 | 0 | 0 |
-| 605 | [Md Aidul Islam](https://github.com/aidul23) <sub>&#64;aidul23</sub> | **176** | 148 | 7 | 0 | 0 |
-| 606 | [Tatu Wikman](https://github.com/tswfi) <sub>&#64;tswfi</sub> | **175** | 99 | 45 | 18 | 2 |
+| 604 | [Md Aidul Islam](https://github.com/aidul23) <sub>&#64;aidul23</sub> | **176** | 148 | 7 | 0 | 0 |
+| 605 | [Tatu Wikman](https://github.com/tswfi) <sub>&#64;tswfi</sub> | **175** | 99 | 45 | 18 | 2 |
+| 606 | [Masoud Shokrnezhad](https://github.com/mshokrnezhad) <sub>&#64;mshokrnezhad</sub> | **174** | 149 | 5 | 0 | 0 |
 | 607 | [Duy Nguyen](https://github.com/duy0611) <sub>&#64;duy0611</sub> | **174** | 90 | 56 | 4 | 0 |
 | 608 | [Ossi Tiltti](https://github.com/tiltti) <sub>&#64;tiltti</sub> | **173** | 168 | 0 | 0 | 0 |
 | 609 | [Matti Ahinko](https://github.com/stormaaja) <sub>&#64;stormaaja</sub> | **173** | 165 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,388 of 2,470 discovered developers (1,082 awaiting measurement).
+- **Measured:** 1,389 of 2,483 discovered developers (1,094 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

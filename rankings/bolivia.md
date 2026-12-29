@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BO.json">JSON</a>
 
 </div>
 
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/Elele-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elele-Group/free-for-students"><b>Elele-Group/free-for-students</b></a><br><sub>This is a full updated list of tools and software that are free for students!</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">3</td>
-<td>—</td>
+<td><img src="https://github.com/IA-Programming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IA-Programming/Youtube-MCP"><b>IA-Programming/Youtube-MCP</b></a><br><sub>YouTube MCP Server is an AI-powered solution designed to revolutionize your YouTube experience. It empowers users to se…</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">22</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/IA-Programming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IA-Programming/Youtube-MCP"><b>IA-Programming/Youtube-MCP</b></a><br><sub>YouTube MCP Server is an AI-powered solution designed to revolutionize your YouTube experience. It empowers users to se…</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">22</td>
-<td>Python</td>
+<td><img src="https://github.com/Elele-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elele-Group/free-for-students"><b>Elele-Group/free-for-students</b></a><br><sub>This is a full updated list of tools and software that are free for students!</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">3</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 24 | ████████ | 7.0k | #2 <a href="https://github.com/vitiko98/qobuz-dl">vitiko98/qobuz-dl</a> |
-| No language detected | 9 | ███ | 849 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
+| No language detected | 9 | ███ | 850 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
 | Rust | 8 | ██▋ | 463 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
 | TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
 | Lua | 6 | ██ | 341 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |

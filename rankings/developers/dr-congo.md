@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Kgermando"><img src="https://avatars.githubusercontent.com/u/36142147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kgermando"><b>Kgermain</b></a><br><sub>&#64;Kgermando</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">99</td>
 <td><sub>Kinshasa</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/valamandar"><img src="https://avatars.githubusercontent.com/u/69046008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valamandar"><b>Vala Mandar</b></a><br><sub>&#64;valamandar</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">36</td>
 <td><sub>RD Congo, Kinshasa</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,745 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,743 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -24,14 +24,14 @@ Every ranked repository grouped by its primary language.
 | 3 | **TypeScript** | 2,369 | █████▋ | 9.0M | 243 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
 | 4 | **HTML** | 1,171 | ██▊ | 1.1M | 236 | <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
 | 5 | **PHP** | 1,099 | ██▋ | 1.1M | 210 | <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
-| 6 | **Java** | 1,000 | ██▍ | 2.1M | 221 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
+| 6 | **Java** | 1,001 | ██▍ | 2.1M | 221 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
 | 7 | **Rust** | 831 | ██ | 3.2M | 188 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
 | 8 | **Go** | 822 | ██ | 3.6M | 187 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
 | 9 | **C#** | 805 | █▉ | 1.3M | 198 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
 | 10 | **C++** | 770 | █▉ | 2.1M | 206 | <a href="https://github.com/electron/electron">electron/electron</a> |
 | 11 | **Shell** | 616 | █▌ | 1.9M | 209 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
 | 12 | **C** | 605 | █▌ | 1.7M | 199 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
-| 13 | **Dart** | 599 | █▍ | 398k | 135 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
+| 13 | **Dart** | 598 | █▍ | 398k | 135 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
 | 14 | **CSS** | 465 | █▏ | 491k | 181 | <a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a> |
 | 15 | **Kotlin** | 433 | █ | 863k | 146 | <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
 | 16 | **Jupyter Notebook** | 407 | █ | 1.4M | 153 | <a href="https://github.com/jackfrued/Python-100-Days">jackfrued/Python-100-Days</a> |
@@ -145,7 +145,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Java</b> — 1,000 repositories · ★ 2.1M</summary>
+<summary><b>Java</b> — 1,001 repositories · ★ 2.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -271,7 +271,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Dart</b> — 599 repositories · ★ 398k</summary>
+<summary><b>Dart</b> — 598 repositories · ★ 398k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |

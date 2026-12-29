@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Jones-6199"><img src="https://avatars.githubusercontent.com/u/225714054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jones-6199"><b>𝐘𝐨𝐮𝐧𝐞𝐬 𝐁𝐄𝐍𝐙𝐈𝐀𝐍𝐄</b></a><br><sub>&#64;Jones-6199</sub></td>
-<td align="right"><b>5,481</b></td>
+<td align="right"><b>5,480</b></td>
 <td align="right">132</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/gidano"><img src="https://avatars.githubusercontent.com/u/4068977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gidano"><b>gidano</b></a><br><sub>&#64;gidano</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">13</td>
 <td><sub>Hungary</sub></td>
 </tr>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,453 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,449 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

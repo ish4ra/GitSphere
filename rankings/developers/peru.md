@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/LuiggiVela"><img src="https://avatars.githubusercontent.com/u/131617006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuiggiVela"><b>Luiggi Vela</b></a><br><sub>&#64;LuiggiVela</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">31</td>
-<td><sub>Lima Perú</sub></td>
+<td><a href="https://github.com/erodriguez-studio"><img src="https://avatars.githubusercontent.com/u/5528783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erodriguez-studio"><b>Eduardo</b></a><br><sub>&#64;erodriguez-studio</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">4</td>
+<td><sub>Perú</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/erodriguez-studio"><img src="https://avatars.githubusercontent.com/u/5528783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erodriguez-studio"><b>Eduardo</b></a><br><sub>&#64;erodriguez-studio</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">5</td>
-<td><sub>Perú</sub></td>
+<td><a href="https://github.com/LuiggiVela"><img src="https://avatars.githubusercontent.com/u/131617006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuiggiVela"><b>Luiggi Vela</b></a><br><sub>&#64;LuiggiVela</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">31</td>
+<td><sub>Lima Perú</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/CristianOlivera1"><img src="https://avatars.githubusercontent.com/u/171596250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CristianOlivera1"><b>Cristian Olivera Chávez</b></a><br><sub>&#64;CristianOlivera1</sub></td>
-<td align="right"><b>186</b></td>
+<td align="right"><b>187</b></td>
 <td align="right">39</td>
 <td><sub>Peru</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,281 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,280 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 9 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

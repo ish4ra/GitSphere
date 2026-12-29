@@ -144,8 +144,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/anondotli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anondotli/awesome-privacy-tools"><b>anondotli/awesome-privacy-tools</b></a><br><sub>Awesome privacy tools: encrypted messaging, anonymous email, VPNs, Tor, password managers, secure file sharing, browser…</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">103</td>
+<td align="right"><b>84</b></td>
+<td align="right">108</td>
 <td>—</td>
 </tr>
 <tr>
@@ -740,7 +740,7 @@
 | TypeScript | 5 | █▉ | 523 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
 | Shell | 5 | █▉ | 369 | #6 <a href="https://github.com/TOLDOTECHNIK/buildroot-webkit">TOLDOTECHNIK/buildroot-webkit</a> |
 | C++ | 5 | █▉ | 272 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
-| No language detected | 4 | █▌ | 124 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |
+| No language detected | 4 | █▌ | 125 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |
 | Swift | 3 | █▏ | 570 | #3 <a href="https://github.com/ParetoSecurity/pareto-mac">ParetoSecurity/pareto-mac</a> |
 | Elixir | 3 | █▏ | 260 | #9 <a href="https://github.com/aeternity/elixir-node">aeternity/elixir-node</a> |
 | Nix | 3 | █▏ | 85 | #33 <a href="https://github.com/msanft/ida-pro-overlay">msanft/ida-pro-overlay</a> |

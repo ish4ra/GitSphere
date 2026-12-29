@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/Floppinqq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Floppinqq/floppaHack-src-git"><b>Floppinqq/floppaHack-src-git</b></a><br><sub>floppaHack-b1.1</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">8</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><img src="https://github.com/Chad-AI-Network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chad-AI-Network/Chadian-Data"><b>Chad-AI-Network/Chadian-Data</b></a><br><sub>This repository contains almost all the data for Chad&#39;s various sectors. From agriculture to health, education to energ…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/Floppinqq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Floppinqq/floppaHack-src-git"><b>Floppinqq/floppaHack-src-git</b></a><br><sub>floppaHack-b1.1</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">5</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -737,7 +737,7 @@
 | No language detected | 13 | ████▍ | 121 | #4 <a href="https://github.com/0xIntuition/intuition-whitepaper">0xIntuition/intuition-whitepaper</a> |
 | JavaScript | 9 | ███ | 119 | #7 <a href="https://github.com/fundingrate/tradingview-webhooks">fundingrate/tradingview-webhooks</a> |
 | Python | 6 | ██ | 130 | #3 <a href="https://github.com/black-roland/homeassistant-microsoft-todo">black-roland/homeassistant-microsoft-to…</a> |
-| Java | 5 | █▋ | 18 | #43 <a href="https://github.com/Floppinqq/floppaHack-src-git">Floppinqq/floppaHack-src-git</a> |
+| Java | 5 | █▋ | 18 | #44 <a href="https://github.com/Floppinqq/floppaHack-src-git">Floppinqq/floppaHack-src-git</a> |
 | Solidity | 4 | █▍ | 38 | #16 <a href="https://github.com/0xIntuition/intuition-beta-contracts">0xIntuition/intuition-beta-contracts</a> |
 | HTML | 4 | █▍ | 13 | #49 <a href="https://github.com/ProdigyMathGameHacking/old-prodigypnp-website">ProdigyMathGameHacking/old-prodigypnp-w…</a> |
 | Dart | 3 | █ | 17 | #28 <a href="https://github.com/malachieborohoul/mbschool">malachieborohoul/mbschool</a> |

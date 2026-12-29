@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/PerezChris99"><img src="https://avatars.githubusercontent.com/u/48088622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerezChris99"><b>Perez Chris</b></a><br><sub>&#64;PerezChris99</sub></td>
 <td align="right"><b>203</b></td>
-<td align="right">10</td>
+<td align="right">12</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/zielinskikrzysz"><img src="https://avatars.githubusercontent.com/u/301914916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zielinskikrzysz"><b>Mugisha</b></a><br><sub>&#64;zielinskikrzysz</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">1</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,955 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,953 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 42 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

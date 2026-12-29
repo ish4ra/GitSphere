@@ -605,52 +605,52 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">18</td>
-<td><sub>Johannesburg</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/kloon"><img src="https://avatars.githubusercontent.com/u/271630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kloon"><b>Gerhard Potgieter</b></a><br><sub>&#64;kloon</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">23</td>
 <td><sub>Cape Town, South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><a href="https://github.com/bley-gold"><img src="https://avatars.githubusercontent.com/u/136028346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bley-gold"><b>Blessings Mwale</b></a><br><sub>&#64;bley-gold</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">12</td>
-<td><sub>Pretoria, South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
+<td align="right">85</td>
 <td><a href="https://github.com/EntelectChallenge"><img src="https://avatars.githubusercontent.com/u/7250875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EntelectChallenge"><b>Entelect Challenge</b></a><br><sub>&#64;EntelectChallenge</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">22</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">86</td>
+<td><a href="https://github.com/bley-gold"><img src="https://avatars.githubusercontent.com/u/136028346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bley-gold"><b>Blessings Mwale</b></a><br><sub>&#64;bley-gold</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">12</td>
+<td><sub>Pretoria, South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/Philani56"><img src="https://avatars.githubusercontent.com/u/101722952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Philani56"><b>Nhlakanipho Philani Khumalo</b></a><br><sub>&#64;Philani56</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">91</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/nogesiyasanga"><img src="https://avatars.githubusercontent.com/u/136093300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nogesiyasanga"><b>Siyasanga Noge</b></a><br><sub>&#64;nogesiyasanga</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">7</td>
-<td><sub>Cape Town</sub></td>
+<td><sub>Johannesburg</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/khanyicode"><img src="https://avatars.githubusercontent.com/u/141396685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khanyicode"><b>khanyisile</b></a><br><sub>&#64;khanyicode</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">22</td>
 <td><sub>south africa</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">18</td>
+<td><sub>Johannesburg</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/Darrenvandervelde"><img src="https://avatars.githubusercontent.com/u/241697224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darrenvandervelde"><b>Darren van der Velde</b></a><br><sub>&#64;Darrenvandervelde</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">50</td>
-<td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/iiwiiInsider"><img src="https://avatars.githubusercontent.com/u/163913868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiwiiInsider"><b>Kyle Darrell Blackburn</b></a><br><sub>&#64;iiwiiInsider</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">25</td>
 <td><sub>Cape Town</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/Darrenvandervelde"><img src="https://avatars.githubusercontent.com/u/241697224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darrenvandervelde"><b>Darren van der Velde</b></a><br><sub>&#64;Darrenvandervelde</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">50</td>
+<td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Mathew Jones](https://github.com/mathew-jones-za) <sub>&#64;mathew-jones-za</sub> | **187** | 6 | <sub>South Africa</sub> |
+| 101 | [Mathew Jones](https://github.com/mathew-jones-za) <sub>&#64;mathew-jones-za</sub> | **188** | 6 | <sub>South Africa</sub> |
 | 102 | [Mark Whitfeld](https://github.com/markwhitfeld) <sub>&#64;markwhitfeld</sub> | **185** | 37 | <sub>Durban, South Africa</sub> |
 | 103 | [Hardy Lutula](https://github.com/dylut2000) <sub>&#64;dylut2000</sub> | **182** | 78 | <sub>johannesburg</sub> |
 | 104 | [Sakhile L. Ndlazi](https://github.com/sakhileln) <sub>&#64;sakhileln</sub> | **180** | 51 | <sub>South Africa</sub> |
@@ -744,8 +744,8 @@
 | 110 | [Adrian Hope-Bailie](https://github.com/adrianhopebailie) <sub>&#64;adrianhopebailie</sub> | **173** | 120 | <sub>South Africa</sub> |
 | 111 | [Govert van Drimmelen](https://github.com/govert) <sub>&#64;govert</sub> | **173** | 118 | <sub>Johannesburg, South Africa</sub> |
 | 112 | [Jade Abbott](https://github.com/jaderabbit) <sub>&#64;jaderabbit</sub> | **172** | 47 | <sub>Gauteng, South Africa</sub> |
-| 113 | [Ubikron](https://github.com/ubikron) <sub>&#64;ubikron</sub> | **168** | 12 | <sub>South Africa</sub> |
-| 114 | [NjabuloT.dev](https://github.com/PyBack-end) <sub>&#64;PyBack-end</sub> | **167** | 26 | <sub>South Africa</sub> |
+| 113 | [NjabuloT.dev](https://github.com/PyBack-end) <sub>&#64;PyBack-end</sub> | **167** | 26 | <sub>South Africa</sub> |
+| 114 | [Ubikron](https://github.com/ubikron) <sub>&#64;ubikron</sub> | **167** | 12 | <sub>South Africa</sub> |
 | 115 | [Kundai Muchemwa](https://github.com/datlearner) <sub>&#64;datlearner</sub> | **166** | 55 | <sub>South Africa, Capetown</sub> |
 | 116 | [Razor12911](https://github.com/Razor12911) <sub>&#64;Razor12911</sub> | **165** | 5 | <sub>South Africa</sub> |
 | 117 | [Nametsego&#39;](https://github.com/nametsego) <sub>&#64;nametsego</sub> | **163** | 100 | <sub>South Africa</sub> |
@@ -1666,8 +1666,8 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Cape Town | 233 | ████████ | #7 <a href="https://github.com/schalkventer">&#64;schalkventer</a> |
-| Johannesburg | 148 | █████▏ | #3 <a href="https://github.com/KabeloM13">&#64;KabeloM13</a> |
+| Cape Town | 232 | ████████ | #7 <a href="https://github.com/schalkventer">&#64;schalkventer</a> |
+| Johannesburg | 149 | █████▏ | #3 <a href="https://github.com/KabeloM13">&#64;KabeloM13</a> |
 | Pretoria | 40 | █▍ | #8 <a href="https://github.com/mikechiloane">&#64;mikechiloane</a> |
 | Durban | 29 | █ | #102 <a href="https://github.com/markwhitfeld">&#64;markwhitfeld</a> |
 | Gauteng | 13 | ▌ | #81 <a href="https://github.com/Dumisani21">&#64;Dumisani21</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,454 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

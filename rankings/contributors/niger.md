@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/kidasniger"><img src="https://avatars.githubusercontent.com/u/321551555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidasniger"><b>Aboubacar Sidik Moussa Garba</b></a><br><sub>&#64;kidasniger · 35 followers</sub></td>
-<td align="right"><b>2,060</b></td>
-<td align="right">1,954</td>
+<td align="right"><b>2,086</b></td>
+<td align="right">1,979</td>
 <td align="right">88</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -116,19 +116,19 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/debugAyo"><img src="https://avatars.githubusercontent.com/u/209979037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debugAyo"><b>Ayomide Olajide</b></a><br><sub>&#64;debugAyo · 5 followers</sub></td>
-<td align="right"><b>377</b></td>
-<td align="right">331</td>
-<td align="right">12</td>
+<td><a href="https://github.com/blakro"><img src="https://avatars.githubusercontent.com/u/32540286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blakro"><b>Moh Assane</b></a><br><sub>&#64;blakro · 2 followers</sub></td>
+<td align="right"><b>378</b></td>
+<td align="right">244</td>
+<td align="right">116</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/blakro"><img src="https://avatars.githubusercontent.com/u/32540286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blakro"><b>Moh Assane</b></a><br><sub>&#64;blakro · 2 followers</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">221</td>
-<td align="right">95</td>
+<td><a href="https://github.com/debugAyo"><img src="https://avatars.githubusercontent.com/u/209979037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debugAyo"><b>Ayomide Olajide</b></a><br><sub>&#64;debugAyo · 5 followers</sub></td>
+<td align="right"><b>377</b></td>
+<td align="right">331</td>
+<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/AbdelkaderYS"><img src="https://avatars.githubusercontent.com/u/182446553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdelkaderYS"><b>Abdel Kader Younoussi Saley</b></a><br><sub>&#64;AbdelkaderYS · 2 followers</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">177</td>
 <td align="right">7</td>
 <td align="right">0</td>
@@ -1079,8 +1079,8 @@
 | 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **176** | #10 |
 | 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **133** | #2 |
 | 4 | [NETMORPHUS](https://github.com/netmophus) <sub>&#64;netmophus</sub> | **130** | #6 |
-| 5 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **95** | #8 |
-| 6 | [Moh Assane](https://github.com/blakro) <sub>&#64;blakro</sub> | **95** | #12 |
+| 5 | [Moh Assane](https://github.com/blakro) <sub>&#64;blakro</sub> | **116** | #11 |
+| 6 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **95** | #8 |
 | 7 | [Aboubacar Sidik Moussa Garba](https://github.com/kidasniger) <sub>&#64;kidasniger</sub> | **88** | #3 |
 | 8 | [Mahamane Sani Adamou Mahamane](https://github.com/SaniAdamou14) <sub>&#64;SaniAdamou14</sub> | **69** | #7 |
 | 9 | [Fadel](https://github.com/FadelMamar) <sub>&#64;FadelMamar</sub> | **40** | #4 |

@@ -206,6 +206,15 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/admaradmarmonteiro15-hub"><img src="https://avatars.githubusercontent.com/u/302121057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admaradmarmonteiro15-hub"><b>Admar Monteiro</b></a><br><sub>&#64;admaradmarmonteiro15-hub · 2 followers</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">170</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/Kowts"><img src="https://avatars.githubusercontent.com/u/10500335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kowts"><b>Joselito Lima Coutinho</b></a><br><sub>&#64;Kowts · 31 followers</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">158</td>
@@ -214,19 +223,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/KevenFonseca"><img src="https://avatars.githubusercontent.com/u/106703639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenFonseca"><b>Keven Fonseca</b></a><br><sub>&#64;KevenFonseca · 1 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">139</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/admaradmarmonteiro15-hub"><img src="https://avatars.githubusercontent.com/u/302121057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admaradmarmonteiro15-hub"><b>Admar Monteiro</b></a><br><sub>&#64;admaradmarmonteiro15-hub · 2 followers</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">152</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1079,7 +1079,7 @@
 | 🥉 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **13** | #6 |
 | 4 | [Tiago](https://github.com/TiagoDongo) <sub>&#64;TiagoDongo</sub> | **10** | #30 |
 | 5 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **8** | #7 |
-| 6 | [Joselito Lima Coutinho](https://github.com/Kowts) <sub>&#64;Kowts</sub> | **8** | #21 |
+| 6 | [Joselito Lima Coutinho](https://github.com/Kowts) <sub>&#64;Kowts</sub> | **8** | #22 |
 | 7 | [Cliff Crosland](https://github.com/cliffcrosland) <sub>&#64;cliffcrosland</sub> | **8** | #31 |
 | 8 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **6** | #2 |
 | 9 | [Liedson Delgado](https://github.com/LiedsonDelgado) <sub>&#64;LiedsonDelgado</sub> | **6** | #47 |

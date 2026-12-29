@@ -249,21 +249,21 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/theahmadov"><img src="https://avatars.githubusercontent.com/u/88781785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theahmadov"><b>Ahmadov</b></a><br><sub>&#64;theahmadov</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">36</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/nurlanvalizada"><img src="https://avatars.githubusercontent.com/u/7676162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurlanvalizada"><b>Nurlan Valizada</b></a><br><sub>&#64;nurlanvalizada</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">16</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/quantferox"><img src="https://avatars.githubusercontent.com/u/280979109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quantferox"><b>Murad Gazymagomedov</b></a><br><sub>&#64;quantferox</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">29</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,436 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,433 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

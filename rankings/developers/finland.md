@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/anisul-Islam"><img src="https://avatars.githubusercontent.com/u/28184926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anisul-Islam"><b>Anisul Islam</b></a><br><sub>&#64;anisul-Islam</sub></td>
-<td align="right"><b>6,787</b></td>
+<td align="right"><b>6,788</b></td>
 <td align="right">168</td>
 <td><sub>Tampere, Finland</sub></td>
 </tr>
@@ -807,25 +807,25 @@
 | 173 | [Don Ana](https://github.com/anttiromppanen) <sub>&#64;anttiromppanen</sub> | **210** | 93 | <sub>Helsinki</sub> |
 | 174 | [Mikko Korpela](https://github.com/mkorpela) <sub>&#64;mkorpela</sub> | **210** | 54 | <sub>Helsinki, Finland</sub> |
 | 175 | [Archontis Politis](https://github.com/polarch) <sub>&#64;polarch</sub> | **210** | 11 | <sub>Finland</sub> |
-| 176 | [Mikhail Deriabin](https://github.com/MikhailDeriabin) <sub>&#64;MikhailDeriabin</sub> | **209** | 7 | <sub>Finland</sub> |
-| 177 | [Daniel Schildt](https://github.com/d2s) <sub>&#64;d2s</sub> | **207** | 123 | <sub>Finland</sub> |
-| 178 | [Jonas Enlund](https://github.com/jonase) <sub>&#64;jonase</sub> | **207** | 62 | <sub>Finland</sub> |
-| 179 | [Oleg Podsechin](https://github.com/olegp) <sub>&#64;olegp</sub> | **207** | 43 | <sub>Helsinki, Finland</sub> |
-| 180 | [Jason Robinson](https://github.com/jaywink) <sub>&#64;jaywink</sub> | **206** | 133 | <sub>Helsinki, Finland</sub> |
-| 181 | [Perry Mitchell](https://github.com/perry-mitchell) <sub>&#64;perry-mitchell</sub> | **206** | 119 | <sub>Espoo, Finland</sub> |
-| 182 | [Johann Muszynski](https://github.com/Nelarius) <sub>&#64;Nelarius</sub> | **206** | 47 | <sub>Helsinki, Finland</sub> |
-| 183 | [Hui(Norbert) Zheng](https://github.com/NorbertZheng) <sub>&#64;NorbertZheng</sub> | **206** | 31 | <sub>Eindhoven,Finland</sub> |
-| 184 | [Konsta Vesterinen](https://github.com/kvesteri) <sub>&#64;kvesteri</sub> | **205** | 42 | <sub>Espoo, Finland</sub> |
-| 185 | [poletsvetov](https://github.com/poletsvetov) <sub>&#64;poletsvetov</sub> | **205** | 28 | <sub>Helsinki, Finland</sub> |
-| 186 | [Akira Taguchi](https://github.com/zululima) <sub>&#64;zululima</sub> | **204** | 236 | <sub>Helsinki, Finland</sub> |
-| 187 | [Stepan Kuzmin](https://github.com/stepankuzmin) <sub>&#64;stepankuzmin</sub> | **203** | 162 | <sub>Helsinki, Finland</sub> |
-| 188 | [Isaac Kargar](https://github.com/kargarisaac) <sub>&#64;kargarisaac</sub> | **203** | 67 | <sub>Finland</sub> |
-| 189 | [Juan Antonio Osorio](https://github.com/JAORMX) <sub>&#64;JAORMX</sub> | **202** | 229 | <sub>Finland</sub> |
-| 190 | [Saurav Paul](https://github.com/Saurav-Paul) <sub>&#64;Saurav-Paul</sub> | **202** | 58 | <sub>Tampere, Finland</sub> |
+| 176 | [Daniel Schildt](https://github.com/d2s) <sub>&#64;d2s</sub> | **207** | 123 | <sub>Finland</sub> |
+| 177 | [Jonas Enlund](https://github.com/jonase) <sub>&#64;jonase</sub> | **207** | 62 | <sub>Finland</sub> |
+| 178 | [Oleg Podsechin](https://github.com/olegp) <sub>&#64;olegp</sub> | **207** | 43 | <sub>Helsinki, Finland</sub> |
+| 179 | [Jason Robinson](https://github.com/jaywink) <sub>&#64;jaywink</sub> | **206** | 133 | <sub>Helsinki, Finland</sub> |
+| 180 | [Perry Mitchell](https://github.com/perry-mitchell) <sub>&#64;perry-mitchell</sub> | **206** | 118 | <sub>Espoo, Finland</sub> |
+| 181 | [Johann Muszynski](https://github.com/Nelarius) <sub>&#64;Nelarius</sub> | **206** | 47 | <sub>Helsinki, Finland</sub> |
+| 182 | [Hui(Norbert) Zheng](https://github.com/NorbertZheng) <sub>&#64;NorbertZheng</sub> | **206** | 31 | <sub>Eindhoven,Finland</sub> |
+| 183 | [Konsta Vesterinen](https://github.com/kvesteri) <sub>&#64;kvesteri</sub> | **205** | 42 | <sub>Espoo, Finland</sub> |
+| 184 | [Akira Taguchi](https://github.com/zululima) <sub>&#64;zululima</sub> | **204** | 238 | <sub>Helsinki, Finland</sub> |
+| 185 | [Stepan Kuzmin](https://github.com/stepankuzmin) <sub>&#64;stepankuzmin</sub> | **204** | 163 | <sub>Helsinki, Finland</sub> |
+| 186 | [Isaac Kargar](https://github.com/kargarisaac) <sub>&#64;kargarisaac</sub> | **203** | 67 | <sub>Finland</sub> |
+| 187 | [poletsvetov](https://github.com/poletsvetov) <sub>&#64;poletsvetov</sub> | **203** | 28 | <sub>Helsinki, Finland</sub> |
+| 188 | [Juan Antonio Osorio](https://github.com/JAORMX) <sub>&#64;JAORMX</sub> | **202** | 229 | <sub>Finland</sub> |
+| 189 | [Saurav Paul](https://github.com/Saurav-Paul) <sub>&#64;Saurav-Paul</sub> | **202** | 58 | <sub>Tampere, Finland</sub> |
+| 190 | [Mikhail Deriabin](https://github.com/MikhailDeriabin) <sub>&#64;MikhailDeriabin</sub> | **201** | 7 | <sub>Finland</sub> |
 | 191 | [Nikan Doosti](https://github.com/Nikronic) <sub>&#64;Nikronic</sub> | **200** | 51 | <sub>Helsinki Metropolitan Area</sub> |
 | 192 | [Juha Nurmi](https://github.com/juhanurmi) <sub>&#64;juhanurmi</sub> | **197** | 17 | <sub>Finland</sub> |
 | 193 | [Marijn van Vliet](https://github.com/wmvanvliet) <sub>&#64;wmvanvliet</sub> | **196** | 116 | <sub>Helsinki, Finland</sub> |
-| 194 | [Cal Paterson](https://github.com/calpaterson) <sub>&#64;calpaterson</sub> | **195** | 58 | <sub>Helsinki</sub> |
+| 194 | [Cal Paterson](https://github.com/calpaterson) <sub>&#64;calpaterson</sub> | **196** | 58 | <sub>Helsinki</sub> |
 | 195 | [Dirk-Jan C. Binnema](https://github.com/djcb) <sub>&#64;djcb</sub> | **195** | 16 | <sub>Helsinki, Finland</sub> |
 | 196 | [Riku Rouvila](https://github.com/rikukissa) <sub>&#64;rikukissa</sub> | **194** | 162 | <sub>Tampere, Finland</sub> |
 | 197 | [Jussi Pakkanen](https://github.com/jpakkane) <sub>&#64;jpakkane</sub> | **190** | 148 | <sub>Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

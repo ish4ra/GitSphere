@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/aievolutionpl"><img src="https://avatars.githubusercontent.com/u/198483420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aievolutionpl"><b>AI Evolution Polska</b></a><br><sub>&#64;aievolutionpl · 20 followers</sub></td>
-<td align="right"><b>1,017</b></td>
-<td align="right">574</td>
-<td align="right">405</td>
+<td align="right"><b>1,041</b></td>
+<td align="right">593</td>
+<td align="right">410</td>
 <td align="right">2</td>
 <td align="right">3</td>
 </tr>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/CJ-Jackson"><img src="https://avatars.githubusercontent.com/u/638378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJ-Jackson"><b>Christopher John Jackson</b></a><br><sub>&#64;CJ-Jackson · 64 followers</sub></td>
+<td><a href="https://github.com/CJ-Jackson"><img src="https://avatars.githubusercontent.com/u/638378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJ-Jackson"><b>Christopher John Jackson</b></a><br><sub>&#64;CJ-Jackson · 56 followers</sub></td>
 <td align="right"><b>582</b></td>
 <td align="right">347</td>
 <td align="right">223</td>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/mhaddon"><img src="https://avatars.githubusercontent.com/u/2070570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhaddon"><b>Michael Haddon</b></a><br><sub>&#64;mhaddon · 11 followers</sub></td>
-<td align="right"><b>522</b></td>
-<td align="right">399</td>
+<td align="right"><b>526</b></td>
+<td align="right">403</td>
 <td align="right">86</td>
 <td align="right">0</td>
 <td align="right">36</td>
@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/michaelbutler1998"><img src="https://avatars.githubusercontent.com/u/15836316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelbutler1998"><b>Michael Butler</b></a><br><sub>&#64;michaelbutler1998 · 11 followers</sub></td>
-<td align="right"><b>331</b></td>
-<td align="right">280</td>
+<td align="right"><b>330</b></td>
+<td align="right">279</td>
 <td align="right">40</td>
 <td align="right">7</td>
 <td align="right">2</td>
@@ -1083,7 +1083,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,313** | #2 |
 | 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **806** | #3 |
-| 🥉 | [AI Evolution Polska](https://github.com/aievolutionpl) <sub>&#64;aievolutionpl</sub> | **405** | #4 |
+| 🥉 | [AI Evolution Polska](https://github.com/aievolutionpl) <sub>&#64;aievolutionpl</sub> | **410** | #4 |
 | 4 | [Alan Johnson](https://github.com/acjay) <sub>&#64;acjay</sub> | **337** | #6 |
 | 5 | [Christopher John Jackson](https://github.com/CJ-Jackson) <sub>&#64;CJ-Jackson</sub> | **223** | #11 |
 | 6 | [Nathaniel Hey](https://github.com/gnathoi) <sub>&#64;gnathoi</sub> | **93** | #23 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KY.json">JSON</a>
 
 </div>
 
@@ -54,10 +54,10 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/tmancey"><img src="https://avatars.githubusercontent.com/u/1188719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmancey"><b>Terry Mancey</b></a><br><sub>&#64;tmancey · 37 followers</sub></td>
-<td align="right"><b>1,028</b></td>
+<td align="right"><b>1,027</b></td>
 <td align="right">361</td>
 <td align="right">410</td>
-<td align="right">169</td>
+<td align="right">168</td>
 <td align="right">88</td>
 </tr>
 <tr>
@@ -844,7 +844,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **169** | #4 |
+| 🥇 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **168** | #4 |
 | 🥈 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **58** | #1 |
 | 🥉 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **48** | #7 |
 | 4 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **42** | #5 |

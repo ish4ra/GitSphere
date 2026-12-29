@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/anondotli"><img src="https://avatars.githubusercontent.com/u/250000431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anondotli"><b>anon.li</b></a><br><sub>&#64;anondotli · 3 followers</sub></td>
-<td align="right"><b>653</b></td>
-<td align="right">552</td>
+<td align="right"><b>656</b></td>
+<td align="right">556</td>
 <td align="right">58</td>
 <td align="right">2</td>
 <td align="right">5</td>

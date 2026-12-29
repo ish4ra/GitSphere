@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/The-Red-Serpent"><img src="https://avatars.githubusercontent.com/u/189882747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/The-Red-Serpent"><b>The&#95;Red&#95;Serpent</b></a><br><sub>&#64;The-Red-Serpent</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">29</td>
 <td><sub>Pyongyang, North Korea</sub></td>
 </tr>

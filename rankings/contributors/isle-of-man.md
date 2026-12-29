@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/umicom-foundation"><img src="https://avatars.githubusercontent.com/u/97194982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umicom-foundation"><b>Umicom Foundation</b></a><br><sub>&#64;umicom-foundation · 75 followers</sub></td>
+<td><a href="https://github.com/umicom-foundation"><img src="https://avatars.githubusercontent.com/u/97194982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umicom-foundation"><b>Umicom Foundation</b></a><br><sub>&#64;umicom-foundation · 67 followers</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">258</td>
 <td align="right">0</td>

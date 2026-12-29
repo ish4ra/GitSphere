@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/AliOsm"><img src="https://avatars.githubusercontent.com/u/7662492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliOsm"><b>Ali Hamdi Ali Fadel</b></a><br><sub>&#64;AliOsm</sub></td>
-<td align="right"><b>487</b></td>
+<td align="right"><b>488</b></td>
 <td align="right">85</td>
 <td><sub>Amman - Jordan</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Eng-Mohamed-Elsayed"><img src="https://avatars.githubusercontent.com/u/67856481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Mohamed-Elsayed"><b>Eng-Mohamed Elsayed</b></a><br><sub>&#64;Eng-Mohamed-Elsayed</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">22</td>
 <td><sub>Jordan</sub></td>
 </tr>
@@ -743,7 +743,7 @@
 | 109 | [Mohammad AlHindi](https://github.com/mohammadalhindi1) <sub>&#64;mohammadalhindi1</sub> | **60** | 23 | <sub>Amman, Jordan</sub> |
 | 110 | [Bana Tawalbeh](https://github.com/rknastenka) <sub>&#64;rknastenka</sub> | **60** | 21 | <sub>Amman, Jordan</sub> |
 | 111 | [Mohammad ALi Emran](https://github.com/maemran) <sub>&#64;maemran</sub> | **60** | 16 | <sub>Jordan</sub> |
-| 112 | [Ahmad K. Bawaneh](https://github.com/vegegoku) <sub>&#64;vegegoku</sub> | **59** | 97 | <sub>Amman-Jordan</sub> |
+| 112 | [Ahmad K. Bawaneh](https://github.com/vegegoku) <sub>&#64;vegegoku</sub> | **59** | 98 | <sub>Amman-Jordan</sub> |
 | 113 | [nesreensada](https://github.com/nesreensada) <sub>&#64;nesreensada</sub> | **59** | 67 | <sub>Jordan</sub> |
 | 114 | [Shwawra](https://github.com/shwawra) <sub>&#64;shwawra</sub> | **58** | 27 | <sub>Jordan</sub> |
 | 115 | [Jasser Khaled Alshaer](https://github.com/JasserAlshaer) <sub>&#64;JasserAlshaer</sub> | **58** | 6 | <sub>Amman - Jordan</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,447 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 14 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

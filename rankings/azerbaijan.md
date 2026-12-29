@@ -612,31 +612,31 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/iamnijat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamnijat/habitonic"><b>iamnijat/habitonic</b></a><br><sub>Habit Tracker helps you build positive habits and keeps track of your day-to-day habits and routines. Made with Clean a…</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">12</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/ufazien-cli"><b>martian56/ufazien-cli</b></a><br><sub>Command-line interface for working with the Ufazien hosting platform.</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/nihaddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nihaddev/hastebin-site"><b>nihaddev/hastebin-site</b></a></td>
 <td align="right"><b>52</b></td>
 <td align="right">5</td>
 <td>EJS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Elorucov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elorucov/Laney-Avalonia"><b>Elorucov/Laney-Avalonia</b></a><br><sub>Кросс-платформенная версия Laney на UI-фреймворке Avalonia</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">3</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/iamnijat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamnijat/habitonic"><b>iamnijat/habitonic</b></a><br><sub>Habit Tracker helps you build positive habits and keeps track of your day-to-day habits and routines. Made with Clean a…</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">12</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -737,7 +737,7 @@
 | C# | 9 | ███▏ | 898 | #21 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | TypeScript | 8 | ██▊ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
 | No language detected | 8 | ██▊ | 873 | #24 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
-| Dart | 8 | ██▊ | 817 | #20 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
+| Dart | 8 | ██▊ | 816 | #20 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
 | JavaScript | 6 | ██▏ | 325 | #55 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
 | Swift | 5 | █▊ | 431 | #37 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
 | C | 5 | █▊ | 334 | #39 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
@@ -750,7 +750,7 @@
 | QML | 1 | ▍ | 165 | #31 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
 | CSS | 1 | ▍ | 63 | #67 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
 | Shell | 1 | ▍ | 58 | #73 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
-| EJS | 1 | ▍ | 52 | #87 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |
+| EJS | 1 | ▍ | 52 | #86 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |
 
 </details>
 

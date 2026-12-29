@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/dukenst2006"><img src="https://avatars.githubusercontent.com/u/7965394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dukenst2006"><b>Thelemaque</b></a><br><sub>&#64;dukenst2006</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">324</td>
 <td><sub>Port-au-Prince</sub></td>
 </tr>
@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/DybyTechX"><img src="https://avatars.githubusercontent.com/u/248158357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DybyTechX"><b>DybyTechX</b></a><br><sub>&#64;DybyTechX</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">6</td>
-<td><sub>haiti</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/jfstephane"><img src="https://avatars.githubusercontent.com/u/16004386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jfstephane"><b>Jules Frantz Stephane Loubeau</b></a><br><sub>&#64;jfstephane</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">38</td>
 <td><sub>Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/DybyTechX"><img src="https://avatars.githubusercontent.com/u/248158357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DybyTechX"><b>DybyTechX</b></a><br><sub>&#64;DybyTechX</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">6</td>
+<td><sub>haiti</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>

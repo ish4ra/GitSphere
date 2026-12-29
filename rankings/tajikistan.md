@@ -101,24 +101,24 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/GulomovCreative.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GulomovCreative/FetchIt"><b>GulomovCreative/FetchIt</b></a><br><sub>Формы на MODX без перезагрузки: Fetch API, FormIt, защита от спама. Один пакет для MODX 2.8 и 3.</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">6</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/behruzinho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/behruzinho/MacSense"><b>behruzinho/MacSense</b></a><br><sub>Native macOS system monitor: CPU, memory, GPU, battery, temperatures, fans, storage and network. SwiftUI, five language…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/shukkkur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shukkkur/volleyvision_app"><b>shukkkur/volleyvision&#95;app</b></a><br><sub>Web App for VolleyVision</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">8</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><img src="https://github.com/GulomovCreative.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GulomovCreative/FetchIt"><b>GulomovCreative/FetchIt</b></a><br><sub>Формы на MODX без перезагрузки: Fetch API, FormIt, защита от спама. Один пакет для MODX 2.8 и 3.</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">6</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -262,59 +262,59 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/aminyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aminyx/Cybersec"><b>aminyx/Cybersec</b></a><br><sub>Бесплатный курс кибербезопасности с нуля до Junior: 270 дней на русском и таджикском, сайт с проверкой знаний, CTF, экз…</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/RahimovAbdurahmon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RahimovAbdurahmon/RahimovAbdurahmon"><b>RahimovAbdurahmon/RahimovAbdurahmon</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Abdughafur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdughafur/WebClones"><b>Abdughafur/WebClones</b></a><br><sub>WebClones</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/burhon97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/burhon97/verifiable-credentials.w3c"><b>burhon97/verifiable-credentials.w3c</b></a><br><sub>verifiable credential</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Muhammad0602.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muhammad0602/To-Do-list"><b>Muhammad0602/To-Do-list</b></a><br><sub>A simple to-do list project built with JavaScript. You can add, remove, and edit your daily tasks. You can also mark as…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/veyxov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/veyxov/nvim"><b>veyxov/nvim</b></a><br><sub>Blazingly fast neovim configuration</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/burhon97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/burhon97/gomobile-test"><b>burhon97/gomobile-test</b></a><br><sub>create gomobile project</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/GulomovCreative.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GulomovCreative/vscode-modx"><b>GulomovCreative/vscode-modx</b></a><br><sub>VSCode IntelliSense for MODX</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/aminyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aminyx/Cybersec"><b>aminyx/Cybersec</b></a><br><sub>Бесплатный курс кибербезопасности с нуля до Junior: 270 дней на русском и таджикском, сайт с проверкой знаний, CTF, экз…</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 15 | ████████ | 158 | #8 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
-| Python | 13 | ██████▉ | 487 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
+| Python | 13 | ██████▉ | 488 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
 | Go | 12 | ██████▍ | 180 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
 | C# | 12 | ██████▍ | 168 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
 | Jupyter Notebook | 11 | █████▉ | 96 | #33 <a href="https://github.com/shukkkur/John-Snows-Ghost-Map">shukkkur/John-Snows-Ghost-Map</a> |
@@ -743,12 +743,12 @@
 | CSS | 3 | █▋ | 50 | #9 <a href="https://github.com/Abdughafur/Quarter">Abdughafur/Quarter</a> |
 | Kotlin | 3 | █▋ | 29 | #21 <a href="https://github.com/Abdughafur/ChessTime">Abdughafur/ChessTime</a> |
 | C++ | 3 | █▋ | 25 | #49 <a href="https://github.com/awtb/Rita">awtb/Rita</a> |
+| PHP | 2 | █▏ | 90 | #3 <a href="https://github.com/bakhtiyor/leetcode-challenge">bakhtiyor/leetcode-challenge</a> |
 | Rust | 2 | █▏ | 89 | #5 <a href="https://github.com/veyxov/qanata">veyxov/qanata</a> |
-| PHP | 2 | █▏ | 87 | #3 <a href="https://github.com/bakhtiyor/leetcode-challenge">bakhtiyor/leetcode-challenge</a> |
 | C | 2 | █▏ | 29 | #17 <a href="https://github.com/guloff/folio-firmware">guloff/folio-firmware</a> |
-| Lua | 2 | █▏ | 21 | #39 <a href="https://github.com/veyxov/nvim">veyxov/nvim</a> |
-| HTML | 2 | █▏ | 19 | #36 <a href="https://github.com/Abdughafur/WebClones">Abdughafur/WebClones</a> |
-| Swift | 1 | ▌ | 22 | #12 <a href="https://github.com/behruzinho/MacSense">behruzinho/MacSense</a> |
+| Lua | 2 | █▏ | 21 | #40 <a href="https://github.com/veyxov/nvim">veyxov/nvim</a> |
+| HTML | 2 | █▏ | 19 | #37 <a href="https://github.com/Abdughafur/WebClones">Abdughafur/WebClones</a> |
+| Swift | 1 | ▌ | 22 | #13 <a href="https://github.com/behruzinho/MacSense">behruzinho/MacSense</a> |
 | Shell | 1 | ▌ | 13 | #24 <a href="https://github.com/sr-44/dots">sr-44/dots</a> |
 | SQL | 1 | ▌ | 8 | #70 <a href="https://github.com/shukkkur/International-Debt-Statistics">shukkkur/International-Debt-Statistics</a> |
 

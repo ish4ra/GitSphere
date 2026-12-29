@@ -612,50 +612,50 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Travinth"><img src="https://avatars.githubusercontent.com/u/94104126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Travinth"><b>Travinth Dayalaeaswaran</b></a><br><sub>&#64;Travinth</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">14</td>
-<td><sub>Srilanka</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/charithmadhuranga"><img src="https://avatars.githubusercontent.com/u/23694205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charithmadhuranga"><b>Proto Vision Lab</b></a><br><sub>&#64;charithmadhuranga</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">843</td>
+<td align="right"><b>205</b></td>
+<td align="right">844</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/lakinduakash"><img src="https://avatars.githubusercontent.com/u/12690013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakinduakash"><b>Lakindu Akash</b></a><br><sub>&#64;lakinduakash</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">115</td>
 <td><sub>Colombo,Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><a href="https://github.com/a-sahabandu"><img src="https://avatars.githubusercontent.com/u/151359436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-sahabandu"><b>Arunadha Sahabandu</b></a><br><sub>&#64;a-sahabandu</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">3</td>
-<td><sub>Colombo &#124; Sri Lanka</sub></td>
+<td align="right">87</td>
+<td><a href="https://github.com/Travinth"><img src="https://avatars.githubusercontent.com/u/94104126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Travinth"><b>Travinth Dayalaeaswaran</b></a><br><sub>&#64;Travinth</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">14</td>
+<td><sub>Srilanka</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/nawodyaishan"><img src="https://avatars.githubusercontent.com/u/50957846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nawodyaishan"><b>Nawodya Ishan</b></a><br><sub>&#64;nawodyaishan</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">132</td>
 <td><sub>Balangoda, Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/LakshanRukantha"><img src="https://avatars.githubusercontent.com/u/64830641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LakshanRukantha"><b>Lakshan Rukantha</b></a><br><sub>&#64;LakshanRukantha</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">91</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
+<td align="right">90</td>
+<td><a href="https://github.com/a-sahabandu"><img src="https://avatars.githubusercontent.com/u/151359436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-sahabandu"><b>Arunadha Sahabandu</b></a><br><sub>&#64;a-sahabandu</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">3</td>
+<td><sub>Colombo &#124; Sri Lanka</sub></td>
+</tr>
+<tr>
 <td align="right">91</td>
 <td><a href="https://github.com/safnimj"><img src="https://avatars.githubusercontent.com/u/141785061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safnimj"><b>SAFNI mj</b></a><br><sub>&#64;safnimj</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">21</td>
 <td><sub>Batticaloa</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

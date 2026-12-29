@@ -507,17 +507,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/youcefbt-dz"><img src="https://avatars.githubusercontent.com/u/208335054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youcefbt-dz"><b>YOUCEF BOUTEMEDJET</b></a><br><sub>&#64;youcefbt-dz</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">11</td>
+<td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/abenkoula71"><img src="https://avatars.githubusercontent.com/u/91261923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abenkoula71"><b>abenkoula71</b></a><br><sub>&#64;abenkoula71</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">150</td>
 <td><sub>Algere,Mostaganem</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/youcefbt-dz"><img src="https://avatars.githubusercontent.com/u/208335054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youcefbt-dz"><b>YOUCEF BOUTEMEDJET</b></a><br><sub>&#64;youcefbt-dz</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">11</td>
-<td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/Younesfdj"><img src="https://avatars.githubusercontent.com/u/113609638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Younesfdj"><b>Younes Ferradji</b></a><br><sub>&#64;Younesfdj</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">27</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 19 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 19 followers.
 - **Location discovery:** term 18 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Zeini-23025"><img src="https://avatars.githubusercontent.com/u/191736460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeini-23025"><b>Zeini Cheikh</b></a><br><sub>&#64;Zeini-23025</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">52</td>
 <td><sub>Mauritania</sub></td>
 </tr>

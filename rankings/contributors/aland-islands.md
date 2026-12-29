@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>22 Dec 2025</b> to <b>22 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>29 Dec 2025</b> to <b>29 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/TestingWithEdd"><img src="https://avatars.githubusercontent.com/u/174048667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TestingWithEdd"><b>TestingWithEdd</b></a><br><sub>&#64;TestingWithEdd · 0 followers</sub></td>
-<td align="right"><b>6,558</b></td>
-<td align="right">6,558</td>
+<td align="right"><b>6,210</b></td>
+<td align="right">6,210</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -72,17 +72,17 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/kejpa"><img src="https://avatars.githubusercontent.com/u/70717865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kejpa"><b>Kjell Hansen</b></a><br><sub>&#64;kejpa · 1 followers</sub></td>
-<td align="right"><b>586</b></td>
-<td align="right">488</td>
-<td align="right">74</td>
+<td align="right"><b>618</b></td>
+<td align="right">511</td>
+<td align="right">76</td>
 <td align="right">0</td>
-<td align="right">22</td>
+<td align="right">29</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/pheimdah"><img src="https://avatars.githubusercontent.com/u/10982192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pheimdah"><b>Patrik Heimdahl</b></a><br><sub>&#64;pheimdah · 3 followers</sub></td>
-<td align="right"><b>347</b></td>
-<td align="right">347</td>
+<td align="right"><b>356</b></td>
+<td align="right">356</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/d-Pixie"><img src="https://avatars.githubusercontent.com/u/1247102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d-Pixie"><b>Jonas Schubert Erlandsson</b></a><br><sub>&#64;d-Pixie · 16 followers</sub></td>
-<td align="right"><b>316</b></td>
-<td align="right">275</td>
-<td align="right">32</td>
+<td align="right"><b>343</b></td>
+<td align="right">289</td>
+<td align="right">45</td>
 <td align="right">7</td>
 <td align="right">2</td>
 </tr>
@@ -587,10 +587,10 @@
 | 🥈 | [Mayuree Reunsati](https://github.com/mareerray) <sub>&#64;mareerray</sub> | **126** | #3 |
 | 🥉 | [Jerry Malmström](https://github.com/JerryMalmstrom) <sub>&#64;JerryMalmstrom</sub> | **95** | #5 |
 | 4 | [Samuel Lindblom](https://github.com/rutinerad) <sub>&#64;rutinerad</sub> | **95** | #10 |
-| 5 | [Kjell Hansen](https://github.com/kejpa) <sub>&#64;kejpa</sub> | **74** | #6 |
+| 5 | [Kjell Hansen](https://github.com/kejpa) <sub>&#64;kejpa</sub> | **76** | #6 |
 | 6 | [Kim Halavakoski](https://github.com/khalavak) <sub>&#64;khalavak</sub> | **47** | #15 |
-| 7 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **36** | #9 |
-| 8 | [Jonas Schubert Erlandsson](https://github.com/d-Pixie) <sub>&#64;d-Pixie</sub> | **32** | #8 |
+| 7 | [Jonas Schubert Erlandsson](https://github.com/d-Pixie) <sub>&#64;d-Pixie</sub> | **45** | #8 |
+| 8 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **36** | #9 |
 | 9 | [Rahul Wagh](https://github.com/rahulwagh) <sub>&#64;rahulwagh</sub> | **12** | #12 |
 | 10 | [Sergei Budaev](https://github.com/srbudaev) <sub>&#64;srbudaev</sub> | **11** | #17 |
 
@@ -622,7 +622,7 @@
 | 🥇 | [Thomas Danielsson](https://github.com/DanielssonThomas) <sub>&#64;DanielssonThomas</sub> | **549** | #2 |
 | 🥈 | [Jerry Malmström](https://github.com/JerryMalmstrom) <sub>&#64;JerryMalmstrom</sub> | **134** | #5 |
 | 🥉 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **32** | #9 |
-| 4 | [Kjell Hansen](https://github.com/kejpa) <sub>&#64;kejpa</sub> | **22** | #6 |
+| 4 | [Kjell Hansen](https://github.com/kejpa) <sub>&#64;kejpa</sub> | **29** | #6 |
 | 5 | [Samuel Lindblom](https://github.com/rutinerad) <sub>&#64;rutinerad</sub> | **6** | #10 |
 | 6 | [Emil Stenström](https://github.com/Dropkickx86) <sub>&#64;Dropkickx86</sub> | **3** | #11 |
 | 7 | [Jonas Schubert Erlandsson](https://github.com/d-Pixie) <sub>&#64;d-Pixie</sub> | **2** | #8 |

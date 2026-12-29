@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>11</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>11</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MH.json">JSON</a>
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Charles-Hello"><img src="https://avatars.githubusercontent.com/u/73318286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Charles-Hello"><b>Charles</b></a><br><sub>&#64;Charles-Hello · 33 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">20</td>
+<td align="right"><b>36</b></td>
+<td align="right">23</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">2</td>

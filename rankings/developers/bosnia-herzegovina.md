@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟠 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 966</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟠 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 968</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Admer456"><img src="https://avatars.githubusercontent.com/u/49600504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Admer456"><b>Admer</b></a><br><sub>&#64;Admer456</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">50</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
@@ -1103,7 +1103,7 @@
 | 461 | [Branko Krstic](https://github.com/saicoder) <sub>&#64;saicoder</sub> | **11** | 33 | <sub>Bosnia And Herzegovina</sub> |
 | 462 | [Sara Pilav](https://github.com/sarapilav) <sub>&#64;sarapilav</sub> | **11** | 33 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 463 | [Tarik Fojnica](https://github.com/TarikFojnica) <sub>&#64;TarikFojnica</sub> | **11** | 33 | <sub>Sarajevo</sub> |
-| 464 | [Albara Hassan](https://github.com/AlbaraHassan) <sub>&#64;AlbaraHassan</sub> | **11** | 29 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
+| 464 | [Albara Hassan](https://github.com/AlbaraHassan) <sub>&#64;AlbaraHassan</sub> | **11** | 30 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 465 | [Hamza Husic](https://github.com/hamzahusic) <sub>&#64;hamzahusic</sub> | **11** | 27 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 466 | [Edin Mujagic](https://github.com/edin-m) <sub>&#64;edin-m</sub> | **11** | 26 | <sub>Sarajevo, BA</sub> |
 | 467 | [Muamer Aličković](https://github.com/mr-am2k) <sub>&#64;mr-am2k</sub> | **11** | 26 | <sub>Zenica, Bosnia and Herzegovina</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,380 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,376 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 65 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

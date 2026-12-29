@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/lordsayur"><img src="https://avatars.githubusercontent.com/u/38073753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordsayur"><b>Omar</b></a><br><sub>&#64;lordsayur · 18 followers</sub></td>
+<td><a href="https://github.com/lordsayur"><img src="https://avatars.githubusercontent.com/u/38073753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordsayur"><b>Omar</b></a><br><sub>&#64;lordsayur · 19 followers</sub></td>
 <td align="right"><b>448</b></td>
 <td align="right">307</td>
 <td align="right">1</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/notanonymouse"><img src="https://avatars.githubusercontent.com/u/258151879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/notanonymouse"><b>notanonymouse</b></a><br><sub>&#64;notanonymouse · 196 followers</sub></td>
+<td><a href="https://github.com/notanonymouse"><img src="https://avatars.githubusercontent.com/u/258151879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/notanonymouse"><b>notanonymouse</b></a><br><sub>&#64;notanonymouse · 189 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">51</td>
 <td align="right">1</td>

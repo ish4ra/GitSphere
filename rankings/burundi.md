@@ -157,7 +157,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/Luckson-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Luckson-dev/python-from-zero-to-hero"><b>Luckson-dev/python-from-zero-to-hero</b></a><br><sub>🐍 Python from zero to Hero , Ce projet est un parcours structuré pour apprendre la programmation avec Python, depuis z…</sub></td>
+<td><img src="https://github.com/luckson-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luckson-dev/python-from-zero-to-hero"><b>luckson-dev/python-from-zero-to-hero</b></a><br><sub>🐍 Python from zero to Hero , Ce projet est un parcours structuré pour apprendre la programmation avec Python, depuis z…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Python</td>

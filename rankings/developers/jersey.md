@@ -52,17 +52,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/CJ-Jackson"><img src="https://avatars.githubusercontent.com/u/638378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJ-Jackson"><b>Christopher John Jackson</b></a><br><sub>&#64;CJ-Jackson</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">61</td>
-<td><sub>St. Helier, Jersey</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/waynethewizard"><img src="https://avatars.githubusercontent.com/u/3376159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waynethewizard"><b>W.</b></a><br><sub>&#64;waynethewizard</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">44</td>
 <td><sub>Central Jersey</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><a href="https://github.com/CJ-Jackson"><img src="https://avatars.githubusercontent.com/u/638378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJ-Jackson"><b>Christopher John Jackson</b></a><br><sub>&#64;CJ-Jackson</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">61</td>
+<td><sub>St. Helier, Jersey</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>

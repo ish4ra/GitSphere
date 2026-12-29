@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;896 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;897 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BN.json">JSON</a>
 
 </div>
 
@@ -157,38 +157,38 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/lordsayur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordsayur/water-taxi-tycoon"><b>lordsayur/water-taxi-tycoon</b></a></td>
+<td align="right"><b>6</b></td>
+<td align="right">4</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/nz-is.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nz-is/radar-target-generation-and-detection"><b>nz-is/radar-target-generation-and-detection</b></a><br><sub>Matlab, FFT, 2D-FFT, CFAR</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/thewheat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thewheat/brunei_map"><b>thewheat/brunei&#95;map</b></a><br><sub>Brunei Map with mukim and kampong search created as part of Brunei Geek Meet&#39;s data hackathon</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/thewheat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thewheat/brunei-taxi-fare-calculator"><b>thewheat/brunei-taxi-fare-calculator</b></a><br><sub>Simple web app to calculate Brunei taxi fares</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/Qoyyuum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Qoyyuum/tablegenerator"><b>Qoyyuum/tablegenerator</b></a><br><sub>Because writing HTML Code to build them rows and columns is too mainstream</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/lordsayur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordsayur/water-taxi-tycoon"><b>lordsayur/water-taxi-tycoon</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">3</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -737,8 +737,8 @@
 | No language detected | 16 | ██████▊ | 31 | #32 <a href="https://github.com/mfirdaus/html5-match3">mfirdaus/html5-match3</a> |
 | PHP | 9 | ███▊ | 92 | #3 <a href="https://github.com/Zylioth/Nuqtah-Inventory_Management_System">Zylioth/Nuqtah-Inventory&#95;Management&#95;Sys…</a> |
 | TypeScript | 6 | ██▌ | 48 | #8 <a href="https://github.com/Zylioth/ScanLu">Zylioth/ScanLu</a> |
-| C# | 6 | ██▌ | 20 | #16 <a href="https://github.com/NPCMS/ElementalExplorers">NPCMS/ElementalExplorers</a> |
-| HTML | 5 | ██▏ | 15 | #21 <a href="https://github.com/thewheat/brunei_map">thewheat/brunei&#95;map</a> |
+| C# | 6 | ██▌ | 21 | #16 <a href="https://github.com/NPCMS/ElementalExplorers">NPCMS/ElementalExplorers</a> |
+| HTML | 5 | ██▏ | 15 | #22 <a href="https://github.com/thewheat/brunei_map">thewheat/brunei&#95;map</a> |
 | C++ | 4 | █▋ | 23 | #13 <a href="https://github.com/nz-is/LiDAR-Obstacle-Detection">nz-is/LiDAR-Obstacle-Detection</a> |
 | Java | 3 | █▎ | 5 | #47 <a href="https://github.com/thewheat/Intercom-Test-App-for-Android">thewheat/Intercom-Test-App-for-Android</a> |
 | Jupyter Notebook | 2 | ▉ | 43 | #5 <a href="https://github.com/Qoyyuum/Forex-MT5-Bot">Qoyyuum/Forex-MT5-Bot</a> |
@@ -746,7 +746,7 @@
 | Vue | 2 | ▉ | 3 | #54 <a href="https://github.com/lordsayur/waktu-sembahyang-brunei-vue">lordsayur/waktu-sembahyang-brunei-vue</a> |
 | Dockerfile | 1 | ▍ | 36 | #6 <a href="https://github.com/Qoyyuum/quasar-devops">Qoyyuum/quasar-devops</a> |
 | C | 1 | ▍ | 9 | #14 <a href="https://github.com/Wollabebes/ST7789-Display-Pico-RP2040">Wollabebes/ST7789-Display-Pico-RP2040</a> |
-| MATLAB | 1 | ▍ | 6 | #20 <a href="https://github.com/nz-is/radar-target-generation-and-detection">nz-is/radar-target-generation-and-detec…</a> |
+| MATLAB | 1 | ▍ | 6 | #21 <a href="https://github.com/nz-is/radar-target-generation-and-detection">nz-is/radar-target-generation-and-detec…</a> |
 | R | 1 | ▍ | 5 | #26 <a href="https://github.com/Bruneiverse/bruneimap">Bruneiverse/bruneimap</a> |
 | Ruby | 1 | ▍ | 4 | #31 <a href="https://github.com/thewheat/intercom-out-of-office">thewheat/intercom-out-of-office</a> |
 | Kotlin | 1 | ▍ | 2 | #52 <a href="https://github.com/hazimyussof/bruventure">hazimyussof/bruventure</a> |

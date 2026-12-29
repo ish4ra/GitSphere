@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KN.json">JSON</a>
 
 </div>
 
@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/haydenjames"><img src="https://avatars.githubusercontent.com/u/6467408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haydenjames"><b>Hayden James</b></a><br><sub>&#64;haydenjames · 67 followers</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">212</td>
+<td align="right"><b>325</b></td>
+<td align="right">255</td>
+<td align="right">25</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Allisterh"><img src="https://avatars.githubusercontent.com/u/21012392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allisterh"><b>Allister Hodge</b></a><br><sub>&#64;Allisterh · 66 followers</sub></td>
+<td><a href="https://github.com/Allisterh"><img src="https://avatars.githubusercontent.com/u/21012392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allisterh"><b>Allister Hodge</b></a><br><sub>&#64;Allisterh · 67 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -224,12 +224,13 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [UnArbosFour](https://github.com/UnArbosFour) <sub>&#64;UnArbosFour</sub> | **90** | #2 |
-| 🥈 | [VALYGO](https://github.com/VYO-Labs) <sub>&#64;VYO-Labs</sub> | **10** | #10 |
-| 🥉 | [Vik Sharma](https://github.com/CakeWallet) <sub>&#64;CakeWallet</sub> | **5** | #11 |
-| 4 | [BankCoin Admin](https://github.com/bankcoincapital) <sub>&#64;bankcoincapital</sub> | **4** | #9 |
-| 5 | [Gabriella LaPlace](https://github.com/GabriellaLaPlace) <sub>&#64;GabriellaLaPlace</sub> | **3** | #12 |
-| 6 | [Hsieh Chin Fan](https://github.com/typebrook) <sub>&#64;typebrook</sub> | **1** | #6 |
-| 7 | [VeniGroup Holdings](https://github.com/VeniGroup) <sub>&#64;VeniGroup</sub> | **1** | #17 |
+| 🥈 | [Hayden James](https://github.com/haydenjames) <sub>&#64;haydenjames</sub> | **25** | #3 |
+| 🥉 | [VALYGO](https://github.com/VYO-Labs) <sub>&#64;VYO-Labs</sub> | **10** | #10 |
+| 4 | [Vik Sharma](https://github.com/CakeWallet) <sub>&#64;CakeWallet</sub> | **5** | #11 |
+| 5 | [BankCoin Admin](https://github.com/bankcoincapital) <sub>&#64;bankcoincapital</sub> | **4** | #9 |
+| 6 | [Gabriella LaPlace](https://github.com/GabriellaLaPlace) <sub>&#64;GabriellaLaPlace</sub> | **3** | #12 |
+| 7 | [Hsieh Chin Fan](https://github.com/typebrook) <sub>&#64;typebrook</sub> | **1** | #6 |
+| 8 | [VeniGroup Holdings](https://github.com/VeniGroup) <sub>&#64;VeniGroup</sub> | **1** | #17 |
 
 </details>
 
@@ -248,10 +249,10 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Gabriella LaPlace](https://github.com/GabriellaLaPlace) <sub>&#64;GabriellaLaPlace</sub> | **5** | #12 |
-| 🥈 | [Hakim Boyles](https://github.com/Volkanite) <sub>&#64;Volkanite</sub> | **2** | #7 |
-| 🥉 | [VALYGO](https://github.com/VYO-Labs) <sub>&#64;VYO-Labs</sub> | **2** | #10 |
-| 4 | [Hayden James](https://github.com/haydenjames) <sub>&#64;haydenjames</sub> | **1** | #3 |
+| 🥇 | [Hayden James](https://github.com/haydenjames) <sub>&#64;haydenjames</sub> | **14** | #3 |
+| 🥈 | [Gabriella LaPlace](https://github.com/GabriellaLaPlace) <sub>&#64;GabriellaLaPlace</sub> | **5** | #12 |
+| 🥉 | [Hakim Boyles](https://github.com/Volkanite) <sub>&#64;Volkanite</sub> | **2** | #7 |
+| 4 | [VALYGO](https://github.com/VYO-Labs) <sub>&#64;VYO-Labs</sub> | **2** | #10 |
 | 5 | [Hsieh Chin Fan](https://github.com/typebrook) <sub>&#64;typebrook</sub> | **1** | #6 |
 
 </details>

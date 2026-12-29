@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/liberatricebaizer"><img src="https://avatars.githubusercontent.com/u/92096502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liberatricebaizer"><b>liberatrice bayizere</b></a><br><sub>&#64;liberatricebaizer</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">19</td>
 <td><sub>Bujumbura Burundi</sub></td>
 </tr>
@@ -751,7 +751,7 @@
 | 117 | [K SQUAD BDI](https://github.com/THEKREWZ) <sub>&#64;THEKREWZ</sub> | **7** | 1 | <sub>Bujumbura, Burundi</sub> |
 | 118 | [Nshemezimana Yves](https://github.com/yvartpro) <sub>&#64;yvartpro</sub> | **6** | 90 | <sub>Bujumbura,Burundi</sub> |
 | 119 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **6** | 33 | <sub>Gitega, Burundi</sub> |
-| 120 | [Luckson](https://github.com/Luckson-dev) <sub>&#64;Luckson-dev</sub> | **6** | 23 | <sub>Bujumbura</sub> |
+| 120 | [Luckson](https://github.com/luckson-dev) <sub>&#64;luckson-dev</sub> | **6** | 23 | <sub>Bujumbura</sub> |
 | 121 | [Twizy](https://github.com/twizy) <sub>&#64;twizy</sub> | **6** | 22 | <sub>Bujumbura, Burundi</sub> |
 | 122 | [Abdillah Ally](https://github.com/abdillah14) <sub>&#64;abdillah14</sub> | **6** | 19 | <sub>Bujumbura,BURUNDI</sub> |
 | 123 | [Vainqueur BULAMBO](https://github.com/VainqueurGithub) <sub>&#64;VainqueurGithub</sub> | **6** | 18 | <sub>BURUNDI</sub> |

@@ -179,19 +179,19 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Musbi8788"><img src="https://avatars.githubusercontent.com/u/187058040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Musbi8788"><b>Musa Jawo</b></a><br><sub>&#64;Musbi8788 · 42 followers</sub></td>
-<td align="right"><b>210</b></td>
+<td><a href="https://github.com/colleysulayman914-sketch"><img src="https://avatars.githubusercontent.com/u/263002341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colleysulayman914-sketch"><b>Sully</b></a><br><sub>&#64;colleysulayman914-sketch · 0 followers</sub></td>
+<td align="right"><b>212</b></td>
 <td align="right">159</td>
-<td align="right">32</td>
+<td align="right">47</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/colleysulayman914-sketch"><img src="https://avatars.githubusercontent.com/u/263002341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colleysulayman914-sketch"><b>Sully</b></a><br><sub>&#64;colleysulayman914-sketch · 0 followers</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">155</td>
-<td align="right">44</td>
+<td><a href="https://github.com/Musbi8788"><img src="https://avatars.githubusercontent.com/u/187058040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Musbi8788"><b>Musa Jawo</b></a><br><sub>&#64;Musbi8788 · 42 followers</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">159</td>
+<td align="right">32</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/thanos14million605"><img src="https://avatars.githubusercontent.com/u/217688750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thanos14million605"><b>Ebrima Gajaga</b></a><br><sub>&#64;thanos14million605 · 9 followers</sub></td>
+<td><a href="https://github.com/thanos14million605"><img src="https://avatars.githubusercontent.com/u/217688750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thanos14million605"><b>Ebrima Gajaga</b></a><br><sub>&#64;thanos14million605 · 8 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">99</td>
 <td align="right">0</td>
@@ -728,6 +728,15 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/Ojudee"><img src="https://avatars.githubusercontent.com/u/284322121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ojudee"><b>Omar Darboe</b></a><br><sub>&#64;Ojudee · 0 followers</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">23</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/Baraski-jr"><img src="https://avatars.githubusercontent.com/u/78673626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baraski-jr"><b>Omar Barra</b></a><br><sub>&#64;Baraski-jr · 2 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">21</td>
@@ -736,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/westbrookDomz"><img src="https://avatars.githubusercontent.com/u/102415140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/westbrookDomz"><b>Dominion</b></a><br><sub>&#64;westbrookDomz · 1 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">20</td>
@@ -745,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/utg-itca"><img src="https://avatars.githubusercontent.com/u/224470596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utg-itca"><b>Information Technology Communication Association (ITCA)</b></a><br><sub>&#64;utg-itca · 0 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">20</td>
@@ -754,20 +763,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/bachie-star"><img src="https://avatars.githubusercontent.com/u/219581888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bachie-star"><b>Bachie I Sissoko</b></a><br><sub>&#64;bachie-star · 0 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">17</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/Ojudee"><img src="https://avatars.githubusercontent.com/u/284322121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ojudee"><b>Omar Darboe</b></a><br><sub>&#64;Ojudee · 0 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">21</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1033,10 +1033,10 @@
 | 🥇 | [Yunusa Bah](https://github.com/YunusaBah) <sub>&#64;YunusaBah</sub> | **89** | #6 |
 | 🥈 | [Joofy JOOF](https://github.com/sansa) <sub>&#64;sansa</sub> | **80** | #17 |
 | 🥉 | [Alsainey Barry](https://github.com/Juniorbarry26) <sub>&#64;Juniorbarry26</sub> | **52** | #16 |
-| 4 | [Sully](https://github.com/colleysulayman914-sketch) <sub>&#64;colleysulayman914-sketch</sub> | **44** | #19 |
+| 4 | [Sully](https://github.com/colleysulayman914-sketch) <sub>&#64;colleysulayman914-sketch</sub> | **47** | #18 |
 | 5 | [ebrima touray](https://github.com/touraye) <sub>&#64;touraye</sub> | **42** | #11 |
 | 6 | [Ubah Delight Godson Okechukwu](https://github.com/delightverse) <sub>&#64;delightverse</sub> | **41** | #27 |
-| 7 | [Musa Jawo](https://github.com/Musbi8788) <sub>&#64;Musbi8788</sub> | **32** | #18 |
+| 7 | [Musa Jawo](https://github.com/Musbi8788) <sub>&#64;Musbi8788</sub> | **32** | #19 |
 | 8 | [Dawda Börje Kujabi](https://github.com/Dawdaborje) <sub>&#64;Dawdaborje</sub> | **30** | #3 |
 | 9 | [Momodou khan](https://github.com/khanmomodou101) <sub>&#64;khanmomodou101</sub> | **28** | #13 |
 | 10 | [Haruna A Baldeh](https://github.com/harunaabaldeh) <sub>&#64;harunaabaldeh</sub> | **25** | #30 |

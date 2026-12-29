@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/WaelHammali"><img src="https://avatars.githubusercontent.com/u/281763475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelHammali"><b>Wael Hammali</b></a><br><sub>&#64;WaelHammali</sub></td>
+<td align="right"><b>202</b></td>
+<td align="right">19</td>
+<td><sub>Tunis, Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/AbirLassoued"><img src="https://avatars.githubusercontent.com/u/110464596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbirLassoued"><b>Abir Lassoued</b></a><br><sub>&#64;AbirLassoued</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">20</td>
 <td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/WaelHammali"><img src="https://avatars.githubusercontent.com/u/281763475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelHammali"><b>Wael Hammali</b></a><br><sub>&#64;WaelHammali</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">19</td>
-<td><sub>Tunis, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -493,16 +493,16 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/allalakhayri"><img src="https://avatars.githubusercontent.com/u/90345147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allalakhayri"><b>ALLALA Mohamed Khayri</b></a><br><sub>&#64;allalakhayri</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">11</td>
+<td><a href="https://github.com/Theemiss"><img src="https://avatars.githubusercontent.com/u/58787184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theemiss"><b>Ahmed Belhaj</b></a><br><sub>&#64;Theemiss</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">82</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/Theemiss"><img src="https://avatars.githubusercontent.com/u/58787184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theemiss"><b>Ahmed Belhaj</b></a><br><sub>&#64;Theemiss</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">82</td>
+<td><a href="https://github.com/allalakhayri"><img src="https://avatars.githubusercontent.com/u/90345147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allalakhayri"><b>ALLALA Mohamed Khayri</b></a><br><sub>&#64;allalakhayri</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">11</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

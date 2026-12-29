@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;284k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;283k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MG.json">JSON</a>
 
 </div>
 
@@ -107,15 +107,6 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/colombefioren"><img src="https://avatars.githubusercontent.com/u/201452599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colombefioren"><b>COCO</b></a><br><sub>&#64;colombefioren · 16 followers</sub></td>
-<td align="right"><b>3,872</b></td>
-<td align="right">3,378</td>
-<td align="right">420</td>
-<td align="right">14</td>
-<td align="right">25</td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/Tokiarivelo"><img src="https://avatars.githubusercontent.com/u/37537133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tokiarivelo"><b>Andriamandroso Tokiarivelo Anjaniaina</b></a><br><sub>&#64;Tokiarivelo · 2 followers</sub></td>
 <td align="right"><b>3,730</b></td>
 <td align="right">3,291</td>
@@ -124,7 +115,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/Dokja620"><img src="https://avatars.githubusercontent.com/u/126552855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dokja620"><b>Axel RAKOTOARIVAO</b></a><br><sub>&#64;Dokja620 · 18 followers</sub></td>
 <td align="right"><b>3,331</b></td>
 <td align="right">3,269</td>
@@ -133,13 +124,22 @@
 <td align="right">47</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavFilsDev"><b>F. Miharisoa David Fils RATIANDRAIBE</b></a><br><sub>&#64;DavFilsDev · 621 followers</sub></td>
 <td align="right"><b>3,289</b></td>
 <td align="right">2,990</td>
 <td align="right">239</td>
 <td align="right">8</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/colombefioren"><img src="https://avatars.githubusercontent.com/u/201452599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colombefioren"><b>COCO</b></a><br><sub>&#64;colombefioren · 16 followers</sub></td>
+<td align="right"><b>3,241</b></td>
+<td align="right">2,763</td>
+<td align="right">407</td>
+<td align="right">14</td>
+<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/NajoroRabiaza"><img src="https://avatars.githubusercontent.com/u/152031478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NajoroRabiaza"><b>Amboara RAJAONARILALA</b></a><br><sub>&#64;NajoroRabiaza · 209 followers</sub></td>
+<td><a href="https://github.com/NajoroRabiaza"><img src="https://avatars.githubusercontent.com/u/152031478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NajoroRabiaza"><b>Amboara RAJAONARILALA</b></a><br><sub>&#64;NajoroRabiaza · 206 followers</sub></td>
 <td align="right"><b>881</b></td>
 <td align="right">837</td>
 <td align="right">24</td>
@@ -1267,10 +1267,10 @@
 | 423 | [Rova](https://github.com/RovaFitia) <sub>&#64;RovaFitia</sub> | **134** | 105 | 25 | 0 | 0 |
 | 424 | [Dilan Lock](https://github.com/eurene5) <sub>&#64;eurene5</sub> | **134** | 90 | 41 | 0 | 0 |
 | 425 | [Bodo Hugo Barwich](https://github.com/bodo-hugo-barwich) <sub>&#64;bodo-hugo-barwich</sub> | **134** | 88 | 15 | 0 | 28 |
-| 426 | [TSARATSIRY Nekena Juliano Gabri](https://github.com/eXen54) <sub>&#64;eXen54</sub> | **133** | 104 | 24 | 0 | 0 |
-| 427 | [Mbola Fy ANDRIATSIKETRAKARIVONINDRIAKA](https://github.com/MbolafyDev) <sub>&#64;MbolafyDev</sub> | **132** | 127 | 0 | 0 | 0 |
-| 428 | [Seraphin-26](https://github.com/Seraphin-26) <sub>&#64;Seraphin-26</sub> | **132** | 109 | 4 | 0 | 0 |
-| 429 | [Ezra](https://github.com/Ezdev2) <sub>&#64;Ezdev2</sub> | **131** | 115 | 2 | 0 | 0 |
+| 426 | [Ezra](https://github.com/Ezdev2) <sub>&#64;Ezdev2</sub> | **133** | 115 | 2 | 0 | 0 |
+| 427 | [TSARATSIRY Nekena Juliano Gabri](https://github.com/eXen54) <sub>&#64;eXen54</sub> | **133** | 104 | 24 | 0 | 0 |
+| 428 | [Mbola Fy ANDRIATSIKETRAKARIVONINDRIAKA](https://github.com/MbolafyDev) <sub>&#64;MbolafyDev</sub> | **132** | 127 | 0 | 0 | 0 |
+| 429 | [Seraphin-26](https://github.com/Seraphin-26) <sub>&#64;Seraphin-26</sub> | **132** | 109 | 4 | 0 | 0 |
 | 430 | [Lahatra Rajaonarison](https://github.com/Laatr34) <sub>&#64;Laatr34</sub> | **131** | 113 | 8 | 1 | 0 |
 | 431 | [FREJALIE Joavy Ursulos](https://github.com/Ursulos) <sub>&#64;Ursulos</sub> | **131** | 96 | 0 | 0 | 0 |
 | 432 | [ANDRIANANTENAINA Angelo](https://github.com/ANDRIANANTENAINA001Angelo) <sub>&#64;ANDRIANANTENAINA001Angelo</sub> | **130** | 96 | 29 | 0 | 0 |
@@ -1874,9 +1874,9 @@
 | 4 | [Antsa Malala RANIRIAMANJAKA](https://github.com/raantss18) <sub>&#64;raantss18</sub> | **436** | #15 |
 | 5 | [Josoa Vonjiniaina](https://github.com/josoavj) <sub>&#64;josoavj</sub> | **430** | #2 |
 | 6 | [Lova Andriarimalala](https://github.com/Xpirix) <sub>&#64;Xpirix</sub> | **423** | #8 |
-| 7 | [COCO](https://github.com/colombefioren) <sub>&#64;colombefioren</sub> | **420** | #10 |
-| 8 | [Antonio](https://github.com/MamitianaAntonio) <sub>&#64;MamitianaAntonio</sub> | **412** | #37 |
-| 9 | [Andriamandroso Tokiarivelo Anjaniaina](https://github.com/Tokiarivelo) <sub>&#64;Tokiarivelo</sub> | **404** | #11 |
+| 7 | [Antonio](https://github.com/MamitianaAntonio) <sub>&#64;MamitianaAntonio</sub> | **412** | #37 |
+| 8 | [COCO](https://github.com/colombefioren) <sub>&#64;colombefioren</sub> | **407** | #13 |
+| 9 | [Andriamandroso Tokiarivelo Anjaniaina](https://github.com/Tokiarivelo) <sub>&#64;Tokiarivelo</sub> | **404** | #10 |
 | 10 | [Christo Razafimanga](https://github.com/bossnare) <sub>&#64;bossnare</sub> | **388** | #32 |
 
 </details>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,435 of 2,020 discovered developers (585 awaiting measurement).
+- **Measured:** 1,437 of 2,018 discovered developers (581 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 127 of 174 in round 1.

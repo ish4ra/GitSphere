@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/rjeyDev"><img src="https://avatars.githubusercontent.com/u/86358842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rjeyDev"><b>Rasul Jumaniyazov</b></a><br><sub>&#64;rjeyDev · 4 followers</sub></td>
-<td align="right"><b>401</b></td>
-<td align="right">346</td>
+<td align="right"><b>406</b></td>
+<td align="right">351</td>
 <td align="right">52</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/atageldi194229"><img src="https://avatars.githubusercontent.com/u/75357565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atageldi194229"><b>Atageldi</b></a><br><sub>&#64;atageldi194229 · 63 followers</sub></td>
+<td><a href="https://github.com/atageldi194229"><img src="https://avatars.githubusercontent.com/u/75357565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atageldi194229"><b>Atageldi</b></a><br><sub>&#64;atageldi194229 · 62 followers</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">366</td>
 <td align="right">0</td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/northernwolf00"><img src="https://avatars.githubusercontent.com/u/95754874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/northernwolf00"><b>Googa Dev</b></a><br><sub>&#64;northernwolf00 · 46 followers</sub></td>
+<td><a href="https://github.com/northernwolf00"><img src="https://avatars.githubusercontent.com/u/95754874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/northernwolf00"><b>Googa Dev</b></a><br><sub>&#64;northernwolf00 · 45 followers</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">232</td>
 <td align="right">39</td>
@@ -279,9 +279,9 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/berdimyradov"><img src="https://avatars.githubusercontent.com/u/11317096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berdimyradov"><b>Berdimyradov Kerim</b></a><br><sub>&#64;berdimyradov · 24 followers</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">228</td>
-<td align="right">2</td>
+<td align="right"><b>229</b></td>
+<td align="right">226</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -548,15 +548,6 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/Ysmayylow01"><img src="https://avatars.githubusercontent.com/u/134132084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ysmayylow01"><b>Ysmayylow Merdan</b></a><br><sub>&#64;Ysmayylow01 · 2 followers</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">79</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/nazarovberdi"><img src="https://avatars.githubusercontent.com/u/87562105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazarovberdi"><b>Berdimyrat</b></a><br><sub>&#64;nazarovberdi · 20 followers</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">104</td>
@@ -565,10 +556,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/milkaxq"><img src="https://avatars.githubusercontent.com/u/81508021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milkaxq"><b>Eziz</b></a><br><sub>&#64;milkaxq · 18 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">102</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/Ysmayylow01"><img src="https://avatars.githubusercontent.com/u/134132084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ysmayylow01"><b>Ysmayylow Merdan</b></a><br><sub>&#64;Ysmayylow01 · 2 followers</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">75</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

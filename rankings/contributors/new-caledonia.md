@@ -179,6 +179,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/olivierruineau"><img src="https://avatars.githubusercontent.com/u/16587903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olivierruineau"><b>Olivier Ruineau</b></a><br><sub>&#64;olivierruineau · 1 followers</sub></td>
+<td align="right"><b>322</b></td>
+<td align="right">281</td>
+<td align="right">36</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/ellisp"><img src="https://avatars.githubusercontent.com/u/5740570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ellisp"><b>Peter Ellis</b></a><br><sub>&#64;ellisp · 236 followers</sub></td>
 <td align="right"><b>304</b></td>
 <td align="right">281</td>
@@ -187,7 +196,7 @@
 <td align="right">16</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/maximcuynat"><img src="https://avatars.githubusercontent.com/u/93578199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximcuynat"><b>Maxim</b></a><br><sub>&#64;maximcuynat · 5 followers</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">232</td>
@@ -196,20 +205,11 @@
 <td align="right">34</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Humira40mg"><img src="https://avatars.githubusercontent.com/u/174679547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Humira40mg"><b>JoKSo</b></a><br><sub>&#64;Humira40mg · 1 followers</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">123</td>
 <td align="right">77</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/olivierruineau"><img src="https://avatars.githubusercontent.com/u/16587903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olivierruineau"><b>Olivier Ruineau</b></a><br><sub>&#64;olivierruineau · 1 followers</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">159</td>
-<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -251,8 +251,8 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/Techktr"><img src="https://avatars.githubusercontent.com/u/157088235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Techktr"><b>Kevin</b></a><br><sub>&#64;Techktr · 0 followers</sub></td>
-<td align="right"><b>114</b></td>
+<td><a href="https://github.com/Esncminas"><img src="https://avatars.githubusercontent.com/u/266931103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Esncminas"><b>DUCTANE Adrien</b></a><br><sub>&#64;Esncminas · 1 followers</sub></td>
+<td align="right"><b>108</b></td>
 <td align="right">105</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -260,9 +260,9 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Esncminas"><img src="https://avatars.githubusercontent.com/u/266931103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Esncminas"><b>DUCTANE Adrien</b></a><br><sub>&#64;Esncminas · 1 followers</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">105</td>
+<td><a href="https://github.com/Techktr"><img src="https://avatars.githubusercontent.com/u/157088235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Techktr"><b>Kevin</b></a><br><sub>&#64;Techktr · 0 followers</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">99</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -279,8 +279,8 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/tguyader"><img src="https://avatars.githubusercontent.com/u/84302977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tguyader"><b>Thomas Guyader</b></a><br><sub>&#64;tguyader · 1 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">65</td>
+<td align="right"><b>91</b></td>
+<td align="right">67</td>
 <td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -987,7 +987,7 @@
 | 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **237** | #7 |
 | 6 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **136** | #12 |
 | 7 | [Guillaume COURTOT](https://github.com/Nem0oo) <sub>&#64;Nem0oo</sub> | **108** | #11 |
-| 8 | [JoKSo](https://github.com/Humira40mg) <sub>&#64;Humira40mg</sub> | **77** | #20 |
+| 8 | [JoKSo](https://github.com/Humira40mg) <sub>&#64;Humira40mg</sub> | **77** | #21 |
 | 9 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **59** | #9 |
 | 10 | [tom333](https://github.com/tom333) <sub>&#64;tom333</sub> | **49** | #6 |
 
@@ -1021,9 +1021,9 @@
 | 🥉 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **248** | #7 |
 | 4 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **152** | #5 |
 | 5 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **44** | #10 |
-| 6 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #19 |
+| 6 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #20 |
 | 7 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **19** | #9 |
-| 8 | [Peter Ellis](https://github.com/ellisp) <sub>&#64;ellisp</sub> | **16** | #18 |
+| 8 | [Peter Ellis](https://github.com/ellisp) <sub>&#64;ellisp</sub> | **16** | #19 |
 | 9 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **15** | #39 |
 | 10 | [Julien](https://github.com/Julien-Fruteau) <sub>&#64;Julien-Fruteau</sub> | **11** | #25 |
 

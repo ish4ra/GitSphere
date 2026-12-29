@@ -378,8 +378,8 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/FebryanShino"><img src="https://avatars.githubusercontent.com/u/49833582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FebryanShino"><b>FebryanS</b></a><br><sub>&#64;FebryanShino · 1 followers</sub></td>
-<td align="right"><b>345</b></td>
-<td align="right">341</td>
+<td align="right"><b>346</b></td>
+<td align="right">342</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -566,19 +566,19 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/mesqme"><img src="https://avatars.githubusercontent.com/u/33297177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mesqme"><b>mesq</b></a><br><sub>&#64;mesqme · 54 followers</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">206</td>
-<td align="right">5</td>
+<td><a href="https://github.com/George-102"><img src="https://avatars.githubusercontent.com/u/182461099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/George-102"><b>Christopher Chang</b></a><br><sub>&#64;George-102 · 5 followers</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">227</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/George-102"><img src="https://avatars.githubusercontent.com/u/182461099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/George-102"><b>Christopher Chang</b></a><br><sub>&#64;George-102 · 5 followers</sub></td>
-<td align="right"><b>214</b></td>
-<td align="right">201</td>
-<td align="right">1</td>
+<td><a href="https://github.com/mesqme"><img src="https://avatars.githubusercontent.com/u/33297177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mesqme"><b>mesq</b></a><br><sub>&#64;mesqme · 54 followers</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">206</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -1011,7 +1011,7 @@
 | 369 | [Azim Khasanov](https://github.com/AxM133) <sub>&#64;AxM133</sub> | **5** | 37 | <sub>Tajikistan, Dushanbe</sub> |
 | 370 | [Mansurkhoja Temirkhojaev](https://github.com/mansurkhoja) <sub>&#64;mansurkhoja</sub> | **5** | 36 | <sub>Tajikistan</sub> |
 | 371 | [Habibullo Gulov](https://github.com/HabibGulov) <sub>&#64;HabibGulov</sub> | **5** | 33 | <sub>Dushanbe, Tajikistan</sub> |
-| 372 | [Davlatzoda Amirjon](https://github.com/AmirjonFff) <sub>&#64;AmirjonFff</sub> | **5** | 24 | <sub>Dushanbe</sub> |
+| 372 | [Davlatzoda Amirjon](https://github.com/AmirjonFff) <sub>&#64;AmirjonFff</sub> | **5** | 25 | <sub>Dushanbe</sub> |
 | 373 | [Danila Galchanskiy](https://github.com/GaLcHaNsKi) <sub>&#64;GaLcHaNsKi</sub> | **5** | 24 | <sub>Dushanbe</sub> |
 | 374 | [Isfandiyor Zabirov](https://github.com/Isfandiyor-Zabirov) <sub>&#64;Isfandiyor-Zabirov</sub> | **5** | 22 | <sub>Dushanbe, Tajikistan</sub> |
 | 375 | [Naimjon](https://github.com/Naimjonsky) <sub>&#64;Naimjonsky</sub> | **5** | 19 | <sub>Gulistan, Sughd, Tajikistan</sub> |

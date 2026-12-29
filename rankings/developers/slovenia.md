@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/itechdom"><img src="https://avatars.githubusercontent.com/u/12499719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itechdom"><b>Osama Alghanmi</b></a><br><sub>&#64;itechdom</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">67</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>

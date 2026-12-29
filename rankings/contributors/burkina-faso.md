@@ -13,19 +13,28 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>597</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>597</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BF.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>24 Dec 2025</b> to <b>24 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>29 Dec 2025</b> to <b>29 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Y4NN777"><b>Ragnang-Newende Yanis Axel DABO</b></a><br><sub>&#64;Y4NN777 · 118 followers</sub></td>
+<td align="right"><b>4,794</b></td>
+<td align="right">4,210</td>
+<td align="right">418</td>
+<td align="right">16</td>
+<td align="right">94</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ouali-nat"><img src="https://avatars.githubusercontent.com/u/224253015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouali-nat"><b>Kevin OUALI</b></a><br><sub>&#64;ouali-nat · 0 followers</sub></td>
 <td align="right"><b>4,288</b></td>
 <td align="right">3,969</td>
@@ -34,28 +43,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">🥈</td>
-<td><a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Y4NN777"><b>Ragnang-Newende Yanis Axel DABO</b></a><br><sub>&#64;Y4NN777 · 118 followers</sub></td>
-<td align="right"><b>4,080</b></td>
-<td align="right">3,574</td>
-<td align="right">345</td>
-<td align="right">15</td>
-<td align="right">94</td>
-</tr>
-<tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/spwoodcock"><img src="https://avatars.githubusercontent.com/u/78538841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spwoodcock"><b>Sam</b></a><br><sub>&#64;spwoodcock · 69 followers</sub></td>
-<td align="right"><b>4,020</b></td>
-<td align="right">3,303</td>
-<td align="right">193</td>
-<td align="right">185</td>
-<td align="right">296</td>
+<td align="right"><b>4,003</b></td>
+<td align="right">3,286</td>
+<td align="right">192</td>
+<td align="right">188</td>
+<td align="right">294</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/tky0065"><img src="https://avatars.githubusercontent.com/u/90393229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tky0065"><b>Enokdev</b></a><br><sub>&#64;tky0065 · 5 followers</sub></td>
-<td align="right"><b>2,674</b></td>
-<td align="right">2,475</td>
+<td align="right"><b>2,620</b></td>
+<td align="right">2,422</td>
 <td align="right">31</td>
 <td align="right">0</td>
 <td align="right">148</td>
@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/traoreera"><b>Eliezer Traore</b></a><br><sub>&#64;traoreera · 13 followers</sub></td>
-<td align="right"><b>1,812</b></td>
-<td align="right">1,266</td>
-<td align="right">412</td>
+<td align="right"><b>1,973</b></td>
+<td align="right">1,394</td>
+<td align="right">444</td>
 <td align="right">1</td>
 <td align="right">90</td>
 </tr>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Kodek-10"><img src="https://avatars.githubusercontent.com/u/212634139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kodek-10"><b>Israel Wa Nzambi NKUNA</b></a><br><sub>&#64;Kodek-10 · 17 followers</sub></td>
+<td><a href="https://github.com/Kodek-10"><img src="https://avatars.githubusercontent.com/u/212634139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kodek-10"><b>Israel Wa Nzambi NKUNA</b></a><br><sub>&#64;Kodek-10 · 18 followers</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">263</td>
 <td align="right">56</td>
@@ -1458,10 +1458,10 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [BÊMALERA TOUSSAINT KOURA](https://github.com/kouratoussaint) <sub>&#64;kouratoussaint</sub> | **572** | #11 |
-| 🥈 | [Eliezer Traore](https://github.com/traoreera) <sub>&#64;traoreera</sub> | **412** | #5 |
-| 🥉 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **345** | #2 |
-| 4 | [Kevin OUALI](https://github.com/ouali-nat) <sub>&#64;ouali-nat</sub> | **306** | #1 |
-| 5 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **193** | #3 |
+| 🥈 | [Eliezer Traore](https://github.com/traoreera) <sub>&#64;traoreera</sub> | **444** | #5 |
+| 🥉 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **418** | #1 |
+| 4 | [Kevin OUALI](https://github.com/ouali-nat) <sub>&#64;ouali-nat</sub> | **306** | #2 |
+| 5 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **192** | #3 |
 | 6 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **192** | #9 |
 | 7 | [ISSA HAMADOU DICKO](https://github.com/issadicko) <sub>&#64;issadicko</sub> | **144** | #35 |
 | 8 | [Idogo Emmanuel Azhoulougou](https://github.com/Emma226bf) <sub>&#64;Emma226bf</sub> | **135** | #28 |
@@ -1475,10 +1475,10 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **185** | #3 |
+| 🥇 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **188** | #3 |
 | 🥈 | [Dalyo Sid Ousmane OURBA](https://github.com/dalyo) <sub>&#64;dalyo</sub> | **40** | #157 |
 | 🥉 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **21** | #9 |
-| 4 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **15** | #2 |
+| 4 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **16** | #1 |
 | 5 | [Wendtoin Filomène Tania ZABRE](https://github.com/TaniaW777) <sub>&#64;TaniaW777</sub> | **15** | #18 |
 | 6 | [Eliel Gmiminou Koni COULIBALY](https://github.com/Cooleliel) <sub>&#64;Cooleliel</sub> | **14** | #43 |
 | 7 | [Pankassi Jean-Louis Rayane BICABA](https://github.com/PANK4SS) <sub>&#64;PANK4SS</sub> | **9** | #15 |
@@ -1493,9 +1493,9 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **296** | #3 |
+| 🥇 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **294** | #3 |
 | 🥈 | [Enokdev](https://github.com/tky0065) <sub>&#64;tky0065</sub> | **148** | #4 |
-| 🥉 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **94** | #2 |
+| 🥉 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **94** | #1 |
 | 4 | [Eliezer Traore](https://github.com/traoreera) <sub>&#64;traoreera</sub> | **90** | #5 |
 | 5 | [Zangafigué Mathias TRAORE](https://github.com/Zangafigue) <sub>&#64;Zangafigue</sub> | **79** | #19 |
 | 6 | [koanda chekib](https://github.com/jomvick) <sub>&#64;jomvick</sub> | **68** | #12 |

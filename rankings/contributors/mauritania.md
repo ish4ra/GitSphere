@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/sidi-maadh"><img src="https://avatars.githubusercontent.com/u/155539380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidi-maadh"><b>Sidi Maadh</b></a><br><sub>&#64;sidi-maadh · 5 followers</sub></td>
-<td align="right"><b>398</b></td>
-<td align="right">393</td>
+<td align="right"><b>400</b></td>
+<td align="right">395</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Zeini-23025"><img src="https://avatars.githubusercontent.com/u/191736460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeini-23025"><b>Zeini Cheikh</b></a><br><sub>&#64;Zeini-23025 · 201 followers</sub></td>
+<td><a href="https://github.com/Zeini-23025"><img src="https://avatars.githubusercontent.com/u/191736460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeini-23025"><b>Zeini Cheikh</b></a><br><sub>&#64;Zeini-23025 · 202 followers</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">262</td>
 <td align="right">49</td>
@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/MdMahmoudSaid"><img src="https://avatars.githubusercontent.com/u/197679762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MdMahmoudSaid"><b>Mohamed Mahmoud Said</b></a><br><sub>&#64;MdMahmoudSaid · 27 followers</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">135</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/aadeina"><img src="https://avatars.githubusercontent.com/u/100243770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aadeina"><b>Amar</b></a><br><sub>&#64;aadeina · 15 followers</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">101</td>
@@ -277,20 +286,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/saeedbark"><img src="https://avatars.githubusercontent.com/u/109968682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saeedbark"><b>Saeed Bark</b></a><br><sub>&#64;saeedbark · 3 followers</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">105</td>
 <td align="right">31</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/MdMahmoudSaid"><img src="https://avatars.githubusercontent.com/u/197679762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MdMahmoudSaid"><b>Mohamed Mahmoud Said</b></a><br><sub>&#64;MdMahmoudSaid · 27 followers</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">127</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1115,9 +1115,9 @@
 | 4 | [BABA AHMED EL BEKAY](https://github.com/TheRootBaba) <sub>&#64;TheRootBaba</sub> | **97** | #4 |
 | 5 | [Amar](https://github.com/amarjedou1993) <sub>&#64;amarjedou1993</sub> | **84** | #18 |
 | 6 | [Zeini Cheikh](https://github.com/Zeini-23025) <sub>&#64;Zeini-23025</sub> | **49** | #15 |
-| 7 | [Amar](https://github.com/aadeina) <sub>&#64;aadeina</sub> | **35** | #28 |
+| 7 | [Amar](https://github.com/aadeina) <sub>&#64;aadeina</sub> | **35** | #29 |
 | 8 | [Mohamed El Moctarval](https://github.com/MouhamedMoukhtarval) <sub>&#64;MouhamedMoukhtarval</sub> | **32** | #32 |
-| 9 | [Saeed Bark](https://github.com/saeedbark) <sub>&#64;saeedbark</sub> | **31** | #29 |
+| 9 | [Saeed Bark](https://github.com/saeedbark) <sub>&#64;saeedbark</sub> | **31** | #30 |
 | 10 | [Lhacen Med](https://github.com/LhacenMed) <sub>&#64;LhacenMed</sub> | **30** | #3 |
 
 </details>
@@ -1132,7 +1132,7 @@
 | 🥉 | [FOFANA BAKARY](https://github.com/FOFANA12) <sub>&#64;FOFANA12</sub> | **2** | #25 |
 | 4 | [Elhadj Malick Ndiaye](https://github.com/Th3-attacker) <sub>&#64;Th3-attacker</sub> | **1** | #2 |
 | 5 | [BABA AHMED EL BEKAY](https://github.com/TheRootBaba) <sub>&#64;TheRootBaba</sub> | **1** | #4 |
-| 6 | [Amar](https://github.com/aadeina) <sub>&#64;aadeina</sub> | **1** | #28 |
+| 6 | [Amar](https://github.com/aadeina) <sub>&#64;aadeina</sub> | **1** | #29 |
 | 7 | [Mohamed El Moctarval](https://github.com/MouhamedMoukhtarval) <sub>&#64;MouhamedMoukhtarval</sub> | **1** | #32 |
 | 8 | [Iyehah Hacen](https://github.com/iyehah) <sub>&#64;iyehah</sub> | **1** | #37 |
 | 9 | [Oumoukelthoum Sidenna](https://github.com/osidenna) <sub>&#64;osidenna</sub> | **1** | #178 |

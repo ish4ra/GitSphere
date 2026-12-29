@@ -87,24 +87,24 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/I3lackExo"><img src="https://avatars.githubusercontent.com/u/93016443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/I3lackExo"><b>I3lackExo.</b></a><br><sub>&#64;I3lackExo</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Ewa, Nauru</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/rabbitwolfder"><img src="https://avatars.githubusercontent.com/u/181531055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rabbitwolfder"><b>rabbitwolfder</b></a><br><sub>&#64;rabbitwolfder</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Nauru (NR)</sub></td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/goosenote"><img src="https://avatars.githubusercontent.com/u/195941643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goosenote"><b>peristeronic</b></a><br><sub>&#64;goosenote</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>nauru</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/I3lackExo"><img src="https://avatars.githubusercontent.com/u/93016443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/I3lackExo"><b>I3lackExo.</b></a><br><sub>&#64;I3lackExo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Ewa, Nauru</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>

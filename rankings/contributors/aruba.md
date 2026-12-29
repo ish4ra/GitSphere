@@ -54,23 +54,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/EstherPlomp"><img src="https://avatars.githubusercontent.com/u/46314469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EstherPlomp"><b>Esther Plomp</b></a><br><sub>&#64;EstherPlomp · 70 followers</sub></td>
-<td align="right"><b>299</b></td>
+<td align="right"><b>303</b></td>
 <td align="right">247</td>
-<td align="right">23</td>
+<td align="right">27</td>
 <td align="right">21</td>
 <td align="right">6</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/AquaPEaches"><img src="https://avatars.githubusercontent.com/u/85019357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AquaPEaches"><b>Aqua</b></a><br><sub>&#64;AquaPEaches · 0 followers</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">61</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/alejandraco0109"><img src="https://avatars.githubusercontent.com/u/234026545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejandraco0109"><b>alejandraco0109</b></a><br><sub>&#64;alejandraco0109 · 1 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">57</td>
@@ -79,22 +70,31 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">6</td>
+<td><a href="https://github.com/AquaPEaches"><img src="https://avatars.githubusercontent.com/u/85019357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AquaPEaches"><b>Aqua</b></a><br><sub>&#64;AquaPEaches · 0 followers</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">58</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">7</td>
+<td><a href="https://github.com/GeraldR12"><img src="https://avatars.githubusercontent.com/u/62218042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeraldR12"><b>Nathan R</b></a><br><sub>&#64;GeraldR12 · 1 followers</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">47</td>
+<td align="right">3</td>
+<td align="right">1</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/ahwanulm"><img src="https://avatars.githubusercontent.com/u/9336680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahwanulm"><b>ahwanulm</b></a><br><sub>&#64;ahwanulm · 7 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">37</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/GeraldR12"><img src="https://avatars.githubusercontent.com/u/62218042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeraldR12"><b>Nathan R</b></a><br><sub>&#64;GeraldR12 · 1 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">44</td>
-<td align="right">3</td>
-<td align="right">1</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -493,15 +493,15 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **23** | #4 |
+| 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **27** | #4 |
 | 🥈 | [Wesley Schwengle](https://github.com/waterkip) <sub>&#64;waterkip</sub> | **12** | #9 |
 | 🥉 | [Willem4130](https://github.com/willem4130) <sub>&#64;willem4130</sub> | **9** | #3 |
 | 4 | [Cristian Soto Garcia](https://github.com/cristiansotogarciaxatech) <sub>&#64;cristiansotogarciaxatech</sub> | **9** | #16 |
-| 5 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **3** | #8 |
+| 5 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **3** | #7 |
 | 6 | [Brewyn Frederick Espinal Mercado](https://github.com/XBrewyn) <sub>&#64;XBrewyn</sub> | **2** | #17 |
 | 7 | [Alan A.](https://github.com/aarends) <sub>&#64;aarends</sub> | **2** | #36 |
-| 8 | [Aqua](https://github.com/AquaPEaches) <sub>&#64;AquaPEaches</sub> | **1** | #5 |
-| 9 | [ahwanulm](https://github.com/ahwanulm) <sub>&#64;ahwanulm</sub> | **1** | #7 |
+| 8 | [Aqua](https://github.com/AquaPEaches) <sub>&#64;AquaPEaches</sub> | **1** | #6 |
+| 9 | [ahwanulm](https://github.com/ahwanulm) <sub>&#64;ahwanulm</sub> | **1** | #8 |
 | 10 | [Derwin Tromp](https://github.com/Vortex93) <sub>&#64;Vortex93</sub> | **1** | #12 |
 
 </details>
@@ -513,7 +513,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **21** | #4 |
 | 🥈 | [Wesley Schwengle](https://github.com/waterkip) <sub>&#64;waterkip</sub> | **10** | #9 |
-| 🥉 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **1** | #8 |
+| 🥉 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **1** | #7 |
 
 </details>
 
@@ -525,7 +525,7 @@
 | 🥇 | [Wesley Schwengle](https://github.com/waterkip) <sub>&#64;waterkip</sub> | **15** | #9 |
 | 🥈 | [Cristian Soto Garcia](https://github.com/cristiansotogarciaxatech) <sub>&#64;cristiansotogarciaxatech</sub> | **7** | #16 |
 | 🥉 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **6** | #4 |
-| 4 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **5** | #8 |
+| 4 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **5** | #7 |
 | 5 | [Stephan Zaat](https://github.com/StephanZaat) <sub>&#64;StephanZaat</sub> | **3** | #31 |
 | 6 | [N21](https://github.com/Antoine0823) <sub>&#64;Antoine0823</sub> | **3** | #32 |
 | 7 | [Gabriel Arturo Machado Sanchez](https://github.com/gams007) <sub>&#64;gams007</sub> | **3** | #33 |

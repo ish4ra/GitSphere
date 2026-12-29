@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/TgkCapture"><img src="https://avatars.githubusercontent.com/u/71700867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TgkCapture"><b>tgkcapture</b></a><br><sub>&#64;TgkCapture</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">42</td>
-<td><sub>Blantyre, Malawi.</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/PreciousNyasulu"><img src="https://avatars.githubusercontent.com/u/62704803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PreciousNyasulu"><b>Precious Nyasulu</b></a><br><sub>&#64;PreciousNyasulu</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">39</td>
 <td><sub>Blantyre, Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/TgkCapture"><img src="https://avatars.githubusercontent.com/u/71700867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TgkCapture"><b>tgkcapture</b></a><br><sub>&#64;TgkCapture</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">42</td>
+<td><sub>Blantyre, Malawi.</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -248,66 +248,66 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/zikani"><img src="https://avatars.githubusercontent.com/u/46520540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zikani"><b>Zikani singini</b></a><br><sub>&#64;zikani</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">20</td>
-<td><sub>Malawi, Mzuzu</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/Victor-M16"><img src="https://avatars.githubusercontent.com/u/128779558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Victor-M16"><b>Victor Mjimapemba</b></a><br><sub>&#64;Victor-M16</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">18</td>
 <td><sub>Malawi, Blantyre</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/sevenreup"><img src="https://avatars.githubusercontent.com/u/17128598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sevenreup"><b>Christopher Seven Phiri</b></a><br><sub>&#64;sevenreup</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">75</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/JimmyXtesla"><img src="https://avatars.githubusercontent.com/u/152719966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmyXtesla"><b>Jimmy Banda</b></a><br><sub>&#64;JimmyXtesla</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">41</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/KentChunga"><img src="https://avatars.githubusercontent.com/u/76561724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KentChunga"><b>Phil</b></a><br><sub>&#64;KentChunga</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">11</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Cyber-prince-k"><img src="https://avatars.githubusercontent.com/u/174652779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cyber-prince-k"><b>Prince Adams Kamanga</b></a><br><sub>&#64;Cyber-prince-k</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">17</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Bright-Phiri"><img src="https://avatars.githubusercontent.com/u/75673222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bright-Phiri"><b>Bright Issah</b></a><br><sub>&#64;Bright-Phiri</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">32</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/dnlmgwi"><img src="https://avatars.githubusercontent.com/u/54575392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnlmgwi"><b>Daniel P. Mgawi</b></a><br><sub>&#64;dnlmgwi</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">33</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Mzala123"><img src="https://avatars.githubusercontent.com/u/75846202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mzala123"><b>Mtende J Mwanza</b></a><br><sub>&#64;Mzala123</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">22</td>
 <td><sub>Lilongwe, Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/zikani"><img src="https://avatars.githubusercontent.com/u/46520540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zikani"><b>Zikani singini</b></a><br><sub>&#64;zikani</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">20</td>
+<td><sub>Malawi, Mzuzu</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>

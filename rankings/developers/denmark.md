@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jdah"><img src="https://avatars.githubusercontent.com/u/20308439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdah"><b>jdh</b></a><br><sub>&#64;jdah</sub></td>
-<td align="right"><b>7,279</b></td>
+<td align="right"><b>7,278</b></td>
 <td align="right">18</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -818,14 +818,14 @@
 | 184 | [Peter Brinck](https://github.com/peterbrinck) <sub>&#64;peterbrinck</sub> | **205** | 30 | <sub>Denmark</sub> |
 | 185 | [Behzad Motaghi](https://github.com/Motaghi) <sub>&#64;Motaghi</sub> | **204** | 27 | <sub>Vejle, Denmark</sub> |
 | 186 | [Apoorva Joshi](https://github.com/ApoorvaJ) <sub>&#64;ApoorvaJ</sub> | **204** | 14 | <sub>Copenhagen</sub> |
-| 187 | [Ali Reza Khazali](https://github.com/khazali) <sub>&#64;khazali</sub> | **203** | 23 | <sub>Copenhagen, Denmark</sub> |
-| 188 | [Differential Machine Learning by Brian…](https://github.com/differential-machine-learning) <sub>&#64;differential-machine-learning</sub> | **203** | 2 | <sub>Copenhagen</sub> |
-| 189 | [Kenny Levinsen](https://github.com/kennylevinsen) <sub>&#64;kennylevinsen</sub> | **202** | 134 | <sub>Copenhagen, Denmark</sub> |
-| 190 | [Henrik Brix Andersen](https://github.com/henrikbrixandersen) <sub>&#64;henrikbrixandersen</sub> | **202** | 63 | <sub>Aarhus, Denmark</sub> |
-| 191 | [Martin Gausby](https://github.com/gausby) <sub>&#64;gausby</sub> | **200** | 110 | <sub>Copenhagen, Denmark</sub> |
-| 192 | [Aske Simon Christensen](https://github.com/askeksa) <sub>&#64;askeksa</sub> | **200** | 22 | <sub>Aarhus, Denmark</sub> |
-| 193 | [Asif Khan Chowdhury](https://github.com/abuasifkhan) <sub>&#64;abuasifkhan</sub> | **199** | 72 | <sub>Copenhagen, Denmark</sub> |
-| 194 | [Florian Echtler](https://github.com/floe) <sub>&#64;floe</sub> | **199** | 49 | <sub>Aalborg, Denmark</sub> |
+| 187 | [Differential Machine Learning by Brian…](https://github.com/differential-machine-learning) <sub>&#64;differential-machine-learning</sub> | **203** | 2 | <sub>Copenhagen</sub> |
+| 188 | [Kenny Levinsen](https://github.com/kennylevinsen) <sub>&#64;kennylevinsen</sub> | **202** | 134 | <sub>Copenhagen, Denmark</sub> |
+| 189 | [Henrik Brix Andersen](https://github.com/henrikbrixandersen) <sub>&#64;henrikbrixandersen</sub> | **202** | 63 | <sub>Aarhus, Denmark</sub> |
+| 190 | [Martin Gausby](https://github.com/gausby) <sub>&#64;gausby</sub> | **200** | 110 | <sub>Copenhagen, Denmark</sub> |
+| 191 | [Aske Simon Christensen](https://github.com/askeksa) <sub>&#64;askeksa</sub> | **200** | 22 | <sub>Aarhus, Denmark</sub> |
+| 192 | [Asif Khan Chowdhury](https://github.com/abuasifkhan) <sub>&#64;abuasifkhan</sub> | **199** | 72 | <sub>Copenhagen, Denmark</sub> |
+| 193 | [Florian Echtler](https://github.com/floe) <sub>&#64;floe</sub> | **199** | 49 | <sub>Aalborg, Denmark</sub> |
+| 194 | [Ali Reza Khazali](https://github.com/khazali) <sub>&#64;khazali</sub> | **198** | 23 | <sub>Copenhagen, Denmark</sub> |
 | 195 | [Antoine Kirk](https://github.com/toin0u) <sub>&#64;toin0u</sub> | **197** | 54 | <sub>Copenhagen</sub> |
 | 196 | [Per Nielsen Tikær](https://github.com/pernielsentikaer) <sub>&#64;pernielsentikaer</sub> | **195** | 28 | <sub>Randers, Denmark</sub> |
 | 197 | [Kevin Simper](https://github.com/kevinsimper) <sub>&#64;kevinsimper</sub> | **193** | 317 | <sub>Copenhagen, Denmark</sub> |
@@ -834,7 +834,7 @@
 | 200 | [DaveOps](https://github.com/davejfranco) <sub>&#64;davejfranco</sub> | **191** | 104 | <sub>Copenhagen, Denmark</sub> |
 | 201 | [Sebastian Rindom](https://github.com/srindom) <sub>&#64;srindom</sub> | **191** | 23 | <sub>Copenhagen, DK</sub> |
 | 202 | [Ali A Eftekhari](https://github.com/simulkade) <sub>&#64;simulkade</sub> | **190** | 49 | <sub>Lyngby</sub> |
-| 203 | [Brian Abbott](https://github.com/briancabbott) <sub>&#64;briancabbott</sub> | **187** | 204 | <sub>Aarhus, DK</sub> |
+| 203 | [Brian Abbott](https://github.com/briancabbott) <sub>&#64;briancabbott</sub> | **188** | 204 | <sub>Aarhus, DK</sub> |
 | 204 | [stramit](https://github.com/stramit) <sub>&#64;stramit</sub> | **187** | 5 | <sub>Copenhagen</sub> |
 | 205 | [Berkan Kütük](https://github.com/Berkanktk) <sub>&#64;Berkanktk</sub> | **186** | 42 | <sub>Copenhagen, Denmark</sub> |
 | 206 | [Martin Bengtsson](https://github.com/imabdk) <sub>&#64;imabdk</sub> | **186** | 21 | <sub>Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,450 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

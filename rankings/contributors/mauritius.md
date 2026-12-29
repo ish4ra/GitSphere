@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>644</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>644</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
 
 </div>
 
@@ -44,6 +44,15 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/sleepinzombie"><img src="https://avatars.githubusercontent.com/u/39788411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sleepinzombie"><b>Divesh Heeramun</b></a><br><sub>&#64;sleepinzombie · 10 followers</sub></td>
+<td align="right"><b>2,324</b></td>
+<td align="right">1,450</td>
+<td align="right">580</td>
+<td align="right">68</td>
+<td align="right">210</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/Redstoneinvente"><img src="https://avatars.githubusercontent.com/u/45894815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Redstoneinvente"><b>Doshagyasing Gowardun</b></a><br><sub>&#64;Redstoneinvente · 8 followers</sub></td>
 <td align="right"><b>2,250</b></td>
 <td align="right">2,188</td>
@@ -52,22 +61,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/Nadia-Odame"><img src="https://avatars.githubusercontent.com/u/221729107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nadia-Odame"><b>Nadia Akua Nsiah Odame</b></a><br><sub>&#64;Nadia-Odame · 0 followers</sub></td>
 <td align="right"><b>2,140</b></td>
 <td align="right">2,118</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/sleepinzombie"><img src="https://avatars.githubusercontent.com/u/39788411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sleepinzombie"><b>Divesh Heeramun</b></a><br><sub>&#64;sleepinzombie · 10 followers</sub></td>
-<td align="right"><b>2,121</b></td>
-<td align="right">1,370</td>
-<td align="right">522</td>
-<td align="right">55</td>
-<td align="right">159</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -881,6 +881,15 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/GuiPro0408"><img src="https://avatars.githubusercontent.com/u/102585482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuiPro0408"><b>Guillaume Juste</b></a><br><sub>&#64;GuiPro0408 · 0 followers</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">145</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/Toushal29"><img src="https://avatars.githubusercontent.com/u/214349170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Toushal29"><b>Toushal Sampat</b></a><br><sub>&#64;Toushal29 · 1 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">152</td>
@@ -889,7 +898,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/FrancoisGerber"><img src="https://avatars.githubusercontent.com/u/12399068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancoisGerber"><b>Francois Gerber</b></a><br><sub>&#64;FrancoisGerber · 2 followers</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">133</td>
@@ -898,7 +907,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/magalierandria"><img src="https://avatars.githubusercontent.com/u/242946964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/magalierandria"><b>RANDRIA-MANALINA Koloina Magalie</b></a><br><sub>&#64;magalierandria · 6 followers</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">149</td>
@@ -907,21 +916,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/samsam07"><img src="https://avatars.githubusercontent.com/u/5891189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samsam07"><b>Hisham Maudarbocus</b></a><br><sub>&#64;samsam07 · 6 followers</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">146</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/chatquill"><img src="https://avatars.githubusercontent.com/u/82280315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chatquill"><b>Shakeel Mohun</b></a><br><sub>&#64;chatquill · 3 followers</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">105</td>
-<td align="right">24</td>
-<td align="right">9</td>
 <td align="right">0</td>
 </tr>
 </tbody>
@@ -934,18 +934,18 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Abhishek](https://github.com/Abhishekcs194) <sub>&#64;Abhishekcs194</sub> | **151** | 143 | 0 | 0 | 0 |
-| 102 | [Andy Ranaivo](https://github.com/AndyKoloina) <sub>&#64;AndyKoloina</sub> | **150** | 141 | 0 | 0 | 0 |
-| 103 | [Neal Ramjeawan](https://github.com/neal-ramjeawan) <sub>&#64;neal-ramjeawan</sub> | **150** | 114 | 22 | 0 | 0 |
-| 104 | [Justin Mayer](https://github.com/ReyJust) <sub>&#64;ReyJust</sub> | **149** | 137 | 3 | 0 | 1 |
-| 105 | [Ilayda](https://github.com/turkishdelightmu) <sub>&#64;turkishdelightmu</sub> | **149** | 132 | 13 | 0 | 2 |
-| 106 | [City028](https://github.com/city028) <sub>&#64;city028</sub> | **147** | 139 | 3 | 0 | 0 |
-| 107 | [Mugabe Yunusu](https://github.com/mugabeyu) <sub>&#64;mugabeyu</sub> | **146** | 140 | 0 | 0 | 0 |
-| 108 | [draken](https://github.com/KenanLSA) <sub>&#64;KenanLSA</sub> | **144** | 139 | 0 | 0 | 0 |
-| 109 | [Ally Nesta](https://github.com/Allynesta) <sub>&#64;Allynesta</sub> | **136** | 114 | 18 | 1 | 0 |
-| 110 | [SALLAH Jean-Paul](https://github.com/SALLAH-JP) <sub>&#64;SALLAH-JP</sub> | **134** | 131 | 1 | 0 | 0 |
-| 111 | [velvet&#95;vixen](https://github.com/Karenathi) <sub>&#64;Karenathi</sub> | **134** | 116 | 13 | 0 | 0 |
-| 112 | [Guillaume Juste](https://github.com/GuiPro0408) <sub>&#64;GuiPro0408</sub> | **133** | 126 | 6 | 0 | 0 |
+| 101 | [Shakeel Mohun](https://github.com/chatquill) <sub>&#64;chatquill</sub> | **152** | 105 | 24 | 9 | 0 |
+| 102 | [Abhishek](https://github.com/Abhishekcs194) <sub>&#64;Abhishekcs194</sub> | **151** | 143 | 0 | 0 | 0 |
+| 103 | [Andy Ranaivo](https://github.com/AndyKoloina) <sub>&#64;AndyKoloina</sub> | **150** | 141 | 0 | 0 | 0 |
+| 104 | [Neal Ramjeawan](https://github.com/neal-ramjeawan) <sub>&#64;neal-ramjeawan</sub> | **150** | 114 | 22 | 0 | 0 |
+| 105 | [Justin Mayer](https://github.com/ReyJust) <sub>&#64;ReyJust</sub> | **149** | 137 | 3 | 0 | 1 |
+| 106 | [Ilayda](https://github.com/turkishdelightmu) <sub>&#64;turkishdelightmu</sub> | **149** | 132 | 13 | 0 | 2 |
+| 107 | [City028](https://github.com/city028) <sub>&#64;city028</sub> | **147** | 139 | 3 | 0 | 0 |
+| 108 | [Mugabe Yunusu](https://github.com/mugabeyu) <sub>&#64;mugabeyu</sub> | **146** | 140 | 0 | 0 | 0 |
+| 109 | [draken](https://github.com/KenanLSA) <sub>&#64;KenanLSA</sub> | **144** | 139 | 0 | 0 | 0 |
+| 110 | [Ally Nesta](https://github.com/Allynesta) <sub>&#64;Allynesta</sub> | **136** | 114 | 18 | 1 | 0 |
+| 111 | [SALLAH Jean-Paul](https://github.com/SALLAH-JP) <sub>&#64;SALLAH-JP</sub> | **134** | 131 | 1 | 0 | 0 |
+| 112 | [velvet&#95;vixen](https://github.com/Karenathi) <sub>&#64;Karenathi</sub> | **134** | 116 | 13 | 0 | 0 |
 | 113 | [Dilane](https://github.com/Dilane-Kamga) <sub>&#64;Dilane-Kamga</sub> | **131** | 115 | 4 | 3 | 5 |
 | 114 | [Misbah Ally](https://github.com/misbahally) <sub>&#64;misbahally</sub> | **128** | 115 | 1 | 0 | 8 |
 | 115 | [Suhail Wohedally](https://github.com/wxsbysuhail) <sub>&#64;wxsbysuhail</sub> | **125** | 118 | 0 | 0 | 0 |
@@ -1504,7 +1504,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **522** | #5 |
+| 🥇 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **580** | #3 |
 | 🥈 | [EDGAR MUHAMYANGABO](https://github.com/EdgarEldy) <sub>&#64;EdgarEldy</sub> | **463** | #1 |
 | 🥉 | [Bruno Bernard](https://github.com/eznix86) <sub>&#64;eznix86</sub> | **441** | #6 |
 | 4 | [Sandeep Ramgolam](https://github.com/MrSunshyne) <sub>&#64;MrSunshyne</sub> | **270** | #9 |
@@ -1525,7 +1525,7 @@
 | 🥇 | [Asvin Balloo](https://github.com/asvinb) <sub>&#64;asvinb</sub> | **364** | #7 |
 | 🥈 | [Andreas Braun](https://github.com/alcaeus) <sub>&#64;alcaeus</sub> | **160** | #43 |
 | 🥉 | [Atish Joottun](https://github.com/JoottunAtish) <sub>&#64;JoottunAtish</sub> | **77** | #16 |
-| 4 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **55** | #5 |
+| 4 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **68** | #3 |
 | 5 | [Pranav Seewoodharry](https://github.com/PranavSeew) <sub>&#64;PranavSeew</sub> | **53** | #49 |
 | 6 | [Shaan Nobee](https://github.com/shaan1337) <sub>&#64;shaan1337</sub> | **41** | #161 |
 | 7 | [Boodhoo Shashiraj (Pravesh)](https://github.com/prav1807) <sub>&#64;prav1807</sub> | **36** | #194 |
@@ -1542,7 +1542,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Atish Joottun](https://github.com/JoottunAtish) <sub>&#64;JoottunAtish</sub> | **236** | #16 |
 | 🥈 | [Bruno Bernard](https://github.com/eznix86) <sub>&#64;eznix86</sub> | **216** | #6 |
-| 🥉 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **159** | #5 |
+| 🥉 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **210** | #3 |
 | 4 | [Duksh Koonjoobeeharry](https://github.com/duksh) <sub>&#64;duksh</sub> | **145** | #46 |
 | 5 | [Mohammad Asad Atterkhan](https://github.com/amatterkhan) <sub>&#64;amatterkhan</sub> | **112** | #38 |
 | 6 | [Jain Ramchurn](https://github.com/k3ii) <sub>&#64;k3ii</sub> | **102** | #54 |

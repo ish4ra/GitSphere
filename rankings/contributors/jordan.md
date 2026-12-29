@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>877</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;245k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>877</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;245k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JO.json">JSON</a>
 
 </div>
 
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/AliOsm"><img src="https://avatars.githubusercontent.com/u/7662492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliOsm"><b>Ali Hamdi Ali Fadel</b></a><br><sub>&#64;AliOsm · 487 followers</sub></td>
+<td><a href="https://github.com/AliOsm"><img src="https://avatars.githubusercontent.com/u/7662492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliOsm"><b>Ali Hamdi Ali Fadel</b></a><br><sub>&#64;AliOsm · 488 followers</sub></td>
 <td align="right"><b>3,213</b></td>
 <td align="right">2,625</td>
 <td align="right">487</td>
@@ -890,21 +890,21 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/vegegoku"><img src="https://avatars.githubusercontent.com/u/5379625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vegegoku"><b>Ahmad K. Bawaneh</b></a><br><sub>&#64;vegegoku · 59 followers</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">295</td>
-<td align="right">11</td>
-<td align="right">37</td>
-<td align="right">27</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/MoathDawahreh"><img src="https://avatars.githubusercontent.com/u/24622198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoathDawahreh"><b>Moath Thawahreh 🦈</b></a><br><sub>&#64;MoathDawahreh · 11 followers</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">359</td>
 <td align="right">2</td>
 <td align="right">11</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/vegegoku"><img src="https://avatars.githubusercontent.com/u/5379625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vegegoku"><b>Ahmad K. Bawaneh</b></a><br><sub>&#64;vegegoku · 59 followers</sub></td>
+<td align="right"><b>372</b></td>
+<td align="right">282</td>
+<td align="right">11</td>
+<td align="right">38</td>
+<td align="right">28</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -1772,7 +1772,7 @@
 | 7 | [Jaber Jaber](https://github.com/jaberjaber23) <sub>&#64;jaberjaber23</sub> | **52** | #35 |
 | 8 | [Diya Abu Zanouneh](https://github.com/DiyaAbuZanouneh) <sub>&#64;DiyaAbuZanouneh</sub> | **47** | #56 |
 | 9 | [Sahil H. Mobaidin](https://github.com/sahilmob) <sub>&#64;sahilmob</sub> | **38** | #70 |
-| 10 | [Ahmad K. Bawaneh](https://github.com/vegegoku) <sub>&#64;vegegoku</sub> | **37** | #97 |
+| 10 | [Ahmad K. Bawaneh](https://github.com/vegegoku) <sub>&#64;vegegoku</sub> | **38** | #98 |
 
 </details>
 
@@ -1798,7 +1798,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,447 discovered developers (1,147 awaiting measurement).
+- **Measured:** 1,300 of 2,443 discovered developers (1,143 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 14 of 106 in round 1.

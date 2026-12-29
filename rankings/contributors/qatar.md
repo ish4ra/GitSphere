@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>942</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;146k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>942</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;146k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/QA.json">JSON</a>
 
 </div>
 
@@ -940,13 +940,13 @@
 | 104 | [Zahir Hussain Shah](https://github.com/zhshah) <sub>&#64;zhshah</sub> | **212** | 201 | 0 | 0 | 0 |
 | 105 | [Ouail Mokhtar Khelas](https://github.com/ouailkhelas) <sub>&#64;ouailkhelas</sub> | **212** | 184 | 0 | 0 | 0 |
 | 106 | [MMM-Akees](https://github.com/MMMAkees) <sub>&#64;MMMAkees</sub> | **210** | 187 | 2 | 0 | 2 |
-| 107 | [hussam shannan](https://github.com/hussamshannan) <sub>&#64;hussamshannan</sub> | **206** | 191 | 5 | 0 | 0 |
-| 108 | [Ammar Shoeb](https://github.com/iiVertex) <sub>&#64;iiVertex</sub> | **203** | 190 | 2 | 0 | 0 |
-| 109 | [Sridhar](https://github.com/Sridhar08-glitch) <sub>&#64;Sridhar08-glitch</sub> | **203** | 180 | 0 | 0 | 0 |
-| 110 | [Saad Mahmood](https://github.com/saadmsft) <sub>&#64;saadmsft</sub> | **200** | 157 | 4 | 1 | 3 |
-| 111 | [Tasneem](https://github.com/tasneem04) <sub>&#64;tasneem04</sub> | **198** | 195 | 0 | 0 | 0 |
-| 112 | [ini](https://github.com/inioluwaoaji) <sub>&#64;inioluwaoaji</sub> | **198** | 195 | 0 | 0 | 0 |
-| 113 | [Omar Selim](https://github.com/OMARSELIM) <sub>&#64;OMARSELIM</sub> | **193** | 137 | 0 | 0 | 0 |
+| 107 | [Omar Selim](https://github.com/OMARSELIM) <sub>&#64;OMARSELIM</sub> | **208** | 152 | 0 | 0 | 0 |
+| 108 | [hussam shannan](https://github.com/hussamshannan) <sub>&#64;hussamshannan</sub> | **206** | 191 | 5 | 0 | 0 |
+| 109 | [Ammar Shoeb](https://github.com/iiVertex) <sub>&#64;iiVertex</sub> | **203** | 190 | 2 | 0 | 0 |
+| 110 | [Sridhar](https://github.com/Sridhar08-glitch) <sub>&#64;Sridhar08-glitch</sub> | **203** | 180 | 0 | 0 | 0 |
+| 111 | [Saad Mahmood](https://github.com/saadmsft) <sub>&#64;saadmsft</sub> | **200** | 157 | 4 | 1 | 3 |
+| 112 | [Tasneem](https://github.com/tasneem04) <sub>&#64;tasneem04</sub> | **198** | 195 | 0 | 0 | 0 |
+| 113 | [ini](https://github.com/inioluwaoaji) <sub>&#64;inioluwaoaji</sub> | **198** | 195 | 0 | 0 | 0 |
 | 114 | [Caleb Ruth](https://github.com/caleb-ruth) <sub>&#64;caleb-ruth</sub> | **185** | 184 | 0 | 0 | 0 |
 | 115 | [Muhammad Yousif](https://github.com/Aboidrees) <sub>&#64;Aboidrees</sub> | **184** | 154 | 21 | 0 | 0 |
 | 116 | [Suleman Shahjahan](https://github.com/sulemanshahjahan) <sub>&#64;sulemanshahjahan</sub> | **183** | 179 | 0 | 0 | 0 |
@@ -1863,7 +1863,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,438 of 1,458 discovered developers (20 awaiting measurement).
+- **Measured:** 1,442 of 1,458 discovered developers (16 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 21 Dec 2026.

@@ -913,7 +913,7 @@
 | 271 | [Donz](https://github.com/yangdongstation) <sub>&#64;yangdongstation</sub> | **45** | 33 | <sub>Halju Tallinn, Estonia</sub> |
 | 272 | [James Skarzinskas](https://github.com/jskz) <sub>&#64;jskz</sub> | **45** | 26 | <sub>Tallinn, Estonia</sub> |
 | 273 | [Oleg Deynega](https://github.com/YoshiokaHaruki) <sub>&#64;YoshiokaHaruki</sub> | **45** | 19 | <sub>Estonia, Tallinn</sub> |
-| 274 | [Carlos Trujillo](https://github.com/cetagostini) <sub>&#64;cetagostini</sub> | **45** | 15 | <sub>Estonia</sub> |
+| 274 | [Carlos Trujillo](https://github.com/cetagostini) <sub>&#64;cetagostini</sub> | **45** | 17 | <sub>Estonia</sub> |
 | 275 | [Olen Kohalik](https://github.com/olenkohalik) <sub>&#64;olenkohalik</sub> | **45** | 1 | <sub>Estonia</sub> |
 | 276 | [Joosep Alviste](https://github.com/JoosepAlviste) <sub>&#64;JoosepAlviste</sub> | **45** | 0 | <sub>Tallinn</sub> |
 | 277 | [Indrek Ardel](https://github.com/Ingramz) <sub>&#64;Ingramz</sub> | **44** | 102 | <sub>Viljandi, Estonia</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,108 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 68 of 142 in round 1.
+- Organizations are excluded. 2,120 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 71 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

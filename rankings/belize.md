@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;801 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;802 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BZ.json">JSON</a>
 
 </div>
 
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/hellcat443.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellcat443/hellcat"><b>hellcat443/hellcat</b></a><br><sub>A high–intensity VLESS pentesting-testing tool using xray-core and Go.</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -199,66 +199,66 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/andreshungbz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreshungbz/nixconfig"><b>andreshungbz/nixconfig</b></a><br><sub>Dendritic Nix configurations for NixOS, nix-darwin, and home-manager</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>Nix</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/hellcat443.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellcat443/Hellcat-v2"><b>hellcat443/Hellcat-v2</b></a><br><sub>Hellcat is a simple, reliable Go-based traffic generator for benchmarking and testing proxy infrastructure. It supports…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/nova-explorer"><b>nova-network-inc/nova-explorer</b></a><br><sub>Nova Explorer is a multi-chain EVM block explorer, forked from Expedition &#64; https://github.com/xops/expedition. It is u…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/nova-dex-interface"><b>nova-network-inc/nova-dex-interface</b></a><br><sub>Nova DEX is a decentralised exchange, automated market maker (AMM), compatible with Nova Network, Fantom Opera, Ethereu…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/essentialjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/essentialjs/EssentialJS"><b>essentialjs/EssentialJS</b></a><br><sub>Essential JavaScript</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/steem-async"><b>Privex/steem-async</b></a><br><sub>A simple Python library for asynchronous interactions with Steem RPC nodes (and forks)</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Hiddence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiddence/ProxyScraperChecker"><b>Hiddence/ProxyScraperChecker</b></a><br><sub>🚀 Fast proxy scraper &amp; checker in Go. Supports HTTP/SOCKS5, real-time progress, strict checking, and Docker</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/backup-vm-script"><b>Privex/backup-vm-script</b></a><br><sub>Automated Proxmox VM remote backup tool using rclone, images/tars disks and individual partitions on-the-fly with compr…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/pyrewall"><b>Privex/pyrewall</b></a><br><sub>A Python tool / service for managing iptables firewalls with ease</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/andreshungbz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreshungbz/nixconfig"><b>andreshungbz/nixconfig</b></a><br><sub>Dendritic Nix configurations for NixOS, nix-darwin, and home-manager</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Nix</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -739,7 +739,7 @@
 | Shell | 6 | █▉ | 59 | #5 <a href="https://github.com/Privex/shell-core">Privex/shell-core</a> |
 | HTML | 6 | █▉ | 28 | #16 <a href="https://github.com/Prufio/PRUF">Prufio/PRUF</a> |
 | C++ | 5 | █▋ | 77 | #2 <a href="https://github.com/wagerr/wagerr">wagerr/wagerr</a> |
-| TypeScript | 5 | █▋ | 14 | #27 <a href="https://github.com/nova-network-inc/nova-explorer">nova-network-inc/nova-explorer</a> |
+| TypeScript | 5 | █▋ | 14 | #28 <a href="https://github.com/nova-network-inc/nova-explorer">nova-network-inc/nova-explorer</a> |
 | C | 4 | █▎ | 17 | #14 <a href="https://github.com/AlexDev404/SquirrelOS">AlexDev404/SquirrelOS</a> |
 | Rust | 2 | ▋ | 62 | #4 <a href="https://github.com/DrianeDiojanPerez/lazyssh">DrianeDiojanPerez/lazyssh</a> |
 | PHP | 2 | ▋ | 39 | #6 <a href="https://github.com/AlexDev404/4chan-main">AlexDev404/4chan-main</a> |
@@ -749,7 +749,7 @@
 | R | 1 | ▍ | 22 | #9 <a href="https://github.com/donaldtmcknight/microDecon">donaldtmcknight/microDecon</a> |
 | Vue | 1 | ▍ | 17 | #10 <a href="https://github.com/wagerr/wagerr-electron-app">wagerr/wagerr-electron-app</a> |
 | C# | 1 | ▍ | 5 | #24 <a href="https://github.com/AlexDev404/Aurora-v2">AlexDev404/Aurora-v2</a> |
-| Nix | 1 | ▍ | 4 | #34 <a href="https://github.com/andreshungbz/nixconfig">andreshungbz/nixconfig</a> |
+| Nix | 1 | ▍ | 5 | #26 <a href="https://github.com/andreshungbz/nixconfig">andreshungbz/nixconfig</a> |
 | Swift | 1 | ▍ | 3 | #42 <a href="https://github.com/wagerr/WagerrWalletIOS">wagerr/WagerrWalletIOS</a> |
 | Haskell | 1 | ▍ | 2 | #58 <a href="https://github.com/happyherp/lazyset">happyherp/lazyset</a> |
 

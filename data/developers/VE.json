@@ -5,7 +5,7 @@
 "country": {"code":"VE","name":"Venezuela","slug":"venezuela"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":11,"candidates":2417,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":127,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":11,"candidates":2414,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":127,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI2Mjg3NjA2","login":"luisdgd07","name":"Luis Gonzalez","url":"https://github.com/luisdgd07","avatarUrl":"https://avatars.githubusercontent.com/u/26287606?s=80&v=4","followers":578,"publicRepos":33,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjE0MTA5NTM0","login":"lalan21j","name":"Luis Mata","url":"https://github.com/lalan21j","avatarUrl":"https://avatars.githubusercontent.com/u/14109534?s=80&v=4","followers":384,"publicRepos":16,"location":"Caracas - Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
@@ -21,8 +21,8 @@
   {"rank":12,"id":"MDQ6VXNlcjMxMzUzMDE=","login":"jaimeirazabal1","name":"Jaime Irazabal","url":"https://github.com/jaimeirazabal1","avatarUrl":"https://avatars.githubusercontent.com/u/3135301?s=80&v=4","followers":219,"publicRepos":269,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":13,"id":"MDQ6VXNlcjIwOTgwNjcx","login":"VonHeikemen","name":"Heiker","url":"https://github.com/VonHeikemen","avatarUrl":"https://avatars.githubusercontent.com/u/20980671?s=80&v=4","followers":217,"publicRepos":55,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":14,"id":"MDQ6VXNlcjg1MDQ1NTA=","login":"thevacs","name":"Juan Rivas","url":"https://github.com/thevacs","avatarUrl":"https://avatars.githubusercontent.com/u/8504550?s=80&v=4","followers":210,"publicRepos":7,"location":"La Guaira, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
-  {"rank":15,"id":"U_kgDODQTsng","login":"GaboInsane6489","name":"Gabriel González","url":"https://github.com/GaboInsane6489","avatarUrl":"https://avatars.githubusercontent.com/u/218426526?s=80&v=4","followers":206,"publicRepos":31,"location":"Venezuela, Distrito Capital","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":16,"id":"MDQ6VXNlcjg2MzI3ODY3","login":"jlcarrascof","name":"Javier Jesus Martínez Fariñas","url":"https://github.com/jlcarrascof","avatarUrl":"https://avatars.githubusercontent.com/u/86327867?s=80&v=4","followers":186,"publicRepos":272,"location":"Venezuela.","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":15,"id":"U_kgDODQTsng","login":"GaboInsane6489","name":"Gabriel González","url":"https://github.com/GaboInsane6489","avatarUrl":"https://avatars.githubusercontent.com/u/218426526?s=80&v=4","followers":206,"publicRepos":31,"location":"Venezuela, Distrito Capital","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
+  {"rank":16,"id":"MDQ6VXNlcjg2MzI3ODY3","login":"jlcarrascof","name":"Javier Jesus Martínez Fariñas","url":"https://github.com/jlcarrascof","avatarUrl":"https://avatars.githubusercontent.com/u/86327867?s=80&v=4","followers":186,"publicRepos":272,"location":"Venezuela.","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":17,"id":"U_kgDOBs5HNQ","login":"Astharmin","name":"Aaron Barcenas","url":"https://github.com/Astharmin","avatarUrl":"https://avatars.githubusercontent.com/u/114181941?s=80&v=4","followers":185,"publicRepos":25,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":18,"id":"MDQ6VXNlcjM2NDU2OTk5","login":"NTBBloodbath","name":"Alejandro","url":"https://github.com/NTBBloodbath","avatarUrl":"https://avatars.githubusercontent.com/u/36456999?s=80&v=4","followers":183,"publicRepos":29,"location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":19,"id":"U_kgDOB02nuQ","login":"Orliluq","name":"Orlibet Dun González","url":"https://github.com/Orliluq","avatarUrl":"https://avatars.githubusercontent.com/u/122529721?s=80&v=4","followers":179,"publicRepos":187,"location":"Caracas","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBmUMQA","login":"rwxdan","name":"Daniel Castro","url":"https://github.com/rwxdan","avatarUrl":"https://avatars.githubusercontent.com/u/107285568?s=80&v=4","followers":11,"publicRepos":17,"location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjI3ODkyNzE=","login":"jlctmaster","name":"Jorge Colmenarez","url":"https://github.com/jlctmaster","avatarUrl":"https://avatars.githubusercontent.com/u/2789271?s=80&v=4","followers":11,"publicRepos":16,"location":"Portuguesa - Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "2c9f6a4bc8ff00f8",
-"updatedAt": "2026-12-29T20:51:19.494Z",
+"contentHash": "bd061134e6aace1e",
+"updatedAt": "2026-12-29T21:32:43.018Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-29T20:51:19.494Z"
+"generatedAt": "2026-12-29T21:32:43.018Z"
 }

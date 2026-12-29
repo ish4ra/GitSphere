@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/hassankotti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hassankotti/sql-sudanese-cities"><b>hassankotti/sql-sudanese-cities</b></a><br><sub>🇸🇩 Sql dump of the whole list of cities and regions in Sudan.</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">4</td>
+<td align="right">3</td>
 <td>—</td>
 </tr>
 </tbody>

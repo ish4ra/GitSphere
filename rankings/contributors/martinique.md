@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MQ.json">JSON</a>
 
 </div>
 
@@ -53,6 +53,15 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/scse972"><img src="https://avatars.githubusercontent.com/u/73779039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scse972"><b>GRANDJEAN XAVIER</b></a><br><sub>&#64;scse972 · 0 followers</sub></td>
+<td align="right"><b>550</b></td>
+<td align="right">528</td>
+<td align="right">20</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/blazux"><img src="https://avatars.githubusercontent.com/u/16634590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blazux"><b>Vincent B.</b></a><br><sub>&#64;blazux · 27 followers</sub></td>
 <td align="right"><b>541</b></td>
 <td align="right">537</td>
@@ -61,7 +70,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/p4cm4n972"><img src="https://avatars.githubusercontent.com/u/22406456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p4cm4n972"><b>Manuel ADELE</b></a><br><sub>&#64;p4cm4n972 · 4 followers</sub></td>
 <td align="right"><b>516</b></td>
 <td align="right">510</td>
@@ -70,7 +79,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/docVoid"><img src="https://avatars.githubusercontent.com/u/81415427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/docVoid"><b>void216</b></a><br><sub>&#64;docVoid · 4 followers</sub></td>
 <td align="right"><b>439</b></td>
 <td align="right">316</td>
@@ -79,7 +88,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/esrid"><img src="https://avatars.githubusercontent.com/u/132313796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esrid"><b>ADS</b></a><br><sub>&#64;esrid · 4 followers</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">397</td>
@@ -88,22 +97,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/ricard33"><img src="https://avatars.githubusercontent.com/u/1162576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricard33"><b>Cédric RICARD</b></a><br><sub>&#64;ricard33 · 3 followers</sub></td>
 <td align="right"><b>416</b></td>
 <td align="right">392</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/scse972"><img src="https://avatars.githubusercontent.com/u/73779039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scse972"><b>GRANDJEAN XAVIER</b></a><br><sub>&#64;scse972 · 0 followers</sub></td>
-<td align="right"><b>358</b></td>
-<td align="right">356</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/xgrandjean"><img src="https://avatars.githubusercontent.com/u/37784269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xgrandjean"><b>Xavier GRANDJEAN</b></a><br><sub>&#64;xgrandjean · 0 followers</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">105</td>
+<td align="right"><b>125</b></td>
+<td align="right">114</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -782,15 +782,15 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **288** | #3 |
-| 🥈 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **84** | #6 |
+| 🥈 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **84** | #7 |
 | 🥉 | [Marie-Angélique PIED](https://github.com/marieangeliquepied) <sub>&#64;marieangeliquepied</sub> | **47** | #14 |
 | 4 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **28** | #11 |
-| 5 | [Célia JEAN-BART](https://github.com/Jb-Analytics) <sub>&#64;Jb-Analytics</sub> | **18** | #16 |
-| 6 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **13** | #8 |
-| 7 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **10** | #15 |
-| 8 | [Xavier GRANDJEAN](https://github.com/xgrandjean) <sub>&#64;xgrandjean</sub> | **8** | #18 |
-| 9 | [Anthony nosibor](https://github.com/anthony-nosibor) <sub>&#64;anthony-nosibor</sub> | **5** | #37 |
-| 10 | [Hervé de CHAVIGNY](https://github.com/vevedh) <sub>&#64;vevedh</sub> | **4** | #12 |
+| 5 | [GRANDJEAN XAVIER](https://github.com/scse972) <sub>&#64;scse972</sub> | **20** | #4 |
+| 6 | [Célia JEAN-BART](https://github.com/Jb-Analytics) <sub>&#64;Jb-Analytics</sub> | **18** | #16 |
+| 7 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **13** | #9 |
+| 8 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **10** | #15 |
+| 9 | [Xavier GRANDJEAN](https://github.com/xgrandjean) <sub>&#64;xgrandjean</sub> | **8** | #18 |
+| 10 | [Anthony nosibor](https://github.com/anthony-nosibor) <sub>&#64;anthony-nosibor</sub> | **5** | #37 |
 
 </details>
 
@@ -800,7 +800,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **54** | #15 |
-| 🥈 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **18** | #6 |
+| 🥈 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **18** | #7 |
 | 🥉 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **10** | #29 |
 | 4 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **9** | #3 |
 | 5 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **1** | #11 |
@@ -818,11 +818,11 @@
 | 🥉 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **158** | #3 |
 | 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **27** | #29 |
 | 5 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **12** | #11 |
-| 6 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **8** | #6 |
-| 7 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **4** | #8 |
+| 6 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **8** | #7 |
+| 7 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **4** | #9 |
 | 8 | [Jayyy ⋆˚✿˖°](https://github.com/kodzukye) <sub>&#64;kodzukye</sub> | **4** | #23 |
 | 9 | [Hervé de CHAVIGNY](https://github.com/vevedh) <sub>&#64;vevedh</sub> | **3** | #12 |
-| 10 | [ADS](https://github.com/esrid) <sub>&#64;esrid</sub> | **2** | #7 |
+| 10 | [ADS](https://github.com/esrid) <sub>&#64;esrid</sub> | **2** | #8 |
 
 </details>
 

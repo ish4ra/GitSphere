@@ -262,7 +262,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/peyssoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peyssoa/aws-dynamo-scan"><b>peyssoa/aws-dynamo-scan</b></a></td>
+<td><img src="https://github.com/peyssoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peyssoa/aws-dynamo-scan"><b>peyssoa/aws-dynamo-scan</b></a> <sub>archived</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -276,7 +276,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/peyssoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peyssoa/eslint-config-nix"><b>peyssoa/eslint-config-nix</b></a></td>
+<td><img src="https://github.com/peyssoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peyssoa/eslint-config-nix"><b>peyssoa/eslint-config-nix</b></a> <sub>archived</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -290,7 +290,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/peyssoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peyssoa/sanity-gatsby-portfolio"><b>peyssoa/sanity-gatsby-portfolio</b></a><br><sub>Portfolio with Gatsby</sub></td>
+<td><img src="https://github.com/peyssoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peyssoa/sanity-gatsby-portfolio"><b>peyssoa/sanity-gatsby-portfolio</b></a> <sub>archived</sub><br><sub>Portfolio with Gatsby</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>

@@ -748,7 +748,7 @@
 | 114 | [SG](https://github.com/G-Titan) <sub>&#64;G-Titan</sub> | **8** | 5 | <sub>Gaborone</sub> |
 | 115 | [Abel Ange Ntite Tshimbalanga](https://github.com/Abel3047) <sub>&#64;Abel3047</sub> | **8** | 4 | <sub>Botswana</sub> |
 | 116 | [Tatenda Tobaiwa](https://github.com/tatendatobaiwa) <sub>&#64;tatendatobaiwa</sub> | **8** | 1 | <sub>Palapye, Botswana</sub> |
-| 117 | [lemonxah](https://github.com/lemonxah) <sub>&#64;lemonxah</sub> | **7** | 61 | <sub>CapeTown</sub> |
+| 117 | [lemonxah](https://github.com/lemonxah) <sub>&#64;lemonxah</sub> | **7** | 71 | <sub>CapeTown</sub> |
 | 118 | [Tony Onkgopotse Richard](https://github.com/Onkgopotse007) <sub>&#64;Onkgopotse007</sub> | **7** | 61 | <sub>Gaborone, Botswana</sub> |
 | 119 | [Boitumelo Tubabwene](https://github.com/Blackytuvavwene) <sub>&#64;Blackytuvavwene</sub> | **7** | 39 | <sub>Botswana, Kasane</sub> |
 | 120 | [Phemelo Khetho](https://github.com/kingzuru) <sub>&#64;kingzuru</sub> | **7** | 31 | <sub>Gaborone, Botswana</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>8</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;701 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>8</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;702 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AI.json">JSON</a>
 
 </div>
 
@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/kissandfly"><img src="https://avatars.githubusercontent.com/u/11741391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kissandfly"><b>l1onel</b></a><br><sub>&#64;kissandfly · 0 followers</sub></td>
-<td align="right"><b>21</b></td>
+<td align="right"><b>22</b></td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">5</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -118,7 +118,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Vincent Cate](https://github.com/vincecate) <sub>&#64;vincecate</sub> | **30** | #1 |
-| 🥈 | [l1onel](https://github.com/kissandfly) <sub>&#64;kissandfly</sub> | **5** | #6 |
+| 🥈 | [l1onel](https://github.com/kissandfly) <sub>&#64;kissandfly</sub> | **6** | #6 |
 | 🥉 | [shawnpjennings](https://github.com/shawnpjennings) <sub>&#64;shawnpjennings</sub> | **1** | #2 |
 | 4 | [Antti Pasila](https://github.com/apasilacyans) <sub>&#64;apasilacyans</sub> | **1** | #3 |
 

@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Luckson-dev"><img src="https://avatars.githubusercontent.com/u/164260676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Luckson-dev"><b>Luckson</b></a><br><sub>&#64;Luckson-dev · 6 followers</sub></td>
+<td><a href="https://github.com/luckson-dev"><img src="https://avatars.githubusercontent.com/u/164260676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luckson-dev"><b>Luckson</b></a><br><sub>&#64;luckson-dev · 6 followers</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">221</td>
 <td align="right">1</td>

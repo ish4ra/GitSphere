@@ -94,17 +94,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/ormermodular"><img src="https://avatars.githubusercontent.com/u/308043545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ormermodular"><b>Ormer Modular</b></a><br><sub>&#64;ormermodular</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">6</td>
+<td><sub>Guernsey</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/TobyDHKing"><img src="https://avatars.githubusercontent.com/u/66286167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TobyDHKing"><b>Toby King</b></a><br><sub>&#64;TobyDHKing</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td><sub>Guernsey, Channel Islands</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/ormermodular"><img src="https://avatars.githubusercontent.com/u/308043545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ormermodular"><b>Ormer Modular</b></a><br><sub>&#64;ormermodular</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">6</td>
-<td><sub>Guernsey</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>

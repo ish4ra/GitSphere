@@ -608,7 +608,7 @@
 <td><img src="https://github.com/ibonon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibonon/Sigui"><b>ibonon/Sigui</b></a><br><sub>Sigui is the first decentralized security infrastructure designed for autonomous AI agents. As agents begin to manage r…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
-<td>Move</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -654,7 +654,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/Y4NN777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Y4NN777/7codagents-orch"><b>Y4NN777/7codagents-orch</b></a><br><sub>Deterministic &amp; Programmable swe/coding agents orchestration layer ( opinionated )</sub></td>
+<td><img src="https://github.com/Y4NN777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Y4NN777/7codagents-orch"><b>Y4NN777/7codagents-orch</b></a><br><sub>An opinionated, programmable orchestration layer for AI agents and assistants across the software development lifecycle.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Go</td>
@@ -728,12 +728,12 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by Lua (25 repositories)</summary>
+<summary><b>19 languages</b> — led by Lua (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Lua | 25 | ████████ | 2.3k | #1 <a href="https://github.com/Yonaba/Jumper">Yonaba/Jumper</a> |
-| Python | 18 | █████▊ | 198 | #7 <a href="https://github.com/jomvick/design-oracle">jomvick/design-oracle</a> |
+| Python | 19 | ██████▏ | 202 | #7 <a href="https://github.com/jomvick/design-oracle">jomvick/design-oracle</a> |
 | TypeScript | 9 | ██▉ | 75 | #17 <a href="https://github.com/tky0065/springdocs-mcp">tky0065/springdocs-mcp</a> |
 | No language detected | 8 | ██▌ | 471 | #4 <a href="https://github.com/Yonaba/awesome-one-person-games">Yonaba/awesome-one-person-games</a> |
 | JavaScript | 6 | █▉ | 158 | #5 <a href="https://github.com/Sopur/Discord-user-bots">Sopur/Discord-user-bots</a> |
@@ -749,7 +749,6 @@
 | Shell | 1 | ▍ | 7 | #42 <a href="https://github.com/faso-dev/kadi">faso-dev/kadi</a> |
 | DIGITAL Command Language | 1 | ▍ | 5 | #62 <a href="https://github.com/somkietacode/Free-Mail-list">somkietacode/Free-Mail-list</a> |
 | C | 1 | ▍ | 4 | #77 <a href="https://github.com/amonmoce/ChatRoom">amonmoce/ChatRoom</a> |
-| Move | 1 | ▍ | 4 | #84 <a href="https://github.com/ibonon/Sigui">ibonon/Sigui</a> |
 | SCSS | 1 | ▍ | 4 | #82 <a href="https://github.com/faso-dev/code-labs">faso-dev/code-labs</a> |
 | Vue | 1 | ▍ | 4 | #95 <a href="https://github.com/faso-dev/vue-chat">faso-dev/vue-chat</a> |
 

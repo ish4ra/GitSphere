@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;507 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;530 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FK.json">JSON</a>
 
 </div>
 
@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/C1yLco"><img src="https://avatars.githubusercontent.com/u/363851415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C1yLco"><b>Adam Crowie</b></a><br><sub>&#64;C1yLco · 0 followers</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">50</td>
-<td align="right">110</td>
+<td align="right"><b>186</b></td>
+<td align="right">61</td>
+<td align="right">122</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -79,7 +79,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Adam Crowie](https://github.com/C1yLco) <sub>&#64;C1yLco</sub> | **110** | #2 |
+| 🥇 | [Adam Crowie](https://github.com/C1yLco) <sub>&#64;C1yLco</sub> | **122** | #2 |
 | 🥈 | [trrt54999](https://github.com/trrt54999) <sub>&#64;trrt54999</sub> | **28** | #1 |
 
 </details>
