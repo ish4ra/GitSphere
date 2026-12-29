@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../suriname.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 267</sub> | <a href="../contributors/suriname.md">🔥<br><sub>Contributors</sub><br><sub>🟢 91</sub></a> |
+| <a href="../suriname.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 267</sub> | <a href="../contributors/suriname.md">🔥<br><sub>Contributors</sub><br><sub>🟢 90</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -661,66 +661,66 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/EllyEllens"><img src="https://avatars.githubusercontent.com/u/150268047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EllyEllens"><b>Ielaiza Ellensburg</b></a><br><sub>&#64;EllyEllens</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">13</td>
-<td><sub>Suriname</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/FrostiSR"><img src="https://avatars.githubusercontent.com/u/130609716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrostiSR"><b>Daniel dos Ramos</b></a><br><sub>&#64;FrostiSR</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">13</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/JoshuaVismale"><img src="https://avatars.githubusercontent.com/u/45201892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshuaVismale"><b>JoshuaVismale</b></a><br><sub>&#64;JoshuaVismale</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Suriname, Paramaribo</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/shenayasitaldien-creator"><img src="https://avatars.githubusercontent.com/u/254823125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shenayasitaldien-creator"><b>papaya</b></a><br><sub>&#64;shenayasitaldien-creator</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>suriname</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/SynoSoftware"><img src="https://avatars.githubusercontent.com/u/186799761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SynoSoftware"><b>Mario S.</b></a><br><sub>&#64;SynoSoftware</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/cyber-gin"><img src="https://avatars.githubusercontent.com/u/83444393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyber-gin"><b>Ginhinio Castelen</b></a><br><sub>&#64;cyber-gin</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/thboomsma"><img src="https://avatars.githubusercontent.com/u/6073400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thboomsma"><b>Theo Boomsma</b></a><br><sub>&#64;thboomsma</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Paramaribo - Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/h010507"><img src="https://avatars.githubusercontent.com/u/205711354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h010507"><b>h010507</b></a><br><sub>&#64;h010507</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Republic of Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/themike900"><img src="https://avatars.githubusercontent.com/u/124839176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themike900"><b>Michael</b></a><br><sub>&#64;themike900</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Paramaribo/Suriname</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/haabo1996"><img src="https://avatars.githubusercontent.com/u/88357173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haabo1996"><b>professorX</b></a><br><sub>&#64;haabo1996</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">6</td>
+<td><sub>paramaribo</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,24 +732,24 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [professorX](https://github.com/haabo1996) <sub>&#64;haabo1996</sub> | **1** | 6 | <sub>paramaribo</sub> |
-| 102 | [Maarten Narain UNASAT](https://github.com/maartennarain) <sub>&#64;maartennarain</sub> | **1** | 6 | <sub>Paramaribo, uriname</sub> |
-| 103 | [Chenine Bipat](https://github.com/chenine-rgb) <sub>&#64;chenine-rgb</sub> | **1** | 5 | <sub>Suriname</sub> |
-| 104 | [R&amp;S Solutions 2025](https://github.com/MAVAwithJAVA) <sub>&#64;MAVAwithJAVA</sub> | **1** | 5 | <sub>Suriname, Paramribo</sub> |
-| 105 | [Eugenio Díaz](https://github.com/TechCheetah) <sub>&#64;TechCheetah</sub> | **1** | 5 | <sub>Paramaribo, Suriname</sub> |
-| 106 | [Kawiesh](https://github.com/kawiesh) <sub>&#64;kawiesh</sub> | **1** | 4 | <sub>Suriname</sub> |
-| 107 | [Suniel Rampadarath](https://github.com/srgith) <sub>&#64;srgith</sub> | **1** | 4 | <sub>Suriname</sub> |
-| 108 | [Fabian Jacott](https://github.com/doctorneon) <sub>&#64;doctorneon</sub> | **1** | 3 | <sub>Suriname</sub> |
-| 109 | [Travis Betterson](https://github.com/Travis-9) <sub>&#64;Travis-9</sub> | **1** | 3 | <sub>Paramaribo</sub> |
-| 110 | [Anthony Cordua](https://github.com/ancordua) <sub>&#64;ancordua</sub> | **1** | 2 | <sub>Paramaribo - Suriname</sub> |
-| 111 | [elirodval](https://github.com/elirodval) <sub>&#64;elirodval</sub> | **1** | 2 | <sub>Paramaribo, Suriname</sub> |
-| 112 | [Jamil Kasan](https://github.com/JamilKasan) <sub>&#64;JamilKasan</sub> | **1** | 2 | <sub>Suriname</sub> |
-| 113 | [Protrade International](https://github.com/ProtradeInternational) <sub>&#64;ProtradeInternational</sub> | **1** | 2 | <sub>Suriname</sub> |
-| 114 | [Giorgio](https://github.com/rokiyuri) <sub>&#64;rokiyuri</sub> | **1** | 2 | <sub>Suriname (South America)</sub> |
-| 115 | [Shivan Soeradj Angnoe](https://github.com/ShivanMavaCore369) <sub>&#64;ShivanMavaCore369</sub> | **1** | 2 | <sub>Paramaribo</sub> |
-| 116 | [Chervin Arno](https://github.com/chervinarno) <sub>&#64;chervinarno</sub> | **1** | 1 | <sub>Paramaribo, Suriname</sub> |
-| 117 | [codename-4885](https://github.com/codename-4885) <sub>&#64;codename-4885</sub> | **1** | 1 | <sub>Republic of Suriname</sub> |
-| 118 | [Carlos Wijders](https://github.com/cwijders) <sub>&#64;cwijders</sub> | **1** | 1 | <sub>Paramaribo, Suriname</sub> |
+| 101 | [Maarten Narain UNASAT](https://github.com/maartennarain) <sub>&#64;maartennarain</sub> | **1** | 6 | <sub>Paramaribo, uriname</sub> |
+| 102 | [Chenine Bipat](https://github.com/chenine-rgb) <sub>&#64;chenine-rgb</sub> | **1** | 5 | <sub>Suriname</sub> |
+| 103 | [R&amp;S Solutions 2025](https://github.com/MAVAwithJAVA) <sub>&#64;MAVAwithJAVA</sub> | **1** | 5 | <sub>Suriname, Paramribo</sub> |
+| 104 | [Eugenio Díaz](https://github.com/TechCheetah) <sub>&#64;TechCheetah</sub> | **1** | 5 | <sub>Paramaribo, Suriname</sub> |
+| 105 | [Kawiesh](https://github.com/kawiesh) <sub>&#64;kawiesh</sub> | **1** | 4 | <sub>Suriname</sub> |
+| 106 | [Suniel Rampadarath](https://github.com/srgith) <sub>&#64;srgith</sub> | **1** | 4 | <sub>Suriname</sub> |
+| 107 | [Fabian Jacott](https://github.com/doctorneon) <sub>&#64;doctorneon</sub> | **1** | 3 | <sub>Suriname</sub> |
+| 108 | [Travis Betterson](https://github.com/Travis-9) <sub>&#64;Travis-9</sub> | **1** | 3 | <sub>Paramaribo</sub> |
+| 109 | [Anthony Cordua](https://github.com/ancordua) <sub>&#64;ancordua</sub> | **1** | 2 | <sub>Paramaribo - Suriname</sub> |
+| 110 | [elirodval](https://github.com/elirodval) <sub>&#64;elirodval</sub> | **1** | 2 | <sub>Paramaribo, Suriname</sub> |
+| 111 | [Jamil Kasan](https://github.com/JamilKasan) <sub>&#64;JamilKasan</sub> | **1** | 2 | <sub>Suriname</sub> |
+| 112 | [Protrade International](https://github.com/ProtradeInternational) <sub>&#64;ProtradeInternational</sub> | **1** | 2 | <sub>Suriname</sub> |
+| 113 | [Giorgio](https://github.com/rokiyuri) <sub>&#64;rokiyuri</sub> | **1** | 2 | <sub>Suriname (South America)</sub> |
+| 114 | [Shivan Soeradj Angnoe](https://github.com/ShivanMavaCore369) <sub>&#64;ShivanMavaCore369</sub> | **1** | 2 | <sub>Paramaribo</sub> |
+| 115 | [Chervin Arno](https://github.com/chervinarno) <sub>&#64;chervinarno</sub> | **1** | 1 | <sub>Paramaribo, Suriname</sub> |
+| 116 | [codename-4885](https://github.com/codename-4885) <sub>&#64;codename-4885</sub> | **1** | 1 | <sub>Republic of Suriname</sub> |
+| 117 | [Carlos Wijders](https://github.com/cwijders) <sub>&#64;cwijders</sub> | **1** | 1 | <sub>Paramaribo, Suriname</sub> |
+| 118 | [Ielaiza Ellensburg](https://github.com/EllyEllens) <sub>&#64;EllyEllens</sub> | **1** | 1 | <sub>Suriname</sub> |
 | 119 | [Kloudxyz](https://github.com/kloudxyz) <sub>&#64;kloudxyz</sub> | **1** | 1 | <sub>Suriname</sub> |
 | 120 | [LordSMG](https://github.com/lordsmg21) <sub>&#64;lordsmg21</sub> | **1** | 1 | <sub>Paramaribo</sub> |
 | 121 | [Santosh Kanhaisingh](https://github.com/Santosh-Kanhaisingh) <sub>&#64;Santosh-Kanhaisingh</sub> | **1** | 1 | <sub>Suriname</sub> |

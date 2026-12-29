@@ -402,23 +402,23 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/TheJustas228"><img src="https://avatars.githubusercontent.com/u/59165658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheJustas228"><b>Justas</b></a><br><sub>&#64;TheJustas228</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">15</td>
+<td><sub>Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/GiedriusS"><img src="https://avatars.githubusercontent.com/u/2377233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiedriusS"><b>Giedrius Statkevičius</b></a><br><sub>&#64;GiedriusS</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">71</td>
 <td><sub>Kaunas</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/aarani"><img src="https://avatars.githubusercontent.com/u/9452646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aarani"><b>Afshin Arani</b></a><br><sub>&#64;aarani</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">31</td>
-<td><sub>Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/TheJustas228"><img src="https://avatars.githubusercontent.com/u/59165658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheJustas228"><b>Justas</b></a><br><sub>&#64;TheJustas228</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">15</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
@@ -1103,9 +1103,9 @@
 | 461 | [Anton Zakharenka](https://github.com/Zaharenko) <sub>&#64;Zaharenko</sub> | **19** | 56 | <sub>Vilnius, Lithuania</sub> |
 | 462 | [Tautvydas Dulskis](https://github.com/tautiz) <sub>&#64;tautiz</sub> | **19** | 47 | <sub>Kaunas</sub> |
 | 463 | [Kornelijus](https://github.com/Kornelijus) <sub>&#64;Kornelijus</sub> | **19** | 33 | <sub>🇱🇹 🇪🇺</sub> |
-| 464 | [Ruta Jakute](https://github.com/rutaio) <sub>&#64;rutaio</sub> | **19** | 30 | <sub>Vilnius, Lithuania</sub> |
-| 465 | [Mantas](https://github.com/xHeptc) <sub>&#64;xHeptc</sub> | **19** | 30 | <sub>Lithuania</sub> |
-| 466 | [Darau, Blė](https://github.com/darauble) <sub>&#64;darauble</sub> | **19** | 28 | <sub>Lithuania</sub> |
+| 464 | [Darau, Blė](https://github.com/darauble) <sub>&#64;darauble</sub> | **19** | 30 | <sub>Lithuania</sub> |
+| 465 | [Ruta Jakute](https://github.com/rutaio) <sub>&#64;rutaio</sub> | **19** | 30 | <sub>Vilnius, Lithuania</sub> |
+| 466 | [Mantas](https://github.com/xHeptc) <sub>&#64;xHeptc</sub> | **19** | 30 | <sub>Lithuania</sub> |
 | 467 | [Anton Pocius](https://github.com/nolequen) <sub>&#64;nolequen</sub> | **19** | 26 | <sub>Klaipeda, Lithuania</sub> |
 | 468 | [Daniel Grek Sanchez Castellanos](https://github.com/dasaco) <sub>&#64;dasaco</sub> | **19** | 22 | <sub>Vilnius, Lithuania</sub> |
 | 469 | [ZetGo &#124; Aleksej K.](https://github.com/ZetGoHack) <sub>&#64;ZetGoHack</sub> | **19** | 20 | <sub>Lithuania</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,440 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,432 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 26 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

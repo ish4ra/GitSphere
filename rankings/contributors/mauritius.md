@@ -1019,19 +1019,19 @@
 | 183 | [Francis Kikulwe](https://github.com/Franc15) <sub>&#64;Franc15</sub> | **67** | 62 | 0 | 0 | 0 |
 | 184 | [Powoh Phinehas](https://github.com/Phinehas2006) <sub>&#64;Phinehas2006</sub> | **67** | 59 | 0 | 0 | 0 |
 | 185 | [Shivanee Moonesawmy](https://github.com/ShivaneeM-23) <sub>&#64;ShivaneeM-23</sub> | **65** | 63 | 0 | 0 | 0 |
-| 186 | [Moffo Sergeo](https://github.com/legenie1) <sub>&#64;legenie1</sub> | **65** | 52 | 1 | 8 | 0 |
-| 187 | [Ismail Imrit](https://github.com/imrit450) <sub>&#64;imrit450</sub> | **64** | 63 | 0 | 0 | 0 |
-| 188 | [Jesutomisin &quot;Gunn&quot; Ipinmoye](https://github.com/tommyjgunn-msc) <sub>&#64;tommyjgunn-msc</sub> | **64** | 53 | 4 | 0 | 0 |
-| 189 | [Wasseem Khayrattee](https://github.com/wkhayrattee) <sub>&#64;wkhayrattee</sub> | **64** | 45 | 16 | 0 | 0 |
-| 190 | [Franck Bissaye](https://github.com/bissaye) <sub>&#64;bissaye</sub> | **63** | 58 | 2 | 0 | 0 |
-| 191 | [Benjamin BOUFFIER](https://github.com/binouze) <sub>&#64;binouze</sub> | **62** | 60 | 0 | 0 | 0 |
-| 192 | [kesaven](https://github.com/kesaven8) <sub>&#64;kesaven8</sub> | **62** | 48 | 5 | 0 | 0 |
-| 193 | [Boodhoo Shashiraj (Pravesh)](https://github.com/prav1807) <sub>&#64;prav1807</sub> | **62** | 17 | 4 | 36 | 0 |
-| 194 | [web-orbit12](https://github.com/web-orbit12) <sub>&#64;web-orbit12</sub> | **62** | 6 | 3 | 0 | 1 |
-| 195 | [Riaan du Plessis](https://github.com/RiaanDP) <sub>&#64;RiaanDP</sub> | **61** | 60 | 0 | 0 | 0 |
-| 196 | [Daniel Githiomi](https://github.com/githiomi) <sub>&#64;githiomi</sub> | **61** | 56 | 4 | 0 | 0 |
-| 197 | [Tokiniaina Randrianarimanana](https://github.com/tokiniaina-dev) <sub>&#64;tokiniaina-dev</sub> | **61** | 56 | 2 | 0 | 0 |
-| 198 | [Gilbert Clement Bouic](https://github.com/gilbertbouic) <sub>&#64;gilbertbouic</sub> | **61** | 53 | 5 | 0 | 0 |
+| 186 | [Gilbert Clement Bouic](https://github.com/gilbertbouic) <sub>&#64;gilbertbouic</sub> | **65** | 57 | 5 | 0 | 0 |
+| 187 | [Moffo Sergeo](https://github.com/legenie1) <sub>&#64;legenie1</sub> | **65** | 52 | 1 | 8 | 0 |
+| 188 | [Ismail Imrit](https://github.com/imrit450) <sub>&#64;imrit450</sub> | **64** | 63 | 0 | 0 | 0 |
+| 189 | [Jesutomisin &quot;Gunn&quot; Ipinmoye](https://github.com/tommyjgunn-msc) <sub>&#64;tommyjgunn-msc</sub> | **64** | 53 | 4 | 0 | 0 |
+| 190 | [Wasseem Khayrattee](https://github.com/wkhayrattee) <sub>&#64;wkhayrattee</sub> | **64** | 45 | 16 | 0 | 0 |
+| 191 | [Franck Bissaye](https://github.com/bissaye) <sub>&#64;bissaye</sub> | **63** | 58 | 2 | 0 | 0 |
+| 192 | [Benjamin BOUFFIER](https://github.com/binouze) <sub>&#64;binouze</sub> | **62** | 60 | 0 | 0 | 0 |
+| 193 | [kesaven](https://github.com/kesaven8) <sub>&#64;kesaven8</sub> | **62** | 48 | 5 | 0 | 0 |
+| 194 | [Boodhoo Shashiraj (Pravesh)](https://github.com/prav1807) <sub>&#64;prav1807</sub> | **62** | 17 | 4 | 36 | 0 |
+| 195 | [web-orbit12](https://github.com/web-orbit12) <sub>&#64;web-orbit12</sub> | **62** | 6 | 3 | 0 | 1 |
+| 196 | [Riaan du Plessis](https://github.com/RiaanDP) <sub>&#64;RiaanDP</sub> | **61** | 60 | 0 | 0 | 0 |
+| 197 | [Daniel Githiomi](https://github.com/githiomi) <sub>&#64;githiomi</sub> | **61** | 56 | 4 | 0 | 0 |
+| 198 | [Tokiniaina Randrianarimanana](https://github.com/tokiniaina-dev) <sub>&#64;tokiniaina-dev</sub> | **61** | 56 | 2 | 0 | 0 |
 | 199 | [Shruti](https://github.com/Shruti-Devi) <sub>&#64;Shruti-Devi</sub> | **61** | 37 | 20 | 0 | 0 |
 | 200 | [Khavish Anshudass Bhundoo](https://github.com/khavishbhundoo) <sub>&#64;khavishbhundoo</sub> | **61** | 22 | 18 | 12 | 4 |
 | 201 | [Yvette Tuyambaze](https://github.com/Yvettetuyambaze) <sub>&#64;Yvettetuyambaze</sub> | **60** | 53 | 1 | 0 | 0 |
@@ -1528,7 +1528,7 @@
 | 4 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **55** | #5 |
 | 5 | [Pranav Seewoodharry](https://github.com/PranavSeew) <sub>&#64;PranavSeew</sub> | **53** | #49 |
 | 6 | [Shaan Nobee](https://github.com/shaan1337) <sub>&#64;shaan1337</sub> | **41** | #161 |
-| 7 | [Boodhoo Shashiraj (Pravesh)](https://github.com/prav1807) <sub>&#64;prav1807</sub> | **36** | #193 |
+| 7 | [Boodhoo Shashiraj (Pravesh)](https://github.com/prav1807) <sub>&#64;prav1807</sub> | **36** | #194 |
 | 8 | [William Chong](https://github.com/w1am) <sub>&#64;w1am</sub> | **29** | #31 |
 | 9 | [Mugisha Eric](https://github.com/mugisha-eric) <sub>&#64;mugisha-eric</sub> | **19** | #62 |
 | 10 | [Zafir Sk Heerah](https://github.com/zfir) <sub>&#64;zfir</sub> | **16** | #19 |

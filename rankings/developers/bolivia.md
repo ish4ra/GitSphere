@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/stanlee321"><img src="https://avatars.githubusercontent.com/u/7696948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stanlee321"><b>Stanley Salvatierra</b></a><br><sub>&#64;stanlee321</sub></td>
-<td align="right"><b>54</b></td>
+<td align="right"><b>53</b></td>
 <td align="right">441</td>
 <td><sub>Bolivia</sub></td>
 </tr>
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/carakan"><img src="https://avatars.githubusercontent.com/u/6695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carakan"><b>Carlos Ramos</b></a><br><sub>&#64;carakan</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">89</td>
-<td><sub>Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/andres-vasquez"><img src="https://avatars.githubusercontent.com/u/5274840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andres-vasquez"><b>Andres Vasquez</b></a><br><sub>&#64;andres-vasquez</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">85</td>
 <td><sub>La Paz, Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/carakan"><img src="https://avatars.githubusercontent.com/u/6695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carakan"><b>Carlos Ramos</b></a><br><sub>&#64;carakan</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">90</td>
+<td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>

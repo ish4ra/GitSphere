@@ -6,9 +6,9 @@
 "terms": {"count":148,"fingerprint":"148:31f6f0b7"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Serbia","kind":"users","queue":[{"metric":[0,0],"created":["2016-02-22T22:25:19Z","2017-05-06T01:37:29Z"],"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0},{"metric":[0,0],"created":["2014-12-11T19:13:08Z","2016-02-22T22:25:18Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2012-07-18T12:48:45Z","2014-12-11T19:13:07Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-18T12:48:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:14:59.069Z","stats":{"splits":48,"leaves":45,"pages":366}},
+"active": {"term":"Serbia","kind":"users","queue":[{"metric":[0,0],"created":["2016-02-22T22:25:19Z","2017-05-06T01:37:29Z"],"cursor":"Y3Vyc29yOjk1MA==","page":20,"retrieved":950,"attempts":0},{"metric":[0,0],"created":["2014-12-11T19:13:08Z","2016-02-22T22:25:18Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2012-07-18T12:48:45Z","2014-12-11T19:13:07Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-18T12:48:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:14:59.069Z","stats":{"splits":48,"leaves":45,"pages":372}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":414,"pages":366,"accounts":16871},
+"stats": {"requests":420,"pages":372,"accounts":17171},
 "updatedAt": "2026-12-10T03:14:59.069Z"
 }

@@ -1075,10 +1075,10 @@
 | 433 | [Henry Seng](https://github.com/panhna) <sub>&#64;panhna</sub> | **13** | 24 | <sub>Phnom Penh - Cambodia</sub> |
 | 434 | [Quantitative Technologies](https://github.com/quantitative-technologies) <sub>&#64;quantitative-technologies</sub> | **13** | 24 | <sub>Phnom Penh</sub> |
 | 435 | [Headangelly Huy](https://github.com/Angelly234) <sub>&#64;Angelly234</sub> | **13** | 23 | <sub>Phnom Penh, Cambodia</sub> |
-| 436 | [Zero (Kimhoir Na)](https://github.com/zeroboy0010) <sub>&#64;zeroboy0010</sub> | **13** | 22 | <sub>Phnom Penh</sub> |
-| 437 | [Tongmenglay Smae](https://github.com/Joselay) <sub>&#64;Joselay</sub> | **13** | 21 | <sub>Cambodia</sub> |
-| 438 | [Sovann Lyna](https://github.com/LynaSovann) <sub>&#64;LynaSovann</sub> | **13** | 21 | <sub>Phnom Penh, Cambodia</sub> |
-| 439 | [Error404](https://github.com/Noidea1001) <sub>&#64;Noidea1001</sub> | **13** | 21 | <sub>Phnom Penh</sub> |
+| 436 | [Tongmenglay Smae](https://github.com/Joselay) <sub>&#64;Joselay</sub> | **13** | 23 | <sub>Cambodia</sub> |
+| 437 | [Error404](https://github.com/Noidea1001) <sub>&#64;Noidea1001</sub> | **13** | 22 | <sub>Phnom Penh</sub> |
+| 438 | [Zero (Kimhoir Na)](https://github.com/zeroboy0010) <sub>&#64;zeroboy0010</sub> | **13** | 22 | <sub>Phnom Penh</sub> |
+| 439 | [Sovann Lyna](https://github.com/LynaSovann) <sub>&#64;LynaSovann</sub> | **13** | 21 | <sub>Phnom Penh, Cambodia</sub> |
 | 440 | [BoB](https://github.com/putheka) <sub>&#64;putheka</sub> | **13** | 21 | <sub>Cambodia-Phnom Penh</sub> |
 | 441 | [Borey Lim](https://github.com/borey) <sub>&#64;borey</sub> | **13** | 20 | <sub>Cambodia</sub> |
 | 442 | [Kong Sothearith](https://github.com/K-Sothearith) <sub>&#64;K-Sothearith</sub> | **13** | 20 | <sub>Phnom Penh, Cambodia</sub> |
@@ -1115,7 +1115,7 @@
 | 473 | [Neuy Mich](https://github.com/begoingto) <sub>&#64;begoingto</sub> | **12** | 33 | <sub>Phnom Penh, Cambodia</sub> |
 | 474 | [SOEUK BONDOL](https://github.com/SoeukBondol-ai) <sub>&#64;SoeukBondol-ai</sub> | **12** | 29 | <sub>Phnom Penh</sub> |
 | 475 | [Bo Chhoranndorn](https://github.com/Chhoranndorn) <sub>&#64;Chhoranndorn</sub> | **12** | 27 | <sub>Cambodia , Krong Siemreap</sub> |
-| 476 | [SeavIk](https://github.com/Seavik168) <sub>&#64;Seavik168</sub> | **12** | 25 | <sub>Cambodia</sub> |
+| 476 | [SeavIk](https://github.com/Seavik168) <sub>&#64;Seavik168</sub> | **12** | 26 | <sub>Cambodia</sub> |
 | 477 | [LancD](https://github.com/VorngViseth) <sub>&#64;VorngViseth</sub> | **12** | 23 | <sub>Cambodia - PhnomPenh</sub> |
 | 478 | [Kimsong SAO](https://github.com/kimsongsao) <sub>&#64;kimsongsao</sub> | **12** | 22 | <sub>Cambodia</sub> |
 | 479 | [Setak Varaman !!!!](https://github.com/cheamseta) <sub>&#64;cheamseta</sub> | **12** | 19 | <sub>Cambodia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 48 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

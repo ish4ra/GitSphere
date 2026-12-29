@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MQ.json">JSON</a>
 
 </div>
 
@@ -323,6 +323,15 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/optimal-system"><img src="https://avatars.githubusercontent.com/u/131798079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/optimal-system"><b>Olivier MOREAU</b></a><br><sub>&#64;optimal-system · 0 followers</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">22</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/FGA-TechSystem"><img src="https://avatars.githubusercontent.com/u/207384838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FGA-TechSystem"><b>Franck GENEVIEVE-ANASTASIE</b></a><br><sub>&#64;FGA-TechSystem · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">20</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/WilliamMSL"><img src="https://avatars.githubusercontent.com/u/105249406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WilliamMSL"><b>WilliamMSL</b></a><br><sub>&#64;WilliamMSL · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">19</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/anthony-nosibor"><img src="https://avatars.githubusercontent.com/u/64765109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthony-nosibor"><b>Anthony nosibor</b></a><br><sub>&#64;anthony-nosibor · 7 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">17</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/tolobial"><img src="https://avatars.githubusercontent.com/u/2273317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tolobial"><b>Patrick PLACIDE</b></a><br><sub>&#64;tolobial · 2 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
@@ -358,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/paco972"><img src="https://avatars.githubusercontent.com/u/18752140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paco972"><b>Pascal PISZYNA</b></a><br><sub>&#64;paco972 · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">16</td>
@@ -367,18 +376,9 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/SKYS-IT"><img src="https://avatars.githubusercontent.com/u/323659146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SKYS-IT"><b>SKYS-IT</b></a><br><sub>&#64;SKYS-IT · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/optimal-system"><img src="https://avatars.githubusercontent.com/u/131798079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/optimal-system"><b>Olivier MOREAU</b></a><br><sub>&#64;optimal-system · 0 followers</sub></td>
-<td align="right"><b>17</b></td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -789,7 +789,7 @@
 | 6 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **13** | #8 |
 | 7 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **9** | #15 |
 | 8 | [Xavier GRANDJEAN](https://github.com/xgrandjean) <sub>&#64;xgrandjean</sub> | **8** | #18 |
-| 9 | [Anthony nosibor](https://github.com/anthony-nosibor) <sub>&#64;anthony-nosibor</sub> | **5** | #36 |
+| 9 | [Anthony nosibor](https://github.com/anthony-nosibor) <sub>&#64;anthony-nosibor</sub> | **5** | #37 |
 | 10 | [Hervé de CHAVIGNY](https://github.com/vevedh) <sub>&#64;vevedh</sub> | **4** | #12 |
 
 </details>
@@ -833,7 +833,7 @@
 - **Measured:** 186 of 186 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** round completed 13 Dec 2026.
+- **Location discovery:** round completed 29 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

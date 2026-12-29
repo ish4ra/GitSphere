@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 394</sub> | <a href="../contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟢 155</sub></a> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 394</sub> | <a href="../contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟢 153</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -777,7 +777,7 @@
 | 143 | [BlizzyC ( Alias Rico )](https://github.com/RicoAlv) <sub>&#64;RicoAlv</sub> | **1** | 0 | <sub>Monaco</sub> |
 | 144 | [Vik](https://github.com/Vik-tec) <sub>&#64;Vik-tec</sub> | **1** | 0 | <sub>Monaco</sub> |
 | 145 | [Daniel](https://github.com/dssp100) <sub>&#64;dssp100</sub> | **0** | 81 | <sub>World Wide, most common places…</sub> |
-| 146 | [Coffee](https://github.com/SashaTrincher) <sub>&#64;SashaTrincher</sub> | **0** | 74 | <sub>Monaco, Monte Carlo</sub> |
+| 146 | [Coffee](https://github.com/SashaTrincher) <sub>&#64;SashaTrincher</sub> | **0** | 75 | <sub>Monaco, Monte Carlo</sub> |
 | 147 | [???](https://github.com/mk-btc0) <sub>&#64;mk-btc0</sub> | **0** | 31 | <sub>Monaco</sub> |
 | 148 | [mishaqwerly](https://github.com/mishaqwerly) <sub>&#64;mishaqwerly</sub> | **0** | 28 | <sub>Monaco</sub> |
 | 149 | [Viacheslav Bondar](https://github.com/SAVKALEGA) <sub>&#64;SAVKALEGA</sub> | **0** | 17 | <sub>Monaco</sub> |

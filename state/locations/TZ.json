@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-24T11:14:31.405Z",
 "terms": {"count":145,"fingerprint":"145:8dc5bbcf"},
 "termIndex": 47,
-"specIndex": 0,
+"specIndex": 1,
 "active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":450,"pages":389,"accounts":12837},
-"updatedAt": "2026-12-28T21:46:28.073Z"
+"stats": {"requests":451,"pages":390,"accounts":12838},
+"updatedAt": "2026-12-29T09:49:40.472Z"
 }

@@ -967,10 +967,10 @@
 | 131 | [Sheikh El-Moctar](https://github.com/SheikhElMoctarG) <sub>&#64;SheikhElMoctarG</sub> | **17** | 15 | 0 | 0 | 0 |
 | 132 | [Mohamed Yahye El Joud](https://github.com/myeljoud) <sub>&#64;myeljoud</sub> | **17** | 14 | 1 | 0 | 0 |
 | 133 | [Ahmed Elkory](https://github.com/ahmed-elkory) <sub>&#64;ahmed-elkory</sub> | **16** | 15 | 0 | 0 | 0 |
-| 134 | [Djilit Abdellahi](https://github.com/Djilit-Abdellahi) <sub>&#64;Djilit-Abdellahi</sub> | **15** | 12 | 3 | 0 | 0 |
-| 135 | [Hussein Sedoum](https://github.com/HousseinSA) <sub>&#64;HousseinSA</sub> | **15** | 10 | 2 | 0 | 0 |
-| 136 | [Mohamed Ahmedou](https://github.com/mohamed-ahmedou) <sub>&#64;mohamed-ahmedou</sub> | **14** | 13 | 0 | 0 | 0 |
-| 137 | [Baye Dieng](https://github.com/bayedieng) <sub>&#64;bayedieng</sub> | **14** | 12 | 0 | 0 | 0 |
+| 134 | [Baye Dieng](https://github.com/bayedieng) <sub>&#64;bayedieng</sub> | **15** | 13 | 0 | 0 | 0 |
+| 135 | [Djilit Abdellahi](https://github.com/Djilit-Abdellahi) <sub>&#64;Djilit-Abdellahi</sub> | **15** | 12 | 3 | 0 | 0 |
+| 136 | [Hussein Sedoum](https://github.com/HousseinSA) <sub>&#64;HousseinSA</sub> | **15** | 10 | 2 | 0 | 0 |
+| 137 | [Mohamed Ahmedou](https://github.com/mohamed-ahmedou) <sub>&#64;mohamed-ahmedou</sub> | **14** | 13 | 0 | 0 | 0 |
 | 138 | [Mohamed MOHAMED SALEM](https://github.com/MohamedSalem32) <sub>&#64;MohamedSalem32</sub> | **14** | 12 | 0 | 0 | 0 |
 | 139 | [EL-Arby](https://github.com/EL-Arby) <sub>&#64;EL-Arby</sub> | **14** | 12 | 0 | 0 | 0 |
 | 140 | [Eness](https://github.com/eness0009-maker) <sub>&#64;eness0009-maker</sub> | **14** | 12 | 0 | 0 | 0 |

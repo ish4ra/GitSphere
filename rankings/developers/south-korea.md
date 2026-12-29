@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/gisbi-kim"><img src="https://avatars.githubusercontent.com/u/14989535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gisbi-kim"><b>Giseop Kim</b></a><br><sub>&#64;gisbi-kim</sub></td>
+<td align="right"><b>1,216</b></td>
+<td align="right">361</td>
+<td><sub>Daegu, South Korea</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/evan-moon"><img src="https://avatars.githubusercontent.com/u/19145342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evan-moon"><b>Evan Moon</b></a><br><sub>&#64;evan-moon</sub></td>
 <td align="right"><b>1,216</b></td>
 <td align="right">39</td>
 <td><sub>Seoul, South Korea</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/gisbi-kim"><img src="https://avatars.githubusercontent.com/u/14989535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gisbi-kim"><b>Giseop Kim</b></a><br><sub>&#64;gisbi-kim</sub></td>
-<td align="right"><b>1,215</b></td>
-<td align="right">361</td>
-<td><sub>Daegu, South Korea</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -738,7 +738,7 @@
 | 104 | [Minjoon Seo](https://github.com/seominjoon) <sub>&#64;seominjoon</sub> | **632** | 30 | <sub>Seoul, Republic of Korea</sub> |
 | 105 | [Sung Jeon](https://github.com/BasixKOR) <sub>&#64;BasixKOR</sub> | **624** | 313 | <sub>Seoul, Republic of Korea</sub> |
 | 106 | [Woohyeon](https://github.com/rohjs) <sub>&#64;rohjs</sub> | **622** | 55 | <sub>Seoul, Korea</sub> |
-| 107 | [Pyo](https://github.com/robotpilot) <sub>&#64;robotpilot</sub> | **610** | 57 | <sub>Seoul, KOREA</sub> |
+| 107 | [Pyo](https://github.com/robotpilot) <sub>&#64;robotpilot</sub> | **611** | 57 | <sub>Seoul, KOREA</sub> |
 | 108 | [Oliver&#39;s Life](https://github.com/tail-s) <sub>&#64;tail-s</sub> | **603** | 57 | <sub>Seoul, Korea</sub> |
 | 109 | [yceffort](https://github.com/yceffort) <sub>&#64;yceffort</sub> | **595** | 58 | <sub>Korea</sub> |
 | 110 | [romee](https://github.com/fivetop) <sub>&#64;fivetop</sub> | **594** | 123 | <sub>Seoul</sub> |
@@ -1673,7 +1673,7 @@
 | Busan | 9 | ▏ | #188 <a href="https://github.com/Jabee7531">&#64;Jabee7531</a> |
 | Seoul Korea | 6 | ▏ | #227 <a href="https://github.com/serithemage">&#64;serithemage</a> |
 | Gyeonggi-do | 5 | ▏ | #24 <a href="https://github.com/outsideris">&#64;outsideris</a> |
-| Daegu | 4 | ▏ | #39 <a href="https://github.com/gisbi-kim">&#64;gisbi-kim</a> |
+| Daegu | 4 | ▏ | #38 <a href="https://github.com/gisbi-kim">&#64;gisbi-kim</a> |
 | Incheon | 3 | ▏ | #115 <a href="https://github.com/zeeshanlakhani">&#64;zeeshanlakhani</a> |
 | Pangyo | 3 | ▏ | #190 <a href="https://github.com/powerstrong">&#64;powerstrong</a> |
 | Anyang | 3 | ▏ | #785 <a href="https://github.com/le2sky">&#64;le2sky</a> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 149 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 149 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

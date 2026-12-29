@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/jeiang"><img src="https://avatars.githubusercontent.com/u/31970261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeiang"><b>Aidan Pinard</b></a><br><sub>&#64;jeiang</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">67</td>
+<td align="right">70</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>

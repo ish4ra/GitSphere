@@ -791,6 +791,15 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/Issue-me"><img src="https://avatars.githubusercontent.com/u/143882358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Issue-me"><b>Ishal Prishika Chand</b></a><br><sub>&#64;Issue-me · 1 followers</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">23</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/daiHao4312"><img src="https://avatars.githubusercontent.com/u/121597787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daiHao4312"><b>Chuanlin Dai</b></a><br><sub>&#64;daiHao4312 · 2 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">20</td>
@@ -799,7 +808,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/m055996"><img src="https://avatars.githubusercontent.com/u/130617396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m055996"><b>araj55996</b></a><br><sub>&#64;m055996 · 2 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">20</td>
@@ -808,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/felix-davui-679"><img src="https://avatars.githubusercontent.com/u/196423003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felix-davui-679"><b>Filimone Davui</b></a><br><sub>&#64;felix-davui-679 · 1 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">18</td>
@@ -817,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/qarau"><img src="https://avatars.githubusercontent.com/u/20855269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qarau"><b>TropicalDev</b></a><br><sub>&#64;qarau · 1 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">11</td>
@@ -826,7 +835,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/anuraag165"><img src="https://avatars.githubusercontent.com/u/72689442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anuraag165"><b>Anuraag Raj</b></a><br><sub>&#64;anuraag165 · 22 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">21</td>
@@ -835,7 +844,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/panyy0"><img src="https://avatars.githubusercontent.com/u/22901235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panyy0"><b>Mike Wojcik</b></a><br><sub>&#64;panyy0 · 0 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">9</td>
@@ -844,7 +853,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/KelvinJhu"><img src="https://avatars.githubusercontent.com/u/128337775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KelvinJhu"><b>Kelvin Jhu</b></a><br><sub>&#64;KelvinJhu · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">21</td>
@@ -853,7 +862,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/tomasikororua"><img src="https://avatars.githubusercontent.com/u/83528029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomasikororua"><b>Tom Kororua</b></a><br><sub>&#64;tomasikororua · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">18</td>
@@ -862,7 +871,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/raashikapadia-art"><img src="https://avatars.githubusercontent.com/u/244823546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raashikapadia-art"><b>Raashi kapadia</b></a><br><sub>&#64;raashikapadia-art · 2 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">16</td>
@@ -871,7 +880,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Launchers-FJ"><img src="https://avatars.githubusercontent.com/u/310806731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Launchers-FJ"><b>Launch Layer Fiji</b></a><br><sub>&#64;Launchers-FJ · 1 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">19</td>
@@ -880,22 +889,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/jsjjl"><img src="https://avatars.githubusercontent.com/u/2390787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsjjl"><b>jiangjinlei</b></a><br><sub>&#64;jsjjl · 3 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">4</td>
 <td align="right">3</td>
 <td align="right">1</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/Issue-me"><img src="https://avatars.githubusercontent.com/u/143882358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Issue-me"><b>Ishal Prishika Chand</b></a><br><sub>&#64;Issue-me · 1 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -1265,7 +1265,7 @@
 | 🥇 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **15** | #3 |
 | 🥈 | [vishant chand](https://github.com/vishantchand) <sub>&#64;vishantchand</sub> | **4** | #64 |
 | 🥉 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **2** | #8 |
-| 4 | [jiangjinlei](https://github.com/jsjjl) <sub>&#64;jsjjl</sub> | **1** | #96 |
+| 4 | [jiangjinlei](https://github.com/jsjjl) <sub>&#64;jsjjl</sub> | **1** | #97 |
 | 5 | [Helping poor people](https://github.com/zub-A) <sub>&#64;zub-A</sub> | **1** | #257 |
 
 </details>

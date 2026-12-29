@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh</sub></td>
-<td align="right"><b>22,780</b></td>
+<td align="right"><b>22,722</b></td>
 <td align="right">206</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -1131,13 +1131,13 @@
 | 489 | [Swafox](https://github.com/Swafox) <sub>&#64;Swafox</sub> | **83** | 20 | <sub>Finland</sub> |
 | 490 | [Bruno Posa](https://github.com/BrunoPosa) <sub>&#64;BrunoPosa</sub> | **83** | 19 | <sub>Helsinki, Finland</sub> |
 | 491 | [Mikko Kokko](https://github.com/mikkokko) <sub>&#64;mikkokko</sub> | **83** | 7 | <sub>Finland</sub> |
-| 492 | [Roni Äikäs](https://github.com/raikasdev) <sub>&#64;raikasdev</sub> | **82** | 117 | <sub>Jämsä, Finland</sub> |
-| 493 | [Ismo Vuorinen](https://github.com/ivuorinen) <sub>&#64;ivuorinen</sub> | **82** | 115 | <sub>Tampere, Finland</sub> |
-| 494 | [Risto Saarelma](https://github.com/rsaarelm) <sub>&#64;rsaarelm</sub> | **82** | 94 | <sub>Finland</sub> |
-| 495 | [Sasu Mäkinen](https://github.com/sasumaki) <sub>&#64;sasumaki</sub> | **82** | 47 | <sub>Finland</sub> |
-| 496 | [Amy Blais](https://github.com/amyblais) <sub>&#64;amyblais</sub> | **82** | 21 | <sub>Finland</sub> |
-| 497 | [rasmus](https://github.com/ahtavarasmus) <sub>&#64;ahtavarasmus</sub> | **82** | 0 | <sub>Helsinki</sub> |
-| 498 | [Jarkko Saltiola](https://github.com/jasalt) <sub>&#64;jasalt</sub> | **81** | 165 | <sub>Finland, Helsinki</sub> |
+| 492 | [Jarkko Saltiola](https://github.com/jasalt) <sub>&#64;jasalt</sub> | **82** | 165 | <sub>Finland, Helsinki</sub> |
+| 493 | [Roni Äikäs](https://github.com/raikasdev) <sub>&#64;raikasdev</sub> | **82** | 117 | <sub>Jämsä, Finland</sub> |
+| 494 | [Ismo Vuorinen](https://github.com/ivuorinen) <sub>&#64;ivuorinen</sub> | **82** | 115 | <sub>Tampere, Finland</sub> |
+| 495 | [Risto Saarelma](https://github.com/rsaarelm) <sub>&#64;rsaarelm</sub> | **82** | 94 | <sub>Finland</sub> |
+| 496 | [Sasu Mäkinen](https://github.com/sasumaki) <sub>&#64;sasumaki</sub> | **82** | 47 | <sub>Finland</sub> |
+| 497 | [Amy Blais](https://github.com/amyblais) <sub>&#64;amyblais</sub> | **82** | 21 | <sub>Finland</sub> |
+| 498 | [rasmus](https://github.com/ahtavarasmus) <sub>&#64;ahtavarasmus</sub> | **82** | 0 | <sub>Helsinki</sub> |
 | 499 | [Maria Rohnonen](https://github.com/mrohnonen) <sub>&#64;mrohnonen</sub> | **81** | 51 | <sub>Espoo, Finland</sub> |
 | 500 | [Usman Gill](https://github.com/UsmanGill-UG) <sub>&#64;UsmanGill-UG</sub> | **81** | 51 | <sub>Finland</sub> |
 
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,464 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,459 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

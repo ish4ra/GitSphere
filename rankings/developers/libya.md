@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tahaelfitouri"><img src="https://avatars.githubusercontent.com/u/232692906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tahaelfitouri"><b>Taha Mohamed Shawkat Elfitouri</b></a><br><sub>&#64;tahaelfitouri</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">2</td>
 <td><sub>Tripoli, Libya</sub></td>
 </tr>
@@ -1621,41 +1621,41 @@
 | 963 | [Tasneem Khalid Alratail](https://github.com/Tasneem-Alratail) <sub>&#64;Tasneem-Alratail</sub> | **0** | 4 | <sub>Libya</sub> |
 | 964 | [Tasnim Hasune Talha](https://github.com/tasnim-talha) <sub>&#64;tasnim-talha</sub> | **0** | 4 | <sub>Libya</sub> |
 | 965 | [Tawergha City Rebuilding Device](https://github.com/tcrfund) <sub>&#64;tcrfund</sub> | **0** | 4 | <sub>Tawergha, Libya.</sub> |
-| 966 | [Yousef Alakhdar](https://github.com/ylakder) <sub>&#64;ylakder</sub> | **0** | 4 | <sub>Tripoli-Libya</sub> |
-| 967 | [Abdulfattah.Barka](https://github.com/abdobiala2021) <sub>&#64;abdobiala2021</sub> | **0** | 3 | <sub>libya-tripoli</sub> |
-| 968 | [Abdulhady Rges](https://github.com/AbdulhadyAR) <sub>&#64;AbdulhadyAR</sub> | **0** | 3 | <sub>Benghazi, Libya</sub> |
-| 969 | [Abdulrhman Abdullah](https://github.com/abdulrhman-errabti) <sub>&#64;abdulrhman-errabti</sub> | **0** | 3 | <sub>Libya</sub> |
-| 970 | [Alyan A.Benissa](https://github.com/ABENISSA) <sub>&#64;ABENISSA</sub> | **0** | 3 | <sub>Tripoli, Libya</sub> |
-| 971 | [Emad Adwebi](https://github.com/Adwebi) <sub>&#64;Adwebi</sub> | **0** | 3 | <sub>Libya - Misrata</sub> |
-| 972 | [Ahmed alnajem&#124;أحمد الناجم](https://github.com/Ahmed-Alnajem) <sub>&#64;Ahmed-Alnajem</sub> | **0** | 3 | <sub>Sabratha,libya</sub> |
-| 973 | [abdo](https://github.com/AiTech67) <sub>&#64;AiTech67</sub> | **0** | 3 | <sub>libya</sub> |
-| 974 | [Ali ElDalley](https://github.com/Ali-ElDalley) <sub>&#64;Ali-ElDalley</sub> | **0** | 3 | <sub>Libya</sub> |
-| 975 | [Ali Nashnush](https://github.com/Ali-Nash) <sub>&#64;Ali-Nash</sub> | **0** | 3 | <sub>Libya/Tripoli</sub> |
-| 976 | [لقمان احمد](https://github.com/aljraryaljrary01-sketch) <sub>&#64;aljraryaljrary01-sketch</sub> | **0** | 3 | <sub>ليبيا</sub> |
-| 977 | [Alaa Alk](https://github.com/ALLA-25) <sub>&#64;ALLA-25</sub> | **0** | 3 | <sub>Libya</sub> |
-| 978 | [Abraheem Naji Almuzoughi](https://github.com/almezo) <sub>&#64;almezo</sub> | **0** | 3 | <sub>Libya - Az Zawiyah</sub> |
-| 979 | [ahmed alwarfaly](https://github.com/alwarfaly9) <sub>&#64;alwarfaly9</sub> | **0** | 3 | <sub>Libya - Sabha</sub> |
-| 980 | [alzubair-almezoghy](https://github.com/alzubair-almezoghy) <sub>&#64;alzubair-almezoghy</sub> | **0** | 3 | <sub>libya</sub> |
-| 981 | [امير زين](https://github.com/ameraemad) <sub>&#64;ameraemad</sub> | **0** | 3 | <sub>ليبيا</sub> |
-| 982 | [Mohamed Ibrahim](https://github.com/ArchiTK927) <sub>&#64;ArchiTK927</sub> | **0** | 3 | <sub>Tripoli - Libya</sub> |
-| 983 | [Aisha Said](https://github.com/AshGalmouz) <sub>&#64;AshGalmouz</sub> | **0** | 3 | <sub>Libya</sub> |
-| 984 | [asuf ajmeai](https://github.com/asufajmeai) <sub>&#64;asufajmeai</sub> | **0** | 3 | <sub>Libya</sub> |
-| 985 | [Mohamed Sawissi](https://github.com/ayanmohamedali7-blip) <sub>&#64;ayanmohamedali7-blip</sub> | **0** | 3 | <sub>Tripoli, Libya</sub> |
-| 986 | [Bilal Abeed](https://github.com/Bilal-Abeed) <sub>&#64;Bilal-Abeed</sub> | **0** | 3 | <sub>Al jmail, Libya</sub> |
-| 987 | [Abdalla I.Aburwais](https://github.com/bl5ckh5t91) <sub>&#64;bl5ckh5t91</sub> | **0** | 3 | <sub>Misurata-Libya</sub> |
-| 988 | [NSR Dev](https://github.com/dev-nsr) <sub>&#64;dev-nsr</sub> | **0** | 3 | <sub>Tripoli, Libya</sub> |
-| 989 | [Omara](https://github.com/eddo2010) <sub>&#64;eddo2010</sub> | **0** | 3 | <sub>Libya</sub> |
-| 990 | [feras](https://github.com/elfesso24) <sub>&#64;elfesso24</sub> | **0** | 3 | <sub>libya tripoli</sub> |
-| 991 | [Faraj Alghariani](https://github.com/Falghariani) <sub>&#64;Falghariani</sub> | **0** | 3 | <sub>Tripoli, Libya</sub> |
-| 992 | [Hasan](https://github.com/has90almr) <sub>&#64;has90almr</sub> | **0** | 3 | <sub>Libya</sub> |
-| 993 | [Hesham Buhedma](https://github.com/hbuhidma) <sub>&#64;hbuhidma</sub> | **0** | 3 | <sub>Benghazi, Libya</sub> |
-| 994 | [heidarofatman](https://github.com/heidarofatman) <sub>&#64;heidarofatman</sub> | **0** | 3 | <sub>Libië (LY)</sub> |
-| 995 | [Husam Mumin](https://github.com/husam-mumin) <sub>&#64;husam-mumin</sub> | **0** | 3 | <sub>Libya Tripoli</sub> |
-| 996 | [Marwan](https://github.com/infinite-dev-void) <sub>&#64;infinite-dev-void</sub> | **0** | 3 | <sub>Libya</sub> |
-| 997 | [Israa Haddud](https://github.com/israa-haddud) <sub>&#64;israa-haddud</sub> | **0** | 3 | <sub>Tripoli, Libya.</sub> |
-| 998 | [Mohamed S. Khalef](https://github.com/kaLf01) <sub>&#64;kaLf01</sub> | **0** | 3 | <sub>Tripoli, Libya</sub> |
-| 999 | [Al-moutasim Belah Alkoles](https://github.com/kiiu201) <sub>&#64;kiiu201</sub> | **0** | 3 | <sub>Libya</sub> |
-| 1000 | [Malk Alakhdar](https://github.com/MalkAlakhdar) <sub>&#64;MalkAlakhdar</sub> | **0** | 3 | <sub>libya/tripoli</sub> |
+| 966 | [WeamKRISH](https://github.com/WeamIkrish) <sub>&#64;WeamIkrish</sub> | **0** | 4 | <sub>libya</sub> |
+| 967 | [Yousef Alakhdar](https://github.com/ylakder) <sub>&#64;ylakder</sub> | **0** | 4 | <sub>Tripoli-Libya</sub> |
+| 968 | [Abdulfattah.Barka](https://github.com/abdobiala2021) <sub>&#64;abdobiala2021</sub> | **0** | 3 | <sub>libya-tripoli</sub> |
+| 969 | [Abdulhady Rges](https://github.com/AbdulhadyAR) <sub>&#64;AbdulhadyAR</sub> | **0** | 3 | <sub>Benghazi, Libya</sub> |
+| 970 | [Abdulrhman Abdullah](https://github.com/abdulrhman-errabti) <sub>&#64;abdulrhman-errabti</sub> | **0** | 3 | <sub>Libya</sub> |
+| 971 | [Alyan A.Benissa](https://github.com/ABENISSA) <sub>&#64;ABENISSA</sub> | **0** | 3 | <sub>Tripoli, Libya</sub> |
+| 972 | [Emad Adwebi](https://github.com/Adwebi) <sub>&#64;Adwebi</sub> | **0** | 3 | <sub>Libya - Misrata</sub> |
+| 973 | [Ahmed alnajem&#124;أحمد الناجم](https://github.com/Ahmed-Alnajem) <sub>&#64;Ahmed-Alnajem</sub> | **0** | 3 | <sub>Sabratha,libya</sub> |
+| 974 | [abdo](https://github.com/AiTech67) <sub>&#64;AiTech67</sub> | **0** | 3 | <sub>libya</sub> |
+| 975 | [Ali ElDalley](https://github.com/Ali-ElDalley) <sub>&#64;Ali-ElDalley</sub> | **0** | 3 | <sub>Libya</sub> |
+| 976 | [Ali Nashnush](https://github.com/Ali-Nash) <sub>&#64;Ali-Nash</sub> | **0** | 3 | <sub>Libya/Tripoli</sub> |
+| 977 | [لقمان احمد](https://github.com/aljraryaljrary01-sketch) <sub>&#64;aljraryaljrary01-sketch</sub> | **0** | 3 | <sub>ليبيا</sub> |
+| 978 | [Alaa Alk](https://github.com/ALLA-25) <sub>&#64;ALLA-25</sub> | **0** | 3 | <sub>Libya</sub> |
+| 979 | [Abraheem Naji Almuzoughi](https://github.com/almezo) <sub>&#64;almezo</sub> | **0** | 3 | <sub>Libya - Az Zawiyah</sub> |
+| 980 | [ahmed alwarfaly](https://github.com/alwarfaly9) <sub>&#64;alwarfaly9</sub> | **0** | 3 | <sub>Libya - Sabha</sub> |
+| 981 | [alzubair-almezoghy](https://github.com/alzubair-almezoghy) <sub>&#64;alzubair-almezoghy</sub> | **0** | 3 | <sub>libya</sub> |
+| 982 | [امير زين](https://github.com/ameraemad) <sub>&#64;ameraemad</sub> | **0** | 3 | <sub>ليبيا</sub> |
+| 983 | [Mohamed Ibrahim](https://github.com/ArchiTK927) <sub>&#64;ArchiTK927</sub> | **0** | 3 | <sub>Tripoli - Libya</sub> |
+| 984 | [Aisha Said](https://github.com/AshGalmouz) <sub>&#64;AshGalmouz</sub> | **0** | 3 | <sub>Libya</sub> |
+| 985 | [asuf ajmeai](https://github.com/asufajmeai) <sub>&#64;asufajmeai</sub> | **0** | 3 | <sub>Libya</sub> |
+| 986 | [Mohamed Sawissi](https://github.com/ayanmohamedali7-blip) <sub>&#64;ayanmohamedali7-blip</sub> | **0** | 3 | <sub>Tripoli, Libya</sub> |
+| 987 | [Bilal Abeed](https://github.com/Bilal-Abeed) <sub>&#64;Bilal-Abeed</sub> | **0** | 3 | <sub>Al jmail, Libya</sub> |
+| 988 | [Abdalla I.Aburwais](https://github.com/bl5ckh5t91) <sub>&#64;bl5ckh5t91</sub> | **0** | 3 | <sub>Misurata-Libya</sub> |
+| 989 | [NSR Dev](https://github.com/dev-nsr) <sub>&#64;dev-nsr</sub> | **0** | 3 | <sub>Tripoli, Libya</sub> |
+| 990 | [Omara](https://github.com/eddo2010) <sub>&#64;eddo2010</sub> | **0** | 3 | <sub>Libya</sub> |
+| 991 | [feras](https://github.com/elfesso24) <sub>&#64;elfesso24</sub> | **0** | 3 | <sub>libya tripoli</sub> |
+| 992 | [Faraj Alghariani](https://github.com/Falghariani) <sub>&#64;Falghariani</sub> | **0** | 3 | <sub>Tripoli, Libya</sub> |
+| 993 | [Hasan](https://github.com/has90almr) <sub>&#64;has90almr</sub> | **0** | 3 | <sub>Libya</sub> |
+| 994 | [Hesham Buhedma](https://github.com/hbuhidma) <sub>&#64;hbuhidma</sub> | **0** | 3 | <sub>Benghazi, Libya</sub> |
+| 995 | [heidarofatman](https://github.com/heidarofatman) <sub>&#64;heidarofatman</sub> | **0** | 3 | <sub>Libië (LY)</sub> |
+| 996 | [Husam Mumin](https://github.com/husam-mumin) <sub>&#64;husam-mumin</sub> | **0** | 3 | <sub>Libya Tripoli</sub> |
+| 997 | [Marwan](https://github.com/infinite-dev-void) <sub>&#64;infinite-dev-void</sub> | **0** | 3 | <sub>Libya</sub> |
+| 998 | [Israa Haddud](https://github.com/israa-haddud) <sub>&#64;israa-haddud</sub> | **0** | 3 | <sub>Tripoli, Libya.</sub> |
+| 999 | [Mohamed S. Khalef](https://github.com/kaLf01) <sub>&#64;kaLf01</sub> | **0** | 3 | <sub>Tripoli, Libya</sub> |
+| 1000 | [Al-moutasim Belah Alkoles](https://github.com/kiiu201) <sub>&#64;kiiu201</sub> | **0** | 3 | <sub>Libya</sub> |
 
 </details>
 

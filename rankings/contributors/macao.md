@@ -1100,20 +1100,20 @@
 | 256 | [az050](https://github.com/az050) <sub>&#64;az050</sub> | **18** | 11 | 0 | 0 | 4 |
 | 257 | [Liang Peng](https://github.com/LiangPeng03) <sub>&#64;LiangPeng03</sub> | **18** | 11 | 0 | 0 | 0 |
 | 258 | [umgeotech](https://github.com/umgeotech) <sub>&#64;umgeotech</sub> | **17** | 17 | 0 | 0 | 0 |
-| 259 | [Xi Liu](https://github.com/cpig) <sub>&#64;cpig</sub> | **17** | 14 | 0 | 0 | 0 |
-| 260 | [DESIGN MIIU LIMITADA](https://github.com/miiumiiudesign-cool) <sub>&#64;miiumiiudesign-cool</sub> | **17** | 14 | 0 | 0 | 0 |
-| 261 | [Traderx](https://github.com/traderxinvest) <sub>&#64;traderxinvest</sub> | **17** | 14 | 0 | 0 | 0 |
-| 262 | [WEI YAJIE](https://github.com/Wei-yajie) <sub>&#64;Wei-yajie</sub> | **17** | 14 | 0 | 0 | 0 |
-| 263 | [CAIPEIJUN](https://github.com/3cpj) <sub>&#64;3cpj</sub> | **17** | 1 | 0 | 0 | 1 |
-| 264 | [yang Scott](https://github.com/SOCTTYANG) <sub>&#64;SOCTTYANG</sub> | **16** | 15 | 0 | 0 | 0 |
-| 265 | [Yuan Zhen](https://github.com/yuanzhen-lucas) <sub>&#64;yuanzhen-lucas</sub> | **16** | 7 | 0 | 0 | 0 |
-| 266 | [孟古一](https://github.com/mengguyi) <sub>&#64;mengguyi</sub> | **16** | 0 | 2 | 0 | 1 |
-| 267 | [Maranus Hanus Citrus](https://github.com/MaraPapMann) <sub>&#64;MaraPapMann</sub> | **15** | 15 | 0 | 0 | 0 |
-| 268 | [Kinman Lei](https://github.com/kinman0224) <sub>&#64;kinman0224</sub> | **15** | 14 | 0 | 0 | 0 |
-| 269 | [gong cheng](https://github.com/cityu-success) <sub>&#64;cityu-success</sub> | **15** | 14 | 0 | 0 | 0 |
-| 270 | [Guangyu Li](https://github.com/LiGuangyu-HDT) <sub>&#64;LiGuangyu-HDT</sub> | **15** | 14 | 0 | 0 | 0 |
-| 271 | [Colin Wang](https://github.com/Wang3889) <sub>&#64;Wang3889</sub> | **15** | 14 | 0 | 0 | 0 |
-| 272 | [Yuanzhe Liu](https://github.com/lyz05) <sub>&#64;lyz05</sub> | **15** | 13 | 0 | 0 | 1 |
+| 259 | [Yuanzhe Liu](https://github.com/lyz05) <sub>&#64;lyz05</sub> | **17** | 15 | 0 | 0 | 1 |
+| 260 | [Xi Liu](https://github.com/cpig) <sub>&#64;cpig</sub> | **17** | 14 | 0 | 0 | 0 |
+| 261 | [DESIGN MIIU LIMITADA](https://github.com/miiumiiudesign-cool) <sub>&#64;miiumiiudesign-cool</sub> | **17** | 14 | 0 | 0 | 0 |
+| 262 | [Traderx](https://github.com/traderxinvest) <sub>&#64;traderxinvest</sub> | **17** | 14 | 0 | 0 | 0 |
+| 263 | [WEI YAJIE](https://github.com/Wei-yajie) <sub>&#64;Wei-yajie</sub> | **17** | 14 | 0 | 0 | 0 |
+| 264 | [CAIPEIJUN](https://github.com/3cpj) <sub>&#64;3cpj</sub> | **17** | 1 | 0 | 0 | 1 |
+| 265 | [yang Scott](https://github.com/SOCTTYANG) <sub>&#64;SOCTTYANG</sub> | **16** | 15 | 0 | 0 | 0 |
+| 266 | [Yuan Zhen](https://github.com/yuanzhen-lucas) <sub>&#64;yuanzhen-lucas</sub> | **16** | 7 | 0 | 0 | 0 |
+| 267 | [孟古一](https://github.com/mengguyi) <sub>&#64;mengguyi</sub> | **16** | 0 | 2 | 0 | 1 |
+| 268 | [Maranus Hanus Citrus](https://github.com/MaraPapMann) <sub>&#64;MaraPapMann</sub> | **15** | 15 | 0 | 0 | 0 |
+| 269 | [Kinman Lei](https://github.com/kinman0224) <sub>&#64;kinman0224</sub> | **15** | 14 | 0 | 0 | 0 |
+| 270 | [gong cheng](https://github.com/cityu-success) <sub>&#64;cityu-success</sub> | **15** | 14 | 0 | 0 | 0 |
+| 271 | [Guangyu Li](https://github.com/LiGuangyu-HDT) <sub>&#64;LiGuangyu-HDT</sub> | **15** | 14 | 0 | 0 | 0 |
+| 272 | [Colin Wang](https://github.com/Wang3889) <sub>&#64;Wang3889</sub> | **15** | 14 | 0 | 0 | 0 |
 | 273 | [Chi Hou Gao](https://github.com/goABCD) <sub>&#64;goABCD</sub> | **15** | 11 | 0 | 0 | 0 |
 | 274 | [Luther Bu](https://github.com/lutherbu) <sub>&#64;lutherbu</sub> | **15** | 10 | 0 | 0 | 0 |
 | 275 | [Jacky tang](https://github.com/UM-Tang) <sub>&#64;UM-Tang</sub> | **15** | 9 | 2 | 0 | 0 |

@@ -875,7 +875,7 @@
 | 241 | [jinquanyao](https://github.com/zhibi) <sub>&#64;zhibi</sub> | **1** | 13 | <sub>0598 ,Emelia Rest ,Marcelenepor…</sub> |
 | 242 | [whitney](https://github.com/auto-byte) <sub>&#64;auto-byte</sub> | **1** | 12 | <sub>0588, Emelia Rest, Marcelenepor…</sub> |
 | 243 | [Clifton Hills](https://github.com/FriedTomatoes) <sub>&#64;FriedTomatoes</sub> | **1** | 12 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 244 | [Ishal Prishika Chand](https://github.com/Issue-me) <sub>&#64;Issue-me</sub> | **1** | 11 | <sub>Suva, Fiji</sub> |
+| 244 | [Ishal Prishika Chand](https://github.com/Issue-me) <sub>&#64;Issue-me</sub> | **1** | 12 | <sub>Suva, Fiji</sub> |
 | 245 | [McCoy](https://github.com/mccoy-bount) <sub>&#64;mccoy-bount</sub> | **1** | 11 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 246 | [Bruce Wayne](https://github.com/bansi-007) <sub>&#64;bansi-007</sub> | **1** | 10 | <sub>Fiji</sub> |
 | 247 | [Barry Allen](https://github.com/speedster) <sub>&#64;speedster</sub> | **1** | 10 | <sub>0815 ,Emelia Rest ,Marcelenepor…</sub> |

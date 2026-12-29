@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/JovinMtl"><img src="https://avatars.githubusercontent.com/u/57398530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovinMtl"><b>Nsanzumukiza Thierry</b></a><br><sub>&#64;JovinMtl · 373 followers</sub></td>
+<td><a href="https://github.com/JovinMtl"><img src="https://avatars.githubusercontent.com/u/57398530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovinMtl"><b>Nsanzumukiza Thierry</b></a><br><sub>&#64;JovinMtl · 366 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">109</td>
 <td align="right">0</td>
@@ -450,8 +450,8 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/radsungura"><img src="https://avatars.githubusercontent.com/u/82069620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radsungura"><b>Aimé RUKUNDO</b></a><br><sub>&#64;radsungura · 31 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">74</td>
+<td align="right"><b>87</b></td>
+<td align="right">71</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -710,19 +710,19 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/257lad"><img src="https://avatars.githubusercontent.com/u/140239904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/257lad"><b>Isaac NDAYIZEYE</b></a><br><sub>&#64;257lad · 12 followers</sub></td>
+<td><a href="https://github.com/abdoulncuti14-ai"><img src="https://avatars.githubusercontent.com/u/246705597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulncuti14-ai"><b>Kweli</b></a><br><sub>&#64;abdoulncuti14-ai · 5 followers</sub></td>
 <td align="right"><b>47</b></td>
-<td align="right">37</td>
-<td align="right">0</td>
+<td align="right">34</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/abdoulncuti14-ai"><img src="https://avatars.githubusercontent.com/u/246705597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulncuti14-ai"><b>Kweli</b></a><br><sub>&#64;abdoulncuti14-ai · 5 followers</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">34</td>
-<td align="right">1</td>
+<td><a href="https://github.com/257lad"><img src="https://avatars.githubusercontent.com/u/140239904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/257lad"><b>Isaac NDAYIZEYE</b></a><br><sub>&#64;257lad · 12 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">36</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

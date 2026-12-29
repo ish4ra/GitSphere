@@ -737,7 +737,7 @@
 | 103 | [Morris B. Kamara](https://github.com/Morrisicode) <sub>&#64;Morrisicode</sub> | **2** | 15 | <sub>Montserrado County, Republic of…</sub> |
 | 104 | [Archie Quewon](https://github.com/que-won) <sub>&#64;que-won</sub> | **2** | 14 | <sub>Liberia</sub> |
 | 105 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **2** | 11 | <sub>Liberia</sub> |
-| 106 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **2** | 10 | <sub>Liberia</sub> |
+| 106 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **2** | 11 | <sub>Liberia</sub> |
 | 107 | [MorrisNexGenAI](https://github.com/MorrisNexGenAI) <sub>&#64;MorrisNexGenAI</sub> | **2** | 10 | <sub>Africa(Liberia)</sub> |
 | 108 | [Armando José Solís Villegas](https://github.com/armandosolisvillegas-max) <sub>&#64;armandosolisvillegas-max</sub> | **2** | 7 | <sub>Liberia</sub> |
 | 109 | [Yarzue Tarlee Zolia](https://github.com/GTI231) <sub>&#64;GTI231</sub> | **2** | 7 | <sub>Liberia</sub> |

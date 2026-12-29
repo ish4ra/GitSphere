@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟢 115</sub></a> | <a href="./contributors/tonga.md">🔥<br><sub>Contributors</sub><br><sub>🟢 38</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟢 116</sub></a> | <a href="./contributors/tonga.md">🔥<br><sub>Contributors</sub><br><sub>🟢 39</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -353,374 +353,374 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/Maui222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maui222/page"><b>Maui222/page</b></a><br><sub>Maui Page</sub></td>
+<td><img src="https://github.com/matheusbaguncinha123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matheusbaguncinha123/matheusbaguncinha123"><b>matheusbaguncinha123/matheusbaguncinha123</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/Maui222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maui222/page"><b>Maui222/page</b></a><br><sub>Maui Page</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/openbakk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openbakk/zippa"><b>openbakk/zippa</b></a><br><sub>Repository for allinswap.co created from pancake</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Batchfile</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
+<td><img src="https://github.com/opencash-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opencash-project/OpenCASH"><b>opencash-project/OpenCASH</b></a><br><sub>Open Source cryptocurrency created for the non-profit community</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/pedrofernandezso28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedrofernandezso28/arctic-math-bench"><b>pedrofernandezso28/arctic-math-bench</b></a><br><sub>Engine-agnostic benchmark for math solvers and graphing engines: 1,119 solving problems and 722 graphing cases with ind…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/taufa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taufa/COMP9321"><b>taufa/COMP9321</b></a><br><sub>Thalassemia prediction</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">54</td>
 <td><img src="https://github.com/The-Kids-Hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The-Kids-Hub/the-kids-hub-fe"><b>The-Kids-Hub/the-kids-hub-fe</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Telegram-Webapp-Auth-Demo"><b>Tonspay/Telegram-Webapp-Auth-Demo</b></a><br><sub>A simple demo to show how to do auth via telegram webapp initData</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonshive_website"><b>Tonspay/Tonshive&#95;website</b></a><br><sub>Website of Tonshive</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspack-demo-and-SDK"><b>Tonspay/Tonspack-demo-and-SDK</b></a><br><sub>Demo and SDK of the tonspack wallet . Allows users to use tonspack wallet .</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspack-Web3auth-Telegram-Webapp-MPC"><b>Tonspay/Tonspack-Web3auth-Telegram-Webapp-MPC</b></a><br><sub>Tonspack-Web3auth-Telegram-Webapp-MPC</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Tr3vis4n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tr3vis4n/HTML"><b>Tr3vis4n/HTML</b></a><br><sub>Daniel Tc</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">60</td>
 <td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/customer_loan"><b>staumoepeau/customer&#95;loan</b></a><br><sub>App for Customer Loan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">61</td>
 <td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/money_transfer"><b>staumoepeau/money&#95;transfer</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Doge-Driver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Doge-Driver/AutoDrive"><b>Doge-Driver/AutoDrive</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">63</td>
 <td><img src="https://github.com/open-falcun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-falcun/falcun-client"><b>open-falcun/falcun-client</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">64</td>
 <td><img src="https://github.com/rafacamppos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafacamppos/docker-cassandra-springboot"><b>rafacamppos/docker-cassandra-springboot</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">65</td>
 <td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/moi_register"><b>staumoepeau/moi&#95;register</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">66</td>
 <td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/tti"><b>staumoepeau/tti</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">67</td>
 <td><img src="https://github.com/11someone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/11someone/docker-symf"><b>11someone/docker-symf</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">68</td>
 <td><img src="https://github.com/11someone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/11someone/hello-world"><b>11someone/hello-world</b></a><br><sub>prueba repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">69</td>
 <td><img src="https://github.com/11someone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/11someone/laravel-example"><b>11someone/laravel-example</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">70</td>
 <td><img src="https://github.com/11someone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/11someone/prueba-git"><b>11someone/prueba-git</b></a><br><sub>esto es una prueba para git</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">71</td>
 <td><img src="https://github.com/11someone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/11someone/sf4react"><b>11someone/sf4react</b></a><br><sub>symfony 4 con react</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">72</td>
 <td><img src="https://github.com/12john123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/12john123/john-warden"><b>12john123/john-warden</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">73</td>
 <td><img src="https://github.com/12john123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/12john123/ztztzt"><b>12john123/ztztzt</b></a><br><sub>ztnature</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">74</td>
 <td><img src="https://github.com/altjgr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/altjgr/psique-site"><b>altjgr/psique-site</b></a><br><sub>Site da IA Psiquê - Tecnologia com Afeto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">75</td>
 <td><img src="https://github.com/andarilhorj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andarilhorj/Newproject"><b>andarilhorj/Newproject</b></a><br><sub>primeiro projeto do cruso</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">76</td>
 <td><img src="https://github.com/andarilhorj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andarilhorj/Scripts"><b>andarilhorj/Scripts</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
+<td><img src="https://github.com/anjojikook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anjojikook/anjojikook"><b>anjojikook/anjojikook</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/AyumiBotOficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyumiBotOficial/bard-module"><b>AyumiBotOficial/bard-module</b></a><br><sub>Módulo Bard (Novo Gemini)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">79</td>
 <td><img src="https://github.com/AyumiBotOficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyumiBotOficial/links-img"><b>AyumiBotOficial/links-img</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">80</td>
+<td><img src="https://github.com/belinamericandev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/belinamericandev/crazy-parachute"><b>belinamericandev/crazy-parachute</b></a><br><sub>new phase</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/brobertson89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brobertson89/blog"><b>brobertson89/blog</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">82</td>
 <td><img src="https://github.com/brobertson89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brobertson89/EM-scanner-framework"><b>brobertson89/EM-scanner-framework</b></a><br><sub>Framework for Agents to scan for bugs inside Elitemobs plugin.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><img src="https://github.com/byte315.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byte315/namecheap-"><b>byte315/namecheap-</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/byte315.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byte315/Satosh-bot"><b>byte315/Satosh-bot</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/AVeriTeC"><b>Cartus/AVeriTeC</b></a><br><sub>Automated Verification of Textual Claims</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/cartus.github.io"><b>Cartus/cartus.github.io</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/ccrryysstt44ll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccrryysstt44ll/ai-detector-extension"><b>ccrryysstt44ll/ai-detector-extension</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">83</td>
-<td><img src="https://github.com/ccrryysstt44ll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccrryysstt44ll/latent-music-visualiser"><b>ccrryysstt44ll/latent-music-visualiser</b></a></td>
+<td><img src="https://github.com/brunobragabraga47-dot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brunobragabraga47-dot/imigracao-eua-notebooklm"><b>brunobragabraga47-dot/imigracao-eua-notebooklm</b></a><br><sub>Repositório sobre Imigração nos EUA, Este projeto organiza fontes oficiais sobre processos imigratórios e não imigratór…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/click-mouse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/click-mouse/python"><b>click-mouse/python</b></a></td>
+<td><img src="https://github.com/byte315.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byte315/namecheap-"><b>byte315/namecheap-</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/bindonce"><b>CookieDogxox/bindonce</b></a></td>
+<td><img src="https://github.com/byte315.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byte315/Satosh-bot"><b>byte315/Satosh-bot</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/jquery.pin"><b>CookieDogxox/jquery.pin</b></a></td>
+<td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/AVeriTeC"><b>Cartus/AVeriTeC</b></a><br><sub>Automated Verification of Textual Claims</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/karma"><b>CookieDogxox/karma</b></a></td>
+<td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/cartus.github.io"><b>Cartus/cartus.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/PullZoomView"><b>CookieDogxox/PullZoomView</b></a></td>
+<td><img src="https://github.com/ccrryysstt44ll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccrryysstt44ll/ai-detector-extension"><b>ccrryysstt44ll/ai-detector-extension</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/supercollider"><b>CookieDogxox/supercollider</b></a></td>
+<td><img src="https://github.com/ccrryysstt44ll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccrryysstt44ll/latent-music-visualiser"><b>ccrryysstt44ll/latent-music-visualiser</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/Agents-newsletter"><b>DevSilva-BR/Agents-newsletter</b></a><br><sub>The News Agents project aims to automate the process of researching, creating, formatting, and reviewing content for ne…</sub></td>
+<td><img src="https://github.com/Cleber412.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cleber412/Cleber412"><b>Cleber412/Cleber412</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/AppMovie"><b>DevSilva-BR/AppMovie</b></a></td>
+<td><img src="https://github.com/click-mouse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/click-mouse/python"><b>click-mouse/python</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>TypeScript</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/Cat-logo-de-Filmes-Pessoais"><b>DevSilva-BR/Cat-logo-de-Filmes-Pessoais</b></a></td>
+<td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/bindonce"><b>CookieDogxox/bindonce</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>C</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/Chatbot-Telegram-vendas"><b>DevSilva-BR/Chatbot-Telegram-vendas</b></a><br><sub>Chatbot para vendas de grupos vips no telegram</sub></td>
+<td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/jquery.pin"><b>CookieDogxox/jquery.pin</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/Controle-de-Almoxarifado-Estoque-de-TI"><b>DevSilva-BR/Controle-de-Almoxarifado-Estoque-de-TI</b></a></td>
+<td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/karma"><b>CookieDogxox/karma</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Java</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/CRUD-PHP"><b>DevSilva-BR/CRUD-PHP</b></a></td>
+<td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/PullZoomView"><b>CookieDogxox/PullZoomView</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>PHP</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/DevSilva-BR"><b>DevSilva-BR/DevSilva-BR</b></a></td>
+<td><img src="https://github.com/CookieDogxox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CookieDogxox/supercollider"><b>CookieDogxox/supercollider</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/kxaFreelancer-Rn"><b>DevSilva-BR/kxaFreelancer-Rn</b></a></td>
+<td><img src="https://github.com/csxcpe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/csxcpe/discord-bot"><b>csxcpe/discord-bot</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/React-Native-Class-For-Function"><b>DevSilva-BR/React-Native-Class-For-Function</b></a></td>
+<td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/Agents-newsletter"><b>DevSilva-BR/Agents-newsletter</b></a><br><sub>The News Agents project aims to automate the process of researching, creating, formatting, and reviewing content for ne…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/AppMovie"><b>DevSilva-BR/AppMovie</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Digital-Transformation-Tonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Digital-Transformation-Tonga/mosip-tonga-admin-services"><b>Digital-Transformation-Tonga/mosip-tonga-admin-services</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Digital-Transformation-Tonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Digital-Transformation-Tonga/mosip-tonga-esignet"><b>Digital-Transformation-Tonga/mosip-tonga-esignet</b></a></td>
+<td><img src="https://github.com/DevSilva-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevSilva-BR/Cat-logo-de-Filmes-Pessoais"><b>DevSilva-BR/Cat-logo-de-Filmes-Pessoais</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Java</td>
+<td>C</td>
 </tr>
 </tbody>
 </table>
@@ -728,24 +728,25 @@
 ## 🧩 By language
 
 <details>
-<summary><b>14 languages</b> — led by No language detected (21 repositories)</summary>
+<summary><b>15 languages</b> — led by No language detected (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 21 | ████████ | 585 | #1 <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources">Cartus/Automated-Fact-Checking-Resources</a> |
-| JavaScript | 17 | ██████▌ | 24 | #7 <a href="https://github.com/Tonspay/Tonspay-monitor">Tonspay/Tonspay-monitor</a> |
-| Python | 14 | █████▍ | 560 | #2 <a href="https://github.com/Cartus/AGGCN">Cartus/AGGCN</a> |
-| HTML | 12 | ████▋ | 8 | #23 <a href="https://github.com/Tonspay/Tonscard-website">Tonspay/Tonscard-website</a> |
-| C# | 10 | ███▊ | 13 | #13 <a href="https://github.com/heberholanda/LocalizationJson-NetCore10">heberholanda/LocalizationJson-NetCore10</a> |
-| Java | 7 | ██▋ | 2 | #46 <a href="https://github.com/kauanmatos224/MOBILE_-DEVELOPMENT_ANDROID">kauanmatos224/MOBILE&#95;-DEVELOPMENT&#95;ANDRO…</a> |
-| TypeScript | 5 | █▉ | 3 | #25 <a href="https://github.com/Tonspay/Tonspack-font-end-nextjs">Tonspay/Tonspack-font-end-nextjs</a> |
-| CSS | 4 | █▌ | 3 | #17 <a href="https://github.com/staumoepeau/motor_vehicle_management">staumoepeau/motor&#95;vehicle&#95;management</a> |
-| PHP | 4 | █▌ | 0 | #65 <a href="https://github.com/11someone/hello-world">11someone/hello-world</a> |
-| Solidity | 2 | ▊ | 2 | #22 <a href="https://github.com/Tonspay/Tonsbridge-EVM">Tonspay/Tonsbridge-EVM</a> |
-| Batchfile | 1 | ▍ | 1 | #49 <a href="https://github.com/openbakk/zippa">openbakk/zippa</a> |
-| Vue | 1 | ▍ | 1 | #45 <a href="https://github.com/kauanmatos224/dog_house">kauanmatos224/dog&#95;house</a> |
-| C | 1 | ▍ | 0 | #92 <a href="https://github.com/DevSilva-BR/Cat-logo-de-Filmes-Pessoais">DevSilva-BR/Cat-logo-de-Filmes-Pessoais</a> |
-| Dockerfile | 1 | ▍ | 0 | #64 <a href="https://github.com/11someone/docker-symf">11someone/docker-symf</a> |
+| No language detected | 26 | ████████ | 586 | #1 <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources">Cartus/Automated-Fact-Checking-Resources</a> |
+| JavaScript | 15 | ████▋ | 24 | #7 <a href="https://github.com/Tonspay/Tonspay-monitor">Tonspay/Tonspay-monitor</a> |
+| Python | 14 | ████▎ | 560 | #2 <a href="https://github.com/Cartus/AGGCN">Cartus/AGGCN</a> |
+| HTML | 12 | ███▊ | 8 | #23 <a href="https://github.com/Tonspay/Tonscard-website">Tonspay/Tonscard-website</a> |
+| C# | 10 | ███▏ | 13 | #13 <a href="https://github.com/heberholanda/LocalizationJson-NetCore10">heberholanda/LocalizationJson-NetCore10</a> |
+| TypeScript | 5 | █▌ | 4 | #25 <a href="https://github.com/Tonspay/Tonspack-font-end-nextjs">Tonspay/Tonspack-font-end-nextjs</a> |
+| CSS | 4 | █▎ | 3 | #17 <a href="https://github.com/staumoepeau/motor_vehicle_management">staumoepeau/motor&#95;vehicle&#95;management</a> |
+| Java | 4 | █▎ | 2 | #46 <a href="https://github.com/kauanmatos224/MOBILE_-DEVELOPMENT_ANDROID">kauanmatos224/MOBILE&#95;-DEVELOPMENT&#95;ANDRO…</a> |
+| PHP | 3 | ▉ | 0 | #68 <a href="https://github.com/11someone/hello-world">11someone/hello-world</a> |
+| Solidity | 2 | ▋ | 2 | #22 <a href="https://github.com/Tonspay/Tonsbridge-EVM">Tonspay/Tonsbridge-EVM</a> |
+| Batchfile | 1 | ▎ | 1 | #50 <a href="https://github.com/openbakk/zippa">openbakk/zippa</a> |
+| C++ | 1 | ▎ | 1 | #51 <a href="https://github.com/opencash-project/OpenCASH">opencash-project/OpenCASH</a> |
+| Vue | 1 | ▎ | 1 | #45 <a href="https://github.com/kauanmatos224/dog_house">kauanmatos224/dog&#95;house</a> |
+| C | 1 | ▎ | 0 | #100 <a href="https://github.com/DevSilva-BR/Cat-logo-de-Filmes-Pessoais">DevSilva-BR/Cat-logo-de-Filmes-Pessoais</a> |
+| Dockerfile | 1 | ▎ | 0 | #67 <a href="https://github.com/11someone/docker-symf">11someone/docker-symf</a> |
 
 </details>
 

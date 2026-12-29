@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 888</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 895</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -115,24 +115,24 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/bmamatkadyr"><img src="https://avatars.githubusercontent.com/u/90905002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmamatkadyr"><b>beks</b></a><br><sub>&#64;bmamatkadyr</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">20</td>
-<td><sub>Bishkek</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/AlexanderBagel"><img src="https://avatars.githubusercontent.com/u/5471224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexanderBagel"><b>Alexander (Rouse&#95;) Bagel</b></a><br><sub>&#64;AlexanderBagel</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">11</td>
 <td><sub>Bishkek</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/zhanybekovich"><img src="https://avatars.githubusercontent.com/u/15689286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhanybekovich"><b>Mirlan Urzhanov</b></a><br><sub>&#64;zhanybekovich</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">109</td>
 <td><sub>Karakol, Kyrgyzstan</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/bmamatkadyr"><img src="https://avatars.githubusercontent.com/u/90905002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmamatkadyr"><b>beks</b></a><br><sub>&#64;bmamatkadyr</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">20</td>
+<td><sub>Bishkek</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -1651,7 +1651,7 @@
 | 993 | [Mika](https://github.com/Meerim22) <sub>&#64;Meerim22</sub> | **5** | 31 | <sub>Kyrgyzstan</sub> |
 | 994 | [Kaarov](https://github.com/Kaarov) <sub>&#64;Kaarov</sub> | **5** | 30 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 995 | [Saparmurat](https://github.com/saparmuratx) <sub>&#64;saparmuratx</sub> | **5** | 30 | <sub>Kyrgyzstan</sub> |
-| 996 | [SultanZhakypov](https://github.com/SultanZhakypov) <sub>&#64;SultanZhakypov</sub> | **5** | 29 | <sub>Bishkek</sub> |
+| 996 | [SultanZhakypov](https://github.com/SultanZhakypov) <sub>&#64;SultanZhakypov</sub> | **5** | 30 | <sub>Bishkek</sub> |
 | 997 | [Alimbaev Argen](https://github.com/arg3n41ck) <sub>&#64;arg3n41ck</sub> | **5** | 28 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 998 | [Adi Abd](https://github.com/diazdressk) <sub>&#64;diazdressk</sub> | **5** | 28 | <sub>Bishkek</sub> |
 | 999 | [Lamanris](https://github.com/Lamanris) <sub>&#64;Lamanris</sub> | **5** | 28 | <sub>Bishkek</sub> |
@@ -1672,7 +1672,7 @@
 | Kyrgystan | 8 | ▏ | #50 <a href="https://github.com/umidzhondev">&#64;umidzhondev</a> |
 | Bishkek Kyrgyzstan | 7 | ▏ | #365 <a href="https://github.com/mansurmabo">&#64;mansurmabo</a> |
 | Naryn | 6 | ▏ | #140 <a href="https://github.com/Alibakhshov">&#64;Alibakhshov</a> |
-| Karakol | 4 | ▏ | #16 <a href="https://github.com/zhanybekovich">&#64;zhanybekovich</a> |
+| Karakol | 4 | ▏ | #15 <a href="https://github.com/zhanybekovich">&#64;zhanybekovich</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1683,7 +1683,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,030 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,022 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

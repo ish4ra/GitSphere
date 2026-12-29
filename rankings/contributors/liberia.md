@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Carlostala04"><img src="https://avatars.githubusercontent.com/u/232259048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carlostala04"><b>Carlos Talavera</b></a><br><sub>&#64;Carlostala04 · 3 followers</sub></td>
-<td align="right"><b>1,187</b></td>
-<td align="right">1,124</td>
+<td align="right"><b>1,191</b></td>
+<td align="right">1,128</td>
 <td align="right">52</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/eNyanforh"><img src="https://avatars.githubusercontent.com/u/111320115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eNyanforh"><b>Emmanuel N. Nyanforh</b></a><br><sub>&#64;eNyanforh · 6 followers</sub></td>
-<td align="right"><b>996</b></td>
-<td align="right">804</td>
-<td align="right">187</td>
+<td align="right"><b>1,114</b></td>
+<td align="right">862</td>
+<td align="right">247</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/efmomoh"><img src="https://avatars.githubusercontent.com/u/122154466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/efmomoh"><b>ENSSAH FAYIA MOMOH</b></a><br><sub>&#64;efmomoh · 17 followers</sub></td>
-<td align="right"><b>649</b></td>
-<td align="right">548</td>
+<td align="right"><b>651</b></td>
+<td align="right">550</td>
 <td align="right">65</td>
 <td align="right">12</td>
 <td align="right">14</td>
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/timtjoe"><img src="https://avatars.githubusercontent.com/u/106974662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timtjoe"><b>Timothy</b></a><br><sub>&#64;timtjoe · 63 followers</sub></td>
-<td align="right"><b>568</b></td>
-<td align="right">527</td>
+<td align="right"><b>564</b></td>
+<td align="right">524</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/JohannFonseca"><img src="https://avatars.githubusercontent.com/u/152025025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohannFonseca"><b>Johann Curry</b></a><br><sub>&#64;JohannFonseca · 3 followers</sub></td>
-<td align="right"><b>426</b></td>
-<td align="right">397</td>
+<td align="right"><b>429</b></td>
+<td align="right">400</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -118,8 +118,8 @@
 <td align="right">11</td>
 <td><a href="https://github.com/Byaxy"><img src="https://avatars.githubusercontent.com/u/84663523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Byaxy"><b>Charles Byakutaga</b></a><br><sub>&#64;Byaxy · 0 followers</sub></td>
 <td align="right"><b>376</b></td>
-<td align="right">342</td>
-<td align="right">29</td>
+<td align="right">341</td>
+<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1222,8 +1222,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Emmanuel Y. Zeahn](https://github.com/zeahn-tech) <sub>&#64;zeahn-tech</sub> | **267** | #4 |
-| 🥈 | [Ryan Sartor](https://github.com/ryanmsartor) <sub>&#64;ryanmsartor</sub> | **188** | #1 |
-| 🥉 | [Emmanuel N. Nyanforh](https://github.com/eNyanforh) <sub>&#64;eNyanforh</sub> | **187** | #5 |
+| 🥈 | [Emmanuel N. Nyanforh](https://github.com/eNyanforh) <sub>&#64;eNyanforh</sub> | **247** | #5 |
+| 🥉 | [Ryan Sartor](https://github.com/ryanmsartor) <sub>&#64;ryanmsartor</sub> | **188** | #1 |
 | 4 | [John Dalton Gibson](https://github.com/jdaltonll02) <sub>&#64;jdaltonll02</sub> | **107** | #6 |
 | 5 | [Karamba Zelany](https://github.com/Karam-0-Jasper) <sub>&#64;Karam-0-Jasper</sub> | **103** | #17 |
 | 6 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **102** | #13 |

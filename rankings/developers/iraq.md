@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/PawanOsman"><img src="https://avatars.githubusercontent.com/u/8727627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PawanOsman"><b>Pawan Osman</b></a><br><sub>&#64;PawanOsman</sub></td>
-<td align="right"><b>522</b></td>
+<td align="right"><b>523</b></td>
 <td align="right">29</td>
 <td><sub>As Sulaymaniyah, Iraq</sub></td>
 </tr>
@@ -1617,8 +1617,8 @@
 | 959 | [Alaa Eddin Khatab](https://github.com/alaa-eddin-963) <sub>&#64;alaa-eddin-963</sub> | **7** | 21 | <sub>Iraq</sub> |
 | 960 | [Taha](https://github.com/Juba96) <sub>&#64;Juba96</sub> | **7** | 20 | <sub>Iraq</sub> |
 | 961 | [علي الجبوري](https://github.com/ali-aljubouri99) <sub>&#64;ali-aljubouri99</sub> | **7** | 18 | <sub>Iraq - Baghdad</sub> |
-| 962 | [Mays Al-Wattar](https://github.com/mayshasan2023) <sub>&#64;mayshasan2023</sub> | **7** | 17 | <sub>Baghdad</sub> |
-| 963 | [Mortza aldaly](https://github.com/mortza20) <sub>&#64;mortza20</sub> | **7** | 17 | <sub>Iraq Najaf</sub> |
+| 962 | [Mortza aldaly](https://github.com/mortza20) <sub>&#64;mortza20</sub> | **7** | 18 | <sub>Iraq Najaf</sub> |
+| 963 | [Mays Al-Wattar](https://github.com/mayshasan2023) <sub>&#64;mayshasan2023</sub> | **7** | 17 | <sub>Baghdad</sub> |
 | 964 | [Noor](https://github.com/noorotk) <sub>&#64;noorotk</sub> | **7** | 17 | <sub>iraq</sub> |
 | 965 | [zain al-abdeen](https://github.com/zzainoo) <sub>&#64;zzainoo</sub> | **7** | 17 | <sub>Iraq ,Baghdad</sub> |
 | 966 | [Ahmed Saad](https://github.com/ahmedsaad3) <sub>&#64;ahmedsaad3</sub> | **7** | 16 | <sub>Iraq</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,397 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,389 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 24 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

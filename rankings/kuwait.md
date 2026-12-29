@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Bypass-Windows-Defender-VBS"><b>NYAN-x-CAT/Bypass-Windows-Defender-VBS</b></a><br><sub>Disable WD using VBS</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">38</td>
+<td align="right">37</td>
 <td>VBScript</td>
 </tr>
 <tr>

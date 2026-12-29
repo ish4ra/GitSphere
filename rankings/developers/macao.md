@@ -745,14 +745,14 @@
 | 111 | [Victor Wong](https://github.com/victorwkm) <sub>&#64;victorwkm</sub> | **12** | 4 | <sub>Macau</sub> |
 | 112 | [Jason Hoi](https://github.com/jasonhoi) <sub>&#64;jasonhoi</sub> | **11** | 37 | <sub>Macau</sub> |
 | 113 | [Dan Chen](https://github.com/chenyunda218) <sub>&#64;chenyunda218</sub> | **11** | 30 | <sub>Macau</sub> |
-| 114 | [Max Chong](https://github.com/maxium0526) <sub>&#64;maxium0526</sub> | **11** | 23 | <sub>Macau</sub> |
-| 115 | [JiangXiaoYu](https://github.com/NetherXiaoYu) <sub>&#64;NetherXiaoYu</sub> | **11** | 14 | <sub>Macau</sub> |
-| 116 | [Nick Lin](https://github.com/Nick-LCY) <sub>&#64;Nick-LCY</sub> | **11** | 12 | <sub>Macau</sub> |
-| 117 | [Shirley Siu](https://github.com/ShirleyWISiu) <sub>&#64;ShirleyWISiu</sub> | **11** | 12 | <sub>Macau</sub> |
-| 118 | [zhang zhilong](https://github.com/huahai2022) <sub>&#64;huahai2022</sub> | **11** | 0 | <sub>macau</sub> |
-| 119 | [Chonwai Un, Edison](https://github.com/Chonwai) <sub>&#64;Chonwai</sub> | **10** | 108 | <sub>Macau</sub> |
-| 120 | [Ethan Chen](https://github.com/EthanGD) <sub>&#64;EthanGD</sub> | **10** | 67 | <sub>Macao</sub> |
-| 121 | [Free Lam](https://github.com/linfei-mise) <sub>&#64;linfei-mise</sub> | **10** | 39 | <sub>Macao</sub> |
+| 114 | [JiangXiaoYu](https://github.com/NetherXiaoYu) <sub>&#64;NetherXiaoYu</sub> | **11** | 14 | <sub>Macau</sub> |
+| 115 | [Nick Lin](https://github.com/Nick-LCY) <sub>&#64;Nick-LCY</sub> | **11** | 12 | <sub>Macau</sub> |
+| 116 | [Shirley Siu](https://github.com/ShirleyWISiu) <sub>&#64;ShirleyWISiu</sub> | **11** | 12 | <sub>Macau</sub> |
+| 117 | [zhang zhilong](https://github.com/huahai2022) <sub>&#64;huahai2022</sub> | **11** | 0 | <sub>macau</sub> |
+| 118 | [Chonwai Un, Edison](https://github.com/Chonwai) <sub>&#64;Chonwai</sub> | **10** | 108 | <sub>Macau</sub> |
+| 119 | [Ethan Chen](https://github.com/EthanGD) <sub>&#64;EthanGD</sub> | **10** | 67 | <sub>Macao</sub> |
+| 120 | [Free Lam](https://github.com/linfei-mise) <sub>&#64;linfei-mise</sub> | **10** | 39 | <sub>Macao</sub> |
+| 121 | [Max Chong](https://github.com/maxium0526) <sub>&#64;maxium0526</sub> | **10** | 23 | <sub>Macau</sub> |
 | 122 | [LIU HAOCHEN](https://github.com/LHappyCureall) <sub>&#64;LHappyCureall</sub> | **10** | 22 | <sub>Macau</sub> |
 | 123 | [Victor](https://github.com/mrvictoru) <sub>&#64;mrvictoru</sub> | **10** | 13 | <sub>Macau</sub> |
 | 124 | [Bevis Leong](https://github.com/bottleleong) <sub>&#64;bottleleong</sub> | **10** | 12 | <sub>Macau</sub> |

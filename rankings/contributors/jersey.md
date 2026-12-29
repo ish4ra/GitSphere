@@ -683,15 +683,6 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/DominicTurn"><img src="https://avatars.githubusercontent.com/u/212235550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominicTurn"><b>Dominic Turner</b></a><br><sub>&#64;DominicTurn · 0 followers</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">36</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/timkrins"><img src="https://avatars.githubusercontent.com/u/531798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timkrins"><b>Tim Krins</b></a><br><sub>&#64;timkrins · 27 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">35</td>
@@ -700,7 +691,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Eve-Carruthers"><img src="https://avatars.githubusercontent.com/u/194459435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eve-Carruthers"><b>Eve Carruthers</b></a><br><sub>&#64;Eve-Carruthers · 7 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">29</td>
@@ -709,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/cyberkryption"><img src="https://avatars.githubusercontent.com/u/2984044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberkryption"><b>Cyberkryption</b></a><br><sub>&#64;cyberkryption · 8 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">16</td>
@@ -718,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/sujan91bnks"><img src="https://avatars.githubusercontent.com/u/77631976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sujan91bnks"><b>Sujan Thapa</b></a><br><sub>&#64;sujan91bnks · 6 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">27</td>
@@ -727,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/jlugo32"><img src="https://avatars.githubusercontent.com/u/199011505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlugo32"><b>Jose Lugo</b></a><br><sub>&#64;jlugo32 · 0 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">23</td>
@@ -736,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/azanadeel017"><img src="https://avatars.githubusercontent.com/u/299947829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azanadeel017"><b>Azan Adeel</b></a><br><sub>&#64;azanadeel017 · 2 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">30</td>
@@ -745,13 +736,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/chrisbraddock"><img src="https://avatars.githubusercontent.com/u/130854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisbraddock"><b>Chris Braddock</b></a><br><sub>&#64;chrisbraddock · 55 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">17</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/DominicTurn"><img src="https://avatars.githubusercontent.com/u/212235550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominicTurn"><b>Dominic Turner</b></a><br><sub>&#64;DominicTurn · 0 followers</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">32</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">82</td>

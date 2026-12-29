@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazchollaev"><b>Oraznyýaz Çollaýew</b></a><br><sub>&#64;orazchollaev · 115 followers</sub></td>
+<td><a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazchollaev"><b>Oraznyýaz Çollaýew</b></a><br><sub>&#64;orazchollaev · 109 followers</sub></td>
 <td align="right"><b>1,143</b></td>
 <td align="right">1,099</td>
 <td align="right">10</td>
@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Mekan-developer"><img src="https://avatars.githubusercontent.com/u/120546057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mekan-developer"><b>Mekan Agamyradov</b></a><br><sub>&#64;Mekan-developer · 7 followers</sub></td>
-<td align="right"><b>564</b></td>
-<td align="right">540</td>
+<td align="right"><b>562</b></td>
+<td align="right">538</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/atageldi194229"><img src="https://avatars.githubusercontent.com/u/75357565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atageldi194229"><b>Atageldi</b></a><br><sub>&#64;atageldi194229 · 63 followers</sub></td>
-<td align="right"><b>365</b></td>
-<td align="right">365</td>
+<td align="right"><b>366</b></td>
+<td align="right">366</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -233,6 +233,15 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/leonid-belousov"><img src="https://avatars.githubusercontent.com/u/41046801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonid-belousov"><b>Leonid</b></a><br><sub>&#64;leonid-belousov · 6 followers</sub></td>
+<td align="right"><b>298</b></td>
+<td align="right">267</td>
+<td align="right">21</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/babamurad"><img src="https://avatars.githubusercontent.com/u/12201452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babamurad"><b>Babamurad</b></a><br><sub>&#64;babamurad · 2 followers</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">264</td>
@@ -241,20 +250,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
-<td><a href="https://github.com/northernwolf00"><img src="https://avatars.githubusercontent.com/u/95754874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/northernwolf00"><b>Googa Dev</b></a><br><sub>&#64;northernwolf00 · 46 followers</sub></td>
-<td align="right"><b>296</b></td>
-<td align="right">240</td>
-<td align="right">40</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">26</td>
-<td><a href="https://github.com/leonid-belousov"><img src="https://avatars.githubusercontent.com/u/41046801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonid-belousov"><b>Leonid</b></a><br><sub>&#64;leonid-belousov · 6 followers</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">254</td>
-<td align="right">21</td>
+<td><a href="https://github.com/northernwolf00"><img src="https://avatars.githubusercontent.com/u/95754874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/northernwolf00"><b>Googa Dev</b></a><br><sub>&#64;northernwolf00 · 46 followers</sub></td>
+<td align="right"><b>283</b></td>
+<td align="right">232</td>
+<td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -306,8 +306,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/noxur05"><img src="https://avatars.githubusercontent.com/u/149511416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noxur05"><b>Bagtyyar Rejepov</b></a><br><sub>&#64;noxur05 · 21 followers</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">189</td>
+<td align="right"><b>193</b></td>
+<td align="right">186</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -323,19 +323,19 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/serdar1205"><img src="https://avatars.githubusercontent.com/u/119523506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serdar1205"><b>Serdar</b></a><br><sub>&#64;serdar1205 · 8 followers</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">186</td>
-<td align="right">0</td>
+<td><a href="https://github.com/cyberoraz"><img src="https://avatars.githubusercontent.com/u/225825665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberoraz"><b>Orazgeldi Charymyradov</b></a><br><sub>&#64;cyberoraz · 4 followers</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">160</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/cyberoraz"><img src="https://avatars.githubusercontent.com/u/225825665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberoraz"><b>Orazgeldi Charymyradov</b></a><br><sub>&#64;cyberoraz · 4 followers</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">160</td>
-<td align="right">4</td>
+<td><a href="https://github.com/serdar1205"><img src="https://avatars.githubusercontent.com/u/119523506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serdar1205"><b>Serdar</b></a><br><sub>&#64;serdar1205 · 8 followers</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">182</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/SerdarOrazmyradov"><img src="https://avatars.githubusercontent.com/u/170329682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SerdarOrazmyradov"><b>Serdar</b></a><br><sub>&#64;SerdarOrazmyradov · 4 followers</sub></td>
+<td><a href="https://github.com/SerdarOrazmyradov"><img src="https://avatars.githubusercontent.com/u/170329682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SerdarOrazmyradov"><b>Serdar</b></a><br><sub>&#64;SerdarOrazmyradov · 5 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">74</td>
 <td align="right">3</td>
@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/aylar23"><img src="https://avatars.githubusercontent.com/u/121233592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aylar23"><b>Aylar Bayramdurdyyeva</b></a><br><sub>&#64;aylar23 · 11 followers</sub></td>
+<td><a href="https://github.com/aylar23"><img src="https://avatars.githubusercontent.com/u/121233592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aylar23"><b>Aylar Bayramdurdyyeva</b></a><br><sub>&#64;aylar23 · 12 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">82</td>
 <td align="right">0</td>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bridgecoresystems-cmd"><b>BridgeCore SYSTEMS</b></a><br><sub>&#64;bridgecoresystems-cmd · 118 followers</sub></td>
+<td><a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bridgecoresystems-cmd"><b>BridgeCore SYSTEMS</b></a><br><sub>&#64;bridgecoresystems-cmd · 112 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">82</td>
 <td align="right">3</td>

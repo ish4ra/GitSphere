@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><a href="https://github.com/ivan4th"><img src="https://avatars.githubusercontent.com/u/190448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan4th"><b>Ivan Shvedunov</b></a><br><sub>&#64;ivan4th</sub></td>
 <td align="right"><b>110</b></td>
-<td align="right">101</td>
+<td align="right">100</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
@@ -1203,9 +1203,9 @@
 | 553 | [amirkhanyan11](https://github.com/amirkhanyan11) <sub>&#64;amirkhanyan11</sub> | **16** | 28 | <sub>Yerevan</sub> |
 | 554 | [Levon M.](https://github.com/goodluck3301) <sub>&#64;goodluck3301</sub> | **16** | 25 | <sub>Armenia</sub> |
 | 555 | [Ivan Lomakin](https://github.com/lo-van) <sub>&#64;lo-van</sub> | **16** | 24 | <sub>Yerevan, Armenia</sub> |
-| 556 | [Alexey Selivanov](https://github.com/artialex) <sub>&#64;artialex</sub> | **16** | 23 | <sub>Yerevan, Armenia</sub> |
-| 557 | [Evgeniy Klemin](https://github.com/evgeniy-klemin) <sub>&#64;evgeniy-klemin</sub> | **16** | 23 | <sub>Yerevan, Armenia</sub> |
-| 558 | [aacc1on](https://github.com/aacc1on) <sub>&#64;aacc1on</sub> | **16** | 22 | <sub>Armenia</sub> |
+| 556 | [aacc1on](https://github.com/aacc1on) <sub>&#64;aacc1on</sub> | **16** | 23 | <sub>Armenia</sub> |
+| 557 | [Alexey Selivanov](https://github.com/artialex) <sub>&#64;artialex</sub> | **16** | 23 | <sub>Yerevan, Armenia</sub> |
+| 558 | [Evgeniy Klemin](https://github.com/evgeniy-klemin) <sub>&#64;evgeniy-klemin</sub> | **16** | 23 | <sub>Yerevan, Armenia</sub> |
 | 559 | [BalanceBalls](https://github.com/BalanceBalls) <sub>&#64;BalanceBalls</sub> | **16** | 21 | <sub>Armenia, Yerevan</sub> |
 | 560 | [Alexander N. Sedelnikov](https://github.com/AlekNS) <sub>&#64;AlekNS</sub> | **16** | 19 | <sub>Armenia</sub> |
 | 561 | [Aram Khachatryan](https://github.com/dyooreen) <sub>&#64;dyooreen</sub> | **16** | 19 | <sub>Armenia Yerevan</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 39 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

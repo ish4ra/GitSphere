@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SS.json">JSON</a>
 
 </div>
 
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/naurissteins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naurissteins/Kwybars"><b>naurissteins/Kwybars</b></a><br><sub>Audio visualizer that renders real-time audio bars on your screen</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">7</td>
 <td>Rust</td>
 </tr>
@@ -743,7 +743,7 @@
 | CSS | 4 | █▋ | 10 | #55 <a href="https://github.com/AlierPM/myFirstCapstoneProject">AlierPM/myFirstCapstoneProject</a> |
 | Zig | 3 | █▎ | 376 | #6 <a href="https://github.com/RshaCuDeVidro/larperCord">RshaCuDeVidro/larperCord</a> |
 | C++ | 3 | █▎ | 10 | #46 <a href="https://github.com/cmd2001/TicketSystem-2020">cmd2001/TicketSystem-2020</a> |
-| Rust | 2 | ▉ | 226 | #12 <a href="https://github.com/naurissteins/Kwybars">naurissteins/Kwybars</a> |
+| Rust | 2 | ▉ | 227 | #12 <a href="https://github.com/naurissteins/Kwybars">naurissteins/Kwybars</a> |
 | Dart | 2 | ▉ | 25 | #27 <a href="https://github.com/Maiz27/zim">Maiz27/zim</a> |
 | Ruby | 2 | ▉ | 4 | #87 <a href="https://github.com/AlierPM/blog">AlierPM/blog</a> |
 | CoffeeScript | 1 | ▍ | 63 | #18 <a href="https://github.com/samccone/marionette-behaviors">samccone/marionette-behaviors</a> |

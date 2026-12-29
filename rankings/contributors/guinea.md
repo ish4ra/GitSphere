@@ -701,15 +701,6 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/mamadou6c"><img src="https://avatars.githubusercontent.com/u/154639855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamadou6c"><b>Mamadou</b></a><br><sub>&#64;mamadou6c · 16 followers</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">11</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/SEKOU625nabe"><img src="https://avatars.githubusercontent.com/u/189737086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SEKOU625nabe"><b>Sekou Djafode Nabé</b></a><br><sub>&#64;SEKOU625nabe · 2 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">24</td>
@@ -718,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/maiga28"><img src="https://avatars.githubusercontent.com/u/140894390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maiga28"><b>Sam&#64;</b></a><br><sub>&#64;maiga28 · 2 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">22</td>
@@ -727,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/Soniangomo"><img src="https://avatars.githubusercontent.com/u/56386961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Soniangomo"><b>Sonia NGOMO</b></a><br><sub>&#64;Soniangomo · 1 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">21</td>
@@ -736,11 +727,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/nema-tech"><img src="https://avatars.githubusercontent.com/u/208859572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nema-tech"><b>Nema-Tech</b></a><br><sub>&#64;nema-tech · 2 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">19</td>
 <td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/mamadou6c"><img src="https://avatars.githubusercontent.com/u/154639855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamadou6c"><b>Mamadou</b></a><br><sub>&#64;mamadou6c · 16 followers</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">11</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

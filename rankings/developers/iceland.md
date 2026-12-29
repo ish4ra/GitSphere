@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 990</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -775,7 +775,7 @@
 | 141 | [Arie Brainware](https://github.com/ariebrainware) <sub>&#64;ariebrainware</sub> | **73** | 152 | <sub>Riau Island</sub> |
 | 142 | [katana&#39;s left toe](https://github.com/shoto-azot-chen) <sub>&#64;shoto-azot-chen</sub> | **73** | 3 | <sub>island, docks, bakery or wherev…</sub> |
 | 143 | [Ibrahim Almalki](https://github.com/theiphoner) <sub>&#64;theiphoner</sub> | **72** | 104 | <sub>Vancouver Island</sub> |
-| 144 | [Magnús Örn Gylfason](https://github.com/mg) <sub>&#64;mg</sub> | **71** | 56 | <sub>Reykjavík</sub> |
+| 144 | [Magnús Örn Gylfason](https://github.com/mg) <sub>&#64;mg</sub> | **72** | 56 | <sub>Reykjavík</sub> |
 | 145 | [Eugene Mamin](https://github.com/TheDZhon) <sub>&#64;TheDZhon</sub> | **71** | 26 | <sub>Null island</sub> |
 | 146 | [⋆⑅˚₊ TeaHue ! ⚡︎](https://github.com/Teatimehue) <sub>&#64;Teatimehue</sub> | **71** | 0 | <sub>⚝ . - mostly at mcyt area / isl…</sub> |
 | 147 | [Þorvaldur Tumi Baldursson](https://github.com/ofurtumi) <sub>&#64;ofurtumi</sub> | **70** | 81 | <sub>Iceland</sub> |
@@ -1293,9 +1293,9 @@
 | 643 | [MrChocolatine](https://github.com/MrChocolatine) <sub>&#64;MrChocolatine</sub> | **12** | 14 | <sub>Remote Island</sub> |
 | 644 | [Emil Newel](https://github.com/emilnewel) <sub>&#64;emilnewel</sub> | **12** | 13 | <sub>Reykjavík Iceland</sub> |
 | 645 | [Aron Forbes Hall](https://github.com/helvitiis) <sub>&#64;helvitiis</sub> | **12** | 13 | <sub>Reykjavík</sub> |
-| 646 | [Ragnar Skulason](https://github.com/raggiskula) <sub>&#64;raggiskula</sub> | **12** | 13 | <sub>Reykjavik, Iceland</sub> |
-| 647 | [Jörundur Jörundsson](https://github.com/Jorundur) <sub>&#64;Jorundur</sub> | **12** | 12 | <sub>Reykjavík, Iceland</sub> |
-| 648 | [Manuel Serra](https://github.com/manuelserradev) <sub>&#64;manuelserradev</sub> | **12** | 12 | <sub>Monkey Island</sub> |
+| 646 | [Manuel Serra](https://github.com/manuelserradev) <sub>&#64;manuelserradev</sub> | **12** | 13 | <sub>Monkey Island</sub> |
+| 647 | [Ragnar Skulason](https://github.com/raggiskula) <sub>&#64;raggiskula</sub> | **12** | 13 | <sub>Reykjavik, Iceland</sub> |
+| 648 | [Jörundur Jörundsson](https://github.com/Jorundur) <sub>&#64;Jorundur</sub> | **12** | 12 | <sub>Reykjavík, Iceland</sub> |
 | 649 | [dmt](https://github.com/Dazage) <sub>&#64;Dazage</sub> | **12** | 7 | <sub>Iceland</sub> |
 | 650 | [Ívar Kristinn Hallsson](https://github.com/IvarKristinn) <sub>&#64;IvarKristinn</sub> | **12** | 7 | <sub>Reykjavík, Iceland</sub> |
 | 651 | [Oyst3r](https://github.com/Oyst3r1ng) <sub>&#64;Oyst3r1ng</sub> | **12** | 6 | <sub>Iceland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,190 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,182 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 59 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

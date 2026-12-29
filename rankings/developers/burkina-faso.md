@@ -1202,8 +1202,8 @@
 | 552 | [Ousmane TRAORE](https://github.com/Manous98) <sub>&#64;Manous98</sub> | **0** | 26 | <sub>Ouagadougou</sub> |
 | 553 | [BAKOUAN Yipenè Jean de Dieu Eben-Ezer](https://github.com/Ebenezer-09) <sub>&#64;Ebenezer-09</sub> | **0** | 25 | <sub>Ouagadougou,Burkina Faso</sub> |
 | 554 | [NIKIEMA Kafono Armand Ramzi Archad](https://github.com/Nikara2) <sub>&#64;Nikara2</sub> | **0** | 21 | <sub>Ouagadougou</sub> |
-| 555 | [ARON VOKOUMA](https://github.com/aron733) <sub>&#64;aron733</sub> | **0** | 20 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 556 | [Nestor COMPAORE](https://github.com/open-tech-stack) <sub>&#64;open-tech-stack</sub> | **0** | 19 | <sub>Ouagadougou, BURKINA FASO</sub> |
+| 555 | [Nestor COMPAORE](https://github.com/open-tech-stack) <sub>&#64;open-tech-stack</sub> | **0** | 21 | <sub>Ouagadougou, BURKINA FASO</sub> |
+| 556 | [ARON VOKOUMA](https://github.com/aron733) <sub>&#64;aron733</sub> | **0** | 20 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 557 | [SEBGO ELVIS](https://github.com/DEVELVIS54) <sub>&#64;DEVELVIS54</sub> | **0** | 18 | <sub>Burkina Faso</sub> |
 | 558 | [Wend-passamde Ghislain DIPAMA](https://github.com/dipamaghislain) <sub>&#64;dipamaghislain</sub> | **0** | 18 | <sub>Burkina Faso</sub> |
 | 559 | [Pourou Tikayere Dominique](https://github.com/tikayere) <sub>&#64;tikayere</sub> | **0** | 18 | <sub>Ouagadougou</sub> |

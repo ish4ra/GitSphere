@@ -6,9 +6,9 @@
 "terms": {"count":147,"fingerprint":"147:51d4f09e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Nigeria","kind":"users","queue":[{"metric":[4,4],"created":["2019-09-19T06:40:14Z","2022-02-09T12:48:15Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[4,4],"created":["2017-04-28T00:32:11Z","2019-09-19T06:40:13Z"],"cursor":null,"page":1},{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:10Z"],"cursor":null,"page":1},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:20.138Z","stats":{"splits":53,"leaves":49,"pages":397}},
+"active": {"term":"Nigeria","kind":"users","queue":[{"metric":[4,4],"created":["2017-04-28T00:32:11Z","2019-09-19T06:40:13Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:10Z"],"cursor":null,"page":1},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:20.138Z","stats":{"splits":53,"leaves":50,"pages":403}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":450,"pages":397,"accounts":18288},
+"stats": {"requests":456,"pages":403,"accounts":18587},
 "updatedAt": "2026-11-24T01:04:20.138Z"
 }

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
 
 </div>
 
@@ -315,20 +315,20 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/tdro"><img src="https://avatars.githubusercontent.com/u/5060300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tdro"><b>tdro</b></a><br><sub>&#64;tdro · 15 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">29</td>
+<td align="right"><b>33</b></td>
+<td align="right">33</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/FLIPPING-PROFITS"><img src="https://avatars.githubusercontent.com/u/211458520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FLIPPING-PROFITS"><b>FLIPPING PROFITS</b></a><br><sub>&#64;FLIPPING-PROFITS · 5 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">28</td>
+<td><a href="https://github.com/awilderink"><img src="https://avatars.githubusercontent.com/u/25004239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awilderink"><b>Arvin Wilderink</b></a><br><sub>&#64;awilderink · 1 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">20</td>
+<td align="right">4</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -341,15 +341,6 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/awilderink"><img src="https://avatars.githubusercontent.com/u/25004239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awilderink"><b>Arvin Wilderink</b></a><br><sub>&#64;awilderink · 1 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">20</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/TheOneAndOnlyHolyBreadKing"><img src="https://avatars.githubusercontent.com/u/128667552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheOneAndOnlyHolyBreadKing"><b>S.Bullard</b></a><br><sub>&#64;TheOneAndOnlyHolyBreadKing · 7 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">24</td>
@@ -358,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/mbproductions242-svg"><img src="https://avatars.githubusercontent.com/u/317299054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbproductions242-svg"><b>Marchello Burnside</b></a><br><sub>&#64;mbproductions242-svg · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">22</td>
@@ -367,13 +358,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/scott-mackenzie"><img src="https://avatars.githubusercontent.com/u/1774915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scott-mackenzie"><b>Scott E. MacKenzie</b></a><br><sub>&#64;scott-mackenzie · 4 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">4</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/FLIPPING-PROFITS"><img src="https://avatars.githubusercontent.com/u/211458520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FLIPPING-PROFITS"><b>FLIPPING PROFITS</b></a><br><sub>&#64;FLIPPING-PROFITS · 5 followers</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">22</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -997,7 +997,7 @@
 | 4 | [Cheng&#95;FANG](https://github.com/AmoyNo9) <sub>&#64;AmoyNo9</sub> | **5** | #64 |
 | 5 | [KSSOMSMIL3S](https://github.com/KSSOMSMIL3S) <sub>&#64;KSSOMSMIL3S</sub> | **3** | #49 |
 | 6 | [Just&#95;Nardo](https://github.com/justnardo) <sub>&#64;justnardo</sub> | **2** | #6 |
-| 7 | [Scott E. MacKenzie](https://github.com/scott-mackenzie) <sub>&#64;scott-mackenzie</sub> | **2** | #39 |
+| 7 | [Scott E. MacKenzie](https://github.com/scott-mackenzie) <sub>&#64;scott-mackenzie</sub> | **2** | #38 |
 | 8 | [btcwoot](https://github.com/btcwoot) <sub>&#64;btcwoot</sub> | **2** | #65 |
 | 9 | [neku](https://github.com/ne-ku) <sub>&#64;ne-ku</sub> | **2** | #84 |
 | 10 | [Jacon11](https://github.com/Jace-Mc) <sub>&#64;Jace-Mc</sub> | **1** | #13 |

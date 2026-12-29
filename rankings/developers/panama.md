@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/ArkoSammy12"><img src="https://avatars.githubusercontent.com/u/121594394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArkoSammy12"><b>James Villarreal</b></a><br><sub>&#64;ArkoSammy12</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">42</td>
+<td align="right">45</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
@@ -841,7 +841,7 @@
 | 207 | [Karolayn Morales](https://github.com/karolaynmc) <sub>&#64;karolaynmc</sub> | **9** | 0 | <sub>Panama</sub> |
 | 208 | [Samuel Villamonte](https://github.com/Samureus) <sub>&#64;Samureus</sub> | **9** | 0 | <sub>Panama</sub> |
 | 209 | [Eugenio Cordoba](https://github.com/ecordoba24) <sub>&#64;ecordoba24</sub> | **8** | 81 | <sub>Panama</sub> |
-| 210 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **8** | 67 | <sub>Panama</sub> |
+| 210 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **8** | 79 | <sub>Panama</sub> |
 | 211 | [Eduardo DdC](https://github.com/ryu-ed) <sub>&#64;ryu-ed</sub> | **8** | 45 | <sub>Panama, Panama city</sub> |
 | 212 | [Victor Gonzalez](https://github.com/victorsdd01) <sub>&#64;victorsdd01</sub> | **8** | 38 | <sub>Panama City, panamá</sub> |
 | 213 | [Carlos Sanchez](https://github.com/Sanchex-22) <sub>&#64;Sanchex-22</sub> | **8** | 37 | <sub>Panama</sub> |
@@ -897,10 +897,10 @@
 | 255 | [Eduardo](https://github.com/eito2307) <sub>&#64;eito2307</sub> | **7** | 15 | <sub>Panama</sub> |
 | 256 | [JoseG1990](https://github.com/josegl06) <sub>&#64;josegl06</sub> | **7** | 15 | <sub>Panama</sub> |
 | 257 | [Rafael Chung](https://github.com/Rchungye) <sub>&#64;Rchungye</sub> | **7** | 15 | <sub>Panama, Panama City</sub> |
-| 258 | [Fernando Castillo Valdés](https://github.com/nandocdev) <sub>&#64;nandocdev</sub> | **7** | 14 | <sub>Panama, Panama City</sub> |
-| 259 | [Randol H Gonzalez](https://github.com/randol696) <sub>&#64;randol696</sub> | **7** | 14 | <sub>Chitre Panama</sub> |
-| 260 | [ENNUBA](https://github.com/EnnubaBPMN2) <sub>&#64;EnnubaBPMN2</sub> | **7** | 13 | <sub>Panama</sub> |
-| 261 | [Money Making AI](https://github.com/MoneyMakingAI) <sub>&#64;MoneyMakingAI</sub> | **7** | 12 | <sub>Samuel Lewis Ave Obarrio, 8th f…</sub> |
+| 258 | [Randol H Gonzalez](https://github.com/randol696) <sub>&#64;randol696</sub> | **7** | 14 | <sub>Chitre Panama</sub> |
+| 259 | [ENNUBA](https://github.com/EnnubaBPMN2) <sub>&#64;EnnubaBPMN2</sub> | **7** | 13 | <sub>Panama</sub> |
+| 260 | [Money Making AI](https://github.com/MoneyMakingAI) <sub>&#64;MoneyMakingAI</sub> | **7** | 12 | <sub>Samuel Lewis Ave Obarrio, 8th f…</sub> |
+| 261 | [Fernando Castillo Valdés](https://github.com/nandocdev) <sub>&#64;nandocdev</sub> | **7** | 12 | <sub>Panama, Panama City</sub> |
 | 262 | [Andrés Obón Zárate](https://github.com/andreso04z) <sub>&#64;andreso04z</sub> | **7** | 11 | <sub>Panama, Panama City</sub> |
 | 263 | [José Max Barrios](https://github.com/jmbarrios27) <sub>&#64;jmbarrios27</sub> | **7** | 11 | <sub>Panama City, Panama</sub> |
 | 264 | [Luis Alain](https://github.com/Luis-Alain) <sub>&#64;Luis-Alain</sub> | **7** | 10 | <sub>Panama</sub> |

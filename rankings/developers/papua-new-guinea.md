@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BruinGrowly"><b>Wellington Taureka</b></a><br><sub>&#64;BruinGrowly</sub></td>
-<td align="right"><b>259</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">11</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/chrisaugu"><img src="https://avatars.githubusercontent.com/u/30349879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisaugu"><b>Christian Augustyn</b></a><br><sub>&#64;chrisaugu</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>27</b></td>
 <td align="right">71</td>
 <td><sub>Madang, Papua New Guinea</sub></td>
 </tr>

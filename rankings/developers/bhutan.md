@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/CoderKinley"><img src="https://avatars.githubusercontent.com/u/87054251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoderKinley"><b>Kinley Penjor</b></a><br><sub>&#64;CoderKinley</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>

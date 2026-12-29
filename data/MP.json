@@ -5,7 +5,7 @@
 "country": {"code":"MP","name":"Northern Mariana Islands","slug":"northern-mariana-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":137,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":24,"terms":26,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":137,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":26,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOG_u8zg","name":"chronik","nameWithOwner":"raipay/chronik","url":"https://github.com/raipay/chronik","description":null,"stars":5,"forks":6,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2022-03-13T20:09:30Z","pushedAt":"2024-01-03T00:43:17Z","archived":false,"owner":{"login":"raipay","name":"raipay","type":"Organization","url":"https://github.com/raipay","location":"Northern Mariana Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOGOqRJg","name":"mhs-sh","nameWithOwner":"mhscc/mhs-sh","url":"https://github.com/mhscc/mhs-sh","description":"MHS' link shortener","stars":3,"forks":0,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2021-10-17T05:05:58Z","pushedAt":"2022-09-07T09:11:21Z","archived":false,"owner":{"login":"mhscc","name":"MHS Coding Club","type":"Organization","url":"https://github.com/mhscc","location":"Saipan, Northern Mariana Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOUoecBQ","name":"rudimarshall","nameWithOwner":"rudi-marshall/rudimarshall","url":"https://github.com/rudi-marshall/rudimarshall","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-09-24T04:07:11Z","pushedAt":"2026-09-24T04:07:12Z","archived":false,"owner":{"login":"rudi-marshall","name":"Rudi Marshall","type":"User","url":"https://github.com/rudi-marshall","location":"Saipan, Northern Mariana Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-24"},
   {"rank":100,"id":"R_kgDOUoeQPQ","name":"rudimarshall.com","nameWithOwner":"rudi-marshall/rudimarshall.com","url":"https://github.com/rudi-marshall/rudimarshall.com","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-09-24T04:05:03Z","pushedAt":"2026-09-24T04:05:04Z","archived":false,"owner":{"login":"rudi-marshall","name":"Rudi Marshall","type":"User","url":"https://github.com/rudi-marshall","location":"Saipan, Northern Mariana Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "6ee0a26d890aea2e",
-"updatedAt": "2026-12-28T22:09:18.584Z",
+"contentHash": "3c460b5468b80436",
+"updatedAt": "2026-12-29T10:08:02.863Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-28T22:09:18.584Z"
+"generatedAt": "2026-12-29T10:08:02.863Z"
 }

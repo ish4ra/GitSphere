@@ -1014,7 +1014,7 @@
 | 178 | [Dilnoza Nugmanova](https://github.com/dilnozanugmanova03-glitch) <sub>&#64;dilnozanugmanova03-glitch</sub> | **65** | 43 | 6 | 0 | 9 |
 | 179 | [Mirzoev Parvizjon](https://github.com/Mirzoev-Parviz) <sub>&#64;Mirzoev-Parviz</sub> | **64** | 59 | 4 | 0 | 0 |
 | 180 | [vvewrix](https://github.com/Magasah) <sub>&#64;Magasah</sub> | **64** | 35 | 5 | 0 | 0 |
-| 181 | [Jahongir](https://github.com/jahongirholmatov) <sub>&#64;jahongirholmatov</sub> | **61** | 56 | 0 | 0 | 0 |
+| 181 | [Jahongir](https://github.com/jahongirholmatov) <sub>&#64;jahongirholmatov</sub> | **63** | 58 | 0 | 0 | 0 |
 | 182 | [Firuz Dostiev](https://github.com/firuzd1) <sub>&#64;firuzd1</sub> | **61** | 39 | 11 | 0 | 0 |
 | 183 | [Firdavs](https://github.com/Valijonzoda) <sub>&#64;Valijonzoda</sub> | **60** | 55 | 0 | 0 | 0 |
 | 184 | [Zafarjon Makhsudov](https://github.com/Z4f4r) <sub>&#64;Z4f4r</sub> | **59** | 58 | 1 | 0 | 0 |

@@ -798,7 +798,7 @@
 | 164 | [Ibrahim Sammour](https://github.com/isammour) <sub>&#64;isammour</sub> | **24** | 25 | <sub>Lebanon</sub> |
 | 165 | [Yousif Dahabra](https://github.com/yousifdahabra) <sub>&#64;yousifdahabra</sub> | **24** | 25 | <sub>Beirut, Lebanon</sub> |
 | 166 | [Sami Sharafeddine](https://github.com/samisharafeddine) <sub>&#64;samisharafeddine</sub> | **24** | 24 | <sub>Beirut, Lebanon</sub> |
-| 167 | [Baraa Baba](https://github.com/Baraa-Baba) <sub>&#64;Baraa-Baba</sub> | **24** | 18 | <sub>Lebanon</sub> |
+| 167 | [Baraa Baba](https://github.com/Baraa-Baba) <sub>&#64;Baraa-Baba</sub> | **24** | 17 | <sub>Lebanon</sub> |
 | 168 | [Maarouf Yassine](https://github.com/maarouf-yassine) <sub>&#64;maarouf-yassine</sub> | **24** | 11 | <sub>Lebanon</sub> |
 | 169 | [Zackaria Farran](https://github.com/Zack-Fr) <sub>&#64;Zack-Fr</sub> | **24** | 7 | <sub>Lebanon</sub> |
 | 170 | [maomen hamdan](https://github.com/MoamenHamdan) <sub>&#64;MoamenHamdan</sub> | **24** | 3 | <sub>Lebanon</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,049 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,047 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 27 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/Tanzania-AI-Community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tanzania-AI-Community/twiga"><b>Tanzania-AI-Community/twiga</b></a><br><sub>Twiga is a WhatsApp bot for Tanzanian educators.</sub></td>
 <td align="right"><b>55</b></td>
-<td align="right">42</td>
+<td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>

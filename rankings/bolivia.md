@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/ggonzalez94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggonzalez94/defi-cli"><b>ggonzalez94/defi-cli</b></a><br><sub>DeFi CLI for AI Agents</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">15</td>
+<td align="right">14</td>
 <td>Go</td>
 </tr>
 <tr>

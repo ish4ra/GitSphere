@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Lacro59.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lacro59/playnite-isthereanydeal-plugin"><b>Lacro59/playnite-isthereanydeal-plugin</b></a><br><sub>This plugin get IsThereAnyDeal in application database from store wish list.</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">8</td>
+<td align="right"><b>56</b></td>
+<td align="right">9</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -738,7 +738,7 @@
 | Java | 10 | ███▋ | 2.0k | #1 <a href="https://github.com/kaku2015/ColorfulNews">kaku2015/ColorfulNews</a> |
 | Python | 8 | ██▉ | 100 | #16 <a href="https://github.com/hammertoe/crypto_balancer">hammertoe/crypto&#95;balancer</a> |
 | HTML | 7 | ██▌ | 96 | #10 <a href="https://github.com/kaku2015/PrivacySafeDocs">kaku2015/PrivacySafeDocs</a> |
-| C# | 6 | ██▏ | 615 | #3 <a href="https://github.com/Lacro59/playnite-successstory-plugin">Lacro59/playnite-successstory-plugin</a> |
+| C# | 6 | ██▏ | 616 | #3 <a href="https://github.com/Lacro59/playnite-successstory-plugin">Lacro59/playnite-successstory-plugin</a> |
 | PHP | 4 | █▌ | 33 | #24 <a href="https://github.com/daley-mottley/customer-support-bot">daley-mottley/customer-support-bot</a> |
 | SCSS | 2 | ▊ | 47 | #19 <a href="https://github.com/daley-mottley/portfolio">daley-mottley/portfolio</a> |
 | CSS | 2 | ▊ | 14 | #41 <a href="https://github.com/diondree/node-express-handlebars-starter">diondree/node-express-handlebars-starter</a> |

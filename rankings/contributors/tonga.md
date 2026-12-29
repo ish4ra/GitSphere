@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../tonga.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟢 115</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 38</sub> |
+| <a href="../tonga.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟢 116</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 39</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>39</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TO.json">JSON</a>
 
 </div>
 
@@ -215,6 +215,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/Trick-T"><img src="https://avatars.githubusercontent.com/u/89748458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trick-T"><b>giotrnngt</b></a><br><sub>&#64;Trick-T · 4 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/rennanlatchuk-cell"><img src="https://avatars.githubusercontent.com/u/286695895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rennanlatchuk-cell"><b>rennan</b></a><br><sub>&#64;rennanlatchuk-cell · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -223,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/estevaomar"><img src="https://avatars.githubusercontent.com/u/93281035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/estevaomar"><b>Estevao Martins</b></a><br><sub>&#64;estevaomar · 4 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/kauanmatos224"><img src="https://avatars.githubusercontent.com/u/60532931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kauanmatos224"><b>Kauan Matos Lopes Almeida</b></a><br><sub>&#64;kauanmatos224 · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -241,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/andarilhorj"><img src="https://avatars.githubusercontent.com/u/134420704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andarilhorj"><b>Quality Assurance</b></a><br><sub>&#64;andarilhorj · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -250,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Eddy-ESKOR"><img src="https://avatars.githubusercontent.com/u/197424137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eddy-ESKOR"><b>Peep</b></a><br><sub>&#64;Eddy-ESKOR · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Goga1970"><img src="https://avatars.githubusercontent.com/u/145080125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goga1970"><b>Douglas Gomes Filho</b></a><br><sub>&#64;Goga1970 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -268,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/moss12x88"><img src="https://avatars.githubusercontent.com/u/328814282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moss12x88"><b>Riri Taufa</b></a><br><sub>&#64;moss12x88 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -277,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/tkpichety-design"><img src="https://avatars.githubusercontent.com/u/287452245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkpichety-design"><b>ZenHold</b></a><br><sub>&#64;tkpichety-design · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/aquiles-casabona"><img src="https://avatars.githubusercontent.com/u/291174230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aquiles-casabona"><b>Aquiles Casabona</b></a><br><sub>&#64;aquiles-casabona · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/BAGlobalTalent"><img src="https://avatars.githubusercontent.com/u/335016241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BAGlobalTalent"><b>BA Global Talent</b></a><br><sub>&#64;BAGlobalTalent · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -304,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/lavinianai7-lang"><img src="https://avatars.githubusercontent.com/u/337811932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavinianai7-lang"><b>lavinia</b></a><br><sub>&#64;lavinianai7-lang · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/mafileoj"><img src="https://avatars.githubusercontent.com/u/308177955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafileoj"><b>Joseph Mafileo</b></a><br><sub>&#64;mafileoj · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -322,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/manopeppa07"><img src="https://avatars.githubusercontent.com/u/315990420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manopeppa07"><b>Mano Peppa</b></a><br><sub>&#64;manopeppa07 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/marcodelinooo-spec"><img src="https://avatars.githubusercontent.com/u/280897878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcodelinooo-spec"><b>mzl</b></a><br><sub>&#64;marcodelinooo-spec · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/trojan920"><img src="https://avatars.githubusercontent.com/u/297289875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trojan920"><b>T21137</b></a><br><sub>&#64;trojan920 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/vibearticles"><img src="https://avatars.githubusercontent.com/u/318354106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vibearticles"><b>VibeArticles</b></a><br><sub>&#64;vibearticles · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -358,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/viki617"><img src="https://avatars.githubusercontent.com/u/297436369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viki617"><b>Viki</b></a><br><sub>&#64;viki617 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -414,7 +423,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 115 of 115 discovered developers (0 awaiting measurement).
+- **Measured:** 116 of 116 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

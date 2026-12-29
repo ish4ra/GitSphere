@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/saidubundukamara"><img src="https://avatars.githubusercontent.com/u/165312202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saidubundukamara"><b>Saidu</b></a><br><sub>&#64;saidubundukamara · 9 followers</sub></td>
-<td align="right"><b>2,468</b></td>
-<td align="right">2,157</td>
-<td align="right">158</td>
+<td align="right"><b>2,377</b></td>
+<td align="right">2,068</td>
+<td align="right">156</td>
 <td align="right">18</td>
 <td align="right">110</td>
 </tr>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/walonCode"><img src="https://avatars.githubusercontent.com/u/193446375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walonCode"><b>Mohamed Lamin Walon Jalloh</b></a><br><sub>&#64;walonCode · 10 followers</sub></td>
-<td align="right"><b>1,851</b></td>
-<td align="right">1,672</td>
+<td align="right"><b>1,825</b></td>
+<td align="right">1,647</td>
 <td align="right">152</td>
 <td align="right">2</td>
 <td align="right">2</td>
@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Kallon-Tech-savvy"><img src="https://avatars.githubusercontent.com/u/146038759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kallon-Tech-savvy"><b>Alhaji C M Kallon</b></a><br><sub>&#64;Kallon-Tech-savvy · 0 followers</sub></td>
-<td align="right"><b>1,515</b></td>
-<td align="right">1,216</td>
-<td align="right">256</td>
+<td align="right"><b>1,730</b></td>
+<td align="right">1,412</td>
+<td align="right">275</td>
 <td align="right">2</td>
 <td align="right">27</td>
 </tr>
@@ -80,12 +80,12 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/lshariprasad"><img src="https://avatars.githubusercontent.com/u/169222607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lshariprasad"><b>HARI PRASAD L S</b></a><br><sub>&#64;lshariprasad · 1,819 followers</sub></td>
-<td align="right"><b>1,067</b></td>
-<td align="right">908</td>
-<td align="right">95</td>
-<td align="right">7</td>
-<td align="right">7</td>
+<td><a href="https://github.com/lshariprasad"><img src="https://avatars.githubusercontent.com/u/169222607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lshariprasad"><b>HARI PRASAD L S</b></a><br><sub>&#64;lshariprasad · 1,813 followers</sub></td>
+<td align="right"><b>1,080</b></td>
+<td align="right">911</td>
+<td align="right">100</td>
+<td align="right">8</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -108,18 +108,18 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/stElmitchay"><img src="https://avatars.githubusercontent.com/u/106969604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stElmitchay"><b>Mitch</b></a><br><sub>&#64;stElmitchay · 42 followers</sub></td>
-<td align="right"><b>951</b></td>
-<td align="right">849</td>
-<td align="right">52</td>
+<td align="right"><b>933</b></td>
+<td align="right">826</td>
+<td align="right">56</td>
 <td align="right">0</td>
 <td align="right">30</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/mkk2026"><img src="https://avatars.githubusercontent.com/u/175357468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkk2026"><b>Momodu Kamara-Kolleh</b></a><br><sub>&#64;mkk2026 · 17 followers</sub></td>
-<td align="right"><b>816</b></td>
-<td align="right">225</td>
-<td align="right">505</td>
+<td align="right"><b>822</b></td>
+<td align="right">230</td>
+<td align="right">506</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Dumbuya1475"><img src="https://avatars.githubusercontent.com/u/148585277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dumbuya1475"><b>Mohamed Super Dumbuy</b></a><br><sub>&#64;Dumbuya1475 · 17 followers</sub></td>
+<td><a href="https://github.com/Dumbuya1475"><img src="https://avatars.githubusercontent.com/u/148585277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dumbuya1475"><b>Mohamed Super Dumbuy</b></a><br><sub>&#64;Dumbuya1475 · 18 followers</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">168</td>
 <td align="right">2</td>
@@ -1257,15 +1257,15 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Momodu Kamara-Kolleh](https://github.com/mkk2026) <sub>&#64;mkk2026</sub> | **505** | #11 |
+| 🥇 | [Momodu Kamara-Kolleh](https://github.com/mkk2026) <sub>&#64;mkk2026</sub> | **506** | #11 |
 | 🥈 | [MatMove](https://github.com/matmovesl-oss) <sub>&#64;matmovesl-oss</sub> | **338** | #6 |
 | 🥉 | [Alhaji Abu Koroma](https://github.com/koromaalhajiabu) <sub>&#64;koromaalhajiabu</sub> | **314** | #1 |
-| 4 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **256** | #5 |
+| 4 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **275** | #5 |
 | 5 | [Hawa Kallon](https://github.com/HawaKallon) <sub>&#64;HawaKallon</sub> | **168** | #3 |
-| 6 | [Saidu](https://github.com/saidubundukamara) <sub>&#64;saidubundukamara</sub> | **158** | #2 |
+| 6 | [Saidu](https://github.com/saidubundukamara) <sub>&#64;saidubundukamara</sub> | **156** | #2 |
 | 7 | [Mohamed Lamin Walon Jalloh](https://github.com/walonCode) <sub>&#64;walonCode</sub> | **152** | #4 |
 | 8 | [Christiana Mabel Nyuma](https://github.com/Mabel007) <sub>&#64;Mabel007</sub> | **117** | #15 |
-| 9 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **95** | #7 |
+| 9 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **100** | #7 |
 | 10 | [UMARU SAHR BIANGO](https://github.com/SUBiango) <sub>&#64;SUBiango</sub> | **81** | #25 |
 
 </details>
@@ -1277,8 +1277,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Saidu](https://github.com/saidubundukamara) <sub>&#64;saidubundukamara</sub> | **18** | #2 |
 | 🥈 | [Ben](https://github.com/bnjox) <sub>&#64;bnjox</sub> | **11** | #9 |
-| 🥉 | [Eugene Jones](https://github.com/joneseugene) <sub>&#64;joneseugene</sub> | **8** | #27 |
-| 4 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **7** | #7 |
+| 🥉 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **8** | #7 |
+| 4 | [Eugene Jones](https://github.com/joneseugene) <sub>&#64;joneseugene</sub> | **8** | #27 |
 | 5 | [Chinedum Roland Eke](https://github.com/rolandeke) <sub>&#64;rolandeke</sub> | **3** | #124 |
 | 6 | [Amad Wurie Bah](https://github.com/awbah) <sub>&#64;awbah</sub> | **3** | #195 |
 | 7 | [Mohamed Lamin Walon Jalloh](https://github.com/walonCode) <sub>&#64;walonCode</sub> | **2** | #4 |
@@ -1300,7 +1300,7 @@
 | 5 | [Jinjon](https://github.com/adewoleeugene) <sub>&#64;adewoleeugene</sub> | **15** | #26 |
 | 6 | [Ben](https://github.com/bnjox) <sub>&#64;bnjox</sub> | **12** | #9 |
 | 7 | [Emmanuel Keifala](https://github.com/EmmanuelKeifala) <sub>&#64;EmmanuelKeifala</sub> | **12** | #20 |
-| 8 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **7** | #7 |
+| 8 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **9** | #7 |
 | 9 | [Karim Sawaneh](https://github.com/ksawaneh) <sub>&#64;ksawaneh</sub> | **7** | #111 |
 | 10 | [Ibraihim Fuhad Suma](https://github.com/Ifuhad622) <sub>&#64;Ifuhad622</sub> | **6** | #256 |
 

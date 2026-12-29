@@ -613,14 +613,14 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/accessmodifier364.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/accessmodifier364/Dumper"><b>accessmodifier364/Dumper</b></a><br><sub>Dump loaded JVM classes</sub></td>
-<td align="right"><b>56</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/EDGE-tronics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EDGE-tronics/Chess-Robot"><b>EDGE-tronics/Chess-Robot</b></a><br><sub>Chess playing robot based on LSS 4DoF Robotic Arm &amp; Raspberry Pi</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
@@ -741,7 +741,7 @@
 | JavaScript | 7 | ████ | 994 | #20 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
 | C | 5 | ██▉ | 1.5k | #6 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
 | Shell | 5 | ██▉ | 550 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
-| Java | 5 | ██▉ | 479 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
+| Java | 5 | ██▉ | 480 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
 | Vue | 4 | ██▎ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
 | CSS | 4 | ██▎ | 875 | #13 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
 | Kotlin | 2 | █▏ | 837 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |

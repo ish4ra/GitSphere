@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/foocker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foocker/AIGC"><b>foocker/AIGC</b></a><br><sub>扩散模型算法基础、训练、实验、部署、seedream5.5、seedance2.5、Qwen-image全方案梳理和宋飏扩散模型原理一书翻译。https://foocker.github.io/AIGC/</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">4</td>
 <td>TeX</td>
 </tr>
@@ -741,7 +741,7 @@
 | CSS | 6 | ██▋ | 55 | #65 <a href="https://github.com/guillainbisimwa/electron-hpnk">guillainbisimwa/electron-hpnk</a> |
 | JavaScript | 5 | ██▎ | 133 | #21 <a href="https://github.com/Y5neKO/Suo5forNodejs">Y5neKO/Suo5forNodejs</a> |
 | HTML | 5 | ██▎ | 125 | #23 <a href="https://github.com/Likeur/windows12-concept">Likeur/windows12-concept</a> |
-| TeX | 3 | █▍ | 256 | #10 <a href="https://github.com/foocker/mmdetection-code-analysis">foocker/mmdetection-code-analysis</a> |
+| TeX | 3 | █▍ | 257 | #10 <a href="https://github.com/foocker/mmdetection-code-analysis">foocker/mmdetection-code-analysis</a> |
 | Shell | 3 | █▍ | 97 | #16 <a href="https://github.com/jdodds/aif">jdodds/aif</a> |
 | Vue | 2 | ▉ | 339 | #2 <a href="https://github.com/donmbelembe/vue-dragscroll">donmbelembe/vue-dragscroll</a> |
 | Java | 2 | ▉ | 297 | #4 <a href="https://github.com/Y5neKO/ShiroEXP">Y5neKO/ShiroEXP</a> |

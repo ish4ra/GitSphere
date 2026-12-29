@@ -1291,7 +1291,7 @@
 | 641 | [Manuel Marquez](https://github.com/manuelhm98) <sub>&#64;manuelhm98</sub> | **7** | 29 | <sub>El Salvador</sub> |
 | 642 | [Alan Alvarenga](https://github.com/alan-alvarenga-telus) <sub>&#64;alan-alvarenga-telus</sub> | **7** | 28 | <sub>El Salvador</sub> |
 | 643 | [Rodolfo Casan](https://github.com/rodolfocasan) <sub>&#64;rodolfocasan</sub> | **7** | 28 | <sub>El Salvador</sub> |
-| 644 | [designsats](https://github.com/designsats) <sub>&#64;designsats</sub> | **7** | 24 | <sub>El Salvador</sub> |
+| 644 | [designsats](https://github.com/designsats) <sub>&#64;designsats</sub> | **7** | 25 | <sub>El Salvador</sub> |
 | 645 | [Eduardo Linares](https://github.com/elinares) <sub>&#64;elinares</sub> | **7** | 24 | <sub>El Salvador</sub> |
 | 646 | [Santiago Merino](https://github.com/SantiMerino) <sub>&#64;SantiMerino</sub> | **7** | 24 | <sub>El Salvador</sub> |
 | 647 | [Rene Escobar](https://github.com/eduardoguerrero) <sub>&#64;eduardoguerrero</sub> | **7** | 23 | <sub>El Salvador</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,782 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,781 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 24 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
