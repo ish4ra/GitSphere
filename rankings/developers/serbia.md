@@ -305,8 +305,8 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/luka0x12"><img src="https://avatars.githubusercontent.com/u/218414541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luka0x12"><b>Luka</b></a><br><sub>&#64;luka0x12</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">8</td>
+<td align="right"><b>296</b></td>
+<td align="right">9</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/YuriSizov"><img src="https://avatars.githubusercontent.com/u/11782833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuriSizov"><b>Yuri Sizov</b></a><br><sub>&#64;YuriSizov</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">33</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>

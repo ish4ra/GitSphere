@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/MuradIsazade777"><img src="https://avatars.githubusercontent.com/u/202436042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuradIsazade777"><b>Murad</b></a><br><sub>&#64;MuradIsazade777</sub></td>
-<td align="right"><b>526</b></td>
+<td align="right"><b>525</b></td>
 <td align="right">38</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -1459,7 +1459,7 @@
 | 801 | [Oleg Aliullov](https://github.com/rashidovich2) <sub>&#64;rashidovich2</sub> | **20** | 0 | <sub>Azerbaidzan</sub> |
 | 802 | [isihussain](https://github.com/isihussain) <sub>&#64;isihussain</sub> | **19** | 164 | <sub>Azerbaijan 🇦🇿</sub> |
 | 803 | [Azima](https://github.com/AzimaMalikzada) <sub>&#64;AzimaMalikzada</sub> | **19** | 112 | <sub>Baku</sub> |
-| 804 | [MehemmedQ2003](https://github.com/MehemmedQ2003) <sub>&#64;MehemmedQ2003</sub> | **19** | 106 | <sub>Baku, Azerbaijan</sub> |
+| 804 | [MehemmedQ2003](https://github.com/MehemmedQ2003) <sub>&#64;MehemmedQ2003</sub> | **19** | 101 | <sub>Baku, Azerbaijan</sub> |
 | 805 | [Zakir Rahimli](https://github.com/RahimliZakir) <sub>&#64;RahimliZakir</sub> | **19** | 79 | <sub>Baku, Azerbaijan</sub> |
 | 806 | [Tarlan Huseynov](https://github.com/tarlan-huseynov) <sub>&#64;tarlan-huseynov</sub> | **19** | 79 | <sub>Azerbaijan, Baku</sub> |
 | 807 | [Emil](https://github.com/EmilGuluzade) <sub>&#64;EmilGuluzade</sub> | **19** | 78 | <sub>Azerbaijan, Baku</sub> |

@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/Uanela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Uanela/arkos"><b>Uanela/arkos</b></a><br><sub>Arkos.js - The Express And Prisma RESTful Framework</sub></td>
 <td align="right"><b>91</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td>TypeScript</td>
 </tr>
 <tr>

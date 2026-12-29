@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guyana.md">👥<br><sub>Developers</sub><br><sub>🟢 281</sub></a> | <a href="./contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟢 108</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guyana.md">👥<br><sub>Developers</sub><br><sub>🟢 286</sub></a> | <a href="./contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -143,38 +143,38 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/zer0bytz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zer0bytz/Omnitrix-WearOS"><b>zer0bytz/Omnitrix-WearOS</b></a><br><sub>DNA Altering (Omnitrix) - Decompiled Source This repository contains the decompiled source code of the discontinued DNA…</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/zer0bytz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5"><b>zer0bytz/Beelink-SER5-Pro-MacOS15.5</b></a><br><sub>A complete Hackintosh guide for Beelink SER5 Pro (Ryzen 7 5850U) running macOS Sequoia 15.5. Includes EFI, Wi-Fi &amp; Blue…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/ktappdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktappdev/pi-windsurf"><b>ktappdev/pi-windsurf</b></a><br><sub>Windsurf/Cognition models in Pi — Claude, GPT, Gemini, Kimi, DeepSeek, SWE. Your Windsurf subscription.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/rob-miller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rob-miller/rFold"><b>rob-miller/rFold</b></a><br><sub>a set of classes and submodules to build, manipulate and analyse three-dimensional protein structures.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/vorsocom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vorsocom/mugen"><b>vorsocom/mugen</b></a><br><sub>Python Framework for Multi-Channel AI Assistants and Agent Applications</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/zer0bytz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zer0bytz/Omnitrix-WearOS"><b>zer0bytz/Omnitrix-WearOS</b></a><br><sub>DNA Altering (Omnitrix) - Decompiled Source This repository contains the decompiled source code of the discontinued DNA…</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -732,9 +732,9 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 16 | ████████ | 45 | #18 <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5">zer0bytz/Beelink-SER5-Pro-MacOS15.5</a> |
+| No language detected | 16 | ████████ | 46 | #18 <a href="https://github.com/zer0bytz/Omnitrix-WearOS">zer0bytz/Omnitrix-WearOS</a> |
 | JavaScript | 13 | ██████▌ | 40 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
-| Python | 11 | █████▌ | 38 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
+| Python | 11 | █████▌ | 38 | #21 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
 | Java | 10 | █████ | 235 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
 | TypeScript | 8 | ████ | 351 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
 | PHP | 5 | ██▌ | 41 | #11 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
@@ -767,7 +767,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 15 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

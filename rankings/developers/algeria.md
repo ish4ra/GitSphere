@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/neon-x-hub"><img src="https://avatars.githubusercontent.com/u/146082188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neon-x-hub"><b>Abderrahmane MEMMOU</b></a><br><sub>&#64;neon-x-hub</sub></td>
-<td align="right"><b>276</b></td>
+<td align="right"><b>277</b></td>
 <td align="right">36</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -346,16 +346,16 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/kaymen99"><img src="https://avatars.githubusercontent.com/u/83681204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaymen99"><b>Aimen Kerrour</b></a><br><sub>&#64;kaymen99</sub></td>
+<td><a href="https://github.com/aissat"><img src="https://avatars.githubusercontent.com/u/4768203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aissat"><b>Aye7</b></a><br><sub>&#64;aissat</sub></td>
 <td align="right"><b>266</b></td>
-<td align="right">38</td>
+<td align="right">173</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/aissat"><img src="https://avatars.githubusercontent.com/u/4768203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aissat"><b>Aye7</b></a><br><sub>&#64;aissat</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">173</td>
+<td><a href="https://github.com/kaymen99"><img src="https://avatars.githubusercontent.com/u/83681204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaymen99"><b>Aimen Kerrour</b></a><br><sub>&#64;kaymen99</sub></td>
+<td align="right"><b>266</b></td>
+<td align="right">38</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
@@ -821,11 +821,11 @@
 | 187 | [Mostapha](https://github.com/CRY-D) <sub>&#64;CRY-D</sub> | **91** | 718 | <sub>Algeria</sub> |
 | 188 | [ikram](https://github.com/ikramikram2020) <sub>&#64;ikramikram2020</sub> | **91** | 31 | <sub>Algeria</sub> |
 | 189 | [SILMI Hadjer](https://github.com/hadjerSilmi-0000) <sub>&#64;hadjerSilmi-0000</sub> | **91** | 26 | <sub>algeria</sub> |
-| 190 | [MAAZIZ Adel Ayoub](https://github.com/Adel-Ayoub) <sub>&#64;Adel-Ayoub</sub> | **90** | 71 | <sub>Algeria</sub> |
-| 191 | [Moumen WiFi](https://github.com/Moumene) <sub>&#64;Moumene</sub> | **90** | 43 | <sub>Algeria</sub> |
-| 192 | [Mohamed Qamar Eddine Bakhouche](https://github.com/qamro) <sub>&#64;qamro</sub> | **90** | 42 | <sub>Algiers, Algeria</sub> |
-| 193 | [rahim](https://github.com/rx7iiim) <sub>&#64;rx7iiim</sub> | **90** | 29 | <sub>Algeria Batna</sub> |
-| 194 | [Maini Lotfi](https://github.com/phantekzy) <sub>&#64;phantekzy</sub> | **89** | 121 | <sub>Algiers,Algeria</sub> |
+| 190 | [Maini Lotfi](https://github.com/phantekzy) <sub>&#64;phantekzy</sub> | **90** | 121 | <sub>Algiers,Algeria</sub> |
+| 191 | [MAAZIZ Adel Ayoub](https://github.com/Adel-Ayoub) <sub>&#64;Adel-Ayoub</sub> | **90** | 71 | <sub>Algeria</sub> |
+| 192 | [Moumen WiFi](https://github.com/Moumene) <sub>&#64;Moumene</sub> | **90** | 43 | <sub>Algeria</sub> |
+| 193 | [Mohamed Qamar Eddine Bakhouche](https://github.com/qamro) <sub>&#64;qamro</sub> | **90** | 42 | <sub>Algiers, Algeria</sub> |
+| 194 | [rahim](https://github.com/rx7iiim) <sub>&#64;rx7iiim</sub> | **90** | 29 | <sub>Algeria Batna</sub> |
 | 195 | [Abdelghafour Roumi](https://github.com/AbdouRoumi) <sub>&#64;AbdouRoumi</sub> | **89** | 36 | <sub>Khenchela , Algeria</sub> |
 | 196 | [Boussebha Wassim](https://github.com/wassim31) <sub>&#64;wassim31</sub> | **89** | 29 | <sub>Oran, Algeria</sub> |
 | 197 | [مهدي شينون (Mehdi Chinoune)](https://github.com/MehdiChinoune) <sub>&#64;MehdiChinoune</sub> | **88** | 17 | <sub>Setif, Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,436 attributed developers are tracked; the cutoff is 19 followers.
+- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 19 followers.
 - **Location discovery:** term 18 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

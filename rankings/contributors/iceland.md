@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/HaoZeke"><img src="https://avatars.githubusercontent.com/u/4336207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaoZeke"><b>Rohit Goswami</b></a><br><sub>&#64;HaoZeke · 292 followers</sub></td>
+<td><a href="https://github.com/HaoZeke"><img src="https://avatars.githubusercontent.com/u/4336207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaoZeke"><b>Rohit Goswami</b></a><br><sub>&#64;HaoZeke · 293 followers</sub></td>
 <td align="right"><b>91,954</b></td>
 <td align="right">83,892</td>
 <td align="right">7,405</td>
@@ -909,8 +909,8 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/arnlaugsson"><img src="https://avatars.githubusercontent.com/u/206842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnlaugsson"><b>Skúli Arnlaugsson</b></a><br><sub>&#64;arnlaugsson · 44 followers</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">486</td>
+<td align="right"><b>600</b></td>
+<td align="right">497</td>
 <td align="right">59</td>
 <td align="right">2</td>
 <td align="right">28</td>
@@ -954,8 +954,8 @@
 | 118 | [Muhammad Abass Mudasir](https://github.com/Moh-dakai) <sub>&#64;Moh-dakai</sub> | **503** | 349 | 77 | 3 | 10 |
 | 119 | [Benedikt D Valdez](https://github.com/benediktvaldez) <sub>&#64;benediktvaldez</sub> | **503** | 326 | 39 | 2 | 135 |
 | 120 | [Björn Þór Jónsson](https://github.com/bthj) <sub>&#64;bthj</sub> | **502** | 490 | 5 | 0 | 5 |
-| 121 | [Jorge Alejandro Brito Lorenzo](https://github.com/AleBLorenzo) <sub>&#64;AleBLorenzo</sub> | **496** | 424 | 40 | 0 | 24 |
-| 122 | [Vitalii Filiuchkov](https://github.com/philyuchkoff) <sub>&#64;philyuchkoff</sub> | **491** | 395 | 55 | 11 | 3 |
+| 121 | [Vitalii Filiuchkov](https://github.com/philyuchkoff) <sub>&#64;philyuchkoff</sub> | **500** | 406 | 53 | 11 | 3 |
+| 122 | [Jorge Alejandro Brito Lorenzo](https://github.com/AleBLorenzo) <sub>&#64;AleBLorenzo</sub> | **496** | 424 | 40 | 0 | 24 |
 | 123 | [Derek Cash-Peterson](https://github.com/dcashpeterson) <sub>&#64;dcashpeterson</sub> | **488** | 413 | 69 | 0 | 2 |
 | 124 | [Denys Kolisnychenko](https://github.com/denisolid) <sub>&#64;denisolid</sub> | **456** | 420 | 33 | 0 | 0 |
 | 125 | [Magnea Rún Vignisdóttir](https://github.com/magnearun) <sub>&#64;magnearun</sub> | **455** | 77 | 114 | 264 | 0 |
@@ -1002,11 +1002,11 @@
 | 166 | [Kat Alderman](https://github.com/katalderman) <sub>&#64;katalderman</sub> | **296** | 288 | 0 | 0 | 0 |
 | 167 | [Jón Bjarki](https://github.com/jonbjarki) <sub>&#64;jonbjarki</sub> | **296** | 267 | 24 | 0 | 1 |
 | 168 | [Sverrir Þór Sigurðarson](https://github.com/sveppalicious) <sub>&#64;sveppalicious</sub> | **294** | 274 | 0 | 0 | 14 |
-| 169 | [Bence Koczogh](https://github.com/KczBen) <sub>&#64;KczBen</sub> | **291** | 270 | 14 | 0 | 2 |
-| 170 | [Gunnlaugur Thor Briem](https://github.com/gthb) <sub>&#64;gthb</sub> | **288** | 111 | 126 | 6 | 34 |
-| 171 | [Björn Ólafur Jóhannsson](https://github.com/bjornj12) <sub>&#64;bjornj12</sub> | **287** | 194 | 61 | 30 | 0 |
-| 172 | [Inga Beck](https://github.com/ingzenegger) <sub>&#64;ingzenegger</sub> | **286** | 248 | 32 | 0 | 0 |
-| 173 | [Sigurður Guðbrandsson](https://github.com/SGudbrandsson) <sub>&#64;SGudbrandsson</sub> | **283** | 231 | 33 | 1 | 7 |
+| 169 | [Sigurður Guðbrandsson](https://github.com/SGudbrandsson) <sub>&#64;SGudbrandsson</sub> | **292** | 237 | 36 | 1 | 7 |
+| 170 | [Bence Koczogh](https://github.com/KczBen) <sub>&#64;KczBen</sub> | **291** | 270 | 14 | 0 | 2 |
+| 171 | [Gunnlaugur Thor Briem](https://github.com/gthb) <sub>&#64;gthb</sub> | **288** | 111 | 126 | 6 | 34 |
+| 172 | [Björn Ólafur Jóhannsson](https://github.com/bjornj12) <sub>&#64;bjornj12</sub> | **287** | 194 | 61 | 30 | 0 |
+| 173 | [Inga Beck](https://github.com/ingzenegger) <sub>&#64;ingzenegger</sub> | **286** | 248 | 32 | 0 | 0 |
 | 174 | [Muhammad Faheem Sajjad](https://github.com/FaheemSajjad-dev) <sub>&#64;FaheemSajjad-dev</sub> | **282** | 280 | 0 | 0 | 0 |
 | 175 | [Guðlaugur Stefán Egilsson](https://github.com/stefaneg) <sub>&#64;stefaneg</sub> | **282** | 212 | 8 | 0 | 54 |
 | 176 | [Gunnlaugur Guðmundsson](https://github.com/GunnlaugurG) <sub>&#64;GunnlaugurG</sub> | **279** | 47 | 46 | 185 | 0 |
@@ -1256,8 +1256,8 @@
 | 412 | [Ivan&#95;Thanon](https://github.com/ivanthanon) <sub>&#64;ivanthanon</sub> | **61** | 7 | 51 | 0 | 0 |
 | 413 | [Ólafur Karl Stefánsson](https://github.com/olafurkarl) <sub>&#64;olafurkarl</sub> | **59** | 59 | 0 | 0 | 0 |
 | 414 | [Anneluo](https://github.com/Funnyyanne) <sub>&#64;Funnyyanne</sub> | **59** | 46 | 9 | 0 | 0 |
-| 415 | [Mathias Bachmann](https://github.com/codebeauty) <sub>&#64;codebeauty</sub> | **57** | 54 | 0 | 0 | 1 |
-| 416 | [Sigmar Stefansson](https://github.com/sigmarkarl) <sub>&#64;sigmarkarl</sub> | **57** | 45 | 3 | 0 | 0 |
+| 415 | [Sigmar Stefansson](https://github.com/sigmarkarl) <sub>&#64;sigmarkarl</sub> | **58** | 46 | 3 | 0 | 0 |
+| 416 | [Mathias Bachmann](https://github.com/codebeauty) <sub>&#64;codebeauty</sub> | **57** | 54 | 0 | 0 | 1 |
 | 417 | [Mozeloper](https://github.com/Mozeloper) <sub>&#64;Mozeloper</sub> | **57** | 40 | 4 | 0 | 0 |
 | 418 | [Maggi Snorrason](https://github.com/maggisnorra) <sub>&#64;maggisnorra</sub> | **56** | 55 | 0 | 0 | 0 |
 | 419 | [Kristján O. Ragnarsson](https://github.com/Kristjan-O-Ragnarsson) <sub>&#64;Kristjan-O-Ragnarsson</sub> | **56** | 46 | 1 | 0 | 1 |
@@ -1353,12 +1353,12 @@
 | 501 | [SHsuperCM](https://github.com/SHsuperCM) <sub>&#64;SHsuperCM</sub> | **37** | 24 | 2 | 0 | 7 |
 | 502 | [Michal Horodyski](https://github.com/Mim-Sky) <sub>&#64;Mim-Sky</sub> | **37** | 24 | 12 | 0 | 0 |
 | 503 | [Hreiðar Ingi Hallgrímsson](https://github.com/hreidar96) <sub>&#64;hreidar96</sub> | **37** | 24 | 4 | 1 | 8 |
-| 504 | [Gunnar Þór Magnússon](https://github.com/gunnihinn) <sub>&#64;gunnihinn</sub> | **36** | 34 | 0 | 0 | 0 |
-| 505 | [Jói Sigurðsson](https://github.com/joisig) <sub>&#64;joisig</sub> | **36** | 33 | 0 | 1 | 0 |
-| 506 | [mfz](https://github.com/mfz) <sub>&#64;mfz</sub> | **36** | 32 | 0 | 1 | 0 |
-| 507 | [Viktor Sveinsson](https://github.com/ViktorSveins) <sub>&#64;ViktorSveins</sub> | **36** | 31 | 0 | 0 | 0 |
-| 508 | [Ivan Tambovtsev](https://github.com/imtambovtcev) <sub>&#64;imtambovtcev</sub> | **36** | 29 | 4 | 0 | 0 |
-| 509 | [Elvin Starry](https://github.com/ElvinStarry) <sub>&#64;ElvinStarry</sub> | **36** | 11 | 5 | 1 | 2 |
+| 504 | [Jói Sigurðsson](https://github.com/joisig) <sub>&#64;joisig</sub> | **36** | 33 | 0 | 1 | 0 |
+| 505 | [mfz](https://github.com/mfz) <sub>&#64;mfz</sub> | **36** | 32 | 0 | 1 | 0 |
+| 506 | [Viktor Sveinsson](https://github.com/ViktorSveins) <sub>&#64;ViktorSveins</sub> | **36** | 31 | 0 | 0 | 0 |
+| 507 | [Ivan Tambovtsev](https://github.com/imtambovtcev) <sub>&#64;imtambovtcev</sub> | **36** | 29 | 4 | 0 | 0 |
+| 508 | [Elvin Starry](https://github.com/ElvinStarry) <sub>&#64;ElvinStarry</sub> | **36** | 11 | 5 | 1 | 2 |
+| 509 | [Gunnar Þór Magnússon](https://github.com/gunnihinn) <sub>&#64;gunnihinn</sub> | **35** | 33 | 0 | 0 | 0 |
 | 510 | [Kalman Oddsson](https://github.com/kalmanodds) <sub>&#64;kalmanodds</sub> | **35** | 33 | 1 | 0 | 0 |
 | 511 | [Gylfi Helgason](https://github.com/gylfinn) <sub>&#64;gylfinn</sub> | **35** | 32 | 0 | 0 | 0 |
 | 512 | [Hjörtur Freyr](https://github.com/Hjortur17) <sub>&#64;Hjortur17</sub> | **35** | 32 | 1 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,300 discovered developers (1,000 awaiting measurement).
+- **Measured:** 1,300 of 2,301 discovered developers (1,001 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 59 of 107 in round 1.
+- **Location discovery:** term 62 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

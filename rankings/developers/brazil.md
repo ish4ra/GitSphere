@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gustavoguanabara"><img src="https://avatars.githubusercontent.com/u/8683378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a><br><sub>&#64;gustavoguanabara</sub></td>
-<td align="right"><b>119,252</b></td>
+<td align="right"><b>119,256</b></td>
 <td align="right">16</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickWendel"><b>Erick Wendel</b></a><br><sub>&#64;ErickWendel</sub></td>
-<td align="right"><b>11,433</b></td>
+<td align="right"><b>11,434</b></td>
 <td align="right">371</td>
 <td><sub>São Paulo - Brazil</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/danielhe4rt"><img src="https://avatars.githubusercontent.com/u/6912596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielhe4rt"><b>Daniel Reis</b></a><br><sub>&#64;danielhe4rt</sub></td>
-<td align="right"><b>4,957</b></td>
+<td align="right"><b>4,958</b></td>
 <td align="right">242</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/renatogroffe"><img src="https://avatars.githubusercontent.com/u/8309296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renatogroffe"><b>Renato Groffe</b></a><br><sub>&#64;renatogroffe</sub></td>
-<td align="right"><b>3,344</b></td>
+<td align="right"><b>3,345</b></td>
 <td align="right">1,985</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -953,7 +953,7 @@
 | 311 | [Pedro Dias](https://github.com/diaspd) <sub>&#64;diaspd</sub> | **890** | 53 | <sub>Rio Grande do Sul, Brazil</sub> |
 | 312 | [Samuel Rocha](https://github.com/SamuelRocha91) <sub>&#64;SamuelRocha91</sub> | **887** | 45 | <sub>Salvador, Bahia, Brasil</sub> |
 | 313 | [Alex Felipe](https://github.com/alexfelipe) <sub>&#64;alexfelipe</sub> | **882** | 63 | <sub>Brazil</sub> |
-| 314 | [Rafaella Ballerini](https://github.com/rafaballerini2) <sub>&#64;rafaballerini2</sub> | **882** | 3 | <sub>Santa Catarina</sub> |
+| 314 | [Rafaella Ballerini](https://github.com/rafaballerini2) <sub>&#64;rafaballerini2</sub> | **881** | 3 | <sub>Santa Catarina</sub> |
 | 315 | [Mateus Muller](https://github.com/mateusmuller) <sub>&#64;mateusmuller</sub> | **880** | 25 | <sub>Campo Bom, Brasil</sub> |
 | 316 | [ShadowMario](https://github.com/ShadowMario) <sub>&#64;ShadowMario</sub> | **880** | 20 | <sub>Brazil</sub> |
 | 317 | [Felipe Sales](https://github.com/felipecastrosales) <sub>&#64;felipecastrosales</sub> | **878** | 129 | <sub>Brazil</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 378 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 378 followers.
 - **Location discovery:** term 0 of 156 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

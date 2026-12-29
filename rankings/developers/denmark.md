@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/simonbs"><img src="https://avatars.githubusercontent.com/u/830995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbs"><b>Simon B. Støvring</b></a><br><sub>&#64;simonbs</sub></td>
-<td align="right"><b>1,481</b></td>
+<td align="right"><b>1,482</b></td>
 <td align="right">129</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -748,8 +748,8 @@
 | 114 | [Andreas Refsgaard](https://github.com/AndreasRef) <sub>&#64;AndreasRef</sub> | **308** | 45 | <sub>Copenhagen</sub> |
 | 115 | [wodx](https://github.com/wodxgod) <sub>&#64;wodxgod</sub> | **305** | 10 | <sub>Denmark</sub> |
 | 116 | [Mads Møller Schrøder](https://github.com/viezel) <sub>&#64;viezel</sub> | **302** | 102 | <sub>Copenhagen, Denmark</sub> |
-| 117 | [Ilya Kashnitsky](https://github.com/ikashnitsky) <sub>&#64;ikashnitsky</sub> | **298** | 79 | <sub>Copenhagen</sub> |
-| 118 | [Christian Winther](https://github.com/jippi) <sub>&#64;jippi</sub> | **297** | 103 | <sub>Copenhagen, Denmark</sub> |
+| 117 | [Christian Winther](https://github.com/jippi) <sub>&#64;jippi</sub> | **298** | 103 | <sub>Copenhagen, Denmark</sub> |
+| 118 | [Ilya Kashnitsky](https://github.com/ikashnitsky) <sub>&#64;ikashnitsky</sub> | **298** | 79 | <sub>Copenhagen</sub> |
 | 119 | [Nikita](https://github.com/nikitapryymak) <sub>&#64;nikitapryymak</sub> | **294** | 27 | <sub>Copenhagen 🇩🇰</sub> |
 | 120 | [Linda Lawton](https://github.com/LindaLawton) <sub>&#64;LindaLawton</sub> | **288** | 62 | <sub>Denmark, Aalborg</sub> |
 | 121 | [Rob Cupisz](https://github.com/robcupisz) <sub>&#64;robcupisz</sub> | **285** | 4 | <sub>Copenhagen</sub> |
@@ -763,7 +763,7 @@
 | 129 | [Antoine Savine](https://github.com/asavine) <sub>&#64;asavine</sub> | **274** | 9 | <sub>Copenhagen, Denmark</sub> |
 | 130 | [Rokas Rudzianskas](https://github.com/rookasrudzianskas) <sub>&#64;rookasrudzianskas</sub> | **273** | 616 | <sub>Copenhagen, Denmark</sub> |
 | 131 | [Edoardo](https://github.com/n3d1117) <sub>&#64;n3d1117</sub> | **273** | 52 | <sub>Copenhagen, Denmark</sub> |
-| 132 | [Jens Hilligsøe](https://github.com/hilli) <sub>&#64;hilli</sub> | **269** | 109 | <sub>Aarhus, Denmark</sub> |
+| 132 | [Jens Hilligsøe](https://github.com/hilli) <sub>&#64;hilli</sub> | **270** | 109 | <sub>Aarhus, Denmark</sub> |
 | 133 | [Sarah Masud](https://github.com/sara-02) <sub>&#64;sara-02</sub> | **267** | 151 | <sub>Copenhagen</sub> |
 | 134 | [Nate Gentile](https://github.com/nachogentile) <sub>&#64;nachogentile</sub> | **267** | 7 | <sub>Kolding, Denmark</sub> |
 | 135 | [Luke Page](https://github.com/lukeapage) <sub>&#64;lukeapage</sub> | **264** | 129 | <sub>Copenhagen, Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,440 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,450 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

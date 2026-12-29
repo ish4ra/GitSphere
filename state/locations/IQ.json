@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T18:18:44.445Z",
 "terms": {"count":149,"fingerprint":"149:ce77d8c1"},
-"termIndex": 29,
+"termIndex": 31,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Najaf","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-29T19:00:54.246Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":426,"pages":344,"accounts":11391},
-"updatedAt": "2026-12-29T13:08:36.936Z"
+"stats": {"requests":432,"pages":350,"accounts":11508},
+"updatedAt": "2026-12-29T19:00:54.246Z"
 }

@@ -761,20 +761,20 @@
 | 127 | [Sara El-Metwally](https://github.com/SaraEl-Metwally) <sub>&#64;SaraEl-Metwally</sub> | **314** | 27 | <sub>Egypt</sub> |
 | 128 | [Mohammed Hammad](https://github.com/hammad36) <sub>&#64;hammad36</sub> | **310** | 9 | <sub>Cairo , Egypt</sub> |
 | 129 | [Mo&#39;men Sherif](https://github.com/MomenSherif) <sub>&#64;MomenSherif</sub> | **306** | 76 | <sub>Cairo</sub> |
-| 130 | [Omar Assem](https://github.com/oassem) <sub>&#64;oassem</sub> | **304** | 18 | <sub>Alexandria, Egypt</sub> |
-| 131 | [Himasaif](https://github.com/himasaif) <sub>&#64;himasaif</sub> | **302** | 17 | <sub>Cairo, Egypt</sub> |
-| 132 | [Abdelaziz Soliman](https://github.com/AbdelazizSoliman) <sub>&#64;AbdelazizSoliman</sub> | **300** | 106 | <sub>Egypt, Assuit</sub> |
-| 133 | [Ali Alaa](https://github.com/alialaa) <sub>&#64;alialaa</sub> | **299** | 67 | <sub>Giza, Egypt</sub> |
-| 134 | [Reda Salem](https://github.com/redasalem) <sub>&#64;redasalem</sub> | **298** | 87 | <sub>Egypt</sub> |
-| 135 | [Abdulrahman Masoud](https://github.com/AbdulrahmanMasoud) <sub>&#64;AbdulrahmanMasoud</sub> | **298** | 69 | <sub>Egypt</sub> |
-| 136 | [Samy Shaawat](https://github.com/SamyShaawat) <sub>&#64;SamyShaawat</sub> | **298** | 44 | <sub>Alexandria, Egypt</sub> |
-| 137 | [Osama Soliman](https://github.com/solimanware) <sub>&#64;solimanware</sub> | **295** | 108 | <sub>Egypt</sub> |
-| 138 | [SAMA](https://github.com/Sam-Gyu) <sub>&#64;Sam-Gyu</sub> | **292** | 35 | <sub>Egypt</sub> |
-| 139 | [Mohsen Ibrhaim](https://github.com/0xM0HS3N) <sub>&#64;0xM0HS3N</sub> | **292** | 16 | <sub>Cairo</sub> |
-| 140 | [Ahmed Abu Qahf](https://github.com/ahmedsomaa) <sub>&#64;ahmedsomaa</sub> | **288** | 48 | <sub>Tanta, GH, Egypt</sub> |
-| 141 | [Ammar Abdalkber AbdelQader](https://github.com/3mmar3bdalkber) <sub>&#64;3mmar3bdalkber</sub> | **288** | 13 | <sub>Cairo</sub> |
-| 142 | [Mohamed Elkashef](https://github.com/mohamedelkashef15) <sub>&#64;mohamedelkashef15</sub> | **287** | 72 | <sub>Egypt</sub> |
-| 143 | [Ossama Hashim](https://github.com/SamoTech) <sub>&#64;SamoTech</sub> | **284** | 49 | <sub>Cairo</sub> |
+| 130 | [Himasaif](https://github.com/himasaif) <sub>&#64;himasaif</sub> | **303** | 17 | <sub>Cairo, Egypt</sub> |
+| 131 | [Abdelaziz Soliman](https://github.com/AbdelazizSoliman) <sub>&#64;AbdelazizSoliman</sub> | **300** | 106 | <sub>Egypt, Assuit</sub> |
+| 132 | [Ali Alaa](https://github.com/alialaa) <sub>&#64;alialaa</sub> | **299** | 67 | <sub>Giza, Egypt</sub> |
+| 133 | [Abdulrahman Masoud](https://github.com/AbdulrahmanMasoud) <sub>&#64;AbdulrahmanMasoud</sub> | **298** | 69 | <sub>Egypt</sub> |
+| 134 | [Omar Assem](https://github.com/oassem) <sub>&#64;oassem</sub> | **296** | 18 | <sub>Alexandria, Egypt</sub> |
+| 135 | [Osama Soliman](https://github.com/solimanware) <sub>&#64;solimanware</sub> | **295** | 108 | <sub>Egypt</sub> |
+| 136 | [Reda Salem](https://github.com/redasalem) <sub>&#64;redasalem</sub> | **293** | 87 | <sub>Egypt</sub> |
+| 137 | [Mohsen Ibrhaim](https://github.com/0xM0HS3N) <sub>&#64;0xM0HS3N</sub> | **293** | 16 | <sub>Cairo</sub> |
+| 138 | [Samy Shaawat](https://github.com/SamyShaawat) <sub>&#64;SamyShaawat</sub> | **291** | 44 | <sub>Alexandria, Egypt</sub> |
+| 139 | [Ammar Abdalkber AbdelQader](https://github.com/3mmar3bdalkber) <sub>&#64;3mmar3bdalkber</sub> | **290** | 13 | <sub>Cairo</sub> |
+| 140 | [Ahmed Abu Qahf](https://github.com/ahmedsomaa) <sub>&#64;ahmedsomaa</sub> | **289** | 48 | <sub>Tanta, GH, Egypt</sub> |
+| 141 | [Mohamed Elkashef](https://github.com/mohamedelkashef15) <sub>&#64;mohamedelkashef15</sub> | **287** | 72 | <sub>Egypt</sub> |
+| 142 | [Ossama Hashim](https://github.com/SamoTech) <sub>&#64;SamoTech</sub> | **284** | 50 | <sub>Cairo</sub> |
+| 143 | [SAMA](https://github.com/Sam-Gyu) <sub>&#64;Sam-Gyu</sub> | **284** | 35 | <sub>Egypt</sub> |
 | 144 | [xmonader](https://github.com/xmonader) <sub>&#64;xmonader</sub> | **283** | 805 | <sub>Egypt</sub> |
 | 145 | [Mahmood Salah Elbadri](https://github.com/MahmoodElbadri) <sub>&#64;MahmoodElbadri</sub> | **283** | 85 | <sub>Cairo, Egypt</sub> |
 | 146 | [أمين علي إبراهيم أمين](https://github.com/salem2400) <sub>&#64;salem2400</sub> | **283** | 26 | <sub>Cairo</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

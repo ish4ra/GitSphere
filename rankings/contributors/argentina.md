@@ -1546,15 +1546,15 @@
 | 694 | [Juan Ignacio Tejada](https://github.com/Itsjuanit) <sub>&#64;Itsjuanit</sub> | **112** | 105 | 0 | 0 | 0 |
 | 695 | [Axel Daniel](https://github.com/AxelOP96) <sub>&#64;AxelOP96</sub> | **112** | 99 | 0 | 0 | 0 |
 | 696 | [Sergio Antozzi](https://github.com/santozzi) <sub>&#64;santozzi</sub> | **112** | 94 | 0 | 0 | 0 |
-| 697 | [waltermolina](https://github.com/waltermolina) <sub>&#64;waltermolina</sub> | **112** | 88 | 3 | 5 | 0 |
-| 698 | [Santiago Beroch](https://github.com/sberoch) <sub>&#64;sberoch</sub> | **112** | 77 | 0 | 0 | 0 |
-| 699 | [Jaime](https://github.com/tachi123) <sub>&#64;tachi123</sub> | **111** | 107 | 0 | 0 | 0 |
-| 700 | [Guille Paz](https://github.com/pazguille) <sub>&#64;pazguille</sub> | **111** | 103 | 7 | 0 | 0 |
-| 701 | [Eber Coronel](https://github.com/eber-cba) <sub>&#64;eber-cba</sub> | **111** | 103 | 0 | 0 | 0 |
-| 702 | [Florencia Luz Duarte](https://github.com/florluzduarte) <sub>&#64;florluzduarte</sub> | **111** | 101 | 5 | 0 | 0 |
-| 703 | [Lucas M. Ríos](https://github.com/xlmriosx) <sub>&#64;xlmriosx</sub> | **111** | 78 | 21 | 0 | 0 |
-| 704 | [Francisco](https://github.com/franciscoG98) <sub>&#64;franciscoG98</sub> | **111** | 63 | 14 | 2 | 26 |
-| 705 | [Nicolas Danelon](https://github.com/nicolasdanelon) <sub>&#64;nicolasdanelon</sub> | **110** | 90 | 4 | 0 | 2 |
+| 697 | [Nicolas Danelon](https://github.com/nicolasdanelon) <sub>&#64;nicolasdanelon</sub> | **112** | 90 | 4 | 0 | 3 |
+| 698 | [waltermolina](https://github.com/waltermolina) <sub>&#64;waltermolina</sub> | **112** | 88 | 3 | 5 | 0 |
+| 699 | [Santiago Beroch](https://github.com/sberoch) <sub>&#64;sberoch</sub> | **112** | 77 | 0 | 0 | 0 |
+| 700 | [Jaime](https://github.com/tachi123) <sub>&#64;tachi123</sub> | **111** | 107 | 0 | 0 | 0 |
+| 701 | [Guille Paz](https://github.com/pazguille) <sub>&#64;pazguille</sub> | **111** | 103 | 7 | 0 | 0 |
+| 702 | [Eber Coronel](https://github.com/eber-cba) <sub>&#64;eber-cba</sub> | **111** | 103 | 0 | 0 | 0 |
+| 703 | [Florencia Luz Duarte](https://github.com/florluzduarte) <sub>&#64;florluzduarte</sub> | **111** | 101 | 5 | 0 | 0 |
+| 704 | [Lucas M. Ríos](https://github.com/xlmriosx) <sub>&#64;xlmriosx</sub> | **111** | 78 | 21 | 0 | 0 |
+| 705 | [Francisco](https://github.com/franciscoG98) <sub>&#64;franciscoG98</sub> | **111** | 63 | 14 | 2 | 26 |
 | 706 | [Rodrigo López Guerra](https://github.com/rodrigolopezguerra) <sub>&#64;rodrigolopezguerra</sub> | **110** | 72 | 15 | 0 | 5 |
 | 707 | [Joel Alejandro Villarreal Bertoldi](https://github.com/joelalejandro) <sub>&#64;joelalejandro</sub> | **110** | 18 | 8 | 21 | 59 |
 | 708 | [Marcelo](https://github.com/MLMarce) <sub>&#64;MLMarce</sub> | **109** | 101 | 0 | 0 | 0 |

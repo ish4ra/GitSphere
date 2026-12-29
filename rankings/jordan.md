@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/qusaismael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qusaismael/localllm"><b>qusaismael/localllm</b></a><br><sub>Your LLM, Your Data , Your GUI.</sub></td>
-<td align="right"><b>92</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>

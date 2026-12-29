@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;814k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;815k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IE.json">JSON</a>
 
 </div>
 
@@ -53,10 +53,10 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/dmzoneill"><img src="https://avatars.githubusercontent.com/u/15192260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmzoneill"><b>Dave</b></a><br><sub>&#64;dmzoneill · 54 followers</sub></td>
-<td align="right"><b>21,514</b></td>
-<td align="right">15,272</td>
-<td align="right">1,218</td>
+<td><a href="https://github.com/dmzoneill"><img src="https://avatars.githubusercontent.com/u/15192260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmzoneill"><b>Dave</b></a><br><sub>&#64;dmzoneill · 53 followers</sub></td>
+<td align="right"><b>21,769</b></td>
+<td align="right">15,245</td>
+<td align="right">1,501</td>
 <td align="right">14</td>
 <td align="right">4,992</td>
 </tr>
@@ -80,10 +80,10 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Borealiscodes"><img src="https://avatars.githubusercontent.com/u/295925312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Borealiscodes"><b>Borealis S Hedling</b></a><br><sub>&#64;Borealiscodes · 30 followers</sub></td>
-<td align="right"><b>18,474</b></td>
-<td align="right">16,638</td>
-<td align="right">1,731</td>
+<td><a href="https://github.com/Borealiscodes"><img src="https://avatars.githubusercontent.com/u/295925312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Borealiscodes"><b>Borealis S Hedling</b></a><br><sub>&#64;Borealiscodes · 32 followers</sub></td>
+<td align="right"><b>19,212</b></td>
+<td align="right">17,375</td>
+<td align="right">1,732</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/Manoj7ar"><img src="https://avatars.githubusercontent.com/u/86283161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manoj7ar"><b>Manoj Kumar</b></a><br><sub>&#64;Manoj7ar · 17 followers</sub></td>
+<td><a href="https://github.com/Manoj7ar"><img src="https://avatars.githubusercontent.com/u/86283161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manoj7ar"><b>Manoj Kumar</b></a><br><sub>&#64;Manoj7ar · 18 followers</sub></td>
 <td align="right"><b>2,418</b></td>
 <td align="right">840</td>
 <td align="right">1,392</td>
@@ -975,8 +975,8 @@
 | 139 | [Barry Pollard](https://github.com/tunetheweb) <sub>&#64;tunetheweb</sub> | **1,176** | 499 | 261 | 355 | 46 |
 | 140 | [Shane McGovern](https://github.com/Nexhas28) <sub>&#64;Nexhas28</sub> | **1,160** | 742 | 288 | 0 | 84 |
 | 141 | [Alex González Romero](https://github.com/algorodev) <sub>&#64;algorodev</sub> | **1,138** | 1,111 | 13 | 1 | 0 |
-| 142 | [sanjeev Halyal](https://github.com/sanjeevhalyal) <sub>&#64;sanjeevhalyal</sub> | **1,116** | 1,100 | 11 | 2 | 0 |
-| 143 | [Craig Brookes](https://github.com/maleck13) <sub>&#64;maleck13</sub> | **1,105** | 578 | 132 | 224 | 162 |
+| 142 | [Craig Brookes](https://github.com/maleck13) <sub>&#64;maleck13</sub> | **1,121** | 581 | 136 | 229 | 166 |
+| 143 | [sanjeev Halyal](https://github.com/sanjeevhalyal) <sub>&#64;sanjeevhalyal</sub> | **1,116** | 1,100 | 11 | 2 | 0 |
 | 144 | [Giacomo Bagnoli](https://github.com/gbagnoli) <sub>&#64;gbagnoli</sub> | **1,096** | 1,060 | 32 | 0 | 0 |
 | 145 | [Nikolas De Giorgis](https://github.com/bznein) <sub>&#64;bznein</sub> | **1,096** | 447 | 175 | 349 | 124 |
 | 146 | [Jaro](https://github.com/yarenty) <sub>&#64;yarenty</sub> | **1,084** | 887 | 143 | 0 | 37 |
@@ -1034,12 +1034,12 @@
 | 198 | [Derek Higgins](https://github.com/derekhiggins) <sub>&#64;derekhiggins</sub> | **742** | 227 | 253 | 216 | 27 |
 | 199 | [Cormac Cannon](https://github.com/cormacc) <sub>&#64;cormacc</sub> | **736** | 704 | 12 | 3 | 3 |
 | 200 | [Eoin Jordan](https://github.com/eoinjordan) <sub>&#64;eoinjordan</sub> | **735** | 605 | 78 | 1 | 3 |
-| 201 | [Matt](https://github.com/psykzz) <sub>&#64;psykzz</sub> | **728** | 509 | 72 | 35 | 83 |
-| 202 | [Daniel Welch](https://github.com/TheMrIron2) <sub>&#64;TheMrIron2</sub> | **727** | 653 | 42 | 13 | 1 |
-| 203 | [Alexey Sokolov](https://github.com/DarthGandalf) <sub>&#64;DarthGandalf</sub> | **727** | 417 | 93 | 183 | 25 |
-| 204 | [Filipe Constantinov Menezes](https://github.com/fmenezes) <sub>&#64;fmenezes</sub> | **727** | 292 | 148 | 263 | 17 |
-| 205 | [Keith Gaughan](https://github.com/kgaughan) <sub>&#64;kgaughan</sub> | **722** | 399 | 187 | 129 | 5 |
-| 206 | [­Sollace](https://github.com/Sollace) <sub>&#64;Sollace</sub> | **720** | 634 | 44 | 16 | 21 |
+| 201 | [Daniel Welch](https://github.com/TheMrIron2) <sub>&#64;TheMrIron2</sub> | **727** | 653 | 42 | 13 | 1 |
+| 202 | [Alexey Sokolov](https://github.com/DarthGandalf) <sub>&#64;DarthGandalf</sub> | **727** | 417 | 93 | 183 | 25 |
+| 203 | [Filipe Constantinov Menezes](https://github.com/fmenezes) <sub>&#64;fmenezes</sub> | **727** | 292 | 148 | 263 | 17 |
+| 204 | [Keith Gaughan](https://github.com/kgaughan) <sub>&#64;kgaughan</sub> | **722** | 399 | 187 | 129 | 5 |
+| 205 | [­Sollace](https://github.com/Sollace) <sub>&#64;Sollace</sub> | **720** | 634 | 44 | 16 | 21 |
+| 206 | [Matt](https://github.com/psykzz) <sub>&#64;psykzz</sub> | **708** | 482 | 81 | 32 | 85 |
 | 207 | [Brian Keating](https://github.com/brianbruff) <sub>&#64;brianbruff</sub> | **707** | 521 | 62 | 12 | 72 |
 | 208 | [Fintan Halpenny](https://github.com/FintanH) <sub>&#64;FintanH</sub> | **703** | 593 | 60 | 31 | 12 |
 | 209 | [Brian Di Palma](https://github.com/briandipalma) <sub>&#64;briandipalma</sub> | **702** | 649 | 18 | 1 | 19 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,364 of 2,454 discovered developers (1,090 awaiting measurement).
+- **Measured:** 1,364 of 2,459 discovered developers (1,095 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 135 in round 1.

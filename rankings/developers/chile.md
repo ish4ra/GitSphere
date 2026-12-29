@@ -249,30 +249,30 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/CamilaJaviera91"><img src="https://avatars.githubusercontent.com/u/184698841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CamilaJaviera91"><b>Camila Javiera Muñoz Navarro</b></a><br><sub>&#64;CamilaJaviera91</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">26</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/hectrhcc"><img src="https://avatars.githubusercontent.com/u/95552068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hectrhcc"><b>Hector</b></a><br><sub>&#64;hectrhcc</sub></td>
-<td align="right"><b>292</b></td>
-<td align="right">52</td>
-<td><sub>Chile</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/waldohidalgo"><img src="https://avatars.githubusercontent.com/u/114253167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waldohidalgo"><b>Waldo Hidalgo</b></a><br><sub>&#64;waldohidalgo</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">187</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/nicolaslopezj"><img src="https://avatars.githubusercontent.com/u/2042567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicolaslopezj"><b>Nicolás López Jullian</b></a><br><sub>&#64;nicolaslopezj</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">106</td>
 <td><sub>Santiago, Chile</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/hectrhcc"><img src="https://avatars.githubusercontent.com/u/95552068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hectrhcc"><b>Hector</b></a><br><sub>&#64;hectrhcc</sub></td>
+<td align="right"><b>285</b></td>
+<td align="right">52</td>
+<td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>

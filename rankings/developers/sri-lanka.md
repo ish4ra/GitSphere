@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><a href="https://github.com/kdjayakody"><img src="https://avatars.githubusercontent.com/u/39383855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdjayakody"><b>KD Jayakody</b></a><br><sub>&#64;kdjayakody</sub></td>
 <td align="right"><b>265</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>

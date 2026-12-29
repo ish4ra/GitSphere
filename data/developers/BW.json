@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1344,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":118,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjYxMDE4OTM=","login":"Fuzzworth","name":"Nyangasi Mhozya","url":"https://github.com/Fuzzworth","avatarUrl":"https://avatars.githubusercontent.com/u/6101893?s=80&v=4","followers":242,"publicRepos":47,"location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":1,"id":"MDQ6VXNlcjYxMDE4OTM=","login":"Fuzzworth","name":"Nyangasi Mhozya","url":"https://github.com/Fuzzworth","avatarUrl":"https://avatars.githubusercontent.com/u/6101893?s=80&v=4","followers":242,"publicRepos":47,"location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"U_kgDOCsy-Wg","login":"ramokhua","name":"Boitsholo Ramokhua","url":"https://github.com/ramokhua","avatarUrl":"https://avatars.githubusercontent.com/u/181190234?s=80&v=4","followers":143,"publicRepos":15,"location":"Gaborone, Botswana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":3,"id":"MDQ6VXNlcjg4OTQ4Nzg5","login":"PrimordialOrigin","name":"Primordial","url":"https://github.com/PrimordialOrigin","avatarUrl":"https://avatars.githubusercontent.com/u/88948789?s=80&v=4","followers":119,"publicRepos":16,"location":"Gaborone, Botswana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":4,"id":"U_kgDOBdUwkg","login":"Goitseone-Themba","name":"ISOTOPE | THEMBA","url":"https://github.com/Goitseone-Themba","avatarUrl":"https://avatars.githubusercontent.com/u/97857682?s=80&v=4","followers":98,"publicRepos":73,"location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCoQ0qg","login":"Kamogelo2000","name":"KAMOGELO NGONI","url":"https://github.com/Kamogelo2000","avatarUrl":"https://avatars.githubusercontent.com/u/176436394?s=80&v=4","followers":0,"publicRepos":1,"location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":1000,"id":"U_kgDOCMyXlw","login":"KaraboMHT","name":"Karabo Mandipa Thapelo","url":"https://github.com/KaraboMHT","avatarUrl":"https://avatars.githubusercontent.com/u/147625879?s=80&v=4","followers":0,"publicRepos":1,"location":"Gaborone, Botswana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "dcd6d00aa4cee851",
-"updatedAt": "2026-12-29T18:39:14.964Z",
+"contentHash": "2d3d06e309e62569",
+"updatedAt": "2026-12-29T19:22:57.222Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T18:39:14.964Z"
+"generatedAt": "2026-12-29T19:22:57.222Z"
 }

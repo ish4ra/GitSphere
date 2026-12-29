@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/bizocci"><img src="https://avatars.githubusercontent.com/u/87542210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bizocci"><b>Batzorig Tselger</b></a><br><sub>&#64;bizocci</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>

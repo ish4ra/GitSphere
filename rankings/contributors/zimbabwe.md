@@ -791,6 +791,15 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/Anesu1"><img src="https://avatars.githubusercontent.com/u/71736441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anesu1"><b>Anesu Kenneth Ndoro</b></a><br><sub>&#64;Anesu1 · 16 followers</sub></td>
+<td align="right"><b>393</b></td>
+<td align="right">362</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/renegadec"><img src="https://avatars.githubusercontent.com/u/29815601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renegadec"><b>Confidence Nyirenda</b></a><br><sub>&#64;renegadec · 18 followers</sub></td>
 <td align="right"><b>391</b></td>
 <td align="right">344</td>
@@ -799,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/baobabstack-code"><img src="https://avatars.githubusercontent.com/u/233315448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baobabstack-code"><b>Nyasha Shepard Ushewokunze</b></a><br><sub>&#64;baobabstack-code · 2 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">327</td>
@@ -808,7 +817,7 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/SirHenry978"><img src="https://avatars.githubusercontent.com/u/148872382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SirHenry978"><b>Henry Murinda</b></a><br><sub>&#64;SirHenry978 · 1 followers</sub></td>
 <td align="right"><b>382</b></td>
 <td align="right">379</td>
@@ -817,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/kmagwenzi"><img src="https://avatars.githubusercontent.com/u/47551262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmagwenzi"><b>Kudakwashe Magwenzi</b></a><br><sub>&#64;kmagwenzi · 1 followers</sub></td>
 <td align="right"><b>380</b></td>
 <td align="right">360</td>
@@ -826,7 +835,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/tmunongo"><img src="https://avatars.githubusercontent.com/u/17217574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmunongo"><b>Tawanda Munongo</b></a><br><sub>&#64;tmunongo · 31 followers</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">371</td>
@@ -835,20 +844,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/prodev-ofc"><img src="https://avatars.githubusercontent.com/u/216081361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prodev-ofc"><b>THEON ALEX</b></a><br><sub>&#64;prodev-ofc · 7 followers</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">359</td>
 <td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/Anesu1"><img src="https://avatars.githubusercontent.com/u/71736441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anesu1"><b>Anesu Kenneth Ndoro</b></a><br><sub>&#64;Anesu1 · 16 followers</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">344</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

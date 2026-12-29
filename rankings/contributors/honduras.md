@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>932</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;121k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>932</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;122k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HN.json">JSON</a>
 
 </div>
 
@@ -89,6 +89,15 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/luiscf1226"><img src="https://avatars.githubusercontent.com/u/73321211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luiscf1226"><b>Luis Flores</b></a><br><sub>&#64;luiscf1226 · 11 followers</sub></td>
+<td align="right"><b>1,786</b></td>
+<td align="right">963</td>
+<td align="right">426</td>
+<td align="right">0</td>
+<td align="right">375</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/crafael23"><img src="https://avatars.githubusercontent.com/u/105945231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crafael23"><b>Claudio Vasquez</b></a><br><sub>&#64;crafael23 · 9 followers</sub></td>
 <td align="right"><b>1,778</b></td>
 <td align="right">1,462</td>
@@ -97,7 +106,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/hnkatze"><img src="https://avatars.githubusercontent.com/u/130488549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hnkatze"><b>Camilo Henriquez</b></a><br><sub>&#64;hnkatze · 2 followers</sub></td>
 <td align="right"><b>1,556</b></td>
 <td align="right">1,432</td>
@@ -106,22 +115,13 @@
 <td align="right">56</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/salp2403"><img src="https://avatars.githubusercontent.com/u/704186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salp2403"><b>Said Arturo Lopez</b></a><br><sub>&#64;salp2403 · 3 followers</sub></td>
 <td align="right"><b>1,474</b></td>
 <td align="right">1,455</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/luiscf1226"><img src="https://avatars.githubusercontent.com/u/73321211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luiscf1226"><b>Luis Flores</b></a><br><sub>&#64;luiscf1226 · 11 followers</sub></td>
-<td align="right"><b>1,412</b></td>
-<td align="right">774</td>
-<td align="right">315</td>
-<td align="right">0</td>
-<td align="right">304</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -180,9 +180,9 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Jesus180Reyes"><img src="https://avatars.githubusercontent.com/u/79230943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jesus180Reyes"><b>Jesus Reyes - JArts</b></a><br><sub>&#64;Jesus180Reyes · 6 followers</sub></td>
-<td align="right"><b>1,152</b></td>
+<td align="right"><b>1,153</b></td>
 <td align="right">1,065</td>
-<td align="right">85</td>
+<td align="right">86</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1803,10 +1803,10 @@
 | 🥇 | [Enrique Madrid](https://github.com/nervesscat) <sub>&#64;nervesscat</sub> | **1,635** | #3 |
 | 🥈 | [Mauricio Siu](https://github.com/Siumauricio) <sub>&#64;Siumauricio</sub> | **611** | #2 |
 | 🥉 | [MARVIN RICARDO TORO CRUZ](https://github.com/ingricardotoro) <sub>&#64;ingricardotoro</sub> | **452** | #5 |
-| 4 | [Sergio J. Peralta](https://github.com/sjperalta) <sub>&#64;sjperalta</sub> | **319** | #14 |
-| 5 | [Luis Flores](https://github.com/luiscf1226) <sub>&#64;luiscf1226</sub> | **315** | #11 |
+| 4 | [Luis Flores](https://github.com/luiscf1226) <sub>&#64;luiscf1226</sub> | **426** | #8 |
+| 5 | [Sergio J. Peralta](https://github.com/sjperalta) <sub>&#64;sjperalta</sub> | **319** | #14 |
 | 6 | [Gian Carlo Holmes Ortez](https://github.com/M3rsy) <sub>&#64;M3rsy</sub> | **307** | #15 |
-| 7 | [Claudio Vasquez](https://github.com/crafael23) <sub>&#64;crafael23</sub> | **305** | #8 |
+| 7 | [Claudio Vasquez](https://github.com/crafael23) <sub>&#64;crafael23</sub> | **305** | #9 |
 | 8 | [Isaac Aguilar](https://github.com/ifaguilar) <sub>&#64;ifaguilar</sub> | **274** | #22 |
 | 9 | [Ivan de Jesus Deras](https://github.com/ideras) <sub>&#64;ideras</sub> | **219** | #30 |
 | 10 | [Daniel David](https://github.com/DanDavD) <sub>&#64;DanDavD</sub> | **210** | #41 |
@@ -1836,7 +1836,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Luis Flores](https://github.com/luiscf1226) <sub>&#64;luiscf1226</sub> | **304** | #11 |
+| 🥇 | [Luis Flores](https://github.com/luiscf1226) <sub>&#64;luiscf1226</sub> | **375** | #8 |
 | 🥈 | [Antonio Locandro](https://github.com/antoniolocandro) <sub>&#64;antoniolocandro</sub> | **297** | #29 |
 | 🥉 | [Gian Carlo Holmes Ortez](https://github.com/M3rsy) <sub>&#64;M3rsy</sub> | **192** | #15 |
 | 4 | [Jonathan Manning](https://github.com/JonDManningDev) <sub>&#64;JonDManningDev</sub> | **167** | #43 |

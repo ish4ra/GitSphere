@@ -215,19 +215,19 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/mohammadmohammadi785-crypto"><img src="https://avatars.githubusercontent.com/u/239816178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammadmohammadi785-crypto"><b>Mohammad</b></a><br><sub>&#64;mohammadmohammadi785-crypto · 28 followers</sub></td>
-<td align="right"><b>1,272</b></td>
-<td align="right">1,216</td>
-<td align="right">3</td>
+<td><a href="https://github.com/nazisharifi2025"><img src="https://avatars.githubusercontent.com/u/197357604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazisharifi2025"><b>Nazi Sharifi</b></a><br><sub>&#64;nazisharifi2025 · 33 followers</sub></td>
+<td align="right"><b>1,258</b></td>
+<td align="right">1,229</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/nazisharifi2025"><img src="https://avatars.githubusercontent.com/u/197357604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazisharifi2025"><b>Nazi Sharifi</b></a><br><sub>&#64;nazisharifi2025 · 33 followers</sub></td>
-<td align="right"><b>1,258</b></td>
-<td align="right">1,229</td>
-<td align="right">5</td>
+<td><a href="https://github.com/mohammadmohammadi785-crypto"><img src="https://avatars.githubusercontent.com/u/239816178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammadmohammadi785-crypto"><b>Mohammad</b></a><br><sub>&#64;mohammadmohammadi785-crypto · 28 followers</sub></td>
+<td align="right"><b>1,240</b></td>
+<td align="right">1,185</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -260,21 +260,21 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/alinexon"><img src="https://avatars.githubusercontent.com/u/125533517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alinexon"><b>Ali Nexon</b></a><br><sub>&#64;alinexon · 8 followers</sub></td>
+<td align="right"><b>1,126</b></td>
+<td align="right">1,125</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/Mahdi-Hasanzadeh"><img src="https://avatars.githubusercontent.com/u/110453105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahdi-Hasanzadeh"><b>Mahdi Hasanzadeh</b></a><br><sub>&#64;Mahdi-Hasanzadeh · 11 followers</sub></td>
 <td align="right"><b>1,070</b></td>
 <td align="right">876</td>
 <td align="right">34</td>
 <td align="right">85</td>
 <td align="right">71</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/alinexon"><img src="https://avatars.githubusercontent.com/u/125533517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alinexon"><b>Ali Nexon</b></a><br><sub>&#64;alinexon · 8 followers</sub></td>
-<td align="right"><b>1,049</b></td>
-<td align="right">1,048</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mohammad Ehsan Ehrari](https://github.com/EhsanEhrari) <sub>&#64;EhsanEhrari</sub> | **189** | #21 |
-| 🥈 | [Mahdi Hasanzadeh](https://github.com/Mahdi-Hasanzadeh) <sub>&#64;Mahdi-Hasanzadeh</sub> | **85** | #27 |
+| 🥈 | [Mahdi Hasanzadeh](https://github.com/Mahdi-Hasanzadeh) <sub>&#64;Mahdi-Hasanzadeh</sub> | **85** | #28 |
 | 🥉 | [AbdulQaharRahmani](https://github.com/AbdulQaharRahmani) <sub>&#64;AbdulQaharRahmani</sub> | **83** | #99 |
 | 4 | [Jamalludeen Karimi](https://github.com/Jamalludeen) <sub>&#64;Jamalludeen</sub> | **73** | #15 |
 | 5 | [Hamidullah hamidi](https://github.com/hamidullah-hamidi) <sub>&#64;hamidullah-hamidi</sub> | **62** | #29 |
@@ -1907,7 +1907,7 @@
 | 🥇 | [Saboor Sabzevari](https://github.com/SaboorSabzevari) <sub>&#64;SaboorSabzevari</sub> | **322** | #61 |
 | 🥈 | [Saboor Hakimi](https://github.com/Saboor-Hakimi) <sub>&#64;Saboor-Hakimi</sub> | **152** | #162 |
 | 🥉 | [Mohammad Ehsan Ehrari](https://github.com/EhsanEhrari) <sub>&#64;EhsanEhrari</sub> | **105** | #21 |
-| 4 | [Mahdi Hasanzadeh](https://github.com/Mahdi-Hasanzadeh) <sub>&#64;Mahdi-Hasanzadeh</sub> | **71** | #27 |
+| 4 | [Mahdi Hasanzadeh](https://github.com/Mahdi-Hasanzadeh) <sub>&#64;Mahdi-Hasanzadeh</sub> | **71** | #28 |
 | 5 | [Jamalludeen Karimi](https://github.com/Jamalludeen) <sub>&#64;Jamalludeen</sub> | **66** | #15 |
 | 6 | [Forkoz](https://github.com/Ph0rk0z) <sub>&#64;Ph0rk0z</sub> | **62** | #218 |
 | 7 | [Hamidullah hamidi](https://github.com/hamidullah-hamidi) <sub>&#64;hamidullah-hamidi</sub> | **46** | #29 |

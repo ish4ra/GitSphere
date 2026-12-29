@@ -522,9 +522,9 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/maadeval"><img src="https://avatars.githubusercontent.com/u/55862658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maadeval"><b>Mateo Álvarez</b></a><br><sub>&#64;maadeval · 95 followers</sub></td>
-<td align="right"><b>1,228</b></td>
-<td align="right">935</td>
-<td align="right">292</td>
+<td align="right"><b>1,197</b></td>
+<td align="right">912</td>
+<td align="right">284</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -1004,11 +1004,11 @@
 | 168 | [Kenneth Belitzky](https://github.com/httpdss) <sub>&#64;httpdss</sub> | **392** | 192 | 118 | 5 | 61 |
 | 169 | [Riccardo Inojosa](https://github.com/Riccino22) <sub>&#64;Riccino22</sub> | **391** | 351 | 30 | 3 | 0 |
 | 170 | [Germán](https://github.com/GerMP21) <sub>&#64;GerMP21</sub> | **391** | 258 | 123 | 0 | 0 |
-| 171 | [Pamela Sessa](https://github.com/pamelasessa-dev) <sub>&#64;pamelasessa-dev</sub> | **381** | 269 | 89 | 0 | 0 |
-| 172 | [Intendencia de Lavalleja](https://github.com/IntendenciaDeLavalleja) <sub>&#64;IntendenciaDeLavalleja</sub> | **376** | 323 | 0 | 0 | 0 |
-| 173 | [JPC](https://github.com/clissic) <sub>&#64;clissic</sub> | **374** | 304 | 62 | 1 | 0 |
-| 174 | [Federico Aldunate](https://github.com/federicoaldunate) <sub>&#64;federicoaldunate</sub> | **367** | 273 | 91 | 1 | 0 |
-| 175 | [Martín Fernández](https://github.com/bilby91) <sub>&#64;bilby91</sub> | **363** | 167 | 120 | 7 | 63 |
+| 171 | [Martín Fernández](https://github.com/bilby91) <sub>&#64;bilby91</sub> | **383** | 173 | 127 | 7 | 70 |
+| 172 | [Pamela Sessa](https://github.com/pamelasessa-dev) <sub>&#64;pamelasessa-dev</sub> | **381** | 269 | 89 | 0 | 0 |
+| 173 | [Intendencia de Lavalleja](https://github.com/IntendenciaDeLavalleja) <sub>&#64;IntendenciaDeLavalleja</sub> | **376** | 323 | 0 | 0 | 0 |
+| 174 | [JPC](https://github.com/clissic) <sub>&#64;clissic</sub> | **374** | 304 | 62 | 1 | 0 |
+| 175 | [Federico Aldunate](https://github.com/federicoaldunate) <sub>&#64;federicoaldunate</sub> | **367** | 273 | 91 | 1 | 0 |
 | 176 | [MatheAmargo](https://github.com/DorilaDevOps) <sub>&#64;DorilaDevOps</sub> | **362** | 347 | 0 | 0 | 0 |
 | 177 | [Ezequiel Medina](https://github.com/neimex23) <sub>&#64;neimex23</sub> | **359** | 266 | 63 | 17 | 2 |
 | 178 | [Luar Roji](https://github.com/cyberplant) <sub>&#64;cyberplant</sub> | **359** | 242 | 84 | 8 | 12 |

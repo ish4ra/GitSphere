@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/NTAGOZERAKevin"><img src="https://avatars.githubusercontent.com/u/186942371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NTAGOZERAKevin"><b>NTAGOZERA Kevin</b></a><br><sub>&#64;NTAGOZERAKevin</sub></td>
-<td align="right"><b>301</b></td>
-<td align="right">36</td>
-<td><sub>Kigali ,Rwanda</sub></td>
+<td><a href="https://github.com/Manzi-Elvis"><img src="https://avatars.githubusercontent.com/u/141098290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manzi-Elvis"><b>Elvis Manzi Rurangirwa</b></a><br><sub>&#64;Manzi-Elvis</sub></td>
+<td align="right"><b>294</b></td>
+<td align="right">100</td>
+<td><sub>Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/Manzi-Elvis"><img src="https://avatars.githubusercontent.com/u/141098290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manzi-Elvis"><b>Elvis Manzi Rurangirwa</b></a><br><sub>&#64;Manzi-Elvis</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">100</td>
-<td><sub>Rwanda</sub></td>
+<td><a href="https://github.com/NTAGOZERAKevin"><img src="https://avatars.githubusercontent.com/u/186942371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NTAGOZERAKevin"><b>NTAGOZERA Kevin</b></a><br><sub>&#64;NTAGOZERAKevin</sub></td>
+<td align="right"><b>292</b></td>
+<td align="right">36</td>
+<td><sub>Kigali ,Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -1069,7 +1069,7 @@
 | 427 | [Florien Niyongabo](https://github.com/wakaflorien) <sub>&#64;wakaflorien</sub> | **30** | 34 | <sub>Kigali, Nyarugenge</sub> |
 | 428 | [Iragena Aime Divin](https://github.com/aimedivin) <sub>&#64;aimedivin</sub> | **30** | 18 | <sub>Kigali,Rwanda</sub> |
 | 429 | [MUGISHA ISAAC](https://github.com/Mugisha-isaac) <sub>&#64;Mugisha-isaac</sub> | **29** | 198 | <sub>Rwanda</sub> |
-| 430 | [Kwizera Emmanuel](https://github.com/Emmanuel-kwizera) <sub>&#64;Emmanuel-kwizera</sub> | **29** | 149 | <sub>kigali Rwanda</sub> |
+| 430 | [Kwizera Emmanuel](https://github.com/Emmanuel-kwizera) <sub>&#64;Emmanuel-kwizera</sub> | **29** | 150 | <sub>kigali Rwanda</sub> |
 | 431 | [Aristide ISINGIZWE](https://github.com/AristideI) <sub>&#64;AristideI</sub> | **29** | 144 | <sub>Rwanda</sub> |
 | 432 | [jodos](https://github.com/jodosjodos) <sub>&#64;jodosjodos</sub> | **29** | 121 | <sub>Nyanza , Rwanda</sub> |
 | 433 | [Kagheni mbale Christian](https://github.com/Kaghenimbale) <sub>&#64;Kaghenimbale</sub> | **29** | 73 | <sub>Rwanda kigali</sub> |

@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/iamshaunjp"><img src="https://avatars.githubusercontent.com/u/9838872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamshaunjp"><b>Shaun</b></a><br><sub>&#64;iamshaunjp</sub></td>
-<td align="right"><b>32,599</b></td>
+<td align="right"><b>32,600</b></td>
 <td align="right">157</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
@@ -891,7 +891,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 251 | [Almas Baim](https://github.com/AlmasB) <sub>&#64;AlmasB</sub> | **1,202** | 72 | <sub>UK</sub> |
-| 252 | [Xiaoying Riley](https://github.com/xriley) <sub>&#64;xriley</sub> | **1,202** | 18 | <sub>UK</sub> |
+| 252 | [Xiaoying Riley](https://github.com/xriley) <sub>&#64;xriley</sub> | **1,201** | 18 | <sub>UK</sub> |
 | 253 | [Vishnu Ks](https://github.com/hackerkid) <sub>&#64;hackerkid</sub> | **1,199** | 212 | <sub>London</sub> |
 | 254 | [Patrick H. Lauke](https://github.com/patrickhlauke) <sub>&#64;patrickhlauke</sub> | **1,196** | 57 | <sub>UK</sub> |
 | 255 | [Joseph Burton](https://github.com/Earthcomputer) <sub>&#64;Earthcomputer</sub> | **1,190** | 222 | <sub>Nottingham, UK</sub> |
@@ -1242,9 +1242,9 @@
 | 592 | [Edward Dickson](https://github.com/Kickball) <sub>&#64;Kickball</sub> | **602** | 9 | <sub>United Kingdom</sub> |
 | 593 | [Dave Jones](https://github.com/waveform80) <sub>&#64;waveform80</sub> | **601** | 130 | <sub>Manchester, UK</sub> |
 | 594 | [Layla](https://github.com/Layla-P) <sub>&#64;Layla-P</sub> | **600** | 116 | <sub>Milton Keynes</sub> |
-| 595 | [Jiaxun Yang](https://github.com/FlyGoat) <sub>&#64;FlyGoat</sub> | **595** | 204 | <sub>Edinburgh, United Kingdom</sub> |
-| 596 | [Cheuk Ting Ho](https://github.com/Cheukting) <sub>&#64;Cheukting</sub> | **595** | 151 | <sub>London</sub> |
-| 597 | [David González](https://github.com/malmstein) <sub>&#64;malmstein</sub> | **595** | 88 | <sub>London</sub> |
+| 595 | [David González](https://github.com/malmstein) <sub>&#64;malmstein</sub> | **596** | 88 | <sub>London</sub> |
+| 596 | [Jiaxun Yang](https://github.com/FlyGoat) <sub>&#64;FlyGoat</sub> | **595** | 204 | <sub>Edinburgh, United Kingdom</sub> |
+| 597 | [Cheuk Ting Ho](https://github.com/Cheukting) <sub>&#64;Cheukting</sub> | **595** | 151 | <sub>London</sub> |
 | 598 | [David Darnes](https://github.com/daviddarnes) <sub>&#64;daviddarnes</sub> | **594** | 67 | <sub>Bristol, UK</sub> |
 | 599 | [luca mezzalira](https://github.com/lucamezzalira) <sub>&#64;lucamezzalira</sub> | **592** | 75 | <sub>London</sub> |
 | 600 | [Ben (CMNatic)](https://github.com/CMNatic) <sub>&#64;CMNatic</sub> | **592** | 56 | <sub>London, United KIngdom</sub> |

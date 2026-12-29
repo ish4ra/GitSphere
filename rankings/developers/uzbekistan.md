@@ -213,16 +213,16 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/OybekKayumov"><img src="https://avatars.githubusercontent.com/u/85465559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OybekKayumov"><b>Oybek Kayumov</b></a><br><sub>&#64;OybekKayumov</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">121</td>
+<td><a href="https://github.com/dotnetgoo"><img src="https://avatars.githubusercontent.com/u/75162831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dotnetgoo"><b>Mukhammadkarim Tukhtaboev</b></a><br><sub>&#64;dotnetgoo</sub></td>
+<td align="right"><b>282</b></td>
+<td align="right">15</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/dotnetgoo"><img src="https://avatars.githubusercontent.com/u/75162831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dotnetgoo"><b>Mukhammadkarim Tukhtaboev</b></a><br><sub>&#64;dotnetgoo</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">15</td>
+<td><a href="https://github.com/OybekKayumov"><img src="https://avatars.githubusercontent.com/u/85465559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OybekKayumov"><b>Oybek Kayumov</b></a><br><sub>&#64;OybekKayumov</sub></td>
+<td align="right"><b>280</b></td>
+<td align="right">121</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>

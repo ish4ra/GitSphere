@@ -395,24 +395,24 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Maitisa"><img src="https://avatars.githubusercontent.com/u/144735912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maitisa"><b>Thato M.</b></a><br><sub>&#64;Maitisa</sub></td>
-<td align="right"><b>309</b></td>
-<td align="right">1</td>
-<td><sub>Johannesburg, South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/ChappyInnova"><img src="https://avatars.githubusercontent.com/u/117151443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChappyInnova"><b>Chappy Strydom</b></a><br><sub>&#64;ChappyInnova</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">0</td>
 <td><sub>Port Elizabeth</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/rizonesoft"><img src="https://avatars.githubusercontent.com/u/8640728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizonesoft"><b>Derick Payne</b></a><br><sub>&#64;rizonesoft</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">36</td>
 <td><sub>South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/Maitisa"><img src="https://avatars.githubusercontent.com/u/144735912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maitisa"><b>Thato M.</b></a><br><sub>&#64;Maitisa</sub></td>
+<td align="right"><b>301</b></td>
+<td align="right">1</td>
+<td><sub>Johannesburg, South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -1677,7 +1677,7 @@
 | Cape Town South Africa | 4 | ▏ | #169 <a href="https://github.com/MarcoVCarreira">&#64;MarcoVCarreira</a> |
 | Sandton | 4 | ▏ | #252 <a href="https://github.com/gtchakama">&#64;gtchakama</a> |
 | Remote | 3 | ▏ | #34 <a href="https://github.com/mrackwitz">&#64;mrackwitz</a> |
-| Port Elizabeth | 3 | ▏ | #55 <a href="https://github.com/ChappyInnova">&#64;ChappyInnova</a> |
+| Port Elizabeth | 3 | ▏ | #54 <a href="https://github.com/ChappyInnova">&#64;ChappyInnova</a> |
 | George | 3 | ▏ | #109 <a href="https://github.com/Louisvdw">&#64;Louisvdw</a> |
 | East London | 3 | ▏ | #122 <a href="https://github.com/red-outrunner">&#64;red-outrunner</a> |
 | Polokwane | 3 | ▏ | #129 <a href="https://github.com/muhammadalkhaya">&#64;muhammadalkhaya</a> |

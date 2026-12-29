@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/k-j-alarashi"><img src="https://avatars.githubusercontent.com/u/77218749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-j-alarashi"><b>Khaled Jalal Al-arashi</b></a><br><sub>&#64;k-j-alarashi</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>282</b></td>
 <td align="right">2</td>
 <td><sub>Yemen , Sana&#39;a</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/suaad997"><img src="https://avatars.githubusercontent.com/u/78461539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suaad997"><b>SuadAljuaid</b></a><br><sub>&#64;suaad997</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>272</b></td>
 <td align="right">48</td>
 <td><sub>yemen ,sana&#39;a</sub></td>
 </tr>

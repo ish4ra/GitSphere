@@ -102,23 +102,23 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/wisdom2608"><img src="https://avatars.githubusercontent.com/u/166314552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisdom2608"><b>Julius</b></a><br><sub>&#64;wisdom2608</sub></td>
-<td align="right"><b>297</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">18</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/kenrique100"><img src="https://avatars.githubusercontent.com/u/72971484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenrique100"><b>Kenrique &#95;Ngwa</b></a><br><sub>&#64;kenrique100</sub></td>
+<td align="right"><b>284</b></td>
+<td align="right">109</td>
+<td><sub>Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/tchafros"><img src="https://avatars.githubusercontent.com/u/10420295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchafros"><b>Pr.-Dr.-Ing. Franklin Tchakounté</b></a><br><sub>&#64;tchafros</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">8</td>
 <td><sub>Ngaoundéré</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/kenrique100"><img src="https://avatars.githubusercontent.com/u/72971484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenrique100"><b>Kenrique &#95;Ngwa</b></a><br><sub>&#64;kenrique100</sub></td>
-<td align="right"><b>283</b></td>
-<td align="right">109</td>
-<td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -1476,8 +1476,8 @@
 | 818 | [Mr Franck Tamdjo](https://github.com/Franclinerr) <sub>&#64;Franclinerr</sub> | **8** | 2 | <sub>Yaoundé CMR</sub> |
 | 819 | [Angela Nang](https://github.com/angelanang) <sub>&#64;angelanang</sub> | **8** | 1 | <sub>Douala, Cameroon</sub> |
 | 820 | [EMAGA NGAMO ALAIN CESAR](https://github.com/zuno04) <sub>&#64;zuno04</sub> | **7** | 157 | <sub>Douala</sub> |
-| 821 | [Rodriq](https://github.com/Rodriq) <sub>&#64;Rodriq</sub> | **7** | 124 | <sub>Cameroon</sub> |
-| 822 | [Charlie Rostant YOSSA](https://github.com/Shermine237) <sub>&#64;Shermine237</sub> | **7** | 124 | <sub>Douala, Cameroon</sub> |
+| 821 | [Charlie Rostant YOSSA](https://github.com/Shermine237) <sub>&#64;Shermine237</sub> | **7** | 126 | <sub>Douala, Cameroon</sub> |
+| 822 | [Rodriq](https://github.com/Rodriq) <sub>&#64;Rodriq</sub> | **7** | 124 | <sub>Cameroon</sub> |
 | 823 | [OJAGE S](https://github.com/Ojage) <sub>&#64;Ojage</sub> | **7** | 91 | <sub>Cameroon, Buea, Tarred-Malingo</sub> |
 | 824 | [dorinengabdoh](https://github.com/dorinengabdoh) <sub>&#64;dorinengabdoh</sub> | **7** | 81 | <sub>Yaoundé-Cameroun</sub> |
 | 825 | [boriskamtou](https://github.com/boriskamtou) <sub>&#64;boriskamtou</sub> | **7** | 75 | <sub>Yaoundé</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 39 of 115 in round 1.
+- Organizations are excluded. 2,458 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 42 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

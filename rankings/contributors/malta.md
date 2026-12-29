@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>29 Dec 2025</b> to <b>29 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ksazid"><img src="https://avatars.githubusercontent.com/u/47315271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ksazid"><b>Sazid</b></a><br><sub>&#64;ksazid · 2 followers</sub></td>
-<td align="right"><b>6,752</b></td>
-<td align="right">5,760</td>
-<td align="right">847</td>
+<td align="right"><b>7,058</b></td>
+<td align="right">5,960</td>
+<td align="right">951</td>
 <td align="right">22</td>
 <td align="right">47</td>
 </tr>
@@ -108,11 +108,11 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/kamasylvia"><img src="https://avatars.githubusercontent.com/u/9450184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamasylvia"><b>Laniakea Kamasylvia</b></a><br><sub>&#64;kamasylvia · 6 followers</sub></td>
-<td align="right"><b>3,199</b></td>
-<td align="right">2,912</td>
-<td align="right">19</td>
+<td align="right"><b>3,257</b></td>
+<td align="right">2,935</td>
+<td align="right">20</td>
 <td align="right">0</td>
-<td align="right">241</td>
+<td align="right">272</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1702,8 +1702,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Jonathan Vella](https://github.com/jonathan-vella) <sub>&#64;jonathan-vella</sub> | **1,435** | #2 |
 | 🥈 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **954** | #9 |
-| 🥉 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **875** | #7 |
-| 4 | [Sazid](https://github.com/ksazid) <sub>&#64;ksazid</sub> | **847** | #1 |
+| 🥉 | [Sazid](https://github.com/ksazid) <sub>&#64;ksazid</sub> | **951** | #1 |
+| 4 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **875** | #7 |
 | 5 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **643** | #5 |
 | 6 | [Daniel Gauci](https://github.com/gaucidaniel) <sub>&#64;gaucidaniel</sub> | **599** | #32 |
 | 7 | [Michael Gauci](https://github.com/mikegauci) <sub>&#64;mikegauci</sub> | **542** | #20 |
@@ -1739,8 +1739,8 @@
 | 🥇 | [Jonathan Vella](https://github.com/jonathan-vella) <sub>&#64;jonathan-vella</sub> | **441** | #2 |
 | 🥈 | [Dennes Torres](https://github.com/DennesTorres) <sub>&#64;DennesTorres</sub> | **389** | #44 |
 | 🥉 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **329** | #7 |
-| 4 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **247** | #12 |
-| 5 | [Laniakea Kamasylvia](https://github.com/kamasylvia) <sub>&#64;kamasylvia</sub> | **241** | #10 |
+| 4 | [Laniakea Kamasylvia](https://github.com/kamasylvia) <sub>&#64;kamasylvia</sub> | **272** | #10 |
+| 5 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **247** | #12 |
 | 6 | [Oguzhan](https://github.com/0zzyM) <sub>&#64;0zzyM</sub> | **209** | #38 |
 | 7 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **191** | #5 |
 | 8 | [dalerank](https://github.com/dalerank) <sub>&#64;dalerank</sub> | **133** | #39 |

@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/Hajjimeee"><img src="https://avatars.githubusercontent.com/u/114459775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hajjimeee"><b>Hajjimeee</b></a><br><sub>&#64;Hajjimeee</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">4</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/zakame"><img src="https://avatars.githubusercontent.com/u/110625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakame"><b>Zak B. Elep</b></a><br><sub>&#64;zakame</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">242</td>
 <td><sub>Makati, Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/Hajjimeee"><img src="https://avatars.githubusercontent.com/u/114459775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hajjimeee"><b>Hajjimeee</b></a><br><sub>&#64;Hajjimeee</sub></td>
+<td align="right"><b>303</b></td>
+<td align="right">4</td>
+<td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -606,29 +606,29 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/princedev-toptal"><img src="https://avatars.githubusercontent.com/u/179485206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/princedev-toptal"><b>PrinceDev</b></a><br><sub>&#64;princedev-toptal</sub></td>
-<td align="right"><b>297</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">17</td>
 <td><sub>Angeles, Central Luzon, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/andu1109"><img src="https://avatars.githubusercontent.com/u/189556970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andu1109"><b>Andrew Costa</b></a><br><sub>&#64;andu1109</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>291</b></td>
 <td align="right">33</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/angelofallars"><img src="https://avatars.githubusercontent.com/u/39676098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelofallars"><b>angelo</b></a><br><sub>&#64;angelofallars</sub></td>
-<td align="right"><b>287</b></td>
-<td align="right">153</td>
+<td><a href="https://github.com/mrdcvlsc"><img src="https://avatars.githubusercontent.com/u/59404502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdcvlsc"><b>Jubal Mordecai Velasco</b></a><br><sub>&#64;mrdcvlsc</sub></td>
+<td align="right"><b>288</b></td>
+<td align="right">57</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/mrdcvlsc"><img src="https://avatars.githubusercontent.com/u/59404502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdcvlsc"><b>Jubal Mordecai Velasco</b></a><br><sub>&#64;mrdcvlsc</sub></td>
+<td><a href="https://github.com/angelofallars"><img src="https://avatars.githubusercontent.com/u/39676098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelofallars"><b>angelo</b></a><br><sub>&#64;angelofallars</sub></td>
 <td align="right"><b>287</b></td>
-<td align="right">57</td>
+<td align="right">153</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
@@ -647,23 +647,23 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/markneilcordero"><img src="https://avatars.githubusercontent.com/u/61368246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markneilcordero"><b>Mark Neil</b></a><br><sub>&#64;markneilcordero</sub></td>
-<td align="right"><b>280</b></td>
-<td align="right">40</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/AnimMouse"><img src="https://avatars.githubusercontent.com/u/40349541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnimMouse"><b>Anim Mouse</b></a><br><sub>&#64;AnimMouse</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">103</td>
 <td><sub>Caloocan, Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Lameguy64"><img src="https://avatars.githubusercontent.com/u/10251759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lameguy64"><b>John &quot;Lameguy&quot; Wilbert Villamor</b></a><br><sub>&#64;Lameguy64</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">23</td>
+<td><sub>Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/markneilcordero"><img src="https://avatars.githubusercontent.com/u/61368246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markneilcordero"><b>Mark Neil</b></a><br><sub>&#64;markneilcordero</sub></td>
+<td align="right"><b>272</b></td>
+<td align="right">40</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
@@ -1674,7 +1674,7 @@
 | Quezon City | 11 | ▉ | #54 <a href="https://github.com/vmejia7374">&#64;vmejia7374</a> |
 | Cavite | 11 | ▉ | #119 <a href="https://github.com/DezzaAnnePeregrina">&#64;DezzaAnnePeregrina</a> |
 | Makati City | 9 | ▋ | #163 <a href="https://github.com/aquinofroilan">&#64;aquinofroilan</a> |
-| Makati | 6 | ▌ | #81 <a href="https://github.com/zakame">&#64;zakame</a> |
+| Makati | 6 | ▌ | #80 <a href="https://github.com/zakame">&#64;zakame</a> |
 | Baguio City | 6 | ▌ | #100 <a href="https://github.com/TonYacapin">&#64;TonYacapin</a> |
 | Laguna | 6 | ▌ | #391 <a href="https://github.com/Erol">&#64;Erol</a> |
 | Bulacan | 5 | ▍ | #95 <a href="https://github.com/johnasblasco">&#64;johnasblasco</a> |

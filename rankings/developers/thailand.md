@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/Aethersailor"><img src="https://avatars.githubusercontent.com/u/22260104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aethersailor"><b>Aethersailor</b></a><br><sub>&#64;Aethersailor</sub></td>
-<td align="right"><b>303</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">53</td>
 <td><sub>Chiang Mai</sub></td>
 </tr>

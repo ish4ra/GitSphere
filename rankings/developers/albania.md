@@ -760,7 +760,7 @@
 | 126 | [Edon Abdullahu](https://github.com/imedonii) <sub>&#64;imedonii</sub> | **21** | 17 | <sub>Albania</sub> |
 | 127 | [Cloudz](https://github.com/khabili31) <sub>&#64;khabili31</sub> | **21** | 0 | <sub>Tirana, Albania</sub> |
 | 128 | [Daniel Kapexhiu](https://github.com/dkapexhiu) <sub>&#64;dkapexhiu</sub> | **20** | 117 | <sub>Tirana, Albania</sub> |
-| 129 | [Redis](https://github.com/redispade) <sub>&#64;redispade</sub> | **20** | 45 | <sub>Tirana, Albania</sub> |
+| 129 | [Redis](https://github.com/redispade) <sub>&#64;redispade</sub> | **20** | 46 | <sub>Tirana, Albania</sub> |
 | 130 | [Michael Shollaj](https://github.com/Michael-Shollaj) <sub>&#64;Michael-Shollaj</sub> | **20** | 43 | <sub>Albania</sub> |
 | 131 | [Klement Omeri](https://github.com/klement97) <sub>&#64;klement97</sub> | **20** | 41 | <sub>Tirana/Albania</sub> |
 | 132 | [rei-arifi](https://github.com/rei-arifi) <sub>&#64;rei-arifi</sub> | **20** | 33 | <sub>Albania</sub> |

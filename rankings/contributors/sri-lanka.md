@@ -161,21 +161,21 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/brionmario"><img src="https://avatars.githubusercontent.com/u/25959096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brionmario"><b>Brion Mario</b></a><br><sub>&#64;brionmario · 96 followers</sub></td>
+<td align="right"><b>4,321</b></td>
+<td align="right">2,337</td>
+<td align="right">636</td>
+<td align="right">920</td>
+<td align="right">355</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/Cookie-Cat21"><img src="https://avatars.githubusercontent.com/u/201578028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cookie-Cat21"><b>Cookie&#95;Cat21</b></a><br><sub>&#64;Cookie-Cat21 · 19 followers</sub></td>
 <td align="right"><b>4,319</b></td>
 <td align="right">3,707</td>
 <td align="right">471</td>
 <td align="right">1</td>
 <td align="right">78</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/brionmario"><img src="https://avatars.githubusercontent.com/u/25959096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brionmario"><b>Brion Mario</b></a><br><sub>&#64;brionmario · 96 followers</sub></td>
-<td align="right"><b>4,314</b></td>
-<td align="right">2,325</td>
-<td align="right">652</td>
-<td align="right">914</td>
-<td align="right">353</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -197,21 +197,21 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/ayeshLK"><img src="https://avatars.githubusercontent.com/u/77491511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayeshLK"><b>Ayesh Almeida</b></a><br><sub>&#64;ayeshLK · 30 followers</sub></td>
+<td align="right"><b>4,113</b></td>
+<td align="right">2,469</td>
+<td align="right">850</td>
+<td align="right">462</td>
+<td align="right">292</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/TharmiganK"><img src="https://avatars.githubusercontent.com/u/63336800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TharmiganK"><b>Krishnananthalingam Tharmigan</b></a><br><sub>&#64;TharmiganK · 14 followers</sub></td>
 <td align="right"><b>3,974</b></td>
 <td align="right">1,805</td>
 <td align="right">703</td>
 <td align="right">540</td>
 <td align="right">909</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/ayeshLK"><img src="https://avatars.githubusercontent.com/u/77491511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayeshLK"><b>Ayesh Almeida</b></a><br><sub>&#64;ayeshLK · 30 followers</sub></td>
-<td align="right"><b>3,946</b></td>
-<td align="right">2,406</td>
-<td align="right">746</td>
-<td align="right">462</td>
-<td align="right">292</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -1706,14 +1706,14 @@
 | 846 | [Sachira Madhushan](https://github.com/sachira-madhushan) <sub>&#64;sachira-madhushan</sub> | **49** | 38 | 8 | 0 | 0 |
 | 847 | [Indika Hiran Wijesinghe](https://github.com/whiran) <sub>&#64;whiran</sub> | **49** | 27 | 0 | 0 | 0 |
 | 848 | [Imesh Isuranga](https://github.com/Imesh-Isuranga) <sub>&#64;Imesh-Isuranga</sub> | **48** | 46 | 0 | 0 | 0 |
-| 849 | [Indrajith Weerasinghe](https://github.com/zetcco) <sub>&#64;zetcco</sub> | **48** | 32 | 6 | 1 | 1 |
-| 850 | [Maneth Pathirana](https://github.com/SmpManeth) <sub>&#64;SmpManeth</sub> | **48** | 30 | 16 | 0 | 0 |
-| 851 | [hasindu sithmin](https://github.com/hasindusithmin) <sub>&#64;hasindusithmin</sub> | **48** | 16 | 32 | 0 | 0 |
-| 852 | [Chamud Sachintha](https://github.com/Chamud-Sachintha) <sub>&#64;Chamud-Sachintha</sub> | **47** | 47 | 0 | 0 | 0 |
-| 853 | [Imashi Uyanahewa](https://github.com/MadhaviImashi) <sub>&#64;MadhaviImashi</sub> | **47** | 44 | 0 | 0 | 0 |
-| 854 | [MJ Marapperuma](https://github.com/Manithj) <sub>&#64;Manithj</sub> | **46** | 39 | 4 | 0 | 0 |
-| 855 | [Vishwa Sandun Chandrasekara](https://github.com/Vishwaschandrasekara5) <sub>&#64;Vishwaschandrasekara5</sub> | **46** | 39 | 0 | 0 | 0 |
-| 856 | [Tharindu Lakshan](https://github.com/Tharindu37) <sub>&#64;Tharindu37</sub> | **46** | 39 | 0 | 0 | 0 |
+| 849 | [Tharindu Lakshan](https://github.com/Tharindu37) <sub>&#64;Tharindu37</sub> | **48** | 41 | 0 | 0 | 0 |
+| 850 | [Indrajith Weerasinghe](https://github.com/zetcco) <sub>&#64;zetcco</sub> | **48** | 32 | 6 | 1 | 1 |
+| 851 | [Maneth Pathirana](https://github.com/SmpManeth) <sub>&#64;SmpManeth</sub> | **48** | 30 | 16 | 0 | 0 |
+| 852 | [hasindu sithmin](https://github.com/hasindusithmin) <sub>&#64;hasindusithmin</sub> | **48** | 16 | 32 | 0 | 0 |
+| 853 | [Chamud Sachintha](https://github.com/Chamud-Sachintha) <sub>&#64;Chamud-Sachintha</sub> | **47** | 47 | 0 | 0 | 0 |
+| 854 | [Imashi Uyanahewa](https://github.com/MadhaviImashi) <sub>&#64;MadhaviImashi</sub> | **47** | 44 | 0 | 0 | 0 |
+| 855 | [MJ Marapperuma](https://github.com/Manithj) <sub>&#64;Manithj</sub> | **46** | 39 | 4 | 0 | 0 |
+| 856 | [Vishwa Sandun Chandrasekara](https://github.com/Vishwaschandrasekara5) <sub>&#64;Vishwaschandrasekara5</sub> | **46** | 39 | 0 | 0 | 0 |
 | 857 | [Dulanjana Lakshan](https://github.com/DulanjanaLakshan) <sub>&#64;DulanjanaLakshan</sub> | **46** | 33 | 1 | 0 | 0 |
 | 858 | [Najathi](https://github.com/najathi) <sub>&#64;najathi</sub> | **46** | 26 | 11 | 0 | 1 |
 | 859 | [Dasun Edirisinghe](https://github.com/dazunE) <sub>&#64;dazunE</sub> | **46** | 17 | 16 | 0 | 0 |
@@ -1869,13 +1869,13 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Dr. M H B Ariyaratne](https://github.com/buddhika75) <sub>&#64;buddhika75</sub> | **3,809** | #4 |
-| 🥈 | [Thilina Lakshan](https://github.com/ThilinaTLM) <sub>&#64;ThilinaTLM</sub> | **825** | #29 |
-| 🥉 | [Sajith Ekanayaka](https://github.com/rksk) <sub>&#64;rksk</sub> | **772** | #18 |
-| 4 | [sameerasw.com](https://github.com/sameerasw) <sub>&#64;sameerasw</sub> | **750** | #5 |
-| 5 | [Ayesh Almeida](https://github.com/ayeshLK) <sub>&#64;ayeshLK</sub> | **746** | #21 |
-| 6 | [Krishnananthalingam Tharmigan](https://github.com/TharmiganK) <sub>&#64;TharmiganK</sub> | **703** | #20 |
-| 7 | [Brion Mario](https://github.com/brionmario) <sub>&#64;brionmario</sub> | **652** | #17 |
-| 8 | [Kanushka Gayan](https://github.com/kanushka) <sub>&#64;kanushka</sub> | **639** | #7 |
+| 🥈 | [Ayesh Almeida](https://github.com/ayeshLK) <sub>&#64;ayeshLK</sub> | **850** | #20 |
+| 🥉 | [Thilina Lakshan](https://github.com/ThilinaTLM) <sub>&#64;ThilinaTLM</sub> | **825** | #29 |
+| 4 | [Sajith Ekanayaka](https://github.com/rksk) <sub>&#64;rksk</sub> | **772** | #18 |
+| 5 | [sameerasw.com](https://github.com/sameerasw) <sub>&#64;sameerasw</sub> | **750** | #5 |
+| 6 | [Krishnananthalingam Tharmigan](https://github.com/TharmiganK) <sub>&#64;TharmiganK</sub> | **703** | #21 |
+| 7 | [Kanushka Gayan](https://github.com/kanushka) <sub>&#64;kanushka</sub> | **639** | #7 |
+| 8 | [Brion Mario](https://github.com/brionmario) <sub>&#64;brionmario</sub> | **636** | #16 |
 | 9 | [Thevakumar-Luheerathan](https://github.com/Thevakumar-Luheerathan) <sub>&#64;Thevakumar-Luheerathan</sub> | **636** | #99 |
 | 10 | [Seran Vishwa](https://github.com/VishSeran) <sub>&#64;VishSeran</sub> | **617** | #19 |
 
@@ -1889,7 +1889,7 @@
 | 🥇 | [Danesh Kuruppu](https://github.com/daneshk) <sub>&#64;daneshk</sub> | **1,380** | #24 |
 | 🥈 | [Nipuna Ranasinghe](https://github.com/NipunaRanasinghe) <sub>&#64;NipunaRanasinghe</sub> | **989** | #37 |
 | 🥉 | [Thamindu Dilshan Jayawickrama](https://github.com/ThaminduDilshan) <sub>&#64;ThaminduDilshan</sub> | **953** | #58 |
-| 4 | [Brion Mario](https://github.com/brionmario) <sub>&#64;brionmario</sub> | **914** | #17 |
+| 4 | [Brion Mario](https://github.com/brionmario) <sub>&#64;brionmario</sub> | **920** | #16 |
 | 5 | [Pavindu Lakshan](https://github.com/pavinduLakshan) <sub>&#64;pavinduLakshan</sub> | **913** | #43 |
 | 6 | [Sajith Ekanayaka](https://github.com/rksk) <sub>&#64;rksk</sub> | **891** | #18 |
 | 7 | [Shayan Malinda](https://github.com/shayanmalinda) <sub>&#64;shayanmalinda</sub> | **750** | #63 |
@@ -1905,13 +1905,13 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Dr. M H B Ariyaratne](https://github.com/buddhika75) <sub>&#64;buddhika75</sub> | **2,416** | #4 |
-| 🥈 | [Krishnananthalingam Tharmigan](https://github.com/TharmiganK) <sub>&#64;TharmiganK</sub> | **909** | #20 |
+| 🥈 | [Krishnananthalingam Tharmigan](https://github.com/TharmiganK) <sub>&#64;TharmiganK</sub> | **909** | #21 |
 | 🥉 | [Heshan Padmasiri](https://github.com/heshanpadmasiri) <sub>&#64;heshanpadmasiri</sub> | **871** | #41 |
 | 4 | [Suseenthiran Arulraj Rumeasiyan](https://github.com/Rumeasiyan) <sub>&#64;Rumeasiyan</sub> | **706** | #67 |
 | 5 | [Kavindu Sachinthe](https://github.com/kavix) <sub>&#64;kavix</sub> | **399** | #50 |
 | 6 | [Umesh Tharuka Malaviarachchi](https://github.com/umeshtharukaofficial) <sub>&#64;umeshtharukaofficial</sub> | **386** | #88 |
 | 7 | [haxllo](https://github.com/haxllo) <sub>&#64;haxllo</sub> | **362** | #31 |
-| 8 | [Brion Mario](https://github.com/brionmario) <sub>&#64;brionmario</sub> | **353** | #17 |
+| 8 | [Brion Mario](https://github.com/brionmario) <sub>&#64;brionmario</sub> | **355** | #16 |
 | 9 | [Trishan Fernando](https://github.com/Trishan0) <sub>&#64;Trishan0</sub> | **345** | #74 |
 | 10 | [Musab Mahmoodh](https://github.com/MusabMahmoodh) <sub>&#64;MusabMahmoodh</sub> | **330** | #95 |
 

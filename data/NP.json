@@ -5,7 +5,7 @@
 "country": {"code":"NP","name":"Nepal","slug":"nepal"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":172,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":69,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":172,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":69,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjIwMDU1OTI=","name":"flutter_ui_challenges","nameWithOwner":"lohanidamodar/flutter_ui_challenges","url":"https://github.com/lohanidamodar/flutter_ui_challenges","description":"Updated for Flutter 3.x ** 100+ Professional UI implementations with Code in Flutter. Available in Android, iOS, Linux and Web","stars":4733,"forks":1373,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2018-12-16T13:48:38Z","pushedAt":"2024-08-18T09:41:16Z","archived":true,"owner":{"login":"lohanidamodar","name":"Damodar Lohani","type":"User","url":"https://github.com/lohanidamodar","location":"Kathmandu, Nepal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOGJxjCg","name":"waydroid_script","nameWithOwner":"casualsnek/waydroid_script","url":"https://github.com/casualsnek/waydroid_script","description":"Python Script to add OpenGapps, Magisk, libhoudini translation library and libndk translation library to waydroid !","stars":3962,"forks":295,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-10-02T20:13:49Z","pushedAt":"2026-11-14T12:09:32Z","archived":false,"owner":{"login":"casualsnek","name":"Casu Al Snek","type":"User","url":"https://github.com/casualsnek","location":"Nepal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNTYzNTA5MTA=","name":"telegramForwarder","nameWithOwner":"adityathebe/telegramForwarder","url":"https://github.com/adityathebe/telegramForwarder","description":"Telegram bot to forward messages","stars":172,"forks":111,"primaryLanguage":"JavaScript","license":null,"createdAt":"2018-11-06T08:27:57Z","pushedAt":"2021-05-03T17:22:52Z","archived":true,"owner":{"login":"adityathebe","name":"Aditya Thebe","type":"User","url":"https://github.com/adityathebe","location":"Kathmandu, Nepal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-27"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk2NzYxNjc0OQ==","name":"nodebeats","nameWithOwner":"nodebeats/nodebeats","url":"https://github.com/nodebeats/nodebeats","description":"An Open Source Content Management System built using MEAN Framework","stars":172,"forks":65,"primaryLanguage":"JavaScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2016-09-07T14:53:41Z","pushedAt":"2018-07-23T07:41:24Z","archived":false,"owner":{"login":"nodebeats","name":"Nodebeats","type":"User","url":"https://github.com/nodebeats","location":"Kathmandu, Nepal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "c870c9850a8a0217",
-"updatedAt": "2026-12-29T18:39:14.964Z",
+"contentHash": "0144555c453a493b",
+"updatedAt": "2026-12-29T19:22:57.222Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-29T18:39:14.964Z"
+"generatedAt": "2026-12-29T19:22:57.222Z"
 }

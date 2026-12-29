@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/kels-git"><img src="https://avatars.githubusercontent.com/u/83751389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kels-git"><b>Osazuwa O</b></a><br><sub>&#64;kels-git</sub></td>
-<td align="right"><b>310</b></td>
+<td align="right"><b>305</b></td>
 <td align="right">20</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/johnlennonsjoyfulnight"><img src="https://avatars.githubusercontent.com/u/189540924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnlennonsjoyfulnight"><b>⌖</b></a><br><sub>&#64;johnlennonsjoyfulnight</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>283</b></td>
 <td align="right">1</td>
 <td><sub>̣̣ 𓏫 ͜͝ &#124; ྀི ,, &#64; SS2, spawn / bakery, ;; 𓏼✚…</sub></td>
 </tr>

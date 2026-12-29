@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/tinrab"><img src="https://avatars.githubusercontent.com/u/6238910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinrab"><b>Tin Rabzelj</b></a><br><sub>&#64;tinrab</sub></td>
 <td align="right"><b>286</b></td>
-<td align="right">146</td>
+<td align="right">147</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
 <tr>

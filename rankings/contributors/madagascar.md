@@ -234,9 +234,9 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/ChristianMDG"><img src="https://avatars.githubusercontent.com/u/170805449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristianMDG"><b>Christian RAVELOJAONA</b></a><br><sub>&#64;ChristianMDG · 21 followers</sub></td>
-<td align="right"><b>1,639</b></td>
-<td align="right">1,319</td>
-<td align="right">263</td>
+<td align="right"><b>1,616</b></td>
+<td align="right">1,298</td>
+<td align="right">262</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -332,19 +332,19 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/MamitianaAntonio"><img src="https://avatars.githubusercontent.com/u/170424306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamitianaAntonio"><b>Antonio</b></a><br><sub>&#64;MamitianaAntonio · 18 followers</sub></td>
-<td align="right"><b>1,353</b></td>
-<td align="right">878</td>
-<td align="right">414</td>
+<td><a href="https://github.com/TsioryJonathan"><img src="https://avatars.githubusercontent.com/u/167012196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsioryJonathan"><b>Tsiory Jonathan</b></a><br><sub>&#64;TsioryJonathan · 14 followers</sub></td>
+<td align="right"><b>1,347</b></td>
+<td align="right">1,096</td>
+<td align="right">193</td>
 <td align="right">21</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/TsioryJonathan"><img src="https://avatars.githubusercontent.com/u/167012196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsioryJonathan"><b>Tsiory Jonathan</b></a><br><sub>&#64;TsioryJonathan · 14 followers</sub></td>
-<td align="right"><b>1,347</b></td>
-<td align="right">1,096</td>
-<td align="right">193</td>
+<td><a href="https://github.com/MamitianaAntonio"><img src="https://avatars.githubusercontent.com/u/170424306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamitianaAntonio"><b>Antonio</b></a><br><sub>&#64;MamitianaAntonio · 18 followers</sub></td>
+<td align="right"><b>1,337</b></td>
+<td align="right">865</td>
+<td align="right">412</td>
 <td align="right">21</td>
 <td align="right">0</td>
 </tr>
@@ -1135,8 +1135,8 @@
 | 291 | [Fanny Judicaël ZAFIMAROROKA](https://github.com/zfJudicael) <sub>&#64;zfJudicael</sub> | **210** | 196 | 7 | 0 | 0 |
 | 292 | [RABENANTENAINA Clévin](https://github.com/clevino512) <sub>&#64;clevino512</sub> | **210** | 196 | 2 | 0 | 1 |
 | 293 | [Mirindra RANDRIAMBOLAMANJATO](https://github.com/myhrindra194) <sub>&#64;myhrindra194</sub> | **210** | 163 | 34 | 8 | 0 |
-| 294 | [Thony](https://github.com/Thony-dev-pro) <sub>&#64;Thony-dev-pro</sub> | **209** | 200 | 0 | 0 | 0 |
-| 295 | [TsilaAllaoui](https://github.com/TsilaAllaoui) <sub>&#64;TsilaAllaoui</sub> | **209** | 81 | 107 | 0 | 3 |
+| 294 | [TsilaAllaoui](https://github.com/TsilaAllaoui) <sub>&#64;TsilaAllaoui</sub> | **210** | 81 | 107 | 0 | 3 |
+| 295 | [Thony](https://github.com/Thony-dev-pro) <sub>&#64;Thony-dev-pro</sub> | **209** | 200 | 0 | 0 | 0 |
 | 296 | [aceky](https://github.com/ace34TT) <sub>&#64;ace34TT</sub> | **208** | 204 | 0 | 0 | 0 |
 | 297 | [Joanna Misaela](https://github.com/JohanaMisaela) <sub>&#64;JohanaMisaela</sub> | **208** | 200 | 0 | 0 | 0 |
 | 298 | [tendryAxel](https://github.com/tendryAxel) <sub>&#64;tendryAxel</sub> | **208** | 185 | 13 | 0 | 0 |
@@ -1221,13 +1221,13 @@
 | 377 | [Mirahasina](https://github.com/Mirahasina) <sub>&#64;Mirahasina</sub> | **161** | 155 | 0 | 0 | 0 |
 | 378 | [Matthieu Heritiana](https://github.com/matthieu-rmh) <sub>&#64;matthieu-rmh</sub> | **161** | 151 | 1 | 0 | 0 |
 | 379 | [mamyandria3-ui](https://github.com/mamyandria3-ui) <sub>&#64;mamyandria3-ui</sub> | **161** | 150 | 0 | 0 | 0 |
-| 380 | [Rochel SONIARIMAMY](https://github.com/soniarimamy) <sub>&#64;soniarimamy</sub> | **161** | 109 | 3 | 0 | 0 |
-| 381 | [hramaros](https://github.com/hramaros) <sub>&#64;hramaros</sub> | **160** | 144 | 13 | 0 | 0 |
-| 382 | [RASOLOFOHARILALA Sandaniaina Manoa](https://github.com/Rasolofoharilala) <sub>&#64;Rasolofoharilala</sub> | **160** | 136 | 17 | 0 | 0 |
-| 383 | [RAMANDIMBINIRINA Mandresy Michel](https://github.com/Muirama) <sub>&#64;Muirama</sub> | **160** | 134 | 19 | 0 | 0 |
-| 384 | [Herilala RAKOTO](https://github.com/lalakely) <sub>&#64;lalakely</sub> | **158** | 155 | 0 | 0 | 0 |
-| 385 | [RIJANIAINA Elie Fidèle](https://github.com/rinelfi-git) <sub>&#64;rinelfi-git</sub> | **157** | 148 | 2 | 0 | 1 |
-| 386 | [Mario Randrianomearisoa](https://github.com/MaxR522) <sub>&#64;MaxR522</sub> | **157** | 127 | 27 | 0 | 0 |
+| 380 | [hramaros](https://github.com/hramaros) <sub>&#64;hramaros</sub> | **160** | 144 | 13 | 0 | 0 |
+| 381 | [RASOLOFOHARILALA Sandaniaina Manoa](https://github.com/Rasolofoharilala) <sub>&#64;Rasolofoharilala</sub> | **160** | 136 | 17 | 0 | 0 |
+| 382 | [RAMANDIMBINIRINA Mandresy Michel](https://github.com/Muirama) <sub>&#64;Muirama</sub> | **160** | 134 | 19 | 0 | 0 |
+| 383 | [Herilala RAKOTO](https://github.com/lalakely) <sub>&#64;lalakely</sub> | **158** | 155 | 0 | 0 | 0 |
+| 384 | [RIJANIAINA Elie Fidèle](https://github.com/rinelfi-git) <sub>&#64;rinelfi-git</sub> | **157** | 148 | 2 | 0 | 1 |
+| 385 | [Mario Randrianomearisoa](https://github.com/MaxR522) <sub>&#64;MaxR522</sub> | **157** | 127 | 27 | 0 | 0 |
+| 386 | [Rochel SONIARIMAMY](https://github.com/soniarimamy) <sub>&#64;soniarimamy</sub> | **157** | 106 | 3 | 0 | 0 |
 | 387 | [RAKOTONDRAJAONA Aina Fabiano](https://github.com/OmniFab30) <sub>&#64;OmniFab30</sub> | **156** | 143 | 0 | 0 | 0 |
 | 388 | [Thierry RFH](https://github.com/Thyran85) <sub>&#64;Thyran85</sub> | **156** | 142 | 2 | 0 | 0 |
 | 389 | [Tiavina Ramilison](https://github.com/Tiavina22) <sub>&#64;Tiavina22</sub> | **155** | 145 | 1 | 0 | 0 |
@@ -1874,7 +1874,7 @@
 | 4 | [Josoa Vonjiniaina](https://github.com/josoavj) <sub>&#64;josoavj</sub> | **430** | #2 |
 | 5 | [Lova Andriarimalala](https://github.com/Xpirix) <sub>&#64;Xpirix</sub> | **423** | #7 |
 | 6 | [COCO](https://github.com/colombefioren) <sub>&#64;colombefioren</sub> | **420** | #10 |
-| 7 | [Antonio](https://github.com/MamitianaAntonio) <sub>&#64;MamitianaAntonio</sub> | **414** | #35 |
+| 7 | [Antonio](https://github.com/MamitianaAntonio) <sub>&#64;MamitianaAntonio</sub> | **412** | #36 |
 | 8 | [Andriamandroso Tokiarivelo Anjaniaina](https://github.com/Tokiarivelo) <sub>&#64;Tokiarivelo</sub> | **404** | #11 |
 | 9 | [Christo Razafimanga](https://github.com/bossnare) <sub>&#64;bossnare</sub> | **388** | #31 |
 | 10 | [RAFANOMEZANTSOA Ny Fatratra](https://github.com/fatratra-png) <sub>&#64;fatratra-png</sub> | **340** | #8 |

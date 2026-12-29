@@ -342,9 +342,9 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/oscarMolina1523"><img src="https://avatars.githubusercontent.com/u/147948173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscarMolina1523"><b>Oscar Danilo Molina</b></a><br><sub>&#64;oscarMolina1523 · 17 followers</sub></td>
-<td align="right"><b>950</b></td>
-<td align="right">798</td>
-<td align="right">141</td>
+<td align="right"><b>975</b></td>
+<td align="right">819</td>
+<td align="right">144</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -938,16 +938,16 @@
 | 102 | [Mario A. Ruiz Alvarez](https://github.com/Imandro) <sub>&#64;Imandro</sub> | **347** | 318 | 17 | 1 | 0 |
 | 103 | [Derian Córdoba](https://github.com/derian-cordoba) <sub>&#64;derian-cordoba</sub> | **342** | 266 | 62 | 6 | 0 |
 | 104 | [Emilio Monzon](https://github.com/slevenlio27) <sub>&#64;slevenlio27</sub> | **339** | 250 | 82 | 0 | 1 |
-| 105 | [David Gaitán](https://github.com/dgaitan) <sub>&#64;dgaitan</sub> | **338** | 287 | 36 | 0 | 1 |
-| 106 | [Ernesto Inglés](https://github.com/ErnestoIngles) <sub>&#64;ErnestoIngles</sub> | **331** | 273 | 25 | 0 | 22 |
-| 107 | [⚡︎🜲𝖂іᥣᥣzׁׅ֬ᥱƙׁׅ-᥆𝖿іᥴіᥲᥣ࿐](https://github.com/WillZek) <sub>&#64;WillZek</sub> | **330** | 329 | 0 | 0 | 0 |
-| 108 | [Luis Guillermo Orozco Lazo](https://github.com/Luisorozco42) <sub>&#64;Luisorozco42</sub> | **330** | 305 | 0 | 0 | 0 |
-| 109 | [Orange&#95;Tec](https://github.com/StoreOrange) <sub>&#64;StoreOrange</sub> | **326** | 321 | 0 | 0 | 0 |
-| 110 | [Stephan Barker](https://github.com/sbarkerzamora) <sub>&#64;sbarkerzamora</sub> | **325** | 279 | 42 | 0 | 0 |
-| 111 | [Marat Joseph Lanza Meitchouk](https://github.com/Meitchouk) <sub>&#64;Meitchouk</sub> | **325** | 268 | 46 | 0 | 0 |
-| 112 | [Enrique Pomares](https://github.com/zeols) <sub>&#64;zeols</sub> | **320** | 240 | 73 | 0 | 0 |
-| 113 | [Reynaldo Molina](https://github.com/ReynaldoMolina) <sub>&#64;ReynaldoMolina</sub> | **317** | 313 | 0 | 0 | 0 |
-| 114 | [Misael Vanegas](https://github.com/Kanssup) <sub>&#64;Kanssup</sub> | **310** | 263 | 31 | 1 | 8 |
+| 105 | [Ernesto Inglés](https://github.com/ErnestoIngles) <sub>&#64;ErnestoIngles</sub> | **331** | 273 | 25 | 0 | 22 |
+| 106 | [⚡︎🜲𝖂іᥣᥣzׁׅ֬ᥱƙׁׅ-᥆𝖿іᥴіᥲᥣ࿐](https://github.com/WillZek) <sub>&#64;WillZek</sub> | **330** | 329 | 0 | 0 | 0 |
+| 107 | [Luis Guillermo Orozco Lazo](https://github.com/Luisorozco42) <sub>&#64;Luisorozco42</sub> | **330** | 305 | 0 | 0 | 0 |
+| 108 | [Orange&#95;Tec](https://github.com/StoreOrange) <sub>&#64;StoreOrange</sub> | **326** | 321 | 0 | 0 | 0 |
+| 109 | [Stephan Barker](https://github.com/sbarkerzamora) <sub>&#64;sbarkerzamora</sub> | **325** | 279 | 42 | 0 | 0 |
+| 110 | [Marat Joseph Lanza Meitchouk](https://github.com/Meitchouk) <sub>&#64;Meitchouk</sub> | **325** | 268 | 46 | 0 | 0 |
+| 111 | [Enrique Pomares](https://github.com/zeols) <sub>&#64;zeols</sub> | **320** | 240 | 73 | 0 | 0 |
+| 112 | [Reynaldo Molina](https://github.com/ReynaldoMolina) <sub>&#64;ReynaldoMolina</sub> | **317** | 313 | 0 | 0 | 0 |
+| 113 | [Misael Vanegas](https://github.com/Kanssup) <sub>&#64;Kanssup</sub> | **310** | 263 | 31 | 1 | 8 |
+| 114 | [David Gaitán](https://github.com/dgaitan) <sub>&#64;dgaitan</sub> | **310** | 262 | 33 | 0 | 1 |
 | 115 | [Jesser Rodriguez](https://github.com/rjez12) <sub>&#64;rjez12</sub> | **307** | 249 | 25 | 0 | 0 |
 | 116 | [FranciscoGuevara9128](https://github.com/FranciscoGuevara9128) <sub>&#64;FranciscoGuevara9128</sub> | **302** | 247 | 44 | 0 | 0 |
 | 117 | [Edgard Cuevas](https://github.com/edgardcuevas) <sub>&#64;edgardcuevas</sub> | **295** | 272 | 2 | 0 | 0 |

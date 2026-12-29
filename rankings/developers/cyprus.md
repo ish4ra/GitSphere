@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/shahules786"><img src="https://avatars.githubusercontent.com/u/25312635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahules786"><b>ikka</b></a><br><sub>&#64;shahules786</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">96</td>
 <td><sub>Terra</sub></td>
 </tr>
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,227 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 71 of 105 in round 1.
+- **Location discovery:** term 74 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

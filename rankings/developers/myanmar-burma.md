@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Hsuzarnimaung"><img src="https://avatars.githubusercontent.com/u/34119132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hsuzarnimaung"><b>Hsu Zarni Maung</b></a><br><sub>&#64;Hsuzarnimaung</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">24</td>
 <td><sub>Tamu, Myanmar</sub></td>
 </tr>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/Htetaungkyaw71"><img src="https://avatars.githubusercontent.com/u/67407815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Htetaungkyaw71"><b>Htetaungkyaw</b></a><br><sub>&#64;Htetaungkyaw71</sub></td>
 <td align="right"><b>81</b></td>
-<td align="right">128</td>
+<td align="right">121</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Fuzzworth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fuzzworth/alx_test_suite"><b>Fuzzworth/alx&#95;test&#95;suite</b></a><br><sub>ALX TEST SUITE</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>92</b></td>
 <td align="right">44</td>
 <td>Shell</td>
 </tr>
@@ -743,7 +743,7 @@
 | Dart | 4 | █▉ | 13 | #54 <a href="https://github.com/DreuDavids/Fade">DreuDavids/Fade</a> |
 | Rust | 2 | █ | 84 | #4 <a href="https://github.com/lemonxah/zestbay">lemonxah/zestbay</a> |
 | Ruby | 2 | █ | 6 | #85 <a href="https://github.com/Timbar09/Blogister">Timbar09/Blogister</a> |
-| Shell | 1 | ▌ | 93 | #3 <a href="https://github.com/Fuzzworth/alx_test_suite">Fuzzworth/alx&#95;test&#95;suite</a> |
+| Shell | 1 | ▌ | 92 | #3 <a href="https://github.com/Fuzzworth/alx_test_suite">Fuzzworth/alx&#95;test&#95;suite</a> |
 | MQL5 | 1 | ▌ | 40 | #7 <a href="https://github.com/darula-hpp/ict-ea">darula-hpp/ict-ea</a> |
 | C# | 1 | ▌ | 8 | #25 <a href="https://github.com/DogFingerStudios/saintaveline">DogFingerStudios/saintaveline</a> |
 | CSS | 1 | ▌ | 5 | #41 <a href="https://github.com/GovanDBT/Prep">GovanDBT/Prep</a> |

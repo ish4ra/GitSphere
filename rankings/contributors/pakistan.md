@@ -1157,12 +1157,12 @@
 | 313 | [Mustafa&#95;Khan](https://github.com/Mustafa475689) <sub>&#64;Mustafa475689</sub> | **277** | 259 | 0 | 0 | 0 |
 | 314 | [Ali Huzaifa](https://github.com/alihuzaifa) <sub>&#64;alihuzaifa</sub> | **277** | 142 | 62 | 0 | 56 |
 | 315 | [Sajid Mehmood Tariq](https://github.com/sajidmehmoodtariq-dev) <sub>&#64;sajidmehmoodtariq-dev</sub> | **276** | 245 | 1 | 0 | 0 |
-| 316 | [Ehtijad Ali](https://github.com/Ehtijad-Ali) <sub>&#64;Ehtijad-Ali</sub> | **276** | 239 | 5 | 0 | 0 |
-| 317 | [Junaid Farooq](https://github.com/ijunaid8989) <sub>&#64;ijunaid8989</sub> | **274** | 267 | 3 | 0 | 0 |
-| 318 | [Abdul Hai](https://github.com/maverickkhan) <sub>&#64;maverickkhan</sub> | **273** | 255 | 0 | 0 | 0 |
-| 319 | [Rasikh Ali](https://github.com/RasikhAli) <sub>&#64;RasikhAli</sub> | **273** | 246 | 2 | 0 | 0 |
-| 320 | [Muhammad Wasi](https://github.com/muhammadwasi81) <sub>&#64;muhammadwasi81</sub> | **272** | 267 | 0 | 0 | 0 |
-| 321 | [Muhammad Saqib](https://github.com/segmentationfaulter) <sub>&#64;segmentationfaulter</sub> | **272** | 238 | 10 | 0 | 13 |
+| 316 | [Junaid Farooq](https://github.com/ijunaid8989) <sub>&#64;ijunaid8989</sub> | **274** | 267 | 3 | 0 | 0 |
+| 317 | [Abdul Hai](https://github.com/maverickkhan) <sub>&#64;maverickkhan</sub> | **273** | 255 | 0 | 0 | 0 |
+| 318 | [Rasikh Ali](https://github.com/RasikhAli) <sub>&#64;RasikhAli</sub> | **273** | 246 | 2 | 0 | 0 |
+| 319 | [Muhammad Wasi](https://github.com/muhammadwasi81) <sub>&#64;muhammadwasi81</sub> | **272** | 267 | 0 | 0 | 0 |
+| 320 | [Muhammad Saqib](https://github.com/segmentationfaulter) <sub>&#64;segmentationfaulter</sub> | **272** | 238 | 10 | 0 | 13 |
+| 321 | [Ehtijad Ali](https://github.com/Ehtijad-Ali) <sub>&#64;Ehtijad-Ali</sub> | **272** | 236 | 5 | 0 | 0 |
 | 322 | [MUHAMMAD SALMAN HUSSAIN](https://github.com/mshsheikh) <sub>&#64;mshsheikh</sub> | **272** | 232 | 36 | 0 | 0 |
 | 323 | [Subhan Kaladi](https://github.com/subhankaladi) <sub>&#64;subhankaladi</sub> | **271** | 240 | 21 | 0 | 0 |
 | 324 | [Ishaq Hassan](https://github.com/ishaquehassan) <sub>&#64;ishaquehassan</sub> | **270** | 200 | 53 | 0 | 2 |

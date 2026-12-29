@@ -1043,8 +1043,8 @@
 | 207 | [Rougui Sy](https://github.com/RouguiSy) <sub>&#64;RouguiSy</sub> | **195** | 145 | 5 | 0 | 0 |
 | 208 | [David Christ NZONDE M.](https://github.com/MendasD) <sub>&#64;MendasD</sub> | **195** | 126 | 36 | 4 | 19 |
 | 209 | [THackSRT](https://github.com/THackSRT) <sub>&#64;THackSRT</sub> | **191** | 161 | 12 | 0 | 0 |
-| 210 | [Mouhamadou Fall Bah](https://github.com/mouhamadoufallBah) <sub>&#64;mouhamadoufallBah</sub> | **191** | 154 | 12 | 0 | 0 |
-| 211 | [UN JOOP](https://github.com/DiopBassirou) <sub>&#64;DiopBassirou</sub> | **190** | 179 | 0 | 0 | 0 |
+| 210 | [UN JOOP](https://github.com/DiopBassirou) <sub>&#64;DiopBassirou</sub> | **190** | 179 | 0 | 0 | 0 |
+| 211 | [Mouhamadou Fall Bah](https://github.com/mouhamadoufallBah) <sub>&#64;mouhamadoufallBah</sub> | **188** | 152 | 12 | 0 | 0 |
 | 212 | [MohamedTine](https://github.com/mohamedtine1975-droid) <sub>&#64;mohamedtine1975-droid</sub> | **188** | 147 | 5 | 0 | 0 |
 | 213 | [Nicolas Faye](https://github.com/Nixa001) <sub>&#64;Nixa001</sub> | **187** | 179 | 0 | 0 | 0 |
 | 214 | [BambaDiante](https://github.com/BambaDiante) <sub>&#64;BambaDiante</sub> | **186** | 168 | 0 | 0 | 3 |

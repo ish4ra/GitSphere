@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/logarte"><b>kamranbekirovyz/logarte</b></a><br><sub>🪵 In-app debug console and logger for Flutter</sub></td>
 <td align="right"><b>91</b></td>
-<td align="right">39</td>
+<td align="right">41</td>
 <td>Dart</td>
 </tr>
 <tr>
