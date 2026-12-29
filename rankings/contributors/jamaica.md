@@ -1150,19 +1150,19 @@
 | 306 | [Desmond Obe](https://github.com/DesmondObe) <sub>&#64;DesmondObe</sub> | **14** | 12 | 0 | 0 | 0 |
 | 307 | [Kay-Ann Green](https://github.com/Kay-Ann14) <sub>&#64;Kay-Ann14</sub> | **14** | 9 | 0 | 0 | 0 |
 | 308 | [Karlyle](https://github.com/Karlyle101) <sub>&#64;Karlyle101</sub> | **14** | 7 | 1 | 0 | 0 |
-| 309 | [Douglas A. Malcolm](https://github.com/dramalcolm) <sub>&#64;dramalcolm</sub> | **14** | 0 | 7 | 0 | 0 |
-| 310 | [Sean Knight](https://github.com/seanknght) <sub>&#64;seanknght</sub> | **13** | 13 | 0 | 0 | 0 |
-| 311 | [Mr. Laurie Ivor Leitch](https://github.com/lileitch) <sub>&#64;lileitch</sub> | **13** | 11 | 0 | 0 | 0 |
-| 312 | [Robeno](https://github.com/1Robeno) <sub>&#64;1Robeno</sub> | **13** | 11 | 0 | 0 | 0 |
-| 313 | [Orett O&#39;Reggio](https://github.com/nxlevel) <sub>&#64;nxlevel</sub> | **13** | 11 | 0 | 0 | 0 |
-| 314 | [terief Brown](https://github.com/christysimson842-del) <sub>&#64;christysimson842-del</sub> | **13** | 10 | 0 | 0 | 0 |
-| 315 | [Arnaldo Simpson](https://github.com/motiscriber) <sub>&#64;motiscriber</sub> | **13** | 10 | 0 | 0 | 0 |
-| 316 | [Kehvoi Thompson](https://github.com/kehvoi) <sub>&#64;kehvoi</sub> | **13** | 9 | 0 | 0 | 0 |
-| 317 | [Michael-Alexander McPherson](https://github.com/King-Hero) <sub>&#64;King-Hero</sub> | **13** | 8 | 2 | 0 | 0 |
-| 318 | [Akilah Johnson](https://github.com/akilah515-wq) <sub>&#64;akilah515-wq</sub> | **13** | 8 | 1 | 0 | 0 |
-| 319 | [Danielle Elizabeth Simpson](https://github.com/Danielle-UI) <sub>&#64;Danielle-UI</sub> | **13** | 7 | 3 | 0 | 0 |
-| 320 | [Nicholas Salmon](https://github.com/NickgotGitHub) <sub>&#64;NickgotGitHub</sub> | **13** | 6 | 1 | 4 | 0 |
-| 321 | [Jase-Omeileo West](https://github.com/omeileo) <sub>&#64;omeileo</sub> | **13** | 1 | 1 | 0 | 0 |
+| 309 | [Jase-Omeileo West](https://github.com/omeileo) <sub>&#64;omeileo</sub> | **14** | 1 | 1 | 0 | 0 |
+| 310 | [Douglas A. Malcolm](https://github.com/dramalcolm) <sub>&#64;dramalcolm</sub> | **14** | 0 | 7 | 0 | 0 |
+| 311 | [Sean Knight](https://github.com/seanknght) <sub>&#64;seanknght</sub> | **13** | 13 | 0 | 0 | 0 |
+| 312 | [Mr. Laurie Ivor Leitch](https://github.com/lileitch) <sub>&#64;lileitch</sub> | **13** | 11 | 0 | 0 | 0 |
+| 313 | [Robeno](https://github.com/1Robeno) <sub>&#64;1Robeno</sub> | **13** | 11 | 0 | 0 | 0 |
+| 314 | [Orett O&#39;Reggio](https://github.com/nxlevel) <sub>&#64;nxlevel</sub> | **13** | 11 | 0 | 0 | 0 |
+| 315 | [terief Brown](https://github.com/christysimson842-del) <sub>&#64;christysimson842-del</sub> | **13** | 10 | 0 | 0 | 0 |
+| 316 | [Arnaldo Simpson](https://github.com/motiscriber) <sub>&#64;motiscriber</sub> | **13** | 10 | 0 | 0 | 0 |
+| 317 | [Kehvoi Thompson](https://github.com/kehvoi) <sub>&#64;kehvoi</sub> | **13** | 9 | 0 | 0 | 0 |
+| 318 | [Michael-Alexander McPherson](https://github.com/King-Hero) <sub>&#64;King-Hero</sub> | **13** | 8 | 2 | 0 | 0 |
+| 319 | [Akilah Johnson](https://github.com/akilah515-wq) <sub>&#64;akilah515-wq</sub> | **13** | 8 | 1 | 0 | 0 |
+| 320 | [Danielle Elizabeth Simpson](https://github.com/Danielle-UI) <sub>&#64;Danielle-UI</sub> | **13** | 7 | 3 | 0 | 0 |
+| 321 | [Nicholas Salmon](https://github.com/NickgotGitHub) <sub>&#64;NickgotGitHub</sub> | **13** | 6 | 1 | 4 | 0 |
 | 322 | [MistergloKin](https://github.com/MistergloKin243) <sub>&#64;MistergloKin243</sub> | **12** | 12 | 0 | 0 | 0 |
 | 323 | [ghostofnagasaki](https://github.com/ghostofnagasaki) <sub>&#64;ghostofnagasaki</sub> | **12** | 11 | 0 | 0 | 0 |
 | 324 | [J&#95;](https://github.com/jammelOSjohnson) <sub>&#64;jammelOSjohnson</sub> | **12** | 11 | 0 | 0 | 0 |

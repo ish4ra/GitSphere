@@ -1050,26 +1050,26 @@
 | 214 | [Anita Otoo](https://github.com/anitae20) <sub>&#64;anitae20</sub> | **53** | 48 | 0 | 0 | 0 |
 | 215 | [T.Madziyire](https://github.com/Rice-paddy) <sub>&#64;Rice-paddy</sub> | **53** | 48 | 0 | 0 | 0 |
 | 216 | [Immaculata Emmanuel](https://github.com/E-immaculata) <sub>&#64;E-immaculata</sub> | **53** | 44 | 3 | 0 | 0 |
-| 217 | [Tanoo Joyekurun](https://github.com/tanoojoy) <sub>&#64;tanoojoy</sub> | **52** | 41 | 0 | 1 | 0 |
-| 218 | [Anas](https://github.com/anas7p) <sub>&#64;anas7p</sub> | **51** | 50 | 0 | 0 | 0 |
-| 219 | [Pawan Kshetri](https://github.com/Pawankshetri11) <sub>&#64;Pawankshetri11</sub> | **51** | 42 | 0 | 0 | 0 |
-| 220 | [Chris Fraser](https://github.com/chrisfraser) <sub>&#64;chrisfraser</sub> | **51** | 34 | 3 | 0 | 1 |
-| 221 | [Hauwa Abubakar](https://github.com/HoneyHauwa) <sub>&#64;HoneyHauwa</sub> | **50** | 45 | 0 | 0 | 0 |
-| 222 | [Prashant Jatoo](https://github.com/Beginner50) <sub>&#64;Beginner50</sub> | **49** | 48 | 0 | 0 | 1 |
-| 223 | [Hemwunt Khadun](https://github.com/Hemant-khadun) <sub>&#64;Hemant-khadun</sub> | **49** | 46 | 0 | 0 | 0 |
-| 224 | [Salman Kootoobally](https://github.com/salmxnz) <sub>&#64;salmxnz</sub> | **48** | 41 | 0 | 0 | 0 |
-| 225 | [Teslas World](https://github.com/teslasworld) <sub>&#64;teslasworld</sub> | **48** | 38 | 7 | 1 | 0 |
-| 226 | [Manoa Razanajatovo](https://github.com/raz-manoa) <sub>&#64;raz-manoa</sub> | **47** | 42 | 0 | 0 | 0 |
-| 227 | [Pamela Nothando](https://github.com/PamelaNMM) <sub>&#64;PamelaNMM</sub> | **47** | 40 | 0 | 0 | 0 |
-| 228 | [Ketty Poinen](https://github.com/kettypoinen) <sub>&#64;kettypoinen</sub> | **47** | 40 | 0 | 0 | 0 |
-| 229 | [Alexandre Pigeot](https://github.com/alexandrepigeot) <sub>&#64;alexandrepigeot</sub> | **46** | 44 | 0 | 0 | 0 |
-| 230 | [Yudish Beeharry](https://github.com/yudishbeeharry) <sub>&#64;yudishbeeharry</sub> | **46** | 42 | 0 | 0 | 0 |
-| 231 | [Maminirina 🌵](https://github.com/AmbiNtsoah) <sub>&#64;AmbiNtsoah</sub> | **46** | 36 | 7 | 0 | 0 |
-| 232 | [ibocus](https://github.com/ibocus) <sub>&#64;ibocus</sub> | **46** | 32 | 0 | 0 | 2 |
-| 233 | [Gregory Sababady](https://github.com/gregorysababady) <sub>&#64;gregorysababady</sub> | **45** | 44 | 0 | 0 | 0 |
-| 234 | [Amin Al-Ali Al-Darwish](https://github.com/aminalali8) <sub>&#64;aminalali8</sub> | **45** | 42 | 1 | 0 | 0 |
-| 235 | [Trouble Mutuva](https://github.com/troublemutuva) <sub>&#64;troublemutuva</sub> | **45** | 38 | 0 | 0 | 0 |
-| 236 | [Chittesh Sham](https://github.com/shamchittesh) <sub>&#64;shamchittesh</sub> | **44** | 38 | 1 | 0 | 0 |
+| 217 | [Trouble Mutuva](https://github.com/troublemutuva) <sub>&#64;troublemutuva</sub> | **52** | 44 | 0 | 0 | 0 |
+| 218 | [Tanoo Joyekurun](https://github.com/tanoojoy) <sub>&#64;tanoojoy</sub> | **52** | 41 | 0 | 1 | 0 |
+| 219 | [Anas](https://github.com/anas7p) <sub>&#64;anas7p</sub> | **51** | 50 | 0 | 0 | 0 |
+| 220 | [Pawan Kshetri](https://github.com/Pawankshetri11) <sub>&#64;Pawankshetri11</sub> | **51** | 42 | 0 | 0 | 0 |
+| 221 | [Chris Fraser](https://github.com/chrisfraser) <sub>&#64;chrisfraser</sub> | **51** | 34 | 3 | 0 | 1 |
+| 222 | [Hauwa Abubakar](https://github.com/HoneyHauwa) <sub>&#64;HoneyHauwa</sub> | **50** | 45 | 0 | 0 | 0 |
+| 223 | [Chittesh Sham](https://github.com/shamchittesh) <sub>&#64;shamchittesh</sub> | **50** | 42 | 1 | 0 | 1 |
+| 224 | [Prashant Jatoo](https://github.com/Beginner50) <sub>&#64;Beginner50</sub> | **49** | 48 | 0 | 0 | 1 |
+| 225 | [Hemwunt Khadun](https://github.com/Hemant-khadun) <sub>&#64;Hemant-khadun</sub> | **49** | 46 | 0 | 0 | 0 |
+| 226 | [ibocus](https://github.com/ibocus) <sub>&#64;ibocus</sub> | **49** | 33 | 1 | 0 | 2 |
+| 227 | [Salman Kootoobally](https://github.com/salmxnz) <sub>&#64;salmxnz</sub> | **48** | 41 | 0 | 0 | 0 |
+| 228 | [Teslas World](https://github.com/teslasworld) <sub>&#64;teslasworld</sub> | **48** | 38 | 7 | 1 | 0 |
+| 229 | [Manoa Razanajatovo](https://github.com/raz-manoa) <sub>&#64;raz-manoa</sub> | **47** | 42 | 0 | 0 | 0 |
+| 230 | [Pamela Nothando](https://github.com/PamelaNMM) <sub>&#64;PamelaNMM</sub> | **47** | 40 | 0 | 0 | 0 |
+| 231 | [Ketty Poinen](https://github.com/kettypoinen) <sub>&#64;kettypoinen</sub> | **47** | 40 | 0 | 0 | 0 |
+| 232 | [Alexandre Pigeot](https://github.com/alexandrepigeot) <sub>&#64;alexandrepigeot</sub> | **46** | 44 | 0 | 0 | 0 |
+| 233 | [Yudish Beeharry](https://github.com/yudishbeeharry) <sub>&#64;yudishbeeharry</sub> | **46** | 42 | 0 | 0 | 0 |
+| 234 | [Maminirina 🌵](https://github.com/AmbiNtsoah) <sub>&#64;AmbiNtsoah</sub> | **46** | 36 | 7 | 0 | 0 |
+| 235 | [Gregory Sababady](https://github.com/gregorysababady) <sub>&#64;gregorysababady</sub> | **45** | 44 | 0 | 0 | 0 |
+| 236 | [Amin Al-Ali Al-Darwish](https://github.com/aminalali8) <sub>&#64;aminalali8</sub> | **45** | 42 | 1 | 0 | 0 |
 | 237 | [Azhar Paraouty](https://github.com/azhar-paraouty) <sub>&#64;azhar-paraouty</sub> | **44** | 37 | 0 | 0 | 0 |
 | 238 | [Yasir Auleear](https://github.com/yasirmx) <sub>&#64;yasirmx</sub> | **44** | 19 | 22 | 0 | 0 |
 | 239 | [Jordy](https://github.com/JorCoded) <sub>&#64;JorCoded</sub> | **43** | 31 | 0 | 0 | 0 |

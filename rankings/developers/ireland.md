@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/pbatard"><img src="https://avatars.githubusercontent.com/u/1206968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pbatard"><b>Pete Batard</b></a><br><sub>&#64;pbatard</sub></td>
-<td align="right"><b>3,799</b></td>
+<td align="right"><b>3,800</b></td>
 <td align="right">64</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/tashfeenahmed"><img src="https://avatars.githubusercontent.com/u/9307356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tashfeenahmed"><b>Tashfeen</b></a><br><sub>&#64;tashfeenahmed</sub></td>
-<td align="right"><b>2,902</b></td>
+<td align="right"><b>2,916</b></td>
 <td align="right">45</td>
 <td><sub>Dublin</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/joreilly"><img src="https://avatars.githubusercontent.com/u/6302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joreilly"><b>John O&#39;Reilly</b></a><br><sub>&#64;joreilly</sub></td>
-<td align="right"><b>2,532</b></td>
+<td align="right"><b>2,531</b></td>
 <td align="right">67</td>
 <td><sub>Galway, Ireland</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Hstkj23"><img src="https://avatars.githubusercontent.com/u/86565570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hstkj23"><b>Hase</b></a><br><sub>&#64;Hstkj23</sub></td>
-<td align="right"><b>1,268</b></td>
+<td align="right"><b>1,269</b></td>
 <td align="right">56</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/arp242"><img src="https://avatars.githubusercontent.com/u/1032692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arp242"><b>Martin Tournoij</b></a><br><sub>&#64;arp242</sub></td>
-<td align="right"><b>1,063</b></td>
+<td align="right"><b>1,062</b></td>
 <td align="right">142</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/guibranco"><img src="https://avatars.githubusercontent.com/u/3362854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guibranco"><b>Guilherme Branco Stracini</b></a><br><sub>&#64;guibranco</sub></td>
-<td align="right"><b>927</b></td>
+<td align="right"><b>930</b></td>
 <td align="right">89</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/azjezz"><img src="https://avatars.githubusercontent.com/u/29315886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azjezz"><b>Seifeddine Gmati</b></a><br><sub>&#64;azjezz</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>467</b></td>
 <td align="right">172</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,455 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

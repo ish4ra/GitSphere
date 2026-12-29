@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ismaely"><img src="https://avatars.githubusercontent.com/u/14112690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismaely"><b>Gunza Ismael</b></a><br><sub>&#64;ismaely</sub></td>
-<td align="right"><b>1,112</b></td>
+<td align="right"><b>1,109</b></td>
 <td align="right">29</td>
 <td><sub>Luanda - Angola</sub></td>
 </tr>
@@ -1326,9 +1326,9 @@
 | 676 | [Augusto André](https://github.com/AugustoAndre) <sub>&#64;AugustoAndre</sub> | **10** | 10 | <sub>Angola</sub> |
 | 677 | [Tomás Rita](https://github.com/TomasRita) <sub>&#64;TomasRita</sub> | **10** | 9 | <sub>Luanda</sub> |
 | 678 | [Emanuel André](https://github.com/VanadioAndre) <sub>&#64;VanadioAndre</sub> | **10** | 9 | <sub>Angola, Luanda</sub> |
-| 679 | [Kudika Digital](https://github.com/kudikadigital) <sub>&#64;kudikadigital</sub> | **10** | 8 | <sub>Luanda, Angola</sub> |
-| 680 | [Pedro Mbote](https://github.com/mbote) <sub>&#64;mbote</sub> | **10** | 8 | <sub>Luanda, Angola</sub> |
-| 681 | [Renato Malebo](https://github.com/Renatomalebo10) <sub>&#64;Renatomalebo10</sub> | **10** | 8 | <sub>Luanda, Angola</sub> |
+| 679 | [Pedro Mbote](https://github.com/mbote) <sub>&#64;mbote</sub> | **10** | 8 | <sub>Luanda, Angola</sub> |
+| 680 | [Renato Malebo](https://github.com/Renatomalebo10) <sub>&#64;Renatomalebo10</sub> | **10** | 8 | <sub>Luanda, Angola</sub> |
+| 681 | [Kudika Digital](https://github.com/kudikadigital) <sub>&#64;kudikadigital</sub> | **10** | 7 | <sub>Luanda, Angola</sub> |
 | 682 | [Lauro Silva](https://github.com/LauroSilva) <sub>&#64;LauroSilva</sub> | **10** | 6 | <sub>Luanda - Angola</sub> |
 | 683 | [André Luemba](https://github.com/Andreeluemba) <sub>&#64;Andreeluemba</sub> | **10** | 5 | <sub>Luanda</sub> |
 | 684 | [Cândido Ucuahamba](https://github.com/ceejay-dev) <sub>&#64;ceejay-dev</sub> | **10** | 5 | <sub>Angola</sub> |

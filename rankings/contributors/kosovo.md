@@ -1063,11 +1063,11 @@
 | 227 | [Meriton Pylla](https://github.com/MeritonPylla) <sub>&#64;MeritonPylla</sub> | **50** | 17 | 3 | 29 | 0 |
 | 228 | [Drilon Ibrahimi](https://github.com/drilonibrahimi) <sub>&#64;drilonibrahimi</sub> | **50** | 0 | 49 | 0 | 0 |
 | 229 | [Art Jashari](https://github.com/Art-Jashari) <sub>&#64;Art-Jashari</sub> | **49** | 47 | 0 | 0 | 0 |
-| 230 | [Altin Pajaziti](https://github.com/AltinPajaziti) <sub>&#64;AltinPajaziti</sub> | **49** | 45 | 2 | 0 | 0 |
-| 231 | [Valir Goga](https://github.com/Valirgoga) <sub>&#64;Valirgoga</sub> | **49** | 37 | 11 | 0 | 0 |
+| 230 | [Valir Goga](https://github.com/Valirgoga) <sub>&#64;Valirgoga</sub> | **49** | 37 | 11 | 0 | 0 |
+| 231 | [Artan Ramanaj](https://github.com/artanramanaj) <sub>&#64;artanramanaj</sub> | **48** | 44 | 1 | 0 | 0 |
 | 232 | [Enis Popovic](https://github.com/EnisPopoviq) <sub>&#64;EnisPopoviq</sub> | **48** | 13 | 1 | 0 | 26 |
-| 233 | [Era Beqiri](https://github.com/erabeqirii) <sub>&#64;erabeqirii</sub> | **46** | 44 | 0 | 0 | 0 |
-| 234 | [Artan Ramanaj](https://github.com/artanramanaj) <sub>&#64;artanramanaj</sub> | **46** | 42 | 1 | 0 | 0 |
+| 233 | [Altin Pajaziti](https://github.com/AltinPajaziti) <sub>&#64;AltinPajaziti</sub> | **47** | 43 | 2 | 0 | 0 |
+| 234 | [Era Beqiri](https://github.com/erabeqirii) <sub>&#64;erabeqirii</sub> | **46** | 44 | 0 | 0 | 0 |
 | 235 | [Enis Hyseni](https://github.com/enishyseni) <sub>&#64;enishyseni</sub> | **46** | 41 | 1 | 0 | 0 |
 | 236 | [Altina](https://github.com/AltinaSaraci) <sub>&#64;AltinaSaraci</sub> | **46** | 41 | 0 | 0 | 1 |
 | 237 | [Visar Duraku](https://github.com/visar63) <sub>&#64;visar63</sub> | **46** | 39 | 0 | 0 | 0 |

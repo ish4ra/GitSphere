@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 831</sub> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 832</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>831</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;148k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>832</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;148k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MT.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–831
+### Ranks 101–832
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1604,7 +1604,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 751–831</b></summary>
+<summary><b>Ranks 751–832</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1662,33 +1662,34 @@
 | 802 | [ProjectGenV](https://github.com/ProjectGenV) <sub>&#64;ProjectGenV</sub> | **1** | 0 | 0 | 0 | 0 |
 | 803 | [Liam](https://github.com/RipBob) <sub>&#64;RipBob</sub> | **1** | 0 | 0 | 0 | 0 |
 | 804 | [Ruben Mamo](https://github.com/rubenmamo) <sub>&#64;rubenmamo</sub> | **1** | 0 | 0 | 0 | 1 |
-| 805 | [Adrian Mizzi](https://github.com/adrianmizzi) <sub>&#64;adrianmizzi</sub> | **1** | 0 | 0 | 0 | 1 |
-| 806 | [Roberta Buhagiar](https://github.com/anotheroberta) <sub>&#64;anotheroberta</sub> | **1** | 0 | 0 | 0 | 0 |
-| 807 | [Clive Ciappara](https://github.com/ciappara) <sub>&#64;ciappara</sub> | **1** | 0 | 0 | 0 | 0 |
-| 808 | [Dave Calleja](https://github.com/dave-calleja) <sub>&#64;dave-calleja</sub> | **1** | 0 | 0 | 0 | 0 |
-| 809 | [Jonathan A.](https://github.com/Jonathanmzd) <sub>&#64;Jonathanmzd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 810 | [Jonathan Mallia](https://github.com/jonimatix) <sub>&#64;jonimatix</sub> | **1** | 0 | 0 | 0 | 0 |
-| 811 | [Jonathan Bernard Pace](https://github.com/jpace-cloud) <sub>&#64;jpace-cloud</sub> | **1** | 0 | 0 | 0 | 1 |
-| 812 | [Alexander Mifsud](https://github.com/Knave-De-Coeur) <sub>&#64;Knave-De-Coeur</sub> | **1** | 0 | 0 | 0 | 0 |
-| 813 | [luca-giardina](https://github.com/luca-giardina) <sub>&#64;luca-giardina</sub> | **1** | 0 | 0 | 0 | 1 |
-| 814 | [Maria Aquilina](https://github.com/Mar1E21) <sub>&#64;Mar1E21</sub> | **1** | 0 | 0 | 0 | 0 |
-| 815 | [Mirko](https://github.com/mirko-tech) <sub>&#64;mirko-tech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 816 | [soulaax](https://github.com/Soulaax) <sub>&#64;Soulaax</sub> | **1** | 0 | 0 | 0 | 0 |
-| 817 | [Stephen Demanuele](https://github.com/StephenDemanuele) <sub>&#64;StephenDemanuele</sub> | **1** | 0 | 0 | 1 | 0 |
-| 818 | [Zachary DeMarco](https://github.com/Totalgeek9224) <sub>&#64;Totalgeek9224</sub> | **1** | 0 | 0 | 0 | 0 |
-| 819 | [Botsh3lo&#95;](https://github.com/BotsheloDiale) <sub>&#64;BotsheloDiale</sub> | **1** | 0 | 1 | 0 | 0 |
-| 820 | [Cesar-Ta-Bo-ne](https://github.com/Cesar-Ta-Bo-ne) <sub>&#64;Cesar-Ta-Bo-ne</sub> | **1** | 0 | 0 | 0 | 0 |
-| 821 | [Cosmin Paul Gherghel](https://github.com/cosmingherghel) <sub>&#64;cosmingherghel</sub> | **1** | 0 | 0 | 0 | 0 |
-| 822 | [Damjan Momirovski](https://github.com/damcemomirce) <sub>&#64;damcemomirce</sub> | **1** | 0 | 0 | 0 | 0 |
-| 823 | [Emilio](https://github.com/diver2) <sub>&#64;diver2</sub> | **1** | 0 | 0 | 0 | 0 |
-| 824 | [Egor Yaschenko](https://github.com/eydeveloper) <sub>&#64;eydeveloper</sub> | **1** | 0 | 0 | 0 | 0 |
-| 825 | [Freddy Rivera](https://github.com/gotenlica) <sub>&#64;gotenlica</sub> | **1** | 0 | 0 | 0 | 0 |
-| 826 | [Marek Hirschner](https://github.com/MarekHir) <sub>&#64;MarekHir</sub> | **1** | 0 | 0 | 0 | 0 |
-| 827 | [Stefan Badenhorst](https://github.com/maudrid) <sub>&#64;maudrid</sub> | **1** | 0 | 0 | 0 | 0 |
-| 828 | [Mike Broughton](https://github.com/MikePVBroughton) <sub>&#64;MikePVBroughton</sub> | **1** | 0 | 0 | 0 | 1 |
-| 829 | [Moddinu](https://github.com/Moddinu) <sub>&#64;Moddinu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 830 | [Malcolm D. Tanti](https://github.com/mtanti95) <sub>&#64;mtanti95</sub> | **1** | 0 | 0 | 0 | 0 |
-| 831 | [rtpoz](https://github.com/rtpoz) <sub>&#64;rtpoz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 805 | [Whitney-MBS](https://github.com/Whitn3y-mbs) <sub>&#64;Whitn3y-mbs</sub> | **1** | 0 | 0 | 0 | 0 |
+| 806 | [Adrian Mizzi](https://github.com/adrianmizzi) <sub>&#64;adrianmizzi</sub> | **1** | 0 | 0 | 0 | 1 |
+| 807 | [Roberta Buhagiar](https://github.com/anotheroberta) <sub>&#64;anotheroberta</sub> | **1** | 0 | 0 | 0 | 0 |
+| 808 | [Clive Ciappara](https://github.com/ciappara) <sub>&#64;ciappara</sub> | **1** | 0 | 0 | 0 | 0 |
+| 809 | [Dave Calleja](https://github.com/dave-calleja) <sub>&#64;dave-calleja</sub> | **1** | 0 | 0 | 0 | 0 |
+| 810 | [Jonathan A.](https://github.com/Jonathanmzd) <sub>&#64;Jonathanmzd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 811 | [Jonathan Mallia](https://github.com/jonimatix) <sub>&#64;jonimatix</sub> | **1** | 0 | 0 | 0 | 0 |
+| 812 | [Jonathan Bernard Pace](https://github.com/jpace-cloud) <sub>&#64;jpace-cloud</sub> | **1** | 0 | 0 | 0 | 1 |
+| 813 | [Alexander Mifsud](https://github.com/Knave-De-Coeur) <sub>&#64;Knave-De-Coeur</sub> | **1** | 0 | 0 | 0 | 0 |
+| 814 | [luca-giardina](https://github.com/luca-giardina) <sub>&#64;luca-giardina</sub> | **1** | 0 | 0 | 0 | 1 |
+| 815 | [Maria Aquilina](https://github.com/Mar1E21) <sub>&#64;Mar1E21</sub> | **1** | 0 | 0 | 0 | 0 |
+| 816 | [Mirko](https://github.com/mirko-tech) <sub>&#64;mirko-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 817 | [soulaax](https://github.com/Soulaax) <sub>&#64;Soulaax</sub> | **1** | 0 | 0 | 0 | 0 |
+| 818 | [Stephen Demanuele](https://github.com/StephenDemanuele) <sub>&#64;StephenDemanuele</sub> | **1** | 0 | 0 | 1 | 0 |
+| 819 | [Zachary DeMarco](https://github.com/Totalgeek9224) <sub>&#64;Totalgeek9224</sub> | **1** | 0 | 0 | 0 | 0 |
+| 820 | [Botsh3lo&#95;](https://github.com/BotsheloDiale) <sub>&#64;BotsheloDiale</sub> | **1** | 0 | 1 | 0 | 0 |
+| 821 | [Cesar-Ta-Bo-ne](https://github.com/Cesar-Ta-Bo-ne) <sub>&#64;Cesar-Ta-Bo-ne</sub> | **1** | 0 | 0 | 0 | 0 |
+| 822 | [Cosmin Paul Gherghel](https://github.com/cosmingherghel) <sub>&#64;cosmingherghel</sub> | **1** | 0 | 0 | 0 | 0 |
+| 823 | [Damjan Momirovski](https://github.com/damcemomirce) <sub>&#64;damcemomirce</sub> | **1** | 0 | 0 | 0 | 0 |
+| 824 | [Emilio](https://github.com/diver2) <sub>&#64;diver2</sub> | **1** | 0 | 0 | 0 | 0 |
+| 825 | [Egor Yaschenko](https://github.com/eydeveloper) <sub>&#64;eydeveloper</sub> | **1** | 0 | 0 | 0 | 0 |
+| 826 | [Freddy Rivera](https://github.com/gotenlica) <sub>&#64;gotenlica</sub> | **1** | 0 | 0 | 0 | 0 |
+| 827 | [Marek Hirschner](https://github.com/MarekHir) <sub>&#64;MarekHir</sub> | **1** | 0 | 0 | 0 | 0 |
+| 828 | [Stefan Badenhorst](https://github.com/maudrid) <sub>&#64;maudrid</sub> | **1** | 0 | 0 | 0 | 0 |
+| 829 | [Mike Broughton](https://github.com/MikePVBroughton) <sub>&#64;MikePVBroughton</sub> | **1** | 0 | 0 | 0 | 1 |
+| 830 | [Moddinu](https://github.com/Moddinu) <sub>&#64;Moddinu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 831 | [Malcolm D. Tanti](https://github.com/mtanti95) <sub>&#64;mtanti95</sub> | **1** | 0 | 0 | 0 | 0 |
+| 832 | [rtpoz](https://github.com/rtpoz) <sub>&#64;rtpoz</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1752,7 +1753,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,382 of 1,549 discovered developers (167 awaiting measurement).
+- **Measured:** 1,392 of 1,549 discovered developers (157 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

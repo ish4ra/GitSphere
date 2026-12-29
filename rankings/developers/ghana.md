@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ortonb110"><img src="https://avatars.githubusercontent.com/u/32983314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ortonb110"><b>Bright Kobe Orton</b></a><br><sub>&#64;ortonb110</sub></td>
-<td align="right"><b>1,575</b></td>
-<td align="right">136</td>
+<td align="right"><b>1,576</b></td>
+<td align="right">137</td>
 <td><sub>Accra Ghana</sub></td>
 </tr>
 <tr>
@@ -899,11 +899,11 @@
 | 257 | [Jason Quist](https://github.com/Jasiel-Stark8) <sub>&#64;Jasiel-Stark8</sub> | **68** | 54 | <sub>Accra, Ghana</sub> |
 | 258 | [Isaac Wilson](https://github.com/wisac) <sub>&#64;wisac</sub> | **68** | 45 | <sub>Ghana</sub> |
 | 259 | [Nuks Winfred](https://github.com/Winfredo) <sub>&#64;Winfredo</sub> | **68** | 44 | <sub>Accra, Ghana</sub> |
-| 260 | [Tandoh Anthony Nwi-Ackah](https://github.com/TandohAnthonyNwiAckah) <sub>&#64;TandohAnthonyNwiAckah</sub> | **67** | 96 | <sub>Ghana</sub> |
-| 261 | [Gerhardt](https://github.com/datgerhardt) <sub>&#64;datgerhardt</sub> | **67** | 68 | <sub>Ghana</sub> |
-| 262 | [Joshua Nyarko Boateng](https://github.com/josh-boat365) <sub>&#64;josh-boat365</sub> | **67** | 64 | <sub>Accra-Ghana</sub> |
-| 263 | [Richman Clifford Jr](https://github.com/Larriche) <sub>&#64;Larriche</sub> | **67** | 48 | <sub>Kumasi, Ghana</sub> |
-| 264 | [Laud B](https://github.com/laudb) <sub>&#64;laudb</sub> | **67** | 40 | <sub>Ghana</sub> |
+| 260 | [Laud B](https://github.com/laudb) <sub>&#64;laudb</sub> | **68** | 40 | <sub>Ghana</sub> |
+| 261 | [Tandoh Anthony Nwi-Ackah](https://github.com/TandohAnthonyNwiAckah) <sub>&#64;TandohAnthonyNwiAckah</sub> | **67** | 96 | <sub>Ghana</sub> |
+| 262 | [Gerhardt](https://github.com/datgerhardt) <sub>&#64;datgerhardt</sub> | **67** | 68 | <sub>Ghana</sub> |
+| 263 | [Joshua Nyarko Boateng](https://github.com/josh-boat365) <sub>&#64;josh-boat365</sub> | **67** | 64 | <sub>Accra-Ghana</sub> |
+| 264 | [Richman Clifford Jr](https://github.com/Larriche) <sub>&#64;Larriche</sub> | **67** | 48 | <sub>Kumasi, Ghana</sub> |
 | 265 | [Prince Letsyo](https://github.com/Prince-Letsyo) <sub>&#64;Prince-Letsyo</sub> | **67** | 38 | <sub>Accra, Ghana</sub> |
 | 266 | [Code-Mole](https://github.com/Code-Mole) <sub>&#64;Code-Mole</sub> | **67** | 31 | <sub>SUNYANI,GHANA</sub> |
 | 267 | [Shafiu Ibn Yushawu](https://github.com/shafiuyushawu) <sub>&#64;shafiuyushawu</sub> | **66** | 77 | <sub>Ghana, Accra</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,420 attributed developers are tracked; the cutoff is 22 followers.
+- Organizations are excluded. 2,414 attributed developers are tracked; the cutoff is 22 followers.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

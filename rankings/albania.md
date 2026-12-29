@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 961</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 966</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/Orest-Z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orest-Z/OmniCam"><b>Orest-Z/OmniCam</b></a><br><sub>Use your phone as a webcam on Windows — a virtual camera fed by your phone&#39;s browser over your own Wi-Fi. Nothing to in…</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">11</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/timfayz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timfayz/pretty"><b>timfayz/pretty</b></a><br><sub>Pretty printer for arbitrary data structures in Zig.</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">14</td>
 <td>Zig</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/Orest-Z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orest-Z/OmniCam"><b>Orest-Z/OmniCam</b></a><br><sub>Use your phone as a webcam on Windows — a virtual camera fed by your phone&#39;s browser over your own Wi-Fi. Nothing to in…</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">10</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -750,7 +750,7 @@
 | Kotlin | 1 | ▌ | 12k | #1 <a href="https://github.com/deniscerri/ytdlnis">deniscerri/ytdlnis</a> |
 | Elixir | 1 | ▌ | 424 | #13 <a href="https://github.com/Zatvobor/tirexs">Zatvobor/tirexs</a> |
 | Nix | 1 | ▌ | 229 | #20 <a href="https://github.com/Baitinq/nixos-config">Baitinq/nixos-config</a> |
-| Zig | 1 | ▌ | 105 | #33 <a href="https://github.com/timfayz/pretty">timfayz/pretty</a> |
+| Zig | 1 | ▌ | 105 | #34 <a href="https://github.com/timfayz/pretty">timfayz/pretty</a> |
 | Common Lisp | 1 | ▌ | 62 | #48 <a href="https://github.com/adlai/scalpl">adlai/scalpl</a> |
 | HCL | 1 | ▌ | 38 | #76 <a href="https://github.com/zeroabsolute/Terraform-AWS-ECS">zeroabsolute/Terraform-AWS-ECS</a> |
 | Dart | 1 | ▌ | 29 | #89 <a href="https://github.com/mario-neb/diyflutter">mario-neb/diyflutter</a> |

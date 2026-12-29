@@ -25,42 +25,42 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Ambesawi"><img src="https://avatars.githubusercontent.com/u/117799650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ambesawi"><b>Aman Brhane</b></a><br><sub>&#64;Ambesawi</sub></td>
-<td align="right"><b>3,606</b></td>
+<td align="right"><b>3,600</b></td>
 <td align="right">62</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yonana-sahile"><img src="https://avatars.githubusercontent.com/u/196822720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yonana-sahile"><b>Yonas Sahile Weldetsadik</b></a><br><sub>&#64;yonana-sahile</sub></td>
-<td align="right"><b>3,449</b></td>
+<td align="right"><b>3,440</b></td>
 <td align="right">15</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Makitey"><img src="https://avatars.githubusercontent.com/u/125828184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makitey"><b>Makda Abraham</b></a><br><sub>&#64;Makitey</sub></td>
-<td align="right"><b>2,844</b></td>
+<td align="right"><b>2,839</b></td>
 <td align="right">14</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Emakiflom"><img src="https://avatars.githubusercontent.com/u/125467587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emakiflom"><b>Aman Kflom</b></a><br><sub>&#64;Emakiflom</sub></td>
-<td align="right"><b>2,583</b></td>
+<td align="right"><b>2,578</b></td>
 <td align="right">38</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Ruth12mak"><img src="https://avatars.githubusercontent.com/u/120684326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ruth12mak"><b>Ruth Simon</b></a><br><sub>&#64;Ruth12mak</sub></td>
-<td align="right"><b>2,229</b></td>
+<td align="right"><b>2,225</b></td>
 <td align="right">14</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/game-ale"><img src="https://avatars.githubusercontent.com/u/186712687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/game-ale"><b>Gemechu Alemu Bedasa</b></a><br><sub>&#64;game-ale</sub></td>
-<td align="right"><b>1,639</b></td>
+<td align="right"><b>1,637</b></td>
 <td align="right">54</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Yonatankinfe"><img src="https://avatars.githubusercontent.com/u/158090444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yonatankinfe"><b>Yonatan Kinfe</b></a><br><sub>&#64;Yonatankinfe</sub></td>
-<td align="right"><b>1,178</b></td>
+<td align="right"><b>1,171</b></td>
 <td align="right">71</td>
 <td><sub>Ethiopia/Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/bayisagit"><img src="https://avatars.githubusercontent.com/u/162313260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayisagit"><b>Bayisa Daba</b></a><br><sub>&#64;bayisagit</sub></td>
-<td align="right"><b>1,122</b></td>
+<td align="right"><b>1,123</b></td>
 <td align="right">50</td>
 <td><sub>Addis Ababa Ethiopia</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Nathanage3"><img src="https://avatars.githubusercontent.com/u/118963179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nathanage3"><b>Nathan Hailu</b></a><br><sub>&#64;Nathanage3</sub></td>
-<td align="right"><b>1,090</b></td>
+<td align="right"><b>1,085</b></td>
 <td align="right">43</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>

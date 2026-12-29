@@ -1038,24 +1038,24 @@
 | 202 | [John KATIN](https://github.com/JOHN-gif1224) <sub>&#64;JOHN-gif1224</sub> | **93** | 67 | 1 | 0 | 1 |
 | 203 | [ADUKPO Kodzovi](https://github.com/justinadukpo92-boop) <sub>&#64;justinadukpo92-boop</sub> | **93** | 58 | 28 | 0 | 0 |
 | 204 | [Ludovic Hl](https://github.com/Ludovic130) <sub>&#64;Ludovic130</sub> | **93** | 24 | 0 | 0 | 0 |
-| 205 | [Kafui Charbel EKLU](https://github.com/kafuicharbeleklu) <sub>&#64;kafuicharbeleklu</sub> | **91** | 90 | 0 | 0 | 0 |
-| 206 | [Fortuné S.E.S. ADJAGBA](https://github.com/adjagbafortune) <sub>&#64;adjagbafortune</sub> | **91** | 71 | 7 | 0 | 1 |
-| 207 | [Emmanuel Houndjinou](https://github.com/HKEmmanuel) <sub>&#64;HKEmmanuel</sub> | **89** | 86 | 0 | 0 | 0 |
-| 208 | [DIARRA Mamadou](https://github.com/afrocodeur) <sub>&#64;afrocodeur</sub> | **89** | 82 | 5 | 0 | 0 |
-| 209 | [KONDOH kokouvi Emmanuel](https://github.com/emmanuel-le-noble) <sub>&#64;emmanuel-le-noble</sub> | **89** | 81 | 0 | 0 | 0 |
-| 210 | [thibaut](https://github.com/thibaut7) <sub>&#64;thibaut7</sub> | **89** | 67 | 1 | 0 | 15 |
+| 205 | [thibaut](https://github.com/thibaut7) <sub>&#64;thibaut7</sub> | **92** | 70 | 1 | 0 | 15 |
+| 206 | [Kafui Charbel EKLU](https://github.com/kafuicharbeleklu) <sub>&#64;kafuicharbeleklu</sub> | **91** | 90 | 0 | 0 | 0 |
+| 207 | [Emmanuel Houndjinou](https://github.com/HKEmmanuel) <sub>&#64;HKEmmanuel</sub> | **91** | 88 | 0 | 0 | 0 |
+| 208 | [Fortuné S.E.S. ADJAGBA](https://github.com/adjagbafortune) <sub>&#64;adjagbafortune</sub> | **91** | 71 | 7 | 0 | 1 |
+| 209 | [DIARRA Mamadou](https://github.com/afrocodeur) <sub>&#64;afrocodeur</sub> | **89** | 82 | 5 | 0 | 0 |
+| 210 | [KONDOH kokouvi Emmanuel](https://github.com/emmanuel-le-noble) <sub>&#64;emmanuel-le-noble</sub> | **89** | 81 | 0 | 0 | 0 |
 | 211 | [ATHON Maxime Balakyèm](https://github.com/maxime-athon) <sub>&#64;maxime-athon</sub> | **87** | 76 | 2 | 0 | 0 |
 | 212 | [MEK](https://github.com/GTW503) <sub>&#64;GTW503</sub> | **86** | 81 | 2 | 0 | 0 |
-| 213 | [sanoussi bilale](https://github.com/bilclever) <sub>&#64;bilclever</sub> | **86** | 73 | 2 | 0 | 0 |
-| 214 | [Kokou Bernard Kpedzi](https://github.com/BENLK404) <sub>&#64;BENLK404</sub> | **86** | 72 | 3 | 2 | 3 |
-| 215 | [EKOM Koffi David](https://github.com/davson1504-ai) <sub>&#64;davson1504-ai</sub> | **86** | 68 | 3 | 0 | 9 |
-| 216 | [Koutiba Cyrille KALIWA](https://github.com/KoutibaDev) <sub>&#64;KoutibaDev</sub> | **85** | 82 | 0 | 0 | 0 |
-| 217 | [Mr Georges Washington](https://github.com/GeorgesProgrammer) <sub>&#64;GeorgesProgrammer</sub> | **85** | 76 | 0 | 0 | 0 |
-| 218 | [Clément Adouna](https://github.com/clems023) <sub>&#64;clems023</sub> | **85** | 71 | 5 | 0 | 1 |
-| 219 | [Joseph ESSEY](https://github.com/JosephESSEY) <sub>&#64;JosephESSEY</sub> | **85** | 68 | 1 | 0 | 0 |
-| 220 | [Victorien ATSOU](https://github.com/vicpro2162) <sub>&#64;vicpro2162</sub> | **85** | 62 | 2 | 0 | 5 |
-| 221 | [Florentin Kybaloo](https://github.com/kybaloo) <sub>&#64;kybaloo</sub> | **84** | 82 | 0 | 0 | 0 |
-| 222 | [soulemane bilali](https://github.com/SoulemaneBilal) <sub>&#64;SoulemaneBilal</sub> | **84** | 70 | 5 | 0 | 1 |
+| 213 | [Kokou Bernard Kpedzi](https://github.com/BENLK404) <sub>&#64;BENLK404</sub> | **86** | 72 | 3 | 2 | 3 |
+| 214 | [Koutiba Cyrille KALIWA](https://github.com/KoutibaDev) <sub>&#64;KoutibaDev</sub> | **85** | 82 | 0 | 0 | 0 |
+| 215 | [Mr Georges Washington](https://github.com/GeorgesProgrammer) <sub>&#64;GeorgesProgrammer</sub> | **85** | 76 | 0 | 0 | 0 |
+| 216 | [Clément Adouna](https://github.com/clems023) <sub>&#64;clems023</sub> | **85** | 71 | 5 | 0 | 1 |
+| 217 | [Joseph ESSEY](https://github.com/JosephESSEY) <sub>&#64;JosephESSEY</sub> | **85** | 68 | 1 | 0 | 0 |
+| 218 | [EKOM Koffi David](https://github.com/davson1504-ai) <sub>&#64;davson1504-ai</sub> | **85** | 68 | 3 | 0 | 9 |
+| 219 | [Florentin Kybaloo](https://github.com/kybaloo) <sub>&#64;kybaloo</sub> | **84** | 82 | 0 | 0 | 0 |
+| 220 | [sanoussi bilale](https://github.com/bilclever) <sub>&#64;bilclever</sub> | **84** | 72 | 2 | 0 | 0 |
+| 221 | [soulemane bilali](https://github.com/SoulemaneBilal) <sub>&#64;SoulemaneBilal</sub> | **84** | 70 | 5 | 0 | 1 |
+| 222 | [Victorien ATSOU](https://github.com/vicpro2162) <sub>&#64;vicpro2162</sub> | **84** | 62 | 2 | 0 | 5 |
 | 223 | [Diyanatou OURO-M&#39;BON](https://github.com/Diyanatou) <sub>&#64;Diyanatou</sub> | **83** | 74 | 2 | 1 | 0 |
 | 224 | [aethron](https://github.com/DevRicardo2007) <sub>&#64;DevRicardo2007</sub> | **83** | 69 | 4 | 1 | 0 |
 | 225 | [Rochambeau](https://github.com/Roch-com) <sub>&#64;Roch-com</sub> | **82** | 81 | 0 | 0 | 0 |

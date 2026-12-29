@@ -5,7 +5,7 @@
 "country": {"code":"LC","name":"St. Lucia","slug":"st-lucia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":209,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":12,"terms":30,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":209,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":15,"terms":30,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE4MzE0MA==","login":"johnsBeharry","name":"Johns Beharry","url":"https://github.com/johnsBeharry","avatarUrl":"https://avatars.githubusercontent.com/u/183140?s=80&v=4","followers":140,"publicRepos":63,"location":"Saint Lucia","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjEwMzI0MTQ0","login":"UVLabs","name":"Uriahs Victor","url":"https://github.com/UVLabs","avatarUrl":"https://avatars.githubusercontent.com/u/10324144?s=80&v=4","followers":48,"publicRepos":82,"location":"Saint Lucia","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-29"},
@@ -171,7 +171,7 @@
   {"rank":162,"id":"U_kgDOB2K0Yg","login":"hbaldock","name":"Holly Baldock","url":"https://github.com/hbaldock","avatarUrl":"https://avatars.githubusercontent.com/u/123909218?s=80&v=4","followers":0,"publicRepos":0,"location":"St Lucia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":163,"id":"U_kgDOD3jRPg","login":"ismaelreyreyes","name":"Ismael Rey Reyes","url":"https://github.com/ismaelreyreyes","avatarUrl":"https://avatars.githubusercontent.com/u/259576126?s=80&v=4","followers":0,"publicRepos":0,"location":"9126 S US Highway 1 PMB 3000 Port Saint Lucie, FL 34952","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":164,"id":"MDQ6VXNlcjEwMjI2NDIx","login":"itoikenza","name":"Danny Adrian 最偉剣坐™ Hannon Leonce","url":"https://github.com/itoikenza","avatarUrl":"https://avatars.githubusercontent.com/u/10226421?s=80&v=4","followers":0,"publicRepos":0,"location":"Castries, Saint Lucia","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-28"},
-  {"rank":165,"id":"U_kgDOBZtFFw","login":"itrecruitercanaries","name":"Federico D'Arino","url":"https://github.com/itrecruitercanaries","avatarUrl":"https://avatars.githubusercontent.com/u/94061847?s=80&v=4","followers":0,"publicRepos":0,"location":"Canaries","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
+  {"rank":165,"id":"U_kgDOBZtFFw","login":"itrecruitercanaries","name":"Federico D'Arino","url":"https://github.com/itrecruitercanaries","avatarUrl":"https://avatars.githubusercontent.com/u/94061847?s=80&v=4","followers":0,"publicRepos":0,"location":"Canaries","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":166,"id":"MDQ6VXNlcjI1NTU2NzQ4","login":"Jaanyl99","name":"Jaanyl Joseph","url":"https://github.com/Jaanyl99","avatarUrl":"https://avatars.githubusercontent.com/u/25556748?s=80&v=4","followers":0,"publicRepos":0,"location":"Castries, Saint lucia","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-28"},
   {"rank":167,"id":"U_kgDODVZwpQ","login":"Jasper-Uni","name":"Jasper Cowie","url":"https://github.com/Jasper-Uni","avatarUrl":"https://avatars.githubusercontent.com/u/223768741?s=80&v=4","followers":0,"publicRepos":0,"location":"St lucia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":168,"id":"MDQ6VXNlcjczNDQxNTE0","login":"JedaiahAbraham99","name":"Jedaiah Abraham","url":"https://github.com/JedaiahAbraham99","avatarUrl":"https://avatars.githubusercontent.com/u/73441514?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Lucia","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
@@ -217,8 +217,8 @@
   {"rank":208,"id":"U_kgDOEjpjKw","login":"winprofxd-maker","name":"Winprofx","url":"https://github.com/winprofxd-maker","avatarUrl":"https://avatars.githubusercontent.com/u/305816363?s=80&v=4","followers":0,"publicRepos":0,"location":"Castries, Saint Lucia","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-28"},
   {"rank":209,"id":"U_kgDOE_ef8Q","login":"zeonfxofficial","name":"Zeonfx","url":"https://github.com/zeonfxofficial","avatarUrl":"https://avatars.githubusercontent.com/u/334995441?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Lucia","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "60bf0654ffcd3713",
-"updatedAt": "2026-12-29T11:26:57.484Z",
+"contentHash": "39660d9c4ce5d64d",
+"updatedAt": "2026-12-29T12:04:10.304Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T11:26:57.484Z"
+"generatedAt": "2026-12-29T12:04:10.304Z"
 }

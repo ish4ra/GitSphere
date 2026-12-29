@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144</sub></td>
-<td align="right"><b>1,914</b></td>
+<td align="right"><b>1,915</b></td>
 <td align="right">95</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/thepiratehub"><img src="https://avatars.githubusercontent.com/u/166730728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thepiratehub"><b>home of source code</b></a><br><sub>&#64;thepiratehub</sub></td>
-<td align="right"><b>1,481</b></td>
+<td align="right"><b>1,482</b></td>
 <td align="right">54</td>
 <td><sub>kigali rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/habibundayishimiye"><img src="https://avatars.githubusercontent.com/u/108430936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibundayishimiye"><b>SPM&#95;Habibu</b></a><br><sub>&#64;habibundayishimiye</sub></td>
-<td align="right"><b>1,428</b></td>
+<td align="right"><b>1,423</b></td>
 <td align="right">48</td>
 <td><sub>Kigali Rwanda</sub></td>
 </tr>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/musayann"><img src="https://avatars.githubusercontent.com/u/29999003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musayann"><b>Yannick Musafiri</b></a><br><sub>&#64;musayann</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">97</td>
-<td><sub>Kigali, Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/mugishasam123"><img src="https://avatars.githubusercontent.com/u/90524466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mugishasam123"><b>mugisha Samuel</b></a><br><sub>&#64;mugishasam123</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">186</td>
 <td><sub>Kigali</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/musayann"><img src="https://avatars.githubusercontent.com/u/29999003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musayann"><b>Yannick Musafiri</b></a><br><sub>&#64;musayann</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">99</td>
+<td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,373 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,372 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

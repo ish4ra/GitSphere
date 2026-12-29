@@ -620,21 +620,21 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/Zetvue"><img src="https://avatars.githubusercontent.com/u/87939327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zetvue"><b>Zetvue</b></a><br><sub>&#64;Zetvue · 13 followers</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">70</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/dquikbrwnfox"><img src="https://avatars.githubusercontent.com/u/123250547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dquikbrwnfox"><b>Akash Ramlogan</b></a><br><sub>&#64;dquikbrwnfox · 9 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">67</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/Zetvue"><img src="https://avatars.githubusercontent.com/u/87939327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zetvue"><b>Zetvue</b></a><br><sub>&#64;Zetvue · 13 followers</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">66</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -665,15 +665,6 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/Josblack25"><img src="https://avatars.githubusercontent.com/u/167687813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josblack25"><b>adonis daller</b></a><br><sub>&#64;Josblack25 · 3 followers</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">52</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/Stars0-0"><img src="https://avatars.githubusercontent.com/u/85362134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stars0-0"><b>Kristan Martinez</b></a><br><sub>&#64;Stars0-0 · 0 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">51</td>
@@ -682,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/karneaud"><img src="https://avatars.githubusercontent.com/u/2140016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karneaud"><b>Kendall Arneaud</b></a><br><sub>&#64;karneaud · 20 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">5</td>
@@ -691,11 +682,20 @@
 <td align="right">53</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/uelSmall"><img src="https://avatars.githubusercontent.com/u/600903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uelSmall"><b>U&#39;el Azdrian Small</b></a><br><sub>&#64;uelSmall · 13 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">65</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/Josblack25"><img src="https://avatars.githubusercontent.com/u/167687813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josblack25"><b>adonis daller</b></a><br><sub>&#64;Josblack25 · 3 followers</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">51</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1215,8 +1215,8 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **1,240** | #1 |
-| 🥈 | [Zetvue](https://github.com/Zetvue) <sub>&#64;Zetvue</sub> | **66** | #68 |
-| 🥉 | [Kendall Arneaud](https://github.com/karneaud) <sub>&#64;karneaud</sub> | **53** | #74 |
+| 🥈 | [Zetvue](https://github.com/Zetvue) <sub>&#64;Zetvue</sub> | **70** | #67 |
+| 🥉 | [Kendall Arneaud](https://github.com/karneaud) <sub>&#64;karneaud</sub> | **53** | #73 |
 | 4 | [Joseph Singh](https://github.com/joes9987) <sub>&#64;joes9987</sub> | **49** | #33 |
 | 5 | [Yuvraj Manoo](https://github.com/YuvrajM108) <sub>&#64;YuvrajM108</sub> | **45** | #83 |
 | 6 | [Satyaan Daniel Maharaj](https://github.com/SatyaanM) <sub>&#64;SatyaanM</sub> | **24** | #90 |

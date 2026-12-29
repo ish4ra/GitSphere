@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Darksonn"><img src="https://avatars.githubusercontent.com/u/928074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darksonn"><b>Alice Ryhl</b></a><br><sub>&#64;Darksonn</sub></td>
-<td align="right"><b>2,768</b></td>
+<td align="right"><b>2,769</b></td>
 <td align="right">80</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/michenriksen"><img src="https://avatars.githubusercontent.com/u/304361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michenriksen"><b>Michael Henriksen</b></a><br><sub>&#64;michenriksen</sub></td>
-<td align="right"><b>2,220</b></td>
+<td align="right"><b>2,221</b></td>
 <td align="right">66</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/MadsLorentzen"><img src="https://avatars.githubusercontent.com/u/50207393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MadsLorentzen"><b>Mads Lorentzen</b></a><br><sub>&#64;MadsLorentzen</sub></td>
-<td align="right"><b>1,884</b></td>
+<td align="right"><b>1,890</b></td>
 <td align="right">9</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/akien-mga"><img src="https://avatars.githubusercontent.com/u/4701338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akien-mga"><b>Rémi Verschelde</b></a><br><sub>&#64;akien-mga</sub></td>
-<td align="right"><b>1,806</b></td>
+<td align="right"><b>1,807</b></td>
 <td align="right">218</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/LayZeeDK"><img src="https://avatars.githubusercontent.com/u/6364586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LayZeeDK"><b>Lars Gyrup Brink Nielsen</b></a><br><sub>&#64;LayZeeDK</sub></td>
-<td align="right"><b>553</b></td>
+<td align="right"><b>554</b></td>
 <td align="right">189</td>
 <td><sub>Holstebro, Denmark</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,439 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,432 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

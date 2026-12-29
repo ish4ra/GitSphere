@@ -25,28 +25,28 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Carrington-dev"><img src="https://avatars.githubusercontent.com/u/79579279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carrington-dev"><b>Carrington Muleya</b></a><br><sub>&#64;Carrington-dev</sub></td>
-<td align="right"><b>3,777</b></td>
+<td align="right"><b>3,770</b></td>
 <td align="right">35</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/limbopro"><img src="https://avatars.githubusercontent.com/u/53378607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/limbopro"><b>毒奶博主 🌈🌝🐳🏳️🌈</b></a><br><sub>&#64;limbopro</sub></td>
-<td align="right"><b>2,807</b></td>
+<td align="right"><b>2,810</b></td>
 <td align="right">26</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/KabeloM13"><img src="https://avatars.githubusercontent.com/u/227147147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KabeloM13"><b>Kabelo M.</b></a><br><sub>&#64;KabeloM13</sub></td>
-<td align="right"><b>2,557</b></td>
+<td align="right"><b>2,553</b></td>
 <td align="right">3</td>
 <td><sub>Johannesburg, South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/FilledStacks"><img src="https://avatars.githubusercontent.com/u/3592170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FilledStacks"><b>Dane Mackier</b></a><br><sub>&#64;FilledStacks</sub></td>
-<td align="right"><b>2,122</b></td>
+<td align="right"><b>2,121</b></td>
 <td align="right">71</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mikechiloane"><img src="https://avatars.githubusercontent.com/u/38855352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikechiloane"><b>Mike Nhlanhla Chiloane</b></a><br><sub>&#64;mikechiloane</sub></td>
-<td align="right"><b>1,147</b></td>
+<td align="right"><b>1,148</b></td>
 <td align="right">48</td>
 <td><sub>Pretoria, South Africa</sub></td>
 </tr>
@@ -999,11 +999,11 @@
 | 357 | [Brilliant Nhlamolo](https://github.com/Motjiang) <sub>&#64;Motjiang</sub> | **69** | 36 | <sub>South Africa, Gauteng, Pretoria…</sub> |
 | 358 | [ant cosentino](https://github.com/skibz) <sub>&#64;skibz</sub> | **69** | 22 | <sub>Cape Town, South Africa</sub> |
 | 359 | [Federico Lorenzi](https://github.com/cb22) <sub>&#64;cb22</sub> | **69** | 9 | <sub>South Africa</sub> |
-| 360 | [Gundo Sifhufhi](https://github.com/SanHacks) <sub>&#64;SanHacks</sub> | **68** | 89 | <sub>South Africa</sub> |
-| 361 | [Fen Faure](https://github.com/fenmade) <sub>&#64;fenmade</sub> | **68** | 5 | <sub>South Africa</sub> |
-| 362 | [Anton](https://github.com/antonjan) <sub>&#64;antonjan</sub> | **67** | 336 | <sub>Johannesburg, South Africa</sub> |
-| 363 | [Davyd McColl](https://github.com/fluffynuts) <sub>&#64;fluffynuts</sub> | **67** | 321 | <sub>South Africa</sub> |
-| 364 | [Ashlin Darius Govindasamy](https://github.com/adgsenpai) <sub>&#64;adgsenpai</sub> | **67** | 279 | <sub>Somerset West, Western Cape, So…</sub> |
+| 360 | [Ashlin Darius Govindasamy](https://github.com/adgsenpai) <sub>&#64;adgsenpai</sub> | **68** | 279 | <sub>Somerset West, Western Cape, So…</sub> |
+| 361 | [Gundo Sifhufhi](https://github.com/SanHacks) <sub>&#64;SanHacks</sub> | **68** | 89 | <sub>South Africa</sub> |
+| 362 | [Fen Faure](https://github.com/fenmade) <sub>&#64;fenmade</sub> | **68** | 5 | <sub>South Africa</sub> |
+| 363 | [Anton](https://github.com/antonjan) <sub>&#64;antonjan</sub> | **67** | 336 | <sub>Johannesburg, South Africa</sub> |
+| 364 | [Davyd McColl](https://github.com/fluffynuts) <sub>&#64;fluffynuts</sub> | **67** | 321 | <sub>South Africa</sub> |
 | 365 | [Gladwin Tshepo Ramantso](https://github.com/tsheporamantso) <sub>&#64;tsheporamantso</sub> | **67** | 135 | <sub>South Africa Johannesburg</sub> |
 | 366 | [Naledi](https://github.com/Naledi-Dikgale) <sub>&#64;Naledi-Dikgale</sub> | **67** | 75 | <sub>Cape Town, South Africa</sub> |
 | 367 | [Mduduzi](https://github.com/Mduduzi) <sub>&#64;Mduduzi</sub> | **67** | 62 | <sub>South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,442 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,433 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

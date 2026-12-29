@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/NachoOFC"><img src="https://avatars.githubusercontent.com/u/105531940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NachoOFC"><b>Nacho</b></a><br><sub>&#64;NachoOFC</sub></td>
-<td align="right"><b>2,262</b></td>
+<td align="right"><b>2,260</b></td>
 <td align="right">101</td>
 <td><sub>Puerto Montt, Chile</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Blandskron"><img src="https://avatars.githubusercontent.com/u/93203724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blandskron"><b>Bastian Landskron</b></a><br><sub>&#64;Blandskron</sub></td>
-<td align="right"><b>1,210</b></td>
+<td align="right"><b>1,211</b></td>
 <td align="right">22</td>
 <td><sub>Santiago Chile</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

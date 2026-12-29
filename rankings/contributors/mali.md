@@ -792,8 +792,8 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/jumeau97"><img src="https://avatars.githubusercontent.com/u/58072574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jumeau97"><b>Alassane SANOGO</b></a><br><sub>&#64;jumeau97 · 0 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">51</td>
+<td align="right"><b>53</b></td>
+<td align="right">49</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

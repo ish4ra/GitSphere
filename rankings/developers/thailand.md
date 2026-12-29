@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/chatman-media"><img src="https://avatars.githubusercontent.com/u/883279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chatman-media"><b>Alexander Kireyev</b></a><br><sub>&#64;chatman-media</sub></td>
-<td align="right"><b>3,404</b></td>
+<td align="right"><b>3,400</b></td>
 <td align="right">312</td>
 <td><sub>Phuket, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/holilayet"><img src="https://avatars.githubusercontent.com/u/277921892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holilayet"><b>Holi Layet</b></a><br><sub>&#64;holilayet</sub></td>
-<td align="right"><b>3,042</b></td>
+<td align="right"><b>3,044</b></td>
 <td align="right">48</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ludo53"><img src="https://avatars.githubusercontent.com/u/97764715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ludo53"><b>Ludo</b></a><br><sub>&#64;ludo53</sub></td>
-<td align="right"><b>1,467</b></td>
+<td align="right"><b>1,469</b></td>
 <td align="right">167</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,464 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

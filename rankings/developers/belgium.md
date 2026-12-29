@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/driesvints"><img src="https://avatars.githubusercontent.com/u/594614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/driesvints"><b>Dries Vints</b></a><br><sub>&#64;driesvints</sub></td>
-<td align="right"><b>5,497</b></td>
+<td align="right"><b>5,496</b></td>
 <td align="right">11</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/NielsRogge"><img src="https://avatars.githubusercontent.com/u/48327001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NielsRogge"><b>NielsRogge</b></a><br><sub>&#64;NielsRogge</sub></td>
-<td align="right"><b>4,807</b></td>
+<td align="right"><b>4,808</b></td>
 <td align="right">284</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/snicoll"><img src="https://avatars.githubusercontent.com/u/490484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snicoll"><b>Stéphane Nicoll</b></a><br><sub>&#64;snicoll</sub></td>
-<td align="right"><b>2,547</b></td>
+<td align="right"><b>2,549</b></td>
 <td align="right">218</td>
 <td><sub>Liège, Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/RobinMalfait"><img src="https://avatars.githubusercontent.com/u/1834413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobinMalfait"><b>Robin Malfait</b></a><br><sub>&#64;RobinMalfait</sub></td>
-<td align="right"><b>2,213</b></td>
+<td align="right"><b>2,212</b></td>
 <td align="right">69</td>
 <td><sub>Ghent, Belgium</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/gillescastel"><img src="https://avatars.githubusercontent.com/u/7069691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gillescastel"><b>Gilles Castel</b></a><br><sub>&#64;gillescastel</sub></td>
-<td align="right"><b>1,835</b></td>
+<td align="right"><b>1,836</b></td>
 <td align="right">23</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/arthurvr"><img src="https://avatars.githubusercontent.com/u/6025224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurvr"><b>Arthur Verschaeve</b></a><br><sub>&#64;arthurvr</sub></td>
-<td align="right"><b>1,754</b></td>
+<td align="right"><b>1,755</b></td>
 <td align="right">179</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/hazexone"><img src="https://avatars.githubusercontent.com/u/33762985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hazexone"><b>Haze</b></a><br><sub>&#64;hazexone</sub></td>
-<td align="right"><b>1,183</b></td>
+<td align="right"><b>1,185</b></td>
 <td align="right">4</td>
 <td><sub>Brussels</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/fpodoo"><img src="https://avatars.githubusercontent.com/u/6844179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fpodoo"><b>Fabien Pinckaers</b></a><br><sub>&#64;fpodoo</sub></td>
-<td align="right"><b>1,079</b></td>
+<td align="right"><b>1,080</b></td>
 <td align="right">9</td>
 <td><sub>Grand-Rosière, Belgium</sub></td>
 </tr>
@@ -833,8 +833,8 @@
 | 199 | [jwijffels](https://github.com/jwijffels) <sub>&#64;jwijffels</sub> | **203** | 156 | <sub>Brussels, Belgium</sub> |
 | 200 | [RedByte](https://github.com/RedByte1337) <sub>&#64;RedByte1337</sub> | **202** | 8 | <sub>Belgium</sub> |
 | 201 | [Geert Baeke](https://github.com/gbaeke) <sub>&#64;gbaeke</sub> | **200** | 183 | <sub>Belgium</sub> |
-| 202 | [Gijs Rogé](https://github.com/gijsroge) <sub>&#64;gijsroge</sub> | **200** | 79 | <sub>Belgium</sub> |
-| 203 | [Ignace Maes](https://github.com/IgnaceMaes) <sub>&#64;IgnaceMaes</sub> | **199** | 106 | <sub>Belgium</sub> |
+| 202 | [Ignace Maes](https://github.com/IgnaceMaes) <sub>&#64;IgnaceMaes</sub> | **199** | 106 | <sub>Belgium</sub> |
+| 203 | [Gijs Rogé](https://github.com/gijsroge) <sub>&#64;gijsroge</sub> | **199** | 79 | <sub>Belgium</sub> |
 | 204 | [Laila Bougria](https://github.com/lailabougria) <sub>&#64;lailabougria</sub> | **199** | 13 | <sub>Antwerp, Belgium</sub> |
 | 205 | [Philippe Modard](https://github.com/Philmod) <sub>&#64;Philmod</sub> | **198** | 104 | <sub>Brussels, Belgium</sub> |
 | 206 | [Hadi Ahmadi](https://github.com/H-Ahmadi) <sub>&#64;H-Ahmadi</sub> | **198** | 8 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,463 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

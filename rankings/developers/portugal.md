@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/kulikov-dev"><img src="https://avatars.githubusercontent.com/u/40471760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulikov-dev"><b>kulikov-dev</b></a><br><sub>&#64;kulikov-dev</sub></td>
-<td align="right"><b>5,047</b></td>
+<td align="right"><b>5,042</b></td>
 <td align="right">30</td>
 <td><sub>Setubal</sub></td>
 </tr>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/guithepc"><img src="https://avatars.githubusercontent.com/u/77997696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guithepc"><b>Guilherme Pessoa</b></a><br><sub>&#64;guithepc</sub></td>
-<td align="right"><b>1,531</b></td>
+<td align="right"><b>1,532</b></td>
 <td align="right">11</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/sgolemon"><img src="https://avatars.githubusercontent.com/u/812538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgolemon"><b>Sara Golemon</b></a><br><sub>&#64;sgolemon</sub></td>
-<td align="right"><b>1,458</b></td>
+<td align="right"><b>1,457</b></td>
 <td align="right">44</td>
 <td><sub>Lisboa, Portugal</sub></td>
 </tr>
@@ -166,13 +166,13 @@
 <td align="right">21</td>
 <td><a href="https://github.com/wbnns"><img src="https://avatars.githubusercontent.com/u/1130872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wbnns"><b>Will Binns</b></a><br><sub>&#64;wbnns</sub></td>
 <td align="right"><b>1,219</b></td>
-<td align="right">211</td>
+<td align="right">212</td>
 <td><sub>Azores, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/honeydatax"><img src="https://avatars.githubusercontent.com/u/16432726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honeydatax"><b>MOTA</b></a><br><sub>&#64;honeydatax</sub></td>
-<td align="right"><b>1,195</b></td>
+<td align="right"><b>1,216</b></td>
 <td align="right">167</td>
 <td><sub>lisbon portugal</sub></td>
 </tr>
@@ -185,22 +185,22 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/searadacunha"><img src="https://avatars.githubusercontent.com/u/224324153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/searadacunha"><b>🐸 ☕</b></a><br><sub>&#64;searadacunha</sub></td>
-<td align="right"><b>1,092</b></td>
-<td align="right">6</td>
-<td><sub>Miami Beach / Cascais, Portugal</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/marciofelicioo"><img src="https://avatars.githubusercontent.com/u/94942168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marciofelicioo"><b>Márcio Felício</b></a><br><sub>&#64;marciofelicioo</sub></td>
-<td align="right"><b>1,088</b></td>
+<td align="right"><b>1,103</b></td>
 <td align="right">16</td>
 <td><sub>🇵🇹 8900-335</sub></td>
 </tr>
 <tr>
+<td align="right">25</td>
+<td><a href="https://github.com/searadacunha"><img src="https://avatars.githubusercontent.com/u/224324153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/searadacunha"><b>🐸 ☕</b></a><br><sub>&#64;searadacunha</sub></td>
+<td align="right"><b>1,077</b></td>
+<td align="right">6</td>
+<td><sub>Miami Beach / Cascais, Portugal</sub></td>
+</tr>
+<tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Pedromdsn"><img src="https://avatars.githubusercontent.com/u/57453260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pedromdsn"><b>Pedro Nogueira</b></a><br><sub>&#64;Pedromdsn</sub></td>
-<td align="right"><b>1,067</b></td>
+<td align="right"><b>1,068</b></td>
 <td align="right">54</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

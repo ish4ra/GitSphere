@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 994</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/maximmasiutin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maximmasiutin/TinyWeb"><b>maximmasiutin/TinyWeb</b></a><br><sub>TinyWeb is a small yet fully functional web server (HTTP, HTTPS) written in Delphi for Win32 by Maxim Masiutin. First v…</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">8</td>
 <td>Pascal</td>
 </tr>
@@ -742,7 +742,7 @@
 | Rust | 4 | █▉ | 2.4k | #6 <a href="https://github.com/face-hh/webx">face-hh/webx</a> |
 | Swift | 3 | █▍ | 448 | #40 <a href="https://github.com/andrei-zgirvaci/expo-stable-diffusion">andrei-zgirvaci/expo-stable-diffusion</a> |
 | Ruby | 2 | █ | 389 | #19 <a href="https://github.com/alisnic/nyny">alisnic/nyny</a> |
-| Pascal | 2 | █ | 295 | #42 <a href="https://github.com/madorin/fibplus">madorin/fibplus</a> |
+| Pascal | 2 | █ | 296 | #42 <a href="https://github.com/madorin/fibplus">madorin/fibplus</a> |
 | No language detected | 2 | █ | 211 | #56 <a href="https://github.com/gregurco/jobeet-tutorial">gregurco/jobeet-tutorial</a> |
 | C++ | 2 | █ | 163 | #72 <a href="https://github.com/face-hh/galaxy">face-hh/galaxy</a> |
 | Vala | 2 | █ | 158 | #78 <a href="https://github.com/PlugaruT/wingpanel-indicator-sys-monitor">PlugaruT/wingpanel-indicator-sys-monitor</a> |

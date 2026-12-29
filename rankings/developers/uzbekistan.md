@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/anvarnarz"><img src="https://avatars.githubusercontent.com/u/24692667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anvarnarz"><b>Anvar Narzullaev</b></a><br><sub>&#64;anvarnarz</sub></td>
-<td align="right"><b>2,636</b></td>
+<td align="right"><b>2,637</b></td>
 <td align="right">37</td>
 <td><sub>Tashkent</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Iqbolshoh"><img src="https://avatars.githubusercontent.com/u/148738947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iqbolshoh"><b>Iqbolshoh Ilhomjonov</b></a><br><sub>&#64;Iqbolshoh</sub></td>
-<td align="right"><b>2,306</b></td>
-<td align="right">118</td>
+<td align="right"><b>2,299</b></td>
+<td align="right">117</td>
 <td><sub>Uzbekistan, Samarqand city</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,366 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,357 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

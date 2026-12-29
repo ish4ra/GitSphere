@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/stan8086"><img src="https://avatars.githubusercontent.com/u/154884797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stan8086"><b>Jose Rodríguez</b></a><br><sub>&#64;stan8086</sub></td>
-<td align="right"><b>3,786</b></td>
+<td align="right"><b>3,781</b></td>
 <td align="right">13</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/emmanuelvelmo"><img src="https://avatars.githubusercontent.com/u/51292782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuelvelmo"><b>Emmanuel V.</b></a><br><sub>&#64;emmanuelvelmo</sub></td>
 <td align="right"><b>3,148</b></td>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><sub>BC, México</sub></td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/deromafilossali"><img src="https://avatars.githubusercontent.com/u/87487520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deromafilossali"><b>Rodrigo</b></a><br><sub>&#64;deromafilossali</sub></td>
-<td align="right"><b>2,281</b></td>
+<td align="right"><b>2,274</b></td>
 <td align="right">2</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/FernandaOchoa"><img src="https://avatars.githubusercontent.com/u/9124597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FernandaOchoa"><b>FernandaOchoa</b></a><br><sub>&#64;FernandaOchoa</sub></td>
-<td align="right"><b>1,959</b></td>
+<td align="right"><b>1,960</b></td>
 <td align="right">205</td>
 <td><sub>CDMX</sub></td>
 </tr>
@@ -95,21 +95,21 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/sergiornelas"><img src="https://avatars.githubusercontent.com/u/42797252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiornelas"><b>Sergio Ornelas</b></a><br><sub>&#64;sergiornelas</sub></td>
-<td align="right"><b>1,470</b></td>
+<td align="right"><b>1,465</b></td>
 <td align="right">26</td>
 <td><sub>Guadalajara, Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/doguedogue"><img src="https://avatars.githubusercontent.com/u/23409026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doguedogue"><b>Rafael Vilches</b></a><br><sub>&#64;doguedogue</sub></td>
-<td align="right"><b>1,374</b></td>
+<td align="right"><b>1,376</b></td>
 <td align="right">84</td>
 <td><sub>Mexico City</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/degranda"><img src="https://avatars.githubusercontent.com/u/7483714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/degranda"><b>Diego De Granda</b></a><br><sub>&#64;degranda</sub></td>
-<td align="right"><b>1,352</b></td>
+<td align="right"><b>1,353</b></td>
 <td align="right">82</td>
 <td><sub>México</sub></td>
 </tr>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/josejesusguzman"><img src="https://avatars.githubusercontent.com/u/8755301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josejesusguzman"><b>Jose Jesus Guzman Eusebio</b></a><br><sub>&#64;josejesusguzman</sub></td>
-<td align="right"><b>1,099</b></td>
+<td align="right"><b>1,100</b></td>
 <td align="right">151</td>
 <td><sub>Ciudad de Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/gfw-breaker"><img src="https://avatars.githubusercontent.com/u/34854165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gfw-breaker"><b>翻墙教练</b></a><br><sub>&#64;gfw-breaker</sub></td>
-<td align="right"><b>1,051</b></td>
+<td align="right"><b>1,050</b></td>
 <td align="right">0</td>
 <td><sub>Zihuatanejo</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

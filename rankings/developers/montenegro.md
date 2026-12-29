@@ -932,8 +932,8 @@
 | 290 | [Vladimir Kontić](https://github.com/VKontic) <sub>&#64;VKontic</sub> | **6** | 0 | <sub>Podgorica, Montenegro</sub> |
 | 291 | [OІeg КoІomіets](https://github.com/okolomiets) <sub>&#64;okolomiets</sub> | **5** | 77 | <sub>Montenegro</sub> |
 | 292 | [Ivan](https://github.com/ivanjovovic) <sub>&#64;ivanjovovic</sub> | **5** | 46 | <sub>Montenegro</sub> |
-| 293 | [Dragan Jovanov](https://github.com/GakunGak) <sub>&#64;GakunGak</sub> | **5** | 40 | <sub>Herceg Novi, Montenegro</sub> |
-| 294 | [Kirill Shevchenko](https://github.com/Vimpil) <sub>&#64;Vimpil</sub> | **5** | 39 | <sub>Montenegro</sub> |
+| 293 | [Kirill Shevchenko](https://github.com/Vimpil) <sub>&#64;Vimpil</sub> | **5** | 42 | <sub>Montenegro</sub> |
+| 294 | [Dragan Jovanov](https://github.com/GakunGak) <sub>&#64;GakunGak</sub> | **5** | 40 | <sub>Herceg Novi, Montenegro</sub> |
 | 295 | [Nikita Biziaev](https://github.com/forestjava) <sub>&#64;forestjava</sub> | **5** | 37 | <sub>Sutomore, Montenegro</sub> |
 | 296 | [Igor Nosachev](https://github.com/igorianru) <sub>&#64;igorianru</sub> | **5** | 31 | <sub>Montenegro, Budva</sub> |
 | 297 | [Evgenii Denisov](https://github.com/eIGato) <sub>&#64;eIGato</sub> | **5** | 30 | <sub>Podgorica, Montenegro</sub> |

@@ -1218,8 +1218,8 @@
 | 568 | [Abdiel Pinzón Carrera](https://github.com/AbdielP) <sub>&#64;AbdielP</sub> | **2** | 17 | <sub>Panama</sub> |
 | 569 | [Gabriel Alejandro Jaimes](https://github.com/jaimesbgab) <sub>&#64;jaimesbgab</sub> | **2** | 17 | <sub>Panama, Panama City</sub> |
 | 570 | [Jaison Palacio](https://github.com/jaisonabdiel25) <sub>&#64;jaisonabdiel25</sub> | **2** | 17 | <sub>Panama</sub> |
-| 571 | [Giovanny Jované](https://github.com/Gi0Gio) <sub>&#64;Gi0Gio</sub> | **2** | 16 | <sub>Panama</sub> |
-| 572 | [dsMiguel](https://github.com/MxguelS) <sub>&#64;MxguelS</sub> | **2** | 16 | <sub>Panama</sub> |
+| 571 | [aonis](https://github.com/MxguelS) <sub>&#64;MxguelS</sub> | **2** | 17 | <sub>Panama</sub> |
+| 572 | [Giovanny Jované](https://github.com/Gi0Gio) <sub>&#64;Gi0Gio</sub> | **2** | 16 | <sub>Panama</sub> |
 | 573 | [Abelardo Carcamo](https://github.com/AbelardoCarcamo) <sub>&#64;AbelardoCarcamo</sub> | **2** | 15 | <sub>Panama city, Panama.</sub> |
 | 574 | [Edgar Rosario](https://github.com/berserk50) <sub>&#64;berserk50</sub> | **2** | 15 | <sub>Panama</sub> |
 | 575 | [Carlos Delgado](https://github.com/cdelgadobusot) <sub>&#64;cdelgadobusot</sub> | **2** | 15 | <sub>Panama</sub> |

@@ -6,20 +6,20 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 617</sub> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 620</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>617</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>620</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>18 Dec 2025</b> to <b>18 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>29 Dec 2025</b> to <b>29 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/almhdy24"><img src="https://avatars.githubusercontent.com/u/67668895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almhdy24"><b>Elmahdi Abdallh</b></a><br><sub>&#64;almhdy24 · 3 followers</sub></td>
-<td align="right"><b>1,457</b></td>
-<td align="right">1,409</td>
+<td align="right"><b>2,074</b></td>
+<td align="right">2,025</td>
 <td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/alilibx"><img src="https://avatars.githubusercontent.com/u/6030333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alilibx"><b>Ali Alhashimi</b></a><br><sub>&#64;alilibx · 23 followers</sub></td>
-<td align="right"><b>1,275</b></td>
-<td align="right">1,010</td>
-<td align="right">207</td>
-<td align="right">4</td>
-<td align="right">38</td>
+<td align="right"><b>1,409</b></td>
+<td align="right">1,088</td>
+<td align="right">247</td>
+<td align="right">5</td>
+<td align="right">54</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/star4droid"><img src="https://avatars.githubusercontent.com/u/81539602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/star4droid"><b>Star4Droid</b></a><br><sub>&#64;star4droid · 28 followers</sub></td>
-<td align="right"><b>1,110</b></td>
-<td align="right">1,092</td>
-<td align="right">3</td>
+<td align="right"><b>1,169</b></td>
+<td align="right">1,128</td>
+<td align="right">25</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
@@ -89,6 +89,15 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/moatz286"><img src="https://avatars.githubusercontent.com/u/67867517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moatz286"><b>Mutaz Abd Alrhman</b></a><br><sub>&#64;moatz286 · 0 followers</sub></td>
+<td align="right"><b>810</b></td>
+<td align="right">783</td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/sherif414"><img src="https://avatars.githubusercontent.com/u/70265506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sherif414"><b>shareef</b></a><br><sub>&#64;sherif414 · 7 followers</sub></td>
 <td align="right"><b>695</b></td>
 <td align="right">679</td>
@@ -97,7 +106,7 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/saifeldinkhedir-coder"><img src="https://avatars.githubusercontent.com/u/249758198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saifeldinkhedir-coder"><b>Seifeldin M G Alkhedir</b></a><br><sub>&#64;saifeldinkhedir-coder · 1 followers</sub></td>
 <td align="right"><b>690</b></td>
 <td align="right">677</td>
@@ -106,20 +115,11 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/249f"><img src="https://avatars.githubusercontent.com/u/251352978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/249f"><b>ALi Abdellatif</b></a><br><sub>&#64;249f · 1 followers</sub></td>
 <td align="right"><b>621</b></td>
 <td align="right">563</td>
 <td align="right">43</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/moatz286"><img src="https://avatars.githubusercontent.com/u/67867517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moatz286"><b>Mutaz Abd Alrhman</b></a><br><sub>&#64;moatz286 · 0 followers</sub></td>
-<td align="right"><b>609</b></td>
-<td align="right">601</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–617
+### Ranks 101–620
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–617</b></summary>
+<summary><b>Ranks 501–620</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1463,10 +1463,13 @@
 | 611 | [Magzob Mahgoub Hasan Adam](https://github.com/magzob-1234) <sub>&#64;magzob-1234</sub> | **1** | 0 | 0 | 0 | 0 |
 | 612 | [Mohamed Mordas](https://github.com/mohamedmordas) <sub>&#64;mohamedmordas</sub> | **1** | 0 | 0 | 0 | 0 |
 | 613 | [mohamed bashir alamin hamid](https://github.com/mystrobasheer) <sub>&#64;mystrobasheer</sub> | **1** | 0 | 0 | 0 | 0 |
-| 614 | [Deng Jelvado](https://github.com/RainRahma) <sub>&#64;RainRahma</sub> | **1** | 0 | 0 | 0 | 0 |
-| 615 | [Abdalwahid ahmed](https://github.com/thatdudeone) <sub>&#64;thatdudeone</sub> | **1** | 0 | 0 | 0 | 0 |
-| 616 | [Ahmed Abdelmalik](https://github.com/uniquefor96) <sub>&#64;uniquefor96</sub> | **1** | 0 | 0 | 0 | 0 |
-| 617 | [Yassin Hakim](https://github.com/Yassin-HakimAyoub) <sub>&#64;Yassin-HakimAyoub</sub> | **1** | 0 | 0 | 0 | 0 |
+| 614 | [Omer Elhossain Mohammed abdalla](https://github.com/omerelhossain-lang) <sub>&#64;omerelhossain-lang</sub> | **1** | 0 | 0 | 0 | 0 |
+| 615 | [Deng Jelvado](https://github.com/RainRahma) <sub>&#64;RainRahma</sub> | **1** | 0 | 0 | 0 | 0 |
+| 616 | [Abdalwahid ahmed](https://github.com/thatdudeone) <sub>&#64;thatdudeone</sub> | **1** | 0 | 0 | 0 | 0 |
+| 617 | [Ahmed Abdelmalik](https://github.com/uniquefor96) <sub>&#64;uniquefor96</sub> | **1** | 0 | 0 | 0 | 0 |
+| 618 | [Yagoub Suliman](https://github.com/yagoub-code) <sub>&#64;yagoub-code</sub> | **1** | 0 | 0 | 0 | 0 |
+| 619 | [Yaser Salah](https://github.com/yaserat2014-source) <sub>&#64;yaserat2014-source</sub> | **1** | 0 | 0 | 0 | 0 |
+| 620 | [Yassin Hakim](https://github.com/Yassin-HakimAyoub) <sub>&#64;Yassin-HakimAyoub</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1477,13 +1480,13 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Anas Houran](https://github.com/Anasshouran) <sub>&#64;Anasshouran</sub> | **239** | #12 |
-| 🥈 | [Ali Alhashimi](https://github.com/alilibx) <sub>&#64;alilibx</sub> | **207** | #2 |
+| 🥇 | [Ali Alhashimi](https://github.com/alilibx) <sub>&#64;alilibx</sub> | **247** | #2 |
+| 🥈 | [Anas Houran](https://github.com/Anasshouran) <sub>&#64;Anasshouran</sub> | **239** | #12 |
 | 🥉 | [abdulla bashir](https://github.com/3bdalla3adil) <sub>&#64;3bdalla3adil</sub> | **98** | #14 |
 | 4 | [Daoud Tajeldeinn Ahmed](https://github.com/daoudtajeldeinn-png) <sub>&#64;daoudtajeldeinn-png</sub> | **57** | #3 |
 | 5 | [MutwakilX](https://github.com/Wadamzmail) <sub>&#64;Wadamzmail</sub> | **49** | #16 |
 | 6 | [Osama Adil](https://github.com/phr3nzy) <sub>&#64;phr3nzy</sub> | **48** | #45 |
-| 7 | [ALi Abdellatif](https://github.com/249f) <sub>&#64;249f</sub> | **43** | #10 |
+| 7 | [ALi Abdellatif](https://github.com/249f) <sub>&#64;249f</sub> | **43** | #11 |
 | 8 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **34** | #5 |
 | 9 | [Amin Elhag](https://github.com/AminElhag) <sub>&#64;AminElhag</sub> | **33** | #177 |
 | 10 | [&#64;lsadigHadI](https://github.com/Kcoof) <sub>&#64;Kcoof</sub> | **32** | #50 |
@@ -1498,8 +1501,8 @@
 | 🥇 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **10** | #5 |
 | 🥈 | [Siddig Salahaldin](https://github.com/siddigsalahaldin) <sub>&#64;siddigsalahaldin</sub> | **8** | #203 |
 | 🥉 | [MutwakilX](https://github.com/Wadamzmail) <sub>&#64;Wadamzmail</sub> | **6** | #16 |
-| 4 | [Mohamed](https://github.com/mohamedmelsayed) <sub>&#64;mohamedmelsayed</sub> | **5** | #223 |
-| 5 | [Ali Alhashimi](https://github.com/alilibx) <sub>&#64;alilibx</sub> | **4** | #2 |
+| 4 | [Ali Alhashimi](https://github.com/alilibx) <sub>&#64;alilibx</sub> | **5** | #2 |
+| 5 | [Mohamed](https://github.com/mohamedmelsayed) <sub>&#64;mohamedmelsayed</sub> | **5** | #223 |
 | 6 | [YOUSIF ANI](https://github.com/yousifyou) <sub>&#64;yousifyou</sub> | **3** | #228 |
 | 7 | [Abdalmonem Abdalrahem](https://github.com/Abdalmonem2002) <sub>&#64;Abdalmonem2002</sub> | **3** | #246 |
 | 8 | [Majzoub Al siddig](https://github.com/majzoub-alsiddig) <sub>&#64;majzoub-alsiddig</sub> | **2** | #30 |
@@ -1514,13 +1517,13 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [MutwakilX](https://github.com/Wadamzmail) <sub>&#64;Wadamzmail</sub> | **56** | #16 |
-| 🥈 | [Ibrahim Hanafi Mohamed Hanafi](https://github.com/hima890) <sub>&#64;hima890</sub> | **52** | #27 |
-| 🥉 | [Abdalla Elsayed](https://github.com/aaami1ster) <sub>&#64;aaami1ster</sub> | **45** | #19 |
-| 4 | [Ali Alhashimi](https://github.com/alilibx) <sub>&#64;alilibx</sub> | **38** | #2 |
+| 🥈 | [Ali Alhashimi](https://github.com/alilibx) <sub>&#64;alilibx</sub> | **54** | #2 |
+| 🥉 | [Ibrahim Hanafi Mohamed Hanafi](https://github.com/hima890) <sub>&#64;hima890</sub> | **52** | #27 |
+| 4 | [Abdalla Elsayed](https://github.com/aaami1ster) <sub>&#64;aaami1ster</sub> | **45** | #19 |
 | 5 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **32** | #5 |
 | 6 | [Anas Houran](https://github.com/Anasshouran) <sub>&#64;Anasshouran</sub> | **21** | #12 |
 | 7 | [OMER SAEED](https://github.com/blacksud0) <sub>&#64;blacksud0</sub> | **16** | #173 |
-| 8 | [shareef](https://github.com/sherif414) <sub>&#64;sherif414</sub> | **15** | #8 |
+| 8 | [shareef](https://github.com/sherif414) <sub>&#64;sherif414</sub> | **15** | #9 |
 | 9 | [Ashraf Alhaj](https://github.com/hacktolove) <sub>&#64;hacktolove</sub> | **14** | #92 |
 | 10 | [MoKa204](https://github.com/MoKa204) <sub>&#64;MoKa204</sub> | **14** | #189 |
 
@@ -1529,8 +1532,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,436 of 1,439 discovered developers (3 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 1,438 of 1,438 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

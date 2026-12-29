@@ -1043,20 +1043,20 @@
 | 207 | [Sergot Ismael Chery](https://github.com/IziDevSpot) <sub>&#64;IziDevSpot</sub> | **5** | 4 | 0 | 0 | 0 |
 | 208 | [Guishny Desor](https://github.com/desorgui) <sub>&#64;desorgui</sub> | **5** | 3 | 0 | 0 | 0 |
 | 209 | [gayetanan](https://github.com/gayetanan) <sub>&#64;gayetanan</sub> | **5** | 3 | 0 | 0 | 0 |
-| 210 | [FAMOUS-TECH](https://github.com/Famous-Tech) <sub>&#64;Famous-Tech</sub> | **5** | 2 | 0 | 0 | 2 |
-| 211 | [Clivince Estinvil](https://github.com/estinvilclivince) <sub>&#64;estinvilclivince</sub> | **5** | 2 | 0 | 0 | 0 |
-| 212 | [Moulin Info](https://github.com/mouliteinfo) <sub>&#64;mouliteinfo</sub> | **5** | 2 | 0 | 0 | 0 |
-| 213 | [Benito Suprien](https://github.com/benitosuprien11-ui) <sub>&#64;benitosuprien11-ui</sub> | **5** | 2 | 0 | 0 | 0 |
-| 214 | [Haitian D.E.V. (Developers for Emerging…](https://github.com/devhaitian) <sub>&#64;devhaitian</sub> | **5** | 2 | 0 | 0 | 0 |
-| 215 | [Dep Arts](https://github.com/departsnews-ship-it) <sub>&#64;departsnews-ship-it</sub> | **5** | 1 | 0 | 0 | 0 |
-| 216 | [Fritz Robenson Jeune](https://github.com/fritzjeune) <sub>&#64;fritzjeune</sub> | **5** | 0 | 0 | 0 | 0 |
-| 217 | [Mondly Marcellus](https://github.com/devmarcellus) <sub>&#64;devmarcellus</sub> | **5** | 0 | 0 | 0 | 0 |
-| 218 | [ELISE , DUFRENE boss CRYPTO](https://github.com/elisedufrene275-glitch) <sub>&#64;elisedufrene275-glitch</sub> | **5** | 0 | 0 | 0 | 3 |
-| 219 | [gregpinchy](https://github.com/gregpinchy) <sub>&#64;gregpinchy</sub> | **4** | 4 | 0 | 0 | 0 |
-| 220 | [Patrick ATTIE](https://github.com/patrickattie1) <sub>&#64;patrickattie1</sub> | **4** | 3 | 0 | 0 | 0 |
-| 221 | [Barbara G. Theodore](https://github.com/BGTheodore) <sub>&#64;BGTheodore</sub> | **4** | 3 | 0 | 0 | 0 |
-| 222 | [wisnercelucus](https://github.com/wisnercelucus) <sub>&#64;wisnercelucus</sub> | **4** | 3 | 0 | 0 | 0 |
-| 223 | [Michée DAUDIER](https://github.com/IngDaudier) <sub>&#64;IngDaudier</sub> | **4** | 3 | 0 | 0 | 0 |
+| 210 | [Clivince Estinvil](https://github.com/estinvilclivince) <sub>&#64;estinvilclivince</sub> | **5** | 2 | 0 | 0 | 0 |
+| 211 | [Moulin Info](https://github.com/mouliteinfo) <sub>&#64;mouliteinfo</sub> | **5** | 2 | 0 | 0 | 0 |
+| 212 | [Benito Suprien](https://github.com/benitosuprien11-ui) <sub>&#64;benitosuprien11-ui</sub> | **5** | 2 | 0 | 0 | 0 |
+| 213 | [Haitian D.E.V. (Developers for Emerging…](https://github.com/devhaitian) <sub>&#64;devhaitian</sub> | **5** | 2 | 0 | 0 | 0 |
+| 214 | [Dep Arts](https://github.com/departsnews-ship-it) <sub>&#64;departsnews-ship-it</sub> | **5** | 1 | 0 | 0 | 0 |
+| 215 | [Fritz Robenson Jeune](https://github.com/fritzjeune) <sub>&#64;fritzjeune</sub> | **5** | 0 | 0 | 0 | 0 |
+| 216 | [Mondly Marcellus](https://github.com/devmarcellus) <sub>&#64;devmarcellus</sub> | **5** | 0 | 0 | 0 | 0 |
+| 217 | [ELISE , DUFRENE boss CRYPTO](https://github.com/elisedufrene275-glitch) <sub>&#64;elisedufrene275-glitch</sub> | **5** | 0 | 0 | 0 | 3 |
+| 218 | [gregpinchy](https://github.com/gregpinchy) <sub>&#64;gregpinchy</sub> | **4** | 4 | 0 | 0 | 0 |
+| 219 | [Patrick ATTIE](https://github.com/patrickattie1) <sub>&#64;patrickattie1</sub> | **4** | 3 | 0 | 0 | 0 |
+| 220 | [Barbara G. Theodore](https://github.com/BGTheodore) <sub>&#64;BGTheodore</sub> | **4** | 3 | 0 | 0 | 0 |
+| 221 | [wisnercelucus](https://github.com/wisnercelucus) <sub>&#64;wisnercelucus</sub> | **4** | 3 | 0 | 0 | 0 |
+| 222 | [Michée DAUDIER](https://github.com/IngDaudier) <sub>&#64;IngDaudier</sub> | **4** | 3 | 0 | 0 | 0 |
+| 223 | [FAMOUS-TECH](https://github.com/Famous-Tech) <sub>&#64;Famous-Tech</sub> | **4** | 2 | 0 | 0 | 2 |
 | 224 | [Nicolas Carl C. J.](https://github.com/Carl-Ken) <sub>&#64;Carl-Ken</sub> | **4** | 2 | 0 | 0 | 0 |
 | 225 | [Ilfran Joseph](https://github.com/decnemario-dotcom) <sub>&#64;decnemario-dotcom</sub> | **4** | 2 | 0 | 0 | 0 |
 | 226 | [Simon Karly](https://github.com/KarlySIMON) <sub>&#64;KarlySIMON</sub> | **4** | 2 | 0 | 0 | 0 |
@@ -1219,7 +1219,7 @@
 | 7 | [Jyvor Slaadel Mortimer](https://github.com/antifugazis) <sub>&#64;antifugazis</sub> | **5** | #26 |
 | 8 | [Florus Kario](https://github.com/kario-13) <sub>&#64;kario-13</sub> | **5** | #72 |
 | 9 | [Mc](https://github.com/Cmackeydev) <sub>&#64;Cmackeydev</sub> | **3** | #59 |
-| 10 | [ELISE , DUFRENE boss CRYPTO](https://github.com/elisedufrene275-glitch) <sub>&#64;elisedufrene275-glitch</sub> | **3** | #218 |
+| 10 | [ELISE , DUFRENE boss CRYPTO](https://github.com/elisedufrene275-glitch) <sub>&#64;elisedufrene275-glitch</sub> | **3** | #217 |
 
 </details>
 

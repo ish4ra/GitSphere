@@ -32,35 +32,35 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/0xAX"><img src="https://avatars.githubusercontent.com/u/2699235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xAX"><b>Alex Kuleshov</b></a><br><sub>&#64;0xAX</sub></td>
-<td align="right"><b>3,817</b></td>
+<td align="right"><b>3,818</b></td>
 <td align="right">37</td>
 <td><sub>Kazakhstan, Astana</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Kairatzh"><img src="https://avatars.githubusercontent.com/u/148870880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kairatzh"><b>kirtzh</b></a><br><sub>&#64;Kairatzh</sub></td>
-<td align="right"><b>2,819</b></td>
+<td align="right"><b>2,811</b></td>
 <td align="right">73</td>
 <td><sub>Aktobe, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/henrypp"><img src="https://avatars.githubusercontent.com/u/3902025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henrypp"><b>henrypp</b></a><br><sub>&#64;henrypp</sub></td>
-<td align="right"><b>1,992</b></td>
+<td align="right"><b>1,994</b></td>
 <td align="right">19</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mikonyaa"><img src="https://avatars.githubusercontent.com/u/227049489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikonyaa"><b>miko</b></a><br><sub>&#64;mikonyaa</sub></td>
-<td align="right"><b>1,557</b></td>
-<td align="right">20</td>
+<td align="right"><b>1,550</b></td>
+<td align="right">21</td>
 <td><sub>Astana, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/finik404"><img src="https://avatars.githubusercontent.com/u/89292083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/finik404"><b>Dmitriy Bozhko</b></a><br><sub>&#64;finik404</sub></td>
-<td align="right"><b>1,047</b></td>
+<td align="right"><b>1,048</b></td>
 <td align="right">49</td>
 <td><sub>Kazakhstan, Kostanay</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,460 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 15 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

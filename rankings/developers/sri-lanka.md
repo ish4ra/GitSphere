@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Thizh"><img src="https://avatars.githubusercontent.com/u/70251552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thizh"><b>Thizh Wick</b></a><br><sub>&#64;Thizh</sub></td>
-<td align="right"><b>3,982</b></td>
+<td align="right"><b>3,976</b></td>
 <td align="right">21</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/nisalgunawardhana"><img src="https://avatars.githubusercontent.com/u/127661397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nisalgunawardhana"><b>Nisal Gunawardhana</b></a><br><sub>&#64;nisalgunawardhana</sub></td>
 <td align="right"><b>1,251</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mnpsnuwan"><img src="https://avatars.githubusercontent.com/u/13162846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnpsnuwan"><b>Nuwan Samarasinghe</b></a><br><sub>&#64;mnpsnuwan</sub></td>
-<td align="right"><b>1,236</b></td>
+<td align="right"><b>1,238</b></td>
 <td align="right">31</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/manulthanura"><img src="https://avatars.githubusercontent.com/u/91767649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manulthanura"><b>Manul Thanura</b></a><br><sub>&#64;manulthanura</sub></td>
-<td align="right"><b>1,081</b></td>
+<td align="right"><b>1,082</b></td>
 <td align="right">45</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

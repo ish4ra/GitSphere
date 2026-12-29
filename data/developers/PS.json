@@ -5,9 +5,9 @@
 "country": {"code":"PS","name":"Palestine","slug":"palestine"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":1826,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":134,"terms":141,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":1820,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":137,"terms":141,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjgwMzg2NTk=","login":"shadeed","name":"Ahmad Shadeed","url":"https://github.com/shadeed","avatarUrl":"https://avatars.githubusercontent.com/u/8038659?s=80&v=4","followers":1862,"publicRepos":24,"location":"Tulkarm, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
+  {"rank":1,"id":"MDQ6VXNlcjgwMzg2NTk=","login":"shadeed","name":"Ahmad Shadeed","url":"https://github.com/shadeed","avatarUrl":"https://avatars.githubusercontent.com/u/8038659?s=80&v=4","followers":1862,"publicRepos":24,"location":"Tulkarm, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjY1MTUxNzAx","login":"sondosaabed","name":"Sondos Ahmad Aabed","url":"https://github.com/sondosaabed","avatarUrl":"https://avatars.githubusercontent.com/u/65151701?s=80&v=4","followers":812,"publicRepos":127,"location":"Code for Palestine, Al-Bireh","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":3,"id":"U_kgDOCcETMg","login":"heba-mustafa59","name":"Heba Jalil ☆","url":"https://github.com/heba-mustafa59","avatarUrl":"https://avatars.githubusercontent.com/u/163648306?s=80&v=4","followers":645,"publicRepos":59,"location":"𝐒𝐚𝐥𝐟𝐢𝐭_𝐏𝐚𝐥𝐞𝐬𝐭𝐢𝐧𝐞","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":4,"id":"MDQ6VXNlcjMwMTcwNw==","login":"msafadi","name":"Mohammed Safadi","url":"https://github.com/msafadi","avatarUrl":"https://avatars.githubusercontent.com/u/301707?s=80&v=4","followers":494,"publicRepos":43,"location":"Gaza, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
@@ -102,7 +102,7 @@
   {"rank":93,"id":"U_kgDOClyALQ","login":"AlaaMousa05","name":"Alaa Mousa","url":"https://github.com/AlaaMousa05","avatarUrl":"https://avatars.githubusercontent.com/u/173834285?s=80&v=4","followers":54,"publicRepos":53,"location":"Tulkarem, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":94,"id":"MDQ6VXNlcjU1NzQ1Njc4","login":"Saeed99Madi","name":"Said Madi","url":"https://github.com/Saeed99Madi","avatarUrl":"https://avatars.githubusercontent.com/u/55745678?s=80&v=4","followers":54,"publicRepos":39,"location":"Palestine, Gaza","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":95,"id":"MDQ6VXNlcjczOTE2NTYz","login":"AmeerEleyan","name":"Ameer_M_Eleyan","url":"https://github.com/AmeerEleyan","avatarUrl":"https://avatars.githubusercontent.com/u/73916563?s=80&v=4","followers":54,"publicRepos":21,"location":"Ramallah,Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
-  {"rank":96,"id":"MDQ6VXNlcjY0MDc1ODM2","login":"aqsharef","name":"AbdalQader Shareef","url":"https://github.com/aqsharef","avatarUrl":"https://avatars.githubusercontent.com/u/64075836?s=80&v=4","followers":54,"publicRepos":18,"location":"Gaza, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
+  {"rank":96,"id":"MDQ6VXNlcjY0MDc1ODM2","login":"aqsharef","name":"AbdalQader Shareef","url":"https://github.com/aqsharef","avatarUrl":"https://avatars.githubusercontent.com/u/64075836?s=80&v=4","followers":54,"publicRepos":18,"location":"Gaza, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":97,"id":"MDQ6VXNlcjQ3ODkxMTI1","login":"mabushelbaia","name":"Mohammad Abu-Shelbaia","url":"https://github.com/mabushelbaia","avatarUrl":"https://avatars.githubusercontent.com/u/47891125?s=80&v=4","followers":53,"publicRepos":40,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":98,"id":"MDQ6VXNlcjYxOTY3NzE1","login":"RawanFarakhnah","name":"Rawan Farakhna","url":"https://github.com/RawanFarakhnah","avatarUrl":"https://avatars.githubusercontent.com/u/61967715?s=80&v=4","followers":53,"publicRepos":13,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":99,"id":"MDQ6VXNlcjg2NTczNTk2","login":"Sameeh-hussein","name":"Sameeh Hussein","url":"https://github.com/Sameeh-hussein","avatarUrl":"https://avatars.githubusercontent.com/u/86573596?s=80&v=4","followers":53,"publicRepos":11,"location":"Ramallah, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCvzZBg","login":"Ali-Bh-yahya","name":"Ali Yahya","url":"https://github.com/Ali-Bh-yahya","avatarUrl":"https://avatars.githubusercontent.com/u/184342790?s=80&v=4","followers":8,"publicRepos":8,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"U_kgDOBlbFUg","login":"heleena-fadi","name":"Heleena","url":"https://github.com/heleena-fadi","avatarUrl":"https://avatars.githubusercontent.com/u/106349906?s=80&v=4","followers":8,"publicRepos":8,"location":"Gaza-strip","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "55ace32d46ec4044",
-"updatedAt": "2026-12-29T11:26:57.484Z",
+"contentHash": "33825edaaba4a929",
+"updatedAt": "2026-12-29T12:04:10.304Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T11:26:57.484Z"
+"generatedAt": "2026-12-29T12:04:10.304Z"
 }

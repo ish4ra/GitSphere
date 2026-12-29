@@ -5,7 +5,7 @@
 "country": {"code":"CI","name":"Côte d'Ivoire","slug":"cote-d-ivoire"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1758,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":134,"terms":151,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1751,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":134,"terms":151,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODNk9bQ","login":"Langageneo","name":"Parfait Guiri","url":"https://github.com/Langageneo","avatarUrl":"https://avatars.githubusercontent.com/u/215563629?s=80&v=4","followers":405,"publicRepos":48,"location":"Abidjan Côte d'Ivoire","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"U_kgDOBgfv3g","login":"Bleu-Yves-Sopoude","name":"Bleu Yves Sopoude","url":"https://github.com/Bleu-Yves-Sopoude","avatarUrl":"https://avatars.githubusercontent.com/u/101183454?s=80&v=4","followers":280,"publicRepos":74,"location":"Ivory Coast","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjY5ODg3MDU0","login":"oumar12345","name":"Oumar Bamba","url":"https://github.com/oumar12345","avatarUrl":"https://avatars.githubusercontent.com/u/69887054?s=80&v=4","followers":1,"publicRepos":2,"location":"Côte d'Ivoire - Abidjan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"U_kgDOEqnZyw","login":"PaterneAsiehoussou","name":"paterne A.","url":"https://github.com/PaterneAsiehoussou","avatarUrl":"https://avatars.githubusercontent.com/u/313121227?s=80&v=4","followers":1,"publicRepos":2,"location":"Côte d'ivoire","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "d50b2adfecff2eb7",
-"updatedAt": "2026-12-29T11:26:57.484Z",
+"contentHash": "fc5b36197fd3920e",
+"updatedAt": "2026-12-29T12:04:10.304Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T11:26:57.484Z"
+"generatedAt": "2026-12-29T12:04:10.304Z"
 }

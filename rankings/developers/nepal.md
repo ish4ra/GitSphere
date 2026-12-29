@@ -67,28 +67,28 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/infopradip"><img src="https://avatars.githubusercontent.com/u/59313918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infopradip"><b>Pradip</b></a><br><sub>&#64;infopradip</sub></td>
-<td align="right"><b>2,038</b></td>
+<td align="right"><b>2,039</b></td>
 <td align="right">39</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/devsargam"><img src="https://avatars.githubusercontent.com/u/76874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devsargam"><b>Sargam</b></a><br><sub>&#64;devsargam</sub></td>
-<td align="right"><b>2,018</b></td>
+<td align="right"><b>2,019</b></td>
 <td align="right">140</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/gitechnologi"><img src="https://avatars.githubusercontent.com/u/132764878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gitechnologi"><b>GI Technology Pvt. Ltd.</b></a><br><sub>&#64;gitechnologi</sub></td>
-<td align="right"><b>1,704</b></td>
+<td align="right"><b>1,705</b></td>
 <td align="right">2</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/pushitchaudhary"><img src="https://avatars.githubusercontent.com/u/56717453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pushitchaudhary"><b>Pushit Chaudhary</b></a><br><sub>&#64;pushitchaudhary</sub></td>
-<td align="right"><b>1,366</b></td>
+<td align="right"><b>1,367</b></td>
 <td align="right">53</td>
 <td><sub>Pokhara, Nepal</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

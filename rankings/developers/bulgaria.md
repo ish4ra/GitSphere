@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/MariyaSha"><img src="https://avatars.githubusercontent.com/u/32107652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MariyaSha"><b>Mariya</b></a><br><sub>&#64;MariyaSha</sub></td>
-<td align="right"><b>6,461</b></td>
+<td align="right"><b>6,462</b></td>
 <td align="right">100</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/NikolayIT"><img src="https://avatars.githubusercontent.com/u/3106986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikolayIT"><b>Nikolay Kostov</b></a><br><sub>&#64;NikolayIT</sub></td>
-<td align="right"><b>2,070</b></td>
+<td align="right"><b>2,071</b></td>
 <td align="right">28</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/krasimir"><img src="https://avatars.githubusercontent.com/u/528677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krasimir"><b>Krasimir Tsonev</b></a><br><sub>&#64;krasimir</sub></td>
 <td align="right"><b>2,047</b></td>
-<td align="right">228</td>
+<td align="right">229</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
 <tr>
@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/bobbyiliev"><img src="https://avatars.githubusercontent.com/u/21223421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobbyiliev"><b>Bobby Iliev</b></a><br><sub>&#64;bobbyiliev</sub></td>
-<td align="right"><b>1,237</b></td>
-<td align="right">128</td>
+<td align="right"><b>1,238</b></td>
+<td align="right">132</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

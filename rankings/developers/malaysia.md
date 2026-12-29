@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/shuvonsec"><img src="https://avatars.githubusercontent.com/u/83355567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shuvonsec"><b>Md Shariar Shanaz Shuvon</b></a><br><sub>&#64;shuvonsec</sub></td>
-<td align="right"><b>2,412</b></td>
+<td align="right"><b>2,411</b></td>
 <td align="right">86</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc-chuah"><b>RC Chuah</b></a><br><sub>&#64;rc-chuah</sub></td>
-<td align="right"><b>1,786</b></td>
+<td align="right"><b>1,779</b></td>
 <td align="right">744</td>
 <td><sub>Shah Alam, Selangor, Malaysia</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Shamim-Al-Mamun"><img src="https://avatars.githubusercontent.com/u/86506636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shamim-Al-Mamun"><b>Mamun</b></a><br><sub>&#64;Shamim-Al-Mamun</sub></td>
-<td align="right"><b>1,557</b></td>
+<td align="right"><b>1,559</b></td>
 <td align="right">48</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
@@ -965,12 +965,12 @@
 | 323 | [Wei-Ming Thor](https://github.com/wmthor) <sub>&#64;wmthor</sub> | **65** | 7 | <sub>Malaysia</sub> |
 | 324 | [Ashish Dutt](https://github.com/duttashi) <sub>&#64;duttashi</sub> | **65** | 0 | <sub>Kuala Lumpur</sub> |
 | 325 | [Andrew Yong](https://github.com/ndoo) <sub>&#64;ndoo</sub> | **64** | 93 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 326 | [Zackry Rosli](https://github.com/zekr89) <sub>&#64;zekr89</sub> | **64** | 23 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 327 | [syafiq faiz](https://github.com/syafiqfaiz) <sub>&#64;syafiqfaiz</sub> | **63** | 128 | <sub>kajang, selangor, malaysia</sub> |
-| 328 | [Muhammad Hamizi Jaminan](https://github.com/hymns) <sub>&#64;hymns</sub> | **63** | 113 | <sub>Johor, Malaysia</sub> |
-| 329 | [Lim Ting Wei](https://github.com/tylerlim) <sub>&#64;tylerlim</sub> | **63** | 45 | <sub>Pulau Penang, Malaysia</sub> |
-| 330 | [Shahadan Bin Saad](https://github.com/addff) <sub>&#64;addff</sub> | **63** | 34 | <sub>Jasin, Malaysia</sub> |
-| 331 | [Wan Nor Arifin](https://github.com/wnarifin) <sub>&#64;wnarifin</sub> | **63** | 34 | <sub>Malaysia</sub> |
+| 326 | [Wan Nor Arifin](https://github.com/wnarifin) <sub>&#64;wnarifin</sub> | **64** | 34 | <sub>Malaysia</sub> |
+| 327 | [Zackry Rosli](https://github.com/zekr89) <sub>&#64;zekr89</sub> | **64** | 23 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 328 | [syafiq faiz](https://github.com/syafiqfaiz) <sub>&#64;syafiqfaiz</sub> | **63** | 128 | <sub>kajang, selangor, malaysia</sub> |
+| 329 | [Muhammad Hamizi Jaminan](https://github.com/hymns) <sub>&#64;hymns</sub> | **63** | 113 | <sub>Johor, Malaysia</sub> |
+| 330 | [Lim Ting Wei](https://github.com/tylerlim) <sub>&#64;tylerlim</sub> | **63** | 45 | <sub>Pulau Penang, Malaysia</sub> |
+| 331 | [Shahadan Bin Saad](https://github.com/addff) <sub>&#64;addff</sub> | **63** | 34 | <sub>Jasin, Malaysia</sub> |
 | 332 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **62** | 147 | <sub>Malaysia</sub> |
 | 333 | [Dev Mowlid Haibe](https://github.com/mawlid1431) <sub>&#64;mawlid1431</sub> | **62** | 136 | <sub>malaysia</sub> |
 | 334 | [fyezool](https://github.com/fyezool) <sub>&#64;fyezool</sub> | **62** | 109 | <sub>Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

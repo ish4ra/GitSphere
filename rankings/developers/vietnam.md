@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/tulna07"><img src="https://avatars.githubusercontent.com/u/72339711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tulna07"><b>Tu Le</b></a><br><sub>&#64;tulna07</sub></td>
-<td align="right"><b>4,518</b></td>
+<td align="right"><b>4,512</b></td>
 <td align="right">39</td>
 <td><sub>Ho Chi Minh City, Vietnam</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/duongminh318"><img src="https://avatars.githubusercontent.com/u/78397137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duongminh318"><b>duongminh318</b></a><br><sub>&#64;duongminh318</sub></td>
-<td align="right"><b>2,157</b></td>
+<td align="right"><b>2,153</b></td>
 <td align="right">73</td>
 <td><sub>CanTho City, Viet Nam</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/maxrave-dev"><img src="https://avatars.githubusercontent.com/u/113747128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxrave-dev"><b>Nguyễn Đức Tuấn Minh</b></a><br><sub>&#64;maxrave-dev</sub></td>
-<td align="right"><b>1,808</b></td>
+<td align="right"><b>1,811</b></td>
 <td align="right">50</td>
 <td><sub>Vietnam</sub></td>
 </tr>
@@ -109,23 +109,23 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ZuzooVn"><img src="https://avatars.githubusercontent.com/u/1429230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZuzooVn"><b>Nam Vu</b></a><br><sub>&#64;ZuzooVn</sub></td>
-<td align="right"><b>1,503</b></td>
+<td align="right"><b>1,502</b></td>
 <td align="right">46</td>
 <td><sub>Vietnam</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/huanchain"><img src="https://avatars.githubusercontent.com/u/13021427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huanchain"><b>Huan Capital</b></a><br><sub>&#64;huanchain</sub></td>
+<td align="right"><b>1,498</b></td>
+<td align="right">188</td>
+<td><sub>Viet Nam</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/sondnpt00343"><img src="https://avatars.githubusercontent.com/u/18712667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sondnpt00343"><b>Github F8</b></a><br><sub>&#64;sondnpt00343</sub></td>
 <td align="right"><b>1,490</b></td>
 <td align="right">94</td>
 <td><sub>Vietnam</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/huanchain"><img src="https://avatars.githubusercontent.com/u/13021427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huanchain"><b>Huan Capital</b></a><br><sub>&#64;huanchain</sub></td>
-<td align="right"><b>1,476</b></td>
-<td align="right">188</td>
-<td><sub>Viet Nam</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Landon153"><img src="https://avatars.githubusercontent.com/u/43365714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Landon153"><b>Nguyễn Thành Đạt - Landon</b></a><br><sub>&#64;Landon153</sub></td>
-<td align="right"><b>1,192</b></td>
+<td align="right"><b>1,187</b></td>
 <td align="right">84</td>
 <td><sub>Ho Chi Minh City</sub></td>
 </tr>
@@ -152,13 +152,13 @@
 <td align="right">19</td>
 <td><a href="https://github.com/dopaemon"><img src="https://avatars.githubusercontent.com/u/43093213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dopaemon"><b>Trần Nguyễn Tuấn Anh</b></a><br><sub>&#64;dopaemon</sub></td>
 <td align="right"><b>1,172</b></td>
-<td align="right">326</td>
+<td align="right">327</td>
 <td><sub>Vietnam</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/tientq64"><img src="https://avatars.githubusercontent.com/u/15934554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tientq64"><b>Tran Quang Tien</b></a><br><sub>&#64;tientq64</sub></td>
-<td align="right"><b>1,147</b></td>
+<td align="right"><b>1,148</b></td>
 <td align="right">68</td>
 <td><sub>Hanoi, Vietnam</sub></td>
 </tr>
@@ -1321,7 +1321,7 @@
 | 671 | [Luke](https://github.com/locchh) <sub>&#64;locchh</sub> | **74** | 3 | <sub>Vietnam</sub> |
 | 672 | [Huỳnh Trần Đăng Khoa](https://github.com/htdangkhoa) <sub>&#64;htdangkhoa</sub> | **73** | 179 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 673 | [Nguyen Cong Hoang](https://github.com/openhoangnc) <sub>&#64;openhoangnc</sub> | **73** | 102 | <sub>Vietnam</sub> |
-| 674 | [Hoàng Anh Tuấn](https://github.com/hoanganhtuan95ptit) <sub>&#64;hoanganhtuan95ptit</sub> | **73** | 64 | <sub>HaNoi, VietNam</sub> |
+| 674 | [Hoàng Anh Tuấn](https://github.com/hoanganhtuan95ptit) <sub>&#64;hoanganhtuan95ptit</sub> | **73** | 65 | <sub>HaNoi, VietNam</sub> |
 | 675 | [Aleksei Artemev](https://github.com/bartleby) <sub>&#64;bartleby</sub> | **73** | 53 | <sub>Vietnam</sub> |
 | 676 | [Heva](https://github.com/south1907) <sub>&#64;south1907</sub> | **73** | 28 | <sub>Viet Nam</sub> |
 | 677 | [Shin24](https://github.com/CP04042K) <sub>&#64;CP04042K</sub> | **73** | 22 | <sub>VietNam</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

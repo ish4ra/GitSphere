@@ -5,7 +5,7 @@
 "country": {"code":"KG","name":"Kyrgyzstan","slug":"kyrgyzstan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":5,"candidates":2008,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":89,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":5,"candidates":1998,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":89,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjc5MjQ1MTc0","login":"temirovazat","name":"Temirov Azat","url":"https://github.com/temirovazat","avatarUrl":"https://avatars.githubusercontent.com/u/79245174?s=80&v=4","followers":2209,"publicRepos":18,"location":"Bishkek, Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjE0NDUxMg==","login":"SergeyBiryukov","name":"Sergey Biryukov","url":"https://github.com/SergeyBiryukov","avatarUrl":"https://avatars.githubusercontent.com/u/144512?s=80&v=4","followers":690,"publicRepos":40,"location":"Bishkek, Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjY4MjgwMzQ2","login":"Lamanris","name":null,"url":"https://github.com/Lamanris","avatarUrl":"https://avatars.githubusercontent.com/u/68280346?s=80&v=4","followers":5,"publicRepos":28,"location":"Bishkek","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":1000,"id":"MDQ6VXNlcjc2MjIyNTY5","login":"Samat5501","name":"Samat Asylbek uulu","url":"https://github.com/Samat5501","avatarUrl":"https://avatars.githubusercontent.com/u/76222569?s=80&v=4","followers":5,"publicRepos":28,"location":"Bishkek Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "bb9da2e0c33d1d29",
-"updatedAt": "2026-12-29T11:26:57.484Z",
+"contentHash": "d37c7ef2450057fa",
+"updatedAt": "2026-12-29T12:04:10.304Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T11:26:57.484Z"
+"generatedAt": "2026-12-29T12:04:10.304Z"
 }

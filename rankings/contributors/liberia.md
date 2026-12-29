@@ -485,15 +485,6 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/tommyiversonj"><img src="https://avatars.githubusercontent.com/u/75326197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommyiversonj"><b>Tommy Iverson Johnson</b></a><br><sub>&#64;tommyiversonj · 7 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">56</td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/HUIX-2099"><img src="https://avatars.githubusercontent.com/u/235377626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HUIX-2099"><b>H U I X - 2 0 9 9</b></a><br><sub>&#64;HUIX-2099 · 0 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">73</td>
@@ -502,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/wtheophilusn-debug"><img src="https://avatars.githubusercontent.com/u/236128421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wtheophilusn-debug"><b>Theophilus Nehemiah Wherdaigar</b></a><br><sub>&#64;wtheophilusn-debug · 3 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">71</td>
@@ -511,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Morrisicode"><img src="https://avatars.githubusercontent.com/u/199629020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morrisicode"><b>Morris B. Kamara</b></a><br><sub>&#64;Morrisicode · 2 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">62</td>
@@ -520,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Phoenix-Titan"><img src="https://avatars.githubusercontent.com/u/145078675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phoenix-Titan"><b>Samuel Heath Barker</b></a><br><sub>&#64;Phoenix-Titan · 5 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">74</td>
@@ -529,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/VesseleeART277"><img src="https://avatars.githubusercontent.com/u/115402774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VesseleeART277"><b>vesseleegflomo</b></a><br><sub>&#64;VesseleeART277 · 0 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">66</td>
@@ -538,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Edouble01"><img src="https://avatars.githubusercontent.com/u/289409814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouble01"><b>Emmanuel Khalifa</b></a><br><sub>&#64;Edouble01 · 10 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">61</td>
@@ -547,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/amoskortub-create"><img src="https://avatars.githubusercontent.com/u/263505817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoskortub-create"><b>Amos B Kortu</b></a><br><sub>&#64;amoskortub-create · 0 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">71</td>
@@ -556,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Jerry2001397"><img src="https://avatars.githubusercontent.com/u/195163245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerry2001397"><b>Emmanuel Jerry Jr</b></a><br><sub>&#64;Jerry2001397 · 1 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">71</td>
@@ -565,11 +556,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Doumbouyah-Dev"><img src="https://avatars.githubusercontent.com/u/193141805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doumbouyah-Dev"><b>D. Solomon K. Youhn</b></a><br><sub>&#64;Doumbouyah-Dev · 0 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">62</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/tommyiversonj"><img src="https://avatars.githubusercontent.com/u/75326197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommyiversonj"><b>Tommy Iverson Johnson</b></a><br><sub>&#64;tommyiversonj · 7 followers</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">52</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

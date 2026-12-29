@@ -1259,9 +1259,9 @@
 | 609 | [Mikhael Fourie](https://github.com/mikhael-fourie) <sub>&#64;mikhael-fourie</sub> | **0** | 16 | <sub>Walvis Bay</sub> |
 | 610 | [ELLI N SHITUNA](https://github.com/ellin72) <sub>&#64;ellin72</sub> | **0** | 15 | <sub>erf 0635, Lipumbu Shilongo Stre…</sub> |
 | 611 | [Lorean De Vries](https://github.com/ldev22) <sub>&#64;ldev22</sub> | **0** | 15 | <sub>Windhoek, Namibia</sub> |
-| 612 | [Benjamin Shefika](https://github.com/ShefikaBenjaminH) <sub>&#64;ShefikaBenjaminH</sub> | **0** | 15 | <sub>Windhoek</sub> |
-| 613 | [Fredy Embashu](https://github.com/FredyEmbashu) <sub>&#64;FredyEmbashu</sub> | **0** | 14 | <sub>Namibia</sub> |
-| 614 | [Philip Kantewa](https://github.com/Phil2001na) <sub>&#64;Phil2001na</sub> | **0** | 14 | <sub>Namibia, windhoek</sub> |
+| 612 | [Philip Kantewa](https://github.com/Phil2001na) <sub>&#64;Phil2001na</sub> | **0** | 15 | <sub>Namibia, windhoek</sub> |
+| 613 | [Benjamin Shefika](https://github.com/ShefikaBenjaminH) <sub>&#64;ShefikaBenjaminH</sub> | **0** | 15 | <sub>Windhoek</sub> |
+| 614 | [Fredy Embashu](https://github.com/FredyEmbashu) <sub>&#64;FredyEmbashu</sub> | **0** | 14 | <sub>Namibia</sub> |
 | 615 | [Carmelino-Neto](https://github.com/carmelin-neto) <sub>&#64;carmelin-neto</sub> | **0** | 13 | <sub>Windhoek, Namibia</sub> |
 | 616 | [Chao](https://github.com/Chaoles) <sub>&#64;Chaoles</sub> | **0** | 13 | <sub>Aus</sub> |
 | 617 | [Emily Batubaja](https://github.com/EmilyWangah) <sub>&#64;EmilyWangah</sub> | **0** | 13 | <sub>Windhoek</sub> |

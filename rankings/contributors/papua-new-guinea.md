@@ -674,6 +674,15 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/TrevorGankarch"><img src="https://avatars.githubusercontent.com/u/65071457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TrevorGankarch"><b>Trevor Gankarch</b></a><br><sub>&#64;TrevorGankarch · 3 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/danielbandi36-hub"><img src="https://avatars.githubusercontent.com/u/258650599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielbandi36-hub"><b>Daniel Bandi</b></a><br><sub>&#64;danielbandi36-hub · 0 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">18</td>
@@ -682,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/tbrenton286-bot"><img src="https://avatars.githubusercontent.com/u/330706752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbrenton286-bot"><b>Brenton Taani</b></a><br><sub>&#64;tbrenton286-bot · 0 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">27</td>
@@ -691,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Elias-JOHN-PNG"><img src="https://avatars.githubusercontent.com/u/184465649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elias-JOHN-PNG"><b>Elias-JOHN-PNG</b></a><br><sub>&#64;Elias-JOHN-PNG · 0 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">25</td>
@@ -700,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/luikaka09"><img src="https://avatars.githubusercontent.com/u/292890523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luikaka09"><b>Lui</b></a><br><sub>&#64;luikaka09 · 0 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">25</td>
@@ -709,22 +718,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><a href="https://github.com/JHEK675"><img src="https://avatars.githubusercontent.com/u/230714184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JHEK675"><b>Hosea Wartabar Kolis</b></a><br><sub>&#64;JHEK675 · 24 followers</sub></td>
+<td align="right">78</td>
+<td><a href="https://github.com/JHEK675"><img src="https://avatars.githubusercontent.com/u/230714184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JHEK675"><b>Hosea Wartabar Kolis</b></a><br><sub>&#64;JHEK675 · 23 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">18</td>
 <td align="right">4</td>
 <td align="right">1</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/TrevorGankarch"><img src="https://avatars.githubusercontent.com/u/65071457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TrevorGankarch"><b>Trevor Gankarch</b></a><br><sub>&#64;TrevorGankarch · 3 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -793,7 +793,7 @@
 <td align="right">86</td>
 <td><a href="https://github.com/nathanpyamis"><img src="https://avatars.githubusercontent.com/u/134503553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathanpyamis"><b>Nathaniel Yamis</b></a><br><sub>&#64;nathanpyamis · 1 followers</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1189,7 +1189,7 @@
 | 4 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **4** | #19 |
 | 5 | [stk-tech](https://github.com/ml-stk) <sub>&#64;ml-stk</sub> | **1** | #9 |
 | 6 | [Christian Augustyn](https://github.com/chrisaugu) <sub>&#64;chrisaugu</sub> | **1** | #21 |
-| 7 | [Hosea Wartabar Kolis](https://github.com/JHEK675) <sub>&#64;JHEK675</sub> | **1** | #77 |
+| 7 | [Hosea Wartabar Kolis](https://github.com/JHEK675) <sub>&#64;JHEK675</sub> | **1** | #78 |
 
 </details>
 

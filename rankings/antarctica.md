@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/cayo"><b>ublue-os/cayo</b></a> <sub>archived</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">4</td>
-<td>Just</td>
+<td><img src="https://github.com/jeet-ganguly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeet-ganguly/birdy-edwards"><b>jeet-ganguly/birdy-edwards</b></a><br><sub>Automated AI powered Facebook intelligence tool for target profiling, network analysis and threat reporting. Runs entir…</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">15</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Shell | 13 | ████████ | 6.3k | #8 <a href="https://github.com/ublue-os/bluefin">ublue-os/bluefin</a> |
-| Python | 10 | ██████▏ | 4.2k | #12 <a href="https://github.com/nvk/llm-wiki">nvk/llm-wiki</a> |
+| Python | 11 | ██████▊ | 4.3k | #12 <a href="https://github.com/nvk/llm-wiki">nvk/llm-wiki</a> |
 | Go | 9 | █████▌ | 2.7k | #19 <a href="https://github.com/ublue-os/fleek">ublue-os/fleek</a> |
 | TypeScript | 8 | ████▉ | 17k | #4 <a href="https://github.com/FxEmbed/FxEmbed">FxEmbed/FxEmbed</a> |
 | C# | 8 | ████▉ | 2.8k | #13 <a href="https://github.com/Washi1337/AsmResolver">Washi1337/AsmResolver</a> |
@@ -741,8 +741,8 @@
 | No language detected | 7 | ████▎ | 14k | #2 <a href="https://github.com/r-lyeh/single_file_libs">r-lyeh/single&#95;file&#95;libs</a> |
 | C | 6 | ███▊ | 3.7k | #9 <a href="https://github.com/MarlinFirmware/Configurations">MarlinFirmware/Configurations</a> |
 | Java | 5 | ███▏ | 1.7k | #14 <a href="https://github.com/sedmelluq/lavaplayer">sedmelluq/lavaplayer</a> |
-| Just | 4 | ██▌ | 11k | #3 <a href="https://github.com/ublue-os/bazzite">ublue-os/bazzite</a> |
 | Dockerfile | 4 | ██▌ | 976 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
+| Just | 3 | █▉ | 11k | #3 <a href="https://github.com/ublue-os/bazzite">ublue-os/bazzite</a> |
 | Rust | 3 | █▉ | 6.4k | #5 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
 | Ruby | 3 | █▉ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
 | C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
@@ -762,7 +762,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 109 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 108 stars; 150 attributed candidates are tracked.
 - 101 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 18 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

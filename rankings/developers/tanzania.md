@@ -32,21 +32,21 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/nyenza"><img src="https://avatars.githubusercontent.com/u/132350424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyenza"><b>Agrey Nyenza</b></a><br><sub>&#64;nyenza</sub></td>
-<td align="right"><b>1,504</b></td>
+<td align="right"><b>1,496</b></td>
 <td align="right">8</td>
 <td><sub>Iringa, Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/lykmapipo"><img src="https://avatars.githubusercontent.com/u/1610857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lykmapipo"><b>lally elias</b></a><br><sub>&#64;lykmapipo</sub></td>
-<td align="right"><b>1,131</b></td>
+<td align="right"><b>1,124</b></td>
 <td align="right">273</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/karimshaban01"><img src="https://avatars.githubusercontent.com/u/94116967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karimshaban01"><b>Karim S. Haruna</b></a><br><sub>&#64;karimshaban01</sub></td>
-<td align="right"><b>1,068</b></td>
+<td align="right"><b>1,069</b></td>
 <td align="right">53</td>
 <td><sub>ARUSHA, TANZANIA</sub></td>
 </tr>
@@ -762,8 +762,8 @@
 | 128 | [Drac Zihper](https://github.com/draczihper) <sub>&#64;draczihper</sub> | **59** | 59 | <sub>Tanzania</sub> |
 | 129 | [Karim](https://github.com/karimkawambwa) <sub>&#64;karimkawambwa</sub> | **59** | 56 | <sub>Bagamoyo, Tanzania</sub> |
 | 130 | [Elia Mkumbo](https://github.com/Era360) <sub>&#64;Era360</sub> | **59** | 41 | <sub>Dar-es-salaam</sub> |
-| 131 | [Gordon Nchy](https://github.com/gordonnchy) <sub>&#64;gordonnchy</sub> | **59** | 15 | <sub>Tanzania</sub> |
-| 132 | [Mamsery P. R.](https://github.com/PatrickMamsery) <sub>&#64;PatrickMamsery</sub> | **58** | 55 | <sub>Dar es Salaam, Tanzania</sub> |
+| 131 | [Mamsery P. R.](https://github.com/PatrickMamsery) <sub>&#64;PatrickMamsery</sub> | **58** | 55 | <sub>Dar es Salaam, Tanzania</sub> |
+| 132 | [Gordon Nchy](https://github.com/gordonnchy) <sub>&#64;gordonnchy</sub> | **58** | 15 | <sub>Tanzania</sub> |
 | 133 | [Kelvin Mayeye](https://github.com/kelvinmayeye) <sub>&#64;kelvinmayeye</sub> | **57** | 30 | <sub>Dar es Salaam - Tanzania</sub> |
 | 134 | [WALTER KIMARO](https://github.com/jestrux) <sub>&#64;jestrux</sub> | **56** | 118 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 135 | [fridolinmpiza, Msc.](https://github.com/fmpiza) <sub>&#64;fmpiza</sub> | **56** | 91 | <sub>Tanzania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,364 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,359 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 47 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -564,8 +564,8 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/johnbalvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnbalvin/pyzill"><b>johnbalvin/pyzill</b></a><br><sub>Zillow scraper made in Python</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">18</td>
+<td align="right"><b>108</b></td>
+<td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>

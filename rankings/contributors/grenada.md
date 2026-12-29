@@ -978,13 +978,13 @@
 | 142 | [Saturnino Escolano López](https://github.com/saturescolano) <sub>&#64;saturescolano</sub> | **113** | 80 | 24 | 0 | 2 |
 | 143 | [Antonio Martín León](https://github.com/antonioml97) <sub>&#64;antonioml97</sub> | **113** | 63 | 27 | 0 | 20 |
 | 144 | [Víctor Cruz](https://github.com/vkthor) <sub>&#64;vkthor</sub> | **112** | 107 | 0 | 0 | 0 |
-| 145 | [Alquitran](https://github.com/roberlks) <sub>&#64;roberlks</sub> | **110** | 86 | 20 | 2 | 1 |
-| 146 | [Ruben Bermudez](https://github.com/rubenlagus) <sub>&#64;rubenlagus</sub> | **110** | 58 | 23 | 28 | 0 |
+| 145 | [Ruben Bermudez](https://github.com/rubenlagus) <sub>&#64;rubenlagus</sub> | **112** | 58 | 23 | 30 | 0 |
+| 146 | [Alquitran](https://github.com/roberlks) <sub>&#64;roberlks</sub> | **110** | 86 | 20 | 2 | 1 |
 | 147 | [David Martinez Diaz](https://github.com/Duva-01) <sub>&#64;Duva-01</sub> | **107** | 103 | 0 | 0 | 0 |
-| 148 | [Trudy Gill](https://github.com/trudygill) <sub>&#64;trudygill</sub> | **107** | 87 | 6 | 1 | 0 |
-| 149 | [Joscha Meyer](https://github.com/schnipseljagd) <sub>&#64;schnipseljagd</sub> | **106** | 82 | 9 | 10 | 1 |
-| 150 | [Ángel Gómez](https://github.com/harvestcore) <sub>&#64;harvestcore</sub> | **106** | 58 | 25 | 21 | 0 |
-| 151 | [José Camacho](https://github.com/josecamachop) <sub>&#64;josecamachop</sub> | **105** | 99 | 0 | 0 | 4 |
+| 148 | [José Camacho](https://github.com/josecamachop) <sub>&#64;josecamachop</sub> | **107** | 101 | 0 | 0 | 4 |
+| 149 | [Trudy Gill](https://github.com/trudygill) <sub>&#64;trudygill</sub> | **107** | 87 | 6 | 1 | 0 |
+| 150 | [Joscha Meyer](https://github.com/schnipseljagd) <sub>&#64;schnipseljagd</sub> | **106** | 82 | 9 | 10 | 1 |
+| 151 | [Ángel Gómez](https://github.com/harvestcore) <sub>&#64;harvestcore</sub> | **106** | 58 | 25 | 21 | 0 |
 | 152 | [Daniel Pérez Ruiz](https://github.com/danielsp13) <sub>&#64;danielsp13</sub> | **105** | 85 | 0 | 0 | 18 |
 | 153 | [Rafael Vázquez Conejo](https://github.com/RafaelConejo) <sub>&#64;RafaelConejo</sub> | **104** | 102 | 1 | 0 | 0 |
 | 154 | [Lenus Walker](https://github.com/lenuswalker) <sub>&#64;lenuswalker</sub> | **104** | 81 | 6 | 0 | 13 |

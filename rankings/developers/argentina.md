@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/goncy"><img src="https://avatars.githubusercontent.com/u/6494462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goncy"><b>Gonzalo Pozzo</b></a><br><sub>&#64;goncy</sub></td>
 <td align="right"><b>5,119</b></td>
-<td align="right">300</td>
+<td align="right">299</td>
 <td><sub>Quilmes, Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/pablokbs"><img src="https://avatars.githubusercontent.com/u/4028336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pablokbs"><b>Pablo Fredrikson</b></a><br><sub>&#64;pablokbs</sub></td>
-<td align="right"><b>3,931</b></td>
-<td align="right">88</td>
+<td align="right"><b>3,932</b></td>
+<td align="right">90</td>
 <td><sub>Mendoza, Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammwyy"><b>Sammwy</b></a><br><sub>&#64;sammwyy</sub></td>
-<td align="right"><b>2,759</b></td>
+<td align="right"><b>2,765</b></td>
 <td align="right">294</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -60,35 +60,35 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/HectorDanielAyarachiFuentes"><img src="https://avatars.githubusercontent.com/u/135895299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HectorDanielAyarachiFuentes"><b>Ayarachi Fuentes Hector Daniel</b></a><br><sub>&#64;HectorDanielAyarachiFuentes</sub></td>
-<td align="right"><b>2,227</b></td>
+<td align="right"><b>2,219</b></td>
 <td align="right">311</td>
 <td><sub>Neuquen-Neuquen</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/gerMdz"><img src="https://avatars.githubusercontent.com/u/59092100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerMdz"><b>gerMdz</b></a><br><sub>&#64;gerMdz</sub></td>
-<td align="right"><b>1,991</b></td>
+<td align="right"><b>1,987</b></td>
 <td align="right">92</td>
 <td><sub>Argentina / Mendoza</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/FrMahon"><img src="https://avatars.githubusercontent.com/u/169620028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrMahon"><b>Francisco Mahon</b></a><br><sub>&#64;FrMahon</sub></td>
-<td align="right"><b>1,836</b></td>
-<td align="right">7</td>
+<td align="right"><b>1,833</b></td>
+<td align="right">8</td>
 <td><sub>Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jrgarciadev"><img src="https://avatars.githubusercontent.com/u/30373425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrgarciadev"><b>Junior Garcia</b></a><br><sub>&#64;jrgarciadev</sub></td>
 <td align="right"><b>1,556</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/jaglux12"><img src="https://avatars.githubusercontent.com/u/83303348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaglux12"><b>Jaglux12</b></a><br><sub>&#64;jaglux12</sub></td>
-<td align="right"><b>1,525</b></td>
+<td align="right"><b>1,519</b></td>
 <td align="right">52</td>
 <td><sub>Tostado, Santa Fe</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/maurosoria"><img src="https://avatars.githubusercontent.com/u/1757675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maurosoria"><b>Mauro Soria</b></a><br><sub>&#64;maurosoria</sub></td>
-<td align="right"><b>1,293</b></td>
+<td align="right"><b>1,292</b></td>
 <td align="right">4</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/carolinabentresca"><img src="https://avatars.githubusercontent.com/u/88462536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carolinabentresca"><b>Carolina Bentresca</b></a><br><sub>&#64;carolinabentresca</sub></td>
-<td align="right"><b>1,152</b></td>
+<td align="right"><b>1,146</b></td>
 <td align="right">0</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/dacap"><img src="https://avatars.githubusercontent.com/u/39654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dacap"><b>David Capello</b></a><br><sub>&#64;dacap</sub></td>
-<td align="right"><b>1,015</b></td>
+<td align="right"><b>1,017</b></td>
 <td align="right">153</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

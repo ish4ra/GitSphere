@@ -197,6 +197,15 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/Math0202"><img src="https://avatars.githubusercontent.com/u/133082450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Math0202"><b>Tangeni Matheus</b></a><br><sub>&#64;Math0202 · 2 followers</sub></td>
+<td align="right"><b>469</b></td>
+<td align="right">465</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/mou-rush"><img src="https://avatars.githubusercontent.com/u/69241623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mou-rush"><b>Moureen</b></a><br><sub>&#64;mou-rush · 11 followers</sub></td>
 <td align="right"><b>457</b></td>
 <td align="right">401</td>
@@ -205,7 +214,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/yxbh"><img src="https://avatars.githubusercontent.com/u/3335392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yxbh"><b>Benjamin</b></a><br><sub>&#64;yxbh · 7 followers</sub></td>
 <td align="right"><b>449</b></td>
 <td align="right">273</td>
@@ -214,20 +223,11 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Sphellep04"><img src="https://avatars.githubusercontent.com/u/83214577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sphellep04"><b>Phellep.Dev</b></a><br><sub>&#64;Sphellep04 · 6 followers</sub></td>
 <td align="right"><b>443</b></td>
 <td align="right">391</td>
 <td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/Math0202"><img src="https://avatars.githubusercontent.com/u/133082450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Math0202"><b>Tangeni Matheus</b></a><br><sub>&#64;Math0202 · 2 followers</sub></td>
-<td align="right"><b>421</b></td>
-<td align="right">417</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -242,15 +242,6 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/Leon2332"><img src="https://avatars.githubusercontent.com/u/150437885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leon2332"><b>Leon</b></a><br><sub>&#64;Leon2332 · 0 followers</sub></td>
-<td align="right"><b>403</b></td>
-<td align="right">385</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/ContradNamiseb"><img src="https://avatars.githubusercontent.com/u/20321785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ContradNamiseb"><b>Bonan</b></a><br><sub>&#64;ContradNamiseb · 1 followers</sub></td>
 <td align="right"><b>403</b></td>
 <td align="right">294</td>
@@ -259,10 +250,19 @@
 <td align="right">1</td>
 </tr>
 <tr>
+<td align="right">26</td>
+<td><a href="https://github.com/Leon2332"><img src="https://avatars.githubusercontent.com/u/150437885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leon2332"><b>Leon</b></a><br><sub>&#64;Leon2332 · 0 followers</sub></td>
+<td align="right"><b>400</b></td>
+<td align="right">382</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">27</td>
 <td><a href="https://github.com/schirau26"><img src="https://avatars.githubusercontent.com/u/200204791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schirau26"><b>Salem Chirau</b></a><br><sub>&#64;schirau26 · 0 followers</sub></td>
-<td align="right"><b>376</b></td>
-<td align="right">351</td>
+<td align="right"><b>386</b></td>
+<td align="right">359</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -270,9 +270,9 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Phil2001na"><img src="https://avatars.githubusercontent.com/u/144421022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phil2001na"><b>Philip Kantewa</b></a><br><sub>&#64;Phil2001na · 0 followers</sub></td>
-<td align="right"><b>357</b></td>
+<td align="right"><b>359</b></td>
 <td align="right">300</td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -341,15 +341,6 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/RohanBez2801"><img src="https://avatars.githubusercontent.com/u/126150469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RohanBez2801"><b>Rohan Bezuidenhout</b></a><br><sub>&#64;RohanBez2801 · 1 followers</sub></td>
-<td align="right"><b>253</b></td>
-<td align="right">189</td>
-<td align="right">54</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/malachivdm"><img src="https://avatars.githubusercontent.com/u/163401881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malachivdm"><b>Malachi</b></a><br><sub>&#64;malachivdm · 7 followers</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">226</td>
@@ -358,16 +349,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><a href="https://github.com/Jason-Mendes"><img src="https://avatars.githubusercontent.com/u/67435959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jason-Mendes"><b>Jason-Mendes</b></a><br><sub>&#64;Jason-Mendes · 6 followers</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">207</td>
-<td align="right">23</td>
+<td align="right">37</td>
+<td><a href="https://github.com/RohanBez2801"><img src="https://avatars.githubusercontent.com/u/126150469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RohanBez2801"><b>Rohan Bezuidenhout</b></a><br><sub>&#64;RohanBez2801 · 1 followers</sub></td>
+<td align="right"><b>242</b></td>
+<td align="right">181</td>
+<td align="right">53</td>
+<td align="right">1</td>
 <td align="right">0</td>
-<td align="right">7</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/m-spangenberg"><img src="https://avatars.githubusercontent.com/u/20540855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-spangenberg"><b>Marthinus Spangenberg</b></a><br><sub>&#64;m-spangenberg · 30 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">225</td>
@@ -376,13 +367,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/holgarkotze-commits"><img src="https://avatars.githubusercontent.com/u/260594693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holgarkotze-commits"><b>STITCH WORX INC.</b></a><br><sub>&#64;holgarkotze-commits · 6 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">177</td>
 <td align="right">33</td>
 <td align="right">2</td>
 <td align="right">25</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/Jason-Mendes"><img src="https://avatars.githubusercontent.com/u/67435959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jason-Mendes"><b>Jason-Mendes</b></a><br><sub>&#64;Jason-Mendes · 6 followers</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">203</td>
+<td align="right">23</td>
+<td align="right">0</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -1530,13 +1530,13 @@
 | 🥇 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **1,482** | #1 |
 | 🥈 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **633** | #2 |
 | 🥉 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **609** | #4 |
-| 4 | [Benjamin](https://github.com/yxbh) <sub>&#64;yxbh</sub> | **162** | #21 |
+| 4 | [Benjamin](https://github.com/yxbh) <sub>&#64;yxbh</sub> | **162** | #22 |
 | 5 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **132** | #14 |
 | 6 | [Primus Shetunyenga](https://github.com/Nurse-Prime) <sub>&#64;Nurse-Prime</sub> | **121** | #16 |
 | 7 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **107** | #5 |
 | 8 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **96** | #8 |
 | 9 | [WesternJ](https://github.com/222020520) <sub>&#64;222020520</sub> | **76** | #18 |
-| 10 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **70** | #26 |
+| 10 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **70** | #25 |
 
 </details>
 
@@ -1546,7 +1546,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **66** | #4 |
-| 🥈 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **24** | #26 |
+| 🥈 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **24** | #25 |
 | 🥉 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **22** | #5 |
 | 4 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **14** | #8 |
 | 5 | [Simone](https://github.com/simone-bennett) <sub>&#64;simone-bennett</sub> | **9** | #6 |
@@ -1554,7 +1554,7 @@
 | 7 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **5** | #1 |
 | 8 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **4** | #14 |
 | 9 | [Scale&#95;Breaker](https://github.com/contactscalebreakers-dev) <sub>&#64;contactscalebreakers-dev</sub> | **4** | #155 |
-| 10 | [Benjamin](https://github.com/yxbh) <sub>&#64;yxbh</sub> | **3** | #21 |
+| 10 | [Benjamin](https://github.com/yxbh) <sub>&#64;yxbh</sub> | **3** | #22 |
 
 </details>
 
@@ -1572,7 +1572,7 @@
 | 7 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **51** | #5 |
 | 8 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **36** | #2 |
 | 9 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **28** | #14 |
-| 10 | [STITCH WORX INC.](https://github.com/holgarkotze-commits) <sub>&#64;holgarkotze-commits</sub> | **25** | #40 |
+| 10 | [STITCH WORX INC.](https://github.com/holgarkotze-commits) <sub>&#64;holgarkotze-commits</sub> | **25** | #39 |
 
 </details>
 

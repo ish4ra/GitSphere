@@ -290,31 +290,31 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/IzzyDevOps"><img src="https://avatars.githubusercontent.com/u/147671694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IzzyDevOps"><b>Kaone</b></a><br><sub>&#64;IzzyDevOps</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">17</td>
+<td><sub>Gaborone, Botswana</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/Tapiwa-bot"><img src="https://avatars.githubusercontent.com/u/122809308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tapiwa-bot"><b>Tapiwa Machacha</b></a><br><sub>&#64;Tapiwa-bot</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">3</td>
 <td><sub>Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/programmergeek"><img src="https://avatars.githubusercontent.com/u/17335426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/programmergeek"><b>Will Joseph</b></a><br><sub>&#64;programmergeek</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">90</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/TheZimbabweanKarabo"><img src="https://avatars.githubusercontent.com/u/227762879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheZimbabweanKarabo"><b>Karabo Machanja</b></a><br><sub>&#64;TheZimbabweanKarabo</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">20</td>
 <td><sub>Botswana</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/IzzyDevOps"><img src="https://avatars.githubusercontent.com/u/147671694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IzzyDevOps"><b>Kaone</b></a><br><sub>&#64;IzzyDevOps</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">17</td>
-<td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>

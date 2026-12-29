@@ -830,8 +830,8 @@
 | 196 | [Godwin AGBEMADOKPONOU](https://github.com/Godark14) <sub>&#64;Godark14</sub> | **9** | 21 | <sub>Lomé, TOGO</sub> |
 | 197 | [ALASSANE Paul](https://github.com/anonymiste) <sub>&#64;anonymiste</sub> | **9** | 20 | <sub>Lomé-Togo</sub> |
 | 198 | [Favour Tabitha GAGLOZOU](https://github.com/FavourNedabia) <sub>&#64;FavourNedabia</sub> | **9** | 19 | <sub>Togo</sub> |
-| 199 | [Victorien ATSOU](https://github.com/vicpro2162) <sub>&#64;vicpro2162</sub> | **9** | 17 | <sub>Lomé,Togo.</sub> |
-| 200 | [Bissari Bouda](https://github.com/Bouda-Bissari) <sub>&#64;Bouda-Bissari</sub> | **9** | 16 | <sub>Togo</sub> |
+| 199 | [Bissari Bouda](https://github.com/Bouda-Bissari) <sub>&#64;Bouda-Bissari</sub> | **9** | 16 | <sub>Togo</sub> |
+| 200 | [Victorien ATSOU](https://github.com/vicpro2162) <sub>&#64;vicpro2162</sub> | **9** | 16 | <sub>Lomé,Togo.</sub> |
 | 201 | [Xeno-369](https://github.com/Xeno-369) <sub>&#64;Xeno-369</sub> | **9** | 16 | <sub>Lomé, TOGO</sub> |
 | 202 | [SEWAH Kossi Kévin](https://github.com/Sewah-kevin) <sub>&#64;Sewah-kevin</sub> | **9** | 9 | <sub>Lomé, TOGO</sub> |
 | 203 | [OpenTech-Consult](https://github.com/OpenTechConsult) <sub>&#64;OpenTechConsult</sub> | **8** | 200 | <sub>Lomé - Togo</sub> |

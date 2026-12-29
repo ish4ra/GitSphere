@@ -5,7 +5,7 @@
 "country": {"code":"MG","name":"Madagascar","slug":"madagascar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2026,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":118,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2023,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":121,"terms":174,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODKgDIw","login":"Kenainy-aizen","name":"RAVELOMANANA Mahasoa Kelly","url":"https://github.com/Kenainy-aizen","avatarUrl":"https://avatars.githubusercontent.com/u/212337443?s=80&v=4","followers":1195,"publicRepos":44,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"U_kgDOCsutuA","login":"Angellatoky","name":"Harilanto Angella","url":"https://github.com/Angellatoky","avatarUrl":"https://avatars.githubusercontent.com/u/181120440?s=80&v=4","followers":865,"publicRepos":7,"location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOChS7QQ","login":"SarobidyyRAKOTOARISOA","name":"Sarobidy RAKOTOARISOA","url":"https://github.com/SarobidyyRAKOTOARISOA","avatarUrl":"https://avatars.githubusercontent.com/u/169130817?s=80&v=4","followers":4,"publicRepos":19,"location":"Antananarivo - Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"U_kgDOCehCRQ","login":"NaffyLien","name":"ANDRIANAIVO Nafafisoa","url":"https://github.com/NaffyLien","avatarUrl":"https://avatars.githubusercontent.com/u/166216261?s=80&v=4","followers":4,"publicRepos":18,"location":"Fianarantsoa, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "29b033a0bd6daa4b",
-"updatedAt": "2026-12-29T11:26:57.484Z",
+"contentHash": "f630e25e79ad3b5e",
+"updatedAt": "2026-12-29T12:04:10.304Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T11:26:57.484Z"
+"generatedAt": "2026-12-29T12:04:10.304Z"
 }

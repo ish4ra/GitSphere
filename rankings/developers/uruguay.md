@@ -1267,7 +1267,7 @@
 | 617 | [Lucas Pintos](https://github.com/lucaspintos909) <sub>&#64;lucaspintos909</sub> | **17** | 36 | <sub>Uruguay</sub> |
 | 618 | [Antonella](https://github.com/antonellaclavero) <sub>&#64;antonellaclavero</sub> | **17** | 33 | <sub>Montevideo</sub> |
 | 619 | [Alexander Kostrov](https://github.com/bombazook) <sub>&#64;bombazook</sub> | **17** | 30 | <sub>Montevideo, Uruguay</sub> |
-| 620 | [Felipe de León](https://github.com/f7deleon) <sub>&#64;f7deleon</sub> | **17** | 28 | <sub>Montevideo</sub> |
+| 620 | [Felipe de León](https://github.com/f7deleon) <sub>&#64;f7deleon</sub> | **17** | 29 | <sub>Montevideo</sub> |
 | 621 | [Atenea Castillo Luna](https://github.com/AteCastillo) <sub>&#64;AteCastillo</sub> | **17** | 26 | <sub>Montevideo, Uruguay</sub> |
 | 622 | [Fatima Maldonado](https://github.com/Fatima-yo) <sub>&#64;Fatima-yo</sub> | **17** | 26 | <sub>Montevideo, Uruguay</sub> |
 | 623 | [Valentino Berta](https://github.com/tinopai) <sub>&#64;tinopai</sub> | **17** | 26 | <sub>Punta del Este, Uruguay</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,397 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,388 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 12 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

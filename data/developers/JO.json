@@ -5,9 +5,9 @@
 "country": {"code":"JO","name":"Jordan","slug":"jordan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":9,"candidates":2440,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":106,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":9,"candidates":2430,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":106,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDOCieh9A","login":"waelodeh98","name":"Wael Samer | Software Engineer","url":"https://github.com/waelodeh98","avatarUrl":"https://avatars.githubusercontent.com/u/170369524?s=80&v=4","followers":1147,"publicRepos":8,"location":"Amman , Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
+  {"rank":1,"id":"U_kgDOCieh9A","login":"waelodeh98","name":"Wael Samer | Software Engineer","url":"https://github.com/waelodeh98","avatarUrl":"https://avatars.githubusercontent.com/u/170369524?s=80&v=4","followers":1140,"publicRepos":8,"location":"Amman , Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjg1ODc0ODYz","login":"Asaqa988","name":"Abedalraheem","url":"https://github.com/Asaqa988","avatarUrl":"https://avatars.githubusercontent.com/u/85874863?s=80&v=4","followers":740,"publicRepos":40,"location":"Amman, Amman Governorate, Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":3,"id":"MDQ6VXNlcjQ3OTExMDg1","login":"Adel-Nasim","name":"Adel Nasim Adel Suleiman","url":"https://github.com/Adel-Nasim","avatarUrl":"https://avatars.githubusercontent.com/u/47911085?s=80&v=4","followers":719,"publicRepos":4,"location":"Amman - Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":4,"id":"MDQ6VXNlcjMxMTQ0MzE=","login":"tjoudeh","name":"Taiseer Joudeh","url":"https://github.com/tjoudeh","avatarUrl":"https://avatars.githubusercontent.com/u/3114431?s=80&v=4","followers":694,"publicRepos":40,"location":"Jordan-Amman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
@@ -158,7 +158,7 @@
   {"rank":149,"id":"MDQ6VXNlcjc4MzY2NjE3","login":"farahalwahaibi","name":"Farah Alwahaibi","url":"https://github.com/farahalwahaibi","avatarUrl":"https://avatars.githubusercontent.com/u/78366617?s=80&v=4","followers":46,"publicRepos":46,"location":"Amman, Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":150,"id":"MDQ6VXNlcjQ3Nzc0Nzcw","login":"Bcopeland64","name":"Brandon Scott Copeland","url":"https://github.com/Bcopeland64","avatarUrl":"https://avatars.githubusercontent.com/u/47774770?s=80&v=4","followers":46,"publicRepos":39,"location":"Amman, Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":151,"id":"U_kgDOBniEzQ","login":"mjaber5","name":"Mohammed Jaber","url":"https://github.com/mjaber5","avatarUrl":"https://avatars.githubusercontent.com/u/108561613?s=80&v=4","followers":46,"publicRepos":37,"location":"Amman, Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
-  {"rank":152,"id":"MDQ6VXNlcjE0ODg4Nzg1","login":"ahmedAlmasri","name":"Ahmad Almasri","url":"https://github.com/ahmedAlmasri","avatarUrl":"https://avatars.githubusercontent.com/u/14888785?s=80&v=4","followers":46,"publicRepos":33,"location":"jordan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":152,"id":"MDQ6VXNlcjE0ODg4Nzg1","login":"ahmedAlmasri","name":"Ahmad Almasri","url":"https://github.com/ahmedAlmasri","avatarUrl":"https://avatars.githubusercontent.com/u/14888785?s=80&v=4","followers":46,"publicRepos":33,"location":"jordan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":153,"id":"MDQ6VXNlcjU3MDYzNzI1","login":"AbuKhalil95","name":"Yahya Abu Khalil","url":"https://github.com/AbuKhalil95","avatarUrl":"https://avatars.githubusercontent.com/u/57063725?s=80&v=4","followers":46,"publicRepos":22,"location":"Amman, Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":154,"id":"U_kgDOBdPUWA","login":"FaisalDawod","name":"Faisal Dawod (Basha)","url":"https://github.com/FaisalDawod","avatarUrl":"https://avatars.githubusercontent.com/u/97768536?s=80&v=4","followers":46,"publicRepos":17,"location":"Amman, Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":155,"id":"MDQ6VXNlcjczMjYyNDk=","login":"mahasneh","name":"Issa Mahasneh","url":"https://github.com/mahasneh","avatarUrl":"https://avatars.githubusercontent.com/u/7326249?s=80&v=4","followers":46,"publicRepos":4,"location":"Amman, Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQzMDAwMjg1","login":"alQaisi","name":"Ahmad Alqaisi","url":"https://github.com/alQaisi","avatarUrl":"https://avatars.githubusercontent.com/u/43000285?s=80&v=4","followers":9,"publicRepos":104,"location":"Jordan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"U_kgDOCFr2bA","login":"Mutasem-mk4","name":"Mutasem Kharma","url":"https://github.com/Mutasem-mk4","avatarUrl":"https://avatars.githubusercontent.com/u/140179052?s=80&v=4","followers":9,"publicRepos":90,"location":"Jordan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "d0067ddf26c78474",
-"updatedAt": "2026-12-29T11:26:57.484Z",
+"contentHash": "df8c8fdfcd9bfcb7",
+"updatedAt": "2026-12-29T12:04:10.304Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T11:26:57.484Z"
+"generatedAt": "2026-12-29T12:04:10.304Z"
 }

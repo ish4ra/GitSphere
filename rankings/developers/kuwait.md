@@ -845,7 +845,7 @@
 | 211 | [fatemahAlMomen](https://github.com/fatemah-alm) <sub>&#64;fatemah-alm</sub> | **6** | 133 | <sub>Kuwait</sub> |
 | 212 | [Md Abul Kasem](https://github.com/kasem32833) <sub>&#64;kasem32833</sub> | **6** | 124 | <sub>Kuwait</sub> |
 | 213 | [jamal xcode](https://github.com/jamalxcode) <sub>&#64;jamalxcode</sub> | **6** | 67 | <sub>Kuwait</sub> |
-| 214 | [Fatima](https://github.com/codewithfatima) <sub>&#64;codewithfatima</sub> | **6** | 65 | <sub>Kuwait</sub> |
+| 214 | [Fatima](https://github.com/codewithfatima) <sub>&#64;codewithfatima</sub> | **6** | 66 | <sub>Kuwait</sub> |
 | 215 | [Naeemul Islam](https://github.com/naeemul-online) <sub>&#64;naeemul-online</sub> | **6** | 65 | <sub>Kuwait</sub> |
 | 216 | [Dave](https://github.com/daverbj) <sub>&#64;daverbj</sub> | **6** | 58 | <sub>Kuwait</sub> |
 | 217 | [Nishant Panchal](https://github.com/nishantpanchal24) <sub>&#64;nishantpanchal24</sub> | **6** | 41 | <sub>Kuwait</sub> |

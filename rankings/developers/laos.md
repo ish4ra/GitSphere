@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/PitiDev"><img src="https://avatars.githubusercontent.com/u/25051846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PitiDev"><b>PitiDev</b></a><br><sub>&#64;PitiDev</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>
