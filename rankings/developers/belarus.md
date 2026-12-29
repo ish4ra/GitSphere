@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 905</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 907</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/abirul3881"><img src="https://avatars.githubusercontent.com/u/105318354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abirul3881"><b>Andrei Birul</b></a><br><sub>&#64;abirul3881</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>392</b></td>
 <td align="right">22</td>
 <td><sub>Mozyr,Belarus</sub></td>
 </tr>
@@ -1339,7 +1339,7 @@
 | 689 | [Sergey Pristavka](https://github.com/Pristavka) <sub>&#64;Pristavka</sub> | **12** | 0 | <sub>Belarus</sub> |
 | 690 | [Shakun Roman](https://github.com/shakun-roman) <sub>&#64;shakun-roman</sub> | **12** | 0 | <sub>Belarus, Minsk</sub> |
 | 691 | [KANTNOLI &lt;3](https://github.com/KANTNOLI) <sub>&#64;KANTNOLI</sub> | **11** | 116 | <sub>Belarus, Minsk</sub> |
-| 692 | [Aleksandr Auchynnikau](https://github.com/Germesych) <sub>&#64;Germesych</sub> | **11** | 96 | <sub>Belarus Minsk</sub> |
+| 692 | [Aleksandr Auchynnikau](https://github.com/Germesych) <sub>&#64;Germesych</sub> | **11** | 97 | <sub>Belarus Minsk</sub> |
 | 693 | [Диана Ковалева](https://github.com/Dianakove32) <sub>&#64;Dianakove32</sub> | **11** | 70 | <sub>Gomel, Belarus</sub> |
 | 694 | [Nikita Gorkavchuk](https://github.com/Exage) <sub>&#64;Exage</sub> | **11** | 68 | <sub>Brest, Belarus</sub> |
 | 695 | [Alexander Pitkin](https://github.com/peleccom) <sub>&#64;peleccom</sub> | **11** | 64 | <sub>Belarus, Minsk</sub> |
@@ -1437,7 +1437,7 @@
 | 779 | [Siarhei Shvaiko](https://github.com/siarhei-shvaiko) <sub>&#64;siarhei-shvaiko</sub> | **11** | 0 | <sub>Minsk, Belarus</sub> |
 | 780 | [Aleksandr Schemelev](https://github.com/AntiHero) <sub>&#64;AntiHero</sub> | **10** | 167 | <sub>Minsk, Belarus</sub> |
 | 781 | [ITboo](https://github.com/ITboo) <sub>&#64;ITboo</sub> | **10** | 109 | <sub>Belarus</sub> |
-| 782 | [Siarhei Ladzeika](https://github.com/ladeiko) <sub>&#64;ladeiko</sub> | **10** | 103 | <sub>Minsk, Belarus</sub> |
+| 782 | [Siarhei Ladzeika](https://github.com/ladeiko) <sub>&#64;ladeiko</sub> | **10** | 104 | <sub>Minsk, Belarus</sub> |
 | 783 | [Dmitry Zyablov](https://github.com/def327) <sub>&#64;def327</sub> | **10** | 67 | <sub>Belarus</sub> |
 | 784 | [Eugene Khristo](https://github.com/eugenekhristo) <sub>&#64;eugenekhristo</sub> | **10** | 67 | <sub>Minsk, Belarus</sub> |
 | 785 | [Ivan](https://github.com/steel97) <sub>&#64;steel97</sub> | **10** | 67 | <sub>Minsk, Belarus</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,450 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 16 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

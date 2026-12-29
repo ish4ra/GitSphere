@@ -1211,7 +1211,7 @@
 | 367 | [vukcevicnikola](https://github.com/vukcevicnikola) <sub>&#64;vukcevicnikola</sub> | **15** | 13 | 0 | 0 | 0 |
 | 368 | [Дмитрий](https://github.com/Dimaoo7) <sub>&#64;Dimaoo7</sub> | **15** | 11 | 2 | 0 | 0 |
 | 369 | [Neško Gojačanin](https://github.com/NeskoGojacanin) <sub>&#64;NeskoGojacanin</sub> | **15** | 11 | 0 | 0 | 0 |
-| 370 | [Michael Verber](https://github.com/Michael-Rublev) <sub>&#64;Michael-Rublev</sub> | **15** | 9 | 0 | 0 | 0 |
+| 370 | [Michael Verber](https://github.com/Michael-Rublev) <sub>&#64;Michael-Rublev</sub> | **15** | 10 | 0 | 0 | 0 |
 | 371 | [Roman Akera](https://github.com/rakera) <sub>&#64;rakera</sub> | **15** | 3 | 11 | 0 | 0 |
 | 372 | [Ilija Ivanov](https://github.com/ilijaivanov) <sub>&#64;ilijaivanov</sub> | **14** | 13 | 1 | 0 | 0 |
 | 373 | [Zarko Banovic](https://github.com/MagicformDesign) <sub>&#64;MagicformDesign</sub> | **14** | 12 | 0 | 0 | 1 |

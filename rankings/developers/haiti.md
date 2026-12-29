@@ -850,7 +850,7 @@
 | 216 | [ALEXIMA Sanlove Eden](https://github.com/Alexim71) <sub>&#64;Alexim71</sub> | **2** | 19 | <sub>28,rue Cheriez, Canape-Vert, Po…</sub> |
 | 217 | [DAWENS HOLTZMAN PIERRE](https://github.com/pdawens78-a11y) <sub>&#64;pdawens78-a11y</sub> | **2** | 19 | <sub>Haiti</sub> |
 | 218 | [Sadock](https://github.com/SadockTheodor) <sub>&#64;SadockTheodor</sub> | **2** | 19 | <sub>Port-au-prince, Haiti</sub> |
-| 219 | [Wanguy Calvert](https://github.com/CalvertWanguy) <sub>&#64;CalvertWanguy</sub> | **2** | 16 | <sub>Port-Au-Prince</sub> |
+| 219 | [Wanguy Calvert](https://github.com/CalvertWanguy) <sub>&#64;CalvertWanguy</sub> | **2** | 17 | <sub>Port-Au-Prince</sub> |
 | 220 | [Chrismy Augustin](https://github.com/likechrisss) <sub>&#64;likechrisss</sub> | **2** | 14 | <sub>Haiti</sub> |
 | 221 | [Edlyn Exavier](https://github.com/edoulove509) <sub>&#64;edoulove509</sub> | **2** | 13 | <sub>Haiti</sub> |
 | 222 | [Jimitry Francois](https://github.com/jimfrancois) <sub>&#64;jimfrancois</sub> | **2** | 13 | <sub>Port-au-Prince HT</sub> |

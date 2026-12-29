@@ -441,11 +441,11 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/asad-albadi"><img src="https://avatars.githubusercontent.com/u/27831793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asad-albadi"><b>Asàd Al-Badi</b></a><br><sub>&#64;asad-albadi · 12 followers</sub></td>
-<td align="right"><b>814</b></td>
-<td align="right">730</td>
+<td align="right"><b>821</b></td>
+<td align="right">736</td>
 <td align="right">33</td>
 <td align="right">0</td>
-<td align="right">42</td>
+<td align="right">43</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -990,7 +990,7 @@
 | 154 | [VAMAN KANTHAPPA POOJARY](https://github.com/vamansworld786-arch) <sub>&#64;vamansworld786-arch</sub> | **208** | 122 | 4 | 0 | 0 |
 | 155 | [Hajer Alroshdi](https://github.com/alroshdi) <sub>&#64;alroshdi</sub> | **206** | 193 | 3 | 0 | 0 |
 | 156 | [Ajmal Sadhiq PE](https://github.com/ajmalsadhiq) <sub>&#64;ajmalsadhiq</sub> | **206** | 181 | 8 | 0 | 0 |
-| 157 | [Ali Irfan](https://github.com/Ali246801232) <sub>&#64;Ali246801232</sub> | **201** | 195 | 0 | 0 | 0 |
+| 157 | [Ali Irfan](https://github.com/Ali246801232) <sub>&#64;Ali246801232</sub> | **202** | 197 | 0 | 0 | 0 |
 | 158 | [OwaisRaf](https://github.com/owrew) <sub>&#64;owrew</sub> | **198** | 192 | 0 | 0 | 0 |
 | 159 | [Fatemeh Arabi](https://github.com/FatemehArabi860303) <sub>&#64;FatemehArabi860303</sub> | **197** | 90 | 20 | 0 | 84 |
 | 160 | [Caesar Moussalli](https://github.com/cmoussalli) <sub>&#64;cmoussalli</sub> | **191** | 170 | 1 | 0 | 1 |

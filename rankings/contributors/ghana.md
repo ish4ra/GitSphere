@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/1mos-droid"><img src="https://avatars.githubusercontent.com/u/225914462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1mos-droid"><b>Kumesi Moses Mawulolo</b></a><br><sub>&#64;1mos-droid · 80 followers</sub></td>
+<td><a href="https://github.com/1mos-droid"><img src="https://avatars.githubusercontent.com/u/225914462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1mos-droid"><b>Kumesi Moses Mawulolo</b></a><br><sub>&#64;1mos-droid · 81 followers</sub></td>
 <td align="right"><b>7,035</b></td>
 <td align="right">6,935</td>
 <td align="right">52</td>
@@ -593,7 +593,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/Burkifa23"><img src="https://avatars.githubusercontent.com/u/97257798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Burkifa23"><b>Frank Kwizera</b></a><br><sub>&#64;Burkifa23 · 446 followers</sub></td>
+<td><a href="https://github.com/Burkifa23"><img src="https://avatars.githubusercontent.com/u/97257798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Burkifa23"><b>Frank Kwizera</b></a><br><sub>&#64;Burkifa23 · 441 followers</sub></td>
 <td align="right"><b>1,134</b></td>
 <td align="right">1,030</td>
 <td align="right">61</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,400 of 2,414 discovered developers (1,014 awaiting measurement).
+- **Measured:** 1,401 of 2,414 discovered developers (1,013 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 108 in round 2.

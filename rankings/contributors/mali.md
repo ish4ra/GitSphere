@@ -422,19 +422,19 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/geek-Konate"><img src="https://avatars.githubusercontent.com/u/213442547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geek-Konate"><b>Mamadou KONATE</b></a><br><sub>&#64;geek-Konate · 0 followers</sub></td>
+<td><a href="https://github.com/KhalilSnaake"><img src="https://avatars.githubusercontent.com/u/7149341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhalilSnaake"><b>Khalil Snaake</b></a><br><sub>&#64;KhalilSnaake · 2 followers</sub></td>
 <td align="right"><b>125</b></td>
-<td align="right">115</td>
-<td align="right">0</td>
+<td align="right">114</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/KhalilSnaake"><img src="https://avatars.githubusercontent.com/u/7149341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhalilSnaake"><b>Khalil Snaake</b></a><br><sub>&#64;KhalilSnaake · 2 followers</sub></td>
-<td align="right"><b>125</b></td>
+<td><a href="https://github.com/geek-Konate"><img src="https://avatars.githubusercontent.com/u/213442547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geek-Konate"><b>Mamadou KONATE</b></a><br><sub>&#64;geek-Konate · 0 followers</sub></td>
+<td align="right"><b>121</b></td>
 <td align="right">114</td>
-<td align="right">4</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -198,9 +198,9 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/Humira40mg"><img src="https://avatars.githubusercontent.com/u/174679547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Humira40mg"><b>JoKSo</b></a><br><sub>&#64;Humira40mg · 1 followers</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">111</td>
-<td align="right">62</td>
+<td align="right"><b>205</b></td>
+<td align="right">123</td>
+<td align="right">77</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -987,7 +987,7 @@
 | 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **237** | #7 |
 | 6 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **136** | #12 |
 | 7 | [Guillaume COURTOT](https://github.com/Nem0oo) <sub>&#64;Nem0oo</sub> | **108** | #11 |
-| 8 | [JoKSo](https://github.com/Humira40mg) <sub>&#64;Humira40mg</sub> | **62** | #20 |
+| 8 | [JoKSo](https://github.com/Humira40mg) <sub>&#64;Humira40mg</sub> | **77** | #20 |
 | 9 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **59** | #9 |
 | 10 | [tom333](https://github.com/tom333) <sub>&#64;tom333</sub> | **49** | #6 |
 

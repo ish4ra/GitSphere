@@ -806,7 +806,7 @@
 | 172 | [Milovan Tomašević](https://github.com/MilovanTomasevic) <sub>&#64;MilovanTomasevic</sub> | **42** | 105 | <sub>Slovenia</sub> |
 | 173 | [Damir Arh](https://github.com/damirarh) <sub>&#64;damirarh</sub> | **42** | 69 | <sub>Jesenice, Slovenia</sub> |
 | 174 | [Matjaz Mozetic](https://github.com/sysadminmatmoz) <sub>&#64;sysadminmatmoz</sub> | **42** | 14 | <sub>Slovenia</sub> |
-| 175 | [Janez Urevc](https://github.com/slashrsm) <sub>&#64;slashrsm</sub> | **41** | 136 | <sub>Porotorož, Slovenia</sub> |
+| 175 | [Janez Urevc](https://github.com/slashrsm) <sub>&#64;slashrsm</sub> | **41** | 137 | <sub>Porotorož, Slovenia</sub> |
 | 176 | [Matic Babnik](https://github.com/MaticBabnik) <sub>&#64;MaticBabnik</sub> | **41** | 58 | <sub>Grosuplje, Slovenia</sub> |
 | 177 | [Klemen Skerbiš](https://github.com/aha999) <sub>&#64;aha999</sub> | **41** | 39 | <sub>Slovenia</sub> |
 | 178 | [Ziga Besal](https://github.com/ekranac) <sub>&#64;ekranac</sub> | **41** | 39 | <sub>Ljubljana, Slovenia</sub> |
@@ -1686,7 +1686,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,231 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 110 of 220 in round 1.
+- **Location discovery:** term 113 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

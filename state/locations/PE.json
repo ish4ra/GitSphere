@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:05:59.493Z",
 "terms": {"count":118,"fingerprint":"118:20a0d4d2"},
-"termIndex": 8,
-"specIndex": 1,
-"active": null,
+"termIndex": 9,
+"specIndex": 0,
+"active": {"term":"Arequipa","kind":"users","queue":[{"metric":[12500001,25000000],"created":null,"cursor":null,"page":1},{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T13:49:12.679Z","stats":{"splits":3,"leaves":2,"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":462,"pages":392,"accounts":16055},
-"updatedAt": "2026-12-29T11:44:43.222Z"
+"stats": {"requests":468,"pages":395,"accounts":16055},
+"updatedAt": "2026-12-29T13:49:12.679Z"
 }

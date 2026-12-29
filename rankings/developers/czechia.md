@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/czechboy0"><img src="https://avatars.githubusercontent.com/u/2182121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/czechboy0"><b>Honza Dvorsky</b></a><br><sub>&#64;czechboy0</sub></td>
-<td align="right"><b>408</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">70</td>
 <td><sub>Czech Republic</sub></td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/pepe"><img src="https://avatars.githubusercontent.com/u/3204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pepe"><b>Josef Pospíšil</b></a><br><sub>&#64;pepe</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>399</b></td>
 <td align="right">209</td>
 <td><sub>Liberec, Czech Republic</sub></td>
 </tr>
@@ -1117,7 +1117,7 @@
 | 475 | [Tomáš Šedovič](https://github.com/tomassedovic) <sub>&#64;tomassedovic</sub> | **81** | 38 | <sub>Brno, Czech Republic</sub> |
 | 476 | [Max Belsky](https://github.com/mbelsky) <sub>&#64;mbelsky</sub> | **81** | 24 | <sub>Prague, Czech Republic</sub> |
 | 477 | [Kryštof Pešek](https://github.com/K0F) <sub>&#64;K0F</sub> | **79** | 162 | <sub>Praha, Czechia</sub> |
-| 478 | [Jan Killian](https://github.com/iki) <sub>&#64;iki</sub> | **79** | 106 | <sub>Prague, Czech Republic</sub> |
+| 478 | [Jan Killian](https://github.com/iki) <sub>&#64;iki</sub> | **79** | 105 | <sub>Prague, Czech Republic</sub> |
 | 479 | [Marek Fišera](https://github.com/maraf) <sub>&#64;maraf</sub> | **79** | 83 | <sub>Prague</sub> |
 | 480 | [Filip Halas](https://github.com/halafi) <sub>&#64;halafi</sub> | **79** | 74 | <sub>Czechia</sub> |
 | 481 | [Roman Cinis](https://github.com/tsinis) <sub>&#64;tsinis</sub> | **79** | 34 | <sub>Brno</sub> |
@@ -1512,7 +1512,7 @@
 | 854 | [Peter Matula](https://github.com/PeterMatula) <sub>&#64;PeterMatula</sub> | **45** | 14 | <sub>Brno, Czech republic</sub> |
 | 855 | [Katerina Fajmanova](https://github.com/moudrkat) <sub>&#64;moudrkat</sub> | **45** | 0 | <sub>Prague</sub> |
 | 856 | [Petr Široký](https://github.com/psiroky) <sub>&#64;psiroky</sub> | **44** | 133 | <sub>Brno, Czech Republic</sub> |
-| 857 | [Ludek Stehlik](https://github.com/lstehlik2809) <sub>&#64;lstehlik2809</sub> | **44** | 109 | <sub>Prague, Czechia</sub> |
+| 857 | [Ludek Stehlik](https://github.com/lstehlik2809) <sub>&#64;lstehlik2809</sub> | **44** | 116 | <sub>Prague, Czechia</sub> |
 | 858 | [Maya Costantini](https://github.com/mayaCostantini) <sub>&#64;mayaCostantini</sub> | **44** | 108 | <sub>Prague, Czech Republic</sub> |
 | 859 | [Ivo Šmerek](https://github.com/BlueManCZ) <sub>&#64;BlueManCZ</sub> | **44** | 91 | <sub>Czech Republic</sub> |
 | 860 | [Pavel S](https://github.com/pilotak) <sub>&#64;pilotak</sub> | **44** | 81 | <sub>Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

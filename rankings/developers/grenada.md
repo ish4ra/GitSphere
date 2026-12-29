@@ -745,7 +745,7 @@
 | 111 | [Ramón Rueda](https://github.com/ramon-rd) <sub>&#64;ramon-rd</sub> | **20** | 10 | <sub>Granada</sub> |
 | 112 | [Jose Ariza](https://github.com/sefi97) <sub>&#64;sefi97</sub> | **20** | 7 | <sub>Granada</sub> |
 | 113 | [Eva López Ruiz](https://github.com/Lopuiz) <sub>&#64;Lopuiz</sub> | **20** | 0 | <sub>Granada</sub> |
-| 114 | [Wenceslao Arroyo-Machado](https://github.com/Wences91) <sub>&#64;Wences91</sub> | **19** | 69 | <sub>Granada</sub> |
+| 114 | [Wenceslao Arroyo-Machado](https://github.com/Wences91) <sub>&#64;Wences91</sub> | **19** | 70 | <sub>Granada</sub> |
 | 115 | [Pedro Tomás](https://github.com/TommyHernandez) <sub>&#64;TommyHernandez</sub> | **19** | 27 | <sub>Granada</sub> |
 | 116 | [neon520](https://github.com/neon520) <sub>&#64;neon520</sub> | **19** | 22 | <sub>Granada</sub> |
 | 117 | [Míriam Mengíbar Rodríguez](https://github.com/mirismr) <sub>&#64;mirismr</sub> | **19** | 11 | <sub>Granada</sub> |
@@ -813,8 +813,8 @@
 | 179 | [Alonso Hernández Robles](https://github.com/AloncraftMC) <sub>&#64;AloncraftMC</sub> | **13** | 12 | <sub>Granada</sub> |
 | 180 | [jonnny0](https://github.com/jonnny0) <sub>&#64;jonnny0</sub> | **13** | 10 | <sub>Granada</sub> |
 | 181 | [Alejandro Jordán Durán](https://github.com/SCR4T3) <sub>&#64;SCR4T3</sub> | **13** | 8 | <sub>Granada</sub> |
-| 182 | [Miguel Casares](https://github.com/MiguelCasaresRobles) <sub>&#64;MiguelCasaresRobles</sub> | **13** | 6 | <sub>Granada</sub> |
-| 183 | [Adam Bourbahh Romero](https://github.com/AdamBourbahh) <sub>&#64;AdamBourbahh</sub> | **13** | 5 | <sub>Granada</sub> |
+| 182 | [Adam Bourbahh Romero](https://github.com/AdamBourbahh) <sub>&#64;AdamBourbahh</sub> | **13** | 6 | <sub>Granada</sub> |
+| 183 | [Miguel Casares](https://github.com/MiguelCasaresRobles) <sub>&#64;MiguelCasaresRobles</sub> | **13** | 6 | <sub>Granada</sub> |
 | 184 | [J.M. Soto-Hidalgo](https://github.com/sotillo19) <sub>&#64;sotillo19</sub> | **13** | 4 | <sub>Granada</sub> |
 | 185 | [Nuria Rico](https://github.com/NuriaStatgirl) <sub>&#64;NuriaStatgirl</sub> | **13** | 3 | <sub>Granada</sub> |
 | 186 | [Marcel Kemp Muñoz](https://github.com/MarcelKemp) <sub>&#64;MarcelKemp</sub> | **13** | 1 | <sub>Granada</sub> |

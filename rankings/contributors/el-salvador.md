@@ -1183,13 +1183,13 @@
 | 339 | [Alessandro Rivas](https://github.com/alessandrror) <sub>&#64;alessandrror</sub> | **106** | 90 | 8 | 2 | 0 |
 | 340 | [Sebastian Jimenez](https://github.com/JSebasART) <sub>&#64;JSebasART</sub> | **105** | 102 | 0 | 0 | 0 |
 | 341 | [Karla Cruz](https://github.com/Kcruz080492) <sub>&#64;Kcruz080492</sub> | **105** | 63 | 17 | 0 | 12 |
-| 342 | [Adiel Hercules](https://github.com/adielhercules) <sub>&#64;adielhercules</sub> | **104** | 101 | 0 | 0 | 2 |
-| 343 | [Angie Fiorella Alberto Guzmán](https://github.com/fiorexyz) <sub>&#64;fiorexyz</sub> | **104** | 86 | 6 | 0 | 0 |
-| 344 | [Christian](https://github.com/pusheandoando) <sub>&#64;pusheandoando</sub> | **104** | 86 | 0 | 0 | 0 |
-| 345 | [Elsa Ice Queen](https://github.com/elsaicequeen) <sub>&#64;elsaicequeen</sub> | **104** | 84 | 5 | 0 | 0 |
-| 346 | [Alan Alvarenga](https://github.com/alan-alvarenga-telus) <sub>&#64;alan-alvarenga-telus</sub> | **104** | 80 | 21 | 0 | 0 |
-| 347 | [hiko&#95;hitokiri](https://github.com/hitokiri) <sub>&#64;hitokiri</sub> | **103** | 94 | 0 | 0 | 3 |
-| 348 | [Franklin Rony Cortez](https://github.com/franklinrony) <sub>&#64;franklinrony</sub> | **103** | 61 | 1 | 0 | 0 |
+| 342 | [Franklin Rony Cortez](https://github.com/franklinrony) <sub>&#64;franklinrony</sub> | **105** | 61 | 1 | 0 | 0 |
+| 343 | [Adiel Hercules](https://github.com/adielhercules) <sub>&#64;adielhercules</sub> | **104** | 101 | 0 | 0 | 2 |
+| 344 | [Angie Fiorella Alberto Guzmán](https://github.com/fiorexyz) <sub>&#64;fiorexyz</sub> | **104** | 86 | 6 | 0 | 0 |
+| 345 | [Christian](https://github.com/pusheandoando) <sub>&#64;pusheandoando</sub> | **104** | 86 | 0 | 0 | 0 |
+| 346 | [Elsa Ice Queen](https://github.com/elsaicequeen) <sub>&#64;elsaicequeen</sub> | **104** | 84 | 5 | 0 | 0 |
+| 347 | [Alan Alvarenga](https://github.com/alan-alvarenga-telus) <sub>&#64;alan-alvarenga-telus</sub> | **104** | 80 | 21 | 0 | 0 |
+| 348 | [hiko&#95;hitokiri](https://github.com/hitokiri) <sub>&#64;hitokiri</sub> | **103** | 94 | 0 | 0 | 3 |
 | 349 | [Gerson Umanzor](https://github.com/gbumanzordev) <sub>&#64;gbumanzordev</sub> | **102** | 68 | 20 | 4 | 0 |
 | 350 | [Daniel Del Cid](https://github.com/danieldczreload) <sub>&#64;danieldczreload</sub> | **101** | 97 | 0 | 0 | 1 |
 | 351 | [Tigran Bayburtsyan](https://github.com/tigranbs) <sub>&#64;tigranbs</sub> | **100** | 87 | 12 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,430 of 1,781 discovered developers (351 awaiting measurement).
+- **Measured:** 1,432 of 1,781 discovered developers (349 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 24 Dec 2026.

@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/ilrexho2011"><img src="https://avatars.githubusercontent.com/u/61479363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilrexho2011"><b>Ilirjan Rexho</b></a><br><sub>&#64;ilrexho2011 · 9 followers</sub></td>
-<td align="right"><b>857</b></td>
-<td align="right">840</td>
+<td align="right"><b>867</b></td>
+<td align="right">852</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -936,7 +936,7 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Zhaklina Shelqetja](https://github.com/zhaklinashelqetja) <sub>&#64;zhaklinashelqetja</sub> | **221** | 205 | 1 | 0 | 0 |
 | 102 | [arsildo](https://github.com/arsildo) <sub>&#64;arsildo</sub> | **220** | 203 | 13 | 1 | 2 |
-| 103 | [Enkeljon Gjeta](https://github.com/Ioni12) <sub>&#64;Ioni12</sub> | **219** | 188 | 8 | 0 | 0 |
+| 103 | [Enkeljon Gjeta](https://github.com/Ioni12) <sub>&#64;Ioni12</sub> | **217** | 186 | 8 | 0 | 0 |
 | 104 | [Gjergji Ramku](https://github.com/Gjergj) <sub>&#64;Gjergj</sub> | **215** | 202 | 9 | 0 | 0 |
 | 105 | [Erjon Fida](https://github.com/ErjonFida) <sub>&#64;ErjonFida</sub> | **214** | 176 | 31 | 0 | 0 |
 | 106 | [Frenkli PALUKU](https://github.com/FRENKLIP) <sub>&#64;FRENKLIP</sub> | **211** | 202 | 0 | 0 | 0 |
@@ -1047,12 +1047,12 @@
 | 211 | [Omar Havari](https://github.com/omar-havari) <sub>&#64;omar-havari</sub> | **90** | 52 | 1 | 0 | 31 |
 | 212 | [gol&#95;d&#95;elio](https://github.com/mareliobejko-netizen) <sub>&#64;mareliobejko-netizen</sub> | **89** | 85 | 0 | 0 | 0 |
 | 213 | [Mateo Hysa](https://github.com/mateohysa) <sub>&#64;mateohysa</sub> | **89** | 68 | 8 | 0 | 2 |
-| 214 | [Jurgen Gjonçari](https://github.com/jurgengjoncari) <sub>&#64;jurgengjoncari</sub> | **86** | 85 | 0 | 0 | 0 |
-| 215 | [Fatjon Rrapaj](https://github.com/FatjonRrapaj) <sub>&#64;FatjonRrapaj</sub> | **86** | 84 | 0 | 0 | 0 |
-| 216 | [Elsi](https://github.com/ElsiPotka) <sub>&#64;ElsiPotka</sub> | **86** | 70 | 11 | 0 | 1 |
-| 217 | [Elsa Murati](https://github.com/E000M) <sub>&#64;E000M</sub> | **85** | 71 | 0 | 0 | 0 |
-| 218 | [Ermal Arapi](https://github.com/arapiermal) <sub>&#64;arapiermal</sub> | **85** | 59 | 23 | 0 | 0 |
-| 219 | [Ergis](https://github.com/ergishasani) <sub>&#64;ergishasani</sub> | **85** | 51 | 5 | 3 | 13 |
+| 214 | [Ergis](https://github.com/ergishasani) <sub>&#64;ergishasani</sub> | **88** | 51 | 5 | 4 | 13 |
+| 215 | [Jurgen Gjonçari](https://github.com/jurgengjoncari) <sub>&#64;jurgengjoncari</sub> | **86** | 85 | 0 | 0 | 0 |
+| 216 | [Fatjon Rrapaj](https://github.com/FatjonRrapaj) <sub>&#64;FatjonRrapaj</sub> | **86** | 84 | 0 | 0 | 0 |
+| 217 | [Elsi](https://github.com/ElsiPotka) <sub>&#64;ElsiPotka</sub> | **86** | 70 | 11 | 0 | 1 |
+| 218 | [Elsa Murati](https://github.com/E000M) <sub>&#64;E000M</sub> | **85** | 71 | 0 | 0 | 0 |
+| 219 | [Ermal Arapi](https://github.com/arapiermal) <sub>&#64;arapiermal</sub> | **85** | 59 | 23 | 0 | 0 |
 | 220 | [aspanca](https://github.com/aspanca) <sub>&#64;aspanca</sub> | **83** | 78 | 1 | 0 | 1 |
 | 221 | [Albina Demaj](https://github.com/AlbinaDemaj) <sub>&#64;AlbinaDemaj</sub> | **83** | 76 | 0 | 0 | 0 |
 | 222 | [Dorian Rina](https://github.com/drinaxtech) <sub>&#64;drinaxtech</sub> | **82** | 81 | 0 | 0 | 0 |
@@ -1888,7 +1888,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,441 of 1,652 discovered developers (211 awaiting measurement).
+- **Measured:** 1,441 of 1,650 discovered developers (209 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 29 Dec 2026.

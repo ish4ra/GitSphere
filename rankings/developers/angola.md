@@ -1550,12 +1550,12 @@
 | 892 | [Amâncio Sassamba](https://github.com/AmancioSass) <sub>&#64;AmancioSass</sub> | **7** | 8 | <sub>Luanda, Angola</sub> |
 | 893 | [Aparecido Manuel](https://github.com/CiprianoAp) <sub>&#64;CiprianoAp</sub> | **7** | 8 | <sub>Luanda, Angola.</sub> |
 | 894 | [Martinho Nascimento](https://github.com/Magia19) <sub>&#64;Magia19</sub> | **7** | 8 | <sub>Angola,Benguela,Lobito</sub> |
-| 895 | [Vagne Zau Lelo](https://github.com/VagneLelo) <sub>&#64;VagneLelo</sub> | **7** | 8 | <sub>Lubango, Angola</sub> |
-| 896 | [Bráulio Dos Santos](https://github.com/braulio-dos-santos) <sub>&#64;braulio-dos-santos</sub> | **7** | 7 | <sub>Angola, Luanda</sub> |
-| 897 | [Fernando Nunes FN](https://github.com/fernandonunes-fn) <sub>&#64;fernandonunes-fn</sub> | **7** | 7 | <sub>Luanda, Angola</sub> |
-| 898 | [Isaías Sebastião](https://github.com/isaiassebastiao) <sub>&#64;isaiassebastiao</sub> | **7** | 7 | <sub>Luanda</sub> |
-| 899 | [José Fernando](https://github.com/joseavfernando) <sub>&#64;joseavfernando</sub> | **7** | 7 | <sub>Luanda</sub> |
-| 900 | [Kluivert Gaspar Germano](https://github.com/kluivertgermano) <sub>&#64;kluivertgermano</sub> | **7** | 7 | <sub>Angola, Luanda</sub> |
+| 895 | [Bráulio Dos Santos](https://github.com/braulio-dos-santos) <sub>&#64;braulio-dos-santos</sub> | **7** | 7 | <sub>Angola, Luanda</sub> |
+| 896 | [Fernando Nunes FN](https://github.com/fernandonunes-fn) <sub>&#64;fernandonunes-fn</sub> | **7** | 7 | <sub>Luanda, Angola</sub> |
+| 897 | [Isaías Sebastião](https://github.com/isaiassebastiao) <sub>&#64;isaiassebastiao</sub> | **7** | 7 | <sub>Luanda</sub> |
+| 898 | [José Fernando](https://github.com/joseavfernando) <sub>&#64;joseavfernando</sub> | **7** | 7 | <sub>Luanda</sub> |
+| 899 | [Kluivert Gaspar Germano](https://github.com/kluivertgermano) <sub>&#64;kluivertgermano</sub> | **7** | 7 | <sub>Angola, Luanda</sub> |
+| 900 | [Vagne Zau Lelo](https://github.com/VagneLelo) <sub>&#64;VagneLelo</sub> | **7** | 7 | <sub>Lubango, Angola</sub> |
 | 901 | [Amaral Salgado](https://github.com/amaralsalgado) <sub>&#64;amaralsalgado</sub> | **7** | 6 | <sub>Angola</sub> |
 | 902 | [Bernardo Issenguel](https://github.com/Be-issenguel) <sub>&#64;Be-issenguel</sub> | **7** | 6 | <sub>Angola, Luanda</sub> |
 | 903 | [Josemar Mulengo](https://github.com/Josemar95) <sub>&#64;Josemar95</sub> | **7** | 6 | <sub>Angola-Luanda</sub> |

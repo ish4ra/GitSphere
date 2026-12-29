@@ -1195,8 +1195,8 @@
 | 351 | [Raynard Henry](https://github.com/Raynard87645) <sub>&#64;Raynard87645</sub> | **10** | 8 | 0 | 0 | 0 |
 | 352 | [Christina Hibbert](https://github.com/querygoteltd-png) <sub>&#64;querygoteltd-png</sub> | **10** | 7 | 0 | 0 | 0 |
 | 353 | [VoidFunction210](https://github.com/VoidFunction210) <sub>&#64;VoidFunction210</sub> | **10** | 7 | 0 | 0 | 0 |
-| 354 | [Shemar Edwards](https://github.com/Magiccoder6) <sub>&#64;Magiccoder6</sub> | **10** | 5 | 4 | 0 | 0 |
-| 355 | [brandon-debug](https://github.com/brandondibug) <sub>&#64;brandondibug</sub> | **10** | 5 | 2 | 0 | 0 |
+| 354 | [brandon-debug](https://github.com/brandondibug) <sub>&#64;brandondibug</sub> | **10** | 5 | 2 | 0 | 0 |
+| 355 | [Shemar Edwards](https://github.com/Magiccoder6) <sub>&#64;Magiccoder6</sub> | **10** | 5 | 4 | 0 | 0 |
 | 356 | [Glen Henry](https://github.com/Spritewrench) <sub>&#64;Spritewrench</sub> | **9** | 9 | 0 | 0 | 0 |
 | 357 | [Diamond Buchanan](https://github.com/DBu3hanan) <sub>&#64;DBu3hanan</sub> | **9** | 9 | 0 | 0 | 0 |
 | 358 | [Teron Brown](https://github.com/shopsalesja) <sub>&#64;shopsalesja</sub> | **9** | 9 | 0 | 0 | 0 |

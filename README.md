@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>145,367 contributors ranked · 250 countries with results</sub>
+<sub>145,363 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -111,15 +111,15 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>336,198</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>119,233</b> | 🇧🇷 <a href="./rankings/developers/brazil.md">Brazil</a> |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>111,239</b> | 🇸🇬 <a href="./rankings/developers/singapore.md">Singapore</a> |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>119,241</b> | 🇧🇷 <a href="./rankings/developers/brazil.md">Brazil</a> |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>111,237</b> | 🇸🇬 <a href="./rankings/developers/singapore.md">Singapore</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,283</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/12994887?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peng-zhihui"><b>稚晖</b></a> <sub>&#64;peng-zhihui</sub> | <b>87,894</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/5550850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a> <sub>&#64;bradtraversy</sub> | <b>76,849</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/66577?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JakeWharton"><b>Jake Wharton</b></a> <sub>&#64;JakeWharton</sub> | <b>68,891</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>64,077</b> | 🇨🇭 <a href="./rankings/developers/switzerland.md">Switzerland</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>62,153</b> | 🇬🇧 <a href="./rankings/developers/united-kingdom.md">United Kingdom</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/11613311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a> <sub>&#64;hiteshchoudhary</sub> | <b>62,134</b> | 🇮🇳 <a href="./rankings/developers/india.md">India</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>62,189</b> | 🇬🇧 <a href="./rankings/developers/united-kingdom.md">United Kingdom</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/11613311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a> <sub>&#64;hiteshchoudhary</sub> | <b>62,138</b> | 🇮🇳 <a href="./rankings/developers/india.md">India</a> |
 
 <sub><a href="./rankings/global/developers.md">Top 100 →</a></sub>
 

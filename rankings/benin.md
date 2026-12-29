@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/kevindegila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevindegila/data-analyst"><b>kevindegila/data-analyst</b></a><br><sub>Bootcamp Data Analyst avec Python: Des bases de Python à l&#39;analyse et visualisation de données pour l&#39;extraction de con…</sub></td>
-<td align="right"><b>96</b></td>
+<td align="right"><b>97</b></td>
 <td align="right">82</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -738,7 +738,7 @@
 | JavaScript | 8 | ██▎ | 388 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
 | Java | 4 | █▏ | 235 | #18 <a href="https://github.com/JideGuru/epub_viewer">JideGuru/epub&#95;viewer</a> |
 | PHP | 4 | █▏ | 158 | #26 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
-| Jupyter Notebook | 3 | ▉ | 182 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
+| Jupyter Notebook | 3 | ▉ | 183 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
 | Vue | 3 | ▉ | 140 | #25 <a href="https://github.com/lbgm/vue-pro-calendar">lbgm/vue-pro-calendar</a> |
 | MQL5 | 3 | ▉ | 77 | #51 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
 | Kotlin | 3 | ▉ | 64 | #64 <a href="https://github.com/fabricethilaw/sonarnet">fabricethilaw/sonarnet</a> |

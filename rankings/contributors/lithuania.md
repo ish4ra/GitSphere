@@ -999,10 +999,10 @@
 | 163 | [Vytautas](https://github.com/vmizg) <sub>&#64;vmizg</sub> | **316** | 90 | 91 | 108 | 21 |
 | 164 | [Pufikas](https://github.com/Pufikas) <sub>&#64;Pufikas</sub> | **314** | 276 | 24 | 0 | 2 |
 | 165 | [Tomas Norkūnas](https://github.com/norkunas) <sub>&#64;norkunas</sub> | **313** | 123 | 80 | 62 | 47 |
-| 166 | [Sergei Sementhouk](https://github.com/binjip978) <sub>&#64;binjip978</sub> | **312** | 141 | 107 | 62 | 0 |
-| 167 | [Dalius Dobravolskas](https://github.com/daliusd) <sub>&#64;daliusd</sub> | **311** | 287 | 8 | 7 | 1 |
-| 168 | [Lukas Liesis](https://github.com/liesislukas) <sub>&#64;liesislukas</sub> | **310** | 304 | 2 | 0 | 1 |
-| 169 | [Justas Brazauskas](https://github.com/jutaz) <sub>&#64;jutaz</sub> | **308** | 191 | 77 | 1 | 25 |
+| 166 | [Justas Brazauskas](https://github.com/jutaz) <sub>&#64;jutaz</sub> | **312** | 191 | 79 | 2 | 26 |
+| 167 | [Sergei Sementhouk](https://github.com/binjip978) <sub>&#64;binjip978</sub> | **312** | 141 | 107 | 62 | 0 |
+| 168 | [Dalius Dobravolskas](https://github.com/daliusd) <sub>&#64;daliusd</sub> | **311** | 287 | 8 | 7 | 1 |
+| 169 | [Lukas Liesis](https://github.com/liesislukas) <sub>&#64;liesislukas</sub> | **310** | 304 | 2 | 0 | 1 |
 | 170 | [Lukas Samuolis](https://github.com/samuolis) <sub>&#64;samuolis</sub> | **304** | 177 | 116 | 2 | 3 |
 | 171 | [Denis Farr](https://github.com/shizzard) <sub>&#64;shizzard</sub> | **297** | 245 | 50 | 0 | 0 |
 | 172 | [Mike Turchunovich](https://github.com/Mixser) <sub>&#64;Mixser</sub> | **295** | 217 | 78 | 0 | 0 |
@@ -1242,7 +1242,7 @@
 | 398 | [M4ngirdas](https://github.com/M4ngirdas) <sub>&#64;M4ngirdas</sub> | **76** | 55 | 0 | 0 | 0 |
 | 399 | [Artem Smirnov](https://github.com/uluhonolulu) <sub>&#64;uluhonolulu</sub> | **75** | 75 | 0 | 0 | 0 |
 | 400 | [Mrudhukoushik&#95;Gandi](https://github.com/Koushik-Gandi) <sub>&#64;Koushik-Gandi</sub> | **75** | 71 | 1 | 1 | 0 |
-| 401 | [dev666](https://github.com/dev66613) <sub>&#64;dev66613</sub> | **75** | 33 | 1 | 0 | 2 |
+| 401 | [dev666](https://github.com/dev66613) <sub>&#64;dev66613</sub> | **75** | 34 | 1 | 0 | 2 |
 | 402 | [Mantas](https://github.com/Serapke) <sub>&#64;Serapke</sub> | **73** | 73 | 0 | 0 | 0 |
 | 403 | [Simonas Viliūnas](https://github.com/vilisimo) <sub>&#64;vilisimo</sub> | **73** | 72 | 0 | 0 | 0 |
 | 404 | [Mehdi Qurbanov](https://github.com/MehdiQurist) <sub>&#64;MehdiQurist</sub> | **72** | 49 | 0 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,429 discovered developers (1,129 awaiting measurement).
+- **Measured:** 1,300 of 2,457 discovered developers (1,157 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 28 of 135 in round 1.
+- **Location discovery:** term 30 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/Rzva03"><img src="https://avatars.githubusercontent.com/u/75653961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rzva03"><b>Víctor Rodríguez</b></a><br><sub>&#64;Rzva03</sub></td>
-<td align="right"><b>448</b></td>
-<td align="right">32</td>
-<td><sub>Oaxaca, México</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/JuanCrg90"><img src="https://avatars.githubusercontent.com/u/2718753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanCrg90"><b>Juan Carlos Ruiz</b></a><br><sub>&#64;JuanCrg90</sub></td>
 <td align="right"><b>445</b></td>
 <td align="right">34</td>
 <td><sub>Leon, Gto. Mexico</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/Rzva03"><img src="https://avatars.githubusercontent.com/u/75653961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rzva03"><b>Víctor Rodríguez</b></a><br><sub>&#64;Rzva03</sub></td>
+<td align="right"><b>442</b></td>
+<td align="right">32</td>
+<td><sub>Oaxaca, México</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/gh0stzk"><img src="https://avatars.githubusercontent.com/u/67278339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gh0stzk"><b>gh0stzk</b></a><br><sub>&#64;gh0stzk</sub></td>
-<td align="right"><b>415</b></td>
+<td align="right"><b>416</b></td>
 <td align="right">5</td>
 <td><sub>Mexico City</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/karengonzalezdev"><img src="https://avatars.githubusercontent.com/u/69605681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karengonzalezdev"><b>Karen González</b></a><br><sub>&#64;karengonzalezdev</sub></td>
-<td align="right"><b>405</b></td>
+<td align="right"><b>406</b></td>
 <td align="right">29</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/MarcoA-Pozol"><img src="https://avatars.githubusercontent.com/u/178321931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcoA-Pozol"><b>MarcoAntonio.NET</b></a><br><sub>&#64;MarcoA-Pozol</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">7</td>
 <td><sub>Atlacomulco, Estado de México, México</sub></td>
 </tr>
@@ -1161,15 +1161,15 @@
 | 511 | [Matthew Downey](https://github.com/matthewdowney) <sub>&#64;matthewdowney</sub> | **83** | 46 | <sub>Mexico City</sub> |
 | 512 | [Jesus Hermosilla](https://github.com/JHermosillaD) <sub>&#64;JHermosillaD</sub> | **83** | 39 | <sub>Xalapa, Mexico</sub> |
 | 513 | [Hugo Osorio](https://github.com/hugovom) <sub>&#64;hugovom</sub> | **83** | 13 | <sub>Puebla, Mexico</sub> |
-| 514 | [Salvador Emmanuel](https://github.com/spartan-dev) <sub>&#64;spartan-dev</sub> | **82** | 150 | <sub>mexico</sub> |
-| 515 | [afk](https://github.com/afk-mario) <sub>&#64;afk-mario</sub> | **82** | 89 | <sub>México</sub> |
-| 516 | [Rogelio Alatorre](https://github.com/Ilyeo) <sub>&#64;Ilyeo</sub> | **82** | 56 | <sub>Aguascalientes, Mexico.</sub> |
-| 517 | [Milene Gomes Jannetti](https://github.com/MileneGJ) <sub>&#64;MileneGJ</sub> | **82** | 54 | <sub>Mexico</sub> |
-| 518 | [Saul Gustavo A. S.](https://github.com/saul-gustavo) <sub>&#64;saul-gustavo</sub> | **82** | 41 | <sub>Mexico City</sub> |
-| 519 | [Victor RH](https://github.com/vicrodh) <sub>&#64;vicrodh</sub> | **82** | 41 | <sub>Mexico City, Mexico</sub> |
-| 520 | [Edgar G &#64;hunk](https://github.com/hunk) <sub>&#64;hunk</sub> | **82** | 29 | <sub>Mexico City</sub> |
-| 521 | [Erika Flores](https://github.com/daedraMex) <sub>&#64;daedraMex</sub> | **81** | 383 | <sub>Mexico City</sub> |
-| 522 | [Aldo Caamal](https://github.com/AldoHub) <sub>&#64;AldoHub</sub> | **81** | 260 | <sub>Chetumal, Quintana Roo, Mexico</sub> |
+| 514 | [Aldo Caamal](https://github.com/AldoHub) <sub>&#64;AldoHub</sub> | **82** | 260 | <sub>Chetumal, Quintana Roo, Mexico</sub> |
+| 515 | [Salvador Emmanuel](https://github.com/spartan-dev) <sub>&#64;spartan-dev</sub> | **82** | 150 | <sub>mexico</sub> |
+| 516 | [afk](https://github.com/afk-mario) <sub>&#64;afk-mario</sub> | **82** | 89 | <sub>México</sub> |
+| 517 | [Rogelio Alatorre](https://github.com/Ilyeo) <sub>&#64;Ilyeo</sub> | **82** | 56 | <sub>Aguascalientes, Mexico.</sub> |
+| 518 | [Milene Gomes Jannetti](https://github.com/MileneGJ) <sub>&#64;MileneGJ</sub> | **82** | 54 | <sub>Mexico</sub> |
+| 519 | [Saul Gustavo A. S.](https://github.com/saul-gustavo) <sub>&#64;saul-gustavo</sub> | **82** | 41 | <sub>Mexico City</sub> |
+| 520 | [Victor RH](https://github.com/vicrodh) <sub>&#64;vicrodh</sub> | **82** | 41 | <sub>Mexico City, Mexico</sub> |
+| 521 | [Edgar G &#64;hunk](https://github.com/hunk) <sub>&#64;hunk</sub> | **82** | 29 | <sub>Mexico City</sub> |
+| 522 | [Erika Flores](https://github.com/daedraMex) <sub>&#64;daedraMex</sub> | **81** | 383 | <sub>Mexico City</sub> |
 | 523 | [David Malpica](https://github.com/david-malpica) <sub>&#64;david-malpica</sub> | **81** | 53 | <sub>Mexico</sub> |
 | 524 | [Manuel de la Torre](https://github.com/manuelmhtr) <sub>&#64;manuelmhtr</sub> | **81** | 36 | <sub>Guadalajara, MX</sub> |
 | 525 | [Andy Zamorano](https://github.com/Dachrono) <sub>&#64;Dachrono</sub> | **81** | 28 | <sub>Mexico-city</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

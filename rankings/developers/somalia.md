@@ -1561,7 +1561,7 @@
 | 903 | [suleiman ahmed](https://github.com/Salmanahmed2003) <sub>&#64;Salmanahmed2003</sub> | **1** | 6 | <sub>somalia</sub> |
 | 904 | [mohamett](https://github.com/somali25) <sub>&#64;somali25</sub> | **1** | 6 | <sub>somalia</sub> |
 | 905 | [SujdaFay](https://github.com/SujdaFay) <sub>&#64;SujdaFay</sub> | **1** | 6 | <sub>Somalia</sub> |
-| 906 | [Mohamed Ahmed](https://github.com/wechuck) <sub>&#64;wechuck</sub> | **1** | 6 | <sub>Mogadisho , Somalia</sub> |
+| 906 | [Abas Mustaf Abdi](https://github.com/wechuck) <sub>&#64;wechuck</sub> | **1** | 6 | <sub>Mogadisho , Somalia</sub> |
 | 907 | [Abdirahman Osman](https://github.com/Abdirahmanosman-vi) <sub>&#64;Abdirahmanosman-vi</sub> | **1** | 5 | <sub>Mogadishu, Somalia</sub> |
 | 908 | [Abdisalaam Salad Ali](https://github.com/Abdisalaam-12) <sub>&#64;Abdisalaam-12</sub> | **1** | 5 | <sub>Mogadishu, Somalia</sub> |
 | 909 | [abdullahi farah](https://github.com/apdala-maker) <sub>&#64;apdala-maker</sub> | **1** | 5 | <sub>Mogadishu, SOMALIA</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,615 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,614 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -225,7 +225,7 @@
   {"rank":216,"id":"U_kgDOCM7Adg","login":"Alexim71","name":"ALEXIMA Sanlove Eden","url":"https://github.com/Alexim71","avatarUrl":"https://avatars.githubusercontent.com/u/147767414?s=80&v=4","followers":2,"publicRepos":19,"location":"28,rue Cheriez, Canape-Vert, Port-au-Prince, Haiti, HT 6113","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":217,"id":"U_kgDODbX4ZA","login":"pdawens78-a11y","name":"DAWENS HOLTZMAN PIERRE","url":"https://github.com/pdawens78-a11y","avatarUrl":"https://avatars.githubusercontent.com/u/230029412?s=80&v=4","followers":2,"publicRepos":19,"location":"Haiti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":218,"id":"MDQ6VXNlcjM2MzEzMTI3","login":"SadockTheodor","name":"Sadock","url":"https://github.com/SadockTheodor","avatarUrl":"https://avatars.githubusercontent.com/u/36313127?s=80&v=4","followers":2,"publicRepos":19,"location":"Port-au-prince, Haiti","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
-  {"rank":219,"id":"U_kgDOCWQAsg","login":"CalvertWanguy","name":"Wanguy Calvert","url":"https://github.com/CalvertWanguy","avatarUrl":"https://avatars.githubusercontent.com/u/157548722?s=80&v=4","followers":2,"publicRepos":16,"location":"Port-Au-Prince","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
+  {"rank":219,"id":"U_kgDOCWQAsg","login":"CalvertWanguy","name":"Wanguy Calvert","url":"https://github.com/CalvertWanguy","avatarUrl":"https://avatars.githubusercontent.com/u/157548722?s=80&v=4","followers":2,"publicRepos":17,"location":"Port-Au-Prince","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":220,"id":"U_kgDOCzzfBQ","login":"likechrisss","name":"Chrismy Augustin","url":"https://github.com/likechrisss","avatarUrl":"https://avatars.githubusercontent.com/u/188538629?s=80&v=4","followers":2,"publicRepos":14,"location":"Haiti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":221,"id":"MDQ6VXNlcjE4MjIzOTYw","login":"edoulove509","name":"Edlyn Exavier","url":"https://github.com/edoulove509","avatarUrl":"https://avatars.githubusercontent.com/u/18223960?s=80&v=4","followers":2,"publicRepos":13,"location":"Haiti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":222,"id":"MDQ6VXNlcjU2Njk5OTU3","login":"jimfrancois","name":"Jimitry Francois","url":"https://github.com/jimfrancois","avatarUrl":"https://avatars.githubusercontent.com/u/56699957?s=80&v=4","followers":2,"publicRepos":13,"location":"Port-au-Prince HT","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-22"},
@@ -787,8 +787,8 @@
   {"rank":778,"id":"MDQ6VXNlcjI2MTkwOTY0","login":"zacketi","name":"zacketi","url":"https://github.com/zacketi","avatarUrl":"https://avatars.githubusercontent.com/u/26190964?s=80&v=4","followers":0,"publicRepos":0,"location":"Haiti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":779,"id":"U_kgDODGbuvA","login":"Zylotechno","name":null,"url":"https://github.com/Zylotechno","avatarUrl":"https://avatars.githubusercontent.com/u/208072380?s=80&v=4","followers":0,"publicRepos":0,"location":"Haiti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "ef3d516fd90d78e4",
-"updatedAt": "2026-12-29T13:31:09.988Z",
+"contentHash": "df4c322d4a0f5da5",
+"updatedAt": "2026-12-29T14:14:59.163Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T13:31:09.988Z"
+"generatedAt": "2026-12-29T14:14:59.163Z"
 }

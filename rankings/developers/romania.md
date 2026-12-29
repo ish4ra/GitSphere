@@ -291,30 +291,30 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/SimedruF"><img src="https://avatars.githubusercontent.com/u/6348962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimedruF"><b>Automatic-House.ro</b></a><br><sub>&#64;SimedruF</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>458</b></td>
 <td align="right">41</td>
 <td><sub>Romania, Sibiu</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/alexandrutanasie"><img src="https://avatars.githubusercontent.com/u/18072222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandrutanasie"><b>Alexandru Tanasie</b></a><br><sub>&#64;alexandrutanasie</sub></td>
-<td align="right"><b>454</b></td>
+<td align="right"><b>447</b></td>
 <td align="right">3</td>
 <td><sub>Bucharest</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/ionutms"><img src="https://avatars.githubusercontent.com/u/41343543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ionutms"><b>Mihai Ionut Suciu</b></a><br><sub>&#64;ionutms</sub></td>
+<td align="right"><b>443</b></td>
+<td align="right">52</td>
+<td><sub>Cluj-Napoca, Romania</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/dlsniper"><img src="https://avatars.githubusercontent.com/u/607868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dlsniper"><b>Florin Pățan</b></a><br><sub>&#64;dlsniper</sub></td>
 <td align="right"><b>441</b></td>
 <td align="right">305</td>
 <td><sub>România, EU, Earth, Local Interstellar Cloud, L…</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/ionutms"><img src="https://avatars.githubusercontent.com/u/41343543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ionutms"><b>Mihai Ionut Suciu</b></a><br><sub>&#64;ionutms</sub></td>
-<td align="right"><b>439</b></td>
-<td align="right">52</td>
-<td><sub>Cluj-Napoca, Romania</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-vortex"><b>TED Vortex (Teodor-Eugen Duțulescu)</b></a><br><sub>&#64;0-vortex</sub></td>
 <td align="right"><b>380</b></td>
-<td align="right">151</td>
+<td align="right">150</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
@@ -1118,15 +1118,15 @@
 | 476 | [Cristina Conacel](https://github.com/conacelelena) <sub>&#64;conacelelena</sub> | **51** | 9 | <sub>Bucharest, Romania</sub> |
 | 477 | [Darle Gheorghe](https://github.com/gheorghedarle) <sub>&#64;gheorghedarle</sub> | **51** | 4 | <sub>Timișoara, România</sub> |
 | 478 | [Bogdan Pătrăucean](https://github.com/bogdan-patraucean) <sub>&#64;bogdan-patraucean</sub> | **51** | 1 | <sub>Cluj-Napoca, Romania</sub> |
-| 479 | [Cezar Sîrbu](https://github.com/sarbull) <sub>&#64;sarbull</sub> | **50** | 103 | <sub>Bucharest, Romania</sub> |
-| 480 | [Kosa Matyas](https://github.com/kosa12) <sub>&#64;kosa12</sub> | **50** | 38 | <sub>Cluj-Napoca, RO</sub> |
-| 481 | [Victor Zamfir](https://github.com/viczam) <sub>&#64;viczam</sub> | **50** | 35 | <sub>Bucharest, Romania</sub> |
-| 482 | [snorkypie](https://github.com/snorkypie) <sub>&#64;snorkypie</sub> | **50** | 25 | <sub>Romania</sub> |
-| 483 | [Gheorghe Aurel Pacurar](https://github.com/gapacurar) <sub>&#64;gapacurar</sub> | **50** | 24 | <sub>Bucharest, Romania</sub> |
-| 484 | [Andrei](https://github.com/andreeib) <sub>&#64;andreeib</sub> | **50** | 23 | <sub>Romania</sub> |
-| 485 | [TBD](https://github.com/TBD) <sub>&#64;TBD</sub> | **50** | 21 | <sub>Timisoara, Romania</sub> |
-| 486 | [Barbu Paul - Gheorghe](https://github.com/paulbarbu) <sub>&#64;paulbarbu</sub> | **50** | 0 | <sub>Sibiu, Transilvania</sub> |
-| 487 | [Gabi](https://github.com/VGabriel45) <sub>&#64;VGabriel45</sub> | **50** | 0 | <sub>Bucharest</sub> |
+| 479 | [Gabi](https://github.com/VGabriel45) <sub>&#64;VGabriel45</sub> | **51** | 0 | <sub>Bucharest</sub> |
+| 480 | [Cezar Sîrbu](https://github.com/sarbull) <sub>&#64;sarbull</sub> | **50** | 103 | <sub>Bucharest, Romania</sub> |
+| 481 | [Kosa Matyas](https://github.com/kosa12) <sub>&#64;kosa12</sub> | **50** | 38 | <sub>Cluj-Napoca, RO</sub> |
+| 482 | [Victor Zamfir](https://github.com/viczam) <sub>&#64;viczam</sub> | **50** | 35 | <sub>Bucharest, Romania</sub> |
+| 483 | [snorkypie](https://github.com/snorkypie) <sub>&#64;snorkypie</sub> | **50** | 25 | <sub>Romania</sub> |
+| 484 | [Gheorghe Aurel Pacurar](https://github.com/gapacurar) <sub>&#64;gapacurar</sub> | **50** | 24 | <sub>Bucharest, Romania</sub> |
+| 485 | [Andrei](https://github.com/andreeib) <sub>&#64;andreeib</sub> | **50** | 23 | <sub>Romania</sub> |
+| 486 | [TBD](https://github.com/TBD) <sub>&#64;TBD</sub> | **50** | 21 | <sub>Timisoara, Romania</sub> |
+| 487 | [Barbu Paul - Gheorghe](https://github.com/paulbarbu) <sub>&#64;paulbarbu</sub> | **50** | 0 | <sub>Sibiu, Transilvania</sub> |
 | 488 | [David Petric](https://github.com/davidpetric) <sub>&#64;davidpetric</sub> | **49** | 77 | <sub>Timisoara, Romania</sub> |
 | 489 | [CosminPerRam](https://github.com/CosminPerRam) <sub>&#64;CosminPerRam</sub> | **49** | 67 | <sub>Sibiu, Romania</sub> |
 | 490 | [Shahad A.Hamza](https://github.com/Shahad161) <sub>&#64;Shahad161</sub> | **49** | 43 | <sub>Bucharest, Romania</sub> |
@@ -1286,7 +1286,7 @@
 | 636 | [Andrei Baltariu](https://github.com/andreiblt) <sub>&#64;andreiblt</sub> | **40** | 23 | <sub>Bucharest, Romania</sub> |
 | 637 | [Victor Lupu](https://github.com/adrianvlupu) <sub>&#64;adrianvlupu</sub> | **40** | 18 | <sub>Bucharest Romania</sub> |
 | 638 | [Ruxandra Craciunescu](https://github.com/metas-rc) <sub>&#64;metas-rc</sub> | **40** | 0 | <sub>Timisoara, Romania</sub> |
-| 639 | [Bogdan Gradinariu](https://github.com/gion) <sub>&#64;gion</sub> | **39** | 209 | <sub>Iasi, Romania</sub> |
+| 639 | [Bogdan Gradinariu](https://github.com/gion) <sub>&#64;gion</sub> | **39** | 210 | <sub>Iasi, Romania</sub> |
 | 640 | [( Nechiforel David-Samuel ) NsdHSO](https://github.com/NsdHSO) <sub>&#64;NsdHSO</sub> | **39** | 163 | <sub>Romania, Arad</sub> |
 | 641 | [Alin CALINCIUC](https://github.com/alincalinciuc) <sub>&#64;alincalinciuc</sub> | **39** | 150 | <sub>Suceava, Romania</sub> |
 | 642 | [Cristian Trifan](https://github.com/crissdev) <sub>&#64;crissdev</sub> | **39** | 139 | <sub>Cluj-Napoca, Romania</sub> |
@@ -1441,7 +1441,7 @@
 | 783 | [MihaiC](https://github.com/imq) <sub>&#64;imq</sub> | **33** | 3 | <sub>Romania</sub> |
 | 784 | [Radu Weiss](https://github.com/raduweiss) <sub>&#64;raduweiss</sub> | **33** | 3 | <sub>Romania, Bucharest</sub> |
 | 785 | [Cristian Negru](https://github.com/cristiannegru) <sub>&#64;cristiannegru</sub> | **32** | 515 | <sub>Timisoara, Romania</sub> |
-| 786 | [Vlad Gheorghe](https://github.com/vlad-gheorghe) <sub>&#64;vlad-gheorghe</sub> | **32** | 203 | <sub>Iasi/Romania</sub> |
+| 786 | [Vlad Gheorghe](https://github.com/vlad-gheorghe) <sub>&#64;vlad-gheorghe</sub> | **32** | 204 | <sub>Iasi/Romania</sub> |
 | 787 | [Alex Spînu](https://github.com/spinualexandru) <sub>&#64;spinualexandru</sub> | **32** | 109 | <sub>Romania</sub> |
 | 788 | [Mitru Carmen](https://github.com/carmenmitru) <sub>&#64;carmenmitru</sub> | **32** | 73 | <sub>Iasi,Romania</sub> |
 | 789 | [Cristi Fati](https://github.com/CristiFati) <sub>&#64;CristiFati</sub> | **32** | 69 | <sub>Cluj-Napoca, Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -775,7 +775,7 @@
 | 141 | [Fredy Rivera](https://github.com/FredyRivera-dev) <sub>&#64;FredyRivera-dev</sub> | **30** | 40 | <sub>El Salvador, San Vicente</sub> |
 | 142 | [Aarón Reynoza](https://github.com/aaronreynoza) <sub>&#64;aaronreynoza</sub> | **30** | 35 | <sub>El Salvador</sub> |
 | 143 | [Yaneth Villatoro](https://github.com/yanethvg) <sub>&#64;yanethvg</sub> | **30** | 30 | <sub>El Salvador</sub> |
-| 144 | [Franklin Rony Cortez](https://github.com/franklinrony) <sub>&#64;franklinrony</sub> | **29** | 153 | <sub>El Salvador</sub> |
+| 144 | [Franklin Rony Cortez](https://github.com/franklinrony) <sub>&#64;franklinrony</sub> | **29** | 155 | <sub>El Salvador</sub> |
 | 145 | [Ezequiel Campos](https://github.com/kyxent-Immortal-Dev) <sub>&#64;kyxent-Immortal-Dev</sub> | **29** | 128 | <sub>El Salvador</sub> |
 | 146 | [Andoni Uzquiano](https://github.com/Juakata) <sub>&#64;Juakata</sub> | **29** | 61 | <sub>El Salvador, San Salvador</sub> |
 | 147 | [Bryan Galdámez](https://github.com/JosueGalRe) <sub>&#64;JosueGalRe</sub> | **29** | 34 | <sub>El Salvador</sub> |

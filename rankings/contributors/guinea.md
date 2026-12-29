@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouleymaneSy7"><b>Souleymane Sy</b></a><br><sub>&#64;SouleymaneSy7 · 467 followers</sub></td>
+<td><a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouleymaneSy7"><b>Souleymane Sy</b></a><br><sub>&#64;SouleymaneSy7 · 460 followers</sub></td>
 <td align="right"><b>2,025</b></td>
 <td align="right">2,023</td>
 <td align="right">0</td>
@@ -504,8 +504,8 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/Foula34"><img src="https://avatars.githubusercontent.com/u/156424509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Foula34"><b>Foula Fofana</b></a><br><sub>&#64;Foula34 · 5 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">43</td>
+<td align="right"><b>51</b></td>
+<td align="right">42</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>

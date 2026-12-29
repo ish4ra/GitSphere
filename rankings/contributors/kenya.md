@@ -961,22 +961,22 @@
 | 125 | [Joseph Ridge](https://github.com/JosephRidge) <sub>&#64;JosephRidge</sub> | **635** | 530 | 25 | 1 | 10 |
 | 126 | [Philip Mutua](https://github.com/pmutua) <sub>&#64;pmutua</sub> | **634** | 527 | 32 | 0 | 55 |
 | 127 | [Michael Gichia](https://github.com/michaelgichia) <sub>&#64;michaelgichia</sub> | **631** | 585 | 44 | 0 | 0 |
-| 128 | [Collins Omwenga](https://github.com/geekswagg) <sub>&#64;geekswagg</sub> | **631** | 9 | 587 | 1 | 8 |
-| 129 | [Abraham Maiko Kingoo](https://github.com/abrakingoo) <sub>&#64;abrakingoo</sub> | **624** | 564 | 29 | 7 | 13 |
-| 130 | [Briva Hamisi](https://github.com/BrivaHamisi) <sub>&#64;BrivaHamisi</sub> | **615** | 607 | 0 | 0 | 0 |
-| 131 | [dc](https://github.com/dcDalin) <sub>&#64;dcDalin</sub> | **608** | 564 | 34 | 0 | 0 |
-| 132 | [Keith K. Kadima](https://github.com/tufstraka) <sub>&#64;tufstraka</sub> | **607** | 529 | 58 | 1 | 1 |
-| 133 | [Kipchumba Bett](https://github.com/kipchubett) <sub>&#64;kipchubett</sub> | **606** | 292 | 134 | 180 | 0 |
-| 134 | [Godfrey Ogembo](https://github.com/ZEZE1020) <sub>&#64;ZEZE1020</sub> | **602** | 498 | 32 | 5 | 23 |
-| 135 | [Alex Mwaniki](https://github.com/lxmwaniky) <sub>&#64;lxmwaniky</sub> | **597** | 453 | 74 | 10 | 37 |
-| 136 | [antonie](https://github.com/antonie-riziki) <sub>&#64;antonie-riziki</sub> | **594** | 514 | 58 | 0 | 0 |
-| 137 | [festus-Sulumeti](https://github.com/festus-sulumeti) <sub>&#64;festus-sulumeti</sub> | **593** | 432 | 82 | 0 | 69 |
-| 138 | [Arnold K](https://github.com/kushdab) <sub>&#64;kushdab</sub> | **591** | 505 | 34 | 0 | 3 |
-| 139 | [OsbornNyakaru](https://github.com/OsbornNyakaru) <sub>&#64;OsbornNyakaru</sub> | **586** | 549 | 8 | 0 | 0 |
-| 140 | [BonfaceKilz](https://github.com/BonfaceKilz) <sub>&#64;BonfaceKilz</sub> | **584** | 541 | 24 | 15 | 0 |
-| 141 | [Kelvin Njihia](https://github.com/2Kelvin) <sub>&#64;2Kelvin</sub> | **578** | 530 | 20 | 0 | 0 |
-| 142 | [Katende Nicholas](https://github.com/Katznicho) <sub>&#64;Katznicho</sub> | **575** | 566 | 0 | 0 | 0 |
-| 143 | [Kelvin Macharia Ngunyi](https://github.com/ngunyimacharia) <sub>&#64;ngunyimacharia</sub> | **575** | 538 | 23 | 0 | 8 |
+| 128 | [Abraham Maiko Kingoo](https://github.com/abrakingoo) <sub>&#64;abrakingoo</sub> | **624** | 564 | 29 | 7 | 13 |
+| 129 | [Briva Hamisi](https://github.com/BrivaHamisi) <sub>&#64;BrivaHamisi</sub> | **615** | 607 | 0 | 0 | 0 |
+| 130 | [dc](https://github.com/dcDalin) <sub>&#64;dcDalin</sub> | **608** | 564 | 34 | 0 | 0 |
+| 131 | [Keith K. Kadima](https://github.com/tufstraka) <sub>&#64;tufstraka</sub> | **607** | 529 | 58 | 1 | 1 |
+| 132 | [Kipchumba Bett](https://github.com/kipchubett) <sub>&#64;kipchubett</sub> | **606** | 292 | 134 | 180 | 0 |
+| 133 | [Godfrey Ogembo](https://github.com/ZEZE1020) <sub>&#64;ZEZE1020</sub> | **602** | 498 | 32 | 5 | 23 |
+| 134 | [Alex Mwaniki](https://github.com/lxmwaniky) <sub>&#64;lxmwaniky</sub> | **597** | 453 | 74 | 10 | 37 |
+| 135 | [antonie](https://github.com/antonie-riziki) <sub>&#64;antonie-riziki</sub> | **594** | 514 | 58 | 0 | 0 |
+| 136 | [festus-Sulumeti](https://github.com/festus-sulumeti) <sub>&#64;festus-sulumeti</sub> | **593** | 432 | 82 | 0 | 69 |
+| 137 | [Arnold K](https://github.com/kushdab) <sub>&#64;kushdab</sub> | **591** | 505 | 34 | 0 | 3 |
+| 138 | [OsbornNyakaru](https://github.com/OsbornNyakaru) <sub>&#64;OsbornNyakaru</sub> | **586** | 549 | 8 | 0 | 0 |
+| 139 | [BonfaceKilz](https://github.com/BonfaceKilz) <sub>&#64;BonfaceKilz</sub> | **584** | 541 | 24 | 15 | 0 |
+| 140 | [Kelvin Njihia](https://github.com/2Kelvin) <sub>&#64;2Kelvin</sub> | **578** | 530 | 20 | 0 | 0 |
+| 141 | [Katende Nicholas](https://github.com/Katznicho) <sub>&#64;Katznicho</sub> | **575** | 566 | 0 | 0 | 0 |
+| 142 | [Kelvin Macharia Ngunyi](https://github.com/ngunyimacharia) <sub>&#64;ngunyimacharia</sub> | **575** | 538 | 23 | 0 | 8 |
+| 143 | [Collins Omwenga](https://github.com/geekswagg) <sub>&#64;geekswagg</sub> | **575** | 9 | 523 | 2 | 8 |
 | 144 | [Kevin Gatimu](https://github.com/kevin-gatimu) <sub>&#64;kevin-gatimu</sub> | **561** | 452 | 89 | 0 | 4 |
 | 145 | [LEWIS SAWE](https://github.com/lewisawe) <sub>&#64;lewisawe</sub> | **557** | 502 | 3 | 0 | 1 |
 | 146 | [Aaron Rono](https://github.com/cyenite) <sub>&#64;cyenite</sub> | **556** | 430 | 114 | 1 | 0 |
@@ -1874,8 +1874,8 @@
 | 4 | [Joseph Mania](https://github.com/maniamartial) <sub>&#64;maniamartial</sub> | **925** | #30 |
 | 5 | [Njogu](https://github.com/Njogu-Ndegwa) <sub>&#64;Njogu-Ndegwa</sub> | **810** | #13 |
 | 6 | [Neji Develops](https://github.com/nejidevelops) <sub>&#64;nejidevelops</sub> | **616** | #83 |
-| 7 | [Collins Omwenga](https://github.com/geekswagg) <sub>&#64;geekswagg</sub> | **587** | #128 |
-| 8 | [SIMON JUMA OMBOM](https://github.com/ALIBCJH) <sub>&#64;ALIBCJH</sub> | **586** | #51 |
+| 7 | [SIMON JUMA OMBOM](https://github.com/ALIBCJH) <sub>&#64;ALIBCJH</sub> | **586** | #51 |
+| 8 | [Collins Omwenga](https://github.com/geekswagg) <sub>&#64;geekswagg</sub> | **523** | #143 |
 | 9 | [AmosBunde](https://github.com/AmosBunde) <sub>&#64;AmosBunde</sub> | **457** | #24 |
 | 10 | [denv](https://github.com/porkytheblack) <sub>&#64;porkytheblack</sub> | **411** | #32 |
 
@@ -1891,7 +1891,7 @@
 | 🥉 | [Kabiru Mwenja](https://github.com/akabiru) <sub>&#64;akabiru</sub> | **283** | #22 |
 | 4 | [Sammy M](https://github.com/masgeek) <sub>&#64;masgeek</sub> | **247** | #6 |
 | 5 | [Ken Omondi](https://github.com/moshonk) <sub>&#64;moshonk</sub> | **239** | #39 |
-| 6 | [Kipchumba Bett](https://github.com/kipchubett) <sub>&#64;kipchubett</sub> | **180** | #133 |
+| 6 | [Kipchumba Bett](https://github.com/kipchubett) <sub>&#64;kipchubett</sub> | **180** | #132 |
 | 7 | [Michael Kamau](https://github.com/mik284) <sub>&#64;mik284</sub> | **143** | #93 |
 | 8 | [Ian Dancan](https://github.com/Dancan254) <sub>&#64;Dancan254</sub> | **131** | #54 |
 | 9 | [Magak Emmanuel](https://github.com/manuelgeek) <sub>&#64;manuelgeek</sub> | **109** | #239 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,345 of 2,489 discovered developers (1,144 awaiting measurement).
+- **Measured:** 1,346 of 2,489 discovered developers (1,143 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/BryanAnariba"><img src="https://avatars.githubusercontent.com/u/43623601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BryanAnariba"><b>Bryan Anariba</b></a><br><sub>&#64;BryanAnariba</sub></td>
-<td align="right"><b>376</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">20</td>
 <td><sub>Honduras</sub></td>
 </tr>
@@ -982,7 +982,7 @@
 | 340 | [Ricardo Salgado](https://github.com/vl4dt) <sub>&#64;vl4dt</sub> | **8** | 0 | <sub>Santa Rosa de Copán, Honduras</sub> |
 | 341 | [Orlin Alvarado](https://github.com/OrlinAlvarado) <sub>&#64;OrlinAlvarado</sub> | **7** | 151 | <sub>Honduras</sub> |
 | 342 | [Jose L. Rodriguez](https://github.com/Elpuma) <sub>&#64;Elpuma</sub> | **7** | 123 | <sub>Honduras, Central America</sub> |
-| 343 | [Miguel C](https://github.com/Immac) <sub>&#64;Immac</sub> | **7** | 95 | <sub>Honduras</sub> |
+| 343 | [Miguel C](https://github.com/Immac) <sub>&#64;Immac</sub> | **7** | 96 | <sub>Honduras</sub> |
 | 344 | [Cristian Delcid](https://github.com/cristiandelcidd) <sub>&#64;cristiandelcidd</sub> | **7** | 86 | <sub>Honduras</sub> |
 | 345 | [Jose Enrique Peraza Santamaria](https://github.com/jperaza1) <sub>&#64;jperaza1</sub> | **7** | 71 | <sub>Honduras</sub> |
 | 346 | [Allan Castro](https://github.com/fr4nkastro) <sub>&#64;fr4nkastro</sub> | **7** | 59 | <sub>Honduras</sub> |
@@ -1048,7 +1048,7 @@
 | 406 | [Orlin Gomez](https://github.com/5ares7) <sub>&#64;5ares7</sub> | **6** | 216 | <sub>Honduras</sub> |
 | 407 | [Jeral Pineda](https://github.com/JeralPineda) <sub>&#64;JeralPineda</sub> | **6** | 119 | <sub>Tegucigalpa, Honduras</sub> |
 | 408 | [Exequiel Velasquez](https://github.com/emerson122) <sub>&#64;emerson122</sub> | **6** | 118 | <sub>Honduras</sub> |
-| 409 | [Jose E. Martinez](https://github.com/je-martinez) <sub>&#64;je-martinez</sub> | **6** | 106 | <sub>Honduras, San Pedro Sula</sub> |
+| 409 | [Jose E. Martinez](https://github.com/je-martinez) <sub>&#64;je-martinez</sub> | **6** | 107 | <sub>Honduras, San Pedro Sula</sub> |
 | 410 | [Jesus Reyes - JArts](https://github.com/Jesus180Reyes) <sub>&#64;Jesus180Reyes</sub> | **6** | 77 | <sub>Honduras</sub> |
 | 411 | [MZRΛ](https://github.com/mizradev) <sub>&#64;mizradev</sub> | **6** | 76 | <sub>Tegucigalpa, Honduras</sub> |
 | 412 | [Francisco Murillo](https://github.com/javyer12) <sub>&#64;javyer12</sub> | **6** | 74 | <sub>Honduras</sub> |

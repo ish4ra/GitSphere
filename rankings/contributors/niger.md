@@ -728,6 +728,15 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/elmagnifiko"><img src="https://avatars.githubusercontent.com/u/121030644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmagnifiko"><b>Abdoul Razak</b></a><br><sub>&#64;elmagnifiko · 11 followers</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/Potato347Potison"><img src="https://avatars.githubusercontent.com/u/327419100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Potato347Potison"><b>tomboy</b></a><br><sub>&#64;Potato347Potison · 0 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">13</td>
@@ -736,20 +745,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/abdoulrazak151"><img src="https://avatars.githubusercontent.com/u/77904331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulrazak151"><b>Abdoul Razak Mahamadou Moussa</b></a><br><sub>&#64;abdoulrazak151 · 4 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">19</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/elmagnifiko"><img src="https://avatars.githubusercontent.com/u/121030644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmagnifiko"><b>Abdoul Razak</b></a><br><sub>&#64;elmagnifiko · 11 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">18</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

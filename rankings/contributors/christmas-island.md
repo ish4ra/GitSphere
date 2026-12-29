@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Twisti-r"><img src="https://avatars.githubusercontent.com/u/353095807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Twisti-r"><b>Twisti</b></a><br><sub>&#64;Twisti-r · 0 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">26</td>
+<td align="right"><b>28</b></td>
+<td align="right">27</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

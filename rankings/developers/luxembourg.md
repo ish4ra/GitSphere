@@ -52,23 +52,23 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/zit0cod3z"><img src="https://avatars.githubusercontent.com/u/169397314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zit0cod3z"><b>Kizito Daka</b></a><br><sub>&#64;zit0cod3z</sub></td>
-<td align="right"><b>398</b></td>
-<td align="right">11</td>
-<td><sub>Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/255kb"><img src="https://avatars.githubusercontent.com/u/7489814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/255kb"><b>Guillaume</b></a><br><sub>&#64;255kb</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">25</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/themarcba"><img src="https://avatars.githubusercontent.com/u/1444915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themarcba"><b>Marc Backes</b></a><br><sub>&#64;themarcba</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">52</td>
+<td><sub>Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/zit0cod3z"><img src="https://avatars.githubusercontent.com/u/169397314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zit0cod3z"><b>Kizito Daka</b></a><br><sub>&#64;zit0cod3z</sub></td>
+<td align="right"><b>391</b></td>
+<td align="right">11</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -997,7 +997,7 @@
 | 355 | [schopenhauer](https://github.com/schopenhauer) <sub>&#64;schopenhauer</sub> | **19** | 4 | <sub>Luxembourg</sub> |
 | 356 | [Pierrick Vandenbroucke](https://github.com/pvandenbroucke) <sub>&#64;pvandenbroucke</sub> | **19** | 2 | <sub>Luxembourg</sub> |
 | 357 | [Boubker Boulahdid](https://github.com/bboulahdid) <sub>&#64;bboulahdid</sub> | **19** | 1 | <sub>Luxembourg</sub> |
-| 358 | [Julien Boucaron](https://github.com/boucaron) <sub>&#64;boucaron</sub> | **18** | 161 | <sub>Luxembourg</sub> |
+| 358 | [Julien Boucaron](https://github.com/boucaron) <sub>&#64;boucaron</sub> | **18** | 163 | <sub>Luxembourg</sub> |
 | 359 | [Claudio Cimarelli](https://github.com/ClaudioCimarelli) <sub>&#64;ClaudioCimarelli</sub> | **18** | 45 | <sub>Luxembourg</sub> |
 | 360 | [Florian Sey](https://github.com/sey) <sub>&#64;sey</sub> | **18** | 40 | <sub>Luxembourg</sub> |
 | 361 | [Titcheu Yamdjeu Pierre Wilfried](https://github.com/TYPW1) <sub>&#64;TYPW1</sub> | **18** | 36 | <sub>Luxembourg</sub> |
@@ -1681,7 +1681,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,713 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 126 of 144 in round 1.
+- **Location discovery:** term 129 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

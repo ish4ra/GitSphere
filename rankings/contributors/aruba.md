@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rendell"><img src="https://avatars.githubusercontent.com/u/10668732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rendell"><b>Rendell de Kort</b></a><br><sub>&#64;rendell · 9 followers</sub></td>
-<td align="right"><b>541</b></td>
-<td align="right">536</td>
+<td align="right"><b>540</b></td>
+<td align="right">535</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/willem4130"><img src="https://avatars.githubusercontent.com/u/138158260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willem4130"><b>Willem4130</b></a><br><sub>&#64;willem4130 · 4 followers</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">301</td>
+<td align="right"><b>328</b></td>
+<td align="right">283</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">1</td>

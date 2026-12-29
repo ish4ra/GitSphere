@@ -53,9 +53,9 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/encrize"><img src="https://avatars.githubusercontent.com/u/100948491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encrize"><b>encrize</b></a><br><sub>&#64;encrize · 17 followers</sub></td>
-<td align="right"><b>554</b></td>
-<td align="right">495</td>
+<td><a href="https://github.com/encrize"><img src="https://avatars.githubusercontent.com/u/100948491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encrize"><b>encrize</b></a><br><sub>&#64;encrize · 18 followers</sub></td>
+<td align="right"><b>562</b></td>
+<td align="right">502</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">2</td>

@@ -13,34 +13,34 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;850 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;872 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VC.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>23 Dec 2025</b> to <b>23 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>29 Dec 2025</b> to <b>29 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/livecoded"><img src="https://avatars.githubusercontent.com/u/152079282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/livecoded"><b>Roshan Andrews</b></a><br><sub>&#64;livecoded · 0 followers</sub></td>
+<td align="right"><b>313</b></td>
+<td align="right">285</td>
+<td align="right">18</td>
+<td align="right">1</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/2Remus"><img src="https://avatars.githubusercontent.com/u/180607482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2Remus"><b>human#23416</b></a><br><sub>&#64;2Remus · 3 followers</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">270</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">🥈</td>
-<td><a href="https://github.com/livecoded"><img src="https://avatars.githubusercontent.com/u/152079282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/livecoded"><b>Roshan Andrews</b></a><br><sub>&#64;livecoded · 0 followers</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">264</td>
-<td align="right">17</td>
-<td align="right">1</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -169,9 +169,9 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Roshan Andrews](https://github.com/livecoded) <sub>&#64;livecoded</sub> | **17** | #2 |
+| 🥇 | [Roshan Andrews](https://github.com/livecoded) <sub>&#64;livecoded</sub> | **18** | #1 |
 | 🥈 | [Rasheed King](https://github.com/Quartie99) <sub>&#64;Quartie99</sub> | **4** | #6 |
-| 🥉 | [human#23416](https://github.com/2Remus) <sub>&#64;2Remus</sub> | **3** | #1 |
+| 🥉 | [human#23416](https://github.com/2Remus) <sub>&#64;2Remus</sub> | **3** | #2 |
 | 4 | [Karim Cambridge](https://github.com/karimcambridge) <sub>&#64;karimcambridge</sub> | **2** | #3 |
 | 5 | [aku](https://github.com/aku1234567890) <sub>&#64;aku1234567890</sub> | **1** | #4 |
 
@@ -183,7 +183,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Karim Cambridge](https://github.com/karimcambridge) <sub>&#64;karimcambridge</sub> | **3** | #3 |
-| 🥈 | [Roshan Andrews](https://github.com/livecoded) <sub>&#64;livecoded</sub> | **1** | #2 |
+| 🥈 | [Roshan Andrews](https://github.com/livecoded) <sub>&#64;livecoded</sub> | **1** | #1 |
 
 </details>
 
@@ -193,8 +193,8 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Karim Cambridge](https://github.com/karimcambridge) <sub>&#64;karimcambridge</sub> | **6** | #3 |
-| 🥈 | [Roshan Andrews](https://github.com/livecoded) <sub>&#64;livecoded</sub> | **5** | #2 |
-| 🥉 | [human#23416](https://github.com/2Remus) <sub>&#64;2Remus</sub> | **3** | #1 |
+| 🥈 | [Roshan Andrews](https://github.com/livecoded) <sub>&#64;livecoded</sub> | **5** | #1 |
+| 🥉 | [human#23416](https://github.com/2Remus) <sub>&#64;2Remus</sub> | **3** | #2 |
 | 4 | [Roache](https://github.com/seanaeroache) <sub>&#64;seanaeroache</sub> | **1** | #7 |
 | 5 | [StealthEX](https://github.com/StealthEX-crypto) <sub>&#64;StealthEX-crypto</sub> | **1** | #10 |
 

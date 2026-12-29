@@ -53,22 +53,22 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Kampotboy"><img src="https://avatars.githubusercontent.com/u/111836496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kampotboy"><b>Sothach Ly</b></a><br><sub>&#64;Kampotboy</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">1</td>
 <td><sub>Kampot, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/sisovin"><img src="https://avatars.githubusercontent.com/u/9347735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sisovin"><b>Chieng Sisovin</b></a><br><sub>&#64;sisovin</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">365</td>
+<td><a href="https://github.com/invisal"><img src="https://avatars.githubusercontent.com/u/4539653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/invisal"><b>Visal .In</b></a><br><sub>&#64;invisal</sub></td>
+<td align="right"><b>375</b></td>
+<td align="right">55</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/invisal"><img src="https://avatars.githubusercontent.com/u/4539653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/invisal"><b>Visal .In</b></a><br><sub>&#64;invisal</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">55</td>
+<td><a href="https://github.com/sisovin"><img src="https://avatars.githubusercontent.com/u/9347735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sisovin"><b>Chieng Sisovin</b></a><br><sub>&#64;sisovin</sub></td>
+<td align="right"><b>372</b></td>
+<td align="right">365</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>

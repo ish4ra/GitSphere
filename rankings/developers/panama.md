@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><a href="https://github.com/Ernestoc14"><img src="https://avatars.githubusercontent.com/u/74624259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ernestoc14"><b>Ernesto Cassino</b></a><br><sub>&#64;Ernestoc14</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><sub>Panama, Panama City</sub></td>
 </tr>
 <tr>
@@ -955,7 +955,7 @@
 | 313 | [Roberto Samudio](https://github.com/Mooday) <sub>&#64;Mooday</sub> | **6** | 3 | <sub>Panama</sub> |
 | 314 | [Antonio Alvarado](https://github.com/antonixp21) <sub>&#64;antonixp21</sub> | **6** | 2 | <sub>Panama</sub> |
 | 315 | [Blanca Morillo](https://github.com/BlancaMorillo) <sub>&#64;BlancaMorillo</sub> | **6** | 2 | <sub>Panama</sub> |
-| 316 | [Jorge Centeno](https://github.com/jacenteno) <sub>&#64;jacenteno</sub> | **5** | 85 | <sub>PANAMA</sub> |
+| 316 | [Jorge Centeno](https://github.com/jacenteno) <sub>&#64;jacenteno</sub> | **5** | 86 | <sub>PANAMA</sub> |
 | 317 | [Adriana F](https://github.com/adrifok) <sub>&#64;adrifok</sub> | **5** | 55 | <sub>Panama</sub> |
 | 318 | [billmcglynn](https://github.com/billmcglynnokon) <sub>&#64;billmcglynnokon</sub> | **5** | 55 | <sub>Panama</sub> |
 | 319 | [Irving Bennett](https://github.com/irvingbennett) <sub>&#64;irvingbennett</sub> | **5** | 49 | <sub>Panama</sub> |

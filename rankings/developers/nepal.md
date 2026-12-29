@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/haitomnsg"><img src="https://avatars.githubusercontent.com/u/67961014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haitomnsg"><b>Ashish Gupta</b></a><br><sub>&#64;haitomnsg</sub></td>
-<td align="right"><b>411</b></td>
-<td align="right">108</td>
+<td align="right"><b>415</b></td>
+<td align="right">109</td>
 <td><sub>Birgunj, Nepal</sub></td>
 </tr>
 <tr>
@@ -1563,7 +1563,7 @@
 | 905 | [Sashwat Paudel](https://github.com/sashwat17) <sub>&#64;sashwat17</sub> | **34** | 13 | <sub>Nepal</sub> |
 | 906 | [Aayesha Shrestha](https://github.com/AayeshaShrestha) <sub>&#64;AayeshaShrestha</sub> | **34** | 11 | <sub>Lalitpur, Nepal</sub> |
 | 907 | [Kapil Dahal](https://github.com/kapil-syn) <sub>&#64;kapil-syn</sub> | **34** | 6 | <sub>Kathmandu, NEPAL</sub> |
-| 908 | [Manish Chaudhary](https://github.com/cmanish049) <sub>&#64;cmanish049</sub> | **33** | 201 | <sub>Dhangadhi, Nepal</sub> |
+| 908 | [Manish Chaudhary](https://github.com/cmanish049) <sub>&#64;cmanish049</sub> | **33** | 202 | <sub>Dhangadhi, Nepal</sub> |
 | 909 | [Sujit Baniya](https://github.com/sujit-baniya) <sub>&#64;sujit-baniya</sub> | **33** | 116 | <sub>Nepal</sub> |
 | 910 | [Shekhar Ghimire](https://github.com/subhamghimire) <sub>&#64;subhamghimire</sub> | **33** | 102 | <sub>Nepal</sub> |
 | 911 | [Jeevan Neupane](https://github.com/Jeevan-Neupane) <sub>&#64;Jeevan-Neupane</sub> | **33** | 101 | <sub>Kathmandu Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

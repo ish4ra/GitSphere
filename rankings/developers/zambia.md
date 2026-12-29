@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/WazDevZm"><img src="https://avatars.githubusercontent.com/u/121240982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WazDevZm"><b>&#95;bittensor</b></a><br><sub>&#64;WazDevZm</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">115</td>
+<td><sub>Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/elisha2kyakpo1"><img src="https://avatars.githubusercontent.com/u/53124548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elisha2kyakpo1"><b>Elisha Kyakopo</b></a><br><sub>&#64;elisha2kyakpo1</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">66</td>
 <td><sub>zambia</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/WazDevZm"><img src="https://avatars.githubusercontent.com/u/121240982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WazDevZm"><b>&#95;bittensor</b></a><br><sub>&#64;WazDevZm</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">115</td>
-<td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -738,10 +738,10 @@
 | 104 | [Kayonga Chiteta](https://github.com/Kayonga99) <sub>&#64;Kayonga99</sub> | **41** | 47 | <sub>Ndola zambia</sub> |
 | 105 | [Kelvin Nyambe](https://github.com/knyambee) <sub>&#64;knyambee</sub> | **41** | 2 | <sub>Lusaka, Zambia</sub> |
 | 106 | [Mark Munyaka](https://github.com/Marktawa) <sub>&#64;Marktawa</sub> | **40** | 246 | <sub>Zambia</sub> |
-| 107 | [Isiteketo Mutau](https://github.com/teke85) <sub>&#64;teke85</sub> | **40** | 119 | <sub>Zambia</sub> |
-| 108 | [Bwalya Nonde](https://github.com/lazyCode-404) <sub>&#64;lazyCode-404</sub> | **40** | 40 | <sub>Zambia</sub> |
-| 109 | [Desire Irankunda](https://github.com/Deewiliams) <sub>&#64;Deewiliams</sub> | **40** | 37 | <sub>Africa,Zambia</sub> |
-| 110 | [Aaron Simumba](https://github.com/asimumba) <sub>&#64;asimumba</sub> | **40** | 25 | <sub>Lusaka, Zambia</sub> |
+| 107 | [Bwalya Nonde](https://github.com/lazyCode-404) <sub>&#64;lazyCode-404</sub> | **40** | 40 | <sub>Zambia</sub> |
+| 108 | [Desire Irankunda](https://github.com/Deewiliams) <sub>&#64;Deewiliams</sub> | **40** | 37 | <sub>Africa,Zambia</sub> |
+| 109 | [Aaron Simumba](https://github.com/asimumba) <sub>&#64;asimumba</sub> | **40** | 25 | <sub>Lusaka, Zambia</sub> |
+| 110 | [Isiteketo Mutau](https://github.com/teke85) <sub>&#64;teke85</sub> | **39** | 119 | <sub>Zambia</sub> |
 | 111 | [Dalitso Kasonde](https://github.com/DalitsoKasonde) <sub>&#64;DalitsoKasonde</sub> | **39** | 22 | <sub>Lusaka, Zambia</sub> |
 | 112 | [Mwiinga Cheelo](https://github.com/mwiingac) <sub>&#64;mwiingac</sub> | **39** | 12 | <sub>Lusaka</sub> |
 | 113 | [Suwilanji Trey Chellah](https://github.com/SuwilanjiTrey) <sub>&#64;SuwilanjiTrey</sub> | **38** | 54 | <sub>Zambia</sub> |
@@ -1675,7 +1675,7 @@
 | Solwezi | 4 | ▏ | #496 <a href="https://github.com/DanielC34">&#64;DanielC34</a> |
 | Kitwe Zambia | 4 | ▏ | #503 <a href="https://github.com/KMusonda">&#64;KMusonda</a> |
 | Livingstone | 3 | ▏ | #40 <a href="https://github.com/Mutalenic">&#64;Mutalenic</a> |
-| Africa | 3 | ▏ | #109 <a href="https://github.com/Deewiliams">&#64;Deewiliams</a> |
+| Africa | 3 | ▏ | #108 <a href="https://github.com/Deewiliams">&#64;Deewiliams</a> |
 | Kabwe | 3 | ▏ | #255 <a href="https://github.com/mumbichishimba">&#64;mumbichishimba</a> |
 | Chingola | 3 | ▏ | #366 <a href="https://github.com/David3D-AndweM">&#64;David3D-AndweM</a> |
 

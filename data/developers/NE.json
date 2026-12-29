@@ -41,9 +41,9 @@
   {"rank":32,"id":"MDQ6VXNlcjkwNjE0OTkz","login":"jamilbachard","name":"Bachard Jamil","url":"https://github.com/jamilbachard","avatarUrl":"https://avatars.githubusercontent.com/u/90614993?s=80&v=4","followers":13,"publicRepos":6,"location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-26"},
   {"rank":33,"id":"U_kgDOBwKj4A","login":"Godisouleymane","name":"Souleymane Sabiou","url":"https://github.com/Godisouleymane","avatarUrl":"https://avatars.githubusercontent.com/u/117613536?s=80&v=4","followers":12,"publicRepos":58,"location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
   {"rank":34,"id":"MDQ6VXNlcjUyNjAyNjI4","login":"FadelMamar","name":"Fadel","url":"https://github.com/FadelMamar","avatarUrl":"https://avatars.githubusercontent.com/u/52602628?s=80&v=4","followers":12,"publicRepos":25,"location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
-  {"rank":35,"id":"MDQ6VXNlcjU5Mjc5NjU3","login":"addamou","name":"Adamou Halidou Soumaila","url":"https://github.com/addamou","avatarUrl":"https://avatars.githubusercontent.com/u/59279657?s=80&v=4","followers":11,"publicRepos":49,"location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
+  {"rank":35,"id":"MDQ6VXNlcjU5Mjc5NjU3","login":"addamou","name":"Adamou Halidou Soumaila","url":"https://github.com/addamou","avatarUrl":"https://avatars.githubusercontent.com/u/59279657?s=80&v=4","followers":11,"publicRepos":49,"location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":36,"id":"U_kgDOBd9wEA","login":"Beellal","name":"Beellal-00","url":"https://github.com/Beellal","avatarUrl":"https://avatars.githubusercontent.com/u/98529296?s=80&v=4","followers":11,"publicRepos":47,"location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
-  {"rank":37,"id":"U_kgDOBzbH9A","login":"elmagnifiko","name":"Abdoul Razak","url":"https://github.com/elmagnifiko","avatarUrl":"https://avatars.githubusercontent.com/u/121030644?s=80&v=4","followers":11,"publicRepos":46,"location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
+  {"rank":37,"id":"U_kgDOBzbH9A","login":"elmagnifiko","name":"Abdoul Razak","url":"https://github.com/elmagnifiko","avatarUrl":"https://avatars.githubusercontent.com/u/121030644?s=80&v=4","followers":11,"publicRepos":47,"location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":38,"id":"MDQ6VXNlcjU3OTQ3NzI5","login":"tchiffaMed","name":"Tchiffamed","url":"https://github.com/tchiffaMed","avatarUrl":"https://avatars.githubusercontent.com/u/57947729?s=80&v=4","followers":11,"publicRepos":39,"location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
   {"rank":39,"id":"U_kgDODpu8Vw","login":"moustaphasouleyabdoulrazak739-star","name":"Abdoulrazak Moustapha Souley","url":"https://github.com/moustaphasouleyabdoulrazak739-star","avatarUrl":"https://avatars.githubusercontent.com/u/245087319?s=80&v=4","followers":11,"publicRepos":11,"location":"Niamey Niger","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-25"},
   {"rank":40,"id":"MDQ6VXNlcjg1ODc5ODM3","login":"lepronet85","name":"Soumanou Salifou Abdoul azize","url":"https://github.com/lepronet85","avatarUrl":"https://avatars.githubusercontent.com/u/85879837?s=80&v=4","followers":10,"publicRepos":67,"location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
@@ -534,8 +534,8 @@
   {"rank":525,"id":"U_kgDOCRmgbg","login":"Zosh1337","name":"Zosh","url":"https://github.com/Zosh1337","avatarUrl":"https://avatars.githubusercontent.com/u/152674414?s=80&v=4","followers":0,"publicRepos":0,"location":"niger","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-25"},
   {"rank":526,"id":"U_kgDOBerWmw","login":"Zouera","name":"Yahaya Garba Zouera","url":"https://github.com/Zouera","avatarUrl":"https://avatars.githubusercontent.com/u/99276443?s=80&v=4","followers":0,"publicRepos":0,"location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "586f018cdb917a66",
-"updatedAt": "2026-12-29T13:31:09.988Z",
+"contentHash": "00bb48f45496fa12",
+"updatedAt": "2026-12-29T14:14:59.163Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T13:31:09.988Z"
+"generatedAt": "2026-12-29T14:14:59.163Z"
 }

@@ -296,6 +296,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/RaMarWilson1"><img src="https://avatars.githubusercontent.com/u/150184976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaMarWilson1"><b>Ramar Neely Wilson</b></a><br><sub>&#64;RaMarWilson1 · 0 followers</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">124</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/JoshCollis"><img src="https://avatars.githubusercontent.com/u/9379778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshCollis"><b>Josh Collis</b></a><br><sub>&#64;JoshCollis · 4 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">112</td>
@@ -304,7 +313,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/mrjaytv"><img src="https://avatars.githubusercontent.com/u/95326008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrjaytv"><b>Jacob TV</b></a><br><sub>&#64;mrjaytv · 1 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">140</td>
@@ -313,22 +322,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Patels711"><img src="https://avatars.githubusercontent.com/u/216420359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patels711"><b>Sahya Patel</b></a><br><sub>&#64;Patels711 · 0 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">135</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/RaMarWilson1"><img src="https://avatars.githubusercontent.com/u/150184976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaMarWilson1"><b>Ramar Neely Wilson</b></a><br><sub>&#64;RaMarWilson1 · 0 followers</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">121</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">35</td>

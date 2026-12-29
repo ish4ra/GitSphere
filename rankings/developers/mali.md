@@ -1040,20 +1040,20 @@
 | 398 | [el-jeff](https://github.com/kone51184a-pixel) <sub>&#64;kone51184a-pixel</sub> | **0** | 14 | <sub>Bamako</sub> |
 | 399 | [Moussa Diakite](https://github.com/moussa2811) <sub>&#64;moussa2811</sub> | **0** | 14 | <sub>Mali</sub> |
 | 400 | [nomad](https://github.com/cepstralspike) <sub>&#64;cepstralspike</sub> | **0** | 13 | <sub>Timbuktu</sub> |
-| 401 | [Amadou Bamia](https://github.com/Amadoubamia) <sub>&#64;Amadoubamia</sub> | **0** | 12 | <sub>Bamako</sub> |
-| 402 | [Mamadou KONATE](https://github.com/geek-Konate) <sub>&#64;geek-Konate</sub> | **0** | 12 | <sub>Mali</sub> |
-| 403 | [Hamza Sanmo](https://github.com/HamzaSANMO) <sub>&#64;HamzaSANMO</sub> | **0** | 12 | <sub>Bamako-Mali</sub> |
-| 404 | [Kassim KÉÏTA](https://github.com/Peaplekeita) <sub>&#64;Peaplekeita</sub> | **0** | 12 | <sub>Bamako, Mali</sub> |
-| 405 | [Salif KEITA](https://github.com/salifkeita) <sub>&#64;salifkeita</sub> | **0** | 12 | <sub>Bamako</sub> |
-| 406 | [Aminata TAMBADOU](https://github.com/AminataTAMBADOU) <sub>&#64;AminataTAMBADOU</sub> | **0** | 11 | <sub>Bamako Mali</sub> |
-| 407 | [GHOST](https://github.com/At04240) <sub>&#64;At04240</sub> | **0** | 11 | <sub>Bamako</sub> |
-| 408 | [Software without nails and glue](https://github.com/Kumiko-ware) <sub>&#64;Kumiko-ware</sub> | **0** | 11 | <sub>Timbuktu</sub> |
-| 409 | [Lassana DEMBE](https://github.com/lassana99) <sub>&#64;lassana99</sub> | **0** | 11 | <sub>Bamako</sub> |
-| 410 | [Gando](https://github.com/MagdiCompute) <sub>&#64;MagdiCompute</sub> | **0** | 11 | <sub>Bamako, Mali</sub> |
-| 411 | [einalem1234](https://github.com/einalem1234) <sub>&#64;einalem1234</sub> | **0** | 10 | <sub>Timbuktu</sub> |
-| 412 | [Lassana DIARRA](https://github.com/familyalasko7-lang) <sub>&#64;familyalasko7-lang</sub> | **0** | 10 | <sub>Mali</sub> |
-| 413 | [ozo&#95;code](https://github.com/ozoboy-tech) <sub>&#64;ozoboy-tech</sub> | **0** | 10 | <sub>Mali,Bamako</sub> |
-| 414 | [Tiemoko Sissoko](https://github.com/alloocenter) <sub>&#64;alloocenter</sub> | **0** | 9 | <sub>Mali</sub> |
+| 401 | [Mamadou KONATE](https://github.com/geek-Konate) <sub>&#64;geek-Konate</sub> | **0** | 12 | <sub>Mali</sub> |
+| 402 | [Hamza Sanmo](https://github.com/HamzaSANMO) <sub>&#64;HamzaSANMO</sub> | **0** | 12 | <sub>Bamako-Mali</sub> |
+| 403 | [Kassim KÉÏTA](https://github.com/Peaplekeita) <sub>&#64;Peaplekeita</sub> | **0** | 12 | <sub>Bamako, Mali</sub> |
+| 404 | [Salif KEITA](https://github.com/salifkeita) <sub>&#64;salifkeita</sub> | **0** | 12 | <sub>Bamako</sub> |
+| 405 | [Aminata TAMBADOU](https://github.com/AminataTAMBADOU) <sub>&#64;AminataTAMBADOU</sub> | **0** | 11 | <sub>Bamako Mali</sub> |
+| 406 | [GHOST](https://github.com/At04240) <sub>&#64;At04240</sub> | **0** | 11 | <sub>Bamako</sub> |
+| 407 | [Software without nails and glue](https://github.com/Kumiko-ware) <sub>&#64;Kumiko-ware</sub> | **0** | 11 | <sub>Timbuktu</sub> |
+| 408 | [Lassana DEMBE](https://github.com/lassana99) <sub>&#64;lassana99</sub> | **0** | 11 | <sub>Bamako</sub> |
+| 409 | [Gando](https://github.com/MagdiCompute) <sub>&#64;MagdiCompute</sub> | **0** | 11 | <sub>Bamako, Mali</sub> |
+| 410 | [einalem1234](https://github.com/einalem1234) <sub>&#64;einalem1234</sub> | **0** | 10 | <sub>Timbuktu</sub> |
+| 411 | [Lassana DIARRA](https://github.com/familyalasko7-lang) <sub>&#64;familyalasko7-lang</sub> | **0** | 10 | <sub>Mali</sub> |
+| 412 | [ozo&#95;code](https://github.com/ozoboy-tech) <sub>&#64;ozoboy-tech</sub> | **0** | 10 | <sub>Mali,Bamako</sub> |
+| 413 | [Tiemoko Sissoko](https://github.com/alloocenter) <sub>&#64;alloocenter</sub> | **0** | 9 | <sub>Mali</sub> |
+| 414 | [Amadou Bamia](https://github.com/Amadoubamia) <sub>&#64;Amadoubamia</sub> | **0** | 9 | <sub>Bamako</sub> |
 | 415 | [Crabmites](https://github.com/crabmites-dev) <sub>&#64;crabmites-dev</sub> | **0** | 9 | <sub>Bamako</sub> |
 | 416 | [foussztogola](https://github.com/fousscience) <sub>&#64;fousscience</sub> | **0** | 9 | <sub>Mali</sub> |
 | 417 | [Sidi&#95;Consulting](https://github.com/KONECONSULTANCE) <sub>&#64;KONECONSULTANCE</sub> | **0** | 9 | <sub>MOPTI</sub> |

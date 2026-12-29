@@ -1190,26 +1190,26 @@
 | 540 | [Gordon McKenn](https://github.com/iamgordo) <sub>&#64;iamgordo</sub> | **0** | 18 | <sub>Antarctica</sub> |
 | 541 | [re and tard](https://github.com/RetardedReindeer) <sub>&#64;RetardedReindeer</sub> | **0** | 18 | <sub>Antarctica</sub> |
 | 542 | [ciroBorrelli](https://github.com/ciroppina) <sub>&#64;ciroppina</sub> | **0** | 17 | <sub>Antartide</sub> |
-| 543 | [Ella](https://github.com/ellatonin) <sub>&#64;ellatonin</sub> | **0** | 16 | <sub>Antarctica</sub> |
-| 544 | [RyuS](https://github.com/GravityRyu) <sub>&#64;GravityRyu</sub> | **0** | 16 | <sub>Antarctica</sub> |
-| 545 | [Flippy](https://github.com/mussocherly) <sub>&#64;mussocherly</sub> | **0** | 16 | <sub>Antarctica (AQ)</sub> |
-| 546 | [Dmitriy](https://github.com/GROTAXE) <sub>&#64;GROTAXE</sub> | **0** | 15 | <sub>Antarctica</sub> |
-| 547 | [haxdo](https://github.com/haxdo1) <sub>&#64;haxdo1</sub> | **0** | 15 | <sub>🇦🇶 Antarctica</sub> |
-| 548 | [Lunix1747](https://github.com/Lunix1747) <sub>&#64;Lunix1747</sub> | **0** | 15 | <sub>Antarctica</sub> |
-| 549 | [Shyaam Ramesh](https://github.com/shyaamr) <sub>&#64;shyaamr</sub> | **0** | 15 | <sub>Antarctica</sub> |
-| 550 | [TheDaBrain](https://github.com/TheDaBrain) <sub>&#64;TheDaBrain</sub> | **0** | 14 | <sub>Antarctica</sub> |
-| 551 | [qerathil](https://github.com/zen69542-ship-it) <sub>&#64;zen69542-ship-it</sub> | **0** | 14 | <sub>Antarctica</sub> |
-| 552 | [Sanchar Limbu](https://github.com/zczqas) <sub>&#64;zczqas</sub> | **0** | 13 | <sub>antarctica</sub> |
-| 553 | [EclipseFever](https://github.com/EclipseFever) <sub>&#64;EclipseFever</sub> | **0** | 12 | <sub>Antarctica</sub> |
-| 554 | [Astroindustrialist™](https://github.com/Mengifa) <sub>&#64;Mengifa</sub> | **0** | 12 | <sub>Beyond Village, Antarctica</sub> |
-| 555 | [MicrogarbageLabs](https://github.com/MicrogarbageLabs) <sub>&#64;MicrogarbageLabs</sub> | **0** | 12 | <sub>Antarctica</sub> |
-| 556 | [Zheng zihan](https://github.com/Nick-zheng-official) <sub>&#64;Nick-zheng-official</sub> | **0** | 12 | <sub>Antarctica</sub> |
-| 557 | [penguin06329](https://github.com/penguin06329) <sub>&#64;penguin06329</sub> | **0** | 12 | <sub>Antarctica</sub> |
-| 558 | [White Bear](https://github.com/prorit) <sub>&#64;prorit</sub> | **0** | 12 | <sub>antarctica</sub> |
-| 559 | [Shizuku Kamisato](https://github.com/SeeleKamisato) <sub>&#64;SeeleKamisato</sub> | **0** | 12 | <sub>Antarctica</sub> |
-| 560 | [Kunal Sharma](https://github.com/0xKunalsharma) <sub>&#64;0xKunalsharma</sub> | **0** | 11 | <sub>Antarctica (with Tux)</sub> |
-| 561 | [cornsnake](https://github.com/corn-snake) <sub>&#64;corn-snake</sub> | **0** | 11 | <sub>Antarctica</sub> |
-| 562 | [Eli](https://github.com/EliTheHacker) <sub>&#64;EliTheHacker</sub> | **0** | 11 | <sub>Antarctica</sub> |
+| 543 | [RyuS](https://github.com/GravityRyu) <sub>&#64;GravityRyu</sub> | **0** | 16 | <sub>Antarctica</sub> |
+| 544 | [Flippy](https://github.com/mussocherly) <sub>&#64;mussocherly</sub> | **0** | 16 | <sub>Antarctica (AQ)</sub> |
+| 545 | [Dmitriy](https://github.com/GROTAXE) <sub>&#64;GROTAXE</sub> | **0** | 15 | <sub>Antarctica</sub> |
+| 546 | [haxdo](https://github.com/haxdo1) <sub>&#64;haxdo1</sub> | **0** | 15 | <sub>🇦🇶 Antarctica</sub> |
+| 547 | [Lunix1747](https://github.com/Lunix1747) <sub>&#64;Lunix1747</sub> | **0** | 15 | <sub>Antarctica</sub> |
+| 548 | [Shyaam Ramesh](https://github.com/shyaamr) <sub>&#64;shyaamr</sub> | **0** | 15 | <sub>Antarctica</sub> |
+| 549 | [TheDaBrain](https://github.com/TheDaBrain) <sub>&#64;TheDaBrain</sub> | **0** | 14 | <sub>Antarctica</sub> |
+| 550 | [qerathil](https://github.com/zen69542-ship-it) <sub>&#64;zen69542-ship-it</sub> | **0** | 14 | <sub>Antarctica</sub> |
+| 551 | [Sanchar Limbu](https://github.com/zczqas) <sub>&#64;zczqas</sub> | **0** | 13 | <sub>antarctica</sub> |
+| 552 | [EclipseFever](https://github.com/EclipseFever) <sub>&#64;EclipseFever</sub> | **0** | 12 | <sub>Antarctica</sub> |
+| 553 | [Astroindustrialist™](https://github.com/Mengifa) <sub>&#64;Mengifa</sub> | **0** | 12 | <sub>Beyond Village, Antarctica</sub> |
+| 554 | [MicrogarbageLabs](https://github.com/MicrogarbageLabs) <sub>&#64;MicrogarbageLabs</sub> | **0** | 12 | <sub>Antarctica</sub> |
+| 555 | [Zheng zihan](https://github.com/Nick-zheng-official) <sub>&#64;Nick-zheng-official</sub> | **0** | 12 | <sub>Antarctica</sub> |
+| 556 | [penguin06329](https://github.com/penguin06329) <sub>&#64;penguin06329</sub> | **0** | 12 | <sub>Antarctica</sub> |
+| 557 | [White Bear](https://github.com/prorit) <sub>&#64;prorit</sub> | **0** | 12 | <sub>antarctica</sub> |
+| 558 | [Shizuku Kamisato](https://github.com/SeeleKamisato) <sub>&#64;SeeleKamisato</sub> | **0** | 12 | <sub>Antarctica</sub> |
+| 559 | [Kunal Sharma](https://github.com/0xKunalsharma) <sub>&#64;0xKunalsharma</sub> | **0** | 11 | <sub>Antarctica (with Tux)</sub> |
+| 560 | [cornsnake](https://github.com/corn-snake) <sub>&#64;corn-snake</sub> | **0** | 11 | <sub>Antarctica</sub> |
+| 561 | [Eli](https://github.com/EliTheHacker) <sub>&#64;EliTheHacker</sub> | **0** | 11 | <sub>Antarctica</sub> |
+| 562 | [Ella](https://github.com/ellatonin) <sub>&#64;ellatonin</sub> | **0** | 11 | <sub>Antarctica</sub> |
 | 563 | [WMC S3-015](https://github.com/zero-fifteen) <sub>&#64;zero-fifteen</sub> | **0** | 11 | <sub>Antarctica</sub> |
 | 564 | [MachiRC](https://github.com/MachiRC) <sub>&#64;MachiRC</sub> | **0** | 10 | <sub>Antarctica</sub> |
 | 565 | [Vijay Pushparaj](https://github.com/PreciseNavigator) <sub>&#64;PreciseNavigator</sub> | **0** | 10 | <sub>Dumont d&#39;Urville Station, Antar…</sub> |
@@ -1674,7 +1674,7 @@
 | Somewhere in Antarctica | 4 | ████ | #54 <a href="https://github.com/jspaleta">&#64;jspaleta</a> |
 | Antartide | 4 | ████ | #128 <a href="https://github.com/NextrackFrozen">&#64;NextrackFrozen</a> |
 | Antarctique | 3 | ███ | #462 <a href="https://github.com/Saw6">&#64;Saw6</a> |
-| Antarctica (AQ) | 3 | ███ | #545 <a href="https://github.com/mussocherly">&#64;mussocherly</a> |
+| Antarctica (AQ) | 3 | ███ | #544 <a href="https://github.com/mussocherly">&#64;mussocherly</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

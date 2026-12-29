@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/dalerazimov"><img src="https://avatars.githubusercontent.com/u/29509446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalerazimov"><b>Daler Azimov</b></a><br><sub>&#64;dalerazimov</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">7</td>
-<td><sub>Dushanbe, Tajikistan</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/Tursunkhuja"><img src="https://avatars.githubusercontent.com/u/56147667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tursunkhuja"><b>Tursunkhuja Norkhojaev</b></a><br><sub>&#64;Tursunkhuja</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">28</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/EhsonZokirov"><img src="https://avatars.githubusercontent.com/u/97453690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EhsonZokirov"><b>Ehson Zokirov</b></a><br><sub>&#64;EhsonZokirov</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">19</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/GulomovCreative"><img src="https://avatars.githubusercontent.com/u/20814058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GulomovCreative"><b>Bakhtovar Gulomov</b></a><br><sub>&#64;GulomovCreative</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">17</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/kurbonovDev"><img src="https://avatars.githubusercontent.com/u/165633821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurbonovDev"><b>Kurbonov Muhammad</b></a><br><sub>&#64;kurbonovDev</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">17</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/devabdurasul"><img src="https://avatars.githubusercontent.com/u/59469358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devabdurasul"><b>Abdurasul Isoqov</b></a><br><sub>&#64;devabdurasul</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">8</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Mukhammadullo"><img src="https://avatars.githubusercontent.com/u/123205991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mukhammadullo"><b>Mukhammadullo</b></a><br><sub>&#64;Mukhammadullo</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td><sub>Tajikistan Dushanbe</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/mirora95"><img src="https://avatars.githubusercontent.com/u/75768325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirora95"><b>Orasta Mirdadoeva</b></a><br><sub>&#64;mirora95</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">61</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Bobokhuja"><img src="https://avatars.githubusercontent.com/u/65486207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bobokhuja"><b>Bobokhuja</b></a><br><sub>&#64;Bobokhuja</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">35</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/ahrorhaidarov"><img src="https://avatars.githubusercontent.com/u/151090046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahrorhaidarov"><b>Ahrorjon</b></a><br><sub>&#64;ahrorhaidarov</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">28</td>
 <td><sub>Khujand Tajikistan</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/ddoniyor"><img src="https://avatars.githubusercontent.com/u/43638088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ddoniyor"><b>Doniyor</b></a><br><sub>&#64;ddoniyor</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">22</td>
+<td><sub>Dushanbe</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,13 +732,13 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Doniyor](https://github.com/ddoniyor) <sub>&#64;ddoniyor</sub> | **16** | 22 | <sub>Dushanbe</sub> |
-| 102 | [Akbar Khushnazarov](https://github.com/Akbar1437) <sub>&#64;Akbar1437</sub> | **16** | 20 | <sub>Dushanbe</sub> |
-| 103 | [Behruz](https://github.com/behryuz) <sub>&#64;behryuz</sub> | **16** | 17 | <sub>Tajikistan</sub> |
-| 104 | [Rabboni Bafoev](https://github.com/rabboni171) <sub>&#64;rabboni171</sub> | **16** | 16 | <sub>Dushanbe, Tajikistan</sub> |
-| 105 | [Qosim Qosimi](https://github.com/kkosim) <sub>&#64;kkosim</sub> | **16** | 13 | <sub>Dushanbe, Tajikistan</sub> |
-| 106 | [Zikrullo Amiri](https://github.com/amirymax) <sub>&#64;amirymax</sub> | **16** | 10 | <sub>Dushanbe, Tajikistan</sub> |
-| 107 | [Suhrob Kholmurodov](https://github.com/SuhrobKholmurodov) <sub>&#64;SuhrobKholmurodov</sub> | **16** | 8 | <sub>Tajikistan, Dushanbe</sub> |
+| 101 | [Akbar Khushnazarov](https://github.com/Akbar1437) <sub>&#64;Akbar1437</sub> | **16** | 20 | <sub>Dushanbe</sub> |
+| 102 | [Behruz](https://github.com/behryuz) <sub>&#64;behryuz</sub> | **16** | 17 | <sub>Tajikistan</sub> |
+| 103 | [Rabboni Bafoev](https://github.com/rabboni171) <sub>&#64;rabboni171</sub> | **16** | 16 | <sub>Dushanbe, Tajikistan</sub> |
+| 104 | [Qosim Qosimi](https://github.com/kkosim) <sub>&#64;kkosim</sub> | **16** | 13 | <sub>Dushanbe, Tajikistan</sub> |
+| 105 | [Zikrullo Amiri](https://github.com/amirymax) <sub>&#64;amirymax</sub> | **16** | 10 | <sub>Dushanbe, Tajikistan</sub> |
+| 106 | [Suhrob Kholmurodov](https://github.com/SuhrobKholmurodov) <sub>&#64;SuhrobKholmurodov</sub> | **16** | 8 | <sub>Tajikistan, Dushanbe</sub> |
+| 107 | [Daler Azimov](https://github.com/dalerazimov) <sub>&#64;dalerazimov</sub> | **16** | 7 | <sub>Dushanbe, Tajikistan</sub> |
 | 108 | [Kabilov Chori](https://github.com/kabilov-chori) <sub>&#64;kabilov-chori</sub> | **16** | 7 | <sub>Dushanbe, Tajikistan</sub> |
 | 109 | [DSorbon](https://github.com/DSorbon) <sub>&#64;DSorbon</sub> | **16** | 2 | <sub>Tajikistan,Dushanbe</sub> |
 | 110 | [Sharipov Murodali](https://github.com/Murodali) <sub>&#64;Murodali</sub> | **15** | 55 | <sub>Dushanbe, Tajikistan</sub> |

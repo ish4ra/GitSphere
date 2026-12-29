@@ -62,19 +62,19 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Javonte268"><img src="https://avatars.githubusercontent.com/u/77419624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Javonte268"><b>Javonte J. ANTHONY</b></a><br><sub>&#64;Javonte268 · 0 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">50</td>
-<td align="right">0</td>
+<td><a href="https://github.com/CasperJasper"><img src="https://avatars.githubusercontent.com/u/115446979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CasperJasper"><b>Kemier F. FRANCIS</b></a><br><sub>&#64;CasperJasper · 0 followers</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">51</td>
+<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/CasperJasper"><img src="https://avatars.githubusercontent.com/u/115446979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CasperJasper"><b>Kemier F. FRANCIS</b></a><br><sub>&#64;CasperJasper · 0 followers</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">30</td>
-<td align="right">7</td>
+<td><a href="https://github.com/Javonte268"><img src="https://avatars.githubusercontent.com/u/77419624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Javonte268"><b>Javonte J. ANTHONY</b></a><br><sub>&#64;Javonte268 · 0 followers</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">50</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -243,8 +243,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Leron T](https://github.com/lerontonge) <sub>&#64;lerontonge</sub> | **17** | #3 |
 | 🥈 | [Citizen&#95;97](https://github.com/FaraPatton) <sub>&#64;FaraPatton</sub> | **14** | #1 |
-| 🥉 | [Jean](https://github.com/jeantkg) <sub>&#64;jeantkg</sub> | **9** | #2 |
-| 4 | [Kemier F. FRANCIS](https://github.com/CasperJasper) <sub>&#64;CasperJasper</sub> | **7** | #6 |
+| 🥉 | [Kemier F. FRANCIS](https://github.com/CasperJasper) <sub>&#64;CasperJasper</sub> | **12** | #5 |
+| 4 | [Jean](https://github.com/jeantkg) <sub>&#64;jeantkg</sub> | **9** | #2 |
 | 5 | [Mesha](https://github.com/MeshaMakes) <sub>&#64;MeshaMakes</sub> | **3** | #8 |
 | 6 | [K43](https://github.com/K43M1S) <sub>&#64;K43M1S</sub> | **1** | #9 |
 

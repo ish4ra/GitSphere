@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/alessandrorebosio"><img src="https://avatars.githubusercontent.com/u/117686165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alessandrorebosio"><b>Rebo</b></a><br><sub>&#64;alessandrorebosio · 9 followers</sub></td>
-<td align="right"><b>1,216</b></td>
-<td align="right">1,169</td>
-<td align="right">27</td>
+<td align="right"><b>1,212</b></td>
+<td align="right">1,162</td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
@@ -576,7 +576,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **708** | #1 |
 | 🥈 | [fiona](https://github.com/OA) <sub>&#64;OA</sub> | **50** | #9 |
-| 🥉 | [Rebo](https://github.com/alessandrorebosio) <sub>&#64;alessandrorebosio</sub> | **27** | #2 |
+| 🥉 | [Rebo](https://github.com/alessandrorebosio) <sub>&#64;alessandrorebosio</sub> | **29** | #2 |
 | 4 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **22** | #12 |
 | 5 | [Elena Sarti](https://github.com/elena-sarti) <sub>&#64;elena-sarti</sub> | **8** | #8 |
 | 6 | [Luca](https://github.com/lucabio) <sub>&#64;lucabio</sub> | **4** | #14 |

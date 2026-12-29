@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 937</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/NinoRisteski"><img src="https://avatars.githubusercontent.com/u/95188570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NinoRisteski"><b>Nino Risteski</b></a><br><sub>&#64;NinoRisteski</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">73</td>
+<td align="right"><b>82</b></td>
+<td align="right">74</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/alekangelov"><img src="https://avatars.githubusercontent.com/u/6832025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alekangelov"><b>Alek Angelov</b></a><br><sub>&#64;alekangelov</sub></td>
 <td align="right"><b>63</b></td>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><sub>Macedonia</sub></td>
 </tr>
 <tr>
@@ -1305,29 +1305,29 @@
 | 655 | [PeceKr](https://github.com/PeceKr) <sub>&#64;PeceKr</sub> | **6** | 10 | <sub>Bitola</sub> |
 | 656 | [Artan Aliji](https://github.com/artanaliji) <sub>&#64;artanaliji</sub> | **6** | 9 | <sub>Tetovo, North Macedonia</sub> |
 | 657 | [Marko Mihajlov](https://github.com/atmarko) <sub>&#64;atmarko</sub> | **6** | 9 | <sub>Macedonia</sub> |
-| 658 | [Marija Micevska](https://github.com/marijamicevska) <sub>&#64;marijamicevska</sub> | **6** | 8 | <sub>Bitola, Macedonia</sub> |
-| 659 | [Nikola Kostov](https://github.com/niko-kostov) <sub>&#64;niko-kostov</sub> | **6** | 8 | <sub>Skopje, North Macedonia</sub> |
-| 660 | [Daniel Stanojkov](https://github.com/danielstanojkov-quantox) <sub>&#64;danielstanojkov-quantox</sub> | **6** | 7 | <sub>Skopje</sub> |
-| 661 | [Jovan Mihajlovski](https://github.com/Mihajlovsky) <sub>&#64;Mihajlovsky</sub> | **6** | 7 | <sub>Skopje</sub> |
-| 662 | [Stefan Timovski](https://github.com/Timovski) <sub>&#64;Timovski</sub> | **6** | 7 | <sub>Skopje, Macedonia</sub> |
-| 663 | [Erenis Ramadani](https://github.com/ErenisR) <sub>&#64;ErenisR</sub> | **6** | 6 | <sub>Tetovo, Macedonia</sub> |
-| 664 | [Maja Ibrovikj](https://github.com/majakoru) <sub>&#64;majakoru</sub> | **6** | 6 | <sub>Macedonia</sub> |
-| 665 | [Milan Ognjanoski](https://github.com/Mico0) <sub>&#64;Mico0</sub> | **6** | 6 | <sub>Skopje</sub> |
-| 666 | [Buğra](https://github.com/neordev) <sub>&#64;neordev</sub> | **6** | 6 | <sub>Macedonia</sub> |
-| 667 | [Nikolovski Ratko](https://github.com/NikolovskiRatko) <sub>&#64;NikolovskiRatko</sub> | **6** | 6 | <sub>Bitola, Macedonia</sub> |
-| 668 | [Riste Grbev](https://github.com/ristegrbev) <sub>&#64;ristegrbev</sub> | **6** | 6 | <sub>Skopje, Macedonia</sub> |
-| 669 | [Sergij Aleksovski](https://github.com/Sergij-SApcPro) <sub>&#64;Sergij-SApcPro</sub> | **6** | 6 | <sub>Macedonia</sub> |
-| 670 | [Dragan Ilievski](https://github.com/draganili) <sub>&#64;draganili</sub> | **6** | 5 | <sub>Macedonia</sub> |
-| 671 | [FlamurMatoshi](https://github.com/Flamur112) <sub>&#64;Flamur112</sub> | **6** | 5 | <sub>Macedonia, Skopje</sub> |
-| 672 | [Никола Тасевски](https://github.com/nikolatasevski) <sub>&#64;nikolatasevski</sub> | **6** | 5 | <sub>Skopje, Macedonia</sub> |
-| 673 | [✨Magic✨](https://github.com/M-is-for-Magic) <sub>&#64;M-is-for-Magic</sub> | **6** | 4 | <sub>Skopje, North Macedonia</sub> |
-| 674 | [Nikola Velichkovski](https://github.com/NVelichkovski) <sub>&#64;NVelichkovski</sub> | **6** | 4 | <sub>Skopje, Macedonia</sub> |
-| 675 | [Ana-Krstevska](https://github.com/Ana-Krstevska) <sub>&#64;Ana-Krstevska</sub> | **6** | 3 | <sub>Skopje</sub> |
-| 676 | [BlaBla](https://github.com/BlaBlaxyz) <sub>&#64;BlaBlaxyz</sub> | **6** | 3 | <sub>Skopje</sub> |
-| 677 | [Angel Mitev](https://github.com/mastertenshi) <sub>&#64;mastertenshi</sub> | **6** | 3 | <sub>North Macedonia</sub> |
-| 678 | [Viktor Zdravkovski](https://github.com/viktorzdravkovski) <sub>&#64;viktorzdravkovski</sub> | **6** | 2 | <sub>Skopje, Macedonia</sub> |
-| 679 | [Goce Bogdanovski](https://github.com/GoceBogdanovski) <sub>&#64;GoceBogdanovski</sub> | **6** | 1 | <sub>Skopje, Macedonia</sub> |
-| 680 | [Kliment Mahoski](https://github.com/kmahoski) <sub>&#64;kmahoski</sub> | **6** | 1 | <sub>Macedonia</sub> |
+| 658 | [Kliment Mahoski](https://github.com/kmahoski) <sub>&#64;kmahoski</sub> | **6** | 8 | <sub>Macedonia</sub> |
+| 659 | [Marija Micevska](https://github.com/marijamicevska) <sub>&#64;marijamicevska</sub> | **6** | 8 | <sub>Bitola, Macedonia</sub> |
+| 660 | [Nikola Kostov](https://github.com/niko-kostov) <sub>&#64;niko-kostov</sub> | **6** | 8 | <sub>Skopje, North Macedonia</sub> |
+| 661 | [Daniel Stanojkov](https://github.com/danielstanojkov-quantox) <sub>&#64;danielstanojkov-quantox</sub> | **6** | 7 | <sub>Skopje</sub> |
+| 662 | [Jovan Mihajlovski](https://github.com/Mihajlovsky) <sub>&#64;Mihajlovsky</sub> | **6** | 7 | <sub>Skopje</sub> |
+| 663 | [Stefan Timovski](https://github.com/Timovski) <sub>&#64;Timovski</sub> | **6** | 7 | <sub>Skopje, Macedonia</sub> |
+| 664 | [Erenis Ramadani](https://github.com/ErenisR) <sub>&#64;ErenisR</sub> | **6** | 6 | <sub>Tetovo, Macedonia</sub> |
+| 665 | [Maja Ibrovikj](https://github.com/majakoru) <sub>&#64;majakoru</sub> | **6** | 6 | <sub>Macedonia</sub> |
+| 666 | [Milan Ognjanoski](https://github.com/Mico0) <sub>&#64;Mico0</sub> | **6** | 6 | <sub>Skopje</sub> |
+| 667 | [Buğra](https://github.com/neordev) <sub>&#64;neordev</sub> | **6** | 6 | <sub>Macedonia</sub> |
+| 668 | [Nikolovski Ratko](https://github.com/NikolovskiRatko) <sub>&#64;NikolovskiRatko</sub> | **6** | 6 | <sub>Bitola, Macedonia</sub> |
+| 669 | [Riste Grbev](https://github.com/ristegrbev) <sub>&#64;ristegrbev</sub> | **6** | 6 | <sub>Skopje, Macedonia</sub> |
+| 670 | [Sergij Aleksovski](https://github.com/Sergij-SApcPro) <sub>&#64;Sergij-SApcPro</sub> | **6** | 6 | <sub>Macedonia</sub> |
+| 671 | [Dragan Ilievski](https://github.com/draganili) <sub>&#64;draganili</sub> | **6** | 5 | <sub>Macedonia</sub> |
+| 672 | [FlamurMatoshi](https://github.com/Flamur112) <sub>&#64;Flamur112</sub> | **6** | 5 | <sub>Macedonia, Skopje</sub> |
+| 673 | [Никола Тасевски](https://github.com/nikolatasevski) <sub>&#64;nikolatasevski</sub> | **6** | 5 | <sub>Skopje, Macedonia</sub> |
+| 674 | [✨Magic✨](https://github.com/M-is-for-Magic) <sub>&#64;M-is-for-Magic</sub> | **6** | 4 | <sub>Skopje, North Macedonia</sub> |
+| 675 | [Nikola Velichkovski](https://github.com/NVelichkovski) <sub>&#64;NVelichkovski</sub> | **6** | 4 | <sub>Skopje, Macedonia</sub> |
+| 676 | [Ana-Krstevska](https://github.com/Ana-Krstevska) <sub>&#64;Ana-Krstevska</sub> | **6** | 3 | <sub>Skopje</sub> |
+| 677 | [BlaBla](https://github.com/BlaBlaxyz) <sub>&#64;BlaBlaxyz</sub> | **6** | 3 | <sub>Skopje</sub> |
+| 678 | [Angel Mitev](https://github.com/mastertenshi) <sub>&#64;mastertenshi</sub> | **6** | 3 | <sub>North Macedonia</sub> |
+| 679 | [Viktor Zdravkovski](https://github.com/viktorzdravkovski) <sub>&#64;viktorzdravkovski</sub> | **6** | 2 | <sub>Skopje, Macedonia</sub> |
+| 680 | [Goce Bogdanovski](https://github.com/GoceBogdanovski) <sub>&#64;GoceBogdanovski</sub> | **6** | 1 | <sub>Skopje, Macedonia</sub> |
 | 681 | [Metodija Jovanov](https://github.com/Metkaa83) <sub>&#64;Metkaa83</sub> | **6** | 1 | <sub>Macedonia</sub> |
 | 682 | [Simeon Mircheski](https://github.com/msime01) <sub>&#64;msime01</sub> | **6** | 1 | <sub>Skopje</sub> |
 | 683 | [Matej Pavlovski](https://github.com/pavlovskim) <sub>&#64;pavlovskim</sub> | **6** | 1 | <sub>Macedonia, Skopje</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,238 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 103 of 142 in round 1.
+- **Location discovery:** term 106 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

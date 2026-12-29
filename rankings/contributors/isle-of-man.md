@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
 
 </div>
 
@@ -53,6 +53,15 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/cydolo"><img src="https://avatars.githubusercontent.com/u/25271332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cydolo"><b>Dolo</b></a><br><sub>&#64;cydolo · 147 followers</sub></td>
+<td align="right"><b>1,444</b></td>
+<td align="right">1,444</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/PerpetualBeta"><img src="https://avatars.githubusercontent.com/u/532210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerpetualBeta"><b>Jonathan M. Hollin</b></a><br><sub>&#64;PerpetualBeta · 16 followers</sub></td>
 <td align="right"><b>943</b></td>
 <td align="right">843</td>
@@ -61,7 +70,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/OmniChief"><img src="https://avatars.githubusercontent.com/u/332624470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmniChief"><b>OmniChief</b></a><br><sub>&#64;OmniChief · 0 followers</sub></td>
 <td align="right"><b>718</b></td>
 <td align="right">548</td>
@@ -70,7 +79,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/bllbtnd"><img src="https://avatars.githubusercontent.com/u/61012751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bllbtnd"><b>Balla Botond</b></a><br><sub>&#64;bllbtnd · 7 followers</sub></td>
 <td align="right"><b>714</b></td>
 <td align="right">665</td>
@@ -79,7 +88,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/bazauto"><img src="https://avatars.githubusercontent.com/u/5323468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bazauto"><b>Paul Barrett</b></a><br><sub>&#64;bazauto · 1 followers</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">310</td>
@@ -88,7 +97,7 @@
 <td align="right">161</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/craigiswayne"><img src="https://avatars.githubusercontent.com/u/5500952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craigiswayne"><b>Craig Wayne</b></a><br><sub>&#64;craigiswayne · 13 followers</sub></td>
 <td align="right"><b>627</b></td>
 <td align="right">535</td>
@@ -97,7 +106,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/K1erans"><img src="https://avatars.githubusercontent.com/u/178052660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K1erans"><b>Kieran</b></a><br><sub>&#64;K1erans · 2 followers</sub></td>
 <td align="right"><b>538</b></td>
 <td align="right">460</td>
@@ -106,7 +115,7 @@
 <td align="right">36</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/coylemichael"><img src="https://avatars.githubusercontent.com/u/10013544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coylemichael"><b>Michael Coyle</b></a><br><sub>&#64;coylemichael · 4 followers</sub></td>
 <td align="right"><b>471</b></td>
 <td align="right">426</td>
@@ -115,7 +124,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/EamonMcKiernan05"><img src="https://avatars.githubusercontent.com/u/108346472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EamonMcKiernan05"><b>Eamon McKiernan</b></a><br><sub>&#64;EamonMcKiernan05 · 1 followers</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">330</td>
@@ -124,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/tjagithub"><img src="https://avatars.githubusercontent.com/u/11947730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tjagithub"><b>TJ. Appleby</b></a><br><sub>&#64;tjagithub · 2 followers</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">331</td>
@@ -133,7 +142,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/jamesharrison2005"><img src="https://avatars.githubusercontent.com/u/170635632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesharrison2005"><b>James Harrison</b></a><br><sub>&#64;jamesharrison2005 · 2 followers</sub></td>
 <td align="right"><b>339</b></td>
 <td align="right">295</td>
@@ -142,20 +151,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Johno78"><img src="https://avatars.githubusercontent.com/u/305750201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johno78"><b>Gellings</b></a><br><sub>&#64;Johno78 · 0 followers</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">285</td>
 <td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/cydolo"><img src="https://avatars.githubusercontent.com/u/25271332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cydolo"><b>Dolo</b></a><br><sub>&#64;cydolo · 147 followers</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">313</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -985,14 +985,14 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mark Rodman](https://github.com/PurpleSentinel) <sub>&#64;PurpleSentinel</sub> | **365** | #3 |
-| 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **207** | #7 |
-| 🥉 | [OmniChief](https://github.com/OmniChief) <sub>&#64;OmniChief</sub> | **154** | #5 |
+| 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **207** | #8 |
+| 🥉 | [OmniChief](https://github.com/OmniChief) <sub>&#64;OmniChief</sub> | **154** | #6 |
 | 4 | [Bassem Hesham](https://github.com/sico-vibes) <sub>&#64;sico-vibes</sub> | **109** | #2 |
-| 5 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **84** | #8 |
+| 5 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **84** | #9 |
 | 6 | [MDysangco](https://github.com/MDysangco) <sub>&#64;MDysangco</sub> | **54** | #23 |
 | 7 | [Matt Wilson](https://github.com/mattwilson02) <sub>&#64;mattwilson02</sub> | **48** | #17 |
-| 8 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **43** | #4 |
-| 9 | [Michael Coyle](https://github.com/coylemichael) <sub>&#64;coylemichael</sub> | **38** | #10 |
+| 8 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **43** | #5 |
+| 9 | [Michael Coyle](https://github.com/coylemichael) <sub>&#64;coylemichael</sub> | **38** | #11 |
 | 10 | [Dan Stacey](https://github.com/stacedan) <sub>&#64;stacedan</sub> | **36** | #24 |
 
 </details>
@@ -1004,9 +1004,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Dan Stacey](https://github.com/stacedan) <sub>&#64;stacedan</sub> | **30** | #24 |
 | 🥈 | [Jason Callister](https://github.com/manxjason) <sub>&#64;manxjason</sub> | **21** | #59 |
-| 🥉 | [Balla Botond](https://github.com/bllbtnd) <sub>&#64;bllbtnd</sub> | **11** | #6 |
-| 4 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **4** | #8 |
-| 5 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **2** | #4 |
+| 🥉 | [Balla Botond](https://github.com/bllbtnd) <sub>&#64;bllbtnd</sub> | **11** | #7 |
+| 4 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **4** | #9 |
+| 5 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **2** | #5 |
 | 6 | [Maycon Douglas](https://github.com/mayconht) <sub>&#64;mayconht</sub> | **2** | #46 |
 | 7 | [Artem Loenko](https://github.com/dive) <sub>&#64;dive</sub> | **1** | #16 |
 | 8 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **1** | #19 |
@@ -1021,13 +1021,13 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mark Rodman](https://github.com/PurpleSentinel) <sub>&#64;PurpleSentinel</sub> | **325** | #3 |
-| 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **161** | #7 |
-| 🥉 | [Kieran](https://github.com/K1erans) <sub>&#64;K1erans</sub> | **36** | #9 |
+| 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **161** | #8 |
+| 🥉 | [Kieran](https://github.com/K1erans) <sub>&#64;K1erans</sub> | **36** | #10 |
 | 4 | [Shane Wilson](https://github.com/shanewilson02) <sub>&#64;shanewilson02</sub> | **24** | #33 |
 | 5 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **23** | #19 |
 | 6 | [Andrew Martin](https://github.com/AndrewIOM) <sub>&#64;AndrewIOM</sub> | **21** | #21 |
 | 7 | [Dan Stacey](https://github.com/stacedan) <sub>&#64;stacedan</sub> | **14** | #24 |
-| 8 | [OmniChief](https://github.com/OmniChief) <sub>&#64;OmniChief</sub> | **13** | #5 |
+| 8 | [OmniChief](https://github.com/OmniChief) <sub>&#64;OmniChief</sub> | **13** | #6 |
 | 9 | [Bassem Hesham](https://github.com/sico-vibes) <sub>&#64;sico-vibes</sub> | **11** | #2 |
 | 10 | [Paul Williamson](https://github.com/wishypw) <sub>&#64;wishypw</sub> | **10** | #35 |
 

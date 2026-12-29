@@ -256,35 +256,35 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/mrackwitz"><img src="https://avatars.githubusercontent.com/u/1389011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrackwitz"><b>Marius Rackwitz</b></a><br><sub>&#64;mrackwitz</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>428</b></td>
 <td align="right">107</td>
 <td><sub>Remote &#124; Berlin &#124; Cape Town</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/NickiMash17"><img src="https://avatars.githubusercontent.com/u/190922533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickiMash17"><b>Nicolette Mashaba</b></a><br><sub>&#64;NickiMash17</sub></td>
-<td align="right"><b>412</b></td>
-<td align="right">70</td>
-<td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/MISHOW2"><img src="https://avatars.githubusercontent.com/u/142320731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MISHOW2"><b>MTS-Codes</b></a><br><sub>&#64;MISHOW2</sub></td>
-<td align="right"><b>408</b></td>
+<td align="right"><b>410</b></td>
 <td align="right">11</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/schalkneethling"><img src="https://avatars.githubusercontent.com/u/10350960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schalkneethling"><b>Schalk Neethling</b></a><br><sub>&#64;schalkneethling</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">139</td>
 <td><sub>Pretoria, South Africa</sub></td>
 </tr>
 <tr>
+<td align="right">37</td>
+<td><a href="https://github.com/NickiMash17"><img src="https://avatars.githubusercontent.com/u/190922533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickiMash17"><b>Nicolette Mashaba</b></a><br><sub>&#64;NickiMash17</sub></td>
+<td align="right"><b>405</b></td>
+<td align="right">70</td>
+<td><sub>South Africa</sub></td>
+</tr>
+<tr>
 <td align="right">38</td>
 <td><a href="https://github.com/CrispenGari"><img src="https://avatars.githubusercontent.com/u/59051957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrispenGari"><b>crispengari</b></a><br><sub>&#64;CrispenGari</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>399</b></td>
 <td align="right">243</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/jasonsaayman"><img src="https://avatars.githubusercontent.com/u/4814473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasonsaayman"><b>Jay</b></a><br><sub>&#64;jasonsaayman</sub></td>
-<td align="right"><b>386</b></td>
+<td align="right"><b>385</b></td>
 <td align="right">1</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -1002,7 +1002,7 @@
 | 360 | [Ashlin Darius Govindasamy](https://github.com/adgsenpai) <sub>&#64;adgsenpai</sub> | **68** | 279 | <sub>Somerset West, Western Cape, So…</sub> |
 | 361 | [Gundo Sifhufhi](https://github.com/SanHacks) <sub>&#64;SanHacks</sub> | **68** | 89 | <sub>South Africa</sub> |
 | 362 | [Fen Faure](https://github.com/fenmade) <sub>&#64;fenmade</sub> | **68** | 5 | <sub>South Africa</sub> |
-| 363 | [Anton](https://github.com/antonjan) <sub>&#64;antonjan</sub> | **67** | 336 | <sub>Johannesburg, South Africa</sub> |
+| 363 | [Anton](https://github.com/antonjan) <sub>&#64;antonjan</sub> | **67** | 337 | <sub>Johannesburg, South Africa</sub> |
 | 364 | [Davyd McColl](https://github.com/fluffynuts) <sub>&#64;fluffynuts</sub> | **67** | 321 | <sub>South Africa</sub> |
 | 365 | [Gladwin Tshepo Ramantso](https://github.com/tsheporamantso) <sub>&#64;tsheporamantso</sub> | **67** | 135 | <sub>South Africa Johannesburg</sub> |
 | 366 | [Naledi](https://github.com/Naledi-Dikgale) <sub>&#64;Naledi-Dikgale</sub> | **67** | 75 | <sub>Cape Town, South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,442 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

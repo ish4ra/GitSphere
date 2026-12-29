@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/ebounoluwa"><img src="https://avatars.githubusercontent.com/u/161357091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebounoluwa"><b>Eboun-Oluwa G.</b></a><br><sub>&#64;ebounoluwa · 2 followers</sub></td>
+<td><a href="https://github.com/ebounoluwa"><img src="https://avatars.githubusercontent.com/u/161357091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebounoluwa"><b>Eboun-Oluwa G.</b></a><br><sub>&#64;ebounoluwa · 3 followers</sub></td>
 <td align="right"><b>439</b></td>
 <td align="right">372</td>
 <td align="right">27</td>
@@ -978,17 +978,17 @@
 | 142 | [Souraka HAMIDA](https://github.com/Souraka229) <sub>&#64;Souraka229</sub> | **254** | 166 | 41 | 0 | 0 |
 | 143 | [Abraham KOLOBOE](https://github.com/abrahamkoloboe27) <sub>&#64;abrahamkoloboe27</sub> | **253** | 224 | 6 | 3 | 0 |
 | 144 | [Amen Manassé AKPOVI](https://github.com/AkmaDev) <sub>&#64;AkmaDev</sub> | **251** | 215 | 10 | 1 | 7 |
-| 145 | [Faust Oswald](https://github.com/Oswald-Faust) <sub>&#64;Oswald-Faust</sub> | **250** | 222 | 5 | 0 | 0 |
-| 146 | [Bienvenu DAGA](https://github.com/bienvenudaga30-cyber) <sub>&#64;bienvenudaga30-cyber</sub> | **250** | 217 | 7 | 0 | 1 |
-| 147 | [Octavio Michel](https://github.com/Octavio945) <sub>&#64;Octavio945</sub> | **248** | 227 | 16 | 0 | 0 |
-| 148 | [Rodrigue BALOGOU](https://github.com/Rodrigue-BALOGOU) <sub>&#64;Rodrigue-BALOGOU</sub> | **247** | 233 | 5 | 0 | 0 |
-| 149 | [AGBAKOU Jesugnon Caleb](https://github.com/Calebagbakou) <sub>&#64;Calebagbakou</sub> | **246** | 240 | 0 | 0 | 0 |
-| 150 | [LucidForge Africa](https://github.com/lucidforge-dev) <sub>&#64;lucidforge-dev</sub> | **246** | 75 | 7 | 151 | 11 |
-| 151 | [DJIMADJO Majoi Jéhovaly](https://github.com/Majoi7) <sub>&#64;Majoi7</sub> | **245** | 221 | 0 | 0 | 0 |
-| 152 | [Baroka](https://github.com/Baroka-wp) <sub>&#64;Baroka-wp</sub> | **245** | 195 | 33 | 0 | 1 |
+| 145 | [Bienvenu DAGA](https://github.com/bienvenudaga30-cyber) <sub>&#64;bienvenudaga30-cyber</sub> | **250** | 217 | 7 | 0 | 1 |
+| 146 | [Octavio Michel](https://github.com/Octavio945) <sub>&#64;Octavio945</sub> | **248** | 227 | 16 | 0 | 0 |
+| 147 | [Rodrigue BALOGOU](https://github.com/Rodrigue-BALOGOU) <sub>&#64;Rodrigue-BALOGOU</sub> | **247** | 233 | 5 | 0 | 0 |
+| 148 | [AGBAKOU Jesugnon Caleb](https://github.com/Calebagbakou) <sub>&#64;Calebagbakou</sub> | **246** | 240 | 0 | 0 | 0 |
+| 149 | [LucidForge Africa](https://github.com/lucidforge-dev) <sub>&#64;lucidforge-dev</sub> | **246** | 75 | 7 | 151 | 11 |
+| 150 | [DJIMADJO Majoi Jéhovaly](https://github.com/Majoi7) <sub>&#64;Majoi7</sub> | **245** | 221 | 0 | 0 | 0 |
+| 151 | [Baroka](https://github.com/Baroka-wp) <sub>&#64;Baroka-wp</sub> | **245** | 195 | 33 | 0 | 1 |
+| 152 | [Faust Oswald](https://github.com/Oswald-Faust) <sub>&#64;Oswald-Faust</sub> | **244** | 217 | 5 | 0 | 0 |
 | 153 | [ODJO Mahugnon Justin](https://github.com/Justinodjo) <sub>&#64;Justinodjo</sub> | **242** | 232 | 2 | 0 | 0 |
-| 154 | [Maximin](https://github.com/Maximinsavi) <sub>&#64;Maximinsavi</sub> | **240** | 212 | 1 | 0 | 1 |
-| 155 | [KPANOU Kenneth](https://github.com/KennethKpn) <sub>&#64;KennethKpn</sub> | **240** | 199 | 13 | 0 | 5 |
+| 154 | [KPANOU Kenneth](https://github.com/KennethKpn) <sub>&#64;KennethKpn</sub> | **240** | 199 | 13 | 0 | 5 |
+| 155 | [Maximin](https://github.com/Maximinsavi) <sub>&#64;Maximinsavi</sub> | **239** | 212 | 1 | 0 | 1 |
 | 156 | [TOSSOU Osias Noël N. F.](https://github.com/osiastossou) <sub>&#64;osiastossou</sub> | **238** | 234 | 0 | 0 | 0 |
 | 157 | [sonron](https://github.com/sonron1) <sub>&#64;sonron1</sub> | **237** | 225 | 6 | 1 | 0 |
 | 158 | [Moise Koudanko](https://github.com/Monde123) <sub>&#64;Monde123</sub> | **237** | 181 | 9 | 1 | 29 |
@@ -1886,7 +1886,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [LucidForge Africa](https://github.com/lucidforge-dev) <sub>&#64;lucidforge-dev</sub> | **151** | #150 |
+| 🥇 | [LucidForge Africa](https://github.com/lucidforge-dev) <sub>&#64;lucidforge-dev</sub> | **151** | #149 |
 | 🥈 | [ANIMASHAUN Michael](https://github.com/michael-on-code) <sub>&#64;michael-on-code</sub> | **87** | #15 |
 | 🥉 | [Amadou IBRAHIM](https://github.com/tigamadou) <sub>&#64;tigamadou</sub> | **76** | #10 |
 | 4 | [Yoann yamd](https://github.com/yamdev07) <sub>&#64;yamdev07</sub> | **37** | #13 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,411 of 1,482 discovered developers (71 awaiting measurement).
+- **Measured:** 1,412 of 1,481 discovered developers (69 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

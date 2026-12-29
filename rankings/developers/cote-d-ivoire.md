@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Langageneo"><img src="https://avatars.githubusercontent.com/u/215563629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Langageneo"><b>Parfait Guiri</b></a><br><sub>&#64;Langageneo</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">48</td>
+<td align="right"><b>399</b></td>
+<td align="right">49</td>
 <td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
@@ -1435,7 +1435,7 @@
 | 777 | [Konan Koffi Innocent](https://github.com/Innocentkonan93) <sub>&#64;Innocentkonan93</sub> | **1** | 59 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 778 | [Ange Kouakou](https://github.com/angyK-dev) <sub>&#64;angyK-dev</sub> | **1** | 56 | <sub>Abidjan - Côte d&#39;Ivoire</sub> |
 | 779 | [Roamba Windlassida Epaphras](https://github.com/eroamba) <sub>&#64;eroamba</sub> | **1** | 53 | <sub>Abidjan</sub> |
-| 780 | [DAVID DEM](https://github.com/DavidDem249) <sub>&#64;DavidDem249</sub> | **1** | 51 | <sub>Côte d&#39;ivoire</sub> |
+| 780 | [Daouda DEMBELE](https://github.com/DavidDem249) <sub>&#64;DavidDem249</sub> | **1** | 50 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 781 | [ANDRIAMAHEFA Andoniaina Nikki](https://github.com/nickand0) <sub>&#64;nickand0</sub> | **1** | 50 | <sub>Abidjan</sub> |
 | 782 | [Cyrille YAO](https://github.com/cyaoyapi) <sub>&#64;cyaoyapi</sub> | **1** | 47 | <sub>Ivory Coast</sub> |
 | 783 | [Aka Konin](https://github.com/konin84) <sub>&#64;konin84</sub> | **1** | 47 | <sub>Abidjan</sub> |
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Abidjan | 630 | ████████ | #4 <a href="https://github.com/devakone">&#64;devakone</a> |
+| Abidjan | 631 | ████████ | #4 <a href="https://github.com/devakone">&#64;devakone</a> |
 | Abidjan Côte d&#39;Ivoire | 22 | ▎ | #1 <a href="https://github.com/Langageneo">&#64;Langageneo</a> |
 | Yamoussoukro | 16 | ▎ | #157 <a href="https://github.com/iDevo-ll">&#64;iDevo-ll</a> |
 | Abidjan - Côte d&#39;Ivoire | 10 | ▏ | #18 <a href="https://github.com/flavien-hugs">&#64;flavien-hugs</a> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,748 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,746 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 137 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -19,7 +19,7 @@
   {"rank":10,"id":"U_kgDODeQ-2A","login":"djan-god","name":"djan-god","url":"https://github.com/djan-god","avatarUrl":"https://avatars.githubusercontent.com/u/233062104?s=80&v=4","followers":4,"publicRepos":4,"location":"lib/src/django","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
   {"rank":11,"id":"U_kgDOD2zhPw","login":"djan-guru","name":"djan-guru","url":"https://github.com/djan-guru","avatarUrl":"https://avatars.githubusercontent.com/u/258793791?s=80&v=4","followers":2,"publicRepos":1,"location":"lib/src/django","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
   {"rank":12,"id":"MDQ6VXNlcjc3OTI2ODM=","login":"EKSwitaj","name":"Elizabeth Kate Switaj","url":"https://github.com/EKSwitaj","avatarUrl":"https://avatars.githubusercontent.com/u/7792683?s=80&v=4","followers":1,"publicRepos":5,"location":"Majuro, Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
-  {"rank":13,"id":"U_kgDOBkdKfA","login":"baolood","name":"BAO LE DAO","url":"https://github.com/baolood","avatarUrl":"https://avatars.githubusercontent.com/u/105335420?s=80&v=4","followers":1,"publicRepos":2,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":13,"id":"U_kgDOBkdKfA","login":"baolood","name":"BAO LE DAO","url":"https://github.com/baolood","avatarUrl":"https://avatars.githubusercontent.com/u/105335420?s=80&v=4","followers":1,"publicRepos":2,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":14,"id":"U_kgDOCLx64A","login":"zettahash-dev","name":"Zettahash","url":"https://github.com/zettahash-dev","avatarUrl":"https://avatars.githubusercontent.com/u/146569952?s=80&v=4","followers":1,"publicRepos":2,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":15,"id":"MDQ6VXNlcjI5NjEzMDMw","login":"7d00med","name":null,"url":"https://github.com/7d00med","avatarUrl":"https://avatars.githubusercontent.com/u/29613030?s=80&v=4","followers":1,"publicRepos":0,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":16,"id":"U_kgDOCERZrQ","login":"hoh-bot","name":"House of Hamsters","url":"https://github.com/hoh-bot","avatarUrl":"https://avatars.githubusercontent.com/u/138697133?s=80&v=4","followers":1,"publicRepos":0,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -53,8 +53,8 @@
   {"rank":44,"id":"MDQ6VXNlcjI0ODQ5NTg4","login":"Trade12Trading","name":null,"url":"https://github.com/Trade12Trading","avatarUrl":"https://avatars.githubusercontent.com/u/24849588?s=80&v=4","followers":0,"publicRepos":0,"location":"Majuro, Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":45,"id":"U_kgDOB8VGyg","login":"Unli5672","name":"Kai kisim","url":"https://github.com/Unli5672","avatarUrl":"https://avatars.githubusercontent.com/u/130369226?s=80&v=4","followers":0,"publicRepos":0,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "42cd0ff12bf3b73c",
-"updatedAt": "2026-12-29T12:47:18.431Z",
+"contentHash": "8d6c1f53e13c6622",
+"updatedAt": "2026-12-29T14:14:59.163Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T12:47:18.431Z"
+"generatedAt": "2026-12-29T14:14:59.163Z"
 }

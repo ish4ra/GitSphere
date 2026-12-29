@@ -740,53 +740,53 @@
 | 106 | [vilasone455](https://github.com/vilasone455) <sub>&#64;vilasone455</sub> | **4** | 42 | <sub>Laos</sub> |
 | 107 | [DevSin](https://github.com/Stylezaa) <sub>&#64;Stylezaa</sub> | **4** | 30 | <sub>Vientiane , LAOS</sub> |
 | 108 | [VTBCREATIVE](https://github.com/rbeer789) <sub>&#64;rbeer789</sub> | **4** | 26 | <sub>16w, Phonthong district Champas…</sub> |
-| 109 | [lien teng](https://github.com/lienteng) <sub>&#64;lienteng</sub> | **4** | 25 | <sub>vientiane</sub> |
-| 110 | [BirdKeonavong](https://github.com/Bird9249) <sub>&#64;Bird9249</sub> | **4** | 24 | <sub>Laos, Vientiane</sub> |
-| 111 | [clover576](https://github.com/clover576) <sub>&#64;clover576</sub> | **4** | 23 | <sub>Laos</sub> |
-| 112 | [Kiewlamphone SOUVANLIT](https://github.com/nokieng17) <sub>&#64;nokieng17</sub> | **4** | 22 | <sub>Vientiane, Laos</sub> |
-| 113 | [Philaphonh Inthavongsa](https://github.com/philaphonh) <sub>&#64;philaphonh</sub> | **4** | 20 | <sub>Laos</sub> |
-| 114 | [Pavel Sokolov](https://github.com/ComradePashka) <sub>&#64;ComradePashka</sub> | **4** | 18 | <sub>Laos</sub> |
-| 115 | [Oddzero](https://github.com/oddycode-x) <sub>&#64;oddycode-x</sub> | **4** | 16 | <sub>laos</sub> |
-| 116 | [Thay19](https://github.com/thaypanyasak) <sub>&#64;thaypanyasak</sub> | **4** | 16 | <sub>Laos</sub> |
-| 117 | [Douangtavanh Kongphaly](https://github.com/douangtavanh) <sub>&#64;douangtavanh</sub> | **4** | 15 | <sub>Vientiane, Laos</sub> |
-| 118 | [sneaker30.net](https://github.com/sneaker30) <sub>&#64;sneaker30</sub> | **4** | 15 | <sub>VTE, LAOS.</sub> |
-| 119 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **4** | 14 | <sub>Laos</sub> |
-| 120 | [Maxdevlao](https://github.com/Maxdevlao) <sub>&#64;Maxdevlao</sub> | **4** | 11 | <sub>Vientiane</sub> |
-| 121 | [Anousack](https://github.com/Anousack789) <sub>&#64;Anousack789</sub> | **4** | 10 | <sub>Vientiane</sub> |
-| 122 | [long &#39;jack&#39;](https://github.com/longlongneck) <sub>&#64;longlongneck</sub> | **4** | 10 | <sub>laos</sub> |
-| 123 | [LOYSURYYA&#95;Punh](https://github.com/PPunh) <sub>&#64;PPunh</sub> | **4** | 10 | <sub>Vientiane,Lao</sub> |
-| 124 | [Saikeo Kavhanxay](https://github.com/Saikeo) <sub>&#64;Saikeo</sub> | **4** | 9 | <sub>Vientiane, Laos</sub> |
-| 125 | [Vorlavoud](https://github.com/vorlavoudketthongsy) <sub>&#64;vorlavoudketthongsy</sub> | **4** | 8 | <sub>Laos</sub> |
-| 126 | [AT](https://github.com/a-digital-gh) <sub>&#64;a-digital-gh</sub> | **4** | 7 | <sub>Vientiane, Laos</sub> |
-| 127 | [Piyush Dolar](https://github.com/piyushtnk) <sub>&#64;piyushtnk</sub> | **4** | 6 | <sub>Vientiane, Laos.</sub> |
-| 128 | [Moonlight](https://github.com/Sengphachanh10) <sub>&#64;Sengphachanh10</sub> | **4** | 6 | <sub>Vientiane, Laos</sub> |
-| 129 | [Anida Lulani](https://github.com/AnidaLulani) <sub>&#64;AnidaLulani</sub> | **4** | 5 | <sub>Vientiane, Laos</sub> |
-| 130 | [Phonepaseuth Keodouangchit](https://github.com/Black13313) <sub>&#64;Black13313</sub> | **4** | 5 | <sub>Vientiane Capital, Lao PDR</sub> |
-| 131 | [hackterSSV](https://github.com/HackterSSV) <sub>&#64;HackterSSV</sub> | **4** | 5 | <sub>laos</sub> |
-| 132 | [LeoDesu](https://github.com/LeoDesu) <sub>&#64;LeoDesu</sub> | **4** | 5 | <sub>Savannakhet, Laos</sub> |
-| 133 | [Anousone Luagnhkot](https://github.com/luangkhot) <sub>&#64;luangkhot</sub> | **4** | 5 | <sub>Vientiane Laos</sub> |
-| 134 | [Xaipasith](https://github.com/Xaipasith) <sub>&#64;Xaipasith</sub> | **4** | 5 | <sub>Vientian Laos</sub> |
-| 135 | [Yuiyahoo](https://github.com/Phonesavang) <sub>&#64;Phonesavang</sub> | **4** | 4 | <sub>Vientiane, Laos</sub> |
-| 136 | [Aikeo Koomanivong](https://github.com/aikeokmnv) <sub>&#64;aikeokmnv</sub> | **4** | 3 | <sub>Vientiane, Lao PDR</sub> |
-| 137 | [Thaksin Thongkham](https://github.com/Bozzadyy) <sub>&#64;Bozzadyy</sub> | **4** | 2 | <sub>Vientiane, Laos</sub> |
-| 138 | [Phetsanh](https://github.com/phetsanh) <sub>&#64;phetsanh</sub> | **4** | 2 | <sub>Vientiane, LAOS</sub> |
-| 139 | [Somsack INTHASONE, PhD](https://github.com/somsacki) <sub>&#64;somsacki</sub> | **4** | 2 | <sub>Vientiane, Laos</sub> |
-| 140 | [soukvisone SIPAMUAN](https://github.com/soukvisone) <sub>&#64;soukvisone</sub> | **4** | 2 | <sub>Vientaine, Laos</sub> |
-| 141 | [LUCAS.OUMMILA](https://github.com/lucas18081988) <sub>&#64;lucas18081988</sub> | **4** | 1 | <sub>Laos</sub> |
-| 142 | [Un](https://github.com/Thanakone123) <sub>&#64;Thanakone123</sub> | **4** | 0 | <sub>Laos</sub> |
-| 143 | [Phonekham](https://github.com/Phonekham) <sub>&#64;Phonekham</sub> | **3** | 103 | <sub>Vientiane/Laos</sub> |
-| 144 | [AOY PHONGSAKOUN MR](https://github.com/aoypsk8) <sub>&#64;aoypsk8</sub> | **3** | 74 | <sub>Vientiane, Laos</sub> |
-| 145 | [Nguyễn Ngọc Lãm](https://github.com/panasoniclam) <sub>&#64;panasoniclam</sub> | **3** | 71 | <sub>East Laos</sub> |
-| 146 | [KYE](https://github.com/SouksavathPMS) <sub>&#64;SouksavathPMS</sub> | **3** | 64 | <sub>Laos</sub> |
-| 147 | [Nanthavath Vongsouna](https://github.com/Nanthavath) <sub>&#64;Nanthavath</sub> | **3** | 52 | <sub>Laos</sub> |
-| 148 | [khampaserth XAYYAVONG](https://github.com/mindset-tt) <sub>&#64;mindset-tt</sub> | **3** | 51 | <sub>Vientiane, Laos</sub> |
-| 149 | [Khampasith Chanthavong](https://github.com/mounoydev) <sub>&#64;mounoydev</sub> | **3** | 47 | <sub>Laos,Vientiane</sub> |
-| 150 | [konglaodev](https://github.com/konglaodev) <sub>&#64;konglaodev</sub> | **3** | 44 | <sub>Vientiane, LAO ,PDR</sub> |
-| 151 | [hyun](https://github.com/blurhyun) <sub>&#64;blurhyun</sub> | **3** | 43 | <sub>Laos</sub> |
-| 152 | [Korivsed YOTSAIY](https://github.com/korvised) <sub>&#64;korvised</sub> | **3** | 33 | <sub>Vientiane, LAOS</sub> |
-| 153 | [Maxon Torres](https://github.com/maxontorres) <sub>&#64;maxontorres</sub> | **3** | 31 | <sub>Vientiane, Laos</sub> |
-| 154 | [chansoukitv](https://github.com/chansoukitv) <sub>&#64;chansoukitv</sub> | **3** | 25 | <sub>laos</sub> |
-| 155 | [khamtay kongmanh](https://github.com/KT246) <sub>&#64;KT246</sub> | **3** | 25 | <sub>Vientiane, Laos</sub> |
+| 109 | [BirdKeonavong](https://github.com/Bird9249) <sub>&#64;Bird9249</sub> | **4** | 24 | <sub>Laos, Vientiane</sub> |
+| 110 | [clover576](https://github.com/clover576) <sub>&#64;clover576</sub> | **4** | 23 | <sub>Laos</sub> |
+| 111 | [Kiewlamphone SOUVANLIT](https://github.com/nokieng17) <sub>&#64;nokieng17</sub> | **4** | 22 | <sub>Vientiane, Laos</sub> |
+| 112 | [Philaphonh Inthavongsa](https://github.com/philaphonh) <sub>&#64;philaphonh</sub> | **4** | 20 | <sub>Laos</sub> |
+| 113 | [Pavel Sokolov](https://github.com/ComradePashka) <sub>&#64;ComradePashka</sub> | **4** | 18 | <sub>Laos</sub> |
+| 114 | [Oddzero](https://github.com/oddycode-x) <sub>&#64;oddycode-x</sub> | **4** | 16 | <sub>laos</sub> |
+| 115 | [Thay19](https://github.com/thaypanyasak) <sub>&#64;thaypanyasak</sub> | **4** | 16 | <sub>Laos</sub> |
+| 116 | [Douangtavanh Kongphaly](https://github.com/douangtavanh) <sub>&#64;douangtavanh</sub> | **4** | 15 | <sub>Vientiane, Laos</sub> |
+| 117 | [sneaker30.net](https://github.com/sneaker30) <sub>&#64;sneaker30</sub> | **4** | 15 | <sub>VTE, LAOS.</sub> |
+| 118 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **4** | 14 | <sub>Laos</sub> |
+| 119 | [Maxdevlao](https://github.com/Maxdevlao) <sub>&#64;Maxdevlao</sub> | **4** | 11 | <sub>Vientiane</sub> |
+| 120 | [Anousack](https://github.com/Anousack789) <sub>&#64;Anousack789</sub> | **4** | 10 | <sub>Vientiane</sub> |
+| 121 | [long &#39;jack&#39;](https://github.com/longlongneck) <sub>&#64;longlongneck</sub> | **4** | 10 | <sub>laos</sub> |
+| 122 | [LOYSURYYA&#95;Punh](https://github.com/PPunh) <sub>&#64;PPunh</sub> | **4** | 10 | <sub>Vientiane,Lao</sub> |
+| 123 | [Saikeo Kavhanxay](https://github.com/Saikeo) <sub>&#64;Saikeo</sub> | **4** | 9 | <sub>Vientiane, Laos</sub> |
+| 124 | [Vorlavoud](https://github.com/vorlavoudketthongsy) <sub>&#64;vorlavoudketthongsy</sub> | **4** | 8 | <sub>Laos</sub> |
+| 125 | [AT](https://github.com/a-digital-gh) <sub>&#64;a-digital-gh</sub> | **4** | 7 | <sub>Vientiane, Laos</sub> |
+| 126 | [Piyush Dolar](https://github.com/piyushtnk) <sub>&#64;piyushtnk</sub> | **4** | 6 | <sub>Vientiane, Laos.</sub> |
+| 127 | [Moonlight](https://github.com/Sengphachanh10) <sub>&#64;Sengphachanh10</sub> | **4** | 6 | <sub>Vientiane, Laos</sub> |
+| 128 | [Anida Lulani](https://github.com/AnidaLulani) <sub>&#64;AnidaLulani</sub> | **4** | 5 | <sub>Vientiane, Laos</sub> |
+| 129 | [Phonepaseuth Keodouangchit](https://github.com/Black13313) <sub>&#64;Black13313</sub> | **4** | 5 | <sub>Vientiane Capital, Lao PDR</sub> |
+| 130 | [hackterSSV](https://github.com/HackterSSV) <sub>&#64;HackterSSV</sub> | **4** | 5 | <sub>laos</sub> |
+| 131 | [LeoDesu](https://github.com/LeoDesu) <sub>&#64;LeoDesu</sub> | **4** | 5 | <sub>Savannakhet, Laos</sub> |
+| 132 | [Anousone Luagnhkot](https://github.com/luangkhot) <sub>&#64;luangkhot</sub> | **4** | 5 | <sub>Vientiane Laos</sub> |
+| 133 | [Xaipasith](https://github.com/Xaipasith) <sub>&#64;Xaipasith</sub> | **4** | 5 | <sub>Vientian Laos</sub> |
+| 134 | [Yuiyahoo](https://github.com/Phonesavang) <sub>&#64;Phonesavang</sub> | **4** | 4 | <sub>Vientiane, Laos</sub> |
+| 135 | [Aikeo Koomanivong](https://github.com/aikeokmnv) <sub>&#64;aikeokmnv</sub> | **4** | 3 | <sub>Vientiane, Lao PDR</sub> |
+| 136 | [Thaksin Thongkham](https://github.com/Bozzadyy) <sub>&#64;Bozzadyy</sub> | **4** | 2 | <sub>Vientiane, Laos</sub> |
+| 137 | [Phetsanh](https://github.com/phetsanh) <sub>&#64;phetsanh</sub> | **4** | 2 | <sub>Vientiane, LAOS</sub> |
+| 138 | [Somsack INTHASONE, PhD](https://github.com/somsacki) <sub>&#64;somsacki</sub> | **4** | 2 | <sub>Vientiane, Laos</sub> |
+| 139 | [soukvisone SIPAMUAN](https://github.com/soukvisone) <sub>&#64;soukvisone</sub> | **4** | 2 | <sub>Vientaine, Laos</sub> |
+| 140 | [LUCAS.OUMMILA](https://github.com/lucas18081988) <sub>&#64;lucas18081988</sub> | **4** | 1 | <sub>Laos</sub> |
+| 141 | [Un](https://github.com/Thanakone123) <sub>&#64;Thanakone123</sub> | **4** | 0 | <sub>Laos</sub> |
+| 142 | [Phonekham](https://github.com/Phonekham) <sub>&#64;Phonekham</sub> | **3** | 103 | <sub>Vientiane/Laos</sub> |
+| 143 | [AOY PHONGSAKOUN MR](https://github.com/aoypsk8) <sub>&#64;aoypsk8</sub> | **3** | 74 | <sub>Vientiane, Laos</sub> |
+| 144 | [Nguyễn Ngọc Lãm](https://github.com/panasoniclam) <sub>&#64;panasoniclam</sub> | **3** | 71 | <sub>East Laos</sub> |
+| 145 | [KYE](https://github.com/SouksavathPMS) <sub>&#64;SouksavathPMS</sub> | **3** | 64 | <sub>Laos</sub> |
+| 146 | [Nanthavath Vongsouna](https://github.com/Nanthavath) <sub>&#64;Nanthavath</sub> | **3** | 52 | <sub>Laos</sub> |
+| 147 | [khampaserth XAYYAVONG](https://github.com/mindset-tt) <sub>&#64;mindset-tt</sub> | **3** | 51 | <sub>Vientiane, Laos</sub> |
+| 148 | [Khampasith Chanthavong](https://github.com/mounoydev) <sub>&#64;mounoydev</sub> | **3** | 47 | <sub>Laos,Vientiane</sub> |
+| 149 | [konglaodev](https://github.com/konglaodev) <sub>&#64;konglaodev</sub> | **3** | 44 | <sub>Vientiane, LAO ,PDR</sub> |
+| 150 | [hyun](https://github.com/blurhyun) <sub>&#64;blurhyun</sub> | **3** | 43 | <sub>Laos</sub> |
+| 151 | [Korivsed YOTSAIY](https://github.com/korvised) <sub>&#64;korvised</sub> | **3** | 33 | <sub>Vientiane, LAOS</sub> |
+| 152 | [Maxon Torres](https://github.com/maxontorres) <sub>&#64;maxontorres</sub> | **3** | 31 | <sub>Vientiane, Laos</sub> |
+| 153 | [chansoukitv](https://github.com/chansoukitv) <sub>&#64;chansoukitv</sub> | **3** | 25 | <sub>laos</sub> |
+| 154 | [khamtay kongmanh](https://github.com/KT246) <sub>&#64;KT246</sub> | **3** | 25 | <sub>Vientiane, Laos</sub> |
+| 155 | [lien teng](https://github.com/lienteng) <sub>&#64;lienteng</sub> | **3** | 25 | <sub>vientiane</sub> |
 | 156 | [Sandesh Mankar](https://github.com/sandeshmankar) <sub>&#64;sandeshmankar</sub> | **3** | 23 | <sub>Laos</sub> |
 | 157 | [Billion101](https://github.com/Billion101) <sub>&#64;Billion101</sub> | **3** | 22 | <sub>Laos</sub> |
 | 158 | [Joshou](https://github.com/Jonear7) <sub>&#64;Jonear7</sub> | **3** | 18 | <sub>Vientiane</sub> |
@@ -1359,7 +1359,7 @@
 | Luang Prabang | 7 | ▎ | #182 <a href="https://github.com/tommyvone">&#64;tommyvone</a> |
 | Vientaine | 6 | ▎ | #52 <a href="https://github.com/Yingyony0097">&#64;Yingyony0097</a> |
 | Savannakhet | 5 | ▏ | #23 <a href="https://github.com/JarnKet">&#64;JarnKet</a> |
-| East Laos | 4 | ▏ | #145 <a href="https://github.com/panasoniclam">&#64;panasoniclam</a> |
+| East Laos | 4 | ▏ | #144 <a href="https://github.com/panasoniclam">&#64;panasoniclam</a> |
 | Champasak | 3 | ▏ | #29 <a href="https://github.com/MANEEDAENG5168">&#64;MANEEDAENG5168</a> |
 | Eastern Laos | 3 | ▏ | #61 <a href="https://github.com/minhars">&#64;minhars</a> |
 | Pakse | 3 | ▏ | #296 <a href="https://github.com/ThanapawnTony">&#64;ThanapawnTony</a> |

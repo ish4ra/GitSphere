@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/piratuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piratuks/invoice-builder"><b>piratuks/invoice-builder</b></a><br><sub>Open-source, offline-first invoicing and quoting for freelancers and small businesses. Create, customize, and export PD…</sub></td>
-<td align="right"><b>1,757</b></td>
-<td align="right">274</td>
+<td align="right"><b>1,764</b></td>
+<td align="right">276</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -767,8 +767,8 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 318 stars; 150 attributed candidates are tracked.
-- 81 multi-repository owners are queued for expansion.
-- **Location discovery:** term 28 of 135 in round 1.
+- 80 multi-repository owners are queued for expansion.
+- **Location discovery:** term 30 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

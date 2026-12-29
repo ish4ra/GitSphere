@@ -746,15 +746,6 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/Eng-Ahmad-Almohammad"><img src="https://avatars.githubusercontent.com/u/70091044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Ahmad-Almohammad"><b>ahmad</b></a><br><sub>&#64;Eng-Ahmad-Almohammad · 61 followers</sub></td>
-<td align="right"><b>467</b></td>
-<td align="right">457</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/ZaidQtaish"><img src="https://avatars.githubusercontent.com/u/59788372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZaidQtaish"><b>Zaid Qtaish</b></a><br><sub>&#64;ZaidQtaish · 4 followers</sub></td>
 <td align="right"><b>463</b></td>
 <td align="right">442</td>
@@ -763,7 +754,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/mja2001"><img src="https://avatars.githubusercontent.com/u/138596492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mja2001"><b>AYM MJ</b></a><br><sub>&#64;mja2001 · 7 followers</sub></td>
 <td align="right"><b>461</b></td>
 <td align="right">406</td>
@@ -772,10 +763,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/nancyalaswad90"><img src="https://avatars.githubusercontent.com/u/36210723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nancyalaswad90"><b>Ms. Nancy Al Aswad</b></a><br><sub>&#64;nancyalaswad90 · 329 followers</sub></td>
 <td align="right"><b>460</b></td>
 <td align="right">450</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/Eng-Ahmad-Almohammad"><img src="https://avatars.githubusercontent.com/u/70091044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Ahmad-Almohammad"><b>ahmad</b></a><br><sub>&#64;Eng-Ahmad-Almohammad · 61 followers</sub></td>
+<td align="right"><b>458</b></td>
+<td align="right">448</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -984,10 +984,10 @@
 | 148 | [Hypercube](https://github.com/omar-184) <sub>&#64;omar-184</sub> | **252** | 197 | 50 | 0 | 0 |
 | 149 | [Shadi Naif](https://github.com/shadinaif) <sub>&#64;shadinaif</sub> | **251** | 93 | 77 | 75 | 1 |
 | 150 | [Dr. Mosab Hawarey](https://github.com/mhawarey) <sub>&#64;mhawarey</sub> | **245** | 210 | 0 | 0 | 0 |
-| 151 | [Sam.Z.D](https://github.com/samerzmd) <sub>&#64;samerzmd</sub> | **243** | 226 | 3 | 0 | 3 |
-| 152 | [Mujahed Altahleh](https://github.com/mtahle) <sub>&#64;mtahle</sub> | **243** | 167 | 38 | 17 | 1 |
-| 153 | [Abdullah Al-Faqeir](https://github.com/AbdullahFaqeir) <sub>&#64;AbdullahFaqeir</sub> | **242** | 209 | 13 | 6 | 0 |
-| 154 | [Basem Nassar](https://github.com/basemnassar11) <sub>&#64;basemnassar11</sub> | **242** | 19 | 22 | 0 | 179 |
+| 151 | [Mujahed Altahleh](https://github.com/mtahle) <sub>&#64;mtahle</sub> | **243** | 167 | 38 | 17 | 1 |
+| 152 | [Abdullah Al-Faqeir](https://github.com/AbdullahFaqeir) <sub>&#64;AbdullahFaqeir</sub> | **242** | 209 | 13 | 6 | 0 |
+| 153 | [Basem Nassar](https://github.com/basemnassar11) <sub>&#64;basemnassar11</sub> | **242** | 19 | 22 | 0 | 179 |
+| 154 | [Sam.Z.D](https://github.com/samerzmd) <sub>&#64;samerzmd</sub> | **240** | 223 | 3 | 0 | 3 |
 | 155 | [Mohammad Alsallal](https://github.com/mohasallal) <sub>&#64;mohasallal</sub> | **239** | 199 | 32 | 0 | 0 |
 | 156 | [Mohammad](https://github.com/ei7mo) <sub>&#64;ei7mo</sub> | **237** | 210 | 9 | 0 | 0 |
 | 157 | [Yazan Widyan](https://github.com/Yazanwidyan) <sub>&#64;Yazanwidyan</sub> | **234** | 224 | 3 | 0 | 0 |
@@ -1014,8 +1014,8 @@
 | 178 | [Deya Eldeen Elkhawaldeh](https://github.com/deya-eldeen) <sub>&#64;deya-eldeen</sub> | **198** | 152 | 32 | 0 | 0 |
 | 179 | [Mohammed Zaloom](https://github.com/mozaloom) <sub>&#64;mozaloom</sub> | **197** | 147 | 50 | 0 | 0 |
 | 180 | [Mohammad Salim](https://github.com/Moe-Salim91156) <sub>&#64;Moe-Salim91156</sub> | **192** | 169 | 11 | 1 | 0 |
-| 181 | [Bashar M. Bataineh](https://github.com/WingsOfAltair) <sub>&#64;WingsOfAltair</sub> | **185** | 157 | 8 | 0 | 0 |
-| 182 | [Ahmad Alfakori](https://github.com/ahmadjkff) <sub>&#64;ahmadjkff</sub> | **184** | 182 | 1 | 0 | 0 |
+| 181 | [Ahmad Alfakori](https://github.com/ahmadjkff) <sub>&#64;ahmadjkff</sub> | **184** | 182 | 1 | 0 | 0 |
+| 182 | [Bashar M. Bataineh](https://github.com/WingsOfAltair) <sub>&#64;WingsOfAltair</sub> | **184** | 161 | 2 | 0 | 0 |
 | 183 | [Mohammed Idrees Banyamer](https://github.com/mbanyamer) <sub>&#64;mbanyamer</sub> | **184** | 147 | 0 | 0 | 1 |
 | 184 | [Batool Madi](https://github.com/BatoolMadi) <sub>&#64;BatoolMadi</sub> | **183** | 53 | 102 | 2 | 0 |
 | 185 | [Ayoub Al-Smadi](https://github.com/Ayoub-smadi) <sub>&#64;Ayoub-smadi</sub> | **182** | 161 | 0 | 0 | 0 |
@@ -1039,16 +1039,16 @@
 | 203 | [Alhareth Turab](https://github.com/AL-Hareth) <sub>&#64;AL-Hareth</sub> | **164** | 140 | 5 | 0 | 0 |
 | 204 | [Abdallah Faheem Othman](https://github.com/Abdaallah-Faheem5) <sub>&#64;Abdaallah-Faheem5</sub> | **163** | 133 | 1 | 0 | 0 |
 | 205 | [Eng.Ahmad Abukhuit](https://github.com/AhmadAbukhuit) <sub>&#64;AhmadAbukhuit</sub> | **162** | 121 | 8 | 13 | 2 |
-| 206 | [Ali Al-Kasasbeh](https://github.com/Revxrsal) <sub>&#64;Revxrsal</sub> | **161** | 151 | 3 | 0 | 0 |
-| 207 | [Mohammad Shiplak](https://github.com/MohammadShiplak) <sub>&#64;MohammadShiplak</sub> | **161** | 145 | 5 | 0 | 0 |
-| 208 | [Toqa Meqdad](https://github.com/toqameqdad) <sub>&#64;toqameqdad</sub> | **161** | 136 | 3 | 0 | 0 |
-| 209 | [Said zain](https://github.com/Said-MZ) <sub>&#64;Said-MZ</sub> | **160** | 111 | 32 | 9 | 0 |
-| 210 | [Omar](https://github.com/adanwosudev) <sub>&#64;adanwosudev</sub> | **159** | 128 | 15 | 0 | 0 |
-| 211 | [Afrah Alsnaid](https://github.com/afrah24ali) <sub>&#64;afrah24ali</sub> | **159** | 30 | 89 | 1 | 1 |
-| 212 | [Abdelrahman Al Hababsah](https://github.com/abdalhababsah) <sub>&#64;abdalhababsah</sub> | **158** | 153 | 0 | 0 | 0 |
-| 213 | [Ahmad Yaseen](https://github.com/ahmad3a4) <sub>&#64;ahmad3a4</sub> | **157** | 116 | 7 | 0 | 2 |
-| 214 | [Ranem Abdulazez](https://github.com/RaneemAbdulazez) <sub>&#64;RaneemAbdulazez</sub> | **156** | 145 | 1 | 0 | 0 |
-| 215 | [Khaled Al-Ansari](https://github.com/KhaledElAnsari) <sub>&#64;KhaledElAnsari</sub> | **154** | 108 | 8 | 0 | 35 |
+| 206 | [Khaled Al-Ansari](https://github.com/KhaledElAnsari) <sub>&#64;KhaledElAnsari</sub> | **162** | 114 | 9 | 0 | 35 |
+| 207 | [Ali Al-Kasasbeh](https://github.com/Revxrsal) <sub>&#64;Revxrsal</sub> | **161** | 151 | 3 | 0 | 0 |
+| 208 | [Mohammad Shiplak](https://github.com/MohammadShiplak) <sub>&#64;MohammadShiplak</sub> | **161** | 145 | 5 | 0 | 0 |
+| 209 | [Toqa Meqdad](https://github.com/toqameqdad) <sub>&#64;toqameqdad</sub> | **161** | 136 | 3 | 0 | 0 |
+| 210 | [Said zain](https://github.com/Said-MZ) <sub>&#64;Said-MZ</sub> | **160** | 111 | 32 | 9 | 0 |
+| 211 | [Omar](https://github.com/adanwosudev) <sub>&#64;adanwosudev</sub> | **159** | 128 | 15 | 0 | 0 |
+| 212 | [Afrah Alsnaid](https://github.com/afrah24ali) <sub>&#64;afrah24ali</sub> | **159** | 30 | 89 | 1 | 1 |
+| 213 | [Abdelrahman Al Hababsah](https://github.com/abdalhababsah) <sub>&#64;abdalhababsah</sub> | **158** | 153 | 0 | 0 | 0 |
+| 214 | [Ahmad Yaseen](https://github.com/ahmad3a4) <sub>&#64;ahmad3a4</sub> | **157** | 116 | 7 | 0 | 2 |
+| 215 | [Ranem Abdulazez](https://github.com/RaneemAbdulazez) <sub>&#64;RaneemAbdulazez</sub> | **156** | 145 | 1 | 0 | 0 |
 | 216 | [Raneem Sa&#39;deh](https://github.com/RaneemSadeh) <sub>&#64;RaneemSadeh</sub> | **153** | 130 | 13 | 0 | 0 |
 | 217 | [Ibrahim-AbuKobe](https://github.com/ibrahimkobe) <sub>&#64;ibrahimkobe</sub> | **153** | 124 | 0 | 0 | 0 |
 | 218 | [Razan Al-Quran](https://github.com/RazanAl-Quran) <sub>&#64;RazanAl-Quran</sub> | **152** | 121 | 7 | 0 | 0 |
@@ -1785,7 +1785,7 @@
 | 🥈 | [Mohammad Abu Mattar](https://github.com/MKAbuMattar) <sub>&#64;MKAbuMattar</sub> | **475** | #3 |
 | 🥉 | [Zaid Ajo](https://github.com/zaidejjo) <sub>&#64;zaidejjo</sub> | **244** | #11 |
 | 4 | [Hamza Althunibat](https://github.com/althunibat) <sub>&#64;althunibat</sub> | **180** | #75 |
-| 5 | [Basem Nassar](https://github.com/basemnassar11) <sub>&#64;basemnassar11</sub> | **179** | #154 |
+| 5 | [Basem Nassar](https://github.com/basemnassar11) <sub>&#64;basemnassar11</sub> | **179** | #153 |
 | 6 | [VoidReg](https://github.com/VoidReg) <sub>&#64;VoidReg</sub> | **99** | #22 |
 | 7 | [Ali Mohammad](https://github.com/LinuxDevil) <sub>&#64;LinuxDevil</sub> | **93** | #13 |
 | 8 | [Muayyad Alsadi](https://github.com/muayyad-alsadi) <sub>&#64;muayyad-alsadi</sub> | **78** | #46 |
@@ -1798,7 +1798,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,445 discovered developers (1,145 awaiting measurement).
+- **Measured:** 1,300 of 2,444 discovered developers (1,144 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 14 of 106 in round 1.

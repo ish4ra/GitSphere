@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/maciejhirsz"><img src="https://avatars.githubusercontent.com/u/1096222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maciejhirsz"><b>Maciej Hirsz</b></a><br><sub>&#64;maciejhirsz</sub></td>
-<td align="right"><b>458</b></td>
+<td align="right"><b>457</b></td>
 <td align="right">91</td>
 <td><sub>Porto, Portugal</sub></td>
 </tr>
@@ -606,37 +606,37 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/bgcngm"><img src="https://avatars.githubusercontent.com/u/1696148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgcngm"><b>Bruno Martins</b></a><br><sub>&#64;bgcngm</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">40</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/bastos88"><img src="https://avatars.githubusercontent.com/u/74212269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastos88"><b>Leonardo Bastos</b></a><br><sub>&#64;bastos88</sub></td>
-<td align="right"><b>429</b></td>
-<td align="right">23</td>
-<td><sub>Porto, Portugal</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/danieljvsa"><img src="https://avatars.githubusercontent.com/u/36199541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieljvsa"><b>Daniel Sá</b></a><br><sub>&#64;danieljvsa</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">53</td>
-<td><sub>Porto - Portugal</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/pedrommcarrasco"><img src="https://avatars.githubusercontent.com/u/26525777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrommcarrasco"><b>Pedro Carrasco</b></a><br><sub>&#64;pedrommcarrasco</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">21</td>
 <td><sub>Porto, Portugal</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">86</td>
 <td><a href="https://github.com/peterpt"><img src="https://avatars.githubusercontent.com/u/7487321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterpt"><b>peterpt</b></a><br><sub>&#64;peterpt</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">366</td>
 <td><sub>Portugal</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/danieljvsa"><img src="https://avatars.githubusercontent.com/u/36199541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieljvsa"><b>Daniel Sá</b></a><br><sub>&#64;danieljvsa</sub></td>
+<td align="right"><b>422</b></td>
+<td align="right">53</td>
+<td><sub>Porto - Portugal</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/bastos88"><img src="https://avatars.githubusercontent.com/u/74212269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastos88"><b>Leonardo Bastos</b></a><br><sub>&#64;bastos88</sub></td>
+<td align="right"><b>422</b></td>
+<td align="right">23</td>
+<td><sub>Porto, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/louisedesadeleer"><img src="https://avatars.githubusercontent.com/u/54376811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louisedesadeleer"><b>Louise de Sadeleer</b></a><br><sub>&#64;louisedesadeleer</sub></td>
-<td align="right"><b>373</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">14</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -1312,7 +1312,7 @@
 | 662 | [Hemaxi Narotamo](https://github.com/HemaxiN) <sub>&#64;HemaxiN</sub> | **83** | 27 | <sub>Lisbon, Portugal</sub> |
 | 663 | [mide-fre](https://github.com/mdfpva) <sub>&#64;mdfpva</sub> | **83** | 25 | <sub>Porto, Portugal</sub> |
 | 664 | [Bruno França](https://github.com/brunoffranca) <sub>&#64;brunoffranca</sub> | **83** | 0 | <sub>Portugal</sub> |
-| 665 | [José Pedro Dias](https://github.com/JosePedroDias) <sub>&#64;JosePedroDias</sub> | **82** | 204 | <sub>Lisbon, Portugal</sub> |
+| 665 | [José Pedro Dias](https://github.com/JosePedroDias) <sub>&#64;JosePedroDias</sub> | **82** | 205 | <sub>Lisbon, Portugal</sub> |
 | 666 | [Patrício dos Santos](https://github.com/psantos10) <sub>&#64;psantos10</sub> | **82** | 153 | <sub>Porto, Portugal</sub> |
 | 667 | [Joel Calado](https://github.com/jcalado) <sub>&#64;jcalado</sub> | **82** | 143 | <sub>Portugal</sub> |
 | 668 | [GigaHierz](https://github.com/GigaHierz) <sub>&#64;GigaHierz</sub> | **82** | 91 | <sub>Lisbon, Portugal</sub> |
@@ -1672,7 +1672,7 @@
 | Lisboa | 28 | █▏ | #17 <a href="https://github.com/sgolemon">&#64;sgolemon</a> |
 | Aveiro | 24 | █ | #92 <a href="https://github.com/dgomes">&#64;dgomes</a> |
 | Coimbra | 18 | ▊ | #102 <a href="https://github.com/radcortez">&#64;radcortez</a> |
-| Porto - Portugal | 9 | ▍ | #86 <a href="https://github.com/danieljvsa">&#64;danieljvsa</a> |
+| Porto - Portugal | 9 | ▍ | #87 <a href="https://github.com/danieljvsa">&#64;danieljvsa</a> |
 | Leiria | 8 | ▍ | #135 <a href="https://github.com/raamcosta">&#64;raamcosta</a> |
 | Faro | 6 | ▎ | #1 <a href="https://github.com/jonasschmedtmann">&#64;jonasschmedtmann</a> |
 | Lisbon - Portugal | 6 | ▎ | #10 <a href="https://github.com/filhodanuvem">&#64;filhodanuvem</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

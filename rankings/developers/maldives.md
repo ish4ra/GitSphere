@@ -367,30 +367,30 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/muawwaz"><img src="https://avatars.githubusercontent.com/u/5165168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muawwaz"><b>Muawwaz</b></a><br><sub>&#64;muawwaz</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">118</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/mfzl"><img src="https://avatars.githubusercontent.com/u/1782950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfzl"><b>Fazal</b></a><br><sub>&#64;mfzl</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">75</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/mismaah"><img src="https://avatars.githubusercontent.com/u/48324626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mismaah"><b>mismaah</b></a><br><sub>&#64;mismaah</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">21</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/naxeem"><img src="https://avatars.githubusercontent.com/u/1323610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naxeem"><b>Ahmed Naxeem</b></a><br><sub>&#64;naxeem</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">13</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/muawwaz"><img src="https://avatars.githubusercontent.com/u/5165168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muawwaz"><b>Muawwaz</b></a><br><sub>&#64;muawwaz</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">118</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -849,7 +849,7 @@
 | 215 | [ahmed](https://github.com/ahmed4000) <sub>&#64;ahmed4000</sub> | **3** | 15 | <sub>maldives</sub> |
 | 216 | [INSHAL ABDULLA](https://github.com/inshal) <sub>&#64;inshal</sub> | **3** | 15 | <sub>Maldives</sub> |
 | 217 | [ASHIROID](https://github.com/asirux) <sub>&#64;asirux</sub> | **3** | 14 | <sub>Maldives</sub> |
-| 218 | [waddey](https://github.com/waddey) <sub>&#64;waddey</sub> | **3** | 13 | <sub>Maldives</sub> |
+| 218 | [waddey](https://github.com/waddey) <sub>&#64;waddey</sub> | **3** | 14 | <sub>Maldives</sub> |
 | 219 | [Dhirimetaa](https://github.com/dhirimetaa) <sub>&#64;dhirimetaa</sub> | **3** | 12 | <sub>Maldives</sub> |
 | 220 | [Mohamed Nazim](https://github.com/mohamed-nazim) <sub>&#64;mohamed-nazim</sub> | **3** | 11 | <sub>Maldives</sub> |
 | 221 | [Aishath Suha](https://github.com/Aisha1098) <sub>&#64;Aisha1098</sub> | **3** | 10 | <sub>Maldives</sub> |

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/demonbell3"><img src="https://avatars.githubusercontent.com/u/243238607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demonbell3"><b>❤️ . 𝓒𝓱𝓪𝓻𝓵𝓸𝓽𝓽𝓮 ⸝⸝ &gt;ᴗ&lt;</b></a><br><sub>&#64;demonbell3</sub></td>
-<td align="right"><b>389</b></td>
+<td align="right"><b>390</b></td>
 <td align="right">3</td>
 <td><sub>Hellaverse, Forsaken/DW, CRK or Fnaf ! &#124; 🌈</sub></td>
 </tr>
@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/Wadamzmail"><img src="https://avatars.githubusercontent.com/u/144057106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wadamzmail"><b>MutwakilX</b></a><br><sub>&#64;Wadamzmail</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">55</td>
+<td><sub>El-Obeid/Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/sidahmed-faisal"><img src="https://avatars.githubusercontent.com/u/83870963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidahmed-faisal"><b>Sidahmed</b></a><br><sub>&#64;sidahmed-faisal</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">54</td>
 <td><sub>Khartoum-Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/Wadamzmail"><img src="https://avatars.githubusercontent.com/u/144057106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wadamzmail"><b>MutwakilX</b></a><br><sub>&#64;Wadamzmail</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">53</td>
-<td><sub>El-Obeid/Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><a href="https://github.com/mmubarak0"><img src="https://avatars.githubusercontent.com/u/66879926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmubarak0"><b>Mohammed Mubarak</b></a><br><sub>&#64;mmubarak0</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">54</td>
+<td align="right">56</td>
 <td><sub>Khartoum/Sudan</sub></td>
 </tr>
 <tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><a href="https://github.com/AntarSidgi"><img src="https://avatars.githubusercontent.com/u/27235463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntarSidgi"><b>Antar Sidgi</b></a><br><sub>&#64;AntarSidgi</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>

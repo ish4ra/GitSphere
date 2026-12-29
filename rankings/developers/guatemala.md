@@ -1407,7 +1407,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 751 | [Victor López](https://github.com/victorsdb) <sub>&#64;victorsdb</sub> | **9** | 1 | <sub>Guatemala</sub> |
-| 752 | [Fernando José Garavito Ovando](https://github.com/Jos260400) <sub>&#64;Jos260400</sub> | **8** | 134 | <sub>Guatemala, Guatemala</sub> |
+| 752 | [Ing. Fernando José Garavito Ovando](https://github.com/Jos260400) <sub>&#64;Jos260400</sub> | **8** | 134 | <sub>Guatemala, Guatemala</sub> |
 | 753 | [Ángel Castellanos](https://github.com/angelcast2002) <sub>&#64;angelcast2002</sub> | **8** | 127 | <sub>Guatemala</sub> |
 | 754 | [Victor Macario](https://github.com/Re-21-12) <sub>&#64;Re-21-12</sub> | **8** | 119 | <sub>Guatemala</sub> |
 | 755 | [Oscar León](https://github.com/oscarleonapp) <sub>&#64;oscarleonapp</sub> | **8** | 99 | <sub>Guatemala</sub> |

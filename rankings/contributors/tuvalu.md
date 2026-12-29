@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>7</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;113 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>7</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;117 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TV.json">JSON</a>
 
 </div>
 
@@ -44,6 +44,15 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/Dan-Creative"><img src="https://avatars.githubusercontent.com/u/140185189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dan-Creative"><b>Доктор Кал</b></a><br><sub>&#64;Dan-Creative · 0 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/s11253934-bit"><img src="https://avatars.githubusercontent.com/u/271346449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s11253934-bit"><b>PELOSI</b></a><br><sub>&#64;s11253934-bit · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
@@ -52,7 +61,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/temapr0"><img src="https://avatars.githubusercontent.com/u/222035821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temapr0"><b>temapr0</b></a><br><sub>&#64;temapr0 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -61,22 +70,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/Thomas-Epitech"><img src="https://avatars.githubusercontent.com/u/329288023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thomas-Epitech"><b>Thomas Epitouch</b></a><br><sub>&#64;Thomas-Epitech · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/Dan-Creative"><img src="https://avatars.githubusercontent.com/u/140185189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dan-Creative"><b>Доктор Кал</b></a><br><sub>&#64;Dan-Creative · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -106,7 +106,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Доктор Кал](https://github.com/Dan-Creative) <sub>&#64;Dan-Creative</sub> | **1** | #6 |
+| 🥇 | [Доктор Кал](https://github.com/Dan-Creative) <sub>&#64;Dan-Creative</sub> | **1** | #3 |
 
 </details>
 

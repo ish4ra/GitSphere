@@ -225,11 +225,11 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/je-martinez"><img src="https://avatars.githubusercontent.com/u/30488583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/je-martinez"><b>Jose E. Martinez</b></a><br><sub>&#64;je-martinez · 6 followers</sub></td>
-<td align="right"><b>944</b></td>
-<td align="right">646</td>
-<td align="right">159</td>
+<td align="right"><b>1,055</b></td>
+<td align="right">715</td>
+<td align="right">179</td>
 <td align="right">30</td>
-<td align="right">103</td>
+<td align="right">124</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -477,11 +477,11 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/Immac"><img src="https://avatars.githubusercontent.com/u/3265190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Immac"><b>Miguel C</b></a><br><sub>&#64;Immac · 7 followers</sub></td>
-<td align="right"><b>587</b></td>
-<td align="right">543</td>
-<td align="right">3</td>
+<td align="right"><b>595</b></td>
+<td align="right">544</td>
+<td align="right">5</td>
 <td align="right">0</td>
-<td align="right">13</td>
+<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -1841,11 +1841,11 @@
 | 🥉 | [Gian Carlo Holmes Ortez](https://github.com/M3rsy) <sub>&#64;M3rsy</sub> | **192** | #15 |
 | 4 | [Jonathan Manning](https://github.com/JonDManningDev) <sub>&#64;JonDManningDev</sub> | **167** | #43 |
 | 5 | [Angel Figueroa](https://github.com/afigueroahn) <sub>&#64;afigueroahn</sub> | **145** | #60 |
-| 6 | [Ricardo Chavarria](https://github.com/ricardochl) <sub>&#64;ricardochl</sub> | **122** | #93 |
-| 7 | [Ricardo Corrales](https://github.com/CMRicardo) <sub>&#64;CMRicardo</sub> | **117** | #141 |
-| 8 | [Anthony Andino](https://github.com/AnthonyAndino) <sub>&#64;AnthonyAndino</sub> | **112** | #37 |
-| 9 | [James V](https://github.com/Dio77799) <sub>&#64;Dio77799</sub> | **107** | #50 |
-| 10 | [Jose E. Martinez](https://github.com/je-martinez) <sub>&#64;je-martinez</sub> | **103** | #23 |
+| 6 | [Jose E. Martinez](https://github.com/je-martinez) <sub>&#64;je-martinez</sub> | **124** | #23 |
+| 7 | [Ricardo Chavarria](https://github.com/ricardochl) <sub>&#64;ricardochl</sub> | **122** | #93 |
+| 8 | [Ricardo Corrales](https://github.com/CMRicardo) <sub>&#64;CMRicardo</sub> | **117** | #141 |
+| 9 | [Anthony Andino](https://github.com/AnthonyAndino) <sub>&#64;AnthonyAndino</sub> | **112** | #37 |
+| 10 | [James V](https://github.com/Dio77799) <sub>&#64;Dio77799</sub> | **107** | #50 |
 
 </details>
 
@@ -1853,7 +1853,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,394 of 1,533 discovered developers (139 awaiting measurement).
+- **Measured:** 1,395 of 1,533 discovered developers (138 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

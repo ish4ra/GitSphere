@@ -5,7 +5,7 @@
 "country": {"code":"PE","name":"Peru","slug":"peru"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":150,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":118,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":118,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":150,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":118,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":118,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNTM2Njk3","name":"gmaps","nameWithOwner":"hpneo/gmaps","url":"https://github.com/hpneo/gmaps","description":"the easiest way to use Google Maps","stars":6955,"forks":1229,"primaryLanguage":"JavaScript","license":null,"createdAt":"2011-10-08T03:55:37Z","pushedAt":"2020-09-22T03:40:53Z","archived":true,"owner":{"login":"hpneo","name":"Gustavo Leon","type":"User","url":"https://github.com/hpneo","location":"Lima - Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNTQxNzM1MzY=","name":"planify","nameWithOwner":"alainm23/planify","url":"https://github.com/alainm23/planify","description":"Task manager with Todoist, Nextcloud & CalDAV support designed for GNOME","stars":5871,"forks":358,"primaryLanguage":"Vala","license":{"spdxId":"GPL-3.0"},"createdAt":"2018-10-22T16:02:34Z","pushedAt":"2026-12-26T12:34:24Z","archived":false,"owner":{"login":"alainm23","name":"Alain","type":"User","url":"https://github.com/alainm23","location":"Cusco, Cusco, Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk2ODY3ODE0Ng==","name":"Ubigeo-Peru","nameWithOwner":"ernestorivero/Ubigeo-Peru","url":"https://github.com/ernestorivero/Ubigeo-Peru","description":"Base de datos de departamentos, provincias y distritos del Perú (UBIGEO) actualizada al 2019 (El INEI ha actualizado hasta el 2016). SQL, JSON, XML, CSV, Arreg…","stars":152,"forks":137,"primaryLanguage":"PHP","license":null,"createdAt":"2016-09-20T05:43:35Z","pushedAt":"2019-10-05T21:15:34Z","archived":false,"owner":{"login":"ernestorivero","name":"Ernesto Rivero","type":"User","url":"https://github.com/ernestorivero","location":"Lima, Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-27"},
   {"rank":100,"id":"R_kgDOPgx8rw","name":"whatslookup","nameWithOwner":"HackUnderway/whatslookup","url":"https://github.com/HackUnderway/whatslookup","description":"Herramienta de OSINT para WhatsApp que permite obtener fotos de perfil, ver cuentas Business, consultar estado e información de usuario, analizar dispositivos…","stars":150,"forks":34,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2025-08-19T20:50:16Z","pushedAt":"2026-08-15T22:24:05Z","archived":false,"owner":{"login":"HackUnderway","name":"Hack Underway","type":"User","url":"https://github.com/HackUnderway","location":"Lima - Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "57b10ae924036f2c",
-"updatedAt": "2026-12-29T12:04:10.304Z",
+"contentHash": "1b28bf0a789dce47",
+"updatedAt": "2026-12-29T14:14:59.163Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-29T12:04:10.304Z"
+"generatedAt": "2026-12-29T14:14:59.163Z"
 }

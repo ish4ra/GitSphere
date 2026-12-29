@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/yousifnimah"><img src="https://avatars.githubusercontent.com/u/16071412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousifnimah"><b>Yousif N. Abbas</b></a><br><sub>&#64;yousifnimah</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>463</b></td>
 <td align="right">29</td>
 <td><sub>Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Islam-Raad-dev"><img src="https://avatars.githubusercontent.com/u/261770703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam-Raad-dev"><b>Islam Raad</b></a><br><sub>&#64;Islam-Raad-dev</sub></td>
-<td align="right"><b>419</b></td>
+<td align="right"><b>417</b></td>
 <td align="right">24</td>
 <td><sub>Iraq</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,396 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,395 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 29 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

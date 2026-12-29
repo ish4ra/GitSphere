@@ -1192,7 +1192,7 @@
 | 542 | [maremnady](https://github.com/maremnady) <sub>&#64;maremnady</sub> | **7** | 1 | <sub>Dakar</sub> |
 | 543 | [Pseudo Man](https://github.com/pseudohumanred) <sub>&#64;pseudohumanred</sub> | **6** | 116 | <sub>Dakar, Senegal</sub> |
 | 544 | [Diam Diallo](https://github.com/diamil-dev) <sub>&#64;diamil-dev</sub> | **6** | 91 | <sub>Senegal</sub> |
-| 545 | [Abdou Aziz Seck](https://github.com/Zicrou) <sub>&#64;Zicrou</sub> | **6** | 89 | <sub>Senegal, DAKAR</sub> |
+| 545 | [Abdou Aziz Seck](https://github.com/Zicrou) <sub>&#64;Zicrou</sub> | **6** | 91 | <sub>Senegal, DAKAR</sub> |
 | 546 | [papa babcar ngor senghor](https://github.com/sds912) <sub>&#64;sds912</sub> | **6** | 73 | <sub>Dakar</sub> |
 | 547 | [SIBO BALDE](https://github.com/SIBO-BALDE) <sub>&#64;SIBO-BALDE</sub> | **6** | 64 | <sub>Dakar</sub> |
 | 548 | [Seydina Mouhammad Diop](https://github.com/DS1003) <sub>&#64;DS1003</sub> | **6** | 57 | <sub>Dakar, Sénégal</sub> |

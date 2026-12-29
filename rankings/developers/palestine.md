@@ -754,7 +754,7 @@
 | 120 | [Moh&#39;d Jaber](https://github.com/mohjaps) <sub>&#64;mohjaps</sub> | **47** | 35 | <sub>Gaza, Palestine</sub> |
 | 121 | [Falastin Bawaqna](https://github.com/flesten-ali) <sub>&#64;flesten-ali</sub> | **47** | 33 | <sub>Palestine, Tulkarm</sub> |
 | 122 | [Muath Hassoun](https://github.com/MuathHassoun) <sub>&#64;MuathHassoun</sub> | **47** | 26 | <sub>Palestine &#124; Nablus</sub> |
-| 123 | [Fayez Nazzal](https://github.com/fayez-nazzal) <sub>&#64;fayez-nazzal</sub> | **46** | 117 | <sub>Palestine</sub> |
+| 123 | [Fayez Nazzal](https://github.com/fayez-nazzal) <sub>&#64;fayez-nazzal</sub> | **46** | 118 | <sub>Palestine</sub> |
 | 124 | [Osaid Nur](https://github.com/osaidnur) <sub>&#64;osaidnur</sub> | **46** | 31 | <sub>Palestine - Ramallah</sub> |
 | 125 | [Mohammed](https://github.com/MohammedYehia) <sub>&#64;MohammedYehia</sub> | **46** | 30 | <sub>Palestine</sub> |
 | 126 | [Mohammed Riyad El Khoudary](https://github.com/mkhoudary) <sub>&#64;mkhoudary</sub> | **46** | 27 | <sub>Gaza - Palestine</sub> |
@@ -1590,7 +1590,7 @@
 | 932 | [Yousef El-Madhoun](https://github.com/yousef-almadhoun) <sub>&#64;yousef-almadhoun</sub> | **9** | 3 | <sub>Palestine</sub> |
 | 933 | [Muhammed](https://github.com/themuhamed) <sub>&#64;themuhamed</sub> | **9** | 2 | <sub>Occupied Palestine, Gaza Strip</sub> |
 | 934 | [mofanoon](https://github.com/mofanoon) <sub>&#64;mofanoon</sub> | **9** | 1 | <sub>Palästina</sub> |
-| 935 | [Idil Ikhwan Rosdi](https://github.com/idilikhwanrosdi) <sub>&#64;idilikhwanrosdi</sub> | **8** | 130 | <sub>Tel Aviv, Palestine.</sub> |
+| 935 | [Idil Ikhwan Rosdi](https://github.com/idilikhwanrosdi) <sub>&#64;idilikhwanrosdi</sub> | **8** | 131 | <sub>Tel Aviv, Palestine.</sub> |
 | 936 | [Amal AbuHmoud](https://github.com/Amalziad1) <sub>&#64;Amalziad1</sub> | **8** | 51 | <sub>Palestine</sub> |
 | 937 | [Tasneem&#95;jarrar](https://github.com/TasneemJarrar) <sub>&#64;TasneemJarrar</sub> | **8** | 51 | <sub>Jenin - Palestine</sub> |
 | 938 | [Abdullah Azzam Aladham](https://github.com/abdullah-aladham) <sub>&#64;abdullah-aladham</sub> | **8** | 50 | <sub>Nablus,Palestine</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,820 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 137 of 141 in round 1.
+- **Location discovery:** term 140 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

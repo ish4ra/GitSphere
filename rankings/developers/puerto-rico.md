@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/sontek"><img src="https://avatars.githubusercontent.com/u/151924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sontek"><b>John Anderson</b></a><br><sub>&#64;sontek</sub></td>
 <td align="right"><b>384</b></td>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><sub>Gurabo, PR</sub></td>
 </tr>
 <tr>
@@ -970,7 +970,7 @@
 | 328 | [Gino Rivera](https://github.com/hrivera787) <sub>&#64;hrivera787</sub> | **8** | 0 | <sub>Puerto Rico</sub> |
 | 329 | [Fullstack Source](https://github.com/Muckler) <sub>&#64;Muckler</sub> | **8** | 0 | <sub>San Juan, Puerto Rico</sub> |
 | 330 | [Fiv](https://github.com/uderwhater) <sub>&#64;uderwhater</sub> | **8** | 0 | <sub>Puerto Rico</sub> |
-| 331 | [Rafael Haddock](https://github.com/theelegantthreat) <sub>&#64;theelegantthreat</sub> | **7** | 100 | <sub>Carolina, Puerto Rico</sub> |
+| 331 | [Rafael Haddock](https://github.com/theelegantthreat) <sub>&#64;theelegantthreat</sub> | **7** | 101 | <sub>Carolina, Puerto Rico</sub> |
 | 332 | [Efraín Muñoz Coreano](https://github.com/efrainmunoz) <sub>&#64;efrainmunoz</sub> | **7** | 44 | <sub>San Juan, Puerto Rico</sub> |
 | 333 | [Emmanuel Maldonado](https://github.com/emmanuelmaldonadomaldonado) <sub>&#64;emmanuelmaldonadomaldonado</sub> | **7** | 44 | <sub>Puerto Rico</sub> |
 | 334 | [Reyis](https://github.com/reyisjones) <sub>&#64;reyisjones</sub> | **7** | 41 | <sub>Puerto Rico</sub> |
