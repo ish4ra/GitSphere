@@ -206,16 +206,16 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/unitycoder"><img src="https://avatars.githubusercontent.com/u/5438317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unitycoder"><b>mika</b></a><br><sub>&#64;unitycoder</sub></td>
-<td align="right"><b>1,014</b></td>
-<td align="right">4,903</td>
+<td><a href="https://github.com/amosblomqvist"><img src="https://avatars.githubusercontent.com/u/255718537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosblomqvist"><b>Eero Alvar</b></a><br><sub>&#64;amosblomqvist</sub></td>
+<td align="right"><b>1,018</b></td>
+<td align="right">8</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/amosblomqvist"><img src="https://avatars.githubusercontent.com/u/255718537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosblomqvist"><b>Eero Alvar</b></a><br><sub>&#64;amosblomqvist</sub></td>
+<td><a href="https://github.com/unitycoder"><img src="https://avatars.githubusercontent.com/u/5438317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unitycoder"><b>mika</b></a><br><sub>&#64;unitycoder</sub></td>
 <td align="right"><b>1,014</b></td>
-<td align="right">8</td>
+<td align="right">4,904</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/wesenbergg"><img src="https://avatars.githubusercontent.com/u/42120838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesenbergg"><b>Boriss Jerjomkin</b></a><br><sub>&#64;wesenbergg</sub></td>
-<td align="right"><b>964</b></td>
+<td align="right"><b>958</b></td>
 <td align="right">72</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/freetonik"><img src="https://avatars.githubusercontent.com/u/2665931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freetonik"><b>Rakhim Davletkaliyev</b></a><br><sub>&#64;freetonik</sub></td>
 <td align="right"><b>681</b></td>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/nikohoffren"><img src="https://avatars.githubusercontent.com/u/82566656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikohoffren"><b>Niko Hoffrén</b></a><br><sub>&#64;nikohoffren</sub></td>
-<td align="right"><b>649</b></td>
+<td align="right"><b>646</b></td>
 <td align="right">70</td>
 <td><sub>Kuopio, Finland</sub></td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/rollecode"><img src="https://avatars.githubusercontent.com/u/1534150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rollecode"><b>Rolle Laukkarinen</b></a><br><sub>&#64;rollecode</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">357</td>
 <td><sub>Jyväskylä, Finland</sub></td>
 </tr>
@@ -1493,23 +1493,23 @@
 | 835 | [Roope Palmroos](https://github.com/outobugi) <sub>&#64;outobugi</sub> | **55** | 3 | <sub>Pori, Finland</sub> |
 | 836 | [Aleksi Häkli](https://github.com/aleksihakli) <sub>&#64;aleksihakli</sub> | **55** | 0 | <sub>Finland</sub> |
 | 837 | [Hannu Hartikainen](https://github.com/dancek) <sub>&#64;dancek</sub> | **54** | 148 | <sub>Vantaa, Finland</sub> |
-| 838 | [Jarppe](https://github.com/jarppe) <sub>&#64;jarppe</sub> | **54** | 121 | <sub>Tampere, Finland</sub> |
-| 839 | [Antoine Kalmbach](https://github.com/ane) <sub>&#64;ane</sub> | **54** | 88 | <sub>Finland</sub> |
-| 840 | [Patrik Johnson](https://github.com/orbitbot) <sub>&#64;orbitbot</sub> | **54** | 65 | <sub>Helsinki, Finland</sub> |
-| 841 | [Mauri Mustonen](https://github.com/Kazhuu) <sub>&#64;Kazhuu</sub> | **54** | 60 | <sub>Finland</sub> |
-| 842 | [Tuomas Kareinen](https://github.com/tkareine) <sub>&#64;tkareine</sub> | **54** | 50 | <sub>Jyväskylä, Finland</sub> |
-| 843 | [Niklas Närhinen](https://github.com/nnarhinen) <sub>&#64;nnarhinen</sub> | **54** | 49 | <sub>Turku, Finland</sub> |
-| 844 | [Joni Aromaa](https://github.com/aromaa) <sub>&#64;aromaa</sub> | **54** | 46 | <sub>Finland</sub> |
-| 845 | [Lauri Nevala](https://github.com/nevalla) <sub>&#64;nevalla</sub> | **54** | 44 | <sub>Espoo, Finland</sub> |
-| 846 | [Jari Aarniala](https://github.com/codeflows) <sub>&#64;codeflows</sub> | **54** | 36 | <sub>Helsinki, Finland</sub> |
-| 847 | [Kim Blomqvist](https://github.com/kblomqvist) <sub>&#64;kblomqvist</sub> | **54** | 31 | <sub>Finland</sub> |
-| 848 | [Maria Sazhina](https://github.com/kooken) <sub>&#64;kooken</sub> | **54** | 30 | <sub>Finland</sub> |
-| 849 | [Nikolay Kuznetsov](https://github.com/nikolayk812) <sub>&#64;nikolayk812</sub> | **54** | 29 | <sub>Helsinki, Finland</sub> |
-| 850 | [Miguel A. Caro](https://github.com/mcaroba) <sub>&#64;mcaroba</sub> | **54** | 19 | <sub>Espoo, Finland</sub> |
-| 851 | [Pixofield](https://github.com/Pixofield) <sub>&#64;Pixofield</sub> | **54** | 4 | <sub>Helsinki, Finland</sub> |
-| 852 | [Kenigbolo Meya Stephen](https://github.com/kenigbolo) <sub>&#64;kenigbolo</sub> | **54** | 0 | <sub>Finland</sub> |
-| 853 | [Sami Kukkonen](https://github.com/strax) <sub>&#64;strax</sub> | **53** | 144 | <sub>Helsinki, Finland</sub> |
-| 854 | [Timo Salomäki (MSFT)](https://github.com/TimoSalomaki) <sub>&#64;TimoSalomaki</sub> | **53** | 141 | <sub>Helsinki, Finland</sub> |
+| 838 | [Timo Salomäki (MSFT)](https://github.com/TimoSalomaki) <sub>&#64;TimoSalomaki</sub> | **54** | 144 | <sub>Helsinki, Finland</sub> |
+| 839 | [Jarppe](https://github.com/jarppe) <sub>&#64;jarppe</sub> | **54** | 121 | <sub>Tampere, Finland</sub> |
+| 840 | [Antoine Kalmbach](https://github.com/ane) <sub>&#64;ane</sub> | **54** | 88 | <sub>Finland</sub> |
+| 841 | [Patrik Johnson](https://github.com/orbitbot) <sub>&#64;orbitbot</sub> | **54** | 65 | <sub>Helsinki, Finland</sub> |
+| 842 | [Mauri Mustonen](https://github.com/Kazhuu) <sub>&#64;Kazhuu</sub> | **54** | 60 | <sub>Finland</sub> |
+| 843 | [Tuomas Kareinen](https://github.com/tkareine) <sub>&#64;tkareine</sub> | **54** | 50 | <sub>Jyväskylä, Finland</sub> |
+| 844 | [Niklas Närhinen](https://github.com/nnarhinen) <sub>&#64;nnarhinen</sub> | **54** | 49 | <sub>Turku, Finland</sub> |
+| 845 | [Joni Aromaa](https://github.com/aromaa) <sub>&#64;aromaa</sub> | **54** | 46 | <sub>Finland</sub> |
+| 846 | [Lauri Nevala](https://github.com/nevalla) <sub>&#64;nevalla</sub> | **54** | 44 | <sub>Espoo, Finland</sub> |
+| 847 | [Jari Aarniala](https://github.com/codeflows) <sub>&#64;codeflows</sub> | **54** | 36 | <sub>Helsinki, Finland</sub> |
+| 848 | [Kim Blomqvist](https://github.com/kblomqvist) <sub>&#64;kblomqvist</sub> | **54** | 31 | <sub>Finland</sub> |
+| 849 | [Maria Sazhina](https://github.com/kooken) <sub>&#64;kooken</sub> | **54** | 30 | <sub>Finland</sub> |
+| 850 | [Nikolay Kuznetsov](https://github.com/nikolayk812) <sub>&#64;nikolayk812</sub> | **54** | 29 | <sub>Helsinki, Finland</sub> |
+| 851 | [Miguel A. Caro](https://github.com/mcaroba) <sub>&#64;mcaroba</sub> | **54** | 19 | <sub>Espoo, Finland</sub> |
+| 852 | [Pixofield](https://github.com/Pixofield) <sub>&#64;Pixofield</sub> | **54** | 4 | <sub>Helsinki, Finland</sub> |
+| 853 | [Kenigbolo Meya Stephen](https://github.com/kenigbolo) <sub>&#64;kenigbolo</sub> | **54** | 0 | <sub>Finland</sub> |
+| 854 | [Sami Kukkonen](https://github.com/strax) <sub>&#64;strax</sub> | **53** | 144 | <sub>Helsinki, Finland</sub> |
 | 855 | [Savidu Dias](https://github.com/Savidude) <sub>&#64;Savidude</sub> | **53** | 103 | <sub>Oulu, Finland</sub> |
 | 856 | [Daniel Landau](https://github.com/daniellandau) <sub>&#64;daniellandau</sub> | **53** | 92 | <sub>Helsinki</sub> |
 | 857 | [Nyan Lin Tun](https://github.com/nyan-lin-tun) <sub>&#64;nyan-lin-tun</sub> | **53** | 88 | <sub>Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,449 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

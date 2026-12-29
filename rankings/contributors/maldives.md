@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/wadday"><img src="https://avatars.githubusercontent.com/u/194339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wadday"><b>Wadday hassan</b></a><br><sub>&#64;wadday · 29 followers</sub></td>
+<td><a href="https://github.com/wadday"><img src="https://avatars.githubusercontent.com/u/194339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wadday"><b>Wadday hassan</b></a><br><sub>&#64;wadday · 27 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">44</td>
 <td align="right">25</td>

@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/KhairiddinSakhiev"><img src="https://avatars.githubusercontent.com/u/93430063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhairiddinSakhiev"><b>Khairiddin Sakhiev</b></a><br><sub>&#64;KhairiddinSakhiev</sub></td>
 <td align="right"><b>44</b></td>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
 <tr>

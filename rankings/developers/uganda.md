@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/ABAASA-BYOONA"><img src="https://avatars.githubusercontent.com/u/205238180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABAASA-BYOONA"><b>ABAASA</b></a><br><sub>&#64;ABAASA-BYOONA</sub></td>
-<td align="right"><b>523</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">17</td>
 <td><sub>kampala</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/ceasor-elvis"><img src="https://avatars.githubusercontent.com/u/155080563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceasor-elvis"><b>Elvis Joseph Kawalya</b></a><br><sub>&#64;ceasor-elvis</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>218</b></td>
 <td align="right">23</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
@@ -416,16 +416,16 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/davidofug"><img src="https://avatars.githubusercontent.com/u/10559576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidofug"><b>David Wampamba</b></a><br><sub>&#64;davidofug</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">199</td>
+<td><a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BananaChristian"><b>Unforgivable</b></a><br><sub>&#64;BananaChristian</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">16</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BananaChristian"><b>Unforgivable</b></a><br><sub>&#64;BananaChristian</sub></td>
+<td><a href="https://github.com/davidofug"><img src="https://avatars.githubusercontent.com/u/10559576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidofug"><b>David Wampamba</b></a><br><sub>&#64;davidofug</sub></td>
 <td align="right"><b>110</b></td>
-<td align="right">16</td>
+<td align="right">199</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,894 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 34 of 169 in round 1.
+- Organizations are excluded. 1,941 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 36 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

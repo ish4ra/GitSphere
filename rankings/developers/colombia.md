@@ -1067,12 +1067,12 @@
 | 425 | [Aldrin Leal](https://github.com/aldrinleal) <sub>&#64;aldrinleal</sub> | **75** | 123 | <sub>Envigado, Colombia</sub> |
 | 426 | [Sara Bermudez](https://github.com/SaraBermudez4) <sub>&#64;SaraBermudez4</sub> | **75** | 84 | <sub>Medellín, Colombia</sub> |
 | 427 | [Christian Poveda Ruiz](https://github.com/pvdrz) <sub>&#64;pvdrz</sub> | **75** | 27 | <sub>Bogotá, Colombia</sub> |
-| 428 | [Santiago Vélez G.](https://github.com/svelezg) <sub>&#64;svelezg</sub> | **75** | 24 | <sub>Colombia</sub> |
-| 429 | [Jose Ferney Medina Serrato](https://github.com/Fermec28) <sub>&#64;Fermec28</sub> | **74** | 91 | <sub>Bogota - Colombia</sub> |
-| 430 | [Rami Grisales](https://github.com/orimarselasirg) <sub>&#64;orimarselasirg</sub> | **74** | 71 | <sub>Medellin, Colombia</sub> |
-| 431 | [Ikdem Ben Mbarek](https://github.com/Ikdemm) <sub>&#64;Ikdemm</sub> | **74** | 58 | <sub>Colombia</sub> |
-| 432 | [David Toca](https://github.com/DavidToca) <sub>&#64;DavidToca</sub> | **74** | 50 | <sub>Colombia</sub> |
-| 433 | [J. Camilo G.C.](https://github.com/kmilo17pet) <sub>&#64;kmilo17pet</sub> | **74** | 26 | <sub>Medellín, Colombia</sub> |
+| 428 | [J. Camilo G.C.](https://github.com/kmilo17pet) <sub>&#64;kmilo17pet</sub> | **75** | 26 | <sub>Medellín, Colombia</sub> |
+| 429 | [Santiago Vélez G.](https://github.com/svelezg) <sub>&#64;svelezg</sub> | **75** | 24 | <sub>Colombia</sub> |
+| 430 | [Jose Ferney Medina Serrato](https://github.com/Fermec28) <sub>&#64;Fermec28</sub> | **74** | 91 | <sub>Bogota - Colombia</sub> |
+| 431 | [Rami Grisales](https://github.com/orimarselasirg) <sub>&#64;orimarselasirg</sub> | **74** | 71 | <sub>Medellin, Colombia</sub> |
+| 432 | [Ikdem Ben Mbarek](https://github.com/Ikdemm) <sub>&#64;Ikdemm</sub> | **74** | 58 | <sub>Colombia</sub> |
+| 433 | [David Toca](https://github.com/DavidToca) <sub>&#64;DavidToca</sub> | **74** | 50 | <sub>Colombia</sub> |
 | 434 | [Álvaro Iván Martínez Gamba](https://github.com/nsxa) <sub>&#64;nsxa</sub> | **73** | 651 | <sub>Cundinamarca Colombia</sub> |
 | 435 | [Ricardo Enrique Cantillo Carrillo](https://github.com/recantilloSena) <sub>&#64;recantilloSena</sub> | **73** | 66 | <sub>Barranquilla, Colombia.</sub> |
 | 436 | [Osmandi Gomez](https://github.com/osmandi) <sub>&#64;osmandi</sub> | **73** | 62 | <sub>Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

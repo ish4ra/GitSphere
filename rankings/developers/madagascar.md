@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Angellatoky"><img src="https://avatars.githubusercontent.com/u/181120440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angellatoky"><b>Harilanto Angella</b></a><br><sub>&#64;Angellatoky</sub></td>
-<td align="right"><b>865</b></td>
+<td align="right"><b>867</b></td>
 <td align="right">7</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/Stephan30206"><img src="https://avatars.githubusercontent.com/u/184386435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephan30206"><b>Stéphan ANDRIAMITANTSOA</b></a><br><sub>&#64;Stephan30206</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">33</td>
 <td><sub>Antananarivo</sub></td>
 </tr>
@@ -360,16 +360,16 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/HeryTal"><img src="https://avatars.githubusercontent.com/u/142089902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeryTal"><b>RAHERINIRINA Jocelyn</b></a><br><sub>&#64;HeryTal</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">32</td>
+<td><a href="https://github.com/judicaelandria"><img src="https://avatars.githubusercontent.com/u/46365844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judicaelandria"><b>Judicael</b></a><br><sub>&#64;judicaelandria</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">108</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/judicaelandria"><img src="https://avatars.githubusercontent.com/u/46365844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judicaelandria"><b>Judicael</b></a><br><sub>&#64;judicaelandria</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">108</td>
+<td><a href="https://github.com/HeryTal"><img src="https://avatars.githubusercontent.com/u/142089902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeryTal"><b>RAHERINIRINA Jocelyn</b></a><br><sub>&#64;HeryTal</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">32</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
@@ -1617,9 +1617,9 @@
 | 959 | [BradAkemi](https://github.com/AkemiFF) <sub>&#64;AkemiFF</sub> | **4** | 48 | <sub>Madagascar</sub> |
 | 960 | [Rija Cloud](https://github.com/RijaCloud) <sub>&#64;RijaCloud</sub> | **4** | 46 | <sub>Madagascar</sub> |
 | 961 | [Laura Ophélie](https://github.com/lauraophelie) <sub>&#64;lauraophelie</sub> | **4** | 45 | <sub>Antananarivo, Madagascar</sub> |
-| 962 | [Herimamy Naval](https://github.com/Herimamy12) <sub>&#64;Herimamy12</sub> | **4** | 39 | <sub>Madagascar</sub> |
-| 963 | [Robsona Tsiory](https://github.com/Lacoste27) <sub>&#64;Lacoste27</sub> | **4** | 38 | <sub>Antananarivo, Ampitatafika</sub> |
-| 964 | [Nao Julius](https://github.com/naojulius) <sub>&#64;naojulius</sub> | **4** | 38 | <sub>Madagascar</sub> |
+| 962 | [Nao Julius](https://github.com/naojulius) <sub>&#64;naojulius</sub> | **4** | 42 | <sub>Madagascar</sub> |
+| 963 | [Herimamy Naval](https://github.com/Herimamy12) <sub>&#64;Herimamy12</sub> | **4** | 39 | <sub>Madagascar</sub> |
+| 964 | [Robsona Tsiory](https://github.com/Lacoste27) <sub>&#64;Lacoste27</sub> | **4** | 38 | <sub>Antananarivo, Ampitatafika</sub> |
 | 965 | [Karl Josvah](https://github.com/KarlJosvah) <sub>&#64;KarlJosvah</sub> | **4** | 37 | <sub>Madagascar</sub> |
 | 966 | [Dinahasina](https://github.com/dnh4) <sub>&#64;dnh4</sub> | **4** | 36 | <sub>Antananarivo</sub> |
 | 967 | [Fano Andriamahefa](https://github.com/fanomallot) <sub>&#64;fanomallot</sub> | **4** | 36 | <sub>Antananarivo, Madagascar</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,023 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,022 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 121 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 966</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 967</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AL.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/magnumripper"><img src="https://avatars.githubusercontent.com/u/1268598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/magnumripper"><b>magnum</b></a><br><sub>&#64;magnumripper</sub></td>
-<td align="right"><b>873</b></td>
+<td align="right"><b>874</b></td>
 <td align="right">36</td>
 <td><sub>CET</sub></td>
 </tr>
@@ -185,24 +185,24 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/nikolliervin"><img src="https://avatars.githubusercontent.com/u/45341025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikolliervin"><b>undefined</b></a><br><sub>&#64;nikolliervin</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">29</td>
-<td><sub>Tirana, Albania</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/genciiv"><img src="https://avatars.githubusercontent.com/u/30412971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/genciiv"><b>G-code</b></a><br><sub>&#64;genciiv</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">5</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orgito1015"><b>PR0F3550R1</b></a><br><sub>&#64;orgito1015</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">105</td>
 <td><sub>Albania</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/nikolliervin"><img src="https://avatars.githubusercontent.com/u/45341025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikolliervin"><b>undefined</b></a><br><sub>&#64;nikolliervin</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">29</td>
+<td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -1688,10 +1688,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,656 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 139 of 141 in round 1.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
+- Organizations are excluded. 1,654 attributed developers are tracked; the cutoff is 1 followers.
+- **Location discovery:** round completed 29 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

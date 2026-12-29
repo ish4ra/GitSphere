@@ -214,14 +214,14 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/brocaar"><img src="https://avatars.githubusercontent.com/u/165497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brocaar"><b>Orne Brocaar</b></a><br><sub>&#64;brocaar</sub></td>
-<td align="right"><b>1,044</b></td>
+<td align="right"><b>1,043</b></td>
 <td align="right">73</td>
 <td><sub>Aljezur, Algarve, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/diogocarrola"><img src="https://avatars.githubusercontent.com/u/94233657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diogocarrola"><b>Diogo Carrola</b></a><br><sub>&#64;diogocarrola</sub></td>
-<td align="right"><b>1,037</b></td>
+<td align="right"><b>1,031</b></td>
 <td align="right">53</td>
 <td><sub>Porto, Portugal</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/franciscofranco"><img src="https://avatars.githubusercontent.com/u/792248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franciscofranco"><b>Francisco Franco</b></a><br><sub>&#64;franciscofranco</sub></td>
-<td align="right"><b>1,021</b></td>
+<td align="right"><b>1,020</b></td>
 <td align="right">43</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/pirapira"><img src="https://avatars.githubusercontent.com/u/44281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pirapira"><b>Yoichi Hirai</b></a><br><sub>&#64;pirapira</sub></td>
-<td align="right"><b>820</b></td>
+<td align="right"><b>821</b></td>
 <td align="right">218</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/rcarmo"><img src="https://avatars.githubusercontent.com/u/392683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcarmo"><b>Rui Carmo</b></a><br><sub>&#64;rcarmo</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>754</b></td>
 <td align="right">446</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/DiogoRibeiro7"><img src="https://avatars.githubusercontent.com/u/15965640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiogoRibeiro7"><b>Diogo Ribeiro</b></a><br><sub>&#64;DiogoRibeiro7</sub></td>
-<td align="right"><b>684</b></td>
+<td align="right"><b>679</b></td>
 <td align="right">250</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -424,14 +424,14 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/0xacb"><img src="https://avatars.githubusercontent.com/u/4028874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xacb"><b>André Baptista</b></a><br><sub>&#64;0xacb</sub></td>
-<td align="right"><b>648</b></td>
+<td align="right"><b>649</b></td>
 <td align="right">15</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/mayconmesquita"><img src="https://avatars.githubusercontent.com/u/46308804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayconmesquita"><b>Maycon Mesquita</b></a><br><sub>&#64;mayconmesquita</sub></td>
-<td align="right"><b>632</b></td>
+<td align="right"><b>633</b></td>
 <td align="right">39</td>
 <td><sub>Portugal</sub></td>
 </tr>

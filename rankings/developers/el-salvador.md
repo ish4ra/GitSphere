@@ -61,13 +61,13 @@
 <td align="right">6</td>
 <td><a href="https://github.com/KazuCocoa"><img src="https://avatars.githubusercontent.com/u/5511591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KazuCocoa"><b>Kazuaki Matsuo</b></a><br><sub>&#64;KazuCocoa</sub></td>
 <td align="right"><b>636</b></td>
-<td align="right">370</td>
+<td align="right">371</td>
 <td><sub>California, US</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/WindySha"><img src="https://avatars.githubusercontent.com/u/5637479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WindySha"><b>Jake</b></a><br><sub>&#64;WindySha</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>610</b></td>
 <td align="right">77</td>
 <td><sub>US，San Jose</sub></td>
 </tr>

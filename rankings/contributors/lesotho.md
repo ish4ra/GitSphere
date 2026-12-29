@@ -215,20 +215,20 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/wydmav"><img src="https://avatars.githubusercontent.com/u/58219036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wydmav"><b>Raphooko Phooko</b></a><br><sub>&#64;wydmav · 7 followers</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">128</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/tshakalekholoane"><img src="https://avatars.githubusercontent.com/u/23554017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tshakalekholoane"><b>Tshaka Lekholoane</b></a><br><sub>&#64;tshakalekholoane · 19 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">111</td>
 <td align="right">5</td>
 <td align="right">19</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/wydmav"><img src="https://avatars.githubusercontent.com/u/58219036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wydmav"><b>Raphooko Phooko</b></a><br><sub>&#64;wydmav · 7 followers</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">125</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1091,7 +1091,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Leeto Motloheloa](https://github.com/LeetoMotloheloaJoseph40) <sub>&#64;LeetoMotloheloaJoseph40</sub> | **25** | #18 |
-| 🥈 | [Tshaka Lekholoane](https://github.com/tshakalekholoane) <sub>&#64;tshakalekholoane</sub> | **19** | #22 |
+| 🥈 | [Tshaka Lekholoane](https://github.com/tshakalekholoane) <sub>&#64;tshakalekholoane</sub> | **19** | #23 |
 | 🥉 | [Lereko Seholoholo](https://github.com/reitumetseseholoholo-svg) <sub>&#64;reitumetseseholoholo-svg</sub> | **4** | #5 |
 | 4 | [Vicent Matela](https://github.com/Matela-cyber) <sub>&#64;Matela-cyber</sub> | **1** | #3 |
 | 5 | [Rethabile Mabaso](https://github.com/rethabile-mabaso) <sub>&#64;rethabile-mabaso</sub> | **1** | #48 |

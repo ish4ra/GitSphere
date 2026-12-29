@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Alexandro521.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexandro521/Tanko"><b>Alexandro521/Tanko</b></a><br><sub>Tanko is a tool for reading and downloading manga from the terminal</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>

@@ -821,7 +821,7 @@
 | 187 | [Johan Marcelo Beltrán Montaño](https://github.com/Johan-py) <sub>&#64;Johan-py</sub> | **20** | 44 | <sub>Cochabamba, Bolivia</sub> |
 | 188 | [Pabloux Darkmind](https://github.com/ProfessorByte) <sub>&#64;ProfessorByte</sub> | **20** | 27 | <sub>Cochabamba, Bolivia</sub> |
 | 189 | [Jose Carlos Gutiérrez](https://github.com/Jose20025) <sub>&#64;Jose20025</sub> | **20** | 18 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
-| 190 | [Max Baldiviezo](https://github.com/Maxbm19) <sub>&#64;Maxbm19</sub> | **20** | 16 | <sub>Santa Cruz, Bolivia (UTC-4)</sub> |
+| 190 | [Max Baldiviezo](https://github.com/Maxbm19) <sub>&#64;Maxbm19</sub> | **20** | 17 | <sub>Santa Cruz, Bolivia (UTC-4)</sub> |
 | 191 | [Alejandro Mauricio Coca Rojas](https://github.com/amcoca2789) <sub>&#64;amcoca2789</sub> | **20** | 6 | <sub>Bolivia</sub> |
 | 192 | [jorgenio](https://github.com/jorgenio) <sub>&#64;jorgenio</sub> | **19** | 148 | <sub>Tarija-Republica de Bolivia</sub> |
 | 193 | [Oliver Zulett](https://github.com/OliverZulett) <sub>&#64;OliverZulett</sub> | **19** | 81 | <sub>La paz Bolivia</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,188 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 90 of 125 in round 1.
+- Organizations are excluded. 2,187 attributed developers are tracked; the cutoff is 4 followers.
+- **Location discovery:** term 93 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

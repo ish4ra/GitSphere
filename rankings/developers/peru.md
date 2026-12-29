@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/JinSSJ3"><img src="https://avatars.githubusercontent.com/u/43678736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JinSSJ3"><b>Jin Jose Manuel</b></a><br><sub>&#64;JinSSJ3</sub></td>
-<td align="right"><b>1,041</b></td>
+<td align="right"><b>1,042</b></td>
 <td align="right">24</td>
 <td><sub>Perú</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/hexed-AAL1X"><img src="https://avatars.githubusercontent.com/u/205622515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hexed-AAL1X"><b>AAL1X</b></a><br><sub>&#64;hexed-AAL1X</sub></td>
-<td align="right"><b>832</b></td>
+<td align="right"><b>827</b></td>
 <td align="right">30</td>
 <td><sub>Perú/Lima</sub></td>
 </tr>
@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/OmarUTEC"><img src="https://avatars.githubusercontent.com/u/91240794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarUTEC"><b>Om&#64;r</b></a><br><sub>&#64;OmarUTEC</sub></td>
-<td align="right"><b>672</b></td>
-<td align="right">103</td>
-<td><sub>Lima, Perú</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/joelibaceta"><img src="https://avatars.githubusercontent.com/u/864790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joelibaceta"><b>Joel Ibaceta</b></a><br><sub>&#64;joelibaceta</sub></td>
 <td align="right"><b>670</b></td>
 <td align="right">550</td>
 <td><sub>Lima, Peru</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/OmarUTEC"><img src="https://avatars.githubusercontent.com/u/91240794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarUTEC"><b>Om&#64;r</b></a><br><sub>&#64;OmarUTEC</sub></td>
+<td align="right"><b>667</b></td>
+<td align="right">103</td>
+<td><sub>Lima, Perú</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/CodigoEstudiante"><img src="https://avatars.githubusercontent.com/u/102183275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodigoEstudiante"><b>Codigo Estudiante</b></a><br><sub>&#64;CodigoEstudiante</sub></td>
 <td align="right"><b>642</b></td>
-<td align="right">163</td>
+<td align="right">164</td>
 <td><sub>Peru</sub></td>
 </tr>
 <tr>

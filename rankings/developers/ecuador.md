@@ -1273,9 +1273,9 @@
 | 623 | [Joseph YM](https://github.com/JosephYM07) <sub>&#64;JosephYM07</sub> | **12** | 44 | <sub>Quito, Ecuador</sub> |
 | 624 | [Christian Raphael](https://github.com/rapharen) <sub>&#64;rapharen</sub> | **12** | 44 | <sub>Ecuador</sub> |
 | 625 | [HC1LNM - Jorge Jesus Sainz Casalla](https://github.com/jjsainzc) <sub>&#64;jjsainzc</sub> | **12** | 43 | <sub>Quito, Ecuador</sub> |
-| 626 | [Luis Velasco](https://github.com/LuisRoft) <sub>&#64;LuisRoft</sub> | **12** | 42 | <sub>Manta, Ecuador</sub> |
-| 627 | [Jack Parker](https://github.com/jackp) <sub>&#64;jackp</sub> | **12** | 41 | <sub>Cuenca, Ecuador</sub> |
-| 628 | [Jorge Loor](https://github.com/theerudito) <sub>&#64;theerudito</sub> | **12** | 41 | <sub>Ecuador</sub> |
+| 626 | [Jorge Loor](https://github.com/theerudito) <sub>&#64;theerudito</sub> | **12** | 43 | <sub>Ecuador</sub> |
+| 627 | [Luis Velasco](https://github.com/LuisRoft) <sub>&#64;LuisRoft</sub> | **12** | 42 | <sub>Manta, Ecuador</sub> |
+| 628 | [Jack Parker](https://github.com/jackp) <sub>&#64;jackp</sub> | **12** | 41 | <sub>Cuenca, Ecuador</sub> |
 | 629 | [Diana Melena](https://github.com/Misstery13) <sub>&#64;Misstery13</sub> | **12** | 37 | <sub>Ecuador</sub> |
 | 630 | [Josue Lopez](https://github.com/TryNeo) <sub>&#64;TryNeo</sub> | **12** | 37 | <sub>Ecuador</sub> |
 | 631 | [Lleroc](https://github.com/lleroc) <sub>&#64;lleroc</sub> | **12** | 36 | <sub>Ecuador</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,354 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,353 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 18 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

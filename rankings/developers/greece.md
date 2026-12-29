@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skorokithakis"><b>Stavros Korokithakis</b></a><br><sub>&#64;skorokithakis</sub></td>
 <td align="right"><b>953</b></td>
-<td align="right">311</td>
+<td align="right">312</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/gr33kurious"><img src="https://avatars.githubusercontent.com/u/187106256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gr33kurious"><b>Nikolaï Korolkov</b></a><br><sub>&#64;gr33kurious</sub></td>
-<td align="right"><b>820</b></td>
+<td align="right"><b>817</b></td>
 <td align="right">8</td>
 <td><sub>Ioannina (Ελλάδα)</sub></td>
 </tr>

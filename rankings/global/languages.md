@@ -28,7 +28,7 @@ Every ranked repository grouped by its primary language.
 | 7 | **Rust** | 833 | ██ | 3.2M | 188 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
 | 8 | **Go** | 821 | ██ | 3.6M | 187 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
 | 9 | **C#** | 805 | █▉ | 1.3M | 198 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
-| 10 | **C++** | 771 | █▉ | 2.1M | 206 | <a href="https://github.com/electron/electron">electron/electron</a> |
+| 10 | **C++** | 770 | █▉ | 2.1M | 206 | <a href="https://github.com/electron/electron">electron/electron</a> |
 | 11 | **Shell** | 616 | █▌ | 1.9M | 209 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
 | 12 | **C** | 605 | █▌ | 1.7M | 199 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
 | 13 | **Dart** | 599 | █▍ | 398k | 135 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
@@ -217,7 +217,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>C++</b> — 771 repositories · ★ 2.1M</summary>
+<summary><b>C++</b> — 770 repositories · ★ 2.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |

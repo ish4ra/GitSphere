@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Mardo-k12"><img src="https://avatars.githubusercontent.com/u/193703333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mardo-k12"><b>Mardo</b></a><br><sub>&#64;Mardo-k12</sub></td>
-<td align="right"><b>695</b></td>
+<td align="right"><b>692</b></td>
 <td align="right">10</td>
 <td><sub>kinshasa</sub></td>
 </tr>
@@ -893,7 +893,7 @@
 | 251 | [Israel CHIZUNGU](https://github.com/chiztechnology) <sub>&#64;chiztechnology</sub> | **11** | 61 | <sub>Kinshasa (DRC)</sub> |
 | 252 | [Judel Fintch](https://github.com/judelFintch) <sub>&#64;judelFintch</sub> | **11** | 51 | <sub>RDC, Lubumbashi</sub> |
 | 253 | [Méshak Ahoka](https://github.com/Meshak-okonda) <sub>&#64;Meshak-okonda</sub> | **11** | 51 | <sub>KINSHASA, DRC.</sub> |
-| 254 | [Daniel Mwamba](https://github.com/DanielMwamba) <sub>&#64;DanielMwamba</sub> | **11** | 48 | <sub>Kinshasa DRC</sub> |
+| 254 | [Daniel Mwamba](https://github.com/DanielMwamba) <sub>&#64;DanielMwamba</sub> | **11** | 49 | <sub>Kinshasa DRC</sub> |
 | 255 | [Trigo](https://github.com/TrigoYodila) <sub>&#64;TrigoYodila</sub> | **11** | 47 | <sub>Kinshasa</sub> |
 | 256 | [Daniel RUBANGO](https://github.com/danielrubango) <sub>&#64;danielrubango</sub> | **11** | 43 | <sub>Kinshasa</sub> |
 | 257 | [KATUMBA TCHIBAMBE ALPHONSE](https://github.com/Alphonse243) <sub>&#64;Alphonse243</sub> | **11** | 34 | <sub>Goma / kisangani</sub> |
@@ -1218,9 +1218,9 @@
 | 568 | [Victor Kadiata](https://github.com/vick25) <sub>&#64;vick25</sub> | **3** | 61 | <sub>Kinshasa / DR Congo</sub> |
 | 569 | [israel mavu](https://github.com/Mavuisra) <sub>&#64;Mavuisra</sub> | **3** | 60 | <sub>Kinshasa</sub> |
 | 570 | [Tshims](https://github.com/Bentshims) <sub>&#64;Bentshims</sub> | **3** | 51 | <sub>DRC, Haut-Katanga, Lubumbashi</sub> |
-| 571 | [Manassé&#95;TSHITENGA](https://github.com/Tshimsnam) <sub>&#64;Tshimsnam</sub> | **3** | 50 | <sub>kinshasa</sub> |
-| 572 | [Kevin Olenga](https://github.com/kevinolenga) <sub>&#64;kevinolenga</sub> | **3** | 48 | <sub>lubumbashi, DRC</sub> |
-| 573 | [Nisan-Galilee-Kazadi](https://github.com/Nisan-Galilee-Kazadi) <sub>&#64;Nisan-Galilee-Kazadi</sub> | **3** | 48 | <sub>Democratic Republic of the Congo</sub> |
+| 571 | [Nisan-Galilee-Kazadi](https://github.com/Nisan-Galilee-Kazadi) <sub>&#64;Nisan-Galilee-Kazadi</sub> | **3** | 50 | <sub>Democratic Republic of the Congo</sub> |
+| 572 | [Manassé&#95;TSHITENGA](https://github.com/Tshimsnam) <sub>&#64;Tshimsnam</sub> | **3** | 50 | <sub>kinshasa</sub> |
+| 573 | [Kevin Olenga](https://github.com/kevinolenga) <sub>&#64;kevinolenga</sub> | **3** | 48 | <sub>lubumbashi, DRC</sub> |
 | 574 | [MediKings](https://github.com/MediKings) <sub>&#64;MediKings</sub> | **3** | 45 | <sub>Kinshasa, RDC</sub> |
 | 575 | [Kyria Matondo](https://github.com/kyriamatondo) <sub>&#64;kyriamatondo</sub> | **3** | 40 | <sub>Kinshasa</sub> |
 | 576 | [FRANCK KASONGO](https://github.com/Franckkasongo15) <sub>&#64;Franckkasongo15</sub> | **3** | 38 | <sub>lubumbashi</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,750 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,748 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

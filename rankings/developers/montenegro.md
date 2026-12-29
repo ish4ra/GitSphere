@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Master Margo](https://github.com/MasterMargo) <sub>&#64;MasterMargo</sub> | **17** | 6 | <sub>Montenegro</sub> |
-| 102 | [Poligon](https://github.com/Poligoning) <sub>&#64;Poligoning</sub> | **17** | 2 | <sub>Montenegro</sub> |
+| 102 | [Poligon](https://github.com/Poligoning) <sub>&#64;Poligoning</sub> | **17** | 3 | <sub>Montenegro</sub> |
 | 103 | [Aleksa Vujosevic](https://github.com/AleksaVu) <sub>&#64;AleksaVu</sub> | **17** | 0 | <sub>Podgorica, Montenegro</sub> |
 | 104 | [Max Kramarenko](https://github.com/McSim85) <sub>&#64;McSim85</sub> | **16** | 40 | <sub>Montenegro</sub> |
 | 105 | [İbrahim İbrahimli](https://github.com/ibrahimibrahimli) <sub>&#64;ibrahimibrahimli</sub> | **16** | 12 | <sub>Podgorica, Montenegro</sub> |

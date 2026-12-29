@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:14:57.937Z",
 "terms": {"count":169,"fingerprint":"169:a9a09a29"},
-"termIndex": 34,
-"specIndex": 0,
-"active": {"term":"Jinja","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-29T10:23:04.694Z","stats":{"pages":1}},
+"termIndex": 36,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":451,"pages":362,"accounts":11326},
-"updatedAt": "2026-12-29T10:23:04.694Z"
+"stats": {"requests":457,"pages":368,"accounts":11407},
+"updatedAt": "2026-12-29T12:19:50.577Z"
 }

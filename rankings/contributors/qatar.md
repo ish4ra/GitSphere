@@ -1003,20 +1003,20 @@
 | 167 | [Haci Murat Yaman](https://github.com/muratyaman) <sub>&#64;muratyaman</sub> | **117** | 95 | 19 | 0 | 0 |
 | 168 | [Mohammed Ziyan](https://github.com/mhdziyan6) <sub>&#64;mhdziyan6</sub> | **116** | 92 | 21 | 0 | 0 |
 | 169 | [Syed Saqlain](https://github.com/syedsaqlain34) <sub>&#64;syedsaqlain34</sub> | **115** | 103 | 0 | 0 | 3 |
-| 170 | [Behram Khattak](https://github.com/Behram-Khattak) <sub>&#64;Behram-Khattak</sub> | **114** | 92 | 17 | 0 | 0 |
-| 171 | [Muhammad Hamza Khalid](https://github.com/m-hamzak) <sub>&#64;m-hamzak</sub> | **113** | 104 | 4 | 0 | 0 |
-| 172 | [Amr Deyab](https://github.com/amrsaiddeyab) <sub>&#64;amrsaiddeyab</sub> | **113** | 102 | 0 | 0 | 0 |
-| 173 | [Joshua Shalim](https://github.com/JoshuaShalim) <sub>&#64;JoshuaShalim</sub> | **113** | 94 | 16 | 0 | 0 |
-| 174 | [Naz](https://github.com/meetnazreen) <sub>&#64;meetnazreen</sub> | **112** | 111 | 0 | 0 | 0 |
-| 175 | [Faheem Mohammed Shabeer](https://github.com/itsfaheem234) <sub>&#64;itsfaheem234</sub> | **112** | 107 | 0 | 0 | 0 |
-| 176 | [Mohammad Salih](https://github.com/mohammadsalih0) <sub>&#64;mohammadsalih0</sub> | **112** | 106 | 0 | 0 | 0 |
-| 177 | [Sanele Ayanda Ndebele](https://github.com/Santshoe) <sub>&#64;Santshoe</sub> | **112** | 99 | 0 | 0 | 0 |
-| 178 | [Khalid Rashad](https://github.com/Khaldosh249) <sub>&#64;Khaldosh249</sub> | **111** | 99 | 7 | 0 | 0 |
-| 179 | [M. Asif Khan](https://github.com/asifmkhan) <sub>&#64;asifmkhan</sub> | **109** | 108 | 0 | 0 | 0 |
-| 180 | [Mujtaba Shahid](https://github.com/mujii974) <sub>&#64;mujii974</sub> | **109** | 89 | 4 | 1 | 0 |
-| 181 | [Bara&#39; Al Omari](https://github.com/BaraAlOmari) <sub>&#64;BaraAlOmari</sub> | **108** | 101 | 1 | 0 | 0 |
-| 182 | [Ikram Boukhelif](https://github.com/bk-ikram) <sub>&#64;bk-ikram</sub> | **108** | 96 | 0 | 0 | 0 |
-| 183 | [Shriyansh Pattanayak](https://github.com/Shriyansh-24) <sub>&#64;Shriyansh-24</sub> | **107** | 99 | 0 | 0 | 0 |
+| 170 | [Muhammad Hamza Khalid](https://github.com/m-hamzak) <sub>&#64;m-hamzak</sub> | **113** | 104 | 4 | 0 | 0 |
+| 171 | [Amr Deyab](https://github.com/amrsaiddeyab) <sub>&#64;amrsaiddeyab</sub> | **113** | 102 | 0 | 0 | 0 |
+| 172 | [Joshua Shalim](https://github.com/JoshuaShalim) <sub>&#64;JoshuaShalim</sub> | **113** | 94 | 16 | 0 | 0 |
+| 173 | [Naz](https://github.com/meetnazreen) <sub>&#64;meetnazreen</sub> | **112** | 111 | 0 | 0 | 0 |
+| 174 | [Faheem Mohammed Shabeer](https://github.com/itsfaheem234) <sub>&#64;itsfaheem234</sub> | **112** | 107 | 0 | 0 | 0 |
+| 175 | [Mohammad Salih](https://github.com/mohammadsalih0) <sub>&#64;mohammadsalih0</sub> | **112** | 106 | 0 | 0 | 0 |
+| 176 | [Sanele Ayanda Ndebele](https://github.com/Santshoe) <sub>&#64;Santshoe</sub> | **112** | 99 | 0 | 0 | 0 |
+| 177 | [Khalid Rashad](https://github.com/Khaldosh249) <sub>&#64;Khaldosh249</sub> | **111** | 99 | 7 | 0 | 0 |
+| 178 | [M. Asif Khan](https://github.com/asifmkhan) <sub>&#64;asifmkhan</sub> | **109** | 108 | 0 | 0 | 0 |
+| 179 | [Mujtaba Shahid](https://github.com/mujii974) <sub>&#64;mujii974</sub> | **109** | 89 | 4 | 1 | 0 |
+| 180 | [Bara&#39; Al Omari](https://github.com/BaraAlOmari) <sub>&#64;BaraAlOmari</sub> | **108** | 101 | 1 | 0 | 0 |
+| 181 | [Ikram Boukhelif](https://github.com/bk-ikram) <sub>&#64;bk-ikram</sub> | **108** | 96 | 0 | 0 | 0 |
+| 182 | [Shriyansh Pattanayak](https://github.com/Shriyansh-24) <sub>&#64;Shriyansh-24</sub> | **107** | 99 | 0 | 0 | 0 |
+| 183 | [Behram Khattak](https://github.com/Behram-Khattak) <sub>&#64;Behram-Khattak</sub> | **107** | 86 | 17 | 0 | 0 |
 | 184 | [Jubayer Hossain](https://github.com/sojibjubayer) <sub>&#64;sojibjubayer</sub> | **106** | 94 | 0 | 0 | 0 |
 | 185 | [Ali Saleh](https://github.com/ali-a-saleh) <sub>&#64;ali-a-saleh</sub> | **105** | 100 | 0 | 0 | 0 |
 | 186 | [Danish Malik](https://github.com/cyanide9102) <sub>&#64;cyanide9102</sub> | **104** | 99 | 0 | 0 | 0 |
@@ -1862,7 +1862,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,434 of 1,458 discovered developers (24 awaiting measurement).
+- **Measured:** 1,436 of 1,458 discovered developers (22 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 21 Dec 2026.

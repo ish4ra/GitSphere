@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/PCrnjak"><img src="https://avatars.githubusercontent.com/u/30388414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PCrnjak"><b>Source Robotics</b></a><br><sub>&#64;PCrnjak</sub></td>
-<td align="right"><b>994</b></td>
+<td align="right"><b>995</b></td>
 <td align="right">40</td>
 <td><sub>Croatia, Zagreb</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/josip0920-zz"><img src="https://avatars.githubusercontent.com/u/90056738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josip0920-zz"><b>Josip Neretljak</b></a><br><sub>&#64;josip0920-zz</sub></td>
-<td align="right"><b>818</b></td>
+<td align="right"><b>813</b></td>
 <td align="right">31</td>
 <td><sub>Rijeka, Croatia</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/dottyboy"><img src="https://avatars.githubusercontent.com/u/15633926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottyboy"><b>Dottyboy</b></a><br><sub>&#64;dottyboy</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">33</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,193 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,194 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 36 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

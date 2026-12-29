@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/geobarrod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geobarrod/KDE-Services"><b>geobarrod/KDE-Services</b></a><br><sub>Full features for Dolphin&#39;s (File Manager) right click contextual menu on KDE Plasma 6. Specially designed for OS based…</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">21</td>
 <td>Shell</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 26 | ████████ | 1.1k | #4 <a href="https://github.com/gia-uh/autogoal">gia-uh/autogoal</a> |
-| Shell | 8 | ██▌ | 313 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
+| Shell | 8 | ██▌ | 312 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
 | TypeScript | 7 | ██▏ | 200 | #22 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
 | JavaScript | 7 | ██▏ | 196 | #28 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
 | Rust | 6 | █▉ | 603 | #3 <a href="https://github.com/sdleffler/tarpit-rs">sdleffler/tarpit-rs</a> |

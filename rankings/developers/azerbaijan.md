@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/qafaraz"><img src="https://avatars.githubusercontent.com/u/135150451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qafaraz"><b>Qafar Qəmbərzadə</b></a><br><sub>&#64;qafaraz</sub></td>
-<td align="right"><b>730</b></td>
+<td align="right"><b>722</b></td>
 <td align="right">35</td>
 <td><sub>Azerbaijan baku</sub></td>
 </tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/uluQulu"><img src="https://avatars.githubusercontent.com/u/33269249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uluQulu"><b>Shahriyar Guliyev</b></a><br><sub>&#64;uluQulu</sub></td>
-<td align="right"><b>96</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">12</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -640,86 +640,86 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/jamieus"><img src="https://avatars.githubusercontent.com/u/89152828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamieus"><b>Jamila Agazada</b></a><br><sub>&#64;jamieus</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">0</td>
-<td><sub>Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/AliyevVilayat"><img src="https://avatars.githubusercontent.com/u/116623528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliyevVilayat"><b>AliyevVilayat</b></a><br><sub>&#64;AliyevVilayat</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">15</td>
 <td><sub>Baku</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/YunisAslan"><img src="https://avatars.githubusercontent.com/u/116701279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YunisAslan"><b>Yunis</b></a><br><sub>&#64;YunisAslan</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">13</td>
 <td><sub>Baku</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/nuriyesultanli"><img src="https://avatars.githubusercontent.com/u/178645857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nuriyesultanli"><b>Nuriye Sultanli</b></a><br><sub>&#64;nuriyesultanli</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">8</td>
 <td><sub>Baku</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/anaraydinli55"><img src="https://avatars.githubusercontent.com/u/109851305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anaraydinli55"><b>Anar Aydinli</b></a><br><sub>&#64;anaraydinli55</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">256</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Nagibaba"><img src="https://avatars.githubusercontent.com/u/22720833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nagibaba"><b>Babak Naghiyev</b></a><br><sub>&#64;Nagibaba</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">61</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/natighajiyev"><img src="https://avatars.githubusercontent.com/u/100693634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natighajiyev"><b>Natig Hajiyev</b></a><br><sub>&#64;natighajiyev</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">58</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/alidjanoff"><img src="https://avatars.githubusercontent.com/u/98102144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alidjanoff"><b>Tarlan Alijanov</b></a><br><sub>&#64;alidjanoff</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">34</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/javidselimov"><img src="https://avatars.githubusercontent.com/u/44189780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javidselimov"><b>Javid Z Salimov</b></a><br><sub>&#64;javidselimov</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">86</td>
 <td><sub>Azerbaijan,Baku</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/elvinyeka"><img src="https://avatars.githubusercontent.com/u/64169101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elvinyeka"><b>Elvin Yekayev</b></a><br><sub>&#64;elvinyeka</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">47</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/aydanramazanli"><img src="https://avatars.githubusercontent.com/u/68549196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aydanramazanli"><b>Aydan Ramazanli</b></a><br><sub>&#64;aydanramazanli</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">44</td>
 <td><sub>Baku, Azeribaijan</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/saidsn"><img src="https://avatars.githubusercontent.com/u/107032485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saidsn"><b>Səid Nuraliyev</b></a><br><sub>&#64;saidsn</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">19</td>
+<td><sub>Baku</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/rovsen762"><img src="https://avatars.githubusercontent.com/u/63507773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rovsen762"><b>Rovshan Mammadli</b></a><br><sub>&#64;rovsen762</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">14</td>
 <td><sub>Baku</sub></td>
 </tr>
 </tbody>
@@ -732,16 +732,16 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Rovshan Mammadli](https://github.com/rovsen762) <sub>&#64;rovsen762</sub> | **85** | 14 | <sub>Baku</sub> |
-| 102 | [Elchin Orujov](https://github.com/Elorucov) <sub>&#64;Elorucov</sub> | **84** | 68 | <sub>Baku, Azerbaijan</sub> |
-| 103 | [Karim Mirzaguliyev](https://github.com/k4rimDev) <sub>&#64;k4rimDev</sub> | **84** | 68 | <sub>Baku</sub> |
-| 104 | [Huseyn Hajiyev](https://github.com/computerbox124) <sub>&#64;computerbox124</sub> | **84** | 53 | <sub>Azerbaijan, Baku</sub> |
-| 105 | [Azer Sadykhzadeh](https://github.com/Sadykhzadeh) <sub>&#64;Sadykhzadeh</sub> | **84** | 29 | <sub>Baku, Azerbaijan</sub> |
-| 106 | [Muhammedali Azimov](https://github.com/Muhammedali-Azimov) <sub>&#64;Muhammedali-Azimov</sub> | **84** | 9 | <sub>Azerbaijan, Baku</sub> |
-| 107 | [The Legend](https://github.com/ravi-hamidov) <sub>&#64;ravi-hamidov</sub> | **81** | 14 | <sub>Baku, Azerbaijan</sub> |
-| 108 | [Jeyhun Jeyhunzade](https://github.com/jeyhunjeyhunzade) <sub>&#64;jeyhunjeyhunzade</sub> | **80** | 98 | <sub>Baku, Azerbaijan</sub> |
-| 109 | [Khayal](https://github.com/Yediyarov) <sub>&#64;Yediyarov</sub> | **80** | 27 | <sub>Azerbaijan,Baku</sub> |
-| 110 | [churchy](https://github.com/nicefaa6waa) <sub>&#64;nicefaa6waa</sub> | **80** | 12 | <sub>Azerbaijan</sub> |
+| 101 | [Elchin Orujov](https://github.com/Elorucov) <sub>&#64;Elorucov</sub> | **84** | 68 | <sub>Baku, Azerbaijan</sub> |
+| 102 | [Karim Mirzaguliyev](https://github.com/k4rimDev) <sub>&#64;k4rimDev</sub> | **84** | 68 | <sub>Baku</sub> |
+| 103 | [Huseyn Hajiyev](https://github.com/computerbox124) <sub>&#64;computerbox124</sub> | **84** | 53 | <sub>Azerbaijan, Baku</sub> |
+| 104 | [Azer Sadykhzadeh](https://github.com/Sadykhzadeh) <sub>&#64;Sadykhzadeh</sub> | **84** | 29 | <sub>Baku, Azerbaijan</sub> |
+| 105 | [Muhammedali Azimov](https://github.com/Muhammedali-Azimov) <sub>&#64;Muhammedali-Azimov</sub> | **84** | 9 | <sub>Azerbaijan, Baku</sub> |
+| 106 | [The Legend](https://github.com/ravi-hamidov) <sub>&#64;ravi-hamidov</sub> | **81** | 14 | <sub>Baku, Azerbaijan</sub> |
+| 107 | [Jeyhun Jeyhunzade](https://github.com/jeyhunjeyhunzade) <sub>&#64;jeyhunjeyhunzade</sub> | **80** | 98 | <sub>Baku, Azerbaijan</sub> |
+| 108 | [Khayal](https://github.com/Yediyarov) <sub>&#64;Yediyarov</sub> | **80** | 27 | <sub>Azerbaijan,Baku</sub> |
+| 109 | [churchy](https://github.com/nicefaa6waa) <sub>&#64;nicefaa6waa</sub> | **80** | 12 | <sub>Azerbaijan</sub> |
+| 110 | [Jamila Agazada](https://github.com/jamieus) <sub>&#64;jamieus</sub> | **80** | 0 | <sub>Azerbaijan</sub> |
 | 111 | [Idris Shabanli](https://github.com/idrissabanli) <sub>&#64;idrissabanli</sub> | **78** | 98 | <sub>Baku, Azerbaijan</sub> |
 | 112 | [Alvin Ahmadov](https://github.com/alvinahmadov) <sub>&#64;alvinahmadov</sub> | **78** | 25 | <sub>Baku</sub> |
 | 113 | [Danis](https://github.com/Voctl) <sub>&#64;Voctl</sub> | **77** | 61 | <sub>Azerbaijan</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,116 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,290 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

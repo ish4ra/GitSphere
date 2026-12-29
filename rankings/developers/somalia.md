@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 908</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 909</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/CanoGel"><img src="https://avatars.githubusercontent.com/u/190362716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CanoGel"><b>Ahmad Isse Farah</b></a><br><sub>&#64;CanoGel</sub></td>
-<td align="right"><b>780</b></td>
+<td align="right"><b>779</b></td>
 <td align="right">22</td>
 <td><sub>Mogadishu</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rihhanna"><img src="https://avatars.githubusercontent.com/u/135016746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rihhanna"><b>Rehana Hassan Muhumed</b></a><br><sub>&#64;rihhanna</sub></td>
-<td align="right"><b>675</b></td>
+<td align="right"><b>668</b></td>
 <td align="right">58</td>
 <td><sub>Hargeisa/Somaliland</sub></td>
 </tr>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/yousumohamed"><img src="https://avatars.githubusercontent.com/u/158146306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousumohamed"><b>Yousuf Mohamed</b></a><br><sub>&#64;yousumohamed</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">47</td>
+<td><sub>somalia</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/sadia-webdev"><img src="https://avatars.githubusercontent.com/u/198763207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadia-webdev"><b>Sadiya Mahamoud</b></a><br><sub>&#64;sadia-webdev</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">29</td>
 <td><sub>Laascaanood, Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Hasina-Mohamed"><img src="https://avatars.githubusercontent.com/u/99988121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hasina-Mohamed"><b>Hasina Goosaar</b></a><br><sub>&#64;Hasina-Mohamed</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">23</td>
 <td><sub>Mogadishu, Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/TheAbdusalam"><img src="https://avatars.githubusercontent.com/u/54431757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheAbdusalam"><b>Abdisalam mahamed abdulqadir</b></a><br><sub>&#64;TheAbdusalam</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">20</td>
 <td><sub>Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/yousumohamed"><img src="https://avatars.githubusercontent.com/u/158146306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousumohamed"><b>Yousuf Mohamed</b></a><br><sub>&#64;yousumohamed</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">47</td>
-<td><sub>somalia</sub></td>
 </tr>
 </tbody>
 </table>

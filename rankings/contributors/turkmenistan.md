@@ -954,13 +954,13 @@
 | 118 | [Suxanoff](https://github.com/The-Suhan) <sub>&#64;The-Suhan</sub> | **44** | 42 | 0 | 0 | 0 |
 | 119 | [Jasur Babajanow](https://github.com/jasurbabajanow) <sub>&#64;jasurbabajanow</sub> | **44** | 40 | 0 | 0 | 0 |
 | 120 | [Raj Ilyas](https://github.com/RajabovIlyas) <sub>&#64;RajabovIlyas</sub> | **44** | 39 | 1 | 0 | 0 |
-| 121 | [Dragon-LV](https://github.com/Dragon-0609) <sub>&#64;Dragon-0609</sub> | **44** | 38 | 0 | 0 | 2 |
-| 122 | [Dowran Rowshenow](https://github.com/DowranRowshenow) <sub>&#64;DowranRowshenow</sub> | **43** | 37 | 2 | 0 | 0 |
-| 123 | [Salarov Dayanch Kemalovich](https://github.com/Dayanch437) <sub>&#64;Dayanch437</sub> | **43** | 34 | 4 | 0 | 0 |
-| 124 | [Kerim Myratlyyev](https://github.com/Kerim-Myratlyev) <sub>&#64;Kerim-Myratlyev</sub> | **41** | 31 | 4 | 0 | 2 |
-| 125 | [Selim Gandymov](https://github.com/sgandymov) <sub>&#64;sgandymov</sub> | **41** | 30 | 5 | 1 | 2 |
-| 126 | [JB5621](https://github.com/JB5621) <sub>&#64;JB5621</sub> | **41** | 22 | 0 | 0 | 0 |
-| 127 | [Alibek Berdyyev](https://github.com/Alibek-Berdyyev) <sub>&#64;Alibek-Berdyyev</sub> | **40** | 36 | 0 | 0 | 0 |
+| 121 | [Dowran Rowshenow](https://github.com/DowranRowshenow) <sub>&#64;DowranRowshenow</sub> | **43** | 37 | 2 | 0 | 0 |
+| 122 | [Salarov Dayanch Kemalovich](https://github.com/Dayanch437) <sub>&#64;Dayanch437</sub> | **43** | 34 | 4 | 0 | 0 |
+| 123 | [Kerim Myratlyyev](https://github.com/Kerim-Myratlyev) <sub>&#64;Kerim-Myratlyev</sub> | **41** | 31 | 4 | 0 | 2 |
+| 124 | [Selim Gandymov](https://github.com/sgandymov) <sub>&#64;sgandymov</sub> | **41** | 30 | 5 | 1 | 2 |
+| 125 | [JB5621](https://github.com/JB5621) <sub>&#64;JB5621</sub> | **41** | 22 | 0 | 0 | 0 |
+| 126 | [Alibek Berdyyev](https://github.com/Alibek-Berdyyev) <sub>&#64;Alibek-Berdyyev</sub> | **40** | 36 | 0 | 0 | 0 |
+| 127 | [Dragon-LV](https://github.com/Dragon-0609) <sub>&#64;Dragon-0609</sub> | **40** | 35 | 0 | 0 | 2 |
 | 128 | [MaximTechIT](https://github.com/MaximTechIT) <sub>&#64;MaximTechIT</sub> | **37** | 31 | 0 | 0 | 0 |
 | 129 | [Seyit-design](https://github.com/Seyit-design) <sub>&#64;Seyit-design</sub> | **37** | 26 | 1 | 0 | 0 |
 | 130 | [Azat Muhammetamanov](https://github.com/azatmuhammetamanov01) <sub>&#64;azatmuhammetamanov01</sub> | **37** | 18 | 2 | 0 | 0 |

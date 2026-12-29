@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/rafael0907"><img src="https://avatars.githubusercontent.com/u/66726675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafael0907"><b>Rafael</b></a><br><sub>&#64;rafael0907</sub></td>
-<td align="right"><b>1,022</b></td>
+<td align="right"><b>1,033</b></td>
 <td align="right">7</td>
 <td><sub>Prague, CZ</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/vrana"><img src="https://avatars.githubusercontent.com/u/117453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vrana"><b>Jakub Vrána</b></a><br><sub>&#64;vrana</sub></td>
-<td align="right"><b>882</b></td>
+<td align="right"><b>884</b></td>
 <td align="right">223</td>
 <td><sub>Praha, Czechia</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ondrejmirtes"><img src="https://avatars.githubusercontent.com/u/104888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ondrejmirtes"><b>Ondřej Mirtes</b></a><br><sub>&#64;ondrejmirtes</sub></td>
-<td align="right"><b>849</b></td>
+<td align="right"><b>850</b></td>
 <td align="right">203</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/hrosicka"><img src="https://avatars.githubusercontent.com/u/121038274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrosicka"><b>Hana Robovska</b></a><br><sub>&#64;hrosicka</sub></td>
-<td align="right"><b>733</b></td>
+<td align="right"><b>726</b></td>
 <td align="right">62</td>
 <td><sub>Czech Republic</sub></td>
 </tr>
@@ -221,8 +221,8 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/Lomien007"><img src="https://avatars.githubusercontent.com/u/64428641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lomien007"><b>Roman Hudec</b></a><br><sub>&#64;Lomien007</sub></td>
-<td align="right"><b>688</b></td>
-<td align="right">30</td>
+<td align="right"><b>689</b></td>
+<td align="right">32</td>
 <td><sub>Brno, Czech Republic</sub></td>
 </tr>
 <tr>
@@ -1034,10 +1034,10 @@
 | 392 | [Hosu](https://github.com/hosu-kim) <sub>&#64;hosu-kim</sub> | **96** | 42 | <sub>Prague, Czech Republic</sub> |
 | 393 | [David Šabata](https://github.com/david-sabata) <sub>&#64;david-sabata</sub> | **96** | 25 | <sub>Brno, Czech Republic</sub> |
 | 394 | [Viacheslav Kroilov](https://github.com/metopa) <sub>&#64;metopa</sub> | **96** | 22 | <sub>Prague, Czech Republic</sub> |
-| 395 | [Jay Michalska](https://github.com/hellcp) <sub>&#64;hellcp</sub> | **95** | 49 | <sub>Prague, Czechia</sub> |
-| 396 | [Aleksei Kuzmin](https://github.com/alexeykuzmin) <sub>&#64;alexeykuzmin</sub> | **95** | 36 | <sub>Prague, Czech Republic</sub> |
-| 397 | [Petr Sloup](https://github.com/petrsloup) <sub>&#64;petrsloup</sub> | **95** | 7 | <sub>Czech Republic</sub> |
-| 398 | [Locoloader](https://github.com/locoloader) <sub>&#64;locoloader</sub> | **95** | 2 | <sub>Prague</sub> |
+| 395 | [Locoloader](https://github.com/locoloader) <sub>&#64;locoloader</sub> | **96** | 2 | <sub>Prague</sub> |
+| 396 | [Jay Michalska](https://github.com/hellcp) <sub>&#64;hellcp</sub> | **95** | 49 | <sub>Prague, Czechia</sub> |
+| 397 | [Aleksei Kuzmin](https://github.com/alexeykuzmin) <sub>&#64;alexeykuzmin</sub> | **95** | 36 | <sub>Prague, Czech Republic</sub> |
+| 398 | [Petr Sloup](https://github.com/petrsloup) <sub>&#64;petrsloup</sub> | **95** | 7 | <sub>Czech Republic</sub> |
 | 399 | [Ondřej Plátek](https://github.com/oplatek) <sub>&#64;oplatek</sub> | **94** | 139 | <sub>Online; Prague, Czechia</sub> |
 | 400 | [Michal Stehlík](https://github.com/MichalStehlik) <sub>&#64;MichalStehlik</sub> | **94** | 108 | <sub>Liberec, Czechia</sub> |
 | 401 | [Adam Uhlíř](https://github.com/AuHau) <sub>&#64;AuHau</sub> | **94** | 93 | <sub>Prague, Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

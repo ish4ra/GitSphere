@@ -1011,25 +1011,25 @@
 | 175 | [Aleksandr Eleazer](https://github.com/aveleazer) <sub>&#64;aveleazer</sub> | **81** | 67 | 0 | 0 | 10 |
 | 176 | [Vit](https://github.com/TNSGXhosts) <sub>&#64;TNSGXhosts</sub> | **80** | 79 | 0 | 0 | 0 |
 | 177 | [Amer Hot](https://github.com/cbhud) <sub>&#64;cbhud</sub> | **80** | 74 | 3 | 0 | 0 |
-| 178 | [Vlado Lapchinsky](https://github.com/Hexj13) <sub>&#64;Hexj13</sub> | **80** | 32 | 48 | 0 | 0 |
-| 179 | [Marina Laletina](https://github.com/mlaletina95) <sub>&#64;mlaletina95</sub> | **79** | 7 | 56 | 1 | 15 |
-| 180 | [Danilo Milašević](https://github.com/YugoBond) <sub>&#64;YugoBond</sub> | **77** | 68 | 0 | 0 | 0 |
-| 181 | [Elena Danilina](https://github.com/elledanili) <sub>&#64;elledanili</sub> | **76** | 23 | 9 | 33 | 11 |
-| 182 | [Egor Miliukov](https://github.com/milukove) <sub>&#64;milukove</sub> | **75** | 69 | 2 | 0 | 0 |
-| 183 | [DKAtlas](https://github.com/danilokujacic) <sub>&#64;danilokujacic</sub> | **75** | 64 | 0 | 0 | 0 |
-| 184 | [Matija Mašanović](https://github.com/matijamasanovic) <sub>&#64;matijamasanovic</sub> | **74** | 63 | 0 | 0 | 0 |
-| 185 | [Leonid Melkozerov](https://github.com/danmerus) <sub>&#64;danmerus</sub> | **74** | 57 | 13 | 0 | 0 |
-| 186 | [Evgeniy Larin](https://github.com/JohnJoy665) <sub>&#64;JohnJoy665</sub> | **74** | 0 | 71 | 0 | 0 |
-| 187 | [Luka Jaredić](https://github.com/LukaJaredic) <sub>&#64;LukaJaredic</sub> | **73** | 26 | 36 | 5 | 3 |
-| 188 | [Vladimir Timofeev](https://github.com/vovkasm) <sub>&#64;vovkasm</sub> | **72** | 65 | 3 | 0 | 0 |
-| 189 | [Mariya](https://github.com/MariyaShusharina) <sub>&#64;MariyaShusharina</sub> | **72** | 62 | 4 | 0 | 3 |
-| 190 | [Irina Shafeeva](https://github.com/IrinaShafeeva) <sub>&#64;IrinaShafeeva</sub> | **70** | 68 | 0 | 0 | 0 |
-| 191 | [Pronin Anton](https://github.com/Nightw0rk) <sub>&#64;Nightw0rk</sub> | **70** | 49 | 17 | 1 | 0 |
-| 192 | [Oleg Koval](https://github.com/olegkoval) <sub>&#64;olegkoval</sub> | **69** | 66 | 0 | 1 | 0 |
-| 193 | [thisisgreathill](https://github.com/thisisgreathill) <sub>&#64;thisisgreathill</sub> | **69** | 48 | 2 | 0 | 0 |
-| 194 | [Vuk B.](https://github.com/vuk-bez) <sub>&#64;vuk-bez</sub> | **68** | 64 | 0 | 0 | 0 |
-| 195 | [HolyDiana](https://github.com/H0lyDiana) <sub>&#64;H0lyDiana</sub> | **68** | 62 | 0 | 0 | 0 |
-| 196 | [Poligon](https://github.com/Poligoning) <sub>&#64;Poligoning</sub> | **68** | 61 | 6 | 0 | 0 |
+| 178 | [Poligon](https://github.com/Poligoning) <sub>&#64;Poligoning</sub> | **80** | 66 | 12 | 0 | 0 |
+| 179 | [Vlado Lapchinsky](https://github.com/Hexj13) <sub>&#64;Hexj13</sub> | **80** | 32 | 48 | 0 | 0 |
+| 180 | [Marina Laletina](https://github.com/mlaletina95) <sub>&#64;mlaletina95</sub> | **79** | 7 | 56 | 1 | 15 |
+| 181 | [Danilo Milašević](https://github.com/YugoBond) <sub>&#64;YugoBond</sub> | **77** | 68 | 0 | 0 | 0 |
+| 182 | [Elena Danilina](https://github.com/elledanili) <sub>&#64;elledanili</sub> | **76** | 23 | 9 | 33 | 11 |
+| 183 | [Egor Miliukov](https://github.com/milukove) <sub>&#64;milukove</sub> | **75** | 69 | 2 | 0 | 0 |
+| 184 | [DKAtlas](https://github.com/danilokujacic) <sub>&#64;danilokujacic</sub> | **75** | 64 | 0 | 0 | 0 |
+| 185 | [Matija Mašanović](https://github.com/matijamasanovic) <sub>&#64;matijamasanovic</sub> | **74** | 63 | 0 | 0 | 0 |
+| 186 | [Leonid Melkozerov](https://github.com/danmerus) <sub>&#64;danmerus</sub> | **74** | 57 | 13 | 0 | 0 |
+| 187 | [Evgeniy Larin](https://github.com/JohnJoy665) <sub>&#64;JohnJoy665</sub> | **74** | 0 | 71 | 0 | 0 |
+| 188 | [Luka Jaredić](https://github.com/LukaJaredic) <sub>&#64;LukaJaredic</sub> | **73** | 26 | 36 | 5 | 3 |
+| 189 | [Vladimir Timofeev](https://github.com/vovkasm) <sub>&#64;vovkasm</sub> | **72** | 65 | 3 | 0 | 0 |
+| 190 | [Mariya](https://github.com/MariyaShusharina) <sub>&#64;MariyaShusharina</sub> | **72** | 62 | 4 | 0 | 3 |
+| 191 | [Irina Shafeeva](https://github.com/IrinaShafeeva) <sub>&#64;IrinaShafeeva</sub> | **70** | 68 | 0 | 0 | 0 |
+| 192 | [Pronin Anton](https://github.com/Nightw0rk) <sub>&#64;Nightw0rk</sub> | **70** | 49 | 17 | 1 | 0 |
+| 193 | [Oleg Koval](https://github.com/olegkoval) <sub>&#64;olegkoval</sub> | **69** | 66 | 0 | 1 | 0 |
+| 194 | [thisisgreathill](https://github.com/thisisgreathill) <sub>&#64;thisisgreathill</sub> | **69** | 48 | 2 | 0 | 0 |
+| 195 | [Vuk B.](https://github.com/vuk-bez) <sub>&#64;vuk-bez</sub> | **68** | 64 | 0 | 0 | 0 |
+| 196 | [HolyDiana](https://github.com/H0lyDiana) <sub>&#64;H0lyDiana</sub> | **68** | 62 | 0 | 0 | 0 |
 | 197 | [Aleksandar Dlabač](https://github.com/adlabac) <sub>&#64;adlabac</sub> | **66** | 63 | 0 | 0 | 0 |
 | 198 | [LooNuH](https://github.com/LooNuH-dev) <sub>&#64;LooNuH-dev</sub> | **66** | 60 | 0 | 0 | 1 |
 | 199 | [Vladimir Ignatev](https://github.com/vladignatyev) <sub>&#64;vladignatyev</sub> | **66** | 47 | 4 | 0 | 4 |

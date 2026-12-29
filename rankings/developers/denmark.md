@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebLague"><b>Sebastian Lague</b></a><br><sub>&#64;SebLague</sub></td>
-<td align="right"><b>24,688</b></td>
+<td align="right"><b>24,687</b></td>
 <td align="right">93</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -193,15 +193,15 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/LunaTheFoxgirl"><img src="https://avatars.githubusercontent.com/u/7032834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LunaTheFoxgirl"><b>Luna</b></a><br><sub>&#64;LunaTheFoxgirl</sub></td>
-<td align="right"><b>975</b></td>
+<td align="right"><b>974</b></td>
 <td align="right">123</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/ilyamiro"><img src="https://avatars.githubusercontent.com/u/142908366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyamiro"><b>Illia Miroshnichenko</b></a><br><sub>&#64;ilyamiro</sub></td>
-<td align="right"><b>947</b></td>
-<td align="right">35</td>
+<td align="right"><b>949</b></td>
+<td align="right">38</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/ZahraHeydari"><img src="https://avatars.githubusercontent.com/u/15853759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZahraHeydari"><b>Z∆R∆</b></a><br><sub>&#64;ZahraHeydari</sub></td>
-<td align="right"><b>685</b></td>
+<td align="right"><b>683</b></td>
 <td align="right">18</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -816,7 +816,7 @@
 | 182 | [Mark Topper](https://github.com/marktopper) <sub>&#64;marktopper</sub> | **205** | 213 | <sub>Denmark / Copenhagen</sub> |
 | 183 | [Tobias Baunbæk Christensen](https://github.com/freeall) <sub>&#64;freeall</sub> | **205** | 95 | <sub>Copenhagen, Denmark</sub> |
 | 184 | [Peter Brinck](https://github.com/peterbrinck) <sub>&#64;peterbrinck</sub> | **205** | 30 | <sub>Denmark</sub> |
-| 185 | [Behzad Motaghi](https://github.com/Motaghi) <sub>&#64;Motaghi</sub> | **205** | 27 | <sub>Vejle, Denmark</sub> |
+| 185 | [Behzad Motaghi](https://github.com/Motaghi) <sub>&#64;Motaghi</sub> | **204** | 27 | <sub>Vejle, Denmark</sub> |
 | 186 | [Apoorva Joshi](https://github.com/ApoorvaJ) <sub>&#64;ApoorvaJ</sub> | **204** | 14 | <sub>Copenhagen</sub> |
 | 187 | [Ali Reza Khazali](https://github.com/khazali) <sub>&#64;khazali</sub> | **203** | 23 | <sub>Copenhagen, Denmark</sub> |
 | 188 | [Differential Machine Learning by Brian…](https://github.com/differential-machine-learning) <sub>&#64;differential-machine-learning</sub> | **203** | 2 | <sub>Copenhagen</sub> |
@@ -1154,15 +1154,15 @@
 | 504 | [Haegu Lee](https://github.com/benthebear93) <sub>&#64;benthebear93</sub> | **80** | 32 | <sub>SDU Robotics, Denmark</sub> |
 | 505 | [Kenneth Troldal Balslev](https://github.com/troldal) <sub>&#64;troldal</sub> | **80** | 28 | <sub>Nakskov, Denmark</sub> |
 | 506 | [Nicholas Schultz-Møller](https://github.com/nicholassm) <sub>&#64;nicholassm</sub> | **80** | 26 | <sub>Copenhagen, Denmark</sub> |
-| 507 | [Steffen D. Sommer](https://github.com/steffendsommer) <sub>&#64;steffendsommer</sub> | **80** | 6 | <sub>Copenhagen</sub> |
-| 508 | [Olga Safonova](https://github.com/olgasafonova) <sub>&#64;olgasafonova</sub> | **80** | 0 | <sub>Hørsholm</sub> |
-| 509 | [Chriztian Steinmeier](https://github.com/greystate) <sub>&#64;greystate</sub> | **79** | 174 | <sub>Aarhus, Denmark</sub> |
-| 510 | [Mohammad Bagher Ehtemam](https://github.com/MBehtemam) <sub>&#64;MBehtemam</sub> | **79** | 88 | <sub>Denmark</sub> |
-| 511 | [Esben Kran](https://github.com/esbenkc) <sub>&#64;esbenkc</sub> | **79** | 62 | <sub>Copenhagen, Denmark</sub> |
-| 512 | [Rasmus Rønn Nielsen](https://github.com/raroni) <sub>&#64;raroni</sub> | **79** | 53 | <sub>Denmark</sub> |
-| 513 | [Anders Fogh Eriksen](https://github.com/Fogh) <sub>&#64;Fogh</sub> | **79** | 17 | <sub>Denmark 🇩🇰</sub> |
-| 514 | [Erik Svensen](https://github.com/donsvensen) <sub>&#64;donsvensen</sub> | **79** | 16 | <sub>Copenhagen, Denmark</sub> |
-| 515 | [isoAdvector](https://github.com/isoAdvector) <sub>&#64;isoAdvector</sub> | **79** | 14 | <sub>Denmark</sub> |
+| 507 | [isoAdvector](https://github.com/isoAdvector) <sub>&#64;isoAdvector</sub> | **80** | 14 | <sub>Denmark</sub> |
+| 508 | [Steffen D. Sommer](https://github.com/steffendsommer) <sub>&#64;steffendsommer</sub> | **80** | 6 | <sub>Copenhagen</sub> |
+| 509 | [Olga Safonova](https://github.com/olgasafonova) <sub>&#64;olgasafonova</sub> | **80** | 0 | <sub>Hørsholm</sub> |
+| 510 | [Chriztian Steinmeier](https://github.com/greystate) <sub>&#64;greystate</sub> | **79** | 174 | <sub>Aarhus, Denmark</sub> |
+| 511 | [Mohammad Bagher Ehtemam](https://github.com/MBehtemam) <sub>&#64;MBehtemam</sub> | **79** | 88 | <sub>Denmark</sub> |
+| 512 | [Esben Kran](https://github.com/esbenkc) <sub>&#64;esbenkc</sub> | **79** | 62 | <sub>Copenhagen, Denmark</sub> |
+| 513 | [Rasmus Rønn Nielsen](https://github.com/raroni) <sub>&#64;raroni</sub> | **79** | 53 | <sub>Denmark</sub> |
+| 514 | [Anders Fogh Eriksen](https://github.com/Fogh) <sub>&#64;Fogh</sub> | **79** | 17 | <sub>Denmark 🇩🇰</sub> |
+| 515 | [Erik Svensen](https://github.com/donsvensen) <sub>&#64;donsvensen</sub> | **79** | 16 | <sub>Copenhagen, Denmark</sub> |
 | 516 | [Leonardo Barba Galani](https://github.com/leoGalani) <sub>&#64;leoGalani</sub> | **79** | 10 | <sub>Denmark</sub> |
 | 517 | [Sune Simonsen](https://github.com/sunesimonsen) <sub>&#64;sunesimonsen</sub> | **78** | 133 | <sub>Denmark</sub> |
 | 518 | [Anders Nissen](https://github.com/anissen) <sub>&#64;anissen</sub> | **78** | 109 | <sub>Aarhus, Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,432 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,430 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

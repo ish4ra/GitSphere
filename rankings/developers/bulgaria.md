@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov</sub></td>
-<td align="right"><b>21,922</b></td>
+<td align="right"><b>21,923</b></td>
 <td align="right">73</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/profjordanov"><img src="https://avatars.githubusercontent.com/u/17942836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/profjordanov"><b>Dr. Jordan Jordanov</b></a><br><sub>&#64;profjordanov</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">53</td>
 <td><sub>Varna, Bulgaria</sub></td>
 </tr>
@@ -843,9 +843,9 @@
 | 209 | [Darin Dimitrov](https://github.com/darind) <sub>&#64;darind</sub> | **100** | 9 | <sub>Sofia, Bulgaria</sub> |
 | 210 | [Pavel Atanasov](https://github.com/reo101) <sub>&#64;reo101</sub> | **99** | 120 | <sub>Sofia, Bulgaria</sub> |
 | 211 | [Stefan Dobrev](https://github.com/ligaz) <sub>&#64;ligaz</sub> | **99** | 74 | <sub>Sofia, Bulgaria</sub> |
-| 212 | [Kadir Yazadzhi](https://github.com/KadirYazadzhi) <sub>&#64;KadirYazadzhi</sub> | **99** | 22 | <sub>Bulgaria</sub> |
-| 213 | [Desislava Shunina](https://github.com/desiish) <sub>&#64;desiish</sub> | **99** | 17 | <sub>Sofia, Bulgaria</sub> |
-| 214 | [Ivan Ivanov](https://github.com/A4B5TQ) <sub>&#64;A4B5TQ</sub> | **99** | 16 | <sub>Sofia, Bulgaria</sub> |
+| 212 | [Desislava Shunina](https://github.com/desiish) <sub>&#64;desiish</sub> | **99** | 17 | <sub>Sofia, Bulgaria</sub> |
+| 213 | [Ivan Ivanov](https://github.com/A4B5TQ) <sub>&#64;A4B5TQ</sub> | **99** | 16 | <sub>Sofia, Bulgaria</sub> |
+| 214 | [Kadir Yazadzhi](https://github.com/KadirYazadzhi) <sub>&#64;KadirYazadzhi</sub> | **98** | 22 | <sub>Bulgaria</sub> |
 | 215 | [Raphaël Oester](https://github.com/raphoester) <sub>&#64;raphoester</sub> | **98** | 16 | <sub>Bulgaria</sub> |
 | 216 | [Alex Milanov](https://github.com/alex-milanov) <sub>&#64;alex-milanov</sub> | **97** | 163 | <sub>Sofia, Bulgaria</sub> |
 | 217 | [Lora Mitova](https://github.com/lorindi) <sub>&#64;lorindi</sub> | **97** | 15 | <sub>Bulgaria, Sofia</sub> |
@@ -855,7 +855,7 @@
 | 221 | [Maya Lekova](https://github.com/MayaLekova) <sub>&#64;MayaLekova</sub> | **96** | 42 | <sub>Sofia, Bulgaria</sub> |
 | 222 | [Housey](https://github.com/HouseBreaker) <sub>&#64;HouseBreaker</sub> | **96** | 36 | <sub>Sofia, Bulgaria</sub> |
 | 223 | [Filip Kolev](https://github.com/Filkolev) <sub>&#64;Filkolev</sub> | **96** | 17 | <sub>Sofia, Bulgaria</sub> |
-| 224 | [Pavel Penev](https://github.com/pavelpenev) <sub>&#64;pavelpenev</sub> | **96** | 15 | <sub>Sofia, Bulgaria</sub> |
+| 224 | [Pavel Penev](https://github.com/pavelpenev) <sub>&#64;pavelpenev</sub> | **96** | 16 | <sub>Sofia, Bulgaria</sub> |
 | 225 | [Rangel Ivanov](https://github.com/ironsteel) <sub>&#64;ironsteel</sub> | **95** | 88 | <sub>Plovdiv/Bulgaria</sub> |
 | 226 | [Petko Todorov](https://github.com/petko-todorov) <sub>&#64;petko-todorov</sub> | **95** | 44 | <sub>Burgas, Bulgaria</sub> |
 | 227 | [Georgi Kodinov](https://github.com/gkodinov) <sub>&#64;gkodinov</sub> | **95** | 10 | <sub>Plovdiv, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,9 +6,9 @@
 "terms": {"count":147,"fingerprint":"147:bf167182"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Austria","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-17T23:17:20Z","2025-02-22T01:50:05Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2022-02-22T13:06:17Z","2024-07-17T23:17:19Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-06T16:44:11Z","2022-02-22T13:06:16Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-06T16:44:10Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-11T09:28:21.097Z","stats":{"splits":48,"leaves":45,"pages":368}},
+"active": {"term":"Austria","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-17T23:17:20Z","2025-02-22T01:50:05Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2022-02-22T13:06:17Z","2024-07-17T23:17:19Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-06T16:44:11Z","2022-02-22T13:06:16Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-06T16:44:10Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-11T09:28:21.097Z","stats":{"splits":48,"leaves":45,"pages":374}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":416,"pages":368,"accounts":16950},
+"stats": {"requests":422,"pages":374,"accounts":17250},
 "updatedAt": "2026-12-11T09:28:21.097Z"
 }

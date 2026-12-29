@@ -656,6 +656,15 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/karneaud"><img src="https://avatars.githubusercontent.com/u/2140016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karneaud"><b>Kendall Arneaud</b></a><br><sub>&#64;karneaud · 20 followers</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">5</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">57</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/damain"><img src="https://avatars.githubusercontent.com/u/471247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damain"><b>Damain Joseph</b></a><br><sub>&#64;damain · 10 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">61</td>
@@ -664,22 +673,13 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Stars0-0"><img src="https://avatars.githubusercontent.com/u/85362134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stars0-0"><b>Kristan Martinez</b></a><br><sub>&#64;Stars0-0 · 0 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">51</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/karneaud"><img src="https://avatars.githubusercontent.com/u/2140016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karneaud"><b>Kendall Arneaud</b></a><br><sub>&#64;karneaud · 20 followers</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">53</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -746,19 +746,19 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/YehuCarrington"><img src="https://avatars.githubusercontent.com/u/25510172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YehuCarrington"><b>Yehu Carrington</b></a><br><sub>&#64;YehuCarrington · 0 followers</sub></td>
+<td><a href="https://github.com/marcstampfli"><img src="https://avatars.githubusercontent.com/u/2865654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcstampfli"><b>Marc Stämpfli</b></a><br><sub>&#64;marcstampfli · 6 followers</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">52</td>
-<td align="right">0</td>
+<td align="right">54</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/marcstampfli"><img src="https://avatars.githubusercontent.com/u/2865654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcstampfli"><b>Marc Stämpfli</b></a><br><sub>&#64;marcstampfli · 6 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">53</td>
-<td align="right">1</td>
+<td><a href="https://github.com/YehuCarrington"><img src="https://avatars.githubusercontent.com/u/25510172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YehuCarrington"><b>Yehu Carrington</b></a><br><sub>&#64;YehuCarrington · 0 followers</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">52</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1216,7 +1216,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **1,240** | #1 |
 | 🥈 | [Zetvue](https://github.com/Zetvue) <sub>&#64;Zetvue</sub> | **70** | #67 |
-| 🥉 | [Kendall Arneaud](https://github.com/karneaud) <sub>&#64;karneaud</sub> | **53** | #73 |
+| 🥉 | [Kendall Arneaud](https://github.com/karneaud) <sub>&#64;karneaud</sub> | **57** | #71 |
 | 4 | [Joseph Singh](https://github.com/joes9987) <sub>&#64;joes9987</sub> | **49** | #33 |
 | 5 | [Yuvraj Manoo](https://github.com/YuvrajM108) <sub>&#64;YuvrajM108</sub> | **45** | #83 |
 | 6 | [Satyaan Daniel Maharaj](https://github.com/SatyaanM) <sub>&#64;SatyaanM</sub> | **24** | #90 |

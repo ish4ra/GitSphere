@@ -737,15 +737,6 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/MrCocktail"><img src="https://avatars.githubusercontent.com/u/109545664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrCocktail"><b>Jean David Bruno</b></a><br><sub>&#64;MrCocktail · 8 followers</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">40</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/kendybichotte"><img src="https://avatars.githubusercontent.com/u/243031940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kendybichotte"><b>kendybichotte</b></a><br><sub>&#64;kendybichotte · 0 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">38</td>
@@ -754,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/DEVPRIMIS"><img src="https://avatars.githubusercontent.com/u/210495525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEVPRIMIS"><b>DsPrimis</b></a><br><sub>&#64;DEVPRIMIS · 318 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">43</td>
@@ -763,11 +754,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Alexim71"><img src="https://avatars.githubusercontent.com/u/147767414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexim71"><b>ALEXIMA Sanlove Eden</b></a><br><sub>&#64;Alexim71 · 2 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">40</td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/MrCocktail"><img src="https://avatars.githubusercontent.com/u/109545664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrCocktail"><b>Jean David Bruno</b></a><br><sub>&#64;MrCocktail · 8 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">36</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -908,19 +908,19 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/jtuckayo"><img src="https://avatars.githubusercontent.com/u/31755955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jtuckayo"><b>Julius Tuckayo</b></a><br><sub>&#64;jtuckayo · 10 followers</sub></td>
+<td><a href="https://github.com/upngsris"><img src="https://avatars.githubusercontent.com/u/272078031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/upngsris"><b>UPNG Science Research &amp; Innovation Society</b></a><br><sub>&#64;upngsris · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">13</td>
 <td align="right">0</td>
+<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/upngsris"><img src="https://avatars.githubusercontent.com/u/272078031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/upngsris"><b>UPNG Science Research &amp; Innovation Society</b></a><br><sub>&#64;upngsris · 0 followers</sub></td>
-<td align="right"><b>20</b></td>
+<td><a href="https://github.com/cliffordwhites"><img src="https://avatars.githubusercontent.com/u/145956094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliffordwhites"><b>Clifford Whites</b></a><br><sub>&#64;cliffordwhites · 0 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">15</td>
 <td align="right">0</td>
-<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -934,7 +934,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Clifford Whites](https://github.com/cliffordwhites) <sub>&#64;cliffordwhites</sub> | **19** | 15 | 0 | 0 | 0 |
+| 101 | [Julius Tuckayo](https://github.com/jtuckayo) <sub>&#64;jtuckayo</sub> | **19** | 13 | 0 | 0 | 0 |
 | 102 | [Embakai Tech Solutions](https://github.com/embakaitech) <sub>&#64;embakaitech</sub> | **19** | 12 | 0 | 0 | 0 |
 | 103 | [Mr Wisk&#39;ers](https://github.com/17175BonzBee) <sub>&#64;17175BonzBee</sub> | **19** | 3 | 0 | 0 | 0 |
 | 104 | [Alex Q](https://github.com/AlexQCryptids) <sub>&#64;AlexQCryptids</sub> | **18** | 18 | 0 | 0 | 0 |
@@ -1172,7 +1172,7 @@
 | 5 | [Melky Warinak](https://github.com/myitsolutionspg) <sub>&#64;myitsolutionspg</sub> | **45** | #2 |
 | 6 | [John J. Moyor](https://github.com/JMoyorDev) <sub>&#64;JMoyorDev</sub> | **27** | #45 |
 | 7 | [stk-tech](https://github.com/ml-stk) <sub>&#64;ml-stk</sub> | **19** | #9 |
-| 8 | [UPNG Science Research &amp; Innovation Soci…](https://github.com/upngsris) <sub>&#64;upngsris</sub> | **18** | #100 |
+| 8 | [UPNG Science Research &amp; Innovation Soci…](https://github.com/upngsris) <sub>&#64;upngsris</sub> | **18** | #99 |
 | 9 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **16** | #19 |
 | 10 | [Eugene Pande](https://github.com/eugene-pande) <sub>&#64;eugene-pande</sub> | **16** | #46 |
 

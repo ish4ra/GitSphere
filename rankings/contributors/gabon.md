@@ -126,9 +126,9 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/MeylandMan"><img src="https://avatars.githubusercontent.com/u/125752061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeylandMan"><b>M.Meyland</b></a><br><sub>&#64;MeylandMan · 7 followers</sub></td>
-<td align="right"><b>274</b></td>
-<td align="right">265</td>
-<td align="right">4</td>
+<td align="right"><b>262</b></td>
+<td align="right">254</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

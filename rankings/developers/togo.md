@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/Maximekgn"><img src="https://avatars.githubusercontent.com/u/84654280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maximekgn"><b>KOGON Mawunygan Maxime</b></a><br><sub>&#64;Maximekgn</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">65</td>
+<td><sub>Togo</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/Koj-Kyo"><img src="https://avatars.githubusercontent.com/u/122357318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koj-Kyo"><b>Koj-Kyo</b></a><br><sub>&#64;Koj-Kyo</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">72</td>
 <td><sub>Lomé , Togo</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/Maximekgn"><img src="https://avatars.githubusercontent.com/u/84654280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maximekgn"><b>KOGON Mawunygan Maxime</b></a><br><sub>&#64;Maximekgn</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">65</td>
-<td><sub>Togo</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>

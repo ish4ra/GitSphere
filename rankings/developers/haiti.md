@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><a href="https://github.com/MrCocktail"><img src="https://avatars.githubusercontent.com/u/109545664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrCocktail"><b>Jean David Bruno</b></a><br><sub>&#64;MrCocktail</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>Port-au-Prince, Haiti</sub></td>
 </tr>
 <tr>

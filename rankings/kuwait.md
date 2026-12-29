@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Dropless-Malware"><b>NYAN-x-CAT/Dropless-Malware</b></a><br><sub>Download a payload and make it run from registry without droppng.</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">44</td>
 <td>C#</td>
 </tr>

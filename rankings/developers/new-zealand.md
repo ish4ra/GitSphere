@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/patevs"><img src="https://avatars.githubusercontent.com/u/19348533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patevs"><b>Pat</b></a><br><sub>&#64;patevs</sub></td>
-<td align="right"><b>922</b></td>
+<td align="right"><b>915</b></td>
 <td align="right">192</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/liamcottle"><img src="https://avatars.githubusercontent.com/u/3173581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liamcottle"><b>Liam Cottle</b></a><br><sub>&#64;liamcottle</sub></td>
-<td align="right"><b>798</b></td>
+<td align="right"><b>799</b></td>
 <td align="right">41</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/JBris"><img src="https://avatars.githubusercontent.com/u/16170973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JBris"><b>James Bristow</b></a><br><sub>&#64;JBris</sub></td>
-<td align="right"><b>759</b></td>
+<td align="right"><b>760</b></td>
 <td align="right">247</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -760,9 +760,9 @@
 | 126 | [Ben Burns](https://github.com/benjamincburns) <sub>&#64;benjamincburns</sub> | **219** | 107 | <sub>Christchurch, New Zealand</sub> |
 | 127 | [Anthony Blaom, PhD](https://github.com/ablaom) <sub>&#64;ablaom</sub> | **219** | 97 | <sub>Auckland</sub> |
 | 128 | [CyberFlame](https://github.com/CyberFlameGO) <sub>&#64;CyberFlameGO</sub> | **218** | 10,441 | <sub>Wellington, New Zealand</sub> |
-| 129 | [Zane Hambly](https://github.com/Zaneham) <sub>&#64;Zaneham</sub> | **218** | 110 | <sub>Auckland, New Zealand</sub> |
-| 130 | [Toby Tomkinson](https://github.com/ttom795) <sub>&#64;ttom795</sub> | **218** | 22 | <sub>Auckland, New Zealand</sub> |
-| 131 | [ShinChven ✨](https://github.com/ShinChven) <sub>&#64;ShinChven</sub> | **217** | 218 | <sub>Auckland, New Zealand</sub> |
+| 129 | [ShinChven ✨](https://github.com/ShinChven) <sub>&#64;ShinChven</sub> | **218** | 218 | <sub>Auckland, New Zealand</sub> |
+| 130 | [Zane Hambly](https://github.com/Zaneham) <sub>&#64;Zaneham</sub> | **218** | 110 | <sub>Auckland, New Zealand</sub> |
+| 131 | [Toby Tomkinson](https://github.com/ttom795) <sub>&#64;ttom795</sub> | **218** | 22 | <sub>Auckland, New Zealand</sub> |
 | 132 | [Eion Robb](https://github.com/EionRobb) <sub>&#64;EionRobb</sub> | **217** | 142 | <sub>Christchurch, New Zealand</sub> |
 | 133 | [Ralph Slooten](https://github.com/axllent) <sub>&#64;axllent</sub> | **215** | 71 | <sub>New Zealand</sub> |
 | 134 | [Le Thu Nguyen](https://github.com/nglthu) <sub>&#64;nglthu</sub> | **212** | 167 | <sub>Auckland, NZ</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,438 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,436 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

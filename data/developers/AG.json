@@ -5,7 +5,7 @@
 "country": {"code":"AG","name":"Antigua & Barbuda","slug":"antigua-barbuda"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":60,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":8,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":60,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":11,"terms":34,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjIwNzM2MDcw","login":"peyssoa","name":"Christiane Celeste","url":"https://github.com/peyssoa","avatarUrl":"https://avatars.githubusercontent.com/u/20736070?s=80&v=4","followers":24,"publicRepos":27,"location":"Antigua & Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjUzMjY4ODk1","login":"MeshaMakes","name":"Mesha","url":"https://github.com/MeshaMakes","avatarUrl":"https://avatars.githubusercontent.com/u/53268895?s=80&v=4","followers":20,"publicRepos":11,"location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -68,8 +68,8 @@
   {"rank":59,"id":"U_kgDODqngwA","login":"priva1217","name":"Julie Watsica","url":"https://github.com/priva1217","avatarUrl":"https://avatars.githubusercontent.com/u/246014144?s=80&v=4","followers":0,"publicRepos":0,"location":"East Virgie, Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":60,"id":"U_kgDOB9dUGw","login":"raibenz1","name":"Raibenz1","url":"https://github.com/raibenz1","avatarUrl":"https://avatars.githubusercontent.com/u/131552283?s=80&v=4","followers":0,"publicRepos":0,"location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "3e244c4ad0e2ecca",
-"updatedAt": "2026-12-29T11:26:57.484Z",
+"contentHash": "2aae7e2f4e5992e5",
+"updatedAt": "2026-12-29T12:47:18.431Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T11:26:57.484Z"
+"generatedAt": "2026-12-29T12:47:18.431Z"
 }

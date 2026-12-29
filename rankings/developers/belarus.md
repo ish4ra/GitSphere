@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 903</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 904</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -409,87 +409,87 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/artwopen"><img src="https://avatars.githubusercontent.com/u/282143386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artwopen"><b>Kar Avagyan</b></a><br><sub>&#64;artwopen</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">1</td>
+<td><sub>Minsk, Belarus</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/SilEdge"><img src="https://avatars.githubusercontent.com/u/193354124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SilEdge"><b>Nikita Silin</b></a><br><sub>&#64;SilEdge</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">25</td>
 <td><sub>Gomel, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
-<td><a href="https://github.com/artwopen"><img src="https://avatars.githubusercontent.com/u/282143386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artwopen"><b>Kar Avagyan</b></a><br><sub>&#64;artwopen</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">1</td>
-<td><sub>Minsk, Belarus</sub></td>
-</tr>
-<tr>
 <td align="right">58</td>
-<td><a href="https://github.com/Iluhaprog"><img src="https://avatars.githubusercontent.com/u/32200119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iluhaprog"><b>Ilya Novak</b></a><br><sub>&#64;Iluhaprog</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">5</td>
-<td><sub>Brest, Belarus</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/SlavaRa"><img src="https://avatars.githubusercontent.com/u/1700940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SlavaRa"><b>SlavaRa</b></a><br><sub>&#64;SlavaRa</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">100</td>
 <td><sub>Belarus, Minks</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/nbulaj"><img src="https://avatars.githubusercontent.com/u/1443426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbulaj"><b>Nikita Bulai</b></a><br><sub>&#64;nbulaj</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">25</td>
 <td><sub>Grodno, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/staniel359"><img src="https://avatars.githubusercontent.com/u/18214933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/staniel359"><b>Aleksey Shpakovsky</b></a><br><sub>&#64;staniel359</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">3</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Cooler2"><img src="https://avatars.githubusercontent.com/u/10284020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cooler2"><b>Ivan Polyacov</b></a><br><sub>&#64;Cooler2</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">13</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/fxpw"><img src="https://avatars.githubusercontent.com/u/84588274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fxpw"><b>fxpw</b></a><br><sub>&#64;fxpw</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">232</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/artem-shimanski"><img src="https://avatars.githubusercontent.com/u/1401242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artem-shimanski"><b>Artem Shimanski</b></a><br><sub>&#64;artem-shimanski</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">36</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/tragedyHub"><img src="https://avatars.githubusercontent.com/u/43935004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tragedyHub"><b>Tragedy</b></a><br><sub>&#64;tragedyHub</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">13</td>
 <td><sub>Belarus, Minsk</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/kana-sama"><img src="https://avatars.githubusercontent.com/u/7101648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kana-sama"><b>kana</b></a><br><sub>&#64;kana-sama</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">39</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/YurySolovyov"><img src="https://avatars.githubusercontent.com/u/2168518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YurySolovyov"><b>Yury</b></a><br><sub>&#64;YurySolovyov</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">48</td>
 <td><sub>Minsk, Belarus</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/Iluhaprog"><img src="https://avatars.githubusercontent.com/u/32200119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iluhaprog"><b>Ilya Novak</b></a><br><sub>&#64;Iluhaprog</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">5</td>
+<td><sub>Brest, Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -578,8 +578,8 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/AVP-Dev"><img src="https://avatars.githubusercontent.com/u/22177737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AVP-Dev"><b>Aliaksei Patskevich</b></a><br><sub>&#64;AVP-Dev</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">17</td>
+<td align="right"><b>65</b></td>
+<td align="right">18</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
@@ -655,36 +655,36 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/geket"><img src="https://avatars.githubusercontent.com/u/1709782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geket"><b>geket</b></a><br><sub>&#64;geket</sub></td>
-<td align="right"><b>59</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">18</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/bibarub"><img src="https://avatars.githubusercontent.com/u/73599925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibarub"><b>Yelisei</b></a><br><sub>&#64;bibarub</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">13</td>
+<td><sub>Belarus</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/jekhor"><img src="https://avatars.githubusercontent.com/u/117467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jekhor"><b>Yauhen Kharuzhy</b></a><br><sub>&#64;jekhor</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">80</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/NikitaZotov"><img src="https://avatars.githubusercontent.com/u/56268020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikitaZotov"><b>Nikita Zotov</b></a><br><sub>&#64;NikitaZotov</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">51</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/6Glow"><img src="https://avatars.githubusercontent.com/u/71527547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6Glow"><b>Vlad Sushchenko</b></a><br><sub>&#64;6Glow</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">27</td>
-<td><sub>Belarus</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/bibarub"><img src="https://avatars.githubusercontent.com/u/73599925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibarub"><b>Yelisei</b></a><br><sub>&#64;bibarub</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">13</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Minsk | 409 | ████████ | #5 <a href="https://github.com/Nice3point">&#64;Nice3point</a> |
-| Brest | 20 | ▍ | #58 <a href="https://github.com/Iluhaprog">&#64;Iluhaprog</a> |
+| Brest | 20 | ▍ | #67 <a href="https://github.com/Iluhaprog">&#64;Iluhaprog</a> |
 | Gomel | 12 | ▎ | #40 <a href="https://github.com/NexiusTailer">&#64;NexiusTailer</a> |
 | Grodno | 9 | ▏ | #7 <a href="https://github.com/kirich1409">&#64;kirich1409</a> |
 | Беларусь | 7 | ▏ | #15 <a href="https://github.com/valentinaivanova1910">&#64;valentinaivanova1910</a> |
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 13 of 159 in round 1.
+- Organizations are excluded. 2,454 attributed developers are tracked; the cutoff is 9 followers.
+- **Location discovery:** term 16 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

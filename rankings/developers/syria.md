@@ -430,24 +430,24 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/Dada6x"><img src="https://avatars.githubusercontent.com/u/154422347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dada6x"><b>Yahiea Dada</b></a><br><sub>&#64;Dada6x</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">24</td>
-<td><sub>Syria</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/HaniHankoul"><img src="https://avatars.githubusercontent.com/u/221813013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaniHankoul"><b>Hani&#95;1030</b></a><br><sub>&#64;HaniHankoul</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">14</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/ZainMazloum"><img src="https://avatars.githubusercontent.com/u/211628282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZainMazloum"><b>ZainMazloum</b></a><br><sub>&#64;ZainMazloum</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">14</td>
 <td><sub>Lattakia , Syria</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/Dada6x"><img src="https://avatars.githubusercontent.com/u/154422347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dada6x"><b>Yahiea Dada</b></a><br><sub>&#64;Dada6x</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">24</td>
+<td><sub>Syria</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -1676,7 +1676,7 @@
 | Syria - Aleppo | 8 | ▎ | #2 <a href="https://github.com/jamilhelal37">&#64;jamilhelal37</a> |
 | Latakia | 8 | ▎ | #26 <a href="https://github.com/nebrassy">&#64;nebrassy</a> |
 | Hama | 8 | ▎ | #29 <a href="https://github.com/brandnewdawn">&#64;brandnewdawn</a> |
-| Lattakia | 8 | ▎ | #61 <a href="https://github.com/ZainMazloum">&#64;ZainMazloum</a> |
+| Lattakia | 8 | ▎ | #60 <a href="https://github.com/ZainMazloum">&#64;ZainMazloum</a> |
 | سوريا | 8 | ▎ | #413 <a href="https://github.com/hamza12-12">&#64;hamza12-12</a> |
 | Damascus Syria | 6 | ▎ | #1 <a href="https://github.com/meory101">&#64;meory101</a> |
 | Aleppo - Syria | 6 | ▎ | #21 <a href="https://github.com/Eng-Hasan-Hajjar">&#64;Eng-Hasan-Hajjar</a> |

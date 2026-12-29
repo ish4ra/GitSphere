@@ -323,6 +323,15 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/DATAGNIKAN"><img src="https://avatars.githubusercontent.com/u/37832556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DATAGNIKAN"><b>DATAGNI K. Armand Noël</b></a><br><sub>&#64;DATAGNIKAN · 6 followers</sub></td>
+<td align="right"><b>519</b></td>
+<td align="right">497</td>
+<td align="right">21</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/Just2sire"><img src="https://avatars.githubusercontent.com/u/117124134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Just2sire"><b>desire&#95;kossi</b></a><br><sub>&#64;Just2sire · 16 followers</sub></td>
 <td align="right"><b>517</b></td>
 <td align="right">368</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Liman5"><img src="https://avatars.githubusercontent.com/u/220628121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Liman5"><b>liman ibrahim</b></a><br><sub>&#64;Liman5 · 0 followers</sub></td>
 <td align="right"><b>512</b></td>
 <td align="right">509</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/HordRicJr"><img src="https://avatars.githubusercontent.com/u/201174849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HordRicJr"><b>ASSOUN Akomagni</b></a><br><sub>&#64;HordRicJr · 20 followers</sub></td>
 <td align="right"><b>498</b></td>
 <td align="right">348</td>
@@ -349,7 +358,7 @@
 <td align="right">47</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/lessan-cyber"><img src="https://avatars.githubusercontent.com/u/121871770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lessan-cyber"><b>Lessan Abdel Aziz</b></a><br><sub>&#64;lessan-cyber · 10 followers</sub></td>
 <td align="right"><b>478</b></td>
 <td align="right">430</td>
@@ -358,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/MoDev228"><img src="https://avatars.githubusercontent.com/u/200148612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoDev228"><b>Mohamed BOUKARI</b></a><br><sub>&#64;MoDev228 · 53 followers</sub></td>
 <td align="right"><b>478</b></td>
 <td align="right">420</td>
@@ -367,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/cherif-tg"><img src="https://avatars.githubusercontent.com/u/210899117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cherif-tg"><b>Cherif Abdel Azize TENGA</b></a><br><sub>&#64;cherif-tg · 5 followers</sub></td>
 <td align="right"><b>467</b></td>
 <td align="right">420</td>
@@ -376,7 +385,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/divtona"><img src="https://avatars.githubusercontent.com/u/166262591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divtona"><b>Divin AGBENOHEVI</b></a><br><sub>&#64;divtona · 0 followers</sub></td>
 <td align="right"><b>465</b></td>
 <td align="right">457</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/ndimorle"><img src="https://avatars.githubusercontent.com/u/76732415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndimorle"><b>N&#39;di Morlé Koudeka</b></a><br><sub>&#64;ndimorle · 1 followers</sub></td>
 <td align="right"><b>454</b></td>
 <td align="right">453</td>
@@ -394,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/clarkhawk"><img src="https://avatars.githubusercontent.com/u/208855188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clarkhawk"><b>Clark Hawk</b></a><br><sub>&#64;clarkhawk · 25 followers</sub></td>
 <td align="right"><b>450</b></td>
 <td align="right">383</td>
@@ -403,21 +412,12 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/paka-ops"><img src="https://avatars.githubusercontent.com/u/195327195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paka-ops"><b>Essosolim Joël PAKA</b></a><br><sub>&#64;paka-ops · 0 followers</sub></td>
 <td align="right"><b>447</b></td>
 <td align="right">401</td>
 <td align="right">33</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/DATAGNIKAN"><img src="https://avatars.githubusercontent.com/u/37832556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DATAGNIKAN"><b>DATAGNI K. Armand Noël</b></a><br><sub>&#64;DATAGNIKAN · 6 followers</sub></td>
-<td align="right"><b>446</b></td>
-<td align="right">435</td>
-<td align="right">10</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1101,16 +1101,16 @@
 | 257 | [Amenson](https://github.com/Amenson) <sub>&#64;Amenson</sub> | **68** | 51 | 1 | 0 | 0 |
 | 258 | [Adeth](https://github.com/SethAdeth) <sub>&#64;SethAdeth</sub> | **67** | 55 | 5 | 1 | 0 |
 | 259 | [phosphataz](https://github.com/phosphataz) <sub>&#64;phosphataz</sub> | **67** | 40 | 27 | 0 | 0 |
-| 260 | [KOGON Mawunygan Maxime](https://github.com/Maximekgn) <sub>&#64;Maximekgn</sub> | **66** | 59 | 0 | 0 | 0 |
-| 261 | [FleuryTheGodDev](https://github.com/Fleury99) <sub>&#64;Fleury99</sub> | **66** | 55 | 0 | 0 | 0 |
-| 262 | [Nelsdev](https://github.com/Nels-G) <sub>&#64;Nels-G</sub> | **66** | 48 | 0 | 0 | 7 |
-| 263 | [AGBETOHO Yawovi Godwin](https://github.com/agbetohogodwin) <sub>&#64;agbetohogodwin</sub> | **65** | 59 | 0 | 0 | 0 |
-| 264 | [Mr&#95;Dudji](https://github.com/AD-jean) <sub>&#64;AD-jean</sub> | **65** | 49 | 9 | 0 | 0 |
-| 265 | [julien KOLANI Yendoupabe](https://github.com/julienkolani) <sub>&#64;julienkolani</sub> | **65** | 30 | 0 | 0 | 1 |
-| 266 | [Lamanawa Godwin DADJA](https://github.com/dadj11) <sub>&#64;dadj11</sub> | **64** | 49 | 3 | 0 | 0 |
-| 267 | [Prodige KOSSIGAN](https://github.com/lilprod) <sub>&#64;lilprod</sub> | **64** | 32 | 18 | 0 | 0 |
-| 268 | [KaizenCoder](https://github.com/kpidiba) <sub>&#64;kpidiba</sub> | **63** | 55 | 0 | 0 | 0 |
-| 269 | [Karl SOSSOU](https://github.com/Marshalkarl) <sub>&#64;Marshalkarl</sub> | **63** | 44 | 5 | 0 | 2 |
+| 260 | [FleuryTheGodDev](https://github.com/Fleury99) <sub>&#64;Fleury99</sub> | **66** | 55 | 0 | 0 | 0 |
+| 261 | [Nelsdev](https://github.com/Nels-G) <sub>&#64;Nels-G</sub> | **66** | 48 | 0 | 0 | 7 |
+| 262 | [AGBETOHO Yawovi Godwin](https://github.com/agbetohogodwin) <sub>&#64;agbetohogodwin</sub> | **65** | 59 | 0 | 0 | 0 |
+| 263 | [Mr&#95;Dudji](https://github.com/AD-jean) <sub>&#64;AD-jean</sub> | **65** | 49 | 9 | 0 | 0 |
+| 264 | [julien KOLANI Yendoupabe](https://github.com/julienkolani) <sub>&#64;julienkolani</sub> | **65** | 30 | 0 | 0 | 1 |
+| 265 | [Lamanawa Godwin DADJA](https://github.com/dadj11) <sub>&#64;dadj11</sub> | **64** | 49 | 3 | 0 | 0 |
+| 266 | [Prodige KOSSIGAN](https://github.com/lilprod) <sub>&#64;lilprod</sub> | **64** | 32 | 18 | 0 | 0 |
+| 267 | [KaizenCoder](https://github.com/kpidiba) <sub>&#64;kpidiba</sub> | **63** | 55 | 0 | 0 | 0 |
+| 268 | [Karl SOSSOU](https://github.com/Marshalkarl) <sub>&#64;Marshalkarl</sub> | **63** | 44 | 5 | 0 | 2 |
+| 269 | [KOGON Mawunygan Maxime](https://github.com/Maximekgn) <sub>&#64;Maximekgn</sub> | **62** | 56 | 0 | 0 | 0 |
 | 270 | [Emmanuel AHIABOR](https://github.com/0xbignuel) <sub>&#64;0xbignuel</sub> | **62** | 56 | 0 | 0 | 0 |
 | 271 | [𝕹𝖎𝖈𝖐𝟬𝖘](https://github.com/Nicolas12239) <sub>&#64;Nicolas12239</sub> | **62** | 54 | 1 | 0 | 0 |
 | 272 | [Paulin Tepe](https://github.com/TKPinaul) <sub>&#64;TKPinaul</sub> | **62** | 53 | 7 | 0 | 0 |
@@ -1765,7 +1765,7 @@
 | 7 | [Elom Atsou AGBOKA](https://github.com/elomagboka) <sub>&#64;elomagboka</sub> | **102** | #91 |
 | 8 | [Jules Zhou](https://github.com/iruzen-dono) <sub>&#64;iruzen-dono</sub> | **96** | #15 |
 | 9 | [Taas S. Ekpaye](https://github.com/woueziou) <sub>&#64;woueziou</sub> | **96** | #23 |
-| 10 | [ASSOUN Akomagni](https://github.com/HordRicJr) <sub>&#64;HordRicJr</sub> | **47** | #36 |
+| 10 | [ASSOUN Akomagni](https://github.com/HordRicJr) <sub>&#64;HordRicJr</sub> | **47** | #37 |
 
 </details>
 

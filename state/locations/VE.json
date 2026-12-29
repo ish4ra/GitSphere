@@ -6,9 +6,9 @@
 "terms": {"count":127,"fingerprint":"127:135bd9f6"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Venezuela","kind":"organizations","queue":[{"metric":[2,2],"created":null,"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-27T07:23:20.509Z","stats":{"splits":26,"leaves":25,"pages":29}},
+"active": {"term":"Venezuela","kind":"organizations","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-27T07:23:20.509Z","stats":{"splits":27,"leaves":26,"pages":34}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":456,"pages":384,"accounts":16441},
+"stats": {"requests":462,"pages":389,"accounts":16661},
 "updatedAt": "2026-12-27T07:23:20.508Z"
 }

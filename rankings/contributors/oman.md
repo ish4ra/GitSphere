@@ -405,8 +405,8 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/SulaimanAlfarsi"><img src="https://avatars.githubusercontent.com/u/132258182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SulaimanAlfarsi"><b>Sulaiman Al-Farsi</b></a><br><sub>&#64;SulaimanAlfarsi · 23 followers</sub></td>
-<td align="right"><b>874</b></td>
-<td align="right">666</td>
+<td align="right"><b>873</b></td>
+<td align="right">665</td>
 <td align="right">45</td>
 <td align="right">137</td>
 <td align="right">0</td>
@@ -774,8 +774,8 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/Gblnn"><img src="https://avatars.githubusercontent.com/u/122973682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gblnn"><b>Gokul</b></a><br><sub>&#64;Gblnn · 1 followers</sub></td>
-<td align="right"><b>435</b></td>
-<td align="right">432</td>
+<td align="right"><b>431</b></td>
+<td align="right">428</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

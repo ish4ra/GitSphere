@@ -17,7 +17,7 @@
   {"rank":8,"id":"MDQ6VXNlcjQzMDU1MA==","login":"starkness","name":null,"url":"https://github.com/starkness","avatarUrl":"https://avatars.githubusercontent.com/u/430550?s=80&v=4","followers":248,"publicRepos":0,"location":"sf, ca","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-28"},
   {"rank":9,"id":"MDQ6VXNlcjQ1OTExNw==","login":"21echoes","name":"David Kettler","url":"https://github.com/21echoes","avatarUrl":"https://avatars.githubusercontent.com/u/459117?s=80&v=4","followers":220,"publicRepos":21,"location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-29"},
   {"rank":10,"id":"MDQ6VXNlcjI2NjI3NQ==","login":"Gonzih","name":"Maksim Soltan","url":"https://github.com/Gonzih","avatarUrl":"https://avatars.githubusercontent.com/u/266275?s=80&v=4","followers":211,"publicRepos":453,"location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-28"},
-  {"rank":11,"id":"MDQ6VXNlcjUxODA4ODQ2","login":"Dnuns","name":"David Nunes","url":"https://github.com/Dnuns","avatarUrl":"https://avatars.githubusercontent.com/u/51808846?s=80&v=4","followers":208,"publicRepos":18,"location":"Cape Verde","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":11,"id":"MDQ6VXNlcjUxODA4ODQ2","login":"Dnuns","name":"David Nunes","url":"https://github.com/Dnuns","avatarUrl":"https://avatars.githubusercontent.com/u/51808846?s=80&v=4","followers":208,"publicRepos":18,"location":"Cape Verde","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":12,"id":"MDQ6VXNlcjk4MTA1Mjc=","login":"deveyNull","name":"Dennis Devey","url":"https://github.com/deveyNull","avatarUrl":"https://avatars.githubusercontent.com/u/9810527?s=80&v=4","followers":196,"publicRepos":47,"location":"Mo' B","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-28"},
   {"rank":13,"id":"MDQ6VXNlcjI5OTI4MQ==","login":"folz","name":"Rodney Folz","url":"https://github.com/folz","avatarUrl":"https://avatars.githubusercontent.com/u/299281?s=80&v=4","followers":175,"publicRepos":42,"location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-29"},
   {"rank":14,"id":"MDQ6VXNlcjQzNzQyNw==","login":"freizl","name":"Haisheng","url":"https://github.com/freizl","avatarUrl":"https://avatars.githubusercontent.com/u/437427?s=80&v=4","followers":150,"publicRepos":74,"location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-28"},
@@ -451,8 +451,8 @@
   {"rank":442,"id":"U_kgDOBomV4A","login":"yamandoualexander","name":null,"url":"https://github.com/yamandoualexander","avatarUrl":"https://avatars.githubusercontent.com/u/109680096?s=80&v=4","followers":0,"publicRepos":0,"location":"Cape Verde","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":443,"id":"U_kgDODLoG2A","login":"YoungTAi1975","name":"Young T-Ai","url":"https://github.com/YoungTAi1975","avatarUrl":"https://avatars.githubusercontent.com/u/213518040?s=80&v=4","followers":0,"publicRepos":0,"location":"Praia - Cabo Verde","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "e42c6935f012ab0f",
-"updatedAt": "2026-12-29T12:04:10.304Z",
+"contentHash": "e3a38a33d069f9fc",
+"updatedAt": "2026-12-29T12:47:18.431Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T12:04:10.304Z"
+"generatedAt": "2026-12-29T12:47:18.431Z"
 }

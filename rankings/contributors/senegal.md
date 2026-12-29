@@ -1008,17 +1008,17 @@
 | 172 | [Bachir Sy](https://github.com/bachMo) <sub>&#64;bachMo</sub> | **234** | 201 | 24 | 0 | 0 |
 | 173 | [Youssouf BB](https://github.com/j2B237) <sub>&#64;j2B237</sub> | **233** | 221 | 0 | 0 | 0 |
 | 174 | [Stephanos Langate](https://github.com/St5p85n) <sub>&#64;St5p85n</sub> | **233** | 172 | 26 | 0 | 4 |
-| 175 | [Jukoo](https://github.com/Jukoo) <sub>&#64;Jukoo</sub> | **233** | 170 | 49 | 1 | 3 |
-| 176 | [Mouhamed Sylla](https://github.com/mouhamedsylla) <sub>&#64;mouhamedsylla</sub> | **232** | 220 | 2 | 0 | 0 |
-| 177 | [Al hussein Khouma/Full Stack Developper](https://github.com/moustapha96) <sub>&#64;moustapha96</sub> | **231** | 220 | 1 | 0 | 0 |
-| 178 | [Moussa Sow](https://github.com/Sow221) <sub>&#64;Sow221</sub> | **230** | 206 | 15 | 0 | 0 |
-| 179 | [Baye Lahad Dia](https://github.com/baye333) <sub>&#64;baye333</sub> | **230** | 180 | 3 | 0 | 0 |
-| 180 | [seydou sow](https://github.com/seydousoow) <sub>&#64;seydousoow</sub> | **229** | 198 | 28 | 0 | 1 |
-| 181 | [Boladé MAMADOU](https://github.com/BoladeMmd) <sub>&#64;BoladeMmd</sub> | **226** | 217 | 0 | 0 | 0 |
-| 182 | [Papa Seydou WANE](https://github.com/SeydouWane) <sub>&#64;SeydouWane</sub> | **225** | 208 | 2 | 0 | 0 |
-| 183 | [Djibril Mouhamad TRAORÉ](https://github.com/Djibsonbecks19) <sub>&#64;Djibsonbecks19</sub> | **222** | 205 | 3 | 0 | 0 |
-| 184 | [Mohamed M. NIANG](https://github.com/marocainperdu) <sub>&#64;marocainperdu</sub> | **218** | 196 | 11 | 0 | 1 |
-| 185 | [Elhadj Birane Diallo](https://github.com/Brainhackers-2) <sub>&#64;Brainhackers-2</sub> | **217** | 188 | 0 | 0 | 0 |
+| 175 | [Mouhamed Sylla](https://github.com/mouhamedsylla) <sub>&#64;mouhamedsylla</sub> | **232** | 220 | 2 | 0 | 0 |
+| 176 | [Al hussein Khouma/Full Stack Developper](https://github.com/moustapha96) <sub>&#64;moustapha96</sub> | **231** | 220 | 1 | 0 | 0 |
+| 177 | [Moussa Sow](https://github.com/Sow221) <sub>&#64;Sow221</sub> | **230** | 206 | 15 | 0 | 0 |
+| 178 | [Baye Lahad Dia](https://github.com/baye333) <sub>&#64;baye333</sub> | **230** | 180 | 3 | 0 | 0 |
+| 179 | [seydou sow](https://github.com/seydousoow) <sub>&#64;seydousoow</sub> | **229** | 198 | 28 | 0 | 1 |
+| 180 | [Boladé MAMADOU](https://github.com/BoladeMmd) <sub>&#64;BoladeMmd</sub> | **226** | 217 | 0 | 0 | 0 |
+| 181 | [Papa Seydou WANE](https://github.com/SeydouWane) <sub>&#64;SeydouWane</sub> | **225** | 208 | 2 | 0 | 0 |
+| 182 | [Djibril Mouhamad TRAORÉ](https://github.com/Djibsonbecks19) <sub>&#64;Djibsonbecks19</sub> | **222** | 205 | 3 | 0 | 0 |
+| 183 | [Mohamed M. NIANG](https://github.com/marocainperdu) <sub>&#64;marocainperdu</sub> | **218** | 196 | 11 | 0 | 1 |
+| 184 | [Elhadj Birane Diallo](https://github.com/Brainhackers-2) <sub>&#64;Brainhackers-2</sub> | **217** | 188 | 0 | 0 | 0 |
+| 185 | [Jukoo](https://github.com/Jukoo) <sub>&#64;Jukoo</sub> | **217** | 158 | 45 | 1 | 3 |
 | 186 | [Papa Alioune CISSE](https://github.com/papaalioune) <sub>&#64;papaalioune</sub> | **215** | 214 | 0 | 0 | 0 |
 | 187 | [SANE Adama](https://github.com/AdamaSANE) <sub>&#64;AdamaSANE</sub> | **215** | 148 | 5 | 0 | 0 |
 | 188 | [Fatou Bintou Gueye](https://github.com/FabyyNuur) <sub>&#64;FabyyNuur</sub> | **214** | 152 | 39 | 0 | 0 |
@@ -1157,16 +1157,16 @@
 | 313 | [SAS&#95;DEV](https://github.com/SalifAbdoulSow18) <sub>&#64;SalifAbdoulSow18</sub> | **114** | 109 | 0 | 0 | 0 |
 | 314 | [Modou Mbaye](https://github.com/mmbaye) <sub>&#64;mmbaye</sub> | **114** | 101 | 0 | 0 | 0 |
 | 315 | [Alhassane](https://github.com/Legrandde) <sub>&#64;Legrandde</sub> | **114** | 101 | 0 | 0 | 0 |
-| 316 | [Thierno](https://github.com/TiDev00) <sub>&#64;TiDev00</sub> | **113** | 83 | 0 | 0 | 2 |
-| 317 | [Gueye Papa Djadji](https://github.com/djadji-gueye) <sub>&#64;djadji-gueye</sub> | **112** | 82 | 21 | 0 | 0 |
-| 318 | [Abda Lodj](https://github.com/Abdalodj) <sub>&#64;Abdalodj</sub> | **111** | 49 | 62 | 0 | 0 |
-| 319 | [Mouhamadoul Bachir Sall](https://github.com/bachir2k) <sub>&#64;bachir2k</sub> | **110** | 78 | 19 | 0 | 0 |
-| 320 | [gheezy001](https://github.com/gheezy001) <sub>&#64;gheezy001</sub> | **110** | 71 | 7 | 0 | 16 |
-| 321 | [GOURBAL MAHAMAT ISSAKH](https://github.com/gourbalissakh) <sub>&#64;gourbalissakh</sub> | **109** | 94 | 1 | 0 | 0 |
-| 322 | [Alioune](https://github.com/Linzo99) <sub>&#64;Linzo99</sub> | **108** | 103 | 0 | 0 | 1 |
-| 323 | [Amen David](https://github.com/amendavid) <sub>&#64;amendavid</sub> | **108** | 100 | 4 | 0 | 0 |
-| 324 | [Marième KAMARA](https://github.com/MariemeKmr) <sub>&#64;MariemeKmr</sub> | **108** | 99 | 0 | 0 | 0 |
-| 325 | [Guénolé da-SILVA](https://github.com/Dguenole) <sub>&#64;Dguenole</sub> | **108** | 99 | 0 | 0 | 0 |
+| 316 | [Gueye Papa Djadji](https://github.com/djadji-gueye) <sub>&#64;djadji-gueye</sub> | **112** | 82 | 21 | 0 | 0 |
+| 317 | [Abda Lodj](https://github.com/Abdalodj) <sub>&#64;Abdalodj</sub> | **111** | 49 | 62 | 0 | 0 |
+| 318 | [Mouhamadoul Bachir Sall](https://github.com/bachir2k) <sub>&#64;bachir2k</sub> | **110** | 78 | 19 | 0 | 0 |
+| 319 | [gheezy001](https://github.com/gheezy001) <sub>&#64;gheezy001</sub> | **110** | 71 | 7 | 0 | 16 |
+| 320 | [GOURBAL MAHAMAT ISSAKH](https://github.com/gourbalissakh) <sub>&#64;gourbalissakh</sub> | **109** | 94 | 1 | 0 | 0 |
+| 321 | [Alioune](https://github.com/Linzo99) <sub>&#64;Linzo99</sub> | **108** | 103 | 0 | 0 | 1 |
+| 322 | [Amen David](https://github.com/amendavid) <sub>&#64;amendavid</sub> | **108** | 100 | 4 | 0 | 0 |
+| 323 | [Marième KAMARA](https://github.com/MariemeKmr) <sub>&#64;MariemeKmr</sub> | **108** | 99 | 0 | 0 | 0 |
+| 324 | [Guénolé da-SILVA](https://github.com/Dguenole) <sub>&#64;Dguenole</sub> | **108** | 99 | 0 | 0 | 0 |
+| 325 | [Thierno](https://github.com/TiDev00) <sub>&#64;TiDev00</sub> | **108** | 78 | 0 | 0 | 2 |
 | 326 | [baay-soose](https://github.com/baay-soose) <sub>&#64;baay-soose</sub> | **107** | 104 | 1 | 0 | 0 |
 | 327 | [Jean Bayiha](https://github.com/jeanbayiha24) <sub>&#64;jeanbayiha24</sub> | **107** | 102 | 1 | 0 | 0 |
 | 328 | [Salem DEV](https://github.com/saloum45) <sub>&#64;saloum45</sub> | **107** | 100 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,382 of 1,735 discovered developers (353 awaiting measurement).
+- **Measured:** 1,384 of 1,735 discovered developers (351 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 28 Dec 2026.
