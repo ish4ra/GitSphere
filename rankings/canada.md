@@ -25,42 +25,42 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ultraworkers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultraworkers/claw-code"><b>ultraworkers/claw-code</b></a><br><sub>An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human int…</sub></td>
-<td align="right"><b>194,059</b></td>
-<td align="right">106,396</td>
+<td align="right"><b>194,017</b></td>
+<td align="right">106,311</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/thedaviddias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedaviddias/Front-End-Checklist"><b>thedaviddias/Front-End-Checklist</b></a><br><sub>🗂 The essential checklist for modern web development, for humans and AI agents</sub></td>
-<td align="right"><b>75,093</b></td>
-<td align="right">6,772</td>
+<td align="right"><b>75,120</b></td>
+<td align="right">6,771</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/gorhill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gorhill/uBlock"><b>gorhill/uBlock</b></a><br><sub>uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.</sub></td>
-<td align="right"><b>70,571</b></td>
-<td align="right">4,512</td>
+<td align="right"><b>70,648</b></td>
+<td align="right">4,515</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/adam-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adam-p/markdown-here"><b>adam-p/markdown-here</b></a><br><sub>Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending.</sub></td>
-<td align="right"><b>60,226</b></td>
+<td align="right"><b>60,225</b></td>
 <td align="right">10,921</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ziishaned.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziishaned/learn-regex"><b>ziishaned/learn-regex</b></a><br><sub>Learn regex the easy way</sub></td>
-<td align="right"><b>46,005</b></td>
-<td align="right">6,064</td>
+<td align="right"><b>45,998</b></td>
+<td align="right">6,063</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/meteor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meteor/meteor"><b>meteor/meteor</b></a><br><sub>Meteor, the JavaScript App Platform</sub></td>
-<td align="right"><b>44,778</b></td>
+<td align="right"><b>44,780</b></td>
 <td align="right">5,288</td>
 <td>JavaScript</td>
 </tr>
@@ -68,202 +68,202 @@
 <td align="right">7</td>
 <td><img src="https://github.com/k88hudson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k88hudson/git-flight-rules"><b>k88hudson/git-flight-rules</b></a><br><sub>Flight rules for git</sub></td>
 <td align="right"><b>42,567</b></td>
-<td align="right">3,181</td>
+<td align="right">3,182</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/tailscale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tailscale/tailscale"><b>tailscale/tailscale</b></a><br><sub>The easiest, most secure way to use WireGuard and 2FA.</sub></td>
-<td align="right"><b>41,732</b></td>
-<td align="right">3,755</td>
+<td align="right"><b>42,006</b></td>
+<td align="right">3,793</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ibraheemdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibraheemdev/modern-unix"><b>ibraheemdev/modern-unix</b></a><br><sub>A collection of modern/faster/saner alternatives to common unix commands.</sub></td>
-<td align="right"><b>33,042</b></td>
+<td align="right"><b>33,036</b></td>
 <td align="right">821</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/tobi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tobi/qmd"><b>tobi/qmd</b></a><br><sub>mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while…</sub></td>
-<td align="right"><b>32,303</b></td>
-<td align="right">2,045</td>
+<td align="right"><b>32,402</b></td>
+<td align="right">2,055</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/StevenBlack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenBlack/hosts"><b>StevenBlack/hosts</b></a><br><sub>🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, soci…</sub></td>
-<td align="right"><b>31,664</b></td>
-<td align="right">2,467</td>
+<td align="right"><b>31,677</b></td>
+<td align="right">2,466</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/realpython.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realpython/python-guide"><b>realpython/python-guide</b></a><br><sub>Python best practices guidebook, written for humans.</sub></td>
-<td align="right"><b>29,980</b></td>
+<td align="right"><b>29,988</b></td>
 <td align="right">5,867</td>
 <td>Batchfile</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/ossrs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ossrs/srs"><b>ossrs/srs</b></a><br><sub>SRS is a simple, high-performance, AI-driven real-time media server supporting RTMP, WebRTC, HLS, HTTP-FLV, HTTP-TS, SR…</sub></td>
-<td align="right"><b>29,543</b></td>
-<td align="right">5,703</td>
-<td>C++</td>
+<td><img src="https://github.com/requarks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/requarks/wiki"><b>requarks/wiki</b></a><br><sub>Wiki.js &#124; Next Generation Open Source Wiki</sub></td>
+<td align="right"><b>29,559</b></td>
+<td align="right">3,384</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/requarks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/requarks/wiki"><b>requarks/wiki</b></a><br><sub>Wiki.js &#124; Next Generation Open Source Wiki</sub></td>
-<td align="right"><b>29,542</b></td>
-<td align="right">3,383</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/ossrs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ossrs/srs"><b>ossrs/srs</b></a><br><sub>SRS is a simple, high-performance, AI-driven real-time media server supporting RTMP, WebRTC, HLS, HTTP-FLV, HTTP-TS, SR…</sub></td>
+<td align="right"><b>29,546</b></td>
+<td align="right">5,705</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/wesbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wesbos/JavaScript30"><b>wesbos/JavaScript30</b></a><br><sub>30 Day Vanilla JS Challenge</sub></td>
 <td align="right"><b>29,313</b></td>
-<td align="right">42,330</td>
+<td align="right">42,327</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/eyaltoledano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyaltoledano/claude-task-master"><b>eyaltoledano/claude-task-master</b></a><br><sub>An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.</sub></td>
-<td align="right"><b>28,667</b></td>
-<td align="right">2,646</td>
+<td align="right"><b>28,684</b></td>
+<td align="right">2,648</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/CamDavidsonPilon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers"><b>CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers</b></a><br><sub>aka &quot;Bayesian Methods for Hackers&quot;: An introduction to Bayesian methods + probabilistic programming with a computation/…</sub></td>
-<td align="right"><b>28,230</b></td>
-<td align="right">7,896</td>
+<td align="right"><b>28,232</b></td>
+<td align="right">7,892</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Devolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devolutions/UniGetUI"><b>Devolutions/UniGetUI</b></a><br><sub>UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager t…</sub></td>
-<td align="right"><b>28,024</b></td>
-<td align="right">1,042</td>
+<td align="right"><b>28,218</b></td>
+<td align="right">1,049</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/sirupsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirupsen/logrus"><b>sirupsen/logrus</b></a><br><sub>Structured, pluggable logging for Go.</sub></td>
-<td align="right"><b>25,796</b></td>
-<td align="right">2,333</td>
+<td align="right"><b>25,793</b></td>
+<td align="right">2,331</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/TecharoHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TecharoHQ/anubis"><b>TecharoHQ/anubis</b></a><br><sub>Weighs the soul of incoming HTTP requests to stop AI crawlers</sub></td>
-<td align="right"><b>25,149</b></td>
-<td align="right">875</td>
+<td align="right"><b>25,291</b></td>
+<td align="right">878</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/syl20bnr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syl20bnr/spacemacs"><b>syl20bnr/spacemacs</b></a><br><sub>A community-driven Emacs distribution - The best editor is neither Emacs nor Vim, it&#39;s Emacs &#42;and&#42; Vim!</sub></td>
-<td align="right"><b>24,558</b></td>
-<td align="right">4,803</td>
+<td align="right"><b>24,560</b></td>
+<td align="right">4,802</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/plotly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plotly/dash"><b>plotly/dash</b></a><br><sub>Data Apps &amp; Dashboards for Python. No JavaScript Required.</sub></td>
-<td align="right"><b>24,552</b></td>
-<td align="right">2,371</td>
+<td align="right"><b>24,554</b></td>
+<td align="right">2,372</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/k4yt3x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4yt3x/video2x"><b>k4yt3x/video2x</b></a><br><sub>A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.</sub></td>
-<td align="right"><b>23,296</b></td>
-<td align="right">2,046</td>
+<td align="right"><b>23,336</b></td>
+<td align="right">2,051</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/ImranR98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImranR98/Obtainium"><b>ImranR98/Obtainium</b></a><br><sub>Get Android app updates straight from the source.</sub></td>
-<td align="right"><b>23,120</b></td>
-<td align="right">792</td>
+<td align="right"><b>23,262</b></td>
+<td align="right">799</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/AnthonyCalandra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnthonyCalandra/modern-cpp-features"><b>AnthonyCalandra/modern-cpp-features</b></a><br><sub>A cheatsheet of modern C++ language and library features.</sub></td>
 <td align="right"><b>21,979</b></td>
-<td align="right">2,256</td>
+<td align="right">2,254</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/bloc97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bloc97/Anime4K"><b>bloc97/Anime4K</b></a><br><sub>A High-Quality Real Time Upscaler for Anime Video</sub></td>
-<td align="right"><b>21,931</b></td>
+<td align="right"><b>21,952</b></td>
 <td align="right">1,417</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/SBoudrias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SBoudrias/Inquirer.js"><b>SBoudrias/Inquirer.js</b></a><br><sub>A collection of common interactive command line user interfaces.</sub></td>
-<td align="right"><b>21,649</b></td>
-<td align="right">1,392</td>
+<td align="right"><b>21,652</b></td>
+<td align="right">1,407</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/linkwarden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkwarden/linkwarden"><b>linkwarden/linkwarden</b></a><br><sub>⚡️⚡️⚡️ Self-hosted collaborative bookmark manager to collect, read, annotate, and fully preserve what matters, all in o…</sub></td>
-<td align="right"><b>20,859</b></td>
-<td align="right">935</td>
+<td align="right"><b>20,892</b></td>
+<td align="right">936</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/ahmedkhaleel2004.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedkhaleel2004/gitdiagram"><b>ahmedkhaleel2004/gitdiagram</b></a><br><sub>Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace &#39;hub&#39; wi…</sub></td>
-<td align="right"><b>20,698</b></td>
-<td align="right">1,564</td>
+<td align="right"><b>20,842</b></td>
+<td align="right">1,579</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/go-playground.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/go-playground/validator"><b>go-playground/validator</b></a><br><sub>:100:Go Struct and Field validation, including Cross Field, Cross Struct, Map, Slice and Array diving</sub></td>
-<td align="right"><b>20,256</b></td>
-<td align="right">1,536</td>
+<td align="right"><b>20,257</b></td>
+<td align="right">1,551</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/ExistentialAudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ExistentialAudio/BlackHole"><b>ExistentialAudio/BlackHole</b></a><br><sub>BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zer…</sub></td>
-<td align="right"><b>20,238</b></td>
+<td align="right"><b>20,243</b></td>
 <td align="right">858</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/stas00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stas00/ml-engineering"><b>stas00/ml-engineering</b></a><br><sub>Machine Learning Engineering Open Book</sub></td>
-<td align="right"><b>19,908</b></td>
-<td align="right">1,336</td>
+<td align="right"><b>19,916</b></td>
+<td align="right">1,339</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/mountain-loop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mountain-loop/yaak"><b>mountain-loop/yaak</b></a><br><sub>The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSockets, Server Sent Events, and gRPC 🦬</sub></td>
-<td align="right"><b>19,693</b></td>
-<td align="right">873</td>
+<td align="right"><b>19,715</b></td>
+<td align="right">874</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/plotly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plotly/plotly.py"><b>plotly/plotly.py</b></a><br><sub>The interactive graphing library for Python :sparkles:</sub></td>
-<td align="right"><b>19,005</b></td>
-<td align="right">2,958</td>
+<td align="right"><b>19,015</b></td>
+<td align="right">2,959</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/muratcankoylan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"><b>muratcankoylan/Agent-Skills-for-Context-Engineering</b></a><br><sub>A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent sys…</sub></td>
-<td align="right"><b>18,583</b></td>
+<td align="right"><b>18,594</b></td>
 <td align="right">1,538</td>
 <td>Python</td>
 </tr>
@@ -277,23 +277,23 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/caronc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/caronc/apprise"><b>caronc/apprise</b></a><br><sub>Apprise - Push Notifications that work with just about every platform!</sub></td>
-<td align="right"><b>18,288</b></td>
-<td align="right">773</td>
+<td align="right"><b>18,317</b></td>
+<td align="right">786</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/Sonarr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sonarr/Sonarr"><b>Sonarr/Sonarr</b></a><br><sub>Smart PVR for newsgroup and bittorrent users.</sub></td>
-<td align="right"><b>18,159</b></td>
-<td align="right">2,153</td>
-<td>C#</td>
+<td><img src="https://github.com/clauderic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clauderic/dnd-kit"><b>clauderic/dnd-kit</b></a><br><sub>The modern toolkit for building drag and drop interfaces</sub></td>
+<td align="right"><b>18,210</b></td>
+<td align="right">998</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/clauderic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clauderic/dnd-kit"><b>clauderic/dnd-kit</b></a><br><sub>The modern toolkit for building drag and drop interfaces</sub></td>
-<td align="right"><b>18,109</b></td>
-<td align="right">988</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/Sonarr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sonarr/Sonarr"><b>Sonarr/Sonarr</b></a><br><sub>Smart PVR for newsgroup and bittorrent users.</sub></td>
+<td align="right"><b>18,198</b></td>
+<td align="right">2,163</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -732,15 +732,15 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 19 | ████████ | 298k | #10 <a href="https://github.com/tobi/qmd">tobi/qmd</a> |
+| TypeScript | 19 | ████████ | 299k | #10 <a href="https://github.com/tobi/qmd">tobi/qmd</a> |
 | JavaScript | 16 | ██████▊ | 342k | #3 <a href="https://github.com/gorhill/uBlock">gorhill/uBlock</a> |
 | Python | 15 | ██████▍ | 267k | #5 <a href="https://github.com/ziishaned/learn-regex">ziishaned/learn-regex</a> |
-| Go | 9 | ███▊ | 181k | #8 <a href="https://github.com/tailscale/tailscale">tailscale/tailscale</a> |
+| Go | 9 | ███▊ | 182k | #8 <a href="https://github.com/tailscale/tailscale">tailscale/tailscale</a> |
 | No language detected | 9 | ███▊ | 180k | #7 <a href="https://github.com/k88hudson/git-flight-rules">k88hudson/git-flight-rules</a> |
 | Rust | 6 | ██▌ | 271k | #1 <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
 | Jupyter Notebook | 3 | █▎ | 63k | #17 <a href="https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers">CamDavidsonPilon/Probabilistic-Programm…</a> |
-| C++ | 3 | █▎ | 63k | #13 <a href="https://github.com/ossrs/srs">ossrs/srs</a> |
-| C# | 3 | █▎ | 56k | #18 <a href="https://github.com/Devolutions/UniGetUI">Devolutions/UniGetUI</a> |
+| C++ | 3 | █▎ | 63k | #14 <a href="https://github.com/ossrs/srs">ossrs/srs</a> |
+| C# | 3 | █▎ | 57k | #18 <a href="https://github.com/Devolutions/UniGetUI">Devolutions/UniGetUI</a> |
 | C | 3 | █▎ | 50k | #31 <a href="https://github.com/ExistentialAudio/BlackHole">ExistentialAudio/BlackHole</a> |
 | Swift | 2 | ▉ | 21k | #70 <a href="https://github.com/mrkai77/Loop">mrkai77/Loop</a> |
 | MDX | 1 | ▍ | 75k | #2 <a href="https://github.com/thedaviddias/Front-End-Checklist">thedaviddias/Front-End-Checklist</a> |

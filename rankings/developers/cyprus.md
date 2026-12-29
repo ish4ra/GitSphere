@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/zloirock"><img src="https://avatars.githubusercontent.com/u/2213682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zloirock"><b>Denis Pushkarev</b></a><br><sub>&#64;zloirock</sub></td>
-<td align="right"><b>7,524</b></td>
+<td align="right"><b>7,526</b></td>
 <td align="right">10</td>
 <td><sub>Cyprus, Larnaca</sub></td>
 </tr>
@@ -290,38 +290,38 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/Ege-Deniz"><img src="https://avatars.githubusercontent.com/u/91334450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ege-Deniz"><b>Ege</b></a><br><sub>&#64;Ege-Deniz</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">7</td>
-<td><sub>Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/soarez"><img src="https://avatars.githubusercontent.com/u/1357510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soarez"><b>Igor Soarez</b></a><br><sub>&#64;soarez</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">83</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/iamolegga"><img src="https://avatars.githubusercontent.com/u/5501657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamolegga"><b>iamolegga</b></a><br><sub>&#64;iamolegga</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">49</td>
 <td><sub>Λεμεσός, Κύπρος</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/ScriptHUBofficial"><img src="https://avatars.githubusercontent.com/u/106864876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScriptHUBofficial"><b>Script HUB</b></a><br><sub>&#64;ScriptHUBofficial</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">53</td>
 <td><sub>Cyprus , Limassol</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/BhashkarFulara369"><img src="https://avatars.githubusercontent.com/u/89032019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BhashkarFulara369"><b>Bhashkar Fulara</b></a><br><sub>&#64;BhashkarFulara369</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">31</td>
 <td><sub>Terra</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/Ege-Deniz"><img src="https://avatars.githubusercontent.com/u/91334450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ege-Deniz"><b>Ege</b></a><br><sub>&#64;Ege-Deniz</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">7</td>
+<td><sub>Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,227 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,223 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 77 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

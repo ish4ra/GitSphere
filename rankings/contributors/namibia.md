@@ -476,6 +476,15 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/AKChumba"><img src="https://avatars.githubusercontent.com/u/152489710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AKChumba"><b>alvan</b></a><br><sub>&#64;AKChumba · 12 followers</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">156</td>
+<td align="right">8</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/Josua-dev"><img src="https://avatars.githubusercontent.com/u/183984329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josua-dev"><b>Josua</b></a><br><sub>&#64;Josua-dev · 8 followers</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">155</td>
@@ -484,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/carmelin-neto"><img src="https://avatars.githubusercontent.com/u/179583210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carmelin-neto"><b>Carmelino-Neto</b></a><br><sub>&#64;carmelin-neto · 0 followers</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">166</td>
@@ -493,16 +502,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/makosaisaac"><img src="https://avatars.githubusercontent.com/u/59021495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makosaisaac"><b>Isaac Makosa</b></a><br><sub>&#64;makosaisaac · 14 followers</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">141</td>
+<td align="right"><b>180</b></td>
+<td align="right">140</td>
 <td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/herokenshinmate"><img src="https://avatars.githubusercontent.com/u/15727200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/herokenshinmate"><b>The Real Raw Gary</b></a><br><sub>&#64;herokenshinmate · 0 followers</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">173</td>
@@ -511,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/velaragirlgroup"><img src="https://avatars.githubusercontent.com/u/287329925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/velaragirlgroup"><b>VELARA</b></a><br><sub>&#64;velaragirlgroup · 2 followers</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">172</td>
@@ -520,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/SuomaNuunyango"><img src="https://avatars.githubusercontent.com/u/325784076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuomaNuunyango"><b>Suoma Panduleni Nuunyango</b></a><br><sub>&#64;SuomaNuunyango · 0 followers</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">172</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Classio08"><img src="https://avatars.githubusercontent.com/u/70638078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Classio08"><b>Tunelao Haindobo</b></a><br><sub>&#64;Classio08 · 0 followers</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">150</td>
@@ -538,21 +547,12 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/rubenmatias8222-hub"><img src="https://avatars.githubusercontent.com/u/278760734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenmatias8222-hub"><b>Ruben Matias</b></a><br><sub>&#64;rubenmatias8222-hub · 0 followers</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">160</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/AKChumba"><img src="https://avatars.githubusercontent.com/u/152489710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AKChumba"><b>alvan</b></a><br><sub>&#64;AKChumba · 12 followers</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">141</td>
-<td align="right">8</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>

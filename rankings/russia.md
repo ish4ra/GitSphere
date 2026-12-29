@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/ValdikSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ValdikSS/GoodbyeDPI"><b>ValdikSS/GoodbyeDPI</b></a><br><sub>GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows)</sub></td>
 <td align="right"><b>28,948</b></td>
-<td align="right">2,275</td>
+<td align="right">2,271</td>
 <td>C</td>
 </tr>
 <tr>

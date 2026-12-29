@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/Azad77"><img src="https://avatars.githubusercontent.com/u/31017704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azad77"><b>Dr Azad Rasul</b></a><br><sub>&#64;Azad77</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">55</td>
-<td><sub>Soran, Kurdistan Region, Iraq</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/kosratdev"><img src="https://avatars.githubusercontent.com/u/10336475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kosratdev"><b>Kosrat Ahmed</b></a><br><sub>&#64;kosratdev</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">58</td>
 <td><sub>Erbil, Iraq</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/Azad77"><img src="https://avatars.githubusercontent.com/u/31017704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azad77"><b>Dr Azad Rasul</b></a><br><sub>&#64;Azad77</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">55</td>
+<td><sub>Soran, Kurdistan Region, Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -213,10 +213,10 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Lu3ky13"><img src="https://avatars.githubusercontent.com/u/60549548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lu3ky13"><b>Lu3ky13</b></a><br><sub>&#64;Lu3ky13</sub></td>
+<td><a href="https://github.com/JADE3E"><img src="https://avatars.githubusercontent.com/u/264783980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JADE3E"><b>&#42;:･ﾟ✧&#42;:･ﾟ JADE! &#42;:･ﾟ✧&#42;:･ﾟ</b></a><br><sub>&#64;JADE3E</sub></td>
 <td align="right"><b>160</b></td>
-<td align="right">25</td>
-<td><sub>iraq</sub></td>
+<td align="right">3</td>
+<td><sub>Can be found close by spawn, JJK, Gachikuta, KN…</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -227,10 +227,10 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/JADE3E"><img src="https://avatars.githubusercontent.com/u/264783980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JADE3E"><b>&#42;:･ﾟ✧&#42;:･ﾟ JADE! &#42;:･ﾟ✧&#42;:･ﾟ</b></a><br><sub>&#64;JADE3E</sub></td>
+<td><a href="https://github.com/Lu3ky13"><img src="https://avatars.githubusercontent.com/u/60549548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lu3ky13"><b>Lu3ky13</b></a><br><sub>&#64;Lu3ky13</sub></td>
 <td align="right"><b>159</b></td>
-<td align="right">3</td>
-<td><sub>Can be found close by spawn, JJK, Gachikuta, KN…</sub></td>
+<td align="right">25</td>
+<td><sub>iraq</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,400 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,394 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 34 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

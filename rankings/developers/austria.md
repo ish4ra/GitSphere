@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko</sub></td>
-<td align="right"><b>27,012</b></td>
+<td align="right"><b>27,013</b></td>
 <td align="right">355</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/nefarius"><img src="https://avatars.githubusercontent.com/u/286631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nefarius"><b>Benjamin Höglinger-Stelzer</b></a><br><sub>&#64;nefarius</sub></td>
-<td align="right"><b>1,657</b></td>
+<td align="right"><b>1,658</b></td>
 <td align="right">249</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/m1k1o"><img src="https://avatars.githubusercontent.com/u/7534274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m1k1o"><b>Miroslav Šedivý</b></a><br><sub>&#64;m1k1o</sub></td>
-<td align="right"><b>585</b></td>
+<td align="right"><b>586</b></td>
 <td align="right">42</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -944,7 +944,7 @@
 | 302 | [mikex86](https://github.com/mikex86) <sub>&#64;mikex86</sub> | **157** | 38 | <sub>Austria</sub> |
 | 303 | [Martin Mandl](https://github.com/m2mtech) <sub>&#64;m2mtech</sub> | **156** | 65 | <sub>Vienna, Austria</sub> |
 | 304 | [leecher1337](https://github.com/leecher1337) <sub>&#64;leecher1337</sub> | **156** | 62 | <sub>Vienna</sub> |
-| 305 | [Steve Preu](https://github.com/unbraind) <sub>&#64;unbraind</sub> | **156** | 53 | <sub>Austria</sub> |
+| 305 | [Steve Preu](https://github.com/unbraind) <sub>&#64;unbraind</sub> | **156** | 54 | <sub>Austria</sub> |
 | 306 | [chrissix666](https://github.com/chrissix666) <sub>&#64;chrissix666</sub> | **156** | 33 | <sub>Austria</sub> |
 | 307 | [jyc.dev](https://github.com/jycouet) <sub>&#64;jycouet</sub> | **155** | 190 | <sub>Vienna, Austria</sub> |
 | 308 | [Aaron Cruz](https://github.com/mraaroncruz) <sub>&#64;mraaroncruz</sub> | **155** | 127 | <sub>Vienna, Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,466 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

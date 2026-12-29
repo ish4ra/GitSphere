@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/portainer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portainer/portainer"><b>portainer/portainer</b></a><br><sub>Making Docker and Kubernetes management easy.</sub></td>
-<td align="right"><b>39,073</b></td>
-<td align="right">2,985</td>
+<td align="right"><b>39,077</b></td>
+<td align="right">2,979</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml2"><b>ageron/handson-ml2</b></a><br><sub>⛔️ DEPRECATED – See https://github.com/ageron/handson-ml3 or handson-mlp instead.</sub></td>
-<td align="right"><b>29,944</b></td>
-<td align="right">13,081</td>
+<td align="right"><b>29,940</b></td>
+<td align="right">13,083</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml"><b>ageron/handson-ml</b></a><br><sub>⛔️ DEPRECATED – See https://github.com/ageron/handson-ml3 or handson-mlp instead.</sub></td>
 <td align="right"><b>25,589</b></td>
-<td align="right">12,621</td>
+<td align="right">12,617</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/deviantony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deviantony/docker-elk"><b>deviantony/docker-elk</b></a><br><sub>The Elastic stack (ELK) powered by Docker and Compose.</sub></td>
-<td align="right"><b>18,384</b></td>
-<td align="right">6,788</td>
+<td align="right"><b>18,385</b></td>
+<td align="right">6,783</td>
 <td>Shell</td>
 </tr>
 <tr>

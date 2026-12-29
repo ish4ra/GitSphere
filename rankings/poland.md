@@ -25,43 +25,43 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/the-book-of-secret-knowledge"><b>trimstray/the-book-of-secret-knowledge</b></a><br><sub>A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.</sub></td>
-<td align="right"><b>269,120</b></td>
-<td align="right">15,214</td>
+<td align="right"><b>270,026</b></td>
+<td align="right">15,241</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/exelban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exelban/stats"><b>exelban/stats</b></a><br><sub>macOS system monitor in your menu bar</sub></td>
-<td align="right"><b>44,253</b></td>
-<td align="right">1,729</td>
+<td align="right"><b>44,329</b></td>
+<td align="right">1,740</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/tabler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tabler/tabler"><b>tabler/tabler</b></a><br><sub>Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 7000+ icons, dark mode, RTL.</sub></td>
-<td align="right"><b>42,325</b></td>
-<td align="right">4,465</td>
+<td align="right"><b>42,344</b></td>
+<td align="right">4,469</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/qarmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qarmin/czkawka"><b>qarmin/czkawka</b></a><br><sub>Multi functional app to find duplicates, empty folders, similar images etc.</sub></td>
-<td align="right"><b>36,665</b></td>
-<td align="right">1,331</td>
+<td align="right"><b>36,821</b></td>
+<td align="right">1,343</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/czlonkowski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/czlonkowski/n8n-mcp"><b>czlonkowski/n8n-mcp</b></a><br><sub>MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build…</sub></td>
-<td align="right"><b>23,457</b></td>
-<td align="right">3,693</td>
+<td align="right"><b>23,480</b></td>
+<td align="right">3,704</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/tabler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tabler/tabler-icons"><b>tabler/tabler-icons</b></a><br><sub>A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in your web projects.</sub></td>
-<td align="right"><b>23,131</b></td>
-<td align="right">1,306</td>
+<td align="right"><b>23,164</b></td>
+<td align="right">1,310</td>
 <td>JavaScript</td>
 </tr>
 <tr>

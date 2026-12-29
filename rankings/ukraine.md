@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/serhii-londar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serhii-londar/open-source-mac-os-apps"><b>serhii-londar/open-source-mac-os-apps</b></a><br><sub>🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://…</sub></td>
-<td align="right"><b>52,591</b></td>
-<td align="right">3,975</td>
+<td align="right"><b>52,702</b></td>
+<td align="right">4,059</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/vadimdemedes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vadimdemedes/ink"><b>vadimdemedes/ink</b></a><br><sub>🌈 React for interactive command-line apps</sub></td>
-<td align="right"><b>40,422</b></td>
-<td align="right">1,083</td>
+<td align="right"><b>40,433</b></td>
+<td align="right">1,082</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/denysdovhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denysdovhan/wtfjs"><b>denysdovhan/wtfjs</b></a><br><sub>🤪 A list of funny and tricky JavaScript examples</sub></td>
-<td align="right"><b>37,680</b></td>
-<td align="right">2,661</td>
+<td align="right"><b>37,686</b></td>
+<td align="right">2,659</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/dimsemenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimsemenov/PhotoSwipe"><b>dimsemenov/PhotoSwipe</b></a><br><sub>JavaScript image gallery for mobile and desktop, modular, framework independent</sub></td>
-<td align="right"><b>25,327</b></td>
-<td align="right">3,255</td>
+<td align="right"><b>25,335</b></td>
+<td align="right">3,256</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 17 | ████████ | 176k | #1 <a href="https://github.com/serhii-londar/open-source-mac-os-apps">serhii-londar/open-source-mac-os-apps</a> |
+| JavaScript | 17 | ████████ | 177k | #1 <a href="https://github.com/serhii-londar/open-source-mac-os-apps">serhii-londar/open-source-mac-os-apps</a> |
 | TypeScript | 16 | ███████▌ | 109k | #2 <a href="https://github.com/vadimdemedes/ink">vadimdemedes/ink</a> |
 | Java | 13 | ██████▏ | 55k | #11 <a href="https://github.com/Yalantis/uCrop">Yalantis/uCrop</a> |
 | Swift | 13 | ██████▏ | 52k | #16 <a href="https://github.com/glushchenko/fsnotes">glushchenko/fsnotes</a> |

@@ -297,52 +297,52 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/vikiluk"><img src="https://avatars.githubusercontent.com/u/86417627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikiluk"><b>𝒱𝒾𝓀𝒾</b></a><br><sub>&#64;vikiluk</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">7</td>
-<td><sub>Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/gamelaster"><img src="https://avatars.githubusercontent.com/u/1665373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gamelaster"><b>Marek Kraus</b></a><br><sub>&#64;gamelaster</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">123</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/markub3327"><img src="https://avatars.githubusercontent.com/u/74611856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markub3327"><b>Martin Kubovčík</b></a><br><sub>&#64;markub3327</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">47</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/mkottman"><img src="https://avatars.githubusercontent.com/u/144990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkottman"><b>Michal Kottman</b></a><br><sub>&#64;mkottman</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">35</td>
 <td><sub>Bratislava, Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">0</td>
-<td><sub>Slovakia</sub></td>
+<td align="right">43</td>
+<td><a href="https://github.com/miroslav-reiter"><img src="https://avatars.githubusercontent.com/u/24510943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslav-reiter"><b>Miroslav Reiter</b></a><br><sub>&#64;miroslav-reiter</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">129</td>
+<td><sub>Bratislava</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/ondrajz"><img src="https://avatars.githubusercontent.com/u/1229233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ondrajz"><b>Ondrej Fabry</b></a><br><sub>&#64;ondrajz</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">58</td>
 <td><sub>Bratislava, Slovakia</sub></td>
 </tr>
 <tr>
+<td align="right">45</td>
+<td><a href="https://github.com/vikiluk"><img src="https://avatars.githubusercontent.com/u/86417627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikiluk"><b>𝒱𝒾𝓀𝒾</b></a><br><sub>&#64;vikiluk</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">7</td>
+<td><sub>Slovakia</sub></td>
+</tr>
+<tr>
 <td align="right">46</td>
-<td><a href="https://github.com/miroslav-reiter"><img src="https://avatars.githubusercontent.com/u/24510943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslav-reiter"><b>Miroslav Reiter</b></a><br><sub>&#64;miroslav-reiter</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">129</td>
-<td><sub>Bratislava</sub></td>
+<td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">0</td>
+<td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1481,9 +1481,9 @@
 | 823 | [Pavel Šimon](https://github.com/PavelSimon) <sub>&#64;PavelSimon</sub> | **11** | 39 | <sub>Slovakia</sub> |
 | 824 | [Boris Burdiliak](https://github.com/bburdiliak) <sub>&#64;bburdiliak</sub> | **11** | 38 | <sub>Slovakia</sub> |
 | 825 | [Oleksii Dubniak](https://github.com/hqpr) <sub>&#64;hqpr</sub> | **11** | 38 | <sub>Bratislava</sub> |
-| 826 | [Igor Zboran](https://github.com/igi64) <sub>&#64;igi64</sub> | **11** | 35 | <sub>EU, Slovakia</sub> |
-| 827 | [Patrik Nagy](https://github.com/Patrik-OM1EPT) <sub>&#64;Patrik-OM1EPT</sub> | **11** | 34 | <sub>Bratislava, Slovakia</sub> |
-| 828 | [Vladyslav Prytula](https://github.com/vladyslav-prytula) <sub>&#64;vladyslav-prytula</sub> | **11** | 33 | <sub>Bratislava, Slovakia</sub> |
+| 826 | [Vladyslav Prytula](https://github.com/vladyslav-prytula) <sub>&#64;vladyslav-prytula</sub> | **11** | 36 | <sub>Bratislava, Slovakia</sub> |
+| 827 | [Igor Zboran](https://github.com/igi64) <sub>&#64;igi64</sub> | **11** | 35 | <sub>EU, Slovakia</sub> |
+| 828 | [Patrik Nagy](https://github.com/Patrik-OM1EPT) <sub>&#64;Patrik-OM1EPT</sub> | **11** | 34 | <sub>Bratislava, Slovakia</sub> |
 | 829 | [AndyGFX](https://github.com/AndyGFX) <sub>&#64;AndyGFX</sub> | **11** | 28 | <sub>Slovakia</sub> |
 | 830 | [Alex](https://github.com/AlexIzh) <sub>&#64;AlexIzh</sub> | **11** | 27 | <sub>Bratislava</sub> |
 | 831 | [Miroslav Hettes](https://github.com/mirrec) <sub>&#64;mirrec</sub> | **11** | 27 | <sub>Bratislava, Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 20 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

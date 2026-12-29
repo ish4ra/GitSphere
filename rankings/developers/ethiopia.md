@@ -563,31 +563,31 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/lleull"><img src="https://avatars.githubusercontent.com/u/138756889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lleull"><b>Leul Mekonnen</b></a><br><sub>&#64;lleull</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">40</td>
+<td><sub>Addis Abeba, ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/petrostsibika-sudo"><img src="https://avatars.githubusercontent.com/u/343470187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrostsibika-sudo"><b>Petros Tsibika</b></a><br><sub>&#64;petrostsibika-sudo</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">18</td>
+<td><sub>Addis Ababa</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/sitiabdulaziz11"><img src="https://avatars.githubusercontent.com/u/113891119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitiabdulaziz11"><b>siti abdulaziz</b></a><br><sub>&#64;sitiabdulaziz11</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">44</td>
 <td><sub>Ethiopia, Addis Ababa</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><a href="https://github.com/lleull"><img src="https://avatars.githubusercontent.com/u/138756889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lleull"><b>Leul Mekonnen</b></a><br><sub>&#64;lleull</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">40</td>
-<td><sub>Addis Abeba, ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vernu"><b>vernu</b></a><br><sub>&#64;vernu</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">25</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/petrostsibika-sudo"><img src="https://avatars.githubusercontent.com/u/343470187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrostsibika-sudo"><b>Petros Tsibika</b></a><br><sub>&#64;petrostsibika-sudo</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">18</td>
-<td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 15 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

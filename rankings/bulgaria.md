@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/bobeff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobeff/open-source-games"><b>bobeff/open-source-games</b></a><br><sub>A list of open source games.</sub></td>
-<td align="right"><b>19,198</b></td>
-<td align="right">1,951</td>
+<td align="right"><b>19,247</b></td>
+<td align="right">1,953</td>
 <td>Python</td>
 </tr>
 <tr>

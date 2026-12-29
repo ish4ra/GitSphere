@@ -25,106 +25,106 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/TapXWorld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TapXWorld/ChinaTextbook"><b>TapXWorld/ChinaTextbook</b></a><br><sub>所有小初高、大学PDF教材。</sub></td>
-<td align="right"><b>86,238</b></td>
-<td align="right">19,600</td>
+<td align="right"><b>86,330</b></td>
+<td align="right">19,612</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/wasabeef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasabeef/awesome-android-ui"><b>wasabeef/awesome-android-ui</b></a><br><sub>A curated list of awesome Android UI/UX libraries</sub></td>
-<td align="right"><b>59,151</b></td>
-<td align="right">10,223</td>
+<td align="right"><b>59,204</b></td>
+<td align="right">10,222</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/DayuanJiang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DayuanJiang/next-ai-draw-io"><b>DayuanJiang/next-ai-draw-io</b></a><br><sub>Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor,…</sub></td>
-<td align="right"><b>37,721</b></td>
-<td align="right">3,807</td>
+<td align="right"><b>37,765</b></td>
+<td align="right">3,815</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/AtsushiSakai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AtsushiSakai/PythonRobotics"><b>AtsushiSakai/PythonRobotics</b></a><br><sub>Python sample codes and textbook for robotics algorithms.</sub></td>
-<td align="right"><b>31,197</b></td>
-<td align="right">7,483</td>
+<td align="right"><b>31,254</b></td>
+<td align="right">7,491</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/blueimp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blueimp/jQuery-File-Upload"><b>blueimp/jQuery-File-Upload</b></a> <sub>archived</sub><br><sub>File Upload widget with multiple file selection, drag&amp;drop support, progress bar, validation and preview images, audio…</sub></td>
-<td align="right"><b>30,660</b></td>
-<td align="right">7,661</td>
+<td align="right"><b>30,657</b></td>
+<td align="right">7,660</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/yamadashy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yamadashy/repomix"><b>yamadashy/repomix</b></a><br><sub>📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you n…</sub></td>
-<td align="right"><b>30,150</b></td>
-<td align="right">1,729</td>
+<td align="right"><b>30,217</b></td>
+<td align="right">1,740</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nagadomi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nagadomi/waifu2x"><b>nagadomi/waifu2x</b></a><br><sub>Image Super-Resolution for Anime-Style Art</sub></td>
-<td align="right"><b>28,258</b></td>
-<td align="right">2,641</td>
+<td align="right"><b>28,271</b></td>
+<td align="right">2,640</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/ruby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruby/ruby"><b>ruby/ruby</b></a><br><sub>The Ruby Programming Language</sub></td>
-<td align="right"><b>23,948</b></td>
-<td align="right">5,750</td>
+<td align="right"><b>23,947</b></td>
+<td align="right">5,755</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/dennybritz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dennybritz/reinforcement-learning"><b>dennybritz/reinforcement-learning</b></a><br><sub>Implementation of Reinforcement Learning Algorithms. Python, OpenAI Gym, Tensorflow. Exercises and Solutions to accompa…</sub></td>
-<td align="right"><b>22,196</b></td>
-<td align="right">6,083</td>
+<td align="right"><b>22,198</b></td>
+<td align="right">6,082</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/kenjihiranabe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kenjihiranabe/The-Art-of-Linear-Algebra"><b>kenjihiranabe/The-Art-of-Linear-Algebra</b></a><br><sub>Graphic notes on Gilbert Strang&#39;s &quot;Linear Algebra for Everyone&quot;</sub></td>
-<td align="right"><b>21,956</b></td>
-<td align="right">2,585</td>
+<td align="right"><b>21,953</b></td>
+<td align="right">2,586</td>
 <td>PostScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/bee-san.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bee-san/Ciphey"><b>bee-san/Ciphey</b></a><br><sub>⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡</sub></td>
-<td align="right"><b>21,860</b></td>
-<td align="right">1,464</td>
+<td align="right"><b>21,867</b></td>
+<td align="right">1,463</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/brettwooldridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brettwooldridge/HikariCP"><b>brettwooldridge/HikariCP</b></a><br><sub>光 HikariCP・A solid, high-performance, JDBC connection pool at last.</sub></td>
-<td align="right"><b>21,264</b></td>
-<td align="right">3,025</td>
+<td align="right"><b>21,261</b></td>
+<td align="right">3,024</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/bee-san.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bee-san/RustScan"><b>bee-san/RustScan</b></a><br><sub>🤖 The Modern Port Scanner 🤖</sub></td>
-<td align="right"><b>21,027</b></td>
-<td align="right">1,438</td>
+<td align="right"><b>21,049</b></td>
+<td align="right">1,440</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/kajisho5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kajisho5/ffmpeg-skill"><b>kajisho5/ffmpeg-skill</b></a><br><sub>Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file.…</sub></td>
-<td align="right"><b>18,835</b></td>
-<td align="right">1,443</td>
+<td align="right"><b>19,121</b></td>
+<td align="right">1,492</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/kitao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitao/pyxel"><b>kitao/pyxel</b></a><br><sub>A retro game engine for Python</sub></td>
-<td align="right"><b>18,753</b></td>
-<td align="right">982</td>
+<td align="right"><b>18,765</b></td>
+<td align="right">985</td>
 <td>Rust</td>
 </tr>
 <tr>

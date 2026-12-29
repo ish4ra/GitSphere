@@ -348,14 +348,14 @@
 <td align="right">47</td>
 <td><a href="https://github.com/javadibrahimli"><img src="https://avatars.githubusercontent.com/u/76445357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javadibrahimli"><b>Javad Ibrahimli</b></a><br><sub>&#64;javadibrahimli</sub></td>
 <td align="right"><b>165</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/fazilmemmedzade"><img src="https://avatars.githubusercontent.com/u/193615185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazilmemmedzade"><b>Fazil Məmmədzadə</b></a><br><sub>&#64;fazilmemmedzade</sub></td>
 <td align="right"><b>165</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

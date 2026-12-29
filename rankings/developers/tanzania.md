@@ -192,24 +192,24 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/rijkerd"><img src="https://avatars.githubusercontent.com/u/18520338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rijkerd"><b>Ricardo Rushatsi</b></a><br><sub>&#64;rijkerd</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">29</td>
-<td><sub>Dar es salaam, Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/ALTUM-02"><img src="https://avatars.githubusercontent.com/u/253796738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALTUM-02"><b>Altum02</b></a><br><sub>&#64;ALTUM-02</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">7</td>
 <td><sub>Dodoma - Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/jackkweyunga"><img src="https://avatars.githubusercontent.com/u/75433841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackkweyunga"><b>Jackson Kweyunga</b></a><br><sub>&#64;jackkweyunga</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>161</b></td>
 <td align="right">107</td>
 <td><sub>Dar es salaam - Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/rijkerd"><img src="https://avatars.githubusercontent.com/u/18520338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rijkerd"><b>Ricardo Rushatsi</b></a><br><sub>&#64;rijkerd</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">29</td>
+<td><sub>Dar es salaam, Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -1672,7 +1672,7 @@
 | Dar-es-salaam | 29 | ▌ | #112 <a href="https://github.com/badger-99">&#64;badger-99</a> |
 | Dar es salaam Tanzania | 22 | ▍ | #95 <a href="https://github.com/dbrax">&#64;dbrax</a> |
 | Zanzibar | 19 | ▍ | #110 <a href="https://github.com/eminogrande">&#64;eminogrande</a> |
-| Dar es salaam - Tanzania | 13 | ▎ | #27 <a href="https://github.com/jackkweyunga">&#64;jackkweyunga</a> |
+| Dar es salaam - Tanzania | 13 | ▎ | #26 <a href="https://github.com/jackkweyunga">&#64;jackkweyunga</a> |
 | Mbeya | 13 | ▎ | #38 <a href="https://github.com/Edwingudfriend">&#64;Edwingudfriend</a> |
 | Arusha Tanzania | 10 | ▎ | #51 <a href="https://github.com/zechtz">&#64;zechtz</a> |
 | Dodoma Tanzania | 7 | ▏ | #28 <a href="https://github.com/SamSpeedX">&#64;SamSpeedX</a> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,359 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 56 of 145 in round 1.
+- **Location discovery:** term 59 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/ai"><img src="https://avatars.githubusercontent.com/u/19343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ai"><b>Andrey Sitnik</b></a><br><sub>&#64;ai · 10,235 followers</sub></td>
+<td><a href="https://github.com/ai"><img src="https://avatars.githubusercontent.com/u/19343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ai"><b>Andrey Sitnik</b></a><br><sub>&#64;ai · 10,236 followers</sub></td>
 <td align="right"><b>5,113</b></td>
 <td align="right">4,862</td>
 <td align="right">67</td>
@@ -1832,32 +1832,32 @@
 | 972 | [Alejandro Martínez](https://github.com/alexito4) <sub>&#64;alexito4</sub> | **58** | 13 | 38 | 1 | 2 |
 | 973 | [David J Nevin](https://github.com/davidjnevin) <sub>&#64;davidjnevin</sub> | **57** | 52 | 0 | 0 | 0 |
 | 974 | [Carlos Garcés](https://github.com/CGarces) <sub>&#64;CGarces</sub> | **57** | 46 | 3 | 0 | 1 |
-| 975 | [Luis Medel](https://github.com/luismedel) <sub>&#64;luismedel</sub> | **56** | 33 | 1 | 1 | 1 |
-| 976 | [Joaquín Fernández Campo](https://github.com/xocasdashdash) <sub>&#64;xocasdashdash</sub> | **56** | 27 | 13 | 9 | 2 |
-| 977 | [Antonio Calatrava](https://github.com/acalatrava) <sub>&#64;acalatrava</sub> | **55** | 43 | 4 | 1 | 1 |
-| 978 | [Carles Sala](https://github.com/csala) <sub>&#64;csala</sub> | **55** | 39 | 13 | 0 | 2 |
-| 979 | [Raimon Grau](https://github.com/kidd) <sub>&#64;kidd</sub> | **55** | 37 | 2 | 14 | 0 |
-| 980 | [Javier Alonso](https://github.com/Javinator9889) <sub>&#64;Javinator9889</sub> | **55** | 30 | 12 | 1 | 7 |
-| 981 | [Albert Suarez](https://github.com/AlbertSuarez) <sub>&#64;AlbertSuarez</sub> | **54** | 50 | 3 | 0 | 0 |
-| 982 | [Diego F. Goberna](https://github.com/feiss) <sub>&#64;feiss</sub> | **54** | 49 | 3 | 0 | 0 |
-| 983 | [Maria Eugenia Costa](https://github.com/eugenia1984) <sub>&#64;eugenia1984</sub> | **54** | 46 | 6 | 0 | 0 |
-| 984 | [Vladimir Yartsev](https://github.com/vovayartsev) <sub>&#64;vovayartsev</sub> | **54** | 46 | 1 | 0 | 0 |
-| 985 | [Antonio Cortes (DrZippie)](https://github.com/drzippie) <sub>&#64;drzippie</sub> | **54** | 43 | 3 | 3 | 0 |
-| 986 | [Adrià Fontcuberta](https://github.com/afontcu) <sub>&#64;afontcu</sub> | **53** | 47 | 4 | 0 | 0 |
-| 987 | [Alberto Farias Ayala](https://github.com/cafaray) <sub>&#64;cafaray</sub> | **53** | 45 | 5 | 0 | 0 |
-| 988 | [Sofia Romero Kamermann](https://github.com/SRomK) <sub>&#64;SRomK</sub> | **53** | 42 | 5 | 0 | 0 |
-| 989 | [Kuno Woudt](https://github.com/warpr) <sub>&#64;warpr</sub> | **53** | 39 | 1 | 0 | 10 |
-| 990 | [Laura del Pino Díaz](https://github.com/LauraLaureus) <sub>&#64;LauraLaureus</sub> | **52** | 47 | 0 | 0 | 1 |
-| 991 | [Pedro Amador Rodríguez](https://github.com/pedroamador) <sub>&#64;pedroamador</sub> | **52** | 36 | 7 | 0 | 2 |
-| 992 | [David Buitrago Arenas](https://github.com/dbarenas) <sub>&#64;dbarenas</sub> | **52** | 35 | 5 | 0 | 0 |
-| 993 | [Victor Cañada Ojeda](https://github.com/melo0806a) <sub>&#64;melo0806a</sub> | **51** | 0 | 0 | 0 | 0 |
-| 994 | [Francisco Javier Sanchez Temprano](https://github.com/frango9000) <sub>&#64;frango9000</sub> | **50** | 50 | 0 | 0 | 0 |
-| 995 | [Abdulrahman Abdulkarim](https://github.com/AbdulDroid) <sub>&#64;AbdulDroid</sub> | **50** | 37 | 9 | 4 | 0 |
-| 996 | [tanner-bruce](https://github.com/tanner-bruce) <sub>&#64;tanner-bruce</sub> | **50** | 26 | 9 | 1 | 7 |
-| 997 | [Miguel Ángel Fernández](https://github.com/mafesan) <sub>&#64;mafesan</sub> | **50** | 22 | 9 | 5 | 1 |
-| 998 | [Jose Antonio Bautista Montejo](https://github.com/jbautistam) <sub>&#64;jbautistam</sub> | **49** | 49 | 0 | 0 | 0 |
-| 999 | [Ulises Santana](https://github.com/ulisesantana) <sub>&#64;ulisesantana</sub> | **49** | 48 | 0 | 0 | 0 |
-| 1000 | [developez](https://github.com/d3v3l0p3z) <sub>&#64;d3v3l0p3z</sub> | **49** | 45 | 1 | 0 | 1 |
+| 975 | [berkode](https://github.com/berkode) <sub>&#64;berkode</sub> | **57** | 0 | 1 | 0 | 2 |
+| 976 | [Luis Medel](https://github.com/luismedel) <sub>&#64;luismedel</sub> | **56** | 33 | 1 | 1 | 1 |
+| 977 | [Joaquín Fernández Campo](https://github.com/xocasdashdash) <sub>&#64;xocasdashdash</sub> | **56** | 27 | 13 | 9 | 2 |
+| 978 | [Antonio Calatrava](https://github.com/acalatrava) <sub>&#64;acalatrava</sub> | **55** | 43 | 4 | 1 | 1 |
+| 979 | [Carles Sala](https://github.com/csala) <sub>&#64;csala</sub> | **55** | 39 | 13 | 0 | 2 |
+| 980 | [Raimon Grau](https://github.com/kidd) <sub>&#64;kidd</sub> | **55** | 37 | 2 | 14 | 0 |
+| 981 | [Javier Alonso](https://github.com/Javinator9889) <sub>&#64;Javinator9889</sub> | **55** | 30 | 12 | 1 | 7 |
+| 982 | [Albert Suarez](https://github.com/AlbertSuarez) <sub>&#64;AlbertSuarez</sub> | **54** | 50 | 3 | 0 | 0 |
+| 983 | [Diego F. Goberna](https://github.com/feiss) <sub>&#64;feiss</sub> | **54** | 49 | 3 | 0 | 0 |
+| 984 | [Maria Eugenia Costa](https://github.com/eugenia1984) <sub>&#64;eugenia1984</sub> | **54** | 46 | 6 | 0 | 0 |
+| 985 | [Vladimir Yartsev](https://github.com/vovayartsev) <sub>&#64;vovayartsev</sub> | **54** | 46 | 1 | 0 | 0 |
+| 986 | [Antonio Cortes (DrZippie)](https://github.com/drzippie) <sub>&#64;drzippie</sub> | **54** | 43 | 3 | 3 | 0 |
+| 987 | [Adrià Fontcuberta](https://github.com/afontcu) <sub>&#64;afontcu</sub> | **53** | 47 | 4 | 0 | 0 |
+| 988 | [Alberto Farias Ayala](https://github.com/cafaray) <sub>&#64;cafaray</sub> | **53** | 45 | 5 | 0 | 0 |
+| 989 | [Sofia Romero Kamermann](https://github.com/SRomK) <sub>&#64;SRomK</sub> | **53** | 42 | 5 | 0 | 0 |
+| 990 | [Kuno Woudt](https://github.com/warpr) <sub>&#64;warpr</sub> | **53** | 39 | 1 | 0 | 10 |
+| 991 | [Laura del Pino Díaz](https://github.com/LauraLaureus) <sub>&#64;LauraLaureus</sub> | **52** | 47 | 0 | 0 | 1 |
+| 992 | [Pedro Amador Rodríguez](https://github.com/pedroamador) <sub>&#64;pedroamador</sub> | **52** | 36 | 7 | 0 | 2 |
+| 993 | [David Buitrago Arenas](https://github.com/dbarenas) <sub>&#64;dbarenas</sub> | **52** | 35 | 5 | 0 | 0 |
+| 994 | [Victor Cañada Ojeda](https://github.com/melo0806a) <sub>&#64;melo0806a</sub> | **51** | 0 | 0 | 0 | 0 |
+| 995 | [Francisco Javier Sanchez Temprano](https://github.com/frango9000) <sub>&#64;frango9000</sub> | **50** | 50 | 0 | 0 | 0 |
+| 996 | [Abdulrahman Abdulkarim](https://github.com/AbdulDroid) <sub>&#64;AbdulDroid</sub> | **50** | 37 | 9 | 4 | 0 |
+| 997 | [tanner-bruce](https://github.com/tanner-bruce) <sub>&#64;tanner-bruce</sub> | **50** | 26 | 9 | 1 | 7 |
+| 998 | [Miguel Ángel Fernández](https://github.com/mafesan) <sub>&#64;mafesan</sub> | **50** | 22 | 9 | 5 | 1 |
+| 999 | [Jose Antonio Bautista Montejo](https://github.com/jbautistam) <sub>&#64;jbautistam</sub> | **49** | 49 | 0 | 0 | 0 |
+| 1000 | [Ulises Santana](https://github.com/ulisesantana) <sub>&#64;ulisesantana</sub> | **49** | 48 | 0 | 0 | 0 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,353 of 2,491 discovered developers (1,138 awaiting measurement).
+- **Measured:** 1,354 of 2,485 discovered developers (1,131 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 125 in round 1.

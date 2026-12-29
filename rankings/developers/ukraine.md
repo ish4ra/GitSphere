@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/akella"><img src="https://avatars.githubusercontent.com/u/76031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akella"><b>Yuri Artiukh</b></a><br><sub>&#64;akella</sub></td>
-<td align="right"><b>2,728</b></td>
+<td align="right"><b>2,727</b></td>
 <td align="right">207</td>
 <td><sub>Kyiv</sub></td>
 </tr>
@@ -901,27 +901,27 @@
 | 259 | [MarcaDian](https://github.com/MarcaDian) <sub>&#64;MarcaDian</sub> | **167** | 2 | <sub>Ukraine</sub> |
 | 260 | [0x000cb](https://github.com/0x000cb) <sub>&#64;0x000cb</sub> | **167** | 0 | <sub>Ukraine, Kiev</sub> |
 | 261 | [Olha](https://github.com/MountbattenPink) <sub>&#64;MountbattenPink</sub> | **165** | 23 | <sub>Kyiv, Ukraine</sub> |
-| 262 | [ludmila](https://github.com/ludmila51) <sub>&#64;ludmila51</sub> | **165** | 5 | <sub>ukraine</sub> |
-| 263 | [Alex Kozack](https://github.com/cawa-93) <sub>&#64;cawa-93</sub> | **164** | 136 | <sub>Ukraine</sub> |
-| 264 | [Yurii Kuznietsov](https://github.com/yurikuzn) <sub>&#64;yurikuzn</sub> | **164** | 29 | <sub>Ukraine, Chernivtsi</sub> |
-| 265 | [and184](https://github.com/and184) <sub>&#64;and184</sub> | **164** | 10 | <sub>KYIV</sub> |
-| 266 | [Dan Antoshchenko](https://github.com/TropComplique) <sub>&#64;TropComplique</sub> | **163** | 35 | <sub>Kyiv, Ukraine</sub> |
-| 267 | [Danylo](https://github.com/werman) <sub>&#64;werman</sub> | **163** | 30 | <sub>Ukraine</sub> |
-| 268 | [Kate Dorosh](https://github.com/KateDorosh) <sub>&#64;KateDorosh</sub> | **163** | 10 | <sub>Ukraine</sub> |
-| 269 | [Vladyslav Dalechyn](https://github.com/dalechyn) <sub>&#64;dalechyn</sub> | **162** | 103 | <sub>Kyiv, Ukraine</sub> |
-| 270 | [Bogdan0184](https://github.com/superstarlancer) <sub>&#64;superstarlancer</sub> | **162** | 22 | <sub>Ukraine</sub> |
-| 271 | [Andrii Hazin](https://github.com/ndrhzn) <sub>&#64;ndrhzn</sub> | **160** | 27 | <sub>Kyiv</sub> |
-| 272 | [Vladyslav Spirin](https://github.com/vladspirin) <sub>&#64;vladspirin</sub> | **160** | 6 | <sub>Chernivtsi, Ukraine</sub> |
-| 273 | [Sergey](https://github.com/DrynkinSergey) <sub>&#64;DrynkinSergey</sub> | **159** | 83 | <sub>Ukraine</sub> |
-| 274 | [Artem Sadovskyi](https://github.com/Stringls) <sub>&#64;Stringls</sub> | **159** | 23 | <sub>UA</sub> |
-| 275 | [Anton Maminov](https://github.com/mamantoha) <sub>&#64;mamantoha</sub> | **158** | 103 | <sub>Ternopil, Ukraine</sub> |
+| 262 | [Alex Kozack](https://github.com/cawa-93) <sub>&#64;cawa-93</sub> | **164** | 136 | <sub>Ukraine</sub> |
+| 263 | [Yurii Kuznietsov](https://github.com/yurikuzn) <sub>&#64;yurikuzn</sub> | **164** | 29 | <sub>Ukraine, Chernivtsi</sub> |
+| 264 | [and184](https://github.com/and184) <sub>&#64;and184</sub> | **164** | 10 | <sub>KYIV</sub> |
+| 265 | [Dan Antoshchenko](https://github.com/TropComplique) <sub>&#64;TropComplique</sub> | **163** | 35 | <sub>Kyiv, Ukraine</sub> |
+| 266 | [Danylo](https://github.com/werman) <sub>&#64;werman</sub> | **163** | 30 | <sub>Ukraine</sub> |
+| 267 | [Kate Dorosh](https://github.com/KateDorosh) <sub>&#64;KateDorosh</sub> | **163** | 10 | <sub>Ukraine</sub> |
+| 268 | [Vladyslav Dalechyn](https://github.com/dalechyn) <sub>&#64;dalechyn</sub> | **162** | 103 | <sub>Kyiv, Ukraine</sub> |
+| 269 | [Bogdan0184](https://github.com/superstarlancer) <sub>&#64;superstarlancer</sub> | **162** | 22 | <sub>Ukraine</sub> |
+| 270 | [Andrii Hazin](https://github.com/ndrhzn) <sub>&#64;ndrhzn</sub> | **160** | 27 | <sub>Kyiv</sub> |
+| 271 | [Vladyslav Spirin](https://github.com/vladspirin) <sub>&#64;vladspirin</sub> | **160** | 6 | <sub>Chernivtsi, Ukraine</sub> |
+| 272 | [Sergey](https://github.com/DrynkinSergey) <sub>&#64;DrynkinSergey</sub> | **159** | 83 | <sub>Ukraine</sub> |
+| 273 | [Artem Sadovskyi](https://github.com/Stringls) <sub>&#64;Stringls</sub> | **159** | 23 | <sub>UA</sub> |
+| 274 | [ludmila](https://github.com/ludmila51) <sub>&#64;ludmila51</sub> | **159** | 5 | <sub>ukraine</sub> |
+| 275 | [Anton Maminov](https://github.com/mamantoha) <sub>&#64;mamantoha</sub> | **158** | 104 | <sub>Ternopil, Ukraine</sub> |
 | 276 | [Alexandr Tovmach](https://github.com/alexandrtovmach) <sub>&#64;alexandrtovmach</sub> | **157** | 101 | <sub>Ukraine</sub> |
 | 277 | [Artur](https://github.com/vap1024) <sub>&#64;vap1024</sub> | **157** | 28 | <sub>Kyiv, Ukraine</sub> |
 | 278 | [Alexey Rykhalskiy](https://github.com/djnzx) <sub>&#64;djnzx</sub> | **156** | 209 | <sub>Kyiv, Ukraine</sub> |
-| 279 | [Oleg Zinchenko](https://github.com/cystbear) <sub>&#64;cystbear</sub> | **155** | 81 | <sub>Ukraine</sub> |
-| 280 | [Oleksandr Semenets](https://github.com/seemyoon) <sub>&#64;seemyoon</sub> | **155** | 71 | <sub>Ukraine</sub> |
-| 281 | [Vitaly Drogan](https://github.com/dvush) <sub>&#64;dvush</sub> | **155** | 42 | <sub>Ukraine</sub> |
-| 282 | [Mykhaylo Yali](https://github.com/michaelyali) <sub>&#64;michaelyali</sub> | **155** | 19 | <sub>Mariupol, Ukraine</sub> |
+| 279 | [Mykhaylo Yali](https://github.com/michaelyali) <sub>&#64;michaelyali</sub> | **156** | 19 | <sub>Mariupol, Ukraine</sub> |
+| 280 | [Oleg Zinchenko](https://github.com/cystbear) <sub>&#64;cystbear</sub> | **155** | 81 | <sub>Ukraine</sub> |
+| 281 | [Oleksandr Semenets](https://github.com/seemyoon) <sub>&#64;seemyoon</sub> | **155** | 71 | <sub>Ukraine</sub> |
+| 282 | [Vitaly Drogan](https://github.com/dvush) <sub>&#64;dvush</sub> | **155** | 42 | <sub>Ukraine</sub> |
 | 283 | [DIMOOON](https://github.com/reewardius) <sub>&#64;reewardius</sub> | **153** | 770 | <sub>Ukraine</sub> |
 | 284 | [Iryna V-N](https://github.com/Iryna-Vyshniak) <sub>&#64;Iryna-Vyshniak</sub> | **152** | 80 | <sub>Ukraine, Kyiv</sub> |
 | 285 | [Oleh](https://github.com/olehxch) <sub>&#64;olehxch</sub> | **152** | 8 | <sub>Ukraine</sub> |
@@ -1678,7 +1678,7 @@
 | Ternopil | 4 | ▏ | #113 <a href="https://github.com/terrysahaidak">&#64;terrysahaidak</a> |
 | Cherkasy | 4 | ▏ | #604 <a href="https://github.com/RobinCK">&#64;RobinCK</a> |
 | Zhytomyr | 3 | ▏ | #58 <a href="https://github.com/applewood101">&#64;applewood101</a> |
-| Chernivtsi | 3 | ▏ | #272 <a href="https://github.com/vladspirin">&#64;vladspirin</a> |
+| Chernivtsi | 3 | ▏ | #271 <a href="https://github.com/vladspirin">&#64;vladspirin</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

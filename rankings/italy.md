@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;938k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;939k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IT.json">JSON</a>
 
 </div>
 
@@ -25,71 +25,71 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/FiloSottile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FiloSottile/mkcert"><b>FiloSottile/mkcert</b></a><br><sub>A simple zero-config tool to make locally trusted development certificates with any names you&#39;d like.</sub></td>
-<td align="right"><b>60,076</b></td>
-<td align="right">3,195</td>
+<td align="right"><b>60,095</b></td>
+<td align="right">3,196</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><img src="https://github.com/sickn33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sickn33/agentic-awesome-skills"><b>sickn33/agentic-awesome-skills</b></a><br><sub>3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, a…</sub></td>
-<td align="right"><b>55,207</b></td>
-<td align="right">7,906</td>
+<td><img src="https://github.com/sickn33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sickn33/agentic-awesome-skills"><b>sickn33/agentic-awesome-skills</b></a><br><sub>4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, a…</sub></td>
+<td align="right"><b>55,910</b></td>
+<td align="right">8,014</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/mudler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mudler/LocalAI"><b>mudler/LocalAI</b></a><br><sub>LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU requi…</sub></td>
-<td align="right"><b>51,160</b></td>
-<td align="right">4,746</td>
+<td align="right"><b>51,223</b></td>
+<td align="right">4,761</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/GyulyVGC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GyulyVGC/sniffnet"><b>GyulyVGC/sniffnet</b></a><br><sub>Comfortably monitor your network traffic 🕵️♂️</sub></td>
-<td align="right"><b>44,252</b></td>
-<td align="right">1,999</td>
+<td align="right"><b>44,388</b></td>
+<td align="right">2,009</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Swordfish90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordfish90/cool-retro-term"><b>Swordfish90/cool-retro-term</b></a><br><sub>A good looking terminal emulator which mimics the old cathode display...</sub></td>
-<td align="right"><b>26,644</b></td>
-<td align="right">1,056</td>
+<td align="right"><b>26,652</b></td>
+<td align="right">1,058</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/alexpate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexpate/awesome-design-systems"><b>alexpate/awesome-design-systems</b></a><br><sub>💅🏻 ⚒ A collection of awesome design systems</sub></td>
-<td align="right"><b>26,622</b></td>
-<td align="right">1,717</td>
+<td align="right"><b>26,642</b></td>
+<td align="right">1,722</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/matteocrippa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matteocrippa/awesome-swift"><b>matteocrippa/awesome-swift</b></a><br><sub>A collaborative list of awesome Swift libraries and resources. Feel free to contribute!</sub></td>
-<td align="right"><b>26,447</b></td>
-<td align="right">3,171</td>
+<td align="right"><b>26,454</b></td>
+<td align="right">3,174</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/antirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antirez/ds4"><b>antirez/ds4</b></a><br><sub>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</sub></td>
-<td align="right"><b>25,310</b></td>
-<td align="right">2,483</td>
+<td align="right"><b>25,372</b></td>
+<td align="right">2,487</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/FiloSottile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FiloSottile/age"><b>FiloSottile/age</b></a><br><sub>A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-styl…</sub></td>
-<td align="right"><b>25,095</b></td>
-<td align="right">720</td>
+<td align="right"><b>25,157</b></td>
+<td align="right">721</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/refactoringhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/refactoringhq/tolaria"><b>refactoringhq/tolaria</b></a><br><sub>Desktop app to manage markdown knowledge bases</sub></td>
-<td align="right"><b>20,745</b></td>
-<td align="right">1,439</td>
+<td align="right"><b>20,748</b></td>
+<td align="right">1,440</td>
 <td>TypeScript</td>
 </tr>
 <tr>

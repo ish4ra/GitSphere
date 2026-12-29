@@ -1242,10 +1242,10 @@
 | 592 | [Cohen Harvey](https://github.com/thatcodewiffs) <sub>&#64;thatcodewiffs</sub> | **1** | 12 | <sub>Jamaica</sub> |
 | 593 | [Adam Ross Taylor](https://github.com/AdamTaylor9) <sub>&#64;AdamTaylor9</sub> | **1** | 11 | <sub>Kingston, Jamaica</sub> |
 | 594 | [Cawayne Bryan](https://github.com/cawaynebryan) <sub>&#64;cawaynebryan</sub> | **1** | 11 | <sub>Jamaica</sub> |
-| 595 | [Remario Richards](https://github.com/rmcodor) <sub>&#64;rmcodor</sub> | **1** | 11 | <sub>Kingston, Jamaica</sub> |
-| 596 | [Tevin Banton](https://github.com/TevinAB) <sub>&#64;TevinAB</sub> | **1** | 11 | <sub>Kingston, Jamaica</sub> |
-| 597 | [Jerome Brown](https://github.com/goldenshake) <sub>&#64;goldenshake</sub> | **1** | 10 | <sub>Jamaica</sub> |
-| 598 | [Badtrip14/88](https://github.com/kemel222) <sub>&#64;kemel222</sub> | **1** | 10 | <sub>Jamaica</sub> |
+| 595 | [Badtrip14/88](https://github.com/kemel222) <sub>&#64;kemel222</sub> | **1** | 11 | <sub>Jamaica</sub> |
+| 596 | [Remario Richards](https://github.com/rmcodor) <sub>&#64;rmcodor</sub> | **1** | 11 | <sub>Kingston, Jamaica</sub> |
+| 597 | [Tevin Banton](https://github.com/TevinAB) <sub>&#64;TevinAB</sub> | **1** | 11 | <sub>Kingston, Jamaica</sub> |
+| 598 | [Jerome Brown](https://github.com/goldenshake) <sub>&#64;goldenshake</sub> | **1** | 10 | <sub>Jamaica</sub> |
 | 599 | [nvrkXmvshv](https://github.com/nvrkXmvshv) <sub>&#64;nvrkXmvshv</sub> | **1** | 10 | <sub>Montego Bay</sub> |
 | 600 | [Raheem Glaze](https://github.com/theeglaze) <sub>&#64;theeglaze</sub> | **1** | 10 | <sub>Montego Bay - Jamaica</sub> |
 | 601 | [Che-Andre Gordon](https://github.com/876zencode) <sub>&#64;876zencode</sub> | **1** | 9 | <sub>Jamaica</sub> |

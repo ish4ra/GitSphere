@@ -953,14 +953,14 @@
 | 117 | [Parison Nupirir](https://github.com/pari176) <sub>&#64;pari176</sub> | **14** | 12 | 0 | 0 | 0 |
 | 118 | [George Tuges](https://github.com/gtuges) <sub>&#64;gtuges</sub> | **14** | 11 | 0 | 0 | 0 |
 | 119 | [Alexey Ivanov](https://github.com/alexey-ivanov-official) <sub>&#64;alexey-ivanov-official</sub> | **14** | 9 | 1 | 0 | 0 |
-| 120 | [Sylver Yagi](https://github.com/sylvery) <sub>&#64;sylvery</sub> | **14** | 7 | 2 | 0 | 0 |
-| 121 | [Raynold Bobola](https://github.com/Ray743) <sub>&#64;Ray743</sub> | **14** | 6 | 0 | 0 | 0 |
-| 122 | [Mark Johnnah](https://github.com/markjohnnah) <sub>&#64;markjohnnah</sub> | **14** | 0 | 0 | 0 | 0 |
-| 123 | [Victoria Metta](https://github.com/vime-glitch) <sub>&#64;vime-glitch</sub> | **13** | 12 | 0 | 0 | 0 |
-| 124 | [Nixon Misiel Agregum](https://github.com/nxnmsl0) <sub>&#64;nxnmsl0</sub> | **13** | 5 | 0 | 0 | 0 |
-| 125 | [Cornelius Toti](https://github.com/ctoti) <sub>&#64;ctoti</sub> | **13** | 5 | 1 | 0 | 1 |
-| 126 | [Emmanuel Jnr Asa](https://github.com/maimaexpress-max) <sub>&#64;maimaexpress-max</sub> | **12** | 8 | 0 | 0 | 2 |
-| 127 | [Joe Mencindimi](https://github.com/josefem247) <sub>&#64;josefem247</sub> | **12** | 7 | 1 | 0 | 1 |
+| 120 | [Raynold Bobola](https://github.com/Ray743) <sub>&#64;Ray743</sub> | **14** | 6 | 0 | 0 | 0 |
+| 121 | [Mark Johnnah](https://github.com/markjohnnah) <sub>&#64;markjohnnah</sub> | **14** | 0 | 0 | 0 | 0 |
+| 122 | [Victoria Metta](https://github.com/vime-glitch) <sub>&#64;vime-glitch</sub> | **13** | 12 | 0 | 0 | 0 |
+| 123 | [Nixon Misiel Agregum](https://github.com/nxnmsl0) <sub>&#64;nxnmsl0</sub> | **13** | 5 | 0 | 0 | 0 |
+| 124 | [Cornelius Toti](https://github.com/ctoti) <sub>&#64;ctoti</sub> | **13** | 5 | 1 | 0 | 1 |
+| 125 | [Emmanuel Jnr Asa](https://github.com/maimaexpress-max) <sub>&#64;maimaexpress-max</sub> | **12** | 8 | 0 | 0 | 2 |
+| 126 | [Joe Mencindimi](https://github.com/josefem247) <sub>&#64;josefem247</sub> | **12** | 7 | 1 | 0 | 1 |
+| 127 | [Sylver Yagi](https://github.com/sylvery) <sub>&#64;sylvery</sub> | **12** | 6 | 1 | 0 | 0 |
 | 128 | [littleideasbigimpact](https://github.com/harrietwarren) <sub>&#64;harrietwarren</sub> | **12** | 6 | 0 | 0 | 0 |
 | 129 | [Daniel Tau](https://github.com/danieltau2020) <sub>&#64;danieltau2020</sub> | **12** | 3 | 0 | 0 | 0 |
 | 130 | [DIRUWO OROGE](https://github.com/ggi20244966-web) <sub>&#64;ggi20244966-web</sub> | **12** | 2 | 0 | 0 | 0 |

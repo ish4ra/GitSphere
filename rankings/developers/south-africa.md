@@ -744,18 +744,18 @@
 | 110 | [Adrian Hope-Bailie](https://github.com/adrianhopebailie) <sub>&#64;adrianhopebailie</sub> | **173** | 120 | <sub>South Africa</sub> |
 | 111 | [Govert van Drimmelen](https://github.com/govert) <sub>&#64;govert</sub> | **173** | 118 | <sub>Johannesburg, South Africa</sub> |
 | 112 | [Jade Abbott](https://github.com/jaderabbit) <sub>&#64;jaderabbit</sub> | **172** | 47 | <sub>Gauteng, South Africa</sub> |
-| 113 | [NjabuloT.dev](https://github.com/PyBack-end) <sub>&#64;PyBack-end</sub> | **167** | 26 | <sub>South Africa</sub> |
-| 114 | [Ubikron](https://github.com/ubikron) <sub>&#64;ubikron</sub> | **167** | 12 | <sub>South Africa</sub> |
-| 115 | [Kundai Muchemwa](https://github.com/datlearner) <sub>&#64;datlearner</sub> | **166** | 55 | <sub>South Africa, Capetown</sub> |
-| 116 | [Razor12911](https://github.com/Razor12911) <sub>&#64;Razor12911</sub> | **165** | 5 | <sub>South Africa</sub> |
-| 117 | [Nametsego&#39;](https://github.com/nametsego) <sub>&#64;nametsego</sub> | **163** | 100 | <sub>South Africa</sub> |
-| 118 | [tumi.jane](https://github.com/Boitumelo29) <sub>&#64;Boitumelo29</sub> | **163** | 63 | <sub>Gauteng</sub> |
-| 119 | [Jessel Sookha](https://github.com/jesselsookha) <sub>&#64;jesselsookha</sub> | **162** | 92 | <sub>Johannesburg</sub> |
-| 120 | [Papi](https://github.com/itsayopapi) <sub>&#64;itsayopapi</sub> | **160** | 84 | <sub>Pretoria</sub> |
+| 113 | [Ubikron](https://github.com/ubikron) <sub>&#64;ubikron</sub> | **167** | 12 | <sub>South Africa</sub> |
+| 114 | [Kundai Muchemwa](https://github.com/datlearner) <sub>&#64;datlearner</sub> | **166** | 55 | <sub>South Africa, Capetown</sub> |
+| 115 | [Razor12911](https://github.com/Razor12911) <sub>&#64;Razor12911</sub> | **165** | 5 | <sub>South Africa</sub> |
+| 116 | [tumi.jane](https://github.com/Boitumelo29) <sub>&#64;Boitumelo29</sub> | **163** | 63 | <sub>Gauteng</sub> |
+| 117 | [Jessel Sookha](https://github.com/jesselsookha) <sub>&#64;jesselsookha</sub> | **162** | 92 | <sub>Johannesburg</sub> |
+| 118 | [NjabuloT.dev](https://github.com/PyBack-end) <sub>&#64;PyBack-end</sub> | **162** | 26 | <sub>South Africa</sub> |
+| 119 | [Papi](https://github.com/itsayopapi) <sub>&#64;itsayopapi</sub> | **160** | 84 | <sub>Pretoria</sub> |
+| 120 | [Nametsego&#39;](https://github.com/nametsego) <sub>&#64;nametsego</sub> | **158** | 100 | <sub>South Africa</sub> |
 | 121 | [Taliesin Beynon](https://github.com/taliesinb) <sub>&#64;taliesinb</sub> | **158** | 61 | <sub>Cape Town</sub> |
 | 122 | [Weo Sikho Fuzile](https://github.com/red-outrunner) <sub>&#64;red-outrunner</sub> | **158** | 16 | <sub>East London, South Africa</sub> |
-| 123 | [Jacques Marneweck](https://github.com/jacques) <sub>&#64;jacques</sub> | **155** | 424 | <sub>Cape Town, South Africa</sub> |
-| 124 | [Greg Zaal](https://github.com/gregzaal) <sub>&#64;gregzaal</sub> | **155** | 22 | <sub>South Africa</sub> |
+| 123 | [Greg Zaal](https://github.com/gregzaal) <sub>&#64;gregzaal</sub> | **157** | 22 | <sub>South Africa</sub> |
+| 124 | [Jacques Marneweck](https://github.com/jacques) <sub>&#64;jacques</sub> | **156** | 424 | <sub>Cape Town, South Africa</sub> |
 | 125 | [Richard Larkin](https://github.com/Zen-CODE) <sub>&#64;Zen-CODE</sub> | **155** | 11 | <sub>South Africa</sub> |
 | 126 | [Lehlohonolo Radebe D](https://github.com/VaporFoxLash) <sub>&#64;VaporFoxLash</sub> | **154** | 88 | <sub>South Africa.</sub> |
 | 127 | [Khulyso John](https://github.com/KhulisoJohn) <sub>&#64;KhulisoJohn</sub> | **154** | 9 | <sub>Fripp, Limpopo</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,447 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,449 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

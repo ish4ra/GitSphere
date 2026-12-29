@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/amosblomqvist"><img src="https://avatars.githubusercontent.com/u/255718537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosblomqvist"><b>Eero Alvar</b></a><br><sub>&#64;amosblomqvist</sub></td>
-<td align="right"><b>1,018</b></td>
+<td align="right"><b>1,020</b></td>
 <td align="right">8</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -858,18 +858,18 @@
 | 224 | [Juha-Matti Santala](https://github.com/Hamatti) <sub>&#64;Hamatti</sub> | **168** | 129 | <sub>Turku, Finland</sub> |
 | 225 | [Lauri Kenttä](https://github.com/Metabolix) <sub>&#64;Metabolix</sub> | **168** | 18 | <sub>Finland</sub> |
 | 226 | [Otto Chrons](https://github.com/ochrons) <sub>&#64;ochrons</sub> | **168** | 11 | <sub>Finland</sub> |
-| 227 | [Fatih Karaca](https://github.com/Fathkrc) <sub>&#64;Fathkrc</sub> | **167** | 14 | <sub>Espoo</sub> |
+| 227 | [Francesco Iapicca](https://github.com/iapicca) <sub>&#64;iapicca</sub> | **166** | 57 | <sub>Rovaniemi</sub> |
 | 228 | [Mikael Koli](https://github.com/Miksus) <sub>&#64;Miksus</sub> | **166** | 29 | <sub>Finland</sub> |
 | 229 | [Sami Keijonen](https://github.com/samikeijonen) <sub>&#64;samikeijonen</sub> | **165** | 144 | <sub>Finland</sub> |
-| 230 | [Francesco Iapicca](https://github.com/iapicca) <sub>&#64;iapicca</sub> | **165** | 57 | <sub>Rovaniemi</sub> |
-| 231 | [Jan Ekström](https://github.com/jeeb) <sub>&#64;jeeb</sub> | **164** | 88 | <sub>Finland</sub> |
-| 232 | [Erik Jansson](https://github.com/CaffeineViking) <sub>&#64;CaffeineViking</sub> | **164** | 18 | <sub>Espoo, Finland</sub> |
-| 233 | [Trung Ngo](https://github.com/lewtds) <sub>&#64;lewtds</sub> | **163** | 52 | <sub>Helsinki, Finland</sub> |
-| 234 | [Baris DINC](https://github.com/barisdinc) <sub>&#64;barisdinc</sub> | **162** | 81 | <sub>Espoo, Finland</sub> |
-| 235 | [Dag Ågren](https://github.com/DagAgren) <sub>&#64;DagAgren</sub> | **162** | 20 | <sub>Finland</sub> |
+| 230 | [Jan Ekström](https://github.com/jeeb) <sub>&#64;jeeb</sub> | **165** | 88 | <sub>Finland</sub> |
+| 231 | [Erik Jansson](https://github.com/CaffeineViking) <sub>&#64;CaffeineViking</sub> | **164** | 18 | <sub>Espoo, Finland</sub> |
+| 232 | [Baris DINC](https://github.com/barisdinc) <sub>&#64;barisdinc</sub> | **162** | 81 | <sub>Espoo, Finland</sub> |
+| 233 | [Trung Ngo](https://github.com/lewtds) <sub>&#64;lewtds</sub> | **162** | 52 | <sub>Helsinki, Finland</sub> |
+| 234 | [Dag Ågren](https://github.com/DagAgren) <sub>&#64;DagAgren</sub> | **162** | 20 | <sub>Finland</sub> |
+| 235 | [Fatih Karaca](https://github.com/Fathkrc) <sub>&#64;Fathkrc</sub> | **162** | 14 | <sub>Espoo</sub> |
 | 236 | [Asko Soukka](https://github.com/datakurre) <sub>&#64;datakurre</sub> | **161** | 306 | <sub>Jyväskylä, Finland</sub> |
 | 237 | [Bekir Kasan](https://github.com/Bskasan) <sub>&#64;Bskasan</sub> | **160** | 82 | <sub>Espoo, Finland</sub> |
-| 238 | [Alexander D. Kanevskiy](https://github.com/kad) <sub>&#64;kad</sub> | **159** | 89 | <sub>Finland, Espoo</sub> |
+| 238 | [Alexander D. Kanevskiy](https://github.com/kad) <sub>&#64;kad</sub> | **159** | 91 | <sub>Finland, Espoo</sub> |
 | 239 | [Renato Mignone](https://github.com/RenatoMignone) <sub>&#64;RenatoMignone</sub> | **159** | 39 | <sub>Helsinki, Finland</sub> |
 | 240 | [Mohsen Esmaeili](https://github.com/m-esm) <sub>&#64;m-esm</sub> | **157** | 42 | <sub>Helsinki, Finland</sub> |
 | 241 | [Jussi Saurio](https://github.com/jussisaurio) <sub>&#64;jussisaurio</sub> | **156** | 71 | <sub>Helsinki</sub> |
@@ -1372,7 +1372,7 @@
 | 722 | [raspi](https://github.com/raspi) <sub>&#64;raspi</sub> | **62** | 95 | <sub>finland</sub> |
 | 723 | [Antti-Jussi Nygård](https://github.com/ajnyga) <sub>&#64;ajnyga</sub> | **62** | 92 | <sub>Turku, Finland</sub> |
 | 724 | [Jussi Nummelin](https://github.com/jnummelin) <sub>&#64;jnummelin</sub> | **62** | 88 | <sub>Ylöjärvi, Finland</sub> |
-| 725 | [Inna Kozhina](https://github.com/KozhInna) <sub>&#64;KozhInna</sub> | **62** | 44 | <sub>Helsinki, Finland</sub> |
+| 725 | [Inna Kozhina](https://github.com/KozhInna) <sub>&#64;KozhInna</sub> | **62** | 45 | <sub>Helsinki, Finland</sub> |
 | 726 | [Xi Xiao](https://github.com/xixiaofinland) <sub>&#64;xixiaofinland</sub> | **62** | 36 | <sub>Finland</sub> |
 | 727 | [Topi Talvitie](https://github.com/ttalvitie) <sub>&#64;ttalvitie</sub> | **62** | 26 | <sub>Finland</sub> |
 | 728 | [Ilona Shakurova](https://github.com/fglsn) <sub>&#64;fglsn</sub> | **62** | 25 | <sub>Helsinki, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

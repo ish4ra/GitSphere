@@ -1031,18 +1031,18 @@
 | 195 | [Flad](https://github.com/fladjdd55) <sub>&#64;fladjdd55</sub> | **6** | 6 | 0 | 0 | 0 |
 | 196 | [Appolon Guy Alain](https://github.com/Appogithub) <sub>&#64;Appogithub</sub> | **6** | 5 | 0 | 0 | 0 |
 | 197 | [Evenson Arisnord](https://github.com/evensonarisnord93) <sub>&#64;evensonarisnord93</sub> | **6** | 5 | 0 | 0 | 0 |
-| 198 | [École Évangélique Baptiste Des Orangers](https://github.com/ecolebaptistedesorangers-design) <sub>&#64;ecolebaptistedesorangers-design</sub> | **6** | 4 | 0 | 0 | 0 |
-| 199 | [Josue Louissaint](https://github.com/josuelouissaint) <sub>&#64;josuelouissaint</sub> | **6** | 4 | 1 | 0 | 0 |
-| 200 | [Othniel Etienne](https://github.com/mxothniel) <sub>&#64;mxothniel</sub> | **6** | 4 | 0 | 0 | 0 |
-| 201 | [Jean Baptiste Woodley](https://github.com/Mr-Woodley) <sub>&#64;Mr-Woodley</sub> | **6** | 3 | 0 | 0 | 0 |
-| 202 | [Dr. Dieudelin Arcangel Legrand - Brothe…](https://github.com/Arcangellegrandbrotherswagg) <sub>&#64;Arcangellegrandbrotherswagg</sub> | **6** | 3 | 0 | 0 | 0 |
-| 203 | [Dajilique Wesley](https://github.com/LilBooda) <sub>&#64;LilBooda</sub> | **6** | 3 | 0 | 0 | 0 |
-| 204 | [Paul Jephte](https://github.com/pjtech286) <sub>&#64;pjtech286</sub> | **6** | 2 | 0 | 0 | 0 |
-| 205 | [Widens Alexandre](https://github.com/waperfect) <sub>&#64;waperfect</sub> | **6** | 2 | 0 | 0 | 0 |
-| 206 | [fater&#95;04](https://github.com/fater04) <sub>&#64;fater04</sub> | **5** | 5 | 0 | 0 | 0 |
-| 207 | [Sergot Ismael Chery](https://github.com/IziDevSpot) <sub>&#64;IziDevSpot</sub> | **5** | 4 | 0 | 0 | 0 |
-| 208 | [Guishny Desor](https://github.com/desorgui) <sub>&#64;desorgui</sub> | **5** | 3 | 0 | 0 | 0 |
-| 209 | [gayetanan](https://github.com/gayetanan) <sub>&#64;gayetanan</sub> | **5** | 3 | 0 | 0 | 0 |
+| 198 | [gayetanan](https://github.com/gayetanan) <sub>&#64;gayetanan</sub> | **6** | 4 | 0 | 0 | 0 |
+| 199 | [École Évangélique Baptiste Des Orangers](https://github.com/ecolebaptistedesorangers-design) <sub>&#64;ecolebaptistedesorangers-design</sub> | **6** | 4 | 0 | 0 | 0 |
+| 200 | [Josue Louissaint](https://github.com/josuelouissaint) <sub>&#64;josuelouissaint</sub> | **6** | 4 | 1 | 0 | 0 |
+| 201 | [Othniel Etienne](https://github.com/mxothniel) <sub>&#64;mxothniel</sub> | **6** | 4 | 0 | 0 | 0 |
+| 202 | [Jean Baptiste Woodley](https://github.com/Mr-Woodley) <sub>&#64;Mr-Woodley</sub> | **6** | 3 | 0 | 0 | 0 |
+| 203 | [Dr. Dieudelin Arcangel Legrand - Brothe…](https://github.com/Arcangellegrandbrotherswagg) <sub>&#64;Arcangellegrandbrotherswagg</sub> | **6** | 3 | 0 | 0 | 0 |
+| 204 | [Dajilique Wesley](https://github.com/LilBooda) <sub>&#64;LilBooda</sub> | **6** | 3 | 0 | 0 | 0 |
+| 205 | [Paul Jephte](https://github.com/pjtech286) <sub>&#64;pjtech286</sub> | **6** | 2 | 0 | 0 | 0 |
+| 206 | [Widens Alexandre](https://github.com/waperfect) <sub>&#64;waperfect</sub> | **6** | 2 | 0 | 0 | 0 |
+| 207 | [fater&#95;04](https://github.com/fater04) <sub>&#64;fater04</sub> | **5** | 5 | 0 | 0 | 0 |
+| 208 | [Sergot Ismael Chery](https://github.com/IziDevSpot) <sub>&#64;IziDevSpot</sub> | **5** | 4 | 0 | 0 | 0 |
+| 209 | [Guishny Desor](https://github.com/desorgui) <sub>&#64;desorgui</sub> | **5** | 3 | 0 | 0 | 0 |
 | 210 | [Clivince Estinvil](https://github.com/estinvilclivince) <sub>&#64;estinvilclivince</sub> | **5** | 2 | 0 | 0 | 0 |
 | 211 | [Moulin Info](https://github.com/mouliteinfo) <sub>&#64;mouliteinfo</sub> | **5** | 2 | 0 | 0 | 0 |
 | 212 | [Benito Suprien](https://github.com/benitosuprien11-ui) <sub>&#64;benitosuprien11-ui</sub> | **5** | 2 | 0 | 0 | 0 |

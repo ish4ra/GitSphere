@@ -116,21 +116,21 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/salahalmahmeed"><img src="https://avatars.githubusercontent.com/u/301924676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahalmahmeed"><b>Mohammad</b></a><br><sub>&#64;salahalmahmeed</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">1</td>
 <td><sub>Sultan Qaboos, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/v0xtekz"><img src="https://avatars.githubusercontent.com/u/202356740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0xtekz"><b>𝐕𝐨𝐱/𝐀𝐠𝐚𝐭𝐡𝐚. 𖤐</b></a><br><sub>&#64;v0xtekz</sub></td>
-<td align="right"><b>164</b></td>
+<td align="right"><b>165</b></td>
 <td align="right">1</td>
 <td><sub>(𝐼 𝑑𝑜 𝑁𝑂𝑇 𝑠𝑢𝑝𝑝𝑜𝑟𝑡 𝑣𝑖𝑣𝑧𝑖𝑒𝑝𝑜…</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/alexanderjohnso"><img src="https://avatars.githubusercontent.com/u/301923318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderjohnso"><b>Musallama Mohammed Al-Kharusi</b></a><br><sub>&#64;alexanderjohnso</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">1</td>
 <td><sub>Seeb, Oman</sub></td>
 </tr>
@@ -1002,8 +1002,8 @@
 | 360 | [Saiful Islam](https://github.com/si97) <sub>&#64;si97</sub> | **5** | 24 | <sub>Muscat, Oman</sub> |
 | 361 | [Abdul Rehman](https://github.com/abdulrehman-tech) <sub>&#64;abdulrehman-tech</sub> | **5** | 21 | <sub>Muscat, Oman</sub> |
 | 362 | [Abdulaziz Al Rashdi](https://github.com/phpawcom) <sub>&#64;phpawcom</sub> | **5** | 21 | <sub>Muscat, Oman</sub> |
-| 363 | [Ahmed Al Ruqaishi](https://github.com/ahmed4014e4014e) <sub>&#64;ahmed4014e4014e</sub> | **5** | 17 | <sub>Muscat, Sultanate of Oman</sub> |
-| 364 | [Fahad Abdulla](https://github.com/X0D4N) <sub>&#64;X0D4N</sub> | **5** | 17 | <sub>Oman</sub> |
+| 363 | [Fahad Abdulla](https://github.com/X0D4N) <sub>&#64;X0D4N</sub> | **5** | 19 | <sub>Oman</sub> |
+| 364 | [Ahmed Al Ruqaishi](https://github.com/ahmed4014e4014e) <sub>&#64;ahmed4014e4014e</sub> | **5** | 17 | <sub>Muscat, Sultanate of Oman</sub> |
 | 365 | [Ibrahim Alrahbi](https://github.com/IbrahimAlrahbi) <sub>&#64;IbrahimAlrahbi</sub> | **5** | 15 | <sub>Muscat, Oman</sub> |
 | 366 | [IBREEZ](https://github.com/IBREEZZ) <sub>&#64;IBREEZZ</sub> | **5** | 14 | <sub>Oman</sub> |
 | 367 | [Mohammad Mansoor](https://github.com/mansoor88) <sub>&#64;mansoor88</sub> | **5** | 14 | <sub>Oman</sub> |

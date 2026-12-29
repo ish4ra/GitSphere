@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":178,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":7,"terms":36,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjYyMTkzMzcx","login":"aantoooon","name":"anton","url":"https://github.com/aantoooon","avatarUrl":"https://avatars.githubusercontent.com/u/62193371?s=80&v=4","followers":1511,"publicRepos":135,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
+  {"rank":1,"id":"MDQ6VXNlcjYyMTkzMzcx","login":"aantoooon","name":"anton","url":"https://github.com/aantoooon","avatarUrl":"https://avatars.githubusercontent.com/u/62193371?s=80&v=4","followers":1512,"publicRepos":135,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjg1MTA4NDEy","login":"filzehoka","name":"Filze","url":"https://github.com/filzehoka","avatarUrl":"https://avatars.githubusercontent.com/u/85108412?s=80&v=4","followers":1241,"publicRepos":71,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":3,"id":"MDQ6VXNlcjE0NzAwMjQ=","login":"Jiiks","name":"Alexei Stukov","url":"https://github.com/Jiiks","avatarUrl":"https://avatars.githubusercontent.com/u/1470024?s=80&v=4","followers":295,"publicRepos":57,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":4,"id":"MDQ6VXNlcjM3OTg0Nw==","login":"sgoggins","name":"Sean P. Goggins","url":"https://github.com/sgoggins","avatarUrl":"https://avatars.githubusercontent.com/u/379847?s=80&v=4","followers":202,"publicRepos":256,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -186,8 +186,8 @@
   {"rank":177,"id":"U_kgDODskF2Q","login":"Zasen5510","name":"Zachary Sean","url":"https://github.com/Zasen5510","avatarUrl":"https://avatars.githubusercontent.com/u/248055257?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":178,"id":"U_kgDOEbB0Fw","login":"zhangjunfei611-netizen","name":"Jonathan Zhang","url":"https://github.com/zhangjunfei611-netizen","avatarUrl":"https://avatars.githubusercontent.com/u/296776727?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "a016e9289cc4bbb7",
-"updatedAt": "2026-12-29T21:32:43.018Z",
+"contentHash": "cc919ebc13f68717",
+"updatedAt": "2026-12-29T22:49:36.780Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-29T21:32:43.018Z"
+"generatedAt": "2026-12-29T22:49:36.780Z"
 }

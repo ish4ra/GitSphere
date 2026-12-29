@@ -1492,8 +1492,8 @@
 | 834 | [Rahmatu Aminu Sabo](https://github.com/Sabo550) <sub>&#64;Sabo550</sub> | **0** | 21 | <sub>Mauritius</sub> |
 | 835 | [Sheroze J](https://github.com/sherozejoomun) <sub>&#64;sherozejoomun</sub> | **0** | 21 | <sub>Mauritius</sub> |
 | 836 | [Bilaal Abdel Hassan](https://github.com/bilaalabdelhassan) <sub>&#64;bilaalabdelhassan</sub> | **0** | 20 | <sub>Mauritius</sub> |
-| 837 | [Amaren Iyavoo](https://github.com/Amaren21) <sub>&#64;Amaren21</sub> | **0** | 19 | <sub>Mauritius</sub> |
-| 838 | [Razafimanantsoa Johnson](https://github.com/RazafimanantsoaJohnson) <sub>&#64;RazafimanantsoaJohnson</sub> | **0** | 19 | <sub>Mauritius</sub> |
+| 837 | [Razafimanantsoa Johnson](https://github.com/RazafimanantsoaJohnson) <sub>&#64;RazafimanantsoaJohnson</sub> | **0** | 20 | <sub>Mauritius</sub> |
+| 838 | [Amaren Iyavoo](https://github.com/Amaren21) <sub>&#64;Amaren21</sub> | **0** | 19 | <sub>Mauritius</sub> |
 | 839 | [Stephan Carpin](https://github.com/stephancarpin) <sub>&#64;stephancarpin</sub> | **0** | 19 | <sub>Mauritius</sub> |
 | 840 | [Steve Desmet](https://github.com/sdesmet) <sub>&#64;sdesmet</sub> | **0** | 18 | <sub>Mauritius</sub> |
 | 841 | [Razafintsalama Rivomalala Nirina](https://github.com/Rivonirina-prog) <sub>&#64;Rivonirina-prog</sub> | **0** | 17 | <sub>Sodnac Mauritius</sub> |

@@ -6,9 +6,9 @@
 "terms": {"count":151,"fingerprint":"151:7ad69eb7"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Belgium","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-01T09:29:03Z","2025-02-04T21:49:22Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2022-02-08T08:07:45Z","2024-07-01T09:29:02Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T05:25:10Z","2022-02-08T08:07:44Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:25:09Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:50:19.969Z","stats":{"splits":53,"leaves":50,"pages":427}},
+"active": {"term":"Belgium","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-01T09:29:03Z","2025-02-04T21:49:22Z"],"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[0,0],"created":["2022-02-08T08:07:45Z","2024-07-01T09:29:02Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T05:25:10Z","2022-02-08T08:07:44Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:25:09Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:50:19.969Z","stats":{"splits":53,"leaves":50,"pages":433}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":480,"pages":427,"accounts":19763},
+"stats": {"requests":486,"pages":433,"accounts":20063},
 "updatedAt": "2026-11-22T10:50:19.969Z"
 }

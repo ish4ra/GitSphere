@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Niko1221"><img src="https://avatars.githubusercontent.com/u/86886444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Niko1221"><b>Niko Veit</b></a><br><sub>&#64;Niko1221</sub></td>
-<td align="right"><b>1,762</b></td>
+<td align="right"><b>1,768</b></td>
 <td align="right">3</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -1309,8 +1309,8 @@
 | 659 | [Marko Šterk](https://github.com/MarkoSterk) <sub>&#64;MarkoSterk</sub> | **12** | 13 | <sub>Celje, Slovenia</sub> |
 | 660 | [Mitja Gomboc](https://github.com/mitjag) <sub>&#64;mitjag</sub> | **12** | 13 | <sub>Slovenia</sub> |
 | 661 | [Tomislav Slijepčević](https://github.com/tomislijepcevic) <sub>&#64;tomislijepcevic</sub> | **12** | 13 | <sub>Slovenia, Ljubljana</sub> |
-| 662 | [Žiga Zaplotnik](https://github.com/zaplotnik) <sub>&#64;zaplotnik</sub> | **12** | 11 | <sub>Srednja Bela, Slovenia</sub> |
-| 663 | [Jaka Daneu](https://github.com/jalezi) <sub>&#64;jalezi</sub> | **12** | 10 | <sub>Slovenia</sub> |
+| 662 | [Jaka Daneu](https://github.com/jalezi) <sub>&#64;jalezi</sub> | **12** | 11 | <sub>Slovenia</sub> |
+| 663 | [Žiga Zaplotnik](https://github.com/zaplotnik) <sub>&#64;zaplotnik</sub> | **12** | 11 | <sub>Srednja Bela, Slovenia</sub> |
 | 664 | [Mark Ilovar](https://github.com/marcuss346) <sub>&#64;marcuss346</sub> | **12** | 10 | <sub>Slovenia</sub> |
 | 665 | [tomzazo](https://github.com/tomzazo) <sub>&#64;tomzazo</sub> | **12** | 10 | <sub>Slovenia</sub> |
 | 666 | [Aljaž Blatnik](https://github.com/aljazblatnik) <sub>&#64;aljazblatnik</sub> | **12** | 9 | <sub>Ljubljana, Slovenia</sub> |

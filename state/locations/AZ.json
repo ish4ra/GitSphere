@@ -6,9 +6,9 @@
 "terms": {"count":185,"fingerprint":"185:1a1188e8"},
 "termIndex": 89,
 "specIndex": 0,
-"active": {"term":"Baku","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T21:08:29.278Z","stats":{"splits":25,"leaves":24,"pages":61}},
+"active": {"term":"Baku","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T21:08:29.278Z","stats":{"splits":25,"leaves":24,"pages":67}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":480,"pages":424,"accounts":10421},
+"stats": {"requests":486,"pages":430,"accounts":10721},
 "updatedAt": "2026-12-26T21:08:29.278Z"
 }

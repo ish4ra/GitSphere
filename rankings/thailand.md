@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/elysiajs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elysiajs/elysia"><b>elysiajs/elysia</b></a><br><sub>Ergonomic Framework for Humans</sub></td>
-<td align="right"><b>19,527</b></td>
-<td align="right">644</td>
+<td align="right"><b>19,533</b></td>
+<td align="right">643</td>
 <td>TypeScript</td>
 </tr>
 <tr>

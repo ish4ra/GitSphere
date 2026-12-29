@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/ALIX6S"><img src="https://avatars.githubusercontent.com/u/199744771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALIX6S"><b>Alix Carine VEBAMBA</b></a><br><sub>&#64;ALIX6S · 4 followers</sub></td>
-<td align="right"><b>585</b></td>
-<td align="right">571</td>
+<td align="right"><b>581</b></td>
+<td align="right">568</td>
 <td align="right">3</td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -961,8 +961,8 @@
 | 125 | [GUEYE Cheick Armel](https://github.com/Armel-gueye) <sub>&#64;Armel-gueye</sub> | **80** | 72 | 0 | 0 | 0 |
 | 126 | [Jean Louis DAYAMBA](https://github.com/jealsday) <sub>&#64;jealsday</sub> | **80** | 40 | 0 | 0 | 0 |
 | 127 | [Clovis S.J Onadja](https://github.com/faso-dev) <sub>&#64;faso-dev</sub> | **80** | 39 | 41 | 0 | 0 |
-| 128 | [KABORE Alphonse](https://github.com/kaborealpha) <sub>&#64;kaborealpha</sub> | **77** | 69 | 0 | 0 | 0 |
-| 129 | [Modeste Marie BEGNINE SOMDA](https://github.com/bysmo) <sub>&#64;bysmo</sub> | **77** | 67 | 1 | 0 | 0 |
+| 128 | [Modeste Marie BEGNINE SOMDA](https://github.com/bysmo) <sub>&#64;bysmo</sub> | **78** | 67 | 1 | 0 | 0 |
+| 129 | [KABORE Alphonse](https://github.com/kaborealpha) <sub>&#64;kaborealpha</sub> | **77** | 69 | 0 | 0 | 0 |
 | 130 | [Fabrice](https://github.com/genimilitairefabrice18-spec) <sub>&#64;genimilitairefabrice18-spec</sub> | **75** | 61 | 0 | 0 | 0 |
 | 131 | [Wendkuni](https://github.com/wendkuni90) <sub>&#64;wendkuni90</sub> | **73** | 70 | 0 | 0 | 0 |
 | 132 | [Louis Bertson](https://github.com/Will-create) <sub>&#64;Will-create</sub> | **73** | 63 | 2 | 0 | 0 |

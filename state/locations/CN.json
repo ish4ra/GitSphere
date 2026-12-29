@@ -6,9 +6,9 @@
 "terms": {"count":195,"fingerprint":"195:500b55a1"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"China","kind":"users","queue":[{"metric":[28,28],"created":null,"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[27,27],"created":null,"cursor":null,"page":1},{"metric":[24,26],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:00:58.315Z","stats":{"splits":49,"leaves":46,"pages":427}},
+"active": {"term":"China","kind":"users","queue":[{"metric":[27,27],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[24,26],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:00:58.315Z","stats":{"splits":49,"leaves":47,"pages":433}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":476,"pages":427,"accounts":19995},
+"stats": {"requests":482,"pages":433,"accounts":20270},
 "updatedAt": "2026-11-22T22:00:58.315Z"
 }

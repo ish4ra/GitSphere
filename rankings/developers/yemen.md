@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Emadalshamery"><img src="https://avatars.githubusercontent.com/u/158820036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emadalshamery"><b>Emad QEAD Alshamiri</b></a><br><sub>&#64;Emadalshamery</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>165</b></td>
 <td align="right">184</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/0-d3y"><img src="https://avatars.githubusercontent.com/u/103077384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-d3y"><b>Eng:SaMi</b></a><br><sub>&#64;0-d3y</sub></td>
 <td align="right"><b>161</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>

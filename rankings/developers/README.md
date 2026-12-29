@@ -30,7 +30,7 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 | 🥉 | 🇧🇷 <a href="./brazil.md">Brazil</a> | **734k** | ███▏ | <sub>&#64;gustavoguanabara · 119k</sub> |
 | 4 | 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a> | **675k** | ██▉ | <sub>&#64;mattpocock · 62k</sub> |
 | 5 | 🇮🇳 <a href="./india.md">India</a> | **603k** | ██▌ | <sub>&#64;hiteshchoudhary · 62k</sub> |
-| 6 | 🇨🇦 <a href="./canada.md">Canada</a> | **457k** | █▉ | <sub>&#64;wesbos · 37k</sub> |
+| 6 | 🇨🇦 <a href="./canada.md">Canada</a> | **458k** | █▉ | <sub>&#64;wesbos · 37k</sub> |
 | 7 | 🇩🇪 <a href="./germany.md">Germany</a> | **436k** | █▉ | <sub>&#64;schacon · 15k</sub> |
 | 8 | 🇯🇵 <a href="./japan.md">Japan</a> | **413k** | █▊ | <sub>&#64;antfu · 41k</sub> |
 | 9 | 🇸🇬 <a href="./singapore.md">Singapore</a> | **345k** | █▌ | <sub>&#64;yyx990803 · 111k</sub> |
@@ -101,12 +101,12 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 48 | 🇸🇨 [Seychelles](./seychelles.md) | 🟢 195 | 470 | <sub>&#64;PandaVPN · 129</sub> |
 | 49 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 203 | 295 | <sub>&#64;bassim18ramad · 32</sub> |
 | 50 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 60 | 145 | <sub>&#64;snrpato · 103</sub> |
-| 51 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 88 | 143 | <sub>&#64;gracycode · 55</sub> |
+| 51 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 88 | 142 | <sub>&#64;gracycode · 55</sub> |
 | 52 | 🇨🇫 [Central African Republic](./central-african-republic.md) | 🟢 33 | 139 | <sub>&#64;xusenlin · 129</sub> |
 | 53 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟢 22 | 132 | <sub>&#64;benildebonfim · 45</sub> |
 | 54 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 9 | 100 | <sub>&#64;LixvYang · 89</sub> |
 | 55 | 🇸🇭 [St. Helena](./st-helena.md) | 🟢 38 | 98 | <sub>&#64;Gabegi · 27</sub> |
-| 56 | 🇾🇹 [Mayotte](./mayotte.md) | 🟢 66 | 97 | <sub>&#64;beeraw · 33</sub> |
+| 56 | 🇾🇹 [Mayotte](./mayotte.md) | 🟢 66 | 96 | <sub>&#64;beeraw · 32</sub> |
 | 57 | 🇪🇭 [Western Sahara](./western-sahara.md) | 🟢 22 | 60 | <sub>&#64;suzuya1331 · 30</sub> |
 | 58 | 🇰🇲 [Comoros](./comoros.md) | 🟢 52 | 38 | <sub>&#64;linkhousni · 8</sub> |
 | 59 | 🇪🇷 [Eritrea](./eritrea.md) | 🟢 28 | 30 | <sub>&#64;afatinong · 8</sub> |
@@ -167,7 +167,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 48 | 🇰🇵 [North Korea](./north-korea.md) | 🟢 582 | 1.8k | <sub>&#64;lijiaxing1997 · 219</sub> |
 | 49 | 🇧🇹 [Bhutan](./bhutan.md) | 🟢 790 | 1.7k | <sub>&#64;kinleyrabgay · 140</sub> |
 | 50 | 🇧🇳 [Brunei](./brunei.md) | 🟢 350 | 1.0k | <sub>&#64;notanonymouse · 189</sub> |
-| 51 | 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟢 219 | 390 | <sub>&#64;Akokonunes · 77</sub> |
+| 51 | 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟢 219 | 391 | <sub>&#64;Akokonunes · 77</sub> |
 
 ### 🌍 Europe
 
@@ -226,7 +226,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 49 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟢 135 | 688 | <sub>&#64;kruseio · 187</sub> |
 | 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟢 132 | 576 | <sub>&#64;agustingianni · 215</sub> |
 | 51 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟢 63 | 370 | <sub>&#64;10d9e · 107</sub> |
-| 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 103 | 326 | <sub>&#64;xin-amen · 147</sub> |
+| 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 103 | 327 | <sub>&#64;xin-amen · 147</sub> |
 
 ### 🌎 North America
 
@@ -235,7 +235,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇺🇸 [United States](./united-states.md) | 🟢 1,000 | 2.4M | <sub>&#64;torvalds · 336k</sub> |
-| 2 | 🇨🇦 [Canada](./canada.md) | 🟢 1,000 | 457k | <sub>&#64;wesbos · 37k</sub> |
+| 2 | 🇨🇦 [Canada](./canada.md) | 🟢 1,000 | 458k | <sub>&#64;wesbos · 37k</sub> |
 | 3 | 🇲🇽 [Mexico](./mexico.md) | 🟡 1,000 | 79k | <sub>&#64;LeonidasEsteban · 5.1k</sub> |
 | 4 | 🇨🇷 [Costa Rica](./costa-rica.md) | 🟡 1,000 | 28k | <sub>&#64;Klerith · 16k</sub> |
 | 5 | 🇸🇻 [El Salvador](./el-salvador.md) | 🟢 1,000 | 22k | <sub>&#64;binux · 2.8k</sub> |

@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/SEAbdulbasit"><img src="https://avatars.githubusercontent.com/u/33172684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SEAbdulbasit"><b>Abdul Basit</b></a><br><sub>&#64;SEAbdulbasit</sub></td>
-<td align="right"><b>753</b></td>
+<td align="right"><b>754</b></td>
 <td align="right">78</td>
 <td><sub>Riyadh</sub></td>
 </tr>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/Eng-Fouad"><img src="https://avatars.githubusercontent.com/u/1194488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Fouad"><b>Fouad Almalki</b></a><br><sub>&#64;Eng-Fouad</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">74</td>
+<td><sub>Riyadh, Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/nn6n"><img src="https://avatars.githubusercontent.com/u/90692015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nn6n"><b>nn6n</b></a><br><sub>&#64;nn6n</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">527</td>
 <td><sub>Saudi Arabia</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/Eng-Fouad"><img src="https://avatars.githubusercontent.com/u/1194488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Fouad"><b>Fouad Almalki</b></a><br><sub>&#64;Eng-Fouad</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">73</td>
-<td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,438 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

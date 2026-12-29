@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/agent0ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agent0ai/agent-zero"><b>agent0ai/agent-zero</b></a><br><sub>Agent Zero AI framework</sub></td>
-<td align="right"><b>20,239</b></td>
-<td align="right">3,935</td>
+<td align="right"><b>20,252</b></td>
+<td align="right">3,945</td>
 <td>Python</td>
 </tr>
 <tr>

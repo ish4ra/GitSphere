@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/gorhill"><img src="https://avatars.githubusercontent.com/u/585534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gorhill"><b>Raymond Hill</b></a><br><sub>&#64;gorhill</sub></td>
-<td align="right"><b>7,283</b></td>
+<td align="right"><b>7,285</b></td>
 <td align="right">28</td>
 <td><sub>Canada / Québec</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/tobi"><img src="https://avatars.githubusercontent.com/u/347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobi"><b>Tobias Lütke</b></a><br><sub>&#64;tobi</sub></td>
-<td align="right"><b>6,805</b></td>
+<td align="right"><b>6,808</b></td>
 <td align="right">144</td>
 <td><sub>Ottawa, Canada</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/thedaviddias"><img src="https://avatars.githubusercontent.com/u/237229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedaviddias"><b>David Dias</b></a><br><sub>&#64;thedaviddias</sub></td>
-<td align="right"><b>5,019</b></td>
+<td align="right"><b>5,018</b></td>
 <td align="right">95</td>
 <td><sub>Toronto, Canada</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/clauderic"><img src="https://avatars.githubusercontent.com/u/1416436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clauderic"><b>Claudéric Demers</b></a><br><sub>&#64;clauderic</sub></td>
-<td align="right"><b>2,536</b></td>
+<td align="right"><b>2,539</b></td>
 <td align="right">83</td>
 <td><sub>Montreal, Canada</sub></td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/StevenBlack"><img src="https://avatars.githubusercontent.com/u/80144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenBlack"><b>Steven Black</b></a><br><sub>&#64;StevenBlack</sub></td>
-<td align="right"><b>1,982</b></td>
+<td align="right"><b>1,983</b></td>
 <td align="right">261</td>
 <td><sub>Kingston, Ontario, Canada</sub></td>
 </tr>
@@ -826,7 +826,7 @@
 | 192 | [Ingy döt Net](https://github.com/ingydotnet) <sub>&#64;ingydotnet</sub> | **1,022** | 799 | <sub>Toronto</sub> |
 | 193 | [⭐caitp⭐](https://github.com/caitp) <sub>&#64;caitp</sub> | **1,022** | 213 | <sub>Toronto, Canada</sub> |
 | 194 | [Sridhar Ratnakumar](https://github.com/srid) <sub>&#64;srid</sub> | **1,021** | 600 | <sub>Quebec City, QC</sub> |
-| 195 | [Ahmed Khaleel](https://github.com/ahmedkhaleel2004) <sub>&#64;ahmedkhaleel2004</sub> | **1,014** | 33 | <sub>Toronto</sub> |
+| 195 | [Ahmed Khaleel](https://github.com/ahmedkhaleel2004) <sub>&#64;ahmedkhaleel2004</sub> | **1,020** | 33 | <sub>Toronto</sub> |
 | 196 | [Tek](https://github.com/Te-k) <sub>&#64;Te-k</sub> | **1,011** | 106 | <sub>Toronto, Canada</sub> |
 | 197 | [Nicolas Kruchten](https://github.com/nicolaskruchten) <sub>&#64;nicolaskruchten</sub> | **1,010** | 91 | <sub>Montreal, QC</sub> |
 | 198 | [Adafang](https://github.com/0xAdafang) <sub>&#64;0xAdafang</sub> | **1,008** | 15 | <sub>Montreal, Canada</sub> |
@@ -1238,7 +1238,7 @@
 | 588 | [James Christopher Adduono](https://github.com/jcadduono) <sub>&#64;jcadduono</sub> | **399** | 200 | <sub>Thunder Bay, ON</sub> |
 | 589 | [Jason Warner](https://github.com/jasoncwarner) <sub>&#64;jasoncwarner</sub> | **399** | 2 | <sub>Victoria, BC</sub> |
 | 590 | [Nick Fox-Gieg](https://github.com/n1ckfg) <sub>&#64;n1ckfg</sub> | **398** | 2,316 | <sub>Toronto</sub> |
-| 591 | [Kai](https://github.com/mrkai77) <sub>&#64;mrkai77</sub> | **397** | 24 | <sub>𝙲𝚊𝚗𝚊𝚍𝚊</sub> |
+| 591 | [Kai](https://github.com/mrkai77) <sub>&#64;mrkai77</sub> | **398** | 24 | <sub>𝙲𝚊𝚗𝚊𝚍𝚊</sub> |
 | 592 | [Jaret Wright](https://github.com/JaretWright) <sub>&#64;JaretWright</sub> | **396** | 343 | <sub>Barrie</sub> |
 | 593 | [Mike Rankin](https://github.com/mike-rankin) <sub>&#64;mike-rankin</sub> | **396** | 58 | <sub>Nova Scotia</sub> |
 | 594 | [Piyush Mehta](https://github.com/piyush97) <sub>&#64;piyush97</sub> | **396** | 28 | <sub>Toronto, Canada</sub> |

@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/peyssoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peyssoa/cra-ts-boilerplate"><b>peyssoa/cra-ts-boilerplate</b></a></td>
+<td><img src="https://github.com/peyssoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peyssoa/cra-ts-boilerplate"><b>peyssoa/cra-ts-boilerplate</b></a> <sub>archived</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>

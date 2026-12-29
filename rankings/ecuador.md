@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/eythaann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eythaann/Seelen-UI"><b>eythaann/Seelen-UI</b></a><br><sub>The Fully Customizable Desktop Environment for Windows 10/11.</sub></td>
-<td align="right"><b>19,226</b></td>
-<td align="right">734</td>
+<td align="right"><b>19,321</b></td>
+<td align="right">743</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Shell | 13 | ████████ | 5.1k | #5 <a href="https://github.com/AngelJumbo/gruvbox-wallpapers">AngelJumbo/gruvbox-wallpapers</a> |
-| Rust | 12 | ███████▍ | 24k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |
+| Rust | 12 | ███████▍ | 25k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |
 | Python | 12 | ███████▍ | 6.0k | #4 <a href="https://github.com/bayasdev/envycontrol">bayasdev/envycontrol</a> |
 | JavaScript | 11 | ██████▊ | 2.9k | #8 <a href="https://github.com/jxlarrea/voice-satellite-card-integration">jxlarrea/voice-satellite-card-integrati…</a> |
 | PHP | 9 | █████▌ | 4.2k | #9 <a href="https://github.com/asantibanez/livewire-calendar">asantibanez/livewire-calendar</a> |

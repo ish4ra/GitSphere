@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/ml-agents"><b>Unity-Technologies/ml-agents</b></a><br><sub>The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to s…</sub></td>
-<td align="right"><b>19,977</b></td>
-<td align="right">4,524</td>
+<td align="right"><b>19,988</b></td>
+<td align="right">4,523</td>
 <td>C#</td>
 </tr>
 <tr>

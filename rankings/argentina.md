@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/aseprite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aseprite/aseprite"><b>aseprite/aseprite</b></a><br><sub>Animated sprite editor &amp; pixel art tool (Windows, macOS, Linux)</sub></td>
-<td align="right"><b>41,833</b></td>
-<td align="right">9,814</td>
+<td align="right"><b>41,903</b></td>
+<td align="right">9,833</td>
 <td>C++</td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;508k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;509k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BE.json">JSON</a>
 
 </div>
 
@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/CorentinJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CorentinJ/Real-Time-Voice-Cloning"><b>CorentinJ/Real-Time-Voice-Cloning</b></a><br><sub>Clone a voice in 5 seconds to generate arbitrary speech in real-time</sub></td>
-<td align="right"><b>60,299</b></td>
-<td align="right">9,332</td>
+<td align="right"><b>60,303</b></td>
+<td align="right">9,333</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/odoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/odoo/odoo"><b>odoo/odoo</b></a><br><sub>Odoo. Open Source Apps To Grow Your Business.</sub></td>
-<td align="right"><b>56,695</b></td>
-<td align="right">34,623</td>
+<td align="right"><b>56,752</b></td>
+<td align="right">34,652</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/JanDeDobbeleer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JanDeDobbeleer/oh-my-posh"><b>JanDeDobbeleer/oh-my-posh</b></a><br><sub>The most customisable and low-latency cross platform/shell prompt renderer</sub></td>
-<td align="right"><b>23,922</b></td>
-<td align="right">2,815</td>
+<td align="right"><b>23,931</b></td>
+<td align="right">2,820</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/lazy.nvim"><b>folke/lazy.nvim</b></a><br><sub>💤 A modern plugin manager for Neovim</sub></td>
-<td align="right"><b>21,922</b></td>
-<td align="right">684</td>
+<td align="right"><b>21,940</b></td>
+<td align="right">682</td>
 <td>Lua</td>
 </tr>
 <tr>

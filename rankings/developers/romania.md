@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/florinpop17"><img src="https://avatars.githubusercontent.com/u/6692364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florinpop17"><b>Florin Pop</b></a><br><sub>&#64;florinpop17</sub></td>
-<td align="right"><b>16,007</b></td>
+<td align="right"><b>16,010</b></td>
 <td align="right">100</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/eugenp"><img src="https://avatars.githubusercontent.com/u/1022859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eugenp"><b>Eugen</b></a><br><sub>&#64;eugenp</sub></td>
-<td align="right"><b>10,890</b></td>
+<td align="right"><b>10,889</b></td>
 <td align="right">3</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/DavidHDev"><img src="https://avatars.githubusercontent.com/u/48634587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidHDev"><b>David</b></a><br><sub>&#64;DavidHDev</sub></td>
-<td align="right"><b>3,366</b></td>
+<td align="right"><b>3,369</b></td>
 <td align="right">20</td>
 <td><sub>Cluj-Napoca</sub></td>
 </tr>
@@ -759,10 +759,10 @@
 | 125 | [AMIQ Consulting](https://github.com/amiq-consulting) <sub>&#64;amiq-consulting</sub> | **173** | 33 | <sub>Bucharest, Romania</sub> |
 | 126 | [TIMIS ALIN](https://github.com/timisalin01) <sub>&#64;timisalin01</sub> | **172** | 10 | <sub>ROMANIA</sub> |
 | 127 | [Adrian Istrate](https://github.com/aistrate) <sub>&#64;aistrate</sub> | **171** | 39 | <sub>Romania</sub> |
-| 128 | [Marilu Dobrescu](https://github.com/mariludobrescu) <sub>&#64;mariludobrescu</sub> | **171** | 33 | <sub>Bucharest Romania</sub> |
-| 129 | [Alexandru Radovici](https://github.com/alexandruradovici) <sub>&#64;alexandruradovici</sub> | **169** | 92 | <sub>Bucharest, Romania</sub> |
-| 130 | [Liviu-Adrian Cotfas](https://github.com/liviucotfas) <sub>&#64;liviucotfas</sub> | **169** | 62 | <sub>Bucharest</sub> |
-| 131 | [Titian Cernicova-Dragomir](https://github.com/dragomirtitian) <sub>&#64;dragomirtitian</sub> | **168** | 38 | <sub>Timisoara, Romania</sub> |
+| 128 | [Alexandru Radovici](https://github.com/alexandruradovici) <sub>&#64;alexandruradovici</sub> | **169** | 92 | <sub>Bucharest, Romania</sub> |
+| 129 | [Liviu-Adrian Cotfas](https://github.com/liviucotfas) <sub>&#64;liviucotfas</sub> | **169** | 62 | <sub>Bucharest</sub> |
+| 130 | [Titian Cernicova-Dragomir](https://github.com/dragomirtitian) <sub>&#64;dragomirtitian</sub> | **168** | 38 | <sub>Timisoara, Romania</sub> |
+| 131 | [Marilu Dobrescu](https://github.com/mariludobrescu) <sub>&#64;mariludobrescu</sub> | **166** | 33 | <sub>Bucharest Romania</sub> |
 | 132 | [clau](https://github.com/clauadv) <sub>&#64;clauadv</sub> | **166** | 16 | <sub>Ploiesti, Romania</sub> |
 | 133 | [Nicoleta Ciaușu](https://github.com/mehanix) <sub>&#64;mehanix</sub> | **164** | 46 | <sub>Romania</sub> |
 | 134 | [Popa Marius Adrian](https://github.com/mariuz) <sub>&#64;mariuz</sub> | **162** | 285 | <sub>Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

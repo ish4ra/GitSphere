@@ -5,7 +5,7 @@
 "country": {"code":"QA","name":"Qatar","slug":"qatar"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1458,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":43,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1457,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":43,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjkwMTQyMTcz","login":"mrpaziresh","name":"Ali Reza Paziresh","url":"https://github.com/mrpaziresh","avatarUrl":"https://avatars.githubusercontent.com/u/90142173?s=80&v=4","followers":3111,"publicRepos":20,"location":"Doha, Qatar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjczNjYz","login":"andrewheiss","name":"Andrew Heiss","url":"https://github.com/andrewheiss","avatarUrl":"https://avatars.githubusercontent.com/u/73663?s=80&v=4","followers":1233,"publicRepos":412,"location":"Doha, Qatar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
@@ -192,7 +192,7 @@
   {"rank":183,"id":"MDQ6VXNlcjE1MzI4MTIx","login":"lovinmaxwell","name":"Lovin Johnson Maxwell","url":"https://github.com/lovinmaxwell","avatarUrl":"https://avatars.githubusercontent.com/u/15328121?s=80&v=4","followers":10,"publicRepos":300,"location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":184,"id":"MDQ6VXNlcjI2NTQ3OTkz","login":"tktarun03","name":"ARUNKUMAR THAMILARASU","url":"https://github.com/tktarun03","avatarUrl":"https://avatars.githubusercontent.com/u/26547993?s=80&v=4","followers":10,"publicRepos":116,"location":"doha, qatar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":185,"id":"U_kgDODD_S4g","login":"godfreyw53","name":"Godfrey Livumbazi","url":"https://github.com/godfreyw53","avatarUrl":"https://avatars.githubusercontent.com/u/205509346?s=80&v=4","followers":10,"publicRepos":48,"location":"Doha, Qatar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
-  {"rank":186,"id":"MDQ6VXNlcjQ2NTg5NTg5","login":"heliphix","name":"Mohammed Mudassir","url":"https://github.com/heliphix","avatarUrl":"https://avatars.githubusercontent.com/u/46589589?s=80&v=4","followers":10,"publicRepos":38,"location":"Doha, Qatar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
+  {"rank":186,"id":"MDQ6VXNlcjQ2NTg5NTg5","login":"heliphix","name":"Mohammed Mudassir","url":"https://github.com/heliphix","avatarUrl":"https://avatars.githubusercontent.com/u/46589589?s=80&v=4","followers":10,"publicRepos":38,"location":"Doha, Qatar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":187,"id":"U_kgDOCEfIeQ","login":"Ifazawezk","name":"EL-hager","url":"https://github.com/Ifazawezk","avatarUrl":"https://avatars.githubusercontent.com/u/138922105?s=80&v=4","followers":10,"publicRepos":27,"location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":188,"id":"MDQ6VXNlcjEyMDIxMDcw","login":"abalhomaid","name":"Abdulaziz Al-Homaid","url":"https://github.com/abalhomaid","avatarUrl":"https://avatars.githubusercontent.com/u/12021070?s=80&v=4","followers":10,"publicRepos":26,"location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":189,"id":"U_kgDOCT5i3Q","login":"tambe-jonathan","name":"agbor jonathan tambe","url":"https://github.com/tambe-jonathan","avatarUrl":"https://avatars.githubusercontent.com/u/155083485?s=80&v=4","followers":10,"publicRepos":19,"location":"Doha,Qatar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDODCFaZA","login":"xxABJ","name":"Abj","url":"https://github.com/xxABJ","avatarUrl":"https://avatars.githubusercontent.com/u/203512420?s=80&v=4","followers":1,"publicRepos":2,"location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":1000,"id":"MDQ6VXNlcjgxNTQxMDQ=","login":"zahidlakhani","name":"VMS","url":"https://github.com/zahidlakhani","avatarUrl":"https://avatars.githubusercontent.com/u/8154104?s=80&v=4","followers":1,"publicRepos":2,"location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "8e6c28deda5a5635",
-"updatedAt": "2026-12-29T22:10:19.527Z",
+"contentHash": "5b75298873a9ae8a",
+"updatedAt": "2026-12-29T22:49:36.780Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-29T22:10:19.527Z"
+"generatedAt": "2026-12-29T22:49:36.780Z"
 }

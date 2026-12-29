@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;222k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;223k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
 
 </div>
 
@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Niko1221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Niko1221/Strata"><b>Niko1221/Strata</b></a><br><sub>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports a…</sub></td>
-<td align="right"><b>69,712</b></td>
-<td align="right">7,846</td>
+<td align="right"><b>71,462</b></td>
+<td align="right">8,012</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/gto76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gto76/python-cheatsheet"><b>gto76/python-cheatsheet</b></a><br><sub>Comprehensive Python Cheatsheet</sub></td>
-<td align="right"><b>39,139</b></td>
+<td align="right"><b>39,146</b></td>
 <td align="right">6,687</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/decaporg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decaporg/decap-cms"><b>decaporg/decap-cms</b></a><br><sub>A Git-based CMS for static site generators (formerly Netlify CMS)</sub></td>
-<td align="right"><b>19,517</b></td>
-<td align="right">3,157</td>
+<td align="right"><b>19,519</b></td>
+<td align="right">3,158</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | C | 7 | ███ | 6.4k | #13 <a href="https://github.com/CANopenNode/CANopenNode">CANopenNode/CANopenNode</a> |
 | Go | 6 | ██▌ | 2.2k | #37 <a href="https://github.com/refaktor/rye">refaktor/rye</a> |
 | Objective-C | 5 | ██▏ | 7.2k | #7 <a href="https://github.com/tomaz/appledoc">tomaz/appledoc</a> |
-| C++ | 4 | █▋ | 71k | #1 <a href="https://github.com/Niko1221/Strata">Niko1221/Strata</a> |
+| C++ | 4 | █▋ | 73k | #1 <a href="https://github.com/Niko1221/Strata">Niko1221/Strata</a> |
 | No language detected | 4 | █▋ | 5.6k | #6 <a href="https://github.com/AndrewStetsenko/tech-jobs-with-relocation">AndrewStetsenko/tech-jobs-with-relocati…</a> |
 | Swift | 3 | █▎ | 5.6k | #5 <a href="https://github.com/buresdv/Cork">buresdv/Cork</a> |
 | SCSS | 3 | █▎ | 4.8k | #10 <a href="https://github.com/matejlatin/Gutenberg">matejlatin/Gutenberg</a> |

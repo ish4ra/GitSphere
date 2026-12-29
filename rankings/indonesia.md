@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HunxByts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HunxByts/GhostTrack"><b>HunxByts/GhostTrack</b></a> <sub>archived</sub><br><sub>Useful tool to track location or mobile number</sub></td>
-<td align="right"><b>21,234</b></td>
-<td align="right">2,892</td>
+<td align="right"><b>21,271</b></td>
+<td align="right">2,906</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/OpenWA"><b>rmyndharis/OpenWA</b></a><br><sub>Free, Open Source, Self-Hosted WhatsApp API Gateway</sub></td>
-<td align="right"><b>18,097</b></td>
-<td align="right">4,205</td>
+<td align="right"><b>18,158</b></td>
+<td align="right">4,214</td>
 <td>TypeScript</td>
 </tr>
 <tr>

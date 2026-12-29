@@ -494,6 +494,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/ElextroDarker"><img src="https://avatars.githubusercontent.com/u/116923412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElextroDarker"><b>ElextroDarker</b></a><br><sub>&#64;ElextroDarker · 1 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">4</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/meiilyann"><img src="https://avatars.githubusercontent.com/u/291628007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meiilyann"><b>Leila Marianna</b></a><br><sub>&#64;meiilyann · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
@@ -502,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Yesse909"><img src="https://avatars.githubusercontent.com/u/79747438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yesse909"><b>Yessika M</b></a><br><sub>&#64;Yesse909 · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
@@ -511,7 +520,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/javhaan"><img src="https://avatars.githubusercontent.com/u/97695397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javhaan"><b>Javhaan St.Rose</b></a><br><sub>&#64;javhaan · 6 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
@@ -520,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/miimiicosmeticscontact-droid"><img src="https://avatars.githubusercontent.com/u/295432166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miimiicosmeticscontact-droid"><b>KAYJDE IMMO</b></a><br><sub>&#64;miimiicosmeticscontact-droid · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/mathiseld"><img src="https://avatars.githubusercontent.com/u/149072752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathiseld"><b>ELOIDIN--MICHANOL Mathis</b></a><br><sub>&#64;mathiseld · 3 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -538,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/jhonore"><img src="https://avatars.githubusercontent.com/u/18578614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonore"><b>Judes HONORE</b></a><br><sub>&#64;jhonore · 3 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
@@ -547,19 +556,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/ourosama-yazidat"><img src="https://avatars.githubusercontent.com/u/344184030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ourosama-yazidat"><b>Yazidat OURO-SAMA</b></a><br><sub>&#64;ourosama-yazidat · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/ElextroDarker"><img src="https://avatars.githubusercontent.com/u/116923412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElextroDarker"><b>ElextroDarker</b></a><br><sub>&#64;ElextroDarker · 1 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

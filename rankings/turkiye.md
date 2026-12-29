@@ -25,36 +25,36 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/prompts.chat"><b>f/prompts.chat</b></a><br><sub>f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-ho…</sub></td>
-<td align="right"><b>181,609</b></td>
-<td align="right">22,959</td>
+<td align="right"><b>181,793</b></td>
+<td align="right">22,974</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/AykutSarac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AykutSarac/jsoncrack.com"><b>AykutSarac/jsoncrack.com</b></a><br><sub>✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML an…</sub></td>
-<td align="right"><b>44,738</b></td>
-<td align="right">3,586</td>
+<td align="right"><b>44,740</b></td>
+<td align="right">3,587</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/saadeghi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saadeghi/daisyui"><b>saadeghi/daisyui</b></a><br><sub>🌼 🌼 🌼 🌼 🌼 The most popular, free and open-source Tailwind CSS component library</sub></td>
-<td align="right"><b>43,279</b></td>
-<td align="right">1,764</td>
+<td align="right"><b>43,309</b></td>
+<td align="right">1,767</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/academic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/academic/awesome-datascience"><b>academic/awesome-datascience</b></a><br><sub>:memo: An awesome Data Science repository to learn and apply for real world problems.</sub></td>
-<td align="right"><b>30,429</b></td>
-<td align="right">6,729</td>
+<td align="right"><b>30,438</b></td>
+<td align="right">6,731</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/hasaneyldrm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasaneyldrm/exercises-dataset"><b>hasaneyldrm/exercises-dataset</b></a><br><sub>1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group &amp; equipment data, and step-by-step in…</sub></td>
-<td align="right"><b>24,662</b></td>
-<td align="right">3,156</td>
+<td align="right"><b>24,697</b></td>
+<td align="right">3,162</td>
 <td>HTML</td>
 </tr>
 <tr>

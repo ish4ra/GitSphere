@@ -161,6 +161,15 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/0xAdlerauge"><img src="https://avatars.githubusercontent.com/u/258333195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xAdlerauge"><b>0xAdlerauge</b></a><br><sub>&#64;0xAdlerauge · 0 followers</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">56</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/mavka1207"><img src="https://avatars.githubusercontent.com/u/199073154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mavka1207"><b>Kateryna Ovsiienko</b></a><br><sub>&#64;mavka1207 · 4 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">34</td>
@@ -169,21 +178,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/giAddams"><img src="https://avatars.githubusercontent.com/u/181845963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giAddams"><b>Geraldine Addamo</b></a><br><sub>&#64;giAddams · 12 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">38</td>
 <td align="right">10</td>
 <td align="right">2</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/0xAdlerauge"><img src="https://avatars.githubusercontent.com/u/258333195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xAdlerauge"><b>0xAdlerauge</b></a><br><sub>&#64;0xAdlerauge · 0 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">50</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/demonboat"><img src="https://avatars.githubusercontent.com/u/121142305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demonboat"><b>Demonboat</b></a><br><sub>&#64;demonboat · 6 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">22</td>
+<td align="right"><b>37</b></td>
+<td align="right">24</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -592,7 +592,7 @@
 | 7 | [Kim Halavakoski](https://github.com/khalavak) <sub>&#64;khalavak</sub> | **44** | #15 |
 | 8 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **36** | #9 |
 | 9 | [Rahul Wagh](https://github.com/rahulwagh) <sub>&#64;rahulwagh</sub> | **13** | #11 |
-| 10 | [Geraldine Addamo](https://github.com/giAddams) <sub>&#64;giAddams</sub> | **10** | #17 |
+| 10 | [Geraldine Addamo](https://github.com/giAddams) <sub>&#64;giAddams</sub> | **10** | #18 |
 
 </details>
 
@@ -610,7 +610,7 @@
 | 7 | [Sergei Budaev](https://github.com/srbudaev) <sub>&#64;srbudaev</sub> | **7** | #19 |
 | 8 | [Fatemeh](https://github.com/fatemekh78) <sub>&#64;fatemekh78</sub> | **4** | #14 |
 | 9 | [Jesper Josefsson](https://github.com/jesjos) <sub>&#64;jesjos</sub> | **4** | #42 |
-| 10 | [Kateryna Ovsiienko](https://github.com/mavka1207) <sub>&#64;mavka1207</sub> | **3** | #16 |
+| 10 | [Kateryna Ovsiienko](https://github.com/mavka1207) <sub>&#64;mavka1207</sub> | **3** | #17 |
 
 </details>
 

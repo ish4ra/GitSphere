@@ -25,113 +25,113 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/avelino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avelino/awesome-go"><b>avelino/awesome-go</b></a><br><sub>A curated list of awesome Go frameworks, libraries and software</sub></td>
-<td align="right"><b>202,043</b></td>
-<td align="right">13,921</td>
+<td align="right"><b>202,720</b></td>
+<td align="right">13,920</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/vsouza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vsouza/awesome-ios"><b>vsouza/awesome-ios</b></a><br><sub>A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects</sub></td>
-<td align="right"><b>54,437</b></td>
-<td align="right">7,032</td>
+<td align="right"><b>54,468</b></td>
+<td align="right">7,033</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/lfnovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lfnovo/open-notebook"><b>lfnovo/open-notebook</b></a><br><sub>An Open Source implementation of Notebook LM with more flexibility and features</sub></td>
-<td align="right"><b>43,301</b></td>
-<td align="right">5,001</td>
+<td align="right"><b>43,413</b></td>
+<td align="right">5,024</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/virgiliojr94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/virgiliojr94/book-to-skill"><b>virgiliojr94/book-to-skill</b></a><br><sub>Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge acros…</sub></td>
-<td align="right"><b>40,986</b></td>
-<td align="right">4,409</td>
+<td align="right"><b>41,261</b></td>
+<td align="right">4,431</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/wilsonfreitas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wilsonfreitas/awesome-quant"><b>wilsonfreitas/awesome-quant</b></a><br><sub>A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)</sub></td>
-<td align="right"><b>31,817</b></td>
-<td align="right">4,699</td>
+<td align="right"><b>31,924</b></td>
+<td align="right">4,752</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/NickeManarin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NickeManarin/ScreenToGif"><b>NickeManarin/ScreenToGif</b></a><br><sub>🎬 ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video.</sub></td>
-<td align="right"><b>28,125</b></td>
-<td align="right">2,404</td>
+<td align="right"><b>28,139</b></td>
+<td align="right">2,406</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/danielgatis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danielgatis/rembg"><b>danielgatis/rembg</b></a><br><sub>Rembg is a tool to remove images background</sub></td>
-<td align="right"><b>26,414</b></td>
-<td align="right">2,625</td>
+<td align="right"><b>26,478</b></td>
+<td align="right">2,635</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/tayllan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tayllan/awesome-algorithms"><b>tayllan/awesome-algorithms</b></a><br><sub>A curated list of awesome places to learn and/or practice algorithms.</sub></td>
 <td align="right"><b>25,707</b></td>
-<td align="right">2,976</td>
+<td align="right">2,977</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/pedronauck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedronauck/docz"><b>pedronauck/docz</b></a> <sub>archived</sub><br><sub>✍ It has never been so easy to document your things!</sub></td>
-<td align="right"><b>23,547</b></td>
+<td align="right"><b>23,546</b></td>
 <td align="right">1,387</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Universidade-Livre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Universidade-Livre/ciencia-da-computacao"><b>Universidade-Livre/ciencia-da-computacao</b></a><br><sub>🎓 Um caminho para a educação autodidata em Ciência da Computação!</sub></td>
-<td align="right"><b>21,678</b></td>
-<td align="right">1,749</td>
+<td align="right"><b>21,692</b></td>
+<td align="right">1,750</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/birobirobiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/birobirobiro/awesome-shadcn-ui"><b>birobirobiro/awesome-shadcn-ui</b></a><br><sub>A curated list of awesome things related to shadcn/ui.</sub></td>
-<td align="right"><b>20,993</b></td>
-<td align="right">1,478</td>
+<td align="right"><b>21,008</b></td>
+<td align="right">1,499</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/brunodev85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brunodev85/winlator"><b>brunodev85/winlator</b></a><br><sub>Android application for running Windows applications with Wine and Box86/Box64</sub></td>
-<td align="right"><b>20,754</b></td>
-<td align="right">2,207</td>
+<td align="right"><b>20,817</b></td>
+<td align="right">2,224</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Diolinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Diolinux/PhotoGIMP"><b>Diolinux/PhotoGIMP</b></a><br><sub>A Patch for GIMP 3+ for Photoshop Users</sub></td>
-<td align="right"><b>18,640</b></td>
+<td align="right"><b>18,644</b></td>
 <td align="right">748</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/hydralauncher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hydralauncher/hydra"><b>hydralauncher/hydra</b></a><br><sub>Hydra Launcher is an open-source gaming platform created to be the single tool that you need</sub></td>
-<td align="right"><b>18,156</b></td>
-<td align="right">4,130</td>
+<td align="right"><b>18,179</b></td>
+<td align="right">4,131</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ellisonleao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellisonleao/magictools"><b>ellisonleao/magictools</b></a><br><sub>:video&#95;game: :pencil: A list of Game Development resources to make magic happen.</sub></td>
-<td align="right"><b>18,131</b></td>
-<td align="right">1,517</td>
+<td align="right"><b>18,155</b></td>
+<td align="right">1,540</td>
 <td>Markdown</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/denisidoro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisidoro/navi"><b>denisidoro/navi</b></a><br><sub>An interactive cheatsheet tool for the command-line</sub></td>
-<td align="right"><b>17,952</b></td>
-<td align="right">588</td>
+<td align="right"><b>17,957</b></td>
+<td align="right">589</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -734,9 +734,9 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 23 | ████████ | 200k | #8 <a href="https://github.com/tayllan/awesome-algorithms">tayllan/awesome-algorithms</a> |
 | Python | 13 | ████▌ | 187k | #4 <a href="https://github.com/virgiliojr94/book-to-skill">virgiliojr94/book-to-skill</a> |
-| TypeScript | 12 | ████▏ | 155k | #3 <a href="https://github.com/lfnovo/open-notebook">lfnovo/open-notebook</a> |
+| TypeScript | 12 | ████▏ | 156k | #3 <a href="https://github.com/lfnovo/open-notebook">lfnovo/open-notebook</a> |
 | HTML | 6 | ██▏ | 57k | #18 <a href="https://github.com/gustavoguanabara/html-css">gustavoguanabara/html-css</a> |
-| Go | 5 | █▊ | 245k | #1 <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
+| Go | 5 | █▊ | 246k | #1 <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
 | C | 5 | █▊ | 48k | #12 <a href="https://github.com/brunodev85/winlator">brunodev85/winlator</a> |
 | JavaScript | 5 | █▊ | 26k | #45 <a href="https://github.com/clappr/clappr">clappr/clappr</a> |
 | Swift | 4 | █▍ | 76k | #2 <a href="https://github.com/vsouza/awesome-ios">vsouza/awesome-ios</a> |

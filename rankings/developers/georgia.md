@@ -311,38 +311,38 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/aleko988"><img src="https://avatars.githubusercontent.com/u/175729640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleko988"><b>Aleko Bedinadze</b></a><br><sub>&#64;aleko988</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">17</td>
-<td><sub>Tbilisi, Georgia</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/ttodua"><img src="https://avatars.githubusercontent.com/u/7117978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttodua"><b>T. Todua</b></a><br><sub>&#64;ttodua</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">33</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><a href="https://github.com/nikanoza"><img src="https://avatars.githubusercontent.com/u/81360200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikanoza"><b>Nika Nozadze</b></a><br><sub>&#64;nikanoza</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">182</td>
-<td><sub>Rustavi, georgia</sub></td>
+<td align="right">43</td>
+<td><a href="https://github.com/aleko988"><img src="https://avatars.githubusercontent.com/u/175729640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleko988"><b>Aleko Bedinadze</b></a><br><sub>&#64;aleko988</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">17</td>
+<td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roxblnfk"><b>Aleksei Gagarin</b></a><br><sub>&#64;roxblnfk</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>160</b></td>
 <td align="right">166</td>
 <td><sub>Batumi, Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/kulakowka"><img src="https://avatars.githubusercontent.com/u/557190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulakowka"><b>Anton Kulakov</b></a><br><sub>&#64;kulakowka</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">118</td>
 <td><sub>Tbilisi, Georgia</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/nikanoza"><img src="https://avatars.githubusercontent.com/u/81360200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikanoza"><b>Nika Nozadze</b></a><br><sub>&#64;nikanoza</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">182</td>
+<td><sub>Rustavi, georgia</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1671,7 +1671,7 @@
 | Kutaisi | 10 | ▏ | #115 <a href="https://github.com/cheusov">&#64;cheusov</a> |
 | Georgia Tbilisi | 6 | ▏ | #87 <a href="https://github.com/mahmudoffeldeniz">&#64;mahmudoffeldeniz</a> |
 | Tbilisi Georgia | 5 | ▏ | #550 <a href="https://github.com/er77">&#64;er77</a> |
-| Rustavi | 3 | ▏ | #44 <a href="https://github.com/nikanoza">&#64;nikanoza</a> |
+| Rustavi | 3 | ▏ | #46 <a href="https://github.com/nikanoza">&#64;nikanoza</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,310 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,303 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 89 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

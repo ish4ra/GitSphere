@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/RStankov"><img src="https://avatars.githubusercontent.com/u/9867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RStankov"><b>Radoslav Stankov</b></a><br><sub>&#64;RStankov</sub></td>
-<td align="right"><b>498</b></td>
+<td align="right"><b>499</b></td>
 <td align="right">63</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -744,8 +744,8 @@
 | 110 | [Vladimir Alexiev](https://github.com/VladimirAlexiev) <sub>&#64;VladimirAlexiev</sub> | **170** | 126 | <sub>Bulgaria</sub> |
 | 111 | [Trifon Trifonov](https://github.com/triffon) <sub>&#64;triffon</sub> | **170** | 124 | <sub>Sofia, Bulgaria</sub> |
 | 112 | [Salif Mehmed](https://github.com/salif) <sub>&#64;salif</sub> | **169** | 84 | <sub>Bulgaria</sub> |
-| 113 | [Ivan Yonkov](https://github.com/RoYaLBG) <sub>&#64;RoYaLBG</sub> | **164** | 36 | <sub>Sofia, Bulgaria</sub> |
-| 114 | [Slavomir Kaslev](https://github.com/skaslev) <sub>&#64;skaslev</sub> | **163** | 61 | <sub>Sofia, Bulgaria</sub> |
+| 113 | [Slavomir Kaslev](https://github.com/skaslev) <sub>&#64;skaslev</sub> | **164** | 61 | <sub>Sofia, Bulgaria</sub> |
+| 114 | [Ivan Yonkov](https://github.com/RoYaLBG) <sub>&#64;RoYaLBG</sub> | **164** | 36 | <sub>Sofia, Bulgaria</sub> |
 | 115 | [Nikolay Vitkov](https://github.com/Lightning00Blade) <sub>&#64;Lightning00Blade</sub> | **162** | 26 | <sub>Plovdiv, Bulgaria</sub> |
 | 116 | [Simeon Radivoev](https://github.com/simeonradivoev) <sub>&#64;simeonradivoev</sub> | **160** | 67 | <sub>Plovdiv, Bulgaria</sub> |
 | 117 | [Ivan Vasilev](https://github.com/ivan-vasilev) <sub>&#64;ivan-vasilev</sub> | **159** | 13 | <sub>Sofia, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

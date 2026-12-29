@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj</sub></td>
-<td align="right"><b>2,509</b></td>
+<td align="right"><b>2,511</b></td>
 <td align="right">8</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/jamestomasino"><img src="https://avatars.githubusercontent.com/u/201422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamestomasino"><b>James Tomasino</b></a><br><sub>&#64;jamestomasino</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">166</td>
 <td><sub>Mosfellsbær, Iceland</sub></td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/theheartbreaking"><img src="https://avatars.githubusercontent.com/u/204607250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theheartbreaking"><b>‿◞ heath / netzach ֪ ♡</b></a><br><sub>&#64;theheartbreaking</sub></td>
-<td align="right"><b>164</b></td>
+<td align="right"><b>165</b></td>
 <td align="right">1</td>
 <td><sub>﹒⌗ . home island, limbus, dtlr/ut, hoyo areas !…</sub></td>
 </tr>
@@ -431,9 +431,9 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/encryptedforest"><img src="https://avatars.githubusercontent.com/u/252250762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encryptedforest"><b>☆&#42;: Crypt .</b></a><br><sub>&#64;encryptedforest</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">0</td>
-<td><sub>🍥 - most likely at hermit hill , docks or isla…</sub></td>
+<td><sub>🍥 - most likely offtab &#64; pt ; docks, hermit hi…</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,291 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,285 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 65 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

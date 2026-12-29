@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/echo"><b>labstack/echo</b></a><br><sub>High performance, minimalist Go web framework</sub></td>
 <td align="right"><b>32,930</b></td>
-<td align="right">2,479</td>
+<td align="right">2,491</td>
 <td>Go</td>
 </tr>
 <tr>

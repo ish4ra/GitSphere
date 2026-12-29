@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah · 35 followers</sub></td>
+<td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah · 36 followers</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">337</td>
 <td align="right">0</td>
@@ -179,15 +179,6 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/kn0del"><img src="https://avatars.githubusercontent.com/u/246881185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kn0del"><b>KNØDEL</b></a><br><sub>&#64;kn0del · 0 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/vitomc2"><img src="https://avatars.githubusercontent.com/u/224875111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitomc2"><b>Vito</b></a><br><sub>&#64;vitomc2 · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
@@ -196,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/revero1"><img src="https://avatars.githubusercontent.com/u/202078880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revero1"><b>revero</b></a><br><sub>&#64;revero1 · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -205,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/game-web-maker"><img src="https://avatars.githubusercontent.com/u/267652295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/game-web-maker"><b>Ayan The Alpha 2655</b></a><br><sub>&#64;game-web-maker · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
@@ -214,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/saymymeme"><img src="https://avatars.githubusercontent.com/u/319082449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saymymeme"><b>Say My Meme</b></a><br><sub>&#64;saymymeme · 0 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
@@ -223,10 +214,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/EddCova11"><img src="https://avatars.githubusercontent.com/u/80143867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EddCova11"><b>Eduardo Cova</b></a><br><sub>&#64;EddCova11 · 1 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/kn0del"><img src="https://avatars.githubusercontent.com/u/246881185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kn0del"><b>KNØDEL</b></a><br><sub>&#64;kn0del · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -434,7 +434,7 @@
 | 🥈 | [Ami](https://github.com/mateitheking) <sub>&#64;mateitheking</sub> | **7** | #1 |
 | 🥉 | [amogus](https://github.com/Czuowuek-SOS) <sub>&#64;Czuowuek-SOS</sub> | **4** | #5 |
 | 4 | [Lorenzo Breda](https://github.com/LBreda) <sub>&#64;LBreda</sub> | **1** | #10 |
-| 5 | [Ayan The Alpha 2655](https://github.com/game-web-maker) <sub>&#64;game-web-maker</sub> | **1** | #21 |
+| 5 | [Ayan The Alpha 2655](https://github.com/game-web-maker) <sub>&#64;game-web-maker</sub> | **1** | #20 |
 
 </details>
 

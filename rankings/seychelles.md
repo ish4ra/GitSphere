@@ -479,66 +479,66 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/opensequencer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensequencer/raft-tests"><b>opensequencer/raft-tests</b></a><br><sub>Performance tests of Raft implementations: braft, openraft, aeron</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>Makefile</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/Red-Pill-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Pill-Dev/traincraft"><b>Red-Pill-Dev/traincraft</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/rsinon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rsinon/nowcastkit"><b>rsinon/nowcastkit</b></a><br><sub>GDP nowcasting in Python for economies where official figures arrive late: bridge equations, dynamic factors and real-t…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/wajidahmad89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wajidahmad89/raspberry_pi-face_recognition-and-chatbot"><b>wajidahmad89/raspberry&#95;pi-face&#95;recognition-and-chatbot</b></a><br><sub>face recognition + python chatbot</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/eoea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eoea/dotfiles"><b>eoea/dotfiles</b></a><br><sub>&#91;DEPRECATED&#93; My dotfiles.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/messor-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/messor-network/messor-php"><b>messor-network/messor-php</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/ndexnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexnetwork/ndt"><b>ndexnetwork/ndt</b></a><br><sub>nDEX Network Token</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/ndexnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexnetwork/ndx-mobile"><b>ndexnetwork/ndx-mobile</b></a><br><sub>NDX Blockchain Mobile Wallet IOS, Andoid, Blackberry &amp; Windows phone supported</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/ocornu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocornu/osql"><b>ocornu/osql</b></a><br><sub>OSQL is a flexible and lightweight Object-Relational Mapping and persistence layer (~64KB). This implementation is in J…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/opensequencer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensequencer/raft-tests"><b>opensequencer/raft-tests</b></a><br><sub>Performance tests of Raft implementations: braft, openraft, aeron</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Makefile</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -741,7 +741,7 @@
 | Dart | 4 | █▋ | 58 | #7 <a href="https://github.com/Beldex-Coin/belnet-app">Beldex-Coin/belnet-app</a> |
 | C | 4 | █▋ | 38 | #9 <a href="https://github.com/proxysh/Safejumper-for-Android">proxysh/Safejumper-for-Android</a> |
 | Rust | 4 | █▋ | 18 | #21 <a href="https://github.com/myriadsocial/myriad-node">myriadsocial/myriad-node</a> |
-| Solidity | 4 | █▋ | 5 | #66 <a href="https://github.com/Red-Pill-Dev/traincraft">Red-Pill-Dev/traincraft</a> |
+| Solidity | 4 | █▋ | 5 | #67 <a href="https://github.com/Red-Pill-Dev/traincraft">Red-Pill-Dev/traincraft</a> |
 | HTML | 3 | █▎ | 11 | #23 <a href="https://github.com/Beldex-Coin/beldex-explorer">Beldex-Coin/beldex-explorer</a> |
 | Shell | 3 | █▎ | 6 | #42 <a href="https://github.com/Beldex-Coin/beldex-multi-mn">Beldex-Coin/beldex-multi-mn</a> |
 | Swift | 2 | ▊ | 68 | #4 <a href="https://github.com/proxysh/Safejumper-for-iOS">proxysh/Safejumper-for-iOS</a> |
@@ -752,7 +752,7 @@
 | Kotlin | 1 | ▍ | 30 | #8 <a href="https://github.com/Beldex-Coin/bchat-android">Beldex-Coin/bchat-android</a> |
 | Dockerfile | 1 | ▍ | 5 | #33 <a href="https://github.com/Beldex-Coin/beldex-docs">Beldex-Coin/beldex-docs</a> |
 | Java | 1 | ▍ | 3 | #54 <a href="https://github.com/ndexnetwork/ndex">ndexnetwork/ndex</a> |
-| Makefile | 1 | ▍ | 2 | #74 <a href="https://github.com/opensequencer/raft-tests">opensequencer/raft-tests</a> |
+| Makefile | 1 | ▍ | 2 | #66 <a href="https://github.com/opensequencer/raft-tests">opensequencer/raft-tests</a> |
 | R | 1 | ▍ | 1 | #94 <a href="https://github.com/seychelles-islands-foundation/shiny-server">seychelles-islands-foundation/shiny-ser…</a> |
 | Vue | 1 | ▍ | 1 | #91 <a href="https://github.com/Cointopay/vue-storefront">Cointopay/vue-storefront</a> |
 

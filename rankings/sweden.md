@@ -25,98 +25,98 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/grafana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grafana/grafana"><b>grafana/grafana</b></a><br><sub>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multipl…</sub></td>
-<td align="right"><b>78,599</b></td>
-<td align="right">15,126</td>
+<td align="right"><b>78,633</b></td>
+<td align="right">15,137</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/hakimel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakimel/reveal.js"><b>hakimel/reveal.js</b></a><br><sub>The HTML Presentation Framework</sub></td>
-<td align="right"><b>72,829</b></td>
-<td align="right">16,990</td>
+<td align="right"><b>72,836</b></td>
+<td align="right">16,986</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/veggiemonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/veggiemonk/awesome-docker"><b>veggiemonk/awesome-docker</b></a><br><sub>:whale: A curated list of Docker resources and projects</sub></td>
-<td align="right"><b>37,428</b></td>
-<td align="right">3,462</td>
+<td align="right"><b>37,444</b></td>
+<td align="right">3,468</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/aristocratos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aristocratos/btop"><b>aristocratos/btop</b></a><br><sub>A monitor of resources</sub></td>
-<td align="right"><b>35,865</b></td>
-<td align="right">1,337</td>
+<td align="right"><b>35,905</b></td>
+<td align="right">1,342</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/eriklindernoren.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eriklindernoren/ML-From-Scratch"><b>eriklindernoren/ML-From-Scratch</b></a><br><sub>Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus…</sub></td>
-<td align="right"><b>33,555</b></td>
-<td align="right">5,549</td>
+<td align="right"><b>33,568</b></td>
+<td align="right">5,548</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/emilk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emilk/egui"><b>emilk/egui</b></a><br><sub>egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native</sub></td>
-<td align="right"><b>33,071</b></td>
-<td align="right">2,579</td>
+<td align="right"><b>33,132</b></td>
+<td align="right">2,591</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/grafana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grafana/k6"><b>grafana/k6</b></a><br><sub>A modern load testing tool, using Go and JavaScript</sub></td>
-<td align="right"><b>32,626</b></td>
-<td align="right">1,790</td>
+<td align="right"><b>32,648</b></td>
+<td align="right">1,791</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/grafana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grafana/loki"><b>grafana/loki</b></a><br><sub>Like Prometheus, but for logs.</sub></td>
-<td align="right"><b>29,693</b></td>
-<td align="right">4,270</td>
+<td align="right"><b>29,689</b></td>
+<td align="right">4,271</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/emmabostian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emmabostian/developer-portfolios"><b>emmabostian/developer-portfolios</b></a><br><sub>A list of developer portfolios for your inspiration</sub></td>
-<td align="right"><b>28,108</b></td>
-<td align="right">5,536</td>
+<td align="right"><b>28,130</b></td>
+<td align="right">5,550</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/C4illin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/C4illin/ConvertX"><b>C4illin/ConvertX</b></a><br><sub>💾 Self-hosted online file converter. Supports 1000+ formats ⚙️</sub></td>
-<td align="right"><b>19,931</b></td>
-<td align="right">1,150</td>
+<td align="right"><b>19,948</b></td>
+<td align="right">1,151</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/tobiasahlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tobiasahlin/SpinKit"><b>tobiasahlin/SpinKit</b></a><br><sub>A collection of loading indicators animated with CSS</sub></td>
-<td align="right"><b>19,322</b></td>
+<td align="right"><b>19,328</b></td>
 <td align="right">1,744</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/uNetworking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uNetworking/uWebSockets"><b>uNetworking/uWebSockets</b></a><br><sub>Simple, secure &amp; standards compliant web server for the most demanding of applications</sub></td>
-<td align="right"><b>19,039</b></td>
-<td align="right">1,878</td>
+<td align="right"><b>19,041</b></td>
+<td align="right">1,881</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/spotify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spotify/luigi"><b>spotify/luigi</b></a><br><sub>Luigi is a Python module that helps you build complex pipelines of batch jobs. It handles dependency resolution, workfl…</sub></td>
 <td align="right"><b>18,813</b></td>
-<td align="right">2,503</td>
+<td align="right">2,522</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/darius-khll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darius-khll/golang-developer-roadmap"><b>darius-khll/golang-developer-roadmap</b></a><br><sub>Roadmap to becoming a Go developer in 2020</sub></td>
-<td align="right"><b>18,420</b></td>
+<td align="right"><b>18,419</b></td>
 <td align="right">2,157</td>
 <td>—</td>
 </tr>

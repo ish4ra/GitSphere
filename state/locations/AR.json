@@ -6,9 +6,9 @@
 "terms": {"count":109,"fingerprint":"109:4770c0ea"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Argentina","kind":"users","queue":[{"metric":[4,4],"created":["2022-02-08T08:06:21Z","2023-04-21T08:46:52Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[4,4],"created":["2017-04-27T05:24:14Z","2022-02-08T08:06:20Z"],"cursor":null,"page":1},{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-27T05:24:13Z"],"cursor":null,"page":1},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:26.276Z","stats":{"splits":55,"leaves":51,"pages":419}},
+"active": {"term":"Argentina","kind":"users","queue":[{"metric":[4,4],"created":["2022-02-08T08:06:21Z","2023-04-21T08:46:52Z"],"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0},{"metric":[4,4],"created":["2017-04-27T05:24:14Z","2022-02-08T08:06:20Z"],"cursor":null,"page":1},{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-27T05:24:13Z"],"cursor":null,"page":1},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:26.276Z","stats":{"splits":55,"leaves":51,"pages":425}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":474,"pages":419,"accounts":19408},
+"stats": {"requests":480,"pages":425,"accounts":19708},
 "updatedAt": "2026-11-22T10:48:26.276Z"
 }

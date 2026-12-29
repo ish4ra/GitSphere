@@ -19,7 +19,7 @@
   {"rank":10,"id":"MDQ6VXNlcjcxMzY0NzY2","login":"dannikate","name":"Dannika","url":"https://github.com/dannikate","avatarUrl":"https://avatars.githubusercontent.com/u/71364766?s=80&v=4","followers":9,"publicRepos":10,"location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":11,"id":"MDQ6VXNlcjMwNjc3Njgw","login":"ThaumX","name":"ThaumX","url":"https://github.com/ThaumX","avatarUrl":"https://avatars.githubusercontent.com/u/30677680?s=80&v=4","followers":8,"publicRepos":5,"location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":12,"id":"MDQ6VXNlcjM4MjAzNjcz","login":"cthulhu-uu","name":"Sky Resendez","url":"https://github.com/cthulhu-uu","avatarUrl":"https://avatars.githubusercontent.com/u/38203673?s=80&v=4","followers":6,"publicRepos":41,"location":"Tamuning, Guam","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
-  {"rank":13,"id":"MDQ6VXNlcjE0MzE1MzIw","login":"GregoryRHart","name":"Gregory R Hart","url":"https://github.com/GregoryRHart","avatarUrl":"https://avatars.githubusercontent.com/u/14315320?s=80&v=4","followers":6,"publicRepos":13,"location":"Mangilao, GU","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-26"},
+  {"rank":13,"id":"MDQ6VXNlcjE0MzE1MzIw","login":"GregoryRHart","name":"Gregory R Hart","url":"https://github.com/GregoryRHart","avatarUrl":"https://avatars.githubusercontent.com/u/14315320?s=80&v=4","followers":6,"publicRepos":13,"location":"Mangilao, GU","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-29"},
   {"rank":14,"id":"MDQ6VXNlcjg5Mzg1MTk=","login":"laluis1","name":null,"url":"https://github.com/laluis1","avatarUrl":"https://avatars.githubusercontent.com/u/8938519?s=80&v=4","followers":6,"publicRepos":10,"location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":15,"id":"MDQ6VXNlcjg5NjUxNTIz","login":"leonshimizu","name":"Leon Shimizu","url":"https://github.com/leonshimizu","avatarUrl":"https://avatars.githubusercontent.com/u/89651523?s=80&v=4","followers":5,"publicRepos":88,"location":"Guam (UTC+10)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":16,"id":"MDQ6VXNlcjk1NTcxNDI=","login":"ChairGTables","name":"Jurichii","url":"https://github.com/ChairGTables","avatarUrl":"https://avatars.githubusercontent.com/u/9557142?s=80&v=4","followers":5,"publicRepos":8,"location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -194,8 +194,8 @@
   {"rank":185,"id":"U_kgDOBtZW6A","login":"WERI-GHS","name":"Guam Hydrologic Survey","url":"https://github.com/WERI-GHS","avatarUrl":"https://avatars.githubusercontent.com/u/114710248?s=80&v=4","followers":0,"publicRepos":0,"location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":186,"id":"MDQ6VXNlcjUyODUwODg=","login":"xXIOSGAMERXx","name":"Kurt Cayabyab","url":"https://github.com/xXIOSGAMERXx","avatarUrl":"https://avatars.githubusercontent.com/u/5285088?s=80&v=4","followers":0,"publicRepos":0,"location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "6ecfb59b484966a8",
-"updatedAt": "2026-12-29T21:32:43.018Z",
+"contentHash": "a732c55ce67d64b3",
+"updatedAt": "2026-12-29T22:49:36.780Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-29T21:32:43.018Z"
+"generatedAt": "2026-12-29T22:49:36.780Z"
 }

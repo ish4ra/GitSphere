@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;216k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;217k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HR.json">JSON</a>
 
 </div>
 
@@ -24,9 +24,9 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><img src="https://github.com/the-shop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-shop/mitnc"><b>the-shop/mitnc</b></a><br><sub>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC</sub></td>
-<td align="right"><b>25,157</b></td>
-<td align="right">717</td>
+<td><img src="https://github.com/the-shop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-shop/mitnc"><b>the-shop/mitnc</b></a><br><sub>MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric A…</sub></td>
+<td align="right"><b>26,095</b></td>
+<td align="right">747</td>
 <td>—</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | TypeScript | 17 | ███▎ | 28k | #12 <a href="https://github.com/adrianhajdin/portfolio">adrianhajdin/portfolio</a> |
 | Python | 9 | █▊ | 20k | #2 <a href="https://github.com/stamparm/maltrail">stamparm/maltrail</a> |
 | PHP | 4 | ▊ | 6.3k | #17 <a href="https://github.com/teamtnt/tntsearch">teamtnt/tntsearch</a> |
-| No language detected | 3 | ▋ | 29k | #1 <a href="https://github.com/the-shop/mitnc">the-shop/mitnc</a> |
+| No language detected | 3 | ▋ | 30k | #1 <a href="https://github.com/the-shop/mitnc">the-shop/mitnc</a> |
 | HTML | 3 | ▋ | 13k | #5 <a href="https://github.com/nibzard/awesome-agentic-patterns">nibzard/awesome-agentic-patterns</a> |
 | Java | 3 | ▋ | 4.6k | #26 <a href="https://github.com/dmilicic/Android-Clean-Boilerplate">dmilicic/Android-Clean-Boilerplate</a> |
 | Go | 3 | ▋ | 4.0k | #38 <a href="https://github.com/PentestPad/subzy">PentestPad/subzy</a> |

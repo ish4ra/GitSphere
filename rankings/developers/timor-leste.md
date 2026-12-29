@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;390 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;391 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
 
 </div>
 
@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/abindacarmo"><img src="https://avatars.githubusercontent.com/u/216846468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abindacarmo"><b>Brigida de Carvalho Carmo</b></a><br><sub>&#64;abindacarmo</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">29</td>
+<td><sub>Timor-Leste</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/amandio-eto"><img src="https://avatars.githubusercontent.com/u/79157197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amandio-eto"><b>Jose Amandio de Almeida</b></a><br><sub>&#64;amandio-eto</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">28</td>
 <td><sub>Rua china Rate Lahane Oreintal Dili Timor Leste</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/abindacarmo"><img src="https://avatars.githubusercontent.com/u/216846468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abindacarmo"><b>Brigida de Carvalho Carmo</b></a><br><sub>&#64;abindacarmo</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">29</td>
-<td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>

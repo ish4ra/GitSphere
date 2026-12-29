@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/colima"><b>abiosoft/colima</b></a><br><sub>Container runtimes on macOS (and Linux) with minimal setup</sub></td>
-<td align="right"><b>32,163</b></td>
-<td align="right">671</td>
+<td align="right"><b>32,189</b></td>
+<td align="right">675</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/kiri"><b>libracoder/kiri</b></a><br><sub>Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and…</sub></td>
-<td align="right"><b>19,200</b></td>
-<td align="right">964</td>
+<td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/kiri"><b>libracoder/kiri</b></a><br><sub>A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes…</sub></td>
+<td align="right"><b>19,701</b></td>
+<td align="right">989</td>
 <td>Rust</td>
 </tr>
 <tr>

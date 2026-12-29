@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>145,396 contributors ranked · 250 countries with results</sub>
+<sub>145,435 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -93,16 +93,16 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 
 | # | Repository | ★ Stars | Language | Country |
 | --: | :-- | --: | :-- | :-- |
-| 🥇 | <img src="https://github.com/codecrafters-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codecrafters-io/build-your-own-x"><b>codecrafters-io/build-your-own-x</b></a> | <b>571,259</b> | Markdown | 🇺🇸 <a href="./rankings/united-states.md">United States</a> |
-| 🥈 | <img src="https://github.com/freeCodeCamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freeCodeCamp/freeCodeCamp"><b>freeCodeCamp/freeCodeCamp</b></a> | <b>460,608</b> | TypeScript | 🇺🇸 <a href="./rankings/united-states.md">United States</a> |
-| 🥉 | <img src="https://github.com/donnemartin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnemartin/system-design-primer"><b>donnemartin/system-design-primer</b></a> | <b>381,560</b> | Python | 🇺🇸 <a href="./rankings/united-states.md">United States</a> |
-| 4 | <img src="https://github.com/nilbuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nilbuild/developer-roadmap"><b>nilbuild/developer-roadmap</b></a> | <b>374,621</b> | TypeScript | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> |
-| 5 | <img src="https://github.com/jwasham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jwasham/coding-interview-university"><b>jwasham/coding-interview-university</b></a> | <b>366,175</b> | — | 🇺🇸 <a href="./rankings/united-states.md">United States</a> |
-| 6 | <img src="https://github.com/mattpocock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattpocock/skills"><b>mattpocock/skills</b></a> | <b>358,029</b> | Shell | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> |
-| 7 | <img src="https://github.com/vinta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinta/awesome-python"><b>vinta/awesome-python</b></a> | <b>342,653</b> | Python | 🇹🇼 <a href="./rankings/taiwan.md">Taiwan</a> |
-| 8 | <img src="https://github.com/affaan-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/affaan-m/ECC"><b>affaan-m/ECC</b></a> | <b>329,694</b> | JavaScript | 🇺🇸 <a href="./rankings/united-states.md">United States</a> |
-| 9 | <img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/the-book-of-secret-knowledge"><b>trimstray/the-book-of-secret-knowledge</b></a> | <b>269,120</b> | — | 🇵🇱 <a href="./rankings/poland.md">Poland</a> |
-| 10 | <img src="https://github.com/torvalds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/torvalds/linux"><b>torvalds/linux</b></a> | <b>258,008</b> | C | 🇺🇸 <a href="./rankings/united-states.md">United States</a> |
+| 🥇 | <img src="https://github.com/codecrafters-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codecrafters-io/build-your-own-x"><b>codecrafters-io/build-your-own-x</b></a> | <b>572,071</b> | Markdown | 🇺🇸 <a href="./rankings/united-states.md">United States</a> |
+| 🥈 | <img src="https://github.com/freeCodeCamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freeCodeCamp/freeCodeCamp"><b>freeCodeCamp/freeCodeCamp</b></a> | <b>460,708</b> | TypeScript | 🇺🇸 <a href="./rankings/united-states.md">United States</a> |
+| 🥉 | <img src="https://github.com/donnemartin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnemartin/system-design-primer"><b>donnemartin/system-design-primer</b></a> | <b>382,084</b> | Python | 🇺🇸 <a href="./rankings/united-states.md">United States</a> |
+| 4 | <img src="https://github.com/nilbuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nilbuild/developer-roadmap"><b>nilbuild/developer-roadmap</b></a> | <b>374,782</b> | TypeScript | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> |
+| 5 | <img src="https://github.com/jwasham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jwasham/coding-interview-university"><b>jwasham/coding-interview-university</b></a> | <b>366,272</b> | — | 🇺🇸 <a href="./rankings/united-states.md">United States</a> |
+| 6 | <img src="https://github.com/mattpocock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattpocock/skills"><b>mattpocock/skills</b></a> | <b>360,692</b> | Shell | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> |
+| 7 | <img src="https://github.com/vinta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinta/awesome-python"><b>vinta/awesome-python</b></a> | <b>343,418</b> | Python | 🇹🇼 <a href="./rankings/taiwan.md">Taiwan</a> |
+| 8 | <img src="https://github.com/affaan-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/affaan-m/ECC"><b>affaan-m/ECC</b></a> | <b>331,701</b> | JavaScript | 🇺🇸 <a href="./rankings/united-states.md">United States</a> |
+| 9 | <img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/the-book-of-secret-knowledge"><b>trimstray/the-book-of-secret-knowledge</b></a> | <b>270,026</b> | — | 🇵🇱 <a href="./rankings/poland.md">Poland</a> |
+| 10 | <img src="https://github.com/torvalds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/torvalds/linux"><b>torvalds/linux</b></a> | <b>258,359</b> | C | 🇺🇸 <a href="./rankings/united-states.md">United States</a> |
 
 <sub><a href="./rankings/global/repositories.md">Top 100 →</a> &nbsp;·&nbsp; <a href="./rankings/global/repositories-by-forks.md">by forks</a> &nbsp;·&nbsp; <a href="./rankings/global/languages.md">by language</a></sub>
 
@@ -110,15 +110,15 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>336,198</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>119,256</b> | 🇧🇷 <a href="./rankings/developers/brazil.md">Brazil</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>336,168</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>119,261</b> | 🇧🇷 <a href="./rankings/developers/brazil.md">Brazil</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>111,237</b> | 🇸🇬 <a href="./rankings/developers/singapore.md">Singapore</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,284</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,285</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/12994887?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peng-zhihui"><b>稚晖</b></a> <sub>&#64;peng-zhihui</sub> | <b>87,895</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
-| 6 | <img src="https://avatars.githubusercontent.com/u/5550850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a> <sub>&#64;bradtraversy</sub> | <b>76,848</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
-| 7 | <img src="https://avatars.githubusercontent.com/u/66577?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JakeWharton"><b>Jake Wharton</b></a> <sub>&#64;JakeWharton</sub> | <b>68,891</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>64,080</b> | 🇨🇭 <a href="./rankings/developers/switzerland.md">Switzerland</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>62,250</b> | 🇬🇧 <a href="./rankings/developers/united-kingdom.md">United Kingdom</a> |
+| 6 | <img src="https://avatars.githubusercontent.com/u/5550850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a> <sub>&#64;bradtraversy</sub> | <b>76,849</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
+| 7 | <img src="https://avatars.githubusercontent.com/u/66577?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JakeWharton"><b>Jake Wharton</b></a> <sub>&#64;JakeWharton</sub> | <b>68,892</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>64,079</b> | 🇨🇭 <a href="./rankings/developers/switzerland.md">Switzerland</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>62,263</b> | 🇬🇧 <a href="./rankings/developers/united-kingdom.md">United Kingdom</a> |
 | 10 | <img src="https://avatars.githubusercontent.com/u/11613311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a> <sub>&#64;hiteshchoudhary</sub> | <b>62,145</b> | 🇮🇳 <a href="./rankings/developers/india.md">India</a> |
 
 <sub><a href="./rankings/global/developers.md">Top 100 →</a></sub>
@@ -151,7 +151,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | 🥉 | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> | **3.2M** | 675k | 1.2M |
 | 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 436k | 1.2M |
 | 5 | 🇮🇳 <a href="./rankings/india.md">India</a> | **2.3M** | 603k | 675k |
-| 6 | 🇨🇦 <a href="./rankings/canada.md">Canada</a> | **2.1M** | 457k | 1.5M |
+| 6 | 🇨🇦 <a href="./rankings/canada.md">Canada</a> | **2.1M** | 458k | 1.5M |
 | 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **2.0M** | 338k | 897k |
 | 8 | 🇸🇬 <a href="./rankings/singapore.md">Singapore</a> | **1.9M** | 345k | 686k |
 | 9 | 🇳🇱 <a href="./rankings/netherlands.md">Netherlands</a> | **1.6M** | 216k | 1.1M |

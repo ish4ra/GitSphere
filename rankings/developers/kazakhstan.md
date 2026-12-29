@@ -297,22 +297,22 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/HmnDev-Tech"><img src="https://avatars.githubusercontent.com/u/256042304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HmnDev-Tech"><b>hamondev</b></a><br><sub>&#64;HmnDev-Tech</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">15</td>
+<td><sub>Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/kefir500"><img src="https://avatars.githubusercontent.com/u/3617499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kefir500"><b>Alexander Gorishnyak</b></a><br><sub>&#64;kefir500</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">13</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><a href="https://github.com/HmnDev-Tech"><img src="https://avatars.githubusercontent.com/u/256042304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HmnDev-Tech"><b>hamondev</b></a><br><sub>&#64;HmnDev-Tech</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">15</td>
-<td><sub>Kazakhstan</sub></td>
-</tr>
-<tr>
 <td align="right">42</td>
 <td><a href="https://github.com/godz1llla"><img src="https://avatars.githubusercontent.com/u/150043338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godz1llla"><b>Gubaidulla Orynbekov</b></a><br><sub>&#64;godz1llla</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">3</td>
 <td><sub>Kazakhstan, Kyzylorda</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,441 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 17 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

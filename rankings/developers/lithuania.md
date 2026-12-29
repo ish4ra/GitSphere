@@ -612,31 +612,31 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/laurynas-biveinis"><img src="https://avatars.githubusercontent.com/u/58894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurynas-biveinis"><b>Laurynas Biveinis</b></a><br><sub>&#64;laurynas-biveinis</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">0</td>
+<td><sub>Vilnius</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/Waldz"><img src="https://avatars.githubusercontent.com/u/2713911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Waldz"><b>Valdas Petrulis</b></a><br><sub>&#64;Waldz</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">34</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/osvaldasvalutis"><img src="https://avatars.githubusercontent.com/u/900490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osvaldasvalutis"><b>Osvaldas Valutis</b></a><br><sub>&#64;osvaldasvalutis</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">12</td>
 <td><sub>Klaipėda, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/todi1856"><img src="https://avatars.githubusercontent.com/u/568752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/todi1856"><b>Tomas Dirvanauskas</b></a><br><sub>&#64;todi1856</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">10</td>
 <td><sub>Vilnius, Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/laurynas-biveinis"><img src="https://avatars.githubusercontent.com/u/58894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurynas-biveinis"><b>Laurynas Biveinis</b></a><br><sub>&#64;laurynas-biveinis</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">0</td>
-<td><sub>Vilnius</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Vilnius | 421 | ████████ | #1 <a href="https://github.com/PovilasKorop">&#64;PovilasKorop</a> |
 | Kaunas | 111 | ██▏ | #2 <a href="https://github.com/aras-p">&#64;aras-p</a> |
-| Klaipėda | 8 | ▏ | #86 <a href="https://github.com/osvaldasvalutis">&#64;osvaldasvalutis</a> |
+| Klaipėda | 8 | ▏ | #87 <a href="https://github.com/osvaldasvalutis">&#64;osvaldasvalutis</a> |
 | Klaipeda | 7 | ▏ | #151 <a href="https://github.com/fosron">&#64;fosron</a> |
 | Šiauliai | 3 | ▏ | #8 <a href="https://github.com/rokups">&#64;rokups</a> |
 
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,450 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 36 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

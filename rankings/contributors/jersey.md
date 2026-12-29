@@ -936,8 +936,8 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Leandro J. Gomes Baroca](https://github.com/LenardDaVinche) <sub>&#64;LenardDaVinche</sub> | **17** | 16 | 0 | 0 | 0 |
 | 102 | [Phil](https://github.com/JsyPhil) <sub>&#64;JsyPhil</sub> | **16** | 15 | 0 | 0 | 0 |
-| 103 | [FUNSHO HABEEB ISSA](https://github.com/issahabeeb1284) <sub>&#64;issahabeeb1284</sub> | **16** | 11 | 0 | 0 | 0 |
-| 104 | [Tim Gubski](https://github.com/Tim-gubski) <sub>&#64;Tim-gubski</sub> | **15** | 14 | 0 | 0 | 0 |
+| 103 | [Tim Gubski](https://github.com/Tim-gubski) <sub>&#64;Tim-gubski</sub> | **16** | 14 | 0 | 0 | 0 |
+| 104 | [FUNSHO HABEEB ISSA](https://github.com/issahabeeb1284) <sub>&#64;issahabeeb1284</sub> | **16** | 11 | 0 | 0 | 0 |
 | 105 | [Jiajie Lu](https://github.com/ranpo0908) <sub>&#64;ranpo0908</sub> | **15** | 13 | 0 | 0 | 0 |
 | 106 | [Sandhiya Shree](https://github.com/sandhiya-shree) <sub>&#64;sandhiya-shree</sub> | **15** | 12 | 0 | 0 | 0 |
 | 107 | [Franz Christian Gonzales](https://github.com/Franz2332) <sub>&#64;Franz2332</sub> | **15** | 11 | 0 | 0 | 0 |

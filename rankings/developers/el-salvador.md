@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Androz2091"><img src="https://avatars.githubusercontent.com/u/42497995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Androz2091"><b>Simon</b></a><br><sub>&#64;Androz2091</sub></td>
-<td align="right"><b>1,258</b></td>
+<td align="right"><b>1,257</b></td>
 <td align="right">262</td>
 <td><sub>San Francisco, US</sub></td>
 </tr>
@@ -779,12 +779,12 @@
 | 145 | [Andoni Uzquiano](https://github.com/Juakata) <sub>&#64;Juakata</sub> | **29** | 61 | <sub>El Salvador, San Salvador</sub> |
 | 146 | [Bryan Galdámez](https://github.com/JosueGalRe) <sub>&#64;JosueGalRe</sub> | **29** | 34 | <sub>El Salvador</sub> |
 | 147 | [Samuel Bran](https://github.com/samuelbran) <sub>&#64;samuelbran</sub> | **29** | 29 | <sub>El Salvador</sub> |
-| 148 | [Andy Amaya](https://github.com/aamay001) <sub>&#64;aamay001</sub> | **29** | 7 | <sub>California, US</sub> |
-| 149 | [Lakshya Kapoor](https://github.com/kapoorlakshya) <sub>&#64;kapoorlakshya</sub> | **29** | 0 | <sub>California, US</sub> |
-| 150 | [NayosX Ness](https://github.com/nayosx) <sub>&#64;nayosx</sub> | **28** | 276 | <sub>El Salvador, Soyapango</sub> |
-| 151 | [Eduardo Gomez Valencia](https://github.com/EnriqueV) <sub>&#64;EnriqueV</sub> | **28** | 86 | <sub>El salvador</sub> |
-| 152 | [Ivan Hernandez](https://github.com/IvanEliseoDev) <sub>&#64;IvanEliseoDev</sub> | **28** | 41 | <sub>San Salvador - El Salvador</sub> |
-| 153 | [Leo López](https://github.com/Ciensprog) <sub>&#64;Ciensprog</sub> | **28** | 23 | <sub>El Salvador</sub> |
+| 148 | [Leo López](https://github.com/Ciensprog) <sub>&#64;Ciensprog</sub> | **29** | 23 | <sub>El Salvador</sub> |
+| 149 | [Andy Amaya](https://github.com/aamay001) <sub>&#64;aamay001</sub> | **29** | 7 | <sub>California, US</sub> |
+| 150 | [Lakshya Kapoor](https://github.com/kapoorlakshya) <sub>&#64;kapoorlakshya</sub> | **29** | 0 | <sub>California, US</sub> |
+| 151 | [NayosX Ness](https://github.com/nayosx) <sub>&#64;nayosx</sub> | **28** | 276 | <sub>El Salvador, Soyapango</sub> |
+| 152 | [Eduardo Gomez Valencia](https://github.com/EnriqueV) <sub>&#64;EnriqueV</sub> | **28** | 86 | <sub>El salvador</sub> |
+| 153 | [Ivan Hernandez](https://github.com/IvanEliseoDev) <sub>&#64;IvanEliseoDev</sub> | **28** | 41 | <sub>San Salvador - El Salvador</sub> |
 | 154 | [cv19058](https://github.com/cecv9) <sub>&#64;cecv9</sub> | **28** | 21 | <sub>El Salvador</sub> |
 | 155 | [Nelson Rosales](https://github.com/nelson2411) <sub>&#64;nelson2411</sub> | **27** | 137 | <sub>Antiguo Cuscatlan, La Libertad</sub> |
 | 156 | [Jose Barahona](https://github.com/jrab66) <sub>&#64;jrab66</sub> | **27** | 108 | <sub>El salvador</sub> |

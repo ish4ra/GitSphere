@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/rwa-kit-js"><b>globalmpc/rwa-kit-js</b></a><br><sub>npm packages for BNB Chain and EVM developers: read contract event history reliably and find creation blocks (evm-log-w…</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>

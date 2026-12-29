@@ -5,7 +5,7 @@
 "country": {"code":"NI","name":"Nicaragua","slug":"nicaragua"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":1470,"measuredAccounts":1438,"measurementBacklog":32,"window":{"from":"2025-12-25T14:00:00Z","to":"2026-12-25T14:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":112,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":1470,"measuredAccounts":1445,"measurementBacklog":25,"window":{"from":"2025-12-25T14:00:00Z","to":"2026-12-25T14:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":112,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM1MjIzODY=","login":"williamjmorenor","name":"William Moreno","url":"https://github.com/williamjmorenor","avatarUrl":"https://avatars.githubusercontent.com/u/3522386?s=80&v=4","followers":21,"publicRepos":4,"location":"Managua Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25","contributions":{"public":14252,"commits":10785,"pullRequests":295,"reviews":0,"issues":3171,"repositories":1,"windowFrom":"2025-12-25T14:00:00Z","windowTo":"2026-12-25T14:00:00Z","measuredOn":"2026-12-25"}},
   {"rank":2,"id":"U_kgDODjVMeA","login":"kisnner26","name":"Kisnner Obando","url":"https://github.com/kisnner26","avatarUrl":"https://avatars.githubusercontent.com/u/238374008?s=80&v=4","followers":8,"publicRepos":99,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":7127,"commits":6828,"pullRequests":127,"reviews":64,"issues":14,"repositories":90,"windowFrom":"2025-12-29T18:00:00Z","windowTo":"2026-12-29T18:00:00Z","measuredOn":"2026-12-29"}},
@@ -987,8 +987,8 @@
   {"rank":978,"id":"MDQ6VXNlcjI0MjgwNjg4","login":"ventura01","name":"rafael","url":"https://github.com/ventura01","avatarUrl":"https://avatars.githubusercontent.com/u/24280688?s=80&v=4","followers":0,"publicRepos":42,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T13:00:00Z","windowTo":"2026-12-17T13:00:00Z","measuredOn":"2026-12-17"}},
   {"rank":979,"id":"MDQ6VXNlcjEzMDgwMTM=","login":"vigarny","name":"VigarnyG","url":"https://github.com/vigarny","avatarUrl":"https://avatars.githubusercontent.com/u/1308013?s=80&v=4","followers":0,"publicRepos":5,"location":"Granada, Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":1,"repositories":0,"windowFrom":"2025-12-25T14:00:00Z","windowTo":"2026-12-25T14:00:00Z","measuredOn":"2026-12-25"}}
 ],
-"contentHash": "7c417e27fc2f5fd5",
-"updatedAt": "2026-12-29T22:10:19.527Z",
+"contentHash": "466f2a24f797a61d",
+"updatedAt": "2026-12-29T22:49:36.780Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-29T22:10:19.527Z"
+"generatedAt": "2026-12-29T22:49:36.780Z"
 }

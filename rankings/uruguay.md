@@ -220,35 +220,35 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/rao271.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rao271/humanloop"><b>rao271/humanloop</b></a><br><sub>Humanloop gives teams a shared workspace to version prompts and evaluate LLM outputs, with dataset logging and a Window…</sub></td>
+<td align="right"><b>501</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/URUWorks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/URUWorks/TeroSubtitler"><b>URUWorks/TeroSubtitler</b></a><br><sub>Tero Subtitler is an open source, cross-platform, and free subtitle editing software.</sub></td>
 <td align="right"><b>477</b></td>
 <td align="right">37</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/HorusSoftwareUY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton"><b>HorusSoftwareUY/Xamarin.Forms.Skeleton</b></a><br><sub>The new loading approach for cool apps in Xamarin Forms</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">55</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Dhruv-alvarez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dhruv-alvarez/tone2-electra-x3"><b>Dhruv-alvarez/tone2-electra-x3</b></a><br><sub>Tone2 Electra X3; hybrid wavetable and FM synth for the Windows desktop; multi-layer oscillators, analog-modelled filte…</sub></td>
 <td align="right"><b>439</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">32</td>
-<td><img src="https://github.com/kofingo6701.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kofingo6701/trulens"><b>kofingo6701/trulens</b></a><br><sub>Trulens is an LLM observability and evaluation library for Python applications. Supports tracing LLM calls, feedback fu…</sub></td>
-<td align="right"><b>436</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">33</td>
-<td><img src="https://github.com/rao271.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rao271/humanloop"><b>rao271/humanloop</b></a><br><sub>Humanloop gives teams a shared workspace to version prompts and evaluate LLM outputs, with dataset logging and a Window…</sub></td>
+<td><img src="https://github.com/kofingo6701.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kofingo6701/trulens"><b>kofingo6701/trulens</b></a><br><sub>Trulens is an LLM observability and evaluation library for Python applications. Supports tracing LLM calls, feedback fu…</sub></td>
 <td align="right"><b>436</b></td>
 <td align="right">0</td>
 <td>Rust</td>
@@ -738,7 +738,7 @@
 | Rust | 11 | ████▉ | 4.8k | #21 <a href="https://github.com/Spandey399/ansys-sherlock-2024">Spandey399/ansys-sherlock-2024</a> |
 | Ruby | 4 | █▊ | 2.3k | #9 <a href="https://github.com/ElMassimo/vite_ruby">ElMassimo/vite&#95;ruby</a> |
 | Shell | 4 | █▊ | 2.0k | #11 <a href="https://github.com/pote/gpm">pote/gpm</a> |
-| C# | 4 | █▊ | 1.3k | #30 <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton">HorusSoftwareUY/Xamarin.Forms.Skeleton</a> |
+| C# | 4 | █▊ | 1.3k | #31 <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton">HorusSoftwareUY/Xamarin.Forms.Skeleton</a> |
 | Swift | 3 | █▍ | 2.8k | #6 <a href="https://github.com/itaybre/CameraController">itaybre/CameraController</a> |
 | No language detected | 3 | █▍ | 1.3k | #19 <a href="https://github.com/mathiasuy/Soluciones-Klenberg">mathiasuy/Soluciones-Klenberg</a> |
 | HTML | 3 | █▍ | 1.1k | #18 <a href="https://github.com/zzseba78/Kick-Off">zzseba78/Kick-Off</a> |
@@ -749,7 +749,7 @@
 | Dart | 1 | ▌ | 1.4k | #10 <a href="https://github.com/SongTube/SongTube-App">SongTube/SongTube-App</a> |
 | Batchfile | 1 | ▌ | 816 | #17 <a href="https://github.com/Vextil/Wwise-Unpacker">Vextil/Wwise-Unpacker</a> |
 | PHP | 1 | ▌ | 683 | #22 <a href="https://github.com/andres-montanez/Magallanes">andres-montanez/Magallanes</a> |
-| Pascal | 1 | ▌ | 477 | #29 <a href="https://github.com/URUWorks/TeroSubtitler">URUWorks/TeroSubtitler</a> |
+| Pascal | 1 | ▌ | 477 | #30 <a href="https://github.com/URUWorks/TeroSubtitler">URUWorks/TeroSubtitler</a> |
 | Perl | 1 | ▌ | 258 | #61 <a href="https://github.com/httpdss/collectd-web">httpdss/collectd-web</a> |
 | Groovy | 1 | ▌ | 208 | #76 <a href="https://github.com/ppazos/cabolabs-ehrserver">ppazos/cabolabs-ehrserver</a> |
 | Assembly | 1 | ▌ | 195 | #83 <a href="https://github.com/matiaszanolli/sega-vr-disasm">matiaszanolli/sega-vr-disasm</a> |
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 162 stars; 150 attributed candidates are tracked.
-- 81 multi-repository owners are queued for expansion.
+- 80 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-vincent-grenadines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 43</sub> | <a href="../contributors/st-vincent-grenadines.md">🔥<br><sub>Contributors</sub><br><sub>🟢 15</sub></a> |
+| <a href="../st-vincent-grenadines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 43</sub> | <a href="../contributors/st-vincent-grenadines.md">🔥<br><sub>Contributors</sub><br><sub>🟢 16</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;190 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;190 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VC.json">JSON</a>
 
 </div>
 
@@ -129,45 +129,45 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Quartie99"><img src="https://avatars.githubusercontent.com/u/320046748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Quartie99"><b>Rasheed King</b></a><br><sub>&#64;Quartie99</sub></td>
+<td><a href="https://github.com/livecoded"><img src="https://avatars.githubusercontent.com/u/152079282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/livecoded"><b>Roshan Andrews</b></a><br><sub>&#64;livecoded</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/Quartie99"><img src="https://avatars.githubusercontent.com/u/320046748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Quartie99"><b>Rasheed King</b></a><br><sub>&#64;Quartie99</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Saint Vincent and the Grenadines</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/wayneaquaman"><img src="https://avatars.githubusercontent.com/u/183137792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wayneaquaman"><b>wayneaquaman</b></a><br><sub>&#64;wayneaquaman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Saint Vincent en de Grenadines (VC)</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/bigbossheadshooter"><img src="https://avatars.githubusercontent.com/u/183316130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bigbossheadshooter"><b>bigbossheadshooter</b></a><br><sub>&#64;bigbossheadshooter</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>St. Vincent &amp; Grenadines (VC)</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/broamaproglamorous"><img src="https://avatars.githubusercontent.com/u/183134711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/broamaproglamorous"><b>broamaproglamorous</b></a><br><sub>&#64;broamaproglamorous</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Saint Vincent en de Grenadines (VC)</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/lifegoodzorgan"><img src="https://avatars.githubusercontent.com/u/181594329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lifegoodzorgan"><b>lifegoodzorgan</b></a><br><sub>&#64;lifegoodzorgan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>St Vincent &amp; Grenadines (VC)</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/livecoded"><img src="https://avatars.githubusercontent.com/u/152079282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/livecoded"><b>Roshan Andrews</b></a><br><sub>&#64;livecoded</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>

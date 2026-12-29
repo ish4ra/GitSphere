@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T10:53:26.126Z",
 "terms": {"count":159,"fingerprint":"159:26efe37e"},
 "termIndex": 17,
-"specIndex": 0,
-"active": {"term":"Gomel","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-29T18:16:29.683Z","stats":{"pages":11}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":480,"pages":433,"accounts":18419},
-"updatedAt": "2026-12-29T18:16:29.683Z"
+"stats": {"requests":486,"pages":439,"accounts":18688},
+"updatedAt": "2026-12-29T22:30:59.012Z"
 }

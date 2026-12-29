@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/amir1376.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amir1376/ab-download-manager"><b>amir1376/ab-download-manager</b></a><br><sub>A Download Manager that speeds up your downloads</sub></td>
-<td align="right"><b>20,085</b></td>
-<td align="right">1,068</td>
+<td align="right"><b>20,135</b></td>
+<td align="right">1,074</td>
 <td>Kotlin</td>
 </tr>
 <tr>

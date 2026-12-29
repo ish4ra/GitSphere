@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;893k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;898k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TW.json">JSON</a>
 
 </div>
 
@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/vinta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinta/awesome-python"><b>vinta/awesome-python</b></a><br><sub>The definitive list that answers &quot;I want to do X in Python, which tool should I use?&quot;</sub></td>
-<td align="right"><b>342,653</b></td>
-<td align="right">29,283</td>
+<td align="right"><b>343,418</b></td>
+<td align="right">29,285</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/topjohnwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/topjohnwu/Magisk"><b>topjohnwu/Magisk</b></a><br><sub>The Magic Mask for Android</sub></td>
-<td align="right"><b>65,132</b></td>
-<td align="right">19,995</td>
+<td align="right"><b>65,217</b></td>
+<td align="right">20,036</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Koimsurai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Koimsurai/Arke"><b>Koimsurai/Arke</b></a><br><sub>A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</sub></td>
-<td align="right"><b>27,878</b></td>
-<td align="right">1,101</td>
+<td align="right"><b>31,209</b></td>
+<td align="right">1,207</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/yorukot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yorukot/superfile"><b>yorukot/superfile</b></a><br><sub>Pretty fancy and modern terminal file manager</sub></td>
-<td align="right"><b>24,292</b></td>
-<td align="right">770</td>
+<td align="right"><b>24,296</b></td>
+<td align="right">769</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -738,7 +738,7 @@
 | TypeScript | 11 | █████▌ | 45k | #7 <a href="https://github.com/ikatyang/emoji-cheat-sheet">ikatyang/emoji-cheat-sheet</a> |
 | Go | 9 | ████▌ | 74k | #4 <a href="https://github.com/yorukot/superfile">yorukot/superfile</a> |
 | Kotlin | 6 | ███ | 82k | #2 <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
-| Rust | 4 | ██ | 37k | #3 <a href="https://github.com/Koimsurai/Arke">Koimsurai/Arke</a> |
+| Rust | 4 | ██ | 41k | #3 <a href="https://github.com/Koimsurai/Arke">Koimsurai/Arke</a> |
 | Java | 3 | █▌ | 21k | #9 <a href="https://github.com/FongMi/TV">FongMi/TV</a> |
 | Shell | 3 | █▌ | 19k | #14 <a href="https://github.com/hoochanlon/fq-book">hoochanlon/fq-book</a> |
 | Jupyter Notebook | 3 | █▌ | 15k | #12 <a href="https://github.com/hoochanlon/hamuleite">hoochanlon/hamuleite</a> |

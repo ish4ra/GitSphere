@@ -25,28 +25,28 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/sherlock-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sherlock-project/sherlock"><b>sherlock-project/sherlock</b></a><br><sub>Hunt down social media accounts by username across social networks</sub></td>
-<td align="right"><b>124,377</b></td>
-<td align="right">14,022</td>
+<td align="right"><b>124,675</b></td>
+<td align="right">14,073</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/mifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifi/lossless-cut"><b>mifi/lossless-cut</b></a><br><sub>The swiss army knife of lossless video/audio editing</sub></td>
-<td align="right"><b>47,624</b></td>
-<td align="right">2,489</td>
+<td align="right"><b>47,767</b></td>
+<td align="right">2,511</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/yabai"><b>asmvik/yabai</b></a><br><sub>A tiling window manager for macOS based on binary space partitioning</sub></td>
-<td align="right"><b>29,931</b></td>
-<td align="right">854</td>
+<td align="right"><b>29,927</b></td>
+<td align="right">859</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/tipsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tipsy/profile-summary-for-github"><b>tipsy/profile-summary-for-github</b></a><br><sub>Tool for visualizing GitHub profiles</sub></td>
-<td align="right"><b>19,943</b></td>
+<td align="right"><b>19,942</b></td>
 <td align="right">508</td>
 <td>Vue</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 12 | ████████ | 155k | #1 <a href="https://github.com/sherlock-project/sherlock">sherlock-project/sherlock</a> |
+| Python | 12 | ████████ | 156k | #1 <a href="https://github.com/sherlock-project/sherlock">sherlock-project/sherlock</a> |
 | JavaScript | 12 | ████████ | 56k | #7 <a href="https://github.com/gnab/remark">gnab/remark</a> |
 | Swift | 12 | ████████ | 35k | #27 <a href="https://github.com/hyperoslo/ImagePicker">hyperoslo/ImagePicker</a> |
 | TypeScript | 11 | ███████▍ | 113k | #2 <a href="https://github.com/mifi/lossless-cut">mifi/lossless-cut</a> |

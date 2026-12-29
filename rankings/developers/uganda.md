@@ -213,52 +213,52 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/iamtutumo"><img src="https://avatars.githubusercontent.com/u/7942491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamtutumo"><b>Tutu Moses</b></a><br><sub>&#64;iamtutumo</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">460</td>
+<td><sub>Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/Wanderajonah"><img src="https://avatars.githubusercontent.com/u/91031148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wanderajonah"><b>wanderajonah</b></a><br><sub>&#64;Wanderajonah</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">25</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/innocentmukjr"><img src="https://avatars.githubusercontent.com/u/230938414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innocentmukjr"><b>Mukwaya Innocent Junior</b></a><br><sub>&#64;innocentmukjr</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">19</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
-<td><a href="https://github.com/iamtutumo"><img src="https://avatars.githubusercontent.com/u/7942491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamtutumo"><b>Tutu Moses</b></a><br><sub>&#64;iamtutumo</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">460</td>
-<td><sub>Uganda</sub></td>
-</tr>
-<tr>
 <td align="right">31</td>
-<td><a href="https://github.com/keithndiema"><img src="https://avatars.githubusercontent.com/u/226254351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithndiema"><b>Keith Ndiema</b></a><br><sub>&#64;keithndiema</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">7</td>
-<td><sub>Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/HassanBahati"><img src="https://avatars.githubusercontent.com/u/65954740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HassanBahati"><b>Hassan Bahati</b></a><br><sub>&#64;HassanBahati</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">261</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Bkroland19"><img src="https://avatars.githubusercontent.com/u/65455750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bkroland19"><b>Bukenya Kizza Roland</b></a><br><sub>&#64;Bkroland19</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">175</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Tumworobere"><img src="https://avatars.githubusercontent.com/u/57252352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tumworobere"><b>Annah Tumworobere</b></a><br><sub>&#64;Tumworobere</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">93</td>
 <td><sub>Kampala,Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/keithndiema"><img src="https://avatars.githubusercontent.com/u/226254351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithndiema"><b>Keith Ndiema</b></a><br><sub>&#64;keithndiema</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">6</td>
+<td><sub>Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -612,31 +612,31 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/medi256"><img src="https://avatars.githubusercontent.com/u/123449932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medi256"><b>MASSA</b></a><br><sub>&#64;medi256</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">21</td>
+<td><sub>Kampala/Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/jabahum"><img src="https://avatars.githubusercontent.com/u/24471994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jabahum"><b>Jabar Jeremy</b></a><br><sub>&#64;jabahum</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">815</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/amkayondo"><img src="https://avatars.githubusercontent.com/u/46356108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amkayondo"><b>Kayondo Edward</b></a><br><sub>&#64;amkayondo</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">230</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/PhillipUg"><img src="https://avatars.githubusercontent.com/u/20542425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhillipUg"><b>Phillip Musiime</b></a><br><sub>&#64;PhillipUg</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">62</td>
 <td><sub>Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/medi256"><img src="https://avatars.githubusercontent.com/u/123449932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medi256"><b>MASSA</b></a><br><sub>&#64;medi256</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">21</td>
-<td><sub>Kampala/Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,952 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 42 of 169 in round 1.
+- Organizations are excluded. 1,951 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 43 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

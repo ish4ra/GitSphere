@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/dddqmmx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dddqmmx/arirang"><b>dddqmmx/arirang</b></a><br><sub>An Xposed module focused on privacy protection, restricting unnecessary access to sensitive device data and minimizing…</sub></td>
-<td align="right"><b>36</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/kimjongum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimjongum/FuckMinZhengTong"><b>kimjongum/FuckMinZhengTong</b></a><br><sub>代替福建省强制使用的垃圾闽政通APP，生成八闽健康码</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">22</td>
+<td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/APT37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APT37/catbox"><b>APT37/catbox</b></a> <sub>archived</sub><br><sub>Rust wrapper for the Catbox.moe API</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -738,7 +738,7 @@
 | Java | 8 | ██▌ | 91 | #27 <a href="https://github.com/zhuchangwu/lawyer-lover-cloud-backend">zhuchangwu/lawyer-lover-cloud-backend</a> |
 | JavaScript | 4 | █▎ | 52 | #28 <a href="https://github.com/kimjongum/FuckMinZhengTong">kimjongum/FuckMinZhengTong</a> |
 | C | 4 | █▎ | 18 | #61 <a href="https://github.com/georgeglaskin/Better-DDos-Archive">georgeglaskin/Better-DDos-Archive</a> |
-| Kotlin | 3 | ▉ | 269 | #8 <a href="https://github.com/0x4f53/Wristkey">0x4f53/Wristkey</a> |
+| Kotlin | 3 | ▉ | 270 | #8 <a href="https://github.com/0x4f53/Wristkey">0x4f53/Wristkey</a> |
 | Rust | 3 | ▉ | 138 | #19 <a href="https://github.com/APT37/kumono">APT37/kumono</a> |
 | TypeScript | 3 | ▉ | 86 | #18 <a href="https://github.com/lijiaxing1997/AIPPT">lijiaxing1997/AIPPT</a> |
 | HTML | 3 | ▉ | 15 | #57 <a href="https://github.com/brendan-lee/SMT">brendan-lee/SMT</a> |

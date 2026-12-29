@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DevOps-Roadmap"><b>milanm/DevOps-Roadmap</b></a><br><sub>DevOps Roadmap for 2026. with learning resources</sub></td>
-<td align="right"><b>21,146</b></td>
-<td align="right">3,592</td>
+<td align="right"><b>21,163</b></td>
+<td align="right">3,595</td>
 <td>—</td>
 </tr>
 <tr>
