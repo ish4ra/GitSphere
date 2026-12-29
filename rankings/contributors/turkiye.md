@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/bahattinyunus"><img src="https://avatars.githubusercontent.com/u/83650878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahattinyunus"><b>Bahattin Yunus ÇETİN</b></a><br><sub>&#64;bahattinyunus · 10,065 followers</sub></td>
+<td><a href="https://github.com/bahattinyunus"><img src="https://avatars.githubusercontent.com/u/83650878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahattinyunus"><b>Bahattin Yunus ÇETİN</b></a><br><sub>&#64;bahattinyunus · 10,069 followers</sub></td>
 <td align="right"><b>6,063</b></td>
 <td align="right">5,942</td>
 <td align="right">19</td>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/buger"><img src="https://avatars.githubusercontent.com/u/14009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buger"><b>Leonid Bugaev</b></a><br><sub>&#64;buger · 3,610 followers</sub></td>
+<td><a href="https://github.com/buger"><img src="https://avatars.githubusercontent.com/u/14009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buger"><b>Leonid Bugaev</b></a><br><sub>&#64;buger · 3,611 followers</sub></td>
 <td align="right"><b>3,657</b></td>
 <td align="right">1,768</td>
 <td align="right">1,710</td>

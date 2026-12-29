@@ -206,21 +206,21 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/6qzr"><img src="https://avatars.githubusercontent.com/u/128884534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6qzr"><b>Mohammed Al Abri</b></a><br><sub>&#64;6qzr · 10 followers</sub></td>
+<td align="right"><b>1,758</b></td>
+<td align="right">1,155</td>
+<td align="right">191</td>
+<td align="right">153</td>
+<td align="right">243</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/alwejdan97-stack"><img src="https://avatars.githubusercontent.com/u/260591725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alwejdan97-stack"><b>Wejdan Salim Al-Subhi</b></a><br><sub>&#64;alwejdan97-stack · 6 followers</sub></td>
 <td align="right"><b>1,702</b></td>
 <td align="right">1,636</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/6qzr"><img src="https://avatars.githubusercontent.com/u/128884534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6qzr"><b>Mohammed Al Abri</b></a><br><sub>&#64;6qzr · 10 followers</sub></td>
-<td align="right"><b>1,686</b></td>
-<td align="right">1,165</td>
-<td align="right">170</td>
-<td align="right">113</td>
-<td align="right">221</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -260,15 +260,6 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/miladsoft"><img src="https://avatars.githubusercontent.com/u/6504337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miladsoft"><b>Milad Raeisi</b></a><br><sub>&#64;miladsoft · 23 followers</sub></td>
-<td align="right"><b>1,360</b></td>
-<td align="right">1,330</td>
-<td align="right">4</td>
-<td align="right">5</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/73ink"><img src="https://avatars.githubusercontent.com/u/108574901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/73ink"><b>Aaisha A. Al Rubaie</b></a><br><sub>&#64;73ink · 4 followers</sub></td>
 <td align="right"><b>1,333</b></td>
 <td align="right">1,290</td>
@@ -277,13 +268,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Haitham-Albusaidi"><img src="https://avatars.githubusercontent.com/u/296445357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Haitham-Albusaidi"><b>HaithamAlbusaidi</b></a><br><sub>&#64;Haitham-Albusaidi · 3 followers</sub></td>
 <td align="right"><b>1,310</b></td>
 <td align="right">762</td>
 <td align="right">125</td>
 <td align="right">361</td>
 <td align="right">56</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/miladsoft"><img src="https://avatars.githubusercontent.com/u/6504337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miladsoft"><b>Milad Raeisi</b></a><br><sub>&#64;miladsoft · 23 followers</sub></td>
+<td align="right"><b>1,199</b></td>
+<td align="right">1,172</td>
+<td align="right">2</td>
+<td align="right">5</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1777,15 +1777,15 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ishaq AL balushi GTR](https://github.com/EngIshaqalbalushi) <sub>&#64;EngIshaqalbalushi</sub> | **554** | #53 |
-| 🥈 | [HaithamAlbusaidi](https://github.com/Haitham-Albusaidi) <sub>&#64;Haitham-Albusaidi</sub> | **361** | #29 |
+| 🥈 | [HaithamAlbusaidi](https://github.com/Haitham-Albusaidi) <sub>&#64;Haitham-Albusaidi</sub> | **361** | #28 |
 | 🥉 | [Kumail ALAjmi](https://github.com/kumail-alajmi88) <sub>&#64;kumail-alajmi88</sub> | **357** | #74 |
 | 4 | [Ikhlas Al Khusaibi](https://github.com/ikhlas29) <sub>&#64;ikhlas29</sub> | **355** | #69 |
 | 5 | [Shihab](https://github.com/shihabal3amri) <sub>&#64;shihabal3amri</sub> | **239** | #14 |
 | 6 | [Mariya Nabhan](https://github.com/Mariya-2001) <sub>&#64;Mariya-2001</sub> | **195** | #86 |
-| 7 | [Al-Jolanda Al-Handhali](https://github.com/AljolandaAlhandhali) <sub>&#64;AljolandaAlhandhali</sub> | **150** | #42 |
-| 8 | [Abdullah AL Hadabi](https://github.com/AbdullahAlHadabi) <sub>&#64;AbdullahAlHadabi</sub> | **150** | #87 |
-| 9 | [Essam Alfoori](https://github.com/EssamDuude) <sub>&#64;EssamDuude</sub> | **141** | #120 |
-| 10 | [Sulaiman Al-Farsi](https://github.com/SulaimanAlfarsi) <sub>&#64;SulaimanAlfarsi</sub> | **137** | #43 |
+| 7 | [Mohammed Al Abri](https://github.com/6qzr) <sub>&#64;6qzr</sub> | **153** | #21 |
+| 8 | [Al-Jolanda Al-Handhali](https://github.com/AljolandaAlhandhali) <sub>&#64;AljolandaAlhandhali</sub> | **150** | #42 |
+| 9 | [Abdullah AL Hadabi](https://github.com/AbdullahAlHadabi) <sub>&#64;AbdullahAlHadabi</sub> | **150** | #87 |
+| 10 | [Essam Alfoori](https://github.com/EssamDuude) <sub>&#64;EssamDuude</sub> | **141** | #120 |
 
 </details>
 
@@ -1800,8 +1800,8 @@
 | 4 | [DIPIKA VAMAN KANTAPPA POOJARI](https://github.com/Dippp10-ally) <sub>&#64;Dippp10-ally</sub> | **425** | #1 |
 | 5 | [Kiarash Minoo](https://github.com/KiarashMinoo) <sub>&#64;KiarashMinoo</sub> | **377** | #17 |
 | 6 | [Maher Al Shokry](https://github.com/MaherAlShokry) <sub>&#64;MaherAlShokry</sub> | **271** | #45 |
-| 7 | [Omar Al-Kindi](https://github.com/omdezo) <sub>&#64;omdezo</sub> | **228** | #67 |
-| 8 | [Mohammed Al Abri](https://github.com/6qzr) <sub>&#64;6qzr</sub> | **221** | #22 |
+| 7 | [Mohammed Al Abri](https://github.com/6qzr) <sub>&#64;6qzr</sub> | **243** | #21 |
+| 8 | [Omar Al-Kindi](https://github.com/omdezo) <sub>&#64;omdezo</sub> | **228** | #67 |
 | 9 | [Talal Al-Bulushi](https://github.com/Talal-88) <sub>&#64;Talal-88</sub> | **88** | #64 |
 | 10 | [Fatemeh Arabi](https://github.com/FatemehArabi860303) <sub>&#64;FatemehArabi860303</sub> | **84** | #159 |
 

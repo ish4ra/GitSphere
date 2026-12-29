@@ -542,38 +542,38 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/MaximeKELI"><img src="https://avatars.githubusercontent.com/u/172617927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaximeKELI"><b>Maxime KELI</b></a><br><sub>&#64;MaximeKELI</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">74</td>
+<td><sub>Lome,TOGO</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/joekakone"><img src="https://avatars.githubusercontent.com/u/39957376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joekakone"><b>Joseph Konka</b></a><br><sub>&#64;joekakone</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">56</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/HordRicJr"><img src="https://avatars.githubusercontent.com/u/201174849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HordRicJr"><b>ASSOUN Akomagni</b></a><br><sub>&#64;HordRicJr</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">42</td>
 <td><sub>Lomé</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/Juste120"><img src="https://avatars.githubusercontent.com/u/118111865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juste120"><b>PAKOU Komi Juste</b></a><br><sub>&#64;Juste120</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">16</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henocn"><b>Henoc N&#39;GASAMA</b></a><br><sub>&#64;henocn</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">75</td>
 <td><sub>Kara, Togo</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/MaximeKELI"><img src="https://avatars.githubusercontent.com/u/172617927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaximeKELI"><b>Maxime KELI</b></a><br><sub>&#64;MaximeKELI</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">74</td>
-<td><sub>Lome,TOGO</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1148,14 +1148,14 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [SOUKOU Hovon](https://github.com/HovonSoukou) <sub>&#64;HovonSoukou</sub> | **2** | 9 | <sub>Lomé-TOGO</sub> |
-| 502 | [Kodjo Gilles GNAMAVO](https://github.com/w4lk17) <sub>&#64;w4lk17</sub> | **2** | 9 | <sub>lomé, togo</sub> |
-| 503 | [yakoubou](https://github.com/yazeyna) <sub>&#64;yazeyna</sub> | **2** | 9 | <sub>Sokode-TOGO</sub> |
-| 504 | [Wona York Jean-Fabre](https://github.com/Yorkay11) <sub>&#64;Yorkay11</sub> | **2** | 9 | <sub>Lomé</sub> |
-| 505 | [Gild&#95;13](https://github.com/BonaventureGildas) <sub>&#64;BonaventureGildas</sub> | **2** | 8 | <sub>Togo</sub> |
-| 506 | [Darealnorbert](https://github.com/Darealnorbert) <sub>&#64;Darealnorbert</sub> | **2** | 8 | <sub>Togo</sub> |
-| 507 | [KUEVI Ekoué Adelin](https://github.com/djehuti2023) <sub>&#64;djehuti2023</sub> | **2** | 8 | <sub>LOME / TOGO</sub> |
-| 508 | [Gildas29-tech](https://github.com/Gildas29-tech) <sub>&#64;Gildas29-tech</sub> | **2** | 8 | <sub>Lomé, Togo</sub> |
+| 501 | [Gildas29-tech](https://github.com/Gildas29-tech) <sub>&#64;Gildas29-tech</sub> | **2** | 9 | <sub>Lomé, Togo</sub> |
+| 502 | [SOUKOU Hovon](https://github.com/HovonSoukou) <sub>&#64;HovonSoukou</sub> | **2** | 9 | <sub>Lomé-TOGO</sub> |
+| 503 | [Kodjo Gilles GNAMAVO](https://github.com/w4lk17) <sub>&#64;w4lk17</sub> | **2** | 9 | <sub>lomé, togo</sub> |
+| 504 | [yakoubou](https://github.com/yazeyna) <sub>&#64;yazeyna</sub> | **2** | 9 | <sub>Sokode-TOGO</sub> |
+| 505 | [Wona York Jean-Fabre](https://github.com/Yorkay11) <sub>&#64;Yorkay11</sub> | **2** | 9 | <sub>Lomé</sub> |
+| 506 | [Gild&#95;13](https://github.com/BonaventureGildas) <sub>&#64;BonaventureGildas</sub> | **2** | 8 | <sub>Togo</sub> |
+| 507 | [Darealnorbert](https://github.com/Darealnorbert) <sub>&#64;Darealnorbert</sub> | **2** | 8 | <sub>Togo</sub> |
+| 508 | [KUEVI Ekoué Adelin](https://github.com/djehuti2023) <sub>&#64;djehuti2023</sub> | **2** | 8 | <sub>LOME / TOGO</sub> |
 | 509 | [Jonathan Premier](https://github.com/jonaarthur-12) <sub>&#64;jonaarthur-12</sub> | **2** | 8 | <sub>Vakpossito, Lomé-TOGO</sub> |
 | 510 | [Robert Kokou AZIAKESSE](https://github.com/SpeedBoy1) <sub>&#64;SpeedBoy1</sub> | **2** | 8 | <sub>Togo</sub> |
 | 511 | [Adevou Fera EKPEH](https://github.com/zoomwebstudio) <sub>&#64;zoomwebstudio</sub> | **2** | 8 | <sub>Lomé, Togo</sub> |
@@ -1672,7 +1672,7 @@
 | Lome-Togo | 42 | █ | #27 <a href="https://github.com/hezouBeke">&#64;hezouBeke</a> |
 | Lomé - Togo | 42 | █ | #56 <a href="https://github.com/lamiye19">&#64;lamiye19</a> |
 | Lomé Togo | 30 | ▊ | #33 <a href="https://github.com/adaniy">&#64;adaniy</a> |
-| Kara | 16 | ▍ | #78 <a href="https://github.com/henocn">&#64;henocn</a> |
+| Kara | 16 | ▍ | #79 <a href="https://github.com/henocn">&#64;henocn</a> |
 | Lome Togo | 14 | ▍ | #100 <a href="https://github.com/morrisdukuly">&#64;morrisdukuly</a> |
 | Togo-Lomé | 12 | ▎ | #82 <a href="https://github.com/Moubarakdev">&#64;Moubarakdev</a> |
 | Sokodé | 5 | ▏ | #360 <a href="https://github.com/mbaroland">&#64;mbaroland</a> |

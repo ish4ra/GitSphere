@@ -323,19 +323,19 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/SaiduDev"><img src="https://avatars.githubusercontent.com/u/191396136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaiduDev"><b>Saidu Mohamed Koroma</b></a><br><sub>&#64;SaiduDev · 4 followers</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">163</td>
-<td align="right">5</td>
+<td><a href="https://github.com/Dumbuya1475"><img src="https://avatars.githubusercontent.com/u/148585277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dumbuya1475"><b>Mohamed Super Dumbuy</b></a><br><sub>&#64;Dumbuya1475 · 18 followers</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">174</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Dumbuya1475"><img src="https://avatars.githubusercontent.com/u/148585277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dumbuya1475"><b>Mohamed Super Dumbuy</b></a><br><sub>&#64;Dumbuya1475 · 18 followers</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">168</td>
-<td align="right">2</td>
+<td><a href="https://github.com/SaiduDev"><img src="https://avatars.githubusercontent.com/u/191396136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaiduDev"><b>Saidu Mohamed Koroma</b></a><br><sub>&#64;SaiduDev · 4 followers</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">163</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -593,7 +593,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/mmsesay"><img src="https://avatars.githubusercontent.com/u/39523312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmsesay"><b>Muhammad Sesay</b></a><br><sub>&#64;mmsesay · 227 followers</sub></td>
+<td><a href="https://github.com/mmsesay"><img src="https://avatars.githubusercontent.com/u/39523312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmsesay"><b>Muhammad Sesay</b></a><br><sub>&#64;mmsesay · 222 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">93</td>
 <td align="right">10</td>

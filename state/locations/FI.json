@@ -6,9 +6,9 @@
 "terms": {"count":176,"fingerprint":"176:d31df557"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Finland","kind":"users","queue":[{"metric":[0,0],"created":["2025-02-05T08:00:33Z","2025-09-11T20:41:56Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2024-07-01T19:19:09Z","2025-02-05T08:00:32Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T16:33:33Z","2024-07-01T19:19:08Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:02:22Z","2022-02-08T16:33:32Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:02:21Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:43.590Z","stats":{"splits":52,"leaves":48,"pages":402}},
+"active": {"term":"Finland","kind":"users","queue":[{"metric":[0,0],"created":["2025-02-05T08:00:33Z","2025-09-11T20:41:56Z"],"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[0,0],"created":["2024-07-01T19:19:09Z","2025-02-05T08:00:32Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T16:33:33Z","2024-07-01T19:19:08Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:02:22Z","2022-02-08T16:33:32Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:02:21Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:43.590Z","stats":{"splits":52,"leaves":48,"pages":408}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":454,"pages":402,"accounts":18493},
+"stats": {"requests":460,"pages":408,"accounts":18793},
 "updatedAt": "2026-11-22T22:04:43.590Z"
 }

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/StevenKamwaza"><img src="https://avatars.githubusercontent.com/u/48084787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenKamwaza"><b>Steven Kamwaza</b></a><br><sub>&#64;StevenKamwaza</sub></td>
-<td align="right"><b>1,448</b></td>
+<td align="right"><b>1,442</b></td>
 <td align="right">51</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -248,44 +248,44 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Cyber-prince-k"><img src="https://avatars.githubusercontent.com/u/174652779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cyber-prince-k"><b>Prince Adams Kamanga</b></a><br><sub>&#64;Cyber-prince-k</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">17</td>
-<td><sub>Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/zikani"><img src="https://avatars.githubusercontent.com/u/46520540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zikani"><b>Zikani singini</b></a><br><sub>&#64;zikani</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">20</td>
 <td><sub>Malawi, Mzuzu</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Victor-M16"><img src="https://avatars.githubusercontent.com/u/128779558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Victor-M16"><b>Victor Mjimapemba</b></a><br><sub>&#64;Victor-M16</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">18</td>
 <td><sub>Malawi, Blantyre</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/sevenreup"><img src="https://avatars.githubusercontent.com/u/17128598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sevenreup"><b>Christopher Seven Phiri</b></a><br><sub>&#64;sevenreup</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">75</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/JimmyXtesla"><img src="https://avatars.githubusercontent.com/u/152719966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmyXtesla"><b>Jimmy Banda</b></a><br><sub>&#64;JimmyXtesla</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">41</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/KentChunga"><img src="https://avatars.githubusercontent.com/u/76561724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KentChunga"><b>Phil</b></a><br><sub>&#64;KentChunga</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">11</td>
+<td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/Cyber-prince-k"><img src="https://avatars.githubusercontent.com/u/174652779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cyber-prince-k"><b>Prince Adams Kamanga</b></a><br><sub>&#64;Cyber-prince-k</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">17</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
@@ -761,7 +761,7 @@
 | 127 | [Prince Mwase](https://github.com/PrinceMwase) <sub>&#64;PrinceMwase</sub> | **26** | 43 | <sub>Malawi</sub> |
 | 128 | [Maranatha James Ndege](https://github.com/MarronMw) <sub>&#64;MarronMw</sub> | **26** | 35 | <sub>Lilongwe,Malawi</sub> |
 | 129 | [Jonace Mpelule](https://github.com/jonace-mpelule) <sub>&#64;jonace-mpelule</sub> | **26** | 33 | <sub>Lilongwe, Malawi</sub> |
-| 130 | [Jelome Ngamuti](https://github.com/jelome265) <sub>&#64;jelome265</sub> | **26** | 18 | <sub>malawi</sub> |
+| 130 | [Jelome Ngamuti](https://github.com/jelome265) <sub>&#64;jelome265</sub> | **26** | 19 | <sub>malawi</sub> |
 | 131 | [Lucky Mbalule](https://github.com/luckymbalule) <sub>&#64;luckymbalule</sub> | **26** | 4 | <sub>Malawi</sub> |
 | 132 | [chimwemwe chawinga](https://github.com/seanlunar) <sub>&#64;seanlunar</sub> | **25** | 38 | <sub>Lilongwe</sub> |
 | 133 | [Martin Suleman](https://github.com/sulemartin87) <sub>&#64;sulemartin87</sub> | **25** | 18 | <sub>Malawi</sub> |

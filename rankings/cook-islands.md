@@ -66,14 +66,14 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/cacamelio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cacamelio/open-crosshair"><b>cacamelio/open-crosshair</b></a></td>
+<td><img src="https://github.com/cacamelio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cacamelio/velocity.cat"><b>cacamelio/velocity.cat</b></a></td>
 <td align="right"><b>2</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/cacamelio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cacamelio/velocity.cat"><b>cacamelio/velocity.cat</b></a></td>
+<td><img src="https://github.com/cacamelio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cacamelio/open-crosshair"><b>cacamelio/open-crosshair</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>

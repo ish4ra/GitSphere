@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/elder-plinius"><img src="https://avatars.githubusercontent.com/u/133052465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elder-plinius"><b>pliny</b></a><br><sub>&#64;elder-plinius</sub></td>
-<td align="right"><b>25,978</b></td>
+<td align="right"><b>25,984</b></td>
 <td align="right">49</td>
 <td><sub>France</sub></td>
 </tr>
@@ -39,28 +39,28 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Charles-Chrismann"><img src="https://avatars.githubusercontent.com/u/78157563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Charles-Chrismann"><b>Charles Chrismann</b></a><br><sub>&#64;Charles-Chrismann</sub></td>
-<td align="right"><b>15,351</b></td>
+<td align="right"><b>15,354</b></td>
 <td align="right">28</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/fabpot"><img src="https://avatars.githubusercontent.com/u/47313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabpot"><b>Fabien Potencier</b></a><br><sub>&#64;fabpot</sub></td>
-<td align="right"><b>14,189</b></td>
+<td align="right"><b>14,188</b></td>
 <td align="right">94</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/rougier"><img src="https://avatars.githubusercontent.com/u/327203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rougier"><b>Nicolas P. Rougier</b></a><br><sub>&#64;rougier</sub></td>
-<td align="right"><b>8,039</b></td>
+<td align="right"><b>8,041</b></td>
 <td align="right">301</td>
 <td><sub>Bordeaux, France</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/ornicar"><img src="https://avatars.githubusercontent.com/u/140370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ornicar"><b>Thibault Duplessis</b></a><br><sub>&#64;ornicar</sub></td>
-<td align="right"><b>6,563</b></td>
+<td align="right"><b>6,566</b></td>
 <td align="right">430</td>
 <td><sub>France</sub></td>
 </tr>
@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/holtzy"><img src="https://avatars.githubusercontent.com/u/10254401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holtzy"><b>Holtz Yan</b></a><br><sub>&#64;holtzy</sub></td>
+<td align="right"><b>4,764</b></td>
+<td align="right">81</td>
+<td><sub>Montpellier, France</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/fasterthanlime"><img src="https://avatars.githubusercontent.com/u/7998310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fasterthanlime"><b>Amos Wenger</b></a><br><sub>&#64;fasterthanlime</sub></td>
 <td align="right"><b>4,762</b></td>
 <td align="right">512</td>
 <td><sub>Lyon, France</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/holtzy"><img src="https://avatars.githubusercontent.com/u/10254401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holtzy"><b>Holtz Yan</b></a><br><sub>&#64;holtzy</sub></td>
-<td align="right"><b>4,762</b></td>
-<td align="right">81</td>
-<td><sub>Montpellier, France</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Dimillian"><img src="https://avatars.githubusercontent.com/u/535509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dimillian"><b>Thomas Ricouard</b></a><br><sub>&#64;Dimillian</sub></td>
-<td align="right"><b>4,448</b></td>
+<td align="right"><b>4,449</b></td>
 <td align="right">178</td>
 <td><sub>France</sub></td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/Unitech"><img src="https://avatars.githubusercontent.com/u/757747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unitech"><b>Alexandre Strzelewicz</b></a><br><sub>&#64;Unitech</sub></td>
-<td align="right"><b>1,403</b></td>
+<td align="right"><b>1,409</b></td>
 <td align="right">197</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Paris | 381 | ████████ | #2 <a href="https://github.com/brunosimon">&#64;brunosimon</a> |
-| Lyon | 39 | ▉ | #13 <a href="https://github.com/fasterthanlime">&#64;fasterthanlime</a> |
+| Lyon | 39 | ▉ | #14 <a href="https://github.com/fasterthanlime">&#64;fasterthanlime</a> |
 | Nantes | 25 | ▌ | #48 <a href="https://github.com/samber">&#64;samber</a> |
 | Toulouse | 19 | ▍ | #37 <a href="https://github.com/JingMatrix">&#64;JingMatrix</a> |
 | Bordeaux | 15 | ▍ | #5 <a href="https://github.com/rougier">&#64;rougier</a> |
@@ -1675,7 +1675,7 @@
 | Rennes | 14 | ▎ | #31 <a href="https://github.com/AliSoftware">&#64;AliSoftware</a> |
 | Grenoble | 9 | ▎ | #219 <a href="https://github.com/vicb">&#64;vicb</a> |
 | Antibes | 7 | ▏ | #16 <a href="https://github.com/jedisct1">&#64;jedisct1</a> |
-| Montpellier | 6 | ▏ | #14 <a href="https://github.com/holtzy">&#64;holtzy</a> |
+| Montpellier | 6 | ▏ | #13 <a href="https://github.com/holtzy">&#64;holtzy</a> |
 | Paris - France | 6 | ▏ | #38 <a href="https://github.com/gwen001">&#64;gwen001</a> |
 | Paris France | 6 | ▏ | #46 <a href="https://github.com/donho">&#64;donho</a> |
 | Paris (France) | 6 | ▏ | #222 <a href="https://github.com/MysteriousSonOfGod">&#64;MysteriousSonOfGod</a> |

@@ -605,51 +605,51 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/mitschud"><img src="https://avatars.githubusercontent.com/u/27725676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitschud"><b>Mitschud</b></a><br><sub>&#64;mitschud</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">5</td>
+<td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/michaltakac"><img src="https://avatars.githubusercontent.com/u/6513576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaltakac"><b>Michal Takac</b></a><br><sub>&#64;michaltakac</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">223</td>
 <td><sub>Košice, Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/juffalow"><img src="https://avatars.githubusercontent.com/u/8142965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juffalow"><b>Matej Jellus</b></a><br><sub>&#64;juffalow</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">51</td>
 <td><sub>Bratislava</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/potyl"><img src="https://avatars.githubusercontent.com/u/56197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/potyl"><b>Emmanuel Rodriguez</b></a><br><sub>&#64;potyl</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">67</td>
 <td><sub>Bratislava, Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/Alemiz112"><img src="https://avatars.githubusercontent.com/u/45739737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alemiz112"><b>Alex Mizerak</b></a><br><sub>&#64;Alemiz112</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">27</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/mireq"><img src="https://avatars.githubusercontent.com/u/33599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mireq"><b>Miroslav Bendík</b></a><br><sub>&#64;mireq</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">151</td>
 <td><sub>Poprad, Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/jariq"><img src="https://avatars.githubusercontent.com/u/1163818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jariq"><b>Jaroslav Imrich</b></a><br><sub>&#64;jariq</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">10</td>
-<td><sub>Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/mitschud"><img src="https://avatars.githubusercontent.com/u/27725676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitschud"><b>Mitschud</b></a><br><sub>&#64;mitschud</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">5</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -1673,7 +1673,7 @@
 | Žilina | 7 | ▏ | #159 <a href="https://github.com/satano">&#64;satano</a> |
 | Zilina | 5 | ▏ | #276 <a href="https://github.com/martinadamek">&#64;martinadamek</a> |
 | Nitra | 5 | ▏ | #418 <a href="https://github.com/Gmod4phun">&#64;Gmod4phun</a> |
-| Poprad | 4 | ▏ | #88 <a href="https://github.com/mireq">&#64;mireq</a> |
+| Poprad | 4 | ▏ | #89 <a href="https://github.com/mireq">&#64;mireq</a> |
 | Banská Bystrica | 4 | ▏ | #293 <a href="https://github.com/vrto">&#64;vrto</a> |
 | Trenčín | 3 | ▏ | #12 <a href="https://github.com/lalinsky">&#64;lalinsky</a> |
 | Bratislava Slovakia | 3 | ▏ | #20 <a href="https://github.com/haad">&#64;haad</a> |

@@ -5,7 +5,7 @@
 "country": {"code":"KI","name":"Kiribati","slug":"kiribati"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":41,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":15,"terms":30,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":41,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":18,"terms":30,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBnmBTw","login":"Lambdius","name":"Daniil","url":"https://github.com/Lambdius","avatarUrl":"https://avatars.githubusercontent.com/u/108626255?s=80&v=4","followers":31,"publicRepos":7,"location":"Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"U_kgDOBkESOg","login":"hellopir2","name":null,"url":"https://github.com/hellopir2","avatarUrl":"https://avatars.githubusercontent.com/u/104927802?s=80&v=4","followers":8,"publicRepos":7,"location":"Line Islands","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
@@ -49,8 +49,8 @@
   {"rank":40,"id":"MDQ6VXNlcjc2OTI0NjE4","login":"tbenitera","name":"Tabokai Benitera","url":"https://github.com/tbenitera","avatarUrl":"https://avatars.githubusercontent.com/u/76924618?s=80&v=4","followers":0,"publicRepos":0,"location":"Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":41,"id":"U_kgDODoGn2A","login":"xyyv","name":"cq","url":"https://github.com/xyyv","avatarUrl":"https://avatars.githubusercontent.com/u/243378136?s=80&v=4","followers":0,"publicRepos":0,"location":"Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "27b9c9e4abff6948",
-"updatedAt": "2026-12-29T02:28:52.786Z",
+"contentHash": "d7946aa824abed1e",
+"updatedAt": "2026-12-29T11:26:57.484Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-29T02:28:52.786Z"
+"generatedAt": "2026-12-29T11:26:57.484Z"
 }

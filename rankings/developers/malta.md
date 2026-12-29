@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 830</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 831</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/cybernerdie"><img src="https://avatars.githubusercontent.com/u/52431939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybernerdie"><b>Joshua Paul</b></a><br><sub>&#64;cybernerdie</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">146</td>
+<td><sub>Pieta, Malta</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/falcucci"><img src="https://avatars.githubusercontent.com/u/33763843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/falcucci"><b>Alexsander Falcucci</b></a><br><sub>&#64;falcucci</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">186</td>
 <td><sub>St Paul&#39;s Bay</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/cybernerdie"><img src="https://avatars.githubusercontent.com/u/52431939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybernerdie"><b>Joshua Paul</b></a><br><sub>&#64;cybernerdie</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">145</td>
-<td><sub>Pieta, Malta</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -1673,7 +1673,7 @@
 | Gozo | 4 | ██ | #153 <a href="https://github.com/matthewnessworthy">&#64;matthewnessworthy</a> |
 | Malte | 4 | ██ | #276 <a href="https://github.com/mohamedhabibchallouf">&#64;mohamedhabibchallouf</a> |
 | Luqa | 3 | █▌ | #12 <a href="https://github.com/jirevwe">&#64;jirevwe</a> |
-| Pieta | 3 | █▌ | #27 <a href="https://github.com/cybernerdie">&#64;cybernerdie</a> |
+| Pieta | 3 | █▌ | #26 <a href="https://github.com/cybernerdie">&#64;cybernerdie</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

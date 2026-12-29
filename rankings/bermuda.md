@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/live-py"><b>PirateTok/live-py</b></a><br><sub>TikTok Live WebSocket connector for Python — real-time chat, gifts, likes, viewer events. No API keys required.</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/PiCon"><b>DesktopECHO/PiCon</b></a><br><sub>Pi-hole container for macOS - Built with QEMU · Lima · PiBar · Alacritty</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/live-py"><b>PirateTok/live-py</b></a><br><sub>TikTok Live WebSocket connector for Python — real-time chat, gifts, likes, viewer events. No API keys required.</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>

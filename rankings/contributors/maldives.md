@@ -396,8 +396,8 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/ahusan"><img src="https://avatars.githubusercontent.com/u/15189738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahusan"><b>Ahusan Mohamed</b></a><br><sub>&#64;ahusan · 30 followers</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">151</td>
+<td align="right"><b>165</b></td>
+<td align="right">150</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -503,19 +503,19 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/dunkerbunker"><img src="https://avatars.githubusercontent.com/u/76224462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dunkerbunker"><b>Yoosuf Sayyid</b></a><br><sub>&#64;dunkerbunker · 12 followers</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">115</td>
-<td align="right">5</td>
+<td><a href="https://github.com/y0onus"><img src="https://avatars.githubusercontent.com/u/101514210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/y0onus"><b>Yoonus Shazeel</b></a><br><sub>&#64;y0onus · 10 followers</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">125</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/y0onus"><img src="https://avatars.githubusercontent.com/u/101514210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/y0onus"><b>Yoonus Shazeel</b></a><br><sub>&#64;y0onus · 10 followers</sub></td>
+<td><a href="https://github.com/dunkerbunker"><img src="https://avatars.githubusercontent.com/u/76224462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dunkerbunker"><b>Yoosuf Sayyid</b></a><br><sub>&#64;dunkerbunker · 12 followers</sub></td>
 <td align="right"><b>126</b></td>
-<td align="right">125</td>
-<td align="right">0</td>
+<td align="right">114</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

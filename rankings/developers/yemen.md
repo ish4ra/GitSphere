@@ -437,16 +437,16 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/arduia"><img src="https://avatars.githubusercontent.com/u/57426247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arduia"><b>Aung Ye Htet</b></a><br><sub>&#64;arduia</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">30</td>
+<td><a href="https://github.com/Ammar-1993"><img src="https://avatars.githubusercontent.com/u/91396720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ammar-1993"><b>Ammar Al-Najjar</b></a><br><sub>&#64;Ammar-1993</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">29</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/Ammar-1993"><img src="https://avatars.githubusercontent.com/u/91396720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ammar-1993"><b>Ammar Al-Najjar</b></a><br><sub>&#64;Ammar-1993</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">29</td>
+<td><a href="https://github.com/arduia"><img src="https://avatars.githubusercontent.com/u/57426247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arduia"><b>Aung Ye Htet</b></a><br><sub>&#64;arduia</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">30</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
@@ -563,17 +563,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/Alqudimi"><img src="https://avatars.githubusercontent.com/u/153142076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alqudimi"><b>Abdulaziz Alqudimi</b></a><br><sub>&#64;Alqudimi</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">138</td>
+<td><sub>Yemen, Sana&#39;a</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/tareq-alomari"><img src="https://avatars.githubusercontent.com/u/145411789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tareq-alomari"><b>Tareq Al-Omari</b></a><br><sub>&#64;tareq-alomari</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">58</td>
 <td><sub>YEMEN - IBB</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/Alqudimi"><img src="https://avatars.githubusercontent.com/u/153142076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alqudimi"><b>Abdulaziz Alqudimi</b></a><br><sub>&#64;Alqudimi</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">138</td>
-<td><sub>Yemen, Sana&#39;a</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/petrozavodsky"><img src="https://avatars.githubusercontent.com/u/2689829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrozavodsky"><b>Vladimir Petrozavodsky</b></a><br><sub>&#64;petrozavodsky</sub></td>
-<td align="right"><b>1,169</b></td>
+<td align="right"><b>1,163</b></td>
 <td align="right">171</td>
 <td><sub>Niger</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sabiou"><img src="https://avatars.githubusercontent.com/u/25927652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabiou"><b>Farouk Sabiou</b></a><br><sub>&#64;sabiou</sub></td>
-<td align="right"><b>174</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">63</td>
 <td><sub>Maradi</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ab3masta"><img src="https://avatars.githubusercontent.com/u/57944650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ab3masta"><b>Abdou Abarchi Aboubacar</b></a><br><sub>&#64;ab3masta</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">60</td>
 <td><sub>Niamey-Niger</sub></td>
 </tr>

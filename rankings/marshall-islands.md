@@ -241,119 +241,119 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/tokopedia-scraper"><b>2scraper/tokopedia-scraper</b></a><br><sub>Open-source Tokopedia scraper in Python. Export IDR prices, discounts, ratings, sold counts and shops to JSON or CSV.</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/snapchat-scraper"><b>2scraper/snapchat-scraper</b></a><br><sub>Open-source Snapchat scraper in Python. Export profiles, subscriber counts, Spotlight views and story snaps to JSON or…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/tokopedia-scraper"><b>2scraper/tokopedia-scraper</b></a><br><sub>Open-source Tokopedia scraper in Python. Export IDR prices, discounts, ratings, sold counts and shops to JSON or CSV.</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/binance-scraper"><b>2scraper/binance-scraper</b></a><br><sub>Open-source Binance scraper in Python. Export P2P advert prices, copy-trading ROI and announcements to JSON or CSV.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/indiegogo-scraper"><b>2scraper/indiegogo-scraper</b></a><br><sub>Open-source Indiegogo scraper in Python. Export funds raised, goals, backers, deadlines and reward tiers to JSON or CSV.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/tiktok-ads-scraper"><b>2scraper/tiktok-ads-scraper</b></a><br><sub>Open-source TikTok ads scraper in Python for the TikTok Ad Library. Export advertisers, creatives, run dates and audien…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/avito-scraper"><b>2scraper/avito-scraper</b></a><br><sub>Open-source Avito scraper in Python. Export avito.ru listings, prices, item pages and seller profiles to JSON or CSV.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/catawiki-scraper"><b>2scraper/catawiki-scraper</b></a><br><sub>Open-source Catawiki scraper in Python. Export lot bids, bid counts, reserve status, estimates and sellers to JSON or C…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/givenchy-scraper"><b>2scraper/givenchy-scraper</b></a><br><sub>Open-source Givenchy Beauty scraper in Python. Export product prices, currencies, shades and availability to JSON or CS…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/google-finance-scraper"><b>2scraper/google-finance-scraper</b></a><br><sub>Open-source Google Finance scraper in Python. Export quotes, quarterly financials, analyst targets and OHLCV bars to JS…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/googleplay-scraper"><b>2scraper/googleplay-scraper</b></a><br><sub>Open-source Google Play scraper in Python. Export apps, installs, ratings, rating histograms and reviews to JSON or CSV.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/instagram-scraper"><b>2scraper/instagram-scraper</b></a><br><sub>Open-source Instagram scraper in Python. Export public profiles, followers, posts, likes, comments and captions to JSON…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/lg-scraper"><b>2scraper/lg-scraper</b></a><br><sub>Open-source LG scraper in Python. Export model codes, titles, screen sizes, model years and categories to JSON or CSV.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/mediamarkt-scraper"><b>2scraper/mediamarkt-scraper</b></a><br><sub>Open-source MediaMarkt scraper in Python. Export prices, recommended prices, 30-day lows, ratings, stock and EAN to JSO…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/mercor-scraper"><b>2scraper/mercor-scraper</b></a><br><sub>Open-source Mercor scraper in Python. Export job titles, pay rates, rate periods, eligibility and company names to JSON…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/opensea-scraper"><b>2scraper/opensea-scraper</b></a><br><sub>Open-source OpenSea scraper in Python. Export NFT prices, best offers, last sales, traits, rarity and owners to JSON or…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/perplexity-scraper"><b>2scraper/perplexity-scraper</b></a><br><sub>Open-source Perplexity scraper in Python. Export article titles, authors, summaries, view counts and cited sources to J…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/sleepnumber-scraper"><b>2scraper/sleepnumber-scraper</b></a><br><sub>Sleep Number mattress scraper in Python. Export size variants with sku, price, sale price, rating and availability to J…</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">48</td>
-<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/snapchat-scraper"><b>2scraper/snapchat-scraper</b></a><br><sub>Open-source Snapchat scraper in Python. Export profiles, subscriber counts, Spotlight views and story snaps to JSON or…</sub></td>
+<td><img src="https://github.com/2scraper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2scraper/sleepnumber-scraper"><b>2scraper/sleepnumber-scraper</b></a><br><sub>Sleep Number mattress scraper in Python. Export size variants with sku, price, sale price, rating and availability to J…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -741,7 +741,7 @@
 | Rust | 3 | ▋ | 1.2k | #4 <a href="https://github.com/hashgraph-online/hol-guard">hashgraph-online/hol-guard</a> |
 | C | 3 | ▋ | 84 | #14 <a href="https://github.com/Naville/MobileGestaltHooking">Naville/MobileGestaltHooking</a> |
 | Go | 1 | ▎ | 325 | #7 <a href="https://github.com/hashgraph-online/standards-sdk-go">hashgraph-online/standards-sdk-go</a> |
-| HTML | 1 | ▎ | 9 | #40 <a href="https://github.com/2scraper/googleplay-scraper">2scraper/googleplay-scraper</a> |
+| HTML | 1 | ▎ | 9 | #41 <a href="https://github.com/2scraper/googleplay-scraper">2scraper/googleplay-scraper</a> |
 | Logos | 1 | ▎ | 4 | #70 <a href="https://github.com/Naville/XAPFree">Naville/XAPFree</a> |
 | PHP | 1 | ▎ | 3 | #75 <a href="https://github.com/jfhs/openplayer">jfhs/openplayer</a> |
 | R | 1 | ▎ | 2 | #86 <a href="https://github.com/jaSunny/digital-health-prediction">jaSunny/digital-health-prediction</a> |

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/djvelimir"><img src="https://avatars.githubusercontent.com/u/20823832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djvelimir"><b>Velimir Đurković</b></a><br><sub>&#64;djvelimir</sub></td>
-<td align="right"><b>11,024</b></td>
+<td align="right"><b>11,032</b></td>
 <td align="right">33</td>
 <td><sub>Novi Sad, Vojvodina, Serbia</sub></td>
 </tr>
@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/inem"><img src="https://avatars.githubusercontent.com/u/9665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inem"><b>Ivan Nemytchenko</b></a><br><sub>&#64;inem</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">262</td>
+<td><sub>Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/xmudrii"><img src="https://avatars.githubusercontent.com/u/18719127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xmudrii"><b>Marko Mudrinić</b></a><br><sub>&#64;xmudrii</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">99</td>
 <td><sub>Belgrade, RS</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/inem"><img src="https://avatars.githubusercontent.com/u/9665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inem"><b>Ivan Nemytchenko</b></a><br><sub>&#64;inem</sub></td>
-<td align="right"><b>235</b></td>
-<td align="right">262</td>
-<td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -787,21 +787,21 @@
 | 153 | [Filip Dunđer](https://github.com/fdundjer) <sub>&#64;fdundjer</sub> | **109** | 15 | <sub>Novi Sad</sub> |
 | 154 | [Stefan Mohenski](https://github.com/stefanelli990) <sub>&#64;stefanelli990</sub> | **109** | 15 | <sub>Niš, Serbia</sub> |
 | 155 | [vaske](https://github.com/vvaske) <sub>&#64;vvaske</sub> | **108** | 54 | <sub>Serbia</sub> |
-| 156 | [Filip Ivanovic](https://github.com/alkanoidev) <sub>&#64;alkanoidev</sub> | **108** | 18 | <sub>Kragujevac, Serbia</sub> |
-| 157 | [Strahinja Zaric](https://github.com/szaric13) <sub>&#64;szaric13</sub> | **107** | 24 | <sub>Belgrade, Serbia</sub> |
-| 158 | [Marko Jakobson](https://github.com/Jakobson1) <sub>&#64;Jakobson1</sub> | **107** | 8 | <sub>Belgrade,Serbia</sub> |
-| 159 | [Bojan Janjatović](https://github.com/orange-dot) <sub>&#64;orange-dot</sub> | **106** | 188 | <sub>Kikinda</sub> |
-| 160 | [Marko Kunic](https://github.com/kunicmarko20) <sub>&#64;kunicmarko20</sub> | **106** | 117 | <sub>Serbia</sub> |
-| 161 | [Kivooeo](https://github.com/Kivooeo) <sub>&#64;Kivooeo</sub> | **106** | 48 | <sub>Serbia, Novi Sad</sub> |
-| 162 | [DreyAnd](https://github.com/DreyAnd) <sub>&#64;DreyAnd</sub> | **106** | 17 | <sub>Serbia</sub> |
-| 163 | [Nikita Rusetskii](https://github.com/xtenzQ) <sub>&#64;xtenzQ</sub> | **105** | 72 | <sub>Belgrade</sub> |
-| 164 | [cryptoniknik](https://github.com/cryptoniknik) <sub>&#64;cryptoniknik</sub> | **103** | 1 | <sub>Belgrad</sub> |
-| 165 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **102** | 115 | <sub>Novi Sad, Serbia</sub> |
-| 166 | [Danijel Džakula](https://github.com/danijeldzakula) <sub>&#64;danijeldzakula</sub> | **102** | 66 | <sub>Subotica, Serbia</sub> |
-| 167 | [Nikola Ubavić](https://github.com/ubavic) <sub>&#64;ubavic</sub> | **102** | 36 | <sub>Serbia</sub> |
+| 156 | [Marko Jakobson](https://github.com/Jakobson1) <sub>&#64;Jakobson1</sub> | **107** | 8 | <sub>Belgrade,Serbia</sub> |
+| 157 | [Bojan Janjatović](https://github.com/orange-dot) <sub>&#64;orange-dot</sub> | **106** | 188 | <sub>Kikinda</sub> |
+| 158 | [Marko Kunic](https://github.com/kunicmarko20) <sub>&#64;kunicmarko20</sub> | **106** | 117 | <sub>Serbia</sub> |
+| 159 | [Kivooeo](https://github.com/Kivooeo) <sub>&#64;Kivooeo</sub> | **106** | 48 | <sub>Serbia, Novi Sad</sub> |
+| 160 | [DreyAnd](https://github.com/DreyAnd) <sub>&#64;DreyAnd</sub> | **106** | 17 | <sub>Serbia</sub> |
+| 161 | [Nikita Rusetskii](https://github.com/xtenzQ) <sub>&#64;xtenzQ</sub> | **105** | 72 | <sub>Belgrade</sub> |
+| 162 | [Filip Ivanovic](https://github.com/alkanoidev) <sub>&#64;alkanoidev</sub> | **103** | 18 | <sub>Kragujevac, Serbia</sub> |
+| 163 | [cryptoniknik](https://github.com/cryptoniknik) <sub>&#64;cryptoniknik</sub> | **103** | 1 | <sub>Belgrad</sub> |
+| 164 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **102** | 115 | <sub>Novi Sad, Serbia</sub> |
+| 165 | [Danijel Džakula](https://github.com/danijeldzakula) <sub>&#64;danijeldzakula</sub> | **102** | 66 | <sub>Subotica, Serbia</sub> |
+| 166 | [Nikola Ubavić](https://github.com/ubavic) <sub>&#64;ubavic</sub> | **102** | 36 | <sub>Serbia</sub> |
+| 167 | [Strahinja Zaric](https://github.com/szaric13) <sub>&#64;szaric13</sub> | **102** | 24 | <sub>Belgrade, Serbia</sub> |
 | 168 | [Dmitry Shibanov](https://github.com/dmitry-shibanov) <sub>&#64;dmitry-shibanov</sub> | **101** | 104 | <sub>Serbia, Belgrade</sub> |
-| 169 | [Dusan Malusev](https://github.com/CodeLieutenant) <sub>&#64;CodeLieutenant</sub> | **101** | 33 | <sub>Serbia</sub> |
-| 170 | [Ferenc Koler](https://github.com/fkoler) <sub>&#64;fkoler</sub> | **101** | 30 | <sub>Earth/Europe/Serbia/Novi&#95;Sad</sub> |
+| 169 | [Ferenc Koler](https://github.com/fkoler) <sub>&#64;fkoler</sub> | **101** | 30 | <sub>Earth/Europe/Serbia/Novi&#95;Sad</sub> |
+| 170 | [Dusan Malusev](https://github.com/CodeLieutenant) <sub>&#64;CodeLieutenant</sub> | **101** | 18 | <sub>Serbia</sub> |
 | 171 | [vavilichev](https://github.com/vavilichev) <sub>&#64;vavilichev</sub> | **101** | 15 | <sub>Belgrade, Serbia</sub> |
 | 172 | [Vladimir Stanković](https://github.com/svlada) <sub>&#64;svlada</sub> | **101** | 11 | <sub>Serbia, Belgrade</sub> |
 | 173 | [Marko Anić](https://github.com/anicmarko9) <sub>&#64;anicmarko9</sub> | **101** | 4 | <sub>Belgrade</sub> |
@@ -1673,8 +1673,8 @@
 | Beograd | 11 | ▎ | #3 <a href="https://github.com/ancaferro">&#64;ancaferro</a> |
 | Niš | 10 | ▎ | #2 <a href="https://github.com/m-jovanovic">&#64;m-jovanovic</a> |
 | Subotica | 6 | ▏ | #34 <a href="https://github.com/kristijanhusak">&#64;kristijanhusak</a> |
-| Kragujevac | 6 | ▏ | #156 <a href="https://github.com/alkanoidev">&#64;alkanoidev</a> |
-| Kikinda | 3 | ▏ | #159 <a href="https://github.com/orange-dot">&#64;orange-dot</a> |
+| Kragujevac | 6 | ▏ | #162 <a href="https://github.com/alkanoidev">&#64;alkanoidev</a> |
+| Kikinda | 3 | ▏ | #157 <a href="https://github.com/orange-dot">&#64;orange-dot</a> |
 | Belgrade Serbia | 3 | ▏ | #823 <a href="https://github.com/Binsr">&#64;Binsr</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

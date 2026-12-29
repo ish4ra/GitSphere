@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/foohyfooh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foohyfooh/PKHeXPluginPile"><b>foohyfooh/PKHeXPluginPile</b></a><br><sub>Collection of PKHeX Plugins I have made and some that I try to maintain</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">28</td>
 <td>C#</td>
 </tr>
@@ -742,7 +742,7 @@
 | Shell | 4 | ██ | 9.8k | #2 <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools">toniblyx/my-arsenal-of-aws-security-too…</a> |
 | C | 4 | ██ | 232 | #37 <a href="https://github.com/ArmstrongSubero/PIC16-Projects">ArmstrongSubero/PIC16-Projects</a> |
 | HTML | 4 | ██ | 138 | #46 <a href="https://github.com/fromdev/tools">fromdev/tools</a> |
-| C# | 3 | █▌ | 181 | #32 <a href="https://github.com/foohyfooh/PKHeXPluginPile">foohyfooh/PKHeXPluginPile</a> |
+| C# | 3 | █▌ | 183 | #32 <a href="https://github.com/foohyfooh/PKHeXPluginPile">foohyfooh/PKHeXPluginPile</a> |
 | Java | 3 | █▌ | 98 | #62 <a href="https://github.com/triniwiz/nativescript-image-cache-it">triniwiz/nativescript-image-cache-it</a> |
 | No language detected | 2 | █ | 4.5k | #3 <a href="https://github.com/trinib/Linux-Bash-Commands">trinib/Linux-Bash-Commands</a> |
 | Elm | 2 | █ | 81 | #69 <a href="https://github.com/dwayne/elm-conduit">dwayne/elm-conduit</a> |

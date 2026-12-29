@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/MOwaisAzizi"><img src="https://avatars.githubusercontent.com/u/153943409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MOwaisAzizi"><b>Mohammad Owais Azizi</b></a><br><sub>&#64;MOwaisAzizi</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">10</td>
-<td><sub>Herat, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/Aalem"><img src="https://avatars.githubusercontent.com/u/3881951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aalem"><b>Aalem Daneshyar</b></a><br><sub>&#64;Aalem</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">33</td>
 <td><sub>Herat University, Herat-Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/MOwaisAzizi"><img src="https://avatars.githubusercontent.com/u/153943409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MOwaisAzizi"><b>Mohammad Owais Azizi</b></a><br><sub>&#64;MOwaisAzizi</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">10</td>
+<td><sub>Herat, Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

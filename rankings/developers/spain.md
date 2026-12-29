@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/JCSIVO"><img src="https://avatars.githubusercontent.com/u/104387283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JCSIVO"><b>JCSIVO</b></a><br><sub>&#64;JCSIVO</sub></td>
-<td align="right"><b>7,915</b></td>
+<td align="right"><b>7,914</b></td>
 <td align="right">36</td>
 <td><sub>España, Spain</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/pwntester"><img src="https://avatars.githubusercontent.com/u/125701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pwntester"><b>Alvaro Muñoz</b></a><br><sub>&#64;pwntester</sub></td>
-<td align="right"><b>2,413</b></td>
+<td align="right"><b>2,412</b></td>
 <td align="right">216</td>
 <td><sub>Madrid, Spain</sub></td>
 </tr>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Joxean](https://github.com/joxeankoret) <sub>&#64;joxeankoret</sub> | **904** | 40 | <sub>Basque Country</sub> |
-| 102 | [Kirill Zhuravlev](https://github.com/kazhuravlev) <sub>&#64;kazhuravlev</sub> | **901** | 131 | <sub>Spain</sub> |
+| 102 | [Kirill Zhuravlev](https://github.com/kazhuravlev) <sub>&#64;kazhuravlev</sub> | **902** | 131 | <sub>Spain</sub> |
 | 103 | [Sabi Soltani](https://github.com/sabber-slt) <sub>&#64;sabber-slt</sub> | **860** | 17 | <sub>Spain</sub> |
 | 104 | [Juanpe Catalán](https://github.com/Juanpe) <sub>&#64;Juanpe</sub> | **858** | 62 | <sub>Sevilla, Spain</sub> |
 | 105 | [Keyvan Akbary](https://github.com/keyvanakbary) <sub>&#64;keyvanakbary</sub> | **834** | 55 | <sub>Madrid</sub> |
@@ -918,8 +918,8 @@
 | 276 | [Aura](https://github.com/kyranet) <sub>&#64;kyranet</sub> | **370** | 153 | <sub>Madrid, Spain</sub> |
 | 277 | [Nya](https://github.com/NyaGarcia) <sub>&#64;NyaGarcia</sub> | **369** | 28 | <sub>Málaga, Spain</sub> |
 | 278 | [Carlos Caballero](https://github.com/Caballerog) <sub>&#64;Caballerog</sub> | **365** | 108 | <sub>Spain, Málaga</sub> |
-| 279 | [Ali MEHDIOUI](https://github.com/AlisamTechnology) <sub>&#64;AlisamTechnology</sub> | **365** | 7 | <sub>Spain</sub> |
-| 280 | [David Berenstein](https://github.com/davidberenstein1957) <sub>&#64;davidberenstein1957</sub> | **364** | 87 | <sub>Madrid</sub> |
+| 279 | [David Berenstein](https://github.com/davidberenstein1957) <sub>&#64;davidberenstein1957</sub> | **365** | 87 | <sub>Madrid</sub> |
+| 280 | [Ali MEHDIOUI](https://github.com/AlisamTechnology) <sub>&#64;AlisamTechnology</sub> | **365** | 7 | <sub>Spain</sub> |
 | 281 | [Javascript DeNoobAPro](https://github.com/JavascriptDeNoobAPro) <sub>&#64;JavascriptDeNoobAPro</sub> | **364** | 16 | <sub>Barcelona, Madrid</sub> |
 | 282 | [Máximo Fernández Riera](https://github.com/maximofernandezriera) <sub>&#64;maximofernandezriera</sub> | **363** | 495 | <sub>Mallorca, Spain</sub> |
 | 283 | [Garaje de Ideas](https://github.com/GarajedeIdeas) <sub>&#64;GarajedeIdeas</sub> | **363** | 134 | <sub>Madrid</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 126 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 126 followers.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

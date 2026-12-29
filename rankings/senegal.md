@@ -507,52 +507,52 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/sir-kain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sir-kain/vscode-mediaplayer"><b>sir-kain/vscode-mediaplayer</b></a><br><sub>Mediaplayer extention for VS Code</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">7</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><img src="https://github.com/elias-ba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elias-ba/git-workshop"><b>elias-ba/git-workshop</b></a><br><sub>Atelier Git &amp; GitHub complet : passez de zéro à héro en 3 heures. Exercices pratiques, documentation complète, et guide…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/rygelouv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rygelouv/Tanga"><b>rygelouv/Tanga</b></a><br><sub>An Open Source Book Summary App. The simplest, most focused way to experience life-changing book summaries.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">6</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/daoodaba975.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daoodaba975/taaru"><b>daoodaba975/taaru</b></a><br><sub>Collection of pretty dark VS Code theme with Senegalese beauty 🪐</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Bionik6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bionik6/VenusWeather"><b>Bionik6/VenusWeather</b></a><br><sub>VenusWeather macOS app</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/daoodaba975.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daoodaba975/sn.youtuber.dev.list"><b>daoodaba975/sn.youtuber.dev.list</b></a><br><sub>📺 A curated collection of Senegalese YouTube channels dedicated to development and technology.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/dofbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dofbi/astro-simple-blog-theme"><b>dofbi/astro-simple-blog-theme</b></a><br><sub>Porting simple-blog a simple blog theme for Hugo to Astro theme</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">10</td>
 <td>Astro</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/sir-kain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sir-kain/vscode-mediaplayer"><b>sir-kain/vscode-mediaplayer</b></a><br><sub>Mediaplayer extention for VS Code</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">7</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -750,7 +750,7 @@
 | Dart | 1 | ▍ | 64 | #15 <a href="https://github.com/babstrap/babstrap_settings_screen">babstrap/babstrap&#95;settings&#95;screen</a> |
 | Svelte | 1 | ▍ | 31 | #45 <a href="https://github.com/MedouneSGB/Waxtane">MedouneSGB/Waxtane</a> |
 | PostScript | 1 | ▍ | 27 | #54 <a href="https://github.com/makhtardiouf/d2d">makhtardiouf/d2d</a> |
-| Swift | 1 | ▍ | 22 | #74 <a href="https://github.com/Bionik6/VenusWeather">Bionik6/VenusWeather</a> |
+| Swift | 1 | ▍ | 22 | #73 <a href="https://github.com/Bionik6/VenusWeather">Bionik6/VenusWeather</a> |
 | Rust | 1 | ▍ | 21 | #80 <a href="https://github.com/abdoufermat5/bayesian-ssh">abdoufermat5/bayesian-ssh</a> |
 
 </details>

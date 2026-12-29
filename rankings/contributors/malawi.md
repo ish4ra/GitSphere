@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>920</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;92k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>920</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;91k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MW.json">JSON</a>
 
 </div>
 
@@ -36,23 +36,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ColonelBlimp"><img src="https://avatars.githubusercontent.com/u/20266202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ColonelBlimp"><b>ColonelBlimp</b></a><br><sub>&#64;ColonelBlimp · 9 followers</sub></td>
-<td align="right"><b>4,013</b></td>
-<td align="right">4,009</td>
+<td align="right"><b>3,920</b></td>
+<td align="right">3,916</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/voidsgnl"><img src="https://avatars.githubusercontent.com/u/274767881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voidsgnl"><b>KAKUNGA MIKE</b></a><br><sub>&#64;voidsgnl · 0 followers</sub></td>
-<td align="right"><b>3,521</b></td>
-<td align="right">3,500</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">4</td>
 <td><a href="https://github.com/michsethowusu"><img src="https://avatars.githubusercontent.com/u/200200197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michsethowusu"><b>Mich-Seth Owusu</b></a><br><sub>&#64;michsethowusu · 48 followers</sub></td>
 <td align="right"><b>2,931</b></td>
 <td align="right">2,699</td>
@@ -61,11 +52,20 @@
 <td align="right">3</td>
 </tr>
 <tr>
+<td align="right">4</td>
+<td><a href="https://github.com/voidsgnl"><img src="https://avatars.githubusercontent.com/u/274767881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voidsgnl"><b>KAKUNGA MIKE</b></a><br><sub>&#64;voidsgnl · 0 followers</sub></td>
+<td align="right"><b>2,563</b></td>
+<td align="right">2,546</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">5</td>
 <td><a href="https://github.com/V1CT330"><img src="https://avatars.githubusercontent.com/u/177431027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/V1CT330"><b>Victor Ndelemani</b></a><br><sub>&#64;V1CT330 · 4 followers</sub></td>
-<td align="right"><b>2,273</b></td>
-<td align="right">2,214</td>
-<td align="right">53</td>
+<td align="right"><b>2,385</b></td>
+<td align="right">2,322</td>
+<td align="right">57</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -81,10 +81,10 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/jelome265"><img src="https://avatars.githubusercontent.com/u/130139884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jelome265"><b>Jelome Ngamuti</b></a><br><sub>&#64;jelome265 · 26 followers</sub></td>
-<td align="right"><b>1,743</b></td>
-<td align="right">1,396</td>
-<td align="right">302</td>
-<td align="right">25</td>
+<td align="right"><b>1,828</b></td>
+<td align="right">1,477</td>
+<td align="right">304</td>
+<td align="right">26</td>
 <td align="right">3</td>
 </tr>
 <tr>
@@ -1790,14 +1790,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mclean Kasambala](https://github.com/mcleanka) <sub>&#64;mcleanka</sub> | **407** | #1 |
 | 🥈 | [Troy Kunsauka](https://github.com/priam1247) <sub>&#64;priam1247</sub> | **369** | #10 |
-| 🥉 | [Jelome Ngamuti](https://github.com/jelome265) <sub>&#64;jelome265</sub> | **302** | #7 |
+| 🥉 | [Jelome Ngamuti](https://github.com/jelome265) <sub>&#64;jelome265</sub> | **304** | #7 |
 | 4 | [Franklin](https://github.com/lcfranklin) <sub>&#64;lcfranklin</sub> | **225** | #21 |
 | 5 | [Alexmwalec](https://github.com/alexmwalec) <sub>&#64;alexmwalec</sub> | **161** | #17 |
 | 6 | [Medson Kasese](https://github.com/MedsonKasese) <sub>&#64;MedsonKasese</sub> | **156** | #13 |
 | 7 | [Daniel Justin](https://github.com/uniquedj95) <sub>&#64;uniquedj95</sub> | **148** | #16 |
 | 8 | [LAWRENCE PHUKA CHIKAPA](https://github.com/lawreay) <sub>&#64;lawreay</sub> | **142** | #11 |
 | 9 | [Wakisa](https://github.com/Wakisa) <sub>&#64;Wakisa</sub> | **140** | #33 |
-| 10 | [Mich-Seth Owusu](https://github.com/michsethowusu) <sub>&#64;michsethowusu</sub> | **138** | #4 |
+| 10 | [Mich-Seth Owusu](https://github.com/michsethowusu) <sub>&#64;michsethowusu</sub> | **138** | #3 |
 
 </details>
 
@@ -1814,7 +1814,7 @@
 | 6 | [Patrick Solomon](https://github.com/Patisto) <sub>&#64;Patisto</sub> | **40** | #31 |
 | 7 | [Innocent Shammy Banda](https://github.com/ShammyIII) <sub>&#64;ShammyIII</sub> | **30** | #227 |
 | 8 | [codaMW](https://github.com/codaMW) <sub>&#64;codaMW</sub> | **28** | #39 |
-| 9 | [Jelome Ngamuti](https://github.com/jelome265) <sub>&#64;jelome265</sub> | **25** | #7 |
+| 9 | [Jelome Ngamuti](https://github.com/jelome265) <sub>&#64;jelome265</sub> | **26** | #7 |
 | 10 | [Hope Sain](https://github.com/hopesain) <sub>&#64;hopesain</sub> | **23** | #26 |
 
 </details>

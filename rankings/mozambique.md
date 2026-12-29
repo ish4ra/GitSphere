@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 961</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -493,59 +493,59 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/carsaimz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carsaimz/xcoder"><b>carsaimz/xcoder</b></a><br><sub>Fast, offline-first code editor and web IDE for Android - AI agents, terminal, LSP. No ads, no account.</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/GraHms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GraHms/mpesa-rust-sdk"><b>GraHms/mpesa-rust-sdk</b></a><br><sub>A Rust library to interact with the MPesa API, simplifying B2C payment integrations and more.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Quirson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Quirson/Algoritmos"><b>Quirson/Algoritmos</b></a></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Quirson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Quirson/Quirson"><b>Quirson/Quirson</b></a><br><sub>Desenvolvedor Profissional especializado em mais de 4 linguagens de programação</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/emiltonnhampossa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emiltonnhampossa/Moz-Translate"><b>emiltonnhampossa/Moz-Translate</b></a><br><sub>Moz Translate Moz Translate é uma biblioteca de código aberto criada para fornecer traduções entre os idiomas português…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/kezerocom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kezerocom/Byter"><b>kezerocom/Byter</b></a><br><sub>Byter: C# library for serializing and deserializing data to and from bytes, supporting unlimited complexity and depth.⚡</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/AghastyGD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AghastyGD/wiretray"><b>AghastyGD/wiretray</b></a><br><sub>A tray based Wi-Fi hotspot manager for Linux</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/vybraan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vybraan/vygrant"><b>vybraan/vygrant</b></a><br><sub>vygrant - oauth2 token manager daemon for legacy and cli applications</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/carsaimz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carsaimz/xcoder"><b>carsaimz/xcoder</b></a><br><sub>Fast, offline-first code editor and web IDE for Android - AI agents, terminal, LSP. No ads, no account.</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -736,7 +736,7 @@
 | TypeScript | 11 | ████████ | 293 | #7 <a href="https://github.com/Uanela/arkos">Uanela/arkos</a> |
 | HTML | 11 | ████████ | 208 | #8 <a href="https://github.com/isneezy/open-weather-icons">isneezy/open-weather-icons</a> |
 | Go | 10 | ███████▎ | 227 | #10 <a href="https://github.com/GraHms/govinci">GraHms/govinci</a> |
-| JavaScript | 9 | ██████▌ | 195 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |
+| JavaScript | 9 | ██████▌ | 196 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |
 | Python | 8 | █████▉ | 679 | #3 <a href="https://github.com/americo/sqlifinder">americo/sqlifinder</a> |
 | No language detected | 8 | █████▉ | 171 | #20 <a href="https://github.com/PauloPhagula/awesome-mpesa">PauloPhagula/awesome-mpesa</a> |
 | Java | 8 | █████▉ | 143 | #26 <a href="https://github.com/paymentsds/mpesa-java-sdk">paymentsds/mpesa-java-sdk</a> |

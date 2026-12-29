@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/COUNTRY-HUMANS"><img src="https://avatars.githubusercontent.com/u/191070696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COUNTRY-HUMANS"><b>⎯ EVELEEN.⠀⭐</b></a><br><sub>&#64;COUNTRY-HUMANS</sub></td>
-<td align="right"><b>6,397</b></td>
+<td align="right"><b>6,390</b></td>
 <td align="right">16</td>
 <td><sub>──★ ˙☀ SAFE SERV ONLY, my tree or island(rarely…</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jh3y"><img src="https://avatars.githubusercontent.com/u/842246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jh3y"><b>Jhey Tompkins</b></a><br><sub>&#64;jh3y</sub></td>
-<td align="right"><b>3,468</b></td>
+<td align="right"><b>3,469</b></td>
 <td align="right">145</td>
 <td><sub>Null Island</sub></td>
 </tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/IoonatheworId"><img src="https://avatars.githubusercontent.com/u/310084973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IoonatheworId"><b>˙˚ ᕱ⑅ᕱ ɞ˚˙</b></a><br><sub>&#64;IoonatheworId</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">2</td>
 <td><sub>pjsk area , enneahumans area , brawl stars area…</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,173 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,298 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 59 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

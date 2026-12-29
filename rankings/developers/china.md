@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 938</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 943</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,42 +25,42 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ruanyf"><img src="https://avatars.githubusercontent.com/u/905434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a><br><sub>&#64;ruanyf</sub></td>
-<td align="right"><b>88,281</b></td>
+<td align="right"><b>88,283</b></td>
 <td align="right">80</td>
 <td><sub>Shanghai, China</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/peng-zhihui"><img src="https://avatars.githubusercontent.com/u/12994887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peng-zhihui"><b>稚晖</b></a><br><sub>&#64;peng-zhihui</sub></td>
-<td align="right"><b>87,893</b></td>
+<td align="right"><b>87,894</b></td>
 <td align="right">61</td>
 <td><sub>Shanghai</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/michaelliao"><img src="https://avatars.githubusercontent.com/u/470058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelliao"><b>Crypto Michael</b></a><br><sub>&#64;michaelliao</sub></td>
-<td align="right"><b>38,744</b></td>
+<td align="right"><b>38,743</b></td>
 <td align="right">123</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/liyupi"><img src="https://avatars.githubusercontent.com/u/26037703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liyupi"><b>程序员鱼皮</b></a><br><sub>&#64;liyupi</sub></td>
-<td align="right"><b>25,278</b></td>
+<td align="right"><b>25,279</b></td>
 <td align="right">156</td>
 <td><sub>China Shanghai</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/daimajia"><img src="https://avatars.githubusercontent.com/u/2503423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daimajia"><b>代码家</b></a><br><sub>&#64;daimajia</sub></td>
-<td align="right"><b>24,959</b></td>
+<td align="right"><b>24,957</b></td>
 <td align="right">99</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai</sub></td>
-<td align="right"><b>24,438</b></td>
+<td align="right"><b>24,441</b></td>
 <td align="right">204</td>
 <td><sub>beijing</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/JacksonTian"><img src="https://avatars.githubusercontent.com/u/327019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacksonTian"><b>Jackson Tian</b></a><br><sub>&#64;JacksonTian</sub></td>
-<td align="right"><b>21,336</b></td>
+<td align="right"><b>21,337</b></td>
 <td align="right">273</td>
 <td><sub>Hangzhou, China</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/jackfrued"><img src="https://avatars.githubusercontent.com/u/7474657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackfrued"><b>骆昊</b></a><br><sub>&#64;jackfrued</sub></td>
-<td align="right"><b>17,474</b></td>
+<td align="right"><b>17,465</b></td>
 <td align="right">154</td>
 <td><sub>Chengdu Sichuan, China</sub></td>
 </tr>
@@ -109,21 +109,21 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Trinea"><img src="https://avatars.githubusercontent.com/u/1169522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trinea"><b>Trinea</b></a><br><sub>&#64;Trinea</sub></td>
-<td align="right"><b>17,025</b></td>
+<td align="right"><b>17,026</b></td>
 <td align="right">23</td>
 <td><sub>HangZhou</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/sungeer"><img src="https://avatars.githubusercontent.com/u/26924670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sungeer"><b>Geer Sun</b></a><br><sub>&#64;sungeer</sub></td>
-<td align="right"><b>16,567</b></td>
+<td align="right"><b>16,566</b></td>
 <td align="right">24</td>
 <td><sub>Shanghai, China</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/stormzhang"><img src="https://avatars.githubusercontent.com/u/2267900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stormzhang"><b>stormzhang</b></a><br><sub>&#64;stormzhang</sub></td>
-<td align="right"><b>16,337</b></td>
+<td align="right"><b>16,338</b></td>
 <td align="right">9</td>
 <td><sub>Global/Shanghai</sub></td>
 </tr>
@@ -144,21 +144,21 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/astaxie"><img src="https://avatars.githubusercontent.com/u/233907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astaxie"><b>astaxie</b></a><br><sub>&#64;astaxie</sub></td>
-<td align="right"><b>15,123</b></td>
+<td align="right"><b>15,125</b></td>
 <td align="right">85</td>
 <td><sub>Shanghai, China</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/sorrycc"><img src="https://avatars.githubusercontent.com/u/35128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sorrycc"><b>chencheng (云谦)</b></a><br><sub>&#64;sorrycc</sub></td>
-<td align="right"><b>14,934</b></td>
+<td align="right"><b>14,933</b></td>
 <td align="right">288</td>
 <td><sub>HangZhou, China</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/CyC2018"><img src="https://avatars.githubusercontent.com/u/36260787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyC2018"><b>CyC2018</b></a><br><sub>&#64;CyC2018</sub></td>
-<td align="right"><b>14,751</b></td>
+<td align="right"><b>14,728</b></td>
 <td align="right">3</td>
 <td><sub>Guangzhou, China</sub></td>
 </tr>
@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/eust-w"><img src="https://avatars.githubusercontent.com/u/39115651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eust-w"><b>SyberG</b></a><br><sub>&#64;eust-w</sub></td>
-<td align="right"><b>14,538</b></td>
-<td align="right">291</td>
+<td align="right"><b>14,537</b></td>
+<td align="right">301</td>
 <td><sub>China</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/521xueweihan"><img src="https://avatars.githubusercontent.com/u/8255800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/521xueweihan"><b>削微寒</b></a><br><sub>&#64;521xueweihan</sub></td>
-<td align="right"><b>14,531</b></td>
+<td align="right"><b>14,493</b></td>
 <td align="right">166</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
@@ -193,8 +193,8 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/alchaincyf"><img src="https://avatars.githubusercontent.com/u/127714341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alchaincyf"><b>花叔</b></a><br><sub>&#64;alchaincyf</sub></td>
-<td align="right"><b>14,134</b></td>
-<td align="right">101</td>
+<td align="right"><b>14,135</b></td>
+<td align="right">102</td>
 <td><sub>China</sub></td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/draveness"><img src="https://avatars.githubusercontent.com/u/6493255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/draveness"><b>Draven</b></a><br><sub>&#64;draveness</sub></td>
-<td align="right"><b>13,167</b></td>
+<td align="right"><b>13,166</b></td>
 <td align="right">51</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/haoel"><img src="https://avatars.githubusercontent.com/u/1014558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haoel"><b>Hao Chen</b></a><br><sub>&#64;haoel</sub></td>
-<td align="right"><b>12,711</b></td>
-<td align="right">24</td>
-<td><sub>Beijing</sub></td>
+<td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone</sub></td>
+<td align="right"><b>12,713</b></td>
+<td align="right">645</td>
+<td><sub>China</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone</sub></td>
-<td align="right"><b>12,710</b></td>
-<td align="right">644</td>
-<td><sub>China</sub></td>
+<td><a href="https://github.com/haoel"><img src="https://avatars.githubusercontent.com/u/1014558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haoel"><b>Hao Chen</b></a><br><sub>&#64;haoel</sub></td>
+<td align="right"><b>12,712</b></td>
+<td align="right">24</td>
+<td><sub>Beijing</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Snailclimb"><img src="https://avatars.githubusercontent.com/u/29880145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snailclimb"><b>Guide</b></a><br><sub>&#64;Snailclimb</sub></td>
-<td align="right"><b>11,185</b></td>
+<td align="right"><b>11,167</b></td>
 <td align="right">17</td>
 <td><sub>Wuhan, Hubei</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/wizardforcel"><img src="https://avatars.githubusercontent.com/u/5080126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizardforcel"><b>布客飞龙</b></a><br><sub>&#64;wizardforcel</sub></td>
-<td align="right"><b>10,436</b></td>
+<td align="right"><b>10,435</b></td>
 <td align="right">406</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/Jack-Cherish"><img src="https://avatars.githubusercontent.com/u/16872370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jack-Cherish"><b>Jack Cui</b></a><br><sub>&#64;Jack-Cherish</sub></td>
-<td align="right"><b>9,851</b></td>
+<td align="right"><b>9,850</b></td>
 <td align="right">24</td>
 <td><sub>China</sub></td>
 </tr>
@@ -347,35 +347,35 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/youngyangyang04"><img src="https://avatars.githubusercontent.com/u/8636020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youngyangyang04"><b>程序员Carl</b></a><br><sub>&#64;youngyangyang04</sub></td>
-<td align="right"><b>9,566</b></td>
+<td align="right"><b>9,565</b></td>
 <td align="right">77</td>
 <td><sub>Shenzhen</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/macrozheng"><img src="https://avatars.githubusercontent.com/u/15903809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macrozheng"><b>macro</b></a><br><sub>&#64;macrozheng</sub></td>
-<td align="right"><b>9,458</b></td>
+<td align="right"><b>9,457</b></td>
 <td align="right">21</td>
 <td><sub>Wuxi,China</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/wintercn"><img src="https://avatars.githubusercontent.com/u/726566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wintercn"><b>Shaofei Cheng</b></a><br><sub>&#64;wintercn</sub></td>
-<td align="right"><b>9,262</b></td>
+<td align="right"><b>9,263</b></td>
 <td align="right">56</td>
 <td><sub>China</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/i5ting"><img src="https://avatars.githubusercontent.com/u/3118295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i5ting"><b>狼叔</b></a><br><sub>&#64;i5ting</sub></td>
-<td align="right"><b>9,198</b></td>
+<td align="right"><b>9,197</b></td>
 <td align="right">918</td>
 <td><sub>china beijing</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/dyc87112"><img src="https://avatars.githubusercontent.com/u/3391170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dyc87112"><b>程序猿DD</b></a><br><sub>&#64;dyc87112</sub></td>
-<td align="right"><b>9,070</b></td>
+<td align="right"><b>9,071</b></td>
 <td align="right">75</td>
 <td><sub>Shanghai, China</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/nihui"><img src="https://avatars.githubusercontent.com/u/171016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihui"><b>nihui</b></a><br><sub>&#64;nihui</sub></td>
-<td align="right"><b>8,714</b></td>
+<td align="right"><b>8,730</b></td>
 <td align="right">214</td>
 <td><sub>Shanghai</sub></td>
 </tr>
@@ -445,14 +445,14 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/Huxpro"><img src="https://avatars.githubusercontent.com/u/5563315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Huxpro"><b>Xuan Huang (黄玄)</b></a><br><sub>&#64;Huxpro</sub></td>
-<td align="right"><b>7,908</b></td>
+<td align="right"><b>7,909</b></td>
 <td align="right">111</td>
 <td><sub>&#91;NY, CA, ...China&#93;</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/amusi"><img src="https://avatars.githubusercontent.com/u/22436957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amusi"><b>Amusi</b></a><br><sub>&#64;amusi</sub></td>
-<td align="right"><b>7,563</b></td>
+<td align="right"><b>7,560</b></td>
 <td align="right">253</td>
 <td><sub>Shanghai, China</sub></td>
 </tr>
@@ -466,14 +466,14 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/afc163"><img src="https://avatars.githubusercontent.com/u/507615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afc163"><b>afc163</b></a><br><sub>&#64;afc163</sub></td>
-<td align="right"><b>7,380</b></td>
+<td align="right"><b>7,382</b></td>
 <td align="right">273</td>
 <td><sub>Hangzhou, China</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/singwhatiwanna"><img src="https://avatars.githubusercontent.com/u/3346272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singwhatiwanna"><b>singwhatiwanna</b></a><br><sub>&#64;singwhatiwanna</sub></td>
-<td align="right"><b>7,354</b></td>
+<td align="right"><b>7,355</b></td>
 <td align="right">26</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/oldratlee"><img src="https://avatars.githubusercontent.com/u/1063891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oldratlee"><b>李鼎</b></a><br><sub>&#64;oldratlee</sub></td>
-<td align="right"><b>7,188</b></td>
+<td align="right"><b>7,190</b></td>
 <td align="right">49</td>
 <td><sub>Shanghai ⇌ Hangzhou Zhejiang, China</sub></td>
 </tr>
@@ -516,20 +516,20 @@
 <td align="right">71</td>
 <td><a href="https://github.com/gaoxiang12"><img src="https://avatars.githubusercontent.com/u/6635511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaoxiang12"><b>Xiang Gao</b></a><br><sub>&#64;gaoxiang12</sub></td>
 <td align="right"><b>7,085</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><sub>zhiyuan-robotics.com, Beijing</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/hiyouga"><img src="https://avatars.githubusercontent.com/u/16256802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiyouga"><b>Yaowei Zheng</b></a><br><sub>&#64;hiyouga</sub></td>
-<td align="right"><b>7,047</b></td>
+<td align="right"><b>7,046</b></td>
 <td align="right">65</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/xufei"><img src="https://avatars.githubusercontent.com/u/2725159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xufei"><b>xufei</b></a><br><sub>&#64;xufei</sub></td>
-<td align="right"><b>6,820</b></td>
+<td align="right"><b>6,821</b></td>
 <td align="right">40</td>
 <td><sub>Shanghai, China</sub></td>
 </tr>
@@ -550,15 +550,15 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/tianyicui"><img src="https://avatars.githubusercontent.com/u/53024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tianyicui"><b>Tianyi Cui</b></a><br><sub>&#64;tianyicui</sub></td>
-<td align="right"><b>6,503</b></td>
+<td align="right"><b>6,540</b></td>
 <td align="right">65</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/coderwhy"><img src="https://avatars.githubusercontent.com/u/10335230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coderwhy"><b>coderwhy</b></a><br><sub>&#64;coderwhy</sub></td>
-<td align="right"><b>6,438</b></td>
-<td align="right">37</td>
+<td align="right"><b>6,451</b></td>
+<td align="right">38</td>
 <td><sub>guangzhou</sub></td>
 </tr>
 <tr>
@@ -571,21 +571,21 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/zdaxie"><img src="https://avatars.githubusercontent.com/u/33708987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zdaxie"><b>Zhenda Xie</b></a><br><sub>&#64;zdaxie</sub></td>
-<td align="right"><b>5,992</b></td>
+<td align="right"><b>5,998</b></td>
 <td align="right">7</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/op7418"><img src="https://avatars.githubusercontent.com/u/13505770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/op7418"><b>歸藏</b></a><br><sub>&#64;op7418</sub></td>
-<td align="right"><b>5,973</b></td>
+<td align="right"><b>5,975</b></td>
 <td align="right">44</td>
 <td><sub>beijing</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/xuxueli"><img src="https://avatars.githubusercontent.com/u/10633817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xuxueli"><b>许雪里</b></a><br><sub>&#64;xuxueli</sub></td>
-<td align="right"><b>5,943</b></td>
+<td align="right"><b>5,945</b></td>
 <td align="right">13</td>
 <td><sub>Shanghai, China</sub></td>
 </tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><a href="https://github.com/HcySunYang"><img src="https://avatars.githubusercontent.com/u/14146560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HcySunYang"><b>Chunyang Huo</b></a><br><sub>&#64;HcySunYang</sub></td>
-<td align="right"><b>5,256</b></td>
+<td align="right"><b>5,258</b></td>
 <td align="right">27</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
@@ -847,14 +847,14 @@
 | 213 | [Jingtian Peng](https://github.com/DjangoPeng) <sub>&#64;DjangoPeng</sub> | **2,744** | 56 | <sub>Shanghai, China</sub> |
 | 214 | [VincentWong3](https://github.com/VincentWong3) <sub>&#64;VincentWong3</sub> | **2,733** | 11 | <sub>Shanghai</sub> |
 | 215 | [dongdong](https://github.com/chenjiandongx) <sub>&#64;chenjiandongx</sub> | **2,715** | 58 | <sub>China</sub> |
-| 216 | [duwen](https://github.com/wendux) <sub>&#64;wendux</sub> | **2,681** | 34 | <sub>China Beijing</sub> |
+| 216 | [duwen](https://github.com/wendux) <sub>&#64;wendux</sub> | **2,682** | 34 | <sub>China Beijing</sub> |
 | 217 | [Min (Spark) Zheng](https://github.com/zhengmin1989) <sub>&#64;zhengmin1989</sub> | **2,680** | 26 | <sub>Beijing</sub> |
 | 218 | [jingyaogong](https://github.com/jingyaogong) <sub>&#64;jingyaogong</sub> | **2,678** | 12 | <sub>China</sub> |
 | 219 | [泉哥](https://github.com/riusksk) <sub>&#64;riusksk</sub> | **2,674** | 217 | <sub>China</sub> |
 | 220 | [Judas.n](https://github.com/judasn) <sub>&#64;judasn</sub> | **2,670** | 12 | <sub>GuangZhou,China</sub> |
 | 221 | [前端开发博客](https://github.com/kujian) <sub>&#64;kujian</sub> | **2,668** | 116 | <sub>Guangzhou,China</sub> |
 | 222 | [曾宪华](https://github.com/xhzengAIB) <sub>&#64;xhzengAIB</sub> | **2,658** | 29 | <sub>Guangzhou, China</sub> |
-| 223 | [Liuzh](https://github.com/abel533) <sub>&#64;abel533</sub> | **2,657** | 105 | <sub>China</sub> |
+| 223 | [Liuzh](https://github.com/abel533) <sub>&#64;abel533</sub> | **2,656** | 105 | <sub>China</sub> |
 | 224 | [猫头猫](https://github.com/maotoumao) <sub>&#64;maotoumao</sub> | **2,648** | 54 | <sub>Beijing, China</sub> |
 | 225 | [Fengyuan Chen](https://github.com/fengyuanchen) <sub>&#64;fengyuanchen</sub> | **2,647** | 28 | <sub>China</sub> |
 | 226 | [vczero](https://github.com/vczero) <sub>&#64;vczero</sub> | **2,644** | 35 | <sub>Hangzhou, China</sub> |
@@ -911,7 +911,7 @@
 | 269 | [Davies Liu](https://github.com/davies) <sub>&#64;davies</sub> | **2,318** | 43 | <sub>Hangzhou, China</sub> |
 | 270 | [shidenggui](https://github.com/shidenggui) <sub>&#64;shidenggui</sub> | **2,306** | 65 | <sub>Shanghai</sub> |
 | 271 | [小林coding](https://github.com/xiaolincoder) <sub>&#64;xiaolincoder</sub> | **2,293** | 10 | <sub>ShenZhen, China</sub> |
-| 272 | [nilaoda](https://github.com/nilaoda) <sub>&#64;nilaoda</sub> | **2,282** | 92 | <sub>China</sub> |
+| 272 | [nilaoda](https://github.com/nilaoda) <sub>&#64;nilaoda</sub> | **2,283** | 92 | <sub>China</sub> |
 | 273 | [daofeng](https://github.com/lexburner) <sub>&#64;lexburner</sub> | **2,279** | 56 | <sub>Hangzhou, China</sub> |
 | 274 | [C. L. Wang](https://github.com/SpikeKing) <sub>&#64;SpikeKing</sub> | **2,277** | 161 | <sub>China</sub> |
 | 275 | [xiaoyaocz](https://github.com/xiaoyaocz) <sub>&#64;xiaoyaocz</sub> | **2,277** | 20 | <sub>China</sub> |
@@ -925,7 +925,7 @@
 | 283 | [Maxwell Geng](https://github.com/MaxwellGengYF) <sub>&#64;MaxwellGengYF</sub> | **2,170** | 48 | <sub>ShangHai, China</sub> |
 | 284 | [geffzhang](https://github.com/geffzhang) <sub>&#64;geffzhang</sub> | **2,166** | 804 | <sub>Shenzhen,China</sub> |
 | 285 | [方志朋](https://github.com/forezp) <sub>&#64;forezp</sub> | **2,166** | 80 | <sub>ShenZhen,China</sub> |
-| 286 | [litten](https://github.com/litten) <sub>&#64;litten</sub> | **2,165** | 40 | <sub>shenzhen</sub> |
+| 286 | [litten](https://github.com/litten) <sub>&#64;litten</sub> | **2,164** | 40 | <sub>shenzhen</sub> |
 | 287 | [DefTruth](https://github.com/DefTruth) <sub>&#64;DefTruth</sub> | **2,156** | 597 | <sub>Guangzhou, China</sub> |
 | 288 | [LEI Zongmin](https://github.com/leizongmin) <sub>&#64;leizongmin</sub> | **2,141** | 231 | <sub>Canton, China</sub> |
 | 289 | [Ivan Grokhotkov](https://github.com/igrr) <sub>&#64;igrr</sub> | **2,137** | 82 | <sub>Shanghai, CN</sub> |
@@ -1235,8 +1235,8 @@
 | 585 | [做游戏的景夫](https://github.com/neil3d) <sub>&#64;neil3d</sub> | **1,240** | 29 | <sub>Beijing</sub> |
 | 586 | [CFC4N](https://github.com/cfc4n) <sub>&#64;cfc4n</sub> | **1,240** | 15 | <sub>上海(ShangHai,China)</sub> |
 | 587 | [奶思(⸝⸝•‧̫•⸝⸝)](https://github.com/fmz200) <sub>&#64;fmz200</sub> | **1,237** | 12 | <sub>Beijing</sub> |
-| 588 | [Shigma](https://github.com/shigma) <sub>&#64;shigma</sub> | **1,235** | 133 | <sub>Beijing, China</sub> |
-| 589 | [言肆](https://github.com/sendya) <sub>&#64;sendya</sub> | **1,235** | 97 | <sub>Xiamen, China</sub> |
+| 588 | [言肆](https://github.com/sendya) <sub>&#64;sendya</sub> | **1,236** | 97 | <sub>Xiamen, China</sub> |
+| 589 | [Shigma](https://github.com/shigma) <sub>&#64;shigma</sub> | **1,235** | 133 | <sub>Beijing, China</sub> |
 | 590 | [Xiaming Chen](https://github.com/caesar0301) <sub>&#64;caesar0301</sub> | **1,232** | 71 | <sub>Shanghai</sub> |
 | 591 | [ryan4yin &#124; 二花](https://github.com/ryan4yin) <sub>&#64;ryan4yin</sub> | **1,227** | 132 | <sub>China</sub> |
 | 592 | [TonyCrane](https://github.com/TonyCrane) <sub>&#64;TonyCrane</sub> | **1,227** | 47 | <sub>Hangzhou, China</sub> |
@@ -1418,7 +1418,7 @@
 | 760 | [Fatbobman(东坡肘子)](https://github.com/fatbobman) <sub>&#64;fatbobman</sub> | **984** | 92 | <sub>China</sub> |
 | 761 | [gaosen](https://github.com/0x5e) <sub>&#64;0x5e</sub> | **984** | 88 | <sub>China, Zhejiang, Hangzhou</sub> |
 | 762 | [zhang](https://github.com/halzhang) <sub>&#64;halzhang</sub> | **983** | 98 | <sub>China,GuangZhou</sub> |
-| 763 | [Richard.Hu](https://github.com/dathlin) <sub>&#64;dathlin</sub> | **983** | 35 | <sub>China</sub> |
+| 763 | [Richard.Hu](https://github.com/dathlin) <sub>&#64;dathlin</sub> | **982** | 35 | <sub>China</sub> |
 | 764 | [wzt](https://github.com/cloudsec) <sub>&#64;cloudsec</sub> | **982** | 15 | <sub>China</sub> |
 | 765 | [Rick](https://github.com/LinuxSuRen) <sub>&#64;LinuxSuRen</sub> | **980** | 1,962 | <sub>Beijing, China</sub> |
 | 766 | [tumobi](https://github.com/tumobi) <sub>&#64;tumobi</sub> | **979** | 32 | <sub>Shenzhen, China</sub> |
@@ -1596,7 +1596,7 @@
 | 938 | [Qiujuer](https://github.com/qiujuer) <sub>&#64;qiujuer</sub> | **829** | 23 | <sub>China Shenzhen</sub> |
 | 939 | [T8star-Aix](https://github.com/T8mars) <sub>&#64;T8mars</sub> | **828** | 97 | <sub>China,Shanghai</sub> |
 | 940 | [zhangguanzhang](https://github.com/zhangguanzhang) <sub>&#64;zhangguanzhang</sub> | **828** | 95 | <sub>China</sub> |
-| 941 | [LIU Hao](https://github.com/lhmouse) <sub>&#64;lhmouse</sub> | **826** | 39 | <sub>Great People&#39;s Republic of China</sub> |
+| 941 | [LIU Hao](https://github.com/lhmouse) <sub>&#64;lhmouse</sub> | **827** | 39 | <sub>Great People&#39;s Republic of China</sub> |
 | 942 | [peng liu](https://github.com/lpshou) <sub>&#64;lpshou</sub> | **825** | 24 | <sub>HangZhou.China</sub> |
 | 943 | [fate0](https://github.com/fate0) <sub>&#64;fate0</sub> | **825** | 16 | <sub>China</sub> |
 | 944 | [lyc8503](https://github.com/lyc8503) <sub>&#64;lyc8503</sub> | **824** | 73 | <sub>Suzhou Jiangsu</sub> |
@@ -1643,16 +1643,16 @@
 | 985 | [施展](https://github.com/TIGERB) <sub>&#64;TIGERB</sub> | **785** | 13 | <sub>Beijing,China</sub> |
 | 986 | [Allen Juns](https://github.com/motianhuo) <sub>&#64;motianhuo</sub> | **784** | 47 | <sub>Beijing, China</sub> |
 | 987 | [Boninall](https://github.com/Quorafind) <sub>&#64;Quorafind</sub> | **783** | 263 | <sub>Shenzhen.China</sub> |
-| 988 | [MichaelSun](https://github.com/zhensherlock) <sub>&#64;zhensherlock</sub> | **783** | 48 | <sub>Suzhou, China</sub> |
-| 989 | [景彬](https://github.com/youlookwhat) <sub>&#64;youlookwhat</sub> | **783** | 35 | <sub>Wuhan China</sub> |
-| 990 | [X1r0z](https://github.com/X1r0z) <sub>&#64;X1r0z</sub> | **782** | 24 | <sub>Hangzhou, China</sub> |
-| 991 | [程序员欣宸](https://github.com/zq2599) <sub>&#64;zq2599</sub> | **780** | 48 | <sub>Shenzhen,China</sub> |
-| 992 | [HaoPeiqiang](https://github.com/tinyfool) <sub>&#64;tinyfool</sub> | **780** | 42 | <sub>Shanghai,China</sub> |
-| 993 | [晋先森](https://github.com/Jinxiansen) <sub>&#64;Jinxiansen</sub> | **780** | 27 | <sub>Shanghai</sub> |
-| 994 | [Fangjun Kuang](https://github.com/csukuangfj) <sub>&#64;csukuangfj</sub> | **779** | 173 | <sub>Peking</sub> |
-| 995 | [Albert Lee](https://github.com/GeekLiB) <sub>&#64;GeekLiB</sub> | **777** | 288 | <sub>ShangHai,China</sub> |
-| 996 | [zsx](https://github.com/zsxsoft) <sub>&#64;zsxsoft</sub> | **776** | 32 | <sub>Fujian, China</sub> |
-| 997 | [liyingxin](https://github.com/holmes1412) <sub>&#64;holmes1412</sub> | **776** | 29 | <sub>Shenzhen</sub> |
+| 988 | [景彬](https://github.com/youlookwhat) <sub>&#64;youlookwhat</sub> | **783** | 35 | <sub>Wuhan China</sub> |
+| 989 | [X1r0z](https://github.com/X1r0z) <sub>&#64;X1r0z</sub> | **782** | 24 | <sub>Hangzhou, China</sub> |
+| 990 | [程序员欣宸](https://github.com/zq2599) <sub>&#64;zq2599</sub> | **780** | 48 | <sub>Shenzhen,China</sub> |
+| 991 | [HaoPeiqiang](https://github.com/tinyfool) <sub>&#64;tinyfool</sub> | **780** | 42 | <sub>Shanghai,China</sub> |
+| 992 | [晋先森](https://github.com/Jinxiansen) <sub>&#64;Jinxiansen</sub> | **780** | 27 | <sub>Shanghai</sub> |
+| 993 | [Fangjun Kuang](https://github.com/csukuangfj) <sub>&#64;csukuangfj</sub> | **779** | 173 | <sub>Peking</sub> |
+| 994 | [Albert Lee](https://github.com/GeekLiB) <sub>&#64;GeekLiB</sub> | **777** | 288 | <sub>ShangHai,China</sub> |
+| 995 | [zsx](https://github.com/zsxsoft) <sub>&#64;zsxsoft</sub> | **776** | 32 | <sub>Fujian, China</sub> |
+| 996 | [liyingxin](https://github.com/holmes1412) <sub>&#64;holmes1412</sub> | **776** | 29 | <sub>Shenzhen</sub> |
+| 997 | [MichaelSun](https://github.com/zhensherlock) <sub>&#64;zhensherlock</sub> | **775** | 48 | <sub>Suzhou, China</sub> |
 | 998 | [Jianmin Wang](https://github.com/AspirinCode) <sub>&#64;AspirinCode</sub> | **774** | 1,372 | <sub>中国(China)</sub> |
 | 999 | [Acbox](https://github.com/sheepbox8646) <sub>&#64;sheepbox8646</sub> | **774** | 55 | <sub>Shanghai</sub> |
 | 1000 | [Gordon Lee](https://github.com/Doragd) <sub>&#64;Doragd</sub> | **773** | 81 | <sub>Shanghai, China</sub> |

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Kenainy-aizen"><img src="https://avatars.githubusercontent.com/u/212337443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenainy-aizen"><b>RAVELOMANANA Mahasoa Kelly</b></a><br><sub>&#64;Kenainy-aizen</sub></td>
-<td align="right"><b>1,198</b></td>
+<td align="right"><b>1,195</b></td>
 <td align="right">44</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavFilsDev"><b>F. Miharisoa David Fils RATIANDRAIBE</b></a><br><sub>&#64;DavFilsDev</sub></td>
-<td align="right"><b>627</b></td>
+<td align="right"><b>621</b></td>
 <td align="right">107</td>
 <td><sub>Antananarivo Madagascar</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatixntsoa"><b>Hatix Ntsoa</b></a><br><sub>&#64;hatixntsoa</sub></td>
-<td align="right"><b>404</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">77</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/yunisuthn"><img src="https://avatars.githubusercontent.com/u/47241138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunisuthn"><b>Onisoa Tahina</b></a><br><sub>&#64;yunisuthn</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
@@ -584,37 +584,37 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/josoavj"><img src="https://avatars.githubusercontent.com/u/76913187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josoavj"><b>Josoa Vonjiniaina</b></a><br><sub>&#64;josoavj</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">50</td>
-<td><sub>Antananarivo, Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/Klaridev"><img src="https://avatars.githubusercontent.com/u/179830067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klaridev"><b>Clario RAZAFIMANDIMBY</b></a><br><sub>&#64;Klaridev</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">11</td>
 <td><sub>Toamasina</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Famenontsoa1"><img src="https://avatars.githubusercontent.com/u/46512925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Famenontsoa1"><b>Manitriniaina Famenontsoa Rakotonoelina</b></a><br><sub>&#64;Famenontsoa1</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">6</td>
 <td><sub>Antsirabe Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/mgcodeur"><img src="https://avatars.githubusercontent.com/u/91603608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgcodeur"><b>Jimmy Raphaël (Iharena)</b></a><br><sub>&#64;mgcodeur</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">89</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/andrianarivo"><img src="https://avatars.githubusercontent.com/u/32914511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrianarivo"><b>David Andrianarivo</b></a><br><sub>&#64;andrianarivo</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">86</td>
+<td><sub>Antananarivo, Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/josoavj"><img src="https://avatars.githubusercontent.com/u/76913187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josoavj"><b>Josoa Vonjiniaina</b></a><br><sub>&#64;josoavj</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">50</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>

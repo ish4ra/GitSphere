@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/zakazaka95"><img src="https://avatars.githubusercontent.com/u/21070759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakazaka95"><b>Zaksans</b></a><br><sub>&#64;zakazaka95</sub></td>
-<td align="right"><b>162</b></td>
+<td align="right"><b>161</b></td>
 <td align="right">242</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
@@ -472,24 +472,24 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/yury-egorenkov"><img src="https://avatars.githubusercontent.com/u/1235527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yury-egorenkov"><b>Yury Egorenkov</b></a><br><sub>&#64;yury-egorenkov</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">19</td>
+<td><sub>Montenegro/Budva</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/ArthurGareginyan"><img src="https://avatars.githubusercontent.com/u/7975502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArthurGareginyan"><b>Arthur Gareginyan</b></a><br><sub>&#64;ArthurGareginyan</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">37</td>
 <td><sub>Herceg Novi, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/ilhankalac"><img src="https://avatars.githubusercontent.com/u/26884678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilhankalac"><b>Ilhan Kalač</b></a><br><sub>&#64;ilhankalac</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">20</td>
 <td><sub>Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/yury-egorenkov"><img src="https://avatars.githubusercontent.com/u/1235527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yury-egorenkov"><b>Yury Egorenkov</b></a><br><sub>&#64;yury-egorenkov</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">19</td>
-<td><sub>Montenegro/Budva</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -1515,15 +1515,15 @@
 | 857 | [Nonodiko](https://github.com/nonodiko48) <sub>&#64;nonodiko48</sub> | **0** | 31 | <sub>Montenegro</sub> |
 | 858 | [Roman Udodov](https://github.com/udodovrs) <sub>&#64;udodovrs</sub> | **0** | 30 | <sub>Montenegro</sub> |
 | 859 | [gleb-r](https://github.com/gleb-r) <sub>&#64;gleb-r</sub> | **0** | 29 | <sub>Kotor, Montenegro</sub> |
-| 860 | [Artem Eremin](https://github.com/1000001rtem) <sub>&#64;1000001rtem</sub> | **0** | 26 | <sub>Montenegro</sub> |
-| 861 | [Lana](https://github.com/LanaTodorovic93) <sub>&#64;LanaTodorovic93</sub> | **0** | 26 | <sub>Podgorica, Montenegro</sub> |
-| 862 | [Maksim Zosimov](https://github.com/Mksm3000) <sub>&#64;Mksm3000</sub> | **0** | 25 | <sub>Budva</sub> |
-| 863 | [Savo Lekovic](https://github.com/savolekovic) <sub>&#64;savolekovic</sub> | **0** | 25 | <sub>Podgorica,Montenegro</sub> |
-| 864 | [BooGerMan](https://github.com/BoogerMan2103) <sub>&#64;BoogerMan2103</sub> | **0** | 24 | <sub>Montentgro, Herceg Novi</sub> |
-| 865 | [Vitaliy Mileshko](https://github.com/MEthoD112) <sub>&#64;MEthoD112</sub> | **0** | 24 | <sub>Budva</sub> |
-| 866 | [Olga Potapova](https://github.com/OlgaPotapova684) <sub>&#64;OlgaPotapova684</sub> | **0** | 24 | <sub>Podgorica, Montenegro</sub> |
-| 867 | [Alen Vitas](https://github.com/Al3377) <sub>&#64;Al3377</sub> | **0** | 23 | <sub>Montenegro</sub> |
-| 868 | [Vladan](https://github.com/myNameIsVladan) <sub>&#64;myNameIsVladan</sub> | **0** | 23 | <sub>Montenegro</sub> |
+| 860 | [Vladan](https://github.com/myNameIsVladan) <sub>&#64;myNameIsVladan</sub> | **0** | 28 | <sub>Montenegro</sub> |
+| 861 | [Artem Eremin](https://github.com/1000001rtem) <sub>&#64;1000001rtem</sub> | **0** | 26 | <sub>Montenegro</sub> |
+| 862 | [Lana](https://github.com/LanaTodorovic93) <sub>&#64;LanaTodorovic93</sub> | **0** | 26 | <sub>Podgorica, Montenegro</sub> |
+| 863 | [Maksim Zosimov](https://github.com/Mksm3000) <sub>&#64;Mksm3000</sub> | **0** | 25 | <sub>Budva</sub> |
+| 864 | [Savo Lekovic](https://github.com/savolekovic) <sub>&#64;savolekovic</sub> | **0** | 25 | <sub>Podgorica,Montenegro</sub> |
+| 865 | [BooGerMan](https://github.com/BoogerMan2103) <sub>&#64;BoogerMan2103</sub> | **0** | 24 | <sub>Montentgro, Herceg Novi</sub> |
+| 866 | [Vitaliy Mileshko](https://github.com/MEthoD112) <sub>&#64;MEthoD112</sub> | **0** | 24 | <sub>Budva</sub> |
+| 867 | [Olga Potapova](https://github.com/OlgaPotapova684) <sub>&#64;OlgaPotapova684</sub> | **0** | 24 | <sub>Podgorica, Montenegro</sub> |
+| 868 | [Alen Vitas](https://github.com/Al3377) <sub>&#64;Al3377</sub> | **0** | 23 | <sub>Montenegro</sub> |
 | 869 | [Aleksandr Golubtsov](https://github.com/SoberDriver) <sub>&#64;SoberDriver</sub> | **0** | 23 | <sub>Montenegro</sub> |
 | 870 | [Igor](https://github.com/whitewhitefang) <sub>&#64;whitewhitefang</sub> | **0** | 23 | <sub>Montenegro</sub> |
 | 871 | [Vladimir Djukanovic](https://github.com/vladodjuka) <sub>&#64;vladodjuka</sub> | **0** | 22 | <sub>Montenegro</sub> |

@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/DEVPRIMIS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DEVPRIMIS/Squichy-Free"><b>DEVPRIMIS/Squichy-Free</b></a></td>
 <td align="right"><b>14</b></td>
-<td align="right">439</td>
+<td align="right">441</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/DEVPRIMIS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DEVPRIMIS/Squichy-Termux"><b>DEVPRIMIS/Squichy-Termux</b></a></td>
 <td align="right"><b>4</b></td>
-<td align="right">48</td>
+<td align="right">50</td>
 <td>—</td>
 </tr>
 <tr>

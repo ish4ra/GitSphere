@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/RahimovAbdurahmon"><img src="https://avatars.githubusercontent.com/u/142809002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahimovAbdurahmon"><b>RahimovAbdurahmon</b></a><br><sub>&#64;RahimovAbdurahmon</sub></td>
-<td align="right"><b>268</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">26</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>

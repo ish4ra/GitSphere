@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/xZAYEDx"><img src="https://avatars.githubusercontent.com/u/46198029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xZAYEDx"><b>ZAYED AL-GAWI</b></a><br><sub>&#64;xZAYEDx</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">19</td>
 <td><sub>Muscat,Oman</sub></td>
 </tr>

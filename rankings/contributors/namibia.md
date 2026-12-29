@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/Driftedbucket"><img src="https://avatars.githubusercontent.com/u/178065235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Driftedbucket"><b>Awike Gulu</b></a><br><sub>&#64;Driftedbucket · 19 followers</sub></td>
+<td align="right"><b>1,134</b></td>
+<td align="right">1,087</td>
+<td align="right">24</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/Rainexn0b"><img src="https://avatars.githubusercontent.com/u/217897447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rainexn0b"><b>Cyril Pascoe</b></a><br><sub>&#64;Rainexn0b · 1 followers</sub></td>
 <td align="right"><b>856</b></td>
 <td align="right">851</td>
@@ -115,7 +124,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/lamlg00"><img src="https://avatars.githubusercontent.com/u/61718883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lamlg00"><b>Lam II</b></a><br><sub>&#64;lamlg00 · 1 followers</sub></td>
 <td align="right"><b>771</b></td>
 <td align="right">765</td>
@@ -124,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Emil-Jung"><img src="https://avatars.githubusercontent.com/u/105172956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emil-Jung"><b>Emil-Jung</b></a><br><sub>&#64;Emil-Jung · 0 followers</sub></td>
 <td align="right"><b>730</b></td>
 <td align="right">727</td>
@@ -133,16 +142,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/lemuelvdm"><img src="https://avatars.githubusercontent.com/u/163401772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemuelvdm"><b>Lemuel</b></a><br><sub>&#64;lemuelvdm · 10 followers</sub></td>
-<td align="right"><b>588</b></td>
-<td align="right">418</td>
-<td align="right">131</td>
+<td align="right"><b>593</b></td>
+<td align="right">417</td>
+<td align="right">132</td>
 <td align="right">4</td>
-<td align="right">23</td>
+<td align="right">28</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/TheShadowNinjaGMD"><img src="https://avatars.githubusercontent.com/u/292074423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheShadowNinjaGMD"><b>TheShadowNinja1 GMD</b></a><br><sub>&#64;TheShadowNinjaGMD · 0 followers</sub></td>
 <td align="right"><b>582</b></td>
 <td align="right">513</td>
@@ -151,7 +160,7 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/Nurse-Prime"><img src="https://avatars.githubusercontent.com/u/214597760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nurse-Prime"><b>Primus Shetunyenga</b></a><br><sub>&#64;Nurse-Prime · 0 followers</sub></td>
 <td align="right"><b>582</b></td>
 <td align="right">460</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/michaelnd698-collab"><img src="https://avatars.githubusercontent.com/u/288386888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelnd698-collab"><b>Michael Ndiiwda Henok</b></a><br><sub>&#64;michaelnd698-collab · 0 followers</sub></td>
 <td align="right"><b>559</b></td>
 <td align="right">555</td>
@@ -169,19 +178,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><a href="https://github.com/Driftedbucket"><img src="https://avatars.githubusercontent.com/u/178065235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Driftedbucket"><b>Awike Gulu</b></a><br><sub>&#64;Driftedbucket · 19 followers</sub></td>
-<td align="right"><b>558</b></td>
-<td align="right">536</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">18</td>
 <td><a href="https://github.com/222020520"><img src="https://avatars.githubusercontent.com/u/313866981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/222020520"><b>WesternJ</b></a><br><sub>&#64;222020520 · 0 followers</sub></td>
-<td align="right"><b>487</b></td>
-<td align="right">407</td>
+<td align="right"><b>507</b></td>
+<td align="right">426</td>
 <td align="right">76</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -1531,8 +1531,8 @@
 | 🥈 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **633** | #2 |
 | 🥉 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **609** | #4 |
 | 4 | [Benjamin](https://github.com/yxbh) <sub>&#64;yxbh</sub> | **162** | #21 |
-| 5 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **131** | #13 |
-| 6 | [Primus Shetunyenga](https://github.com/Nurse-Prime) <sub>&#64;Nurse-Prime</sub> | **121** | #15 |
+| 5 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **132** | #14 |
+| 6 | [Primus Shetunyenga](https://github.com/Nurse-Prime) <sub>&#64;Nurse-Prime</sub> | **121** | #16 |
 | 7 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **107** | #5 |
 | 8 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **96** | #8 |
 | 9 | [WesternJ](https://github.com/222020520) <sub>&#64;222020520</sub> | **76** | #18 |
@@ -1552,7 +1552,7 @@
 | 5 | [Simone](https://github.com/simone-bennett) <sub>&#64;simone-bennett</sub> | **9** | #6 |
 | 6 | [Blake B.](https://github.com/MrDwarf7) <sub>&#64;MrDwarf7</sub> | **6** | #9 |
 | 7 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **5** | #1 |
-| 8 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **4** | #13 |
+| 8 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **4** | #14 |
 | 9 | [Scale&#95;Breaker](https://github.com/contactscalebreakers-dev) <sub>&#64;contactscalebreakers-dev</sub> | **4** | #155 |
 | 10 | [Benjamin](https://github.com/yxbh) <sub>&#64;yxbh</sub> | **3** | #21 |
 
@@ -1571,8 +1571,8 @@
 | 6 | [Michael Sekhubede](https://github.com/sekhubede) <sub>&#64;sekhubede</sub> | **52** | #72 |
 | 7 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **51** | #5 |
 | 8 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **36** | #2 |
-| 9 | [STITCH WORX INC.](https://github.com/holgarkotze-commits) <sub>&#64;holgarkotze-commits</sub> | **25** | #40 |
-| 10 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **23** | #13 |
+| 9 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **28** | #14 |
+| 10 | [STITCH WORX INC.](https://github.com/holgarkotze-commits) <sub>&#64;holgarkotze-commits</sub> | **25** | #40 |
 
 </details>
 

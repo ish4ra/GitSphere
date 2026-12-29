@@ -381,24 +381,24 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/mql5_scripts"><b>GeneralTradingSarl/mql5&#95;scripts</b></a><br><sub>Collection of 299+ open-source MQL5 scripts for MetaTrader 5: forex trading automation and analysis tools.</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">8</td>
+<td>MQL5</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/lbgm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lbgm/phone-number-input"><b>lbgm/phone-number-input</b></a><br><sub>Phone Input library for Vue 3</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/Pokemon-App"><b>JideGuru/Pokemon-App</b></a><br><sub>Pokemon App with animations, beautiful UI and network call.</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">9</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/mql5_scripts"><b>GeneralTradingSarl/mql5&#95;scripts</b></a><br><sub>Collection of 299+ open-source MQL5 scripts for MetaTrader 5: forex trading automation and analysis tools.</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">8</td>
-<td>MQL5</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -668,45 +668,45 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part1"><b>GeneralTradingSarl/mql5&#95;indicators&#95;mt5&#95;part1</b></a><br><sub>Part 1/4 of an 845+ open-source MQL5 indicator collection for MetaTrader 5: technical analysis tools for forex trading.</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">4</td>
+<td>MQL5</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/tawaliou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tawaliou/TinyDatabase_Arduino"><b>tawaliou/TinyDatabase&#95;Arduino</b></a><br><sub>Library to manage EEPROM of microcontroller with a syntax like SQL queries</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/hbiaou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hbiaou/openalex-mcp"><b>hbiaou/openalex-mcp</b></a><br><sub>An MCP server designed for academic literature research using the OpenAlex free API.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/onesine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onesine/demo-react-tailwindcss-select"><b>onesine/demo-react-tailwindcss-select</b></a><br><sub>This is demo of react-tailwindcss-select</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/samsonyamontchensolegit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samsonyamontchensolegit/TikZ-and-Data-visualization-into-LaTeX"><b>samsonyamontchensolegit/TikZ-and-Data-visualization-into-LaTeX</b></a><br><sub>TikZ and Data visualization into LaTeX (Mathematics)</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/yamdev07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yamdev07/yamdev07"><b>yamdev07/yamdev07</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part1"><b>GeneralTradingSarl/mql5&#95;indicators&#95;mt5&#95;part1</b></a><br><sub>Part 1/4 of an 845+ open-source MQL5 indicator collection for MetaTrader 5: technical analysis tools for forex trading.</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">4</td>
-<td>MQL5</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -740,7 +740,7 @@
 | PHP | 4 | █▏ | 158 | #26 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
 | Jupyter Notebook | 3 | ▉ | 182 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
 | Vue | 3 | ▉ | 140 | #25 <a href="https://github.com/lbgm/vue-pro-calendar">lbgm/vue-pro-calendar</a> |
-| MQL5 | 3 | ▉ | 75 | #51 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
+| MQL5 | 3 | ▉ | 77 | #51 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
 | Kotlin | 3 | ▉ | 64 | #64 <a href="https://github.com/fabricethilaw/sonarnet">fabricethilaw/sonarnet</a> |
 | Go | 2 | ▌ | 69 | #39 <a href="https://github.com/Transfa/sendhooks-engine">Transfa/sendhooks-engine</a> |
 | No language detected | 2 | ▌ | 41 | #62 <a href="https://github.com/olivsinz/made-in-benin">olivsinz/made-in-benin</a> |
@@ -752,8 +752,8 @@
 | MQL4 | 1 | ▎ | 24 | #66 <a href="https://github.com/GeneralTradingSarl/mql4_experts">GeneralTradingSarl/mql4&#95;experts</a> |
 | Astro | 1 | ▎ | 17 | #88 <a href="https://github.com/marqetintl/django-astro-jsx-demo">marqetintl/django-astro-jsx-demo</a> |
 | Shell | 1 | ▎ | 17 | #90 <a href="https://github.com/DazBot13-boopt/king-of-the-hill">DazBot13-boopt/king-of-the-hill</a> |
-| C++ | 1 | ▎ | 16 | #93 <a href="https://github.com/tawaliou/TinyDatabase_Arduino">tawaliou/TinyDatabase&#95;Arduino</a> |
-| TeX | 1 | ▎ | 16 | #96 <a href="https://github.com/samsonyamontchensolegit/TikZ-and-Data-visualization-into-LaTeX">samsonyamontchensolegit/TikZ-and-Data-v…</a> |
+| C++ | 1 | ▎ | 16 | #94 <a href="https://github.com/tawaliou/TinyDatabase_Arduino">tawaliou/TinyDatabase&#95;Arduino</a> |
+| TeX | 1 | ▎ | 16 | #97 <a href="https://github.com/samsonyamontchensolegit/TikZ-and-Data-visualization-into-LaTeX">samsonyamontchensolegit/TikZ-and-Data-v…</a> |
 
 </details>
 

@@ -92,7 +92,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 39 | 🇹🇩 [Chad](./chad.md) | 🟡 100 | 1.4k | <sub>RustLangES/rust-book-es · ★ 185</sub> |
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟡 100 | 1.0k | <sub>Ziyadsk/scc · ★ 123</sub> |
 | 41 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟡 100 | 892 | <sub>gokoururi/homepage · ★ 133</sub> |
-| 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 760 | <sub>kodjodevf/d4rt · ★ 77</sub> |
+| 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 761 | <sub>kodjodevf/d4rt · ★ 77</sub> |
 | 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 671 | <sub>ntu-aris/MMAUD · ★ 304</sub> |
 | 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 627 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
@@ -108,7 +108,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 55 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟢 100 | 66 | <sub>benildebonfim/Proj&#95;Apresentacao · ★ 2</sub> |
 | 56 | 🇾🇹 [Mayotte](./mayotte.md) | 🟢 100 | 59 | <sub>ssrb/mega-structure · ★ 18</sub> |
 | 57 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 100 | 42 | <sub>nibblesoft/dictionary-thesaurus · ★ 9</sub> |
-| 58 | 🇰🇲 [Comoros](./comoros.md) | 🟢 100 | 36 | <sub>faustfizz/footup · ★ 9</sub> |
+| 58 | 🇰🇲 [Comoros](./comoros.md) | 🟢 100 | 35 | <sub>faustfizz/footup · ★ 9</sub> |
 | 59 | 🇪🇷 [Eritrea](./eritrea.md) | 🟢 100 | 21 | <sub>ituknown/GitBook · ★ 4</sub> |
 
 ### 🌏 Asia
@@ -164,7 +164,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 45 | 🇵🇸 [Palestine](./palestine.md) | 🟡 100 | 6.9k | <sub>skmail/responsive-viewer · ★ 849</sub> |
 | 46 | 🇾🇪 [Yemen](./yemen.md) | 🟡 100 | 5.3k | <sub>AhmedSaadi0/NibrasShell · ★ 790</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟢 100 | 1.9k | <sub>opensoldat/opensoldat · ★ 1.5k</sub> |
-| 48 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 100 | 1.6k | <sub>shukkkur/VolleyVision · ★ 344</sub> |
+| 48 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 100 | 1.7k | <sub>shukkkur/VolleyVision · ★ 344</sub> |
 | 49 | 🇧🇳 [Brunei](./brunei.md) | 🟡 100 | 896 | <sub>Qoyyuum/mcp-metatrader5-server · ★ 257</sub> |
 | 50 | 🇧🇹 [Bhutan](./bhutan.md) | 🟡 100 | 662 | <sub>bhutanio/anon.to · ★ 120</sub> |
 | 51 | 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟡 100 | 493 | <sub>Akokonunes/Private-Nuclei-Templates · ★ 181</sub> |
@@ -260,7 +260,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 24 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 952 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
 | 25 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 951 | <sub>blazux/qwen3.8-Flash-DGX · ★ 564</sub> |
 | 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 100 | 816 | <sub>saveourtool/diktat · ★ 571</sub> |
-| 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 810 | <sub>XileHUD/poe&#95;overlay · ★ 154</sub> |
+| 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 811 | <sub>XileHUD/poe&#95;overlay · ★ 154</sub> |
 | 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 801 | <sub>astros3x/Astri · ★ 132</sub> |
 | 29 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 100 | 458 | <sub>IanLKaplan/matchingEngine · ★ 119</sub> |
 | 30 | 🇦🇼 [Aruba](./aruba.md) | 🟢 100 | 393 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 123</sub> |

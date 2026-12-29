@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/muco-rolle"><img src="https://avatars.githubusercontent.com/u/43722815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muco-rolle"><b>Trésor Muco</b></a><br><sub>&#64;muco-rolle</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">152</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/blasius"><img src="https://avatars.githubusercontent.com/u/14139534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blasius"><b>Blaise NDUWIMANA</b></a><br><sub>&#64;blasius</sub></td>
-<td align="right"><b>99</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">82</td>
 <td><sub>Bujumbura</sub></td>
 </tr>

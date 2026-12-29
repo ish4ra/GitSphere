@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/jojoldu"><img src="https://avatars.githubusercontent.com/u/7760496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jojoldu"><b>DongUk Lee</b></a><br><sub>&#64;jojoldu</sub></td>
-<td align="right"><b>6,730</b></td>
+<td align="right"><b>6,731</b></td>
 <td align="right">231</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -838,7 +838,7 @@
 | 204 | [ChanYub Park](https://github.com/mrchypark) <sub>&#64;mrchypark</sub> | **411** | 243 | <sub>Seoul, South Korea</sub> |
 | 205 | [Cha Seungjoon](https://github.com/chaseungjoon) <sub>&#64;chaseungjoon</sub> | **410** | 22 | <sub>Seoul, South Korea</sub> |
 | 206 | [Suhun Han](https://github.com/ssut) <sub>&#64;ssut</sub> | **409** | 136 | <sub>Seoul, Republic of Korea</sub> |
-| 207 | [Covenant](https://github.com/KoEonYack) <sub>&#64;KoEonYack</sub> | **406** | 65 | <sub>Seoul, Republic of Korea</sub> |
+| 207 | [Covenant](https://github.com/KoEonYack) <sub>&#64;KoEonYack</sub> | **406** | 65 | <sub>Seongnam, Republic of Korea</sub> |
 | 208 | [ZeroDi](https://github.com/0disoft) <sub>&#64;0disoft</sub> | **406** | 61 | <sub>Republic of Korea</sub> |
 | 209 | [Arawn Park](https://github.com/arawn) <sub>&#64;arawn</sub> | **405** | 23 | <sub>Seoul, South Korea</sub> |
 | 210 | [Cheese](https://github.com/jiyeonseo) <sub>&#64;jiyeonseo</sub> | **403** | 277 | <sub>Seoul, Korea</sub> |
@@ -984,9 +984,9 @@
 | 342 | [Im, Juno](https://github.com/junorouse) <sub>&#64;junorouse</sub> | **292** | 76 | <sub>Republic of Korea</sub> |
 | 343 | [Minseok CHOI](https://github.com/PurpleCHOIms) <sub>&#64;PurpleCHOIms</sub> | **289** | 91 | <sub>Korea</sub> |
 | 344 | [Uno Kim](https://github.com/djkeh) <sub>&#64;djkeh</sub> | **289** | 54 | <sub>Seoul, South Korea</sub> |
-| 345 | [JuHyun Lee](https://github.com/leejaycoke) <sub>&#64;leejaycoke</sub> | **289** | 32 | <sub>Seoul, Republic of Korea</sub> |
-| 346 | [KwonNam Son](https://github.com/kwon37xi) <sub>&#64;kwon37xi</sub> | **288** | 93 | <sub>Seoul, Korea</sub> |
-| 347 | [Keon-Woong Moon](https://github.com/cardiomoon) <sub>&#64;cardiomoon</sub> | **287** | 93 | <sub>Suwon, South Korea</sub> |
+| 345 | [KwonNam Son](https://github.com/kwon37xi) <sub>&#64;kwon37xi</sub> | **288** | 93 | <sub>Seoul, Korea</sub> |
+| 346 | [Keon-Woong Moon](https://github.com/cardiomoon) <sub>&#64;cardiomoon</sub> | **287** | 93 | <sub>Suwon, South Korea</sub> |
+| 347 | [JuHyun Lee](https://github.com/leejaycoke) <sub>&#64;leejaycoke</sub> | **287** | 32 | <sub>Seoul, Republic of Korea</sub> |
 | 348 | [Chayoung You](https://github.com/yous) <sub>&#64;yous</sub> | **286** | 229 | <sub>Republic of Korea</sub> |
 | 349 | [shell](https://github.com/qkrdmstlr3) <sub>&#64;qkrdmstlr3</sub> | **286** | 53 | <sub>Korea, Seoul</sub> |
 | 350 | [Jaesik Park](https://github.com/syncle) <sub>&#64;syncle</sub> | **286** | 20 | <sub>Seoul, Republic of Korea</sub> |
@@ -1666,9 +1666,9 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Seoul | 598 | ████████ | #1 <a href="https://github.com/jojoldu">&#64;jojoldu</a> |
+| Seoul | 597 | ████████ | #1 <a href="https://github.com/jojoldu">&#64;jojoldu</a> |
 | Daejeon | 17 | ▎ | #100 <a href="https://github.com/0xk1h0">&#64;0xk1h0</a> |
-| Seongnam | 11 | ▏ | #7 <a href="https://github.com/utilForever">&#64;utilForever</a> |
+| Seongnam | 12 | ▏ | #7 <a href="https://github.com/utilForever">&#64;utilForever</a> |
 | Suwon | 11 | ▏ | #49 <a href="https://github.com/rosinality">&#64;rosinality</a> |
 | Busan | 9 | ▏ | #188 <a href="https://github.com/Jabee7531">&#64;Jabee7531</a> |
 | Seoul Korea | 6 | ▏ | #227 <a href="https://github.com/serithemage">&#64;serithemage</a> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 149 followers.
+- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 149 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

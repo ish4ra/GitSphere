@@ -38,17 +38,17 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><img src="https://github.com/dekitproject.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dekitproject/ux-ui-promax-skill"><b>dekitproject/ux-ui-promax-skill</b></a></td>
+<td align="right"><b>34</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><img src="https://github.com/topser9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/topser9/kernel_samsung_universal7885"><b>topser9/kernel&#95;samsung&#95;universal7885</b></a><br><sub>Kernel source for the Samsung Galaxy A10/A10e/A20/A20e/A30/A30s/A40/M10s/M20/M30/Tab A 8.0 universal7885 ONEUI3 Overclo…</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">18</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><img src="https://github.com/dekitproject.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dekitproject/ux-ui-promax-skill"><b>dekitproject/ux-ui-promax-skill</b></a></td>
-<td align="right"><b>31</b></td>
-<td align="right">3</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -734,10 +734,10 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 17 | ████████ | 40 | #13 <a href="https://github.com/Phoudthavisack/nodejs-hack-wifi">Phoudthavisack/nodejs-hack-wifi</a> |
 | Dart | 12 | █████▋ | 52 | #9 <a href="https://github.com/Jackk-Doe/Basic_AUTH_with_Flutter_FastAPI">Jackk-Doe/Basic&#95;AUTH&#95;with&#95;Flutter&#95;FastA…</a> |
-| Python | 10 | ████▊ | 60 | #4 <a href="https://github.com/dekitproject/ux-ui-promax-skill">dekitproject/ux-ui-promax-skill</a> |
+| Python | 10 | ████▊ | 63 | #3 <a href="https://github.com/dekitproject/ux-ui-promax-skill">dekitproject/ux-ui-promax-skill</a> |
 | No language detected | 10 | ████▊ | 23 | #15 <a href="https://github.com/loma/NTU-Final-Year-Project-Template--LATEX-">loma/NTU-Final-Year-Project-Template--L…</a> |
 | Makefile | 8 | ███▊ | 32 | #17 <a href="https://github.com/topser9/twrp_device_samsung_a30s">topser9/twrp&#95;device&#95;samsung&#95;a30s</a> |
-| C | 5 | ██▍ | 56 | #3 <a href="https://github.com/topser9/kernel_samsung_universal7885">topser9/kernel&#95;samsung&#95;universal7885</a> |
+| C | 5 | ██▍ | 56 | #4 <a href="https://github.com/topser9/kernel_samsung_universal7885">topser9/kernel&#95;samsung&#95;universal7885</a> |
 | HTML | 5 | ██▍ | 10 | #35 <a href="https://github.com/hippietrail/Motorola68000ALine">hippietrail/Motorola68000ALine</a> |
 | Jupyter Notebook | 4 | █▉ | 10 | #25 <a href="https://github.com/os555/Python-reference-in-10mn-Lao-ref">os555/Python-reference-in-10mn-Lao-ref</a> |
 | Go | 4 | █▉ | 8 | #32 <a href="https://github.com/BounkhongDev/go-generator">BounkhongDev/go-generator</a> |

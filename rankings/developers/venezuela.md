@@ -535,24 +535,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/kbtale"><img src="https://avatars.githubusercontent.com/u/36908755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbtale"><b>Carlos Bolívar</b></a><br><sub>&#64;kbtale</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">65</td>
+<td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/mamcode"><img src="https://avatars.githubusercontent.com/u/334317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamcode"><b>Manuel Alejandro</b></a><br><sub>&#64;mamcode</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">22</td>
 <td><sub>Merida, Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Ing-Brayan-Martinez"><img src="https://avatars.githubusercontent.com/u/8975941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ing-Brayan-Martinez"><b>Brayan Martinez</b></a><br><sub>&#64;Ing-Brayan-Martinez</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">17</td>
 <td><sub>Venezuela 🇻🇪</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/kbtale"><img src="https://avatars.githubusercontent.com/u/36908755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbtale"><b>Carlos Bolívar</b></a><br><sub>&#64;kbtale</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">65</td>
-<td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,435 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,430 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

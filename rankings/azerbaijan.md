@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><img src="https://github.com/huseynovvusal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huseynovvusal/spring-blog-api"><b>huseynovvusal/spring-blog-api</b></a><br><sub>🤓 A RESTful blog API built with Java Spring Boot including features like JWTs, Spring Security, and more. 🌱 Perfect f…</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">74</td>
+<td align="right">75</td>
 <td>Java</td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;36 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;35 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KM.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/fazad-colab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fazad-colab/MonQuizKivy"><b>fazad-colab/MonQuizKivy</b></a><br><sub>Application éducative Android (Kivy/Python) de quiz mathématiques. Backend Flask, rendu formel via KaTeX, assistant IA…</sub></td>
-<td align="right"><b>8</b></td>
+<td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
@@ -736,7 +736,7 @@
 | PHP | 15 | ████▊ | 10 | #1 <a href="https://github.com/faustfizz/footup">faustfizz/footup</a> |
 | JavaScript | 15 | ████▊ | 2 | #12 <a href="https://github.com/linkhousni/cursor">linkhousni/cursor</a> |
 | TypeScript | 11 | ███▌ | 2 | #6 <a href="https://github.com/azad-YM/siam">azad-YM/siam</a> |
-| Python | 10 | ███▎ | 9 | #2 <a href="https://github.com/fazad-colab/MonQuizKivy">fazad-colab/MonQuizKivy</a> |
+| Python | 10 | ███▎ | 8 | #2 <a href="https://github.com/fazad-colab/MonQuizKivy">fazad-colab/MonQuizKivy</a> |
 | HTML | 10 | ███▎ | 3 | #10 <a href="https://github.com/fazad-colab/Omnimath.dev">fazad-colab/Omnimath.dev</a> |
 | CSS | 4 | █▎ | 1 | #13 <a href="https://github.com/linkhousni/This">linkhousni/This</a> |
 | Java | 3 | █ | 3 | #3 <a href="https://github.com/SanyaKRY/git-demo">SanyaKRY/git-demo</a> |

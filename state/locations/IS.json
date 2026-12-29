@@ -6,9 +6,9 @@
 "terms": {"count":107,"fingerprint":"107:727d5b93"},
 "termIndex": 59,
 "specIndex": 0,
-"active": {"term":"Reykjavík","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-29T02:07:31.196Z","stats":{"pages":5}},
+"active": {"term":"Reykjavík","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-29T02:07:31.196Z","stats":{"pages":11}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":456,"pages":396,"accounts":11682},
+"stats": {"requests":462,"pages":402,"accounts":11982},
 "updatedAt": "2026-12-29T02:07:31.196Z"
 }

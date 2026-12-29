@@ -241,24 +241,24 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/Paskod121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paskod121/relais"><b>Paskod121/relais</b></a><br><sub>Checks npm packages before you, or your AI agent, install them: invented names, fresh releases, known malware, lookalik…</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">4</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><img src="https://github.com/gausoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gausoft/awesome-TgTech-communities"><b>gausoft/awesome-TgTech-communities</b></a> <sub>archived</sub><br><sub>A collection of Togolese Dev and Tech Communities</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><img src="https://github.com/bernadinkele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernadinkele/flash_food"><b>bernadinkele/flash&#95;food</b></a><br><sub>Flash Food is a Flutter food delivery app that allows users to order food from a variety of local restaurants. The app…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td>Dart</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/Paskod121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paskod121/relais"><b>Paskod121/relais</b></a><br><sub>Checks npm packages before you, or your AI agent, install them: invented names, fresh releases, known malware, lookalik…</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -736,7 +736,7 @@
 | JavaScript | 13 | ██████▏ | 216 | #9 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
 | No language detected | 13 | ██████▏ | 176 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
 | Python | 12 | █████▋ | 294 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
-| TypeScript | 6 | ██▉ | 123 | #17 <a href="https://github.com/kof70/coolify-mcp-server">kof70/coolify-mcp-server</a> |
+| TypeScript | 6 | ██▉ | 122 | #17 <a href="https://github.com/kof70/coolify-mcp-server">kof70/coolify-mcp-server</a> |
 | C++ | 6 | ██▉ | 77 | #28 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |
 | Java | 4 | █▉ | 110 | #6 <a href="https://github.com/HackermanMe/spring-flashapi">HackermanMe/spring-flashapi</a> |
 | HTML | 4 | █▉ | 99 | #10 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |

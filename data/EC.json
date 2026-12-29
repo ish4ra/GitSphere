@@ -5,7 +5,7 @@
 "country": {"code":"EC","name":"Ecuador","slug":"ecuador"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":80,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":117,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":80,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":117,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOLTetxw","name":"Seelen-UI","nameWithOwner":"eythaann/Seelen-UI","url":"https://github.com/eythaann/Seelen-UI","description":"The Fully Customizable Desktop Environment for Windows 10/11.","stars":19226,"forks":734,"primaryLanguage":"Rust","license":{"spdxId":"AGPL-3.0"},"createdAt":"2024-02-16T18:03:35Z","pushedAt":"2026-12-23T22:53:14Z","archived":false,"owner":{"login":"eythaann","name":"Eythan David","type":"User","url":"https://github.com/eythaann","location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOTY6V2Q","name":"kiosk-satellite","nameWithOwner":"jxlarrea/kiosk-satellite","url":"https://github.com/jxlarrea/kiosk-satellite","description":"Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up.","stars":3604,"forks":118,"primaryLanguage":"Dart","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-07-15T04:19:12Z","pushedAt":"2026-12-26T22:43:31Z","archived":false,"owner":{"login":"jxlarrea","name":"Xavier Larrea","type":"User","url":"https://github.com/jxlarrea","location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOO8PQoA","name":"AppManager-GUI","nameWithOwner":"BlassGO/AppManager-GUI","url":"https://github.com/BlassGO/AppManager-GUI","description":"A multiplatform tool using ADB to effortlessly manage Android apps: extract icons, view app info, debloat, reinstall, and more with intuitive controls","stars":82,"forks":7,"primaryLanguage":"Dart","license":{"spdxId":"GPL-3.0"},"createdAt":"2025-06-16T01:35:06Z","pushedAt":"2026-06-23T16:29:43Z","archived":false,"owner":{"login":"BlassGO","name":"BlassGO","type":"User","url":"https://github.com/BlassGO","location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-28"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNTQ5ODEzODk=","name":"wps-office-all-mui-win-language","nameWithOwner":"wachin/wps-office-all-mui-win-language","url":"https://github.com/wachin/wps-office-all-mui-win-language","description":"MUI (Multilingual User Interface) & Dict (Spell Check Dictionary) WPS Office Linux","stars":80,"forks":20,"primaryLanguage":"HTML","license":null,"createdAt":"2020-04-12T00:37:42Z","pushedAt":"2026-07-23T05:10:41Z","archived":false,"owner":{"login":"wachin","name":"Washington Indacochea Delgado","type":"User","url":"https://github.com/wachin","location":"Ecuador, Manabí, Jipijapa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "d6460c23973226ef",
-"updatedAt": "2026-12-29T02:28:52.786Z",
+"contentHash": "3d7512193e8dfa19",
+"updatedAt": "2026-12-29T11:26:57.484Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-29T02:28:52.786Z"
+"generatedAt": "2026-12-29T11:26:57.484Z"
 }

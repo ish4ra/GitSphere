@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/Skyggedans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Skyggedans/SonicMaster"><b>Skyggedans/SonicMaster</b></a><br><sub>Preset editor, NAM and IR importer for Sonicake Pocket Master/Smart Box</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">6</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/arikon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikon/npm2debian"><b>arikon/npm2debian</b></a> <sub>archived</sub><br><sub>Utility to convert npm packages to Debian packages</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Skyggedans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Skyggedans/SonicMaster"><b>Skyggedans/SonicMaster</b></a><br><sub>Preset editor, NAM and IR importer for Sonicake Pocket Master/Smart Box</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">6</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -756,7 +756,7 @@
 | Racket | 1 | ▍ | 43 | #85 <a href="https://github.com/lockie/racket-sdl2">lockie/racket-sdl2</a> |
 | Emacs Lisp | 1 | ▍ | 41 | #87 <a href="https://github.com/kostafey/organic-green-theme">kostafey/organic-green-theme</a> |
 | Common Lisp | 1 | ▍ | 37 | #92 <a href="https://github.com/lockie/cookiecutter-lisp-game">lockie/cookiecutter-lisp-game</a> |
-| Dart | 1 | ▍ | 33 | #97 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
+| Dart | 1 | ▍ | 35 | #96 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
 | Jinja | 1 | ▍ | 30 | #100 <a href="https://github.com/ak4nv/mkb10">ak4nv/mkb10</a> |
 
 </details>

@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/FSSRepo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FSSRepo/cleo-editor-android"><b>FSSRepo/cleo-editor-android</b></a><br><sub>CLEO Editor for android, unofficial application for modding GTA:SA Android</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">12</td>
 <td>Java</td>
 </tr>
@@ -742,7 +742,7 @@
 | C# | 4 | ██ | 75 | #32 <a href="https://github.com/diegoxd12wee436/FluentWinForms">diegoxd12wee436/FluentWinForms</a> |
 | Lua | 3 | █▌ | 99 | #23 <a href="https://github.com/JezerM/oil-lsp-diagnostics.nvim">JezerM/oil-lsp-diagnostics.nvim</a> |
 | C++ | 3 | █▌ | 79 | #24 <a href="https://github.com/Crdzbird/flowder">Crdzbird/flowder</a> |
-| Java | 3 | █▌ | 74 | #34 <a href="https://github.com/FSSRepo/cleo-editor-android">FSSRepo/cleo-editor-android</a> |
+| Java | 3 | █▌ | 75 | #34 <a href="https://github.com/FSSRepo/cleo-editor-android">FSSRepo/cleo-editor-android</a> |
 | CSS | 2 | █ | 76 | #16 <a href="https://github.com/nerdify/db-schema-diagram">nerdify/db-schema-diagram</a> |
 | Jupyter Notebook | 2 | █ | 71 | #17 <a href="https://github.com/narencastellon/Serie-de-tiempo-con-Machine-Learning">narencastellon/Serie-de-tiempo-con-Mach…</a> |
 | Vue | 2 | █ | 55 | #33 <a href="https://github.com/LuisHCK/adm2">LuisHCK/adm2</a> |

@@ -795,8 +795,8 @@
 | 161 | [GROUP FAMIB](https://github.com/groupfamib) <sub>&#64;groupfamib</sub> | **3** | 0 | <sub>Mali Bamako</sub> |
 | 162 | [Jeremi Koloma](https://github.com/JeremiKoloma) <sub>&#64;JeremiKoloma</sub> | **3** | 0 | <sub>Bamako (Mali)</sub> |
 | 163 | [DIAKARIDIA KANTE](https://github.com/diackbuaer) <sub>&#64;diackbuaer</sub> | **2** | 87 | <sub>Bamako</sub> |
-| 164 | [Boureima MAIGA](https://github.com/Babasky) <sub>&#64;Babasky</sub> | **2** | 56 | <sub>Bamako</sub> |
-| 165 | [Cheickne Kanoute](https://github.com/Cheickne-Kanoute) <sub>&#64;Cheickne-Kanoute</sub> | **2** | 56 | <sub>Mali</sub> |
+| 164 | [Cheicknè Kanouté](https://github.com/ckan-cheick) <sub>&#64;ckan-cheick</sub> | **2** | 57 | <sub>Mali</sub> |
+| 165 | [Boureima MAIGA](https://github.com/Babasky) <sub>&#64;Babasky</sub> | **2** | 56 | <sub>Bamako</sub> |
 | 166 | [Oliver](https://github.com/oliviertina29) <sub>&#64;oliviertina29</sub> | **2** | 51 | <sub>Bamako</sub> |
 | 167 | [Abdoulaye Mahamadou Touré](https://github.com/abdoulaye1403) <sub>&#64;abdoulaye1403</sub> | **2** | 37 | <sub>Bamako, Mali</sub> |
 | 168 | [Boï Kone](https://github.com/koneboi) <sub>&#64;koneboi</sub> | **2** | 33 | <sub>Mali</sub> |

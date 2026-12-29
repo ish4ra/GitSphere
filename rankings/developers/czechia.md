@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/pasky"><img src="https://avatars.githubusercontent.com/u/18439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pasky"><b>Petr Baudis</b></a><br><sub>&#64;pasky</sub></td>
-<td align="right"><b>391</b></td>
+<td align="right"><b>392</b></td>
 <td align="right">91</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
@@ -1008,14 +1008,14 @@
 | 366 | [Petr Onderka](https://github.com/svick) <sub>&#64;svick</sub> | **103** | 115 | <sub>Prague, Czechia</sub> |
 | 367 | [Josef Cacek](https://github.com/kwart) <sub>&#64;kwart</sub> | **103** | 98 | <sub>Czech Republic</sub> |
 | 368 | [Uğur Oruç](https://github.com/Ketcap) <sub>&#64;Ketcap</sub> | **103** | 75 | <sub>Prague</sub> |
-| 369 | [Jaroslav Polakovič](https://github.com/dero) <sub>&#64;dero</sub> | **103** | 30 | <sub>Prague, Czech Republic</sub> |
-| 370 | [Jakub Čábera](https://github.com/Ash258) <sub>&#64;Ash258</sub> | **103** | 27 | <sub>Brno, Czech Republic</sub> |
-| 371 | [František Milt](https://github.com/TheLazyTomcat) <sub>&#64;TheLazyTomcat</sub> | **102** | 139 | <sub>Czech Republic</sub> |
-| 372 | [Tomas Holas](https://github.com/tomaash) <sub>&#64;tomaash</sub> | **102** | 118 | <sub>Prague, Czech Republic</sub> |
-| 373 | [Anton Firszov](https://github.com/antonfirsov) <sub>&#64;antonfirsov</sub> | **102** | 98 | <sub>Prague</sub> |
-| 374 | [Jakub Hlusička](https://github.com/Limeth) <sub>&#64;Limeth</sub> | **102** | 92 | <sub>Czech Republic</sub> |
-| 375 | [Robert Vojta](https://github.com/zrzka) <sub>&#64;zrzka</sub> | **102** | 44 | <sub>Czech Republic, Opočno</sub> |
-| 376 | [Bill Psomas](https://github.com/billpsomas) <sub>&#64;billpsomas</sub> | **102** | 38 | <sub>Prague, Czech Republic</sub> |
+| 369 | [Bill Psomas](https://github.com/billpsomas) <sub>&#64;billpsomas</sub> | **103** | 38 | <sub>Prague, Czech Republic</sub> |
+| 370 | [Jaroslav Polakovič](https://github.com/dero) <sub>&#64;dero</sub> | **103** | 30 | <sub>Prague, Czech Republic</sub> |
+| 371 | [Jakub Čábera](https://github.com/Ash258) <sub>&#64;Ash258</sub> | **103** | 27 | <sub>Brno, Czech Republic</sub> |
+| 372 | [František Milt](https://github.com/TheLazyTomcat) <sub>&#64;TheLazyTomcat</sub> | **102** | 139 | <sub>Czech Republic</sub> |
+| 373 | [Tomas Holas](https://github.com/tomaash) <sub>&#64;tomaash</sub> | **102** | 118 | <sub>Prague, Czech Republic</sub> |
+| 374 | [Anton Firszov](https://github.com/antonfirsov) <sub>&#64;antonfirsov</sub> | **102** | 98 | <sub>Prague</sub> |
+| 375 | [Jakub Hlusička](https://github.com/Limeth) <sub>&#64;Limeth</sub> | **102** | 92 | <sub>Czech Republic</sub> |
+| 376 | [Robert Vojta](https://github.com/zrzka) <sub>&#64;zrzka</sub> | **102** | 44 | <sub>Czech Republic, Opočno</sub> |
 | 377 | [TheCubiq](https://github.com/TheCubiq) <sub>&#64;TheCubiq</sub> | **102** | 35 | <sub>Czech Republic</sub> |
 | 378 | [Patrik Smělý](https://github.com/SogoCZE) <sub>&#64;SogoCZE</sub> | **102** | 25 | <sub>Nymburk, Czechia</sub> |
 | 379 | [Martin Stefanko](https://github.com/xstefank) <sub>&#64;xstefank</sub> | **101** | 309 | <sub>Brno, Czechia</sub> |
@@ -1286,12 +1286,12 @@
 | 636 | [Marcel Mraz](https://github.com/Mrazator) <sub>&#64;Mrazator</sub> | **60** | 20 | <sub>Czech Republic</sub> |
 | 637 | [Matteo Fabbri](https://github.com/matteofabbri) <sub>&#64;matteofabbri</sub> | **60** | 13 | <sub>Prague</sub> |
 | 638 | [Tomáš Kukrál](https://github.com/tomkukral) <sub>&#64;tomkukral</sub> | **59** | 66 | <sub>Kluky, Czech Republic</sub> |
-| 639 | [Vojtěch Mareš](https://github.com/vojtechmares) <sub>&#64;vojtechmares</sub> | **59** | 48 | <sub>Prague, Czech Republic</sub> |
-| 640 | [Jan Cizmar](https://github.com/JanCizmar) <sub>&#64;JanCizmar</sub> | **59** | 37 | <sub>Brno, Czechia</sub> |
-| 641 | [Lukas Martinek](https://github.com/LukeMarty) <sub>&#64;LukeMarty</sub> | **59** | 7 | <sub>Czech Republic</sub> |
-| 642 | [Standa Láznička](https://github.com/stlaz) <sub>&#64;stlaz</sub> | **58** | 104 | <sub>Czech Republic</sub> |
-| 643 | [Miroslav Zuzelka](https://github.com/dronecz) <sub>&#64;dronecz</sub> | **58** | 85 | <sub>Liberec, Czech Republic</sub> |
-| 644 | [Daniel Dolejška](https://github.com/dolejska-daniel) <sub>&#64;dolejska-daniel</sub> | **58** | 55 | <sub>Brno, Czech Republic</sub> |
+| 639 | [Daniel Dolejška](https://github.com/dolejska-daniel) <sub>&#64;dolejska-daniel</sub> | **59** | 55 | <sub>Brno, Czech Republic</sub> |
+| 640 | [Vojtěch Mareš](https://github.com/vojtechmares) <sub>&#64;vojtechmares</sub> | **59** | 48 | <sub>Prague, Czech Republic</sub> |
+| 641 | [Jan Cizmar](https://github.com/JanCizmar) <sub>&#64;JanCizmar</sub> | **59** | 37 | <sub>Brno, Czechia</sub> |
+| 642 | [Lukas Martinek](https://github.com/LukeMarty) <sub>&#64;LukeMarty</sub> | **59** | 7 | <sub>Czech Republic</sub> |
+| 643 | [Standa Láznička](https://github.com/stlaz) <sub>&#64;stlaz</sub> | **58** | 104 | <sub>Czech Republic</sub> |
+| 644 | [Miroslav Zuzelka](https://github.com/dronecz) <sub>&#64;dronecz</sub> | **58** | 85 | <sub>Liberec, Czech Republic</sub> |
 | 645 | [Jaroslav Bereza](https://github.com/jardicc) <sub>&#64;jardicc</sub> | **58** | 40 | <sub>Brno</sub> |
 | 646 | [Vuka951](https://github.com/Vuka951) <sub>&#64;Vuka951</sub> | **58** | 30 | <sub>Czechia</sub> |
 | 647 | [Flint](https://github.com/CaptainFlint21) <sub>&#64;CaptainFlint21</sub> | **58** | 18 | <sub>Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

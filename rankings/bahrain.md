@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/meshahid973.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meshahid973/localtify"><b>meshahid973/localtify</b></a><br><sub>Spotify style local music player with playlists, downloads, Discord RPC, custom themes, and pixel-art covers.</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>

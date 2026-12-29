@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/amiraliuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amiraliuks/silent-hill-3-enhanced"><b>amiraliuks/silent-hill-3-enhanced</b></a><br><sub>Project that makes the PC version of Silent Hill 3 run properly on modern systems, with widescreen, 60 FPS, controller…</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/ValdonVitija.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ValdonVitija/crap"><b>ValdonVitija/crap</b></a><br><sub>Not the crap you initially thought. Auto-cleanup for unused python libraries in virtual environments.</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/amiraliuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amiraliuks/silent-hill-3-enhanced"><b>amiraliuks/silent-hill-3-enhanced</b></a><br><sub>Project that makes the PC version of Silent Hill 3 run properly on modern systems, with widescreen, 60 FPS, controller…</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -743,7 +743,7 @@
 | Java | 5 | ██▏ | 229 | #14 <a href="https://github.com/majlindavdylaj/ChatAppTutorial">majlindavdylaj/ChatAppTutorial</a> |
 | No language detected | 4 | █▋ | 1.3k | #1 <a href="https://github.com/arddluma/awesome-list-rpc-nodes-providers">arddluma/awesome-list-rpc-nodes-provide…</a> |
 | Vue | 4 | █▋ | 286 | #10 <a href="https://github.com/Jettonn/originui-vue">Jettonn/originui-vue</a> |
-| C++ | 3 | █▎ | 76 | #46 <a href="https://github.com/amiraliuks/silent-hill-3-enhanced">amiraliuks/silent-hill-3-enhanced</a> |
+| C++ | 3 | █▎ | 77 | #45 <a href="https://github.com/amiraliuks/silent-hill-3-enhanced">amiraliuks/silent-hill-3-enhanced</a> |
 | HTML | 2 | ▉ | 68 | #43 <a href="https://github.com/lendk/Lint-HTML-with-SCSS-CSS">lendk/Lint-HTML-with-SCSS-CSS</a> |
 | Dart | 2 | ▉ | 39 | #65 <a href="https://github.com/majlindavdylaj/lindi_sticker_widget">majlindavdylaj/lindi&#95;sticker&#95;widget</a> |
 | C | 2 | ▉ | 36 | #71 <a href="https://github.com/hylianfin/Aliro-homekey">hylianfin/Aliro-homekey</a> |

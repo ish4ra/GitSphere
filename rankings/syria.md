@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/abdnh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdnh/anki-wiktionary"><b>abdnh/anki-wiktionary</b></a><br><sub>Anki add-on to look up vocabulary using Wiktionary</sub></td>
 <td align="right"><b>28</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -705,7 +705,7 @@
 <td align="right">98</td>
 <td><img src="https://github.com/nebrassy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP"><b>nebrassy/device&#95;xiaomi&#95;vayu-TWRP</b></a></td>
 <td align="right"><b>25</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td>Makefile</td>
 </tr>
 <tr>

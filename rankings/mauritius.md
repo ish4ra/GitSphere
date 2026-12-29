@@ -703,23 +703,23 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/rc0j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rc0j/Xtweaks-debloater"><b>rc0j/Xtweaks-debloater</b></a> <sub>archived</sub><br><sub>🦊 Xtweaks Deloater - A tool 🛠 for debloating your devices using ADB</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/k3ii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k3ii/git-cz"><b>k3ii/git-cz</b></a><br><sub>A simple commitizen written in rust</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-YoloNasPose-Tensorrt"><b>yuvraj108c/ComfyUI-YoloNasPose-Tensorrt</b></a><br><sub>ComfyUI ultra fast (100+ FPS) pose estimation custom node</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">4</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/confuzeus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/confuzeus/simple-django"><b>confuzeus/simple-django</b></a><br><sub>Simple Django project template</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">1</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -728,14 +728,14 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by Python (32 repositories)</summary>
+<summary><b>21 languages</b> — led by Python (31 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 32 | ████████ | 3.0k | #6 <a href="https://github.com/giriss/comfy-image-saver">giriss/comfy-image-saver</a> |
-| No language detected | 12 | ███ | 1.5k | #2 <a href="https://github.com/thatstraw/Cybersecurity-Roadmap">thatstraw/Cybersecurity-Roadmap</a> |
-| Shell | 8 | ██ | 1.7k | #1 <a href="https://github.com/rahul-thakoor/balena-rpiplay">rahul-thakoor/balena-rpiplay</a> |
-| JavaScript | 8 | ██ | 777 | #4 <a href="https://github.com/SiZapPaaiGwat/inhuman-cpc.github.io">SiZapPaaiGwat/inhuman-cpc.github.io</a> |
+| Python | 31 | ████████ | 3.0k | #6 <a href="https://github.com/giriss/comfy-image-saver">giriss/comfy-image-saver</a> |
+| No language detected | 13 | ███▍ | 1.5k | #2 <a href="https://github.com/thatstraw/Cybersecurity-Roadmap">thatstraw/Cybersecurity-Roadmap</a> |
+| Shell | 8 | ██▏ | 1.7k | #1 <a href="https://github.com/rahul-thakoor/balena-rpiplay">rahul-thakoor/balena-rpiplay</a> |
+| JavaScript | 8 | ██▏ | 777 | #4 <a href="https://github.com/SiZapPaaiGwat/inhuman-cpc.github.io">SiZapPaaiGwat/inhuman-cpc.github.io</a> |
 | C# | 7 | █▊ | 538 | #16 <a href="https://github.com/mscraftsman/generative-ai">mscraftsman/generative-ai</a> |
 | Rust | 7 | █▊ | 413 | #13 <a href="https://github.com/rahul-thakoor/rust_gpiozero">rahul-thakoor/rust&#95;gpiozero</a> |
 | PHP | 6 | █▌ | 662 | #3 <a href="https://github.com/alcaeus/mongo-php-adapter">alcaeus/mongo-php-adapter</a> |

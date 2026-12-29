@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/0ki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0ki/mikrotik-tools"><b>0ki/mikrotik-tools</b></a><br><sub>Tools for Mikrotik devices</sub></td>
-<td align="right"><b>601</b></td>
+<td align="right"><b>602</b></td>
 <td align="right">185</td>
 <td>Shell</td>
 </tr>

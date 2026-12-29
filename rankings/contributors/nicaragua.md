@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz · 2,044 followers</sub></td>
+<td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz · 2,036 followers</sub></td>
 <td align="right"><b>1,662</b></td>
 <td align="right">959</td>
 <td align="right">418</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/BryamContreras"><img src="https://avatars.githubusercontent.com/u/188715633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BryamContreras"><b>SoyBryam06c</b></a><br><sub>&#64;BryamContreras · 12 followers</sub></td>
+<td><a href="https://github.com/BryamContreras"><img src="https://avatars.githubusercontent.com/u/188715633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BryamContreras"><b>SoyBryam06c</b></a><br><sub>&#64;BryamContreras · 13 followers</sub></td>
 <td align="right"><b>351</b></td>
 <td align="right">321</td>
 <td align="right">24</td>
@@ -1897,7 +1897,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,409 of 1,471 discovered developers (62 awaiting measurement).
+- **Measured:** 1,414 of 1,471 discovered developers (57 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

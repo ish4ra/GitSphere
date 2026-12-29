@@ -1005,18 +1005,18 @@
 | 169 | [CSI Dev Web](https://github.com/IvanilsonDaCosta21) <sub>&#64;IvanilsonDaCosta21</sub> | **2** | 2 | 0 | 0 | 0 |
 | 170 | [Ricardo Lima](https://github.com/rocharlima) <sub>&#64;rocharlima</sub> | **2** | 1 | 0 | 0 | 0 |
 | 171 | [helciotj10](https://github.com/helciotj10) <sub>&#64;helciotj10</sub> | **2** | 1 | 0 | 0 | 0 |
-| 172 | [Frederico Soares](https://github.com/FredSoares) <sub>&#64;FredSoares</sub> | **2** | 0 | 0 | 0 | 0 |
-| 173 | [João Carlos Cunha Fidalgo](https://github.com/Brutosippon) <sub>&#64;Brutosippon</sub> | **2** | 0 | 1 | 0 | 0 |
-| 174 | [Saturnino Moreira Mendes](https://github.com/Saturnino4) <sub>&#64;Saturnino4</sub> | **2** | 0 | 0 | 0 | 0 |
-| 175 | [Fogo Digital Soc Unip Lda](https://github.com/fogodigitalcv) <sub>&#64;fogodigitalcv</sub> | **2** | 0 | 0 | 0 | 0 |
-| 176 | [Faya Justin Temessadouno](https://github.com/MisterFaya) <sub>&#64;MisterFaya</sub> | **2** | 0 | 0 | 0 | 0 |
-| 177 | [Nelson Alves](https://github.com/r0driguez18) <sub>&#64;r0driguez18</sub> | **2** | 0 | 2 | 0 | 0 |
-| 178 | [Vandinelson Rocha](https://github.com/vandinelsonrocha) <sub>&#64;vandinelsonrocha</sub> | **1** | 1 | 0 | 0 | 0 |
-| 179 | [Tânia dos Santos](https://github.com/TaniaDosSantos) <sub>&#64;TaniaDosSantos</sub> | **1** | 1 | 0 | 0 | 0 |
-| 180 | [01100011100100100011100](https://github.com/01010110001001000) <sub>&#64;01010110001001000</sub> | **1** | 1 | 0 | 0 | 0 |
-| 181 | [Davidson Duarte](https://github.com/Davi-Miguel05) <sub>&#64;Davi-Miguel05</sub> | **1** | 1 | 0 | 0 | 0 |
-| 182 | [Adilson de Melo](https://github.com/Adilson-mm) <sub>&#64;Adilson-mm</sub> | **1** | 1 | 0 | 0 | 0 |
-| 183 | [Bry!](https://github.com/HOMESTUCKK) <sub>&#64;HOMESTUCKK</sub> | **1** | 0 | 0 | 0 | 0 |
+| 172 | [João Carlos Cunha Fidalgo](https://github.com/Brutosippon) <sub>&#64;Brutosippon</sub> | **2** | 0 | 1 | 0 | 0 |
+| 173 | [Saturnino Moreira Mendes](https://github.com/Saturnino4) <sub>&#64;Saturnino4</sub> | **2** | 0 | 0 | 0 | 0 |
+| 174 | [Fogo Digital Soc Unip Lda](https://github.com/fogodigitalcv) <sub>&#64;fogodigitalcv</sub> | **2** | 0 | 0 | 0 | 0 |
+| 175 | [Faya Justin Temessadouno](https://github.com/MisterFaya) <sub>&#64;MisterFaya</sub> | **2** | 0 | 0 | 0 | 0 |
+| 176 | [Nelson Alves](https://github.com/r0driguez18) <sub>&#64;r0driguez18</sub> | **2** | 0 | 2 | 0 | 0 |
+| 177 | [Vandinelson Rocha](https://github.com/vandinelsonrocha) <sub>&#64;vandinelsonrocha</sub> | **1** | 1 | 0 | 0 | 0 |
+| 178 | [Tânia dos Santos](https://github.com/TaniaDosSantos) <sub>&#64;TaniaDosSantos</sub> | **1** | 1 | 0 | 0 | 0 |
+| 179 | [01100011100100100011100](https://github.com/01010110001001000) <sub>&#64;01010110001001000</sub> | **1** | 1 | 0 | 0 | 0 |
+| 180 | [Davidson Duarte](https://github.com/Davi-Miguel05) <sub>&#64;Davi-Miguel05</sub> | **1** | 1 | 0 | 0 | 0 |
+| 181 | [Adilson de Melo](https://github.com/Adilson-mm) <sub>&#64;Adilson-mm</sub> | **1** | 1 | 0 | 0 | 0 |
+| 182 | [Bry!](https://github.com/HOMESTUCKK) <sub>&#64;HOMESTUCKK</sub> | **1** | 0 | 0 | 0 | 0 |
+| 183 | [Frederico Soares](https://github.com/FredSoares) <sub>&#64;FredSoares</sub> | **1** | 0 | 0 | 0 | 0 |
 | 184 | [João Cláudio Soares](https://github.com/joao-claudio1) <sub>&#64;joao-claudio1</sub> | **1** | 0 | 0 | 0 | 0 |
 | 185 | [Héricles](https://github.com/hacles100) <sub>&#64;hacles100</sub> | **1** | 0 | 0 | 0 | 0 |
 | 186 | [Kelton Furtado](https://github.com/kcfurtado) <sub>&#64;kcfurtado</sub> | **1** | 0 | 0 | 0 | 0 |
