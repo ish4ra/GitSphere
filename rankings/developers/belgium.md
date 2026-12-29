@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><a href="https://github.com/ja7ad"><img src="https://avatars.githubusercontent.com/u/56496801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ja7ad"><b>Javad Rajabzadeh</b></a><br><sub>&#64;ja7ad</sub></td>
 <td align="right"><b>571</b></td>
-<td align="right">225</td>
+<td align="right">224</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><a href="https://github.com/waldo1001"><img src="https://avatars.githubusercontent.com/u/12088142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waldo1001"><b>waldo</b></a><br><sub>&#64;waldo1001</sub></td>
 <td align="right"><b>526</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/probberechts"><img src="https://avatars.githubusercontent.com/u/2175271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/probberechts"><b>Pieter Robberechts</b></a><br><sub>&#64;probberechts</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">17</td>
 <td><sub>Leuven, Belgium</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,464 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

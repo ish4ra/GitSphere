@@ -790,7 +790,7 @@
 | 156 | [Ceren Turhan](https://github.com/Tugba-Ceren) <sub>&#64;Tugba-Ceren</sub> | **35** | 19 | <sub>Latvia ,Riga</sub> |
 | 157 | [Vjačeslavs Jegorovs](https://github.com/WheretIB) <sub>&#64;WheretIB</sub> | **35** | 11 | <sub>Latvia</sub> |
 | 158 | [Igors Vaitkus](https://github.com/unlitdev) <sub>&#64;unlitdev</sub> | **35** | 1 | <sub>Latvia</sub> |
-| 159 | [agris](https://github.com/agrism) <sub>&#64;agrism</sub> | **34** | 115 | <sub>Latvia</sub> |
+| 159 | [agris](https://github.com/agrism) <sub>&#64;agrism</sub> | **34** | 113 | <sub>Latvia</sub> |
 | 160 | [Shallon Maria](https://github.com/Shallon20) <sub>&#64;Shallon20</sub> | **34** | 47 | <sub>Latvia</sub> |
 | 161 | [Pavel Birukov](https://github.com/pablobirukov) <sub>&#64;pablobirukov</sub> | **34** | 35 | <sub>Riga, Latvia</sub> |
 | 162 | [Padmaraj Nidagundi](https://github.com/padmarajnidagundi) <sub>&#64;padmarajnidagundi</sub> | **34** | 30 | <sub>Latvia, Riga</sub> |
@@ -920,7 +920,7 @@
 | 278 | [Sergejs Bondarevs](https://github.com/sergisimi) <sub>&#64;sergisimi</sub> | **25** | 6 | <sub>Latvia</sub> |
 | 279 | [Andrey Vihrov](https://github.com/andreyv) <sub>&#64;andreyv</sub> | **25** | 4 | <sub>Latvia</sub> |
 | 280 | [Arturs Girons](https://github.com/artursgirons) <sub>&#64;artursgirons</sub> | **25** | 0 | <sub>Riga, Latvia</sub> |
-| 281 | [mohammadamer](https://github.com/mohammadamer) <sub>&#64;mohammadamer</sub> | **24** | 110 | <sub>Latvia</sub> |
+| 281 | [Mohammad Amer](https://github.com/mohammadamer) <sub>&#64;mohammadamer</sub> | **24** | 110 | <sub>Latvia</sub> |
 | 282 | [Renārs Vilnis](https://github.com/renarsvilnis) <sub>&#64;renarsvilnis</sub> | **24** | 68 | <sub>Rīga, Latvia</sub> |
 | 283 | [GreenComfyTea](https://github.com/GreenComfyTea) <sub>&#64;GreenComfyTea</sub> | **24** | 62 | <sub>Latvia, Riga</sub> |
 | 284 | [Uldis Zingis](https://github.com/uldiszz) <sub>&#64;uldiszz</sub> | **24** | 45 | <sub>Latvia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,419 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,417 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 43 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

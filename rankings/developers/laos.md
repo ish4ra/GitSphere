@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/esticrayon"><img src="https://avatars.githubusercontent.com/u/179394853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esticrayon"><b>. 𝒚𝟑𝒐𝒉𝒘𝒂𝟕 ๑</b></a><br><sub>&#64;esticrayon</sub></td>
-<td align="right"><b>623</b></td>
+<td align="right"><b>624</b></td>
 <td align="right">2</td>
 <td><sub>𝚟𝚒𝚎𝚝&gt;𝚜𝚊𝚏𝚎; 𝚙𝚕𝚜 𝚍𝚘𝚗𝚝 𝚌𝚘𝚙𝚢 𝚖�…</sub></td>
 </tr>
@@ -248,45 +248,45 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/theech"><img src="https://avatars.githubusercontent.com/u/28342803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theech"><b>Tee</b></a><br><sub>&#64;theech</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">25</td>
-<td><sub>Vientiane, Laos P.D.R</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/kop-san"><img src="https://avatars.githubusercontent.com/u/117879394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kop-san"><b>Kop-san</b></a><br><sub>&#64;kop-san</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/aprathoumvanh"><img src="https://avatars.githubusercontent.com/u/37070402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aprathoumvanh"><b>Alexandre Prathoumvanh</b></a><br><sub>&#64;aprathoumvanh</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td><sub>Vientiane, Lao PDR</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/phonepadith"><img src="https://avatars.githubusercontent.com/u/25071494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phonepadith"><b>LadyFox Metiq</b></a><br><sub>&#64;phonepadith</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">47</td>
 <td><sub>Vientiane</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/hiramoto"><img src="https://avatars.githubusercontent.com/u/4223173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiramoto"><b>永田彰 (Akira NAGATA)</b></a><br><sub>&#64;hiramoto</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">27</td>
 <td><sub>Vientiane, Lao P.D.R.</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/van0105SONE"><img src="https://avatars.githubusercontent.com/u/100562151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/van0105SONE"><b>van0105SONE</b></a><br><sub>&#64;van0105SONE</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">26</td>
 <td><sub>vientiane, laos</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/theech"><img src="https://avatars.githubusercontent.com/u/28342803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theech"><b>Tee</b></a><br><sub>&#64;theech</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">25</td>
+<td><sub>Vientiane, Laos P.D.R</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>

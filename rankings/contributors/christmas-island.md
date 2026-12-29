@@ -13,34 +13,34 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>19</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>19</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CX.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>29 Dec 2025</b> to <b>29 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/ScriptKitKat"><img src="https://avatars.githubusercontent.com/u/34380354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScriptKitKat"><b>Priscilla Y</b></a><br><sub>&#64;ScriptKitKat · 14 followers</sub></td>
+<td align="right"><b>814</b></td>
+<td align="right">689</td>
+<td align="right">100</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/BiteTheDDDDt"><img src="https://avatars.githubusercontent.com/u/7939630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BiteTheDDDDt"><b>Pxl</b></a><br><sub>&#64;BiteTheDDDDt · 70 followers</sub></td>
 <td align="right"><b>807</b></td>
 <td align="right">445</td>
 <td align="right">170</td>
 <td align="right">179</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">🥈</td>
-<td><a href="https://github.com/ScriptKitKat"><img src="https://avatars.githubusercontent.com/u/34380354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScriptKitKat"><b>Priscilla Y</b></a><br><sub>&#64;ScriptKitKat · 14 followers</sub></td>
-<td align="right"><b>736</b></td>
-<td align="right">631</td>
-<td align="right">80</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -205,8 +205,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **170** | #1 |
-| 🥈 | [Priscilla Y](https://github.com/ScriptKitKat) <sub>&#64;ScriptKitKat</sub> | **80** | #2 |
+| 🥇 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **170** | #2 |
+| 🥈 | [Priscilla Y](https://github.com/ScriptKitKat) <sub>&#64;ScriptKitKat</sub> | **100** | #1 |
 | 🥉 | [Jakob](https://github.com/Altidias) <sub>&#64;Altidias</sub> | **23** | #4 |
 | 4 | [xCy](https://github.com/xcycx) <sub>&#64;xcycx</sub> | **16** | #5 |
 | 5 | [j0nk0](https://github.com/j0nk0) <sub>&#64;j0nk0</sub> | **2** | #11 |
@@ -218,7 +218,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **179** | #1 |
+| 🥇 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **179** | #2 |
 | 🥈 | [dee-dee-catorce](https://github.com/dee-dee-catorce) <sub>&#64;dee-dee-catorce</sub> | **1** | #3 |
 | 🥉 | [Jakob](https://github.com/Altidias) <sub>&#64;Altidias</sub> | **1** | #4 |
 
@@ -230,7 +230,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [dee-dee-catorce](https://github.com/dee-dee-catorce) <sub>&#64;dee-dee-catorce</sub> | **2** | #3 |
-| 🥈 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **1** | #1 |
+| 🥈 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **1** | #2 |
 | 🥉 | [QQ强](https://github.com/Johnlyq) <sub>&#64;Johnlyq</sub> | **1** | #7 |
 | 4 | [nv4](https://github.com/nv4) <sub>&#64;nv4</sub> | **1** | #15 |
 | 5 | [duckspiders](https://github.com/duckspiders) <sub>&#64;duckspiders</sub> | **1** | #18 |

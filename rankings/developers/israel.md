@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/gabime"><img src="https://avatars.githubusercontent.com/u/6052198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabime"><b>Gabi Melman</b></a><br><sub>&#64;gabime</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>519</b></td>
 <td align="right">6</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -1493,25 +1493,25 @@
 | 835 | [Yoav Landman](https://github.com/yoav) <sub>&#64;yoav</sub> | **34** | 12 | <sub>Israel</sub> |
 | 836 | [Samuel Elgozi](https://github.com/samuelgozi) <sub>&#64;samuelgozi</sub> | **34** | 11 | <sub>Israel</sub> |
 | 837 | [Haim Knokh](https://github.com/hknokh) <sub>&#64;hknokh</sub> | **34** | 0 | <sub>Tel-Aviv, Israel</sub> |
-| 838 | [Gabi Davar](https://github.com/mindw) <sub>&#64;mindw</sub> | **33** | 240 | <sub>Israel</sub> |
-| 839 | [Slava](https://github.com/BugzTheBunny) <sub>&#64;BugzTheBunny</sub> | **33** | 102 | <sub>Israel</sub> |
-| 840 | [abaye](https://github.com/abaye123) <sub>&#64;abaye123</sub> | **33** | 93 | <sub>israel</sub> |
-| 841 | [Shani Elharrar](https://github.com/shanielh) <sub>&#64;shanielh</sub> | **33** | 89 | <sub>Israel</sub> |
-| 842 | [Arty Shanko](https://github.com/obiwankenoobi) <sub>&#64;obiwankenoobi</sub> | **33** | 79 | <sub>Israel</sub> |
-| 843 | [Daniel](https://github.com/Luffyyy) <sub>&#64;Luffyyy</sub> | **33** | 66 | <sub>Israel</sub> |
-| 844 | [Gal Rogozinski](https://github.com/GalRogozinski) <sub>&#64;GalRogozinski</sub> | **33** | 46 | <sub>Tel Aviv, Israel</sub> |
-| 845 | [Arthur Flam](https://github.com/arthur-flam) <sub>&#64;arthur-flam</sub> | **33** | 42 | <sub>Israel</sub> |
-| 846 | [Nir Simionovich](https://github.com/greenfieldtech-nirs) <sub>&#64;greenfieldtech-nirs</sub> | **33** | 34 | <sub>Israel</sub> |
-| 847 | [Ivan](https://github.com/vd2org) <sub>&#64;vd2org</sub> | **33** | 34 | <sub>Israel</sub> |
-| 848 | [RW6](https://github.com/FlamesW) <sub>&#64;FlamesW</sub> | **33** | 32 | <sub>Israel</sub> |
-| 849 | [OrianHindi](https://github.com/OrianHindi) <sub>&#64;OrianHindi</sub> | **33** | 26 | <sub>Israel</sub> |
-| 850 | [Amir Langer](https://github.com/langera) <sub>&#64;langera</sub> | **33** | 20 | <sub>Haifa, Israel</sub> |
-| 851 | [Adir Edri](https://github.com/adiredri) <sub>&#64;adiredri</sub> | **33** | 19 | <sub>Central, Israel</sub> |
-| 852 | [Full Stack Developer](https://github.com/DanielMalede) <sub>&#64;DanielMalede</sub> | **33** | 9 | <sub>Israel</sub> |
-| 853 | [Yehuda Naveh](https://github.com/yehuda-naveh) <sub>&#64;yehuda-naveh</sub> | **33** | 9 | <sub>Tel Aviv, Israel</sub> |
-| 854 | [Oster](https://github.com/binyamindavid) <sub>&#64;binyamindavid</sub> | **33** | 4 | <sub>Israel</sub> |
-| 855 | [George Kour](https://github.com/kourgeorge) <sub>&#64;kourgeorge</sub> | **33** | 0 | <sub>Haifa</sub> |
-| 856 | [Ofek Gabay](https://github.com/tupe12334) <sub>&#64;tupe12334</sub> | **32** | 355 | <sub>Tel aviv, Israel</sub> |
+| 838 | [Ofek Gabay](https://github.com/tupe12334) <sub>&#64;tupe12334</sub> | **33** | 360 | <sub>Tel aviv, Israel</sub> |
+| 839 | [Gabi Davar](https://github.com/mindw) <sub>&#64;mindw</sub> | **33** | 240 | <sub>Israel</sub> |
+| 840 | [Slava](https://github.com/BugzTheBunny) <sub>&#64;BugzTheBunny</sub> | **33** | 102 | <sub>Israel</sub> |
+| 841 | [abaye](https://github.com/abaye123) <sub>&#64;abaye123</sub> | **33** | 93 | <sub>israel</sub> |
+| 842 | [Shani Elharrar](https://github.com/shanielh) <sub>&#64;shanielh</sub> | **33** | 89 | <sub>Israel</sub> |
+| 843 | [Arty Shanko](https://github.com/obiwankenoobi) <sub>&#64;obiwankenoobi</sub> | **33** | 79 | <sub>Israel</sub> |
+| 844 | [Daniel](https://github.com/Luffyyy) <sub>&#64;Luffyyy</sub> | **33** | 66 | <sub>Israel</sub> |
+| 845 | [Gal Rogozinski](https://github.com/GalRogozinski) <sub>&#64;GalRogozinski</sub> | **33** | 46 | <sub>Tel Aviv, Israel</sub> |
+| 846 | [Arthur Flam](https://github.com/arthur-flam) <sub>&#64;arthur-flam</sub> | **33** | 42 | <sub>Israel</sub> |
+| 847 | [Nir Simionovich](https://github.com/greenfieldtech-nirs) <sub>&#64;greenfieldtech-nirs</sub> | **33** | 34 | <sub>Israel</sub> |
+| 848 | [Ivan](https://github.com/vd2org) <sub>&#64;vd2org</sub> | **33** | 34 | <sub>Israel</sub> |
+| 849 | [RW6](https://github.com/FlamesW) <sub>&#64;FlamesW</sub> | **33** | 32 | <sub>Israel</sub> |
+| 850 | [OrianHindi](https://github.com/OrianHindi) <sub>&#64;OrianHindi</sub> | **33** | 26 | <sub>Israel</sub> |
+| 851 | [Amir Langer](https://github.com/langera) <sub>&#64;langera</sub> | **33** | 20 | <sub>Haifa, Israel</sub> |
+| 852 | [Adir Edri](https://github.com/adiredri) <sub>&#64;adiredri</sub> | **33** | 19 | <sub>Central, Israel</sub> |
+| 853 | [Full Stack Developer](https://github.com/DanielMalede) <sub>&#64;DanielMalede</sub> | **33** | 9 | <sub>Israel</sub> |
+| 854 | [Yehuda Naveh](https://github.com/yehuda-naveh) <sub>&#64;yehuda-naveh</sub> | **33** | 9 | <sub>Tel Aviv, Israel</sub> |
+| 855 | [Oster](https://github.com/binyamindavid) <sub>&#64;binyamindavid</sub> | **33** | 4 | <sub>Israel</sub> |
+| 856 | [George Kour](https://github.com/kourgeorge) <sub>&#64;kourgeorge</sub> | **33** | 0 | <sub>Haifa</sub> |
 | 857 | [myHerb](https://github.com/myHerbDev) <sub>&#64;myHerbDev</sub> | **32** | 152 | <sub>Israel</sub> |
 | 858 | [Kirill](https://github.com/Kaperstone) <sub>&#64;Kaperstone</sub> | **32** | 145 | <sub>Israel</sub> |
 | 859 | [Or Kwitzel](https://github.com/orkwitzel) <sub>&#64;orkwitzel</sub> | **32** | 82 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -744,9 +744,9 @@
 | 110 | [кирилл](https://github.com/flizarrq) <sub>&#64;flizarrq</sub> | **2** | 13 | <sub>North Korea</sub> |
 | 111 | [তাপস পাল ✌](https://github.com/jugnu-007) <sub>&#64;jugnu-007</sub> | **2** | 13 | <sub>North Korea</sub> |
 | 112 | [andyblog](https://github.com/andyblog) <sub>&#64;andyblog</sub> | **2** | 12 | <sub>North Korea</sub> |
-| 113 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **2** | 10 | <sub>North Korea, Pyongyang</sub> |
-| 114 | [belle](https://github.com/atomicbelle) <sub>&#64;atomicbelle</sub> | **2** | 8 | <sub>Yodok political prison camp (요덕…</sub> |
-| 115 | [Quna](https://github.com/qunalpha) <sub>&#64;qunalpha</sub> | **2** | 8 | <sub>North Korea</sub> |
+| 113 | [belle](https://github.com/atomicbelle) <sub>&#64;atomicbelle</sub> | **2** | 8 | <sub>Yodok political prison camp (요덕…</sub> |
+| 114 | [Quna](https://github.com/qunalpha) <sub>&#64;qunalpha</sub> | **2** | 8 | <sub>North Korea</sub> |
+| 115 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **2** | 6 | <sub>North Korea, Pyongyang</sub> |
 | 116 | [Yang Wu](https://github.com/Detectiveyw) <sub>&#64;Detectiveyw</sub> | **2** | 5 | <sub>Shan Dong Province</sub> |
 | 117 | [阿尘](https://github.com/months) <sub>&#64;months</sub> | **2** | 5 | <sub>Shan Dong</sub> |
 | 118 | [git-hub-yandexlyceum](https://github.com/git-hub-yandexlyceum) <sub>&#64;git-hub-yandexlyceum</sub> | **2** | 4 | <sub>North korea</sub> |

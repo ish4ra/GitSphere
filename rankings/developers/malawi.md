@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Marhardal"><img src="https://avatars.githubusercontent.com/u/114500768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marhardal"><b>Martin Harawa</b></a><br><sub>&#64;Marhardal</sub></td>
-<td align="right"><b>576</b></td>
+<td align="right"><b>569</b></td>
 <td align="right">25</td>
 <td><sub>Lilongwe Malaŵi</sub></td>
 </tr>
@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><a href="https://github.com/Benjamin-Manjolo"><img src="https://avatars.githubusercontent.com/u/167353098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benjamin-Manjolo"><b>Benjamin Manjolo</b></a><br><sub>&#64;Benjamin-Manjolo</sub></td>
 <td align="right"><b>41</b></td>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>

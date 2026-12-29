@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/esticrayon"><img src="https://avatars.githubusercontent.com/u/179394853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esticrayon"><b>. 𝒚𝟑𝒐𝒉𝒘𝒂𝟕 ๑</b></a><br><sub>&#64;esticrayon · 623 followers</sub></td>
+<td><a href="https://github.com/esticrayon"><img src="https://avatars.githubusercontent.com/u/179394853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esticrayon"><b>. 𝒚𝟑𝒐𝒉𝒘𝒂𝟕 ๑</b></a><br><sub>&#64;esticrayon · 624 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">30</td>
 <td align="right">0</td>
@@ -938,13 +938,13 @@
 | 102 | [Born svc](https://github.com/Bornsvc) <sub>&#64;Bornsvc</sub> | **24** | 23 | 0 | 0 | 0 |
 | 103 | [Siliphong Lathsavong](https://github.com/ramzt3) <sub>&#64;ramzt3</sub> | **24** | 22 | 0 | 0 | 0 |
 | 104 | [ChanhSouk TONXANAXAI](https://github.com/souk1125) <sub>&#64;souk1125</sub> | **24** | 20 | 0 | 0 | 0 |
-| 105 | [kris](https://github.com/kris-lx) <sub>&#64;kris-lx</sub> | **23** | 21 | 0 | 0 | 0 |
-| 106 | [nick2001-chai](https://github.com/nick2001-chai) <sub>&#64;nick2001-chai</sub> | **23** | 17 | 0 | 0 | 0 |
-| 107 | [Pong Keosithong](https://github.com/grapongz) <sub>&#64;grapongz</sub> | **22** | 22 | 0 | 0 | 0 |
-| 108 | [Twomeals Ventures](https://github.com/mcdota99) <sub>&#64;mcdota99</sub> | **22** | 21 | 0 | 0 | 0 |
-| 109 | [Rene Niehus](https://github.com/reneniehus) <sub>&#64;reneniehus</sub> | **22** | 14 | 2 | 0 | 0 |
-| 110 | [vilasone455](https://github.com/vilasone455) <sub>&#64;vilasone455</sub> | **21** | 19 | 0 | 0 | 0 |
-| 111 | [Tee](https://github.com/theech) <sub>&#64;theech</sub> | **20** | 19 | 0 | 1 | 0 |
+| 105 | [Tee](https://github.com/theech) <sub>&#64;theech</sub> | **23** | 22 | 0 | 1 | 0 |
+| 106 | [kris](https://github.com/kris-lx) <sub>&#64;kris-lx</sub> | **23** | 21 | 0 | 0 | 0 |
+| 107 | [nick2001-chai](https://github.com/nick2001-chai) <sub>&#64;nick2001-chai</sub> | **23** | 17 | 0 | 0 | 0 |
+| 108 | [Pong Keosithong](https://github.com/grapongz) <sub>&#64;grapongz</sub> | **22** | 22 | 0 | 0 | 0 |
+| 109 | [Twomeals Ventures](https://github.com/mcdota99) <sub>&#64;mcdota99</sub> | **22** | 21 | 0 | 0 | 0 |
+| 110 | [Rene Niehus](https://github.com/reneniehus) <sub>&#64;reneniehus</sub> | **22** | 14 | 2 | 0 | 0 |
+| 111 | [vilasone455](https://github.com/vilasone455) <sub>&#64;vilasone455</sub> | **21** | 19 | 0 | 0 | 0 |
 | 112 | [Phonepaserd Xsp ✅](https://github.com/PhonepaserdXsp) <sub>&#64;PhonepaserdXsp</sub> | **20** | 18 | 0 | 0 | 0 |
 | 113 | [Starlight](https://github.com/bear812) <sub>&#64;bear812</sub> | **20** | 17 | 0 | 0 | 0 |
 | 114 | [BounkhongDev](https://github.com/BounkhongDev) <sub>&#64;BounkhongDev</sub> | **20** | 16 | 2 | 1 | 0 |
@@ -1156,7 +1156,7 @@
 | 4 | [Touxy JK](https://github.com/tou8xiong) <sub>&#64;tou8xiong</sub> | **1** | #20 |
 | 5 | [sophaLAO](https://github.com/sophamixay2018-eng) <sub>&#64;sophamixay2018-eng</sub> | **1** | #64 |
 | 6 | [tom pmls](https://github.com/SkyWalk11) <sub>&#64;SkyWalk11</sub> | **1** | #82 |
-| 7 | [Tee](https://github.com/theech) <sub>&#64;theech</sub> | **1** | #111 |
+| 7 | [Tee](https://github.com/theech) <sub>&#64;theech</sub> | **1** | #105 |
 | 8 | [BounkhongDev](https://github.com/BounkhongDev) <sub>&#64;BounkhongDev</sub> | **1** | #114 |
 | 9 | [PHENG](https://github.com/rampheng27-byte) <sub>&#64;rampheng27-byte</sub> | **1** | #145 |
 | 10 | [Thung Zai](https://github.com/khamm35761-dotcom) <sub>&#64;khamm35761-dotcom</sub> | **1** | #161 |

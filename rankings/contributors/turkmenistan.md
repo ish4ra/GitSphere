@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/MerdanDev"><img src="https://avatars.githubusercontent.com/u/70772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerdanDev"><b>Merdan Atamyradow</b></a><br><sub>&#64;MerdanDev · 79 followers</sub></td>
+<td><a href="https://github.com/MerdanDev"><img src="https://avatars.githubusercontent.com/u/70772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerdanDev"><b>Merdan Atamyradow</b></a><br><sub>&#64;MerdanDev · 70 followers</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">147</td>
 <td align="right">2</td>

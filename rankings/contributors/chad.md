@@ -287,6 +287,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/Izahba80"><img src="https://avatars.githubusercontent.com/u/140060237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Izahba80"><b>Izahba Blaise</b></a><br><sub>&#64;Izahba80 · 1 followers</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">31</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/Ahlam-Brahim"><img src="https://avatars.githubusercontent.com/u/186453443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahlam-Brahim"><b>Ahlam Brahim</b></a><br><sub>&#64;Ahlam-Brahim · 3 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">44</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/papouabbaibrahim-gsa"><img src="https://avatars.githubusercontent.com/u/245301280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papouabbaibrahim-gsa"><b>&#91;email&#93;</b></a><br><sub>&#64;papouabbaibrahim-gsa · 2 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">43</td>
@@ -304,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Debeing"><img src="https://avatars.githubusercontent.com/u/193218149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Debeing"><b>MBAITEL-AM MBAINAISSEM ERIC</b></a><br><sub>&#64;Debeing · 2 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">34</td>
@@ -313,20 +322,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/steveyandev"><img src="https://avatars.githubusercontent.com/u/142183898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steveyandev"><b>Steve Yanyara</b></a><br><sub>&#64;steveyandev · 4 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">30</td>
 <td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/Izahba80"><img src="https://avatars.githubusercontent.com/u/140060237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Izahba80"><b>Izahba Blaise</b></a><br><sub>&#64;Izahba80 · 1 followers</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">27</td>
-<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -996,15 +996,15 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Emmanuel Adoum](https://github.com/adoumouangnamouemmanuel) <sub>&#64;adoumouangnamouemmanuel</sub> | **16** | #1 |
-| 🥈 | [Izahba Blaise](https://github.com/Izahba80) <sub>&#64;Izahba80</sub> | **12** | #34 |
+| 🥈 | [Izahba Blaise](https://github.com/Izahba80) <sub>&#64;Izahba80</sub> | **14** | #30 |
 | 🥉 | [Black Roland](https://github.com/black-roland) <sub>&#64;black-roland</sub> | **11** | #2 |
 | 4 | [Robert Djondene](https://github.com/neorobert) <sub>&#64;neorobert</sub> | **11** | #16 |
-| 5 | [Steve Yanyara](https://github.com/steveyandev) <sub>&#64;steveyandev</sub> | **10** | #33 |
+| 5 | [Steve Yanyara](https://github.com/steveyandev) <sub>&#64;steveyandev</sub> | **10** | #34 |
 | 6 | [Betan Gildas Ongbaye](https://github.com/Solid2017) <sub>&#64;Solid2017</sub> | **7** | #12 |
 | 7 | [Deoule-Allah Madjitoloum Heliodore](https://github.com/Helionux) <sub>&#64;Helionux</sub> | **5** | #10 |
 | 8 | [MAHAMAT HAMID](https://github.com/Wusa01) <sub>&#64;Wusa01</sub> | **5** | #14 |
 | 9 | [Codecontenu](https://github.com/asraaznarulrich-glitch) <sub>&#64;asraaznarulrich-glitch</sub> | **5** | #29 |
-| 10 | [MBAITEL-AM MBAINAISSEM ERIC](https://github.com/Debeing) <sub>&#64;Debeing</sub> | **5** | #32 |
+| 10 | [MBAITEL-AM MBAINAISSEM ERIC](https://github.com/Debeing) <sub>&#64;Debeing</sub> | **5** | #33 |
 
 </details>
 

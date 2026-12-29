@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/greenland.md">👥<br><sub>Developers</sub><br><sub>🟢 173</sub></a> | <a href="./contributors/greenland.md">🔥<br><sub>Contributors</sub><br><sub>🟢 52</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/greenland.md">👥<br><sub>Developers</sub><br><sub>🟢 178</sub></a> | <a href="./contributors/greenland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 54</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Naxela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naxela/The_Lightmapper"><b>Naxela/The&#95;Lightmapper</b></a><br><sub>Fast and easy baked GI Lightmaps for Blender and Cycles</sub></td>
-<td align="right"><b>828</b></td>
+<td align="right"><b>829</b></td>
 <td align="right">67</td>
 <td>Python</td>
 </tr>
@@ -757,7 +757,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 15 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T18:18:44.445Z",
 "terms": {"count":149,"fingerprint":"149:ce77d8c1"},
-"termIndex": 27,
+"termIndex": 29,
 "specIndex": 0,
-"active": {"term":"Karbala","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-29T11:06:05.554Z","stats":{"pages":1}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":420,"pages":338,"accounts":11255},
-"updatedAt": "2026-12-29T11:06:05.554Z"
+"stats": {"requests":426,"pages":344,"accounts":11391},
+"updatedAt": "2026-12-29T13:08:36.936Z"
 }

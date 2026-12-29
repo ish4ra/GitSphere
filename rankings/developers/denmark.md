@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebLague"><b>Sebastian Lague</b></a><br><sub>&#64;SebLague</sub></td>
-<td align="right"><b>24,687</b></td>
+<td align="right"><b>24,688</b></td>
 <td align="right">93</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/netoptimizer"><img src="https://avatars.githubusercontent.com/u/593231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netoptimizer"><b>Jesper Dangaard Brouer</b></a><br><sub>&#64;netoptimizer</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">33</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/agjs"><img src="https://avatars.githubusercontent.com/u/7226555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agjs"><b>Aleksandar Grbic</b></a><br><sub>&#64;agjs</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>436</b></td>
 <td align="right">123</td>
 <td><sub>Copenhagen</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,430 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,442 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

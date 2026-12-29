@@ -360,29 +360,29 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/rooootdev"><img src="https://avatars.githubusercontent.com/u/103732419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rooootdev"><b>roooot</b></a><br><sub>&#64;rooootdev</sub></td>
+<td align="right"><b>601</b></td>
+<td align="right">20</td>
+<td><sub>Vienna</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/githubharald"><img src="https://avatars.githubusercontent.com/u/15148095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/githubharald"><b>Harald Scheidl</b></a><br><sub>&#64;githubharald</sub></td>
 <td align="right"><b>599</b></td>
 <td align="right">17</td>
 <td><sub>Austria</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
-<td><a href="https://github.com/rooootdev"><img src="https://avatars.githubusercontent.com/u/103732419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rooootdev"><b>roooot</b></a><br><sub>&#64;rooootdev</sub></td>
-<td align="right"><b>597</b></td>
-<td align="right">20</td>
-<td><sub>Vienna</sub></td>
-</tr>
-<tr>
 <td align="right">51</td>
 <td><a href="https://github.com/enyo"><img src="https://avatars.githubusercontent.com/u/133277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enyo"><b>Mat Simon</b></a><br><sub>&#64;enyo</sub></td>
-<td align="right"><b>596</b></td>
+<td align="right"><b>597</b></td>
 <td align="right">167</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/adokhugi"><img src="https://avatars.githubusercontent.com/u/49327712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adokhugi"><b>Claus Volko</b></a><br><sub>&#64;adokhugi</sub></td>
-<td align="right"><b>595</b></td>
+<td align="right"><b>596</b></td>
 <td align="right">22</td>
 <td><sub>Vienna, Austria, Europe</sub></td>
 </tr>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><a href="https://github.com/clason"><img src="https://avatars.githubusercontent.com/u/2361214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clason"><b>Christian Clason</b></a><br><sub>&#64;clason</sub></td>
 <td align="right"><b>531</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Graz, Austria</sub></td>
 </tr>
 <tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/christophstrobl"><img src="https://avatars.githubusercontent.com/u/2317257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christophstrobl"><b>Christoph Strobl</b></a><br><sub>&#64;christophstrobl</sub></td>
-<td align="right"><b>488</b></td>
+<td align="right"><b>490</b></td>
 <td align="right">34</td>
 <td><sub>Pregarten, Austria</sub></td>
 </tr>
@@ -1263,7 +1263,7 @@
 | 613 | [fabianschenk](https://github.com/fabianschenk) <sub>&#64;fabianschenk</sub> | **86** | 5 | <sub>Graz</sub> |
 | 614 | [Benedek Farkas](https://github.com/BenedekFarkas) <sub>&#64;BenedekFarkas</sub> | **86** | 3 | <sub>Vienna, Austria</sub> |
 | 615 | [Denis Andrejew](https://github.com/seeekr) <sub>&#64;seeekr</sub> | **85** | 183 | <sub>Austria</sub> |
-| 616 | [Andreas Monitzer](https://github.com/anlumo) <sub>&#64;anlumo</sub> | **85** | 100 | <sub>Vienna, AT</sub> |
+| 616 | [Andreas Monitzer](https://github.com/anlumo) <sub>&#64;anlumo</sub> | **85** | 105 | <sub>Vienna, AT</sub> |
 | 617 | [Emmanouil Karystinaios](https://github.com/manoskary) <sub>&#64;manoskary</sub> | **85** | 50 | <sub>Austria</sub> |
 | 618 | [Gregor Steiner](https://github.com/luastoned) <sub>&#64;luastoned</sub> | **85** | 39 | <sub>Austria</sub> |
 | 619 | [io:nathan](https://github.com/thalerjonathan) <sub>&#64;thalerjonathan</sub> | **85** | 25 | <sub>Austria, Vorarlberg, Hohenems</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,448 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,446 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

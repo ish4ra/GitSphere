@@ -53,21 +53,21 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bonzum"><img src="https://avatars.githubusercontent.com/u/42089624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonzum"><b>Mark legend</b></a><br><sub>&#64;bonzum</sub></td>
-<td align="right"><b>548</b></td>
+<td align="right"><b>549</b></td>
 <td align="right">12</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arielpetit"><b>arielpetit</b></a><br><sub>&#64;Arielpetit</sub></td>
-<td align="right"><b>536</b></td>
+<td align="right"><b>528</b></td>
 <td align="right">71</td>
 <td><sub>cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/djonmaila"><img src="https://avatars.githubusercontent.com/u/165961723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djonmaila"><b>DJONMAILA PYTHAGORE</b></a><br><sub>&#64;djonmaila</sub></td>
-<td align="right"><b>505</b></td>
+<td align="right"><b>499</b></td>
 <td align="right">14</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -1323,7 +1323,7 @@
 | 673 | [DataSciencester](https://github.com/DataSciencester) <sub>&#64;DataSciencester</sub> | **10** | 2 | <sub>Cameroon</sub> |
 | 674 | [Ken Brondon](https://github.com/KenBrondon) <sub>&#64;KenBrondon</sub> | **10** | 0 | <sub>Douala - Cameroun</sub> |
 | 675 | [Ngando Epoh Herve](https://github.com/Hervepoh) <sub>&#64;Hervepoh</sub> | **9** | 314 | <sub>Douala Cameroon</sub> |
-| 676 | [Ntein Praises](https://github.com/Nteinpraises) <sub>&#64;Nteinpraises</sub> | **9** | 164 | <sub>Douala, Cameroon</sub> |
+| 676 | [Ntein Praises](https://github.com/Nteinpraises) <sub>&#64;Nteinpraises</sub> | **9** | 165 | <sub>Douala, Cameroon</sub> |
 | 677 | [Clint Animbom](https://github.com/clint360) <sub>&#64;clint360</sub> | **9** | 108 | <sub>Yaounde, Cameroon</sub> |
 | 678 | [Stéphane Armand](https://github.com/stephane888) <sub>&#64;stephane888</sub> | **9** | 99 | <sub>Cameroun-Yaoundé</sub> |
 | 679 | [Jack Brayan](https://github.com/jackbrayan17) <sub>&#64;jackbrayan17</sub> | **9** | 79 | <sub>Cameroon</sub> |
@@ -1509,9 +1509,9 @@
 | 851 | [Ibrahim fonyuy](https://github.com/IBRAHIMFONYUY) <sub>&#64;IBRAHIMFONYUY</sub> | **7** | 32 | <sub>Cameroon</sub> |
 | 852 | [Nopole Flairan](https://github.com/Favourez) <sub>&#64;Favourez</sub> | **7** | 31 | <sub>Cameroon</sub> |
 | 853 | [TikuGaelle](https://github.com/TikuGaelle) <sub>&#64;TikuGaelle</sub> | **7** | 31 | <sub>Buea,Cameroon</sub> |
-| 854 | [Liam Jordan Ndjock](https://github.com/jordanNdjock) <sub>&#64;jordanNdjock</sub> | **7** | 30 | <sub>Yaounde, Cameroon</sub> |
-| 855 | [Michael NANA](https://github.com/Michy01) <sub>&#64;Michy01</sub> | **7** | 30 | <sub>Douala, Cameroon</sub> |
-| 856 | [San](https://github.com/drake-san) <sub>&#64;drake-san</sub> | **7** | 29 | <sub>Yaounde,Cameroon</sub> |
+| 854 | [San](https://github.com/drake-san) <sub>&#64;drake-san</sub> | **7** | 30 | <sub>Yaounde,Cameroon</sub> |
+| 855 | [Liam Jordan Ndjock](https://github.com/jordanNdjock) <sub>&#64;jordanNdjock</sub> | **7** | 30 | <sub>Yaounde, Cameroon</sub> |
+| 856 | [Michael NANA](https://github.com/Michy01) <sub>&#64;Michy01</sub> | **7** | 30 | <sub>Douala, Cameroon</sub> |
 | 857 | [Molinge](https://github.com/Molingejr) <sub>&#64;Molingejr</sub> | **7** | 29 | <sub>Cameroon</sub> |
 | 858 | [danig](https://github.com/dani-gouken) <sub>&#64;dani-gouken</sub> | **7** | 28 | <sub>Cameroon</sub> |
 | 859 | [AHMED SALIM](https://github.com/Ahmed7100) <sub>&#64;Ahmed7100</sub> | **7** | 27 | <sub>Yaoundé, Cameroon</sub> |

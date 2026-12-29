@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;384k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;384k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SE.json">JSON</a>
 
 </div>
 
@@ -739,7 +739,7 @@
 | 105 | [Adam Tornhill](https://github.com/adamtornhill) <sub>&#64;adamtornhill</sub> | **633** | 56 | <sub>Malmö, Sweden</sub> |
 | 106 | [Philip Jägenstedt](https://github.com/foolip) <sub>&#64;foolip</sub> | **631** | 243 | <sub>Stockholm</sub> |
 | 107 | [Filip Ekberg](https://github.com/fekberg) <sub>&#64;fekberg</sub> | **628** | 66 | <sub>Vallda</sub> |
-| 108 | [Jonas Lejon](https://github.com/jonaslejon) <sub>&#64;jonaslejon</sub> | **612** | 134 | <sub>Funäsdalen</sub> |
+| 108 | [Jonas Lejon](https://github.com/jonaslejon) <sub>&#64;jonaslejon</sub> | **613** | 136 | <sub>Funäsdalen</sub> |
 | 109 | [SebH](https://github.com/sebh) <sub>&#64;sebh</sub> | **612** | 7 | <sub>Stockholm, Sweden</sub> |
 | 110 | [Junsheng Fu](https://github.com/JunshengFu) <sub>&#64;JunshengFu</sub> | **611** | 20 | <sub>Gothenburg, Sweden</sub> |
 | 111 | [Pelle Wessman](https://github.com/voxpelli) <sub>&#64;voxpelli</sub> | **606** | 226 | <sub>Malmö, Sweden</sub> |
@@ -747,10 +747,10 @@
 | 113 | [Ulf Wiger](https://github.com/uwiger) <sub>&#64;uwiger</sub> | **591** | 43 | <sub>Sweden</sub> |
 | 114 | [bfredl](https://github.com/bfredl) <sub>&#64;bfredl</sub> | **590** | 134 | <sub>Lund, Sweden</sub> |
 | 115 | [Emma Dawson](https://github.com/EmmaDawsonDev) <sub>&#64;EmmaDawsonDev</sub> | **589** | 83 | <sub>Stockholm, Sweden</sub> |
-| 116 | [Abdel SGHIOUAR](https://github.com/boredabdel) <sub>&#64;boredabdel</sub> | **584** | 64 | <sub>Stockholm, sweden</sub> |
+| 116 | [Abdel SGHIOUAR](https://github.com/boredabdel) <sub>&#64;boredabdel</sub> | **586** | 64 | <sub>Stockholm, sweden</sub> |
 | 117 | [Soitora](https://github.com/Soitora) <sub>&#64;Soitora</sub> | **582** | 17 | <sub>Gothenburg, Sweden</sub> |
 | 118 | [Simon Lydell](https://github.com/lydell) <sub>&#64;lydell</sub> | **577** | 304 | <sub>Stockholm</sub> |
-| 119 | [Joachim Strömbergson](https://github.com/secworks) <sub>&#64;secworks</sub> | **573** | 158 | <sub>Gothenburg, Sweden</sub> |
+| 119 | [Joachim Strömbergson](https://github.com/secworks) <sub>&#64;secworks</sub> | **573** | 159 | <sub>Gothenburg, Sweden</sub> |
 | 120 | [Joseph](https://github.com/icyJoseph) <sub>&#64;icyJoseph</sub> | **572** | 143 | <sub>Stockholm, Sweden</sub> |
 | 121 | [Per Liedman](https://github.com/perliedman) <sub>&#64;perliedman</sub> | **572** | 110 | <sub>Göteborg, Sweden</sub> |
 | 122 | [Emil Widlund](https://github.com/emilwidlund) <sub>&#64;emilwidlund</sub> | **565** | 27 | <sub>Stockholm, Sweden</sub> |
@@ -771,9 +771,9 @@
 | 137 | [Stefan Nilsson](https://github.com/korthaj) <sub>&#64;korthaj</sub> | **490** | 2 | <sub>Stockholm</sub> |
 | 138 | [Badr](https://github.com/pythops) <sub>&#64;pythops</sub> | **487** | 38 | <sub>Sweden</sub> |
 | 139 | [Shoghi](https://github.com/shoghicp) <sub>&#64;shoghicp</sub> | **481** | 99 | <sub>Stockholm</sub> |
-| 140 | [Viktor Lidholt](https://github.com/vlidholt) <sub>&#64;vlidholt</sub> | **479** | 66 | <sub>Stockholm</sub> |
-| 141 | [Björn Ritzl](https://github.com/britzl) <sub>&#64;britzl</sub> | **478** | 193 | <sub>Stockholm, Sweden</sub> |
-| 142 | [Robert Nagy](https://github.com/ronag) <sub>&#64;ronag</sub> | **478** | 103 | <sub>Malmö</sub> |
+| 140 | [Robert Nagy](https://github.com/ronag) <sub>&#64;ronag</sub> | **479** | 103 | <sub>Malmö</sub> |
+| 141 | [Viktor Lidholt](https://github.com/vlidholt) <sub>&#64;vlidholt</sub> | **479** | 66 | <sub>Stockholm</sub> |
+| 142 | [Björn Ritzl](https://github.com/britzl) <sub>&#64;britzl</sub> | **478** | 195 | <sub>Stockholm, Sweden</sub> |
 | 143 | [Ivan Liljeqvist](https://github.com/ivan-liljeqvist) <sub>&#64;ivan-liljeqvist</sub> | **478** | 34 | <sub>Stockholm - Sweden</sub> |
 | 144 | [Markus Gothe](https://github.com/nihilus) <sub>&#64;nihilus</sub> | **471** | 448 | <sub>Sweden</sub> |
 | 145 | [Per Wendel](https://github.com/perwendel) <sub>&#64;perwendel</sub> | **470** | 8 | <sub>Malmö, Sweden</sub> |
@@ -1648,8 +1648,8 @@
 | 990 | [Uberswe](https://github.com/uberswe) <sub>&#64;uberswe</sub> | **98** | 137 | <sub>Västerås, Sweden</sub> |
 | 991 | [Fredrik Möllerstrand](https://github.com/fredrik) <sub>&#64;fredrik</sub> | **98** | 85 | <sub>Göteborg, Sverige</sub> |
 | 992 | [Anish Chakraborty](https://github.com/anish749) <sub>&#64;anish749</sub> | **98** | 54 | <sub>Stockholm, Sweden</sub> |
-| 993 | [Tobias Bleckert](https://github.com/tbleckert) <sub>&#64;tbleckert</sub> | **98** | 48 | <sub>Stockholm</sub> |
-| 994 | [Jamie Kerber](https://github.com/kerberjg) <sub>&#64;kerberjg</sub> | **98** | 46 | <sub>Sweden</sub> |
+| 993 | [Jamie Kerber](https://github.com/kerberjg) <sub>&#64;kerberjg</sub> | **98** | 48 | <sub>Sweden</sub> |
+| 994 | [Tobias Bleckert](https://github.com/tbleckert) <sub>&#64;tbleckert</sub> | **98** | 48 | <sub>Stockholm</sub> |
 | 995 | [Duy-Nam Bui](https://github.com/duynamrcv) <sub>&#64;duynamrcv</sub> | **98** | 43 | <sub>Linköping, Sweden</sub> |
 | 996 | [Patrick Elmquist](https://github.com/patrick-elmquist) <sub>&#64;patrick-elmquist</sub> | **98** | 37 | <sub>Sweden</sub> |
 | 997 | [Jimmy Fjällid](https://github.com/jfjallid) <sub>&#64;jfjallid</sub> | **98** | 33 | <sub>Sweden</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 98 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 98 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

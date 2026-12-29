@@ -153,10 +153,10 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Ulrico972"><img src="https://avatars.githubusercontent.com/u/24393953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ulrico972"><b>Ulrich Giberné</b></a><br><sub>&#64;Ulrico972 · 2 followers</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">108</td>
-<td align="right">9</td>
-<td align="right">52</td>
+<td align="right">10</td>
+<td align="right">54</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -787,7 +787,7 @@
 | 4 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **28** | #11 |
 | 5 | [Célia JEAN-BART](https://github.com/Jb-Analytics) <sub>&#64;Jb-Analytics</sub> | **18** | #16 |
 | 6 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **13** | #8 |
-| 7 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **9** | #15 |
+| 7 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **10** | #15 |
 | 8 | [Xavier GRANDJEAN](https://github.com/xgrandjean) <sub>&#64;xgrandjean</sub> | **8** | #18 |
 | 9 | [Anthony nosibor](https://github.com/anthony-nosibor) <sub>&#64;anthony-nosibor</sub> | **5** | #37 |
 | 10 | [Hervé de CHAVIGNY](https://github.com/vevedh) <sub>&#64;vevedh</sub> | **4** | #12 |
@@ -799,7 +799,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **52** | #15 |
+| 🥇 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **54** | #15 |
 | 🥈 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **18** | #6 |
 | 🥉 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **10** | #29 |
 | 4 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **9** | #3 |

@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Mutimanwa"><img src="https://avatars.githubusercontent.com/u/162204531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mutimanwa"><b>calvinDev</b></a><br><sub>&#64;Mutimanwa · 7 followers</sub></td>
-<td align="right"><b>608</b></td>
-<td align="right">489</td>
+<td align="right"><b>597</b></td>
+<td align="right">480</td>
 <td align="right">34</td>
 <td align="right">7</td>
 <td align="right">61</td>

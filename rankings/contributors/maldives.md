@@ -134,21 +134,21 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/xSil3nt"><img src="https://avatars.githubusercontent.com/u/33453819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xSil3nt"><b>Shazin</b></a><br><sub>&#64;xSil3nt · 5 followers</sub></td>
+<td align="right"><b>771</b></td>
+<td align="right">754</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/fallenbagel"><img src="https://avatars.githubusercontent.com/u/98979876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fallenbagel"><b>fallenbagel</b></a><br><sub>&#64;fallenbagel · 168 followers</sub></td>
 <td align="right"><b>763</b></td>
 <td align="right">243</td>
 <td align="right">205</td>
 <td align="right">285</td>
 <td align="right">13</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/xSil3nt"><img src="https://avatars.githubusercontent.com/u/33453819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xSil3nt"><b>Shazin</b></a><br><sub>&#64;xSil3nt · 5 followers</sub></td>
-<td align="right"><b>667</b></td>
-<td align="right">650</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -233,10 +233,10 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/islandboymv"><img src="https://avatars.githubusercontent.com/u/90321630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/islandboymv"><b>Mifzaal Abdul Bari</b></a><br><sub>&#64;islandboymv · 10 followers</sub></td>
-<td align="right"><b>358</b></td>
-<td align="right">297</td>
-<td align="right">20</td>
+<td><a href="https://github.com/islandboymv"><img src="https://avatars.githubusercontent.com/u/90321630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/islandboymv"><b>Mifzaal Abdul Bari</b></a><br><sub>&#64;islandboymv · 11 followers</sub></td>
+<td align="right"><b>363</b></td>
+<td align="right">300</td>
+<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">13</td>
 </tr>
@@ -1226,7 +1226,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **238** | #6 |
-| 🥈 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **205** | #13 |
+| 🥈 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **205** | #14 |
 | 🥉 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **140** | #21 |
 | 4 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **137** | #3 |
 | 5 | [Hussain Faruhaan](https://github.com/TheRealFaruhaan) <sub>&#64;TheRealFaruhaan</sub> | **132** | #8 |
@@ -1243,7 +1243,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **285** | #13 |
+| 🥇 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **285** | #14 |
 | 🥈 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **211** | #17 |
 | 🥉 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **127** | #16 |
 | 4 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **43** | #21 |
@@ -1269,7 +1269,7 @@
 | 6 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **21** | #22 |
 | 7 | [Ameer Dawood](https://github.com/ameer1234567890) <sub>&#64;ameer1234567890</sub> | **17** | #23 |
 | 8 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **14** | #3 |
-| 9 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **13** | #13 |
+| 9 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **13** | #14 |
 | 10 | [Mifzaal Abdul Bari](https://github.com/islandboymv) <sub>&#64;islandboymv</sub> | **13** | #24 |
 
 </details>

@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/dkorunic"><img src="https://avatars.githubusercontent.com/u/3041939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dkorunic"><b>Dinko Korunic</b></a><br><sub>&#64;dkorunic</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">38</td>
+<td><sub>Zagreb, Croatia</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/dagostini"><img src="https://avatars.githubusercontent.com/u/7551680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagostini"><b>Dejan Agostini</b></a><br><sub>&#64;dagostini</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">27</td>
 <td><sub>Croatia</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/dkorunic"><img src="https://avatars.githubusercontent.com/u/3041939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dkorunic"><b>Dinko Korunic</b></a><br><sub>&#64;dkorunic</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">38</td>
-<td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -773,10 +773,10 @@
 | 139 | [Ivan Weiler](https://github.com/ivanweiler) <sub>&#64;ivanweiler</sub> | **71** | 30 | <sub>Osijek, Croatia</sub> |
 | 140 | [David Bojanić](https://github.com/DavidBoja) <sub>&#64;DavidBoja</sub> | **71** | 21 | <sub>Croatia</sub> |
 | 141 | [Marko](https://github.com/aussieboi) <sub>&#64;aussieboi</sub> | **70** | 49 | <sub>Croatia</sub> |
-| 142 | [Aleksandar Erkalović](https://github.com/aerkalov) <sub>&#64;aerkalov</sub> | **70** | 23 | <sub>Zagreb, Croatia</sub> |
-| 143 | [Juraj Hilje](https://github.com/jurajhilje) <sub>&#64;jurajhilje</sub> | **70** | 18 | <sub>Zadar, Croatia</sub> |
-| 144 | [Ante Maršić](https://github.com/amarsic1990) <sub>&#64;amarsic1990</sub> | **70** | 2 | <sub>Croatia</sub> |
-| 145 | [Matej](https://github.com/dekadentno) <sub>&#64;dekadentno</sub> | **69** | 28 | <sub>Croatia</sub> |
+| 142 | [Matej](https://github.com/dekadentno) <sub>&#64;dekadentno</sub> | **70** | 28 | <sub>Croatia</sub> |
+| 143 | [Aleksandar Erkalović](https://github.com/aerkalov) <sub>&#64;aerkalov</sub> | **70** | 23 | <sub>Zagreb, Croatia</sub> |
+| 144 | [Juraj Hilje](https://github.com/jurajhilje) <sub>&#64;jurajhilje</sub> | **70** | 18 | <sub>Zadar, Croatia</sub> |
+| 145 | [Ante Maršić](https://github.com/amarsic1990) <sub>&#64;amarsic1990</sub> | **70** | 2 | <sub>Croatia</sub> |
 | 146 | [Marko Budiselić](https://github.com/gitbuda) <sub>&#64;gitbuda</sub> | **69** | 20 | <sub>Zagreb, Croatia</sub> |
 | 147 | [Mladen Golo](https://github.com/kernel-dev) <sub>&#64;kernel-dev</sub> | **69** | 18 | <sub>Zagreb, Croatia</sub> |
 | 148 | [Marko Milos](https://github.com/MarkoMilos) <sub>&#64;MarkoMilos</sub> | **69** | 6 | <sub>Zagreb, Croatia</sub> |
@@ -1670,7 +1670,7 @@
 | Split | 61 | █▏ | #12 <a href="https://github.com/stsrki">&#64;stsrki</a> |
 | Osijek | 42 | ▊ | #10 <a href="https://github.com/ivandoric">&#64;ivandoric</a> |
 | Rijeka | 20 | ▍ | #8 <a href="https://github.com/josip0920-zz">&#64;josip0920-zz</a> |
-| Zadar | 14 | ▎ | #143 <a href="https://github.com/jurajhilje">&#64;jurajhilje</a> |
+| Zadar | 14 | ▎ | #144 <a href="https://github.com/jurajhilje">&#64;jurajhilje</a> |
 | Pula | 10 | ▎ | #175 <a href="https://github.com/elvanja">&#64;elvanja</a> |
 | Šibenik | 6 | ▏ | #270 <a href="https://github.com/TAOcroatia">&#64;TAOcroatia</a> |
 | Varaždin | 5 | ▏ | #91 <a href="https://github.com/mariosasko">&#64;mariosasko</a> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,194 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,280 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 36 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -53,11 +53,11 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Zangetsu38"><img src="https://avatars.githubusercontent.com/u/5261759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangetsu38"><b>Zangetsu</b></a><br><sub>&#64;Zangetsu38 · 227 followers</sub></td>
-<td align="right"><b>528</b></td>
-<td align="right">273</td>
-<td align="right">69</td>
-<td align="right">184</td>
+<td><a href="https://github.com/Zangetsu38"><img src="https://avatars.githubusercontent.com/u/5261759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangetsu38"><b>Zangetsu</b></a><br><sub>&#64;Zangetsu38 · 228 followers</sub></td>
+<td align="right"><b>532</b></td>
+<td align="right">270</td>
+<td align="right">64</td>
+<td align="right">196</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -992,7 +992,7 @@
 | 🥇 | [Stan Jardani](https://github.com/stojan211287) <sub>&#64;stojan211287</sub> | **3,304** | #1 |
 | 🥈 | [Lacro59](https://github.com/Lacro59) <sub>&#64;Lacro59</sub> | **114** | #2 |
 | 🥉 | [caritechsolutions](https://github.com/caritechsolutions) <sub>&#64;caritechsolutions</sub> | **78** | #8 |
-| 4 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **69** | #4 |
+| 4 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **64** | #4 |
 | 5 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **61** | #10 |
 | 6 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **41** | #11 |
 | 7 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **36** | #20 |
@@ -1007,7 +1007,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **184** | #4 |
+| 🥇 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **196** | #4 |
 | 🥈 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **40** | #11 |
 | 🥉 | [Luke](https://github.com/intricate) <sub>&#64;intricate</sub> | **5** | #31 |
 | 4 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **4** | #29 |

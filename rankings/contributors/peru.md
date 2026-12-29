@@ -701,6 +701,15 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/luismoriguerra"><img src="https://avatars.githubusercontent.com/u/3759580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luismoriguerra"><b>Luis Mori Guerra</b></a><br><sub>&#64;luismoriguerra · 30 followers</sub></td>
+<td align="right"><b>1,060</b></td>
+<td align="right">412</td>
+<td align="right">285</td>
+<td align="right">229</td>
+<td align="right">116</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/compascafe"><img src="https://avatars.githubusercontent.com/u/2190553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/compascafe"><b>David Tello</b></a><br><sub>&#64;compascafe · 8 followers</sub></td>
 <td align="right"><b>1,055</b></td>
 <td align="right">1,051</td>
@@ -709,7 +718,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/alejpaa"><img src="https://avatars.githubusercontent.com/u/138148863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejpaa"><b>Alejandro Padilla</b></a><br><sub>&#64;alejpaa · 4 followers</sub></td>
 <td align="right"><b>1,040</b></td>
 <td align="right">1,010</td>
@@ -718,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/kehwar"><img src="https://avatars.githubusercontent.com/u/45218102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kehwar"><b>Kenyi Watanabe</b></a><br><sub>&#64;kehwar · 2 followers</sub></td>
 <td align="right"><b>1,012</b></td>
 <td align="right">874</td>
@@ -727,22 +736,13 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/cpinan"><img src="https://avatars.githubusercontent.com/u/1113372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpinan"><b>Carlos Eduardo Piñán Indacochea</b></a><br><sub>&#64;cpinan · 115 followers</sub></td>
 <td align="right"><b>1,002</b></td>
 <td align="right">991</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/luismoriguerra"><img src="https://avatars.githubusercontent.com/u/3759580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luismoriguerra"><b>Luis Mori Guerra</b></a><br><sub>&#64;luismoriguerra · 30 followers</sub></td>
-<td align="right"><b>995</b></td>
-<td align="right">384</td>
-<td align="right">254</td>
-<td align="right">227</td>
-<td align="right">112</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -1887,10 +1887,10 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [KKogaa](https://github.com/KKogaa) <sub>&#64;KKogaa</sub> | **289** | #58 |
-| 🥈 | [Luis Mori Guerra](https://github.com/luismoriguerra) <sub>&#64;luismoriguerra</sub> | **227** | #80 |
+| 🥈 | [Luis Mori Guerra](https://github.com/luismoriguerra) <sub>&#64;luismoriguerra</sub> | **229** | #76 |
 | 🥉 | [Eliaz Bobadilla](https://github.com/UltiRequiem) <sub>&#64;UltiRequiem</sub> | **171** | #12 |
 | 4 | [SergioCB](https://github.com/SergioCB20) <sub>&#64;SergioCB20</sub> | **151** | #69 |
-| 5 | [Kenyi Watanabe](https://github.com/kehwar) <sub>&#64;kehwar</sub> | **121** | #78 |
+| 5 | [Kenyi Watanabe](https://github.com/kehwar) <sub>&#64;kehwar</sub> | **121** | #79 |
 | 6 | [Alain](https://github.com/alainm23) <sub>&#64;alainm23</sub> | **84** | #100 |
 | 7 | [Noel Moriano](https://github.com/elleon-dev) <sub>&#64;elleon-dev</sub> | **74** | #73 |
 | 8 | [Grover](https://github.com/groverongo) <sub>&#64;groverongo</sub> | **66** | #163 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,338 of 2,282 discovered developers (944 awaiting measurement).
+- **Measured:** 1,338 of 2,281 discovered developers (943 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 8 of 118 in round 1.

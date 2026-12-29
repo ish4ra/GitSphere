@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/SireenWadi"><img src="https://avatars.githubusercontent.com/u/228326614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SireenWadi"><b>Sireen Wadi</b></a><br><sub>&#64;SireenWadi</sub></td>
-<td align="right"><b>521</b></td>
+<td align="right"><b>515</b></td>
 <td align="right">20</td>
 <td><sub>serbia</sub></td>
 </tr>
@@ -998,7 +998,7 @@
 | 356 | [Nikola Antonić](https://github.com/antonic901) <sub>&#64;antonic901</sub> | **50** | 10 | <sub>Novi Sad, Serbia</sub> |
 | 357 | [bki](https://github.com/bkqzw) <sub>&#64;bkqzw</sub> | **50** | 1 | <sub>Serbia</sub> |
 | 358 | [Petar Slovic](https://github.com/petarjs) <sub>&#64;petarjs</sub> | **49** | 97 | <sub>Serbia</sub> |
-| 359 | [Aleksa Ognjanovic](https://github.com/GrbavaCigla) <sub>&#64;GrbavaCigla</sub> | **49** | 87 | <sub>Serbia, Novi Sad</sub> |
+| 359 | [Aleksa Ognjanovic](https://github.com/GrbavaCigla) <sub>&#64;GrbavaCigla</sub> | **49** | 88 | <sub>Serbia, Novi Sad</sub> |
 | 360 | [Vitaly Rybnikov](https://github.com/Frodox) <sub>&#64;Frodox</sub> | **49** | 76 | <sub>Serbia</sub> |
 | 361 | [Ivan Aracki](https://github.com/Aracki) <sub>&#64;Aracki</sub> | **49** | 62 | <sub>Belgrade</sub> |
 | 362 | [Nikola](https://github.com/dragstor) <sub>&#64;dragstor</sub> | **49** | 52 | <sub>Belgrade, Serbia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -1016,7 +1016,7 @@
 | 374 | [Orlando Marty](https://github.com/orlanmarty) <sub>&#64;orlanmarty</sub> | **7** | 2 | <sub>Puerto Rico</sub> |
 | 375 | [stewey](https://github.com/steweydr) <sub>&#64;steweydr</sub> | **7** | 1 | <sub>Puerto Rico</sub> |
 | 376 | [2r3i](https://github.com/2r3i) <sub>&#64;2r3i</sub> | **7** | 0 | <sub>Puerto Rico</sub> |
-| 377 | [Frankie](https://github.com/FrankieBot) <sub>&#64;FrankieBot</sub> | **6** | 330 | <sub>Puerto Rico</sub> |
+| 377 | [Frankie](https://github.com/FrankieBot) <sub>&#64;FrankieBot</sub> | **6** | 338 | <sub>Puerto Rico</sub> |
 | 378 | [Stacy Leitstein](https://github.com/stacy125) <sub>&#64;stacy125</sub> | **6** | 52 | <sub>Puerto Rico</sub> |
 | 379 | [Edwin Torres](https://github.com/edwintorres) <sub>&#64;edwintorres</sub> | **6** | 43 | <sub>Puerto Rico</sub> |
 | 380 | [Jessiecodes](https://github.com/Jessiecodes) <sub>&#64;Jessiecodes</sub> | **6** | 42 | <sub>Puerto Rico</sub> |

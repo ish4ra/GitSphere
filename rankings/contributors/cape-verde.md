@@ -287,6 +287,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/TiagoDongo"><img src="https://avatars.githubusercontent.com/u/167580464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiagoDongo"><b>Tiago</b></a><br><sub>&#64;TiagoDongo · 16 followers</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">102</td>
+<td align="right">21</td>
+<td align="right">10</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/cliffcrosland"><img src="https://avatars.githubusercontent.com/u/581562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliffcrosland"><b>Cliff Crosland</b></a><br><sub>&#64;cliffcrosland · 56 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">75</td>
@@ -295,22 +304,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/arilsonjorge1-lang"><img src="https://avatars.githubusercontent.com/u/282034186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arilsonjorge1-lang"><b>Arilson do Rosário</b></a><br><sub>&#64;arilsonjorge1-lang · 0 followers</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">109</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/TiagoDongo"><img src="https://avatars.githubusercontent.com/u/167580464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiagoDongo"><b>Tiago</b></a><br><sub>&#64;TiagoDongo · 16 followers</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">96</td>
-<td align="right">18</td>
-<td align="right">2</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -1064,7 +1064,7 @@
 | 6 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **85** | #4 |
 | 7 | [Brocy Centeio](https://github.com/Brocy) <sub>&#64;Brocy</sub> | **78** | #16 |
 | 8 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **71** | #7 |
-| 9 | [Cliff Crosland](https://github.com/cliffcrosland) <sub>&#64;cliffcrosland</sub> | **43** | #30 |
+| 9 | [Cliff Crosland](https://github.com/cliffcrosland) <sub>&#64;cliffcrosland</sub> | **43** | #31 |
 | 10 | [Arthur Henrique](https://github.com/arthurhenrique) <sub>&#64;arthurhenrique</sub> | **42** | #38 |
 
 </details>
@@ -1077,13 +1077,13 @@
 | 🥇 | [Raphaël Vigée](https://github.com/raphaelvigee) <sub>&#64;raphaelvigee</sub> | **29** | #3 |
 | 🥈 | [Alexsander Hamir](https://github.com/AlexsanderHamir) <sub>&#64;AlexsanderHamir</sub> | **22** | #1 |
 | 🥉 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **13** | #6 |
-| 4 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **8** | #7 |
-| 5 | [Joselito Lima Coutinho](https://github.com/Kowts) <sub>&#64;Kowts</sub> | **8** | #21 |
-| 6 | [Cliff Crosland](https://github.com/cliffcrosland) <sub>&#64;cliffcrosland</sub> | **8** | #30 |
-| 7 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **6** | #2 |
-| 8 | [Liedson Delgado](https://github.com/LiedsonDelgado) <sub>&#64;LiedsonDelgado</sub> | **6** | #47 |
-| 9 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **4** | #105 |
-| 10 | [Kevin Granger](https://github.com/Shipow) <sub>&#64;Shipow</sub> | **3** | #111 |
+| 4 | [Tiago](https://github.com/TiagoDongo) <sub>&#64;TiagoDongo</sub> | **10** | #30 |
+| 5 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **8** | #7 |
+| 6 | [Joselito Lima Coutinho](https://github.com/Kowts) <sub>&#64;Kowts</sub> | **8** | #21 |
+| 7 | [Cliff Crosland](https://github.com/cliffcrosland) <sub>&#64;cliffcrosland</sub> | **8** | #31 |
+| 8 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **6** | #2 |
+| 9 | [Liedson Delgado](https://github.com/LiedsonDelgado) <sub>&#64;LiedsonDelgado</sub> | **6** | #47 |
+| 10 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **4** | #105 |
 
 </details>
 

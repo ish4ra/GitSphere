@@ -629,15 +629,6 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/amdadislam01"><img src="https://avatars.githubusercontent.com/u/195456266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amdadislam01"><b>MD Amdad Islam</b></a><br><sub>&#64;amdadislam01 · 265 followers</sub></td>
-<td align="right"><b>1,848</b></td>
-<td align="right">1,736</td>
-<td align="right">90</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/Zul-Qarnain"><img src="https://avatars.githubusercontent.com/u/68942280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zul-Qarnain"><b>Mohammad Shihab Hossain</b></a><br><sub>&#64;Zul-Qarnain · 53 followers</sub></td>
 <td align="right"><b>1,819</b></td>
 <td align="right">1,708</td>
@@ -646,7 +637,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/dev-rayhan-bd"><img src="https://avatars.githubusercontent.com/u/121636664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-rayhan-bd"><b>MD Rayhan Shorker</b></a><br><sub>&#64;dev-rayhan-bd · 19 followers</sub></td>
 <td align="right"><b>1,803</b></td>
 <td align="right">1,761</td>
@@ -655,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/mimnets"><img src="https://avatars.githubusercontent.com/u/5805652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mimnets"><b>Monirul Islam</b></a><br><sub>&#64;mimnets · 9 followers</sub></td>
 <td align="right"><b>1,794</b></td>
 <td align="right">1,377</td>
@@ -664,13 +655,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/mahtamun-hoque-fahim"><img src="https://avatars.githubusercontent.com/u/72432456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahtamun-hoque-fahim"><b>Mahtamun Fahim</b></a><br><sub>&#64;mahtamun-hoque-fahim · 370 followers</sub></td>
 <td align="right"><b>1,778</b></td>
 <td align="right">1,659</td>
 <td align="right">41</td>
 <td align="right">0</td>
 <td align="right">7</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/amdadislam01"><img src="https://avatars.githubusercontent.com/u/195456266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amdadislam01"><b>MD Amdad Islam</b></a><br><sub>&#64;amdadislam01 · 265 followers</sub></td>
+<td align="right"><b>1,751</b></td>
+<td align="right">1,657</td>
+<td align="right">75</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,378 of 2,498 discovered developers (1,120 awaiting measurement).
+- **Measured:** 1,379 of 2,497 discovered developers (1,118 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 172 in round 2.

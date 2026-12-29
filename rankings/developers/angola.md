@@ -33,13 +33,13 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/MarcioQuimbundo"><img src="https://avatars.githubusercontent.com/u/29952508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcioQuimbundo"><b>Márcio Quimbundo</b></a><br><sub>&#64;MarcioQuimbundo</sub></td>
 <td align="right"><b>602</b></td>
-<td align="right">169</td>
+<td align="right">170</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/EmenegildoMarques0"><img src="https://avatars.githubusercontent.com/u/161217126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmenegildoMarques0"><b>Emenegildo Marques</b></a><br><sub>&#64;EmenegildoMarques0</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>565</b></td>
 <td align="right">27</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
@@ -388,38 +388,38 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/Pedro-Gaieta"><img src="https://avatars.githubusercontent.com/u/198060210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pedro-Gaieta"><b>PedroGaieta</b></a><br><sub>&#64;Pedro-Gaieta</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">27</td>
-<td><sub>LUANDA,Futungo,UDP</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/edricel"><img src="https://avatars.githubusercontent.com/u/89753656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edricel"><b>edricel</b></a><br><sub>&#64;edricel</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">1</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/rogeragostinho"><img src="https://avatars.githubusercontent.com/u/167251142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogeragostinho"><b>Roger Agostinho</b></a><br><sub>&#64;rogeragostinho</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">16</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/IgorSemed0"><img src="https://avatars.githubusercontent.com/u/144636650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IgorSemed0"><b>Igor Semedo</b></a><br><sub>&#64;IgorSemed0</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">31</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/elisiomualumene"><img src="https://avatars.githubusercontent.com/u/85412882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elisiomualumene"><b>Elísio Mualumene</b></a><br><sub>&#64;elisiomualumene</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">75</td>
 <td><sub>Angola/Luanda</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/Pedro-Gaieta"><img src="https://avatars.githubusercontent.com/u/198060210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pedro-Gaieta"><b>PedroGaieta</b></a><br><sub>&#64;Pedro-Gaieta</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">28</td>
+<td><sub>LUANDA,Futungo,UDP</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>

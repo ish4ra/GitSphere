@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/barzin144"><img src="https://avatars.githubusercontent.com/u/22778135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barzin144"><b>barzin144</b></a><br><sub>&#64;barzin144</sub></td>
-<td align="right"><b>568</b></td>
+<td align="right"><b>569</b></td>
 <td align="right">22</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
@@ -143,24 +143,24 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syarief02"><b>Syarief Azman</b></a><br><sub>&#64;syarief02</sub></td>
-<td align="right"><b>489</b></td>
-<td align="right">66</td>
-<td><sub>Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/ahmadhanis"><img src="https://avatars.githubusercontent.com/u/36687333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadhanis"><b>Ahmad Hanis</b></a><br><sub>&#64;ahmadhanis</sub></td>
-<td align="right"><b>487</b></td>
+<td align="right"><b>488</b></td>
 <td align="right">63</td>
 <td><sub>UUM Sintok, Kedah, Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/JasonKhew96"><img src="https://avatars.githubusercontent.com/u/29531167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasonKhew96"><b>Js0n</b></a><br><sub>&#64;JasonKhew96</sub></td>
-<td align="right"><b>481</b></td>
-<td align="right">109</td>
+<td align="right"><b>482</b></td>
+<td align="right">110</td>
 <td><sub>Malaysia, Negeri Sembilan</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syarief02"><b>Syarief Azman</b></a><br><sub>&#64;syarief02</sub></td>
+<td align="right"><b>482</b></td>
+<td align="right">66</td>
+<td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -860,7 +860,7 @@
 | 226 | [bash ketchum](https://github.com/bashketchum02) <sub>&#64;bashketchum02</sub> | **90** | 24 | <sub>Malaysia</sub> |
 | 227 | [Aqhmal Hafizi](https://github.com/aqhmal) <sub>&#64;aqhmal</sub> | **89** | 51 | <sub>Malaysia</sub> |
 | 228 | [Ruben Tan Long Zheng](https://github.com/rubentlz) <sub>&#64;rubentlz</sub> | **89** | 20 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 229 | [jimmy54](https://github.com/jimmy54) <sub>&#64;jimmy54</sub> | **88** | 577 | <sub>Malaysia</sub> |
+| 229 | [jimmy54](https://github.com/jimmy54) <sub>&#64;jimmy54</sub> | **88** | 580 | <sub>Malaysia</sub> |
 | 230 | [Amjad Alsharafi](https://github.com/Amjad50) <sub>&#64;Amjad50</sub> | **87** | 109 | <sub>Malaysia</sub> |
 | 231 | [Sumardi Shukor](https://github.com/sumardi) <sub>&#64;sumardi</sub> | **87** | 49 | <sub>Cyberjaya, Malaysia</sub> |
 | 232 | [Jerry Chong](https://github.com/jerrychong25) <sub>&#64;jerrychong25</sub> | **87** | 42 | <sub>Kuala Lumpur, Malaysia</sub> |
@@ -913,11 +913,11 @@
 | 271 | [Yudhishthra Sugumaran](https://github.com/0xYudhishthra) <sub>&#64;0xYudhishthra</sub> | **77** | 48 | <sub>Malaysia</sub> |
 | 272 | [Stanley Seow](https://github.com/stanleyseow) <sub>&#64;stanleyseow</sub> | **77** | 0 | <sub>Kuala Lumpur</sub> |
 | 273 | [Kamarul Imran Musa (KIM)](https://github.com/drkamarul) <sub>&#64;drkamarul</sub> | **76** | 111 | <sub>School of Medical Sciences, Hea…</sub> |
-| 274 | [Ugenteraan Manogaran](https://github.com/Ugenteraan) <sub>&#64;Ugenteraan</sub> | **76** | 79 | <sub>Cyberjaya, Malaysia</sub> |
-| 275 | [Shahmir Varqha](https://github.com/Light2Dark) <sub>&#64;Light2Dark</sub> | **76** | 76 | <sub>Malaysia</sub> |
-| 276 | [Raymai (Chee Boon)](https://github.com/Raymai97) <sub>&#64;Raymai97</sub> | **76** | 37 | <sub>Malaysia</sub> |
-| 277 | [Daniel Abdouroihamane Ibrahim Mhadji](https://github.com/danielabdouroihamane9-gif) <sub>&#64;danielabdouroihamane9-gif</sub> | **76** | 13 | <sub>Alor Setar, Malaysia</sub> |
-| 278 | [iReka Soft](https://github.com/irekasoft) <sub>&#64;irekasoft</sub> | **75** | 90 | <sub>Cyberjaya, Malaysia / &#64;irekasoft</sub> |
+| 274 | [Shahmir Varqha](https://github.com/Light2Dark) <sub>&#64;Light2Dark</sub> | **76** | 76 | <sub>Malaysia</sub> |
+| 275 | [Raymai (Chee Boon)](https://github.com/Raymai97) <sub>&#64;Raymai97</sub> | **76** | 37 | <sub>Malaysia</sub> |
+| 276 | [Daniel Abdouroihamane Ibrahim Mhadji](https://github.com/danielabdouroihamane9-gif) <sub>&#64;danielabdouroihamane9-gif</sub> | **76** | 13 | <sub>Alor Setar, Malaysia</sub> |
+| 277 | [iReka Soft](https://github.com/irekasoft) <sub>&#64;irekasoft</sub> | **75** | 90 | <sub>Cyberjaya, Malaysia / &#64;irekasoft</sub> |
+| 278 | [Ugenteraan Manogaran](https://github.com/Ugenteraan) <sub>&#64;Ugenteraan</sub> | **75** | 79 | <sub>Cyberjaya, Malaysia</sub> |
 | 279 | [Charlie Tang Hoong](https://github.com/tanghoong) <sub>&#64;tanghoong</sub> | **75** | 75 | <sub>Malaysia</sub> |
 | 280 | [Waheed Nazir](https://github.com/WaheedNazir) <sub>&#64;WaheedNazir</sub> | **75** | 74 | <sub>Malaysia</sub> |
 | 281 | [Harisfazillah Jamel](https://github.com/linuxmalaysia) <sub>&#64;linuxmalaysia</sub> | **75** | 43 | <sub>Kuala Lumpur, Malaysia</sub> |
@@ -1001,28 +1001,28 @@
 | 359 | [Tan Jun Liang](https://github.com/poig) <sub>&#64;poig</sub> | **58** | 26 | <sub>Malaysia</sub> |
 | 360 | [TensorFlow &amp; Deep Learning Malaysia](https://github.com/tensorflowmy) <sub>&#64;tensorflowmy</sub> | **58** | 15 | <sub>Malaysia</sub> |
 | 361 | [Tee Jian Wei](https://github.com/Jian0518) <sub>&#64;Jian0518</sub> | **58** | 10 | <sub>Malaysia</sub> |
-| 362 | [Hasanuddin Abu Bakar](https://github.com/bizkut) <sub>&#64;bizkut</sub> | **57** | 285 | <sub>Selangor, Malaysia</sub> |
-| 363 | [Joel](https://github.com/joevo2) <sub>&#64;joevo2</sub> | **57** | 86 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 364 | [Sam Suresh](https://github.com/sam-suresh) <sub>&#64;sam-suresh</sub> | **57** | 63 | <sub>Malaysia</sub> |
-| 365 | [Raunak Kathuria](https://github.com/raunakkathuria) <sub>&#64;raunakkathuria</sub> | **57** | 55 | <sub>Cyberjaya, Malaysia</sub> |
-| 366 | [Alie Pratama](https://github.com/aliepratama) <sub>&#64;aliepratama</sub> | **57** | 54 | <sub>Penang, Malaysia</sub> |
-| 367 | [Ahmad Sohail](https://github.com/batoorsohail) <sub>&#64;batoorsohail</sub> | **57** | 51 | <sub>Kedah, Malaysia</sub> |
-| 368 | [Opportunity network](https://github.com/kennylflim) <sub>&#64;kennylflim</sub> | **57** | 37 | <sub>Malaysia</sub> |
-| 369 | [Hassanin Ahmed](https://github.com/sas1ni69) <sub>&#64;sas1ni69</sub> | **57** | 35 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 370 | [Baraa Hazzaa](https://github.com/BaraaHazzaa) <sub>&#64;BaraaHazzaa</sub> | **57** | 12 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 371 | [Daniel Joshua Lee](https://github.com/danieljoshua01) <sub>&#64;danieljoshua01</sub> | **57** | 7 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 372 | [Sharin Hazlin Huspi](https://github.com/sharinh) <sub>&#64;sharinh</sub> | **57** | 7 | <sub>Johor Malaysia</sub> |
-| 373 | [Cayden970207](https://github.com/cayden970207) <sub>&#64;cayden970207</sub> | **57** | 0 | <sub>Malaysia</sub> |
-| 374 | [Faezrah Rizalman](https://github.com/fzrhrs) <sub>&#64;fzrhrs</sub> | **56** | 57 | <sub>Malaysia</sub> |
-| 375 | [Ezlan Zulfiqree](https://github.com/ezzylan) <sub>&#64;ezzylan</sub> | **56** | 56 | <sub>Malaysia</sub> |
-| 376 | [.ko](https://github.com/vicevirus) <sub>&#64;vicevirus</sub> | **56** | 44 | <sub>Malaysia</sub> |
-| 377 | [laian](https://github.com/LaiAnTan) <sub>&#64;LaiAnTan</sub> | **56** | 38 | <sub>Malaysia</sub> |
-| 378 | [Egor Voronianskii](https://github.com/vrnsky) <sub>&#64;vrnsky</sub> | **56** | 31 | <sub>Selangor, Malaysia</sub> |
-| 379 | [andy ngo](https://github.com/andyngo) <sub>&#64;andyngo</sub> | **56** | 30 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 380 | [Mohamed Maail](https://github.com/maail) <sub>&#64;maail</sub> | **56** | 14 | <sub>Malaysia</sub> |
-| 381 | [Abed Elaziz Shehadeh](https://github.com/AbedElazizShe) <sub>&#64;AbedElazizShe</sub> | **56** | 12 | <sub>Cyberjaya, Malaysia</sub> |
-| 382 | [Eaton Ngipa](https://github.com/Yzauwg) <sub>&#64;Yzauwg</sub> | **56** | 3 | <sub>Malaysia</sub> |
-| 383 | [LAW WEI LIANG](https://github.com/lawweiliang) <sub>&#64;lawweiliang</sub> | **55** | 649 | <sub>Malaysia</sub> |
+| 362 | [LAW WEI LIANG](https://github.com/lawweiliang) <sub>&#64;lawweiliang</sub> | **57** | 649 | <sub>Malaysia</sub> |
+| 363 | [Hasanuddin Abu Bakar](https://github.com/bizkut) <sub>&#64;bizkut</sub> | **57** | 285 | <sub>Selangor, Malaysia</sub> |
+| 364 | [Joel](https://github.com/joevo2) <sub>&#64;joevo2</sub> | **57** | 86 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 365 | [Sam Suresh](https://github.com/sam-suresh) <sub>&#64;sam-suresh</sub> | **57** | 63 | <sub>Malaysia</sub> |
+| 366 | [Raunak Kathuria](https://github.com/raunakkathuria) <sub>&#64;raunakkathuria</sub> | **57** | 55 | <sub>Cyberjaya, Malaysia</sub> |
+| 367 | [Alie Pratama](https://github.com/aliepratama) <sub>&#64;aliepratama</sub> | **57** | 54 | <sub>Penang, Malaysia</sub> |
+| 368 | [Ahmad Sohail](https://github.com/batoorsohail) <sub>&#64;batoorsohail</sub> | **57** | 51 | <sub>Kedah, Malaysia</sub> |
+| 369 | [Opportunity network](https://github.com/kennylflim) <sub>&#64;kennylflim</sub> | **57** | 37 | <sub>Malaysia</sub> |
+| 370 | [Hassanin Ahmed](https://github.com/sas1ni69) <sub>&#64;sas1ni69</sub> | **57** | 35 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 371 | [Baraa Hazzaa](https://github.com/BaraaHazzaa) <sub>&#64;BaraaHazzaa</sub> | **57** | 12 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 372 | [Daniel Joshua Lee](https://github.com/danieljoshua01) <sub>&#64;danieljoshua01</sub> | **57** | 7 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 373 | [Sharin Hazlin Huspi](https://github.com/sharinh) <sub>&#64;sharinh</sub> | **57** | 7 | <sub>Johor Malaysia</sub> |
+| 374 | [Cayden970207](https://github.com/cayden970207) <sub>&#64;cayden970207</sub> | **57** | 0 | <sub>Malaysia</sub> |
+| 375 | [Faezrah Rizalman](https://github.com/fzrhrs) <sub>&#64;fzrhrs</sub> | **56** | 57 | <sub>Malaysia</sub> |
+| 376 | [Ezlan Zulfiqree](https://github.com/ezzylan) <sub>&#64;ezzylan</sub> | **56** | 56 | <sub>Malaysia</sub> |
+| 377 | [.ko](https://github.com/vicevirus) <sub>&#64;vicevirus</sub> | **56** | 44 | <sub>Malaysia</sub> |
+| 378 | [laian](https://github.com/LaiAnTan) <sub>&#64;LaiAnTan</sub> | **56** | 38 | <sub>Malaysia</sub> |
+| 379 | [Egor Voronianskii](https://github.com/vrnsky) <sub>&#64;vrnsky</sub> | **56** | 31 | <sub>Selangor, Malaysia</sub> |
+| 380 | [andy ngo](https://github.com/andyngo) <sub>&#64;andyngo</sub> | **56** | 30 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 381 | [Mohamed Maail](https://github.com/maail) <sub>&#64;maail</sub> | **56** | 14 | <sub>Malaysia</sub> |
+| 382 | [Abed Elaziz Shehadeh](https://github.com/AbedElazizShe) <sub>&#64;AbedElazizShe</sub> | **56** | 12 | <sub>Cyberjaya, Malaysia</sub> |
+| 383 | [Eaton Ngipa](https://github.com/Yzauwg) <sub>&#64;Yzauwg</sub> | **56** | 3 | <sub>Malaysia</sub> |
 | 384 | [Zubir Jamal](https://github.com/zubir2k) <sub>&#64;zubir2k</sub> | **55** | 68 | <sub>Kajang, Malaysia</sub> |
 | 385 | [PoolOfDeath20](https://github.com/GervinFung) <sub>&#64;GervinFung</sub> | **55** | 66 | <sub>Malaysia</sub> |
 | 386 | [Kwan Jun Wen](https://github.com/junwen-k) <sub>&#64;junwen-k</sub> | **55** | 57 | <sub>Kuala Lumpur, Malaysia</sub> |
@@ -1296,56 +1296,56 @@
 | 646 | [Hafiz Kamaruzaman](https://github.com/apizkayyy) <sub>&#64;apizkayyy</sub> | **35** | 7 | <sub>Malaysia</sub> |
 | 647 | [Julius Chan](https://github.com/cwcheak) <sub>&#64;cwcheak</sub> | **35** | 6 | <sub>Penang, Malaysia</sub> |
 | 648 | [Kechik](https://github.com/Anwaryim) <sub>&#64;Anwaryim</sub> | **35** | 2 | <sub>Johor Bahru Malaysia</sub> |
-| 649 | [Fakhruddin Saupe](https://github.com/Fakhruddin90) <sub>&#64;Fakhruddin90</sub> | **34** | 648 | <sub>Malaysia</sub> |
-| 650 | [Kajidataonline](https://github.com/ismailsakdo) <sub>&#64;ismailsakdo</sub> | **34** | 178 | <sub>Malaysia</sub> |
-| 651 | [lee.wp14](https://github.com/leewp14) <sub>&#64;leewp14</sub> | **34** | 124 | <sub>Penang, Malaysia</sub> |
-| 652 | [Tan Wy Hang](https://github.com/Tanwyhang) <sub>&#64;Tanwyhang</sub> | **34** | 89 | <sub>Malaysia</sub> |
-| 653 | [NG SZE CHEN](https://github.com/Oskang09) <sub>&#64;Oskang09</sub> | **34** | 79 | <sub>Malaysia, Johor</sub> |
-| 654 | [Jeffry L](https://github.com/paragasu) <sub>&#64;paragasu</sub> | **34** | 65 | <sub>Kota Kinabalu, Malaysia</sub> |
-| 655 | [MUHAMMAD ATIF RAMLAN](https://github.com/atifnewcastle) <sub>&#64;atifnewcastle</sub> | **34** | 57 | <sub>Kuala Teregganu, Malaysia</sub> |
-| 656 | [Nayeem Rafsan](https://github.com/rafu01) <sub>&#64;rafu01</sub> | **34** | 53 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 657 | [Rakib Hasann](https://github.com/omiq17) <sub>&#64;omiq17</sub> | **34** | 42 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 658 | [Murthadza Aznam](https://github.com/Thaza-Kun) <sub>&#64;Thaza-Kun</sub> | **34** | 33 | <sub>Malaysia</sub> |
-| 659 | [Adam Mashrique](https://github.com/musdom) <sub>&#64;musdom</sub> | **34** | 29 | <sub>Malaysia</sub> |
-| 660 | [Ibtesham Ahmed](https://github.com/IBTESHAM-AHMED) <sub>&#64;IBTESHAM-AHMED</sub> | **34** | 28 | <sub>Malaysia</sub> |
-| 661 | [RAJA VIKRAMAN](https://github.com/KingVikraman) <sub>&#64;KingVikraman</sub> | **34** | 28 | <sub>Malaysia</sub> |
-| 662 | [IdiNium](https://github.com/idinium96) <sub>&#64;idinium96</sub> | **34** | 23 | <sub>Malaysia</sub> |
-| 663 | [Mohamed Ashraf](https://github.com/primary0) <sub>&#64;primary0</sub> | **34** | 23 | <sub>Malaysia</sub> |
-| 664 | [Soo Rong Jie](https://github.com/rsoo23) <sub>&#64;rsoo23</sub> | **34** | 22 | <sub>Selangor, Malaysia</sub> |
-| 665 | [Hassan Fuad](https://github.com/hassanfuad96) <sub>&#64;hassanfuad96</sub> | **34** | 21 | <sub>Malaysia</sub> |
-| 666 | [Mohamad Nur Iman](https://github.com/imancybersecurity) <sub>&#64;imancybersecurity</sub> | **34** | 21 | <sub>Malaysia</sub> |
-| 667 | [Naven Prasad](https://github.com/navenprasad) <sub>&#64;navenprasad</sub> | **34** | 21 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 668 | [Licco Tan](https://github.com/liccowee) <sub>&#64;liccowee</sub> | **34** | 17 | <sub>Malaysia</sub> |
-| 669 | [Chee Yi Ong](https://github.com/cheeyi) <sub>&#64;cheeyi</sub> | **34** | 14 | <sub>Penang, Malaysia</sub> |
-| 670 | [Lim Yun Kai](https://github.com/limyunkai19) <sub>&#64;limyunkai19</sub> | **34** | 13 | <sub>Malaysia</sub> |
-| 671 | [IZZAT HAQEEMI BIN HAIRUDIN](https://github.com/IzzatHaqeemi) <sub>&#64;IzzatHaqeemi</sub> | **34** | 9 | <sub>Malaysia</sub> |
-| 672 | [Kegan Gan](https://github.com/kegan) <sub>&#64;kegan</sub> | **34** | 4 | <sub>Puchong, Malaysia</sub> |
-| 673 | [Kyle-Law](https://github.com/Kyle-Law) <sub>&#64;Kyle-Law</sub> | **33** | 158 | <sub>Johor Bahru, Malaysia</sub> |
-| 674 | [Muhammad Nur&#39;Ihsan Bin Berahim](https://github.com/ihsanberahim) <sub>&#64;ihsanberahim</sub> | **33** | 124 | <sub>Cheras, Selangor, Malaysia</sub> |
-| 675 | [Ferdy Fauzi](https://github.com/payen83) <sub>&#64;payen83</sub> | **33** | 116 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 676 | [Tengku Hanis](https://github.com/tengku-hanis) <sub>&#64;tengku-hanis</sub> | **33** | 84 | <sub>Terengganu, Malaysia</sub> |
-| 677 | [You Jing Wong](https://github.com/youjingwong) <sub>&#64;youjingwong</sub> | **33** | 80 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 678 | [Ahmad Rahimie](https://github.com/eimihar) <sub>&#64;eimihar</sub> | **33** | 76 | <sub>Malaysia</sub> |
-| 679 | [Amin Roslan](https://github.com/qwerqy) <sub>&#64;qwerqy</sub> | **33** | 69 | <sub>Malaysia</sub> |
-| 680 | [SANNNN](https://github.com/SANNNNN-123) <sub>&#64;SANNNNN-123</sub> | **33** | 63 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 681 | [LerLerChan](https://github.com/lerlerchan) <sub>&#64;lerlerchan</sub> | **33** | 60 | <sub>Johor, Malaysia</sub> |
-| 682 | [Rizal Mohd Nor](https://github.com/joeynor) <sub>&#64;joeynor</sub> | **33** | 54 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 683 | [Julkifli {aka} syclops](https://github.com/julkifli) <sub>&#64;julkifli</sub> | **33** | 53 | <sub>Kota Kinabalu , Sabah , Malaysia</sub> |
-| 684 | [Amzar](https://github.com/amzar96) <sub>&#64;amzar96</sub> | **33** | 50 | <sub>Malaysia</sub> |
-| 685 | [Lim JY](https://github.com/LimJY03) <sub>&#64;LimJY03</sub> | **33** | 48 | <sub>Federal Territory of Kuala Lump…</sub> |
-| 686 | [Zaiman Noris](https://github.com/rognales) <sub>&#64;rognales</sub> | **33** | 43 | <sub>Malaysia</sub> |
-| 687 | [Cheah Jer Fei](https://github.com/jeffhappily) <sub>&#64;jeffhappily</sub> | **33** | 42 | <sub>Malaysia</sub> |
-| 688 | [ProfKambing](https://github.com/ProfKambing) <sub>&#64;ProfKambing</sub> | **33** | 40 | <sub>Malaysia</sub> |
-| 689 | [Kyle John Boudville](https://github.com/kyle-bdvl) <sub>&#64;kyle-bdvl</sub> | **33** | 39 | <sub>Malaysia</sub> |
-| 690 | [Kazuo Kashima](https://github.com/k4200) <sub>&#64;k4200</sub> | **33** | 35 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 691 | [Sergio Utama](https://github.com/sergioutama) <sub>&#64;sergioutama</sub> | **33** | 32 | <sub>Malaysia</sub> |
-| 692 | [Tengku Naim](https://github.com/tengznaim) <sub>&#64;tengznaim</sub> | **33** | 22 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 693 | [Shier Nee Saw](https://github.com/shiernee) <sub>&#64;shiernee</sub> | **33** | 20 | <sub>Malaysia</sub> |
-| 694 | [janelle](https://github.com/nokzon) <sub>&#64;nokzon</sub> | **33** | 19 | <sub>Malaysia</sub> |
-| 695 | [Zhaolin Lau](https://github.com/zhaolinlau) <sub>&#64;zhaolinlau</sub> | **33** | 19 | <sub>Malaysia</sub> |
-| 696 | [Shaun Ling](https://github.com/shaunlgs) <sub>&#64;shaunlgs</sub> | **33** | 17 | <sub>Malaysia</sub> |
-| 697 | [Bar At](https://github.com/alibghz) <sub>&#64;alibghz</sub> | **33** | 7 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 698 | [AlipBot](https://github.com/AlipBot) <sub>&#64;AlipBot</sub> | **33** | 6 | <sub>Selangor,Malaysia</sub> |
+| 649 | [Kajidataonline](https://github.com/ismailsakdo) <sub>&#64;ismailsakdo</sub> | **34** | 178 | <sub>Malaysia</sub> |
+| 650 | [lee.wp14](https://github.com/leewp14) <sub>&#64;leewp14</sub> | **34** | 124 | <sub>Penang, Malaysia</sub> |
+| 651 | [Tan Wy Hang](https://github.com/Tanwyhang) <sub>&#64;Tanwyhang</sub> | **34** | 89 | <sub>Malaysia</sub> |
+| 652 | [NG SZE CHEN](https://github.com/Oskang09) <sub>&#64;Oskang09</sub> | **34** | 79 | <sub>Malaysia, Johor</sub> |
+| 653 | [Jeffry L](https://github.com/paragasu) <sub>&#64;paragasu</sub> | **34** | 65 | <sub>Kota Kinabalu, Malaysia</sub> |
+| 654 | [MUHAMMAD ATIF RAMLAN](https://github.com/atifnewcastle) <sub>&#64;atifnewcastle</sub> | **34** | 57 | <sub>Kuala Teregganu, Malaysia</sub> |
+| 655 | [Nayeem Rafsan](https://github.com/rafu01) <sub>&#64;rafu01</sub> | **34** | 53 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 656 | [Rakib Hasann](https://github.com/omiq17) <sub>&#64;omiq17</sub> | **34** | 42 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 657 | [Murthadza Aznam](https://github.com/Thaza-Kun) <sub>&#64;Thaza-Kun</sub> | **34** | 33 | <sub>Malaysia</sub> |
+| 658 | [Adam Mashrique](https://github.com/musdom) <sub>&#64;musdom</sub> | **34** | 29 | <sub>Malaysia</sub> |
+| 659 | [Ibtesham Ahmed](https://github.com/IBTESHAM-AHMED) <sub>&#64;IBTESHAM-AHMED</sub> | **34** | 28 | <sub>Malaysia</sub> |
+| 660 | [RAJA VIKRAMAN](https://github.com/KingVikraman) <sub>&#64;KingVikraman</sub> | **34** | 28 | <sub>Malaysia</sub> |
+| 661 | [IdiNium](https://github.com/idinium96) <sub>&#64;idinium96</sub> | **34** | 23 | <sub>Malaysia</sub> |
+| 662 | [Mohamed Ashraf](https://github.com/primary0) <sub>&#64;primary0</sub> | **34** | 23 | <sub>Malaysia</sub> |
+| 663 | [Soo Rong Jie](https://github.com/rsoo23) <sub>&#64;rsoo23</sub> | **34** | 22 | <sub>Selangor, Malaysia</sub> |
+| 664 | [Hassan Fuad](https://github.com/hassanfuad96) <sub>&#64;hassanfuad96</sub> | **34** | 21 | <sub>Malaysia</sub> |
+| 665 | [Mohamad Nur Iman](https://github.com/imancybersecurity) <sub>&#64;imancybersecurity</sub> | **34** | 21 | <sub>Malaysia</sub> |
+| 666 | [Naven Prasad](https://github.com/navenprasad) <sub>&#64;navenprasad</sub> | **34** | 21 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 667 | [Licco Tan](https://github.com/liccowee) <sub>&#64;liccowee</sub> | **34** | 17 | <sub>Malaysia</sub> |
+| 668 | [Chee Yi Ong](https://github.com/cheeyi) <sub>&#64;cheeyi</sub> | **34** | 14 | <sub>Penang, Malaysia</sub> |
+| 669 | [Lim Yun Kai](https://github.com/limyunkai19) <sub>&#64;limyunkai19</sub> | **34** | 13 | <sub>Malaysia</sub> |
+| 670 | [IZZAT HAQEEMI BIN HAIRUDIN](https://github.com/IzzatHaqeemi) <sub>&#64;IzzatHaqeemi</sub> | **34** | 9 | <sub>Malaysia</sub> |
+| 671 | [Kegan Gan](https://github.com/kegan) <sub>&#64;kegan</sub> | **34** | 4 | <sub>Puchong, Malaysia</sub> |
+| 672 | [Kyle-Law](https://github.com/Kyle-Law) <sub>&#64;Kyle-Law</sub> | **33** | 158 | <sub>Johor Bahru, Malaysia</sub> |
+| 673 | [Muhammad Nur&#39;Ihsan Bin Berahim](https://github.com/ihsanberahim) <sub>&#64;ihsanberahim</sub> | **33** | 124 | <sub>Cheras, Selangor, Malaysia</sub> |
+| 674 | [Ferdy Fauzi](https://github.com/payen83) <sub>&#64;payen83</sub> | **33** | 116 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 675 | [Tengku Hanis](https://github.com/tengku-hanis) <sub>&#64;tengku-hanis</sub> | **33** | 84 | <sub>Terengganu, Malaysia</sub> |
+| 676 | [You Jing Wong](https://github.com/youjingwong) <sub>&#64;youjingwong</sub> | **33** | 80 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 677 | [Ahmad Rahimie](https://github.com/eimihar) <sub>&#64;eimihar</sub> | **33** | 76 | <sub>Malaysia</sub> |
+| 678 | [Amin Roslan](https://github.com/qwerqy) <sub>&#64;qwerqy</sub> | **33** | 69 | <sub>Malaysia</sub> |
+| 679 | [SANNNN](https://github.com/SANNNNN-123) <sub>&#64;SANNNNN-123</sub> | **33** | 63 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 680 | [LerLerChan](https://github.com/lerlerchan) <sub>&#64;lerlerchan</sub> | **33** | 60 | <sub>Johor, Malaysia</sub> |
+| 681 | [Rizal Mohd Nor](https://github.com/joeynor) <sub>&#64;joeynor</sub> | **33** | 54 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 682 | [Julkifli {aka} syclops](https://github.com/julkifli) <sub>&#64;julkifli</sub> | **33** | 53 | <sub>Kota Kinabalu , Sabah , Malaysia</sub> |
+| 683 | [Amzar](https://github.com/amzar96) <sub>&#64;amzar96</sub> | **33** | 50 | <sub>Malaysia</sub> |
+| 684 | [Lim JY](https://github.com/LimJY03) <sub>&#64;LimJY03</sub> | **33** | 48 | <sub>Federal Territory of Kuala Lump…</sub> |
+| 685 | [Zaiman Noris](https://github.com/rognales) <sub>&#64;rognales</sub> | **33** | 43 | <sub>Malaysia</sub> |
+| 686 | [Cheah Jer Fei](https://github.com/jeffhappily) <sub>&#64;jeffhappily</sub> | **33** | 42 | <sub>Malaysia</sub> |
+| 687 | [ProfKambing](https://github.com/ProfKambing) <sub>&#64;ProfKambing</sub> | **33** | 40 | <sub>Malaysia</sub> |
+| 688 | [Kyle John Boudville](https://github.com/kyle-bdvl) <sub>&#64;kyle-bdvl</sub> | **33** | 39 | <sub>Malaysia</sub> |
+| 689 | [Kazuo Kashima](https://github.com/k4200) <sub>&#64;k4200</sub> | **33** | 35 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 690 | [Sergio Utama](https://github.com/sergioutama) <sub>&#64;sergioutama</sub> | **33** | 32 | <sub>Malaysia</sub> |
+| 691 | [Tengku Naim](https://github.com/tengznaim) <sub>&#64;tengznaim</sub> | **33** | 22 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 692 | [Shier Nee Saw](https://github.com/shiernee) <sub>&#64;shiernee</sub> | **33** | 20 | <sub>Malaysia</sub> |
+| 693 | [janelle](https://github.com/nokzon) <sub>&#64;nokzon</sub> | **33** | 19 | <sub>Malaysia</sub> |
+| 694 | [Zhaolin Lau](https://github.com/zhaolinlau) <sub>&#64;zhaolinlau</sub> | **33** | 19 | <sub>Malaysia</sub> |
+| 695 | [Shaun Ling](https://github.com/shaunlgs) <sub>&#64;shaunlgs</sub> | **33** | 17 | <sub>Malaysia</sub> |
+| 696 | [Bar At](https://github.com/alibghz) <sub>&#64;alibghz</sub> | **33** | 7 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 697 | [AlipBot](https://github.com/AlipBot) <sub>&#64;AlipBot</sub> | **33** | 6 | <sub>Selangor,Malaysia</sub> |
+| 698 | [Fakhruddin Saupe](https://github.com/Fakhruddin90) <sub>&#64;Fakhruddin90</sub> | **32** | 648 | <sub>Malaysia</sub> |
 | 699 | [Joseph](https://github.com/cchongXD) <sub>&#64;cchongXD</sub> | **32** | 258 | <sub>Malaysia</sub> |
 | 700 | [Jimmy Ngu](https://github.com/jimmynguyc) <sub>&#64;jimmynguyc</sub> | **32** | 120 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 701 | [Rashid Obaidi](https://github.com/rashid2003) <sub>&#64;rashid2003</sub> | **32** | 105 | <sub>Malaysia</sub> |
@@ -1652,10 +1652,10 @@
 | 994 | [Muhammad Juwaini](https://github.com/juwaini) <sub>&#64;juwaini</sub> | **23** | 52 | <sub>Malaysia</sub> |
 | 995 | [Fahmi Adam](https://github.com/tukangkod) <sub>&#64;tukangkod</sub> | **23** | 52 | <sub>Seri Kembangan, Selangor, Malay…</sub> |
 | 996 | [Kelvin You](https://github.com/KelvinYou) <sub>&#64;KelvinYou</sub> | **23** | 51 | <sub>Malaysia</sub> |
-| 997 | [Hatta Zainal](https://github.com/laksamanakeris) <sub>&#64;laksamanakeris</sub> | **23** | 49 | <sub>Malaysia</sub> |
-| 998 | [Arif Z](https://github.com/AreRex14) <sub>&#64;AreRex14</sub> | **23** | 46 | <sub>Malaysia</sub> |
-| 999 | [kevineo](https://github.com/kevineo) <sub>&#64;kevineo</sub> | **23** | 41 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 1000 | [Rashidi](https://github.com/RashCD) <sub>&#64;RashCD</sub> | **23** | 41 | <sub>Malaysia</sub> |
+| 997 | [Arif Z](https://github.com/AreRex14) <sub>&#64;AreRex14</sub> | **23** | 46 | <sub>Malaysia</sub> |
+| 998 | [kevineo](https://github.com/kevineo) <sub>&#64;kevineo</sub> | **23** | 41 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 999 | [Rashidi](https://github.com/RashCD) <sub>&#64;RashCD</sub> | **23** | 41 | <sub>Malaysia</sub> |
+| 1000 | [syamsulmj](https://github.com/syamsulmj) <sub>&#64;syamsulmj</sub> | **23** | 41 | <sub>Malaysia</sub> |
 
 </details>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

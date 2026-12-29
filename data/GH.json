@@ -5,7 +5,7 @@
 "country": {"code":"GH","name":"Ghana","slug":"ghana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":47,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":74,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":108,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":47,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":72,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":108,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk4Mjk4MTA0Ng==","name":"QuickApp","nameWithOwner":"emonney/QuickApp","url":"https://github.com/emonney/QuickApp","description":"AI-ready reference architecture for Angular / ASP.NET Core projects. A hardened foundation with secure authentication, authorization, role and user management,…","stars":1352,"forks":619,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2017-02-23T23:22:36Z","pushedAt":"2026-12-26T23:22:02Z","archived":false,"owner":{"login":"emonney","name":"Ebenezer Monney","type":"User","url":"https://github.com/emonney","location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDORawAmA","name":"timber","nameWithOwner":"kossisoroyce/timber","url":"https://github.com/kossisoroyce/timber","description":"Ollama for classical ML models. AOT compiler that turns XGBoost, LightGBM, scikit-learn, CatBoost & ONNX models into native C99 inference code. One command to…","stars":691,"forks":23,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-02-27T23:27:36Z","pushedAt":"2026-04-16T16:38:25Z","archived":false,"owner":{"login":"kossisoroyce","name":"Kossiso Udodi","type":"User","url":"https://github.com/kossisoroyce","location":"Accra","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOKpRKKQ","name":"laravel-inertia-react","nameWithOwner":"boadusamuel/laravel-inertia-react","url":"https://github.com/boadusamuel/laravel-inertia-react","description":"Simple Laravel Inertia React Dashboard Template with PrimeReact and Sakai Custom CSS","stars":47,"forks":19,"primaryLanguage":"CSS","license":null,"createdAt":"2023-11-04T17:20:29Z","pushedAt":"2025-02-25T19:16:12Z","archived":false,"owner":{"login":"boadusamuel","name":"Samuel Boadu","type":"User","url":"https://github.com/boadusamuel","location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk4NzkwMjUwMg==","name":"ideabag2","nameWithOwner":"mclintprojects/ideabag2","url":"https://github.com/mclintprojects/ideabag2","description":"Idea Bag 2 provides programmers of all proficiency levels ideas for pet projects to work on when they are looking to increase their proficiency in a particular…","stars":47,"forks":6,"primaryLanguage":"C#","license":null,"createdAt":"2017-04-11T07:18:06Z","pushedAt":"2023-01-03T15:24:34Z","archived":false,"owner":{"login":"mclintprojects","name":"Clinton","type":"User","url":"https://github.com/mclintprojects","location":"Accra, Ghana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "b4a7d4ee8712c138",
-"updatedAt": "2026-12-29T11:26:57.484Z",
+"contentHash": "91abc1e0c7c3fd1c",
+"updatedAt": "2026-12-29T13:31:09.988Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2026-12-29T11:26:57.484Z"
+"generatedAt": "2026-12-29T13:31:09.988Z"
 }

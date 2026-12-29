@@ -1239,7 +1239,7 @@
 | 589 | [Ivan Grijalva](https://github.com/ivan-jgr) <sub>&#64;ivan-jgr</sub> | **11** | 3 | <sub>Guatemala</sub> |
 | 590 | [Estuardo Aguirre](https://github.com/Kunsih6) <sub>&#64;Kunsih6</sub> | **11** | 3 | <sub>Quetzaltenango</sub> |
 | 591 | [Augusto Haeussler](https://github.com/augustohaeussler) <sub>&#64;augustohaeussler</sub> | **11** | 2 | <sub>Guatemala</sub> |
-| 592 | [Cristian Ramírez](https://github.com/CristianRP) <sub>&#64;CristianRP</sub> | **10** | 164 | <sub>Guatemala</sub> |
+| 592 | [Cristian Ramírez](https://github.com/CristianRP) <sub>&#64;CristianRP</sub> | **10** | 163 | <sub>Guatemala</sub> |
 | 593 | [Julio Herrera](https://github.com/jherreragt) <sub>&#64;jherreragt</sub> | **10** | 133 | <sub>Guatemala</sub> |
 | 594 | [Jaime Alejandro Armira Us](https://github.com/alexcham23) <sub>&#64;alexcham23</sub> | **10** | 129 | <sub>Guatemala</sub> |
 | 595 | [Alejandro Gallardo](https://github.com/alejandrogallardo) <sub>&#64;alejandrogallardo</sub> | **10** | 125 | <sub>Guatemala City</sub> |
@@ -1684,8 +1684,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,011 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 109 of 115 in round 1.
+- Organizations are excluded. 2,012 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 112 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/hectormenendez"><img src="https://avatars.githubusercontent.com/u/154102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hectormenendez"><b>Hector Menendez</b></a><br><sub>&#64;hectormenendez</sub></td>
-<td align="right"><b>513</b></td>
-<td align="right">8</td>
-<td><sub>Merida, Mexico</sub></td>
+<td><a href="https://github.com/Elisaelias02"><img src="https://avatars.githubusercontent.com/u/109936224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elisaelias02"><b>Elisa Elias</b></a><br><sub>&#64;Elisaelias02</sub></td>
+<td align="right"><b>512</b></td>
+<td align="right">32</td>
+<td><sub>Guadalajara, Jalisco.</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Elisaelias02"><img src="https://avatars.githubusercontent.com/u/109936224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elisaelias02"><b>Elisa Elias</b></a><br><sub>&#64;Elisaelias02</sub></td>
+<td><a href="https://github.com/hectormenendez"><img src="https://avatars.githubusercontent.com/u/154102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hectormenendez"><b>Hector Menendez</b></a><br><sub>&#64;hectormenendez</sub></td>
 <td align="right"><b>511</b></td>
-<td align="right">32</td>
-<td><sub>Guadalajara, Jalisco.</sub></td>
+<td align="right">8</td>
+<td><sub>Merida, Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -360,29 +360,29 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/carlosjaime"><img src="https://avatars.githubusercontent.com/u/5743626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosjaime"><b>Carlos Jaime López Martínez (JIMMY)</b></a><br><sub>&#64;carlosjaime</sub></td>
+<td align="right"><b>495</b></td>
+<td align="right">317</td>
+<td><sub>Hidalgo,Mexico</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/HarlandLohora"><img src="https://avatars.githubusercontent.com/u/26666489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HarlandLohora"><b>Harland Lohora</b></a><br><sub>&#64;HarlandLohora</sub></td>
 <td align="right"><b>494</b></td>
 <td align="right">229</td>
 <td><sub>Mexico</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
-<td><a href="https://github.com/carlosjaime"><img src="https://avatars.githubusercontent.com/u/5743626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosjaime"><b>Carlos Jaime López Martínez (JIMMY)</b></a><br><sub>&#64;carlosjaime</sub></td>
-<td align="right"><b>492</b></td>
-<td align="right">317</td>
-<td><sub>Hidalgo,Mexico</sub></td>
-</tr>
-<tr>
 <td align="right">51</td>
 <td><a href="https://github.com/diegogallegof"><img src="https://avatars.githubusercontent.com/u/20131917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegogallegof"><b>DonDiego</b></a><br><sub>&#64;diegogallegof</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">20</td>
 <td><sub>Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/Josephglz"><img src="https://avatars.githubusercontent.com/u/29137137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josephglz"><b>Joseph Gonzalez</b></a><br><sub>&#64;Josephglz</sub></td>
-<td align="right"><b>484</b></td>
+<td align="right"><b>477</b></td>
 <td align="right">78</td>
 <td><sub>Tamaulipas, México</sub></td>
 </tr>
@@ -1082,13 +1082,13 @@
 | 440 | [Guillermo Campos Salas](https://github.com/Meitos24) <sub>&#64;Meitos24</sub> | **100** | 9 | <sub>Puebla, Mexico</sub> |
 | 441 | [jpe230](https://github.com/Jpe230) <sub>&#64;Jpe230</sub> | **99** | 89 | <sub>Mexico</sub> |
 | 442 | [Jasiel Guillén](https://github.com/Darkensses) <sub>&#64;Darkensses</sub> | **99** | 51 | <sub>Torreón, COAH, MX</sub> |
-| 443 | [Pablo Tiscornia](https://github.com/pablotis) <sub>&#64;pablotis</sub> | **99** | 37 | <sub>Ciudad de México, México</sub> |
-| 444 | [Iram Martinez Lamas](https://github.com/IramML) <sub>&#64;IramML</sub> | **99** | 27 | <sub>Coahuila, México</sub> |
-| 445 | [Vitaly Litvak](https://github.com/vitalidze) <sub>&#64;vitalidze</sub> | **99** | 24 | <sub>Mexico, Playa del Carmen</sub> |
-| 446 | [Jose Antonio Gonzalez Castro](https://github.com/monzter50) <sub>&#64;monzter50</sub> | **98** | 162 | <sub>Guadalajara, Mexico</sub> |
-| 447 | [Jasan Hernández](https://github.com/jasanhdz) <sub>&#64;jasanhdz</sub> | **98** | 118 | <sub>Puebla, MX</sub> |
-| 448 | [Maria Reyes](https://github.com/majovanilla) <sub>&#64;majovanilla</sub> | **98** | 47 | <sub>Mexico</sub> |
-| 449 | [Brandon Jared Molina Vázquez](https://github.com/brandbold-Ch) <sub>&#64;brandbold-Ch</sub> | **98** | 38 | <sub>Tijuana, Tijuana B. C.</sub> |
+| 443 | [Brandon Jared Molina Vázquez](https://github.com/brandbold-Ch) <sub>&#64;brandbold-Ch</sub> | **99** | 39 | <sub>Tijuana, Tijuana B. C.</sub> |
+| 444 | [Pablo Tiscornia](https://github.com/pablotis) <sub>&#64;pablotis</sub> | **99** | 37 | <sub>Ciudad de México, México</sub> |
+| 445 | [Iram Martinez Lamas](https://github.com/IramML) <sub>&#64;IramML</sub> | **99** | 27 | <sub>Coahuila, México</sub> |
+| 446 | [Vitaly Litvak](https://github.com/vitalidze) <sub>&#64;vitalidze</sub> | **99** | 24 | <sub>Mexico, Playa del Carmen</sub> |
+| 447 | [Jose Antonio Gonzalez Castro](https://github.com/monzter50) <sub>&#64;monzter50</sub> | **98** | 162 | <sub>Guadalajara, Mexico</sub> |
+| 448 | [Jasan Hernández](https://github.com/jasanhdz) <sub>&#64;jasanhdz</sub> | **98** | 118 | <sub>Puebla, MX</sub> |
+| 449 | [Maria Reyes](https://github.com/majovanilla) <sub>&#64;majovanilla</sub> | **98** | 47 | <sub>Mexico</sub> |
 | 450 | [María Emilia Ramírez](https://github.com/MariaEmiliaRG) <sub>&#64;MariaEmiliaRG</sub> | **98** | 37 | <sub>Mexico</sub> |
 | 451 | [Manuel Rábade](https://github.com/manuel-rabade) <sub>&#64;manuel-rabade</sub> | **98** | 34 | <sub>Mexico City</sub> |
 | 452 | [Fernando Dilland](https://github.com/fernandodilland) <sub>&#64;fernandodilland</sub> | **97** | 62 | <sub>Monterrey, Mexico</sub> |
@@ -1675,7 +1675,7 @@
 | Ciudad de México | 14 | ▌ | #1 <a href="https://github.com/LeonidasEsteban">&#64;LeonidasEsteban</a> |
 | Tijuana | 13 | ▌ | #77 <a href="https://github.com/IoTeacher">&#64;IoTeacher</a> |
 | Colima | 11 | ▍ | #113 <a href="https://github.com/mariochavez">&#64;mariochavez</a> |
-| Merida | 6 | ▎ | #46 <a href="https://github.com/hectormenendez">&#64;hectormenendez</a> |
+| Merida | 6 | ▎ | #47 <a href="https://github.com/hectormenendez">&#64;hectormenendez</a> |
 | México City | 6 | ▎ | #76 <a href="https://github.com/c4arl0s">&#64;c4arl0s</a> |
 | Mérida | 6 | ▎ | #126 <a href="https://github.com/jerolan">&#64;jerolan</a> |
 | Querétaro | 6 | ▎ | #128 <a href="https://github.com/alexcamachogz">&#64;alexcamachogz</a> |

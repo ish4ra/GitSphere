@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 904</sub> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 905</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>904</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;203k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>905</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;203k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
 
 </div>
 
@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/pese-git"><img src="https://avatars.githubusercontent.com/u/480418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pese-git"><b>Sergey Penkovsky</b></a><br><sub>&#64;pese-git · 6 followers</sub></td>
-<td align="right"><b>5,134</b></td>
-<td align="right">4,190</td>
-<td align="right">854</td>
+<td align="right"><b>5,372</b></td>
+<td align="right">4,361</td>
+<td align="right">921</td>
 <td align="right">2</td>
 <td align="right">72</td>
 </tr>
@@ -234,10 +234,10 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/therepanic"><img src="https://avatars.githubusercontent.com/u/120543954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/therepanic"><b>Andrey Litvitski</b></a><br><sub>&#64;therepanic · 22 followers</sub></td>
-<td align="right"><b>1,393</b></td>
-<td align="right">1,159</td>
-<td align="right">118</td>
-<td align="right">59</td>
+<td align="right"><b>1,345</b></td>
+<td align="right">1,118</td>
+<td align="right">114</td>
+<td align="right">57</td>
 <td align="right">42</td>
 </tr>
 <tr>
@@ -890,15 +890,6 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/AlexDz27"><img src="https://avatars.githubusercontent.com/u/28222248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexDz27"><b>Alex Dzyuba</b></a><br><sub>&#64;AlexDz27 · 6 followers</sub></td>
-<td align="right"><b>400</b></td>
-<td align="right">370</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/EvgeniyMityulya"><img src="https://avatars.githubusercontent.com/u/90418758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvgeniyMityulya"><b>iseedeadpeople</b></a><br><sub>&#64;EvgeniyMityulya · 7 followers</sub></td>
 <td align="right"><b>392</b></td>
 <td align="right">385</td>
@@ -907,13 +898,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/dvinerlove"><img src="https://avatars.githubusercontent.com/u/52472736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvinerlove"><b>dvinerlove</b></a><br><sub>&#64;dvinerlove · 5 followers</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">349</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/AlexDz27"><img src="https://avatars.githubusercontent.com/u/28222248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexDz27"><b>Alex Dzyuba</b></a><br><sub>&#64;AlexDz27 · 6 followers</sub></td>
+<td align="right"><b>386</b></td>
+<td align="right">357</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–904
+### Ranks 101–905
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1604,7 +1604,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 751–904</b></summary>
+<summary><b>Ranks 751–905</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1750,18 +1750,19 @@
 | 890 | [Yauheni Vaniushyn](https://github.com/d90375) <sub>&#64;d90375</sub> | **1** | 0 | 0 | 0 | 0 |
 | 891 | [Aliaksandr Matsveyeu](https://github.com/matveev96) <sub>&#64;matveev96</sub> | **1** | 0 | 0 | 0 | 0 |
 | 892 | [Nik Os](https://github.com/sandiks) <sub>&#64;sandiks</sub> | **1** | 0 | 0 | 0 | 0 |
-| 893 | [Tolik](https://github.com/Anat0ly337) <sub>&#64;Anat0ly337</sub> | **1** | 0 | 0 | 0 | 0 |
-| 894 | [Ivan](https://github.com/Java-zhara) <sub>&#64;Java-zhara</sub> | **1** | 0 | 0 | 0 | 0 |
-| 895 | [Yuri Labatsevich](https://github.com/labatsevich) <sub>&#64;labatsevich</sub> | **1** | 0 | 0 | 0 | 0 |
-| 896 | [Alexey Schegorets](https://github.com/NeeKo333) <sub>&#64;NeeKo333</sub> | **1** | 0 | 0 | 0 | 0 |
-| 897 | [Vlad](https://github.com/scratchor) <sub>&#64;scratchor</sub> | **1** | 0 | 0 | 0 | 0 |
-| 898 | [Stanislav Trebnikov](https://github.com/stasonpokemon) <sub>&#64;stasonpokemon</sub> | **1** | 0 | 0 | 0 | 0 |
-| 899 | [Igor Taren](https://github.com/tarigor) <sub>&#64;tarigor</sub> | **1** | 0 | 0 | 0 | 0 |
-| 900 | [Artur Buloichyk](https://github.com/toxictox) <sub>&#64;toxictox</sub> | **1** | 0 | 0 | 0 | 0 |
-| 901 | [vlad-gal](https://github.com/vlad-gal) <sub>&#64;vlad-gal</sub> | **1** | 0 | 0 | 0 | 0 |
-| 902 | [AndreiArtsiomenko](https://github.com/AndreiArtsiomenko) <sub>&#64;AndreiArtsiomenko</sub> | **1** | 0 | 0 | 0 | 0 |
-| 903 | [Mikulas](https://github.com/Mikulasi) <sub>&#64;Mikulasi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 904 | [Dzmitry Zhur](https://github.com/ZIEnergy) <sub>&#64;ZIEnergy</sub> | **1** | 0 | 0 | 0 | 0 |
+| 893 | [Sergey](https://github.com/sergs582) <sub>&#64;sergs582</sub> | **1** | 0 | 0 | 0 | 0 |
+| 894 | [Tolik](https://github.com/Anat0ly337) <sub>&#64;Anat0ly337</sub> | **1** | 0 | 0 | 0 | 0 |
+| 895 | [Ivan](https://github.com/Java-zhara) <sub>&#64;Java-zhara</sub> | **1** | 0 | 0 | 0 | 0 |
+| 896 | [Yuri Labatsevich](https://github.com/labatsevich) <sub>&#64;labatsevich</sub> | **1** | 0 | 0 | 0 | 0 |
+| 897 | [Alexey Schegorets](https://github.com/NeeKo333) <sub>&#64;NeeKo333</sub> | **1** | 0 | 0 | 0 | 0 |
+| 898 | [Vlad](https://github.com/scratchor) <sub>&#64;scratchor</sub> | **1** | 0 | 0 | 0 | 0 |
+| 899 | [Stanislav Trebnikov](https://github.com/stasonpokemon) <sub>&#64;stasonpokemon</sub> | **1** | 0 | 0 | 0 | 0 |
+| 900 | [Igor Taren](https://github.com/tarigor) <sub>&#64;tarigor</sub> | **1** | 0 | 0 | 0 | 0 |
+| 901 | [Artur Buloichyk](https://github.com/toxictox) <sub>&#64;toxictox</sub> | **1** | 0 | 0 | 0 | 0 |
+| 902 | [vlad-gal](https://github.com/vlad-gal) <sub>&#64;vlad-gal</sub> | **1** | 0 | 0 | 0 | 0 |
+| 903 | [AndreiArtsiomenko](https://github.com/AndreiArtsiomenko) <sub>&#64;AndreiArtsiomenko</sub> | **1** | 0 | 0 | 0 | 0 |
+| 904 | [Mikulas](https://github.com/Mikulasi) <sub>&#64;Mikulasi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 905 | [Dzmitry Zhur](https://github.com/ZIEnergy) <sub>&#64;ZIEnergy</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1774,8 +1775,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Dmitry Kurochkin](https://github.com/kudima03) <sub>&#64;kudima03</sub> | **4,172** | #1 |
 | 🥈 | [Ihar Yermalayeu](https://github.com/ermig1979) <sub>&#64;ermig1979</sub> | **993** | #10 |
-| 🥉 | [Kirill Rozov](https://github.com/kirich1409) <sub>&#64;kirich1409</sub> | **911** | #9 |
-| 4 | [Sergey Penkovsky](https://github.com/pese-git) <sub>&#64;pese-git</sub> | **854** | #4 |
+| 🥉 | [Sergey Penkovsky](https://github.com/pese-git) <sub>&#64;pese-git</sub> | **921** | #4 |
+| 4 | [Kirill Rozov](https://github.com/kirich1409) <sub>&#64;kirich1409</sub> | **911** | #9 |
 | 5 | [Stanislav Kozachenko](https://github.com/StanislavKozachenko) <sub>&#64;StanislavKozachenko</sub> | **811** | #11 |
 | 6 | [Roman](https://github.com/Nice3point) <sub>&#64;Nice3point</sub> | **759** | #13 |
 | 7 | [Sergey Zakharevich](https://github.com/wobqqq) <sub>&#64;wobqqq</sub> | **576** | #16 |
@@ -1825,7 +1826,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,454 discovered developers (1,154 awaiting measurement).
+- **Measured:** 1,300 of 2,452 discovered developers (1,152 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 159 in round 1.

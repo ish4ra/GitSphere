@@ -479,157 +479,157 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/Chimi-S"><img src="https://avatars.githubusercontent.com/u/48045494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chimi-S"><b>yonto</b></a><br><sub>&#64;Chimi-S</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">20</td>
-<td><sub>Thimphu, Bhutan</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/kashgurung"><img src="https://avatars.githubusercontent.com/u/24951633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kashgurung"><b>Bikash Gurung</b></a><br><sub>&#64;kashgurung</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">12</td>
 <td><sub>Thimphu Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/tenzinjigme576"><img src="https://avatars.githubusercontent.com/u/165493307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tenzinjigme576"><b>Tenzin Jigme</b></a><br><sub>&#64;tenzinjigme576</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">12</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/KarmaTensel"><img src="https://avatars.githubusercontent.com/u/42111043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarmaTensel"><b>ice</b></a><br><sub>&#64;KarmaTensel</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">10</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/pemagaley"><img src="https://avatars.githubusercontent.com/u/17139726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pemagaley"><b>Pema Galey</b></a><br><sub>&#64;pemagaley</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td><sub>Phuentsholing, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/D-Yonten"><img src="https://avatars.githubusercontent.com/u/112377976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D-Yonten"><b>Damchoe Yonten</b></a><br><sub>&#64;D-Yonten</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td><sub>Thimphu</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/SonamUX13"><img src="https://avatars.githubusercontent.com/u/112390220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SonamUX13"><b>Sonam Dema</b></a><br><sub>&#64;SonamUX13</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td><sub>Techpark, Babesa, Thimphu</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/poojan007"><img src="https://avatars.githubusercontent.com/u/8935939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poojan007"><b>Poojan Sharma</b></a><br><sub>&#64;poojan007</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">89</td>
 <td><sub>Thimphu</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/ps-ruby"><img src="https://avatars.githubusercontent.com/u/23139057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ps-ruby"><b>Prakash Sanyasi</b></a><br><sub>&#64;ps-ruby</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">33</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/rnzdoj"><img src="https://avatars.githubusercontent.com/u/57749259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rnzdoj"><b>Rinzin Dorji</b></a><br><sub>&#64;rnzdoj</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">28</td>
 <td><sub>Thimphu, BHUTAN</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/suzWaks"><img src="https://avatars.githubusercontent.com/u/93968120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suzWaks"><b>Suzal Wakhley</b></a><br><sub>&#64;suzWaks</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Tenzin-06"><img src="https://avatars.githubusercontent.com/u/183214382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tenzin-06"><b>Tenzin Tobgay</b></a><br><sub>&#64;Tenzin-06</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/guruwangchuk7"><img src="https://avatars.githubusercontent.com/u/181871771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guruwangchuk7"><b>Guru Wangchuk</b></a><br><sub>&#64;guruwangchuk7</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">20</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/kinley2-glitch"><img src="https://avatars.githubusercontent.com/u/80943717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinley2-glitch"><b>Kinley Rabgay</b></a><br><sub>&#64;kinley2-glitch</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">15</td>
 <td><sub>Phuetsholing, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/phuens"><img src="https://avatars.githubusercontent.com/u/21346016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phuens"><b>Phuntsho Norbu</b></a><br><sub>&#64;phuens</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">14</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Dev4Bht"><img src="https://avatars.githubusercontent.com/u/219616033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev4Bht"><b>Phurpa</b></a><br><sub>&#64;Dev4Bht</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">10</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Palman6"><img src="https://avatars.githubusercontent.com/u/57383559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Palman6"><b>Palman Ghalley</b></a><br><sub>&#64;Palman6</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td><sub>Thimphu Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/vbppl"><img src="https://avatars.githubusercontent.com/u/166164805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vbppl"><b>Vivek Bhagat</b></a><br><sub>&#64;vbppl</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/bhuwang279"><img src="https://avatars.githubusercontent.com/u/13500078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bhuwang279"><b>Bhuwan Gurung</b></a><br><sub>&#64;bhuwang279</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">64</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/nimaytenzin"><img src="https://avatars.githubusercontent.com/u/68313134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nimaytenzin"><b>nimaytenzin</b></a><br><sub>&#64;nimaytenzin</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">43</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/tencho12"><img src="https://avatars.githubusercontent.com/u/31979350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tencho12"><b>Tencho</b></a><br><sub>&#64;tencho12</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">22</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/AmitPokhrel05082002"><img src="https://avatars.githubusercontent.com/u/129354623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmitPokhrel05082002"><b>Amit Sharma</b></a><br><sub>&#64;AmitPokhrel05082002</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">21</td>
 <td><sub>Babesa, Thimphu</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/Chimi-S"><img src="https://avatars.githubusercontent.com/u/48045494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chimi-S"><b>yonto</b></a><br><sub>&#64;Chimi-S</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">20</td>
+<td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>

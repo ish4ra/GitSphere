@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Sharmasheeno"><img src="https://avatars.githubusercontent.com/u/135059937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sharmasheeno"><b>Sharmake Hassan</b></a><br><sub>&#64;Sharmasheeno</sub></td>
-<td align="right"><b>544</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">76</td>
 <td><sub>Somalia-Mogadishu</sub></td>
 </tr>
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><a href="https://github.com/axmedmaxamuud"><img src="https://avatars.githubusercontent.com/u/52702274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axmedmaxamuud"><b>Ahmed Mohamoud</b></a><br><sub>&#64;axmedmaxamuud</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><sub>Somalia</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,616 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,615 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

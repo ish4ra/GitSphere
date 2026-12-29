@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/luisdgd07"><img src="https://avatars.githubusercontent.com/u/26287606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisdgd07"><b>Luis Gonzalez</b></a><br><sub>&#64;luisdgd07</sub></td>
-<td align="right"><b>576</b></td>
+<td align="right"><b>578</b></td>
 <td align="right">33</td>
 <td><sub>Venezuela</sub></td>
 </tr>
@@ -717,9 +717,9 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Darking360"><img src="https://avatars.githubusercontent.com/u/4975574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darking360"><b>Miguel Alejandro Bolivar Portilla</b></a><br><sub>&#64;Darking360</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">62</td>
+<td><a href="https://github.com/wilsenhc"><img src="https://avatars.githubusercontent.com/u/13445515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilsenhc"><b>Wilsen Hernández</b></a><br><sub>&#64;wilsenhc</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">39</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 </tbody>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Wilsen Hernández](https://github.com/wilsenhc) <sub>&#64;wilsenhc</sub> | **63** | 39 | <sub>Venezuela</sub> |
+| 101 | [Miguel Alejandro Bolivar Portilla](https://github.com/Darking360) <sub>&#64;Darking360</sub> | **63** | 62 | <sub>Venezuela</sub> |
 | 102 | [accessmodifier364](https://github.com/accessmodifier364) <sub>&#64;accessmodifier364</sub> | **63** | 9 | <sub>Venezuela</sub> |
 | 103 | [Angel Uray](https://github.com/angeluray) <sub>&#64;angeluray</sub> | **61** | 47 | <sub>Venezuela</sub> |
 | 104 | [John Aldana](https://github.com/johnaldana) <sub>&#64;johnaldana</sub> | **61** | 11 | <sub>Venezuela</sub> |
@@ -1286,7 +1286,7 @@
 | 636 | [Nathalie Zambrano](https://github.com/nathievzm) <sub>&#64;nathievzm</sub> | **16** | 9 | <sub>Maracaibo, Zulia, Venezuela</sub> |
 | 637 | [Juan P Márquez](https://github.com/JotaPert) <sub>&#64;JotaPert</sub> | **16** | 4 | <sub>Venezuela, Estado Bolívar, Puer…</sub> |
 | 638 | [Geraldine Barreto](https://github.com/geraldinebc) <sub>&#64;geraldinebc</sub> | **16** | 1 | <sub>Caracas, Venezuela</sub> |
-| 639 | [Alexander A. Ramírez M.](https://github.com/aaramirez) <sub>&#64;aaramirez</sub> | **15** | 253 | <sub>Venezuela</sub> |
+| 639 | [Alexander A. Ramírez M.](https://github.com/aaramirez) <sub>&#64;aaramirez</sub> | **15** | 262 | <sub>Venezuela</sub> |
 | 640 | [Pedro Obando](https://github.com/pedroobando) <sub>&#64;pedroobando</sub> | **15** | 160 | <sub>Venezuela</sub> |
 | 641 | [Felipe Escalona](https://github.com/trilord243) <sub>&#64;trilord243</sub> | **15** | 149 | <sub>Caracas, Venezuela</sub> |
 | 642 | [Alejandro Guerra](https://github.com/aguerrave) <sub>&#64;aguerrave</sub> | **15** | 116 | <sub>Venezuela</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,419 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,418 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

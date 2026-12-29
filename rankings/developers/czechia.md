@@ -312,14 +312,14 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/B4nan"><img src="https://avatars.githubusercontent.com/u/615580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B4nan"><b>Martin Adámek</b></a><br><sub>&#64;B4nan</sub></td>
-<td align="right"><b>541</b></td>
+<td align="right"><b>542</b></td>
 <td align="right">63</td>
 <td><sub>Prague</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/dwelle"><img src="https://avatars.githubusercontent.com/u/5153846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwelle"><b>David Luzar</b></a><br><sub>&#64;dwelle</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">79</td>
 <td><sub>Brno, Czech Republic</sub></td>
 </tr>
@@ -1105,13 +1105,13 @@
 | 463 | [Ondřej Machulda](https://github.com/OndraM) <sub>&#64;OndraM</sub> | **83** | 40 | <sub>Prague, Czech Republic</sub> |
 | 464 | [Tomáš Nekvinda](https://github.com/Tomiinek) <sub>&#64;Tomiinek</sub> | **83** | 34 | <sub>Prague, Czechia</sub> |
 | 465 | [Jan Prochazka](https://github.com/janproch) <sub>&#64;janproch</sub> | **83** | 27 | <sub>Prague, Czech Republic</sub> |
-| 466 | [Jan Hrcek](https://github.com/jhrcek) <sub>&#64;jhrcek</sub> | **82** | 256 | <sub>Brno, Czech Republic</sub> |
-| 467 | [Vladimír Urík](https://github.com/Vladimir-Urik) <sub>&#64;Vladimir-Urik</sub> | **82** | 163 | <sub>Czech Republic</sub> |
-| 468 | [Martin Hujer](https://github.com/mhujer) <sub>&#64;mhujer</sub> | **82** | 130 | <sub>Czech Republic</sub> |
-| 469 | [Kate Miháliková](https://github.com/katemihalikova) <sub>&#64;katemihalikova</sub> | **82** | 64 | <sub>Jablonec nad Nisou, Czechia, EU</sub> |
-| 470 | [Gabriel Gilini](https://github.com/gabrielgilini) <sub>&#64;gabrielgilini</sub> | **82** | 57 | <sub>Prague / Czech Republic</sub> |
-| 471 | [Tomas Krivda](https://github.com/krivdat) <sub>&#64;krivdat</sub> | **82** | 21 | <sub>Prague, Czech Republic</sub> |
-| 472 | [GthiN](https://github.com/GthiN89) <sub>&#64;GthiN89</sub> | **82** | 13 | <sub>Prague</sub> |
+| 466 | [GthiN](https://github.com/GthiN89) <sub>&#64;GthiN89</sub> | **83** | 13 | <sub>Prague</sub> |
+| 467 | [Jan Hrcek](https://github.com/jhrcek) <sub>&#64;jhrcek</sub> | **82** | 256 | <sub>Brno, Czech Republic</sub> |
+| 468 | [Vladimír Urík](https://github.com/Vladimir-Urik) <sub>&#64;Vladimir-Urik</sub> | **82** | 163 | <sub>Czech Republic</sub> |
+| 469 | [Martin Hujer](https://github.com/mhujer) <sub>&#64;mhujer</sub> | **82** | 130 | <sub>Czech Republic</sub> |
+| 470 | [Kate Miháliková](https://github.com/katemihalikova) <sub>&#64;katemihalikova</sub> | **82** | 64 | <sub>Jablonec nad Nisou, Czechia, EU</sub> |
+| 471 | [Gabriel Gilini](https://github.com/gabrielgilini) <sub>&#64;gabrielgilini</sub> | **82** | 57 | <sub>Prague / Czech Republic</sub> |
+| 472 | [Tomas Krivda](https://github.com/krivdat) <sub>&#64;krivdat</sub> | **82** | 21 | <sub>Prague, Czech Republic</sub> |
 | 473 | [Filip Dominec](https://github.com/FilipDominec) <sub>&#64;FilipDominec</sub> | **82** | 0 | <sub>Česká republika</sub> |
 | 474 | [Kamil Dudka](https://github.com/kdudka) <sub>&#64;kdudka</sub> | **81** | 47 | <sub>Brno, Czech Republic</sub> |
 | 475 | [Tomáš Šedovič](https://github.com/tomassedovic) <sub>&#64;tomassedovic</sub> | **81** | 38 | <sub>Brno, Czech Republic</sub> |
@@ -1677,7 +1677,7 @@
 | Pardubice | 3 | ▏ | #199 <a href="https://github.com/nemecek-filip">&#64;nemecek-filip</a> |
 | Česká republika | 3 | ▏ | #301 <a href="https://github.com/voipmonitor">&#64;voipmonitor</a> |
 | Zlín | 3 | ▏ | #346 <a href="https://github.com/AbigiyaTY">&#64;AbigiyaTY</a> |
-| Jablonec nad Nisou | 3 | ▏ | #469 <a href="https://github.com/katemihalikova">&#64;katemihalikova</a> |
+| Jablonec nad Nisou | 3 | ▏ | #470 <a href="https://github.com/katemihalikova">&#64;katemihalikova</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

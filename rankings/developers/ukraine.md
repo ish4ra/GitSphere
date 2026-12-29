@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/mrcrypster"><img src="https://avatars.githubusercontent.com/u/85636145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrcrypster"><b>Denys Golotiuk</b></a><br><sub>&#64;mrcrypster</sub></td>
-<td align="right"><b>621</b></td>
+<td align="right"><b>622</b></td>
 <td align="right">12</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><a href="https://github.com/mervick"><img src="https://avatars.githubusercontent.com/u/2429298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mervick"><b>Andrey Izman</b></a><br><sub>&#64;mervick</sub></td>
 <td align="right"><b>612</b></td>
-<td align="right">243</td>
+<td align="right">244</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
 <tr>
@@ -417,14 +417,14 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/amx122"><img src="https://avatars.githubusercontent.com/u/125684761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amx122"><b>Amx122</b></a><br><sub>&#64;amx122</sub></td>
-<td align="right"><b>578</b></td>
+<td align="right"><b>579</b></td>
 <td align="right">11</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/applewood101"><img src="https://avatars.githubusercontent.com/u/208835507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/applewood101"><b>Olek</b></a><br><sub>&#64;applewood101</sub></td>
-<td align="right"><b>568</b></td>
+<td align="right"><b>569</b></td>
 <td align="right">13</td>
 <td><sub>Zhytomyr, Ukraine</sub></td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/denji"><img src="https://avatars.githubusercontent.com/u/3759759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denji"><b>Denys Denysov</b></a><br><sub>&#64;denji</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">543</td>
 <td><sub>Kyiv, UA</sub></td>
 </tr>
@@ -528,17 +528,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/Top-coin"><img src="https://avatars.githubusercontent.com/u/237757115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Top-coin"><b>Valeriy Kostyuk</b></a><br><sub>&#64;Top-coin</sub></td>
-<td align="right"><b>505</b></td>
-<td align="right">9</td>
-<td><sub>Ukraine</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/SilverFire"><img src="https://avatars.githubusercontent.com/u/4499203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SilverFire"><b>Dmytro Naumenko</b></a><br><sub>&#64;SilverFire</sub></td>
 <td align="right"><b>499</b></td>
 <td align="right">122</td>
 <td><sub>Kyiv, Ukraine</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/Top-coin"><img src="https://avatars.githubusercontent.com/u/237757115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Top-coin"><b>Valeriy Kostyuk</b></a><br><sub>&#64;Top-coin</sub></td>
+<td align="right"><b>499</b></td>
+<td align="right">9</td>
+<td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

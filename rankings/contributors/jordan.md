@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/AliOsm"><img src="https://avatars.githubusercontent.com/u/7662492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliOsm"><b>Ali Hamdi Ali Fadel</b></a><br><sub>&#64;AliOsm · 486 followers</sub></td>
+<td><a href="https://github.com/AliOsm"><img src="https://avatars.githubusercontent.com/u/7662492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliOsm"><b>Ali Hamdi Ali Fadel</b></a><br><sub>&#64;AliOsm · 487 followers</sub></td>
 <td align="right"><b>3,213</b></td>
 <td align="right">2,625</td>
 <td align="right">487</td>
@@ -476,6 +476,15 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/haithamassoli"><img src="https://avatars.githubusercontent.com/u/74528836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haithamassoli"><b>Haitham Assoli</b></a><br><sub>&#64;haithamassoli · 60 followers</sub></td>
+<td align="right"><b>741</b></td>
+<td align="right">640</td>
+<td align="right">45</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/AhmadAL-Quraan"><img src="https://avatars.githubusercontent.com/u/179246124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadAL-Quraan"><b>Ahmad AL-Quraan</b></a><br><sub>&#64;AhmadAL-Quraan · 39 followers</sub></td>
 <td align="right"><b>730</b></td>
 <td align="right">607</td>
@@ -484,7 +493,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/a7mdfre7at"><img src="https://avatars.githubusercontent.com/u/11077771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a7mdfre7at"><b>Ahmad Omar Al-Freihat</b></a><br><sub>&#64;a7mdfre7at · 16 followers</sub></td>
 <td align="right"><b>728</b></td>
 <td align="right">721</td>
@@ -493,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/osamabanihani"><img src="https://avatars.githubusercontent.com/u/127397653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osamabanihani"><b>Osama Banihani</b></a><br><sub>&#64;osamabanihani · 2 followers</sub></td>
 <td align="right"><b>674</b></td>
 <td align="right">634</td>
@@ -502,7 +511,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/shqear93"><img src="https://avatars.githubusercontent.com/u/13157595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shqear93"><b>Khaled AbuShqear</b></a><br><sub>&#64;shqear93 · 23 followers</sub></td>
 <td align="right"><b>672</b></td>
 <td align="right">551</td>
@@ -511,7 +520,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/DiyaAbuZanouneh"><img src="https://avatars.githubusercontent.com/u/325630260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiyaAbuZanouneh"><b>Diya Abu Zanouneh</b></a><br><sub>&#64;DiyaAbuZanouneh · 0 followers</sub></td>
 <td align="right"><b>663</b></td>
 <td align="right">557</td>
@@ -520,22 +529,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/samertall"><img src="https://avatars.githubusercontent.com/u/52387110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samertall"><b>Samer Tallauze</b></a><br><sub>&#64;samertall · 81 followers</sub></td>
 <td align="right"><b>643</b></td>
 <td align="right">561</td>
 <td align="right">21</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/haithamassoli"><img src="https://avatars.githubusercontent.com/u/74528836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haithamassoli"><b>Haitham Assoli</b></a><br><sub>&#64;haithamassoli · 60 followers</sub></td>
-<td align="right"><b>636</b></td>
-<td align="right">533</td>
-<td align="right">45</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -1770,7 +1770,7 @@
 | 5 | [Shadi Naif](https://github.com/shadinaif) <sub>&#64;shadinaif</sub> | **75** | #149 |
 | 6 | [Jaber Jaber](https://github.com/jaberjaber23) <sub>&#64;jaberjaber23</sub> | **52** | #35 |
 | 7 | [Ibrahim Rahhal](https://github.com/Ibrahimrahhal) <sub>&#64;Ibrahimrahhal</sub> | **52** | #135 |
-| 8 | [Diya Abu Zanouneh](https://github.com/DiyaAbuZanouneh) <sub>&#64;DiyaAbuZanouneh</sub> | **47** | #55 |
+| 8 | [Diya Abu Zanouneh](https://github.com/DiyaAbuZanouneh) <sub>&#64;DiyaAbuZanouneh</sub> | **47** | #56 |
 | 9 | [Sahil H. Mobaidin](https://github.com/sahilmob) <sub>&#64;sahilmob</sub> | **38** | #70 |
 | 10 | [Ahmad K. Bawaneh](https://github.com/vegegoku) <sub>&#64;vegegoku</sub> | **37** | #97 |
 
@@ -1798,7 +1798,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,428 discovered developers (1,128 awaiting measurement).
+- **Measured:** 1,300 of 2,445 discovered developers (1,145 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 14 of 106 in round 1.

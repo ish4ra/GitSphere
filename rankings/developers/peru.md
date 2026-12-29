@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/HackUnderway"><img src="https://avatars.githubusercontent.com/u/75584352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HackUnderway"><b>Hack Underway</b></a><br><sub>&#64;HackUnderway</sub></td>
-<td align="right"><b>592</b></td>
+<td align="right"><b>593</b></td>
 <td align="right">46</td>
 <td><sub>Lima - Perú</sub></td>
 </tr>
@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/dcajasn"><img src="https://avatars.githubusercontent.com/u/61527316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcajasn"><b>Riskfolio</b></a><br><sub>&#64;dcajasn</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>568</b></td>
 <td align="right">7</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/goandreus"><img src="https://avatars.githubusercontent.com/u/24356603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goandreus"><b>Andres Chavez</b></a><br><sub>&#64;goandreus</sub></td>
-<td align="right"><b>548</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">157</td>
 <td><sub>Lima - Peru</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,282 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,281 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 8 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

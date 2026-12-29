@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/1v4n4"><img src="https://avatars.githubusercontent.com/u/65791349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1v4n4"><b>1v4n4</b></a><br><sub>&#64;1v4n4</sub></td>
-<td align="right"><b>512</b></td>
+<td align="right"><b>513</b></td>
 <td align="right">32</td>
 <td><sub>Montenegro</sub></td>
 </tr>
@@ -849,8 +849,8 @@
 | 215 | [Aleksandar Dlabač](https://github.com/adlabac) <sub>&#64;adlabac</sub> | **8** | 7 | <sub>Porgorica, Montenegro</sub> |
 | 216 | [Maksimov Viktor](https://github.com/ValorVl) <sub>&#64;ValorVl</sub> | **8** | 6 | <sub>Budva</sub> |
 | 217 | [Vlada Filipova](https://github.com/vladaflo) <sub>&#64;vladaflo</sub> | **8** | 6 | <sub>Montenegro</sub> |
-| 218 | [Niklas Zeidler](https://github.com/Niklas-Zeidler) <sub>&#64;Niklas-Zeidler</sub> | **8** | 5 | <sub>Tivat</sub> |
-| 219 | [Uroš](https://github.com/itssuross) <sub>&#64;itssuross</sub> | **8** | 3 | <sub>Bar, Montenegro</sub> |
+| 218 | [Uroš](https://github.com/itssuross) <sub>&#64;itssuross</sub> | **8** | 5 | <sub>Bar, Montenegro</sub> |
+| 219 | [Niklas Zeidler](https://github.com/Niklas-Zeidler) <sub>&#64;Niklas-Zeidler</sub> | **8** | 5 | <sub>Tivat</sub> |
 | 220 | [Stepan Yudin](https://github.com/stepansib) <sub>&#64;stepansib</sub> | **8** | 3 | <sub>Montenegro</sub> |
 | 221 | [Mirko](https://github.com/mirkojovanovic) <sub>&#64;mirkojovanovic</sub> | **8** | 1 | <sub>Montenegro</sub> |
 | 222 | [Tatjana Vučinić](https://github.com/tatjanavucinic) <sub>&#64;tatjanavucinic</sub> | **8** | 1 | <sub>Montenegro</sub> |

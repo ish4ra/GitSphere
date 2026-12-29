@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/CsarGomez"><img src="https://avatars.githubusercontent.com/u/5133753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CsarGomez"><b>Cesar Gomez</b></a><br><sub>&#64;CsarGomez</sub></td>
-<td align="right"><b>556</b></td>
+<td align="right"><b>557</b></td>
 <td align="right">19</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/NietoDeveloper"><img src="https://avatars.githubusercontent.com/u/135185791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NietoDeveloper"><b>Manuel Nieto</b></a><br><sub>&#64;NietoDeveloper</sub></td>
-<td align="right"><b>506</b></td>
+<td align="right"><b>508</b></td>
 <td align="right">41</td>
 <td><sub>Bogota, Colombia</sub></td>
 </tr>
@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/KillerZeus666"><img src="https://avatars.githubusercontent.com/u/142058319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KillerZeus666"><b>Katheryn Guasca</b></a><br><sub>&#64;KillerZeus666</sub></td>
-<td align="right"><b>481</b></td>
-<td align="right">56</td>
-<td><sub>Bogotá, Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/JuanDMeGon"><img src="https://avatars.githubusercontent.com/u/5510960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanDMeGon"><b>JuanDMeGon</b></a><br><sub>&#64;JuanDMeGon</sub></td>
 <td align="right"><b>478</b></td>
 <td align="right">44</td>
 <td><sub>Medellín, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/KillerZeus666"><img src="https://avatars.githubusercontent.com/u/142058319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KillerZeus666"><b>Katheryn Guasca</b></a><br><sub>&#64;KillerZeus666</sub></td>
+<td align="right"><b>473</b></td>
+<td align="right">56</td>
+<td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -955,11 +955,11 @@
 | 313 | [Daniel Lozano Navas](https://github.com/DLozanoNavas) <sub>&#64;DLozanoNavas</sub> | **99** | 38 | <sub>Medellín, Colombia</sub> |
 | 314 | [YanethMejiaRendon](https://github.com/YanethM) <sub>&#64;YanethM</sub> | **98** | 72 | <sub>Manizales, Caldas. Colombia</sub> |
 | 315 | [Fredy Mena Andrade](https://github.com/xfry) <sub>&#64;xfry</sub> | **98** | 67 | <sub>Quibdó-Colombia</sub> |
-| 316 | [Hector Triana](https://github.com/ht1204) <sub>&#64;ht1204</sub> | **97** | 174 | <sub>Cartagena de Indias, Colombia</sub> |
-| 317 | [Frank David Martínez M](https://github.com/mnesarco) <sub>&#64;mnesarco</sub> | **97** | 64 | <sub>Colombia</sub> |
-| 318 | [José Antonio Chio](https://github.com/imagentleman) <sub>&#64;imagentleman</sub> | **97** | 49 | <sub>Colombia</sub> |
-| 319 | [Mgldvd](https://github.com/Mgldvd) <sub>&#64;Mgldvd</sub> | **97** | 27 | <sub>Colombia</sub> |
-| 320 | [JA&#95;DevAndGames](https://github.com/jadevandgames8518) <sub>&#64;jadevandgames8518</sub> | **97** | 13 | <sub>Bogota</sub> |
+| 316 | [JA&#95;DevAndGames](https://github.com/jadevandgames8518) <sub>&#64;jadevandgames8518</sub> | **98** | 13 | <sub>Bogota</sub> |
+| 317 | [Hector Triana](https://github.com/ht1204) <sub>&#64;ht1204</sub> | **97** | 174 | <sub>Cartagena de Indias, Colombia</sub> |
+| 318 | [Frank David Martínez M](https://github.com/mnesarco) <sub>&#64;mnesarco</sub> | **97** | 64 | <sub>Colombia</sub> |
+| 319 | [José Antonio Chio](https://github.com/imagentleman) <sub>&#64;imagentleman</sub> | **97** | 49 | <sub>Colombia</sub> |
+| 320 | [Mgldvd](https://github.com/Mgldvd) <sub>&#64;Mgldvd</sub> | **97** | 27 | <sub>Colombia</sub> |
 | 321 | [Miguel Nieto](https://github.com/miguelnietoa) <sub>&#64;miguelnietoa</sub> | **96** | 87 | <sub>Colombia</sub> |
 | 322 | [Andrés Botero](https://github.com/botero-dev) <sub>&#64;botero-dev</sub> | **96** | 75 | <sub>Bogotá, Colombia</sub> |
 | 323 | [Carlos Fernando Tovar Ceron](https://github.com/cartovarc) <sub>&#64;cartovarc</sub> | **96** | 68 | <sub>Cali - Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

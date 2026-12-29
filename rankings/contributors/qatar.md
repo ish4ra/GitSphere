@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 941</sub> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 942</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>941</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;143k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>942</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;143k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/QA.json">JSON</a>
 
 </div>
 
@@ -233,6 +233,15 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/aadhilpm"><img src="https://avatars.githubusercontent.com/u/36843795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aadhilpm"><b>Aadhil</b></a><br><sub>&#64;aadhilpm · 15 followers</sub></td>
+<td align="right"><b>784</b></td>
+<td align="right">754</td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/abdulwaarith0"><img src="https://avatars.githubusercontent.com/u/90446405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulwaarith0"><b>Abdulwaarith</b></a><br><sub>&#64;abdulwaarith0 · 75 followers</sub></td>
 <td align="right"><b>762</b></td>
 <td align="right">602</td>
@@ -241,7 +250,7 @@
 <td align="right">52</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/muhammadqazi"><img src="https://avatars.githubusercontent.com/u/86423826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammadqazi"><b>Muhammad Qazi</b></a><br><sub>&#64;muhammadqazi · 60 followers</sub></td>
 <td align="right"><b>760</b></td>
 <td align="right">695</td>
@@ -250,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/aazam-gh"><img src="https://avatars.githubusercontent.com/u/59562284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aazam-gh"><b>Aazam Thakur</b></a><br><sub>&#64;aazam-gh · 24 followers</sub></td>
 <td align="right"><b>755</b></td>
 <td align="right">674</td>
@@ -259,7 +268,7 @@
 <td align="right">30</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/andrewheiss"><img src="https://avatars.githubusercontent.com/u/73663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewheiss"><b>Andrew Heiss</b></a><br><sub>&#64;andrewheiss · 1,233 followers</sub></td>
 <td align="right"><b>737</b></td>
 <td align="right">669</td>
@@ -268,7 +277,7 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/mostafarh72"><img src="https://avatars.githubusercontent.com/u/160255152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostafarh72"><b>MOSI</b></a><br><sub>&#64;mostafarh72 · 0 followers</sub></td>
 <td align="right"><b>715</b></td>
 <td align="right">715</td>
@@ -277,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/shafeehhecker"><img src="https://avatars.githubusercontent.com/u/98475872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shafeehhecker"><b>Muhammed Shafeeh</b></a><br><sub>&#64;shafeehhecker · 2 followers</sub></td>
 <td align="right"><b>707</b></td>
 <td align="right">684</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/elorm116"><img src="https://avatars.githubusercontent.com/u/108437098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elorm116"><b>Anthony</b></a><br><sub>&#64;elorm116 · 12 followers</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">643</td>
@@ -295,22 +304,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/sal0-h"><img src="https://avatars.githubusercontent.com/u/89770629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sal0-h"><b>Salman Hajizada</b></a><br><sub>&#64;sal0-h · 13 followers</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">616</td>
 <td align="right">47</td>
 <td align="right">2</td>
 <td align="right">20</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/aadhilpm"><img src="https://avatars.githubusercontent.com/u/36843795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aadhilpm"><b>Aadhil</b></a><br><sub>&#64;aadhilpm · 15 followers</sub></td>
-<td align="right"><b>688</b></td>
-<td align="right">655</td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–941
+### Ranks 101–942
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1604,7 +1604,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 751–941</b></summary>
+<summary><b>Ranks 751–942</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1788,17 +1788,18 @@
 | 928 | [Mawared Center](https://github.com/Mrd-Center) <sub>&#64;Mrd-Center</sub> | **1** | 0 | 0 | 0 | 0 |
 | 929 | [Sa If](https://github.com/mrsaifali-7898) <sub>&#64;mrsaifali-7898</sub> | **1** | 0 | 0 | 0 | 0 |
 | 930 | [Muammer Benzes](https://github.com/muammerbenzes) <sub>&#64;muammerbenzes</sub> | **1** | 0 | 0 | 0 | 0 |
-| 931 | [Prof. Sameer Mathur](https://github.com/SameerMathur) <sub>&#64;SameerMathur</sub> | **1** | 0 | 0 | 0 | 0 |
-| 932 | [Abdullah Bin Adnan](https://github.com/Abdullah-bin-adnan) <sub>&#64;Abdullah-bin-adnan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 933 | [Rashid](https://github.com/Albader125) <sub>&#64;Albader125</sub> | **1** | 0 | 0 | 0 | 0 |
-| 934 | [ARIF.AV](https://github.com/arif6036) <sub>&#64;arif6036</sub> | **1** | 0 | 0 | 0 | 0 |
-| 935 | [Azeem Anchamparuthi](https://github.com/azeemqf) <sub>&#64;azeemqf</sub> | **1** | 0 | 1 | 0 | 0 |
-| 936 | [Chekib Dgham](https://github.com/chekibdgham) <sub>&#64;chekibdgham</sub> | **1** | 0 | 0 | 0 | 0 |
-| 937 | [Arnold Guingab Mercado](https://github.com/meahkiel) <sub>&#64;meahkiel</sub> | **1** | 0 | 0 | 0 | 0 |
-| 938 | [Munavir](https://github.com/munavirckd) <sub>&#64;munavirckd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 939 | [oaomer](https://github.com/oaomer) <sub>&#64;oaomer</sub> | **1** | 0 | 0 | 0 | 0 |
-| 940 | [Shahana P N](https://github.com/SPN-tech) <sub>&#64;SPN-tech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 941 | [Tejal Chaudhary](https://github.com/tejalchaudhary97) <sub>&#64;tejalchaudhary97</sub> | **1** | 0 | 0 | 0 | 0 |
+| 931 | [Mohammad Nassar](https://github.com/nassarmh-taqat) <sub>&#64;nassarmh-taqat</sub> | **1** | 0 | 0 | 0 | 0 |
+| 932 | [Prof. Sameer Mathur](https://github.com/SameerMathur) <sub>&#64;SameerMathur</sub> | **1** | 0 | 0 | 0 | 0 |
+| 933 | [Abdullah Bin Adnan](https://github.com/Abdullah-bin-adnan) <sub>&#64;Abdullah-bin-adnan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 934 | [Rashid](https://github.com/Albader125) <sub>&#64;Albader125</sub> | **1** | 0 | 0 | 0 | 0 |
+| 935 | [ARIF.AV](https://github.com/arif6036) <sub>&#64;arif6036</sub> | **1** | 0 | 0 | 0 | 0 |
+| 936 | [Azeem Anchamparuthi](https://github.com/azeemqf) <sub>&#64;azeemqf</sub> | **1** | 0 | 1 | 0 | 0 |
+| 937 | [Chekib Dgham](https://github.com/chekibdgham) <sub>&#64;chekibdgham</sub> | **1** | 0 | 0 | 0 | 0 |
+| 938 | [Arnold Guingab Mercado](https://github.com/meahkiel) <sub>&#64;meahkiel</sub> | **1** | 0 | 0 | 0 | 0 |
+| 939 | [Munavir](https://github.com/munavirckd) <sub>&#64;munavirckd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 940 | [oaomer](https://github.com/oaomer) <sub>&#64;oaomer</sub> | **1** | 0 | 0 | 0 | 0 |
+| 941 | [Shahana P N](https://github.com/SPN-tech) <sub>&#64;SPN-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 942 | [Tejal Chaudhary](https://github.com/tejalchaudhary97) <sub>&#64;tejalchaudhary97</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1854,7 +1855,7 @@
 | 7 | [Osama Hasoneh](https://github.com/Osamious) <sub>&#64;Osamious</sub> | **179** | #94 |
 | 8 | [Omar Al Matar](https://github.com/Bewinxed) <sub>&#64;Bewinxed</sub> | **93** | #2 |
 | 9 | [Ahmed Alghali](https://github.com/A7med7x7) <sub>&#64;A7med7x7</sub> | **54** | #17 |
-| 10 | [Abdulwaarith](https://github.com/abdulwaarith0) <sub>&#64;abdulwaarith0</sub> | **52** | #24 |
+| 10 | [Abdulwaarith](https://github.com/abdulwaarith0) <sub>&#64;abdulwaarith0</sub> | **52** | #25 |
 
 </details>
 
@@ -1862,7 +1863,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,436 of 1,458 discovered developers (22 awaiting measurement).
+- **Measured:** 1,437 of 1,458 discovered developers (21 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 21 Dec 2026.

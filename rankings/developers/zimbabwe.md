@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/mrfr8nk"><img src="https://avatars.githubusercontent.com/u/206129473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrfr8nk"><b>𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡</b></a><br><sub>&#64;mrfr8nk</sub></td>
 <td align="right"><b>626</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><sub>Zimbabwe, Harare</sub></td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/KnowledgeSeeker101-bit"><img src="https://avatars.githubusercontent.com/u/102947003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KnowledgeSeeker101-bit"><b>Nyashadzaishe Masvongo</b></a><br><sub>&#64;KnowledgeSeeker101-bit</sub></td>
-<td align="right"><b>476</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">9</td>
 <td><sub>harare Zimbabwe</sub></td>
 </tr>
@@ -862,22 +862,22 @@
 | 228 | [Tawanda M. Nyoni](https://github.com/tmnyoni) <sub>&#64;tmnyoni</sub> | **18** | 22 | <sub>Harare, Zimbabwe</sub> |
 | 229 | [Ezra Anotida Kutsvaira](https://github.com/ezra-kutsvaira) <sub>&#64;ezra-kutsvaira</sub> | **18** | 12 | <sub>Harare</sub> |
 | 230 | [p-enny](https://github.com/p-enny) <sub>&#64;p-enny</sub> | **18** | 3 | <sub>Harare</sub> |
-| 231 | [Joseph Mukorivo](https://github.com/josemukorivo) <sub>&#64;josemukorivo</sub> | **17** | 94 | <sub>Harare, Zimbabwe</sub> |
-| 232 | [Fadzai Mumbariki](https://github.com/FadzaiMumbariki) <sub>&#64;FadzaiMumbariki</sub> | **17** | 87 | <sub>Bulawayo Zimbabwe</sub> |
-| 233 | [Tafara Mafemba](https://github.com/tafaramafemba) <sub>&#64;tafaramafemba</sub> | **17** | 50 | <sub>Harare, Zimbabwe</sub> |
-| 234 | [Leslie Chihwai](https://github.com/Leslie-T-art) <sub>&#64;Leslie-T-art</sub> | **17** | 44 | <sub>Harare, Zimbabwe</sub> |
-| 235 | [Takudzwa A Vafana](https://github.com/taku-zw) <sub>&#64;taku-zw</sub> | **17** | 39 | <sub>Zimbabwe</sub> |
-| 236 | [Keith Rose](https://github.com/wraythezw) <sub>&#64;wraythezw</sub> | **17** | 37 | <sub>Zimbabwe</sub> |
-| 237 | [Shingirai Marandure](https://github.com/Shay-Lassie) <sub>&#64;Shay-Lassie</sub> | **17** | 28 | <sub>Harare, Zimbabwe</sub> |
-| 238 | [Joshua J Smith](https://github.com/XJ76) <sub>&#64;XJ76</sub> | **17** | 20 | <sub>Harare</sub> |
-| 239 | [Cecilia Ndlovu](https://github.com/ceciliaworks) <sub>&#64;ceciliaworks</sub> | **17** | 11 | <sub>Bulawayo,Zimbabwe</sub> |
-| 240 | [Ashbel1](https://github.com/Ashbel1) <sub>&#64;Ashbel1</sub> | **17** | 10 | <sub>Harare Zimbabwe</sub> |
-| 241 | [Brian Mutsau](https://github.com/Brianmutsau) <sub>&#64;Brianmutsau</sub> | **17** | 6 | <sub>Zimbabwe</sub> |
-| 242 | [Kudakwashe Marongedza](https://github.com/Ashemaro) <sub>&#64;Ashemaro</sub> | **17** | 4 | <sub>Bulawayo</sub> |
-| 243 | [Trevor Makausi](https://github.com/iamtreymakzw) <sub>&#64;iamtreymakzw</sub> | **17** | 3 | <sub>Harare</sub> |
-| 244 | [ETM](https://github.com/maunga-et) <sub>&#64;maunga-et</sub> | **17** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 245 | [KUDA &#39;GODDIE&#39; NDEBVU](https://github.com/ndebvugk) <sub>&#64;ndebvugk</sub> | **17** | 1 | <sub>Harare, Zimbabwe</sub> |
-| 246 | [Tinya](https://github.com/maniklem) <sub>&#64;maniklem</sub> | **16** | 160 | <sub>Zimbabwe</sub> |
+| 231 | [Tinya](https://github.com/maniklem) <sub>&#64;maniklem</sub> | **17** | 160 | <sub>Zimbabwe</sub> |
+| 232 | [Joseph Mukorivo](https://github.com/josemukorivo) <sub>&#64;josemukorivo</sub> | **17** | 94 | <sub>Harare, Zimbabwe</sub> |
+| 233 | [Fadzai Mumbariki](https://github.com/FadzaiMumbariki) <sub>&#64;FadzaiMumbariki</sub> | **17** | 87 | <sub>Bulawayo Zimbabwe</sub> |
+| 234 | [Tafara Mafemba](https://github.com/tafaramafemba) <sub>&#64;tafaramafemba</sub> | **17** | 50 | <sub>Harare, Zimbabwe</sub> |
+| 235 | [Leslie Chihwai](https://github.com/Leslie-T-art) <sub>&#64;Leslie-T-art</sub> | **17** | 44 | <sub>Harare, Zimbabwe</sub> |
+| 236 | [Takudzwa A Vafana](https://github.com/taku-zw) <sub>&#64;taku-zw</sub> | **17** | 39 | <sub>Zimbabwe</sub> |
+| 237 | [Keith Rose](https://github.com/wraythezw) <sub>&#64;wraythezw</sub> | **17** | 37 | <sub>Zimbabwe</sub> |
+| 238 | [Shingirai Marandure](https://github.com/Shay-Lassie) <sub>&#64;Shay-Lassie</sub> | **17** | 28 | <sub>Harare, Zimbabwe</sub> |
+| 239 | [Joshua J Smith](https://github.com/XJ76) <sub>&#64;XJ76</sub> | **17** | 20 | <sub>Harare</sub> |
+| 240 | [Cecilia Ndlovu](https://github.com/ceciliaworks) <sub>&#64;ceciliaworks</sub> | **17** | 11 | <sub>Bulawayo,Zimbabwe</sub> |
+| 241 | [Ashbel1](https://github.com/Ashbel1) <sub>&#64;Ashbel1</sub> | **17** | 10 | <sub>Harare Zimbabwe</sub> |
+| 242 | [Brian Mutsau](https://github.com/Brianmutsau) <sub>&#64;Brianmutsau</sub> | **17** | 6 | <sub>Zimbabwe</sub> |
+| 243 | [Kudakwashe Marongedza](https://github.com/Ashemaro) <sub>&#64;Ashemaro</sub> | **17** | 4 | <sub>Bulawayo</sub> |
+| 244 | [Trevor Makausi](https://github.com/iamtreymakzw) <sub>&#64;iamtreymakzw</sub> | **17** | 3 | <sub>Harare</sub> |
+| 245 | [ETM](https://github.com/maunga-et) <sub>&#64;maunga-et</sub> | **17** | 2 | <sub>Harare, Zimbabwe</sub> |
+| 246 | [KUDA &#39;GODDIE&#39; NDEBVU](https://github.com/ndebvugk) <sub>&#64;ndebvugk</sub> | **17** | 1 | <sub>Harare, Zimbabwe</sub> |
 | 247 | [Anesu Kenneth Ndoro](https://github.com/Anesu1) <sub>&#64;Anesu1</sub> | **16** | 101 | <sub>Bulawayo, Zimbabwe</sub> |
 | 248 | [chmod-777](https://github.com/chmod-777) <sub>&#64;chmod-777</sub> | **16** | 92 | <sub>Zimbabwe</sub> |
 | 249 | [Kingsley Zuze](https://github.com/justkingsley) <sub>&#64;justkingsley</sub> | **16** | 45 | <sub>Zimbabwe</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,090 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,089 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

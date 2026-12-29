@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/janbodnar"><img src="https://avatars.githubusercontent.com/u/16985640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janbodnar"><b>Jan Bodnar</b></a><br><sub>&#64;janbodnar</sub></td>
 <td align="right"><b>566</b></td>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><sub>Bratislava</sub></td>
 </tr>
 <tr>
@@ -999,7 +999,7 @@
 | 357 | [Peter Novotníček](https://github.com/novotnicek) <sub>&#64;novotnicek</sub> | **27** | 20 | <sub>Bratislava</sub> |
 | 358 | [s3n0](https://github.com/s3n0) <sub>&#64;s3n0</sub> | **27** | 17 | <sub>Slovakia</sub> |
 | 359 | [trupici](https://github.com/trupici) <sub>&#64;trupici</sub> | **27** | 7 | <sub>Slovakia</sub> |
-| 360 | [Ahmed Al Hafoudh](https://github.com/alhafoudh) <sub>&#64;alhafoudh</sub> | **26** | 144 | <sub>Bratislava, Slovakia</sub> |
+| 360 | [Ahmed Al Hafoudh](https://github.com/alhafoudh) <sub>&#64;alhafoudh</sub> | **26** | 146 | <sub>Bratislava, Slovakia</sub> |
 | 361 | [Jozef Rebjak](https://github.com/jozefrebjak) <sub>&#64;jozefrebjak</sub> | **26** | 79 | <sub>Slovakia</sub> |
 | 362 | [Tony Tkáčik](https://github.com/tonydamage) <sub>&#64;tonydamage</sub> | **26** | 78 | <sub>Bratislava, Slovakia</sub> |
 | 363 | [Michal Slovík](https://github.com/Mishco) <sub>&#64;Mishco</sub> | **26** | 77 | <sub>Slovakia</sub> |
@@ -1558,9 +1558,9 @@
 | 900 | [Stano Pekarovič](https://github.com/stano-pekarovic) <sub>&#64;stano-pekarovic</sub> | **10** | 27 | <sub>Slovakia</sub> |
 | 901 | [Vadym Popovych](https://github.com/vadympop) <sub>&#64;vadympop</sub> | **10** | 27 | <sub>Bratislava</sub> |
 | 902 | [Lukas Kiss](https://github.com/lukaskiss222) <sub>&#64;lukaskiss222</sub> | **10** | 26 | <sub>Slovakia</sub> |
-| 903 | [Tony Koval](https://github.com/tonykoval) <sub>&#64;tonykoval</sub> | **10** | 25 | <sub>Slovakia</sub> |
-| 904 | [kragleh](https://github.com/kragleh) <sub>&#64;kragleh</sub> | **10** | 24 | <sub>Slovakia</sub> |
-| 905 | [Ivan Laushkin](https://github.com/laushkin1) <sub>&#64;laushkin1</sub> | **10** | 24 | <sub>Slovakia</sub> |
+| 903 | [Ivan Laushkin](https://github.com/laushkin1) <sub>&#64;laushkin1</sub> | **10** | 25 | <sub>Slovakia</sub> |
+| 904 | [Tony Koval](https://github.com/tonykoval) <sub>&#64;tonykoval</sub> | **10** | 25 | <sub>Slovakia</sub> |
+| 905 | [kragleh](https://github.com/kragleh) <sub>&#64;kragleh</sub> | **10** | 24 | <sub>Slovakia</sub> |
 | 906 | [Anatoliy Kotsur](https://github.com/abecko47) <sub>&#64;abecko47</sub> | **10** | 21 | <sub>Bratislava, Slovakia</sub> |
 | 907 | [Samuel Šoltys](https://github.com/samuel-soltys) <sub>&#64;samuel-soltys</sub> | **10** | 21 | <sub>Bratislava, Slovakia</sub> |
 | 908 | [Tomas Varga](https://github.com/tomasvarga) <sub>&#64;tomasvarga</sub> | **10** | 21 | <sub>Slovakia</sub> |

@@ -375,8 +375,8 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/Islam412"><img src="https://avatars.githubusercontent.com/u/125691487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam412"><b>Islam Hamdy</b></a><br><sub>&#64;Islam412</sub></td>
-<td align="right"><b>600</b></td>
-<td align="right">76</td>
+<td align="right"><b>592</b></td>
+<td align="right">75</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
@@ -396,44 +396,44 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/MahmoudEsmail404"><img src="https://avatars.githubusercontent.com/u/39523200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahmoudEsmail404"><b>Mahmoud Esmail</b></a><br><sub>&#64;MahmoudEsmail404</sub></td>
-<td align="right"><b>574</b></td>
+<td align="right"><b>575</b></td>
 <td align="right">18</td>
 <td><sub>Nasr City, Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/SaraKhamisMostafa"><img src="https://avatars.githubusercontent.com/u/120996428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaraKhamisMostafa"><b>Sara Khamis Mostafa</b></a><br><sub>&#64;SaraKhamisMostafa</sub></td>
-<td align="right"><b>572</b></td>
-<td align="right">37</td>
-<td><sub>Giza, Egypt</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/alash3al"><img src="https://avatars.githubusercontent.com/u/3078292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alash3al"><b>Mohammed Al Ashaal</b></a><br><sub>&#64;alash3al</sub></td>
 <td align="right"><b>570</b></td>
 <td align="right">249</td>
 <td><sub>Hurghada, Red Sea, Egypt</sub></td>
 </tr>
 <tr>
+<td align="right">56</td>
+<td><a href="https://github.com/SaraKhamisMostafa"><img src="https://avatars.githubusercontent.com/u/120996428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaraKhamisMostafa"><b>Sara Khamis Mostafa</b></a><br><sub>&#64;SaraKhamisMostafa</sub></td>
+<td align="right"><b>567</b></td>
+<td align="right">37</td>
+<td><sub>Giza, Egypt</sub></td>
+</tr>
+<tr>
 <td align="right">57</td>
 <td><a href="https://github.com/SamDozer"><img src="https://avatars.githubusercontent.com/u/77494584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamDozer"><b>Hossam</b></a><br><sub>&#64;SamDozer</sub></td>
-<td align="right"><b>540</b></td>
+<td align="right"><b>541</b></td>
 <td align="right">28</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yshalsager"><b>Youssif Shaaban Alsager</b></a><br><sub>&#64;yshalsager</sub></td>
-<td align="right"><b>539</b></td>
-<td align="right">133</td>
-<td><sub>Cairo, Egypt</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/amrbashir"><img src="https://avatars.githubusercontent.com/u/48618675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amrbashir"><b>Amr Bashir</b></a><br><sub>&#64;amrbashir</sub></td>
 <td align="right"><b>539</b></td>
 <td align="right">46</td>
 <td><sub>Egypt</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yshalsager"><b>Youssif Shaaban Alsager</b></a><br><sub>&#64;yshalsager</sub></td>
+<td align="right"><b>538</b></td>
+<td align="right">133</td>
+<td><sub>Cairo, Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/SoftEng-Islam"><img src="https://avatars.githubusercontent.com/u/142545372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoftEng-Islam"><b>Islam Ahmed</b></a><br><sub>&#64;SoftEng-Islam</sub></td>
-<td align="right"><b>486</b></td>
-<td align="right">84</td>
-<td><sub>Egypt</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/MennaSayed46"><img src="https://avatars.githubusercontent.com/u/167047195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MennaSayed46"><b>Menna Sayed</b></a><br><sub>&#64;MennaSayed46</sub></td>
 <td align="right"><b>485</b></td>
 <td align="right">29</td>
 <td><sub>Giza,Egypt</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/SoftEng-Islam"><img src="https://avatars.githubusercontent.com/u/142545372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoftEng-Islam"><b>Islam Ahmed</b></a><br><sub>&#64;SoftEng-Islam</sub></td>
+<td align="right"><b>482</b></td>
+<td align="right">84</td>
+<td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -846,9 +846,9 @@
 | 212 | [Aziza Helmy](https://github.com/AzizaHelmy) <sub>&#64;AzizaHelmy</sub> | **219** | 78 | <sub>Giza,Egypt</sub> |
 | 213 | [Shalaby](https://github.com/Shalaby-VBS) <sub>&#64;Shalaby-VBS</sub> | **218** | 79 | <sub>Egypt</sub> |
 | 214 | [Ibrahim Abou Elenein](https://github.com/aboueleyes) <sub>&#64;aboueleyes</sub> | **218** | 36 | <sub>Cairo</sub> |
-| 215 | [Sara Ibrahim](https://github.com/Sara-ibrahiim) <sub>&#64;Sara-ibrahiim</sub> | **217** | 27 | <sub>Egypt</sub> |
-| 216 | [3xploit](https://github.com/3xploit666) <sub>&#64;3xploit666</sub> | **217** | 16 | <sub>cairo</sub> |
-| 217 | [KHALED MOHAMED FATHALLAH](https://github.com/THEKINGSTAR) <sub>&#64;THEKINGSTAR</sub> | **216** | 104 | <sub>Alexandria, EGYPT</sub> |
+| 215 | [KHALED MOHAMED FATHALLAH](https://github.com/THEKINGSTAR) <sub>&#64;THEKINGSTAR</sub> | **217** | 104 | <sub>Alexandria, EGYPT</sub> |
+| 216 | [Sara Ibrahim](https://github.com/Sara-ibrahiim) <sub>&#64;Sara-ibrahiim</sub> | **217** | 27 | <sub>Egypt</sub> |
+| 217 | [3xploit](https://github.com/3xploit666) <sub>&#64;3xploit666</sub> | **217** | 16 | <sub>cairo</sub> |
 | 218 | [Nada Badawy](https://github.com/NadaBadawyFathy) <sub>&#64;NadaBadawyFathy</sub> | **216** | 74 | <sub>Beni Suef - Egypt</sub> |
 | 219 | [Zeyad](https://github.com/zeyadetman) <sub>&#64;zeyadetman</sub> | **213** | 48 | <sub>Egypt</sub> |
 | 220 | [Shaza Ali](https://github.com/shazaaly) <sub>&#64;shazaaly</sub> | **212** | 93 | <sub>Egypt</sub> |
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Cairo | 288 | ████████ | #1 <a href="https://github.com/AbdeenM">&#64;AbdeenM</a> |
 | Alexandria | 62 | █▊ | #11 <a href="https://github.com/YoussefMoHlemyAlpha">&#64;YoussefMoHlemyAlpha</a> |
-| Giza | 35 | █ | #55 <a href="https://github.com/SaraKhamisMostafa">&#64;SaraKhamisMostafa</a> |
+| Giza | 35 | █ | #56 <a href="https://github.com/SaraKhamisMostafa">&#64;SaraKhamisMostafa</a> |
 | Mansoura | 12 | ▍ | #33 <a href="https://github.com/SaadAbdElGhaffar">&#64;SaadAbdElGhaffar</a> |
 | Ismailia | 11 | ▎ | #284 <a href="https://github.com/3bsalam-1">&#64;3bsalam-1</a> |
 | Cairo-Egypt | 8 | ▎ | #155 <a href="https://github.com/mokhtarmramadan">&#64;mokhtarmramadan</a> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

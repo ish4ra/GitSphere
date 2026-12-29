@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/august-rainn-dev"><img src="https://avatars.githubusercontent.com/u/121974333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/august-rainn-dev"><b>august rainn</b></a><br><sub>&#64;august-rainn-dev</sub></td>
-<td align="right"><b>527</b></td>
+<td align="right"><b>526</b></td>
 <td align="right">0</td>
 <td><sub>Myanmar</sub></td>
 </tr>
@@ -605,24 +605,24 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/thanthtooaung-coding"><img src="https://avatars.githubusercontent.com/u/148937860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thanthtooaung-coding"><b>Thant Htoo Aung</b></a><br><sub>&#64;thanthtooaung-coding</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">206</td>
-<td><sub>Yangon, Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/YeMyoAung"><img src="https://avatars.githubusercontent.com/u/26484667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YeMyoAung"><b>Ye Myo Aung</b></a><br><sub>&#64;YeMyoAung</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">56</td>
 <td><sub>Myanmar/Mandalay</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/isaaclk91207-oss"><img src="https://avatars.githubusercontent.com/u/259761622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaaclk91207-oss"><b>Isaac&#95;CODE</b></a><br><sub>&#64;isaaclk91207-oss</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">27</td>
 <td><sub>Yangon,Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/thanthtooaung-coding"><img src="https://avatars.githubusercontent.com/u/148937860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thanthtooaung-coding"><b>Thant Htoo Aung</b></a><br><sub>&#64;thanthtooaung-coding</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">206</td>
+<td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -1547,8 +1547,8 @@
 | 889 | [Thwin Khant Oo](https://github.com/2-lazyyyy) <sub>&#64;2-lazyyyy</sub> | **8** | 22 | <sub>Hlaing Township, Yangon, Myanmar</sub> |
 | 890 | [faerylay](https://github.com/faerylay) <sub>&#64;faerylay</sub> | **8** | 21 | <sub>Yangon, Myanmar</sub> |
 | 891 | [Min Thant Tun](https://github.com/FightaHackathon) <sub>&#64;FightaHackathon</sub> | **8** | 21 | <sub>Yangon-Myanmar</sub> |
-| 892 | [Nay Nyein Chan](https://github.com/naynyeinchan) <sub>&#64;naynyeinchan</sub> | **8** | 20 | <sub>Yangon, Myanmar</sub> |
-| 893 | [Nikobaby](https://github.com/yekokozaw) <sub>&#64;yekokozaw</sub> | **8** | 20 | <sub>Myanmar</sub> |
+| 892 | [Nikobaby](https://github.com/yekokozaw) <sub>&#64;yekokozaw</sub> | **8** | 21 | <sub>Myanmar</sub> |
+| 893 | [Nay Nyein Chan](https://github.com/naynyeinchan) <sub>&#64;naynyeinchan</sub> | **8** | 20 | <sub>Yangon, Myanmar</sub> |
 | 894 | [Ko Htun](https://github.com/kohtun386) <sub>&#64;kohtun386</sub> | **8** | 19 | <sub>Myanmar</sub> |
 | 895 | [Nyan Linn Htet](https://github.com/NyanLH123) <sub>&#64;NyanLH123</sub> | **8** | 19 | <sub>Yangon, Myanmar</sub> |
 | 896 | [Htet Arkar Kyaw](https://github.com/A-C0der) <sub>&#64;A-C0der</sub> | **8** | 18 | <sub>Myanmar</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,336 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,335 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 67 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

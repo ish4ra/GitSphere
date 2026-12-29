@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>200</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>200</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>22 Dec 2025</b> to <b>22 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>29 Dec 2025</b> to <b>29 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/PhilDL"><img src="https://avatars.githubusercontent.com/u/4941205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhilDL"><b>Philippe L&#39;ATTENTION</b></a><br><sub>&#64;PhilDL · 67 followers</sub></td>
-<td align="right"><b>3,583</b></td>
-<td align="right">1,963</td>
-<td align="right">539</td>
+<td align="right"><b>3,743</b></td>
+<td align="right">1,992</td>
+<td align="right">554</td>
 <td align="right">41</td>
-<td align="right">1,040</td>
+<td align="right">1,156</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -1045,7 +1045,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Julien Metral](https://github.com/jubasse) <sub>&#64;jubasse</sub> | **911** | #3 |
-| 🥈 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **539** | #1 |
+| 🥈 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **554** | #1 |
 | 🥉 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **297** | #2 |
 | 4 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **183** | #11 |
 | 5 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **179** | #9 |
@@ -1080,7 +1080,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **1,040** | #1 |
+| 🥇 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **1,156** | #1 |
 | 🥈 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **390** | #2 |
 | 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **184** | #20 |
 | 4 | [Lucien Rivière](https://github.com/Say-Goodbi) <sub>&#64;Say-Goodbi</sub> | **66** | #37 |

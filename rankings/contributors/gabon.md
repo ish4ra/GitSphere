@@ -431,18 +431,18 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/MLRAleader"><img src="https://avatars.githubusercontent.com/u/44190680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MLRAleader"><b>Axel</b></a><br><sub>&#64;MLRAleader · 5 followers</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">41</td>
+<td><a href="https://github.com/franckyessouba-ai"><img src="https://avatars.githubusercontent.com/u/228495284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franckyessouba-ai"><b>franckyessouba-ai</b></a><br><sub>&#64;franckyessouba-ai · 0 followers</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">45</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/franckyessouba-ai"><img src="https://avatars.githubusercontent.com/u/228495284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franckyessouba-ai"><b>franckyessouba-ai</b></a><br><sub>&#64;franckyessouba-ai · 0 followers</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">45</td>
+<td><a href="https://github.com/MLRAleader"><img src="https://avatars.githubusercontent.com/u/44190680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MLRAleader"><b>Axel</b></a><br><sub>&#64;MLRAleader · 5 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">38</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

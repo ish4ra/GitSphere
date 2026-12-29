@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/eddo4life"><img src="https://avatars.githubusercontent.com/u/92237004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddo4life"><b>Boaz E.C Theodoris</b></a><br><sub>&#64;eddo4life</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">30</td>
-<td><sub>Delmas, Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/transitiondigitale"><img src="https://avatars.githubusercontent.com/u/12866576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/transitiondigitale"><b>&#64;Transition Digitale</b></a><br><sub>&#64;transitiondigitale</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td><sub>Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/eddo4life"><img src="https://avatars.githubusercontent.com/u/92237004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddo4life"><b>Boaz E.C Theodoris</b></a><br><sub>&#64;eddo4life</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">30</td>
+<td><sub>Delmas, Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -1447,7 +1447,7 @@
 | :-- | --: | :-- | :-- |
 | Port-au-Prince | 103 | ████████ | #2 <a href="https://github.com/didierganthier">&#64;didierganthier</a> |
 | Port au Prince | 16 | █▎ | #77 <a href="https://github.com/kervensorima">&#64;kervensorima</a> |
-| Delmas | 8 | ▋ | #32 <a href="https://github.com/eddo4life">&#64;eddo4life</a> |
+| Delmas | 8 | ▋ | #33 <a href="https://github.com/eddo4life">&#64;eddo4life</a> |
 | Cap-Haitien | 7 | ▌ | #211 <a href="https://github.com/Oursoil">&#64;Oursoil</a> |
 | Cap-Haïtien | 6 | ▌ | #34 <a href="https://github.com/dolphfi">&#64;dolphfi</a> |
 | petion-ville | 6 | ▌ | #78 <a href="https://github.com/valfranceau">&#64;valfranceau</a> |

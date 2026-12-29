@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/Mohva-kira"><img src="https://avatars.githubusercontent.com/u/41686904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohva-kira"><b>Tandjigora Mohamed</b></a><br><sub>&#64;Mohva-kira</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>

@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Kamkara007"><img src="https://avatars.githubusercontent.com/u/137407723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kamkara007"><b>Kam kara</b></a><br><sub>&#64;Kamkara007 · 5 followers</sub></td>
-<td align="right"><b>1,746</b></td>
-<td align="right">901</td>
-<td align="right">763</td>
+<td align="right"><b>1,791</b></td>
+<td align="right">923</td>
+<td align="right">782</td>
 <td align="right">0</td>
 <td align="right">42</td>
 </tr>
@@ -395,15 +395,6 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/Cism-Ch"><img src="https://avatars.githubusercontent.com/u/189040549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cism-Ch"><b>Ismael Ch. Coulibaly</b></a><br><sub>&#64;Cism-Ch · 0 followers</sub></td>
-<td align="right"><b>539</b></td>
-<td align="right">514</td>
-<td align="right">8</td>
-<td align="right">3</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/daniel10027"><img src="https://avatars.githubusercontent.com/u/47211214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daniel10027"><b>Jean Marie Daniel Vianney Guedegbe</b></a><br><sub>&#64;daniel10027 · 23 followers</sub></td>
 <td align="right"><b>529</b></td>
 <td align="right">471</td>
@@ -412,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/mmddevs"><img src="https://avatars.githubusercontent.com/u/204372489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmddevs"><b>MMD.Dev</b></a><br><sub>&#64;mmddevs · 4 followers</sub></td>
 <td align="right"><b>518</b></td>
 <td align="right">480</td>
@@ -421,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Youngyz1"><img src="https://avatars.githubusercontent.com/u/226617539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Youngyz1"><b>Godwill</b></a><br><sub>&#64;Youngyz1 · 8 followers</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">482</td>
@@ -430,7 +421,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/marcaureln"><img src="https://avatars.githubusercontent.com/u/12394791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcaureln"><b>Alex N&#39;Guessan</b></a><br><sub>&#64;marcaureln · 24 followers</sub></td>
 <td align="right"><b>506</b></td>
 <td align="right">459</td>
@@ -439,7 +430,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/Draymondo"><img src="https://avatars.githubusercontent.com/u/167997928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Draymondo"><b>Draymondo</b></a><br><sub>&#64;Draymondo · 1 followers</sub></td>
 <td align="right"><b>485</b></td>
 <td align="right">461</td>
@@ -448,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/itsketii"><img src="https://avatars.githubusercontent.com/u/260279161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsketii"><b>Kouadio Ketsia Marie-Aude Affoua</b></a><br><sub>&#64;itsketii · 25 followers</sub></td>
 <td align="right"><b>477</b></td>
 <td align="right">410</td>
@@ -457,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/lambirou"><img src="https://avatars.githubusercontent.com/u/1428556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lambirou"><b>Roland Edi</b></a><br><sub>&#64;lambirou · 10 followers</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">433</td>
@@ -466,13 +457,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/davidagoua"><img src="https://avatars.githubusercontent.com/u/19231696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidagoua"><b>David Christian Agoua</b></a><br><sub>&#64;davidagoua · 20 followers</sub></td>
 <td align="right"><b>473</b></td>
 <td align="right">450</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/Cism-Ch"><img src="https://avatars.githubusercontent.com/u/189040549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cism-Ch"><b>Ismael Ch. Coulibaly</b></a><br><sub>&#64;Cism-Ch · 0 followers</sub></td>
+<td align="right"><b>472</b></td>
+<td align="right">452</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -1868,7 +1868,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Kam kara](https://github.com/Kamkara007) <sub>&#64;Kamkara007</sub> | **763** | #9 |
+| 🥇 | [Kam kara](https://github.com/Kamkara007) <sub>&#64;Kamkara007</sub> | **782** | #9 |
 | 🥈 | [Hassane Dao](https://github.com/daohassane) <sub>&#64;daohassane</sub> | **708** | #10 |
 | 🥉 | [Houssene Dao](https://github.com/houssenedao) <sub>&#64;houssenedao</sub> | **706** | #13 |
 | 4 | [Landry Stéphane Yapi](https://github.com/Moriah12783) <sub>&#64;Moriah12783</sub> | **455** | #5 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,447 of 1,750 discovered developers (303 awaiting measurement).
+- **Measured:** 1,447 of 1,748 discovered developers (301 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 137 of 151 in round 1.

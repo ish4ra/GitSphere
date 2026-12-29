@@ -934,20 +934,20 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Mohamed Papa Diarra](https://github.com/gitmpd) <sub>&#64;gitmpd</sub> | **41** | 38 | 1 | 0 | 0 |
-| 102 | [BLVCK](https://github.com/BLACKHACK00223) <sub>&#64;BLACKHACK00223</sub> | **41** | 37 | 3 | 0 | 0 |
-| 103 | [adibanoor](https://github.com/buttadiba) <sub>&#64;buttadiba</sub> | **40** | 34 | 0 | 0 | 0 |
-| 104 | [Gando](https://github.com/MagdiCompute) <sub>&#64;MagdiCompute</sub> | **40** | 34 | 0 | 0 | 0 |
-| 105 | [Alhadji Alassane Dicko](https://github.com/Hadji-gid) <sub>&#64;Hadji-gid</sub> | **39** | 36 | 0 | 0 | 0 |
-| 106 | [sorysissoko](https://github.com/sorysissoko) <sub>&#64;sorysissoko</sub> | **39** | 35 | 0 | 0 | 0 |
-| 107 | [Younoussa Gassama](https://github.com/Younoussagassama-rgb) <sub>&#64;Younoussagassama-rgb</sub> | **39** | 31 | 0 | 0 | 0 |
-| 108 | [Moussa S](https://github.com/moussascamara10) <sub>&#64;moussascamara10</sub> | **38** | 36 | 0 | 0 | 0 |
-| 109 | [Mohamed Traore](https://github.com/Moh0401) <sub>&#64;Moh0401</sub> | **38** | 31 | 1 | 0 | 0 |
-| 110 | [Aboubacar](https://github.com/abbgoesghost) <sub>&#64;abbgoesghost</sub> | **38** | 30 | 3 | 0 | 0 |
-| 111 | [ikaruz050309](https://github.com/ikaruz050309) <sub>&#64;ikaruz050309</sub> | **37** | 34 | 0 | 0 | 0 |
-| 112 | [Mamoutou Yalcouyé](https://github.com/MoutouBoys) <sub>&#64;MoutouBoys</sub> | **36** | 33 | 0 | 0 | 0 |
-| 113 | [Aboubacar Togola](https://github.com/Aboubakrh) <sub>&#64;Aboubakrh</sub> | **36** | 25 | 4 | 0 | 0 |
-| 114 | [Mady CAMARA](https://github.com/madymadesc) <sub>&#64;madymadesc</sub> | **35** | 30 | 4 | 0 | 0 |
+| 101 | [Mady CAMARA](https://github.com/madymadesc) <sub>&#64;madymadesc</sub> | **42** | 37 | 4 | 0 | 0 |
+| 102 | [Mohamed Papa Diarra](https://github.com/gitmpd) <sub>&#64;gitmpd</sub> | **41** | 38 | 1 | 0 | 0 |
+| 103 | [BLVCK](https://github.com/BLACKHACK00223) <sub>&#64;BLACKHACK00223</sub> | **41** | 37 | 3 | 0 | 0 |
+| 104 | [adibanoor](https://github.com/buttadiba) <sub>&#64;buttadiba</sub> | **40** | 34 | 0 | 0 | 0 |
+| 105 | [Gando](https://github.com/MagdiCompute) <sub>&#64;MagdiCompute</sub> | **40** | 34 | 0 | 0 | 0 |
+| 106 | [Alhadji Alassane Dicko](https://github.com/Hadji-gid) <sub>&#64;Hadji-gid</sub> | **39** | 36 | 0 | 0 | 0 |
+| 107 | [sorysissoko](https://github.com/sorysissoko) <sub>&#64;sorysissoko</sub> | **39** | 35 | 0 | 0 | 0 |
+| 108 | [Younoussa Gassama](https://github.com/Younoussagassama-rgb) <sub>&#64;Younoussagassama-rgb</sub> | **39** | 31 | 0 | 0 | 0 |
+| 109 | [Moussa S](https://github.com/moussascamara10) <sub>&#64;moussascamara10</sub> | **38** | 36 | 0 | 0 | 0 |
+| 110 | [Mohamed Traore](https://github.com/Moh0401) <sub>&#64;Moh0401</sub> | **38** | 31 | 1 | 0 | 0 |
+| 111 | [Aboubacar](https://github.com/abbgoesghost) <sub>&#64;abbgoesghost</sub> | **38** | 30 | 3 | 0 | 0 |
+| 112 | [ikaruz050309](https://github.com/ikaruz050309) <sub>&#64;ikaruz050309</sub> | **37** | 34 | 0 | 0 | 0 |
+| 113 | [Mamoutou Yalcouyé](https://github.com/MoutouBoys) <sub>&#64;MoutouBoys</sub> | **36** | 33 | 0 | 0 | 0 |
+| 114 | [Aboubacar Togola](https://github.com/Aboubakrh) <sub>&#64;Aboubakrh</sub> | **36** | 25 | 4 | 0 | 0 |
 | 115 | [Ibrahima Fadiga](https://github.com/fadiga) <sub>&#64;fadiga</sub> | **34** | 34 | 0 | 0 | 0 |
 | 116 | [Abdoulaye](https://github.com/Abdoulaye-T) <sub>&#64;Abdoulaye-T</sub> | **34** | 26 | 6 | 0 | 0 |
 | 117 | [Sekou Ouologuem](https://github.com/Sekououolo) <sub>&#64;Sekououolo</sub> | **33** | 28 | 0 | 0 | 0 |

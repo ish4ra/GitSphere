@@ -881,21 +881,21 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/everestp"><img src="https://avatars.githubusercontent.com/u/145990676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/everestp"><b>Everest Paudel</b></a><br><sub>&#64;everestp · 31 followers</sub></td>
-<td align="right"><b>904</b></td>
-<td align="right">850</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/ChandanShakya"><img src="https://avatars.githubusercontent.com/u/70548117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChandanShakya"><b>Chandan Shakya</b></a><br><sub>&#64;ChandanShakya · 41 followers</sub></td>
 <td align="right"><b>897</b></td>
 <td align="right">811</td>
 <td align="right">24</td>
 <td align="right">15</td>
 <td align="right">19</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/everestp"><img src="https://avatars.githubusercontent.com/u/145990676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/everestp"><b>Everest Paudel</b></a><br><sub>&#64;everestp · 32 followers</sub></td>
+<td align="right"><b>864</b></td>
+<td align="right">814</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -1071,17 +1071,17 @@
 | 235 | [Binod Prasad Joshi](https://github.com/Binod231) <sub>&#64;Binod231</sub> | **374** | 349 | 2 | 0 | 0 |
 | 236 | [Bikram Tuladhar](https://github.com/bikramtuladhar) <sub>&#64;bikramtuladhar</sub> | **374** | 254 | 59 | 0 | 49 |
 | 237 | [Dipesh Luitel](https://github.com/dipeshluitel) <sub>&#64;dipeshluitel</sub> | **373** | 350 | 0 | 0 | 0 |
-| 238 | [k1shor](https://github.com/k1shor) <sub>&#64;k1shor</sub> | **372** | 328 | 0 | 0 | 0 |
-| 239 | [khemraj saud](https://github.com/Khemrajsaud) <sub>&#64;Khemrajsaud</sub> | **371** | 330 | 4 | 0 | 0 |
-| 240 | [Sudan Khadka](https://github.com/sudankdk) <sub>&#64;sudankdk</sub> | **369** | 288 | 65 | 0 | 0 |
-| 241 | [Binit Ghimire](https://github.com/TheBinitGhimire) <sub>&#64;TheBinitGhimire</sub> | **366** | 366 | 0 | 0 | 0 |
-| 242 | [Saurav Adhikari](https://github.com/n3rdkid) <sub>&#64;n3rdkid</sub> | **365** | 364 | 0 | 0 | 0 |
-| 243 | [Er. Prasiddha Khadka](https://github.com/PrasiddhaKhadka) <sub>&#64;PrasiddhaKhadka</sub> | **365** | 329 | 0 | 0 | 0 |
-| 244 | [Amit Pant](https://github.com/amitpant7) <sub>&#64;amitpant7</sub> | **363** | 358 | 1 | 0 | 0 |
-| 245 | [Aadarsha Dhakal](https://github.com/aadarshadhakalg) <sub>&#64;aadarshadhakalg</sub> | **362** | 138 | 2 | 0 | 218 |
-| 246 | [Siddhant Bhattarai](https://github.com/siddhantbhattarai) <sub>&#64;siddhantbhattarai</sub> | **360** | 325 | 1 | 0 | 0 |
-| 247 | [Ayush Bhattarai](https://github.com/aaxyat) <sub>&#64;aaxyat</sub> | **359** | 309 | 7 | 0 | 2 |
-| 248 | [Sarad Gajurel](https://github.com/ictsolved) <sub>&#64;ictsolved</sub> | **356** | 347 | 0 | 0 | 0 |
+| 238 | [khemraj saud](https://github.com/Khemrajsaud) <sub>&#64;Khemrajsaud</sub> | **371** | 330 | 4 | 0 | 0 |
+| 239 | [Sudan Khadka](https://github.com/sudankdk) <sub>&#64;sudankdk</sub> | **369** | 288 | 65 | 0 | 0 |
+| 240 | [Binit Ghimire](https://github.com/TheBinitGhimire) <sub>&#64;TheBinitGhimire</sub> | **366** | 366 | 0 | 0 | 0 |
+| 241 | [Saurav Adhikari](https://github.com/n3rdkid) <sub>&#64;n3rdkid</sub> | **365** | 364 | 0 | 0 | 0 |
+| 242 | [Er. Prasiddha Khadka](https://github.com/PrasiddhaKhadka) <sub>&#64;PrasiddhaKhadka</sub> | **365** | 329 | 0 | 0 | 0 |
+| 243 | [Amit Pant](https://github.com/amitpant7) <sub>&#64;amitpant7</sub> | **363** | 358 | 1 | 0 | 0 |
+| 244 | [Aadarsha Dhakal](https://github.com/aadarshadhakalg) <sub>&#64;aadarshadhakalg</sub> | **362** | 138 | 2 | 0 | 218 |
+| 245 | [Siddhant Bhattarai](https://github.com/siddhantbhattarai) <sub>&#64;siddhantbhattarai</sub> | **360** | 325 | 1 | 0 | 0 |
+| 246 | [Ayush Bhattarai](https://github.com/aaxyat) <sub>&#64;aaxyat</sub> | **359** | 309 | 7 | 0 | 2 |
+| 247 | [Sarad Gajurel](https://github.com/ictsolved) <sub>&#64;ictsolved</sub> | **356** | 347 | 0 | 0 | 0 |
+| 248 | [k1shor](https://github.com/k1shor) <sub>&#64;k1shor</sub> | **356** | 314 | 0 | 0 | 0 |
 | 249 | [Chasseur Agace(Ajay Dahal)](https://github.com/chasseuragace) <sub>&#64;chasseuragace</sub> | **355** | 329 | 1 | 0 | 2 |
 | 250 | [Pankaj Basnet](https://github.com/pankaj-basnet) <sub>&#64;pankaj-basnet</sub> | **355** | 281 | 34 | 0 | 4 |
 
@@ -1907,7 +1907,7 @@
 | 🥇 | [Ajam](https://github.com/Azathothas) <sub>&#64;Azathothas</sub> | **1,546** | #1 |
 | 🥈 | [Aditya Thebe](https://github.com/adityathebe) <sub>&#64;adityathebe</sub> | **358** | #12 |
 | 🥉 | [Sailesh Dahal](https://github.com/saileshbro) <sub>&#64;saileshbro</sub> | **220** | #157 |
-| 4 | [Aadarsha Dhakal](https://github.com/aadarshadhakalg) <sub>&#64;aadarshadhakalg</sub> | **218** | #245 |
+| 4 | [Aadarsha Dhakal](https://github.com/aadarshadhakalg) <sub>&#64;aadarshadhakalg</sub> | **218** | #244 |
 | 5 | [Lusan Sapkota](https://github.com/Lusan-sapkota) <sub>&#64;Lusan-sapkota</sub> | **208** | #44 |
 | 6 | [Safal Piya](https://github.com/mrsafalpiya) <sub>&#64;mrsafalpiya</sub> | **200** | #42 |
 | 7 | [Anand Shah](https://github.com/nomobuilds) <sub>&#64;nomobuilds</sub> | **158** | #203 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,390 of 2,488 discovered developers (1,098 awaiting measurement).
+- **Measured:** 1,390 of 2,487 discovered developers (1,097 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

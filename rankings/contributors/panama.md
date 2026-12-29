@@ -494,19 +494,19 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/javierhr1"><img src="https://avatars.githubusercontent.com/u/103051804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javierhr1"><b>Javier Hernandez</b></a><br><sub>&#64;javierhr1 · 2 followers</sub></td>
-<td align="right"><b>500</b></td>
-<td align="right">373</td>
-<td align="right">122</td>
+<td><a href="https://github.com/fvalerii"><img src="https://avatars.githubusercontent.com/u/187387128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fvalerii"><b>Fabrizio Valerii</b></a><br><sub>&#64;fvalerii · 0 followers</sub></td>
+<td align="right"><b>499</b></td>
+<td align="right">483</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/fvalerii"><img src="https://avatars.githubusercontent.com/u/187387128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fvalerii"><b>Fabrizio Valerii</b></a><br><sub>&#64;fvalerii · 0 followers</sub></td>
-<td align="right"><b>499</b></td>
-<td align="right">483</td>
-<td align="right">0</td>
+<td><a href="https://github.com/javierhr1"><img src="https://avatars.githubusercontent.com/u/103051804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javierhr1"><b>Javier Hernandez</b></a><br><sub>&#64;javierhr1 · 2 followers</sub></td>
+<td align="right"><b>495</b></td>
+<td align="right">370</td>
+<td align="right">121</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -994,8 +994,8 @@
 | 158 | [Andres Solenzal](https://github.com/asolenzal) <sub>&#64;asolenzal</sub> | **121** | 119 | 0 | 0 | 0 |
 | 159 | [its.&#95;xluix](https://github.com/x-lui-x-16) <sub>&#64;x-lui-x-16</sub> | **121** | 119 | 0 | 0 | 0 |
 | 160 | [Edwin Rivera](https://github.com/edwin00741-cell) <sub>&#64;edwin00741-cell</sub> | **121** | 113 | 1 | 0 | 0 |
-| 161 | [Johat A.](https://github.com/JohatTech) <sub>&#64;JohatTech</sub> | **121** | 107 | 0 | 0 | 0 |
-| 162 | [Hector Rodriguez](https://github.com/hroddev) <sub>&#64;hroddev</sub> | **119** | 107 | 7 | 0 | 0 |
+| 161 | [Hector Rodriguez](https://github.com/hroddev) <sub>&#64;hroddev</sub> | **121** | 109 | 7 | 0 | 0 |
+| 162 | [Johat A.](https://github.com/JohatTech) <sub>&#64;JohatTech</sub> | **121** | 107 | 0 | 0 | 0 |
 | 163 | [Nabil Aparicio](https://github.com/nabilAparicio) <sub>&#64;nabilAparicio</sub> | **118** | 117 | 0 | 0 | 0 |
 | 164 | [Anyelo Benavides](https://github.com/Dev-Anyelo) <sub>&#64;Dev-Anyelo</sub> | **118** | 114 | 1 | 0 | 0 |
 | 165 | [MatosDev](https://github.com/matosdev25) <sub>&#64;matosdev25</sub> | **118** | 102 | 1 | 0 | 0 |

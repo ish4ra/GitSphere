@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/rishi-latchmepersad"><img src="https://avatars.githubusercontent.com/u/27012723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rishi-latchmepersad"><b>Rishi Latchmepersad</b></a><br><sub>&#64;rishi-latchmepersad · 2 followers</sub></td>
-<td align="right"><b>450</b></td>
-<td align="right">405</td>
+<td align="right"><b>445</b></td>
+<td align="right">400</td>
 <td align="right">21</td>
 <td align="right">0</td>
 <td align="right">21</td>

@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/artemnovichkov"><img src="https://avatars.githubusercontent.com/u/5051597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemnovichkov"><b>Artem Novichkov</b></a><br><sub>&#64;artemnovichkov</sub></td>
 <td align="right"><b>621</b></td>
-<td align="right">229</td>
+<td align="right">231</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/andreikhromushin"><img src="https://avatars.githubusercontent.com/u/101836717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreikhromushin"><b>Andrei Khromushin</b></a><br><sub>&#64;andreikhromushin</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>510</b></td>
 <td align="right">4</td>
 <td><sub>Kazakhstan, Astana</sub></td>
 </tr>
@@ -748,9 +748,9 @@
 | 114 | [Emil Zulufov (ezIT)](https://github.com/itsezlife) <sub>&#64;itsezlife</sub> | **70** | 28 | <sub>Kazakstan</sub> |
 | 115 | [Thatskriptkid](https://github.com/thatskriptkid) <sub>&#64;thatskriptkid</sub> | **70** | 24 | <sub>Kazakhstan</sub> |
 | 116 | [Safar Isaev](https://github.com/SafarSoFar) <sub>&#64;SafarSoFar</sub> | **69** | 36 | <sub>Kazakhstan</sub> |
-| 117 | [Kory](https://github.com/Koryandr) <sub>&#64;Koryandr</sub> | **68** | 8 | <sub>Kazakhstan</sub> |
-| 118 | [Vladimir Fibe](https://github.com/VladimirFibe) <sub>&#64;VladimirFibe</sub> | **67** | 171 | <sub>Kazakhstan</sub> |
-| 119 | [4DA](https://github.com/4DA) <sub>&#64;4DA</sub> | **67** | 51 | <sub>Kazakhstan</sub> |
+| 117 | [4DA](https://github.com/4DA) <sub>&#64;4DA</sub> | **68** | 51 | <sub>Kazakhstan</sub> |
+| 118 | [Kory](https://github.com/Koryandr) <sub>&#64;Koryandr</sub> | **68** | 8 | <sub>Kazakhstan</sub> |
+| 119 | [Vladimir Fibe](https://github.com/VladimirFibe) <sub>&#64;VladimirFibe</sub> | **67** | 171 | <sub>Kazakhstan</sub> |
 | 120 | [Almas Adilbek](https://github.com/mixdesign) <sub>&#64;mixdesign</sub> | **67** | 0 | <sub>Qazaqstan, Almaty</sub> |
 | 121 | [Ilyas Zhuanyshev](https://github.com/ilyasgalacticos) <sub>&#64;ilyasgalacticos</sub> | **66** | 79 | <sub>Almaty, Kazakhstan</sub> |
 | 122 | [Sultan Orazbayev](https://github.com/SultanOrazbayev) <sub>&#64;SultanOrazbayev</sub> | **66** | 68 | <sub>Kazakhstan</sub> |
@@ -811,7 +811,7 @@
 | 177 | [Zhassulan Zhussupov](https://github.com/zhzhussupovkz) <sub>&#64;zhzhussupovkz</sub> | **46** | 84 | <sub>Kazakhstan</sub> |
 | 178 | [Aryn](https://github.com/arynyklas) <sub>&#64;arynyklas</sub> | **46** | 53 | <sub>🇰🇿 Kazakhstan</sub> |
 | 179 | [ItsJesewe](https://github.com/Jesewe) <sub>&#64;Jesewe</sub> | **46** | 14 | <sub>Kazakhstan</sub> |
-| 180 | [Berkut Karlibay](https://github.com/indicozy) <sub>&#64;indicozy</sub> | **45** | 67 | <sub>Astana, Kazakhstan</sub> |
+| 180 | [Berkut Karlibay](https://github.com/indicozy) <sub>&#64;indicozy</sub> | **45** | 55 | <sub>Astana, Kazakhstan</sub> |
 | 181 | [Denis Dyakov](https://github.com/d2r2) <sub>&#64;d2r2</sub> | **45** | 39 | <sub>Almaty, Kazakhstan</sub> |
 | 182 | [Aitugan](https://github.com/Aitugan) <sub>&#64;Aitugan</sub> | **45** | 29 | <sub>Almaty, Kazakhstan</sub> |
 | 183 | [Akhmetov Anuar](https://github.com/An4ik) <sub>&#64;An4ik</sub> | **45** | 21 | <sub>Kazakhstan/ Almaty</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,458 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,456 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 15 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

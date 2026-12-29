@@ -242,10 +242,10 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/sofijacom"><img src="https://avatars.githubusercontent.com/u/107557749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sofijacom"><b>Sofiya</b></a><br><sub>&#64;sofijacom · 38 followers</sub></td>
-<td align="right"><b>3,827</b></td>
-<td align="right">3,703</td>
-<td align="right">8</td>
+<td><a href="https://github.com/sofijacom"><img src="https://avatars.githubusercontent.com/u/107557749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sofijacom"><b>Sofiya</b></a><br><sub>&#64;sofijacom · 37 followers</sub></td>
+<td align="right"><b>3,810</b></td>
+<td align="right">3,680</td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">14</td>
 </tr>
@@ -1302,9 +1302,9 @@
 | 458 | [Maxim Korotkov](https://github.com/ProjectMutilation) <sub>&#64;ProjectMutilation</sub> | **156** | 72 | 59 | 3 | 2 |
 | 459 | [Yuriy Rogachev](https://github.com/otzhora) <sub>&#64;otzhora</sub> | **155** | 149 | 1 | 0 | 0 |
 | 460 | [kostia7alania](https://github.com/kostia7alania) <sub>&#64;kostia7alania</sub> | **155** | 90 | 51 | 0 | 1 |
-| 461 | [mirocow](https://github.com/Mirocow) <sub>&#64;Mirocow</sub> | **153** | 137 | 0 | 0 | 0 |
-| 462 | [Dmitriy](https://github.com/DeKaN) <sub>&#64;DeKaN</sub> | **153** | 114 | 2 | 28 | 7 |
-| 463 | [Marat Khusnetdinov](https://github.com/khusnetdinov) <sub>&#64;khusnetdinov</sub> | **152** | 143 | 0 | 0 | 0 |
+| 461 | [Dmitriy](https://github.com/DeKaN) <sub>&#64;DeKaN</sub> | **153** | 114 | 2 | 28 | 7 |
+| 462 | [Marat Khusnetdinov](https://github.com/khusnetdinov) <sub>&#64;khusnetdinov</sub> | **152** | 143 | 0 | 0 | 0 |
+| 463 | [mirocow](https://github.com/Mirocow) <sub>&#64;Mirocow</sub> | **152** | 137 | 0 | 0 | 0 |
 | 464 | [Ivan Lukyanets](https://github.com/1vank1n) <sub>&#64;1vank1n</sub> | **151** | 121 | 13 | 0 | 10 |
 | 465 | [Pavel Derendyaev](https://github.com/dddpaul) <sub>&#64;dddpaul</sub> | **149** | 126 | 5 | 0 | 1 |
 | 466 | [Alexey Gutyansky](https://github.com/AlexixRugis) <sub>&#64;AlexixRugis</sub> | **149** | 112 | 25 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,324 of 2,500 discovered developers (1,176 awaiting measurement).
+- **Measured:** 1,324 of 2,499 discovered developers (1,175 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 200 in round 1.

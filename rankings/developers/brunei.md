@@ -757,8 +757,8 @@
 | 123 | [Oreki Kyou](https://github.com/orekikyou) <sub>&#64;orekikyou</sub> | **1** | 11 | <sub>Brunei Darussalam</sub> |
 | 124 | [Syahmi Rahim](https://github.com/syahmirahims) <sub>&#64;syahmirahims</sub> | **1** | 10 | <sub>Brunei</sub> |
 | 125 | [Arif Salleh](https://github.com/arifdev67) <sub>&#64;arifdev67</sub> | **1** | 8 | <sub>Brunei</sub> |
-| 126 | [Muhammad Syahmi](https://github.com/MuhdSyahmi1) <sub>&#64;MuhdSyahmi1</sub> | **1** | 7 | <sub>Brunei Darussalam</sub> |
-| 127 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **1** | 7 | <sub>Brunei</sub> |
+| 126 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **1** | 8 | <sub>Brunei</sub> |
+| 127 | [Muhammad Syahmi](https://github.com/MuhdSyahmi1) <sub>&#64;MuhdSyahmi1</sub> | **1** | 7 | <sub>Brunei Darussalam</sub> |
 | 128 | [Scarliere](https://github.com/scarliere) <sub>&#64;scarliere</sub> | **1** | 7 | <sub>Brunei</sub> |
 | 129 | [Thong Tao Zhen](https://github.com/soraleous) <sub>&#64;soraleous</sub> | **1** | 7 | <sub>Brunei</sub> |
 | 130 | [Wafiy Damit](https://github.com/wafiyphd) <sub>&#64;wafiyphd</sub> | **1** | 7 | <sub>Brunei</sub> |

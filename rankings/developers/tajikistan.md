@@ -1492,14 +1492,14 @@
 | 834 | [Isfandiyor Ashurov](https://github.com/ashurovCode) <sub>&#64;ashurovCode</sub> | **0** | 11 | <sub>Tajikistan</sub> |
 | 835 | [HEXA](https://github.com/faridunshakarbekov001-dev) <sub>&#64;faridunshakarbekov001-dev</sub> | **0** | 11 | <sub>Dushanbe/Tajikistan</sub> |
 | 836 | [Farrukh](https://github.com/FarrukhSh) <sub>&#64;FarrukhSh</sub> | **0** | 11 | <sub>Dushanbe, Tajikistan</sub> |
-| 837 | [Suhrob Azimov](https://github.com/MrSuhrob) <sub>&#64;MrSuhrob</sub> | **0** | 11 | <sub>Tajikistan, Khujand, Sharq stre…</sub> |
-| 838 | [nazriev farrukhjon](https://github.com/nazrievfarrukhjon) <sub>&#64;nazrievfarrukhjon</sub> | **0** | 11 | <sub>tajikistan dushanbe</sub> |
-| 839 | [natalya](https://github.com/nota999999999-max) <sub>&#64;nota999999999-max</sub> | **0** | 11 | <sub>Dushanbe</sub> |
-| 840 | [Somonjon Saidov](https://github.com/farrfoor98-spec) <sub>&#64;farrfoor98-spec</sub> | **0** | 10 | <sub>Dushanbe</sub> |
-| 841 | [d1or](https://github.com/isfandiyortjk) <sub>&#64;isfandiyortjk</sub> | **0** | 10 | <sub>Tajikistan,Khujand</sub> |
-| 842 | [Mukeem](https://github.com/k1msanoff) <sub>&#64;k1msanoff</sub> | **0** | 10 | <sub>Tajikistan</sub> |
-| 843 | [komilov](https://github.com/komilov-edu) <sub>&#64;komilov-edu</sub> | **0** | 10 | <sub>c.Dushanbe Tajikistan</sub> |
-| 844 | [Komron Juraev](https://github.com/Komr0n) <sub>&#64;Komr0n</sub> | **0** | 10 | <sub>Tajikistan,Khujand</sub> |
+| 837 | [Komron Juraev](https://github.com/Komr0n) <sub>&#64;Komr0n</sub> | **0** | 11 | <sub>Tajikistan,Khujand</sub> |
+| 838 | [Suhrob Azimov](https://github.com/MrSuhrob) <sub>&#64;MrSuhrob</sub> | **0** | 11 | <sub>Tajikistan, Khujand, Sharq stre…</sub> |
+| 839 | [nazriev farrukhjon](https://github.com/nazrievfarrukhjon) <sub>&#64;nazrievfarrukhjon</sub> | **0** | 11 | <sub>tajikistan dushanbe</sub> |
+| 840 | [natalya](https://github.com/nota999999999-max) <sub>&#64;nota999999999-max</sub> | **0** | 11 | <sub>Dushanbe</sub> |
+| 841 | [Somonjon Saidov](https://github.com/farrfoor98-spec) <sub>&#64;farrfoor98-spec</sub> | **0** | 10 | <sub>Dushanbe</sub> |
+| 842 | [d1or](https://github.com/isfandiyortjk) <sub>&#64;isfandiyortjk</sub> | **0** | 10 | <sub>Tajikistan,Khujand</sub> |
+| 843 | [Mukeem](https://github.com/k1msanoff) <sub>&#64;k1msanoff</sub> | **0** | 10 | <sub>Tajikistan</sub> |
+| 844 | [komilov](https://github.com/komilov-edu) <sub>&#64;komilov-edu</sub> | **0** | 10 | <sub>c.Dushanbe Tajikistan</sub> |
 | 845 | [lakimov-ban](https://github.com/lakimov-ban) <sub>&#64;lakimov-ban</sub> | **0** | 10 | <sub>Tajikistan, Khujand</sub> |
 | 846 | [Max](https://github.com/pretendermax95) <sub>&#64;pretendermax95</sub> | **0** | 10 | <sub>Tajikistan</sub> |
 | 847 | [Nazir Abdulloev](https://github.com/abdulloev-n) <sub>&#64;abdulloev-n</sub> | **0** | 9 | <sub>Tajikistan, Khujand</sub> |

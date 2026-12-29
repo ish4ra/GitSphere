@@ -122,24 +122,24 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/MerdanDev"><img src="https://avatars.githubusercontent.com/u/70772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerdanDev"><b>Merdan Atamyradow</b></a><br><sub>&#64;MerdanDev</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">22</td>
-<td><sub>Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/ArthurAtamuradov"><img src="https://avatars.githubusercontent.com/u/59565277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArthurAtamuradov"><b>Artur Atamuradov</b></a><br><sub>&#64;ArthurAtamuradov</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">25</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/realmeylisdev"><img src="https://avatars.githubusercontent.com/u/53417906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realmeylisdev"><b>Meylis</b></a><br><sub>&#64;realmeylisdev</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">108</td>
 <td><sub>Ashgabat</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/MerdanDev"><img src="https://avatars.githubusercontent.com/u/70772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerdanDev"><b>Merdan Atamyradow</b></a><br><sub>&#64;MerdanDev</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">22</td>
+<td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

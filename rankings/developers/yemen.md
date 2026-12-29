@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/AbdulrhmanBashammmakh"><img src="https://avatars.githubusercontent.com/u/73081256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulrhmanBashammmakh"><b>AB238</b></a><br><sub>&#64;AbdulrhmanBashammmakh</sub></td>
-<td align="right"><b>593</b></td>
+<td align="right"><b>587</b></td>
 <td align="right">50</td>
 <td><sub>Sanaa Yemen</sub></td>
 </tr>
@@ -1205,7 +1205,7 @@
 | 555 | [Emad Al-Hammadi](https://github.com/Emad-Alhammadi-Github) <sub>&#64;Emad-Alhammadi-Github</sub> | **6** | 11 | <sub>Yemen Sana&#39;a</sub> |
 | 556 | [Eng. Osama maaodhah](https://github.com/eng-osm) <sub>&#64;eng-osm</sub> | **6** | 11 | <sub>Yemen</sub> |
 | 557 | [Marwan Abdullah](https://github.com/mrwan-1) <sub>&#64;mrwan-1</sub> | **6** | 11 | <sub>Yemen , Sanaa</sub> |
-| 558 | [Ahmed AL-jbri](https://github.com/al-jbri) <sub>&#64;al-jbri</sub> | **6** | 10 | <sub>Yemen/aden</sub> |
+| 558 | [Ahmed Al-jbri](https://github.com/aljbridev) <sub>&#64;aljbridev</sub> | **6** | 10 | <sub>Yemen/Aden</sub> |
 | 559 | [Ezz El-Din Al-Muliki](https://github.com/eizmecha) <sub>&#64;eizmecha</sub> | **6** | 10 | <sub>Yemen</sub> |
 | 560 | [M7.Saeed ✦](https://github.com/M7Saeed4) <sub>&#64;M7Saeed4</sub> | **6** | 10 | <sub>Yemen</sub> |
 | 561 | [Saif Mohsen](https://github.com/Saifmaiadin) <sub>&#64;Saifmaiadin</sub> | **6** | 10 | <sub>Yemen</sub> |

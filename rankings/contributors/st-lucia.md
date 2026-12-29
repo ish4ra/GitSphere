@@ -143,20 +143,20 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/EdselEdward"><img src="https://avatars.githubusercontent.com/u/324449400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdselEdward"><b>Edsel Glen Edward</b></a><br><sub>&#64;EdselEdward · 0 followers</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">63</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/johnsBeharry"><img src="https://avatars.githubusercontent.com/u/183140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsBeharry"><b>Johns Beharry</b></a><br><sub>&#64;johnsBeharry · 140 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">51</td>
 <td align="right">6</td>
 <td align="right">3</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/EdselEdward"><img src="https://avatars.githubusercontent.com/u/324449400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdselEdward"><b>Edsel Glen Edward</b></a><br><sub>&#64;EdselEdward · 0 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">51</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -787,7 +787,7 @@
 | 4 | [Denver Du Boulay](https://github.com/keedsslu758) <sub>&#64;keedsslu758</sub> | **18** | #6 |
 | 5 | [Angad Singh](https://github.com/Pendu1699) <sub>&#64;Pendu1699</sub> | **10** | #13 |
 | 6 | [Calixte](https://github.com/Calixte-Williams) <sub>&#64;Calixte-Williams</sub> | **8** | #18 |
-| 7 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **6** | #14 |
+| 7 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **6** | #15 |
 | 8 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **4** | #17 |
 | 9 | [wilsonwolf](https://github.com/wilsonwolf) <sub>&#64;wilsonwolf</sub> | **2** | #21 |
 | 10 | [H](https://github.com/n0dal) <sub>&#64;n0dal</sub> | **1** | #7 |
@@ -801,7 +801,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **174** | #8 |
 | 🥈 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **3** | #5 |
-| 🥉 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **3** | #14 |
+| 🥉 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **3** | #15 |
 
 </details>
 

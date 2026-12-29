@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;882k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;887k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IL.json">JSON</a>
 
 </div>
 
@@ -44,6 +44,15 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/tupe12334"><img src="https://avatars.githubusercontent.com/u/61761153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tupe12334"><b>Ofek Gabay</b></a><br><sub>&#64;tupe12334 · 33 followers</sub></td>
+<td align="right"><b>22,327</b></td>
+<td align="right">14,168</td>
+<td align="right">3,475</td>
+<td align="right">1,663</td>
+<td align="right">2,977</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/oferchen"><img src="https://avatars.githubusercontent.com/u/2673257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oferchen"><b>Ofer Chen</b></a><br><sub>&#64;oferchen · 53 followers</sub></td>
 <td align="right"><b>18,948</b></td>
 <td align="right">12,282</td>
@@ -52,7 +61,7 @@
 <td align="right">486</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/palmoni5"><img src="https://avatars.githubusercontent.com/u/216508796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/palmoni5"><b>palmoni5</b></a><br><sub>&#64;palmoni5 · 57 followers</sub></td>
 <td align="right"><b>18,466</b></td>
 <td align="right">14,960</td>
@@ -61,22 +70,13 @@
 <td align="right">195</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/elie222"><img src="https://avatars.githubusercontent.com/u/3090527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elie222"><b>Elie Steinbock</b></a><br><sub>&#64;elie222 · 3,292 followers</sub></td>
 <td align="right"><b>18,306</b></td>
 <td align="right">10,599</td>
 <td align="right">7,487</td>
 <td align="right">76</td>
 <td align="right">119</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/tupe12334"><img src="https://avatars.githubusercontent.com/u/61761153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tupe12334"><b>Ofek Gabay</b></a><br><sub>&#64;tupe12334 · 32 followers</sub></td>
-<td align="right"><b>16,524</b></td>
-<td align="right">11,131</td>
-<td align="right">3,043</td>
-<td align="right">477</td>
-<td align="right">1,854</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -1868,16 +1868,16 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Elie Steinbock](https://github.com/elie222) <sub>&#64;elie222</sub> | **7,487** | #5 |
+| 🥇 | [Elie Steinbock](https://github.com/elie222) <sub>&#64;elie222</sub> | **7,487** | #6 |
 | 🥈 | [Etan Heyman](https://github.com/EtanHey) <sub>&#64;EtanHey</sub> | **6,724** | #2 |
-| 🥉 | [Ofer Chen](https://github.com/oferchen) <sub>&#64;oferchen</sub> | **6,167** | #3 |
+| 🥉 | [Ofer Chen](https://github.com/oferchen) <sub>&#64;oferchen</sub> | **6,167** | #4 |
 | 4 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **4,257** | #8 |
 | 5 | [Noam Stolero](https://github.com/noamsto) <sub>&#64;noamsto</sub> | **3,536** | #15 |
-| 6 | [Shay Palachy-Affek](https://github.com/shaypal5) <sub>&#64;shaypal5</sub> | **3,321** | #24 |
-| 7 | [Ronen Mars](https://github.com/RonenMars) <sub>&#64;RonenMars</sub> | **3,304** | #19 |
-| 8 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **3,300** | #20 |
-| 9 | [Alexander Akait](https://github.com/alexander-akait) <sub>&#64;alexander-akait</sub> | **3,187** | #22 |
-| 10 | [Ofek Gabay](https://github.com/tupe12334) <sub>&#64;tupe12334</sub> | **3,043** | #6 |
+| 6 | [Ofek Gabay](https://github.com/tupe12334) <sub>&#64;tupe12334</sub> | **3,475** | #3 |
+| 7 | [Shay Palachy-Affek](https://github.com/shaypal5) <sub>&#64;shaypal5</sub> | **3,321** | #24 |
+| 8 | [Ronen Mars](https://github.com/RonenMars) <sub>&#64;RonenMars</sub> | **3,304** | #19 |
+| 9 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **3,300** | #20 |
+| 10 | [Alexander Akait](https://github.com/alexander-akait) <sub>&#64;alexander-akait</sub> | **3,187** | #22 |
 
 </details>
 
@@ -1887,15 +1887,15 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Israel Fruchter](https://github.com/fruch) <sub>&#64;fruch</sub> | **1,789** | #38 |
-| 🥈 | [Shay Levy](https://github.com/thecode) <sub>&#64;thecode</sub> | **1,411** | #84 |
-| 🥉 | [Alexander Akait](https://github.com/alexander-akait) <sub>&#64;alexander-akait</sub> | **1,317** | #22 |
-| 4 | [Guy Korland](https://github.com/gkorland) <sub>&#64;gkorland</sub> | **1,252** | #29 |
-| 5 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **1,233** | #20 |
-| 6 | [Barak Bar Orion](https://github.com/barakb) <sub>&#64;barakb</sub> | **987** | #51 |
-| 7 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **735** | #8 |
-| 8 | [Chayim Refael Friedman](https://github.com/ChayimFriedman2) <sub>&#64;ChayimFriedman2</sub> | **732** | #50 |
-| 9 | [Roman Gershman](https://github.com/romange) <sub>&#64;romange</sub> | **732** | #102 |
-| 10 | [Avi Kivity](https://github.com/avikivity) <sub>&#64;avikivity</sub> | **582** | #99 |
+| 🥈 | [Ofek Gabay](https://github.com/tupe12334) <sub>&#64;tupe12334</sub> | **1,663** | #3 |
+| 🥉 | [Shay Levy](https://github.com/thecode) <sub>&#64;thecode</sub> | **1,411** | #84 |
+| 4 | [Alexander Akait](https://github.com/alexander-akait) <sub>&#64;alexander-akait</sub> | **1,317** | #22 |
+| 5 | [Guy Korland](https://github.com/gkorland) <sub>&#64;gkorland</sub> | **1,252** | #29 |
+| 6 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **1,233** | #20 |
+| 7 | [Barak Bar Orion](https://github.com/barakb) <sub>&#64;barakb</sub> | **987** | #51 |
+| 8 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **735** | #8 |
+| 9 | [Chayim Refael Friedman](https://github.com/ChayimFriedman2) <sub>&#64;ChayimFriedman2</sub> | **732** | #50 |
+| 10 | [Roman Gershman](https://github.com/romange) <sub>&#64;romange</sub> | **732** | #102 |
 
 </details>
 
@@ -1906,10 +1906,10 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Alon Fliess](https://github.com/alonf) <sub>&#64;alonf</sub> | **4,119** | #14 |
 | 🥈 | [Noam Stolero](https://github.com/noamsto) <sub>&#64;noamsto</sub> | **3,166** | #15 |
-| 🥉 | [Tamir Dresher](https://github.com/tamirdresher) <sub>&#64;tamirdresher</sub> | **2,899** | #37 |
-| 4 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **2,575** | #8 |
-| 5 | [Oleg Kossoy](https://github.com/kossoy) <sub>&#64;kossoy</sub> | **1,856** | #7 |
-| 6 | [Ofek Gabay](https://github.com/tupe12334) <sub>&#64;tupe12334</sub> | **1,854** | #6 |
+| 🥉 | [Ofek Gabay](https://github.com/tupe12334) <sub>&#64;tupe12334</sub> | **2,977** | #3 |
+| 4 | [Tamir Dresher](https://github.com/tamirdresher) <sub>&#64;tamirdresher</sub> | **2,899** | #37 |
+| 5 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **2,575** | #8 |
+| 6 | [Oleg Kossoy](https://github.com/kossoy) <sub>&#64;kossoy</sub> | **1,856** | #7 |
 | 7 | [Pavel Ravvich](https://github.com/PavelRavvich) <sub>&#64;PavelRavvich</sub> | **962** | #40 |
 | 8 | [Etan Heyman](https://github.com/EtanHey) <sub>&#64;EtanHey</sub> | **957** | #2 |
 | 9 | [Daniel Sionov](https://github.com/Danielsio) <sub>&#64;Danielsio</sub> | **933** | #74 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,368 of 2,484 discovered developers (1,116 awaiting measurement).
+- **Measured:** 1,368 of 2,498 discovered developers (1,130 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

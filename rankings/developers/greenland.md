@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../greenland.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 173</sub> | <a href="../contributors/greenland.md">🔥<br><sub>Contributors</sub><br><sub>🟢 52</sub></a> |
+| <a href="../greenland.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 178</sub> | <a href="../contributors/greenland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 54</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>178</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GL.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/aantoooon"><img src="https://avatars.githubusercontent.com/u/62193371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aantoooon"><b>anton</b></a><br><sub>&#64;aantoooon</sub></td>
-<td align="right"><b>1,512</b></td>
+<td align="right"><b>1,511</b></td>
 <td align="right">135</td>
 <td><sub>Greenland</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ASGDLO"><img src="https://avatars.githubusercontent.com/u/32297705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASGDLO"><b>ASGDLO</b></a><br><sub>&#64;ASGDLO</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">50</td>
 <td><sub>Greenland</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/FandyHanz"><img src="https://avatars.githubusercontent.com/u/144306680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FandyHanz"><b>General Tenzen Yamauchi</b></a><br><sub>&#64;FandyHanz</sub></td>
-<td align="right"><b>81</b></td>
+<td align="right"><b>75</b></td>
 <td align="right">33</td>
 <td><sub>Fjord Dickson, Greenland</sub></td>
 </tr>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/Pocket-sys32"><img src="https://avatars.githubusercontent.com/u/78187710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pocket-sys32"><b>Manraj Thandi</b></a><br><sub>&#64;Pocket-sys32</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><a href="https://github.com/Mango-pomelo-sago"><img src="https://avatars.githubusercontent.com/u/231398346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mango-pomelo-sago"><b>Mango-pomelo-sago</b></a><br><sub>&#64;Mango-pomelo-sago</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
@@ -619,192 +619,197 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/dumbestdevalive"><img src="https://avatars.githubusercontent.com/u/261345936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dumbestdevalive"><b>Dumb Dumb</b></a><br><sub>&#64;dumbestdevalive</sub></td>
+<td><a href="https://github.com/drvmm"><img src="https://avatars.githubusercontent.com/u/374785639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drvmm"><b>drvm</b></a><br><sub>&#64;drvmm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/FurosImage"><img src="https://avatars.githubusercontent.com/u/200148835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FurosImage"><b>Marc Fussing Rosbach</b></a><br><sub>&#64;FurosImage</sub></td>
+<td><a href="https://github.com/dumbestdevalive"><img src="https://avatars.githubusercontent.com/u/261345936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dumbestdevalive"><b>Dumb Dumb</b></a><br><sub>&#64;dumbestdevalive</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/iv-xinnb"><img src="https://avatars.githubusercontent.com/u/144325926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iv-xinnb"><b>iv-xinnb</b></a><br><sub>&#64;iv-xinnb</sub></td>
+<td><a href="https://github.com/FurosImage"><img src="https://avatars.githubusercontent.com/u/200148835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FurosImage"><b>Marc Fussing Rosbach</b></a><br><sub>&#64;FurosImage</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/randy-rash"><img src="https://avatars.githubusercontent.com/u/173722095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/randy-rash"><b>C0LDPAW.EX3</b></a><br><sub>&#64;randy-rash</sub></td>
+<td><a href="https://github.com/iv-xinnb"><img src="https://avatars.githubusercontent.com/u/144325926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iv-xinnb"><b>iv-xinnb</b></a><br><sub>&#64;iv-xinnb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/randy-rash"><img src="https://avatars.githubusercontent.com/u/173722095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/randy-rash"><b>C0LDPAW.EX3</b></a><br><sub>&#64;randy-rash</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Greenland</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/Water-H20-Aqua-Love"><img src="https://avatars.githubusercontent.com/u/95429095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Water-H20-Aqua-Love"><b>H2O</b></a><br><sub>&#64;Water-H20-Aqua-Love</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Bench02"><img src="https://avatars.githubusercontent.com/u/171089044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bench02"><b>Bench</b></a><br><sub>&#64;Bench02</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Qeqertarsuatsiaat, Greenland (satire)</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/biobad20"><img src="https://avatars.githubusercontent.com/u/204875409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biobad20"><b>Alea S.</b></a><br><sub>&#64;biobad20</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/EfrenLB"><img src="https://avatars.githubusercontent.com/u/44904152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EfrenLB"><b>Efrén LB</b></a><br><sub>&#64;EfrenLB</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/kalaaleqs"><img src="https://avatars.githubusercontent.com/u/31658397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalaaleqs"><b>daniel9inung6</b></a><br><sub>&#64;kalaaleqs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>greenland</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/MiniScoob"><img src="https://avatars.githubusercontent.com/u/55055972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiniScoob"><b>Brede Jørgensen</b></a><br><sub>&#64;MiniScoob</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/myappsupport"><img src="https://avatars.githubusercontent.com/u/212055289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/myappsupport"><b>myappsupport</b></a><br><sub>&#64;myappsupport</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Qaqortoq</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/nensom"><img src="https://avatars.githubusercontent.com/u/8119029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nensom"><b>Mikael Hertig</b></a><br><sub>&#64;nensom</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nuuk Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Nyborg1"><img src="https://avatars.githubusercontent.com/u/95336810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nyborg1"><b>Peter Jørgensen</b></a><br><sub>&#64;Nyborg1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>greenland</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/paalo"><img src="https://avatars.githubusercontent.com/u/7051732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paalo"><b>Paalo Bisgaard</b></a><br><sub>&#64;paalo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/rbnbt"><img src="https://avatars.githubusercontent.com/u/19520937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbnbt"><b>Robin</b></a><br><sub>&#64;rbnbt</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Greenland</sub></td>
-</tr>
 </tbody>
 </table>
 
-### Ranks 101–173
+### Ranks 101–178
 
 <details>
-<summary><b>Ranks 101–173</b></summary>
+<summary><b>Ranks 101–178</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Agroprojekt Ilua](https://github.com/agroprojekt-ilua) <sub>&#64;agroprojekt-ilua</sub> | **0** | 1 | <sub>Narsarsuaq, South Greenland</sub> |
-| 102 | [Folkcoins](https://github.com/AndreZhelezinsky) <sub>&#64;AndreZhelezinsky</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 103 | [永恒](https://github.com/censn) <sub>&#64;censn</sub> | **0** | 1 | <sub>Ittoqqortoormiit, Greenland</sub> |
-| 104 | [sam-ai](https://github.com/codex-yml2) <sub>&#64;codex-yml2</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 105 | [William Storch](https://github.com/ForFoxSake00) <sub>&#64;ForFoxSake00</sub> | **0** | 1 | <sub>Greenland, Qeqertarsuaq</sub> |
-| 106 | [ftlftl](https://github.com/ftlftl) <sub>&#64;ftlftl</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 107 | [GreenWolf14](https://github.com/GreenWolf142) <sub>&#64;GreenWolf142</sub> | **0** | 1 | <sub>GreenLand</sub> |
-| 108 | [Hans Andreassen](https://github.com/HansIkusen) <sub>&#64;HansIkusen</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 109 | [HomeCit](https://github.com/HomeCit) <sub>&#64;HomeCit</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 110 | [Ilasiaq Rosing](https://github.com/Ilastou) <sub>&#64;Ilastou</sub> | **0** | 1 | <sub>Nuuk, Greenland</sub> |
-| 111 | [InDv-Tech](https://github.com/InDv003) <sub>&#64;InDv003</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 112 | [Inoqut](https://github.com/Inoqut) <sub>&#64;Inoqut</sub> | **0** | 1 | <sub>Nuuk</sub> |
-| 113 | [Jacob Mesier](https://github.com/jacobmesier) <sub>&#64;jacobmesier</sub> | **0** | 1 | <sub>Greenland (for now)</sub> |
-| 114 | [Julian Hawk](https://github.com/juhawk42) <sub>&#64;juhawk42</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 115 | [Ulrik Motzfeldt-Skovgaard](https://github.com/kalakgl) <sub>&#64;kalakgl</sub> | **0** | 1 | <sub>Sisimiut, Greenland</sub> |
-| 116 | [karleg91](https://github.com/karleg91) <sub>&#64;karleg91</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 117 | [Micah Abshear](https://github.com/mabshear) <sub>&#64;mabshear</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 118 | [Max0188](https://github.com/Max0188) <sub>&#64;Max0188</sub> | **0** | 1 | <sub>GreenLand</sub> |
-| 119 | [⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎…](https://github.com/myJoumae) <sub>&#64;myJoumae</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 120 | [Daniel Lynge Christophersen](https://github.com/nipinitta) <sub>&#64;nipinitta</sub> | **0** | 1 | <sub>Nuuk</sub> |
-| 121 | [Nuuk Naja](https://github.com/nuuknaja) <sub>&#64;nuuknaja</sub> | **0** | 1 | <sub>GreenLand</sub> |
-| 122 | [nielswilliam](https://github.com/nwp-projectmanager) <sub>&#64;nwp-projectmanager</sub> | **0** | 1 | <sub>Nuuk</sub> |
-| 123 | [ox3hi](https://github.com/ox3hi) <sub>&#64;ox3hi</sub> | **0** | 1 | <sub>Kangerlussuaq, Greenland</sub> |
-| 124 | [pow3rdown](https://github.com/pow3rdown) <sub>&#64;pow3rdown</sub> | **0** | 1 | <sub>&#64;greenland</sub> |
-| 125 | [dsa](https://github.com/randomsuper) <sub>&#64;randomsuper</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 126 | [Secret-Santa-Flemse](https://github.com/Secret-Santa-Flemse) <sub>&#64;Secret-Santa-Flemse</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 127 | [The Denier](https://github.com/TheDenier) <sub>&#64;TheDenier</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 128 | [tom80mot](https://github.com/tom80mot) <sub>&#64;tom80mot</sub> | **0** | 1 | <sub>Greenland</sub> |
-| 129 | [tttttsisme](https://github.com/tttttsisme) <sub>&#64;tttttsisme</sub> | **0** | 1 | <sub>greenland</sub> |
-| 130 | [toytle](https://github.com/turtle2206) <sub>&#64;turtle2206</sub> | **0** | 1 | <sub>Nuuk, GL</sub> |
-| 131 | [Morgan Luftspejling](https://github.com/28M05L19S74KN) <sub>&#64;28M05L19S74KN</sub> | **0** | 0 | <sub>Kalaallit Nunaat</sub> |
-| 132 | [Stefan](https://github.com/573f4nm4r71-wq) <sub>&#64;573f4nm4r71-wq</sub> | **0** | 0 | <sub>greenland</sub> |
-| 133 | [Abe N.](https://github.com/a-k-nelson) <sub>&#64;a-k-nelson</sub> | **0** | 0 | <sub>South of Greenland</sub> |
-| 134 | [anon](https://github.com/anon12312331) <sub>&#64;anon12312331</sub> | **0** | 0 | <sub>nuuk</sub> |
-| 135 | [Aputsiaq Blytmann Dalager](https://github.com/AputsiaqBlytmann) <sub>&#64;AputsiaqBlytmann</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
-| 136 | [Arctic Creative](https://github.com/ArcticCreative) <sub>&#64;ArcticCreative</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 137 | [Chloe&#95;B3RRY](https://github.com/ChloeB3RRY) <sub>&#64;ChloeB3RRY</sub> | **0** | 0 | <sub>Greenland, Sisimiut.</sub> |
-| 138 | [Selina Sermeq](https://github.com/copluk26) <sub>&#64;copluk26</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 139 | [Ecedrihten295](https://github.com/Ecedrihten295) <sub>&#64;Ecedrihten295</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 140 | [Ender](https://github.com/Ender-SaMaQWQ) <sub>&#64;Ender-SaMaQWQ</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 141 | [Fyd Studio](https://github.com/fydstudio) <sub>&#64;fydstudio</sub> | **0** | 0 | <sub>H/4 RAJIPA GREENLAND, Nikol, Ah…</sub> |
-| 142 | [Chris](https://github.com/git-gecko) <sub>&#64;git-gecko</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
-| 143 | [June](https://github.com/HarryWon) <sub>&#64;HarryWon</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 144 | [Helene](https://github.com/HeleneH-J) <sub>&#64;HeleneH-J</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 145 | [ICECAPS Team](https://github.com/icecaps-greenland) <sub>&#64;icecaps-greenland</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 146 | [An](https://github.com/Imionaku) <sub>&#64;Imionaku</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 147 | [Inunngu Nielsen](https://github.com/Inngus) <sub>&#64;Inngus</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 148 | [Ino Bertelsen](https://github.com/inuitino) <sub>&#64;inuitino</sub> | **0** | 0 | <sub>Nuuk</sub> |
-| 149 | [JJ Sandgreen](https://github.com/jjsandgreen) <sub>&#64;jjsandgreen</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
-| 150 | [Josias Sakæussen](https://github.com/joorsisakaeussen44-bot) <sub>&#64;joorsisakaeussen44-bot</sub> | **0** | 0 | <sub>Ilulissat</sub> |
-| 151 | [Thomas Ravnshøj-Davidsen](https://github.com/Kaalarsuaq) <sub>&#64;Kaalarsuaq</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
-| 152 | [Kalaaleq66](https://github.com/Kalaaleq66) <sub>&#64;Kalaaleq66</sub> | **0** | 0 | <sub>Nuuk</sub> |
-| 153 | [kvistrup](https://github.com/kvistrup) <sub>&#64;kvistrup</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 154 | [kwanghuee](https://github.com/kwanghuee) <sub>&#64;kwanghuee</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 155 | [Legolastica](https://github.com/Legolastica) <sub>&#64;Legolastica</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 156 | [Lis](https://github.com/lismlarsen) <sub>&#64;lismlarsen</sub> | **0** | 0 | <sub>Qaqortoq</sub> |
-| 157 | [Litare](https://github.com/Litare) <sub>&#64;Litare</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 158 | [LOParty](https://github.com/LOParty) <sub>&#64;LOParty</sub> | **0** | 0 | <sub>Nuuk</sub> |
-| 159 | [Mads Hnedriksen](https://github.com/madhendry) <sub>&#64;madhendry</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 160 | [martinchemnitz](https://github.com/mchemnuuk) <sub>&#64;mchemnuuk</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
-| 161 | [Morgan Luftspejling](https://github.com/morganievgsen) <sub>&#64;morganievgsen</sub> | **0** | 0 | <sub>B-3719( Piloq ), 2300 Nuuk(Godt…</sub> |
-| 162 | [Nexkex](https://github.com/nexkex-1337) <sub>&#64;nexkex-1337</sub> | **0** | 0 | <sub>Nuuk</sub> |
-| 163 | [NikolajChristoffersen](https://github.com/NikolajChristoffersen) <sub>&#64;NikolajChristoffersen</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 164 | [Ternival deSouza](https://github.com/noonejdoe) <sub>&#64;noonejdoe</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 165 | [Raughie](https://github.com/Raughie) <sub>&#64;Raughie</sub> | **0** | 0 | <sub>Greenland, Nuuk</sub> |
-| 166 | [⸸𝕽𝖊𝖙𝖚𝖗𝖓𝖘𝖟⸸](https://github.com/returnszbr) <sub>&#64;returnszbr</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 167 | [Samayō Manatī](https://github.com/SamayoManati) <sub>&#64;SamayoManati</sub> | **0** | 0 | <sub>Riding a caribou, somewhere in…</sub> |
-| 168 | [Torben Vestergaard](https://github.com/SHV-CIO) <sub>&#64;SHV-CIO</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
-| 169 | [tomtom13298](https://github.com/tomtom13298) <sub>&#64;tomtom13298</sub> | **0** | 0 | <sub>Sisimiut, Greenland</sub> |
-| 170 | [Inunnguaq Johansen](https://github.com/tusassijo) <sub>&#64;tusassijo</sub> | **0** | 0 | <sub>Nuuk</sub> |
-| 171 | [VvhaaYi](https://github.com/VvhaaYi) <sub>&#64;VvhaaYi</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 172 | [Zachary Sean](https://github.com/Zasen5510) <sub>&#64;Zasen5510</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 173 | [Jonathan Zhang](https://github.com/zhangjunfei611-netizen) <sub>&#64;zhangjunfei611-netizen</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 101 | [Robin](https://github.com/rbnbt) <sub>&#64;rbnbt</sub> | **0** | 2 | <sub>Greenland</sub> |
+| 102 | [Agroprojekt Ilua](https://github.com/agroprojekt-ilua) <sub>&#64;agroprojekt-ilua</sub> | **0** | 1 | <sub>Narsarsuaq, South Greenland</sub> |
+| 103 | [Folkcoins](https://github.com/AndreZhelezinsky) <sub>&#64;AndreZhelezinsky</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 104 | [永恒](https://github.com/censn) <sub>&#64;censn</sub> | **0** | 1 | <sub>Ittoqqortoormiit, Greenland</sub> |
+| 105 | [sam-ai](https://github.com/codex-yml2) <sub>&#64;codex-yml2</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 106 | [Donkey D Goofy](https://github.com/Da-Pirate-King) <sub>&#64;Da-Pirate-King</sub> | **0** | 1 | <sub>Trump&#39;s DreamLand , GreenLand</sub> |
+| 107 | [William Storch](https://github.com/ForFoxSake00) <sub>&#64;ForFoxSake00</sub> | **0** | 1 | <sub>Greenland, Qeqertarsuaq</sub> |
+| 108 | [R. B. Rødgaard](https://github.com/FSD-roedgaard) <sub>&#64;FSD-roedgaard</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 109 | [ftlftl](https://github.com/ftlftl) <sub>&#64;ftlftl</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 110 | [GreenWolf14](https://github.com/GreenWolf142) <sub>&#64;GreenWolf142</sub> | **0** | 1 | <sub>GreenLand</sub> |
+| 111 | [Hans Andreassen](https://github.com/HansIkusen) <sub>&#64;HansIkusen</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 112 | [HomeCit](https://github.com/HomeCit) <sub>&#64;HomeCit</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 113 | [Ilasiaq Rosing](https://github.com/Ilastou) <sub>&#64;Ilastou</sub> | **0** | 1 | <sub>Nuuk, Greenland</sub> |
+| 114 | [InDv-Tech](https://github.com/InDv003) <sub>&#64;InDv003</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 115 | [Inoqut](https://github.com/Inoqut) <sub>&#64;Inoqut</sub> | **0** | 1 | <sub>Nuuk</sub> |
+| 116 | [Jacob Mesier](https://github.com/jacobmesier) <sub>&#64;jacobmesier</sub> | **0** | 1 | <sub>Greenland (for now)</sub> |
+| 117 | [Julian Hawk](https://github.com/juhawk42) <sub>&#64;juhawk42</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 118 | [Ulrik Motzfeldt-Skovgaard](https://github.com/kalakgl) <sub>&#64;kalakgl</sub> | **0** | 1 | <sub>Sisimiut, Greenland</sub> |
+| 119 | [karleg91](https://github.com/karleg91) <sub>&#64;karleg91</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 120 | [Micah Abshear](https://github.com/mabshear) <sub>&#64;mabshear</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 121 | [Max0188](https://github.com/Max0188) <sub>&#64;Max0188</sub> | **0** | 1 | <sub>GreenLand</sub> |
+| 122 | [⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎ ︎⠀︎…](https://github.com/myJoumae) <sub>&#64;myJoumae</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 123 | [Daniel Lynge Christophersen](https://github.com/nipinitta) <sub>&#64;nipinitta</sub> | **0** | 1 | <sub>Nuuk</sub> |
+| 124 | [Nuuk Naja](https://github.com/nuuknaja) <sub>&#64;nuuknaja</sub> | **0** | 1 | <sub>GreenLand</sub> |
+| 125 | [nielswilliam](https://github.com/nwp-projectmanager) <sub>&#64;nwp-projectmanager</sub> | **0** | 1 | <sub>Nuuk</sub> |
+| 126 | [ox3hi](https://github.com/ox3hi) <sub>&#64;ox3hi</sub> | **0** | 1 | <sub>Kangerlussuaq, Greenland</sub> |
+| 127 | [pow3rdown](https://github.com/pow3rdown) <sub>&#64;pow3rdown</sub> | **0** | 1 | <sub>&#64;greenland</sub> |
+| 128 | [dsa](https://github.com/randomsuper) <sub>&#64;randomsuper</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 129 | [Secret-Santa-Flemse](https://github.com/Secret-Santa-Flemse) <sub>&#64;Secret-Santa-Flemse</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 130 | [The Denier](https://github.com/TheDenier) <sub>&#64;TheDenier</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 131 | [tom80mot](https://github.com/tom80mot) <sub>&#64;tom80mot</sub> | **0** | 1 | <sub>Greenland</sub> |
+| 132 | [tttttsisme](https://github.com/tttttsisme) <sub>&#64;tttttsisme</sub> | **0** | 1 | <sub>greenland</sub> |
+| 133 | [toytle](https://github.com/turtle2206) <sub>&#64;turtle2206</sub> | **0** | 1 | <sub>Nuuk, GL</sub> |
+| 134 | [Morgan Luftspejling](https://github.com/28M05L19S74KN) <sub>&#64;28M05L19S74KN</sub> | **0** | 0 | <sub>Kalaallit Nunaat</sub> |
+| 135 | [Stefan](https://github.com/573f4nm4r71-wq) <sub>&#64;573f4nm4r71-wq</sub> | **0** | 0 | <sub>greenland</sub> |
+| 136 | [Abe N.](https://github.com/a-k-nelson) <sub>&#64;a-k-nelson</sub> | **0** | 0 | <sub>South of Greenland</sub> |
+| 137 | [anon](https://github.com/anon12312331) <sub>&#64;anon12312331</sub> | **0** | 0 | <sub>nuuk</sub> |
+| 138 | [Aputsiaq Blytmann Dalager](https://github.com/AputsiaqBlytmann) <sub>&#64;AputsiaqBlytmann</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
+| 139 | [Arctic Creative](https://github.com/ArcticCreative) <sub>&#64;ArcticCreative</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 140 | [Chloe&#95;B3RRY](https://github.com/ChloeB3RRY) <sub>&#64;ChloeB3RRY</sub> | **0** | 0 | <sub>Greenland, Sisimiut.</sub> |
+| 141 | [Selina Sermeq](https://github.com/copluk26) <sub>&#64;copluk26</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 142 | [Ecedrihten295](https://github.com/Ecedrihten295) <sub>&#64;Ecedrihten295</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 143 | [Ender](https://github.com/Ender-SaMaQWQ) <sub>&#64;Ender-SaMaQWQ</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 144 | [Fyd Studio](https://github.com/fydstudio) <sub>&#64;fydstudio</sub> | **0** | 0 | <sub>H/4 RAJIPA GREENLAND, Nikol, Ah…</sub> |
+| 145 | [Chris](https://github.com/git-gecko) <sub>&#64;git-gecko</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
+| 146 | [June](https://github.com/HarryWon) <sub>&#64;HarryWon</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 147 | [Helene](https://github.com/HeleneH-J) <sub>&#64;HeleneH-J</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 148 | [ICECAPS Team](https://github.com/icecaps-greenland) <sub>&#64;icecaps-greenland</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 149 | [An](https://github.com/Imionaku) <sub>&#64;Imionaku</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 150 | [Inunngu Nielsen](https://github.com/Inngus) <sub>&#64;Inngus</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 151 | [Ino Bertelsen](https://github.com/inuitino) <sub>&#64;inuitino</sub> | **0** | 0 | <sub>Nuuk</sub> |
+| 152 | [JJ Sandgreen](https://github.com/jjsandgreen) <sub>&#64;jjsandgreen</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
+| 153 | [Josias Sakæussen](https://github.com/joorsisakaeussen44-bot) <sub>&#64;joorsisakaeussen44-bot</sub> | **0** | 0 | <sub>Ilulissat</sub> |
+| 154 | [Thomas Ravnshøj-Davidsen](https://github.com/Kaalarsuaq) <sub>&#64;Kaalarsuaq</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
+| 155 | [Kalaaleq66](https://github.com/Kalaaleq66) <sub>&#64;Kalaaleq66</sub> | **0** | 0 | <sub>Nuuk</sub> |
+| 156 | [kvistrup](https://github.com/kvistrup) <sub>&#64;kvistrup</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 157 | [kwanghuee](https://github.com/kwanghuee) <sub>&#64;kwanghuee</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 158 | [Legolastica](https://github.com/Legolastica) <sub>&#64;Legolastica</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 159 | [Lis](https://github.com/lismlarsen) <sub>&#64;lismlarsen</sub> | **0** | 0 | <sub>Qaqortoq</sub> |
+| 160 | [Litare](https://github.com/Litare) <sub>&#64;Litare</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 161 | [LOParty](https://github.com/LOParty) <sub>&#64;LOParty</sub> | **0** | 0 | <sub>Nuuk</sub> |
+| 162 | [Mads Hnedriksen](https://github.com/madhendry) <sub>&#64;madhendry</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 163 | [martinchemnitz](https://github.com/mchemnuuk) <sub>&#64;mchemnuuk</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
+| 164 | [Morgan Luftspejling](https://github.com/morganievgsen) <sub>&#64;morganievgsen</sub> | **0** | 0 | <sub>B-3719( Piloq ), 2300 Nuuk(Godt…</sub> |
+| 165 | [Nexkex](https://github.com/nexkex-1337) <sub>&#64;nexkex-1337</sub> | **0** | 0 | <sub>Nuuk</sub> |
+| 166 | [NikolajChristoffersen](https://github.com/NikolajChristoffersen) <sub>&#64;NikolajChristoffersen</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 167 | [Ternival deSouza](https://github.com/noonejdoe) <sub>&#64;noonejdoe</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 168 | [elka](https://github.com/PKU-system) <sub>&#64;PKU-system</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 169 | [Raughie](https://github.com/Raughie) <sub>&#64;Raughie</sub> | **0** | 0 | <sub>Greenland, Nuuk</sub> |
+| 170 | [⸸𝕽𝖊𝖙𝖚𝖗𝖓𝖘𝖟⸸](https://github.com/returnszbr) <sub>&#64;returnszbr</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 171 | [Samayō Manatī](https://github.com/SamayoManati) <sub>&#64;SamayoManati</sub> | **0** | 0 | <sub>Riding a caribou, somewhere in…</sub> |
+| 172 | [Torben Vestergaard](https://github.com/SHV-CIO) <sub>&#64;SHV-CIO</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
+| 173 | [Sital kumar awal](https://github.com/sitalawal2-spec) <sub>&#64;sitalawal2-spec</sub> | **0** | 0 | <sub>Greenland, tokha</sub> |
+| 174 | [tomtom13298](https://github.com/tomtom13298) <sub>&#64;tomtom13298</sub> | **0** | 0 | <sub>Sisimiut, Greenland</sub> |
+| 175 | [Inunnguaq Johansen](https://github.com/tusassijo) <sub>&#64;tusassijo</sub> | **0** | 0 | <sub>Nuuk</sub> |
+| 176 | [VvhaaYi](https://github.com/VvhaaYi) <sub>&#64;VvhaaYi</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 177 | [Zachary Sean](https://github.com/Zasen5510) <sub>&#64;Zasen5510</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 178 | [Jonathan Zhang](https://github.com/zhangjunfei611-netizen) <sub>&#64;zhangjunfei611-netizen</sub> | **0** | 0 | <sub>Greenland</sub> |
 
 </details>
 
@@ -830,7 +835,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 173 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 178 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 15 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
