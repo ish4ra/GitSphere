@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/spata"><b>eimg/spata</b></a><br><sub>SPA Starter</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>63</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>

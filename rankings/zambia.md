@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Raph049.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raph049/Raph049"><b>Raph049/Raph049</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/ritchiemwewa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ritchiemwewa/0xdork"><b>ritchiemwewa/0xdork</b></a> <sub>archived</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/Mishieck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mishieck/ink-titled-box"><b>Mishieck/ink-titled-box</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/ritchiemwewa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ritchiemwewa/0xdork"><b>ritchiemwewa/0xdork</b></a> <sub>archived</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">2</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">69</td>

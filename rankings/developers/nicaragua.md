@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 970</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 971</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NI.json">JSON</a>
 
 </div>
 
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/linuxmel27"><img src="https://avatars.githubusercontent.com/u/186744180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxmel27"><b>Melvin Pineda</b></a><br><sub>&#64;linuxmel27</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">0</td>
 <td><sub>Leon, Nicaragua</sub></td>
 </tr>
@@ -1201,8 +1201,8 @@
 | 551 | [Kat Gonzalez](https://github.com/kathe92) <sub>&#64;kathe92</sub> | **5** | 15 | <sub>Managua, Nicaragua</sub> |
 | 552 | [NelioGomez](https://github.com/NelioGomez) <sub>&#64;NelioGomez</sub> | **5** | 15 | <sub>Nicaragua</sub> |
 | 553 | [Roberto González Castro](https://github.com/rczalez) <sub>&#64;rczalez</sub> | **5** | 15 | <sub>Nicaragua</sub> |
-| 554 | [José Carlos Pérez Reinosa](https://github.com/JoseCarlos653) <sub>&#64;JoseCarlos653</sub> | **5** | 13 | <sub>Managua, Nicaragua</sub> |
-| 555 | [Miguel Salmeron](https://github.com/MiguelSalmeron) <sub>&#64;MiguelSalmeron</sub> | **5** | 13 | <sub>Masaya,Nicaragua</sub> |
+| 554 | [Miguel Salmeron](https://github.com/MiguelSalmeron) <sub>&#64;MiguelSalmeron</sub> | **5** | 14 | <sub>Masaya,Nicaragua</sub> |
+| 555 | [José Carlos Pérez Reinosa](https://github.com/JoseCarlos653) <sub>&#64;JoseCarlos653</sub> | **5** | 13 | <sub>Managua, Nicaragua</sub> |
 | 556 | [Andreas Jochum](https://github.com/ctech4285) <sub>&#64;ctech4285</sub> | **5** | 11 | <sub>Nicaragua</sub> |
 | 557 | [Mario Ramón García Mairena](https://github.com/MGarcia7783) <sub>&#64;MGarcia7783</sub> | **5** | 11 | <sub>Rivas, Nicaragua</sub> |
 | 558 | [Misael Vanegas](https://github.com/Kanssup) <sub>&#64;Kanssup</sub> | **5** | 10 | <sub>Nicaragua</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;168k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;168k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MX.json">JSON</a>
 
 </div>
 
@@ -989,16 +989,16 @@
 | 347 | [Jessica Michelle Farias Rosado](https://github.com/jessicafarias) <sub>&#64;jessicafarias</sub> | **120** | 77 | <sub>Mexico</sub> |
 | 348 | [Victor](https://github.com/vikthorcruz) <sub>&#64;vikthorcruz</sub> | **120** | 27 | <sub>Guadalajara, Jal. Mexico</sub> |
 | 349 | [Códigos de Programación](https://github.com/CodigosdeProgramacion) <sub>&#64;CodigosdeProgramacion</sub> | **120** | 13 | <sub>México</sub> |
-| 350 | [Jose L Garcia Orobio](https://github.com/lbaddass) <sub>&#64;lbaddass</sub> | **119** | 13 | <sub>Mexico City</sub> |
+| 350 | [Jose L Garcia Orobio](https://github.com/lbaddass) <sub>&#64;lbaddass</sub> | **120** | 13 | <sub>Mexico City</sub> |
 | 351 | [José Manuel Cota](https://github.com/jmcota) <sub>&#64;jmcota</sub> | **119** | 0 | <sub>Mexico</sub> |
-| 352 | [Jamal Shahverdiev](https://github.com/jamalshahverdiev) <sub>&#64;jamalshahverdiev</sub> | **118** | 153 | <sub>Mexico</sub> |
-| 353 | [Alicia Gaona](https://github.com/AliciaGaona) <sub>&#64;AliciaGaona</sub> | **118** | 71 | <sub>México</sub> |
-| 354 | [Julio Cabrera](https://github.com/juliocabrera820) <sub>&#64;juliocabrera820</sub> | **118** | 32 | <sub>Mérida, Yucatán, México</sub> |
-| 355 | [Javier Benek](https://github.com/benek) <sub>&#64;benek</sub> | **118** | 21 | <sub>Querétaro, México.</sub> |
-| 356 | [Patricia Velazquez](https://github.com/codeinpinkdev) <sub>&#64;codeinpinkdev</sub> | **118** | 7 | <sub>San Luis Potosí, México</sub> |
-| 357 | [Tyson L. Swetnam](https://github.com/tyson-swetnam) <sub>&#64;tyson-swetnam</sub> | **117** | 231 | <sub>Albuquerque New Mexico</sub> |
-| 358 | [Primitivo R. Montero](https://github.com/primitivorm) <sub>&#64;primitivorm</sub> | **117** | 73 | <sub>Mexico DF</sub> |
-| 359 | [Carlos Trejo](https://github.com/Carlos8510) <sub>&#64;Carlos8510</sub> | **116** | 3,784 | <sub>Mexico</sub> |
+| 352 | [Carlos Trejo](https://github.com/Carlos8510) <sub>&#64;Carlos8510</sub> | **118** | 3,784 | <sub>Mexico</sub> |
+| 353 | [Jamal Shahverdiev](https://github.com/jamalshahverdiev) <sub>&#64;jamalshahverdiev</sub> | **118** | 153 | <sub>Mexico</sub> |
+| 354 | [Alicia Gaona](https://github.com/AliciaGaona) <sub>&#64;AliciaGaona</sub> | **118** | 71 | <sub>México</sub> |
+| 355 | [Julio Cabrera](https://github.com/juliocabrera820) <sub>&#64;juliocabrera820</sub> | **118** | 32 | <sub>Mérida, Yucatán, México</sub> |
+| 356 | [Javier Benek](https://github.com/benek) <sub>&#64;benek</sub> | **118** | 21 | <sub>Querétaro, México.</sub> |
+| 357 | [Patricia Velazquez](https://github.com/codeinpinkdev) <sub>&#64;codeinpinkdev</sub> | **118** | 7 | <sub>San Luis Potosí, México</sub> |
+| 358 | [Tyson L. Swetnam](https://github.com/tyson-swetnam) <sub>&#64;tyson-swetnam</sub> | **117** | 231 | <sub>Albuquerque New Mexico</sub> |
+| 359 | [Primitivo R. Montero](https://github.com/primitivorm) <sub>&#64;primitivorm</sub> | **117** | 73 | <sub>Mexico DF</sub> |
 | 360 | [Samus Gray](https://github.com/samusgray) <sub>&#64;samusgray</sub> | **116** | 110 | <sub>Mexico City, Mexico</sub> |
 | 361 | [Miguel Enriquez](https://github.com/ElderMael) <sub>&#64;ElderMael</sub> | **116** | 109 | <sub>Mexico</sub> |
 | 362 | [Evelia Lorena Coss-Navarrete](https://github.com/EveliaCoss) <sub>&#64;EveliaCoss</sub> | **116** | 85 | <sub>Mexico</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

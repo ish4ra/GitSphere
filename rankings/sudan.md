@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/star4droid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/star4droid/Star2D"><b>star4droid/Star2D</b></a><br><sub>Game engine for android</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">17</td>
+<td align="right"><b>59</b></td>
+<td align="right">18</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | Go | 10 | █████▊ | 496 | #3 <a href="https://github.com/harranali/authority">harranali/authority</a> |
 | TypeScript | 7 | ████ | 57 | #32 <a href="https://github.com/oovaa/bro">oovaa/bro</a> |
 | Vue | 4 | ██▎ | 510 | #2 <a href="https://github.com/daemon-bixia/Avian-Template">daemon-bixia/Avian-Template</a> |
-| Java | 4 | ██▎ | 119 | #8 <a href="https://github.com/star4droid/Star2D">star4droid/Star2D</a> |
+| Java | 4 | ██▎ | 121 | #8 <a href="https://github.com/star4droid/Star2D">star4droid/Star2D</a> |
 | Dart | 4 | ██▎ | 59 | #22 <a href="https://github.com/3mrdevs/odoo_flutter_app">3mrdevs/odoo&#95;flutter&#95;app</a> |
 | CSS | 4 | ██▎ | 49 | #24 <a href="https://github.com/the94air/larastrator">the94air/larastrator</a> |
 | Shell | 3 | █▊ | 43 | #36 <a href="https://github.com/semicode-ltd/scripts">semicode-ltd/scripts</a> |

@@ -262,35 +262,35 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/Oddbrother"><img src="https://avatars.githubusercontent.com/u/4009572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oddbrother"><b>Oddbrother</b></a><br><sub>&#64;Oddbrother</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">4</td>
+<td><sub>Guam</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/rangellu"><img src="https://avatars.githubusercontent.com/u/257935271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rangellu"><b>Rangel Eauri Lu</b></a><br><sub>&#64;rangellu</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Dededo, Guam</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/AnT1nG1982"><img src="https://avatars.githubusercontent.com/u/132237748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnT1nG1982"><b>Rey Ban</b></a><br><sub>&#64;AnT1nG1982</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Guam, United, States</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/changhochoe"><img src="https://avatars.githubusercontent.com/u/180016043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/changhochoe"><b>최창호</b></a><br><sub>&#64;changhochoe</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Dededo, Guam</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><a href="https://github.com/chowdzzzz"><img src="https://avatars.githubusercontent.com/u/23129872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chowdzzzz"><b>Anthony Balmaceda</b></a><br><sub>&#64;chowdzzzz</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Guam</sub></td>
-</tr>
-<tr>
 <td align="right">39</td>
-<td><a href="https://github.com/Oddbrother"><img src="https://avatars.githubusercontent.com/u/4009572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oddbrother"><b>Oddbrother</b></a><br><sub>&#64;Oddbrother</sub></td>
+<td><a href="https://github.com/chowdzzzz"><img src="https://avatars.githubusercontent.com/u/23129872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chowdzzzz"><b>Anthony Balmaceda</b></a><br><sub>&#64;chowdzzzz</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Guam</sub></td>
@@ -825,7 +825,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Tamuning | 11 | ████████ | #12 <a href="https://github.com/cthulhu-uu">&#64;cthulhu-uu</a> |
-| Dededo | 6 | ████▍ | #35 <a href="https://github.com/rangellu">&#64;rangellu</a> |
+| Dededo | 6 | ████▍ | #36 <a href="https://github.com/rangellu">&#64;rangellu</a> |
 | Mangilao | 4 | ██▉ | #13 <a href="https://github.com/GregoryRHart">&#64;GregoryRHart</a> |
 | Guam (GU) | 4 | ██▉ | #60 <a href="https://github.com/audradarty">&#64;audradarty</a> |
 | Yigo | 3 | ██▏ | #92 <a href="https://github.com/Ghostride-cpu">&#64;Ghostride-cpu</a> |

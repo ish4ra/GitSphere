@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 756</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PR.json">JSON</a>
 
 </div>
 
@@ -1176,10 +1176,10 @@
 | 526 | [Christian Rosado](https://github.com/chrispink15) <sub>&#64;chrispink15</sub> | **4** | 9 | <sub>Puerto Rico</sub> |
 | 527 | [Cristian R Melendez Gonzalez](https://github.com/cristianrmelendez) <sub>&#64;cristianrmelendez</sub> | **4** | 9 | <sub>Mayaguez, Puerto Rico</sub> |
 | 528 | [Luis Torres](https://github.com/lmtorres) <sub>&#64;lmtorres</sub> | **4** | 9 | <sub>Puerto Rico</sub> |
-| 529 | [Manuel Sandoz](https://github.com/ManuelSandoz) <sub>&#64;ManuelSandoz</sub> | **4** | 8 | <sub>Puerto Rico</sub> |
-| 530 | [Nomar I. Medina Dávila](https://github.com/MedinaNomar) <sub>&#64;MedinaNomar</sub> | **4** | 8 | <sub>Mayagüez, Puerto Rico</sub> |
-| 531 | [Julien Verfaillie](https://github.com/sfacs) <sub>&#64;sfacs</sub> | **4** | 8 | <sub>Guaynabo, Puerto Rico</sub> |
-| 532 | [Luis A. Cátala García](https://github.com/Static-V01D) <sub>&#64;Static-V01D</sub> | **4** | 8 | <sub>Puerto Rico</sub> |
+| 529 | [Luis A. Cátala García](https://github.com/Static-V01D) <sub>&#64;Static-V01D</sub> | **4** | 9 | <sub>Puerto Rico</sub> |
+| 530 | [Manuel Sandoz](https://github.com/ManuelSandoz) <sub>&#64;ManuelSandoz</sub> | **4** | 8 | <sub>Puerto Rico</sub> |
+| 531 | [Nomar I. Medina Dávila](https://github.com/MedinaNomar) <sub>&#64;MedinaNomar</sub> | **4** | 8 | <sub>Mayagüez, Puerto Rico</sub> |
+| 532 | [Julien Verfaillie](https://github.com/sfacs) <sub>&#64;sfacs</sub> | **4** | 8 | <sub>Guaynabo, Puerto Rico</sub> |
 | 533 | [Brian Morales Pagan](https://github.com/BrianMorales98) <sub>&#64;BrianMorales98</sub> | **4** | 7 | <sub>Puerto Rico</sub> |
 | 534 | [Gabriel Maldonado Colón](https://github.com/Gamaco) <sub>&#64;Gamaco</sub> | **4** | 7 | <sub>Puerto Rico</sub> |
 | 535 | [Pepe Ortiz](https://github.com/pepeortiz) <sub>&#64;pepeortiz</sub> | **4** | 7 | <sub>Puerto Rico</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,529 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,522 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

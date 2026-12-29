@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/evilsocket"><img src="https://avatars.githubusercontent.com/u/86922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evilsocket"><b>Simone Margaritelli</b></a><br><sub>&#64;evilsocket</sub></td>
-<td align="right"><b>9,448</b></td>
+<td align="right"><b>9,449</b></td>
 <td align="right">199</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Berserk-hub150"><img src="https://avatars.githubusercontent.com/u/89993099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Berserk-hub150"><b>BerserkTime</b></a><br><sub>&#64;Berserk-hub150</sub></td>
-<td align="right"><b>4,037</b></td>
+<td align="right"><b>4,038</b></td>
 <td align="right">123</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Rinnegatamante"><img src="https://avatars.githubusercontent.com/u/9152710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rinnegatamante"><b>Alessio Tosto</b></a><br><sub>&#64;Rinnegatamante</sub></td>
-<td align="right"><b>1,799</b></td>
+<td align="right"><b>1,800</b></td>
 <td align="right">404</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -1440,13 +1440,13 @@
 | 782 | [Luigi Teschio](https://github.com/gigitux) <sub>&#64;gigitux</sub> | **120** | 88 | <sub>Naples, Italy</sub> |
 | 783 | [daniele](https://github.com/dtonon) <sub>&#64;dtonon</sub> | **120** | 68 | <sub>Italy</sub> |
 | 784 | [Giorgio Carbone](https://github.com/giocoal) <sub>&#64;giocoal</sub> | **120** | 24 | <sub>Milan, Italy</sub> |
-| 785 | [Davide Deplano](https://github.com/DavideDeplano) <sub>&#64;DavideDeplano</sub> | **120** | 18 | <sub>Italy</sub> |
-| 786 | [deniz](https://github.com/seadhy) <sub>&#64;seadhy</sub> | **120** | 5 | <sub>Italy</sub> |
-| 787 | [Alberto Pettarin](https://github.com/pettarin) <sub>&#64;pettarin</sub> | **119** | 86 | <sub>Turin, Italy</sub> |
-| 788 | [John R. D&#39;Orazio](https://github.com/JohnRDOrazio) <sub>&#64;JohnRDOrazio</sub> | **119** | 79 | <sub>Rome, Italy</sub> |
-| 789 | [Alessandro Mazza](https://github.com/alessandromazza98) <sub>&#64;alessandromazza98</sub> | **119** | 70 | <sub>Italy</sub> |
-| 790 | [Dark](https://github.com/Darkseal) <sub>&#64;Darkseal</sub> | **119** | 46 | <sub>Rome, Italy</sub> |
-| 791 | [davtur19](https://github.com/davtur19) <sub>&#64;davtur19</sub> | **119** | 45 | <sub>Milan, Italy</sub> |
+| 785 | [deniz](https://github.com/seadhy) <sub>&#64;seadhy</sub> | **120** | 5 | <sub>Italy</sub> |
+| 786 | [Alberto Pettarin](https://github.com/pettarin) <sub>&#64;pettarin</sub> | **119** | 86 | <sub>Turin, Italy</sub> |
+| 787 | [John R. D&#39;Orazio](https://github.com/JohnRDOrazio) <sub>&#64;JohnRDOrazio</sub> | **119** | 79 | <sub>Rome, Italy</sub> |
+| 788 | [Alessandro Mazza](https://github.com/alessandromazza98) <sub>&#64;alessandromazza98</sub> | **119** | 70 | <sub>Italy</sub> |
+| 789 | [Dark](https://github.com/Darkseal) <sub>&#64;Darkseal</sub> | **119** | 46 | <sub>Rome, Italy</sub> |
+| 790 | [davtur19](https://github.com/davtur19) <sub>&#64;davtur19</sub> | **119** | 45 | <sub>Milan, Italy</sub> |
+| 791 | [Davide Deplano](https://github.com/DavideDeplano) <sub>&#64;DavideDeplano</sub> | **119** | 18 | <sub>Italy</sub> |
 | 792 | [Matteo Grella](https://github.com/matteo-grella) <sub>&#64;matteo-grella</sub> | **118** | 257 | <sub>Italy</sub> |
 | 793 | [Salvatore Fiandaca](https://github.com/pigreco) <sub>&#64;pigreco</sub> | **118** | 129 | <sub>Sicily, Italy</sub> |
 | 794 | [Andrea Pavoni](https://github.com/andreapavoni) <sub>&#64;andreapavoni</sub> | **118** | 119 | <sub>Rome, Italy</sub> |
@@ -1467,7 +1467,7 @@
 | 809 | [Cristoforo Cataldo](https://github.com/Christopher83) <sub>&#64;Christopher83</sub> | **117** | 12 | <sub>Milan, Italy</sub> |
 | 810 | [Federico Guerrini](https://github.com/fguerri) <sub>&#64;fguerri</sub> | **117** | 11 | <sub>Italy</sub> |
 | 811 | [Ömer Çakı](https://github.com/ofarukcaki) <sub>&#64;ofarukcaki</sub> | **116** | 96 | <sub>Italy</sub> |
-| 812 | [Giovanni Francesco Solone](https://github.com/gioxx) <sub>&#64;gioxx</sub> | **116** | 78 | <sub>Milano</sub> |
+| 812 | [Giovanni Francesco Solone](https://github.com/gioxx) <sub>&#64;gioxx</sub> | **116** | 79 | <sub>Milano</sub> |
 | 813 | [dnlcrl](https://github.com/dnlcrl) <sub>&#64;dnlcrl</sub> | **116** | 54 | <sub>Bergamo, Italy</sub> |
 | 814 | [Francesco Cogno](https://github.com/MindFlavor) <sub>&#64;MindFlavor</sub> | **116** | 45 | <sub>Milan, Italy</sub> |
 | 815 | [Antonio Caputo](https://github.com/tonycaputome) <sub>&#64;tonycaputome</sub> | **116** | 40 | <sub>Rome, Italy</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 97 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 97 followers.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

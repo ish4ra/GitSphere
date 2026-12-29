@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 897</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 899</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/somastllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somastllc/machine-learning-projects"><b>somastllc/machine-learning-projects</b></a><br><sub>Hands-on machine learning projects by Somast covering regression, classification, and clustering, with practical workfl…</sub></td>
-<td align="right"><b>22</b></td>
+<td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
@@ -297,24 +297,24 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/somastllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somastllc/Somali-Tokenizer"><b>somastllc/Somali-Tokenizer</b></a><br><sub>Somali Tokenizer is an open Somali subword tokenizer: a 48k ByteLevel BPE implemented in Rust with Python bindings, bui…</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">1</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/madeinsomalia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madeinsomalia/depScanner"><b>madeinsomalia/depScanner</b></a><br><sub>depScanner: A fast and lightweight CLI tool built with Rust to scan npm, Yarn, pnpm, and Bun lock files for vulnerabili…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/ahmed-moha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-moha/CA20_REACT_APP"><b>ahmed-moha/CA20&#95;REACT&#95;APP</b></a><br><sub>CA REACT APPLICATION</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/somastllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somastllc/Somali-Tokenizer"><b>somastllc/Somali-Tokenizer</b></a><br><sub>Somali Tokenizer is an open Somali subword tokenizer: a 48k ByteLevel BPE implemented in Rust with Python bindings, bui…</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">1</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -734,10 +734,10 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 280 | #17 <a href="https://github.com/ahmedibra28/MERN-Stack-Boilerplate">ahmedibra28/MERN-Stack-Boilerplate</a> |
 | No language detected | 17 | ███████▏ | 593 | #4 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
-| Python | 16 | ██████▊ | 790 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
+| Python | 16 | ██████▊ | 791 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
 | TypeScript | 11 | ████▋ | 276 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
 | Dart | 11 | ████▋ | 160 | #20 <a href="https://github.com/BigO-Moha/Telegram-DropperRat">BigO-Moha/Telegram-DropperRat</a> |
-| Rust | 9 | ███▊ | 563 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
+| Rust | 9 | ███▊ | 564 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
 | Jupyter Notebook | 4 | █▋ | 408 | #5 <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026">somastllc/Jun-ds-ml-bootcamp-2026</a> |
 | HTML | 4 | █▋ | 35 | #67 <a href="https://github.com/khalidhussein957/Header">khalidhussein957/Header</a> |
 | PHP | 3 | █▎ | 267 | #2 <a href="https://github.com/rgranadino/mage2_vagrant">rgranadino/mage2&#95;vagrant</a> |

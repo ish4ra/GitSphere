@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/mwinamijr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwinamijr/django-scms"><b>mwinamijr/django-scms</b></a><br><sub>This a full school management system with all functionalities needed to manage the entire school or college</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">77</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/VICAR"><b>NASA-AMMOS/VICAR</b></a><br><sub>VICAR, which stands for Video Image Communication And Retrieval, is a general purpose image processing software system…</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">15</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/mwinamijr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwinamijr/django-scms"><b>mwinamijr/django-scms</b></a><br><sub>This a full school management system with all functionalities needed to manage the entire school or college</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">77</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/MegaJoctan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MegaJoctan/StrategyTester5"><b>MegaJoctan/StrategyTester5</b></a><br><sub>A strategy tester for MetaTrader5 in Python language</sub></td>
 <td align="right"><b>44</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>

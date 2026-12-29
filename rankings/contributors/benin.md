@@ -1847,17 +1847,17 @@
 | 987 | [CLAUDIO MOISE GANFA](https://github.com/hfritieux) <sub>&#64;hfritieux</sub> | **3** | 1 | 0 | 0 | 0 |
 | 988 | [Koffi Moïse Bienvenu Sodjinou](https://github.com/hosannadc) <sub>&#64;hosannadc</sub> | **3** | 1 | 0 | 0 | 0 |
 | 989 | [hounmasseroi799-cyber](https://github.com/hounmasseroi799-cyber) <sub>&#64;hounmasseroi799-cyber</sub> | **3** | 1 | 0 | 0 | 0 |
-| 990 | [Nazaire ADJAKOUN](https://github.com/Latour12) <sub>&#64;Latour12</sub> | **3** | 1 | 1 | 0 | 0 |
-| 991 | [Marie-Otniel HOUEDOTE](https://github.com/Marie-Otniel) <sub>&#64;Marie-Otniel</sub> | **3** | 1 | 0 | 0 | 0 |
-| 992 | [Bimbo](https://github.com/tolaba) <sub>&#64;tolaba</sub> | **3** | 1 | 0 | 0 | 0 |
-| 993 | [Roméo KAKPO](https://github.com/romeokakpo) <sub>&#64;romeokakpo</sub> | **3** | 0 | 0 | 0 | 0 |
-| 994 | [hijus dev](https://github.com/adangnissodehenri7-png) <sub>&#64;adangnissodehenri7-png</sub> | **3** | 0 | 0 | 0 | 0 |
-| 995 | [Aude OLODO](https://github.com/audolodo-crypto) <sub>&#64;audolodo-crypto</sub> | **3** | 0 | 0 | 0 | 0 |
-| 996 | [Nervely JEAN CHARLES](https://github.com/charly-cyber) <sub>&#64;charly-cyber</sub> | **3** | 0 | 3 | 0 | 0 |
-| 997 | [Franklin](https://github.com/frankl1n-dev) <sub>&#64;frankl1n-dev</sub> | **3** | 0 | 0 | 0 | 0 |
-| 998 | [M&#39;PO N&#39;YOIKI M&#39;moutala Léon](https://github.com/mmoutalaleonmponyoiki-png) <sub>&#64;mmoutalaleonmponyoiki-png</sub> | **3** | 0 | 0 | 0 | 0 |
-| 999 | [Pascal S. KAKPO](https://github.com/pascalkakpo) <sub>&#64;pascalkakpo</sub> | **3** | 0 | 0 | 0 | 0 |
-| 1000 | [TOSSOU Tatiana](https://github.com/tatianatossou443-ui) <sub>&#64;tatianatossou443-ui</sub> | **3** | 0 | 0 | 0 | 0 |
+| 990 | [Jynho BOTCHI](https://github.com/JCS4256) <sub>&#64;JCS4256</sub> | **3** | 1 | 0 | 0 | 0 |
+| 991 | [Nazaire ADJAKOUN](https://github.com/Latour12) <sub>&#64;Latour12</sub> | **3** | 1 | 1 | 0 | 0 |
+| 992 | [Marie-Otniel HOUEDOTE](https://github.com/Marie-Otniel) <sub>&#64;Marie-Otniel</sub> | **3** | 1 | 0 | 0 | 0 |
+| 993 | [Bimbo](https://github.com/tolaba) <sub>&#64;tolaba</sub> | **3** | 1 | 0 | 0 | 0 |
+| 994 | [Roméo KAKPO](https://github.com/romeokakpo) <sub>&#64;romeokakpo</sub> | **3** | 0 | 0 | 0 | 0 |
+| 995 | [hijus dev](https://github.com/adangnissodehenri7-png) <sub>&#64;adangnissodehenri7-png</sub> | **3** | 0 | 0 | 0 | 0 |
+| 996 | [Aude OLODO](https://github.com/audolodo-crypto) <sub>&#64;audolodo-crypto</sub> | **3** | 0 | 0 | 0 | 0 |
+| 997 | [Nervely JEAN CHARLES](https://github.com/charly-cyber) <sub>&#64;charly-cyber</sub> | **3** | 0 | 3 | 0 | 0 |
+| 998 | [Franklin](https://github.com/frankl1n-dev) <sub>&#64;frankl1n-dev</sub> | **3** | 0 | 0 | 0 | 0 |
+| 999 | [M&#39;PO N&#39;YOIKI M&#39;moutala Léon](https://github.com/mmoutalaleonmponyoiki-png) <sub>&#64;mmoutalaleonmponyoiki-png</sub> | **3** | 0 | 0 | 0 | 0 |
+| 1000 | [Pascal S. KAKPO](https://github.com/pascalkakpo) <sub>&#64;pascalkakpo</sub> | **3** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,396 of 1,513 discovered developers (117 awaiting measurement).
+- **Measured:** 1,396 of 1,506 discovered developers (110 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

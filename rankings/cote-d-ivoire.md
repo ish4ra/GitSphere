@@ -101,16 +101,16 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/franckalain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franckalain/financial-machine-learning"><b>franckalain/financial-machine-learning</b></a></td>
+<td><img src="https://github.com/codedivoire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedivoire/made-in-ci"><b>codedivoire/made-in-ci</b></a><br><sub>Repertoire du code Made in CI</sub></td>
 <td align="right"><b>63</b></td>
-<td align="right">5</td>
+<td align="right">19</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/codedivoire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedivoire/made-in-ci"><b>codedivoire/made-in-ci</b></a><br><sub>Repertoire du code Made in CI</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">19</td>
+<td><img src="https://github.com/franckalain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franckalain/financial-machine-learning"><b>franckalain/financial-machine-learning</b></a></td>
+<td align="right"><b>63</b></td>
+<td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
@@ -164,22 +164,22 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/catchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catchain/gram-vanity"><b>catchain/gram-vanity</b></a><br><sub>Local vanity address miner for Telegram Wallet</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">17</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/Mr-KAM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mr-KAM/cartograpy"><b>Mr-KAM/cartograpy</b></a><br><sub>A Python library for easily loading, processing, and mapping geographic data in just a few lines of code.</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">7</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">22</td>
-<td><img src="https://github.com/catchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catchain/gram-vanity"><b>catchain/gram-vanity</b></a><br><sub>Local vanity address miner for Telegram Wallet</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">17</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">23</td>
 <td><img src="https://github.com/catchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catchain/address-book"><b>catchain/address-book</b></a><br><sub>Tonscan.org addresses repository</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">33</td>
 <td>JavaScript</td>
 </tr>
@@ -734,20 +734,20 @@
 | :-- | --: | :-- | --: | :-- |
 | PHP | 13 | ████████ | 397 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
 | TypeScript | 13 | ████████ | 232 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
-| No language detected | 9 | █████▌ | 682 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
+| No language detected | 9 | █████▌ | 683 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
 | Java | 8 | ████▉ | 607 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
-| JavaScript | 7 | ████▎ | 478 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
+| JavaScript | 7 | ████▎ | 479 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | CSS | 6 | ███▊ | 133 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
 | Dart | 6 | ███▊ | 57 | #42 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
 | HTML | 6 | ███▊ | 54 | #45 <a href="https://github.com/angebagui/equilibre-orm">angebagui/equilibre-orm</a> |
 | Go | 4 | ██▌ | 77 | #15 <a href="https://github.com/luuuc/sense">luuuc/sense</a> |
-| Jupyter Notebook | 4 | ██▌ | 64 | #21 <a href="https://github.com/Mr-KAM/cartograpy">Mr-KAM/cartograpy</a> |
+| Jupyter Notebook | 4 | ██▌ | 64 | #22 <a href="https://github.com/Mr-KAM/cartograpy">Mr-KAM/cartograpy</a> |
 | Python | 4 | ██▌ | 46 | #37 <a href="https://github.com/kaanari-tech/fastapi-boilerplate">kaanari-tech/fastapi-boilerplate</a> |
 | Kotlin | 3 | █▉ | 59 | #20 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
 | C++ | 3 | █▉ | 37 | #29 <a href="https://github.com/kingcortex/pic_in_pic">kingcortex/pic&#95;in&#95;pic</a> |
 | Shell | 3 | █▉ | 30 | #41 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
 | Vue | 2 | █▎ | 282 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
-| C | 2 | █▎ | 218 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
+| C | 2 | █▎ | 219 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
 | MDX | 2 | █▎ | 55 | #17 <a href="https://github.com/lomiafrica/lomi.">lomiafrica/lomi.</a> |
 | V | 2 | █▎ | 22 | #43 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
 | SCSS | 1 | ▋ | 15 | #36 <a href="https://github.com/andreatchori/Fendee">andreatchori/Fendee</a> |

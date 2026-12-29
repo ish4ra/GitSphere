@@ -126,9 +126,9 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/waznahHMS"><img src="https://avatars.githubusercontent.com/u/202608717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waznahHMS"><b>Key</b></a><br><sub>&#64;waznahHMS · 4 followers</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">147</td>
-<td align="right">10</td>
+<td align="right"><b>209</b></td>
+<td align="right">186</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/wfspr"><img src="https://avatars.githubusercontent.com/u/25943507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wfspr"><b>wfspr</b></a><br><sub>&#64;wfspr · 14 followers</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">138</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/naqiuddinihsan"><img src="https://avatars.githubusercontent.com/u/15049683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naqiuddinihsan"><b>Ihsan</b></a><br><sub>&#64;naqiuddinihsan · 2 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">154</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/wfspr"><img src="https://avatars.githubusercontent.com/u/25943507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wfspr"><b>wfspr</b></a><br><sub>&#64;wfspr · 14 followers</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">137</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/VER-SI"><img src="https://avatars.githubusercontent.com/u/263158878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VER-SI"><b>Haziq</b></a><br><sub>&#64;VER-SI · 3 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">39</td>
+<td align="right"><b>50</b></td>
+<td align="right">40</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

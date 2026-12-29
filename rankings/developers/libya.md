@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LY.json">JSON</a>
 
 </div>
 
@@ -825,7 +825,7 @@
 | 191 | [Mohamed El-Forgani](https://github.com/elforgaani) <sub>&#64;elforgaani</sub> | **12** | 31 | <sub>Tripoli, Libya</sub> |
 | 192 | [Eslam Hussein](https://github.com/Eslam-Hussein-2027) <sub>&#64;Eslam-Hussein-2027</sub> | **12** | 24 | <sub>Benghazi, Libya</sub> |
 | 193 | [Hamed Nuri Goma](https://github.com/HAMEDNGOMA) <sub>&#64;HAMEDNGOMA</sub> | **12** | 24 | <sub>libya</sub> |
-| 194 | [ahmad](https://github.com/ahm4dmufti) <sub>&#64;ahm4dmufti</sub> | **12** | 21 | <sub>Libya</sub> |
+| 194 | [ahmad](https://github.com/ahm4dmufti) <sub>&#64;ahm4dmufti</sub> | **12** | 23 | <sub>Libya</sub> |
 | 195 | [Abdulmlik ben ali](https://github.com/abdulmlik) <sub>&#64;abdulmlik</sub> | **12** | 20 | <sub>Tripoli, Libya</sub> |
 | 196 | [Fathi Alamre](https://github.com/fathialamre) <sub>&#64;fathialamre</sub> | **12** | 20 | <sub>Tipoli Libya</sub> |
 | 197 | [Haitham AlMahdi](https://github.com/imatteh) <sub>&#64;imatteh</sub> | **12** | 19 | <sub>Libya</sub> |

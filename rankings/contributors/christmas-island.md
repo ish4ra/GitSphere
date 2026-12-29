@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>19</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>19</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CX.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Johnlyq"><img src="https://avatars.githubusercontent.com/u/33657623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johnlyq"><b>QQ强</b></a><br><sub>&#64;Johnlyq · 11 followers</sub></td>
-<td align="right"><b>26</b></td>
+<td align="right"><b>25</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>

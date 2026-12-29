@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/YT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/YT.json">JSON</a>
 
 </div>
 
@@ -152,15 +152,6 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/w6srgsssbs-ai"><img src="https://avatars.githubusercontent.com/u/251293476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w6srgsssbs-ai"><b>ALTER6</b></a><br><sub>&#64;w6srgsssbs-ai · 0 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/ssrb"><img src="https://avatars.githubusercontent.com/u/1386579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssrb"><b>Sebastian</b></a><br><sub>&#64;ssrb · 16 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -169,7 +160,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/ardani37"><img src="https://avatars.githubusercontent.com/u/23410563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ardani37"><b>ardani37</b></a><br><sub>&#64;ardani37 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -178,8 +169,17 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Ikballive70-hash"><img src="https://avatars.githubusercontent.com/u/304641354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ikballive70-hash"><b>MOUSSA BEN</b></a><br><sub>&#64;Ikballive70-hash · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/w6srgsssbs-ai"><img src="https://avatars.githubusercontent.com/u/251293476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w6srgsssbs-ai"><b>ALTER6</b></a><br><sub>&#64;w6srgsssbs-ai · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -212,7 +212,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Feyçoil Mouhoussoune](https://github.com/feycoil) <sub>&#64;feycoil</sub> | **192** | #2 |
 | 🥈 | [Thanane Mamou](https://github.com/Thanane15M) <sub>&#64;Thanane15M</sub> | **9** | #4 |
-| 🥉 | [Sebastian](https://github.com/ssrb) <sub>&#64;ssrb</sub> | **1** | #16 |
+| 🥉 | [Sebastian](https://github.com/ssrb) <sub>&#64;ssrb</sub> | **1** | #15 |
 
 </details>
 

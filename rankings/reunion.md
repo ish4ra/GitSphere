@@ -269,52 +269,52 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/whatsapp-mcp"><b>edouard-claude/whatsapp-mcp</b></a><br><sub>Full-featured WhatsApp MCP server: Rust MCP server + Go whatsmeow bridge. 39 tools, resources, prompts, live notificati…</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">4</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/zduputel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zduputel/wavemod"><b>zduputel/wavemod</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/elmarco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elmarco/coolkey"><b>elmarco/coolkey</b></a><br><sub>Coolkey from fedora project</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/fvsch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fvsch/monospace-theme"><b>fvsch/monospace-theme</b></a> <sub>archived</sub><br><sub>Minimalist Tumblr theme with a plain text look, based on ReMarkdown</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/DSIMB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DSIMB/PEGASUS"><b>DSIMB/PEGASUS</b></a><br><sub>MD-derived protein flexibility prediction</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/codetospec"><b>edouard-claude/codetospec</b></a><br><sub>Turn a legacy codebase into a verifiable, versionable knowledge graph of its business rules — LLM map/reduce inside det…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/DSIMB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DSIMB/MEDUSA"><b>DSIMB/MEDUSA</b></a><br><sub>A Deep Learning based protein flexibility prediction tool.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Perl</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/whatsapp-mcp"><b>edouard-claude/whatsapp-mcp</b></a><br><sub>Full-featured WhatsApp MCP server: Rust MCP server + Go whatsmeow bridge. 39 tools, resources, prompts, live notificati…</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">2</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -745,8 +745,8 @@
 | HTML | 3 | █▊ | 120 | #9 <a href="https://github.com/jonathan-pyt/pepite">jonathan-pyt/pepite</a> |
 | Perl | 3 | █▊ | 44 | #18 <a href="https://github.com/DSIMB/SWORD2">DSIMB/SWORD2</a> |
 | Jupyter Notebook | 3 | █▊ | 31 | #24 <a href="https://github.com/DSIMB/PoincareMSA">DSIMB/PoincareMSA</a> |
-| C | 3 | █▊ | 20 | #37 <a href="https://github.com/elmarco/coolkey">elmarco/coolkey</a> |
-| Rust | 3 | █▊ | 19 | #42 <a href="https://github.com/edouard-claude/whatsapp-mcp">edouard-claude/whatsapp-mcp</a> |
+| C | 3 | █▊ | 20 | #38 <a href="https://github.com/elmarco/coolkey">elmarco/coolkey</a> |
+| Rust | 3 | █▊ | 20 | #36 <a href="https://github.com/edouard-claude/whatsapp-mcp">edouard-claude/whatsapp-mcp</a> |
 | SCSS | 1 | ▋ | 158 | #4 <a href="https://github.com/fvsch/remarkdown">fvsch/remarkdown</a> |
 | C++ | 1 | ▋ | 100 | #8 <a href="https://github.com/m1cr0lab-esp32/esp-now-network-and-wifi-gateway">m1cr0lab-esp32/esp-now-network-and-wifi…</a> |
 | Astro | 1 | ▋ | 62 | #12 <a href="https://github.com/PhilDL/astro-starter-ghost">PhilDL/astro-starter-ghost</a> |

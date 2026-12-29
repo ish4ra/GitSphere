@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
 
 </div>
 
@@ -833,15 +833,15 @@
 | 199 | [Peter Ndengo](https://github.com/Frdrcpeter007) <sub>&#64;Frdrcpeter007</sub> | **15** | 40 | <sub>Kinshasa</sub> |
 | 200 | [Jonathan Monkila](https://github.com/JoeM1990) <sub>&#64;JoeM1990</sub> | **15** | 36 | <sub>kinshasa,RDC</sub> |
 | 201 | [&#95;tegrakmd](https://github.com/tegrakmd) <sub>&#64;tegrakmd</sub> | **15** | 35 | <sub>DRC 🇨🇩</sub> |
-| 202 | [Sombre Mael](https://github.com/Sombre-mael) <sub>&#64;Sombre-mael</sub> | **15** | 20 | <sub>Lubumbashi, RDC</sub> |
-| 203 | [Rebecca Tshikadile](https://github.com/beckyo6) <sub>&#64;beckyo6</sub> | **15** | 10 | <sub>DRC</sub> |
-| 204 | [Bienv VASIMA](https://github.com/bienv-007) <sub>&#64;bienv-007</sub> | **15** | 8 | <sub>Butembo, DRC</sub> |
-| 205 | [Brandon](https://github.com/BrandonPatauli) <sub>&#64;BrandonPatauli</sub> | **15** | 7 | <sub>Kinshasa</sub> |
-| 206 | [Ben Kanku Barthélemy](https://github.com/VirgoCoachman) <sub>&#64;VirgoCoachman</sub> | **14** | 68 | <sub>Lubumbashi, Haut-Katanga, DRC</sub> |
-| 207 | [docre](https://github.com/docre170) <sub>&#64;docre170</sub> | **14** | 39 | <sub>kinshasa/RDC</sub> |
-| 208 | [Exousia KASEKA](https://github.com/duc243) <sub>&#64;duc243</sub> | **14** | 39 | <sub>Kinshasa - DRC</sub> |
-| 209 | [Nzanzu Lwanzo](https://github.com/Nzanzu-Lwanzo) <sub>&#64;Nzanzu-Lwanzo</sub> | **14** | 31 | <sub>Lubumbashi</sub> |
-| 210 | [Credo Kanumbedi](https://github.com/Credok12) <sub>&#64;Credok12</sub> | **14** | 21 | <sub>Democratic Republic of the Congo</sub> |
+| 202 | [Rebecca Tshikadile](https://github.com/beckyo6) <sub>&#64;beckyo6</sub> | **15** | 10 | <sub>DRC</sub> |
+| 203 | [Bienv VASIMA](https://github.com/bienv-007) <sub>&#64;bienv-007</sub> | **15** | 8 | <sub>Butembo, DRC</sub> |
+| 204 | [Brandon](https://github.com/BrandonPatauli) <sub>&#64;BrandonPatauli</sub> | **15** | 7 | <sub>Kinshasa</sub> |
+| 205 | [Ben Kanku Barthélemy](https://github.com/VirgoCoachman) <sub>&#64;VirgoCoachman</sub> | **14** | 68 | <sub>Lubumbashi, Haut-Katanga, DRC</sub> |
+| 206 | [docre](https://github.com/docre170) <sub>&#64;docre170</sub> | **14** | 39 | <sub>kinshasa/RDC</sub> |
+| 207 | [Exousia KASEKA](https://github.com/duc243) <sub>&#64;duc243</sub> | **14** | 39 | <sub>Kinshasa - DRC</sub> |
+| 208 | [Nzanzu Lwanzo](https://github.com/Nzanzu-Lwanzo) <sub>&#64;Nzanzu-Lwanzo</sub> | **14** | 31 | <sub>Lubumbashi</sub> |
+| 209 | [Credo Kanumbedi](https://github.com/Credok12) <sub>&#64;Credok12</sub> | **14** | 21 | <sub>Democratic Republic of the Congo</sub> |
+| 210 | [Sombre Mael](https://github.com/Sombre-mael) <sub>&#64;Sombre-mael</sub> | **14** | 21 | <sub>Lubumbashi, RDC</sub> |
 | 211 | [Stéphane Ngoyi](https://github.com/StindCo) <sub>&#64;StindCo</sub> | **14** | 20 | <sub>Kinshasa</sub> |
 | 212 | [Youri Mukaz](https://github.com/yourimukaz) <sub>&#64;yourimukaz</sub> | **14** | 11 | <sub>Haut Katanga/ Lubumbashi</sub> |
 | 213 | [Gorvely Tasinda](https://github.com/gorvelyfab) <sub>&#64;gorvelyfab</sub> | **14** | 10 | <sub>Kinshasa, DRC</sub> |
@@ -1229,7 +1229,7 @@
 | 579 | [Assina](https://github.com/assinam) <sub>&#64;assinam</sub> | **3** | 35 | <sub>Kinshasa</sub> |
 | 580 | [Bervelin Lumesa](https://github.com/bervelin-lumesa) <sub>&#64;bervelin-lumesa</sub> | **3** | 35 | <sub>Kinshasa, DRC</sub> |
 | 581 | [&#64;blanchard](https://github.com/BlanchardIlela) <sub>&#64;BlanchardIlela</sub> | **3** | 33 | <sub>Kinshasa</sub> |
-| 582 | [Michel kas](https://github.com/michelkas) <sub>&#64;michelkas</sub> | **3** | 29 | <sub>Lubumbashi-RDC</sub> |
+| 582 | [Michel kas](https://github.com/michelkas) <sub>&#64;michelkas</sub> | **3** | 30 | <sub>Lubumbashi-RDC</sub> |
 | 583 | [Frank Makolongo](https://github.com/frank-2001) <sub>&#64;frank-2001</sub> | **3** | 28 | <sub>RDCongo/Nord-Kivu/Beni</sub> |
 | 584 | [Jenovic Nginamau](https://github.com/jenobrock) <sub>&#64;jenobrock</sub> | **3** | 25 | <sub>Kinshasa</sub> |
 | 585 | [francknumbi](https://github.com/francknumbi) <sub>&#64;francknumbi</sub> | **3** | 24 | <sub>DRC lubumbashi</sub> |
@@ -1522,7 +1522,7 @@
 | 864 | [Strat mil&#39;s](https://github.com/Strategiemilambopaul) <sub>&#64;Strategiemilambopaul</sub> | **1** | 26 | <sub>kinshasa</sub> |
 | 865 | [Senior Sensei Kalambay](https://github.com/Sympa-dev) <sub>&#64;Sympa-dev</sub> | **1** | 26 | <sub>Kinshasa</sub> |
 | 866 | [Jessy Djonga](https://github.com/djelka243) <sub>&#64;djelka243</sub> | **1** | 25 | <sub>Kinshasa, RDC</sub> |
-| 867 | [Yannick Magayane](https://github.com/YannickMagayane) <sub>&#64;YannickMagayane</sub> | **1** | 25 | <sub>Lubumbashi</sub> |
+| 867 | [Yannick Magayane](https://github.com/YannickMagayane) <sub>&#64;YannickMagayane</sub> | **1** | 25 | <sub>Lubumbashi, DR Congo</sub> |
 | 868 | [Divin Ntwali](https://github.com/divinntwali119) <sub>&#64;divinntwali119</sub> | **1** | 24 | <sub>Kinshasa</sub> |
 | 869 | [Médard Kongolo](https://github.com/MrdKongolo) <sub>&#64;MrdKongolo</sub> | **1** | 24 | <sub>Lubumbashi, DRC</sub> |
 | 870 | [Nathan](https://github.com/Nathan-Sasa) <sub>&#64;Nathan-Sasa</sub> | **1** | 24 | <sub>Kinshasa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,775 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,771 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;129k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;129k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TH.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/holilayet"><img src="https://avatars.githubusercontent.com/u/277921892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holilayet"><b>Holi Layet</b></a><br><sub>&#64;holilayet</sub></td>
-<td align="right"><b>3,043</b></td>
+<td align="right"><b>3,046</b></td>
 <td align="right">48</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -766,8 +766,8 @@
 | 132 | [Kaung Myat Lwin](https://github.com/kaungmyatlwin) <sub>&#64;kaungmyatlwin</sub> | **182** | 59 | <sub>Bangkok</sub> |
 | 133 | [Wiput Pootong](https://github.com/wiput1999) <sub>&#64;wiput1999</sub> | **181** | 173 | <sub>Bangkok, Thailand</sub> |
 | 134 | [Thanabodee Charoenpiriyakij](https://github.com/wingyplus) <sub>&#64;wingyplus</sub> | **179** | 565 | <sub>Bangkok Thailand</sub> |
-| 135 | [Chakrit Wichian](https://github.com/chakrit) <sub>&#64;chakrit</sub> | **179** | 189 | <sub>Bangkok, Thailand</sub> |
-| 136 | [Dan Stein / DJ Fresh](https://github.com/happy-machine) <sub>&#64;happy-machine</sub> | **179** | 25 | <sub>Bangkok, Thailand</sub> |
+| 135 | [Dan Stein / DJ Fresh](https://github.com/happy-machine) <sub>&#64;happy-machine</sub> | **179** | 25 | <sub>Bangkok, Thailand</sub> |
+| 136 | [Chakrit Wichian](https://github.com/chakrit) <sub>&#64;chakrit</sub> | **178** | 189 | <sub>Bangkok, Thailand</sub> |
 | 137 | [Sathit Seethaphon](https://github.com/dixonsatit) <sub>&#64;dixonsatit</sub> | **178** | 108 | <sub>Khon Kaen Thailand</sub> |
 | 138 | [Rati Wannapanop](https://github.com/ratiw) <sub>&#64;ratiw</sub> | **177** | 75 | <sub>Nonthaburi, Thailand</sub> |
 | 139 | [Naing Linn Khant](https://github.com/nainglinnkhant) <sub>&#64;nainglinnkhant</sub> | **176** | 39 | <sub>Bangkok</sub> |
@@ -877,10 +877,10 @@
 | 243 | [thee](https://github.com/betich) <sub>&#64;betich</sub> | **117** | 81 | <sub>bangkok, thailand</sub> |
 | 244 | [Nonthawit Doungsodsri](https://github.com/nontravis) <sub>&#64;nontravis</sub> | **117** | 61 | <sub>Bangkok, Thailand</sub> |
 | 245 | [Dylan Jay](https://github.com/djay) <sub>&#64;djay</sub> | **117** | 46 | <sub>Bangkok, Thailand</sub> |
-| 246 | [Raweeroj Thongdee](https://github.com/redzenova) <sub>&#64;redzenova</sub> | **117** | 32 | <sub>Bangkok, Thailand</sub> |
-| 247 | [Akkarapon Phikulsri](https://github.com/akkaraponph) <sub>&#64;akkaraponph</sub> | **116** | 139 | <sub>localhost - Thailand</sub> |
-| 248 | [Attapol Thamrongrattanarit](https://github.com/attapol) <sub>&#64;attapol</sub> | **116** | 42 | <sub>Bangkok, Thailand</sub> |
-| 249 | [Hein Thant Maung Maung](https://github.com/heinthanth) <sub>&#64;heinthanth</sub> | **116** | 36 | <sub>Thailand</sub> |
+| 246 | [Hein Thant Maung Maung](https://github.com/heinthanth) <sub>&#64;heinthanth</sub> | **117** | 36 | <sub>Thailand</sub> |
+| 247 | [Raweeroj Thongdee](https://github.com/redzenova) <sub>&#64;redzenova</sub> | **117** | 32 | <sub>Bangkok, Thailand</sub> |
+| 248 | [Akkarapon Phikulsri](https://github.com/akkaraponph) <sub>&#64;akkaraponph</sub> | **116** | 139 | <sub>localhost - Thailand</sub> |
+| 249 | [Attapol Thamrongrattanarit](https://github.com/attapol) <sub>&#64;attapol</sub> | **116** | 42 | <sub>Bangkok, Thailand</sub> |
 | 250 | [Bryan Berry](https://github.com/bryanwb) <sub>&#64;bryanwb</sub> | **115** | 162 | <sub>Bangkok, Thailand</sub> |
 
 </details>
@@ -1555,7 +1555,7 @@
 | 897 | [iTUTOR](https://github.com/tutorgaming) <sub>&#64;tutorgaming</sub> | **38** | 326 | <sub>Bangkok, Thailand</sub> |
 | 898 | [Nu](https://github.com/Autoplay1999) <sub>&#64;Autoplay1999</sub> | **38** | 149 | <sub>Thailand</sub> |
 | 899 | [Sarun Intaralawan](https://github.com/sarunint) <sub>&#64;sarunint</sub> | **38** | 119 | <sub>Thailand</sub> |
-| 900 | [Somprasong Damyos](https://github.com/somprasongd) <sub>&#64;somprasongd</sub> | **38** | 78 | <sub>Phuket, Thailand</sub> |
+| 900 | [Somprasong Damyos](https://github.com/somprasongd) <sub>&#64;somprasongd</sub> | **38** | 79 | <sub>Phuket, Thailand</sub> |
 | 901 | [Wisit Srimala](https://github.com/palmfuture) <sub>&#64;palmfuture</sub> | **38** | 71 | <sub>Bangkok, Thailand</sub> |
 | 902 | [Nathan Yiangsuppanontr](https://github.com/zartre) <sub>&#64;zartre</sub> | **38** | 66 | <sub>Bangkok, Thailand</sub> |
 | 903 | [Chayoot Kosiwanich](https://github.com/khunfloat) <sub>&#64;khunfloat</sub> | **38** | 64 | <sub>Bangkok, Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

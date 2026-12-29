@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>792</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>792</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TM.json">JSON</a>
 
 </div>
 
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazchollaev"><b>Oraznyýaz Çollaýew</b></a><br><sub>&#64;orazchollaev</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">30</td>
+<td align="right"><b>115</b></td>
+<td align="right">32</td>
 <td><sub>Turkmenistan, Ashgabat</sub></td>
 </tr>
 <tr>
@@ -1434,7 +1434,7 @@
 | 776 | [MaxLozinski](https://github.com/soles2006) <sub>&#64;soles2006</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
 | 777 | [erisqw2](https://github.com/srrybby2010) <sub>&#64;srrybby2010</sub> | **0** | 0 | <sub>turkmenistan</sub> |
 | 778 | [Suleyman Geldiyew](https://github.com/Suleyman-g) <sub>&#64;Suleyman-g</sub> | **0** | 0 | <sub>Ashgabat Turkmenistan</sub> |
-| 779 | [superVanish](https://github.com/superVanish) <sub>&#64;superVanish</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 779 | [Safeswing2](https://github.com/superVanish) <sub>&#64;superVanish</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
 | 780 | [Cameron](https://github.com/sweeneyc07) <sub>&#64;sweeneyc07</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
 | 781 | [Tkm&#95;Swift](https://github.com/swift2002) <sub>&#64;swift2002</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
 | 782 | [TsarNicholasII](https://github.com/TsarNicholasII) <sub>&#64;TsarNicholasII</sub> | **0** | 0 | <sub>Ашхабад, Туркменистан</sub> |

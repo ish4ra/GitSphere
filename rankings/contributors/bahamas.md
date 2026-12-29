@@ -90,11 +90,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/itzzzryze"><img src="https://avatars.githubusercontent.com/u/74117745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itzzzryze"><b>samsam</b></a><br><sub>&#64;itzzzryze · 5 followers</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">221</td>
 <td align="right">29</td>
 <td align="right">0</td>
-<td align="right">11</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -225,36 +225,36 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/jromer242"><img src="https://avatars.githubusercontent.com/u/86940219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jromer242"><b>jromer242</b></a><br><sub>&#64;jromer242 · 9 followers</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">54</td>
+<td align="right"><b>64</b></td>
+<td align="right">58</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/jsphpndr"><img src="https://avatars.githubusercontent.com/u/30876622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsphpndr"><b>Joseph Pinder</b></a><br><sub>&#64;jsphpndr · 38 followers</sub></td>
-<td align="right"><b>56</b></td>
+<td><a href="https://github.com/bmo242"><img src="https://avatars.githubusercontent.com/u/7594745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmo242"><b>Brandon Morrison</b></a><br><sub>&#64;bmo242 · 2 followers</sub></td>
+<td align="right"><b>59</b></td>
 <td align="right">55</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/jsphpndr"><img src="https://avatars.githubusercontent.com/u/30876622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsphpndr"><b>Joseph Pinder</b></a><br><sub>&#64;jsphpndr · 38 followers</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">54</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/charlieboi0"><img src="https://avatars.githubusercontent.com/u/70406184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charlieboi0"><b>charlieboi</b></a><br><sub>&#64;charlieboi0 · 2 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">47</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/bmo242"><img src="https://avatars.githubusercontent.com/u/7594745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmo242"><b>Brandon Morrison</b></a><br><sub>&#64;bmo242 · 2 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">48</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -992,7 +992,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Lorant](https://github.com/lorant-one) <sub>&#64;lorant-one</sub> | **19** | #1 |
-| 🥈 | [samsam](https://github.com/itzzzryze) <sub>&#64;itzzzryze</sub> | **11** | #8 |
+| 🥈 | [samsam](https://github.com/itzzzryze) <sub>&#64;itzzzryze</sub> | **9** | #8 |
 | 🥉 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **5** | #31 |
 | 4 | [Cheng&#95;FANG](https://github.com/AmoyNo9) <sub>&#64;AmoyNo9</sub> | **5** | #64 |
 | 5 | [KSSOMSMIL3S](https://github.com/KSSOMSMIL3S) <sub>&#64;KSSOMSMIL3S</sub> | **3** | #49 |

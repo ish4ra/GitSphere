@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Nelson-Cheung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nelson-Cheung/latex-book-template"><b>Nelson-Cheung/latex-book-template</b></a><br><sub>LaTeX中文书籍模板</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">21</td>
 <td>TeX</td>
 </tr>
@@ -739,7 +739,7 @@
 | Go | 7 | ██▋ | 58 | #10 <a href="https://github.com/aantoooon/FortmaticAuth">aantoooon/FortmaticAuth</a> |
 | C# | 5 | █▉ | 96 | #7 <a href="https://github.com/Jiiks/asar.net">Jiiks/asar.net</a> |
 | Rust | 5 | █▉ | 36 | #31 <a href="https://github.com/aantoooon/BinanceConnector">aantoooon/BinanceConnector</a> |
-| TeX | 3 | █▏ | 132 | #4 <a href="https://github.com/Nelson-Cheung/latex-book-template">Nelson-Cheung/latex-book-template</a> |
+| TeX | 3 | █▏ | 133 | #4 <a href="https://github.com/Nelson-Cheung/latex-book-template">Nelson-Cheung/latex-book-template</a> |
 | No language detected | 3 | █▏ | 22 | #21 <a href="https://github.com/Naxela/Armory_Digest">Naxela/Armory&#95;Digest</a> |
 | C | 2 | ▊ | 816 | #3 <a href="https://github.com/MicroPythonOS/MicroPythonOS">MicroPythonOS/MicroPythonOS</a> |
 | HTML | 2 | ▊ | 11 | #43 <a href="https://github.com/pragmaticpapers/pragmaticpapers.github.io">pragmaticpapers/pragmaticpapers.github.…</a> |

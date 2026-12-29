@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>54</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>54</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;5.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SC.json">JSON</a>
 
 </div>
 
@@ -107,19 +107,19 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/lauval"><img src="https://avatars.githubusercontent.com/u/63460706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauval"><b>Laurent Valentin</b></a><br><sub>&#64;lauval · 6 followers</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">105</td>
-<td align="right">1</td>
+<td><a href="https://github.com/cyberfantomo"><img src="https://avatars.githubusercontent.com/u/244852568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberfantomo"><b>CyberFantomo</b></a><br><sub>&#64;cyberfantomo · 1 followers</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">167</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/cyberfantomo"><img src="https://avatars.githubusercontent.com/u/244852568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberfantomo"><b>CyberFantomo</b></a><br><sub>&#64;cyberfantomo · 1 followers</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">111</td>
-<td align="right">0</td>
+<td><a href="https://github.com/lauval"><img src="https://avatars.githubusercontent.com/u/63460706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauval"><b>Laurent Valentin</b></a><br><sub>&#64;lauval · 6 followers</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">105</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

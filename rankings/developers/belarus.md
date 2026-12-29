@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 887</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 890</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
 
 </div>
 
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/NexiusTailer"><img src="https://avatars.githubusercontent.com/u/13169094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NexiusTailer"><b>Nexius</b></a><br><sub>&#64;NexiusTailer</sub></td>
 <td align="right"><b>121</b></td>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><sub>Gomel, Belarus</sub></td>
 </tr>
 <tr>
@@ -437,24 +437,24 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/nbulaj"><img src="https://avatars.githubusercontent.com/u/1443426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbulaj"><b>Nikita Bulai</b></a><br><sub>&#64;nbulaj</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">25</td>
+<td><sub>Grodno, Belarus</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/staniel359"><img src="https://avatars.githubusercontent.com/u/18214933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/staniel359"><b>Aleksey Shpakovsky</b></a><br><sub>&#64;staniel359</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">3</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/fxpw"><img src="https://avatars.githubusercontent.com/u/84588274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fxpw"><b>fxpw</b></a><br><sub>&#64;fxpw</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">231</td>
 <td><sub>Belarus</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/nbulaj"><img src="https://avatars.githubusercontent.com/u/1443426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbulaj"><b>Nikita Bulai</b></a><br><sub>&#64;nbulaj</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">25</td>
-<td><sub>Grodno, Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -819,7 +819,7 @@
 | 185 | [Denis Tatarinov](https://github.com/skillforce) <sub>&#64;skillforce</sub> | **32** | 9 | <sub>Belarus, Minsk</sub> |
 | 186 | [Aleksandr](https://github.com/slipNET) <sub>&#64;slipNET</sub> | **32** | 0 | <sub>Republic of Belarus</sub> |
 | 187 | [Maxim](https://github.com/KalinkinFiz) <sub>&#64;KalinkinFiz</sub> | **31** | 61 | <sub>Minsk, Belarus</sub> |
-| 188 | [Konstantsin Betenya](https://github.com/kostyabet) <sub>&#64;kostyabet</sub> | **31** | 31 | <sub>Belarus</sub> |
+| 188 | [Konstantsin Betenya](https://github.com/kostyabet) <sub>&#64;kostyabet</sub> | **31** | 32 | <sub>Belarus</sub> |
 | 189 | [Viktoria Dragun](https://github.com/aliceinapple) <sub>&#64;aliceinapple</sub> | **30** | 17 | <sub>Minsk, Belarus</sub> |
 | 190 | [d1st4r](https://github.com/d1st4r) <sub>&#64;d1st4r</sub> | **30** | 7 | <sub>Belarus</sub> |
 | 191 | [Polina Zadruzhnaya](https://github.com/Polinezia1511) <sub>&#64;Polinezia1511</sub> | **30** | 7 | <sub>Minsk, Belarus</sub> |
@@ -1006,7 +1006,7 @@
 | 364 | [Sergei Zayats](https://github.com/Sergei-Beam) <sub>&#64;Sergei-Beam</sub> | **19** | 2 | <sub>Minsk, Belarus</sub> |
 | 365 | [Vladislav Korbut](https://github.com/vkrbt) <sub>&#64;vkrbt</sub> | **18** | 75 | <sub>Belarus</sub> |
 | 366 | [Nikolai Pavlov](https://github.com/NPavl) <sub>&#64;NPavl</sub> | **18** | 42 | <sub>Belarus-Minsk</sub> |
-| 367 | [Sergey Meowter](https://github.com/KatzuoOgust) <sub>&#64;KatzuoOgust</sub> | **18** | 31 | <sub>Belarus, MInsk</sub> |
+| 367 | [Sergey Meowter](https://github.com/KatzuoOgust) <sub>&#64;KatzuoOgust</sub> | **18** | 32 | <sub>Belarus, MInsk</sub> |
 | 368 | [Pavel Shchahelski](https://github.com/PShchahelski) <sub>&#64;PShchahelski</sub> | **18** | 25 | <sub>Minsk, Belarus</sub> |
 | 369 | [Artёm Sinicyn](https://github.com/cardamo) <sub>&#64;cardamo</sub> | **18** | 24 | <sub>Minsk, Belarus</sub> |
 | 370 | [Illa Łukašonak](https://github.com/ItLisBy) <sub>&#64;ItLisBy</sub> | **18** | 22 | <sub>Belarus, Miensk</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 10 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

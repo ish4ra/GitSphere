@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/frenck"><img src="https://avatars.githubusercontent.com/u/195327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frenck"><b>Franck Nijhof</b></a><br><sub>&#64;frenck</sub></td>
-<td align="right"><b>5,295</b></td>
+<td align="right"><b>5,296</b></td>
 <td align="right">1,032</td>
 <td><sub>Enschede, The Netherlands</sub></td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/ritchie46"><img src="https://avatars.githubusercontent.com/u/3023000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchie46"><b>Ritchie Vink</b></a><br><sub>&#64;ritchie46</sub></td>
-<td align="right"><b>1,779</b></td>
+<td align="right"><b>1,780</b></td>
 <td align="right">106</td>
 <td><sub>Utrecht</sub></td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/olafhartong"><img src="https://avatars.githubusercontent.com/u/8149899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olafhartong"><b>Olaf Hartong</b></a><br><sub>&#64;olafhartong</sub></td>
-<td align="right"><b>1,276</b></td>
+<td align="right"><b>1,277</b></td>
 <td align="right">86</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -1197,9 +1197,9 @@
 | 547 | [Sophie](https://github.com/sophietheking) <sub>&#64;sophietheking</sub> | **236** | 6 | <sub>The Netherlands</sub> |
 | 548 | [Ger Hobbelt](https://github.com/GerHobbelt) <sub>&#64;GerHobbelt</sub> | **235** | 3,872 | <sub>Almelo (NL)</sub> |
 | 549 | [Mohammed1500052](https://github.com/Mohammed1500052) <sub>&#64;Mohammed1500052</sub> | **235** | 6 | <sub>Netherlands</sub> |
-| 550 | [Martijn Russchen](https://github.com/martijnrusschen) <sub>&#64;martijnrusschen</sub> | **234** | 61 | <sub>The Netherlands</sub> |
-| 551 | [Jeroen van Erp](https://github.com/hierynomus) <sub>&#64;hierynomus</sub> | **233** | 113 | <sub>Uddel</sub> |
-| 552 | [Ian Macdonald](https://github.com/ianmacd) <sub>&#64;ianmacd</sub> | **233** | 70 | <sub>Amsterdam, The Netherlands</sub> |
+| 550 | [Ian Macdonald](https://github.com/ianmacd) <sub>&#64;ianmacd</sub> | **234** | 70 | <sub>Amsterdam, The Netherlands</sub> |
+| 551 | [Martijn Russchen](https://github.com/martijnrusschen) <sub>&#64;martijnrusschen</sub> | **234** | 61 | <sub>The Netherlands</sub> |
+| 552 | [Jeroen van Erp](https://github.com/hierynomus) <sub>&#64;hierynomus</sub> | **233** | 113 | <sub>Uddel</sub> |
 | 553 | [Ramadhan](https://github.com/ramiqcom) <sub>&#64;ramiqcom</sub> | **233** | 57 | <sub>Bennekom, Netherland</sub> |
 | 554 | [Alfred Francis](https://github.com/alfredfrancis) <sub>&#64;alfredfrancis</sub> | **232** | 100 | <sub>Amsterdam, Netherlands</sub> |
 | 555 | [Hugo Ledoux](https://github.com/hugoledoux) <sub>&#64;hugoledoux</sub> | **232** | 94 | <sub>the Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 140 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 140 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

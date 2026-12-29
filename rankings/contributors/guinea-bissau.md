@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>26</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>26</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GW.json">JSON</a>
 
 </div>
 
@@ -170,15 +170,6 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/emanuelnanquida779-oss"><img src="https://avatars.githubusercontent.com/u/251407086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emanuelnanquida779-oss"><b>Emanuking</b></a><br><sub>&#64;emanuelnanquida779-oss · 0 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/mobiss-dev"><img src="https://avatars.githubusercontent.com/u/297487370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mobiss-dev"><b>MOBISS SARL</b></a><br><sub>&#64;mobiss-dev · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -187,7 +178,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/jrzeus919-eng"><img src="https://avatars.githubusercontent.com/u/285050292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrzeus919-eng"><b>Zeusjr</b></a><br><sub>&#64;jrzeus919-eng · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -196,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/alaibaldebalde"><img src="https://avatars.githubusercontent.com/u/313128134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaibaldebalde"><b>AlaiBalde-dev</b></a><br><sub>&#64;alaibaldebalde · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -205,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/bruyby"><img src="https://avatars.githubusercontent.com/u/32962373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bruyby"><b>Caitson Canpintam</b></a><br><sub>&#64;bruyby · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -214,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/ckingm1234-ship-it"><img src="https://avatars.githubusercontent.com/u/260754200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ckingm1234-ship-it"><b>Cheester king</b></a><br><sub>&#64;ckingm1234-ship-it · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -223,8 +214,17 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/darlinggb"><img src="https://avatars.githubusercontent.com/u/256399609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darlinggb"><b>DARLING SARL</b></a><br><sub>&#64;darlinggb · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/emanuelnanquida779-oss"><img src="https://avatars.githubusercontent.com/u/251407086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emanuelnanquida779-oss"><b>Emanuking</b></a><br><sub>&#64;emanuelnanquida779-oss · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

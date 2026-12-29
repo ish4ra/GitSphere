@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RW.json">JSON</a>
 
 </div>
 
@@ -1128,18 +1128,18 @@
 | 486 | [Hagenimana Yassin](https://github.com/Yassin-hagenimana) <sub>&#64;Yassin-hagenimana</sub> | **26** | 71 | <sub>Rwanda</sub> |
 | 487 | [TETA-Liana](https://github.com/TETA-Liana) <sub>&#64;TETA-Liana</sub> | **26** | 68 | <sub>Kigali Rwanda</sub> |
 | 488 | [UWIZEYE JEAN DE DIEU](https://github.com/jadon6uwizeye) <sub>&#64;jadon6uwizeye</sub> | **26** | 61 | <sub>Rwanda</sub> |
-| 489 | [Fiston](https://github.com/karekezifiston) <sub>&#64;karekezifiston</sub> | **26** | 52 | <sub>Rwanda</sub> |
-| 490 | [CYIMANA Faisal](https://github.com/CYIMANA-Faisal) <sub>&#64;CYIMANA-Faisal</sub> | **26** | 49 | <sub>KIGALI-RWANDA</sub> |
-| 491 | [Muhirwa Verygood](https://github.com/MuhirwaVerygood) <sub>&#64;MuhirwaVerygood</sub> | **26** | 48 | <sub>Kigali ,Kiyovu, Rwanda</sub> |
-| 492 | [Yann Jouanique](https://github.com/Yann-J) <sub>&#64;Yann-J</sub> | **26** | 45 | <sub>Kigali</sub> |
-| 493 | [hirwa felix](https://github.com/hirwaf) <sub>&#64;hirwaf</sub> | **26** | 42 | <sub>Kigali</sub> |
-| 494 | [Christian](https://github.com/yschristian) <sub>&#64;yschristian</sub> | **26** | 36 | <sub>Kigali RWANDA</sub> |
-| 495 | [Ishema](https://github.com/ishemagurnaud0-maker) <sub>&#64;ishemagurnaud0-maker</sub> | **26** | 21 | <sub>Nyabihu-Rwanda</sub> |
-| 496 | [Ahonakpon Guy GBAGUIDI](https://github.com/ggbaguidi) <sub>&#64;ggbaguidi</sub> | **26** | 17 | <sub>Kigali, Rwanda</sub> |
-| 497 | [AKUZWE Aine Achille](https://github.com/akuachille) <sub>&#64;akuachille</sub> | **26** | 13 | <sub>Kigali,Gisozi</sub> |
-| 498 | [Abizeyimana Victor Iradukunda](https://github.com/victor-abz) <sub>&#64;victor-abz</sub> | **25** | 179 | <sub>Rwanda</sub> |
-| 499 | [NGodwill](https://github.com/godsakani) <sub>&#64;godsakani</sub> | **25** | 81 | <sub>Kigali, Rwanda</sub> |
-| 500 | [Albert Byiringiro](https://github.com/albert-byiringiro) <sub>&#64;albert-byiringiro</sub> | **25** | 59 | <sub>Kigali, Rwanda</sub> |
+| 489 | [IRASUBIZA Saly Nelson](https://github.com/IRASUBIZA-SALY-NELSON) <sub>&#64;IRASUBIZA-SALY-NELSON</sub> | **26** | 56 | <sub>Rubavu,Rwanda</sub> |
+| 490 | [Fiston](https://github.com/karekezifiston) <sub>&#64;karekezifiston</sub> | **26** | 52 | <sub>Rwanda</sub> |
+| 491 | [CYIMANA Faisal](https://github.com/CYIMANA-Faisal) <sub>&#64;CYIMANA-Faisal</sub> | **26** | 49 | <sub>KIGALI-RWANDA</sub> |
+| 492 | [Muhirwa Verygood](https://github.com/MuhirwaVerygood) <sub>&#64;MuhirwaVerygood</sub> | **26** | 48 | <sub>Kigali ,Kiyovu, Rwanda</sub> |
+| 493 | [Yann Jouanique](https://github.com/Yann-J) <sub>&#64;Yann-J</sub> | **26** | 45 | <sub>Kigali</sub> |
+| 494 | [hirwa felix](https://github.com/hirwaf) <sub>&#64;hirwaf</sub> | **26** | 42 | <sub>Kigali</sub> |
+| 495 | [Christian](https://github.com/yschristian) <sub>&#64;yschristian</sub> | **26** | 36 | <sub>Kigali RWANDA</sub> |
+| 496 | [Ishema](https://github.com/ishemagurnaud0-maker) <sub>&#64;ishemagurnaud0-maker</sub> | **26** | 21 | <sub>Nyabihu-Rwanda</sub> |
+| 497 | [Ahonakpon Guy GBAGUIDI](https://github.com/ggbaguidi) <sub>&#64;ggbaguidi</sub> | **26** | 17 | <sub>Kigali, Rwanda</sub> |
+| 498 | [AKUZWE Aine Achille](https://github.com/akuachille) <sub>&#64;akuachille</sub> | **26** | 13 | <sub>Kigali,Gisozi</sub> |
+| 499 | [Abizeyimana Victor Iradukunda](https://github.com/victor-abz) <sub>&#64;victor-abz</sub> | **25** | 179 | <sub>Rwanda</sub> |
+| 500 | [NGodwill](https://github.com/godsakani) <sub>&#64;godsakani</sub> | **25** | 81 | <sub>Kigali, Rwanda</sub> |
 
 </details>
 
@@ -1148,8 +1148,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Gold Ishara](https://github.com/Gold-art-ai) <sub>&#64;Gold-art-ai</sub> | **25** | 56 | <sub>Rwamagana, Rwanda</sub> |
-| 502 | [IRASUBIZA Saly Nelson](https://github.com/IRASUBIZA-SALY-NELSON) <sub>&#64;IRASUBIZA-SALY-NELSON</sub> | **25** | 54 | <sub>Rubavu,Rwanda</sub> |
+| 501 | [Albert Byiringiro](https://github.com/albert-byiringiro) <sub>&#64;albert-byiringiro</sub> | **25** | 59 | <sub>Kigali, Rwanda</sub> |
+| 502 | [Gold Ishara](https://github.com/Gold-art-ai) <sub>&#64;Gold-art-ai</sub> | **25** | 56 | <sub>Rwamagana, Rwanda</sub> |
 | 503 | [Ndagijimana Enock](https://github.com/enock-meston) <sub>&#64;enock-meston</sub> | **25** | 53 | <sub>Kigali Rwanda</sub> |
 | 504 | [dianah](https://github.com/IRANZI) <sub>&#64;IRANZI</sub> | **25** | 51 | <sub>Rwanda</sub> |
 | 505 | [Loïc Shyaka](https://github.com/LoicSka) <sub>&#64;LoicSka</sub> | **25** | 34 | <sub>Kigali, Rwanda</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,381 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,380 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

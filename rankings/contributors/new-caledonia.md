@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/fabmdln"><img src="https://avatars.githubusercontent.com/u/257908181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabmdln"><b>Fabien Madelaine</b></a><br><sub>&#64;fabmdln · 0 followers</sub></td>
+<td><a href="https://github.com/angelkae7"><img src="https://avatars.githubusercontent.com/u/175461824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelkae7"><b>Angèle KALOI</b></a><br><sub>&#64;angelkae7 · 0 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">56</td>
 <td align="right">0</td>
@@ -359,6 +359,15 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/fabmdln"><img src="https://avatars.githubusercontent.com/u/257908181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabmdln"><b>Fabien Madelaine</b></a><br><sub>&#64;fabmdln · 0 followers</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">56</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/maitredede"><img src="https://avatars.githubusercontent.com/u/1765408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maitredede"><b>Damien DALY</b></a><br><sub>&#64;maitredede · 14 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">20</td>
@@ -367,17 +376,8 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">39</td>
-<td><a href="https://github.com/wderamane"><img src="https://avatars.githubusercontent.com/u/175086060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wderamane"><b>DERAMANE Waren</b></a><br><sub>&#64;wderamane · 3 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">51</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">40</td>
-<td><a href="https://github.com/angelkae7"><img src="https://avatars.githubusercontent.com/u/175461824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelkae7"><b>Angèle KALOI</b></a><br><sub>&#64;angelkae7 · 0 followers</sub></td>
+<td><a href="https://github.com/wderamane"><img src="https://avatars.githubusercontent.com/u/175086060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wderamane"><b>DERAMANE Waren</b></a><br><sub>&#64;wderamane · 3 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">51</td>
 <td align="right">0</td>
@@ -1024,7 +1024,7 @@
 | 6 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #19 |
 | 7 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **19** | #9 |
 | 8 | [Peter Ellis](https://github.com/ellisp) <sub>&#64;ellisp</sub> | **16** | #18 |
-| 9 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **15** | #38 |
+| 9 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **15** | #39 |
 | 10 | [Julien](https://github.com/Julien-Fruteau) <sub>&#64;Julien-Fruteau</sub> | **11** | #25 |
 
 </details>

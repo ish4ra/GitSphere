@@ -1034,16 +1034,16 @@
 | 198 | [Gilbert Clement Bouic](https://github.com/gilbertbouic) <sub>&#64;gilbertbouic</sub> | **61** | 53 | 5 | 0 | 0 |
 | 199 | [Shruti](https://github.com/Shruti-Devi) <sub>&#64;Shruti-Devi</sub> | **61** | 37 | 20 | 0 | 0 |
 | 200 | [Khavish Anshudass Bhundoo](https://github.com/khavishbhundoo) <sub>&#64;khavishbhundoo</sub> | **61** | 22 | 18 | 12 | 4 |
-| 201 | [Bernard Stephen](https://github.com/Ben-ui-cmd) <sub>&#64;Ben-ui-cmd</sub> | **59** | 52 | 0 | 0 | 0 |
-| 202 | [Kavish Gour](https://github.com/kavishgr) <sub>&#64;kavishgr</sub> | **59** | 43 | 3 | 0 | 5 |
-| 203 | [krishnen chedambarum](https://github.com/krishnenc) <sub>&#64;krishnenc</sub> | **58** | 55 | 0 | 0 | 0 |
-| 204 | [luther](https://github.com/luther200) <sub>&#64;luther200</sub> | **58** | 43 | 8 | 0 | 0 |
-| 205 | [Muhsin Codabaccus](https://github.com/codabaccusmuhsin-arch) <sub>&#64;codabaccusmuhsin-arch</sub> | **57** | 55 | 0 | 0 | 0 |
-| 206 | [Robert Okonski](https://github.com/RobertOk07) <sub>&#64;RobertOk07</sub> | **57** | 53 | 1 | 0 | 0 |
-| 207 | [razvagbrg](https://github.com/abhaybandhu) <sub>&#64;abhaybandhu</sub> | **57** | 36 | 15 | 0 | 3 |
-| 208 | [Terry-M](https://github.com/Terry-M26) <sub>&#64;Terry-M26</sub> | **56** | 49 | 0 | 0 | 0 |
-| 209 | [Nicolas Mannoo](https://github.com/nicolasstrands) <sub>&#64;nicolasstrands</sub> | **55** | 49 | 3 | 0 | 2 |
-| 210 | [Yvette Tuyambaze](https://github.com/Yvettetuyambaze) <sub>&#64;Yvettetuyambaze</sub> | **55** | 48 | 1 | 0 | 0 |
+| 201 | [Yvette Tuyambaze](https://github.com/Yvettetuyambaze) <sub>&#64;Yvettetuyambaze</sub> | **60** | 53 | 1 | 0 | 0 |
+| 202 | [Bernard Stephen](https://github.com/Ben-ui-cmd) <sub>&#64;Ben-ui-cmd</sub> | **59** | 52 | 0 | 0 | 0 |
+| 203 | [Kavish Gour](https://github.com/kavishgr) <sub>&#64;kavishgr</sub> | **59** | 43 | 3 | 0 | 5 |
+| 204 | [krishnen chedambarum](https://github.com/krishnenc) <sub>&#64;krishnenc</sub> | **58** | 55 | 0 | 0 | 0 |
+| 205 | [luther](https://github.com/luther200) <sub>&#64;luther200</sub> | **58** | 43 | 8 | 0 | 0 |
+| 206 | [Muhsin Codabaccus](https://github.com/codabaccusmuhsin-arch) <sub>&#64;codabaccusmuhsin-arch</sub> | **57** | 55 | 0 | 0 | 0 |
+| 207 | [Robert Okonski](https://github.com/RobertOk07) <sub>&#64;RobertOk07</sub> | **57** | 53 | 1 | 0 | 0 |
+| 208 | [razvagbrg](https://github.com/abhaybandhu) <sub>&#64;abhaybandhu</sub> | **57** | 36 | 15 | 0 | 3 |
+| 209 | [Terry-M](https://github.com/Terry-M26) <sub>&#64;Terry-M26</sub> | **56** | 49 | 0 | 0 | 0 |
+| 210 | [Nicolas Mannoo](https://github.com/nicolasstrands) <sub>&#64;nicolasstrands</sub> | **55** | 49 | 3 | 0 | 2 |
 | 211 | [Keshav Caleechurn](https://github.com/keshav1720) <sub>&#64;keshav1720</sub> | **55** | 41 | 12 | 1 | 0 |
 | 212 | [Seeburrun Simran Ayushee](https://github.com/Ayushee-Seeburrun) <sub>&#64;Ayushee-Seeburrun</sub> | **53** | 48 | 0 | 0 | 0 |
 | 213 | [Anita Otoo](https://github.com/anitae20) <sub>&#64;anitae20</sub> | **53** | 48 | 0 | 0 | 0 |

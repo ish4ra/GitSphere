@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>44</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>44</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VA.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah · 35 followers</sub></td>
-<td align="right"><b>476</b></td>
-<td align="right">405</td>
+<td align="right"><b>412</b></td>
+<td align="right">337</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

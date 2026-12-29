@@ -502,14 +502,14 @@
 <td align="right">69</td>
 <td><img src="https://github.com/vodtv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vodtv/LunaTV"><b>vodtv/LunaTV</b></a></td>
 <td align="right"><b>15</b></td>
-<td align="right">8</td>
+<td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/counterstake-bridge"><b>byteball/counterstake-bridge</b></a><br><sub>Assistant/watchdog for Counterstake Bridge https://counterstake.org</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td>JavaScript</td>
 </tr>
 <tr>

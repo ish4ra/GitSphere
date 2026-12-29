@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LU.json">JSON</a>
 
 </div>
 
@@ -290,16 +290,16 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/Moltivie"><img src="https://avatars.githubusercontent.com/u/14014692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moltivie"><b>Moltivie</b></a><br><sub>&#64;Moltivie</sub></td>
+<td><a href="https://github.com/Sitraka17"><img src="https://avatars.githubusercontent.com/u/49253764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sitraka17"><b>Sitraka Forler</b></a><br><sub>&#64;Sitraka17</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">38</td>
+<td align="right">129</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/Sitraka17"><img src="https://avatars.githubusercontent.com/u/49253764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sitraka17"><b>Sitraka Forler</b></a><br><sub>&#64;Sitraka17</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">129</td>
+<td><a href="https://github.com/Moltivie"><img src="https://avatars.githubusercontent.com/u/14014692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moltivie"><b>Moltivie</b></a><br><sub>&#64;Moltivie</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">38</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -514,31 +514,31 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/BatuAksoy"><img src="https://avatars.githubusercontent.com/u/16226547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BatuAksoy"><b>Batu</b></a><br><sub>&#64;BatuAksoy</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">17</td>
-<td><sub>Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/melselin"><img src="https://avatars.githubusercontent.com/u/88276651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melselin"><b>Git Clown Mel</b></a><br><sub>&#64;melselin</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">12</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/c-darwin"><img src="https://avatars.githubusercontent.com/u/7119525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c-darwin"><b>Oleg Strelenko</b></a><br><sub>&#64;c-darwin</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">21</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/schymane"><img src="https://avatars.githubusercontent.com/u/4070141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schymane"><b>Emma Schymanski</b></a><br><sub>&#64;schymane</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">21</td>
 <td><sub>Belval, Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/BatuAksoy"><img src="https://avatars.githubusercontent.com/u/16226547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BatuAksoy"><b>Batu</b></a><br><sub>&#64;BatuAksoy</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">17</td>
+<td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Luxemburg | 18 | ████████ | #4 <a href="https://github.com/righettod">&#64;righettod</a> |
 | Esch-sur-Alzette | 17 | ███████▌ | #97 <a href="https://github.com/StEvUgnIn">&#64;StEvUgnIn</a> |
-| Belval | 7 | ███▏ | #74 <a href="https://github.com/schymane">&#64;schymane</a> |
+| Belval | 7 | ███▏ | #73 <a href="https://github.com/schymane">&#64;schymane</a> |
 | Luxembourg City | 3 | █▍ | #48 <a href="https://github.com/qjerome">&#64;qjerome</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,723 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,721 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 120 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

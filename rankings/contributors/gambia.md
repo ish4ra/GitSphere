@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>185</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>185</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
 
 </div>
 
@@ -89,19 +89,19 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/gidavehub"><img src="https://avatars.githubusercontent.com/u/134180241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gidavehub"><b>Godswill Iyke Dave</b></a><br><sub>&#64;gidavehub · 4 followers</sub></td>
-<td align="right"><b>463</b></td>
-<td align="right">453</td>
-<td align="right">0</td>
+<td><a href="https://github.com/kebba-philip"><img src="https://avatars.githubusercontent.com/u/191925900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kebba-philip"><b>KEBBA NJIE</b></a><br><sub>&#64;kebba-philip · 6 followers</sub></td>
+<td align="right"><b>415</b></td>
+<td align="right">380</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/kebba-philip"><img src="https://avatars.githubusercontent.com/u/191925900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kebba-philip"><b>KEBBA NJIE</b></a><br><sub>&#64;kebba-philip · 6 followers</sub></td>
-<td align="right"><b>415</b></td>
-<td align="right">380</td>
-<td align="right">4</td>
+<td><a href="https://github.com/gidavehub"><img src="https://avatars.githubusercontent.com/u/134180241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gidavehub"><b>Godswill Iyke Dave</b></a><br><sub>&#64;gidavehub · 4 followers</sub></td>
+<td align="right"><b>393</b></td>
+<td align="right">384</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -127,7 +127,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/assanlaye"><img src="https://avatars.githubusercontent.com/u/187187735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assanlaye"><b>Alassan Saine</b></a><br><sub>&#64;assanlaye · 4 followers</sub></td>
 <td align="right"><b>299</b></td>
-<td align="right">282</td>
+<td align="right">283</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -143,9 +143,9 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/pabicamz"><img src="https://avatars.githubusercontent.com/u/150404491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pabicamz"><b>Karamo</b></a><br><sub>&#64;pabicamz · 35 followers</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">242</td>
+<td><a href="https://github.com/pabicamz"><img src="https://avatars.githubusercontent.com/u/150404491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pabicamz"><b>Karamo</b></a><br><sub>&#64;pabicamz · 36 followers</sub></td>
+<td align="right"><b>272</b></td>
+<td align="right">233</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">8</td>
@@ -314,18 +314,18 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/singhateh3"><img src="https://avatars.githubusercontent.com/u/142895807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singhateh3"><b>Ebrima Singhateh</b></a><br><sub>&#64;singhateh3 · 1 followers</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">101</td>
+<td><a href="https://github.com/kebba-njie"><img src="https://avatars.githubusercontent.com/u/294834751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kebba-njie"><b>Kebba-Njie</b></a><br><sub>&#64;kebba-njie · 0 followers</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">102</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/kebba-njie"><img src="https://avatars.githubusercontent.com/u/294834751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kebba-njie"><b>Kebba-Njie</b></a><br><sub>&#64;kebba-njie · 0 followers</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">102</td>
+<td><a href="https://github.com/singhateh3"><img src="https://avatars.githubusercontent.com/u/142895807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singhateh3"><b>Ebrima Singhateh</b></a><br><sub>&#64;singhateh3 · 1 followers</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">97</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

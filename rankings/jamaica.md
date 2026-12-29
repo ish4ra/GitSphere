@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/Fortnite-API.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fortnite-API/py-wrapper"><b>Fortnite-API/py-wrapper</b></a><br><sub>Python implementation for https://fortnite-api.com</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/shanoysinc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanoysinc/Codecademy-UI-clone"><b>shanoysinc/Codecademy-UI-clone</b></a><br><sub>Codecademy is an American online interactive platform that offers free coding classes in 12 different programming langu…</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/Fortnite-API.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fortnite-API/py-wrapper"><b>Fortnite-API/py-wrapper</b></a><br><sub>Python implementation for https://fortnite-api.com</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">16</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 5.7k | #2 <a href="https://github.com/ntfargo/Relapse-Exploit">ntfargo/Relapse-Exploit</a> |
 | C# | 16 | ██████▊ | 6.3k | #1 <a href="https://github.com/HotCakeX/Harden-Windows-Security">HotCakeX/Harden-Windows-Security</a> |
-| Python | 10 | ████▎ | 795 | #26 <a href="https://github.com/0xNslabs/CanaryTokenScanner">0xNslabs/CanaryTokenScanner</a> |
+| Python | 10 | ████▎ | 796 | #26 <a href="https://github.com/0xNslabs/CanaryTokenScanner">0xNslabs/CanaryTokenScanner</a> |
 | GDScript | 8 | ███▍ | 894 | #8 <a href="https://github.com/SIsilicon/Godot-Volumetrics-Plugin">SIsilicon/Godot-Volumetrics-Plugin</a> |
 | TypeScript | 7 | ███ | 1.2k | #6 <a href="https://github.com/SIsilicon/WorldEdit-BE">SIsilicon/WorldEdit-BE</a> |
 | Jupyter Notebook | 6 | ██▌ | 546 | #20 <a href="https://github.com/profConradi/eigenfish">profConradi/eigenfish</a> |

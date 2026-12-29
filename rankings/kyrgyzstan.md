@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 888</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/dontsovcmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dontsovcmc/emp_mos_api"><b>dontsovcmc/emp&#95;mos&#95;api</b></a> <sub>archived</sub><br><sub>Python клиент Единой мобильной платформы города Москвы</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;138k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;138k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BG.json">JSON</a>
 
 </div>
 
@@ -804,9 +804,9 @@
 | 170 | [Hual](https://github.com/Hual) <sub>&#64;Hual</sub> | **121** | 12 | <sub>Bulgaria</sub> |
 | 171 | [Lyubomir Petrov](https://github.com/lpetrov) <sub>&#64;lpetrov</sub> | **119** | 27 | <sub>Sofia, Bulgaria</sub> |
 | 172 | [Trollicus](https://github.com/Trollicus) <sub>&#64;Trollicus</sub> | **119** | 13 | <sub>Bulgaria</sub> |
-| 173 | [Galina Georgieva](https://github.com/GalkaKG) <sub>&#64;GalkaKG</sub> | **117** | 76 | <sub>Sofia, Bulgaria</sub> |
-| 174 | [Georgi Terziev](https://github.com/GeorgiTerziev02) <sub>&#64;GeorgiTerziev02</sub> | **117** | 28 | <sub>Sofia, Bulgaria</sub> |
-| 175 | [Vesselin Bontchev](https://github.com/bontchev) <sub>&#64;bontchev</sub> | **117** | 8 | <sub>Sofia, Bulgaria</sub> |
+| 173 | [Vesselin Bontchev](https://github.com/bontchev) <sub>&#64;bontchev</sub> | **118** | 8 | <sub>Sofia, Bulgaria</sub> |
+| 174 | [Galina Georgieva](https://github.com/GalkaKG) <sub>&#64;GalkaKG</sub> | **117** | 76 | <sub>Sofia, Bulgaria</sub> |
+| 175 | [Georgi Terziev](https://github.com/GeorgiTerziev02) <sub>&#64;GeorgiTerziev02</sub> | **117** | 28 | <sub>Sofia, Bulgaria</sub> |
 | 176 | [Kiril Vladimirov](https://github.com/vladimiroff) <sub>&#64;vladimiroff</sub> | **116** | 36 | <sub>Sofia, Bulgaria</sub> |
 | 177 | [Diyan Apostolov](https://github.com/DiyanApostolov) <sub>&#64;DiyanApostolov</sub> | **116** | 33 | <sub>Varna, Bulgaria</sub> |
 | 178 | [Kaloyan Ivanov](https://github.com/kaloyan-dev) <sub>&#64;kaloyan-dev</sub> | **115** | 19 | <sub>Varna, Bulgaria</sub> |
@@ -866,22 +866,22 @@
 | 232 | [Todor Balabanov](https://github.com/TodorBalabanov) <sub>&#64;TodorBalabanov</sub> | **93** | 113 | <sub>Sofia, Bulgaria</sub> |
 | 233 | [Kaloyan Raev](https://github.com/kaloyan-raev) <sub>&#64;kaloyan-raev</sub> | **93** | 104 | <sub>Sofia, Bulgaria</sub> |
 | 234 | [Alexander Dzhoganov](https://github.com/AlexanderDzhoganov) <sub>&#64;AlexanderDzhoganov</sub> | **93** | 94 | <sub>Sofia, Bulgaria</sub> |
-| 235 | [Ilia Oberemok](https://github.com/inflame-ue) <sub>&#64;inflame-ue</sub> | **93** | 39 | <sub>Blagoevgrad, Bulgaria</sub> |
-| 236 | [Alex Bogdanovski](https://github.com/albogdano) <sub>&#64;albogdano</sub> | **93** | 16 | <sub>Sofia, Bulgaria</sub> |
-| 237 | [Petar Kirov](https://github.com/PetarKirov) <sub>&#64;PetarKirov</sub> | **92** | 167 | <sub>Sofia, Bulgaria</sub> |
-| 238 | [kuberdenis](https://github.com/kubeden) <sub>&#64;kubeden</sub> | **92** | 30 | <sub>Sofia, Bulgaria</sub> |
-| 239 | [Antouan Anguelov, PhD, Assistant profes…](https://github.com/antouanbg) <sub>&#64;antouanbg</sub> | **92** | 18 | <sub>Sofia, Bulgaria</sub> |
-| 240 | [Krisztian Fodor](https://github.com/KaiserDMC) <sub>&#64;KaiserDMC</sub> | **92** | 15 | <sub>Bulgaria</sub> |
-| 241 | [Marian Ignev](https://github.com/mignev) <sub>&#64;mignev</sub> | **91** | 122 | <sub>Sofia, Bulgaria</sub> |
-| 242 | [Alexander Gekov](https://github.com/alexander-gekov) <sub>&#64;alexander-gekov</sub> | **91** | 97 | <sub>Sofia, Bulgaria</sub> |
-| 243 | [&#91;object Object&#93;](https://github.com/KonstantinSimeonov) <sub>&#64;KonstantinSimeonov</sub> | **91** | 63 | <sub>Bulgaria, Sofia</sub> |
-| 244 | [Mr. Compiler](https://github.com/TheMaster1127) <sub>&#64;TheMaster1127</sub> | **91** | 38 | <sub>Bulgaria</sub> |
-| 245 | [Maria Grozdeva](https://github.com/MariaGrozdeva) <sub>&#64;MariaGrozdeva</sub> | **91** | 11 | <sub>Sofia, Bulgaria</sub> |
-| 246 | [TsvetanUsunov](https://github.com/TsvetanUsunov) <sub>&#64;TsvetanUsunov</sub> | **91** | 0 | <sub>BULGARIA</sub> |
-| 247 | [Yassen Shopov](https://github.com/yassenshopov) <sub>&#64;yassenshopov</sub> | **90** | 41 | <sub>Sofia, Bulgaria</sub> |
-| 248 | [Andrey Drenski](https://github.com/Andreshk) <sub>&#64;Andreshk</sub> | **90** | 24 | <sub>Sofia, Bulgaria</sub> |
-| 249 | [Tsvetomir Bonev](https://github.com/invakid404) <sub>&#64;invakid404</sub> | **89** | 101 | <sub>Sofia, Bulgaria</sub> |
-| 250 | [Geno Roupsky](https://github.com/groupsky) <sub>&#64;groupsky</sub> | **89** | 89 | <sub>Plovdiv/Bulgaria</sub> |
+| 235 | [Alex Bogdanovski](https://github.com/albogdano) <sub>&#64;albogdano</sub> | **93** | 16 | <sub>Sofia, Bulgaria</sub> |
+| 236 | [Petar Kirov](https://github.com/PetarKirov) <sub>&#64;PetarKirov</sub> | **92** | 167 | <sub>Sofia, Bulgaria</sub> |
+| 237 | [kuberdenis](https://github.com/kubeden) <sub>&#64;kubeden</sub> | **92** | 30 | <sub>Sofia, Bulgaria</sub> |
+| 238 | [Antouan Anguelov, PhD, Assistant profes…](https://github.com/antouanbg) <sub>&#64;antouanbg</sub> | **92** | 18 | <sub>Sofia, Bulgaria</sub> |
+| 239 | [Krisztian Fodor](https://github.com/KaiserDMC) <sub>&#64;KaiserDMC</sub> | **92** | 15 | <sub>Bulgaria</sub> |
+| 240 | [Marian Ignev](https://github.com/mignev) <sub>&#64;mignev</sub> | **91** | 122 | <sub>Sofia, Bulgaria</sub> |
+| 241 | [Alexander Gekov](https://github.com/alexander-gekov) <sub>&#64;alexander-gekov</sub> | **91** | 97 | <sub>Sofia, Bulgaria</sub> |
+| 242 | [&#91;object Object&#93;](https://github.com/KonstantinSimeonov) <sub>&#64;KonstantinSimeonov</sub> | **91** | 63 | <sub>Bulgaria, Sofia</sub> |
+| 243 | [Mr. Compiler](https://github.com/TheMaster1127) <sub>&#64;TheMaster1127</sub> | **91** | 38 | <sub>Bulgaria</sub> |
+| 244 | [Maria Grozdeva](https://github.com/MariaGrozdeva) <sub>&#64;MariaGrozdeva</sub> | **91** | 11 | <sub>Sofia, Bulgaria</sub> |
+| 245 | [TsvetanUsunov](https://github.com/TsvetanUsunov) <sub>&#64;TsvetanUsunov</sub> | **91** | 0 | <sub>BULGARIA</sub> |
+| 246 | [Yassen Shopov](https://github.com/yassenshopov) <sub>&#64;yassenshopov</sub> | **90** | 41 | <sub>Sofia, Bulgaria</sub> |
+| 247 | [Andrey Drenski](https://github.com/Andreshk) <sub>&#64;Andreshk</sub> | **90** | 24 | <sub>Sofia, Bulgaria</sub> |
+| 248 | [Tsvetomir Bonev](https://github.com/invakid404) <sub>&#64;invakid404</sub> | **89** | 101 | <sub>Sofia, Bulgaria</sub> |
+| 249 | [Geno Roupsky](https://github.com/groupsky) <sub>&#64;groupsky</sub> | **89** | 89 | <sub>Plovdiv/Bulgaria</sub> |
+| 250 | [Ilia Oberemok](https://github.com/inflame-ue) <sub>&#64;inflame-ue</sub> | **89** | 39 | <sub>Blagoevgrad, Bulgaria</sub> |
 
 </details>
 
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

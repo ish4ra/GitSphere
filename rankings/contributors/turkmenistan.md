@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>22 Dec 2025</b> to <b>22 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>29 Dec 2025</b> to <b>29 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,20 +27,20 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kemalstudio"><b>Kemal Atayev</b></a><br><sub>&#64;Kemalstudio · 252 followers</sub></td>
-<td align="right"><b>12,723</b></td>
-<td align="right">12,709</td>
+<td align="right"><b>12,267</b></td>
+<td align="right">12,248</td>
 <td align="right">1</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/realmeylisdev"><img src="https://avatars.githubusercontent.com/u/53417906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realmeylisdev"><b>Meylis</b></a><br><sub>&#64;realmeylisdev · 70 followers</sub></td>
-<td align="right"><b>6,155</b></td>
-<td align="right">2,143</td>
-<td align="right">1,479</td>
-<td align="right">1,427</td>
-<td align="right">1,041</td>
+<td align="right"><b>6,457</b></td>
+<td align="right">2,269</td>
+<td align="right">1,539</td>
+<td align="right">1,486</td>
+<td align="right">1,099</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/fihdeveloper"><img src="https://avatars.githubusercontent.com/u/173264306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fihdeveloper"><b>Merdan Jumamyradov &#124; fihdeveloper</b></a><br><sub>&#64;fihdeveloper · 10 followers</sub></td>
-<td align="right"><b>1,520</b></td>
-<td align="right">894</td>
+<td align="right"><b>1,518</b></td>
+<td align="right">893</td>
 <td align="right">374</td>
 <td align="right">2</td>
 <td align="right">227</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazchollaev"><b>Oraznyýaz Çollaýew</b></a><br><sub>&#64;orazchollaev · 114 followers</sub></td>
+<td><a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazchollaev"><b>Oraznyýaz Çollaýew</b></a><br><sub>&#64;orazchollaev · 115 followers</sub></td>
 <td align="right"><b>1,143</b></td>
 <td align="right">1,099</td>
 <td align="right">10</td>
@@ -89,21 +89,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/vbauerster"><img src="https://avatars.githubusercontent.com/u/2206533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vbauerster"><b>Vladimir Bauer</b></a><br><sub>&#64;vbauerster · 65 followers</sub></td>
-<td align="right"><b>905</b></td>
-<td align="right">889</td>
-<td align="right">4</td>
+<td><a href="https://github.com/eliotlastdance00-art"><img src="https://avatars.githubusercontent.com/u/281608528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliotlastdance00-art"><b>Osman MÄMEDOW</b></a><br><sub>&#64;eliotlastdance00-art · 1 followers</sub></td>
+<td align="right"><b>1,040</b></td>
+<td align="right">615</td>
+<td align="right">184</td>
 <td align="right">0</td>
-<td align="right">9</td>
+<td align="right">224</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/eliotlastdance00-art"><img src="https://avatars.githubusercontent.com/u/281608528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliotlastdance00-art"><b>Osman MÄMEDOW</b></a><br><sub>&#64;eliotlastdance00-art · 1 followers</sub></td>
-<td align="right"><b>824</b></td>
-<td align="right">501</td>
-<td align="right">127</td>
+<td><a href="https://github.com/vbauerster"><img src="https://avatars.githubusercontent.com/u/2206533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vbauerster"><b>Vladimir Bauer</b></a><br><sub>&#64;vbauerster · 65 followers</sub></td>
+<td align="right"><b>908</b></td>
+<td align="right">892</td>
+<td align="right">4</td>
 <td align="right">0</td>
-<td align="right">179</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1262,7 +1262,7 @@
 | 418 | [Rembo](https://github.com/rembo86tm) <sub>&#64;rembo86tm</sub> | **1** | 0 | 0 | 0 | 0 |
 | 419 | [Repriza](https://github.com/ReprizaNet) <sub>&#64;ReprizaNet</sub> | **1** | 0 | 0 | 0 | 0 |
 | 420 | [Rovshen Allalyyev](https://github.com/rovshendev) <sub>&#64;rovshendev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 421 | [superVanish](https://github.com/superVanish) <sub>&#64;superVanish</sub> | **1** | 0 | 0 | 0 | 0 |
+| 421 | [Safeswing2](https://github.com/superVanish) <sub>&#64;superVanish</sub> | **1** | 0 | 0 | 0 | 0 |
 | 422 | [My Life](https://github.com/umyt-rovshenov) <sub>&#64;umyt-rovshenov</sub> | **1** | 0 | 0 | 0 | 0 |
 | 423 | [Null Pointer](https://github.com/usergcp) <sub>&#64;usergcp</sub> | **1** | 0 | 0 | 0 | 0 |
 
@@ -1275,9 +1275,9 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,479** | #2 |
+| 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,539** | #2 |
 | 🥈 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **374** | #4 |
-| 🥉 | [Osman MÄMEDOW](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **127** | #9 |
+| 🥉 | [Osman MÄMEDOW](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **184** | #8 |
 | 4 | [Unite Venture](https://github.com/selbibegiyeva1) <sub>&#64;selbibegiyeva1</sub> | **89** | #13 |
 | 5 | [Yusup](https://github.com/yusup-rd) <sub>&#64;yusup-rd</sub> | **83** | #6 |
 | 6 | [Mekan Baymyradov](https://github.com/mekanbaymyradov) <sub>&#64;mekanbaymyradov</sub> | **83** | #14 |
@@ -1293,7 +1293,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,427** | #2 |
+| 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,486** | #2 |
 | 🥈 | [Branko Sekulović](https://github.com/sekuchu) <sub>&#64;sekuchu</sub> | **38** | #21 |
 | 🥉 | [Gadam Jumayev](https://github.com/hypergadam) <sub>&#64;hypergadam</sub> | **7** | #42 |
 | 4 | [Dessan Hemrayev](https://github.com/dessanhemrayev) <sub>&#64;dessanhemrayev</sub> | **3** | #43 |
@@ -1311,9 +1311,9 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,041** | #2 |
+| 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,099** | #2 |
 | 🥈 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **227** | #4 |
-| 🥉 | [Osman MÄMEDOW](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **179** | #9 |
+| 🥉 | [Osman MÄMEDOW](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **224** | #8 |
 | 4 | [Vepa Sabyrow](https://github.com/wepashka) <sub>&#64;wepashka</sub> | **166** | #39 |
 | 5 | [Aky](https://github.com/Akmyrat03) <sub>&#64;Akmyrat03</sub> | **102** | #53 |
 | 6 | [Ilgeldi](https://github.com/Atash03) <sub>&#64;Atash03</sub> | **50** | #62 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;457 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;458 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BQ.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/pairs_trading"><b>IanLKaplan/pairs&#95;trading</b></a></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">18</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -738,7 +738,7 @@
 | Java | 14 | ██████▋ | 73 | #4 <a href="https://github.com/IanLKaplan/CognitoDemo">IanLKaplan/CognitoDemo</a> |
 | Rust | 7 | ███▎ | 3 | #30 <a href="https://github.com/debruijn/intervalues_rust">debruijn/intervalues&#95;rust</a> |
 | TypeScript | 7 | ███▎ | 1 | #24 <a href="https://github.com/inversepolarity/nextris">inversepolarity/nextris</a> |
-| Jupyter Notebook | 6 | ██▉ | 85 | #5 <a href="https://github.com/IanLKaplan/pairs_trading">IanLKaplan/pairs&#95;trading</a> |
+| Jupyter Notebook | 6 | ██▉ | 86 | #5 <a href="https://github.com/IanLKaplan/pairs_trading">IanLKaplan/pairs&#95;trading</a> |
 | HTML | 4 | █▉ | 0 | #45 <a href="https://github.com/bandymedic/fccjscalc">bandymedic/fccjscalc</a> |
 | Shell | 3 | █▍ | 76 | #2 <a href="https://github.com/UncleJ4ck/CVE-2021-41091">UncleJ4ck/CVE-2021-41091</a> |
 | C++ | 2 | █ | 0 | #36 <a href="https://github.com/yes91/Copper_Dahlia-Engine">yes91/Copper&#95;Dahlia-Engine</a> |

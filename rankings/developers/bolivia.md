@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BO.json">JSON</a>
 
 </div>
 
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/srllamadev"><img src="https://avatars.githubusercontent.com/u/192006049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srllamadev"><b>Sr LLama Dev</b></a><br><sub>&#64;srllamadev</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>La Paz, Bolivia</sub></td>
 </tr>
 <tr>
@@ -789,7 +789,7 @@
 | 155 | [Hugo Acosta](https://github.com/nex23) <sub>&#64;nex23</sub> | **23** | 32 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 156 | [Pablo Noya](https://github.com/pablonoya) <sub>&#64;pablonoya</sub> | **23** | 23 | <sub>Sucre, Bolivia</sub> |
 | 157 | [Bianca Romero Guzman](https://github.com/BiancaRomeroG) <sub>&#64;BiancaRomeroG</sub> | **23** | 20 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
-| 158 | [Alex Pizarro](https://github.com/alexpizarroj) <sub>&#64;alexpizarroj</sub> | **23** | 17 | <sub>Santa Cruz, Bolivia</sub> |
+| 158 | [Alex Pizarro](https://github.com/alexpizarroj) <sub>&#64;alexpizarroj</sub> | **23** | 16 | <sub>Santa Cruz, Bolivia</sub> |
 | 159 | [Mateo Andres Soto Gareca](https://github.com/Mats2208) <sub>&#64;Mats2208</sub> | **23** | 15 | <sub>Santa Cruz, Bolivia</sub> |
 | 160 | [Rodrigo Soliz](https://github.com/Rodrifer) <sub>&#64;Rodrifer</sub> | **23** | 7 | <sub>Cochabamba, Bolivia</sub> |
 | 161 | [Andy Macias](https://github.com/xandyx2014) <sub>&#64;xandyx2014</sub> | **22** | 211 | <sub>Santa cruz Bolivia</sub> |
@@ -929,8 +929,8 @@
 | 287 | [Michaell Alavedra](https://github.com/gitchaell) <sub>&#64;gitchaell</sub> | **14** | 36 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 288 | [Guz](https://github.com/DanielGuzmanV) <sub>&#64;DanielGuzmanV</sub> | **14** | 35 | <sub>Santa Cruz - Bolivia</sub> |
 | 289 | [Ricardo Asin](https://github.com/ricardoasinr) <sub>&#64;ricardoasinr</sub> | **14** | 35 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
-| 290 | [Jaime Sebastian Chavarria Fuertes](https://github.com/profetaRecursivo) <sub>&#64;profetaRecursivo</sub> | **14** | 31 | <sub>Cochabamba, Bolivia</sub> |
-| 291 | [Delsy Noelia Cuellar Chung](https://github.com/delsycuellarchung) <sub>&#64;delsycuellarchung</sub> | **14** | 30 | <sub>Bolivia</sub> |
+| 290 | [Delsy Noelia Cuellar Chung](https://github.com/delsycuellarchung) <sub>&#64;delsycuellarchung</sub> | **14** | 31 | <sub>Bolivia</sub> |
+| 291 | [Jaime Sebastian Chavarria Fuertes](https://github.com/profetaRecursivo) <sub>&#64;profetaRecursivo</sub> | **14** | 31 | <sub>Cochabamba, Bolivia</sub> |
 | 292 | [Carlos Enrique Mamani Torrez](https://github.com/Grillo26) <sub>&#64;Grillo26</sub> | **14** | 30 | <sub>Santa Cruz de la Sierra</sub> |
 | 293 | [Richard Parra Zegarra](https://github.com/richardparra99) <sub>&#64;richardparra99</sub> | **14** | 30 | <sub>Santa Cruz de la Sierra (Bolivi…</sub> |
 | 294 | [Rossmel](https://github.com/rossmelabasto) <sub>&#64;rossmelabasto</sub> | **14** | 26 | <sub>Cochabamba, Bolivia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,191 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,190 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 87 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

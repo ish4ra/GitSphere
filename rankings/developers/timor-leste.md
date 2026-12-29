@@ -577,31 +577,31 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/AbereWEB13"><img src="https://avatars.githubusercontent.com/u/173797961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbereWEB13"><b>Salvador Gomes</b></a><br><sub>&#64;AbereWEB13</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Timor-Leste,Dili,Manleuana</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/blossombuttlamb"><img src="https://avatars.githubusercontent.com/u/183373669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blossombuttlamb"><b>blossombuttlamb</b></a><br><sub>&#64;blossombuttlamb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Oost-Timor (TL)</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/ninokoba91"><img src="https://avatars.githubusercontent.com/u/128244097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ninokoba91"><b>Eugenio Baptista Miguel</b></a><br><sub>&#64;ninokoba91</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/ZeffersonSavio10"><img src="https://avatars.githubusercontent.com/u/114089702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeffersonSavio10"><b>Zefferson Savio Quintas</b></a><br><sub>&#64;ZeffersonSavio10</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Timor Leste</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/AbereWEB13"><img src="https://avatars.githubusercontent.com/u/173797961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbereWEB13"><b>Salvador Gomes</b></a><br><sub>&#64;AbereWEB13</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">7</td>
+<td><sub>Timor-Leste,Dili,Manleuana</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -866,7 +866,7 @@
 | Dili Timor Leste | 7 | ▊ | #61 <a href="https://github.com/Sitechtl">&#64;Sitechtl</a> |
 | Dili Timor-Leste | 5 | ▌ | #20 <a href="https://github.com/mariojdfxa0505">&#64;mariojdfxa0505</a> |
 | Timor - Leste | 5 | ▌ | #55 <a href="https://github.com/MarquesJC">&#64;MarquesJC</a> |
-| Oost-Timor (TL) | 4 | ▍ | #81 <a href="https://github.com/blossombuttlamb">&#64;blossombuttlamb</a> |
+| Oost-Timor (TL) | 4 | ▍ | #80 <a href="https://github.com/blossombuttlamb">&#64;blossombuttlamb</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

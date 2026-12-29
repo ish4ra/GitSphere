@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;186k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;186k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AR.json">JSON</a>
 
 </div>
 
@@ -1011,24 +1011,24 @@
 | 369 | [Peu](https://github.com/lemonpeu) <sub>&#64;lemonpeu</sub> | **122** | 2 | <sub>Buenos Aires, Argentina</sub> |
 | 370 | [Elio Osés](https://github.com/eliooses) <sub>&#64;eliooses</sub> | **121** | 115 | <sub>Buenos Aires, Argentina.</sub> |
 | 371 | [Diego](https://github.com/dpaez) <sub>&#64;dpaez</sub> | **121** | 53 | <sub>La Plata, Buenos Aires</sub> |
-| 372 | [Fabian Martinez Portantier](https://github.com/fportantier) <sub>&#64;fportantier</sub> | **121** | 31 | <sub>Buenos Aires, Argentina</sub> |
-| 373 | [Pablo Terradillos](https://github.com/tehsis) <sub>&#64;tehsis</sub> | **120** | 118 | <sub>Buenos Aires, Argentina</sub> |
-| 374 | [Alejandro Javier Asenjo Nitti](https://github.com/sonicdcer) <sub>&#64;sonicdcer</sub> | **120** | 50 | <sub>Buenos Aires, Argentina</sub> |
+| 372 | [Alejandro Javier Asenjo Nitti](https://github.com/sonicdcer) <sub>&#64;sonicdcer</sub> | **121** | 50 | <sub>Buenos Aires, Argentina</sub> |
+| 373 | [Fabian Martinez Portantier](https://github.com/fportantier) <sub>&#64;fportantier</sub> | **121** | 31 | <sub>Buenos Aires, Argentina</sub> |
+| 374 | [Pablo Terradillos](https://github.com/tehsis) <sub>&#64;tehsis</sub> | **120** | 118 | <sub>Buenos Aires, Argentina</sub> |
 | 375 | [Luisina](https://github.com/luisinaadp) <sub>&#64;luisinaadp</sub> | **120** | 6 | <sub>Argentina</sub> |
 | 376 | [Fran Guijarro](https://github.com/franleplant) <sub>&#64;franleplant</sub> | **119** | 193 | <sub>Buenos Aires, Argentina</sub> |
 | 377 | [Fernando Lopez](https://github.com/Beor18) <sub>&#64;Beor18</sub> | **119** | 99 | <sub>Villa Ballester, Buenos Aires</sub> |
 | 378 | [Sergio Behrends](https://github.com/sbehrends) <sub>&#64;sbehrends</sub> | **119** | 59 | <sub>Buenos Aires, Argentina</sub> |
 | 379 | [Joni Bekenstein](https://github.com/honi) <sub>&#64;honi</sub> | **119** | 6 | <sub>Argentina</sub> |
-| 380 | [🏻🏼🏽🏾🏿 .✦ ہ˖](https://github.com/dulicito) <sub>&#64;dulicito</sub> | **119** | 2 | <sub>Argentina.</sub> |
-| 381 | [Martin Nicolas Sanchez Morales](https://github.com/msanchezmorales-ship-it) <sub>&#64;msanchezmorales-ship-it</sub> | **119** | 0 | <sub>Buenos Aires</sub> |
+| 380 | [𓏵‧₊˚ ┊🏻 ; 🏼🏽🏾🏿](https://github.com/dulicito) <sub>&#64;dulicito</sub> | **119** | 2 | <sub>Argentina</sub> |
+| 381 | [Martin Nicolas Sanchez Morales](https://github.com/msanchezmorales-ship-it) <sub>&#64;msanchezmorales-ship-it</sub> | **119** | 1 | <sub>Buenos Aires</sub> |
 | 382 | [Andres Vazquez](https://github.com/avdata99) <sub>&#64;avdata99</sub> | **118** | 185 | <sub>Mendiolaza, Cordoba, Argentina</sub> |
 | 383 | [Gonzalo Bechara](https://github.com/cacalo) <sub>&#64;cacalo</sub> | **118** | 80 | <sub>Argentina</sub> |
 | 384 | [Alejandro](https://github.com/alejandro-medici) <sub>&#64;alejandro-medici</sub> | **117** | 464 | <sub>Argentina</sub> |
-| 385 | [Tehuel](https://github.com/tehuel) <sub>&#64;tehuel</sub> | **117** | 59 | <sub>Argentina</sub> |
-| 386 | [SeHoon Park](https://github.com/Tolchi) <sub>&#64;Tolchi</sub> | **116** | 138 | <sub>Buenos Aires, Argentina</sub> |
-| 387 | [Lucas Videla](https://github.com/lucasvidela94) <sub>&#64;lucasvidela94</sub> | **116** | 79 | <sub>Comodoro Rivadavia</sub> |
-| 388 | [Mikhail Rubanov](https://github.com/akaDuality) <sub>&#64;akaDuality</sub> | **116** | 52 | <sub>Buenos Aires</sub> |
-| 389 | [Elias Emanuel Copa](https://github.com/eecopa) <sub>&#64;eecopa</sub> | **116** | 32 | <sub>Argentina</sub> |
+| 385 | [SeHoon Park](https://github.com/Tolchi) <sub>&#64;Tolchi</sub> | **117** | 138 | <sub>Buenos Aires, Argentina</sub> |
+| 386 | [Tehuel](https://github.com/tehuel) <sub>&#64;tehuel</sub> | **117** | 59 | <sub>Argentina</sub> |
+| 387 | [Mikhail Rubanov](https://github.com/akaDuality) <sub>&#64;akaDuality</sub> | **116** | 52 | <sub>Buenos Aires</sub> |
+| 388 | [Elias Emanuel Copa](https://github.com/eecopa) <sub>&#64;eecopa</sub> | **116** | 32 | <sub>Argentina</sub> |
+| 389 | [Lucas Videla](https://github.com/lucasvidela94) <sub>&#64;lucasvidela94</sub> | **115** | 79 | <sub>Comodoro Rivadavia</sub> |
 | 390 | [Laura Therisod](https://github.com/ltherisod) <sub>&#64;ltherisod</sub> | **115** | 50 | <sub>Comodoro Rivadavia Chubut Argen…</sub> |
 | 391 | [Alan Verbner](https://github.com/AlanVerbner) <sub>&#64;AlanVerbner</sub> | **115** | 49 | <sub>BA, Argentina</sub> |
 | 392 | [Emilse Arias](https://github.com/emiarias) <sub>&#64;emiarias</sub> | **114** | 187 | <sub>Argentina</sub> |
@@ -1267,12 +1267,12 @@
 | 617 | [Julián Puppo](https://github.com/jpupper) <sub>&#64;jpupper</sub> | **83** | 124 | <sub>Argentina</sub> |
 | 618 | [Nancy Rojas](https://github.com/nancycrojas) <sub>&#64;nancycrojas</sub> | **83** | 114 | <sub>Buenos Aires, Argentina</sub> |
 | 619 | [Salvador E. Tropea](https://github.com/set-soft) <sub>&#64;set-soft</sub> | **83** | 80 | <sub>Argentina</sub> |
-| 620 | [Christian Grimberg](https://github.com/ChristianGrimberg) <sub>&#64;ChristianGrimberg</sub> | **83** | 65 | <sub>Avellaneda, Buenos Aires, Argen…</sub> |
-| 621 | [Rodrigo A. Melo](https://github.com/rodrigomelo9) <sub>&#64;rodrigomelo9</sub> | **83** | 46 | <sub>Bs As, Argentina</sub> |
-| 622 | [Gabriel Andretta](https://github.com/gnandretta) <sub>&#64;gnandretta</sub> | **83** | 44 | <sub>Santa Fe, Argentina</sub> |
-| 623 | [Rafael Bradley](https://github.com/Nekidev) <sub>&#64;Nekidev</sub> | **83** | 40 | <sub>Buenos Aires, Argentina</sub> |
-| 624 | [Valentina Bearzotti](https://github.com/valebearzotti) <sub>&#64;valebearzotti</sub> | **83** | 29 | <sub>Buenos Aires, Argentina</sub> |
-| 625 | [Pablo Seibelt](https://github.com/sicarul) <sub>&#64;sicarul</sub> | **82** | 66 | <sub>Buenos Aires, Argentina</sub> |
+| 620 | [Rodrigo A. Melo](https://github.com/rodrigomelo9) <sub>&#64;rodrigomelo9</sub> | **83** | 46 | <sub>Bs As, Argentina</sub> |
+| 621 | [Gabriel Andretta](https://github.com/gnandretta) <sub>&#64;gnandretta</sub> | **83** | 44 | <sub>Santa Fe, Argentina</sub> |
+| 622 | [Rafael Bradley](https://github.com/Nekidev) <sub>&#64;Nekidev</sub> | **83** | 40 | <sub>Buenos Aires, Argentina</sub> |
+| 623 | [Valentina Bearzotti](https://github.com/valebearzotti) <sub>&#64;valebearzotti</sub> | **83** | 29 | <sub>Buenos Aires, Argentina</sub> |
+| 624 | [Pablo Seibelt](https://github.com/sicarul) <sub>&#64;sicarul</sub> | **82** | 66 | <sub>Buenos Aires, Argentina</sub> |
+| 625 | [Christian Grimberg](https://github.com/ChristianGrimberg) <sub>&#64;ChristianGrimberg</sub> | **82** | 65 | <sub>Avellaneda, Buenos Aires, Argen…</sub> |
 | 626 | [Federico E. Benelli](https://github.com/fedebenelli) <sub>&#64;fedebenelli</sub> | **82** | 63 | <sub>Córdoba, Argentina</sub> |
 | 627 | [Ricardo Martin Marcucci](https://github.com/rmarku) <sub>&#64;rmarku</sub> | **82** | 44 | <sub>Tucumán, Argentina</sub> |
 | 628 | [Veronica Andreo](https://github.com/veroandreo) <sub>&#64;veroandreo</sub> | **82** | 42 | <sub>Cordoba, Argentina</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

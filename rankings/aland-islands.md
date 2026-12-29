@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/python-mysql-db-proj-1"><b>rahulwagh/python-mysql-db-proj-1</b></a></td>
 <td align="right"><b>38</b></td>
-<td align="right">350</td>
+<td align="right">348</td>
 <td>Python</td>
 </tr>
 <tr>

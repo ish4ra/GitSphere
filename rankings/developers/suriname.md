@@ -765,9 +765,9 @@
 | 131 | [Danick Toikromo](https://github.com/Danteh3-lab) <sub>&#64;Danteh3-lab</sub> | **0** | 26 | <sub>Suriname</sub> |
 | 132 | [hepimen](https://github.com/hepimen) <sub>&#64;hepimen</sub> | **0** | 21 | <sub>Suriname</sub> |
 | 133 | [Shiva Widjesh Bhaggan](https://github.com/widjesh) <sub>&#64;widjesh</sub> | **0** | 20 | <sub>Suriname</sub> |
-| 134 | [Zakkur Lie-A-Ling](https://github.com/Zakkur17) <sub>&#64;Zakkur17</sub> | **0** | 14 | <sub>Suriname</sub> |
-| 135 | [Jairaj Budhu](https://github.com/jairajbudhu) <sub>&#64;jairajbudhu</sub> | **0** | 13 | <sub>Suriname</sub> |
-| 136 | [mi-ann wirjosentono](https://github.com/mwirjo) <sub>&#64;mwirjo</sub> | **0** | 13 | <sub>Suriname</sub> |
+| 134 | [mi-ann wirjosentono](https://github.com/mwirjo) <sub>&#64;mwirjo</sub> | **0** | 14 | <sub>Suriname</sub> |
+| 135 | [Zakkur Lie-A-Ling](https://github.com/Zakkur17) <sub>&#64;Zakkur17</sub> | **0** | 14 | <sub>Suriname</sub> |
+| 136 | [Jairaj Budhu](https://github.com/jairajbudhu) <sub>&#64;jairajbudhu</sub> | **0** | 13 | <sub>Suriname</sub> |
 | 137 | [rudy ramdat](https://github.com/rudyramdat) <sub>&#64;rudyramdat</sub> | **0** | 12 | <sub>paramaribo</sub> |
 | 138 | [Shawn](https://github.com/ShawnMeo) <sub>&#64;ShawnMeo</sub> | **0** | 11 | <sub>Suriname</sub> |
 | 139 | [Ritesh Rajai](https://github.com/RomeoDelta91) <sub>&#64;RomeoDelta91</sub> | **0** | 9 | <sub>Suriname</sub> |

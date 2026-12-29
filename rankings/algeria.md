@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/SamBelkacem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamBelkacem/AI-ML-cheatsheets"><b>SamBelkacem/AI-ML-cheatsheets</b></a><br><sub>Cheatsheets for AI and Machine Learning</sub></td>
-<td align="right"><b>746</b></td>
-<td align="right">245</td>
+<td align="right"><b>747</b></td>
+<td align="right">246</td>
 <td>—</td>
 </tr>
 <tr>
@@ -206,8 +206,8 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/yuroyami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuroyami/syncplay-mobile"><b>yuroyami/syncplay-mobile</b></a><br><sub>📱 Syncplay Mobile (now Synkplay) is a Syncplay client app for Android and iOS. Watch stuff in sync with your friends.…</sub></td>
-<td align="right"><b>423</b></td>
+<td><img src="https://github.com/yuroyami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuroyami/syncplay-mobile"><b>yuroyami/syncplay-mobile</b></a><br><sub>📱 Syncplay Mobile (now Synkplay) is a Syncplay client app for Android, iOS, Desktop, and web browsers. Watch stuff in…</sub></td>
+<td align="right"><b>424</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/nferhat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nferhat/fht-compositor"><b>nferhat/fht-compositor</b></a><br><sub>A dynamic tiling Wayland compositor.</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">16</td>
 <td>Rust</td>
 </tr>
@@ -648,44 +648,44 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/slimani-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slimani-dev/muraqib"><b>slimani-dev/muraqib</b></a><br><sub>A unified, developer-first homelab dashboard. Monitor and orchestrate your infrastructure, containers, and media from a…</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/LotfiBoukhemerra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LotfiBoukhemerra/Battery-Health-Checker"><b>LotfiBoukhemerra/Battery-Health-Checker</b></a><br><sub>A Windows tool to check laptop battery health.</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">10</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/strlrd-29.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/strlrd-29/shadcn-ui-form-builder"><b>strlrd-29/shadcn-ui-form-builder</b></a><br><sub>Shadcn/ui form builder.</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/NouNouDz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NouNouDz/Discord-Bot-Web-Template"><b>NouNouDz/Discord-Bot-Web-Template</b></a><br><sub>Modern website design UI / UX without any frameworks HTML, CSS, JS Supports all language</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">69</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ScientificClubofESI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ScientificClubofESI/LaraHack"><b>ScientificClubofESI/LaraHack</b></a><br><sub>Administration system for Hackathons :chart&#95;with&#95;upwards&#95;trend: !</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">35</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/nadir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadir/adobe-rpc"><b>nadir/adobe-rpc</b></a> <sub>archived</sub><br><sub>Discord Rich Presence for all of your Adobe apps. 🎨</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">16</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/LotfiBoukhemerra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LotfiBoukhemerra/Battery-Health-Checker"><b>LotfiBoukhemerra/Battery-Health-Checker</b></a><br><sub>A Windows tool to check laptop battery health.</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">10</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -740,7 +740,7 @@
 | HTML | 5 | █▍ | 1.7k | #11 <a href="https://github.com/azouaoui-med/pro-sidebar-template">azouaoui-med/pro-sidebar-template</a> |
 | JavaScript | 5 | █▍ | 1.1k | #32 <a href="https://github.com/samirdjelal/mail-dev">samirdjelal/mail-dev</a> |
 | Shell | 4 | █▏ | 1.8k | #9 <a href="https://github.com/M4sc3r4n0/Evil-Droid">M4sc3r4n0/Evil-Droid</a> |
-| PHP | 4 | █▏ | 611 | #45 <a href="https://github.com/kossa/laradminator">kossa/laradminator</a> |
+| PHP | 4 | █▏ | 610 | #45 <a href="https://github.com/kossa/laradminator">kossa/laradminator</a> |
 | Go | 3 | ▉ | 982 | #25 <a href="https://github.com/mustafachyi/NordVPN-WireGuard-Config-Generator">mustafachyi/NordVPN-WireGuard-Config-Ge…</a> |
 | Java | 3 | ▉ | 692 | #42 <a href="https://github.com/redouane59/twittered">redouane59/twittered</a> |
 | Jupyter Notebook | 2 | ▋ | 3.5k | #2 <a href="https://github.com/x4nth055/pythoncode-tutorials">x4nth055/pythoncode-tutorials</a> |
@@ -749,7 +749,7 @@
 | Batchfile | 2 | ▋ | 286 | #71 <a href="https://github.com/haithamaouati/BW11">haithamaouati/BW11</a> |
 | GDScript | 1 | ▎ | 368 | #31 <a href="https://github.com/OBKF/Godot-Trail-System">OBKF/Godot-Trail-System</a> |
 | Pascal | 1 | ▎ | 320 | #35 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |
-| Rust | 1 | ▎ | 286 | #40 <a href="https://github.com/nferhat/fht-compositor">nferhat/fht-compositor</a> |
+| Rust | 1 | ▎ | 287 | #40 <a href="https://github.com/nferhat/fht-compositor">nferhat/fht-compositor</a> |
 | C# | 1 | ▎ | 250 | #43 <a href="https://github.com/Khiro95/Awqat-Salaat">Khiro95/Awqat-Salaat</a> |
 | C++ | 1 | ▎ | 196 | #54 <a href="https://github.com/svoboda18/magiskboot">svoboda18/magiskboot</a> |
 | Solidity | 1 | ▎ | 167 | #65 <a href="https://github.com/kaymen99/aave-flashloan-arbitrage">kaymen99/aave-flashloan-arbitrage</a> |
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
-- 84 multi-repository owners are queued for expansion.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/OneDroid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OneDroid/RadioWave"><b>OneDroid/RadioWave</b></a><br><sub>RadioWave is an internet radio player that provides access to a database of over 50,000 stations.</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">12</td>
+<td align="right"><b>59</b></td>
+<td align="right">11</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | Python | 13 | ███████▍ | 1.0k | #5 <a href="https://github.com/blshaer/python-by-example">blshaer/python-by-example</a> |
 | No language detected | 9 | █████▏ | 408 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
 | Dart | 7 | ████ | 474 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
-| Kotlin | 7 | ████ | 197 | #27 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
+| Kotlin | 7 | ████ | 198 | #27 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
 | Jupyter Notebook | 6 | ███▍ | 309 | #8 <a href="https://github.com/obadakhalili/tinygrad-tensor-puzzles">obadakhalili/tinygrad-tensor-puzzles</a> |
 | PHP | 5 | ██▉ | 303 | #11 <a href="https://github.com/msafadi/laravel-eloquent-join-with">msafadi/laravel-eloquent-join-with</a> |
 | Java | 5 | ██▉ | 138 | #38 <a href="https://github.com/AhmadShubita/MVVM-with-RXJava-and-Retrofit-Users-Generated-Example-">AhmadShubita/MVVM-with-RXJava-and-Retro…</a> |

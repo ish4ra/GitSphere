@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/DMouayad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DMouayad/my_quran"><b>DMouayad/my&#95;quran</b></a><br><sub>Lightweight, offline Quran with advanced search</sub></td>
 <td align="right"><b>58</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td>Dart</td>
 </tr>
 <tr>

@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouleymaneSy7"><b>Souleymane Sy</b></a><br><sub>&#64;SouleymaneSy7 · 468 followers</sub></td>
+<td><a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouleymaneSy7"><b>Souleymane Sy</b></a><br><sub>&#64;SouleymaneSy7 · 467 followers</sub></td>
 <td align="right"><b>2,025</b></td>
 <td align="right">2,023</td>
 <td align="right">0</td>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ouberete"><img src="https://avatars.githubusercontent.com/u/64087892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouberete"><b>Oumar BERETE</b></a><br><sub>&#64;ouberete · 7 followers</sub></td>
-<td align="right"><b>293</b></td>
-<td align="right">290</td>
+<td align="right"><b>289</b></td>
+<td align="right">286</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/popytech"><img src="https://avatars.githubusercontent.com/u/76801881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/popytech"><b>POPY TRAORE</b></a><br><sub>&#64;popytech · 3 followers</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">185</td>
+<td align="right"><b>213</b></td>
+<td align="right">199</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Aristide-Dev"><img src="https://avatars.githubusercontent.com/u/75383139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aristide-Dev"><b>Aristide Gnimassou</b></a><br><sub>&#64;Aristide-Dev · 3 followers</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">155</td>
+<td align="right"><b>165</b></td>
+<td align="right">156</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

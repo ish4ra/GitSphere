@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>753</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>753</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PG.json">JSON</a>
 
 </div>
 
@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/nxnmsl0"><img src="https://avatars.githubusercontent.com/u/96113473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nxnmsl0"><b>Nixon Misiel Agregum</b></a><br><sub>&#64;nxnmsl0</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">54</td>
-<td><sub>PORT MORESBY</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/sutherlandnele"><img src="https://avatars.githubusercontent.com/u/51810575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sutherlandnele"><b>Sutherland Nele</b></a><br><sub>&#64;sutherlandnele</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">19</td>
 <td><sub>Port Moresby</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/nxnmsl0"><img src="https://avatars.githubusercontent.com/u/96113473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nxnmsl0"><b>Nixon Misiel Agregum</b></a><br><sub>&#64;nxnmsl0</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">54</td>
+<td><sub>PORT MORESBY</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/jeremykes"><img src="https://avatars.githubusercontent.com/u/17040336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeremykes"><b>Jeremy Kes Palme</b></a><br><sub>&#64;jeremykes</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">4</td>
+<td align="right">2</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 | 129 | [COcoCOco-sluz](https://github.com/COcoCOco-sluz) <sub>&#64;COcoCOco-sluz</sub> | **2** | 0 | <sub>Papua New Guinea</sub> |
 | 130 | [Elijah Kawas](https://github.com/Elijah-PNG) <sub>&#64;Elijah-PNG</sub> | **2** | 0 | <sub>Papua New Guinea</sub> |
 | 131 | [Mark Johnnah](https://github.com/mjohnnah-2024) <sub>&#64;mjohnnah-2024</sub> | **1** | 79 | <sub>Port Moresby</sub> |
-| 132 | [Jamill Naipao](https://github.com/Thafundraiser007) <sub>&#64;Thafundraiser007</sub> | **1** | 49 | <sub>Papua New Guinea, NCD, Port Mor…</sub> |
+| 132 | [Jamill Naipao](https://github.com/Thafundraiser007) <sub>&#64;Thafundraiser007</sub> | **1** | 50 | <sub>Papua New Guinea, NCD, Port Mor…</sub> |
 | 133 | [Shirley Komogi](https://github.com/shkomogi) <sub>&#64;shkomogi</sub> | **1** | 45 | <sub>Goroka, Eastern Highlands Provi…</sub> |
 | 134 | [Mark Johnnah](https://github.com/mjohnnah) <sub>&#64;mjohnnah</sub> | **1** | 41 | <sub>Port Moresby, PNG</sub> |
 | 135 | [K!a](https://github.com/Kialakun) <sub>&#64;Kialakun</sub> | **1** | 36 | <sub>Papua New Guinea</sub> |
@@ -774,7 +774,7 @@
 | 140 | [Mr Wisk&#39;ers](https://github.com/17175BonzBee) <sub>&#64;17175BonzBee</sub> | **1** | 20 | <sub>Papua New Guinea</sub> |
 | 141 | [gebok](https://github.com/gebok) <sub>&#64;gebok</sub> | **1** | 20 | <sub>Lae, Morobe</sub> |
 | 142 | [Daniel Tau](https://github.com/danieltau2020) <sub>&#64;danieltau2020</sub> | **1** | 16 | <sub>Port Moresby, Papua New Guinea</sub> |
-| 143 | [Nathaniel Yamis](https://github.com/nathanpyamis) <sub>&#64;nathanpyamis</sub> | **1** | 16 | <sub>Lae, Papua New Guinea</sub> |
+| 143 | [Nathaniel Yamis](https://github.com/nathanpyamis) <sub>&#64;nathanpyamis</sub> | **1** | 15 | <sub>Lae, Papua New Guinea</sub> |
 | 144 | [Pala Egora](https://github.com/PalaPascoh) <sub>&#64;PalaPascoh</sub> | **1** | 15 | <sub>Papua New Guinea</sub> |
 | 145 | [Alexey Ivanov](https://github.com/alexey-ivanov-official) <sub>&#64;alexey-ivanov-official</sub> | **1** | 14 | <sub>Papua New Guinea</sub> |
 | 146 | [Lester Martin](https://github.com/lesmart13) <sub>&#64;lesmart13</sub> | **1** | 12 | <sub>Papua New Guinea</sub> |

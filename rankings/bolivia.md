@@ -598,42 +598,42 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/python-la-paz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/python-la-paz/100-dias-de-python"><b>python-la-paz/100-dias-de-python</b></a><br><sub>Repositorio publico del reto #100diasdepython. Retos y soluciones</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">8</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/borispacex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borispacex/273"><b>borispacex/273</b></a><br><sub>Material para la materia de INF/LAB273</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/mauforonda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauforonda/emacs"><b>mauforonda/emacs</b></a></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/thinmanj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thinmanj/logseq-python-library"><b>thinmanj/logseq-python-library</b></a><br><sub>🐍 Comprehensive Python library for Logseq knowledge graph interaction. Read, query, and modify Logseq data programmati…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Snifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Snifer/SniferL4bs"><b>Snifer/SniferL4bs</b></a><br><sub>Todos los scripts y locuras del Blog SniferL4bs que sean desarrollados vendran en esta pequeña sección dedicada</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/IA-Programming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IA-Programming/mcp-images"><b>IA-Programming/mcp-images</b></a><br><sub>## MCP-Images Looking for a powerful image processing server? MCP Server-Image provides enterprise-grade image handling…</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">8</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">88</td>
-<td><img src="https://github.com/python-la-paz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/python-la-paz/100-dias-de-python"><b>python-la-paz/100-dias-de-python</b></a><br><sub>Repositorio publico del reto #100diasdepython. Retos y soluciones</sub></td>
+<td><img src="https://github.com/IA-Programming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IA-Programming/mcp-images"><b>IA-Programming/mcp-images</b></a><br><sub>## MCP-Images Looking for a powerful image processing server? MCP Server-Image provides enterprise-grade image handling…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">8</td>
 <td>Python</td>

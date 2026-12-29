@@ -251,18 +251,18 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/cameron-allett"><img src="https://avatars.githubusercontent.com/u/183799806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cameron-allett"><b>Cameron</b></a><br><sub>&#64;cameron-allett · 0 followers</sub></td>
+<td><a href="https://github.com/LIHITAB"><img src="https://avatars.githubusercontent.com/u/126348873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LIHITAB"><b>Like and Code on GitHub</b></a><br><sub>&#64;LIHITAB · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">10</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/LIHITAB"><img src="https://avatars.githubusercontent.com/u/126348873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LIHITAB"><b>Like and Code on GitHub</b></a><br><sub>&#64;LIHITAB · 0 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
+<td><a href="https://github.com/cameron-allett"><img src="https://avatars.githubusercontent.com/u/183799806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cameron-allett"><b>Cameron</b></a><br><sub>&#64;cameron-allett · 0 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

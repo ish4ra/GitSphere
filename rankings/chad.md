@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/0xIntuition.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xIntuition/intuition-ts"><b>0xIntuition/intuition-ts</b></a><br><sub>Intuition Typescript monorepo.</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">16</td>
+<td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/0xIntuition.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xIntuition/intuition-contracts-v2"><b>0xIntuition/intuition-contracts-v2</b></a></td>
 <td align="right"><b>8</b></td>
-<td align="right">23</td>
+<td align="right">22</td>
 <td>Solidity</td>
 </tr>
 <tr>

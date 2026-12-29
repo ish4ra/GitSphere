@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
 
 </div>
 
@@ -952,7 +952,7 @@
 | 310 | [Nikolay Zinov](https://github.com/nzinov) <sub>&#64;nzinov</sub> | **22** | 34 | <sub>Riga, Latvia</sub> |
 | 311 | [Daniels](https://github.com/deimoss123) <sub>&#64;deimoss123</sub> | **22** | 29 | <sub>Rīga, Latvia</sub> |
 | 312 | [Dmytro Polizhai](https://github.com/dmytropolizhai) <sub>&#64;dmytropolizhai</sub> | **22** | 26 | <sub>Latvia, Riga</sub> |
-| 313 | [Toms Grants](https://github.com/tgrants) <sub>&#64;tgrants</sub> | **22** | 21 | <sub>Latvia</sub> |
+| 313 | [Toms Grants](https://github.com/tgrants) <sub>&#64;tgrants</sub> | **22** | 22 | <sub>Latvia</sub> |
 | 314 | [Michael Tsyganov](https://github.com/mtsyganov) <sub>&#64;mtsyganov</sub> | **22** | 16 | <sub>Riga</sub> |
 | 315 | [Emīls Pļavenieks](https://github.com/emplv) <sub>&#64;emplv</sub> | **22** | 15 | <sub>Latvia</sub> |
 | 316 | [Janis Rullis](https://github.com/janis-rullis) <sub>&#64;janis-rullis</sub> | **22** | 6 | <sub>Riga, Latvia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,428 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,421 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 43 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

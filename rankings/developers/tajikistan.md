@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TJ.json">JSON</a>
 
 </div>
 
@@ -992,9 +992,9 @@
 | 350 | [amirashurov](https://github.com/amirashurov) <sub>&#64;amirashurov</sub> | **6** | 7 | <sub>Dushanbe, Tajikistan</sub> |
 | 351 | [Joseph-RY](https://github.com/Joseph-RY) <sub>&#64;Joseph-RY</sub> | **6** | 7 | <sub>Tajikistan, Dushanbe</sub> |
 | 352 | [Sunat Saidov](https://github.com/SunatSS) <sub>&#64;SunatSS</sub> | **6** | 7 | <sub>Tajikistan, Dushanbe</sub> |
-| 353 | [Asliddin](https://github.com/amuzafarov) <sub>&#64;amuzafarov</sub> | **6** | 5 | <sub>Dushanbe</sub> |
-| 354 | [Ikbol](https://github.com/IkbolNazarov) <sub>&#64;IkbolNazarov</sub> | **6** | 5 | <sub>Tajikistan, Dushanbe</sub> |
-| 355 | [Akmal Mirzokhanov](https://github.com/Akmal-5) <sub>&#64;Akmal-5</sub> | **6** | 4 | <sub>Khujand , Tajikistan</sub> |
+| 353 | [Akmal Mirzokhanov](https://github.com/Akmal-5) <sub>&#64;Akmal-5</sub> | **6** | 5 | <sub>Khujand , Tajikistan</sub> |
+| 354 | [Asliddin](https://github.com/amuzafarov) <sub>&#64;amuzafarov</sub> | **6** | 5 | <sub>Dushanbe</sub> |
+| 355 | [Ikbol](https://github.com/IkbolNazarov) <sub>&#64;IkbolNazarov</sub> | **6** | 5 | <sub>Tajikistan, Dushanbe</sub> |
 | 356 | [Davlat Sultonov](https://github.com/davlatsultonov) <sub>&#64;davlatsultonov</sub> | **6** | 3 | <sub>Tajikistan</sub> |
 | 357 | [Manishvar Jalilov](https://github.com/JM-2007-07) <sub>&#64;JM-2007-07</sub> | **6** | 3 | <sub>Dushanbe, Tajikistan</sub> |
 | 358 | [Hasan](https://github.com/HuseinAbdullozoda) <sub>&#64;HuseinAbdullozoda</sub> | **6** | 1 | <sub>Dushanbe, Tajikistan</sub> |

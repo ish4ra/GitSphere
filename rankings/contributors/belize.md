@@ -135,11 +135,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/alvarohulse"><img src="https://avatars.githubusercontent.com/u/67383925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarohulse"><b>Alvaro Hulse</b></a><br><sub>&#64;alvarohulse · 0 followers</sub></td>
-<td align="right"><b>185</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">1</td>
-<td align="right">106</td>
+<td align="right">107</td>
 <td align="right">1</td>
-<td align="right">69</td>
+<td align="right">70</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -233,21 +233,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/daphnestewart"><img src="https://avatars.githubusercontent.com/u/95184352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daphnestewart"><b>Daphne Stewart</b></a><br><sub>&#64;daphnestewart · 2 followers</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">77</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/Rubi3r3"><img src="https://avatars.githubusercontent.com/u/64884499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rubi3r3"><b>Rubiere Ramirez</b></a><br><sub>&#64;Rubi3r3 · 2 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">61</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/daphnestewart"><img src="https://avatars.githubusercontent.com/u/95184352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daphnestewart"><b>Daphne Stewart</b></a><br><sub>&#64;daphnestewart · 2 followers</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">67</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -977,7 +977,7 @@
 | 🥇 | [Compot Developer](https://github.com/compot-dev) <sub>&#64;compot-dev</sub> | **488** | #1 |
 | 🥈 | [Karl Hulse](https://github.com/Kx96xx) <sub>&#64;Kx96xx</sub> | **214** | #6 |
 | 🥉 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **187** | #5 |
-| 4 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **106** | #13 |
+| 4 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **107** | #13 |
 | 5 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **54** | #4 |
 | 6 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **53** | #8 |
 | 7 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **24** | #23 |
@@ -1007,7 +1007,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Compot Developer](https://github.com/compot-dev) <sub>&#64;compot-dev</sub> | **395** | #1 |
-| 🥈 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **69** | #13 |
+| 🥈 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **70** | #13 |
 | 🥉 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **45** | #4 |
 | 4 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **37** | #5 |
 | 5 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **35** | #7 |

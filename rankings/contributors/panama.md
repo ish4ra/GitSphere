@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>828</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;140k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>828</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;147k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PA.json">JSON</a>
 
 </div>
 
@@ -36,44 +36,44 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ElenaRevicheva"><img src="https://avatars.githubusercontent.com/u/112330081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElenaRevicheva"><b>Elena</b></a><br><sub>&#64;ElenaRevicheva · 11 followers</sub></td>
-<td align="right"><b>7,510</b></td>
-<td align="right">7,435</td>
-<td align="right">68</td>
+<td align="right"><b>7,614</b></td>
+<td align="right">7,546</td>
+<td align="right">61</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/quantumquirkxyz"><img src="https://avatars.githubusercontent.com/u/124087234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quantumquirkxyz"><b>Jhuomar Boskoll Quintero</b></a><br><sub>&#64;quantumquirkxyz · 20 followers</sub></td>
-<td align="right"><b>3,387</b></td>
-<td align="right">2,568</td>
-<td align="right">131</td>
-<td align="right">83</td>
-<td align="right">593</td>
+<td><a href="https://github.com/reiern70"><img src="https://avatars.githubusercontent.com/u/462655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reiern70"><b>Ernesto Reinaldo Barreiro</b></a><br><sub>&#64;reiern70 · 12 followers</sub></td>
+<td align="right"><b>6,155</b></td>
+<td align="right">3,719</td>
+<td align="right">1,183</td>
+<td align="right">67</td>
+<td align="right">1,180</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/reiern70"><img src="https://avatars.githubusercontent.com/u/462655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reiern70"><b>Ernesto Reinaldo Barreiro</b></a><br><sub>&#64;reiern70 · 12 followers</sub></td>
-<td align="right"><b>3,050</b></td>
-<td align="right">1,804</td>
-<td align="right">605</td>
-<td align="right">34</td>
-<td align="right">602</td>
+<td><a href="https://github.com/quantumquirkxyz"><img src="https://avatars.githubusercontent.com/u/124087234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quantumquirkxyz"><b>Jhuomar Boskoll Quintero</b></a><br><sub>&#64;quantumquirkxyz · 20 followers</sub></td>
+<td align="right"><b>5,812</b></td>
+<td align="right">4,236</td>
+<td align="right">480</td>
+<td align="right">320</td>
+<td align="right">762</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ergofobe"><img src="https://avatars.githubusercontent.com/u/5315024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ergofobe"><b>Jim Phillips</b></a><br><sub>&#64;ergofobe · 11 followers</sub></td>
-<td align="right"><b>2,877</b></td>
-<td align="right">1,690</td>
-<td align="right">634</td>
+<td align="right"><b>3,820</b></td>
+<td align="right">2,161</td>
+<td align="right">1,103</td>
 <td align="right">1</td>
-<td align="right">529</td>
+<td align="right">532</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Frankman254"><img src="https://avatars.githubusercontent.com/u/124277978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frankman254"><b>Francisco</b></a><br><sub>&#64;Frankman254 · 0 followers</sub></td>
-<td align="right"><b>2,630</b></td>
-<td align="right">2,611</td>
+<td align="right"><b>2,802</b></td>
+<td align="right">2,783</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/angelnereira"><img src="https://avatars.githubusercontent.com/u/176702755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelnereira"><b>Angel Nereira</b></a><br><sub>&#64;angelnereira · 11 followers</sub></td>
-<td align="right"><b>2,531</b></td>
-<td align="right">2,011</td>
-<td align="right">249</td>
+<td align="right"><b>2,590</b></td>
+<td align="right">2,062</td>
+<td align="right">256</td>
 <td align="right">1</td>
 <td align="right">253</td>
 </tr>
@@ -1696,16 +1696,16 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Jim Phillips](https://github.com/ergofobe) <sub>&#64;ergofobe</sub> | **634** | #5 |
-| 🥈 | [Ernesto Reinaldo Barreiro](https://github.com/reiern70) <sub>&#64;reiern70</sub> | **605** | #4 |
-| 🥉 | [Denis Issoupov](https://github.com/dissoupov) <sub>&#64;dissoupov</sub> | **470** | #23 |
-| 4 | [atebites](https://github.com/atebites-hub) <sub>&#64;atebites-hub</sub> | **323** | #31 |
-| 5 | [Demostenes Garcia G.](https://github.com/demogar) <sub>&#64;demogar</sub> | **294** | #28 |
-| 6 | [Angel Nereira](https://github.com/angelnereira) <sub>&#64;angelnereira</sub> | **249** | #7 |
-| 7 | [Freddy Urbano](https://github.com/freddan58) <sub>&#64;freddan58</sub> | **236** | #66 |
-| 8 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **217** | #14 |
-| 9 | [Noel Moreno Lemus](https://github.com/nmlemus) <sub>&#64;nmlemus</sub> | **215** | #10 |
-| 10 | [Pablo Gonzalez Robles](https://github.com/pangoro24) <sub>&#64;pangoro24</sub> | **187** | #50 |
+| 🥇 | [Ernesto Reinaldo Barreiro](https://github.com/reiern70) <sub>&#64;reiern70</sub> | **1,183** | #3 |
+| 🥈 | [Jim Phillips](https://github.com/ergofobe) <sub>&#64;ergofobe</sub> | **1,103** | #5 |
+| 🥉 | [Jhuomar Boskoll Quintero](https://github.com/quantumquirkxyz) <sub>&#64;quantumquirkxyz</sub> | **480** | #4 |
+| 4 | [Denis Issoupov](https://github.com/dissoupov) <sub>&#64;dissoupov</sub> | **470** | #23 |
+| 5 | [atebites](https://github.com/atebites-hub) <sub>&#64;atebites-hub</sub> | **323** | #31 |
+| 6 | [Demostenes Garcia G.](https://github.com/demogar) <sub>&#64;demogar</sub> | **294** | #28 |
+| 7 | [Angel Nereira](https://github.com/angelnereira) <sub>&#64;angelnereira</sub> | **256** | #7 |
+| 8 | [Freddy Urbano](https://github.com/freddan58) <sub>&#64;freddan58</sub> | **236** | #66 |
+| 9 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **217** | #14 |
+| 10 | [Noel Moreno Lemus](https://github.com/nmlemus) <sub>&#64;nmlemus</sub> | **215** | #10 |
 
 </details>
 
@@ -1714,14 +1714,14 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Yizack Rangel](https://github.com/Yizack) <sub>&#64;Yizack</sub> | **241** | #8 |
-| 🥈 | [Natanael Mojica](https://github.com/neithanmo) <sub>&#64;neithanmo</sub> | **92** | #11 |
-| 🥉 | [Jhuomar Boskoll Quintero](https://github.com/quantumquirkxyz) <sub>&#64;quantumquirkxyz</sub> | **83** | #3 |
-| 4 | [Jesús Aguirre](https://github.com/aguirre-jes) <sub>&#64;aguirre-jes</sub> | **61** | #80 |
-| 5 | [Rafael Agostini](https://github.com/Initsogar) <sub>&#64;Initsogar</sub> | **61** | #83 |
-| 6 | [Denis Issoupov](https://github.com/dissoupov) <sub>&#64;dissoupov</sub> | **49** | #23 |
-| 7 | [Antoine Berger](https://github.com/antoine-berger) <sub>&#64;antoine-berger</sub> | **36** | #114 |
-| 8 | [Ernesto Reinaldo Barreiro](https://github.com/reiern70) <sub>&#64;reiern70</sub> | **34** | #4 |
+| 🥇 | [Jhuomar Boskoll Quintero](https://github.com/quantumquirkxyz) <sub>&#64;quantumquirkxyz</sub> | **320** | #4 |
+| 🥈 | [Yizack Rangel](https://github.com/Yizack) <sub>&#64;Yizack</sub> | **241** | #8 |
+| 🥉 | [Natanael Mojica](https://github.com/neithanmo) <sub>&#64;neithanmo</sub> | **92** | #11 |
+| 4 | [Ernesto Reinaldo Barreiro](https://github.com/reiern70) <sub>&#64;reiern70</sub> | **67** | #3 |
+| 5 | [Jesús Aguirre](https://github.com/aguirre-jes) <sub>&#64;aguirre-jes</sub> | **61** | #80 |
+| 6 | [Rafael Agostini](https://github.com/Initsogar) <sub>&#64;Initsogar</sub> | **61** | #83 |
+| 7 | [Denis Issoupov](https://github.com/dissoupov) <sub>&#64;dissoupov</sub> | **49** | #23 |
+| 8 | [Antoine Berger](https://github.com/antoine-berger) <sub>&#64;antoine-berger</sub> | **36** | #114 |
 | 9 | [atebites](https://github.com/atebites-hub) <sub>&#64;atebites-hub</sub> | **32** | #31 |
 | 10 | [Jose Avila](https://github.com/jse-avl) <sub>&#64;jse-avl</sub> | **32** | #102 |
 
@@ -1732,9 +1732,9 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ernesto Reinaldo Barreiro](https://github.com/reiern70) <sub>&#64;reiern70</sub> | **602** | #4 |
-| 🥈 | [Jhuomar Boskoll Quintero](https://github.com/quantumquirkxyz) <sub>&#64;quantumquirkxyz</sub> | **593** | #3 |
-| 🥉 | [Jim Phillips](https://github.com/ergofobe) <sub>&#64;ergofobe</sub> | **529** | #5 |
+| 🥇 | [Ernesto Reinaldo Barreiro](https://github.com/reiern70) <sub>&#64;reiern70</sub> | **1,180** | #3 |
+| 🥈 | [Jhuomar Boskoll Quintero](https://github.com/quantumquirkxyz) <sub>&#64;quantumquirkxyz</sub> | **762** | #4 |
+| 🥉 | [Jim Phillips](https://github.com/ergofobe) <sub>&#64;ergofobe</sub> | **532** | #5 |
 | 4 | [Isaac Mendoza](https://github.com/hiulett) <sub>&#64;hiulett</sub> | **284** | #32 |
 | 5 | [Angel Nereira](https://github.com/angelnereira) <sub>&#64;angelnereira</sub> | **253** | #7 |
 | 6 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **247** | #14 |

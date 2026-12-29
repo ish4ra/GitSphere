@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 979</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MD.json">JSON</a>
 
 </div>
 
@@ -192,16 +192,16 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/kron4eg"><img src="https://avatars.githubusercontent.com/u/30984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kron4eg"><b>Artiom Diomin</b></a><br><sub>&#64;kron4eg</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">78</td>
+<td><a href="https://github.com/egor-n"><img src="https://avatars.githubusercontent.com/u/378493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egor-n"><b>Egor Neliuba</b></a><br><sub>&#64;egor-n</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">16</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/egor-n"><img src="https://avatars.githubusercontent.com/u/378493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egor-n"><b>Egor Neliuba</b></a><br><sub>&#64;egor-n</sub></td>
+<td><a href="https://github.com/kron4eg"><img src="https://avatars.githubusercontent.com/u/30984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kron4eg"><b>Artiom Diomin</b></a><br><sub>&#64;kron4eg</sub></td>
 <td align="right"><b>98</b></td>
-<td align="right">16</td>
+<td align="right">78</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
@@ -1415,9 +1415,9 @@
 | 757 | [Știrbu Egor](https://github.com/pomedorkaaa) <sub>&#64;pomedorkaaa</sub> | **4** | 18 | <sub>Chișinău</sub> |
 | 758 | [Andrew Kornev](https://github.com/Really-true-dude) <sub>&#64;Really-true-dude</sub> | **4** | 18 | <sub>Moldova Republic of, Chisinau</sub> |
 | 759 | [Constantin Runtov](https://github.com/Cute-Monster) <sub>&#64;Cute-Monster</sub> | **4** | 17 | <sub>Moldova, Chisinau</sub> |
-| 760 | [Gheorghi](https://github.com/SweetBubalehj) <sub>&#64;SweetBubalehj</sub> | **4** | 17 | <sub>Chisinau, Moldova</sub> |
-| 761 | [Liviu Chirtoaca](https://github.com/D3adeYe69) <sub>&#64;D3adeYe69</sub> | **4** | 16 | <sub>Moldova</sub> |
-| 762 | [Radu Jomir](https://github.com/rjomir) <sub>&#64;rjomir</sub> | **4** | 16 | <sub>Chisinau, Moldova</sub> |
+| 760 | [Radu Jomir](https://github.com/rjomir) <sub>&#64;rjomir</sub> | **4** | 17 | <sub>Chisinau, Moldova</sub> |
+| 761 | [Gheorghi](https://github.com/SweetBubalehj) <sub>&#64;SweetBubalehj</sub> | **4** | 17 | <sub>Chisinau, Moldova</sub> |
+| 762 | [Liviu Chirtoaca](https://github.com/D3adeYe69) <sub>&#64;D3adeYe69</sub> | **4** | 16 | <sub>Moldova</sub> |
 | 763 | [Dmitrii Semeniuc](https://github.com/dmitriisemeniuc) <sub>&#64;dmitriisemeniuc</sub> | **4** | 15 | <sub>Moldova, Chisinau</sub> |
 | 764 | [Max Voicu](https://github.com/MaxVoicu7) <sub>&#64;MaxVoicu7</sub> | **4** | 15 | <sub>Chișinău, Republic of Moldova</sub> |
 | 765 | [Sadwick](https://github.com/sdwck) <sub>&#64;sdwck</sub> | **4** | 15 | <sub>Chisinau, Moldova</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,723 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,716 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

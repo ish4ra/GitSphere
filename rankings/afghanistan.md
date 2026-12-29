@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/YaRTC"><b>openlibrecommunity/YaRTC</b></a><br><sub>Android VPN over a Yandex Station</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td>Go</td>
 </tr>
 <tr>

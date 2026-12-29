@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 949</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 952</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AL.json">JSON</a>
 
 </div>
 
@@ -1234,11 +1234,11 @@
 | 584 | [Inva Ceni](https://github.com/InvaCeni) <sub>&#64;InvaCeni</sub> | **4** | 7 | <sub>Albania</sub> |
 | 585 | [Iris-Hadushi](https://github.com/Iris-Hadushi) <sub>&#64;Iris-Hadushi</sub> | **4** | 7 | <sub>Tiranë,Albania</sub> |
 | 586 | [Kleo Jahollari](https://github.com/KLEOJAHOLLARI) <sub>&#64;KLEOJAHOLLARI</sub> | **4** | 7 | <sub>Albania</sub> |
-| 587 | [Enea Xharau](https://github.com/xharauenea) <sub>&#64;xharauenea</sub> | **4** | 7 | <sub>Tirana, Albania</sub> |
-| 588 | [Megi Xhafa](https://github.com/megixhafa) <sub>&#64;megixhafa</sub> | **4** | 6 | <sub>Tirana</sub> |
-| 589 | [Misen Kashari](https://github.com/misenkashari) <sub>&#64;misenkashari</sub> | **4** | 6 | <sub>Tirana, Albania</sub> |
-| 590 | [Olta Dedej](https://github.com/oltadedej) <sub>&#64;oltadedej</sub> | **4** | 6 | <sub>Tirana, Albania</sub> |
-| 591 | [Mateo Prifti](https://github.com/PriestH13) <sub>&#64;PriestH13</sub> | **4** | 6 | <sub>Tirana</sub> |
+| 587 | [Mateo Prifti](https://github.com/PriestH13) <sub>&#64;PriestH13</sub> | **4** | 7 | <sub>Tirana</sub> |
+| 588 | [Enea Xharau](https://github.com/xharauenea) <sub>&#64;xharauenea</sub> | **4** | 7 | <sub>Tirana, Albania</sub> |
+| 589 | [Megi Xhafa](https://github.com/megixhafa) <sub>&#64;megixhafa</sub> | **4** | 6 | <sub>Tirana</sub> |
+| 590 | [Misen Kashari](https://github.com/misenkashari) <sub>&#64;misenkashari</sub> | **4** | 6 | <sub>Tirana, Albania</sub> |
+| 591 | [Olta Dedej](https://github.com/oltadedej) <sub>&#64;oltadedej</sub> | **4** | 6 | <sub>Tirana, Albania</sub> |
 | 592 | [Aleksander Ndoci](https://github.com/aleksanderndoci) <sub>&#64;aleksanderndoci</sub> | **4** | 5 | <sub>Tirane, Albania</sub> |
 | 593 | [Alexander](https://github.com/Arsonous52) <sub>&#64;Arsonous52</sub> | **4** | 5 | <sub>Albania</sub> |
 | 594 | [Dea Xhavara](https://github.com/DeaXhavara) <sub>&#64;DeaXhavara</sub> | **4** | 5 | <sub>Tirana, Albania</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,681 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,676 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 136 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

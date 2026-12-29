@@ -696,21 +696,21 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Scrappy-XML-Template"><b>chronoss09/Scrappy-XML-Template</b></a><br><sub>XML file to use on muOS theme with Scrappy</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Fourier-Series-with-python-pygame-"><b>Josephbakulikira/Fourier-Series-with-python-pygame-</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Retro-Bulle-Vita"><b>chronoss09/Retro-Bulle-Vita</b></a><br><sub>Play Game Boy game directly on your Livearea</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Scrappy-XML-Template"><b>chronoss09/Scrappy-XML-Template</b></a><br><sub>XML file to use on muOS theme with Scrappy</sub></td>
+<td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Retro-Bulle-Vita"><b>chronoss09/Retro-Bulle-Vita</b></a><br><sub>Play Game Boy game directly on your Livearea</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 38 | ████████ | 779 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
 | JavaScript | 13 | ██▊ | 187 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
-| No language detected | 11 | ██▍ | 364 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
+| No language detected | 11 | ██▍ | 365 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
 | CSS | 10 | ██▏ | 104 | #37 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
 | HTML | 10 | ██▏ | 99 | #51 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
 | TypeScript | 5 | █ | 60 | #32 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |

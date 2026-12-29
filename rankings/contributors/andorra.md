@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 298 followers</sub></td>
+<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 299 followers</sub></td>
 <td align="right"><b>60,020</b></td>
 <td align="right">59,411</td>
 <td align="right">567</td>
@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/iuriaranda"><img src="https://avatars.githubusercontent.com/u/510809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iuriaranda"><b>iuri</b></a><br><sub>&#64;iuriaranda · 33 followers</sub></td>
+<td align="right"><b>846</b></td>
+<td align="right">326</td>
+<td align="right">202</td>
+<td align="right">311</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/blackaichi"><img src="https://avatars.githubusercontent.com/u/29255819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackaichi"><b>Eric Casanovas</b></a><br><sub>&#64;blackaichi · 21 followers</sub></td>
 <td align="right"><b>841</b></td>
 <td align="right">708</td>
 <td align="right">132</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/iuriaranda"><img src="https://avatars.githubusercontent.com/u/510809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iuriaranda"><b>iuri</b></a><br><sub>&#64;iuriaranda · 33 followers</sub></td>
-<td align="right"><b>825</b></td>
-<td align="right">318</td>
-<td align="right">191</td>
-<td align="right">309</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/trebormc"><img src="https://avatars.githubusercontent.com/u/3789323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trebormc"><b>Robert Menetray</b></a><br><sub>&#64;trebormc · 13 followers</sub></td>
-<td align="right"><b>587</b></td>
-<td align="right">572</td>
+<td align="right"><b>592</b></td>
+<td align="right">577</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -252,8 +252,8 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/markusand"><img src="https://avatars.githubusercontent.com/u/12972543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markusand"><b>Marc Vilella</b></a><br><sub>&#64;markusand · 24 followers</sub></td>
-<td align="right"><b>474</b></td>
-<td align="right">444</td>
+<td align="right"><b>473</b></td>
+<td align="right">443</td>
 <td align="right">23</td>
 <td align="right">2</td>
 <td align="right">2</td>
@@ -630,9 +630,9 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/joor0x"><img src="https://avatars.githubusercontent.com/u/95317818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joor0x"><b>Josep Oriol Carné</b></a><br><sub>&#64;joor0x · 16 followers</sub></td>
-<td align="right"><b>45</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">6</td>
-<td align="right">5</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">13</td>
 </tr>
@@ -1078,8 +1078,8 @@
 | 4 | [Albert Castellana](https://github.com/acastellana) <sub>&#64;acastellana</sub> | **446** | #6 |
 | 5 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **276** | #5 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **225** | #8 |
-| 7 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **201** | #11 |
-| 8 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **191** | #13 |
+| 7 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **202** | #12 |
+| 8 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **201** | #11 |
 | 9 | [Elies R](https://github.com/Rokem89) <sub>&#64;Rokem89</sub> | **183** | #27 |
 | 10 | [Luke Prochazka](https://github.com/tap1r) <sub>&#64;tap1r</sub> | **141** | #7 |
 
@@ -1091,7 +1091,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **387** | #8 |
-| 🥈 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **309** | #13 |
+| 🥈 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **311** | #12 |
 | 🥉 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **191** | #3 |
 | 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **118** | #23 |
 | 5 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #42 |

@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Thafundraiser007"><img src="https://avatars.githubusercontent.com/u/164267146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thafundraiser007"><b>Jamill Naipao</b></a><br><sub>&#64;Thafundraiser007 · 1 followers</sub></td>
-<td align="right"><b>229</b></td>
-<td align="right">176</td>
+<td align="right"><b>231</b></td>
+<td align="right">177</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -161,20 +161,20 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/projekt-kombil"><img src="https://avatars.githubusercontent.com/u/65207283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/projekt-kombil"><b>Alefay Kombil</b></a><br><sub>&#64;projekt-kombil · 5 followers</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">221</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/EzraMulaga"><img src="https://avatars.githubusercontent.com/u/140321627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EzraMulaga"><b>Ezra Mulaga</b></a><br><sub>&#64;EzraMulaga · 3 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">169</td>
 <td align="right">6</td>
 <td align="right">24</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/projekt-kombil"><img src="https://avatars.githubusercontent.com/u/65207283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/projekt-kombil"><b>Alefay Kombil</b></a><br><sub>&#64;projekt-kombil · 5 followers</sub></td>
-<td align="right"><b>214</b></td>
-<td align="right">213</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -189,11 +189,11 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/mohsinalimat"><img src="https://avatars.githubusercontent.com/u/973676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohsinalimat"><b>MohsinAli</b></a><br><sub>&#64;mohsinalimat · 653 followers</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">40</td>
-<td align="right">14</td>
+<td align="right">16</td>
 <td align="right">4</td>
-<td align="right">25</td>
+<td align="right">24</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -1173,8 +1173,8 @@
 | 6 | [John J. Moyor](https://github.com/JMoyorDev) <sub>&#64;JMoyorDev</sub> | **27** | #46 |
 | 7 | [stk-tech](https://github.com/ml-stk) <sub>&#64;ml-stk</sub> | **19** | #9 |
 | 8 | [UPNG Science Research &amp; Innovation Soci…](https://github.com/upngsris) <sub>&#64;upngsris</sub> | **18** | #100 |
-| 9 | [Eugene Pande](https://github.com/eugene-pande) <sub>&#64;eugene-pande</sub> | **16** | #47 |
-| 10 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **14** | #19 |
+| 9 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **16** | #19 |
+| 10 | [Eugene Pande](https://github.com/eugene-pande) <sub>&#64;eugene-pande</sub> | **16** | #47 |
 
 </details>
 
@@ -1183,7 +1183,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ezra Mulaga](https://github.com/EzraMulaga) <sub>&#64;EzraMulaga</sub> | **24** | #16 |
+| 🥇 | [Ezra Mulaga](https://github.com/EzraMulaga) <sub>&#64;EzraMulaga</sub> | **24** | #17 |
 | 🥈 | [Melky Warinak](https://github.com/myitsolutionspg) <sub>&#64;myitsolutionspg</sub> | **19** | #2 |
 | 🥉 | [Kyle turnquist](https://github.com/TheQuist1994) <sub>&#64;TheQuist1994</sub> | **6** | #131 |
 | 4 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **4** | #19 |
@@ -1199,7 +1199,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Victor Temokang](https://github.com/Amesi) <sub>&#64;Amesi</sub> | **51** | #30 |
-| 🥈 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **25** | #19 |
+| 🥈 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **24** | #19 |
 | 🥉 | [Emmanuel Kokele](https://github.com/Emmanue707) <sub>&#64;Emmanue707</sub> | **13** | #1 |
 | 4 | [Jonathan Kamalan](https://github.com/mrwicktheprogrammer) <sub>&#64;mrwicktheprogrammer</sub> | **10** | #54 |
 | 5 | [Angalbeth Haea](https://github.com/angalbethhaea-pixel) <sub>&#64;angalbethhaea-pixel</sub> | **10** | #111 |

@@ -269,9 +269,9 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/bpoujol"><img src="https://avatars.githubusercontent.com/u/52496348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpoujol"><b>Basile Poujol</b></a><br><sub>&#64;bpoujol · 1 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">31</td>
+<td><a href="https://github.com/meganemmladjyn-cmyk"><img src="https://avatars.githubusercontent.com/u/262887242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meganemmladjyn-cmyk"><b>Mégane LADJYN</b></a><br><sub>&#64;meganemmladjyn-cmyk · 0 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">25</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -287,15 +287,6 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/meganemmladjyn-cmyk"><img src="https://avatars.githubusercontent.com/u/262887242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meganemmladjyn-cmyk"><b>Mégane LADJYN</b></a><br><sub>&#64;meganemmladjyn-cmyk · 0 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">24</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/antonioseraphin10-star"><img src="https://avatars.githubusercontent.com/u/259178739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonioseraphin10-star"><b>Anto13.&#95;.9</b></a><br><sub>&#64;antonioseraphin10-star · 1 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">22</td>
@@ -304,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Floraline"><img src="https://avatars.githubusercontent.com/u/138407843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Floraline"><b>LAPITRE Anneflore</b></a><br><sub>&#64;Floraline · 3 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">26</td>
@@ -313,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/SioTyron"><img src="https://avatars.githubusercontent.com/u/150246608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SioTyron"><b>Tyron</b></a><br><sub>&#64;SioTyron · 1 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">25</td>
@@ -322,10 +313,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/lougan"><img src="https://avatars.githubusercontent.com/u/29384004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lougan"><b>lougan</b></a><br><sub>&#64;lougan · 4 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">27</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/bpoujol"><img src="https://avatars.githubusercontent.com/u/52496348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpoujol"><b>Basile Poujol</b></a><br><sub>&#64;bpoujol · 1 followers</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">26</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

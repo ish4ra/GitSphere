@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/pabicamz"><img src="https://avatars.githubusercontent.com/u/150404491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pabicamz"><b>Karamo</b></a><br><sub>&#64;pabicamz</sub></td>
-<td align="right"><b>35</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">27</td>
 <td><sub>The Gambia 🇬🇲</sub></td>
 </tr>

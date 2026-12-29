@@ -252,8 +252,8 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/meyer4t4-commits"><img src="https://avatars.githubusercontent.com/u/261790275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meyer4t4-commits"><b>Mark Meyer</b></a><br><sub>&#64;meyer4t4-commits · 0 followers</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">205</td>
+<td align="right"><b>218</b></td>
+<td align="right">211</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -278,15 +278,6 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/Patels711"><img src="https://avatars.githubusercontent.com/u/216420359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patels711"><b>Sahya Patel</b></a><br><sub>&#64;Patels711 · 0 followers</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">163</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/shiaoligreen"><img src="https://avatars.githubusercontent.com/u/36471120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiaoligreen"><b>Shiao-li Green</b></a><br><sub>&#64;shiaoligreen · 21 followers</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">149</td>
@@ -295,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/dhruvesh131199"><img src="https://avatars.githubusercontent.com/u/46418145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhruvesh131199"><b>Dhruvesh Chauhan</b></a><br><sub>&#64;dhruvesh131199 · 0 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">132</td>
@@ -304,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/JoshCollis"><img src="https://avatars.githubusercontent.com/u/9379778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshCollis"><b>Josh Collis</b></a><br><sub>&#64;JoshCollis · 4 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">112</td>
@@ -313,11 +304,20 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/mrjaytv"><img src="https://avatars.githubusercontent.com/u/95326008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrjaytv"><b>Jacob TV</b></a><br><sub>&#64;mrjaytv · 1 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">140</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/Patels711"><img src="https://avatars.githubusercontent.com/u/216420359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patels711"><b>Sahya Patel</b></a><br><sub>&#64;Patels711 · 0 followers</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">135</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -476,21 +476,21 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/agondika"><img src="https://avatars.githubusercontent.com/u/197359416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agondika"><b>Agon Dika</b></a><br><sub>&#64;agondika · 0 followers</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">66</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/DavidLindblad"><img src="https://avatars.githubusercontent.com/u/187842166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidLindblad"><b>David Lindblad</b></a><br><sub>&#64;DavidLindblad · 0 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">22</td>
 <td align="right">47</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/agondika"><img src="https://avatars.githubusercontent.com/u/197359416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agondika"><b>Agon Dika</b></a><br><sub>&#64;agondika · 0 followers</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">65</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">53</td>

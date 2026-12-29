@@ -844,12 +844,12 @@
 | 210 | [George Djabarov](https://github.com/djabarovgeorge) <sub>&#64;djabarovgeorge</sub> | **122** | 21 | <sub>Tel Aviv, Israel</sub> |
 | 211 | [Beni Cherniavsky-Paskin](https://github.com/cben) <sub>&#64;cben</sub> | **121** | 266 | <sub>Ariel, Israel</sub> |
 | 212 | [benny daon](https://github.com/daonb) <sub>&#64;daonb</sub> | **121** | 164 | <sub>Tel-Aviv</sub> |
-| 213 | [Yisroel Mirsky](https://github.com/ymirsky) <sub>&#64;ymirsky</sub> | **121** | 19 | <sub>Israel</sub> |
+| 213 | [Yisroel Mirsky](https://github.com/ymirsky) <sub>&#64;ymirsky</sub> | **121** | 20 | <sub>Israel</sub> |
 | 214 | [Alon Fliess](https://github.com/alonf) <sub>&#64;alonf</sub> | **120** | 99 | <sub>Israel</sub> |
 | 215 | [Shlomo](https://github.com/ShlomoCode) <sub>&#64;ShlomoCode</sub> | **120** | 85 | <sub>Israel</sub> |
 | 216 | [Tomer Steinfeld](https://github.com/corevo) <sub>&#64;corevo</sub> | **120** | 51 | <sub>Tel Aviv</sub> |
 | 217 | [gal kahana](https://github.com/galkahana) <sub>&#64;galkahana</sub> | **120** | 40 | <sub>Israel</sub> |
-| 218 | [Eva Prokofiev](https://github.com/ex16x41) <sub>&#64;ex16x41</sub> | **120** | 2 | <sub>Israel</sub> |
+| 218 | [Eva Prokofiev](https://github.com/ex16x41) <sub>&#64;ex16x41</sub> | **119** | 2 | <sub>Israel</sub> |
 | 219 | [Eyal Z](https://github.com/eyalz800) <sub>&#64;eyalz800</sub> | **117** | 211 | <sub>Israel</sub> |
 | 220 | [Alexander Gherschon](https://github.com/galex) <sub>&#64;galex</sub> | **117** | 37 | <sub>Tel Aviv, Israel</sub> |
 | 221 | [Korznikov Alexander](https://github.com/nopernik) <sub>&#64;nopernik</sub> | **117** | 37 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

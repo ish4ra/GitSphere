@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/galxe-token-list"><b>Galxe/galxe-token-list</b></a><br><sub>This repo contains the default token list used in Galxe products.</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td>—</td>
 </tr>
 <tr>

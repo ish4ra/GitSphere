@@ -180,7 +180,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/adena977"><img src="https://avatars.githubusercontent.com/u/181829852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adena977"><b>Ali aden</b></a><br><sub>&#64;adena977 · 1 followers</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">45</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -224,19 +224,19 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/ABDOURAHMAN-ILTIREH"><img src="https://avatars.githubusercontent.com/u/111226361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABDOURAHMAN-ILTIREH"><b>ABOURAHMAN ILTIREH</b></a><br><sub>&#64;ABDOURAHMAN-ILTIREH · 3 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">30</td>
-<td align="right">0</td>
+<td><a href="https://github.com/YACIN-DEV-100"><img src="https://avatars.githubusercontent.com/u/270619145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YACIN-DEV-100"><b>YACIN YOUSSOUF</b></a><br><sub>&#64;YACIN-DEV-100 · 4 followers</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">5</td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/YACIN-DEV-100"><img src="https://avatars.githubusercontent.com/u/270619145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YACIN-DEV-100"><b>YACIN YOUSSOUF</b></a><br><sub>&#64;YACIN-DEV-100 · 4 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">5</td>
-<td align="right">22</td>
+<td><a href="https://github.com/ABDOURAHMAN-ILTIREH"><img src="https://avatars.githubusercontent.com/u/111226361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABDOURAHMAN-ILTIREH"><b>ABOURAHMAN ILTIREH</b></a><br><sub>&#64;ABDOURAHMAN-ILTIREH · 3 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">30</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -269,15 +269,6 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/LuxusIX"><img src="https://avatars.githubusercontent.com/u/104922325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuxusIX"><b>Abdourahman A.Daher</b></a><br><sub>&#64;LuxusIX · 5 followers</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/bassim18ramad"><img src="https://avatars.githubusercontent.com/u/85810945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bassim18ramad"><b>BassimRH</b></a><br><sub>&#64;bassim18ramad · 32 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
@@ -286,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Charmarkeh0-0"><img src="https://avatars.githubusercontent.com/u/103898547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Charmarkeh0-0"><b>Charmarkeh ABDILLAHI</b></a><br><sub>&#64;Charmarkeh0-0 · 0 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
@@ -295,13 +286,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/hamze-idriss-guelleh"><img src="https://avatars.githubusercontent.com/u/244375092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamze-idriss-guelleh"><b>Hamze Idriss Guelleh</b></a><br><sub>&#64;hamze-idriss-guelleh · 2 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/LuxusIX"><img src="https://avatars.githubusercontent.com/u/104922325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuxusIX"><b>Abdourahman A.Daher</b></a><br><sub>&#64;LuxusIX · 5 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -802,7 +802,7 @@
 | 🥇 | [Djama Ali Houssein](https://github.com/djama77) <sub>&#64;djama77</sub> | **157** | #1 |
 | 🥈 | [Amadou Bah](https://github.com/Ama-dou) <sub>&#64;Ama-dou</sub> | **34** | #22 |
 | 🥉 | [Naeemali](https://github.com/Naeemalis) <sub>&#64;Naeemalis</sub> | **33** | #2 |
-| 4 | [YACIN YOUSSOUF](https://github.com/YACIN-DEV-100) <sub>&#64;YACIN-DEV-100</sub> | **22** | #24 |
+| 4 | [YACIN YOUSSOUF](https://github.com/YACIN-DEV-100) <sub>&#64;YACIN-DEV-100</sub> | **24** | #23 |
 | 5 | [fathia abdourahman mohamed](https://github.com/fathia09) <sub>&#64;fathia09</sub> | **15** | #17 |
 | 6 | [Mohamed Cheikh](https://github.com/jibo-zz) <sub>&#64;jibo-zz</sub> | **9** | #10 |
 | 7 | [Abdihakim Mohamed](https://github.com/Abdoul-Hakim101) <sub>&#64;Abdoul-Hakim101</sub> | **4** | #7 |
@@ -827,7 +827,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mohamed Cheikh](https://github.com/jibo-zz) <sub>&#64;jibo-zz</sub> | **5** | #10 |
-| 🥈 | [Abdourahman A.Daher](https://github.com/LuxusIX) <sub>&#64;LuxusIX</sub> | **4** | #28 |
+| 🥈 | [Abdourahman A.Daher](https://github.com/LuxusIX) <sub>&#64;LuxusIX</sub> | **3** | #31 |
 | 🥉 | [Hamoud Abass](https://github.com/hamoudabass) <sub>&#64;hamoudabass</sub> | **2** | #3 |
 | 4 | [YAHYA IDRISS IBRAHIM](https://github.com/yahyaidrissibrahim-cell) <sub>&#64;yahyaidrissibrahim-cell</sub> | **2** | #34 |
 | 5 | [Captain iiro (Abdourahman)](https://github.com/Captain-iiro) <sub>&#64;Captain-iiro</sub> | **1** | #14 |

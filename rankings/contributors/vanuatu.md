@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>20</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>20</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VU.json">JSON</a>
 
 </div>
 
@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Kalztar"><img src="https://avatars.githubusercontent.com/u/19895266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kalztar"><b>Griffith Kalpokas</b></a><br><sub>&#64;Kalztar · 0 followers</sub></td>
-<td align="right"><b>8</b></td>
+<td align="right"><b>7</b></td>
 <td align="right">1</td>
-<td align="right">3</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -217,7 +217,7 @@
 | 🥇 | [Jackson](https://github.com/jah-ky) <sub>&#64;jah-ky</sub> | **115** | #1 |
 | 🥈 | [AlffieGeorge](https://github.com/alfnitacoder) <sub>&#64;alfnitacoder</sub> | **37** | #2 |
 | 🥉 | [Brown-tamata](https://github.com/Brown-tamata) <sub>&#64;Brown-tamata</sub> | **19** | #4 |
-| 4 | [Griffith Kalpokas](https://github.com/Kalztar) <sub>&#64;Kalztar</sub> | **3** | #9 |
+| 4 | [Griffith Kalpokas](https://github.com/Kalztar) <sub>&#64;Kalztar</sub> | **2** | #9 |
 
 </details>
 

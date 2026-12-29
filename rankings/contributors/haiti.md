@@ -306,8 +306,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/LlMrc"><img src="https://avatars.githubusercontent.com/u/90993312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LlMrc"><b>Louis Marc Leonard</b></a><br><sub>&#64;LlMrc · 3 followers</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">134</td>
+<td align="right"><b>148</b></td>
+<td align="right">136</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -575,15 +575,6 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/jrsem"><img src="https://avatars.githubusercontent.com/u/29410847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrsem"><b>Junior Semerzier</b></a><br><sub>&#64;jrsem · 2 followers</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">66</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/beaucicotduchelinfresnel"><img src="https://avatars.githubusercontent.com/u/142334174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beaucicotduchelinfresnel"><b>Beaucicot Duchelin Fresnel</b></a><br><sub>&#64;beaucicotduchelinfresnel · 15 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">51</td>
@@ -592,11 +583,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/eddo4life"><img src="https://avatars.githubusercontent.com/u/92237004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddo4life"><b>Boaz E.C Theodoris</b></a><br><sub>&#64;eddo4life · 24 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">57</td>
 <td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/jrsem"><img src="https://avatars.githubusercontent.com/u/29410847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrsem"><b>Junior Semerzier</b></a><br><sub>&#64;jrsem · 2 followers</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">63</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/dumpus-app"><b>Androz2091/dumpus-app</b></a><br><sub>Get detailed insights and stats for your Discord account</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">13</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><img src="https://github.com/jesseward.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseward/discogs-oauth-example"><b>jesseward/discogs-oauth-example</b></a><br><sub>discogs-oauth-example was created to provide a very basic but functioning example of how a developer may utilize the py…</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">28</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/dumpus-app"><b>Androz2091/dumpus-app</b></a><br><sub>Get detailed insights and stats for your Discord account</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">13</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>

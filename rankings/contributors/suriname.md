@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/MeABzZz"><img src="https://avatars.githubusercontent.com/u/73040345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeABzZz"><b>Maya Parbhoe</b></a><br><sub>&#64;MeABzZz · 7 followers</sub></td>
-<td align="right"><b>236</b></td>
-<td align="right">110</td>
-<td align="right">107</td>
+<td align="right"><b>247</b></td>
+<td align="right">112</td>
+<td align="right">116</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -179,6 +179,24 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/JoshKarta"><img src="https://avatars.githubusercontent.com/u/100480986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshKarta"><b>Josh K</b></a><br><sub>&#64;JoshKarta · 10 followers</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">77</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/mwirjo"><img src="https://avatars.githubusercontent.com/u/220272194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwirjo"><b>mi-ann wirjosentono</b></a><br><sub>&#64;mwirjo · 0 followers</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">71</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/iamresvevo"><img src="https://avatars.githubusercontent.com/u/31966308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamresvevo"><b>Ryan Soemodihardjo</b></a><br><sub>&#64;iamresvevo · 0 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">75</td>
@@ -187,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Fuseteam"><img src="https://avatars.githubusercontent.com/u/10421851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fuseteam"><b>Rahammetoela Toekiman</b></a><br><sub>&#64;Fuseteam · 37 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">54</td>
@@ -196,29 +214,11 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">22</td>
 <td><a href="https://github.com/shenayasitaldien-creator"><img src="https://avatars.githubusercontent.com/u/254823125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shenayasitaldien-creator"><b>papaya</b></a><br><sub>&#64;shenayasitaldien-creator · 1 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">55</td>
 <td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/JoshKarta"><img src="https://avatars.githubusercontent.com/u/100480986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshKarta"><b>Josh K</b></a><br><sub>&#64;JoshKarta · 10 followers</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">69</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/mwirjo"><img src="https://avatars.githubusercontent.com/u/220272194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwirjo"><b>mi-ann wirjosentono</b></a><br><sub>&#64;mwirjo · 0 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">64</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -856,7 +856,7 @@
 | 🥇 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **5,323** | #1 |
 | 🥈 | [SuriRent N.V.](https://github.com/SuriRent) <sub>&#64;SuriRent</sub> | **232** | #4 |
 | 🥉 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **167** | #2 |
-| 4 | [Maya Parbhoe](https://github.com/MeABzZz) <sub>&#64;MeABzZz</sub> | **107** | #7 |
+| 4 | [Maya Parbhoe](https://github.com/MeABzZz) <sub>&#64;MeABzZz</sub> | **116** | #7 |
 | 5 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **32** | #10 |
 | 6 | [Gianni Sanrochman](https://github.com/giannisanni) <sub>&#64;giannisanni</sub> | **21** | #5 |
 | 7 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **20** | #9 |
@@ -891,7 +891,7 @@
 | 🥈 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **375** | #1 |
 | 🥉 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **168** | #2 |
 | 4 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **33** | #9 |
-| 5 | [Rahammetoela Toekiman](https://github.com/Fuseteam) <sub>&#64;Fuseteam</sub> | **10** | #19 |
+| 5 | [Rahammetoela Toekiman](https://github.com/Fuseteam) <sub>&#64;Fuseteam</sub> | **10** | #21 |
 | 6 | [Gianni Sanrochman](https://github.com/giannisanni) <sub>&#64;giannisanni</sub> | **8** | #5 |
 | 7 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **8** | #25 |
 | 8 | [Karel Donk](https://github.com/kareldonk) <sub>&#64;kareldonk</sub> | **7** | #55 |

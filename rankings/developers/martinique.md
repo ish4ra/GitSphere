@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><a href="https://github.com/CeliaLRND"><img src="https://avatars.githubusercontent.com/u/22422897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CeliaLRND"><b>CeliaLRND</b></a><br><sub>&#64;CeliaLRND</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>

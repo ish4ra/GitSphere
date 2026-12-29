@@ -143,6 +143,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/djrarky"><img src="https://avatars.githubusercontent.com/u/10834935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djrarky"><b>djrarky</b></a><br><sub>&#64;djrarky · 2 followers</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">118</td>
+<td align="right">60</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/gabriel-jones"><img src="https://avatars.githubusercontent.com/u/11369361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-jones"><b>Gabriel Jones</b></a><br><sub>&#64;gabriel-jones · 10 followers</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">162</td>
@@ -151,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/ThomasBatistaidk"><img src="https://avatars.githubusercontent.com/u/260696448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThomasBatistaidk"><b>Thomas</b></a><br><sub>&#64;ThomasBatistaidk · 8 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">127</td>
@@ -160,19 +169,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
-<td><a href="https://github.com/djrarky"><img src="https://avatars.githubusercontent.com/u/10834935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djrarky"><b>djrarky</b></a><br><sub>&#64;djrarky · 2 followers</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">98</td>
-<td align="right">43</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
 <td align="right">17</td>
 <td><a href="https://github.com/sondaismith"><img src="https://avatars.githubusercontent.com/u/9113766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sondaismith"><b>Sondai Smith</b></a><br><sub>&#64;sondaismith · 0 followers</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">77</td>
+<td align="right"><b>129</b></td>
+<td align="right">64</td>
 <td align="right">34</td>
 <td align="right">0</td>
 <td align="right">31</td>
@@ -847,9 +847,9 @@
 | 🥇 | [Mark N](https://github.com/louie1066) <sub>&#64;louie1066</sub> | **947** | #2 |
 | 🥈 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **262** | #5 |
 | 🥉 | [Dauriel](https://github.com/Dauriel) <sub>&#64;Dauriel</sub> | **120** | #10 |
-| 4 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **54** | #11 |
-| 5 | [Vaibhav S Gowda](https://github.com/Vaibhav-S-Gowda) <sub>&#64;Vaibhav-S-Gowda</sub> | **46** | #1 |
-| 6 | [djrarky](https://github.com/djrarky) <sub>&#64;djrarky</sub> | **43** | #16 |
+| 4 | [djrarky](https://github.com/djrarky) <sub>&#64;djrarky</sub> | **60** | #14 |
+| 5 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **54** | #11 |
+| 6 | [Vaibhav S Gowda](https://github.com/Vaibhav-S-Gowda) <sub>&#64;Vaibhav-S-Gowda</sub> | **46** | #1 |
 | 7 | [nvelden](https://github.com/nvelden) <sub>&#64;nvelden</sub> | **40** | #4 |
 | 8 | [Master Coder](https://github.com/DiamondGo) <sub>&#64;DiamondGo</sub> | **35** | #8 |
 | 9 | [Sondai Smith](https://github.com/sondaismith) <sub>&#64;sondaismith</sub> | **34** | #17 |

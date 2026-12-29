@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GI.json">JSON</a>
 
 </div>
 
@@ -556,16 +556,16 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/hp-admin-crypto"><b>Holo-Host/hp-admin-crypto</b></a><br><sub>A client for signing and server for verification of calls from HP Admin UI to HPOS</sub></td>
+<td><img src="https://github.com/Industrial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Industrial/id_effect"><b>Industrial/id&#95;effect</b></a><br><sub>Rust Effect&lt;A, E, R&gt; — sync and async functional effects with context/layers and pipe, interpreter-style, no bundled ex…</sub></td>
 <td align="right"><b>30</b></td>
-<td align="right">4</td>
+<td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/Industrial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Industrial/id_effect"><b>Industrial/id&#95;effect</b></a><br><sub>Rust Effect&lt;A, E, R&gt; — sync and async functional effects with context/layers and pipe, interpreter-style, no bundled ex…</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">6</td>
+<td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/hp-admin-crypto"><b>Holo-Host/hp-admin-crypto</b></a><br><sub>A client for signing and server for verification of calls from HP Admin UI to HPOS</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 26 | ████████ | 3.0k | #2 <a href="https://github.com/gnosis/MultiSigWallet">gnosis/MultiSigWallet</a> |
 | TypeScript | 12 | ███▊ | 1.0k | #12 <a href="https://github.com/Holo-Host/web-sdk">Holo-Host/web-sdk</a> |
-| Rust | 12 | ███▊ | 445 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
+| Rust | 12 | ███▊ | 446 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
 | Python | 10 | ███▏ | 1.7k | #1 <a href="https://github.com/TokenMarketNet/smart-contracts">TokenMarketNet/smart-contracts</a> |
 | Vue | 6 | █▉ | 314 | #17 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
 | Go | 4 | █▎ | 747 | #4 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |

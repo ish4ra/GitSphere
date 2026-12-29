@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/HalaMadi"><img src="https://avatars.githubusercontent.com/u/32974204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HalaMadi"><b>Hala Madi</b></a><br><sub>&#64;HalaMadi</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">24</td>
+<td><sub>Palestine - Salfit</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/laeth0"><img src="https://avatars.githubusercontent.com/u/119698773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laeth0"><b>Laeth Nueirat</b></a><br><sub>&#64;laeth0</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">3</td>
 <td><sub>Palestinian Territories</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/HalaMadi"><img src="https://avatars.githubusercontent.com/u/32974204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HalaMadi"><b>Hala Madi</b></a><br><sub>&#64;HalaMadi</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">24</td>
-<td><sub>Palestine - Salfit</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,835 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,832 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 131 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

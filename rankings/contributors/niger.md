@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Transega"><img src="https://avatars.githubusercontent.com/u/66330859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Transega"><b>Collins Asega Amadala</b></a><br><sub>&#64;Transega · 15 followers</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">174</td>
-<td align="right">174</td>
+<td align="right">176</td>
 <td align="right">26</td>
 <td align="right">20</td>
 </tr>
@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/hmandela"><img src="https://avatars.githubusercontent.com/u/33883241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmandela"><b>Mandela HOUNGNIBO</b></a><br><sub>&#64;hmandela · 10 followers</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">150</td>
+<td align="right"><b>151</b></td>
+<td align="right">148</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -198,7 +198,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/Bachirou06"><img src="https://avatars.githubusercontent.com/u/101606423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bachirou06"><b>DJIBO BOUBE Bachirou</b></a><br><sub>&#64;Bachirou06 · 1 followers</sub></td>
-<td align="right"><b>135</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">118</td>
 <td align="right">6</td>
 <td align="right">0</td>
@@ -1076,7 +1076,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **502** | #1 |
-| 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **174** | #10 |
+| 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **176** | #10 |
 | 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **133** | #2 |
 | 4 | [NETMORPHUS](https://github.com/netmophus) <sub>&#64;netmophus</sub> | **130** | #6 |
 | 5 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **95** | #8 |

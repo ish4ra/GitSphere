@@ -189,14 +189,23 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/maric-urs"><img src="https://avatars.githubusercontent.com/u/79602853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maric-urs"><b>maric-urs</b></a><br><sub>&#64;maric-urs · 0 followers</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">91</td>
+<td align="right"><b>113</b></td>
+<td align="right">106</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/CeliaLRND"><img src="https://avatars.githubusercontent.com/u/22422897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CeliaLRND"><b>CeliaLRND</b></a><br><sub>&#64;CeliaLRND · 0 followers</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">72</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/MNNGT"><img src="https://avatars.githubusercontent.com/u/152828630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MNNGT"><b>Marie-Noëlle</b></a><br><sub>&#64;MNNGT · 0 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">71</td>
@@ -205,31 +214,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><a href="https://github.com/kodzukye"><img src="https://avatars.githubusercontent.com/u/192614765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodzukye"><b>Jayyy ⋆˚✿˖°</b></a><br><sub>&#64;kodzukye · 4 followers</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">67</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
 <td align="right">22</td>
-<td><a href="https://github.com/CeliaLRND"><img src="https://avatars.githubusercontent.com/u/22422897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CeliaLRND"><b>CeliaLRND</b></a><br><sub>&#64;CeliaLRND · 0 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">63</td>
+<td><a href="https://github.com/CHRIISHEART"><img src="https://avatars.githubusercontent.com/u/117685979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CHRIISHEART"><b>ℂℍℝ𝕀𝕀𝕀𝕊 👑</b></a><br><sub>&#64;CHRIISHEART · 0 followers</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">75</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/CHRIISHEART"><img src="https://avatars.githubusercontent.com/u/117685979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CHRIISHEART"><b>ℂℍℝ𝕀𝕀𝕀𝕊 👑</b></a><br><sub>&#64;CHRIISHEART · 0 followers</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">68</td>
+<td><a href="https://github.com/kodzukye"><img src="https://avatars.githubusercontent.com/u/192614765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodzukye"><b>Jayyy ⋆˚✿˖°</b></a><br><sub>&#64;kodzukye · 4 followers</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">67</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -820,7 +820,7 @@
 | 5 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **12** | #11 |
 | 6 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **8** | #6 |
 | 7 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **4** | #8 |
-| 8 | [Jayyy ⋆˚✿˖°](https://github.com/kodzukye) <sub>&#64;kodzukye</sub> | **4** | #21 |
+| 8 | [Jayyy ⋆˚✿˖°](https://github.com/kodzukye) <sub>&#64;kodzukye</sub> | **4** | #23 |
 | 9 | [Hervé de CHAVIGNY](https://github.com/vevedh) <sub>&#64;vevedh</sub> | **3** | #12 |
 | 10 | [ADS](https://github.com/esrid) <sub>&#64;esrid</sub> | **2** | #7 |
 
