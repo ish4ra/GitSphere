@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><a href="https://github.com/demonboat"><img src="https://avatars.githubusercontent.com/u/121142305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demonboat"><b>Demonboat</b></a><br><sub>&#64;demonboat</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><sub>Mariehamn</sub></td>
 </tr>
 <tr>

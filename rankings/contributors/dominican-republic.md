@@ -171,9 +171,9 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Gperez88"><img src="https://avatars.githubusercontent.com/u/5566780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gperez88"><b>Gabriel Perez</b></a><br><sub>&#64;Gperez88 · 18 followers</sub></td>
-<td align="right"><b>2,804</b></td>
-<td align="right">2,242</td>
-<td align="right">525</td>
+<td align="right"><b>2,806</b></td>
+<td align="right">2,243</td>
+<td align="right">527</td>
 <td align="right">1</td>
 <td align="right">15</td>
 </tr>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/caribbeansc"><img src="https://avatars.githubusercontent.com/u/17452634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caribbeansc"><b>Jean Calderon</b></a><br><sub>&#64;caribbeansc · 39 followers</sub></td>
+<td><a href="https://github.com/caribbeansc"><img src="https://avatars.githubusercontent.com/u/17452634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caribbeansc"><b>Jean Calderon</b></a><br><sub>&#64;caribbeansc · 40 followers</sub></td>
 <td align="right"><b>711</b></td>
 <td align="right">694</td>
 <td align="right">2</td>

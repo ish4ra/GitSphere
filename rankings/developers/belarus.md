@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
 
 </div>
 
@@ -901,9 +901,9 @@
 | 259 | [bylit](https://github.com/bylit) <sub>&#64;bylit</sub> | **24** | 8 | <sub>Belarus</sub> |
 | 260 | [dandy](https://github.com/dandygithub) <sub>&#64;dandygithub</sub> | **24** | 8 | <sub>Minsk</sub> |
 | 261 | [Svistunov Yuriy](https://github.com/SvistunovYuriy) <sub>&#64;SvistunovYuriy</sub> | **24** | 5 | <sub>Belarus</sub> |
-| 262 | [1ven](https://github.com/1ven) <sub>&#64;1ven</sub> | **23** | 72 | <sub>Belarus</sub> |
-| 263 | [Dmitry](https://github.com/isys35) <sub>&#64;isys35</sub> | **23** | 72 | <sub>Belarus, Bobruisk</sub> |
-| 264 | [Nikita Mishkov](https://github.com/mishkov) <sub>&#64;mishkov</sub> | **23** | 72 | <sub>Minsk, Belarus</sub> |
+| 262 | [Nikita Mishkov](https://github.com/mishkov) <sub>&#64;mishkov</sub> | **23** | 73 | <sub>Minsk, Belarus</sub> |
+| 263 | [1ven](https://github.com/1ven) <sub>&#64;1ven</sub> | **23** | 72 | <sub>Belarus</sub> |
+| 264 | [Dmitry](https://github.com/isys35) <sub>&#64;isys35</sub> | **23** | 72 | <sub>Belarus, Bobruisk</sub> |
 | 265 | [Pavel Prokopenya](https://github.com/Albedo-13) <sub>&#64;Albedo-13</sub> | **23** | 50 | <sub>Minsk, Belarus</sub> |
 | 266 | [Dmitry Korotaev](https://github.com/DmitryKRTV) <sub>&#64;DmitryKRTV</sub> | **23** | 48 | <sub>Minks, Belarus</sub> |
 | 267 | [Bychkovskaya Vika](https://github.com/Vikvillka) <sub>&#64;Vikvillka</sub> | **23** | 42 | <sub>Minsk, Belarus</sub> |

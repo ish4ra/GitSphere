@@ -5,7 +5,7 @@
 "country": {"code":"ST","name":"São Tomé & Príncipe","slug":"sao-tome-principe"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":124,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":15,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":124,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":16,"terms":33,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOG_OnWQ","name":"Proj_Apresentacao","nameWithOwner":"benildebonfim/Proj_Apresentacao","url":"https://github.com/benildebonfim/Proj_Apresentacao","description":"Projecto1","stars":2,"forks":0,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2022-03-12T01:56:20Z","pushedAt":"2022-11-12T19:18:03Z","archived":false,"owner":{"login":"benildebonfim","name":"Benilde","type":"User","url":"https://github.com/benildebonfim","location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOGYlsGg","name":"Bateria_Eletronica","nameWithOwner":"denisquintasluiz/Bateria_Eletronica","url":"https://github.com/denisquintasluiz/Bateria_Eletronica","description":"Sistema que simula uma bateria eletronica, sendo que a mesma pode ser controlada pelo teclado ou pelo mouse. Cada letra do teclado definida no sistema emite um…","stars":2,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2021-11-15T22:09:33Z","pushedAt":"2021-11-15T22:15:44Z","archived":false,"owner":{"login":"denisquintasluiz","name":"Denis Luiz","type":"User","url":"https://github.com/denisquintasluiz","location":"São Gabriel, São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOM5lUvQ","name":"first-html-project","nameWithOwner":"josias-gsd/first-html-project","url":"https://github.com/josias-gsd/first-html-project","description":"Primeiro Projecto em HTML, apresentando quem sou, e como falar comigo.","stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2024-10-01T00:28:51Z","pushedAt":"2024-10-01T00:32:19Z","archived":false,"owner":{"login":"josias-gsd","name":"Josias Gentil","type":"User","url":"https://github.com/josias-gsd","location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"},
   {"rank":100,"id":"R_kgDOLzpwLA","name":"josias-gsd","nameWithOwner":"josias-gsd/josias-gsd","url":"https://github.com/josias-gsd/josias-gsd","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2024-04-26T14:03:24Z","pushedAt":"2024-04-26T14:45:36Z","archived":false,"owner":{"login":"josias-gsd","name":"Josias Gentil","type":"User","url":"https://github.com/josias-gsd","location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "f2c1f68a4ca46802",
-"updatedAt": "2026-12-29T14:14:59.163Z",
+"contentHash": "ec004a885ef7fc1e",
+"updatedAt": "2026-12-29T20:07:20.752Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-29T14:14:59.163Z"
+"generatedAt": "2026-12-29T20:07:20.752Z"
 }

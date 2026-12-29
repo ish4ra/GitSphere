@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PS.json">JSON</a>
 
 </div>
 
@@ -894,15 +894,15 @@
 | 252 | [Rasha N. Alaswad](https://github.com/RashaNaser) <sub>&#64;RashaNaser</sub> | **29** | 12 | <sub>Gaza City, Palestine</sub> |
 | 253 | [JavaClass](https://github.com/JavaClass17) <sub>&#64;JavaClass17</sub> | **29** | 8 | <sub>Palestine</sub> |
 | 254 | [Samed Alhajajla](https://github.com/samedhaa) <sub>&#64;samedhaa</sub> | **29** | 5 | <sub>Palestine</sub> |
-| 255 | [Abed Abu-Hijleh](https://github.com/aabuhijleh) <sub>&#64;aabuhijleh</sub> | **28** | 74 | <sub>West Bank</sub> |
-| 256 | [Waad amer](https://github.com/waadamer) <sub>&#64;waadamer</sub> | **28** | 41 | <sub>salfit</sub> |
-| 257 | [Ali J Barghouth](https://github.com/alijbarghouth) <sub>&#64;alijbarghouth</sub> | **28** | 35 | <sub>Palestine</sub> |
-| 258 | [Majd Nassar](https://github.com/MajdNassar0) <sub>&#64;MajdNassar0</sub> | **28** | 26 | <sub>Palestine, Nablus</sub> |
-| 259 | [Shereen Ibdah](https://github.com/shereenIbdah) <sub>&#64;shereenIbdah</sub> | **28** | 19 | <sub>Palestine</sub> |
-| 260 | [Abdalrazzaq Eid](https://github.com/Abd-eid) <sub>&#64;Abd-eid</sub> | **28** | 11 | <sub>Palestine - Qalqilya</sub> |
-| 261 | [Mazen Batrawi](https://github.com/mazenbatrawi) <sub>&#64;mazenbatrawi</sub> | **28** | 6 | <sub>Palestine</sub> |
-| 262 | [Akram Alqam](https://github.com/Akram-Alqam) <sub>&#64;Akram-Alqam</sub> | **28** | 5 | <sub>Palestine, West Bank</sub> |
-| 263 | [Ahmed Qaddoura](https://github.com/AQaddora) <sub>&#64;AQaddora</sub> | **27** | 85 | <sub>GAZA - PALESTINE</sub> |
+| 255 | [Ahmed Qaddoura](https://github.com/AQaddora) <sub>&#64;AQaddora</sub> | **28** | 85 | <sub>GAZA - PALESTINE</sub> |
+| 256 | [Abed Abu-Hijleh](https://github.com/aabuhijleh) <sub>&#64;aabuhijleh</sub> | **28** | 74 | <sub>West Bank</sub> |
+| 257 | [Waad amer](https://github.com/waadamer) <sub>&#64;waadamer</sub> | **28** | 41 | <sub>salfit</sub> |
+| 258 | [Ali J Barghouth](https://github.com/alijbarghouth) <sub>&#64;alijbarghouth</sub> | **28** | 35 | <sub>Palestine</sub> |
+| 259 | [Majd Nassar](https://github.com/MajdNassar0) <sub>&#64;MajdNassar0</sub> | **28** | 26 | <sub>Palestine, Nablus</sub> |
+| 260 | [Shereen Ibdah](https://github.com/shereenIbdah) <sub>&#64;shereenIbdah</sub> | **28** | 19 | <sub>Palestine</sub> |
+| 261 | [Abdalrazzaq Eid](https://github.com/Abd-eid) <sub>&#64;Abd-eid</sub> | **28** | 11 | <sub>Palestine - Qalqilya</sub> |
+| 262 | [Mazen Batrawi](https://github.com/mazenbatrawi) <sub>&#64;mazenbatrawi</sub> | **28** | 6 | <sub>Palestine</sub> |
+| 263 | [Akram Alqam](https://github.com/Akram-Alqam) <sub>&#64;Akram-Alqam</sub> | **28** | 5 | <sub>Palestine, West Bank</sub> |
 | 264 | [Zeina Sadaldeen](https://github.com/ZaynahGiti) <sub>&#64;ZaynahGiti</sub> | **27** | 58 | <sub>Palestine</sub> |
 | 265 | [Imad Shatali](https://github.com/Amoodaa) <sub>&#64;Amoodaa</sub> | **27** | 50 | <sub>Palestine, Gaza</sub> |
 | 266 | [Mawada Sweis](https://github.com/mawada-sweis) <sub>&#64;mawada-sweis</sub> | **27** | 32 | <sub>Palestine-Nablus</sub> |
@@ -1689,10 +1689,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
 - Organizations are excluded. 1,820 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 140 of 141 in round 1.
+- **Location discovery:** round completed 29 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

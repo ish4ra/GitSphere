@@ -980,9 +980,9 @@
 | 338 | [Adam M. Szalkowski](https://github.com/butzist) <sub>&#64;butzist</sub> | **235** | 71 | <sub>Zürich, Switzerland</sub> |
 | 339 | [Michael Schneider](https://github.com/0x6d69636b) <sub>&#64;0x6d69636b</sub> | **235** | 8 | <sub>Winterthur, Switzerland</sub> |
 | 340 | [lzqyet](https://github.com/lzqyet) <sub>&#64;lzqyet</sub> | **235** | 7 | <sub>Switzerland</sub> |
-| 341 | [Valentin Delaye](https://github.com/jonesbusy) <sub>&#64;jonesbusy</sub> | **233** | 187 | <sub>Lausanne, Switzerland</sub> |
-| 342 | [Jan Mühlemann](https://github.com/jamuhl) <sub>&#64;jamuhl</sub> | **233** | 11 | <sub>Zürich, Switzerland</sub> |
-| 343 | [nora](https://github.com/Noratrieb) <sub>&#64;Noratrieb</sub> | **232** | 197 | <sub>Switzerland</sub> |
+| 341 | [Jan Mühlemann](https://github.com/jamuhl) <sub>&#64;jamuhl</sub> | **233** | 11 | <sub>Zürich, Switzerland</sub> |
+| 342 | [nora](https://github.com/Noratrieb) <sub>&#64;Noratrieb</sub> | **232** | 197 | <sub>Switzerland</sub> |
+| 343 | [Valentin Delaye](https://github.com/jonesbusy) <sub>&#64;jonesbusy</sub> | **232** | 187 | <sub>Lausanne, Switzerland</sub> |
 | 344 | [Robert Zaremba](https://github.com/robert-zaremba) <sub>&#64;robert-zaremba</sub> | **232** | 140 | <sub>Switzerland</sub> |
 | 345 | [Stefan Hagen](https://github.com/sthagen) <sub>&#64;sthagen</sub> | **230** | 157 | <sub>Switzerland</sub> |
 | 346 | [gaelcolas](https://github.com/gaelcolas) <sub>&#64;gaelcolas</sub> | **230** | 80 | <sub>Switzerland</sub> |

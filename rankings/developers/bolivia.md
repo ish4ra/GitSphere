@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/CrisBelDev"><img src="https://avatars.githubusercontent.com/u/126825548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisBelDev"><b>Cristian Abel</b></a><br><sub>&#64;CrisBelDev</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">63</td>
 <td><sub>La Paz, Bolivia</sub></td>
 </tr>

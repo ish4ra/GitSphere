@@ -734,8 +734,8 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Diego F. Aranha](https://github.com/dfaranha) <sub>&#64;dfaranha</sub> | **324** | 54 | <sub>Aarhus, Denmark</sub> |
 | 102 | [Asger Hautop Drewsen](https://github.com/tyilo) <sub>&#64;tyilo</sub> | **323** | 340 | <sub>Aarhus, Denmark</sub> |
-| 103 | [Simon Klee](https://github.com/simonklee) <sub>&#64;simonklee</sub> | **323** | 119 | <sub>Copenhagen</sub> |
-| 104 | [Simon Strandgaard](https://github.com/neoneye) <sub>&#64;neoneye</sub> | **322** | 241 | <sub>Copenhagen - Denmark</sub> |
+| 103 | [Simon Strandgaard](https://github.com/neoneye) <sub>&#64;neoneye</sub> | **323** | 241 | <sub>Copenhagen - Denmark</sub> |
+| 104 | [Simon Klee](https://github.com/simonklee) <sub>&#64;simonklee</sub> | **323** | 119 | <sub>Copenhagen</sub> |
 | 105 | [Benny Tordrup](https://github.com/bstordrup) <sub>&#64;bstordrup</sub> | **320** | 137 | <sub>Copenhagen</sub> |
 | 106 | [Kristoffer Strube](https://github.com/KristofferStrube) <sub>&#64;KristofferStrube</sub> | **319** | 86 | <sub>Aarhus, Denmark</sub> |
 | 107 | [Søren Fuglede Jørgensen](https://github.com/fuglede) <sub>&#64;fuglede</sub> | **317** | 27 | <sub>Denmark</sub> |
@@ -785,8 +785,8 @@
 | 151 | [Andre McGrail](https://github.com/Verasl) <sub>&#64;Verasl</sub> | **242** | 3 | <sub>Copenhagen, Denmark</sub> |
 | 152 | [Robert Aboukhalil](https://github.com/robertaboukhalil) <sub>&#64;robertaboukhalil</sub> | **238** | 16 | <sub>Copenhagen</sub> |
 | 153 | [Jakob Nybo Andersen](https://github.com/jakobnissen) <sub>&#64;jakobnissen</sub> | **237** | 181 | <sub>Copenhagen, Denmark</sub> |
-| 154 | [Xiaranest](https://github.com/Xiaranest) <sub>&#64;Xiaranest</sub> | **237** | 6 | <sub>Denmark</sub> |
-| 155 | [Scopes](https://github.com/scopesfromdenmarkv2) <sub>&#64;scopesfromdenmarkv2</sub> | **236** | 8 | <sub>Danmark</sub> |
+| 154 | [Scopes](https://github.com/scopesfromdenmarkv2) <sub>&#64;scopesfromdenmarkv2</sub> | **237** | 8 | <sub>Danmark</sub> |
+| 155 | [Xiaranest](https://github.com/Xiaranest) <sub>&#64;Xiaranest</sub> | **237** | 6 | <sub>Denmark</sub> |
 | 156 | [Agner Fog](https://github.com/AgnerF) <sub>&#64;AgnerF</sub> | **236** | 4 | <sub>Denmark</sub> |
 | 157 | [Tobias Due Munk](https://github.com/duemunk) <sub>&#64;duemunk</sub> | **235** | 78 | <sub>Copenhagen</sub> |
 | 158 | [liphwang](https://github.com/liphwang) <sub>&#64;liphwang</sub> | **235** | 6 | <sub>Copenhagen</sub> |
@@ -1671,13 +1671,13 @@
 | Odense | 21 | ▍ | #167 <a href="https://github.com/SimonLarsen">&#64;SimonLarsen</a> |
 | Aalborg | 20 | ▍ | #27 <a href="https://github.com/sepandhaghighi">&#64;sepandhaghighi</a> |
 | København | 8 | ▏ | #6 <a href="https://github.com/yoshuawuyts">&#64;yoshuawuyts</a> |
-| Copenhagen - Denmark | 5 | ▏ | #104 <a href="https://github.com/neoneye">&#64;neoneye</a> |
+| Copenhagen - Denmark | 5 | ▏ | #103 <a href="https://github.com/neoneye">&#64;neoneye</a> |
 | Roskilde | 5 | ▏ | #211 <a href="https://github.com/kraenhansen">&#64;kraenhansen</a> |
 | Kolding | 4 | ▏ | #134 <a href="https://github.com/nachogentile">&#64;nachogentile</a> |
 | Horsens | 4 | ▏ | #173 <a href="https://github.com/mookid8000">&#64;mookid8000</a> |
 | Kgs. Lyngby | 4 | ▏ | #331 <a href="https://github.com/zerothi">&#64;zerothi</a> |
 | Silkeborg | 4 | ▏ | #567 <a href="https://github.com/MortenGregersen">&#64;MortenGregersen</a> |
-| Danmark | 3 | ▏ | #155 <a href="https://github.com/scopesfromdenmarkv2">&#64;scopesfromdenmarkv2</a> |
+| Danmark | 3 | ▏ | #154 <a href="https://github.com/scopesfromdenmarkv2">&#64;scopesfromdenmarkv2</a> |
 | Vejle | 3 | ▏ | #185 <a href="https://github.com/Motaghi">&#64;Motaghi</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

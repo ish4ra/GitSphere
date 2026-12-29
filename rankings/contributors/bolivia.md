@@ -1110,12 +1110,12 @@
 | 266 | [Valeria](https://github.com/ValeriaMartinezSoria) <sub>&#64;ValeriaMartinezSoria</sub> | **202** | 192 | 0 | 0 | 0 |
 | 267 | [Wilbert Alexander Inturias](https://github.com/ainturias) <sub>&#64;ainturias</sub> | **202** | 150 | 40 | 0 | 0 |
 | 268 | [GatoJustiniano](https://github.com/GatoJustiniano) <sub>&#64;GatoJustiniano</sub> | **201** | 193 | 0 | 0 | 0 |
-| 269 | [Fernando Ticona](https://github.com/fvcoder) <sub>&#64;fvcoder</sub> | **196** | 178 | 0 | 0 | 12 |
-| 270 | [Milka Cutipa Quispe](https://github.com/Adyanna) <sub>&#64;Adyanna</sub> | **196** | 145 | 8 | 5 | 22 |
-| 271 | [Juanjo](https://github.com/profESbo2000) <sub>&#64;profESbo2000</sub> | **196** | 142 | 0 | 0 | 0 |
-| 272 | [Arturo Joaquin Veliz Zepita](https://github.com/A-Joaquin) <sub>&#64;A-Joaquin</sub> | **195** | 187 | 0 | 0 | 0 |
-| 273 | [Michael Gutierrez](https://github.com/MikeGutty) <sub>&#64;MikeGutty</sub> | **195** | 147 | 29 | 0 | 0 |
-| 274 | [Jaime Claure](https://github.com/Jaimeclaure) <sub>&#64;Jaimeclaure</sub> | **194** | 143 | 4 | 0 | 0 |
+| 269 | [Jaime Claure](https://github.com/Jaimeclaure) <sub>&#64;Jaimeclaure</sub> | **200** | 148 | 4 | 0 | 0 |
+| 270 | [Fernando Ticona](https://github.com/fvcoder) <sub>&#64;fvcoder</sub> | **196** | 178 | 0 | 0 | 12 |
+| 271 | [Milka Cutipa Quispe](https://github.com/Adyanna) <sub>&#64;Adyanna</sub> | **196** | 145 | 8 | 5 | 22 |
+| 272 | [Juanjo](https://github.com/profESbo2000) <sub>&#64;profESbo2000</sub> | **196** | 142 | 0 | 0 | 0 |
+| 273 | [Arturo Joaquin Veliz Zepita](https://github.com/A-Joaquin) <sub>&#64;A-Joaquin</sub> | **195** | 187 | 0 | 0 | 0 |
+| 274 | [Michael Gutierrez](https://github.com/MikeGutty) <sub>&#64;MikeGutty</sub> | **195** | 147 | 29 | 0 | 0 |
 | 275 | [Erick Fernando Poma Condori](https://github.com/as7haro7) <sub>&#64;as7haro7</sub> | **192** | 168 | 3 | 0 | 1 |
 | 276 | [Joseph Benitez Arroyo](https://github.com/MetaDandy) <sub>&#64;MetaDandy</sub> | **190** | 126 | 8 | 10 | 39 |
 | 277 | [José R. Ríos](https://github.com/Infrodri) <sub>&#64;Infrodri</sub> | **189** | 182 | 0 | 0 | 0 |

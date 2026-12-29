@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/bryanlundberg"><img src="https://avatars.githubusercontent.com/u/119996547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryanlundberg"><b>Bryan Lundberg</b></a><br><sub>&#64;bryanlundberg · 54 followers</sub></td>
+<td><a href="https://github.com/bryanlundberg"><img src="https://avatars.githubusercontent.com/u/119996547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryanlundberg"><b>Bryan Lundberg</b></a><br><sub>&#64;bryanlundberg · 55 followers</sub></td>
 <td align="right"><b>6,283</b></td>
 <td align="right">5,946</td>
 <td align="right">186</td>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/arcanite24"><img src="https://avatars.githubusercontent.com/u/3642929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arcanite24"><b>Brandon G. Neri</b></a><br><sub>&#64;arcanite24 · 125 followers</sub></td>
+<td><a href="https://github.com/arcanite24"><img src="https://avatars.githubusercontent.com/u/3642929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arcanite24"><b>Brandon G. Neri</b></a><br><sub>&#64;arcanite24 · 126 followers</sub></td>
 <td align="right"><b>4,900</b></td>
 <td align="right">3,815</td>
 <td align="right">820</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/mrpollo"><img src="https://avatars.githubusercontent.com/u/317648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrpollo"><b>Ramon Roche</b></a><br><sub>&#64;mrpollo · 257 followers</sub></td>
+<td><a href="https://github.com/mrpollo"><img src="https://avatars.githubusercontent.com/u/317648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrpollo"><b>Ramon Roche</b></a><br><sub>&#64;mrpollo · 258 followers</sub></td>
 <td align="right"><b>1,637</b></td>
 <td align="right">889</td>
 <td align="right">371</td>

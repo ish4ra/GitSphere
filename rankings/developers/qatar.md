@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/QA.json">JSON</a>
 
 </div>
 
@@ -736,7 +736,7 @@
 | 102 | [Muhammad Saad](https://github.com/datascientist-saad) <sub>&#64;datascientist-saad</sub> | **19** | 27 | <sub>Qatar</sub> |
 | 103 | [Talhah Peerbhai](https://github.com/tvlpirb) <sub>&#64;tvlpirb</sub> | **19** | 19 | <sub>Doha, Qatar</sub> |
 | 104 | [Amal Harrak](https://github.com/amalharrak) <sub>&#64;amalharrak</sub> | **19** | 11 | <sub>Doha, Qatar</sub> |
-| 105 | [Omar Al Matar](https://github.com/Bewinxed) <sub>&#64;Bewinxed</sub> | **18** | 80 | <sub>Doha, Qatar</sub> |
+| 105 | [Omar Al Matar](https://github.com/Bewinxed) <sub>&#64;Bewinxed</sub> | **18** | 82 | <sub>Doha, Qatar</sub> |
 | 106 | [Aliskhan Gazamatov](https://github.com/Aliskhan7) <sub>&#64;Aliskhan7</sub> | **18** | 54 | <sub>Qatar, Doha</sub> |
 | 107 | [Tuan Nguyen](https://github.com/tuanrpt) <sub>&#64;tuanrpt</sub> | **18** | 29 | <sub>Qatar</sub> |
 | 108 | [Deni Dey](https://github.com/DenitsaDey) <sub>&#64;DenitsaDey</sub> | **18** | 20 | <sub>Qatar</sub> |

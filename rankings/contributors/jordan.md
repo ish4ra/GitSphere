@@ -1277,22 +1277,22 @@
 | 433 | [Malik Elbadri](https://github.com/Maliklar) <sub>&#64;Maliklar</sub> | **38** | 35 | 0 | 0 | 0 |
 | 434 | [Mohammad Al-Esseili](https://github.com/messeili) <sub>&#64;messeili</sub> | **38** | 33 | 3 | 0 | 0 |
 | 435 | [Hadeel Balasmeh](https://github.com/Hadeelmb97) <sub>&#64;Hadeelmb97</sub> | **37** | 35 | 0 | 0 | 0 |
-| 436 | [Akram Husseini](https://github.com/akramhusseini) <sub>&#64;akramhusseini</sub> | **37** | 27 | 0 | 0 | 1 |
-| 437 | [Omar Rahwanji](https://github.com/Omar-Rahwanji) <sub>&#64;Omar-Rahwanji</sub> | **37** | 26 | 2 | 0 | 1 |
-| 438 | [Mohamad Alkhateeb](https://github.com/alkhateeb49) <sub>&#64;alkhateeb49</sub> | **37** | 26 | 8 | 2 | 0 |
-| 439 | [Fadi Al-Najar](https://github.com/FadiAlNajar20) <sub>&#64;FadiAlNajar20</sub> | **37** | 24 | 10 | 0 | 0 |
-| 440 | [Mahmoud Qandeel](https://github.com/qandeeil) <sub>&#64;qandeeil</sub> | **36** | 35 | 0 | 0 | 1 |
-| 441 | [Mus&#39;ab Odeh](https://github.com/Musab-Od) <sub>&#64;Musab-Od</sub> | **36** | 35 | 0 | 0 | 0 |
-| 442 | [Dina Albarghouthi](https://github.com/dina-fouad) <sub>&#64;dina-fouad</sub> | **36** | 33 | 0 | 0 | 0 |
-| 443 | [THEMUD](https://github.com/themud2001) <sub>&#64;themud2001</sub> | **36** | 31 | 1 | 0 | 0 |
-| 444 | [Emad Alzoubi](https://github.com/emad-aldeen) <sub>&#64;emad-aldeen</sub> | **36** | 26 | 5 | 0 | 1 |
-| 445 | [Abrar Shamasat](https://github.com/abraromar002) <sub>&#64;abraromar002</sub> | **35** | 33 | 0 | 0 | 0 |
-| 446 | [Abdalaziz (AOT)](https://github.com/AbdalazizQA) <sub>&#64;AbdalazizQA</sub> | **35** | 29 | 0 | 0 | 0 |
-| 447 | [Marwan Al Rawashdeh](https://github.com/marwanrawshedh) <sub>&#64;marwanrawshedh</sub> | **34** | 33 | 0 | 0 | 0 |
-| 448 | [Iman Hindi](https://github.com/ImanHindi) <sub>&#64;ImanHindi</sub> | **34** | 30 | 0 | 0 | 0 |
-| 449 | [Hamza Almhameed](https://github.com/Hamza-Almhameed) <sub>&#64;Hamza-Almhameed</sub> | **34** | 30 | 0 | 0 | 0 |
-| 450 | [Hasan Baydoun](https://github.com/Hasan-droid) <sub>&#64;Hasan-droid</sub> | **34** | 27 | 2 | 0 | 0 |
-| 451 | [Abelmajeed Alabedalraheem](https://github.com/abdu-zeyad) <sub>&#64;abdu-zeyad</sub> | **34** | 25 | 0 | 0 | 1 |
+| 436 | [Abelmajeed Alabedalraheem](https://github.com/abdu-zeyad) <sub>&#64;abdu-zeyad</sub> | **37** | 27 | 0 | 0 | 1 |
+| 437 | [Akram Husseini](https://github.com/akramhusseini) <sub>&#64;akramhusseini</sub> | **37** | 27 | 0 | 0 | 1 |
+| 438 | [Omar Rahwanji](https://github.com/Omar-Rahwanji) <sub>&#64;Omar-Rahwanji</sub> | **37** | 26 | 2 | 0 | 1 |
+| 439 | [Mohamad Alkhateeb](https://github.com/alkhateeb49) <sub>&#64;alkhateeb49</sub> | **37** | 26 | 8 | 2 | 0 |
+| 440 | [Fadi Al-Najar](https://github.com/FadiAlNajar20) <sub>&#64;FadiAlNajar20</sub> | **37** | 24 | 10 | 0 | 0 |
+| 441 | [Mahmoud Qandeel](https://github.com/qandeeil) <sub>&#64;qandeeil</sub> | **36** | 35 | 0 | 0 | 1 |
+| 442 | [Mus&#39;ab Odeh](https://github.com/Musab-Od) <sub>&#64;Musab-Od</sub> | **36** | 35 | 0 | 0 | 0 |
+| 443 | [Dina Albarghouthi](https://github.com/dina-fouad) <sub>&#64;dina-fouad</sub> | **36** | 33 | 0 | 0 | 0 |
+| 444 | [THEMUD](https://github.com/themud2001) <sub>&#64;themud2001</sub> | **36** | 31 | 1 | 0 | 0 |
+| 445 | [Emad Alzoubi](https://github.com/emad-aldeen) <sub>&#64;emad-aldeen</sub> | **36** | 26 | 5 | 0 | 1 |
+| 446 | [Abrar Shamasat](https://github.com/abraromar002) <sub>&#64;abraromar002</sub> | **35** | 33 | 0 | 0 | 0 |
+| 447 | [Abdalaziz (AOT)](https://github.com/AbdalazizQA) <sub>&#64;AbdalazizQA</sub> | **35** | 29 | 0 | 0 | 0 |
+| 448 | [Marwan Al Rawashdeh](https://github.com/marwanrawshedh) <sub>&#64;marwanrawshedh</sub> | **34** | 33 | 0 | 0 | 0 |
+| 449 | [Iman Hindi](https://github.com/ImanHindi) <sub>&#64;ImanHindi</sub> | **34** | 30 | 0 | 0 | 0 |
+| 450 | [Hamza Almhameed](https://github.com/Hamza-Almhameed) <sub>&#64;Hamza-Almhameed</sub> | **34** | 30 | 0 | 0 | 0 |
+| 451 | [Hasan Baydoun](https://github.com/Hasan-droid) <sub>&#64;Hasan-droid</sub> | **34** | 27 | 2 | 0 | 0 |
 | 452 | [Yazan Monshed ⎈](https://github.com/yazanmonshed) <sub>&#64;yazanmonshed</sub> | **34** | 1 | 0 | 0 | 0 |
 | 453 | [Obada Abdullah](https://github.com/ObadaAbdullah04) <sub>&#64;ObadaAbdullah04</sub> | **33** | 30 | 0 | 0 | 0 |
 | 454 | [Rami Aj](https://github.com/RamiAlAjo) <sub>&#64;RamiAlAjo</sub> | **33** | 29 | 0 | 0 | 0 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;140k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;140k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NP.json">JSON</a>
 
 </div>
 
@@ -360,29 +360,29 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/Parajulibkrm"><img src="https://avatars.githubusercontent.com/u/39263700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Parajulibkrm"><b>Bikram Parajuli</b></a><br><sub>&#64;Parajulibkrm</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">56</td>
-<td><sub>Pokhara</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/Greycode009"><img src="https://avatars.githubusercontent.com/u/180158752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Greycode009"><b>Dipesh Malla</b></a><br><sub>&#64;Greycode009</sub></td>
-<td align="right"><b>261</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">31</td>
 <td><sub>Nepalgunj, Banke</sub></td>
 </tr>
 <tr>
+<td align="right">50</td>
+<td><a href="https://github.com/Parajulibkrm"><img src="https://avatars.githubusercontent.com/u/39263700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Parajulibkrm"><b>Bikram Parajuli</b></a><br><sub>&#64;Parajulibkrm</sub></td>
+<td align="right"><b>261</b></td>
+<td align="right">56</td>
+<td><sub>Pokhara</sub></td>
+</tr>
+<tr>
 <td align="right">51</td>
 <td><a href="https://github.com/mesaugat"><img src="https://avatars.githubusercontent.com/u/4240991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mesaugat"><b>Saugat Acharya</b></a><br><sub>&#64;mesaugat</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">35</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/kzwkt"><img src="https://avatars.githubusercontent.com/u/9437935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kzwkt"><b>kzwkt</b></a><br><sub>&#64;kzwkt</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">1,230</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/NikeshKhatiwada"><img src="https://avatars.githubusercontent.com/u/55629421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikeshKhatiwada"><b>Nikesh</b></a><br><sub>&#64;NikeshKhatiwada</sub></td>
-<td align="right"><b>246</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">20</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -922,11 +922,11 @@
 | 280 | [Suyash Shrestha](https://github.com/sthsuyash) <sub>&#64;sthsuyash</sub> | **76** | 53 | <sub>Kathmandu, Nepal</sub> |
 | 281 | [Nishant Shrestha](https://github.com/sNishant011) <sub>&#64;sNishant011</sub> | **76** | 43 | <sub>Nepal</sub> |
 | 282 | [Arun Kumar Pariyar](https://github.com/openarun) <sub>&#64;openarun</sub> | **75** | 179 | <sub>Bharatpur, Nepal</sub> |
-| 283 | [Amrit Ghimire](https://github.com/amritghimire) <sub>&#64;amritghimire</sub> | **75** | 144 | <sub>Nepal</sub> |
-| 284 | [Biraj Karki](https://github.com/birajkarki) <sub>&#64;birajkarki</sub> | **75** | 124 | <sub>Nepal , Kathmandu</sub> |
-| 285 | [Nirav Nikhil](https://github.com/niravcodes) <sub>&#64;niravcodes</sub> | **75** | 22 | <sub>Nepal</sub> |
-| 286 | [Smarika Sharma](https://github.com/smarika-sharma) <sub>&#64;smarika-sharma</sub> | **75** | 11 | <sub>Lalitpur, Nepal</sub> |
-| 287 | [Rohit Chand](https://github.com/The-Kind-Sage) <sub>&#64;The-Kind-Sage</sub> | **75** | 11 | <sub>Nepal</sub> |
+| 283 | [Biraj Karki](https://github.com/birajkarki) <sub>&#64;birajkarki</sub> | **75** | 124 | <sub>Nepal , Kathmandu</sub> |
+| 284 | [Nirav Nikhil](https://github.com/niravcodes) <sub>&#64;niravcodes</sub> | **75** | 22 | <sub>Nepal</sub> |
+| 285 | [Smarika Sharma](https://github.com/smarika-sharma) <sub>&#64;smarika-sharma</sub> | **75** | 11 | <sub>Lalitpur, Nepal</sub> |
+| 286 | [Rohit Chand](https://github.com/The-Kind-Sage) <sub>&#64;The-Kind-Sage</sub> | **75** | 11 | <sub>Nepal</sub> |
+| 287 | [Amrit Ghimire](https://github.com/amritghimire) <sub>&#64;amritghimire</sub> | **74** | 144 | <sub>Nepal</sub> |
 | 288 | [Santosh Dahal](https://github.com/santoshdahal2016) <sub>&#64;santoshdahal2016</sub> | **74** | 124 | <sub>Kathmandu , Nepal</sub> |
 | 289 | [Bickky Sahani](https://github.com/bickkysahani) <sub>&#64;bickkysahani</sub> | **74** | 74 | <sub>Kathmandu, Nepal</sub> |
 | 290 | [Saugat Giri](https://github.com/saugat1070) <sub>&#64;saugat1070</sub> | **74** | 70 | <sub>Pokhara,Nepal</sub> |
@@ -1324,8 +1324,8 @@
 | 674 | [Manish Chhetri](https://github.com/chhetri123) <sub>&#64;chhetri123</sub> | **41** | 75 | <sub>Syangja ,Nepal</sub> |
 | 675 | [Gaurav Nyaupane](https://github.com/nightmaregaurav) <sub>&#64;nightmaregaurav</sub> | **41** | 70 | <sub>Kathmandu, Nepal</sub> |
 | 676 | [Krishna Dhakal](https://github.com/krishnemd) <sub>&#64;krishnemd</sub> | **41** | 68 | <sub>Lalitpur, Nepal</sub> |
-| 677 | [Balaram Neupane](https://github.com/nebulaanish) <sub>&#64;nebulaanish</sub> | **41** | 58 | <sub>Kathmandu, Nepal</sub> |
-| 678 | [Bijay Shrestha](https://github.com/Bijay-Shre-stha) <sub>&#64;Bijay-Shre-stha</sub> | **41** | 57 | <sub>Kathmandu, Nepal</sub> |
+| 677 | [Bijay Shrestha](https://github.com/Bijay-Shre-stha) <sub>&#64;Bijay-Shre-stha</sub> | **41** | 58 | <sub>Kathmandu, Nepal</sub> |
+| 678 | [Balaram Neupane](https://github.com/nebulaanish) <sub>&#64;nebulaanish</sub> | **41** | 58 | <sub>Kathmandu, Nepal</sub> |
 | 679 | [Manish](https://github.com/ManishGotame) <sub>&#64;ManishGotame</sub> | **41** | 51 | <sub>Pokhara, Nepal</sub> |
 | 680 | [Sanjeev Shrestha](https://github.com/sethstha) <sub>&#64;sethstha</sub> | **41** | 50 | <sub>Fultekra, Nepalgunj, Nepal</sub> |
 | 681 | [Santosh Ghimire](https://github.com/santoshghimire) <sub>&#64;santoshghimire</sub> | **41** | 48 | <sub>Kathmandu, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

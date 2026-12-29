@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GE.json">JSON</a>
 
 </div>
 
@@ -214,14 +214,14 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/zhukovsd"><img src="https://avatars.githubusercontent.com/u/14361885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhukovsd"><b>Sergey Zhukov</b></a><br><sub>&#64;zhukovsd</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">45</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/marishka1997"><img src="https://avatars.githubusercontent.com/u/86516649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marishka1997"><b>Mariam Gasparyan</b></a><br><sub>&#64;marishka1997</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">64</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>

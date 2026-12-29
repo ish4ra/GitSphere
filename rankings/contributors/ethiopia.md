@@ -854,7 +854,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/tewa0121"><img src="https://avatars.githubusercontent.com/u/245376859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tewa0121"><b>tewachew melaku</b></a><br><sub>&#64;tewa0121 · 252 followers</sub></td>
+<td><a href="https://github.com/tewa0121"><img src="https://avatars.githubusercontent.com/u/245376859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tewa0121"><b>tewachew melaku</b></a><br><sub>&#64;tewa0121 · 247 followers</sub></td>
 <td align="right"><b>1,060</b></td>
 <td align="right">804</td>
 <td align="right">238</td>
@@ -1760,75 +1760,75 @@
 | 900 | [Miheretu Teshale](https://github.com/MiheretuTesh) <sub>&#64;MiheretuTesh</sub> | **56** | 50 | 0 | 0 | 0 |
 | 901 | [Tebarek Abas](https://github.com/tebarek94) <sub>&#64;tebarek94</sub> | **56** | 42 | 1 | 0 | 0 |
 | 902 | [Bereket Demissie](https://github.com/Beki4382) <sub>&#64;Beki4382</sub> | **56** | 40 | 0 | 0 | 0 |
-| 903 | [Yohannes Mekonnen](https://github.com/johhann) <sub>&#64;johhann</sub> | **56** | 36 | 0 | 0 | 0 |
-| 904 | [Ephrem Habtamu](https://github.com/EphriamHab) <sub>&#64;EphriamHab</sub> | **55** | 52 | 0 | 0 | 0 |
-| 905 | [Ebisa Guteta](https://github.com/Ebisa7) <sub>&#64;Ebisa7</sub> | **55** | 51 | 0 | 0 | 0 |
-| 906 | [Tsigie Beyene](https://github.com/Tsigie-beyene) <sub>&#64;Tsigie-beyene</sub> | **55** | 50 | 0 | 0 | 0 |
-| 907 | [Nahom Haileselassie](https://github.com/CRXNCM) <sub>&#64;CRXNCM</sub> | **55** | 50 | 1 | 0 | 0 |
-| 908 | [Abel Sintayehu](https://github.com/a3ela) <sub>&#64;a3ela</sub> | **55** | 48 | 1 | 0 | 0 |
-| 909 | [Yeabsira Dereje](https://github.com/yeab14) <sub>&#64;yeab14</sub> | **55** | 43 | 8 | 0 | 0 |
-| 910 | [Biruk](https://github.com/burka9) <sub>&#64;burka9</sub> | **54** | 51 | 0 | 0 | 1 |
-| 911 | [Anella N](https://github.com/Bamose) <sub>&#64;Bamose</sub> | **54** | 51 | 0 | 0 | 0 |
-| 912 | [Shamil](https://github.com/Shamil-B) <sub>&#64;Shamil-B</sub> | **54** | 48 | 1 | 0 | 0 |
-| 913 | [Chernet Tafesse](https://github.com/Jrkusha5) <sub>&#64;Jrkusha5</sub> | **54** | 48 | 1 | 0 | 0 |
-| 914 | [Dawit Shibabaw Bogale](https://github.com/dawitemu1) <sub>&#64;dawitemu1</sub> | **54** | 48 | 2 | 0 | 0 |
-| 915 | [Alaz](https://github.com/Alaz114) <sub>&#64;Alaz114</sub> | **54** | 1 | 0 | 0 | 0 |
-| 916 | [Robe Getachew](https://github.com/robegetachew) <sub>&#64;robegetachew</sub> | **53** | 52 | 0 | 0 | 0 |
-| 917 | [Ezra K](https://github.com/ezoltech) <sub>&#64;ezoltech</sub> | **53** | 51 | 0 | 0 | 0 |
-| 918 | [Natnael Adane](https://github.com/knatnaela) <sub>&#64;knatnaela</sub> | **53** | 48 | 1 | 0 | 0 |
-| 919 | [Addisu](https://github.com/Addisu87) <sub>&#64;Addisu87</sub> | **51** | 47 | 0 | 0 | 0 |
-| 920 | [Fasika Dagnachew](https://github.com/Phoenixfas) <sub>&#64;Phoenixfas</sub> | **51** | 47 | 0 | 0 | 0 |
-| 921 | [Junior Admassu](https://github.com/juniorworku) <sub>&#64;juniorworku</sub> | **51** | 46 | 0 | 0 | 0 |
-| 922 | [Suarfel Amsalu](https://github.com/surafelamsalu21) <sub>&#64;surafelamsalu21</sub> | **51** | 40 | 0 | 2 | 1 |
-| 923 | [Fanuel Berhanu](https://github.com/fanuverse) <sub>&#64;fanuverse</sub> | **51** | 21 | 4 | 0 | 2 |
-| 924 | [Redet Getachew](https://github.com/redet-G) <sub>&#64;redet-G</sub> | **51** | 1 | 0 | 50 | 0 |
-| 925 | [Dawit Terefe](https://github.com/dawitterefe) <sub>&#64;dawitterefe</sub> | **50** | 49 | 0 | 0 | 0 |
-| 926 | [Yafet Abebe](https://github.com/yaf8) <sub>&#64;yaf8</sub> | **50** | 48 | 0 | 0 | 0 |
-| 927 | [Kalab Sisay](https://github.com/KalabSisaySE) <sub>&#64;KalabSisaySE</sub> | **50** | 45 | 0 | 0 | 0 |
-| 928 | [Mesfin Tsegaye](https://github.com/codewithmesfin) <sub>&#64;codewithmesfin</sub> | **50** | 42 | 4 | 0 | 0 |
-| 929 | [Eba Mengistu Baisa](https://github.com/EbaMengistu1) <sub>&#64;EbaMengistu1</sub> | **50** | 40 | 7 | 0 | 0 |
-| 930 | [Kaleb Wondwossen Teshome](https://github.com/Kaleb9301) <sub>&#64;Kaleb9301</sub> | **50** | 39 | 0 | 0 | 0 |
-| 931 | [Ermias Amare](https://github.com/Ermias5869) <sub>&#64;Ermias5869</sub> | **50** | 37 | 4 | 0 | 0 |
-| 932 | [Asmamaw Yismaw](https://github.com/asmeyb) <sub>&#64;asmeyb</sub> | **49** | 45 | 0 | 0 | 0 |
-| 933 | [Naboni Abebe](https://github.com/Naboni) <sub>&#64;Naboni</sub> | **49** | 41 | 3 | 0 | 0 |
-| 934 | [Eshetu Melaku](https://github.com/Melaku05) <sub>&#64;Melaku05</sub> | **48** | 48 | 0 | 0 | 0 |
-| 935 | [Eyobel kirub](https://github.com/eyujunior) <sub>&#64;eyujunior</sub> | **48** | 45 | 0 | 0 | 0 |
-| 936 | [Amanuel Mihiret](https://github.com/Zeaman) <sub>&#64;Zeaman</sub> | **48** | 42 | 0 | 0 | 0 |
-| 937 | [Mikiyas Tibebu](https://github.com/miki-tebe) <sub>&#64;miki-tebe</sub> | **48** | 36 | 5 | 0 | 1 |
-| 938 | [Sisay leule](https://github.com/sisayleule) <sub>&#64;sisayleule</sub> | **48** | 23 | 5 | 0 | 0 |
-| 939 | [Tewodros Birhanu](https://github.com/onesamket) <sub>&#64;onesamket</sub> | **47** | 41 | 1 | 0 | 1 |
-| 940 | [Dagmawi Gutu](https://github.com/Gutu-Dagmawi) <sub>&#64;Gutu-Dagmawi</sub> | **47** | 32 | 8 | 0 | 0 |
-| 941 | [Million Sharbe](https://github.com/abbumillion) <sub>&#64;abbumillion</sub> | **46** | 39 | 0 | 0 | 0 |
-| 942 | [Natnael Mulugeta](https://github.com/net2mulu) <sub>&#64;net2mulu</sub> | **46** | 37 | 2 | 0 | 0 |
-| 943 | [Fasika Abera](https://github.com/fasik1377) <sub>&#64;fasik1377</sub> | **46** | 28 | 0 | 0 | 0 |
-| 944 | [EMAMU](https://github.com/TEMESGENABDISSA) <sub>&#64;TEMESGENABDISSA</sub> | **46** | 24 | 7 | 0 | 0 |
-| 945 | [Eyosias Solomon](https://github.com/EyosiSol) <sub>&#64;EyosiSol</sub> | **45** | 40 | 0 | 0 | 1 |
-| 946 | [Meronawit Dejene](https://github.com/Mer-World) <sub>&#64;Mer-World</sub> | **45** | 37 | 0 | 0 | 0 |
-| 947 | [Rediet Tadesse Woldeyes](https://github.com/Reid-T-W) <sub>&#64;Reid-T-W</sub> | **44** | 40 | 0 | 0 | 0 |
-| 948 | [Denamo Markos](https://github.com/DiyeMark) <sub>&#64;DiyeMark</sub> | **44** | 40 | 1 | 1 | 0 |
-| 949 | [Kedir Abdurahman](https://github.com/keddo) <sub>&#64;keddo</sub> | **44** | 34 | 5 | 0 | 0 |
-| 950 | [Bekalu Geta](https://github.com/bekalue) <sub>&#64;bekalue</sub> | **43** | 41 | 0 | 0 | 0 |
-| 951 | [Surafel Getachew](https://github.com/Surafel-Getachew) <sub>&#64;Surafel-Getachew</sub> | **43** | 36 | 2 | 0 | 0 |
-| 952 | [Esrael Mekdem](https://github.com/Ezzy401k) <sub>&#64;Ezzy401k</sub> | **43** | 36 | 0 | 0 | 2 |
-| 953 | [Mazengia Tesfa](https://github.com/mazengia) <sub>&#64;mazengia</sub> | **43** | 35 | 0 | 0 | 0 |
-| 954 | [Eyob Ayalew](https://github.com/Eyorika) <sub>&#64;Eyorika</sub> | **43** | 35 | 0 | 0 | 0 |
-| 955 | [Tedros Alem Asfaha](https://github.com/AAteddy) <sub>&#64;AAteddy</sub> | **43** | 32 | 0 | 0 | 0 |
-| 956 | [Mulualem Eshetu](https://github.com/Mule-ME) <sub>&#64;Mule-ME</sub> | **43** | 26 | 9 | 0 | 1 |
-| 957 | [Abraham Shiferaw](https://github.com/AbrshS) <sub>&#64;AbrshS</sub> | **43** | 26 | 3 | 0 | 1 |
-| 958 | [Abdulaziz](https://github.com/abdu4188) <sub>&#64;abdu4188</sub> | **43** | 17 | 14 | 6 | 0 |
-| 959 | [Guluma Wakuma](https://github.com/gulumawakuma) <sub>&#64;gulumawakuma</sub> | **43** | 17 | 4 | 0 | 0 |
-| 960 | [Bisrat Kebere](https://github.com/BisRyy) <sub>&#64;BisRyy</sub> | **42** | 38 | 0 | 0 | 0 |
-| 961 | [Bikila Ketema](https://github.com/Bikilaketema) <sub>&#64;Bikilaketema</sub> | **42** | 37 | 0 | 0 | 0 |
-| 962 | [Demes Abera Ameneshoa](https://github.com/demesameneshoa) <sub>&#64;demesameneshoa</sub> | **42** | 35 | 1 | 0 | 0 |
-| 963 | [Eman Hashim Mohammed](https://github.com/Emanhashim) <sub>&#64;Emanhashim</sub> | **42** | 32 | 0 | 0 | 0 |
-| 964 | [Mihreteab](https://github.com/mihreteab) <sub>&#64;mihreteab</sub> | **42** | 31 | 9 | 0 | 0 |
-| 965 | [Yohannes Kanko](https://github.com/YOHANNES-cmd) <sub>&#64;YOHANNES-cmd</sub> | **42** | 13 | 1 | 0 | 0 |
-| 966 | [Bisrat Haile](https://github.com/bsrthyle) <sub>&#64;bsrthyle</sub> | **41** | 39 | 0 | 0 | 0 |
-| 967 | [Aklile-Yilma](https://github.com/Aklile-Yilma) <sub>&#64;Aklile-Yilma</sub> | **41** | 38 | 0 | 0 | 1 |
-| 968 | [Abel Abebe](https://github.com/Abelabebe313) <sub>&#64;Abelabebe313</sub> | **41** | 36 | 0 | 0 | 0 |
-| 969 | [Dema Amano](https://github.com/demamano) <sub>&#64;demamano</sub> | **41** | 34 | 0 | 0 | 0 |
-| 970 | [Kalab Tenadeg](https://github.com/Daxsum) <sub>&#64;Daxsum</sub> | **41** | 33 | 0 | 0 | 0 |
-| 971 | [Natnael Chala](https://github.com/natshanay) <sub>&#64;natshanay</sub> | **41** | 31 | 2 | 0 | 0 |
+| 903 | [Ephrem Habtamu](https://github.com/EphriamHab) <sub>&#64;EphriamHab</sub> | **55** | 52 | 0 | 0 | 0 |
+| 904 | [Ebisa Guteta](https://github.com/Ebisa7) <sub>&#64;Ebisa7</sub> | **55** | 51 | 0 | 0 | 0 |
+| 905 | [Tsigie Beyene](https://github.com/Tsigie-beyene) <sub>&#64;Tsigie-beyene</sub> | **55** | 50 | 0 | 0 | 0 |
+| 906 | [Nahom Haileselassie](https://github.com/CRXNCM) <sub>&#64;CRXNCM</sub> | **55** | 50 | 1 | 0 | 0 |
+| 907 | [Abel Sintayehu](https://github.com/a3ela) <sub>&#64;a3ela</sub> | **55** | 48 | 1 | 0 | 0 |
+| 908 | [Yeabsira Dereje](https://github.com/yeab14) <sub>&#64;yeab14</sub> | **55** | 43 | 8 | 0 | 0 |
+| 909 | [Biruk](https://github.com/burka9) <sub>&#64;burka9</sub> | **54** | 51 | 0 | 0 | 1 |
+| 910 | [Anella N](https://github.com/Bamose) <sub>&#64;Bamose</sub> | **54** | 51 | 0 | 0 | 0 |
+| 911 | [Shamil](https://github.com/Shamil-B) <sub>&#64;Shamil-B</sub> | **54** | 48 | 1 | 0 | 0 |
+| 912 | [Chernet Tafesse](https://github.com/Jrkusha5) <sub>&#64;Jrkusha5</sub> | **54** | 48 | 1 | 0 | 0 |
+| 913 | [Dawit Shibabaw Bogale](https://github.com/dawitemu1) <sub>&#64;dawitemu1</sub> | **54** | 48 | 2 | 0 | 0 |
+| 914 | [Alaz](https://github.com/Alaz114) <sub>&#64;Alaz114</sub> | **54** | 1 | 0 | 0 | 0 |
+| 915 | [Robe Getachew](https://github.com/robegetachew) <sub>&#64;robegetachew</sub> | **53** | 52 | 0 | 0 | 0 |
+| 916 | [Ezra K](https://github.com/ezoltech) <sub>&#64;ezoltech</sub> | **53** | 51 | 0 | 0 | 0 |
+| 917 | [Natnael Adane](https://github.com/knatnaela) <sub>&#64;knatnaela</sub> | **53** | 48 | 1 | 0 | 0 |
+| 918 | [Addisu](https://github.com/Addisu87) <sub>&#64;Addisu87</sub> | **51** | 47 | 0 | 0 | 0 |
+| 919 | [Fasika Dagnachew](https://github.com/Phoenixfas) <sub>&#64;Phoenixfas</sub> | **51** | 47 | 0 | 0 | 0 |
+| 920 | [Junior Admassu](https://github.com/juniorworku) <sub>&#64;juniorworku</sub> | **51** | 46 | 0 | 0 | 0 |
+| 921 | [Suarfel Amsalu](https://github.com/surafelamsalu21) <sub>&#64;surafelamsalu21</sub> | **51** | 40 | 0 | 2 | 1 |
+| 922 | [Fanuel Berhanu](https://github.com/fanuverse) <sub>&#64;fanuverse</sub> | **51** | 21 | 4 | 0 | 2 |
+| 923 | [Redet Getachew](https://github.com/redet-G) <sub>&#64;redet-G</sub> | **51** | 1 | 0 | 50 | 0 |
+| 924 | [Dawit Terefe](https://github.com/dawitterefe) <sub>&#64;dawitterefe</sub> | **50** | 49 | 0 | 0 | 0 |
+| 925 | [Yafet Abebe](https://github.com/yaf8) <sub>&#64;yaf8</sub> | **50** | 48 | 0 | 0 | 0 |
+| 926 | [Kalab Sisay](https://github.com/KalabSisaySE) <sub>&#64;KalabSisaySE</sub> | **50** | 45 | 0 | 0 | 0 |
+| 927 | [Mesfin Tsegaye](https://github.com/codewithmesfin) <sub>&#64;codewithmesfin</sub> | **50** | 42 | 4 | 0 | 0 |
+| 928 | [Eba Mengistu Baisa](https://github.com/EbaMengistu1) <sub>&#64;EbaMengistu1</sub> | **50** | 40 | 7 | 0 | 0 |
+| 929 | [Kaleb Wondwossen Teshome](https://github.com/Kaleb9301) <sub>&#64;Kaleb9301</sub> | **50** | 39 | 0 | 0 | 0 |
+| 930 | [Ermias Amare](https://github.com/Ermias5869) <sub>&#64;Ermias5869</sub> | **50** | 37 | 4 | 0 | 0 |
+| 931 | [Asmamaw Yismaw](https://github.com/asmeyb) <sub>&#64;asmeyb</sub> | **49** | 45 | 0 | 0 | 0 |
+| 932 | [Naboni Abebe](https://github.com/Naboni) <sub>&#64;Naboni</sub> | **49** | 41 | 3 | 0 | 0 |
+| 933 | [Eshetu Melaku](https://github.com/Melaku05) <sub>&#64;Melaku05</sub> | **48** | 48 | 0 | 0 | 0 |
+| 934 | [Eyobel kirub](https://github.com/eyujunior) <sub>&#64;eyujunior</sub> | **48** | 45 | 0 | 0 | 0 |
+| 935 | [Amanuel Mihiret](https://github.com/Zeaman) <sub>&#64;Zeaman</sub> | **48** | 42 | 0 | 0 | 0 |
+| 936 | [Mikiyas Tibebu](https://github.com/miki-tebe) <sub>&#64;miki-tebe</sub> | **48** | 36 | 5 | 0 | 1 |
+| 937 | [Sisay leule](https://github.com/sisayleule) <sub>&#64;sisayleule</sub> | **48** | 23 | 5 | 0 | 0 |
+| 938 | [Tewodros Birhanu](https://github.com/onesamket) <sub>&#64;onesamket</sub> | **47** | 41 | 1 | 0 | 1 |
+| 939 | [Dagmawi Gutu](https://github.com/Gutu-Dagmawi) <sub>&#64;Gutu-Dagmawi</sub> | **47** | 32 | 8 | 0 | 0 |
+| 940 | [Million Sharbe](https://github.com/abbumillion) <sub>&#64;abbumillion</sub> | **46** | 39 | 0 | 0 | 0 |
+| 941 | [Natnael Mulugeta](https://github.com/net2mulu) <sub>&#64;net2mulu</sub> | **46** | 37 | 2 | 0 | 0 |
+| 942 | [Fasika Abera](https://github.com/fasik1377) <sub>&#64;fasik1377</sub> | **46** | 28 | 0 | 0 | 0 |
+| 943 | [EMAMU](https://github.com/TEMESGENABDISSA) <sub>&#64;TEMESGENABDISSA</sub> | **46** | 24 | 7 | 0 | 0 |
+| 944 | [Eyosias Solomon](https://github.com/EyosiSol) <sub>&#64;EyosiSol</sub> | **45** | 40 | 0 | 0 | 1 |
+| 945 | [Meronawit Dejene](https://github.com/Mer-World) <sub>&#64;Mer-World</sub> | **45** | 37 | 0 | 0 | 0 |
+| 946 | [Rediet Tadesse Woldeyes](https://github.com/Reid-T-W) <sub>&#64;Reid-T-W</sub> | **44** | 40 | 0 | 0 | 0 |
+| 947 | [Denamo Markos](https://github.com/DiyeMark) <sub>&#64;DiyeMark</sub> | **44** | 40 | 1 | 1 | 0 |
+| 948 | [Kedir Abdurahman](https://github.com/keddo) <sub>&#64;keddo</sub> | **44** | 34 | 5 | 0 | 0 |
+| 949 | [Bekalu Geta](https://github.com/bekalue) <sub>&#64;bekalue</sub> | **43** | 41 | 0 | 0 | 0 |
+| 950 | [Surafel Getachew](https://github.com/Surafel-Getachew) <sub>&#64;Surafel-Getachew</sub> | **43** | 36 | 2 | 0 | 0 |
+| 951 | [Esrael Mekdem](https://github.com/Ezzy401k) <sub>&#64;Ezzy401k</sub> | **43** | 36 | 0 | 0 | 2 |
+| 952 | [Mazengia Tesfa](https://github.com/mazengia) <sub>&#64;mazengia</sub> | **43** | 35 | 0 | 0 | 0 |
+| 953 | [Eyob Ayalew](https://github.com/Eyorika) <sub>&#64;Eyorika</sub> | **43** | 35 | 0 | 0 | 0 |
+| 954 | [Tedros Alem Asfaha](https://github.com/AAteddy) <sub>&#64;AAteddy</sub> | **43** | 32 | 0 | 0 | 0 |
+| 955 | [Mulualem Eshetu](https://github.com/Mule-ME) <sub>&#64;Mule-ME</sub> | **43** | 26 | 9 | 0 | 1 |
+| 956 | [Abraham Shiferaw](https://github.com/AbrshS) <sub>&#64;AbrshS</sub> | **43** | 26 | 3 | 0 | 1 |
+| 957 | [Abdulaziz](https://github.com/abdu4188) <sub>&#64;abdu4188</sub> | **43** | 17 | 14 | 6 | 0 |
+| 958 | [Guluma Wakuma](https://github.com/gulumawakuma) <sub>&#64;gulumawakuma</sub> | **43** | 17 | 4 | 0 | 0 |
+| 959 | [Bisrat Kebere](https://github.com/BisRyy) <sub>&#64;BisRyy</sub> | **42** | 38 | 0 | 0 | 0 |
+| 960 | [Bikila Ketema](https://github.com/Bikilaketema) <sub>&#64;Bikilaketema</sub> | **42** | 37 | 0 | 0 | 0 |
+| 961 | [Demes Abera Ameneshoa](https://github.com/demesameneshoa) <sub>&#64;demesameneshoa</sub> | **42** | 35 | 1 | 0 | 0 |
+| 962 | [Eman Hashim Mohammed](https://github.com/Emanhashim) <sub>&#64;Emanhashim</sub> | **42** | 32 | 0 | 0 | 0 |
+| 963 | [Mihreteab](https://github.com/mihreteab) <sub>&#64;mihreteab</sub> | **42** | 31 | 9 | 0 | 0 |
+| 964 | [Yohannes Kanko](https://github.com/YOHANNES-cmd) <sub>&#64;YOHANNES-cmd</sub> | **42** | 13 | 1 | 0 | 0 |
+| 965 | [Bisrat Haile](https://github.com/bsrthyle) <sub>&#64;bsrthyle</sub> | **41** | 39 | 0 | 0 | 0 |
+| 966 | [Aklile-Yilma](https://github.com/Aklile-Yilma) <sub>&#64;Aklile-Yilma</sub> | **41** | 38 | 0 | 0 | 1 |
+| 967 | [Abel Abebe](https://github.com/Abelabebe313) <sub>&#64;Abelabebe313</sub> | **41** | 36 | 0 | 0 | 0 |
+| 968 | [Dema Amano](https://github.com/demamano) <sub>&#64;demamano</sub> | **41** | 34 | 0 | 0 | 0 |
+| 969 | [Kalab Tenadeg](https://github.com/Daxsum) <sub>&#64;Daxsum</sub> | **41** | 33 | 0 | 0 | 0 |
+| 970 | [Natnael Chala](https://github.com/natshanay) <sub>&#64;natshanay</sub> | **41** | 31 | 2 | 0 | 0 |
+| 971 | [Yohannes Mekonnen](https://github.com/johhann) <sub>&#64;johhann</sub> | **41** | 23 | 0 | 0 | 0 |
 | 972 | [Eldad](https://github.com/eldadcoder) <sub>&#64;eldadcoder</sub> | **40** | 32 | 2 | 0 | 1 |
 | 973 | [Wada Diriba](https://github.com/WadaDiriba) <sub>&#64;WadaDiriba</sub> | **40** | 29 | 1 | 0 | 0 |
 | 974 | [Getinet](https://github.com/gama1221) <sub>&#64;gama1221</sub> | **40** | 27 | 0 | 0 | 0 |
@@ -1889,7 +1889,7 @@
 | 🥇 | [Ayana Samuel](https://github.com/ayanasamuel8) <sub>&#64;ayanasamuel8</sub> | **174** | #15 |
 | 🥈 | [Haileyesus Ayanaw](https://github.com/haileyesus2433) <sub>&#64;haileyesus2433</sub> | **84** | #182 |
 | 🥉 | [Yeabesera Derese](https://github.com/Yagth) <sub>&#64;Yagth</sub> | **55** | #106 |
-| 4 | [Redet Getachew](https://github.com/redet-G) <sub>&#64;redet-G</sub> | **50** | #924 |
+| 4 | [Redet Getachew](https://github.com/redet-G) <sub>&#64;redet-G</sub> | **50** | #923 |
 | 5 | [natanim](https://github.com/natanim-kemal) <sub>&#64;natanim-kemal</sub> | **49** | #8 |
 | 6 | [Nahom Senay](https://github.com/Nahom32) <sub>&#64;Nahom32</sub> | **48** | #67 |
 | 7 | [Fitsum Alemu](https://github.com/fitsumcs) <sub>&#64;fitsumcs</sub> | **42** | #356 |

@@ -696,17 +696,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/Mak5er"><img src="https://avatars.githubusercontent.com/u/98599732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mak5er"><b>Mak5er</b></a><br><sub>&#64;Mak5er</sub></td>
+<td align="right"><b>400</b></td>
+<td align="right">32</td>
+<td><sub>Lviv, Ukraine</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/irevenko"><img src="https://avatars.githubusercontent.com/u/44785096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irevenko"><b>Illia Revenko</b></a><br><sub>&#64;irevenko</sub></td>
 <td align="right"><b>400</b></td>
 <td align="right">31</td>
 <td><sub>Ukraine, Kharkiv</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/Mak5er"><img src="https://avatars.githubusercontent.com/u/98599732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mak5er"><b>Mak5er</b></a><br><sub>&#64;Mak5er</sub></td>
-<td align="right"><b>399</b></td>
-<td align="right">32</td>
-<td><sub>Lviv, Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -795,11 +795,11 @@
 | 161 | [Ilya](https://github.com/tucnak) <sub>&#64;tucnak</sub> | **259** | 43 | <sub>Kyiv</sub> |
 | 162 | [Daniel Boyarski](https://github.com/DanielBoya) <sub>&#64;DanielBoya</sub> | **258** | 189 | <sub>Ukraine</sub> |
 | 163 | [nikitron](https://github.com/nortikin) <sub>&#64;nortikin</sub> | **257** | 51 | <sub>out of Fascistic Ukraine</sub> |
-| 164 | [Denys Dinkevych](https://github.com/SourcingDenis) <sub>&#64;SourcingDenis</sub> | **256** | 213 | <sub>Ukraine, Kyiv</sub> |
-| 165 | [Volodymyr Yahello](https://github.com/vyahello) <sub>&#64;vyahello</sub> | **256** | 112 | <sub>Ukraine, Lviv</sub> |
+| 164 | [Denys Dinkevych](https://github.com/SourcingDenis) <sub>&#64;SourcingDenis</sub> | **255** | 213 | <sub>Ukraine, Kyiv</sub> |
+| 165 | [Volodymyr Yahello](https://github.com/vyahello) <sub>&#64;vyahello</sub> | **255** | 112 | <sub>Ukraine, Lviv</sub> |
 | 166 | [Alex Root Junior](https://github.com/JrooTJunior) <sub>&#64;JrooTJunior</sub> | **253** | 15 | <sub>Ukraine, Kyiv</sub> |
-| 167 | [GavdzinskyiVeacheslav](https://github.com/GavdzinskyiVeacheslav) <sub>&#64;GavdzinskyiVeacheslav</sub> | **251** | 42 | <sub>Ukraine (Odessa)</sub> |
-| 168 | [Tiar](https://github.com/Tiarait) <sub>&#64;Tiarait</sub> | **251** | 22 | <sub>Ukraine</sub> |
+| 167 | [Tiar](https://github.com/Tiarait) <sub>&#64;Tiarait</sub> | **251** | 22 | <sub>Ukraine</sub> |
+| 168 | [GavdzinskyiVeacheslav](https://github.com/GavdzinskyiVeacheslav) <sub>&#64;GavdzinskyiVeacheslav</sub> | **246** | 42 | <sub>Ukraine (Odessa)</sub> |
 | 169 | [Koitharu](https://github.com/Koitharu) <sub>&#64;Koitharu</sub> | **246** | 17 | <sub>Ukraine</sub> |
 | 170 | [Nadya Hristuk](https://github.com/NadyaHristuk) <sub>&#64;NadyaHristuk</sub> | **244** | 89 | <sub>Kyiv, Ukraine</sub> |
 | 171 | [Yelyzaveta Losieva](https://github.com/ElizaLo) <sub>&#64;ElizaLo</sub> | **241** | 22 | <sub>Kyiv, Ukraine</sub> |

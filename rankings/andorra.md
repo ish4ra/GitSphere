@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot-source-code"><b>Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot-source-code</b></a><br><sub>Resources related to the &quot;Hands-on Elixir &amp; OTP: Cryptocurrency trading bot&quot; book</sub></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">27</td>
 <td>Elixir</td>
 </tr>
@@ -736,7 +736,7 @@
 | Python | 19 | ████████ | 1.7k | #13 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
 | TypeScript | 9 | ███▊ | 600 | #17 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
 | C++ | 6 | ██▌ | 1.3k | #5 <a href="https://github.com/niwinz/phantompy">niwinz/phantompy</a> |
-| Elixir | 6 | ██▌ | 430 | #28 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
+| Elixir | 6 | ██▌ | 431 | #28 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
 | C | 4 | █▋ | 3.8k | #2 <a href="https://github.com/AlexAltea/orbital">AlexAltea/orbital</a> |
 | PHP | 4 | █▋ | 2.2k | #3 <a href="https://github.com/jorge07/symfony-7-es-cqrs-boilerplate">jorge07/symfony-7-es-cqrs-boilerplate</a> |
 | Dockerfile | 4 | █▋ | 422 | #20 <a href="https://github.com/roboticswithjulia/ros2_rust_workshop">roboticswithjulia/ros2&#95;rust&#95;workshop</a> |

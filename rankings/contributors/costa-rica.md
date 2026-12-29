@@ -207,9 +207,9 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/aguilar1x"><img src="https://avatars.githubusercontent.com/u/176054645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aguilar1x"><b>Matias Aguilar</b></a><br><sub>&#64;aguilar1x · 38 followers</sub></td>
-<td align="right"><b>1,958</b></td>
-<td align="right">1,398</td>
-<td align="right">204</td>
+<td align="right"><b>1,951</b></td>
+<td align="right">1,392</td>
+<td align="right">203</td>
 <td align="right">76</td>
 <td align="right">239</td>
 </tr>
@@ -1146,14 +1146,14 @@
 | 302 | [Artox](https://github.com/ArnoldRojasAlvarez) <sub>&#64;ArnoldRojasAlvarez</sub> | **200** | 164 | 19 | 0 | 0 |
 | 303 | [Victor Andres Ortiz](https://github.com/VictorOrtizCeron) <sub>&#64;VictorOrtizCeron</sub> | **200** | 159 | 27 | 0 | 7 |
 | 304 | [luis badilla](https://github.com/luisbr55) <sub>&#64;luisbr55</sub> | **199** | 167 | 0 | 0 | 0 |
-| 305 | [lionelhutzdev](https://github.com/lionelhutzdev) <sub>&#64;lionelhutzdev</sub> | **197** | 189 | 0 | 0 | 1 |
-| 306 | [Anthony Avila](https://github.com/Anthonyah131) <sub>&#64;Anthonyah131</sub> | **197** | 183 | 11 | 0 | 0 |
-| 307 | [Kevin Fallas](https://github.com/keff6) <sub>&#64;keff6</sub> | **196** | 189 | 0 | 0 | 0 |
-| 308 | [Geovanny Cordero](https://github.com/geovannycordero) <sub>&#64;geovannycordero</sub> | **195** | 131 | 59 | 1 | 1 |
-| 309 | [Andres Antillon](https://github.com/axantillon) <sub>&#64;axantillon</sub> | **194** | 152 | 38 | 0 | 0 |
-| 310 | [Jurgen Alfaro](https://github.com/jurgen-alfaro) <sub>&#64;jurgen-alfaro</sub> | **193** | 169 | 4 | 0 | 19 |
-| 311 | [Carlos &lt;/&gt;](https://github.com/CarlosRW) <sub>&#64;CarlosRW</sub> | **193** | 158 | 4 | 0 | 21 |
-| 312 | [David Pastor](https://github.com/Davidcreador) <sub>&#64;Davidcreador</sub> | **193** | 123 | 32 | 5 | 3 |
+| 305 | [David Pastor](https://github.com/Davidcreador) <sub>&#64;Davidcreador</sub> | **199** | 127 | 34 | 5 | 3 |
+| 306 | [lionelhutzdev](https://github.com/lionelhutzdev) <sub>&#64;lionelhutzdev</sub> | **197** | 189 | 0 | 0 | 1 |
+| 307 | [Anthony Avila](https://github.com/Anthonyah131) <sub>&#64;Anthonyah131</sub> | **197** | 183 | 11 | 0 | 0 |
+| 308 | [Kevin Fallas](https://github.com/keff6) <sub>&#64;keff6</sub> | **196** | 189 | 0 | 0 | 0 |
+| 309 | [Geovanny Cordero](https://github.com/geovannycordero) <sub>&#64;geovannycordero</sub> | **195** | 131 | 59 | 1 | 1 |
+| 310 | [Andres Antillon](https://github.com/axantillon) <sub>&#64;axantillon</sub> | **194** | 152 | 38 | 0 | 0 |
+| 311 | [Jurgen Alfaro](https://github.com/jurgen-alfaro) <sub>&#64;jurgen-alfaro</sub> | **193** | 169 | 4 | 0 | 19 |
+| 312 | [Carlos &lt;/&gt;](https://github.com/CarlosRW) <sub>&#64;CarlosRW</sub> | **193** | 158 | 4 | 0 | 21 |
 | 313 | [Jesús Francisco Granados Mora](https://github.com/Ciscojes) <sub>&#64;Ciscojes</sub> | **192** | 143 | 28 | 0 | 0 |
 | 314 | [Verónica Mora Lezcano](https://github.com/ismora) <sub>&#64;ismora</sub> | **191** | 175 | 0 | 0 | 0 |
 | 315 | [Deiby Mejia Ruiz](https://github.com/elmaedesistemas) <sub>&#64;elmaedesistemas</sub> | **191** | 163 | 0 | 0 | 0 |

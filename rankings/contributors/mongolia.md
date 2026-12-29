@@ -1182,8 +1182,8 @@
 | 338 | [Boldbat](https://github.com/boldbat) <sub>&#64;boldbat</sub> | **36** | 15 | 12 | 0 | 0 |
 | 339 | [Bilguun](https://github.com/bmon11) <sub>&#64;bmon11</sub> | **35** | 32 | 0 | 0 | 0 |
 | 340 | [Anudari0720](https://github.com/Anudari0720) <sub>&#64;Anudari0720</sub> | **35** | 32 | 0 | 0 | 0 |
-| 341 | [Ж.Дашдэмбэрэл](https://github.com/msue-mzt) <sub>&#64;msue-mzt</sub> | **35** | 27 | 0 | 0 | 0 |
-| 342 | [Haru](https://github.com/sezenteen) <sub>&#64;sezenteen</sub> | **34** | 30 | 0 | 0 | 0 |
+| 341 | [Haru](https://github.com/sezenteen) <sub>&#64;sezenteen</sub> | **35** | 30 | 0 | 0 | 0 |
+| 342 | [Ж.Дашдэмбэрэл](https://github.com/msue-mzt) <sub>&#64;msue-mzt</sub> | **35** | 27 | 0 | 0 | 0 |
 | 343 | [Barilgamn](https://github.com/Barilgamn) <sub>&#64;Barilgamn</sub> | **34** | 30 | 0 | 0 | 0 |
 | 344 | [Irmuun](https://github.com/Irkaa) <sub>&#64;Irkaa</sub> | **34** | 18 | 16 | 0 | 0 |
 | 345 | [Gantulga G](https://github.com/Gantulga9480) <sub>&#64;Gantulga9480</sub> | **33** | 32 | 0 | 1 | 0 |
@@ -1741,7 +1741,7 @@
 - **Measured:** 1,379 of 1,740 discovered developers (361 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 141 of 152 in round 1.
+- **Location discovery:** term 144 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

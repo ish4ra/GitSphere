@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/nunomaduro"><img src="https://avatars.githubusercontent.com/u/5457236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nunomaduro"><b>nunomaduro</b></a><br><sub>&#64;nunomaduro</sub></td>
-<td align="right"><b>9,570</b></td>
+<td align="right"><b>9,569</b></td>
 <td align="right">332</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -790,11 +790,11 @@
 | 156 | [Wallace Camargo](https://github.com/wlcamargo) <sub>&#64;wlcamargo</sub> | **257** | 102 | <sub>Aveiro - Portugal</sub> |
 | 157 | [Filipe Cruz](https://github.com/psenough) <sub>&#64;psenough</sub> | **255** | 147 | <sub>Almada, Portugal</sub> |
 | 158 | [Nelson Estevão](https://github.com/nelsonmestevao) <sub>&#64;nelsonmestevao</sub> | **255** | 135 | <sub>Portugal</sub> |
-| 159 | [Eduardo Pinho](https://github.com/Enet4) <sub>&#64;Enet4</sub> | **252** | 154 | <sub>Portugal</sub> |
-| 160 | [Jhoni Pereira](https://github.com/jhonipereira) <sub>&#64;jhonipereira</sub> | **251** | 37 | <sub>Portugal</sub> |
-| 161 | [Afonso Coutinho](https://github.com/afonsopc) <sub>&#64;afonsopc</sub> | **250** | 50 | <sub>Lisbon, Portugal</sub> |
-| 162 | [Demetre Metreveli](https://github.com/rawfilejson) <sub>&#64;rawfilejson</sub> | **248** | 10 | <sub>Portugal</sub> |
-| 163 | [Pedro Rijo](https://github.com/pedrorijo91) <sub>&#64;pedrorijo91</sub> | **247** | 32 | <sub>Lisbon, Portugal</sub> |
+| 159 | [Eduardo Pinho](https://github.com/Enet4) <sub>&#64;Enet4</sub> | **251** | 154 | <sub>Portugal</sub> |
+| 160 | [Afonso Coutinho](https://github.com/afonsopc) <sub>&#64;afonsopc</sub> | **250** | 50 | <sub>Lisbon, Portugal</sub> |
+| 161 | [Demetre Metreveli](https://github.com/rawfilejson) <sub>&#64;rawfilejson</sub> | **249** | 10 | <sub>Portugal</sub> |
+| 162 | [Pedro Rijo](https://github.com/pedrorijo91) <sub>&#64;pedrorijo91</sub> | **247** | 32 | <sub>Lisbon, Portugal</sub> |
+| 163 | [Jhoni Pereira](https://github.com/jhonipereira) <sub>&#64;jhonipereira</sub> | **246** | 37 | <sub>Portugal</sub> |
 | 164 | [Lance Fetters](https://github.com/ashikase) <sub>&#64;ashikase</sub> | **246** | 31 | <sub>Porto, Portugal</sub> |
 | 165 | [Hugo Dias](https://github.com/hugomrdias) <sub>&#64;hugomrdias</sub> | **242** | 124 | <sub>Porto, Portugal</sub> |
 | 166 | [Renato Marinho](https://github.com/renatomarinho) <sub>&#64;renatomarinho</sub> | **240** | 10 | <sub>Portugal</sub> |

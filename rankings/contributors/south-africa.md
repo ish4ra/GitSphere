@@ -1000,7 +1000,7 @@
 | 164 | [Vuyokazi Mkane](https://github.com/VuyourCyber01) <sub>&#64;VuyourCyber01</sub> | **658** | 658 | 0 | 0 | 0 |
 | 165 | [Jack](https://github.com/Jack-WebDev) <sub>&#64;Jack-WebDev</sub> | **658** | 415 | 225 | 0 | 3 |
 | 166 | [Yusuf Kaka](https://github.com/yusufk) <sub>&#64;yusufk</sub> | **656** | 559 | 43 | 1 | 35 |
-| 167 | [Karl Fischer](https://github.com/kmf) <sub>&#64;kmf</sub> | **644** | 497 | 56 | 0 | 44 |
+| 167 | [Karl Fischer](https://github.com/kmf) <sub>&#64;kmf</sub> | **651** | 501 | 56 | 0 | 45 |
 | 168 | [Richard George Davis](https://github.com/RichardGeorgeDavis) <sub>&#64;RichardGeorgeDavis</sub> | **643** | 520 | 36 | 0 | 43 |
 | 169 | [Sabelo Mkhabela](https://github.com/LaplaceMkhabela) <sub>&#64;LaplaceMkhabela</sub> | **633** | 543 | 15 | 0 | 9 |
 | 170 | [Ndaedzo Mudau](https://github.com/kxngHADES) <sub>&#64;kxngHADES</sub> | **632** | 411 | 116 | 5 | 65 |
@@ -1202,12 +1202,12 @@
 | 358 | [Keith Mngadi](https://github.com/KeithMatic) <sub>&#64;KeithMatic</sub> | **218** | 185 | 5 | 0 | 25 |
 | 359 | [Fortune Ngwenya](https://github.com/FortuneN) <sub>&#64;FortuneN</sub> | **218** | 170 | 34 | 2 | 3 |
 | 360 | [Bernard Sibanda](https://github.com/besiwims) <sub>&#64;besiwims</sub> | **217** | 163 | 15 | 2 | 1 |
-| 361 | [Dani Smith](https://github.com/danini-the-panini) <sub>&#64;danini-the-panini</sub> | **213** | 187 | 5 | 4 | 2 |
-| 362 | [Karl-Alexander](https://github.com/KarlMeierMattern) <sub>&#64;KarlMeierMattern</sub> | **213** | 182 | 10 | 0 | 0 |
-| 363 | [mobius-crypt](https://github.com/freelancing-solutions) <sub>&#64;freelancing-solutions</sub> | **212** | 180 | 28 | 0 | 1 |
-| 364 | [James Burgess](https://github.com/James-Burgess) <sub>&#64;James-Burgess</sub> | **212** | 129 | 18 | 14 | 42 |
-| 365 | [Niel Buys](https://github.com/NielBuys) <sub>&#64;NielBuys</sub> | **211** | 83 | 107 | 0 | 5 |
-| 366 | [Johan van Rhyn](https://github.com/jvanrhyn) <sub>&#64;jvanrhyn</sub> | **210** | 187 | 9 | 0 | 5 |
+| 361 | [Karl-Alexander](https://github.com/KarlMeierMattern) <sub>&#64;KarlMeierMattern</sub> | **213** | 182 | 10 | 0 | 0 |
+| 362 | [mobius-crypt](https://github.com/freelancing-solutions) <sub>&#64;freelancing-solutions</sub> | **212** | 180 | 28 | 0 | 1 |
+| 363 | [James Burgess](https://github.com/James-Burgess) <sub>&#64;James-Burgess</sub> | **212** | 129 | 18 | 14 | 42 |
+| 364 | [Niel Buys](https://github.com/NielBuys) <sub>&#64;NielBuys</sub> | **211** | 83 | 107 | 0 | 5 |
+| 365 | [Johan van Rhyn](https://github.com/jvanrhyn) <sub>&#64;jvanrhyn</sub> | **210** | 187 | 9 | 0 | 5 |
+| 366 | [Dani Smith](https://github.com/danini-the-panini) <sub>&#64;danini-the-panini</sub> | **210** | 185 | 4 | 4 | 2 |
 | 367 | [Herald](https://github.com/woltemade) <sub>&#64;woltemade</sub> | **209** | 195 | 6 | 3 | 0 |
 | 368 | [Matt](https://github.com/MattDClarke) <sub>&#64;MattDClarke</sub> | **209** | 177 | 30 | 0 | 0 |
 | 369 | [Simanga Mchunu](https://github.com/Simacoder) <sub>&#64;Simacoder</sub> | **208** | 173 | 9 | 0 | 1 |
@@ -1359,13 +1359,13 @@
 | 507 | [Ephraim Moss](https://github.com/ephraimm) <sub>&#64;ephraimm</sub> | **114** | 60 | 28 | 0 | 21 |
 | 508 | [Tawanda Makunike](https://github.com/tawanike) <sub>&#64;tawanike</sub> | **113** | 90 | 0 | 0 | 9 |
 | 509 | [Ryan Oberholzer](https://github.com/ryanza) <sub>&#64;ryanza</sub> | **112** | 111 | 0 | 0 | 0 |
-| 510 | [Takudzwa Mupanesure](https://github.com/Takudzwamz) <sub>&#64;Takudzwamz</sub> | **112** | 99 | 0 | 11 | 0 |
-| 511 | [Kamogelo Ellen Kganakga](https://github.com/KamoEllen) <sub>&#64;KamoEllen</sub> | **112** | 96 | 8 | 2 | 1 |
-| 512 | [Pieterse M.](https://github.com/mattpieterse) <sub>&#64;mattpieterse</sub> | **112** | 78 | 8 | 0 | 13 |
-| 513 | [Adriaan](https://github.com/AdriaanAt) <sub>&#64;AdriaanAt</sub> | **112** | 6 | 3 | 2 | 0 |
-| 514 | [johan pretorius](https://github.com/johan--) <sub>&#64;johan--</sub> | **112** | 5 | 4 | 0 | 3 |
-| 515 | [Papi](https://github.com/itsayopapi) <sub>&#64;itsayopapi</sub> | **110** | 104 | 0 | 0 | 0 |
-| 516 | [Derek Crosson](https://github.com/DerekCrosson) <sub>&#64;DerekCrosson</sub> | **110** | 104 | 0 | 0 | 0 |
+| 510 | [Derek Crosson](https://github.com/DerekCrosson) <sub>&#64;DerekCrosson</sub> | **112** | 105 | 0 | 0 | 0 |
+| 511 | [Takudzwa Mupanesure](https://github.com/Takudzwamz) <sub>&#64;Takudzwamz</sub> | **112** | 99 | 0 | 11 | 0 |
+| 512 | [Kamogelo Ellen Kganakga](https://github.com/KamoEllen) <sub>&#64;KamoEllen</sub> | **112** | 96 | 8 | 2 | 1 |
+| 513 | [Pieterse M.](https://github.com/mattpieterse) <sub>&#64;mattpieterse</sub> | **112** | 78 | 8 | 0 | 13 |
+| 514 | [Adriaan](https://github.com/AdriaanAt) <sub>&#64;AdriaanAt</sub> | **112** | 6 | 3 | 2 | 0 |
+| 515 | [johan pretorius](https://github.com/johan--) <sub>&#64;johan--</sub> | **112** | 5 | 4 | 0 | 3 |
+| 516 | [Papi](https://github.com/itsayopapi) <sub>&#64;itsayopapi</sub> | **110** | 104 | 0 | 0 | 0 |
 | 517 | [Nelson Mafape Tshwarelo Madileng](https://github.com/MRNMT) <sub>&#64;MRNMT</sub> | **110** | 93 | 0 | 0 | 0 |
 | 518 | [Imami Joel Betofe](https://github.com/Betofe) <sub>&#64;Betofe</sub> | **110** | 92 | 0 | 0 | 0 |
 | 519 | [Luke Venediger](https://github.com/lukevenediger) <sub>&#64;lukevenediger</sub> | **110** | 91 | 10 | 0 | 3 |

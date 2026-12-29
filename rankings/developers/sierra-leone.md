@@ -737,9 +737,9 @@
 | 103 | [Alusine Swaray](https://github.com/Swaray10) <sub>&#64;Swaray10</sub> | **4** | 16 | <sub>Sierra Leone</sub> |
 | 104 | [DAVID SHEKU](https://github.com/David-coder001) <sub>&#64;David-coder001</sub> | **4** | 15 | <sub>sierra leone</sub> |
 | 105 | [Shaw- Osman 💖](https://github.com/Osman-shaw) <sub>&#64;Osman-shaw</sub> | **4** | 15 | <sub>Sierra Leone, Freetown</sub> |
-| 106 | [Sulaiman Guissa](https://github.com/SGuissa) <sub>&#64;SGuissa</sub> | **4** | 12 | <sub>Sierra Leone</sub> |
-| 107 | [alhajishekusaccoh](https://github.com/alhajisaccoh) <sub>&#64;alhajisaccoh</sub> | **4** | 11 | <sub>Sierra Leone</sub> |
-| 108 | [Pinto](https://github.com/Kendenor) <sub>&#64;Kendenor</sub> | **4** | 11 | <sub>Sierra Leone</sub> |
+| 106 | [Pinto](https://github.com/Kendenor) <sub>&#64;Kendenor</sub> | **4** | 12 | <sub>Sierra Leone</sub> |
+| 107 | [Sulaiman Guissa](https://github.com/SGuissa) <sub>&#64;SGuissa</sub> | **4** | 12 | <sub>Sierra Leone</sub> |
+| 108 | [alhajishekusaccoh](https://github.com/alhajisaccoh) <sub>&#64;alhajisaccoh</sub> | **4** | 11 | <sub>Sierra Leone</sub> |
 | 109 | [Sheku Bangura](https://github.com/ShekuBangura) <sub>&#64;ShekuBangura</sub> | **4** | 11 | <sub>Sierra Leone</sub> |
 | 110 | [Algalie kanja kamara](https://github.com/Algalie) <sub>&#64;Algalie</sub> | **4** | 9 | <sub>Sierra Leone &#124; Freetown &#124; Wilbe…</sub> |
 | 111 | [Lansana Amara Lengor](https://github.com/lengor6482) <sub>&#64;lengor6482</sub> | **4** | 9 | <sub>Sierra Leone, West Africa.</sub> |

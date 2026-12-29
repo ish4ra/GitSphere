@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Mazennaji"><img src="https://avatars.githubusercontent.com/u/185595868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mazennaji"><b>Mazen Naji</b></a><br><sub>&#64;Mazennaji · 14 followers</sub></td>
-<td align="right"><b>4,264</b></td>
-<td align="right">4,155</td>
-<td align="right">64</td>
+<td align="right"><b>4,739</b></td>
+<td align="right">4,556</td>
+<td align="right">135</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -270,11 +270,11 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/mstfkhazaal"><img src="https://avatars.githubusercontent.com/u/47450090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mstfkhazaal"><b>mstfkhazaal</b></a><br><sub>&#64;mstfkhazaal · 14 followers</sub></td>
-<td align="right"><b>961</b></td>
-<td align="right">754</td>
+<td align="right"><b>956</b></td>
+<td align="right">752</td>
 <td align="right">155</td>
 <td align="right">1</td>
-<td align="right">35</td>
+<td align="right">33</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/FayezBast"><img src="https://avatars.githubusercontent.com/u/96446332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FayezBast"><b>Fayez Bast</b></a><br><sub>&#64;FayezBast · 15 followers</sub></td>
+<td><a href="https://github.com/FayezBast"><img src="https://avatars.githubusercontent.com/u/96446332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FayezBast"><b>Fayez Bast</b></a><br><sub>&#64;FayezBast · 14 followers</sub></td>
 <td align="right"><b>563</b></td>
 <td align="right">239</td>
 <td align="right">211</td>

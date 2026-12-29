@@ -1117,24 +1117,24 @@
 | 273 | [Aitor Fernández Pérez](https://github.com/Aitor008) <sub>&#64;Aitor008</sub> | **46** | 42 | 3 | 0 | 0 |
 | 274 | [Jesús Cumplido Almenara](https://github.com/jesuscumpli) <sub>&#64;jesuscumpli</sub> | **46** | 42 | 0 | 0 | 0 |
 | 275 | [Ricardo Carrillo Cruz](https://github.com/rcarrillocruz) <sub>&#64;rcarrillocruz</sub> | **46** | 17 | 16 | 9 | 0 |
-| 276 | [Pedro Tomás](https://github.com/TommyHernandez) <sub>&#64;TommyHernandez</sub> | **45** | 36 | 2 | 0 | 1 |
-| 277 | [Nacho Palomares](https://github.com/nachopalomares) <sub>&#64;nachopalomares</sub> | **45** | 34 | 4 | 0 | 0 |
-| 278 | [Ane Anta Iriondo](https://github.com/aneanta) <sub>&#64;aneanta</sub> | **45** | 19 | 24 | 0 | 0 |
-| 279 | [EaNinti](https://github.com/EaNinti) <sub>&#64;EaNinti</sub> | **43** | 41 | 0 | 0 | 0 |
-| 280 | [Juan Manuel Molina](https://github.com/Juanma265) <sub>&#64;Juanma265</sub> | **42** | 34 | 0 | 0 | 0 |
-| 281 | [Roger Ianjamasimanana](https://github.com/ianjarog) <sub>&#64;ianjarog</sub> | **42** | 30 | 8 | 0 | 2 |
-| 282 | [Raul Alvarez](https://github.com/Rauleinstein) <sub>&#64;Rauleinstein</sub> | **42** | 27 | 7 | 0 | 2 |
-| 283 | [Javier Ortiz-Tudela](https://github.com/ortiztudela) <sub>&#64;ortiztudela</sub> | **41** | 41 | 0 | 0 | 0 |
-| 284 | [Daniel Torres-Salinas](https://github.com/torressalinas) <sub>&#64;torressalinas</sub> | **41** | 40 | 0 | 0 | 0 |
-| 285 | [Villa Check In S.L.](https://github.com/scottdobson-bit) <sub>&#64;scottdobson-bit</sub> | **41** | 39 | 2 | 0 | 0 |
-| 286 | [Fran Castro](https://github.com/Franblueee) <sub>&#64;Franblueee</sub> | **41** | 38 | 0 | 0 | 0 |
-| 287 | [Jose Alférez](https://github.com/josalferez) <sub>&#64;josalferez</sub> | **40** | 40 | 0 | 0 | 0 |
-| 288 | [Luis Serrano](https://github.com/luisserranopro) <sub>&#64;luisserranopro</sub> | **40** | 34 | 0 | 0 | 0 |
-| 289 | [Pablo](https://github.com/Pablo01bm) <sub>&#64;Pablo01bm</sub> | **40** | 22 | 11 | 0 | 4 |
-| 290 | [NachoBC82](https://github.com/NachoBC82) <sub>&#64;NachoBC82</sub> | **39** | 30 | 6 | 0 | 0 |
-| 291 | [Irene Álvarez Zapata](https://github.com/2DAWAIreneAZ) <sub>&#64;2DAWAIreneAZ</sub> | **39** | 28 | 0 | 0 | 0 |
-| 292 | [Rubén RL](https://github.com/rubenrleyva) <sub>&#64;rubenrleyva</sub> | **39** | 27 | 4 | 0 | 1 |
-| 293 | [José Manuel](https://github.com/jluque0101) <sub>&#64;jluque0101</sub> | **39** | 13 | 12 | 13 | 0 |
+| 276 | [José Manuel](https://github.com/jluque0101) <sub>&#64;jluque0101</sub> | **46** | 17 | 14 | 13 | 0 |
+| 277 | [Pedro Tomás](https://github.com/TommyHernandez) <sub>&#64;TommyHernandez</sub> | **45** | 36 | 2 | 0 | 1 |
+| 278 | [Nacho Palomares](https://github.com/nachopalomares) <sub>&#64;nachopalomares</sub> | **45** | 34 | 4 | 0 | 0 |
+| 279 | [Ane Anta Iriondo](https://github.com/aneanta) <sub>&#64;aneanta</sub> | **45** | 19 | 24 | 0 | 0 |
+| 280 | [EaNinti](https://github.com/EaNinti) <sub>&#64;EaNinti</sub> | **43** | 41 | 0 | 0 | 0 |
+| 281 | [Juan Manuel Molina](https://github.com/Juanma265) <sub>&#64;Juanma265</sub> | **42** | 34 | 0 | 0 | 0 |
+| 282 | [Roger Ianjamasimanana](https://github.com/ianjarog) <sub>&#64;ianjarog</sub> | **42** | 30 | 8 | 0 | 2 |
+| 283 | [Raul Alvarez](https://github.com/Rauleinstein) <sub>&#64;Rauleinstein</sub> | **42** | 27 | 7 | 0 | 2 |
+| 284 | [Javier Ortiz-Tudela](https://github.com/ortiztudela) <sub>&#64;ortiztudela</sub> | **41** | 41 | 0 | 0 | 0 |
+| 285 | [Daniel Torres-Salinas](https://github.com/torressalinas) <sub>&#64;torressalinas</sub> | **41** | 40 | 0 | 0 | 0 |
+| 286 | [Villa Check In S.L.](https://github.com/scottdobson-bit) <sub>&#64;scottdobson-bit</sub> | **41** | 39 | 2 | 0 | 0 |
+| 287 | [Fran Castro](https://github.com/Franblueee) <sub>&#64;Franblueee</sub> | **41** | 38 | 0 | 0 | 0 |
+| 288 | [Jose Alférez](https://github.com/josalferez) <sub>&#64;josalferez</sub> | **40** | 40 | 0 | 0 | 0 |
+| 289 | [Luis Serrano](https://github.com/luisserranopro) <sub>&#64;luisserranopro</sub> | **40** | 34 | 0 | 0 | 0 |
+| 290 | [Pablo](https://github.com/Pablo01bm) <sub>&#64;Pablo01bm</sub> | **40** | 22 | 11 | 0 | 4 |
+| 291 | [NachoBC82](https://github.com/NachoBC82) <sub>&#64;NachoBC82</sub> | **39** | 30 | 6 | 0 | 0 |
+| 292 | [Irene Álvarez Zapata](https://github.com/2DAWAIreneAZ) <sub>&#64;2DAWAIreneAZ</sub> | **39** | 28 | 0 | 0 | 0 |
+| 293 | [Rubén RL](https://github.com/rubenrleyva) <sub>&#64;rubenrleyva</sub> | **39** | 27 | 4 | 0 | 1 |
 | 294 | [Fer J García Molina](https://github.com/Mush2h) <sub>&#64;Mush2h</sub> | **38** | 38 | 0 | 0 | 0 |
 | 295 | [Gorka Carmona Pino](https://github.com/Gorkacp) <sub>&#64;Gorkacp</sub> | **38** | 37 | 0 | 0 | 0 |
 | 296 | [José Manuel Escribano Romero](https://github.com/Josegorn) <sub>&#64;Josegorn</sub> | **38** | 36 | 0 | 0 | 0 |

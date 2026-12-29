@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/GamerHack"><img src="https://avatars.githubusercontent.com/u/76641485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GamerHack"><b>GamerHack</b></a><br><sub>&#64;GamerHack</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>263</b></td>
 <td align="right">1</td>
 <td><sub>Cuba</sub></td>
 </tr>
@@ -918,10 +918,10 @@
 | 276 | [Brian Michel](https://github.com/bmcutting) <sub>&#64;bmcutting</sub> | **11** | 14 | <sub>Cuba</sub> |
 | 277 | [David Velázquez Morales](https://github.com/DaytonPlus) <sub>&#64;DaytonPlus</sub> | **11** | 7 | <sub>Cuba, La Habana</sub> |
 | 278 | [Lian Carlos Gené Galvez](https://github.com/MelquiadesXIII) <sub>&#64;MelquiadesXIII</sub> | **11** | 6 | <sub>La Habana, Cuba</sub> |
-| 279 | [Daniel](https://github.com/dansrubio) <sub>&#64;dansrubio</sub> | **11** | 5 | <sub>Cuba</sub> |
-| 280 | [Gabriel Fernandez Lorenzo](https://github.com/Gabriel0617) <sub>&#64;Gabriel0617</sub> | **11** | 5 | <sub>Havana</sub> |
-| 281 | [Henry L.](https://github.com/khorne07) <sub>&#64;khorne07</sub> | **11** | 5 | <sub>Matanzas, Cuba</sub> |
-| 282 | [Álvaro Izquierdo Díaz](https://github.com/Alvin-code1) <sub>&#64;Alvin-code1</sub> | **11** | 4 | <sub>La Habana, Cuba</sub> |
+| 279 | [Gabriel Fernandez Lorenzo](https://github.com/Gabriel0617) <sub>&#64;Gabriel0617</sub> | **11** | 5 | <sub>Havana</sub> |
+| 280 | [Henry L.](https://github.com/khorne07) <sub>&#64;khorne07</sub> | **11** | 5 | <sub>Matanzas, Cuba</sub> |
+| 281 | [Álvaro Izquierdo Díaz](https://github.com/Alvin-code1) <sub>&#64;Alvin-code1</sub> | **11** | 4 | <sub>La Habana, Cuba</sub> |
+| 282 | [Daniel](https://github.com/dansrubio) <sub>&#64;dansrubio</sub> | **11** | 4 | <sub>Cuba</sub> |
 | 283 | [Elier Padilla Gómez](https://github.com/elierpg) <sub>&#64;elierpg</sub> | **11** | 4 | <sub>santa clara cuba</sub> |
 | 284 | [Aarom Cárdenas](https://github.com/4rch-96) <sub>&#64;4rch-96</sub> | **11** | 3 | <sub>Havana - Cuba</sub> |
 | 285 | [Patricia Gómez Suárez](https://github.com/patrigs) <sub>&#64;patrigs</sub> | **11** | 1 | <sub>La Habana, Cuba</sub> |
@@ -1055,7 +1055,7 @@
 | 413 | [Rafael Rubén](https://github.com/rrjorgegz) <sub>&#64;rrjorgegz</sub> | **7** | 44 | <sub>Cuba</sub> |
 | 414 | [Carlos Ernesto Brooks Lorie](https://github.com/carlosblinf) <sub>&#64;carlosblinf</sub> | **7** | 42 | <sub>Havana, Cuba</sub> |
 | 415 | [Danny Paula Gómez](https://github.com/danny920825) <sub>&#64;danny920825</sub> | **7** | 41 | <sub>Cuba</sub> |
-| 416 | [raul-azahares](https://github.com/Raul-Azahares) <sub>&#64;Raul-Azahares</sub> | **7** | 33 | <sub>Cuba</sub> |
+| 416 | [raul-azahares](https://github.com/Raul-Azahares) <sub>&#64;Raul-Azahares</sub> | **7** | 34 | <sub>Cuba</sub> |
 | 417 | [Andy García](https://github.com/AndyTechnologies) <sub>&#64;AndyTechnologies</sub> | **7** | 32 | <sub>Cuba</sub> |
 | 418 | [José Antonio Rodríguez Ortega](https://github.com/roorjoan) <sub>&#64;roorjoan</sub> | **7** | 32 | <sub>Cuba</sub> |
 | 419 | [Maikol Campos](https://github.com/Mai-Campos) <sub>&#64;Mai-Campos</sub> | **7** | 27 | <sub>Cuba</sub> |
@@ -1501,7 +1501,7 @@
 | 843 | [Daymar J. de G. Liza](https://github.com/sseleman95) <sub>&#64;sseleman95</sub> | **2** | 75 | <sub>Camagüey, Cuba</sub> |
 | 844 | [JuanMaDev](https://github.com/JuanMaDev98) <sub>&#64;JuanMaDev98</sub> | **2** | 36 | <sub>CUBA</sub> |
 | 845 | [Carlos David Monier Despaigne](https://github.com/monier87) <sub>&#64;monier87</sub> | **2** | 35 | <sub>Santiago de Cuba</sub> |
-| 846 | [ricardodeveloper](https://github.com/aleRiki) <sub>&#64;aleRiki</sub> | **2** | 33 | <sub>Cuba</sub> |
+| 846 | [ricardodeveloper](https://github.com/aleRiki) <sub>&#64;aleRiki</sub> | **2** | 34 | <sub>Cuba</sub> |
 | 847 | [Claudia Alfonso Rodríguez](https://github.com/car9313) <sub>&#64;car9313</sub> | **2** | 33 | <sub>Cuba</sub> |
 | 848 | [Daniel Miller González](https://github.com/dmillerg) <sub>&#64;dmillerg</sub> | **2** | 32 | <sub>Habana, Cuba</sub> |
 | 849 | [Guillermo Toranzo](https://github.com/gtoranzo) <sub>&#64;gtoranzo</sub> | **2** | 31 | <sub>Isle of Youth, Cuba</sub> |

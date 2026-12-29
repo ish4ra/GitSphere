@@ -735,11 +735,11 @@
 | 101 | [SultanBuilds](https://github.com/SultanMuqimi) <sub>&#64;SultanMuqimi</sub> | **20** | 31 | <sub>Oman Muscat</sub> |
 | 102 | [HajarMakeen](https://github.com/makeengit) <sub>&#64;makeengit</sub> | **20** | 9 | <sub>Oman</sub> |
 | 103 | [Raqiya Al Moqbali](https://github.com/Raqiya-AlMoqbali) <sub>&#64;Raqiya-AlMoqbali</sub> | **20** | 6 | <sub>Muscat - Oman</sub> |
-| 104 | [Waleed Al Harthi](https://github.com/waleed-alharthi) <sub>&#64;waleed-alharthi</sub> | **20** | 4 | <sub>Oman</sub> |
-| 105 | [Mohammed Al Othman](https://github.com/moham1233) <sub>&#64;moham1233</sub> | **20** | 2 | <sub>Oman</sub> |
-| 106 | [Abdullah Al badri](https://github.com/iamabdh) <sub>&#64;iamabdh</sub> | **19** | 32 | <sub>Oman</sub> |
-| 107 | [Mohammed Saleh](https://github.com/mo7ammed-saleh) <sub>&#64;mo7ammed-saleh</sub> | **19** | 15 | <sub>Muscat, Oman</sub> |
-| 108 | [Fahad Al-Saidi](https://github.com/Fahad-Alsaidi) <sub>&#64;Fahad-Alsaidi</sub> | **19** | 10 | <sub>Oman, Muscat</sub> |
+| 104 | [Mohammed Al Othman](https://github.com/moham1233) <sub>&#64;moham1233</sub> | **20** | 2 | <sub>Oman</sub> |
+| 105 | [Abdullah Al badri](https://github.com/iamabdh) <sub>&#64;iamabdh</sub> | **19** | 32 | <sub>Oman</sub> |
+| 106 | [Mohammed Saleh](https://github.com/mo7ammed-saleh) <sub>&#64;mo7ammed-saleh</sub> | **19** | 15 | <sub>Muscat, Oman</sub> |
+| 107 | [Fahad Al-Saidi](https://github.com/Fahad-Alsaidi) <sub>&#64;Fahad-Alsaidi</sub> | **19** | 10 | <sub>Oman, Muscat</sub> |
+| 108 | [Waleed Al Harthi](https://github.com/waleed-alharthi) <sub>&#64;waleed-alharthi</sub> | **19** | 4 | <sub>Oman</sub> |
 | 109 | [ArunaDevi Karuppasamy](https://github.com/arunadevikaruppasamy) <sub>&#64;arunadevikaruppasamy</sub> | **18** | 334 | <sub>oman</sub> |
 | 110 | [Salim Amer Alsulaimi](https://github.com/s3q) <sub>&#64;s3q</sub> | **18** | 44 | <sub>OMAN</sub> |
 | 111 | [Muhammad Sifat Hossain](https://github.com/h-sifat) <sub>&#64;h-sifat</sub> | **18** | 21 | <sub>Muscat, Oman</sub> |
@@ -1072,11 +1072,11 @@
 | 430 | [Ali Irfan](https://github.com/Ali246801232) <sub>&#64;Ali246801232</sub> | **4** | 9 | <sub>Oman</sub> |
 | 431 | [Dr. Murtaza Ali Khan](https://github.com/drmurtazakhan) <sub>&#64;drmurtazakhan</sub> | **4** | 9 | <sub>Oman</sub> |
 | 432 | [Nidhal Ali](https://github.com/Nidhal2022) <sub>&#64;Nidhal2022</sub> | **4** | 9 | <sub>Oman, Muscat</sub> |
-| 433 | [Badar](https://github.com/badar4code) <sub>&#64;badar4code</sub> | **4** | 8 | <sub>Oman</sub> |
-| 434 | [ruheil](https://github.com/ruheil) <sub>&#64;ruheil</sub> | **4** | 8 | <sub>Oman</sub> |
-| 435 | [Tariq AlShukaili](https://github.com/trqsom) <sub>&#64;trqsom</sub> | **4** | 8 | <sub>oman</sub> |
-| 436 | [Najmul Huda Wahid](https://github.com/w4-h1d) <sub>&#64;w4-h1d</sub> | **4** | 8 | <sub>Saham, North Al Batinah, Oman</sub> |
-| 437 | [yussufzidan](https://github.com/yussufzidan) <sub>&#64;yussufzidan</sub> | **4** | 8 | <sub>Oman</sub> |
+| 433 | [yussufzidan](https://github.com/yussufzidan) <sub>&#64;yussufzidan</sub> | **4** | 9 | <sub>Oman</sub> |
+| 434 | [Badar](https://github.com/badar4code) <sub>&#64;badar4code</sub> | **4** | 8 | <sub>Oman</sub> |
+| 435 | [ruheil](https://github.com/ruheil) <sub>&#64;ruheil</sub> | **4** | 8 | <sub>Oman</sub> |
+| 436 | [Tariq AlShukaili](https://github.com/trqsom) <sub>&#64;trqsom</sub> | **4** | 8 | <sub>oman</sub> |
+| 437 | [Najmul Huda Wahid](https://github.com/w4-h1d) <sub>&#64;w4-h1d</sub> | **4** | 8 | <sub>Saham, North Al Batinah, Oman</sub> |
 | 438 | [GoldenBoy&#64;](https://github.com/Asim-tech235) <sub>&#64;Asim-tech235</sub> | **4** | 7 | <sub>Oman</sub> |
 | 439 | [ORYX](https://github.com/oryx-dev1) <sub>&#64;oryx-dev1</sub> | **4** | 7 | <sub>Oman</sub> |
 | 440 | [Yasmine Chakkour](https://github.com/yasmine-11) <sub>&#64;yasmine-11</sub> | **4** | 7 | <sub>Muscat, Oman</sub> |

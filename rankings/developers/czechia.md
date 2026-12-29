@@ -757,7 +757,7 @@
 | 123 | [Jirka Pinkas](https://github.com/jirkapinkas) <sub>&#64;jirkapinkas</sub> | **249** | 98 | <sub>Czech Republic</sub> |
 | 124 | [Bandwidth](https://github.com/CloudMracek) <sub>&#64;CloudMracek</sub> | **246** | 20 | <sub>Czech Republic</sub> |
 | 125 | [Vadim Rutkovsky](https://github.com/vrutkovs) <sub>&#64;vrutkovs</sub> | **244** | 558 | <sub>Brno, CZ</sub> |
-| 126 | [Miha Zupan](https://github.com/MihaZupan) <sub>&#64;MihaZupan</sub> | **243** | 84 | <sub>Prague, Czech Republic</sub> |
+| 126 | [Miha Zupan](https://github.com/MihaZupan) <sub>&#64;MihaZupan</sub> | **244** | 84 | <sub>Prague, Czech Republic</sub> |
 | 127 | [jakubtomsu](https://github.com/jakubtomsu) <sub>&#64;jakubtomsu</sub> | **240** | 58 | <sub>Prague</sub> |
 | 128 | [Jiri Spac](https://github.com/capaj) <sub>&#64;capaj</sub> | **238** | 553 | <sub>Brno, Czech republic</sub> |
 | 129 | [Denys](https://github.com/LysenkoDenys) <sub>&#64;LysenkoDenys</sub> | **237** | 92 | <sub>Czech Republic</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EE.json">JSON</a>
 
 </div>
 
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/rebane2001"><img src="https://avatars.githubusercontent.com/u/6316541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebane2001"><b>Lyra Rebane</b></a><br><sub>&#64;rebane2001</sub></td>
-<td align="right"><b>904</b></td>
+<td align="right"><b>905</b></td>
 <td align="right">82</td>
 <td><sub>Estonia</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/aivarannamaa"><img src="https://avatars.githubusercontent.com/u/1802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivarannamaa"><b>Aivar Annamaa</b></a><br><sub>&#64;aivarannamaa</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">56</td>
 <td><sub>Tartu, Estonia</sub></td>
 </tr>
@@ -772,9 +772,9 @@
 | 138 | [Roman Nuritdinov](https://github.com/Ky6uk) <sub>&#64;Ky6uk</sub> | **75** | 18 | <sub>Tallinn, Estonia</sub> |
 | 139 | [Dav Hojt](https://github.com/davhojt) <sub>&#64;davhojt</sub> | **75** | 1 | <sub>Tartu, Estonia</sub> |
 | 140 | [Sander Saares](https://github.com/sandersaares) <sub>&#64;sandersaares</sub> | **74** | 90 | <sub>Estonia</sub> |
-| 141 | [Tony Benoy](https://github.com/tonybenoy) <sub>&#64;tonybenoy</sub> | **73** | 113 | <sub>Tallinn, Estonia</sub> |
-| 142 | [Leo Nikkilä](https://github.com/lnikkila) <sub>&#64;lnikkila</sub> | **73** | 15 | <sub>Tallinn, Estonia</sub> |
-| 143 | [Arti Zirk](https://github.com/artizirk) <sub>&#64;artizirk</sub> | **72** | 114 | <sub>Tallinn, Estonia</sub> |
+| 141 | [Leo Nikkilä](https://github.com/lnikkila) <sub>&#64;lnikkila</sub> | **73** | 15 | <sub>Tallinn, Estonia</sub> |
+| 142 | [Arti Zirk](https://github.com/artizirk) <sub>&#64;artizirk</sub> | **72** | 115 | <sub>Tallinn, Estonia</sub> |
+| 143 | [Tony Benoy](https://github.com/tonybenoy) <sub>&#64;tonybenoy</sub> | **72** | 114 | <sub>Tallinn, Estonia</sub> |
 | 144 | [Andres Vahter](https://github.com/andresv) <sub>&#64;andresv</sub> | **72** | 74 | <sub>Estonia</sub> |
 | 145 | [Romet Tagobert](https://github.com/amPerl) <sub>&#64;amPerl</sub> | **72** | 39 | <sub>Estonia</sub> |
 | 146 | [Anton Egorov](https://github.com/satyrius) <sub>&#64;satyrius</sub> | **72** | 26 | <sub>Tallinn, Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,107 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,108 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 68 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

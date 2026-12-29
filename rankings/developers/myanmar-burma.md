@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [i AM 404](https://github.com/nyeinkokoaung404) <sub>&#64;nyeinkokoaung404</sub> | **59** | 110 | <sub>Myanmar</sub> |
+| 101 | [i AM 404](https://github.com/nyeinkokoaung404) <sub>&#64;nyeinkokoaung404</sub> | **59** | 111 | <sub>Myanmar</sub> |
 | 102 | [Soe Minn Minn](https://github.com/soeminnminn) <sub>&#64;soeminnminn</sub> | **59** | 49 | <sub>Yangon, Myanmar.</sub> |
 | 103 | [Aung Ko Ko](https://github.com/aungkoko-coding) <sub>&#64;aungkoko-coding</sub> | **59** | 38 | <sub>Yangon, Myanmar</sub> |
 | 104 | [Soe Moe Thu](https://github.com/thafanseid) <sub>&#64;thafanseid</sub> | **59** | 27 | <sub>Yangon,Myanmar</sub> |
@@ -1687,8 +1687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,335 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 70 of 161 in round 1.
+- Organizations are excluded. 2,337 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 73 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

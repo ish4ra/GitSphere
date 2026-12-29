@@ -234,11 +234,11 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/daneshk"><img src="https://avatars.githubusercontent.com/u/8402398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daneshk"><b>Danesh Kuruppu</b></a><br><sub>&#64;daneshk · 35 followers</sub></td>
-<td align="right"><b>3,801</b></td>
-<td align="right">1,822</td>
-<td align="right">513</td>
-<td align="right">1,380</td>
-<td align="right">65</td>
+<td align="right"><b>3,723</b></td>
+<td align="right">1,751</td>
+<td align="right">519</td>
+<td align="right">1,370</td>
+<td align="right">62</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -368,6 +368,15 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/heshanpadmasiri"><img src="https://avatars.githubusercontent.com/u/17991461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heshanpadmasiri"><b>Heshan Padmasiri</b></a><br><sub>&#64;heshanpadmasiri · 71 followers</sub></td>
+<td align="right"><b>2,929</b></td>
+<td align="right">1,294</td>
+<td align="right">510</td>
+<td align="right">170</td>
+<td align="right">936</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/nmdra"><img src="https://avatars.githubusercontent.com/u/73674803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nmdra"><b>NIMENDRA</b></a><br><sub>&#64;nmdra · 69 followers</sub></td>
 <td align="right"><b>2,924</b></td>
 <td align="right">2,691</td>
@@ -376,22 +385,13 @@
 <td align="right">27</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/DulshanSiriwardhana"><img src="https://avatars.githubusercontent.com/u/85836178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DulshanSiriwardhana"><b>T.D Rasindu Dulshan Siriwardhana</b></a><br><sub>&#64;DulshanSiriwardhana · 84 followers</sub></td>
 <td align="right"><b>2,858</b></td>
 <td align="right">2,758</td>
 <td align="right">92</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/heshanpadmasiri"><img src="https://avatars.githubusercontent.com/u/17991461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heshanpadmasiri"><b>Heshan Padmasiri</b></a><br><sub>&#64;heshanpadmasiri · 71 followers</sub></td>
-<td align="right"><b>2,831</b></td>
-<td align="right">1,277</td>
-<td align="right">499</td>
-<td align="right">165</td>
-<td align="right">871</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1525,40 +1525,40 @@
 | 673 | [Ratheepan Jayakkumar](https://github.com/ratheeps) <sub>&#64;ratheeps</sub> | **101** | 90 | 9 | 0 | 0 |
 | 674 | [Chathuri Sandeepani Alwis](https://github.com/chathurisandeepanialwis) <sub>&#64;chathurisandeepanialwis</sub> | **100** | 89 | 0 | 0 | 0 |
 | 675 | [Kavinda Keshara](https://github.com/Keshara1997) <sub>&#64;Keshara1997</sub> | **100** | 84 | 1 | 0 | 0 |
-| 676 | [Rasanjali Herath](https://github.com/RasanjaliHerath) <sub>&#64;RasanjaliHerath</sub> | **99** | 84 | 3 | 0 | 0 |
-| 677 | [Omindu Dissanayaka](https://github.com/OminduDissanayaka) <sub>&#64;OminduDissanayaka</sub> | **99** | 82 | 0 | 0 | 0 |
-| 678 | [Hasith V. Dharmarathna](https://github.com/hasithdd) <sub>&#64;hasithdd</sub> | **99** | 81 | 10 | 1 | 0 |
-| 679 | [Lakshan Rukantha](https://github.com/LakshanRukantha) <sub>&#64;LakshanRukantha</sub> | **99** | 80 | 5 | 9 | 0 |
-| 680 | [Nimendra Gunawardana](https://github.com/nimendra-ag) <sub>&#64;nimendra-ag</sub> | **99** | 79 | 0 | 1 | 0 |
-| 681 | [Jayendra Matarage](https://github.com/blackburn3333) <sub>&#64;blackburn3333</sub> | **99** | 78 | 10 | 0 | 0 |
-| 682 | [Kawindu Wijewardhane](https://github.com/kawinduwijewardhane) <sub>&#64;kawinduwijewardhane</sub> | **99** | 58 | 3 | 1 | 0 |
-| 683 | [Gehan Mendis](https://github.com/TGAMendis) <sub>&#64;TGAMendis</sub> | **99** | 3 | 0 | 0 | 0 |
-| 684 | [Ishan Lakshitha Liyanagamage](https://github.com/ILakshitha) <sub>&#64;ILakshitha</sub> | **98** | 70 | 13 | 0 | 0 |
-| 685 | [Nisal Chandrasekara](https://github.com/cmnisal) <sub>&#64;cmnisal</sub> | **98** | 47 | 32 | 4 | 9 |
-| 686 | [Dilshan Ramesh](https://github.com/Dilshan97) <sub>&#64;Dilshan97</sub> | **97** | 96 | 0 | 0 | 0 |
-| 687 | [Lahiru Prabodha](https://github.com/Lprabodha) <sub>&#64;Lprabodha</sub> | **96** | 86 | 4 | 0 | 0 |
-| 688 | [Lasantha Mudalige](https://github.com/lasanthamudalige) <sub>&#64;lasanthamudalige</sub> | **95** | 89 | 1 | 0 | 0 |
-| 689 | [Mihir Chakma](https://github.com/mihirchakma) <sub>&#64;mihirchakma</sub> | **95** | 75 | 4 | 0 | 0 |
-| 690 | [Sumedhe Dissanayake](https://github.com/sumedhe) <sub>&#64;sumedhe</sub> | **95** | 50 | 13 | 26 | 1 |
-| 691 | [Prathibha Ratnayake](https://github.com/prathibha97) <sub>&#64;prathibha97</sub> | **94** | 85 | 5 | 0 | 0 |
-| 692 | [Pasindu Sankalpa](https://github.com/Pasindu599) <sub>&#64;Pasindu599</sub> | **94** | 78 | 7 | 0 | 0 |
-| 693 | [Dinith](https://github.com/Dinith132) <sub>&#64;Dinith132</sub> | **94** | 76 | 6 | 0 | 1 |
-| 694 | [Anuradha Fernando](https://github.com/anufdo) <sub>&#64;anufdo</sub> | **94** | 67 | 13 | 1 | 3 |
-| 695 | [Dilan Kavishka](https://github.com/dilankavishka) <sub>&#64;dilankavishka</sub> | **94** | 39 | 37 | 6 | 0 |
-| 696 | [Dilshan Wadutanthree](https://github.com/dilshankarunarathne) <sub>&#64;dilshankarunarathne</sub> | **93** | 92 | 0 | 0 | 0 |
-| 697 | [Kavithma Thushal](https://github.com/Kavithma-Thushal) <sub>&#64;Kavithma-Thushal</sub> | **92** | 89 | 0 | 0 | 0 |
-| 698 | [Chathura Ishara](https://github.com/ChathuraIshara) <sub>&#64;ChathuraIshara</sub> | **91** | 76 | 3 | 0 | 0 |
-| 699 | [Thidas Senavirathna](https://github.com/thidaskaveesha) <sub>&#64;thidaskaveesha</sub> | **91** | 59 | 6 | 0 | 1 |
-| 700 | [Janith U Liyana Arachchi](https://github.com/janithumayanga2004) <sub>&#64;janithumayanga2004</sub> | **91** | 59 | 10 | 0 | 0 |
-| 701 | [Nirmal Chandrasiri](https://github.com/NirmalNaveen20) <sub>&#64;NirmalNaveen20</sub> | **90** | 61 | 29 | 0 | 0 |
-| 702 | [Dilain Gunasekara](https://github.com/DSGunasekara) <sub>&#64;DSGunasekara</sub> | **90** | 48 | 28 | 11 | 0 |
-| 703 | [Sidath Munasinghe](https://github.com/sidathasiri) <sub>&#64;sidathasiri</sub> | **89** | 87 | 0 | 0 | 0 |
-| 704 | [Mangala Karunarathne](https://github.com/mangala-karunarathne) <sub>&#64;mangala-karunarathne</sub> | **89** | 82 | 3 | 0 | 0 |
-| 705 | [Pasindu Uduwela](https://github.com/dhanushka365) <sub>&#64;dhanushka365</sub> | **89** | 82 | 0 | 0 | 0 |
-| 706 | [Azeem Ashraf](https://github.com/Zeemzo) <sub>&#64;Zeemzo</sub> | **89** | 81 | 0 | 0 | 0 |
-| 707 | [Duminda Kuruppu](https://github.com/DumindaKuruppu) <sub>&#64;DumindaKuruppu</sub> | **89** | 75 | 2 | 0 | 0 |
-| 708 | [Kanishka Rathnayake](https://github.com/heyiamkanishka) <sub>&#64;heyiamkanishka</sub> | **89** | 71 | 0 | 0 | 0 |
-| 709 | [M.G.S SUPUNTHAKA](https://github.com/sachin96Boy) <sub>&#64;sachin96Boy</sub> | **89** | 64 | 22 | 0 | 0 |
+| 676 | [M.G.S SUPUNTHAKA](https://github.com/sachin96Boy) <sub>&#64;sachin96Boy</sub> | **100** | 72 | 25 | 0 | 0 |
+| 677 | [Rasanjali Herath](https://github.com/RasanjaliHerath) <sub>&#64;RasanjaliHerath</sub> | **99** | 84 | 3 | 0 | 0 |
+| 678 | [Omindu Dissanayaka](https://github.com/OminduDissanayaka) <sub>&#64;OminduDissanayaka</sub> | **99** | 82 | 0 | 0 | 0 |
+| 679 | [Hasith V. Dharmarathna](https://github.com/hasithdd) <sub>&#64;hasithdd</sub> | **99** | 81 | 10 | 1 | 0 |
+| 680 | [Lakshan Rukantha](https://github.com/LakshanRukantha) <sub>&#64;LakshanRukantha</sub> | **99** | 80 | 5 | 9 | 0 |
+| 681 | [Nimendra Gunawardana](https://github.com/nimendra-ag) <sub>&#64;nimendra-ag</sub> | **99** | 79 | 0 | 1 | 0 |
+| 682 | [Jayendra Matarage](https://github.com/blackburn3333) <sub>&#64;blackburn3333</sub> | **99** | 78 | 10 | 0 | 0 |
+| 683 | [Kawindu Wijewardhane](https://github.com/kawinduwijewardhane) <sub>&#64;kawinduwijewardhane</sub> | **99** | 58 | 3 | 1 | 0 |
+| 684 | [Gehan Mendis](https://github.com/TGAMendis) <sub>&#64;TGAMendis</sub> | **99** | 3 | 0 | 0 | 0 |
+| 685 | [Ishan Lakshitha Liyanagamage](https://github.com/ILakshitha) <sub>&#64;ILakshitha</sub> | **98** | 70 | 13 | 0 | 0 |
+| 686 | [Nisal Chandrasekara](https://github.com/cmnisal) <sub>&#64;cmnisal</sub> | **98** | 47 | 32 | 4 | 9 |
+| 687 | [Dilshan Ramesh](https://github.com/Dilshan97) <sub>&#64;Dilshan97</sub> | **97** | 96 | 0 | 0 | 0 |
+| 688 | [Lahiru Prabodha](https://github.com/Lprabodha) <sub>&#64;Lprabodha</sub> | **96** | 86 | 4 | 0 | 0 |
+| 689 | [Lasantha Mudalige](https://github.com/lasanthamudalige) <sub>&#64;lasanthamudalige</sub> | **95** | 89 | 1 | 0 | 0 |
+| 690 | [Mihir Chakma](https://github.com/mihirchakma) <sub>&#64;mihirchakma</sub> | **95** | 75 | 4 | 0 | 0 |
+| 691 | [Sumedhe Dissanayake](https://github.com/sumedhe) <sub>&#64;sumedhe</sub> | **95** | 50 | 13 | 26 | 1 |
+| 692 | [Prathibha Ratnayake](https://github.com/prathibha97) <sub>&#64;prathibha97</sub> | **94** | 85 | 5 | 0 | 0 |
+| 693 | [Pasindu Sankalpa](https://github.com/Pasindu599) <sub>&#64;Pasindu599</sub> | **94** | 78 | 7 | 0 | 0 |
+| 694 | [Dinith](https://github.com/Dinith132) <sub>&#64;Dinith132</sub> | **94** | 76 | 6 | 0 | 1 |
+| 695 | [Anuradha Fernando](https://github.com/anufdo) <sub>&#64;anufdo</sub> | **94** | 67 | 13 | 1 | 3 |
+| 696 | [Dilan Kavishka](https://github.com/dilankavishka) <sub>&#64;dilankavishka</sub> | **94** | 39 | 37 | 6 | 0 |
+| 697 | [Dilshan Wadutanthree](https://github.com/dilshankarunarathne) <sub>&#64;dilshankarunarathne</sub> | **93** | 92 | 0 | 0 | 0 |
+| 698 | [Kavithma Thushal](https://github.com/Kavithma-Thushal) <sub>&#64;Kavithma-Thushal</sub> | **92** | 89 | 0 | 0 | 0 |
+| 699 | [Chathura Ishara](https://github.com/ChathuraIshara) <sub>&#64;ChathuraIshara</sub> | **91** | 76 | 3 | 0 | 0 |
+| 700 | [Thidas Senavirathna](https://github.com/thidaskaveesha) <sub>&#64;thidaskaveesha</sub> | **91** | 59 | 6 | 0 | 1 |
+| 701 | [Janith U Liyana Arachchi](https://github.com/janithumayanga2004) <sub>&#64;janithumayanga2004</sub> | **91** | 59 | 10 | 0 | 0 |
+| 702 | [Nirmal Chandrasiri](https://github.com/NirmalNaveen20) <sub>&#64;NirmalNaveen20</sub> | **90** | 61 | 29 | 0 | 0 |
+| 703 | [Dilain Gunasekara](https://github.com/DSGunasekara) <sub>&#64;DSGunasekara</sub> | **90** | 48 | 28 | 11 | 0 |
+| 704 | [Sidath Munasinghe](https://github.com/sidathasiri) <sub>&#64;sidathasiri</sub> | **89** | 87 | 0 | 0 | 0 |
+| 705 | [Mangala Karunarathne](https://github.com/mangala-karunarathne) <sub>&#64;mangala-karunarathne</sub> | **89** | 82 | 3 | 0 | 0 |
+| 706 | [Pasindu Uduwela](https://github.com/dhanushka365) <sub>&#64;dhanushka365</sub> | **89** | 82 | 0 | 0 | 0 |
+| 707 | [Azeem Ashraf](https://github.com/Zeemzo) <sub>&#64;Zeemzo</sub> | **89** | 81 | 0 | 0 | 0 |
+| 708 | [Duminda Kuruppu](https://github.com/DumindaKuruppu) <sub>&#64;DumindaKuruppu</sub> | **89** | 75 | 2 | 0 | 0 |
+| 709 | [Kanishka Rathnayake](https://github.com/heyiamkanishka) <sub>&#64;heyiamkanishka</sub> | **89** | 71 | 0 | 0 | 0 |
 | 710 | [Aslam Anver](https://github.com/aslamanver) <sub>&#64;aslamanver</sub> | **88** | 77 | 0 | 0 | 0 |
 | 711 | [Hiruna De Silva](https://github.com/HirunaD) <sub>&#64;HirunaD</sub> | **88** | 72 | 8 | 0 | 0 |
 | 712 | [Bhashitha Kaveesh](https://github.com/kaveeshbhashitha) <sub>&#64;kaveeshbhashitha</sub> | **88** | 70 | 0 | 0 | 0 |
@@ -1886,7 +1886,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Danesh Kuruppu](https://github.com/daneshk) <sub>&#64;daneshk</sub> | **1,380** | #24 |
+| 🥇 | [Danesh Kuruppu](https://github.com/daneshk) <sub>&#64;daneshk</sub> | **1,370** | #24 |
 | 🥈 | [Nipuna Ranasinghe](https://github.com/NipunaRanasinghe) <sub>&#64;NipunaRanasinghe</sub> | **989** | #37 |
 | 🥉 | [Thamindu Dilshan Jayawickrama](https://github.com/ThaminduDilshan) <sub>&#64;ThaminduDilshan</sub> | **953** | #58 |
 | 4 | [Brion Mario](https://github.com/brionmario) <sub>&#64;brionmario</sub> | **920** | #16 |
@@ -1905,8 +1905,8 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Dr. M H B Ariyaratne](https://github.com/buddhika75) <sub>&#64;buddhika75</sub> | **2,416** | #4 |
-| 🥈 | [Krishnananthalingam Tharmigan](https://github.com/TharmiganK) <sub>&#64;TharmiganK</sub> | **909** | #21 |
-| 🥉 | [Heshan Padmasiri](https://github.com/heshanpadmasiri) <sub>&#64;heshanpadmasiri</sub> | **871** | #41 |
+| 🥈 | [Heshan Padmasiri](https://github.com/heshanpadmasiri) <sub>&#64;heshanpadmasiri</sub> | **936** | #39 |
+| 🥉 | [Krishnananthalingam Tharmigan](https://github.com/TharmiganK) <sub>&#64;TharmiganK</sub> | **909** | #21 |
 | 4 | [Suseenthiran Arulraj Rumeasiyan](https://github.com/Rumeasiyan) <sub>&#64;Rumeasiyan</sub> | **706** | #67 |
 | 5 | [Kavindu Sachinthe](https://github.com/kavix) <sub>&#64;kavix</sub> | **399** | #50 |
 | 6 | [Umesh Tharuka Malaviarachchi](https://github.com/umeshtharukaofficial) <sub>&#64;umeshtharukaofficial</sub> | **386** | #88 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,365 of 2,477 discovered developers (1,112 awaiting measurement).
+- **Measured:** 1,365 of 2,479 discovered developers (1,114 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 95 in round 1.

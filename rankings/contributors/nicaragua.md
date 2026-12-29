@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Xch4rt"><img src="https://avatars.githubusercontent.com/u/35347784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xch4rt"><b>Pablo Gutiérrez</b></a><br><sub>&#64;Xch4rt · 27 followers</sub></td>
-<td align="right"><b>2,183</b></td>
-<td align="right">2,148</td>
+<td align="right"><b>2,205</b></td>
+<td align="right">2,168</td>
 <td align="right">26</td>
 <td align="right">1</td>
 <td align="right">1</td>
@@ -1141,12 +1141,12 @@
 | 297 | [Jese Asael Gaitan Talavera](https://github.com/Jagt-dev) <sub>&#64;Jagt-dev</sub> | **90** | 77 | 7 | 0 | 0 |
 | 298 | [Eliezer](https://github.com/Eliezer-Mendoza) <sub>&#64;Eliezer-Mendoza</sub> | **89** | 81 | 2 | 0 | 0 |
 | 299 | [Rafael Teach](https://github.com/Meza2805) <sub>&#64;Meza2805</sub> | **89** | 80 | 1 | 0 | 0 |
-| 300 | [Alex Cuadra](https://github.com/alexcu21) <sub>&#64;alexcu21</sub> | **89** | 69 | 9 | 1 | 0 |
-| 301 | [Luis Flores](https://github.com/lafg04) <sub>&#64;lafg04</sub> | **88** | 70 | 4 | 0 | 0 |
-| 302 | [Luigi](https://github.com/luis08201) <sub>&#64;luis08201</sub> | **88** | 64 | 19 | 0 | 0 |
-| 303 | [Benjamín Galán](https://github.com/Benjamin-Galan) <sub>&#64;Benjamin-Galan</sub> | **87** | 84 | 0 | 0 | 0 |
-| 304 | [Cristian](https://github.com/Cristian97s) <sub>&#64;Cristian97s</sub> | **87** | 78 | 1 | 0 | 0 |
-| 305 | [Josué Bermúdez](https://github.com/JosueProgrammer) <sub>&#64;JosueProgrammer</sub> | **86** | 81 | 0 | 0 | 0 |
+| 300 | [Luis Flores](https://github.com/lafg04) <sub>&#64;lafg04</sub> | **88** | 70 | 4 | 0 | 0 |
+| 301 | [Luigi](https://github.com/luis08201) <sub>&#64;luis08201</sub> | **88** | 64 | 19 | 0 | 0 |
+| 302 | [Benjamín Galán](https://github.com/Benjamin-Galan) <sub>&#64;Benjamin-Galan</sub> | **87** | 84 | 0 | 0 | 0 |
+| 303 | [Cristian](https://github.com/Cristian97s) <sub>&#64;Cristian97s</sub> | **87** | 78 | 1 | 0 | 0 |
+| 304 | [Josué Bermúdez](https://github.com/JosueProgrammer) <sub>&#64;JosueProgrammer</sub> | **86** | 81 | 0 | 0 | 0 |
+| 305 | [Alex Cuadra](https://github.com/alexcu21) <sub>&#64;alexcu21</sub> | **86** | 66 | 9 | 1 | 0 |
 | 306 | [Rafael Arguello](https://github.com/smukideejeah) <sub>&#64;smukideejeah</sub> | **86** | 60 | 24 | 0 | 0 |
 | 307 | [Allan R. Acuña](https://github.com/allnrvao) <sub>&#64;allnrvao</sub> | **84** | 68 | 0 | 0 | 0 |
 | 308 | [Jonathán Moreno](https://github.com/jonathanquehay) <sub>&#64;jonathanquehay</sub> | **84** | 64 | 5 | 0 | 0 |

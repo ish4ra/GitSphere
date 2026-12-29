@@ -386,15 +386,6 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/SvetlinGG"><img src="https://avatars.githubusercontent.com/u/146958421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SvetlinGG"><b>Svetlin Garabedyan</b></a><br><sub>&#64;SvetlinGG · 13 followers</sub></td>
-<td align="right"><b>2,916</b></td>
-<td align="right">2,744</td>
-<td align="right">82</td>
-<td align="right">12</td>
-<td align="right">43</td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/invakid404"><img src="https://avatars.githubusercontent.com/u/38114607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/invakid404"><b>Tsvetomir Bonev</b></a><br><sub>&#64;invakid404 · 89 followers</sub></td>
 <td align="right"><b>2,881</b></td>
 <td align="right">1,410</td>
@@ -403,13 +394,22 @@
 <td align="right">413</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/kryptamine"><img src="https://avatars.githubusercontent.com/u/7682795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kryptamine"><b>Alexander Satretdinov</b></a><br><sub>&#64;kryptamine · 32 followers</sub></td>
 <td align="right"><b>2,872</b></td>
 <td align="right">1,986</td>
 <td align="right">584</td>
 <td align="right">89</td>
 <td align="right">201</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/SvetlinGG"><img src="https://avatars.githubusercontent.com/u/146958421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SvetlinGG"><b>Svetlin Garabedyan</b></a><br><sub>&#64;SvetlinGG · 12 followers</sub></td>
+<td align="right"><b>2,847</b></td>
+<td align="right">2,676</td>
+<td align="right">82</td>
+<td align="right">12</td>
+<td align="right">43</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1912,7 +1912,7 @@
 | 6 | [Dimitar Nanov](https://github.com/nanov) <sub>&#64;nanov</sub> | **507** | #44 |
 | 7 | [Apostol Apostolov](https://github.com/apoapostolov) <sub>&#64;apoapostolov</sub> | **499** | #16 |
 | 8 | [Nikola Hristov](https://github.com/NikolaRHristov) <sub>&#64;NikolaRHristov</sub> | **420** | #3 |
-| 9 | [Tsvetomir Bonev](https://github.com/invakid404) <sub>&#64;invakid404</sub> | **413** | #42 |
+| 9 | [Tsvetomir Bonev](https://github.com/invakid404) <sub>&#64;invakid404</sub> | **413** | #41 |
 | 10 | [mostlys4nny](https://github.com/IlyaKotomin) <sub>&#64;IlyaKotomin</sub> | **385** | #61 |
 
 </details>

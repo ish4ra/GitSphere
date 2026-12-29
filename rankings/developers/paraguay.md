@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
 
 </div>
 
@@ -847,20 +847,20 @@
 | 213 | [CodePro](https://github.com/penguin-codepro) <sub>&#64;penguin-codepro</sub> | **26** | 3 | <sub>Paraguay</sub> |
 | 214 | [Pedvera](https://github.com/Pedvera) <sub>&#64;Pedvera</sub> | **26** | 2 | <sub>Paraguay</sub> |
 | 215 | [Justo Ramon Gonzalez Chavez](https://github.com/jrgonzalez3) <sub>&#64;jrgonzalez3</sub> | **25** | 126 | <sub>Capiata, Central, Paraguay</sub> |
-| 216 | [Julio Noguera](https://github.com/noguerajulioces) <sub>&#64;noguerajulioces</sub> | **25** | 82 | <sub>Encarnación - Paraguay</sub> |
-| 217 | [Francisco Ruiz](https://github.com/frostbitepy) <sub>&#64;frostbitepy</sub> | **25** | 43 | <sub>Paraguay</sub> |
-| 218 | [Iván Ortiz](https://github.com/ortiz-ivan) <sub>&#64;ortiz-ivan</sub> | **25** | 33 | <sub>Paraguay</sub> |
-| 219 | [Keiren](https://github.com/keiren-z) <sub>&#64;keiren-z</sub> | **25** | 32 | <sub>Paraguay</sub> |
-| 220 | [Hugo Campañoli](https://github.com/hugocampanoli) <sub>&#64;hugocampanoli</sub> | **25** | 23 | <sub>Bella Vistra, Itapúa, Paraguay</sub> |
-| 221 | [Matheus Kunnen Ledesma](https://github.com/MatheusKunnen) <sub>&#64;MatheusKunnen</sub> | **25** | 20 | <sub>Ciudad Del Este - PY</sub> |
-| 222 | [Atilio Villalba](https://github.com/atilio-ts) <sub>&#64;atilio-ts</sub> | **25** | 16 | <sub>Paraguay</sub> |
-| 223 | [Marandari](https://github.com/piojita) <sub>&#64;piojita</sub> | **25** | 15 | <sub>Asunción, Paraguay</sub> |
-| 224 | [Samuel da Rosa Arruda](https://github.com/samuelrosaarruda) <sub>&#64;samuelrosaarruda</sub> | **25** | 13 | <sub>Ciudad del Este, Paraguay</sub> |
-| 225 | [Waldemar Matthies](https://github.com/woftschik) <sub>&#64;woftschik</sub> | **25** | 10 | <sub>Encarnation, Paraguay</sub> |
-| 226 | [Betto Rodriguez](https://github.com/ozzbetto) <sub>&#64;ozzbetto</sub> | **25** | 9 | <sub>Paraguay</sub> |
-| 227 | [Raul de los Santos Caceres](https://github.com/rdcaceres) <sub>&#64;rdcaceres</sub> | **25** | 5 | <sub>Paraguay</sub> |
-| 228 | [Christian Jara](https://github.com/christianjara) <sub>&#64;christianjara</sub> | **25** | 4 | <sub>Asunción-Paraguay</sub> |
-| 229 | [Fernando MG](https://github.com/FrnandMG) <sub>&#64;FrnandMG</sub> | **25** | 4 | <sub>Paraguay</sub> |
+| 216 | [Francisco Ruiz](https://github.com/frostbitepy) <sub>&#64;frostbitepy</sub> | **25** | 43 | <sub>Paraguay</sub> |
+| 217 | [Iván Ortiz](https://github.com/ortiz-ivan) <sub>&#64;ortiz-ivan</sub> | **25** | 33 | <sub>Paraguay</sub> |
+| 218 | [Keiren](https://github.com/keiren-z) <sub>&#64;keiren-z</sub> | **25** | 32 | <sub>Paraguay</sub> |
+| 219 | [Hugo Campañoli](https://github.com/hugocampanoli) <sub>&#64;hugocampanoli</sub> | **25** | 23 | <sub>Bella Vistra, Itapúa, Paraguay</sub> |
+| 220 | [Matheus Kunnen Ledesma](https://github.com/MatheusKunnen) <sub>&#64;MatheusKunnen</sub> | **25** | 20 | <sub>Ciudad Del Este - PY</sub> |
+| 221 | [Atilio Villalba](https://github.com/atilio-ts) <sub>&#64;atilio-ts</sub> | **25** | 16 | <sub>Paraguay</sub> |
+| 222 | [Marandari](https://github.com/piojita) <sub>&#64;piojita</sub> | **25** | 15 | <sub>Asunción, Paraguay</sub> |
+| 223 | [Samuel da Rosa Arruda](https://github.com/samuelrosaarruda) <sub>&#64;samuelrosaarruda</sub> | **25** | 13 | <sub>Ciudad del Este, Paraguay</sub> |
+| 224 | [Waldemar Matthies](https://github.com/woftschik) <sub>&#64;woftschik</sub> | **25** | 10 | <sub>Encarnation, Paraguay</sub> |
+| 225 | [Betto Rodriguez](https://github.com/ozzbetto) <sub>&#64;ozzbetto</sub> | **25** | 9 | <sub>Paraguay</sub> |
+| 226 | [Raul de los Santos Caceres](https://github.com/rdcaceres) <sub>&#64;rdcaceres</sub> | **25** | 5 | <sub>Paraguay</sub> |
+| 227 | [Christian Jara](https://github.com/christianjara) <sub>&#64;christianjara</sub> | **25** | 4 | <sub>Asunción-Paraguay</sub> |
+| 228 | [Fernando MG](https://github.com/FrnandMG) <sub>&#64;FrnandMG</sub> | **25** | 4 | <sub>Paraguay</sub> |
+| 229 | [Julio Noguera](https://github.com/noguerajulioces) <sub>&#64;noguerajulioces</sub> | **24** | 82 | <sub>Encarnación - Paraguay</sub> |
 | 230 | [Juan Sebastian Fernandez Saez](https://github.com/Jsebas1198) <sub>&#64;Jsebas1198</sub> | **24** | 42 | <sub>Asunción, Paraguay</sub> |
 | 231 | [Diana](https://github.com/dianamelga) <sub>&#64;dianamelga</sub> | **24** | 41 | <sub>Paraguay</sub> |
 | 232 | [Victor Gonzalez](https://github.com/victorpy) <sub>&#64;victorpy</sub> | **24** | 40 | <sub>Paraguay</sub> |

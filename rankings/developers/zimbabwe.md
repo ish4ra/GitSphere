@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/iamngoni"><img src="https://avatars.githubusercontent.com/u/38191932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamngoni"><b>Ngonidzashe Mangudya</b></a><br><sub>&#64;iamngoni</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">291</td>
+<td align="right"><b>240</b></td>
+<td align="right">293</td>
 <td><sub>Harare</sub></td>
 </tr>
 <tr>

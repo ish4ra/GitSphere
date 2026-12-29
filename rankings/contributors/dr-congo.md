@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/geniruphin-junior"><img src="https://avatars.githubusercontent.com/u/285590520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geniruphin-junior"><b>Ruphin Developer</b></a><br><sub>&#64;geniruphin-junior · 509 followers</sub></td>
+<td><a href="https://github.com/geniruphin-junior"><img src="https://avatars.githubusercontent.com/u/285590520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geniruphin-junior"><b>Ruphin Developer</b></a><br><sub>&#64;geniruphin-junior · 508 followers</sub></td>
 <td align="right"><b>1,155</b></td>
 <td align="right">1,024</td>
 <td align="right">64</td>
@@ -296,21 +296,21 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/bernard-ng"><img src="https://avatars.githubusercontent.com/u/31113941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernard-ng"><b>Bernard Ngandu</b></a><br><sub>&#64;bernard-ng · 243 followers</sub></td>
+<td align="right"><b>768</b></td>
+<td align="right">748</td>
+<td align="right">6</td>
+<td align="right">2</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/Akon2020"><img src="https://avatars.githubusercontent.com/u/67508776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akon2020"><b>Isaac Akonkwa</b></a><br><sub>&#64;Akon2020 · 30 followers</sub></td>
 <td align="right"><b>725</b></td>
 <td align="right">659</td>
 <td align="right">45</td>
 <td align="right">2</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/bernard-ng"><img src="https://avatars.githubusercontent.com/u/31113941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernard-ng"><b>Bernard Ngandu</b></a><br><sub>&#64;bernard-ng · 242 followers</sub></td>
-<td align="right"><b>719</b></td>
-<td align="right">696</td>
-<td align="right">7</td>
-<td align="right">2</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/EDMILABYO"><img src="https://avatars.githubusercontent.com/u/220084513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EDMILABYO"><b>EDOUARD MILABYO</b></a><br><sub>&#64;EDMILABYO · 11 followers</sub></td>
-<td align="right"><b>470</b></td>
+<td align="right"><b>471</b></td>
 <td align="right">427</td>
 <td align="right">22</td>
 <td align="right">0</td>

@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Fraganya"><img src="https://avatars.githubusercontent.com/u/10554509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fraganya"><b>Francis Ganya</b></a><br><sub>&#64;Fraganya</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">49</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsaacKalambo22"><b>Isaac Kalambo</b></a><br><sub>&#64;IsaacKalambo22</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">24</td>
 <td><sub>Lilongwe</sub></td>
 </tr>
@@ -1172,7 +1172,7 @@
 | 522 | [Cheza Dzabala](https://github.com/Cheza-Dzabala) <sub>&#64;Cheza-Dzabala</sub> | **3** | 64 | <sub>Blantyre, Malawi</sub> |
 | 523 | [EJ](https://github.com/EJyoungc) <sub>&#64;EJyoungc</sub> | **3** | 48 | <sub>Malawi</sub> |
 | 524 | [Tmore](https://github.com/TimothyKandiado) <sub>&#64;TimothyKandiado</sub> | **3** | 42 | <sub>Malawi</sub> |
-| 525 | [Rex Jonathan](https://github.com/Rex407) <sub>&#64;Rex407</sub> | **3** | 35 | <sub>malawi</sub> |
+| 525 | [Rex Jonathan](https://github.com/Rex407) <sub>&#64;Rex407</sub> | **3** | 36 | <sub>malawi</sub> |
 | 526 | [Aliforce Biziman](https://github.com/frost289) <sub>&#64;frost289</sub> | **3** | 32 | <sub>malawi</sub> |
 | 527 | [Steve Cozmic Madi](https://github.com/steve-madi) <sub>&#64;steve-madi</sub> | **3** | 28 | <sub>Malawi</sub> |
 | 528 | [Forgata](https://github.com/Forgata) <sub>&#64;Forgata</sub> | **3** | 25 | <sub>Malawi</sub> |

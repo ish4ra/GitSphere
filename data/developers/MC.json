@@ -5,7 +5,7 @@
 "country": {"code":"MC","name":"Monaco","slug":"monaco"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":393,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":22,"terms":23,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":393,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":23,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjg3MDc2MjM4","login":"aplatoff","name":"Andrey Platov","url":"https://github.com/aplatoff","avatarUrl":"https://avatars.githubusercontent.com/u/87076238?s=80&v=4","followers":131,"publicRepos":7,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjQzODU0Njkx","login":"jz222","name":"Timo Zimmermann","url":"https://github.com/jz222","avatarUrl":"https://avatars.githubusercontent.com/u/43854691?s=80&v=4","followers":94,"publicRepos":25,"location":"Monte-Carlo, Monaco","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
@@ -401,8 +401,8 @@
   {"rank":392,"id":"MDQ6VXNlcjI0OTQ1NjMz","login":"zagof","name":null,"url":"https://github.com/zagof","avatarUrl":"https://avatars.githubusercontent.com/u/24945633?s=80&v=4","followers":0,"publicRepos":0,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":393,"id":"U_kgDODMotOw","login":"Zecimia","name":"ZECIMIA","url":"https://github.com/Zecimia","avatarUrl":"https://avatars.githubusercontent.com/u/214576443?s=80&v=4","followers":0,"publicRepos":0,"location":"MONACO","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "0bf141344b6f8716",
-"updatedAt": "2026-12-29T14:14:59.163Z",
+"contentHash": "75a2367657d121a1",
+"updatedAt": "2026-12-29T20:07:20.752Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2026-12-29T14:14:59.163Z"
+"generatedAt": "2026-12-29T20:07:20.752Z"
 }

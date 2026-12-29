@@ -486,31 +486,31 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/siyabuilds"><img src="https://avatars.githubusercontent.com/u/110550090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siyabuilds"><b>Siyabonga Samson Lukhele</b></a><br><sub>&#64;siyabuilds</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">59</td>
-<td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/QuentinWatt"><img src="https://avatars.githubusercontent.com/u/8065969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QuentinWatt"><b>Quentin Watt</b></a><br><sub>&#64;QuentinWatt</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">27</td>
 <td><sub>Cape Town</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/suprememoocow"><img src="https://avatars.githubusercontent.com/u/594566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suprememoocow"><b>Andrew Newdigate</b></a><br><sub>&#64;suprememoocow</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">123</td>
 <td><sub>Cape Town, South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/ontiyonke"><img src="https://avatars.githubusercontent.com/u/980756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ontiyonke"><b>Olwethu Ntiyonke</b></a><br><sub>&#64;ontiyonke</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">269</td>
 <td><sub>Western Cape, Cape Town</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/siyabuilds"><img src="https://avatars.githubusercontent.com/u/110550090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siyabuilds"><b>Siyabonga Samson Lukhele</b></a><br><sub>&#64;siyabuilds</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">59</td>
+<td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>

@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/MihaiCulbida"><img src="https://avatars.githubusercontent.com/u/206561296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MihaiCulbida"><b>Michael</b></a><br><sub>&#64;MihaiCulbida · 246 followers</sub></td>
+<td><a href="https://github.com/MihaiCulbida"><img src="https://avatars.githubusercontent.com/u/206561296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MihaiCulbida"><b>Michael</b></a><br><sub>&#64;MihaiCulbida · 251 followers</sub></td>
 <td align="right"><b>1,411</b></td>
 <td align="right">1,256</td>
 <td align="right">79</td>

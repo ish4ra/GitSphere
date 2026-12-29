@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 96</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 28</sub> |
+| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 97</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 28</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>28</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>28</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SB.json">JSON</a>
 
 </div>
 
@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/masachi"><img src="https://avatars.githubusercontent.com/u/16058804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masachi"><b>YukinoshitaKyaru</b></a><br><sub>&#64;masachi · 25 followers</sub></td>
+<td><a href="https://github.com/masachi"><img src="https://avatars.githubusercontent.com/u/16058804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masachi"><b>YukinoshitaKyaru</b></a><br><sub>&#64;masachi · 26 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">33</td>
 <td align="right">3</td>
@@ -314,8 +314,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 96 of 96 discovered developers (0 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 96 of 97 discovered developers (1 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 15 Dec 2026.

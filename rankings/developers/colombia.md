@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/mayefa10"><img src="https://avatars.githubusercontent.com/u/90971238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayefa10"><b>July Quintero</b></a><br><sub>&#64;mayefa10</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">35</td>
-<td><sub>Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/profejuanjosegallego"><img src="https://avatars.githubusercontent.com/u/181095213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/profejuanjosegallego"><b>Juan José Gallego Mesa</b></a><br><sub>&#64;profejuanjosegallego</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">371</td>
 <td><sub>Medellin</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/mayefa10"><img src="https://avatars.githubusercontent.com/u/90971238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayefa10"><b>July Quintero</b></a><br><sub>&#64;mayefa10</sub></td>
+<td align="right"><b>263</b></td>
+<td align="right">35</td>
+<td><sub>Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/lucas-barake"><img src="https://avatars.githubusercontent.com/u/86905052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucas-barake"><b>Lucas Patron</b></a><br><sub>&#64;lucas-barake</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>252</b></td>
 <td align="right">67</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -549,24 +549,24 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/ema28pro"><img src="https://avatars.githubusercontent.com/u/183181665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ema28pro"><b>Emanuel López Franco</b></a><br><sub>&#64;ema28pro</sub></td>
-<td align="right"><b>240</b></td>
-<td align="right">45</td>
-<td><sub>Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/onchipuis"><img src="https://avatars.githubusercontent.com/u/22107438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onchipuis"><b>OnchipUIS</b></a><br><sub>&#64;onchipuis</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">15</td>
 <td><sub>Bucaramanga, Santander, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/san99tiago"><img src="https://avatars.githubusercontent.com/u/23286431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/san99tiago"><b>Santiago Garcia Arango</b></a><br><sub>&#64;san99tiago</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">120</td>
 <td><sub>Medellín, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/ema28pro"><img src="https://avatars.githubusercontent.com/u/183181665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ema28pro"><b>Emanuel López Franco</b></a><br><sub>&#64;ema28pro</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">45</td>
+<td><sub>Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -1436,7 +1436,7 @@
 | 778 | [Miguel A. Correa-Manrique](https://github.com/MiguelMque) <sub>&#64;MiguelMque</sub> | **47** | 23 | <sub>Medellín, Antioquia, Colombia</sub> |
 | 779 | [Leonardo Cabeza](https://github.com/leocabeza) <sub>&#64;leocabeza</sub> | **47** | 14 | <sub>Medellín, Colombia</sub> |
 | 780 | [Luis Fernando Sanchez](https://github.com/luisfsanchezp) <sub>&#64;luisfsanchezp</sub> | **47** | 9 | <sub>Medellín, Colombia</sub> |
-| 781 | [Johnny IV Young Ospino](https://github.com/johnny4young) <sub>&#64;johnny4young</sub> | **46** | 171 | <sub>Medellín, Colombia</sub> |
+| 781 | [Johnny IV Young Ospino](https://github.com/johnny4young) <sub>&#64;johnny4young</sub> | **46** | 170 | <sub>Medellín, Colombia</sub> |
 | 782 | [César Galindo](https://github.com/chestergalindo) <sub>&#64;chestergalindo</sub> | **46** | 153 | <sub>Bogotá, Colombia</sub> |
 | 783 | [edwin](https://github.com/edwintrumpet) <sub>&#64;edwintrumpet</sub> | **46** | 135 | <sub>Bogotá - Colombia</sub> |
 | 784 | [const { dev } = Mao;](https://github.com/maoacr) <sub>&#64;maoacr</sub> | **46** | 117 | <sub>Colombia</sub> |

@@ -865,9 +865,9 @@
 | 231 | [Mohamed Salem](https://github.com/MohamedSalemsidi) <sub>&#64;MohamedSalemsidi</sub> | **1** | 23 | <sub>Mauritania</sub> |
 | 232 | [Mohamed El Moctar Aloueimine](https://github.com/medsidatt) <sub>&#64;medsidatt</sub> | **1** | 21 | <sub>Home No. 236, Lazo Route, Dar N…</sub> |
 | 233 | [Alibyh](https://github.com/alibyh) <sub>&#64;alibyh</sub> | **1** | 20 | <sub>Nouakchott-Mauritania</sub> |
-| 234 | [BABA AHMED EL BEKAY](https://github.com/TheRootBaba) <sub>&#64;TheRootBaba</sub> | **1** | 20 | <sub>Muaritania, Nouakchott</sub> |
-| 235 | [Ahmed Amar](https://github.com/Amar161995) <sub>&#64;Amar161995</sub> | **1** | 19 | <sub>Nouakchott</sub> |
-| 236 | [Mohamed Mahmoud](https://github.com/m-mahmoud-dev) <sub>&#64;m-mahmoud-dev</sub> | **1** | 18 | <sub>Nouakchott</sub> |
+| 234 | [Mohamed Mahmoud](https://github.com/m-mahmoud-dev) <sub>&#64;m-mahmoud-dev</sub> | **1** | 20 | <sub>Nouakchott</sub> |
+| 235 | [BABA AHMED EL BEKAY](https://github.com/TheRootBaba) <sub>&#64;TheRootBaba</sub> | **1** | 20 | <sub>Muaritania, Nouakchott</sub> |
+| 236 | [Ahmed Amar](https://github.com/Amar161995) <sub>&#64;Amar161995</sub> | **1** | 19 | <sub>Nouakchott</sub> |
 | 237 | [meymed](https://github.com/MeymedAly) <sub>&#64;MeymedAly</sub> | **1** | 18 | <sub>Nouakchott</sub> |
 | 238 | [Magloire](https://github.com/BUNKEMBOMAMPINDU) <sub>&#64;BUNKEMBOMAMPINDU</sub> | **1** | 15 | <sub>Mauritanie</sub> |
 | 239 | [Cheikh Tijani](https://github.com/cheikhTijani) <sub>&#64;cheikhTijani</sub> | **1** | 15 | <sub>Nouakchott, Mauritania</sub> |

@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/afaneh92"><img src="https://avatars.githubusercontent.com/u/5053503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afaneh92"><b>mohammad.afaneh92</b></a><br><sub>&#64;afaneh92</sub></td>
-<td align="right"><b>252</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">57</td>
 <td><sub>Amman-Jordan</sub></td>
 </tr>

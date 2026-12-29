@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;67k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;67k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GH.json">JSON</a>
 
 </div>
 
@@ -207,30 +207,30 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/doetotime"><img src="https://avatars.githubusercontent.com/u/43518001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doetotime"><b>Eden</b></a><br><sub>&#64;doetotime</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">19</td>
 <td><sub>Accra</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/eyedol"><img src="https://avatars.githubusercontent.com/u/73175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eyedol"><b>Henry Addo</b></a><br><sub>&#64;eyedol</sub></td>
-<td align="right"><b>252</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">74</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/kennydop"><img src="https://avatars.githubusercontent.com/u/66583052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennydop"><b>Patrick Offei Danso</b></a><br><sub>&#64;kennydop</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">44</td>
-<td><sub>Ghana</sub></td>
+<td><a href="https://github.com/kobbyprincee"><img src="https://avatars.githubusercontent.com/u/130059867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobbyprincee"><b>William Kwabena Akoto</b></a><br><sub>&#64;kobbyprincee</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">27</td>
+<td><sub>Accra,Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/kobbyprincee"><img src="https://avatars.githubusercontent.com/u/130059867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobbyprincee"><b>William Kwabena Akoto</b></a><br><sub>&#64;kobbyprincee</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">27</td>
-<td><sub>Accra,Ghana</sub></td>
+<td><a href="https://github.com/kennydop"><img src="https://avatars.githubusercontent.com/u/66583052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennydop"><b>Patrick Offei Danso</b></a><br><sub>&#64;kennydop</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">44</td>
+<td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -800,8 +800,8 @@
 | 166 | [Collins Nyame](https://github.com/kofinyame-py) <sub>&#64;kofinyame-py</sub> | **95** | 6 | <sub>Ghana</sub> |
 | 167 | [Barnabas Nomo](https://github.com/Kowus) <sub>&#64;Kowus</sub> | **94** | 172 | <sub>Ghana</sub> |
 | 168 | [Apungu Raymond](https://github.com/Raymond-ap) <sub>&#64;Raymond-ap</sub> | **93** | 84 | <sub>Ghana, Accra</sub> |
-| 169 | [Kofi Asare-Amankwah](https://github.com/KAsare1) <sub>&#64;KAsare1</sub> | **93** | 55 | <sub>Tema, Ghana</sub> |
-| 170 | [Wonder Kwaku Susuassey](https://github.com/Marvrog) <sub>&#64;Marvrog</sub> | **93** | 9 | <sub>Ghana</sub> |
+| 169 | [Wonder Kwaku Susuassey](https://github.com/Marvrog) <sub>&#64;Marvrog</sub> | **93** | 9 | <sub>Ghana</sub> |
+| 170 | [Kofi Asare-Amankwah](https://github.com/KAsare1) <sub>&#64;KAsare1</sub> | **92** | 55 | <sub>Tema, Ghana</sub> |
 | 171 | [Lloyd Theophilus Osabutey-Anikon](https://github.com/lloyd-theophilus) <sub>&#64;lloyd-theophilus</sub> | **92** | 37 | <sub>Accra, Ghana</sub> |
 | 172 | [Joy Ayitey](https://github.com/CharaD7) <sub>&#64;CharaD7</sub> | **91** | 351 | <sub>Ghana, Accra</sub> |
 | 173 | [Raindolf owusu](https://github.com/raindolf) <sub>&#64;raindolf</sub> | **91** | 37 | <sub>Accra,Ghana</sub> |

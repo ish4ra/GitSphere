@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/geniruphin-junior"><img src="https://avatars.githubusercontent.com/u/285590520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geniruphin-junior"><b>Ruphin Developer</b></a><br><sub>&#64;geniruphin-junior</sub></td>
-<td align="right"><b>509</b></td>
+<td align="right"><b>508</b></td>
 <td align="right">22</td>
 <td><sub>DRC,goma</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bernard-ng"><img src="https://avatars.githubusercontent.com/u/31113941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernard-ng"><b>Bernard Ngandu</b></a><br><sub>&#64;bernard-ng</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">22</td>
 <td><sub>DR Congo, Lubumbashi</sub></td>
 </tr>

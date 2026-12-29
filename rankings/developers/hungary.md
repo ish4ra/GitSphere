@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/nomiveritas"><img src="https://avatars.githubusercontent.com/u/217231639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nomiveritas"><b>MI-ÖNTUDAT: Meta Cognitive Supervisory Architecture</b></a><br><sub>&#64;nomiveritas</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">6</td>
 <td><sub>Hungary-Budapest</sub></td>
 </tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/tevelee"><img src="https://avatars.githubusercontent.com/u/443078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tevelee"><b>Laszlo Teveli</b></a><br><sub>&#64;tevelee</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">49</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>

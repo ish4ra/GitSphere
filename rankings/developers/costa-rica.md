@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CR.json">JSON</a>
 
 </div>
 
@@ -792,14 +792,14 @@
 | 158 | [Carlos Duran](https://github.com/cduran) <sub>&#64;cduran</sub> | **33** | 552 | <sub>Costa Rica</sub> |
 | 159 | [Steven Pérez Alfaro](https://github.com/stevengpa) <sub>&#64;stevengpa</sub> | **33** | 205 | <sub>Costa Rica</sub> |
 | 160 | [David Pastor](https://github.com/Davidcreador) <sub>&#64;Davidcreador</sub> | **33** | 114 | <sub>Costa Rica</sub> |
-| 161 | [Jose](https://github.com/jleiva) <sub>&#64;jleiva</sub> | **33** | 100 | <sub>SJO, Costa Rica</sub> |
-| 162 | [Fabian Sanchez](https://github.com/FabianSanchezD) <sub>&#64;FabianSanchezD</sub> | **33** | 99 | <sub>Costa Rica</sub> |
-| 163 | [Mario Arias Badila](https://github.com/TheCloneMaster) <sub>&#64;TheCloneMaster</sub> | **33** | 86 | <sub>Costa Rica</sub> |
-| 164 | [David Guevara](https://github.com/datwaft) <sub>&#64;datwaft</sub> | **33** | 58 | <sub>Costa Rica</sub> |
-| 165 | [Ale Mostajo](https://github.com/amostajo) <sub>&#64;amostajo</sub> | **33** | 34 | <sub>Costa Rica</sub> |
-| 166 | [Isaac Ramírez](https://github.com/iZackk26) <sub>&#64;iZackk26</sub> | **33** | 33 | <sub>Costa Rica</sub> |
-| 167 | [Mario Rodríguez](https://github.com/Marioriatto) <sub>&#64;Marioriatto</sub> | **33** | 13 | <sub>Cartago, Costa Rica</sub> |
-| 168 | [Anouk Rímola](https://github.com/AnoukRImola) <sub>&#64;AnoukRImola</sub> | **32** | 105 | <sub>Costa Rica</sub> |
+| 161 | [Anouk Rímola](https://github.com/AnoukRImola) <sub>&#64;AnoukRImola</sub> | **33** | 105 | <sub>Costa Rica</sub> |
+| 162 | [Jose](https://github.com/jleiva) <sub>&#64;jleiva</sub> | **33** | 100 | <sub>SJO, Costa Rica</sub> |
+| 163 | [Fabian Sanchez](https://github.com/FabianSanchezD) <sub>&#64;FabianSanchezD</sub> | **33** | 99 | <sub>Costa Rica</sub> |
+| 164 | [Mario Arias Badila](https://github.com/TheCloneMaster) <sub>&#64;TheCloneMaster</sub> | **33** | 86 | <sub>Costa Rica</sub> |
+| 165 | [David Guevara](https://github.com/datwaft) <sub>&#64;datwaft</sub> | **33** | 58 | <sub>Costa Rica</sub> |
+| 166 | [Ale Mostajo](https://github.com/amostajo) <sub>&#64;amostajo</sub> | **33** | 34 | <sub>Costa Rica</sub> |
+| 167 | [Isaac Ramírez](https://github.com/iZackk26) <sub>&#64;iZackk26</sub> | **33** | 33 | <sub>Costa Rica</sub> |
+| 168 | [Mario Rodríguez](https://github.com/Marioriatto) <sub>&#64;Marioriatto</sub> | **33** | 13 | <sub>Cartago, Costa Rica</sub> |
 | 169 | [adr!an](https://github.com/adrianvrj) <sub>&#64;adrianvrj</sub> | **32** | 90 | <sub>Costa Rica</sub> |
 | 170 | [Alejandro Sánchez](https://github.com/asanchez19) <sub>&#64;asanchez19</sub> | **32** | 42 | <sub>Costa Rica</sub> |
 | 171 | [Jonatan Chaverri](https://github.com/Jonatan-Chaverri) <sub>&#64;Jonatan-Chaverri</sub> | **32** | 29 | <sub>San Jose, Costa Rica</sub> |

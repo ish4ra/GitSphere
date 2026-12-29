@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;129k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;129k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TH.json">JSON</a>
 
 </div>
 
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoomSmart"><b>Thatchapon Unprasert</b></a><br><sub>&#64;PoomSmart</sub></td>
-<td align="right"><b>1,332</b></td>
+<td align="right"><b>1,333</b></td>
 <td align="right">369</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -563,38 +563,38 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/annibuliful"><img src="https://avatars.githubusercontent.com/u/5283709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annibuliful"><b>jarupong pajakgo</b></a><br><sub>&#64;annibuliful</sub></td>
-<td align="right"><b>266</b></td>
-<td align="right">238</td>
-<td><sub>Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/jittat"><img src="https://avatars.githubusercontent.com/u/57401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jittat"><b>Jittat Fakcharoenphol</b></a><br><sub>&#64;jittat</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">86</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/zacksiri"><img src="https://avatars.githubusercontent.com/u/134488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zacksiri"><b>Zack Siri</b></a><br><sub>&#64;zacksiri</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">53</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Nacnano"><img src="https://avatars.githubusercontent.com/u/59221274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nacnano"><b>Chotpisit Adunsehawat</b></a><br><sub>&#64;Nacnano</sub></td>
-<td align="right"><b>261</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">75</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/pallat"><img src="https://avatars.githubusercontent.com/u/7007368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pallat"><b>Pallat Anchaleechamaikorn</b></a><br><sub>&#64;pallat</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">285</td>
 <td><sub>Bangkok, Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/annibuliful"><img src="https://avatars.githubusercontent.com/u/5283709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annibuliful"><b>jarupong pajakgo</b></a><br><sub>&#64;annibuliful</sub></td>
+<td align="right"><b>259</b></td>
+<td align="right">238</td>
+<td><sub>Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -1016,7 +1016,7 @@
 | 374 | [MakhamDev](https://github.com/Ttanasart-pt) <sub>&#64;Ttanasart-pt</sub> | **83** | 33 | <sub>Thailand</sub> |
 | 375 | [nicenathapong](https://github.com/nicenathapong) <sub>&#64;nicenathapong</sub> | **83** | 25 | <sub>Thailand</sub> |
 | 376 | [Nutchaitat Tantanasuwan](https://github.com/b2nkuu) <sub>&#64;b2nkuu</sub> | **83** | 4 | <sub>Thailand</sub> |
-| 377 | [polv](https://github.com/patarapolw) <sub>&#64;patarapolw</sub> | **82** | 330 | <sub>Thailand</sub> |
+| 377 | [polv](https://github.com/patarapolw) <sub>&#64;patarapolw</sub> | **82** | 332 | <sub>Thailand</sub> |
 | 378 | [Sirawit Pratoomsuwan](https://github.com/bronystylecrazy) <sub>&#64;bronystylecrazy</sub> | **82** | 102 | <sub>Bangkok, Thailand</sub> |
 | 379 | [Florject](https://github.com/lynnmeanslight) <sub>&#64;lynnmeanslight</sub> | **82** | 37 | <sub>Bangkok</sub> |
 | 380 | [Herin Kim](https://github.com/herinkc) <sub>&#64;herinkc</sub> | **82** | 2 | <sub>Bangkok, Thailand</sub> |

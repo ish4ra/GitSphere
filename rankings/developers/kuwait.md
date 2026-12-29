@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KW.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mohamadsleiman963-maker"><img src="https://avatars.githubusercontent.com/u/307889473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamadsleiman963-maker"><b>Med963</b></a><br><sub>&#64;mohamadsleiman963-maker</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">0</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -847,7 +847,7 @@
 | 213 | [jamal xcode](https://github.com/jamalxcode) <sub>&#64;jamalxcode</sub> | **6** | 67 | <sub>Kuwait</sub> |
 | 214 | [Fatima](https://github.com/codewithfatima) <sub>&#64;codewithfatima</sub> | **6** | 66 | <sub>Kuwait</sub> |
 | 215 | [Naeemul Islam](https://github.com/naeemul-online) <sub>&#64;naeemul-online</sub> | **6** | 65 | <sub>Kuwait</sub> |
-| 216 | [Dave](https://github.com/daverbj) <sub>&#64;daverbj</sub> | **6** | 58 | <sub>Kuwait</sub> |
+| 216 | [Dave](https://github.com/daverbj) <sub>&#64;daverbj</sub> | **6** | 59 | <sub>Kuwait</sub> |
 | 217 | [Nishant Panchal](https://github.com/nishantpanchal24) <sub>&#64;nishantpanchal24</sub> | **6** | 41 | <sub>Kuwait</sub> |
 | 218 | [Saah](https://github.com/SaahilSabu) <sub>&#64;SaahilSabu</sub> | **6** | 34 | <sub>Kuwait</sub> |
 | 219 | [Shanza Batool](https://github.com/shanza-batool524) <sub>&#64;shanza-batool524</sub> | **6** | 26 | <sub>Kuwait</sub> |

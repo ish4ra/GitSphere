@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;462k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;461k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MY.json">JSON</a>
 
 </div>
 
@@ -53,15 +53,6 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/azaharizaman"><img src="https://avatars.githubusercontent.com/u/117408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azaharizaman"><b>Azahari Zaman</b></a><br><sub>&#64;azaharizaman · 41 followers</sub></td>
-<td align="right"><b>8,841</b></td>
-<td align="right">7,911</td>
-<td align="right">542</td>
-<td align="right">21</td>
-<td align="right">266</td>
-</tr>
-<tr>
-<td align="right">5</td>
 <td><a href="https://github.com/afandiazmi"><img src="https://avatars.githubusercontent.com/u/55932567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afandiazmi"><b>Afandi Azmi</b></a><br><sub>&#64;afandiazmi · 29 followers</sub></td>
 <td align="right"><b>8,294</b></td>
 <td align="right">8,256</td>
@@ -70,7 +61,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">5</td>
 <td><a href="https://github.com/AqwamCreates"><img src="https://avatars.githubusercontent.com/u/67371914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AqwamCreates"><b>Aqwam Harish Aiman</b></a><br><sub>&#64;AqwamCreates · 11 followers</sub></td>
 <td align="right"><b>8,044</b></td>
 <td align="right">8,033</td>
@@ -79,7 +70,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syarief02"><b>Syarief Azman</b></a><br><sub>&#64;syarief02 · 482 followers</sub></td>
 <td align="right"><b>7,836</b></td>
 <td align="right">7,813</td>
@@ -88,7 +79,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/aimanmalib"><img src="https://avatars.githubusercontent.com/u/84276911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimanmalib"><b>Aiman Malib</b></a><br><sub>&#64;aimanmalib · 5 followers</sub></td>
 <td align="right"><b>7,678</b></td>
 <td align="right">7,326</td>
@@ -97,13 +88,22 @@
 <td align="right">55</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/Tirsvad"><img src="https://avatars.githubusercontent.com/u/1462557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tirsvad"><b>Jens Tirsvad Nielsen</b></a><br><sub>&#64;Tirsvad · 5 followers</sub></td>
 <td align="right"><b>7,673</b></td>
 <td align="right">6,664</td>
 <td align="right">472</td>
 <td align="right">105</td>
 <td align="right">402</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/azaharizaman"><img src="https://avatars.githubusercontent.com/u/117408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azaharizaman"><b>Azahari Zaman</b></a><br><sub>&#64;azaharizaman · 41 followers</sub></td>
+<td align="right"><b>7,656</b></td>
+<td align="right">6,724</td>
+<td align="right">556</td>
+<td align="right">9</td>
+<td align="right">266</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -351,11 +351,11 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/pyhoon"><img src="https://avatars.githubusercontent.com/u/20526693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pyhoon"><b>Poon Yip Hoon (Aeric)</b></a><br><sub>&#64;pyhoon · 68 followers</sub></td>
-<td align="right"><b>2,519</b></td>
-<td align="right">2,430</td>
-<td align="right">16</td>
+<td align="right"><b>2,589</b></td>
+<td align="right">2,501</td>
+<td align="right">18</td>
 <td align="right">1</td>
-<td align="right">9</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -1363,14 +1363,14 @@
 | 511 | [Dada Khalandar](https://github.com/Syammed2429) <sub>&#64;Syammed2429</sub> | **120** | 116 | 0 | 0 | 0 |
 | 512 | [Jawish Hameed](https://github.com/jawish) <sub>&#64;jawish</sub> | **120** | 111 | 4 | 0 | 0 |
 | 513 | [Shoon Kit](https://github.com/limshoonkit) <sub>&#64;limshoonkit</sub> | **120** | 103 | 1 | 0 | 7 |
-| 514 | [Syahrin Seth](https://github.com/syahrinseth) <sub>&#64;syahrinseth</sub> | **119** | 114 | 0 | 0 | 0 |
-| 515 | [Mian Saleem](https://github.com/MianSaleem) <sub>&#64;MianSaleem</sub> | **118** | 108 | 3 | 0 | 0 |
-| 516 | [Philip Khor](https://github.com/philip-khor) <sub>&#64;philip-khor</sub> | **117** | 102 | 12 | 0 | 1 |
-| 517 | [Al.](https://github.com/al-the) <sub>&#64;al-the</sub> | **117** | 75 | 17 | 0 | 0 |
-| 518 | [HelloMostafa](https://github.com/Mostafa-Anwar-Sagor) <sub>&#64;Mostafa-Anwar-Sagor</sub> | **116** | 102 | 0 | 0 | 0 |
-| 519 | [Ymeer](https://github.com/AmeerFaisalAdanan) <sub>&#64;AmeerFaisalAdanan</sub> | **116** | 86 | 18 | 0 | 5 |
-| 520 | [Raziman Mahathir](https://github.com/raziman18) <sub>&#64;raziman18</sub> | **115** | 96 | 15 | 0 | 0 |
-| 521 | [Kamal Mustafa](https://github.com/k4ml) <sub>&#64;k4ml</sub> | **115** | 84 | 8 | 3 | 3 |
+| 514 | [Kamal Mustafa](https://github.com/k4ml) <sub>&#64;k4ml</sub> | **120** | 86 | 9 | 3 | 4 |
+| 515 | [Syahrin Seth](https://github.com/syahrinseth) <sub>&#64;syahrinseth</sub> | **119** | 114 | 0 | 0 | 0 |
+| 516 | [Mian Saleem](https://github.com/MianSaleem) <sub>&#64;MianSaleem</sub> | **118** | 108 | 3 | 0 | 0 |
+| 517 | [Philip Khor](https://github.com/philip-khor) <sub>&#64;philip-khor</sub> | **117** | 102 | 12 | 0 | 1 |
+| 518 | [Al.](https://github.com/al-the) <sub>&#64;al-the</sub> | **117** | 75 | 17 | 0 | 0 |
+| 519 | [HelloMostafa](https://github.com/Mostafa-Anwar-Sagor) <sub>&#64;Mostafa-Anwar-Sagor</sub> | **116** | 102 | 0 | 0 | 0 |
+| 520 | [Ymeer](https://github.com/AmeerFaisalAdanan) <sub>&#64;AmeerFaisalAdanan</sub> | **116** | 86 | 18 | 0 | 5 |
+| 521 | [Raziman Mahathir](https://github.com/raziman18) <sub>&#64;raziman18</sub> | **115** | 96 | 15 | 0 | 0 |
 | 522 | [Kazuo Kashima](https://github.com/k4200) <sub>&#64;k4200</sub> | **115** | 80 | 29 | 0 | 4 |
 | 523 | [Low Kian Seong](https://github.com/lowks) <sub>&#64;lowks</sub> | **115** | 78 | 21 | 0 | 10 |
 | 524 | [Muhammad Norzariman Razari](https://github.com/shiburagi) <sub>&#64;shiburagi</sub> | **115** | 76 | 32 | 4 | 0 |
@@ -1893,7 +1893,7 @@
 | 5 | [Shahmir Varqha](https://github.com/Light2Dark) <sub>&#64;Light2Dark</sub> | **528** | #43 |
 | 6 | [cheeyanglee](https://github.com/cheeyanglee) <sub>&#64;cheeyanglee</sub> | **168** | #248 |
 | 7 | [Mohammed Yasin](https://github.com/Y-T-G) <sub>&#64;Y-T-G</sub> | **106** | #146 |
-| 8 | [Jens Tirsvad Nielsen](https://github.com/Tirsvad) <sub>&#64;Tirsvad</sub> | **105** | #9 |
+| 8 | [Jens Tirsvad Nielsen](https://github.com/Tirsvad) <sub>&#64;Tirsvad</sub> | **105** | #8 |
 | 9 | [Harisfazillah Jamel](https://github.com/linuxmalaysia) <sub>&#64;linuxmalaysia</sub> | **96** | #15 |
 | 10 | [Zulfikar Muhamad](https://github.com/zul-m) <sub>&#64;zul-m</sub> | **93** | #158 |
 
@@ -1907,9 +1907,9 @@
 | 🥇 | [wms2537](https://github.com/wms2537) <sub>&#64;wms2537</sub> | **607** | #21 |
 | 🥈 | [Season Saw](https://github.com/season179) <sub>&#64;season179</sub> | **542** | #16 |
 | 🥉 | [Tan Yong Sheng](https://github.com/tan-yong-sheng) <sub>&#64;tan-yong-sheng</sub> | **433** | #23 |
-| 4 | [Jens Tirsvad Nielsen](https://github.com/Tirsvad) <sub>&#64;Tirsvad</sub> | **402** | #9 |
+| 4 | [Jens Tirsvad Nielsen](https://github.com/Tirsvad) <sub>&#64;Tirsvad</sub> | **402** | #8 |
 | 5 | [WJH](https://github.com/wongjiahau) <sub>&#64;wongjiahau</sub> | **308** | #27 |
-| 6 | [Azahari Zaman](https://github.com/azaharizaman) <sub>&#64;azaharizaman</sub> | **266** | #4 |
+| 6 | [Azahari Zaman](https://github.com/azaharizaman) <sub>&#64;azaharizaman</sub> | **266** | #9 |
 | 7 | [Khairi Adnan](https://github.com/mkhairi) <sub>&#64;mkhairi</sub> | **232** | #69 |
 | 8 | [Ariff Azman](https://github.com/opariffazman) <sub>&#64;opariffazman</sub> | **188** | #28 |
 | 9 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **174** | #24 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,391 of 2,496 discovered developers (1,105 awaiting measurement).
+- **Measured:** 1,391 of 2,497 discovered developers (1,106 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

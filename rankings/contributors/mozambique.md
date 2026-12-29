@@ -152,21 +152,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/renzi-fidele-frontend"><img src="https://avatars.githubusercontent.com/u/101146092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renzi-fidele-frontend"><b>Renzi Fidele</b></a><br><sub>&#64;renzi-fidele-frontend · 8 followers</sub></td>
+<td align="right"><b>789</b></td>
+<td align="right">769</td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/rnrnshn"><img src="https://avatars.githubusercontent.com/u/26844915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rnrnshn"><b>rurushu</b></a><br><sub>&#64;rnrnshn · 59 followers</sub></td>
 <td align="right"><b>731</b></td>
 <td align="right">608</td>
 <td align="right">74</td>
 <td align="right">0</td>
 <td align="right">35</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/renzi-fidele-frontend"><img src="https://avatars.githubusercontent.com/u/101146092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renzi-fidele-frontend"><b>Renzi Fidele</b></a><br><sub>&#64;renzi-fidele-frontend · 8 followers</sub></td>
-<td align="right"><b>690</b></td>
-<td align="right">671</td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">17</td>

@@ -775,12 +775,12 @@
 | 141 | [Mikhael Santos Fernández](https://github.com/Mikhael1729) <sub>&#64;Mikhael1729</sub> | **40** | 63 | <sub>Santo Domingo, República Domini…</sub> |
 | 142 | [Willian](https://github.com/Willianwt2000) <sub>&#64;Willianwt2000</sub> | **40** | 50 | <sub>Dominican Republic</sub> |
 | 143 | [Melanie Meléndez](https://github.com/MelanieRD) <sub>&#64;MelanieRD</sub> | **40** | 37 | <sub>República Dominicana</sub> |
-| 144 | [Samuel de la Cruz Guillermo](https://github.com/samueldlacruz) <sub>&#64;samueldlacruz</sub> | **40** | 23 | <sub>Dominican Republic</sub> |
-| 145 | [Alejandro Beltre](https://github.com/AlejandroBeltre) <sub>&#64;AlejandroBeltre</sub> | **40** | 6 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 146 | [JoseAbel](https://github.com/jose-Abel) <sub>&#64;jose-Abel</sub> | **39** | 97 | <sub>Dominican Republic</sub> |
-| 147 | [Samuel David De La Cruz](https://github.com/samueldaviddelacruz) <sub>&#64;samueldaviddelacruz</sub> | **39** | 77 | <sub>Dominican Republic</sub> |
-| 148 | [Jean Carlos Reyes Encarnación](https://github.com/Z3r0J) <sub>&#64;Z3r0J</sub> | **39** | 60 | <sub>Dominican Republic</sub> |
-| 149 | [Jean Calderon](https://github.com/caribbeansc) <sub>&#64;caribbeansc</sub> | **39** | 23 | <sub>Dominican Republic</sub> |
+| 144 | [Jean Calderon](https://github.com/caribbeansc) <sub>&#64;caribbeansc</sub> | **40** | 23 | <sub>Dominican Republic</sub> |
+| 145 | [Samuel de la Cruz Guillermo](https://github.com/samueldlacruz) <sub>&#64;samueldlacruz</sub> | **40** | 23 | <sub>Dominican Republic</sub> |
+| 146 | [Alejandro Beltre](https://github.com/AlejandroBeltre) <sub>&#64;AlejandroBeltre</sub> | **40** | 6 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 147 | [JoseAbel](https://github.com/jose-Abel) <sub>&#64;jose-Abel</sub> | **39** | 97 | <sub>Dominican Republic</sub> |
+| 148 | [Samuel David De La Cruz](https://github.com/samueldaviddelacruz) <sub>&#64;samueldaviddelacruz</sub> | **39** | 77 | <sub>Dominican Republic</sub> |
+| 149 | [Jean Carlos Reyes Encarnación](https://github.com/Z3r0J) <sub>&#64;Z3r0J</sub> | **39** | 60 | <sub>Dominican Republic</sub> |
 | 150 | [William Marcel Cabrera Santana](https://github.com/williamcabrera4) <sub>&#64;williamcabrera4</sub> | **39** | 18 | <sub>Dominican Republic</sub> |
 | 151 | [Edward Brito Diaz](https://github.com/Edwardb11) <sub>&#64;Edwardb11</sub> | **38** | 82 | <sub>Cutupu, La Vega, Dominican Repu…</sub> |
 | 152 | [Cristal Tavárez](https://github.com/CristalpyC) <sub>&#64;CristalpyC</sub> | **38** | 35 | <sub>Dominican Republic</sub> |
@@ -868,7 +868,7 @@
 | 234 | [intellisys](https://github.com/intellisys) <sub>&#64;intellisys</sub> | **27** | 3 | <sub>Santiago De Los Caballeros, Dom…</sub> |
 | 235 | [Raffy Rodriguez](https://github.com/RaffyRod) <sub>&#64;RaffyRod</sub> | **26** | 141 | <sub>Dominican Republic</sub> |
 | 236 | [Miguel](https://github.com/miguel550) <sub>&#64;miguel550</sub> | **26** | 105 | <sub>Dominican Republic</sub> |
-| 237 | [Fermin Perdomo](https://github.com/masterfermin02) <sub>&#64;masterfermin02</sub> | **26** | 86 | <sub>Dominican Republic</sub> |
+| 237 | [Fermin Perdomo](https://github.com/masterfermin02) <sub>&#64;masterfermin02</sub> | **26** | 91 | <sub>Dominican Republic</sub> |
 | 238 | [Commander of Israel: Reyo / Reynald R.](https://github.com/soyReynald) <sub>&#64;soyReynald</sub> | **26** | 77 | <sub>Dominican Republic</sub> |
 | 239 | [César Darinel Ortiz](https://github.com/cesardarinel) <sub>&#64;cesardarinel</sub> | **26** | 57 | <sub>Santiago, República Dominicana</sub> |
 | 240 | [Francisco Payés](https://github.com/fxisco) <sub>&#64;fxisco</sub> | **26** | 38 | <sub>Santiago, Dominican Republic</sub> |

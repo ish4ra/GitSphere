@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Fuzzworth"><img src="https://avatars.githubusercontent.com/u/6101893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fuzzworth"><b>Nyangasi Mhozya</b></a><br><sub>&#64;Fuzzworth</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">47</td>
 <td><sub>Botswana</sub></td>
 </tr>
@@ -1318,9 +1318,9 @@
 | 668 | [SkottK](https://github.com/KaboSekoto) <sub>&#64;KaboSekoto</sub> | **0** | 16 | <sub>Francistown</sub> |
 | 669 | [SONYONO](https://github.com/sonyono) <sub>&#64;sonyono</sub> | **0** | 16 | <sub>Botswana</sub> |
 | 670 | [TueloNtlotlang](https://github.com/TueloNtlotlang) <sub>&#64;TueloNtlotlang</sub> | **0** | 16 | <sub>Botswana, Africa</sub> |
-| 671 | [Mr. Oats , Unotjari](https://github.com/Kautja) <sub>&#64;Kautja</sub> | **0** | 14 | <sub>Gaborone, Botswana</sub> |
-| 672 | [samdev](https://github.com/samdevbw) <sub>&#64;samdevbw</sub> | **0** | 14 | <sub>Gaborone,Botswana</sub> |
-| 673 | [th3m8a](https://github.com/th3m8a) <sub>&#64;th3m8a</sub> | **0** | 14 | <sub>Botswana</sub> |
+| 671 | [th3m8a](https://github.com/th3m8a) <sub>&#64;th3m8a</sub> | **0** | 15 | <sub>Botswana</sub> |
+| 672 | [Mr. Oats , Unotjari](https://github.com/Kautja) <sub>&#64;Kautja</sub> | **0** | 14 | <sub>Gaborone, Botswana</sub> |
+| 673 | [samdev](https://github.com/samdevbw) <sub>&#64;samdevbw</sub> | **0** | 14 | <sub>Gaborone,Botswana</sub> |
 | 674 | [Onkemetse Khavara](https://github.com/Yasuke1711) <sub>&#64;Yasuke1711</sub> | **0** | 14 | <sub>Francistown, Botswana</sub> |
 | 675 | [Karabo Motlaleselelo](https://github.com/Skaramot) <sub>&#64;Skaramot</sub> | **0** | 13 | <sub>Botswana</sub> |
 | 676 | [Paschal Mosupi](https://github.com/spocha27) <sub>&#64;spocha27</sub> | **0** | 13 | <sub>GABORONE, BOTSWANA</sub> |

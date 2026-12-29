@@ -954,12 +954,12 @@
 | 312 | [Ahmed Shaamil](https://github.com/Enxyphered) <sub>&#64;Enxyphered</sub> | **1** | 11 | <sub>Maldives</sub> |
 | 313 | [Ismaeel.MI](https://github.com/LEH004) <sub>&#64;LEH004</sub> | **1** | 11 | <sub>Maldives</sub> |
 | 314 | [Anoo555](https://github.com/Anoo555) <sub>&#64;Anoo555</sub> | **1** | 10 | <sub>Maldives</sub> |
-| 315 | [Ayaal Ali](https://github.com/ayol377) <sub>&#64;ayol377</sub> | **1** | 10 | <sub>Maldives</sub> |
-| 316 | [ahmed shifau](https://github.com/chipaau) <sub>&#64;chipaau</sub> | **1** | 10 | <sub>Maldives</sub> |
-| 317 | [Shaffan](https://github.com/shaffan09) <sub>&#64;shaffan09</sub> | **1** | 10 | <sub>Maldives</sub> |
-| 318 | [Bucha Ajmal](https://github.com/buchajmal) <sub>&#64;buchajmal</sub> | **1** | 9 | <sub>Male&#39;, Maldives</sub> |
-| 319 | [Hazum](https://github.com/Hazum) <sub>&#64;Hazum</sub> | **1** | 9 | <sub>Maldives</sub> |
-| 320 | [serialkiller123](https://github.com/serialkiller123) <sub>&#64;serialkiller123</sub> | **1** | 9 | <sub>Maldives</sub> |
+| 315 | [ahmed shifau](https://github.com/chipaau) <sub>&#64;chipaau</sub> | **1** | 10 | <sub>Maldives</sub> |
+| 316 | [Shaffan](https://github.com/shaffan09) <sub>&#64;shaffan09</sub> | **1** | 10 | <sub>Maldives</sub> |
+| 317 | [Bucha Ajmal](https://github.com/buchajmal) <sub>&#64;buchajmal</sub> | **1** | 9 | <sub>Male&#39;, Maldives</sub> |
+| 318 | [Hazum](https://github.com/Hazum) <sub>&#64;Hazum</sub> | **1** | 9 | <sub>Maldives</sub> |
+| 319 | [serialkiller123](https://github.com/serialkiller123) <sub>&#64;serialkiller123</sub> | **1** | 9 | <sub>Maldives</sub> |
+| 320 | [Ayaal Ali](https://github.com/ayol377) <sub>&#64;ayol377</sub> | **1** | 8 | <sub>Maldives</sub> |
 | 321 | [Nonnish](https://github.com/nonnish) <sub>&#64;nonnish</sub> | **1** | 8 | <sub>Maldives</sub> |
 | 322 | [Alex Ha](https://github.com/SolidOcelot) <sub>&#64;SolidOcelot</sub> | **1** | 8 | <sub>Preferably the Maldives</sub> |
 | 323 | [Alyaan Hussain](https://github.com/alyaanhussain1784-dev) <sub>&#64;alyaanhussain1784-dev</sub> | **1** | 7 | <sub>Maldives</sub> |

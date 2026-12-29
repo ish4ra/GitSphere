@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TG.json">JSON</a>
 
 </div>
 
@@ -1648,14 +1648,14 @@
 | 990 | [Elolo Kobana](https://github.com/Elolovi) <sub>&#64;Elolovi</sub> | **0** | 4 | <sub>Lome Togo</sub> |
 | 991 | [AGBONAGBAN ajowavi](https://github.com/eyram-dona) <sub>&#64;eyram-dona</sub> | **0** | 4 | <sub>TOGO/LOME</sub> |
 | 992 | [Fabrice AMOUDJI](https://github.com/fabreamoudji-dev) <sub>&#64;fabreamoudji-dev</sub> | **0** | 4 | <sub>Lomé, Togo</sub> |
-| 993 | [Gahlottech](https://github.com/Gahlottech) <sub>&#64;Gahlottech</sub> | **0** | 4 | <sub>kara</sub> |
-| 994 | [Ghislain Ghikad](https://github.com/Ghikad) <sub>&#64;Ghikad</sub> | **0** | 4 | <sub>Togo</sub> |
-| 995 | [gianni](https://github.com/giannloic16) <sub>&#64;giannloic16</sub> | **0** | 4 | <sub>Lomé,Togo</sub> |
-| 996 | [Kodjo Godwin Bada](https://github.com/godwinbada) <sub>&#64;godwinbada</sub> | **0** | 4 | <sub>Lomé, Togo</sub> |
-| 997 | [Koffi Gilles-jicel APEDOHO](https://github.com/GSS-org) <sub>&#64;GSS-org</sub> | **0** | 4 | <sub>tsévié-togo</sub> |
-| 998 | [Paenéach Hoover](https://github.com/hoover-dev) <sub>&#64;hoover-dev</sub> | **0** | 4 | <sub>Lomé, Togo</sub> |
-| 999 | [Jf&#95;Régis PIGNAN](https://github.com/Jfpignan) <sub>&#64;Jfpignan</sub> | **0** | 4 | <sub>lomé &#124; TOGO</sub> |
-| 1000 | [jonahkalu996-ship-it](https://github.com/jonahkalu996-ship-it) <sub>&#64;jonahkalu996-ship-it</sub> | **0** | 4 | <sub>Togo</sub> |
+| 993 | [GADZIDE Komi Joël](https://github.com/gadzide-joel) <sub>&#64;gadzide-joel</sub> | **0** | 4 | <sub>Lomé-Togo</sub> |
+| 994 | [Gahlottech](https://github.com/Gahlottech) <sub>&#64;Gahlottech</sub> | **0** | 4 | <sub>kara</sub> |
+| 995 | [Ghislain Ghikad](https://github.com/Ghikad) <sub>&#64;Ghikad</sub> | **0** | 4 | <sub>Togo</sub> |
+| 996 | [gianni](https://github.com/giannloic16) <sub>&#64;giannloic16</sub> | **0** | 4 | <sub>Lomé,Togo</sub> |
+| 997 | [Kodjo Godwin Bada](https://github.com/godwinbada) <sub>&#64;godwinbada</sub> | **0** | 4 | <sub>Lomé, Togo</sub> |
+| 998 | [Koffi Gilles-jicel APEDOHO](https://github.com/GSS-org) <sub>&#64;GSS-org</sub> | **0** | 4 | <sub>tsévié-togo</sub> |
+| 999 | [Paenéach Hoover](https://github.com/hoover-dev) <sub>&#64;hoover-dev</sub> | **0** | 4 | <sub>Lomé, Togo</sub> |
+| 1000 | [Jf&#95;Régis PIGNAN](https://github.com/Jfpignan) <sub>&#64;Jfpignan</sub> | **0** | 4 | <sub>lomé &#124; TOGO</sub> |
 
 </details>
 
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Lomé | 344 | ████████ | #2 <a href="https://github.com/mayonorris">&#64;mayonorris</a> |
-| Lomé-Togo | 93 | ██▏ | #4 <a href="https://github.com/kpidiba">&#64;kpidiba</a> |
+| Lomé-Togo | 94 | ██▏ | #4 <a href="https://github.com/kpidiba">&#64;kpidiba</a> |
 | Lome | 56 | █▎ | #23 <a href="https://github.com/agnilondapakou">&#64;agnilondapakou</a> |
 | Lome-Togo | 42 | █ | #27 <a href="https://github.com/hezouBeke">&#64;hezouBeke</a> |
 | Lomé - Togo | 42 | █ | #56 <a href="https://github.com/lamiye19">&#64;lamiye19</a> |

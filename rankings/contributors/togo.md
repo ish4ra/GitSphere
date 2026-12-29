@@ -1077,8 +1077,8 @@
 | 241 | [HOUNKPATI K. G. GODWAY](https://github.com/devflowws) <sub>&#64;devflowws</sub> | **76** | 56 | 3 | 0 | 0 |
 | 242 | [Camille Abakta](https://github.com/camilleabakta) <sub>&#64;camilleabakta</sub> | **74** | 69 | 0 | 0 | 0 |
 | 243 | [AWOUGNO Kofi Yosua](https://github.com/awougno-kofi-josue) <sub>&#64;awougno-kofi-josue</sub> | **74** | 65 | 0 | 0 | 0 |
-| 244 | [El-sayed GBADAMASSI](https://github.com/Ls4yed) <sub>&#64;Ls4yed</sub> | **73** | 71 | 0 | 0 | 0 |
-| 245 | [Philippe Coder](https://github.com/Philippe-Coder) <sub>&#64;Philippe-Coder</sub> | **73** | 63 | 0 | 0 | 0 |
+| 244 | [Philippe Coder](https://github.com/Philippe-Coder) <sub>&#64;Philippe-Coder</sub> | **74** | 64 | 0 | 0 | 0 |
+| 245 | [El-sayed GBADAMASSI](https://github.com/Ls4yed) <sub>&#64;Ls4yed</sub> | **73** | 71 | 0 | 0 | 0 |
 | 246 | [Eli](https://github.com/Awoesso) <sub>&#64;Awoesso</sub> | **73** | 60 | 0 | 0 | 0 |
 | 247 | [NYXORA.DEV](https://github.com/mariama-hash) <sub>&#64;mariama-hash</sub> | **73** | 58 | 1 | 1 | 0 |
 | 248 | [FawazDev](https://github.com/fawazdopo934-ctrl) <sub>&#64;fawazdopo934-ctrl</sub> | **73** | 49 | 0 | 0 | 0 |
@@ -1095,10 +1095,10 @@
 | 251 | [Hervé KAKPO](https://github.com/argherve) <sub>&#64;argherve</sub> | **70** | 62 | 1 | 0 | 0 |
 | 252 | [Diyanatou OURO-M&#39;BON](https://github.com/Diyanatou) <sub>&#64;Diyanatou</sub> | **70** | 61 | 2 | 1 | 0 |
 | 253 | [Jacques Wemegan](https://github.com/kokoulittle) <sub>&#64;kokoulittle</sub> | **70** | 59 | 5 | 0 | 0 |
-| 254 | [ZIACH 1945](https://github.com/djabliameizafredy-a11y) <sub>&#64;djabliameizafredy-a11y</sub> | **70** | 47 | 6 | 0 | 0 |
-| 255 | [ATSOU Kodjo Hubert](https://github.com/Hubert0010) <sub>&#64;Hubert0010</sub> | **69** | 31 | 0 | 0 | 0 |
-| 256 | [Samuel Kpassegna](https://github.com/skpassegna) <sub>&#64;skpassegna</sub> | **69** | 5 | 0 | 0 | 0 |
-| 257 | [Amenson](https://github.com/Amenson) <sub>&#64;Amenson</sub> | **68** | 51 | 1 | 0 | 0 |
+| 254 | [Amenson](https://github.com/Amenson) <sub>&#64;Amenson</sub> | **70** | 52 | 1 | 0 | 0 |
+| 255 | [ZIACH 1945](https://github.com/djabliameizafredy-a11y) <sub>&#64;djabliameizafredy-a11y</sub> | **70** | 47 | 6 | 0 | 0 |
+| 256 | [ATSOU Kodjo Hubert](https://github.com/Hubert0010) <sub>&#64;Hubert0010</sub> | **69** | 31 | 0 | 0 | 0 |
+| 257 | [Samuel Kpassegna](https://github.com/skpassegna) <sub>&#64;skpassegna</sub> | **69** | 5 | 0 | 0 | 0 |
 | 258 | [Adeth](https://github.com/SethAdeth) <sub>&#64;SethAdeth</sub> | **67** | 55 | 5 | 1 | 0 |
 | 259 | [phosphataz](https://github.com/phosphataz) <sub>&#64;phosphataz</sub> | **67** | 40 | 27 | 0 | 0 |
 | 260 | [FleuryTheGodDev](https://github.com/Fleury99) <sub>&#64;Fleury99</sub> | **66** | 55 | 0 | 0 | 0 |

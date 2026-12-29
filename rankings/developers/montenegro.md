@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ME.json">JSON</a>
 
 </div>
 
@@ -1057,8 +1057,8 @@
 | 415 | [Roman Maslennikov](https://github.com/Xaaalera) <sub>&#64;Xaaalera</sub> | **3** | 37 | <sub>Montenegro</sub> |
 | 416 | [Elena](https://github.com/elenadanchenkomn) <sub>&#64;elenadanchenkomn</sub> | **3** | 35 | <sub>Montenegro , Bar</sub> |
 | 417 | [Dmitry Baklanov](https://github.com/Vilzz) <sub>&#64;Vilzz</sub> | **3** | 35 | <sub>Budva, Montenegro</sub> |
-| 418 | [Jasmin Luka](https://github.com/jasminluka) <sub>&#64;jasminluka</sub> | **3** | 34 | <sub>Montenegro</sub> |
-| 419 | [Yuriy Samoilenko](https://github.com/Yuriy-Sam) <sub>&#64;Yuriy-Sam</sub> | **3** | 34 | <sub>Montenegro</sub> |
+| 418 | [Yuriy Samoilenko](https://github.com/Yuriy-Sam) <sub>&#64;Yuriy-Sam</sub> | **3** | 35 | <sub>Montenegro</sub> |
+| 419 | [Jasmin Luka](https://github.com/jasminluka) <sub>&#64;jasminluka</sub> | **3** | 34 | <sub>Montenegro</sub> |
 | 420 | [Ivan Perovic](https://github.com/ivcp) <sub>&#64;ivcp</sub> | **3** | 33 | <sub>Montenegro</sub> |
 | 421 | [Sergio Kondratiuk](https://github.com/GattyGamaun) <sub>&#64;GattyGamaun</sub> | **3** | 32 | <sub>Montenegro</sub> |
 | 422 | [khavronsky](https://github.com/Khavronsky) <sub>&#64;Khavronsky</sub> | **3** | 28 | <sub>Montenegro</sub> |

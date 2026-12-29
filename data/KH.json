@@ -5,7 +5,7 @@
 "country": {"code":"KH","name":"Cambodia","slug":"cambodia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":42,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":53,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":42,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":56,"terms":174,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjY2Njg5NTE=","name":"react-native-raw-bottom-sheet","nameWithOwner":"nysamnang/react-native-raw-bottom-sheet","url":"https://github.com/nysamnang/react-native-raw-bottom-sheet","description":"Add Your Own Component To Bottom Sheet Whatever You Want (Android and iOS)","stars":1203,"forks":190,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2019-01-20T14:12:34Z","pushedAt":"2024-05-02T04:21:59Z","archived":false,"owner":{"login":"nysamnang","name":"NY Samnang","type":"User","url":"https://github.com/nysamnang","location":"Phnom Penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"R_kgDOGnj9pg","name":"storypad","nameWithOwner":"theachoem/storypad","url":"https://github.com/theachoem/storypad","description":"An open source diary & journal app with over 100k downloads 🪴","stars":1074,"forks":141,"primaryLanguage":"Dart","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-01-03T16:59:26Z","pushedAt":"2026-12-25T04:37:47Z","archived":false,"owner":{"login":"theachoem","name":"Thea Choem","type":"User","url":"https://github.com/theachoem","location":"Phnom Penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-22"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOIWXWFQ","name":"react-tailwind-calendar","nameWithOwner":"Chensokheng/react-tailwind-calendar","url":"https://github.com/Chensokheng/react-tailwind-calendar","description":null,"stars":42,"forks":11,"primaryLanguage":"JavaScript","license":null,"createdAt":"2022-11-01T08:20:33Z","pushedAt":"2022-11-02T04:16:45Z","archived":false,"owner":{"login":"Chensokheng","name":"Chensokheng","type":"User","url":"https://github.com/Chensokheng","location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOMq3hOw","name":"vocal","nameWithOwner":"seanghay/vocal","url":"https://github.com/seanghay/vocal","description":"A vocal source separation","stars":42,"forks":5,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2024-08-31T09:29:18Z","pushedAt":"2025-02-02T09:33:42Z","archived":false,"owner":{"login":"seanghay","name":"Seanghay Yath","type":"User","url":"https://github.com/seanghay","location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "78578e034e9a5ac6",
-"updatedAt": "2026-12-29T18:39:14.964Z",
+"contentHash": "dadcf9e885f7db79",
+"updatedAt": "2026-12-29T20:07:20.752Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-29T18:39:14.964Z"
+"generatedAt": "2026-12-29T20:07:20.752Z"
 }

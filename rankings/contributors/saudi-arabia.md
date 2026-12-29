@@ -950,21 +950,21 @@
 | 114 | [Hossam Haggag](https://github.com/HosHaggag) <sub>&#64;HosHaggag</sub> | **461** | 450 | 8 | 0 | 0 |
 | 115 | [Abdulrahman Albeladi](https://github.com/Abdulrahman-Albeladi) <sub>&#64;Abdulrahman-Albeladi</sub> | **451** | 417 | 1 | 0 | 4 |
 | 116 | [Thamer Al-Gahtani](https://github.com/notthamer) <sub>&#64;notthamer</sub> | **450** | 444 | 1 | 0 | 0 |
-| 117 | [Loymdayddaud](https://github.com/TheGiraffe3) <sub>&#64;TheGiraffe3</sub> | **446** | 241 | 87 | 69 | 20 |
-| 118 | [Eman Shahid](https://github.com/Syeda-Eman) <sub>&#64;Syeda-Eman</sub> | **443** | 421 | 0 | 0 | 0 |
-| 119 | [Tariq Jandaly](https://github.com/TariqJandaly) <sub>&#64;TariqJandaly</sub> | **439** | 367 | 52 | 2 | 0 |
-| 120 | [Fahad Hossain](https://github.com/fahad1420) <sub>&#64;fahad1420</sub> | **438** | 408 | 0 | 0 | 0 |
-| 121 | [Alaa Abdu Saleh Alawdi](https://github.com/ALaaAlawdi) <sub>&#64;ALaaAlawdi</sub> | **436** | 371 | 44 | 0 | 0 |
-| 122 | [ALJAZY](https://github.com/aljazikb) <sub>&#64;aljazikb</sub> | **433** | 365 | 2 | 0 | 0 |
-| 123 | [Mohammed Zayan](https://github.com/zayanit) <sub>&#64;zayanit</sub> | **428** | 336 | 91 | 0 | 0 |
-| 124 | [Sami](https://github.com/Samix2026) <sub>&#64;Samix2026</sub> | **426** | 306 | 65 | 2 | 20 |
-| 125 | [Hassan Jameel Ahmed](https://github.com/HassanJamel) <sub>&#64;HassanJamel</sub> | **425** | 350 | 0 | 0 | 1 |
-| 126 | [Ali Habibullah](https://github.com/ALLIA12) <sub>&#64;ALLIA12</sub> | **421** | 414 | 1 | 3 | 0 |
-| 127 | [Hamad Alaslani](https://github.com/HamadSMA) <sub>&#64;HamadSMA</sub> | **420** | 411 | 0 | 0 | 0 |
-| 128 | [Hamoud Alshammari](https://github.com/OrbitAR7) <sub>&#64;OrbitAR7</sub> | **419** | 395 | 0 | 0 | 0 |
-| 129 | [Ahmed Magdy 🇪🇬](https://github.com/amgdy) <sub>&#64;amgdy</sub> | **419** | 385 | 17 | 4 | 3 |
-| 130 | [kururu](https://github.com/kururu-abdo) <sub>&#64;kururu-abdo</sub> | **417** | 357 | 4 | 0 | 5 |
-| 131 | [Hisham Bin Seddeq](https://github.com/HishamBS) <sub>&#64;HishamBS</sub> | **415** | 407 | 0 | 0 | 2 |
+| 117 | [Eman Shahid](https://github.com/Syeda-Eman) <sub>&#64;Syeda-Eman</sub> | **443** | 421 | 0 | 0 | 0 |
+| 118 | [Tariq Jandaly](https://github.com/TariqJandaly) <sub>&#64;TariqJandaly</sub> | **439** | 367 | 52 | 2 | 0 |
+| 119 | [Fahad Hossain](https://github.com/fahad1420) <sub>&#64;fahad1420</sub> | **438** | 408 | 0 | 0 | 0 |
+| 120 | [Alaa Abdu Saleh Alawdi](https://github.com/ALaaAlawdi) <sub>&#64;ALaaAlawdi</sub> | **436** | 371 | 44 | 0 | 0 |
+| 121 | [ALJAZY](https://github.com/aljazikb) <sub>&#64;aljazikb</sub> | **433** | 365 | 2 | 0 | 0 |
+| 122 | [Mohammed Zayan](https://github.com/zayanit) <sub>&#64;zayanit</sub> | **428** | 336 | 91 | 0 | 0 |
+| 123 | [Sami](https://github.com/Samix2026) <sub>&#64;Samix2026</sub> | **426** | 306 | 65 | 2 | 20 |
+| 124 | [Hassan Jameel Ahmed](https://github.com/HassanJamel) <sub>&#64;HassanJamel</sub> | **425** | 350 | 0 | 0 | 1 |
+| 125 | [Ali Habibullah](https://github.com/ALLIA12) <sub>&#64;ALLIA12</sub> | **421** | 414 | 1 | 3 | 0 |
+| 126 | [Hamad Alaslani](https://github.com/HamadSMA) <sub>&#64;HamadSMA</sub> | **420** | 411 | 0 | 0 | 0 |
+| 127 | [Hamoud Alshammari](https://github.com/OrbitAR7) <sub>&#64;OrbitAR7</sub> | **419** | 395 | 0 | 0 | 0 |
+| 128 | [Ahmed Magdy 🇪🇬](https://github.com/amgdy) <sub>&#64;amgdy</sub> | **419** | 385 | 17 | 4 | 3 |
+| 129 | [kururu](https://github.com/kururu-abdo) <sub>&#64;kururu-abdo</sub> | **417** | 357 | 4 | 0 | 5 |
+| 130 | [Hisham Bin Seddeq](https://github.com/HishamBS) <sub>&#64;HishamBS</sub> | **415** | 407 | 0 | 0 | 2 |
+| 131 | [Loymdayddaud](https://github.com/TheGiraffe3) <sub>&#64;TheGiraffe3</sub> | **415** | 230 | 84 | 65 | 9 |
 | 132 | [Ahmed El-Khayyat](https://github.com/elkhayyat) <sub>&#64;elkhayyat</sub> | **400** | 219 | 153 | 7 | 11 |
 | 133 | [pling77](https://github.com/hish22) <sub>&#64;hish22</sub> | **383** | 343 | 4 | 3 | 1 |
 | 134 | [Mohamed Yahia](https://github.com/Hamozoni) <sub>&#64;Hamozoni</sub> | **380** | 380 | 0 | 0 | 0 |
@@ -1893,7 +1893,7 @@
 | 5 | [Abdelrahman Ellithy](https://github.com/Abdelrhman-Ellithy) <sub>&#64;Abdelrhman-Ellithy</sub> | **192** | #54 |
 | 6 | [Zaid Alyafeai](https://github.com/zaidalyafeai) <sub>&#64;zaidalyafeai</sub> | **141** | #102 |
 | 7 | [Markus Clauss (Abdullah Isa)](https://github.com/thedatadudech) <sub>&#64;thedatadudech</sub> | **77** | #31 |
-| 8 | [Loymdayddaud](https://github.com/TheGiraffe3) <sub>&#64;TheGiraffe3</sub> | **69** | #117 |
+| 8 | [Loymdayddaud](https://github.com/TheGiraffe3) <sub>&#64;TheGiraffe3</sub> | **65** | #131 |
 | 9 | [Mohamed El Fadil MD](https://github.com/Fadil369) <sub>&#64;Fadil369</sub> | **64** | #27 |
 | 10 | [Lisandro Dalcin](https://github.com/dalcinl) <sub>&#64;dalcinl</sub> | **32** | #70 |
 

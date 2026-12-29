@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/suriname.md">👥<br><sub>Developers</sub><br><sub>🟢 267</sub></a> | <a href="./contributors/suriname.md">🔥<br><sub>Contributors</sub><br><sub>🟢 90</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/suriname.md">👥<br><sub>Developers</sub><br><sub>🟢 270</sub></a> | <a href="./contributors/suriname.md">🔥<br><sub>Contributors</sub><br><sub>🟡 90</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,171 +556,171 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/keithatmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keithatmo/Loan-CLI"><b>keithatmo/Loan-CLI</b></a><br><sub>An implementation of Amortization calculation and Debt to Income Ratio.</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/m23ck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m23ck/Avva"><b>m23ck/Avva</b></a><br><sub>A Violent Virtual Assistant</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/m23ck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m23ck/opin1on8"><b>m23ck/opin1on8</b></a><br><sub>A mini hackathon project done with bits-please</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/MeABzZz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MeABzZz/FreeNet"><b>MeABzZz/FreeNet</b></a><br><sub>FreeNet is the new internet—sovereign, Bitcoin-native, and censorship-resistant. It unites identity, payments, and cont…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/N3RDCLASH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N3RDCLASH/helpdesk"><b>N3RDCLASH/helpdesk</b></a><br><sub>Helpdesk Project Opdracht</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/nerkarso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nerkarso/ptu-exam-portal"><b>nerkarso/ptu-exam-portal</b></a><br><sub>🚪 The fastest and easiest way to access the IKGPTU exam portal</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/pawiromitchel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pawiromitchel/bitcoin-zeromq"><b>pawiromitchel/bitcoin-zeromq</b></a><br><sub>listen to incoming bitcoin-node transactions</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/pawiromitchel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pawiromitchel/DeFiMaxi"><b>pawiromitchel/DeFiMaxi</b></a><br><sub>A bot for DeFi purposes</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ragnarok22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ragnarok22/hermes-ui"><b>ragnarok22/hermes-ui</b></a><br><sub>Minimalist Hermes UI</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ragnarok22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ragnarok22/wallet-connect"><b>ragnarok22/wallet-connect</b></a><br><sub>Ejemplo básico de como conectar un sitio en React con la wallet de Metamask</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/shayant98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shayant98/GFServerless"><b>shayant98/GFServerless</b></a><br><sub>Serverless Implementation of GitHub Finder</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/timmy1420.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timmy1420/Ionic-4.9.0-qrscanner"><b>timmy1420/Ionic-4.9.0-qrscanner</b></a><br><sub>This is a working version of Ionic Natinve QR scanner</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/viramdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viramdin/TicTacToe"><b>viramdin/TicTacToe</b></a><br><sub>Tic Tac Toe game built with Vanilla js</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/eSaniello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eSaniello/morpheus_telegram_trader_ftx"><b>eSaniello/morpheus&#95;telegram&#95;trader&#95;ftx</b></a> <sub>archived</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/pawiromitchel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pawiromitchel/ftx-api-rest-extended"><b>pawiromitchel/ftx-api-rest-extended</b></a><br><sub>An extended version of the ftx-api-rest package made by askmike, I decided to write specific functions focused on spot…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/divengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divengine/ajaxmap"><b>divengine/ajaxmap</b></a><br><sub>Library for JavaScript and PHP, that allow mapping the PHP functions, static methods of classes and arbitrary data. Thi…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/divengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divengine/ways"><b>divengine/ways</b></a><br><sub>Div PHP Ways adapts Service-Oriented Architecture (SOA) to PHP apps, seamlessly integrating components in a hybrid syst…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/eSaniello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eSaniello/morpheus_algo"><b>eSaniello/morpheus&#95;algo</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/extensionsapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/extensionsapp/filmego-chrome"><b>extensionsapp/filmego-chrome</b></a><br><sub>Заходите на любой кино-сайт, кликаете на иконку расширения, смотрите или скачиваете фильм.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/N3RDCLASH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N3RDCLASH/Frontend-Mentor-TipCalculator"><b>N3RDCLASH/Frontend-Mentor-TipCalculator</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/pawiromitchel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pawiromitchel/Gas-Tracker"><b>pawiromitchel/Gas-Tracker</b></a><br><sub>A simple gas tracker</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/shayant98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shayant98/Blogger"><b>shayant98/Blogger</b></a><br><sub>UNASAT Semester 3 Blok 2 BP</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/dwnity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwnity/dfuse"><b>dwnity/dfuse</b></a><br><sub>dmenu commandline interface</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/extensionsapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/extensionsapp/filmego-firefox"><b>extensionsapp/filmego-firefox</b></a><br><sub>Заходите на любой кино-сайт, кликаете на иконку расширения, смотрите или скачиваете фильм.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/mwirjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwirjo/SleepOutside-Team14-WDD330"><b>mwirjo/SleepOutside-Team14-WDD330</b></a><br><sub>team repository for team 14 wdd 330</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -738,19 +738,19 @@
 | PHP | 9 | ██▍ | 57 | #6 <a href="https://github.com/divengine/div">divengine/div</a> |
 | No language detected | 7 | █▊ | 48 | #9 <a href="https://github.com/CreativeYudai/yudai-h-twitter-threads">CreativeYudai/yudai-h-twitter-threads</a> |
 | Shell | 6 | █▌ | 86 | #5 <a href="https://github.com/extensionsapp/progre.sh">extensionsapp/progre.sh</a> |
-| HTML | 5 | █▎ | 16 | #36 <a href="https://github.com/dcruz1990/django-misclientes">dcruz1990/django-misclientes</a> |
 | Dart | 4 | █ | 17 | #40 <a href="https://github.com/shayant98/RecyclePointLocator">shayant98/RecyclePointLocator</a> |
+| HTML | 4 | █ | 14 | #36 <a href="https://github.com/dcruz1990/django-misclientes">dcruz1990/django-misclientes</a> |
+| Java | 3 | ▊ | 18 | #14 <a href="https://github.com/nerkarso/self-order-kiosk">nerkarso/self-order-kiosk</a> |
 | Vue | 3 | ▊ | 8 | #71 <a href="https://github.com/divergentvisiontechnologies/swarv">divergentvisiontechnologies/swarv</a> |
 | C++ | 2 | ▌ | 189 | #2 <a href="https://github.com/kareldonk/QuantumGate">kareldonk/QuantumGate</a> |
 | Lua | 2 | ▌ | 26 | #10 <a href="https://github.com/ragnarok22/whereami.nvim">ragnarok22/whereami.nvim</a> |
-| Java | 2 | ▌ | 15 | #14 <a href="https://github.com/nerkarso/self-order-kiosk">nerkarso/self-order-kiosk</a> |
 | C# | 2 | ▌ | 9 | #46 <a href="https://github.com/SynoSoftware/TinyTorrent2">SynoSoftware/TinyTorrent2</a> |
 | Rust | 1 | ▎ | 245 | #1 <a href="https://github.com/giannisanni/pulsar">giannisanni/pulsar</a> |
 | Pawn | 1 | ▎ | 9 | #22 <a href="https://github.com/JhonatanJavierDev/SampDixRP">JhonatanJavierDev/SampDixRP</a> |
 | CSS | 1 | ▎ | 8 | #25 <a href="https://github.com/pawiromitchel/codecourse-authentication-with-slim">pawiromitchel/codecourse-authentication…</a> |
 | Swift | 1 | ▎ | 5 | #45 <a href="https://github.com/ragnarok22/ChimeDock">ragnarok22/ChimeDock</a> |
 | VBScript | 1 | ▎ | 4 | #57 <a href="https://github.com/eSaniello/MT4-Batch-Backtester">eSaniello/MT4-Batch-Backtester</a> |
-| C | 1 | ▎ | 2 | #98 <a href="https://github.com/dwnity/dfuse">dwnity/dfuse</a> |
+| C | 1 | ▎ | 2 | #99 <a href="https://github.com/dwnity/dfuse">dwnity/dfuse</a> |
 
 </details>
 
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 112 multi-repository owners are queued for expansion.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 15 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/cuu508"><img src="https://avatars.githubusercontent.com/u/661859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuu508"><b>Pēteris Caune</b></a><br><sub>&#64;cuu508</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">45</td>
 <td><sub>Valmiera, Latvia</sub></td>
 </tr>
@@ -734,7 +734,7 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Basecamelectronics](https://github.com/basecamelectronics) <sub>&#64;basecamelectronics</sub> | **55** | 4 | <sub>Riga, Latvia</sub> |
 | 102 | [Kaspars Dancis](https://github.com/k7d) <sub>&#64;k7d</sub> | **54** | 27 | <sub>Riga</sub> |
-| 103 | [Rihards Veips](https://github.com/RVeips) <sub>&#64;RVeips</sub> | **53** | 18 | <sub>Latvia</sub> |
+| 103 | [Rihards Veips](https://github.com/RVeips) <sub>&#64;RVeips</sub> | **53** | 19 | <sub>Latvia</sub> |
 | 104 | [Valdis Vitolins](https://github.com/valdisvi) <sub>&#64;valdisvi</sub> | **53** | 18 | <sub>Latvia</sub> |
 | 105 | [Uldis Bojārs](https://github.com/CaptSolo) <sub>&#64;CaptSolo</sub> | **52** | 53 | <sub>Latvia</sub> |
 | 106 | [Verners](https://github.com/grzibovskis) <sub>&#64;grzibovskis</sub> | **51** | 22 | <sub>Riga, Latvia</sub> |
@@ -773,7 +773,7 @@
 | 139 | [Lauris](https://github.com/lalolel) <sub>&#64;lalolel</sub> | **40** | 8 | <sub>Latvia</sub> |
 | 140 | [Bogdans](https://github.com/bafonins) <sub>&#64;bafonins</sub> | **40** | 5 | <sub>Riga, Latvia</sub> |
 | 141 | [Masha](https://github.com/Marusa-tim) <sub>&#64;Marusa-tim</sub> | **40** | 2 | <sub>Riga</sub> |
-| 142 | [Savičs](https://github.com/Exerra) <sub>&#64;Exerra</sub> | **39** | 80 | <sub>Latvia</sub> |
+| 142 | [Savičs](https://github.com/Exerra) <sub>&#64;Exerra</sub> | **39** | 81 | <sub>Latvia</sub> |
 | 143 | [Pēteris Paikens](https://github.com/PeterisP) <sub>&#64;PeterisP</sub> | **39** | 23 | <sub>Riga, Latvia</sub> |
 | 144 | [ReWoxi](https://github.com/Meinos10) <sub>&#64;Meinos10</sub> | **39** | 19 | <sub>Latvia</sub> |
 | 145 | [Markuss Demidovs](https://github.com/MarkDemidovs) <sub>&#64;MarkDemidovs</sub> | **38** | 28 | <sub>latvia, valmiera</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,431 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 43 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

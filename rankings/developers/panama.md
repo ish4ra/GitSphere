@@ -1357,7 +1357,7 @@
 | 707 | [Osvaldo Galvez](https://github.com/vds-osvaldo) <sub>&#64;vds-osvaldo</sub> | **2** | 0 | <sub>Panama</sub> |
 | 708 | [Wicon Panama Development](https://github.com/wiseit) <sub>&#64;wiseit</sub> | **2** | 0 | <sub>Panama</sub> |
 | 709 | [Pedro](https://github.com/parrietagit25) <sub>&#64;parrietagit25</sub> | **1** | 67 | <sub>Panama</sub> |
-| 710 | [Allan Montilla](https://github.com/allangmr) <sub>&#64;allangmr</sub> | **1** | 55 | <sub>Panama</sub> |
+| 710 | [Allan Montilla](https://github.com/allangmr) <sub>&#64;allangmr</sub> | **1** | 56 | <sub>Panama</sub> |
 | 711 | [Johat A.](https://github.com/JohatTech) <sub>&#64;JohatTech</sub> | **1** | 47 | <sub>Panama</sub> |
 | 712 | [Fredy Ramirez](https://github.com/formateli) <sub>&#64;formateli</sub> | **1** | 42 | <sub>Panama, Panama</sub> |
 | 713 | [Rodrigo Gutierrez](https://github.com/Rodrigo507) <sub>&#64;Rodrigo507</sub> | **1** | 33 | <sub>Panama</sub> |

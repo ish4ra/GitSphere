@@ -126,10 +126,10 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/williamchong"><img src="https://avatars.githubusercontent.com/u/6198816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/williamchong"><b>William Chong</b></a><br><sub>&#64;williamchong · 69 followers</sub></td>
-<td align="right"><b>7,217</b></td>
-<td align="right">5,473</td>
-<td align="right">1,434</td>
-<td align="right">282</td>
+<td align="right"><b>7,214</b></td>
+<td align="right">5,509</td>
+<td align="right">1,397</td>
+<td align="right">279</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/rponeawa"><img src="https://avatars.githubusercontent.com/u/65097782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rponeawa"><b>Sharky Wang</b></a><br><sub>&#64;rponeawa · 175 followers</sub></td>
+<td><a href="https://github.com/rponeawa"><img src="https://avatars.githubusercontent.com/u/65097782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rponeawa"><b>Sharky Wang</b></a><br><sub>&#64;rponeawa · 176 followers</sub></td>
 <td align="right"><b>5,509</b></td>
 <td align="right">4,262</td>
 <td align="right">1,216</td>
@@ -1367,11 +1367,11 @@
 | 515 | [Weikai Li](https://github.com/franklee16) <sub>&#64;franklee16</sub> | **154** | 68 | 1 | 0 | 0 |
 | 516 | [Ethan Wang](https://github.com/ICEMAN-CN) <sub>&#64;ICEMAN-CN</sub> | **153** | 136 | 0 | 0 | 1 |
 | 517 | [E7-87-83](https://github.com/E7-87-83) <sub>&#64;E7-87-83</sub> | **153** | 118 | 7 | 1 | 19 |
-| 518 | [Lucas](https://github.com/aabbdev) <sub>&#64;aabbdev</sub> | **153** | 108 | 16 | 0 | 0 |
-| 519 | [SPC](https://github.com/specialpointcentral) <sub>&#64;specialpointcentral</sub> | **153** | 101 | 30 | 2 | 9 |
-| 520 | [姬野](https://github.com/GH-JY) <sub>&#64;GH-JY</sub> | **153** | 52 | 0 | 0 | 1 |
-| 521 | [James Eduard](https://github.com/pir8g33k) <sub>&#64;pir8g33k</sub> | **153** | 43 | 15 | 0 | 6 |
-| 522 | [Wing](https://github.com/genxium) <sub>&#64;genxium</sub> | **152** | 121 | 29 | 0 | 0 |
+| 518 | [SPC](https://github.com/specialpointcentral) <sub>&#64;specialpointcentral</sub> | **153** | 101 | 30 | 2 | 9 |
+| 519 | [姬野](https://github.com/GH-JY) <sub>&#64;GH-JY</sub> | **153** | 52 | 0 | 0 | 1 |
+| 520 | [James Eduard](https://github.com/pir8g33k) <sub>&#64;pir8g33k</sub> | **153** | 43 | 15 | 0 | 6 |
+| 521 | [Wing](https://github.com/genxium) <sub>&#64;genxium</sub> | **152** | 121 | 29 | 0 | 0 |
+| 522 | [Lucas](https://github.com/aabbdev) <sub>&#64;aabbdev</sub> | **152** | 108 | 16 | 0 | 0 |
 | 523 | [Tian Yuchen](https://github.com/yuchen814) <sub>&#64;yuchen814</sub> | **152** | 24 | 22 | 2 | 58 |
 | 524 | [LelandKung](https://github.com/StayHungryStayFoolish) <sub>&#64;StayHungryStayFoolish</sub> | **151** | 102 | 44 | 0 | 0 |
 | 525 | [Hassan Noghrei Kalateh Sha Mohammad](https://github.com/silver68211) <sub>&#64;silver68211</sub> | **150** | 127 | 3 | 1 | 0 |
@@ -1871,7 +1871,7 @@
 | 🥇 | [Clement Pang](https://github.com/panghy) <sub>&#64;panghy</sub> | **9,310** | #1 |
 | 🥈 | [碳基長官](https://github.com/carboncmdr) <sub>&#64;carboncmdr</sub> | **2,014** | #19 |
 | 🥉 | [3rdYuno](https://github.com/ZhuchkaTriplesix) <sub>&#64;ZhuchkaTriplesix</sub> | **1,966** | #6 |
-| 4 | [William Chong](https://github.com/williamchong) <sub>&#64;williamchong</sub> | **1,434** | #12 |
+| 4 | [William Chong](https://github.com/williamchong) <sub>&#64;williamchong</sub> | **1,397** | #12 |
 | 5 | [Mike Ng](https://github.com/mikeng-io) <sub>&#64;mikeng-io</sub> | **1,347** | #4 |
 | 6 | [Sharky Wang](https://github.com/rponeawa) <sub>&#64;rponeawa</sub> | **1,216** | #18 |
 | 7 | [SummerSec](https://github.com/SummerSec) <sub>&#64;SummerSec</sub> | **1,168** | #7 |

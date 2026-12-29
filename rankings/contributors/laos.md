@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/alexsaelao"><img src="https://avatars.githubusercontent.com/u/74530969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexsaelao"><b>alex saelao</b></a><br><sub>&#64;alexsaelao · 3 followers</sub></td>
+<td><a href="https://github.com/alexsaelao"><img src="https://avatars.githubusercontent.com/u/74530969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexsaelao"><b>alex saelao</b></a><br><sub>&#64;alexsaelao · 2 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">23</td>
 <td align="right">18</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/srpbp"><img src="https://avatars.githubusercontent.com/u/149168208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srpbp"><b>Siriphonh Boupha</b></a><br><sub>&#64;srpbp · 3 followers</sub></td>
+<td><a href="https://github.com/srpbp"><img src="https://avatars.githubusercontent.com/u/149168208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srpbp"><b>Siriphonh Boupha</b></a><br><sub>&#64;srpbp · 2 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">38</td>
 <td align="right">0</td>
@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/vhanxaiphangmany"><img src="https://avatars.githubusercontent.com/u/242355728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vhanxaiphangmany"><b>Vhanxai phangmany</b></a><br><sub>&#64;vhanxaiphangmany · 3 followers</sub></td>
+<td><a href="https://github.com/vhanxaiphangmany"><img src="https://avatars.githubusercontent.com/u/242355728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vhanxaiphangmany"><b>Vhanxai phangmany</b></a><br><sub>&#64;vhanxaiphangmany · 2 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">24</td>
 <td align="right">0</td>

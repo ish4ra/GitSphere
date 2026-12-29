@@ -950,16 +950,16 @@
 | 114 | [Aliaksandr Alvinski](https://github.com/Pururin-ux) <sub>&#64;Pururin-ux</sub> | **350** | 282 | 42 | 0 | 8 |
 | 115 | [Ярослав Ярошевский](https://github.com/dewqryp) <sub>&#64;dewqryp</sub> | **345** | 310 | 2 | 0 | 0 |
 | 116 | [vadimkosenkov](https://github.com/vadimkosenkov) <sub>&#64;vadimkosenkov</sub> | **339** | 254 | 75 | 0 | 0 |
-| 117 | [Pavel Ivanov](https://github.com/pasteteee) <sub>&#64;pasteteee</sub> | **332** | 220 | 96 | 0 | 0 |
-| 118 | [FaetterP](https://github.com/FaetterP) <sub>&#64;FaetterP</sub> | **330** | 321 | 2 | 0 | 0 |
+| 117 | [FaetterP](https://github.com/FaetterP) <sub>&#64;FaetterP</sub> | **333** | 324 | 2 | 0 | 0 |
+| 118 | [Pavel Ivanov](https://github.com/pasteteee) <sub>&#64;pasteteee</sub> | **332** | 220 | 96 | 0 | 0 |
 | 119 | [KebiLab](https://github.com/KebiLab) <sub>&#64;KebiLab</sub> | **330** | 292 | 10 | 0 | 6 |
 | 120 | [Roman Cox](https://github.com/RomanCox) <sub>&#64;RomanCox</sub> | **328** | 291 | 17 | 0 | 10 |
 | 121 | [Artyom Lipatov](https://github.com/k1ngmang) <sub>&#64;k1ngmang</sub> | **324** | 274 | 25 | 0 | 13 |
 | 122 | [Alennikov Boris](https://github.com/AlenniBoris) <sub>&#64;AlenniBoris</sub> | **323** | 322 | 0 | 0 | 0 |
 | 123 | [ALIAKSANDR PRAKAPOVICH](https://github.com/HSMM) <sub>&#64;HSMM</sub> | **313** | 270 | 13 | 0 | 11 |
-| 124 | [Vladislav Korbut](https://github.com/vkrbt) <sub>&#64;vkrbt</sub> | **312** | 308 | 0 | 0 | 0 |
-| 125 | [Diverlin](https://github.com/D1verlin) <sub>&#64;D1verlin</sub> | **311** | 282 | 0 | 1 | 0 |
-| 126 | [Igor Nemilentsev](https://github.com/trezorg) <sub>&#64;trezorg</sub> | **308** | 302 | 4 | 0 | 0 |
+| 124 | [Diverlin](https://github.com/D1verlin) <sub>&#64;D1verlin</sub> | **311** | 282 | 0 | 1 | 0 |
+| 125 | [Igor Nemilentsev](https://github.com/trezorg) <sub>&#64;trezorg</sub> | **308** | 302 | 4 | 0 | 0 |
+| 126 | [Vladislav Korbut](https://github.com/vkrbt) <sub>&#64;vkrbt</sub> | **307** | 304 | 0 | 0 | 0 |
 | 127 | [saivan](https://github.com/saivan4ick) <sub>&#64;saivan4ick</sub> | **306** | 267 | 11 | 0 | 12 |
 | 128 | [Maksim Nasalevich](https://github.com/DoTheMonkeyBusiness) <sub>&#64;DoTheMonkeyBusiness</sub> | **302** | 100 | 98 | 0 | 104 |
 | 129 | [wqreloxz](https://github.com/wqreloxz) <sub>&#64;wqreloxz</sub> | **301** | 240 | 10 | 0 | 0 |

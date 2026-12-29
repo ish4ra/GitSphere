@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/AmmarCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarCodes/git-version-bumper"><b>AmmarCodes/git-version-bumper</b></a> <sub>archived</sub><br><sub>Bump your git tag to the next version, easily. 👊</sub></td>
-<td align="right"><b>91</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>

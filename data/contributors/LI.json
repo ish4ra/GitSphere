@@ -5,7 +5,7 @@
 "country": {"code":"LI","name":"Liechtenstein","slug":"liechtenstein"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":291,"measuredAccounts":291,"measurementBacklog":0,"window":{"from":"2025-12-28T08:00:00Z","to":"2026-12-28T08:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":23,"terms":24,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":291,"measuredAccounts":291,"measurementBacklog":0,"window":{"from":"2025-12-28T08:00:00Z","to":"2026-12-28T08:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":24,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjU5NTE3ODIx","login":"oscardvs","name":"Oscar Devos","url":"https://github.com/oscardvs","avatarUrl":"https://avatars.githubusercontent.com/u/59517821?s=80&v=4","followers":14,"publicRepos":26,"location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":2235,"commits":2125,"pullRequests":86,"reviews":0,"issues":6,"repositories":18,"windowFrom":"2025-12-28T08:00:00Z","windowTo":"2026-12-28T08:00:00Z","measuredOn":"2026-12-28"}},
   {"rank":2,"id":"MDQ6VXNlcjE1NjYyMTk=","login":"marsop","name":"Alberto Gregorio","url":"https://github.com/marsop","avatarUrl":"https://avatars.githubusercontent.com/u/1566219?s=80&v=4","followers":20,"publicRepos":33,"location":"Ruggell, Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29","contributions":{"public":1692,"commits":1171,"pullRequests":486,"reviews":20,"issues":9,"repositories":6,"windowFrom":"2025-12-28T08:00:00Z","windowTo":"2026-12-28T08:00:00Z","measuredOn":"2026-12-28"}},
@@ -116,8 +116,8 @@
   {"rank":107,"id":"U_kgDODYDACA","login":"ThunderBiltz","name":"雷喵嗷呜","url":"https://github.com/ThunderBiltz","avatarUrl":"https://avatars.githubusercontent.com/u/226541576?s=80&v=4","followers":0,"publicRepos":1,"location":"列支敦士登","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-29T10:00:00Z","windowTo":"2026-12-29T10:00:00Z","measuredOn":"2026-12-29"}},
   {"rank":108,"id":"MDQ6VXNlcjIyNTI4MTk1","login":"waax71","name":"Axel Wachter","url":"https://github.com/waax71","avatarUrl":"https://avatars.githubusercontent.com/u/22528195?s=80&v=4","followers":0,"publicRepos":5,"location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-25T03:00:00Z","windowTo":"2026-12-25T03:00:00Z","measuredOn":"2026-12-25"}}
 ],
-"contentHash": "eb92ccc4f352f495",
-"updatedAt": "2026-12-29T19:22:57.222Z",
+"contentHash": "e485fbabd7e6a516",
+"updatedAt": "2026-12-29T20:07:20.752Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T19:22:57.222Z"
+"generatedAt": "2026-12-29T20:07:20.752Z"
 }
