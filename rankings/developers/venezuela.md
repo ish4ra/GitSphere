@@ -136,24 +136,24 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Astharmin"><img src="https://avatars.githubusercontent.com/u/114181941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Astharmin"><b>Aaron Barcenas</b></a><br><sub>&#64;Astharmin</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">25</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/NTBBloodbath"><img src="https://avatars.githubusercontent.com/u/36456999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NTBBloodbath"><b>Alejandro</b></a><br><sub>&#64;NTBBloodbath</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">29</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Orliluq"><img src="https://avatars.githubusercontent.com/u/122529721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Orliluq"><b>Orlibet Dun González</b></a><br><sub>&#64;Orliluq</sub></td>
-<td align="right"><b>179</b></td>
+<td align="right"><b>180</b></td>
 <td align="right">187</td>
 <td><sub>Caracas</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/Astharmin"><img src="https://avatars.githubusercontent.com/u/114181941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Astharmin"><b>Aaron Barcenas</b></a><br><sub>&#64;Astharmin</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">25</td>
+<td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -792,21 +792,21 @@
 | 158 | [Luis Daniel](https://github.com/daniklean) <sub>&#64;daniklean</sub> | **46** | 42 | <sub>Caracas, Venezuela</sub> |
 | 159 | [Alejandro Roa](https://github.com/Alejandro04) <sub>&#64;Alejandro04</sub> | **46** | 19 | <sub>Michelena - Táchira - Venezuela</sub> |
 | 160 | [Aitchdee&#95;HD](https://github.com/achede22) <sub>&#64;achede22</sub> | **45** | 46 | <sub>Venezuela</sub> |
-| 161 | [willian](https://github.com/williann) <sub>&#64;williann</sub> | **45** | 25 | <sub>barcelona, venezuela</sub> |
-| 162 | [Educa2](https://github.com/somoseduca2) <sub>&#64;somoseduca2</sub> | **45** | 22 | <sub>Venezuela</sub> |
-| 163 | [Carlos Doffiny S-V](https://github.com/CADSV) <sub>&#64;CADSV</sub> | **45** | 18 | <sub>Caracas, Venezuela</sub> |
-| 164 | [Roberto Chang](https://github.com/ticojch) <sub>&#64;ticojch</sub> | **45** | 16 | <sub>Venezuela</sub> |
-| 165 | [Jhon](https://github.com/ESTRIN217) <sub>&#64;ESTRIN217</sub> | **45** | 7 | <sub>Venezuela</sub> |
-| 166 | [Pedro Enmanuel Sanchez Noriega](https://github.com/PESN3) <sub>&#64;PESN3</sub> | **45** | 7 | <sub>Lara, Venezuela</sub> |
-| 167 | [Nimrod Acosta](https://github.com/nimplay) <sub>&#64;nimplay</sub> | **44** | 86 | <sub>Los Teques Venezuela</sub> |
-| 168 | [Carl Lewis Castillo](https://github.com/carllewisc) <sub>&#64;carllewisc</sub> | **44** | 20 | <sub>Caracas, Venezuela</sub> |
-| 169 | [Marcel Rojas](https://github.com/marcelrojas) <sub>&#64;marcelrojas</sub> | **44** | 7 | <sub>Lechería, Anzoátegui, Venezuela</sub> |
-| 170 | [Gabriel Garcia](https://github.com/gabitodev) <sub>&#64;gabitodev</sub> | **44** | 4 | <sub>Venezuela</sub> |
-| 171 | [Jesus Rodolfo Gil farias](https://github.com/Jrgil20) <sub>&#64;Jrgil20</sub> | **43** | 159 | <sub>Caracas Venezuela</sub> |
-| 172 | [Francisco Rubial](https://github.com/franjorub) <sub>&#64;franjorub</sub> | **43** | 133 | <sub>Venezuela</sub> |
-| 173 | [JhonnyPrz](https://github.com/Yusuke1998) <sub>&#64;Yusuke1998</sub> | **43** | 77 | <sub>Venezuela</sub> |
-| 174 | [Clemir Rondón](https://github.com/clemir) <sub>&#64;clemir</sub> | **43** | 31 | <sub>Venezuela</sub> |
-| 175 | [dovlym](https://github.com/dovlym) <sub>&#64;dovlym</sub> | **43** | 28 | <sub>Venezuela</sub> |
+| 161 | [dovlym](https://github.com/dovlym) <sub>&#64;dovlym</sub> | **45** | 28 | <sub>Venezuela</sub> |
+| 162 | [willian](https://github.com/williann) <sub>&#64;williann</sub> | **45** | 25 | <sub>barcelona, venezuela</sub> |
+| 163 | [Educa2](https://github.com/somoseduca2) <sub>&#64;somoseduca2</sub> | **45** | 22 | <sub>Venezuela</sub> |
+| 164 | [Carlos Doffiny S-V](https://github.com/CADSV) <sub>&#64;CADSV</sub> | **45** | 18 | <sub>Caracas, Venezuela</sub> |
+| 165 | [Roberto Chang](https://github.com/ticojch) <sub>&#64;ticojch</sub> | **45** | 16 | <sub>Venezuela</sub> |
+| 166 | [Jhon](https://github.com/ESTRIN217) <sub>&#64;ESTRIN217</sub> | **45** | 7 | <sub>Venezuela</sub> |
+| 167 | [Pedro Enmanuel Sanchez Noriega](https://github.com/PESN3) <sub>&#64;PESN3</sub> | **45** | 7 | <sub>Lara, Venezuela</sub> |
+| 168 | [Nimrod Acosta](https://github.com/nimplay) <sub>&#64;nimplay</sub> | **44** | 86 | <sub>Los Teques Venezuela</sub> |
+| 169 | [Carl Lewis Castillo](https://github.com/carllewisc) <sub>&#64;carllewisc</sub> | **44** | 20 | <sub>Caracas, Venezuela</sub> |
+| 170 | [Marcel Rojas](https://github.com/marcelrojas) <sub>&#64;marcelrojas</sub> | **44** | 7 | <sub>Lechería, Anzoátegui, Venezuela</sub> |
+| 171 | [Gabriel Garcia](https://github.com/gabitodev) <sub>&#64;gabitodev</sub> | **44** | 4 | <sub>Venezuela</sub> |
+| 172 | [Jesus Rodolfo Gil farias](https://github.com/Jrgil20) <sub>&#64;Jrgil20</sub> | **43** | 159 | <sub>Caracas Venezuela</sub> |
+| 173 | [Francisco Rubial](https://github.com/franjorub) <sub>&#64;franjorub</sub> | **43** | 133 | <sub>Venezuela</sub> |
+| 174 | [JhonnyPrz](https://github.com/Yusuke1998) <sub>&#64;Yusuke1998</sub> | **43** | 77 | <sub>Venezuela</sub> |
+| 175 | [Clemir Rondón](https://github.com/clemir) <sub>&#64;clemir</sub> | **43** | 31 | <sub>Venezuela</sub> |
 | 176 | [Diegø P.](https://github.com/Grimcall) <sub>&#64;Grimcall</sub> | **43** | 16 | <sub>Venezuela</sub> |
 | 177 | [David Brito](https://github.com/davbrito) <sub>&#64;davbrito</sub> | **42** | 33 | <sub>Puerto Ordaz, Venezuela</sub> |
 | 178 | [Adolfo Jimenez](https://github.com/adolfojmnz) <sub>&#64;adolfojmnz</sub> | **42** | 31 | <sub>Venezuela</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,414 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,408 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

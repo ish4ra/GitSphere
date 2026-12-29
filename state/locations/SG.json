@@ -6,9 +6,9 @@
 "terms": {"count":109,"fingerprint":"109:af8d672c"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Singapore","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-28T00:35:06Z","2026-11-24T01:10:11Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-28T00:35:05Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:10:11.723Z","stats":{"splits":52,"leaves":50,"pages":422}},
+"active": {"term":"Singapore","kind":"users","queue":[{"metric":[1,1],"created":["2024-07-02T19:01:26Z","2026-11-24T01:10:11Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[1,1],"created":["2022-02-09T12:52:39Z","2024-07-02T19:01:25Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2017-04-28T00:35:06Z","2022-02-09T12:52:38Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-28T00:35:05Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:10:11.723Z","stats":{"splits":54,"leaves":50,"pages":426}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":474,"pages":422,"accounts":19554},
+"stats": {"requests":480,"pages":426,"accounts":19754},
 "updatedAt": "2026-11-24T01:10:11.723Z"
 }

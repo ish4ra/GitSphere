@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/rebane2001"><img src="https://avatars.githubusercontent.com/u/6316541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebane2001"><b>Lyra Rebane</b></a><br><sub>&#64;rebane2001</sub></td>
-<td align="right"><b>905</b></td>
+<td align="right"><b>907</b></td>
 <td align="right">82</td>
 <td><sub>Estonia</sub></td>
 </tr>

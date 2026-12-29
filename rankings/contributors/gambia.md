@@ -935,10 +935,10 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [mustapha](https://github.com/mustaphajallow) <sub>&#64;mustaphajallow</sub> | **17** | 12 | 0 | 0 | 0 |
-| 102 | [Aisha Njie](https://github.com/njieisatoume-cell) <sub>&#64;njieisatoume-cell</sub> | **16** | 12 | 0 | 0 | 0 |
-| 103 | [Edris](https://github.com/edrisleigh) <sub>&#64;edrisleigh</sub> | **16** | 7 | 3 | 0 | 0 |
-| 104 | [Yaya Jallow](https://github.com/jallow12576) <sub>&#64;jallow12576</sub> | **15** | 14 | 0 | 0 | 0 |
-| 105 | [Mutarr jallow](https://github.com/mutarrj493-byte) <sub>&#64;mutarrj493-byte</sub> | **15** | 9 | 0 | 0 | 0 |
+| 102 | [Mutarr jallow](https://github.com/mutarrj493-byte) <sub>&#64;mutarrj493-byte</sub> | **17** | 10 | 0 | 0 | 0 |
+| 103 | [Aisha Njie](https://github.com/njieisatoume-cell) <sub>&#64;njieisatoume-cell</sub> | **16** | 12 | 0 | 0 | 0 |
+| 104 | [Edris](https://github.com/edrisleigh) <sub>&#64;edrisleigh</sub> | **16** | 7 | 3 | 0 | 0 |
+| 105 | [Yaya Jallow](https://github.com/jallow12576) <sub>&#64;jallow12576</sub> | **15** | 14 | 0 | 0 | 0 |
 | 106 | [Mustafa Ibn Abdullah](https://github.com/LRMConsortium) <sub>&#64;LRMConsortium</sub> | **14** | 10 | 1 | 0 | 0 |
 | 107 | [njie lamin](https://github.com/njielam555) <sub>&#64;njielam555</sub> | **14** | 8 | 1 | 0 | 0 |
 | 108 | [Fatoumata Sanyang](https://github.com/FatoumataSanyang) <sub>&#64;FatoumataSanyang</sub> | **13** | 9 | 0 | 0 | 1 |

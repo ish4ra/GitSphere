@@ -817,10 +817,10 @@
 | 183 | [Mariano Gappa](https://github.com/marianogappa) <sub>&#64;marianogappa</sub> | **185** | 143 | <sub>Dubai, UAE</sub> |
 | 184 | [Silur](https://github.com/Silur) <sub>&#64;Silur</sub> | **185** | 72 | <sub>UAE</sub> |
 | 185 | [Prash ⊻ cenfu.eth](https://github.com/ip11) <sub>&#64;ip11</sub> | **183** | 110 | <sub>Dubai</sub> |
-| 186 | [Mohamed AlSalem](https://github.com/ahmedalqasimi) <sub>&#64;ahmedalqasimi</sub> | **182** | 30 | <sub>Dubai, United Arab Emirates</sub> |
+| 186 | [Mohamed AlSalem](https://github.com/ahmedalqasimi) <sub>&#64;ahmedalqasimi</sub> | **183** | 30 | <sub>Dubai, United Arab Emirates</sub> |
 | 187 | [Madi (Pfaff) Edgar](https://github.com/madiedgar) <sub>&#64;madiedgar</sub> | **182** | 21 | <sub>Dubai, United Arab Emirates</sub> |
-| 188 | [Ratomir Jovanovic](https://github.com/ratomirjovanovic) <sub>&#64;ratomirjovanovic</sub> | **182** | 20 | <sub>Dubai</sub> |
-| 189 | [Raony Guimaraes](https://github.com/raonyguimaraes) <sub>&#64;raonyguimaraes</sub> | **181** | 107 | <sub>Abu Dhabi, United Arab Emirates</sub> |
+| 188 | [Raony Guimaraes](https://github.com/raonyguimaraes) <sub>&#64;raonyguimaraes</sub> | **181** | 107 | <sub>Abu Dhabi, United Arab Emirates</sub> |
+| 189 | [Ratomir Jovanovic](https://github.com/ratomirjovanovic) <sub>&#64;ratomirjovanovic</sub> | **181** | 20 | <sub>Dubai</sub> |
 | 190 | [Xiaoyu Shen ( 沈晓昱 )](https://github.com/XiaoyuShenDev) <sub>&#64;XiaoyuShenDev</sub> | **181** | 1 | <sub>Abu Dhabi</sub> |
 | 191 | [Jane Tracy Muthoni](https://github.com/muchirijane) <sub>&#64;muchirijane</sub> | **178** | 144 | <sub>Dubai</sub> |
 | 192 | [yuki](https://github.com/yukinarit) <sub>&#64;yukinarit</sub> | **178** | 40 | <sub>Abu Dhabi, UAE</sub> |
@@ -833,9 +833,9 @@
 | 199 | [Zia Shahid](https://github.com/ziacto) <sub>&#64;ziacto</sub> | **174** | 107 | <sub>Dubai UAE</sub> |
 | 200 | [Andrey Gubanov](https://github.com/finom) <sub>&#64;finom</sub> | **174** | 104 | <sub>Dubai</sub> |
 | 201 | [Nadia Zueva](https://github.com/nestyme) <sub>&#64;nestyme</sub> | **172** | 93 | <sub>Dubai</sub> |
-| 202 | [Jared Tobin](https://github.com/jtobin) <sub>&#64;jtobin</sub> | **171** | 77 | <sub>Dubai, UAE</sub> |
-| 203 | [Mohammad Shahbaz Alam](https://github.com/shahbaz17) <sub>&#64;shahbaz17</sub> | **170** | 300 | <sub>Dubai</sub> |
-| 204 | [Hashem Aldhaheri](https://github.com/aenawi) <sub>&#64;aenawi</sub> | **170** | 123 | <sub>Abu Dhabi, United Arab Emirates</sub> |
+| 202 | [Hashem Aldhaheri](https://github.com/aenawi) <sub>&#64;aenawi</sub> | **171** | 123 | <sub>Abu Dhabi, United Arab Emirates</sub> |
+| 203 | [Jared Tobin](https://github.com/jtobin) <sub>&#64;jtobin</sub> | **171** | 77 | <sub>Dubai, UAE</sub> |
+| 204 | [Mohammad Shahbaz Alam](https://github.com/shahbaz17) <sub>&#64;shahbaz17</sub> | **170** | 300 | <sub>Dubai</sub> |
 | 205 | [Yiğitcan UÇUM](https://github.com/Yengas) <sub>&#64;Yengas</sub> | **169** | 63 | <sub>Dubai, UAE</sub> |
 | 206 | [Kingdom Orjiewuru](https://github.com/kingisaac95) <sub>&#64;kingisaac95</sub> | **168** | 60 | <sub>Dubai, UAE</sub> |
 | 207 | [Slava Yakimenko](https://github.com/delovoyhomie) <sub>&#64;delovoyhomie</sub> | **166** | 50 | <sub>Dubai, United Arab Emirates</sub> |
@@ -867,7 +867,7 @@
 | 233 | [Sri Harsha](https://github.com/hardlyhuman) <sub>&#64;hardlyhuman</sub> | **154** | 200 | <sub>Abudhabi</sub> |
 | 234 | [Sangam Singh](https://github.com/codersangam) <sub>&#64;codersangam</sub> | **154** | 67 | <sub>Dubai, UAE</sub> |
 | 235 | [dev-aly3n](https://github.com/dev-aly3n) <sub>&#64;dev-aly3n</sub> | **154** | 49 | <sub>Dubai</sub> |
-| 236 | [Emre Selcuk](https://github.com/sacriphanius) <sub>&#64;sacriphanius</sub> | **153** | 41 | <sub>Dubai</sub> |
+| 236 | [Emre Selcuk](https://github.com/sacriphanius) <sub>&#64;sacriphanius</sub> | **154** | 41 | <sub>Dubai</sub> |
 | 237 | [Ali Hosam](https://github.com/AliHosaam) <sub>&#64;AliHosaam</sub> | **153** | 26 | <sub>United Arab Emirates Dubai</sub> |
 | 238 | [Soheil Tehranipour](https://github.com/soheiltehranipour) <sub>&#64;soheiltehranipour</sub> | **152** | 9 | <sub>United Arab Emirates</sub> |
 | 239 | [JoeVenner](https://github.com/joeVenner) <sub>&#64;joeVenner</sub> | **151** | 60 | <sub>UAE</sub> |

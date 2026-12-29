@@ -5,7 +5,7 @@
 "country": {"code":"BA","name":"Bosnia & Herzegovina","slug":"bosnia-herzegovina"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":2376,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":65,"terms":123,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":2369,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":65,"terms":123,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjYxNDY0MjY3","login":"marjanovicbrane","name":"Brane Marjanovic","url":"https://github.com/marjanovicbrane","avatarUrl":"https://avatars.githubusercontent.com/u/61464267?s=80&v=4","followers":967,"publicRepos":17,"location":"Banja Luka, Serb Republic","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjQ4OTA1NDg=","login":"inputsh","name":"Aleksandar Todorović","url":"https://github.com/inputsh","avatarUrl":"https://avatars.githubusercontent.com/u/4890548?s=80&v=4","followers":747,"publicRepos":100,"location":"Sarajevo, Bosnia & Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
@@ -18,8 +18,8 @@
   {"rank":9,"id":"MDQ6VXNlcjU0MDM3MDA=","login":"ribice","name":"Emir Ribić","url":"https://github.com/ribice","avatarUrl":"https://avatars.githubusercontent.com/u/5403700?s=80&v=4","followers":221,"publicRepos":17,"location":"Sarajevo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":10,"id":"MDQ6VXNlcjI4NzIyODg=","login":"komljen","name":"Alen Komljen","url":"https://github.com/komljen","avatarUrl":"https://avatars.githubusercontent.com/u/2872288?s=80&v=4","followers":206,"publicRepos":49,"location":"Sarajevo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":11,"id":"MDQ6VXNlcjQ5NjAwNTA0","login":"Admer456","name":"Admer","url":"https://github.com/Admer456","avatarUrl":"https://avatars.githubusercontent.com/u/49600504?s=80&v=4","followers":193,"publicRepos":50,"location":"Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
-  {"rank":12,"id":"MDQ6VXNlcjEwMDkyNzIz","login":"vladimir-cicovic","name":"Vladimir Cicovic","url":"https://github.com/vladimir-cicovic","avatarUrl":"https://avatars.githubusercontent.com/u/10092723?s=80&v=4","followers":178,"publicRepos":37,"location":"@Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
-  {"rank":13,"id":"MDQ6VXNlcjcyMDI1MTc=","login":"TheAdnan","name":"Adnan Kičin","url":"https://github.com/TheAdnan","avatarUrl":"https://avatars.githubusercontent.com/u/7202517?s=80&v=4","followers":177,"publicRepos":73,"location":"Sarajevo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
+  {"rank":12,"id":"MDQ6VXNlcjEwMDkyNzIz","login":"vladimir-cicovic","name":"Vladimir Cicovic","url":"https://github.com/vladimir-cicovic","avatarUrl":"https://avatars.githubusercontent.com/u/10092723?s=80&v=4","followers":178,"publicRepos":37,"location":"@Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
+  {"rank":13,"id":"MDQ6VXNlcjcyMDI1MTc=","login":"TheAdnan","name":"Adnan Kičin","url":"https://github.com/TheAdnan","avatarUrl":"https://avatars.githubusercontent.com/u/7202517?s=80&v=4","followers":177,"publicRepos":73,"location":"Sarajevo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":14,"id":"MDQ6VXNlcjYyODQ0NDkx","login":"Toni-d-e-v","name":"toni-dev","url":"https://github.com/Toni-d-e-v","avatarUrl":"https://avatars.githubusercontent.com/u/62844491?s=80&v=4","followers":153,"publicRepos":175,"location":"Bosnia & Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":15,"id":"MDQ6VXNlcjczODYzOA==","login":"vladotesanovic","name":"Vlado Tesanovic","url":"https://github.com/vladotesanovic","avatarUrl":"https://avatars.githubusercontent.com/u/738638?s=80&v=4","followers":148,"publicRepos":56,"location":"Sarajevo, Earth","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":16,"id":"MDQ6VXNlcjI0ODIyNDYw","login":"Aldin-SXR","name":"Aldin Kovačević","url":"https://github.com/Aldin-SXR","avatarUrl":"https://avatars.githubusercontent.com/u/24822460?s=80&v=4","followers":147,"publicRepos":81,"location":"Sarajevo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB6NPhQ","login":"eldarhadzi","name":"Eldar Hadžović","url":"https://github.com/eldarhadzi","avatarUrl":"https://avatars.githubusercontent.com/u/128143237?s=80&v=4","followers":5,"publicRepos":18,"location":"Sarajevo, Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":1000,"id":"MDQ6VXNlcjY4NTQ5NDQ=","login":"sm15102","name":"Salem Maglic","url":"https://github.com/sm15102","avatarUrl":"https://avatars.githubusercontent.com/u/6854944?s=80&v=4","followers":5,"publicRepos":18,"location":"Sarajevo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "871f29ec7cfd41a9",
-"updatedAt": "2026-12-29T21:32:43.018Z",
+"contentHash": "5f610714caadc0cd",
+"updatedAt": "2026-12-29T22:10:19.527Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-29T21:32:43.018Z"
+"generatedAt": "2026-12-29T22:10:19.527Z"
 }

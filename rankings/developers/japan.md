@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/XiaomingX"><img src="https://avatars.githubusercontent.com/u/5387930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XiaomingX"><b>Y11</b></a><br><sub>&#64;XiaomingX</sub></td>
-<td align="right"><b>11,431</b></td>
+<td align="right"><b>11,430</b></td>
 <td align="right">63</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -801,7 +801,7 @@
 | 167 | [Kosuke Adachi](https://github.com/foostan) <sub>&#64;foostan</sub> | **863** | 125 | <sub>Tokyo</sub> |
 | 168 | [Ryohei Sasaki](https://github.com/rsasaki0109) <sub>&#64;rsasaki0109</sub> | **861** | 170 | <sub>Japan</sub> |
 | 169 | [Ryuta Kamizono](https://github.com/kamipo) <sub>&#64;kamipo</sub> | **858** | 104 | <sub>Tokyo, Japan</sub> |
-| 170 | [ogaclejapan](https://github.com/ogaclejapan) <sub>&#64;ogaclejapan</sub> | **854** | 41 | <sub>Japan</sub> |
+| 170 | [ogaclejapan](https://github.com/ogaclejapan) <sub>&#64;ogaclejapan</sub> | **855** | 41 | <sub>Japan</sub> |
 | 171 | [Yosuke Ishikawa](https://github.com/ishkawa) <sub>&#64;ishkawa</sub> | **853** | 110 | <sub>Tokyo, Japan</sub> |
 | 172 | [Eiji Kitamura](https://github.com/agektmr) <sub>&#64;agektmr</sub> | **853** | 87 | <sub>Tokyo, Japan</sub> |
 | 173 | [Takashi Kitao](https://github.com/kitao) <sub>&#64;kitao</sub> | **850** | 42 | <sub>Tokyo, Japan</sub> |
@@ -852,7 +852,7 @@
 | 218 | [Blaž Hrastnik](https://github.com/archseer) <sub>&#64;archseer</sub> | **745** | 105 | <sub>Tokyo, Japan</sub> |
 | 219 | [skanehira](https://github.com/skanehira) <sub>&#64;skanehira</sub> | **744** | 354 | <sub>Japan</sub> |
 | 220 | [小莫](https://github.com/houko) <sub>&#64;houko</sub> | **742** | 69 | <sub>Tokyo</sub> |
-| 221 | [Masaki ISHIYAMA](https://github.com/babarot) <sub>&#64;babarot</sub> | **739** | 350 | <sub>Tokyo, Japan</sub> |
+| 221 | [Masaki ISHIYAMA](https://github.com/babarot) <sub>&#64;babarot</sub> | **740** | 350 | <sub>Tokyo, Japan</sub> |
 | 222 | [Jianming &quot;Ash&quot; Chen](https://github.com/ashchan) <sub>&#64;ashchan</sub> | **739** | 46 | <sub>Saitama Japan</sub> |
 | 223 | [Tomoki Hayashi](https://github.com/kan-bayashi) <sub>&#64;kan-bayashi</sub> | **734** | 41 | <sub>Nagoya</sub> |
 | 224 | [Tatsunori Tanaka](https://github.com/bytatsu0302) <sub>&#64;bytatsu0302</sub> | **734** | 0 | <sub>Tokyo</sub> |

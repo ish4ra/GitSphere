@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/mubassirhayat"><img src="https://avatars.githubusercontent.com/u/6506964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mubassirhayat"><b>Mubassir Hayat</b></a><br><sub>&#64;mubassirhayat</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">399</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

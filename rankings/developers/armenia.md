@@ -255,30 +255,30 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/mahdis24"><img src="https://avatars.githubusercontent.com/u/17318665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahdis24"><b>Mahdi Salek</b></a><br><sub>&#64;mahdis24</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">13</td>
+<td><a href="https://github.com/vtereshkov"><img src="https://avatars.githubusercontent.com/u/52492460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtereshkov"><b>Vasiliy Tereshkov</b></a><br><sub>&#64;vtereshkov</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">19</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/vtereshkov"><img src="https://avatars.githubusercontent.com/u/52492460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtereshkov"><b>Vasiliy Tereshkov</b></a><br><sub>&#64;vtereshkov</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">20</td>
-<td><sub>Yerevan, Armenia</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/Hrant-Khachatrian"><img src="https://avatars.githubusercontent.com/u/933808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hrant-Khachatrian"><b>Hrant Khachatrian</b></a><br><sub>&#64;Hrant-Khachatrian</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">31</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
+<td align="right">36</td>
+<td><a href="https://github.com/mahdis24"><img src="https://avatars.githubusercontent.com/u/17318665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahdis24"><b>Mahdi Salek</b></a><br><sub>&#64;mahdis24</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">13</td>
+<td><sub>Yerevan, Armenia</sub></td>
+</tr>
+<tr>
 <td align="right">37</td>
 <td><a href="https://github.com/0xF6"><img src="https://avatars.githubusercontent.com/u/13326808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xF6"><b>Yuuki Wesp</b></a><br><sub>&#64;0xF6</sub></td>
 <td align="right"><b>170</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><sub>Yerevan</sub></td>
 </tr>
 <tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/antranigv"><img src="https://avatars.githubusercontent.com/u/5600749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antranigv"><b>Antranig Vartanian</b></a><br><sub>&#64;antranigv</sub></td>
 <td align="right"><b>170</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,468 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 51 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

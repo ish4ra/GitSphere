@@ -994,10 +994,10 @@
 | 352 | [WeiWei](https://github.com/WeiYun0912) <sub>&#64;WeiYun0912</sub> | **186** | 150 | <sub>Kaohsiung, TW</sub> |
 | 353 | [Youjun Yu(余佑駿)](https://github.com/littlefish0331) <sub>&#64;littlefish0331</sub> | **186** | 53 | <sub>Taiwan, Taipei</sub> |
 | 354 | [whats2000](https://github.com/whats2000) <sub>&#64;whats2000</sub> | **184** | 150 | <sub>Taiwan</sub> |
-| 355 | [Tai An Su](https://github.com/taiansu) <sub>&#64;taiansu</sub> | **183** | 91 | <sub>Taiwan</sub> |
-| 356 | [WeiYuan](https://github.com/v123582) <sub>&#64;v123582</sub> | **183** | 84 | <sub>Taiwan</sub> |
-| 357 | [Alan Li](https://github.com/lebr0nli) <sub>&#64;lebr0nli</sub> | **183** | 54 | <sub>Taiwan</sub> |
-| 358 | [Mose](https://github.com/mose) <sub>&#64;mose</sub> | **182** | 137 | <sub>Taipei, Taiwan</sub> |
+| 355 | [Mose](https://github.com/mose) <sub>&#64;mose</sub> | **183** | 137 | <sub>Taipei, Taiwan</sub> |
+| 356 | [Tai An Su](https://github.com/taiansu) <sub>&#64;taiansu</sub> | **183** | 91 | <sub>Taiwan</sub> |
+| 357 | [WeiYuan](https://github.com/v123582) <sub>&#64;v123582</sub> | **183** | 84 | <sub>Taiwan</sub> |
+| 358 | [Alan Li](https://github.com/lebr0nli) <sub>&#64;lebr0nli</sub> | **183** | 54 | <sub>Taiwan</sub> |
 | 359 | [Jyun-An Chen](https://github.com/ColtenOuO) <sub>&#64;ColtenOuO</sub> | **181** | 90 | <sub>Tainan, Taiwan</sub> |
 | 360 | [趙令文](https://github.com/bradchao) <sub>&#64;bradchao</sub> | **180** | 647 | <sub>Taiwan</sub> |
 | 361 | [azole](https://github.com/azole) <sub>&#64;azole</sub> | **180** | 83 | <sub>Taiwan</sub> |
@@ -1015,17 +1015,17 @@
 | 373 | [Yi-Feng Tzeng (ant)](https://github.com/yftzeng) <sub>&#64;yftzeng</sub> | **175** | 26 | <sub>Taiwan</sub> |
 | 374 | [davidlei](https://github.com/davidleitw) <sub>&#64;davidleitw</sub> | **174** | 100 | <sub>Taiwan</sub> |
 | 375 | [Elina](https://github.com/ranile) <sub>&#64;ranile</sub> | **174** | 92 | <sub>Taipei, Taiwan</sub> |
-| 376 | [CabLate](https://github.com/cablate) <sub>&#64;cablate</sub> | **174** | 24 | <sub>Taiwan</sub> |
-| 377 | [oxxo](https://github.com/oxxostudio) <sub>&#64;oxxostudio</sub> | **174** | 8 | <sub>Kaohsiung, Taiwan</sub> |
-| 378 | [Andrew Ng](https://github.com/ayn) <sub>&#64;ayn</sub> | **173** | 59 | <sub>Taipei</sub> |
-| 379 | [Po-Chih Huang](https://github.com/pochih) <sub>&#64;pochih</sub> | **173** | 26 | <sub>Taipei, Taiwan</sub> |
-| 380 | [Yang Hau](https://github.com/howjmay) <sub>&#64;howjmay</sub> | **172** | 252 | <sub>Tainan</sub> |
-| 381 | [Pangfeng Liu](https://github.com/pangfengliu) <sub>&#64;pangfengliu</sub> | **172** | 20 | <sub>Taiwan</sub> |
-| 382 | [fustyles](https://github.com/fustyles) <sub>&#64;fustyles</sub> | **172** | 9 | <sub>Taiwan</sub> |
-| 383 | [Summit Suen](https://github.com/suensummit) <sub>&#64;suensummit</sub> | **171** | 324 | <sub>Taipei, Taiwan</sub> |
-| 384 | [Andy Hsu](https://github.com/SSARCandy) <sub>&#64;SSARCandy</sub> | **171** | 103 | <sub>Taiwan</sub> |
+| 376 | [oxxo](https://github.com/oxxostudio) <sub>&#64;oxxostudio</sub> | **174** | 8 | <sub>Kaohsiung, Taiwan</sub> |
+| 377 | [Andrew Ng](https://github.com/ayn) <sub>&#64;ayn</sub> | **173** | 59 | <sub>Taipei</sub> |
+| 378 | [Po-Chih Huang](https://github.com/pochih) <sub>&#64;pochih</sub> | **173** | 26 | <sub>Taipei, Taiwan</sub> |
+| 379 | [CabLate](https://github.com/cablate) <sub>&#64;cablate</sub> | **173** | 24 | <sub>Taiwan</sub> |
+| 380 | [Summit Suen](https://github.com/suensummit) <sub>&#64;suensummit</sub> | **172** | 324 | <sub>Taipei, Taiwan</sub> |
+| 381 | [Yang Hau](https://github.com/howjmay) <sub>&#64;howjmay</sub> | **172** | 253 | <sub>Tainan</sub> |
+| 382 | [Pangfeng Liu](https://github.com/pangfengliu) <sub>&#64;pangfengliu</sub> | **172** | 20 | <sub>Taiwan</sub> |
+| 383 | [fustyles](https://github.com/fustyles) <sub>&#64;fustyles</sub> | **172** | 9 | <sub>Taiwan</sub> |
+| 384 | [Andy Hsu](https://github.com/SSARCandy) <sub>&#64;SSARCandy</sub> | **171** | 104 | <sub>Taiwan</sub> |
 | 385 | [尤 川豪](https://github.com/howtomakeaturn) <sub>&#64;howtomakeaturn</sub> | **171** | 91 | <sub>台灣</sub> |
-| 386 | [Hao-Tian Ted Lu](https://github.com/tedlu-tw) <sub>&#64;tedlu-tw</sub> | **171** | 23 | <sub>Taipei, Taiwan</sub> |
+| 386 | [Hao-Tian Ted Lu](https://github.com/tedlu-tw) <sub>&#64;tedlu-tw</sub> | **171** | 24 | <sub>Taipei, Taiwan</sub> |
 | 387 | [Harry Potter](https://github.com/fbef0102) <sub>&#64;fbef0102</sub> | **171** | 15 | <sub>Taiwan</sub> |
 | 388 | [Poy Chang](https://github.com/poychang) <sub>&#64;poychang</sub> | **170** | 360 | <sub>Taiwan</sub> |
 | 389 | [S.Y. Lee](https://github.com/siygle) <sub>&#64;siygle</sub> | **170** | 200 | <sub>Taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

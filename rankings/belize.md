@@ -370,7 +370,7 @@
 <td><img src="https://github.com/NMS-Belize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NMS-Belize/surface-cdms"><b>NMS-Belize/surface-cdms</b></a><br><sub>System for Unified Real-time monitoring and Forecasting of Atmospheric and Climatic Events</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -733,11 +733,11 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 25 | ████████ | 191 | #1 <a href="https://github.com/astros3x/Astri">astros3x/Astri</a> |
-| Python | 16 | █████▏ | 177 | #3 <a href="https://github.com/Privex/postfix-parser">Privex/postfix-parser</a> |
+| Python | 15 | ████▊ | 174 | #3 <a href="https://github.com/Privex/postfix-parser">Privex/postfix-parser</a> |
 | JavaScript | 10 | ███▎ | 41 | #13 <a href="https://github.com/nova-network-inc/nova-swap">nova-network-inc/nova-swap</a> |
+| HTML | 7 | ██▎ | 31 | #16 <a href="https://github.com/Prufio/PRUF">Prufio/PRUF</a> |
 | Go | 7 | ██▎ | 25 | #20 <a href="https://github.com/hellcat443/hellcat">hellcat443/hellcat</a> |
 | Shell | 6 | █▉ | 59 | #5 <a href="https://github.com/Privex/shell-core">Privex/shell-core</a> |
-| HTML | 6 | █▉ | 28 | #16 <a href="https://github.com/Prufio/PRUF">Prufio/PRUF</a> |
 | C++ | 5 | █▋ | 77 | #2 <a href="https://github.com/wagerr/wagerr">wagerr/wagerr</a> |
 | TypeScript | 5 | █▋ | 14 | #28 <a href="https://github.com/nova-network-inc/nova-explorer">nova-network-inc/nova-explorer</a> |
 | C | 4 | █▎ | 17 | #14 <a href="https://github.com/AlexDev404/SquirrelOS">AlexDev404/SquirrelOS</a> |

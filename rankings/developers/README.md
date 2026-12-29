@@ -30,7 +30,7 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 | 🥉 | 🇧🇷 <a href="./brazil.md">Brazil</a> | **734k** | ███▏ | <sub>&#64;gustavoguanabara · 119k</sub> |
 | 4 | 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a> | **675k** | ██▉ | <sub>&#64;mattpocock · 62k</sub> |
 | 5 | 🇮🇳 <a href="./india.md">India</a> | **603k** | ██▌ | <sub>&#64;hiteshchoudhary · 62k</sub> |
-| 6 | 🇨🇦 <a href="./canada.md">Canada</a> | **458k** | █▉ | <sub>&#64;wesbos · 37k</sub> |
+| 6 | 🇨🇦 <a href="./canada.md">Canada</a> | **457k** | █▉ | <sub>&#64;wesbos · 37k</sub> |
 | 7 | 🇩🇪 <a href="./germany.md">Germany</a> | **436k** | █▉ | <sub>&#64;schacon · 15k</sub> |
 | 8 | 🇯🇵 <a href="./japan.md">Japan</a> | **413k** | █▊ | <sub>&#64;antfu · 41k</sub> |
 | 9 | 🇸🇬 <a href="./singapore.md">Singapore</a> | **345k** | █▌ | <sub>&#64;yyx990803 · 111k</sub> |
@@ -160,7 +160,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 41 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 1,000 | 7.5k | <sub>&#64;tortuvshin · 1.7k</sub> |
 | 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 6.1k | <sub>&#64;Lienol · 955</sub> |
 | 43 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟢 792 | 4.6k | <sub>&#64;Kemalstudio · 244</sub> |
-| 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟢 1,000 | 4.6k | <sub>&#64;abdullokhonz · 425</sub> |
+| 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟢 1,000 | 4.2k | <sub>&#64;RahimovAbdurahmon · 286</sub> |
 | 45 | 🇧🇭 [Bahrain](./bahrain.md) | 🟢 1,000 | 3.8k | <sub>&#64;walidshaari · 722</sub> |
 | 46 | 🇲🇻 [Maldives](./maldives.md) | 🟢 887 | 3.5k | <sub>&#64;CustomIcon · 209</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟢 695 | 2.0k | <sub>&#64;esticrayon · 624</sub> |
@@ -235,7 +235,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇺🇸 [United States](./united-states.md) | 🟢 1,000 | 2.4M | <sub>&#64;torvalds · 336k</sub> |
-| 2 | 🇨🇦 [Canada](./canada.md) | 🟢 1,000 | 458k | <sub>&#64;wesbos · 37k</sub> |
+| 2 | 🇨🇦 [Canada](./canada.md) | 🟢 1,000 | 457k | <sub>&#64;wesbos · 37k</sub> |
 | 3 | 🇲🇽 [Mexico](./mexico.md) | 🟡 1,000 | 79k | <sub>&#64;LeonidasEsteban · 5.1k</sub> |
 | 4 | 🇨🇷 [Costa Rica](./costa-rica.md) | 🟡 1,000 | 28k | <sub>&#64;Klerith · 16k</sub> |
 | 5 | 🇸🇻 [El Salvador](./el-salvador.md) | 🟢 1,000 | 22k | <sub>&#64;binux · 2.8k</sub> |

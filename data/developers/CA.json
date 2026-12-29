@@ -10,7 +10,7 @@
   {"rank":1,"id":"MDQ6VXNlcjE3NjAxMw==","login":"wesbos","name":"Wes Bos","url":"https://github.com/wesbos","avatarUrl":"https://avatars.githubusercontent.com/u/176013?s=80&v=4","followers":36842,"publicRepos":444,"location":"Hamilton, Ontario","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjQzNTE2NTU0","login":"standardgalactic","name":"Cogito Ergo Sum","url":"https://github.com/standardgalactic","avatarUrl":"https://avatars.githubusercontent.com/u/43516554?s=80&v=4","followers":35024,"publicRepos":24874,"location":"Canada","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":3,"id":"MDQ6VXNlcjEyOTA2Mzk=","login":"jadijadi","name":"Jadi","url":"https://github.com/jadijadi","avatarUrl":"https://avatars.githubusercontent.com/u/1290639?s=80&v=4","followers":25607,"publicRepos":123,"location":"Canada","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
-  {"rank":4,"id":"MDQ6VXNlcjEwNTEyNw==","login":"developit","name":"Jason Miller","url":"https://github.com/developit","avatarUrl":"https://avatars.githubusercontent.com/u/105127?s=80&v=4","followers":13567,"publicRepos":351,"location":"Hamilton, Ontario, Canada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
+  {"rank":4,"id":"MDQ6VXNlcjEwNTEyNw==","login":"developit","name":"Jason Miller","url":"https://github.com/developit","avatarUrl":"https://avatars.githubusercontent.com/u/105127?s=80&v=4","followers":13562,"publicRepos":351,"location":"Hamilton, Ontario, Canada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":5,"id":"MDQ6VXNlcjQzMjMxODA=","login":"adamwathan","name":"Adam Wathan","url":"https://github.com/adamwathan","avatarUrl":"https://avatars.githubusercontent.com/u/4323180?s=80&v=4","followers":13451,"publicRepos":178,"location":"Ontario, Canada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":6,"id":"MDQ6VXNlcjM1OTIzOQ==","login":"shiftkey","name":"Brendan Forster","url":"https://github.com/shiftkey","avatarUrl":"https://avatars.githubusercontent.com/u/359239?s=80&v=4","followers":11554,"publicRepos":191,"location":"Canada","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":7,"id":"MDQ6VXNlcjEwNzc2MjMw","login":"aneagoie","name":"Andrei Neagoie","url":"https://github.com/aneagoie","avatarUrl":"https://avatars.githubusercontent.com/u/10776230?s=80&v=4","followers":10777,"publicRepos":148,"location":"Toronto, Canada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjcxOTcyMg==","login":"leebenson","name":"Lee Benson","url":"https://github.com/leebenson","avatarUrl":"https://avatars.githubusercontent.com/u/719722?s=80&v=4","followers":258,"publicRepos":18,"location":"Toronto, ON, Canada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":1000,"id":"MDQ6VXNlcjEzOTQ5OQ==","login":"dashed","name":"Alberto Leal","url":"https://github.com/dashed","avatarUrl":"https://avatars.githubusercontent.com/u/139499?s=80&v=4","followers":257,"publicRepos":204,"location":"Toronto, Canada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "d0f532c46280afcd",
-"updatedAt": "2026-12-29T21:32:43.018Z",
+"contentHash": "6d1dd9362a4dc903",
+"updatedAt": "2026-12-29T22:10:19.527Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2026-12-29T21:32:43.018Z"
+"generatedAt": "2026-12-29T22:10:19.527Z"
 }

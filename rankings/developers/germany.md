@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/sokra"><img src="https://avatars.githubusercontent.com/u/1365881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokra"><b>Tobias Koppers</b></a><br><sub>&#64;sokra</sub></td>
-<td align="right"><b>9,628</b></td>
+<td align="right"><b>9,627</b></td>
 <td align="right">132</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/mxmnk"><img src="https://avatars.githubusercontent.com/u/46030850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxmnk"><b>Jerzy</b></a><br><sub>&#64;mxmnk</sub></td>
-<td align="right"><b>6,420</b></td>
+<td align="right"><b>6,419</b></td>
 <td align="right">7</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -873,7 +873,7 @@
 | 239 | [Aristotelis](https://github.com/glutanimate) <sub>&#64;glutanimate</sub> | **1,054** | 98 | <sub>Germany</sub> |
 | 240 | [Bernd Ruecker](https://github.com/berndruecker) <sub>&#64;berndruecker</sub> | **1,049** | 85 | <sub>Berlin</sub> |
 | 241 | [Alexander Jung](https://github.com/aleju) <sub>&#64;aleju</sub> | **1,049** | 24 | <sub>Germany</sub> |
-| 242 | [Levente Polyak](https://github.com/anthraxx) <sub>&#64;anthraxx</sub> | **1,047** | 94 | <sub>Germany</sub> |
+| 242 | [Levente Polyak](https://github.com/anthraxx) <sub>&#64;anthraxx</sub> | **1,048** | 94 | <sub>Germany</sub> |
 | 243 | [Adam Wiggins](https://github.com/adamwiggins) <sub>&#64;adamwiggins</sub> | **1,044** | 102 | <sub>Berlin</sub> |
 | 244 | [Friedel Ziegelmayer](https://github.com/dignifiedquire) <sub>&#64;dignifiedquire</sub> | **1,043** | 552 | <sub>Germany</sub> |
 | 245 | [Lars Vogel](https://github.com/vogella) <sub>&#64;vogella</sub> | **1,040** | 127 | <sub>Hamburg</sub> |
@@ -1283,8 +1283,8 @@
 | 633 | [Coding-Crashkurse](https://github.com/Coding-Crashkurse) <sub>&#64;Coding-Crashkurse</sub> | **497** | 300 | <sub>Germany, Munich</sub> |
 | 634 | [billy rennekamp](https://github.com/okwme) <sub>&#64;okwme</sub> | **497** | 162 | <sub>Berlin</sub> |
 | 635 | [Mathias Meyer](https://github.com/roidrage) <sub>&#64;roidrage</sub> | **497** | 135 | <sub>Berlin, Germany</sub> |
-| 636 | [Devran Cosmo Uenal](https://github.com/Cosmo) <sub>&#64;Cosmo</sub> | **497** | 87 | <sub>Munich, Germany</sub> |
-| 637 | [Marco Gomiero](https://github.com/prof18) <sub>&#64;prof18</sub> | **496** | 90 | <sub>Berlin</sub> |
+| 636 | [Marco Gomiero](https://github.com/prof18) <sub>&#64;prof18</sub> | **496** | 90 | <sub>Berlin</sub> |
+| 637 | [Devran Cosmo Uenal](https://github.com/Cosmo) <sub>&#64;Cosmo</sub> | **496** | 87 | <sub>Munich, Germany</sub> |
 | 638 | [Till Rohrmann](https://github.com/tillrohrmann) <sub>&#64;tillrohrmann</sub> | **495** | 134 | <sub>Berlin, Germany</sub> |
 | 639 | [Fabian Bader](https://github.com/f-bader) <sub>&#64;f-bader</sub> | **495** | 96 | <sub>Hamburg, Germany</sub> |
 | 640 | [Sagar Viradiya](https://github.com/sagar-viradiya) <sub>&#64;sagar-viradiya</sub> | **495** | 76 | <sub>Berlin, Germany</sub> |

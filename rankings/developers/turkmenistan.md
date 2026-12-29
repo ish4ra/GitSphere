@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/YslamB"><img src="https://avatars.githubusercontent.com/u/77550435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YslamB"><b>Yslam Berdaliyev</b></a><br><sub>&#64;YslamB</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">29</td>
+<td><sub>Ashgabat</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/Shamil1001"><img src="https://avatars.githubusercontent.com/u/91559474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shamil1001"><b>Shamil</b></a><br><sub>&#64;Shamil1001</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">18</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/YslamB"><img src="https://avatars.githubusercontent.com/u/77550435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YslamB"><b>Yslam Berdaliyev</b></a><br><sub>&#64;YslamB</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">29</td>
-<td><sub>Ashgabat</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>

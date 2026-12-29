@@ -749,7 +749,7 @@
 | 115 | [Ioannis Kakavas](https://github.com/jkakavas) <sub>&#64;jkakavas</sub> | **186** | 50 | <sub>Athens, Greece</sub> |
 | 116 | [ObserverOfTime](https://github.com/ObserverOfTime) <sub>&#64;ObserverOfTime</sub> | **182** | 47 | <sub>Athens, Greece</sub> |
 | 117 | [Giorgos Logiotatidis](https://github.com/glogiotatidis) <sub>&#64;glogiotatidis</sub> | **178** | 338 | <sub>Athens, Greece</sub> |
-| 118 | [Manos Pitsidianakis](https://github.com/epilys) <sub>&#64;epilys</sub> | **178** | 96 | <sub>Athens, Greece</sub> |
+| 118 | [Manos Pitsidianakis](https://github.com/epilys) <sub>&#64;epilys</sub> | **178** | 95 | <sub>Athens, Greece</sub> |
 | 119 | [Thodoris Greasidis](https://github.com/thgreasi) <sub>&#64;thgreasi</sub> | **176** | 73 | <sub>Greece</sub> |
 | 120 | [Serafeim Papastefanos](https://github.com/spapas) <sub>&#64;spapas</sub> | **175** | 216 | <sub>Athens, Greece</sub> |
 | 121 | [John Torakis](https://github.com/operatorequals) <sub>&#64;operatorequals</sub> | **175** | 53 | <sub>Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

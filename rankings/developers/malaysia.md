@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/mahmudahsan"><img src="https://avatars.githubusercontent.com/u/250488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahmudahsan"><b>Mahmud Ahsan</b></a><br><sub>&#64;mahmudahsan</sub></td>
-<td align="right"><b>877</b></td>
+<td align="right"><b>878</b></td>
 <td align="right">77</td>
 <td><sub>Cyberjaya, Malaysia</sub></td>
 </tr>
@@ -473,44 +473,44 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/ihatezlp"><img src="https://avatars.githubusercontent.com/u/298579201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihatezlp"><b>ZLP</b></a><br><sub>&#64;ihatezlp</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">19</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/sandokanCat"><img src="https://avatars.githubusercontent.com/u/170438344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandokanCat"><b>Gonzalo Cabezas Núñez</b></a><br><sub>&#64;sandokanCat</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">17</td>
-<td><sub>Mompracem, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/samleong123"><img src="https://avatars.githubusercontent.com/u/58818070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samleong123"><b>Sam Sam</b></a><br><sub>&#64;samleong123</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">45</td>
 <td><sub>Petaling Jaya , Selangor , Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/AliCharper"><img src="https://avatars.githubusercontent.com/u/12136692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliCharper"><b>AliKolahdoozan</b></a><br><sub>&#64;AliCharper</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">18</td>
 <td><sub>KUL/Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/samtarmizi"><img src="https://avatars.githubusercontent.com/u/48077864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samtarmizi"><b>TARMIZI SANUSI</b></a><br><sub>&#64;samtarmizi</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">106</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/specterjwg"><img src="https://avatars.githubusercontent.com/u/32509423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/specterjwg"><b>specterjwg</b></a><br><sub>&#64;specterjwg</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">4</td>
 <td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/sandokanCat"><img src="https://avatars.githubusercontent.com/u/170438344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandokanCat"><b>Gonzalo Cabezas Núñez</b></a><br><sub>&#64;sandokanCat</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">17</td>
+<td><sub>Mompracem, Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>

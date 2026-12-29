@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mishakorzik"><img src="https://avatars.githubusercontent.com/u/68460974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mishakorzik"><b>He1Zen</b></a><br><sub>&#64;mishakorzik</sub></td>
-<td align="right"><b>3,228</b></td>
+<td align="right"><b>3,230</b></td>
 <td align="right">55</td>
 <td><sub>Україна (Ukraine)</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Magerko"><img src="https://avatars.githubusercontent.com/u/192038783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Magerko"><b>Maks</b></a><br><sub>&#64;Magerko</sub></td>
-<td align="right"><b>962</b></td>
+<td align="right"><b>964</b></td>
 <td align="right">31</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -864,11 +864,11 @@
 | 230 | [Anatoliy Guskov](https://github.com/retspen) <sub>&#64;retspen</sub> | **185** | 26 | <sub>Ukraine</sub> |
 | 231 | [Andrey Koryagin (Avislab)](https://github.com/avislab) <sub>&#64;avislab</sub> | **185** | 8 | <sub>Ukraine</sub> |
 | 232 | [Yurii Karabas](https://github.com/uriyyo) <sub>&#64;uriyyo</sub> | **184** | 69 | <sub>Ukraine</sub> |
-| 233 | [Dmytro Kryvoruchko](https://github.com/dkrivoruchko) <sub>&#64;dkrivoruchko</sub> | **184** | 3 | <sub>Kyiv</sub> |
+| 233 | [Dmytro Kryvoruchko](https://github.com/dkrivoruchko) <sub>&#64;dkrivoruchko</sub> | **184** | 4 | <sub>Kyiv</sub> |
 | 234 | [0xK1](https://github.com/kbachnik) <sub>&#64;kbachnik</sub> | **184** | 0 | <sub>Ukraine</sub> |
 | 235 | [Dmytro Nechai](https://github.com/nechaido) <sub>&#64;nechaido</sub> | **183** | 16 | <sub>Kyiv, Ukraine</sub> |
 | 236 | [ItGid.info](https://github.com/itgidinfo) <sub>&#64;itgidinfo</sub> | **182** | 20 | <sub>Ukraine, Kyiv</sub> |
-| 237 | [Maksym](https://github.com/Y-Maxym) <sub>&#64;Y-Maxym</sub> | **179** | 38 | <sub>Ukraine</sub> |
+| 237 | [Maksym](https://github.com/Y-Maxym) <sub>&#64;Y-Maxym</sub> | **180** | 38 | <sub>Ukraine</sub> |
 | 238 | [Dmitri Chernysh](https://github.com/dmitriy-chernysh) <sub>&#64;dmitriy-chernysh</sub> | **179** | 23 | <sub>Ukraine, Dnipro</sub> |
 | 239 | [Misha Hrynko](https://github.com/mgrinko) <sub>&#64;mgrinko</sub> | **178** | 181 | <sub>Kharkov, Ukraine</sub> |
 | 240 | [Andrew Dunai](https://github.com/and3rson) <sub>&#64;and3rson</sub> | **178** | 169 | <sub>🦁Lviv, 🇺🇦 Ukraine</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

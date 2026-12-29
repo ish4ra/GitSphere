@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 997</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 999</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/steevehook"><img src="https://avatars.githubusercontent.com/u/16312516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steevehook"><b>Steve Hook</b></a><br><sub>&#64;steevehook</sub></td>
-<td align="right"><b>186</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">38</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Ywxig"><img src="https://avatars.githubusercontent.com/u/82500877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ywxig"><b>Ywxig</b></a><br><sub>&#64;Ywxig</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">23</td>
 <td><sub>Moldova Chisinau</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,688 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,683 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

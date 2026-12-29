@@ -21,13 +21,13 @@ Every ranked repository grouped by its primary language.
 | --: | :-- | --: | :-- | --: | --: | :-- |
 | 1 | **Python** | 3,343 | ████████ | 12M | 248 | <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
 | 2 | **JavaScript** | 3,104 | ███████▍ | 7.7M | 248 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
-| 3 | **TypeScript** | 2,369 | █████▋ | 9.0M | 243 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
-| 4 | **HTML** | 1,171 | ██▊ | 1.1M | 236 | <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
+| 3 | **TypeScript** | 2,371 | █████▋ | 9.0M | 243 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
+| 4 | **HTML** | 1,172 | ██▊ | 1.1M | 236 | <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
 | 5 | **PHP** | 1,099 | ██▋ | 1.1M | 210 | <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
 | 6 | **Java** | 1,001 | ██▍ | 2.1M | 221 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
-| 7 | **Rust** | 831 | ██ | 3.2M | 188 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
-| 8 | **Go** | 822 | ██ | 3.6M | 187 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
-| 9 | **C#** | 805 | █▉ | 1.3M | 198 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
+| 7 | **Rust** | 829 | ██ | 3.2M | 188 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
+| 8 | **Go** | 821 | ██ | 3.6M | 187 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
+| 9 | **C#** | 805 | █▉ | 1.3M | 199 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
 | 10 | **C++** | 770 | █▉ | 2.1M | 206 | <a href="https://github.com/electron/electron">electron/electron</a> |
 | 11 | **Shell** | 616 | █▌ | 1.9M | 209 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
 | 12 | **C** | 605 | █▌ | 1.7M | 199 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
@@ -91,7 +91,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>TypeScript</b> — 2,369 repositories · ★ 9.0M</summary>
+<summary><b>TypeScript</b> — 2,371 repositories · ★ 9.0M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -109,7 +109,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>HTML</b> — 1,171 repositories · ★ 1.1M</summary>
+<summary><b>HTML</b> — 1,172 repositories · ★ 1.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -163,7 +163,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Rust</b> — 831 repositories · ★ 3.2M</summary>
+<summary><b>Rust</b> — 829 repositories · ★ 3.2M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -181,7 +181,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Go</b> — 822 repositories · ★ 3.6M</summary>
+<summary><b>Go</b> — 821 repositories · ★ 3.6M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |

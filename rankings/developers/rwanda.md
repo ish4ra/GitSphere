@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/innocentemutabazi"><img src="https://avatars.githubusercontent.com/u/159420918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innocentemutabazi"><b>Innocente Mutabazi Umuhuza</b></a><br><sub>&#64;innocentemutabazi</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">75</td>
 <td><sub>Kigali</sub></td>
 </tr>
@@ -924,17 +924,17 @@
 | 282 | [Belise IGIHOZO](https://github.com/Belarts250) <sub>&#64;Belarts250</sub> | **41** | 64 | <sub>Rwanda</sub> |
 | 283 | [Placide IRANDORA](https://github.com/placideirandora) <sub>&#64;placideirandora</sub> | **41** | 64 | <sub>Kigali, Rwanda</sub> |
 | 284 | [Edisthon](https://github.com/Edisthon) <sub>&#64;Edisthon</sub> | **41** | 52 | <sub>Kigali, Rwanda</sub> |
-| 285 | [Kevin MK](https://github.com/mbonikev) <sub>&#64;mbonikev</sub> | **41** | 35 | <sub>Rwanda</sub> |
-| 286 | [Dusabe Shema Herve](https://github.com/shemaherve) <sub>&#64;shemaherve</sub> | **41** | 23 | <sub>Kigali ,Rwanda</sub> |
-| 287 | [Niyonkuru Bertin](https://github.com/niyobertin) <sub>&#64;niyobertin</sub> | **41** | 16 | <sub>Rwanda</sub> |
-| 288 | [Kevin Rebakure](https://github.com/KevinRebakure) <sub>&#64;KevinRebakure</sub> | **41** | 8 | <sub>Kigali, Rwanda</sub> |
-| 289 | [Jonathan Shyaka](https://github.com/drayzii) <sub>&#64;drayzii</sub> | **41** | 2 | <sub>Rwanda</sub> |
-| 290 | [Bahati](https://github.com/bahatib) <sub>&#64;bahatib</sub> | **40** | 149 | <sub>Kigali , Rwanda</sub> |
-| 291 | [NGIRIMANA Schadrack](https://github.com/ngirimana) <sub>&#64;ngirimana</sub> | **40** | 118 | <sub>Kigali ,Rwanda</sub> |
-| 292 | [Julius Aries Kanneh, Jr.](https://github.com/JuliusKanneh) <sub>&#64;JuliusKanneh</sub> | **40** | 91 | <sub>Kigali, Rwanda</sub> |
-| 293 | [Brenda Wihogora](https://github.com/Brenda309) <sub>&#64;Brenda309</sub> | **40** | 84 | <sub>Kigali, Rwanda</sub> |
-| 294 | [Jordy Bastien](https://github.com/Jordybastien) <sub>&#64;Jordybastien</sub> | **40** | 67 | <sub>Kigali, Rwanda</sub> |
-| 295 | [Joseph](https://github.com/Irirwanirira) <sub>&#64;Irirwanirira</sub> | **40** | 43 | <sub>Kigali-Rwanda</sub> |
+| 285 | [Dusabe Shema Herve](https://github.com/shemaherve) <sub>&#64;shemaherve</sub> | **41** | 23 | <sub>Kigali ,Rwanda</sub> |
+| 286 | [Niyonkuru Bertin](https://github.com/niyobertin) <sub>&#64;niyobertin</sub> | **41** | 16 | <sub>Rwanda</sub> |
+| 287 | [Kevin Rebakure](https://github.com/KevinRebakure) <sub>&#64;KevinRebakure</sub> | **41** | 8 | <sub>Kigali, Rwanda</sub> |
+| 288 | [Jonathan Shyaka](https://github.com/drayzii) <sub>&#64;drayzii</sub> | **41** | 2 | <sub>Rwanda</sub> |
+| 289 | [Bahati](https://github.com/bahatib) <sub>&#64;bahatib</sub> | **40** | 149 | <sub>Kigali , Rwanda</sub> |
+| 290 | [NGIRIMANA Schadrack](https://github.com/ngirimana) <sub>&#64;ngirimana</sub> | **40** | 118 | <sub>Kigali ,Rwanda</sub> |
+| 291 | [Julius Aries Kanneh, Jr.](https://github.com/JuliusKanneh) <sub>&#64;JuliusKanneh</sub> | **40** | 91 | <sub>Kigali, Rwanda</sub> |
+| 292 | [Brenda Wihogora](https://github.com/Brenda309) <sub>&#64;Brenda309</sub> | **40** | 84 | <sub>Kigali, Rwanda</sub> |
+| 293 | [Jordy Bastien](https://github.com/Jordybastien) <sub>&#64;Jordybastien</sub> | **40** | 67 | <sub>Kigali, Rwanda</sub> |
+| 294 | [Joseph](https://github.com/Irirwanirira) <sub>&#64;Irirwanirira</sub> | **40** | 43 | <sub>Kigali-Rwanda</sub> |
+| 295 | [Kevin MK](https://github.com/mbonikev) <sub>&#64;mbonikev</sub> | **40** | 35 | <sub>Rwanda</sub> |
 | 296 | [Asim Mohamed](https://github.com/asimzz) <sub>&#64;asimzz</sub> | **40** | 30 | <sub>Kigali, Rwanda</sub> |
 | 297 | [Pascaline Uwamahoro](https://github.com/UWAMAHOR) <sub>&#64;UWAMAHOR</sub> | **40** | 20 | <sub>Kigali,Rwanda</sub> |
 | 298 | [Hubert IT](https://github.com/hubertit) <sub>&#64;hubertit</sub> | **40** | 3 | <sub>Kigali</sub> |
@@ -1447,10 +1447,10 @@
 | 789 | [Irakiza Sabin](https://github.com/sabinn12) <sub>&#64;sabinn12</sub> | **16** | 42 | <sub>Kigali, Rwanda</sub> |
 | 790 | [Didier Sangwa](https://github.com/sangwa7) <sub>&#64;sangwa7</sub> | **16** | 42 | <sub>Kigali-Rwanda</sub> |
 | 791 | [Claude IRANZI](https://github.com/HEKNOWSME) <sub>&#64;HEKNOWSME</sub> | **16** | 37 | <sub>Rwanda</sub> |
-| 792 | [Dieu Merci Niyonkuru](https://github.com/dieumerci-niyonkuru) <sub>&#64;dieumerci-niyonkuru</sub> | **16** | 36 | <sub>Kigali , Rwanda</sub> |
-| 793 | [Yves Sheja N M](https://github.com/Preacher-Y) <sub>&#64;Preacher-Y</sub> | **16** | 36 | <sub>Kigali,Rwanda</sub> |
-| 794 | [NDAYISABYE Salim](https://github.com/Salim-54) <sub>&#64;Salim-54</sub> | **16** | 36 | <sub>Kigali</sub> |
-| 795 | [aubin simpeze](https://github.com/aubinleyoung) <sub>&#64;aubinleyoung</sub> | **16** | 35 | <sub>Kigali/Rwanda</sub> |
+| 792 | [aubin simpeze](https://github.com/aubinleyoung) <sub>&#64;aubinleyoung</sub> | **16** | 36 | <sub>Kigali/Rwanda</sub> |
+| 793 | [Dieu Merci Niyonkuru](https://github.com/dieumerci-niyonkuru) <sub>&#64;dieumerci-niyonkuru</sub> | **16** | 36 | <sub>Kigali , Rwanda</sub> |
+| 794 | [Yves Sheja N M](https://github.com/Preacher-Y) <sub>&#64;Preacher-Y</sub> | **16** | 36 | <sub>Kigali,Rwanda</sub> |
+| 795 | [NDAYISABYE Salim](https://github.com/Salim-54) <sub>&#64;Salim-54</sub> | **16** | 36 | <sub>Kigali</sub> |
 | 796 | [Irakuzwa Jean Aime](https://github.com/aimeirak) <sub>&#64;aimeirak</sub> | **16** | 29 | <sub>Rwanda</sub> |
 | 797 | [Benjamin Kwame Amponsah](https://github.com/Benjelino) <sub>&#64;Benjelino</sub> | **16** | 29 | <sub>Kigali, Rwanda</sub> |
 | 798 | [Mathew Kenyi Isaac](https://github.com/mathewkenyi07) <sub>&#64;mathewkenyi07</sub> | **16** | 28 | <sub>kigali Rwanda</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,371 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,367 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

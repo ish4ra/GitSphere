@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/hassansaker"><img src="https://avatars.githubusercontent.com/u/156579985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassansaker"><b>hassansaker</b></a><br><sub>&#64;hassansaker</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">27</td>
-<td><sub>Damascus</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/fahadlilgar"><img src="https://avatars.githubusercontent.com/u/10126571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fahadlilgar"><b>fahadlilgar</b></a><br><sub>&#64;fahadlilgar</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">28</td>
 <td><sub>QRT</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/hassansaker"><img src="https://avatars.githubusercontent.com/u/156579985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassansaker"><b>hassansaker</b></a><br><sub>&#64;hassansaker</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">27</td>
+<td><sub>Damascus</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/CosmicFusion"><img src="https://avatars.githubusercontent.com/u/83735213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CosmicFusion"><b>Ward Nakchbandi (Cosmic Fusion) (Cosmo)</b></a><br><sub>&#64;CosmicFusion</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">80</td>
+<td><sub>Syria, Damascus</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/YaraGh22-engs"><img src="https://avatars.githubusercontent.com/u/50365379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaraGh22-engs"><b>Yara M Esmaiel</b></a><br><sub>&#64;YaraGh22-engs</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">49</td>
 <td><sub>Syria</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/CosmicFusion"><img src="https://avatars.githubusercontent.com/u/83735213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CosmicFusion"><b>Ward Nakchbandi (Cosmic Fusion) (Cosmo)</b></a><br><sub>&#64;CosmicFusion</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">80</td>
-<td><sub>Syria, Damascus</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,947 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 120 of 136 in round 1.
+- **Location discovery:** term 123 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

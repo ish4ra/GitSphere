@@ -241,52 +241,52 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/bearproxy295.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bearproxy295/hxd"><b>bearproxy295/hxd</b></a><br><sub>Hxd is a hex editor for Windows that opens raw binary files and lets you inspect and modify bytes in place without conv…</sub></td>
+<td align="right"><b>669</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/anasfik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anasfik/openai"><b>anasfik/openai</b></a><br><sub>Unofficial typed Dart and Flutter SDK for the OpenAI API, with streaming, tool calling, multimodal features and OpenAI-…</sub></td>
 <td align="right"><b>666</b></td>
 <td align="right">227</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/seuros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seuros/capistrano-puma"><b>seuros/capistrano-puma</b></a><br><sub>Puma integration for Capistrano</sub></td>
 <td align="right"><b>623</b></td>
 <td align="right">296</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>An advanced centralized platform for fetching and managing applications requiring core permissions.</sub></td>
 <td align="right"><b>613</b></td>
 <td align="right">11</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/wassim249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassim249/YT-Navigator"><b>wassim249/YT-Navigator</b></a><br><sub>YT Navigator: AI-powered YouTube content explorer that lets you search and chat with channel videos using AI agents. Ex…</sub></td>
 <td align="right"><b>609</b></td>
 <td align="right">79</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/seuros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seuros/capistrano-sidekiq"><b>seuros/capistrano-sidekiq</b></a><br><sub>Sidekiq integration for Capistrano</sub></td>
 <td align="right"><b>562</b></td>
 <td align="right">301</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/itisnajim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itisnajim/SocketIOUnity"><b>itisnajim/SocketIOUnity</b></a><br><sub>A Wrapper for socket.io-client-csharp to work with Unity.</sub></td>
 <td align="right"><b>510</b></td>
 <td align="right">86</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/bearproxy295.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bearproxy295/hxd"><b>bearproxy295/hxd</b></a><br><sub>Hxd is a hex editor for Windows that opens raw binary files and lets you inspect and modify bytes in place without conv…</sub></td>
-<td align="right"><b>510</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -736,7 +736,7 @@
 | Python | 13 | ██████▉ | 8.7k | #4 <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template">wassim249/fastapi-langgraph-agent-produ…</a> |
 | JavaScript | 10 | █████▍ | 28k | #2 <a href="https://github.com/benweet/stackedit">benweet/stackedit</a> |
 | TypeScript | 7 | ███▊ | 4.6k | #8 <a href="https://github.com/yjose/reactjs-popup">yjose/reactjs-popup</a> |
-| Rust | 7 | ███▊ | 4.1k | #10 <a href="https://github.com/chaqchase/lla">chaqchase/lla</a> |
+| Rust | 7 | ███▊ | 4.3k | #10 <a href="https://github.com/chaqchase/lla">chaqchase/lla</a> |
 | PHP | 6 | ███▎ | 3.2k | #14 <a href="https://github.com/devaslanphp/project-management">devaslanphp/project-management</a> |
 | No language detected | 6 | ███▎ | 2.5k | #26 <a href="https://github.com/s-shemmee/SQL-101">s-shemmee/SQL-101</a> |
 | Go | 5 | ██▋ | 6.0k | #5 <a href="https://github.com/yassinebenaid/bunster">yassinebenaid/bunster</a> |
@@ -745,11 +745,11 @@
 | Svelte | 2 | █▏ | 11k | #3 <a href="https://github.com/Abdenasser/neohtop">Abdenasser/neohtop</a> |
 | Jupyter Notebook | 2 | █▏ | 1.4k | #15 <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow">Akramz/Hands-on-Machine-Learning-with-S…</a> |
 | Vue | 2 | █▏ | 1.4k | #21 <a href="https://github.com/Datlyfe/jira_clone">Datlyfe/jira&#95;clone</a> |
-| Ruby | 2 | █▏ | 1.2k | #33 <a href="https://github.com/seuros/capistrano-puma">seuros/capistrano-puma</a> |
-| Dart | 2 | █▏ | 974 | #32 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
+| Ruby | 2 | █▏ | 1.2k | #34 <a href="https://github.com/seuros/capistrano-puma">seuros/capistrano-puma</a> |
+| Dart | 2 | █▏ | 974 | #33 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
 | PLSQL | 1 | ▌ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
-| Kotlin | 1 | ▌ | 613 | #34 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
-| C# | 1 | ▌ | 510 | #37 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
+| Kotlin | 1 | ▌ | 613 | #35 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
+| C# | 1 | ▌ | 510 | #38 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
 | C | 1 | ▌ | 467 | #43 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
 | Swift | 1 | ▌ | 383 | #56 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
 | R | 1 | ▌ | 363 | #62 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |

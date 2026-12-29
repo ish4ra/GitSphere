@@ -311,80 +311,80 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/Evelynwhite1990.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Evelynwhite1990/thermo-scientific-avizo"><b>Evelynwhite1990/thermo-scientific-avizo</b></a><br><sub>Visualizes and analyzes 3D micro-CT, MRI and microscopy data with segmentation and quantification workflows in the Wind…</sub></td>
+<td align="right"><b>677</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/metayeti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metayeti/mINI"><b>metayeti/mINI</b></a><br><sub>INI file reader and writer</sub></td>
 <td align="right"><b>666</b></td>
 <td align="right">120</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/GregaVrbancic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GregaVrbancic/fastapi-celery"><b>GregaVrbancic/fastapi-celery</b></a> <sub>archived</sub><br><sub>Minimal example utilizing fastapi and celery with RabbitMQ for task queue, Redis for celery backend and flower for moni…</sub></td>
 <td align="right"><b>663</b></td>
 <td align="right">111</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/blazsolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazsolar/android-collapse-calendar-view"><b>blazsolar/android-collapse-calendar-view</b></a><br><sub>Android calendar view that can be toggled between week and month view.</sub></td>
 <td align="right"><b>625</b></td>
 <td align="right">200</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/swift-graphql"><b>maticzav/swift-graphql</b></a><br><sub>A GraphQL client that lets you forget about GraphQL.</sub></td>
 <td align="right"><b>619</b></td>
 <td align="right">68</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/oldproxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oldproxy/chaos-phoenix-fd-5"><b>oldproxy/chaos-phoenix-fd-5</b></a><br><sub>Chaos Phoenix Fd 5 is Chaos Group&#39;s fluid dynamics simulator for VFX artists, adding particle-body interaction and GPU-…</sub></td>
 <td align="right"><b>605</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/alekseykulikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alekseykulikov/storage"><b>alekseykulikov/storage</b></a><br><sub>Asynchronous browser storage with multiple back-ends (IndexedDB, WebSQL, localStorage)</sub></td>
 <td align="right"><b>592</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/RedPitaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedPitaya/RedPitaya"><b>RedPitaya/RedPitaya</b></a><br><sub>Red Pitaya Ecosystem and Applications</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">651</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/matej.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matej/MBPullDownController"><b>matej/MBPullDownController</b></a><br><sub>MBPullDownController, an iOS container view controller for pullable scroll view interfaces.</sub></td>
 <td align="right"><b>555</b></td>
 <td align="right">66</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/decaporg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decaporg/one-click-hugo-cms"><b>decaporg/one-click-hugo-cms</b></a><br><sub>Hugo template with Decap CMS</sub></td>
 <td align="right"><b>542</b></td>
 <td align="right">332</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/CANopenNode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CANopenNode/CanOpenSTM32"><b>CANopenNode/CanOpenSTM32</b></a><br><sub>CANopenNode on STM32 microcontrollers.</sub></td>
 <td align="right"><b>540</b></td>
 <td align="right">195</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/Evelynwhite1990.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Evelynwhite1990/thermo-scientific-avizo"><b>Evelynwhite1990/thermo-scientific-avizo</b></a><br><sub>Visualizes and analyzes 3D micro-CT, MRI and microscopy data with segmentation and quantification workflows in the Wind…</sub></td>
-<td align="right"><b>520</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -735,7 +735,7 @@
 | Python | 19 | ████████ | 48k | #2 <a href="https://github.com/gto76/python-cheatsheet">gto76/python-cheatsheet</a> |
 | JavaScript | 15 | ██████▍ | 42k | #3 <a href="https://github.com/decaporg/decap-cms">decaporg/decap-cms</a> |
 | TypeScript | 8 | ███▍ | 12k | #8 <a href="https://github.com/maticzav/graphql-shield">maticzav/graphql-shield</a> |
-| Rust | 8 | ███▍ | 3.6k | #46 <a href="https://github.com/oldproxy/chaos-phoenix-fd-5">oldproxy/chaos-phoenix-fd-5</a> |
+| Rust | 8 | ███▍ | 3.7k | #42 <a href="https://github.com/Evelynwhite1990/thermo-scientific-avizo">Evelynwhite1990/thermo-scientific-avizo</a> |
 | C | 7 | ███ | 6.4k | #13 <a href="https://github.com/CANopenNode/CANopenNode">CANopenNode/CANopenNode</a> |
 | Go | 6 | ██▌ | 2.2k | #37 <a href="https://github.com/refaktor/rye">refaktor/rye</a> |
 | Objective-C | 5 | ██▏ | 7.2k | #7 <a href="https://github.com/tomaz/appledoc">tomaz/appledoc</a> |
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 238 stars; 150 attributed candidates are tracked.
 - 82 multi-repository owners are queued for expansion.
-- **Location discovery:** term 116 of 220 in round 1.
+- **Location discovery:** term 119 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

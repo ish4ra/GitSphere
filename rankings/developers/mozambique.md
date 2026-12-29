@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 973</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 975</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/jose-bone"><img src="https://avatars.githubusercontent.com/u/79787418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose-bone"><b>José Boné</b></a><br><sub>&#64;jose-bone</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">53</td>
-<td><sub>Quelimane, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/JefferMarcelino"><img src="https://avatars.githubusercontent.com/u/77571208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JefferMarcelino"><b>Jeffer Marcelino</b></a><br><sub>&#64;JefferMarcelino</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">100</td>
 <td><sub>Mozambique, Maputo</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/jose-bone"><img src="https://avatars.githubusercontent.com/u/79787418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose-bone"><b>José Boné</b></a><br><sub>&#64;jose-bone</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">53</td>
+<td><sub>Quelimane, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1672,7 +1672,7 @@
 | Matola | 21 | ▍ | #15 <a href="https://github.com/ltsaiete">&#64;ltsaiete</a> |
 | Maputo - Mozambique | 20 | ▍ | #36 <a href="https://github.com/bernardoaa">&#64;bernardoaa</a> |
 | Maputo-Mozambique | 16 | ▍ | #64 <a href="https://github.com/Jay-Ubisse">&#64;Jay-Ubisse</a> |
-| Quelimane | 9 | ▏ | #9 <a href="https://github.com/jose-bone">&#64;jose-bone</a> |
+| Quelimane | 9 | ▏ | #10 <a href="https://github.com/jose-bone">&#64;jose-bone</a> |
 | Nampula | 9 | ▏ | #23 <a href="https://github.com/EMEDE2014">&#64;EMEDE2014</a> |
 | Tete | 6 | ▏ | #108 <a href="https://github.com/carlosmaemo">&#64;carlosmaemo</a> |
 | Maputo - Moçambique | 5 | ▏ | #161 <a href="https://github.com/juliomrafael">&#64;juliomrafael</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,689 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,684 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 26 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

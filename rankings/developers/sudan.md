@@ -845,7 +845,7 @@
 | 211 | [osman&#95;alsmanie](https://github.com/osmankiv) <sub>&#64;osmankiv</sub> | **7** | 38 | <sub>Sudan</sub> |
 | 212 | [ayman&#95;osman](https://github.com/ayman12015) <sub>&#64;ayman12015</sub> | **7** | 34 | <sub>sudan</sub> |
 | 213 | [Osman Abdelsalam](https://github.com/osmanabdelsalam) <sub>&#64;osmanabdelsalam</sub> | **7** | 32 | <sub>Sudan / Khartoum</sub> |
-| 214 | [Muzammil Software](https://github.com/muzammilsoft) <sub>&#64;muzammilsoft</sub> | **7** | 29 | <sub>Sudan</sub> |
+| 214 | [Muzammil Software](https://github.com/muzammilsoft) <sub>&#64;muzammilsoft</sub> | **7** | 30 | <sub>Sudan</sub> |
 | 215 | [Almontaser Hussien](https://github.com/kakao-bits) <sub>&#64;kakao-bits</sub> | **7** | 26 | <sub>SUDAN, Khartoum, 2/5</sub> |
 | 216 | [TSABEEH HAMED](https://github.com/tsabeeeh) <sub>&#64;tsabeeeh</sub> | **7** | 21 | <sub>Sudan</sub> |
 | 217 | [Motwkel Mohammed](https://github.com/Motwkel-Mohammed) <sub>&#64;Motwkel-Mohammed</sub> | **7** | 17 | <sub>Sudan</sub> |
@@ -1557,13 +1557,13 @@
 | 899 | [gasi-geek](https://github.com/sammyvuro) <sub>&#64;sammyvuro</sub> | **0** | 12 | <sub>Juba-South Sudan</sub> |
 | 900 | [Abdalltef Abdala](https://github.com/AbdalltefAbdalaTEFO69) <sub>&#64;AbdalltefAbdalaTEFO69</sub> | **0** | 11 | <sub>Sudan</sub> |
 | 901 | [Amin Adnan](https://github.com/amiin211) <sub>&#64;amiin211</sub> | **0** | 11 | <sub>Sudan</sub> |
-| 902 | [Mustafa Mohamed](https://github.com/ranone99) <sub>&#64;ranone99</sub> | **0** | 11 | <sub>Sudan/Khartom</sub> |
-| 903 | [ShililXIII](https://github.com/shililXIII) <sub>&#64;shililXIII</sub> | **0** | 11 | <sub>Port sudan sudan</sub> |
-| 904 | [sabah saeed](https://github.com/basic20on-sabah) <sub>&#64;basic20on-sabah</sub> | **0** | 10 | <sub>sudan</sub> |
-| 905 | [MAYM7](https://github.com/MAYM7) <sub>&#64;MAYM7</sub> | **0** | 10 | <sub>Sudan</sub> |
-| 906 | [mohamed bashir alamin hamid](https://github.com/mystrobasheer) <sub>&#64;mystrobasheer</sub> | **0** | 10 | <sub>Sudan , Khartoum</sub> |
-| 907 | [Osman Mohammmed](https://github.com/osmanMB) <sub>&#64;osmanMB</sub> | **0** | 10 | <sub>Sudan</sub> |
-| 908 | [Omer Abdelwhab](https://github.com/ow7ab) <sub>&#64;ow7ab</sub> | **0** | 10 | <sub>khartoum,sudan</sub> |
+| 902 | [Omer Abdelwhab](https://github.com/ow7ab) <sub>&#64;ow7ab</sub> | **0** | 11 | <sub>khartoum,sudan</sub> |
+| 903 | [Mustafa Mohamed](https://github.com/ranone99) <sub>&#64;ranone99</sub> | **0** | 11 | <sub>Sudan/Khartom</sub> |
+| 904 | [ShililXIII](https://github.com/shililXIII) <sub>&#64;shililXIII</sub> | **0** | 11 | <sub>Port sudan sudan</sub> |
+| 905 | [sabah saeed](https://github.com/basic20on-sabah) <sub>&#64;basic20on-sabah</sub> | **0** | 10 | <sub>sudan</sub> |
+| 906 | [MAYM7](https://github.com/MAYM7) <sub>&#64;MAYM7</sub> | **0** | 10 | <sub>Sudan</sub> |
+| 907 | [mohamed bashir alamin hamid](https://github.com/mystrobasheer) <sub>&#64;mystrobasheer</sub> | **0** | 10 | <sub>Sudan , Khartoum</sub> |
+| 908 | [Osman Mohammmed](https://github.com/osmanMB) <sub>&#64;osmanMB</sub> | **0** | 10 | <sub>Sudan</sub> |
 | 909 | [Yousif Alshaier](https://github.com/Yousifkhalid21) <sub>&#64;Yousifkhalid21</sub> | **0** | 10 | <sub>Sudan</sub> |
 | 910 | [abdullah mohammed](https://github.com/abdo2002654) <sub>&#64;abdo2002654</sub> | **0** | 9 | <sub>sudan</sub> |
 | 911 | [ahmed-n00r](https://github.com/ahmed-n00r) <sub>&#64;ahmed-n00r</sub> | **0** | 9 | <sub>Sudan</sub> |

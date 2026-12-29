@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><a href="https://github.com/hiranthaR"><img src="https://avatars.githubusercontent.com/u/27926576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiranthaR"><b>нιяαитнα</b></a><br><sub>&#64;hiranthaR</sub></td>
 <td align="right"><b>180</b></td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><sub>Colombo,Sri lanka</sub></td>
 </tr>
 <tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/supunlakmal"><img src="https://avatars.githubusercontent.com/u/1840893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/supunlakmal"><b>Supun Lakmal Abesekara</b></a><br><sub>&#64;supunlakmal</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">104</td>
-<td><sub>Sri Lanka</sub></td>
+<td><a href="https://github.com/Hasitha-Lakshan404"><img src="https://avatars.githubusercontent.com/u/61306323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hasitha-Lakshan404"><b>Hasitha Lakshan</b></a><br><sub>&#64;Hasitha-Lakshan404</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">32</td>
+<td><sub>Bandaragama, Sri Lanka</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,18 +732,18 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Curi0](https://github.com/xCuri0) <sub>&#64;xCuri0</sub> | **178** | 64 | <sub>Colombo, Sri Lanka</sub> |
-| 102 | [Rukshan J. Senanayaka](https://github.com/RukshanJS) <sub>&#64;RukshanJS</sub> | **178** | 58 | <sub>Sri Lanka</sub> |
-| 103 | [Hasitha Lakshan](https://github.com/Hasitha-Lakshan404) <sub>&#64;Hasitha-Lakshan404</sub> | **178** | 32 | <sub>Bandaragama, Sri Lanka</sub> |
+| 101 | [Supun Lakmal Abesekara](https://github.com/supunlakmal) <sub>&#64;supunlakmal</sub> | **178** | 104 | <sub>Sri Lanka</sub> |
+| 102 | [Curi0](https://github.com/xCuri0) <sub>&#64;xCuri0</sub> | **178** | 64 | <sub>Colombo, Sri Lanka</sub> |
+| 103 | [Rukshan J. Senanayaka](https://github.com/RukshanJS) <sub>&#64;RukshanJS</sub> | **178** | 58 | <sub>Sri Lanka</sub> |
 | 104 | [K.Prabhasha](https://github.com/prabhasha2006) <sub>&#64;prabhasha2006</sub> | **178** | 23 | <sub>Sri Lanka</sub> |
 | 105 | [Srinesh Nisala](https://github.com/s1n7ax) <sub>&#64;s1n7ax</sub> | **177** | 160 | <sub>Sri Lanka</sub> |
 | 106 | [Vihanga Anuththara](https://github.com/vihanga-anuththara) <sub>&#64;vihanga-anuththara</sub> | **177** | 21 | <sub>Sri Lanka</sub> |
 | 107 | [Theekshana Jayasinghe](https://github.com/DaVe-Smith-89) <sub>&#64;DaVe-Smith-89</sub> | **176** | 16 | <sub>Kurunegala, Sri lanka</sub> |
-| 108 | [Janindu Malshan](https://github.com/ImJanindu) <sub>&#64;ImJanindu</sub> | **173** | 33 | <sub>Matara, Sri Lanka</sub> |
-| 109 | [Mithushan Jalangan](https://github.com/octalpixel) <sub>&#64;octalpixel</sub> | **172** | 317 | <sub>Sri Lanka</sub> |
-| 110 | [Ashen&#95;Wijesingha](https://github.com/AshenWijesingha) <sub>&#64;AshenWijesingha</sub> | **171** | 325 | <sub>Colombo, Sri Lanka</sub> |
-| 111 | [Janith Niroshan](https://github.com/neroIJN) <sub>&#64;neroIJN</sub> | **170** | 30 | <sub>Horana, Kaluthara, Sri Lanka</sub> |
-| 112 | [Dhanesha Manorathne](https://github.com/dhane1210) <sub>&#64;dhane1210</sub> | **170** | 13 | <sub>Colombo Sri Lanka</sub> |
+| 108 | [Dhanesha Manorathne](https://github.com/dhane1210) <sub>&#64;dhane1210</sub> | **175** | 13 | <sub>Colombo Sri Lanka</sub> |
+| 109 | [Janindu Malshan](https://github.com/ImJanindu) <sub>&#64;ImJanindu</sub> | **173** | 33 | <sub>Matara, Sri Lanka</sub> |
+| 110 | [Ashen&#95;Wijesingha](https://github.com/AshenWijesingha) <sub>&#64;AshenWijesingha</sub> | **172** | 325 | <sub>Colombo, Sri Lanka</sub> |
+| 111 | [Mithushan Jalangan](https://github.com/octalpixel) <sub>&#64;octalpixel</sub> | **172** | 317 | <sub>Sri Lanka</sub> |
+| 112 | [Janith Niroshan](https://github.com/neroIJN) <sub>&#64;neroIJN</sub> | **170** | 30 | <sub>Horana, Kaluthara, Sri Lanka</sub> |
 | 113 | [Trevin Rodrigo](https://github.com/Trevin07) <sub>&#64;Trevin07</sub> | **166** | 23 | <sub>Sri Lanka</sub> |
 | 114 | [MohomedFarhan07](https://github.com/MohomedFarhan07) <sub>&#64;MohomedFarhan07</sub> | **163** | 19 | <sub>Sri Lanka</sub> |
 | 115 | [Kavindu Samarasinghe](https://github.com/KavinduAkash) <sub>&#64;KavinduAkash</sub> | **159** | 78 | <sub>Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -276,24 +276,24 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/capwan"><img src="https://avatars.githubusercontent.com/u/56510976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/capwan"><b>Rahman Samadzada</b></a><br><sub>&#64;capwan</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">36</td>
-<td><sub>Baku,Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/huseynovvusal"><img src="https://avatars.githubusercontent.com/u/87518350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseynovvusal"><b>Vusal Huseynov</b></a><br><sub>&#64;huseynovvusal</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">60</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Ali-GreenHeart"><img src="https://avatars.githubusercontent.com/u/56336368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-GreenHeart"><b>Alion-GreenHeart</b></a><br><sub>&#64;Ali-GreenHeart</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">91</td>
 <td><sub>Azerbaijan, Baku</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/capwan"><img src="https://avatars.githubusercontent.com/u/56510976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/capwan"><b>Rahman Samadzada</b></a><br><sub>&#64;capwan</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">36</td>
+<td><sub>Baku,Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -743,8 +743,8 @@
 | 109 | [churchy](https://github.com/nicefaa6waa) <sub>&#64;nicefaa6waa</sub> | **80** | 12 | <sub>Azerbaijan</sub> |
 | 110 | [Jamila Agazada](https://github.com/jamieus) <sub>&#64;jamieus</sub> | **80** | 0 | <sub>Azerbaijan</sub> |
 | 111 | [Idris Shabanli](https://github.com/idrissabanli) <sub>&#64;idrissabanli</sub> | **78** | 98 | <sub>Baku, Azerbaijan</sub> |
-| 112 | [Alvin Ahmadov](https://github.com/alvinahmadov) <sub>&#64;alvinahmadov</sub> | **78** | 25 | <sub>Baku</sub> |
-| 113 | [Danis](https://github.com/Voctl) <sub>&#64;Voctl</sub> | **77** | 61 | <sub>Azerbaijan</sub> |
+| 112 | [Danis](https://github.com/Voctl) <sub>&#64;Voctl</sub> | **78** | 61 | <sub>Azerbaijan</sub> |
+| 113 | [Alvin Ahmadov](https://github.com/alvinahmadov) <sub>&#64;alvinahmadov</sub> | **78** | 25 | <sub>Baku</sub> |
 | 114 | [Nijat Namazzade](https://github.com/iamnijat) <sub>&#64;iamnijat</sub> | **77** | 35 | <sub>Baku, Azerbaijan</sub> |
 | 115 | [Rufat](https://github.com/rufat) <sub>&#64;rufat</sub> | **76** | 85 | <sub>Azerbaijan, Baku</sub> |
 | 116 | [hasancafarov](https://github.com/hasancafarov) <sub>&#64;hasancafarov</sub> | **76** | 62 | <sub>baku</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,433 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

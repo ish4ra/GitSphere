@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/hridayarajbanshi"><img src="https://avatars.githubusercontent.com/u/35860420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hridayarajbanshi"><b>Hridaya Rajbanshi</b></a><br><sub>&#64;hridayarajbanshi</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">24</td>
-<td><sub>Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/pranishpaudel"><img src="https://avatars.githubusercontent.com/u/122670872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pranishpaudel"><b>Pranish Poudel</b></a><br><sub>&#64;pranishpaudel</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">34</td>
 <td><sub>Pokhara, Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/hridayarajbanshi"><img src="https://avatars.githubusercontent.com/u/35860420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hridayarajbanshi"><b>Hridaya Rajbanshi</b></a><br><sub>&#64;hridayarajbanshi</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">24</td>
+<td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -647,24 +647,24 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/maladeep"><img src="https://avatars.githubusercontent.com/u/25213850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maladeep"><b>MalaDeep</b></a><br><sub>&#64;maladeep</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">74</td>
-<td><sub>Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/MrJukeman"><img src="https://avatars.githubusercontent.com/u/52706390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrJukeman"><b>Raju Choudhary</b></a><br><sub>&#64;MrJukeman</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">1</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/dipeshdulal"><img src="https://avatars.githubusercontent.com/u/8201857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dipeshdulal"><b>Dipesh Dulal</b></a><br><sub>&#64;dipeshdulal</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">84</td>
 <td><sub>Budhanilkantha, Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/maladeep"><img src="https://avatars.githubusercontent.com/u/25213850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maladeep"><b>MalaDeep</b></a><br><sub>&#64;maladeep</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">74</td>
+<td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>

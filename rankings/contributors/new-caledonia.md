@@ -296,6 +296,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/pluaki"><img src="https://avatars.githubusercontent.com/u/62574957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pluaki"><b>Pipiena LUAKI</b></a><br><sub>&#64;pluaki · 1 followers</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">65</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/Eli0uce"><img src="https://avatars.githubusercontent.com/u/93868767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eli0uce"><b>Eli0uce</b></a><br><sub>&#64;Eli0uce · 2 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">67</td>
@@ -304,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/ludovicn-dev"><img src="https://avatars.githubusercontent.com/u/278366423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ludovicn-dev"><b>ludNdev&#95;98</b></a><br><sub>&#64;ludovicn-dev · 0 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">75</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/jlefur"><img src="https://avatars.githubusercontent.com/u/28783116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlefur"><b>Jean LE FUR</b></a><br><sub>&#64;jlefur · 1 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">73</td>
@@ -322,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/astridesaman"><img src="https://avatars.githubusercontent.com/u/146706217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astridesaman"><b>Astride</b></a><br><sub>&#64;astridesaman · 3 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">60</td>
@@ -331,22 +340,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/qdanneville"><img src="https://avatars.githubusercontent.com/u/36731000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qdanneville"><b>quentin danneville</b></a><br><sub>&#64;qdanneville · 10 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">54</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/pluaki"><img src="https://avatars.githubusercontent.com/u/62574957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pluaki"><b>Pipiena LUAKI</b></a><br><sub>&#64;pluaki · 1 followers</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">50</td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">37</td>

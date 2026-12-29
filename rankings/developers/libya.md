@@ -953,9 +953,9 @@
 | 311 | [Ali Alganbour](https://github.com/Callme3lee) <sub>&#64;Callme3lee</sub> | **6** | 15 | <sub>Tripoli, Libya</sub> |
 | 312 | [mahjouba bouchouf](https://github.com/manomano500) <sub>&#64;manomano500</sub> | **6** | 15 | <sub>Libya Tripoli</sub> |
 | 313 | [Sofyan Ben Nassr](https://github.com/Sofyanmahmoud) <sub>&#64;Sofyanmahmoud</sub> | **6** | 12 | <sub>Benghazi Libya</sub> |
-| 314 | [Moath Elmarmori](https://github.com/moath2elmarmori) <sub>&#64;moath2elmarmori</sub> | **6** | 11 | <sub>Tripoli, Libya</sub> |
-| 315 | [AHMED](https://github.com/Ahmed-BarqO3) <sub>&#64;Ahmed-BarqO3</sub> | **6** | 10 | <sub>Libya</sub> |
-| 316 | [DoctorX](https://github.com/AKAKnown) <sub>&#64;AKAKnown</sub> | **6** | 10 | <sub>libya</sub> |
+| 314 | [DoctorX](https://github.com/AKAKnown) <sub>&#64;AKAKnown</sub> | **6** | 11 | <sub>libya</sub> |
+| 315 | [Moath Elmarmori](https://github.com/moath2elmarmori) <sub>&#64;moath2elmarmori</sub> | **6** | 11 | <sub>Tripoli, Libya</sub> |
+| 316 | [AHMED](https://github.com/Ahmed-BarqO3) <sub>&#64;Ahmed-BarqO3</sub> | **6** | 10 | <sub>Libya</sub> |
 | 317 | [Benessa alsherife](https://github.com/issa5883-stack) <sub>&#64;issa5883-stack</sub> | **6** | 10 | <sub>Libya</sub> |
 | 318 | [Moayd Shagaf](https://github.com/MoaydShagaf) <sub>&#64;MoaydShagaf</sub> | **6** | 10 | <sub>Tripoli, Libya</sub> |
 | 319 | [Abrar Lasebai](https://github.com/RarLasebai) <sub>&#64;RarLasebai</sub> | **6** | 10 | <sub>Tripoli, Libya.</sub> |

@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-12-10T03:14:59.069Z",
 "terms": {"count":148,"fingerprint":"148:31f6f0b7"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Serbia","kind":"users","queue":[{"metric":[0,0],"created":["2012-07-18T12:48:45Z","2014-12-11T19:13:07Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-18T12:48:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:14:59.069Z","stats":{"splits":48,"leaves":47,"pages":390}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":438,"pages":390,"accounts":18048},
-"updatedAt": "2026-12-10T03:14:59.069Z"
+"stats": {"requests":444,"pages":396,"accounts":18293},
+"updatedAt": "2026-12-29T21:52:57.875Z"
 }

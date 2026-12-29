@@ -1006,12 +1006,12 @@
 | 170 | [CHEONG WUI MAN](https://github.com/mrcheong200) <sub>&#64;mrcheong200</sub> | **39** | 35 | 0 | 0 | 0 |
 | 171 | [NiaML](https://github.com/NiaML) <sub>&#64;NiaML</sub> | **39** | 10 | 0 | 0 | 28 |
 | 172 | [Deonswan Tay](https://github.com/danieisere) <sub>&#64;danieisere</sub> | **38** | 33 | 0 | 0 | 0 |
-| 173 | [Sunhaha520](https://github.com/Sunhaha520) <sub>&#64;Sunhaha520</sub> | **38** | 30 | 1 | 0 | 2 |
-| 174 | [Junlang Huang](https://github.com/Dav1dch) <sub>&#64;Dav1dch</sub> | **38** | 24 | 6 | 0 | 4 |
-| 175 | [Dannis Cheang](https://github.com/kaikaisd) <sub>&#64;kaikaisd</sub> | **38** | 15 | 16 | 0 | 0 |
-| 176 | [Daina Chiba](https://github.com/dainachiba) <sub>&#64;dainachiba</sub> | **37** | 36 | 0 | 0 | 0 |
-| 177 | [Ma](https://github.com/gigak7) <sub>&#64;gigak7</sub> | **37** | 34 | 0 | 0 | 0 |
-| 178 | [Shanwen Wang](https://github.com/wangshanwen001) <sub>&#64;wangshanwen001</sub> | **37** | 31 | 0 | 0 | 2 |
+| 173 | [Shanwen Wang](https://github.com/wangshanwen001) <sub>&#64;wangshanwen001</sub> | **38** | 32 | 0 | 0 | 2 |
+| 174 | [Sunhaha520](https://github.com/Sunhaha520) <sub>&#64;Sunhaha520</sub> | **38** | 30 | 1 | 0 | 2 |
+| 175 | [Junlang Huang](https://github.com/Dav1dch) <sub>&#64;Dav1dch</sub> | **38** | 24 | 6 | 0 | 4 |
+| 176 | [Dannis Cheang](https://github.com/kaikaisd) <sub>&#64;kaikaisd</sub> | **38** | 15 | 16 | 0 | 0 |
+| 177 | [Daina Chiba](https://github.com/dainachiba) <sub>&#64;dainachiba</sub> | **37** | 36 | 0 | 0 | 0 |
+| 178 | [Ma](https://github.com/gigak7) <sub>&#64;gigak7</sub> | **37** | 34 | 0 | 0 | 0 |
 | 179 | [Math&#95;lover](https://github.com/zouningcan) <sub>&#64;zouningcan</sub> | **37** | 28 | 1 | 0 | 0 |
 | 180 | [SakuraTear](https://github.com/SakuraTearDuDu) <sub>&#64;SakuraTearDuDu</sub> | **37** | 28 | 2 | 0 | 1 |
 | 181 | [Harchimedes](https://github.com/cat-on-tree) <sub>&#64;cat-on-tree</sub> | **36** | 31 | 0 | 0 | 0 |

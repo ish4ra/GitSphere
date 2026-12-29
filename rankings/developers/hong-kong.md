@@ -844,7 +844,7 @@
 | 210 | [Cyrus Wong](https://github.com/wongcyrus) <sub>&#64;wongcyrus</sub> | **184** | 155 | <sub>Hong Kong</sub> |
 | 211 | [Jasonandjay](https://github.com/jasonandjay) <sub>&#64;jasonandjay</sub> | **183** | 29 | <sub>HongKong</sub> |
 | 212 | [Fu Wei](https://github.com/tekkamanninja) <sub>&#64;tekkamanninja</sub> | **181** | 50 | <sub>Hong Kong</sub> |
-| 213 | [Duola](https://github.com/duolaAmengweb3) <sub>&#64;duolaAmengweb3</sub> | **180** | 95 | <sub>Hong Kong / Beijing</sub> |
+| 213 | [Duola](https://github.com/duolaAmengweb3) <sub>&#64;duolaAmengweb3</sub> | **180** | 97 | <sub>Hong Kong / Beijing</sub> |
 | 214 | [Kris Stern](https://github.com/krisstern) <sub>&#64;krisstern</sub> | **180** | 94 | <sub>Hong Kong</sub> |
 | 215 | [luckyzhou](https://github.com/zslucky) <sub>&#64;zslucky</sub> | **180** | 68 | <sub>Hong Kong</sub> |
 | 216 | [Xu-Vision-Group](https://github.com/danxuhk) <sub>&#64;danxuhk</sub> | **180** | 18 | <sub>Clear Water Bay, Kowloon, Hong…</sub> |
@@ -861,12 +861,12 @@
 | 227 | [Yiyuan Zhang](https://github.com/invictus717) <sub>&#64;invictus717</sub> | **171** | 6 | <sub>Hong Kong</sub> |
 | 228 | [Sanjay Purswani](https://github.com/sanjsanj) <sub>&#64;sanjsanj</sub> | **170** | 185 | <sub>Hong Kong</sub> |
 | 229 | [Tingyuan LIANG](https://github.com/zslwyuan) <sub>&#64;zslwyuan</sub> | **170** | 127 | <sub>Hong Kong</sub> |
-| 230 | [Qun Liu](https://github.com/liuquncn) <sub>&#64;liuquncn</sub> | **170** | 25 | <sub>Hong Kong</sub> |
-| 231 | [Stewart Mackenzie](https://github.com/sjmackenzie) <sub>&#64;sjmackenzie</sub> | **169** | 182 | <sub>Hong Kong</sub> |
-| 232 | [Saren Arterius](https://github.com/Saren-Arterius) <sub>&#64;Saren-Arterius</sub> | **169** | 142 | <sub>Hong Kong</sub> |
-| 233 | [sum2012](https://github.com/sum2012) <sub>&#64;sum2012</sub> | **169** | 108 | <sub>Hong Kong</sub> |
-| 234 | [Jason Zhou](https://github.com/jasonzhouu) <sub>&#64;jasonzhouu</sub> | **169** | 78 | <sub>Hong Kong</sub> |
-| 235 | [Xiang Chen](https://github.com/x14ngch3n) <sub>&#64;x14ngch3n</sub> | **169** | 63 | <sub>HongKong</sub> |
+| 230 | [Xiang Chen](https://github.com/x14ngch3n) <sub>&#64;x14ngch3n</sub> | **170** | 63 | <sub>HongKong</sub> |
+| 231 | [Qun Liu](https://github.com/liuquncn) <sub>&#64;liuquncn</sub> | **170** | 25 | <sub>Hong Kong</sub> |
+| 232 | [Stewart Mackenzie](https://github.com/sjmackenzie) <sub>&#64;sjmackenzie</sub> | **169** | 182 | <sub>Hong Kong</sub> |
+| 233 | [Saren Arterius](https://github.com/Saren-Arterius) <sub>&#64;Saren-Arterius</sub> | **169** | 142 | <sub>Hong Kong</sub> |
+| 234 | [sum2012](https://github.com/sum2012) <sub>&#64;sum2012</sub> | **169** | 108 | <sub>Hong Kong</sub> |
+| 235 | [Jason Zhou](https://github.com/jasonzhouu) <sub>&#64;jasonzhouu</sub> | **169** | 78 | <sub>Hong Kong</sub> |
 | 236 | [Ethan](https://github.com/dcalsky) <sub>&#64;dcalsky</sub> | **168** | 141 | <sub>Hong Kong</sub> |
 | 237 | [Optimajet Limited](https://github.com/optimajet) <sub>&#64;optimajet</sub> | **168** | 19 | <sub>Hong Kong</sub> |
 | 238 | [Kuma](https://github.com/KumapowerLIU) <sub>&#64;KumapowerLIU</sub> | **167** | 87 | <sub>HongKong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -224,15 +224,6 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/bowetech"><img src="https://avatars.githubusercontent.com/u/4702269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bowetech"><b>Clive Stewart</b></a><br><sub>&#64;bowetech · 2 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/EsaiasBurnette"><img src="https://avatars.githubusercontent.com/u/70551435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EsaiasBurnette"><b>Esaias&#95;B</b></a><br><sub>&#64;EsaiasBurnette · 1 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -241,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/EERR26"><img src="https://avatars.githubusercontent.com/u/295259088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EERR26"><b>Erick Rodríguez</b></a><br><sub>&#64;EERR26 · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -250,10 +241,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/mmw1qjugwwy"><img src="https://avatars.githubusercontent.com/u/321616928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmw1qjugwwy"><b>Ronnie Wright</b></a><br><sub>&#64;mmw1qjugwwy · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/bowetech"><img src="https://avatars.githubusercontent.com/u/4702269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bowetech"><b>Clive Stewart</b></a><br><sub>&#64;bowetech · 2 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -367,7 +367,7 @@
 | 7 | [Debo](https://github.com/kingDebo) <sub>&#64;kingDebo</sub> | **3** | #20 |
 | 8 | [Elias Zabala](https://github.com/EZabala1664) <sub>&#64;EZabala1664</sub> | **1** | #12 |
 | 9 | [Edmund Robinson](https://github.com/robinsonassc) <sub>&#64;robinsonassc</sub> | **1** | #16 |
-| 10 | [Esaias&#95;B](https://github.com/EsaiasBurnette) <sub>&#64;EsaiasBurnette</sub> | **1** | #24 |
+| 10 | [Esaias&#95;B](https://github.com/EsaiasBurnette) <sub>&#64;EsaiasBurnette</sub> | **1** | #23 |
 
 </details>
 

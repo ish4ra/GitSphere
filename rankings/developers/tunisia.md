@@ -507,66 +507,66 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/jasser-cherif"><img src="https://avatars.githubusercontent.com/u/120514151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasser-cherif"><b>Jasser Cherif</b></a><br><sub>&#64;jasser-cherif</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">17</td>
-<td><sub>Kelibia, Nabeul, Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/samar-tekayaa"><img src="https://avatars.githubusercontent.com/u/25551550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samar-tekayaa"><b>Samar Tekaya</b></a><br><sub>&#64;samar-tekayaa</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">9</td>
 <td><sub>Teboulba</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><a href="https://github.com/Ahmed-Tombari"><img src="https://avatars.githubusercontent.com/u/108124844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed-Tombari"><b>Ahmed TOMBARI</b></a><br><sub>&#64;Ahmed-Tombari</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">28</td>
-<td><sub>Ariana Ville, Gouvernorat Ariana, Tunisie</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
+<td align="right">71</td>
 <td><a href="https://github.com/KvRae"><img src="https://avatars.githubusercontent.com/u/58667227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KvRae"><b>Karam Mannai</b></a><br><sub>&#64;KvRae</sub></td>
 <td align="right"><b>184</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">72</td>
 <td><a href="https://github.com/haythemgalelem"><img src="https://avatars.githubusercontent.com/u/26298059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haythemgalelem"><b>HAGTIC</b></a><br><sub>&#64;haythemgalelem</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">65</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">73</td>
 <td><a href="https://github.com/TahenyBELGUITH"><img src="https://avatars.githubusercontent.com/u/57154534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TahenyBELGUITH"><b>Taheny BELGUITH</b></a><br><sub>&#64;TahenyBELGUITH</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">28</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">74</td>
 <td><a href="https://github.com/ayalamouchi"><img src="https://avatars.githubusercontent.com/u/151852115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayalamouchi"><b>Aya Lamouchi</b></a><br><sub>&#64;ayalamouchi</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">23</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">75</td>
+<td><a href="https://github.com/jasser-cherif"><img src="https://avatars.githubusercontent.com/u/120514151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasser-cherif"><b>Jasser Cherif</b></a><br><sub>&#64;jasser-cherif</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">17</td>
+<td><sub>Kelibia, Nabeul, Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/oussemamansouri"><img src="https://avatars.githubusercontent.com/u/99543574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oussemamansouri"><b>Oussema Mansouri</b></a><br><sub>&#64;oussemamansouri</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>180</b></td>
 <td align="right">30</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Mino260806"><img src="https://avatars.githubusercontent.com/u/53614199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mino260806"><b>Mino</b></a><br><sub>&#64;Mino260806</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">28</td>
 <td><sub>Tunis</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/Ahmed-Tombari"><img src="https://avatars.githubusercontent.com/u/108124844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed-Tombari"><b>Ahmed TOMBARI</b></a><br><sub>&#64;Ahmed-Tombari</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">28</td>
+<td><sub>Ariana Ville, Gouvernorat Ariana, Tunisie</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

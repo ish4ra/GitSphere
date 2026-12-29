@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../san-marino.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 132</sub> | <a href="../contributors/san-marino.md">🔥<br><sub>Contributors</sub><br><sub>🟢 60</sub></a> |
+| <a href="../san-marino.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 132</sub> | <a href="../contributors/san-marino.md">🔥<br><sub>Contributors</sub><br><sub>🟢 59</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/simorina"><img src="https://avatars.githubusercontent.com/u/44091399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simorina"><b>Simone Rinaldi</b></a><br><sub>&#64;simorina</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CV.json">JSON</a>
 
 </div>
 
@@ -367,24 +367,24 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/Rikinshah787.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rikinshah787/open-skydive"><b>Rikinshah787/open-skydive</b></a><br><sub>🪂 Talk to your computer and watch it work, from your phone too. Open-source, real-time computer-use agent for macOS (L…</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">16</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/sclasen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sclasen/swfsm"><b>sclasen/swfsm</b></a><br><sub>&#91;golang&#93; simple workflow finite state machines</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">14</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/blockcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blockcypher/php-client"><b>blockcypher/php-client</b></a> <sub>archived</sub><br><sub>PHP wrapper for the BlockCypher APIs</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">72</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/Rikinshah787.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rikinshah787/open-skydive"><b>Rikinshah787/open-skydive</b></a><br><sub>🪂 Talk to your computer and watch it work, from your phone too. Open-source, real-time computer-use agent for macOS (L…</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">14</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -737,7 +737,7 @@
 | TypeScript | 14 | █████▏ | 546 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
 | No language detected | 8 | ██▉ | 98 | #38 <a href="https://github.com/gplasky/gemini-cli-blueprint-extension">gplasky/gemini-cli-blueprint-extension</a> |
 | Go | 6 | ██▏ | 513 | #10 <a href="https://github.com/sclasen/event-shuttle">sclasen/event-shuttle</a> |
-| Rust | 5 | █▉ | 290 | #23 <a href="https://github.com/Gonzih/crabler">Gonzih/crabler</a> |
+| Rust | 5 | █▉ | 292 | #23 <a href="https://github.com/Gonzih/crabler">Gonzih/crabler</a> |
 | HTML | 4 | █▌ | 24 | #64 <a href="https://github.com/Brocy/sgit">Brocy/sgit</a> |
 | Java | 4 | █▌ | 12 | #93 <a href="https://github.com/kaffonso/MindelPharma">kaffonso/MindelPharma</a> |
 | Clojure | 2 | ▊ | 783 | #3 <a href="https://github.com/Gonzih/cljs-electron">Gonzih/cljs-electron</a> |
@@ -747,7 +747,7 @@
 | CSS | 2 | ▊ | 193 | #12 <a href="https://github.com/Shipow/searchbox">Shipow/searchbox</a> |
 | Objective-C | 2 | ▊ | 155 | #21 <a href="https://github.com/bdbergeron/BDBOAuth1Manager">bdbergeron/BDBOAuth1Manager</a> |
 | Ruby | 2 | ▊ | 108 | #46 <a href="https://github.com/bmarini/knife-inspect">bmarini/knife-inspect</a> |
-| PHP | 2 | ▊ | 62 | #51 <a href="https://github.com/blockcypher/php-client">blockcypher/php-client</a> |
+| PHP | 2 | ▊ | 62 | #52 <a href="https://github.com/blockcypher/php-client">blockcypher/php-client</a> |
 | Haskell | 1 | ▍ | 136 | #13 <a href="https://github.com/freizl/hoauth2">freizl/hoauth2</a> |
 | Dockerfile | 1 | ▍ | 135 | #14 <a href="https://github.com/Gonzih/docker-cs2-server">Gonzih/docker-cs2-server</a> |
 | Vue | 1 | ▍ | 56 | #45 <a href="https://github.com/Shipow/SearchOfTheWild">Shipow/SearchOfTheWild</a> |

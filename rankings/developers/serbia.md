@@ -549,38 +549,38 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/izemskov"><img src="https://avatars.githubusercontent.com/u/22930466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izemskov"><b>Ilya</b></a><br><sub>&#64;izemskov</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">22</td>
-<td><sub>Belgrade, Serbia</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/milostosic"><img src="https://avatars.githubusercontent.com/u/1654399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milostosic"><b>Милош Тошић</b></a><br><sub>&#64;milostosic</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">6</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/nikolalsvk"><img src="https://avatars.githubusercontent.com/u/3028124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikolalsvk"><b>Nikola Đuza</b></a><br><sub>&#64;nikolalsvk</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">117</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><a href="https://github.com/nbursa"><img src="https://avatars.githubusercontent.com/u/14315378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbursa"><b>Nenad Bursać</b></a><br><sub>&#64;nbursa</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">72</td>
+<td align="right">78</td>
+<td><a href="https://github.com/izemskov"><img src="https://avatars.githubusercontent.com/u/22930466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izemskov"><b>Ilya</b></a><br><sub>&#64;izemskov</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">22</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/kutovoys"><img src="https://avatars.githubusercontent.com/u/10119698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kutovoys"><b>Sergey Kutovoy</b></a><br><sub>&#64;kutovoys</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">32</td>
 <td><sub>Novi Sad, Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/nbursa"><img src="https://avatars.githubusercontent.com/u/14315378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbursa"><b>Nenad Bursać</b></a><br><sub>&#64;nbursa</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">72</td>
+<td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

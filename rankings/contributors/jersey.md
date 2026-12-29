@@ -377,6 +377,15 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/nunnsy"><img src="https://avatars.githubusercontent.com/u/762488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nunnsy"><b>Daniel Nunns</b></a><br><sub>&#64;nunnsy · 37 followers</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">45</td>
+<td align="right">32</td>
+<td align="right">6</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/annieeeeyxy"><img src="https://avatars.githubusercontent.com/u/160445718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annieeeeyxy"><b>Annie Ye</b></a><br><sub>&#64;annieeeeyxy · 8 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">97</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Induction1"><img src="https://avatars.githubusercontent.com/u/65188369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Induction1"><b>Michael Gao</b></a><br><sub>&#64;Induction1 · 3 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">90</td>
@@ -394,22 +403,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/garyfeltham"><img src="https://avatars.githubusercontent.com/u/4555938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garyfeltham"><b>Gary Feltham</b></a><br><sub>&#64;garyfeltham · 5 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">86</td>
 <td align="right">4</td>
 <td align="right">7</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/nunnsy"><img src="https://avatars.githubusercontent.com/u/762488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nunnsy"><b>Daniel Nunns</b></a><br><sub>&#64;nunnsy · 37 followers</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">41</td>
-<td align="right">28</td>
-<td align="right">6</td>
-<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1107,8 +1107,8 @@
 | 6 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **11** | #9 |
 | 7 | [Alan Johnson](https://github.com/acjay) <sub>&#64;acjay</sub> | **8** | #6 |
 | 8 | [Michael Butler](https://github.com/michaelbutler1998) <sub>&#64;michaelbutler1998</sub> | **7** | #18 |
-| 9 | [Gary Feltham](https://github.com/garyfeltham) <sub>&#64;garyfeltham</sub> | **7** | #42 |
-| 10 | [Daniel Nunns](https://github.com/nunnsy) <sub>&#64;nunnsy</sub> | **6** | #43 |
+| 9 | [Gary Feltham](https://github.com/garyfeltham) <sub>&#64;garyfeltham</sub> | **7** | #43 |
+| 10 | [Daniel Nunns](https://github.com/nunnsy) <sub>&#64;nunnsy</sub> | **6** | #40 |
 
 </details>
 

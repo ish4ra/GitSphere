@@ -143,6 +143,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/youcodecowboy"><img src="https://avatars.githubusercontent.com/u/189040547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youcodecowboy"><b>cowboy</b></a><br><sub>&#64;youcodecowboy · 0 followers</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">167</td>
+<td align="right">39</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/advanced-rising"><img src="https://avatars.githubusercontent.com/u/34502254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/advanced-rising"><b>risingcore</b></a><br><sub>&#64;advanced-rising · 55 followers</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">197</td>
@@ -151,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/VisionVerse"><img src="https://avatars.githubusercontent.com/u/154716884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VisionVerse"><b>Vision Verse</b></a><br><sub>&#64;VisionVerse · 16 followers</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">186</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/AkulaD"><img src="https://avatars.githubusercontent.com/u/142792940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkulaD"><b>shaka banuasta</b></a><br><sub>&#64;AkulaD · 11 followers</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">162</td>
@@ -169,7 +178,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/7yvexon"><img src="https://avatars.githubusercontent.com/u/281999235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7yvexon"><b>7yvexon</b></a><br><sub>&#64;7yvexon · 4 followers</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">147</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/l1vstudios"><img src="https://avatars.githubusercontent.com/u/158466875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l1vstudios"><b>L1V</b></a><br><sub>&#64;l1vstudios · 1 followers</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">166</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/DillerOFire"><img src="https://avatars.githubusercontent.com/u/47590233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DillerOFire"><b>VerpaSRP</b></a><br><sub>&#64;DillerOFire · 14 followers</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">160</td>
@@ -196,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/blurryrect"><img src="https://avatars.githubusercontent.com/u/210618136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blurryrect"><b>BlurryRect</b></a><br><sub>&#64;blurryrect · 4 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">142</td>
@@ -205,7 +214,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/lavrentious"><img src="https://avatars.githubusercontent.com/u/78731332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavrentious"><b>lavrent</b></a><br><sub>&#64;lavrentious · 13 followers</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">130</td>
@@ -214,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/andrewlee1807"><img src="https://avatars.githubusercontent.com/u/63452676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewlee1807"><b>Andrew</b></a><br><sub>&#64;andrewlee1807 · 5 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">126</td>
@@ -223,20 +232,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
-<td><a href="https://github.com/youcodecowboy"><img src="https://avatars.githubusercontent.com/u/189040547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youcodecowboy"><b>cowboy</b></a><br><sub>&#64;youcodecowboy · 0 followers</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">117</td>
-<td align="right">25</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">24</td>
 <td><a href="https://github.com/boyesjo"><img src="https://avatars.githubusercontent.com/u/17747990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boyesjo"><b>Boye Sjo</b></a><br><sub>&#64;boyesjo · 6 followers</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">100</td>
-<td align="right">31</td>
+<td align="right"><b>145</b></td>
+<td align="right">106</td>
+<td align="right">36</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
@@ -315,8 +315,8 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/1zumiSagiri"><img src="https://avatars.githubusercontent.com/u/120144270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1zumiSagiri"><b>1zumiSagiri</b></a><br><sub>&#64;1zumiSagiri · 7 followers</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">59</td>
+<td align="right"><b>85</b></td>
+<td align="right">58</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">4</td>
@@ -341,19 +341,19 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/RefrigerationUnit"><img src="https://avatars.githubusercontent.com/u/167022004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RefrigerationUnit"><b>Julio Viejo</b></a><br><sub>&#64;RefrigerationUnit · 1 followers</sub></td>
+<td><a href="https://github.com/denduednue"><img src="https://avatars.githubusercontent.com/u/124910849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denduednue"><b>denduednue</b></a><br><sub>&#64;denduednue · 0 followers</sub></td>
 <td align="right"><b>68</b></td>
-<td align="right">63</td>
-<td align="right">0</td>
+<td align="right">34</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/denduednue"><img src="https://avatars.githubusercontent.com/u/124910849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denduednue"><b>denduednue</b></a><br><sub>&#64;denduednue · 0 followers</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">34</td>
-<td align="right">3</td>
+<td><a href="https://github.com/RefrigerationUnit"><img src="https://avatars.githubusercontent.com/u/167022004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RefrigerationUnit"><b>Julio Viejo</b></a><br><sub>&#64;RefrigerationUnit · 1 followers</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">62</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -387,8 +387,8 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/a-s-h-e-d"><img src="https://avatars.githubusercontent.com/u/298500253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-s-h-e-d"><b>a-s-h-e-d</b></a><br><sub>&#64;a-s-h-e-d · 0 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">44</td>
+<td align="right"><b>53</b></td>
+<td align="right">45</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1054,12 +1054,12 @@
 | 🥈 | [小陈](https://github.com/AmbitiousJun) <sub>&#64;AmbitiousJun</sub> | **81** | #10 |
 | 🥉 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **71** | #13 |
 | 4 | [ShrimpScript](https://github.com/ShrimpScript) <sub>&#64;ShrimpScript</sub> | **61** | #11 |
-| 5 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **31** | #24 |
-| 6 | [cowboy](https://github.com/youcodecowboy) <sub>&#64;youcodecowboy</sub> | **25** | #23 |
-| 7 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **22** | #22 |
+| 5 | [cowboy](https://github.com/youcodecowboy) <sub>&#64;youcodecowboy</sub> | **39** | #14 |
+| 6 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **36** | #24 |
+| 7 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **22** | #23 |
 | 8 | [1zumiSagiri](https://github.com/1zumiSagiri) <sub>&#64;1zumiSagiri</sub> | **16** | #33 |
 | 9 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **15** | #54 |
-| 10 | [7yvexon](https://github.com/7yvexon) <sub>&#64;7yvexon</sub> | **14** | #17 |
+| 10 | [7yvexon](https://github.com/7yvexon) <sub>&#64;7yvexon</sub> | **14** | #18 |
 
 </details>
 
@@ -1073,7 +1073,7 @@
 | 🥉 | [小陈](https://github.com/AmbitiousJun) <sub>&#64;AmbitiousJun</sub> | **2** | #10 |
 | 4 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **2** | #52 |
 | 5 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **1** | #13 |
-| 6 | [lavrent](https://github.com/lavrentious) <sub>&#64;lavrentious</sub> | **1** | #21 |
+| 6 | [lavrent](https://github.com/lavrentious) <sub>&#64;lavrentious</sub> | **1** | #22 |
 | 7 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **1** | #24 |
 | 8 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **1** | #60 |
 | 9 | [Yang Wu](https://github.com/Detectiveyw) <sub>&#64;Detectiveyw</sub> | **1** | #129 |
@@ -1086,7 +1086,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [M1](https://github.com/YourLocalAndroidNerd) <sub>&#64;YourLocalAndroidNerd</sub> | **19** | #50 |
-| 🥈 | [BlurryRect](https://github.com/blurryrect) <sub>&#64;blurryrect</sub> | **9** | #20 |
+| 🥈 | [BlurryRect](https://github.com/blurryrect) <sub>&#64;blurryrect</sub> | **9** | #21 |
 | 🥉 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #54 |
 | 4 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **7** | #74 |
 | 5 | [Ewing](https://github.com/EwingYangs) <sub>&#64;EwingYangs</sub> | **5** | #27 |

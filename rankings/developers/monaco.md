@@ -402,16 +402,16 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/Yowpay"><img src="https://avatars.githubusercontent.com/u/129081243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yowpay"><b>Yowpay - Peer to Peer SEPA Payments made easy</b></a><br><sub>&#64;Yowpay</sub></td>
+<td><a href="https://github.com/Edu0x01"><img src="https://avatars.githubusercontent.com/u/92599201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edu0x01"><b>Eduardo Barbosa</b></a><br><sub>&#64;Edu0x01</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Edu0x01"><img src="https://avatars.githubusercontent.com/u/92599201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edu0x01"><b>Eduardo Barbosa</b></a><br><sub>&#64;Edu0x01</sub></td>
+<td><a href="https://github.com/Yowpay"><img src="https://avatars.githubusercontent.com/u/129081243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yowpay"><b>Yowpay - Peer to Peer SEPA Payments made easy</b></a><br><sub>&#64;Yowpay</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>

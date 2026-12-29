@@ -852,7 +852,7 @@
 | 218 | [Mathias Stearn](https://github.com/RedBeard0531) <sub>&#64;RedBeard0531</sub> | **174** | 77 | <sub>Copenhagen</sub> |
 | 219 | [Paris Nakita Kejser](https://github.com/parisnakitakejser) <sub>&#64;parisnakitakejser</sub> | **174** | 39 | <sub>Denmark</sub> |
 | 220 | [Eduard Kyvenko](https://github.com/halfzebra) <sub>&#64;halfzebra</sub> | **171** | 193 | <sub>Copenhagen, Denmark</sub> |
-| 221 | [João Pedro Fonseca](https://github.com/Jpfonseca) <sub>&#64;Jpfonseca</sub> | **170** | 28 | <sub>Copenhagen</sub> |
+| 221 | [João Pedro Fonseca](https://github.com/Jpfonseca) <sub>&#64;Jpfonseca</sub> | **171** | 28 | <sub>Copenhagen</sub> |
 | 222 | [Robert Larsen](https://github.com/RobertLarsen) <sub>&#64;RobertLarsen</sub> | **170** | 22 | <sub>Aalborg, Denmark</sub> |
 | 223 | [Ruben Fonseca](https://github.com/rubenfonseca) <sub>&#64;rubenfonseca</sub> | **169** | 100 | <sub>Copenhagen, Denmark</sub> |
 | 224 | [Sebastiaan Janssen](https://github.com/nul800sebastiaan) <sub>&#64;nul800sebastiaan</sub> | **169** | 65 | <sub>København, Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,448 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

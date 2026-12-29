@@ -458,6 +458,15 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/RyusAceVA"><img src="https://avatars.githubusercontent.com/u/120704766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyusAceVA"><b>Vali-Adam A.Sameer</b></a><br><sub>&#64;RyusAceVA · 1 followers</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">100</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/mcoutaye"><img src="https://avatars.githubusercontent.com/u/146701987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcoutaye"><b>Mathis Coutaye</b></a><br><sub>&#64;mcoutaye · 2 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">98</td>
@@ -466,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/AxiomMarketing"><img src="https://avatars.githubusercontent.com/u/82032626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AxiomMarketing"><b>Jonathan</b></a><br><sub>&#64;AxiomMarketing · 0 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">97</td>
@@ -475,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Yassin97440"><img src="https://avatars.githubusercontent.com/u/83357386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yassin97440"><b>Yassin97440</b></a><br><sub>&#64;Yassin97440 · 8 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">94</td>
@@ -484,22 +493,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/N3ur0sis"><img src="https://avatars.githubusercontent.com/u/144489762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N3ur0sis"><b>Aymeric Robert</b></a><br><sub>&#64;N3ur0sis · 5 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">61</td>
 <td align="right">22</td>
 <td align="right">10</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/RyusAceVA"><img src="https://avatars.githubusercontent.com/u/120704766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyusAceVA"><b>Vali-Adam A.Sameer</b></a><br><sub>&#64;RyusAceVA · 1 followers</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">86</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -1070,7 +1070,7 @@
 | 6 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **20** | #2 |
 | 7 | [Romain](https://github.com/romain-amoileole) <sub>&#64;romain-amoileole</sub> | **14** | #46 |
 | 8 | [Gabriel VILLEMONTE](https://github.com/DrakoGabi) <sub>&#64;DrakoGabi</sub> | **14** | #71 |
-| 9 | [Aymeric Robert](https://github.com/N3ur0sis) <sub>&#64;N3ur0sis</sub> | **10** | #52 |
+| 9 | [Aymeric Robert](https://github.com/N3ur0sis) <sub>&#64;N3ur0sis</sub> | **10** | #53 |
 | 10 | [Gaël EDMOND](https://github.com/GryphusOneSeven) <sub>&#64;GryphusOneSeven</sub> | **7** | #36 |
 
 </details>
@@ -1100,7 +1100,7 @@
 - **Measured:** 460 of 460 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** round completed 14 Dec 2026.
+- **Location discovery:** round completed 29 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

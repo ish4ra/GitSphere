@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/guam.md">👥<br><sub>Developers</sub><br><sub>🟢 186</sub></a> | <a href="./contributors/guam.md">🔥<br><sub>Contributors</sub><br><sub>🟢 38</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/guam.md">👥<br><sub>Developers</sub><br><sub>🟢 186</sub></a> | <a href="./contributors/guam.md">🔥<br><sub>Contributors</sub><br><sub>🟢 39</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

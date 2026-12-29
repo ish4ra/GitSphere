@@ -136,52 +136,52 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/Ramewr3698.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ramewr3698/autodesk-flowdesign-2024"><b>Ramewr3698/autodesk-flowdesign-2024</b></a><br><sub>Autodesk Flowdesign 2024 is Autodesk&#39;s virtual wind tunnel for Windows, letting designers run aerodynamic simulations a…</sub></td>
+<td align="right"><b>693</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/hamedbaatour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamedbaatour/minimus"><b>hamedbaatour/minimus</b></a><br><sub>🌦️ A fully featured production ready Angular weather app (tutorial)</sub></td>
 <td align="right"><b>626</b></td>
 <td align="right">326</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/michaelhenderson49.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelhenderson49/dassault-geovia-gems-2024"><b>michaelhenderson49/dassault-geovia-gems-2024</b></a><br><sub>Models geology and mining operations with drillhole, block and pit design tools in the Windows desktop suite Dassault G…</sub></td>
 <td align="right"><b>606</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/Mino260806.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mino260806/MessengerPro"><b>Mino260806/MessengerPro</b></a><br><sub>A mod that enhances Facebook Messenger with loads of powerful features !</sub></td>
 <td align="right"><b>605</b></td>
 <td align="right">66</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/BetterViewer"><b>Ademking/BetterViewer</b></a><br><sub>A fast image viewer and editor for your browser and desktop</sub></td>
 <td align="right"><b>594</b></td>
 <td align="right">32</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/compose-dnd"><b>MohamedRejeb/compose-dnd</b></a><br><sub>Compose DND is a library that allows you to easily add drag and drop functionality to your Jetpack Compose or Compose M…</sub></td>
 <td align="right"><b>562</b></td>
 <td align="right">24</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/x3omdax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x3omdax/PenBox"><b>x3omdax/PenBox</b></a><br><sub>PenBox - A Penetration Testing Framework - The Tool With All The Tools , The Hacker&#39;s Repo</sub></td>
 <td align="right"><b>536</b></td>
 <td align="right">198</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><img src="https://github.com/Ramewr3698.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ramewr3698/autodesk-flowdesign-2024"><b>Ramewr3698/autodesk-flowdesign-2024</b></a><br><sub>Autodesk Flowdesign 2024 is Autodesk&#39;s virtual wind tunnel for Windows, letting designers run aerodynamic simulations a…</sub></td>
-<td align="right"><b>505</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 14 | ████████ | 6.0k | #4 <a href="https://github.com/anouarbensaad/vulnx">anouarbensaad/vulnx</a> |
 | TypeScript | 12 | ██████▉ | 4.3k | #9 <a href="https://github.com/Ademking/MD-This-Page">Ademking/MD-This-Page</a> |
-| Rust | 11 | ██████▎ | 8.4k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
+| Rust | 11 | ██████▎ | 8.6k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
 | JavaScript | 10 | █████▊ | 2.7k | #28 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
 | Shell | 8 | ████▋ | 6.6k | #5 <a href="https://github.com/Cyb0r9/SocialBox">Cyb0r9/SocialBox</a> |
 | Kotlin | 6 | ███▍ | 5.7k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
@@ -743,7 +743,7 @@
 | Dart | 6 | ███▍ | 1.3k | #26 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
 | No language detected | 4 | ██▎ | 1.2k | #14 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
 | Jupyter Notebook | 3 | █▊ | 541 | #51 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
-| HTML | 2 | █▏ | 868 | #17 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
+| HTML | 2 | █▏ | 868 | #18 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
 | Svelte | 2 | █▏ | 380 | #56 <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte">RiadhAdrani/slick-portfolio-svelte</a> |
 | Clojure | 2 | █▏ | 310 | #76 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |
 | C# | 1 | ▋ | 5.7k | #1 <a href="https://github.com/rayenghanmi/RyTuneX">rayenghanmi/RyTuneX</a> |

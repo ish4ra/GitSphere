@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/SKB-TECH"><img src="https://avatars.githubusercontent.com/u/107865172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SKB-TECH"><b>SKB-TECH</b></a><br><sub>&#64;SKB-TECH</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">92</td>
 <td><sub>DR CONGO</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Aaron-bukasa"><img src="https://avatars.githubusercontent.com/u/150507692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aaron-bukasa"><b>Aaron bukasa</b></a><br><sub>&#64;Aaron-bukasa</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">14</td>
 <td><sub>RD. Congo / Lubumbashi</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,743 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,740 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

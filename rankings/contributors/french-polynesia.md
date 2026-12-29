@@ -71,6 +71,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/craff"><img src="https://avatars.githubusercontent.com/u/4581501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craff"><b>Christophe Raffalli</b></a><br><sub>&#64;craff · 25 followers</sub></td>
+<td align="right"><b>517</b></td>
+<td align="right">371</td>
+<td align="right">125</td>
+<td align="right">10</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/xbrimee"><img src="https://avatars.githubusercontent.com/u/230787416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xbrimee"><b>Noah Temeharo</b></a><br><sub>&#64;xbrimee · 0 followers</sub></td>
 <td align="right"><b>492</b></td>
 <td align="right">385</td>
@@ -79,31 +88,22 @@
 <td align="right">33</td>
 </tr>
 <tr>
-<td align="right">7</td>
-<td><a href="https://github.com/craff"><img src="https://avatars.githubusercontent.com/u/4581501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craff"><b>Christophe Raffalli</b></a><br><sub>&#64;craff · 25 followers</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">380</td>
-<td align="right">15</td>
+<td align="right">8</td>
+<td><a href="https://github.com/marsender"><img src="https://avatars.githubusercontent.com/u/279979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marsender"><b>Didier Corbière</b></a><br><sub>&#64;marsender · 15 followers</sub></td>
+<td align="right"><b>425</b></td>
+<td align="right">387</td>
+<td align="right">6</td>
 <td align="right">0</td>
-<td align="right">7</td>
+<td align="right">29</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/ch4mpy"><img src="https://avatars.githubusercontent.com/u/5754307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ch4mpy"><b>Jérôme Wacongne</b></a><br><sub>&#64;ch4mpy · 113 followers</sub></td>
 <td align="right"><b>404</b></td>
 <td align="right">342</td>
 <td align="right">31</td>
 <td align="right">2</td>
 <td align="right">23</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/marsender"><img src="https://avatars.githubusercontent.com/u/279979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marsender"><b>Didier Corbière</b></a><br><sub>&#64;marsender · 15 followers</sub></td>
-<td align="right"><b>403</b></td>
-<td align="right">367</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -570,11 +570,11 @@
 | 🥉 | [jburckel](https://github.com/jburckel) <sub>&#64;jburckel</sub> | **223** | #5 |
 | 4 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **210** | #4 |
 | 5 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **151** | #14 |
-| 6 | [Léonard TAVAE](https://github.com/sitle) <sub>&#64;sitle</sub> | **86** | #17 |
-| 7 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **71** | #13 |
-| 8 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **69** | #6 |
-| 9 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **31** | #8 |
-| 10 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **22** | #11 |
+| 6 | [Christophe Raffalli](https://github.com/craff) <sub>&#64;craff</sub> | **125** | #6 |
+| 7 | [Léonard TAVAE](https://github.com/sitle) <sub>&#64;sitle</sub> | **86** | #17 |
+| 8 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **71** | #13 |
+| 9 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **69** | #7 |
+| 10 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **31** | #9 |
 
 </details>
 
@@ -587,11 +587,12 @@
 | 🥈 | [Jeremie](https://github.com/jpcweb) <sub>&#64;jpcweb</sub> | **22** | #26 |
 | 🥉 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **20** | #14 |
 | 4 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **15** | #13 |
-| 5 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **2** | #8 |
-| 6 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **1** | #11 |
-| 7 | [Jeremy Waters](https://github.com/jaffadog) <sub>&#64;jaffadog</sub> | **1** | #12 |
-| 8 | [Olivier Sallenave](https://github.com/desvige) <sub>&#64;desvige</sub> | **1** | #28 |
-| 9 | [Jade MS Delevaux](https://github.com/jade-md) <sub>&#64;jade-md</sub> | **1** | #50 |
+| 5 | [Christophe Raffalli](https://github.com/craff) <sub>&#64;craff</sub> | **10** | #6 |
+| 6 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **2** | #9 |
+| 7 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **1** | #11 |
+| 8 | [Jeremy Waters](https://github.com/jaffadog) <sub>&#64;jaffadog</sub> | **1** | #12 |
+| 9 | [Olivier Sallenave](https://github.com/desvige) <sub>&#64;desvige</sub> | **1** | #28 |
+| 10 | [Jade MS Delevaux](https://github.com/jade-md) <sub>&#64;jade-md</sub> | **1** | #50 |
 
 </details>
 
@@ -601,14 +602,14 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **100** | #1 |
-| 🥈 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **33** | #6 |
-| 🥉 | [Didier Corbière](https://github.com/marsender) <sub>&#64;marsender</sub> | **27** | #9 |
+| 🥈 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **33** | #7 |
+| 🥉 | [Didier Corbière](https://github.com/marsender) <sub>&#64;marsender</sub> | **29** | #8 |
 | 4 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **26** | #14 |
 | 5 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **25** | #11 |
-| 6 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **23** | #8 |
+| 6 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **23** | #9 |
 | 7 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **14** | #4 |
 | 8 | [Jeremy Waters](https://github.com/jaffadog) <sub>&#64;jaffadog</sub> | **13** | #12 |
-| 9 | [Christophe Raffalli](https://github.com/craff) <sub>&#64;craff</sub> | **7** | #7 |
+| 9 | [Christophe Raffalli](https://github.com/craff) <sub>&#64;craff</sub> | **7** | #6 |
 | 10 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **5** | #13 |
 
 </details>

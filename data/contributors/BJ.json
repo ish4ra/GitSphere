@@ -5,7 +5,7 @@
 "country": {"code":"BJ","name":"Benin","slug":"benin"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":1480,"measuredAccounts":1415,"measurementBacklog":65,"window":{"from":"2025-12-18T19:00:00Z","to":"2026-12-18T19:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":86,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":1475,"measuredAccounts":1417,"measurementBacklog":58,"window":{"from":"2025-12-18T19:00:00Z","to":"2026-12-18T19:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":86,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjcyNjk4OTcz","login":"SteveAsterAfovo","name":"Steve Aster AFOVO","url":"https://github.com/SteveAsterAfovo","avatarUrl":"https://avatars.githubusercontent.com/u/72698973?s=80&v=4","followers":5,"publicRepos":8,"location":"Abomey-Calavi, Benin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-28","contributions":{"public":16748,"commits":16738,"pullRequests":5,"reviews":0,"issues":0,"repositories":5,"windowFrom":"2025-12-18T19:00:00Z","windowTo":"2026-12-18T19:00:00Z","measuredOn":"2026-12-18"}},
   {"rank":2,"id":"U_kgDOCf23Gw","login":"blackdevfeldy","name":"TOHOYESSOU Feldy","url":"https://github.com/blackdevfeldy","avatarUrl":"https://avatars.githubusercontent.com/u/167622427?s=80&v=4","followers":1,"publicRepos":4,"location":"Cotonou, Benin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-23","contributions":{"public":12612,"commits":12609,"pullRequests":0,"reviews":0,"issues":0,"repositories":3,"windowFrom":"2025-12-23T09:00:00Z","windowTo":"2026-12-23T09:00:00Z","measuredOn":"2026-12-23"}},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOD9CILg","login":"hfritieux","name":"CLAUDIO MOISE GANFA","url":"https://github.com/hfritieux","avatarUrl":"https://avatars.githubusercontent.com/u/265324590?s=80&v=4","followers":0,"publicRepos":1,"location":"BENIN","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28","contributions":{"public":3,"commits":1,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-28T10:00:00Z","windowTo":"2026-12-28T10:00:00Z","measuredOn":"2026-12-28"}},
   {"rank":1000,"id":"U_kgDOFP9lBQ","login":"hosannadc","name":"Koffi Moïse Bienvenu Sodjinou","url":"https://github.com/hosannadc","avatarUrl":"https://avatars.githubusercontent.com/u/352281861?s=80&v=4","followers":0,"publicRepos":1,"location":"Abomey-Calavi","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28","contributions":{"public":3,"commits":1,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-28T10:00:00Z","windowTo":"2026-12-28T10:00:00Z","measuredOn":"2026-12-28"}}
 ],
-"contentHash": "beccb8fe5322c3d5",
-"updatedAt": "2026-12-29T21:32:43.018Z",
+"contentHash": "aa1b1750161b451b",
+"updatedAt": "2026-12-29T22:10:19.527Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-29T21:32:43.018Z"
+"generatedAt": "2026-12-29T22:10:19.527Z"
 }

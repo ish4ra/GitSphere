@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/MohammedAwadah"><img src="https://avatars.githubusercontent.com/u/291549371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedAwadah"><b>MohammedAwadah</b></a><br><sub>&#64;MohammedAwadah</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">1</td>
 <td><sub>Sana&#39;a, Yemen</sub></td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/kmutahar"><img src="https://avatars.githubusercontent.com/u/18140052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmutahar"><b>Khaldoon Mutahar</b></a><br><sub>&#64;kmutahar</sub></td>
-<td align="right"><b>50</b></td>
+<td align="right"><b>51</b></td>
 <td align="right">10</td>
 <td><sub>Sana&#39;a, Yemen</sub></td>
 </tr>

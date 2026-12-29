@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/matheusbattisti"><img src="https://avatars.githubusercontent.com/u/11837941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matheusbattisti"><b>Matheus Battisti - Hora de Codar</b></a><br><sub>&#64;matheusbattisti</sub></td>
-<td align="right"><b>15,443</b></td>
+<td align="right"><b>15,442</b></td>
 <td align="right">199</td>
 <td><sub>Floripa, Brasil</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickWendel"><b>Erick Wendel</b></a><br><sub>&#64;ErickWendel</sub></td>
-<td align="right"><b>11,433</b></td>
+<td align="right"><b>11,434</b></td>
 <td align="right">371</td>
 <td><sub>São Paulo - Brazil</sub></td>
 </tr>
@@ -770,7 +770,7 @@
 | 136 | [Kevin Oliveira](https://github.com/kvnol) <sub>&#64;kvnol</sub> | **1,654** | 183 | <sub>Santo André, SP</sub> |
 | 137 | [Sérgio Lopes](https://github.com/sergiolopes) <sub>&#64;sergiolopes</sub> | **1,638** | 46 | <sub>São Paulo, Brazil</sub> |
 | 138 | [Rafael Gonzaga](https://github.com/RafaelGSS) <sub>&#64;RafaelGSS</sub> | **1,632** | 238 | <sub>Brazil</sub> |
-| 139 | [Dalton Menezes](https://github.com/daltonmenezes) <sub>&#64;daltonmenezes</sub> | **1,624** | 45 | <sub>Cansanção, Bahia, Brazil</sub> |
+| 139 | [Dalton Menezes](https://github.com/daltonmenezes) <sub>&#64;daltonmenezes</sub> | **1,623** | 45 | <sub>Cansanção, Bahia, Brazil</sub> |
 | 140 | [Igor Luiz Halfeld](https://github.com/IgorHalfeld) <sub>&#64;IgorHalfeld</sub> | **1,592** | 108 | <sub>Sao Paulo, Brazil</sub> |
 | 141 | [Rafael Gomes](https://github.com/gomex) <sub>&#64;gomex</sub> | **1,585** | 219 | <sub>Salvador-BA-Brasil</sub> |
 | 142 | [Athos F. Bernardo](https://github.com/AthosFB) <sub>&#64;AthosFB</sub> | **1,575** | 13 | <sub>Campinas</sub> |
@@ -1458,7 +1458,7 @@
 | 800 | [Ivonaldo Soares](https://github.com/ivosoares) <sub>&#64;ivosoares</sub> | **444** | 70 | <sub>Brazil</sub> |
 | 801 | [Larissa Abreu](https://github.com/LarissaAbreu) <sub>&#64;LarissaAbreu</sub> | **444** | 61 | <sub>São Paulo, Brasil</sub> |
 | 802 | [Gustavo Henrique](https://github.com/MrPowerUp82) <sub>&#64;MrPowerUp82</sub> | **444** | 53 | <sub>Morro Agudo, SP</sub> |
-| 803 | [Maria Clara Bezerra](https://github.com/clarabez) <sub>&#64;clarabez</sub> | **444** | 35 | <sub>Recife, Pernambuco, Brazil</sub> |
+| 803 | [Maria Clara Bezerra](https://github.com/clarabez) <sub>&#64;clarabez</sub> | **444** | 35 | <sub>São Paulo, Brazil</sub> |
 | 804 | [Neto Marin](https://github.com/netomarin) <sub>&#64;netomarin</sub> | **444** | 16 | <sub>Brazil</sub> |
 | 805 | [Isaac Pontes](https://github.com/isaacpontes) <sub>&#64;isaacpontes</sub> | **443** | 60 | <sub>São Fidélis, RJ</sub> |
 | 806 | [Giovanna Souza](https://github.com/giovannalinda) <sub>&#64;giovannalinda</sub> | **443** | 57 | <sub>Brasil - São Paulo</sub> |
@@ -1666,12 +1666,12 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| São Paulo | 172 | ████████ | #16 <a href="https://github.com/teteusAraujo">&#64;teteusAraujo</a> |
+| São Paulo | 173 | ████████ | #16 <a href="https://github.com/teteusAraujo">&#64;teteusAraujo</a> |
 | Brasil | 76 | ███▌ | #3 <a href="https://github.com/filipedeschamps">&#64;filipedeschamps</a> |
 | Rio de Janeiro | 49 | ██▎ | #1 <a href="https://github.com/gustavoguanabara">&#64;gustavoguanabara</a> |
 | Florianópolis | 21 | █ | #23 <a href="https://github.com/rodrigobranas">&#64;rodrigobranas</a> |
 | Belo Horizonte | 18 | ▉ | #120 <a href="https://github.com/joaopauloaramuni">&#64;joaopauloaramuni</a> |
-| Recife | 17 | ▊ | #83 <a href="https://github.com/aclaraamorim">&#64;aclaraamorim</a> |
+| Recife | 16 | ▊ | #83 <a href="https://github.com/aclaraamorim">&#64;aclaraamorim</a> |
 | Curitiba | 16 | ▊ | #90 <a href="https://github.com/maateusilva">&#64;maateusilva</a> |
 | Porto Alegre | 15 | ▊ | #97 <a href="https://github.com/alinebastos">&#64;alinebastos</a> |
 | Brasília | 13 | ▋ | #181 <a href="https://github.com/rcaneppele">&#64;rcaneppele</a> |

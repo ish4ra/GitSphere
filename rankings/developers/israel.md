@@ -753,11 +753,11 @@
 | 119 | [Omer Katz](https://github.com/omerk2511) <sub>&#64;omerk2511</sub> | **187** | 17 | <sub>Israel</sub> |
 | 120 | [Nir Geier](https://github.com/nirgeier) <sub>&#64;nirgeier</sub> | **185** | 136 | <sub>Israel</sub> |
 | 121 | [Guy Carmeli](https://github.com/guyca) <sub>&#64;guyca</sub> | **184** | 31 | <sub>Tel Aviv, Israel</sub> |
-| 122 | [Yoav Farhi](https://github.com/yoavf) <sub>&#64;yoavf</sub> | **183** | 76 | <sub>Israel</sub> |
+| 122 | [Yoav Farhi](https://github.com/yoavf) <sub>&#64;yoavf</sub> | **183** | 75 | <sub>Israel</sub> |
 | 123 | [Haim Cohen](https://github.com/sk3pp3r) <sub>&#64;sk3pp3r</sub> | **177** | 102 | <sub>Israel</sub> |
 | 124 | [Rotem Yaari](https://github.com/vmalloc) <sub>&#64;vmalloc</sub> | **175** | 151 | <sub>Israel</sub> |
-| 125 | [Nitay Neeman](https://github.com/nitayneeman) <sub>&#64;nitayneeman</sub> | **174** | 53 | <sub>Israel</sub> |
-| 126 | [Alon Schwartzblat](https://github.com/Schwartzblat) <sub>&#64;Schwartzblat</sub> | **174** | 50 | <sub>Israel</sub> |
+| 125 | [Alon Schwartzblat](https://github.com/Schwartzblat) <sub>&#64;Schwartzblat</sub> | **175** | 50 | <sub>Israel</sub> |
+| 126 | [Nitay Neeman](https://github.com/nitayneeman) <sub>&#64;nitayneeman</sub> | **174** | 53 | <sub>Israel</sub> |
 | 127 | [Eli Ben-Sasson](https://github.com/elibensasson) <sub>&#64;elibensasson</sub> | **174** | 4 | <sub>Israel</sub> |
 | 128 | [Evgenii Zheltonozhskii](https://github.com/Randl) <sub>&#64;Randl</sub> | **173** | 152 | <sub>Haifa, Israel</sub> |
 | 129 | [Yuri Slobodyanyuk](https://github.com/yuriskinfo) <sub>&#64;yuriskinfo</sub> | **173** | 17 | <sub>Israel</sub> |
@@ -928,10 +928,10 @@
 | 286 | [Yakov K.](https://github.com/purplenoodlesoop) <sub>&#64;purplenoodlesoop</sub> | **94** | 56 | <sub>Israel</sub> |
 | 287 | [Omri Harel](https://github.com/omriharel) <sub>&#64;omriharel</sub> | **94** | 24 | <sub>Israel</sub> |
 | 288 | [David Beniaguev](https://github.com/SelfishGene) <sub>&#64;SelfishGene</sub> | **94** | 13 | <sub>Tel Aviv, Israel</sub> |
-| 289 | [Alon Bukai](https://github.com/Alonski) <sub>&#64;Alonski</sub> | **93** | 187 | <sub>Israel</sub> |
-| 290 | [Moshe Jonathan Gordon Radian](https://github.com/VehpuS) <sub>&#64;VehpuS</sub> | **93** | 77 | <sub>Israel</sub> |
-| 291 | [Inbal Tish](https://github.com/Inbal-Tish) <sub>&#64;Inbal-Tish</sub> | **93** | 7 | <sub>Tel-Aviv, Israel</sub> |
-| 292 | [Plum Audio](https://github.com/Shayshez) <sub>&#64;Shayshez</sub> | **93** | 0 | <sub>Tel Aviv</sub> |
+| 289 | [Plum Audio](https://github.com/Shayshez) <sub>&#64;Shayshez</sub> | **94** | 0 | <sub>Tel Aviv</sub> |
+| 290 | [Alon Bukai](https://github.com/Alonski) <sub>&#64;Alonski</sub> | **93** | 187 | <sub>Israel</sub> |
+| 291 | [Moshe Jonathan Gordon Radian](https://github.com/VehpuS) <sub>&#64;VehpuS</sub> | **93** | 77 | <sub>Israel</sub> |
+| 292 | [Inbal Tish](https://github.com/Inbal-Tish) <sub>&#64;Inbal-Tish</sub> | **93** | 7 | <sub>Tel-Aviv, Israel</sub> |
 | 293 | [Tom Reznik](https://github.com/tomxor) <sub>&#64;tomxor</sub> | **93** | 0 | <sub>Israel</sub> |
 | 294 | [Sergey Lukin](https://github.com/sergeylukin) <sub>&#64;sergeylukin</sub> | **92** | 315 | <sub>Tel Aviv, Israel</sub> |
 | 295 | [Ori Hoch](https://github.com/OriHoch) <sub>&#64;OriHoch</sub> | **92** | 257 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

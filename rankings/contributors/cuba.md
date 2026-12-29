@@ -881,11 +881,11 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/DoctorBIOS1990"><img src="https://avatars.githubusercontent.com/u/147073922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoctorBIOS1990"><b>Jorge Benito Ugás</b></a><br><sub>&#64;DoctorBIOS1990 · 7 followers</sub></td>
+<td><a href="https://github.com/Kaik0405"><img src="https://avatars.githubusercontent.com/u/159601515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaik0405"><b>Alejandro López</b></a><br><sub>&#64;Kaik0405 · 7 followers</sub></td>
 <td align="right"><b>392</b></td>
-<td align="right">391</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td align="right">363</td>
+<td align="right">11</td>
+<td align="right">12</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -908,20 +908,20 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/ealmeida1225"><img src="https://avatars.githubusercontent.com/u/4778104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ealmeida1225"><b>Enrique Almeida Maldonado</b></a><br><sub>&#64;ealmeida1225 · 7 followers</sub></td>
-<td align="right"><b>388</b></td>
-<td align="right">187</td>
-<td align="right">110</td>
-<td align="right">3</td>
-<td align="right">88</td>
+<td><a href="https://github.com/DoctorBIOS1990"><img src="https://avatars.githubusercontent.com/u/147073922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoctorBIOS1990"><b>Jorge Benito Ugás</b></a><br><sub>&#64;DoctorBIOS1990 · 7 followers</sub></td>
+<td align="right"><b>389</b></td>
+<td align="right">388</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Kaik0405"><img src="https://avatars.githubusercontent.com/u/159601515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaik0405"><b>Alejandro López</b></a><br><sub>&#64;Kaik0405 · 6 followers</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">354</td>
-<td align="right">11</td>
-<td align="right">12</td>
+<td><a href="https://github.com/christianrvdv"><img src="https://avatars.githubusercontent.com/u/61900349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christianrvdv"><b>Christian R. Vazquez del Valle</b></a><br><sub>&#64;christianrvdv · 0 followers</sub></td>
+<td align="right"><b>381</b></td>
+<td align="right">374</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 </tbody>
@@ -934,8 +934,8 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Christian R. Vazquez del Valle](https://github.com/christianrvdv) <sub>&#64;christianrvdv</sub> | **380** | 373 | 0 | 0 | 0 |
-| 102 | [Sebastian González Alfonso](https://github.com/sebagonz106) <sub>&#64;sebagonz106</sub> | **380** | 351 | 19 | 1 | 2 |
+| 101 | [Sebastian González Alfonso](https://github.com/sebagonz106) <sub>&#64;sebagonz106</sub> | **380** | 351 | 19 | 1 | 2 |
+| 102 | [Enrique Almeida Maldonado](https://github.com/ealmeida1225) <sub>&#64;ealmeida1225</sub> | **380** | 184 | 110 | 3 | 83 |
 | 103 | [JuanMaDev](https://github.com/JuanMaDev98) <sub>&#64;JuanMaDev98</sub> | **378** | 368 | 0 | 0 | 0 |
 | 104 | [Yoel Benítez Fonseca](https://github.com/ybenitezf) <sub>&#64;ybenitezf</sub> | **378** | 293 | 32 | 4 | 41 |
 | 105 | [Esteban Acevedo Santana](https://github.com/acevedoesteban999) <sub>&#64;acevedoesteban999</sub> | **373** | 365 | 0 | 0 | 6 |
@@ -1913,7 +1913,7 @@
 | 7 | [Yudivián Almeida Cruz](https://github.com/yudivian) <sub>&#64;yudivian</sub> | **112** | #38 |
 | 8 | [x80486](https://github.com/x80486) <sub>&#64;x80486</sub> | **99** | #245 |
 | 9 | [Dariel Angel Arro Moreno](https://github.com/DarielAngel) <sub>&#64;DarielAngel</sub> | **91** | #167 |
-| 10 | [Enrique Almeida Maldonado](https://github.com/ealmeida1225) <sub>&#64;ealmeida1225</sub> | **88** | #99 |
+| 10 | [Enrique Almeida Maldonado](https://github.com/ealmeida1225) <sub>&#64;ealmeida1225</sub> | **83** | #102 |
 
 </details>
 

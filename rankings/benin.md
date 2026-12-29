@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BJ.json">JSON</a>
 
 </div>
 
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/kevindegila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevindegila/construire-un-llm-de-zero"><b>kevindegila/construire-un-llm-de-zero</b></a><br><sub>Construire un LLM de zéro, à la main et en français : les notebooks des 22 chapitres, des tenseurs jusqu&#39;aux agents IA.…</sub></td>
-<td align="right"><b>50</b></td>
+<td align="right"><b>51</b></td>
 <td align="right">21</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -738,7 +738,7 @@
 | JavaScript | 8 | ██▎ | 388 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
 | Java | 4 | █▏ | 235 | #18 <a href="https://github.com/JideGuru/epub_viewer">JideGuru/epub&#95;viewer</a> |
 | PHP | 4 | █▏ | 158 | #26 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
-| Jupyter Notebook | 3 | ▉ | 183 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
+| Jupyter Notebook | 3 | ▉ | 184 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
 | Vue | 3 | ▉ | 140 | #25 <a href="https://github.com/lbgm/vue-pro-calendar">lbgm/vue-pro-calendar</a> |
 | MQL5 | 3 | ▉ | 77 | #51 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
 | Kotlin | 3 | ▉ | 64 | #64 <a href="https://github.com/fabricethilaw/sonarnet">fabricethilaw/sonarnet</a> |

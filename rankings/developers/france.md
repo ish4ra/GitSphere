@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/angristan"><img src="https://avatars.githubusercontent.com/u/11699655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angristan"><b>Stanislas</b></a><br><sub>&#64;angristan</sub></td>
-<td align="right"><b>2,291</b></td>
+<td align="right"><b>2,292</b></td>
 <td align="right">304</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/CorentinTh"><img src="https://avatars.githubusercontent.com/u/25065347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CorentinTh"><b>Corentin Thomasset</b></a><br><sub>&#64;CorentinTh</sub></td>
-<td align="right"><b>1,460</b></td>
+<td align="right"><b>1,461</b></td>
 <td align="right">69</td>
 <td><sub>France - Lyon</sub></td>
 </tr>
@@ -777,7 +777,7 @@
 | 143 | [lo-th](https://github.com/lo-th) <sub>&#64;lo-th</sub> | **1,075** | 33 | <sub>france</sub> |
 | 144 | [rajvardhan agarwal](https://github.com/r4j0x00) <sub>&#64;r4j0x00</sub> | **1,059** | 19 | <sub>Paris, France</sub> |
 | 145 | [aiXis](https://github.com/aixisstudio) <sub>&#64;aixisstudio</sub> | **1,058** | 70 | <sub>France</sub> |
-| 146 | [Lopez Mikhael](https://github.com/lopspower) <sub>&#64;lopspower</sub> | **1,042** | 23 | <sub>Paris, France</sub> |
+| 146 | [Lopez Mikhael](https://github.com/lopspower) <sub>&#64;lopspower</sub> | **1,043** | 23 | <sub>Paris, France</sub> |
 | 147 | [Siegfried Bozza](https://github.com/SiegfriedBz) <sub>&#64;SiegfriedBz</sub> | **1,041** | 120 | <sub>France (CET) · remote or APAC</sub> |
 | 148 | [Suraj Patil](https://github.com/patil-suraj) <sub>&#64;patil-suraj</sub> | **1,028** | 52 | <sub>Paris</sub> |
 | 149 | [Chrissy LeMaire](https://github.com/potatoqualitee) <sub>&#64;potatoqualitee</sub> | **1,026** | 118 | <sub>North of France</sub> |
@@ -954,9 +954,9 @@
 | 312 | [Mathieu Tarral](https://github.com/Wenzel) <sub>&#64;Wenzel</sub> | **579** | 146 | <sub>Paris, France</sub> |
 | 313 | [TuxSH](https://github.com/TuxSH) <sub>&#64;TuxSH</sub> | **579** | 56 | <sub>Paris, France</sub> |
 | 314 | [Sébastien Stormacq](https://github.com/sebsto) <sub>&#64;sebsto</sub> | **578** | 125 | <sub>Paris</sub> |
-| 315 | [Hugo Extrat](https://github.com/huextrat) <sub>&#64;huextrat</sub> | **577** | 116 | <sub>Lyon, France</sub> |
-| 316 | [Marc Wouts](https://github.com/mwouts) <sub>&#64;mwouts</sub> | **577** | 79 | <sub>Paris</sub> |
-| 317 | [Sofien KAABAR, CFA](https://github.com/sofienkaabar) <sub>&#64;sofienkaabar</sub> | **577** | 13 | <sub>Paris, France</sub> |
+| 315 | [Sofien KAABAR, CFA](https://github.com/sofienkaabar) <sub>&#64;sofienkaabar</sub> | **578** | 13 | <sub>Paris, France</sub> |
+| 316 | [Hugo Extrat](https://github.com/huextrat) <sub>&#64;huextrat</sub> | **577** | 116 | <sub>Lyon, France</sub> |
+| 317 | [Marc Wouts](https://github.com/mwouts) <sub>&#64;mwouts</sub> | **577** | 79 | <sub>Paris</sub> |
 | 318 | [Ahmad Rasouli](https://github.com/Darkcode-it) <sub>&#64;Darkcode-it</sub> | **576** | 18 | <sub>paris</sub> |
 | 319 | [Emile Vauge](https://github.com/emilevauge) <sub>&#64;emilevauge</sub> | **575** | 99 | <sub>France</sub> |
 | 320 | [Julien Voisin](https://github.com/jvoisin) <sub>&#64;jvoisin</sub> | **572** | 41 | <sub>France</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 219 followers.
+- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 219 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

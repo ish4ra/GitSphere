@@ -6,9 +6,9 @@
 "terms": {"count":141,"fingerprint":"141:5ddcdf81"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Saudi Arabia","kind":"organizations","queue":[{"metric":[0,24414],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T09:47:09.153Z","stats":{"splits":12,"leaves":12,"pages":12}},
+"active": {"term":"Saudi Arabia","kind":"organizations","queue":[{"metric":[0,3051],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T09:47:09.153Z","stats":{"splits":15,"leaves":15,"pages":15}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":470,"pages":408,"accounts":18120},
+"stats": {"requests":476,"pages":411,"accounts":18120},
 "updatedAt": "2026-12-28T21:44:27.104Z"
 }

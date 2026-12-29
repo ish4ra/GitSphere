@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/craff"><img src="https://avatars.githubusercontent.com/u/4581501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craff"><b>Christophe Raffalli</b></a><br><sub>&#64;craff</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><sub>Polynésie, Française</sub></td>
 </tr>
 <tr>

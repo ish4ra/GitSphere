@@ -5,7 +5,7 @@
 "country": {"code":"LT","name":"Lithuania","slug":"lithuania"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":318,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":33,"terms":135,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":318,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":36,"terms":135,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5ODg4MzUwOA==","name":"vuestic-admin","nameWithOwner":"epicmaxco/vuestic-admin","url":"https://github.com/epicmaxco/vuestic-admin","description":"Vuestic Admin is an open-source, ready-to-use admin template suite designed for rapid development, easy maintenance, and high accessibility. Built on Vuestic U…","stars":10956,"forks":1775,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2017-07-31T11:52:40Z","pushedAt":"2026-02-26T07:06:10Z","archived":false,"owner":{"login":"epicmaxco","name":"Epicmax","type":"Organization","url":"https://github.com/epicmaxco","location":"Lithuania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNjYwNzk4NA==","name":"go-sqlmock","nameWithOwner":"DATA-DOG/go-sqlmock","url":"https://github.com/DATA-DOG/go-sqlmock","description":"Sql mock driver for golang to test database interactions","stars":6572,"forks":428,"primaryLanguage":"Go","license":{"spdxId":"NOASSERTION"},"createdAt":"2014-02-07T07:59:29Z","pushedAt":"2026-07-10T06:12:55Z","archived":false,"owner":{"login":"DATA-DOG","name":"DATA-DOG","type":"Organization","url":"https://github.com/DATA-DOG","location":"Kaunas","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNTI3NzczOQ==","name":"ExpandableButtonMenu","nameWithOwner":"lemonlabs/ExpandableButtonMenu","url":"https://github.com/lemonlabs/ExpandableButtonMenu","description":"[DEPRECATED] An Android library for an expandable button menu","stars":319,"forks":113,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2013-12-18T08:26:15Z","pushedAt":"2014-07-16T13:16:38Z","archived":false,"owner":{"login":"lemonlabs","name":"Lemon Labs","type":"Organization","url":"https://github.com/lemonlabs","location":"Vilnius, Lithuania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNjcyMDY3OTQ=","name":"SpringCertification5.0","nameWithOwner":"MrR0807/SpringCertification5.0","url":"https://github.com/MrR0807/SpringCertification5.0","description":"My notes for preparing for Spring Professional Certification","stars":318,"forks":186,"primaryLanguage":null,"license":null,"createdAt":"2019-01-23T15:35:10Z","pushedAt":"2019-01-23T15:50:10Z","archived":false,"owner":{"login":"MrR0807","name":"Laurynas","type":"User","url":"https://github.com/MrR0807","location":"Lithuania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "f8a130a96ab581de",
-"updatedAt": "2026-12-29T20:07:20.752Z",
+"contentHash": "2f0fff62a17df0b6",
+"updatedAt": "2026-12-29T22:10:19.527Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-29T20:07:20.752Z"
+"generatedAt": "2026-12-29T22:10:19.527Z"
 }

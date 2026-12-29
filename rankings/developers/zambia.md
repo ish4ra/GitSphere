@@ -570,24 +570,24 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/Dexterfury"><img src="https://avatars.githubusercontent.com/u/25161437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dexterfury"><b>Raphael Daka</b></a><br><sub>&#64;Dexterfury</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">23</td>
+<td><sub>Zambia, Lusaka</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/uncledevhq"><img src="https://avatars.githubusercontent.com/u/69033268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uncledevhq"><b>Chomba</b></a><br><sub>&#64;uncledevhq</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">117</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/JEFFKAY16"><img src="https://avatars.githubusercontent.com/u/84200026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JEFFKAY16"><b>Jeff</b></a><br><sub>&#64;JEFFKAY16</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">52</td>
 <td><sub>Lusaka Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/Dexterfury"><img src="https://avatars.githubusercontent.com/u/25161437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dexterfury"><b>Raphael Daka</b></a><br><sub>&#64;Dexterfury</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">23</td>
-<td><sub>Zambia, Lusaka</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>

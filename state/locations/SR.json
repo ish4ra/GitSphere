@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-15T14:28:48.021Z",
 "terms": {"count":33,"fingerprint":"33:79cdc854"},
-"termIndex": 0,
+"termIndex": 3,
 "specIndex": 1,
-"active": {"term":"Suriname","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-29T19:45:10.699Z","stats":{"pages":1}},
+"active": null,
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-24T11:10:10.693Z","completedAt":"2026-12-15T14:28:48.021Z","terms":33,"unresolved":0}
 ],
-"stats": {"requests":77,"pages":77,"accounts":683},
-"updatedAt": "2026-12-29T19:45:10.699Z"
+"stats": {"requests":83,"pages":83,"accounts":689},
+"updatedAt": "2026-12-29T21:54:27.123Z"
 }

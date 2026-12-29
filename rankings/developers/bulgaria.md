@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov</sub></td>
-<td align="right"><b>21,844</b></td>
+<td align="right"><b>21,835</b></td>
 <td align="right">73</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -698,28 +698,28 @@
 <td align="right">97</td>
 <td><a href="https://github.com/mchaov"><img src="https://avatars.githubusercontent.com/u/12296991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mchaov"><b>Martin Chaov</b></a><br><sub>&#64;mchaov</sub></td>
 <td align="right"><b>185</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><sub>Sofia, BG</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/hristo2612"><img src="https://avatars.githubusercontent.com/u/18407774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hristo2612"><b>Hristo Bogoev</b></a><br><sub>&#64;hristo2612</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">80</td>
-<td><sub>Sofia, Bulgaria</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/selfrefactor"><img src="https://avatars.githubusercontent.com/u/2149294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selfrefactor"><b>Deyan Totev</b></a><br><sub>&#64;selfrefactor</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">11</td>
 <td><sub>Plovdiv, Bulgaria</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/alehander92"><img src="https://avatars.githubusercontent.com/u/830715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alehander92"><b>Alexander Ivanov</b></a><br><sub>&#64;alehander92</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">214</td>
+<td><sub>Sofia, Bulgaria</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/NoHomey"><img src="https://avatars.githubusercontent.com/u/8791438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoHomey"><b>Ivo Stratev</b></a><br><sub>&#64;NoHomey</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">124</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 </tbody>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Ivo Stratev](https://github.com/NoHomey) <sub>&#64;NoHomey</sub> | **181** | 124 | <sub>Sofia, Bulgaria</sub> |
+| 101 | [Hristo Bogoev](https://github.com/hristo2612) <sub>&#64;hristo2612</sub> | **181** | 80 | <sub>Sofia, Bulgaria</sub> |
 | 102 | [Ayat AKINCI](https://github.com/ayatakinci) <sub>&#64;ayatakinci</sub> | **181** | 67 | <sub>Sofia, Bulgaria</sub> |
 | 103 | [Timothy Z.](https://github.com/kKaskak) <sub>&#64;kKaskak</sub> | **180** | 59 | <sub>Bulgaria</sub> |
 | 104 | [Slavi Dimitrov](https://github.com/sldimitrov) <sub>&#64;sldimitrov</sub> | **177** | 69 | <sub>Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

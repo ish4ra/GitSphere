@@ -973,14 +973,14 @@
 | 137 | [Marc Ortega](https://github.com/mortegaj) <sub>&#64;mortegaj</sub> | **6** | 5 | 0 | 0 | 0 |
 | 138 | [Sergi Juanati](https://github.com/sjuanati) <sub>&#64;sjuanati</sub> | **5** | 5 | 0 | 0 | 0 |
 | 139 | [Aidan Balasch](https://github.com/AidanBalap) <sub>&#64;AidanBalap</sub> | **5** | 5 | 0 | 0 | 0 |
-| 140 | [Cristian Garcia](https://github.com/cristiancunha-ad) <sub>&#64;cristiancunha-ad</sub> | **5** | 5 | 0 | 0 | 0 |
-| 141 | [Josep M. Pujol](https://github.com/solso) <sub>&#64;solso</sub> | **5** | 4 | 0 | 0 | 0 |
-| 142 | [Allen](https://github.com/unique-cjx) <sub>&#64;unique-cjx</sub> | **5** | 4 | 0 | 0 | 0 |
-| 143 | [Virginia Mara de Almeida](https://github.com/Virginiamichavi) <sub>&#64;Virginiamichavi</sub> | **5** | 4 | 0 | 0 | 0 |
-| 144 | [xeitu](https://github.com/xeitu) <sub>&#64;xeitu</sub> | **5** | 3 | 1 | 0 | 0 |
-| 145 | [Xavi](https://github.com/XFonty) <sub>&#64;XFonty</sub> | **5** | 2 | 0 | 0 | 0 |
-| 146 | [zapherymk](https://github.com/zapherymk) <sub>&#64;zapherymk</sub> | **5** | 2 | 0 | 0 | 0 |
-| 147 | [Hugo Llata Rodriguez](https://github.com/hugollatafotografia-dot) <sub>&#64;hugollatafotografia-dot</sub> | **5** | 1 | 0 | 0 | 0 |
+| 140 | [Josep M. Pujol](https://github.com/solso) <sub>&#64;solso</sub> | **5** | 4 | 0 | 0 | 0 |
+| 141 | [Allen](https://github.com/unique-cjx) <sub>&#64;unique-cjx</sub> | **5** | 4 | 0 | 0 | 0 |
+| 142 | [Virginia Mara de Almeida](https://github.com/Virginiamichavi) <sub>&#64;Virginiamichavi</sub> | **5** | 4 | 0 | 0 | 0 |
+| 143 | [xeitu](https://github.com/xeitu) <sub>&#64;xeitu</sub> | **5** | 3 | 1 | 0 | 0 |
+| 144 | [Xavi](https://github.com/XFonty) <sub>&#64;XFonty</sub> | **5** | 2 | 0 | 0 | 0 |
+| 145 | [zapherymk](https://github.com/zapherymk) <sub>&#64;zapherymk</sub> | **5** | 2 | 0 | 0 | 0 |
+| 146 | [Hugo Llata Rodriguez](https://github.com/hugollatafotografia-dot) <sub>&#64;hugollatafotografia-dot</sub> | **5** | 1 | 0 | 0 | 0 |
+| 147 | [Cristian Garcia](https://github.com/cristiancunha-ad) <sub>&#64;cristiancunha-ad</sub> | **4** | 4 | 0 | 0 | 0 |
 | 148 | [Neiro](https://github.com/neiromc) <sub>&#64;neiromc</sub> | **4** | 3 | 0 | 0 | 0 |
 | 149 | [Lucas Estevez Bejarano](https://github.com/lae1983) <sub>&#64;lae1983</sub> | **4** | 3 | 0 | 0 | 0 |
 | 150 | [Mario](https://github.com/luihwgefiyt72ir) <sub>&#64;luihwgefiyt72ir</sub> | **4** | 2 | 0 | 0 | 0 |

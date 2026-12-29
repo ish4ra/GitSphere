@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../guyana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guyana.md">👥<br><sub>Developers</sub><br><sub>🟢 287</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 112</sub> |
+| <a href="../guyana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guyana.md">👥<br><sub>Developers</sub><br><sub>🟢 287</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 113</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>112</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>113</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
 
 </div>
 
@@ -44,9 +44,9 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/LUCKYS1NGHH"><img src="https://avatars.githubusercontent.com/u/186281809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LUCKYS1NGHH"><b>LUCKY</b></a><br><sub>&#64;LUCKYS1NGHH · 20 followers</sub></td>
-<td align="right"><b>988</b></td>
-<td align="right">972</td>
+<td><a href="https://github.com/LUCKYS1NGHH"><img src="https://avatars.githubusercontent.com/u/186281809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LUCKYS1NGHH"><b>LUCKY</b></a><br><sub>&#64;LUCKYS1NGHH · 19 followers</sub></td>
+<td align="right"><b>996</b></td>
+<td align="right">980</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">4</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–112
+### Ranks 101–113
 
 <details>
-<summary><b>Ranks 101–112</b></summary>
+<summary><b>Ranks 101–113</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -938,14 +938,15 @@
 | 102 | [Flat-Engineer](https://github.com/Flat-Engineer) <sub>&#64;Flat-Engineer</sub> | **1** | 0 | 0 | 0 | 0 |
 | 103 | [GetWebb](https://github.com/getwebb-ca) <sub>&#64;getwebb-ca</sub> | **1** | 0 | 0 | 0 | 0 |
 | 104 | [Alpha Core](https://github.com/Masto8888) <sub>&#64;Masto8888</sub> | **1** | 0 | 0 | 0 | 0 |
-| 105 | [pristineridgehome](https://github.com/pristineridgehome) <sub>&#64;pristineridgehome</sub> | **1** | 0 | 0 | 0 | 0 |
-| 106 | [Renz](https://github.com/RenzNilez1) <sub>&#64;RenzNilez1</sub> | **1** | 0 | 0 | 0 | 0 |
-| 107 | [Ricardo Wilson](https://github.com/ricardowilson592) <sub>&#64;ricardowilson592</sub> | **1** | 0 | 0 | 0 | 0 |
-| 108 | [Thamesh Bharrat](https://github.com/Tbharrat) <sub>&#64;Tbharrat</sub> | **1** | 0 | 0 | 0 | 0 |
-| 109 | [Masto thelemarque](https://github.com/tcresviteltechnologiedigital-ops) <sub>&#64;tcresviteltechnologiedigital-ops</sub> | **1** | 0 | 0 | 0 | 0 |
-| 110 | [Remy](https://github.com/tortu-SEC) <sub>&#64;tortu-SEC</sub> | **1** | 0 | 0 | 0 | 0 |
-| 111 | [VmeSportsBar](https://github.com/VmeSportsBar) <sub>&#64;VmeSportsBar</sub> | **1** | 0 | 0 | 0 | 0 |
-| 112 | [Renée](https://github.com/zenjae) <sub>&#64;zenjae</sub> | **1** | 0 | 0 | 0 | 0 |
+| 105 | [Nickk&#64;23creates](https://github.com/nicholaslarose2427-hue) <sub>&#64;nicholaslarose2427-hue</sub> | **1** | 0 | 0 | 0 | 0 |
+| 106 | [pristineridgehome](https://github.com/pristineridgehome) <sub>&#64;pristineridgehome</sub> | **1** | 0 | 0 | 0 | 0 |
+| 107 | [Renz](https://github.com/RenzNilez1) <sub>&#64;RenzNilez1</sub> | **1** | 0 | 0 | 0 | 0 |
+| 108 | [Ricardo Wilson](https://github.com/ricardowilson592) <sub>&#64;ricardowilson592</sub> | **1** | 0 | 0 | 0 | 0 |
+| 109 | [Thamesh Bharrat](https://github.com/Tbharrat) <sub>&#64;Tbharrat</sub> | **1** | 0 | 0 | 0 | 0 |
+| 110 | [Masto thelemarque](https://github.com/tcresviteltechnologiedigital-ops) <sub>&#64;tcresviteltechnologiedigital-ops</sub> | **1** | 0 | 0 | 0 | 0 |
+| 111 | [Remy](https://github.com/tortu-SEC) <sub>&#64;tortu-SEC</sub> | **1** | 0 | 0 | 0 | 0 |
+| 112 | [VmeSportsBar](https://github.com/VmeSportsBar) <sub>&#64;VmeSportsBar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 113 | [Renée](https://github.com/zenjae) <sub>&#64;zenjae</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1003,8 +1004,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 285 of 287 discovered developers (2 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 287 of 287 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 15 Dec 2026.

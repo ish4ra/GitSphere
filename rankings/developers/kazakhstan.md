@@ -262,22 +262,22 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/kekland"><img src="https://avatars.githubusercontent.com/u/14993994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kekland"><b>Erzhan</b></a><br><sub>&#64;kekland</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">148</td>
-<td><sub>Almaty, Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/paulpogoda"><img src="https://avatars.githubusercontent.com/u/170966925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulpogoda"><b>Pavel Bannikov</b></a><br><sub>&#64;paulpogoda</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">68</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
+<td align="right">36</td>
+<td><a href="https://github.com/kekland"><img src="https://avatars.githubusercontent.com/u/14993994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kekland"><b>Erzhan</b></a><br><sub>&#64;kekland</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">148</td>
+<td><sub>Almaty, Kazakhstan</sub></td>
+</tr>
+<tr>
 <td align="right">37</td>
 <td><a href="https://github.com/AeliusFateful"><img src="https://avatars.githubusercontent.com/u/174218791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AeliusFateful"><b>Aelius</b></a><br><sub>&#64;AeliusFateful</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">16</td>
 <td><sub>Astana</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 17 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
