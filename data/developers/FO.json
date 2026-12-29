@@ -131,7 +131,7 @@
   {"rank":122,"id":"U_kgDODOgDIg","login":"justdriverental","name":"Just Drive Car Rental","url":"https://github.com/justdriverental","avatarUrl":"https://avatars.githubusercontent.com/u/216531746?s=80&v=4","followers":0,"publicRepos":0,"location":"20 Rundingurin, Tórshavn 100, Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":123,"id":"MDQ6VXNlcjIyNTE4NTk2","login":"Khaliqhey","name":null,"url":"https://github.com/Khaliqhey","avatarUrl":"https://avatars.githubusercontent.com/u/22518596?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":124,"id":"U_kgDOCjulkQ","login":"KlintraTeitur","name":"Teitur Arge Seloy","url":"https://github.com/KlintraTeitur","avatarUrl":"https://avatars.githubusercontent.com/u/171681169?s=80&v=4","followers":0,"publicRepos":0,"location":"Tórshavn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
-  {"rank":125,"id":"U_kgDOCEHBPg","login":"Krallheim","name":"Krallheim","url":"https://github.com/Krallheim","avatarUrl":"https://avatars.githubusercontent.com/u/138527038?s=80&v=4","followers":0,"publicRepos":0,"location":"Klaksvík, Færøerne","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
+  {"rank":125,"id":"U_kgDOCEHBPg","login":"Krallheim","name":"Krallheim","url":"https://github.com/Krallheim","avatarUrl":"https://avatars.githubusercontent.com/u/138527038?s=80&v=4","followers":0,"publicRepos":0,"location":"Klaksvík, Færøerne","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":126,"id":"U_kgDOB7uvaA","login":"lazarus347","name":null,"url":"https://github.com/lazarus347","avatarUrl":"https://avatars.githubusercontent.com/u/129740648?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":127,"id":"MDQ6VXNlcjc5MzE2NTIy","login":"MariaJacobsen","name":null,"url":"https://github.com/MariaJacobsen","avatarUrl":"https://avatars.githubusercontent.com/u/79316522?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":128,"id":"U_kgDOE33spw","login":"marsiczin","name":"czin.","url":"https://github.com/marsiczin","avatarUrl":"https://avatars.githubusercontent.com/u/327019687?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
@@ -143,8 +143,8 @@
   {"rank":134,"id":"MDQ6VXNlcjIyNDE0MzU0","login":"shadhahn","name":"Joanny","url":"https://github.com/shadhahn","avatarUrl":"https://avatars.githubusercontent.com/u/22414354?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":135,"id":"MDQ6VXNlcjE4NzE3MzU4","login":"TorbjornN","name":"Torbjörn Nyström","url":"https://github.com/TorbjornN","avatarUrl":"https://avatars.githubusercontent.com/u/18717358?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "b408b9d4edc823a5",
-"updatedAt": "2026-12-29T20:07:20.752Z",
-"verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T20:07:20.752Z"
+"contentHash": "35b7ce10ecc8628b",
+"updatedAt": "2026-12-29T20:51:19.494Z",
+"verifiedOn": "2026-12-23",
+"generatedAt": "2026-12-29T20:51:19.494Z"
 }

@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ms3c"><img src="https://avatars.githubusercontent.com/u/37941160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ms3c"><b>Mohamed Singano</b></a><br><sub>&#64;ms3c</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">78</td>
 <td><sub>Dar es salaam</sub></td>
 </tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,359 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 53 of 145 in round 1.
+- **Location discovery:** term 56 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

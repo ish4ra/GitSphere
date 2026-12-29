@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SaltyAom"><img src="https://avatars.githubusercontent.com/u/35027979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaltyAom"><b>SaltyAom</b></a><br><sub>&#64;SaltyAom</sub></td>
-<td align="right"><b>4,204</b></td>
+<td align="right"><b>4,205</b></td>
 <td align="right">330</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/phumoonlight"><img src="https://avatars.githubusercontent.com/u/40911687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phumoonlight"><b>phumoonlight</b></a><br><sub>&#64;phumoonlight</sub></td>
-<td align="right"><b>228</b></td>
-<td align="right">13</td>
-<td><sub>Chiang Mai, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/CSaratakij"><img src="https://avatars.githubusercontent.com/u/9628627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CSaratakij"><b>Chatchai Saratakij</b></a><br><sub>&#64;CSaratakij</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">155</td>
 <td><sub>Pathum Thani, Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/phumoonlight"><img src="https://avatars.githubusercontent.com/u/40911687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phumoonlight"><b>phumoonlight</b></a><br><sub>&#64;phumoonlight</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">13</td>
+<td><sub>Chiang Mai, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -736,12 +736,12 @@
 | 102 | [Prab](https://github.com/NotPrab) <sub>&#64;NotPrab</sub> | **217** | 7 | <sub>Thailand</sub> |
 | 103 | [Kevin Batdorf](https://github.com/KevinBatdorf) <sub>&#64;KevinBatdorf</sub> | **214** | 113 | <sub>Chiang Mai, Thailand</sub> |
 | 104 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **213** | 174 | <sub>Thailand Bangkok</sub> |
-| 105 | [DKKs-](https://github.com/mjkodkks) <sub>&#64;mjkodkks</sub> | **212** | 97 | <sub>Thailand, Kalasin</sub> |
-| 106 | [Taweechai Yuenyang](https://github.com/abe27) <sub>&#64;abe27</sub> | **211** | 76 | <sub>Plaeng Yao,Chachoengsao,Thailand</sub> |
-| 107 | [Twin Panitsombat](https://github.com/ruufimon) <sub>&#64;ruufimon</sub> | **210** | 126 | <sub>Bangkok</sub> |
-| 108 | [roylee0704](https://github.com/roylee0704) <sub>&#64;roylee0704</sub> | **209** | 200 | <sub>Bangkok, Thailand</sub> |
-| 109 | [Myat Min Soe](https://github.com/dev-myatminsoe) <sub>&#64;dev-myatminsoe</sub> | **208** | 7 | <sub>Bangkok, Thailand</sub> |
-| 110 | [Palm](https://github.com/PalmDevs) <sub>&#64;PalmDevs</sub> | **207** | 23 | <sub>Thailand</sub> |
+| 105 | [Taweechai Yuenyang](https://github.com/abe27) <sub>&#64;abe27</sub> | **211** | 76 | <sub>Plaeng Yao,Chachoengsao,Thailand</sub> |
+| 106 | [Twin Panitsombat](https://github.com/ruufimon) <sub>&#64;ruufimon</sub> | **210** | 126 | <sub>Bangkok</sub> |
+| 107 | [roylee0704](https://github.com/roylee0704) <sub>&#64;roylee0704</sub> | **209** | 200 | <sub>Bangkok, Thailand</sub> |
+| 108 | [DKKs-](https://github.com/mjkodkks) <sub>&#64;mjkodkks</sub> | **208** | 97 | <sub>Thailand, Kalasin</sub> |
+| 109 | [Palm](https://github.com/PalmDevs) <sub>&#64;PalmDevs</sub> | **208** | 23 | <sub>Thailand</sub> |
+| 110 | [Myat Min Soe](https://github.com/dev-myatminsoe) <sub>&#64;dev-myatminsoe</sub> | **208** | 7 | <sub>Bangkok, Thailand</sub> |
 | 111 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **204** | 4,889 | <sub>Bangkok, Thailand.</sub> |
 | 112 | [Teerasej Jiraphatchandej](https://github.com/teerasej) <sub>&#64;teerasej</sub> | **204** | 521 | <sub>Thailand</sub> |
 | 113 | [windows98SE](https://github.com/windows98SE) <sub>&#64;windows98SE</sub> | **199** | 16 | <sub>Thailand</sub> |
@@ -1672,7 +1672,7 @@
 | Phuket | 16 | ▎ | #2 <a href="https://github.com/chatman-media">&#64;chatman-media</a> |
 | Nonthaburi | 7 | ▏ | #138 <a href="https://github.com/ratiw">&#64;ratiw</a> |
 | BKK | 5 | ▏ | #61 <a href="https://github.com/tee4cute">&#64;tee4cute</a> |
-| Pathum Thani | 5 | ▏ | #97 <a href="https://github.com/CSaratakij">&#64;CSaratakij</a> |
+| Pathum Thani | 5 | ▏ | #96 <a href="https://github.com/CSaratakij">&#64;CSaratakij</a> |
 | Nakhon Ratchasima | 3 | ▏ | #36 <a href="https://github.com/chanwit">&#64;chanwit</a> |
 | Ratchaburi | 3 | ▏ | #229 <a href="https://github.com/lolipuru">&#64;lolipuru</a> |
 | ChiangMai | 3 | ▏ | #281 <a href="https://github.com/ThibaultJanBeyer">&#64;ThibaultJanBeyer</a> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/YexuanXiao"><img src="https://avatars.githubusercontent.com/u/20025591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YexuanXiao"><b>Yexuan Xiao</b></a><br><sub>&#64;YexuanXiao · 122 followers</sub></td>
+<td><a href="https://github.com/YexuanXiao"><img src="https://avatars.githubusercontent.com/u/20025591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YexuanXiao"><b>Yexuan Xiao</b></a><br><sub>&#64;YexuanXiao · 123 followers</sub></td>
 <td align="right"><b>791</b></td>
 <td align="right">495</td>
 <td align="right">168</td>
@@ -947,13 +947,13 @@
 | 111 | [Sindri Guðmundsson](https://github.com/sindrig) <sub>&#64;sindrig</sub> | **544** | 311 | 150 | 12 | 67 |
 | 112 | [Sveinn Flóki Guðmundsson](https://github.com/Loknar) <sub>&#64;Loknar</sub> | **527** | 523 | 0 | 0 | 4 |
 | 113 | [Albin Larsson](https://github.com/Abbe98) <sub>&#64;Abbe98</sub> | **527** | 465 | 29 | 12 | 6 |
-| 114 | [WITCH-CRAFT MAGAZINE](https://github.com/witch-craftmagazine) <sub>&#64;witch-craftmagazine</sub> | **517** | 511 | 0 | 0 | 0 |
-| 115 | [Skúli Arnarsson](https://github.com/skulia15) <sub>&#64;skulia15</sub> | **515** | 463 | 44 | 0 | 0 |
-| 116 | [Eren Jaegar](https://github.com/erenjaegar77) <sub>&#64;erenjaegar77</sub> | **514** | 344 | 164 | 6 | 0 |
-| 117 | [Magnus Thor Torfason](https://github.com/torfason) <sub>&#64;torfason</sub> | **511** | 500 | 3 | 0 | 3 |
-| 118 | [Muhammad Abass Mudasir](https://github.com/Moh-dakai) <sub>&#64;Moh-dakai</sub> | **503** | 349 | 77 | 3 | 10 |
-| 119 | [Benedikt D Valdez](https://github.com/benediktvaldez) <sub>&#64;benediktvaldez</sub> | **503** | 326 | 39 | 2 | 135 |
-| 120 | [Björn Þór Jónsson](https://github.com/bthj) <sub>&#64;bthj</sub> | **502** | 490 | 5 | 0 | 5 |
+| 114 | [Björn Þór Jónsson](https://github.com/bthj) <sub>&#64;bthj</sub> | **518** | 506 | 5 | 0 | 5 |
+| 115 | [WITCH-CRAFT MAGAZINE](https://github.com/witch-craftmagazine) <sub>&#64;witch-craftmagazine</sub> | **517** | 511 | 0 | 0 | 0 |
+| 116 | [Skúli Arnarsson](https://github.com/skulia15) <sub>&#64;skulia15</sub> | **515** | 463 | 44 | 0 | 0 |
+| 117 | [Eren Jaegar](https://github.com/erenjaegar77) <sub>&#64;erenjaegar77</sub> | **514** | 344 | 164 | 6 | 0 |
+| 118 | [Magnus Thor Torfason](https://github.com/torfason) <sub>&#64;torfason</sub> | **511** | 500 | 3 | 0 | 3 |
+| 119 | [Muhammad Abass Mudasir](https://github.com/Moh-dakai) <sub>&#64;Moh-dakai</sub> | **503** | 349 | 77 | 3 | 10 |
+| 120 | [Benedikt D Valdez](https://github.com/benediktvaldez) <sub>&#64;benediktvaldez</sub> | **503** | 326 | 39 | 2 | 135 |
 | 121 | [Vitalii Filiuchkov](https://github.com/philyuchkoff) <sub>&#64;philyuchkoff</sub> | **500** | 406 | 53 | 11 | 3 |
 | 122 | [Jorge Alejandro Brito Lorenzo](https://github.com/AleBLorenzo) <sub>&#64;AleBLorenzo</sub> | **496** | 424 | 40 | 0 | 24 |
 | 123 | [Derek Cash-Peterson](https://github.com/dcashpeterson) <sub>&#64;dcashpeterson</sub> | **488** | 413 | 69 | 0 | 2 |
@@ -996,9 +996,9 @@
 | 160 | [RB Waldorff](https://github.com/RBWaldorff) <sub>&#64;RBWaldorff</sub> | **320** | 260 | 57 | 0 | 2 |
 | 161 | [Gunnar Cortes](https://github.com/gnarr) <sub>&#64;gnarr</sub> | **311** | 204 | 96 | 2 | 4 |
 | 162 | [Naga Chaitanya Varma](https://github.com/Chay2203) <sub>&#64;Chay2203</sub> | **310** | 297 | 2 | 0 | 0 |
-| 163 | [Daniel Oluwatosin](https://github.com/astoncodes) <sub>&#64;astoncodes</sub> | **303** | 262 | 32 | 0 | 7 |
-| 164 | [Ómar Örn](https://github.com/omarorn) <sub>&#64;omarorn</sub> | **301** | 263 | 8 | 0 | 16 |
-| 165 | [Alex Couper](https://github.com/alexcouper) <sub>&#64;alexcouper</sub> | **299** | 182 | 78 | 5 | 33 |
+| 163 | [Alex Couper](https://github.com/alexcouper) <sub>&#64;alexcouper</sub> | **308** | 187 | 82 | 5 | 33 |
+| 164 | [Daniel Oluwatosin](https://github.com/astoncodes) <sub>&#64;astoncodes</sub> | **303** | 262 | 32 | 0 | 7 |
+| 165 | [Ómar Örn](https://github.com/omarorn) <sub>&#64;omarorn</sub> | **301** | 263 | 8 | 0 | 16 |
 | 166 | [Kat Alderman](https://github.com/katalderman) <sub>&#64;katalderman</sub> | **296** | 288 | 0 | 0 | 0 |
 | 167 | [Jón Bjarki](https://github.com/jonbjarki) <sub>&#64;jonbjarki</sub> | **296** | 267 | 24 | 0 | 1 |
 | 168 | [Sverrir Þór Sigurðarson](https://github.com/sveppalicious) <sub>&#64;sveppalicious</sub> | **294** | 274 | 0 | 0 | 14 |
@@ -1034,13 +1034,13 @@
 | 198 | [Helga Björg Helgadóttir](https://github.com/helgsie) <sub>&#64;helgsie</sub> | **223** | 115 | 23 | 1 | 82 |
 | 199 | [Kasem Shibli](https://github.com/kasem545) <sub>&#64;kasem545</sub> | **222** | 170 | 20 | 0 | 4 |
 | 200 | [Patrekur M. Magnusson](https://github.com/pmm1) <sub>&#64;pmm1</sub> | **218** | 170 | 43 | 0 | 0 |
-| 201 | [Þórarinn Bjartur Breiðfjörð](https://github.com/hanndoddi) <sub>&#64;hanndoddi</sub> | **217** | 202 | 2 | 0 | 8 |
-| 202 | [Paul Papantonio](https://github.com/tslmusic2) <sub>&#64;tslmusic2</sub> | **217** | 192 | 0 | 0 | 1 |
-| 203 | [Luan Bogo](https://github.com/LuanBogoqb) <sub>&#64;LuanBogoqb</sub> | **216** | 195 | 15 | 0 | 2 |
-| 204 | [Kjartan Már Andersen](https://github.com/kjartanandersen) <sub>&#64;kjartanandersen</sub> | **215** | 206 | 6 | 0 | 0 |
-| 205 | [Thiago F](https://github.com/slacktracer) <sub>&#64;slacktracer</sub> | **215** | 198 | 11 | 0 | 1 |
-| 206 | [Stephen Akins](https://github.com/hardlynoticeable) <sub>&#64;hardlynoticeable</sub> | **212** | 200 | 0 | 0 | 0 |
-| 207 | [Steinn Eldjárn Sigurðarson](https://github.com/steinnes) <sub>&#64;steinnes</sub> | **211** | 119 | 74 | 9 | 0 |
+| 201 | [Steinn Eldjárn Sigurðarson](https://github.com/steinnes) <sub>&#64;steinnes</sub> | **218** | 121 | 75 | 13 | 0 |
+| 202 | [Þórarinn Bjartur Breiðfjörð](https://github.com/hanndoddi) <sub>&#64;hanndoddi</sub> | **217** | 202 | 2 | 0 | 8 |
+| 203 | [Paul Papantonio](https://github.com/tslmusic2) <sub>&#64;tslmusic2</sub> | **217** | 192 | 0 | 0 | 1 |
+| 204 | [Luan Bogo](https://github.com/LuanBogoqb) <sub>&#64;LuanBogoqb</sub> | **216** | 195 | 15 | 0 | 2 |
+| 205 | [Kjartan Már Andersen](https://github.com/kjartanandersen) <sub>&#64;kjartanandersen</sub> | **215** | 206 | 6 | 0 | 0 |
+| 206 | [Thiago F](https://github.com/slacktracer) <sub>&#64;slacktracer</sub> | **215** | 198 | 11 | 0 | 1 |
+| 207 | [Stephen Akins](https://github.com/hardlynoticeable) <sub>&#64;hardlynoticeable</sub> | **212** | 200 | 0 | 0 | 0 |
 | 208 | [William Grosset](https://github.com/williamgrosset) <sub>&#64;williamgrosset</sub> | **205** | 153 | 39 | 7 | 0 |
 | 209 | [Jackson Caden Levett](https://github.com/clevett) <sub>&#64;clevett</sub> | **202** | 168 | 24 | 0 | 9 |
 | 210 | [Majid Jabrayilov](https://github.com/mecid) <sub>&#64;mecid</sub> | **201** | 198 | 0 | 0 | 0 |

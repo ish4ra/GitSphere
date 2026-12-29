@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/jaimeirazabal1"><img src="https://avatars.githubusercontent.com/u/3135301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaimeirazabal1"><b>Jaime Irazabal</b></a><br><sub>&#64;jaimeirazabal1</sub></td>
 <td align="right"><b>219</b></td>
-<td align="right">270</td>
+<td align="right">269</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/thevacs"><img src="https://avatars.githubusercontent.com/u/8504550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thevacs"><b>Juan Rivas</b></a><br><sub>&#64;thevacs</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">7</td>
 <td><sub>La Guaira, Venezuela</sub></td>
 </tr>
@@ -605,16 +605,16 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/bonetblai"><img src="https://avatars.githubusercontent.com/u/6879223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonetblai"><b>Blai Bonet</b></a><br><sub>&#64;bonetblai</sub></td>
+<td><a href="https://github.com/headshot2017"><img src="https://avatars.githubusercontent.com/u/36455681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/headshot2017"><b>Headshotnoby</b></a><br><sub>&#64;headshot2017</sub></td>
 <td align="right"><b>72</b></td>
-<td align="right">33</td>
+<td align="right">68</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/headshot2017"><img src="https://avatars.githubusercontent.com/u/36455681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/headshot2017"><b>Headshotnoby</b></a><br><sub>&#64;headshot2017</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">68</td>
+<td><a href="https://github.com/bonetblai"><img src="https://avatars.githubusercontent.com/u/6879223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonetblai"><b>Blai Bonet</b></a><br><sub>&#64;bonetblai</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">33</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>

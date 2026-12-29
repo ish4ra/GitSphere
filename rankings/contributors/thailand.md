@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;729k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;730k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
 
 </div>
 
@@ -225,11 +225,11 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/NCrashed"><img src="https://avatars.githubusercontent.com/u/2116167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NCrashed"><b>Anton Gushcha</b></a><br><sub>&#64;NCrashed · 83 followers</sub></td>
-<td align="right"><b>5,372</b></td>
-<td align="right">5,260</td>
+<td align="right"><b>5,636</b></td>
+<td align="right">5,504</td>
 <td align="right">51</td>
-<td align="right">6</td>
-<td align="right">27</td>
+<td align="right">25</td>
+<td align="right">28</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -243,11 +243,11 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/kamontat"><img src="https://avatars.githubusercontent.com/u/14089557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamontat"><b>Kamontat Chantrachirathumrong</b></a><br><sub>&#64;kamontat · 50 followers</sub></td>
-<td align="right"><b>4,979</b></td>
-<td align="right">4,436</td>
-<td align="right">275</td>
-<td align="right">224</td>
-<td align="right">22</td>
+<td align="right"><b>5,076</b></td>
+<td align="right">4,519</td>
+<td align="right">311</td>
+<td align="right">203</td>
+<td align="right">21</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1371,10 +1371,10 @@
 | 519 | [Vish Siriwatana](https://github.com/vishsiri) <sub>&#64;vishsiri</sub> | **161** | 68 | 14 | 0 | 1 |
 | 520 | [Shane Liesegang](https://github.com/sjml) <sub>&#64;sjml</sub> | **160** | 137 | 4 | 1 | 7 |
 | 521 | [Phuwit Puthipairoj](https://github.com/phuwit) <sub>&#64;phuwit</sub> | **160** | 136 | 19 | 1 | 0 |
-| 522 | [tanangular](https://github.com/tanangular) <sub>&#64;tanangular</sub> | **160** | 100 | 11 | 0 | 0 |
-| 523 | [TinLethax](https://github.com/TiNredmc) <sub>&#64;TiNredmc</sub> | **159** | 156 | 0 | 2 | 0 |
-| 524 | [Juk - Chukkrit V.](https://github.com/jukbot) <sub>&#64;jukbot</sub> | **159** | 146 | 3 | 0 | 3 |
-| 525 | [Sirilerk LAB](https://github.com/sirilerklab) <sub>&#64;sirilerklab</sub> | **159** | 122 | 29 | 0 | 0 |
+| 522 | [TinLethax](https://github.com/TiNredmc) <sub>&#64;TiNredmc</sub> | **159** | 156 | 0 | 2 | 0 |
+| 523 | [Juk - Chukkrit V.](https://github.com/jukbot) <sub>&#64;jukbot</sub> | **159** | 146 | 3 | 0 | 3 |
+| 524 | [Sirilerk LAB](https://github.com/sirilerklab) <sub>&#64;sirilerklab</sub> | **159** | 122 | 29 | 0 | 0 |
+| 525 | [tanangular](https://github.com/tanangular) <sub>&#64;tanangular</sub> | **159** | 100 | 11 | 0 | 0 |
 | 526 | [Andras Suller](https://github.com/sullerandras) <sub>&#64;sullerandras</sub> | **158** | 143 | 10 | 0 | 0 |
 | 527 | [Saksit Saelow](https://github.com/SSaksit23) <sub>&#64;SSaksit23</sub> | **157** | 77 | 3 | 0 | 0 |
 | 528 | [Matthew Davidson](https://github.com/KingMob) <sub>&#64;KingMob</sub> | **157** | 75 | 8 | 1 | 61 |
@@ -1893,7 +1893,7 @@
 | 5 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **463** | #130 |
 | 6 | [Mahatthana (Kelvin) Nomsawadi](https://github.com/WiNloSt) <sub>&#64;WiNloSt</sub> | **453** | #182 |
 | 7 | [Siriwat K](https://github.com/siriwatknp) <sub>&#64;siriwatknp</sub> | **241** | #156 |
-| 8 | [Kamontat Chantrachirathumrong](https://github.com/kamontat) <sub>&#64;kamontat</sub> | **224** | #25 |
+| 8 | [Kamontat Chantrachirathumrong](https://github.com/kamontat) <sub>&#64;kamontat</sub> | **203** | #25 |
 | 9 | [Claude Perrin](https://github.com/klodr) <sub>&#64;klodr</sub> | **197** | #58 |
 | 10 | [Nonthasak Laoluerat](https://github.com/mojisejr) <sub>&#64;mojisejr</sub> | **172** | #17 |
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,359 of 2,487 discovered developers (1,128 awaiting measurement).
+- **Measured:** 1,359 of 2,491 discovered developers (1,132 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

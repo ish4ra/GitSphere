@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/P5ina"><img src="https://avatars.githubusercontent.com/u/44378225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/P5ina"><b>Timur Turatbekov</b></a><br><sub>&#64;P5ina · 11 followers</sub></td>
-<td align="right"><b>3,846</b></td>
-<td align="right">2,653</td>
-<td align="right">1,032</td>
+<td align="right"><b>3,963</b></td>
+<td align="right">2,728</td>
+<td align="right">1,074</td>
 <td align="right">1</td>
 <td align="right">135</td>
 </tr>
@@ -197,21 +197,21 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/bemulima"><img src="https://avatars.githubusercontent.com/u/5669814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bemulima"><b>Marat</b></a><br><sub>&#64;bemulima · 4 followers</sub></td>
+<td align="right"><b>1,144</b></td>
+<td align="right">932</td>
+<td align="right">135</td>
+<td align="right">2</td>
+<td align="right">62</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/Atambek07"><img src="https://avatars.githubusercontent.com/u/117630074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atambek07"><b>Atambek</b></a><br><sub>&#64;Atambek07 · 11 followers</sub></td>
 <td align="right"><b>1,102</b></td>
 <td align="right">1,046</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/bemulima"><img src="https://avatars.githubusercontent.com/u/5669814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bemulima"><b>Marat</b></a><br><sub>&#64;bemulima · 4 followers</sub></td>
-<td align="right"><b>1,073</b></td>
-<td align="right">868</td>
-<td align="right">131</td>
-<td align="right">2</td>
-<td align="right">61</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -1779,7 +1779,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Timur Turatbekov](https://github.com/P5ina) <sub>&#64;P5ina</sub> | **1,032** | #5 |
+| 🥇 | [Timur Turatbekov](https://github.com/P5ina) <sub>&#64;P5ina</sub> | **1,074** | #5 |
 | 🥈 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **899** | #11 |
 | 🥉 | [Ikymuco](https://github.com/kymuco) <sub>&#64;kymuco</sub> | **898** | #3 |
 | 4 | [Ivan Stakhov](https://github.com/left-try) <sub>&#64;left-try</sub> | **756** | #4 |
@@ -1824,7 +1824,7 @@
 | 7 | [Timur Kadyrbekov](https://github.com/spelingbee) <sub>&#64;spelingbee</sub> | **84** | #122 |
 | 8 | [Mirlanbek](https://github.com/mirlanbeck) <sub>&#64;mirlanbeck</sub> | **69** | #35 |
 | 9 | [Marat Nusurov](https://github.com/mnusurov) <sub>&#64;mnusurov</sub> | **69** | #39 |
-| 10 | [Marat](https://github.com/bemulima) <sub>&#64;bemulima</sub> | **61** | #21 |
+| 10 | [Marat](https://github.com/bemulima) <sub>&#64;bemulima</sub> | **62** | #20 |
 
 </details>
 

@@ -770,14 +770,14 @@
 | 136 | [Enrique Chavez](https://github.com/Tmeister) <sub>&#64;Tmeister</sub> | **240** | 124 | <sub>Valle de Bravo, Mexico</sub> |
 | 137 | [Mauricio Pedroza Garza](https://github.com/MauricioCelesta) <sub>&#64;MauricioCelesta</sub> | **240** | 25 | <sub>México</sub> |
 | 138 | [Nina Maeva Mazadiego Cortés](https://github.com/MaeMazcort) <sub>&#64;MaeMazcort</sub> | **239** | 31 | <sub>México</sub> |
-| 139 | [José Antonio Polanco Oxté](https://github.com/Jose-Polanco-Oxte) <sub>&#64;Jose-Polanco-Oxte</sub> | **238** | 25 | <sub>Mérida Yuc.</sub> |
-| 140 | [Angel Mendez](https://github.com/hereje) <sub>&#64;hereje</sub> | **237** | 90 | <sub>Mexico city</sub> |
-| 141 | [Esteban Herrera](https://github.com/eh3rrera) <sub>&#64;eh3rrera</sub> | **233** | 65 | <sub>México</sub> |
-| 142 | [Klaus](https://github.com/goodfloore) <sub>&#64;goodfloore</sub> | **233** | 43 | <sub>Mexico</sub> |
-| 143 | [Kevin Luciano](https://github.com/kalg12) <sub>&#64;kalg12</sub> | **231** | 183 | <sub>Acapulco, Gro.</sub> |
-| 144 | [Jordi](https://github.com/JordiEspinozaMendoza) <sub>&#64;JordiEspinozaMendoza</sub> | **231** | 109 | <sub>México</sub> |
-| 145 | [David Zavala](https://github.com/DeividZavala) <sub>&#64;DeividZavala</sub> | **230** | 121 | <sub>Mexico City</sub> |
-| 146 | [AAraujo](https://github.com/ealexisaraujo) <sub>&#64;ealexisaraujo</sub> | **229** | 223 | <sub>Mexico</sub> |
+| 139 | [Angel Mendez](https://github.com/hereje) <sub>&#64;hereje</sub> | **237** | 90 | <sub>Mexico city</sub> |
+| 140 | [Esteban Herrera](https://github.com/eh3rrera) <sub>&#64;eh3rrera</sub> | **233** | 65 | <sub>México</sub> |
+| 141 | [Klaus](https://github.com/goodfloore) <sub>&#64;goodfloore</sub> | **233** | 43 | <sub>Mexico</sub> |
+| 142 | [Jordi](https://github.com/JordiEspinozaMendoza) <sub>&#64;JordiEspinozaMendoza</sub> | **231** | 109 | <sub>México</sub> |
+| 143 | [Kevin Luciano](https://github.com/kalg12) <sub>&#64;kalg12</sub> | **230** | 183 | <sub>Acapulco, Gro.</sub> |
+| 144 | [David Zavala](https://github.com/DeividZavala) <sub>&#64;DeividZavala</sub> | **230** | 121 | <sub>Mexico City</sub> |
+| 145 | [José Antonio Polanco Oxté](https://github.com/Jose-Polanco-Oxte) <sub>&#64;Jose-Polanco-Oxte</sub> | **230** | 25 | <sub>Mérida Yuc.</sub> |
+| 146 | [AAraujo](https://github.com/ealexisaraujo) <sub>&#64;ealexisaraujo</sub> | **229** | 224 | <sub>Mexico</sub> |
 | 147 | [Jose Carlos Correa](https://github.com/Jossdz) <sub>&#64;Jossdz</sub> | **228** | 89 | <sub>CDMX</sub> |
 | 148 | [Mohamed A. Hassan](https://github.com/MohamedAlaa) <sub>&#64;MohamedAlaa</sub> | **227** | 132 | <sub>Mexico City, Mexico</sub> |
 | 149 | [Angel D. Munoz](https://github.com/AngelMunoz) <sub>&#64;AngelMunoz</sub> | **226** | 295 | <sub>Mexico</sub> |
@@ -785,11 +785,11 @@
 | 151 | [Juan Ortiz Jr.](https://github.com/juanortiz10) <sub>&#64;juanortiz10</sub> | **224** | 63 | <sub>Monterrey, Mexico</sub> |
 | 152 | [Josue](https://github.com/josueggh) <sub>&#64;josueggh</sub> | **223** | 203 | <sub>Mexico 🇲🇽</sub> |
 | 153 | [Juan Pablo Rojas Parra](https://github.com/UnMalNick) <sub>&#64;UnMalNick</sub> | **223** | 4 | <sub>Mexico City, Mexico</sub> |
-| 154 | [Diego Magaña Álvarez](https://github.com/Diegoo717) <sub>&#64;Diegoo717</sub> | **219** | 8 | <sub>Guanajuato, México</sub> |
+| 154 | [M e m e](https://github.com/EsmeMP) <sub>&#64;EsmeMP</sub> | **220** | 41 | <sub>Mexico</sub> |
 | 155 | [Jorge Luis Trejo Payan](https://github.com/jotredev) <sub>&#64;jotredev</sub> | **218** | 52 | <sub>Chihuahua, México</sub> |
-| 156 | [M e m e](https://github.com/EsmeMP) <sub>&#64;EsmeMP</sub> | **218** | 41 | <sub>Mexico</sub> |
+| 156 | [Diego Magaña Álvarez](https://github.com/Diegoo717) <sub>&#64;Diegoo717</sub> | **217** | 8 | <sub>Guanajuato, México</sub> |
 | 157 | [Miguel Segura](https://github.com/MiguelBrav) <sub>&#64;MiguelBrav</sub> | **216** | 45 | <sub>Cerro Azul, Ver.</sub> |
-| 158 | [Ana Villanueva](https://github.com/anagvillanueva) <sub>&#64;anagvillanueva</sub> | **213** | 33 | <sub>México</sub> |
+| 158 | [Ana Villanueva](https://github.com/anagvillanueva) <sub>&#64;anagvillanueva</sub> | **214** | 33 | <sub>México</sub> |
 | 159 | [Federico Daniel Colombo](https://github.com/thepirat000) <sub>&#64;thepirat000</sub> | **213** | 30 | <sub>México</sub> |
 | 160 | [C Alonso C Ortega](https://github.com/AlonsoK28) <sub>&#64;AlonsoK28</sub> | **212** | 31 | <sub>México</sub> |
 | 161 | [Alvaro Capaceta](https://github.com/INGCapaDev) <sub>&#64;INGCapaDev</sub> | **212** | 19 | <sub>Mazatlan, Sinaloa, Mexico.</sub> |

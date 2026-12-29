@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;45k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;45k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
 
 </div>
 
@@ -151,14 +151,14 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ShahramShakiba"><img src="https://avatars.githubusercontent.com/u/110089830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShahramShakiba"><b>Shahram Shakiba</b></a><br><sub>&#64;ShahramShakiba</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">51</td>
 <td><sub>Erbil, Erbil Governorate, Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/TARQkop"><img src="https://avatars.githubusercontent.com/u/210092720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TARQkop"><b>TARIQ</b></a><br><sub>&#64;TARQkop</sub></td>
-<td align="right"><b>218</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">28</td>
 <td><sub>IRAQ</sub></td>
 </tr>

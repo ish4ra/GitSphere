@@ -1465,18 +1465,18 @@
 | 613 | [кдря](https://github.com/Kdgrya) <sub>&#64;Kdgrya</sub> | **34** | 28 | 0 | 0 | 0 |
 | 614 | [Isaac Alexander Polonio Lorenzo](https://github.com/IPolonio) <sub>&#64;IPolonio</sub> | **34** | 28 | 1 | 1 | 0 |
 | 615 | [Edwin Alexander Espinal Taveras](https://github.com/EdwinEspi18) <sub>&#64;EdwinEspi18</sub> | **34** | 24 | 0 | 0 | 0 |
-| 616 | [PapaLocoRD](https://github.com/AlvinTLC) <sub>&#64;AlvinTLC</sub> | **34** | 24 | 0 | 0 | 0 |
-| 617 | [Marcos Placencio](https://github.com/MarcosPD3008) <sub>&#64;MarcosPD3008</sub> | **34** | 16 | 8 | 0 | 4 |
-| 618 | [Joel Espinal](https://github.com/JoelEspinal) <sub>&#64;JoelEspinal</sub> | **33** | 30 | 0 | 0 | 0 |
-| 619 | [Jorge Cuevas Quezada](https://github.com/jcuevas012) <sub>&#64;jcuevas012</sub> | **33** | 29 | 2 | 0 | 0 |
-| 620 | [José R, Jáquez T.](https://github.com/Wolflags) <sub>&#64;Wolflags</sub> | **33** | 26 | 4 | 0 | 0 |
-| 621 | [Giancarlo Alvarez Jorge](https://github.com/GiancarloAlvarez) <sub>&#64;GiancarloAlvarez</sub> | **33** | 24 | 0 | 0 | 0 |
-| 622 | [Estifenso](https://github.com/branyel26) <sub>&#64;branyel26</sub> | **33** | 15 | 0 | 0 | 0 |
-| 623 | [Marco Pinero](https://github.com/marcopin) <sub>&#64;marcopin</sub> | **33** | 1 | 0 | 0 | 12 |
-| 624 | [Jeferson Bernabel](https://github.com/JA-BC) <sub>&#64;JA-BC</sub> | **33** | 0 | 0 | 0 | 0 |
-| 625 | [Stephen Reyes](https://github.com/Stiffff4) <sub>&#64;Stiffff4</sub> | **32** | 30 | 0 | 0 | 0 |
-| 626 | [Enmanuel A. Ferreras](https://github.com/enmanuelmvp) <sub>&#64;enmanuelmvp</sub> | **32** | 29 | 0 | 0 | 0 |
-| 627 | [Saul Santana](https://github.com/saulsantana0412) <sub>&#64;saulsantana0412</sub> | **32** | 27 | 2 | 0 | 0 |
+| 616 | [Marcos Placencio](https://github.com/MarcosPD3008) <sub>&#64;MarcosPD3008</sub> | **34** | 16 | 8 | 0 | 4 |
+| 617 | [Joel Espinal](https://github.com/JoelEspinal) <sub>&#64;JoelEspinal</sub> | **33** | 30 | 0 | 0 | 0 |
+| 618 | [Jorge Cuevas Quezada](https://github.com/jcuevas012) <sub>&#64;jcuevas012</sub> | **33** | 29 | 2 | 0 | 0 |
+| 619 | [José R, Jáquez T.](https://github.com/Wolflags) <sub>&#64;Wolflags</sub> | **33** | 26 | 4 | 0 | 0 |
+| 620 | [Giancarlo Alvarez Jorge](https://github.com/GiancarloAlvarez) <sub>&#64;GiancarloAlvarez</sub> | **33** | 24 | 0 | 0 | 0 |
+| 621 | [Estifenso](https://github.com/branyel26) <sub>&#64;branyel26</sub> | **33** | 15 | 0 | 0 | 0 |
+| 622 | [Marco Pinero](https://github.com/marcopin) <sub>&#64;marcopin</sub> | **33** | 1 | 0 | 0 | 12 |
+| 623 | [Jeferson Bernabel](https://github.com/JA-BC) <sub>&#64;JA-BC</sub> | **33** | 0 | 0 | 0 | 0 |
+| 624 | [Stephen Reyes](https://github.com/Stiffff4) <sub>&#64;Stiffff4</sub> | **32** | 30 | 0 | 0 | 0 |
+| 625 | [Enmanuel A. Ferreras](https://github.com/enmanuelmvp) <sub>&#64;enmanuelmvp</sub> | **32** | 29 | 0 | 0 | 0 |
+| 626 | [Saul Santana](https://github.com/saulsantana0412) <sub>&#64;saulsantana0412</sub> | **32** | 27 | 2 | 0 | 0 |
+| 627 | [PapaLocoRD](https://github.com/AlvinTLC) <sub>&#64;AlvinTLC</sub> | **32** | 24 | 0 | 0 | 0 |
 | 628 | [Carlos Valdez](https://github.com/carlosvq) <sub>&#64;carlosvq</sub> | **32** | 11 | 10 | 9 | 0 |
 | 629 | [Edison Sanchez](https://github.com/escaos) <sub>&#64;escaos</sub> | **31** | 28 | 0 | 0 | 0 |
 | 630 | [José Eduardo Álvarez Lerebours](https://github.com/JE1999) <sub>&#64;JE1999</sub> | **31** | 26 | 2 | 1 | 0 |

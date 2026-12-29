@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;98k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;98k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RS.json">JSON</a>
 
 </div>
 
@@ -430,31 +430,31 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/VladanStar"><img src="https://avatars.githubusercontent.com/u/47221439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladanStar"><b>Vladan Cupric</b></a><br><sub>&#64;VladanStar</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">384</td>
-<td><sub>Serbia, Kragujevac</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/Tekisha"><img src="https://avatars.githubusercontent.com/u/104560670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tekisha"><b>Teodor Vidakovic</b></a><br><sub>&#64;Tekisha</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">45</td>
-<td><sub>Novi Sad, Serbia</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/SemyonSinchenko"><img src="https://avatars.githubusercontent.com/u/29755009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SemyonSinchenko"><b>Sem</b></a><br><sub>&#64;SemyonSinchenko</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">74</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><a href="https://github.com/zoxknez"><img src="https://avatars.githubusercontent.com/u/57185461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoxknez"><b>Zoran Knežević</b></a><br><sub>&#64;zoxknez</sub></td>
+<td align="right">60</td>
+<td><a href="https://github.com/VladanStar"><img src="https://avatars.githubusercontent.com/u/47221439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladanStar"><b>Vladan Cupric</b></a><br><sub>&#64;VladanStar</sub></td>
 <td align="right"><b>216</b></td>
+<td align="right">384</td>
+<td><sub>Serbia, Kragujevac</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/zoxknez"><img src="https://avatars.githubusercontent.com/u/57185461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoxknez"><b>Zoran Knežević</b></a><br><sub>&#64;zoxknez</sub></td>
+<td align="right"><b>215</b></td>
 <td align="right">51</td>
 <td><sub>Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/Tekisha"><img src="https://avatars.githubusercontent.com/u/104560670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tekisha"><b>Teodor Vidakovic</b></a><br><sub>&#64;Tekisha</sub></td>
+<td align="right"><b>212</b></td>
+<td align="right">45</td>
+<td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>

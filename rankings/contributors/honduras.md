@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/desivar"><img src="https://avatars.githubusercontent.com/u/135285744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/desivar"><b>Desire Delmy Vargas Tinoco</b></a><br><sub>&#64;desivar · 3 followers</sub></td>
-<td align="right"><b>1,115</b></td>
-<td align="right">1,104</td>
+<td align="right"><b>1,123</b></td>
+<td align="right">1,110</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1116,9 +1116,9 @@
 | 272 | [Oscar Vallecillo](https://github.com/RacsoJosu) <sub>&#64;RacsoJosu</sub> | **78** | 67 | 3 | 0 | 0 |
 | 273 | [Jefry Peña](https://github.com/jdpenav) <sub>&#64;jdpenav</sub> | **78** | 59 | 16 | 0 | 0 |
 | 274 | [Luis F. Rodríguez](https://github.com/LudwigRoderich) <sub>&#64;LudwigRoderich</sub> | **77** | 73 | 0 | 0 | 0 |
-| 275 | [Randy Ramirez](https://github.com/ranram) <sub>&#64;ranram</sub> | **75** | 74 | 0 | 0 | 0 |
-| 276 | [Jocsan](https://github.com/Jobsaro) <sub>&#64;Jobsaro</sub> | **75** | 66 | 0 | 0 | 0 |
-| 277 | [Francisco Murillo](https://github.com/javyer12) <sub>&#64;javyer12</sub> | **75** | 62 | 1 | 0 | 0 |
+| 275 | [Francisco Murillo](https://github.com/javyer12) <sub>&#64;javyer12</sub> | **76** | 64 | 1 | 0 | 0 |
+| 276 | [Randy Ramirez](https://github.com/ranram) <sub>&#64;ranram</sub> | **75** | 74 | 0 | 0 | 0 |
+| 277 | [Jocsan](https://github.com/Jobsaro) <sub>&#64;Jobsaro</sub> | **75** | 66 | 0 | 0 | 0 |
 | 278 | [Daniel Reyes](https://github.com/DanielDevHN) <sub>&#64;DanielDevHN</sub> | **75** | 42 | 9 | 0 | 8 |
 | 279 | [Larissa Acosta](https://github.com/larissahn) <sub>&#64;larissahn</sub> | **74** | 69 | 0 | 0 | 0 |
 | 280 | [Angie Nicole Zuniga Blanco](https://github.com/angiezuniga02) <sub>&#64;angiezuniga02</sub> | **74** | 69 | 0 | 0 | 0 |

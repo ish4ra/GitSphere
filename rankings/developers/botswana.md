@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BW.json">JSON</a>
 
 </div>
 
@@ -1051,7 +1051,7 @@
 | 409 | [AME R. MOLAOLE](https://github.com/AmeMolaole) <sub>&#64;AmeMolaole</sub> | **2** | 0 | <sub>Botswana</sub> |
 | 410 | [Aurora Media Group](https://github.com/auroramediagroup) <sub>&#64;auroramediagroup</sub> | **2** | 0 | <sub>Gaborone, Botswana</sub> |
 | 411 | [Florence Chilisa](https://github.com/chibuya) <sub>&#64;chibuya</sub> | **2** | 0 | <sub>Gaborone, Botswana</sub> |
-| 412 | [Cyn O. Nage](https://github.com/CynthiaNage) <sub>&#64;CynthiaNage</sub> | **2** | 0 | <sub>Gaborone, Botswana</sub> |
+| 412 | [Cynthia O Nage](https://github.com/CynthiaNage) <sub>&#64;CynthiaNage</sub> | **2** | 0 | <sub>Gaborone, Botswana</sub> |
 | 413 | [Andrew Dichabeng](https://github.com/dichabenga) <sub>&#64;dichabenga</sub> | **2** | 0 | <sub>Gaborone, Botswana</sub> |
 | 414 | [ISRAEL MOLEOFE](https://github.com/Israel-Moleofe) <sub>&#64;Israel-Moleofe</sub> | **2** | 0 | <sub>Gaborone &#124; Botswana</sub> |
 | 415 | [Kaelo Kushatha Masunga](https://github.com/KaeloKushatha-Net) <sub>&#64;KaeloKushatha-Net</sub> | **2** | 0 | <sub>Botswana</sub> |

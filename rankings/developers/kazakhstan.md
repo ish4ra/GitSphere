@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/sergejsulepov"><img src="https://avatars.githubusercontent.com/u/117307417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergejsulepov"><b>Shulep</b></a><br><sub>&#64;sergejsulepov</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">10</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/skulmakov-oss"><img src="https://avatars.githubusercontent.com/u/261052971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skulmakov-oss"><b>Said</b></a><br><sub>&#64;skulmakov-oss</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">21</td>
-<td><sub>Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/franzose"><img src="https://avatars.githubusercontent.com/u/708158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franzose"><b>Yan Ivanov</b></a><br><sub>&#64;franzose</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">27</td>
 <td><sub>Astana, Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/skulmakov-oss"><img src="https://avatars.githubusercontent.com/u/261052971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skulmakov-oss"><b>Said</b></a><br><sub>&#64;skulmakov-oss</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">23</td>
+<td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

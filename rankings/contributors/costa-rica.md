@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;307k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;306k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CR.json">JSON</a>
 
 </div>
 
@@ -53,21 +53,21 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Josue19-08"><img src="https://avatars.githubusercontent.com/u/104031367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josue19-08"><b>Josué Araya Marín</b></a><br><sub>&#64;Josue19-08 · 38 followers</sub></td>
-<td align="right"><b>5,308</b></td>
-<td align="right">2,896</td>
-<td align="right">708</td>
-<td align="right">406</td>
-<td align="right">1,245</td>
-</tr>
-<tr>
-<td align="right">5</td>
 <td><a href="https://github.com/salazarsebas"><img src="https://avatars.githubusercontent.com/u/112297389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salazarsebas"><b>Sebastián Salazar Solano</b></a><br><sub>&#64;salazarsebas · 84 followers</sub></td>
 <td align="right"><b>5,286</b></td>
 <td align="right">2,469</td>
 <td align="right">994</td>
 <td align="right">566</td>
 <td align="right">1,191</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><a href="https://github.com/Josue19-08"><img src="https://avatars.githubusercontent.com/u/104031367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josue19-08"><b>Josué Araya Marín</b></a><br><sub>&#64;Josue19-08 · 38 followers</sub></td>
+<td align="right"><b>4,839</b></td>
+<td align="right">2,540</td>
+<td align="right">700</td>
+<td align="right">408</td>
+<td align="right">1,138</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -1339,9 +1339,9 @@
 | 495 | [Brasly Villarebia Morales](https://github.com/Braslyvm) <sub>&#64;Braslyvm</sub> | **80** | 73 | 0 | 0 | 0 |
 | 496 | [Christopher Quiros Segura](https://github.com/fufales) <sub>&#64;fufales</sub> | **80** | 65 | 9 | 0 | 1 |
 | 497 | [Andrew Gingrich](https://github.com/ajGingrich) <sub>&#64;ajGingrich</sub> | **79** | 41 | 25 | 11 | 2 |
-| 498 | [Reebook](https://github.com/Reebook) <sub>&#64;Reebook</sub> | **78** | 70 | 2 | 0 | 0 |
-| 499 | [Yeikol Villalobos](https://github.com/yeikol2703) <sub>&#64;yeikol2703</sub> | **78** | 69 | 0 | 0 | 0 |
-| 500 | [Sergio Romero](https://github.com/rsergio07) <sub>&#64;rsergio07</sub> | **78** | 64 | 2 | 0 | 0 |
+| 498 | [Jean Lescure](https://github.com/jeanlescure) <sub>&#64;jeanlescure</sub> | **78** | 75 | 0 | 0 | 1 |
+| 499 | [Reebook](https://github.com/Reebook) <sub>&#64;Reebook</sub> | **78** | 70 | 2 | 0 | 0 |
+| 500 | [Yeikol Villalobos](https://github.com/yeikol2703) <sub>&#64;yeikol2703</sub> | **78** | 69 | 0 | 0 | 0 |
 
 </details>
 
@@ -1350,9 +1350,9 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [Oscar Guido](https://github.com/oscarguidorosales101-png) <sub>&#64;oscarguidorosales101-png</sub> | **78** | 22 | 23 | 0 | 0 |
-| 502 | [Roberto Mateu](https://github.com/rmateu) <sub>&#64;rmateu</sub> | **78** | 10 | 0 | 0 | 65 |
-| 503 | [Jean Lescure](https://github.com/jeanlescure) <sub>&#64;jeanlescure</sub> | **77** | 74 | 0 | 0 | 1 |
+| 501 | [Sergio Romero](https://github.com/rsergio07) <sub>&#64;rsergio07</sub> | **78** | 64 | 2 | 0 | 0 |
+| 502 | [Oscar Guido](https://github.com/oscarguidorosales101-png) <sub>&#64;oscarguidorosales101-png</sub> | **78** | 22 | 23 | 0 | 0 |
+| 503 | [Roberto Mateu](https://github.com/rmateu) <sub>&#64;rmateu</sub> | **78** | 10 | 0 | 0 | 65 |
 | 504 | [Carlos Solis](https://github.com/siddharta1337) <sub>&#64;siddharta1337</sub> | **77** | 67 | 0 | 0 | 3 |
 | 505 | [Carlos Peraza](https://github.com/cperazal) <sub>&#64;cperazal</sub> | **77** | 53 | 23 | 0 | 0 |
 | 506 | [José Morales](https://github.com/Josfemova) <sub>&#64;Josfemova</sub> | **77** | 17 | 14 | 3 | 42 |
@@ -1870,11 +1870,11 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Maurice Lang](https://github.com/MauLang18) <sub>&#64;MauLang18</sub> | **5,551** | #1 |
 | 🥈 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **1,479** | #6 |
-| 🥉 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **994** | #5 |
+| 🥉 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **994** | #4 |
 | 4 | [Tyler Gannon](https://github.com/tylergannon) <sub>&#64;tylergannon</sub> | **890** | #16 |
 | 5 | [dWiGhT](https://github.com/dwightmulcahy) <sub>&#64;dwightmulcahy</sub> | **877** | #13 |
 | 6 | [TÂCHES](https://github.com/glittercowboy) <sub>&#64;glittercowboy</sub> | **742** | #10 |
-| 7 | [Josué Araya Marín](https://github.com/Josue19-08) <sub>&#64;Josue19-08</sub> | **708** | #4 |
+| 7 | [Josué Araya Marín](https://github.com/Josue19-08) <sub>&#64;Josue19-08</sub> | **700** | #5 |
 | 8 | [Esteban Soto](https://github.com/esoto) <sub>&#64;esoto</sub> | **682** | #25 |
 | 9 | [Nestor Mata Cuthbert](https://github.com/nestormata) <sub>&#64;nestormata</sub> | **641** | #7 |
 | 10 | [skylar taylor](https://github.com/skylartaylor) <sub>&#64;skylartaylor</sub> | **603** | #2 |
@@ -1888,9 +1888,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Marcelo Magallon](https://github.com/mem) <sub>&#64;mem</sub> | **1,026** | #49 |
 | 🥈 | [Josué Soto Herrera](https://github.com/sotoJ24) <sub>&#64;sotoJ24</sub> | **784** | #12 |
-| 🥉 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **566** | #5 |
+| 🥉 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **566** | #4 |
 | 4 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **436** | #3 |
-| 5 | [Josué Araya Marín](https://github.com/Josue19-08) <sub>&#64;Josue19-08</sub> | **406** | #4 |
+| 5 | [Josué Araya Marín](https://github.com/Josue19-08) <sub>&#64;Josue19-08</sub> | **408** | #5 |
 | 6 | [skylar taylor](https://github.com/skylartaylor) <sub>&#64;skylartaylor</sub> | **383** | #2 |
 | 7 | [Angel Montenegro](https://github.com/amontenegro) <sub>&#64;amontenegro</sub> | **309** | #32 |
 | 8 | [Gilberto Bermúdez Garro](https://github.com/curiosumcoder) <sub>&#64;curiosumcoder</sub> | **240** | #149 |
@@ -1904,8 +1904,8 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Josué Araya Marín](https://github.com/Josue19-08) <sub>&#64;Josue19-08</sub> | **1,245** | #4 |
-| 🥈 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **1,191** | #5 |
+| 🥇 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **1,191** | #4 |
+| 🥈 | [Josué Araya Marín](https://github.com/Josue19-08) <sub>&#64;Josue19-08</sub> | **1,138** | #5 |
 | 🥉 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **1,029** | #6 |
 | 4 | [Josué Soto Herrera](https://github.com/sotoJ24) <sub>&#64;sotoJ24</sub> | **769** | #12 |
 | 5 | [Tyler Gannon](https://github.com/tylergannon) <sub>&#64;tylergannon</sub> | **595** | #16 |

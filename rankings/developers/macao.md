@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MO.json">JSON</a>
 
 </div>
 
@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/RyanKung"><img src="https://avatars.githubusercontent.com/u/662346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanKung"><b>Elder Ryan</b></a><br><sub>&#64;RyanKung</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">294</td>
+<td align="right"><b>208</b></td>
+<td align="right">295</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>

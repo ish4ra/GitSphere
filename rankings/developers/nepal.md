@@ -416,31 +416,31 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/CaffeineDuck"><img src="https://avatars.githubusercontent.com/u/64601348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CaffeineDuck"><b>Samrid</b></a><br><sub>&#64;CaffeineDuck</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">73</td>
+<td><sub>Kathmandu</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/pranjalpokharel7"><img src="https://avatars.githubusercontent.com/u/45395091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pranjalpokharel7"><b>Pranjal Pokharel</b></a><br><sub>&#64;pranjalpokharel7</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">30</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><a href="https://github.com/CaffeineDuck"><img src="https://avatars.githubusercontent.com/u/64601348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CaffeineDuck"><b>Samrid</b></a><br><sub>&#64;CaffeineDuck</sub></td>
-<td align="right"><b>230</b></td>
-<td align="right">73</td>
-<td><sub>Kathmandu</sub></td>
-</tr>
-<tr>
 <td align="right">59</td>
-<td><a href="https://github.com/Yunika-Bajracharya"><img src="https://avatars.githubusercontent.com/u/60802409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yunika-Bajracharya"><b>Yunika</b></a><br><sub>&#64;Yunika-Bajracharya</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">35</td>
-<td><sub>Kathmandu, Nepal</sub></td>
+<td><a href="https://github.com/BikramGole"><img src="https://avatars.githubusercontent.com/u/173899168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BikramGole"><b>Bikram Gole</b></a><br><sub>&#64;BikramGole</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">25</td>
+<td><sub>kathmandu,Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/BikramGole"><img src="https://avatars.githubusercontent.com/u/173899168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BikramGole"><b>Bikram Gole</b></a><br><sub>&#64;BikramGole</sub></td>
+<td><a href="https://github.com/Yunika-Bajracharya"><img src="https://avatars.githubusercontent.com/u/60802409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yunika-Bajracharya"><b>Yunika</b></a><br><sub>&#64;Yunika-Bajracharya</sub></td>
 <td align="right"><b>223</b></td>
-<td align="right">25</td>
-<td><sub>kathmandu,Nepal</sub></td>
+<td align="right">36</td>
+<td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/paurakhsharma"><img src="https://avatars.githubusercontent.com/u/20378877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paurakhsharma"><b>Paurakh Sharma Humagain</b></a><br><sub>&#64;paurakhsharma</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>220</b></td>
 <td align="right">76</td>
 <td><sub>Nepal</sub></td>
 </tr>

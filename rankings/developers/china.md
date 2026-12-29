@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/MisterBooo"><img src="https://avatars.githubusercontent.com/u/15308811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MisterBooo"><b>吴师兄学算法</b></a><br><sub>&#64;MisterBooo</sub></td>
-<td align="right"><b>8,871</b></td>
+<td align="right"><b>8,870</b></td>
 <td align="right">92</td>
 <td><sub>Guangzhou, China</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/nihui"><img src="https://avatars.githubusercontent.com/u/171016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihui"><b>nihui</b></a><br><sub>&#64;nihui</sub></td>
-<td align="right"><b>8,731</b></td>
+<td align="right"><b>8,733</b></td>
 <td align="right">214</td>
 <td><sub>Shanghai</sub></td>
 </tr>
@@ -742,7 +742,7 @@
 | 108 | [TZ &#124; 天猪](https://github.com/atian25) <sub>&#64;atian25</sub> | **4,921** | 117 | <sub>GuangZhou, China</sub> |
 | 109 | [开源中国](https://github.com/oschina) <sub>&#64;oschina</sub> | **4,853** | 31 | <sub>SZ China</sub> |
 | 110 | [Blankj](https://github.com/Blankj) <sub>&#64;Blankj</sub> | **4,824** | 44 | <sub>Hangzhou</sub> |
-| 111 | [Yi Shen](https://github.com/pissang) <sub>&#64;pissang</sub> | **4,756** | 100 | <sub>Shanghai, China</sub> |
+| 111 | [Yi Shen](https://github.com/pissang) <sub>&#64;pissang</sub> | **4,755** | 100 | <sub>Shanghai, China</sub> |
 | 112 | [Barret李靖](https://github.com/barretlee) <sub>&#64;barretlee</sub> | **4,705** | 92 | <sub>Hangzhou,China</sub> |
 | 113 | [HE Shi-Jun](https://github.com/hax) <sub>&#64;hax</sub> | **4,695** | 200 | <sub>Shanghai, China</sub> |
 | 114 | [lucifer](https://github.com/azl397985856) <sub>&#64;azl397985856</sub> | **4,679** | 154 | <sub>China</sub> |
@@ -946,7 +946,7 @@
 | 304 | [Vi](https://github.com/iissnan) <sub>&#64;iissnan</sub> | **2,042** | 28 | <sub>XiaMen</sub> |
 | 305 | [lijianan](https://github.com/li-jia-nan) <sub>&#64;li-jia-nan</sub> | **2,038** | 176 | <sub>Hangzhou, China</sub> |
 | 306 | [Zhi Cun](https://github.com/island205) <sub>&#64;island205</sub> | **2,038** | 69 | <sub>Shanghai China</sub> |
-| 307 | [素十八](https://github.com/su18) <sub>&#64;su18</sub> | **2,032** | 46 | <sub>Beijing</sub> |
+| 307 | [素十八](https://github.com/su18) <sub>&#64;su18</sub> | **2,031** | 46 | <sub>Beijing</sub> |
 | 308 | [Menci](https://github.com/Menci) <sub>&#64;Menci</sub> | **2,030** | 160 | <sub>Suzhou, China</sub> |
 | 309 | [JimmyLv&#95;吕立青](https://github.com/JimmyLv) <sub>&#64;JimmyLv</sub> | **2,022** | 295 | <sub>Chengdu, China</sub> |
 | 310 | [吴祖洋](https://github.com/ideawu) <sub>&#64;ideawu</sub> | **2,019** | 51 | <sub>Beijing, China</sub> |

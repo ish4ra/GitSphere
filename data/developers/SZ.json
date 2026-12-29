@@ -247,7 +247,7 @@
   {"rank":238,"id":"U_kgDOEJW-Hg","login":"projectsofvanille","name":"projectsofvanille","url":"https://github.com/projectsofvanille","avatarUrl":"https://avatars.githubusercontent.com/u/278248990?s=80&v=4","followers":0,"publicRepos":2,"location":"bitch","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":239,"id":"MDQ6VXNlcjM3NzQ3NTY4","login":"Salimullah86","name":"Kazi Salimullah","url":"https://github.com/Salimullah86","avatarUrl":"https://avatars.githubusercontent.com/u/37747568?s=80&v=4","followers":0,"publicRepos":2,"location":"Swaziland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":240,"id":"MDQ6VXNlcjE5MTY3Mjg5","login":"skhakhane","name":"Ntokozo Bhembe","url":"https://github.com/skhakhane","avatarUrl":"https://avatars.githubusercontent.com/u/19167289?s=80&v=4","followers":0,"publicRepos":2,"location":"Mbabane Swaziland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
-  {"rank":241,"id":"U_kgDOCTIwLA","login":"Sweetlittlestars","name":"Sweetlittlestars","url":"https://github.com/Sweetlittlestars","avatarUrl":"https://avatars.githubusercontent.com/u/154284076?s=80&v=4","followers":0,"publicRepos":2,"location":"Eswatini","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":241,"id":"U_kgDOCTIwLA","login":"Sweetlittlestars","name":"Sweetlittlestars","url":"https://github.com/Sweetlittlestars","avatarUrl":"https://avatars.githubusercontent.com/u/154284076?s=80&v=4","followers":0,"publicRepos":2,"location":"Eswatini","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":242,"id":"U_kgDODbPGwQ","login":"thandoncele24-crypto","name":"Njabulo Thandolwakhe Mavuso","url":"https://github.com/thandoncele24-crypto","avatarUrl":"https://avatars.githubusercontent.com/u/229885633?s=80&v=4","followers":0,"publicRepos":2,"location":"Eswatini, Kwaluseni","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":243,"id":"U_kgDOFPMQrA","login":"Thwala-Banele","name":"Banele Thwala","url":"https://github.com/Thwala-Banele","avatarUrl":"https://avatars.githubusercontent.com/u/351473836?s=80&v=4","followers":0,"publicRepos":2,"location":"Mbabane, Eswatini","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":244,"id":"U_kgDOEQQY2w","login":"tselasiphosethu495-sudo","name":"stsela","url":"https://github.com/tselasiphosethu495-sudo","avatarUrl":"https://avatars.githubusercontent.com/u/285481179?s=80&v=4","followers":0,"publicRepos":2,"location":"Eswatini, Mbabane","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
@@ -377,8 +377,8 @@
   {"rank":368,"id":"U_kgDOCKvq-w","login":"vuyoo-sojama95","name":"VuyoL2 Mngomezulu","url":"https://github.com/vuyoo-sojama95","avatarUrl":"https://avatars.githubusercontent.com/u/145484539?s=80&v=4","followers":0,"publicRepos":0,"location":"1st Floor Riverstone Mall, Manzini Eswatini","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":369,"id":"U_kgDOEDZY0w","login":"ziyanda000tsabedze-a11y","name":"Ziyanda Tsabedze","url":"https://github.com/ziyanda000tsabedze-a11y","avatarUrl":"https://avatars.githubusercontent.com/u/271997139?s=80&v=4","followers":0,"publicRepos":0,"location":"Eswatini","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "92977061c642b2b7",
-"updatedAt": "2026-12-29T20:07:20.752Z",
-"verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-29T20:07:20.752Z"
+"contentHash": "cdb9fd816de68cca",
+"updatedAt": "2026-12-29T20:51:19.494Z",
+"verifiedOn": "2026-12-23",
+"generatedAt": "2026-12-29T20:51:19.494Z"
 }

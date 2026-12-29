@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/aquacash5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aquacash5/magic-wormhole-exe"><b>aquacash5/magic-wormhole-exe</b></a><br><sub>Generates a executable binary of magic-wormhole</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/thomas-coldwell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomas-coldwell/nextjs-supabase-instagram-clone"><b>thomas-coldwell/nextjs-supabase-instagram-clone</b></a></td>
 <td align="right"><b>86</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><img src="https://github.com/aquacash5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aquacash5/magic-wormhole-exe"><b>aquacash5/magic-wormhole-exe</b></a><br><sub>Generates a executable binary of magic-wormhole</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">6</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 14 | ████████ | 12k | #2 <a href="https://github.com/jackmoore/autosize">jackmoore/autosize</a> |
-| Python | 13 | ███████▍ | 240 | #10 <a href="https://github.com/aquacash5/magic-wormhole-exe">aquacash5/magic-wormhole-exe</a> |
+| Python | 13 | ███████▍ | 241 | #9 <a href="https://github.com/aquacash5/magic-wormhole-exe">aquacash5/magic-wormhole-exe</a> |
 | TypeScript | 11 | ██████▎ | 338 | #7 <a href="https://github.com/thomas-coldwell/expo-image-editor">thomas-coldwell/expo-image-editor</a> |
 | No language detected | 10 | █████▊ | 16k | #1 <a href="https://github.com/braydie/HowToBeAProgrammer">braydie/HowToBeAProgrammer</a> |
 | C | 10 | █████▊ | 235 | #13 <a href="https://github.com/agniv-the-marker/haskell-os">agniv-the-marker/haskell-os</a> |

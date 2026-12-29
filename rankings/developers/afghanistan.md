@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AF.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/afgprogrammer"><img src="https://avatars.githubusercontent.com/u/17293422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afgprogrammer"><b>Mohammad Rahmani</b></a><br><sub>&#64;afgprogrammer</sub></td>
-<td align="right"><b>3,457</b></td>
+<td align="right"><b>3,455</b></td>
 <td align="right">70</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/AmanAyoub"><img src="https://avatars.githubusercontent.com/u/130241234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmanAyoub"><b>Aman Ayoub</b></a><br><sub>&#64;AmanAyoub</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>218</b></td>
 <td align="right">28</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,081 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 108 of 171 in round 1.
+- **Location discovery:** term 111 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

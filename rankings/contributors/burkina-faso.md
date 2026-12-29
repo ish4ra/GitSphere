@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/sokevinjonas"><img src="https://avatars.githubusercontent.com/u/142751744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokevinjonas"><b>SO Kevin Jonas Gningnabe</b></a><br><sub>&#64;sokevinjonas · 40 followers</sub></td>
+<td><a href="https://github.com/sokevinjonas"><img src="https://avatars.githubusercontent.com/u/142751744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokevinjonas"><b>SO Kevin Jonas Gningnabe</b></a><br><sub>&#64;sokevinjonas · 39 followers</sub></td>
 <td align="right"><b>1,394</b></td>
 <td align="right">1,349</td>
 <td align="right">16</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/PANK4SS"><img src="https://avatars.githubusercontent.com/u/187225425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PANK4SS"><b>Pankassi Jean-Louis Rayane BICABA</b></a><br><sub>&#64;PANK4SS · 43 followers</sub></td>
+<td><a href="https://github.com/PANK4SS"><img src="https://avatars.githubusercontent.com/u/187225425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PANK4SS"><b>Pankassi Jean-Louis Rayane BICABA</b></a><br><sub>&#64;PANK4SS · 39 followers</sub></td>
 <td align="right"><b>868</b></td>
 <td align="right">789</td>
 <td align="right">56</td>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/kiswend"><img src="https://avatars.githubusercontent.com/u/4375081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiswend"><b>Nathan K. DELMA</b></a><br><sub>&#64;kiswend · 5 followers</sub></td>
+<td><a href="https://github.com/kiswend"><img src="https://avatars.githubusercontent.com/u/4375081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiswend"><b>Nathan K. DELMA</b></a><br><sub>&#64;kiswend · 6 followers</sub></td>
 <td align="right"><b>625</b></td>
 <td align="right">609</td>
 <td align="right">13</td>
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/serge-eric-kalaga"><img src="https://avatars.githubusercontent.com/u/73985179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serge-eric-kalaga"><b>KALAGA Serge Eric</b></a><br><sub>&#64;serge-eric-kalaga · 24 followers</sub></td>
+<td><a href="https://github.com/serge-eric-kalaga"><img src="https://avatars.githubusercontent.com/u/73985179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serge-eric-kalaga"><b>KALAGA Serge Eric</b></a><br><sub>&#64;serge-eric-kalaga · 22 followers</sub></td>
 <td align="right"><b>566</b></td>
 <td align="right">554</td>
 <td align="right">3</td>

@@ -18,8 +18,8 @@
   {"rank":9,"id":"MDQ6VXNlcjUwNTgwNzY=","login":"halac","name":"Abdirisak Mohamed","url":"https://github.com/halac","avatarUrl":"https://avatars.githubusercontent.com/u/5058076?s=80&v=4","followers":255,"publicRepos":18,"location":"Hargeisa, Somaliland","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":10,"id":"MDQ6VXNlcjQyMTE5NDYx","login":"munniomer","name":"Munira Omar","url":"https://github.com/munniomer","avatarUrl":"https://avatars.githubusercontent.com/u/42119461?s=80&v=4","followers":241,"publicRepos":310,"location":"Mogadishu, Somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":11,"id":"U_kgDOC1jEfQ","login":"enghassan8","name":"Eng Hassan Abdi Yusuf","url":"https://github.com/enghassan8","avatarUrl":"https://avatars.githubusercontent.com/u/190366845?s=80&v=4","followers":233,"publicRepos":54,"location":"mogadisho","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
-  {"rank":12,"id":"U_kgDOC1xhaQ","login":"sadaqhassan","name":"Sadak Hassan Ahmed","url":"https://github.com/sadaqhassan","avatarUrl":"https://avatars.githubusercontent.com/u/190603625?s=80&v=4","followers":225,"publicRepos":50,"location":"mogadishu-somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":13,"id":"MDQ6VXNlcjQ0ODYxNTgz","login":"ShurieJr","name":"Mohamed Abdullahi Mohamud","url":"https://github.com/ShurieJr","avatarUrl":"https://avatars.githubusercontent.com/u/44861583?s=80&v=4","followers":212,"publicRepos":112,"location":"Somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":12,"id":"U_kgDOC1xhaQ","login":"sadaqhassan","name":"Sadak Hassan Ahmed","url":"https://github.com/sadaqhassan","avatarUrl":"https://avatars.githubusercontent.com/u/190603625?s=80&v=4","followers":221,"publicRepos":50,"location":"mogadishu-somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
+  {"rank":13,"id":"MDQ6VXNlcjQ0ODYxNTgz","login":"ShurieJr","name":"Mohamed Abdullahi Mohamud","url":"https://github.com/ShurieJr","avatarUrl":"https://avatars.githubusercontent.com/u/44861583?s=80&v=4","followers":212,"publicRepos":112,"location":"Somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":14,"id":"U_kgDOB40m0A","login":"miirshe","name":"Abdikafi Isse Isak","url":"https://github.com/miirshe","avatarUrl":"https://avatars.githubusercontent.com/u/126691024?s=80&v=4","followers":200,"publicRepos":191,"location":"Somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":15,"id":"U_kgDOCBLJkA","login":"ugaazka","name":"UgaaskaInTech","url":"https://github.com/ugaazka","avatarUrl":"https://avatars.githubusercontent.com/u/135448976?s=80&v=4","followers":177,"publicRepos":13,"location":"Somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":16,"id":"MDQ6VXNlcjU5NTM1NTky","login":"baabale","name":"Abdirahman Baabale","url":"https://github.com/baabale","avatarUrl":"https://avatars.githubusercontent.com/u/59535592?s=80&v=4","followers":167,"publicRepos":70,"location":"Mogadishu, Somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE5OTMyMTQ4","login":"abdallawebdesigner","name":"abdalla Muse","url":"https://github.com/abdallawebdesigner","avatarUrl":"https://avatars.githubusercontent.com/u/19932148?s=80&v=4","followers":1,"publicRepos":1,"location":"mogadishu - somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"U_kgDOBZvXNA","login":"abdiazizomer","name":"Abdiaziz Omar","url":"https://github.com/abdiazizomer","avatarUrl":"https://avatars.githubusercontent.com/u/94099252?s=80&v=4","followers":1,"publicRepos":1,"location":"Mogadishu, Somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "94c79e457997c86a",
-"updatedAt": "2026-12-29T20:07:20.752Z",
+"contentHash": "f0cdc239c8b3c4c8",
+"updatedAt": "2026-12-29T20:51:19.494Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-29T20:07:20.752Z"
+"generatedAt": "2026-12-29T20:51:19.494Z"
 }

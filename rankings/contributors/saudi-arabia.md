@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;435k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;429k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SA.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/AbdullahMu"><img src="https://avatars.githubusercontent.com/u/50756573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahMu"><b>Abdullah AlGhamdi</b></a><br><sub>&#64;AbdullahMu · 52 followers</sub></td>
-<td align="right"><b>62,410</b></td>
-<td align="right">62,409</td>
+<td align="right"><b>55,955</b></td>
+<td align="right">55,954</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -528,17 +528,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChmaraX"><b>Adam Chmara</b></a><br><sub>&#64;ChmaraX</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">31</td>
+<td><sub>Slovakia, Bratislava</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/bbaronSVK"><img src="https://avatars.githubusercontent.com/u/2004936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbaronSVK"><b>MBP</b></a><br><sub>&#64;bbaronSVK</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">93</td>
 <td><sub>Bratislava</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChmaraX"><b>Adam Chmara</b></a><br><sub>&#64;ChmaraX</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">31</td>
-<td><sub>Slovakia, Bratislava</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>

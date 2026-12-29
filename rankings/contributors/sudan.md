@@ -629,15 +629,6 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/mohammed-elhaj"><img src="https://avatars.githubusercontent.com/u/78878412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammed-elhaj"><b>Mohammed Elhaj Sami</b></a><br><sub>&#64;mohammed-elhaj · 24 followers</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">135</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/ali007-depug"><img src="https://avatars.githubusercontent.com/u/69230008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali007-depug"><b>Ali AbdElbagi</b></a><br><sub>&#64;ali007-depug · 5 followers</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">135</td>
@@ -646,7 +637,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Agido26"><img src="https://avatars.githubusercontent.com/u/127201707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agido26"><b>Abdelrahman Mohamed Abdalla</b></a><br><sub>&#64;Agido26 · 4 followers</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">122</td>
@@ -655,13 +646,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Mzodkn"><img src="https://avatars.githubusercontent.com/u/205292214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mzodkn"><b>Mzodkn</b></a><br><sub>&#64;Mzodkn · 0 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">128</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/mohammed-elhaj"><img src="https://avatars.githubusercontent.com/u/78878412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammed-elhaj"><b>Mohammed Elhaj Sami</b></a><br><sub>&#64;mohammed-elhaj · 24 followers</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">130</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1166,19 +1166,19 @@
 | 322 | [Samaol &#124; الرفاق للحلول البرمجية](https://github.com/samaolsamaol5-del) <sub>&#64;samaolsamaol5-del</sub> | **13** | 8 | 0 | 0 | 0 |
 | 323 | [waleed](https://github.com/waleedmohammedsaeed) <sub>&#64;waleedmohammedsaeed</sub> | **13** | 8 | 3 | 0 | 0 |
 | 324 | [محمد حامد عزت محمد](https://github.com/mmh12302008-cell) <sub>&#64;mmh12302008-cell</sub> | **13** | 7 | 0 | 0 | 0 |
-| 325 | [Yousif Mobark](https://github.com/Yousif-Mobark) <sub>&#64;Yousif-Mobark</sub> | **13** | 4 | 0 | 0 | 0 |
-| 326 | [ALMUEZ&#95;ABD Allah](https://github.com/Almuez-abdo) <sub>&#64;Almuez-abdo</sub> | **13** | 1 | 0 | 0 | 0 |
-| 327 | [Moutaman](https://github.com/BAZINJAN) <sub>&#64;BAZINJAN</sub> | **12** | 11 | 0 | 0 | 0 |
-| 328 | [Ibrahim fatho](https://github.com/ibrahimfatho) <sub>&#64;ibrahimfatho</sub> | **12** | 10 | 0 | 0 | 0 |
-| 329 | [Abubaker A. M. Mohammedali](https://github.com/Abubaker91) <sub>&#64;Abubaker91</sub> | **12** | 10 | 0 | 0 | 0 |
-| 330 | [Faceless Sudan](https://github.com/facelessSudan) <sub>&#64;facelessSudan</sub> | **12** | 9 | 0 | 0 | 0 |
-| 331 | [Faisal Aljak](https://github.com/ialjak) <sub>&#64;ialjak</sub> | **12** | 9 | 0 | 0 | 0 |
-| 332 | [YASIR](https://github.com/YASR912) <sub>&#64;YASR912</sub> | **12** | 8 | 0 | 0 | 0 |
-| 333 | [Mohamed jaafer](https://github.com/markezu) <sub>&#64;markezu</sub> | **12** | 8 | 1 | 0 | 0 |
-| 334 | [Harith Haroon](https://github.com/HarithHaroon) <sub>&#64;HarithHaroon</sub> | **12** | 8 | 1 | 0 | 0 |
-| 335 | [Sarah Salaheldeen](https://github.com/sarah-salaheldeen) <sub>&#64;sarah-salaheldeen</sub> | **12** | 7 | 0 | 0 | 0 |
-| 336 | [HUSSAM](https://github.com/hussvm) <sub>&#64;hussvm</sub> | **12** | 7 | 0 | 0 | 0 |
-| 337 | [Alhassan Abdelazim](https://github.com/alhassanabdelazim) <sub>&#64;alhassanabdelazim</sub> | **12** | 6 | 0 | 0 | 0 |
+| 325 | [ALMUEZ&#95;ABD Allah](https://github.com/Almuez-abdo) <sub>&#64;Almuez-abdo</sub> | **13** | 1 | 0 | 0 | 0 |
+| 326 | [Moutaman](https://github.com/BAZINJAN) <sub>&#64;BAZINJAN</sub> | **12** | 11 | 0 | 0 | 0 |
+| 327 | [Ibrahim fatho](https://github.com/ibrahimfatho) <sub>&#64;ibrahimfatho</sub> | **12** | 10 | 0 | 0 | 0 |
+| 328 | [Abubaker A. M. Mohammedali](https://github.com/Abubaker91) <sub>&#64;Abubaker91</sub> | **12** | 10 | 0 | 0 | 0 |
+| 329 | [Faceless Sudan](https://github.com/facelessSudan) <sub>&#64;facelessSudan</sub> | **12** | 9 | 0 | 0 | 0 |
+| 330 | [Faisal Aljak](https://github.com/ialjak) <sub>&#64;ialjak</sub> | **12** | 9 | 0 | 0 | 0 |
+| 331 | [YASIR](https://github.com/YASR912) <sub>&#64;YASR912</sub> | **12** | 8 | 0 | 0 | 0 |
+| 332 | [Mohamed jaafer](https://github.com/markezu) <sub>&#64;markezu</sub> | **12** | 8 | 1 | 0 | 0 |
+| 333 | [Harith Haroon](https://github.com/HarithHaroon) <sub>&#64;HarithHaroon</sub> | **12** | 8 | 1 | 0 | 0 |
+| 334 | [Sarah Salaheldeen](https://github.com/sarah-salaheldeen) <sub>&#64;sarah-salaheldeen</sub> | **12** | 7 | 0 | 0 | 0 |
+| 335 | [HUSSAM](https://github.com/hussvm) <sub>&#64;hussvm</sub> | **12** | 7 | 0 | 0 | 0 |
+| 336 | [Alhassan Abdelazim](https://github.com/alhassanabdelazim) <sub>&#64;alhassanabdelazim</sub> | **12** | 6 | 0 | 0 | 0 |
+| 337 | [Yousif Mobark](https://github.com/Yousif-Mobark) <sub>&#64;Yousif-Mobark</sub> | **12** | 4 | 0 | 0 | 0 |
 | 338 | [Mohamed Badreldeen Albalal](https://github.com/MohammedBadreldeen23) <sub>&#64;MohammedBadreldeen23</sub> | **12** | 4 | 0 | 0 | 0 |
 | 339 | [Alyaa](https://github.com/frontpro) <sub>&#64;frontpro</sub> | **11** | 9 | 0 | 0 | 0 |
 | 340 | [Musab Alradi](https://github.com/eng-musabalradi) <sub>&#64;eng-musabalradi</sub> | **11** | 9 | 0 | 0 | 0 |
@@ -1532,7 +1532,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 1,437 of 1,437 discovered developers (0 awaiting measurement).
+- **Measured:** 1,436 of 1,436 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

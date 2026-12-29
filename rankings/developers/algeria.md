@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/elhadjx"><img src="https://avatars.githubusercontent.com/u/36198012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhadjx"><b>Hadj H.</b></a><br><sub>&#64;elhadjx</sub></td>
-<td align="right"><b>1,230</b></td>
+<td align="right"><b>1,231</b></td>
 <td align="right">39</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -389,30 +389,30 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/Bensmail-anis"><img src="https://avatars.githubusercontent.com/u/113096088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bensmail-anis"><b>Bensmail Anis</b></a><br><sub>&#64;Bensmail-anis</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">11</td>
 <td><sub>Algiers , Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Riadh-Bouarroudj"><img src="https://avatars.githubusercontent.com/u/170479714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Riadh-Bouarroudj"><b>Riadh Bouarroudj</b></a><br><sub>&#64;Riadh-Bouarroudj</sub></td>
-<td align="right"><b>235</b></td>
-<td align="right">6</td>
-<td><sub>Algiers, Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/tixxdz"><img src="https://avatars.githubusercontent.com/u/1549291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tixxdz"><b>Djalal Harouni</b></a><br><sub>&#64;tixxdz</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">31</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/salihabrik"><img src="https://avatars.githubusercontent.com/u/125161506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salihabrik"><b>BRIK SALIHA</b></a><br><sub>&#64;salihabrik</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>230</b></td>
 <td align="right">77</td>
 <td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/WalaEddine01"><img src="https://avatars.githubusercontent.com/u/135642375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WalaEddine01"><b>Wala Eddine</b></a><br><sub>&#64;WalaEddine01</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">68</td>
+<td><sub>Algeria, Batna</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -423,10 +423,10 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/WalaEddine01"><img src="https://avatars.githubusercontent.com/u/135642375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WalaEddine01"><b>Wala Eddine</b></a><br><sub>&#64;WalaEddine01</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">68</td>
-<td><sub>Algeria, Batna</sub></td>
+<td><a href="https://github.com/Riadh-Bouarroudj"><img src="https://avatars.githubusercontent.com/u/170479714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Riadh-Bouarroudj"><b>Riadh Bouarroudj</b></a><br><sub>&#64;Riadh-Bouarroudj</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">6</td>
+<td><sub>Algiers, Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -444,10 +444,10 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/Imed-Ha"><img src="https://avatars.githubusercontent.com/u/98586725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Imed-Ha"><b>Imed-Eddine Haouli</b></a><br><sub>&#64;Imed-Ha</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">20</td>
-<td><sub>Annaba</sub></td>
+<td><a href="https://github.com/joe16000"><img src="https://avatars.githubusercontent.com/u/236710444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joe16000"><b>Ibrahim B.</b></a><br><sub>&#64;joe16000</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">67</td>
+<td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -458,16 +458,16 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/joe16000"><img src="https://avatars.githubusercontent.com/u/236710444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joe16000"><b>Ibrahim B.</b></a><br><sub>&#64;joe16000</sub></td>
+<td><a href="https://github.com/Imed-Ha"><img src="https://avatars.githubusercontent.com/u/98586725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Imed-Ha"><b>Imed-Eddine Haouli</b></a><br><sub>&#64;Imed-Ha</sub></td>
 <td align="right"><b>216</b></td>
-<td align="right">67</td>
-<td><sub>Algeria</sub></td>
+<td align="right">20</td>
+<td><sub>Annaba</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/RahilGhanem"><img src="https://avatars.githubusercontent.com/u/146113919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahilGhanem"><b>Ghanem Rahil</b></a><br><sub>&#64;RahilGhanem</sub></td>
+<td><a href="https://github.com/soummarin"><img src="https://avatars.githubusercontent.com/u/149207553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soummarin"><b>Inas Soummar</b></a><br><sub>&#64;soummarin</sub></td>
 <td align="right"><b>213</b></td>
-<td align="right">20</td>
+<td align="right">40</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
@@ -487,36 +487,36 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/mdouaour"><img src="https://avatars.githubusercontent.com/u/19255519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdouaour"><b>Mohammed Yassine Douaouria</b></a><br><sub>&#64;mdouaour</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">111</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/ahmaddahbi"><img src="https://avatars.githubusercontent.com/u/301920879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmaddahbi"><b>Abdelkader B.</b></a><br><sub>&#64;ahmaddahbi</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">1</td>
 <td><sub>Algiers, Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/RahilGhanem"><img src="https://avatars.githubusercontent.com/u/146113919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahilGhanem"><b>Ghanem Rahil</b></a><br><sub>&#64;RahilGhanem</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">20</td>
+<td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/abenkoula71"><img src="https://avatars.githubusercontent.com/u/91261923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abenkoula71"><b>abenkoula71</b></a><br><sub>&#64;abenkoula71</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">150</td>
 <td><sub>Algere,Mostaganem</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/youcefbt-dz"><img src="https://avatars.githubusercontent.com/u/208335054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youcefbt-dz"><b>YOUCEF BOUTEMEDJET</b></a><br><sub>&#64;youcefbt-dz</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">11</td>
-<td><sub>Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/soummarin"><img src="https://avatars.githubusercontent.com/u/149207553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soummarin"><b>Inas Soummar</b></a><br><sub>&#64;soummarin</sub></td>
-<td align="right"><b>200</b></td>
-<td align="right">40</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>

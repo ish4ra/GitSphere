@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LU.json">JSON</a>
 
 </div>
 
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/iglocska"><img src="https://avatars.githubusercontent.com/u/3668672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iglocska"><b>Andras Iklody</b></a><br><sub>&#64;iglocska</sub></td>
-<td align="right"><b>232</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">40</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -902,7 +902,7 @@
 | 260 | [khaled](https://github.com/khaled99b) <sub>&#64;khaled99b</sub> | **25** | 31 | <sub>Luxembourg</sub> |
 | 261 | [Yann Touil](https://github.com/yanntouil) <sub>&#64;yanntouil</sub> | **25** | 31 | <sub>Luxembourg</sub> |
 | 262 | [Teodor Cimpoesu](https://github.com/cteodor) <sub>&#64;cteodor</sub> | **25** | 26 | <sub>Luxembourg</sub> |
-| 263 | [Renaud](https://github.com/rwellens) <sub>&#64;rwellens</sub> | **25** | 14 | <sub>Luxembourg</sub> |
+| 263 | [Renaud](https://github.com/rwellens) <sub>&#64;rwellens</sub> | **25** | 15 | <sub>Luxembourg</sub> |
 | 264 | [Sam](https://github.com/samhmills) <sub>&#64;samhmills</sub> | **25** | 2 | <sub>Luxembourg</sub> |
 | 265 | [Maxime-Bott](https://github.com/Maxime-Bott) <sub>&#64;Maxime-Bott</sub> | **25** | 1 | <sub>Luxembourg</sub> |
 | 266 | [Alexandru Dan](https://github.com/danlex) <sub>&#64;danlex</sub> | **24** | 68 | <sub>Luxembourg, Luxembourg</sub> |

@@ -792,12 +792,12 @@
 | 158 | [liphwang](https://github.com/liphwang) <sub>&#64;liphwang</sub> | **235** | 6 | <sub>Copenhagen</sub> |
 | 159 | [Rasmus Schultz](https://github.com/mindplay-dk) <sub>&#64;mindplay-dk</sub> | **234** | 185 | <sub>Denmark</sub> |
 | 160 | [Anders Holden Deleuran](https://github.com/AndersDeleuran) <sub>&#64;AndersDeleuran</sub> | **233** | 5 | <sub>Copenhagen, Denmark</sub> |
-| 161 | [Olivier Corradi](https://github.com/corradio) <sub>&#64;corradio</sub> | **227** | 21 | <sub>Copenhagen</sub> |
-| 162 | [Toke Høiland-Jørgensen](https://github.com/tohojo) <sub>&#64;tohojo</sub> | **226** | 110 | <sub>Denmark</sub> |
-| 163 | [Kasper Junge](https://github.com/kasperjunge) <sub>&#64;kasperjunge</sub> | **226** | 48 | <sub>Copenhagen, Denmark</sub> |
-| 164 | [Finn Årup Nielsen](https://github.com/fnielsen) <sub>&#64;fnielsen</sub> | **225** | 78 | <sub>Kongens Lyngby, Denmark</sub> |
-| 165 | [Mads Marquart](https://github.com/madsmtm) <sub>&#64;madsmtm</sub> | **224** | 212 | <sub>Copenhagen, Denmark</sub> |
-| 166 | [Lasse](https://github.com/lassejlv) <sub>&#64;lassejlv</sub> | **224** | 113 | <sub>Denmark</sub> |
+| 161 | [Kasper Junge](https://github.com/kasperjunge) <sub>&#64;kasperjunge</sub> | **227** | 51 | <sub>Copenhagen, Denmark</sub> |
+| 162 | [Olivier Corradi](https://github.com/corradio) <sub>&#64;corradio</sub> | **227** | 21 | <sub>Copenhagen</sub> |
+| 163 | [Toke Høiland-Jørgensen](https://github.com/tohojo) <sub>&#64;tohojo</sub> | **226** | 110 | <sub>Denmark</sub> |
+| 164 | [Lasse](https://github.com/lassejlv) <sub>&#64;lassejlv</sub> | **225** | 113 | <sub>Denmark</sub> |
+| 165 | [Finn Årup Nielsen](https://github.com/fnielsen) <sub>&#64;fnielsen</sub> | **225** | 78 | <sub>Kongens Lyngby, Denmark</sub> |
+| 166 | [Mads Marquart](https://github.com/madsmtm) <sub>&#64;madsmtm</sub> | **224** | 212 | <sub>Copenhagen, Denmark</sub> |
 | 167 | [Simon Larsen](https://github.com/SimonLarsen) <sub>&#64;SimonLarsen</sub> | **224** | 104 | <sub>Odense, Denmark</sub> |
 | 168 | [Andreas Karlsson](https://github.com/andreasjhkarlsson) <sub>&#64;andreasjhkarlsson</sub> | **222** | 30 | <sub>Copenhagen, Denmark</sub> |
 | 169 | [Logicguy](https://github.com/logicguy1) <sub>&#64;logicguy1</sub> | **221** | 79 | <sub>Denmark, Copenhagen</sub> |

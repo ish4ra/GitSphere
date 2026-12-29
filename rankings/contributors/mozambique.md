@@ -995,20 +995,20 @@
 | 159 | [Feliciano Mazoio](https://github.com/nozotrox) <sub>&#64;nozotrox</sub> | **116** | 2 | 50 | 0 | 60 |
 | 160 | [Acrisio de Jesus](https://github.com/acrisiodejesus) <sub>&#64;acrisiodejesus</sub> | **115** | 109 | 0 | 0 | 0 |
 | 161 | [Eleuterio Fulaho Notico](https://github.com/Eleuterio258) <sub>&#64;Eleuterio258</sub> | **115** | 107 | 0 | 0 | 0 |
-| 162 | [Leonildo Júlio](https://github.com/leojulio00) <sub>&#64;leojulio00</sub> | **114** | 110 | 1 | 0 | 0 |
-| 163 | [João Devson Mucavel](https://github.com/devassse) <sub>&#64;devassse</sub> | **114** | 108 | 0 | 0 | 0 |
-| 164 | [Miquisse](https://github.com/Miquissefelix) <sub>&#64;Miquissefelix</sub> | **114** | 92 | 20 | 0 | 0 |
-| 165 | [Angelo-dev](https://github.com/damonwayans898-gif) <sub>&#64;damonwayans898-gif</sub> | **114** | 79 | 16 | 0 | 0 |
-| 166 | [Arlindo Lázaro](https://github.com/arlindolazaro) <sub>&#64;arlindolazaro</sub> | **113** | 110 | 0 | 0 | 0 |
-| 167 | [Felton da Silva](https://github.com/Felton7JE) <sub>&#64;Felton7JE</sub> | **113** | 108 | 0 | 0 | 0 |
-| 168 | [Kelvin Cumbana](https://github.com/KelvinEuclides) <sub>&#64;KelvinEuclides</sub> | **113** | 41 | 39 | 1 | 29 |
-| 169 | [Darken Machava](https://github.com/darkeny) <sub>&#64;darkeny</sub> | **111** | 70 | 37 | 0 | 0 |
-| 170 | [Mutizo de J. Maita](https://github.com/Badfox16) <sub>&#64;Badfox16</sub> | **110** | 105 | 0 | 0 | 0 |
-| 171 | [Malagy Cassimo](https://github.com/malagycassimo) <sub>&#64;malagycassimo</sub> | **108** | 78 | 26 | 0 | 0 |
-| 172 | [Edilson Alexandre Cuamba](https://github.com/EACUAMBA) <sub>&#64;EACUAMBA</sub> | **106** | 101 | 0 | 0 | 0 |
-| 173 | [Joel Augusto](https://github.com/Joelaugusto) <sub>&#64;Joelaugusto</sub> | **106** | 99 | 5 | 0 | 0 |
-| 174 | [Eusebio Simango](https://github.com/EusebioSimango) <sub>&#64;EusebioSimango</sub> | **106** | 81 | 11 | 0 | 1 |
-| 175 | [Marcel&#95;Nota](https://github.com/MarcelNota) <sub>&#64;MarcelNota</sub> | **105** | 92 | 0 | 0 | 0 |
+| 162 | [Marcel&#95;Nota](https://github.com/MarcelNota) <sub>&#64;MarcelNota</sub> | **115** | 102 | 0 | 0 | 0 |
+| 163 | [Leonildo Júlio](https://github.com/leojulio00) <sub>&#64;leojulio00</sub> | **114** | 110 | 1 | 0 | 0 |
+| 164 | [João Devson Mucavel](https://github.com/devassse) <sub>&#64;devassse</sub> | **114** | 108 | 0 | 0 | 0 |
+| 165 | [Miquisse](https://github.com/Miquissefelix) <sub>&#64;Miquissefelix</sub> | **114** | 92 | 20 | 0 | 0 |
+| 166 | [Angelo-dev](https://github.com/damonwayans898-gif) <sub>&#64;damonwayans898-gif</sub> | **114** | 79 | 16 | 0 | 0 |
+| 167 | [Arlindo Lázaro](https://github.com/arlindolazaro) <sub>&#64;arlindolazaro</sub> | **113** | 110 | 0 | 0 | 0 |
+| 168 | [Felton da Silva](https://github.com/Felton7JE) <sub>&#64;Felton7JE</sub> | **113** | 108 | 0 | 0 | 0 |
+| 169 | [Kelvin Cumbana](https://github.com/KelvinEuclides) <sub>&#64;KelvinEuclides</sub> | **113** | 41 | 39 | 1 | 29 |
+| 170 | [Darken Machava](https://github.com/darkeny) <sub>&#64;darkeny</sub> | **111** | 70 | 37 | 0 | 0 |
+| 171 | [Mutizo de J. Maita](https://github.com/Badfox16) <sub>&#64;Badfox16</sub> | **110** | 105 | 0 | 0 | 0 |
+| 172 | [Malagy Cassimo](https://github.com/malagycassimo) <sub>&#64;malagycassimo</sub> | **108** | 78 | 26 | 0 | 0 |
+| 173 | [Edilson Alexandre Cuamba](https://github.com/EACUAMBA) <sub>&#64;EACUAMBA</sub> | **106** | 101 | 0 | 0 | 0 |
+| 174 | [Joel Augusto](https://github.com/Joelaugusto) <sub>&#64;Joelaugusto</sub> | **106** | 99 | 5 | 0 | 0 |
+| 175 | [Eusebio Simango](https://github.com/EusebioSimango) <sub>&#64;EusebioSimango</sub> | **106** | 81 | 11 | 0 | 1 |
 | 176 | [Omar Chiruco](https://github.com/ChirucoOmar) <sub>&#64;ChirucoOmar</sub> | **104** | 98 | 0 | 0 | 0 |
 | 177 | [Edmilson Chissaque](https://github.com/EddyChiss) <sub>&#64;EddyChiss</sub> | **103** | 95 | 0 | 0 | 0 |
 | 178 | [Omar Vayani](https://github.com/Omar-Vayani) <sub>&#64;Omar-Vayani</sub> | **103** | 91 | 6 | 0 | 0 |

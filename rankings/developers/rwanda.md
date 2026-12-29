@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RW.json">JSON</a>
 
 </div>
 
@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/Mathias-Kabango3"><img src="https://avatars.githubusercontent.com/u/155973706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathias-Kabango3"><b>Mathias Kabango</b></a><br><sub>&#64;Mathias-Kabango3</sub></td>
-<td align="right"><b>217</b></td>
-<td align="right">57</td>
-<td><sub>Kigali</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/pacifiquem"><img src="https://avatars.githubusercontent.com/u/96472682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pacifiquem"><b>Murangwa Pacifique</b></a><br><sub>&#64;pacifiquem</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">108</td>
 <td><sub>Kigali, Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/Mathias-Kabango3"><img src="https://avatars.githubusercontent.com/u/155973706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathias-Kabango3"><b>Mathias Kabango</b></a><br><sub>&#64;Mathias-Kabango3</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">57</td>
+<td><sub>Kigali</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -998,7 +998,7 @@
 | 356 | [AnatholeK](https://github.com/Aimeana100) <sub>&#64;Aimeana100</sub> | **35** | 79 | <sub>Kicukiro-Kigali-Rwanda</sub> |
 | 357 | [Wubeshet Yimam](https://github.com/wubeshetA) <sub>&#64;wubeshetA</sub> | **35** | 71 | <sub>Kigali, Rwanda</sub> |
 | 358 | [NKUNDABAGENZI Jeremie](https://github.com/Germanium-Jeremy) <sub>&#64;Germanium-Jeremy</sub> | **35** | 67 | <sub>Rwanda</sub> |
-| 359 | [Wilson Nshizirungu](https://github.com/nshizirunguwilson) <sub>&#64;nshizirunguwilson</sub> | **35** | 66 | <sub>Kigali, Kanombe</sub> |
+| 359 | [Wilson Nshizirungu](https://github.com/nshizirunguwilson) <sub>&#64;nshizirunguwilson</sub> | **35** | 67 | <sub>Kigali, Kanombe</sub> |
 | 360 | [Pierratono Costa MAHORO](https://github.com/pierratono) <sub>&#64;pierratono</sub> | **35** | 50 | <sub>Rwanda</sub> |
 | 361 | [Gloria Niyonkuru Sinseswa](https://github.com/GSinseswa721) <sub>&#64;GSinseswa721</sub> | **35** | 47 | <sub>Kigali</sub> |
 | 362 | [Iris Credot TETA](https://github.com/iris-credot) <sub>&#64;iris-credot</sub> | **35** | 41 | <sub>Kigali-Rwanda</sub> |
@@ -1092,7 +1092,7 @@
 | 450 | [Didas Junior GASANA](https://github.com/GasanaJr) <sub>&#64;GasanaJr</sub> | **28** | 80 | <sub>Kigali, Rwanda</sub> |
 | 451 | [A-moise](https://github.com/A2kmoise) <sub>&#64;A2kmoise</sub> | **28** | 75 | <sub>Bugesera - Rwanda</sub> |
 | 452 | [Merci Jacob](https://github.com/mercihabam) <sub>&#64;mercihabam</sub> | **28** | 72 | <sub>Rwanda</sub> |
-| 453 | [Kiregha Corporation](https://github.com/EzechielKiregha) <sub>&#64;EzechielKiregha</sub> | **28** | 68 | <sub>Kigali</sub> |
+| 453 | [Kiregha Corporation](https://github.com/EzechielKiregha) <sub>&#64;EzechielKiregha</sub> | **28** | 69 | <sub>Kigali</sub> |
 | 454 | [John Chishugi](https://github.com/johnkeychishugi) <sub>&#64;johnkeychishugi</sub> | **28** | 58 | <sub>Rwanda Kigali</sub> |
 | 455 | [Telesphore](https://github.com/tuganimana) <sub>&#64;tuganimana</sub> | **28** | 39 | <sub>Kigali</sub> |
 | 456 | [Ange Uwizera](https://github.com/Ange290) <sub>&#64;Ange290</sub> | **28** | 38 | <sub>Kigali, Rwanda</sub> |

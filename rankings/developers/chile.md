@@ -361,44 +361,44 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/aochagavia"><img src="https://avatars.githubusercontent.com/u/5196584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aochagavia"><b>Adolfo Ochagavía</b></a><br><sub>&#64;aochagavia</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">85</td>
 <td><sub>Santiago (Chile)</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/alevllgs"><img src="https://avatars.githubusercontent.com/u/62567977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alevllgs"><b>Alejandro Villegas</b></a><br><sub>&#64;alevllgs</sub></td>
-<td align="right"><b>230</b></td>
-<td align="right">5</td>
-<td><sub>Santiago, Chile</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/vizPilot"><img src="https://avatars.githubusercontent.com/u/66806243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vizPilot"><b>viZPilot</b></a><br><sub>&#64;vizPilot</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">346</td>
-<td><sub>Chile</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/bgm"><img src="https://avatars.githubusercontent.com/u/26081543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgm"><b>José Benavente</b></a><br><sub>&#64;bgm</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">53</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">51</td>
 <td><a href="https://github.com/lopezjurip"><img src="https://avatars.githubusercontent.com/u/7570744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lopezjurip"><b>Patricio López Juri</b></a><br><sub>&#64;lopezjurip</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">141</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">52</td>
+<td><a href="https://github.com/vizPilot"><img src="https://avatars.githubusercontent.com/u/66806243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vizPilot"><b>viZPilot</b></a><br><sub>&#64;vizPilot</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">346</td>
+<td><sub>Chile</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/marcelog"><img src="https://avatars.githubusercontent.com/u/527356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelog"><b>Marcelo Gornstein</b></a><br><sub>&#64;marcelog</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">103</td>
 <td><sub>Chile</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/alevllgs"><img src="https://avatars.githubusercontent.com/u/62567977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alevllgs"><b>Alejandro Villegas</b></a><br><sub>&#64;alevllgs</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">5</td>
+<td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

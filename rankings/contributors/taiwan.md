@@ -243,9 +243,9 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/suzuke"><img src="https://avatars.githubusercontent.com/u/1557604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suzuke"><b>suzuke</b></a><br><sub>&#64;suzuke · 43 followers</sub></td>
-<td align="right"><b>8,840</b></td>
-<td align="right">5,164</td>
-<td align="right">2,688</td>
+<td align="right"><b>8,851</b></td>
+<td align="right">5,174</td>
+<td align="right">2,689</td>
 <td align="right">114</td>
 <td align="right">843</td>
 </tr>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doggy8088"><b>Will 保哥</b></a><br><sub>&#64;doggy8088 · 4,642 followers</sub></td>
+<td><a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doggy8088"><b>Will 保哥</b></a><br><sub>&#64;doggy8088 · 4,643 followers</sub></td>
 <td align="right"><b>4,703</b></td>
 <td align="right">4,110</td>
 <td align="right">290</td>
@@ -1874,7 +1874,7 @@
 | 4 | [Yuanlin Lin](https://github.com/yuaanlin) <sub>&#64;yuaanlin</sub> | **3,611** | #23 |
 | 5 | [Wake Liu](https://github.com/wake) <sub>&#64;wake</sub> | **3,494** | #22 |
 | 6 | [Yi-Jyun Pan](https://github.com/pan93412) <sub>&#64;pan93412</sub> | **2,967** | #19 |
-| 7 | [suzuke](https://github.com/suzuke) <sub>&#64;suzuke</sub> | **2,688** | #25 |
+| 7 | [suzuke](https://github.com/suzuke) <sub>&#64;suzuke</sub> | **2,689** | #25 |
 | 8 | [Neil](https://github.com/neilkuan) <sub>&#64;neilkuan</sub> | **2,471** | #38 |
 | 9 | [YAZE LIN](https://github.com/yazelin) <sub>&#64;yazelin</sub> | **2,271** | #15 |
 | 10 | [Nyanako](https://github.com/Nanako0129) <sub>&#64;Nanako0129</sub> | **2,191** | #8 |

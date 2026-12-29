@@ -995,11 +995,11 @@
 | 159 | [陈浩南](https://github.com/CHN-beta) <sub>&#64;CHN-beta</sub> | **1,960** | 1,918 | 9 | 4 | 3 |
 | 160 | [Morlay](https://github.com/morlay) <sub>&#64;morlay</sub> | **1,953** | 1,911 | 4 | 0 | 24 |
 | 161 | [btea](https://github.com/btea) <sub>&#64;btea</sub> | **1,949** | 682 | 671 | 542 | 28 |
-| 162 | [hardfist](https://github.com/hardfist) <sub>&#64;hardfist</sub> | **1,906** | 619 | 651 | 422 | 136 |
-| 163 | [Pana](https://github.com/Pana) <sub>&#64;Pana</sub> | **1,902** | 1,304 | 441 | 130 | 15 |
-| 164 | [Jinzhe Zeng](https://github.com/njzjz) <sub>&#64;njzjz</sub> | **1,897** | 389 | 253 | 757 | 474 |
-| 165 | [geekjourney](https://github.com/geekjourneyx) <sub>&#64;geekjourneyx</sub> | **1,896** | 1,548 | 112 | 5 | 165 |
-| 166 | [yihuang](https://github.com/yihuang) <sub>&#64;yihuang</sub> | **1,878** | 1,123 | 121 | 447 | 135 |
+| 162 | [yihuang](https://github.com/yihuang) <sub>&#64;yihuang</sub> | **1,917** | 1,165 | 117 | 448 | 135 |
+| 163 | [hardfist](https://github.com/hardfist) <sub>&#64;hardfist</sub> | **1,906** | 619 | 651 | 422 | 136 |
+| 164 | [Pana](https://github.com/Pana) <sub>&#64;Pana</sub> | **1,902** | 1,304 | 441 | 130 | 15 |
+| 165 | [Jinzhe Zeng](https://github.com/njzjz) <sub>&#64;njzjz</sub> | **1,897** | 389 | 253 | 757 | 474 |
+| 166 | [geekjourney](https://github.com/geekjourneyx) <sub>&#64;geekjourneyx</sub> | **1,896** | 1,548 | 112 | 5 | 165 |
 | 167 | [Cheng Zheng（郑诚）](https://github.com/1c7) <sub>&#64;1c7</sub> | **1,877** | 1,667 | 192 | 0 | 3 |
 | 168 | [Wendal Chen](https://github.com/wendal) <sub>&#64;wendal</sub> | **1,873** | 1,838 | 7 | 4 | 1 |
 | 169 | [Weny Xu](https://github.com/WenyXu) <sub>&#64;WenyXu</sub> | **1,865** | 513 | 527 | 702 | 117 |
@@ -1324,15 +1324,15 @@
 | 480 | [SardineFish](https://github.com/SardineFish) <sub>&#64;SardineFish</sub> | **192** | 129 | 4 | 22 | 31 |
 | 481 | [ShellWen &#124; 颉文](https://github.com/ShellWen) <sub>&#64;ShellWen</sub> | **191** | 124 | 26 | 1 | 12 |
 | 482 | [Zhe Li](https://github.com/Sneezry) <sub>&#64;Sneezry</sub> | **190** | 157 | 17 | 5 | 0 |
-| 483 | [zhiqiangxu](https://github.com/zhiqiangxu) <sub>&#64;zhiqiangxu</sub> | **187** | 176 | 0 | 1 | 0 |
-| 484 | [Chris YANG](https://github.com/node) <sub>&#64;node</sub> | **187** | 146 | 4 | 32 | 4 |
-| 485 | [tpoisonooo](https://github.com/tpoisonooo) <sub>&#64;tpoisonooo</sub> | **187** | 73 | 61 | 4 | 13 |
-| 486 | [Shawn Lee](https://github.com/crzidea) <sub>&#64;crzidea</sub> | **186** | 176 | 0 | 0 | 2 |
-| 487 | [秦宇航](https://github.com/qinyuhang) <sub>&#64;qinyuhang</sub> | **185** | 154 | 5 | 1 | 3 |
-| 488 | [舒克·贝塔](https://github.com/beupgo) <sub>&#64;beupgo</sub> | **184** | 148 | 9 | 0 | 0 |
-| 489 | [chyyuu](https://github.com/chyyuu) <sub>&#64;chyyuu</sub> | **184** | 117 | 15 | 0 | 5 |
-| 490 | [Roland](https://github.com/n0liu) <sub>&#64;n0liu</sub> | **181** | 54 | 56 | 0 | 9 |
-| 491 | [YFdyh000](https://github.com/yfdyh000) <sub>&#64;yfdyh000</sub> | **179** | 22 | 21 | 0 | 114 |
+| 483 | [YFdyh000](https://github.com/yfdyh000) <sub>&#64;yfdyh000</sub> | **188** | 24 | 21 | 0 | 120 |
+| 484 | [zhiqiangxu](https://github.com/zhiqiangxu) <sub>&#64;zhiqiangxu</sub> | **187** | 176 | 0 | 1 | 0 |
+| 485 | [Chris YANG](https://github.com/node) <sub>&#64;node</sub> | **187** | 146 | 4 | 32 | 4 |
+| 486 | [tpoisonooo](https://github.com/tpoisonooo) <sub>&#64;tpoisonooo</sub> | **187** | 73 | 61 | 4 | 13 |
+| 487 | [Shawn Lee](https://github.com/crzidea) <sub>&#64;crzidea</sub> | **186** | 176 | 0 | 0 | 2 |
+| 488 | [秦宇航](https://github.com/qinyuhang) <sub>&#64;qinyuhang</sub> | **185** | 154 | 5 | 1 | 3 |
+| 489 | [舒克·贝塔](https://github.com/beupgo) <sub>&#64;beupgo</sub> | **184** | 148 | 9 | 0 | 0 |
+| 490 | [chyyuu](https://github.com/chyyuu) <sub>&#64;chyyuu</sub> | **184** | 117 | 15 | 0 | 5 |
+| 491 | [Roland](https://github.com/n0liu) <sub>&#64;n0liu</sub> | **181** | 54 | 56 | 0 | 9 |
 | 492 | [独立开发者&#95;猫哥](https://github.com/ducafecat) <sub>&#64;ducafecat</sub> | **178** | 168 | 1 | 0 | 0 |
 | 493 | [Wu Haotian](https://github.com/whtsky) <sub>&#64;whtsky</sub> | **177** | 150 | 10 | 1 | 2 |
 | 494 | [KUN](https://github.com/leeguandong) <sub>&#64;leeguandong</sub> | **177** | 106 | 48 | 0 | 1 |

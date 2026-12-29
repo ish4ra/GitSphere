@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
 
 </div>
 
@@ -1407,12 +1407,12 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 751 | [chapi123](https://github.com/chapi123) <sub>&#64;chapi123</sub> | **2** | 7 | <sub>Democratic Republic of the Congo</sub> |
-| 752 | [Hervé Mashukane](https://github.com/HerveMashukane) <sub>&#64;HerveMashukane</sub> | **2** | 7 | <sub>Goma, DRC</sub> |
-| 753 | [jmd-concept](https://github.com/jmd-concept) <sub>&#64;jmd-concept</sub> | **2** | 7 | <sub>Kinshasa/ RDC</sub> |
-| 754 | [SELEMANI](https://github.com/julessengi) <sub>&#64;julessengi</sub> | **2** | 7 | <sub>Kinshasa, RDC</sub> |
-| 755 | [MTD](https://github.com/PlamediMatondo) <sub>&#64;PlamediMatondo</sub> | **2** | 7 | <sub>Kinshasa</sub> |
-| 756 | [Francis wabenga](https://github.com/boyalone-git) <sub>&#64;boyalone-git</sub> | **2** | 6 | <sub>Kinshasa</sub> |
-| 757 | [Deo Phines ZOLA MAKU](https://github.com/deophines) <sub>&#64;deophines</sub> | **2** | 6 | <sub>Kinshasa/DRCongo</sub> |
+| 752 | [Deo Phines ZOLA MAKU](https://github.com/deophines) <sub>&#64;deophines</sub> | **2** | 7 | <sub>Kinshasa/DRCongo</sub> |
+| 753 | [Hervé Mashukane](https://github.com/HerveMashukane) <sub>&#64;HerveMashukane</sub> | **2** | 7 | <sub>Goma, DRC</sub> |
+| 754 | [jmd-concept](https://github.com/jmd-concept) <sub>&#64;jmd-concept</sub> | **2** | 7 | <sub>Kinshasa/ RDC</sub> |
+| 755 | [SELEMANI](https://github.com/julessengi) <sub>&#64;julessengi</sub> | **2** | 7 | <sub>Kinshasa, RDC</sub> |
+| 756 | [MTD](https://github.com/PlamediMatondo) <sub>&#64;PlamediMatondo</sub> | **2** | 7 | <sub>Kinshasa</sub> |
+| 757 | [Francis wabenga](https://github.com/boyalone-git) <sub>&#64;boyalone-git</sub> | **2** | 6 | <sub>Kinshasa</sub> |
 | 758 | [KALEMA JOSUE DJAMBA](https://github.com/JosueScof) <sub>&#64;JosueScof</sub> | **2** | 6 | <sub>DRC/Goma Town</sub> |
 | 759 | [My eyes only](https://github.com/Marc-Mt) <sub>&#64;Marc-Mt</sub> | **2** | 6 | <sub>Kolwezi, DRC</sub> |
 | 760 | [Chretien Lushima](https://github.com/njr700) <sub>&#64;njr700</sub> | **2** | 6 | <sub>Kinshasa, DRC</sub> |

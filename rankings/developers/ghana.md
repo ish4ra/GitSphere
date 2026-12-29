@@ -255,16 +255,16 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/evansachie"><img src="https://avatars.githubusercontent.com/u/102630199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evansachie"><b>Evans Acheampong</b></a><br><sub>&#64;evansachie</sub></td>
+<td><a href="https://github.com/abena07"><img src="https://avatars.githubusercontent.com/u/62352130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abena07"><b>Phillipa Bennett-Eghan</b></a><br><sub>&#64;abena07</sub></td>
 <td align="right"><b>227</b></td>
-<td align="right">78</td>
+<td align="right">35</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/abena07"><img src="https://avatars.githubusercontent.com/u/62352130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abena07"><b>Phillipa Bennett-Eghan</b></a><br><sub>&#64;abena07</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">35</td>
+<td><a href="https://github.com/evansachie"><img src="https://avatars.githubusercontent.com/u/102630199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evansachie"><b>Evans Acheampong</b></a><br><sub>&#64;evansachie</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">78</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/micanduamon"><img src="https://avatars.githubusercontent.com/u/134288963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micanduamon"><b>Code Catalyst</b></a><br><sub>&#64;micanduamon</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">8</td>
 <td><sub>Sekondi-Takoradi</sub></td>
 </tr>

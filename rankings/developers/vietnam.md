@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/huanchain"><img src="https://avatars.githubusercontent.com/u/13021427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huanchain"><b>Huan Capital</b></a><br><sub>&#64;huanchain</sub></td>
-<td align="right"><b>1,504</b></td>
+<td align="right"><b>1,505</b></td>
 <td align="right">188</td>
 <td><sub>Viet Nam</sub></td>
 </tr>
@@ -797,18 +797,18 @@
 | 163 | [Thuy Ng](https://github.com/thuyngch) <sub>&#64;thuyngch</sub> | **234** | 57 | <sub>Ho Chi Minh city</sub> |
 | 164 | [Nguyễn Quang Minh (NQM)](https://github.com/nqmgaming) <sub>&#64;nqmgaming</sub> | **230** | 156 | <sub>Viet Nam, Phu Tho</sub> |
 | 165 | [K E N T](https://github.com/ToVinhKhang) <sub>&#64;ToVinhKhang</sub> | **230** | 28 | <sub>Ho Chi Minh, Vietnam</sub> |
-| 166 | [Cuong Ngo](https://github.com/php-cuong) <sub>&#64;php-cuong</sub> | **227** | 94 | <sub>Viet Nam</sub> |
-| 167 | [Jayden](https://github.com/jayden-dang) <sub>&#64;jayden-dang</sub> | **227** | 89 | <sub>VietNam</sub> |
+| 166 | [Jayden](https://github.com/jayden-dang) <sub>&#64;jayden-dang</sub> | **228** | 89 | <sub>VietNam</sub> |
+| 167 | [Cuong Ngo](https://github.com/php-cuong) <sub>&#64;php-cuong</sub> | **227** | 94 | <sub>Viet Nam</sub> |
 | 168 | [Lam Tran](https://github.com/tranngoclam) <sub>&#64;tranngoclam</sub> | **227** | 79 | <sub>Vietnam</sub> |
-| 169 | [Trần Hữu Đạt](https://github.com/TranHuuDat2004) <sub>&#64;TranHuuDat2004</sub> | **226** | 51 | <sub>Viet Nam</sub> |
-| 170 | [Bien Pham](https://github.com/kungfulon) <sub>&#64;kungfulon</sub> | **225** | 62 | <sub>Vietnam</sub> |
-| 171 | [Minh Monmen](https://github.com/minhpq331) <sub>&#64;minhpq331</sub> | **225** | 58 | <sub>Hanoi</sub> |
-| 172 | [Dao Minh Dam](https://github.com/daominhdam) <sub>&#64;daominhdam</sub> | **223** | 257 | <sub>DA NANG, VIETNAM</sub> |
-| 173 | [Devteria](https://github.com/devteria) <sub>&#64;devteria</sub> | **223** | 11 | <sub>Vietnam</sub> |
-| 174 | [ngoc](https://github.com/ngocxalo) <sub>&#64;ngocxalo</sub> | **221** | 5 | <sub>hai phong</sub> |
-| 175 | [Matt Murahashi Kenichi](https://github.com/sanemat) <sub>&#64;sanemat</sub> | **218** | 342 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 176 | [Dong Nguyen](https://github.com/ndaidong) <sub>&#64;ndaidong</sub> | **218** | 13 | <sub>Vietnam</sub> |
-| 177 | [Tuan Anh (Leo) Huynh](https://github.com/hta218) <sub>&#64;hta218</sub> | **217** | 209 | <sub>Ha Noi, Viet Nam</sub> |
+| 169 | [Bien Pham](https://github.com/kungfulon) <sub>&#64;kungfulon</sub> | **225** | 62 | <sub>Vietnam</sub> |
+| 170 | [Minh Monmen](https://github.com/minhpq331) <sub>&#64;minhpq331</sub> | **225** | 58 | <sub>Hanoi</sub> |
+| 171 | [Dao Minh Dam](https://github.com/daominhdam) <sub>&#64;daominhdam</sub> | **223** | 257 | <sub>DA NANG, VIETNAM</sub> |
+| 172 | [Devteria](https://github.com/devteria) <sub>&#64;devteria</sub> | **223** | 11 | <sub>Vietnam</sub> |
+| 173 | [ngoc](https://github.com/ngocxalo) <sub>&#64;ngocxalo</sub> | **221** | 5 | <sub>hai phong</sub> |
+| 174 | [Matt Murahashi Kenichi](https://github.com/sanemat) <sub>&#64;sanemat</sub> | **218** | 342 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 175 | [Dong Nguyen](https://github.com/ndaidong) <sub>&#64;ndaidong</sub> | **218** | 13 | <sub>Vietnam</sub> |
+| 176 | [Tuan Anh (Leo) Huynh](https://github.com/hta218) <sub>&#64;hta218</sub> | **217** | 209 | <sub>Ha Noi, Viet Nam</sub> |
+| 177 | [Trần Hữu Đạt](https://github.com/TranHuuDat2004) <sub>&#64;TranHuuDat2004</sub> | **217** | 51 | <sub>Viet Nam</sub> |
 | 178 | [Sang Nguyen](https://github.com/sangnguyenplus) <sub>&#64;sangnguyenplus</sub> | **217** | 33 | <sub>Ho Chi Minh, Vietnam</sub> |
 | 179 | [Duy Do](https://github.com/duydo) <sub>&#64;duydo</sub> | **215** | 113 | <sub>Vietnam</sub> |
 | 180 | [Tran Nguyen Thuong Truong](https://github.com/thuongtruong1009) <sub>&#64;thuongtruong1009</sub> | **213** | 42 | <sub>Ho Chi Minh City - Viet Nam</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,469 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

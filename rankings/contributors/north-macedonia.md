@@ -675,11 +675,11 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/ivan-angjelkoski"><img src="https://avatars.githubusercontent.com/u/56976418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-angjelkoski"><b>Ivan Angelkoski</b></a><br><sub>&#64;ivan-angjelkoski · 19 followers</sub></td>
-<td align="right"><b>424</b></td>
-<td align="right">290</td>
-<td align="right">58</td>
-<td align="right">36</td>
-<td align="right">21</td>
+<td align="right"><b>411</b></td>
+<td align="right">278</td>
+<td align="right">56</td>
+<td align="right">39</td>
+<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">74</td>

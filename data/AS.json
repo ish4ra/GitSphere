@@ -5,7 +5,7 @@
 "country": {"code":"AS","name":"American Samoa","slug":"american-samoa"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":34,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":13,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":34,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":16,"terms":34,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMzE3NzA0MjI=","name":"coc.nvim","nameWithOwner":"neoclide/coc.nvim","url":"https://github.com/neoclide/coc.nvim","description":"Nodejs extension host for vim & neovim, load extensions like VSCode and host language servers.","stars":25124,"forks":949,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2018-05-01T22:39:02Z","pushedAt":"2026-12-23T16:05:23Z","archived":false,"owner":{"login":"neoclide","name":"Neoclide","type":"Organization","url":"https://github.com/neoclide","location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOQARMJQ","name":"fulling","nameWithOwner":"FullAgent/fulling","url":"https://github.com/FullAgent/fulling","description":"Fulling is an AI-powered Full-stack Engineer Agent. Built with Next.js, Claude, shadcn/ui, and PostgreSQL. Use kubernetes as infra.","stars":2449,"forks":232,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-10-11T02:31:07Z","pushedAt":"2026-08-17T01:11:41Z","archived":false,"owner":{"login":"FullAgent","name":"fulling","type":"Organization","url":"https://github.com/FullAgent","location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDORhDgLw","name":"enterprise-ai-onboarding-automation","nameWithOwner":"Paramount-Intelligence/enterprise-ai-onboarding-automation","url":"https://github.com/Paramount-Intelligence/enterprise-ai-onboarding-automation","description":null,"stars":1,"forks":25,"primaryLanguage":null,"license":null,"createdAt":"2026-03-07T20:10:19Z","pushedAt":"2026-03-28T14:53:24Z","archived":false,"owner":{"login":"Paramount-Intelligence","name":"Paramount Intelligence","type":"Organization","url":"https://github.com/Paramount-Intelligence","location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDOTftZGg","name":"connectwise-asio-mcp","nameWithOwner":"MSPbotsAIFramework/connectwise-asio-mcp","url":"https://github.com/MSPbotsAIFramework/connectwise-asio-mcp","description":null,"stars":1,"forks":2,"primaryLanguage":"Python","license":null,"createdAt":"2026-07-22T02:56:27Z","pushedAt":"2026-11-23T12:50:24Z","archived":false,"owner":{"login":"MSPbotsAIFramework","name":"MSPbots AI","type":"Organization","url":"https://github.com/MSPbotsAIFramework","location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "9c3e22d1a57bbeeb",
-"updatedAt": "2026-12-29T18:39:14.964Z",
+"contentHash": "1b51fe3d57c536cf",
+"updatedAt": "2026-12-29T20:51:19.494Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2026-12-29T18:39:14.964Z"
+"generatedAt": "2026-12-29T20:51:19.494Z"
 }

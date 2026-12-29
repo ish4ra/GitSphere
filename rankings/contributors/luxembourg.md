@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/AbdallahCoptan"><img src="https://avatars.githubusercontent.com/u/12183681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdallahCoptan"><b>Abdallah IBRAHIM</b></a><br><sub>&#64;AbdallahCoptan · 7 followers</sub></td>
-<td align="right"><b>4,424</b></td>
-<td align="right">29</td>
+<td align="right"><b>4,173</b></td>
+<td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">4,394</td>
+<td align="right">4,144</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/iglocska"><img src="https://avatars.githubusercontent.com/u/3668672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iglocska"><b>Andras Iklody</b></a><br><sub>&#64;iglocska · 232 followers</sub></td>
+<td><a href="https://github.com/iglocska"><img src="https://avatars.githubusercontent.com/u/3668672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iglocska"><b>Andras Iklody</b></a><br><sub>&#64;iglocska · 231 followers</sub></td>
 <td align="right"><b>3,000</b></td>
 <td align="right">2,975</td>
 <td align="right">10</td>
@@ -395,6 +395,15 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/FANMixco"><img src="https://avatars.githubusercontent.com/u/1666156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FANMixco"><b>Federico Navarrete</b></a><br><sub>&#64;FANMixco · 39 followers</sub></td>
+<td align="right"><b>1,451</b></td>
+<td align="right">1,349</td>
+<td align="right">77</td>
+<td align="right">1</td>
+<td align="right">16</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/niklas-joh"><img src="https://avatars.githubusercontent.com/u/15849048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niklas-joh"><b>Niklas Johansson</b></a><br><sub>&#64;niklas-joh · 2 followers</sub></td>
 <td align="right"><b>1,440</b></td>
 <td align="right">654</td>
@@ -403,22 +412,13 @@
 <td align="right">189</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Magazem"><img src="https://avatars.githubusercontent.com/u/160885030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Magazem"><b>Magazem</b></a><br><sub>&#64;Magazem · 2 followers</sub></td>
 <td align="right"><b>1,369</b></td>
 <td align="right">1,239</td>
 <td align="right">117</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/FANMixco"><img src="https://avatars.githubusercontent.com/u/1666156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FANMixco"><b>Federico Navarrete</b></a><br><sub>&#64;FANMixco · 39 followers</sub></td>
-<td align="right"><b>1,334</b></td>
-<td align="right">1,240</td>
-<td align="right">75</td>
-<td align="right">0</td>
-<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -1876,7 +1876,7 @@
 | 6 | [ArmenSL](https://github.com/ArmenSl) <sub>&#64;ArmenSl</sub> | **726** | #3 |
 | 7 | [Yannis Rousochatzakis](https://github.com/rousso) <sub>&#64;rousso</sub> | **692** | #22 |
 | 8 | [Didier Barzin](https://github.com/dbarzin) <sub>&#64;dbarzin</sub> | **682** | #9 |
-| 9 | [Niklas Johansson](https://github.com/niklas-joh) <sub>&#64;niklas-joh</sub> | **591** | #42 |
+| 9 | [Niklas Johansson](https://github.com/niklas-joh) <sub>&#64;niklas-joh</sub> | **591** | #43 |
 | 10 | [w3houde](https://github.com/pixodeo) <sub>&#64;pixodeo</sub> | **591** | #63 |
 
 </details>
@@ -1904,7 +1904,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Abdallah IBRAHIM](https://github.com/AbdallahCoptan) <sub>&#64;AbdallahCoptan</sub> | **4,394** | #6 |
+| 🥇 | [Abdallah IBRAHIM](https://github.com/AbdallahCoptan) <sub>&#64;AbdallahCoptan</sub> | **4,144** | #6 |
 | 🥈 | [Alex](https://github.com/Sashimee) <sub>&#64;Sashimee</sub> | **956** | #8 |
 | 🥉 | [CedricHerzog](https://github.com/CedricHerzog) <sub>&#64;CedricHerzog</sub> | **556** | #2 |
 | 4 | [François-Xavier Martin](https://github.com/fxmartin) <sub>&#64;fxmartin</sub> | **538** | #13 |

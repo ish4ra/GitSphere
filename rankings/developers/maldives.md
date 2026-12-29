@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>887</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>887</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MV.json">JSON</a>
 
 </div>
 
@@ -900,8 +900,8 @@
 | 258 | [Afras](https://github.com/afras-kc) <sub>&#64;afras-kc</sub> | **2** | 14 | <sub>Maldives</sub> |
 | 259 | [Mohamed Shuaau](https://github.com/mohamedshuaau) <sub>&#64;mohamedshuaau</sub> | **2** | 14 | <sub>Male&#39; City, Maldives</sub> |
 | 260 | [dontmindme](https://github.com/dontmindme250) <sub>&#64;dontmindme250</sub> | **2** | 13 | <sub>Maldives</sub> |
-| 261 | [Mish](https://github.com/MishalAreef) <sub>&#64;MishalAreef</sub> | **2** | 12 | <sub>Maldives</sub> |
-| 262 | [Aiman](https://github.com/IMan7736) <sub>&#64;IMan7736</sub> | **2** | 11 | <sub>Maldives</sub> |
+| 261 | [Aiman](https://github.com/IMan7736) <sub>&#64;IMan7736</sub> | **2** | 11 | <sub>Maldives</sub> |
+| 262 | [Mish](https://github.com/MishalAreef) <sub>&#64;MishalAreef</sub> | **2** | 11 | <sub>Maldives</sub> |
 | 263 | [Mootss](https://github.com/Mootss) <sub>&#64;Mootss</sub> | **2** | 11 | <sub>Maldives</sub> |
 | 264 | [Vints](https://github.com/itsyvintsyspider) <sub>&#64;itsyvintsyspider</sub> | **2** | 10 | <sub>Maldives</sub> |
 | 265 | [Hassan Salih](https://github.com/maldivian-geek) <sub>&#64;maldivian-geek</sub> | **2** | 10 | <sub>Maldives</sub> |

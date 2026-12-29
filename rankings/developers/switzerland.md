@@ -984,10 +984,10 @@
 | 342 | [nora](https://github.com/Noratrieb) <sub>&#64;Noratrieb</sub> | **232** | 197 | <sub>Switzerland</sub> |
 | 343 | [Valentin Delaye](https://github.com/jonesbusy) <sub>&#64;jonesbusy</sub> | **232** | 187 | <sub>Lausanne, Switzerland</sub> |
 | 344 | [Robert Zaremba](https://github.com/robert-zaremba) <sub>&#64;robert-zaremba</sub> | **232** | 140 | <sub>Switzerland</sub> |
-| 345 | [Stefan Hagen](https://github.com/sthagen) <sub>&#64;sthagen</sub> | **230** | 157 | <sub>Switzerland</sub> |
-| 346 | [gaelcolas](https://github.com/gaelcolas) <sub>&#64;gaelcolas</sub> | **230** | 80 | <sub>Switzerland</sub> |
-| 347 | [Maria Niță](https://github.com/maria) <sub>&#64;maria</sub> | **230** | 52 | <sub>Zurich, Switzerland</sub> |
-| 348 | [ZinggJM](https://github.com/ZinggJM) <sub>&#64;ZinggJM</sub> | **230** | 38 | <sub>Switzerland</sub> |
+| 345 | [ZinggJM](https://github.com/ZinggJM) <sub>&#64;ZinggJM</sub> | **231** | 38 | <sub>Switzerland</sub> |
+| 346 | [Stefan Hagen](https://github.com/sthagen) <sub>&#64;sthagen</sub> | **230** | 157 | <sub>Switzerland</sub> |
+| 347 | [gaelcolas](https://github.com/gaelcolas) <sub>&#64;gaelcolas</sub> | **230** | 80 | <sub>Switzerland</sub> |
+| 348 | [Maria Niță](https://github.com/maria) <sub>&#64;maria</sub> | **230** | 52 | <sub>Zurich, Switzerland</sub> |
 | 349 | [Thomas Maurer](https://github.com/tma) <sub>&#64;tma</sub> | **230** | 20 | <sub>Switzerland</sub> |
 | 350 | [Natsu Kagami](https://github.com/natsukagami) <sub>&#64;natsukagami</sub> | **229** | 136 | <sub>Lausanne, Switzerland</sub> |
 | 351 | [Ulrich Pogson](https://github.com/grappler) <sub>&#64;grappler</sub> | **229** | 99 | <sub>Switzerland</sub> |
@@ -1007,7 +1007,7 @@
 | 365 | [Arfan Zubi](https://github.com/3rfaan) <sub>&#64;3rfaan</sub> | **219** | 29 | <sub>Switzerland</sub> |
 | 366 | [Hang Guo](https://github.com/csguoh) <sub>&#64;csguoh</sub> | **219** | 27 | <sub>Lausanne, Switzerland</sub> |
 | 367 | [Sven Kreiss](https://github.com/svenkreiss) <sub>&#64;svenkreiss</sub> | **217** | 60 | <sub>Switzerland</sub> |
-| 368 | [Simon](https://github.com/Laendrun) <sub>&#64;Laendrun</sub> | **217** | 31 | <sub>Switzerland</sub> |
+| 368 | [Simon](https://github.com/Laendrun) <sub>&#64;Laendrun</sub> | **217** | 33 | <sub>Switzerland</sub> |
 | 369 | [Stadicus](https://github.com/Stadicus) <sub>&#64;Stadicus</sub> | **215** | 26 | <sub>Switzerland</sub> |
 | 370 | [Diego Zamboni](https://github.com/zzamboni) <sub>&#64;zzamboni</sub> | **214** | 145 | <sub>Switzerland</sub> |
 | 371 | [Antoine Beyeler](https://github.com/abey79) <sub>&#64;abey79</sub> | **214** | 64 | <sub>Lausanne, Switzerland</sub> |
@@ -1026,8 +1026,8 @@
 | 384 | [Sergi Caelles](https://github.com/scaelles) <sub>&#64;scaelles</sub> | **210** | 9 | <sub>Switzerland</sub> |
 | 385 | [Jan Eglinger](https://github.com/imagejan) <sub>&#64;imagejan</sub> | **209** | 220 | <sub>Basel, Switzerland</sub> |
 | 386 | [Juan Leni](https://github.com/jleni) <sub>&#64;jleni</sub> | **209** | 101 | <sub>Switzerland</sub> |
-| 387 | [Edoardo Debenedetti](https://github.com/dedeswim) <sub>&#64;dedeswim</sub> | **209** | 23 | <sub>Switzerland</sub> |
-| 388 | [Extraltodeus](https://github.com/Extraltodeus) <sub>&#64;Extraltodeus</sub> | **208** | 80 | <sub>Geneva, Switzerland</sub> |
+| 387 | [Extraltodeus](https://github.com/Extraltodeus) <sub>&#64;Extraltodeus</sub> | **208** | 80 | <sub>Geneva, Switzerland</sub> |
+| 388 | [Edoardo Debenedetti](https://github.com/dedeswim) <sub>&#64;dedeswim</sub> | **208** | 23 | <sub>Switzerland</sub> |
 | 389 | [Yucheng Yang](https://github.com/yangycpku) <sub>&#64;yangycpku</sub> | **207** | 69 | <sub>Zurich, Switzerland</sub> |
 | 390 | [Samuel Défago](https://github.com/defagos) <sub>&#64;defagos</sub> | **207** | 53 | <sub>Geneva (Switzerland)</sub> |
 | 391 | [Friedemann Zenke](https://github.com/fzenke) <sub>&#64;fzenke</sub> | **207** | 29 | <sub>Basel, Switzerland</sub> |

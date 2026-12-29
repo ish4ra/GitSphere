@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/belomaxorka"><img src="https://avatars.githubusercontent.com/u/54049465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/belomaxorka"><b>Roman Kelesidis</b></a><br><sub>&#64;belomaxorka</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>230</b></td>
 <td align="right">42</td>
 <td><sub>🇱🇹 Lithuania</sub></td>
 </tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/Nedomas"><img src="https://avatars.githubusercontent.com/u/1877286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nedomas"><b>Domas Bitvinskas</b></a><br><sub>&#64;Nedomas</sub></td>
 <td align="right"><b>207</b></td>
-<td align="right">190</td>
+<td align="right">202</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>

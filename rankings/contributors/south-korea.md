@@ -1545,11 +1545,11 @@
 | 693 | [달리는 다람쥐](https://github.com/KamaTAEWOO) <sub>&#64;KamaTAEWOO</sub> | **145** | 132 | 0 | 0 | 0 |
 | 694 | [tyeom](https://github.com/tyeom) <sub>&#64;tyeom</sub> | **145** | 130 | 1 | 0 | 0 |
 | 695 | [lwyeol](https://github.com/w00ye0l) <sub>&#64;w00ye0l</sub> | **145** | 127 | 15 | 0 | 0 |
-| 696 | [Jaeyoung Chun](https://github.com/hisplan) <sub>&#64;hisplan</sub> | **145** | 125 | 1 | 3 | 2 |
-| 697 | [MinHyun Lee](https://github.com/mintheon) <sub>&#64;mintheon</sub> | **144** | 122 | 19 | 0 | 1 |
-| 698 | [Seo Sanghyeon](https://github.com/sanxiyn) <sub>&#64;sanxiyn</sub> | **144** | 118 | 8 | 0 | 4 |
-| 699 | [KwonNam Son](https://github.com/kwon37xi) <sub>&#64;kwon37xi</sub> | **143** | 142 | 0 | 0 | 0 |
-| 700 | [Donggu Kim](https://github.com/relkimm) <sub>&#64;relkimm</sub> | **143** | 133 | 8 | 0 | 0 |
+| 696 | [MinHyun Lee](https://github.com/mintheon) <sub>&#64;mintheon</sub> | **144** | 122 | 19 | 0 | 1 |
+| 697 | [Seo Sanghyeon](https://github.com/sanxiyn) <sub>&#64;sanxiyn</sub> | **144** | 118 | 8 | 0 | 4 |
+| 698 | [KwonNam Son](https://github.com/kwon37xi) <sub>&#64;kwon37xi</sub> | **143** | 142 | 0 | 0 | 0 |
+| 699 | [Donggu Kim](https://github.com/relkimm) <sub>&#64;relkimm</sub> | **143** | 133 | 8 | 0 | 0 |
+| 700 | [Jaeyoung Chun](https://github.com/hisplan) <sub>&#64;hisplan</sub> | **142** | 125 | 1 | 3 | 0 |
 | 701 | [oenomel87](https://github.com/oenomel87) <sub>&#64;oenomel87</sub> | **141** | 120 | 0 | 0 | 0 |
 | 702 | [Kun](https://github.com/1ambda) <sub>&#64;1ambda</sub> | **139** | 137 | 0 | 0 | 0 |
 | 703 | [Chul Yun](https://github.com/icarus8050) <sub>&#64;icarus8050</sub> | **138** | 134 | 0 | 0 | 0 |

@@ -5,7 +5,7 @@
 "country": {"code":"UM","name":"U.S. Outlying Islands","slug":"u-s-outlying-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":26,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":29,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOSPICLw","name":"NintenDeck","nameWithOwner":"realjarvis69/NintenDeck","url":"https://github.com/realjarvis69/NintenDeck","description":"SteamOS recreation for L4S distros","stars":25,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"GPL-2.0"},"createdAt":"2026-04-28T17:27:18Z","pushedAt":"2026-10-11T06:42:28Z","archived":false,"owner":{"login":"realjarvis69","name":"real_jarvis","type":"User","url":"https://github.com/realjarvis69","location":"Jarvis Island","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-27"},
   {"rank":2,"id":"R_kgDOJc8ieQ","name":"Emerald-old","nameWithOwner":"delusionzz/Emerald-old","url":"https://github.com/delusionzz/Emerald-old","description":"The new revamped Emerald Proxy","stars":13,"forks":120,"primaryLanguage":"TypeScript","license":null,"createdAt":"2023-04-29T19:24:29Z","pushedAt":"2023-08-19T00:47:26Z","archived":false,"owner":{"login":"delusionzz","name":"Delusions","type":"Organization","url":"https://github.com/delusionzz","location":"United States Minor Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNDc2Mzc3NTQ=","name":"feathered-boa","nameWithOwner":"OgJAkFy8/feathered-boa","url":"https://github.com/OgJAkFy8/feathered-boa","description":"Python in a feathered boa. Small items that make you look marvelous.","stars":0,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2021-03-14T13:00:15Z","pushedAt":"2023-10-18T01:28:51Z","archived":false,"owner":{"login":"OgJAkFy8","name":"Erik JA","type":"User","url":"https://github.com/OgJAkFy8","location":"Navassa Island","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk3OTcxOTAzNA==","name":"generik-Insult","nameWithOwner":"OgJAkFy8/generik-Insult","url":"https://github.com/OgJAkFy8/generik-Insult","description":"Jim and Alex Insult machine","stars":0,"forks":0,"primaryLanguage":"PowerShell","license":null,"createdAt":"2017-01-22T13:21:20Z","pushedAt":"2021-11-26T05:00:00Z","archived":true,"owner":{"login":"OgJAkFy8","name":"Erik JA","type":"User","url":"https://github.com/OgJAkFy8","location":"Navassa Island","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "f6f3f8575a8e97fb",
-"updatedAt": "2026-12-29T18:39:14.964Z",
+"contentHash": "28621d464f5ea528",
+"updatedAt": "2026-12-29T20:51:19.494Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-29T18:39:14.964Z"
+"generatedAt": "2026-12-29T20:51:19.494Z"
 }

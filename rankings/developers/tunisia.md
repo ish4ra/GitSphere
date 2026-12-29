@@ -409,23 +409,23 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Yassine-Jedidi"><img src="https://avatars.githubusercontent.com/u/135643814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yassine-Jedidi"><b>Yassine Jedidi</b></a><br><sub>&#64;Yassine-Jedidi</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">37</td>
+<td><a href="https://github.com/badi3a"><img src="https://avatars.githubusercontent.com/u/12083408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badi3a"><b>Badia Bouhdid</b></a><br><sub>&#64;badi3a</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">108</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/elounimedamine"><img src="https://avatars.githubusercontent.com/u/74010738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elounimedamine"><b>&#95;Aouni Med Amine</b></a><br><sub>&#64;elounimedamine</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">149</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/badi3a"><img src="https://avatars.githubusercontent.com/u/12083408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badi3a"><b>Badia Bouhdid</b></a><br><sub>&#64;badi3a</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">108</td>
+<td><a href="https://github.com/Yassine-Jedidi"><img src="https://avatars.githubusercontent.com/u/135643814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yassine-Jedidi"><b>Yassine Jedidi</b></a><br><sub>&#64;Yassine-Jedidi</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">37</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/guerbejhamdi"><img src="https://avatars.githubusercontent.com/u/60189133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guerbejhamdi"><b>Hamdi Guerbej</b></a><br><sub>&#64;guerbejhamdi</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">26</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/ChaoukiBayoudhi"><img src="https://avatars.githubusercontent.com/u/41877049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChaoukiBayoudhi"><b>Chaouki Bayoudhi</b></a><br><sub>&#64;ChaoukiBayoudhi</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">277</td>
 <td><sub>Tunisia - Tunis</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/guerbejhamdi"><img src="https://avatars.githubusercontent.com/u/60189133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guerbejhamdi"><b>Hamdi Guerbej</b></a><br><sub>&#64;guerbejhamdi</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">26</td>
+<td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,428 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
