@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gustavoguanabara"><img src="https://avatars.githubusercontent.com/u/8683378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a><br><sub>&#64;gustavoguanabara</sub></td>
-<td align="right"><b>119,241</b></td>
+<td align="right"><b>119,252</b></td>
 <td align="right">16</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rafaballerini"><img src="https://avatars.githubusercontent.com/u/54322854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafaballerini"><b>Rafaella Ballerini</b></a><br><sub>&#64;rafaballerini</sub></td>
-<td align="right"><b>60,180</b></td>
+<td align="right"><b>60,178</b></td>
 <td align="right">62</td>
 <td><sub>Santa Catarina, Brasil</sub></td>
 </tr>
@@ -46,21 +46,21 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/diego3g"><img src="https://avatars.githubusercontent.com/u/2254731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diego3g"><b>Diego Fernandes</b></a><br><sub>&#64;diego3g</sub></td>
-<td align="right"><b>32,770</b></td>
+<td align="right"><b>32,772</b></td>
 <td align="right">78</td>
 <td><sub>Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails</sub></td>
-<td align="right"><b>23,912</b></td>
+<td align="right"><b>23,918</b></td>
 <td align="right">226</td>
 <td><sub>Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/maykbrito"><img src="https://avatars.githubusercontent.com/u/6643122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maykbrito"><b>Mayk Brito</b></a><br><sub>&#64;maykbrito</sub></td>
-<td align="right"><b>16,690</b></td>
+<td align="right"><b>16,691</b></td>
 <td align="right">171</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Fernanda-Kipper"><img src="https://avatars.githubusercontent.com/u/61896274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fernanda-Kipper"><b>Fernanda Kipper</b></a><br><sub>&#64;Fernanda-Kipper</sub></td>
-<td align="right"><b>9,144</b></td>
+<td align="right"><b>9,145</b></td>
 <td align="right">84</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoasASantos"><b>Joas A Santos</b></a><br><sub>&#64;JoasASantos</sub></td>
-<td align="right"><b>5,912</b></td>
+<td align="right"><b>5,913</b></td>
 <td align="right">331</td>
 <td><sub>Brasil</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/insidegui"><img src="https://avatars.githubusercontent.com/u/67184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/insidegui"><b>Guilherme Rambo</b></a><br><sub>&#64;insidegui</sub></td>
-<td align="right"><b>5,008</b></td>
+<td align="right"><b>5,010</b></td>
 <td align="right">237</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -1076,8 +1076,8 @@
 | 434 | [Thiago Nascimento](https://github.com/Thiago-Nascimento) <sub>&#64;Thiago-Nascimento</sub> | **698** | 102 | <sub>Suzano, SP</sub> |
 | 435 | [Emerson Moreira](https://github.com/eemr3) <sub>&#64;eemr3</sub> | **698** | 48 | <sub>Anápolis, Goiás</sub> |
 | 436 | [Gabriel Engel](https://github.com/engelgabriel) <sub>&#64;engelgabriel</sub> | **690** | 3 | <sub>Porto Alegre, Rio Grande do Sul…</sub> |
-| 437 | [Zeneilton Granja](https://github.com/zeneiltongpdev) <sub>&#64;zeneiltongpdev</sub> | **689** | 51 | <sub>São Paulo</sub> |
-| 438 | [Matheus Audibert](https://github.com/matheusaudibert) <sub>&#64;matheusaudibert</sub> | **688** | 59 | <sub>Brazil, São Paulo</sub> |
+| 437 | [Matheus Audibert](https://github.com/matheusaudibert) <sub>&#64;matheusaudibert</sub> | **689** | 59 | <sub>Brazil, São Paulo</sub> |
+| 438 | [Zeneilton Granja](https://github.com/zeneiltongpdev) <sub>&#64;zeneiltongpdev</sub> | **689** | 51 | <sub>São Paulo</sub> |
 | 439 | [Julio Trecenti](https://github.com/jtrecenti) <sub>&#64;jtrecenti</sub> | **687** | 167 | <sub>São Paulo, Brazil</sub> |
 | 440 | [Ricardo Alves Paula](https://github.com/Motirck) <sub>&#64;Motirck</sub> | **685** | 51 | <sub>Brazil</sub> |
 | 441 | [Mickael](https://github.com/knopmickael) <sub>&#64;knopmickael</sub> | **685** | 16 | <sub>Brazil</sub> |
@@ -1091,8 +1091,8 @@
 | 449 | [Ciro Spaciari](https://github.com/cirospaciari) <sub>&#64;cirospaciari</sub> | **672** | 49 | <sub>São Paulo, Brazil</sub> |
 | 450 | [Nico Steppat](https://github.com/steppat) <sub>&#64;steppat</sub> | **671** | 54 | <sub>Rio de Janeiro</sub> |
 | 451 | [Cynthia Zanoni](https://github.com/cyz) <sub>&#64;cyz</sub> | **670** | 94 | <sub>São Paulo, Brasil</sub> |
-| 452 | [Aline Antunes](https://github.com/alinealien) <sub>&#64;alinealien</sub> | **669** | 72 | <sub>Areia Branca, Rio Grande do Nor…</sub> |
-| 453 | [Daniel Donda](https://github.com/danieldonda) <sub>&#64;danieldonda</sub> | **669** | 44 | <sub>São Paulo</sub> |
+| 452 | [Daniel Donda](https://github.com/danieldonda) <sub>&#64;danieldonda</sub> | **670** | 44 | <sub>São Paulo</sub> |
+| 453 | [Aline Antunes](https://github.com/alinealien) <sub>&#64;alinealien</sub> | **669** | 72 | <sub>Areia Branca, Rio Grande do Nor…</sub> |
 | 454 | [Sther](https://github.com/stherzada) <sub>&#64;stherzada</sub> | **669** | 26 | <sub>São Paulo - SP</sub> |
 | 455 | [Fabiana ⚡️ Campanari](https://github.com/FabianaCampanari) <sub>&#64;FabianaCampanari</sub> | **666** | 137 | <sub>Brazil 🇧🇷</sub> |
 | 456 | [Carlos Eduardo Rosa Portella](https://github.com/carlosportella16) <sub>&#64;carlosportella16</sub> | **666** | 76 | <sub>Brazil</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 378 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 378 followers.
 - **Location discovery:** term 0 of 156 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

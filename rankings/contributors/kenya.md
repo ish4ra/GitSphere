@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/RobertTRL"><img src="https://avatars.githubusercontent.com/u/246492261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobertTRL"><b>Robert Toroitich</b></a><br><sub>&#64;RobertTRL · 331 followers</sub></td>
+<td><a href="https://github.com/RobertTRL"><img src="https://avatars.githubusercontent.com/u/246492261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobertTRL"><b>Robert Toroitich</b></a><br><sub>&#64;RobertTRL · 333 followers</sub></td>
 <td align="right"><b>1,875</b></td>
 <td align="right">1,691</td>
 <td align="right">44</td>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/morikeli"><img src="https://avatars.githubusercontent.com/u/78599959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morikeli"><b>magnus.prime</b></a><br><sub>&#64;morikeli · 73 followers</sub></td>
+<td><a href="https://github.com/morikeli"><img src="https://avatars.githubusercontent.com/u/78599959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morikeli"><b>magnus.prime</b></a><br><sub>&#64;morikeli · 74 followers</sub></td>
 <td align="right"><b>1,230</b></td>
 <td align="right">1,200</td>
 <td align="right">14</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/jay-Anonymous"><img src="https://avatars.githubusercontent.com/u/51703924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jay-Anonymous"><b>GeraldNjakai</b></a><br><sub>&#64;jay-Anonymous · 320 followers</sub></td>
+<td><a href="https://github.com/jay-Anonymous"><img src="https://avatars.githubusercontent.com/u/51703924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jay-Anonymous"><b>GeraldNjakai</b></a><br><sub>&#64;jay-Anonymous · 313 followers</sub></td>
 <td align="right"><b>1,117</b></td>
 <td align="right">2</td>
 <td align="right">1,062</td>
@@ -1056,8 +1056,8 @@
 | 220 | [REMI ADEDEJI #RA](https://github.com/Oreolion) <sub>&#64;Oreolion</sub> | **355** | 316 | 31 | 0 | 0 |
 | 221 | [Titus Muthomi](https://github.com/Kalunge) <sub>&#64;Kalunge</sub> | **353** | 307 | 39 | 0 | 0 |
 | 222 | [His CodeShip](https://github.com/ealecho) <sub>&#64;ealecho</sub> | **353** | 290 | 24 | 0 | 3 |
-| 223 | [Felix Amenya Kenyansa](https://github.com/KenyansaAmenya) <sub>&#64;KenyansaAmenya</sub> | **344** | 322 | 0 | 0 | 0 |
-| 224 | [eugene musebe](https://github.com/musebe) <sub>&#64;musebe</sub> | **339** | 294 | 0 | 0 | 2 |
+| 223 | [eugene musebe](https://github.com/musebe) <sub>&#64;musebe</sub> | **348** | 301 | 3 | 0 | 2 |
+| 224 | [Felix Amenya Kenyansa](https://github.com/KenyansaAmenya) <sub>&#64;KenyansaAmenya</sub> | **344** | 322 | 0 | 0 | 0 |
 | 225 | [Wambita Sheila Fana](https://github.com/Wambita) <sub>&#64;Wambita</sub> | **336** | 307 | 11 | 0 | 1 |
 | 226 | [Brighton Gorova](https://github.com/PieBerlin) <sub>&#64;PieBerlin</sub> | **335** | 250 | 2 | 0 | 0 |
 | 227 | [Alvin Adams](https://github.com/Aftermath001) <sub>&#64;Aftermath001</sub> | **333** | 305 | 19 | 0 | 0 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CU.json">JSON</a>
 
 </div>
 
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/cuba-odoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cuba-odoo/l10n-cuba"><b>cuba-odoo/l10n-cuba</b></a><br><sub>Localización cubana para odoo (Beta)</sub></td>
-<td align="right"><b>41</b></td>
+<td align="right"><b>42</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>

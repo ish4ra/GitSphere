@@ -980,19 +980,19 @@
 | 144 | [Билгүүн](https://github.com/bilguunn0313) <sub>&#64;bilguunn0313</sub> | **145** | 141 | 3 | 0 | 0 |
 | 145 | [Javkhlan](https://github.com/javkhlan33) <sub>&#64;javkhlan33</sub> | **145** | 94 | 21 | 8 | 1 |
 | 146 | [Khosbayar Bayanmunkh](https://github.com/Khosbayar707) <sub>&#64;Khosbayar707</sub> | **143** | 120 | 15 | 0 | 0 |
-| 147 | [Bilguun Nyamlhagva](https://github.com/bilguunint) <sub>&#64;bilguunint</sub> | **141** | 137 | 0 | 0 | 0 |
-| 148 | [Temuulen Munkhbold](https://github.com/TroYzBoY) <sub>&#64;TroYzBoY</sub> | **141** | 128 | 1 | 0 | 0 |
-| 149 | [M. Davaajargal](https://github.com/Siomai0-hi) <sub>&#64;Siomai0-hi</sub> | **141** | 123 | 3 | 0 | 6 |
-| 150 | [scharkuwitz](https://github.com/scharkuwitz) <sub>&#64;scharkuwitz</sub> | **140** | 75 | 35 | 0 | 23 |
-| 151 | [IhzayaB](https://github.com/IhzayaB) <sub>&#64;IhzayaB</sub> | **138** | 137 | 0 | 0 | 0 |
-| 152 | [arden3](https://github.com/arden3) <sub>&#64;arden3</sub> | **138** | 136 | 0 | 0 | 0 |
-| 153 | [Malina](https://github.com/Tuya-369) <sub>&#64;Tuya-369</sub> | **138** | 134 | 0 | 0 | 0 |
-| 154 | [Munh So](https://github.com/munhso-sys) <sub>&#64;munhso-sys</sub> | **138** | 125 | 2 | 0 | 0 |
-| 155 | [sharavsambuu](https://github.com/sharavsambuu) <sub>&#64;sharavsambuu</sub> | **137** | 125 | 0 | 0 | 0 |
-| 156 | [Jerry !](https://github.com/Jerry0129u) <sub>&#64;Jerry0129u</sub> | **134** | 114 | 15 | 0 | 0 |
-| 157 | [uadiya1012-cyber](https://github.com/uadiya1012-cyber) <sub>&#64;uadiya1012-cyber</sub> | **133** | 129 | 0 | 0 | 0 |
-| 158 | [otgono](https://github.com/otgono) <sub>&#64;otgono</sub> | **128** | 124 | 1 | 0 | 0 |
-| 159 | [J3sus](https://github.com/j3sus-code) <sub>&#64;j3sus-code</sub> | **125** | 90 | 12 | 5 | 0 |
+| 147 | [J3sus](https://github.com/j3sus-code) <sub>&#64;j3sus-code</sub> | **142** | 106 | 12 | 5 | 0 |
+| 148 | [Bilguun Nyamlhagva](https://github.com/bilguunint) <sub>&#64;bilguunint</sub> | **141** | 137 | 0 | 0 | 0 |
+| 149 | [Temuulen Munkhbold](https://github.com/TroYzBoY) <sub>&#64;TroYzBoY</sub> | **141** | 128 | 1 | 0 | 0 |
+| 150 | [M. Davaajargal](https://github.com/Siomai0-hi) <sub>&#64;Siomai0-hi</sub> | **141** | 123 | 3 | 0 | 6 |
+| 151 | [scharkuwitz](https://github.com/scharkuwitz) <sub>&#64;scharkuwitz</sub> | **140** | 75 | 35 | 0 | 23 |
+| 152 | [IhzayaB](https://github.com/IhzayaB) <sub>&#64;IhzayaB</sub> | **138** | 137 | 0 | 0 | 0 |
+| 153 | [arden3](https://github.com/arden3) <sub>&#64;arden3</sub> | **138** | 136 | 0 | 0 | 0 |
+| 154 | [Malina](https://github.com/Tuya-369) <sub>&#64;Tuya-369</sub> | **138** | 134 | 0 | 0 | 0 |
+| 155 | [Munh So](https://github.com/munhso-sys) <sub>&#64;munhso-sys</sub> | **138** | 125 | 2 | 0 | 0 |
+| 156 | [sharavsambuu](https://github.com/sharavsambuu) <sub>&#64;sharavsambuu</sub> | **137** | 125 | 0 | 0 | 0 |
+| 157 | [Jerry !](https://github.com/Jerry0129u) <sub>&#64;Jerry0129u</sub> | **134** | 114 | 15 | 0 | 0 |
+| 158 | [uadiya1012-cyber](https://github.com/uadiya1012-cyber) <sub>&#64;uadiya1012-cyber</sub> | **133** | 129 | 0 | 0 | 0 |
+| 159 | [otgono](https://github.com/otgono) <sub>&#64;otgono</sub> | **128** | 124 | 1 | 0 | 0 |
 | 160 | [Byambadalai Sumiya](https://github.com/ByamB4) <sub>&#64;ByamB4</sub> | **125** | 62 | 3 | 1 | 56 |
 | 161 | [Temuujin](https://github.com/Temka24) <sub>&#64;Temka24</sub> | **124** | 122 | 0 | 0 | 0 |
 | 162 | [ideree](https://github.com/idereee314) <sub>&#64;idereee314</sub> | **124** | 113 | 0 | 0 | 0 |

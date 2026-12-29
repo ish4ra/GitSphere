@@ -974,7 +974,7 @@
 | 138 | [Ed Merks](https://github.com/merks) <sub>&#64;merks</sub> | **2,375** | 1,428 | 522 | 311 | 89 |
 | 139 | [Guillaume Fraux](https://github.com/Luthaf) <sub>&#64;Luthaf</sub> | **2,347** | 1,415 | 506 | 378 | 38 |
 | 140 | [Emanuel Knecht](https://github.com/h3ll5ur7er) <sub>&#64;h3ll5ur7er</sub> | **2,317** | 1,887 | 345 | 49 | 12 |
-| 141 | [Jayadeep KM](https://github.com/kmjayadeep) <sub>&#64;kmjayadeep</sub> | **2,263** | 1,765 | 422 | 62 | 1 |
+| 141 | [Jayadeep KM](https://github.com/kmjayadeep) <sub>&#64;kmjayadeep</sub> | **2,278** | 1,766 | 437 | 61 | 1 |
 | 142 | [Fuzss](https://github.com/Fuzss) <sub>&#64;Fuzss</sub> | **2,246** | 2,175 | 11 | 7 | 40 |
 | 143 | [Simon Späti](https://github.com/sspaeti) <sub>&#64;sspaeti</sub> | **2,231** | 2,162 | 19 | 1 | 16 |
 | 144 | [Kevin Dubois](https://github.com/kdubois) <sub>&#64;kdubois</sub> | **2,217** | 1,530 | 431 | 68 | 178 |
@@ -984,8 +984,8 @@
 | 148 | [Matt Bovel](https://github.com/mbovel) <sub>&#64;mbovel</sub> | **2,176** | 1,402 | 343 | 186 | 231 |
 | 149 | [Bartosz Majsak](https://github.com/bartoszmajsak) <sub>&#64;bartoszmajsak</sub> | **2,157** | 992 | 570 | 539 | 26 |
 | 150 | [Arnaud Gelas](https://github.com/arnaudgelas) <sub>&#64;arnaudgelas</sub> | **2,115** | 1,606 | 226 | 0 | 270 |
-| 151 | [Nachtalb](https://github.com/Nachtalb) <sub>&#64;Nachtalb</sub> | **2,073** | 1,554 | 395 | 8 | 64 |
-| 152 | [thmo](https://github.com/Agash) <sub>&#64;Agash</sub> | **2,070** | 1,874 | 56 | 0 | 107 |
+| 151 | [thmo](https://github.com/Agash) <sub>&#64;Agash</sub> | **2,070** | 1,874 | 56 | 0 | 107 |
+| 152 | [Nachtalb](https://github.com/Nachtalb) <sub>&#64;Nachtalb</sub> | **2,049** | 1,525 | 395 | 8 | 71 |
 | 153 | [Pengcheng Xu](https://github.com/KireinaHoro) <sub>&#64;KireinaHoro</sub> | **2,047** | 2,034 | 1 | 1 | 8 |
 | 154 | [Jean-Pierre Schnyder](https://github.com/MonDieuJeTadore) <sub>&#64;MonDieuJeTadore</sub> | **2,044** | 2,042 | 0 | 0 | 0 |
 | 155 | [Guido Schmutz](https://github.com/gschmutz) <sub>&#64;gschmutz</sub> | **2,013** | 1,845 | 63 | 0 | 91 |
@@ -1308,19 +1308,19 @@
 | 464 | [Lorenzo Rossi](https://github.com/lorossi) <sub>&#64;lorossi</sub> | **570** | 536 | 30 | 0 | 1 |
 | 465 | [Noah Vogt](https://github.com/noahvogt) <sub>&#64;noahvogt</sub> | **568** | 508 | 19 | 6 | 18 |
 | 466 | [Pierre Spring](https://github.com/caillou) <sub>&#64;caillou</sub> | **567** | 476 | 8 | 1 | 71 |
-| 467 | [Sanjay Singh](https://github.com/san360) <sub>&#64;san360</sub> | **553** | 349 | 75 | 63 | 31 |
-| 468 | [Raphael](https://github.com/TheRaphael0000) <sub>&#64;TheRaphael0000</sub> | **552** | 527 | 1 | 0 | 3 |
-| 469 | [Dominique Quatravaux](https://github.com/domq) <sub>&#64;domq</sub> | **549** | 489 | 26 | 20 | 10 |
-| 470 | [Alberto Mercurio](https://github.com/albertomercurio) <sub>&#64;albertomercurio</sub> | **548** | 290 | 114 | 85 | 36 |
-| 471 | [Emanuel Haupt](https://github.com/ehaupt) <sub>&#64;ehaupt</sub> | **547** | 529 | 4 | 0 | 10 |
-| 472 | [ᅠ ᅠ ᅠ](https://github.com/kaurcev) <sub>&#64;kaurcev</sub> | **546** | 509 | 0 | 0 | 3 |
-| 473 | [Peter Kracik](https://github.com/peterkracik) <sub>&#64;peterkracik</sub> | **546** | 348 | 179 | 0 | 10 |
-| 474 | [Toni Tauro](https://github.com/eyenx) <sub>&#64;eyenx</sub> | **546** | 233 | 71 | 133 | 102 |
-| 475 | [Poli](https://github.com/IIPoliII) <sub>&#64;IIPoliII</sub> | **541** | 376 | 86 | 9 | 58 |
-| 476 | [Matteo Demicheli](https://github.com/matteodem) <sub>&#64;matteodem</sub> | **539** | 441 | 24 | 0 | 71 |
-| 477 | [Enrico Ghirardi](https://github.com/choco) <sub>&#64;choco</sub> | **538** | 510 | 7 | 0 | 16 |
-| 478 | [Stéphane Goetz](https://github.com/onigoetz) <sub>&#64;onigoetz</sub> | **535** | 420 | 72 | 12 | 24 |
-| 479 | [Lukas Wolfsteiner](https://github.com/dotWee) <sub>&#64;dotWee</sub> | **534** | 428 | 50 | 8 | 10 |
+| 467 | [Lukas Wolfsteiner](https://github.com/dotWee) <sub>&#64;dotWee</sub> | **566** | 456 | 53 | 8 | 10 |
+| 468 | [Sanjay Singh](https://github.com/san360) <sub>&#64;san360</sub> | **553** | 349 | 75 | 63 | 31 |
+| 469 | [Raphael](https://github.com/TheRaphael0000) <sub>&#64;TheRaphael0000</sub> | **552** | 527 | 1 | 0 | 3 |
+| 470 | [Dominique Quatravaux](https://github.com/domq) <sub>&#64;domq</sub> | **549** | 489 | 26 | 20 | 10 |
+| 471 | [Alberto Mercurio](https://github.com/albertomercurio) <sub>&#64;albertomercurio</sub> | **548** | 290 | 114 | 85 | 36 |
+| 472 | [Emanuel Haupt](https://github.com/ehaupt) <sub>&#64;ehaupt</sub> | **547** | 529 | 4 | 0 | 10 |
+| 473 | [ᅠ ᅠ ᅠ](https://github.com/kaurcev) <sub>&#64;kaurcev</sub> | **546** | 509 | 0 | 0 | 3 |
+| 474 | [Peter Kracik](https://github.com/peterkracik) <sub>&#64;peterkracik</sub> | **546** | 348 | 179 | 0 | 10 |
+| 475 | [Toni Tauro](https://github.com/eyenx) <sub>&#64;eyenx</sub> | **546** | 233 | 71 | 133 | 102 |
+| 476 | [Poli](https://github.com/IIPoliII) <sub>&#64;IIPoliII</sub> | **541** | 376 | 86 | 9 | 58 |
+| 477 | [Matteo Demicheli](https://github.com/matteodem) <sub>&#64;matteodem</sub> | **539** | 441 | 24 | 0 | 71 |
+| 478 | [Enrico Ghirardi](https://github.com/choco) <sub>&#64;choco</sub> | **538** | 510 | 7 | 0 | 16 |
+| 479 | [Stéphane Goetz](https://github.com/onigoetz) <sub>&#64;onigoetz</sub> | **535** | 420 | 72 | 12 | 24 |
 | 480 | [Dawid Glapiak](https://github.com/dawidglap) <sub>&#64;dawidglap</sub> | **533** | 533 | 0 | 0 | 0 |
 | 481 | [Sebastian Romero](https://github.com/sebromero) <sub>&#64;sebromero</sub> | **533** | 455 | 57 | 6 | 0 |
 | 482 | [Jocelyn Thode](https://github.com/jocelynthode) <sub>&#64;jocelynthode</sub> | **531** | 489 | 14 | 3 | 15 |
@@ -1555,7 +1555,7 @@
 | 703 | [Andrea Censi](https://github.com/AndreaCensi) <sub>&#64;AndreaCensi</sub> | **225** | 173 | 46 | 6 | 0 |
 | 704 | [Max Kueng](https://github.com/maxkueng) <sub>&#64;maxkueng</sub> | **225** | 169 | 32 | 0 | 16 |
 | 705 | [Martynas Pumputis](https://github.com/brb) <sub>&#64;brb</sub> | **225** | 100 | 59 | 60 | 3 |
-| 706 | [Peter Siska](https://github.com/peschee) <sub>&#64;peschee</sub> | **222** | 141 | 46 | 3 | 17 |
+| 706 | [Peter Siska](https://github.com/peschee) <sub>&#64;peschee</sub> | **223** | 144 | 45 | 3 | 17 |
 | 707 | [Hedi Nasr](https://github.com/hedinasr) <sub>&#64;hedinasr</sub> | **222** | 58 | 78 | 85 | 0 |
 | 708 | [Maximilian Schiller](https://github.com/BetaHuhn) <sub>&#64;BetaHuhn</sub> | **221** | 168 | 3 | 41 | 2 |
 | 709 | [Charith Munasinghe](https://github.com/charithmu) <sub>&#64;charithmu</sub> | **220** | 204 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,359 of 2,496 discovered developers (1,137 awaiting measurement).
+- **Measured:** 1,359 of 2,500 discovered developers (1,141 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

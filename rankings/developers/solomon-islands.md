@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;134 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;135 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SB.json">JSON</a>
 
 </div>
 
@@ -80,31 +80,31 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/Sneethe"><img src="https://avatars.githubusercontent.com/u/87017384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sneethe"><b>Charles Tamzarian</b></a><br><sub>&#64;Sneethe</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">59</td>
+<td><sub>Solomon Islands</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/Killcode-tech"><img src="https://avatars.githubusercontent.com/u/216891356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Killcode-tech"><b>Killcode&#95;DK</b></a><br><sub>&#64;Killcode-tech</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">8</td>
 <td><sub>Solomon islands 🇸🇧</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/japhliet"><img src="https://avatars.githubusercontent.com/u/8433710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/japhliet"><b>Rouhanna.japhliet</b></a><br><sub>&#64;japhliet</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">306</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/lininn"><img src="https://avatars.githubusercontent.com/u/22441187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lininn"><b>Emerson Towne</b></a><br><sub>&#64;lininn</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">80</td>
 <td><sub>029 ,Bosco Views ,Aishaburgh ,South Carolina ,S…</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/Sneethe"><img src="https://avatars.githubusercontent.com/u/87017384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sneethe"><b>Charles Tamzarian</b></a><br><sub>&#64;Sneethe</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">59</td>
-<td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>

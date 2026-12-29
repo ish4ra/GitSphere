@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/aguilar1x"><img src="https://avatars.githubusercontent.com/u/176054645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aguilar1x"><b>Matias Aguilar</b></a><br><sub>&#64;aguilar1x · 40 followers</sub></td>
+<td><a href="https://github.com/aguilar1x"><img src="https://avatars.githubusercontent.com/u/176054645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aguilar1x"><b>Matias Aguilar</b></a><br><sub>&#64;aguilar1x · 38 followers</sub></td>
 <td align="right"><b>1,958</b></td>
 <td align="right">1,398</td>
 <td align="right">204</td>
@@ -270,8 +270,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/LuisArmando-TestCoder"><img src="https://avatars.githubusercontent.com/u/37167842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisArmando-TestCoder"><b>Luis Murillo Baltodano</b></a><br><sub>&#64;LuisArmando-TestCoder · 21 followers</sub></td>
-<td align="right"><b>1,709</b></td>
-<td align="right">1,688</td>
+<td align="right"><b>1,738</b></td>
+<td align="right">1,716</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -450,8 +450,8 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/Joaco2603"><img src="https://avatars.githubusercontent.com/u/111933983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joaco2603"><b>Joaquín Pappa</b></a><br><sub>&#64;Joaco2603 · 18 followers</sub></td>
-<td align="right"><b>1,249</b></td>
-<td align="right">918</td>
+<td align="right"><b>1,241</b></td>
+<td align="right">905</td>
 <td align="right">147</td>
 <td align="right">21</td>
 <td align="right">100</td>
@@ -503,6 +503,15 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/Totopo27"><img src="https://avatars.githubusercontent.com/u/35828647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Totopo27"><b>Luis Araya</b></a><br><sub>&#64;Totopo27 · 13 followers</sub></td>
+<td align="right"><b>1,075</b></td>
+<td align="right">646</td>
+<td align="right">318</td>
+<td align="right">1</td>
+<td align="right">16</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/StevensBenavides"><img src="https://avatars.githubusercontent.com/u/126353237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevensBenavides"><b>DevCheck</b></a><br><sub>&#64;StevensBenavides · 28 followers</sub></td>
 <td align="right"><b>1,070</b></td>
 <td align="right">982</td>
@@ -511,7 +520,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Bran18"><img src="https://avatars.githubusercontent.com/u/31634868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bran18"><b>Brandon Fernández</b></a><br><sub>&#64;Bran18 · 48 followers</sub></td>
 <td align="right"><b>1,065</b></td>
 <td align="right">737</td>
@@ -520,7 +529,7 @@
 <td align="right">141</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Gerardoprogramer"><img src="https://avatars.githubusercontent.com/u/178240216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gerardoprogramer"><b>Gerardo</b></a><br><sub>&#64;Gerardoprogramer · 1 followers</sub></td>
 <td align="right"><b>1,040</b></td>
 <td align="right">920</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/samw662"><img src="https://avatars.githubusercontent.com/u/101310787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samw662"><b>Bayron Samir</b></a><br><sub>&#64;samw662 · 8 followers</sub></td>
 <td align="right"><b>1,036</b></td>
 <td align="right">1,002</td>
@@ -538,7 +547,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/iZackk26"><img src="https://avatars.githubusercontent.com/u/128321469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iZackk26"><b>Isaac Ramírez</b></a><br><sub>&#64;iZackk26 · 33 followers</sub></td>
 <td align="right"><b>1,017</b></td>
 <td align="right">1,004</td>
@@ -547,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/marcor0311"><img src="https://avatars.githubusercontent.com/u/110083517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcor0311"><b>Marco Rodriguez Vargas</b></a><br><sub>&#64;marcor0311 · 3 followers</sub></td>
 <td align="right"><b>1,016</b></td>
 <td align="right">699</td>
@@ -556,22 +565,13 @@
 <td align="right">42</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/xmrtdao"><img src="https://avatars.githubusercontent.com/u/195795436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xmrtdao"><b>Joe Lee</b></a><br><sub>&#64;xmrtdao · 3 followers</sub></td>
 <td align="right"><b>1,008</b></td>
 <td align="right">714</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">68</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/Totopo27"><img src="https://avatars.githubusercontent.com/u/35828647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Totopo27"><b>Luis Araya</b></a><br><sub>&#64;Totopo27 · 11 followers</sub></td>
-<td align="right"><b>1,003</b></td>
-<td align="right">620</td>
-<td align="right">276</td>
-<td align="right">1</td>
-<td align="right">13</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -1559,9 +1559,9 @@
 | 707 | [Eduardo Binns](https://github.com/EdBinns) <sub>&#64;EdBinns</sub> | **28** | 16 | 10 | 0 | 0 |
 | 708 | [Raul OA](https://github.com/RaulOA) <sub>&#64;RaulOA</sub> | **28** | 16 | 1 | 0 | 0 |
 | 709 | [Gabriel Lobo](https://github.com/thegabrielobo) <sub>&#64;thegabrielobo</sub> | **28** | 11 | 8 | 2 | 0 |
-| 710 | [Daniel Cruz](https://github.com/Dcruzjs) <sub>&#64;Dcruzjs</sub> | **27** | 24 | 0 | 0 | 0 |
-| 711 | [Bentley Born](https://github.com/bborncr) <sub>&#64;bborncr</sub> | **27** | 23 | 0 | 0 | 2 |
-| 712 | [Fabricio Perez](https://github.com/fperez2511) <sub>&#64;fperez2511</sub> | **27** | 4 | 2 | 0 | 1 |
+| 710 | [Fabricio Perez](https://github.com/fperez2511) <sub>&#64;fperez2511</sub> | **28** | 4 | 2 | 0 | 1 |
+| 711 | [Daniel Cruz](https://github.com/Dcruzjs) <sub>&#64;Dcruzjs</sub> | **27** | 24 | 0 | 0 | 0 |
+| 712 | [Bentley Born](https://github.com/bborncr) <sub>&#64;bborncr</sub> | **27** | 23 | 0 | 0 | 2 |
 | 713 | [Roberto Sequeira](https://github.com/robertosequeira) <sub>&#64;robertosequeira</sub> | **26** | 25 | 0 | 0 | 0 |
 | 714 | [Jose Miguel Quiros Vazquez](https://github.com/josemqv) <sub>&#64;josemqv</sub> | **26** | 25 | 0 | 0 | 0 |
 | 715 | [Pablo Navarro](https://github.com/Pabloscode23) <sub>&#64;Pabloscode23</sub> | **26** | 25 | 0 | 0 | 0 |
@@ -1718,7 +1718,7 @@
 | 858 | [Ezequiel Anchia Vargas - eck1el Fullsta…](https://github.com/eck1el) <sub>&#64;eck1el</sub> | **12** | 8 | 2 | 0 | 0 |
 | 859 | [Brian Nelson Ulloa](https://github.com/bnelsonu) <sub>&#64;bnelsonu</sub> | **12** | 6 | 2 | 0 | 0 |
 | 860 | [Fran Jiménez Q.](https://github.com/FranJimenezQ) <sub>&#64;FranJimenezQ</sub> | **12** | 6 | 0 | 0 | 0 |
-| 861 | [Andres Castanaza](https://github.com/aplus89) <sub>&#64;aplus89</sub> | **12** | 3 | 1 | 0 | 0 |
+| 861 | [Andrés Castañaza](https://github.com/aplus89) <sub>&#64;aplus89</sub> | **12** | 3 | 1 | 0 | 0 |
 | 862 | [Alexis Villegas Torres](https://github.com/Alexisvt) <sub>&#64;Alexisvt</sub> | **12** | 1 | 9 | 0 | 1 |
 | 863 | [Marvin M.](https://github.com/mmonge) <sub>&#64;mmonge</sub> | **12** | 0 | 0 | 0 | 2 |
 | 864 | [Joshua Mata](https://github.com/joshuamataaraya) <sub>&#64;joshuamataaraya</sub> | **11** | 10 | 0 | 0 | 0 |

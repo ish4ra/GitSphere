@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/eliotfgn"><img src="https://avatars.githubusercontent.com/u/75739330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliotfgn"><b>Eliot FAGNON</b></a><br><sub>&#64;eliotfgn</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>59</b></td>
 <td align="right">73</td>
 <td><sub>Cotonou, Benin</sub></td>
 </tr>
@@ -815,7 +815,7 @@
 | 181 | [TOHIONON R. Fabrice](https://github.com/fabriscorol) <sub>&#64;fabriscorol</sub> | **12** | 11 | <sub>Cotonou - Bénin</sub> |
 | 182 | [Souraka HAMIDA](https://github.com/Souraka229) <sub>&#64;Souraka229</sub> | **11** | 106 | <sub>Cotonou, Benin</sub> |
 | 183 | [Raphael Avocegamou](https://github.com/Raphjacksun7) <sub>&#64;Raphjacksun7</sub> | **11** | 86 | <sub>Cotonou, Bénin</sub> |
-| 184 | [ADANDE Appolinaire](https://github.com/Appolinairee) <sub>&#64;Appolinairee</sub> | **11** | 69 | <sub>Benin:</sub> |
+| 184 | [ADANDE Appolinaire](https://github.com/Appolinairee) <sub>&#64;Appolinairee</sub> | **11** | 71 | <sub>Benin:</sub> |
 | 185 | [Emmanuel SOUWOUIN](https://github.com/EmmanuelNoel) <sub>&#64;EmmanuelNoel</sub> | **11** | 58 | <sub>Cotonou, Bénin</sub> |
 | 186 | [Esperant Gada](https://github.com/esperantgada) <sub>&#64;esperantgada</sub> | **11** | 49 | <sub>Cotonou, Benin</sub> |
 | 187 | [Loïc HACHEME](https://github.com/spencer2k19) <sub>&#64;spencer2k19</sub> | **11** | 42 | <sub>Cotonou Bénin</sub> |
@@ -869,7 +869,7 @@
 | 235 | [Fadel DAFIA](https://github.com/X-Spectrum) <sub>&#64;X-Spectrum</sub> | **9** | 2 | <sub>Abomey-Calavi, Benin</sub> |
 | 236 | [Hodonou Sounton](https://github.com/hsounton) <sub>&#64;hsounton</sub> | **8** | 303 | <sub>Abomey</sub> |
 | 237 | [Abdoul Anzize Daouda](https://github.com/Tryboy869) <sub>&#64;Tryboy869</sub> | **8** | 111 | <sub>Benin</sub> |
-| 238 | [Aina René Régis KIKI](https://github.com/chrisregis100) <sub>&#64;chrisregis100</sub> | **8** | 73 | <sub>Benin</sub> |
+| 238 | [Aina René Régis KIKI](https://github.com/chrisregis100) <sub>&#64;chrisregis100</sub> | **8** | 74 | <sub>Benin</sub> |
 | 239 | [Faithy.dev](https://github.com/Faithy-dev) <sub>&#64;Faithy-dev</sub> | **8** | 58 | <sub>Cotonou, Benin.</sub> |
 | 240 | [Vincent A.S TOSSOU](https://github.com/Vic-rider) <sub>&#64;Vic-rider</sub> | **8** | 56 | <sub>Cotonou/Benin</sub> |
 | 241 | [Dôdô](https://github.com/Megnidro) <sub>&#64;Megnidro</sub> | **8** | 49 | <sub>Cotonou, littoral Bénin</sub> |

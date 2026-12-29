@@ -1032,7 +1032,7 @@
 | 196 | [motwakel kola](https://github.com/MotwakilAbdalgadir) <sub>&#64;MotwakilAbdalgadir</sub> | **35** | 24 | 4 | 0 | 0 |
 | 197 | [MohamedAli099](https://github.com/ma0993526275) <sub>&#64;ma0993526275</sub> | **35** | 21 | 0 | 0 | 0 |
 | 198 | [Ayman Tarig](https://github.com/0xayman) <sub>&#64;0xayman</sub> | **34** | 26 | 3 | 0 | 0 |
-| 199 | [Hamza Banga](https://github.com/hamzoooz) <sub>&#64;hamzoooz</sub> | **33** | 23 | 0 | 0 | 0 |
+| 199 | [Hamza Banga](https://github.com/hamzoooz) <sub>&#64;hamzoooz</sub> | **34** | 23 | 0 | 0 | 0 |
 | 200 | [Bashar Muneer](https://github.com/basharmuneer2020-ops) <sub>&#64;basharmuneer2020-ops</sub> | **33** | 3 | 1 | 0 | 0 |
 | 201 | [Hazem Babiker](https://github.com/hazembabiker-2004) <sub>&#64;hazembabiker-2004</sub> | **32** | 27 | 0 | 0 | 1 |
 | 202 | [Remah Ramadan](https://github.com/Remah-data) <sub>&#64;Remah-data</sub> | **31** | 28 | 0 | 0 | 0 |
@@ -1049,14 +1049,14 @@
 | 213 | [M3D](https://github.com/M3D-249) <sub>&#64;M3D-249</sub> | **29** | 21 | 1 | 0 | 0 |
 | 214 | [Hassan Abdu Hassan](https://github.com/hassamanalytics) <sub>&#64;hassamanalytics</sub> | **28** | 22 | 0 | 0 | 1 |
 | 215 | [Abu Ali Muneeb](https://github.com/aboalimohamed776-maker) <sub>&#64;aboalimohamed776-maker</sub> | **28** | 21 | 0 | 0 | 1 |
-| 216 | [Abdelrahman Saeed Elhassan](https://github.com/abdosaeedelhassan) <sub>&#64;abdosaeedelhassan</sub> | **28** | 2 | 12 | 0 | 0 |
-| 217 | [Mohammed Almutasim](https://github.com/mutasimbalila) <sub>&#64;mutasimbalila</sub> | **27** | 27 | 0 | 0 | 0 |
-| 218 | [OxSama](https://github.com/OxSama) <sub>&#64;OxSama</sub> | **27** | 26 | 0 | 0 | 0 |
-| 219 | [Mohammed Nimear](https://github.com/mohammedNimear) <sub>&#64;mohammedNimear</sub> | **27** | 21 | 0 | 0 | 0 |
-| 220 | [fakhrisati](https://github.com/fakhrisati) <sub>&#64;fakhrisati</sub> | **26** | 25 | 0 | 0 | 0 |
-| 221 | [Mohamed Abubaker](https://github.com/Moha-yessir) <sub>&#64;Moha-yessir</sub> | **26** | 24 | 0 | 0 | 0 |
-| 222 | [Ali Hassan](https://github.com/dsxa0) <sub>&#64;dsxa0</sub> | **26** | 23 | 0 | 0 | 0 |
-| 223 | [Mohamed](https://github.com/mohamedmelsayed) <sub>&#64;mohamedmelsayed</sub> | **26** | 20 | 0 | 5 | 0 |
+| 216 | [Mohamed](https://github.com/mohamedmelsayed) <sub>&#64;mohamedmelsayed</sub> | **28** | 20 | 0 | 7 | 0 |
+| 217 | [Abdelrahman Saeed Elhassan](https://github.com/abdosaeedelhassan) <sub>&#64;abdosaeedelhassan</sub> | **28** | 2 | 12 | 0 | 0 |
+| 218 | [Mohammed Almutasim](https://github.com/mutasimbalila) <sub>&#64;mutasimbalila</sub> | **27** | 27 | 0 | 0 | 0 |
+| 219 | [OxSama](https://github.com/OxSama) <sub>&#64;OxSama</sub> | **27** | 26 | 0 | 0 | 0 |
+| 220 | [Mohammed Nimear](https://github.com/mohammedNimear) <sub>&#64;mohammedNimear</sub> | **27** | 21 | 0 | 0 | 0 |
+| 221 | [fakhrisati](https://github.com/fakhrisati) <sub>&#64;fakhrisati</sub> | **26** | 25 | 0 | 0 | 0 |
+| 222 | [Mohamed Abubaker](https://github.com/Moha-yessir) <sub>&#64;Moha-yessir</sub> | **26** | 24 | 0 | 0 | 0 |
+| 223 | [Ali Hassan](https://github.com/dsxa0) <sub>&#64;dsxa0</sub> | **26** | 23 | 0 | 0 | 0 |
 | 224 | [Kamel Eltalib](https://github.com/KamelEltalib) <sub>&#64;KamelEltalib</sub> | **26** | 20 | 0 | 0 | 0 |
 | 225 | [TENZITSO](https://github.com/mo7ammed7745-svg) <sub>&#64;mo7ammed7745-svg</sub> | **26** | 20 | 1 | 0 | 0 |
 | 226 | [هاشم](https://github.com/albyanabbas4-web) <sub>&#64;albyanabbas4-web</sub> | **26** | 17 | 0 | 0 | 1 |
@@ -1499,9 +1499,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **10** | #5 |
 | 🥈 | [Siddig Salahaldin](https://github.com/siddigsalahaldin) <sub>&#64;siddigsalahaldin</sub> | **8** | #203 |
-| 🥉 | [MutwakilX](https://github.com/Wadamzmail) <sub>&#64;Wadamzmail</sub> | **6** | #16 |
-| 4 | [Ali Alhashimi](https://github.com/alilibx) <sub>&#64;alilibx</sub> | **5** | #2 |
-| 5 | [Mohamed](https://github.com/mohamedmelsayed) <sub>&#64;mohamedmelsayed</sub> | **5** | #223 |
+| 🥉 | [Mohamed](https://github.com/mohamedmelsayed) <sub>&#64;mohamedmelsayed</sub> | **7** | #216 |
+| 4 | [MutwakilX](https://github.com/Wadamzmail) <sub>&#64;Wadamzmail</sub> | **6** | #16 |
+| 5 | [Ali Alhashimi](https://github.com/alilibx) <sub>&#64;alilibx</sub> | **5** | #2 |
 | 6 | [YOUSIF ANI](https://github.com/yousifyou) <sub>&#64;yousifyou</sub> | **3** | #228 |
 | 7 | [Abdalmonem Abdalrahem](https://github.com/Abdalmonem2002) <sub>&#64;Abdalmonem2002</sub> | **3** | #246 |
 | 8 | [Majzoub Al siddig](https://github.com/majzoub-alsiddig) <sub>&#64;majzoub-alsiddig</sub> | **2** | #30 |

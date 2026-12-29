@@ -353,16 +353,16 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/kikislater"><img src="https://avatars.githubusercontent.com/u/13238064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kikislater"><b>Sylvain POULAIN</b></a><br><sub>&#64;kikislater</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">122</td>
+<td><a href="https://github.com/jeshwan"><img src="https://avatars.githubusercontent.com/u/78091708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeshwan"><b>Jeshwan Khoodeeram</b></a><br><sub>&#64;jeshwan</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">2</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/jeshwan"><img src="https://avatars.githubusercontent.com/u/78091708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeshwan"><b>Jeshwan Khoodeeram</b></a><br><sub>&#64;jeshwan</sub></td>
+<td><a href="https://github.com/kikislater"><img src="https://avatars.githubusercontent.com/u/13238064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kikislater"><b>Sylvain POULAIN</b></a><br><sub>&#64;kikislater</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">2</td>
+<td align="right">122</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
@@ -815,7 +815,7 @@
 | 181 | [Zakiyyah Doomun Khan](https://github.com/zakizkhan) <sub>&#64;zakizkhan</sub> | **11** | 1 | <sub>Mauritius</sub> |
 | 182 | [Noel S Jacob](https://github.com/noelsj007) <sub>&#64;noelsj007</sub> | **10** | 46 | <sub>Curepipe Mauritius</sub> |
 | 183 | [Jordan Bienvenue](https://github.com/JordanBienvenue) <sub>&#64;JordanBienvenue</sub> | **10** | 38 | <sub>Trou D&#39;eau Douce , Mauritius</sub> |
-| 184 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **10** | 29 | <sub>Mauritius</sub> |
+| 184 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **10** | 30 | <sub>Mauritius</sub> |
 | 185 | [tangy.](https://github.com/mrugtangy) <sub>&#64;mrugtangy</sub> | **10** | 27 | <sub>Mauritius</sub> |
 | 186 | [Clement Kerneur](https://github.com/ClementKerneur) <sub>&#64;ClementKerneur</sub> | **10** | 26 | <sub>Mauritius</sub> |
 | 187 | [Nikhilesh Rao appadu](https://github.com/nikhileshRao) <sub>&#64;nikhileshRao</sub> | **10** | 24 | <sub>Mahebourg, Mauritius</sub> |
@@ -1472,10 +1472,10 @@
 | 814 | [Ismail](https://github.com/ismaiiil) <sub>&#64;ismaiiil</sub> | **0** | 30 | <sub>Mauritius</sub> |
 | 815 | [s2prod](https://github.com/s2prod) <sub>&#64;s2prod</sub> | **0** | 30 | <sub>Mauritius</sub> |
 | 816 | [Bilal](https://github.com/BilalMP) <sub>&#64;BilalMP</sub> | **0** | 29 | <sub>Mauritius</sub> |
-| 817 | [Hamza Shoukat](https://github.com/hamzashoukat94) <sub>&#64;hamzashoukat94</sub> | **0** | 29 | <sub>Port Louis, Mauritius</sub> |
-| 818 | [sarvam seetohul](https://github.com/sasatee) <sub>&#64;sasatee</sub> | **0** | 28 | <sub>Mauritius</sub> |
-| 819 | [altruisticode22amyaaz.au](https://github.com/amyaaz22) <sub>&#64;amyaaz22</sub> | **0** | 27 | <sub>Port-Louis, Mauritius</sub> |
-| 820 | [Guillaume Juste](https://github.com/GuiPro0408) <sub>&#64;GuiPro0408</sub> | **0** | 27 | <sub>Cap Malheureux, Mauritius</sub> |
+| 817 | [Guillaume Juste](https://github.com/GuiPro0408) <sub>&#64;GuiPro0408</sub> | **0** | 29 | <sub>Cap Malheureux, Mauritius</sub> |
+| 818 | [Hamza Shoukat](https://github.com/hamzashoukat94) <sub>&#64;hamzashoukat94</sub> | **0** | 29 | <sub>Port Louis, Mauritius</sub> |
+| 819 | [sarvam seetohul](https://github.com/sasatee) <sub>&#64;sasatee</sub> | **0** | 28 | <sub>Mauritius</sub> |
+| 820 | [altruisticode22amyaaz.au](https://github.com/amyaaz22) <sub>&#64;amyaaz22</sub> | **0** | 27 | <sub>Port-Louis, Mauritius</sub> |
 | 821 | [Chibuzor Moses Uzowuru](https://github.com/uzowurumauritius-rgb) <sub>&#64;uzowurumauritius-rgb</sub> | **0** | 27 | <sub>Pamplemousses, Mauritius</sub> |
 | 822 | [Valery Ambroise](https://github.com/vambroise) <sub>&#64;vambroise</sub> | **0** | 27 | <sub>Mauritius</sub> |
 | 823 | [NGUIDJOI BELL Alain Roger](https://github.com/nguidjoi) <sub>&#64;nguidjoi</sub> | **0** | 26 | <sub>Mauritius</sub> |

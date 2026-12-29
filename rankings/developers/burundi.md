@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/JovinMtl"><img src="https://avatars.githubusercontent.com/u/57398530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovinMtl"><b>Nsanzumukiza Thierry</b></a><br><sub>&#64;JovinMtl</sub></td>
-<td align="right"><b>366</b></td>
+<td align="right"><b>365</b></td>
 <td align="right">34</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
@@ -927,11 +927,11 @@
 | 285 | [Nick Baptiste](https://github.com/NickBa257) <sub>&#64;NickBa257</sub> | **1** | 14 | <sub>Burundi</sub> |
 | 286 | [ISABWE Béni Rayson](https://github.com/BeniRayson) <sub>&#64;BeniRayson</sub> | **1** | 11 | <sub>Nyakabiga - Mukaza - Bujumbura…</sub> |
 | 287 | [Ndagano](https://github.com/darcyndagano) <sub>&#64;darcyndagano</sub> | **1** | 11 | <sub>Bujumbura</sub> |
-| 288 | [MUGISHA Elvis](https://github.com/Mugishaelvi) <sub>&#64;Mugishaelvi</sub> | **1** | 10 | <sub>Burundi</sub> |
-| 289 | [archange](https://github.com/archangeNgabirano) <sub>&#64;archangeNgabirano</sub> | **1** | 9 | <sub>Burundi</sub> |
-| 290 | [Armedo](https://github.com/Armedo4453) <sub>&#64;Armedo4453</sub> | **1** | 9 | <sub>BUJUMBURA</sub> |
-| 291 | [Bienvenu NKURUNZIZA](https://github.com/Bienvenu9622) <sub>&#64;Bienvenu9622</sub> | **1** | 9 | <sub>Bujumbura Burundi</sub> |
-| 292 | [Olivier Mwamimwiza](https://github.com/mwamimwiza) <sub>&#64;mwamimwiza</sub> | **1** | 9 | <sub>Burundi</sub> |
+| 288 | [Bienvenu NKURUNZIZA](https://github.com/Bienvenu9622) <sub>&#64;Bienvenu9622</sub> | **1** | 10 | <sub>Bujumbura Burundi</sub> |
+| 289 | [MUGISHA Elvis](https://github.com/Mugishaelvi) <sub>&#64;Mugishaelvi</sub> | **1** | 10 | <sub>Burundi</sub> |
+| 290 | [Olivier Mwamimwiza](https://github.com/mwamimwiza) <sub>&#64;mwamimwiza</sub> | **1** | 10 | <sub>Burundi</sub> |
+| 291 | [archange](https://github.com/archangeNgabirano) <sub>&#64;archangeNgabirano</sub> | **1** | 9 | <sub>Burundi</sub> |
+| 292 | [Armedo](https://github.com/Armedo4453) <sub>&#64;Armedo4453</sub> | **1** | 9 | <sub>BUJUMBURA</sub> |
 | 293 | [Baptisten](https://github.com/Baptisten-Niyonku) <sub>&#64;Baptisten-Niyonku</sub> | **1** | 8 | <sub>Bujumbura-Burundi</sub> |
 | 294 | [Jean Mataro](https://github.com/Dangelot185) <sub>&#64;Dangelot185</sub> | **1** | 8 | <sub>BUJUMBURA-BURUNDI</sub> |
 | 295 | [SHADDAÏ First](https://github.com/FirDel67) <sub>&#64;FirDel67</sub> | **1** | 8 | <sub>Burundi</sub> |

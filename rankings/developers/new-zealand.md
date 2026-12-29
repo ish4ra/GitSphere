@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/your-ai-solution"><img src="https://avatars.githubusercontent.com/u/192407107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/your-ai-solution"><b>Dr. Ding Ning</b></a><br><sub>&#64;your-ai-solution</sub></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>363</b></td>
 <td align="right">7</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/gbmhunter"><img src="https://avatars.githubusercontent.com/u/2396869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gbmhunter"><b>Geoffrey Hunter</b></a><br><sub>&#64;gbmhunter</sub></td>
-<td align="right"><b>324</b></td>
+<td align="right"><b>323</b></td>
 <td align="right">103</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -734,8 +734,8 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Xiliang Chen](https://github.com/xlc) <sub>&#64;xlc</sub> | **279** | 116 | <sub>Auckland</sub> |
 | 102 | [Daniel Scott-Raynsford](https://github.com/PlagueHO) <sub>&#64;PlagueHO</sub> | **277** | 131 | <sub>Auckland, New Zealand</sub> |
-| 103 | [Josh King](https://github.com/Windos) <sub>&#64;Windos</sub> | **275** | 63 | <sub>New Zealand</sub> |
-| 104 | [Chan Meng](https://github.com/ChanMeng666) <sub>&#64;ChanMeng666</sub> | **273** | 92 | <sub>New Zealand</sub> |
+| 103 | [Chan Meng](https://github.com/ChanMeng666) <sub>&#64;ChanMeng666</sub> | **276** | 92 | <sub>New Zealand</sub> |
+| 104 | [Josh King](https://github.com/Windos) <sub>&#64;Windos</sub> | **275** | 63 | <sub>New Zealand</sub> |
 | 105 | [Schell Carl Scivally](https://github.com/schell) <sub>&#64;schell</sub> | **269** | 266 | <sub>Nelson, New Zealand</sub> |
 | 106 | [Chelsea Farley](https://github.com/chelseafarley) <sub>&#64;chelseafarley</sub> | **260** | 158 | <sub>Auckland</sub> |
 | 107 | [Adam Clark](https://github.com/saddam213) <sub>&#64;saddam213</sub> | **258** | 14 | <sub>New Zealand</sub> |
@@ -1009,7 +1009,7 @@
 | 367 | [Thomas Zhou](https://github.com/changchang) <sub>&#64;changchang</sub> | **88** | 20 | <sub>Auckland, New Zealand</sub> |
 | 368 | [Diego Maximiliano](https://github.com/diemax) <sub>&#64;diemax</sub> | **88** | 14 | <sub>New Zealand</sub> |
 | 369 | [Shane Holloman](https://github.com/shaneholloman) <sub>&#64;shaneholloman</sub> | **87** | 2,807 | <sub>Wellington, NZ</sub> |
-| 370 | [Jessica Hamilton](https://github.com/jessicah) <sub>&#64;jessicah</sub> | **87** | 198 | <sub>New Zealand</sub> |
+| 370 | [Jessica Hamilton](https://github.com/jessicah) <sub>&#64;jessicah</sub> | **87** | 199 | <sub>New Zealand</sub> |
 | 371 | [Shivan Sivakumaran](https://github.com/shivan-s) <sub>&#64;shivan-s</sub> | **87** | 73 | <sub>New Zealand</sub> |
 | 372 | [Heitor Murilo Gomes](https://github.com/hmgomes) <sub>&#64;hmgomes</sub> | **87** | 23 | <sub>New Zealand</sub> |
 | 373 | [Hartej Bassan](https://github.com/harbassan) <sub>&#64;harbassan</sub> | **87** | 19 | <sub>New Zealand</sub> |
@@ -1364,7 +1364,7 @@
 | 714 | [John Andrews](https://github.com/revenz) <sub>&#64;revenz</sub> | **47** | 14 | <sub>New Zealand</sub> |
 | 715 | [Kian Hibe](https://github.com/KenAmaya) <sub>&#64;KenAmaya</sub> | **47** | 9 | <sub>Auckland, New Zealand</sub> |
 | 716 | [Roger Barraud](https://github.com/rbarraud) <sub>&#64;rbarraud</sub> | **46** | 1,559 | <sub>Up a Mountain, of course - just…</sub> |
-| 717 | [Michael](https://github.com/UXVirtual) <sub>&#64;UXVirtual</sub> | **46** | 160 | <sub>Auckland, New Zealand</sub> |
+| 717 | [Michael](https://github.com/UXVirtual) <sub>&#64;UXVirtual</sub> | **46** | 161 | <sub>Auckland, New Zealand</sub> |
 | 718 | [Joseph Quested](https://github.com/josephquested) <sub>&#64;josephquested</sub> | **46** | 142 | <sub>New Zealand</sub> |
 | 719 | [James Macfie](https://github.com/jamesmacfie) <sub>&#64;jamesmacfie</sub> | **46** | 129 | <sub>Featherston, New Zealand</sub> |
 | 720 | [Jamie](https://github.com/JJJollyjim) <sub>&#64;JJJollyjim</sub> | **46** | 118 | <sub>Wellington, New Zealand</sub> |
@@ -1464,34 +1464,34 @@
 | 806 | [Jonathan Clark](https://github.com/jonny12375) <sub>&#64;jonny12375</sub> | **42** | 6 | <sub>Auckland, New Zealand</sub> |
 | 807 | [Ga Hing Woo (Jiaxing Hu)](https://github.com/gahingwoo) <sub>&#64;gahingwoo</sub> | **42** | 0 | <sub>Auckland, NZ</sub> |
 | 808 | [Jake The Rabbit](https://github.com/JakeTheRabbit) <sub>&#64;JakeTheRabbit</sub> | **42** | 0 | <sub>NZ</sub> |
-| 809 | [Josh Lloyd](https://github.com/nevercast) <sub>&#64;nevercast</sub> | **41** | 164 | <sub>New Zealand</sub> |
-| 810 | [Jared Neems](https://github.com/veratechnz) <sub>&#64;veratechnz</sub> | **41** | 151 | <sub>New Zealand</sub> |
-| 811 | [BohwaZ](https://github.com/bohwaz) <sub>&#64;bohwaz</sub> | **41** | 113 | <sub>Auckland</sub> |
-| 812 | [Isaac Kearse](https://github.com/isaac) <sub>&#64;isaac</sub> | **41** | 84 | <sub>New Zealand</sub> |
-| 813 | [Ajanaku Temitope](https://github.com/Gracetemitope) <sub>&#64;Gracetemitope</sub> | **41** | 63 | <sub>Hamilton, Waikato, New Zealand</sub> |
-| 814 | [Clooooode](https://github.com/jackey8616) <sub>&#64;jackey8616</sub> | **41** | 60 | <sub>New Zealand</sub> |
-| 815 | [Chiri Vulpes](https://github.com/ChiriVulpes) <sub>&#64;ChiriVulpes</sub> | **41** | 49 | <sub>New Zealand</sub> |
-| 816 | [Serge Radinovich](https://github.com/sergerad) <sub>&#64;sergerad</sub> | **41** | 49 | <sub>New Zealand</sub> |
-| 817 | [Tom Elliott](https://github.com/tmelliott) <sub>&#64;tmelliott</sub> | **41** | 49 | <sub>Auckland, New Zealand</sub> |
-| 818 | [Dacre](https://github.com/dacre-denny) <sub>&#64;dacre-denny</sub> | **41** | 45 | <sub>New Zealand</sub> |
-| 819 | [Michael Corcoran](https://github.com/tracernz) <sub>&#64;tracernz</sub> | **41** | 38 | <sub>New Zealand</sub> |
-| 820 | [Caique Caleiro](https://github.com/caiquecaleiro) <sub>&#64;caiquecaleiro</sub> | **41** | 37 | <sub>New Zealand</sub> |
-| 821 | [Kyle Wetton](https://github.com/kylewetton) <sub>&#64;kylewetton</sub> | **41** | 37 | <sub>Auckland, New Zealand</sub> |
-| 822 | [Anna Fergusson](https://github.com/annafergusson) <sub>&#64;annafergusson</sub> | **41** | 32 | <sub>New Zealand</sub> |
-| 823 | [Chris Cormack](https://github.com/ranginui) <sub>&#64;ranginui</sub> | **41** | 29 | <sub>Wellington, New Zealand</sub> |
-| 824 | [Ben Jones](https://github.com/sumnerboy12) <sub>&#64;sumnerboy12</sub> | **41** | 27 | <sub>New Zealand</sub> |
-| 825 | [Mike Voets](https://github.com/mikevoets) <sub>&#64;mikevoets</sub> | **41** | 25 | <sub>Wellington, New Zealand</sub> |
-| 826 | [rob42](https://github.com/rob42) <sub>&#64;rob42</sub> | **41** | 24 | <sub>NZ</sub> |
-| 827 | [Bill Forster](https://github.com/billforsternz) <sub>&#64;billforsternz</sub> | **41** | 18 | <sub>Wellington, New Zealand</sub> |
-| 828 | [Tom Eastman](https://github.com/tveastman) <sub>&#64;tveastman</sub> | **41** | 15 | <sub>Wellington, New Zealand</sub> |
-| 829 | [Carl Mönnig](https://github.com/carlmon) <sub>&#64;carlmon</sub> | **41** | 14 | <sub>Auckland, New Zealand</sub> |
-| 830 | [Bonsung Koo](https://github.com/b0nsun9) <sub>&#64;b0nsun9</sub> | **41** | 12 | <sub>Wellington, New Zealand</sub> |
-| 831 | [Allen Liu](https://github.com/liuxd) <sub>&#64;liuxd</sub> | **41** | 9 | <sub>Auckland, New Zealand</sub> |
-| 832 | [Jan-Yves Ruzicka](https://github.com/jyruzicka) <sub>&#64;jyruzicka</sub> | **41** | 8 | <sub>New Zealand</sub> |
-| 833 | [Harkanwal](https://github.com/harkanwals) <sub>&#64;harkanwals</sub> | **41** | 2 | <sub>Auckland, New Zealand</sub> |
-| 834 | [Myles](https://github.com/mylesthedev) <sub>&#64;mylesthedev</sub> | **41** | 0 | <sub>New Zealand</sub> |
-| 835 | [Eaden McKee](https://github.com/eadz) <sub>&#64;eadz</sub> | **40** | 225 | <sub>New Zealand / Global</sub> |
-| 836 | [Craig Smith](https://github.com/phpsa) <sub>&#64;phpsa</sub> | **40** | 200 | <sub>Christchurch New Zealand</sub> |
+| 809 | [Jared Neems](https://github.com/veratechnz) <sub>&#64;veratechnz</sub> | **41** | 151 | <sub>New Zealand</sub> |
+| 810 | [BohwaZ](https://github.com/bohwaz) <sub>&#64;bohwaz</sub> | **41** | 113 | <sub>Auckland</sub> |
+| 811 | [Isaac Kearse](https://github.com/isaac) <sub>&#64;isaac</sub> | **41** | 84 | <sub>New Zealand</sub> |
+| 812 | [Ajanaku Temitope](https://github.com/Gracetemitope) <sub>&#64;Gracetemitope</sub> | **41** | 63 | <sub>Hamilton, Waikato, New Zealand</sub> |
+| 813 | [Clooooode](https://github.com/jackey8616) <sub>&#64;jackey8616</sub> | **41** | 60 | <sub>New Zealand</sub> |
+| 814 | [Chiri Vulpes](https://github.com/ChiriVulpes) <sub>&#64;ChiriVulpes</sub> | **41** | 49 | <sub>New Zealand</sub> |
+| 815 | [Serge Radinovich](https://github.com/sergerad) <sub>&#64;sergerad</sub> | **41** | 49 | <sub>New Zealand</sub> |
+| 816 | [Tom Elliott](https://github.com/tmelliott) <sub>&#64;tmelliott</sub> | **41** | 49 | <sub>Auckland, New Zealand</sub> |
+| 817 | [Dacre](https://github.com/dacre-denny) <sub>&#64;dacre-denny</sub> | **41** | 45 | <sub>New Zealand</sub> |
+| 818 | [Michael Corcoran](https://github.com/tracernz) <sub>&#64;tracernz</sub> | **41** | 38 | <sub>New Zealand</sub> |
+| 819 | [Caique Caleiro](https://github.com/caiquecaleiro) <sub>&#64;caiquecaleiro</sub> | **41** | 37 | <sub>New Zealand</sub> |
+| 820 | [Kyle Wetton](https://github.com/kylewetton) <sub>&#64;kylewetton</sub> | **41** | 37 | <sub>Auckland, New Zealand</sub> |
+| 821 | [Anna Fergusson](https://github.com/annafergusson) <sub>&#64;annafergusson</sub> | **41** | 32 | <sub>New Zealand</sub> |
+| 822 | [Chris Cormack](https://github.com/ranginui) <sub>&#64;ranginui</sub> | **41** | 29 | <sub>Wellington, New Zealand</sub> |
+| 823 | [Ben Jones](https://github.com/sumnerboy12) <sub>&#64;sumnerboy12</sub> | **41** | 27 | <sub>New Zealand</sub> |
+| 824 | [Mike Voets](https://github.com/mikevoets) <sub>&#64;mikevoets</sub> | **41** | 25 | <sub>Wellington, New Zealand</sub> |
+| 825 | [rob42](https://github.com/rob42) <sub>&#64;rob42</sub> | **41** | 24 | <sub>NZ</sub> |
+| 826 | [Bill Forster](https://github.com/billforsternz) <sub>&#64;billforsternz</sub> | **41** | 18 | <sub>Wellington, New Zealand</sub> |
+| 827 | [Tom Eastman](https://github.com/tveastman) <sub>&#64;tveastman</sub> | **41** | 15 | <sub>Wellington, New Zealand</sub> |
+| 828 | [Carl Mönnig](https://github.com/carlmon) <sub>&#64;carlmon</sub> | **41** | 14 | <sub>Auckland, New Zealand</sub> |
+| 829 | [Bonsung Koo](https://github.com/b0nsun9) <sub>&#64;b0nsun9</sub> | **41** | 12 | <sub>Wellington, New Zealand</sub> |
+| 830 | [Allen Liu](https://github.com/liuxd) <sub>&#64;liuxd</sub> | **41** | 9 | <sub>Auckland, New Zealand</sub> |
+| 831 | [Jan-Yves Ruzicka](https://github.com/jyruzicka) <sub>&#64;jyruzicka</sub> | **41** | 8 | <sub>New Zealand</sub> |
+| 832 | [Harkanwal](https://github.com/harkanwals) <sub>&#64;harkanwals</sub> | **41** | 2 | <sub>Auckland, New Zealand</sub> |
+| 833 | [Myles](https://github.com/mylesthedev) <sub>&#64;mylesthedev</sub> | **41** | 0 | <sub>New Zealand</sub> |
+| 834 | [Eaden McKee](https://github.com/eadz) <sub>&#64;eadz</sub> | **40** | 225 | <sub>New Zealand / Global</sub> |
+| 835 | [Craig Smith](https://github.com/phpsa) <sub>&#64;phpsa</sub> | **40** | 200 | <sub>Christchurch New Zealand</sub> |
+| 836 | [Josh Lloyd](https://github.com/nevercast) <sub>&#64;nevercast</sub> | **40** | 163 | <sub>New Zealand</sub> |
 | 837 | [Paul Nicholls](https://github.com/pauln) <sub>&#64;pauln</sub> | **40** | 118 | <sub>Christchurch, New Zealand</sub> |
 | 838 | [Matthew Hartstonge](https://github.com/matthewhartstonge) <sub>&#64;matthewhartstonge</sub> | **40** | 76 | <sub>Christchurch, New Zealand</sub> |
 | 839 | [Ben Tillman](https://github.com/altwarp) <sub>&#64;altwarp</sub> | **40** | 74 | <sub>New Zealand</sub> |

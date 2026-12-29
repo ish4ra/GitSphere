@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/GreatLakesEnergy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GreatLakesEnergy/Mysql-to-influxdb"><b>GreatLakesEnergy/Mysql-to-influxdb</b></a><br><sub>Quick hack to get data from MySQL into influx db to display with Graphite and Grafana.</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">23</td>
+<td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -493,59 +493,59 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/WoComtoQC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WoComtoQC/wocomtoqc.github.io"><b>WoComtoQC/wocomtoqc.github.io</b></a><br><sub>Code for the website of the Workshop on &#39;Workshop on Computational Topology &amp; Quantum Computing&#39; (WoComToQC).</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">2</td>
-<td>SCSS</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><img src="https://github.com/Edouard144.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edouard144/system-prime"><b>Edouard144/system-prime</b></a><br><sub>My Portfolio</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/divinecharlotte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divinecharlotte/divnecharlotte.github.io"><b>divinecharlotte/divnecharlotte.github.io</b></a><br><sub>This is project to make a website that displays information about the event such as event description, time &amp; dates the…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/iAmNsengi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iAmNsengi/regexcraft"><b>iAmNsengi/regexcraft</b></a><br><sub>npm package as a utility class for building regular expressions.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/elpacificmb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elpacificmb/alx-low_level_programming"><b>elpacificmb/alx-low&#95;level&#95;programming</b></a><br><sub>0x00. C - Hello, World</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">38</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Yann-J.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yann-J/n8n-nodes-browser"><b>Yann-J/n8n-nodes-browser</b></a></td>
 <td align="right"><b>22</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/descholar-ceo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/descholar-ceo/boiler"><b>descholar-ceo/boiler</b></a> <sub>archived</sub><br><sub>boiler is an application that helps you to generate a project&#39;s boilerplate very easily. You don&#39;t need to waste your f…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/pacifiquem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacifiquem/lin"><b>pacifiquem/lin</b></a><br><sub>Manage terminal session commands with an ease!</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/WoComtoQC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WoComtoQC/wocomtoqc.github.io"><b>WoComtoQC/wocomtoqc.github.io</b></a><br><sub>Code for the website of the Workshop on &#39;Workshop on Computational Topology &amp; Quantum Computing&#39; (WoComToQC).</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">2</td>
+<td>SCSS</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -743,10 +743,10 @@
 | No language detected | 2 | ▌ | 215 | #15 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
 | Go | 2 | ▌ | 99 | #26 <a href="https://github.com/pacifiquem/awesome-go">pacifiquem/awesome-go</a> |
 | C++ | 2 | ▌ | 85 | #29 <a href="https://github.com/pacifiquem/awesome-algorithms">pacifiquem/awesome-algorithms</a> |
-| C | 2 | ▌ | 44 | #72 <a href="https://github.com/elpacificmb/alx-low_level_programming">elpacificmb/alx-low&#95;level&#95;programming</a> |
+| C | 2 | ▌ | 44 | #71 <a href="https://github.com/elpacificmb/alx-low_level_programming">elpacificmb/alx-low&#95;level&#95;programming</a> |
 | Jupyter Notebook | 1 | ▎ | 23 | #66 <a href="https://github.com/heyaudace/ml-bias-fairness">heyaudace/ml-bias-fairness</a> |
-| SCSS | 1 | ▎ | 23 | #68 <a href="https://github.com/WoComtoQC/wocomtoqc.github.io">WoComtoQC/wocomtoqc.github.io</a> |
 | CSS | 1 | ▎ | 22 | #80 <a href="https://github.com/divinecharlotte/portifolio-setup">divinecharlotte/portifolio-setup</a> |
+| SCSS | 1 | ▎ | 22 | #75 <a href="https://github.com/WoComtoQC/wocomtoqc.github.io">WoComtoQC/wocomtoqc.github.io</a> |
 | Java | 1 | ▎ | 20 | #87 <a href="https://github.com/jazzybruno/Spring-Boot-Template">jazzybruno/Spring-Boot-Template</a> |
 | Swift | 1 | ▎ | 20 | #90 <a href="https://github.com/heloise-dot/waterapi">heloise-dot/waterapi</a> |
 | Shell | 1 | ▎ | 19 | #97 <a href="https://github.com/Alicade123/Linux---Shell---Scripting">Alicade123/Linux---Shell---Scripting</a> |

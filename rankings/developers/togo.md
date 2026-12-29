@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/GhostEsso"><img src="https://avatars.githubusercontent.com/u/114746721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GhostEsso"><b>Essohanam TAMBANA</b></a><br><sub>&#64;GhostEsso</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">78</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/Marshall-IronSide"><img src="https://avatars.githubusercontent.com/u/105242762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marshall-IronSide"><b>IronSide</b></a><br><sub>&#64;Marshall-IronSide</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">40</td>
+<td><sub>Lomé-TOGO</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/YvesleCurseur"><img src="https://avatars.githubusercontent.com/u/88373470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YvesleCurseur"><b>Fulbert Pognon</b></a><br><sub>&#64;YvesleCurseur</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">18</td>
 <td><sub>Lomé, TOGO</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/tchagau"><img src="https://avatars.githubusercontent.com/u/55589138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchagau"><b>Anges-Gauthier TCHALIM</b></a><br><sub>&#64;tchagau</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">10</td>
 <td><sub>Lomé-Togo</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/morrisdukuly"><img src="https://avatars.githubusercontent.com/u/73035357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morrisdukuly"><b>Blest DUKULY</b></a><br><sub>&#64;morrisdukuly</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">9</td>
-<td><sub>lome togo</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,12 +732,12 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [bibouh](https://github.com/bibouh) <sub>&#64;bibouh</sub> | **16** | 3 | <sub>lome togo</sub> |
-| 102 | [Selom Yawovi KOUGBAHOUE](https://github.com/TechBySelom) <sub>&#64;TechBySelom</sub> | **16** | 1 | <sub>Lomé Togo</sub> |
-| 103 | [Gounténi Dambé TCHIMBIANDJA](https://github.com/syk1k) <sub>&#64;syk1k</sub> | **15** | 104 | <sub>Lomé, TOGO</sub> |
-| 104 | [Edmond](https://github.com/1Edmond) <sub>&#64;1Edmond</sub> | **15** | 46 | <sub>TOGO</sub> |
-| 105 | [jean de dieu](https://github.com/johnOfGod33) <sub>&#64;johnOfGod33</sub> | **15** | 45 | <sub>Togo</sub> |
-| 106 | [IronSide](https://github.com/Marshall-IronSide) <sub>&#64;Marshall-IronSide</sub> | **15** | 39 | <sub>Lomé-TOGO</sub> |
+| 101 | [Blest DUKULY](https://github.com/morrisdukuly) <sub>&#64;morrisdukuly</sub> | **16** | 9 | <sub>lome togo</sub> |
+| 102 | [bibouh](https://github.com/bibouh) <sub>&#64;bibouh</sub> | **16** | 3 | <sub>lome togo</sub> |
+| 103 | [Selom Yawovi KOUGBAHOUE](https://github.com/TechBySelom) <sub>&#64;TechBySelom</sub> | **16** | 1 | <sub>Lomé Togo</sub> |
+| 104 | [Gounténi Dambé TCHIMBIANDJA](https://github.com/syk1k) <sub>&#64;syk1k</sub> | **15** | 104 | <sub>Lomé, TOGO</sub> |
+| 105 | [Edmond](https://github.com/1Edmond) <sub>&#64;1Edmond</sub> | **15** | 46 | <sub>TOGO</sub> |
+| 106 | [jean de dieu](https://github.com/johnOfGod33) <sub>&#64;johnOfGod33</sub> | **15** | 45 | <sub>Togo</sub> |
 | 107 | [Dav Kotokou](https://github.com/Kotokou) <sub>&#64;Kotokou</sub> | **15** | 21 | <sub>Lomé, TOGO</sub> |
 | 108 | [ᴀʙᴅᴏᴜ-ᴊᴀʙᴀʀ MIKAILOU](https://github.com/Abdou-Jabar) <sub>&#64;Abdou-Jabar</sub> | **15** | 19 | <sub>Togo</sub> |
 | 109 | [Moukitat LASSISI](https://github.com/Moukitat) <sub>&#64;Moukitat</sub> | **15** | 18 | <sub>Lomé,Togo</sub> |
@@ -1673,7 +1673,7 @@
 | Lomé - Togo | 42 | █ | #56 <a href="https://github.com/lamiye19">&#64;lamiye19</a> |
 | Lomé Togo | 30 | ▊ | #33 <a href="https://github.com/adaniy">&#64;adaniy</a> |
 | Kara | 16 | ▍ | #79 <a href="https://github.com/henocn">&#64;henocn</a> |
-| Lome Togo | 14 | ▍ | #100 <a href="https://github.com/morrisdukuly">&#64;morrisdukuly</a> |
+| Lome Togo | 14 | ▍ | #101 <a href="https://github.com/morrisdukuly">&#64;morrisdukuly</a> |
 | Togo-Lomé | 12 | ▎ | #82 <a href="https://github.com/Moubarakdev">&#64;Moubarakdev</a> |
 | Sokodé | 5 | ▏ | #360 <a href="https://github.com/mbaroland">&#64;mbaroland</a> |
 | Tsévié | 4 | ▏ | #338 <a href="https://github.com/urbainBalogou">&#64;urbainBalogou</a> |

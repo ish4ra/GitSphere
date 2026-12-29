@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/ZIDAN44"><img src="https://avatars.githubusercontent.com/u/47697066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZIDAN44"><b>Zinadin Zidan</b></a><br><sub>&#64;ZIDAN44 · 230 followers</sub></td>
+<td align="right"><b>4,698</b></td>
+<td align="right">4,573</td>
+<td align="right">98</td>
+<td align="right">0</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/aftabfarhanarko"><img src="https://avatars.githubusercontent.com/u/180214117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aftabfarhanarko"><b>Aftab Farhan Arko</b></a><br><sub>&#64;aftabfarhanarko · 8 followers</sub></td>
 <td align="right"><b>4,573</b></td>
 <td align="right">4,460</td>
@@ -160,22 +169,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/MD-Mushfiqur123"><img src="https://avatars.githubusercontent.com/u/206438734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MD-Mushfiqur123"><b>Md Mushfiqur Rahim</b></a><br><sub>&#64;MD-Mushfiqur123 · 58 followers</sub></td>
 <td align="right"><b>4,326</b></td>
 <td align="right">3,356</td>
 <td align="right">769</td>
 <td align="right">4</td>
 <td align="right">76</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/ZIDAN44"><img src="https://avatars.githubusercontent.com/u/47697066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZIDAN44"><b>Zinadin Zidan</b></a><br><sub>&#64;ZIDAN44 · 228 followers</sub></td>
-<td align="right"><b>4,317</b></td>
-<td align="right">4,199</td>
-<td align="right">92</td>
-<td align="right">0</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -845,9 +845,9 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/DhimanTarafdar"><img src="https://avatars.githubusercontent.com/u/191704161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DhimanTarafdar"><b>DHIMAN TARAFDAR</b></a><br><sub>&#64;DhimanTarafdar · 242 followers</sub></td>
-<td align="right"><b>1,488</b></td>
-<td align="right">1,381</td>
+<td><a href="https://github.com/DhimanTarafdar"><img src="https://avatars.githubusercontent.com/u/191704161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DhimanTarafdar"><b>DHIMAN TARAFDAR</b></a><br><sub>&#64;DhimanTarafdar · 235 followers</sub></td>
+<td align="right"><b>1,485</b></td>
+<td align="right">1,379</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -1104,13 +1104,13 @@
 | 260 | [Mahfuj Alam](https://github.com/mahfujalam1) <sub>&#64;mahfujalam1</sub> | **603** | 579 | 3 | 0 | 0 |
 | 261 | [Not Nahid](https://github.com/NotNahid) <sub>&#64;NotNahid</sub> | **603** | 538 | 5 | 0 | 2 |
 | 262 | [Naymul Islam](https://github.com/ai-naymul) <sub>&#64;ai-naymul</sub> | **602** | 496 | 22 | 0 | 64 |
-| 263 | [Safayet Hossan Safin](https://github.com/safin33221) <sub>&#64;safin33221</sub> | **600** | 540 | 21 | 0 | 0 |
-| 264 | [Md Arif Ahammed Reza](https://github.com/mdarifahammedreza) <sub>&#64;mdarifahammedreza</sub> | **597** | 513 | 57 | 0 | 1 |
-| 265 | [Ratul Hasan Ruhan](https://github.com/ratulhasanruhan) <sub>&#64;ratulhasanruhan</sub> | **596** | 543 | 22 | 2 | 2 |
-| 266 | [Anisur Rahman](https://github.com/anisur2805) <sub>&#64;anisur2805</sub> | **595** | 440 | 54 | 0 | 66 |
-| 267 | [MD Rakeeb Hasan](https://github.com/rakeebhasan09) <sub>&#64;rakeebhasan09</sub> | **594** | 538 | 1 | 0 | 0 |
-| 268 | [Mohammad Faisal](https://github.com/Mohammad-Faisal) <sub>&#64;Mohammad-Faisal</sub> | **592** | 527 | 56 | 0 | 9 |
-| 269 | [Shirshen Shuvro](https://github.com/shu-vro) <sub>&#64;shu-vro</sub> | **588** | 536 | 16 | 1 | 20 |
+| 263 | [Shirshen Shuvro](https://github.com/shu-vro) <sub>&#64;shu-vro</sub> | **601** | 547 | 16 | 1 | 20 |
+| 264 | [Safayet Hossan Safin](https://github.com/safin33221) <sub>&#64;safin33221</sub> | **600** | 540 | 21 | 0 | 0 |
+| 265 | [Md Arif Ahammed Reza](https://github.com/mdarifahammedreza) <sub>&#64;mdarifahammedreza</sub> | **597** | 513 | 57 | 0 | 1 |
+| 266 | [Ratul Hasan Ruhan](https://github.com/ratulhasanruhan) <sub>&#64;ratulhasanruhan</sub> | **596** | 543 | 22 | 2 | 2 |
+| 267 | [Anisur Rahman](https://github.com/anisur2805) <sub>&#64;anisur2805</sub> | **595** | 440 | 54 | 0 | 66 |
+| 268 | [MD Rakeeb Hasan](https://github.com/rakeebhasan09) <sub>&#64;rakeebhasan09</sub> | **594** | 538 | 1 | 0 | 0 |
+| 269 | [Mohammad Faisal](https://github.com/Mohammad-Faisal) <sub>&#64;Mohammad-Faisal</sub> | **592** | 527 | 56 | 0 | 9 |
 | 270 | [Monir Hossain](https://github.com/monir6163) <sub>&#64;monir6163</sub> | **587** | 562 | 0 | 0 | 1 |
 | 271 | [Sohel Islam Imran](https://github.com/SohelIslamImran) <sub>&#64;SohelIslamImran</sub> | **587** | 516 | 66 | 1 | 2 |
 | 272 | [Md.Salahuddin Asad](https://github.com/Dev-msasad) <sub>&#64;Dev-msasad</sub> | **580** | 516 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,379 of 2,495 discovered developers (1,116 awaiting measurement).
+- **Measured:** 1,379 of 2,500 discovered developers (1,121 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 172 in round 2.

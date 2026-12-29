@@ -341,6 +341,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/FiredMosquito831"><img src="https://avatars.githubusercontent.com/u/79049343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FiredMosquito831"><b>FiredMosquito831</b></a><br><sub>&#64;FiredMosquito831 · 22 followers</sub></td>
+<td align="right"><b>3,376</b></td>
+<td align="right">2,214</td>
+<td align="right">1,056</td>
+<td align="right">0</td>
+<td align="right">24</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/rif"><img src="https://avatars.githubusercontent.com/u/461577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rif"><b>Radu Ioan Fericean</b></a><br><sub>&#64;rif · 68 followers</sub></td>
 <td align="right"><b>3,307</b></td>
 <td align="right">778</td>
@@ -349,7 +358,7 @@
 <td align="right">470</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/saitatter"><img src="https://avatars.githubusercontent.com/u/17796541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saitatter"><b>SaiTatter</b></a><br><sub>&#64;saitatter · 4 followers</sub></td>
 <td align="right"><b>3,234</b></td>
 <td align="right">3,020</td>
@@ -358,7 +367,7 @@
 <td align="right">65</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Franklindot04"><img src="https://avatars.githubusercontent.com/u/244808567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Franklindot04"><b>Ajero Franklin</b></a><br><sub>&#64;Franklindot04 · 132 followers</sub></td>
 <td align="right"><b>3,234</b></td>
 <td align="right">2,177</td>
@@ -367,22 +376,13 @@
 <td align="right">210</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/liviuepure"><img src="https://avatars.githubusercontent.com/u/154281278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liviuepure"><b>Liviu Epure</b></a><br><sub>&#64;liviuepure · 143 followers</sub></td>
 <td align="right"><b>3,168</b></td>
 <td align="right">3,141</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/FiredMosquito831"><img src="https://avatars.githubusercontent.com/u/79049343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FiredMosquito831"><b>FiredMosquito831</b></a><br><sub>&#64;FiredMosquito831 · 21 followers</sub></td>
-<td align="right"><b>2,971</b></td>
-<td align="right">1,902</td>
-<td align="right">962</td>
-<td align="right">0</td>
-<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/robertnisipeanu"><img src="https://avatars.githubusercontent.com/u/16354517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertnisipeanu"><b>Robert Nisipeanu</b></a><br><sub>&#64;robertnisipeanu · 350 followers</sub></td>
+<td><a href="https://github.com/robertnisipeanu"><img src="https://avatars.githubusercontent.com/u/16354517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertnisipeanu"><b>Robert Nisipeanu</b></a><br><sub>&#64;robertnisipeanu · 355 followers</sub></td>
 <td align="right"><b>2,480</b></td>
 <td align="right">1,853</td>
 <td align="right">576</td>
@@ -854,7 +854,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/NevermindNilas"><img src="https://avatars.githubusercontent.com/u/128264457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NevermindNilas"><b>Nilas</b></a><br><sub>&#64;NevermindNilas · 51 followers</sub></td>
+<td><a href="https://github.com/NevermindNilas"><img src="https://avatars.githubusercontent.com/u/128264457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NevermindNilas"><b>Nilas</b></a><br><sub>&#64;NevermindNilas · 52 followers</sub></td>
 <td align="right"><b>1,521</b></td>
 <td align="right">1,386</td>
 <td align="right">79</td>
@@ -1886,7 +1886,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Radu Ioan Fericean](https://github.com/rif) <sub>&#64;rif</sub> | **1,296** | #36 |
+| 🥇 | [Radu Ioan Fericean](https://github.com/rif) <sub>&#64;rif</sub> | **1,296** | #37 |
 | 🥈 | [Paul Nechifor](https://github.com/paul-nechifor) <sub>&#64;paul-nechifor</sub> | **848** | #49 |
 | 🥉 | [Genan Omer](https://github.com/genan2003) <sub>&#64;genan2003</sub> | **641** | #125 |
 | 4 | [Andrei Ciobanu](https://github.com/yottta) <sub>&#64;yottta</sub> | **624** | #107 |

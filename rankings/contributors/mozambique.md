@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/itsgaspr"><img src="https://avatars.githubusercontent.com/u/145218296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsgaspr"><b>Gaspar Mario Chichava</b></a><br><sub>&#64;itsgaspr · 28 followers</sub></td>
+<td><a href="https://github.com/itsgaspr"><img src="https://avatars.githubusercontent.com/u/145218296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsgaspr"><b>Gaspar Mario Chichava</b></a><br><sub>&#64;itsgaspr · 27 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">373</td>
 <td align="right">2</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmahota"><b>Guimaraes Mahota Jr.</b></a><br><sub>&#64;gmahota · 314 followers</sub></td>
+<td><a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmahota"><b>Guimaraes Mahota Jr.</b></a><br><sub>&#64;gmahota · 317 followers</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">207</td>
 <td align="right">54</td>
@@ -971,14 +971,14 @@
 | 135 | [Clavio Bahama](https://github.com/ClavioBahama) <sub>&#64;ClavioBahama</sub> | **145** | 118 | 0 | 0 | 18 |
 | 136 | [Mirson Belito](https://github.com/220055-Mirson) <sub>&#64;220055-Mirson</sub> | **143** | 130 | 0 | 0 | 0 |
 | 137 | [MiliceMuhate](https://github.com/MiliceMuhate) <sub>&#64;MiliceMuhate</sub> | **142** | 129 | 7 | 0 | 0 |
-| 138 | [Wen Xuan](https://github.com/Wenzino) <sub>&#64;Wenzino</sub> | **140** | 138 | 0 | 0 | 0 |
-| 139 | [Alexandre Muchanga](https://github.com/xandermuchanga) <sub>&#64;xandermuchanga</sub> | **140** | 126 | 1 | 0 | 0 |
-| 140 | [Ramadan Ismael](https://github.com/ram-ismael) <sub>&#64;ram-ismael</sub> | **140** | 101 | 22 | 1 | 8 |
-| 141 | [Sèrgio Salomão Langa Jùnior](https://github.com/johnkeyswick65-stack) <sub>&#64;johnkeyswick65-stack</sub> | **139** | 128 | 0 | 0 | 0 |
-| 142 | [Marlon&#95;Baptista&#95;Muchanga](https://github.com/Marlon575) <sub>&#64;Marlon575</sub> | **139** | 125 | 0 | 0 | 0 |
-| 143 | [Marlon S. Nhantumbo](https://github.com/Marlon200530) <sub>&#64;Marlon200530</sub> | **139** | 110 | 8 | 0 | 0 |
-| 144 | [Momade Vasconcelos](https://github.com/vasconcelos-momade) <sub>&#64;vasconcelos-momade</sub> | **136** | 130 | 0 | 0 | 0 |
-| 145 | [Lazaro Magaia](https://github.com/LazaroMagaia) <sub>&#64;LazaroMagaia</sub> | **135** | 122 | 1 | 0 | 0 |
+| 138 | [Lazaro Magaia](https://github.com/LazaroMagaia) <sub>&#64;LazaroMagaia</sub> | **141** | 128 | 1 | 0 | 0 |
+| 139 | [Wen Xuan](https://github.com/Wenzino) <sub>&#64;Wenzino</sub> | **140** | 138 | 0 | 0 | 0 |
+| 140 | [Alexandre Muchanga](https://github.com/xandermuchanga) <sub>&#64;xandermuchanga</sub> | **140** | 126 | 1 | 0 | 0 |
+| 141 | [Ramadan Ismael](https://github.com/ram-ismael) <sub>&#64;ram-ismael</sub> | **140** | 101 | 22 | 1 | 8 |
+| 142 | [Sèrgio Salomão Langa Jùnior](https://github.com/johnkeyswick65-stack) <sub>&#64;johnkeyswick65-stack</sub> | **139** | 128 | 0 | 0 | 0 |
+| 143 | [Marlon&#95;Baptista&#95;Muchanga](https://github.com/Marlon575) <sub>&#64;Marlon575</sub> | **139** | 125 | 0 | 0 | 0 |
+| 144 | [Marlon S. Nhantumbo](https://github.com/Marlon200530) <sub>&#64;Marlon200530</sub> | **139** | 110 | 8 | 0 | 0 |
+| 145 | [Momade Vasconcelos](https://github.com/vasconcelos-momade) <sub>&#64;vasconcelos-momade</sub> | **136** | 130 | 0 | 0 | 0 |
 | 146 | [Iassine Iahaia](https://github.com/IassineIahaia) <sub>&#64;IassineIahaia</sub> | **133** | 123 | 0 | 0 | 0 |
 | 147 | [Hérco Zau Zau](https://github.com/HercoZauZau) <sub>&#64;HercoZauZau</sub> | **132** | 129 | 1 | 0 | 0 |
 | 148 | [Yanick Ribeiro Mussagy](https://github.com/Yanick23) <sub>&#64;Yanick23</sub> | **130** | 127 | 0 | 0 | 0 |

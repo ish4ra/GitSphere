@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟢 712</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟢 710</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/arditbe"><img src="https://avatars.githubusercontent.com/u/88629825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arditbe"><b>ardit</b></a><br><sub>&#64;arditbe</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">87</td>
 <td><sub>Kosovo, Ferizaj</sub></td>
 </tr>
@@ -771,7 +771,7 @@
 | 137 | [aarifi.eth](https://github.com/aarifi) <sub>&#64;aarifi</sub> | **14** | 17 | <sub>Pristina,Kosovo</sub> |
 | 138 | [Husein Kantarci](https://github.com/huseink) <sub>&#64;huseink</sub> | **14** | 17 | <sub>Prizren / Kosovo</sub> |
 | 139 | [Arionit Misini](https://github.com/arionitmisini) <sub>&#64;arionitmisini</sub> | **14** | 16 | <sub>Kosovo, Gjilan</sub> |
-| 140 | [Endrit Vitija](https://github.com/endritvitija) <sub>&#64;endritvitija</sub> | **14** | 14 | <sub>Prishtinë, Kosovo</sub> |
+| 140 | [Endrit Vitija](https://github.com/endritvitija) <sub>&#64;endritvitija</sub> | **14** | 15 | <sub>Prishtinë, Kosovo</sub> |
 | 141 | [davud](https://github.com/gdavud) <sub>&#64;gdavud</sub> | **14** | 13 | <sub>Kosovo</sub> |
 | 142 | [Albert Bytyçi](https://github.com/AlbertiDev) <sub>&#64;AlbertiDev</sub> | **14** | 6 | <sub>Pristina, Kosovo</sub> |
 | 143 | [Blerim Rexha](https://github.com/blerimrexha) <sub>&#64;blerimrexha</sub> | **14** | 5 | <sub>Kosovo</sub> |

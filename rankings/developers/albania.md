@@ -563,24 +563,24 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/aldocano"><img src="https://avatars.githubusercontent.com/u/8085145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldocano"><b>Aldo Cano</b></a><br><sub>&#64;aldocano</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">40</td>
+<td><sub>Albania</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/theodhorpandeli"><img src="https://avatars.githubusercontent.com/u/10550843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodhorpandeli"><b>Theodhor Pandeli</b></a><br><sub>&#64;theodhorpandeli</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">4</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/alifaraji64"><img src="https://avatars.githubusercontent.com/u/59441233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alifaraji64"><b>alifaraji64</b></a><br><sub>&#64;alifaraji64</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">88</td>
 <td><sub>albania</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/aldocano"><img src="https://avatars.githubusercontent.com/u/8085145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldocano"><b>Aldo Cano</b></a><br><sub>&#64;aldocano</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">40</td>
-<td><sub>Albania</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -739,38 +739,38 @@
 | 105 | [Edison Ponari](https://github.com/eponari) <sub>&#64;eponari</sub> | **24** | 15 | <sub>Tirane, Albania</sub> |
 | 106 | [Flamur Deliu](https://github.com/fdeliu) <sub>&#64;fdeliu</sub> | **24** | 15 | <sub>Tirana, Albania</sub> |
 | 107 | [Griseld Gerveni](https://github.com/ggerveni) <sub>&#64;ggerveni</sub> | **24** | 5 | <sub>Tirana</sub> |
-| 108 | [Rexhino Kovaci](https://github.com/rexhinokovaci) <sub>&#64;rexhinokovaci</sub> | **23** | 52 | <sub>Albania</sub> |
-| 109 | [Eraldo Forgoli](https://github.com/eraldoforgoli) <sub>&#64;eraldoforgoli</sub> | **23** | 37 | <sub>Tirana, Albania</sub> |
-| 110 | [Fatjon Rrapaj](https://github.com/FatjonRrapaj) <sub>&#64;FatjonRrapaj</sub> | **23** | 27 | <sub>Tirana, Albania</sub> |
-| 111 | [Ergi Bërdëllima](https://github.com/eberdellima) <sub>&#64;eberdellima</sub> | **23** | 24 | <sub>Tirana ,Albania</sub> |
-| 112 | [Frenki](https://github.com/everythingisunavailable) <sub>&#64;everythingisunavailable</sub> | **23** | 16 | <sub>Albania</sub> |
-| 113 | [Code With Enea Ruka](https://github.com/EneaRuka) <sub>&#64;EneaRuka</sub> | **23** | 15 | <sub>Tirane Albania</sub> |
-| 114 | [Ersi Hoxholli](https://github.com/ErsiHoxholli) <sub>&#64;ErsiHoxholli</sub> | **23** | 13 | <sub>Tiranë, Albania</sub> |
-| 115 | [arsildo](https://github.com/arsildo) <sub>&#64;arsildo</sub> | **23** | 8 | <sub>Tirana, Albania</sub> |
-| 116 | [Jora Kasapi](https://github.com/JoraKasapi) <sub>&#64;JoraKasapi</sub> | **23** | 5 | <sub>Tirana, Albania</sub> |
-| 117 | [˗ˏˋ haneul. ₊˚ ⊹](https://github.com/infiniteb4ths) <sub>&#64;infiniteb4ths</sub> | **23** | 0 | <sub>albania</sub> |
-| 118 | [Eduard Milushi](https://github.com/emilushi) <sub>&#64;emilushi</sub> | **22** | 34 | <sub>Albania</sub> |
-| 119 | [Moisi Xhaferaj](https://github.com/xray700r) <sub>&#64;xray700r</sub> | **22** | 16 | <sub>Albania</sub> |
-| 120 | [Kristi K](https://github.com/kristiker) <sub>&#64;kristiker</sub> | **22** | 8 | <sub>Albania</sub> |
-| 121 | [Beltina Manallari](https://github.com/Beltinaa) <sub>&#64;Beltinaa</sub> | **22** | 7 | <sub>Tirana,Albania</sub> |
-| 122 | [Alan Petro](https://github.com/alan00023) <sub>&#64;alan00023</sub> | **22** | 2 | <sub>Albania</sub> |
-| 123 | [eltonbasha](https://github.com/eltonbasha) <sub>&#64;eltonbasha</sub> | **22** | 1 | <sub>Tirana,Albania</sub> |
-| 124 | [ilir93](https://github.com/ilir93) <sub>&#64;ilir93</sub> | **22** | 0 | <sub>Albania</sub> |
+| 108 | [Eraldo Forgoli](https://github.com/eraldoforgoli) <sub>&#64;eraldoforgoli</sub> | **23** | 37 | <sub>Tirana, Albania</sub> |
+| 109 | [Fatjon Rrapaj](https://github.com/FatjonRrapaj) <sub>&#64;FatjonRrapaj</sub> | **23** | 27 | <sub>Tirana, Albania</sub> |
+| 110 | [Ergi Bërdëllima](https://github.com/eberdellima) <sub>&#64;eberdellima</sub> | **23** | 24 | <sub>Tirana ,Albania</sub> |
+| 111 | [Frenki](https://github.com/everythingisunavailable) <sub>&#64;everythingisunavailable</sub> | **23** | 16 | <sub>Albania</sub> |
+| 112 | [Code With Enea Ruka](https://github.com/EneaRuka) <sub>&#64;EneaRuka</sub> | **23** | 15 | <sub>Tirane Albania</sub> |
+| 113 | [Ersi Hoxholli](https://github.com/ErsiHoxholli) <sub>&#64;ErsiHoxholli</sub> | **23** | 13 | <sub>Tiranë, Albania</sub> |
+| 114 | [arsildo](https://github.com/arsildo) <sub>&#64;arsildo</sub> | **23** | 8 | <sub>Tirana, Albania</sub> |
+| 115 | [Jora Kasapi](https://github.com/JoraKasapi) <sub>&#64;JoraKasapi</sub> | **23** | 5 | <sub>Tirana, Albania</sub> |
+| 116 | [˗ˏˋ haneul. ₊˚ ⊹](https://github.com/infiniteb4ths) <sub>&#64;infiniteb4ths</sub> | **23** | 0 | <sub>albania</sub> |
+| 117 | [Eduard Milushi](https://github.com/emilushi) <sub>&#64;emilushi</sub> | **22** | 34 | <sub>Albania</sub> |
+| 118 | [Moisi Xhaferaj](https://github.com/xray700r) <sub>&#64;xray700r</sub> | **22** | 16 | <sub>Albania</sub> |
+| 119 | [Kristi K](https://github.com/kristiker) <sub>&#64;kristiker</sub> | **22** | 8 | <sub>Albania</sub> |
+| 120 | [Beltina Manallari](https://github.com/Beltinaa) <sub>&#64;Beltinaa</sub> | **22** | 7 | <sub>Tirana,Albania</sub> |
+| 121 | [Alan Petro](https://github.com/alan00023) <sub>&#64;alan00023</sub> | **22** | 2 | <sub>Albania</sub> |
+| 122 | [eltonbasha](https://github.com/eltonbasha) <sub>&#64;eltonbasha</sub> | **22** | 1 | <sub>Tirana,Albania</sub> |
+| 123 | [ilir93](https://github.com/ilir93) <sub>&#64;ilir93</sub> | **22** | 0 | <sub>Albania</sub> |
+| 124 | [Rexhino Kovaci](https://github.com/rexhinokovaci) <sub>&#64;rexhinokovaci</sub> | **21** | 52 | <sub>Albania</sub> |
 | 125 | [Mary Mojisola Job](https://github.com/MaryOJob) <sub>&#64;MaryOJob</sub> | **21** | 25 | <sub>Durres, Albania</sub> |
 | 126 | [Edon Abdullahu](https://github.com/imedonii) <sub>&#64;imedonii</sub> | **21** | 17 | <sub>Albania</sub> |
 | 127 | [Cloudz](https://github.com/khabili31) <sub>&#64;khabili31</sub> | **21** | 0 | <sub>Tirana, Albania</sub> |
 | 128 | [Daniel Kapexhiu](https://github.com/dkapexhiu) <sub>&#64;dkapexhiu</sub> | **20** | 117 | <sub>Tirana, Albania</sub> |
 | 129 | [Redis](https://github.com/redispade) <sub>&#64;redispade</sub> | **20** | 45 | <sub>Tirana, Albania</sub> |
-| 130 | [Klement Omeri](https://github.com/klement97) <sub>&#64;klement97</sub> | **20** | 41 | <sub>Tirana/Albania</sub> |
-| 131 | [rei-arifi](https://github.com/rei-arifi) <sub>&#64;rei-arifi</sub> | **20** | 33 | <sub>Albania</sub> |
-| 132 | [Rushan Xhaja](https://github.com/ani12321) <sub>&#64;ani12321</sub> | **20** | 24 | <sub>Tirane, Albania</sub> |
-| 133 | [erjusstafa](https://github.com/erjusstafa) <sub>&#64;erjusstafa</sub> | **20** | 24 | <sub>Shijak, Albania</sub> |
-| 134 | [Malfor Saja](https://github.com/malforsaja) <sub>&#64;malforsaja</sub> | **20** | 22 | <sub>Tirane, Albania</sub> |
-| 135 | [Orest](https://github.com/Orest-Z) <sub>&#64;Orest-Z</sub> | **20** | 17 | <sub>Albania</sub> |
-| 136 | [Mariglen Pupa](https://github.com/mariglenpupa) <sub>&#64;mariglenpupa</sub> | **20** | 7 | <sub>Albania</sub> |
-| 137 | [Gledi Caushaj](https://github.com/gledi) <sub>&#64;gledi</sub> | **20** | 5 | <sub>Albania</sub> |
-| 138 | [Shefqet Lika](https://github.com/likashefqet) <sub>&#64;likashefqet</sub> | **20** | 3 | <sub>Albania</sub> |
-| 139 | [Michael Shollaj](https://github.com/Michael-Shollaj) <sub>&#64;Michael-Shollaj</sub> | **19** | 43 | <sub>Albania</sub> |
+| 130 | [Michael Shollaj](https://github.com/Michael-Shollaj) <sub>&#64;Michael-Shollaj</sub> | **20** | 43 | <sub>Albania</sub> |
+| 131 | [Klement Omeri](https://github.com/klement97) <sub>&#64;klement97</sub> | **20** | 41 | <sub>Tirana/Albania</sub> |
+| 132 | [rei-arifi](https://github.com/rei-arifi) <sub>&#64;rei-arifi</sub> | **20** | 33 | <sub>Albania</sub> |
+| 133 | [Rushan Xhaja](https://github.com/ani12321) <sub>&#64;ani12321</sub> | **20** | 24 | <sub>Tirane, Albania</sub> |
+| 134 | [erjusstafa](https://github.com/erjusstafa) <sub>&#64;erjusstafa</sub> | **20** | 24 | <sub>Shijak, Albania</sub> |
+| 135 | [Malfor Saja](https://github.com/malforsaja) <sub>&#64;malforsaja</sub> | **20** | 22 | <sub>Tirane, Albania</sub> |
+| 136 | [Orest](https://github.com/Orest-Z) <sub>&#64;Orest-Z</sub> | **20** | 17 | <sub>Albania</sub> |
+| 137 | [Mariglen Pupa](https://github.com/mariglenpupa) <sub>&#64;mariglenpupa</sub> | **20** | 7 | <sub>Albania</sub> |
+| 138 | [Gledi Caushaj](https://github.com/gledi) <sub>&#64;gledi</sub> | **20** | 5 | <sub>Albania</sub> |
+| 139 | [Shefqet Lika](https://github.com/likashefqet) <sub>&#64;likashefqet</sub> | **20** | 3 | <sub>Albania</sub> |
 | 140 | [Gjergji Ramku](https://github.com/Gjergj) <sub>&#64;Gjergj</sub> | **19** | 34 | <sub>Albania</sub> |
 | 141 | [Sergen Skenderi](https://github.com/sergenskenderi) <sub>&#64;sergenskenderi</sub> | **19** | 18 | <sub>Tirana , Albania</sub> |
 | 142 | [Silver Lila](https://github.com/silverlila) <sub>&#64;silverlila</sub> | **19** | 17 | <sub>Tirane Albania</sub> |
@@ -928,31 +928,31 @@
 | 286 | [Olken Merxira](https://github.com/Omega-me) <sub>&#64;Omega-me</sub> | **9** | 59 | <sub>Tirane,Albania</sub> |
 | 287 | [Petrino Qasolli](https://github.com/PetrinoTino) <sub>&#64;PetrinoTino</sub> | **9** | 52 | <sub>Tirana</sub> |
 | 288 | [Frenci Rama](https://github.com/frenci) <sub>&#64;frenci</sub> | **9** | 51 | <sub>Tirana, Albania</sub> |
-| 289 | [Kane](https://github.com/dunksmaster) <sub>&#64;dunksmaster</sub> | **9** | 47 | <sub>Albania</sub> |
-| 290 | [Klevis Cipi](https://github.com/kleviscipi) <sub>&#64;kleviscipi</sub> | **9** | 40 | <sub>Albania</sub> |
-| 291 | [Emiljan Dusha](https://github.com/goneHaywire) <sub>&#64;goneHaywire</sub> | **9** | 38 | <sub>Tirana, Albania</sub> |
-| 292 | [Ermir Alliu](https://github.com/ermiralliu) <sub>&#64;ermiralliu</sub> | **9** | 27 | <sub>Albania</sub> |
-| 293 | [HersiKopani](https://github.com/HersiKopani) <sub>&#64;HersiKopani</sub> | **9** | 25 | <sub>Tirana, Albania</sub> |
-| 294 | [Eri Kurti](https://github.com/ErjonKurti) <sub>&#64;ErjonKurti</sub> | **9** | 22 | <sub>Tirana</sub> |
-| 295 | [Regi Loshi](https://github.com/RegiLoshi) <sub>&#64;RegiLoshi</sub> | **9** | 22 | <sub>Albania</sub> |
-| 296 | [Amanti Lulo](https://github.com/diskmanti) <sub>&#64;diskmanti</sub> | **9** | 21 | <sub>Tirana, Albania</sub> |
-| 297 | [Shpetim Shabanaj](https://github.com/Shpetim10) <sub>&#64;Shpetim10</sub> | **9** | 21 | <sub>Tirana, Albania</sub> |
-| 298 | [Joan Kabello](https://github.com/joankabello) <sub>&#64;joankabello</sub> | **9** | 19 | <sub>Albania</sub> |
-| 299 | [Mateo Hoxha](https://github.com/mateohoxha) <sub>&#64;mateohoxha</sub> | **9** | 17 | <sub>Albania</sub> |
-| 300 | [Dhimiter Bundo](https://github.com/dhimiterbundo) <sub>&#64;dhimiterbundo</sub> | **9** | 16 | <sub>Tirane Albania</sub> |
-| 301 | [Baft Tabaku](https://github.com/BTabaku) <sub>&#64;BTabaku</sub> | **9** | 15 | <sub>Albania</sub> |
-| 302 | [Klevin Delimeta](https://github.com/klevinism) <sub>&#64;klevinism</sub> | **9** | 15 | <sub>Albania, Tirane</sub> |
-| 303 | [Benjamin Snyder](https://github.com/verlonad) <sub>&#64;verlonad</sub> | **9** | 15 | <sub>Troybury, Albania</sub> |
-| 304 | [Romarjo Balukja](https://github.com/rbalukja15) <sub>&#64;rbalukja15</sub> | **9** | 13 | <sub>Albania</sub> |
-| 305 | [Reiz Daci](https://github.com/reidaci) <sub>&#64;reidaci</sub> | **9** | 10 | <sub>Tirana</sub> |
-| 306 | [ComputerGeek5](https://github.com/ComputerGeek5) <sub>&#64;ComputerGeek5</sub> | **9** | 6 | <sub>Tirana, Albania</sub> |
-| 307 | [Joel Bollo](https://github.com/joelbollo97) <sub>&#64;joelbollo97</sub> | **9** | 5 | <sub>Tirana, Albania</sub> |
-| 308 | [Rezart Durmishi](https://github.com/RezartDurmishi) <sub>&#64;RezartDurmishi</sub> | **9** | 5 | <sub>Tirana, Albania</sub> |
-| 309 | [Eris Adhami](https://github.com/eriadhami) <sub>&#64;eriadhami</sub> | **9** | 4 | <sub>Tirana, Albania</sub> |
-| 310 | [Kendi Gjepali](https://github.com/K3ndi) <sub>&#64;K3ndi</sub> | **9** | 4 | <sub>Tirana</sub> |
-| 311 | [loridacito](https://github.com/loridacito) <sub>&#64;loridacito</sub> | **9** | 3 | <sub>Albania</sub> |
-| 312 | [Atida Ashta](https://github.com/atidaashta) <sub>&#64;atidaashta</sub> | **9** | 1 | <sub>Shkoder, Albania</sub> |
-| 313 | [Erin Hoxha](https://github.com/hoxhaerin) <sub>&#64;hoxhaerin</sub> | **9** | 0 | <sub>Albania</sub> |
+| 289 | [Klevis Cipi](https://github.com/kleviscipi) <sub>&#64;kleviscipi</sub> | **9** | 40 | <sub>Albania</sub> |
+| 290 | [Emiljan Dusha](https://github.com/goneHaywire) <sub>&#64;goneHaywire</sub> | **9** | 38 | <sub>Tirana, Albania</sub> |
+| 291 | [Ermir Alliu](https://github.com/ermiralliu) <sub>&#64;ermiralliu</sub> | **9** | 27 | <sub>Albania</sub> |
+| 292 | [HersiKopani](https://github.com/HersiKopani) <sub>&#64;HersiKopani</sub> | **9** | 25 | <sub>Tirana, Albania</sub> |
+| 293 | [Eri Kurti](https://github.com/ErjonKurti) <sub>&#64;ErjonKurti</sub> | **9** | 22 | <sub>Tirana</sub> |
+| 294 | [Regi Loshi](https://github.com/RegiLoshi) <sub>&#64;RegiLoshi</sub> | **9** | 22 | <sub>Albania</sub> |
+| 295 | [Amanti Lulo](https://github.com/diskmanti) <sub>&#64;diskmanti</sub> | **9** | 21 | <sub>Tirana, Albania</sub> |
+| 296 | [Shpetim Shabanaj](https://github.com/Shpetim10) <sub>&#64;Shpetim10</sub> | **9** | 21 | <sub>Tirana, Albania</sub> |
+| 297 | [Joan Kabello](https://github.com/joankabello) <sub>&#64;joankabello</sub> | **9** | 19 | <sub>Albania</sub> |
+| 298 | [Mateo Hoxha](https://github.com/mateohoxha) <sub>&#64;mateohoxha</sub> | **9** | 17 | <sub>Albania</sub> |
+| 299 | [Dhimiter Bundo](https://github.com/dhimiterbundo) <sub>&#64;dhimiterbundo</sub> | **9** | 16 | <sub>Tirane Albania</sub> |
+| 300 | [Baft Tabaku](https://github.com/BTabaku) <sub>&#64;BTabaku</sub> | **9** | 15 | <sub>Albania</sub> |
+| 301 | [Klevin Delimeta](https://github.com/klevinism) <sub>&#64;klevinism</sub> | **9** | 15 | <sub>Albania, Tirane</sub> |
+| 302 | [Benjamin Snyder](https://github.com/verlonad) <sub>&#64;verlonad</sub> | **9** | 15 | <sub>Troybury, Albania</sub> |
+| 303 | [Romarjo Balukja](https://github.com/rbalukja15) <sub>&#64;rbalukja15</sub> | **9** | 13 | <sub>Albania</sub> |
+| 304 | [Reiz Daci](https://github.com/reidaci) <sub>&#64;reidaci</sub> | **9** | 10 | <sub>Tirana</sub> |
+| 305 | [ComputerGeek5](https://github.com/ComputerGeek5) <sub>&#64;ComputerGeek5</sub> | **9** | 6 | <sub>Tirana, Albania</sub> |
+| 306 | [Joel Bollo](https://github.com/joelbollo97) <sub>&#64;joelbollo97</sub> | **9** | 5 | <sub>Tirana, Albania</sub> |
+| 307 | [Rezart Durmishi](https://github.com/RezartDurmishi) <sub>&#64;RezartDurmishi</sub> | **9** | 5 | <sub>Tirana, Albania</sub> |
+| 308 | [Eris Adhami](https://github.com/eriadhami) <sub>&#64;eriadhami</sub> | **9** | 4 | <sub>Tirana, Albania</sub> |
+| 309 | [Kendi Gjepali](https://github.com/K3ndi) <sub>&#64;K3ndi</sub> | **9** | 4 | <sub>Tirana</sub> |
+| 310 | [loridacito](https://github.com/loridacito) <sub>&#64;loridacito</sub> | **9** | 3 | <sub>Albania</sub> |
+| 311 | [Atida Ashta](https://github.com/atidaashta) <sub>&#64;atidaashta</sub> | **9** | 1 | <sub>Shkoder, Albania</sub> |
+| 312 | [Erin Hoxha](https://github.com/hoxhaerin) <sub>&#64;hoxhaerin</sub> | **9** | 0 | <sub>Albania</sub> |
+| 313 | [Kane](https://github.com/dunksmaster) <sub>&#64;dunksmaster</sub> | **8** | 47 | <sub>Albania</sub> |
 | 314 | [Enkel Murati](https://github.com/enkelm) <sub>&#64;enkelm</sub> | **8** | 41 | <sub>Albania</sub> |
 | 315 | [Franko Prifti](https://github.com/frankoprifti) <sub>&#64;frankoprifti</sub> | **8** | 39 | <sub>Tirana, Albania</sub> |
 | 316 | [Orlando Malo](https://github.com/OrlandoMalo505) <sub>&#64;OrlandoMalo505</sub> | **8** | 35 | <sub>Tirana, Albania</sub> |
@@ -1668,9 +1668,9 @@
 | :-- | --: | :-- | :-- |
 | Tirana | 475 | ████████ | #1 <a href="https://github.com/vasilirigels">&#64;vasilirigels</a> |
 | Tirane | 79 | █▍ | #45 <a href="https://github.com/redjanym">&#64;redjanym</a> |
-| Tiranë | 14 | ▎ | #114 <a href="https://github.com/ErsiHoxholli">&#64;ErsiHoxholli</a> |
+| Tiranë | 14 | ▎ | #113 <a href="https://github.com/ErsiHoxholli">&#64;ErsiHoxholli</a> |
 | Durres | 12 | ▎ | #125 <a href="https://github.com/MaryOJob">&#64;MaryOJob</a> |
-| Tirane Albania | 10 | ▏ | #113 <a href="https://github.com/EneaRuka">&#64;EneaRuka</a> |
+| Tirane Albania | 10 | ▏ | #112 <a href="https://github.com/EneaRuka">&#64;EneaRuka</a> |
 | Tirana Albania | 9 | ▏ | #40 <a href="https://github.com/myelin0">&#64;myelin0</a> |
 | Durrës | 7 | ▏ | #56 <a href="https://github.com/kelvincobanaj">&#64;kelvincobanaj</a> |
 | Shkoder | 7 | ▏ | #224 <a href="https://github.com/eriuni">&#64;eriuni</a> |

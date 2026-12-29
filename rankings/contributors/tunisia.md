@@ -396,8 +396,8 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/blacksoxx"><img src="https://avatars.githubusercontent.com/u/106540583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blacksoxx"><b>Youssef Omar Bouden</b></a><br><sub>&#64;blacksoxx · 27 followers</sub></td>
-<td align="right"><b>1,208</b></td>
-<td align="right">383</td>
+<td align="right"><b>1,209</b></td>
+<td align="right">384</td>
 <td align="right">315</td>
 <td align="right">271</td>
 <td align="right">140</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,292 followers</sub></td>
+<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,290 followers</sub></td>
 <td align="right"><b>1,068</b></td>
 <td align="right">988</td>
 <td align="right">75</td>
@@ -1019,37 +1019,37 @@
 | 183 | [Hazem Bouzaiene](https://github.com/HazemBZ) <sub>&#64;HazemBZ</sub> | **316** | 280 | 24 | 0 | 0 |
 | 184 | [raedboumm](https://github.com/raedboumm) <sub>&#64;raedboumm</sub> | **314** | 227 | 5 | 0 | 0 |
 | 185 | [Ramzi Bouzaiene](https://github.com/ramzi-bouzaiene) <sub>&#64;ramzi-bouzaiene</sub> | **311** | 247 | 34 | 0 | 0 |
-| 186 | [Younes Chouikh](https://github.com/Younes-ch) <sub>&#64;Younes-ch</sub> | **306** | 262 | 39 | 1 | 2 |
-| 187 | [Ahmed Jammoussi](https://github.com/ajammoussi) <sub>&#64;ajammoussi</sub> | **301** | 249 | 36 | 0 | 0 |
-| 188 | [Amen](https://github.com/logmoon) <sub>&#64;logmoon</sub> | **298** | 262 | 17 | 0 | 1 |
-| 189 | [adam chiha](https://github.com/ChihaAdam) <sub>&#64;ChihaAdam</sub> | **298** | 244 | 29 | 0 | 0 |
-| 190 | [Wissem Jderi](https://github.com/WissemJderi) <sub>&#64;WissemJderi</sub> | **297** | 249 | 9 | 0 | 27 |
-| 191 | [amine triki](https://github.com/Amine-Triki) <sub>&#64;Amine-Triki</sub> | **295** | 289 | 1 | 0 | 0 |
-| 192 | [Merseni Bilel](https://github.com/MerseniBilel) <sub>&#64;MerseniBilel</sub> | **292** | 270 | 10 | 0 | 0 |
-| 193 | [marwen jaballah](https://github.com/marwenjaballah) <sub>&#64;marwenjaballah</sub> | **291** | 274 | 3 | 0 | 0 |
-| 194 | [Karim Chebbi](https://github.com/karim-chebbi) <sub>&#64;karim-chebbi</sub> | **290** | 189 | 1 | 0 | 0 |
-| 195 | [Rihab Cherni](https://github.com/rihabcherni) <sub>&#64;rihabcherni</sub> | **288** | 285 | 0 | 0 | 0 |
-| 196 | [Dhia zorai](https://github.com/Dhia-zorai) <sub>&#64;Dhia-zorai</sub> | **288** | 268 | 3 | 0 | 3 |
-| 197 | [Yousri](https://github.com/yousri25) <sub>&#64;yousri25</sub> | **287** | 257 | 0 | 0 | 1 |
-| 198 | [Ramzi Abidi](https://github.com/Ramzi-Abidi) <sub>&#64;Ramzi-Abidi</sub> | **283** | 186 | 60 | 10 | 24 |
-| 199 | [Safwen Ben Mabrouk](https://github.com/Safwen-bm) <sub>&#64;Safwen-bm</sub> | **282** | 253 | 0 | 0 | 0 |
-| 200 | [Ayoub Boukadida](https://github.com/aybvip) <sub>&#64;aybvip</sub> | **282** | 245 | 2 | 0 | 2 |
-| 201 | [Shopcom - شوبكوم](https://github.com/ShopcomMarket) <sub>&#64;ShopcomMarket</sub> | **282** | 197 | 0 | 0 | 0 |
-| 202 | [Yassine Saadaoui](https://github.com/yassine-cloud) <sub>&#64;yassine-cloud</sub> | **282** | 194 | 25 | 9 | 45 |
-| 203 | [Raid Thabet](https://github.com/RaidThabet) <sub>&#64;RaidThabet</sub> | **278** | 220 | 22 | 2 | 9 |
-| 204 | [Imen Frigui](https://github.com/Imen-Frigui) <sub>&#64;Imen-Frigui</sub> | **277** | 276 | 1 | 0 | 0 |
-| 205 | [Krimi Ayoub](https://github.com/AyKrimino) <sub>&#64;AyKrimino</sub> | **277** | 264 | 5 | 0 | 0 |
-| 206 | [Khalil Lakhdhar](https://github.com/khalillakhdhar) <sub>&#64;khalillakhdhar</sub> | **276** | 229 | 2 | 0 | 0 |
-| 207 | [Naim Benjedou](https://github.com/BenjedouNaim) <sub>&#64;BenjedouNaim</sub> | **276** | 148 | 40 | 0 | 72 |
-| 208 | [nizar-ing](https://github.com/nizar-ing) <sub>&#64;nizar-ing</sub> | **274** | 267 | 0 | 0 | 1 |
-| 209 | [Yassine BenYahia](https://github.com/YassineBen-Yahia) <sub>&#64;YassineBen-Yahia</sub> | **272** | 254 | 1 | 0 | 0 |
-| 210 | [Zuhayr Barhoumi](https://github.com/zuhayrb) <sub>&#64;zuhayrb</sub> | **267** | 261 | 0 | 0 | 0 |
-| 211 | [Omar khecharem](https://github.com/Omar-khecharem) <sub>&#64;Omar-khecharem</sub> | **266** | 222 | 17 | 0 | 0 |
-| 212 | [Mohamed Mehdi Gara](https://github.com/mohamedmehdigara) <sub>&#64;mohamedmehdigara</sub> | **264** | 240 | 1 | 0 | 0 |
-| 213 | [Ahmed BENABDALLAH](https://github.com/ahmadbenabdallah) <sub>&#64;ahmadbenabdallah</sub> | **263** | 103 | 61 | 0 | 0 |
-| 214 | [Abdelbacet Mhamdi](https://github.com/a-mhamdi) <sub>&#64;a-mhamdi</sub> | **261** | 256 | 0 | 1 | 0 |
-| 215 | [Tbini Mustapha Amin](https://github.com/Pablo-100) <sub>&#64;Pablo-100</sub> | **261** | 232 | 0 | 1 | 0 |
-| 216 | [slim](https://github.com/ouertani) <sub>&#64;ouertani</sub> | **260** | 180 | 65 | 4 | 2 |
+| 186 | [slim](https://github.com/ouertani) <sub>&#64;ouertani</sub> | **311** | 210 | 83 | 6 | 2 |
+| 187 | [Younes Chouikh](https://github.com/Younes-ch) <sub>&#64;Younes-ch</sub> | **306** | 262 | 39 | 1 | 2 |
+| 188 | [Ahmed Jammoussi](https://github.com/ajammoussi) <sub>&#64;ajammoussi</sub> | **301** | 249 | 36 | 0 | 0 |
+| 189 | [Amen](https://github.com/logmoon) <sub>&#64;logmoon</sub> | **298** | 262 | 17 | 0 | 1 |
+| 190 | [adam chiha](https://github.com/ChihaAdam) <sub>&#64;ChihaAdam</sub> | **298** | 244 | 29 | 0 | 0 |
+| 191 | [Wissem Jderi](https://github.com/WissemJderi) <sub>&#64;WissemJderi</sub> | **297** | 249 | 9 | 0 | 27 |
+| 192 | [amine triki](https://github.com/Amine-Triki) <sub>&#64;Amine-Triki</sub> | **295** | 289 | 1 | 0 | 0 |
+| 193 | [Merseni Bilel](https://github.com/MerseniBilel) <sub>&#64;MerseniBilel</sub> | **292** | 270 | 10 | 0 | 0 |
+| 194 | [marwen jaballah](https://github.com/marwenjaballah) <sub>&#64;marwenjaballah</sub> | **291** | 274 | 3 | 0 | 0 |
+| 195 | [Karim Chebbi](https://github.com/karim-chebbi) <sub>&#64;karim-chebbi</sub> | **290** | 189 | 1 | 0 | 0 |
+| 196 | [Rihab Cherni](https://github.com/rihabcherni) <sub>&#64;rihabcherni</sub> | **288** | 285 | 0 | 0 | 0 |
+| 197 | [Dhia zorai](https://github.com/Dhia-zorai) <sub>&#64;Dhia-zorai</sub> | **288** | 268 | 3 | 0 | 3 |
+| 198 | [Yousri](https://github.com/yousri25) <sub>&#64;yousri25</sub> | **287** | 257 | 0 | 0 | 1 |
+| 199 | [Ramzi Abidi](https://github.com/Ramzi-Abidi) <sub>&#64;Ramzi-Abidi</sub> | **283** | 186 | 60 | 10 | 24 |
+| 200 | [Safwen Ben Mabrouk](https://github.com/Safwen-bm) <sub>&#64;Safwen-bm</sub> | **282** | 253 | 0 | 0 | 0 |
+| 201 | [Ayoub Boukadida](https://github.com/aybvip) <sub>&#64;aybvip</sub> | **282** | 245 | 2 | 0 | 2 |
+| 202 | [Shopcom - شوبكوم](https://github.com/ShopcomMarket) <sub>&#64;ShopcomMarket</sub> | **282** | 197 | 0 | 0 | 0 |
+| 203 | [Yassine Saadaoui](https://github.com/yassine-cloud) <sub>&#64;yassine-cloud</sub> | **282** | 194 | 25 | 9 | 45 |
+| 204 | [Raid Thabet](https://github.com/RaidThabet) <sub>&#64;RaidThabet</sub> | **278** | 220 | 22 | 2 | 9 |
+| 205 | [Imen Frigui](https://github.com/Imen-Frigui) <sub>&#64;Imen-Frigui</sub> | **277** | 276 | 1 | 0 | 0 |
+| 206 | [Krimi Ayoub](https://github.com/AyKrimino) <sub>&#64;AyKrimino</sub> | **277** | 264 | 5 | 0 | 0 |
+| 207 | [Khalil Lakhdhar](https://github.com/khalillakhdhar) <sub>&#64;khalillakhdhar</sub> | **276** | 229 | 2 | 0 | 0 |
+| 208 | [Naim Benjedou](https://github.com/BenjedouNaim) <sub>&#64;BenjedouNaim</sub> | **276** | 148 | 40 | 0 | 72 |
+| 209 | [nizar-ing](https://github.com/nizar-ing) <sub>&#64;nizar-ing</sub> | **274** | 267 | 0 | 0 | 1 |
+| 210 | [Yassine BenYahia](https://github.com/YassineBen-Yahia) <sub>&#64;YassineBen-Yahia</sub> | **272** | 254 | 1 | 0 | 0 |
+| 211 | [Zuhayr Barhoumi](https://github.com/zuhayrb) <sub>&#64;zuhayrb</sub> | **267** | 261 | 0 | 0 | 0 |
+| 212 | [Omar khecharem](https://github.com/Omar-khecharem) <sub>&#64;Omar-khecharem</sub> | **266** | 222 | 17 | 0 | 0 |
+| 213 | [Mohamed Mehdi Gara](https://github.com/mohamedmehdigara) <sub>&#64;mohamedmehdigara</sub> | **264** | 240 | 1 | 0 | 0 |
+| 214 | [Ahmed BENABDALLAH](https://github.com/ahmadbenabdallah) <sub>&#64;ahmadbenabdallah</sub> | **263** | 103 | 61 | 0 | 0 |
+| 215 | [Abdelbacet Mhamdi](https://github.com/a-mhamdi) <sub>&#64;a-mhamdi</sub> | **261** | 256 | 0 | 1 | 0 |
+| 216 | [Tbini Mustapha Amin](https://github.com/Pablo-100) <sub>&#64;Pablo-100</sub> | **261** | 232 | 0 | 1 | 0 |
 | 217 | [Jamil Ben Brahim](https://github.com/01JAMIL) <sub>&#64;01JAMIL</sub> | **259** | 215 | 34 | 0 | 0 |
 | 218 | [Samiha Kallel](https://github.com/samihakallel0206) <sub>&#64;samihakallel0206</sub> | **256** | 174 | 0 | 0 | 0 |
 | 219 | [Ali LABBENE](https://github.com/ALABSTM) <sub>&#64;ALABSTM</sub> | **255** | 236 | 0 | 7 | 1 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,324 discovered developers (1,024 awaiting measurement).
+- **Measured:** 1,300 of 2,428 discovered developers (1,128 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 5 of 154 in round 1.

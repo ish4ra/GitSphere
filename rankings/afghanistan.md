@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/sghr-sdqi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sghr-sdqi/NIGHTRIDE"><b>sghr-sdqi/NIGHTRIDE</b></a></td>
+<td align="right"><b>42</b></td>
+<td align="right">1</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/EGP-HR-Employee"><b>Nasratullah-Shafiq/EGP-HR-Employee</b></a><br><sub>HRMIS System in Odoo ERP. This is an ERP system developed in Odoo technology. used to store all the detailed informatio…</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/sghr-sdqi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sghr-sdqi/NIGHTRIDE"><b>sghr-sdqi/NIGHTRIDE</b></a></td>
-<td align="right"><b>40</b></td>
-<td align="right">1</td>
-<td>CSS</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -740,7 +740,7 @@
 | Python | 6 | █▌ | 368 | #27 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
 | Java | 5 | █▎ | 977 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
 | TypeScript | 4 | █ | 293 | #38 <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter">ahmadjoya/typescript-express-mongoose-s…</a> |
-| CSS | 3 | ▊ | 110 | #66 <a href="https://github.com/sghr-sdqi/NIGHTRIDE">sghr-sdqi/NIGHTRIDE</a> |
+| CSS | 3 | ▊ | 112 | #65 <a href="https://github.com/sghr-sdqi/NIGHTRIDE">sghr-sdqi/NIGHTRIDE</a> |
 | Rust | 2 | ▌ | 674 | #5 <a href="https://github.com/AryanpurTech/BlueEngine">AryanpurTech/BlueEngine</a> |
 | HTML | 2 | ▌ | 167 | #31 <a href="https://github.com/shayanheidari01/rubika">shayanheidari01/rubika</a> |
 | C# | 2 | ▌ | 66 | #94 <a href="https://github.com/Nasratullah-Shafiq/Calculator">Nasratullah-Shafiq/Calculator</a> |
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 32 stars; 150 attributed candidates are tracked.
 - 126 multi-repository owners are queued for expansion.
-- **Location discovery:** term 105 of 171 in round 1.
+- **Location discovery:** term 108 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

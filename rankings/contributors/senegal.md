@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/sokhnaFaaty"><img src="https://avatars.githubusercontent.com/u/216004500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokhnaFaaty"><b>nexuusDev</b></a><br><sub>&#64;sokhnaFaaty · 5 followers</sub></td>
+<td><a href="https://github.com/sokhnaFaaty"><img src="https://avatars.githubusercontent.com/u/216004500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokhnaFaaty"><b>Sokhna Faty Gueye</b></a><br><sub>&#64;sokhnaFaaty · 5 followers</sub></td>
 <td align="right"><b>975</b></td>
 <td align="right">645</td>
 <td align="right">282</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/aloundoye"><img src="https://avatars.githubusercontent.com/u/45608228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aloundoye"><b>Alassane Ndoye</b></a><br><sub>&#64;aloundoye · 91 followers</sub></td>
+<td><a href="https://github.com/aloundoye"><img src="https://avatars.githubusercontent.com/u/45608228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aloundoye"><b>Alassane Ndoye</b></a><br><sub>&#64;aloundoye · 84 followers</sub></td>
 <td align="right"><b>766</b></td>
 <td align="right">574</td>
 <td align="right">179</td>
@@ -432,8 +432,8 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/Mulho-MABIALA"><img src="https://avatars.githubusercontent.com/u/199666362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mulho-MABIALA"><b>MABIALA-MULHO Ibrahim-Tresor</b></a><br><sub>&#64;Mulho-MABIALA · 1 followers</sub></td>
-<td align="right"><b>660</b></td>
-<td align="right">623</td>
+<td align="right"><b>657</b></td>
+<td align="right">621</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -548,21 +548,21 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/exhorte"><img src="https://avatars.githubusercontent.com/u/156619484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exhorte"><b>Exhorte Mboumba</b></a><br><sub>&#64;exhorte · 1 followers</sub></td>
+<td align="right"><b>518</b></td>
+<td align="right">435</td>
+<td align="right">24</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/Mafieuu"><img src="https://avatars.githubusercontent.com/u/19476502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mafieuu"><b>moussa sow dieme</b></a><br><sub>&#64;Mafieuu · 26 followers</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">485</td>
 <td align="right">12</td>
 <td align="right">3</td>
 <td align="right">14</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/exhorte"><img src="https://avatars.githubusercontent.com/u/156619484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exhorte"><b>Exhorte Mboumba</b></a><br><sub>&#64;exhorte · 1 followers</sub></td>
-<td align="right"><b>514</b></td>
-<td align="right">432</td>
-<td align="right">24</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">61</td>

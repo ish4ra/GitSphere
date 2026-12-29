@@ -661,16 +661,16 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/mariocasciaro"><img src="https://avatars.githubusercontent.com/u/105319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariocasciaro"><b>Mario Casciaro</b></a><br><sub>&#64;mariocasciaro</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">41</td>
+<td><a href="https://github.com/nsomar"><img src="https://avatars.githubusercontent.com/u/1461052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nsomar"><b>Omar Abdelhafith</b></a><br><sub>&#64;nsomar</sub></td>
+<td align="right"><b>321</b></td>
+<td align="right">83</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/nsomar"><img src="https://avatars.githubusercontent.com/u/1461052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nsomar"><b>Omar Abdelhafith</b></a><br><sub>&#64;nsomar</sub></td>
+<td><a href="https://github.com/mariocasciaro"><img src="https://avatars.githubusercontent.com/u/105319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariocasciaro"><b>Mario Casciaro</b></a><br><sub>&#64;mariocasciaro</sub></td>
 <td align="right"><b>321</b></td>
-<td align="right">83</td>
+<td align="right">41</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/fandreuz"><img src="https://avatars.githubusercontent.com/u/8464342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fandreuz"><b>Francesco Andreuzzi</b></a><br><sub>&#64;fandreuz</sub></td>
-<td align="right"><b>310</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">75</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -859,9 +859,9 @@
 | 225 | [Cathal McCabe](https://github.com/cathalmccabe) <sub>&#64;cathalmccabe</sub> | **155** | 75 | <sub>Dublin, Ireland</sub> |
 | 226 | [Krystian Czekalski](https://github.com/Nogostradamus) <sub>&#64;Nogostradamus</sub> | **155** | 27 | <sub>Ireland</sub> |
 | 227 | [Ivan G.](https://github.com/dreamos82) <sub>&#64;dreamos82</sub> | **155** | 20 | <sub>Dublin</sub> |
-| 228 | [Zer0xFF](https://github.com/Zer0xFF) <sub>&#64;Zer0xFF</sub> | **154** | 77 | <sub>Ireland</sub> |
-| 229 | [Sarah Hodne](https://github.com/sarahhodne) <sub>&#64;sarahhodne</sub> | **153** | 187 | <sub>Dún Laoghaire, Éire</sub> |
-| 230 | [Chris Hokamp](https://github.com/chrishokamp) <sub>&#64;chrishokamp</sub> | **153** | 82 | <sub>Dublin, Ireland</sub> |
+| 228 | [Chris Hokamp](https://github.com/chrishokamp) <sub>&#64;chrishokamp</sub> | **154** | 82 | <sub>Dublin, Ireland</sub> |
+| 229 | [Zer0xFF](https://github.com/Zer0xFF) <sub>&#64;Zer0xFF</sub> | **154** | 77 | <sub>Ireland</sub> |
+| 230 | [Sarah Hodne](https://github.com/sarahhodne) <sub>&#64;sarahhodne</sub> | **153** | 187 | <sub>Dún Laoghaire, Éire</sub> |
 | 231 | [Chris Dermody](https://github.com/Chippd) <sub>&#64;Chippd</sub> | **153** | 45 | <sub>Dublin, Ireland</sub> |
 | 232 | [John McFarlane](https://github.com/johnmcfarlane) <sub>&#64;johnmcfarlane</sub> | **152** | 70 | <sub>Ennis, Co. Clare, Ireland</sub> |
 | 233 | [Niall Maher](https://github.com/NiallJoeMaher) <sub>&#64;NiallJoeMaher</sub> | **152** | 64 | <sub>Dublin, Ireland</sub> |
@@ -873,8 +873,8 @@
 | 239 | [Massimiliano Pronesti](https://github.com/mspronesti) <sub>&#64;mspronesti</sub> | **150** | 42 | <sub>Dublin, Ireland</sub> |
 | 240 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **149** | 160 | <sub>Dublin, Ireland</sub> |
 | 241 | [Gustavo Pagani](https://github.com/luizgrp) <sub>&#64;luizgrp</sub> | **149** | 11 | <sub>Dublin, Ireland</sub> |
-| 242 | [Raul Portales](https://github.com/plattysoft) <sub>&#64;plattysoft</sub> | **148** | 29 | <sub>Dublin</sub> |
-| 243 | [Bruno Meilick](https://github.com/bnomei) <sub>&#64;bnomei</sub> | **147** | 148 | <sub>Ireland</sub> |
+| 242 | [Bruno Meilick](https://github.com/bnomei) <sub>&#64;bnomei</sub> | **148** | 148 | <sub>Ireland</sub> |
+| 243 | [Raul Portales](https://github.com/plattysoft) <sub>&#64;plattysoft</sub> | **148** | 29 | <sub>Dublin</sub> |
 | 244 | [Le-Nam Tran](https://github.com/tranlenam) <sub>&#64;tranlenam</sub> | **147** | 34 | <sub>Dublin Ireland</sub> |
 | 245 | [Joe Desbonnet](https://github.com/jdesbonnet) <sub>&#64;jdesbonnet</sub> | **146** | 112 | <sub>Galway, Ireland</sub> |
 | 246 | [Oguzhan](https://github.com/oguzhane) <sub>&#64;oguzhane</sub> | **146** | 77 | <sub>Dublin</sub> |
@@ -1222,12 +1222,12 @@
 | 572 | [Ilia Kuznetsov](https://github.com/kuzznya) <sub>&#64;kuzznya</sub> | **73** | 36 | <sub>Dublin, Ireland</sub> |
 | 573 | [Conor Broderick](https://github.com/conr) <sub>&#64;conr</sub> | **73** | 32 | <sub>Dublin, Ireland</sub> |
 | 574 | [Heber Ortiz Pereira](https://github.com/heberop) <sub>&#64;heberop</sub> | **73** | 12 | <sub>Dublin, Ireland</sub> |
-| 575 | [David Martin](https://github.com/david-martin) <sub>&#64;david-martin</sub> | **72** | 174 | <sub>Waterford, Ireland</sub> |
-| 576 | [Filippo Mariotti](https://github.com/barambani) <sub>&#64;barambani</sub> | **72** | 150 | <sub>Dublin, Ireland</sub> |
-| 577 | [Richard Dalton](https://github.com/richardadalton) <sub>&#64;richardadalton</sub> | **72** | 52 | <sub>Kildare, Ireland</sub> |
-| 578 | [Stephen Coogan](https://github.com/coogie) <sub>&#64;coogie</sub> | **72** | 27 | <sub>Dublin, Ireland</sub> |
-| 579 | [Dylan Neve](https://github.com/dylanneve1) <sub>&#64;dylanneve1</sub> | **71** | 271 | <sub>Ireland</sub> |
-| 580 | [Gordon Smith](https://github.com/GordonSmith) <sub>&#64;GordonSmith</sub> | **71** | 202 | <sub>Cork, Ireland</sub> |
+| 575 | [Filippo Mariotti](https://github.com/barambani) <sub>&#64;barambani</sub> | **72** | 150 | <sub>Dublin, Ireland</sub> |
+| 576 | [Richard Dalton](https://github.com/richardadalton) <sub>&#64;richardadalton</sub> | **72** | 52 | <sub>Kildare, Ireland</sub> |
+| 577 | [Stephen Coogan](https://github.com/coogie) <sub>&#64;coogie</sub> | **72** | 27 | <sub>Dublin, Ireland</sub> |
+| 578 | [Dylan Neve](https://github.com/dylanneve1) <sub>&#64;dylanneve1</sub> | **71** | 271 | <sub>Ireland</sub> |
+| 579 | [Gordon Smith](https://github.com/GordonSmith) <sub>&#64;GordonSmith</sub> | **71** | 203 | <sub>Cork, Ireland</sub> |
+| 580 | [David Martin](https://github.com/david-martin) <sub>&#64;david-martin</sub> | **71** | 174 | <sub>Waterford, Ireland</sub> |
 | 581 | [Dinesh Rathee](https://github.com/dineshrathee12) <sub>&#64;dineshrathee12</sub> | **71** | 119 | <sub>Dublin (Ireland)</sub> |
 | 582 | [Oscar Arbeláez-Echeverri](https://github.com/odarbelaeze) <sub>&#64;odarbelaeze</sub> | **71** | 118 | <sub>Dublin, Ireland</sub> |
 | 583 | [Ryan Silva](https://github.com/RdotSilva) <sub>&#64;RdotSilva</sub> | **71** | 117 | <sub>Cork, Ireland</sub> |
@@ -1548,7 +1548,7 @@
 | 890 | [Destination2Unknown](https://github.com/Destination2Unknown) <sub>&#64;Destination2Unknown</sub> | **48** | 11 | <sub>Ireland</sub> |
 | 891 | [Ivan Sichmann Freitas](https://github.com/ISF) <sub>&#64;ISF</sub> | **48** | 4 | <sub>Ireland</sub> |
 | 892 | [Effedua Dike Jnr](https://github.com/dkjnr01) <sub>&#64;dkjnr01</sub> | **48** | 1 | <sub>dublin, Ireland</sub> |
-| 893 | [Roland Tritsch](https://github.com/rolandtritsch) <sub>&#64;rolandtritsch</sub> | **47** | 211 | <sub>Dublin, Ireland</sub> |
+| 893 | [Roland Tritsch](https://github.com/rolandtritsch) <sub>&#64;rolandtritsch</sub> | **47** | 214 | <sub>Dublin, Ireland</sub> |
 | 894 | [Samuel Teixeira](https://github.com/samuelteixeiras) <sub>&#64;samuelteixeiras</sub> | **47** | 133 | <sub>Dublin - Ireland</sub> |
 | 895 | [Alif Al Razi](https://github.com/AlifAlRazi) <sub>&#64;AlifAlRazi</sub> | **47** | 121 | <sub>Dublin, Ireland</sub> |
 | 896 | [Seamus Mullan](https://github.com/SeamusMullan) <sub>&#64;SeamusMullan</sub> | **47** | 107 | <sub>Ireland</sub> |

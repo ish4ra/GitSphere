@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/callibra"><img src="https://avatars.githubusercontent.com/u/16694600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/callibra"><b>Ivan Gjorcev</b></a><br><sub>&#64;callibra</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">7</td>
 <td><sub>Sveti Nikole, Macedonia 🌎 🗺️</sub></td>
 </tr>
@@ -736,7 +736,7 @@
 | 102 | [Petar Stevovski](https://github.com/pstevovski) <sub>&#64;pstevovski</sub> | **32** | 22 | <sub>Skopje, Macedonia</sub> |
 | 103 | [Andrej Ristikj](https://github.com/andrejwastaken) <sub>&#64;andrejwastaken</sub> | **32** | 13 | <sub>Skopje</sub> |
 | 104 | [Novasy](https://github.com/novasy) <sub>&#64;novasy</sub> | **32** | 6 | <sub>Skopje</sub> |
-| 105 | [Dimitar Bezhanovski](https://github.com/dimitarbez) <sub>&#64;dimitarbez</sub> | **31** | 55 | <sub>Macedonia</sub> |
+| 105 | [Dimitar Bezhanovski](https://github.com/dimitarbez) <sub>&#64;dimitarbez</sub> | **31** | 56 | <sub>Macedonia</sub> |
 | 106 | [Bozhidar Hristov](https://github.com/bzhr) <sub>&#64;bzhr</sub> | **31** | 51 | <sub>Skopje, Macedonia</sub> |
 | 107 | [Jeton Thaçi](https://github.com/jeton-th) <sub>&#64;jeton-th</sub> | **31** | 41 | <sub>Skopje, North Macedonia</sub> |
 | 108 | [Filip-Nachov](https://github.com/Filip-Nachov) <sub>&#64;Filip-Nachov</sub> | **31** | 39 | <sub>Macedonia</sub> |
@@ -775,7 +775,7 @@
 | 141 | [Sasho Jadrovski](https://github.com/sasojadrovski) <sub>&#64;sasojadrovski</sub> | **25** | 9 | <sub>Skopje, Macedonia</sub> |
 | 142 | [Dragan Atanasov](https://github.com/atanasovdragan) <sub>&#64;atanasovdragan</sub> | **25** | 3 | <sub>Skopje, Macedonia</sub> |
 | 143 | [Mihail Mojsoski](https://github.com/mihail-8480) <sub>&#64;mihail-8480</sub> | **25** | 1 | <sub>Macedonia</sub> |
-| 144 | [Stojce Slavkovski](https://github.com/stojce) <sub>&#64;stojce</sub> | **24** | 64 | <sub>Skopje, Macedonia</sub> |
+| 144 | [Stojce Slavkovski](https://github.com/stojce) <sub>&#64;stojce</sub> | **24** | 66 | <sub>Skopje, Macedonia</sub> |
 | 145 | [Goran Nushkov](https://github.com/nushkovg) <sub>&#64;nushkovg</sub> | **24** | 54 | <sub>Skopje, North Macedonia</sub> |
 | 146 | [Stefan Ivanovski](https://github.com/limepixl) <sub>&#64;limepixl</sub> | **24** | 37 | <sub>Skopje, North Macedonia</sub> |
 | 147 | [Joksim](https://github.com/joksim) <sub>&#64;joksim</sub> | **24** | 30 | <sub>Skopje</sub> |

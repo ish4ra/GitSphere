@@ -899,10 +899,10 @@
 | 257 | [Abdoul Fataho NIAMPA](https://github.com/niampa-abdoulfataho) <sub>&#64;niampa-abdoulfataho</sub> | **2** | 18 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 258 | [Valentin ZONGO](https://github.com/Valentin327) <sub>&#64;Valentin327</sub> | **2** | 18 | <sub>Burkina Faso</sub> |
 | 259 | [Fiacre Sankara](https://github.com/FiacreGH) <sub>&#64;FiacreGH</sub> | **2** | 16 | <sub>Burkina Faso</sub> |
-| 260 | [Ibrahim Bako](https://github.com/ibrahim-bako) <sub>&#64;ibrahim-bako</sub> | **2** | 15 | <sub>Ouagadougou</sub> |
-| 261 | [Yacouba Sawadogo](https://github.com/Ovoxoi) <sub>&#64;Ovoxoi</sub> | **2** | 15 | <sub>Ouagadougou</sub> |
-| 262 | [AESOLTEC AFRIQUE](https://github.com/aesoltec) <sub>&#64;aesoltec</sub> | **2** | 14 | <sub>Ouagadougou</sub> |
-| 263 | [Modeste Marie BEGNINE SOMDA](https://github.com/bysmo) <sub>&#64;bysmo</sub> | **2** | 14 | <sub>Burkina Faso</sub> |
+| 260 | [Modeste Marie BEGNINE SOMDA](https://github.com/bysmo) <sub>&#64;bysmo</sub> | **2** | 15 | <sub>Burkina Faso</sub> |
+| 261 | [Ibrahim Bako](https://github.com/ibrahim-bako) <sub>&#64;ibrahim-bako</sub> | **2** | 15 | <sub>Ouagadougou</sub> |
+| 262 | [Yacouba Sawadogo](https://github.com/Ovoxoi) <sub>&#64;Ovoxoi</sub> | **2** | 15 | <sub>Ouagadougou</sub> |
+| 263 | [AESOLTEC AFRIQUE](https://github.com/aesoltec) <sub>&#64;aesoltec</sub> | **2** | 14 | <sub>Ouagadougou</sub> |
 | 264 | [Ouedraogo Bonaventure Cheick Hamed](https://github.com/CheickOuedraogo) <sub>&#64;CheickOuedraogo</sub> | **2** | 14 | <sub>Burkina Faso</sub> |
 | 265 | [Sidnooma Christian Kabore](https://github.com/chriskabore) <sub>&#64;chriskabore</sub> | **2** | 14 | <sub>Burkina Faso</sub> |
 | 266 | [Tougma Wifried](https://github.com/daltonnightmare) <sub>&#64;daltonnightmare</sub> | **2** | 14 | <sub>BURKINA FASO/ OUAGADOUGOU</sub> |

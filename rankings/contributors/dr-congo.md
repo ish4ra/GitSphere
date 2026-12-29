@@ -971,10 +971,10 @@
 | 135 | [ARNOLD NZAMA MWIMBI](https://github.com/arnoldnzama) <sub>&#64;arnoldnzama</sub> | **237** | 213 | 0 | 0 | 0 |
 | 136 | [Joel Mbiye](https://github.com/pekeso) <sub>&#64;pekeso</sub> | **235** | 203 | 27 | 0 | 0 |
 | 137 | [Benjamin Kabeya](https://github.com/Benjamin-Bukasa) <sub>&#64;Benjamin-Bukasa</sub> | **233** | 162 | 66 | 0 | 0 |
-| 138 | [Amina Zabona](https://github.com/Aminazabona) <sub>&#64;Aminazabona</sub> | **233** | 102 | 26 | 0 | 87 |
-| 139 | [Béni MAMPUNINA](https://github.com/Beni-01) <sub>&#64;Beni-01</sub> | **232** | 228 | 0 | 0 | 0 |
-| 140 | [Birusha Ndegeya](https://github.com/BirushaNdegeya) <sub>&#64;BirushaNdegeya</sub> | **232** | 201 | 5 | 1 | 1 |
-| 141 | [Joe Mbanga](https://github.com/joembanga) <sub>&#64;joembanga</sub> | **230** | 222 | 4 | 0 | 0 |
+| 138 | [Béni MAMPUNINA](https://github.com/Beni-01) <sub>&#64;Beni-01</sub> | **232** | 228 | 0 | 0 | 0 |
+| 139 | [Birusha Ndegeya](https://github.com/BirushaNdegeya) <sub>&#64;BirushaNdegeya</sub> | **232** | 201 | 5 | 1 | 1 |
+| 140 | [Joe Mbanga](https://github.com/joembanga) <sub>&#64;joembanga</sub> | **230** | 222 | 4 | 0 | 0 |
+| 141 | [Amina Zabona](https://github.com/Aminazabona) <sub>&#64;Aminazabona</sub> | **230** | 99 | 26 | 0 | 87 |
 | 142 | [jfkalilwa73](https://github.com/jfkalilwa73) <sub>&#64;jfkalilwa73</sub> | **228** | 141 | 67 | 15 | 0 |
 | 143 | [Lane](https://github.com/jeremylanes) <sub>&#64;jeremylanes</sub> | **225** | 214 | 2 | 0 | 0 |
 | 144 | [Ansel Makomo](https://github.com/anselmk4) <sub>&#64;anselmk4</sub> | **224** | 221 | 0 | 0 | 0 |
@@ -1103,9 +1103,9 @@
 | 259 | [Emmanuel&#95;Deko&#95;W](https://github.com/EMMADEKO10) <sub>&#64;EMMADEKO10</sub> | **103** | 103 | 0 | 0 | 0 |
 | 260 | [Habamungu Batachoka](https://github.com/Habamungu22) <sub>&#64;Habamungu22</sub> | **103** | 97 | 0 | 0 | 0 |
 | 261 | [Excellence KAWEJ](https://github.com/ethanpyth) <sub>&#64;ethanpyth</sub> | **103** | 83 | 10 | 0 | 1 |
-| 262 | [Beryith Katanga](https://github.com/Beryith) <sub>&#64;Beryith</sub> | **103** | 69 | 7 | 0 | 9 |
-| 263 | [bonyi](https://github.com/bonyi06) <sub>&#64;bonyi06</sub> | **101** | 89 | 2 | 0 | 0 |
-| 264 | [Jo Bless M](https://github.com/Jose-moyo) <sub>&#64;Jose-moyo</sub> | **101** | 75 | 1 | 0 | 2 |
+| 262 | [bonyi](https://github.com/bonyi06) <sub>&#64;bonyi06</sub> | **101** | 89 | 2 | 0 | 0 |
+| 263 | [Jo Bless M](https://github.com/Jose-moyo) <sub>&#64;Jose-moyo</sub> | **101** | 75 | 1 | 0 | 2 |
+| 264 | [Beryith Katanga](https://github.com/Beryith) <sub>&#64;Beryith</sub> | **101** | 67 | 7 | 0 | 9 |
 | 265 | [Chaldin mulongo](https://github.com/chaldinmulongo977-oss) <sub>&#64;chaldinmulongo977-oss</sub> | **101** | 64 | 3 | 0 | 0 |
 | 266 | [ernesto lavigueur](https://github.com/Ernesto-IntControl) <sub>&#64;Ernesto-IntControl</sub> | **99** | 89 | 5 | 0 | 0 |
 | 267 | [MALOANI SAIDI GEORGES](https://github.com/Maloani) <sub>&#64;Maloani</sub> | **99** | 82 | 0 | 0 | 0 |
@@ -1907,7 +1907,7 @@
 | 🥇 | [Victoire Kat](https://github.com/SiegK18) <sub>&#64;SiegK18</sub> | **292** | #96 |
 | 🥈 | [Salomon Mwilo](https://github.com/Salomonmwilo) <sub>&#64;Salomonmwilo</sub> | **126** | #84 |
 | 🥉 | [Samuel BITINGINGWA](https://github.com/Samuel11s) <sub>&#64;Samuel11s</sub> | **94** | #58 |
-| 4 | [Amina Zabona](https://github.com/Aminazabona) <sub>&#64;Aminazabona</sub> | **87** | #138 |
+| 4 | [Amina Zabona](https://github.com/Aminazabona) <sub>&#64;Aminazabona</sub> | **87** | #141 |
 | 5 | [Keran](https://github.com/KeranTyrinthe) <sub>&#64;KeranTyrinthe</sub> | **80** | #167 |
 | 6 | [Arnold Leonce](https://github.com/arnold722) <sub>&#64;arnold722</sub> | **76** | #37 |
 | 7 | [Edouard KIZA NDENGO](https://github.com/edouardkne) <sub>&#64;edouardkne</sub> | **76** | #86 |

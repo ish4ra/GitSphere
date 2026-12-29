@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/sedegah"><img src="https://avatars.githubusercontent.com/u/171694895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sedegah"><b>Kimathi Sedegah</b></a><br><sub>&#64;sedegah · 320 followers</sub></td>
+<td><a href="https://github.com/sedegah"><img src="https://avatars.githubusercontent.com/u/171694895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sedegah"><b>Kimathi Sedegah</b></a><br><sub>&#64;sedegah · 311 followers</sub></td>
 <td align="right"><b>19,303</b></td>
 <td align="right">19,205</td>
 <td align="right">51</td>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/Mmabiaa"><img src="https://avatars.githubusercontent.com/u/163312213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mmabiaa"><b>Boateng Prince Agyenim</b></a><br><sub>&#64;Mmabiaa · 328 followers</sub></td>
+<td><a href="https://github.com/Mmabiaa"><img src="https://avatars.githubusercontent.com/u/163312213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mmabiaa"><b>Boateng Prince Agyenim</b></a><br><sub>&#64;Mmabiaa · 329 followers</sub></td>
 <td align="right"><b>1,491</b></td>
 <td align="right">1,208</td>
 <td align="right">243</td>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/Cedric-Raichand"><img src="https://avatars.githubusercontent.com/u/172207564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cedric-Raichand"><b>DZODZODZI CEDRICK</b></a><br><sub>&#64;Cedric-Raichand · 349 followers</sub></td>
+<td><a href="https://github.com/Cedric-Raichand"><img src="https://avatars.githubusercontent.com/u/172207564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cedric-Raichand"><b>DZODZODZI CEDRICK</b></a><br><sub>&#64;Cedric-Raichand · 348 followers</sub></td>
 <td align="right"><b>1,340</b></td>
 <td align="right">1,285</td>
 <td align="right">16</td>

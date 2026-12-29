@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/madzalo"><img src="https://avatars.githubusercontent.com/u/126821882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madzalo"><b>Resten Madzalo</b></a><br><sub>&#64;madzalo</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>332</b></td>
 <td align="right">13</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -570,24 +570,24 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/Awalu-Levison"><img src="https://avatars.githubusercontent.com/u/79022742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awalu-Levison"><b>Awalu Levison</b></a><br><sub>&#64;Awalu-Levison</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">44</td>
-<td><sub>Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/kosimasi"><img src="https://avatars.githubusercontent.com/u/149729826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kosimasi"><b>cosmas chilewani</b></a><br><sub>&#64;kosimasi</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">2</td>
 <td><sub>Blantyre Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Valent-p"><img src="https://avatars.githubusercontent.com/u/206994758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valent-p"><b>Valentino Phiri - Programmer</b></a><br><sub>&#64;Valent-p</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">47</td>
 <td><sub>Lilongwe, Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/Awalu-Levison"><img src="https://avatars.githubusercontent.com/u/79022742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awalu-Levison"><b>Awalu Levison</b></a><br><sub>&#64;Awalu-Levison</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">45</td>
+<td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -655,8 +655,8 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/XeBastian"><img src="https://avatars.githubusercontent.com/u/42617594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XeBastian"><b>Ernest Sebastian</b></a><br><sub>&#64;XeBastian</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">38</td>
+<td align="right"><b>33</b></td>
+<td align="right">40</td>
 <td><sub>Blantyre Malawi</sub></td>
 </tr>
 <tr>
@@ -835,7 +835,7 @@
 | 201 | [Ahmed twabi](https://github.com/twabi) <sub>&#64;twabi</sub> | **16** | 43 | <sub>Zomba, Malawi</sub> |
 | 202 | [Amisi Jospin Hassan](https://github.com/AmisiJospin) <sub>&#64;AmisiJospin</sub> | **16** | 38 | <sub>Lilongwe, Malawi</sub> |
 | 203 | [McDonald Namba](https://github.com/donald-88) <sub>&#64;donald-88</sub> | **16** | 26 | <sub>Malawi, Lilongwe</sub> |
-| 204 | [Martin Gulo](https://github.com/gulo-martin) <sub>&#64;gulo-martin</sub> | **16** | 21 | <sub>Malawi, Blantre</sub> |
+| 204 | [Martin Gulo](https://github.com/gulo-martin) <sub>&#64;gulo-martin</sub> | **16** | 20 | <sub>Malawi, Blantre</sub> |
 | 205 | [She Coder](https://github.com/Innocent1a) <sub>&#64;Innocent1a</sub> | **16** | 10 | <sub>malawi</sub> |
 | 206 | [Chisomo Gondwe](https://github.com/JezreelCircles) <sub>&#64;JezreelCircles</sub> | **16** | 9 | <sub>Lilongwe, Malawi.</sub> |
 | 207 | [Emmanuel Mkambankhani](https://github.com/Mkambankhani) <sub>&#64;Mkambankhani</sub> | **16** | 7 | <sub>Area 3, Lilongwe Malawi</sub> |
@@ -1055,7 +1055,7 @@
 | 413 | [afk](https://github.com/xProfanity) <sub>&#64;xProfanity</sub> | **5** | 65 | <sub>Blantyre, Malawi</sub> |
 | 414 | [peter butao](https://github.com/Peterbutao) <sub>&#64;Peterbutao</sub> | **5** | 43 | <sub>lilongwe/ malawi</sub> |
 | 415 | [nickson-majawa](https://github.com/nickson-majawa) <sub>&#64;nickson-majawa</sub> | **5** | 42 | <sub>Malawi, Blantyre</sub> |
-| 416 | [Prince Kennedy](https://github.com/princekennedy) <sub>&#64;princekennedy</sub> | **5** | 35 | <sub>Blantyre,Malawi</sub> |
+| 416 | [Prince Kennedy](https://github.com/princekennedy) <sub>&#64;princekennedy</sub> | **5** | 36 | <sub>Blantyre,Malawi</sub> |
 | 417 | [Alex Imani](https://github.com/alexdev2001) <sub>&#64;alexdev2001</sub> | **5** | 32 | <sub>Blantyre, Malawi</sub> |
 | 418 | [Wongani Kaunda](https://github.com/Wongani1) <sub>&#64;Wongani1</sub> | **5** | 32 | <sub>Malawi, Blantyre</sub> |
 | 419 | [george mustafa taumbe](https://github.com/gmt667) <sub>&#64;gmt667</sub> | **5** | 30 | <sub>Malawi</sub> |
@@ -1671,7 +1671,7 @@
 | Mzuzu | 33 | █ | #12 <a href="https://github.com/i-christian">&#64;i-christian</a> |
 | Zomba | 27 | ▊ | #31 <a href="https://github.com/ntumbuka">&#64;ntumbuka</a> |
 | Lilongwe Malawi | 23 | ▋ | #17 <a href="https://github.com/melodykellys">&#64;melodykellys</a> |
-| Blantyre Malawi | 12 | ▍ | #80 <a href="https://github.com/kosimasi">&#64;kosimasi</a> |
+| Blantyre Malawi | 12 | ▍ | #79 <a href="https://github.com/kosimasi">&#64;kosimasi</a> |
 | Mzuzu Malawi | 5 | ▏ | #28 <a href="https://github.com/Cod3ddy">&#64;Cod3ddy</a> |
 | University of Malawi | 3 | ▏ | #226 <a href="https://github.com/KondwaniChikaonda">&#64;KondwaniChikaonda</a> |
 | Rumphi | 3 | ▏ | #245 <a href="https://github.com/panjie116">&#64;panjie116</a> |

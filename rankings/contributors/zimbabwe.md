@@ -98,6 +98,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/tate2301"><img src="https://avatars.githubusercontent.com/u/16937098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tate2301"><b>Atipamara</b></a><br><sub>&#64;tate2301 · 45 followers</sub></td>
+<td align="right"><b>3,041</b></td>
+<td align="right">2,610</td>
+<td align="right">399</td>
+<td align="right">1</td>
+<td align="right">12</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/prjctimg"><img src="https://avatars.githubusercontent.com/u/104896135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prjctimg"><b>meraki 🐦⬛</b></a><br><sub>&#64;prjctimg · 280 followers</sub></td>
 <td align="right"><b>3,022</b></td>
 <td align="right">2,929</td>
@@ -106,22 +115,13 @@
 <td align="right">20</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/robiebnd"><img src="https://avatars.githubusercontent.com/u/138120031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robiebnd"><b>Robson Banda</b></a><br><sub>&#64;robiebnd · 0 followers</sub></td>
 <td align="right"><b>2,873</b></td>
 <td align="right">2,853</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/tate2301"><img src="https://avatars.githubusercontent.com/u/16937098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tate2301"><b>Atipamara</b></a><br><sub>&#64;tate2301 · 45 followers</sub></td>
-<td align="right"><b>2,827</b></td>
-<td align="right">2,408</td>
-<td align="right">390</td>
-<td align="right">1</td>
-<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -1871,8 +1871,8 @@
 | 🥇 | [Ngonidzashe Mangudya](https://github.com/iamngoni) <sub>&#64;iamngoni</sub> | **703** | #3 |
 | 🥈 | [Tapiwa Makandigona](https://github.com/tapiwamakandigona) <sub>&#64;tapiwamakandigona</sub> | **563** | #5 |
 | 🥉 | [Michael Ngonidzashe](https://github.com/Mikelesnr) <sub>&#64;Mikelesnr</sub> | **408** | #26 |
-| 4 | [visual-zimbabwe](https://github.com/visual-zimbabwe) <sub>&#64;visual-zimbabwe</sub> | **392** | #42 |
-| 5 | [Atipamara](https://github.com/tate2301) <sub>&#64;tate2301</sub> | **390** | #11 |
+| 4 | [Atipamara](https://github.com/tate2301) <sub>&#64;tate2301</sub> | **399** | #9 |
+| 5 | [visual-zimbabwe](https://github.com/visual-zimbabwe) <sub>&#64;visual-zimbabwe</sub> | **392** | #42 |
 | 6 | [Anesu Prince Ndava](https://github.com/senior-netizen) <sub>&#64;senior-netizen</sub> | **331** | #34 |
 | 7 | [Lennex Zinyando](https://github.com/zinyando) <sub>&#64;zinyando</sub> | **264** | #15 |
 | 8 | [Moreblessing Nyemba](https://github.com/morebnyemba) <sub>&#64;morebnyemba</sub> | **237** | #7 |

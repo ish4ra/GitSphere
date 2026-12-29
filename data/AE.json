@@ -5,7 +5,7 @@
 "country": {"code":"AE","name":"United Arab Emirates","slug":"united-arab-emirates"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":684,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":1,"terms":98,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":684,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":1,"terms":98,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDONmu-ag","name":"pentagi","nameWithOwner":"vxcontrol/pentagi","url":"https://github.com/vxcontrol/pentagi","description":"Fully autonomous AI Agents system capable of performing complex penetration testing tasks","stars":36978,"forks":6147,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2025-01-06T22:22:48Z","pushedAt":"2026-12-08T04:02:16Z","archived":false,"owner":{"login":"vxcontrol","name":"VXControl","type":"Organization","url":"https://github.com/vxcontrol","location":"United Arab Emirates","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOVbNNlg","name":"misterdownloadmanager","nameWithOwner":"anefzaoui/misterdownloadmanager","url":"https://github.com/anefzaoui/misterdownloadmanager","description":"misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux","stars":27950,"forks":2265,"primaryLanguage":"Rust","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-10-29T01:25:19Z","pushedAt":"2026-12-29T07:49:36Z","archived":false,"owner":{"login":"anefzaoui","name":"Ahmed Nefzaoui","type":"User","url":"https://github.com/anefzaoui","location":"Dubai, UAE","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyNzk1NTU3OTU=","name":"anmol098","nameWithOwner":"anmol098/anmol098","url":"https://github.com/anmol098/anmol098","description":"If you are forking please do not forget to star the repo","stars":695,"forks":811,"primaryLanguage":null,"license":null,"createdAt":"2020-07-14T10:36:00Z","pushedAt":"2026-12-27T06:45:51Z","archived":false,"owner":{"login":"anmol098","name":"Anmol Singh","type":"User","url":"https://github.com/anmol098","location":"Dubai","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDOV8cpMQ","name":"muster","nameWithOwner":"spytensor/muster","url":"https://github.com/spytensor/muster","description":"Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365. An enterprise agent workspace with the control plane built in: web, desktop and iOS clien…","stars":684,"forks":0,"primaryLanguage":"TypeScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-11-26T04:37:31Z","pushedAt":"2026-11-29T16:57:23Z","archived":false,"owner":{"login":"spytensor","name":"Chaojie Zhu","type":"User","url":"https://github.com/spytensor","location":"Dubai","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "f21b1ea3d8c81f6a",
-"updatedAt": "2026-12-29T12:47:18.431Z",
+"contentHash": "12eb9323d1341207",
+"updatedAt": "2026-12-29T18:39:14.964Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-29T12:47:18.431Z"
+"generatedAt": "2026-12-29T18:39:14.964Z"
 }

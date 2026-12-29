@@ -133,14 +133,14 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 14 | 🇹🇭 [Thailand](./thailand.md) | 🟢 100 | 200k | <sub>elysiajs/elysia · ★ 20k</sub> |
 | 15 | 🇨🇾 [Cyprus](./cyprus.md) | 🟢 100 | 197k | <sub>AdguardTeam/AdGuardHome · ★ 40k</sub> |
 | 16 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟢 100 | 170k | <sub>htr-tech/zphisher · ★ 18k</sub> |
-| 17 | 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟢 100 | 128k | <sub>0xAX/linux-insides · ★ 34k</sub> |
+| 17 | 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟢 100 | 127k | <sub>0xAX/linux-insides · ★ 34k</sub> |
 | 18 | 🇮🇷 [Iran](./iran.md) | 🟢 100 | 123k | <sub>amir1376/ab-download-manager · ★ 20k</sub> |
 | 19 | 🇵🇭 [Philippines](./philippines.md) | 🟢 100 | 118k | <sub>audreyfeldroy/favicon-cheat-sheet · ★ 9.9k</sub> |
 | 20 | 🇲🇾 [Malaysia](./malaysia.md) | 🟢 100 | 113k | <sub>MoonTechLab/LunaTV · ★ 11k</sub> |
 | 21 | 🇦🇲 [Armenia](./armenia.md) | 🟢 100 | 96k | <sub>nopSolutions/nopCommerce · ★ 10k</sub> |
 | 22 | 🇱🇰 [Sri Lanka](./sri-lanka.md) | 🟢 100 | 90k | <sub>neutralinojs/neutralinojs · ★ 8.7k</sub> |
 | 23 | 🇬🇪 [Georgia](./georgia.md) | 🟢 100 | 79k | <sub>databasus/databasus · ★ 9.5k</sub> |
-| 24 | 🇳🇵 [Nepal](./nepal.md) | 🟢 100 | 64k | <sub>lohanidamodar/flutter&#95;ui&#95;challenges · ★ 4.7k</sub> |
+| 24 | 🇳🇵 [Nepal](./nepal.md) | 🟢 100 | 63k | <sub>lohanidamodar/flutter&#95;ui&#95;challenges · ★ 4.7k</sub> |
 | 25 | 🇸🇦 [Saudi Arabia](./saudi-arabia.md) | 🟢 100 | 46k | <sub>orangci/walls-catppuccin-mocha · ★ 3.0k</sub> |
 | 26 | 🇺🇿 [Uzbekistan](./uzbekistan.md) | 🟢 100 | 40k | <sub>keylase/nvidia-patch · ★ 4.9k</sub> |
 | 27 | 🇲🇴 [Macao](./macao.md) | 🟡 100 | 29k | <sub>spiritLHLS/ecs · ★ 7.4k</sub> |

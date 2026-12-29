@@ -993,23 +993,23 @@
 | 351 | [Dmitry](https://github.com/dmalinooov) <sub>&#64;dmalinooov</sub> | **25** | 5 | <sub>Vilnius, Lithuania</sub> |
 | 352 | [Linas Juodvalkis](https://github.com/Linojus) <sub>&#64;Linojus</sub> | **25** | 3 | <sub>Lithuania</sub> |
 | 353 | [Asta Bankauske](https://github.com/astab) <sub>&#64;astab</sub> | **25** | 1 | <sub>Lithuania</sub> |
-| 354 | [Matas Minelga](https://github.com/ashirviskas) <sub>&#64;ashirviskas</sub> | **24** | 128 | <sub>Lithuania</sub> |
-| 355 | [Stephen Adesina](https://github.com/Adstefnum) <sub>&#64;Adstefnum</sub> | **24** | 114 | <sub>Kaunas, Lithuania</sub> |
-| 356 | [Aistis](https://github.com/aistis-) <sub>&#64;aistis-</sub> | **24** | 50 | <sub>Vilnius, Lithuania</sub> |
-| 357 | [Lizaveta D.](https://github.com/haslie22) <sub>&#64;haslie22</sub> | **24** | 43 | <sub>Vilnius, Lithuania</sub> |
-| 358 | [Karolis Šarapnickis](https://github.com/karolis-sh) <sub>&#64;karolis-sh</sub> | **24** | 39 | <sub>Vilnius, Lithuania</sub> |
-| 359 | [Dilki Sandunika Rathnayaka](https://github.com/DilkiSandunika) <sub>&#64;DilkiSandunika</sub> | **24** | 35 | <sub>Lithuania</sub> |
-| 360 | [Martynas](https://github.com/mkazlauskas) <sub>&#64;mkazlauskas</sub> | **24** | 23 | <sub>Lithuania</sub> |
-| 361 | [Karolis Krušinskas](https://github.com/SIL0RAK) <sub>&#64;SIL0RAK</sub> | **24** | 14 | <sub>Lithuania</sub> |
-| 362 | [David](https://github.com/davseby) <sub>&#64;davseby</sub> | **24** | 13 | <sub>Lithuania</sub> |
-| 363 | [Salvijus K.](https://github.com/SKPG-Tech) <sub>&#64;SKPG-Tech</sub> | **24** | 9 | <sub>Vilnius, Lithuania</sub> |
-| 364 | [Vidas Pažusis](https://github.com/vidas) <sub>&#64;vidas</sub> | **24** | 9 | <sub>Lithuania</sub> |
-| 365 | [Simonas Pauliukevičius](https://github.com/Varnius) <sub>&#64;Varnius</sub> | **24** | 8 | <sub>Vilnius, Lithuania</sub> |
-| 366 | [Ricardas Jonaitis](https://github.com/rjonaitis) <sub>&#64;rjonaitis</sub> | **24** | 7 | <sub>Lithuania</sub> |
-| 367 | [Saulius Systems](https://github.com/worktravel-saulius) <sub>&#64;worktravel-saulius</sub> | **24** | 7 | <sub>Lithuania · UK &amp; Eastern Europe</sub> |
-| 368 | [BioMike](https://github.com/BioMikeUkr) <sub>&#64;BioMikeUkr</sub> | **24** | 0 | <sub>Vilnius</sub> |
-| 369 | [Donatas Navidonskis](https://github.com/doniz) <sub>&#64;doniz</sub> | **24** | 0 | <sub>Vilnius, Lithuania</sub> |
-| 370 | [Vladas Zakrevskis](https://github.com/VladasZ) <sub>&#64;VladasZ</sub> | **23** | 140 | <sub>Lithuania, Klaipėda</sub> |
+| 354 | [Stephen Adesina](https://github.com/Adstefnum) <sub>&#64;Adstefnum</sub> | **24** | 114 | <sub>Kaunas, Lithuania</sub> |
+| 355 | [Aistis](https://github.com/aistis-) <sub>&#64;aistis-</sub> | **24** | 50 | <sub>Vilnius, Lithuania</sub> |
+| 356 | [Lizaveta D.](https://github.com/haslie22) <sub>&#64;haslie22</sub> | **24** | 43 | <sub>Vilnius, Lithuania</sub> |
+| 357 | [Karolis Šarapnickis](https://github.com/karolis-sh) <sub>&#64;karolis-sh</sub> | **24** | 39 | <sub>Vilnius, Lithuania</sub> |
+| 358 | [Dilki Sandunika Rathnayaka](https://github.com/DilkiSandunika) <sub>&#64;DilkiSandunika</sub> | **24** | 35 | <sub>Lithuania</sub> |
+| 359 | [Martynas](https://github.com/mkazlauskas) <sub>&#64;mkazlauskas</sub> | **24** | 23 | <sub>Lithuania</sub> |
+| 360 | [Karolis Krušinskas](https://github.com/SIL0RAK) <sub>&#64;SIL0RAK</sub> | **24** | 14 | <sub>Lithuania</sub> |
+| 361 | [David](https://github.com/davseby) <sub>&#64;davseby</sub> | **24** | 13 | <sub>Lithuania</sub> |
+| 362 | [Salvijus K.](https://github.com/SKPG-Tech) <sub>&#64;SKPG-Tech</sub> | **24** | 9 | <sub>Vilnius, Lithuania</sub> |
+| 363 | [Vidas Pažusis](https://github.com/vidas) <sub>&#64;vidas</sub> | **24** | 9 | <sub>Lithuania</sub> |
+| 364 | [Simonas Pauliukevičius](https://github.com/Varnius) <sub>&#64;Varnius</sub> | **24** | 8 | <sub>Vilnius, Lithuania</sub> |
+| 365 | [Ricardas Jonaitis](https://github.com/rjonaitis) <sub>&#64;rjonaitis</sub> | **24** | 7 | <sub>Lithuania</sub> |
+| 366 | [Saulius Systems](https://github.com/worktravel-saulius) <sub>&#64;worktravel-saulius</sub> | **24** | 7 | <sub>Lithuania · UK &amp; Eastern Europe</sub> |
+| 367 | [BioMike](https://github.com/BioMikeUkr) <sub>&#64;BioMikeUkr</sub> | **24** | 0 | <sub>Vilnius</sub> |
+| 368 | [Donatas Navidonskis](https://github.com/doniz) <sub>&#64;doniz</sub> | **24** | 0 | <sub>Vilnius, Lithuania</sub> |
+| 369 | [Vladas Zakrevskis](https://github.com/VladasZ) <sub>&#64;VladasZ</sub> | **23** | 140 | <sub>Lithuania, Klaipėda</sub> |
+| 370 | [Matas Minelga](https://github.com/ashirviskas) <sub>&#64;ashirviskas</sub> | **23** | 128 | <sub>Lithuania</sub> |
 | 371 | [Mahmoud](https://github.com/elmahdim) <sub>&#64;elmahdim</sub> | **23** | 102 | <sub>Vilnius, Lithuania</sub> |
 | 372 | [Valeras Narbutas](https://github.com/ValerasNarbutas) <sub>&#64;ValerasNarbutas</sub> | **23** | 93 | <sub>Vilnius, Lithuania</sub> |
 | 373 | [Domantas Mauruča](https://github.com/Dohxis) <sub>&#64;Dohxis</sub> | **23** | 60 | <sub>Kaunas, Lithuania</sub> |

@@ -171,59 +171,59 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/kumarguo7595.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2"><b>kumarguo7595/ansys-ls-dyna-2024-r2</b></a><br><sub>Ansys LS-DYNA 2024 R2; explicit finite element and multiphysics solver for Windows desktop; crash simulation, impact an…</sub></td>
+<td align="right"><b>683</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/elliotgaramendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elliotgaramendi/learning-git"><b>elliotgaramendi/learning-git</b></a><br><sub>Linea de aprendizaje de Git desde 0.</sub></td>
 <td align="right"><b>679</b></td>
 <td align="right">156</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/godofredoninja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godofredoninja/Mapache"><b>godofredoninja/Mapache</b></a><br><sub>You can use the theme Mapache for ghost in: Blog - Magazine - Landing page - Personal page - Photographers. and in many…</sub></td>
 <td align="right"><b>637</b></td>
 <td align="right">206</td>
 <td>Handlebars</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/DeluxeAlonso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeluxeAlonso/UpcomingMovies"><b>DeluxeAlonso/UpcomingMovies</b></a><br><sub>Movies app written in Swift 5 using the TMDb API and demonstrating Clean Architecture, Dependency Injection, MVVM and C…</sub></td>
 <td align="right"><b>604</b></td>
 <td align="right">70</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
 <td align="right"><b>589</b></td>
 <td align="right">38</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/saintplay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saintplay/vue-swatches"><b>saintplay/vue-swatches</b></a><br><sub>:art: Help the user picking beautiful colors!</sub></td>
 <td align="right"><b>564</b></td>
 <td align="right">52</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-hono"><b>sergiodxa/remix-hono</b></a><br><sub>Hono middlewares for Remix</sub></td>
 <td align="right"><b>552</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/emedinaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emedinaa/kotlin-mvvm"><b>emedinaa/kotlin-mvvm</b></a><br><sub>MVVM(Model View ViewModel) sample in Kotlin using the components ViewModel, LiveData and Retrofit library</sub></td>
 <td align="right"><b>549</b></td>
 <td align="right">115</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/kumarguo7595.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2"><b>kumarguo7595/ansys-ls-dyna-2024-r2</b></a><br><sub>Ansys LS-DYNA 2024 R2; explicit finite element and multiphysics solver for Windows desktop; crash simulation, impact an…</sub></td>
-<td align="right"><b>480</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -738,9 +738,9 @@
 | CSS | 6 | ███▍ | 5.1k | #4 <a href="https://github.com/rafaelmardojai/firefox-gnome-theme">rafaelmardojai/firefox-gnome-theme</a> |
 | Java | 6 | ███▍ | 3.9k | #13 <a href="https://github.com/devaige/DatePicker">devaige/DatePicker</a> |
 | PHP | 5 | ██▉ | 1.4k | #35 <a href="https://github.com/mccarlosen/laravel-mpdf">mccarlosen/laravel-mpdf</a> |
-| Rust | 4 | ██▎ | 1.7k | #29 <a href="https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2">kumarguo7595/ansys-ls-dyna-2024-r2</a> |
+| Rust | 4 | ██▎ | 1.9k | #22 <a href="https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2">kumarguo7595/ansys-ls-dyna-2024-r2</a> |
 | C | 4 | ██▎ | 1.5k | #31 <a href="https://github.com/leonardo-alegria/garlic-llm">leonardo-alegria/garlic-llm</a> |
-| Swift | 4 | ██▎ | 1.3k | #24 <a href="https://github.com/DeluxeAlonso/UpcomingMovies">DeluxeAlonso/UpcomingMovies</a> |
+| Swift | 4 | ██▎ | 1.3k | #25 <a href="https://github.com/DeluxeAlonso/UpcomingMovies">DeluxeAlonso/UpcomingMovies</a> |
 | No language detected | 4 | ██▎ | 1.2k | #36 <a href="https://github.com/desdelinux/awesome-odoo">desdelinux/awesome-odoo</a> |
 | C++ | 3 | █▊ | 8.2k | #3 <a href="https://github.com/dcajasn/Riskfolio-Lib">dcajasn/Riskfolio-Lib</a> |
 | Kotlin | 3 | █▊ | 3.5k | #7 <a href="https://github.com/devaige/WheelPicker">devaige/WheelPicker</a> |

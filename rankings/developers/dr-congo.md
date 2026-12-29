@@ -953,10 +953,10 @@
 | 311 | [Nathan TELA](https://github.com/GreyShellzone) <sub>&#64;GreyShellzone</sub> | **9** | 10 | <sub>Lubumbashi</sub> |
 | 312 | [Belotti WENZE](https://github.com/Belotti17) <sub>&#64;Belotti17</sub> | **9** | 8 | <sub>Kinshasa,RDC</sub> |
 | 313 | [Josaphat Imani nathan](https://github.com/josaphatim) <sub>&#64;josaphatim</sub> | **9** | 6 | <sub>Nord-kivu, Goma</sub> |
-| 314 | [Herve ngalamulume](https://github.com/01herve) <sub>&#64;01herve</sub> | **9** | 5 | <sub>LUBUMBASHI</sub> |
-| 315 | [Donel Mayala](https://github.com/DonelMayala) <sub>&#64;DonelMayala</sub> | **9** | 5 | <sub>Lubumbashi</sub> |
-| 316 | [Andy Mbuyi](https://github.com/Mkandy25) <sub>&#64;Mkandy25</sub> | **9** | 5 | <sub>DR Congo, Lubumbashi</sub> |
-| 317 | [Victoire Kat](https://github.com/SiegK18) <sub>&#64;SiegK18</sub> | **9** | 5 | <sub>Avenue Industrielle, Quartier I…</sub> |
+| 314 | [Victoire Kat](https://github.com/SiegK18) <sub>&#64;SiegK18</sub> | **9** | 6 | <sub>Avenue Industrielle, Quartier I…</sub> |
+| 315 | [Herve ngalamulume](https://github.com/01herve) <sub>&#64;01herve</sub> | **9** | 5 | <sub>LUBUMBASHI</sub> |
+| 316 | [Donel Mayala](https://github.com/DonelMayala) <sub>&#64;DonelMayala</sub> | **9** | 5 | <sub>Lubumbashi</sub> |
+| 317 | [Andy Mbuyi](https://github.com/Mkandy25) <sub>&#64;Mkandy25</sub> | **9** | 5 | <sub>DR Congo, Lubumbashi</sub> |
 | 318 | [Yves Murhula Balyahamwabo](https://github.com/murhulayves) <sub>&#64;murhulayves</sub> | **9** | 4 | <sub>BUKAVU, SK RDC</sub> |
 | 319 | [Roger Mutoto Manu](https://github.com/RogerMutoto) <sub>&#64;RogerMutoto</sub> | **9** | 4 | <sub>Kinshasa / RDC</sub> |
 | 320 | [HUBERT MISONIA](https://github.com/Wakmazel) <sub>&#64;Wakmazel</sub> | **9** | 4 | <sub>République Démocratique du Congo</sub> |

@@ -821,10 +821,10 @@
 | 187 | [Fousseyni DIALLO](https://github.com/TysonCoding) <sub>&#64;TysonCoding</sub> | **2** | 13 | <sub>MALI</sub> |
 | 188 | [adibanoor](https://github.com/buttadiba) <sub>&#64;buttadiba</sub> | **2** | 11 | <sub>west Africa/Mali</sub> |
 | 189 | [Moussa Samina](https://github.com/moussasamina) <sub>&#64;moussasamina</sub> | **2** | 11 | <sub>Bamako, Mali</sub> |
-| 190 | [A.A.Lansar](https://github.com/AlphaLansar) <sub>&#64;AlphaLansar</sub> | **2** | 10 | <sub>Bamako / Mali</sub> |
-| 191 | [Diarra Dah](https://github.com/dahmonzon) <sub>&#64;dahmonzon</sub> | **2** | 10 | <sub>Mali</sub> |
-| 192 | [Elhadji](https://github.com/elhdiagne3) <sub>&#64;elhdiagne3</sub> | **2** | 10 | <sub>Bamako/Mali</sub> |
-| 193 | [Yaya DIALLO](https://github.com/yaspi00005) <sub>&#64;yaspi00005</sub> | **2** | 10 | <sub>Bamako</sub> |
+| 190 | [Yaya DIALLO](https://github.com/yaspi00005) <sub>&#64;yaspi00005</sub> | **2** | 11 | <sub>Bamako</sub> |
+| 191 | [A.A.Lansar](https://github.com/AlphaLansar) <sub>&#64;AlphaLansar</sub> | **2** | 10 | <sub>Bamako / Mali</sub> |
+| 192 | [Diarra Dah](https://github.com/dahmonzon) <sub>&#64;dahmonzon</sub> | **2** | 10 | <sub>Mali</sub> |
+| 193 | [Elhadji](https://github.com/elhdiagne3) <sub>&#64;elhdiagne3</sub> | **2** | 10 | <sub>Bamako/Mali</sub> |
 | 194 | [Mohamed Papa Diarra](https://github.com/gitmpd) <sub>&#64;gitmpd</sub> | **2** | 9 | <sub>Mali</sub> |
 | 195 | [Mariam Fatime](https://github.com/MariamFatime) <sub>&#64;MariamFatime</sub> | **2** | 9 | <sub>Bamako, Mali</sub> |
 | 196 | [Souleymane](https://github.com/CissokhoSouleymane) <sub>&#64;CissokhoSouleymane</sub> | **2** | 8 | <sub>Bamako/Mali</sub> |
@@ -1035,9 +1035,9 @@
 | 393 | [Mohamed Traore](https://github.com/Moh0401) <sub>&#64;Moh0401</sub> | **0** | 24 | <sub>BAMAKO</sub> |
 | 394 | [Abdoulaye](https://github.com/Abdoulaye-T) <sub>&#64;Abdoulaye-T</sub> | **0** | 19 | <sub>Mali, Bamako</sub> |
 | 395 | [Sourouga Coulibaly](https://github.com/CoulibalySourouga) <sub>&#64;CoulibalySourouga</sub> | **0** | 19 | <sub>Bamako, Mali</sub> |
-| 396 | [dcsambaa](https://github.com/dcsambaa) <sub>&#64;dcsambaa</sub> | **0** | 14 | <sub>Bamako/Mali, Hippodrome</sub> |
-| 397 | [Devle](https://github.com/devle-coder) <sub>&#64;devle-coder</sub> | **0** | 14 | <sub>Mali</sub> |
-| 398 | [el-jeff](https://github.com/kone51184a-pixel) <sub>&#64;kone51184a-pixel</sub> | **0** | 14 | <sub>Bamako</sub> |
+| 396 | [el-jeff](https://github.com/kone51184a-pixel) <sub>&#64;kone51184a-pixel</sub> | **0** | 15 | <sub>Bamako</sub> |
+| 397 | [dcsambaa](https://github.com/dcsambaa) <sub>&#64;dcsambaa</sub> | **0** | 14 | <sub>Bamako/Mali, Hippodrome</sub> |
+| 398 | [Devle](https://github.com/devle-coder) <sub>&#64;devle-coder</sub> | **0** | 14 | <sub>Mali</sub> |
 | 399 | [Moussa Diakite](https://github.com/moussa2811) <sub>&#64;moussa2811</sub> | **0** | 14 | <sub>Mali</sub> |
 | 400 | [nomad](https://github.com/cepstralspike) <sub>&#64;cepstralspike</sub> | **0** | 13 | <sub>Timbuktu</sub> |
 | 401 | [Mamadou KONATE](https://github.com/geek-Konate) <sub>&#64;geek-Konate</sub> | **0** | 12 | <sub>Mali</sub> |

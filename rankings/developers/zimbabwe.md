@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/tate2301"><img src="https://avatars.githubusercontent.com/u/16937098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tate2301"><b>Atipamara</b></a><br><sub>&#64;tate2301</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><sub>Masvingo, Zimbabwe</sub></td>
 </tr>
 <tr>
@@ -829,7 +829,7 @@
 | 195 | [Bruce Chigwa](https://github.com/BruceIC) <sub>&#64;BruceIC</sub> | **21** | 7 | <sub>Harare, Zimbabwe</sub> |
 | 196 | [thembelihle-ncube](https://github.com/thembiencube08-dotcom) <sub>&#64;thembiencube08-dotcom</sub> | **20** | 139 | <sub>Bulawayo Zimbabwe</sub> |
 | 197 | [Bruce Migeri](https://github.com/bruce-mig) <sub>&#64;bruce-mig</sub> | **20** | 136 | <sub>Zimbabwe</sub> |
-| 198 | [Douglas Maringa](https://github.com/douglasmaringa) <sub>&#64;douglasmaringa</sub> | **20** | 96 | <sub>Zimbabwe</sub> |
+| 198 | [Douglas Maringa](https://github.com/douglasmaringa) <sub>&#64;douglasmaringa</sub> | **20** | 97 | <sub>Zimbabwe</sub> |
 | 199 | [Munyaradzi chakwenya](https://github.com/munyaradzichakwenya60-coder) <sub>&#64;munyaradzichakwenya60-coder</sub> | **20** | 90 | <sub>Bulawayo Zimbabwe</sub> |
 | 200 | [Menelisi Ngwenya](https://github.com/menelisingwenya) <sub>&#64;menelisingwenya</sub> | **20** | 87 | <sub>Zimbabwe Bulawayo</sub> |
 | 201 | [Pelagia Svare](https://github.com/pelagiasvare) <sub>&#64;pelagiasvare</sub> | **20** | 85 | <sub>Bulawayo, Zimbabwe</sub> |

@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/MoDev-dev"><img src="https://avatars.githubusercontent.com/u/280052466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoDev-dev"><b>Mohamed</b></a><br><sub>&#64;MoDev-dev · 2 followers</sub></td>
+<td><a href="https://github.com/MoDev-dev"><img src="https://avatars.githubusercontent.com/u/280052466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoDev-dev"><b>Mohamed</b></a><br><sub>&#64;MoDev-dev · 1 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">26</td>
 <td align="right">0</td>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/SEKOU625nabe"><img src="https://avatars.githubusercontent.com/u/189737086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SEKOU625nabe"><b>Sekou Djafode Nabé</b></a><br><sub>&#64;SEKOU625nabe · 2 followers</sub></td>
+<td><a href="https://github.com/SEKOU625nabe"><img src="https://avatars.githubusercontent.com/u/189737086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SEKOU625nabe"><b>Sekou Djafode Nabé</b></a><br><sub>&#64;SEKOU625nabe · 1 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">24</td>
 <td align="right">0</td>

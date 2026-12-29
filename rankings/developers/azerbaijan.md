@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56</sub></td>
-<td align="right"><b>2,075</b></td>
+<td align="right"><b>2,077</b></td>
 <td align="right">134</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/nurullaibadov"><img src="https://avatars.githubusercontent.com/u/151769024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurullaibadov"><b>Nurulla Ibadov</b></a><br><sub>&#64;nurullaibadov</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>362</b></td>
 <td align="right">164</td>
 <td><sub>Azerbaijan,Baku</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/KhanbalaRashidov"><img src="https://avatars.githubusercontent.com/u/50279392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhanbalaRashidov"><b>Khanbala Rashidov</b></a><br><sub>&#64;KhanbalaRashidov</sub></td>
-<td align="right"><b>363</b></td>
+<td align="right"><b>358</b></td>
 <td align="right">185</td>
 <td><sub>Baku/Azerbaijan</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hmd37"><img src="https://avatars.githubusercontent.com/u/168060829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmd37"><b>Ahmad Allahverdiyev</b></a><br><sub>&#64;hmd37</sub></td>
-<td align="right"><b>331</b></td>
+<td align="right"><b>325</b></td>
 <td align="right">24</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/lamanwrk"><img src="https://avatars.githubusercontent.com/u/188666084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lamanwrk"><b>laman mammadova</b></a><br><sub>&#64;lamanwrk</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">5</td>
 <td><sub>Abseron, Baki</sub></td>
 </tr>
@@ -944,18 +944,18 @@
 | 302 | [Rasim Mammadov](https://github.com/rasimatics) <sub>&#64;rasimatics</sub> | **40** | 17 | <sub>Azerbaijan</sub> |
 | 303 | [Ali Ramazanov](https://github.com/aliramazanov) <sub>&#64;aliramazanov</sub> | **40** | 10 | <sub>Baku, Azerbaijan</sub> |
 | 304 | [Murad](https://github.com/muradheydarov) <sub>&#64;muradheydarov</sub> | **39** | 142 | <sub>Azerbaijan, Baku</sub> |
-| 305 | [Intigam Guluzade](https://github.com/intiqamquluzada) <sub>&#64;intiqamquluzada</sub> | **39** | 89 | <sub>Baku</sub> |
-| 306 | [Eltac](https://github.com/eltac-malik) <sub>&#64;eltac-malik</sub> | **39** | 75 | <sub>Azerbaijan/Baku</sub> |
-| 307 | [Leyla Badalzada](https://github.com/leylabadalzada) <sub>&#64;leylabadalzada</sub> | **39** | 62 | <sub>Baku, Azerbaijan</sub> |
-| 308 | [Gabil Gurbanov](https://github.com/ggurbanv) <sub>&#64;ggurbanv</sub> | **39** | 48 | <sub>Baku, Azerbaijan</sub> |
-| 309 | [Ayxan Isgenderzade](https://github.com/Isgnderx) <sub>&#64;Isgnderx</sub> | **39** | 36 | <sub>Azerbaijan</sub> |
-| 310 | [Emil Mammadzada](https://github.com/emilmammadzada99) <sub>&#64;emilmammadzada99</sub> | **39** | 27 | <sub>Azerbaijan</sub> |
-| 311 | [Kamran](https://github.com/kamurano) <sub>&#64;kamurano</sub> | **39** | 22 | <sub>Azerbaijan</sub> |
-| 312 | [Ayna Amrah](https://github.com/Ayna-Amrahova) <sub>&#64;Ayna-Amrahova</sub> | **39** | 20 | <sub>Baku, Azerbaijan</sub> |
-| 313 | [rafok2v9c](https://github.com/rafosw) <sub>&#64;rafosw</sub> | **39** | 12 | <sub>Azerbaijan</sub> |
-| 314 | [Таир Ахмедов](https://github.com/DarkP1xel) <sub>&#64;DarkP1xel</sub> | **39** | 1 | <sub>Азербайджан, г. Баку</sub> |
-| 315 | [Ilkin Ibrahimov](https://github.com/ilkinibra) <sub>&#64;ilkinibra</sub> | **38** | 124 | <sub>Baku, Azerbaijan</sub> |
-| 316 | [Hasan Musayev](https://github.com/hsmyv) <sub>&#64;hsmyv</sub> | **38** | 102 | <sub>Azerbaijan</sub> |
+| 305 | [Hasan Musayev](https://github.com/hsmyv) <sub>&#64;hsmyv</sub> | **39** | 103 | <sub>Azerbaijan</sub> |
+| 306 | [Intigam Guluzade](https://github.com/intiqamquluzada) <sub>&#64;intiqamquluzada</sub> | **39** | 89 | <sub>Baku</sub> |
+| 307 | [Eltac](https://github.com/eltac-malik) <sub>&#64;eltac-malik</sub> | **39** | 75 | <sub>Azerbaijan/Baku</sub> |
+| 308 | [Leyla Badalzada](https://github.com/leylabadalzada) <sub>&#64;leylabadalzada</sub> | **39** | 62 | <sub>Baku, Azerbaijan</sub> |
+| 309 | [Gabil Gurbanov](https://github.com/ggurbanv) <sub>&#64;ggurbanv</sub> | **39** | 48 | <sub>Baku, Azerbaijan</sub> |
+| 310 | [Ayxan Isgenderzade](https://github.com/Isgnderx) <sub>&#64;Isgnderx</sub> | **39** | 36 | <sub>Azerbaijan</sub> |
+| 311 | [Emil Mammadzada](https://github.com/emilmammadzada99) <sub>&#64;emilmammadzada99</sub> | **39** | 27 | <sub>Azerbaijan</sub> |
+| 312 | [Kamran](https://github.com/kamurano) <sub>&#64;kamurano</sub> | **39** | 22 | <sub>Azerbaijan</sub> |
+| 313 | [Ayna Amrah](https://github.com/Ayna-Amrahova) <sub>&#64;Ayna-Amrahova</sub> | **39** | 20 | <sub>Baku, Azerbaijan</sub> |
+| 314 | [rafok2v9c](https://github.com/rafosw) <sub>&#64;rafosw</sub> | **39** | 12 | <sub>Azerbaijan</sub> |
+| 315 | [Таир Ахмедов](https://github.com/DarkP1xel) <sub>&#64;DarkP1xel</sub> | **39** | 1 | <sub>Азербайджан, г. Баку</sub> |
+| 316 | [Ilkin Ibrahimov](https://github.com/ilkinibra) <sub>&#64;ilkinibra</sub> | **38** | 124 | <sub>Baku, Azerbaijan</sub> |
 | 317 | [Gunel Yusubova](https://github.com/GunelYusuf) <sub>&#64;GunelYusuf</sub> | **38** | 78 | <sub>Baku</sub> |
 | 318 | [Suleyman Suleymanzade](https://github.com/SuleymanSuleymanzade) <sub>&#64;SuleymanSuleymanzade</sub> | **38** | 53 | <sub>Baku</sub> |
 | 319 | [Goshgar Mirzayev](https://github.com/goshgarmirzayev) <sub>&#64;goshgarmirzayev</sub> | **38** | 46 | <sub>Baku,Azerbaijan</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,287 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,389 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

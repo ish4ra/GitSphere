@@ -991,7 +991,7 @@
 | 349 | [Emilio Vásquez](https://github.com/RagdeSey) <sub>&#64;RagdeSey</sub> | **14** | 5 | <sub>El Salvador</sub> |
 | 350 | [Alexander Zelaya](https://github.com/AlexanderZelaya) <sub>&#64;AlexanderZelaya</sub> | **14** | 2 | <sub>El Salvador</sub> |
 | 351 | [Jaime Arriola](https://github.com/ing-arriola) <sub>&#64;ing-arriola</sub> | **13** | 166 | <sub>El Salvador</sub> |
-| 352 | [Francisco José Valle Cornejo](https://github.com/C3SC0-V4113) <sub>&#64;C3SC0-V4113</sub> | **13** | 126 | <sub>El Salvador, San Salvador</sub> |
+| 352 | [Francisco José Valle Cornejo](https://github.com/C3SC0-V4113) <sub>&#64;C3SC0-V4113</sub> | **13** | 128 | <sub>El Salvador, San Salvador</sub> |
 | 353 | [José Deodanes](https://github.com/josedev99) <sub>&#64;josedev99</sub> | **13** | 113 | <sub>El Salvador</sub> |
 | 354 | [Héctor Martínez](https://github.com/hector-manny) <sub>&#64;hector-manny</sub> | **13** | 91 | <sub>El Salvador</sub> |
 | 355 | [Jeffrey Mardoqueo](https://github.com/JeffreyMardoqueo-17) <sub>&#64;JeffreyMardoqueo-17</sub> | **13** | 74 | <sub>El Salvador</sub> |
@@ -1347,7 +1347,7 @@
 | 697 | [jgarcia92](https://github.com/jgarcia92) <sub>&#64;jgarcia92</sub> | **6** | 208 | <sub>San Salvador, El Salvador</sub> |
 | 698 | [Gustavo González Montero](https://github.com/Gustavolando) <sub>&#64;Gustavolando</sub> | **6** | 133 | <sub>San José Costa Rica</sub> |
 | 699 | [Vladimir Ascencio](https://github.com/Ascencio7) <sub>&#64;Ascencio7</sub> | **6** | 119 | <sub>El Salvador</sub> |
-| 700 | [Jose Developer](https://github.com/JoseDev155) <sub>&#64;JoseDev155</sub> | **6** | 113 | <sub>El Salvador</sub> |
+| 700 | [Jose Developer](https://github.com/JoseDev155) <sub>&#64;JoseDev155</sub> | **6** | 114 | <sub>El Salvador</sub> |
 | 701 | [calderonra](https://github.com/calderonra) <sub>&#64;calderonra</sub> | **6** | 97 | <sub>El Salvador</sub> |
 | 702 | [Kevin Sánchez](https://github.com/kevin19sanchez) <sub>&#64;kevin19sanchez</sub> | **6** | 81 | <sub>San Salvador, El Salvador</sub> |
 | 703 | [Juan Pablo Flores Diaz](https://github.com/JuanPabloFloresDiaz) <sub>&#64;JuanPabloFloresDiaz</sub> | **6** | 76 | <sub>Mejicanos, San Salvador</sub> |

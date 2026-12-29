@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/NexiusTailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NexiusTailer/Nex-AC"><b>NexiusTailer/Nex-AC</b></a><br><sub>Anticheat system</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">165</td>
 <td>Pawn</td>
 </tr>
@@ -753,7 +753,7 @@
 | Assembly | 1 | ▋ | 329 | #46 <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly">cyneprepou4uk/NES-Games-Disassembly</a> |
 | Erlang | 1 | ▋ | 329 | #45 <a href="https://github.com/yzh44yzh/practical_erlang">yzh44yzh/practical&#95;erlang</a> |
 | C | 1 | ▋ | 254 | #56 <a href="https://github.com/sybrexsys/VersyPDF">sybrexsys/VersyPDF</a> |
-| Pawn | 1 | ▋ | 248 | #58 <a href="https://github.com/NexiusTailer/Nex-AC">NexiusTailer/Nex-AC</a> |
+| Pawn | 1 | ▋ | 249 | #58 <a href="https://github.com/NexiusTailer/Nex-AC">NexiusTailer/Nex-AC</a> |
 | Objective-C | 1 | ▋ | 242 | #61 <a href="https://github.com/BasheerSience/BROptionsButton">BasheerSience/BROptionsButton</a> |
 | Ren&#39;Py | 1 | ▋ | 209 | #71 <a href="https://github.com/SecondThundeR/DokiDoki-RenPy">SecondThundeR/DokiDoki-RenPy</a> |
 | Pascal | 1 | ▋ | 206 | #72 <a href="https://github.com/Cooler2/ApusGameEngine">Cooler2/ApusGameEngine</a> |
@@ -772,7 +772,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 156 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
-- **Location discovery:** term 16 of 159 in round 1.
+- **Location discovery:** term 17 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

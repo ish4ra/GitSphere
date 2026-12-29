@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/twostraws"><img src="https://avatars.githubusercontent.com/u/190200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twostraws"><b>Paul Hudson</b></a><br><sub>&#64;twostraws</sub></td>
-<td align="right"><b>10,055</b></td>
+<td align="right"><b>10,056</b></td>
 <td align="right">82</td>
 <td><sub>Bath, UK</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/championswimmer"><img src="https://avatars.githubusercontent.com/u/1327050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/championswimmer"><b>Arnav Gupta</b></a><br><sub>&#64;championswimmer</sub></td>
-<td align="right"><b>5,161</b></td>
+<td align="right"><b>5,163</b></td>
 <td align="right">433</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/wez"><img src="https://avatars.githubusercontent.com/u/117777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wez"><b>Wez Furlong</b></a><br><sub>&#64;wez</sub></td>
-<td align="right"><b>3,999</b></td>
+<td align="right"><b>4,001</b></td>
 <td align="right">133</td>
 <td><sub>UK</sub></td>
 </tr>
@@ -831,7 +831,7 @@
 | 197 | [Dylan Beattie](https://github.com/dylanbeattie) <sub>&#64;dylanbeattie</sub> | **1,438** | 217 | <sub>London, UK</sub> |
 | 198 | [Tyler Potts](https://github.com/TylerPottsDev) <sub>&#64;TylerPottsDev</sub> | **1,437** | 177 | <sub>UK</sub> |
 | 199 | [Julian Storer](https://github.com/julianstorer) <sub>&#64;julianstorer</sub> | **1,433** | 4 | <sub>London, UK</sub> |
-| 200 | [Andy Bell](https://github.com/Andy-set-studio) <sub>&#64;Andy-set-studio</sub> | **1,429** | 92 | <sub>Cheltenham, UK</sub> |
+| 200 | [Andy Bell](https://github.com/Andy-set-studio) <sub>&#64;Andy-set-studio</sub> | **1,430** | 92 | <sub>Cheltenham, UK</sub> |
 | 201 | [Albino Tonnina](https://github.com/albinotonnina) <sub>&#64;albinotonnina</sub> | **1,425** | 128 | <sub>London</sub> |
 | 202 | [Mike Dewar](https://github.com/mikedewar) <sub>&#64;mikedewar</sub> | **1,421** | 95 | <sub>London</sub> |
 | 203 | [Martin Grenfell](https://github.com/scrooloose) <sub>&#64;scrooloose</sub> | **1,418** | 60 | <sub>UK</sub> |
@@ -1245,12 +1245,12 @@
 | 595 | [Jiaxun Yang](https://github.com/FlyGoat) <sub>&#64;FlyGoat</sub> | **595** | 204 | <sub>Edinburgh, United Kingdom</sub> |
 | 596 | [Cheuk Ting Ho](https://github.com/Cheukting) <sub>&#64;Cheukting</sub> | **595** | 151 | <sub>London</sub> |
 | 597 | [David González](https://github.com/malmstein) <sub>&#64;malmstein</sub> | **595** | 88 | <sub>London</sub> |
-| 598 | [David Darnes](https://github.com/daviddarnes) <sub>&#64;daviddarnes</sub> | **593** | 67 | <sub>Bristol, UK</sub> |
+| 598 | [David Darnes](https://github.com/daviddarnes) <sub>&#64;daviddarnes</sub> | **594** | 67 | <sub>Bristol, UK</sub> |
 | 599 | [luca mezzalira](https://github.com/lucamezzalira) <sub>&#64;lucamezzalira</sub> | **592** | 75 | <sub>London</sub> |
 | 600 | [Ben (CMNatic)](https://github.com/CMNatic) <sub>&#64;CMNatic</sub> | **592** | 56 | <sub>London, United KIngdom</sub> |
-| 601 | [Tech EFX Tv](https://github.com/efxtv) <sub>&#64;efxtv</sub> | **591** | 77 | <sub>London</sub> |
-| 602 | [Luke Downing](https://github.com/lukeraymonddowning) <sub>&#64;lukeraymonddowning</sub> | **591** | 68 | <sub>United Kingdom</sub> |
-| 603 | [DavidKorczynski](https://github.com/DavidKorczynski) <sub>&#64;DavidKorczynski</sub> | **590** | 358 | <sub>Oxford, UK</sub> |
+| 601 | [DavidKorczynski](https://github.com/DavidKorczynski) <sub>&#64;DavidKorczynski</sub> | **591** | 358 | <sub>Oxford, UK</sub> |
+| 602 | [Tech EFX Tv](https://github.com/efxtv) <sub>&#64;efxtv</sub> | **591** | 77 | <sub>London</sub> |
+| 603 | [Luke Downing](https://github.com/lukeraymonddowning) <sub>&#64;lukeraymonddowning</sub> | **591** | 68 | <sub>United Kingdom</sub> |
 | 604 | [Amish Shah](https://github.com/amishshah) <sub>&#64;amishshah</sub> | **590** | 49 | <sub>London, United Kingdom</sub> |
 | 605 | [Eingress Ltd](https://github.com/eingress) <sub>&#64;eingress</sub> | **590** | 16 | <sub>Scotland</sub> |
 | 606 | [Marco Bonzanini](https://github.com/bonzanini) <sub>&#64;bonzanini</sub> | **589** | 22 | <sub>London, UK</sub> |

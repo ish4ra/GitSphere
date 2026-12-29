@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Gowaru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gowaru/gowaru-nuvio-providers"><b>Gowaru/gowaru-nuvio-providers</b></a><br><sub>An collection of French streaming plugins for the Nuvio</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">16</td>
+<td align="right"><b>43</b></td>
+<td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Dart | 17 | ████████ | 258 | #16 <a href="https://github.com/omarfarouk228/ventilator_animation">omarfarouk228/ventilator&#95;animation</a> |
-| JavaScript | 13 | ██████▏ | 216 | #9 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
+| JavaScript | 13 | ██████▏ | 218 | #9 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
 | No language detected | 13 | ██████▏ | 176 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
 | Python | 12 | █████▋ | 294 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
 | TypeScript | 6 | ██▉ | 122 | #17 <a href="https://github.com/kof70/coolify-mcp-server">kof70/coolify-mcp-server</a> |

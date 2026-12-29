@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/andrsrxn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrsrxn/icons"><b>andrsrxn/icons</b></a><br><sub>Duotone icon library with 3,000+ UI icons and 250+ minimal flags. Smooth, RTL-aware, and optimized.</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/lsamayoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lsamayoa/obs-mac-virtualcam"><b>lsamayoa/obs-mac-virtualcam</b></a><br><sub>OBS Plugin to expose a virtual webcam from obs video output</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">1</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/andrsrxn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrsrxn/icons"><b>andrsrxn/icons</b></a><br><sub>Duotone icon library with 3,000+ UI icons and 250+ minimal flags. Smooth, RTL-aware, and optimized.</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -739,7 +739,7 @@
 | PHP | 5 | ██▌ | 436 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
 | C# | 5 | ██▌ | 291 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
 | Swift | 4 | ██ | 2.4k | #2 <a href="https://github.com/josejuanqm/docky">josejuanqm/docky</a> |
-| TypeScript | 4 | ██ | 843 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
+| TypeScript | 4 | ██ | 844 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
 | C++ | 4 | ██ | 197 | #35 <a href="https://github.com/siidney/Cpp-How-To-Program-9E">siidney/Cpp-How-To-Program-9E</a> |
 | Shell | 4 | ██ | 134 | #47 <a href="https://github.com/JoseLorenzana272/fortress-in-a-box">JoseLorenzana272/fortress-in-a-box</a> |
 | Dart | 3 | █▌ | 1.7k | #1 <a href="https://github.com/robertodevs/flutter_ecommerce_template">robertodevs/flutter&#95;ecommerce&#95;template</a> |

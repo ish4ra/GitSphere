@@ -59,16 +59,16 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/Aobakwe25"><img src="https://avatars.githubusercontent.com/u/280502408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aobakwe25"><b>Aobakwe</b></a><br><sub>&#64;Aobakwe25</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">0</td>
+<td><a href="https://github.com/Raymacmillan"><img src="https://avatars.githubusercontent.com/u/102867482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raymacmillan"><b>Ryodevv</b></a><br><sub>&#64;Raymacmillan</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">43</td>
 <td><sub>Botswana</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Raymacmillan"><img src="https://avatars.githubusercontent.com/u/102867482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raymacmillan"><b>Ryodevv</b></a><br><sub>&#64;Raymacmillan</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">43</td>
+<td><a href="https://github.com/Aobakwe25"><img src="https://avatars.githubusercontent.com/u/280502408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aobakwe25"><b>Aobakwe</b></a><br><sub>&#64;Aobakwe25</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">0</td>
 <td><sub>Botswana</sub></td>
 </tr>
 <tr>

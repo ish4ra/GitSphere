@@ -157,80 +157,80 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/Masonyildiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Masonyildiz/siemens-teamcenter-2023"><b>Masonyildiz/siemens-teamcenter-2023</b></a><br><sub>Manages product lifecycle data, BOMs and change workflows across engineering teams with Siemens Teamcenter 2023.</sub></td>
+<td align="right"><b>680</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/Dancode-188.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dancode-188/synckit"><b>Dancode-188/synckit</b></a><br><sub>Local-first collaboration SDK for React, Vue, and Svelte. Batteries-included: Rich text, undo/redo, cursors, and presen…</sub></td>
 <td align="right"><b>675</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/xtiankisutsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtiankisutsa/MARA_Framework"><b>xtiankisutsa/MARA&#95;Framework</b></a><br><sub>MARA is a Mobile Application Reverse engineering and Analysis Framework. It is a toolkit that puts together commonly us…</sub></td>
 <td align="right"><b>673</b></td>
 <td align="right">177</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/jama5262.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jama5262/jiffy"><b>jama5262/jiffy</b></a><br><sub>Jiffy is a Flutter (Android, IOS and Web) date time package for parsing, manipulating, querying and formatting dates</sub></td>
 <td align="right"><b>631</b></td>
 <td align="right">138</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/youngflysky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youngflysky/KaoYanZhenTi-PDF"><b>youngflysky/KaoYanZhenTi-PDF</b></a><br><sub>408真题 六级真题 考研数学 考研英语 计算机考研 考研真题</sub></td>
 <td align="right"><b>631</b></td>
 <td align="right">57</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/Long-lin2003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Long-lin2003/redgiant-vfx-supercomp"><b>Long-lin2003/redgiant-vfx-supercomp</b></a><br><sub>Red Giant VFX Supercomp packages the company&#39;s compositing toolset for Windows artists, adding time-warp controls and l…</sub></td>
 <td align="right"><b>605</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/joelkanyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelkanyi/FocusBloom"><b>joelkanyi/FocusBloom</b></a><br><sub>A Kotlin Multiplatform app that helps users enhance their productivity and time management skills through focused work…</sub></td>
 <td align="right"><b>590</b></td>
 <td align="right">73</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/esp32-c3-mini"><b>fbiego/esp32-c3-mini</b></a><br><sub>LVGL UI for ESP32 C3 mini 240&#42;240 board (ESP32-2424S012)</sub></td>
 <td align="right"><b>564</b></td>
 <td align="right">150</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Mtemi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mtemi/Bybit-Trading-Bot-Integrated-with-TradingView-Webhook-Alerts"><b>Mtemi/Bybit-Trading-Bot-Integrated-with-TradingView-Webhook-Alerts</b></a><br><sub>Python based Trading Bot that uses TradingView.com webhook JSON alerts to place orders(buy/sell/close/manage positions/…</sub></td>
 <td align="right"><b>532</b></td>
 <td align="right">111</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/etemesi254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etemesi254/zune-image"><b>etemesi254/zune-image</b></a><br><sub>A fast and memory efficient image library in Rust</sub></td>
 <td align="right"><b>521</b></td>
 <td align="right">112</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/liltrendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liltrendi/gitlantis"><b>liltrendi/gitlantis</b></a><br><sub>Transform your project into an explorable 3D world</sub></td>
 <td align="right"><b>501</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/Masonyildiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Masonyildiz/siemens-teamcenter-2023"><b>Masonyildiz/siemens-teamcenter-2023</b></a><br><sub>Manages product lifecycle data, BOMs and change workflows across engineering teams with Siemens Teamcenter 2023.</sub></td>
-<td align="right"><b>479</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Rust | 15 | ████████ | 6.3k | #15 <a href="https://github.com/zavora-ai/adk-rust">zavora-ai/adk-rust</a> |
+| Rust | 15 | ████████ | 6.5k | #15 <a href="https://github.com/zavora-ai/adk-rust">zavora-ai/adk-rust</a> |
 | JavaScript | 13 | ██████▉ | 21k | #1 <a href="https://github.com/maxwellito/vivus">maxwellito/vivus</a> |
 | TypeScript | 11 | █████▉ | 6.5k | #4 <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition">st3v3nmw/obsidian-spaced-repetition</a> |
 | Python | 11 | █████▉ | 6.1k | #10 <a href="https://github.com/ranjian0/building_tools">ranjian0/building&#95;tools</a> |
@@ -740,7 +740,7 @@
 | Kotlin | 9 | ████▊ | 3.1k | #19 <a href="https://github.com/VictorKabata/Notflix">VictorKabata/Notflix</a> |
 | PHP | 5 | ██▋ | 3.2k | #7 <a href="https://github.com/JohnTroony/php-webshells">JohnTroony/php-webshells</a> |
 | C# | 4 | ██▏ | 928 | #73 <a href="https://github.com/MeshackMusundi/SignalChat">MeshackMusundi/SignalChat</a> |
-| Dart | 3 | █▋ | 1.1k | #22 <a href="https://github.com/jama5262/jiffy">jama5262/jiffy</a> |
+| Dart | 3 | █▋ | 1.1k | #23 <a href="https://github.com/jama5262/jiffy">jama5262/jiffy</a> |
 | C++ | 3 | █▋ | 741 | #66 <a href="https://github.com/fbiego/ESP32_BLE_OTA_Arduino">fbiego/ESP32&#95;BLE&#95;OTA&#95;Arduino</a> |
 | Shell | 2 | █▏ | 1.9k | #9 <a href="https://github.com/Benexl/yt-x">Benexl/yt-x</a> |
 | HTML | 2 | █▏ | 472 | #71 <a href="https://github.com/peter-kimanzi/food-ecommerce">peter-kimanzi/food-ecommerce</a> |
@@ -750,7 +750,7 @@
 | Assembly | 1 | ▌ | 1.2k | #11 <a href="https://github.com/alvin-tosh/Malware-Exhibit">alvin-tosh/Malware-Exhibit</a> |
 | PowerShell | 1 | ▌ | 799 | #16 <a href="https://github.com/Bananz0/GalaxyBookEnabler">Bananz0/GalaxyBookEnabler</a> |
 | Swift | 1 | ▌ | 728 | #18 <a href="https://github.com/merlos/iOS-Open-GPX-Tracker">merlos/iOS-Open-GPX-Tracker</a> |
-| C | 1 | ▌ | 564 | #26 <a href="https://github.com/fbiego/esp32-c3-mini">fbiego/esp32-c3-mini</a> |
+| C | 1 | ▌ | 564 | #27 <a href="https://github.com/fbiego/esp32-c3-mini">fbiego/esp32-c3-mini</a> |
 | AutoIt | 1 | ▌ | 447 | #32 <a href="https://github.com/V1V1/OffensiveAutoIt">V1V1/OffensiveAutoIt</a> |
 | Go | 1 | ▌ | 273 | #68 <a href="https://github.com/TralahM/blackhat-go">TralahM/blackhat-go</a> |
 | Java | 1 | ▌ | 230 | #83 <a href="https://github.com/jama5262/CarouselView">jama5262/CarouselView</a> |

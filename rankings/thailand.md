@@ -640,24 +640,24 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/os6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os6/nocamera"><b>os6/nocamera</b></a><br><sub>read the color of anything you hold to your macbook&#39;s screen, with the camera off</sub></td>
+<td align="right"><b>613</b></td>
+<td align="right">35</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/vkruglikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vkruglikov/react-telegram-web-app"><b>vkruglikov/react-telegram-web-app</b></a> <sub>archived</sub><br><sub>React components for Telegram Mini Apps</sub></td>
 <td align="right"><b>612</b></td>
 <td align="right">72</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/snowworks35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snowworks35/steinberg-dorico-pro-5"><b>snowworks35/steinberg-dorico-pro-5</b></a><br><sub>Steinberg Dorico Pro 5 is the company&#39;s professional notation software for Windows composers, with score layout Engrave…</sub></td>
 <td align="right"><b>608</b></td>
 <td align="right">0</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/os6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os6/nocamera"><b>os6/nocamera</b></a><br><sub>read the color of anything you hold to your macbook&#39;s screen, with the camera off</sub></td>
-<td align="right"><b>595</b></td>
-<td align="right">35</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">92</td>

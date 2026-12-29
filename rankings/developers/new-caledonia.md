@@ -736,9 +736,9 @@
 | 102 | [Florian URENA](https://github.com/Zikmiti) <sub>&#64;Zikmiti</sub> | **1** | 6 | <sub>Nouméa</sub> |
 | 103 | [Clémentine Galin](https://github.com/galinclementine) <sub>&#64;galinclementine</sub> | **1** | 5 | <sub>Nouméa, Nouvelle-Calédonie</sub> |
 | 104 | [Loïc Basset](https://github.com/Lowouik) <sub>&#64;Lowouik</sub> | **1** | 5 | <sub>Noumea - New Caledonia</sub> |
-| 105 | [Kilian Stein](https://github.com/KilianStein) <sub>&#64;KilianStein</sub> | **1** | 4 | <sub>Nouvelle Calédonie</sub> |
-| 106 | [Pipiena LUAKI](https://github.com/pluaki) <sub>&#64;pluaki</sub> | **1** | 4 | <sub>Nouméa</sub> |
-| 107 | [Olivier Ruineau](https://github.com/olivierruineau) <sub>&#64;olivierruineau</sub> | **1** | 3 | <sub>Nouméa</sub> |
+| 105 | [Olivier Ruineau](https://github.com/olivierruineau) <sub>&#64;olivierruineau</sub> | **1** | 5 | <sub>Nouméa</sub> |
+| 106 | [Kilian Stein](https://github.com/KilianStein) <sub>&#64;KilianStein</sub> | **1** | 4 | <sub>Nouvelle Calédonie</sub> |
+| 107 | [Pipiena LUAKI](https://github.com/pluaki) <sub>&#64;pluaki</sub> | **1** | 4 | <sub>Nouméa</sub> |
 | 108 | [Jérôme Alet](https://github.com/tamere-allo-peter) <sub>&#64;tamere-allo-peter</sub> | **1** | 3 | <sub>New Caledonia</sub> |
 | 109 | [Cassandra](https://github.com/cassandra03) <sub>&#64;cassandra03</sub> | **1** | 2 | <sub>Nouméa, Nouvelle-Calédonie</sub> |
 | 110 | [DUCTANE Adrien](https://github.com/Esncminas) <sub>&#64;Esncminas</sub> | **1** | 2 | <sub>NEW CALEDONIA</sub> |

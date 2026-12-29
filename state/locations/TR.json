@@ -6,9 +6,9 @@
 "terms": {"count":169,"fingerprint":"169:d24ede8c"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Türkiye","kind":"users","queue":[{"metric":[0,0],"created":["2023-12-11T07:56:31Z","2024-07-17T10:00:49Z"],"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[0,0],"created":["2023-05-06T05:52:12Z","2023-12-11T07:56:30Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-22T01:43:34Z","2023-05-06T05:52:11Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-06T09:09:03Z","2022-02-22T01:43:33Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-06T09:09:02Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T18:18:04.976Z","stats":{"splits":51,"leaves":47,"pages":373}},
+"active": {"term":"Türkiye","kind":"users","queue":[{"metric":[0,0],"created":["2023-05-06T05:52:12Z","2023-12-11T07:56:30Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,0],"created":["2022-02-22T01:43:34Z","2023-05-06T05:52:11Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-06T09:09:03Z","2022-02-22T01:43:33Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-06T09:09:02Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T18:18:04.976Z","stats":{"splits":51,"leaves":48,"pages":379}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":424,"pages":373,"accounts":17038},
+"stats": {"requests":430,"pages":379,"accounts":17332},
 "updatedAt": "2026-12-10T18:18:04.976Z"
 }

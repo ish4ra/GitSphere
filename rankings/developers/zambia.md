@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/b5119"><img src="https://avatars.githubusercontent.com/u/136012453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b5119"><b>Frank Bwalya</b></a><br><sub>&#64;b5119</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>313</b></td>
 <td align="right">54</td>
 <td><sub>Zambia</sub></td>
 </tr>
@@ -535,16 +535,16 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/Mwapsam"><img src="https://avatars.githubusercontent.com/u/43408618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mwapsam"><b>Samuel Chimfwembe</b></a><br><sub>&#64;Mwapsam</sub></td>
+<td><a href="https://github.com/mwenku"><img src="https://avatars.githubusercontent.com/u/64831126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwenku"><b>Mwelwa</b></a><br><sub>&#64;mwenku</sub></td>
 <td align="right"><b>52</b></td>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/mwenku"><img src="https://avatars.githubusercontent.com/u/64831126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwenku"><b>Mwelwa</b></a><br><sub>&#64;mwenku</sub></td>
+<td><a href="https://github.com/Mwapsam"><img src="https://avatars.githubusercontent.com/u/43408618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mwapsam"><b>Samuel Chimfwembe</b></a><br><sub>&#64;Mwapsam</sub></td>
 <td align="right"><b>52</b></td>
-<td align="right">112</td>
+<td align="right">111</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
@@ -682,16 +682,16 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/madlabs-ally"><img src="https://avatars.githubusercontent.com/u/55710867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madlabs-ally"><b>Madalitso Simbeye</b></a><br><sub>&#64;madlabs-ally</sub></td>
+<td><a href="https://github.com/Kitanga"><img src="https://avatars.githubusercontent.com/u/14119482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kitanga"><b>Kitanga Nday</b></a><br><sub>&#64;Kitanga</sub></td>
 <td align="right"><b>44</b></td>
-<td align="right">92</td>
+<td align="right">78</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/Kitanga"><img src="https://avatars.githubusercontent.com/u/14119482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kitanga"><b>Kitanga Nday</b></a><br><sub>&#64;Kitanga</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">78</td>
+<td><a href="https://github.com/madlabs-ally"><img src="https://avatars.githubusercontent.com/u/55710867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madlabs-ally"><b>Madalitso Simbeye</b></a><br><sub>&#64;madlabs-ally</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">92</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
@@ -1037,7 +1037,7 @@
 | 395 | [Prince Mwape](https://github.com/Prince-Mwape) <sub>&#64;Prince-Mwape</sub> | **9** | 1 | <sub>Lusaka, Zambia</sub> |
 | 396 | [Penjani M](https://github.com/senorMk) <sub>&#64;senorMk</sub> | **8** | 77 | <sub>Zambia</sub> |
 | 397 | [Lighton N. Kalumba](https://github.com/lightonkalumba) <sub>&#64;lightonkalumba</sub> | **8** | 64 | <sub>Africa, Zambia</sub> |
-| 398 | [Alex Butler](https://github.com/lxbtlr) <sub>&#64;lxbtlr</sub> | **8** | 59 | <sub>&#64; Northwestern</sub> |
+| 398 | [Alex Butler](https://github.com/lxbtlr) <sub>&#64;lxbtlr</sub> | **8** | 60 | <sub>&#64; Northwestern</sub> |
 | 399 | [Linos Nchena](https://github.com/LINOSNCHENA) <sub>&#64;LINOSNCHENA</sub> | **8** | 56 | <sub>Lusaka</sub> |
 | 400 | [Eddie Musabula](https://github.com/Picassoiam) <sub>&#64;Picassoiam</sub> | **8** | 46 | <sub>Lusaka</sub> |
 | 401 | [Geoffrey Zulu](https://github.com/Geoffrey-Zulu) <sub>&#64;Geoffrey-Zulu</sub> | **8** | 42 | <sub>Lusaka, Zambia</sub> |

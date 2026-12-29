@@ -367,31 +367,31 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/yaasoniii"><img src="https://avatars.githubusercontent.com/u/168900873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaasoniii"><b>Jason</b></a><br><sub>&#64;yaasoniii</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">11</td>
+<td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/FrancoisOKennedy"><img src="https://avatars.githubusercontent.com/u/165289985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancoisOKennedy"><b>Francois O&#39;Kennedy</b></a><br><sub>&#64;FrancoisOKennedy</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/kondjaMikaelson"><img src="https://avatars.githubusercontent.com/u/44747399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kondjaMikaelson"><b>Kondja Kapenambili</b></a><br><sub>&#64;kondjaMikaelson</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">22</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/La-toy"><img src="https://avatars.githubusercontent.com/u/111246803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/La-toy"><b>Latoya Witbooi</b></a><br><sub>&#64;La-toy</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
 <td><sub>Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/yaasoniii"><img src="https://avatars.githubusercontent.com/u/168900873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaasoniii"><b>Jason</b></a><br><sub>&#64;yaasoniii</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">11</td>
-<td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -865,8 +865,8 @@
 | 231 | [John Adriaans](https://github.com/John-Ad) <sub>&#64;John-Ad</sub> | **3** | 45 | <sub>Windhoek, Namibia</sub> |
 | 232 | [Romario Arnat](https://github.com/masego-arnat) <sub>&#64;masego-arnat</sub> | **3** | 41 | <sub>Namibia</sub> |
 | 233 | [Asahel Mutai](https://github.com/shadowasahel42) <sub>&#64;shadowasahel42</sub> | **3** | 30 | <sub>WINDHOEK-NAMIBIA</sub> |
-| 234 | [Rowan Matulis](https://github.com/rmatulis) <sub>&#64;rmatulis</sub> | **3** | 24 | <sub>Aus</sub> |
-| 235 | [Lorraine Mwoyounotsva](https://github.com/lorraine-mwoyounotsva) <sub>&#64;lorraine-mwoyounotsva</sub> | **3** | 23 | <sub>Namibia</sub> |
+| 234 | [Lorraine Mwoyounotsva](https://github.com/lorraine-mwoyounotsva) <sub>&#64;lorraine-mwoyounotsva</sub> | **3** | 24 | <sub>Namibia</sub> |
+| 235 | [Rowan Matulis](https://github.com/rmatulis) <sub>&#64;rmatulis</sub> | **3** | 24 | <sub>Aus</sub> |
 | 236 | [NdangiKanime](https://github.com/NdangiKanime) <sub>&#64;NdangiKanime</sub> | **3** | 23 | <sub>Windhoek</sub> |
 | 237 | [Jedidja Kakuva](https://github.com/jedidja-cto) <sub>&#64;jedidja-cto</sub> | **3** | 22 | <sub>Windhoek, Namibia</sub> |
 | 238 | [Hosea Noabeb Chris](https://github.com/Hozei) <sub>&#64;Hozei</sub> | **3** | 21 | <sub>Windhoek, Namibia</sub> |

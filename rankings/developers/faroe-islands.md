@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/OddmarDam"><img src="https://avatars.githubusercontent.com/u/4441007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OddmarDam"><b>Oddmar Dam</b></a><br><sub>&#64;OddmarDam</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>

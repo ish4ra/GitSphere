@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Jorgegabrielsantos"><img src="https://avatars.githubusercontent.com/u/214547348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jorgegabrielsantos"><b>Jorge Gabriel</b></a><br><sub>&#64;Jorgegabrielsantos</sub></td>
-<td align="right"><b>356</b></td>
+<td align="right"><b>357</b></td>
 <td align="right">56</td>
 <td><sub>Cape Verde,Praia</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Gonzih"><img src="https://avatars.githubusercontent.com/u/266275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gonzih"><b>Maksim Soltan</b></a><br><sub>&#64;Gonzih</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">453</td>
 <td><sub>SF, CA</sub></td>
 </tr>
@@ -818,7 +818,7 @@
 | 184 | [antonio031](https://github.com/antonio031) <sub>&#64;antonio031</sub> | **2** | 4 | <sub>Praia, Santiago, Cabo Verde</sub> |
 | 185 | [Elves Garcia (14)](https://github.com/Elves14) <sub>&#64;Elves14</sub> | **2** | 4 | <sub>Assomada</sub> |
 | 186 | [Ângelo Vaz](https://github.com/NightNightmare) <sub>&#64;NightNightmare</sub> | **2** | 4 | <sub>Praia, Cabo Verde</sub> |
-| 187 | [Admar Monteiro](https://github.com/admaradmarmonteiro15-hub) <sub>&#64;admaradmarmonteiro15-hub</sub> | **2** | 3 | <sub>Cabo Verde</sub> |
+| 187 | [Admar Monteiro](https://github.com/admaradmarmonteiro15-hub) <sub>&#64;admaradmarmonteiro15-hub</sub> | **2** | 2 | <sub>Cabo Verde</sub> |
 | 188 | [&#64;alexgeogis](https://github.com/alexgeogis) <sub>&#64;alexgeogis</sub> | **2** | 2 | <sub>Praia Cabo Verde</sub> |
 | 189 | [Ava Correia](https://github.com/avacorreia) <sub>&#64;avacorreia</sub> | **2** | 2 | <sub>Cape Verde</sub> |
 | 190 | [Dyllf](https://github.com/dyllf) <sub>&#64;dyllf</sub> | **2** | 2 | <sub>cabo verde</sub> |

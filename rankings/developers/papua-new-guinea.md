@@ -689,24 +689,24 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/Mckenzie-GENZIE"><img src="https://avatars.githubusercontent.com/u/208890137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mckenzie-GENZIE"><b>Mckenzie GENZIE</b></a><br><sub>&#64;Mckenzie-GENZIE</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">13</td>
+<td><sub>Lae Morobe Province</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/EzekielDujambi"><img src="https://avatars.githubusercontent.com/u/82182069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EzekielDujambi"><b>Ezekiel Dujambi</b></a><br><sub>&#64;EzekielDujambi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/jonathan-aru45"><img src="https://avatars.githubusercontent.com/u/115216381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathan-aru45"><b>Jonathan Aru</b></a><br><sub>&#64;jonathan-aru45</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/Mckenzie-GENZIE"><img src="https://avatars.githubusercontent.com/u/208890137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mckenzie-GENZIE"><b>Mckenzie GENZIE</b></a><br><sub>&#64;Mckenzie-GENZIE</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">7</td>
-<td><sub>Lae Morobe Province</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>

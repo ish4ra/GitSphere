@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/LMenesesTroche"><img src="https://avatars.githubusercontent.com/u/126593150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LMenesesTroche"><b>Lucas Meneses</b></a><br><sub>&#64;LMenesesTroche</sub></td>
-<td align="right"><b>96</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">8</td>
 <td><sub>Bolivia</sub></td>
 </tr>
@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/svjchrysler"><img src="https://avatars.githubusercontent.com/u/20376683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svjchrysler"><b>Jhon Salguero</b></a><br><sub>&#64;svjchrysler</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">71</td>
+<td><sub>Santa Cruz - Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/carakan"><img src="https://avatars.githubusercontent.com/u/6695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carakan"><b>Carlos Ramos</b></a><br><sub>&#64;carakan</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">90</td>
 <td><sub>Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/svjchrysler"><img src="https://avatars.githubusercontent.com/u/20376683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svjchrysler"><b>Jhon Salguero</b></a><br><sub>&#64;svjchrysler</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">71</td>
-<td><sub>Santa Cruz - Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -1040,7 +1040,7 @@
 | 398 | [Ericka Valeria Aliaga Taborga](https://github.com/EValeriaAliagaTaborga) <sub>&#64;EValeriaAliagaTaborga</sub> | **11** | 4 | <sub>Bolivia</sub> |
 | 399 | [tattingpayers](https://github.com/tattingpayers) <sub>&#64;tattingpayers</sub> | **11** | 3 | <sub>Bolivia</sub> |
 | 400 | [Yulian Alonso](https://github.com/yalonso7) <sub>&#64;yalonso7</sub> | **10** | 801 | <sub>Santa Cruz De La Sierra, Bolivia</sub> |
-| 401 | [Jaime Claure](https://github.com/Jaimeclaure) <sub>&#64;Jaimeclaure</sub> | **10** | 106 | <sub>Bolivia</sub> |
+| 401 | [Jaime Claure](https://github.com/Jaimeclaure) <sub>&#64;Jaimeclaure</sub> | **10** | 107 | <sub>Bolivia</sub> |
 | 402 | [BaluChop](https://github.com/SaulChoque) <sub>&#64;SaulChoque</sub> | **10** | 68 | <sub>Bolivia 🇧🇴</sub> |
 | 403 | [Hanz](https://github.com/cuevhv) <sub>&#64;cuevhv</sub> | **10** | 64 | <sub>Bolivia</sub> |
 | 404 | [Agente0333](https://github.com/RobertoDominguez) <sub>&#64;RobertoDominguez</sub> | **10** | 62 | <sub>Bolivia</sub> |
@@ -1671,7 +1671,7 @@
 | Santa Cruz de la Sierra | 84 | █████▌ | #7 <a href="https://github.com/antonelladev">&#64;antonelladev</a> |
 | Santa Cruz | 74 | ████▉ | #52 <a href="https://github.com/profjcp">&#64;profjcp</a> |
 | La Paz - Bolivia | 40 | ██▋ | #35 <a href="https://github.com/OmarRMC">&#64;OmarRMC</a> |
-| Santa Cruz - Bolivia | 32 | ██▏ | #63 <a href="https://github.com/svjchrysler">&#64;svjchrysler</a> |
+| Santa Cruz - Bolivia | 32 | ██▏ | #62 <a href="https://github.com/svjchrysler">&#64;svjchrysler</a> |
 | Cochabamba - Bolivia | 25 | █▋ | #21 <a href="https://github.com/mauudev">&#64;mauudev</a> |
 | La Paz Bolivia | 15 | █ | #77 <a href="https://github.com/dianacalizaya">&#64;dianacalizaya</a> |
 | Sucre | 14 | ▉ | #139 <a href="https://github.com/vspimentel">&#64;vspimentel</a> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,187 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 93 of 125 in round 1.
+- **Location discovery:** term 96 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

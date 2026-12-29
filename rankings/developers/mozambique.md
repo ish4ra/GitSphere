@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmahota"><b>Guimaraes Mahota Jr.</b></a><br><sub>&#64;gmahota</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">195</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
@@ -750,10 +750,10 @@
 | 116 | [WakMaia](https://github.com/wakmaia) <sub>&#64;wakmaia</sub> | **29** | 22 | <sub>Mozambique</sub> |
 | 117 | [Karson](https://github.com/karson) <sub>&#64;karson</sub> | **29** | 7 | <sub>Maputo</sub> |
 | 118 | [Horcha Chambule](https://github.com/HorchaChambule) <sub>&#64;HorchaChambule</sub> | **29** | 0 | <sub>Maputo,Mozambique</sub> |
-| 119 | [Gaspar Mario Chichava](https://github.com/itsgaspr) <sub>&#64;itsgaspr</sub> | **28** | 28 | <sub>Maputo, Mozambique</sub> |
-| 120 | [Francisco Manuel Domingos Júnior](https://github.com/FranciscoJunior12) <sub>&#64;FranciscoJunior12</sub> | **28** | 24 | <sub>Maputo, Moçambique</sub> |
-| 121 | [Kelven Cassamo](https://github.com/KelvenCassamo) <sub>&#64;KelvenCassamo</sub> | **28** | 16 | <sub>Maputo, Mozambique</sub> |
-| 122 | [Mohammad Madjide](https://github.com/mohammadfaizalabdul) <sub>&#64;mohammadfaizalabdul</sub> | **28** | 6 | <sub>Maputo, Mozambique</sub> |
+| 119 | [Francisco Manuel Domingos Júnior](https://github.com/FranciscoJunior12) <sub>&#64;FranciscoJunior12</sub> | **28** | 24 | <sub>Maputo, Moçambique</sub> |
+| 120 | [Kelven Cassamo](https://github.com/KelvenCassamo) <sub>&#64;KelvenCassamo</sub> | **28** | 16 | <sub>Maputo, Mozambique</sub> |
+| 121 | [Mohammad Madjide](https://github.com/mohammadfaizalabdul) <sub>&#64;mohammadfaizalabdul</sub> | **28** | 6 | <sub>Maputo, Mozambique</sub> |
+| 122 | [Gaspar Mario Chichava](https://github.com/itsgaspr) <sub>&#64;itsgaspr</sub> | **27** | 28 | <sub>Maputo, Mozambique</sub> |
 | 123 | [Reizen dos Santos](https://github.com/reizen-desu) <sub>&#64;reizen-desu</sub> | **27** | 18 | <sub>Maputo, Mozambique</sub> |
 | 124 | [Milton Timana](https://github.com/MKTimana) <sub>&#64;MKTimana</sub> | **27** | 17 | <sub>Mozambique, Maputo</sub> |
 | 125 | [Gabriel](https://github.com/gabrieltmjr) <sub>&#64;gabrieltmjr</sub> | **27** | 10 | <sub>Maputo, Moçambique</sub> |
@@ -851,7 +851,7 @@
 | 217 | [Arlindo Boa](https://github.com/bboa3) <sub>&#64;bboa3</sub> | **16** | 47 | <sub>Moçambique/Maputo</sub> |
 | 218 | [Al Yasir](https://github.com/samjamsh) <sub>&#64;samjamsh</sub> | **16** | 36 | <sub>Mozambique</sub> |
 | 219 | [gelsonmatavela](https://github.com/gelsonmatavela) <sub>&#64;gelsonmatavela</sub> | **16** | 34 | <sub>Beira - Sofala: Mozambique</sub> |
-| 220 | [Firmino Massango](https://github.com/FirminoMassango) <sub>&#64;FirminoMassango</sub> | **16** | 28 | <sub>Maputo - Mozambique</sub> |
+| 220 | [Firmino Massango](https://github.com/FirminoMassango) <sub>&#64;FirminoMassango</sub> | **16** | 27 | <sub>Maputo - Mozambique</sub> |
 | 221 | [Gledse&#95;Jamisse](https://github.com/Gledse) <sub>&#64;Gledse</sub> | **16** | 24 | <sub>Mozambique</sub> |
 | 222 | [Neves António](https://github.com/nevesantonio-pilale) <sub>&#64;nevesantonio-pilale</sub> | **16** | 23 | <sub>Nampula, Moçambique</sub> |
 | 223 | [Singelo Dux](https://github.com/singelodux) <sub>&#64;singelodux</sub> | **16** | 8 | <sub>Maputo, Moçambique</sub> |

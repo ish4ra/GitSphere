@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;216k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;217k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SV.json">JSON</a>
 
 </div>
 
@@ -98,6 +98,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/C3SC0-V4113"><img src="https://avatars.githubusercontent.com/u/56095843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C3SC0-V4113"><b>Francisco José Valle Cornejo</b></a><br><sub>&#64;C3SC0-V4113 · 13 followers</sub></td>
+<td align="right"><b>2,966</b></td>
+<td align="right">2,659</td>
+<td align="right">259</td>
+<td align="right">4</td>
+<td align="right">13</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/Haruki1707"><img src="https://avatars.githubusercontent.com/u/72423267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Haruki1707"><b>Diego Gómez</b></a><br><sub>&#64;Haruki1707 · 16 followers</sub></td>
 <td align="right"><b>2,447</b></td>
 <td align="right">2,407</td>
@@ -106,7 +115,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/phanen"><img src="https://avatars.githubusercontent.com/u/91544758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phanen"><b>phanium</b></a><br><sub>&#64;phanen · 35 followers</sub></td>
 <td align="right"><b>2,338</b></td>
 <td align="right">1,965</td>
@@ -115,7 +124,7 @@
 <td align="right">90</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/Forte11Cuba"><img src="https://avatars.githubusercontent.com/u/113469736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Forte11Cuba"><b>Forte11</b></a><br><sub>&#64;Forte11Cuba · 41 followers</sub></td>
 <td align="right"><b>2,140</b></td>
 <td align="right">1,549</td>
@@ -124,22 +133,13 @@
 <td align="right">75</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/LemonMantis5571"><img src="https://avatars.githubusercontent.com/u/85099589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LemonMantis5571"><b>Leonel Guerrero</b></a><br><sub>&#64;LemonMantis5571 · 35 followers</sub></td>
 <td align="right"><b>2,125</b></td>
 <td align="right">1,916</td>
 <td align="right">194</td>
 <td align="right">1</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/C3SC0-V4113"><img src="https://avatars.githubusercontent.com/u/56095843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C3SC0-V4113"><b>Francisco José Valle Cornejo</b></a><br><sub>&#64;C3SC0-V4113 · 13 followers</sub></td>
-<td align="right"><b>1,982</b></td>
-<td align="right">1,740</td>
-<td align="right">198</td>
-<td align="right">4</td>
-<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -630,8 +630,8 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/MarvinQuevedo"><img src="https://avatars.githubusercontent.com/u/28677010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarvinQuevedo"><b>Marvin Quevedo</b></a><br><sub>&#64;MarvinQuevedo · 31 followers</sub></td>
-<td align="right"><b>680</b></td>
-<td align="right">541</td>
+<td align="right"><b>687</b></td>
+<td align="right">548</td>
 <td align="right">120</td>
 <td align="right">1</td>
 <td align="right">1</td>
@@ -948,9 +948,9 @@
 | 112 | [Robin Castillo](https://github.com/castillorobin) <sub>&#64;castillorobin</sub> | **412** | 407 | 0 | 0 | 0 |
 | 113 | [Jeffrey Mardoqueo](https://github.com/JeffreyMardoqueo-17) <sub>&#64;JeffreyMardoqueo-17</sub> | **412** | 316 | 47 | 2 | 18 |
 | 114 | [Mario Vásquez](https://github.com/MarioIvan44) <sub>&#64;MarioIvan44</sub> | **410** | 344 | 27 | 0 | 4 |
-| 115 | [Vladimir Ascencio](https://github.com/Ascencio7) <sub>&#64;Ascencio7</sub> | **390** | 342 | 3 | 0 | 0 |
-| 116 | [Flowers](https://github.com/CharlesWiiFlowers) <sub>&#64;CharlesWiiFlowers</sub> | **389** | 329 | 21 | 23 | 8 |
-| 117 | [Erick Garcia](https://github.com/iAmRivard) <sub>&#64;iAmRivard</sub> | **387** | 368 | 14 | 0 | 0 |
+| 115 | [Flowers](https://github.com/CharlesWiiFlowers) <sub>&#64;CharlesWiiFlowers</sub> | **389** | 329 | 21 | 23 | 8 |
+| 116 | [Erick Garcia](https://github.com/iAmRivard) <sub>&#64;iAmRivard</sub> | **387** | 368 | 14 | 0 | 0 |
+| 117 | [Vladimir Ascencio](https://github.com/Ascencio7) <sub>&#64;Ascencio7</sub> | **387** | 339 | 3 | 0 | 0 |
 | 118 | [Jaime Leonardo Suncin Cruz](https://github.com/leosuncin) <sub>&#64;leosuncin</sub> | **385** | 348 | 28 | 0 | 7 |
 | 119 | [designsats](https://github.com/designsats) <sub>&#64;designsats</sub> | **383** | 145 | 184 | 31 | 14 |
 | 120 | [Edgar Mejía](https://github.com/cybergaala) <sub>&#64;cybergaala</sub> | **382** | 368 | 9 | 0 | 0 |
@@ -1395,13 +1395,13 @@
 | 543 | [Carlos Canjura](https://github.com/carloscanjura01) <sub>&#64;carloscanjura01</sub> | **47** | 40 | 0 | 0 | 0 |
 | 544 | [Manuel Durán](https://github.com/ManuelDuran95) <sub>&#64;ManuelDuran95</sub> | **47** | 38 | 3 | 0 | 0 |
 | 545 | [Víctor Polanco](https://github.com/vxctorp12) <sub>&#64;vxctorp12</sub> | **47** | 35 | 0 | 0 | 0 |
-| 546 | [Cristian Parada](https://github.com/w2k31984) <sub>&#64;w2k31984</sub> | **47** | 32 | 0 | 0 | 0 |
-| 547 | [Arthur Martelli](https://github.com/arthurmartelli) <sub>&#64;arthurmartelli</sub> | **47** | 24 | 7 | 0 | 5 |
-| 548 | [Paul Cabeza](https://github.com/paulcabeza) <sub>&#64;paulcabeza</sub> | **46** | 44 | 0 | 0 | 0 |
-| 549 | [Esaú González](https://github.com/gonesau) <sub>&#64;gonesau</sub> | **46** | 43 | 1 | 0 | 0 |
-| 550 | [Rivera](https://github.com/Hctor11) <sub>&#64;Hctor11</sub> | **46** | 38 | 0 | 0 | 0 |
-| 551 | [Harold Stanley Crow](https://github.com/hstanleycrow) <sub>&#64;hstanleycrow</sub> | **46** | 38 | 6 | 0 | 0 |
-| 552 | [Kevin Pleitez](https://github.com/kev95p) <sub>&#64;kev95p</sub> | **46** | 36 | 3 | 0 | 0 |
+| 546 | [Arthur Martelli](https://github.com/arthurmartelli) <sub>&#64;arthurmartelli</sub> | **47** | 24 | 7 | 0 | 5 |
+| 547 | [Paul Cabeza](https://github.com/paulcabeza) <sub>&#64;paulcabeza</sub> | **46** | 44 | 0 | 0 | 0 |
+| 548 | [Esaú González](https://github.com/gonesau) <sub>&#64;gonesau</sub> | **46** | 43 | 1 | 0 | 0 |
+| 549 | [Rivera](https://github.com/Hctor11) <sub>&#64;Hctor11</sub> | **46** | 38 | 0 | 0 | 0 |
+| 550 | [Harold Stanley Crow](https://github.com/hstanleycrow) <sub>&#64;hstanleycrow</sub> | **46** | 38 | 6 | 0 | 0 |
+| 551 | [Kevin Pleitez](https://github.com/kev95p) <sub>&#64;kev95p</sub> | **46** | 36 | 3 | 0 | 0 |
+| 552 | [Cristian Parada](https://github.com/w2k31984) <sub>&#64;w2k31984</sub> | **46** | 32 | 0 | 0 | 0 |
 | 553 | [Fernando Navarro](https://github.com/nekrerzy) <sub>&#64;nekrerzy</sub> | **46** | 20 | 19 | 0 | 0 |
 | 554 | [Emigdio Salvador Corado](https://github.com/salvadoresc) <sub>&#64;salvadoresc</sub> | **45** | 42 | 0 | 0 | 0 |
 | 555 | [Snaider Granadino](https://github.com/Snaider777) <sub>&#64;Snaider777</sub> | **45** | 41 | 0 | 0 | 0 |
@@ -1875,7 +1875,7 @@
 | 5 | [Bryan Villafuerte](https://github.com/sthbryan) <sub>&#64;sthbryan</sub> | **889** | #1 |
 | 6 | [Javier Canizalez](https://github.com/jcanizalez) <sub>&#64;jcanizalez</sub> | **760** | #16 |
 | 7 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **515** | #27 |
-| 8 | [Forte11](https://github.com/Forte11Cuba) <sub>&#64;Forte11Cuba</sub> | **468** | #11 |
+| 8 | [Forte11](https://github.com/Forte11Cuba) <sub>&#64;Forte11Cuba</sub> | **468** | #12 |
 | 9 | [Marvin Amador Campos](https://github.com/MarvinAmador7) <sub>&#64;MarvinAmador7</sub> | **460** | #18 |
 | 10 | [Honghao](https://github.com/honghaoz) <sub>&#64;honghaoz</sub> | **458** | #23 |
 

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/DEVPRIMIS"><img src="https://avatars.githubusercontent.com/u/210495525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEVPRIMIS"><b>DsPrimis</b></a><br><sub>&#64;DEVPRIMIS</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">5</td>
 <td><sub>Port-de-Paix</sub></td>
 </tr>
@@ -856,11 +856,11 @@
 | 222 | [Jimitry Francois](https://github.com/jimfrancois) <sub>&#64;jimfrancois</sub> | **2** | 13 | <sub>Port-au-Prince HT</sub> |
 | 223 | [Andy Mrlit](https://github.com/mr-Colab) <sub>&#64;mr-Colab</sub> | **2** | 13 | <sub>Port-au-Prince, Haiti</sub> |
 | 224 | [stephane morisseau](https://github.com/smorisseau) <sub>&#64;smorisseau</sub> | **2** | 13 | <sub>Haiti</sub> |
-| 225 | [Christna ETIENNE](https://github.com/etiennechristna) <sub>&#64;etiennechristna</sub> | **2** | 11 | <sub>Tabarre, Ouest, Haiti</sub> |
-| 226 | [Marceille Eventz](https://github.com/ventzDev509) <sub>&#64;ventzDev509</sub> | **2** | 11 | <sub>Haiti</sub> |
-| 227 | [Rood-Kendjino Desmarais](https://github.com/djino64) <sub>&#64;djino64</sub> | **2** | 10 | <sub>Île de la Tortue / Cap-Haïtien</sub> |
-| 228 | [Theo Shadley Valembrun](https://github.com/Theo-Valembrun) <sub>&#64;Theo-Valembrun</sub> | **2** | 10 | <sub>Haiti</sub> |
-| 229 | [Dumax](https://github.com/dumax) <sub>&#64;dumax</sub> | **2** | 9 | <sub>Haiti</sub> |
+| 225 | [Dumax](https://github.com/dumax) <sub>&#64;dumax</sub> | **2** | 12 | <sub>Haiti</sub> |
+| 226 | [Christna ETIENNE](https://github.com/etiennechristna) <sub>&#64;etiennechristna</sub> | **2** | 11 | <sub>Tabarre, Ouest, Haiti</sub> |
+| 227 | [Marceille Eventz](https://github.com/ventzDev509) <sub>&#64;ventzDev509</sub> | **2** | 11 | <sub>Haiti</sub> |
+| 228 | [Rood-Kendjino Desmarais](https://github.com/djino64) <sub>&#64;djino64</sub> | **2** | 10 | <sub>Île de la Tortue / Cap-Haïtien</sub> |
+| 229 | [Theo Shadley Valembrun](https://github.com/Theo-Valembrun) <sub>&#64;Theo-Valembrun</sub> | **2** | 10 | <sub>Haiti</sub> |
 | 230 | [fater&#95;04](https://github.com/fater04) <sub>&#64;fater04</sub> | **2** | 9 | <sub>Haiti</sub> |
 | 231 | [Geneste Fredo](https://github.com/genestefredo) <sub>&#64;genestefredo</sub> | **2** | 8 | <sub>Haiti</sub> |
 | 232 | [Jameson Louis](https://github.com/PrinceLouis) <sub>&#64;PrinceLouis</sub> | **2** | 8 | <sub>Haiti</sub> |
@@ -1021,9 +1021,9 @@
 | 379 | [David Jeanty](https://github.com/amidaldave) <sub>&#64;amidaldave</sub> | **0** | 15 | <sub>Haiti</sub> |
 | 380 | [Peterwens Dourolph Denival](https://github.com/Peterwens) <sub>&#64;Peterwens</sub> | **0** | 15 | <sub>Haiti</sub> |
 | 381 | [Cyvesalbert](https://github.com/Cyvesalbert) <sub>&#64;Cyvesalbert</sub> | **0** | 14 | <sub>Haiti</sub> |
-| 382 | [Ralph Raymond PAULIN](https://github.com/Paulinr) <sub>&#64;Paulinr</sub> | **0** | 14 | <sub>Haiti</sub> |
-| 383 | [Bretius](https://github.com/Bretius) <sub>&#64;Bretius</sub> | **0** | 13 | <sub>Haiti</sub> |
-| 384 | [midley28](https://github.com/Josapha477) <sub>&#64;Josapha477</sub> | **0** | 13 | <sub>Port-au-Prince Haïti</sub> |
+| 382 | [midley28](https://github.com/Josapha477) <sub>&#64;Josapha477</sub> | **0** | 14 | <sub>Port-au-Prince Haïti</sub> |
+| 383 | [Ralph Raymond PAULIN](https://github.com/Paulinr) <sub>&#64;Paulinr</sub> | **0** | 14 | <sub>Haiti</sub> |
+| 384 | [Bretius](https://github.com/Bretius) <sub>&#64;Bretius</sub> | **0** | 13 | <sub>Haiti</sub> |
 | 385 | [kendybichotte](https://github.com/kendybichotte) <sub>&#64;kendybichotte</sub> | **0** | 13 | <sub>Jacmel, Haiti</sub> |
 | 386 | [Haendel](https://github.com/haendelbot) <sub>&#64;haendelbot</sub> | **0** | 12 | <sub>Hinche</sub> |
 | 387 | [Shaddai Myddyne Pierre](https://github.com/shameli2003) <sub>&#64;shameli2003</sub> | **0** | 12 | <sub>Haiti</sub> |

@@ -38,36 +38,36 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><img src="https://github.com/joanonline1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joanonline1987/topogun"><b>joanonline1987/topogun</b></a><br><sub>Topogun is a retopology and baking tool for 3D artists on Windows. Includes polygon retopology, map baking and high-pol…</sub></td>
+<td align="right"><b>681</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><img src="https://github.com/akornor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akornor/playlistor"><b>akornor/playlistor</b></a><br><sub>🎶Apple Music ↔️ Spotify playlist convertor.</sub></td>
 <td align="right"><b>675</b></td>
 <td align="right">50</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><img src="https://github.com/craftdarkred5987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craftdarkred5987/keil-uvision"><b>craftdarkred5987/keil-uvision</b></a><br><sub>Keil uVision from Arm provides an integrated development environment for embedded firmware, combining the C compiler to…</sub></td>
 <td align="right"><b>615</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><img src="https://github.com/liangdouglas4432.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liangdouglas4432/vir2-electri6ity"><b>liangdouglas4432/vir2-electri6ity</b></a><br><sub>Vir2 Electri6ity is a virtual electric guitar sample library for Windows music production. Includes six electric guitar…</sub></td>
 <td align="right"><b>605</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><img src="https://github.com/catherineonline1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catherineonline1987/accountedge"><b>catherineonline1987/accountedge</b></a><br><sub>Accountedge is a small-business accounting package from the team behind Accountedge, covering invoicing, bank reconcili…</sub></td>
 <td align="right"><b>603</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><img src="https://github.com/joanonline1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joanonline1987/topogun"><b>joanonline1987/topogun</b></a><br><sub>Topogun is a retopology and baking tool for 3D artists on Windows. Includes polygon retopology, map baking and high-pol…</sub></td>
-<td align="right"><b>480</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -735,7 +735,7 @@
 | Dart | 14 | ████████ | 2.2k | #8 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
 | JavaScript | 14 | ████████ | 1.6k | #24 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
 | TypeScript | 12 | ██████▉ | 2.5k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
-| Rust | 10 | █████▊ | 4.2k | #4 <a href="https://github.com/craftdarkred5987/keil-uvision">craftdarkred5987/keil-uvision</a> |
+| Rust | 10 | █████▊ | 4.4k | #3 <a href="https://github.com/joanonline1987/topogun">joanonline1987/topogun</a> |
 | PHP | 10 | █████▊ | 1.4k | #19 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
 | No language detected | 8 | ████▋ | 892 | #21 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
 | Python | 7 | ████ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
