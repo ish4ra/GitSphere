@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>172</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;50k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>172</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>23 Dec 2025</b> to <b>23 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>30 Dec 2025</b> to <b>30 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BLAZeriSeRWyR"><img src="https://avatars.githubusercontent.com/u/250561572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BLAZeriSeRWyR"><b>BLAZeriSeRWyR</b></a><br><sub>&#64;BLAZeriSeRWyR · 0 followers</sub></td>
-<td align="right"><b>20,704</b></td>
-<td align="right">20,704</td>
+<td align="right"><b>11,833</b></td>
+<td align="right">11,833</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

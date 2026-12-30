@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helionux"><b>Deoule-Allah Madjitoloum Heliodore</b></a><br><sub>&#64;Helionux</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>217</b></td>
 <td align="right">62</td>
 <td><sub>Tchad</sub></td>
 </tr>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/black-roland"><img src="https://avatars.githubusercontent.com/u/1756198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/black-roland"><b>Black Roland</b></a><br><sub>&#64;black-roland</sub></td>
 <td align="right"><b>61</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><sub>Bir Tawil</sub></td>
 </tr>
 <tr>

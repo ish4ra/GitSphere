@@ -512,6 +512,24 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/sea2horses"><img src="https://avatars.githubusercontent.com/u/142750834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sea2horses"><b>animal crossing</b></a><br><sub>&#64;sea2horses · 13 followers</sub></td>
+<td align="right"><b>590</b></td>
+<td align="right">537</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">16</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/angelgarciasolorzano"><img src="https://avatars.githubusercontent.com/u/156849177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelgarciasolorzano"><b>Ángel Noe García Solorzano</b></a><br><sub>&#64;angelgarciasolorzano · 4 followers</sub></td>
+<td align="right"><b>587</b></td>
+<td align="right">468</td>
+<td align="right">110</td>
+<td align="right">6</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/felixicaza"><img src="https://avatars.githubusercontent.com/u/38303370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixicaza"><b>Felix Icaza</b></a><br><sub>&#64;felixicaza · 75 followers</sub></td>
 <td align="right"><b>585</b></td>
 <td align="right">472</td>
@@ -520,30 +538,12 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><a href="https://github.com/fernnwe"><img src="https://avatars.githubusercontent.com/u/165358619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fernnwe"><b>Fernando Aguirre</b></a><br><sub>&#64;fernnwe · 4 followers</sub></td>
 <td align="right"><b>581</b></td>
 <td align="right">566</td>
 <td align="right">5</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/sea2horses"><img src="https://avatars.githubusercontent.com/u/142750834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sea2horses"><b>animal crossing</b></a><br><sub>&#64;sea2horses · 13 followers</sub></td>
-<td align="right"><b>578</b></td>
-<td align="right">525</td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">16</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/angelgarciasolorzano"><img src="https://avatars.githubusercontent.com/u/156849177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelgarciasolorzano"><b>Ángel Noe García Solorzano</b></a><br><sub>&#64;angelgarciasolorzano · 4 followers</sub></td>
-<td align="right"><b>573</b></td>
-<td align="right">461</td>
-<td align="right">103</td>
-<td align="right">6</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1877,7 +1877,7 @@
 | 6 | [Roberto Fabio Tercero](https://github.com/robertofabiot) <sub>&#64;robertofabiot</sub> | **54** | #20 |
 | 7 | [Johnny](https://github.com/SeqLaz) <sub>&#64;SeqLaz</sub> | **48** | #65 |
 | 8 | [Ezone](https://github.com/ErvingMiranda) <sub>&#64;ErvingMiranda</sub> | **28** | #11 |
-| 9 | [Felix Icaza](https://github.com/felixicaza) <sub>&#64;felixicaza</sub> | **25** | #55 |
+| 9 | [Felix Icaza](https://github.com/felixicaza) <sub>&#64;felixicaza</sub> | **25** | #57 |
 | 10 | [Aarón Ayerdis Espinoza](https://github.com/aaronjae22) <sub>&#64;aaronjae22</sub> | **18** | #36 |
 
 </details>

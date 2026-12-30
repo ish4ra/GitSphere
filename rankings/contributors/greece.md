@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/ArjixWasTaken"><img src="https://avatars.githubusercontent.com/u/53124886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArjixWasTaken"><b>Angelos Bouklis</b></a><br><sub>&#64;ArjixWasTaken · 222 followers</sub></td>
+<td><a href="https://github.com/ArjixWasTaken"><img src="https://avatars.githubusercontent.com/u/53124886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArjixWasTaken"><b>Angelos Bouklis</b></a><br><sub>&#64;ArjixWasTaken · 221 followers</sub></td>
 <td align="right"><b>1,593</b></td>
 <td align="right">1,495</td>
 <td align="right">31</td>
@@ -836,6 +836,15 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/nkyriazis"><img src="https://avatars.githubusercontent.com/u/13269427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nkyriazis"><b>Nikolaos Kyriazis</b></a><br><sub>&#64;nkyriazis · 23 followers</sub></td>
+<td align="right"><b>1,218</b></td>
+<td align="right">1,003</td>
+<td align="right">114</td>
+<td align="right">0</td>
+<td align="right">86</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/polemarxos"><img src="https://avatars.githubusercontent.com/u/8490832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polemarxos"><b>Polemarxos</b></a><br><sub>&#64;polemarxos · 1 followers</sub></td>
 <td align="right"><b>1,202</b></td>
 <td align="right">1,148</td>
@@ -844,7 +853,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Souvlaki42"><img src="https://avatars.githubusercontent.com/u/77171255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Souvlaki42"><b>Ilias Moulas</b></a><br><sub>&#64;Souvlaki42 · 15 followers</sub></td>
 <td align="right"><b>1,200</b></td>
 <td align="right">1,125</td>
@@ -853,22 +862,13 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/MikeTsak"><img src="https://avatars.githubusercontent.com/u/32255755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeTsak"><b>Mike Tsakiroglou</b></a><br><sub>&#64;MikeTsak · 2 followers</sub></td>
 <td align="right"><b>1,199</b></td>
 <td align="right">1,185</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/nkyriazis"><img src="https://avatars.githubusercontent.com/u/13269427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nkyriazis"><b>Nikolaos Kyriazis</b></a><br><sub>&#64;nkyriazis · 23 followers</sub></td>
-<td align="right"><b>1,188</b></td>
-<td align="right">983</td>
-<td align="right">104</td>
-<td align="right">0</td>
-<td align="right">86</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1004,29 +1004,29 @@
 | 168 | [Diomidis Spinellis](https://github.com/dspinellis) <sub>&#64;dspinellis</sub> | **627** | 531 | 16 | 67 | 8 |
 | 169 | [thepedal](https://github.com/thepedal) <sub>&#64;thepedal</sub> | **626** | 444 | 110 | 0 | 3 |
 | 170 | [ejentum.com](https://github.com/ejentum) <sub>&#64;ejentum</sub> | **625** | 429 | 85 | 0 | 10 |
-| 171 | [Kostas Oreopoulos](https://github.com/buffos) <sub>&#64;buffos</sub> | **619** | 603 | 4 | 0 | 2 |
-| 172 | [Orestis-Ierotheos Meikopoulos](https://github.com/ormikopo1988) <sub>&#64;ormikopo1988</sub> | **619** | 376 | 100 | 10 | 132 |
-| 173 | [Stefanos Mousafeiris](https://github.com/msfstef) <sub>&#64;msfstef</sub> | **615** | 425 | 85 | 100 | 1 |
-| 174 | [Alnoman Kamil](https://github.com/gachikuku) <sub>&#64;gachikuku</sub> | **614** | 601 | 3 | 0 | 1 |
-| 175 | [George Schizas](https://github.com/gschizas) <sub>&#64;gschizas</sub> | **611** | 594 | 5 | 0 | 7 |
-| 176 | [Thodoris Kouleris](https://github.com/tkouleris) <sub>&#64;tkouleris</sub> | **605** | 597 | 0 | 0 | 0 |
-| 177 | [Έλλεν Εμίλια Άννα Τζαϊλου](https://github.com/fogti) <sub>&#64;fogti</sub> | **604** | 287 | 197 | 81 | 29 |
-| 178 | [Dimokritos](https://github.com/dimokol) <sub>&#64;dimokol</sub> | **595** | 488 | 99 | 0 | 3 |
-| 179 | [Dimitris Theodoropoulos](https://github.com/DimitrisTheo-Dev) <sub>&#64;DimitrisTheo-Dev</sub> | **594** | 473 | 111 | 0 | 0 |
-| 180 | [Stamatis Katsaounis](https://github.com/skatsaounis) <sub>&#64;skatsaounis</sub> | **592** | 139 | 182 | 203 | 55 |
-| 181 | [Dimitris Sotirakis](https://github.com/dsotirakis) <sub>&#64;dsotirakis</sub> | **590** | 70 | 21 | 492 | 3 |
-| 182 | [Sotirios Roussis](https://github.com/xtonousou) <sub>&#64;xtonousou</sub> | **584** | 411 | 166 | 0 | 2 |
-| 183 | [Heracles](https://github.com/Arty2) <sub>&#64;Arty2</sub> | **574** | 305 | 260 | 1 | 0 |
-| 184 | [Iosif Karaioannoglou](https://github.com/vrokolos) <sub>&#64;vrokolos</sub> | **571** | 570 | 0 | 0 | 1 |
-| 185 | [Nick Pappas](https://github.com/1NickPappas) <sub>&#64;1NickPappas</sub> | **569** | 530 | 14 | 5 | 0 |
-| 186 | [Efthymios K.](https://github.com/efthymios-ks) <sub>&#64;efthymios-ks</sub> | **565** | 538 | 1 | 0 | 0 |
-| 187 | [Georgios Tzanopoulos](https://github.com/GeorgeTzan) <sub>&#64;GeorgeTzan</sub> | **563** | 552 | 3 | 0 | 2 |
-| 188 | [Efstathios Iosifidis, DVM, MSc](https://github.com/iosifidis) <sub>&#64;iosifidis</sub> | **560** | 517 | 10 | 0 | 17 |
-| 189 | [Jadiss EL ANTAKI](https://github.com/JadissEL) <sub>&#64;JadissEL</sub> | **558** | 461 | 60 | 0 | 5 |
-| 190 | [Chris Tsou](https://github.com/tefra) <sub>&#64;tefra</sub> | **558** | 378 | 136 | 30 | 4 |
-| 191 | [Gregoris Bachtsevanos](https://github.com/gregorisbachtsevanos) <sub>&#64;gregorisbachtsevanos</sub> | **555** | 553 | 0 | 0 | 0 |
-| 192 | [A. Sigalas](https://github.com/antwnakys) <sub>&#64;antwnakys</sub> | **552** | 348 | 150 | 0 | 12 |
-| 193 | [Bill Seremetis](https://github.com/bserem) <sub>&#64;bserem</sub> | **549** | 439 | 53 | 11 | 25 |
+| 171 | [Bill Seremetis](https://github.com/bserem) <sub>&#64;bserem</sub> | **624** | 515 | 51 | 11 | 24 |
+| 172 | [Kostas Oreopoulos](https://github.com/buffos) <sub>&#64;buffos</sub> | **619** | 603 | 4 | 0 | 2 |
+| 173 | [Orestis-Ierotheos Meikopoulos](https://github.com/ormikopo1988) <sub>&#64;ormikopo1988</sub> | **619** | 376 | 100 | 10 | 132 |
+| 174 | [Stefanos Mousafeiris](https://github.com/msfstef) <sub>&#64;msfstef</sub> | **615** | 425 | 85 | 100 | 1 |
+| 175 | [Alnoman Kamil](https://github.com/gachikuku) <sub>&#64;gachikuku</sub> | **614** | 601 | 3 | 0 | 1 |
+| 176 | [George Schizas](https://github.com/gschizas) <sub>&#64;gschizas</sub> | **611** | 594 | 5 | 0 | 7 |
+| 177 | [Thodoris Kouleris](https://github.com/tkouleris) <sub>&#64;tkouleris</sub> | **605** | 597 | 0 | 0 | 0 |
+| 178 | [Έλλεν Εμίλια Άννα Τζαϊλου](https://github.com/fogti) <sub>&#64;fogti</sub> | **604** | 287 | 197 | 81 | 29 |
+| 179 | [Dimokritos](https://github.com/dimokol) <sub>&#64;dimokol</sub> | **595** | 488 | 99 | 0 | 3 |
+| 180 | [Dimitris Theodoropoulos](https://github.com/DimitrisTheo-Dev) <sub>&#64;DimitrisTheo-Dev</sub> | **594** | 473 | 111 | 0 | 0 |
+| 181 | [Stamatis Katsaounis](https://github.com/skatsaounis) <sub>&#64;skatsaounis</sub> | **592** | 139 | 182 | 203 | 55 |
+| 182 | [Dimitris Sotirakis](https://github.com/dsotirakis) <sub>&#64;dsotirakis</sub> | **590** | 70 | 21 | 492 | 3 |
+| 183 | [Sotirios Roussis](https://github.com/xtonousou) <sub>&#64;xtonousou</sub> | **584** | 411 | 166 | 0 | 2 |
+| 184 | [Heracles](https://github.com/Arty2) <sub>&#64;Arty2</sub> | **574** | 305 | 260 | 1 | 0 |
+| 185 | [Iosif Karaioannoglou](https://github.com/vrokolos) <sub>&#64;vrokolos</sub> | **571** | 570 | 0 | 0 | 1 |
+| 186 | [Nick Pappas](https://github.com/1NickPappas) <sub>&#64;1NickPappas</sub> | **569** | 530 | 14 | 5 | 0 |
+| 187 | [Efthymios K.](https://github.com/efthymios-ks) <sub>&#64;efthymios-ks</sub> | **565** | 538 | 1 | 0 | 0 |
+| 188 | [Georgios Tzanopoulos](https://github.com/GeorgeTzan) <sub>&#64;GeorgeTzan</sub> | **563** | 552 | 3 | 0 | 2 |
+| 189 | [Efstathios Iosifidis, DVM, MSc](https://github.com/iosifidis) <sub>&#64;iosifidis</sub> | **560** | 517 | 10 | 0 | 17 |
+| 190 | [Jadiss EL ANTAKI](https://github.com/JadissEL) <sub>&#64;JadissEL</sub> | **558** | 461 | 60 | 0 | 5 |
+| 191 | [Chris Tsou](https://github.com/tefra) <sub>&#64;tefra</sub> | **558** | 378 | 136 | 30 | 4 |
+| 192 | [Gregoris Bachtsevanos](https://github.com/gregorisbachtsevanos) <sub>&#64;gregorisbachtsevanos</sub> | **555** | 553 | 0 | 0 | 0 |
+| 193 | [A. Sigalas](https://github.com/antwnakys) <sub>&#64;antwnakys</sub> | **552** | 348 | 150 | 0 | 12 |
 | 194 | [Panagiotis](https://github.com/pcoletsos) <sub>&#64;pcoletsos</sub> | **542** | 363 | 83 | 0 | 77 |
 | 195 | [Andrii Naidenko](https://github.com/anaidenko) <sub>&#64;anaidenko</sub> | **537** | 501 | 22 | 0 | 4 |
 | 196 | [Vassilis Sioros](https://github.com/billsioros) <sub>&#64;billsioros</sub> | **534** | 432 | 59 | 0 | 40 |
@@ -1098,12 +1098,12 @@
 | 254 | [DamMarin](https://github.com/DamMarin) <sub>&#64;DamMarin</sub> | **384** | 365 | 10 | 0 | 1 |
 | 255 | [Dimitris Theodoropoulos](https://github.com/dimitristheodoropoulos) <sub>&#64;dimitristheodoropoulos</sub> | **383** | 368 | 3 | 0 | 0 |
 | 256 | [Themis Zamani](https://github.com/themiszamani) <sub>&#64;themiszamani</sub> | **383** | 220 | 20 | 142 | 0 |
-| 257 | [DimPapX](https://github.com/DimPap99) <sub>&#64;DimPap99</sub> | **381** | 368 | 1 | 0 | 1 |
-| 258 | [giannistbs](https://github.com/giannistbs) <sub>&#64;giannistbs</sub> | **380** | 348 | 14 | 0 | 3 |
-| 259 | [Evangelos &quot;GeopJr&quot; Paterakis](https://github.com/GeopJr) <sub>&#64;GeopJr</sub> | **378** | 306 | 46 | 3 | 14 |
-| 260 | [Thanasis Georgiou](https://github.com/thgeorgiou) <sub>&#64;thgeorgiou</sub> | **373** | 356 | 1 | 0 | 8 |
-| 261 | [Ardit Marku](https://github.com/m-Peter) <sub>&#64;m-Peter</sub> | **373** | 210 | 53 | 86 | 19 |
-| 262 | [Pavlos Kokozidis](https://github.com/paulkokos) <sub>&#64;paulkokos</sub> | **373** | 165 | 14 | 3 | 188 |
+| 257 | [Pavlos Kokozidis](https://github.com/paulkokos) <sub>&#64;paulkokos</sub> | **382** | 170 | 15 | 3 | 190 |
+| 258 | [DimPapX](https://github.com/DimPap99) <sub>&#64;DimPap99</sub> | **381** | 368 | 1 | 0 | 1 |
+| 259 | [giannistbs](https://github.com/giannistbs) <sub>&#64;giannistbs</sub> | **380** | 348 | 14 | 0 | 3 |
+| 260 | [Evangelos &quot;GeopJr&quot; Paterakis](https://github.com/GeopJr) <sub>&#64;GeopJr</sub> | **378** | 306 | 46 | 3 | 14 |
+| 261 | [Thanasis Georgiou](https://github.com/thgeorgiou) <sub>&#64;thgeorgiou</sub> | **373** | 356 | 1 | 0 | 8 |
+| 262 | [Ardit Marku](https://github.com/m-Peter) <sub>&#64;m-Peter</sub> | **373** | 210 | 53 | 86 | 19 |
 | 263 | [Panagiotis](https://github.com/ptzivaras) <sub>&#64;ptzivaras</sub> | **372** | 364 | 0 | 0 | 0 |
 | 264 | [Savas Gioldasis](https://github.com/sgioldasis) <sub>&#64;sgioldasis</sub> | **372** | 364 | 2 | 0 | 2 |
 | 265 | [Nick Palladinos](https://github.com/palladin) <sub>&#64;palladin</sub> | **372** | 348 | 7 | 3 | 6 |
@@ -1773,91 +1773,91 @@
 | 913 | [Konstantinos Kamaropoulos](https://github.com/Kamaropoulos) <sub>&#64;Kamaropoulos</sub> | **27** | 22 | 0 | 0 | 0 |
 | 914 | [Nikolaos Ntermaris](https://github.com/NickNterm) <sub>&#64;NickNterm</sub> | **27** | 22 | 1 | 1 | 1 |
 | 915 | [Nikosanton82](https://github.com/Nikosanton82) <sub>&#64;Nikosanton82</sub> | **27** | 21 | 0 | 0 | 0 |
-| 916 | [Tsakiridis Ilias](https://github.com/DefinitelyADev) <sub>&#64;DefinitelyADev</sub> | **27** | 15 | 11 | 0 | 0 |
-| 917 | [Nikos Papadakis](https://github.com/npa528) <sub>&#64;npa528</sub> | **27** | 8 | 7 | 0 | 3 |
-| 918 | [Giorgos Alexakis](https://github.com/GiorgosAlexakis) <sub>&#64;GiorgosAlexakis</sub> | **27** | 0 | 24 | 0 | 0 |
-| 919 | [George Sofianos](https://github.com/georgesofianosgr) <sub>&#64;georgesofianosgr</sub> | **26** | 24 | 0 | 0 | 0 |
-| 920 | [Maurice Noel Bouniol](https://github.com/maunobo) <sub>&#64;maunobo</sub> | **26** | 24 | 0 | 0 | 0 |
-| 921 | [Kyriakos Giannakis](https://github.com/kerk12) <sub>&#64;kerk12</sub> | **26** | 20 | 2 | 0 | 1 |
-| 922 | [Nick Mavrakis](https://github.com/manikos) <sub>&#64;manikos</sub> | **26** | 16 | 10 | 0 | 0 |
-| 923 | [Vlasis Mentzelopoulos](https://github.com/VlasisMentz) <sub>&#64;VlasisMentz</sub> | **26** | 15 | 2 | 0 | 0 |
-| 924 | [Vassilis Rizopoulos](https://github.com/damphyr) <sub>&#64;damphyr</sub> | **26** | 14 | 11 | 0 | 0 |
-| 925 | [Eleni Voreopoulou](https://github.com/black-casper) <sub>&#64;black-casper</sub> | **26** | 10 | 11 | 0 | 1 |
-| 926 | [Varvara Garneli](https://github.com/bgarnb) <sub>&#64;bgarnb</sub> | **25** | 24 | 0 | 0 | 0 |
-| 927 | [Lefteris Souflas](https://github.com/Lefteris-Souflas) <sub>&#64;Lefteris-Souflas</sub> | **25** | 24 | 0 | 0 | 0 |
-| 928 | [Giorgos Zachariadis](https://github.com/zaaachos) <sub>&#64;zaaachos</sub> | **25** | 23 | 2 | 0 | 0 |
-| 929 | [Alexandros Moraitis](https://github.com/AlexandrosMo) <sub>&#64;AlexandrosMo</sub> | **25** | 22 | 0 | 0 | 0 |
-| 930 | [Neal Bozeman](https://github.com/NealBozeman) <sub>&#64;NealBozeman</sub> | **25** | 21 | 0 | 0 | 0 |
-| 931 | [George Lioumpas](https://github.com/glioympas) <sub>&#64;glioympas</sub> | **25** | 21 | 1 | 0 | 0 |
-| 932 | [Dimitris Papaevagelou](https://github.com/andefined) <sub>&#64;andefined</sub> | **25** | 20 | 1 | 1 | 0 |
-| 933 | [George Nikolopoulos](https://github.com/gnikolopoulos) <sub>&#64;gnikolopoulos</sub> | **25** | 20 | 0 | 0 | 3 |
-| 934 | [Felicia Doumani](https://github.com/Felicia-Doumani) <sub>&#64;Felicia-Doumani</sub> | **25** | 17 | 5 | 0 | 1 |
-| 935 | [micahmills](https://github.com/micahmills) <sub>&#64;micahmills</sub> | **25** | 15 | 4 | 1 | 3 |
-| 936 | [billy](https://github.com/billygr) <sub>&#64;billygr</sub> | **25** | 13 | 1 | 0 | 2 |
-| 937 | [Konstantinos Papadopoulos](https://github.com/papadkostas) <sub>&#64;papadkostas</sub> | **25** | 12 | 11 | 0 | 0 |
-| 938 | [Evina Mouselimi](https://github.com/Evina88) <sub>&#64;Evina88</sub> | **25** | 10 | 2 | 0 | 11 |
-| 939 | [Lefteris Loukas](https://github.com/lefterisloukas) <sub>&#64;lefterisloukas</sub> | **25** | 1 | 15 | 1 | 1 |
-| 940 | [Sokratis](https://github.com/Shockrates) <sub>&#64;Shockrates</sub> | **24** | 23 | 0 | 0 | 0 |
-| 941 | [Alexandros Platanios](https://github.com/Alexandros5880) <sub>&#64;Alexandros5880</sub> | **24** | 21 | 0 | 0 | 0 |
-| 942 | [vaggos&#95;Dev](https://github.com/vaggos-thanos) <sub>&#64;vaggos-thanos</sub> | **24** | 20 | 1 | 0 | 0 |
-| 943 | [karagiannis&#95;&#95;thodoris](https://github.com/thodorisk) <sub>&#64;thodorisk</sub> | **24** | 19 | 2 | 0 | 0 |
-| 944 | [Kiriakos Naiskes](https://github.com/knaiskes) <sub>&#64;knaiskes</sub> | **24** | 19 | 3 | 0 | 0 |
-| 945 | [Christoforos Varakliotis](https://github.com/cvara) <sub>&#64;cvara</sub> | **24** | 17 | 5 | 0 | 1 |
-| 946 | [Michael](https://github.com/michalisKout) <sub>&#64;michalisKout</sub> | **24** | 17 | 6 | 0 | 0 |
-| 947 | [Lazaros Ioannidis](https://github.com/larjohn) <sub>&#64;larjohn</sub> | **24** | 11 | 0 | 0 | 9 |
-| 948 | [Stefos Giorgos](https://github.com/StefosGeo) <sub>&#64;StefosGeo</sub> | **24** | 5 | 7 | 12 | 0 |
-| 949 | [Charis Rafailidis](https://github.com/charisra) <sub>&#64;charisra</sub> | **24** | 4 | 4 | 16 | 0 |
-| 950 | [Konstantinos Pittas](https://github.com/kostaspt) <sub>&#64;kostaspt</sub> | **24** | 3 | 5 | 15 | 0 |
-| 951 | [Vasilis Stergioulis](https://github.com/vassterg) <sub>&#64;vassterg</sub> | **24** | 0 | 0 | 0 | 0 |
-| 952 | [Konstantinos P. Moschovis](https://github.com/kpmdevgr) <sub>&#64;kpmdevgr</sub> | **24** | 0 | 0 | 0 | 0 |
-| 953 | [Alexander](https://github.com/ac-webdesign) <sub>&#64;ac-webdesign</sub> | **23** | 22 | 0 | 0 | 0 |
-| 954 | [Theodosios Tziomakas](https://github.com/theo82) <sub>&#64;theo82</sub> | **23** | 21 | 0 | 0 | 0 |
-| 955 | [Nikolaos](https://github.com/margaris23) <sub>&#64;margaris23</sub> | **23** | 21 | 1 | 0 | 0 |
-| 956 | [Spiros Kavvathas](https://github.com/skavvathas) <sub>&#64;skavvathas</sub> | **23** | 15 | 0 | 0 | 0 |
-| 957 | [Fotios Zachopoulos](https://github.com/zachfotis) <sub>&#64;zachfotis</sub> | **23** | 3 | 20 | 0 | 0 |
-| 958 | [Steve Nt](https://github.com/steve-nt) <sub>&#64;steve-nt</sub> | **23** | 0 | 0 | 0 | 0 |
-| 959 | [Antonis Klironomos](https://github.com/AntonisKl) <sub>&#64;AntonisKl</sub> | **22** | 19 | 2 | 0 | 0 |
-| 960 | [yannisf](https://github.com/yannisf) <sub>&#64;yannisf</sub> | **22** | 18 | 0 | 0 | 0 |
-| 961 | [Leonidas Boutsikaris](https://github.com/leobouts) <sub>&#64;leobouts</sub> | **22** | 16 | 1 | 1 | 1 |
-| 962 | [Panos Nikolaou](https://github.com/PanosNikolaou) <sub>&#64;PanosNikolaou</sub> | **22** | 16 | 0 | 0 | 0 |
-| 963 | [Nikos Lyberakis](https://github.com/nlybe) <sub>&#64;nlybe</sub> | **22** | 12 | 8 | 2 | 0 |
-| 964 | [Panos K.](https://github.com/Devnol) <sub>&#64;Devnol</sub> | **22** | 11 | 1 | 0 | 9 |
-| 965 | [Apostolos Katsoudas](https://github.com/tolisdev) <sub>&#64;tolisdev</sub> | **22** | 11 | 1 | 0 | 0 |
-| 966 | [Anastasios Selalmazidis](https://github.com/anselal) <sub>&#64;anselal</sub> | **21** | 18 | 0 | 0 | 1 |
-| 967 | [Ioannis Papikas](https://github.com/ioannis-papikas) <sub>&#64;ioannis-papikas</sub> | **21** | 16 | 3 | 1 | 0 |
-| 968 | [LDinos](https://github.com/LDinos) <sub>&#64;LDinos</sub> | **21** | 13 | 2 | 0 | 2 |
-| 969 | [Stavros Foteinopoulos](https://github.com/stafot) <sub>&#64;stafot</sub> | **21** | 7 | 6 | 7 | 0 |
-| 970 | [Efthymios Floros](https://github.com/xsystemgr) <sub>&#64;xsystemgr</sub> | **20** | 11 | 0 | 0 | 0 |
-| 971 | [Aristos Pasalides](https://github.com/rtsketo) <sub>&#64;rtsketo</sub> | **20** | 11 | 5 | 0 | 0 |
-| 972 | [Nikos Petalidis](https://github.com/npetalid) <sub>&#64;npetalid</sub> | **20** | 10 | 5 | 0 | 4 |
-| 973 | [Robert Kristian Alm](https://github.com/RKALM) <sub>&#64;RKALM</sub> | **20** | 9 | 4 | 0 | 4 |
-| 974 | [Pandora Konofagou](https://github.com/avvie) <sub>&#64;avvie</sub> | **20** | 9 | 8 | 0 | 1 |
-| 975 | [Panagiotis](https://github.com/sl45sms) <sub>&#64;sl45sms</sub> | **20** | 7 | 3 | 0 | 0 |
-| 976 | [Panos Karabaglis](https://github.com/panosdotk) <sub>&#64;panosdotk</sub> | **20** | 6 | 1 | 0 | 0 |
-| 977 | [Sakis](https://github.com/sakisdog) <sub>&#64;sakisdog</sub> | **20** | 1 | 15 | 0 | 3 |
-| 978 | [Konstantinos Christou](https://github.com/kostasc96) <sub>&#64;kostasc96</sub> | **19** | 19 | 0 | 0 | 0 |
-| 979 | [Loading...](https://github.com/GreekRa) <sub>&#64;GreekRa</sub> | **19** | 18 | 0 | 0 | 0 |
-| 980 | [Christina Koutsou](https://github.com/kchristin22) <sub>&#64;kchristin22</sub> | **19** | 17 | 0 | 0 | 0 |
-| 981 | [Christos Malamas](https://github.com/Christos16) <sub>&#64;Christos16</sub> | **19** | 16 | 1 | 0 | 0 |
-| 982 | [Vaggelis Paklatzis](https://github.com/vpaklatzis) <sub>&#64;vpaklatzis</sub> | **19** | 16 | 1 | 0 | 0 |
-| 983 | [Panagiotis Zestanakis](https://github.com/panosz) <sub>&#64;panosz</sub> | **19** | 15 | 1 | 0 | 2 |
-| 984 | [Vasilis Charalampakis](https://github.com/charbgr) <sub>&#64;charbgr</sub> | **19** | 12 | 3 | 0 | 1 |
-| 985 | [Leo Tsantarliotis](https://github.com/leo-tsant) <sub>&#64;leo-tsant</sub> | **19** | 12 | 0 | 0 | 0 |
-| 986 | [Leonidas Liakos](https://github.com/kokkytos) <sub>&#64;kokkytos</sub> | **19** | 11 | 2 | 1 | 0 |
-| 987 | [Klearchos Angelos Gkountras](https://github.com/angelosdkg) <sub>&#64;angelosdkg</sub> | **19** | 6 | 1 | 0 | 2 |
-| 988 | [Giorgos Papaefthimiou](https://github.com/georgeyord) <sub>&#64;georgeyord</sub> | **18** | 18 | 0 | 0 | 0 |
-| 989 | [Fotis Alexandrou](https://github.com/falexandrou) <sub>&#64;falexandrou</sub> | **18** | 17 | 0 | 0 | 0 |
-| 990 | [orfeas](https://github.com/erevos-13) <sub>&#64;erevos-13</sub> | **18** | 17 | 0 | 0 | 0 |
-| 991 | [Vasilis Tsaknis](https://github.com/vaionicle) <sub>&#64;vaionicle</sub> | **18** | 16 | 1 | 0 | 0 |
-| 992 | [Thanos Apostolidis](https://github.com/apostolides) <sub>&#64;apostolides</sub> | **18** | 15 | 0 | 0 | 0 |
-| 993 | [Yannis Alexiou](https://github.com/yannisalexiou) <sub>&#64;yannisalexiou</sub> | **18** | 15 | 1 | 0 | 0 |
-| 994 | [Red Bill](https://github.com/redbillis) <sub>&#64;redbillis</sub> | **18** | 15 | 0 | 0 | 0 |
-| 995 | [Giorgos Gaganis](https://github.com/gaganis) <sub>&#64;gaganis</sub> | **18** | 12 | 3 | 0 | 3 |
-| 996 | [Kostas Kostoglou](https://github.com/KostasKostogloy) <sub>&#64;KostasKostogloy</sub> | **18** | 12 | 6 | 0 | 0 |
-| 997 | [Nikolaos Bellias](https://github.com/nbellias) <sub>&#64;nbellias</sub> | **18** | 12 | 0 | 0 | 0 |
-| 998 | [Nikos Dimitrakopoulos](https://github.com/nikosd) <sub>&#64;nikosd</sub> | **18** | 9 | 8 | 0 | 0 |
-| 999 | [Ioannis Sermetziadis](https://github.com/sermojohn) <sub>&#64;sermojohn</sub> | **18** | 8 | 5 | 0 | 0 |
-| 1000 | [George Liontos](https://github.com/GeorgeLS) <sub>&#64;GeorgeLS</sub> | **18** | 7 | 3 | 0 | 3 |
+| 916 | [Panagiotis Englezos](https://github.com/penglezos) <sub>&#64;penglezos</sub> | **27** | 20 | 3 | 0 | 0 |
+| 917 | [Tsakiridis Ilias](https://github.com/DefinitelyADev) <sub>&#64;DefinitelyADev</sub> | **27** | 15 | 11 | 0 | 0 |
+| 918 | [Nikos Papadakis](https://github.com/npa528) <sub>&#64;npa528</sub> | **27** | 8 | 7 | 0 | 3 |
+| 919 | [Giorgos Alexakis](https://github.com/GiorgosAlexakis) <sub>&#64;GiorgosAlexakis</sub> | **27** | 0 | 24 | 0 | 0 |
+| 920 | [George Sofianos](https://github.com/georgesofianosgr) <sub>&#64;georgesofianosgr</sub> | **26** | 24 | 0 | 0 | 0 |
+| 921 | [Maurice Noel Bouniol](https://github.com/maunobo) <sub>&#64;maunobo</sub> | **26** | 24 | 0 | 0 | 0 |
+| 922 | [Kyriakos Giannakis](https://github.com/kerk12) <sub>&#64;kerk12</sub> | **26** | 20 | 2 | 0 | 1 |
+| 923 | [Nick Mavrakis](https://github.com/manikos) <sub>&#64;manikos</sub> | **26** | 16 | 10 | 0 | 0 |
+| 924 | [Vlasis Mentzelopoulos](https://github.com/VlasisMentz) <sub>&#64;VlasisMentz</sub> | **26** | 15 | 2 | 0 | 0 |
+| 925 | [Vassilis Rizopoulos](https://github.com/damphyr) <sub>&#64;damphyr</sub> | **26** | 14 | 11 | 0 | 0 |
+| 926 | [Eleni Voreopoulou](https://github.com/black-casper) <sub>&#64;black-casper</sub> | **26** | 10 | 11 | 0 | 1 |
+| 927 | [Varvara Garneli](https://github.com/bgarnb) <sub>&#64;bgarnb</sub> | **25** | 24 | 0 | 0 | 0 |
+| 928 | [Lefteris Souflas](https://github.com/Lefteris-Souflas) <sub>&#64;Lefteris-Souflas</sub> | **25** | 24 | 0 | 0 | 0 |
+| 929 | [Giorgos Zachariadis](https://github.com/zaaachos) <sub>&#64;zaaachos</sub> | **25** | 23 | 2 | 0 | 0 |
+| 930 | [Alexandros Moraitis](https://github.com/AlexandrosMo) <sub>&#64;AlexandrosMo</sub> | **25** | 22 | 0 | 0 | 0 |
+| 931 | [Neal Bozeman](https://github.com/NealBozeman) <sub>&#64;NealBozeman</sub> | **25** | 21 | 0 | 0 | 0 |
+| 932 | [George Lioumpas](https://github.com/glioympas) <sub>&#64;glioympas</sub> | **25** | 21 | 1 | 0 | 0 |
+| 933 | [Dimitris Papaevagelou](https://github.com/andefined) <sub>&#64;andefined</sub> | **25** | 20 | 1 | 1 | 0 |
+| 934 | [George Nikolopoulos](https://github.com/gnikolopoulos) <sub>&#64;gnikolopoulos</sub> | **25** | 20 | 0 | 0 | 3 |
+| 935 | [Felicia Doumani](https://github.com/Felicia-Doumani) <sub>&#64;Felicia-Doumani</sub> | **25** | 17 | 5 | 0 | 1 |
+| 936 | [micahmills](https://github.com/micahmills) <sub>&#64;micahmills</sub> | **25** | 15 | 4 | 1 | 3 |
+| 937 | [billy](https://github.com/billygr) <sub>&#64;billygr</sub> | **25** | 13 | 1 | 0 | 2 |
+| 938 | [Konstantinos Papadopoulos](https://github.com/papadkostas) <sub>&#64;papadkostas</sub> | **25** | 12 | 11 | 0 | 0 |
+| 939 | [Evina Mouselimi](https://github.com/Evina88) <sub>&#64;Evina88</sub> | **25** | 10 | 2 | 0 | 11 |
+| 940 | [Lefteris Loukas](https://github.com/lefterisloukas) <sub>&#64;lefterisloukas</sub> | **25** | 1 | 15 | 1 | 1 |
+| 941 | [Sokratis](https://github.com/Shockrates) <sub>&#64;Shockrates</sub> | **24** | 23 | 0 | 0 | 0 |
+| 942 | [Alexandros Platanios](https://github.com/Alexandros5880) <sub>&#64;Alexandros5880</sub> | **24** | 21 | 0 | 0 | 0 |
+| 943 | [vaggos&#95;Dev](https://github.com/vaggos-thanos) <sub>&#64;vaggos-thanos</sub> | **24** | 20 | 1 | 0 | 0 |
+| 944 | [karagiannis&#95;&#95;thodoris](https://github.com/thodorisk) <sub>&#64;thodorisk</sub> | **24** | 19 | 2 | 0 | 0 |
+| 945 | [Kiriakos Naiskes](https://github.com/knaiskes) <sub>&#64;knaiskes</sub> | **24** | 19 | 3 | 0 | 0 |
+| 946 | [Christoforos Varakliotis](https://github.com/cvara) <sub>&#64;cvara</sub> | **24** | 17 | 5 | 0 | 1 |
+| 947 | [Michael](https://github.com/michalisKout) <sub>&#64;michalisKout</sub> | **24** | 17 | 6 | 0 | 0 |
+| 948 | [Lazaros Ioannidis](https://github.com/larjohn) <sub>&#64;larjohn</sub> | **24** | 11 | 0 | 0 | 9 |
+| 949 | [Stefos Giorgos](https://github.com/StefosGeo) <sub>&#64;StefosGeo</sub> | **24** | 5 | 7 | 12 | 0 |
+| 950 | [Charis Rafailidis](https://github.com/charisra) <sub>&#64;charisra</sub> | **24** | 4 | 4 | 16 | 0 |
+| 951 | [Konstantinos Pittas](https://github.com/kostaspt) <sub>&#64;kostaspt</sub> | **24** | 3 | 5 | 15 | 0 |
+| 952 | [Vasilis Stergioulis](https://github.com/vassterg) <sub>&#64;vassterg</sub> | **24** | 0 | 0 | 0 | 0 |
+| 953 | [Konstantinos P. Moschovis](https://github.com/kpmdevgr) <sub>&#64;kpmdevgr</sub> | **24** | 0 | 0 | 0 | 0 |
+| 954 | [Alexander](https://github.com/ac-webdesign) <sub>&#64;ac-webdesign</sub> | **23** | 22 | 0 | 0 | 0 |
+| 955 | [Theodosios Tziomakas](https://github.com/theo82) <sub>&#64;theo82</sub> | **23** | 21 | 0 | 0 | 0 |
+| 956 | [Nikolaos](https://github.com/margaris23) <sub>&#64;margaris23</sub> | **23** | 21 | 1 | 0 | 0 |
+| 957 | [Spiros Kavvathas](https://github.com/skavvathas) <sub>&#64;skavvathas</sub> | **23** | 15 | 0 | 0 | 0 |
+| 958 | [Fotios Zachopoulos](https://github.com/zachfotis) <sub>&#64;zachfotis</sub> | **23** | 3 | 20 | 0 | 0 |
+| 959 | [Steve Nt](https://github.com/steve-nt) <sub>&#64;steve-nt</sub> | **23** | 0 | 0 | 0 | 0 |
+| 960 | [Antonis Klironomos](https://github.com/AntonisKl) <sub>&#64;AntonisKl</sub> | **22** | 19 | 2 | 0 | 0 |
+| 961 | [yannisf](https://github.com/yannisf) <sub>&#64;yannisf</sub> | **22** | 18 | 0 | 0 | 0 |
+| 962 | [Leonidas Boutsikaris](https://github.com/leobouts) <sub>&#64;leobouts</sub> | **22** | 16 | 1 | 1 | 1 |
+| 963 | [Panos Nikolaou](https://github.com/PanosNikolaou) <sub>&#64;PanosNikolaou</sub> | **22** | 16 | 0 | 0 | 0 |
+| 964 | [Nikos Lyberakis](https://github.com/nlybe) <sub>&#64;nlybe</sub> | **22** | 12 | 8 | 2 | 0 |
+| 965 | [Panos K.](https://github.com/Devnol) <sub>&#64;Devnol</sub> | **22** | 11 | 1 | 0 | 9 |
+| 966 | [Apostolos Katsoudas](https://github.com/tolisdev) <sub>&#64;tolisdev</sub> | **22** | 11 | 1 | 0 | 0 |
+| 967 | [Anastasios Selalmazidis](https://github.com/anselal) <sub>&#64;anselal</sub> | **21** | 18 | 0 | 0 | 1 |
+| 968 | [Ioannis Papikas](https://github.com/ioannis-papikas) <sub>&#64;ioannis-papikas</sub> | **21** | 16 | 3 | 1 | 0 |
+| 969 | [LDinos](https://github.com/LDinos) <sub>&#64;LDinos</sub> | **21** | 13 | 2 | 0 | 2 |
+| 970 | [Stavros Foteinopoulos](https://github.com/stafot) <sub>&#64;stafot</sub> | **21** | 7 | 6 | 7 | 0 |
+| 971 | [Efthymios Floros](https://github.com/xsystemgr) <sub>&#64;xsystemgr</sub> | **20** | 11 | 0 | 0 | 0 |
+| 972 | [Aristos Pasalides](https://github.com/rtsketo) <sub>&#64;rtsketo</sub> | **20** | 11 | 5 | 0 | 0 |
+| 973 | [Nikos Petalidis](https://github.com/npetalid) <sub>&#64;npetalid</sub> | **20** | 10 | 5 | 0 | 4 |
+| 974 | [Robert Kristian Alm](https://github.com/RKALM) <sub>&#64;RKALM</sub> | **20** | 9 | 4 | 0 | 4 |
+| 975 | [Pandora Konofagou](https://github.com/avvie) <sub>&#64;avvie</sub> | **20** | 9 | 8 | 0 | 1 |
+| 976 | [Panagiotis](https://github.com/sl45sms) <sub>&#64;sl45sms</sub> | **20** | 7 | 3 | 0 | 0 |
+| 977 | [Panos Karabaglis](https://github.com/panosdotk) <sub>&#64;panosdotk</sub> | **20** | 6 | 1 | 0 | 0 |
+| 978 | [Sakis](https://github.com/sakisdog) <sub>&#64;sakisdog</sub> | **20** | 1 | 15 | 0 | 3 |
+| 979 | [Konstantinos Christou](https://github.com/kostasc96) <sub>&#64;kostasc96</sub> | **19** | 19 | 0 | 0 | 0 |
+| 980 | [Loading...](https://github.com/GreekRa) <sub>&#64;GreekRa</sub> | **19** | 18 | 0 | 0 | 0 |
+| 981 | [Christina Koutsou](https://github.com/kchristin22) <sub>&#64;kchristin22</sub> | **19** | 17 | 0 | 0 | 0 |
+| 982 | [Christos Malamas](https://github.com/Christos16) <sub>&#64;Christos16</sub> | **19** | 16 | 1 | 0 | 0 |
+| 983 | [Vaggelis Paklatzis](https://github.com/vpaklatzis) <sub>&#64;vpaklatzis</sub> | **19** | 16 | 1 | 0 | 0 |
+| 984 | [Panagiotis Zestanakis](https://github.com/panosz) <sub>&#64;panosz</sub> | **19** | 15 | 1 | 0 | 2 |
+| 985 | [Vasilis Charalampakis](https://github.com/charbgr) <sub>&#64;charbgr</sub> | **19** | 12 | 3 | 0 | 1 |
+| 986 | [Leo Tsantarliotis](https://github.com/leo-tsant) <sub>&#64;leo-tsant</sub> | **19** | 12 | 0 | 0 | 0 |
+| 987 | [Leonidas Liakos](https://github.com/kokkytos) <sub>&#64;kokkytos</sub> | **19** | 11 | 2 | 1 | 0 |
+| 988 | [Klearchos Angelos Gkountras](https://github.com/angelosdkg) <sub>&#64;angelosdkg</sub> | **19** | 6 | 1 | 0 | 2 |
+| 989 | [Giorgos Papaefthimiou](https://github.com/georgeyord) <sub>&#64;georgeyord</sub> | **18** | 18 | 0 | 0 | 0 |
+| 990 | [Fotis Alexandrou](https://github.com/falexandrou) <sub>&#64;falexandrou</sub> | **18** | 17 | 0 | 0 | 0 |
+| 991 | [orfeas](https://github.com/erevos-13) <sub>&#64;erevos-13</sub> | **18** | 17 | 0 | 0 | 0 |
+| 992 | [Vasilis Tsaknis](https://github.com/vaionicle) <sub>&#64;vaionicle</sub> | **18** | 16 | 1 | 0 | 0 |
+| 993 | [Thanos Apostolidis](https://github.com/apostolides) <sub>&#64;apostolides</sub> | **18** | 15 | 0 | 0 | 0 |
+| 994 | [Yannis Alexiou](https://github.com/yannisalexiou) <sub>&#64;yannisalexiou</sub> | **18** | 15 | 1 | 0 | 0 |
+| 995 | [Red Bill](https://github.com/redbillis) <sub>&#64;redbillis</sub> | **18** | 15 | 0 | 0 | 0 |
+| 996 | [Giorgos Gaganis](https://github.com/gaganis) <sub>&#64;gaganis</sub> | **18** | 12 | 3 | 0 | 3 |
+| 997 | [Kostas Kostoglou](https://github.com/KostasKostogloy) <sub>&#64;KostasKostogloy</sub> | **18** | 12 | 6 | 0 | 0 |
+| 998 | [Nikolaos Bellias](https://github.com/nbellias) <sub>&#64;nbellias</sub> | **18** | 12 | 0 | 0 | 0 |
+| 999 | [Nikos Dimitrakopoulos](https://github.com/nikosd) <sub>&#64;nikosd</sub> | **18** | 9 | 8 | 0 | 0 |
+| 1000 | [Ioannis Sermetziadis](https://github.com/sermojohn) <sub>&#64;sermojohn</sub> | **18** | 8 | 5 | 0 | 0 |
 
 </details>
 
@@ -1891,7 +1891,7 @@
 | 🥉 | [Papapetrou Patroklos](https://github.com/ppapapetrou76) <sub>&#64;ppapapetrou76</sub> | **873** | #70 |
 | 4 | [Katerina Skroumpelou](https://github.com/mandarini) <sub>&#64;mandarini</sub> | **771** | #50 |
 | 5 | [Dimitris Karakasilis](https://github.com/jimmykarily) <sub>&#64;jimmykarily</sub> | **630** | #41 |
-| 6 | [Dimitris Sotirakis](https://github.com/dsotirakis) <sub>&#64;dsotirakis</sub> | **492** | #181 |
+| 6 | [Dimitris Sotirakis](https://github.com/dsotirakis) <sub>&#64;dsotirakis</sub> | **492** | #182 |
 | 7 | [Tasos Katsoulas](https://github.com/akatsoulas) <sub>&#64;akatsoulas</sub> | **466** | #59 |
 | 8 | [Panos Koutsovasilis](https://github.com/pkoutsovasilis) <sub>&#64;pkoutsovasilis</sub> | **465** | #111 |
 | 9 | [Stavros](https://github.com/steveiliop56) <sub>&#64;steveiliop56</sub> | **348** | #83 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,412 of 2,499 discovered developers (1,087 awaiting measurement).
+- **Measured:** 1,413 of 2,497 discovered developers (1,084 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 149 in round 1.

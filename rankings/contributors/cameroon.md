@@ -939,7 +939,7 @@
 | 103 | [Ebong Valentine](https://github.com/Val242) <sub>&#64;Val242</sub> | **665** | 479 | 142 | 0 | 0 |
 | 104 | [Mercure Mekinda](https://github.com/Nsanga) <sub>&#64;Nsanga</sub> | **661** | 570 | 90 | 0 | 0 |
 | 105 | [MiltonJ23](https://github.com/MiltonJ23) <sub>&#64;MiltonJ23</sub> | **648** | 595 | 39 | 3 | 0 |
-| 106 | [Jonathan Evina &#124; RATISS Labs](https://github.com/jonathansearch) <sub>&#64;jonathansearch</sub> | **645** | 552 | 9 | 0 | 0 |
+| 106 | [Jonathan Evina &#124; RATISS Labs](https://github.com/jonathansearch) <sub>&#64;jonathansearch</sub> | **647** | 552 | 9 | 0 | 0 |
 | 107 | [Warano02](https://github.com/Warano02) <sub>&#64;Warano02</sub> | **639** | 572 | 3 | 0 | 0 |
 | 108 | [Yvan Julius KANA](https://github.com/Yvan2XEro) <sub>&#64;Yvan2XEro</sub> | **632** | 587 | 39 | 0 | 0 |
 | 109 | [Ako Bate Emmanuel](https://github.com/Abate-Mony) <sub>&#64;Abate-Mony</sub> | **629** | 548 | 65 | 2 | 1 |
@@ -1196,26 +1196,26 @@
 | 352 | [Hamilton Kenfack](https://github.com/hamilton-k-dev) <sub>&#64;hamilton-k-dev</sub> | **189** | 164 | 0 | 0 | 0 |
 | 353 | [tehem kom parfait](https://github.com/KOMI18) <sub>&#64;KOMI18</sub> | **188** | 172 | 8 | 0 | 0 |
 | 354 | [chrisdev](https://github.com/mufungchristian) <sub>&#64;mufungchristian</sub> | **187** | 142 | 0 | 0 | 0 |
-| 355 | [Derick Alangi](https://github.com/xSavitar) <sub>&#64;xSavitar</sub> | **185** | 172 | 12 | 1 | 0 |
-| 356 | [Njoh Noh Prince Junior](https://github.com/NjohPrince) <sub>&#64;NjohPrince</sub> | **185** | 160 | 24 | 0 | 0 |
-| 357 | [Elvis Tata Tanghang](https://github.com/tanettech) <sub>&#64;tanettech</sub> | **184** | 174 | 3 | 0 | 1 |
-| 358 | [Yopa Nelly](https://github.com/YopaNelly) <sub>&#64;YopaNelly</sub> | **184** | 165 | 4 | 0 | 5 |
-| 359 | [Banboye BCS](https://github.com/Christian-Suinyuy) <sub>&#64;Christian-Suinyuy</sub> | **184** | 153 | 17 | 0 | 0 |
-| 360 | [Jack Brayan](https://github.com/jackbrayan17) <sub>&#64;jackbrayan17</sub> | **183** | 163 | 2 | 0 | 0 |
-| 361 | [Jessy Pango](https://github.com/jp-sft) <sub>&#64;jp-sft</sub> | **181** | 137 | 30 | 0 | 9 |
-| 362 | [Blackdot](https://github.com/DarkShadowCoder) <sub>&#64;DarkShadowCoder</sub> | **180** | 163 | 0 | 0 | 0 |
-| 363 | [Ndzenyuy Jones Tsangue](https://github.com/Ndzenyuy) <sub>&#64;Ndzenyuy</sub> | **180** | 160 | 5 | 0 | 0 |
-| 364 | [ulrichleblack](https://github.com/54blackghost) <sub>&#64;54blackghost</sub> | **180** | 146 | 1 | 0 | 21 |
-| 365 | [Ro](https://github.com/trey-rosius) <sub>&#64;trey-rosius</sub> | **180** | 138 | 32 | 0 | 0 |
-| 366 | [Ngoue David Roger Yannick](https://github.com/TheBeyonder237) <sub>&#64;TheBeyonder237</sub> | **179** | 171 | 6 | 0 | 0 |
-| 367 | [Gaston Che](https://github.com/gastonche) <sub>&#64;gastonche</sub> | **179** | 169 | 3 | 0 | 1 |
-| 368 | [KONGBI ZION NFOR](https://github.com/Kongbi-Zion) <sub>&#64;Kongbi-Zion</sub> | **178** | 175 | 0 | 0 | 0 |
-| 369 | [NOMO Gabriel](https://github.com/NOMO-Gabriel) <sub>&#64;NOMO-Gabriel</sub> | **177** | 172 | 0 | 0 | 0 |
-| 370 | [Jonathan GuiGui](https://github.com/GuiGui2401) <sub>&#64;GuiGui2401</sub> | **176** | 167 | 3 | 0 | 0 |
-| 371 | [NGIATE KAMNANG INGRID](https://github.com/ngiateingrid43-stack) <sub>&#64;ngiateingrid43-stack</sub> | **176** | 153 | 3 | 0 | 0 |
-| 372 | [Oumarou Sanda Souley](https://github.com/OumarouSandaSouley) <sub>&#64;OumarouSandaSouley</sub> | **176** | 136 | 29 | 0 | 1 |
-| 373 | [Munje Munje Fritz](https://github.com/munjemunjegiovani-crypto) <sub>&#64;munjemunjegiovani-crypto</sub> | **175** | 150 | 0 | 0 | 0 |
-| 374 | [Pacome Kengali Fegue](https://github.com/PacomeKFP) <sub>&#64;PacomeKFP</sub> | **174** | 156 | 4 | 1 | 0 |
+| 355 | [Njoh Noh Prince Junior](https://github.com/NjohPrince) <sub>&#64;NjohPrince</sub> | **185** | 160 | 24 | 0 | 0 |
+| 356 | [Elvis Tata Tanghang](https://github.com/tanettech) <sub>&#64;tanettech</sub> | **184** | 174 | 3 | 0 | 1 |
+| 357 | [Yopa Nelly](https://github.com/YopaNelly) <sub>&#64;YopaNelly</sub> | **184** | 165 | 4 | 0 | 5 |
+| 358 | [Banboye BCS](https://github.com/Christian-Suinyuy) <sub>&#64;Christian-Suinyuy</sub> | **184** | 153 | 17 | 0 | 0 |
+| 359 | [Jack Brayan](https://github.com/jackbrayan17) <sub>&#64;jackbrayan17</sub> | **183** | 163 | 2 | 0 | 0 |
+| 360 | [Jessy Pango](https://github.com/jp-sft) <sub>&#64;jp-sft</sub> | **181** | 137 | 30 | 0 | 9 |
+| 361 | [Blackdot](https://github.com/DarkShadowCoder) <sub>&#64;DarkShadowCoder</sub> | **180** | 163 | 0 | 0 | 0 |
+| 362 | [Ndzenyuy Jones Tsangue](https://github.com/Ndzenyuy) <sub>&#64;Ndzenyuy</sub> | **180** | 160 | 5 | 0 | 0 |
+| 363 | [ulrichleblack](https://github.com/54blackghost) <sub>&#64;54blackghost</sub> | **180** | 146 | 1 | 0 | 21 |
+| 364 | [Ro](https://github.com/trey-rosius) <sub>&#64;trey-rosius</sub> | **180** | 138 | 32 | 0 | 0 |
+| 365 | [Ngoue David Roger Yannick](https://github.com/TheBeyonder237) <sub>&#64;TheBeyonder237</sub> | **179** | 171 | 6 | 0 | 0 |
+| 366 | [Gaston Che](https://github.com/gastonche) <sub>&#64;gastonche</sub> | **179** | 169 | 3 | 0 | 1 |
+| 367 | [KONGBI ZION NFOR](https://github.com/Kongbi-Zion) <sub>&#64;Kongbi-Zion</sub> | **178** | 175 | 0 | 0 | 0 |
+| 368 | [NOMO Gabriel](https://github.com/NOMO-Gabriel) <sub>&#64;NOMO-Gabriel</sub> | **177** | 172 | 0 | 0 | 0 |
+| 369 | [Jonathan GuiGui](https://github.com/GuiGui2401) <sub>&#64;GuiGui2401</sub> | **176** | 167 | 3 | 0 | 0 |
+| 370 | [NGIATE KAMNANG INGRID](https://github.com/ngiateingrid43-stack) <sub>&#64;ngiateingrid43-stack</sub> | **176** | 153 | 3 | 0 | 0 |
+| 371 | [Oumarou Sanda Souley](https://github.com/OumarouSandaSouley) <sub>&#64;OumarouSandaSouley</sub> | **176** | 136 | 29 | 0 | 1 |
+| 372 | [Munje Munje Fritz](https://github.com/munjemunjegiovani-crypto) <sub>&#64;munjemunjegiovani-crypto</sub> | **175** | 150 | 0 | 0 | 0 |
+| 373 | [Pacome Kengali Fegue](https://github.com/PacomeKFP) <sub>&#64;PacomeKFP</sub> | **174** | 156 | 4 | 1 | 0 |
+| 374 | [KMD](https://github.com/felixxkamdjo) <sub>&#64;felixxkamdjo</sub> | **174** | 153 | 5 | 0 | 0 |
 | 375 | [Luku Geraud](https://github.com/GeraudLuku) <sub>&#64;GeraudLuku</sub> | **173** | 119 | 53 | 0 | 0 |
 | 376 | [Henrietta](https://github.com/Henriettahenrietta) <sub>&#64;Henriettahenrietta</sub> | **173** | 104 | 19 | 0 | 34 |
 | 377 | [DJOMNANG EMMANUELLA](https://github.com/Djomnang8) <sub>&#64;Djomnang8</sub> | **172** | 126 | 11 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,521 of 2,427 discovered developers (906 awaiting measurement).
+- **Measured:** 1,521 of 2,424 discovered developers (903 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 60 of 115 in round 1.

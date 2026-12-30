@@ -875,7 +875,7 @@
 | 241 | [Dôdô](https://github.com/Megnidro) <sub>&#64;Megnidro</sub> | **8** | 49 | <sub>Cotonou, littoral Bénin</sub> |
 | 242 | [Gideon Oni-Becsen](https://github.com/gidbecxa) <sub>&#64;gidbecxa</sub> | **8** | 35 | <sub>Cotonou, Benin</sub> |
 | 243 | [TCHANHOUIN Aulerien](https://github.com/Aulerien) <sub>&#64;Aulerien</sub> | **8** | 25 | <sub>Benin, Cotonou</sub> |
-| 244 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **8** | 23 | <sub>Benin</sub> |
+| 244 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **8** | 24 | <sub>Benin</sub> |
 | 245 | [Josué Jésugnon HOUNHOUI](https://github.com/Josue-ui582) <sub>&#64;Josue-ui582</sub> | **8** | 23 | <sub>Cotonou ( Bénin )</sub> |
 | 246 | [Orphée SOGBOHOSSOU](https://github.com/Ikuol) <sub>&#64;Ikuol</sub> | **8** | 22 | <sub>Benin Cotonou</sub> |
 | 247 | [Manto98](https://github.com/MantoAnge98) <sub>&#64;MantoAnge98</sub> | **8** | 22 | <sub>Benin/Cotonou</sub> |

@@ -54,10 +54,10 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/tris203"><img src="https://avatars.githubusercontent.com/u/18444302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tris203"><b>Tristan Knight</b></a><br><sub>&#64;tris203 · 45 followers</sub></td>
-<td align="right"><b>526</b></td>
-<td align="right">248</td>
-<td align="right">195</td>
-<td align="right">20</td>
+<td align="right"><b>527</b></td>
+<td align="right">252</td>
+<td align="right">194</td>
+<td align="right">18</td>
 <td align="right">49</td>
 </tr>
 <tr>
@@ -514,7 +514,7 @@
 | 🥇 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **424** | #1 |
 | 🥈 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **395** | #2 |
 | 🥉 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **255** | #3 |
-| 4 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **195** | #4 |
+| 4 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **194** | #4 |
 | 5 | [Aimee Taylor](https://github.com/AimeeJATDev) <sub>&#64;AimeeJATDev</sub> | **73** | #6 |
 | 6 | [Ric Le Poidevin](https://github.com/RicLeP) <sub>&#64;RicLeP</sub> | **33** | #7 |
 | 7 | [Ormer Modular](https://github.com/ormermodular) <sub>&#64;ormermodular</sub> | **21** | #5 |
@@ -531,7 +531,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **131** | #3 |
 | 🥈 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **121** | #1 |
-| 🥉 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **20** | #4 |
+| 🥉 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **18** | #4 |
 | 4 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **13** | #2 |
 | 5 | [Barry Pitfield](https://github.com/bkp7) <sub>&#64;bkp7</sub> | **3** | #25 |
 

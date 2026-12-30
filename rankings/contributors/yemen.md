@@ -90,11 +90,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Hamza-ye"><img src="https://avatars.githubusercontent.com/u/8593364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamza-ye"><b>Hamza</b></a><br><sub>&#64;Hamza-ye · 15 followers</sub></td>
-<td align="right"><b>2,452</b></td>
-<td align="right">2,316</td>
-<td align="right">86</td>
+<td align="right"><b>2,626</b></td>
+<td align="right">2,469</td>
+<td align="right">105</td>
 <td align="right">5</td>
-<td align="right">33</td>
+<td align="right">36</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -967,8 +967,8 @@
 | 131 | [Mstfy Ahmed](https://github.com/mstfy737216610-prog) <sub>&#64;mstfy737216610-prog</sub> | **209** | 182 | 2 | 0 | 0 |
 | 132 | [Malek M. Al-Edresi](https://github.com/malek-al-edresi) <sub>&#64;malek-al-edresi</sub> | **208** | 181 | 1 | 0 | 3 |
 | 133 | [Wael alamrany](https://github.com/G9T3N) <sub>&#64;G9T3N</sub> | **207** | 147 | 54 | 1 | 0 |
-| 134 | [Mukarram](https://github.com/mukarrammahmoud) <sub>&#64;mukarrammahmoud</sub> | **206** | 149 | 45 | 0 | 0 |
-| 135 | [Jihad Ali Ghalib Almesbahi](https://github.com/jihad3ali3) <sub>&#64;jihad3ali3</sub> | **206** | 132 | 8 | 1 | 0 |
+| 134 | [Jihad Ali Ghalib Almesbahi](https://github.com/jihad3ali3) <sub>&#64;jihad3ali3</sub> | **207** | 132 | 8 | 1 | 0 |
+| 135 | [Mukarram](https://github.com/mukarrammahmoud) <sub>&#64;mukarrammahmoud</sub> | **206** | 149 | 45 | 0 | 0 |
 | 136 | [توهيب السويدي](https://github.com/TawheebAlsuidy) <sub>&#64;TawheebAlsuidy</sub> | **205** | 202 | 0 | 0 | 0 |
 | 137 | [Marwan M. Al-Falah](https://github.com/MarwanMAlfalah) <sub>&#64;MarwanMAlfalah</sub> | **205** | 184 | 6 | 0 | 1 |
 | 138 | [jhad1234](https://github.com/jhad1234) <sub>&#64;jhad1234</sub> | **204** | 187 | 3 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,414 of 1,690 discovered developers (276 awaiting measurement).
+- **Measured:** 1,414 of 1,688 discovered developers (274 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 28 Dec 2026.

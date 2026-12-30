@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vanuatu.md">👥<br><sub>Developers</sub><br><sub>🟢 81</sub></a> | <a href="./contributors/vanuatu.md">🔥<br><sub>Contributors</sub><br><sub>🟡 20</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vanuatu.md">👥<br><sub>Developers</sub><br><sub>🟢 81</sub></a> | <a href="./contributors/vanuatu.md">🔥<br><sub>Contributors</sub><br><sub>🟢 21</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

@@ -1547,25 +1547,25 @@
 | 889 | [Abdulrahman Hegazy](https://github.com/ahegazy0) <sub>&#64;ahegazy0</sub> | **85** | 8 | <sub>Egypt</sub> |
 | 890 | [Musoftware](https://github.com/musoftware) <sub>&#64;musoftware</sub> | **84** | 229 | <sub>EGYPT</sub> |
 | 891 | [Reem](https://github.com/ReemMohamedAbdelfatah) <sub>&#64;ReemMohamedAbdelfatah</sub> | **84** | 71 | <sub>Egypt</sub> |
-| 892 | [Afnan](https://github.com/AfnanElhussini) <sub>&#64;AfnanElhussini</sub> | **84** | 48 | <sub>Egypt</sub> |
-| 893 | [Abdelrahman Elaraby](https://github.com/aelaraby6) <sub>&#64;aelaraby6</sub> | **84** | 46 | <sub>Egypt</sub> |
-| 894 | [Ahmed Abdelfadeel](https://github.com/a7medabdelfadil) <sub>&#64;a7medabdelfadil</sub> | **84** | 36 | <sub>Egypt</sub> |
-| 895 | [Mohamed Ashraf](https://github.com/mAshrafDawood) <sub>&#64;mAshrafDawood</sub> | **84** | 35 | <sub>Giza, Egypt</sub> |
-| 896 | [Ahmad Soliman](https://github.com/A7madSoliman) <sub>&#64;A7madSoliman</sub> | **84** | 31 | <sub>Egypt, Cairo</sub> |
-| 897 | [ahmed sameh](https://github.com/ahmedfox1) <sub>&#64;ahmedfox1</sub> | **84** | 31 | <sub>egypt</sub> |
-| 898 | [Gael 오사마 ওসামা 阿克苏](https://github.com/zoro9483) <sub>&#64;zoro9483</sub> | **84** | 30 | <sub>Egypt</sub> |
-| 899 | [Saif Allah Khaled](https://github.com/Saifallak) <sub>&#64;Saifallak</sub> | **84** | 29 | <sub>Egypt</sub> |
-| 900 | [Rahma Ismail](https://github.com/RahmaIsmaill) <sub>&#64;RahmaIsmaill</sub> | **84** | 23 | <sub>cairo,Egypt</sub> |
-| 901 | [Yasser Ahmed](https://github.com/yasserahmed10) <sub>&#64;yasserahmed10</sub> | **84** | 22 | <sub>Cairo , Egypt</sub> |
-| 902 | [Amira Maher](https://github.com/Amira-Maher21) <sub>&#64;Amira-Maher21</sub> | **84** | 21 | <sub>Cairo Egypt</sub> |
-| 903 | [Omar mohsen](https://github.com/omar1mohsen) <sub>&#64;omar1mohsen</sub> | **84** | 20 | <sub>Al Manşūrah, Ad Daqahliyah, Egy…</sub> |
-| 904 | [Abdulrahman Saeed Elshafie](https://github.com/AbdulrahmanElshafie) <sub>&#64;AbdulrahmanElshafie</sub> | **84** | 19 | <sub>Cairo, Egypt</sub> |
-| 905 | [Elsayed Magdy](https://github.com/ElsayedMagdy122) <sub>&#64;ElsayedMagdy122</sub> | **84** | 17 | <sub>Egypt</sub> |
-| 906 | [Marslino Edward](https://github.com/marslinoED) <sub>&#64;marslinoED</sub> | **84** | 17 | <sub>Egypt</sub> |
-| 907 | [khaled nagah](https://github.com/khaled-nagah11) <sub>&#64;khaled-nagah11</sub> | **84** | 14 | <sub>Mansoura-Dakhlia-Egypt</sub> |
-| 908 | [Ali Eldeba](https://github.com/alieldeba) <sub>&#64;alieldeba</sub> | **83** | 68 | <sub>Egypt, El Gharbia, Tanta</sub> |
-| 909 | [Asmaa Adel](https://github.com/asmaaadel0) <sub>&#64;asmaaadel0</sub> | **83** | 57 | <sub>Cairo, Egypt</sub> |
-| 910 | [Mohamed Helmy](https://github.com/7elmie) <sub>&#64;7elmie</sub> | **83** | 56 | <sub>Giza, Egypt</sub> |
+| 892 | [Mohamed Helmy](https://github.com/7elmie) <sub>&#64;7elmie</sub> | **84** | 56 | <sub>Giza, Egypt</sub> |
+| 893 | [Afnan](https://github.com/AfnanElhussini) <sub>&#64;AfnanElhussini</sub> | **84** | 48 | <sub>Egypt</sub> |
+| 894 | [Abdelrahman Elaraby](https://github.com/aelaraby6) <sub>&#64;aelaraby6</sub> | **84** | 46 | <sub>Egypt</sub> |
+| 895 | [Ahmed Abdelfadeel](https://github.com/a7medabdelfadil) <sub>&#64;a7medabdelfadil</sub> | **84** | 36 | <sub>Egypt</sub> |
+| 896 | [Mohamed Ashraf](https://github.com/mAshrafDawood) <sub>&#64;mAshrafDawood</sub> | **84** | 35 | <sub>Giza, Egypt</sub> |
+| 897 | [Ahmad Soliman](https://github.com/A7madSoliman) <sub>&#64;A7madSoliman</sub> | **84** | 31 | <sub>Egypt, Cairo</sub> |
+| 898 | [ahmed sameh](https://github.com/ahmedfox1) <sub>&#64;ahmedfox1</sub> | **84** | 31 | <sub>egypt</sub> |
+| 899 | [Gael 오사마 ওসামা 阿克苏](https://github.com/zoro9483) <sub>&#64;zoro9483</sub> | **84** | 30 | <sub>Egypt</sub> |
+| 900 | [Saif Allah Khaled](https://github.com/Saifallak) <sub>&#64;Saifallak</sub> | **84** | 29 | <sub>Egypt</sub> |
+| 901 | [Rahma Ismail](https://github.com/RahmaIsmaill) <sub>&#64;RahmaIsmaill</sub> | **84** | 23 | <sub>cairo,Egypt</sub> |
+| 902 | [Yasser Ahmed](https://github.com/yasserahmed10) <sub>&#64;yasserahmed10</sub> | **84** | 22 | <sub>Cairo , Egypt</sub> |
+| 903 | [Amira Maher](https://github.com/Amira-Maher21) <sub>&#64;Amira-Maher21</sub> | **84** | 21 | <sub>Cairo Egypt</sub> |
+| 904 | [Omar mohsen](https://github.com/omar1mohsen) <sub>&#64;omar1mohsen</sub> | **84** | 20 | <sub>Al Manşūrah, Ad Daqahliyah, Egy…</sub> |
+| 905 | [Abdulrahman Saeed Elshafie](https://github.com/AbdulrahmanElshafie) <sub>&#64;AbdulrahmanElshafie</sub> | **84** | 19 | <sub>Cairo, Egypt</sub> |
+| 906 | [Elsayed Magdy](https://github.com/ElsayedMagdy122) <sub>&#64;ElsayedMagdy122</sub> | **84** | 17 | <sub>Egypt</sub> |
+| 907 | [Marslino Edward](https://github.com/marslinoED) <sub>&#64;marslinoED</sub> | **84** | 17 | <sub>Egypt</sub> |
+| 908 | [khaled nagah](https://github.com/khaled-nagah11) <sub>&#64;khaled-nagah11</sub> | **84** | 14 | <sub>Mansoura-Dakhlia-Egypt</sub> |
+| 909 | [Ali Eldeba](https://github.com/alieldeba) <sub>&#64;alieldeba</sub> | **83** | 68 | <sub>Egypt, El Gharbia, Tanta</sub> |
+| 910 | [Asmaa Adel](https://github.com/asmaaadel0) <sub>&#64;asmaaadel0</sub> | **83** | 57 | <sub>Cairo, Egypt</sub> |
 | 911 | [Abdelaziz Mohamed](https://github.com/Abdelaziz25) <sub>&#64;Abdelaziz25</sub> | **83** | 50 | <sub>Alexandria, Egypt</sub> |
 | 912 | [Hager elhawary](https://github.com/Hager-elhwarii) <sub>&#64;Hager-elhwarii</sub> | **83** | 46 | <sub>10th of Ramadan City, Al-Sharqi…</sub> |
 | 913 | [Muhammed Hashim](https://github.com/mohamedhashim73) <sub>&#64;mohamedhashim73</sub> | **83** | 36 | <sub>Tanta, Egypt</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

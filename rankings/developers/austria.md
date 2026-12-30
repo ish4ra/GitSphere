@@ -818,22 +818,22 @@
 | 184 | [Renato Rocha Souza](https://github.com/rsouza) <sub>&#64;rsouza</sub> | **237** | 91 | <sub>Vienna</sub> |
 | 185 | [Manoel Aranda Neto](https://github.com/marandaneto) <sub>&#64;marandaneto</sub> | **236** | 63 | <sub>Vienna - Austria</sub> |
 | 186 | [Sebastian Ramacher](https://github.com/sebastinas) <sub>&#64;sebastinas</sub> | **233** | 69 | <sub>Vienna, Austria</sub> |
-| 187 | [rfjakob](https://github.com/rfjakob) <sub>&#64;rfjakob</sub> | **231** | 62 | <sub>Vienna, Austria</sub> |
-| 188 | [Christoph Hochstrasser](https://github.com/CHH) <sub>&#64;CHH</sub> | **230** | 115 | <sub>Austria</sub> |
-| 189 | [Benjamin Aster](https://github.com/BenjaminAster) <sub>&#64;BenjaminAster</sub> | **230** | 83 | <sub>Austria</sub> |
+| 187 | [Benjamin Aster](https://github.com/BenjaminAster) <sub>&#64;BenjaminAster</sub> | **231** | 83 | <sub>Austria</sub> |
+| 188 | [rfjakob](https://github.com/rfjakob) <sub>&#64;rfjakob</sub> | **231** | 62 | <sub>Vienna, Austria</sub> |
+| 189 | [Christoph Hochstrasser](https://github.com/CHH) <sub>&#64;CHH</sub> | **230** | 115 | <sub>Austria</sub> |
 | 190 | [Chris](https://github.com/NullDev) <sub>&#64;NullDev</sub> | **230** | 66 | <sub>Austria</sub> |
 | 191 | [Andiweli](https://github.com/Andiweli) <sub>&#64;Andiweli</sub> | **230** | 46 | <sub>Austria</sub> |
-| 192 | [Sergey Alexandrov](https://github.com/taketwo) <sub>&#64;taketwo</sub> | **229** | 53 | <sub>Vienna, Austria</sub> |
+| 192 | [Sergey Alexandrov](https://github.com/taketwo) <sub>&#64;taketwo</sub> | **229** | 54 | <sub>Vienna, Austria</sub> |
 | 193 | [Alex Kirk](https://github.com/akirk) <sub>&#64;akirk</sub> | **228** | 245 | <sub>Vienna, Austria</sub> |
 | 194 | [Alexander Schuch](https://github.com/aschuch) <sub>&#64;aschuch</sub> | **226** | 19 | <sub>Vienna, Austria</sub> |
 | 195 | [Sylvester Keil](https://github.com/inukshuk) <sub>&#64;inukshuk</sub> | **225** | 102 | <sub>Vienna, Austria</sub> |
 | 196 | [Gregor Mitscha-Baude](https://github.com/mitschabaude) <sub>&#64;mitschabaude</sub> | **225** | 43 | <sub>Vienna, Austria</sub> |
 | 197 | [Dave Cottlehuber](https://github.com/dch) <sub>&#64;dch</sub> | **223** | 110 | <sub>Vienna, Austria</sub> |
-| 198 | [Manfred Moitzi](https://github.com/mozman) <sub>&#64;mozman</sub> | **221** | 13 | <sub>Austria</sub> |
-| 199 | [ㅤ ㅤ](https://github.com/pitbleh) <sub>&#64;pitbleh</sub> | **221** | 2 | <sub>Vie/Safe</sub> |
-| 200 | [Peter Kofler](https://github.com/codecop) <sub>&#64;codecop</sub> | **220** | 123 | <sub>Austria</sub> |
-| 201 | [Alexander Musichen](https://github.com/musichen) <sub>&#64;musichen</sub> | **220** | 98 | <sub>Austria, Vienna</sub> |
-| 202 | [Christoph](https://github.com/auchri) <sub>&#64;auchri</sub> | **220** | 22 | <sub>Austria</sub> |
+| 198 | [Alexander Musichen](https://github.com/musichen) <sub>&#64;musichen</sub> | **221** | 98 | <sub>Austria, Vienna</sub> |
+| 199 | [Manfred Moitzi](https://github.com/mozman) <sub>&#64;mozman</sub> | **221** | 13 | <sub>Austria</sub> |
+| 200 | [Peter Kofler](https://github.com/codecop) <sub>&#64;codecop</sub> | **220** | 124 | <sub>Austria</sub> |
+| 201 | [Christoph](https://github.com/auchri) <sub>&#64;auchri</sub> | **220** | 22 | <sub>Austria</sub> |
+| 202 | [ㅤ ㅤ](https://github.com/pitbleh) <sub>&#64;pitbleh</sub> | **220** | 2 | <sub>Vie/Safe</sub> |
 | 203 | [Berkay Alan](https://github.com/berkayalan) <sub>&#64;berkayalan</sub> | **219** | 30 | <sub>Vienna</sub> |
 | 204 | [Viktor Hofer](https://github.com/ViktorHofer) <sub>&#64;ViktorHofer</sub> | **218** | 116 | <sub>Austria, Europe</sub> |
 | 205 | [Matthias Kurz](https://github.com/mkurz) <sub>&#64;mkurz</sub> | **216** | 413 | <sub>Vienna, Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

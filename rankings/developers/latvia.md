@@ -880,8 +880,8 @@
 | 246 | [A.V.](https://github.com/slckl) <sub>&#64;slckl</sub> | **27** | 21 | <sub>Latvia</sub> |
 | 247 | [Reinis Adovičs / kroko](https://github.com/kroko) <sub>&#64;kroko</sub> | **27** | 5 | <sub>Riga, Latvia</sub> |
 | 248 | [Murad Inoyatov](https://github.com/kozerog555) <sub>&#64;kozerog555</sub> | **27** | 3 | <sub>Latvia, Riga</sub> |
-| 249 | [Pavel Veretennikov](https://github.com/vermut) <sub>&#64;vermut</sub> | **26** | 58 | <sub>Riga, Latvia</sub> |
-| 250 | [Nikolay Goduiko](https://github.com/greenplugin) <sub>&#64;greenplugin</sub> | **26** | 57 | <sub>Riga</sub> |
+| 249 | [Valts Liepiņš](https://github.com/cipharius) <sub>&#64;cipharius</sub> | **26** | 65 | <sub>Latvia</sub> |
+| 250 | [Pavel Veretennikov](https://github.com/vermut) <sub>&#64;vermut</sub> | **26** | 58 | <sub>Riga, Latvia</sub> |
 
 </details>
 
@@ -890,24 +890,24 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Kārlis Čerņavskis](https://github.com/SwanX1) <sub>&#64;SwanX1</sub> | **26** | 56 | <sub>Limbaži, Latvia</sub> |
-| 252 | [Olga Macko](https://github.com/OlgaMacko) <sub>&#64;OlgaMacko</sub> | **26** | 52 | <sub>Daugavpils, Latvia</sub> |
-| 253 | [Bekhzod Akhrorov](https://github.com/Bekhzod96) <sub>&#64;Bekhzod96</sub> | **26** | 51 | <sub>Riga, Latvia</sub> |
-| 254 | [Kārlis Gaņģis](https://github.com/Knagis) <sub>&#64;Knagis</sub> | **26** | 50 | <sub>Rīga, Latvia</sub> |
-| 255 | [Akuukis](https://github.com/Akuukis) <sub>&#64;Akuukis</sub> | **26** | 40 | <sub>Latvia</sub> |
-| 256 | [Māris Krivtežs](https://github.com/marisks) <sub>&#64;marisks</sub> | **26** | 37 | <sub>Riga, Latvia</sub> |
-| 257 | [Mihails Tumkins](https://github.com/mihailt) <sub>&#64;mihailt</sub> | **26** | 37 | <sub>Riga, Latvia</sub> |
-| 258 | [Kristine Glazuna](https://github.com/CannibalChoco) <sub>&#64;CannibalChoco</sub> | **26** | 34 | <sub>Riga</sub> |
-| 259 | [Valentine](https://github.com/BoomEaro) <sub>&#64;BoomEaro</sub> | **26** | 29 | <sub>Latvia</sub> |
-| 260 | [Intars Students](https://github.com/intarstudents) <sub>&#64;intarstudents</sub> | **26** | 20 | <sub>Latvia</sub> |
-| 261 | [Sandis Andrianovs](https://github.com/boomix) <sub>&#64;boomix</sub> | **26** | 17 | <sub>Latvia</sub> |
-| 262 | [Dmitrijs Zubriks](https://github.com/dizlv) <sub>&#64;dizlv</sub> | **26** | 17 | <sub>Riga, Latvia</sub> |
-| 263 | [Vasilij](https://github.com/Xopoc) <sub>&#64;Xopoc</sub> | **26** | 17 | <sub>Riga, Latvia</sub> |
-| 264 | [Maksim](https://github.com/MaksimVererilo) <sub>&#64;MaksimVererilo</sub> | **26** | 11 | <sub>Latvia</sub> |
-| 265 | [Kir Peremenov](https://github.com/peremenov) <sub>&#64;peremenov</sub> | **26** | 4 | <sub>Riga, Latvia</sub> |
-| 266 | [Lilija](https://github.com/LiljaFi) <sub>&#64;LiljaFi</sub> | **26** | 2 | <sub>Rīga, Latvija</sub> |
-| 267 | [! vukasin](https://github.com/daiidafluu) <sub>&#64;daiidafluu</sub> | **26** | 0 | <sub>Latvia</sub> |
-| 268 | [Valts Liepiņš](https://github.com/cipharius) <sub>&#64;cipharius</sub> | **25** | 65 | <sub>Latvia</sub> |
+| 251 | [Nikolay Goduiko](https://github.com/greenplugin) <sub>&#64;greenplugin</sub> | **26** | 57 | <sub>Riga</sub> |
+| 252 | [Kārlis Čerņavskis](https://github.com/SwanX1) <sub>&#64;SwanX1</sub> | **26** | 56 | <sub>Limbaži, Latvia</sub> |
+| 253 | [Olga Macko](https://github.com/OlgaMacko) <sub>&#64;OlgaMacko</sub> | **26** | 52 | <sub>Daugavpils, Latvia</sub> |
+| 254 | [Bekhzod Akhrorov](https://github.com/Bekhzod96) <sub>&#64;Bekhzod96</sub> | **26** | 51 | <sub>Riga, Latvia</sub> |
+| 255 | [Kārlis Gaņģis](https://github.com/Knagis) <sub>&#64;Knagis</sub> | **26** | 50 | <sub>Rīga, Latvia</sub> |
+| 256 | [Akuukis](https://github.com/Akuukis) <sub>&#64;Akuukis</sub> | **26** | 40 | <sub>Latvia</sub> |
+| 257 | [Māris Krivtežs](https://github.com/marisks) <sub>&#64;marisks</sub> | **26** | 37 | <sub>Riga, Latvia</sub> |
+| 258 | [Mihails Tumkins](https://github.com/mihailt) <sub>&#64;mihailt</sub> | **26** | 37 | <sub>Riga, Latvia</sub> |
+| 259 | [Kristine Glazuna](https://github.com/CannibalChoco) <sub>&#64;CannibalChoco</sub> | **26** | 34 | <sub>Riga</sub> |
+| 260 | [Valentine](https://github.com/BoomEaro) <sub>&#64;BoomEaro</sub> | **26** | 29 | <sub>Latvia</sub> |
+| 261 | [Intars Students](https://github.com/intarstudents) <sub>&#64;intarstudents</sub> | **26** | 20 | <sub>Latvia</sub> |
+| 262 | [Sandis Andrianovs](https://github.com/boomix) <sub>&#64;boomix</sub> | **26** | 17 | <sub>Latvia</sub> |
+| 263 | [Dmitrijs Zubriks](https://github.com/dizlv) <sub>&#64;dizlv</sub> | **26** | 17 | <sub>Riga, Latvia</sub> |
+| 264 | [Vasilij](https://github.com/Xopoc) <sub>&#64;Xopoc</sub> | **26** | 17 | <sub>Riga, Latvia</sub> |
+| 265 | [Maksim](https://github.com/MaksimVererilo) <sub>&#64;MaksimVererilo</sub> | **26** | 11 | <sub>Latvia</sub> |
+| 266 | [Kir Peremenov](https://github.com/peremenov) <sub>&#64;peremenov</sub> | **26** | 4 | <sub>Riga, Latvia</sub> |
+| 267 | [Lilija](https://github.com/LiljaFi) <sub>&#64;LiljaFi</sub> | **26** | 2 | <sub>Rīga, Latvija</sub> |
+| 268 | [! vukasin](https://github.com/daiidafluu) <sub>&#64;daiidafluu</sub> | **26** | 0 | <sub>Latvia</sub> |
 | 269 | [Aleksandrs](https://github.com/filipovskis) <sub>&#64;filipovskis</sub> | **25** | 45 | <sub>Latvia</sub> |
 | 270 | [Deniss Belovs](https://github.com/dewhitee) <sub>&#64;dewhitee</sub> | **25** | 29 | <sub>Riga, Latvia</sub> |
 | 271 | [Gints Murāns](https://github.com/gintsmurans) <sub>&#64;gintsmurans</sub> | **25** | 28 | <sub>Latvia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,441 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 55 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

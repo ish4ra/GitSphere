@@ -279,8 +279,8 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/agniv-the-marker"><img src="https://avatars.githubusercontent.com/u/54725025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agniv-the-marker"><b>agniv sarkar</b></a><br><sub>&#64;agniv-the-marker · 37 followers</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">95</td>
+<td align="right"><b>126</b></td>
+<td align="right">93</td>
 <td align="right">26</td>
 <td align="right">1</td>
 <td align="right">0</td>

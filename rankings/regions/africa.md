@@ -10,7 +10,7 @@
 
 <sub><b>🌍 Africa</b> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./africa.md#-top-repositories-in-africa">⭐<br><sub>Repositories</sub><br><sub>5,894 ranked · 59 countries</sub></a> | <a href="./africa.md#-top-developers-in-africa">👥<br><sub>Developers</sub><br><sub>40,899 ranked · 59 countries</sub></a> | <a href="./africa.md#-top-contributors-in-africa">🔥<br><sub>Contributors</sub><br><sub>33,043 ranked · 59 countries</sub></a> |
+| <a href="./africa.md#-top-repositories-in-africa">⭐<br><sub>Repositories</sub><br><sub>5,894 ranked · 59 countries</sub></a> | <a href="./africa.md#-top-developers-in-africa">👥<br><sub>Developers</sub><br><sub>40,912 ranked · 59 countries</sub></a> | <a href="./africa.md#-top-contributors-in-africa">🔥<br><sub>Contributors</sub><br><sub>33,050 ranked · 59 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -134,8 +134,8 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 | 🇸🇴 <a href="../somalia.md">Somalia</a> | 🟡 <a href="../somalia.md">100</a> | 3.7k | 🟢 <a href="../developers/somalia.md">1,000</a> | 🟡 <a href="../contributors/somalia.md">935</a> |
 | 🇷🇪 <a href="../reunion.md">Réunion</a> | 🟡 <a href="../reunion.md">100</a> | 2.7k | 🟢 <a href="../developers/reunion.md">460</a> | 🟢 <a href="../contributors/reunion.md">200</a> |
 | 🇲🇼 <a href="../malawi.md">Malawi</a> | 🟡 <a href="../malawi.md">100</a> | 2.0k | 🟢 <a href="../developers/malawi.md">1,000</a> | 🟢 <a href="../contributors/malawi.md">920</a> |
-| 🇸🇨 <a href="../seychelles.md">Seychelles</a> | 🟡 <a href="../seychelles.md">100</a> | 1.8k | 🟢 <a href="../developers/seychelles.md">196</a> | 🟡 <a href="../contributors/seychelles.md">53</a> |
-| 🇧🇮 <a href="../burundi.md">Burundi</a> | 🟡 <a href="../burundi.md">100</a> | 511 | 🟢 <a href="../developers/burundi.md">681</a> | 🟡 <a href="../contributors/burundi.md">329</a> |
+| 🇸🇨 <a href="../seychelles.md">Seychelles</a> | 🟡 <a href="../seychelles.md">100</a> | 1.8k | 🟢 <a href="../developers/seychelles.md">196</a> | 🟢 <a href="../contributors/seychelles.md">54</a> |
+| 🇧🇮 <a href="../burundi.md">Burundi</a> | 🟡 <a href="../burundi.md">100</a> | 511 | 🟢 <a href="../developers/burundi.md">694</a> | 🟡 <a href="../contributors/burundi.md">332</a> |
 | 🇮🇴 <a href="../british-indian-ocean-territory.md">British Indian Ocean Territory</a> | 🟢 <a href="../british-indian-ocean-territory.md">94</a> | 343 | 🟢 <a href="../developers/british-indian-ocean-territory.md">9</a> | 🟢 <a href="../contributors/british-indian-ocean-territory.md">3</a> |
 | 🇩🇯 <a href="../djibouti.md">Djibouti</a> | 🟢 <a href="../djibouti.md">100</a> | 158 | 🟢 <a href="../developers/djibouti.md">203</a> | 🟢 <a href="../contributors/djibouti.md">84</a> |
 | 🇾🇹 <a href="../mayotte.md">Mayotte</a> | 🟢 <a href="../mayotte.md">100</a> | 59 | 🟢 <a href="../developers/mayotte.md">66</a> | 🟢 <a href="../contributors/mayotte.md">18</a> |
@@ -150,7 +150,7 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 | 🇳🇦 <a href="../namibia.md">Namibia</a> | 🟡 <a href="../namibia.md">100</a> | 4.4k | 🟢 <a href="../developers/namibia.md">1,000</a> | 🟢 <a href="../contributors/namibia.md">665</a> |
 | 🇧🇼 <a href="../botswana.md">Botswana</a> | 🟡 <a href="../botswana.md">100</a> | 2.1k | 🟢 <a href="../developers/botswana.md">1,000</a> | 🟢 <a href="../contributors/botswana.md">609</a> |
 | 🇱🇸 <a href="../lesotho.md">Lesotho</a> | 🟡 <a href="../lesotho.md">100</a> | 584 | 🟢 <a href="../developers/lesotho.md">567</a> | 🟢 <a href="../contributors/lesotho.md">229</a> |
-| 🇸🇿 <a href="../eswatini.md">Eswatini</a> | 🟡 <a href="../eswatini.md">100</a> | 281 | 🟢 <a href="../developers/eswatini.md">380</a> | 🟡 <a href="../contributors/eswatini.md">152</a> |
+| 🇸🇿 <a href="../eswatini.md">Eswatini</a> | 🟡 <a href="../eswatini.md">100</a> | 281 | 🟢 <a href="../developers/eswatini.md">380</a> | 🟡 <a href="../contributors/eswatini.md">155</a> |
 
 
 ---

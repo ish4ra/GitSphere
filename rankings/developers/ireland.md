@@ -762,10 +762,10 @@
 | 128 | [Rishabh Malhotra](https://github.com/Rishabh-malhotraa) <sub>&#64;Rishabh-malhotraa</sub> | **243** | 36 | <sub>Ireland</sub> |
 | 129 | [Ben Foxall](https://github.com/benfoxall) <sub>&#64;benfoxall</sub> | **242** | 299 | <sub>Dublin</sub> |
 | 130 | [Hossein Abbasi](https://github.com/Drjacky) <sub>&#64;Drjacky</sub> | **242** | 77 | <sub>Ireland</sub> |
-| 131 | [Mehmet Kose](https://github.com/mehmetkose) <sub>&#64;mehmetkose</sub> | **237** | 169 | <sub>Dublin, Ireland</sub> |
-| 132 | [Tom Moroney](https://github.com/tmoroney) <sub>&#64;tmoroney</sub> | **237** | 25 | <sub>Dublin</sub> |
-| 133 | [Mike Brady](https://github.com/mikebrady) <sub>&#64;mikebrady</sub> | **237** | 16 | <sub>Dublin, Ireland</sub> |
-| 134 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **236** | 437 | <sub>Kilkenny, Ireland</sub> |
+| 131 | [Tom Moroney](https://github.com/tmoroney) <sub>&#64;tmoroney</sub> | **237** | 25 | <sub>Dublin</sub> |
+| 132 | [Mike Brady](https://github.com/mikebrady) <sub>&#64;mikebrady</sub> | **237** | 16 | <sub>Dublin, Ireland</sub> |
+| 133 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **236** | 437 | <sub>Kilkenny, Ireland</sub> |
+| 134 | [Mehmet Kose](https://github.com/mehmetkose) <sub>&#64;mehmetkose</sub> | **235** | 169 | <sub>Dublin, Ireland</sub> |
 | 135 | [Paul Campbell](https://github.com/paulca) <sub>&#64;paulca</sub> | **235** | 109 | <sub>Dublin, Ireland</sub> |
 | 136 | [Ciara McGuire](https://github.com/ciaramcguire) <sub>&#64;ciaramcguire</sub> | **233** | 11 | <sub>Dublin</sub> |
 | 137 | [Hassy Veldstra](https://github.com/hassy) <sub>&#64;hassy</sub> | **231** | 94 | <sub>Ireland</sub> |
@@ -777,8 +777,8 @@
 | 143 | [Dealga McArdle](https://github.com/zeffii) <sub>&#64;zeffii</sub> | **226** | 117 | <sub>Ireland, Clonmel</sub> |
 | 144 | [Ashteya Biharisingh](https://github.com/ashteya) <sub>&#64;ashteya</sub> | **225** | 19 | <sub>Cork, Ireland</sub> |
 | 145 | [David Álvarez Rosa](https://github.com/david-alvarez-rosa) <sub>&#64;david-alvarez-rosa</sub> | **220** | 32 | <sub>Dublin, Ireland</sub> |
-| 146 | [Ian Duffy](https://github.com/imduffy15) <sub>&#64;imduffy15</sub> | **219** | 247 | <sub>Ireland</sub> |
-| 147 | [Ranga Vadhineni](https://github.com/rangav) <sub>&#64;rangav</sub> | **219** | 58 | <sub>Dublin, Ireland</sub> |
+| 146 | [Ranga Vadhineni](https://github.com/rangav) <sub>&#64;rangav</sub> | **219** | 58 | <sub>Dublin, Ireland</sub> |
+| 147 | [Ian Duffy](https://github.com/imduffy15) <sub>&#64;imduffy15</sub> | **218** | 247 | <sub>Ireland</sub> |
 | 148 | [Shish](https://github.com/shish) <sub>&#64;shish</sub> | **216** | 172 | <sub>Dublin, Ireland</sub> |
 | 149 | [Adrian Cooney](https://github.com/adriancooney) <sub>&#64;adriancooney</sub> | **215** | 137 | <sub>Ireland</sub> |
 | 150 | [Alexsandro Souza](https://github.com/apssouza22) <sub>&#64;apssouza22</sub> | **215** | 85 | <sub>Dublin - Ireland</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,439 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,436 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/14643fdrjjckoohwh7-code12azyi765"><img src="https://avatars.githubusercontent.com/u/365384205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/14643fdrjjckoohwh7-code12azyi765"><b>Mamoudou Touré</b></a><br><sub>&#64;14643fdrjjckoohwh7-code12azyi765 · 0 followers</sub></td>
+<td><a href="https://github.com/ballagnaonivogui53-star"><img src="https://avatars.githubusercontent.com/u/232203254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ballagnaonivogui53-star"><b>ballagnaonivogui53-star</b></a><br><sub>&#64;ballagnaonivogui53-star · 1 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">27</td>
 <td align="right">0</td>
@@ -674,6 +674,15 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/14643fdrjjckoohwh7-code12azyi765"><img src="https://avatars.githubusercontent.com/u/365384205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/14643fdrjjckoohwh7-code12azyi765"><b>Mamoudou Touré</b></a><br><sub>&#64;14643fdrjjckoohwh7-code12azyi765 · 0 followers</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">27</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/Zou622"><img src="https://avatars.githubusercontent.com/u/72501418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zou622"><b>CAMARA Mohamed</b></a><br><sub>&#64;Zou622 · 1 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">24</td>
@@ -682,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/korbonya"><img src="https://avatars.githubusercontent.com/u/61054482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korbonya"><b>Mamadou Alpha Baldé</b></a><br><sub>&#64;korbonya · 32 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">22</td>
@@ -691,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/kaba2005"><img src="https://avatars.githubusercontent.com/u/255331581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaba2005"><b>Mamadou KABA</b></a><br><sub>&#64;kaba2005 · 1 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">12</td>
@@ -700,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/SEKOU625nabe"><img src="https://avatars.githubusercontent.com/u/189737086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SEKOU625nabe"><b>Sekou Djafode Nabé</b></a><br><sub>&#64;SEKOU625nabe · 1 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">24</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/maiga28"><img src="https://avatars.githubusercontent.com/u/140894390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maiga28"><b>Sam&#64;</b></a><br><sub>&#64;maiga28 · 2 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">22</td>
@@ -718,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Soniangomo"><img src="https://avatars.githubusercontent.com/u/56386961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Soniangomo"><b>Sonia NGOMO</b></a><br><sub>&#64;Soniangomo · 1 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">21</td>
@@ -727,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/nema-tech"><img src="https://avatars.githubusercontent.com/u/208859572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nema-tech"><b>Nema-Tech</b></a><br><sub>&#64;nema-tech · 2 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">19</td>
@@ -736,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/mamadou6c"><img src="https://avatars.githubusercontent.com/u/154639855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamadou6c"><b>Mamadou</b></a><br><sub>&#64;mamadou6c · 16 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">11</td>
@@ -745,19 +754,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/mkd555"><img src="https://avatars.githubusercontent.com/u/192968458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkd555"><b>Mamadou korka DIALLO</b></a><br><sub>&#64;mkd555 · 3 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">21</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/ballagnaonivogui53-star"><img src="https://avatars.githubusercontent.com/u/232203254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ballagnaonivogui53-star"><b>ballagnaonivogui53-star</b></a><br><sub>&#64;ballagnaonivogui53-star · 1 followers</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

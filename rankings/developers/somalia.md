@@ -479,66 +479,66 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/hayle01"><img src="https://avatars.githubusercontent.com/u/136359097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hayle01"><b>Mohamed Abdirahim Mohamed</b></a><br><sub>&#64;hayle01</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">35</td>
+<td><sub>Mogadishu, Somalia</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/Anwar-abdi"><img src="https://avatars.githubusercontent.com/u/120123438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anwar-abdi"><b>Anwar</b></a><br><sub>&#64;Anwar-abdi</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">20</td>
 <td><sub>Mogadishu-Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/Mo-deck"><img src="https://avatars.githubusercontent.com/u/152809637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mo-deck"><b>Mohamed Ahmed Abukar</b></a><br><sub>&#64;Mo-deck</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">13</td>
 <td><sub>Mogadishu,Somali</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/AmiinYuusuf87"><img src="https://avatars.githubusercontent.com/u/284099361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmiinYuusuf87"><b>Amiin Yuusuf</b></a><br><sub>&#64;AmiinYuusuf87</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">6</td>
 <td><sub>mogadishu, Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/mohaaosman"><img src="https://avatars.githubusercontent.com/u/21177710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohaaosman"><b>Mohamed Osman</b></a><br><sub>&#64;mohaaosman</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">5</td>
 <td><sub>Mogadishu, Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Abdinajibahmed"><img src="https://avatars.githubusercontent.com/u/81740158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdinajibahmed"><b>abdinajib junior</b></a><br><sub>&#64;Abdinajibahmed</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td><sub>hargeisa</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Abdullahi-abdiaziz"><img src="https://avatars.githubusercontent.com/u/91767628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdullahi-abdiaziz"><b>eng kawte</b></a><br><sub>&#64;Abdullahi-abdiaziz</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">102</td>
 <td><sub>Galkacio somalia</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/a4koshin"><img src="https://avatars.githubusercontent.com/u/136695592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a4koshin"><b>Abdirahman Kooshin</b></a><br><sub>&#64;a4koshin</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">46</td>
 <td><sub>Mogadisho-Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/imNaasir"><img src="https://avatars.githubusercontent.com/u/126061344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imNaasir"><b>Abdinasir Yasin Bashir</b></a><br><sub>&#64;imNaasir</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">35</td>
 <td><sub>somalia</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/hayle01"><img src="https://avatars.githubusercontent.com/u/136359097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hayle01"><b>Mohamed Abdirahim Mohamed</b></a><br><sub>&#64;hayle01</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">35</td>
-<td><sub>Mogadishu, Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -1675,7 +1675,7 @@
 | Somali | 15 | ▍ | #34 <a href="https://github.com/cabdiwaaxid-so">&#64;cabdiwaaxid-so</a> |
 | Borama | 14 | ▍ | #42 <a href="https://github.com/xamdoo">&#64;xamdoo</a> |
 | Garowe | 10 | ▎ | #277 <a href="https://github.com/Moharooble">&#64;Moharooble</a> |
-| Mogadisho-Somalia | 8 | ▎ | #72 <a href="https://github.com/a4koshin">&#64;a4koshin</a> |
+| Mogadisho-Somalia | 8 | ▎ | #73 <a href="https://github.com/a4koshin">&#64;a4koshin</a> |
 | Mogdisho | 7 | ▎ | #23 <a href="https://github.com/ENG-CJ">&#64;ENG-CJ</a> |
 | Somalia-Mogadishu | 6 | ▏ | #4 <a href="https://github.com/Sharmasheeno">&#64;Sharmasheeno</a> |
 | Mogadisho somalia | 6 | ▏ | #41 <a href="https://github.com/mupashirbare">&#64;mupashirbare</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,564 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,562 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

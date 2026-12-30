@@ -991,8 +991,8 @@
 | 349 | [Thomas Maurer](https://github.com/tma) <sub>&#64;tma</sub> | **230** | 20 | <sub>Switzerland</sub> |
 | 350 | [Natsu Kagami](https://github.com/natsukagami) <sub>&#64;natsukagami</sub> | **229** | 136 | <sub>Lausanne, Switzerland</sub> |
 | 351 | [Ulrich Pogson](https://github.com/grappler) <sub>&#64;grappler</sub> | **229** | 99 | <sub>Switzerland</sub> |
-| 352 | [Alexander Adam](https://github.com/alexanderadam) <sub>&#64;alexanderadam</sub> | **229** | 89 | <sub>Zürich, Switzerland</sub> |
-| 353 | [Lode Vandevenne](https://github.com/lvandeve) <sub>&#64;lvandeve</sub> | **229** | 21 | <sub>Zurich, Switzerland</sub> |
+| 352 | [Lode Vandevenne](https://github.com/lvandeve) <sub>&#64;lvandeve</sub> | **229** | 21 | <sub>Zurich, Switzerland</sub> |
+| 353 | [Alexander Adam](https://github.com/alexanderadam) <sub>&#64;alexanderadam</sub> | **228** | 89 | <sub>Zürich, Switzerland</sub> |
 | 354 | [stephband](https://github.com/stephband) <sub>&#64;stephband</sub> | **228** | 73 | <sub>Lausanne, Switzerland</sub> |
 | 355 | [Guewen Baconnier](https://github.com/guewen) <sub>&#64;guewen</sub> | **227** | 153 | <sub>Lausanne</sub> |
 | 356 | [Marco Jakob](https://github.com/marcojakob) <sub>&#64;marcojakob</sub> | **227** | 34 | <sub>Switzerland</sub> |
@@ -1000,7 +1000,7 @@
 | 358 | [Keurfon Luu](https://github.com/keurfonluu) <sub>&#64;keurfonluu</sub> | **224** | 28 | <sub>Wettingen, Switzerland</sub> |
 | 359 | [Team Colossus](https://github.com/Colossal1) <sub>&#64;Colossal1</sub> | **223** | 0 | <sub>Switzerland</sub> |
 | 360 | [Iulian Dragos](https://github.com/dragos) <sub>&#64;dragos</sub> | **221** | 102 | <sub>Lausanne, Switzerland</sub> |
-| 361 | [Vaastav Anand](https://github.com/vaastav) <sub>&#64;vaastav</sub> | **220** | 76 | <sub>Zurich, Switzerland</sub> |
+| 361 | [Vaastav Anand](https://github.com/vaastav) <sub>&#64;vaastav</sub> | **220** | 77 | <sub>Zurich, Switzerland</sub> |
 | 362 | [Pierre Carrier](https://github.com/pcarrier) <sub>&#64;pcarrier</sub> | **219** | 148 | <sub>Geneva, Switzerland</sub> |
 | 363 | [Dmitry](https://github.com/AIWintermuteAI) <sub>&#64;AIWintermuteAI</sub> | **219** | 92 | <sub>Switzerland, Zurich</sub> |
 | 364 | [Peter Sommerlad](https://github.com/PeterSommerlad) <sub>&#64;PeterSommerlad</sub> | **219** | 44 | <sub>Wollerau, Switzerland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

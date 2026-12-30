@@ -810,7 +810,7 @@
 | 176 | [Dominic Preap](https://github.com/dominic-preap) <sub>&#64;dominic-preap</sub> | **26** | 25 | <sub>Cambodia</sub> |
 | 177 | [kimoun759](https://github.com/kimoun759) <sub>&#64;kimoun759</sub> | **26** | 5 | <sub>Phnom Penh Cambodia</sub> |
 | 178 | [OR Sereiparinha](https://github.com/parinha) <sub>&#64;parinha</sub> | **26** | 1 | <sub>Phnom Penh, Cambodia</sub> |
-| 179 | [ROTHA DAPRAVITH](https://github.com/Dapravith) <sub>&#64;Dapravith</sub> | **25** | 130 | <sub>Phnom Penh, Cambodia</sub> |
+| 179 | [ROTHA DAPRAVITH](https://github.com/Dapravith) <sub>&#64;Dapravith</sub> | **25** | 131 | <sub>Phnom Penh, Cambodia</sub> |
 | 180 | [SOVANNARO](https://github.com/SOVANNARO) <sub>&#64;SOVANNARO</sub> | **25** | 71 | <sub>Phnom Penh</sub> |
 | 181 | [rav](https://github.com/cheamnorakpanha) <sub>&#64;cheamnorakpanha</sub> | **25** | 70 | <sub>Phnom Penh, Cambodia</sub> |
 | 182 | [Sovichea Tep](https://github.com/Sovichea) <sub>&#64;Sovichea</sub> | **25** | 54 | <sub>Phnom Penh, Cambodia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,440 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 74 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

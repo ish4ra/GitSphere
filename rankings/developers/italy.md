@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antirez"><img src="https://avatars.githubusercontent.com/u/65632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antirez"><b>Salvatore Sanfilippo</b></a><br><sub>&#64;antirez</sub></td>
-<td align="right"><b>33,194</b></td>
+<td align="right"><b>33,197</b></td>
 <td align="right">117</td>
 <td><sub>Catania, Sicily, Italy</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mcollina"><img src="https://avatars.githubusercontent.com/u/52195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcollina"><b>Matteo Collina</b></a><br><sub>&#64;mcollina</sub></td>
-<td align="right"><b>11,532</b></td>
+<td align="right"><b>11,533</b></td>
 <td align="right">670</td>
 <td><sub>Forlì, Italy</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/evilsocket"><img src="https://avatars.githubusercontent.com/u/86922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evilsocket"><b>Simone Margaritelli</b></a><br><sub>&#64;evilsocket</sub></td>
-<td align="right"><b>9,448</b></td>
+<td align="right"><b>9,447</b></td>
 <td align="right">199</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Err0r-ICA"><img src="https://avatars.githubusercontent.com/u/59941931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Err0r-ICA"><b>&#42;Err0r&#95;HB&#42;</b></a><br><sub>&#64;Err0r-ICA</sub></td>
-<td align="right"><b>2,314</b></td>
+<td align="right"><b>2,313</b></td>
 <td align="right">70</td>
 <td><sub>Italia</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/Erfaniaa"><img src="https://avatars.githubusercontent.com/u/7780269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Erfaniaa"><b>Erfan Alimohammadi</b></a><br><sub>&#64;Erfaniaa</sub></td>
-<td align="right"><b>1,022</b></td>
+<td align="right"><b>1,023</b></td>
 <td align="right">48</td>
 <td><sub>Milan, Italy</sub></td>
 </tr>
@@ -994,8 +994,8 @@
 | 352 | [Tony Quetano](https://github.com/planttheidea) <sub>&#64;planttheidea</sub> | **221** | 100 | <sub>Verona, Italy</sub> |
 | 353 | [Andrea Vacondio](https://github.com/torakiki) <sub>&#64;torakiki</sub> | **221** | 30 | <sub>Italy</sub> |
 | 354 | [drak3hft7](https://github.com/drak3hft7) <sub>&#64;drak3hft7</sub> | **221** | 19 | <sub>Bergamo, Italy</sub> |
-| 355 | [Gianroberto Torre](https://github.com/gbetorre) <sub>&#64;gbetorre</sub> | **221** | 13 | <sub>Italy</sub> |
-| 356 | [Davide Violante](https://github.com/DavideViolante) <sub>&#64;DavideViolante</sub> | **220** | 34 | <sub>Milan, Italy</sub> |
+| 355 | [Davide Violante](https://github.com/DavideViolante) <sub>&#64;DavideViolante</sub> | **220** | 34 | <sub>Milan, Italy</sub> |
+| 356 | [Gianroberto Torre](https://github.com/gbetorre) <sub>&#64;gbetorre</sub> | **220** | 13 | <sub>Italy</sub> |
 | 357 | [Marco Costalba](https://github.com/mcostalba) <sub>&#64;mcostalba</sub> | **220** | 9 | <sub>Italy</sub> |
 | 358 | [birkhoff](https://github.com/birkhofflee) <sub>&#64;birkhofflee</sub> | **219** | 188 | <sub>Milan, Italy</sub> |
 | 359 | [Mattia Larentis](https://github.com/nostalgiaz) <sub>&#64;nostalgiaz</sub> | **219** | 53 | <sub>Italy</sub> |
@@ -1003,11 +1003,11 @@
 | 361 | [Francesco Paolo Lezza](https://github.com/FrancescoPaoloL) <sub>&#64;FrancescoPaoloL</sub> | **218** | 44 | <sub>Italy</sub> |
 | 362 | [Fabrizio Di Vittorio](https://github.com/fdivitto) <sub>&#64;fdivitto</sub> | **218** | 22 | <sub>Cerveteri</sub> |
 | 363 | [Federico](https://github.com/rawnly) <sub>&#64;rawnly</sub> | **217** | 356 | <sub>Milan, Italy</sub> |
-| 364 | [Matteo Croce](https://github.com/teknoraver) <sub>&#64;teknoraver</sub> | **217** | 84 | <sub>Milano</sub> |
+| 364 | [Matteo Croce](https://github.com/teknoraver) <sub>&#64;teknoraver</sub> | **217** | 85 | <sub>Milano</sub> |
 | 365 | [Andrea Ferretti](https://github.com/andreaferretti) <sub>&#64;andreaferretti</sub> | **217** | 73 | <sub>Milano</sub> |
 | 366 | [Simone](https://github.com/pimoGit) <sub>&#64;pimoGit</sub> | **217** | 47 | <sub>Italy</sub> |
-| 367 | [YouDontNeedToKnow](https://github.com/Ashnar2602) <sub>&#64;Ashnar2602</sub> | **216** | 9 | <sub>Italy</sub> |
-| 368 | [Simone Busoli](https://github.com/simoneb) <sub>&#64;simoneb</sub> | **215** | 221 | <sub>Italy</sub> |
+| 367 | [Simone Busoli](https://github.com/simoneb) <sub>&#64;simoneb</sub> | **216** | 222 | <sub>Italy</sub> |
+| 368 | [YouDontNeedToKnow](https://github.com/Ashnar2602) <sub>&#64;Ashnar2602</sub> | **216** | 9 | <sub>Italy</sub> |
 | 369 | [Andrey Masiero](https://github.com/amasiero) <sub>&#64;amasiero</sub> | **215** | 68 | <sub>Italy</sub> |
 | 370 | [Gabriel Claudiu Georgiu](https://github.com/ClaudiuGeorgiu) <sub>&#64;ClaudiuGeorgiu</sub> | **215** | 11 | <sub>Genova, Italy</sub> |
 | 371 | [android1337](https://github.com/android1337) <sub>&#64;android1337</sub> | **215** | 4 | <sub>Rome, Italy</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 97 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 97 followers.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

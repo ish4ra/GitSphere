@@ -1291,7 +1291,7 @@
 | 641 | [NiceKun](https://github.com/NotNiceKun) <sub>&#64;NotNiceKun</sub> | **53** | 121 | <sub>Thailand</sub> |
 | 642 | [Egor Kislitsyn](https://github.com/minibikini) <sub>&#64;minibikini</sub> | **53** | 98 | <sub>Chiang Mai, Thailand</sub> |
 | 643 | [Nati Namvong](https://github.com/n9ti) <sub>&#64;n9ti</sub> | **53** | 78 | <sub>Bangkok, Thailand</sub> |
-| 644 | [Preeti Yuankrathok](https://github.com/earthpyy) <sub>&#64;earthpyy</sub> | **53** | 67 | <sub>Bangkok, Thailand</sub> |
+| 644 | [Preeti Yuankrathok](https://github.com/earthpyy) <sub>&#64;earthpyy</sub> | **53** | 68 | <sub>Bangkok, Thailand</sub> |
 | 645 | [Sajal Kayan](https://github.com/sajal) <sub>&#64;sajal</sub> | **53** | 67 | <sub>Bangkok, Thailand</sub> |
 | 646 | [Philix Hein](https://github.com/PhilixTheExplorer) <sub>&#64;PhilixTheExplorer</sub> | **53** | 37 | <sub>Bangkok, Thailand</sub> |
 | 647 | [Nutchaphon Rewik](https://github.com/nRewik) <sub>&#64;nRewik</sub> | **53** | 35 | <sub>Bangkok, Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

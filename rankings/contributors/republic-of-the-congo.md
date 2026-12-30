@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>550</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;57k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>550</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CG.json">JSON</a>
 
 </div>
 
@@ -72,20 +72,20 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/bim-g"><img src="https://avatars.githubusercontent.com/u/16068170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bim-g"><b>Boss</b></a><br><sub>&#64;bim-g · 37 followers</sub></td>
-<td align="right"><b>1,542</b></td>
-<td align="right">756</td>
-<td align="right">264</td>
-<td align="right">265</td>
-<td align="right">253</td>
+<td align="right"><b>1,561</b></td>
+<td align="right">760</td>
+<td align="right">269</td>
+<td align="right">267</td>
+<td align="right">261</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/josuebrunel"><img src="https://avatars.githubusercontent.com/u/1620640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josuebrunel"><b>Josue Kouka</b></a><br><sub>&#64;josuebrunel · 69 followers</sub></td>
-<td align="right"><b>1,460</b></td>
-<td align="right">1,017</td>
+<td align="right"><b>1,486</b></td>
+<td align="right">1,040</td>
 <td align="right">55</td>
 <td align="right">0</td>
-<td align="right">375</td>
+<td align="right">377</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -1413,7 +1413,7 @@
 | 🥇 | [Espoir LOEMBA](https://github.com/Espoir-Loem) <sub>&#64;Espoir-Loem</sub> | **895** | #1 |
 | 🥈 | [JihrelDev](https://github.com/gedeon2306) <sub>&#64;gedeon2306</sub> | **482** | #5 |
 | 🥉 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **451** | #4 |
-| 4 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **264** | #6 |
+| 4 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **269** | #6 |
 | 5 | [Potter](https://github.com/yannick20) <sub>&#64;yannick20</sub> | **249** | #17 |
 | 6 | [Christoffert Moussounda](https://github.com/chrismoussounda) <sub>&#64;chrismoussounda</sub> | **202** | #3 |
 | 7 | [Valéry](https://github.com/ipanga) <sub>&#64;ipanga</sub> | **163** | #39 |
@@ -1428,7 +1428,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **265** | #6 |
+| 🥇 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **267** | #6 |
 | 🥈 | [Espoir LOEMBA](https://github.com/Espoir-Loem) <sub>&#64;Espoir-Loem</sub> | **61** | #1 |
 | 🥉 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **48** | #49 |
 | 4 | [Berenis MASSAMBA](https://github.com/dzeko003) <sub>&#64;dzeko003</sub> | **32** | #23 |
@@ -1447,9 +1447,9 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Espoir LOEMBA](https://github.com/Espoir-Loem) <sub>&#64;Espoir-Loem</sub> | **817** | #1 |
-| 🥈 | [Josue Kouka](https://github.com/josuebrunel) <sub>&#64;josuebrunel</sub> | **375** | #7 |
+| 🥈 | [Josue Kouka](https://github.com/josuebrunel) <sub>&#64;josuebrunel</sub> | **377** | #7 |
 | 🥉 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **294** | #4 |
-| 4 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **253** | #6 |
+| 4 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **261** | #6 |
 | 5 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **44** | #22 |
 | 6 | [Chalbhery MALONGA](https://github.com/Chal-B) <sub>&#64;Chal-B</sub> | **42** | #29 |
 | 7 | [Flamme Du Ciel WASS](https://github.com/Flammeduciel) <sub>&#64;Flammeduciel</sub> | **28** | #16 |

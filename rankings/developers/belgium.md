@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/anthdm"><img src="https://avatars.githubusercontent.com/u/4670056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthdm"><b>Anthony De Meulemeester</b></a><br><sub>&#64;anthdm</sub></td>
-<td align="right"><b>6,321</b></td>
+<td align="right"><b>6,322</b></td>
 <td align="right">108</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -800,7 +800,7 @@
 | 166 | [Kevin Chapelier](https://github.com/kchapelier) <sub>&#64;kchapelier</sub> | **235** | 93 | <sub>Namur, Belgium</sub> |
 | 167 | [András Retzler](https://github.com/ha7ilm) <sub>&#64;ha7ilm</sub> | **234** | 79 | <sub>Belgium</sub> |
 | 168 | [Kenneth Hoste](https://github.com/boegel) <sub>&#64;boegel</sub> | **232** | 179 | <sub>Belgium</sub> |
-| 169 | [Joren Six](https://github.com/JorenSix) <sub>&#64;JorenSix</sub> | **232** | 42 | <sub>Ghent, Belgium</sub> |
+| 169 | [Joren Six](https://github.com/JorenSix) <sub>&#64;JorenSix</sub> | **232** | 41 | <sub>Ghent, Belgium</sub> |
 | 170 | [Robin Herbots](https://github.com/RobinHerbots) <sub>&#64;RobinHerbots</sub> | **231** | 134 | <sub>Belgium</sub> |
 | 171 | [Stéphane Wirtel](https://github.com/matrixise) <sub>&#64;matrixise</sub> | **230** | 71 | <sub>Belgium</sub> |
 | 172 | [Ike Devolder](https://github.com/BlackIkeEagle) <sub>&#64;BlackIkeEagle</sub> | **229** | 15 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

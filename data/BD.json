@@ -5,7 +5,7 @@
 "country": {"code":"BD","name":"Bangladesh","slug":"bangladesh"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":591,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":172,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":591,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":172,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMjM5NTM5OTI=","name":"zphisher","nameWithOwner":"htr-tech/zphisher","url":"https://github.com/htr-tech/zphisher","description":"An automated phishing tool with 30+ templates. This Tool is made for educational purpose only ! Author will not be responsible for any misuse of this toolkit !","stars":17656,"forks":6527,"primaryLanguage":"HTML","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-11-25T13:22:20Z","pushedAt":"2024-08-21T08:14:42Z","archived":false,"owner":{"login":"htr-tech","name":"Tahmid Rayat","type":"User","url":"https://github.com/htr-tech","location":"Dhaka, Bangladesh","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"R_kgDOHB7M1w","name":"vcard-personal-portfolio","nameWithOwner":"codewithsadee/vcard-personal-portfolio","url":"https://github.com/codewithsadee/vcard-personal-portfolio","description":"vCard is a fully responsive personal portfolio website, responsive for all devices.","stars":8207,"forks":4508,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2022-03-19T18:30:00Z","pushedAt":"2025-06-12T16:43:59Z","archived":false,"owner":{"login":"codewithsadee","name":"Sadee","type":"User","url":"https://github.com/codewithsadee","location":"Bangladesh","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOQ_IzbQ","name":"Practical-Digital-Product-Design-2025-Free","nameWithOwner":"seeam/Practical-Digital-Product-Design-2025-Free","url":"https://github.com/seeam/Practical-Digital-Product-Design-2025-Free","description":"A free version of my paid use interface and digital product design course in Bengali.","stars":591,"forks":181,"primaryLanguage":null,"license":null,"createdAt":"2026-01-22T16:16:09Z","pushedAt":"2026-01-24T09:25:01Z","archived":false,"owner":{"login":"seeam","name":"Sashoto Seeam","type":"User","url":"https://github.com/seeam","location":"Bangladesh","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDOIy6NwQ","name":"Math-Books","nameWithOwner":"Rafiquzzaman420/Math-Books","url":"https://github.com/Rafiquzzaman420/Math-Books","description":"Important math books for university and beginner students","stars":591,"forks":127,"primaryLanguage":null,"license":null,"createdAt":"2023-01-18T01:24:02Z","pushedAt":"2023-01-18T01:37:46Z","archived":false,"owner":{"login":"Rafiquzzaman420","name":"Rafiquzzaman Rafi","type":"User","url":"https://github.com/Rafiquzzaman420","location":"Pabna","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "2d71f4f1d427106f",
-"updatedAt": "2026-12-30T15:52:30.746Z",
+"contentHash": "3b9e8d33e126e74f",
+"updatedAt": "2026-12-30T16:36:21.779Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-30T15:52:30.746Z"
+"generatedAt": "2026-12-30T16:36:21.779Z"
 }

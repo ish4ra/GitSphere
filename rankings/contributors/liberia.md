@@ -350,6 +350,15 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/smirnovrv"><img src="https://avatars.githubusercontent.com/u/100464986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smirnovrv"><b>Смирнов Роман</b></a><br><sub>&#64;smirnovrv · 1 followers</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">81</td>
+<td align="right">37</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/Rolandzogbay"><img src="https://avatars.githubusercontent.com/u/90728183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rolandzogbay"><b>Roland Zogbay</b></a><br><sub>&#64;Rolandzogbay · 2 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">93</td>
@@ -358,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Nexdata"><img src="https://avatars.githubusercontent.com/u/107106454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nexdata"><b>Nexdata</b></a><br><sub>&#64;Nexdata · 2 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">114</td>
@@ -367,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/KayZee52"><img src="https://avatars.githubusercontent.com/u/133055899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KayZee52"><b>Kelvin Zammie</b></a><br><sub>&#64;KayZee52 · 1 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">110</td>
@@ -376,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/prinstinegroupofcompanies"><img src="https://avatars.githubusercontent.com/u/288333795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prinstinegroupofcompanies"><b>Prinstine Group of Companies</b></a><br><sub>&#64;prinstinegroupofcompanies · 0 followers</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">91</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Ogiwara-unu"><img src="https://avatars.githubusercontent.com/u/115027613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ogiwara-unu"><b>Randall Alv</b></a><br><sub>&#64;Ogiwara-unu · 7 followers</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">80</td>
@@ -394,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Stephenparteh"><img src="https://avatars.githubusercontent.com/u/138071179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephenparteh"><b>Stephen Parteh</b></a><br><sub>&#64;Stephenparteh · 3 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">96</td>
@@ -403,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Philip-Bargin"><img src="https://avatars.githubusercontent.com/u/18030541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Philip-Bargin"><b>Philip Bargin Jr.</b></a><br><sub>&#64;Philip-Bargin · 1 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">85</td>
@@ -412,21 +421,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Big-Logic"><img src="https://avatars.githubusercontent.com/u/96799441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Big-Logic"><b>Alfred Ngwayah</b></a><br><sub>&#64;Big-Logic · 2 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">50</td>
 <td align="right">36</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/smirnovrv"><img src="https://avatars.githubusercontent.com/u/100464986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smirnovrv"><b>Смирнов Роман</b></a><br><sub>&#64;smirnovrv · 1 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">64</td>
-<td align="right">25</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1228,7 +1228,7 @@
 | 7 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **65** | #7 |
 | 8 | [Carlos Talavera](https://github.com/Carlostala04) <sub>&#64;Carlostala04</sub> | **52** | #3 |
 | 9 | [Armando José Solís Villegas](https://github.com/armandosolisvillegas-max) <sub>&#64;armandosolisvillegas-max</sub> | **41** | #22 |
-| 10 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **36** | #44 |
+| 10 | [Смирнов Роман](https://github.com/smirnovrv) <sub>&#64;smirnovrv</sub> | **37** | #37 |
 
 </details>
 
@@ -1244,7 +1244,7 @@
 | 5 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **3** | #11 |
 | 6 | [Prince M Gbolon](https://github.com/princegbolon3-debu) <sub>&#64;princegbolon3-debu</sub> | **2** | #76 |
 | 7 | [Amasa T Nagbe](https://github.com/amasanagbe162-commits) <sub>&#64;amasanagbe162-commits</sub> | **2** | #95 |
-| 8 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **1** | #44 |
+| 8 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **1** | #45 |
 | 9 | [Samuel Y. Kieh](https://github.com/kieh570) <sub>&#64;kieh570</sub> | **1** | #109 |
 
 </details>

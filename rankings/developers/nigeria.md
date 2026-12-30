@@ -782,9 +782,9 @@
 | 148 | [Adaeze Ndupu](https://github.com/vermilion4) <sub>&#64;vermilion4</sub> | **238** | 150 | <sub>Lagos, Nigeria</sub> |
 | 149 | [Kofo Okesola](https://github.com/kofoworola) <sub>&#64;kofoworola</sub> | **237** | 46 | <sub>Lagos, Nigeria</sub> |
 | 150 | [Alabeni Omosheye David](https://github.com/N00B-93) <sub>&#64;N00B-93</sub> | **236** | 10 | <sub>Lagos, Nigeria</sub> |
-| 151 | [Kufre-abasi Bassey](https://github.com/kufre-abasi) <sub>&#64;kufre-abasi</sub> | **234** | 287 | <sub>Nigeria</sub> |
-| 152 | [Nwankwo Christian Uche](https://github.com/Bond0010) <sub>&#64;Bond0010</sub> | **232** | 6 | <sub>Nigeria</sub> |
-| 153 | [Vivian Munyia Ranjo](https://github.com/Munyia) <sub>&#64;Munyia</sub> | **231** | 48 | <sub>Abuja</sub> |
+| 151 | [Kufre-abasi Bassey](https://github.com/kufre-abasi) <sub>&#64;kufre-abasi</sub> | **234** | 288 | <sub>Nigeria</sub> |
+| 152 | [Vivian Munyia Ranjo](https://github.com/Munyia) <sub>&#64;Munyia</sub> | **231** | 48 | <sub>Abuja</sub> |
+| 153 | [Nwankwo Christian Uche](https://github.com/Bond0010) <sub>&#64;Bond0010</sub> | **231** | 6 | <sub>Nigeria</sub> |
 | 154 | [AbdulSamii Ajala](https://github.com/jalasem) <sub>&#64;jalasem</sub> | **230** | 266 | <sub>Ilorin, Nigeria</sub> |
 | 155 | [Austin Wopara](https://github.com/Ze-Austin) <sub>&#64;Ze-Austin</sub> | **230** | 27 | <sub>Lagos, Nigeria</sub> |
 | 156 | [David Kezi](https://github.com/Mrkezii) <sub>&#64;Mrkezii</sub> | **229** | 74 | <sub>Lagos, Nigeria</sub> |
@@ -795,7 +795,7 @@
 | 161 | [Progress Ochuko Eyaadah](https://github.com/KoxyG) <sub>&#64;KoxyG</sub> | **224** | 190 | <sub>Nigeria</sub> |
 | 162 | [Chisom Nnamani](https://github.com/Chisomnwa) <sub>&#64;Chisomnwa</sub> | **224** | 86 | <sub>Nigeria</sub> |
 | 163 | [Ugochukwu Mmaduekwe](https://github.com/Xor-el) <sub>&#64;Xor-el</sub> | **224** | 38 | <sub>Lagos, Nigeria</sub> |
-| 164 | [David Dada](https://github.com/obadafidii) <sub>&#64;obadafidii</sub> | **222** | 32 | <sub>Lagos , Nigeria</sub> |
+| 164 | [David Dada](https://github.com/obadafidii) <sub>&#64;obadafidii</sub> | **223** | 32 | <sub>Lagos , Nigeria</sub> |
 | 165 | [Joel Olawanle](https://github.com/olawanlejoel) <sub>&#64;olawanlejoel</sub> | **221** | 208 | <sub>Nigeria</sub> |
 | 166 | [Prince Solomon 💻](https://github.com/Princexz) <sub>&#64;Princexz</sub> | **221** | 80 | <sub>Lagos, Nigeria</sub> |
 | 167 | [Adedoyin Emmanuel Adeniyi](https://github.com/Adedoyin-Emmanuel) <sub>&#64;Adedoyin-Emmanuel</sub> | **219** | 184 | <sub>Lagos state Nigeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -126,11 +126,11 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/android-a5y7lte"><img src="https://avatars.githubusercontent.com/u/35017314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/android-a5y7lte"><b>Jimmy</b></a><br><sub>&#64;android-a5y7lte · 3 followers</sub></td>
-<td align="right"><b>467</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">453</td>
 <td align="right">2</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -170,6 +170,15 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/sekuchu"><img src="https://avatars.githubusercontent.com/u/129531230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sekuchu"><b>Branko Sekulović</b></a><br><sub>&#64;sekuchu · 5 followers</sub></td>
+<td align="right"><b>394</b></td>
+<td align="right">322</td>
+<td align="right">13</td>
+<td align="right">38</td>
+<td align="right">12</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/Seyit47"><img src="https://avatars.githubusercontent.com/u/69235451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seyit47"><b>Seyitmyrat Geldiyew</b></a><br><sub>&#64;Seyit47 · 23 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">372</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/azamatos"><img src="https://avatars.githubusercontent.com/u/87179356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamatos"><b>Azamat Jorayev</b></a><br><sub>&#64;azamatos · 13 followers</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">368</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Seydylla"><img src="https://avatars.githubusercontent.com/u/204043193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seydylla"><b>Seýdylla Gurbangeldiýew</b></a><br><sub>&#64;Seydylla · 2 followers</sub></td>
 <td align="right"><b>380</b></td>
 <td align="right">371</td>
@@ -196,22 +205,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/atageldi194229"><img src="https://avatars.githubusercontent.com/u/75357565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atageldi194229"><b>Atageldi</b></a><br><sub>&#64;atageldi194229 · 62 followers</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">366</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/sekuchu"><img src="https://avatars.githubusercontent.com/u/129531230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sekuchu"><b>Branko Sekulović</b></a><br><sub>&#64;sekuchu · 5 followers</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">285</td>
-<td align="right">13</td>
-<td align="right">38</td>
-<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -1294,14 +1294,14 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,486** | #2 |
-| 🥈 | [Branko Sekulović](https://github.com/sekuchu) <sub>&#64;sekuchu</sub> | **38** | #21 |
+| 🥈 | [Branko Sekulović](https://github.com/sekuchu) <sub>&#64;sekuchu</sub> | **38** | #17 |
 | 🥉 | [Gadam Jumayev](https://github.com/hypergadam) <sub>&#64;hypergadam</sub> | **7** | #42 |
 | 4 | [Dessan Hemrayev](https://github.com/dessanhemrayev) <sub>&#64;dessanhemrayev</sub> | **3** | #44 |
 | 5 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **2** | #4 |
 | 6 | [Erkin Ovlyagulyyev](https://github.com/erknvl) <sub>&#64;erknvl</sub> | **2** | #109 |
 | 7 | [Bruno](https://github.com/bruno-keiko) <sub>&#64;bruno-keiko</sub> | **2** | #139 |
 | 8 | [Mekan Baymyradov](https://github.com/mekanbaymyradov) <sub>&#64;mekanbaymyradov</sub> | **1** | #14 |
-| 9 | [Seýdylla Gurbangeldiýew](https://github.com/Seydylla) <sub>&#64;Seydylla</sub> | **1** | #19 |
+| 9 | [Seýdylla Gurbangeldiýew](https://github.com/Seydylla) <sub>&#64;Seydylla</sub> | **1** | #20 |
 | 10 | [TheAýnazarSylyýew](https://github.com/aynazar-sylyyew-dev) <sub>&#64;aynazar-sylyyew-dev</sub> | **1** | #23 |
 
 </details>

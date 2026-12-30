@@ -801,14 +801,14 @@
 | 167 | [Fanilo](https://github.com/lightme-fan) <sub>&#64;lightme-fan</sub> | **28** | 78 | <sub>Toamasina, Madagascar</sub> |
 | 168 | [Liantsoa Randrianasimbolarivelo](https://github.com/Liantsoarandria0803) <sub>&#64;Liantsoarandria0803</sub> | **28** | 67 | <sub>Imerintsiatosika Antananarivo M…</sub> |
 | 169 | [Onitsiky](https://github.com/Onitsiky) <sub>&#64;Onitsiky</sub> | **28** | 63 | <sub>Madagascar</sub> |
-| 170 | [Aina Iarindranto](https://github.com/ranto-dev) <sub>&#64;ranto-dev</sub> | **28** | 60 | <sub>Antsirabe</sub> |
-| 171 | [David N H Rabedaoro](https://github.com/RDavidNH) <sub>&#64;RDavidNH</sub> | **28** | 37 | <sub>Antananarivo, Madagascar</sub> |
-| 172 | [Rakotonimanana T. Andritiana Steve](https://github.com/andritianaa) <sub>&#64;andritianaa</sub> | **28** | 33 | <sub>Antananarivo</sub> |
-| 173 | [Stéphane](https://github.com/chan-stephane) <sub>&#64;chan-stephane</sub> | **28** | 16 | <sub>Antananarivo - Madagascar</sub> |
-| 174 | [SANTATRINIAINA Feno Nasandratra](https://github.com/santatri) <sub>&#64;santatri</sub> | **28** | 16 | <sub>Antananarivo, Madagascar</sub> |
-| 175 | [Faneva-Tolojanahary](https://github.com/Faneva-Tolojanahary) <sub>&#64;Faneva-Tolojanahary</sub> | **28** | 7 | <sub>Madagascar</sub> |
-| 176 | [Noeline Marie](https://github.com/vakodrazan) <sub>&#64;vakodrazan</sub> | **27** | 95 | <sub>Mahanoro, Madagascar</sub> |
-| 177 | [Andry Narson](https://github.com/rbd3) <sub>&#64;rbd3</sub> | **27** | 93 | <sub>Madagascar</sub> |
+| 170 | [David N H Rabedaoro](https://github.com/RDavidNH) <sub>&#64;RDavidNH</sub> | **28** | 37 | <sub>Antananarivo, Madagascar</sub> |
+| 171 | [Rakotonimanana T. Andritiana Steve](https://github.com/andritianaa) <sub>&#64;andritianaa</sub> | **28** | 33 | <sub>Antananarivo</sub> |
+| 172 | [Stéphane](https://github.com/chan-stephane) <sub>&#64;chan-stephane</sub> | **28** | 16 | <sub>Antananarivo - Madagascar</sub> |
+| 173 | [SANTATRINIAINA Feno Nasandratra](https://github.com/santatri) <sub>&#64;santatri</sub> | **28** | 16 | <sub>Antananarivo, Madagascar</sub> |
+| 174 | [Faneva-Tolojanahary](https://github.com/Faneva-Tolojanahary) <sub>&#64;Faneva-Tolojanahary</sub> | **28** | 7 | <sub>Madagascar</sub> |
+| 175 | [Noeline Marie](https://github.com/vakodrazan) <sub>&#64;vakodrazan</sub> | **27** | 95 | <sub>Mahanoro, Madagascar</sub> |
+| 176 | [Andry Narson](https://github.com/rbd3) <sub>&#64;rbd3</sub> | **27** | 93 | <sub>Madagascar</sub> |
+| 177 | [Aina Iarindranto](https://github.com/ranto-dev) <sub>&#64;ranto-dev</sub> | **27** | 60 | <sub>Antsirabe</sub> |
 | 178 | [Efabien](https://github.com/Efabien) <sub>&#64;Efabien</sub> | **27** | 41 | <sub>Mahajanga</sub> |
 | 179 | [ABDILLAH Cousema Anjary](https://github.com/CousemaAnjary) <sub>&#64;CousemaAnjary</sub> | **27** | 31 | <sub>Antananarivo - Madagascar</sub> |
 | 180 | [MALALANIRINA Sarino](https://github.com/sarino22Y) <sub>&#64;sarino22Y</sub> | **27** | 30 | <sub>Antananarivo</sub> |
@@ -1674,7 +1674,7 @@
 | Fianarantsoa Madagascar | 9 | ▎ | #52 <a href="https://github.com/alijuvance">&#64;alijuvance</a> |
 | Madagasikara | 6 | ▏ | #256 <a href="https://github.com/imavomisaina">&#64;imavomisaina</a> |
 | Madagascar Antananarivo | 5 | ▏ | #123 <a href="https://github.com/RAHARINJATOMALALA">&#64;RAHARINJATOMALALA</a> |
-| Antsirabe | 4 | ▏ | #170 <a href="https://github.com/ranto-dev">&#64;ranto-dev</a> |
+| Antsirabe | 4 | ▏ | #177 <a href="https://github.com/ranto-dev">&#64;ranto-dev</a> |
 | Toamasina Madagascar | 4 | ▏ | #595 <a href="https://github.com/ravinalamada">&#64;ravinalamada</a> |
 | Mahanoro | 3 | ▏ | #151 <a href="https://github.com/voromahery">&#64;voromahery</a> |
 | Toliara | 3 | ▏ | #424 <a href="https://github.com/romeomanoela">&#64;romeomanoela</a> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,991 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,988 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 145 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

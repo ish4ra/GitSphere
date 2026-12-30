@@ -781,20 +781,20 @@
 | 147 | [Sean Riley Hawkins](https://github.com/rileyhawk1417) <sub>&#64;rileyhawk1417</sub> | **26** | 97 | <sub>Victoria Falls, Zimbabwe</sub> |
 | 148 | [Mqondisi](https://github.com/mqoey) <sub>&#64;mqoey</sub> | **26** | 73 | <sub>Harare, Zimbabwe</sub> |
 | 149 | [Rufaro Madamombe](https://github.com/Rayhatron) <sub>&#64;Rayhatron</sub> | **26** | 36 | <sub>Zimbabwe</sub> |
-| 150 | [Patrick Zvenyika](https://github.com/patrick-zvenyka) <sub>&#64;patrick-zvenyka</sub> | **26** | 31 | <sub>Morgenster. Masvingo, Zimbabwe</sub> |
-| 151 | [Takudzwa Ronald Chingono](https://github.com/Tkzee293) <sub>&#64;Tkzee293</sub> | **26** | 23 | <sub>Harare, Zimbabwe</sub> |
-| 152 | [FattiesPatties](https://github.com/fatima2003) <sub>&#64;fatima2003</sub> | **26** | 21 | <sub>Zimbabwe</sub> |
-| 153 | [Osi](https://github.com/OsirumijiIhude) <sub>&#64;OsirumijiIhude</sub> | **26** | 4 | <sub>Zimbabwe</sub> |
-| 154 | [Faraimunashe](https://github.com/Faraimunashe) <sub>&#64;Faraimunashe</sub> | **25** | 113 | <sub>Zimbabwe</sub> |
-| 155 | [Thandolwethu Mpofu](https://github.com/elandamor) <sub>&#64;elandamor</sub> | **25** | 48 | <sub>Bulawayo, Zimbabwe</sub> |
-| 156 | [Stanley Makazhe](https://github.com/devt3000) <sub>&#64;devt3000</sub> | **25** | 28 | <sub>Masvingo, Zimbabwe</sub> |
-| 157 | [David Mudiwa](https://github.com/DavidMudiwa) <sub>&#64;DavidMudiwa</sub> | **25** | 12 | <sub>Harare</sub> |
-| 158 | [Makura Tapiwa](https://github.com/tapiwanigel07) <sub>&#64;tapiwanigel07</sub> | **25** | 11 | <sub>Harare,Zimbabwe</sub> |
-| 159 | [Tawanda Chiteshe](https://github.com/tawandachiteshe) <sub>&#64;tawandachiteshe</sub> | **24** | 130 | <sub>Harare</sub> |
-| 160 | [Tinashe Mahwenda](https://github.com/tinashemahwenda) <sub>&#64;tinashemahwenda</sub> | **24** | 64 | <sub>Zimbabwe</sub> |
-| 161 | [Brian Musakwa](https://github.com/digreatbrian) <sub>&#64;digreatbrian</sub> | **24** | 45 | <sub>Zimbabwe</sub> |
-| 162 | [Achim Munene](https://github.com/Kayt) <sub>&#64;Kayt</sub> | **24** | 45 | <sub>Harare, Zimbabwe</sub> |
-| 163 | [Kuda Masangomai](https://github.com/Kudamasangomai) <sub>&#64;Kudamasangomai</sub> | **24** | 34 | <sub>Zimbabwe</sub> |
+| 150 | [Takudzwa Ronald Chingono](https://github.com/Tkzee293) <sub>&#64;Tkzee293</sub> | **26** | 23 | <sub>Harare, Zimbabwe</sub> |
+| 151 | [FattiesPatties](https://github.com/fatima2003) <sub>&#64;fatima2003</sub> | **26** | 21 | <sub>Zimbabwe</sub> |
+| 152 | [Osi](https://github.com/OsirumijiIhude) <sub>&#64;OsirumijiIhude</sub> | **26** | 4 | <sub>Zimbabwe</sub> |
+| 153 | [Faraimunashe](https://github.com/Faraimunashe) <sub>&#64;Faraimunashe</sub> | **25** | 113 | <sub>Zimbabwe</sub> |
+| 154 | [Thandolwethu Mpofu](https://github.com/elandamor) <sub>&#64;elandamor</sub> | **25** | 48 | <sub>Bulawayo, Zimbabwe</sub> |
+| 155 | [Stanley Makazhe](https://github.com/devt3000) <sub>&#64;devt3000</sub> | **25** | 28 | <sub>Masvingo, Zimbabwe</sub> |
+| 156 | [David Mudiwa](https://github.com/DavidMudiwa) <sub>&#64;DavidMudiwa</sub> | **25** | 12 | <sub>Harare</sub> |
+| 157 | [Makura Tapiwa](https://github.com/tapiwanigel07) <sub>&#64;tapiwanigel07</sub> | **25** | 11 | <sub>Harare,Zimbabwe</sub> |
+| 158 | [Tawanda Chiteshe](https://github.com/tawandachiteshe) <sub>&#64;tawandachiteshe</sub> | **24** | 130 | <sub>Harare</sub> |
+| 159 | [Tinashe Mahwenda](https://github.com/tinashemahwenda) <sub>&#64;tinashemahwenda</sub> | **24** | 64 | <sub>Zimbabwe</sub> |
+| 160 | [Brian Musakwa](https://github.com/digreatbrian) <sub>&#64;digreatbrian</sub> | **24** | 45 | <sub>Zimbabwe</sub> |
+| 161 | [Achim Munene](https://github.com/Kayt) <sub>&#64;Kayt</sub> | **24** | 45 | <sub>Harare, Zimbabwe</sub> |
+| 162 | [Kuda Masangomai](https://github.com/Kudamasangomai) <sub>&#64;Kudamasangomai</sub> | **24** | 34 | <sub>Zimbabwe</sub> |
+| 163 | [Patrick Zvenyika](https://github.com/patrick-zvenyka) <sub>&#64;patrick-zvenyka</sub> | **24** | 31 | <sub>Morgenster. Masvingo, Zimbabwe</sub> |
 | 164 | [PMagombedze](https://github.com/PMagombedze) <sub>&#64;PMagombedze</sub> | **24** | 29 | <sub>Zimbabwe</sub> |
 | 165 | [Newlife Marangwanda](https://github.com/mnewlife) <sub>&#64;mnewlife</sub> | **24** | 20 | <sub>Harare, Zimbabwe</sub> |
 | 166 | [Tanyaradzwa T Mushonga](https://github.com/TanyaMushonga) <sub>&#64;TanyaMushonga</sub> | **24** | 17 | <sub>bulawayo</sub> |

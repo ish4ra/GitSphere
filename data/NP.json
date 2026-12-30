@@ -5,7 +5,7 @@
 "country": {"code":"NP","name":"Nepal","slug":"nepal"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":165,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":144,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":69,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":165,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":69,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjIwMDU1OTI=","name":"flutter_ui_challenges","nameWithOwner":"lohanidamodar/flutter_ui_challenges","url":"https://github.com/lohanidamodar/flutter_ui_challenges","description":"Updated for Flutter 3.x ** 100+ Professional UI implementations with Code in Flutter. Available in Android, iOS, Linux and Web","stars":4732,"forks":1373,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2018-12-16T13:48:38Z","pushedAt":"2024-08-18T09:41:16Z","archived":true,"owner":{"login":"lohanidamodar","name":"Damodar Lohani","type":"User","url":"https://github.com/lohanidamodar","location":"Kathmandu, Nepal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"R_kgDOGJxjCg","name":"waydroid_script","nameWithOwner":"casualsnek/waydroid_script","url":"https://github.com/casualsnek/waydroid_script","description":"Python Script to add OpenGapps, Magisk, libhoudini translation library and libndk translation library to waydroid !","stars":3965,"forks":296,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-10-02T20:13:49Z","pushedAt":"2026-11-14T12:09:32Z","archived":false,"owner":{"login":"casualsnek","name":"Casu Al Snek","type":"User","url":"https://github.com/casualsnek","location":"Nepal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMzI3NTUyMjc=","name":"evolutionSimulator","nameWithOwner":"adityathebe/evolutionSimulator","url":"https://github.com/adityathebe/evolutionSimulator","description":"Evolution Simulator with Box2D","stars":166,"forks":17,"primaryLanguage":"JavaScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2018-05-09T12:42:15Z","pushedAt":"2020-02-16T13:09:05Z","archived":false,"owner":{"login":"adityathebe","name":"Aditya Thebe","type":"User","url":"https://github.com/adityathebe","location":"Kathmandu, Nepal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-27"},
   {"rank":100,"id":"R_kgDOHgblEw","name":"lrgb","nameWithOwner":"vijaydwivedi75/lrgb","url":"https://github.com/vijaydwivedi75/lrgb","description":"Long Range Graph Benchmark, NeurIPS 2022 Track on D&B","stars":165,"forks":25,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"MIT"},"createdAt":"2022-06-15T13:04:20Z","pushedAt":"2023-11-28T05:28:19Z","archived":false,"owner":{"login":"vijaydwivedi75","name":"Vijay Prakash Dwivedi","type":"User","url":"https://github.com/vijaydwivedi75","location":"Nepal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "246df244aa5a1e1d",
-"updatedAt": "2026-12-30T15:52:30.746Z",
+"contentHash": "dd14e046571f2e9f",
+"updatedAt": "2026-12-30T16:36:21.779Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-30T15:52:30.746Z"
+"generatedAt": "2026-12-30T16:36:21.779Z"
 }

@@ -872,7 +872,7 @@
 | 238 | [Carlos Benítez Flores](https://github.com/carlosbflores) <sub>&#64;carlosbflores</sub> | **24** | 5 | <sub>Paraguay</sub> |
 | 239 | [Mark Meyer](https://github.com/markimeyer) <sub>&#64;markimeyer</sub> | **24** | 3 | <sub>Paraguay</sub> |
 | 240 | [Wilton Freitas Jr.](https://github.com/WiltonFreitas) <sub>&#64;WiltonFreitas</sub> | **24** | 1 | <sub>Ciudad del Este, PY</sub> |
-| 241 | [David Nuñez](https://github.com/davinun99) <sub>&#64;davinun99</sub> | **23** | 59 | <sub>Asuncion Paraguay</sub> |
+| 241 | [David Nuñez](https://github.com/davinun99) <sub>&#64;davinun99</sub> | **23** | 58 | <sub>Asuncion Paraguay</sub> |
 | 242 | [Ever Leiva](https://github.com/EverML) <sub>&#64;EverML</sub> | **23** | 52 | <sub>CDE, PARAGUAY</sub> |
 | 243 | [Miguel Santamaria](https://github.com/twinoner) <sub>&#64;twinoner</sub> | **23** | 44 | <sub>Asunción, Paraguay</sub> |
 | 244 | [Lucas Ginard](https://github.com/LucasGinard) <sub>&#64;LucasGinard</sub> | **23** | 31 | <sub>Paraguay</sub> |

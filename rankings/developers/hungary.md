@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/gdotdesign"><img src="https://avatars.githubusercontent.com/u/302692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdotdesign"><b>Szikszai Gusztáv</b></a><br><sub>&#64;gdotdesign</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">106</td>
-<td><sub>Budapest</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/martonlederer"><img src="https://avatars.githubusercontent.com/u/30638105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martonlederer"><b>Marton Lederer</b></a><br><sub>&#64;martonlederer</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">136</td>
 <td><sub>Budapest, Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/gdotdesign"><img src="https://avatars.githubusercontent.com/u/302692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdotdesign"><b>Szikszai Gusztáv</b></a><br><sub>&#64;gdotdesign</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">106</td>
+<td><sub>Budapest</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -956,12 +956,12 @@
 | 314 | [Péter Major](https://github.com/axodox) <sub>&#64;axodox</sub> | **51** | 0 | <sub>Budapest</sub> |
 | 315 | [Zalan Toth](https://github.com/zlaval) <sub>&#64;zlaval</sub> | **50** | 102 | <sub>Taksony, Hungary</sub> |
 | 316 | [Rózsa Zoltán](https://github.com/rozsazoltan) <sub>&#64;rozsazoltan</sub> | **50** | 41 | <sub>Hungary</sub> |
-| 317 | [João Sequeira](https://github.com/iquasere) <sub>&#64;iquasere</sub> | **50** | 26 | <sub>Szeged, Hungary</sub> |
-| 318 | [Adam Bender](https://github.com/bendera) <sub>&#64;bendera</sub> | **50** | 25 | <sub>Budapest, Hungary</sub> |
-| 319 | [Ármin Csutorás](https://github.com/csutorasa) <sub>&#64;csutorasa</sub> | **50** | 17 | <sub>Hungary</sub> |
-| 320 | [6nz](https://github.com/6nz) <sub>&#64;6nz</sub> | **50** | 15 | <sub>Hungary</sub> |
-| 321 | [Tivadar György Nagy](https://github.com/Benedicht) <sub>&#64;Benedicht</sub> | **50** | 14 | <sub>Hungary</sub> |
-| 322 | [Timot Tarjani](https://github.com/ttimot24) <sub>&#64;ttimot24</sub> | **49** | 37 | <sub>Budapest, Hungary</sub> |
+| 317 | [Timot Tarjani](https://github.com/ttimot24) <sub>&#64;ttimot24</sub> | **50** | 37 | <sub>Budapest, Hungary</sub> |
+| 318 | [João Sequeira](https://github.com/iquasere) <sub>&#64;iquasere</sub> | **50** | 26 | <sub>Szeged, Hungary</sub> |
+| 319 | [Adam Bender](https://github.com/bendera) <sub>&#64;bendera</sub> | **50** | 25 | <sub>Budapest, Hungary</sub> |
+| 320 | [Ármin Csutorás](https://github.com/csutorasa) <sub>&#64;csutorasa</sub> | **50** | 17 | <sub>Hungary</sub> |
+| 321 | [6nz](https://github.com/6nz) <sub>&#64;6nz</sub> | **50** | 15 | <sub>Hungary</sub> |
+| 322 | [Tivadar György Nagy](https://github.com/Benedicht) <sub>&#64;Benedicht</sub> | **50** | 14 | <sub>Hungary</sub> |
 | 323 | [Ahmed Harmouche](https://github.com/wpmed92) <sub>&#64;wpmed92</sub> | **49** | 21 | <sub>Pécs, Hungary</sub> |
 | 324 | [Bence Szász](https://github.com/benceszasz) <sub>&#64;benceszasz</sub> | **49** | 16 | <sub>Hungary</sub> |
 | 325 | [Balázs Hidasi](https://github.com/hidasib) <sub>&#64;hidasib</sub> | **49** | 7 | <sub>Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,396 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,393 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

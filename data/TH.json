@@ -5,7 +5,7 @@
 "country": {"code":"TH","name":"Thailand","slug":"thailand"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":549,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":185,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":549,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":185,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOIjgkyw","name":"elysia","nameWithOwner":"elysiajs/elysia","url":"https://github.com/elysiajs/elysia","description":"Ergonomic Framework for Humans","stars":19533,"forks":643,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-12-04T12:53:30Z","pushedAt":"2026-12-27T09:50:40Z","archived":false,"owner":{"login":"elysiajs","name":"elysia","type":"Organization","url":"https://github.com/elysiajs","location":"Thailand","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"R_kgDOLJyqEQ","name":"shadcn-admin","nameWithOwner":"satnaing/shadcn-admin","url":"https://github.com/satnaing/shadcn-admin","description":"Admin Dashboard UI built with Shadcn and Vite.","stars":17488,"forks":2593,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2024-01-26T02:46:42Z","pushedAt":"2026-12-29T23:59:49Z","archived":false,"owner":{"login":"satnaing","name":"Sat Naing","type":"User","url":"https://github.com/satnaing","location":"Bangkok, Thailand","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk2MjUxNTIwNg==","name":"gifgen","nameWithOwner":"lukechilds/gifgen","url":"https://github.com/lukechilds/gifgen","description":"Simple high quality GIF encoding","stars":567,"forks":28,"primaryLanguage":"Shell","license":{"spdxId":"MIT"},"createdAt":"2016-07-03T21:06:41Z","pushedAt":"2023-01-22T12:21:49Z","archived":false,"owner":{"login":"lukechilds","name":"Luke Childs","type":"User","url":"https://github.com/lukechilds","location":"Thailand","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNTg1NTIwMTU=","name":"ModernRoboticsCpp","nameWithOwner":"Le0nX/ModernRoboticsCpp","url":"https://github.com/Le0nX/ModernRoboticsCpp","description":"Modern Robotics: Mechanics, Planning, and Control C++ Library --- The primary purpose of the provided software is to be easy to read and educational, reinforci…","stars":549,"forks":165,"primaryLanguage":"C++","license":null,"createdAt":"2018-11-21T13:27:29Z","pushedAt":"2026-06-30T07:39:05Z","archived":false,"owner":{"login":"Le0nX","name":"Denis Nefedov","type":"User","url":"https://github.com/Le0nX","location":"Bangkok","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "1653fd0a207842ec",
-"updatedAt": "2026-12-30T15:52:30.746Z",
+"contentHash": "aec482b511dd2780",
+"updatedAt": "2026-12-30T16:36:21.779Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-30T15:52:30.746Z"
+"generatedAt": "2026-12-30T16:36:21.779Z"
 }

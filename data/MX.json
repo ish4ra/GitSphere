@@ -5,7 +5,7 @@
 "country": {"code":"MX","name":"Mexico","slug":"mexico"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":400,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":117,"candidates":147,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":400,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":117,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjI2MDgzMzg=","name":"ds-cheatsheets","nameWithOwner":"FavioVazquez/ds-cheatsheets","url":"https://github.com/FavioVazquez/ds-cheatsheets","description":"List of Data Science Cheatsheets to rule the world","stars":16393,"forks":4005,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2018-12-20T17:02:46Z","pushedAt":"2024-07-18T03:39:29Z","archived":false,"owner":{"login":"FavioVazquez","name":"Favio Vázquez","type":"User","url":"https://github.com/FavioVazquez","location":"México","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzMDY0MzU1","name":"bats","nameWithOwner":"sstephenson/bats","url":"https://github.com/sstephenson/bats","description":"Bash Automated Testing System","stars":7092,"forks":503,"primaryLanguage":"Shell","license":{"spdxId":"MIT"},"createdAt":"2011-12-28T18:40:33Z","pushedAt":"2019-09-27T17:21:43Z","archived":true,"owner":{"login":"sstephenson","name":"Sam Stephenson","type":"User","url":"https://github.com/sstephenson","location":"Ciudad de México","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyNjI2ODIyODI=","name":"easybank-learning-sass","nameWithOwner":"LeonidasEsteban/easybank-learning-sass","url":"https://github.com/LeonidasEsteban/easybank-learning-sass","description":"I'm learning sass in a live streaming","stars":402,"forks":27,"primaryLanguage":"HTML","license":null,"createdAt":"2020-05-10T00:14:24Z","pushedAt":"2020-08-13T01:01:37Z","archived":false,"owner":{"login":"LeonidasEsteban","name":"Leonidas Esteban","type":"User","url":"https://github.com/LeonidasEsteban","location":"Ciudad de México","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk5NjI0MjcwOQ==","name":"AdrenalineBubbleManager","nameWithOwner":"ONElua/AdrenalineBubbleManager","url":"https://github.com/ONElua/AdrenalineBubbleManager","description":"Create and organize your direct adrenaline bubbles.","stars":400,"forks":32,"primaryLanguage":"Lua","license":{"spdxId":"GPL-3.0"},"createdAt":"2017-07-04T18:06:51Z","pushedAt":"2026-12-27T20:51:48Z","archived":false,"owner":{"login":"ONElua","name":"ONELua Team","type":"User","url":"https://github.com/ONElua","location":"Mexico","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "58ab5d77d101f2d3",
-"updatedAt": "2026-12-30T15:52:30.746Z",
+"contentHash": "664fb7e0366223b1",
+"updatedAt": "2026-12-30T16:36:21.779Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-30T15:52:30.746Z"
+"generatedAt": "2026-12-30T16:36:21.779Z"
 }

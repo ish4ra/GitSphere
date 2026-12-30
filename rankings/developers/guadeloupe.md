@@ -782,34 +782,34 @@
 | 148 | [Leah Bibrac](https://github.com/lapuce-creates) <sub>&#64;lapuce-creates</sub> | **0** | 2 | <sub>guadeloupe</sub> |
 | 149 | [Lionel](https://github.com/liofancraze) <sub>&#64;liofancraze</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
 | 150 | [xX&#95;CHAPARRO&#95;Xx](https://github.com/Loubloop) <sub>&#64;Loubloop</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 151 | [Bordeciel Creative](https://github.com/ParLeCiel) <sub>&#64;ParLeCiel</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 152 | [Sebastien LENOIR](https://github.com/sebastienlenoir) <sub>&#64;sebastienlenoir</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 153 | [Shadow Tech Studio](https://github.com/ShadowTechStudio) <sub>&#64;ShadowTechStudio</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 154 | [Tanya Jivvca](https://github.com/tanya-jivvca) <sub>&#64;tanya-jivvca</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 155 | [Nobody](https://github.com/TearsOfCloud) <sub>&#64;TearsOfCloud</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 156 | [Xavier NICOLZA](https://github.com/xavier-n) <sub>&#64;xavier-n</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 157 | [kawuk](https://github.com/yeyeneln) <sub>&#64;yeyeneln</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
-| 158 | [Baptiste Doyat](https://github.com/Baptistever) <sub>&#64;Baptistever</sub> | **0** | 1 | <sub>Saint-Claude, Guadeloupe</sub> |
-| 159 | [Bitin](https://github.com/Bitin) <sub>&#64;Bitin</sub> | **0** | 1 | <sub>La Désirade</sub> |
-| 160 | [CarribbeanFriend](https://github.com/CarribbeanFriend) <sub>&#64;CarribbeanFriend</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 161 | [cnngphotography](https://github.com/cnngphotography-web) <sub>&#64;cnngphotography-web</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 162 | [moses-jeanclaude](https://github.com/cybermoses1) <sub>&#64;cybermoses1</sub> | **0** | 1 | <sub>guadeloupe</sub> |
-| 163 | [Hudson Joseph](https://github.com/deanvoy) <sub>&#64;deanvoy</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 164 | [DevOPS CETI Frei José Apicella](https://github.com/desenvolvimentoceepru-cloud) <sub>&#64;desenvolvimentoceepru-cloud</sub> | **0** | 1 | <sub>Guadalupe</sub> |
-| 165 | [Thierry Charlès](https://github.com/fractalyss) <sub>&#64;fractalyss</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 166 | [Frenchieman](https://github.com/frenchieman971) <sub>&#64;frenchieman971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 167 | [Jessica Ambron](https://github.com/g6k) <sub>&#64;g6k</sub> | **0** | 1 | <sub>Le Gosier</sub> |
-| 168 | [GPMailbox](https://github.com/GPMailbox) <sub>&#64;GPMailbox</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 169 | [Jean-Louis JERSIER](https://github.com/janlwi971) <sub>&#64;janlwi971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 170 | [Karib link](https://github.com/kariblink971) <sub>&#64;kariblink971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 171 | [FAGOTIN Keryann](https://github.com/keryannfagotin2312-dot) <sub>&#64;keryannfagotin2312-dot</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 172 | [Khalil TABBAL](https://github.com/khalil-noviris) <sub>&#64;khalil-noviris</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 173 | [LIDICE ANTOINE](https://github.com/lilipn971) <sub>&#64;lilipn971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 174 | [Danquin](https://github.com/LisaD-971) <sub>&#64;LisaD-971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 175 | [Loic PIERRE-ELIES](https://github.com/loicpe9) <sub>&#64;loicpe9</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 176 | [Machedouvan Concept](https://github.com/MACHEDOUVAN) <sub>&#64;MACHEDOUVAN</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
-| 177 | [Chathuant](https://github.com/Matrice971) <sub>&#64;Matrice971</sub> | **0** | 1 | <sub>guadeloupe</sub> |
-| 178 | [Crakau](https://github.com/maxia-peuply) <sub>&#64;maxia-peuply</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 151 | [Crakau](https://github.com/maxia-peuply) <sub>&#64;maxia-peuply</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 152 | [Bordeciel Creative](https://github.com/ParLeCiel) <sub>&#64;ParLeCiel</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 153 | [Sebastien LENOIR](https://github.com/sebastienlenoir) <sub>&#64;sebastienlenoir</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 154 | [Shadow Tech Studio](https://github.com/ShadowTechStudio) <sub>&#64;ShadowTechStudio</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 155 | [Tanya Jivvca](https://github.com/tanya-jivvca) <sub>&#64;tanya-jivvca</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 156 | [Nobody](https://github.com/TearsOfCloud) <sub>&#64;TearsOfCloud</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 157 | [Xavier NICOLZA](https://github.com/xavier-n) <sub>&#64;xavier-n</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 158 | [kawuk](https://github.com/yeyeneln) <sub>&#64;yeyeneln</sub> | **0** | 2 | <sub>Guadeloupe</sub> |
+| 159 | [Baptiste Doyat](https://github.com/Baptistever) <sub>&#64;Baptistever</sub> | **0** | 1 | <sub>Saint-Claude, Guadeloupe</sub> |
+| 160 | [Bitin](https://github.com/Bitin) <sub>&#64;Bitin</sub> | **0** | 1 | <sub>La Désirade</sub> |
+| 161 | [CarribbeanFriend](https://github.com/CarribbeanFriend) <sub>&#64;CarribbeanFriend</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 162 | [cnngphotography](https://github.com/cnngphotography-web) <sub>&#64;cnngphotography-web</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 163 | [moses-jeanclaude](https://github.com/cybermoses1) <sub>&#64;cybermoses1</sub> | **0** | 1 | <sub>guadeloupe</sub> |
+| 164 | [Hudson Joseph](https://github.com/deanvoy) <sub>&#64;deanvoy</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 165 | [DevOPS CETI Frei José Apicella](https://github.com/desenvolvimentoceepru-cloud) <sub>&#64;desenvolvimentoceepru-cloud</sub> | **0** | 1 | <sub>Guadalupe</sub> |
+| 166 | [Thierry Charlès](https://github.com/fractalyss) <sub>&#64;fractalyss</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 167 | [Frenchieman](https://github.com/frenchieman971) <sub>&#64;frenchieman971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 168 | [Jessica Ambron](https://github.com/g6k) <sub>&#64;g6k</sub> | **0** | 1 | <sub>Le Gosier</sub> |
+| 169 | [GPMailbox](https://github.com/GPMailbox) <sub>&#64;GPMailbox</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 170 | [Jean-Louis JERSIER](https://github.com/janlwi971) <sub>&#64;janlwi971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 171 | [Karib link](https://github.com/kariblink971) <sub>&#64;kariblink971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 172 | [FAGOTIN Keryann](https://github.com/keryannfagotin2312-dot) <sub>&#64;keryannfagotin2312-dot</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 173 | [Khalil TABBAL](https://github.com/khalil-noviris) <sub>&#64;khalil-noviris</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 174 | [LIDICE ANTOINE](https://github.com/lilipn971) <sub>&#64;lilipn971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 175 | [Danquin](https://github.com/LisaD-971) <sub>&#64;LisaD-971</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 176 | [Loic PIERRE-ELIES](https://github.com/loicpe9) <sub>&#64;loicpe9</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 177 | [Machedouvan Concept](https://github.com/MACHEDOUVAN) <sub>&#64;MACHEDOUVAN</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
+| 178 | [Chathuant](https://github.com/Matrice971) <sub>&#64;Matrice971</sub> | **0** | 1 | <sub>guadeloupe</sub> |
 | 179 | [my atelier](https://github.com/mon-atelier) <sub>&#64;mon-atelier</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
 | 180 | [OhannaP](https://github.com/OhannaP) <sub>&#64;OhannaP</sub> | **0** | 1 | <sub>Guadeloupe</sub> |
 | 181 | [Patrice Borda](https://github.com/patriceborda) <sub>&#64;patriceborda</sub> | **0** | 1 | <sub>GUadeloupe</sub> |

@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/RamadhanAmizudin"><img src="https://avatars.githubusercontent.com/u/2631784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RamadhanAmizudin"><b>Ramadhan Amizudin</b></a><br><sub>&#64;RamadhanAmizudin</sub></td>
-<td align="right"><b>403</b></td>
+<td align="right"><b>404</b></td>
 <td align="right">55</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -325,22 +325,22 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/Kiyoraka"><img src="https://avatars.githubusercontent.com/u/94098971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kiyoraka"><b>Afif Maahi</b></a><br><sub>&#64;Kiyoraka</sub></td>
+<td align="right"><b>229</b></td>
+<td align="right">105</td>
+<td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/LeeSzeYuan"><img src="https://avatars.githubusercontent.com/u/55387911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeeSzeYuan"><b>Sze Yuan</b></a><br><sub>&#64;LeeSzeYuan</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">25</td>
 <td><sub>Skudai, Johor Bahru, Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
-<td><a href="https://github.com/Kiyoraka"><img src="https://avatars.githubusercontent.com/u/94098971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kiyoraka"><b>Afif Maahi</b></a><br><sub>&#64;Kiyoraka</sub></td>
-<td align="right"><b>228</b></td>
-<td align="right">104</td>
-<td><sub>Malaysia</sub></td>
-</tr>
-<tr>
 <td align="right">46</td>
 <td><a href="https://github.com/aditiapratama"><img src="https://avatars.githubusercontent.com/u/982553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aditiapratama"><b>Aditia A. Pratama</b></a><br><sub>&#64;aditiapratama</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">324</td>
 <td><sub>Cyberjaya, Malaysia</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

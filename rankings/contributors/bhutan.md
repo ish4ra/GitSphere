@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/imthatgin"><img src="https://avatars.githubusercontent.com/u/4886476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imthatgin"><b>gin</b></a><br><sub>&#64;imthatgin · 14 followers</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">74</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/tashi-iu"><img src="https://avatars.githubusercontent.com/u/25773716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tashi-iu"><b>Tashi Tobgay Dakpa</b></a><br><sub>&#64;tashi-iu · 35 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">62</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Ravigiri2022"><img src="https://avatars.githubusercontent.com/u/100563783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ravigiri2022"><b>Ravi Giri</b></a><br><sub>&#64;Ravigiri2022 · 3 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">60</td>
@@ -448,20 +457,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Puru54"><img src="https://avatars.githubusercontent.com/u/141397564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Puru54"><b>caffinecoder</b></a><br><sub>&#64;Puru54 · 14 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">37</td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/imthatgin"><img src="https://avatars.githubusercontent.com/u/4886476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imthatgin"><b>gin</b></a><br><sub>&#64;imthatgin · 14 followers</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">60</td>
-<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -503,6 +503,15 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/uhollica666"><img src="https://avatars.githubusercontent.com/u/75156337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uhollica666"><b>Ujwal Hollica Pradhan</b></a><br><sub>&#64;uhollica666 · 1 followers</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">59</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/nimaytenzin"><img src="https://avatars.githubusercontent.com/u/68313134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nimaytenzin"><b>nimaytenzin</b></a><br><sub>&#64;nimaytenzin · 6 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">58</td>
@@ -511,19 +520,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/sujanmongar"><img src="https://avatars.githubusercontent.com/u/43698290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sujanmongar"><b>Sujan Mongar</b></a><br><sub>&#64;sujanmongar · 3 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">61</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/uhollica666"><img src="https://avatars.githubusercontent.com/u/75156337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uhollica666"><b>Ujwal Hollica Pradhan</b></a><br><sub>&#64;uhollica666 · 1 followers</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">59</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

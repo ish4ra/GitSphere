@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/Giszmo"><img src="https://avatars.githubusercontent.com/u/96378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giszmo"><b>Leo Wandersleb</b></a><br><sub>&#64;Giszmo</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">98</td>
 <td><sub>Chile</sub></td>
 </tr>
@@ -381,16 +381,16 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/vizPilot"><img src="https://avatars.githubusercontent.com/u/66806243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vizPilot"><b>viZPilot</b></a><br><sub>&#64;vizPilot</sub></td>
+<td><a href="https://github.com/marcelog"><img src="https://avatars.githubusercontent.com/u/527356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelog"><b>Marcelo Gornstein</b></a><br><sub>&#64;marcelog</sub></td>
 <td align="right"><b>224</b></td>
-<td align="right">346</td>
+<td align="right">103</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/marcelog"><img src="https://avatars.githubusercontent.com/u/527356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelog"><b>Marcelo Gornstein</b></a><br><sub>&#64;marcelog</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">103</td>
+<td><a href="https://github.com/vizPilot"><img src="https://avatars.githubusercontent.com/u/66806243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vizPilot"><b>viZPilot</b></a><br><sub>&#64;vizPilot</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">346</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/EstebanFuentealba"><img src="https://avatars.githubusercontent.com/u/442927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EstebanFuentealba"><b>Esteban Fuentealba</b></a><br><sub>&#64;EstebanFuentealba</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>220</b></td>
 <td align="right">208</td>
 <td><sub>Talcahuano, Chile</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

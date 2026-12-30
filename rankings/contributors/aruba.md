@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/heavenaruba"><img src="https://avatars.githubusercontent.com/u/163279880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heavenaruba"><b>Heaven Massage Aruba</b></a><br><sub>&#64;heavenaruba · 0 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">26</td>
+<td align="right"><b>31</b></td>
+<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

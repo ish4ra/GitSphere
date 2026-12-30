@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/michsethowusu"><img src="https://avatars.githubusercontent.com/u/200200197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michsethowusu"><b>Mich-Seth Owusu</b></a><br><sub>&#64;michsethowusu · 48 followers</sub></td>
-<td align="right"><b>2,931</b></td>
-<td align="right">2,699</td>
-<td align="right">138</td>
+<td align="right"><b>2,962</b></td>
+<td align="right">2,726</td>
+<td align="right">142</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -188,20 +188,20 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/martin-codex3"><img src="https://avatars.githubusercontent.com/u/221571222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martin-codex3"><b>Martin Silungwe</b></a><br><sub>&#64;martin-codex3 · 0 followers</sub></td>
+<td align="right"><b>825</b></td>
+<td align="right">821</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/tonymphomilanzi"><img src="https://avatars.githubusercontent.com/u/113247305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonymphomilanzi"><b>Tony Milanzi</b></a><br><sub>&#64;tonymphomilanzi · 0 followers</sub></td>
 <td align="right"><b>804</b></td>
 <td align="right">760</td>
 <td align="right">26</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/martin-codex3"><img src="https://avatars.githubusercontent.com/u/221571222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martin-codex3"><b>Martin Silungwe</b></a><br><sub>&#64;martin-codex3 · 0 followers</sub></td>
-<td align="right"><b>754</b></td>
-<td align="right">750</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsaacKalambo22"><b>Isaac Kalambo</b></a><br><sub>&#64;IsaacKalambo22 · 237 followers</sub></td>
+<td><a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsaacKalambo22"><b>Isaac Kalambo</b></a><br><sub>&#64;IsaacKalambo22 · 236 followers</sub></td>
 <td align="right"><b>694</b></td>
 <td align="right">688</td>
 <td align="right">0</td>
@@ -1796,7 +1796,7 @@
 | 6 | [Alexmwalec](https://github.com/alexmwalec) <sub>&#64;alexmwalec</sub> | **161** | #18 |
 | 7 | [Medson Kasese](https://github.com/MedsonKasese) <sub>&#64;MedsonKasese</sub> | **156** | #13 |
 | 8 | [Daniel Justin](https://github.com/uniquedj95) <sub>&#64;uniquedj95</sub> | **148** | #16 |
-| 9 | [Mich-Seth Owusu](https://github.com/michsethowusu) <sub>&#64;michsethowusu</sub> | **138** | #3 |
+| 9 | [Mich-Seth Owusu](https://github.com/michsethowusu) <sub>&#64;michsethowusu</sub> | **142** | #3 |
 | 10 | [Wakisa](https://github.com/Wakisa) <sub>&#64;Wakisa</sub> | **137** | #32 |
 
 </details>

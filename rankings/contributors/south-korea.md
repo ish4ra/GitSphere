@@ -873,11 +873,11 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/pmh-only"><img src="https://avatars.githubusercontent.com/u/39158228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmh-only"><b>Minhyeok Park</b></a><br><sub>&#64;pmh-only · 234 followers</sub></td>
-<td align="right"><b>3,798</b></td>
-<td align="right">3,678</td>
-<td align="right">34</td>
-<td align="right">40</td>
-<td align="right">7</td>
+<td align="right"><b>3,835</b></td>
+<td align="right">3,691</td>
+<td align="right">46</td>
+<td align="right">49</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -1271,10 +1271,10 @@
 | 427 | [Jang Haemin](https://github.com/jhaemin) <sub>&#64;jhaemin</sub> | **496** | 494 | 0 | 0 | 0 |
 | 428 | [Kim Jong Won](https://github.com/Dobuzi) <sub>&#64;Dobuzi</sub> | **496** | 453 | 23 | 1 | 0 |
 | 429 | [Covenant](https://github.com/KoEonYack) <sub>&#64;KoEonYack</sub> | **489** | 420 | 3 | 65 | 0 |
-| 430 | [Youngbin Han](https://github.com/sukso96100) <sub>&#64;sukso96100</sub> | **487** | 443 | 7 | 11 | 23 |
-| 431 | [Chanwoo Lee](https://github.com/lcw3176) <sub>&#64;lcw3176</sub> | **484** | 390 | 92 | 0 | 1 |
-| 432 | [seongbin](https://github.com/seongbin9786) <sub>&#64;seongbin9786</sub> | **480** | 299 | 120 | 0 | 45 |
-| 433 | [Hyun Woo Kim](https://github.com/khw11044) <sub>&#64;khw11044</sub> | **475** | 450 | 14 | 0 | 2 |
+| 430 | [Chanwoo Lee](https://github.com/lcw3176) <sub>&#64;lcw3176</sub> | **484** | 390 | 92 | 0 | 1 |
+| 431 | [seongbin](https://github.com/seongbin9786) <sub>&#64;seongbin9786</sub> | **480** | 299 | 120 | 0 | 45 |
+| 432 | [Hyun Woo Kim](https://github.com/khw11044) <sub>&#64;khw11044</sub> | **475** | 450 | 14 | 0 | 2 |
+| 433 | [Youngbin Han](https://github.com/sukso96100) <sub>&#64;sukso96100</sub> | **473** | 439 | 5 | 11 | 16 |
 | 434 | [JeongTae Park](https://github.com/pjt3591oo) <sub>&#64;pjt3591oo</sub> | **473** | 370 | 1 | 1 | 0 |
 | 435 | [Inkyu Oh](https://github.com/gomjellie) <sub>&#64;gomjellie</sub> | **471** | 455 | 6 | 3 | 1 |
 | 436 | [shiwoo.park](https://github.com/custardcream98) <sub>&#64;custardcream98</sub> | **470** | 448 | 18 | 0 | 0 |
@@ -1482,12 +1482,12 @@
 | 630 | [Jubilee.Yang](https://github.com/EunjuYang) <sub>&#64;EunjuYang</sub> | **216** | 8 | 121 | 44 | 25 |
 | 631 | [Maryal](https://github.com/woletee) <sub>&#64;woletee</sub> | **213** | 174 | 24 | 0 | 3 |
 | 632 | [Sion Kang](https://github.com/Yaminyam) <sub>&#64;Yaminyam</sub> | **213** | 67 | 89 | 4 | 44 |
-| 633 | [Jinkyou Son](https://github.com/nallwhy) <sub>&#64;nallwhy</sub> | **210** | 109 | 71 | 0 | 18 |
-| 634 | [니콜라스](https://github.com/serranoarevalo) <sub>&#64;serranoarevalo</sub> | **207** | 188 | 17 | 1 | 0 |
-| 635 | [BYUNGI](https://github.com/skt-t1-byungi) <sub>&#64;skt-t1-byungi</sub> | **207** | 175 | 29 | 0 | 0 |
-| 636 | [Kimchistan](https://github.com/codinghistorian) <sub>&#64;codinghistorian</sub> | **207** | 164 | 10 | 0 | 5 |
-| 637 | [Sungguk Cha](https://github.com/sunggukcha) <sub>&#64;sunggukcha</sub> | **207** | 56 | 76 | 0 | 0 |
-| 638 | [deadman](https://github.com/yeochul-jeon) <sub>&#64;yeochul-jeon</sub> | **205** | 104 | 2 | 0 | 7 |
+| 633 | [니콜라스](https://github.com/serranoarevalo) <sub>&#64;serranoarevalo</sub> | **207** | 188 | 17 | 1 | 0 |
+| 634 | [BYUNGI](https://github.com/skt-t1-byungi) <sub>&#64;skt-t1-byungi</sub> | **207** | 175 | 29 | 0 | 0 |
+| 635 | [Kimchistan](https://github.com/codinghistorian) <sub>&#64;codinghistorian</sub> | **207** | 164 | 10 | 0 | 5 |
+| 636 | [Sungguk Cha](https://github.com/sunggukcha) <sub>&#64;sunggukcha</sub> | **207** | 56 | 76 | 0 | 0 |
+| 637 | [deadman](https://github.com/yeochul-jeon) <sub>&#64;yeochul-jeon</sub> | **205** | 104 | 2 | 0 | 7 |
+| 638 | [Jinkyou Son](https://github.com/nallwhy) <sub>&#64;nallwhy</sub> | **205** | 102 | 72 | 0 | 18 |
 | 639 | [YEAHx4](https://github.com/5tarlight) <sub>&#64;5tarlight</sub> | **204** | 172 | 13 | 12 | 2 |
 | 640 | [Chuljin Lee](https://github.com/jaydenchuljinlee) <sub>&#64;jaydenchuljinlee</sub> | **204** | 168 | 33 | 0 | 0 |
 | 641 | [Pavel Osadchuk](https://github.com/xakpc) <sub>&#64;xakpc</sub> | **204** | 154 | 21 | 0 | 1 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,350 of 2,475 discovered developers (1,125 awaiting measurement).
+- **Measured:** 1,350 of 2,473 discovered developers (1,123 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

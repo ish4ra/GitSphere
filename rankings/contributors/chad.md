@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/black-roland"><img src="https://avatars.githubusercontent.com/u/1756198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/black-roland"><b>Black Roland</b></a><br><sub>&#64;black-roland · 61 followers</sub></td>
-<td align="right"><b>435</b></td>
-<td align="right">378</td>
+<td align="right"><b>443</b></td>
+<td align="right">385</td>
 <td align="right">11</td>
 <td align="right">1</td>
 <td align="right">38</td>
@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helionux"><b>Deoule-Allah Madjitoloum Heliodore</b></a><br><sub>&#64;Helionux · 216 followers</sub></td>
+<td><a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helionux"><b>Deoule-Allah Madjitoloum Heliodore</b></a><br><sub>&#64;Helionux · 217 followers</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">152</td>
 <td align="right">5</td>

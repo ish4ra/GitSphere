@@ -5,7 +5,7 @@
 "country": {"code":"SR","name":"Suriname","slug":"suriname"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":270,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":15,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":270,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":18,"terms":33,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjg4Mzg4MDM=","login":"ragnarok22","name":"Reinier Hernández","url":"https://github.com/ragnarok22","avatarUrl":"https://avatars.githubusercontent.com/u/8838803?s=80&v=4","followers":117,"publicRepos":137,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjExMDM1NTY4","login":"pawiromitchel","name":"Mitchel","url":"https://github.com/pawiromitchel","avatarUrl":"https://avatars.githubusercontent.com/u/11035568?s=80&v=4","followers":92,"publicRepos":146,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -133,7 +133,7 @@
   {"rank":124,"id":"MDQ6VXNlcjI1Mzg3NDgx","login":"surihost","name":"SuriHost","url":"https://github.com/surihost","avatarUrl":"https://avatars.githubusercontent.com/u/25387481?s=80&v=4","followers":1,"publicRepos":1,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":125,"id":"U_kgDOCkToCg","login":"vanish-vvm","name":"Vanish Gajadhar Sukul","url":"https://github.com/vanish-vvm","avatarUrl":"https://avatars.githubusercontent.com/u/172288010?s=80&v=4","followers":1,"publicRepos":1,"location":"Paramaribo, Suriname","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":126,"id":"U_kgDOCC0drg","login":"VirgAtm","name":null,"url":"https://github.com/VirgAtm","avatarUrl":"https://avatars.githubusercontent.com/u/137174446?s=80&v=4","followers":1,"publicRepos":1,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
-  {"rank":127,"id":"U_kgDOBmjh1A","login":"bombelman","name":"bombelman","url":"https://github.com/bombelman","avatarUrl":"https://avatars.githubusercontent.com/u/107536852?s=80&v=4","followers":1,"publicRepos":0,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
+  {"rank":127,"id":"U_kgDOBmjh1A","login":"bombelman","name":"bombelman","url":"https://github.com/bombelman","avatarUrl":"https://avatars.githubusercontent.com/u/107536852?s=80&v=4","followers":1,"publicRepos":0,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":128,"id":"MDQ6VXNlcjcwODQ4NjA1","login":"Jadon-Wolfgang","name":"Jadon Wolfgang","url":"https://github.com/Jadon-Wolfgang","avatarUrl":"https://avatars.githubusercontent.com/u/70848605?s=80&v=4","followers":1,"publicRepos":0,"location":"suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":129,"id":"MDQ6VXNlcjEwNTg5MzE5","login":"resvevo","name":"Ryan Soemodihardjo","url":"https://github.com/resvevo","avatarUrl":"https://avatars.githubusercontent.com/u/10589319?s=80&v=4","followers":1,"publicRepos":0,"location":"Suriname, South America","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":130,"id":"U_kgDOCEy36g","login":"SandrinaRamdhani","name":"Sandrina Ramdhani","url":"https://github.com/SandrinaRamdhani","avatarUrl":"https://avatars.githubusercontent.com/u/139245546?s=80&v=4","followers":1,"publicRepos":0,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -278,8 +278,8 @@
   {"rank":269,"id":"U_kgDOChOlhw","login":"WebDevDatasur","name":"Datasur Software Development","url":"https://github.com/WebDevDatasur","avatarUrl":"https://avatars.githubusercontent.com/u/169059719?s=80&v=4","followers":0,"publicRepos":0,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":270,"id":"U_kgDOBhUfng","login":"xiaofuse","name":"Merkhad Luigton","url":"https://github.com/xiaofuse","avatarUrl":"https://avatars.githubusercontent.com/u/102047646?s=80&v=4","followers":0,"publicRepos":0,"location":"Suriname, Paramaribo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "249ee454da22cf1e",
-"updatedAt": "2026-12-30T09:04:16.780Z",
+"contentHash": "b617565c20c7b2bc",
+"updatedAt": "2026-12-30T16:36:21.779Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2026-12-30T09:04:16.780Z"
+"generatedAt": "2026-12-30T16:36:21.779Z"
 }

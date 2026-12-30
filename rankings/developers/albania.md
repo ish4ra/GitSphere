@@ -1108,8 +1108,8 @@
 | 466 | [Danjel Frrokaj](https://github.com/danielfrrokaj) <sub>&#64;danielfrrokaj</sub> | **5** | 30 | <sub>Tirana, Albania</sub> |
 | 467 | [Yair Mahalalel](https://github.com/yair) <sub>&#64;yair</sub> | **5** | 29 | <sub>Tirana, Albania</sub> |
 | 468 | [Gabriel](https://github.com/GabrielKuka) <sub>&#64;GabrielKuka</sub> | **5** | 28 | <sub>Albania</sub> |
-| 469 | [Ervisa Cakaj](https://github.com/cakajervisa) <sub>&#64;cakajervisa</sub> | **5** | 26 | <sub>Tirana, Albania (Tiranë)</sub> |
-| 470 | [Xhoi Kabashi](https://github.com/xhoiKabashi) <sub>&#64;xhoiKabashi</sub> | **5** | 26 | <sub>Tirana, Albania</sub> |
+| 469 | [Xhoi Kabashi](https://github.com/xhoiKabashi) <sub>&#64;xhoiKabashi</sub> | **5** | 27 | <sub>Tirana, Albania</sub> |
+| 470 | [Ervisa Cakaj](https://github.com/cakajervisa) <sub>&#64;cakajervisa</sub> | **5** | 26 | <sub>Tirana, Albania (Tiranë)</sub> |
 | 471 | [Gerti Bajo](https://github.com/Gerti23) <sub>&#64;Gerti23</sub> | **5** | 22 | <sub>Albania</sub> |
 | 472 | [Geri Hoxha](https://github.com/geri-hoxha) <sub>&#64;geri-hoxha</sub> | **5** | 21 | <sub>Albania</sub> |
 | 473 | [Gerti](https://github.com/GertKadiu) <sub>&#64;GertKadiu</sub> | **5** | 21 | <sub>Albania, Tirana</sub> |

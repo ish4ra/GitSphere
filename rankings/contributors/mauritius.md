@@ -404,6 +404,15 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/Lekraj-Busawah-UP"><img src="https://avatars.githubusercontent.com/u/102207516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lekraj-Busawah-UP"><b>Lekraj Coowarsingh Busawah</b></a><br><sub>&#64;Lekraj-Busawah-UP · 0 followers</sub></td>
+<td align="right"><b>425</b></td>
+<td align="right">399</td>
+<td align="right">24</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/alcaeus"><img src="https://avatars.githubusercontent.com/u/383198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alcaeus"><b>Andreas Braun</b></a><br><sub>&#64;alcaeus · 312 followers</sub></td>
 <td align="right"><b>425</b></td>
 <td align="right">110</td>
@@ -412,20 +421,11 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Barts78"><img src="https://avatars.githubusercontent.com/u/108190547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Barts78"><b>Phil Barter</b></a><br><sub>&#64;Barts78 · 3 followers</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">411</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/Lekraj-Busawah-UP"><img src="https://avatars.githubusercontent.com/u/102207516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lekraj-Busawah-UP"><b>Lekraj Coowarsingh Busawah</b></a><br><sub>&#64;Lekraj-Busawah-UP · 0 followers</sub></td>
-<td align="right"><b>419</b></td>
-<td align="right">393</td>
-<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1522,7 +1522,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Asvin Balloo](https://github.com/asvinb) <sub>&#64;asvinb</sub> | **364** | #7 |
-| 🥈 | [Andreas Braun](https://github.com/alcaeus) <sub>&#64;alcaeus</sub> | **160** | #43 |
+| 🥈 | [Andreas Braun](https://github.com/alcaeus) <sub>&#64;alcaeus</sub> | **160** | #44 |
 | 🥉 | [Atish Joottun](https://github.com/JoottunAtish) <sub>&#64;JoottunAtish</sub> | **77** | #16 |
 | 4 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **68** | #3 |
 | 5 | [Pranav Seewoodharry](https://github.com/PranavSeew) <sub>&#64;PranavSeew</sub> | **53** | #49 |

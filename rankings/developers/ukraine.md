@@ -810,16 +810,16 @@
 | 176 | [Victor Melnik](https://github.com/aNNiMON) <sub>&#64;aNNiMON</sub> | **230** | 29 | <sub>Ukraine</sub> |
 | 177 | [Stanislav Maksimov](https://github.com/stanislav0412) <sub>&#64;stanislav0412</sub> | **230** | 11 | <sub>Kharkiv, 61171, Ukraine</sub> |
 | 178 | [Artem Havriushov](https://github.com/thehavre) <sub>&#64;thehavre</sub> | **229** | 1 | <sub>Dnipro, Ukraine</sub> |
-| 179 | [Anton Moldovan](https://github.com/AntyaDev) <sub>&#64;AntyaDev</sub> | **227** | 33 | <sub>Ukraine, Kyiv</sub> |
-| 180 | [Dmytro Sladkevych](https://github.com/DmytroGio) <sub>&#64;DmytroGio</sub> | **227** | 9 | <sub>Kyiv</sub> |
-| 181 | [Artur](https://github.com/arturovt) <sub>&#64;arturovt</sub> | **226** | 31 | <sub>Ukraine, Kharkiv</sub> |
-| 182 | [Demi Murych](https://github.com/demimurych) <sub>&#64;demimurych</sub> | **226** | 3 | <sub>Ukraine</sub> |
-| 183 | [Yevhen Terentiev](https://github.com/trntv) <sub>&#64;trntv</sub> | **225** | 50 | <sub>Kyiv, Ukraine</sub> |
+| 179 | [Dmytro Sladkevych](https://github.com/DmytroGio) <sub>&#64;DmytroGio</sub> | **228** | 9 | <sub>Kyiv</sub> |
+| 180 | [Anton Moldovan](https://github.com/AntyaDev) <sub>&#64;AntyaDev</sub> | **227** | 33 | <sub>Ukraine, Kyiv</sub> |
+| 181 | [Demi Murych](https://github.com/demimurych) <sub>&#64;demimurych</sub> | **226** | 3 | <sub>Ukraine</sub> |
+| 182 | [Yevhen Terentiev](https://github.com/trntv) <sub>&#64;trntv</sub> | **225** | 50 | <sub>Kyiv, Ukraine</sub> |
+| 183 | [Artur](https://github.com/arturovt) <sub>&#64;arturovt</sub> | **225** | 31 | <sub>Ukraine, Kharkiv</sub> |
 | 184 | [Sergiy Dvodnenko](https://github.com/srg320) <sub>&#64;srg320</sub> | **224** | 15 | <sub>Ukraine</sub> |
 | 185 | [Diablo](https://github.com/progzone122) <sub>&#64;progzone122</sub> | **223** | 152 | <sub>Ukraine</sub> |
 | 186 | [Dmytro Chaplynskyi](https://github.com/dchaplinsky) <sub>&#64;dchaplinsky</sub> | **221** | 95 | <sub>Ukraine</sub> |
-| 187 | [Irina](https://github.com/satenmasha) <sub>&#64;satenmasha</sub> | **221** | 6 | <sub>Ukraine</sub> |
-| 188 | [Джон, просто Джон](https://github.com/sudodoki) <sub>&#64;sudodoki</sub> | **220** | 105 | <sub>Kyiv, Ukraine</sub> |
+| 187 | [Джон, просто Джон](https://github.com/sudodoki) <sub>&#64;sudodoki</sub> | **220** | 105 | <sub>Kyiv, Ukraine</sub> |
+| 188 | [Irina](https://github.com/satenmasha) <sub>&#64;satenmasha</sub> | **220** | 6 | <sub>Ukraine</sub> |
 | 189 | [Serhii Prokhorenko](https://github.com/vandroiy2013) <sub>&#64;vandroiy2013</sub> | **220** | 0 | <sub>Ukraine, Dnipro</sub> |
 | 190 | [Alexey Samoshkin](https://github.com/samoshkin) <sub>&#64;samoshkin</sub> | **219** | 25 | <sub>Ukraine, Kharkiv</sub> |
 | 191 | [Serhii Butenko](https://github.com/serejahh) <sub>&#64;serejahh</sub> | **219** | 3 | <sub>Ukraine, Kyiv</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

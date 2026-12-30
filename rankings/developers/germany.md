@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sharkdp"><img src="https://avatars.githubusercontent.com/u/4209276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharkdp"><b>David Peter</b></a><br><sub>&#64;sharkdp</sub></td>
-<td align="right"><b>8,639</b></td>
+<td align="right"><b>8,638</b></td>
 <td align="right">124</td>
 <td><sub>Stuttgart, Germany</sub></td>
 </tr>
@@ -774,7 +774,7 @@
 | 140 | [Jonathan Müller](https://github.com/foonathan) <sub>&#64;foonathan</sub> | **1,650** | 18 | <sub>Aachen, Germany</sub> |
 | 141 | [V Körbes](https://github.com/vkorbes) <sub>&#64;vkorbes</sub> | **1,643** | 9 | <sub>🇩🇪</sub> |
 | 142 | [Christian Schwinne](https://github.com/Aircoookie) <sub>&#64;Aircoookie</sub> | **1,628** | 35 | <sub>Germany</sub> |
-| 143 | [HANCORE](https://github.com/HANCORE-linux) <sub>&#64;HANCORE-linux</sub> | **1,587** | 50 | <sub>Germany</sub> |
+| 143 | [HANCORE](https://github.com/HANCORE-linux) <sub>&#64;HANCORE-linux</sub> | **1,589** | 50 | <sub>Germany</sub> |
 | 144 | [Mahipal](https://github.com/mukul975) <sub>&#64;mukul975</sub> | **1,577** | 35 | <sub>Berlin</sub> |
 | 145 | [Linus Henze](https://github.com/LinusHenze) <sub>&#64;LinusHenze</sub> | **1,568** | 12 | <sub>Germany</sub> |
 | 146 | [Daniel Mendler](https://github.com/minad) <sub>&#64;minad</sub> | **1,567** | 175 | <sub>Germany</sub> |
@@ -817,7 +817,7 @@
 | 183 | [Tiger Abrodi](https://github.com/tigerabrodi) <sub>&#64;tigerabrodi</sub> | **1,303** | 339 | <sub>Germany</sub> |
 | 184 | [Chong Guo](https://github.com/Armour) <sub>&#64;Armour</sub> | **1,300** | 111 | <sub>Munich</sub> |
 | 185 | [Gregor Aisch](https://github.com/gka) <sub>&#64;gka</sub> | **1,289** | 44 | <sub>Berlin</sub> |
-| 186 | [Kashif Rasul](https://github.com/kashif) <sub>&#64;kashif</sub> | **1,287** | 302 | <sub>Berlin, Germany</sub> |
+| 186 | [Kashif Rasul](https://github.com/kashif) <sub>&#64;kashif</sub> | **1,288** | 302 | <sub>Berlin, Germany</sub> |
 | 187 | [Pedro Massango](https://github.com/pedromassango) <sub>&#64;pedromassango</sub> | **1,280** | 217 | <sub>Berlin</sub> |
 | 188 | [Kosh Alsirjani](https://github.com/k0shk0sh) <sub>&#64;k0shk0sh</sub> | **1,276** | 149 | <sub>Dresden, Germany</sub> |
 | 189 | [phiresky](https://github.com/phiresky) <sub>&#64;phiresky</sub> | **1,274** | 219 | <sub>Germany</sub> |
@@ -1153,9 +1153,9 @@
 | 503 | [Ivan Franchin](https://github.com/ivangfr) <sub>&#64;ivangfr</sub> | **610** | 67 | <sub>Berlin, Germany</sub> |
 | 504 | [Christian Kaisermann](https://github.com/kaisermann) <sub>&#64;kaisermann</sub> | **608** | 97 | <sub>Berlin</sub> |
 | 505 | [Max Weber](https://github.com/md-weber) <sub>&#64;md-weber</sub> | **607** | 186 | <sub>Germany</sub> |
-| 506 | [Manash Kumar Mandal](https://github.com/manashmandal) <sub>&#64;manashmandal</sub> | **604** | 220 | <sub>Berlin, Germany</sub> |
-| 507 | [Kilian Schulte](https://github.com/schultek) <sub>&#64;schultek</sub> | **604** | 70 | <sub>Munich</sub> |
-| 508 | [John-Paul Bader](https://github.com/hukl) <sub>&#64;hukl</sub> | **604** | 34 | <sub>Berlin</sub> |
+| 506 | [Kilian Schulte](https://github.com/schultek) <sub>&#64;schultek</sub> | **604** | 70 | <sub>Munich</sub> |
+| 507 | [John-Paul Bader](https://github.com/hukl) <sub>&#64;hukl</sub> | **604** | 34 | <sub>Berlin</sub> |
+| 508 | [Manash Kumar Mandal](https://github.com/manashmandal) <sub>&#64;manashmandal</sub> | **603** | 220 | <sub>Berlin, Germany</sub> |
 | 509 | [Thomas Roth](https://github.com/nezza) <sub>&#64;nezza</sub> | **603** | 61 | <sub>Germany</sub> |
 | 510 | [Uday Hiwarale](https://github.com/thatisuday) <sub>&#64;thatisuday</sub> | **602** | 63 | <sub>Berlin, Germany</sub> |
 | 511 | [Serhii Potapov](https://github.com/greyblake) <sub>&#64;greyblake</sub> | **601** | 126 | <sub>Berlin</sub> |

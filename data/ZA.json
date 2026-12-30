@@ -5,7 +5,7 @@
 "country": {"code":"ZA","name":"South Africa","slug":"south-africa"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":360,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":146,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":360,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOS1HAYA","name":"loop-engineering","nameWithOwner":"cobusgreyling/loop-engineering","url":"https://github.com/cobusgreyling/loop-engineering","description":"Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani…","stars":11976,"forks":1594,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-06-09T06:28:20Z","pushedAt":"2026-12-29T19:53:12Z","archived":false,"owner":{"login":"cobusgreyling","name":"Cobus Greyling","type":"User","url":"https://github.com/cobusgreyling","location":"South Africa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxOTQ0MTU2","name":"lunr.js","nameWithOwner":"olivernn/lunr.js","url":"https://github.com/olivernn/lunr.js","description":"A bit like Solr, but much smaller and not as bright","stars":9194,"forks":555,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2011-06-23T20:53:57Z","pushedAt":"2024-07-31T11:57:09Z","archived":false,"owner":{"login":"olivernn","name":"Oliver Nightingale","type":"User","url":"https://github.com/olivernn","location":"Cape Town","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyMzQ2OTkwMTU=","name":"xtra","nameWithOwner":"Restioson/xtra","url":"https://github.com/Restioson/xtra","description":"🎭 A tiny actor framework","stars":364,"forks":41,"primaryLanguage":"Rust","license":{"spdxId":"MPL-2.0"},"createdAt":"2020-01-18T07:37:11Z","pushedAt":"2024-11-16T12:06:10Z","archived":false,"owner":{"login":"Restioson","name":"Restioson","type":"User","url":"https://github.com/Restioson","location":"South Africa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDOI1lzLQ","name":"UltimateStarterKit","nameWithOwner":"hfjooste/UltimateStarterKit","url":"https://github.com/hfjooste/UltimateStarterKit","description":"The Ultimate Starter Kit plugin to speed up development of Unreal Engine games","stars":360,"forks":31,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2023-01-25T06:16:45Z","pushedAt":"2024-11-20T16:08:33Z","archived":false,"owner":{"login":"hfjooste","name":"Henry Jooste","type":"User","url":"https://github.com/hfjooste","location":"South Africa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "f93061a9db6acb02",
-"updatedAt": "2026-12-30T15:52:30.746Z",
+"contentHash": "c17c69ed3b9fa689",
+"updatedAt": "2026-12-30T16:36:21.779Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-30T15:52:30.746Z"
+"generatedAt": "2026-12-30T16:36:21.779Z"
 }

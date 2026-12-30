@@ -297,10 +297,10 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/recursion128"><img src="https://avatars.githubusercontent.com/u/19411771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/recursion128"><b>DDDDOGE</b></a><br><sub>&#64;recursion128 · 32 followers</sub></td>
-<td align="right"><b>953</b></td>
-<td align="right">601</td>
-<td align="right">322</td>
-<td align="right">29</td>
+<td align="right"><b>955</b></td>
+<td align="right">602</td>
+<td align="right">318</td>
+<td align="right">34</td>
 <td align="right">0</td>
 </tr>
 <tr>

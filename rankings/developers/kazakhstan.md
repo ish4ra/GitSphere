@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/henrypp"><img src="https://avatars.githubusercontent.com/u/3902025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henrypp"><b>henrypp</b></a><br><sub>&#64;henrypp</sub></td>
-<td align="right"><b>1,994</b></td>
+<td align="right"><b>1,995</b></td>
 <td align="right">19</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/sergejsulepov"><img src="https://avatars.githubusercontent.com/u/117307417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergejsulepov"><b>Shulep</b></a><br><sub>&#64;sergejsulepov</sub></td>
-<td align="right"><b>231</b></td>
+<td align="right"><b>230</b></td>
 <td align="right">10</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -811,9 +811,9 @@
 | 177 | [Bekbol Bolatov](https://github.com/bekbull) <sub>&#64;bekbull</sub> | **50** | 46 | <sub>Almaty, Kazakhstan</sub> |
 | 178 | [Dk](https://github.com/Oscardkyou) <sub>&#64;Oscardkyou</sub> | **50** | 37 | <sub>Almaty</sub> |
 | 179 | [kumardastan](https://github.com/kdastan) <sub>&#64;kdastan</sub> | **50** | 29 | <sub>Almaty, Kazakhstan</sub> |
-| 180 | [Altair Zhambyl](https://github.com/altairzhambyl) <sub>&#64;altairzhambyl</sub> | **49** | 88 | <sub>Almaty, Kazakhstan</sub> |
-| 181 | [Begenov Orazali](https://github.com/begenov) <sub>&#64;begenov</sub> | **49** | 44 | <sub>Astana, Kazakhstan</sub> |
-| 182 | [Kuanysh Beisembayev](https://github.com/kuanysh-beisembayev) <sub>&#64;kuanysh-beisembayev</sub> | **49** | 3 | <sub>Almaty, Kazakhstan</sub> |
+| 180 | [Begenov Orazali](https://github.com/begenov) <sub>&#64;begenov</sub> | **49** | 44 | <sub>Astana, Kazakhstan</sub> |
+| 181 | [Kuanysh Beisembayev](https://github.com/kuanysh-beisembayev) <sub>&#64;kuanysh-beisembayev</sub> | **49** | 3 | <sub>Almaty, Kazakhstan</sub> |
+| 182 | [Altair Zhambyl](https://github.com/altairzhambyl) <sub>&#64;altairzhambyl</sub> | **48** | 88 | <sub>Almaty, Kazakhstan</sub> |
 | 183 | [Miras Ibrayev](https://github.com/SsToRR) <sub>&#64;SsToRR</sub> | **48** | 24 | <sub>Almaty, Kazakhstan</sub> |
 | 184 | [Catherine Edelveis](https://github.com/des-felins) <sub>&#64;des-felins</sub> | **48** | 21 | <sub>Almaty, Kazakhstan</sub> |
 | 185 | [Alimzhan Amanov](https://github.com/simb4) <sub>&#64;simb4</sub> | **48** | 15 | <sub>Almaty</sub> |

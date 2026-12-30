@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/frankieramirez"><img src="https://avatars.githubusercontent.com/u/915310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankieramirez"><b>Frankie Ramirez</b></a><br><sub>&#64;frankieramirez · 7 followers</sub></td>
-<td align="right"><b>4,687</b></td>
-<td align="right">2,226</td>
-<td align="right">1,313</td>
+<td align="right"><b>4,738</b></td>
+<td align="right">2,275</td>
+<td align="right">1,315</td>
 <td align="right">39</td>
 <td align="right">1,098</td>
 </tr>
@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/wajidmanzoor"><img src="https://avatars.githubusercontent.com/u/59826773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wajidmanzoor"><b>wajid manzoor</b></a><br><sub>&#64;wajidmanzoor · 6 followers</sub></td>
-<td align="right"><b>302</b></td>
-<td align="right">253</td>
+<td align="right"><b>300</b></td>
+<td align="right">252</td>
 <td align="right">43</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -287,6 +287,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/benmcca"><img src="https://avatars.githubusercontent.com/u/43733611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benmcca"><b>Ben McCabe</b></a><br><sub>&#64;benmcca · 10 followers</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">156</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/dhruvesh131199"><img src="https://avatars.githubusercontent.com/u/46418145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhruvesh131199"><b>Dhruvesh Chauhan</b></a><br><sub>&#64;dhruvesh131199 · 0 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">132</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/RaMarWilson1"><img src="https://avatars.githubusercontent.com/u/150184976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaMarWilson1"><b>Ramar Neely Wilson</b></a><br><sub>&#64;RaMarWilson1 · 0 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">124</td>
@@ -304,7 +313,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/JoshCollis"><img src="https://avatars.githubusercontent.com/u/9379778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshCollis"><b>Josh Collis</b></a><br><sub>&#64;JoshCollis · 4 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">112</td>
@@ -313,7 +322,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/mrjaytv"><img src="https://avatars.githubusercontent.com/u/95326008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrjaytv"><b>Jacob TV</b></a><br><sub>&#64;mrjaytv · 1 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">140</td>
@@ -322,20 +331,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Patels711"><img src="https://avatars.githubusercontent.com/u/216420359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patels711"><b>Sahya Patel</b></a><br><sub>&#64;Patels711 · 0 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">135</td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/benmcca"><img src="https://avatars.githubusercontent.com/u/43733611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benmcca"><b>Ben McCabe</b></a><br><sub>&#64;benmcca · 10 followers</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">130</td>
-<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1081,7 +1081,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,313** | #2 |
+| 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,315** | #2 |
 | 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **806** | #3 |
 | 🥉 | [AI Evolution Polska](https://github.com/aievolutionpl) <sub>&#64;aievolutionpl</sub> | **410** | #4 |
 | 4 | [Alan Johnson](https://github.com/acjay) <sub>&#64;acjay</sub> | **337** | #6 |

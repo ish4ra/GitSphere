@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Arison99"><img src="https://avatars.githubusercontent.com/u/154712868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arison99"><b>B. Arison</b></a><br><sub>&#64;Arison99</sub></td>
-<td align="right"><b>1,769</b></td>
+<td align="right"><b>1,770</b></td>
 <td align="right">72</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/uthumany"><img src="https://avatars.githubusercontent.com/u/129793568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uthumany"><b>Uthuman Moody</b></a><br><sub>&#64;uthumany</sub></td>
-<td align="right"><b>1,050</b></td>
+<td align="right"><b>1,049</b></td>
 <td align="right">157</td>
 <td><sub>uthuman 7H6P+H8, Kampala</sub></td>
 </tr>

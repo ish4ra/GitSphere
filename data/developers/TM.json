@@ -19,7 +19,7 @@
   {"rank":10,"id":"MDQ6VXNlcjg1NTYyMjgw","login":"resulshm","name":"Resul Shamuhammedov","url":"https://github.com/resulshm","avatarUrl":"https://avatars.githubusercontent.com/u/85562280?s=80&v=4","followers":92,"publicRepos":19,"location":"Ashgabat, Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
   {"rank":11,"id":"U_kgDOCd-9jQ","login":"hypergadam","name":"Gadam Jumayev","url":"https://github.com/hypergadam","avatarUrl":"https://avatars.githubusercontent.com/u/165657997?s=80&v=4","followers":89,"publicRepos":83,"location":"Ashgabat, Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":12,"id":"U_kgDOBqZAnw","login":"Atamyrat2005","name":"ᴀᴛᴀᴍʏʀᴀᴛ","url":"https://github.com/Atamyrat2005","avatarUrl":"https://avatars.githubusercontent.com/u/111558815?s=80&v=4","followers":89,"publicRepos":16,"location":"Ashgabat/Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
-  {"rank":13,"id":"MDQ6VXNlcjc2ODQ0ODE4","login":"richxcame","name":"Baygeldi Cholukov","url":"https://github.com/richxcame","avatarUrl":"https://avatars.githubusercontent.com/u/76844818?s=80&v=4","followers":86,"publicRepos":42,"location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
+  {"rank":13,"id":"MDQ6VXNlcjc2ODQ0ODE4","login":"richxcame","name":"Baygeldi Cholukov","url":"https://github.com/richxcame","avatarUrl":"https://avatars.githubusercontent.com/u/76844818?s=80&v=4","followers":86,"publicRepos":42,"location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":14,"id":"U_kgDOBhB8tg","login":"romanamangeldiev","name":"Roman Amangeldiev","url":"https://github.com/romanamangeldiev","avatarUrl":"https://avatars.githubusercontent.com/u/101743798?s=80&v=4","followers":81,"publicRepos":2,"location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":15,"id":"MDQ6VXNlcjU5NTY1Mjc3","login":"ArthurAtamuradov","name":"Artur Atamuradov","url":"https://github.com/ArthurAtamuradov","avatarUrl":"https://avatars.githubusercontent.com/u/59565277?s=80&v=4","followers":71,"publicRepos":25,"location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":16,"id":"MDQ6VXNlcjUzNDE3OTA2","login":"realmeylisdev","name":"Meylis","url":"https://github.com/realmeylisdev","avatarUrl":"https://avatars.githubusercontent.com/u/53417906?s=80&v=4","followers":70,"publicRepos":108,"location":"Ashgabat","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
@@ -800,8 +800,8 @@
   {"rank":791,"id":"U_kgDOCyuPGw","login":"yakynyol","name":"YakynYol","url":"https://github.com/yakynyol","avatarUrl":"https://avatars.githubusercontent.com/u/187404059?s=80&v=4","followers":0,"publicRepos":0,"location":"Ashgabat","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":792,"id":"MDQ6VXNlcjY4MTUxMDQx","login":"yazgeldi95","name":"Yazgeldi","url":"https://github.com/yazgeldi95","avatarUrl":"https://avatars.githubusercontent.com/u/68151041?s=80&v=4","followers":0,"publicRepos":0,"location":"Turkmenistan, Mary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "96b9178b73d30402",
-"updatedAt": "2026-12-30T15:08:43.157Z",
+"contentHash": "0eb887525f778326",
+"updatedAt": "2026-12-30T16:36:21.779Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T15:08:43.157Z"
+"generatedAt": "2026-12-30T16:36:21.779Z"
 }

@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/blackdevfeldy"><img src="https://avatars.githubusercontent.com/u/167622427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackdevfeldy"><b>TOHOYESSOU Feldy</b></a><br><sub>&#64;blackdevfeldy · 1 followers</sub></td>
-<td align="right"><b>12,612</b></td>
-<td align="right">12,609</td>
+<td align="right"><b>12,978</b></td>
+<td align="right">12,975</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -197,6 +197,15 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/delsDin"><img src="https://avatars.githubusercontent.com/u/139883455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delsDin"><b>Dels Marcel Dinla</b></a><br><sub>&#64;delsDin · 8 followers</sub></td>
+<td align="right"><b>1,186</b></td>
+<td align="right">817</td>
+<td align="right">214</td>
+<td align="right">19</td>
+<td align="right">109</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/SamuelSgn25"><img src="https://avatars.githubusercontent.com/u/207525062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamuelSgn25"><b>Samuel SOGLOHOUN</b></a><br><sub>&#64;SamuelSgn25 · 9 followers</sub></td>
 <td align="right"><b>1,173</b></td>
 <td align="right">1,132</td>
@@ -205,19 +214,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><a href="https://github.com/delsDin"><img src="https://avatars.githubusercontent.com/u/139883455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delsDin"><b>Dels Marcel Dinla</b></a><br><sub>&#64;delsDin · 8 followers</sub></td>
-<td align="right"><b>1,138</b></td>
-<td align="right">815</td>
-<td align="right">170</td>
-<td align="right">19</td>
-<td align="right">109</td>
-</tr>
-<tr>
 <td align="right">22</td>
 <td><a href="https://github.com/GBOHOUILI"><img src="https://avatars.githubusercontent.com/u/167648096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GBOHOUILI"><b>GBOHOUILI M. Eldo-Moréo</b></a><br><sub>&#64;GBOHOUILI · 1 followers</sub></td>
-<td align="right"><b>1,043</b></td>
-<td align="right">993</td>
+<td align="right"><b>1,050</b></td>
+<td align="right">1,000</td>
 <td align="right">32</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1874,10 +1874,10 @@
 | 4 | [ANIMASHAUN Michael](https://github.com/michael-on-code) <sub>&#64;michael-on-code</sub> | **262** | #16 |
 | 5 | [Amadou IBRAHIM](https://github.com/tigamadou) <sub>&#64;tigamadou</sub> | **261** | #9 |
 | 6 | [Octave BAHOUN-HOUTOUKPE](https://github.com/octavebahoun) <sub>&#64;octavebahoun</sub> | **235** | #8 |
-| 7 | [Raphael Avocegamou](https://github.com/Raphjacksun7) <sub>&#64;Raphjacksun7</sub> | **199** | #72 |
-| 8 | [Chilavert Ndah](https://github.com/99ch) <sub>&#64;99ch</sub> | **181** | #13 |
-| 9 | [Zardonis Jérémie ZITTI](https://github.com/jeremie0342) <sub>&#64;jeremie0342</sub> | **181** | #27 |
-| 10 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **170** | #21 |
+| 7 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **214** | #20 |
+| 8 | [Raphael Avocegamou](https://github.com/Raphjacksun7) <sub>&#64;Raphjacksun7</sub> | **199** | #72 |
+| 9 | [Chilavert Ndah](https://github.com/99ch) <sub>&#64;99ch</sub> | **181** | #13 |
+| 10 | [Zardonis Jérémie ZITTI](https://github.com/jeremie0342) <sub>&#64;jeremie0342</sub> | **181** | #27 |
 
 </details>
 
@@ -1890,7 +1890,7 @@
 | 🥈 | [LucidForge Africa](https://github.com/lucidforge-dev) <sub>&#64;lucidforge-dev</sub> | **151** | #149 |
 | 🥉 | [ANIMASHAUN Michael](https://github.com/michael-on-code) <sub>&#64;michael-on-code</sub> | **89** | #16 |
 | 4 | [Yoann yamd](https://github.com/yamdev07) <sub>&#64;yamdev07</sub> | **37** | #12 |
-| 5 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **19** | #21 |
+| 5 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **19** | #20 |
 | 6 | [bocovo](https://github.com/BOCOVO) <sub>&#64;BOCOVO</sub> | **17** | #645 |
 | 7 | [&#64;Ekim&#39;s](https://github.com/MikeCHOKKI) <sub>&#64;MikeCHOKKI</sub> | **16** | #30 |
 | 8 | [Samuel Akabassi](https://github.com/esofkesran) <sub>&#64;esofkesran</sub> | **14** | #114 |
@@ -1909,7 +1909,7 @@
 | 🥉 | [Arès GNIMAGNON](https://github.com/AresGn) <sub>&#64;AresGn</sub> | **167** | #91 |
 | 4 | [Lionel SISSO](https://github.com/1i0ne1) <sub>&#64;1i0ne1</sub> | **125** | #15 |
 | 5 | [Mangabo Kolawole](https://github.com/koladev32) <sub>&#64;koladev32</sub> | **112** | #42 |
-| 6 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **109** | #21 |
+| 6 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **109** | #20 |
 | 7 | [Godwin Meshach Goma GBEWEZOUN](https://github.com/meschack) <sub>&#64;meschack</sub> | **103** | #59 |
 | 8 | [Caleb KPOSSOU](https://github.com/Caleb20072) <sub>&#64;Caleb20072</sub> | **97** | #201 |
 | 9 | [&#64;Ekim&#39;s](https://github.com/MikeCHOKKI) <sub>&#64;MikeCHOKKI</sub> | **92** | #30 |

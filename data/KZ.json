@@ -5,7 +5,7 @@
 "country": {"code":"KZ","name":"Kazakhstan","slug":"kazakhstan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":206,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":95,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":17,"terms":144,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":206,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":95,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":17,"terms":144,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyODc1MTYzMg==","name":"linux-insides","nameWithOwner":"0xAX/linux-insides","url":"https://github.com/0xAX/linux-insides","description":"A book-in-progress about the Linux kernel and its insides.","stars":33851,"forks":3573,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2015-01-03T18:44:57Z","pushedAt":"2026-12-28T08:59:26Z","archived":false,"owner":{"login":"0xAX","name":"Alex Kuleshov","type":"User","url":"https://github.com/0xAX","location":"Kazakhstan, Astana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODA1ODcxMw==","name":"memreduct","nameWithOwner":"henrypp/memreduct","url":"https://github.com/henrypp/memreduct","description":"Lightweight real-time memory management application to monitor and clean system memory on your computer.","stars":11987,"forks":672,"primaryLanguage":"C","license":{"spdxId":"GPL-3.0"},"createdAt":"2014-12-15T22:12:13Z","pushedAt":"2026-12-28T18:23:16Z","archived":false,"owner":{"login":"henrypp","name":"henrypp","type":"User","url":"https://github.com/henrypp","location":"Almaty, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMTQ1NjMxMA==","name":"es6-transpiler","nameWithOwner":"termi/es6-transpiler","url":"https://github.com/termi/es6-transpiler","description":"Tomorrow's JavaScript syntax today","stars":215,"forks":14,"primaryLanguage":"JavaScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2013-07-16T18:01:09Z","pushedAt":"2015-07-19T10:54:16Z","archived":false,"owner":{"login":"termi","name":"Егор Халимоненко","type":"User","url":"https://github.com/termi","location":"Astana","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDOJXOEsg","name":"awesome_ai_for_programmers","nameWithOwner":"rodion-m/awesome_ai_for_programmers","url":"https://github.com/rodion-m/awesome_ai_for_programmers","description":"Сборник AI-инструментов, кейсов и всяких других полезностей для программистов","stars":206,"forks":21,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2023-04-15T15:51:16Z","pushedAt":"2024-08-26T12:46:49Z","archived":true,"owner":{"login":"rodion-m","name":"Rodion Mostovoi","type":"User","url":"https://github.com/rodion-m","location":"Almaty","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "62963a070025ac78",
-"updatedAt": "2026-12-30T15:52:30.746Z",
+"contentHash": "676a85f888d8a7bb",
+"updatedAt": "2026-12-30T16:36:21.779Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-30T15:52:30.746Z"
+"generatedAt": "2026-12-30T16:36:21.779Z"
 }

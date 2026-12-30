@@ -5,7 +5,7 @@
 "country": {"code":"VC","name":"St. Vincent & Grenadines","slug":"st-vincent-grenadines"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":43,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":31,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":43,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":34,"terms":34,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQyODM4OTM=","login":"karimcambridge","name":"Karim Cambridge","url":"https://github.com/karimcambridge","avatarUrl":"https://avatars.githubusercontent.com/u/4283893?s=80&v=4","followers":145,"publicRepos":45,"location":"Saint Vincent & the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"U_kgDOBxFB7w","login":"lihadaway","name":"Leslie","url":"https://github.com/lihadaway","avatarUrl":"https://avatars.githubusercontent.com/u/118571503?s=80&v=4","followers":16,"publicRepos":2,"location":"Saint Vincent and the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -51,8 +51,8 @@
   {"rank":42,"id":"U_kgDOEVLtwg","login":"StealthEX-crypto","name":"StealthEX","url":"https://github.com/StealthEX-crypto","avatarUrl":"https://avatars.githubusercontent.com/u/290647490?s=80&v=4","followers":0,"publicRepos":0,"location":"Kingstown, St. Vincent & Grenadines","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":43,"id":"U_kgDOEXVhqQ","login":"vintra-dev","name":"Vintra Development","url":"https://github.com/vintra-dev","avatarUrl":"https://avatars.githubusercontent.com/u/292905385?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Vincent and the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "655a25b452c76f53",
-"updatedAt": "2026-12-30T09:04:16.780Z",
+"contentHash": "b684dbcf2ac00b9f",
+"updatedAt": "2026-12-30T16:36:21.779Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2026-12-30T09:04:16.780Z"
+"generatedAt": "2026-12-30T16:36:21.779Z"
 }

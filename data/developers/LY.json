@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1326,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":108,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDODd6cqg","login":"tahaelfitouri","name":"Taha Mohamed Shawkat Elfitouri","url":"https://github.com/tahaelfitouri","avatarUrl":"https://avatars.githubusercontent.com/u/232692906?s=80&v=4","followers":227,"publicRepos":3,"location":"Tripoli, Libya","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
+  {"rank":1,"id":"U_kgDODd6cqg","login":"tahaelfitouri","name":"Taha Mohamed Shawkat Elfitouri","url":"https://github.com/tahaelfitouri","avatarUrl":"https://avatars.githubusercontent.com/u/232692906?s=80&v=4","followers":228,"publicRepos":3,"location":"Tripoli, Libya","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjcyMDYyMjE3","login":"absholi7ly","name":"Abdualhadi khalifa","url":"https://github.com/absholi7ly","avatarUrl":"https://avatars.githubusercontent.com/u/72062217?s=80&v=4","followers":135,"publicRepos":41,"location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":3,"id":"U_kgDOBYC4Pw","login":"badriyahaddad","name":"Badriya Haddad","url":"https://github.com/badriyahaddad","avatarUrl":"https://avatars.githubusercontent.com/u/92321855?s=80&v=4","followers":126,"publicRepos":24,"location":"Benghazi","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":4,"id":"U_kgDOCok5XA","login":"MohamedFarag6","name":"Mohamed Farag","url":"https://github.com/MohamedFarag6","avatarUrl":"https://avatars.githubusercontent.com/u/176765276?s=80&v=4","followers":120,"publicRepos":34,"location":"Benghazi, Libya","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -17,7 +17,7 @@
   {"rank":8,"id":"MDQ6VXNlcjQyOTcxMzEz","login":"Altaeb","name":"Abdelfattah Altaeb","url":"https://github.com/Altaeb","avatarUrl":"https://avatars.githubusercontent.com/u/42971313?s=80&v=4","followers":79,"publicRepos":101,"location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":9,"id":"MDQ6VXNlcjQ2NjQ2NTg0","login":"qw46478","name":"WZ_asaeh","url":"https://github.com/qw46478","avatarUrl":"https://avatars.githubusercontent.com/u/46646584?s=80&v=4","followers":78,"publicRepos":20,"location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":10,"id":"MDQ6VXNlcjYxMTU2Njgx","login":"boomeradhd","name":"Boomer","url":"https://github.com/boomeradhd","avatarUrl":"https://avatars.githubusercontent.com/u/61156681?s=80&v=4","followers":76,"publicRepos":4,"location":"Tripoli, Libya","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
-  {"rank":11,"id":"U_kgDOCtIdJw","login":"Nojaid-Ad","name":null,"url":"https://github.com/Nojaid-Ad","avatarUrl":"https://avatars.githubusercontent.com/u/181542183?s=80&v=4","followers":75,"publicRepos":25,"location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
+  {"rank":11,"id":"U_kgDOCtIdJw","login":"Nojaid-Ad","name":null,"url":"https://github.com/Nojaid-Ad","avatarUrl":"https://avatars.githubusercontent.com/u/181542183?s=80&v=4","followers":75,"publicRepos":25,"location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":12,"id":"U_kgDOCYW58g","login":"Monther-bug","name":"Monther","url":"https://github.com/Monther-bug","avatarUrl":"https://avatars.githubusercontent.com/u/159758834?s=80&v=4","followers":65,"publicRepos":59,"location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":13,"id":"MDQ6VXNlcjYwNjk5MzY0","login":"Abdullah-Arab","name":"Abdullah Arab","url":"https://github.com/Abdullah-Arab","avatarUrl":"https://avatars.githubusercontent.com/u/60699364?s=80&v=4","followers":65,"publicRepos":39,"location":"tripoli / libya","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
   {"rank":14,"id":"MDQ6VXNlcjU2NDQ0ODU5","login":"Mahamed-Belkheir","name":null,"url":"https://github.com/Mahamed-Belkheir","avatarUrl":"https://avatars.githubusercontent.com/u/56444859?s=80&v=4","followers":64,"publicRepos":78,"location":"Libya, Benghazi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjc2MTUyMzU5","login":"kaLf01","name":"Mohamed S. Khalef","url":"https://github.com/kaLf01","avatarUrl":"https://avatars.githubusercontent.com/u/76152359?s=80&v=4","followers":0,"publicRepos":3,"location":"Tripoli, Libya","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"U_kgDOBmpIfw","login":"kiiu201","name":"Al-moutasim Belah Alkoles","url":"https://github.com/kiiu201","avatarUrl":"https://avatars.githubusercontent.com/u/107628671?s=80&v=4","followers":0,"publicRepos":3,"location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "e224b9efe8f30dbd",
-"updatedAt": "2026-12-30T15:52:30.746Z",
+"contentHash": "68d059aef0693b56",
+"updatedAt": "2026-12-30T16:36:21.779Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T15:52:30.746Z"
+"generatedAt": "2026-12-30T16:36:21.779Z"
 }

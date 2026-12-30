@@ -360,9 +360,9 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/olivierdheur"><img src="https://avatars.githubusercontent.com/u/16079606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olivierdheur"><b>Oli</b></a><br><sub>&#64;olivierdheur · 0 followers</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">120</td>
-<td align="right">40</td>
+<td align="right"><b>167</b></td>
+<td align="right">123</td>
+<td align="right">42</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -684,8 +684,8 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/yunasch"><img src="https://avatars.githubusercontent.com/u/131686241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunasch"><b>Yuna</b></a><br><sub>&#64;yunasch · 1 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">38</td>
+<td align="right"><b>39</b></td>
+<td align="right">37</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

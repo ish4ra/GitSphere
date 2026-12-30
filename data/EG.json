@@ -5,7 +5,7 @@
 "country": {"code":"EG","name":"Egypt","slug":"egypt"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":599,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":106,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":599,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":106,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOM_t66Q","name":"Scrapling","nameWithOwner":"D4Vinci/Scrapling","url":"https://github.com/D4Vinci/Scrapling","description":"🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ…","stars":111002,"forks":11719,"primaryLanguage":"Python","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2024-10-13T20:29:53Z","pushedAt":"2026-12-26T16:04:24Z","archived":false,"owner":{"login":"D4Vinci","name":"Karim shoair","type":"User","url":"https://github.com/D4Vinci","location":"Egypt","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk0ODAxMDY3Nw==","name":"Sublist3r","nameWithOwner":"aboul3la/Sublist3r","url":"https://github.com/aboul3la/Sublist3r","description":"Fast subdomains enumeration tool for penetration testers","stars":11108,"forks":2204,"primaryLanguage":"Python","license":{"spdxId":"GPL-2.0"},"createdAt":"2015-12-15T00:55:25Z","pushedAt":"2024-08-02T00:00:30Z","archived":false,"owner":{"login":"aboul3la","name":"Ahmed Aboul-Ela","type":"User","url":"https://github.com/aboul3la","location":"Egypt","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMDAxMjkwNDM=","name":"vuse","nameWithOwner":"baianat/vuse","url":"https://github.com/baianat/vuse","description":"🚧 Build web pages with Vuse, the next-gen interactive page builder powered with Vue.js.","stars":603,"forks":135,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2017-08-12T17:58:16Z","pushedAt":"2022-12-08T17:16:07Z","archived":false,"owner":{"login":"baianat","name":"Baianat","type":"Organization","url":"https://github.com/baianat","location":"Egypt","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyOTc2MjM1","name":"rdflib.js","nameWithOwner":"linkeddata/rdflib.js","url":"https://github.com/linkeddata/rdflib.js","description":"Linked Data API for JavaScript","stars":599,"forks":148,"primaryLanguage":"HTML","license":{"spdxId":"NOASSERTION"},"createdAt":"2011-12-13T23:22:49Z","pushedAt":"2026-12-26T18:50:46Z","archived":false,"owner":{"login":"linkeddata","name":"Read-Write Linked Data","type":"Organization","url":"https://github.com/linkeddata","location":"MIT","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "cc574e61924b40ef",
-"updatedAt": "2026-12-30T15:52:30.746Z",
+"contentHash": "1cc679df2387af21",
+"updatedAt": "2026-12-30T16:36:21.779Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-30T15:52:30.746Z"
+"generatedAt": "2026-12-30T16:36:21.779Z"
 }

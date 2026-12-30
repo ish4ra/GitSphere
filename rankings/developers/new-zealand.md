@@ -753,12 +753,12 @@
 | 119 | [Cameron Hart](https://github.com/bitshifter) <sub>&#64;bitshifter</sub> | **225** | 48 | <sub>Wellington, New Zealand</sub> |
 | 120 | [Kesara Rathnayake](https://github.com/kesara) <sub>&#64;kesara</sub> | **224** | 140 | <sub>Wellington, New Zealand</sub> |
 | 121 | [Jeremy Cook](https://github.com/jeremycook123) <sub>&#64;jeremycook123</sub> | **224** | 124 | <sub>New Zealand</sub> |
-| 122 | [Brian Thorne](https://github.com/hardbyte) <sub>&#64;hardbyte</sub> | **221** | 106 | <sub>Christchurch, New Zealand</sub> |
-| 123 | [Chris Forbes](https://github.com/chrisforbes) <sub>&#64;chrisforbes</sub> | **221** | 83 | <sub>Wellington, New Zealand</sub> |
-| 124 | [Toby Tomkinson](https://github.com/ttom795) <sub>&#64;ttom795</sub> | **221** | 22 | <sub>Auckland, New Zealand</sub> |
+| 122 | [Toby Tomkinson](https://github.com/ttom795) <sub>&#64;ttom795</sub> | **223** | 22 | <sub>Auckland, New Zealand</sub> |
+| 123 | [Brian Thorne](https://github.com/hardbyte) <sub>&#64;hardbyte</sub> | **221** | 106 | <sub>Christchurch, New Zealand</sub> |
+| 124 | [Chris Forbes](https://github.com/chrisforbes) <sub>&#64;chrisforbes</sub> | **221** | 83 | <sub>Wellington, New Zealand</sub> |
 | 125 | [Michael Yin](https://github.com/layerssss) <sub>&#64;layerssss</sub> | **220** | 128 | <sub>Auckland, New Zealand</sub> |
-| 126 | [DoI](https://github.com/denandz) <sub>&#64;denandz</sub> | **220** | 31 | <sub>Auckland, New Zealand</sub> |
-| 127 | [Ben Burns](https://github.com/benjamincburns) <sub>&#64;benjamincburns</sub> | **219** | 107 | <sub>Christchurch, New Zealand</sub> |
+| 126 | [Ben Burns](https://github.com/benjamincburns) <sub>&#64;benjamincburns</sub> | **220** | 107 | <sub>Christchurch, New Zealand</sub> |
+| 127 | [DoI](https://github.com/denandz) <sub>&#64;denandz</sub> | **220** | 31 | <sub>Auckland, New Zealand</sub> |
 | 128 | [Anthony Blaom, PhD](https://github.com/ablaom) <sub>&#64;ablaom</sub> | **219** | 97 | <sub>Auckland</sub> |
 | 129 | [CyberFlame](https://github.com/CyberFlameGO) <sub>&#64;CyberFlameGO</sub> | **218** | 10,441 | <sub>Wellington, New Zealand</sub> |
 | 130 | [ShinChven ✨](https://github.com/ShinChven) <sub>&#64;ShinChven</sub> | **218** | 219 | <sub>Auckland, New Zealand</sub> |
@@ -855,9 +855,9 @@
 | 221 | [Emanuel Rabina](https://github.com/ultraq) <sub>&#64;ultraq</sub> | **138** | 65 | <sub>New Zealand</sub> |
 | 222 | [Simon Swain](https://github.com/simonswain) <sub>&#64;simonswain</sub> | **138** | 43 | <sub>New Zealand</sub> |
 | 223 | [Andrew Crump](https://github.com/acrmp) <sub>&#64;acrmp</sub> | **137** | 23 | <sub>New Zealand</sub> |
-| 224 | [Tony Li](https://github.com/crazytonyli) <sub>&#64;crazytonyli</sub> | **136** | 37 | <sub>Wellington, New Zealand</sub> |
-| 225 | [Jake Barnby](https://github.com/abnegate) <sub>&#64;abnegate</sub> | **135** | 99 | <sub>Tauranga, New Zealand</sub> |
-| 226 | [Scott McKendry](https://github.com/scottmckendry) <sub>&#64;scottmckendry</sub> | **135** | 81 | <sub>New Zealand</sub> |
+| 224 | [Scott McKendry](https://github.com/scottmckendry) <sub>&#64;scottmckendry</sub> | **136** | 81 | <sub>New Zealand</sub> |
+| 225 | [Tony Li](https://github.com/crazytonyli) <sub>&#64;crazytonyli</sub> | **136** | 37 | <sub>Wellington, New Zealand</sub> |
+| 226 | [Jake Barnby](https://github.com/abnegate) <sub>&#64;abnegate</sub> | **135** | 99 | <sub>Tauranga, New Zealand</sub> |
 | 227 | [David Winter](https://github.com/dwinter) <sub>&#64;dwinter</sub> | **135** | 72 | <sub>Wellington, New Zealand</sub> |
 | 228 | [Hady Osman](https://github.com/hadynz) <sub>&#64;hadynz</sub> | **135** | 68 | <sub>Auckland, New Zealand</sub> |
 | 229 | [Robert Kirkby](https://github.com/robertdkirkby) <sub>&#64;robertdkirkby</sub> | **135** | 48 | <sub>Wellington, New Zealand</sub> |
@@ -1397,7 +1397,7 @@
 | 747 | [Michael W](https://github.com/Synraw) <sub>&#64;Synraw</sub> | **45** | 7 | <sub>New Zealand</sub> |
 | 748 | [NZ COVID Tracer](https://github.com/nzcovidtracer-dev) <sub>&#64;nzcovidtracer-dev</sub> | **45** | 1 | <sub>Aotearoa, New Zealand</sub> |
 | 749 | [Jeremy Wells](https://github.com/jemmyw) <sub>&#64;jemmyw</sub> | **44** | 145 | <sub>Wellington, New Zealand</sub> |
-| 750 | [Richard Sentino](https://github.com/rixrix) <sub>&#64;rixrix</sub> | **44** | 129 | <sub>Auckland, New Zealand</sub> |
+| 750 | [Richard Sentino](https://github.com/rixrix) <sub>&#64;rixrix</sub> | **44** | 132 | <sub>Auckland, New Zealand</sub> |
 
 </details>
 

@@ -512,20 +512,20 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/ezzedinedev"><img src="https://avatars.githubusercontent.com/u/199388690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezzedinedev"><b>Gaël Wendbennedo Ezzedine KAFANDO</b></a><br><sub>&#64;ezzedinedev · 0 followers</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">208</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/elidpremier"><img src="https://avatars.githubusercontent.com/u/87931326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elidpremier"><b>Ido Elisée</b></a><br><sub>&#64;elidpremier · 1 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">188</td>
 <td align="right">15</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/ezzedinedev"><img src="https://avatars.githubusercontent.com/u/199388690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezzedinedev"><b>Gaël Wendbennedo Ezzedine KAFANDO</b></a><br><sub>&#64;ezzedinedev · 0 followers</sub></td>
-<td align="right"><b>214</b></td>
-<td align="right">206</td>
-<td align="right">1</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -873,8 +873,8 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/fanetech"><img src="https://avatars.githubusercontent.com/u/90654526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fanetech"><b>lougue franck</b></a><br><sub>&#64;fanetech · 4 followers</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">108</td>
+<td align="right"><b>122</b></td>
+<td align="right">111</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">0</td>

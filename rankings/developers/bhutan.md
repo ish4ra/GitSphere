@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/imthatgin"><img src="https://avatars.githubusercontent.com/u/4886476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imthatgin"><b>gin</b></a><br><sub>&#64;imthatgin</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>

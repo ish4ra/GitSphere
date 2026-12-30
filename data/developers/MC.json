@@ -269,9 +269,9 @@
   {"rank":260,"id":"MDQ6VXNlcjgxMTA1MjA2","login":"Tugarin888","name":null,"url":"https://github.com/Tugarin888","avatarUrl":"https://avatars.githubusercontent.com/u/81105206?s=80&v=4","followers":0,"publicRepos":1,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":261,"id":"U_kgDOCJpiWg","login":"ulyssefiorucci","name":"ulyssefiorucci","url":"https://github.com/ulyssefiorucci","avatarUrl":"https://avatars.githubusercontent.com/u/144335450?s=80&v=4","followers":0,"publicRepos":1,"location":"monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":262,"id":"U_kgDOBr-SUQ","login":"vy6x","name":"vy6x","url":"https://github.com/vy6x","avatarUrl":"https://avatars.githubusercontent.com/u/113218129?s=80&v=4","followers":0,"publicRepos":1,"location":"Monaco, Montecarlo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":263,"id":"U_kgDODAPLWA","login":"web3devworld","name":"Volta.Quest","url":"https://github.com/web3devworld","avatarUrl":"https://avatars.githubusercontent.com/u/201575256?s=80&v=4","followers":0,"publicRepos":1,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":263,"id":"U_kgDODAPLWA","login":"web3devworld","name":"Volta.Quest","url":"https://github.com/web3devworld","avatarUrl":"https://avatars.githubusercontent.com/u/201575256?s=80&v=4","followers":0,"publicRepos":1,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":264,"id":"MDQ6VXNlcjQzNjU2MTAx","login":"willydepro","name":"William DeProspo","url":"https://github.com/willydepro","avatarUrl":"https://avatars.githubusercontent.com/u/43656101?s=80&v=4","followers":0,"publicRepos":1,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
-  {"rank":265,"id":"U_kgDOCW5hig","login":"Yurik001","name":null,"url":"https://github.com/Yurik001","avatarUrl":"https://avatars.githubusercontent.com/u/158228874?s=80&v=4","followers":0,"publicRepos":1,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":265,"id":"U_kgDOCW5hig","login":"Yurik001","name":null,"url":"https://github.com/Yurik001","avatarUrl":"https://avatars.githubusercontent.com/u/158228874?s=80&v=4","followers":0,"publicRepos":1,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":266,"id":"MDQ6VXNlcjg0MDU4ODQy","login":"Zaqnn","name":null,"url":"https://github.com/Zaqnn","avatarUrl":"https://avatars.githubusercontent.com/u/84058842?s=80&v=4","followers":0,"publicRepos":1,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":267,"id":"U_kgDOET22dQ","login":"10342","name":null,"url":"https://github.com/10342","avatarUrl":"https://avatars.githubusercontent.com/u/289257077?s=80&v=4","followers":0,"publicRepos":0,"location":"Principality of Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":268,"id":"U_kgDOCK2diQ","login":"1337-Kara","name":"K A R A","url":"https://github.com/1337-Kara","avatarUrl":"https://avatars.githubusercontent.com/u/145595785?s=80&v=4","followers":0,"publicRepos":0,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -401,8 +401,8 @@
   {"rank":392,"id":"MDQ6VXNlcjI0OTQ1NjMz","login":"zagof","name":null,"url":"https://github.com/zagof","avatarUrl":"https://avatars.githubusercontent.com/u/24945633?s=80&v=4","followers":0,"publicRepos":0,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":393,"id":"U_kgDODMotOw","login":"Zecimia","name":"ZECIMIA","url":"https://github.com/Zecimia","avatarUrl":"https://avatars.githubusercontent.com/u/214576443?s=80&v=4","followers":0,"publicRepos":0,"location":"MONACO","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "b1d102c6ffcd42ec",
-"updatedAt": "2026-12-30T08:20:36.082Z",
+"contentHash": "8e33944382a3cc3a",
+"updatedAt": "2026-12-30T16:36:21.779Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2026-12-30T08:20:36.082Z"
+"generatedAt": "2026-12-30T16:36:21.779Z"
 }

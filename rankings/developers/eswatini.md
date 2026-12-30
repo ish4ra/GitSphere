@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../eswatini.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 380</sub> | <a href="../contributors/eswatini.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
+| <a href="../eswatini.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 380</sub> | <a href="../contributors/eswatini.md">🔥<br><sub>Contributors</sub><br><sub>🟡 155</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>380</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;853 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>380</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;854 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SZ.json">JSON</a>
 
 </div>
 
@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/nigeljohnson73"><img src="https://avatars.githubusercontent.com/u/6493525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nigeljohnson73"><b>Nigel Johnson</b></a><br><sub>&#64;nigeljohnson73</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">13</td>
+<td><sub>Malkerns, Swaziland</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/alexos01"><img src="https://avatars.githubusercontent.com/u/221900062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexos01"><b>Lwandile Dlamini</b></a><br><sub>&#64;alexos01</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>Eswatini</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/nigeljohnson73"><img src="https://avatars.githubusercontent.com/u/6493525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nigeljohnson73"><b>Nigel Johnson</b></a><br><sub>&#64;nigeljohnson73</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">12</td>
-<td><sub>Malkerns, Swaziland</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -757,131 +757,131 @@
 | 123 | [Codemonger](https://github.com/codemonger48) <sub>&#64;codemonger48</sub> | **1** | 1 | <sub>Manzini, Eswatini</sub> |
 | 124 | [Leko](https://github.com/Faneleko) <sub>&#64;Faneleko</sub> | **1** | 1 | <sub>Eswatini</sub> |
 | 125 | [Ncaba Matse](https://github.com/Ncabais) <sub>&#64;Ncabais</sub> | **1** | 1 | <sub>Matsapha, Eswatini</sub> |
-| 126 | [Celucolo Maseko](https://github.com/onesixm) <sub>&#64;onesixm</sub> | **1** | 1 | <sub>Swaziland</sub> |
-| 127 | [Swazi Jive AI](https://github.com/SwaziJiveAI) <sub>&#64;SwaziJiveAI</sub> | **1** | 1 | <sub>Eswatini</sub> |
-| 128 | [Thabiso Njoko](https://github.com/ThabisoNjokoD) <sub>&#64;ThabisoNjokoD</sub> | **1** | 1 | <sub>Mankayane, Eswatini</sub> |
-| 129 | [Mwana wa Katonda](https://github.com/twebz) <sub>&#64;twebz</sub> | **1** | 1 | <sub>Mbabane, Swaziland</sub> |
-| 130 | [Siphesihle](https://github.com/ChleNon) <sub>&#64;ChleNon</sub> | **1** | 0 | <sub>Manzini, Kingdom of Eswatini</sub> |
-| 131 | [Mcvillan](https://github.com/Mcvillan-Int) <sub>&#64;Mcvillan-Int</sub> | **1** | 0 | <sub>Eswatini</sub> |
-| 132 | [Mpendulo N Fakudze](https://github.com/mpendulo-codder) <sub>&#64;mpendulo-codder</sub> | **1** | 0 | <sub>Eswatini</sub> |
-| 133 | [Bongani A Dlamini](https://github.com/Mr-Alpheous) <sub>&#64;Mr-Alpheous</sub> | **1** | 0 | <sub>Manzini</sub> |
-| 134 | [UNIS](https://github.com/philatdlamini) <sub>&#64;philatdlamini</sub> | **1** | 0 | <sub>Swaziland</sub> |
-| 135 | [Bandag IT](https://github.com/swazibandag) <sub>&#64;swazibandag</sub> | **1** | 0 | <sub>Matsapha, Eswatini</sub> |
-| 136 | [Khaqan Khan Mian Tabish](https://github.com/Tabish1511) <sub>&#64;Tabish1511</sub> | **0** | 56 | <sub>Matsapha, Eswatini</sub> |
-| 137 | [Melusi Lazarus Gumbi](https://github.com/lazarus-gumbi) <sub>&#64;lazarus-gumbi</sub> | **0** | 46 | <sub>eSwatini</sub> |
-| 138 | [Mkhuleko Shongwe](https://github.com/mayibongweshongwe) <sub>&#64;mayibongweshongwe</sub> | **0** | 31 | <sub>Mbabane, Eswatini</sub> |
-| 139 | [Mbuso Machawe Shongwe](https://github.com/Machawe) <sub>&#64;Machawe</sub> | **0** | 23 | <sub>Eswatini</sub> |
-| 140 | [Sandilem10](https://github.com/Sandilem10) <sub>&#64;Sandilem10</sub> | **0** | 23 | <sub>Mbabane, Eswatini</sub> |
-| 141 | [Khayalethu Welcome Myeni](https://github.com/khayalethu-code) <sub>&#64;khayalethu-code</sub> | **0** | 21 | <sub>Swaziland</sub> |
-| 142 | [Lindani Masuku GKA](https://github.com/masukundani-png) <sub>&#64;masukundani-png</sub> | **0** | 20 | <sub>Eswatini</sub> |
-| 143 | [Siza Mndzawe](https://github.com/Sizasutfu) <sub>&#64;Sizasutfu</sub> | **0** | 19 | <sub>eswatini</sub> |
-| 144 | [Ricardo](https://github.com/mkhiwa) <sub>&#64;mkhiwa</sub> | **0** | 16 | <sub>Swaziland</sub> |
-| 145 | [Temalangeni Minenhle Dlamini](https://github.com/minenhledlamini12) <sub>&#64;minenhledlamini12</sub> | **0** | 15 | <sub>Manzini</sub> |
-| 146 | [Celumusa Thusi](https://github.com/celothusi) <sub>&#64;celothusi</sub> | **0** | 13 | <sub>Eswatini</sub> |
-| 147 | [HE CHENG](https://github.com/DavidHECHENG) <sub>&#64;DavidHECHENG</sub> | **0** | 13 | <sub>Eswatini</sub> |
-| 148 | [Ndzingane Lwandile](https://github.com/lwandilendzingane2598-art) <sub>&#64;lwandilendzingane2598-art</sub> | **0** | 13 | <sub>Checkers, Mbabane, Eswatini</sub> |
-| 149 | [Lunga Simelane](https://github.com/Lunga22) <sub>&#64;Lunga22</sub> | **0** | 12 | <sub>Mbabane, Eswatini</sub> |
-| 150 | [Siyabonga Msibi](https://github.com/msibi-ignitious) <sub>&#64;msibi-ignitious</sub> | **0** | 12 | <sub>Nhlangano, Eswatini</sub> |
-| 151 | [Khumalo Sindvo](https://github.com/Sindvokhumalo) <sub>&#64;Sindvokhumalo</sub> | **0** | 12 | <sub>Mbabane, Eswatini</sub> |
-| 152 | [Thando Masina](https://github.com/ThandoMasina) <sub>&#64;ThandoMasina</sub> | **0** | 12 | <sub>Eswatini</sub> |
-| 153 | [Chibueze Jude Chukwu](https://github.com/CJay-Chukwu) <sub>&#64;CJay-Chukwu</sub> | **0** | 11 | <sub>Eswatini</sub> |
-| 154 | [Sanele Maziya](https://github.com/sdmsoftdev) <sub>&#64;sdmsoftdev</sub> | **0** | 11 | <sub>Kingdom of eSwatini</sub> |
-| 155 | [Buhlebethu Mkhonta](https://github.com/Buhlebethu-Mkhonta) <sub>&#64;Buhlebethu-Mkhonta</sub> | **0** | 10 | <sub>Eswatini</sub> |
-| 156 | [Simangaliso Collin Mavuso](https://github.com/Collinsinc) <sub>&#64;Collinsinc</sub> | **0** | 10 | <sub>Eswatini</sub> |
-| 157 | [Themba Ezrome Dlamini](https://github.com/2025635) <sub>&#64;2025635</sub> | **0** | 9 | <sub>Eswatini</sub> |
-| 158 | [Thabo Zwane](https://github.com/jaydenzjaydot) <sub>&#64;jaydenzjaydot</sub> | **0** | 9 | <sub>Mbabane, Eswatini</sub> |
-| 159 | [Phiwokuhle Sdingo Kunene](https://github.com/Sdingo) <sub>&#64;Sdingo</sub> | **0** | 9 | <sub>Eswatini</sub> |
-| 160 | [anarhiangoodman](https://github.com/anarhiangoodman) <sub>&#64;anarhiangoodman</sub> | **0** | 8 | <sub>Eswatini (SZ)</sub> |
-| 161 | [Lungelo Mamba](https://github.com/Lungelo-cloud) <sub>&#64;Lungelo-cloud</sub> | **0** | 8 | <sub>Eswatini</sub> |
-| 162 | [Samkelisiwe Dlamini](https://github.com/Nonthle) <sub>&#64;Nonthle</sub> | **0** | 8 | <sub>Matsapha, Eswatini</sub> |
-| 163 | [Sibongumuzi Tsabedze &#124;Full-Stack Develo…](https://github.com/sibongumuzitsabedze-collab) <sub>&#64;sibongumuzitsabedze-collab</sub> | **0** | 8 | <sub>Manzini,Eswatini</sub> |
-| 164 | [Vusi](https://github.com/vusimb313) <sub>&#64;vusimb313</sub> | **0** | 8 | <sub>Mbabane, Eswatini</sub> |
-| 165 | [Joris Vandelanotte](https://github.com/jorisvdl) <sub>&#64;jorisvdl</sub> | **0** | 7 | <sub>Mbabane, Swaziland</sub> |
-| 166 | [Vuyolwethu dlamini](https://github.com/kings12344) <sub>&#64;kings12344</sub> | **0** | 7 | <sub>Swaziland</sub> |
-| 167 | [Nompumelelo Sithole](https://github.com/Nompumelelo-Sithole) <sub>&#64;Nompumelelo-Sithole</sub> | **0** | 7 | <sub>Manzini, Eswatini</sub> |
-| 168 | [nzimamaybongwe-sudo](https://github.com/nzimamaybongwe-sudo) <sub>&#64;nzimamaybongwe-sudo</sub> | **0** | 7 | <sub>Eswatini, Mbabane</sub> |
-| 169 | [Revertcoder](https://github.com/Revertcoder) <sub>&#64;Revertcoder</sub> | **0** | 7 | <sub>Eswatini</sub> |
-| 170 | [Siphelele Sanele Mndzebele](https://github.com/Elenas1178) <sub>&#64;Elenas1178</sub> | **0** | 6 | <sub>Eswatini</sub> |
-| 171 | [Fisokuhle Mthethwa](https://github.com/Fiso90) <sub>&#64;Fiso90</sub> | **0** | 6 | <sub>Eswatini</sub> |
-| 172 | [Njabulo Nkululeko Hlophe](https://github.com/Mabhengu77) <sub>&#64;Mabhengu77</sub> | **0** | 6 | <sub>Mbabane, Eswatini</sub> |
-| 173 | [Keshinro Uthman Babatunde](https://github.com/meekkeshi) <sub>&#64;meekkeshi</sub> | **0** | 6 | <sub>swaziland, manzini</sub> |
-| 174 | [Mfundo Dlamini](https://github.com/Mfundvo) <sub>&#64;Mfundvo</sub> | **0** | 6 | <sub>Swaziland</sub> |
-| 175 | [Mncedisi Masuku](https://github.com/mncediCm) <sub>&#64;mncediCm</sub> | **0** | 6 | <sub>Eswatini, Mbabane</sub> |
-| 176 | [NontoAnalytics](https://github.com/NONTOKOZO337) <sub>&#64;NONTOKOZO337</sub> | **0** | 6 | <sub>Mbabane, Eswatini</sub> |
-| 177 | [Sifundo Ginindza](https://github.com/Sifundo202003184) <sub>&#64;Sifundo202003184</sub> | **0** | 6 | <sub>Matsapha, Eswatini</sub> |
-| 178 | [troutsisaryoku](https://github.com/troutsisaryoku) <sub>&#64;troutsisaryoku</sub> | **0** | 6 | <sub>eSwatini (SZ)</sub> |
-| 179 | [domireknetankist](https://github.com/domireknetankist) <sub>&#64;domireknetankist</sub> | **0** | 5 | <sub>eSwatini (SZ)</sub> |
-| 180 | [Malumane Thembumenzi S](https://github.com/LumainTBS) <sub>&#64;LumainTBS</sub> | **0** | 5 | <sub>Mbabane, Eswatini</sub> |
-| 181 | [Celumusa Michael Mpimbili](https://github.com/Michaelcelosh) <sub>&#64;Michaelcelosh</sub> | **0** | 5 | <sub>Swaziland</sub> |
-| 182 | [Zoe](https://github.com/Rzegha) <sub>&#64;Rzegha</sub> | **0** | 5 | <sub>Bitch</sub> |
-| 183 | [sanekleepainkiller](https://github.com/sanekleepainkiller) <sub>&#64;sanekleepainkiller</sub> | **0** | 5 | <sub>Eswatini (SZ)</sub> |
-| 184 | [Wakhile Keiren Mavimbela](https://github.com/WakhileKeiren) <sub>&#64;WakhileKeiren</sub> | **0** | 5 | <sub>Mbabane , Eswatini</sub> |
-| 185 | [833AshPotatoQueer](https://github.com/833AshPotatoQueer) <sub>&#64;833AshPotatoQueer</sub> | **0** | 4 | <sub>Lobamba</sub> |
-| 186 | [Senzo Dlamini](https://github.com/dlaminiss) <sub>&#64;dlaminiss</sub> | **0** | 4 | <sub>Eswatini</sub> |
-| 187 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **0** | 4 | <sub>Eswatini</sub> |
-| 188 | [gutsyhearttoncon](https://github.com/gutsyhearttoncon) <sub>&#64;gutsyhearttoncon</sub> | **0** | 4 | <sub>eSwatini (SZ)</sub> |
-| 189 | [Mlandvo Thwala](https://github.com/iNshiva) <sub>&#64;iNshiva</sub> | **0** | 4 | <sub>Mbabane, Eswatini</sub> |
-| 190 | [Lindokuhle Magongo](https://github.com/LindMago) <sub>&#64;LindMago</sub> | **0** | 4 | <sub>Eswatini</sub> |
-| 191 | [Lungisani Manyatsi](https://github.com/lungisanimanyatsi0523-cyber) <sub>&#64;lungisanimanyatsi0523-cyber</sub> | **0** | 4 | <sub>Eswatini, Manzini</sub> |
-| 192 | [Letho](https://github.com/LuvKhe) <sub>&#64;LuvKhe</sub> | **0** | 4 | <sub>Eswatini</sub> |
-| 193 | [mazahakakoji](https://github.com/mazahakakoji) <sub>&#64;mazahakakoji</sub> | **0** | 4 | <sub>Eswatini (SZ)</sub> |
-| 194 | [Mlondi7689](https://github.com/mlondinmatsebula-droid) <sub>&#64;mlondinmatsebula-droid</sub> | **0** | 4 | <sub>Eswatini</sub> |
-| 195 | [Mthokozisi Ndlovu](https://github.com/mthoko123) <sub>&#64;mthoko123</sub> | **0** | 4 | <sub>Mbabane, Eswatini</sub> |
-| 196 | [Ncedo84](https://github.com/Ncedo84) <sub>&#64;Ncedo84</sub> | **0** | 4 | <sub>Swaziland</sub> |
-| 197 | [Nimrod Senzo Mdluli](https://github.com/Nimzas) <sub>&#64;Nimzas</sub> | **0** | 4 | <sub>Eswatini</sub> |
-| 198 | [Senkhosi Dlamini](https://github.com/Senkhosi) <sub>&#64;Senkhosi</sub> | **0** | 4 | <sub>Swaziland</sub> |
-| 199 | [Sharoon Nqobile Shoulder](https://github.com/SNShoulder) <sub>&#64;SNShoulder</sub> | **0** | 4 | <sub>Eswatini</sub> |
-| 200 | [Thembinkosi Kunene](https://github.com/thembinkosikunene) <sub>&#64;thembinkosikunene</sub> | **0** | 4 | <sub>Ezulwini, Eswatini</sub> |
-| 201 | [Kuyenzeka Nxumalo](https://github.com/ZwiTe918) <sub>&#64;ZwiTe918</sub> | **0** | 4 | <sub>eSwatini, Mbabane</sub> |
-| 202 | [Bhekisisa Dlamini](https://github.com/Bheki12) <sub>&#64;Bheki12</sub> | **0** | 3 | <sub>Eswatini</sub> |
-| 203 | [bhekisimza](https://github.com/bhekisimza) <sub>&#64;bhekisimza</sub> | **0** | 3 | <sub>Eswatini</sub> |
-| 204 | [Daisy](https://github.com/Daisymaryam) <sub>&#64;Daisymaryam</sub> | **0** | 3 | <sub>Swaziland</sub> |
-| 205 | [Sethu Tsabedze](https://github.com/DrSeth7) <sub>&#64;DrSeth7</sub> | **0** | 3 | <sub>Mbabane, Eswatini</sub> |
-| 206 | [Luyanda Masuku](https://github.com/Luyanda79) <sub>&#64;Luyanda79</sub> | **0** | 3 | <sub>ESwatini</sub> |
-| 207 | [Mlandvo Mabuza](https://github.com/mabuzamlandvo37-sketch) <sub>&#64;mabuzamlandvo37-sketch</sub> | **0** | 3 | <sub>Eswatini</sub> |
-| 208 | [Siphelele Tsabedze](https://github.com/MadamGlowSZ) <sub>&#64;MadamGlowSZ</sub> | **0** | 3 | <sub>Eswatini</sub> |
-| 209 | [Mduduzi](https://github.com/MduForCa) <sub>&#64;MduForCa</sub> | **0** | 3 | <sub>Eswatini</sub> |
-| 210 | [Lindani Dlamini](https://github.com/Mleendox) <sub>&#64;Mleendox</sub> | **0** | 3 | <sub>Swaziland</sub> |
-| 211 | [Mlindi Ntsikeni](https://github.com/MlindiTheEngineer) <sub>&#64;MlindiTheEngineer</sub> | **0** | 3 | <sub>Mbabane, eSwatini</sub> |
-| 212 | [Ntokozo Masuku](https://github.com/NtokozoNSM) <sub>&#64;NtokozoNSM</sub> | **0** | 3 | <sub>Eswatini</sub> |
-| 213 | [Phiwayinkosi Dlamini](https://github.com/PhiwayinkosiAsemahle) <sub>&#64;PhiwayinkosiAsemahle</sub> | **0** | 3 | <sub>Eswatini</sub> |
-| 214 | [Sandile Dlamini](https://github.com/sayaworld) <sub>&#64;sayaworld</sub> | **0** | 3 | <sub>Mbabane, Eswatini</sub> |
-| 215 | [Silo Qwabe](https://github.com/SiloQwabe) <sub>&#64;SiloQwabe</sub> | **0** | 3 | <sub>eSwatini</sub> |
-| 216 | [Poison](https://github.com/simangamahlalela2828-afk) <sub>&#64;simangamahlalela2828-afk</sub> | **0** | 3 | <sub>Eswatini, Mbabane</sub> |
-| 217 | [Thandayi](https://github.com/Thandayi) <sub>&#64;Thandayi</sub> | **0** | 3 | <sub>Manzini, Swaziland</sub> |
-| 218 | [kwandiletm](https://github.com/tkwanm) <sub>&#64;tkwanm</sub> | **0** | 3 | <sub>Mbabane, eSwatini</sub> |
-| 219 | [Vusumuzi Maseko](https://github.com/vusumuzi515) <sub>&#64;vusumuzi515</sub> | **0** | 3 | <sub>RSTP(ASIT)at eSwatini</sub> |
-| 220 | [&#64;DocReed](https://github.com/ZamoDoc) <sub>&#64;ZamoDoc</sub> | **0** | 3 | <sub>Mbabane Eswatini</sub> |
-| 221 | [Ricardo Alain Mordaunt](https://github.com/alainm21) <sub>&#64;alainm21</sub> | **0** | 2 | <sub>Eswatini</sub> |
-| 222 | [Messiah](https://github.com/ardiamamba) <sub>&#64;ardiamamba</sub> | **0** | 2 | <sub>Manzini, Eswatini</sub> |
-| 223 | [Smangaliso aubrey Simelane](https://github.com/Aubrey41) <sub>&#64;Aubrey41</sub> | **0** | 2 | <sub>Manzini,Matsapha</sub> |
-| 224 | [Bandile Nsibande](https://github.com/bandilegoje484-bit) <sub>&#64;bandilegoje484-bit</sub> | **0** | 2 | <sub>Mbabande,Eswatini</sub> |
-| 225 | [Nkhosibone Mbuyisa](https://github.com/bonaltd) <sub>&#64;bonaltd</sub> | **0** | 2 | <sub>Mbabane, eSwatini</sub> |
-| 226 | [Ciniso Msibi](https://github.com/Ciniso) <sub>&#64;Ciniso</sub> | **0** | 2 | <sub>Eswatini</sub> |
-| 227 | [Daniel Charlton](https://github.com/danielgcharlton) <sub>&#64;danielgcharlton</sub> | **0** | 2 | <sub>Mbabane, Eswatini</sub> |
-| 228 | [SAM TD Prime](https://github.com/emanyamboseinvestments-oss) <sub>&#64;emanyamboseinvestments-oss</sub> | **0** | 2 | <sub>Eswatini</sub> |
-| 229 | [Funiwe Nyawo](https://github.com/funiie) <sub>&#64;funiie</sub> | **0** | 2 | <sub>Mbabane, Swaziland</sub> |
-| 230 | [I3igI3uilder](https://github.com/I3igI3uilder) <sub>&#64;I3igI3uilder</sub> | **0** | 2 | <sub>Swaziland</sub> |
-| 231 | [Bongumusa Musa Mbuli](https://github.com/jordanbelfordmbuli) <sub>&#64;jordanbelfordmbuli</sub> | **0** | 2 | <sub>Swaziland, Mbabane at Lobamba</sub> |
-| 232 | [Simphiwe Senzo Khumalo](https://github.com/ksenzo939-ctrl) <sub>&#64;ksenzo939-ctrl</sub> | **0** | 2 | <sub>Eswatini</sub> |
-| 233 | [Kukhanya](https://github.com/kukhanya27) <sub>&#64;kukhanya27</sub> | **0** | 2 | <sub>Swaziland</sub> |
-| 234 | [Langazelwe Hlatshwako](https://github.com/Langazelwe) <sub>&#64;Langazelwe</sub> | **0** | 2 | <sub>Nhlangano, Swaziland</sub> |
-| 235 | [MiraTech Industries](https://github.com/Miratechindustries) <sub>&#64;Miratechindustries</sub> | **0** | 2 | <sub>Swaziland</sub> |
-| 236 | [Kwandile Mavuso](https://github.com/mkwandile) <sub>&#64;mkwandile</sub> | **0** | 2 | <sub>Mbabane, Eswatini</sub> |
-| 237 | [Mlamuli Khumalo](https://github.com/mlamuli21) <sub>&#64;mlamuli21</sub> | **0** | 2 | <sub>Eswatini, Manzini, Matsapha, Kw…</sub> |
-| 238 | [Vinny N](https://github.com/mnxumalo5) <sub>&#64;mnxumalo5</sub> | **0** | 2 | <sub>Eswatini, Mbabane</sub> |
-| 239 | [NOMPUMELELO SITHOLE](https://github.com/Mpumi-Mthiyane) <sub>&#64;Mpumi-Mthiyane</sub> | **0** | 2 | <sub>Manzini, Eswatini</sub> |
-| 240 | [Ndumiso Simelane](https://github.com/ndumiso485) <sub>&#64;ndumiso485</sub> | **0** | 2 | <sub>Eswatini</sub> |
-| 241 | [Willis Shabangu](https://github.com/nerdyit2023-source) <sub>&#64;nerdyit2023-source</sub> | **0** | 2 | <sub>Eswatini</sub> |
-| 242 | [Gift M. Dlamini](https://github.com/PMGift) <sub>&#64;PMGift</sub> | **0** | 2 | <sub>Manzini, Swaziland</sub> |
-| 243 | [projectsofvanille](https://github.com/projectsofvanille) <sub>&#64;projectsofvanille</sub> | **0** | 2 | <sub>bitch</sub> |
-| 244 | [Kazi Salimullah](https://github.com/Salimullah86) <sub>&#64;Salimullah86</sub> | **0** | 2 | <sub>Swaziland</sub> |
-| 245 | [Ntokozo Bhembe](https://github.com/skhakhane) <sub>&#64;skhakhane</sub> | **0** | 2 | <sub>Mbabane Swaziland</sub> |
-| 246 | [Sweetlittlestars](https://github.com/Sweetlittlestars) <sub>&#64;Sweetlittlestars</sub> | **0** | 2 | <sub>Eswatini</sub> |
-| 247 | [Njabulo Thandolwakhe Mavuso](https://github.com/thandoncele24-crypto) <sub>&#64;thandoncele24-crypto</sub> | **0** | 2 | <sub>Eswatini, Kwaluseni</sub> |
-| 248 | [Banele Thwala](https://github.com/Thwala-Banele) <sub>&#64;Thwala-Banele</sub> | **0** | 2 | <sub>Mbabane, Eswatini</sub> |
-| 249 | [stsela](https://github.com/tselasiphosethu495-sudo) <sub>&#64;tselasiphosethu495-sudo</sub> | **0** | 2 | <sub>Eswatini, Mbabane</sub> |
-| 250 | [Vusi Mbhamali](https://github.com/vusimb) <sub>&#64;vusimb</sub> | **0** | 2 | <sub>Swaziland</sub> |
+| 126 | [andile vilakati](https://github.com/Ndilez) <sub>&#64;Ndilez</sub> | **1** | 1 | <sub>Swaziland</sub> |
+| 127 | [Celucolo Maseko](https://github.com/onesixm) <sub>&#64;onesixm</sub> | **1** | 1 | <sub>Swaziland</sub> |
+| 128 | [Swazi Jive AI](https://github.com/SwaziJiveAI) <sub>&#64;SwaziJiveAI</sub> | **1** | 1 | <sub>Eswatini</sub> |
+| 129 | [Thabiso Njoko](https://github.com/ThabisoNjokoD) <sub>&#64;ThabisoNjokoD</sub> | **1** | 1 | <sub>Mankayane, Eswatini</sub> |
+| 130 | [Mwana wa Katonda](https://github.com/twebz) <sub>&#64;twebz</sub> | **1** | 1 | <sub>Mbabane, Swaziland</sub> |
+| 131 | [Siphesihle](https://github.com/ChleNon) <sub>&#64;ChleNon</sub> | **1** | 0 | <sub>Manzini, Kingdom of Eswatini</sub> |
+| 132 | [Mcvillan](https://github.com/Mcvillan-Int) <sub>&#64;Mcvillan-Int</sub> | **1** | 0 | <sub>Eswatini</sub> |
+| 133 | [Mpendulo N Fakudze](https://github.com/mpendulo-codder) <sub>&#64;mpendulo-codder</sub> | **1** | 0 | <sub>Eswatini</sub> |
+| 134 | [Bongani A Dlamini](https://github.com/Mr-Alpheous) <sub>&#64;Mr-Alpheous</sub> | **1** | 0 | <sub>Manzini</sub> |
+| 135 | [UNIS](https://github.com/philatdlamini) <sub>&#64;philatdlamini</sub> | **1** | 0 | <sub>Swaziland</sub> |
+| 136 | [Bandag IT](https://github.com/swazibandag) <sub>&#64;swazibandag</sub> | **1** | 0 | <sub>Matsapha, Eswatini</sub> |
+| 137 | [Khaqan Khan Mian Tabish](https://github.com/Tabish1511) <sub>&#64;Tabish1511</sub> | **0** | 56 | <sub>Matsapha, Eswatini</sub> |
+| 138 | [Melusi Lazarus Gumbi](https://github.com/lazarus-gumbi) <sub>&#64;lazarus-gumbi</sub> | **0** | 46 | <sub>eSwatini</sub> |
+| 139 | [Mkhuleko Shongwe](https://github.com/mayibongweshongwe) <sub>&#64;mayibongweshongwe</sub> | **0** | 31 | <sub>Mbabane, Eswatini</sub> |
+| 140 | [Mbuso Machawe Shongwe](https://github.com/Machawe) <sub>&#64;Machawe</sub> | **0** | 23 | <sub>Eswatini</sub> |
+| 141 | [Sandilem10](https://github.com/Sandilem10) <sub>&#64;Sandilem10</sub> | **0** | 23 | <sub>Mbabane, Eswatini</sub> |
+| 142 | [Khayalethu Welcome Myeni](https://github.com/khayalethu-code) <sub>&#64;khayalethu-code</sub> | **0** | 21 | <sub>Swaziland</sub> |
+| 143 | [Lindani Masuku GKA](https://github.com/masukundani-png) <sub>&#64;masukundani-png</sub> | **0** | 20 | <sub>Eswatini</sub> |
+| 144 | [Siza Mndzawe](https://github.com/Sizasutfu) <sub>&#64;Sizasutfu</sub> | **0** | 19 | <sub>eswatini</sub> |
+| 145 | [Ricardo](https://github.com/mkhiwa) <sub>&#64;mkhiwa</sub> | **0** | 16 | <sub>Swaziland</sub> |
+| 146 | [Temalangeni Minenhle Dlamini](https://github.com/minenhledlamini12) <sub>&#64;minenhledlamini12</sub> | **0** | 15 | <sub>Manzini</sub> |
+| 147 | [Celumusa Thusi](https://github.com/celothusi) <sub>&#64;celothusi</sub> | **0** | 13 | <sub>Eswatini</sub> |
+| 148 | [HE CHENG](https://github.com/DavidHECHENG) <sub>&#64;DavidHECHENG</sub> | **0** | 13 | <sub>Eswatini</sub> |
+| 149 | [Ndzingane Lwandile](https://github.com/lwandilendzingane2598-art) <sub>&#64;lwandilendzingane2598-art</sub> | **0** | 13 | <sub>Checkers, Mbabane, Eswatini</sub> |
+| 150 | [Lunga Simelane](https://github.com/Lunga22) <sub>&#64;Lunga22</sub> | **0** | 12 | <sub>Mbabane, Eswatini</sub> |
+| 151 | [Siyabonga Msibi](https://github.com/msibi-ignitious) <sub>&#64;msibi-ignitious</sub> | **0** | 12 | <sub>Nhlangano, Eswatini</sub> |
+| 152 | [Khumalo Sindvo](https://github.com/Sindvokhumalo) <sub>&#64;Sindvokhumalo</sub> | **0** | 12 | <sub>Mbabane, Eswatini</sub> |
+| 153 | [Thando Masina](https://github.com/ThandoMasina) <sub>&#64;ThandoMasina</sub> | **0** | 12 | <sub>Eswatini</sub> |
+| 154 | [Chibueze Jude Chukwu](https://github.com/CJay-Chukwu) <sub>&#64;CJay-Chukwu</sub> | **0** | 11 | <sub>Eswatini</sub> |
+| 155 | [Sanele Maziya](https://github.com/sdmsoftdev) <sub>&#64;sdmsoftdev</sub> | **0** | 11 | <sub>Kingdom of eSwatini</sub> |
+| 156 | [Buhlebethu Mkhonta](https://github.com/Buhlebethu-Mkhonta) <sub>&#64;Buhlebethu-Mkhonta</sub> | **0** | 10 | <sub>Eswatini</sub> |
+| 157 | [Simangaliso Collin Mavuso](https://github.com/Collinsinc) <sub>&#64;Collinsinc</sub> | **0** | 10 | <sub>Eswatini</sub> |
+| 158 | [Themba Ezrome Dlamini](https://github.com/2025635) <sub>&#64;2025635</sub> | **0** | 9 | <sub>Eswatini</sub> |
+| 159 | [Thabo Zwane](https://github.com/jaydenzjaydot) <sub>&#64;jaydenzjaydot</sub> | **0** | 9 | <sub>Mbabane, Eswatini</sub> |
+| 160 | [Phiwokuhle Sdingo Kunene](https://github.com/Sdingo) <sub>&#64;Sdingo</sub> | **0** | 9 | <sub>Eswatini</sub> |
+| 161 | [anarhiangoodman](https://github.com/anarhiangoodman) <sub>&#64;anarhiangoodman</sub> | **0** | 8 | <sub>Eswatini (SZ)</sub> |
+| 162 | [Lungelo Mamba](https://github.com/Lungelo-cloud) <sub>&#64;Lungelo-cloud</sub> | **0** | 8 | <sub>Eswatini</sub> |
+| 163 | [Samkelisiwe Dlamini](https://github.com/Nonthle) <sub>&#64;Nonthle</sub> | **0** | 8 | <sub>Matsapha, Eswatini</sub> |
+| 164 | [Sibongumuzi Tsabedze &#124;Full-Stack Develo…](https://github.com/sibongumuzitsabedze-collab) <sub>&#64;sibongumuzitsabedze-collab</sub> | **0** | 8 | <sub>Manzini,Eswatini</sub> |
+| 165 | [Vusi](https://github.com/vusimb313) <sub>&#64;vusimb313</sub> | **0** | 8 | <sub>Mbabane, Eswatini</sub> |
+| 166 | [Joris Vandelanotte](https://github.com/jorisvdl) <sub>&#64;jorisvdl</sub> | **0** | 7 | <sub>Mbabane, Swaziland</sub> |
+| 167 | [Vuyolwethu dlamini](https://github.com/kings12344) <sub>&#64;kings12344</sub> | **0** | 7 | <sub>Swaziland</sub> |
+| 168 | [Nompumelelo Sithole](https://github.com/Nompumelelo-Sithole) <sub>&#64;Nompumelelo-Sithole</sub> | **0** | 7 | <sub>Manzini, Eswatini</sub> |
+| 169 | [nzimamaybongwe-sudo](https://github.com/nzimamaybongwe-sudo) <sub>&#64;nzimamaybongwe-sudo</sub> | **0** | 7 | <sub>Eswatini, Mbabane</sub> |
+| 170 | [Revertcoder](https://github.com/Revertcoder) <sub>&#64;Revertcoder</sub> | **0** | 7 | <sub>Eswatini</sub> |
+| 171 | [Siphelele Sanele Mndzebele](https://github.com/Elenas1178) <sub>&#64;Elenas1178</sub> | **0** | 6 | <sub>Eswatini</sub> |
+| 172 | [Fisokuhle Mthethwa](https://github.com/Fiso90) <sub>&#64;Fiso90</sub> | **0** | 6 | <sub>Eswatini</sub> |
+| 173 | [Njabulo Nkululeko Hlophe](https://github.com/Mabhengu77) <sub>&#64;Mabhengu77</sub> | **0** | 6 | <sub>Mbabane, Eswatini</sub> |
+| 174 | [Keshinro Uthman Babatunde](https://github.com/meekkeshi) <sub>&#64;meekkeshi</sub> | **0** | 6 | <sub>swaziland, manzini</sub> |
+| 175 | [Mfundo Dlamini](https://github.com/Mfundvo) <sub>&#64;Mfundvo</sub> | **0** | 6 | <sub>Swaziland</sub> |
+| 176 | [Mncedisi Masuku](https://github.com/mncediCm) <sub>&#64;mncediCm</sub> | **0** | 6 | <sub>Eswatini, Mbabane</sub> |
+| 177 | [NontoAnalytics](https://github.com/NONTOKOZO337) <sub>&#64;NONTOKOZO337</sub> | **0** | 6 | <sub>Mbabane, Eswatini</sub> |
+| 178 | [Sifundo Ginindza](https://github.com/Sifundo202003184) <sub>&#64;Sifundo202003184</sub> | **0** | 6 | <sub>Matsapha, Eswatini</sub> |
+| 179 | [troutsisaryoku](https://github.com/troutsisaryoku) <sub>&#64;troutsisaryoku</sub> | **0** | 6 | <sub>eSwatini (SZ)</sub> |
+| 180 | [domireknetankist](https://github.com/domireknetankist) <sub>&#64;domireknetankist</sub> | **0** | 5 | <sub>eSwatini (SZ)</sub> |
+| 181 | [Malumane Thembumenzi S](https://github.com/LumainTBS) <sub>&#64;LumainTBS</sub> | **0** | 5 | <sub>Mbabane, Eswatini</sub> |
+| 182 | [Celumusa Michael Mpimbili](https://github.com/Michaelcelosh) <sub>&#64;Michaelcelosh</sub> | **0** | 5 | <sub>Swaziland</sub> |
+| 183 | [Zoe](https://github.com/Rzegha) <sub>&#64;Rzegha</sub> | **0** | 5 | <sub>Bitch</sub> |
+| 184 | [sanekleepainkiller](https://github.com/sanekleepainkiller) <sub>&#64;sanekleepainkiller</sub> | **0** | 5 | <sub>Eswatini (SZ)</sub> |
+| 185 | [Wakhile Keiren Mavimbela](https://github.com/WakhileKeiren) <sub>&#64;WakhileKeiren</sub> | **0** | 5 | <sub>Mbabane , Eswatini</sub> |
+| 186 | [833AshPotatoQueer](https://github.com/833AshPotatoQueer) <sub>&#64;833AshPotatoQueer</sub> | **0** | 4 | <sub>Lobamba</sub> |
+| 187 | [Senzo Dlamini](https://github.com/dlaminiss) <sub>&#64;dlaminiss</sub> | **0** | 4 | <sub>Eswatini</sub> |
+| 188 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **0** | 4 | <sub>Eswatini</sub> |
+| 189 | [gutsyhearttoncon](https://github.com/gutsyhearttoncon) <sub>&#64;gutsyhearttoncon</sub> | **0** | 4 | <sub>eSwatini (SZ)</sub> |
+| 190 | [Mlandvo Thwala](https://github.com/iNshiva) <sub>&#64;iNshiva</sub> | **0** | 4 | <sub>Mbabane, Eswatini</sub> |
+| 191 | [Lindokuhle Magongo](https://github.com/LindMago) <sub>&#64;LindMago</sub> | **0** | 4 | <sub>Eswatini</sub> |
+| 192 | [Lungisani Manyatsi](https://github.com/lungisanimanyatsi0523-cyber) <sub>&#64;lungisanimanyatsi0523-cyber</sub> | **0** | 4 | <sub>Eswatini, Manzini</sub> |
+| 193 | [Letho](https://github.com/LuvKhe) <sub>&#64;LuvKhe</sub> | **0** | 4 | <sub>Eswatini</sub> |
+| 194 | [mazahakakoji](https://github.com/mazahakakoji) <sub>&#64;mazahakakoji</sub> | **0** | 4 | <sub>Eswatini (SZ)</sub> |
+| 195 | [Mlondi7689](https://github.com/mlondinmatsebula-droid) <sub>&#64;mlondinmatsebula-droid</sub> | **0** | 4 | <sub>Eswatini</sub> |
+| 196 | [Mthokozisi Ndlovu](https://github.com/mthoko123) <sub>&#64;mthoko123</sub> | **0** | 4 | <sub>Mbabane, Eswatini</sub> |
+| 197 | [Ncedo84](https://github.com/Ncedo84) <sub>&#64;Ncedo84</sub> | **0** | 4 | <sub>Swaziland</sub> |
+| 198 | [Nimrod Senzo Mdluli](https://github.com/Nimzas) <sub>&#64;Nimzas</sub> | **0** | 4 | <sub>Eswatini</sub> |
+| 199 | [Senkhosi Dlamini](https://github.com/Senkhosi) <sub>&#64;Senkhosi</sub> | **0** | 4 | <sub>Swaziland</sub> |
+| 200 | [Sharoon Nqobile Shoulder](https://github.com/SNShoulder) <sub>&#64;SNShoulder</sub> | **0** | 4 | <sub>Eswatini</sub> |
+| 201 | [Thembinkosi Kunene](https://github.com/thembinkosikunene) <sub>&#64;thembinkosikunene</sub> | **0** | 4 | <sub>Ezulwini, Eswatini</sub> |
+| 202 | [Kuyenzeka Nxumalo](https://github.com/ZwiTe918) <sub>&#64;ZwiTe918</sub> | **0** | 4 | <sub>eSwatini, Mbabane</sub> |
+| 203 | [Bhekisisa Dlamini](https://github.com/Bheki12) <sub>&#64;Bheki12</sub> | **0** | 3 | <sub>Eswatini</sub> |
+| 204 | [bhekisimza](https://github.com/bhekisimza) <sub>&#64;bhekisimza</sub> | **0** | 3 | <sub>Eswatini</sub> |
+| 205 | [Daisy](https://github.com/Daisymaryam) <sub>&#64;Daisymaryam</sub> | **0** | 3 | <sub>Swaziland</sub> |
+| 206 | [Sethu Tsabedze](https://github.com/DrSeth7) <sub>&#64;DrSeth7</sub> | **0** | 3 | <sub>Mbabane, Eswatini</sub> |
+| 207 | [Luyanda Masuku](https://github.com/Luyanda79) <sub>&#64;Luyanda79</sub> | **0** | 3 | <sub>ESwatini</sub> |
+| 208 | [Mlandvo Mabuza](https://github.com/mabuzamlandvo37-sketch) <sub>&#64;mabuzamlandvo37-sketch</sub> | **0** | 3 | <sub>Eswatini</sub> |
+| 209 | [Siphelele Tsabedze](https://github.com/MadamGlowSZ) <sub>&#64;MadamGlowSZ</sub> | **0** | 3 | <sub>Eswatini</sub> |
+| 210 | [Mduduzi](https://github.com/MduForCa) <sub>&#64;MduForCa</sub> | **0** | 3 | <sub>Eswatini</sub> |
+| 211 | [Lindani Dlamini](https://github.com/Mleendox) <sub>&#64;Mleendox</sub> | **0** | 3 | <sub>Swaziland</sub> |
+| 212 | [Mlindi Ntsikeni](https://github.com/MlindiTheEngineer) <sub>&#64;MlindiTheEngineer</sub> | **0** | 3 | <sub>Mbabane, eSwatini</sub> |
+| 213 | [Ntokozo Masuku](https://github.com/NtokozoNSM) <sub>&#64;NtokozoNSM</sub> | **0** | 3 | <sub>Eswatini</sub> |
+| 214 | [Phiwayinkosi Dlamini](https://github.com/PhiwayinkosiAsemahle) <sub>&#64;PhiwayinkosiAsemahle</sub> | **0** | 3 | <sub>Eswatini</sub> |
+| 215 | [Sandile Dlamini](https://github.com/sayaworld) <sub>&#64;sayaworld</sub> | **0** | 3 | <sub>Mbabane, Eswatini</sub> |
+| 216 | [Silo Qwabe](https://github.com/SiloQwabe) <sub>&#64;SiloQwabe</sub> | **0** | 3 | <sub>eSwatini</sub> |
+| 217 | [Poison](https://github.com/simangamahlalela2828-afk) <sub>&#64;simangamahlalela2828-afk</sub> | **0** | 3 | <sub>Eswatini, Mbabane</sub> |
+| 218 | [Thandayi](https://github.com/Thandayi) <sub>&#64;Thandayi</sub> | **0** | 3 | <sub>Manzini, Swaziland</sub> |
+| 219 | [kwandiletm](https://github.com/tkwanm) <sub>&#64;tkwanm</sub> | **0** | 3 | <sub>Mbabane, eSwatini</sub> |
+| 220 | [Vusumuzi Maseko](https://github.com/vusumuzi515) <sub>&#64;vusumuzi515</sub> | **0** | 3 | <sub>RSTP(ASIT)at eSwatini</sub> |
+| 221 | [&#64;DocReed](https://github.com/ZamoDoc) <sub>&#64;ZamoDoc</sub> | **0** | 3 | <sub>Mbabane Eswatini</sub> |
+| 222 | [Ricardo Alain Mordaunt](https://github.com/alainm21) <sub>&#64;alainm21</sub> | **0** | 2 | <sub>Eswatini</sub> |
+| 223 | [Messiah](https://github.com/ardiamamba) <sub>&#64;ardiamamba</sub> | **0** | 2 | <sub>Manzini, Eswatini</sub> |
+| 224 | [Smangaliso aubrey Simelane](https://github.com/Aubrey41) <sub>&#64;Aubrey41</sub> | **0** | 2 | <sub>Manzini,Matsapha</sub> |
+| 225 | [Bandile Nsibande](https://github.com/bandilegoje484-bit) <sub>&#64;bandilegoje484-bit</sub> | **0** | 2 | <sub>Mbabande,Eswatini</sub> |
+| 226 | [Nkhosibone Mbuyisa](https://github.com/bonaltd) <sub>&#64;bonaltd</sub> | **0** | 2 | <sub>Mbabane, eSwatini</sub> |
+| 227 | [Ciniso Msibi](https://github.com/Ciniso) <sub>&#64;Ciniso</sub> | **0** | 2 | <sub>Eswatini</sub> |
+| 228 | [Daniel Charlton](https://github.com/danielgcharlton) <sub>&#64;danielgcharlton</sub> | **0** | 2 | <sub>Mbabane, Eswatini</sub> |
+| 229 | [SAM TD Prime](https://github.com/emanyamboseinvestments-oss) <sub>&#64;emanyamboseinvestments-oss</sub> | **0** | 2 | <sub>Eswatini</sub> |
+| 230 | [Funiwe Nyawo](https://github.com/funiie) <sub>&#64;funiie</sub> | **0** | 2 | <sub>Mbabane, Swaziland</sub> |
+| 231 | [I3igI3uilder](https://github.com/I3igI3uilder) <sub>&#64;I3igI3uilder</sub> | **0** | 2 | <sub>Swaziland</sub> |
+| 232 | [Bongumusa Musa Mbuli](https://github.com/jordanbelfordmbuli) <sub>&#64;jordanbelfordmbuli</sub> | **0** | 2 | <sub>Swaziland, Mbabane at Lobamba</sub> |
+| 233 | [Simphiwe Senzo Khumalo](https://github.com/ksenzo939-ctrl) <sub>&#64;ksenzo939-ctrl</sub> | **0** | 2 | <sub>Eswatini</sub> |
+| 234 | [Kukhanya](https://github.com/kukhanya27) <sub>&#64;kukhanya27</sub> | **0** | 2 | <sub>Swaziland</sub> |
+| 235 | [Langazelwe Hlatshwako](https://github.com/Langazelwe) <sub>&#64;Langazelwe</sub> | **0** | 2 | <sub>Nhlangano, Swaziland</sub> |
+| 236 | [MiraTech Industries](https://github.com/Miratechindustries) <sub>&#64;Miratechindustries</sub> | **0** | 2 | <sub>Swaziland</sub> |
+| 237 | [Kwandile Mavuso](https://github.com/mkwandile) <sub>&#64;mkwandile</sub> | **0** | 2 | <sub>Mbabane, Eswatini</sub> |
+| 238 | [Mlamuli Khumalo](https://github.com/mlamuli21) <sub>&#64;mlamuli21</sub> | **0** | 2 | <sub>Eswatini, Manzini, Matsapha, Kw…</sub> |
+| 239 | [Vinny N](https://github.com/mnxumalo5) <sub>&#64;mnxumalo5</sub> | **0** | 2 | <sub>Eswatini, Mbabane</sub> |
+| 240 | [NOMPUMELELO SITHOLE](https://github.com/Mpumi-Mthiyane) <sub>&#64;Mpumi-Mthiyane</sub> | **0** | 2 | <sub>Manzini, Eswatini</sub> |
+| 241 | [Ndumiso Simelane](https://github.com/ndumiso485) <sub>&#64;ndumiso485</sub> | **0** | 2 | <sub>Eswatini</sub> |
+| 242 | [Willis Shabangu](https://github.com/nerdyit2023-source) <sub>&#64;nerdyit2023-source</sub> | **0** | 2 | <sub>Eswatini</sub> |
+| 243 | [Gift M. Dlamini](https://github.com/PMGift) <sub>&#64;PMGift</sub> | **0** | 2 | <sub>Manzini, Swaziland</sub> |
+| 244 | [projectsofvanille](https://github.com/projectsofvanille) <sub>&#64;projectsofvanille</sub> | **0** | 2 | <sub>bitch</sub> |
+| 245 | [Kazi Salimullah](https://github.com/Salimullah86) <sub>&#64;Salimullah86</sub> | **0** | 2 | <sub>Swaziland</sub> |
+| 246 | [Ntokozo Bhembe](https://github.com/skhakhane) <sub>&#64;skhakhane</sub> | **0** | 2 | <sub>Mbabane Swaziland</sub> |
+| 247 | [Sweetlittlestars](https://github.com/Sweetlittlestars) <sub>&#64;Sweetlittlestars</sub> | **0** | 2 | <sub>Eswatini</sub> |
+| 248 | [Njabulo Thandolwakhe Mavuso](https://github.com/thandoncele24-crypto) <sub>&#64;thandoncele24-crypto</sub> | **0** | 2 | <sub>Eswatini, Kwaluseni</sub> |
+| 249 | [Banele Thwala](https://github.com/Thwala-Banele) <sub>&#64;Thwala-Banele</sub> | **0** | 2 | <sub>Mbabane, Eswatini</sub> |
+| 250 | [stsela](https://github.com/tselasiphosethu495-sudo) <sub>&#64;tselasiphosethu495-sudo</sub> | **0** | 2 | <sub>Eswatini, Mbabane</sub> |
 
 </details>
 
@@ -890,46 +890,46 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Mzwakhe Ngwenya](https://github.com/wakhe08) <sub>&#64;wakhe08</sub> | **0** | 2 | <sub>Eswatini,Mbabane</sub> |
-| 252 | [Wandile Malinga](https://github.com/WandileMalinga) <sub>&#64;WandileMalinga</sub> | **0** | 2 | <sub>Ezulwini Swaziland</sub> |
-| 253 | [149980-lab](https://github.com/149980-lab) <sub>&#64;149980-lab</sub> | **0** | 1 | <sub>Kwaluseni</sub> |
-| 254 | [qteck.NBS 01623](https://github.com/ADexz001) <sub>&#64;ADexz001</sub> | **0** | 1 | <sub>Hhohho, Ezulwini, Eswatini</sub> |
-| 255 | [Bhekie](https://github.com/bhekie) <sub>&#64;bhekie</sub> | **0** | 1 | <sub>Swaziland</sub> |
-| 256 | [Mfan’khona Bizzah Dlamini](https://github.com/Biswazi) <sub>&#64;Biswazi</sub> | **0** | 1 | <sub>eSwatini</sub> |
-| 257 | [Nkambule Bonginkosi](https://github.com/Bonginkosi16) <sub>&#64;Bonginkosi16</sub> | **0** | 1 | <sub>Eswatini</sub> |
-| 258 | [bongiswashabangu12-collab](https://github.com/bongiswashabangu12-collab) <sub>&#64;bongiswashabangu12-collab</sub> | **0** | 1 | <sub>Mbabane,Eswatini</sub> |
-| 259 | [Mallika](https://github.com/ccrrryyyyppptt) <sub>&#64;ccrrryyyyppptt</sub> | **0** | 1 | <sub>Welcome to hell, bitch.</sub> |
-| 260 | [Wiseman](https://github.com/codemaster0002) <sub>&#64;codemaster0002</sub> | **0** | 1 | <sub>Swaziland</sub> |
-| 261 | [Corni](https://github.com/Cornitown) <sub>&#64;Cornitown</sub> | **0** | 1 | <sub>Swaziland</sub> |
-| 262 | [Ndumiso Khumalo](https://github.com/dungavee) <sub>&#64;dungavee</sub> | **0** | 1 | <sub>Swaziland</sub> |
-| 263 | [Ebenezer Mbingo](https://github.com/ebenezermbingo99-ux) <sub>&#64;ebenezermbingo99-ux</sub> | **0** | 1 | <sub>Swaziland</sub> |
-| 264 | [Bongi Makhathini](https://github.com/eegykwazi) <sub>&#64;eegykwazi</sub> | **0** | 1 | <sub>Swaziland</sub> |
-| 265 | [ematoho](https://github.com/EMATOHO) <sub>&#64;EMATOHO</sub> | **0** | 1 | <sub>Eswatini</sub> |
-| 266 | [Fakazi Mkhonta](https://github.com/FKDakid) <sub>&#64;FKDakid</sub> | **0** | 1 | <sub>Eswatini</sub> |
-| 267 | [Gianluca Falcomer](https://github.com/GianlucaPMC) <sub>&#64;GianlucaPMC</sub> | **0** | 1 | <sub>Ezulwini, Swaziland</sub> |
-| 268 | [Gianluca Falcomer](https://github.com/GianlucaPW) <sub>&#64;GianlucaPW</sub> | **0** | 1 | <sub>Swaziland</sub> |
-| 269 | [hchomutare](https://github.com/hchomutare) <sub>&#64;hchomutare</sub> | **0** | 1 | <sub>Eswatini</sub> |
-| 270 | [Wakhi48](https://github.com/helpwakhi-code) <sub>&#64;helpwakhi-code</sub> | **0** | 1 | <sub>eswatini</sub> |
-| 271 | [Khayelihle Mhlongo](https://github.com/Holystone12) <sub>&#64;Holystone12</sub> | **0** | 1 | <sub>Manzini</sub> |
-| 272 | [Yesu uCrestu](https://github.com/Imvana) <sub>&#64;Imvana</sub> | **0** | 1 | <sub>ezulwini</sub> |
-| 273 | [Kate Jones-Mamba](https://github.com/KJM80) <sub>&#64;KJM80</sub> | **0** | 1 | <sub>Eswatini</sub> |
-| 274 | [kwanele](https://github.com/Kwanele-S) <sub>&#64;Kwanele-S</sub> | **0** | 1 | <sub>Mbabane, Swaziland</sub> |
-| 275 | [Musa Lewis Nhlabatsi](https://github.com/lewienhlabatsi-beep) <sub>&#64;lewienhlabatsi-beep</sub> | **0** | 1 | <sub>Manzini, Eswatini, Africa</sub> |
-| 276 | [Lindelwe Zwane](https://github.com/lindelwezwane) <sub>&#64;lindelwezwane</sub> | **0** | 1 | <sub>Matsapha, eswatini</sub> |
-| 277 | [Lindokuhle Nxumalo](https://github.com/LindokuhleNx) <sub>&#64;LindokuhleNx</sub> | **0** | 1 | <sub>Mbabane, Eswatini</sub> |
-| 278 | [Luvuno Mdluli](https://github.com/Luvuno) <sub>&#64;Luvuno</sub> | **0** | 1 | <sub>Manzini, Eswatini</sub> |
-| 279 | [Magida Dlamini](https://github.com/Magida80083) <sub>&#64;Magida80083</sub> | **0** | 1 | <sub>Eswatini</sub> |
-| 280 | [Phathizwe M Mantshana](https://github.com/Mantshana12) <sub>&#64;Mantshana12</sub> | **0** | 1 | <sub>Eswatini</sub> |
-| 281 | [Mantunta Foundation](https://github.com/Mantunta) <sub>&#64;Mantunta</sub> | **0** | 1 | <sub>Nkomiyahlaba Inkhundla, Manzini…</sub> |
-| 282 | [Sandile Wednesday Masilela](https://github.com/masilelawednesdaysandile-crypto) <sub>&#64;masilelawednesdaysandile-crypto</sub> | **0** | 1 | <sub>Swaziland</sub> |
-| 283 | [Maphendula Matse](https://github.com/matsemaphendula-netizen) <sub>&#64;matsemaphendula-netizen</sub> | **0** | 1 | <sub>Eswatini, Mbabane</sub> |
-| 284 | [Thembie mhlanga](https://github.com/mercy003) <sub>&#64;mercy003</sub> | **0** | 1 | <sub>Manzini</sub> |
-| 285 | [Siboniso Mighty Ntiwane](https://github.com/mighty17) <sub>&#64;mighty17</sub> | **0** | 1 | <sub>swaziland</sub> |
-| 286 | [Miso Dlamini](https://github.com/miso20dlamini) <sub>&#64;miso20dlamini</sub> | **0** | 1 | <sub>SWAZILAND</sub> |
-| 287 | [Maxwell Shongwe](https://github.com/MlungisiMaxwellShongwe) <sub>&#64;MlungisiMaxwellShongwe</sub> | **0** | 1 | <sub>Eswatini</sub> |
-| 288 | [Morris Dlamini](https://github.com/morrisd199) <sub>&#64;morrisd199</sub> | **0** | 1 | <sub>Mbabane, Eswatini</sub> |
-| 289 | [Mthokozisi Vilakati](https://github.com/MthokozisiPhephetse) <sub>&#64;MthokozisiPhephetse</sub> | **0** | 1 | <sub>Mbabane, ESwatini</sub> |
-| 290 | [andile vilakati](https://github.com/Ndilez) <sub>&#64;Ndilez</sub> | **0** | 1 | <sub>Swaziland</sub> |
+| 251 | [Vusi Mbhamali](https://github.com/vusimb) <sub>&#64;vusimb</sub> | **0** | 2 | <sub>Swaziland</sub> |
+| 252 | [Mzwakhe Ngwenya](https://github.com/wakhe08) <sub>&#64;wakhe08</sub> | **0** | 2 | <sub>Eswatini,Mbabane</sub> |
+| 253 | [Wandile Malinga](https://github.com/WandileMalinga) <sub>&#64;WandileMalinga</sub> | **0** | 2 | <sub>Ezulwini Swaziland</sub> |
+| 254 | [149980-lab](https://github.com/149980-lab) <sub>&#64;149980-lab</sub> | **0** | 1 | <sub>Kwaluseni</sub> |
+| 255 | [qteck.NBS 01623](https://github.com/ADexz001) <sub>&#64;ADexz001</sub> | **0** | 1 | <sub>Hhohho, Ezulwini, Eswatini</sub> |
+| 256 | [Bhekie](https://github.com/bhekie) <sub>&#64;bhekie</sub> | **0** | 1 | <sub>Swaziland</sub> |
+| 257 | [Mfan’khona Bizzah Dlamini](https://github.com/Biswazi) <sub>&#64;Biswazi</sub> | **0** | 1 | <sub>eSwatini</sub> |
+| 258 | [Nkambule Bonginkosi](https://github.com/Bonginkosi16) <sub>&#64;Bonginkosi16</sub> | **0** | 1 | <sub>Eswatini</sub> |
+| 259 | [bongiswashabangu12-collab](https://github.com/bongiswashabangu12-collab) <sub>&#64;bongiswashabangu12-collab</sub> | **0** | 1 | <sub>Mbabane,Eswatini</sub> |
+| 260 | [Mallika](https://github.com/ccrrryyyyppptt) <sub>&#64;ccrrryyyyppptt</sub> | **0** | 1 | <sub>Welcome to hell, bitch.</sub> |
+| 261 | [Wiseman](https://github.com/codemaster0002) <sub>&#64;codemaster0002</sub> | **0** | 1 | <sub>Swaziland</sub> |
+| 262 | [Corni](https://github.com/Cornitown) <sub>&#64;Cornitown</sub> | **0** | 1 | <sub>Swaziland</sub> |
+| 263 | [Ndumiso Khumalo](https://github.com/dungavee) <sub>&#64;dungavee</sub> | **0** | 1 | <sub>Swaziland</sub> |
+| 264 | [Ebenezer Mbingo](https://github.com/ebenezermbingo99-ux) <sub>&#64;ebenezermbingo99-ux</sub> | **0** | 1 | <sub>Swaziland</sub> |
+| 265 | [Bongi Makhathini](https://github.com/eegykwazi) <sub>&#64;eegykwazi</sub> | **0** | 1 | <sub>Swaziland</sub> |
+| 266 | [ematoho](https://github.com/EMATOHO) <sub>&#64;EMATOHO</sub> | **0** | 1 | <sub>Eswatini</sub> |
+| 267 | [Fakazi Mkhonta](https://github.com/FKDakid) <sub>&#64;FKDakid</sub> | **0** | 1 | <sub>Eswatini</sub> |
+| 268 | [Gianluca Falcomer](https://github.com/GianlucaPMC) <sub>&#64;GianlucaPMC</sub> | **0** | 1 | <sub>Ezulwini, Swaziland</sub> |
+| 269 | [Gianluca Falcomer](https://github.com/GianlucaPW) <sub>&#64;GianlucaPW</sub> | **0** | 1 | <sub>Swaziland</sub> |
+| 270 | [hchomutare](https://github.com/hchomutare) <sub>&#64;hchomutare</sub> | **0** | 1 | <sub>Eswatini</sub> |
+| 271 | [Wakhi48](https://github.com/helpwakhi-code) <sub>&#64;helpwakhi-code</sub> | **0** | 1 | <sub>eswatini</sub> |
+| 272 | [Khayelihle Mhlongo](https://github.com/Holystone12) <sub>&#64;Holystone12</sub> | **0** | 1 | <sub>Manzini</sub> |
+| 273 | [Yesu uCrestu](https://github.com/Imvana) <sub>&#64;Imvana</sub> | **0** | 1 | <sub>ezulwini</sub> |
+| 274 | [Kate Jones-Mamba](https://github.com/KJM80) <sub>&#64;KJM80</sub> | **0** | 1 | <sub>Eswatini</sub> |
+| 275 | [kwanele](https://github.com/Kwanele-S) <sub>&#64;Kwanele-S</sub> | **0** | 1 | <sub>Mbabane, Swaziland</sub> |
+| 276 | [Musa Lewis Nhlabatsi](https://github.com/lewienhlabatsi-beep) <sub>&#64;lewienhlabatsi-beep</sub> | **0** | 1 | <sub>Manzini, Eswatini, Africa</sub> |
+| 277 | [Lindelwe Zwane](https://github.com/lindelwezwane) <sub>&#64;lindelwezwane</sub> | **0** | 1 | <sub>Matsapha, eswatini</sub> |
+| 278 | [Lindokuhle Nxumalo](https://github.com/LindokuhleNx) <sub>&#64;LindokuhleNx</sub> | **0** | 1 | <sub>Mbabane, Eswatini</sub> |
+| 279 | [Luvuno Mdluli](https://github.com/Luvuno) <sub>&#64;Luvuno</sub> | **0** | 1 | <sub>Manzini, Eswatini</sub> |
+| 280 | [Magida Dlamini](https://github.com/Magida80083) <sub>&#64;Magida80083</sub> | **0** | 1 | <sub>Eswatini</sub> |
+| 281 | [Phathizwe M Mantshana](https://github.com/Mantshana12) <sub>&#64;Mantshana12</sub> | **0** | 1 | <sub>Eswatini</sub> |
+| 282 | [Mantunta Foundation](https://github.com/Mantunta) <sub>&#64;Mantunta</sub> | **0** | 1 | <sub>Nkomiyahlaba Inkhundla, Manzini…</sub> |
+| 283 | [Sandile Wednesday Masilela](https://github.com/masilelawednesdaysandile-crypto) <sub>&#64;masilelawednesdaysandile-crypto</sub> | **0** | 1 | <sub>Swaziland</sub> |
+| 284 | [Maphendula Matse](https://github.com/matsemaphendula-netizen) <sub>&#64;matsemaphendula-netizen</sub> | **0** | 1 | <sub>Eswatini, Mbabane</sub> |
+| 285 | [Thembie mhlanga](https://github.com/mercy003) <sub>&#64;mercy003</sub> | **0** | 1 | <sub>Manzini</sub> |
+| 286 | [Siboniso Mighty Ntiwane](https://github.com/mighty17) <sub>&#64;mighty17</sub> | **0** | 1 | <sub>swaziland</sub> |
+| 287 | [Miso Dlamini](https://github.com/miso20dlamini) <sub>&#64;miso20dlamini</sub> | **0** | 1 | <sub>SWAZILAND</sub> |
+| 288 | [Maxwell Shongwe](https://github.com/MlungisiMaxwellShongwe) <sub>&#64;MlungisiMaxwellShongwe</sub> | **0** | 1 | <sub>Eswatini</sub> |
+| 289 | [Morris Dlamini](https://github.com/morrisd199) <sub>&#64;morrisd199</sub> | **0** | 1 | <sub>Mbabane, Eswatini</sub> |
+| 290 | [Mthokozisi Vilakati](https://github.com/MthokozisiPhephetse) <sub>&#64;MthokozisiPhephetse</sub> | **0** | 1 | <sub>Mbabane, ESwatini</sub> |
 | 291 | [Nhlelelo Ngcamphalala](https://github.com/nhlelelongcamphalala1-glitch) <sub>&#64;nhlelelongcamphalala1-glitch</sub> | **0** | 1 | <sub>Matsapha Eswatini</sub> |
 | 292 | [www.mpumalanga-legacy-investments](https://github.com/nkhabanhlenxumalo-a11y) <sub>&#64;nkhabanhlenxumalo-a11y</sub> | **0** | 1 | <sub>Manzini ,Eswatini</sub> |
 | 293 | [Nkosenhle Shongwe](https://github.com/Nkosenhle-Shongwe) <sub>&#64;Nkosenhle-Shongwe</sub> | **0** | 1 | <sub>Eswatini, Matsapha</sub> |
@@ -1034,11 +1034,11 @@
 | Manzini | 40 | ████▉ | #1 <a href="https://github.com/wandilemawelela">&#64;wandilemawelela</a> |
 | Matsapha | 12 | █▌ | #44 <a href="https://github.com/leon-sihlongonyane">&#64;leon-sihlongonyane</a> |
 | Ezulwini | 7 | ▉ | #10 <a href="https://github.com/BrianMsane">&#64;BrianMsane</a> |
-| eSwatini (SZ) | 6 | ▊ | #160 <a href="https://github.com/anarhiangoodman">&#64;anarhiangoodman</a> |
+| eSwatini (SZ) | 6 | ▊ | #161 <a href="https://github.com/anarhiangoodman">&#64;anarhiangoodman</a> |
 | Mbabane Eswatini | 4 | ▌ | #53 <a href="https://github.com/nkosinathiekhathide-boop">&#64;nkosinathiekhathide-boop</a> |
 | Mbabane Swaziland | 3 | ▍ | #31 <a href="https://github.com/patiesoft">&#64;patiesoft</a> |
 | Nhlangano | 3 | ▍ | #33 <a href="https://github.com/Njinga">&#64;Njinga</a> |
-| Kwaluseni | 3 | ▍ | #253 <a href="https://github.com/149980-lab">&#64;149980-lab</a> |
+| Kwaluseni | 3 | ▍ | #254 <a href="https://github.com/149980-lab">&#64;149980-lab</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

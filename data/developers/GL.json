@@ -61,8 +61,8 @@
   {"rank":52,"id":"MDQ6VXNlcjE3MDYzMTYy","login":"Tobivnnhm","name":"Tobias Vonnahme","url":"https://github.com/Tobivnnhm","avatarUrl":"https://avatars.githubusercontent.com/u/17063162?s=80&v=4","followers":1,"publicRepos":4,"location":"Nuuk, Greenland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":53,"id":"MDQ6VXNlcjEzODI0NjA5","login":"Angut1983","name":"Angut1983","url":"https://github.com/Angut1983","avatarUrl":"https://avatars.githubusercontent.com/u/13824609?s=80&v=4","followers":1,"publicRepos":1,"location":"Nuuk","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":54,"id":"U_kgDODDKeSA","login":"Arko-93","name":"Ole Olsvig","url":"https://github.com/Arko-93","avatarUrl":"https://avatars.githubusercontent.com/u/204643912?s=80&v=4","followers":1,"publicRepos":1,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
-  {"rank":55,"id":"MDQ6VXNlcjMzMTI2MTM3","login":"spencer02","name":"Dr. PFizzel","url":"https://github.com/spencer02","avatarUrl":"https://avatars.githubusercontent.com/u/33126137?s=80&v=4","followers":1,"publicRepos":1,"location":"Nuuk, Greenland or Satern","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
-  {"rank":56,"id":"MDQ6VXNlcjY2NjgzOTQz","login":"dvtx-u","name":"DVTXu","url":"https://github.com/dvtx-u","avatarUrl":"https://avatars.githubusercontent.com/u/66683943?s=80&v=4","followers":1,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
+  {"rank":55,"id":"MDQ6VXNlcjMzMTI2MTM3","login":"spencer02","name":"Dr. PFizzel","url":"https://github.com/spencer02","avatarUrl":"https://avatars.githubusercontent.com/u/33126137?s=80&v=4","followers":1,"publicRepos":1,"location":"Nuuk, Greenland or Satern","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
+  {"rank":56,"id":"MDQ6VXNlcjY2NjgzOTQz","login":"dvtx-u","name":"DVTXu","url":"https://github.com/dvtx-u","avatarUrl":"https://avatars.githubusercontent.com/u/66683943?s=80&v=4","followers":1,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":57,"id":"U_kgDODGgGxg","login":"Fancy-web3","name":"fancy web3","url":"https://github.com/Fancy-web3","avatarUrl":"https://avatars.githubusercontent.com/u/208144070?s=80&v=4","followers":1,"publicRepos":0,"location":"greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":58,"id":"U_kgDOCDmEwA","login":"Guccided96","name":"Smoryla","url":"https://github.com/Guccided96","avatarUrl":"https://avatars.githubusercontent.com/u/137987264?s=80&v=4","followers":1,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":59,"id":"MDQ6VXNlcjc1NTAwOA==","login":"RasmusLarsen","name":"Rasmus W. Larsen","url":"https://github.com/RasmusLarsen","avatarUrl":"https://avatars.githubusercontent.com/u/755008?s=80&v=4","followers":1,"publicRepos":0,"location":"Nuuk, Greenland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
@@ -186,8 +186,8 @@
   {"rank":177,"id":"U_kgDODskF2Q","login":"Zasen5510","name":"Zachary Sean","url":"https://github.com/Zasen5510","avatarUrl":"https://avatars.githubusercontent.com/u/248055257?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":178,"id":"U_kgDOEbB0Fw","login":"zhangjunfei611-netizen","name":"Jonathan Zhang","url":"https://github.com/zhangjunfei611-netizen","avatarUrl":"https://avatars.githubusercontent.com/u/296776727?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "281c808a82ceda6a",
-"updatedAt": "2026-12-30T15:08:43.157Z",
+"contentHash": "bc0ee2daa74df515",
+"updatedAt": "2026-12-30T16:36:21.779Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T15:08:43.157Z"
+"generatedAt": "2026-12-30T16:36:21.779Z"
 }

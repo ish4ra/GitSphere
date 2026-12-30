@@ -1036,7 +1036,7 @@
 | 394 | [ROOT](https://github.com/ROOT-X17) <sub>&#64;ROOT-X17</sub> | **9** | 6 | <sub>Lusaka, Zambia</sub> |
 | 395 | [Prince Mwape](https://github.com/Prince-Mwape) <sub>&#64;Prince-Mwape</sub> | **9** | 1 | <sub>Lusaka, Zambia</sub> |
 | 396 | [Penjani M](https://github.com/senorMk) <sub>&#64;senorMk</sub> | **8** | 77 | <sub>Zambia</sub> |
-| 397 | [Lighton N. Kalumba](https://github.com/lightonkalumba) <sub>&#64;lightonkalumba</sub> | **8** | 64 | <sub>Africa, Zambia</sub> |
+| 397 | [Lighton N. Kalumba](https://github.com/lightonkalumba) <sub>&#64;lightonkalumba</sub> | **8** | 65 | <sub>Africa, Zambia</sub> |
 | 398 | [Alex Butler](https://github.com/lxbtlr) <sub>&#64;lxbtlr</sub> | **8** | 60 | <sub>&#64; Northwestern</sub> |
 | 399 | [Linos Nchena](https://github.com/LINOSNCHENA) <sub>&#64;LINOSNCHENA</sub> | **8** | 56 | <sub>Lusaka</sub> |
 | 400 | [Eddie Musabula](https://github.com/Picassoiam) <sub>&#64;Picassoiam</sub> | **8** | 46 | <sub>Lusaka</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,828 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,827 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 27 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

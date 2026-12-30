@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/salihabrik"><img src="https://avatars.githubusercontent.com/u/125161506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salihabrik"><b>BRIK SALIHA</b></a><br><sub>&#64;salihabrik</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">77</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -445,30 +445,30 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/joe16000"><img src="https://avatars.githubusercontent.com/u/236710444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joe16000"><b>Ibrahim B.</b></a><br><sub>&#64;joe16000</sub></td>
-<td align="right"><b>218</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">67</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/soummarin"><img src="https://avatars.githubusercontent.com/u/149207553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soummarin"><b>Inas Soummar</b></a><br><sub>&#64;soummarin</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">40</td>
+<td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/bing0o"><img src="https://avatars.githubusercontent.com/u/25457545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bing0o"><b>med pro</b></a><br><sub>&#64;bing0o</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">20</td>
 <td><sub>algeria</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Imed-Ha"><img src="https://avatars.githubusercontent.com/u/98586725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Imed-Ha"><b>Imed-Eddine Haouli</b></a><br><sub>&#64;Imed-Ha</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">20</td>
 <td><sub>Annaba</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/soummarin"><img src="https://avatars.githubusercontent.com/u/149207553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soummarin"><b>Inas Soummar</b></a><br><sub>&#64;soummarin</sub></td>
-<td align="right"><b>213</b></td>
-<td align="right">40</td>
-<td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 20 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/hayle01"><img src="https://avatars.githubusercontent.com/u/136359097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hayle01"><b>Mohamed Abdirahim Mohamed</b></a><br><sub>&#64;hayle01 · 34 followers</sub></td>
-<td align="right"><b>586</b></td>
-<td align="right">571</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/hafsahassan23"><img src="https://avatars.githubusercontent.com/u/121978708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hafsahassan23"><b>Hafsa Hassan Ahmed</b></a><br><sub>&#64;hafsahassan23 · 17 followers</sub></td>
 <td align="right"><b>584</b></td>
 <td align="right">561</td>
@@ -223,7 +214,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/Abdalle13"><img src="https://avatars.githubusercontent.com/u/209543045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdalle13"><b>Abdullahi Hussein Mohamed</b></a><br><sub>&#64;Abdalle13 · 11 followers</sub></td>
 <td align="right"><b>581</b></td>
 <td align="right">560</td>
@@ -232,11 +223,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Sharmasheeno"><img src="https://avatars.githubusercontent.com/u/135059937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sharmasheeno"><b>Sharmake Hassan</b></a><br><sub>&#64;Sharmasheeno · 543 followers</sub></td>
 <td align="right"><b>530</b></td>
 <td align="right">507</td>
 <td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/hayle01"><img src="https://avatars.githubusercontent.com/u/136359097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hayle01"><b>Mohamed Abdirahim Mohamed</b></a><br><sub>&#64;hayle01 · 36 followers</sub></td>
+<td align="right"><b>519</b></td>
+<td align="right">504</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -512,15 +512,6 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/nimco-nuur"><img src="https://avatars.githubusercontent.com/u/199050609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nimco-nuur"><b>Nimco Nuur</b></a><br><sub>&#64;nimco-nuur · 6 followers</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">198</td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/abdikadirqulle"><img src="https://avatars.githubusercontent.com/u/121563789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdikadirqulle"><b>Abdikadir qulle</b></a><br><sub>&#64;abdikadirqulle · 14 followers</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">236</td>
@@ -529,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/hubaydi"><img src="https://avatars.githubusercontent.com/u/138290252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hubaydi"><b>Hobaydi</b></a><br><sub>&#64;hubaydi · 24 followers</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">226</td>
@@ -538,13 +529,22 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Eng-saacid"><img src="https://avatars.githubusercontent.com/u/198352325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-saacid"><b>Eng saacid abdi aziiz</b></a><br><sub>&#64;Eng-saacid · 4 followers</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">189</td>
 <td align="right">35</td>
 <td align="right">2</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/nimco-nuur"><img src="https://avatars.githubusercontent.com/u/199050609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nimco-nuur"><b>Nimco Nuur</b></a><br><sub>&#64;nimco-nuur · 6 followers</sub></td>
+<td align="right"><b>234</b></td>
+<td align="right">197</td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -1848,7 +1848,7 @@
 | 7 | [Mohamed Osman](https://github.com/mohaaosman) <sub>&#64;mohaaosman</sub> | **12** | #167 |
 | 8 | [Mohamed Aweys Iman](https://github.com/MaxamedAweis90) <sub>&#64;MaxamedAweis90</sub> | **8** | #19 |
 | 9 | [muraa-p](https://github.com/muraa-p) <sub>&#64;muraa-p</sub> | **7** | #9 |
-| 10 | [Hobaydi](https://github.com/hubaydi) <sub>&#64;hubaydi</sub> | **7** | #57 |
+| 10 | [Hobaydi](https://github.com/hubaydi) <sub>&#64;hubaydi</sub> | **7** | #56 |
 
 </details>
 
@@ -1856,7 +1856,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,416 of 1,564 discovered developers (148 awaiting measurement).
+- **Measured:** 1,416 of 1,562 discovered developers (146 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

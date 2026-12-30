@@ -1031,9 +1031,9 @@
 | 389 | [Denis](https://github.com/Danilkin-5) <sub>&#64;Danilkin-5</sub> | **1** | 13 | <sub>Antarctica</sub> |
 | 390 | [Aleksei Utkin](https://github.com/limdeta) <sub>&#64;limdeta</sub> | **1** | 13 | <sub>Antarctica</sub> |
 | 391 | [JejelsDev](https://github.com/tutucucucu) <sub>&#64;tutucucucu</sub> | **1** | 13 | <sub>Antarctica</sub> |
-| 392 | [schmxtzzz](https://github.com/schmxtz) <sub>&#64;schmxtz</sub> | **1** | 12 | <sub>Antarctica</sub> |
-| 393 | [Alys Andreollo](https://github.com/alysandreollo) <sub>&#64;alysandreollo</sub> | **1** | 11 | <sub>Antarctica</sub> |
-| 394 | [Chirag Goswami](https://github.com/chiraggosswami-cmd) <sub>&#64;chiraggosswami-cmd</sub> | **1** | 11 | <sub>Antarctica</sub> |
+| 392 | [Chirag Goswami](https://github.com/chiraggosswami-cmd) <sub>&#64;chiraggosswami-cmd</sub> | **1** | 12 | <sub>Antarctica</sub> |
+| 393 | [schmxtzzz](https://github.com/schmxtz) <sub>&#64;schmxtz</sub> | **1** | 12 | <sub>Antarctica</sub> |
+| 394 | [Alys Andreollo](https://github.com/alysandreollo) <sub>&#64;alysandreollo</sub> | **1** | 11 | <sub>Antarctica</sub> |
 | 395 | [El HoodClassico](https://github.com/HoodClassic3000) <sub>&#64;HoodClassic3000</sub> | **1** | 10 | <sub>Antarctica</sub> |
 | 396 | [1reverseengineer](https://github.com/1reverseengineer) <sub>&#64;1reverseengineer</sub> | **1** | 9 | <sub>Antarctica</sub> |
 | 397 | [Anikage](https://github.com/Anikage-Group) <sub>&#64;Anikage-Group</sub> | **1** | 9 | <sub>Antarctica</sub> |

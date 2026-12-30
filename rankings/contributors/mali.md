@@ -189,11 +189,11 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/s7d11"><img src="https://avatars.githubusercontent.com/u/26676922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s7d11"><b>Sebastien.</b></a><br><sub>&#64;s7d11 · 15 followers</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">216</td>
+<td align="right"><b>239</b></td>
+<td align="right">219</td>
 <td align="right">3</td>
 <td align="right">2</td>
-<td align="right">6</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -270,8 +270,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/crabmites-dev"><img src="https://avatars.githubusercontent.com/u/199932664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crabmites-dev"><b>Crabmites</b></a><br><sub>&#64;crabmites-dev · 0 followers</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">175</td>
+<td align="right"><b>197</b></td>
+<td align="right">178</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">1</td>

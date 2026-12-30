@@ -387,11 +387,11 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/narinsak-u"><img src="https://avatars.githubusercontent.com/u/74453282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narinsak-u"><b>alohadancemeow</b></a><br><sub>&#64;narinsak-u · 15 followers</sub></td>
-<td align="right"><b>3,227</b></td>
-<td align="right">2,830</td>
-<td align="right">117</td>
+<td align="right"><b>3,204</b></td>
+<td align="right">2,810</td>
+<td align="right">116</td>
 <td align="right">17</td>
-<td align="right">226</td>
+<td align="right">225</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1141,23 +1141,23 @@
 | 297 | [Banyapon Poolsawas](https://github.com/banyapon) <sub>&#64;banyapon</sub> | **456** | 407 | 21 | 0 | 0 |
 | 298 | [Warodom Werapun](https://github.com/wwarodom) <sub>&#64;wwarodom</sub> | **454** | 441 | 0 | 0 | 0 |
 | 299 | [Fluke kittinan](https://github.com/KTTNDev) <sub>&#64;KTTNDev</sub> | **452** | 442 | 0 | 0 | 0 |
-| 300 | [Oleg Proskurin](https://github.com/usulpro) <sub>&#64;usulpro</sub> | **449** | 420 | 9 | 1 | 11 |
-| 301 | [Pargorn Ruasijan](https://github.com/xNewz) <sub>&#64;xNewz</sub> | **444** | 424 | 2 | 7 | 0 |
-| 302 | [HRNPH](https://github.com/HRNPH) <sub>&#64;HRNPH</sub> | **444** | 413 | 1 | 1 | 1 |
-| 303 | [Kittisak Ma](https://github.com/9haroon) <sub>&#64;9haroon</sub> | **433** | 422 | 0 | 0 | 0 |
-| 304 | [Vorrapong Kertnat](https://github.com/iceman951) <sub>&#64;iceman951</sub> | **433** | 349 | 50 | 5 | 0 |
-| 305 | [Sarayut Gonwirat](https://github.com/babankbro) <sub>&#64;babankbro</sub> | **430** | 381 | 3 | 0 | 0 |
-| 306 | [Egor Poderiagin](https://github.com/Akay7) <sub>&#64;Akay7</sub> | **430** | 365 | 46 | 0 | 5 |
-| 307 | [Mikku44](https://github.com/Mikku44) <sub>&#64;Mikku44</sub> | **429** | 407 | 0 | 0 | 0 |
-| 308 | [Ｎａｎｔｉｐａｔ](https://github.com/NantipatSoftEn) <sub>&#64;NantipatSoftEn</sub> | **429** | 348 | 76 | 0 | 0 |
-| 309 | [Pattapong J.](https://github.com/TheGU) <sub>&#64;TheGU</sub> | **428** | 398 | 15 | 0 | 5 |
-| 310 | [Matt Pruitt](https://github.com/guitsaru) <sub>&#64;guitsaru</sub> | **426** | 261 | 123 | 39 | 0 |
-| 311 | [Vee Satayamas](https://github.com/veer66) <sub>&#64;veer66</sub> | **424** | 387 | 9 | 0 | 10 |
-| 312 | [theohmws](https://github.com/theohmws) <sub>&#64;theohmws</sub> | **421** | 239 | 175 | 0 | 6 |
-| 313 | [Chutipon Hirankanokkul](https://github.com/chutiponh) <sub>&#64;chutiponh</sub> | **420** | 417 | 0 | 0 | 0 |
-| 314 | [sakda homhuan](https://github.com/dookda) <sub>&#64;dookda</sub> | **417** | 397 | 3 | 1 | 0 |
-| 315 | [Thanasak1412](https://github.com/Thanasak1412) <sub>&#64;Thanasak1412</sub> | **406** | 309 | 79 | 0 | 0 |
-| 316 | [Kornpob Bhirombhakdi](https://github.com/bkornpob) <sub>&#64;bkornpob</sub> | **405** | 322 | 10 | 0 | 1 |
+| 300 | [Kornpob Bhirombhakdi](https://github.com/bkornpob) <sub>&#64;bkornpob</sub> | **451** | 371 | 10 | 0 | 1 |
+| 301 | [Oleg Proskurin](https://github.com/usulpro) <sub>&#64;usulpro</sub> | **449** | 420 | 9 | 1 | 11 |
+| 302 | [Pargorn Ruasijan](https://github.com/xNewz) <sub>&#64;xNewz</sub> | **444** | 424 | 2 | 7 | 0 |
+| 303 | [HRNPH](https://github.com/HRNPH) <sub>&#64;HRNPH</sub> | **444** | 413 | 1 | 1 | 1 |
+| 304 | [Kittisak Ma](https://github.com/9haroon) <sub>&#64;9haroon</sub> | **433** | 422 | 0 | 0 | 0 |
+| 305 | [Vorrapong Kertnat](https://github.com/iceman951) <sub>&#64;iceman951</sub> | **433** | 349 | 50 | 5 | 0 |
+| 306 | [Sarayut Gonwirat](https://github.com/babankbro) <sub>&#64;babankbro</sub> | **430** | 381 | 3 | 0 | 0 |
+| 307 | [Egor Poderiagin](https://github.com/Akay7) <sub>&#64;Akay7</sub> | **430** | 365 | 46 | 0 | 5 |
+| 308 | [Mikku44](https://github.com/Mikku44) <sub>&#64;Mikku44</sub> | **429** | 407 | 0 | 0 | 0 |
+| 309 | [Ｎａｎｔｉｐａｔ](https://github.com/NantipatSoftEn) <sub>&#64;NantipatSoftEn</sub> | **429** | 348 | 76 | 0 | 0 |
+| 310 | [Pattapong J.](https://github.com/TheGU) <sub>&#64;TheGU</sub> | **428** | 398 | 15 | 0 | 5 |
+| 311 | [Matt Pruitt](https://github.com/guitsaru) <sub>&#64;guitsaru</sub> | **426** | 261 | 123 | 39 | 0 |
+| 312 | [Vee Satayamas](https://github.com/veer66) <sub>&#64;veer66</sub> | **424** | 387 | 9 | 0 | 10 |
+| 313 | [theohmws](https://github.com/theohmws) <sub>&#64;theohmws</sub> | **421** | 239 | 175 | 0 | 6 |
+| 314 | [Chutipon Hirankanokkul](https://github.com/chutiponh) <sub>&#64;chutiponh</sub> | **420** | 417 | 0 | 0 | 0 |
+| 315 | [sakda homhuan](https://github.com/dookda) <sub>&#64;dookda</sub> | **417** | 397 | 3 | 1 | 0 |
+| 316 | [Thanasak1412](https://github.com/Thanasak1412) <sub>&#64;Thanasak1412</sub> | **406** | 309 | 79 | 0 | 0 |
 | 317 | [Natthasath Saksupanara](https://github.com/natthasath) <sub>&#64;natthasath</sub> | **398** | 374 | 12 | 0 | 0 |
 | 318 | [Suphachai Phetthamrong](https://github.com/monkey-mode) <sub>&#64;monkey-mode</sub> | **396** | 317 | 37 | 0 | 11 |
 | 319 | [Chanwit Piromplad](https://github.com/TonPC64) <sub>&#64;TonPC64</sub> | **393** | 290 | 65 | 0 | 30 |
@@ -1688,44 +1688,44 @@
 | 828 | [Kittiphon Boonma](https://github.com/kboonma) <sub>&#64;kboonma</sub> | **51** | 46 | 0 | 0 | 1 |
 | 829 | [Oat Phattaraphon](https://github.com/Khawoat6) <sub>&#64;Khawoat6</sub> | **51** | 43 | 1 | 0 | 0 |
 | 830 | [Anantasak.](https://github.com/mengxyz) <sub>&#64;mengxyz</sub> | **51** | 38 | 0 | 0 | 0 |
-| 831 | [Pakagrong Lebel](https://github.com/pakagronglb) <sub>&#64;pakagronglb</sub> | **51** | 9 | 0 | 0 | 0 |
-| 832 | [Ronnakorn Hompoa](https://github.com/kasettakorn) <sub>&#64;kasettakorn</sub> | **50** | 45 | 0 | 0 | 3 |
-| 833 | [Apiwatz Lee](https://github.com/apiwatz-lee) <sub>&#64;apiwatz-lee</sub> | **50** | 43 | 0 | 0 | 1 |
-| 834 | [Phakhawat Chullamonthon](https://github.com/phakhawatchu) <sub>&#64;phakhawatchu</sub> | **50** | 40 | 0 | 0 | 0 |
-| 835 | [Pawat Nakpiphatkul](https://github.com/guitarpawat) <sub>&#64;guitarpawat</sub> | **50** | 32 | 12 | 0 | 4 |
-| 836 | [Tananan Tangthanachaikul](https://github.com/MicroBenz) <sub>&#64;MicroBenz</sub> | **49** | 46 | 1 | 0 | 1 |
-| 837 | [Phuwadon Decharam](https://github.com/phu024) <sub>&#64;phu024</sub> | **49** | 43 | 0 | 0 | 0 |
-| 838 | [Tirapong Chaiyakun](https://github.com/deawx) <sub>&#64;deawx</sub> | **49** | 37 | 0 | 0 | 0 |
-| 839 | [Phu Tanadol Deachprapakorn](https://github.com/PutawanDE) <sub>&#64;PutawanDE</sub> | **49** | 36 | 7 | 0 | 2 |
-| 840 | [ctben](https://github.com/ctben) <sub>&#64;ctben</sub> | **49** | 21 | 1 | 0 | 8 |
-| 841 | [Myo Win ( Ezekiel )](https://github.com/MyoWin-andrDev) <sub>&#64;MyoWin-andrDev</sub> | **48** | 43 | 0 | 0 | 0 |
-| 842 | [Janos Beaumont](https://github.com/lotkao) <sub>&#64;lotkao</sub> | **47** | 42 | 1 | 0 | 0 |
-| 843 | [Yuil](https://github.com/YuilTripathee) <sub>&#64;YuilTripathee</sub> | **47** | 40 | 4 | 0 | 0 |
-| 844 | [Uttom Akash](https://github.com/uttom-akash) <sub>&#64;uttom-akash</sub> | **47** | 38 | 4 | 1 | 1 |
-| 845 | [Anan P.](https://github.com/ManUnit) <sub>&#64;ManUnit</sub> | **47** | 37 | 0 | 0 | 0 |
-| 846 | [Neverlock](https://github.com/neverlock) <sub>&#64;neverlock</sub> | **47** | 23 | 16 | 0 | 0 |
-| 847 | [Chatpong Voranartaksorn](https://github.com/psychvc) <sub>&#64;psychvc</sub> | **47** | 23 | 2 | 0 | 4 |
-| 848 | [Aung Thiha](https://github.com/AungThiha) <sub>&#64;AungThiha</sub> | **46** | 45 | 0 | 0 | 0 |
-| 849 | [Chanotai Krajeam](https://github.com/boomchanotai) <sub>&#64;boomchanotai</sub> | **46** | 41 | 0 | 0 | 2 |
-| 850 | [Monpriya T.](https://github.com/eveem) <sub>&#64;eveem</sub> | **46** | 41 | 5 | 0 | 0 |
-| 851 | [Jirayu Kanda](https://github.com/notyes) <sub>&#64;notyes</sub> | **46** | 41 | 0 | 0 | 0 |
-| 852 | [Nawapong Sitaruno](https://github.com/11SF) <sub>&#64;11SF</sub> | **46** | 37 | 1 | 0 | 0 |
-| 853 | [Issarapong](https://github.com/issarapong) <sub>&#64;issarapong</sub> | **46** | 34 | 0 | 0 | 0 |
-| 854 | [SARAN PHITAKKHETKANCHANA](https://github.com/Sarankung) <sub>&#64;Sarankung</sub> | **46** | 2 | 0 | 0 | 0 |
-| 855 | [Lhong](https://github.com/julongdragon) <sub>&#64;julongdragon</sub> | **46** | 0 | 0 | 0 | 0 |
-| 856 | [Surapas H.](https://github.com/surapas) <sub>&#64;surapas</sub> | **46** | 0 | 0 | 0 | 0 |
-| 857 | [Tophy](https://github.com/tophymastery) <sub>&#64;tophymastery</sub> | **46** | 0 | 42 | 0 | 0 |
-| 858 | [Nattapon Rattajak](https://github.com/mzget) <sub>&#64;mzget</sub> | **45** | 43 | 0 | 0 | 0 |
-| 859 | [Watcharapol Yotadee](https://github.com/WatcharapolxFa) <sub>&#64;WatcharapolxFa</sub> | **45** | 43 | 0 | 0 | 0 |
-| 860 | [Piyapol Raengtip](https://github.com/TwilightInSunday) <sub>&#64;TwilightInSunday</sub> | **45** | 39 | 1 | 0 | 0 |
-| 861 | [Uncle Engineer](https://github.com/UncleEngineer) <sub>&#64;UncleEngineer</sub> | **45** | 35 | 0 | 0 | 0 |
-| 862 | [Vijak Khajornritdacha](https://github.com/khajornritdacha) <sub>&#64;khajornritdacha</sub> | **45** | 24 | 16 | 0 | 0 |
-| 863 | [Kyaw Nyein Phyo](https://github.com/kyawnyeinphyo) <sub>&#64;kyawnyeinphyo</sub> | **45** | 24 | 0 | 0 | 0 |
-| 864 | [Bank](https://github.com/kritsanapr) <sub>&#64;kritsanapr</sub> | **44** | 44 | 0 | 0 | 0 |
-| 865 | [Wanasak Suraintaranggoon](https://github.com/wanasak) <sub>&#64;wanasak</sub> | **44** | 37 | 4 | 0 | 0 |
-| 866 | [Thiha Kyaw](https://github.com/thawhakyi) <sub>&#64;thawhakyi</sub> | **44** | 33 | 9 | 0 | 0 |
-| 867 | [Memphis DiAngelis](https://github.com/earthtomemphis) <sub>&#64;earthtomemphis</sub> | **44** | 33 | 1 | 0 | 0 |
-| 868 | [Nasrun Hayeeyama](https://github.com/neverholiday) <sub>&#64;neverholiday</sub> | **44** | 24 | 6 | 4 | 0 |
+| 831 | [Ronnakorn Hompoa](https://github.com/kasettakorn) <sub>&#64;kasettakorn</sub> | **50** | 45 | 0 | 0 | 3 |
+| 832 | [Apiwatz Lee](https://github.com/apiwatz-lee) <sub>&#64;apiwatz-lee</sub> | **50** | 43 | 0 | 0 | 1 |
+| 833 | [Phakhawat Chullamonthon](https://github.com/phakhawatchu) <sub>&#64;phakhawatchu</sub> | **50** | 40 | 0 | 0 | 0 |
+| 834 | [Pawat Nakpiphatkul](https://github.com/guitarpawat) <sub>&#64;guitarpawat</sub> | **50** | 32 | 12 | 0 | 4 |
+| 835 | [Tananan Tangthanachaikul](https://github.com/MicroBenz) <sub>&#64;MicroBenz</sub> | **49** | 46 | 1 | 0 | 1 |
+| 836 | [Phuwadon Decharam](https://github.com/phu024) <sub>&#64;phu024</sub> | **49** | 43 | 0 | 0 | 0 |
+| 837 | [Tirapong Chaiyakun](https://github.com/deawx) <sub>&#64;deawx</sub> | **49** | 37 | 0 | 0 | 0 |
+| 838 | [Phu Tanadol Deachprapakorn](https://github.com/PutawanDE) <sub>&#64;PutawanDE</sub> | **49** | 36 | 7 | 0 | 2 |
+| 839 | [ctben](https://github.com/ctben) <sub>&#64;ctben</sub> | **49** | 21 | 1 | 0 | 8 |
+| 840 | [Myo Win ( Ezekiel )](https://github.com/MyoWin-andrDev) <sub>&#64;MyoWin-andrDev</sub> | **48** | 43 | 0 | 0 | 0 |
+| 841 | [Janos Beaumont](https://github.com/lotkao) <sub>&#64;lotkao</sub> | **47** | 42 | 1 | 0 | 0 |
+| 842 | [Yuil](https://github.com/YuilTripathee) <sub>&#64;YuilTripathee</sub> | **47** | 40 | 4 | 0 | 0 |
+| 843 | [Uttom Akash](https://github.com/uttom-akash) <sub>&#64;uttom-akash</sub> | **47** | 38 | 4 | 1 | 1 |
+| 844 | [Anan P.](https://github.com/ManUnit) <sub>&#64;ManUnit</sub> | **47** | 37 | 0 | 0 | 0 |
+| 845 | [Neverlock](https://github.com/neverlock) <sub>&#64;neverlock</sub> | **47** | 23 | 16 | 0 | 0 |
+| 846 | [Chatpong Voranartaksorn](https://github.com/psychvc) <sub>&#64;psychvc</sub> | **47** | 23 | 2 | 0 | 4 |
+| 847 | [Aung Thiha](https://github.com/AungThiha) <sub>&#64;AungThiha</sub> | **46** | 45 | 0 | 0 | 0 |
+| 848 | [Chanotai Krajeam](https://github.com/boomchanotai) <sub>&#64;boomchanotai</sub> | **46** | 41 | 0 | 0 | 2 |
+| 849 | [Monpriya T.](https://github.com/eveem) <sub>&#64;eveem</sub> | **46** | 41 | 5 | 0 | 0 |
+| 850 | [Jirayu Kanda](https://github.com/notyes) <sub>&#64;notyes</sub> | **46** | 41 | 0 | 0 | 0 |
+| 851 | [Nawapong Sitaruno](https://github.com/11SF) <sub>&#64;11SF</sub> | **46** | 37 | 1 | 0 | 0 |
+| 852 | [Issarapong](https://github.com/issarapong) <sub>&#64;issarapong</sub> | **46** | 34 | 0 | 0 | 0 |
+| 853 | [SARAN PHITAKKHETKANCHANA](https://github.com/Sarankung) <sub>&#64;Sarankung</sub> | **46** | 2 | 0 | 0 | 0 |
+| 854 | [Lhong](https://github.com/julongdragon) <sub>&#64;julongdragon</sub> | **46** | 0 | 0 | 0 | 0 |
+| 855 | [Surapas H.](https://github.com/surapas) <sub>&#64;surapas</sub> | **46** | 0 | 0 | 0 | 0 |
+| 856 | [Tophy](https://github.com/tophymastery) <sub>&#64;tophymastery</sub> | **46** | 0 | 42 | 0 | 0 |
+| 857 | [Nattapon Rattajak](https://github.com/mzget) <sub>&#64;mzget</sub> | **45** | 43 | 0 | 0 | 0 |
+| 858 | [Watcharapol Yotadee](https://github.com/WatcharapolxFa) <sub>&#64;WatcharapolxFa</sub> | **45** | 43 | 0 | 0 | 0 |
+| 859 | [Piyapol Raengtip](https://github.com/TwilightInSunday) <sub>&#64;TwilightInSunday</sub> | **45** | 39 | 1 | 0 | 0 |
+| 860 | [Uncle Engineer](https://github.com/UncleEngineer) <sub>&#64;UncleEngineer</sub> | **45** | 35 | 0 | 0 | 0 |
+| 861 | [Vijak Khajornritdacha](https://github.com/khajornritdacha) <sub>&#64;khajornritdacha</sub> | **45** | 24 | 16 | 0 | 0 |
+| 862 | [Kyaw Nyein Phyo](https://github.com/kyawnyeinphyo) <sub>&#64;kyawnyeinphyo</sub> | **45** | 24 | 0 | 0 | 0 |
+| 863 | [Bank](https://github.com/kritsanapr) <sub>&#64;kritsanapr</sub> | **44** | 44 | 0 | 0 | 0 |
+| 864 | [Wanasak Suraintaranggoon](https://github.com/wanasak) <sub>&#64;wanasak</sub> | **44** | 37 | 4 | 0 | 0 |
+| 865 | [Thiha Kyaw](https://github.com/thawhakyi) <sub>&#64;thawhakyi</sub> | **44** | 33 | 9 | 0 | 0 |
+| 866 | [Memphis DiAngelis](https://github.com/earthtomemphis) <sub>&#64;earthtomemphis</sub> | **44** | 33 | 1 | 0 | 0 |
+| 867 | [Nasrun Hayeeyama](https://github.com/neverholiday) <sub>&#64;neverholiday</sub> | **44** | 24 | 6 | 4 | 0 |
+| 868 | [Pakagrong Lebel](https://github.com/pakagronglb) <sub>&#64;pakagronglb</sub> | **44** | 3 | 0 | 0 | 0 |
 | 869 | [vachirawit laolod](https://github.com/M4R14) <sub>&#64;M4R14</sub> | **43** | 39 | 1 | 0 | 0 |
 | 870 | [Jirakrit T.](https://github.com/jirakrit-tkp) <sub>&#64;jirakrit-tkp</sub> | **43** | 39 | 2 | 0 | 0 |
 | 871 | [Keattisak](https://github.com/OKeattisak) <sub>&#64;OKeattisak</sub> | **43** | 36 | 1 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,383 of 2,496 discovered developers (1,113 awaiting measurement).
+- **Measured:** 1,383 of 2,498 discovered developers (1,115 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.
