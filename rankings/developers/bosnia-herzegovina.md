@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><a href="https://github.com/muhamed-didovic"><img src="https://avatars.githubusercontent.com/u/3872717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhamed-didovic"><b>Muhamed</b></a><br><sub>&#64;muhamed-didovic</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">101</td>
+<td align="right">100</td>
 <td><sub>Sarajevo</sub></td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/amarbeslija"><img src="https://avatars.githubusercontent.com/u/16108389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amarbeslija"><b>Amar Bešlija</b></a><br><sub>&#64;amarbeslija</sub></td>
-<td align="right"><b>51</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">4</td>
 <td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
 </tr>
@@ -570,38 +570,38 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/Aske21"><img src="https://avatars.githubusercontent.com/u/47534735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aske21"><b>Asim Veledarević</b></a><br><sub>&#64;Aske21</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">24</td>
-<td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/viktoracoric"><img src="https://avatars.githubusercontent.com/u/75931137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viktoracoric"><b>Viktor-Alojzije Ćorić</b></a><br><sub>&#64;viktoracoric</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">20</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mstijak"><b>Marko Stijak</b></a><br><sub>&#64;mstijak</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">37</td>
 <td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/kaizerpwn"><img src="https://avatars.githubusercontent.com/u/70588174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaizerpwn"><b>Ibrahim Okić</b></a><br><sub>&#64;kaizerpwn</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">28</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/EnisMulic"><img src="https://avatars.githubusercontent.com/u/17247763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnisMulic"><b>Enis Mulić</b></a><br><sub>&#64;EnisMulic</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">27</td>
 <td><sub>Sarajevo, Bosnia &amp; Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/Aske21"><img src="https://avatars.githubusercontent.com/u/47534735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aske21"><b>Asim Veledarević</b></a><br><sub>&#64;Aske21</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">24</td>
+<td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/mribica"><img src="https://avatars.githubusercontent.com/u/572842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mribica"><b>mmr</b></a><br><sub>&#64;mribica</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">16</td>
-<td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/admirsaheta"><img src="https://avatars.githubusercontent.com/u/81534875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admirsaheta"><b>Admir Šaheta</b></a><br><sub>&#64;admirsaheta</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">161</td>
 <td><sub>Kiseljak</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/goran1010"><img src="https://avatars.githubusercontent.com/u/25707370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goran1010"><b>Goran Jović</b></a><br><sub>&#64;goran1010</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">49</td>
 <td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/AT95BL"><img src="https://avatars.githubusercontent.com/u/105111762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AT95BL"><b>Andrej Trožić</b></a><br><sub>&#64;AT95BL</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">29</td>
 <td><sub>Banja Luka</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/mribica"><img src="https://avatars.githubusercontent.com/u/572842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mribica"><b>mmr</b></a><br><sub>&#64;mribica</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">16</td>
+<td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
 </tr>
 </tbody>
 </table>
@@ -753,9 +753,9 @@
 | 119 | [Muhammed Talić](https://github.com/tala-coder) <sub>&#64;tala-coder</sub> | **32** | 13 | <sub>Sarajevo</sub> |
 | 120 | [Tarik Čelik](https://github.com/tschelik) <sub>&#64;tschelik</sub> | **32** | 1 | <sub>Sarajevo, BiH</sub> |
 | 121 | [Merima Aličić](https://github.com/merima98) <sub>&#64;merima98</sub> | **31** | 58 | <sub>Bosnia and Herzegovina</sub> |
-| 122 | [Mirza Učanbarlić](https://github.com/supersonicbyte) <sub>&#64;supersonicbyte</sub> | **31** | 56 | <sub>Sarajevo</sub> |
-| 123 | [Emir Softić](https://github.com/emchooo) <sub>&#64;emchooo</sub> | **31** | 13 | <sub>Bosnia and Herzegovina</sub> |
-| 124 | [Kerim Imamović](https://github.com/kimamovic21) <sub>&#64;kimamovic21</sub> | **30** | 207 | <sub>Bosnia and Herzegovina</sub> |
+| 122 | [Emir Softić](https://github.com/emchooo) <sub>&#64;emchooo</sub> | **31** | 13 | <sub>Bosnia and Herzegovina</sub> |
+| 123 | [Kerim Imamović](https://github.com/kimamovic21) <sub>&#64;kimamovic21</sub> | **30** | 207 | <sub>Bosnia and Herzegovina</sub> |
+| 124 | [Mirza Učanbarlić](https://github.com/supersonicbyte) <sub>&#64;supersonicbyte</sub> | **30** | 56 | <sub>Sarajevo</sub> |
 | 125 | [Mirza Abazovic](https://github.com/MirzaAbazovic) <sub>&#64;MirzaAbazovic</sub> | **30** | 48 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 126 | [Saša Žuža](https://github.com/SasaZuza) <sub>&#64;SasaZuza</sub> | **30** | 39 | <sub>Sarajevo</sub> |
 | 127 | [Ismail Brkic](https://github.com/ismi4) <sub>&#64;ismi4</sub> | **30** | 35 | <sub>Tuzla, Bosnia and Herzegovina</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,299 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,298 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 83 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -51,7 +51,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
-| 1 | 🇰🇪 [Kenya](./kenya.md) | 🟡 1,000 | 158k | <sub>&#64;JohnMwendwa · 46k</sub> |
+| 1 | 🇰🇪 [Kenya](./kenya.md) | 🟡 1,000 | 158k | <sub>&#64;JohnMwendwa · 47k</sub> |
 | 2 | 🇪🇬 [Egypt](./egypt.md) | 🟡 1,000 | 104k | <sub>&#64;AbdeenM · 8.4k</sub> |
 | 3 | 🇳🇬 [Nigeria](./nigeria.md) | 🟡 1,000 | 79k | <sub>&#64;OnyedikaBenjamin · 6.6k</sub> |
 | 4 | 🇲🇦 [Morocco](./morocco.md) | 🟡 1,000 | 59k | <sub>&#64;alaesic · 4.1k</sub> |
@@ -223,7 +223,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 46 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 136 | 1.3k | <sub>&#64;rahulwagh · 634</sub> |
 | 47 | 🇬🇬 [Guernsey](./guernsey.md) | 🟢 153 | 1.0k | <sub>&#64;damieng · 776</sub> |
 | 48 | 🇲🇨 [Monaco](./monaco.md) | 🟢 393 | 966 | <sub>&#64;aplatoff · 131</sub> |
-| 49 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟢 135 | 688 | <sub>&#64;kruseio · 187</sub> |
+| 49 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟢 135 | 689 | <sub>&#64;kruseio · 187</sub> |
 | 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟢 132 | 576 | <sub>&#64;agustingianni · 215</sub> |
 | 51 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟢 63 | 370 | <sub>&#64;10d9e · 107</sub> |
 | 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 103 | 327 | <sub>&#64;xin-amen · 147</sub> |

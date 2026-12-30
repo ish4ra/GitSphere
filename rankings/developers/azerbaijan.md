@@ -1178,8 +1178,8 @@
 | 528 | [Vagif Rasulzade](https://github.com/vagifrasulzade) <sub>&#64;vagifrasulzade</sub> | **27** | 60 | <sub>Azerbaijan,Baku</sub> |
 | 529 | [Elvin](https://github.com/Elvin-Mammadli) <sub>&#64;Elvin-Mammadli</sub> | **27** | 44 | <sub>Azerbaijan</sub> |
 | 530 | [Hajar Huseynova](https://github.com/hajarhuseynova) <sub>&#64;hajarhuseynova</sub> | **27** | 42 | <sub>Baku</sub> |
-| 531 | [Nigar She](https://github.com/Nigar2) <sub>&#64;Nigar2</sub> | **27** | 29 | <sub>Baku,Azerbaijan</sub> |
-| 532 | [Aziz Nadirov](https://github.com/AzizNadirov) <sub>&#64;AzizNadirov</sub> | **27** | 27 | <sub>Azerbaijan</sub> |
+| 531 | [Aziz Nadirov](https://github.com/AzizNadirov) <sub>&#64;AzizNadirov</sub> | **27** | 29 | <sub>Azerbaijan</sub> |
+| 532 | [Nigar She](https://github.com/Nigar2) <sub>&#64;Nigar2</sub> | **27** | 29 | <sub>Baku,Azerbaijan</sub> |
 | 533 | [Amil Alizada](https://github.com/amilalizada) <sub>&#64;amilalizada</sub> | **27** | 26 | <sub>Baku/Azerbaijan</sub> |
 | 534 | [Ilkin Mammadli](https://github.com/ilkinm03) <sub>&#64;ilkinm03</sub> | **27** | 26 | <sub>Baku, Azerbaijan</sub> |
 | 535 | [Nurlan Garash](https://github.com/nurlangarash) <sub>&#64;nurlangarash</sub> | **27** | 25 | <sub>baku, azerbaijan</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

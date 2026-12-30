@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mattpocock"><img src="https://avatars.githubusercontent.com/u/28293365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattpocock"><b>Matt Pocock</b></a><br><sub>&#64;mattpocock</sub></td>
-<td align="right"><b>62,421</b></td>
+<td align="right"><b>62,429</b></td>
 <td align="right">228</td>
 <td><sub>Oxfordshire</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/threepointone"><img src="https://avatars.githubusercontent.com/u/18808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/threepointone"><b>Sunil Pai</b></a><br><sub>&#64;threepointone</sub></td>
-<td align="right"><b>4,605</b></td>
+<td align="right"><b>4,606</b></td>
 <td align="right">361</td>
 <td><sub>Newcastle Upon Tyne, England</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/photonstorm"><img src="https://avatars.githubusercontent.com/u/164476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/photonstorm"><b>Richard Davey</b></a><br><sub>&#64;photonstorm</sub></td>
-<td align="right"><b>3,586</b></td>
+<td align="right"><b>3,585</b></td>
 <td align="right">40</td>
 <td><sub>UK</sub></td>
 </tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/daylerees"><img src="https://avatars.githubusercontent.com/u/207870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daylerees"><b>Dayle Rees</b></a><br><sub>&#64;daylerees</sub></td>
-<td align="right"><b>2,850</b></td>
+<td align="right"><b>2,849</b></td>
 <td align="right">40</td>
 <td><sub>Wales, UK</sub></td>
 </tr>
@@ -1024,7 +1024,7 @@
 | 382 | [Roberto Tyley](https://github.com/rtyley) <sub>&#64;rtyley</sub> | **860** | 191 | <sub>London, United Kingdom</sub> |
 | 383 | [G6EJD - David](https://github.com/G6EJD) <sub>&#64;G6EJD</sub> | **859** | 187 | <sub>UK</sub> |
 | 384 | [Jeremy Skinner](https://github.com/JeremySkinner) <sub>&#64;JeremySkinner</sub> | **859** | 56 | <sub>UK</sub> |
-| 385 | [Ronan Sandford](https://github.com/wighawag) <sub>&#64;wighawag</sub> | **857** | 665 | <sub>Dundee, Scotland</sub> |
+| 385 | [Ronan Sandford](https://github.com/wighawag) <sub>&#64;wighawag</sub> | **858** | 665 | <sub>Dundee, Scotland</sub> |
 | 386 | [Andy McDonald](https://github.com/andymcdgeo) <sub>&#64;andymcdgeo</sub> | **857** | 37 | <sub>Aberdeen, Scotland</sub> |
 | 387 | [Yusuf Ganiyu](https://github.com/airscholar) <sub>&#64;airscholar</sub> | **853** | 135 | <sub>England, United Kingdom</sub> |
 | 388 | [James Spurin](https://github.com/spurin) <sub>&#64;spurin</sub> | **853** | 119 | <sub>London</sub> |

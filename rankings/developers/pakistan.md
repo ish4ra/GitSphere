@@ -939,14 +939,14 @@
 | 297 | [Nadir Abbas](https://github.com/nadirabbas) <sub>&#64;nadirabbas</sub> | **218** | 55 | <sub>Islamabad, Pakistan</sub> |
 | 298 | [Muhammad Ahmed](https://github.com/Ahmed-dev2007) <sub>&#64;Ahmed-dev2007</sub> | **217** | 19 | <sub>Pakistan</sub> |
 | 299 | [Dark Coder](https://github.com/codewithdark-git) <sub>&#64;codewithdark-git</sub> | **216** | 118 | <sub>Peshawar, Pakistan</sub> |
-| 300 | [Zain Latif](https://github.com/zainlatif) <sub>&#64;zainlatif</sub> | **214** | 25 | <sub>Faisalabad, Punjab, Pakistan</sub> |
-| 301 | [Irum Shahzadi](https://github.com/irum-shah78) <sub>&#64;irum-shah78</sub> | **213** | 78 | <sub>Lahore, Pakistan</sub> |
-| 302 | [Bilal Shahzad](https://github.com/bilalshahzad139) <sub>&#64;bilalshahzad139</sub> | **213** | 64 | <sub>Lahore, Pakistan</sub> |
-| 303 | [Ali Taqi Wajid](https://github.com/TheFlash2k) <sub>&#64;TheFlash2k</sub> | **213** | 53 | <sub>Rawalpindi, Punjab, Pakistan</sub> |
-| 304 | [MerryGit](https://github.com/Omair-Akbar) <sub>&#64;Omair-Akbar</sub> | **213** | 47 | <sub>Pakistan</sub> |
+| 300 | [Irum Shahzadi](https://github.com/irum-shah78) <sub>&#64;irum-shah78</sub> | **213** | 78 | <sub>Lahore, Pakistan</sub> |
+| 301 | [Bilal Shahzad](https://github.com/bilalshahzad139) <sub>&#64;bilalshahzad139</sub> | **213** | 64 | <sub>Lahore, Pakistan</sub> |
+| 302 | [Ali Taqi Wajid](https://github.com/TheFlash2k) <sub>&#64;TheFlash2k</sub> | **213** | 53 | <sub>Rawalpindi, Punjab, Pakistan</sub> |
+| 303 | [MerryGit](https://github.com/Omair-Akbar) <sub>&#64;Omair-Akbar</sub> | **213** | 47 | <sub>Pakistan</sub> |
+| 304 | [Zain Latif](https://github.com/zainlatif) <sub>&#64;zainlatif</sub> | **213** | 25 | <sub>Faisalabad, Punjab, Pakistan</sub> |
 | 305 | [SARTAJ ALI](https://github.com/Sartaj-Ali) <sub>&#64;Sartaj-Ali</sub> | **213** | 11 | <sub>Gilgit Baltistan Pakistan</sub> |
-| 306 | [Syed Abrar Ahmed Shah](https://github.com/saas786) <sub>&#64;saas786</sub> | **211** | 1,227 | <sub>Pakistan</sub> |
-| 307 | [Tahrim Bilal](https://github.com/Tahrim19) <sub>&#64;Tahrim19</sub> | **211** | 47 | <sub>Pakistan</sub> |
+| 306 | [Tahrim Bilal](https://github.com/Tahrim19) <sub>&#64;Tahrim19</sub> | **211** | 47 | <sub>Pakistan</sub> |
+| 307 | [Syed Abrar Ahmed Shah](https://github.com/saas786) <sub>&#64;saas786</sub> | **210** | 1,227 | <sub>Pakistan</sub> |
 | 308 | [Usman Akram](https://github.com/mua22) <sub>&#64;mua22</sub> | **210** | 63 | <sub>Lahore</sub> |
 | 309 | [hasan](https://github.com/hasan-rizwan) <sub>&#64;hasan-rizwan</sub> | **210** | 24 | <sub>Khi, PK</sub> |
 | 310 | [Syed Muhammad Uzair](https://github.com/uzairrehan) <sub>&#64;uzairrehan</sub> | **210** | 24 | <sub>Pakistan, Karachi</sub> |
@@ -959,8 +959,8 @@
 | 317 | [Muhammad Talha Khan](https://github.com/MTK911) <sub>&#64;MTK911</sub> | **202** | 13 | <sub>Pakistan</sub> |
 | 318 | [Sohaib Ilyas](https://github.com/sohaibilyas) <sub>&#64;sohaibilyas</sub> | **201** | 40 | <sub>Pakistan</sub> |
 | 319 | [Muhammad Ahmad](https://github.com/iammuhammadahmad) <sub>&#64;iammuhammadahmad</sub> | **201** | 20 | <sub>Pakistan</sub> |
-| 320 | [Meharma Arif](https://github.com/meharma-arif-developer) <sub>&#64;meharma-arif-developer</sub> | **201** | 20 | <sub>Lahore, Punjab, Pakistan</sub> |
-| 321 | [Saud Afzal](https://github.com/saudafzal25) <sub>&#64;saudafzal25</sub> | **201** | 11 | <sub>Faisalabad (Pakistan)</sub> |
+| 320 | [Saud Afzal](https://github.com/saudafzal25) <sub>&#64;saudafzal25</sub> | **201** | 11 | <sub>Faisalabad (Pakistan)</sub> |
+| 321 | [Meharma Arif](https://github.com/meharma-arif-developer) <sub>&#64;meharma-arif-developer</sub> | **198** | 20 | <sub>Lahore, Punjab, Pakistan</sub> |
 | 322 | [Kiran Amin Panjwani](https://github.com/KiranAminPanjwani) <sub>&#64;KiranAminPanjwani</sub> | **197** | 64 | <sub>Karachi, Pakistan</sub> |
 | 323 | [Touseef Haider](https://github.com/Touseef-haider) <sub>&#64;Touseef-haider</sub> | **196** | 47 | <sub>karachi, Pakistan</sub> |
 | 324 | [Ishrat](https://github.com/ishratumar) <sub>&#64;ishratumar</sub> | **196** | 38 | <sub>Pakistan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

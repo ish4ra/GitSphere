@@ -777,7 +777,7 @@
 | 143 | [0xM4R71N](https://github.com/0xMartin) <sub>&#64;0xMartin</sub> | **210** | 39 | <sub>Czech Republic</sub> |
 | 144 | [Lucas Constantino Silva](https://github.com/lucasconstantino) <sub>&#64;lucasconstantino</sub> | **208** | 191 | <sub>Prague, CZ</sub> |
 | 145 | [Jakub Vysoký](https://github.com/kvbik) <sub>&#64;kvbik</sub> | **208** | 55 | <sub>roudnice nad labem, czech repub…</sub> |
-| 146 | [Jan Tojnar](https://github.com/jtojnar) <sub>&#64;jtojnar</sub> | **207** | 446 | <sub>Czech Republic</sub> |
+| 146 | [Jan Tojnar](https://github.com/jtojnar) <sub>&#64;jtojnar</sub> | **207** | 448 | <sub>Czech Republic</sub> |
 | 147 | [Radek Vymětalík](https://github.com/RadekVyM) <sub>&#64;RadekVyM</sub> | **207** | 20 | <sub>Czech Republic</sub> |
 | 148 | [Marcel Dopita](https://github.com/moneytoo) <sub>&#64;moneytoo</sub> | **206** | 25 | <sub>Czech Republic</sub> |
 | 149 | [Tomas Vondra](https://github.com/tvondra) <sub>&#64;tvondra</sub> | **204** | 113 | <sub>Prague</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

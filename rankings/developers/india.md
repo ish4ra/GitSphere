@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
+| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/LondheShubham153"><img src="https://avatars.githubusercontent.com/u/23608523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LondheShubham153"><b>Shubham Londhe</b></a><br><sub>&#64;LondheShubham153</sub></td>
-<td align="right"><b>11,367</b></td>
+<td align="right"><b>11,369</b></td>
 <td align="right">217</td>
 <td><sub>Pune, Maharashtra</sub></td>
 </tr>
@@ -1501,11 +1501,11 @@
 | 843 | [Abhishek D. Patil](https://github.com/abhishek-0713) <sub>&#64;abhishek-0713</sub> | **452** | 28 | <sub>Pune, Maharashtra, India</sub> |
 | 844 | [Alok Yadav](https://github.com/alokproc) <sub>&#64;alokproc</sub> | **451** | 398 | <sub>Mumbai</sub> |
 | 845 | [qudsiya shaikh](https://github.com/qudsiyashaikh) <sub>&#64;qudsiyashaikh</sub> | **451** | 46 | <sub>Akola, Maharashtra</sub> |
-| 846 | [Gaurav Singh](https://github.com/automationhacks) <sub>&#64;automationhacks</sub> | **450** | 85 | <sub>India</sub> |
-| 847 | [Shreyas Chavhan](https://github.com/shreyaschavhan) <sub>&#64;shreyaschavhan</sub> | **450** | 77 | <sub>Remote, India</sub> |
-| 848 | [Abhishek kumar](https://github.com/Abhis113) <sub>&#64;Abhis113</sub> | **450** | 47 | <sub>Patna,Bihar</sub> |
-| 849 | [thearjunl](https://github.com/thearjunl) <sub>&#64;thearjunl</sub> | **450** | 27 | <sub>India</sub> |
-| 850 | [Ashish Kumar Verma](https://github.com/imdigitalashish) <sub>&#64;imdigitalashish</sub> | **449** | 170 | <sub>India</sub> |
+| 846 | [Ashish Kumar Verma](https://github.com/imdigitalashish) <sub>&#64;imdigitalashish</sub> | **450** | 170 | <sub>India</sub> |
+| 847 | [Gaurav Singh](https://github.com/automationhacks) <sub>&#64;automationhacks</sub> | **450** | 85 | <sub>India</sub> |
+| 848 | [Shreyas Chavhan](https://github.com/shreyaschavhan) <sub>&#64;shreyaschavhan</sub> | **450** | 77 | <sub>Remote, India</sub> |
+| 849 | [Abhishek kumar](https://github.com/Abhis113) <sub>&#64;Abhis113</sub> | **450** | 47 | <sub>Patna,Bihar</sub> |
+| 850 | [thearjunl](https://github.com/thearjunl) <sub>&#64;thearjunl</sub> | **450** | 27 | <sub>India</sub> |
 | 851 | [sar12.8thi](https://github.com/sarthidarji128) <sub>&#64;sarthidarji128</sub> | **449** | 73 | <sub>Mumbai, Maharashtra</sub> |
 | 852 | [Arnab Sen](https://github.com/arnabsen1729) <sub>&#64;arnabsen1729</sub> | **448** | 138 | <sub>Bangalore, India</sub> |
 | 853 | [Alok Raj](https://github.com/alok722) <sub>&#64;alok722</sub> | **448** | 72 | <sub>Bangalore, IN</sub> |

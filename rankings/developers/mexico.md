@@ -790,19 +790,19 @@
 | 156 | [Diego Magaña Álvarez](https://github.com/Diegoo717) <sub>&#64;Diegoo717</sub> | **217** | 8 | <sub>Guanajuato, México</sub> |
 | 157 | [Miguel Segura](https://github.com/MiguelBrav) <sub>&#64;MiguelBrav</sub> | **216** | 45 | <sub>Cerro Azul, Ver.</sub> |
 | 158 | [Ana Villanueva](https://github.com/anagvillanueva) <sub>&#64;anagvillanueva</sub> | **214** | 33 | <sub>México</sub> |
-| 159 | [Federico Daniel Colombo](https://github.com/thepirat000) <sub>&#64;thepirat000</sub> | **213** | 30 | <sub>México</sub> |
+| 159 | [Federico Daniel Colombo](https://github.com/thepirat000) <sub>&#64;thepirat000</sub> | **212** | 30 | <sub>México</sub> |
 | 160 | [Alvaro Capaceta](https://github.com/INGCapaDev) <sub>&#64;INGCapaDev</sub> | **212** | 19 | <sub>Mazatlan, Sinaloa, Mexico.</sub> |
 | 161 | [p0pc0rninj4](https://github.com/hackermexico) <sub>&#64;hackermexico</sub> | **211** | 149 | <sub>México</sub> |
-| 162 | [Código IoT](https://github.com/codigo-iot) <sub>&#64;codigo-iot</sub> | **205** | 110 | <sub>CDMX</sub> |
-| 163 | [ZM](https://github.com/TsukiZombina) <sub>&#64;TsukiZombina</sub> | **205** | 82 | <sub>Mexico City</sub> |
-| 164 | [Norberto Ortigoza](https://github.com/hiphoox) <sub>&#64;hiphoox</sub> | **205** | 67 | <sub>Mexico DF</sub> |
+| 162 | [Norberto Ortigoza](https://github.com/hiphoox) <sub>&#64;hiphoox</sub> | **206** | 67 | <sub>Mexico DF</sub> |
+| 163 | [Código IoT](https://github.com/codigo-iot) <sub>&#64;codigo-iot</sub> | **205** | 110 | <sub>CDMX</sub> |
+| 164 | [ZM](https://github.com/TsukiZombina) <sub>&#64;TsukiZombina</sub> | **205** | 82 | <sub>Mexico City</sub> |
 | 165 | [C Alonso C Ortega](https://github.com/AlonsoK28) <sub>&#64;AlonsoK28</sub> | **205** | 31 | <sub>México</sub> |
 | 166 | [Nhomar &#91;Vauxoo&#93;](https://github.com/nhomar) <sub>&#64;nhomar</sub> | **203** | 73 | <sub>Colima - México</sub> |
-| 167 | [Edgar Ramírez Mondragón](https://github.com/edgarrmondragon) <sub>&#64;edgarrmondragon</sub> | **201** | 65 | <sub>Mexico</sub> |
+| 167 | [Edgar Ramírez Mondragón](https://github.com/edgarrmondragon) <sub>&#64;edgarrmondragon</sub> | **202** | 66 | <sub>Mexico</sub> |
 | 168 | [. ୨୧ ݁⠀᥎꫶ׁׅᥱᥒㅤׄ ׅ !!](https://github.com/angelizd) <sub>&#64;angelizd</sub> | **201** | 1 | <sub>⭒ lurking or off-tab, w2i. ( ੭…</sub> |
 | 169 | [Erick Lobatón](https://github.com/lo7eser) <sub>&#64;lo7eser</sub> | **200** | 3 | <sub>CDMX</sub> |
-| 170 | [klozz (TeamMEX)](https://github.com/Klozz) <sub>&#64;Klozz</sub> | **198** | 737 | <sub>Michoacán , México</sub> |
-| 171 | [Kyle King](https://github.com/KyleKing) <sub>&#64;KyleKing</sub> | **198** | 96 | <sub>Mexico CIty</sub> |
+| 170 | [Kyle King](https://github.com/KyleKing) <sub>&#64;KyleKing</sub> | **199** | 96 | <sub>Mexico CIty</sub> |
+| 171 | [klozz (TeamMEX)](https://github.com/Klozz) <sub>&#64;Klozz</sub> | **198** | 737 | <sub>Michoacán , México</sub> |
 | 172 | [Oscar Javier Blancarte Iturralde](https://github.com/oscarjb1) <sub>&#64;oscarjb1</sub> | **198** | 37 | <sub>Mexico City</sub> |
 | 173 | [Jorge Barba](https://github.com/barba99) <sub>&#64;barba99</sub> | **197** | 64 | <sub>México</sub> |
 | 174 | [J. Christian Romero Hernández](https://github.com/jcromerohdz) <sub>&#64;jcromerohdz</sub> | **196** | 275 | <sub>Tijuana, Baja California, México</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

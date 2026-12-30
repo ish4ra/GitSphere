@@ -1146,17 +1146,17 @@
 | 302 | [KodjoDesire](https://github.com/ErdisKodjo) <sub>&#64;ErdisKodjo</sub> | **50** | 43 | 0 | 0 | 0 |
 | 303 | [403&#95;Forbidden](https://github.com/kemh-xD) <sub>&#64;kemh-xD</sub> | **50** | 35 | 9 | 0 | 0 |
 | 304 | [Marcelin](https://github.com/akpmarcelin) <sub>&#64;akpmarcelin</sub> | **50** | 34 | 4 | 1 | 0 |
-| 305 | [salomon](https://github.com/salomonAMS) <sub>&#64;salomonAMS</sub> | **49** | 47 | 0 | 0 | 0 |
-| 306 | [Jean M. DJANTA](https://github.com/John-Lion01) <sub>&#64;John-Lion01</sub> | **49** | 46 | 0 | 0 | 0 |
-| 307 | [GNANGBA Sam Samuel](https://github.com/samy2gnangba) <sub>&#64;samy2gnangba</sub> | **49** | 46 | 0 | 0 | 0 |
-| 308 | [AZIGLOSSOU Judith Gracia](https://github.com/ciajudith) <sub>&#64;ciajudith</sub> | **49** | 45 | 0 | 0 | 0 |
-| 309 | [Emmanuel Nono Komivi KOWOUVI (Alias: el…](https://github.com/elnomanu13) <sub>&#64;elnomanu13</sub> | **49** | 42 | 3 | 0 | 0 |
-| 310 | [Ahmad Ali Faris](https://github.com/ahmadali-faris) <sub>&#64;ahmadali-faris</sub> | **49** | 32 | 8 | 0 | 0 |
-| 311 | [KUEVI Ekoué Adelin](https://github.com/djehuti2023) <sub>&#64;djehuti2023</sub> | **48** | 45 | 1 | 0 | 0 |
-| 312 | [Affologistic](https://github.com/Affologistic) <sub>&#64;Affologistic</sub> | **48** | 45 | 0 | 0 | 0 |
-| 313 | [Sunday KOGBETSE](https://github.com/Chris19990) <sub>&#64;Chris19990</sub> | **48** | 40 | 0 | 0 | 0 |
-| 314 | [RomaricNadjire](https://github.com/RomaricNadjire) <sub>&#64;RomaricNadjire</sub> | **48** | 38 | 0 | 0 | 0 |
-| 315 | [Ekoué teddy junior AMAÏZO](https://github.com/xtedBenoit) <sub>&#64;xtedBenoit</sub> | **48** | 30 | 0 | 0 | 0 |
+| 305 | [Ekoué teddy junior AMAÏZO](https://github.com/xtedBenoit) <sub>&#64;xtedBenoit</sub> | **50** | 30 | 0 | 0 | 1 |
+| 306 | [salomon](https://github.com/salomonAMS) <sub>&#64;salomonAMS</sub> | **49** | 47 | 0 | 0 | 0 |
+| 307 | [Jean M. DJANTA](https://github.com/John-Lion01) <sub>&#64;John-Lion01</sub> | **49** | 46 | 0 | 0 | 0 |
+| 308 | [GNANGBA Sam Samuel](https://github.com/samy2gnangba) <sub>&#64;samy2gnangba</sub> | **49** | 46 | 0 | 0 | 0 |
+| 309 | [AZIGLOSSOU Judith Gracia](https://github.com/ciajudith) <sub>&#64;ciajudith</sub> | **49** | 45 | 0 | 0 | 0 |
+| 310 | [Emmanuel Nono Komivi KOWOUVI (Alias: el…](https://github.com/elnomanu13) <sub>&#64;elnomanu13</sub> | **49** | 42 | 3 | 0 | 0 |
+| 311 | [Ahmad Ali Faris](https://github.com/ahmadali-faris) <sub>&#64;ahmadali-faris</sub> | **49** | 32 | 8 | 0 | 0 |
+| 312 | [KUEVI Ekoué Adelin](https://github.com/djehuti2023) <sub>&#64;djehuti2023</sub> | **48** | 45 | 1 | 0 | 0 |
+| 313 | [Affologistic](https://github.com/Affologistic) <sub>&#64;Affologistic</sub> | **48** | 45 | 0 | 0 | 0 |
+| 314 | [Sunday KOGBETSE](https://github.com/Chris19990) <sub>&#64;Chris19990</sub> | **48** | 40 | 0 | 0 | 0 |
+| 315 | [RomaricNadjire](https://github.com/RomaricNadjire) <sub>&#64;RomaricNadjire</sub> | **48** | 38 | 0 | 0 | 0 |
 | 316 | [Lionel-Believe Akiwola Koffi OLYMPIO](https://github.com/lionel-olympio) <sub>&#64;lionel-olympio</sub> | **47** | 44 | 2 | 0 | 0 |
 | 317 | [Yavin Kokouvi MITEKOR](https://github.com/yavin228) <sub>&#64;yavin228</sub> | **47** | 37 | 1 | 0 | 0 |
 | 318 | [PITO TILARI Essoron Julien](https://github.com/Julien-Codeur) <sub>&#64;Julien-Codeur</sub> | **47** | 37 | 0 | 0 | 0 |

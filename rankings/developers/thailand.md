@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/siriwatknp"><img src="https://avatars.githubusercontent.com/u/18292247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siriwatknp"><b>Siriwat K</b></a><br><sub>&#64;siriwatknp</sub></td>
-<td align="right"><b>933</b></td>
+<td align="right"><b>934</b></td>
 <td align="right">194</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -735,15 +735,15 @@
 | 101 | [Amornchai Kanokpullwad](https://github.com/zoonooz) <sub>&#64;zoonooz</sub> | **217** | 36 | <sub>Thailand</sub> |
 | 102 | [Prab](https://github.com/NotPrab) <sub>&#64;NotPrab</sub> | **217** | 7 | <sub>Thailand</sub> |
 | 103 | [Kevin Batdorf](https://github.com/KevinBatdorf) <sub>&#64;KevinBatdorf</sub> | **214** | 113 | <sub>Chiang Mai, Thailand</sub> |
-| 104 | [Taweechai Yuenyang](https://github.com/abe27) <sub>&#64;abe27</sub> | **211** | 76 | <sub>Plaeng Yao,Chachoengsao,Thailand</sub> |
+| 104 | [Taweechai Yuenyang](https://github.com/abe27) <sub>&#64;abe27</sub> | **212** | 76 | <sub>Plaeng Yao,Chachoengsao,Thailand</sub> |
 | 105 | [Twin Panitsombat](https://github.com/ruufimon) <sub>&#64;ruufimon</sub> | **210** | 126 | <sub>Bangkok</sub> |
 | 106 | [roylee0704](https://github.com/roylee0704) <sub>&#64;roylee0704</sub> | **209** | 200 | <sub>Bangkok, Thailand</sub> |
-| 107 | [DKKs-](https://github.com/mjkodkks) <sub>&#64;mjkodkks</sub> | **208** | 97 | <sub>Thailand, Kalasin</sub> |
-| 108 | [Palm](https://github.com/PalmDevs) <sub>&#64;PalmDevs</sub> | **208** | 23 | <sub>Thailand</sub> |
-| 109 | [Myat Min Soe](https://github.com/dev-myatminsoe) <sub>&#64;dev-myatminsoe</sub> | **208** | 7 | <sub>Bangkok, Thailand</sub> |
-| 110 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **205** | 176 | <sub>Thailand Bangkok</sub> |
-| 111 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **204** | 4,889 | <sub>Bangkok, Thailand.</sub> |
-| 112 | [Teerasej Jiraphatchandej](https://github.com/teerasej) <sub>&#64;teerasej</sub> | **204** | 521 | <sub>Thailand</sub> |
+| 107 | [Palm](https://github.com/PalmDevs) <sub>&#64;PalmDevs</sub> | **208** | 23 | <sub>Thailand</sub> |
+| 108 | [Myat Min Soe](https://github.com/dev-myatminsoe) <sub>&#64;dev-myatminsoe</sub> | **208** | 7 | <sub>Bangkok, Thailand</sub> |
+| 109 | [DKKs-](https://github.com/mjkodkks) <sub>&#64;mjkodkks</sub> | **207** | 97 | <sub>Thailand, Kalasin</sub> |
+| 110 | [Teerasej Jiraphatchandej](https://github.com/teerasej) <sub>&#64;teerasej</sub> | **204** | 521 | <sub>Thailand</sub> |
+| 111 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **204** | 177 | <sub>Thailand Bangkok</sub> |
+| 112 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **203** | 4,889 | <sub>Bangkok, Thailand.</sub> |
 | 113 | [windows98SE](https://github.com/windows98SE) <sub>&#64;windows98SE</sub> | **199** | 16 | <sub>Thailand</sub> |
 | 114 | [Lucas Larroche](https://github.com/lucaslarroche) <sub>&#64;lucaslarroche</sub> | **198** | 4 | <sub>Thailand</sub> |
 | 115 | [Pun Butrach](https://github.com/validcube) <sub>&#64;validcube</sub> | **197** | 68 | <sub>Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

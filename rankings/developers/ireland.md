@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/mhausenblas"><img src="https://avatars.githubusercontent.com/u/52594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhausenblas"><b>Michael Hausenblas</b></a><br><sub>&#64;mhausenblas</sub></td>
-<td align="right"><b>1,328</b></td>
+<td align="right"><b>1,329</b></td>
 <td align="right">245</td>
 <td><sub>Galway, Ireland</sub></td>
 </tr>
@@ -787,17 +787,17 @@
 | 153 | [Matt Rudge](https://github.com/lechien73) <sub>&#64;lechien73</sub> | **207** | 154 | <sub>Dublin, Ireland</sub> |
 | 154 | [Thiago Kenji Okada](https://github.com/thiagokokada) <sub>&#64;thiagokokada</sub> | **207** | 117 | <sub>Dublin, Ireland</sub> |
 | 155 | [Aemie Jariwala](https://github.com/AemieJ) <sub>&#64;AemieJ</sub> | **206** | 77 | <sub>Dublin, Ireland</sub> |
-| 156 | [Nayeon Ryann Keum](https://github.com/NayeonKeum) <sub>&#64;NayeonKeum</sub> | **205** | 62 | <sub>Dublin</sub> |
+| 156 | [Nayeon Ryann Keum](https://github.com/NayeonKeum) <sub>&#64;NayeonKeum</sub> | **206** | 62 | <sub>Dublin</sub> |
 | 157 | [Alex Martinelli](https://github.com/5agado) <sub>&#64;5agado</sub> | **205** | 21 | <sub>Dublin, Ireland</sub> |
 | 158 | [David Gonzalez](https://github.com/dgonzalez) <sub>&#64;dgonzalez</sub> | **204** | 97 | <sub>Dublin</sub> |
 | 159 | [Saeed Misaghian (SaM)](https://github.com/SaM-92) <sub>&#64;SaM-92</sub> | **204** | 32 | <sub>Dublin, Ireland</sub> |
 | 160 | [Nik Tomazic](https://github.com/duplxey) <sub>&#64;duplxey</sub> | **202** | 137 | <sub>Ireland, Europe</sub> |
 | 161 | [Matiss Janis Aboltins](https://github.com/MatissJanis) <sub>&#64;MatissJanis</sub> | **202** | 42 | <sub>Dublin, Ireland</sub> |
 | 162 | [David Daly](https://github.com/ddivad195) <sub>&#64;ddivad195</sub> | **198** | 17 | <sub>Ireland</sub> |
-| 163 | [Alan Hughes](https://github.com/alanjhughes) <sub>&#64;alanjhughes</sub> | **197** | 50 | <sub>Galway, Ireland</sub> |
-| 164 | [Gavin Joyce](https://github.com/GavinJoyce) <sub>&#64;GavinJoyce</sub> | **196** | 190 | <sub>Dublin, Ireland</sub> |
-| 165 | [Liontron Systems](https://github.com/gavinlyonsrepo) <sub>&#64;gavinlyonsrepo</sub> | **196** | 95 | <sub>Ireland</sub> |
-| 166 | [Kris foster](https://github.com/kriscfoster) <sub>&#64;kriscfoster</sub> | **196** | 83 | <sub>Dublin, Ireland</sub> |
+| 163 | [Kris foster](https://github.com/kriscfoster) <sub>&#64;kriscfoster</sub> | **197** | 83 | <sub>Dublin, Ireland</sub> |
+| 164 | [Alan Hughes](https://github.com/alanjhughes) <sub>&#64;alanjhughes</sub> | **197** | 50 | <sub>Galway, Ireland</sub> |
+| 165 | [Gavin Joyce](https://github.com/GavinJoyce) <sub>&#64;GavinJoyce</sub> | **196** | 190 | <sub>Dublin, Ireland</sub> |
+| 166 | [Liontron Systems](https://github.com/gavinlyonsrepo) <sub>&#64;gavinlyonsrepo</sub> | **196** | 95 | <sub>Ireland</sub> |
 | 167 | [Anthony O&#39; Brien](https://github.com/auxfuse) <sub>&#64;auxfuse</sub> | **196** | 74 | <sub>Ireland</sub> |
 | 168 | [Angelo Failla](https://github.com/pallotron) <sub>&#64;pallotron</sub> | **196** | 26 | <sub>Dublin</sub> |
 | 169 | [Adam Lynch](https://github.com/adam-lynch) <sub>&#64;adam-lynch</sub> | **195** | 197 | <sub>Wexford, Ireland</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,436 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,448 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>550</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>550</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;57k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CG.json">JSON</a>
 
 </div>
 
@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Shadow8021"><img src="https://avatars.githubusercontent.com/u/116173539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shadow8021"><b>Red&#95;Sh&#64;dow</b></a><br><sub>&#64;Shadow8021 · 207 followers</sub></td>
-<td align="right"><b>1,025</b></td>
-<td align="right">1,002</td>
+<td align="right"><b>1,024</b></td>
+<td align="right">1,001</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/bienfaitshm"><img src="https://avatars.githubusercontent.com/u/64687565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bienfaitshm"><b>bienfait shomari</b></a><br><sub>&#64;bienfaitshm · 6 followers</sub></td>
-<td align="right"><b>994</b></td>
-<td align="right">942</td>
+<td align="right"><b>992</b></td>
+<td align="right">940</td>
 <td align="right">42</td>
 <td align="right">0</td>
 <td align="right">8</td>
@@ -179,15 +179,6 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/chadrackmbupiokajess"><img src="https://avatars.githubusercontent.com/u/235000206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chadrackmbupiokajess"><b>chadrackmbupiokajess</b></a><br><sub>&#64;chadrackmbupiokajess · 0 followers</sub></td>
-<td align="right"><b>498</b></td>
-<td align="right">478</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/emmanuelbilombosilaho"><img src="https://avatars.githubusercontent.com/u/271759509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuelbilombosilaho"><b>Emmanuel BILOMBO-SILAHO</b></a><br><sub>&#64;emmanuelbilombosilaho · 3 followers</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">456</td>
@@ -196,8 +187,17 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">19</td>
+<td><a href="https://github.com/chadrackmbupiokajess"><img src="https://avatars.githubusercontent.com/u/235000206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chadrackmbupiokajess"><b>chadrackmbupiokajess</b></a><br><sub>&#64;chadrackmbupiokajess · 0 followers</sub></td>
+<td align="right"><b>469</b></td>
+<td align="right">450</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">20</td>
-<td><a href="https://github.com/SedeoLeos"><img src="https://avatars.githubusercontent.com/u/88974755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SedeoLeos"><b>Slaega</b></a><br><sub>&#64;SedeoLeos · 8 followers</sub></td>
+<td><a href="https://github.com/SedeoLeos"><img src="https://avatars.githubusercontent.com/u/88974755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SedeoLeos"><b>Slaega</b></a><br><sub>&#64;SedeoLeos · 7 followers</sub></td>
 <td align="right"><b>451</b></td>
 <td align="right">320</td>
 <td align="right">115</td>

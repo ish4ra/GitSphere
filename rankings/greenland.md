@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/PennyHow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PennyHow/PyTrx"><b>PennyHow/PyTrx</b></a><br><sub>PyTrx is a Python object-oriented programme created for the purpose of calculating real-world measurements from oblique…</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -540,8 +540,8 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/Shivam-S-Singh"><img src="https://avatars.githubusercontent.com/u/73770451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shivam-S-Singh"><b>Shivam Singh</b></a><br><sub>&#64;Shivam-S-Singh · 0 followers</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">108</td>
+<td align="right"><b>118</b></td>
+<td align="right">115</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -729,8 +729,8 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/868-Anton"><img src="https://avatars.githubusercontent.com/u/65573035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/868-Anton"><b>Anton Graham</b></a><br><sub>&#64;868-Anton · 2 followers</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">50</td>
+<td align="right"><b>62</b></td>
+<td align="right">49</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -946,10 +946,10 @@
 | 110 | [Colin B. Chin Choy](https://github.com/cchinchoy) <sub>&#64;cchinchoy</sub> | **29** | 24 | 0 | 0 | 0 |
 | 111 | [Ravi Tancoo](https://github.com/RaviTancoo) <sub>&#64;RaviTancoo</sub> | **29** | 20 | 4 | 0 | 1 |
 | 112 | [Marcus Rodriguez](https://github.com/mrodriguez20020-tech) <sub>&#64;mrodriguez20020-tech</sub> | **29** | 11 | 11 | 5 | 0 |
-| 113 | [MelissaB](https://github.com/Melissa2482) <sub>&#64;Melissa2482</sub> | **28** | 21 | 0 | 0 | 0 |
-| 114 | [Geremi Quashie](https://github.com/GeremiQ) <sub>&#64;GeremiQ</sub> | **27** | 26 | 0 | 0 | 0 |
-| 115 | [Nag Medida](https://github.com/nagwww) <sub>&#64;nagwww</sub> | **27** | 14 | 13 | 0 | 0 |
-| 116 | [Nkosi Lawrence](https://github.com/VocAddict) <sub>&#64;VocAddict</sub> | **27** | 1 | 2 | 0 | 17 |
+| 113 | [Nkosi Lawrence](https://github.com/VocAddict) <sub>&#64;VocAddict</sub> | **29** | 1 | 2 | 0 | 19 |
+| 114 | [MelissaB](https://github.com/Melissa2482) <sub>&#64;Melissa2482</sub> | **28** | 21 | 0 | 0 | 0 |
+| 115 | [Geremi Quashie](https://github.com/GeremiQ) <sub>&#64;GeremiQ</sub> | **27** | 26 | 0 | 0 | 0 |
+| 116 | [Nag Medida](https://github.com/nagwww) <sub>&#64;nagwww</sub> | **27** | 14 | 13 | 0 | 0 |
 | 117 | [Raffy](https://github.com/YahShalom) <sub>&#64;YahShalom</sub> | **26** | 16 | 0 | 0 | 0 |
 | 118 | [Brandon L. S. James](https://github.com/kingjamestt) <sub>&#64;kingjamestt</sub> | **25** | 23 | 0 | 0 | 0 |
 | 119 | [Heagan](https://github.com/heagandev) <sub>&#64;heagandev</sub> | **25** | 19 | 1 | 0 | 2 |
@@ -1220,8 +1220,8 @@
 | 5 | [Yuvraj Manoo](https://github.com/YuvrajM108) <sub>&#64;YuvrajM108</sub> | **45** | #84 |
 | 6 | [Satyaan Daniel Maharaj](https://github.com/SatyaanM) <sub>&#64;SatyaanM</sub> | **24** | #91 |
 | 7 | [Rishi Latchmepersad](https://github.com/rishi-latchmepersad) <sub>&#64;rishi-latchmepersad</sub> | **21** | #15 |
-| 8 | [Ishika&#95;Gopie](https://github.com/IshikaGopie) <sub>&#64;IshikaGopie</sub> | **18** | #39 |
-| 9 | [Nkosi Lawrence](https://github.com/VocAddict) <sub>&#64;VocAddict</sub> | **17** | #116 |
+| 8 | [Nkosi Lawrence](https://github.com/VocAddict) <sub>&#64;VocAddict</sub> | **19** | #113 |
+| 9 | [Ishika&#95;Gopie](https://github.com/IshikaGopie) <sub>&#64;IshikaGopie</sub> | **18** | #39 |
 | 10 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **15** | #5 |
 
 </details>

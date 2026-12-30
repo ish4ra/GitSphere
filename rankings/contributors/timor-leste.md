@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
 
 </div>
 
@@ -179,6 +179,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/axlescurial-lang"><img src="https://avatars.githubusercontent.com/u/266128899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axlescurial-lang"><b>MALACKEVEN</b></a><br><sub>&#64;axlescurial-lang · 7 followers</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">63</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/XICANO88"><img src="https://avatars.githubusercontent.com/u/271151455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XICANO88"><b>XICANO</b></a><br><sub>&#64;XICANO88 · 1 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">65</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/KituDoutel"><img src="https://avatars.githubusercontent.com/u/171775551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KituDoutel"><b>Francisco KiTu</b></a><br><sub>&#64;KituDoutel · 6 followers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">54</td>
@@ -196,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/aersida"><img src="https://avatars.githubusercontent.com/u/1767870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aersida"><b>Aersida</b></a><br><sub>&#64;aersida · 0 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">35</td>
@@ -205,7 +214,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/AbereWEB13"><img src="https://avatars.githubusercontent.com/u/173797961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbereWEB13"><b>Salvador Gomes</b></a><br><sub>&#64;AbereWEB13 · 0 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">42</td>
@@ -214,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/tciipdc"><img src="https://avatars.githubusercontent.com/u/343274443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tciipdc"><b>Technical Computer and Informatics - TCI - IPDC</b></a><br><sub>&#64;tciipdc · 0 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">43</td>
@@ -223,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/timorleste"><img src="https://avatars.githubusercontent.com/u/24618720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timorleste"><b>Degree Background: Information Management (Associate Degree), Information Syste…</b></a><br><sub>&#64;timorleste · 3 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">38</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Rival130"><img src="https://avatars.githubusercontent.com/u/135525011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rival130"><b>Rivaldo Pedro Assis de Deus</b></a><br><sub>&#64;Rival130 · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">34</td>
@@ -241,19 +250,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/gabriel-de-jesus"><img src="https://avatars.githubusercontent.com/u/96556577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-de-jesus"><b>Gabriel de Jesus</b></a><br><sub>&#64;gabriel-de-jesus · 4 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">37</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/axlescurial-lang"><img src="https://avatars.githubusercontent.com/u/266128899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axlescurial-lang"><b>MALACKEVEN</b></a><br><sub>&#64;axlescurial-lang · 7 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -769,7 +769,7 @@
 | 🥇 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **237** | #4 |
 | 🥈 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **128** | #3 |
 | 🥉 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **53** | #5 |
-| 4 | [Aersida](https://github.com/aersida) <sub>&#64;aersida</sub> | **10** | #20 |
+| 4 | [Aersida](https://github.com/aersida) <sub>&#64;aersida</sub> | **10** | #21 |
 | 5 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **5** | #1 |
 | 6 | [Onósio Aleixo da Conceição](https://github.com/Odoly23) <sub>&#64;Odoly23</sub> | **3** | #12 |
 | 7 | [Antonio Sarmento](https://github.com/antoniosarmento093-rgb) <sub>&#64;antoniosarmento093-rgb</sub> | **2** | #47 |

@@ -863,9 +863,9 @@
 | 229 | [Robert Kirkby](https://github.com/robertdkirkby) <sub>&#64;robertdkirkby</sub> | **135** | 48 | <sub>Wellington, New Zealand</sub> |
 | 230 | [Nick Qi](https://github.com/hustKiwi) <sub>&#64;hustKiwi</sub> | **135** | 41 | <sub>Auckland, New Zealand</sub> |
 | 231 | [☃ Stephen Shkardoon ☃](https://github.com/ss23) <sub>&#64;ss23</sub> | **134** | 87 | <sub>Wellington, New Zealand</sub> |
-| 232 | [Irene Wallis](https://github.com/ICWallis) <sub>&#64;ICWallis</sub> | **134** | 24 | <sub>New Zealand</sub> |
-| 233 | [Shiva Prasad](https://github.com/shiv19) <sub>&#64;shiv19</sub> | **133** | 151 | <sub>Auckland</sub> |
-| 234 | [Jerry Peng](https://github.com/jerrypnz) <sub>&#64;jerrypnz</sub> | **133** | 53 | <sub>Auckland, New Zealand</sub> |
+| 232 | [Jerry Peng](https://github.com/jerrypnz) <sub>&#64;jerrypnz</sub> | **134** | 53 | <sub>Auckland, New Zealand</sub> |
+| 233 | [Irene Wallis](https://github.com/ICWallis) <sub>&#64;ICWallis</sub> | **134** | 24 | <sub>New Zealand</sub> |
+| 234 | [Shiva Prasad](https://github.com/shiv19) <sub>&#64;shiv19</sub> | **133** | 151 | <sub>Auckland</sub> |
 | 235 | [Caleb Woodbine](https://github.com/BobyMCbobs) <sub>&#64;BobyMCbobs</sub> | **131** | 124 | <sub>Wellington, New Zealand</sub> |
 | 236 | [Fu Cheng](https://github.com/alexcheng1982) <sub>&#64;alexcheng1982</sub> | **131** | 97 | <sub>Auckland, New Zealand</sub> |
 | 237 | [Gardner Bickford](https://github.com/gardner) <sub>&#64;gardner</sub> | **130** | 436 | <sub>New Zealand</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

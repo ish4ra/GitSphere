@@ -674,6 +674,15 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/musksmith065-ship-it"><img src="https://avatars.githubusercontent.com/u/260550117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musksmith065-ship-it"><b>musksmith065-ship-it</b></a><br><sub>&#64;musksmith065-ship-it · 2 followers</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">69</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/SalieuBabah14-ux"><img src="https://avatars.githubusercontent.com/u/276930121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalieuBabah14-ux"><b>Salieu Babah</b></a><br><sub>&#64;SalieuBabah14-ux · 0 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">62</td>
@@ -682,20 +691,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/j06352811-cell"><img src="https://avatars.githubusercontent.com/u/252248547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j06352811-cell"><b>Joshau Claude Thompson</b></a><br><sub>&#64;j06352811-cell · 0 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">69</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/Algalie"><img src="https://avatars.githubusercontent.com/u/196809187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Algalie"><b>Algalie kanja kamara</b></a><br><sub>&#64;Algalie · 4 followers</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">71</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -710,15 +710,6 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/musksmith065-ship-it"><img src="https://avatars.githubusercontent.com/u/260550117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musksmith065-ship-it"><b>musksmith065-ship-it</b></a><br><sub>&#64;musksmith065-ship-it · 2 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">67</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/davidhenrysam1-create"><img src="https://avatars.githubusercontent.com/u/262859781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidhenrysam1-create"><b>DAVID HENRY SAM</b></a><br><sub>&#64;davidhenrysam1-create · 0 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">46</td>
@@ -727,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/O-Yin"><img src="https://avatars.githubusercontent.com/u/259128191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/O-Yin"><b>Oyinlola Lawal</b></a><br><sub>&#64;O-Yin · 1 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">40</td>
@@ -736,13 +727,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/ayodelehazeley"><img src="https://avatars.githubusercontent.com/u/25303283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayodelehazeley"><b>Ayodele Philip Hazeley</b></a><br><sub>&#64;ayodelehazeley · 5 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">54</td>
 <td align="right">3</td>
 <td align="right">1</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/Algalie"><img src="https://avatars.githubusercontent.com/u/196809187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Algalie"><b>Algalie kanja kamara</b></a><br><sub>&#64;Algalie · 4 followers</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">65</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -755,6 +755,15 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/Bahri232"><img src="https://avatars.githubusercontent.com/u/206335838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bahri232"><b>Abdul Malik Barrie</b></a><br><sub>&#64;Bahri232 · 1 followers</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">56</td>
+<td align="right">2</td>
+<td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/Wisdom-Kayode"><img src="https://avatars.githubusercontent.com/u/199100546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wisdom-Kayode"><b>Wisdom Femi Kayode</b></a><br><sub>&#64;Wisdom-Kayode · 0 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">68</td>
@@ -763,21 +772,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/z-tech-os"><img src="https://avatars.githubusercontent.com/u/309286150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z-tech-os"><b>Mustapha Gbanie</b></a><br><sub>&#64;z-tech-os · 0 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">64</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/Bahri232"><img src="https://avatars.githubusercontent.com/u/206335838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bahri232"><b>Abdul Malik Barrie</b></a><br><sub>&#64;Bahri232 · 1 followers</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">56</td>
-<td align="right">2</td>
-<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1283,7 +1283,7 @@
 | 7 | [Mohamed Lamin Walon Jalloh](https://github.com/walonCode) <sub>&#64;walonCode</sub> | **2** | #4 |
 | 8 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **2** | #5 |
 | 9 | [Micheal](https://github.com/micheal-tucker) <sub>&#64;micheal-tucker</sub> | **2** | #57 |
-| 10 | [Abdul Malik Barrie](https://github.com/Bahri232) <sub>&#64;Bahri232</sub> | **2** | #84 |
+| 10 | [Abdul Malik Barrie](https://github.com/Bahri232) <sub>&#64;Bahri232</sub> | **2** | #82 |
 
 </details>
 

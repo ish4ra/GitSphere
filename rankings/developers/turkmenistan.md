@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Mr.Dev](https://github.com/mrdev2088) <sub>&#64;mrdev2088</sub> | **17** | 43 | <sub>Turkmenistan</sub> |
-| 102 | [Guljahan Ilmedova](https://github.com/GuljahanG) <sub>&#64;GuljahanG</sub> | **17** | 14 | <sub>Turkmenistan Ashgabat</sub> |
+| 102 | [Guljahan Ilmedova](https://github.com/GuljahanG) <sub>&#64;GuljahanG</sub> | **17** | 15 | <sub>Turkmenistan Ashgabat</sub> |
 | 103 | [Muhammet Jumamyradov](https://github.com/umytlygenc) <sub>&#64;umytlygenc</sub> | **17** | 14 | <sub>Ashgabat</sub> |
 | 104 | [Ovezdurdy Hojagulyyev](https://github.com/Hojagulyyev-old-account) <sub>&#64;Hojagulyyev-old-account</sub> | **17** | 12 | <sub>Turkmenistan</sub> |
 | 105 | [Bruno](https://github.com/bruno-keiko) <sub>&#64;bruno-keiko</sub> | **17** | 8 | <sub>Turkmenistan</sub> |

@@ -1035,19 +1035,19 @@
 | 393 | [Tianhao(Vincent) Fu](https://github.com/vvincenttttt) <sub>&#64;vvincenttttt</sub> | **216** | 969 | <sub>Singapore</sub> |
 | 394 | [owen800q](https://github.com/owen800q) <sub>&#64;owen800q</sub> | **216** | 402 | <sub>Singapore</sub> |
 | 395 | [Benoit Pasquier](https://github.com/popei69) <sub>&#64;popei69</sub> | **216** | 49 | <sub>Singapore</sub> |
-| 396 | [Pahlevi Fikri Auliya](https://github.com/fikriauliya) <sub>&#64;fikriauliya</sub> | **214** | 111 | <sub>Singapore</sub> |
-| 397 | [汪志鹏](https://github.com/princepride) <sub>&#64;princepride</sub> | **214** | 103 | <sub>Singapore</sub> |
-| 398 | [beautifulrem](https://github.com/beautifulrem) <sub>&#64;beautifulrem</sub> | **214** | 26 | <sub>Singapore</sub> |
+| 396 | [汪志鹏](https://github.com/princepride) <sub>&#64;princepride</sub> | **214** | 103 | <sub>Singapore</sub> |
+| 397 | [Pahlevi Fikri Auliya](https://github.com/fikriauliya) <sub>&#64;fikriauliya</sub> | **213** | 111 | <sub>Singapore</sub> |
+| 398 | [beautifulrem](https://github.com/beautifulrem) <sub>&#64;beautifulrem</sub> | **213** | 26 | <sub>Singapore</sub> |
 | 399 | [Santhosh Baswa](https://github.com/P3t3rp4rk3r) <sub>&#64;P3t3rp4rk3r</sub> | **212** | 604 | <sub>Singapore</sub> |
 | 400 | [Tony Zhang](https://github.com/zhangmozhe) <sub>&#64;zhangmozhe</sub> | **212** | 34 | <sub>Singapore</sub> |
 | 401 | [TTFISH](https://github.com/fish98) <sub>&#64;fish98</sub> | **211** | 78 | <sub>Singapore</sub> |
-| 402 | [Xu Wenhao](https://github.com/xuwenhao) <sub>&#64;xuwenhao</sub> | **211** | 35 | <sub>Singapore</sub> |
+| 402 | [Xu Wenhao](https://github.com/xuwenhao) <sub>&#64;xuwenhao</sub> | **211** | 36 | <sub>Singapore</sub> |
 | 403 | [Suyash Lakhotia](https://github.com/SuyashLakhotia) <sub>&#64;SuyashLakhotia</sub> | **211** | 33 | <sub>Singapore</sub> |
 | 404 | [Wang Tan](https://github.com/Wangt-CN) <sub>&#64;Wangt-CN</sub> | **211** | 31 | <sub>Singapore</sub> |
 | 405 | [Alan Guo Xiang Tan](https://github.com/tgxworld) <sub>&#64;tgxworld</sub> | **210** | 183 | <sub>Singapore</sub> |
-| 406 | [Vivek M G](https://github.com/WiiWake3101) <sub>&#64;WiiWake3101</sub> | **210** | 51 | <sub>Singapore</sub> |
-| 407 | [Tong Hui Kang](https://github.com/tonghuikang) <sub>&#64;tonghuikang</sub> | **209** | 138 | <sub>Singapore</sub> |
-| 408 | [Gita Alekhya Paul](https://github.com/gitaalekhyapaul) <sub>&#64;gitaalekhyapaul</sub> | **209** | 94 | <sub>Singapore &#124; Remote</sub> |
+| 406 | [Tong Hui Kang](https://github.com/tonghuikang) <sub>&#64;tonghuikang</sub> | **209** | 138 | <sub>Singapore</sub> |
+| 407 | [Gita Alekhya Paul](https://github.com/gitaalekhyapaul) <sub>&#64;gitaalekhyapaul</sub> | **209** | 94 | <sub>Singapore &#124; Remote</sub> |
+| 408 | [Vivek M G](https://github.com/WiiWake3101) <sub>&#64;WiiWake3101</sub> | **209** | 51 | <sub>Singapore</sub> |
 | 409 | [Takuya Tejima](https://github.com/tejitak) <sub>&#64;tejitak</sub> | **209** | 48 | <sub>Singapore</sub> |
 | 410 | [Damith C. Rajapakse](https://github.com/damithc) <sub>&#64;damithc</sub> | **208** | 111 | <sub>Singapore</sub> |
 | 411 | [Michael Cheng](https://github.com/miccheng) <sub>&#64;miccheng</sub> | **208** | 105 | <sub>Singapore</sub> |
@@ -1059,7 +1059,7 @@
 | 417 | [avicoder](https://github.com/avicoder) <sub>&#64;avicoder</sub> | **205** | 108 | <sub>Singapore</sub> |
 | 418 | [Alex Xandra Albert Sim](https://github.com/bertzzie) <sub>&#64;bertzzie</sub> | **205** | 107 | <sub>SIngapore, Singapore</sub> |
 | 419 | [Chew Choon Keat](https://github.com/choonkeat) <sub>&#64;choonkeat</sub> | **202** | 177 | <sub>Singapore</sub> |
-| 420 | [Qin Guan](https://github.com/qin-guan) <sub>&#64;qin-guan</sub> | **201** | 115 | <sub>Singapore</sub> |
+| 420 | [Qin Guan](https://github.com/qin-guan) <sub>&#64;qin-guan</sub> | **201** | 116 | <sub>Singapore</sub> |
 | 421 | [Kaung Htet](https://github.com/khzaw) <sub>&#64;khzaw</sub> | **201** | 104 | <sub>Singapore</sub> |
 | 422 | [Randy Sugianto (Yuku)](https://github.com/yukuku) <sub>&#64;yukuku</sub> | **201** | 60 | <sub>Singapore</sub> |
 | 423 | [Raja Biswas](https://github.com/rbiswasfc) <sub>&#64;rbiswasfc</sub> | **201** | 39 | <sub>Singapore</sub> |
@@ -1067,9 +1067,9 @@
 | 425 | [gaboolic](https://github.com/gaboolic) <sub>&#64;gaboolic</sub> | **200** | 84 | <sub>Singapore</sub> |
 | 426 | [花生Peadar](https://github.com/pea3nut) <sub>&#64;pea3nut</sub> | **200** | 72 | <sub>Singapore</sub> |
 | 427 | [WANG Yue](https://github.com/yuewang-cuhk) <sub>&#64;yuewang-cuhk</sub> | **200** | 13 | <sub>Singapore</sub> |
-| 428 | [Jerry Zhao](https://github.com/shulaoda) <sub>&#64;shulaoda</sub> | **199** | 87 | <sub>Singapore</sub> |
-| 429 | [LowesYang](https://github.com/lowesyang) <sub>&#64;lowesyang</sub> | **199** | 82 | <sub>Singapore</sub> |
-| 430 | [Winston](https://github.com/winston) <sub>&#64;winston</sub> | **199** | 39 | <sub>Singapore</sub> |
+| 428 | [LowesYang](https://github.com/lowesyang) <sub>&#64;lowesyang</sub> | **199** | 82 | <sub>Singapore</sub> |
+| 429 | [Winston](https://github.com/winston) <sub>&#64;winston</sub> | **199** | 39 | <sub>Singapore</sub> |
+| 430 | [Jerry Zhao](https://github.com/shulaoda) <sub>&#64;shulaoda</sub> | **198** | 87 | <sub>Singapore</sub> |
 | 431 | [Roland Turner](https://github.com/rolandturner) <sub>&#64;rolandturner</sub> | **198** | 17 | <sub>Singapore</sub> |
 | 432 | [Zhongwen Xu](https://github.com/zhongwen) <sub>&#64;zhongwen</sub> | **198** | 7 | <sub>Singapore</sub> |
 | 433 | [xiaohuo](https://github.com/renlulu) <sub>&#64;renlulu</sub> | **197** | 226 | <sub>Singapore</sub> |
@@ -1664,7 +1664,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 90 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 90 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

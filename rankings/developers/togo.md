@@ -1106,10 +1106,10 @@
 | 464 | [TanguyDev](https://github.com/Tanguy-coder) <sub>&#64;Tanguy-coder</sub> | **2** | 28 | <sub>Lome-Togo</sub> |
 | 465 | [kelvin](https://github.com/Amele06) <sub>&#64;Amele06</sub> | **2** | 27 | <sub>Togo</sub> |
 | 466 | [Brams](https://github.com/Newgenerations) <sub>&#64;Newgenerations</sub> | **2** | 26 | <sub>Lomé, Togo</sub> |
-| 467 | [KONKA Kokou Antoine Samuel](https://github.com/antoinesamuel) <sub>&#64;antoinesamuel</sub> | **2** | 25 | <sub>Lomé ,Togo</sub> |
-| 468 | [KOSSI Ayawo II Abel](https://github.com/Ayawo-II) <sub>&#64;Ayawo-II</sub> | **2** | 25 | <sub>Lomé, Togo</sub> |
-| 469 | [Nancy Flora JOHNSON](https://github.com/NANCY995) <sub>&#64;NANCY995</sub> | **2** | 25 | <sub>Lomé</sub> |
-| 470 | [Ekoué teddy junior AMAÏZO](https://github.com/xtedBenoit) <sub>&#64;xtedBenoit</sub> | **2** | 25 | <sub>Lomé-TOGO</sub> |
+| 467 | [Ekoué teddy junior AMAÏZO](https://github.com/xtedBenoit) <sub>&#64;xtedBenoit</sub> | **2** | 26 | <sub>Lomé-TOGO</sub> |
+| 468 | [KONKA Kokou Antoine Samuel](https://github.com/antoinesamuel) <sub>&#64;antoinesamuel</sub> | **2** | 25 | <sub>Lomé ,Togo</sub> |
+| 469 | [KOSSI Ayawo II Abel](https://github.com/Ayawo-II) <sub>&#64;Ayawo-II</sub> | **2** | 25 | <sub>Lomé, Togo</sub> |
+| 470 | [Nancy Flora JOHNSON](https://github.com/NANCY995) <sub>&#64;NANCY995</sub> | **2** | 25 | <sub>Lomé</sub> |
 | 471 | [AET Technology](https://github.com/ALBAN3886) <sub>&#64;ALBAN3886</sub> | **2** | 23 | <sub>Togo</sub> |
 | 472 | [Fatiha toure](https://github.com/bahtoure) <sub>&#64;bahtoure</sub> | **2** | 20 | <sub>sokode-TOGO</sub> |
 | 473 | [Maxwell AHOUNDA](https://github.com/Oni-90) <sub>&#64;Oni-90</sub> | **2** | 20 | <sub>Lomé</sub> |

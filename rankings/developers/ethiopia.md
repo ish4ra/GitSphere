@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/hgusweldeyowhanes"><img src="https://avatars.githubusercontent.com/u/158445585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hgusweldeyowhanes"><b>Hgus</b></a><br><sub>&#64;hgusweldeyowhanes</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">32</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/Natnael-Yigzaw"><img src="https://avatars.githubusercontent.com/u/127339716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Natnael-Yigzaw"><b>Natnaely</b></a><br><sub>&#64;Natnael-Yigzaw</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">22</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/bonatolasa"><img src="https://avatars.githubusercontent.com/u/146835715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonatolasa"><b>BonaTolasa</b></a><br><sub>&#64;bonatolasa</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>199</b></td>
 <td align="right">24</td>
 <td><sub>Jimma, Ethiopia</sub></td>
 </tr>
@@ -768,9 +768,9 @@
 | 134 | [Henok Samson](https://github.com/enochCodes) <sub>&#64;enochCodes</sub> | **102** | 86 | <sub>Addis Ababa, Ethiopia</sub> |
 | 135 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **102** | 72 | <sub>Ethiopia</sub> |
 | 136 | [Fantahun Fekadu](https://github.com/FANIMAN) <sub>&#64;FANIMAN</sub> | **102** | 64 | <sub>Addis Ababa, Ethiopia</sub> |
-| 137 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
-| 138 | [nahom weldemedhin](https://github.com/nahomWM) <sub>&#64;nahomWM</sub> | **100** | 19 | <sub>Ethiopia</sub> |
-| 139 | [Biruk Worku](https://github.com/birukbr7) <sub>&#64;birukbr7</sub> | **100** | 17 | <sub>Addis abeba</sub> |
+| 137 | [Biruk Worku](https://github.com/birukbr7) <sub>&#64;birukbr7</sub> | **101** | 17 | <sub>Addis abeba</sub> |
+| 138 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
+| 139 | [nahom weldemedhin](https://github.com/nahomWM) <sub>&#64;nahomWM</sub> | **100** | 19 | <sub>Ethiopia</sub> |
 | 140 | [Endekalu Zemenu](https://github.com/kalu-c) <sub>&#64;kalu-c</sub> | **97** | 102 | <sub>Ethiopia</sub> |
 | 141 | [Madiso Melese](https://github.com/MadisoMelese) <sub>&#64;MadisoMelese</sub> | **97** | 40 | <sub>Ethiopia</sub> |
 | 142 | [Mohamed (cakeintech) Ibrahim](https://github.com/CakeInTech) <sub>&#64;CakeInTech</sub> | **96** | 94 | <sub>Addis ababa, Ethiopia</sub> |

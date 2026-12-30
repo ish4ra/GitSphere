@@ -848,14 +848,14 @@
 | 214 | [DOQUET Sébastien](https://github.com/doquet) <sub>&#64;doquet</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
 | 215 | [dominique curnillon](https://github.com/douminou) <sub>&#64;douminou</sub> | **0** | 0 | <sub>guadeloupe</sub> |
 | 216 | [dsteeven](https://github.com/dsteeven) <sub>&#64;dsteeven</sub> | **0** | 0 | <sub>guadeloupe</sub> |
-| 217 | [Biiscuit](https://github.com/El-Biiscuit) <sub>&#64;El-Biiscuit</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 218 | [Eric Nautica](https://github.com/Ericnautica) <sub>&#64;Ericnautica</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 219 | [Euphtalinda](https://github.com/Euphtalinda) <sub>&#64;Euphtalinda</sub> | **0** | 0 | <sub>Le moule</sub> |
-| 220 | [FREDERIC ASDRUBAL](https://github.com/fasdrubal971) <sub>&#64;fasdrubal971</sub> | **0** | 0 | <sub>guadeloupe</sub> |
-| 221 | [Francys Eliana Saavedra Mendoza](https://github.com/francys-sm) <sub>&#64;francys-sm</sub> | **0** | 0 | <sub>Guadalupe</sub> |
-| 222 | [GIDM Support](https://github.com/GIDM-Support) <sub>&#64;GIDM-Support</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
-| 223 | [GMEY11](https://github.com/GMEY11) <sub>&#64;GMEY11</sub> | **0** | 0 | <sub>GUADELOUPE</sub> |
-| 224 | [Elie Fryszman](https://github.com/Gottvergessen) <sub>&#64;Gottvergessen</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 217 | [Elie Fryszman](https://github.com/efryszman) <sub>&#64;efryszman</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 218 | [Biiscuit](https://github.com/El-Biiscuit) <sub>&#64;El-Biiscuit</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 219 | [Eric Nautica](https://github.com/Ericnautica) <sub>&#64;Ericnautica</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 220 | [Euphtalinda](https://github.com/Euphtalinda) <sub>&#64;Euphtalinda</sub> | **0** | 0 | <sub>Le moule</sub> |
+| 221 | [FREDERIC ASDRUBAL](https://github.com/fasdrubal971) <sub>&#64;fasdrubal971</sub> | **0** | 0 | <sub>guadeloupe</sub> |
+| 222 | [Francys Eliana Saavedra Mendoza](https://github.com/francys-sm) <sub>&#64;francys-sm</sub> | **0** | 0 | <sub>Guadalupe</sub> |
+| 223 | [GIDM Support](https://github.com/GIDM-Support) <sub>&#64;GIDM-Support</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
+| 224 | [GMEY11](https://github.com/GMEY11) <sub>&#64;GMEY11</sub> | **0** | 0 | <sub>GUADELOUPE</sub> |
 | 225 | [GUADELOUPE ISLANDS](https://github.com/Guadeloupe-islands) <sub>&#64;Guadeloupe-islands</sub> | **0** | 0 | <sub>GUADELOUPE</sub> |
 | 226 | [Guillaume HERNAULT](https://github.com/guillaum-h) <sub>&#64;guillaum-h</sub> | **0** | 0 | <sub>Guadeloupe</sub> |
 | 227 | [Steve SAHA](https://github.com/gwadantilles) <sub>&#64;gwadantilles</sub> | **0** | 0 | <sub>Guadeloupe</sub> |

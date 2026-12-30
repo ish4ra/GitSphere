@@ -5,7 +5,7 @@
 "country": {"code":"MK","name":"North Macedonia","slug":"north-macedonia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":3,"candidates":2172,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":127,"terms":142,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":3,"candidates":2165,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":127,"terms":142,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE4MzUzOTc=","login":"henryruhs","name":"Henry Ruhs","url":"https://github.com/henryruhs","avatarUrl":"https://avatars.githubusercontent.com/u/1835397?s=80&v=4","followers":650,"publicRepos":11,"location":"North Macedonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjcxOTI1Mzk=","login":"ZoranPandovski","name":"Zoran Pandovski","url":"https://github.com/ZoranPandovski","avatarUrl":"https://avatars.githubusercontent.com/u/7192539?s=80&v=4","followers":604,"publicRepos":47,"location":"Bitola, North Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjU2NTYyOTk5","login":"Arbin20","name":"Arbin Qazimi","url":"https://github.com/Arbin20","avatarUrl":"https://avatars.githubusercontent.com/u/56562999?s=80&v=4","followers":3,"publicRepos":19,"location":"North Macedonia ,Tetovo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":1000,"id":"MDQ6VXNlcjEyMTAxMzcy","login":"bokiscout","name":"Borche Jankovski","url":"https://github.com/bokiscout","avatarUrl":"https://avatars.githubusercontent.com/u/12101372?s=80&v=4","followers":3,"publicRepos":19,"location":"Skopje, Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "781c2e6b66d637cc",
-"updatedAt": "2026-12-30T16:36:21.779Z",
+"contentHash": "9e99970e58423b08",
+"updatedAt": "2026-12-30T17:15:41.051Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T16:36:21.779Z"
+"generatedAt": "2026-12-30T17:15:41.051Z"
 }

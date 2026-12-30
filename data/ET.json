@@ -5,7 +5,7 @@
 "country": {"code":"ET","name":"Ethiopia","slug":"ethiopia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":57,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":83,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":142,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":57,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":83,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":142,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOMIFhhg","name":"sql-studio","nameWithOwner":"frectonz/sql-studio","url":"https://github.com/frectonz/sql-studio","description":"SQL Database Explorer [SQLite, libSQL, PostgreSQL, MySQL/MariaDB, ClickHouse, DuckDB, Microsoft SQL Server]","stars":3702,"forks":131,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2024-06-11T18:32:36Z","pushedAt":"2026-12-19T13:37:44Z","archived":false,"owner":{"login":"frectonz","name":"Fraol Lemecha","type":"User","url":"https://github.com/frectonz","location":"Ethiopia, Addis Abeba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNzk0ODc0ODg=","name":"Flutter-Story-App-UI","nameWithOwner":"devefy/Flutter-Story-App-UI","url":"https://github.com/devefy/Flutter-Story-App-UI","description":null,"stars":952,"forks":317,"primaryLanguage":"Dart","license":null,"createdAt":"2019-04-04T11:51:19Z","pushedAt":"2020-10-01T16:13:33Z","archived":false,"owner":{"login":"devefy","name":"Abdulkerim Hamid","type":"User","url":"https://github.com/devefy","location":"Ethiopia, Adama","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOOp1RYg","name":"calculateLinux-os","nameWithOwner":"dunyety/calculateLinux-os","url":"https://github.com/dunyety/calculateLinux-os","description":null,"stars":58,"forks":0,"primaryLanguage":"C++","license":null,"createdAt":"2025-05-14T10:03:07Z","pushedAt":"2026-11-07T18:50:54Z","archived":false,"owner":{"login":"dunyety","name":"Duniya","type":"User","url":"https://github.com/dunyety","location":"bahirdar ,Ethiopia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOJN5bZg","name":"background-remover","nameWithOwner":"balewgize/background-remover","url":"https://github.com/balewgize/background-remover","description":"Remove background from images using pre-trained ML models.","stars":57,"forks":21,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2023-03-24T18:06:35Z","pushedAt":"2025-10-18T07:04:35Z","archived":false,"owner":{"login":"balewgize","name":"Alemnew Marie","type":"User","url":"https://github.com/balewgize","location":"Addis Ababa, Ethiopia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "b2352046c2631051",
-"updatedAt": "2026-12-30T15:52:30.746Z",
+"contentHash": "4ddda62326f34c32",
+"updatedAt": "2026-12-30T17:15:41.051Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2026-12-30T15:52:30.746Z"
+"generatedAt": "2026-12-30T17:15:41.051Z"
 }

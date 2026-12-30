@@ -1047,7 +1047,7 @@
 | 405 | [Gustav Westling](https://github.com/zegl) <sub>&#64;zegl</sub> | **212** | 131 | <sub>Stockholm, Sweden</sub> |
 | 406 | [Martin Schröder](https://github.com/mkschreder) <sub>&#64;mkschreder</sub> | **210** | 100 | <sub>Sweden</sub> |
 | 407 | [Gabriel Nordeborn](https://github.com/zth) <sub>&#64;zth</sub> | **210** | 89 | <sub>Stockholm</sub> |
-| 408 | [Joakim Eriksson](https://github.com/joakimeriksson) <sub>&#64;joakimeriksson</sub> | **210** | 86 | <sub>Kista, Sweden</sub> |
+| 408 | [Joakim Eriksson](https://github.com/joakimeriksson) <sub>&#64;joakimeriksson</sub> | **210** | 87 | <sub>Kista, Sweden</sub> |
 | 409 | [Emrik Östling](https://github.com/C4illin) <sub>&#64;C4illin</sub> | **209** | 36 | <sub>Gothenburg, Sweden</sub> |
 | 410 | [Jake Shadle](https://github.com/Jake-Shadle) <sub>&#64;Jake-Shadle</sub> | **209** | 15 | <sub>Stockholm, Sweden</sub> |
 | 411 | [Han Lin Yap](https://github.com/codler) <sub>&#64;codler</sub> | **208** | 79 | <sub>Sweden</sub> |
@@ -1057,7 +1057,7 @@
 | 415 | [Frank Elsinga](https://github.com/CommanderStorm) <sub>&#64;CommanderStorm</sub> | **207** | 140 | <sub>Lund, Sweden</sub> |
 | 416 | [Dion Häfner](https://github.com/dionhaefner) <sub>&#64;dionhaefner</sub> | **207** | 40 | <sub>Malmö, Sweden</sub> |
 | 417 | [Michael Carlberg](https://github.com/jaagr) <sub>&#64;jaagr</sub> | **207** | 18 | <sub>Umeå, Sweden</sub> |
-| 418 | [Mattias Karlsson](https://github.com/devlead) <sub>&#64;devlead</sub> | **206** | 389 | <sub>Gothenburg, Sweden</sub> |
+| 418 | [Mattias Karlsson](https://github.com/devlead) <sub>&#64;devlead</sub> | **206** | 390 | <sub>Gothenburg, Sweden</sub> |
 | 419 | [David Flemström](https://github.com/dflemstr) <sub>&#64;dflemstr</sub> | **206** | 253 | <sub>Stockholm, Sweden</sub> |
 | 420 | [Simon Lindholm](https://github.com/simonlindholm) <sub>&#64;simonlindholm</sub> | **206** | 74 | <sub>Stockholm, Sweden</sub> |
 | 421 | [Adam Nybäck](https://github.com/nadam) <sub>&#64;nadam</sub> | **206** | 34 | <sub>Stockholm</sub> |
@@ -1076,10 +1076,10 @@
 | 434 | [Antonio Horta Ribeiro](https://github.com/antonior92) <sub>&#64;antonior92</sub> | **200** | 57 | <sub>Sweden</sub> |
 | 435 | [Johan Kotlinski](https://github.com/jkotlinski) <sub>&#64;jkotlinski</sub> | **200** | 33 | <sub>Stockholm</sub> |
 | 436 | [Aman Sharma](https://github.com/algomaster99) <sub>&#64;algomaster99</sub> | **199** | 138 | <sub>Stockholm, Sweden</sub> |
-| 437 | [Rich Tibbett](https://github.com/richtr) <sub>&#64;richtr</sub> | **199** | 57 | <sub>Stockholm, Sweden</sub> |
-| 438 | [Joe Bew](https://github.com/joebew42) <sub>&#64;joebew42</sub> | **198** | 109 | <sub>Stockholm, Sweden</sub> |
-| 439 | [Reyhaneh(Rey) Ezatpanah](https://github.com/ezatpanah) <sub>&#64;ezatpanah</sub> | **198** | 103 | <sub>Sweden</sub> |
-| 440 | [Anton Ekblad](https://github.com/valderman) <sub>&#64;valderman</sub> | **198** | 82 | <sub>Gothenburg, Sweden</sub> |
+| 437 | [Anton Ekblad](https://github.com/valderman) <sub>&#64;valderman</sub> | **199** | 82 | <sub>Gothenburg, Sweden</sub> |
+| 438 | [Rich Tibbett](https://github.com/richtr) <sub>&#64;richtr</sub> | **199** | 57 | <sub>Stockholm, Sweden</sub> |
+| 439 | [Joe Bew](https://github.com/joebew42) <sub>&#64;joebew42</sub> | **198** | 109 | <sub>Stockholm, Sweden</sub> |
+| 440 | [Reyhaneh(Rey) Ezatpanah](https://github.com/ezatpanah) <sub>&#64;ezatpanah</sub> | **198** | 103 | <sub>Sweden</sub> |
 | 441 | [Steven Van Acker](https://github.com/StevenVanAcker) <sub>&#64;StevenVanAcker</sub> | **198** | 81 | <sub>Sweden</sub> |
 | 442 | [Martin Hjelmare](https://github.com/MartinHjelmare) <sub>&#64;MartinHjelmare</sub> | **198** | 68 | <sub>Sweden</sub> |
 | 443 | [Roberto Aloi](https://github.com/robertoaloi) <sub>&#64;robertoaloi</sub> | **197** | 125 | <sub>Stockholm, Sweden</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 98 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 98 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

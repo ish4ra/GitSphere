@@ -738,8 +738,8 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/adubovskoy"><img src="https://avatars.githubusercontent.com/u/297623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adubovskoy"><b>Alexander Dubovskoy</b></a><br><sub>&#64;adubovskoy · 33 followers</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">219</td>
+<td align="right"><b>259</b></td>
+<td align="right">216</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">18</td>
@@ -951,14 +951,14 @@
 | 115 | [Yury Syrovetsky](https://github.com/cblp) <sub>&#64;cblp</sub> | **164** | 133 | 16 | 2 | 9 |
 | 116 | [Katja](https://github.com/Hatshepsuth) <sub>&#64;Hatshepsuth</sub> | **160** | 124 | 34 | 0 | 0 |
 | 117 | [Max Kramarenko](https://github.com/McSim85) <sub>&#64;McSim85</sub> | **158** | 69 | 70 | 11 | 4 |
-| 118 | [Max Filatov](https://github.com/maxcoffer) <sub>&#64;maxcoffer</sub> | **155** | 117 | 38 | 0 | 0 |
-| 119 | [İbrahim İbrahimli](https://github.com/ibrahimibrahimli) <sub>&#64;ibrahimibrahimli</sub> | **153** | 150 | 0 | 0 | 0 |
-| 120 | [Mihailo Drobnjak](https://github.com/MihailoDrobnjak) <sub>&#64;MihailoDrobnjak</sub> | **153** | 100 | 18 | 27 | 0 |
-| 121 | [Yurii Pasternak](https://github.com/yurii-ssv) <sub>&#64;yurii-ssv</sub> | **152** | 0 | 68 | 83 | 0 |
-| 122 | [JadeRemi](https://github.com/JadeRemi) <sub>&#64;JadeRemi</sub> | **148** | 120 | 24 | 0 | 0 |
-| 123 | [Andrei Arkhipov](https://github.com/arkhipov-lab) <sub>&#64;arkhipov-lab</sub> | **147** | 74 | 69 | 0 | 0 |
-| 124 | [Iurii Pototskii](https://github.com/KAHUKYJlbl) <sub>&#64;KAHUKYJlbl</sub> | **145** | 34 | 19 | 1 | 90 |
-| 125 | [Vesko Vujovic](https://github.com/vesko-vujovic) <sub>&#64;vesko-vujovic</sub> | **142** | 117 | 21 | 3 | 0 |
+| 118 | [Vesko Vujovic](https://github.com/vesko-vujovic) <sub>&#64;vesko-vujovic</sub> | **156** | 127 | 23 | 3 | 1 |
+| 119 | [Max Filatov](https://github.com/maxcoffer) <sub>&#64;maxcoffer</sub> | **155** | 117 | 38 | 0 | 0 |
+| 120 | [İbrahim İbrahimli](https://github.com/ibrahimibrahimli) <sub>&#64;ibrahimibrahimli</sub> | **153** | 150 | 0 | 0 | 0 |
+| 121 | [Mihailo Drobnjak](https://github.com/MihailoDrobnjak) <sub>&#64;MihailoDrobnjak</sub> | **153** | 100 | 18 | 27 | 0 |
+| 122 | [Yurii Pasternak](https://github.com/yurii-ssv) <sub>&#64;yurii-ssv</sub> | **152** | 0 | 68 | 83 | 0 |
+| 123 | [JadeRemi](https://github.com/JadeRemi) <sub>&#64;JadeRemi</sub> | **148** | 120 | 24 | 0 | 0 |
+| 124 | [Andrei Arkhipov](https://github.com/arkhipov-lab) <sub>&#64;arkhipov-lab</sub> | **147** | 74 | 69 | 0 | 0 |
+| 125 | [Iurii Pototskii](https://github.com/KAHUKYJlbl) <sub>&#64;KAHUKYJlbl</sub> | **145** | 34 | 19 | 1 | 90 |
 | 126 | [Maksim Zaikov](https://github.com/makscraft) <sub>&#64;makscraft</sub> | **138** | 138 | 0 | 0 | 0 |
 | 127 | [Albert Suntic](https://github.com/developeritsme) <sub>&#64;developeritsme</sub> | **136** | 112 | 12 | 10 | 2 |
 | 128 | [Danilo Kovacevic](https://github.com/DaniloK77) <sub>&#64;DaniloK77</sub> | **132** | 103 | 9 | 0 | 1 |
@@ -1539,7 +1539,7 @@
 | 6 | [SondreB](https://github.com/sondreb) <sub>&#64;sondreb</sub> | **102** | #5 |
 | 7 | [Aleks Petrov](https://github.com/alekspetrov) <sub>&#64;alekspetrov</sub> | **94** | #2 |
 | 8 | [Vadim Laletin](https://github.com/ruscoder) <sub>&#64;ruscoder</sub> | **87** | #39 |
-| 9 | [Yurii Pasternak](https://github.com/yurii-ssv) <sub>&#64;yurii-ssv</sub> | **83** | #121 |
+| 9 | [Yurii Pasternak](https://github.com/yurii-ssv) <sub>&#64;yurii-ssv</sub> | **83** | #122 |
 | 10 | [Stefan Popov](https://github.com/stefashkaa) <sub>&#64;stefashkaa</sub> | **61** | #17 |
 
 </details>

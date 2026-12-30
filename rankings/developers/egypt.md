@@ -854,31 +854,31 @@
 | 220 | [Shaza Ali](https://github.com/shazaaly) <sub>&#64;shazaaly</sub> | **212** | 93 | <sub>Egypt</sub> |
 | 221 | [Islam Mohamed Abdelaziz](https://github.com/islam28497) <sub>&#64;islam28497</sub> | **211** | 3 | <sub>Mansoura,Dakahlia,Egypt</sub> |
 | 222 | [Jackson Burns](https://github.com/JacksonBurns) <sub>&#64;JacksonBurns</sub> | **210** | 103 | <sub>MIT</sub> |
-| 223 | [Harry Adel](https://github.com/harryadel) <sub>&#64;harryadel</sub> | **209** | 192 | <sub>Cairo, Egypt</sub> |
-| 224 | [Abdelrahman Dwedar](https://github.com/AbdelrahmanDwedar) <sub>&#64;AbdelrahmanDwedar</sub> | **209** | 52 | <sub>Cairo, Egypt</sub> |
-| 225 | [Mohamed Elsawy](https://github.com/p-mohamed-elsawy) <sub>&#64;p-mohamed-elsawy</sub> | **209** | 34 | <sub>Alexandria, Egypt</sub> |
+| 223 | [Mohamed Elsawy](https://github.com/p-mohamed-elsawy) <sub>&#64;p-mohamed-elsawy</sub> | **210** | 34 | <sub>Alexandria, Egypt</sub> |
+| 224 | [Harry Adel](https://github.com/harryadel) <sub>&#64;harryadel</sub> | **209** | 192 | <sub>Cairo, Egypt</sub> |
+| 225 | [Abdelrahman Dwedar](https://github.com/AbdelrahmanDwedar) <sub>&#64;AbdelrahmanDwedar</sub> | **209** | 52 | <sub>Cairo, Egypt</sub> |
 | 226 | [Mohamed Ali](https://github.com/devbn3li) <sub>&#64;devbn3li</sub> | **208** | 58 | <sub>Egypt</sub> |
 | 227 | [Mahmoud Hamdy Abdelhady](https://github.com/TutTrue) <sub>&#64;TutTrue</sub> | **208** | 57 | <sub>Egypt - Cairo</sub> |
-| 228 | [Mahmoud Anwar](https://github.com/engsahaly) <sub>&#64;engsahaly</sub> | **208** | 33 | <sub>Cairo, Egypt</sub> |
-| 229 | [Mostafa Samir](https://github.com/Mostafa-Samir) <sub>&#64;Mostafa-Samir</sub> | **207** | 36 | <sub>Egypt</sub> |
+| 228 | [Mostafa Samir](https://github.com/Mostafa-Samir) <sub>&#64;Mostafa-Samir</sub> | **208** | 36 | <sub>Egypt</sub> |
+| 229 | [Mahmoud Anwar](https://github.com/engsahaly) <sub>&#64;engsahaly</sub> | **208** | 33 | <sub>Cairo, Egypt</sub> |
 | 230 | [Mahmoud Ramadan](https://github.com/mrabelwahed) <sub>&#64;mrabelwahed</sub> | **206** | 340 | <sub>Egypt</sub> |
 | 231 | [Mahmoud Abdulrazek Ali](https://github.com/mahmood1996) <sub>&#64;mahmood1996</sub> | **205** | 94 | <sub>Cairo / Helwan</sub> |
 | 232 | [Zkrallah](https://github.com/muhammadzkralla) <sub>&#64;muhammadzkralla</sub> | **205** | 71 | <sub>Egypt</sub> |
 | 233 | [Nour El-Deen](https://github.com/NotDefinitelyDev) <sub>&#64;NotDefinitelyDev</sub> | **205** | 30 | <sub>Egypt</sub> |
 | 234 | [Jihad Hamdy](https://github.com/JihadHamdy35) <sub>&#64;JihadHamdy35</sub> | **205** | 10 | <sub>Egypt</sub> |
-| 235 | [Amr](https://github.com/Cyber-Mario1979) <sub>&#64;Cyber-Mario1979</sub> | **205** | 4 | <sub>Cairo / Egypt</sub> |
-| 236 | [Jamila](https://github.com/GamilaCoding) <sub>&#64;GamilaCoding</sub> | **204** | 115 | <sub>cairo,egypt</sub> |
-| 237 | [Ahmed Gharib](https://github.com/ahmed-gharib89) <sub>&#64;ahmed-gharib89</sub> | **204** | 84 | <sub>Cairo, Egypt</sub> |
-| 238 | [Mahmoud Gomaa](https://github.com/moudey) <sub>&#64;moudey</sub> | **204** | 2 | <sub>Egypt</sub> |
-| 239 | [Nabil Tharwat](https://github.com/KL13NT) <sub>&#64;KL13NT</sub> | **203** | 60 | <sub>Giza, Egypt</sub> |
-| 240 | [Hydra de lerne](https://github.com/Hydralerne) <sub>&#64;Hydralerne</sub> | **203** | 7 | <sub>Cairo</sub> |
-| 241 | [Gerges Hany](https://github.com/GergesHany) <sub>&#64;GergesHany</sub> | **202** | 63 | <sub>Egypt</sub> |
-| 242 | [Nour Ziad Almulhem](https://github.com/nouralmulhem) <sub>&#64;nouralmulhem</sub> | **202** | 42 | <sub>Giza, 6th of October</sub> |
+| 235 | [Kareem](https://github.com/kareem-Ahmed25) <sub>&#64;kareem-Ahmed25</sub> | **205** | 9 | <sub>Alexandria, Egypt</sub> |
+| 236 | [Amr](https://github.com/Cyber-Mario1979) <sub>&#64;Cyber-Mario1979</sub> | **205** | 4 | <sub>Cairo / Egypt</sub> |
+| 237 | [Jamila](https://github.com/GamilaCoding) <sub>&#64;GamilaCoding</sub> | **204** | 115 | <sub>cairo,egypt</sub> |
+| 238 | [Ahmed Gharib](https://github.com/ahmed-gharib89) <sub>&#64;ahmed-gharib89</sub> | **204** | 84 | <sub>Cairo, Egypt</sub> |
+| 239 | [Mahmoud Gomaa](https://github.com/moudey) <sub>&#64;moudey</sub> | **204** | 2 | <sub>Egypt</sub> |
+| 240 | [Nabil Tharwat](https://github.com/KL13NT) <sub>&#64;KL13NT</sub> | **203** | 60 | <sub>Giza, Egypt</sub> |
+| 241 | [Hydra de lerne](https://github.com/Hydralerne) <sub>&#64;Hydralerne</sub> | **203** | 7 | <sub>Cairo</sub> |
+| 242 | [Gerges Hany](https://github.com/GergesHany) <sub>&#64;GergesHany</sub> | **202** | 63 | <sub>Egypt</sub> |
 | 243 | [Muhammad Selim](https://github.com/Mu-selim) <sub>&#64;Mu-selim</sub> | **202** | 41 | <sub>New Cairo, Egypt</sub> |
 | 244 | [Yahia](https://github.com/yahia-soliman) <sub>&#64;yahia-soliman</sub> | **202** | 29 | <sub>Cairo</sub> |
 | 245 | [Ibrahim Sharaf](https://github.com/ibrahimsharaf) <sub>&#64;ibrahimsharaf</sub> | **202** | 16 | <sub>Cairo, Egypt</sub> |
-| 246 | [Eslam Faisal](https://github.com/eslamfaisal) <sub>&#64;eslamfaisal</sub> | **199** | 260 | <sub>Egypt</sub> |
-| 247 | [Kareem](https://github.com/kareem-Ahmed25) <sub>&#64;kareem-Ahmed25</sub> | **199** | 9 | <sub>Alexandria, Egypt</sub> |
+| 246 | [Nour Ziad Almulhem](https://github.com/nouralmulhem) <sub>&#64;nouralmulhem</sub> | **201** | 42 | <sub>Giza, 6th of October</sub> |
+| 247 | [Eslam Faisal](https://github.com/eslamfaisal) <sub>&#64;eslamfaisal</sub> | **199** | 260 | <sub>Egypt</sub> |
 | 248 | [Marwan Mohamed Zein](https://github.com/Martell0x1) <sub>&#64;Martell0x1</sub> | **197** | 73 | <sub>Egypt , Alexandria</sub> |
 | 249 | [Ali Mohamed](https://github.com/alin00r) <sub>&#64;alin00r</sub> | **197** | 71 | <sub>Cairo-Egypt</sub> |
 | 250 | [Ebrahim Sayed](https://github.com/HimaaSayed102) <sub>&#64;HimaaSayed102</sub> | **197** | 14 | <sub>Cairo</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

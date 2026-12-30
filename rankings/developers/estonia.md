@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/andris9"><img src="https://avatars.githubusercontent.com/u/132242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andris9"><b>Andris Reinman</b></a><br><sub>&#64;andris9</sub></td>
-<td align="right"><b>1,485</b></td>
+<td align="right"><b>1,484</b></td>
 <td align="right">213</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,345</b></td>
-<td align="right">241</td>
+<td align="right"><b>1,352</b></td>
+<td align="right">242</td>
 <td><sub>Tallinn</sub></td>
 </tr>
 <tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/s4kibs4mi"><img src="https://avatars.githubusercontent.com/u/5650785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s4kibs4mi"><b>Sakib Sami</b></a><br><sub>&#64;s4kibs4mi</sub></td>
-<td align="right"><b>783</b></td>
+<td align="right"><b>782</b></td>
 <td align="right">132</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,098 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,094 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 72 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

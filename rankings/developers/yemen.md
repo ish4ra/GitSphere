@@ -1368,18 +1368,18 @@
 | 718 | [ahmed alaqel](https://github.com/alaqelahmed) <sub>&#64;alaqelahmed</sub> | **4** | 12 | <sub>yemen</sub> |
 | 719 | [Waleed Mohsen](https://github.com/wm-cortex) <sub>&#64;wm-cortex</sub> | **4** | 12 | <sub>Yemen</sub> |
 | 720 | [Safwan Saadan](https://github.com/SafwanSadaan) <sub>&#64;SafwanSadaan</sub> | **4** | 11 | <sub>Yemen , Sana&#39;a</sub> |
-| 721 | [Abdalhmmed](https://github.com/Abdalhmmed) <sub>&#64;Abdalhmmed</sub> | **4** | 10 | <sub>Yemen, Adane</sub> |
-| 722 | [Ahmed Al-johi](https://github.com/AhmedAljohi) <sub>&#64;AhmedAljohi</sub> | **4** | 10 | <sub>Yemen</sub> |
-| 723 | [al-azraq al-khayat](https://github.com/alazraqalkhayat) <sub>&#64;alazraqalkhayat</sub> | **4** | 10 | <sub>sana&#39;a yemen</sub> |
-| 724 | [abdulrahman](https://github.com/alhlal209) <sub>&#64;alhlal209</sub> | **4** | 10 | <sub>Yemen</sub> |
-| 725 | [ALI MOHAMMED ALI](https://github.com/alimohammed77) <sub>&#64;alimohammed77</sub> | **4** | 10 | <sub>yemen - Aden</sub> |
-| 726 | [Eng.Emad Alsabri](https://github.com/Emadalsabri) <sub>&#64;Emadalsabri</sub> | **4** | 10 | <sub>Yemen</sub> |
-| 727 | [hesham adel](https://github.com/h4d4p) <sub>&#64;h4d4p</sub> | **4** | 10 | <sub>earth - yemen - ibb</sub> |
-| 728 | [Qusai Adam Abdullah](https://github.com/QusaiAl-mahmoudi) <sub>&#64;QusaiAl-mahmoudi</sub> | **4** | 10 | <sub>Yemen</sub> |
-| 729 | [Abdullah Alshameri](https://github.com/AbdullahAshameri) <sub>&#64;AbdullahAshameri</sub> | **4** | 9 | <sub>yemen</sub> |
-| 730 | [Moayad Hakim](https://github.com/Moayad584) <sub>&#64;Moayad584</sub> | **4** | 9 | <sub>Yemen - Sana&#39;a</sub> |
-| 731 | [Thwyba Ali Badas](https://github.com/thwybhbadas) <sub>&#64;thwybhbadas</sub> | **4** | 9 | <sub>Al-Mukalla,Hadhramout,Yemen</sub> |
-| 732 | [AL-zabidi](https://github.com/user-hasan) <sub>&#64;user-hasan</sub> | **4** | 9 | <sub>Yemen</sub> |
+| 721 | [AL-zabidi](https://github.com/user-hasan) <sub>&#64;user-hasan</sub> | **4** | 11 | <sub>Yemen</sub> |
+| 722 | [Abdalhmmed](https://github.com/Abdalhmmed) <sub>&#64;Abdalhmmed</sub> | **4** | 10 | <sub>Yemen, Adane</sub> |
+| 723 | [Ahmed Al-johi](https://github.com/AhmedAljohi) <sub>&#64;AhmedAljohi</sub> | **4** | 10 | <sub>Yemen</sub> |
+| 724 | [al-azraq al-khayat](https://github.com/alazraqalkhayat) <sub>&#64;alazraqalkhayat</sub> | **4** | 10 | <sub>sana&#39;a yemen</sub> |
+| 725 | [abdulrahman](https://github.com/alhlal209) <sub>&#64;alhlal209</sub> | **4** | 10 | <sub>Yemen</sub> |
+| 726 | [ALI MOHAMMED ALI](https://github.com/alimohammed77) <sub>&#64;alimohammed77</sub> | **4** | 10 | <sub>yemen - Aden</sub> |
+| 727 | [Eng.Emad Alsabri](https://github.com/Emadalsabri) <sub>&#64;Emadalsabri</sub> | **4** | 10 | <sub>Yemen</sub> |
+| 728 | [hesham adel](https://github.com/h4d4p) <sub>&#64;h4d4p</sub> | **4** | 10 | <sub>earth - yemen - ibb</sub> |
+| 729 | [Qusai Adam Abdullah](https://github.com/QusaiAl-mahmoudi) <sub>&#64;QusaiAl-mahmoudi</sub> | **4** | 10 | <sub>Yemen</sub> |
+| 730 | [Abdullah Alshameri](https://github.com/AbdullahAshameri) <sub>&#64;AbdullahAshameri</sub> | **4** | 9 | <sub>yemen</sub> |
+| 731 | [Moayad Hakim](https://github.com/Moayad584) <sub>&#64;Moayad584</sub> | **4** | 9 | <sub>Yemen - Sana&#39;a</sub> |
+| 732 | [Thwyba Ali Badas](https://github.com/thwybhbadas) <sub>&#64;thwybhbadas</sub> | **4** | 9 | <sub>Al-Mukalla,Hadhramout,Yemen</sub> |
 | 733 | [Ali Alfakir](https://github.com/AlfakirDev) <sub>&#64;AlfakirDev</sub> | **4** | 8 | <sub>Sana&#39;a</sub> |
 | 734 | [Ameen Qahtan](https://github.com/AminQahtan2025) <sub>&#64;AminQahtan2025</sub> | **4** | 8 | <sub>Yemen</sub> |
 | 735 | [Ammar Alakhali](https://github.com/Ammar-IT7) <sub>&#64;Ammar-IT7</sub> | **4** | 8 | <sub>Yemen</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,688 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,685 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

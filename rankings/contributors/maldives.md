@@ -809,6 +809,15 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/agent306"><img src="https://avatars.githubusercontent.com/u/6084292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agent306"><b>Ncodex</b></a><br><sub>&#64;agent306 · 4 followers</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">66</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/Mutte69"><img src="https://avatars.githubusercontent.com/u/173676028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mutte69"><b>Manchii</b></a><br><sub>&#64;Mutte69 · 1 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">62</td>
@@ -817,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/menixator"><img src="https://avatars.githubusercontent.com/u/3684951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/menixator"><b>miljau</b></a><br><sub>&#64;menixator · 14 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">54</td>
@@ -826,7 +835,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/ZaidAsad"><img src="https://avatars.githubusercontent.com/u/63967862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZaidAsad"><b>Zaid As&#39;ad</b></a><br><sub>&#64;ZaidAsad · 1 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">70</td>
@@ -835,20 +844,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/wadday"><img src="https://avatars.githubusercontent.com/u/194339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wadday"><b>Wadday hassan</b></a><br><sub>&#64;wadday · 27 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">44</td>
 <td align="right">25</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/agent306"><img src="https://avatars.githubusercontent.com/u/6084292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agent306"><b>Ncodex</b></a><br><sub>&#64;agent306 · 4 followers</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">66</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1244,7 +1244,7 @@
 | 🥈 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **211** | #17 |
 | 🥉 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **127** | #16 |
 | 4 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **43** | #21 |
-| 5 | [miljau](https://github.com/menixator) <sub>&#64;menixator</sub> | **9** | #89 |
+| 5 | [miljau](https://github.com/menixator) <sub>&#64;menixator</sub> | **9** | #90 |
 | 6 | [Athfan Khaleel](https://github.com/athphane) <sub>&#64;athphane</sub> | **6** | #25 |
 | 7 | [Sam Crooz](https://github.com/Samcrooz-007) <sub>&#64;Samcrooz-007</sub> | **6** | #126 |
 | 8 | [Mohamed Ashraaf Ibrahim](https://github.com/hadithmv) <sub>&#64;hadithmv</sub> | **4** | #5 |

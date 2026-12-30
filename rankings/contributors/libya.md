@@ -1075,15 +1075,15 @@
 | 239 | [Aymen Farhat](https://github.com/aymen-fh) <sub>&#64;aymen-fh</sub> | **29** | 23 | 0 | 1 | 0 |
 | 240 | [Omaya Kitir](https://github.com/omayamoa-boop) <sub>&#64;omayamoa-boop</sub> | **29** | 22 | 0 | 0 | 0 |
 | 241 | [CYBER P2M](https://github.com/CYBER-P2M) <sub>&#64;CYBER-P2M</sub> | **29** | 21 | 0 | 0 | 4 |
-| 242 | [Laith Alferjani](https://github.com/Laith-o1) <sub>&#64;Laith-o1</sub> | **28** | 25 | 0 | 0 | 0 |
-| 243 | [Black Beard](https://github.com/ilzci1996ilzci-cpu) <sub>&#64;ilzci1996ilzci-cpu</sub> | **28** | 25 | 0 | 0 | 0 |
-| 244 | [Feras Ataher](https://github.com/feras99atahe) <sub>&#64;feras99atahe</sub> | **28** | 23 | 0 | 0 | 0 |
-| 245 | [Rashad Alabdali](https://github.com/rashad262626) <sub>&#64;rashad262626</sub> | **28** | 22 | 0 | 0 | 0 |
-| 246 | [Aya Alsaity](https://github.com/AyaAlsaity) <sub>&#64;AyaAlsaity</sub> | **27** | 26 | 0 | 0 | 0 |
-| 247 | [Ahmed Ammoush](https://github.com/Ammoush) <sub>&#64;Ammoush</sub> | **27** | 25 | 0 | 0 | 0 |
-| 248 | [Ali Mohamed Alhami](https://github.com/Alialhami) <sub>&#64;Alialhami</sub> | **27** | 23 | 0 | 0 | 0 |
-| 249 | [Raghad](https://github.com/ldrxce) <sub>&#64;ldrxce</sub> | **27** | 23 | 0 | 0 | 0 |
-| 250 | [Rida Labbar](https://github.com/ridalabbar) <sub>&#64;ridalabbar</sub> | **27** | 13 | 4 | 0 | 7 |
+| 242 | [Black Beard](https://github.com/ilzci1996ilzci-cpu) <sub>&#64;ilzci1996ilzci-cpu</sub> | **28** | 25 | 0 | 0 | 0 |
+| 243 | [Feras Ataher](https://github.com/feras99atahe) <sub>&#64;feras99atahe</sub> | **28** | 23 | 0 | 0 | 0 |
+| 244 | [Rashad Alabdali](https://github.com/rashad262626) <sub>&#64;rashad262626</sub> | **28** | 22 | 0 | 0 | 0 |
+| 245 | [Aya Alsaity](https://github.com/AyaAlsaity) <sub>&#64;AyaAlsaity</sub> | **27** | 26 | 0 | 0 | 0 |
+| 246 | [Ahmed Ammoush](https://github.com/Ammoush) <sub>&#64;Ammoush</sub> | **27** | 25 | 0 | 0 | 0 |
+| 247 | [Ali Mohamed Alhami](https://github.com/Alialhami) <sub>&#64;Alialhami</sub> | **27** | 23 | 0 | 0 | 0 |
+| 248 | [Raghad](https://github.com/ldrxce) <sub>&#64;ldrxce</sub> | **27** | 23 | 0 | 0 | 0 |
+| 249 | [Rida Labbar](https://github.com/ridalabbar) <sub>&#64;ridalabbar</sub> | **27** | 13 | 4 | 0 | 7 |
+| 250 | [Laith Alferjani](https://github.com/Laith-o1) <sub>&#64;Laith-o1</sub> | **26** | 24 | 0 | 0 | 0 |
 
 </details>
 

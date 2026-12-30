@@ -973,23 +973,23 @@
 | 137 | [Ndenneh Chubu](https://github.com/ndenneh-2025) <sub>&#64;ndenneh-2025</sub> | **6** | 0 | 1 | 0 | 0 |
 | 138 | [Mustapha Dibbasey](https://github.com/mdibba) <sub>&#64;mdibba</sub> | **5** | 5 | 0 | 0 | 0 |
 | 139 | [muhammed L.Daffeh](https://github.com/daffehebrahima-afk) <sub>&#64;daffehebrahima-afk</sub> | **5** | 3 | 0 | 0 | 0 |
-| 140 | [bubajammeh](https://github.com/bubajammeh676) <sub>&#64;bubajammeh676</sub> | **5** | 2 | 1 | 0 | 0 |
-| 141 | [Abdoulie Njie](https://github.com/abdounjie) <sub>&#64;abdounjie</sub> | **5** | 0 | 0 | 0 | 0 |
-| 142 | [Aji Fatou Gai](https://github.com/afgai) <sub>&#64;afgai</sub> | **4** | 3 | 0 | 0 | 0 |
-| 143 | [Musa Joof](https://github.com/musajoof) <sub>&#64;musajoof</sub> | **4** | 2 | 0 | 0 | 0 |
-| 144 | [EduNexa Technologies](https://github.com/EdunexaTechnologies) <sub>&#64;EdunexaTechnologies</sub> | **4** | 1 | 0 | 0 | 0 |
-| 145 | [Papatrawally](https://github.com/papadambelly524-cloud) <sub>&#64;papadambelly524-cloud</sub> | **4** | 0 | 0 | 0 | 3 |
-| 146 | [Yankuba Camara](https://github.com/Yankuba-debug) <sub>&#64;Yankuba-debug</sub> | **3** | 3 | 0 | 0 | 0 |
-| 147 | [ismaila turner](https://github.com/ismaila-turner) <sub>&#64;ismaila-turner</sub> | **3** | 2 | 0 | 0 | 0 |
-| 148 | [Katim Jagne](https://github.com/Tim-ex) <sub>&#64;Tim-ex</sub> | **3** | 2 | 0 | 0 | 0 |
-| 149 | [Vivian Sylva](https://github.com/Zion-babygirl) <sub>&#64;Zion-babygirl</sub> | **3** | 2 | 0 | 0 | 0 |
-| 150 | [AIxRichlian 🇬🇲](https://github.com/aixrichlian) <sub>&#64;aixrichlian</sub> | **3** | 1 | 2 | 0 | 0 |
-| 151 | [Helping people in need of water](https://github.com/laminkoteh01-del) <sub>&#64;laminkoteh01-del</sub> | **3** | 1 | 0 | 0 | 0 |
-| 152 | [Seedia Nyassi](https://github.com/jack1a2b) <sub>&#64;jack1a2b</sub> | **3** | 1 | 0 | 0 | 0 |
-| 153 | [KASSA BAH](https://github.com/kassabah) <sub>&#64;kassabah</sub> | **3** | 1 | 0 | 0 | 0 |
-| 154 | [Seedy Hydara](https://github.com/Shydara1990) <sub>&#64;Shydara1990</sub> | **3** | 1 | 0 | 0 | 0 |
-| 155 | [Musa](https://github.com/musaflux) <sub>&#64;musaflux</sub> | **3** | 0 | 0 | 0 | 0 |
-| 156 | [Saidy Barry](https://github.com/abassbarry) <sub>&#64;abassbarry</sub> | **3** | 0 | 0 | 1 | 1 |
+| 140 | [Abdoulie Njie](https://github.com/abdounjie) <sub>&#64;abdounjie</sub> | **5** | 0 | 0 | 0 | 0 |
+| 141 | [Aji Fatou Gai](https://github.com/afgai) <sub>&#64;afgai</sub> | **4** | 3 | 0 | 0 | 0 |
+| 142 | [Musa Joof](https://github.com/musajoof) <sub>&#64;musajoof</sub> | **4** | 2 | 0 | 0 | 0 |
+| 143 | [EduNexa Technologies](https://github.com/EdunexaTechnologies) <sub>&#64;EdunexaTechnologies</sub> | **4** | 1 | 0 | 0 | 0 |
+| 144 | [Papatrawally](https://github.com/papadambelly524-cloud) <sub>&#64;papadambelly524-cloud</sub> | **4** | 0 | 0 | 0 | 3 |
+| 145 | [Yankuba Camara](https://github.com/Yankuba-debug) <sub>&#64;Yankuba-debug</sub> | **3** | 3 | 0 | 0 | 0 |
+| 146 | [ismaila turner](https://github.com/ismaila-turner) <sub>&#64;ismaila-turner</sub> | **3** | 2 | 0 | 0 | 0 |
+| 147 | [Katim Jagne](https://github.com/Tim-ex) <sub>&#64;Tim-ex</sub> | **3** | 2 | 0 | 0 | 0 |
+| 148 | [Vivian Sylva](https://github.com/Zion-babygirl) <sub>&#64;Zion-babygirl</sub> | **3** | 2 | 0 | 0 | 0 |
+| 149 | [AIxRichlian 🇬🇲](https://github.com/aixrichlian) <sub>&#64;aixrichlian</sub> | **3** | 1 | 2 | 0 | 0 |
+| 150 | [Helping people in need of water](https://github.com/laminkoteh01-del) <sub>&#64;laminkoteh01-del</sub> | **3** | 1 | 0 | 0 | 0 |
+| 151 | [Seedia Nyassi](https://github.com/jack1a2b) <sub>&#64;jack1a2b</sub> | **3** | 1 | 0 | 0 | 0 |
+| 152 | [KASSA BAH](https://github.com/kassabah) <sub>&#64;kassabah</sub> | **3** | 1 | 0 | 0 | 0 |
+| 153 | [Seedy Hydara](https://github.com/Shydara1990) <sub>&#64;Shydara1990</sub> | **3** | 1 | 0 | 0 | 0 |
+| 154 | [Musa](https://github.com/musaflux) <sub>&#64;musaflux</sub> | **3** | 0 | 0 | 0 | 0 |
+| 155 | [Saidy Barry](https://github.com/abassbarry) <sub>&#64;abassbarry</sub> | **3** | 0 | 0 | 1 | 1 |
+| 156 | [bubajammeh](https://github.com/bubajammeh676) <sub>&#64;bubajammeh676</sub> | **3** | 0 | 1 | 0 | 0 |
 | 157 | [Sering jallow](https://github.com/Sjallow) <sub>&#64;Sjallow</sub> | **2** | 1 | 0 | 0 | 0 |
 | 158 | [Jordan Nwabuike](https://github.com/Jordanlopez546) <sub>&#64;Jordanlopez546</sub> | **2** | 1 | 0 | 0 | 0 |
 | 159 | [Ousman Ceesay](https://github.com/ousmanceesay1992) <sub>&#64;ousmanceesay1992</sub> | **2** | 1 | 0 | 0 | 0 |
@@ -1072,7 +1072,7 @@
 | 4 | [Karamo](https://github.com/pabicamz) <sub>&#64;pabicamz</sub> | **8** | #14 |
 | 5 | [Abdoelnaser M Degoot](https://github.com/Degoot-AM) <sub>&#64;Degoot-AM</sub> | **8** | #23 |
 | 6 | [Touray Mahammed](https://github.com/medmaha) <sub>&#64;medmaha</sub> | **5** | #10 |
-| 7 | [Papatrawally](https://github.com/papadambelly524-cloud) <sub>&#64;papadambelly524-cloud</sub> | **3** | #145 |
+| 7 | [Papatrawally](https://github.com/papadambelly524-cloud) <sub>&#64;papadambelly524-cloud</sub> | **3** | #144 |
 | 8 | [Ansu](https://github.com/ansuofficial) <sub>&#64;ansuofficial</sub> | **2** | #37 |
 | 9 | [Mouhamadou Fadel DIOP](https://github.com/mfdiop) <sub>&#64;mfdiop</sub> | **2** | #40 |
 | 10 | [Ebrima Samba](https://github.com/ebrimasamba) <sub>&#64;ebrimasamba</sub> | **2** | #53 |

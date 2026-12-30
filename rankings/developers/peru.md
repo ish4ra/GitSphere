@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/ahmadrasouli-dev"><img src="https://avatars.githubusercontent.com/u/233292637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadrasouli-dev"><b>AhmadRasouli</b></a><br><sub>&#64;ahmadrasouli-dev</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">8</td>
 <td><sub>paric</sub></td>
 </tr>
@@ -488,13 +488,13 @@
 <td align="right">67</td>
 <td><a href="https://github.com/erodriguez-studio"><img src="https://avatars.githubusercontent.com/u/5528783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erodriguez-studio"><b>Eduardo</b></a><br><sub>&#64;erodriguez-studio</sub></td>
 <td align="right"><b>204</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><sub>Perú</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/LuiggiVela"><img src="https://avatars.githubusercontent.com/u/131617006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuiggiVela"><b>Luiggi Vela</b></a><br><sub>&#64;LuiggiVela</sub></td>
-<td align="right"><b>199</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">31</td>
 <td><sub>Lima Perú</sub></td>
 </tr>

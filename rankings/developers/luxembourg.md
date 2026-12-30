@@ -514,9 +514,9 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/melselin"><img src="https://avatars.githubusercontent.com/u/88276651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melselin"><b>Git Clown Mel</b></a><br><sub>&#64;melselin</sub></td>
+<td><a href="https://github.com/melselin"><img src="https://avatars.githubusercontent.com/u/88276651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melselin"><b>Melisa Selin Welfringer</b></a><br><sub>&#64;melselin</sub></td>
 <td align="right"><b>68</b></td>
-<td align="right">12</td>
+<td align="right">5</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -741,8 +741,8 @@
 | 107 | [Mohammed Ashour](https://github.com/Mohammed-Ashour) <sub>&#64;Mohammed-Ashour</sub> | **52** | 67 | <sub>Luxembourg</sub> |
 | 108 | [nmrr](https://github.com/nmrr) <sub>&#64;nmrr</sub> | **52** | 17 | <sub>Luxembourg</sub> |
 | 109 | [had](https://github.com/hadhub) <sub>&#64;hadhub</sub> | **52** | 8 | <sub>Luxembourg</sub> |
-| 110 | [Stéphane Este-Gracias](https://github.com/sestegra) <sub>&#64;sestegra</sub> | **51** | 159 | <sub>Luxembourg</sub> |
-| 111 | [Alain Mauer](https://github.com/awall9999) <sub>&#64;awall9999</sub> | **51** | 41 | <sub>Luxemburg</sub> |
+| 110 | [Alain Mauer](https://github.com/awall9999) <sub>&#64;awall9999</sub> | **51** | 41 | <sub>Luxemburg</sub> |
+| 111 | [Stéphane Este-Gracias](https://github.com/sestegra) <sub>&#64;sestegra</sub> | **50** | 159 | <sub>Luxembourg</sub> |
 | 112 | [Metourni Noureddine](https://github.com/Metourni) <sub>&#64;Metourni</sub> | **50** | 39 | <sub>Luxembourg</sub> |
 | 113 | [Eugeniu Costetchi](https://github.com/costezki) <sub>&#64;costezki</sub> | **50** | 26 | <sub>Luxembourg</sub> |
 | 114 | [Carlos Luis](https://github.com/carlosluis) <sub>&#64;carlosluis</sub> | **50** | 10 | <sub>Luxembourg</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,704 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,701 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** round completed 30 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

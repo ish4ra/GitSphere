@@ -648,14 +648,14 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">18</td>
 <td><sub>Johannesburg</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/naeem2000"><img src="https://avatars.githubusercontent.com/u/73929659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naeem2000"><b>Naeem Carr</b></a><br><sub>&#64;naeem2000</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">17</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

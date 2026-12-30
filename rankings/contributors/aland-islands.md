@@ -323,6 +323,15 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/torronen"><img src="https://avatars.githubusercontent.com/u/26261427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/torronen"><b>Antti &quot;Andy&quot; Törrönen</b></a><br><sub>&#64;torronen · 8 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/mattiasmaahl"><img src="https://avatars.githubusercontent.com/u/1370239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattiasmaahl"><b>Mattias Måhl</b></a><br><sub>&#64;mattiasmaahl · 2 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/websnabb"><img src="https://avatars.githubusercontent.com/u/176704161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/websnabb"><b>WebSnabb by Herman</b></a><br><sub>&#64;websnabb · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -340,22 +349,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/osjoholm"><img src="https://avatars.githubusercontent.com/u/26536962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osjoholm"><b>Oscar Sjöholm</b></a><br><sub>&#64;osjoholm · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/torronen"><img src="https://avatars.githubusercontent.com/u/26261427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/torronen"><b>Antti &quot;Andy&quot; Törrönen</b></a><br><sub>&#64;torronen · 8 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">38</td>

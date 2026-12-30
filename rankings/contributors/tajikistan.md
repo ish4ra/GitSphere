@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/veyxov"><img src="https://avatars.githubusercontent.com/u/78646870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veyxov"><b>Shekhov Ismoil</b></a><br><sub>&#64;veyxov · 56 followers</sub></td>
+<td><a href="https://github.com/veyxov"><img src="https://avatars.githubusercontent.com/u/78646870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veyxov"><b>Shekhov Ismoil</b></a><br><sub>&#64;veyxov · 57 followers</sub></td>
 <td align="right"><b>2,124</b></td>
 <td align="right">1,974</td>
 <td align="right">135</td>
@@ -1064,14 +1064,14 @@
 | 228 | [Behruz Saifov](https://github.com/behruzsaifov) <sub>&#64;behruzsaifov</sub> | **44** | 30 | 6 | 6 | 1 |
 | 229 | [Benyamin Ismatov](https://github.com/ismatovbenya2-droid) <sub>&#64;ismatovbenya2-droid</sub> | **44** | 10 | 9 | 0 | 0 |
 | 230 | [Qaroev](https://github.com/Qaroev) <sub>&#64;Qaroev</sub> | **43** | 40 | 0 | 0 | 0 |
-| 231 | [Akbar Khamzaeff](https://github.com/Desper-18) <sub>&#64;Desper-18</sub> | **42** | 38 | 0 | 0 | 1 |
-| 232 | [Murod](https://github.com/MurodLolaev) <sub>&#64;MurodLolaev</sub> | **42** | 34 | 0 | 0 | 0 |
-| 233 | [Fitrat Gulmamadov](https://github.com/fitratgulmamadov) <sub>&#64;fitratgulmamadov</sub> | **42** | 33 | 2 | 0 | 1 |
-| 234 | [urunov](https://github.com/urunov-fedya) <sub>&#64;urunov-fedya</sub> | **42** | 29 | 3 | 0 | 3 |
-| 235 | [Jeondilnoza](https://github.com/idilnozairgasheva06-svg) <sub>&#64;idilnozairgasheva06-svg</sub> | **42** | 12 | 0 | 0 | 0 |
-| 236 | [Nurmuhammad Rabiev](https://github.com/rabievn) <sub>&#64;rabievn</sub> | **41** | 38 | 0 | 0 | 1 |
-| 237 | [Nazarov Qurbonali](https://github.com/nazarovqurbonali) <sub>&#64;nazarovqurbonali</sub> | **41** | 36 | 0 | 0 | 0 |
-| 238 | [Behruz](https://github.com/behryuz) <sub>&#64;behryuz</sub> | **41** | 32 | 0 | 1 | 0 |
+| 231 | [Behruz](https://github.com/behryuz) <sub>&#64;behryuz</sub> | **43** | 33 | 0 | 2 | 0 |
+| 232 | [Akbar Khamzaeff](https://github.com/Desper-18) <sub>&#64;Desper-18</sub> | **42** | 38 | 0 | 0 | 1 |
+| 233 | [Murod](https://github.com/MurodLolaev) <sub>&#64;MurodLolaev</sub> | **42** | 34 | 0 | 0 | 0 |
+| 234 | [Fitrat Gulmamadov](https://github.com/fitratgulmamadov) <sub>&#64;fitratgulmamadov</sub> | **42** | 33 | 2 | 0 | 1 |
+| 235 | [urunov](https://github.com/urunov-fedya) <sub>&#64;urunov-fedya</sub> | **42** | 29 | 3 | 0 | 3 |
+| 236 | [Jeondilnoza](https://github.com/idilnozairgasheva06-svg) <sub>&#64;idilnozairgasheva06-svg</sub> | **42** | 12 | 0 | 0 | 0 |
+| 237 | [Nurmuhammad Rabiev](https://github.com/rabievn) <sub>&#64;rabievn</sub> | **41** | 38 | 0 | 0 | 1 |
+| 238 | [Nazarov Qurbonali](https://github.com/nazarovqurbonali) <sub>&#64;nazarovqurbonali</sub> | **41** | 36 | 0 | 0 | 0 |
 | 239 | [I3040n](https://github.com/jeckson1goodboy-cmd) <sub>&#64;jeckson1goodboy-cmd</sub> | **41** | 10 | 7 | 0 | 0 |
 | 240 | [w1ngedshadow](https://github.com/w1ngedshadow) <sub>&#64;w1ngedshadow</sub> | **40** | 35 | 2 | 0 | 0 |
 | 241 | [Jahongir Yunusov](https://github.com/dschahongir) <sub>&#64;dschahongir</sub> | **40** | 32 | 0 | 0 | 0 |

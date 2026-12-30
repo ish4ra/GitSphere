@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/axlescurial-lang"><img src="https://avatars.githubusercontent.com/u/266128899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axlescurial-lang"><b>MALACKEVEN</b></a><br><sub>&#64;axlescurial-lang</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">6</td>
+<td><sub>Timor-leste</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/FlavioCristinoBubu"><img src="https://avatars.githubusercontent.com/u/153350612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FlavioCristinoBubu"><b>Flavio11</b></a><br><sub>&#64;FlavioCristinoBubu</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/axlescurial-lang"><img src="https://avatars.githubusercontent.com/u/266128899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axlescurial-lang"><b>MALACKEVEN</b></a><br><sub>&#64;axlescurial-lang</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">4</td>
-<td><sub>Timor-leste</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

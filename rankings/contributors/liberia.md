@@ -449,19 +449,19 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/liberianastronomicalsociety-prog"><img src="https://avatars.githubusercontent.com/u/228699167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liberianastronomicalsociety-prog"><b>Liberian Astronomical Society</b></a><br><sub>&#64;liberianastronomicalsociety-prog · 0 followers</sub></td>
+<td><a href="https://github.com/BKWeah"><img src="https://avatars.githubusercontent.com/u/216943663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BKWeah"><b>B. K. Weah</b></a><br><sub>&#64;BKWeah · 0 followers</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">83</td>
-<td align="right">0</td>
+<td align="right">65</td>
+<td align="right">17</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/BKWeah"><img src="https://avatars.githubusercontent.com/u/216943663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BKWeah"><b>B. K. Weah</b></a><br><sub>&#64;BKWeah · 0 followers</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">65</td>
-<td align="right">17</td>
+<td><a href="https://github.com/liberianastronomicalsociety-prog"><img src="https://avatars.githubusercontent.com/u/228699167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liberianastronomicalsociety-prog"><b>Liberian Astronomical Society</b></a><br><sub>&#64;liberianastronomicalsociety-prog · 0 followers</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">81</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -800,6 +800,15 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/sessenon"><img src="https://avatars.githubusercontent.com/u/64051602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sessenon"><b>Turvon</b></a><br><sub>&#64;sessenon · 0 followers</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">33</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/JonathanHKWilliams"><img src="https://avatars.githubusercontent.com/u/150166730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonathanHKWilliams"><b>Jonathan HK Williams</b></a><br><sub>&#64;JonathanHKWilliams · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">35</td>
@@ -808,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/tyeseman"><img src="https://avatars.githubusercontent.com/u/53796346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyeseman"><b>tyeseman</b></a><br><sub>&#64;tyeseman · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">32</td>
@@ -817,19 +826,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Jaweh"><img src="https://avatars.githubusercontent.com/u/57005205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jaweh"><b>Jerry Jaweh Tiehn</b></a><br><sub>&#64;Jaweh · 0 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">36</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/sessenon"><img src="https://avatars.githubusercontent.com/u/64051602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sessenon"><b>Turvon</b></a><br><sub>&#64;sessenon · 0 followers</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">32</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

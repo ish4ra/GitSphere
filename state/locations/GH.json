@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T02:51:48.881Z",
 "terms": {"count":108,"fingerprint":"108:7de98d05"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Ghana","kind":"organizations","queue":[{"metric":[0,0],"created":["2017-05-15T01:32:52Z","2026-12-28T03:05:42Z"],"cursor":"Y3Vyc29yOjg1MA==","page":18,"retrieved":850,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-15T01:32:51Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-28T03:05:42.610Z","stats":{"splits":28,"leaves":27,"pages":59}},
+"termIndex": 2,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":464,"pages":393,"accounts":16837},
-"updatedAt": "2026-12-28T03:05:42.610Z"
+"stats": {"requests":470,"pages":399,"accounts":17005},
+"updatedAt": "2026-12-30T16:55:22.046Z"
 }

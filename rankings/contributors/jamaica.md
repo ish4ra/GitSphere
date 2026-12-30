@@ -1135,19 +1135,19 @@
 | 291 | [𝕯𝖗. 𝕬𝖓𝖌𝖊𝖑](https://github.com/WinterFresh02) <sub>&#64;WinterFresh02</sub> | **16** | 10 | 0 | 0 | 0 |
 | 292 | [Gregory Woolery](https://github.com/gregorywoolery) <sub>&#64;gregorywoolery</sub> | **15** | 14 | 0 | 0 | 0 |
 | 293 | [Denique Soutar](https://github.com/densoutar) <sub>&#64;densoutar</sub> | **15** | 14 | 0 | 0 | 0 |
-| 294 | [Jerome Cameron](https://github.com/JeromeCameron) <sub>&#64;JeromeCameron</sub> | **15** | 13 | 0 | 0 | 0 |
-| 295 | [James Barrett](https://github.com/James-stack-ui) <sub>&#64;James-stack-ui</sub> | **15** | 13 | 0 | 0 | 1 |
-| 296 | [Jon Marc Jackson](https://github.com/JMAJack) <sub>&#64;JMAJack</sub> | **15** | 13 | 0 | 0 | 0 |
-| 297 | [Jordan](https://github.com/jvrdvn) <sub>&#64;jvrdvn</sub> | **15** | 13 | 0 | 0 | 0 |
-| 298 | [Nathan Downer](https://github.com/NathanDowner) <sub>&#64;NathanDowner</sub> | **15** | 12 | 0 | 1 | 0 |
-| 299 | [JoshTheNerd](https://github.com/JoshTheDeveloperr) <sub>&#64;JoshTheDeveloperr</sub> | **15** | 12 | 1 | 0 | 0 |
-| 300 | [Hartnell Campbell](https://github.com/MadPanta) <sub>&#64;MadPanta</sub> | **15** | 11 | 0 | 0 | 0 |
-| 301 | [Dominic Mills](https://github.com/DMills27) <sub>&#64;DMills27</sub> | **15** | 8 | 4 | 0 | 2 |
-| 302 | [BehindYou™](https://github.com/b3h1ndy0u) <sub>&#64;b3h1ndy0u</sub> | **15** | 4 | 0 | 0 | 0 |
-| 303 | [MistergloKin](https://github.com/MistergloKin243) <sub>&#64;MistergloKin243</sub> | **14** | 14 | 0 | 0 | 0 |
-| 304 | [Sabrina Medwinter](https://github.com/kalecream) <sub>&#64;kalecream</sub> | **14** | 13 | 0 | 0 | 0 |
-| 305 | [Dejaunae Clue](https://github.com/DejaunaeC) <sub>&#64;DejaunaeC</sub> | **14** | 13 | 0 | 0 | 0 |
-| 306 | [Samuel A. Matheson](https://github.com/anthonym01) <sub>&#64;anthonym01</sub> | **14** | 12 | 0 | 0 | 0 |
+| 294 | [Samuel A. Matheson](https://github.com/anthonym01) <sub>&#64;anthonym01</sub> | **15** | 13 | 0 | 0 | 0 |
+| 295 | [Jerome Cameron](https://github.com/JeromeCameron) <sub>&#64;JeromeCameron</sub> | **15** | 13 | 0 | 0 | 0 |
+| 296 | [James Barrett](https://github.com/James-stack-ui) <sub>&#64;James-stack-ui</sub> | **15** | 13 | 0 | 0 | 1 |
+| 297 | [Jon Marc Jackson](https://github.com/JMAJack) <sub>&#64;JMAJack</sub> | **15** | 13 | 0 | 0 | 0 |
+| 298 | [Jordan](https://github.com/jvrdvn) <sub>&#64;jvrdvn</sub> | **15** | 13 | 0 | 0 | 0 |
+| 299 | [Nathan Downer](https://github.com/NathanDowner) <sub>&#64;NathanDowner</sub> | **15** | 12 | 0 | 1 | 0 |
+| 300 | [JoshTheNerd](https://github.com/JoshTheDeveloperr) <sub>&#64;JoshTheDeveloperr</sub> | **15** | 12 | 1 | 0 | 0 |
+| 301 | [Hartnell Campbell](https://github.com/MadPanta) <sub>&#64;MadPanta</sub> | **15** | 11 | 0 | 0 | 0 |
+| 302 | [Dominic Mills](https://github.com/DMills27) <sub>&#64;DMills27</sub> | **15** | 8 | 4 | 0 | 2 |
+| 303 | [BehindYou™](https://github.com/b3h1ndy0u) <sub>&#64;b3h1ndy0u</sub> | **15** | 4 | 0 | 0 | 0 |
+| 304 | [MistergloKin](https://github.com/MistergloKin243) <sub>&#64;MistergloKin243</sub> | **14** | 14 | 0 | 0 | 0 |
+| 305 | [Sabrina Medwinter](https://github.com/kalecream) <sub>&#64;kalecream</sub> | **14** | 13 | 0 | 0 | 0 |
+| 306 | [Dejaunae Clue](https://github.com/DejaunaeC) <sub>&#64;DejaunaeC</sub> | **14** | 13 | 0 | 0 | 0 |
 | 307 | [papiro sansibar](https://github.com/udcmanolo) <sub>&#64;udcmanolo</sub> | **14** | 12 | 0 | 0 | 0 |
 | 308 | [Desmond Obe](https://github.com/DesmondObe) <sub>&#64;DesmondObe</sub> | **14** | 12 | 0 | 0 | 0 |
 | 309 | [Badtrip14/88](https://github.com/kemel222) <sub>&#64;kemel222</sub> | **14** | 11 | 0 | 0 | 0 |

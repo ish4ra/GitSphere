@@ -162,29 +162,29 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/MicrogarbageLabs"><img src="https://avatars.githubusercontent.com/u/278468630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MicrogarbageLabs"><b>MicrogarbageLabs</b></a><br><sub>&#64;MicrogarbageLabs · 0 followers</sub></td>
-<td align="right"><b>688</b></td>
-<td align="right">671</td>
+<td align="right"><b>716</b></td>
+<td align="right">694</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/nicopancakes"><img src="https://avatars.githubusercontent.com/u/225037280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicopancakes"><b>niko</b></a><br><sub>&#64;nicopancakes · 1 followers</sub></td>
-<td align="right"><b>673</b></td>
-<td align="right">615</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/RolandThsive"><img src="https://avatars.githubusercontent.com/u/17876058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RolandThsive"><b>RolandThsive</b></a><br><sub>&#64;RolandThsive · 5 followers</sub></td>
-<td align="right"><b>624</b></td>
-<td align="right">436</td>
+<td align="right"><b>698</b></td>
+<td align="right">510</td>
 <td align="right">132</td>
 <td align="right">44</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/nicopancakes"><img src="https://avatars.githubusercontent.com/u/225037280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicopancakes"><b>niko</b></a><br><sub>&#64;nicopancakes · 1 followers</sub></td>
+<td align="right"><b>676</b></td>
+<td align="right">618</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -216,9 +216,9 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/codes-by-utkarsh"><img src="https://avatars.githubusercontent.com/u/148378279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codes-by-utkarsh"><b>Utkarsh Srivastava</b></a><br><sub>&#64;codes-by-utkarsh · 31 followers</sub></td>
-<td align="right"><b>543</b></td>
-<td align="right">507</td>
-<td align="right">6</td>
+<td align="right"><b>541</b></td>
+<td align="right">506</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1371,7 +1371,7 @@
 | 5 | [John Christian Domingo](https://github.com/JohnChristianD) <sub>&#64;JohnChristianD</sub> | **390** | #2 |
 | 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **233** | #6 |
 | 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **172** | #11 |
-| 8 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **132** | #18 |
+| 8 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **132** | #17 |
 | 9 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **127** | #23 |
 | 10 | [Ethan Campomanes](https://github.com/Ennius5) <sub>&#64;Ennius5</sub> | **114** | #19 |
 
@@ -1386,7 +1386,7 @@
 | 🥈 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **120** | #1 |
 | 🥉 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **90** | #8 |
 | 4 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **82** | #23 |
-| 5 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **44** | #18 |
+| 5 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **44** | #17 |
 | 6 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **20** | #9 |
 | 7 | [Washi](https://github.com/Washi1337) <sub>&#64;Washi1337</sub> | **18** | #53 |
 | 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **17** | #63 |

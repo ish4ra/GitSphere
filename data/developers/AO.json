@@ -5,7 +5,7 @@
 "country": {"code":"AO","name":"Angola","slug":"angola"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2285,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":98,"terms":134,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2280,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":98,"terms":134,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE0MTEyNjkw","login":"ismaely","name":"Gunza Ismael","url":"https://github.com/ismaely","avatarUrl":"https://avatars.githubusercontent.com/u/14112690?s=80&v=4","followers":1108,"publicRepos":29,"location":"Luanda - Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjI5OTUyNTA4","login":"MarcioQuimbundo","name":"Márcio Quimbundo","url":"https://github.com/MarcioQuimbundo","avatarUrl":"https://avatars.githubusercontent.com/u/29952508?s=80&v=4","followers":602,"publicRepos":170,"location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -17,8 +17,8 @@
   {"rank":8,"id":"MDQ6VXNlcjIwMDU3MDEw","login":"braulio94","name":"Braulio Cassule","url":"https://github.com/braulio94","avatarUrl":"https://avatars.githubusercontent.com/u/20057010?s=80&v=4","followers":270,"publicRepos":55,"location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":9,"id":"MDQ6VXNlcjgwMjkxMjQ4","login":"matheus-x91q","name":"Matheus Manuel","url":"https://github.com/matheus-x91q","avatarUrl":"https://avatars.githubusercontent.com/u/80291248?s=80&v=4","followers":260,"publicRepos":63,"location":"Angola/Luanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":10,"id":"MDQ6VXNlcjUyODAzNTcw","login":"manuelcunga","name":"Lázaro Manuel Cunga","url":"https://github.com/manuelcunga","avatarUrl":"https://avatars.githubusercontent.com/u/52803570?s=80&v=4","followers":224,"publicRepos":69,"location":"Angola/Luanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
-  {"rank":11,"id":"MDQ6VXNlcjU4NjIzNDc0","login":"Creuma-Kuzola","name":"Creuma Kuzola","url":"https://github.com/Creuma-Kuzola","avatarUrl":"https://avatars.githubusercontent.com/u/58623474?s=80&v=4","followers":210,"publicRepos":60,"location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
-  {"rank":12,"id":"MDQ6VXNlcjcyNDU1MDM4","login":"trupakufi","name":"Mário Varela","url":"https://github.com/trupakufi","avatarUrl":"https://avatars.githubusercontent.com/u/72455038?s=80&v=4","followers":204,"publicRepos":17,"location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
+  {"rank":11,"id":"MDQ6VXNlcjU4NjIzNDc0","login":"Creuma-Kuzola","name":"Creuma Kuzola","url":"https://github.com/Creuma-Kuzola","avatarUrl":"https://avatars.githubusercontent.com/u/58623474?s=80&v=4","followers":210,"publicRepos":60,"location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
+  {"rank":12,"id":"MDQ6VXNlcjcyNDU1MDM4","login":"trupakufi","name":"Mário Varela","url":"https://github.com/trupakufi","avatarUrl":"https://avatars.githubusercontent.com/u/72455038?s=80&v=4","followers":205,"publicRepos":17,"location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":13,"id":"MDQ6VXNlcjQ2Mjk3MTYx","login":"tchiinhemba","name":"Eládio Tchiinhemba","url":"https://github.com/tchiinhemba","avatarUrl":"https://avatars.githubusercontent.com/u/46297161?s=80&v=4","followers":181,"publicRepos":7,"location":"Luanda - Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":14,"id":"MDQ6VXNlcjYyNzI3ODMz","login":"EufranioDiogo","name":"Eufránio Diogo","url":"https://github.com/EufranioDiogo","avatarUrl":"https://avatars.githubusercontent.com/u/62727833?s=80&v=4","followers":179,"publicRepos":132,"location":"Angola","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":15,"id":"U_kgDODD7RVA","login":"jofranqueira","name":"José Frangueira","url":"https://github.com/jofranqueira","avatarUrl":"https://avatars.githubusercontent.com/u/205443412?s=80&v=4","followers":170,"publicRepos":8,"location":"Angola","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjYxMDE3Njk1","login":"zanguigomes","name":"Zangui Gomes","url":"https://github.com/zanguigomes","avatarUrl":"https://avatars.githubusercontent.com/u/61017695?s=80&v=4","followers":6,"publicRepos":7,"location":"Luanda - Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":1000,"id":"U_kgDOC9NHDA","login":"Helldashee","name":"Anton L","url":"https://github.com/Helldashee","avatarUrl":"https://avatars.githubusercontent.com/u/198395660?s=80&v=4","followers":6,"publicRepos":6,"location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "a6c429ba411ec600",
-"updatedAt": "2026-12-30T16:36:21.779Z",
+"contentHash": "acde10a2539cd476",
+"updatedAt": "2026-12-30T17:15:41.051Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T16:36:21.779Z"
+"generatedAt": "2026-12-30T17:15:41.051Z"
 }

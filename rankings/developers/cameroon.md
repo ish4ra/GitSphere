@@ -472,73 +472,73 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/TopsUchiha"><img src="https://avatars.githubusercontent.com/u/211168557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TopsUchiha"><b>Tops Uchiha</b></a><br><sub>&#64;TopsUchiha</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">24</td>
-<td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/Notho-freedom"><img src="https://avatars.githubusercontent.com/u/83598531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Notho-freedom"><b>Ravel Momo</b></a><br><sub>&#64;Notho-freedom</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">91</td>
 <td><sub>Yaoundé</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/H3c7o4"><img src="https://avatars.githubusercontent.com/u/62458972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/H3c7o4"><b>Hector Steve ITOK</b></a><br><sub>&#64;H3c7o4</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">65</td>
 <td><sub>Yaoundé</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/dascomsoft"><img src="https://avatars.githubusercontent.com/u/145954570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dascomsoft"><b>Dassi Dieudonne</b></a><br><sub>&#64;dascomsoft</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">85</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/Kingjosh007"><img src="https://avatars.githubusercontent.com/u/26507383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kingjosh007"><b>King Josaphat Chewa</b></a><br><sub>&#64;Kingjosh007</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">54</td>
 <td><sub>Yaounde, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Zeh237"><img src="https://avatars.githubusercontent.com/u/204841991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeh237"><b>Zeh Brien</b></a><br><sub>&#64;Zeh237</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">11</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/ivan-14-dev"><img src="https://avatars.githubusercontent.com/u/193777947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-14-dev"><b>BAYIGA BOGMIS Ivan</b></a><br><sub>&#64;ivan-14-dev</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">40</td>
 <td><sub>Cameroun</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/djantche"><img src="https://avatars.githubusercontent.com/u/165845809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djantche"><b>Djantche Ngamo</b></a><br><sub>&#64;djantche</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">13</td>
 <td><sub>Yaoundé, Cameroon.</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Idadelveloper"><img src="https://avatars.githubusercontent.com/u/56026636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Idadelveloper"><b>Ida</b></a><br><sub>&#64;Idadelveloper</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">119</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/valerymelou"><img src="https://avatars.githubusercontent.com/u/9080102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valerymelou"><b>Valery Melou</b></a><br><sub>&#64;valerymelou</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">30</td>
 <td><sub>Yaounde, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/TopsUchiha"><img src="https://avatars.githubusercontent.com/u/211168557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TopsUchiha"><b>Tops Uchiha</b></a><br><sub>&#64;TopsUchiha</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">21</td>
+<td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -1671,7 +1671,7 @@
 | Yaounde | 75 | ███▊ | #30 <a href="https://github.com/ken-morel">&#64;ken-morel</a> |
 | Yaoundé | 71 | ███▋ | #8 <a href="https://github.com/sangafabrice">&#64;sangafabrice</a> |
 | Bamenda | 42 | ██▏ | #11 <a href="https://github.com/donaldte">&#64;donaldte</a> |
-| Cameroun | 35 | █▊ | #71 <a href="https://github.com/ivan-14-dev">&#64;ivan-14-dev</a> |
+| Cameroun | 35 | █▊ | #70 <a href="https://github.com/ivan-14-dev">&#64;ivan-14-dev</a> |
 | Yaounde Cameroon | 14 | ▊ | #23 <a href="https://github.com/Clovremix">&#64;Clovremix</a> |
 | Douala Cameroon | 12 | ▋ | #20 <a href="https://github.com/patrick-thadeus01">&#64;patrick-thadeus01</a> |
 | Buea Cameroon | 12 | ▋ | #247 <a href="https://github.com/alicendeh">&#64;alicendeh</a> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,424 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 60 of 115 in round 1.
+- Organizations are excluded. 2,419 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 63 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

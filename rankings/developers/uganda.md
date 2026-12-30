@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/jod35"><img src="https://avatars.githubusercontent.com/u/47812529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jod35"><b>Jonathan Ssali Kiggundu</b></a><br><sub>&#64;jod35</sub></td>
-<td align="right"><b>738</b></td>
+<td align="right"><b>739</b></td>
 <td align="right">419</td>
 <td><sub>Bombo Uganda</sub></td>
 </tr>
@@ -158,15 +158,15 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/markocira"><img src="https://avatars.githubusercontent.com/u/284610149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markocira"><b>Mark Ocira</b></a><br><sub>&#64;markocira</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">12</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/PerezChris99"><img src="https://avatars.githubusercontent.com/u/48088622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerezChris99"><b>Perez Chris</b></a><br><sub>&#64;PerezChris99</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">12</td>
+<td align="right"><b>202</b></td>
+<td align="right">9</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
@@ -535,45 +535,45 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/JUDEOTIM"><img src="https://avatars.githubusercontent.com/u/111330177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JUDEOTIM"><b>JUDE OTIM</b></a><br><sub>&#64;JUDEOTIM</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">35</td>
-<td><sub>Kampala Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/Roland-Sankara"><img src="https://avatars.githubusercontent.com/u/46680828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roland-Sankara"><b>Roland Sankara</b></a><br><sub>&#64;Roland-Sankara</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">195</td>
 <td><sub>Entebbe Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/RockieRaheem"><img src="https://avatars.githubusercontent.com/u/134764730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RockieRaheem"><b>Kamwanga Raheem</b></a><br><sub>&#64;RockieRaheem</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">54</td>
 <td><sub>uganda</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/sumaiyanalukwago"><img src="https://avatars.githubusercontent.com/u/89782380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sumaiyanalukwago"><b>Tech Over with Sumaiya</b></a><br><sub>&#64;sumaiyanalukwago</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">7</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/jacques-ngwasi"><img src="https://avatars.githubusercontent.com/u/172331317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jacques-ngwasi"><b>jacques</b></a><br><sub>&#64;jacques-ngwasi</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">2</td>
 <td><sub>kampala(uganda)</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/billionsjoel"><img src="https://avatars.githubusercontent.com/u/15736819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/billionsjoel"><b>Atugonza ( Billions ) Joel</b></a><br><sub>&#64;billionsjoel</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">77</td>
 <td><sub>kampala Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/JUDEOTIM"><img src="https://avatars.githubusercontent.com/u/111330177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JUDEOTIM"><b>JUDE OTIM</b></a><br><sub>&#64;JUDEOTIM</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">35</td>
+<td><sub>Kampala Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,943 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,942 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 43 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
