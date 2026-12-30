@@ -416,52 +416,52 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/AlphaDumbuya"><img src="https://avatars.githubusercontent.com/u/111668468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlphaDumbuya"><b>Alpha Dumbuya</b></a><br><sub>&#64;AlphaDumbuya</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">32</td>
+<td><sub>Freetown, sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/Athoswhite"><img src="https://avatars.githubusercontent.com/u/101799815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Athoswhite"><b>Santigie Sankoh</b></a><br><sub>&#64;Athoswhite</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">23</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/LinuxFofinspiron"><img src="https://avatars.githubusercontent.com/u/56222967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LinuxFofinspiron"><b>Mohamed Fofanah</b></a><br><sub>&#64;LinuxFofinspiron</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">20</td>
 <td><sub>Freetown Sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/TheLoneWulf-WA"><img src="https://avatars.githubusercontent.com/u/75126769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheLoneWulf-WA"><b>Theodore Rogers</b></a><br><sub>&#64;TheLoneWulf-WA</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">15</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Neymarlaj"><img src="https://avatars.githubusercontent.com/u/73185769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Neymarlaj"><b>Alhaji Abu Bakarr Turay</b></a><br><sub>&#64;Neymarlaj</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">13</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/ZenoPrime"><img src="https://avatars.githubusercontent.com/u/125915578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZenoPrime"><b>Mohamed Jawad</b></a><br><sub>&#64;ZenoPrime</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/hskonneh"><img src="https://avatars.githubusercontent.com/u/96332366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hskonneh"><b>HASSAN SIDIQUE KONNEH</b></a><br><sub>&#64;hskonneh</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">44</td>
 <td><sub>Sierra Leone</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/AlphaDumbuya"><img src="https://avatars.githubusercontent.com/u/111668468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlphaDumbuya"><b>Alpha Dumbuya</b></a><br><sub>&#64;AlphaDumbuya</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">32</td>
-<td><sub>Freetown, sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>

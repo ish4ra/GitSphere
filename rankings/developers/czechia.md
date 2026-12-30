@@ -813,11 +813,11 @@
 | 179 | [Steve](https://github.com/salutesh) <sub>&#64;salutesh</sub> | **179** | 17 | <sub>Prague</sub> |
 | 180 | [Václav Vančura](https://github.com/vancura) <sub>&#64;vancura</sub> | **178** | 35 | <sub>Prague</sub> |
 | 181 | [Roman Provazník](https://github.com/Dzoukr) <sub>&#64;Dzoukr</sub> | **177** | 42 | <sub>Prague, Czech Republic</sub> |
-| 182 | [Michal Kovařík](https://github.com/kovarex) <sub>&#64;kovarex</sub> | **177** | 30 | <sub>Prague</sub> |
+| 182 | [Michal Kovařík](https://github.com/kovarex) <sub>&#64;kovarex</sub> | **177** | 32 | <sub>Prague</sub> |
 | 183 | [Jan Škrášek](https://github.com/hrach) <sub>&#64;hrach</sub> | **176** | 71 | <sub>Czechia, Brno</sub> |
 | 184 | [EvgenyLukyanenko](https://github.com/EvgenyLukyanenko) <sub>&#64;EvgenyLukyanenko</sub> | **176** | 29 | <sub>Boreal Kingdom, Czech Republic</sub> |
-| 185 | [akac](https://github.com/akacdev) <sub>&#64;akacdev</sub> | **175** | 13 | <sub>Czech Republic</sub> |
-| 186 | [Jakub Onderka](https://github.com/JakubOnderka) <sub>&#64;JakubOnderka</sub> | **174** | 93 | <sub>Brno, Czechia</sub> |
+| 185 | [Jakub Onderka](https://github.com/JakubOnderka) <sub>&#64;JakubOnderka</sub> | **174** | 93 | <sub>Brno, Czechia</sub> |
+| 186 | [akac](https://github.com/akacdev) <sub>&#64;akacdev</sub> | **174** | 13 | <sub>Czech Republic</sub> |
 | 187 | [Alexandre Vicenzi](https://github.com/alexandrevicenzi) <sub>&#64;alexandrevicenzi</sub> | **173** | 77 | <sub>Prague, CZ</sub> |
 | 188 | [Tomáš Sláma](https://github.com/xiaoxiae) <sub>&#64;xiaoxiae</sub> | **172** | 69 | <sub>Prague, Czech Republic</sub> |
 | 189 | [Josef Strzibny](https://github.com/strzibny) <sub>&#64;strzibny</sub> | **171** | 125 | <sub>Prague</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

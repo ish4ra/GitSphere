@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/k-macao"><img src="https://avatars.githubusercontent.com/u/248604011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-macao"><b>know-macao</b></a><br><sub>&#64;k-macao · 4 followers</sub></td>
+<td><a href="https://github.com/k-macao"><img src="https://avatars.githubusercontent.com/u/248604011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-macao"><b>know-macao</b></a><br><sub>&#64;k-macao · 3 followers</sub></td>
 <td align="right"><b>2,235</b></td>
 <td align="right">1,631</td>
 <td align="right">503</td>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Abner199"><img src="https://avatars.githubusercontent.com/u/16055614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abner199"><b>NIE WEI</b></a><br><sub>&#64;Abner199 · 18 followers</sub></td>
+<td><a href="https://github.com/Abner199"><img src="https://avatars.githubusercontent.com/u/16055614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abner199"><b>NIE WEI</b></a><br><sub>&#64;Abner199 · 15 followers</sub></td>
 <td align="right"><b>1,329</b></td>
 <td align="right">1,306</td>
 <td align="right">9</td>
@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Chonwai"><img src="https://avatars.githubusercontent.com/u/13167806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chonwai"><b>Chonwai Un, Edison</b></a><br><sub>&#64;Chonwai · 10 followers</sub></td>
+<td><a href="https://github.com/Chonwai"><img src="https://avatars.githubusercontent.com/u/13167806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chonwai"><b>Chonwai Un, Edison</b></a><br><sub>&#64;Chonwai · 9 followers</sub></td>
 <td align="right"><b>1,027</b></td>
 <td align="right">1,015</td>
 <td align="right">5</td>

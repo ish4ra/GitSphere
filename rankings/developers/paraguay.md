@@ -1325,7 +1325,7 @@
 | 675 | [Alejandro Enríquez](https://github.com/Alejandroem) <sub>&#64;Alejandroem</sub> | **8** | 71 | <sub>Paraguay</sub> |
 | 676 | [Bernardino Villagra](https://github.com/villagrabaez) <sub>&#64;villagrabaez</sub> | **8** | 70 | <sub>San Estanislao - Paraguay</sub> |
 | 677 | [Ron Schneider](https://github.com/skarious) <sub>&#64;skarious</sub> | **8** | 66 | <sub>Paraguay</sub> |
-| 678 | [Dino René Caballero Marquez](https://github.com/Renetrox) <sub>&#64;Renetrox</sub> | **8** | 59 | <sub>Paraguay</sub> |
+| 678 | [Dino René Caballero Marquez](https://github.com/Renetrox) <sub>&#64;Renetrox</sub> | **8** | 60 | <sub>Paraguay</sub> |
 | 679 | [Luis Bobadilla Dias](https://github.com/luisbobadilladias) <sub>&#64;luisbobadilladias</sub> | **8** | 58 | <sub>Asuncion, Paraguay</sub> |
 | 680 | [Cristhian Recalde](https://github.com/xthian82) <sub>&#64;xthian82</sub> | **8** | 57 | <sub>Asuncion</sub> |
 | 681 | [Adel Ismagilov](https://github.com/chickenfoot88) <sub>&#64;chickenfoot88</sub> | **8** | 49 | <sub>Paraguay, Hohenau</sub> |
@@ -1573,8 +1573,8 @@
 | 915 | [EvergardenZzz](https://github.com/Evergardenx) <sub>&#64;Evergardenx</sub> | **5** | 115 | <sub>Asunción</sub> |
 | 916 | [Ramiro Godoy](https://github.com/MiloGodoy) <sub>&#64;MiloGodoy</sub> | **5** | 96 | <sub>Asunción - Paraguay</sub> |
 | 917 | [Adrian Casco](https://github.com/AdrianCM21) <sub>&#64;AdrianCM21</sub> | **5** | 65 | <sub>Paraguay, Encarnación</sub> |
-| 918 | [Marco Encina](https://github.com/MarcoEncina) <sub>&#64;MarcoEncina</sub> | **5** | 60 | <sub>Villarrica, Paraguay</sub> |
-| 919 | [Pedro López](https://github.com/pdrok) <sub>&#64;pdrok</sub> | **5** | 60 | <sub>Ciudad del Este, Paraguay</sub> |
+| 918 | [Pedro López](https://github.com/pdrok) <sub>&#64;pdrok</sub> | **5** | 61 | <sub>Ciudad del Este, Paraguay</sub> |
+| 919 | [Marco Encina](https://github.com/MarcoEncina) <sub>&#64;MarcoEncina</sub> | **5** | 60 | <sub>Villarrica, Paraguay</sub> |
 | 920 | [Ana Rotela](https://github.com/anarotela18) <sub>&#64;anarotela18</sub> | **5** | 59 | <sub>Paraguay</sub> |
 | 921 | [Jaime Ferreira](https://github.com/jaimeferreira11) <sub>&#64;jaimeferreira11</sub> | **5** | 51 | <sub>Paraguay</sub> |
 | 922 | [Dave Gómez](https://github.com/Dave-Gom) <sub>&#64;Dave-Gom</sub> | **5** | 48 | <sub>Areguá - Paraguay</sub> |

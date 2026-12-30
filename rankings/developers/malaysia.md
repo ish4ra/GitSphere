@@ -493,24 +493,24 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/sandokanCat"><img src="https://avatars.githubusercontent.com/u/170438344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandokanCat"><b>Gonzalo Cabezas Núñez</b></a><br><sub>&#64;sandokanCat</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">17</td>
+<td><sub>Mompracem, Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/samtarmizi"><img src="https://avatars.githubusercontent.com/u/48077864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samtarmizi"><b>TARMIZI SANUSI</b></a><br><sub>&#64;samtarmizi</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">106</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/specterjwg"><img src="https://avatars.githubusercontent.com/u/32509423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/specterjwg"><b>specterjwg</b></a><br><sub>&#64;specterjwg</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">4</td>
 <td><sub>Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/sandokanCat"><img src="https://avatars.githubusercontent.com/u/170438344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandokanCat"><b>Gonzalo Cabezas Núñez</b></a><br><sub>&#64;sandokanCat</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">17</td>
-<td><sub>Mompracem, Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><a href="https://github.com/LeeKahSeng"><img src="https://avatars.githubusercontent.com/u/28749333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeeKahSeng"><b>Lee Kah Seng</b></a><br><sub>&#64;LeeKahSeng</sub></td>
 <td align="right"><b>169</b></td>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/tylim88"><img src="https://avatars.githubusercontent.com/u/5227509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tylim88"><b>Acid Coder</b></a><br><sub>&#64;tylim88</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">87</td>
-<td><sub>Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/faizalrozihan"><img src="https://avatars.githubusercontent.com/u/103793376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faizalrozihan"><b>faizalrozihan</b></a><br><sub>&#64;faizalrozihan</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">30</td>
 <td><sub>Kota Bharu Jelawat Bachok Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/tylim88"><img src="https://avatars.githubusercontent.com/u/5227509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tylim88"><b>Acid Coder</b></a><br><sub>&#64;tylim88</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">87</td>
+<td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -1101,7 +1101,7 @@
 | 459 | [Faiz Shukri](https://github.com/faizshukri) <sub>&#64;faizshukri</sub> | **46** | 59 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 460 | [nobodyatall648](https://github.com/nobodyatall648) <sub>&#64;nobodyatall648</sub> | **46** | 51 | <sub>Malaysia</sub> |
 | 461 | [Song](https://github.com/XPH0816) <sub>&#64;XPH0816</sub> | **46** | 46 | <sub>Malaysia</sub> |
-| 462 | [manfye](https://github.com/manfye) <sub>&#64;manfye</sub> | **46** | 44 | <sub>Malaysia</sub> |
+| 462 | [manfye](https://github.com/manfye) <sub>&#64;manfye</sub> | **46** | 45 | <sub>Malaysia</sub> |
 | 463 | [HakamRaza](https://github.com/HakamRaza) <sub>&#64;HakamRaza</sub> | **46** | 43 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 464 | [Zahid Hasan](https://github.com/zahidhasanpapon) <sub>&#64;zahidhasanpapon</sub> | **46** | 39 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 465 | [Jo](https://github.com/Joojo7) <sub>&#64;Joojo7</sub> | **46** | 37 | <sub>malaysia</sub> |

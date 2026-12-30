@@ -1184,7 +1184,7 @@
 | 534 | [Noorullah Bayat](https://github.com/NN-Bayat) <sub>&#64;NN-Bayat</sub> | **8** | 61 | <sub>Herat, Afghanistan</sub> |
 | 535 | [Samiullah Sediqzada](https://github.com/sediqzada94) <sub>&#64;sediqzada94</sub> | **8** | 59 | <sub>Kabul, Afghanistan</sub> |
 | 536 | [Khadim Tawakuli](https://github.com/tawakuliKH) <sub>&#64;tawakuliKH</sub> | **8** | 45 | <sub>Afghanistan</sub> |
-| 537 | [HShirzad](https://github.com/Haseebullah555) <sub>&#64;Haseebullah555</sub> | **8** | 42 | <sub>Afghanistan</sub> |
+| 537 | [HShirzad](https://github.com/Haseebullah555) <sub>&#64;Haseebullah555</sub> | **8** | 44 | <sub>Afghanistan</sub> |
 | 538 | [Safi Ullah Mirzai](https://github.com/Kingsum007) <sub>&#64;Kingsum007</sub> | **8** | 41 | <sub>Kabul, Afghanistan</sub> |
 | 539 | [Shahed Ahmad](https://github.com/ShahedAhmadAhadi) <sub>&#64;ShahedAhmadAhadi</sub> | **8** | 41 | <sub>Kabul Afghanistan</sub> |
 | 540 | [Abdurrahman Noori](https://github.com/abdurrahmanoori) <sub>&#64;abdurrahmanoori</sub> | **8** | 37 | <sub>Afghanistan</sub> |
@@ -1421,7 +1421,7 @@
 | 763 | [Esmatullah Yasir](https://github.com/EsmatYasir) <sub>&#64;EsmatYasir</sub> | **6** | 0 | <sub>Kandahar</sub> |
 | 764 | [Sohrab Rokhshan](https://github.com/sohrabrokhshan) <sub>&#64;sohrabrokhshan</sub> | **6** | 0 | <sub>Herat Afghanistan</sub> |
 | 765 | [Weorz](https://github.com/weorz) <sub>&#64;weorz</sub> | **6** | 0 | <sub>Afganistan</sub> |
-| 766 | [Sanaullah Shaheer](https://github.com/everythingfreee) <sub>&#64;everythingfreee</sub> | **5** | 44 | <sub>Afghanistan</sub> |
+| 766 | [Sanaullah Shaheer](https://github.com/everythingfreee) <sub>&#64;everythingfreee</sub> | **5** | 45 | <sub>Afghanistan</sub> |
 | 767 | [khalid](https://github.com/khalid-atayee) <sub>&#64;khalid-atayee</sub> | **5** | 41 | <sub>Kabul,Afghanistan</sub> |
 | 768 | [MRX](https://github.com/MrxTeam01) <sub>&#64;MrxTeam01</sub> | **5** | 40 | <sub>Afghanistan</sub> |
 | 769 | [Said shah ahamdi](https://github.com/Saidshahahmadi25) <sub>&#64;Saidshahahmadi25</sub> | **5** | 37 | <sub>kabul</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,045 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 129 of 171 in round 1.
+- **Location discovery:** term 132 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

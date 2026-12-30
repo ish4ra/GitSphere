@@ -990,8 +990,8 @@
 | 154 | [Kristinn Thor Sigurjonsson](https://github.com/kristinnthor) <sub>&#64;kristinnthor</sub> | **363** | 160 | 53 | 0 | 136 |
 | 155 | [Signý Kristín Sigurjónsdóttir](https://github.com/signyk) <sub>&#64;signyk</sub> | **360** | 225 | 118 | 1 | 12 |
 | 156 | [Aster](https://github.com/adaster98) <sub>&#64;adaster98</sub> | **351** | 328 | 6 | 0 | 5 |
-| 157 | [Siggi Bjarnason](https://github.com/siggib007) <sub>&#64;siggib007</sub> | **349** | 342 | 1 | 0 | 2 |
-| 158 | [Magnús Smári Smárason](https://github.com/Magnussmari) <sub>&#64;Magnussmari</sub> | **348** | 305 | 16 | 0 | 10 |
+| 157 | [Magnús Smári Smárason](https://github.com/Magnussmari) <sub>&#64;Magnussmari</sub> | **348** | 305 | 16 | 0 | 10 |
+| 158 | [Siggi Bjarnason](https://github.com/siggib007) <sub>&#64;siggib007</sub> | **347** | 340 | 1 | 0 | 2 |
 | 159 | [LaoSparrow](https://github.com/LaoSparrow) <sub>&#64;LaoSparrow</sub> | **346** | 332 | 2 | 8 | 2 |
 | 160 | [Friðrik Ásmundsson](https://github.com/fridrik01) <sub>&#64;fridrik01</sub> | **343** | 103 | 132 | 84 | 24 |
 | 161 | [Gunnþór Karl Rafnsson](https://github.com/gunnthor) <sub>&#64;gunnthor</sub> | **338** | 318 | 1 | 0 | 10 |
@@ -1530,31 +1530,31 @@
 | 678 | [Arnar Tumi Þorsteinsson](https://github.com/ArnarTumi) <sub>&#64;ArnarTumi</sub> | **15** | 12 | 3 | 0 | 0 |
 | 679 | [LeXi](https://github.com/Tanges) <sub>&#64;Tanges</sub> | **15** | 12 | 1 | 0 | 0 |
 | 680 | [Kristaps Kravalis](https://github.com/kriksis) <sub>&#64;kriksis</sub> | **15** | 11 | 1 | 0 | 0 |
-| 681 | [𝐌𝐑 𝑎𝑣𝑎𝑟𝑣𝑜𝑘](https://github.com/MRAvarvokiranshare) <sub>&#64;MRAvarvokiranshare</sub> | **15** | 10 | 0 | 0 | 0 |
-| 682 | [redd](https://github.com/redds-be) <sub>&#64;redds-be</sub> | **15** | 10 | 2 | 0 | 1 |
-| 683 | [Birkir Gudjonsson](https://github.com/birkir) <sub>&#64;birkir</sub> | **15** | 5 | 4 | 0 | 0 |
-| 684 | [Andri Thorlacius](https://github.com/Chipcius) <sub>&#64;Chipcius</sub> | **15** | 4 | 6 | 0 | 0 |
-| 685 | [Daniel Fon Kono](https://github.com/Dankak0n) <sub>&#64;Dankak0n</sub> | **14** | 11 | 0 | 0 | 0 |
-| 686 | [Kristján Bjarni](https://github.com/kristjanbjarni) <sub>&#64;kristjanbjarni</sub> | **14** | 11 | 0 | 0 | 1 |
-| 687 | [Óðinn Karl Skúlason](https://github.com/onni2) <sub>&#64;onni2</sub> | **14** | 11 | 0 | 0 | 0 |
-| 688 | [Svenni Dal](https://github.com/svennidal) <sub>&#64;svennidal</sub> | **14** | 2 | 1 | 0 | 1 |
-| 689 | [dsgls](https://github.com/dsgls) <sub>&#64;dsgls</sub> | **14** | 0 | 3 | 0 | 5 |
-| 690 | [vostok](https://github.com/V8ST8K) <sub>&#64;V8ST8K</sub> | **13** | 13 | 0 | 0 | 0 |
-| 691 | [Kyleen Simon-Robertson](https://github.com/kyleen17) <sub>&#64;kyleen17</sub> | **13** | 13 | 0 | 0 | 0 |
-| 692 | [Tryggvi Farestveit](https://github.com/tryggvi) <sub>&#64;tryggvi</sub> | **13** | 12 | 0 | 0 | 0 |
-| 693 | [Marissa Wright-LaGreca](https://github.com/MarissaLag) <sub>&#64;MarissaLag</sub> | **13** | 12 | 0 | 0 | 0 |
-| 694 | [Halli](https://github.com/Haraldur-Dadi) <sub>&#64;Haraldur-Dadi</sub> | **13** | 12 | 0 | 0 | 0 |
-| 695 | [Baldur Jónsson](https://github.com/baldurjonsson) <sub>&#64;baldurjonsson</sub> | **13** | 11 | 0 | 0 | 1 |
-| 696 | [iloveburgers](https://github.com/byan-paradox) <sub>&#64;byan-paradox</sub> | **13** | 10 | 0 | 0 | 0 |
-| 697 | [mbty-hi](https://github.com/mbty-hi) <sub>&#64;mbty-hi</sub> | **13** | 8 | 0 | 0 | 1 |
-| 698 | [Matt Mueller](https://github.com/mattmueller) <sub>&#64;mattmueller</sub> | **13** | 6 | 0 | 4 | 1 |
-| 699 | [Dev Ned](https://github.com/Nader-Sl) <sub>&#64;Nader-Sl</sub> | **13** | 5 | 7 | 0 | 0 |
-| 700 | [di](https://github.com/diwang01) <sub>&#64;diwang01</sub> | **13** | 3 | 1 | 0 | 0 |
-| 701 | [aukaost](https://github.com/aukaost) <sub>&#64;aukaost</sub> | **13** | 3 | 4 | 0 | 1 |
-| 702 | [don](https://github.com/jumptable) <sub>&#64;jumptable</sub> | **13** | 0 | 4 | 0 | 1 |
-| 703 | [Sofa](https://github.com/SlumberDemon) <sub>&#64;SlumberDemon</sub> | **12** | 12 | 0 | 0 | 0 |
-| 704 | [Kryptonian](https://github.com/zaahidali) <sub>&#64;zaahidali</sub> | **12** | 11 | 0 | 0 | 0 |
-| 705 | [Hrafn Orri Hrafnkelsson](https://github.com/ironpeak) <sub>&#64;ironpeak</sub> | **12** | 9 | 3 | 0 | 0 |
+| 681 | [redd](https://github.com/redds-be) <sub>&#64;redds-be</sub> | **15** | 10 | 2 | 0 | 1 |
+| 682 | [Birkir Gudjonsson](https://github.com/birkir) <sub>&#64;birkir</sub> | **15** | 5 | 4 | 0 | 0 |
+| 683 | [Andri Thorlacius](https://github.com/Chipcius) <sub>&#64;Chipcius</sub> | **15** | 4 | 6 | 0 | 0 |
+| 684 | [Daniel Fon Kono](https://github.com/Dankak0n) <sub>&#64;Dankak0n</sub> | **14** | 11 | 0 | 0 | 0 |
+| 685 | [Kristján Bjarni](https://github.com/kristjanbjarni) <sub>&#64;kristjanbjarni</sub> | **14** | 11 | 0 | 0 | 1 |
+| 686 | [Óðinn Karl Skúlason](https://github.com/onni2) <sub>&#64;onni2</sub> | **14** | 11 | 0 | 0 | 0 |
+| 687 | [Svenni Dal](https://github.com/svennidal) <sub>&#64;svennidal</sub> | **14** | 2 | 1 | 0 | 1 |
+| 688 | [dsgls](https://github.com/dsgls) <sub>&#64;dsgls</sub> | **14** | 0 | 3 | 0 | 5 |
+| 689 | [vostok](https://github.com/V8ST8K) <sub>&#64;V8ST8K</sub> | **13** | 13 | 0 | 0 | 0 |
+| 690 | [Kyleen Simon-Robertson](https://github.com/kyleen17) <sub>&#64;kyleen17</sub> | **13** | 13 | 0 | 0 | 0 |
+| 691 | [Tryggvi Farestveit](https://github.com/tryggvi) <sub>&#64;tryggvi</sub> | **13** | 12 | 0 | 0 | 0 |
+| 692 | [Marissa Wright-LaGreca](https://github.com/MarissaLag) <sub>&#64;MarissaLag</sub> | **13** | 12 | 0 | 0 | 0 |
+| 693 | [Halli](https://github.com/Haraldur-Dadi) <sub>&#64;Haraldur-Dadi</sub> | **13** | 12 | 0 | 0 | 0 |
+| 694 | [Baldur Jónsson](https://github.com/baldurjonsson) <sub>&#64;baldurjonsson</sub> | **13** | 11 | 0 | 0 | 1 |
+| 695 | [iloveburgers](https://github.com/byan-paradox) <sub>&#64;byan-paradox</sub> | **13** | 10 | 0 | 0 | 0 |
+| 696 | [mbty-hi](https://github.com/mbty-hi) <sub>&#64;mbty-hi</sub> | **13** | 8 | 0 | 0 | 1 |
+| 697 | [Matt Mueller](https://github.com/mattmueller) <sub>&#64;mattmueller</sub> | **13** | 6 | 0 | 4 | 1 |
+| 698 | [Dev Ned](https://github.com/Nader-Sl) <sub>&#64;Nader-Sl</sub> | **13** | 5 | 7 | 0 | 0 |
+| 699 | [di](https://github.com/diwang01) <sub>&#64;diwang01</sub> | **13** | 3 | 1 | 0 | 0 |
+| 700 | [aukaost](https://github.com/aukaost) <sub>&#64;aukaost</sub> | **13** | 3 | 4 | 0 | 1 |
+| 701 | [don](https://github.com/jumptable) <sub>&#64;jumptable</sub> | **13** | 0 | 4 | 0 | 1 |
+| 702 | [Sofa](https://github.com/SlumberDemon) <sub>&#64;SlumberDemon</sub> | **12** | 12 | 0 | 0 | 0 |
+| 703 | [Kryptonian](https://github.com/zaahidali) <sub>&#64;zaahidali</sub> | **12** | 11 | 0 | 0 | 0 |
+| 704 | [Hrafn Orri Hrafnkelsson](https://github.com/ironpeak) <sub>&#64;ironpeak</sub> | **12** | 9 | 3 | 0 | 0 |
+| 705 | [𝐌𝐑 𝑎𝑣𝑎𝑟𝑣𝑜𝑘](https://github.com/MRAvarvokiranshare) <sub>&#64;MRAvarvokiranshare</sub> | **12** | 8 | 0 | 0 | 0 |
 | 706 | [Harbor Kim](https://github.com/JiHyunKIM0328) <sub>&#64;JiHyunKIM0328</sub> | **12** | 8 | 0 | 0 | 0 |
 | 707 | [Ali soleymani](https://github.com/Ali-xra) <sub>&#64;Ali-xra</sub> | **12** | 7 | 0 | 0 | 0 |
 | 708 | [Masaaki Iwaguchi](https://github.com/mi-snow7) <sub>&#64;mi-snow7</sub> | **12** | 6 | 4 | 0 | 0 |

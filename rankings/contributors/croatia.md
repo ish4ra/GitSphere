@@ -1095,18 +1095,18 @@
 | 251 | [Marijan Juresic](https://github.com/mjuresic) <sub>&#64;mjuresic</sub> | **283** | 282 | 0 | 0 | 0 |
 | 252 | [Marino Baric](https://github.com/MarinoBaric) <sub>&#64;MarinoBaric</sub> | **283** | 246 | 6 | 1 | 23 |
 | 253 | [Marko Kruljac](https://github.com/krukru) <sub>&#64;krukru</sub> | **283** | 238 | 45 | 0 | 0 |
-| 254 | [Marko Grizelj](https://github.com/markisha64) <sub>&#64;markisha64</sub> | **273** | 258 | 0 | 0 | 1 |
-| 255 | [Marin Petrunić](https://github.com/mpetrunic) <sub>&#64;mpetrunic</sub> | **269** | 84 | 27 | 97 | 55 |
-| 256 | [Stipe Kotarac](https://github.com/kotarac) <sub>&#64;kotarac</sub> | **267** | 233 | 18 | 5 | 5 |
-| 257 | [Mateo Bubalo](https://github.com/mateoo04) <sub>&#64;mateoo04</sub> | **265** | 260 | 1 | 0 | 0 |
-| 258 | [Neven Falica](https://github.com/elkarrde) <sub>&#64;elkarrde</sub> | **265** | 256 | 0 | 0 | 0 |
-| 259 | [Luka Košćak](https://github.com/koscakluka) <sub>&#64;koscakluka</sub> | **265** | 250 | 1 | 0 | 7 |
-| 260 | [Antonio Sertić](https://github.com/AntonioSertic23) <sub>&#64;AntonioSertic23</sub> | **265** | 226 | 36 | 0 | 1 |
-| 261 | [Duje Mihanović](https://github.com/dujemihan) <sub>&#64;dujemihan</sub> | **263** | 240 | 9 | 8 | 0 |
-| 262 | [Šimun Strukan](https://github.com/Struki84) <sub>&#64;Struki84</sub> | **262** | 229 | 10 | 0 | 9 |
-| 263 | [Vito Di Villa](https://github.com/divilla) <sub>&#64;divilla</sub> | **261** | 198 | 47 | 0 | 0 |
-| 264 | [Ivan Nikolić](https://github.com/niksy) <sub>&#64;niksy</sub> | **261** | 147 | 33 | 9 | 51 |
-| 265 | [Marko Stipanov](https://github.com/mstipanov) <sub>&#64;mstipanov</sub> | **258** | 243 | 2 | 0 | 0 |
+| 254 | [Marin Petrunić](https://github.com/mpetrunic) <sub>&#64;mpetrunic</sub> | **269** | 84 | 27 | 97 | 55 |
+| 255 | [Stipe Kotarac](https://github.com/kotarac) <sub>&#64;kotarac</sub> | **267** | 233 | 18 | 5 | 5 |
+| 256 | [Mateo Bubalo](https://github.com/mateoo04) <sub>&#64;mateoo04</sub> | **265** | 260 | 1 | 0 | 0 |
+| 257 | [Neven Falica](https://github.com/elkarrde) <sub>&#64;elkarrde</sub> | **265** | 256 | 0 | 0 | 0 |
+| 258 | [Luka Košćak](https://github.com/koscakluka) <sub>&#64;koscakluka</sub> | **265** | 250 | 1 | 0 | 7 |
+| 259 | [Antonio Sertić](https://github.com/AntonioSertic23) <sub>&#64;AntonioSertic23</sub> | **265** | 226 | 36 | 0 | 1 |
+| 260 | [Duje Mihanović](https://github.com/dujemihan) <sub>&#64;dujemihan</sub> | **263** | 240 | 9 | 8 | 0 |
+| 261 | [Šimun Strukan](https://github.com/Struki84) <sub>&#64;Struki84</sub> | **262** | 229 | 10 | 0 | 9 |
+| 262 | [Vito Di Villa](https://github.com/divilla) <sub>&#64;divilla</sub> | **261** | 198 | 47 | 0 | 0 |
+| 263 | [Ivan Nikolić](https://github.com/niksy) <sub>&#64;niksy</sub> | **261** | 147 | 33 | 9 | 51 |
+| 264 | [Marko Stipanov](https://github.com/mstipanov) <sub>&#64;mstipanov</sub> | **258** | 243 | 2 | 0 | 0 |
+| 265 | [Marko Grizelj](https://github.com/markisha64) <sub>&#64;markisha64</sub> | **256** | 244 | 0 | 0 | 1 |
 | 266 | [Marko](https://github.com/Hurrinade) <sub>&#64;Hurrinade</sub> | **256** | 208 | 40 | 0 | 0 |
 | 267 | [Kristijan Žic](https://github.com/KristijanZic) <sub>&#64;KristijanZic</sub> | **254** | 115 | 48 | 39 | 18 |
 | 268 | [Marijan Smetko](https://github.com/InCogNiTo124) <sub>&#64;InCogNiTo124</sub> | **252** | 205 | 27 | 3 | 9 |

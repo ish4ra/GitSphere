@@ -514,31 +514,31 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/AlgirdasPundzius"><img src="https://avatars.githubusercontent.com/u/16317866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlgirdasPundzius"><b>Algirdas</b></a><br><sub>&#64;AlgirdasPundzius</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">2</td>
+<td><sub>Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/krekas"><img src="https://avatars.githubusercontent.com/u/11015977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krekas"><b>Nerijus</b></a><br><sub>&#64;krekas</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">66</td>
 <td><sub>Lithuania, Kaunas</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/DarkaOnLine"><img src="https://avatars.githubusercontent.com/u/1171698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarkaOnLine"><b>Darius Matulionis</b></a><br><sub>&#64;DarkaOnLine</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">14</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/M1ndas"><img src="https://avatars.githubusercontent.com/u/7895269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M1ndas"><b>M1ndas</b></a><br><sub>&#64;M1ndas</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">160</td>
 <td><sub>Kaunas, Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/AlgirdasPundzius"><img src="https://avatars.githubusercontent.com/u/16317866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlgirdasPundzius"><b>Algirdas</b></a><br><sub>&#64;AlgirdasPundzius</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">2</td>
-<td><sub>Lithuania</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>

@@ -743,7 +743,7 @@
 | 109 | [Trebis Victoria](https://github.com/sharishi) <sub>&#64;sharishi</sub> | **26** | 16 | <sub>Chisinau, Republic of Moldova</sub> |
 | 110 | [Serghei Cebotari](https://github.com/scebotari66) <sub>&#64;scebotari66</sub> | **26** | 15 | <sub>Chisinau, Moldova</sub> |
 | 111 | [critical](https://github.com/ccritical) <sub>&#64;ccritical</sub> | **26** | 8 | <sub>Kishinev, Republic of Moldova</sub> |
-| 112 | [Vladimir Barbarosh](https://github.com/vbarbarosh) <sub>&#64;vbarbarosh</sub> | **25** | 69 | <sub>Moldova</sub> |
+| 112 | [Vladimir Barbarosh](https://github.com/vbarbarosh) <sub>&#64;vbarbarosh</sub> | **25** | 70 | <sub>Moldova</sub> |
 | 113 | [Maxim](https://github.com/MaxNoragami) <sub>&#64;MaxNoragami</sub> | **25** | 41 | <sub>Moldova</sub> |
 | 114 | [Peter Radilov](https://github.com/Nemo-Illusionist) <sub>&#64;Nemo-Illusionist</sub> | **25** | 35 | <sub>Moldova</sub> |
 | 115 | [Gabi](https://github.com/whos-gabi) <sub>&#64;whos-gabi</sub> | **25** | 34 | <sub>Balti, Moldova</sub> |

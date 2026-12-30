@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/engineervix"><img src="https://avatars.githubusercontent.com/u/7713776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engineervix"><b>Victor Miti</b></a><br><sub>&#64;engineervix · 73 followers</sub></td>
+<td><a href="https://github.com/engineervix"><img src="https://avatars.githubusercontent.com/u/7713776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engineervix"><b>Victor Miti</b></a><br><sub>&#64;engineervix · 74 followers</sub></td>
 <td align="right"><b>2,193</b></td>
 <td align="right">2,116</td>
 <td align="right">26</td>

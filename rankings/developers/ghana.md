@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/jasp3r-dev"><img src="https://avatars.githubusercontent.com/u/214521005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasp3r-dev"><b>Jeremy Yankson</b></a><br><sub>&#64;jasp3r-dev</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">57</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>

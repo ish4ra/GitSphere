@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/ahmed-amo"><img src="https://avatars.githubusercontent.com/u/101888701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-amo"><b>Ahmed Amokrane</b></a><br><sub>&#64;ahmed-amo</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">10</td>
 <td><sub>Algeria, Constantine</sub></td>
 </tr>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/Zinoujoker"><img src="https://avatars.githubusercontent.com/u/96150190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zinoujoker"><b>Zine Eddine</b></a><br><sub>&#64;Zinoujoker</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">48</td>
-<td><sub>Algerie</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/Samir-Guenchi"><img src="https://avatars.githubusercontent.com/u/110299280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samir-Guenchi"><b>Samir Guenchi</b></a><br><sub>&#64;Samir-Guenchi</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">37</td>
 <td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/Zinoujoker"><img src="https://avatars.githubusercontent.com/u/96150190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zinoujoker"><b>Zine Eddine</b></a><br><sub>&#64;Zinoujoker</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">65</td>
+<td><sub>Algerie</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><a href="https://github.com/aymendn"><img src="https://avatars.githubusercontent.com/u/64363186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymendn"><b>Aymen Denoub</b></a><br><sub>&#64;aymendn</sub></td>
 <td align="right"><b>173</b></td>
-<td align="right">24</td>
+<td align="right">26</td>
 <td><sub>Mila, Algeria</sub></td>
 </tr>
 <tr>
@@ -1126,7 +1126,7 @@
 | 484 | [Toufik Sam Bouafia](https://github.com/Toufik-Sam) <sub>&#64;Toufik-Sam</sub> | **42** | 12 | <sub>Algeria</sub> |
 | 485 | [Edward](https://github.com/Edward-NewGate-KOC) <sub>&#64;Edward-NewGate-KOC</sub> | **42** | 7 | <sub>Algeria</sub> |
 | 486 | [Youcef Benabderrezak](https://github.com/youcefSpring) <sub>&#64;youcefSpring</sub> | **41** | 134 | <sub>Algeria (Boumerdas, Algiers )</sub> |
-| 487 | [Ghellab Abderrahmane](https://github.com/rhaym-tech) <sub>&#64;rhaym-tech</sub> | **41** | 79 | <sub>Algeries, Algeria</sub> |
+| 487 | [Ghellab Abderrahmane](https://github.com/rhaym-tech) <sub>&#64;rhaym-tech</sub> | **41** | 81 | <sub>Algeries, Algeria</sub> |
 | 488 | [Salah Eddine Daci](https://github.com/dacitto) <sub>&#64;dacitto</sub> | **41** | 72 | <sub>Algeria</sub> |
 | 489 | [Karim](https://github.com/karimhm) <sub>&#64;karimhm</sub> | **41** | 67 | <sub>Algeria</sub> |
 | 490 | [Ihab Zaidi](https://github.com/IhabZaidi) <sub>&#64;IhabZaidi</sub> | **41** | 62 | <sub>Algeria, Biskra</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 20 followers.
-- **Location discovery:** term 22 of 154 in round 1.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 20 followers.
+- **Location discovery:** term 25 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

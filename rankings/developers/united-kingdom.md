@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/davidbombal"><img src="https://avatars.githubusercontent.com/u/22679022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidbombal"><b>David Bombal</b></a><br><sub>&#64;davidbombal</sub></td>
-<td align="right"><b>8,358</b></td>
+<td align="right"><b>8,359</b></td>
 <td align="right">17</td>
 <td><sub>UK</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/threepointone"><img src="https://avatars.githubusercontent.com/u/18808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/threepointone"><b>Sunil Pai</b></a><br><sub>&#64;threepointone</sub></td>
-<td align="right"><b>4,606</b></td>
+<td align="right"><b>4,607</b></td>
 <td align="right">361</td>
 <td><sub>Newcastle Upon Tyne, England</sub></td>
 </tr>
@@ -863,7 +863,7 @@
 | 229 | [batsec](https://github.com/bats3c) <sub>&#64;bats3c</sub> | **1,276** | 8 | <sub>UK</sub> |
 | 230 | [MOSES OLAFENWA](https://github.com/OlafenwaMoses) <sub>&#64;OlafenwaMoses</sub> | **1,275** | 35 | <sub>London</sub> |
 | 231 | [Pavel Zhovner](https://github.com/zhovner) <sub>&#64;zhovner</sub> | **1,266** | 66 | <sub>London, UK</sub> |
-| 232 | [Wilfred Hughes](https://github.com/Wilfred) <sub>&#64;Wilfred</sub> | **1,259** | 500 | <sub>London, UK</sub> |
+| 232 | [Wilfred Hughes](https://github.com/Wilfred) <sub>&#64;Wilfred</sub> | **1,260** | 500 | <sub>London, UK</sub> |
 | 233 | [Sander Dieleman](https://github.com/benanne) <sub>&#64;benanne</sub> | **1,256** | 19 | <sub>London, UK</sub> |
 | 234 | [Marcela](https://github.com/Sanghyun-0h) <sub>&#64;Sanghyun-0h</sub> | **1,255** | 0 | <sub>Bristol, United Kingdom</sub> |
 | 235 | [Ryan Dewhurst](https://github.com/ethicalhack3r) <sub>&#64;ethicalhack3r</sub> | **1,254** | 16 | <sub>UK-FR-ES</sub> |
@@ -936,7 +936,7 @@
 | 294 | [erKam](https://github.com/erkamyaman) <sub>&#64;erkamyaman</sub> | **1,061** | 121 | <sub>London</sub> |
 | 295 | [Edward Yerburgh](https://github.com/eddyerburgh) <sub>&#64;eddyerburgh</sub> | **1,060** | 59 | <sub>London</sub> |
 | 296 | [Benjie](https://github.com/benjie) <sub>&#64;benjie</sub> | **1,049** | 283 | <sub>Chandler&#39;s Ford, UK</sub> |
-| 297 | [Nicola Rennie](https://github.com/nrennie) <sub>&#64;nrennie</sub> | **1,047** | 119 | <sub>Edinburgh, United Kingdom</sub> |
+| 297 | [Nicola Rennie](https://github.com/nrennie) <sub>&#64;nrennie</sub> | **1,049** | 119 | <sub>Edinburgh, United Kingdom</sub> |
 | 298 | [Sandro Mancuso](https://github.com/sandromancuso) <sub>&#64;sandromancuso</sub> | **1,047** | 62 | <sub>London</sub> |
 | 299 | [James Geodi](https://github.com/jamesgeodi) <sub>&#64;jamesgeodi</sub> | **1,042** | 44 | <sub>London</sub> |
 | 300 | [Josh Stevens](https://github.com/joshstevens19) <sub>&#64;joshstevens19</sub> | **1,038** | 51 | <sub>England</sub> |
@@ -949,8 +949,8 @@
 | 307 | [Osanda Malith Jayathissa](https://github.com/OsandaMalith) <sub>&#64;OsandaMalith</sub> | **1,027** | 74 | <sub>London</sub> |
 | 308 | [Leo Ostera](https://github.com/leostera) <sub>&#64;leostera</sub> | **1,022** | 535 | <sub>London, UK</sub> |
 | 309 | [Sam](https://github.com/conaticus) <sub>&#64;conaticus</sub> | **1,018** | 42 | <sub>United Kingdom</sub> |
-| 310 | [chris](https://github.com/softchris) <sub>&#64;softchris</sub> | **1,011** | 295 | <sub>London</sub> |
-| 311 | [sole](https://github.com/sole) <sub>&#64;sole</sub> | **1,011** | 246 | <sub>London, UK</sub> |
+| 310 | [chris](https://github.com/softchris) <sub>&#64;softchris</sub> | **1,012** | 295 | <sub>London</sub> |
+| 311 | [sole](https://github.com/sole) <sub>&#64;sole</sub> | **1,010** | 246 | <sub>London, UK</sub> |
 | 312 | [Neil Mitchell](https://github.com/ndmitchell) <sub>&#64;ndmitchell</sub> | **1,010** | 150 | <sub>Cambridge, UK</sub> |
 | 313 | [Alan Richardson](https://github.com/eviltester) <sub>&#64;eviltester</sub> | **1,010** | 118 | <sub>London, England</sub> |
 | 314 | [Ali Asghar Ebrahimi](https://github.com/aliasgharebrahimi) <sub>&#64;aliasgharebrahimi</sub> | **1,009** | 10 | <sub>London</sub> |

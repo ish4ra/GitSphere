@@ -983,14 +983,14 @@
 | 147 | [Elvin González](https://github.com/elvinlab) <sub>&#64;elvinlab</sub> | **459** | 316 | 24 | 0 | 114 |
 | 148 | [Juan Carlos Valerio](https://github.com/jcvalerio) <sub>&#64;jcvalerio</sub> | **449** | 379 | 48 | 2 | 17 |
 | 149 | [Xavier Fernandez](https://github.com/xavier506) <sub>&#64;xavier506</sub> | **440** | 311 | 117 | 6 | 6 |
-| 150 | [ArmandoCode](https://github.com/armandocodecr) <sub>&#64;armandocodecr</sub> | **438** | 334 | 65 | 5 | 13 |
-| 151 | [Carlos Andres Rodriguez Trigueros](https://github.com/carlosan1708) <sub>&#64;carlosan1708</sub> | **432** | 363 | 57 | 0 | 0 |
-| 152 | [Luis](https://github.com/luigi198) <sub>&#64;luigi198</sub> | **431** | 421 | 5 | 0 | 0 |
-| 153 | [Gilberto Bermúdez Garro](https://github.com/curiosumcoder) <sub>&#64;curiosumcoder</sub> | **431** | 188 | 0 | 240 | 0 |
-| 154 | [Jose Andres](https://github.com/JoseAndres20) <sub>&#64;JoseAndres20</sub> | **428** | 348 | 74 | 0 | 0 |
-| 155 | [Eduardo](https://github.com/edugonch) <sub>&#64;edugonch</sub> | **428** | 322 | 101 | 0 | 2 |
-| 156 | [Joan Esquivel](https://github.com/JoanEsquivel) <sub>&#64;JoanEsquivel</sub> | **422** | 399 | 13 | 0 | 0 |
-| 157 | [Alvaro Figueroa](https://github.com/fede2cr) <sub>&#64;fede2cr</sub> | **422** | 380 | 9 | 0 | 1 |
+| 150 | [Carlos Andres Rodriguez Trigueros](https://github.com/carlosan1708) <sub>&#64;carlosan1708</sub> | **432** | 363 | 57 | 0 | 0 |
+| 151 | [Luis](https://github.com/luigi198) <sub>&#64;luigi198</sub> | **431** | 421 | 5 | 0 | 0 |
+| 152 | [Gilberto Bermúdez Garro](https://github.com/curiosumcoder) <sub>&#64;curiosumcoder</sub> | **431** | 188 | 0 | 240 | 0 |
+| 153 | [Jose Andres](https://github.com/JoseAndres20) <sub>&#64;JoseAndres20</sub> | **428** | 348 | 74 | 0 | 0 |
+| 154 | [Eduardo](https://github.com/edugonch) <sub>&#64;edugonch</sub> | **428** | 322 | 101 | 0 | 2 |
+| 155 | [Joan Esquivel](https://github.com/JoanEsquivel) <sub>&#64;JoanEsquivel</sub> | **422** | 399 | 13 | 0 | 0 |
+| 156 | [Alvaro Figueroa](https://github.com/fede2cr) <sub>&#64;fede2cr</sub> | **422** | 380 | 9 | 0 | 1 |
+| 157 | [ArmandoCode](https://github.com/armandocodecr) <sub>&#64;armandocodecr</sub> | **421** | 315 | 66 | 7 | 13 |
 | 158 | [Kevin A. Hernández Rostrán](https://github.com/kevinah95) <sub>&#64;kevinah95</sub> | **420** | 327 | 32 | 8 | 33 |
 | 159 | [Carlos Sánchez](https://github.com/ceshez) <sub>&#64;ceshez</sub> | **418** | 358 | 37 | 0 | 0 |
 | 160 | [Ariel Arévalo Alvarado](https://github.com/arielarevalo) <sub>&#64;arielarevalo</sub> | **418** | 350 | 30 | 0 | 16 |
@@ -1024,8 +1024,8 @@
 | 188 | [Selene Yang](https://github.com/seleneyang) <sub>&#64;seleneyang</sub> | **369** | 359 | 0 | 0 | 2 |
 | 189 | [Alberto Manuel Zúñiga Sánchez](https://github.com/BetoxPrograming) <sub>&#64;BetoxPrograming</sub> | **368** | 307 | 16 | 1 | 23 |
 | 190 | [Fabio Mora](https://github.com/Fuabioo) <sub>&#64;Fuabioo</sub> | **366** | 323 | 13 | 3 | 11 |
-| 191 | [Valky](https://github.com/AndreaCarrilloOp) <sub>&#64;AndreaCarrilloOp</sub> | **359** | 321 | 13 | 0 | 6 |
-| 192 | [Avram Stern](https://github.com/stern9) <sub>&#64;stern9</sub> | **359** | 258 | 52 | 1 | 38 |
+| 191 | [Avram Stern](https://github.com/stern9) <sub>&#64;stern9</sub> | **365** | 263 | 53 | 1 | 38 |
+| 192 | [Valky](https://github.com/AndreaCarrilloOp) <sub>&#64;AndreaCarrilloOp</sub> | **359** | 321 | 13 | 0 | 6 |
 | 193 | [Jopsan-gm](https://github.com/Jopsan-gm) <sub>&#64;Jopsan-gm</sub> | **359** | 243 | 86 | 0 | 0 |
 | 194 | [Brayan Vargas](https://github.com/BravarDev) <sub>&#64;BravarDev</sub> | **357** | 234 | 32 | 68 | 21 |
 | 195 | [zSnails](https://github.com/zSnails) <sub>&#64;zSnails</sub> | **356** | 346 | 2 | 0 | 1 |
@@ -1125,7 +1125,7 @@
 | 281 | [Carlos Luis Rojas Aragonés](https://github.com/crojasaragonez) <sub>&#64;crojasaragonez</sub> | **233** | 218 | 7 | 0 | 3 |
 | 282 | [Rafael Soley](https://github.com/byrafael) <sub>&#64;byrafael</sub> | **233** | 138 | 66 | 0 | 2 |
 | 283 | [Dylan Gerardo Garbanzo Fallas](https://github.com/dylangf16) <sub>&#64;dylangf16</sub> | **232** | 187 | 33 | 5 | 0 |
-| 284 | [Fernando Valverde](https://github.com/fdocr) <sub>&#64;fdocr</sub> | **232** | 162 | 48 | 2 | 15 |
+| 284 | [Fernando Valverde](https://github.com/fdocr) <sub>&#64;fdocr</sub> | **231** | 161 | 48 | 2 | 15 |
 | 285 | [Andrés Díaz Soto](https://github.com/cienvaras) <sub>&#64;cienvaras</sub> | **231** | 81 | 40 | 109 | 0 |
 | 286 | [Jorge Arias](https://github.com/kannoncoding) <sub>&#64;kannoncoding</sub> | **227** | 221 | 1 | 0 | 0 |
 | 287 | [Alexander Rojas Benavides](https://github.com/AlexRojasB) <sub>&#64;AlexRojasB</sub> | **227** | 165 | 56 | 0 | 0 |
@@ -1893,7 +1893,7 @@
 | 5 | [Josué Araya Marín](https://github.com/Josue19-08) <sub>&#64;Josue19-08</sub> | **408** | #6 |
 | 6 | [skylar taylor](https://github.com/skylartaylor) <sub>&#64;skylartaylor</sub> | **383** | #3 |
 | 7 | [Angel Montenegro](https://github.com/amontenegro) <sub>&#64;amontenegro</sub> | **309** | #33 |
-| 8 | [Gilberto Bermúdez Garro](https://github.com/curiosumcoder) <sub>&#64;curiosumcoder</sub> | **240** | #153 |
+| 8 | [Gilberto Bermúdez Garro](https://github.com/curiosumcoder) <sub>&#64;curiosumcoder</sub> | **240** | #152 |
 | 9 | [Jefferson](https://github.com/xJeffx23) <sub>&#64;xJeffx23</sub> | **188** | #97 |
 | 10 | [NewGreivin](https://github.com/NewGreivin) <sub>&#64;NewGreivin</sub> | **186** | #106 |
 
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,339 of 2,460 discovered developers (1,121 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 18 of 58 in round 1.
+- **Location discovery:** term 21 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

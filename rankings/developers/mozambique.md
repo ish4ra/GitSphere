@@ -1448,11 +1448,11 @@
 | 790 | [Honorio Tovela](https://github.com/honoriothovela) <sub>&#64;honoriothovela</sub> | **3** | 6 | <sub>Maputo</sub> |
 | 791 | [Júlia Carlos mahumane](https://github.com/Julia-Carlmah) <sub>&#64;Julia-Carlmah</sub> | **3** | 6 | <sub>Moçambique</sub> |
 | 792 | [Nélio Mavie](https://github.com/neliomavie) <sub>&#64;neliomavie</sub> | **3** | 6 | <sub>Mozambique</sub> |
-| 793 | [Nexel IT](https://github.com/Nexel002) <sub>&#64;Nexel002</sub> | **3** | 6 | <sub>Mazambique, Maputo</sub> |
-| 794 | [Shelton Nhamutatira](https://github.com/sheltondejesus) <sub>&#64;sheltondejesus</sub> | **3** | 6 | <sub>Moçambique-Beira</sub> |
-| 795 | [Anselmo Maquete](https://github.com/Anselmo-Maquete) <sub>&#64;Anselmo-Maquete</sub> | **3** | 5 | <sub>Maputo</sub> |
-| 796 | [Nelson Cazonda](https://github.com/cazonda) <sub>&#64;cazonda</sub> | **3** | 5 | <sub>Mozambique</sub> |
-| 797 | [L.U.P.A.K.A](https://github.com/lupakatechnologies) <sub>&#64;lupakatechnologies</sub> | **3** | 5 | <sub>Pemba, Mozambique</sub> |
+| 793 | [Shelton Nhamutatira](https://github.com/sheltondejesus) <sub>&#64;sheltondejesus</sub> | **3** | 6 | <sub>Moçambique-Beira</sub> |
+| 794 | [Anselmo Maquete](https://github.com/Anselmo-Maquete) <sub>&#64;Anselmo-Maquete</sub> | **3** | 5 | <sub>Maputo</sub> |
+| 795 | [Nelson Cazonda](https://github.com/cazonda) <sub>&#64;cazonda</sub> | **3** | 5 | <sub>Mozambique</sub> |
+| 796 | [L.U.P.A.K.A](https://github.com/lupakatechnologies) <sub>&#64;lupakatechnologies</sub> | **3** | 5 | <sub>Pemba, Mozambique</sub> |
+| 797 | [Nexel IT](https://github.com/Nexel002) <sub>&#64;Nexel002</sub> | **3** | 5 | <sub>Mazambique, Maputo</sub> |
 | 798 | [Rosel Maria Jose Piletiche](https://github.com/Piletiche) <sub>&#64;Piletiche</sub> | **3** | 5 | <sub>Quelimane</sub> |
 | 799 | [Castro Guirrugo](https://github.com/castroguirrugo) <sub>&#64;castroguirrugo</sub> | **3** | 4 | <sub>maputo, pronvicia</sub> |
 | 800 | [Fáusio Paco](https://github.com/FausioPaco) <sub>&#64;FausioPaco</sub> | **3** | 4 | <sub>Mozambique, Maputo</sub> |

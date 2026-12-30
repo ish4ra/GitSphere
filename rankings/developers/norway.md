@@ -1241,22 +1241,22 @@
 | 591 | [Jon Bratseth](https://github.com/bratseth) <sub>&#64;bratseth</sub> | **72** | 2 | <sub>Trondheim, Norway</sub> |
 | 592 | [Arve Seljebu](https://github.com/arve0) <sub>&#64;arve0</sub> | **71** | 242 | <sub>Trondheim</sub> |
 | 593 | [Hesham El Masry](https://github.com/heshamelmasry77) <sub>&#64;heshamelmasry77</sub> | **71** | 231 | <sub>Oslo, Norway</sub> |
-| 594 | [Birger Johan Nordølum](https://github.com/MindTooth) <sub>&#64;MindTooth</sub> | **71** | 120 | <sub>Oslo, Norway</sub> |
-| 595 | [TheKnarf](https://github.com/TheKnarf) <sub>&#64;TheKnarf</sub> | **71** | 110 | <sub>Norway</sub> |
-| 596 | [Ole Herman Schumacher Elgesem](https://github.com/olehermanse) <sub>&#64;olehermanse</sub> | **71** | 108 | <sub>Oslo, Norway</sub> |
-| 597 | [Nora Loose](https://github.com/NoraLoose) <sub>&#64;NoraLoose</sub> | **71** | 74 | <sub>Bergen, Norway</sub> |
-| 598 | [Dag Olav Prestegarden](https://github.com/dagolap) <sub>&#64;dagolap</sub> | **71** | 24 | <sub>Norway</sub> |
-| 599 | [Joachim Tilsted Kristensen](https://github.com/jtkristensen) <sub>&#64;jtkristensen</sub> | **71** | 12 | <sub>3410 Sylling, Norway.</sub> |
-| 600 | [¯\&#95;(ツ)&#95;/¯ Patrick](https://github.com/Patechoc) <sub>&#64;Patechoc</sub> | **70** | 363 | <sub>Norway</sub> |
-| 601 | [Gerard Lamusse](https://github.com/u12206050) <sub>&#64;u12206050</sub> | **70** | 110 | <sub>Norway</sub> |
-| 602 | [Fredrik Ekholdt](https://github.com/freekh) <sub>&#64;freekh</sub> | **70** | 96 | <sub>Oslo, Norway</sub> |
-| 603 | [Meisam Taheri](https://github.com/Taheri-meisam) <sub>&#64;Taheri-meisam</sub> | **70** | 96 | <sub>Norway</sub> |
-| 604 | [Jakob Gerhard Martinussen](https://github.com/JakobGM) <sub>&#64;JakobGM</sub> | **70** | 62 | <sub>Oslo, Norway</sub> |
-| 605 | [Inge Jørgensen](https://github.com/elektronaut) <sub>&#64;elektronaut</sub> | **70** | 53 | <sub>Oslo, Norway</sub> |
-| 606 | [Mark Makuno](https://github.com/makunomark) <sub>&#64;makunomark</sub> | **70** | 41 | <sub>Norway</sub> |
-| 607 | [Kristoffer Risa](https://github.com/KristofferRisa) <sub>&#64;KristofferRisa</sub> | **70** | 36 | <sub>Norway</sub> |
-| 608 | [Amin Ziagham](https://github.com/ziagham) <sub>&#64;ziagham</sub> | **70** | 14 | <sub>Norway</sub> |
-| 609 | [Martin Hansen](https://github.com/mokkabonna) <sub>&#64;mokkabonna</sub> | **69** | 130 | <sub>Oslo, Norway</sub> |
+| 594 | [TheKnarf](https://github.com/TheKnarf) <sub>&#64;TheKnarf</sub> | **71** | 110 | <sub>Norway</sub> |
+| 595 | [Ole Herman Schumacher Elgesem](https://github.com/olehermanse) <sub>&#64;olehermanse</sub> | **71** | 108 | <sub>Oslo, Norway</sub> |
+| 596 | [Nora Loose](https://github.com/NoraLoose) <sub>&#64;NoraLoose</sub> | **71** | 74 | <sub>Bergen, Norway</sub> |
+| 597 | [Dag Olav Prestegarden](https://github.com/dagolap) <sub>&#64;dagolap</sub> | **71** | 24 | <sub>Norway</sub> |
+| 598 | [Joachim Tilsted Kristensen](https://github.com/jtkristensen) <sub>&#64;jtkristensen</sub> | **71** | 12 | <sub>3410 Sylling, Norway.</sub> |
+| 599 | [¯\&#95;(ツ)&#95;/¯ Patrick](https://github.com/Patechoc) <sub>&#64;Patechoc</sub> | **70** | 363 | <sub>Norway</sub> |
+| 600 | [Gerard Lamusse](https://github.com/u12206050) <sub>&#64;u12206050</sub> | **70** | 110 | <sub>Norway</sub> |
+| 601 | [Fredrik Ekholdt](https://github.com/freekh) <sub>&#64;freekh</sub> | **70** | 96 | <sub>Oslo, Norway</sub> |
+| 602 | [Meisam Taheri](https://github.com/Taheri-meisam) <sub>&#64;Taheri-meisam</sub> | **70** | 96 | <sub>Norway</sub> |
+| 603 | [Jakob Gerhard Martinussen](https://github.com/JakobGM) <sub>&#64;JakobGM</sub> | **70** | 62 | <sub>Oslo, Norway</sub> |
+| 604 | [Inge Jørgensen](https://github.com/elektronaut) <sub>&#64;elektronaut</sub> | **70** | 53 | <sub>Oslo, Norway</sub> |
+| 605 | [Mark Makuno](https://github.com/makunomark) <sub>&#64;makunomark</sub> | **70** | 41 | <sub>Norway</sub> |
+| 606 | [Kristoffer Risa](https://github.com/KristofferRisa) <sub>&#64;KristofferRisa</sub> | **70** | 36 | <sub>Norway</sub> |
+| 607 | [Amin Ziagham](https://github.com/ziagham) <sub>&#64;ziagham</sub> | **70** | 14 | <sub>Norway</sub> |
+| 608 | [Martin Hansen](https://github.com/mokkabonna) <sub>&#64;mokkabonna</sub> | **69** | 130 | <sub>Oslo, Norway</sub> |
+| 609 | [Birger Johan Nordølum](https://github.com/MindTooth) <sub>&#64;MindTooth</sub> | **69** | 121 | <sub>Oslo, Norway</sub> |
 | 610 | [Jan Høydahl](https://github.com/janhoy) <sub>&#64;janhoy</sub> | **69** | 88 | <sub>Drammen, Norway</sub> |
 | 611 | [Enno Rehling](https://github.com/ennorehling) <sub>&#64;ennorehling</sub> | **69** | 86 | <sub>Vestfold, Norway</sub> |
 | 612 | [Uwe Kubosch](https://github.com/donv) <sub>&#64;donv</sub> | **69** | 55 | <sub>Oslo Norway</sub> |

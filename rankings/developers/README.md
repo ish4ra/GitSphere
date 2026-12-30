@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,480** developers ranked
+**250** countries and territories · **168,479** developers ranked
 
 <sub>🟢 171 published · 🟡 79 provisional</sub>
 
@@ -95,7 +95,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 460 | 1.6k | <sub>&#64;pquentin · 192</sub> |
 | 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 362 | 1.4k | <sub>&#64;yvan-ngoahitsi · 120</sub> |
 | 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 567 | 1.4k | <sub>&#64;KamoheloKoali · 247</sub> |
-| 45 | 🇬🇲 [Gambia](./gambia.md) | 🟢 442 | 1.1k | <sub>&#64;tamsirdev · 89</sub> |
+| 45 | 🇬🇲 [Gambia](./gambia.md) | 🟢 442 | 1.1k | <sub>&#64;tamsirdev · 80</sub> |
 | 46 | 🇹🇩 [Chad](./chad.md) | 🟢 337 | 927 | <sub>&#64;Helionux · 217</sub> |
 | 47 | 🇸🇿 [Eswatini](./eswatini.md) | 🟢 380 | 818 | <sub>&#64;wandilemawelela · 192</sub> |
 | 48 | 🇸🇨 [Seychelles](./seychelles.md) | 🟢 196 | 470 | <sub>&#64;PandaVPN · 129</sub> |
@@ -251,7 +251,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 15 | 🇵🇦 [Panama](./panama.md) | 🟢 1,000 | 4.4k | <sub>&#64;alebeta06 · 351</sub> |
 | 16 | 🇬🇱 [Greenland](./greenland.md) | 🟢 178 | 3.9k | <sub>&#64;aantoooon · 1.5k</sub> |
 | 17 | 🇧🇲 [Bermuda](./bermuda.md) | 🟢 281 | 3.1k | <sub>&#64;raggi · 912</sub> |
-| 18 | 🇭🇹 [Haiti](./haiti.md) | 🟢 779 | 3.0k | <sub>&#64;DEVPRIMIS · 320</sub> |
+| 18 | 🇭🇹 [Haiti](./haiti.md) | 🟢 778 | 3.0k | <sub>&#64;DEVPRIMIS · 320</sub> |
 | 19 | 🇧🇧 [Barbados](./barbados.md) | 🟢 375 | 2.9k | <sub>&#64;daley-mottley · 542</sub> |
 | 20 | 🇧🇸 [Bahamas](./bahamas.md) | 🟢 416 | 1.6k | <sub>&#64;lorant-one · 128</sub> |
 | 21 | 🇰🇾 [Cayman Islands](./cayman-islands.md) | 🟢 306 | 1.3k | <sub>&#64;nodersteam · 153</sub> |

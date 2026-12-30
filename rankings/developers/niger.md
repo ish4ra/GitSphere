@@ -108,23 +108,23 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/MLMD93"><img src="https://avatars.githubusercontent.com/u/208310124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MLMD93"><b>Maman Lawali</b></a><br><sub>&#64;MLMD93</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">2</td>
-<td><sub>Niamey-Niger</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/Chaibouu"><img src="https://avatars.githubusercontent.com/u/124494962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chaibouu"><b>Chaibouu</b></a><br><sub>&#64;Chaibouu</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">66</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/ab3masta"><img src="https://avatars.githubusercontent.com/u/57944650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ab3masta"><b>Abdou Abarchi Aboubacar</b></a><br><sub>&#64;ab3masta</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">60</td>
+<td><sub>Niamey-Niger</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/MLMD93"><img src="https://avatars.githubusercontent.com/u/208310124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MLMD93"><b>Maman Lawali</b></a><br><sub>&#64;MLMD93</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">2</td>
 <td><sub>Niamey-Niger</sub></td>
 </tr>
 <tr>
@@ -1185,7 +1185,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Niamey | 178 | ████████ | #2 <a href="https://github.com/kodjodevf">&#64;kodjodevf</a> |
-| Niamey-Niger | 25 | █▏ | #13 <a href="https://github.com/MLMD93">&#64;MLMD93</a> |
+| Niamey-Niger | 25 | █▏ | #14 <a href="https://github.com/ab3masta">&#64;ab3masta</a> |
 | Niamey Niger | 17 | ▊ | #30 <a href="https://github.com/Transega">&#64;Transega</a> |
 | Zinder | 10 | ▌ | #52 <a href="https://github.com/F3T1W">&#64;F3T1W</a> |
 | Tahoua | 8 | ▍ | #64 <a href="https://github.com/AbdoulRDaddy">&#64;AbdoulRDaddy</a> |

@@ -170,18 +170,18 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/pedrosuazocole"><img src="https://avatars.githubusercontent.com/u/102774800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrosuazocole"><b>Pedro Nahun Suazo Cole</b></a><br><sub>&#64;pedrosuazocole · 0 followers</sub></td>
-<td align="right"><b>1,175</b></td>
-<td align="right">1,128</td>
+<td><a href="https://github.com/Allan021"><img src="https://avatars.githubusercontent.com/u/71955202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allan021"><b>Allan Castro</b></a><br><sub>&#64;Allan021 · 1 followers</sub></td>
+<td align="right"><b>1,205</b></td>
+<td align="right">1,192</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Allan021"><img src="https://avatars.githubusercontent.com/u/71955202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allan021"><b>Allan Castro</b></a><br><sub>&#64;Allan021 · 1 followers</sub></td>
-<td align="right"><b>1,174</b></td>
-<td align="right">1,161</td>
+<td><a href="https://github.com/pedrosuazocole"><img src="https://avatars.githubusercontent.com/u/102774800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrosuazocole"><b>Pedro Nahun Suazo Cole</b></a><br><sub>&#64;pedrosuazocole · 0 followers</sub></td>
+<td align="right"><b>1,175</b></td>
+<td align="right">1,128</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

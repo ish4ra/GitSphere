@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/ferbaco86"><img src="https://avatars.githubusercontent.com/u/52765379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferbaco86"><b>Fernando Bahamondes</b></a><br><sub>&#64;ferbaco86</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">43</td>
+<td><sub>Santiago, Chile</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/Moriort"><img src="https://avatars.githubusercontent.com/u/23667884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moriort"><b>Moriort</b></a><br><sub>&#64;Moriort</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">16</td>
 <td><sub>Antofagasta</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><a href="https://github.com/ferbaco86"><img src="https://avatars.githubusercontent.com/u/52765379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferbaco86"><b>Fernando Bahamondes</b></a><br><sub>&#64;ferbaco86</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">43</td>
-<td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><a href="https://github.com/ehernandezvilla"><img src="https://avatars.githubusercontent.com/u/16871400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehernandezvilla"><b>Eduardo Hernández Villa</b></a><br><sub>&#64;ehernandezvilla</sub></td>
 <td align="right"><b>170</b></td>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
@@ -1151,8 +1151,8 @@
 | 501 | [Jaime Bunzli](https://github.com/bunzli) <sub>&#64;bunzli</sub> | **49** | 12 | <sub>Chile</sub> |
 | 502 | [Fel](https://github.com/ruizRojasFel) <sub>&#64;ruizRojasFel</sub> | **49** | 9 | <sub>Chile</sub> |
 | 503 | [reid](https://github.com/yapishu) <sub>&#64;yapishu</sub> | **49** | 0 | <sub>🇨🇱 texas</sub> |
-| 504 | [Enzo Monsalves](https://github.com/emonsalves) <sub>&#64;emonsalves</sub> | **48** | 115 | <sub>Santiago, Chile.</sub> |
-| 505 | [Sergio Lucero](https://github.com/sergiolucero) <sub>&#64;sergiolucero</sub> | **48** | 115 | <sub>Santiago, Chile</sub> |
+| 504 | [Sergio Lucero](https://github.com/sergiolucero) <sub>&#64;sergiolucero</sub> | **48** | 116 | <sub>Santiago, Chile</sub> |
+| 505 | [Enzo Monsalves](https://github.com/emonsalves) <sub>&#64;emonsalves</sub> | **48** | 115 | <sub>Santiago, Chile.</sub> |
 | 506 | [volta2016](https://github.com/volta2016) <sub>&#64;volta2016</sub> | **48** | 101 | <sub>Chile - minimalcity</sub> |
 | 507 | [Tamara Wilder](https://github.com/Ellamir) <sub>&#64;Ellamir</sub> | **48** | 67 | <sub>Santiago, Chile</sub> |
 | 508 | [Ernesto Acevedo](https://github.com/ernestoacevedo) <sub>&#64;ernestoacevedo</sub> | **48** | 56 | <sub>Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,469 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

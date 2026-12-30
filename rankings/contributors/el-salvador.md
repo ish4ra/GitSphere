@@ -951,8 +951,8 @@
 | 115 | [Recinos](https://github.com/diegoRecinos) <sub>&#64;diegoRecinos</sub> | **419** | 382 | 15 | 0 | 0 |
 | 116 | [Denny Portillo](https://github.com/D3Portillo) <sub>&#64;D3Portillo</sub> | **413** | 401 | 0 | 3 | 0 |
 | 117 | [Robin Castillo](https://github.com/castillorobin) <sub>&#64;castillorobin</sub> | **412** | 407 | 0 | 0 | 0 |
-| 118 | [Jeffrey Mardoqueo](https://github.com/JeffreyMardoqueo-17) <sub>&#64;JeffreyMardoqueo-17</sub> | **412** | 316 | 47 | 2 | 18 |
-| 119 | [Mario Vásquez](https://github.com/MarioIvan44) <sub>&#64;MarioIvan44</sub> | **410** | 344 | 27 | 0 | 4 |
+| 118 | [Mario Vásquez](https://github.com/MarioIvan44) <sub>&#64;MarioIvan44</sub> | **410** | 344 | 27 | 0 | 4 |
+| 119 | [Jeffrey Mardoqueo](https://github.com/JeffreyMardoqueo-17) <sub>&#64;JeffreyMardoqueo-17</sub> | **403** | 308 | 47 | 2 | 18 |
 | 120 | [Flowers](https://github.com/CharlesWiiFlowers) <sub>&#64;CharlesWiiFlowers</sub> | **389** | 329 | 21 | 23 | 8 |
 | 121 | [Erick Garcia](https://github.com/iAmRivard) <sub>&#64;iAmRivard</sub> | **387** | 368 | 14 | 0 | 0 |
 | 122 | [Vladimir Ascencio](https://github.com/Ascencio7) <sub>&#64;Ascencio7</sub> | **387** | 339 | 3 | 0 | 0 |
@@ -1111,8 +1111,8 @@
 | 267 | [irvin pineda](https://github.com/IPineda24) <sub>&#64;IPineda24</sub> | **152** | 126 | 6 | 0 | 0 |
 | 268 | [Daniel Yanes](https://github.com/yanesdaniel) <sub>&#64;yanesdaniel</sub> | **149** | 141 | 3 | 0 | 0 |
 | 269 | [Alisson Denisse Quijano Guzmán](https://github.com/sonali-218) <sub>&#64;sonali-218</sub> | **149** | 128 | 4 | 0 | 0 |
-| 270 | [Isvi Castillo](https://github.com/IsviCastillo) <sub>&#64;IsviCastillo</sub> | **149** | 117 | 5 | 0 | 0 |
-| 271 | [DimitriUnix](https://github.com/DimitriHX) <sub>&#64;DimitriHX</sub> | **148** | 126 | 1 | 0 | 0 |
+| 270 | [DimitriUnix](https://github.com/DimitriHX) <sub>&#64;DimitriHX</sub> | **148** | 126 | 1 | 0 | 0 |
+| 271 | [Isvi Castillo](https://github.com/IsviCastillo) <sub>&#64;IsviCastillo</sub> | **148** | 116 | 5 | 0 | 0 |
 | 272 | [Elvin Rivera](https://github.com/DevElvin02) <sub>&#64;DevElvin02</sub> | **147** | 123 | 0 | 0 | 17 |
 | 273 | [Lucho Figueroa](https://github.com/luchouxc) <sub>&#64;luchouxc</sub> | **145** | 132 | 0 | 0 | 0 |
 | 274 | [Victor Rafael Arévalo Sierra](https://github.com/Vic2910) <sub>&#64;Vic2910</sub> | **145** | 127 | 2 | 0 | 0 |

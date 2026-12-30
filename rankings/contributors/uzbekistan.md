@@ -980,22 +980,22 @@
 | 144 | [Muslimbek Baratov](https://github.com/muslimbek77) <sub>&#64;muslimbek77</sub> | **439** | 304 | 119 | 1 | 0 |
 | 145 | [kudratov26](https://github.com/kudratov26) <sub>&#64;kudratov26</sub> | **435** | 317 | 50 | 0 | 34 |
 | 146 | [Tillayev Xusniddin](https://github.com/Tillayevxusniddin) <sub>&#64;Tillayevxusniddin</sub> | **430** | 259 | 128 | 3 | 29 |
-| 147 | [Otamurod Safarov](https://github.com/otamurod) <sub>&#64;otamurod</sub> | **428** | 315 | 82 | 0 | 0 |
-| 148 | [Abbos Khamidov](https://github.com/abbos-khamidov) <sub>&#64;abbos-khamidov</sub> | **427** | 349 | 17 | 0 | 26 |
-| 149 | [Nurjon](https://github.com/erkinovnurjon) <sub>&#64;erkinovnurjon</sub> | **425** | 419 | 1 | 0 | 0 |
-| 150 | [Rahimjonov Javohirbek](https://github.com/rahimjonov-j) <sub>&#64;rahimjonov-j</sub> | **421** | 361 | 7 | 0 | 0 |
-| 151 | [Shokhzod](https://github.com/ShokhzodKhazratkulov) <sub>&#64;ShokhzodKhazratkulov</sub> | **417** | 393 | 0 | 0 | 0 |
-| 152 | [Dostonbek Solijonov](https://github.com/soliyevdoston) <sub>&#64;soliyevdoston</sub> | **416** | 379 | 0 | 0 | 0 |
-| 153 | [HunterDev](https://github.com/Xayrulloh) <sub>&#64;Xayrulloh</sub> | **415** | 302 | 67 | 4 | 41 |
-| 154 | [Shahzod Abdukahhar](https://github.com/AbdukahharS) <sub>&#64;AbdukahharS</sub> | **413** | 386 | 9 | 0 | 4 |
-| 155 | [Umarov Rahmatillo](https://github.com/rahmatillodev) <sub>&#64;rahmatillodev</sub> | **409** | 333 | 69 | 0 | 0 |
-| 156 | [Quvonchbek777](https://github.com/quvonch-dev) <sub>&#64;quvonch-dev</sub> | **408** | 305 | 1 | 0 | 0 |
-| 157 | [Aliyev Axmadillo](https://github.com/thisisal1yev) <sub>&#64;thisisal1yev</sub> | **407** | 393 | 0 | 0 | 0 |
-| 158 | [Muxammedyar](https://github.com/muxammedyar03) <sub>&#64;muxammedyar03</sub> | **407** | 342 | 58 | 0 | 0 |
-| 159 | [Qobulov Asror](https://github.com/qobulovasror) <sub>&#64;qobulovasror</sub> | **407** | 333 | 45 | 0 | 0 |
-| 160 | [Frozzen1337](https://github.com/DanyaNextgen) <sub>&#64;DanyaNextgen</sub> | **402** | 225 | 88 | 0 | 83 |
-| 161 | [Rivojiddin](https://github.com/Rivojiddincode) <sub>&#64;Rivojiddincode</sub> | **397** | 336 | 10 | 0 | 0 |
-| 162 | [Mukhammadsharif](https://github.com/Mukhammadsharif) <sub>&#64;Mukhammadsharif</sub> | **396** | 395 | 0 | 0 | 0 |
+| 147 | [Abbos Khamidov](https://github.com/abbos-khamidov) <sub>&#64;abbos-khamidov</sub> | **427** | 349 | 17 | 0 | 26 |
+| 148 | [Nurjon](https://github.com/erkinovnurjon) <sub>&#64;erkinovnurjon</sub> | **425** | 419 | 1 | 0 | 0 |
+| 149 | [Rahimjonov Javohirbek](https://github.com/rahimjonov-j) <sub>&#64;rahimjonov-j</sub> | **421** | 361 | 7 | 0 | 0 |
+| 150 | [Shokhzod](https://github.com/ShokhzodKhazratkulov) <sub>&#64;ShokhzodKhazratkulov</sub> | **417** | 393 | 0 | 0 | 0 |
+| 151 | [Dostonbek Solijonov](https://github.com/soliyevdoston) <sub>&#64;soliyevdoston</sub> | **416** | 379 | 0 | 0 | 0 |
+| 152 | [HunterDev](https://github.com/Xayrulloh) <sub>&#64;Xayrulloh</sub> | **415** | 302 | 67 | 4 | 41 |
+| 153 | [Shahzod Abdukahhar](https://github.com/AbdukahharS) <sub>&#64;AbdukahharS</sub> | **413** | 386 | 9 | 0 | 4 |
+| 154 | [Umarov Rahmatillo](https://github.com/rahmatillodev) <sub>&#64;rahmatillodev</sub> | **409** | 333 | 69 | 0 | 0 |
+| 155 | [Quvonchbek777](https://github.com/quvonch-dev) <sub>&#64;quvonch-dev</sub> | **408** | 305 | 1 | 0 | 0 |
+| 156 | [Aliyev Axmadillo](https://github.com/thisisal1yev) <sub>&#64;thisisal1yev</sub> | **407** | 393 | 0 | 0 | 0 |
+| 157 | [Muxammedyar](https://github.com/muxammedyar03) <sub>&#64;muxammedyar03</sub> | **407** | 342 | 58 | 0 | 0 |
+| 158 | [Qobulov Asror](https://github.com/qobulovasror) <sub>&#64;qobulovasror</sub> | **407** | 333 | 45 | 0 | 0 |
+| 159 | [Frozzen1337](https://github.com/DanyaNextgen) <sub>&#64;DanyaNextgen</sub> | **402** | 225 | 88 | 0 | 83 |
+| 160 | [Rivojiddin](https://github.com/Rivojiddincode) <sub>&#64;Rivojiddincode</sub> | **397** | 336 | 10 | 0 | 0 |
+| 161 | [Mukhammadsharif](https://github.com/Mukhammadsharif) <sub>&#64;Mukhammadsharif</sub> | **396** | 395 | 0 | 0 | 0 |
+| 162 | [Otamurod Safarov](https://github.com/otamurod) <sub>&#64;otamurod</sub> | **396** | 299 | 74 | 0 | 0 |
 | 163 | [Azamat](https://github.com/it-withend) <sub>&#64;it-withend</sub> | **392** | 371 | 7 | 0 | 0 |
 | 164 | [Salohiddin](https://github.com/blacksnake9500-ui) <sub>&#64;blacksnake9500-ui</sub> | **391** | 251 | 44 | 0 | 26 |
 | 165 | [Mirxonjon](https://github.com/Mirxonjon) <sub>&#64;Mirxonjon</sub> | **388** | 365 | 4 | 0 | 0 |
@@ -1147,7 +1147,7 @@
 | 303 | [Nurbek Rasulov](https://github.com/RasulovN) <sub>&#64;RasulovN</sub> | **218** | 204 | 0 | 0 | 0 |
 | 304 | [Davronbek Parpiev](https://github.com/dhpcode) <sub>&#64;dhpcode</sub> | **217** | 192 | 2 | 0 | 0 |
 | 305 | [Izzatjon Qodirov](https://github.com/rambo-mb) <sub>&#64;rambo-mb</sub> | **216** | 183 | 0 | 0 | 0 |
-| 306 | [Nizomiddin Rakhimberdiev](https://github.com/nizomiddin-rakhimberdiev) <sub>&#64;nizomiddin-rakhimberdiev</sub> | **215** | 185 | 0 | 0 | 0 |
+| 306 | [Nizomiddin Rakhimberdiev](https://github.com/nizomiddin-rakhimberdiev) <sub>&#64;nizomiddin-rakhimberdiev</sub> | **215** | 186 | 0 | 0 | 0 |
 | 307 | [Adilxan](https://github.com/AdilxanKenesov) <sub>&#64;AdilxanKenesov</sub> | **214** | 78 | 65 | 26 | 1 |
 | 308 | [Samandar Askarov](https://github.com/SamandarAskarov) <sub>&#64;SamandarAskarov</sub> | **212** | 158 | 0 | 0 | 0 |
 | 309 | [T. Qobiljon](https://github.com/developerbola) <sub>&#64;developerbola</sub> | **211** | 190 | 1 | 1 | 6 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,432 discovered developers (1,132 awaiting measurement).
+- **Measured:** 1,300 of 2,456 discovered developers (1,156 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 147 in round 1.

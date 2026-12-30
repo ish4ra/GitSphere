@@ -923,7 +923,7 @@
 | 281 | [Mohammad Amer](https://github.com/mohammadamer) <sub>&#64;mohammadamer</sub> | **24** | 110 | <sub>Latvia</sub> |
 | 282 | [Gurbanov](https://github.com/Dadebay) <sub>&#64;Dadebay</sub> | **24** | 81 | <sub>Riga, Latvia</sub> |
 | 283 | [Renārs Vilnis](https://github.com/renarsvilnis) <sub>&#64;renarsvilnis</sub> | **24** | 68 | <sub>Rīga, Latvia</sub> |
-| 284 | [GreenComfyTea](https://github.com/GreenComfyTea) <sub>&#64;GreenComfyTea</sub> | **24** | 62 | <sub>Latvia, Riga</sub> |
+| 284 | [GreenComfyTea](https://github.com/GreenComfyTea) <sub>&#64;GreenComfyTea</sub> | **24** | 63 | <sub>Latvia, Riga</sub> |
 | 285 | [Uldis Zingis](https://github.com/uldiszz) <sub>&#64;uldiszz</sub> | **24** | 45 | <sub>Latvia</sub> |
 | 286 | [Jurijs I](https://github.com/os11k) <sub>&#64;os11k</sub> | **24** | 35 | <sub>Latvia</sub> |
 | 287 | [Ali Güngör](https://github.com/aligungor) <sub>&#64;aligungor</sub> | **24** | 33 | <sub>Riga, Latvia</sub> |

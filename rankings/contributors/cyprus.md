@@ -978,23 +978,23 @@
 | 142 | [Kirill Lukonin (Evil Wireless Man)](https://github.com/klukonin) <sub>&#64;klukonin</sub> | **591** | 583 | 3 | 0 | 0 |
 | 143 | [Alexander Karaev](https://github.com/Smertig) <sub>&#64;Smertig</sub> | **584** | 551 | 22 | 0 | 5 |
 | 144 | [Anton Kogun](https://github.com/Anton15K) <sub>&#64;Anton15K</sub> | **583** | 449 | 62 | 24 | 30 |
-| 145 | [Anatoly Chichikov](https://github.com/anatoly-chichikov) <sub>&#64;anatoly-chichikov</sub> | **582** | 408 | 171 | 0 | 0 |
-| 146 | [Ville Myllyniemi](https://github.com/Sisuthros) <sub>&#64;Sisuthros</sub> | **571** | 542 | 15 | 0 | 2 |
-| 147 | [Kyriacos Souroullas](https://github.com/kyriacos) <sub>&#64;kyriacos</sub> | **570** | 547 | 16 | 1 | 1 |
-| 148 | [starlord](https://github.com/blitzarx1) <sub>&#64;blitzarx1</sub> | **556** | 509 | 41 | 2 | 0 |
-| 149 | [Mohsen Mahmoodi](https://github.com/mohsen-mahmoodi) <sub>&#64;mohsen-mahmoodi</sub> | **555** | 509 | 27 | 0 | 17 |
-| 150 | [g.gulyuk](https://github.com/BraindeadDogge) <sub>&#64;BraindeadDogge</sub> | **541** | 434 | 52 | 8 | 34 |
-| 151 | [Dima Drill](https://github.com/drillcoder) <sub>&#64;drillcoder</sub> | **540** | 510 | 6 | 0 | 0 |
-| 152 | [Kirill Morozov](https://github.com/kirill-morozov-n) <sub>&#64;kirill-morozov-n</sub> | **538** | 389 | 92 | 0 | 0 |
-| 153 | [Andrew Panin](https://github.com/alfatm) <sub>&#64;alfatm</sub> | **536** | 510 | 3 | 0 | 3 |
-| 154 | [Danylo](https://github.com/Danyokkk) <sub>&#64;Danyokkk</sub> | **536** | 500 | 21 | 1 | 1 |
-| 155 | [İzzet Can Öztozlu](https://github.com/Contraill) <sub>&#64;Contraill</sub> | **535** | 509 | 8 | 0 | 3 |
-| 156 | [vsix8625](https://github.com/vsix8625) <sub>&#64;vsix8625</sub> | **534** | 528 | 0 | 0 | 0 |
-| 157 | [Antonis Kalou](https://github.com/antoniskalou) <sub>&#64;antoniskalou</sub> | **534** | 449 | 43 | 9 | 27 |
-| 158 | [Almis90](https://github.com/Almis90) <sub>&#64;Almis90</sub> | **532** | 519 | 5 | 0 | 1 |
-| 159 | [Asena Beshiktepeli](https://github.com/asenabeshiktepeli) <sub>&#64;asenabeshiktepeli</sub> | **527** | 501 | 0 | 0 | 1 |
-| 160 | [Mohammad Reza JahanTalab](https://github.com/greatmr) <sub>&#64;greatmr</sub> | **517** | 439 | 75 | 0 | 0 |
-| 161 | [Ivan Berman](https://github.com/Fingerling42) <sub>&#64;Fingerling42</sub> | **514** | 405 | 48 | 0 | 34 |
+| 145 | [Ivan Berman](https://github.com/Fingerling42) <sub>&#64;Fingerling42</sub> | **582** | 464 | 55 | 0 | 36 |
+| 146 | [Anatoly Chichikov](https://github.com/anatoly-chichikov) <sub>&#64;anatoly-chichikov</sub> | **582** | 408 | 171 | 0 | 0 |
+| 147 | [Ville Myllyniemi](https://github.com/Sisuthros) <sub>&#64;Sisuthros</sub> | **571** | 542 | 15 | 0 | 2 |
+| 148 | [Kyriacos Souroullas](https://github.com/kyriacos) <sub>&#64;kyriacos</sub> | **570** | 547 | 16 | 1 | 1 |
+| 149 | [starlord](https://github.com/blitzarx1) <sub>&#64;blitzarx1</sub> | **556** | 509 | 41 | 2 | 0 |
+| 150 | [Mohsen Mahmoodi](https://github.com/mohsen-mahmoodi) <sub>&#64;mohsen-mahmoodi</sub> | **555** | 509 | 27 | 0 | 17 |
+| 151 | [g.gulyuk](https://github.com/BraindeadDogge) <sub>&#64;BraindeadDogge</sub> | **541** | 434 | 52 | 8 | 34 |
+| 152 | [Dima Drill](https://github.com/drillcoder) <sub>&#64;drillcoder</sub> | **540** | 510 | 6 | 0 | 0 |
+| 153 | [Kirill Morozov](https://github.com/kirill-morozov-n) <sub>&#64;kirill-morozov-n</sub> | **538** | 389 | 92 | 0 | 0 |
+| 154 | [Andrew Panin](https://github.com/alfatm) <sub>&#64;alfatm</sub> | **536** | 510 | 3 | 0 | 3 |
+| 155 | [Danylo](https://github.com/Danyokkk) <sub>&#64;Danyokkk</sub> | **536** | 500 | 21 | 1 | 1 |
+| 156 | [İzzet Can Öztozlu](https://github.com/Contraill) <sub>&#64;Contraill</sub> | **535** | 509 | 8 | 0 | 3 |
+| 157 | [vsix8625](https://github.com/vsix8625) <sub>&#64;vsix8625</sub> | **534** | 528 | 0 | 0 | 0 |
+| 158 | [Antonis Kalou](https://github.com/antoniskalou) <sub>&#64;antoniskalou</sub> | **534** | 449 | 43 | 9 | 27 |
+| 159 | [Almis90](https://github.com/Almis90) <sub>&#64;Almis90</sub> | **532** | 519 | 5 | 0 | 1 |
+| 160 | [Asena Beshiktepeli](https://github.com/asenabeshiktepeli) <sub>&#64;asenabeshiktepeli</sub> | **527** | 501 | 0 | 0 | 1 |
+| 161 | [Mohammad Reza JahanTalab](https://github.com/greatmr) <sub>&#64;greatmr</sub> | **517** | 439 | 75 | 0 | 0 |
 | 162 | [Mikhail Fadin](https://github.com/chessnok) <sub>&#64;chessnok</sub> | **501** | 421 | 37 | 6 | 19 |
 | 163 | [Dela Martin](https://github.com/Martdel7ux) <sub>&#64;Martdel7ux</sub> | **499** | 479 | 0 | 0 | 0 |
 | 164 | [Ilya Borisov](https://github.com/Klaster1) <sub>&#64;Klaster1</sub> | **493** | 420 | 54 | 0 | 14 |
@@ -1232,14 +1232,14 @@
 | 388 | [John Leskas](https://github.com/jin0x) <sub>&#64;jin0x</sub> | **135** | 125 | 0 | 0 | 1 |
 | 389 | [Oleksii Samara](https://github.com/wow-apps) <sub>&#64;wow-apps</sub> | **134** | 117 | 8 | 3 | 0 |
 | 390 | [Artem Abaturov](https://github.com/artem3605) <sub>&#64;artem3605</sub> | **134** | 96 | 26 | 0 | 7 |
-| 391 | [Shumaf Lovpache](https://github.com/Soarex16) <sub>&#64;Soarex16</sub> | **133** | 129 | 1 | 0 | 1 |
-| 392 | [Chrysovalantis Constantinou](https://github.com/cconsta1) <sub>&#64;cconsta1</sub> | **133** | 126 | 4 | 1 | 0 |
-| 393 | [Enrique Serrano Aparicio](https://github.com/EnriqueITE) <sub>&#64;EnriqueITE</sub> | **132** | 106 | 18 | 0 | 0 |
-| 394 | [Sergey](https://github.com/BorovkovSergey) <sub>&#64;BorovkovSergey</sub> | **131** | 126 | 0 | 0 | 0 |
-| 395 | [Andreas Pnevmatikas](https://github.com/andreasspirit) <sub>&#64;andreasspirit</sub> | **131** | 124 | 0 | 0 | 0 |
-| 396 | [Abdulkadir Cemiloğlu](https://github.com/megasteve19) <sub>&#64;megasteve19</sub> | **131** | 119 | 10 | 0 | 2 |
-| 397 | [Fureev](https://github.com/efureev) <sub>&#64;efureev</sub> | **130** | 58 | 60 | 0 | 1 |
-| 398 | [Masha Kasatkina](https://github.com/h0mepunk) <sub>&#64;h0mepunk</sub> | **130** | 30 | 45 | 29 | 23 |
+| 391 | [Chrysovalantis Constantinou](https://github.com/cconsta1) <sub>&#64;cconsta1</sub> | **133** | 126 | 4 | 1 | 0 |
+| 392 | [Enrique Serrano Aparicio](https://github.com/EnriqueITE) <sub>&#64;EnriqueITE</sub> | **132** | 106 | 18 | 0 | 0 |
+| 393 | [Sergey](https://github.com/BorovkovSergey) <sub>&#64;BorovkovSergey</sub> | **131** | 126 | 0 | 0 | 0 |
+| 394 | [Andreas Pnevmatikas](https://github.com/andreasspirit) <sub>&#64;andreasspirit</sub> | **131** | 124 | 0 | 0 | 0 |
+| 395 | [Abdulkadir Cemiloğlu](https://github.com/megasteve19) <sub>&#64;megasteve19</sub> | **131** | 119 | 10 | 0 | 2 |
+| 396 | [Fureev](https://github.com/efureev) <sub>&#64;efureev</sub> | **130** | 58 | 60 | 0 | 1 |
+| 397 | [Masha Kasatkina](https://github.com/h0mepunk) <sub>&#64;h0mepunk</sub> | **130** | 30 | 45 | 29 | 23 |
+| 398 | [Shumaf Lovpache](https://github.com/Soarex16) <sub>&#64;Soarex16</sub> | **129** | 126 | 1 | 0 | 1 |
 | 399 | [Anukar](https://github.com/AnukarOP) <sub>&#64;AnukarOP</sub> | **129** | 120 | 3 | 0 | 0 |
 | 400 | [Pavel Lunev](https://github.com/pavellunev) <sub>&#64;pavellunev</sub> | **129** | 120 | 1 | 0 | 0 |
 | 401 | [mxenoph](https://github.com/mxenoph) <sub>&#64;mxenoph</sub> | **128** | 122 | 1 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,494 of 2,216 discovered developers (722 awaiting measurement).
+- **Measured:** 1,494 of 2,217 discovered developers (723 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 95 of 105 in round 1.
+- **Location discovery:** term 98 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

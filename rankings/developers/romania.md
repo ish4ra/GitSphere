@@ -943,7 +943,7 @@
 | 301 | [Mihai Farcas](https://github.com/mihailtd) <sub>&#64;mihailtd</sub> | **75** | 0 | <sub>Cluj-Napoca</sub> |
 | 302 | [Peter Buga](https://github.com/peterbuga) <sub>&#64;peterbuga</sub> | **75** | 0 | <sub>Bucharest</sub> |
 | 303 | [Cristian Bica](https://github.com/cristianbica) <sub>&#64;cristianbica</sub> | **74** | 148 | <sub>Bucharest, Romania</sub> |
-| 304 | [Victor Nițu](https://github.com/victor-nitu) <sub>&#64;victor-nitu</sub> | **74** | 108 | <sub>Timișoara, Romania</sub> |
+| 304 | [Victor Nițu](https://github.com/victor-nitu) <sub>&#64;victor-nitu</sub> | **74** | 110 | <sub>Timișoara, Romania</sub> |
 | 305 | [philogicae](https://github.com/philogicae) <sub>&#64;philogicae</sub> | **74** | 73 | <sub>Bucharest, Romania</sub> |
 | 306 | [Alin Pisica](https://github.com/alinpisica) <sub>&#64;alinpisica</sub> | **74** | 49 | <sub>Bucharest, Romania</sub> |
 | 307 | [Andrei Marinica](https://github.com/andrei-marinica) <sub>&#64;andrei-marinica</sub> | **74** | 7 | <sub>Sibiu, Romania</sub> |
@@ -1467,7 +1467,7 @@
 | 809 | [Ciprian (Chip) Borodescu](https://github.com/cborodescu) <sub>&#64;cborodescu</sub> | **32** | 1 | <sub>Bucharest,Romania</sub> |
 | 810 | [Filip Chereches-Tosa](https://github.com/filipcte) <sub>&#64;filipcte</sub> | **32** | 1 | <sub>Cluj-Napoca, Romania</sub> |
 | 811 | [Petru Conduraru](https://github.com/petruconduraru) <sub>&#64;petruconduraru</sub> | **32** | 0 | <sub>Sibiu, Romania</sub> |
-| 812 | [Alex Spînu](https://github.com/spinualexandru) <sub>&#64;spinualexandru</sub> | **31** | 109 | <sub>Romania</sub> |
+| 812 | [Alex Spînu](https://github.com/spinualexandru) <sub>&#64;spinualexandru</sub> | **31** | 118 | <sub>Romania</sub> |
 | 813 | [Andrei Verdes](https://github.com/andreiverdes) <sub>&#64;andreiverdes</sub> | **31** | 107 | <sub>Cluj-Napoca, Romania</sub> |
 | 814 | [Florian Stăncioiu](https://github.com/florianstancioiu) <sub>&#64;florianstancioiu</sub> | **31** | 64 | <sub>Romania</sub> |
 | 815 | [Vlad Tarniceru](https://github.com/saintandy) <sub>&#64;saintandy</sub> | **31** | 60 | <sub>Bucharest, Romania</sub> |

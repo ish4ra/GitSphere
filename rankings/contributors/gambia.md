@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/tamsirdev"><img src="https://avatars.githubusercontent.com/u/176211507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamsirdev"><b>Tamsir Njie</b></a><br><sub>&#64;tamsirdev · 89 followers</sub></td>
+<td><a href="https://github.com/tamsirdev"><img src="https://avatars.githubusercontent.com/u/176211507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamsirdev"><b>Tamsir Njie</b></a><br><sub>&#64;tamsirdev · 80 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">67</td>
 <td align="right">0</td>

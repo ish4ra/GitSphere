@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/sentiensilencx"><img src="https://avatars.githubusercontent.com/u/136909709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sentiensilencx"><b>hazel</b></a><br><sub>&#64;sentiensilencx · 11 followers</sub></td>
+<td><a href="https://github.com/sentiensilencx"><img src="https://avatars.githubusercontent.com/u/136909709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sentiensilencx"><b>hazel</b></a><br><sub>&#64;sentiensilencx · 9 followers</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">244</td>
 <td align="right">33</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/guoyinuo2012"><img src="https://avatars.githubusercontent.com/u/258132652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guoyinuo2012"><b>Yinuo</b></a><br><sub>&#64;guoyinuo2012 · 3 followers</sub></td>
+<td><a href="https://github.com/guoyinuo2012"><img src="https://avatars.githubusercontent.com/u/258132652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guoyinuo2012"><b>Yinuo</b></a><br><sub>&#64;guoyinuo2012 · 5 followers</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">139</td>
 <td align="right">0</td>

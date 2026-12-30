@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-16T08:13:50.114Z",
 "terms": {"count":33,"fingerprint":"33:eebb99c6"},
-"termIndex": 0,
+"termIndex": 3,
 "specIndex": 1,
-"active": {"term":"Burundi","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-30T16:16:19.433Z","stats":{"pages":1}},
+"active": null,
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-22T10:51:11.568Z","completedAt":"2026-12-16T08:13:50.114Z","terms":33,"unresolved":0}
 ],
-"stats": {"requests":97,"pages":97,"accounts":1621},
-"updatedAt": "2026-12-30T16:16:19.433Z"
+"stats": {"requests":103,"pages":103,"accounts":1638},
+"updatedAt": "2026-12-30T18:16:33.991Z"
 }

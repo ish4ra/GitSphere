@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/osuobiem"><img src="https://avatars.githubusercontent.com/u/46307395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osuobiem"><b>Gabriel Osuobiem</b></a><br><sub>&#64;osuobiem</sub></td>
 <td align="right"><b>75</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Msida, Malta</sub></td>
 </tr>
 <tr>
@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/justinfar"><img src="https://avatars.githubusercontent.com/u/26432097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justinfar"><b>Justin Farrugia</b></a><br><sub>&#64;justinfar</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">15</td>
+<td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/raihanrms"><img src="https://avatars.githubusercontent.com/u/21366863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raihanrms"><b>Raihan Munim</b></a><br><sub>&#64;raihanrms</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">24</td>
 <td><sub>Sliema, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/justinfar"><img src="https://avatars.githubusercontent.com/u/26432097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justinfar"><b>Justin Farrugia</b></a><br><sub>&#64;justinfar</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/ozgeonec"><img src="https://avatars.githubusercontent.com/u/53258721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozgeonec"><b>Özge Öneç-Erkmen</b></a><br><sub>&#64;ozgeonec</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">55</td>
-<td><sub>St.Julians, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/josefeg"><img src="https://avatars.githubusercontent.com/u/2032603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josefeg"><b>Josef Galea</b></a><br><sub>&#64;josefeg</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">14</td>
 <td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/ozgeonec"><img src="https://avatars.githubusercontent.com/u/53258721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozgeonec"><b>Özge Öneç-Erkmen</b></a><br><sub>&#64;ozgeonec</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">55</td>
+<td><sub>St.Julians, Malta</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>

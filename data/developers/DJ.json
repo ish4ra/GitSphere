@@ -5,7 +5,7 @@
 "country": {"code":"DJ","name":"Djibouti","slug":"djibouti"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":203,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":22,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":203,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":25,"terms":37,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjg1ODEwOTQ1","login":"bassim18ramad","name":"BassimRH","url":"https://github.com/bassim18ramad","avatarUrl":"https://avatars.githubusercontent.com/u/85810945?s=80&v=4","followers":32,"publicRepos":14,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"U_kgDOBjRSVQ","login":"Captain-iiro","name":"Captain iiro (Abdourahman)","url":"https://github.com/Captain-iiro","avatarUrl":"https://avatars.githubusercontent.com/u/104092245?s=80&v=4","followers":26,"publicRepos":93,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -211,8 +211,8 @@
   {"rank":202,"id":"U_kgDOBdhgKw","login":"theactualv4sh","name":"jeff","url":"https://github.com/theactualv4sh","avatarUrl":"https://avatars.githubusercontent.com/u/98066475?s=80&v=4","followers":0,"publicRepos":0,"location":"djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":203,"id":"U_kgDOBwHqbw","login":"Toukale","name":"Daher","url":"https://github.com/Toukale","avatarUrl":"https://avatars.githubusercontent.com/u/117566063?s=80&v=4","followers":0,"publicRepos":0,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "3ffa7bcdece00fcb",
-"updatedAt": "2026-12-30T17:57:53.550Z",
+"contentHash": "cc52e5bf5c2ed39c",
+"updatedAt": "2026-12-30T18:41:38.344Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2026-12-30T17:57:53.550Z"
+"generatedAt": "2026-12-30T18:41:38.344Z"
 }

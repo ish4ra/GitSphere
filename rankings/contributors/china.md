@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/majiayu000"><img src="https://avatars.githubusercontent.com/u/19658300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majiayu000"><b>lif</b></a><br><sub>&#64;majiayu000 · 586 followers</sub></td>
+<td><a href="https://github.com/majiayu000"><img src="https://avatars.githubusercontent.com/u/19658300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majiayu000"><b>lif</b></a><br><sub>&#64;majiayu000 · 589 followers</sub></td>
 <td align="right"><b>33,641</b></td>
 <td align="right">20,874</td>
 <td align="right">8,007</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/TUARAN"><img src="https://avatars.githubusercontent.com/u/25968749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TUARAN"><b>TUARAN</b></a><br><sub>&#64;TUARAN · 254 followers</sub></td>
+<td><a href="https://github.com/TUARAN"><img src="https://avatars.githubusercontent.com/u/25968749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TUARAN"><b>TUARAN</b></a><br><sub>&#64;TUARAN · 257 followers</sub></td>
 <td align="right"><b>8,536</b></td>
 <td align="right">7,044</td>
 <td align="right">735</td>
@@ -1137,15 +1137,15 @@
 | 293 | [Xie Jingyi](https://github.com/hsfzxjy) <sub>&#64;hsfzxjy</sub> | **885** | 863 | 5 | 0 | 0 |
 | 294 | [Tao Yang](https://github.com/ninehills) <sub>&#64;ninehills</sub> | **884** | 800 | 11 | 0 | 15 |
 | 295 | [Lu Han](https://github.com/feuyeux) <sub>&#64;feuyeux</sub> | **883** | 802 | 50 | 1 | 1 |
-| 296 | [Bard](https://github.com/sbwml) <sub>&#64;sbwml</sub> | **875** | 833 | 5 | 0 | 7 |
-| 297 | [minakokojima](https://github.com/lychees) <sub>&#64;lychees</sub> | **867** | 806 | 1 | 0 | 0 |
-| 298 | [Lucien](https://github.com/LucienShui) <sub>&#64;LucienShui</sub> | **865** | 483 | 285 | 86 | 3 |
-| 299 | [musi](https://github.com/musistudio) <sub>&#64;musistudio</sub> | **854** | 812 | 6 | 29 | 1 |
-| 300 | [Jie Yin](https://github.com/sjtuyinjie) <sub>&#64;sjtuyinjie</sub> | **842** | 803 | 11 | 0 | 5 |
-| 301 | [Barry](https://github.com/barry-ran) <sub>&#64;barry-ran</sub> | **841** | 782 | 28 | 12 | 0 |
-| 302 | [Suyi](https://github.com/thonatos) <sub>&#64;thonatos</sub> | **836** | 824 | 4 | 6 | 1 |
-| 303 | [Chengxiang Qi](https://github.com/KuangjuX) <sub>&#64;KuangjuX</sub> | **832** | 620 | 124 | 1 | 49 |
-| 304 | [Alien ZHOU](https://github.com/alienzhou) <sub>&#64;alienzhou</sub> | **829** | 719 | 79 | 0 | 6 |
+| 296 | [minakokojima](https://github.com/lychees) <sub>&#64;lychees</sub> | **867** | 806 | 1 | 0 | 0 |
+| 297 | [Lucien](https://github.com/LucienShui) <sub>&#64;LucienShui</sub> | **865** | 483 | 285 | 86 | 3 |
+| 298 | [musi](https://github.com/musistudio) <sub>&#64;musistudio</sub> | **854** | 812 | 6 | 29 | 1 |
+| 299 | [Jie Yin](https://github.com/sjtuyinjie) <sub>&#64;sjtuyinjie</sub> | **842** | 803 | 11 | 0 | 5 |
+| 300 | [Barry](https://github.com/barry-ran) <sub>&#64;barry-ran</sub> | **841** | 782 | 28 | 12 | 0 |
+| 301 | [Suyi](https://github.com/thonatos) <sub>&#64;thonatos</sub> | **836** | 824 | 4 | 6 | 1 |
+| 302 | [Chengxiang Qi](https://github.com/KuangjuX) <sub>&#64;KuangjuX</sub> | **832** | 620 | 124 | 1 | 49 |
+| 303 | [Alien ZHOU](https://github.com/alienzhou) <sub>&#64;alienzhou</sub> | **829** | 719 | 79 | 0 | 6 |
+| 304 | [Bard](https://github.com/sbwml) <sub>&#64;sbwml</sub> | **826** | 787 | 5 | 0 | 5 |
 | 305 | [庄表伟](https://github.com/zhuangbiaowei) <sub>&#64;zhuangbiaowei</sub> | **824** | 682 | 107 | 0 | 8 |
 | 306 | [codeskyblue](https://github.com/codeskyblue) <sub>&#64;codeskyblue</sub> | **824** | 567 | 93 | 6 | 142 |
 | 307 | [Levi](https://github.com/monkeyWie) <sub>&#64;monkeyWie</sub> | **813** | 538 | 185 | 81 | 4 |

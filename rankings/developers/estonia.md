@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/bepitulaz"><img src="https://avatars.githubusercontent.com/u/313962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bepitulaz"><b>Asep Bagja Priandana</b></a><br><sub>&#64;bepitulaz</sub></td>
-<td align="right"><b>279</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">96</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasklemm"><b>Thomas Klemm</b></a><br><sub>&#64;thomasklemm</sub></td>
 <td align="right"><b>218</b></td>
-<td align="right">207</td>
+<td align="right">208</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/muhammednagy"><img src="https://avatars.githubusercontent.com/u/18580720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammednagy"><b>Nagy Salem</b></a><br><sub>&#64;muhammednagy</sub></td>
 <td align="right"><b>167</b></td>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><sub>Tallinn, Estonia.</sub></td>
 </tr>
 <tr>
@@ -409,17 +409,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/mikroskeem"><img src="https://avatars.githubusercontent.com/u/3490861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikroskeem"><b>Mark Vainomaa</b></a><br><sub>&#64;mikroskeem</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">206</td>
+<td><sub>Tallinn, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/nene"><img src="https://avatars.githubusercontent.com/u/118201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nene"><b>Rene Saarsoo</b></a><br><sub>&#64;nene</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">106</td>
 <td><sub>Tartu, Estonia</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/mikroskeem"><img src="https://avatars.githubusercontent.com/u/3490861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikroskeem"><b>Mark Vainomaa</b></a><br><sub>&#64;mikroskeem</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">206</td>
-<td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -437,30 +437,30 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/rtammekivi"><img src="https://avatars.githubusercontent.com/u/1191779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtammekivi"><b>Rudolf Tammekivi</b></a><br><sub>&#64;rtammekivi</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">22</td>
+<td><sub>Tallinn, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/EricMujjona"><img src="https://avatars.githubusercontent.com/u/130629472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EricMujjona"><b>Eric Mujjona</b></a><br><sub>&#64;EricMujjona</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">11</td>
 <td><sub>Tallinn, Estonia.</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/valgur"><img src="https://avatars.githubusercontent.com/u/1778160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valgur"><b>Martin Valgur</b></a><br><sub>&#64;valgur</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">179</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><a href="https://github.com/Siim"><img src="https://avatars.githubusercontent.com/u/44247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siim"><b>Siim Haugas</b></a><br><sub>&#64;Siim</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">85</td>
-<td><sub>Tallinn, Estonia</sub></td>
-</tr>
-<tr>
 <td align="right">63</td>
-<td><a href="https://github.com/rtammekivi"><img src="https://avatars.githubusercontent.com/u/1191779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtammekivi"><b>Rudolf Tammekivi</b></a><br><sub>&#64;rtammekivi</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">22</td>
+<td><a href="https://github.com/Siim"><img src="https://avatars.githubusercontent.com/u/44247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siim"><b>Siim Haugas</b></a><br><sub>&#64;Siim</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">85</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Asko Nõmm](https://github.com/askonomm) <sub>&#64;askonomm</sub> | **97** | 59 | <sub>Tallinn, Estonia</sub> |
+| 101 | [Asko Nõmm](https://github.com/askonomm) <sub>&#64;askonomm</sub> | **97** | 61 | <sub>Tallinn, Estonia</sub> |
 | 102 | [Paul Grau](https://github.com/graup) <sub>&#64;graup</sub> | **93** | 101 | <sub>Tallinn, Estonia</sub> |
 | 103 | [Sreekanth Harigovindan](https://github.com/aiqualitylab) <sub>&#64;aiqualitylab</sub> | **93** | 12 | <sub>Estonia</sub> |
 | 104 | [GNAQ](https://github.com/GNAQ) <sub>&#64;GNAQ</sub> | **93** | 9 | <sub>Tallinn, Estonia</sub> |

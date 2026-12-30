@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebLague"><b>Sebastian Lague</b></a><br><sub>&#64;SebLague</sub></td>
-<td align="right"><b>24,691</b></td>
+<td align="right"><b>24,692</b></td>
 <td align="right">93</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/LayZeeDK"><img src="https://avatars.githubusercontent.com/u/6364586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LayZeeDK"><b>Lars Gyrup Brink Nielsen</b></a><br><sub>&#64;LayZeeDK</sub></td>
-<td align="right"><b>554</b></td>
+<td align="right"><b>553</b></td>
 <td align="right">189</td>
 <td><sub>Holstebro, Denmark</sub></td>
 </tr>
@@ -748,8 +748,8 @@
 | 114 | [Andreas Refsgaard](https://github.com/AndreasRef) <sub>&#64;AndreasRef</sub> | **308** | 45 | <sub>Copenhagen</sub> |
 | 115 | [wodx](https://github.com/wodxgod) <sub>&#64;wodxgod</sub> | **305** | 10 | <sub>Denmark</sub> |
 | 116 | [Mads Møller Schrøder](https://github.com/viezel) <sub>&#64;viezel</sub> | **302** | 102 | <sub>Copenhagen, Denmark</sub> |
-| 117 | [Christian Winther](https://github.com/jippi) <sub>&#64;jippi</sub> | **298** | 103 | <sub>Copenhagen, Denmark</sub> |
-| 118 | [Ilya Kashnitsky](https://github.com/ikashnitsky) <sub>&#64;ikashnitsky</sub> | **298** | 79 | <sub>Copenhagen</sub> |
+| 117 | [Ilya Kashnitsky](https://github.com/ikashnitsky) <sub>&#64;ikashnitsky</sub> | **298** | 79 | <sub>Copenhagen</sub> |
+| 118 | [Christian Winther](https://github.com/jippi) <sub>&#64;jippi</sub> | **297** | 103 | <sub>Copenhagen, Denmark</sub> |
 | 119 | [Nikita](https://github.com/nikitapryymak) <sub>&#64;nikitapryymak</sub> | **294** | 27 | <sub>Copenhagen 🇩🇰</sub> |
 | 120 | [Linda Lawton](https://github.com/LindaLawton) <sub>&#64;LindaLawton</sub> | **288** | 62 | <sub>Denmark, Aalborg</sub> |
 | 121 | [Rob Cupisz](https://github.com/robcupisz) <sub>&#64;robcupisz</sub> | **285** | 4 | <sub>Copenhagen</sub> |
@@ -860,7 +860,7 @@
 | 226 | [Daniel Schmidt](https://github.com/thebuilder) <sub>&#64;thebuilder</sub> | **167** | 109 | <sub>Copenhagen</sub> |
 | 227 | [Anders Bech Mellson](https://github.com/mellson) <sub>&#64;mellson</sub> | **167** | 97 | <sub>Svendborg, Denmark</sub> |
 | 228 | [David Himmelstrup](https://github.com/lemmih) <sub>&#64;lemmih</sub> | **167** | 93 | <sub>Copenhagen</sub> |
-| 229 | [Kenneth Geisshirt](https://github.com/kneth) <sub>&#64;kneth</sub> | **166** | 60 | <sub>Copenhagen, Denmark</sub> |
+| 229 | [Kenneth Geisshirt](https://github.com/kneth) <sub>&#64;kneth</sub> | **167** | 60 | <sub>Copenhagen, Denmark</sub> |
 | 230 | [Markus Wüstenberg](https://github.com/markuswustenberg) <sub>&#64;markuswustenberg</sub> | **166** | 27 | <sub>Aarhus, Denmark</sub> |
 | 231 | [Claus Due](https://github.com/NamelessCoder) <sub>&#64;NamelessCoder</sub> | **163** | 48 | <sub>Denmark</sub> |
 | 232 | [Wenyuan Xu](https://github.com/wyxu95) <sub>&#64;wyxu95</sub> | **161** | 176 | <sub>Aarhus, Denmark</sub> |
@@ -1090,7 +1090,7 @@
 | 448 | [Jakob Skjerning](https://github.com/koppen) <sub>&#64;koppen</sub> | **91** | 39 | <sub>Kolding, Denmark</sub> |
 | 449 | [Binary Viking](https://github.com/kimfalk) <sub>&#64;kimfalk</sub> | **91** | 36 | <sub>Denmark</sub> |
 | 450 | [Andy Graulund](https://github.com/graulund) <sub>&#64;graulund</sub> | **91** | 32 | <sub>Copenhagen, Denmark</sub> |
-| 451 | [Ahmed Magdy](https://github.com/a-magdy) <sub>&#64;a-magdy</sub> | **90** | 117 | <sub>Copenhagen, Denmark</sub> |
+| 451 | [Ahmed Magdy](https://github.com/a-magdy) <sub>&#64;a-magdy</sub> | **90** | 118 | <sub>Copenhagen, Denmark</sub> |
 | 452 | [Jonathan M. Hethey](https://github.com/JonathanMH) <sub>&#64;JonathanMH</sub> | **90** | 62 | <sub>Copenhagen, Denmark</sub> |
 | 453 | [Rasmus Kirkegaard](https://github.com/Kirk3gaard) <sub>&#64;Kirk3gaard</sub> | **90** | 22 | <sub>Aalborg</sub> |
 | 454 | [Luis Flores](https://github.com/luisfcofv) <sub>&#64;luisfcofv</sub> | **90** | 16 | <sub>Copenhagen, Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

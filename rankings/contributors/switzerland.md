@@ -44,12 +44,12 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/guillaumelauzier"><img src="https://avatars.githubusercontent.com/u/55703540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillaumelauzier"><b>Guillaume Lauzier</b></a><br><sub>&#64;guillaumelauzier · 35 followers</sub></td>
-<td align="right"><b>24,626</b></td>
-<td align="right">10,782</td>
-<td align="right">8,559</td>
-<td align="right">64</td>
-<td align="right">5,213</td>
+<td><a href="https://github.com/guillaumelauzier"><img src="https://avatars.githubusercontent.com/u/55703540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillaumelauzier"><b>Guillaume Lauzier</b></a><br><sub>&#64;guillaumelauzier · 34 followers</sub></td>
+<td align="right"><b>34,053</b></td>
+<td align="right">16,542</td>
+<td align="right">9,990</td>
+<td align="right">93</td>
+<td align="right">7,419</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/mo271"><img src="https://avatars.githubusercontent.com/u/3491627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mo271"><b>Moritz Firsching</b></a><br><sub>&#64;mo271 · 167 followers</sub></td>
+<td><a href="https://github.com/mo271"><img src="https://avatars.githubusercontent.com/u/3491627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mo271"><b>Moritz Firsching</b></a><br><sub>&#64;mo271 · 168 followers</sub></td>
 <td align="right"><b>6,199</b></td>
 <td align="right">1,164</td>
 <td align="right">1,005</td>
@@ -539,6 +539,15 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/felixfontein"><img src="https://avatars.githubusercontent.com/u/5781356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixfontein"><b>Felix Fontein</b></a><br><sub>&#64;felixfontein · 165 followers</sub></td>
+<td align="right"><b>5,057</b></td>
+<td align="right">2,703</td>
+<td align="right">941</td>
+<td align="right">1,299</td>
+<td align="right">98</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/davidoesch"><img src="https://avatars.githubusercontent.com/u/4577727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidoesch"><b>David Oesch</b></a><br><sub>&#64;davidoesch · 51 followers</sub></td>
 <td align="right"><b>5,029</b></td>
 <td align="right">4,866</td>
@@ -547,22 +556,13 @@
 <td align="right">101</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/luiswirth"><img src="https://avatars.githubusercontent.com/u/37505890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luiswirth"><b>Luis Wirth</b></a><br><sub>&#64;luiswirth · 48 followers</sub></td>
 <td align="right"><b>4,904</b></td>
 <td align="right">4,797</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">62</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/felixfontein"><img src="https://avatars.githubusercontent.com/u/5781356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixfontein"><b>Felix Fontein</b></a><br><sub>&#64;felixfontein · 165 followers</sub></td>
-<td align="right"><b>4,898</b></td>
-<td align="right">2,611</td>
-<td align="right">936</td>
-<td align="right">1,233</td>
-<td align="right">102</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -942,9 +942,9 @@
 | 106 | [Anton Medvedev](https://github.com/antonmedv) <sub>&#64;antonmedv</sub> | **3,143** | 2,976 | 41 | 87 | 9 |
 | 107 | [freezy](https://github.com/freezy) <sub>&#64;freezy</sub> | **3,133** | 2,787 | 335 | 7 | 3 |
 | 108 | [Pierre Carrier](https://github.com/pcarrier) <sub>&#64;pcarrier</sub> | **3,114** | 2,620 | 412 | 47 | 20 |
-| 109 | [Alexander Borsuk](https://github.com/biodranik) <sub>&#64;biodranik</sub> | **3,094** | 1,105 | 845 | 964 | 166 |
-| 110 | [Chris Burr](https://github.com/chrisburr) <sub>&#64;chrisburr</sub> | **3,067** | 2,100 | 573 | 202 | 91 |
-| 111 | [Salim B](https://github.com/salim-b) <sub>&#64;salim-b</sub> | **3,058** | 2,371 | 526 | 6 | 49 |
+| 109 | [Salim B](https://github.com/salim-b) <sub>&#64;salim-b</sub> | **3,108** | 2,420 | 526 | 6 | 50 |
+| 110 | [Alexander Borsuk](https://github.com/biodranik) <sub>&#64;biodranik</sub> | **3,094** | 1,105 | 845 | 964 | 166 |
+| 111 | [Chris Burr](https://github.com/chrisburr) <sub>&#64;chrisburr</sub> | **3,067** | 2,100 | 573 | 202 | 91 |
 | 112 | [Anton](https://github.com/antolu) <sub>&#64;antolu</sub> | **3,050** | 2,923 | 90 | 2 | 25 |
 | 113 | [Jonatan Männchen](https://github.com/maennchen) <sub>&#64;maennchen</sub> | **3,025** | 1,545 | 494 | 791 | 171 |
 | 114 | [Phil Schatzmann](https://github.com/pschatzmann) <sub>&#64;pschatzmann</sub> | **3,007** | 2,765 | 25 | 0 | 5 |
@@ -1368,8 +1368,8 @@
 | 516 | [Martin Carl Kopp](https://github.com/MacJoom) <sub>&#64;MacJoom</sub> | **512** | 376 | 66 | 51 | 2 |
 | 517 | [Fabio Berchtold](https://github.com/JamesClonk) <sub>&#64;JamesClonk</sub> | **506** | 478 | 16 | 0 | 0 |
 | 518 | [Stefano Cordio](https://github.com/scordio) <sub>&#64;scordio</sub> | **504** | 355 | 68 | 27 | 39 |
-| 519 | [David Buchmann](https://github.com/dbu) <sub>&#64;dbu</sub> | **500** | 344 | 73 | 70 | 8 |
-| 520 | [Raphaël Pinson](https://github.com/raphink) <sub>&#64;raphink</sub> | **497** | 458 | 27 | 3 | 0 |
+| 519 | [Raphaël Pinson](https://github.com/raphink) <sub>&#64;raphink</sub> | **501** | 461 | 28 | 3 | 0 |
+| 520 | [David Buchmann](https://github.com/dbu) <sub>&#64;dbu</sub> | **500** | 344 | 73 | 70 | 8 |
 | 521 | [Ralf Grubenmann](https://github.com/Panaetius) <sub>&#64;Panaetius</sub> | **493** | 311 | 126 | 33 | 21 |
 | 522 | [Tobie Langel](https://github.com/tobie) <sub>&#64;tobie</sub> | **482** | 217 | 201 | 21 | 39 |
 | 523 | [o7-machinehum](https://github.com/o7-machinehum) <sub>&#64;o7-machinehum</sub> | **478** | 453 | 11 | 1 | 2 |
@@ -1868,7 +1868,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Guillaume Lauzier](https://github.com/guillaumelauzier) <sub>&#64;guillaumelauzier</sub> | **8,559** | #3 |
+| 🥇 | [Guillaume Lauzier](https://github.com/guillaumelauzier) <sub>&#64;guillaumelauzier</sub> | **9,990** | #3 |
 | 🥈 | [Vojin Jovanovic](https://github.com/vjovanov) <sub>&#64;vjovanov</sub> | **4,170** | #11 |
 | 🥉 | [Fabian Affolter](https://github.com/fabaff) <sub>&#64;fabaff</sub> | **3,524** | #6 |
 | 4 | [PianoNic](https://github.com/PianoNic) <sub>&#64;PianoNic</sub> | **3,406** | #16 |
@@ -1893,7 +1893,7 @@
 | 5 | [Valentin Delaye](https://github.com/jonesbusy) <sub>&#64;jonesbusy</sub> | **1,963** | #22 |
 | 6 | [Moritz Hoffmann](https://github.com/antiguru) <sub>&#64;antiguru</sub> | **1,900** | #15 |
 | 7 | [Jens-Christian Fischer](https://github.com/jcfischer) <sub>&#64;jcfischer</sub> | **1,367** | #12 |
-| 8 | [Felix Fontein](https://github.com/felixfontein) <sub>&#64;felixfontein</sub> | **1,233** | #60 |
+| 8 | [Felix Fontein](https://github.com/felixfontein) <sub>&#64;felixfontein</sub> | **1,299** | #58 |
 | 9 | [Daniel Marbach](https://github.com/danielmarbach) <sub>&#64;danielmarbach</sub> | **1,223** | #76 |
 | 10 | [Martin Aeschlimann](https://github.com/aeschli) <sub>&#64;aeschli</sub> | **1,202** | #119 |
 
@@ -1904,7 +1904,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Guillaume Lauzier](https://github.com/guillaumelauzier) <sub>&#64;guillaumelauzier</sub> | **5,213** | #3 |
+| 🥇 | [Guillaume Lauzier](https://github.com/guillaumelauzier) <sub>&#64;guillaumelauzier</sub> | **7,419** | #3 |
 | 🥈 | [Jens-Christian Fischer](https://github.com/jcfischer) <sub>&#64;jcfischer</sub> | **3,207** | #12 |
 | 🥉 | [Enteee](https://github.com/Enteee) <sub>&#64;Enteee</sub> | **2,972** | #25 |
 | 4 | [PianoNic](https://github.com/PianoNic) <sub>&#64;PianoNic</sub> | **2,960** | #16 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,380 of 2,490 discovered developers (1,110 awaiting measurement).
+- **Measured:** 1,380 of 2,500 discovered developers (1,120 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

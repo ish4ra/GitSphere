@@ -764,6 +764,15 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/danieleguido"><img src="https://avatars.githubusercontent.com/u/1181642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieleguido"><b>Daniele Guido</b></a><br><sub>&#64;danieleguido · 55 followers</sub></td>
+<td align="right"><b>779</b></td>
+<td align="right">496</td>
+<td align="right">184</td>
+<td align="right">27</td>
+<td align="right">71</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/hafidhbakarjuma"><img src="https://avatars.githubusercontent.com/u/148118417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hafidhbakarjuma"><b>Hafidh Bakari Juma</b></a><br><sub>&#64;hafidhbakarjuma · 2 followers</sub></td>
 <td align="right"><b>777</b></td>
 <td align="right">772</td>
@@ -772,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/daragok"><img src="https://avatars.githubusercontent.com/u/14967391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daragok"><b>Sergei Grachev</b></a><br><sub>&#64;daragok · 3 followers</sub></td>
 <td align="right"><b>773</b></td>
 <td align="right">751</td>
@@ -781,7 +790,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/sgrimee"><img src="https://avatars.githubusercontent.com/u/215011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgrimee"><b>Sam Grimee - LX2SG</b></a><br><sub>&#64;sgrimee · 26 followers</sub></td>
 <td align="right"><b>761</b></td>
 <td align="right">702</td>
@@ -790,7 +799,7 @@
 <td align="right">27</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/255kb"><img src="https://avatars.githubusercontent.com/u/7489814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/255kb"><b>Guillaume</b></a><br><sub>&#64;255kb · 396 followers</sub></td>
 <td align="right"><b>754</b></td>
 <td align="right">509</td>
@@ -799,7 +808,7 @@
 <td align="right">30</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/thdurante"><img src="https://avatars.githubusercontent.com/u/6700642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thdurante"><b>Thiago Durante</b></a><br><sub>&#64;thdurante · 24 followers</sub></td>
 <td align="right"><b>748</b></td>
 <td align="right">656</td>
@@ -808,7 +817,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/andrudebaran7"><img src="https://avatars.githubusercontent.com/u/282543117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrudebaran7"><b>Sergio Duarte</b></a><br><sub>&#64;andrudebaran7 · 0 followers</sub></td>
 <td align="right"><b>741</b></td>
 <td align="right">721</td>
@@ -817,22 +826,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Ledsav"><img src="https://avatars.githubusercontent.com/u/82059014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ledsav"><b>Alberto Valdes Rey</b></a><br><sub>&#64;Ledsav · 5 followers</sub></td>
 <td align="right"><b>706</b></td>
 <td align="right">684</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/danieleguido"><img src="https://avatars.githubusercontent.com/u/1181642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieleguido"><b>Daniele Guido</b></a><br><sub>&#64;danieleguido · 55 followers</sub></td>
-<td align="right"><b>706</b></td>
-<td align="right">454</td>
-<td align="right">172</td>
-<td align="right">10</td>
-<td align="right">69</td>
 </tr>
 <tr>
 <td align="right">91</td>

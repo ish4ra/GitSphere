@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56 · 2,086 followers</sub></td>
+<td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56 · 2,098 followers</sub></td>
 <td align="right"><b>13,143</b></td>
 <td align="right">9,408</td>
 <td align="right">2,019</td>
@@ -1030,8 +1030,8 @@
 | 194 | [zakirashirli](https://github.com/zakirashirli) <sub>&#64;zakirashirli</sub> | **231** | 189 | 22 | 1 | 0 |
 | 195 | [Chingiz Mammadov](https://github.com/chz) <sub>&#64;chz</sub> | **230** | 208 | 7 | 0 | 6 |
 | 196 | [Davud Mehdiyev](https://github.com/codeurient) <sub>&#64;codeurient</sub> | **229** | 222 | 0 | 0 | 0 |
-| 197 | [Şölə Həşimova](https://github.com/sholeheshimova) <sub>&#64;sholeheshimova</sub> | **226** | 150 | 60 | 0 | 0 |
-| 198 | [Rahim Süleymanov](https://github.com/Rahim12345) <sub>&#64;Rahim12345</sub> | **225** | 224 | 0 | 0 | 0 |
+| 197 | [Rahim Süleymanov](https://github.com/Rahim12345) <sub>&#64;Rahim12345</sub> | **227** | 226 | 0 | 0 | 0 |
+| 198 | [Şölə Həşimova](https://github.com/sholeheshimova) <sub>&#64;sholeheshimova</sub> | **226** | 150 | 60 | 0 | 0 |
 | 199 | [Tural Zamanlı](https://github.com/Dicapso) <sub>&#64;Dicapso</sub> | **224** | 176 | 0 | 0 | 0 |
 | 200 | [Anar](https://github.com/AP0me) <sub>&#64;AP0me</sub> | **223** | 215 | 0 | 0 | 0 |
 | 201 | [Nesir Resulzade](https://github.com/nesirresulzade) <sub>&#64;nesirresulzade</sub> | **223** | 180 | 24 | 0 | 0 |
@@ -1443,18 +1443,18 @@
 | 591 | [Suleyman Suleymanzade](https://github.com/SuleymanSuleymanzade) <sub>&#64;SuleymanSuleymanzade</sub> | **32** | 21 | 7 | 0 | 2 |
 | 592 | [Zeynal](https://github.com/zeynallow) <sub>&#64;zeynallow</sub> | **32** | 20 | 2 | 0 | 2 |
 | 593 | [Rapperagaus](https://github.com/bshseymur123) <sub>&#64;bshseymur123</sub> | **32** | 18 | 0 | 0 | 1 |
-| 594 | [Ali](https://github.com/AliShamil) <sub>&#64;AliShamil</sub> | **31** | 31 | 0 | 0 | 0 |
-| 595 | [Azer Dunyamaliyev](https://github.com/Azer-Dunyamaliyev) <sub>&#64;Azer-Dunyamaliyev</sub> | **31** | 31 | 0 | 0 | 0 |
-| 596 | [UlviParviz](https://github.com/UlviParviz) <sub>&#64;UlviParviz</sub> | **31** | 25 | 0 | 0 | 0 |
-| 597 | [Nəzrin Quliyeva](https://github.com/NazrenG) <sub>&#64;NazrenG</sub> | **31** | 25 | 4 | 0 | 0 |
-| 598 | [Nijat Jafarov](https://github.com/nijatjafarov) <sub>&#64;nijatjafarov</sub> | **31** | 24 | 0 | 0 | 0 |
-| 599 | [Nargis Nusalova](https://github.com/nusalovanargis) <sub>&#64;nusalovanargis</sub> | **31** | 20 | 9 | 0 | 0 |
-| 600 | [Siruz Mammadli](https://github.com/SiruzMammadli) <sub>&#64;SiruzMammadli</sub> | **30** | 27 | 0 | 0 | 0 |
-| 601 | [Shahin Quliyev](https://github.com/sahin4367) <sub>&#64;sahin4367</sub> | **30** | 24 | 0 | 0 | 0 |
-| 602 | [sajad salehzadeh](https://github.com/ssszmath) <sub>&#64;ssszmath</sub> | **30** | 23 | 0 | 0 | 0 |
-| 603 | [Aynur Meherremova](https://github.com/Aynur7706) <sub>&#64;Aynur7706</sub> | **30** | 16 | 1 | 0 | 0 |
-| 604 | [Zeynalova Xedice](https://github.com/xedicezeynalova) <sub>&#64;xedicezeynalova</sub> | **30** | 14 | 0 | 0 | 0 |
-| 605 | [Soltan Huseynov](https://github.com/SoltanHuseynov) <sub>&#64;SoltanHuseynov</sub> | **30** | 6 | 0 | 0 | 0 |
+| 594 | [Azer Dunyamaliyev](https://github.com/Azer-Dunyamaliyev) <sub>&#64;Azer-Dunyamaliyev</sub> | **31** | 31 | 0 | 0 | 0 |
+| 595 | [UlviParviz](https://github.com/UlviParviz) <sub>&#64;UlviParviz</sub> | **31** | 25 | 0 | 0 | 0 |
+| 596 | [Nəzrin Quliyeva](https://github.com/NazrenG) <sub>&#64;NazrenG</sub> | **31** | 25 | 4 | 0 | 0 |
+| 597 | [Nijat Jafarov](https://github.com/nijatjafarov) <sub>&#64;nijatjafarov</sub> | **31** | 24 | 0 | 0 | 0 |
+| 598 | [Nargis Nusalova](https://github.com/nusalovanargis) <sub>&#64;nusalovanargis</sub> | **31** | 20 | 9 | 0 | 0 |
+| 599 | [Siruz Mammadli](https://github.com/SiruzMammadli) <sub>&#64;SiruzMammadli</sub> | **30** | 27 | 0 | 0 | 0 |
+| 600 | [Shahin Quliyev](https://github.com/sahin4367) <sub>&#64;sahin4367</sub> | **30** | 24 | 0 | 0 | 0 |
+| 601 | [sajad salehzadeh](https://github.com/ssszmath) <sub>&#64;ssszmath</sub> | **30** | 23 | 0 | 0 | 0 |
+| 602 | [Aynur Meherremova](https://github.com/Aynur7706) <sub>&#64;Aynur7706</sub> | **30** | 16 | 1 | 0 | 0 |
+| 603 | [Zeynalova Xedice](https://github.com/xedicezeynalova) <sub>&#64;xedicezeynalova</sub> | **30** | 14 | 0 | 0 | 0 |
+| 604 | [Soltan Huseynov](https://github.com/SoltanHuseynov) <sub>&#64;SoltanHuseynov</sub> | **30** | 6 | 0 | 0 | 0 |
+| 605 | [Ali](https://github.com/AliShamil) <sub>&#64;AliShamil</sub> | **29** | 29 | 0 | 0 | 0 |
 | 606 | [Ulvi](https://github.com/ulvieyvazov) <sub>&#64;ulvieyvazov</sub> | **29** | 28 | 0 | 0 | 0 |
 | 607 | [Mikayil Yusubov](https://github.com/MikaYusub) <sub>&#64;MikaYusub</sub> | **29** | 27 | 1 | 0 | 0 |
 | 608 | [Mahammad Azimzada](https://github.com/MrAzimzadeh) <sub>&#64;MrAzimzadeh</sub> | **29** | 25 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,313 of 2,489 discovered developers (1,176 awaiting measurement).
+- **Measured:** 1,313 of 2,500 discovered developers (1,187 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 89 of 185 in round 1.

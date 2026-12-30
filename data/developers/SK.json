@@ -442,7 +442,7 @@
   {"rank":433,"id":"MDQ6VXNlcjQyODY4OTc4","login":"WizzardSK","name":null,"url":"https://github.com/WizzardSK","avatarUrl":"https://avatars.githubusercontent.com/u/42868978?s=80&v=4","followers":22,"publicRepos":473,"location":"Bratislava, Slovakia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":434,"id":"MDQ6VXNlcjk1MDA5Njc=","login":"jvalentik","name":"Johny","url":"https://github.com/jvalentik","avatarUrl":"https://avatars.githubusercontent.com/u/9500967?s=80&v=4","followers":22,"publicRepos":155,"location":"Slovakia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":435,"id":"MDQ6VXNlcjM2NjAwMzA=","login":"luckylooke","name":"Ctibor Laky","url":"https://github.com/luckylooke","avatarUrl":"https://avatars.githubusercontent.com/u/3660030?s=80&v=4","followers":22,"publicRepos":69,"location":"Bratislava","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
-  {"rank":436,"id":"MDQ6VXNlcjE2Mzc0NzMy","login":"TheMartes","name":"Matej Bunček","url":"https://github.com/TheMartes","avatarUrl":"https://avatars.githubusercontent.com/u/16374732?s=80&v=4","followers":22,"publicRepos":65,"location":"Slovakia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":436,"id":"MDQ6VXNlcjE2Mzc0NzMy","login":"TheMartes","name":"Matej Bunček","url":"https://github.com/TheMartes","avatarUrl":"https://avatars.githubusercontent.com/u/16374732?s=80&v=4","followers":22,"publicRepos":65,"location":"Slovakia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":437,"id":"MDQ6VXNlcjExNjcwMw==","login":"lacop","name":"Laco Pápay","url":"https://github.com/lacop","avatarUrl":"https://avatars.githubusercontent.com/u/116703?s=80&v=4","followers":22,"publicRepos":55,"location":"Slovakia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":438,"id":"MDQ6VXNlcjI5NjIyNDM=","login":"GeorgePanaretos","name":"George Panaretos","url":"https://github.com/GeorgePanaretos","avatarUrl":"https://avatars.githubusercontent.com/u/2962243?s=80&v=4","followers":22,"publicRepos":51,"location":"Bratislava, Slovakia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
   {"rank":439,"id":"MDQ6VXNlcjcyNjk5Nzk5","login":"ProtectorRTD","name":"Yehor Oliinyk","url":"https://github.com/ProtectorRTD","avatarUrl":"https://avatars.githubusercontent.com/u/72699799?s=80&v=4","followers":22,"publicRepos":50,"location":"Bratislava, Slovakia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjk2MjU0Mzc=","login":"CarnageMarkus","name":"Marek","url":"https://github.com/CarnageMarkus","avatarUrl":"https://avatars.githubusercontent.com/u/9625437?s=80&v=4","followers":9,"publicRepos":23,"location":"Slovakia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":1000,"id":"MDQ6VXNlcjE4NjQxNDQ=","login":"MatusT","name":"Matus Talcik","url":"https://github.com/MatusT","avatarUrl":"https://avatars.githubusercontent.com/u/1864144?s=80&v=4","followers":9,"publicRepos":23,"location":"Bratislava","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "789ee57d1fa57407",
-"updatedAt": "2026-12-30T17:57:53.550Z",
+"contentHash": "bf9d3d2f3b937a77",
+"updatedAt": "2026-12-30T18:41:38.344Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T17:57:53.550Z"
+"generatedAt": "2026-12-30T18:41:38.344Z"
 }

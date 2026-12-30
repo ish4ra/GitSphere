@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/07gitgp01"><img src="https://avatars.githubusercontent.com/u/121047534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/07gitgp01"><b>W.Paulin GUIGMA</b></a><br><sub>&#64;07gitgp01</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">21</td>
+<td align="right">23</td>
 <td><sub>BURKINA FASO/OUAGADOUGOU</sub></td>
 </tr>
 <tr>

@@ -752,7 +752,7 @@
 | 118 | [Hein Ko Zin](https://github.com/HeinKoZin) <sub>&#64;HeinKoZin</sub> | **53** | 78 | <sub>Myanmar</sub> |
 | 119 | [Ye Htun (hENRY)](https://github.com/yehtunaung) <sub>&#64;yehtunaung</sub> | **52** | 39 | <sub>Yangon</sub> |
 | 120 | [Win Ko Ko](https://github.com/WinKoKo91) <sub>&#64;WinKoKo91</sub> | **52** | 35 | <sub>Yangon</sub> |
-| 121 | [Phone Wint Tun](https://github.com/phonewinttun-dev) <sub>&#64;phonewinttun-dev</sub> | **51** | 68 | <sub>Yangon</sub> |
+| 121 | [Phone Wint Tun](https://github.com/phonewinttun-dev) <sub>&#64;phonewinttun-dev</sub> | **51** | 71 | <sub>Yangon</sub> |
 | 122 | [Aung Pyae Sone](https://github.com/Aung-Pyae-Sone8) <sub>&#64;Aung-Pyae-Sone8</sub> | **51** | 43 | <sub>Taunggyi</sub> |
 | 123 | [Than Myo Htet](https://github.com/YoutLone) <sub>&#64;YoutLone</sub> | **50** | 67 | <sub>Yangon, Myanmar</sub> |
 | 124 | [Kaung Zin Hein](https://github.com/K4UNG) <sub>&#64;K4UNG</sub> | **50** | 46 | <sub>Mandalay, Myanmar</sub> |

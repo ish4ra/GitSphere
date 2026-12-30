@@ -948,7 +948,7 @@
 | 112 | [Jan Milenkov](https://github.com/jan-milenkov) <sub>&#64;jan-milenkov</sub> | **1,175** | 174 | 122 | 781 | 96 |
 | 113 | [Petur Subev](https://github.com/subev) <sub>&#64;subev</sub> | **1,169** | 1,108 | 34 | 0 | 1 |
 | 114 | [Angel Penchev](https://github.com/angel-penchev) <sub>&#64;angel-penchev</sub> | **1,169** | 935 | 188 | 1 | 38 |
-| 115 | [Alexander Dimitrov](https://github.com/xavortm) <sub>&#64;xavortm</sub> | **1,149** | 1,033 | 106 | 1 | 1 |
+| 115 | [Alexander Dimitrov](https://github.com/xavortm) <sub>&#64;xavortm</sub> | **1,145** | 1,028 | 108 | 1 | 1 |
 | 116 | [Andre Vasconcelos](https://github.com/avasconcelos114) <sub>&#64;avasconcelos114</sub> | **1,139** | 223 | 353 | 557 | 6 |
 | 117 | [Valentin Kirilov](https://github.com/valkirilov) <sub>&#64;valkirilov</sub> | **1,130** | 321 | 246 | 554 | 4 |
 | 118 | [bojidaryovchev](https://github.com/bojidaryovchev) <sub>&#64;bojidaryovchev</sub> | **1,125** | 1,082 | 11 | 0 | 0 |
@@ -1220,9 +1220,9 @@
 | 376 | [Eleonora Kuteva](https://github.com/eleonorakuteva) <sub>&#64;eleonorakuteva</sub> | **242** | 170 | 28 | 2 | 13 |
 | 377 | [Todor Andonov](https://github.com/todor-a) <sub>&#64;todor-a</sub> | **239** | 95 | 72 | 25 | 39 |
 | 378 | [Boris Vassilev](https://github.com/BorisVassilev1) <sub>&#64;BorisVassilev1</sub> | **237** | 232 | 1 | 0 | 1 |
-| 379 | [Dimitar Andreev](https://github.com/D-Andreev) <sub>&#64;D-Andreev</sub> | **236** | 150 | 43 | 1 | 34 |
-| 380 | [Todor Balabanov](https://github.com/TodorBalabanov) <sub>&#64;TodorBalabanov</sub> | **234** | 232 | 0 | 0 | 0 |
-| 381 | [Sokratis Fotkatzikis](https://github.com/sokratis12GR) <sub>&#64;sokratis12GR</sub> | **233** | 233 | 0 | 0 | 0 |
+| 379 | [Sokratis Fotkatzikis](https://github.com/sokratis12GR) <sub>&#64;sokratis12GR</sub> | **236** | 236 | 0 | 0 | 0 |
+| 380 | [Dimitar Andreev](https://github.com/D-Andreev) <sub>&#64;D-Andreev</sub> | **236** | 150 | 43 | 1 | 34 |
+| 381 | [Todor Balabanov](https://github.com/TodorBalabanov) <sub>&#64;TodorBalabanov</sub> | **234** | 232 | 0 | 0 | 0 |
 | 382 | [Kaloyan Anastasov](https://github.com/Flychuban) <sub>&#64;Flychuban</sub> | **233** | 208 | 23 | 0 | 0 |
 | 383 | [Vladimir Savchenko](https://github.com/vlast3k) <sub>&#64;vlast3k</sub> | **232** | 150 | 31 | 7 | 25 |
 | 384 | [Alexander](https://github.com/alexprimak24) <sub>&#64;alexprimak24</sub> | **231** | 191 | 16 | 0 | 0 |
@@ -1358,9 +1358,9 @@
 | 506 | [Todor Mitev](https://github.com/siper92) <sub>&#64;siper92</sub> | **139** | 135 | 0 | 0 | 0 |
 | 507 | [Georgi Atanasov](https://github.com/nigosto) <sub>&#64;nigosto</sub> | **139** | 131 | 0 | 0 | 0 |
 | 508 | [Stanimir Bonev](https://github.com/bonev-st) <sub>&#64;bonev-st</sub> | **139** | 118 | 5 | 0 | 1 |
-| 509 | [Kiril Kaloyanov](https://github.com/KirilKaloyanov) <sub>&#64;KirilKaloyanov</sub> | **139** | 83 | 31 | 1 | 20 |
-| 510 | [Yavor Radulov](https://github.com/raduloov) <sub>&#64;raduloov</sub> | **138** | 131 | 0 | 0 | 0 |
-| 511 | [Hristo Anastasov](https://github.com/hanastasov) <sub>&#64;hanastasov</sub> | **138** | 87 | 16 | 24 | 11 |
+| 509 | [Hristo Anastasov](https://github.com/hanastasov) <sub>&#64;hanastasov</sub> | **139** | 89 | 17 | 22 | 11 |
+| 510 | [Kiril Kaloyanov](https://github.com/KirilKaloyanov) <sub>&#64;KirilKaloyanov</sub> | **139** | 83 | 31 | 1 | 20 |
+| 511 | [Yavor Radulov](https://github.com/raduloov) <sub>&#64;raduloov</sub> | **138** | 131 | 0 | 0 | 0 |
 | 512 | [Georgi Angelov](https://github.com/Gogo200202) <sub>&#64;Gogo200202</sub> | **137** | 122 | 7 | 0 | 0 |
 | 513 | [Adam Ayash](https://github.com/AdamAyash) <sub>&#64;AdamAyash</sub> | **137** | 103 | 10 | 6 | 2 |
 | 514 | [Viktor Kolev](https://github.com/viksuper555) <sub>&#64;viksuper555</sub> | **137** | 75 | 37 | 2 | 19 |

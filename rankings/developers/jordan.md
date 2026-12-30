@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Mohammed-jalamneh"><img src="https://avatars.githubusercontent.com/u/234012929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-jalamneh"><b>Mohammed jalamneh</b></a><br><sub>&#64;Mohammed-jalamneh</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">11</td>
 <td><sub>Irbid , Jordan</sub></td>
 </tr>

@@ -324,10 +324,10 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/Chesterkxng"><img src="https://avatars.githubusercontent.com/u/98062548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chesterkxng"><b>Chesterkxng</b></a><br><sub>&#64;Chesterkxng · 101 followers</sub></td>
-<td align="right"><b>601</b></td>
-<td align="right">525</td>
+<td align="right"><b>611</b></td>
+<td align="right">533</td>
 <td align="right">28</td>
-<td align="right">47</td>
+<td align="right">49</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1888,7 +1888,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Houssene Dao](https://github.com/houssenedao) <sub>&#64;houssenedao</sub> | **153** | #13 |
 | 🥈 | [Hassane Dao](https://github.com/daohassane) <sub>&#64;daohassane</sub> | **131** | #10 |
-| 🥉 | [Chesterkxng](https://github.com/Chesterkxng) <sub>&#64;Chesterkxng</sub> | **47** | #34 |
+| 🥉 | [Chesterkxng](https://github.com/Chesterkxng) <sub>&#64;Chesterkxng</sub> | **49** | #34 |
 | 4 | [Josue Kouassi](https://github.com/Joshua1268) <sub>&#64;Joshua1268</sub> | **38** | #152 |
 | 5 | [Aboubakar Sidik Faha](https://github.com/sidikfaha) <sub>&#64;sidikfaha</sub> | **29** | #71 |
 | 6 | [Abou Koné](https://github.com/devakone) <sub>&#64;devakone</sub> | **25** | #55 |

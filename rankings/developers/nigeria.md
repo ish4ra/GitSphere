@@ -893,11 +893,11 @@
 | 251 | [Babatunde Onasanya](https://github.com/rammyblog) <sub>&#64;rammyblog</sub> | **173** | 116 | <sub>Nigeria</sub> |
 | 252 | [Usman Suleiman Babakolo](https://github.com/usmansbk) <sub>&#64;usmansbk</sub> | **173** | 78 | <sub>Kaduna, Nigeria</sub> |
 | 253 | [Abdulkadir Usman](https://github.com/softClaws) <sub>&#64;softClaws</sub> | **173** | 35 | <sub>Jos, Nigeria</sub> |
-| 254 | [kehinde](https://github.com/kehindeBankole) <sub>&#64;kehindeBankole</sub> | **172** | 312 | <sub>lagos</sub> |
-| 255 | [Haruna Alvin](https://github.com/HarunaDev) <sub>&#64;HarunaDev</sub> | **172** | 96 | <sub>Lagos, Nigeria</sub> |
-| 256 | [Perfection Loveday](https://github.com/opensaucerer) <sub>&#64;opensaucerer</sub> | **172** | 85 | <sub>Nigeria</sub> |
-| 257 | [Asuwe Richard Wuese](https://github.com/AsuweRich) <sub>&#64;AsuweRich</sub> | **172** | 37 | <sub>Nigeria</sub> |
-| 258 | [Yazeed Lawal](https://github.com/morikee) <sub>&#64;morikee</sub> | **172** | 1 | <sub>Kaduna</sub> |
+| 254 | [Haruna Alvin](https://github.com/HarunaDev) <sub>&#64;HarunaDev</sub> | **172** | 96 | <sub>Lagos, Nigeria</sub> |
+| 255 | [Perfection Loveday](https://github.com/opensaucerer) <sub>&#64;opensaucerer</sub> | **172** | 85 | <sub>Nigeria</sub> |
+| 256 | [Asuwe Richard Wuese](https://github.com/AsuweRich) <sub>&#64;AsuweRich</sub> | **172** | 37 | <sub>Nigeria</sub> |
+| 257 | [Yazeed Lawal](https://github.com/morikee) <sub>&#64;morikee</sub> | **172** | 1 | <sub>Kaduna</sub> |
+| 258 | [kehinde](https://github.com/kehindeBankole) <sub>&#64;kehindeBankole</sub> | **171** | 312 | <sub>lagos</sub> |
 | 259 | [Mary Olawoyin](https://github.com/Mariaberyl) <sub>&#64;Mariaberyl</sub> | **171** | 16 | <sub>Nigeria, Ibadan</sub> |
 | 260 | [Ajanaku Segbeyon Moses](https://github.com/Ajanaku1-2) <sub>&#64;Ajanaku1-2</sub> | **171** | 5 | <sub>Lagos state.Nigeria</sub> |
 | 261 | [Nass Smith](https://github.com/Nssasmith) <sub>&#64;Nssasmith</sub> | **171** | 5 | <sub>No41 basin road, ilorin, kwara…</sub> |
@@ -905,15 +905,15 @@
 | 263 | [ICDF Academy](https://github.com/icdfa) <sub>&#64;icdfa</sub> | **170** | 54 | <sub>Nigeria</sub> |
 | 264 | [Omoruyi Osemwegie](https://github.com/RuyiOne) <sub>&#64;RuyiOne</sub> | **170** | 10 | <sub>Lagos</sub> |
 | 265 | [Daniel U. Achilihu](https://github.com/Achilihudaniel07) <sub>&#64;Achilihudaniel07</sub> | **169** | 65 | <sub>Abuja</sub> |
-| 266 | [Israel Ogunniyi](https://github.com/OnlyOneIsrael) <sub>&#64;OnlyOneIsrael</sub> | **169** | 1 | <sub>Nigeria</sub> |
-| 267 | [Samuel Ogboye](https://github.com/samuelogboye) <sub>&#64;samuelogboye</sub> | **168** | 129 | <sub>Nigeria</sub> |
-| 268 | [Taiwo Francis](https://github.com/Francis1104Ol) <sub>&#64;Francis1104Ol</sub> | **168** | 47 | <sub>Nigeria</sub> |
-| 269 | [Abasifreke Ekwere](https://github.com/KingAbesh) <sub>&#64;KingAbesh</sub> | **168** | 37 | <sub>Lagos, Nigeria.</sub> |
+| 266 | [Abasifreke Ekwere](https://github.com/KingAbesh) <sub>&#64;KingAbesh</sub> | **169** | 37 | <sub>Lagos, Nigeria.</sub> |
+| 267 | [Israel Ogunniyi](https://github.com/OnlyOneIsrael) <sub>&#64;OnlyOneIsrael</sub> | **169** | 1 | <sub>Nigeria</sub> |
+| 268 | [Samuel Ogboye](https://github.com/samuelogboye) <sub>&#64;samuelogboye</sub> | **168** | 129 | <sub>Nigeria</sub> |
+| 269 | [Taiwo Francis](https://github.com/Francis1104Ol) <sub>&#64;Francis1104Ol</sub> | **168** | 47 | <sub>Nigeria</sub> |
 | 270 | [Bamidele Adefolaju](https://github.com/Lexxyla) <sub>&#64;Lexxyla</sub> | **168** | 25 | <sub>Lagos, Nigeria</sub> |
 | 271 | [GODSWILL C ENYIOHA](https://github.com/mortallkombat) <sub>&#64;mortallkombat</sub> | **168** | 0 | <sub>Nigeria</sub> |
 | 272 | [Michael Victor](https://github.com/Yourmix0x) <sub>&#64;Yourmix0x</sub> | **167** | 86 | <sub>Nigeria</sub> |
 | 273 | [ABASIUBONG ESINWO](https://github.com/codewithesinwo) <sub>&#64;codewithesinwo</sub> | **167** | 14 | <sub>NIGERIA</sub> |
-| 274 | [Akinola Femi](https://github.com/Famzy077) <sub>&#64;Famzy077</sub> | **165** | 69 | <sub>Lagos, Nigeria</sub> |
+| 274 | [Akinola Femi](https://github.com/Famzy077) <sub>&#64;Famzy077</sub> | **166** | 69 | <sub>Lagos, Nigeria</sub> |
 | 275 | [Abdulmalik Muhammad](https://github.com/codeships) <sub>&#64;codeships</sub> | **164** | 145 | <sub>Nigeria</sub> |
 | 276 | [Precious Imoniakemu](https://github.com/preciousimo) <sub>&#64;preciousimo</sub> | **164** | 73 | <sub>Lagos, Nigeria</sub> |
 | 277 | [GIGO](https://github.com/gospelin) <sub>&#64;gospelin</sub> | **164** | 32 | <sub>Aba, Abia State, Nigeria.</sub> |
@@ -1655,7 +1655,7 @@
 | 997 | [King Chizom](https://github.com/chizom) <sub>&#64;chizom</sub> | **78** | 19 | <sub>Nigeria</sub> |
 | 998 | [Olawale Malomo](https://github.com/kingstuffy) <sub>&#64;kingstuffy</sub> | **78** | 16 | <sub>Nigeria</sub> |
 | 999 | [Anne](https://github.com/Anne-212) <sub>&#64;Anne-212</sub> | **78** | 0 | <sub>Lagos, Nigeria</sub> |
-| 1000 | [Efosa](https://github.com/eoeefosa) <sub>&#64;eoeefosa</sub> | **77** | 134 | <sub>Edo State, Nigeria</sub> |
+| 1000 | [Anyamah Ndidi Edwin](https://github.com/AnyamahNdidi) <sub>&#64;AnyamahNdidi</sub> | **77** | 178 | <sub>Lagos, Nigeria</sub> |
 
 </details>
 
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Lagos | 357 | ████████ | #1 <a href="https://github.com/OnyedikaBenjamin">&#64;OnyedikaBenjamin</a> |
+| Lagos | 358 | ████████ | #1 <a href="https://github.com/OnyedikaBenjamin">&#64;OnyedikaBenjamin</a> |
 | Abuja | 49 | █▏ | #9 <a href="https://github.com/BolajiAyodeji">&#64;BolajiAyodeji</a> |
 | Lagos Nigeria | 30 | ▋ | #27 <a href="https://github.com/obinnadaniel">&#64;obinnadaniel</a> |
 | Port Harcourt | 13 | ▎ | #16 <a href="https://github.com/BrightDaniel">&#64;BrightDaniel</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Mansadiallo"><img src="https://avatars.githubusercontent.com/u/281446028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mansadiallo"><b>EcoVigil</b></a><br><sub>&#64;Mansadiallo · 1 followers</sub></td>
+<td><a href="https://github.com/Mansadiallo"><img src="https://avatars.githubusercontent.com/u/281446028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mansadiallo"><b>EcoVigil</b></a><br><sub>&#64;Mansadiallo · 2 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">83</td>
 <td align="right">0</td>

@@ -1012,8 +1012,8 @@
 | 176 | [Utharn Buranasaksee](https://github.com/utarn) <sub>&#64;utarn</sub> | **892** | 592 | 48 | 0 | 213 |
 | 177 | [Kowit C.](https://github.com/kowito) <sub>&#64;kowito</sub> | **890** | 859 | 20 | 0 | 0 |
 | 178 | [Apinan Woratrakun](https://github.com/iamapinan) <sub>&#64;iamapinan</sub> | **888** | 857 | 15 | 0 | 1 |
-| 179 | [Anatolii Kosorukov](https://github.com/rustkas) <sub>&#64;rustkas</sub> | **887** | 848 | 5 | 0 | 2 |
-| 180 | [&#39;ELL](https://github.com/ellipszist) <sub>&#64;ellipszist</sub> | **887** | 547 | 0 | 0 | 287 |
+| 179 | [&#39;ELL](https://github.com/ellipszist) <sub>&#64;ellipszist</sub> | **888** | 547 | 0 | 0 | 287 |
+| 180 | [Anatolii Kosorukov](https://github.com/rustkas) <sub>&#64;rustkas</sub> | **887** | 848 | 5 | 0 | 2 |
 | 181 | [Yacine Petitprez](https://github.com/anykeyh) <sub>&#64;anykeyh</sub> | **883** | 797 | 43 | 33 | 5 |
 | 182 | [NyiNyiMyo](https://github.com/NyiNyiMyo) <sub>&#64;NyiNyiMyo</sub> | **882** | 781 | 1 | 0 | 0 |
 | 183 | [Chaiyong Ragkhitwetsagul](https://github.com/cragkhit) <sub>&#64;cragkhit</sub> | **882** | 685 | 87 | 7 | 13 |

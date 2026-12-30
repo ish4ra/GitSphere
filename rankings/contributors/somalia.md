@@ -1267,7 +1267,7 @@
 | 423 | [Eng ismail abdulkadir](https://github.com/engismailabdulkadir) <sub>&#64;engismailabdulkadir</sub> | **24** | 14 | 1 | 0 | 0 |
 | 424 | [Fuad Abdikarin Maalin](https://github.com/FuadAbdikarin) <sub>&#64;FuadAbdikarin</sub> | **24** | 14 | 0 | 0 | 0 |
 | 425 | [Abdikani Mohamud Nor](https://github.com/Abdikani98) <sub>&#64;Abdikani98</sub> | **24** | 13 | 0 | 0 | 0 |
-| 426 | [Abdullah Ugaz](https://github.com/Abdullahugaz) <sub>&#64;Abdullahugaz</sub> | **23** | 18 | 4 | 0 | 0 |
+| 426 | [Abdullah Ugaz](https://github.com/Abdullahugaz) <sub>&#64;Abdullahugaz</sub> | **23** | 19 | 4 | 0 | 0 |
 | 427 | [Mohamed Abaadir](https://github.com/MohamedAbadirDev) <sub>&#64;MohamedAbadirDev</sub> | **23** | 18 | 0 | 0 | 0 |
 | 428 | [Eng-Samawade](https://github.com/abdirahmandaad10-dev) <sub>&#64;abdirahmandaad10-dev</sub> | **23** | 18 | 0 | 0 | 0 |
 | 429 | [Ikhlas Omer](https://github.com/ikhlasomar2025-tech) <sub>&#64;ikhlasomar2025-tech</sub> | **23** | 18 | 0 | 0 | 0 |

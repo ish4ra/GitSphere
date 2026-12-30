@@ -134,15 +134,6 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/aaleksandraa"><img src="https://avatars.githubusercontent.com/u/80002040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaleksandraa"><b>Aleksandra Davidovic</b></a><br><sub>&#64;aaleksandraa · 0 followers</sub></td>
-<td align="right"><b>1,633</b></td>
-<td align="right">1,604</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/DEntis-T"><img src="https://avatars.githubusercontent.com/u/78434481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEntis-T"><b>Tractus Corticospinalis</b></a><br><sub>&#64;DEntis-T · 21 followers</sub></td>
 <td align="right"><b>1,622</b></td>
 <td align="right">1,587</td>
@@ -151,7 +142,7 @@
 <td align="right">27</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/we-do-care-global"><img src="https://avatars.githubusercontent.com/u/311934314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/we-do-care-global"><b>We Do Care Global (pre production build)</b></a><br><sub>&#64;we-do-care-global · 0 followers</sub></td>
 <td align="right"><b>1,614</b></td>
 <td align="right">1,381</td>
@@ -160,7 +151,7 @@
 <td align="right">22</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/muhamed-didovic"><img src="https://avatars.githubusercontent.com/u/3872717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhamed-didovic"><b>Muhamed</b></a><br><sub>&#64;muhamed-didovic · 53 followers</sub></td>
 <td align="right"><b>1,613</b></td>
 <td align="right">1,599</td>
@@ -169,7 +160,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/Mirza404"><img src="https://avatars.githubusercontent.com/u/125368344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mirza404"><b>Mirza Abdulahovic</b></a><br><sub>&#64;Mirza404 · 8 followers</sub></td>
 <td align="right"><b>1,596</b></td>
 <td align="right">1,472</td>
@@ -178,12 +169,21 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/beganovich"><img src="https://avatars.githubusercontent.com/u/13711415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beganovich"><b>Benjamin Beganović</b></a><br><sub>&#64;beganovich · 48 followers</sub></td>
 <td align="right"><b>1,551</b></td>
 <td align="right">977</td>
 <td align="right">172</td>
 <td align="right">400</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/aaleksandraa"><img src="https://avatars.githubusercontent.com/u/80002040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaleksandraa"><b>Aleksandra Davidovic</b></a><br><sub>&#64;aaleksandraa · 0 followers</sub></td>
+<td align="right"><b>1,479</b></td>
+<td align="right">1,450</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Denis Badurina](https://github.com/enisdenjo) <sub>&#64;enisdenjo</sub> | **413** | #22 |
-| 🥈 | [Benjamin Beganović](https://github.com/beganovich) <sub>&#64;beganovich</sub> | **400** | #18 |
+| 🥈 | [Benjamin Beganović](https://github.com/beganovich) <sub>&#64;beganovich</sub> | **400** | #17 |
 | 🥉 | [Adin Cebic](https://github.com/adincebic) <sub>&#64;adincebic</sub> | **314** | #44 |
 | 4 | [Zoran Kokeza](https://github.com/zoran995) <sub>&#64;zoran995</sub> | **230** | #24 |
 | 5 | [Haris Osmanagić](https://github.com/hariso) <sub>&#64;hariso</sub> | **186** | #58 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,310 of 2,298 discovered developers (988 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 83 of 123 in round 1.
+- **Location discovery:** term 86 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

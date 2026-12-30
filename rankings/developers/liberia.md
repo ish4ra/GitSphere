@@ -290,30 +290,30 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/iskalotech"><img src="https://avatars.githubusercontent.com/u/172515327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iskalotech"><b>Iskalo Tech</b></a><br><sub>&#64;iskalotech</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">5</td>
-<td><sub>Monrovia, Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/moifore"><img src="https://avatars.githubusercontent.com/u/83166999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moifore"><b>Moifore Jallah</b></a><br><sub>&#64;moifore</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">18</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/xanorbkid"><img src="https://avatars.githubusercontent.com/u/79664470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xanorbkid"><b>Xanorbkid</b></a><br><sub>&#64;xanorbkid</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">17</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/20RudeenZarwolo"><img src="https://avatars.githubusercontent.com/u/22679918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/20RudeenZarwolo"><b>Rudeen N. Zarwolo</b></a><br><sub>&#64;20RudeenZarwolo</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">11</td>
+<td><sub>Monrovia, Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/iskalotech"><img src="https://avatars.githubusercontent.com/u/172515327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iskalotech"><b>Iskalo Tech</b></a><br><sub>&#64;iskalotech</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">5</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>

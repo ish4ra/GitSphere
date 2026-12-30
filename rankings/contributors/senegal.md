@@ -973,14 +973,14 @@
 | 137 | [Seydina Mouhammad Diop](https://github.com/DS1003) <sub>&#64;DS1003</sub> | **291** | 251 | 26 | 0 | 0 |
 | 138 | [Lucien](https://github.com/codeurluce) <sub>&#64;codeurluce</sub> | **291** | 177 | 84 | 0 | 9 |
 | 139 | [Khady](https://github.com/khadybarapene) <sub>&#64;khadybarapene</sub> | **290** | 271 | 0 | 0 | 0 |
-| 140 | [Paul Ismael Flan](https://github.com/DrvxTheCoder) <sub>&#64;DrvxTheCoder</sub> | **289** | 268 | 6 | 0 | 0 |
-| 141 | [MOHAMED SOW](https://github.com/MohamedrassoulSOW) <sub>&#64;MohamedrassoulSOW</sub> | **289** | 227 | 2 | 0 | 0 |
-| 142 | [Samba Sene](https://github.com/sambaseness) <sub>&#64;sambaseness</sub> | **287** | 226 | 16 | 0 | 19 |
-| 143 | [Koassi AKAKPO](https://github.com/KoassiAkakpo) <sub>&#64;KoassiAkakpo</sub> | **285** | 277 | 0 | 0 | 0 |
-| 144 | [Diouma DIONE](https://github.com/Dioumadev221) <sub>&#64;Dioumadev221</sub> | **285** | 234 | 6 | 1 | 0 |
-| 145 | [Mouhamed Abdallah Dia](https://github.com/saotof-prog) <sub>&#64;saotof-prog</sub> | **282** | 257 | 8 | 0 | 0 |
-| 146 | [tapha21](https://github.com/tapha21) <sub>&#64;tapha21</sub> | **279** | 260 | 1 | 2 | 0 |
-| 147 | [Abdoulaye DABO](https://github.com/abdoulayeDABO) <sub>&#64;abdoulayeDABO</sub> | **277** | 233 | 0 | 0 | 0 |
+| 140 | [MOHAMED SOW](https://github.com/MohamedrassoulSOW) <sub>&#64;MohamedrassoulSOW</sub> | **289** | 227 | 2 | 0 | 0 |
+| 141 | [Samba Sene](https://github.com/sambaseness) <sub>&#64;sambaseness</sub> | **287** | 226 | 16 | 0 | 19 |
+| 142 | [Koassi AKAKPO](https://github.com/KoassiAkakpo) <sub>&#64;KoassiAkakpo</sub> | **285** | 277 | 0 | 0 | 0 |
+| 143 | [Diouma DIONE](https://github.com/Dioumadev221) <sub>&#64;Dioumadev221</sub> | **285** | 234 | 6 | 1 | 0 |
+| 144 | [Mouhamed Abdallah Dia](https://github.com/saotof-prog) <sub>&#64;saotof-prog</sub> | **282** | 257 | 8 | 0 | 0 |
+| 145 | [tapha21](https://github.com/tapha21) <sub>&#64;tapha21</sub> | **279** | 260 | 1 | 2 | 0 |
+| 146 | [Abdoulaye DABO](https://github.com/abdoulayeDABO) <sub>&#64;abdoulayeDABO</sub> | **277** | 233 | 0 | 0 | 0 |
+| 147 | [Paul Ismael Flan](https://github.com/DrvxTheCoder) <sub>&#64;DrvxTheCoder</sub> | **276** | 254 | 7 | 0 | 0 |
 | 148 | [man2010](https://github.com/man2010) <sub>&#64;man2010</sub> | **275** | 266 | 0 | 0 | 0 |
 | 149 | [Ousmane ndao](https://github.com/Ousmane-ndao) <sub>&#64;Ousmane-ndao</sub> | **274** | 262 | 0 | 0 | 0 |
 | 150 | [Issa NIANG](https://github.com/issaniang17) <sub>&#64;issaniang17</sub> | **271** | 147 | 87 | 0 | 0 |
@@ -1080,10 +1080,10 @@
 | 244 | [Franchis Janel MOKOMBA](https://github.com/pro12x) <sub>&#64;pro12x</sub> | **162** | 120 | 6 | 9 | 1 |
 | 245 | [Moussa Ball](https://github.com/Moussa-Ball) <sub>&#64;Moussa-Ball</sub> | **161** | 156 | 1 | 0 | 0 |
 | 246 | [Komhidi Jean Jacques](https://github.com/jean-jacques-komhidi) <sub>&#64;jean-jacques-komhidi</sub> | **161** | 153 | 2 | 0 | 0 |
-| 247 | [Ahmed Souleymane SOW](https://github.com/ahmedssow-ship-it) <sub>&#64;ahmedssow-ship-it</sub> | **160** | 137 | 9 | 0 | 0 |
-| 248 | [Moustapha Fall](https://github.com/tapha0540) <sub>&#64;tapha0540</sub> | **159** | 156 | 0 | 0 | 0 |
-| 249 | [Software Grower🌙🌔](https://github.com/XMOTECH) <sub>&#64;XMOTECH</sub> | **159** | 132 | 0 | 0 | 3 |
-| 250 | [Houleymatou DIALLO](https://github.com/diallohouleymatou) <sub>&#64;diallohouleymatou</sub> | **158** | 142 | 6 | 0 | 0 |
+| 247 | [Houleymatou DIALLO](https://github.com/diallohouleymatou) <sub>&#64;diallohouleymatou</sub> | **160** | 143 | 6 | 0 | 0 |
+| 248 | [Ahmed Souleymane SOW](https://github.com/ahmedssow-ship-it) <sub>&#64;ahmedssow-ship-it</sub> | **160** | 137 | 9 | 0 | 0 |
+| 249 | [Moustapha Fall](https://github.com/tapha0540) <sub>&#64;tapha0540</sub> | **159** | 156 | 0 | 0 | 0 |
+| 250 | [Software Grower🌙🌔](https://github.com/XMOTECH) <sub>&#64;XMOTECH</sub> | **159** | 132 | 0 | 0 | 3 |
 
 </details>
 

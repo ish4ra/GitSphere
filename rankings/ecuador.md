@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/bayasdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bayasdev/envycontrol"><b>bayasdev/envycontrol</b></a> <sub>archived</sub><br><sub>Easy GPU switching for Nvidia Optimus laptops under Linux</sub></td>
 <td align="right"><b>1,873</b></td>
-<td align="right">116</td>
+<td align="right">117</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/bayasdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bayasdev/nvidia-gpu-off"><b>bayasdev/nvidia-gpu-off</b></a> <sub>archived</sub><br><sub>The definitive guide to completely turn off your Nvidia dedicated GPU on Optimus laptops running Linux</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
@@ -761,8 +761,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 77 stars; 149 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 77 stars; 150 attributed candidates are tracked.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

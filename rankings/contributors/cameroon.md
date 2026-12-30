@@ -935,8 +935,8 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Nyuydine Bill](https://github.com/NyuydineBill) <sub>&#64;NyuydineBill</sub> | **685** | 596 | 71 | 0 | 8 |
-| 102 | [Tchuente Krys](https://github.com/kryshandy) <sub>&#64;kryshandy</sub> | **673** | 637 | 13 | 0 | 4 |
-| 103 | [Chia Carlyle](https://github.com/carlylechia) <sub>&#64;carlylechia</sub> | **671** | 596 | 71 | 0 | 0 |
+| 102 | [Chia Carlyle](https://github.com/carlylechia) <sub>&#64;carlylechia</sub> | **682** | 606 | 72 | 0 | 0 |
+| 103 | [Tchuente Krys](https://github.com/kryshandy) <sub>&#64;kryshandy</sub> | **673** | 637 | 13 | 0 | 4 |
 | 104 | [Ebong Valentine](https://github.com/Val242) <sub>&#64;Val242</sub> | **665** | 479 | 142 | 0 | 0 |
 | 105 | [Mercure Mekinda](https://github.com/Nsanga) <sub>&#64;Nsanga</sub> | **661** | 570 | 90 | 0 | 0 |
 | 106 | [MiltonJ23](https://github.com/MiltonJ23) <sub>&#64;MiltonJ23</sub> | **648** | 595 | 39 | 3 | 0 |
@@ -964,13 +964,13 @@
 | 128 | [Joel Nguemeta](https://github.com/joelnguemeta) <sub>&#64;joelnguemeta</sub> | **546** | 311 | 147 | 7 | 71 |
 | 129 | [Frank kamgang](https://github.com/FrankamDev) <sub>&#64;FrankamDev</sub> | **545** | 507 | 0 | 0 | 0 |
 | 130 | [Guy Ghislain Tissong](https://github.com/Guy-Ghis) <sub>&#64;Guy-Ghis</sub> | **544** | 435 | 73 | 20 | 9 |
-| 131 | [Flovet Asong](https://github.com/Flovet-stack) <sub>&#64;Flovet-stack</sub> | **540** | 389 | 95 | 0 | 48 |
-| 132 | [Paulin NZODOUM](https://github.com/PaulUno777) <sub>&#64;PaulUno777</sub> | **540** | 381 | 146 | 0 | 0 |
-| 133 | [Valery Melou](https://github.com/valerymelou) <sub>&#64;valerymelou</sub> | **539** | 512 | 18 | 0 | 1 |
-| 134 | [Blair Jersyer](https://github.com/Blair2004) <sub>&#64;Blair2004</sub> | **536** | 410 | 38 | 76 | 1 |
-| 135 | [~Randy blaze 🍀](https://github.com/Randyblazedev) <sub>&#64;Randyblazedev</sub> | **523** | 489 | 3 | 0 | 2 |
-| 136 | [Ghislain1](https://github.com/Ghislain1) <sub>&#64;Ghislain1</sub> | **517** | 436 | 52 | 4 | 12 |
-| 137 | [Ntein Precious](https://github.com/NteinPrecious) <sub>&#64;NteinPrecious</sub> | **516** | 203 | 241 | 0 | 0 |
+| 131 | [Ntein Precious](https://github.com/NteinPrecious) <sub>&#64;NteinPrecious</sub> | **541** | 210 | 259 | 0 | 0 |
+| 132 | [Flovet Asong](https://github.com/Flovet-stack) <sub>&#64;Flovet-stack</sub> | **540** | 389 | 95 | 0 | 48 |
+| 133 | [Paulin NZODOUM](https://github.com/PaulUno777) <sub>&#64;PaulUno777</sub> | **540** | 381 | 146 | 0 | 0 |
+| 134 | [Valery Melou](https://github.com/valerymelou) <sub>&#64;valerymelou</sub> | **539** | 512 | 18 | 0 | 1 |
+| 135 | [Blair Jersyer](https://github.com/Blair2004) <sub>&#64;Blair2004</sub> | **536** | 410 | 38 | 76 | 1 |
+| 136 | [~Randy blaze 🍀](https://github.com/Randyblazedev) <sub>&#64;Randyblazedev</sub> | **523** | 489 | 3 | 0 | 2 |
+| 137 | [Ghislain1](https://github.com/Ghislain1) <sub>&#64;Ghislain1</sub> | **517** | 436 | 52 | 4 | 12 |
 | 138 | [Franck-Sorel](https://github.com/Franck-Sorel) <sub>&#64;Franck-Sorel</sub> | **512** | 256 | 108 | 14 | 97 |
 | 139 | [Dassi Dieudonne](https://github.com/dascomsoft) <sub>&#64;dascomsoft</sub> | **510** | 478 | 0 | 0 | 0 |
 | 140 | [Gilbert Temgoua](https://github.com/tem-ctrl) <sub>&#64;tem-ctrl</sub> | **504** | 328 | 117 | 9 | 32 |
@@ -1876,7 +1876,7 @@
 | 6 | [Brandon Kamga](https://github.com/brandonkamga237) <sub>&#64;brandonkamga237</sub> | **376** | #9 |
 | 7 | [hotschmoe](https://github.com/hotschmoe) <sub>&#64;hotschmoe</sub> | **333** | #1 |
 | 8 | [rouftom](https://github.com/rouftom) <sub>&#64;rouftom</sub> | **315** | #70 |
-| 9 | [Ntein Precious](https://github.com/NteinPrecious) <sub>&#64;NteinPrecious</sub> | **241** | #137 |
+| 9 | [Ntein Precious](https://github.com/NteinPrecious) <sub>&#64;NteinPrecious</sub> | **259** | #131 |
 | 10 | [DJETEJE MOTSEBO VADEX ROMUALD](https://github.com/DJTJ21) <sub>&#64;DJTJ21</sub> | **230** | #89 |
 
 </details>
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,523 of 2,415 discovered developers (892 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 63 of 115 in round 1.
+- **Location discovery:** term 66 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

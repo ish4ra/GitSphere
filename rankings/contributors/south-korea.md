@@ -728,21 +728,21 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/qwreey"><img src="https://avatars.githubusercontent.com/u/46598063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qwreey"><b>qwreey</b></a><br><sub>&#64;qwreey · 146 followers</sub></td>
+<td align="right"><b>4,471</b></td>
+<td align="right">4,428</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/zereight"><img src="https://avatars.githubusercontent.com/u/42544600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zereight"><b>zereight</b></a><br><sub>&#64;zereight · 164 followers</sub></td>
 <td align="right"><b>4,366</b></td>
 <td align="right">2,969</td>
 <td align="right">1,078</td>
 <td align="right">265</td>
 <td align="right">22</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/qwreey"><img src="https://avatars.githubusercontent.com/u/46598063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qwreey"><b>qwreey</b></a><br><sub>&#64;qwreey · 146 followers</sub></td>
-<td align="right"><b>4,345</b></td>
-<td align="right">4,306</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">81</td>

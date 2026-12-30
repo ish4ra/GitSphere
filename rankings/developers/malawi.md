@@ -381,59 +381,59 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/Mcnores-Samuel"><img src="https://avatars.githubusercontent.com/u/85863627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mcnores-Samuel"><b>Mcnores-Samuel</b></a><br><sub>&#64;Mcnores-Samuel</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">25</td>
-<td><sub>malawi</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/Joseph04296"><img src="https://avatars.githubusercontent.com/u/166619391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joseph04296"><b>Joseph Kamwendo</b></a><br><sub>&#64;Joseph04296</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">12</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Senzenjani"><img src="https://avatars.githubusercontent.com/u/22612518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Senzenjani"><b>Senzenjani Manjawira</b></a><br><sub>&#64;Senzenjani</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">7</td>
 <td><sub>Malawi, Lilongwe, Chilinde Newlines</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Vic073"><img src="https://avatars.githubusercontent.com/u/131202211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vic073"><b>Victor Chilomo</b></a><br><sub>&#64;Vic073</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">25</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/lauryn06"><img src="https://avatars.githubusercontent.com/u/189385906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauryn06"><b>lauryn Mwase</b></a><br><sub>&#64;lauryn06</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">35</td>
 <td><sub>Mzuzu Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/MichaelKazembe"><img src="https://avatars.githubusercontent.com/u/122834780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelKazembe"><b>Michael Tatani Kazembe</b></a><br><sub>&#64;MichaelKazembe</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">68</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/baobab"><img src="https://avatars.githubusercontent.com/u/6483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baobab"><b>Baobab Health Trust</b></a><br><sub>&#64;baobab</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">4</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/KhoTheProgrammer"><img src="https://avatars.githubusercontent.com/u/131029503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhoTheProgrammer"><b>Kondwani Padyera</b></a><br><sub>&#64;KhoTheProgrammer</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">29</td>
 <td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/Mcnores-Samuel"><img src="https://avatars.githubusercontent.com/u/85863627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mcnores-Samuel"><b>Mcnores-Samuel</b></a><br><sub>&#64;Mcnores-Samuel</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">25</td>
+<td><sub>malawi</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>

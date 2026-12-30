@@ -6,9 +6,9 @@
 "terms": {"count":147,"fingerprint":"147:9a5e019d"},
 "termIndex": 16,
 "specIndex": 0,
-"active": {"term":"Bukhara","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-30T16:12:11.428Z","stats":{"pages":1}},
+"active": {"term":"Bukhara","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-30T16:12:11.428Z","stats":{"pages":7}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":510,"pages":438,"accounts":17716},
+"stats": {"requests":516,"pages":444,"accounts":18016},
 "updatedAt": "2026-12-30T16:12:11.428Z"
 }

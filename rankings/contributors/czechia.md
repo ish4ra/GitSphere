@@ -675,10 +675,10 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/bajtos"><img src="https://avatars.githubusercontent.com/u/1140553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bajtos"><b>Miroslav Bajtoš</b></a><br><sub>&#64;bajtos · 525 followers</sub></td>
-<td align="right"><b>2,704</b></td>
-<td align="right">1,229</td>
-<td align="right">839</td>
-<td align="right">621</td>
+<td align="right"><b>2,733</b></td>
+<td align="right">1,242</td>
+<td align="right">854</td>
+<td align="right">623</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -1123,11 +1123,11 @@
 | 279 | [Petr Vaněk](https://github.com/arkamar) <sub>&#64;arkamar</sub> | **906** | 619 | 120 | 161 | 1 |
 | 280 | [Ladislav Prskavec](https://github.com/abtris) <sub>&#64;abtris</sub> | **903** | 527 | 264 | 98 | 5 |
 | 281 | [Miroslav Bauer](https://github.com/mirekys) <sub>&#64;mirekys</sub> | **902** | 250 | 207 | 418 | 23 |
-| 282 | [Martin Pecka](https://github.com/peci1) <sub>&#64;peci1</sub> | **899** | 543 | 158 | 76 | 87 |
-| 283 | [M.](https://github.com/Martinfx) <sub>&#64;Martinfx</sub> | **894** | 759 | 101 | 0 | 17 |
-| 284 | [Adam Hlaváček](https://github.com/esoadamo) <sub>&#64;esoadamo</sub> | **891** | 857 | 16 | 9 | 0 |
-| 285 | [Andrew Klychkov](https://github.com/Andersson007) <sub>&#64;Andersson007</sub> | **889** | 368 | 232 | 237 | 41 |
-| 286 | [Martin Malý](https://github.com/maly) <sub>&#64;maly</sub> | **887** | 759 | 66 | 0 | 44 |
+| 282 | [Martin Malý](https://github.com/maly) <sub>&#64;maly</sub> | **901** | 766 | 71 | 0 | 46 |
+| 283 | [Martin Pecka](https://github.com/peci1) <sub>&#64;peci1</sub> | **899** | 543 | 158 | 76 | 87 |
+| 284 | [M.](https://github.com/Martinfx) <sub>&#64;Martinfx</sub> | **894** | 759 | 101 | 0 | 17 |
+| 285 | [Adam Hlaváček](https://github.com/esoadamo) <sub>&#64;esoadamo</sub> | **891** | 857 | 16 | 9 | 0 |
+| 286 | [Andrew Klychkov](https://github.com/Andersson007) <sub>&#64;Andersson007</sub> | **889** | 368 | 232 | 237 | 41 |
 | 287 | [Standa Lukeš](https://github.com/exyi) <sub>&#64;exyi</sub> | **885** | 728 | 85 | 61 | 8 |
 | 288 | [jakubtomsu](https://github.com/jakubtomsu) <sub>&#64;jakubtomsu</sub> | **883** | 826 | 45 | 1 | 8 |
 | 289 | [Matyáš Strelec](https://github.com/mstrlc) <sub>&#64;mstrlc</sub> | **880** | 786 | 71 | 4 | 8 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,439 of 2,491 discovered developers (1,052 awaiting measurement).
+- **Measured:** 1,439 of 2,500 discovered developers (1,061 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 1 of 178 in round 1.
