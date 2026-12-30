@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/cmliu"><img src="https://avatars.githubusercontent.com/u/24787744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmliu"><b>CMLiussss</b></a><br><sub>&#64;cmliu</sub></td>
-<td align="right"><b>7,514</b></td>
+<td align="right"><b>7,515</b></td>
 <td align="right">74</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/eooce"><img src="https://avatars.githubusercontent.com/u/142894633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eooce"><b>老王</b></a><br><sub>&#64;eooce</sub></td>
-<td align="right"><b>2,327</b></td>
+<td align="right"><b>2,328</b></td>
 <td align="right">89</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -1284,10 +1284,10 @@
 | 634 | [Cancai Cai](https://github.com/caicancai) <sub>&#64;caicancai</sub> | **141** | 65 | <sub>Singapore</sub> |
 | 635 | [Vũ Văn Dũng](https://github.com/joulev) <sub>&#64;joulev</sub> | **141** | 61 | <sub>Singapore</sub> |
 | 636 | [Chad Wilson](https://github.com/chadlwilson) <sub>&#64;chadlwilson</sub> | **140** | 98 | <sub>Singapore</sub> |
-| 637 | [Junda](https://github.com/samwize) <sub>&#64;samwize</sub> | **140** | 60 | <sub>Singapore</sub> |
-| 638 | [Chongkai Gao](https://github.com/HeegerGao) <sub>&#64;HeegerGao</sub> | **140** | 15 | <sub>Singapore</sub> |
-| 639 | [Zhenhong Zhou](https://github.com/ydyjya) <sub>&#64;ydyjya</sub> | **140** | 12 | <sub>Singapore</sub> |
-| 640 | [James Lim](https://github.com/lim-james) <sub>&#64;lim-james</sub> | **139** | 76 | <sub>Singapore</sub> |
+| 637 | [James Lim](https://github.com/lim-james) <sub>&#64;lim-james</sub> | **140** | 76 | <sub>Singapore</sub> |
+| 638 | [Junda](https://github.com/samwize) <sub>&#64;samwize</sub> | **140** | 60 | <sub>Singapore</sub> |
+| 639 | [Chongkai Gao](https://github.com/HeegerGao) <sub>&#64;HeegerGao</sub> | **140** | 15 | <sub>Singapore</sub> |
+| 640 | [Zhenhong Zhou](https://github.com/ydyjya) <sub>&#64;ydyjya</sub> | **140** | 12 | <sub>Singapore</sub> |
 | 641 | [lmatz](https://github.com/lmatz) <sub>&#64;lmatz</sub> | **139** | 68 | <sub>Singapore</sub> |
 | 642 | [Chauncey Wang](https://github.com/chncwang) <sub>&#64;chncwang</sub> | **139** | 57 | <sub>Singapore</sub> |
 | 643 | [Manoj P R](https://github.com/manojpramesh) <sub>&#64;manojpramesh</sub> | **139** | 52 | <sub>Singapore</sub> |
@@ -1300,18 +1300,18 @@
 | 650 | [Shubham Gupta](https://github.com/goodhamgupta) <sub>&#64;goodhamgupta</sub> | **137** | 148 | <sub>Singapore</sub> |
 | 651 | [Alex Chaplinsky](https://github.com/alchaplinsky) <sub>&#64;alchaplinsky</sub> | **137** | 98 | <sub>Singapore (currently)</sub> |
 | 652 | [clip](https://github.com/binderclip) <sub>&#64;binderclip</sub> | **137** | 66 | <sub>Singapore</sub> |
-| 653 | [Gary Yu](https://github.com/garyyu) <sub>&#64;garyyu</sub> | **137** | 10 | <sub>Singapore</sub> |
-| 654 | [Hongxin Wei](https://github.com/hongxin001) <sub>&#64;hongxin001</sub> | **136** | 274 | <sub>Singapore</sub> |
-| 655 | [Kiran](https://github.com/kirandash) <sub>&#64;kirandash</sub> | **136** | 146 | <sub>Singapore</sub> |
-| 656 | [Nilesh Gule](https://github.com/NileshGule) <sub>&#64;NileshGule</sub> | **136** | 117 | <sub>Singapore</sub> |
-| 657 | [Griffin](https://github.com/xieyuschen) <sub>&#64;xieyuschen</sub> | **136** | 99 | <sub>Singapore</sub> |
-| 658 | [Hu Chen](https://github.com/huchenme) <sub>&#64;huchenme</sub> | **136** | 79 | <sub>Singapore</sub> |
-| 659 | [Christopher Goh](https://github.com/chrisgzf) <sub>&#64;chrisgzf</sub> | **136** | 60 | <sub>Singapore</sub> |
-| 660 | [Zhicheng Wei](https://github.com/zhicheng) <sub>&#64;zhicheng</sub> | **136** | 53 | <sub>Singapore</sub> |
-| 661 | [dorianzheng](https://github.com/DorianZheng) <sub>&#64;DorianZheng</sub> | **136** | 16 | <sub>Singapore</sub> |
+| 653 | [dorianzheng](https://github.com/DorianZheng) <sub>&#64;DorianZheng</sub> | **137** | 16 | <sub>Singapore</sub> |
+| 654 | [Gary Yu](https://github.com/garyyu) <sub>&#64;garyyu</sub> | **137** | 10 | <sub>Singapore</sub> |
+| 655 | [Hongxin Wei](https://github.com/hongxin001) <sub>&#64;hongxin001</sub> | **136** | 274 | <sub>Singapore</sub> |
+| 656 | [Kiran](https://github.com/kirandash) <sub>&#64;kirandash</sub> | **136** | 146 | <sub>Singapore</sub> |
+| 657 | [Nilesh Gule](https://github.com/NileshGule) <sub>&#64;NileshGule</sub> | **136** | 117 | <sub>Singapore</sub> |
+| 658 | [Griffin](https://github.com/xieyuschen) <sub>&#64;xieyuschen</sub> | **136** | 99 | <sub>Singapore</sub> |
+| 659 | [Hu Chen](https://github.com/huchenme) <sub>&#64;huchenme</sub> | **136** | 79 | <sub>Singapore</sub> |
+| 660 | [Christopher Goh](https://github.com/chrisgzf) <sub>&#64;chrisgzf</sub> | **136** | 60 | <sub>Singapore</sub> |
+| 661 | [Zhicheng Wei](https://github.com/zhicheng) <sub>&#64;zhicheng</sub> | **136** | 53 | <sub>Singapore</sub> |
 | 662 | [Roy Geagea](https://github.com/RoyGeagea) <sub>&#64;RoyGeagea</sub> | **136** | 12 | <sub>Singapore</sub> |
 | 663 | [Bobbie Soedirgo](https://github.com/soedirgo) <sub>&#64;soedirgo</sub> | **135** | 73 | <sub>Singapore</sub> |
-| 664 | [Wenqi Jiang](https://github.com/WenqiJiang) <sub>&#64;WenqiJiang</sub> | **135** | 59 | <sub>Singapore</sub> |
+| 664 | [Wenqi Jiang](https://github.com/WenqiJiang) <sub>&#64;WenqiJiang</sub> | **135** | 60 | <sub>Singapore</sub> |
 | 665 | [Bruce Tseng](https://github.com/scps960740) <sub>&#64;scps960740</sub> | **135** | 51 | <sub>Singapore</sub> |
 | 666 | [jiaxiaojun](https://github.com/jiaxiaojunQAQ) <sub>&#64;jiaxiaojunQAQ</sub> | **135** | 23 | <sub>新加坡</sub> |
 | 667 | [VienLi](https://github.com/VienLi) <sub>&#64;VienLi</sub> | **135** | 21 | <sub>Singapore</sub> |
@@ -1320,15 +1320,15 @@
 | 670 | [˥n Sɥǝuƃlᴉɐuƃ](https://github.com/lushl9301) <sub>&#64;lushl9301</sub> | **134** | 76 | <sub>Singapore</sub> |
 | 671 | [黄祺](https://github.com/pinqy520) <sub>&#64;pinqy520</sub> | **134** | 46 | <sub>Singapore</sub> |
 | 672 | [Zechen Bai](https://github.com/JosephPai) <sub>&#64;JosephPai</sub> | **134** | 27 | <sub>Singapore</sub> |
-| 673 | [Junhua LIU, PhD](https://github.com/junhua) <sub>&#64;junhua</sub> | **133** | 87 | <sub>Singapore</sub> |
-| 674 | [Ethan Zhang](https://github.com/PrinOrange) <sub>&#64;PrinOrange</sub> | **133** | 77 | <sub>Singapore</sub> |
-| 675 | [Haoran Luo](https://github.com/LHRLAB) <sub>&#64;LHRLAB</sub> | **133** | 39 | <sub>Singapore</sub> |
-| 676 | [meton-robean](https://github.com/meton-robean) <sub>&#64;meton-robean</sub> | **133** | 38 | <sub>Singapore</sub> |
-| 677 | [Yuhan Wang](https://github.com/johannwyh) <sub>&#64;johannwyh</sub> | **133** | 30 | <sub>Singapore</sub> |
-| 678 | [Zero King](https://github.com/l2dy) <sub>&#64;l2dy</sub> | **132** | 157 | <sub>Singapore</sub> |
+| 673 | [Zero King](https://github.com/l2dy) <sub>&#64;l2dy</sub> | **133** | 157 | <sub>Singapore</sub> |
+| 674 | [Junhua LIU, PhD](https://github.com/junhua) <sub>&#64;junhua</sub> | **133** | 87 | <sub>Singapore</sub> |
+| 675 | [Ethan Zhang](https://github.com/PrinOrange) <sub>&#64;PrinOrange</sub> | **133** | 78 | <sub>Singapore</sub> |
+| 676 | [Haoran Luo](https://github.com/LHRLAB) <sub>&#64;LHRLAB</sub> | **133** | 39 | <sub>Singapore</sub> |
+| 677 | [meton-robean](https://github.com/meton-robean) <sub>&#64;meton-robean</sub> | **133** | 38 | <sub>Singapore</sub> |
+| 678 | [Yuhan Wang](https://github.com/johannwyh) <sub>&#64;johannwyh</sub> | **133** | 30 | <sub>Singapore</sub> |
 | 679 | [Hanyu](https://github.com/whanyu1212) <sub>&#64;whanyu1212</sub> | **132** | 70 | <sub>Singapore</sub> |
 | 680 | [Gabe Hollombe](https://github.com/gabehollombe) <sub>&#64;gabehollombe</sub> | **132** | 22 | <sub>Singapore</sub> |
-| 681 | [Luo Zhengding](https://github.com/Luo-Zhengding) <sub>&#64;Luo-Zhengding</sub> | **132** | 16 | <sub>Singapore</sub> |
+| 681 | [Luo Zhengding](https://github.com/Luo-Zhengding) <sub>&#64;Luo-Zhengding</sub> | **132** | 17 | <sub>Singapore</sub> |
 | 682 | [Low](https://github.com/Lowkh) <sub>&#64;Lowkh</sub> | **131** | 166 | <sub>Singapore</sub> |
 | 683 | [Hieu Dinh](https://github.com/dqhieu) <sub>&#64;dqhieu</sub> | **131** | 68 | <sub>Singapore</sub> |
 | 684 | [Shuhua Gao](https://github.com/ShuhuaGao) <sub>&#64;ShuhuaGao</sub> | **131** | 43 | <sub>Singapore</sub> |
@@ -1664,7 +1664,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 90 followers.
+- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 90 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

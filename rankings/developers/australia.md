@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/DmitryBaranovskiy"><img src="https://avatars.githubusercontent.com/u/22726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DmitryBaranovskiy"><b>Dmitry Baranovskiy</b></a><br><sub>&#64;DmitryBaranovskiy</sub></td>
-<td align="right"><b>2,513</b></td>
+<td align="right"><b>2,512</b></td>
 <td align="right">15</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -868,7 +868,7 @@
 | 234 | [Aria Dolatabadian](https://github.com/Aria-Dolatabadian) <sub>&#64;Aria-Dolatabadian</sub> | **515** | 526 | <sub>Perth, Australia</sub> |
 | 235 | [Khalid Elshafie](https://github.com/abolkog) <sub>&#64;abolkog</sub> | **513** | 38 | <sub>Melbourne Australia</sub> |
 | 236 | [Erika Duan](https://github.com/erikaduan) <sub>&#64;erikaduan</sub> | **513** | 12 | <sub>Canberra, Australia</sub> |
-| 237 | [Hujjat Nazari](https://github.com/Hujjat) <sub>&#64;Hujjat</sub> | **512** | 32 | <sub>Sydney Australia</sub> |
+| 237 | [Hujjat Nazari](https://github.com/Hujjat) <sub>&#64;Hujjat</sub> | **511** | 32 | <sub>Sydney Australia</sub> |
 | 238 | [Rachel Smith](https://github.com/rachsmithcodes) <sub>&#64;rachsmithcodes</sub> | **511** | 7 | <sub>Sunshine Coast, Australia</sub> |
 | 239 | [MewX](https://github.com/MewX) <sub>&#64;MewX</sub> | **510** | 67 | <sub>Sydney, NSW</sub> |
 | 240 | [Ben Rogerson](https://github.com/ben-rogerson) <sub>&#64;ben-rogerson</sub> | **509** | 42 | <sub>Australia</sub> |
@@ -903,7 +903,7 @@
 | 261 | [Trevor Stephens](https://github.com/trevorstephens) <sub>&#64;trevorstephens</sub> | **486** | 7 | <sub>Melbourne, Australia</sub> |
 | 262 | [Steven Shaw](https://github.com/steshaw) <sub>&#64;steshaw</sub> | **482** | 364 | <sub>Brisbane, Australia</sub> |
 | 263 | [Wesley Moore](https://github.com/wezm) <sub>&#64;wezm</sub> | **480** | 380 | <sub>Sunshine Coast, Australia</sub> |
-| 264 | [Fraser Xu](https://github.com/fraserxu) <sub>&#64;fraserxu</sub> | **478** | 189 | <sub>Melbourne</sub> |
+| 264 | [Fraser Xu](https://github.com/fraserxu) <sub>&#64;fraserxu</sub> | **477** | 189 | <sub>Melbourne</sub> |
 | 265 | [Sam](https://github.com/sammcj) <sub>&#64;sammcj</sub> | **475** | 213 | <sub>Melbourne, Australia</sub> |
 | 266 | [Tony Arnold](https://github.com/tonyarnold) <sub>&#64;tonyarnold</sub> | **474** | 264 | <sub>Newcastle, Australia</sub> |
 | 267 | [Muhammad Talha Sultan](https://github.com/muhammadtalhasultan) <sub>&#64;muhammadtalhasultan</sub> | **474** | 27 | <sub>Australia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

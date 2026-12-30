@@ -1106,18 +1106,18 @@
 | 262 | [abdallah icon](https://github.com/nasirabdallah00-ctrl) <sub>&#64;nasirabdallah00-ctrl</sub> | **6** | 4 | 0 | 0 | 0 |
 | 263 | [Ishmael Ibrahim Tejan](https://github.com/TechTJ) <sub>&#64;TechTJ</sub> | **6** | 4 | 0 | 0 | 0 |
 | 264 | [Victor kamara](https://github.com/victorkamara992-commits) <sub>&#64;victorkamara992-commits</sub> | **6** | 4 | 0 | 0 | 0 |
-| 265 | [Koigor Fogbawa](https://github.com/Koigor97) <sub>&#64;Koigor97</sub> | **6** | 3 | 0 | 0 | 3 |
-| 266 | [John James Bundu](https://github.com/jamesjohnbundu-gif) <sub>&#64;jamesjohnbundu-gif</sub> | **6** | 3 | 0 | 0 | 0 |
-| 267 | [Alhaji Mohamed Wurie Bah](https://github.com/awbah001) <sub>&#64;awbah001</sub> | **6** | 0 | 0 | 0 | 0 |
-| 268 | [Sahr Mohamed](https://github.com/sahrmohamed) <sub>&#64;sahrmohamed</sub> | **5** | 4 | 0 | 0 | 0 |
-| 269 | [Hussein Al-Mansour](https://github.com/Husseinalmansour) <sub>&#64;Husseinalmansour</sub> | **5** | 4 | 0 | 0 | 0 |
-| 270 | [Joseph Melvin Kanu](https://github.com/Melo034) <sub>&#64;Melo034</sub> | **5** | 4 | 0 | 0 | 0 |
-| 271 | [Abdulai Caleb Koroma](https://github.com/Abdulai-Caleb) <sub>&#64;Abdulai-Caleb</sub> | **5** | 4 | 0 | 0 | 0 |
-| 272 | [Amadu O Bangura](https://github.com/amiduobangura890-alt) <sub>&#64;amiduobangura890-alt</sub> | **5** | 3 | 0 | 0 | 0 |
-| 273 | [Abu Bakarr Dansa Kamara](https://github.com/bakarrdansa-dotcom) <sub>&#64;bakarrdansa-dotcom</sub> | **5** | 3 | 0 | 0 | 0 |
-| 274 | [Derek Pratt](https://github.com/Derek-webapp) <sub>&#64;Derek-webapp</sub> | **5** | 3 | 0 | 0 | 0 |
-| 275 | [Jude Konjo Marah](https://github.com/jkmarah) <sub>&#64;jkmarah</sub> | **5** | 3 | 0 | 0 | 0 |
-| 276 | [Karim SB Momoh](https://github.com/KSBMOMOH) <sub>&#64;KSBMOMOH</sub> | **5** | 3 | 0 | 0 | 0 |
+| 265 | [John James Bundu](https://github.com/jamesjohnbundu-gif) <sub>&#64;jamesjohnbundu-gif</sub> | **6** | 3 | 0 | 0 | 0 |
+| 266 | [Alhaji Mohamed Wurie Bah](https://github.com/awbah001) <sub>&#64;awbah001</sub> | **6** | 0 | 0 | 0 | 0 |
+| 267 | [Sahr Mohamed](https://github.com/sahrmohamed) <sub>&#64;sahrmohamed</sub> | **5** | 4 | 0 | 0 | 0 |
+| 268 | [Hussein Al-Mansour](https://github.com/Husseinalmansour) <sub>&#64;Husseinalmansour</sub> | **5** | 4 | 0 | 0 | 0 |
+| 269 | [Joseph Melvin Kanu](https://github.com/Melo034) <sub>&#64;Melo034</sub> | **5** | 4 | 0 | 0 | 0 |
+| 270 | [Abdulai Caleb Koroma](https://github.com/Abdulai-Caleb) <sub>&#64;Abdulai-Caleb</sub> | **5** | 4 | 0 | 0 | 0 |
+| 271 | [Amadu O Bangura](https://github.com/amiduobangura890-alt) <sub>&#64;amiduobangura890-alt</sub> | **5** | 3 | 0 | 0 | 0 |
+| 272 | [Abu Bakarr Dansa Kamara](https://github.com/bakarrdansa-dotcom) <sub>&#64;bakarrdansa-dotcom</sub> | **5** | 3 | 0 | 0 | 0 |
+| 273 | [Derek Pratt](https://github.com/Derek-webapp) <sub>&#64;Derek-webapp</sub> | **5** | 3 | 0 | 0 | 0 |
+| 274 | [Jude Konjo Marah](https://github.com/jkmarah) <sub>&#64;jkmarah</sub> | **5** | 3 | 0 | 0 | 0 |
+| 275 | [Karim SB Momoh](https://github.com/KSBMOMOH) <sub>&#64;KSBMOMOH</sub> | **5** | 3 | 0 | 0 | 0 |
+| 276 | [Koigor Fogbawa](https://github.com/Koigor97) <sub>&#64;Koigor97</sub> | **5** | 2 | 0 | 0 | 3 |
 | 277 | [EduNextSL](https://github.com/EduNextSL) <sub>&#64;EduNextSL</sub> | **5** | 2 | 0 | 0 | 0 |
 | 278 | [itzphillipziggi-tech](https://github.com/itzphillipziggi-tech) <sub>&#64;itzphillipziggi-tech</sub> | **5** | 2 | 0 | 0 | 0 |
 | 279 | [Sulaiman Albert Sesay](https://github.com/Sulaiman897) <sub>&#64;Sulaiman897</sub> | **5** | 2 | 0 | 0 | 0 |

@@ -46,7 +46,7 @@
 | 6 | <img src="https://avatars.githubusercontent.com/u/2840?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a> <sub>&#64;akitaonrails</sub> | <b>23,936</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/6643122?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/maykbrito"><b>Mayk Brito</b></a> <sub>&#64;maykbrito</sub> | <b>16,695</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/11837941?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/matheusbattisti"><b>Matheus Battisti - Hora de Codar</b></a> <sub>&#64;matheusbattisti</sub> | <b>15,443</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/13897257?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/acenelio"><b>Nelio Alves</b></a> <sub>&#64;acenelio</sub> | <b>14,171</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/13897257?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/acenelio"><b>Nelio Alves</b></a> <sub>&#64;acenelio</sub> | <b>14,172</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 10 | <img src="https://avatars.githubusercontent.com/u/66076428?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/professorguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;professorguanabara</sub> | <b>13,936</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 
 ### 🔥 Top contributors in South America

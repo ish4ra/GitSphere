@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;84k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;84k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CL.json">JSON</a>
 
 </div>
 
@@ -748,15 +748,15 @@
 | 114 | [Felipe Alfonso](https://github.com/bitnenfer) <sub>&#64;bitnenfer</sub> | **144** | 44 | <sub>Chile</sub> |
 | 115 | [Israel Vera Barrientos](https://github.com/isravera) <sub>&#64;isravera</sub> | **143** | 4 | <sub>Puerto Montt, Chile</sub> |
 | 116 | [Alvaro Carril](https://github.com/acarril) <sub>&#64;acarril</sub> | **141** | 71 | <sub>Chile</sub> |
-| 117 | [Matias Bensan](https://github.com/mbensan) <sub>&#64;mbensan</sub> | **137** | 116 | <sub>Viña del Mar, Chile</sub> |
-| 118 | [Nicolás Georger](https://github.com/ngeorger) <sub>&#64;ngeorger</sub> | **136** | 157 | <sub>Chile</sub> |
+| 117 | [Nicolás Georger](https://github.com/ngeorger) <sub>&#64;ngeorger</sub> | **137** | 157 | <sub>Chile</sub> |
+| 118 | [Matias Bensan](https://github.com/mbensan) <sub>&#64;mbensan</sub> | **137** | 116 | <sub>Viña del Mar, Chile</sub> |
 | 119 | [Fabian Alexis Bravo Abarca](https://github.com/FabianBravoA) <sub>&#64;FabianBravoA</sub> | **136** | 60 | <sub>Santiago, Chile</sub> |
 | 120 | [Nicolás Gómez](https://github.com/muZk) <sub>&#64;muZk</sub> | **136** | 56 | <sub>Chile</sub> |
 | 121 | [Felipe Barrios](https://github.com/fbarriosCL) <sub>&#64;fbarriosCL</sub> | **135** | 22 | <sub>Santiago - Chile</sub> |
-| 122 | [Iván Olivares Rojas](https://github.com/ivolivares) <sub>&#64;ivolivares</sub> | **134** | 50 | <sub>Santiago, Chile</sub> |
+| 122 | [Jaime Rehbein](https://github.com/jaimerehbein) <sub>&#64;jaimerehbein</sub> | **134** | 174 | <sub>aysen</sub> |
 | 123 | [CronUp](https://github.com/CronUp) <sub>&#64;CronUp</sub> | **134** | 42 | <sub>Chile</sub> |
 | 124 | [Sebas Contreras](https://github.com/sebascode) <sub>&#64;sebascode</sub> | **134** | 11 | <sub>Santiago de Chile</sub> |
-| 125 | [Jaime Rehbein](https://github.com/jaimerehbein) <sub>&#64;jaimerehbein</sub> | **133** | 174 | <sub>aysen</sub> |
+| 125 | [Iván Olivares Rojas](https://github.com/ivolivares) <sub>&#64;ivolivares</sub> | **133** | 50 | <sub>Santiago, Chile</sub> |
 | 126 | [Sebastian Lara Menares](https://github.com/slara) <sub>&#64;slara</sub> | **133** | 45 | <sub>Santiago, Chile</sub> |
 | 127 | [Miguel Ramos](https://github.com/MiguelAngelRamos) <sub>&#64;MiguelAngelRamos</sub> | **132** | 607 | <sub>Chile</sub> |
 | 128 | [Sebastián Vidal Aedo](https://github.com/sebavidal10) <sub>&#64;sebavidal10</sub> | **132** | 58 | <sub>Chile</sub> |
@@ -1451,7 +1451,7 @@
 | 793 | [Mariel Q Gallardo](https://github.com/Marielk) <sub>&#64;Marielk</sub> | **36** | 73 | <sub>Santiago de Chile</sub> |
 | 794 | [Pablo Calderon](https://github.com/pablocalderon) <sub>&#64;pablocalderon</sub> | **36** | 60 | <sub>chile</sub> |
 | 795 | [Relun](https://github.com/Relun) <sub>&#64;Relun</sub> | **36** | 59 | <sub>Chile</sub> |
-| 796 | [Nema](https://github.com/nemaDev) <sub>&#64;nemaDev</sub> | **36** | 49 | <sub>chile</sub> |
+| 796 | [Nema](https://github.com/nemaDev) <sub>&#64;nemaDev</sub> | **36** | 51 | <sub>chile</sub> |
 | 797 | [Pablo Trabucco](https://github.com/rezzo) <sub>&#64;rezzo</sub> | **36** | 48 | <sub>Santiago, Chile</sub> |
 | 798 | [Sebastián Rojo](https://github.com/SebastianRed) <sub>&#64;SebastianRed</sub> | **36** | 47 | <sub>La Calera, Chile</sub> |
 | 799 | [jrovegno](https://github.com/jrovegno) <sub>&#64;jrovegno</sub> | **36** | 46 | <sub>Santiago, Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,460 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

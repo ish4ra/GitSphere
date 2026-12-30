@@ -965,7 +965,7 @@
 | 323 | [Guilherme Delgado](https://github.com/GuilhE) <sub>&#64;GuilhE</sub> | **142** | 26 | <sub>Portugal</sub> |
 | 324 | [Vinicius Sena](https://github.com/vinisbs) <sub>&#64;vinisbs</sub> | **142** | 24 | <sub>Portugal</sub> |
 | 325 | [Lucas Napomucena](https://github.com/lucasnapomucena) <sub>&#64;lucasnapomucena</sub> | **142** | 11 | <sub>Porto - Portugal</sub> |
-| 326 | [André Ferreira](https://github.com/aferreira44) <sub>&#64;aferreira44</sub> | **141** | 114 | <sub>Lisbon, Portugal</sub> |
+| 326 | [André Ferreira](https://github.com/aferreira44) <sub>&#64;aferreira44</sub> | **141** | 79 | <sub>Lisbon, Portugal</sub> |
 | 327 | [Wellington Nascimento](https://github.com/wellingtonjhn) <sub>&#64;wellingtonjhn</sub> | **141** | 24 | <sub>Porto, Portugal</sub> |
 | 328 | [Elena Kolevska](https://github.com/elena-kolevska) <sub>&#64;elena-kolevska</sub> | **140** | 69 | <sub>Portugal</sub> |
 | 329 | [Bruno Mendes](https://github.com/bdmendes) <sub>&#64;bdmendes</sub> | **140** | 59 | <sub>Porto, Portugal</sub> |
@@ -980,23 +980,23 @@
 | 338 | [Rafael Nunes Verger](https://github.com/rafaelverger) <sub>&#64;rafaelverger</sub> | **136** | 23 | <sub>Porto, Portugal</sub> |
 | 339 | [Lucio Paiva](https://github.com/luciopaiva) <sub>&#64;luciopaiva</sub> | **135** | 176 | <sub>Lisbon, Portugal</sub> |
 | 340 | [Diego Nascimento](https://github.com/diegonvs) <sub>&#64;diegonvs</sub> | **135** | 115 | <sub>Portugal</sub> |
-| 341 | [Gonçalo L. Fernandes](https://github.com/ltarkker) <sub>&#64;ltarkker</sub> | **135** | 72 | <sub>Porto, Portugal</sub> |
-| 342 | [James Hurst](https://github.com/pintsized) <sub>&#64;pintsized</sub> | **135** | 12 | <sub>Porto, Portugal</sub> |
-| 343 | [Nico Flaig](https://github.com/nflaig) <sub>&#64;nflaig</sub> | **134** | 115 | <sub>Portugal</sub> |
-| 344 | [Armando Santos](https://github.com/bolt12) <sub>&#64;bolt12</sub> | **134** | 61 | <sub>Portugal - Braga</sub> |
-| 345 | [Dino](https://github.com/dinocosta) <sub>&#64;dinocosta</sub> | **134** | 11 | <sub>Lisbon, Portugal</sub> |
-| 346 | [João Pereira](https://github.com/ttoino) <sub>&#64;ttoino</sub> | **133** | 99 | <sub>Portugal</sub> |
-| 347 | [Tiago Alves](https://github.com/tralves) <sub>&#64;tralves</sub> | **133** | 98 | <sub>Coimbra, Portugal</sub> |
-| 348 | [Surya Rose](https://github.com/GearsDatapacks) <sub>&#64;GearsDatapacks</sub> | **133** | 82 | <sub>Portugal</sub> |
+| 341 | [Surya Rose](https://github.com/GearsDatapacks) <sub>&#64;GearsDatapacks</sub> | **135** | 82 | <sub>Portugal</sub> |
+| 342 | [Gonçalo L. Fernandes](https://github.com/ltarkker) <sub>&#64;ltarkker</sub> | **135** | 72 | <sub>Porto, Portugal</sub> |
+| 343 | [James Hurst](https://github.com/pintsized) <sub>&#64;pintsized</sub> | **135** | 12 | <sub>Porto, Portugal</sub> |
+| 344 | [Nico Flaig](https://github.com/nflaig) <sub>&#64;nflaig</sub> | **134** | 115 | <sub>Portugal</sub> |
+| 345 | [Armando Santos](https://github.com/bolt12) <sub>&#64;bolt12</sub> | **134** | 61 | <sub>Portugal - Braga</sub> |
+| 346 | [Dino](https://github.com/dinocosta) <sub>&#64;dinocosta</sub> | **134** | 11 | <sub>Lisbon, Portugal</sub> |
+| 347 | [João Pereira](https://github.com/ttoino) <sub>&#64;ttoino</sub> | **133** | 99 | <sub>Portugal</sub> |
+| 348 | [Tiago Alves](https://github.com/tralves) <sub>&#64;tralves</sub> | **133** | 98 | <sub>Coimbra, Portugal</sub> |
 | 349 | [João Torre Pereira](https://github.com/thePeras) <sub>&#64;thePeras</sub> | **133** | 30 | <sub>Porto, Portugal</sub> |
 | 350 | [Carlos Baquero](https://github.com/CBaquero) <sub>&#64;CBaquero</sub> | **133** | 15 | <sub>Porto, Portugal</sub> |
 | 351 | [Ricardo Tavares](https://github.com/ricardotavaresit) <sub>&#64;ricardotavaresit</sub> | **133** | 12 | <sub>Portugal</sub> |
-| 352 | [Diogo Ferreira](https://github.com/defer) <sub>&#64;defer</sub> | **132** | 103 | <sub>Lisbon, Portugal</sub> |
-| 353 | [Alexey Zakhlestin](https://github.com/indeyets) <sub>&#64;indeyets</sub> | **132** | 91 | <sub>Lisbon, Portugal</sub> |
-| 354 | [Conie Menezes](https://github.com/coniemenezes) <sub>&#64;coniemenezes</sub> | **132** | 16 | <sub>Lisboa, Portugal</sub> |
-| 355 | [Adolfo Usier](https://github.com/adolfousier) <sub>&#64;adolfousier</sub> | **131** | 144 | <sub>Coimbra, Portugal</sub> |
-| 356 | [Nuno Facha](https://github.com/nfacha) <sub>&#64;nfacha</sub> | **131** | 133 | <sub>Azores, Portugal</sub> |
-| 357 | [Kofhisho](https://github.com/secp192k1) <sub>&#64;secp192k1</sub> | **131** | 27 | <sub>Lisbon, Portugal</sub> |
+| 352 | [Adolfo Usier](https://github.com/adolfousier) <sub>&#64;adolfousier</sub> | **132** | 144 | <sub>Coimbra, Portugal</sub> |
+| 353 | [Nuno Facha](https://github.com/nfacha) <sub>&#64;nfacha</sub> | **132** | 133 | <sub>Azores, Portugal</sub> |
+| 354 | [Diogo Ferreira](https://github.com/defer) <sub>&#64;defer</sub> | **132** | 103 | <sub>Lisbon, Portugal</sub> |
+| 355 | [Alexey Zakhlestin](https://github.com/indeyets) <sub>&#64;indeyets</sub> | **132** | 91 | <sub>Lisbon, Portugal</sub> |
+| 356 | [Kofhisho](https://github.com/secp192k1) <sub>&#64;secp192k1</sub> | **132** | 27 | <sub>Lisbon, Portugal</sub> |
+| 357 | [Conie Menezes](https://github.com/coniemenezes) <sub>&#64;coniemenezes</sub> | **132** | 16 | <sub>Lisboa, Portugal</sub> |
 | 358 | [João Reis](https://github.com/joaocgreis) <sub>&#64;joaocgreis</sub> | **130** | 47 | <sub>Portugal</sub> |
 | 359 | [Diogo Fernandes](https://github.com/diogotvf7) <sub>&#64;diogotvf7</sub> | **130** | 35 | <sub>Portugal</sub> |
 | 360 | [Catarina Machado](https://github.com/catarinamachado) <sub>&#64;catarinamachado</sub> | **130** | 22 | <sub>Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

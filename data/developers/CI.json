@@ -5,7 +5,7 @@
 "country": {"code":"CI","name":"Côte d'Ivoire","slug":"cote-d-ivoire"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1694,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1691,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODNk9bQ","login":"Langageneo","name":"Parfait Guiri","url":"https://github.com/Langageneo","avatarUrl":"https://avatars.githubusercontent.com/u/215563629?s=80&v=4","followers":398,"publicRepos":49,"location":"Abidjan Côte d'Ivoire","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"U_kgDOBgfv3g","login":"Bleu-Yves-Sopoude","name":"Bleu Yves Sopoude","url":"https://github.com/Bleu-Yves-Sopoude","avatarUrl":"https://avatars.githubusercontent.com/u/101183454?s=80&v=4","followers":280,"publicRepos":74,"location":"Ivory Coast","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -36,7 +36,7 @@
   {"rank":27,"id":"MDQ6VXNlcjI4NjAxNzMw","login":"eaedk","name":"Emmanuel KOUPOH","url":"https://github.com/eaedk","avatarUrl":"https://avatars.githubusercontent.com/u/28601730?s=80&v=4","followers":56,"publicRepos":151,"location":"Abidjan, Côte d'Ivoire","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":28,"id":"U_kgDODoOtBw","login":"daboujohan-hub","name":"Diomandé Abou johan","url":"https://github.com/daboujohan-hub","avatarUrl":"https://avatars.githubusercontent.com/u/243510535?s=80&v=4","followers":55,"publicRepos":43,"location":"San Pedro, Côte d'Ivoire","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":29,"id":"MDQ6VXNlcjQwMjY2MjU=","login":"agnamc9","name":"Agnaramon Boris-Carnot","url":"https://github.com/agnamc9","avatarUrl":"https://avatars.githubusercontent.com/u/4026625?s=80&v=4","followers":55,"publicRepos":9,"location":"Abidjan, Côte d'Ivoire","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":30,"id":"MDQ6VXNlcjU0MDc1NjY=","login":"ismaeltoe","name":"Ismael Toé","url":"https://github.com/ismaeltoe","avatarUrl":"https://avatars.githubusercontent.com/u/5407566?s=80&v=4","followers":54,"publicRepos":17,"location":"Abidjan","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-29"},
+  {"rank":30,"id":"MDQ6VXNlcjU0MDc1NjY=","login":"ismaeltoe","name":"Ismael Toé","url":"https://github.com/ismaeltoe","avatarUrl":"https://avatars.githubusercontent.com/u/5407566?s=80&v=4","followers":54,"publicRepos":17,"location":"Abidjan","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-30"},
   {"rank":31,"id":"MDQ6VXNlcjIwMjQ1NjQ0","login":"daohassane","name":"Hassane Dao","url":"https://github.com/daohassane","avatarUrl":"https://avatars.githubusercontent.com/u/20245644?s=80&v=4","followers":49,"publicRepos":49,"location":"Côte d'ivoire, Abidjan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":32,"id":"U_kgDOBq08yg","login":"Tz-dev0","name":"Abdoul Aziz","url":"https://github.com/Tz-dev0","avatarUrl":"https://avatars.githubusercontent.com/u/112016586?s=80&v=4","followers":48,"publicRepos":29,"location":"Abidjan","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
   {"rank":33,"id":"MDQ6VXNlcjQ1Mjk0MTI4","login":"Soro08","name":"Soro","url":"https://github.com/Soro08","avatarUrl":"https://avatars.githubusercontent.com/u/45294128?s=80&v=4","followers":47,"publicRepos":141,"location":"Abidjan","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjY5ODg3MDU0","login":"oumar12345","name":"Oumar Bamba","url":"https://github.com/oumar12345","avatarUrl":"https://avatars.githubusercontent.com/u/69887054?s=80&v=4","followers":1,"publicRepos":2,"location":"Côte d'Ivoire - Abidjan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"U_kgDOEqnZyw","login":"PaterneAsiehoussou","name":"paterne A.","url":"https://github.com/PaterneAsiehoussou","avatarUrl":"https://avatars.githubusercontent.com/u/313121227?s=80&v=4","followers":1,"publicRepos":2,"location":"Côte d'ivoire","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "ea386cc71ebc490b",
-"updatedAt": "2026-12-30T21:57:36.185Z",
+"contentHash": "daa07dcdfd3d862e",
+"updatedAt": "2026-12-30T22:34:44.498Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T21:57:36.185Z"
+"generatedAt": "2026-12-30T22:34:44.498Z"
 }

@@ -1134,11 +1134,11 @@
 | 492 | [Rex Tsai](https://github.com/chihchun) <sub>&#64;chihchun</sub> | **140** | 98 | <sub>Taipei, Taiwan</sub> |
 | 493 | [Sih Sîng-hông薛丞宏](https://github.com/sih4sing5hong5) <sub>&#64;sih4sing5hong5</sub> | **140** | 96 | <sub>Taiwan</sub> |
 | 494 | [Yung-Yu Chen](https://github.com/yungyuc) <sub>&#64;yungyuc</sub> | **140** | 53 | <sub>Hsinchu, Taiwan</sub> |
-| 495 | [Jason Chung](https://github.com/shiningjason) <sub>&#64;shiningjason</sub> | **140** | 39 | <sub>Taiwan</sub> |
-| 496 | [Jimmy Hung](https://github.com/hungys) <sub>&#64;hungys</sub> | **140** | 23 | <sub>Taipei, Taiwan</sub> |
-| 497 | [Koying Chen](https://github.com/Koyingtw) <sub>&#64;Koyingtw</sub> | **139** | 45 | <sub>Hsinchu</sub> |
+| 495 | [Jimmy Hung](https://github.com/hungys) <sub>&#64;hungys</sub> | **140** | 23 | <sub>Taipei, Taiwan</sub> |
+| 496 | [Koying Chen](https://github.com/Koyingtw) <sub>&#64;Koyingtw</sub> | **139** | 45 | <sub>Hsinchu</sub> |
+| 497 | [Jason Chung](https://github.com/shiningjason) <sub>&#64;shiningjason</sub> | **139** | 39 | <sub>Taiwan</sub> |
 | 498 | [David Wu](https://github.com/wuman) <sub>&#64;wuman</sub> | **138** | 111 | <sub>Taipei, Taiwan</sub> |
-| 499 | [Proladon](https://github.com/Proladon) <sub>&#64;Proladon</sub> | **138** | 55 | <sub>Taiwan</sub> |
+| 499 | [Proladon](https://github.com/Proladon) <sub>&#64;Proladon</sub> | **138** | 56 | <sub>Taiwan</sub> |
 | 500 | [張銀展](https://github.com/yinchang0626) <sub>&#64;yinchang0626</sub> | **138** | 18 | <sub>Taiwan</sub> |
 
 </details>
@@ -1151,9 +1151,9 @@
 | 501 | [明睿MINGRUI](https://github.com/Rui-gamblingaddict) <sub>&#64;Rui-gamblingaddict</sub> | **137** | 0 | <sub>Taiwan</sub> |
 | 502 | [洪浩倫](https://github.com/github-world192) <sub>&#64;github-world192</sub> | **136** | 505 | <sub>Taiwan</sub> |
 | 503 | [Yuan-Kui Lee](https://github.com/djosix) <sub>&#64;djosix</sub> | **136** | 41 | <sub>Taiwan</sub> |
-| 504 | [T.U. Lin](https://github.com/Xanonymous-GitHub) <sub>&#64;Xanonymous-GitHub</sub> | **135** | 224 | <sub>Taiwan</sub> |
-| 505 | [milkmidi](https://github.com/milkmidi) <sub>&#64;milkmidi</sub> | **135** | 83 | <sub>Taiwan</sub> |
-| 506 | [Taroballz](https://github.com/TaroballzChen) <sub>&#64;TaroballzChen</sub> | **135** | 75 | <sub>Taiwan</sub> |
+| 504 | [milkmidi](https://github.com/milkmidi) <sub>&#64;milkmidi</sub> | **135** | 83 | <sub>Taiwan</sub> |
+| 505 | [Taroballz](https://github.com/TaroballzChen) <sub>&#64;TaroballzChen</sub> | **135** | 75 | <sub>Taiwan</sub> |
+| 506 | [T.U. Lin](https://github.com/Xanonymous-GitHub) <sub>&#64;Xanonymous-GitHub</sub> | **134** | 224 | <sub>Taiwan</sub> |
 | 507 | [Lin, Yong Xiang](https://github.com/r888800009) <sub>&#64;r888800009</sub> | **134** | 154 | <sub>Taiwan</sub> |
 | 508 | [Tai-Jiun Fang](https://github.com/taylrj) <sub>&#64;taylrj</sub> | **134** | 79 | <sub>taipei, Taiwan</sub> |
 | 509 | [Naetw](https://github.com/Naetw) <sub>&#64;Naetw</sub> | **134** | 24 | <sub>Hsinchu/Taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,458 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

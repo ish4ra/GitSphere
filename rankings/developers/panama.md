@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PA.json">JSON</a>
 
 </div>
 
@@ -661,44 +661,44 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/KARCOR"><img src="https://avatars.githubusercontent.com/u/132844013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KARCOR"><b>KARCOR</b></a><br><sub>&#64;KARCOR</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">10</td>
+<td><sub>Panama</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/luisgvalera"><img src="https://avatars.githubusercontent.com/u/61433922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisgvalera"><b>Luis Valera</b></a><br><sub>&#64;luisgvalera</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">7</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Emilylamasprogramadora"><img src="https://avatars.githubusercontent.com/u/338217899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emilylamasprogramadora"><b>EmilyLaMasProgramadora</b></a><br><sub>&#64;Emilylamasprogramadora</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Extibax"><img src="https://avatars.githubusercontent.com/u/29496152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Extibax"><b>Juan Bedoya (Bedoya Dev)</b></a><br><sub>&#64;Extibax</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">65</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/ralphdev"><img src="https://avatars.githubusercontent.com/u/16153863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ralphdev"><b>Rafael Martínez</b></a><br><sub>&#64;ralphdev</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">35</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Alek07"><img src="https://avatars.githubusercontent.com/u/35198616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alek07"><b>Alek Rutherford</b></a><br><sub>&#64;Alek07</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">23</td>
-<td><sub>Panama</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/KARCOR"><img src="https://avatars.githubusercontent.com/u/132844013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KARCOR"><b>KARCOR</b></a><br><sub>&#64;KARCOR</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">10</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>

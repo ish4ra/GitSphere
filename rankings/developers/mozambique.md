@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/GraHms"><img src="https://avatars.githubusercontent.com/u/12021468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GraHms"><b>Ismael GraHms</b></a><br><sub>&#64;GraHms</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">65</td>
+<td align="right"><b>132</b></td>
+<td align="right">66</td>
 <td><sub>Maputo</sub></td>
 </tr>
 <tr>

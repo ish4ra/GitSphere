@@ -1166,12 +1166,12 @@
 | 516 | [Tith Sopanha](https://github.com/panhapanha-kskt) <sub>&#64;panhapanha-kskt</sub> | **11** | 20 | <sub>Phnom Penh, Cambodia</sub> |
 | 517 | [Sengmeng Chho](https://github.com/sengmengchho) <sub>&#64;sengmengchho</sub> | **11** | 19 | <sub>Phnom Penh</sub> |
 | 518 | [MenglangHuo](https://github.com/huomenglang) <sub>&#64;huomenglang</sub> | **11** | 18 | <sub>Phnom Penh</sub> |
-| 519 | [Mean Pheakdey](https://github.com/itskdey) <sub>&#64;itskdey</sub> | **11** | 16 | <sub>Phnom Penh</sub> |
-| 520 | [Chhengchang](https://github.com/Chang-sys) <sub>&#64;Chang-sys</sub> | **11** | 15 | <sub>Institute of Technology of Camb…</sub> |
-| 521 | [十一十一.](https://github.com/lxriscute0501) <sub>&#64;lxriscute0501</sub> | **11** | 15 | <sub>Phnom Penh, Cambodia</sub> |
-| 522 | [មុនី រតន៍ (Muny Roth)](https://github.com/munyroth) <sub>&#64;munyroth</sub> | **11** | 15 | <sub>Phnom Penh, Cambodia</sub> |
-| 523 | [Bunkhloem Pel](https://github.com/BunkhloemPEL) <sub>&#64;BunkhloemPEL</sub> | **11** | 14 | <sub>Battambang, Cambodia</sub> |
-| 524 | [Sedtha Mao](https://github.com/Sedtha-019) <sub>&#64;Sedtha-019</sub> | **11** | 14 | <sub>Phnom Penh, Cambodia</sub> |
+| 519 | [Chhengchang](https://github.com/Chang-sys) <sub>&#64;Chang-sys</sub> | **11** | 15 | <sub>Institute of Technology of Camb…</sub> |
+| 520 | [十一十一.](https://github.com/lxriscute0501) <sub>&#64;lxriscute0501</sub> | **11** | 15 | <sub>Phnom Penh, Cambodia</sub> |
+| 521 | [មុនី រតន៍ (Muny Roth)](https://github.com/munyroth) <sub>&#64;munyroth</sub> | **11** | 15 | <sub>Phnom Penh, Cambodia</sub> |
+| 522 | [Bunkhloem Pel](https://github.com/BunkhloemPEL) <sub>&#64;BunkhloemPEL</sub> | **11** | 14 | <sub>Battambang, Cambodia</sub> |
+| 523 | [Sedtha Mao](https://github.com/Sedtha-019) <sub>&#64;Sedtha-019</sub> | **11** | 14 | <sub>Phnom Penh, Cambodia</sub> |
+| 524 | [Mean Pheakdey](https://github.com/itskdey) <sub>&#64;itskdey</sub> | **11** | 13 | <sub>Phnom Penh</sub> |
 | 525 | [Thai Kimly](https://github.com/Kimly8989) <sub>&#64;Kimly8989</sub> | **11** | 12 | <sub>Phnom Penh, Cambodia</sub> |
 | 526 | [Phal Chanouksa](https://github.com/phalchanouksa) <sub>&#64;phalchanouksa</sub> | **11** | 12 | <sub>Siem Reap, Cambodia</sub> |
 | 527 | [Chantara TITH](https://github.com/tctara) <sub>&#64;tctara</sub> | **11** | 10 | <sub>Phnom Penh</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,422 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,418 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 80 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;86k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;86k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MY.json">JSON</a>
 
 </div>
 
@@ -741,11 +741,11 @@
 | 107 | [❄️ festive soup / saturn](https://github.com/saturn-ess) <sub>&#64;saturn-ess</sub> | **142** | 2 | <sub>mostly in ss2 , docks / OSC are…</sub> |
 | 108 | [Faiz Mokhtar](https://github.com/faizmokh) <sub>&#64;faizmokh</sub> | **141** | 74 | <sub>Malaysia</sub> |
 | 109 | [Subba Rayudu](https://github.com/subbarayudu-j) <sub>&#64;subbarayudu-j</sub> | **141** | 11 | <sub>Malaysia</sub> |
-| 110 | [Leonardo Losoviz](https://github.com/leoloso) <sub>&#64;leoloso</sub> | **140** | 59 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 111 | [Tan Yu Xuan](https://github.com/weareblahs) <sub>&#64;weareblahs</sub> | **140** | 35 | <sub>Penang / Kuala Lumpur, Malaysia</sub> |
-| 112 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **139** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 113 | [Yan Cheng Cheok](https://github.com/yccheok) <sub>&#64;yccheok</sub> | **139** | 180 | <sub>Malaysia</sub> |
-| 114 | [Rex Low](https://github.com/rexlow) <sub>&#64;rexlow</sub> | **139** | 76 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 110 | [Rex Low](https://github.com/rexlow) <sub>&#64;rexlow</sub> | **140** | 76 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 111 | [Leonardo Losoviz](https://github.com/leoloso) <sub>&#64;leoloso</sub> | **140** | 59 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 112 | [Tan Yu Xuan](https://github.com/weareblahs) <sub>&#64;weareblahs</sub> | **140** | 35 | <sub>Penang / Kuala Lumpur, Malaysia</sub> |
+| 113 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **139** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 114 | [Yan Cheng Cheok](https://github.com/yccheok) <sub>&#64;yccheok</sub> | **139** | 180 | <sub>Malaysia</sub> |
 | 115 | [Mr Hery](https://github.com/mrhery) <sub>&#64;mrhery</sub> | **139** | 61 | <sub>Johor, Malaysia</sub> |
 | 116 | [Zulh](https://github.com/zulh-civo) <sub>&#64;zulh-civo</sub> | **139** | 17 | <sub>Kuala Lumpur</sub> |
 | 117 | [TM Lee](https://github.com/tmlee) <sub>&#64;tmlee</sub> | **138** | 81 | <sub>Kuala Lumpur, Malaysia</sub> |
@@ -755,15 +755,15 @@
 | 121 | [Pendakwah Teknologi](https://github.com/pendakwahteknologi) <sub>&#64;pendakwahteknologi</sub> | **137** | 24 | <sub>Malaysia</sub> |
 | 122 | [Thevesh Theva](https://github.com/Thevesh) <sub>&#64;Thevesh</sub> | **137** | 18 | <sub>Kuala Lumpur</sub> |
 | 123 | [Shravan](https://github.com/macvsrpro) <sub>&#64;macvsrpro</sub> | **137** | 12 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 124 | [ORCHORDS.COM](https://github.com/ORCHORDS) <sub>&#64;ORCHORDS</sub> | **137** | 2 | <sub>Malaysia</sub> |
-| 125 | [Awis](https://github.com/qir4ni) <sub>&#64;qir4ni</sub> | **134** | 35 | <sub>Malaysia</sub> |
+| 124 | [ORCHORDS.COM](https://github.com/ORCHORDS) <sub>&#64;ORCHORDS</sub> | **136** | 2 | <sub>Malaysia</sub> |
+| 125 | [Awis](https://github.com/qir4ni) <sub>&#64;qir4ni</sub> | **135** | 35 | <sub>Malaysia</sub> |
 | 126 | [Zakria Al murissi](https://github.com/zakriaalmorissi) <sub>&#64;zakriaalmorissi</sub> | **134** | 7 | <sub>malaysia</sub> |
 | 127 | [rocketscream](https://github.com/rocketscream) <sub>&#64;rocketscream</sub> | **133** | 29 | <sub>Malaysia</sub> |
 | 128 | [Howard13KamMunFu](https://github.com/Howard13Kam) <sub>&#64;Howard13Kam</sub> | **133** | 8 | <sub>No31 JALAN TAS 26 TAMAN TAS 251…</sub> |
 | 129 | [Eugene Goh](https://github.com/EugeneGohh) <sub>&#64;EugeneGohh</sub> | **132** | 44 | <sub>Kuala Lumpur &#124; Malaysia</sub> |
-| 130 | [Muhammad Norzariman Razari](https://github.com/shiburagi) <sub>&#64;shiburagi</sub> | **131** | 104 | <sub>Petaling Jaya, Selangor, Malays…</sub> |
-| 131 | [Rozilawati Dollah &#64; Md Zain](https://github.com/rozilawati) <sub>&#64;rozilawati</sub> | **131** | 17 | <sub>UTM, Skudai, Johor</sub> |
-| 132 | [Shahril Hamzan](https://github.com/shahrilhamzan) <sub>&#64;shahrilhamzan</sub> | **131** | 2 | <sub>Kota Bharu, Kelantan, Malaysia</sub> |
+| 130 | [Shahril Hamzan](https://github.com/shahrilhamzan) <sub>&#64;shahrilhamzan</sub> | **132** | 2 | <sub>Kota Bharu, Kelantan, Malaysia</sub> |
+| 131 | [Muhammad Norzariman Razari](https://github.com/shiburagi) <sub>&#64;shiburagi</sub> | **131** | 104 | <sub>Petaling Jaya, Selangor, Malays…</sub> |
+| 132 | [Rozilawati Dollah &#64; Md Zain](https://github.com/rozilawati) <sub>&#64;rozilawati</sub> | **131** | 17 | <sub>UTM, Skudai, Johor</sub> |
 | 133 | [&#64;Capcon Asia I Headhunter I Executive S…](https://github.com/Capcon-Asia) <sub>&#64;Capcon-Asia</sub> | **130** | 2 | <sub>Kuala Lumpur</sub> |
 | 134 | [LeonardDev](https://github.com/Leonardoleo) <sub>&#64;Leonardoleo</sub> | **128** | 103 | <sub>Selangor,Malaysia</sub> |
 | 135 | [Azizul Hakimi Mohd Yussuf Izzudin](https://github.com/ahmyi) <sub>&#64;ahmyi</sub> | **128** | 53 | <sub>Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

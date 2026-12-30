@@ -5,7 +5,7 @@
 "country": {"code":"GH","name":"Ghana","slug":"ghana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":46,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":69,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":5,"terms":108,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":46,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":69,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":8,"terms":108,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk4Mjk4MTA0Ng==","name":"QuickApp","nameWithOwner":"emonney/QuickApp","url":"https://github.com/emonney/QuickApp","description":"AI-ready reference architecture for Angular / ASP.NET Core projects. A hardened foundation with secure authentication, authorization, role and user management,…","stars":1352,"forks":619,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2017-02-23T23:22:36Z","pushedAt":"2026-12-29T23:42:13Z","archived":false,"owner":{"login":"emonney","name":"Ebenezer Monney","type":"User","url":"https://github.com/emonney","location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"R_kgDOWSVt2w","name":"vir2-electri6ity","nameWithOwner":"liangdouglas4432/vir2-electri6ity","url":"https://github.com/liangdouglas4432/vir2-electri6ity","description":"Vir2 Electri6ity is a virtual electric guitar sample library for Windows music production. Includes six electric guitars, DI and amped signals, and 4000+ artic…","stars":746,"forks":0,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-12-14T00:11:45Z","pushedAt":"2026-12-29T22:14:41Z","archived":false,"owner":{"login":"liangdouglas4432","name":null,"type":"User","url":"https://github.com/liangdouglas4432","location":"Accra","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNTE5MTg2OTA=","name":"mel","nameWithOwner":"GrottoPress/mel","url":"https://github.com/GrottoPress/mel","description":"A scalable asynchronous event-driven jobs engine","stars":47,"forks":0,"primaryLanguage":"Crystal","license":{"spdxId":"MIT"},"createdAt":"2021-03-26T21:41:29Z","pushedAt":"2026-11-05T15:17:33Z","archived":false,"owner":{"login":"GrottoPress","name":"GrottoPress","type":"Organization","url":"https://github.com/GrottoPress","location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOKM3d9Q","name":"CONTENT","nameWithOwner":"elidotco/CONTENT","url":"https://github.com/elidotco/CONTENT","description":null,"stars":46,"forks":13,"primaryLanguage":"CSS","license":null,"createdAt":"2023-08-29T12:36:11Z","pushedAt":"2024-08-23T21:02:28Z","archived":false,"owner":{"login":"elidotco","name":"Ebenezer Ametepeh","type":"User","url":"https://github.com/elidotco","location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "5c90431a03f2c753",
-"updatedAt": "2026-12-30T21:57:36.185Z",
+"contentHash": "95c5ba787401e9e7",
+"updatedAt": "2026-12-30T22:34:44.498Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-30T21:57:36.185Z"
+"generatedAt": "2026-12-30T22:34:44.498Z"
 }

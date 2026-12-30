@@ -774,21 +774,21 @@
 | 140 | [Bilel Khlaifia](https://github.com/khlaifiabilel) <sub>&#64;khlaifiabilel</sub> | **144** | 270 | <sub>Cape Town, South Africa</sub> |
 | 141 | [Mukwevho](https://github.com/GeredaDotNet) <sub>&#64;GeredaDotNet</sub> | **142** | 2 | <sub>Johannesburg</sub> |
 | 142 | [Thabo Moyo](https://github.com/karimbrahim) <sub>&#64;karimbrahim</sub> | **141** | 2 | <sub>Johannesburg, South Africa</sub> |
-| 143 | [Silindile Comfort Mashele](https://github.com/mashelesc) <sub>&#64;mashelesc</sub> | **140** | 5 | <sub>JHB, South Africa</sub> |
-| 144 | [Kevin Kotze](https://github.com/KevinKotze) <sub>&#64;KevinKotze</sub> | **139** | 66 | <sub>Cape Town</sub> |
-| 145 | [Minenhle Nkosi](https://github.com/MinenhleNkosi) <sub>&#64;MinenhleNkosi</sub> | **139** | 60 | <sub>Midrand, Gauteng</sub> |
-| 146 | [Jon Calder](https://github.com/jonmcalder) <sub>&#64;jonmcalder</sub> | **138** | 167 | <sub>Cape Town, South Africa</sub> |
-| 147 | [dunxen](https://github.com/dunxen) <sub>&#64;dunxen</sub> | **138** | 142 | <sub>South Africa</sub> |
-| 148 | [Siyabulela Mathe](https://github.com/SiyaMathe) <sub>&#64;SiyaMathe</sub> | **138** | 28 | <sub>uMhlanga, Durban.</sub> |
+| 143 | [Kevin Kotze](https://github.com/KevinKotze) <sub>&#64;KevinKotze</sub> | **139** | 66 | <sub>Cape Town</sub> |
+| 144 | [Minenhle Nkosi](https://github.com/MinenhleNkosi) <sub>&#64;MinenhleNkosi</sub> | **139** | 60 | <sub>Midrand, Gauteng</sub> |
+| 145 | [Siyabulela Mathe](https://github.com/SiyaMathe) <sub>&#64;SiyaMathe</sub> | **139** | 28 | <sub>uMhlanga, Durban.</sub> |
+| 146 | [Silindile Comfort Mashele](https://github.com/mashelesc) <sub>&#64;mashelesc</sub> | **139** | 5 | <sub>JHB, South Africa</sub> |
+| 147 | [Jon Calder](https://github.com/jonmcalder) <sub>&#64;jonmcalder</sub> | **138** | 167 | <sub>Cape Town, South Africa</sub> |
+| 148 | [dunxen](https://github.com/dunxen) <sub>&#64;dunxen</sub> | **138** | 142 | <sub>South Africa</sub> |
 | 149 | [Maciej Fijalkowski](https://github.com/fijal) <sub>&#64;fijal</sub> | **137** | 43 | <sub>Cape Town</sub> |
 | 150 | [Greg Kempe](https://github.com/longhotsummer) <sub>&#64;longhotsummer</sub> | **137** | 27 | <sub>Cape Town, South Africa</sub> |
 | 151 | [Mashy](https://github.com/Mashiane) <sub>&#64;Mashiane</sub> | **136** | 625 | <sub>South Africa</sub> |
 | 152 | [Teboho Thapeli](https://github.com/teboho-thapeli) <sub>&#64;teboho-thapeli</sub> | **136** | 2 | <sub>South Africa</sub> |
 | 153 | [Andy Tudhope](https://github.com/andytudhope) <sub>&#64;andytudhope</sub> | **135** | 105 | <sub>South Africa</sub> |
-| 154 | [teboo.dev](https://github.com/tebohonthako) <sub>&#64;tebohonthako</sub> | **134** | 62 | <sub>South Africa</sub> |
-| 155 | [Mfumu Wealth Mabunda](https://github.com/TheOptimisticDev) <sub>&#64;TheOptimisticDev</sub> | **134** | 59 | <sub>Johannesburg</sub> |
-| 156 | [SSIMBWA BASHIR](https://github.com/bashirssimbwa) <sub>&#64;bashirssimbwa</sub> | **134** | 30 | <sub>Johannesburg, South Africa</sub> |
-| 157 | [Lawrence Afriyie](https://github.com/LorryAfriyie) <sub>&#64;LorryAfriyie</sub> | **134** | 27 | <sub>South Africa</sub> |
+| 154 | [Lawrence Afriyie](https://github.com/LorryAfriyie) <sub>&#64;LorryAfriyie</sub> | **135** | 27 | <sub>South Africa</sub> |
+| 155 | [teboo.dev](https://github.com/tebohonthako) <sub>&#64;tebohonthako</sub> | **134** | 62 | <sub>South Africa</sub> |
+| 156 | [Mfumu Wealth Mabunda](https://github.com/TheOptimisticDev) <sub>&#64;TheOptimisticDev</sub> | **134** | 59 | <sub>Johannesburg</sub> |
+| 157 | [SSIMBWA BASHIR](https://github.com/bashirssimbwa) <sub>&#64;bashirssimbwa</sub> | **134** | 30 | <sub>Johannesburg, South Africa</sub> |
 | 158 | [Mathabathe Tokelo](https://github.com/MathabatheTokelo) <sub>&#64;MathabatheTokelo</sub> | **134** | 13 | <sub>South Africa</sub> |
 | 159 | [Petrus Theron](https://github.com/theronic) <sub>&#64;theronic</sub> | **133** | 167 | <sub>Cape Town, South Africa</sub> |
 | 160 | [Gift](https://github.com/GiftMothusi) <sub>&#64;GiftMothusi</sub> | **133** | 49 | <sub>South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

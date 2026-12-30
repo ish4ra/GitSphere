@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,481** developers ranked
+**250** countries and territories · **168,482** developers ranked
 
 <sub>🟢 171 published · 🟡 79 provisional</sub>
 
@@ -165,7 +165,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 46 | 🇲🇻 [Maldives](./maldives.md) | 🟢 887 | 3.5k | <sub>&#64;CustomIcon · 209</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟢 695 | 2.0k | <sub>&#64;esticrayon · 623</sub> |
 | 48 | 🇰🇵 [North Korea](./north-korea.md) | 🟢 582 | 1.8k | <sub>&#64;lijiaxing1997 · 219</sub> |
-| 49 | 🇧🇹 [Bhutan](./bhutan.md) | 🟢 790 | 1.7k | <sub>&#64;kinleyrabgay · 140</sub> |
+| 49 | 🇧🇹 [Bhutan](./bhutan.md) | 🟢 790 | 1.7k | <sub>&#64;kinleyrabgay · 139</sub> |
 | 50 | 🇧🇳 [Brunei](./brunei.md) | 🟢 350 | 1.0k | <sub>&#64;notanonymouse · 190</sub> |
 | 51 | 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟢 219 | 392 | <sub>&#64;Akokonunes · 77</sub> |
 
@@ -222,7 +222,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 45 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟢 273 | 1.3k | <sub>&#64;miohtama · 572</sub> |
 | 46 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 136 | 1.3k | <sub>&#64;rahulwagh · 634</sub> |
 | 47 | 🇬🇬 [Guernsey](./guernsey.md) | 🟢 153 | 1.0k | <sub>&#64;damieng · 776</sub> |
-| 48 | 🇲🇨 [Monaco](./monaco.md) | 🟢 393 | 966 | <sub>&#64;aplatoff · 131</sub> |
+| 48 | 🇲🇨 [Monaco](./monaco.md) | 🟢 394 | 980 | <sub>&#64;aplatoff · 131</sub> |
 | 49 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟢 135 | 689 | <sub>&#64;kruseio · 187</sub> |
 | 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟢 132 | 576 | <sub>&#64;agustingianni · 215</sub> |
 | 51 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟢 63 | 370 | <sub>&#64;10d9e · 107</sub> |

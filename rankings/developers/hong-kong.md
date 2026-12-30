@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/kennytm"><img src="https://avatars.githubusercontent.com/u/103023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennytm"><b>kennytm</b></a><br><sub>&#64;kennytm</sub></td>
-<td align="right"><b>893</b></td>
+<td align="right"><b>892</b></td>
 <td align="right">144</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -946,15 +946,15 @@
 | 304 | [Litao Zhou](https://github.com/ltzone) <sub>&#64;ltzone</sub> | **140** | 28 | <sub>Hong Kong</sub> |
 | 305 | [ChenxinAn](https://github.com/ChenxinAn-fdu) <sub>&#64;ChenxinAn-fdu</sub> | **140** | 17 | <sub>Hong Kong</sub> |
 | 306 | [Louis Law, louiscklaw](https://github.com/louiscklaw) <sub>&#64;louiscklaw</sub> | **139** | 1,137 | <sub>Hong Kong</sub> |
-| 307 | [VoldeSec](https://github.com/VoldeSec) <sub>&#64;VoldeSec</sub> | **139** | 18 | <sub>Hong Kong</sub> |
-| 308 | [Philip R. Zhang](https://github.com/rphilipzhang) <sub>&#64;rphilipzhang</sub> | **138** | 128 | <sub>Hong Kong, Beijing, Shenzhen</sub> |
-| 309 | [WhiteNoise](https://github.com/davidqw) <sub>&#64;davidqw</sub> | **138** | 72 | <sub>HongKong</sub> |
+| 307 | [WhiteNoise](https://github.com/davidqw) <sub>&#64;davidqw</sub> | **139** | 72 | <sub>HongKong</sub> |
+| 308 | [VoldeSec](https://github.com/VoldeSec) <sub>&#64;VoldeSec</sub> | **139** | 18 | <sub>Hong Kong</sub> |
+| 309 | [Philip R. Zhang](https://github.com/rphilipzhang) <sub>&#64;rphilipzhang</sub> | **138** | 128 | <sub>Hong Kong, Beijing, Shenzhen</sub> |
 | 310 | [Tianhe Wu](https://github.com/TianheWu) <sub>&#64;TianheWu</sub> | **138** | 51 | <sub>Hong Kong</sub> |
 | 311 | [Zj-BinXia](https://github.com/Zj-BinXia) <sub>&#64;Zj-BinXia</sub> | **137** | 19 | <sub>Hong Kong</sub> |
-| 312 | [Kevin Leung](https://github.com/kevinresol) <sub>&#64;kevinresol</sub> | **136** | 393 | <sub>Sydney / Hong Kong</sub> |
-| 313 | [Li Hao](https://github.com/cpsxhao) <sub>&#64;cpsxhao</sub> | **136** | 21 | <sub>Hong Kong / Beijing</sub> |
-| 314 | [Wei Ma](https://github.com/Lemma1) <sub>&#64;Lemma1</sub> | **136** | 15 | <sub>Hong Kong</sub> |
-| 315 | [Sansa Gong](https://github.com/summmeer) <sub>&#64;summmeer</sub> | **136** | 15 | <sub>Hong Kong</sub> |
+| 312 | [Sansa Gong](https://github.com/summmeer) <sub>&#64;summmeer</sub> | **137** | 15 | <sub>Hong Kong</sub> |
+| 313 | [Kevin Leung](https://github.com/kevinresol) <sub>&#64;kevinresol</sub> | **136** | 393 | <sub>Sydney / Hong Kong</sub> |
+| 314 | [Li Hao](https://github.com/cpsxhao) <sub>&#64;cpsxhao</sub> | **136** | 21 | <sub>Hong Kong / Beijing</sub> |
+| 315 | [Wei Ma](https://github.com/Lemma1) <sub>&#64;Lemma1</sub> | **136** | 15 | <sub>Hong Kong</sub> |
 | 316 | [Runsen Xu](https://github.com/RunsenXu) <sub>&#64;RunsenXu</sub> | **135** | 4 | <sub>Hong Kong</sub> |
 | 317 | [Chun](https://github.com/chunlaw) <sub>&#64;chunlaw</sub> | **134** | 73 | <sub>Hong Kong</sub> |
 | 318 | [graphemecluster](https://github.com/graphemecluster) <sub>&#64;graphemecluster</sub> | **134** | 71 | <sub>Hong Kong</sub> |
@@ -965,11 +965,11 @@
 | 323 | [Lingyun Yang](https://github.com/mental2008) <sub>&#64;mental2008</sub> | **133** | 48 | <sub>Hangzhou ⇌ Hong Kong</sub> |
 | 324 | [Andrew Byrd](https://github.com/abyrd) <sub>&#64;abyrd</sub> | **133** | 33 | <sub>Hong Kong</sub> |
 | 325 | [Alex Young](https://github.com/foray1010) <sub>&#64;foray1010</sub> | **133** | 23 | <sub>Hong Kong</sub> |
-| 326 | [Hui Zeng](https://github.com/HuiZeng) <sub>&#64;HuiZeng</sub> | **133** | 7 | <sub>Hong Kong</sub> |
-| 327 | [IchHabeKeineNamen](https://github.com/Banyc) <sub>&#64;Banyc</sub> | **132** | 244 | <sub>Hong Kong</sub> |
-| 328 | [Yuchong Xie](https://github.com/Yu3H0) <sub>&#64;Yu3H0</sub> | **132** | 19 | <sub>Hong Kong</sub> |
-| 329 | [ozlinex](https://github.com/ozline) <sub>&#64;ozline</sub> | **131** | 33 | <sub>Hong Kong</sub> |
-| 330 | [Tavakkulzade](https://github.com/Tavakkulzade) <sub>&#64;Tavakkulzade</sub> | **131** | 0 | <sub>Hong Kong</sub> |
+| 326 | [Yuchong Xie](https://github.com/Yu3H0) <sub>&#64;Yu3H0</sub> | **133** | 19 | <sub>Hong Kong</sub> |
+| 327 | [Hui Zeng](https://github.com/HuiZeng) <sub>&#64;HuiZeng</sub> | **133** | 7 | <sub>Hong Kong</sub> |
+| 328 | [IchHabeKeineNamen](https://github.com/Banyc) <sub>&#64;Banyc</sub> | **132** | 244 | <sub>Hong Kong</sub> |
+| 329 | [Tavakkulzade](https://github.com/Tavakkulzade) <sub>&#64;Tavakkulzade</sub> | **132** | 0 | <sub>Hong Kong</sub> |
+| 330 | [ozlinex](https://github.com/ozline) <sub>&#64;ozline</sub> | **131** | 33 | <sub>Hong Kong</sub> |
 | 331 | [Weiyang Jin](https://github.com/WayneJin0918) <sub>&#64;WayneJin0918</sub> | **130** | 41 | <sub>Hongkong</sub> |
 | 332 | [scliu](https://github.com/scliubit) <sub>&#64;scliubit</sub> | **130** | 15 | <sub>Hong Kong</sub> |
 | 333 | [Y. Xiong](https://github.com/ycxioooong) <sub>&#64;ycxioooong</sub> | **130** | 9 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

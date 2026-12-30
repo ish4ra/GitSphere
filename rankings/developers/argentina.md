@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/bevacqua"><img src="https://avatars.githubusercontent.com/u/934293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bevacqua"><b>Nicolás Bevacqua</b></a><br><sub>&#64;bevacqua</sub></td>
-<td align="right"><b>4,830</b></td>
+<td align="right"><b>4,831</b></td>
 <td align="right">292</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -957,10 +957,10 @@
 | 315 | [Joel Alejandro Villarreal Bertoldi](https://github.com/joelalejandro) <sub>&#64;joelalejandro</sub> | **137** | 155 | <sub>Posadas, AR</sub> |
 | 316 | [Juan Martín Sotuyo Dodero](https://github.com/jsotuyod) <sub>&#64;jsotuyod</sub> | **137** | 6 | <sub>Buenos Aires, Argentina</sub> |
 | 317 | [Juan Manuel Garcia](https://github.com/jmg) <sub>&#64;jmg</sub> | **136** | 72 | <sub>Buenos Aires, Argentina</sub> |
-| 318 | [Laura Carelli](https://github.com/lccarelli) <sub>&#64;lccarelli</sub> | **136** | 72 | <sub>Argentina</sub> |
-| 319 | [Hernán Vignolo](https://github.com/hvignolo87) <sub>&#64;hvignolo87</sub> | **136** | 12 | <sub>Buenos Aires, Argentina</sub> |
-| 320 | [Demian Ferreiro](https://github.com/epidemian) <sub>&#64;epidemian</sub> | **135** | 62 | <sub>Bariloche, Argentina</sub> |
-| 321 | [Andrea Gomez Vargas](https://github.com/SoyAndrea) <sub>&#64;SoyAndrea</sub> | **135** | 54 | <sub>Buenos Aires</sub> |
+| 318 | [Laura Carelli](https://github.com/lccarelli) <sub>&#64;lccarelli</sub> | **135** | 72 | <sub>Argentina</sub> |
+| 319 | [Demian Ferreiro](https://github.com/epidemian) <sub>&#64;epidemian</sub> | **135** | 62 | <sub>Bariloche, Argentina</sub> |
+| 320 | [Andrea Gomez Vargas](https://github.com/SoyAndrea) <sub>&#64;SoyAndrea</sub> | **135** | 54 | <sub>Buenos Aires</sub> |
+| 321 | [Hernán Vignolo](https://github.com/hvignolo87) <sub>&#64;hvignolo87</sub> | **135** | 12 | <sub>Buenos Aires, Argentina</sub> |
 | 322 | [Martin Ribelotta](https://github.com/martinribelotta) <sub>&#64;martinribelotta</sub> | **134** | 86 | <sub>Argentina</sub> |
 | 323 | [Fernandez Lucas](https://github.com/LucasFernandez11) <sub>&#64;LucasFernandez11</sub> | **134** | 35 | <sub>Argentina, Buenos Aires</sub> |
 | 324 | [Nicolas Jafelle](https://github.com/nicolasjafelle) <sub>&#64;nicolasjafelle</sub> | **134** | 21 | <sub>Buenos Aires, Argentina</sub> |
@@ -968,11 +968,11 @@
 | 326 | [Michael Martinez](https://github.com/bkmay1417) <sub>&#64;bkmay1417</sub> | **133** | 17 | <sub>argentina</sub> |
 | 327 | [Augusto Lemble](https://github.com/AugustoL) <sub>&#64;AugustoL</sub> | **132** | 77 | <sub>Argentina</sub> |
 | 328 | [Gerardo Grignoli](https://github.com/gerardog) <sub>&#64;gerardog</sub> | **132** | 34 | <sub>Buenos Aires, Argentina</sub> |
-| 329 | [Pablo Rosa](https://github.com/panicoro) <sub>&#64;panicoro</sub> | **132** | 25 | <sub>Córdoba, Argentina</sub> |
-| 330 | [Luke](https://github.com/lucasromerodb) <sub>&#64;lucasromerodb</sub> | **132** | 20 | <sub>Buenos Aires, Argentina</sub> |
-| 331 | [luzlloveras](https://github.com/luzlloveras) <sub>&#64;luzlloveras</sub> | **132** | 15 | <sub>Buenos Aires, Argentina</sub> |
-| 332 | [Lisandro Alarcón](https://github.com/allkern) <sub>&#64;allkern</sub> | **131** | 56 | <sub>Argentina</sub> |
-| 333 | [Luca Lombardo](https://github.com/Lucacux) <sub>&#64;Lucacux</sub> | **131** | 34 | <sub>Buenos Aires, Argentina.</sub> |
+| 329 | [Luca Lombardo](https://github.com/Lucacux) <sub>&#64;Lucacux</sub> | **132** | 34 | <sub>Buenos Aires, Argentina.</sub> |
+| 330 | [Pablo Rosa](https://github.com/panicoro) <sub>&#64;panicoro</sub> | **132** | 25 | <sub>Córdoba, Argentina</sub> |
+| 331 | [Luke](https://github.com/lucasromerodb) <sub>&#64;lucasromerodb</sub> | **132** | 20 | <sub>Buenos Aires, Argentina</sub> |
+| 332 | [luzlloveras](https://github.com/luzlloveras) <sub>&#64;luzlloveras</sub> | **132** | 15 | <sub>Buenos Aires, Argentina</sub> |
+| 333 | [Lisandro Alarcón](https://github.com/allkern) <sub>&#64;allkern</sub> | **131** | 56 | <sub>Argentina</sub> |
 | 334 | [Mister](https://github.com/thanksmister) <sub>&#64;thanksmister</sub> | **131** | 33 | <sub>Buenos Aires, Argentina</sub> |
 | 335 | [Patricio Mac Adden](https://github.com/patriciomacadden) <sub>&#64;patriciomacadden</sub> | **130** | 96 | <sub>City Bell, Argentina</sub> |
 | 336 | [Ezequiel](https://github.com/EzequielEdOjeda) <sub>&#64;EzequielEdOjeda</sub> | **130** | 24 | <sub>Argentina</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

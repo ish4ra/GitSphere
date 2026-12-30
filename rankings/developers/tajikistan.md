@@ -786,9 +786,9 @@
 | 152 | [Suhrob Gafurov](https://github.com/gafurovsuhrob) <sub>&#64;gafurovsuhrob</sub> | **13** | 12 | <sub>Dushanbe, Tajikistan</sub> |
 | 153 | [Bakhtovar Umarov](https://github.com/bakhtovar) <sub>&#64;bakhtovar</sub> | **13** | 10 | <sub>Dushanbe, Tajikistan</sub> |
 | 154 | [Raihana Ahmadi](https://github.com/Riyhana) <sub>&#64;Riyhana</sub> | **13** | 9 | <sub>Tajikistan</sub> |
-| 155 | [ilhoms](https://github.com/saidovv) <sub>&#64;saidovv</sub> | **13** | 8 | <sub>Dushanbe</sub> |
-| 156 | [Shahboz Shodiev](https://github.com/ShahbozHalim) <sub>&#64;ShahbozHalim</sub> | **13** | 7 | <sub>Dushanbe, Tajikistan</sub> |
-| 157 | [Muhammadjon Sharipov](https://github.com/tajweb) <sub>&#64;tajweb</sub> | **13** | 7 | <sub>Dushanbe, Tajikistan</sub> |
+| 155 | [Muhammadjon Sharipov](https://github.com/tajweb) <sub>&#64;tajweb</sub> | **13** | 9 | <sub>Dushanbe, Tajikistan</sub> |
+| 156 | [ilhoms](https://github.com/saidovv) <sub>&#64;saidovv</sub> | **13** | 8 | <sub>Dushanbe</sub> |
+| 157 | [Shahboz Shodiev](https://github.com/ShahbozHalim) <sub>&#64;ShahbozHalim</sub> | **13** | 7 | <sub>Dushanbe, Tajikistan</sub> |
 | 158 | [Jamoliddin](https://github.com/JamolHojahon) <sub>&#64;JamolHojahon</sub> | **13** | 5 | <sub>Tajikistan, Dushanbe</sub> |
 | 159 | [Shukurzoda Saidmehroj](https://github.com/SaidMehroj) <sub>&#64;SaidMehroj</sub> | **13** | 3 | <sub>Dushanbe, Tajikistan</sub> |
 | 160 | [Fotima Yorova](https://github.com/YorovaFotima) <sub>&#64;YorovaFotima</sub> | **13** | 3 | <sub>Dushanbe</sub> |

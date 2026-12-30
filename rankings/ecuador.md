@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Carlos487.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Carlos487/awesome-wpf"><b>Carlos487/awesome-wpf</b></a><br><sub>A collection of awesome WPF resources, libraries and UI controls.</sub></td>
-<td align="right"><b>2,172</b></td>
+<td align="right"><b>2,171</b></td>
 <td align="right">210</td>
 <td>C#</td>
 </tr>
@@ -563,38 +563,38 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/mat1520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mat1520/telegram-bot-cc-checker-"><b>mat1520/telegram-bot-cc-checker-</b></a><br><sub>Bot de Telegram diseñado con fines educativos para validar medeiante gateways números de tarjetas generadas medainte el…</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">77</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><img src="https://github.com/br-programmer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/br-programmer/flutter-samples"><b>br-programmer/flutter-samples</b></a><br><sub>Flutter Samples</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">44</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a> <sub>archived</sub><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">24</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/Patio"><b>asantibanez/Patio</b></a><br><sub>A minimalistic Android view widget for selecting multiple images</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">18</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/moonstar-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonstar-x/discord-tts-bot"><b>moonstar-x/discord-tts-bot</b></a><br><sub>A Text-to-Speech bot for Discord.</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">91</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/mat1520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mat1520/telegram-bot-cc-checker-"><b>mat1520/telegram-bot-cc-checker-</b></a><br><sub>Bot de Telegram diseñado con fines educativos para validar medeiante gateways números de tarjetas generadas medainte el…</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">72</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">83</td>

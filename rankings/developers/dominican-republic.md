@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;34k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;34k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DO.json">JSON</a>
 
 </div>
 
@@ -1186,10 +1186,10 @@
 | 536 | [Daniel Patricio](https://github.com/danipv54) <sub>&#64;danipv54</sub> | **14** | 27 | <sub>Dominican Republic</sub> |
 | 537 | [Ronald Ogando](https://github.com/reon150) <sub>&#64;reon150</sub> | **14** | 22 | <sub>Dominican Republic</sub> |
 | 538 | [HitogiDev](https://github.com/HitogiDev) <sub>&#64;HitogiDev</sub> | **14** | 21 | <sub>Dominican Republic</sub> |
-| 539 | [Jhon Albert Guzman Rosario](https://github.com/JhonAlbert06) <sub>&#64;JhonAlbert06</sub> | **14** | 20 | <sub>Dominican Republic</sub> |
-| 540 | [Michael Arias](https://github.com/mikearias3) <sub>&#64;mikearias3</sub> | **14** | 20 | <sub>Dominican Republic</sub> |
-| 541 | [Rafael Santos](https://github.com/rafrsr) <sub>&#64;rafrsr</sub> | **14** | 20 | <sub>Dominican Republic</sub> |
-| 542 | [EGavilan Media](https://github.com/EGavilan-Media) <sub>&#64;EGavilan-Media</sub> | **14** | 19 | <sub>Dominican Republic</sub> |
+| 539 | [Michael Arias](https://github.com/mikearias3) <sub>&#64;mikearias3</sub> | **14** | 20 | <sub>Dominican Republic</sub> |
+| 540 | [Rafael Santos](https://github.com/rafrsr) <sub>&#64;rafrsr</sub> | **14** | 20 | <sub>Dominican Republic</sub> |
+| 541 | [EGavilan Media](https://github.com/EGavilan-Media) <sub>&#64;EGavilan-Media</sub> | **14** | 19 | <sub>Dominican Republic</sub> |
+| 542 | [Jhon Albert Guzman Rosario](https://github.com/JhonAlbert06) <sub>&#64;JhonAlbert06</sub> | **14** | 19 | <sub>Dominican Republic</sub> |
 | 543 | [Junior Suarez](https://github.com/jsuarezwd) <sub>&#64;jsuarezwd</sub> | **14** | 18 | <sub>Santiago, Dominican Republic</sub> |
 | 544 | [Soribel S.B](https://github.com/So-Sori) <sub>&#64;So-Sori</sub> | **14** | 18 | <sub>República Dominicana</sub> |
 | 545 | [Francis Goris Payano](https://github.com/fgpayano) <sub>&#64;fgpayano</sub> | **14** | 15 | <sub>Santo Domingo, Dominican Republ…</sub> |
@@ -1416,8 +1416,8 @@
 | 758 | [Franyeliza Rodriguez Lanfranco](https://github.com/RlYeli02) <sub>&#64;RlYeli02</sub> | **10** | 23 | <sub>Dominican Republic.</sub> |
 | 759 | [Cesar Peña](https://github.com/cesar18pena) <sub>&#64;cesar18pena</sub> | **10** | 22 | <sub>Dominican Republic</sub> |
 | 760 | [José Doñe](https://github.com/josedoneguillen) <sub>&#64;josedoneguillen</sub> | **10** | 22 | <sub>Dominican Republic</sub> |
-| 761 | [Addison Reyes](https://github.com/AddisonReyes) <sub>&#64;AddisonReyes</sub> | **10** | 20 | <sub>Dominican Republic</sub> |
-| 762 | [Yuyi Kimura](https://github.com/ypk46) <sub>&#64;ypk46</sub> | **10** | 20 | <sub>Dominican Republic</sub> |
+| 761 | [Yuyi Kimura](https://github.com/ypk46) <sub>&#64;ypk46</sub> | **10** | 21 | <sub>Dominican Republic</sub> |
+| 762 | [Addison Reyes](https://github.com/AddisonReyes) <sub>&#64;AddisonReyes</sub> | **10** | 20 | <sub>Dominican Republic</sub> |
 | 763 | [Eddy Cordero](https://github.com/EddyCordero) <sub>&#64;EddyCordero</sub> | **10** | 18 | <sub>Santo Domingo Dominican Republic</sub> |
 | 764 | [Felix Ramirez](https://github.com/fj-ramirez) <sub>&#64;fj-ramirez</sub> | **10** | 18 | <sub>Dominican Republic</sub> |
 | 765 | [Jaime Rojas](https://github.com/lombritz) <sub>&#64;lombritz</sub> | **10** | 18 | <sub>Santo Domingo, Dominican Republ…</sub> |

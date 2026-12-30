@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal</sub></td>
-<td align="right"><b>2,588</b></td>
+<td align="right"><b>2,586</b></td>
 <td align="right">484</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/danielgindi"><img src="https://avatars.githubusercontent.com/u/366926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielgindi"><b>Daniel Cohen Gindi</b></a><br><sub>&#64;danielgindi</sub></td>
-<td align="right"><b>1,458</b></td>
+<td align="right"><b>1,459</b></td>
 <td align="right">201</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -801,7 +801,7 @@
 | 167 | [Adam Goldschmidt](https://github.com/AdamGold) <sub>&#64;AdamGold</sub> | **144** | 65 | <sub>Israel</sub> |
 | 168 | [David Yahalomi](https://github.com/davidyaha) <sub>&#64;davidyaha</sub> | **142** | 87 | <sub>Tel Aviv</sub> |
 | 169 | [Mika Brill](https://github.com/mikaww1) <sub>&#64;mikaww1</sub> | **142** | 3 | <sub>Israel</sub> |
-| 170 | [Gilad Shoham](https://github.com/GiladShoham) <sub>&#64;GiladShoham</sub> | **140** | 83 | <sub>Tel-Aviv, Israel</sub> |
+| 170 | [Gilad Shoham](https://github.com/GiladShoham) <sub>&#64;GiladShoham</sub> | **140** | 84 | <sub>Tel-Aviv, Israel</sub> |
 | 171 | [Tomer Shalev](https://github.com/HendrixString) <sub>&#64;HendrixString</sub> | **140** | 27 | <sub>Israel</sub> |
 | 172 | [Felix Kreuk](https://github.com/felixkreuk) <sub>&#64;felixkreuk</sub> | **140** | 21 | <sub>Israel</sub> |
 | 173 | [Ewerton Daniel](https://github.com/EwertonDaniel) <sub>&#64;EwertonDaniel</sub> | **140** | 11 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

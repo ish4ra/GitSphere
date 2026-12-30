@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/chronoss09"><img src="https://avatars.githubusercontent.com/u/17669980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chronoss09"><b>Chronoss</b></a><br><sub>&#64;chronoss09 · 220 followers</sub></td>
+<td align="right"><b>276</b></td>
+<td align="right">235</td>
+<td align="right">7</td>
+<td align="right">1</td>
+<td align="right">26</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/lafondcodeur"><img src="https://avatars.githubusercontent.com/u/209613762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lafondcodeur"><b>MACK LAFOND De Boumas</b></a><br><sub>&#64;lafondcodeur · 3 followers</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">189</td>
@@ -439,22 +448,13 @@
 <td align="right">27</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Styven-Emmanuel-Dev"><img src="https://avatars.githubusercontent.com/u/277920392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Styven-Emmanuel-Dev"><b>Styven Emmanuel</b></a><br><sub>&#64;Styven-Emmanuel-Dev · 30 followers</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">227</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/chronoss09"><img src="https://avatars.githubusercontent.com/u/17669980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chronoss09"><b>Chronoss</b></a><br><sub>&#64;chronoss09 · 220 followers</sub></td>
-<td align="right"><b>240</b></td>
-<td align="right">200</td>
-<td align="right">7</td>
-<td align="right">1</td>
-<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -468,10 +468,10 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/JBixx"><img src="https://avatars.githubusercontent.com/u/191575966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JBixx"><b>HIRWA Jean Baptiste</b></a><br><sub>&#64;JBixx · 10 followers</sub></td>
-<td align="right"><b>234</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">165</td>
 <td align="right">8</td>
-<td align="right">31</td>
+<td align="right">33</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -513,8 +513,8 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/Chadrac-WAKOMYA"><img src="https://avatars.githubusercontent.com/u/71828333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chadrac-WAKOMYA"><b>KIGHUNDILA WAKOMYA Chadrac</b></a><br><sub>&#64;Chadrac-WAKOMYA · 2 followers</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">189</td>
+<td align="right"><b>209</b></td>
+<td align="right">188</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1431,9 +1431,9 @@
 | 🥇 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **267** | #6 |
 | 🥈 | [Espoir LOEMBA](https://github.com/Espoir-Loem) <sub>&#64;Espoir-Loem</sub> | **61** | #1 |
 | 🥉 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **48** | #49 |
-| 4 | [Berenis MASSAMBA](https://github.com/dzeko003) <sub>&#64;dzeko003</sub> | **32** | #23 |
-| 5 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **31** | #4 |
-| 6 | [HIRWA Jean Baptiste](https://github.com/JBixx) <sub>&#64;JBixx</sub> | **31** | #50 |
+| 4 | [HIRWA Jean Baptiste](https://github.com/JBixx) <sub>&#64;JBixx</sub> | **33** | #50 |
+| 5 | [Berenis MASSAMBA](https://github.com/dzeko003) <sub>&#64;dzeko003</sub> | **32** | #23 |
+| 6 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **31** | #4 |
 | 7 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **30** | #15 |
 | 8 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **30** | #22 |
 | 9 | [Dorcasse Benicia MOUSSANA](https://github.com/Benicia264) <sub>&#64;Benicia264</sub> | **27** | #14 |
@@ -1453,8 +1453,8 @@
 | 5 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **44** | #22 |
 | 6 | [Chalbhery MALONGA](https://github.com/Chal-B) <sub>&#64;Chal-B</sub> | **42** | #30 |
 | 7 | [Flamme Du Ciel WASS](https://github.com/Flammeduciel) <sub>&#64;Flammeduciel</sub> | **28** | #16 |
-| 8 | [MACK LAFOND De Boumas](https://github.com/lafondcodeur) <sub>&#64;lafondcodeur</sub> | **27** | #46 |
-| 9 | [Chronoss](https://github.com/chronoss09) <sub>&#64;chronoss09</sub> | **25** | #48 |
+| 8 | [MACK LAFOND De Boumas](https://github.com/lafondcodeur) <sub>&#64;lafondcodeur</sub> | **27** | #47 |
+| 9 | [Chronoss](https://github.com/chronoss09) <sub>&#64;chronoss09</sub> | **26** | #46 |
 | 10 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **19** | #15 |
 
 </details>

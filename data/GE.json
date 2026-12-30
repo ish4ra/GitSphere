@@ -5,7 +5,7 @@
 "country": {"code":"GE","name":"Georgia","slug":"georgia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":209,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":78,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":110,"terms":166,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":209,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":78,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":113,"terms":166,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOO2m7cw","name":"databasus","nameWithOwner":"databasus/databasus","url":"https://github.com/databasus/databasus","description":"PostgreSQL backup tool with Point-In-Time-Recovery and restore verification","stars":9544,"forks":639,"primaryLanguage":"Go","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-06-05T13:10:03Z","pushedAt":"2026-12-28T12:01:08Z","archived":false,"owner":{"login":"databasus","name":"Databasus","type":"User","url":"https://github.com/databasus","location":"Tbilisi, Georgin","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDIxNDU0MA==","name":"sinopia","nameWithOwner":"rlidwka/sinopia","url":"https://github.com/rlidwka/sinopia","description":"Private npm repository server","stars":5465,"forks":627,"primaryLanguage":"JavaScript","license":null,"createdAt":"2013-05-22T07:41:29Z","pushedAt":"2024-02-25T06:23:49Z","archived":false,"owner":{"login":"rlidwka","name":"Alex Kocharin","type":"User","url":"https://github.com/rlidwka","location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyNjQyNTU0NTI=","name":"homebrew-docker-virtualbox","nameWithOwner":"serhiicherepanov/homebrew-docker-virtualbox","url":"https://github.com/serhiicherepanov/homebrew-docker-virtualbox","description":"Docker workaround for Ryzentosh (AMD based Hackintosh)","stars":211,"forks":18,"primaryLanguage":"Shell","license":null,"createdAt":"2020-05-15T17:22:18Z","pushedAt":"2026-02-01T23:18:36Z","archived":false,"owner":{"login":"serhiicherepanov","name":"S.Cherepanov","type":"User","url":"https://github.com/serhiicherepanov","location":"Batumi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-27"},
   {"rank":100,"id":"R_kgDOJiYuHg","name":"tako","nameWithOwner":"ssbb/tako","url":"https://github.com/ssbb/tako","description":"34 key EC split keyboard","stars":209,"forks":17,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2023-05-12T20:26:40Z","pushedAt":"2026-06-19T02:53:26Z","archived":false,"owner":{"login":"ssbb","name":"Sviatoslav Bulbakha","type":"User","url":"https://github.com/ssbb","location":"Batumi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "089434878201c8cd",
-"updatedAt": "2026-12-30T21:57:36.185Z",
+"contentHash": "c54f71df760cc55e",
+"updatedAt": "2026-12-30T22:34:44.498Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-30T21:57:36.185Z"
+"generatedAt": "2026-12-30T22:34:44.498Z"
 }

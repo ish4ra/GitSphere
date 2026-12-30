@@ -5,7 +5,7 @@
 "country": {"code":"UY","name":"Uruguay","slug":"uruguay"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":11,"candidates":2495,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":80,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":11,"candidates":2488,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":80,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjU2MDAzNDE=","login":"diegomura","name":"Diego Muracciole","url":"https://github.com/diegomura","avatarUrl":"https://avatars.githubusercontent.com/u/5600341?s=80&v=4","followers":1774,"publicRepos":33,"location":"Montevideo, Uruguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjUyNjQy","login":"spastorino","name":"Santiago Pastorino","url":"https://github.com/spastorino","avatarUrl":"https://avatars.githubusercontent.com/u/52642?s=80&v=4","followers":1152,"publicRepos":113,"location":"Montevideo, Uruguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -694,7 +694,7 @@
   {"rank":685,"id":"MDQ6VXNlcjQwODk2OQ==","login":"chelorossi","name":"Marcelo Rossi","url":"https://github.com/chelorossi","avatarUrl":"https://avatars.githubusercontent.com/u/408969?s=80&v=4","followers":16,"publicRepos":4,"location":"Uruguay","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":686,"id":"MDQ6VXNlcjgyMjQ0MDg=","login":"nicolas-maman","name":"Nicolas Maman","url":"https://github.com/nicolas-maman","avatarUrl":"https://avatars.githubusercontent.com/u/8224408?s=80&v=4","followers":16,"publicRepos":4,"location":"Montevideo,Uruguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":687,"id":"MDQ6VXNlcjcyMjE3NzMy","login":"augus99","name":"augusto","url":"https://github.com/augus99","avatarUrl":"https://avatars.githubusercontent.com/u/72217732?s=80&v=4","followers":16,"publicRepos":0,"location":"Montevideo, Uruguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":688,"id":"MDQ6VXNlcjE0OTcxMzI=","login":"colistro123","name":"UTIL_TRACELINE","url":"https://github.com/colistro123","avatarUrl":"https://avatars.githubusercontent.com/u/1497132?s=80&v=4","followers":16,"location":"🇺🇾 LATAM / 🇪🇺 EU","attribution":{"confidence":"high","evidence":"flag-emoji"},"verifiedOn":"2026-12-26"},
+  {"rank":688,"id":"MDQ6VXNlcjE0OTcxMzI=","login":"colistro123","name":"UTIL_TRACELINE","url":"https://github.com/colistro123","avatarUrl":"https://avatars.githubusercontent.com/u/1497132?s=80&v=4","followers":16,"location":"🇺🇾 LATAM / 🇪🇺 EU","attribution":{"confidence":"high","evidence":"flag-emoji"},"verifiedOn":"2026-12-30"},
   {"rank":689,"id":"MDQ6VXNlcjQ1OTUzMTk3","login":"gonzasismo","name":"Gonzalo Sismondi","url":"https://github.com/gonzasismo","avatarUrl":"https://avatars.githubusercontent.com/u/45953197?s=80&v=4","followers":16,"publicRepos":0,"location":"Montevideo","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
   {"rank":690,"id":"MDQ6VXNlcjE0MTgxNg==","login":"trikanna","name":"Santiago Camelo","url":"https://github.com/trikanna","avatarUrl":"https://avatars.githubusercontent.com/u/141816?s=80&v=4","followers":15,"publicRepos":87,"location":"Montevideo, Uruguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":691,"id":"MDQ6VXNlcjgyMjg1NTQy","login":"kiddopro","name":"Martín Suárez","url":"https://github.com/kiddopro","avatarUrl":"https://avatars.githubusercontent.com/u/82285542?s=80&v=4","followers":15,"publicRepos":71,"location":"Uruguay","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCBYzFg","login":"Scarbonell11","name":"Sebastián Carbonell","url":"https://github.com/Scarbonell11","avatarUrl":"https://avatars.githubusercontent.com/u/135672598?s=80&v=4","followers":11,"publicRepos":12,"location":"Uruguay, Canelones, Las Piedras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjQ3ODMzMDU0","login":"ZelmarMohozzo","name":"Zelmar Mohozzo","url":"https://github.com/ZelmarMohozzo","avatarUrl":"https://avatars.githubusercontent.com/u/47833054?s=80&v=4","followers":11,"publicRepos":12,"location":"Maldonado, Maldonado, Uruguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "2c76ae23d76559d4",
-"updatedAt": "2026-12-30T21:57:36.185Z",
+"contentHash": "9bd06b20dedfe9bb",
+"updatedAt": "2026-12-30T22:34:44.498Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T21:57:36.185Z"
+"generatedAt": "2026-12-30T22:34:44.498Z"
 }

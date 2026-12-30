@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MO.json">JSON</a>
 
 </div>
 
@@ -703,23 +703,23 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/hjj194"><img src="https://avatars.githubusercontent.com/u/58144134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hjj194"><b>HUANG JIAJU</b></a><br><sub>&#64;hjj194</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">203</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/hheei"><img src="https://avatars.githubusercontent.com/u/13113076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hheei"><b>hheei</b></a><br><sub>&#64;hheei</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">60</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Sunhaha520"><img src="https://avatars.githubusercontent.com/u/67938343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sunhaha520"><b>Sunhaha520</b></a><br><sub>&#64;Sunhaha520</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">58</td>
+<td><sub>Macau</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/comsaint"><img src="https://avatars.githubusercontent.com/u/5213306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/comsaint"><b>comsaint</b></a><br><sub>&#64;comsaint</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">30</td>
 <td><sub>Macau</sub></td>
 </tr>
 </tbody>
@@ -732,17 +732,17 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [comsaint](https://github.com/comsaint) <sub>&#64;comsaint</sub> | **13** | 30 | <sub>Macau</sub> |
-| 102 | [Thomas Leong](https://github.com/rootadminWalker) <sub>&#64;rootadminWalker</sub> | **13** | 26 | <sub>Macao</sub> |
-| 103 | [Patrick Lai](https://github.com/PatrickLai7528) <sub>&#64;PatrickLai7528</sub> | **12** | 61 | <sub>Macau</sub> |
-| 104 | [Wei JianNan](https://github.com/weijiannan-Nikos) <sub>&#64;weijiannan-Nikos</sub> | **12** | 29 | <sub>Macau</sub> |
-| 105 | [550W&#95;Plus](https://github.com/XilinGuo) <sub>&#64;XilinGuo</sub> | **12** | 26 | <sub>Macao</sub> |
-| 106 | [Ron](https://github.com/zerong7777-boop) <sub>&#64;zerong7777-boop</sub> | **12** | 24 | <sub>Macau</sub> |
-| 107 | [Shanwen Wang](https://github.com/wangshanwen001) <sub>&#64;wangshanwen001</sub> | **12** | 22 | <sub>Macau</sub> |
-| 108 | [Xiao](https://github.com/scooorpion) <sub>&#64;scooorpion</sub> | **12** | 17 | <sub>Macau</sub> |
-| 109 | [Franklin Yeung](https://github.com/FrayeY) <sub>&#64;FrayeY</sub> | **12** | 4 | <sub>Macao SAR</sub> |
-| 110 | [TAO WEI](https://github.com/UM-Tao) <sub>&#64;UM-Tao</sub> | **12** | 4 | <sub>Macau</sub> |
-| 111 | [Victor Wong](https://github.com/victorwkm) <sub>&#64;victorwkm</sub> | **12** | 4 | <sub>Macau</sub> |
+| 101 | [Thomas Leong](https://github.com/rootadminWalker) <sub>&#64;rootadminWalker</sub> | **13** | 26 | <sub>Macao</sub> |
+| 102 | [Patrick Lai](https://github.com/PatrickLai7528) <sub>&#64;PatrickLai7528</sub> | **12** | 61 | <sub>Macau</sub> |
+| 103 | [Wei JianNan](https://github.com/weijiannan-Nikos) <sub>&#64;weijiannan-Nikos</sub> | **12** | 29 | <sub>Macau</sub> |
+| 104 | [550W&#95;Plus](https://github.com/XilinGuo) <sub>&#64;XilinGuo</sub> | **12** | 26 | <sub>Macao</sub> |
+| 105 | [Ron](https://github.com/zerong7777-boop) <sub>&#64;zerong7777-boop</sub> | **12** | 24 | <sub>Macau</sub> |
+| 106 | [Shanwen Wang](https://github.com/wangshanwen001) <sub>&#64;wangshanwen001</sub> | **12** | 22 | <sub>Macau</sub> |
+| 107 | [Xiao](https://github.com/scooorpion) <sub>&#64;scooorpion</sub> | **12** | 17 | <sub>Macau</sub> |
+| 108 | [Franklin Yeung](https://github.com/FrayeY) <sub>&#64;FrayeY</sub> | **12** | 4 | <sub>Macao SAR</sub> |
+| 109 | [TAO WEI](https://github.com/UM-Tao) <sub>&#64;UM-Tao</sub> | **12** | 4 | <sub>Macau</sub> |
+| 110 | [Victor Wong](https://github.com/victorwkm) <sub>&#64;victorwkm</sub> | **12** | 4 | <sub>Macau</sub> |
+| 111 | [HUANG JIAJU](https://github.com/hjj194) <sub>&#64;hjj194</sub> | **11** | 203 | <sub>Macao</sub> |
 | 112 | [Jason Hoi](https://github.com/jasonhoi) <sub>&#64;jasonhoi</sub> | **11** | 37 | <sub>Macau</sub> |
 | 113 | [Dan Chen](https://github.com/chenyunda218) <sub>&#64;chenyunda218</sub> | **11** | 30 | <sub>Macau</sub> |
 | 114 | [JiangXiaoYu](https://github.com/NetherXiaoYu) <sub>&#64;NetherXiaoYu</sub> | **11** | 14 | <sub>Macau</sub> |
@@ -807,7 +807,7 @@
 | 173 | [MartinLau](https://github.com/MartinLau7) <sub>&#64;MartinLau7</sub> | **6** | 40 | <sub>Macau</sub> |
 | 174 | [Jayden Chao](https://github.com/JaydenChao101) <sub>&#64;JaydenChao101</sub> | **6** | 38 | <sub>Macau</sub> |
 | 175 | [Kevin Sum](https://github.com/chy89310) <sub>&#64;chy89310</sub> | **6** | 26 | <sub>Macau</sub> |
-| 176 | [AT](https://github.com/anthonyhtang) <sub>&#64;anthonyhtang</sub> | **6** | 18 | <sub>University of Macau, Macau SAR</sub> |
+| 176 | [AT](https://github.com/anthonyhtang) <sub>&#64;anthonyhtang</sub> | **6** | 19 | <sub>University of Macau, Macau SAR</sub> |
 | 177 | [LEONG CHI LONG](https://github.com/JinLong0314) <sub>&#64;JinLong0314</sub> | **6** | 18 | <sub>Macau</sub> |
 | 178 | [Bob Pang](https://github.com/bobmcmxciv) <sub>&#64;bobmcmxciv</sub> | **6** | 17 | <sub>Macau</sub> |
 | 179 | [Rongqin Chen](https://github.com/RongqinChen) <sub>&#64;RongqinChen</sub> | **6** | 14 | <sub>Macau</sub> |

@@ -535,30 +535,30 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/maffi44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maffi44/slice-4d-shooter"><b>maffi44/slice-4d-shooter</b></a><br><sub>Slice: 4D Shooter - the first multiplayer action shooter set in four-dimensional space</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">4</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/semashkinvg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semashkinvg/Bitmex.NET"><b>semashkinvg/Bitmex.NET</b></a><br><sub>Wrapper for BitMEX.com REST &amp; WebSocket API</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">24</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/RobertSkalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertSkalko/Age-of-Exile"><b>RobertSkalko/Age-of-Exile</b></a><br><sub>Diablo in Minecraft!</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">21</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/therustmonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therustmonk/rust-app-engine"><b>therustmonk/rust-app-engine</b></a><br><sub>App Engine Rust boilerplate</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">6</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/maffi44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maffi44/slice-4d-shooter"><b>maffi44/slice-4d-shooter</b></a><br><sub>Slice: 4D Shooter - the first multiplayer action shooter set in four-dimensional space</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | Shell | 3 | █▏ | 856 | #8 <a href="https://github.com/cblp/yaml-sucks">cblp/yaml-sucks</a> |
 | PHP | 3 | █▏ | 539 | #11 <a href="https://github.com/olegkoval/magento2-regenerate_url_rewrites">olegkoval/magento2-regenerate&#95;url&#95;rewri…</a> |
 | C | 3 | █▏ | 484 | #16 <a href="https://github.com/dchest/webp-quicklook">dchest/webp-quicklook</a> |
-| Rust | 3 | █▏ | 280 | #24 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
+| Rust | 3 | █▏ | 281 | #24 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
 | C# | 3 | █▏ | 236 | #36 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
 | Kotlin | 2 | ▊ | 269 | #22 <a href="https://github.com/mladenrakonjac/ModernAndroidApp">mladenrakonjac/ModernAndroidApp</a> |
 | Haskell | 2 | ▊ | 86 | #84 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |

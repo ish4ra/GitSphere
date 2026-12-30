@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;80k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;80k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TN.json">JSON</a>
 
 </div>
 
@@ -732,12 +732,12 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Mouna TABARKI](https://github.com/mouna0404) <sub>&#64;mouna0404</sub> | **138** | 16 | <sub>Tunisia</sub> |
-| 102 | [Atef Ben Ali](https://github.com/atefBB) <sub>&#64;atefBB</sub> | **137** | 792 | <sub>Douz, Tunisia</sub> |
-| 103 | [Jaafar Harabi](https://github.com/jaafar-harabi) <sub>&#64;jaafar-harabi</sub> | **135** | 54 | <sub>Tunisia</sub> |
-| 104 | [Mohamed Jeridi](https://github.com/amadich) <sub>&#64;amadich</sub> | **134** | 109 | <sub>Ariana, Tunisia</sub> |
-| 105 | [Mohamed Maatallah](https://github.com/Zephkek) <sub>&#64;Zephkek</sub> | **134** | 27 | <sub>Tunisia</sub> |
-| 106 | [B0u3Zizi](https://github.com/B0u3Zizi) <sub>&#64;B0u3Zizi</sub> | **134** | 0 | <sub>Tunisia</sub> |
+| 101 | [Mouna TABARKI](https://github.com/mouna0404) <sub>&#64;mouna0404</sub> | **139** | 16 | <sub>Tunisia</sub> |
+| 102 | [Atef Ben Ali](https://github.com/atefBB) <sub>&#64;atefBB</sub> | **137** | 793 | <sub>Douz, Tunisia</sub> |
+| 103 | [Jaafar Harabi](https://github.com/jaafar-harabi) <sub>&#64;jaafar-harabi</sub> | **136** | 54 | <sub>Tunisia</sub> |
+| 104 | [B0u3Zizi](https://github.com/B0u3Zizi) <sub>&#64;B0u3Zizi</sub> | **135** | 0 | <sub>Tunisia</sub> |
+| 105 | [Mohamed Jeridi](https://github.com/amadich) <sub>&#64;amadich</sub> | **134** | 109 | <sub>Ariana, Tunisia</sub> |
+| 106 | [Mohamed Maatallah](https://github.com/Zephkek) <sub>&#64;Zephkek</sub> | **134** | 27 | <sub>Tunisia</sub> |
 | 107 | [Firas Melliti](https://github.com/firasmlt) <sub>&#64;firasmlt</sub> | **131** | 10 | <sub>Tunisia</sub> |
 | 108 | [Ons Hafi](https://github.com/onyxvail) <sub>&#64;onyxvail</sub> | **130** | 25 | <sub>Tunisia</sub> |
 | 109 | [Sahbi Bannour](https://github.com/sahbibannour) <sub>&#64;sahbibannour</sub> | **130** | 14 | <sub>tunisia</sub> |
@@ -932,13 +932,13 @@
 | 290 | [Hassen Amri](https://github.com/Hassenamri005) <sub>&#64;Hassenamri005</sub> | **53** | 58 | <sub>Tunisia</sub> |
 | 291 | [Mohamed Youssef CHLENDI](https://github.com/youssefchlendi) <sub>&#64;youssefchlendi</sub> | **53** | 58 | <sub>Tunisia</sub> |
 | 292 | [T.F.A](https://github.com/TFAGaming) <sub>&#64;TFAGaming</sub> | **53** | 37 | <sub>Tunisia</sub> |
-| 293 | [Med Mouhib Naffeti](https://github.com/mohamedmouhibnaffeti) <sub>&#64;mohamedmouhibnaffeti</sub> | **53** | 36 | <sub>Enfidha-Tunisia</sub> |
-| 294 | [Baraa Jridi](https://github.com/baraaj) <sub>&#64;baraaj</sub> | **53** | 33 | <sub>Tunisia</sub> |
-| 295 | [Rani Zouaoui](https://github.com/ranizouaoui) <sub>&#64;ranizouaoui</sub> | **53** | 20 | <sub>Tunisia</sub> |
-| 296 | [Fatma Harabi](https://github.com/fatma-harabi04) <sub>&#64;fatma-harabi04</sub> | **53** | 7 | <sub>Tunis</sub> |
-| 297 | [Hamza Bouajila](https://github.com/BouajilaHamza) <sub>&#64;BouajilaHamza</sub> | **52** | 104 | <sub>Tunisia</sub> |
-| 298 | [Ibrahim Ben Salah](https://github.com/barhouum7) <sub>&#64;barhouum7</sub> | **52** | 81 | <sub>Tunisia</sub> |
-| 299 | [Mohamed Hichem ZAYANI](https://github.com/MHZDeveloper) <sub>&#64;MHZDeveloper</sub> | **52** | 39 | <sub>Tunisia</sub> |
+| 293 | [Baraa Jridi](https://github.com/baraaj) <sub>&#64;baraaj</sub> | **53** | 33 | <sub>Tunisia</sub> |
+| 294 | [Rani Zouaoui](https://github.com/ranizouaoui) <sub>&#64;ranizouaoui</sub> | **53** | 20 | <sub>Tunisia</sub> |
+| 295 | [Fatma Harabi](https://github.com/fatma-harabi04) <sub>&#64;fatma-harabi04</sub> | **53** | 7 | <sub>Tunis</sub> |
+| 296 | [Hamza Bouajila](https://github.com/BouajilaHamza) <sub>&#64;BouajilaHamza</sub> | **52** | 104 | <sub>Tunisia</sub> |
+| 297 | [Ibrahim Ben Salah](https://github.com/barhouum7) <sub>&#64;barhouum7</sub> | **52** | 81 | <sub>Tunisia</sub> |
+| 298 | [Mohamed Hichem ZAYANI](https://github.com/MHZDeveloper) <sub>&#64;MHZDeveloper</sub> | **52** | 39 | <sub>Tunisia</sub> |
+| 299 | [Med Mouhib Naffeti](https://github.com/mohamedmouhibnaffeti) <sub>&#64;mohamedmouhibnaffeti</sub> | **52** | 36 | <sub>Enfidha-Tunisia</sub> |
 | 300 | [omar thamri](https://github.com/omarthamri) <sub>&#64;omarthamri</sub> | **52** | 34 | <sub>Tunisia</sub> |
 | 301 | [Taha Hachana](https://github.com/TahaHachana) <sub>&#64;TahaHachana</sub> | **52** | 34 | <sub>Tunisia</sub> |
 | 302 | [Farouk Abichou](https://github.com/FaroukAbichou) <sub>&#64;FaroukAbichou</sub> | **52** | 18 | <sub>Tunisia</sub> |

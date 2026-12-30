@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>318</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>318</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
 
 </div>
 
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Joi"><img src="https://avatars.githubusercontent.com/u/19930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joi"><b>Joi Ito</b></a><br><sub>&#64;Joi · 131 followers</sub></td>
+<td><a href="https://github.com/Joi"><img src="https://avatars.githubusercontent.com/u/19930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joi"><b>Joi Ito</b></a><br><sub>&#64;Joi · 132 followers</sub></td>
 <td align="right"><b>2,210</b></td>
 <td align="right">1,710</td>
 <td align="right">272</td>
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/kinleyrabgay"><img src="https://avatars.githubusercontent.com/u/128965756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinleyrabgay"><b>Kinley Rabgay</b></a><br><sub>&#64;kinleyrabgay · 140 followers</sub></td>
+<td><a href="https://github.com/kinleyrabgay"><img src="https://avatars.githubusercontent.com/u/128965756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinleyrabgay"><b>Kinley Rabgay</b></a><br><sub>&#64;kinleyrabgay · 139 followers</sub></td>
 <td align="right"><b>635</b></td>
 <td align="right">566</td>
 <td align="right">49</td>

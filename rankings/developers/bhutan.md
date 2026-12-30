@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/kinleyrabgay"><img src="https://avatars.githubusercontent.com/u/128965756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinleyrabgay"><b>Kinley Rabgay</b></a><br><sub>&#64;kinleyrabgay</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">111</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Joi"><img src="https://avatars.githubusercontent.com/u/19930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joi"><b>Joi Ito</b></a><br><sub>&#64;Joi</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">49</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LB.json">JSON</a>
 
 </div>
 
@@ -1470,11 +1470,11 @@
 | 812 | [Sleiman El Yahfoufi](https://github.com/Sleiman-ElYahfoufi) <sub>&#64;Sleiman-ElYahfoufi</sub> | **6** | 11 | <sub>Lebanon</sub> |
 | 813 | [ahmad al kheir](https://github.com/ahmad98-kh) <sub>&#64;ahmad98-kh</sub> | **6** | 10 | <sub>lebanon</sub> |
 | 814 | [Chloe Gemayel](https://github.com/chloegem) <sub>&#64;chloegem</sub> | **6** | 10 | <sub>Lebanon</sub> |
-| 815 | [Hisham Buteen](https://github.com/hishambt) <sub>&#64;hishambt</sub> | **6** | 10 | <sub>Lebanon</sub> |
-| 816 | [hussein alshoabi](https://github.com/kirmitatom) <sub>&#64;kirmitatom</sub> | **6** | 10 | <sub>Lebanon</sub> |
-| 817 | [Mohamed Othman](https://github.com/MohamedOthman1) <sub>&#64;MohamedOthman1</sub> | **6** | 10 | <sub>Lebanon, Beirut</sub> |
-| 818 | [Nour Al Shami](https://github.com/Nan0dev06) <sub>&#64;Nan0dev06</sub> | **6** | 10 | <sub>Lebanon</sub> |
-| 819 | [Hanna Frangi](https://github.com/HannaFrangi) <sub>&#64;HannaFrangi</sub> | **6** | 9 | <sub>Karm Sadde ,Lebanon</sub> |
+| 815 | [Hanna Frangi](https://github.com/HannaFrangi) <sub>&#64;HannaFrangi</sub> | **6** | 10 | <sub>Karm Sadde ,Lebanon</sub> |
+| 816 | [Hisham Buteen](https://github.com/hishambt) <sub>&#64;hishambt</sub> | **6** | 10 | <sub>Lebanon</sub> |
+| 817 | [hussein alshoabi](https://github.com/kirmitatom) <sub>&#64;kirmitatom</sub> | **6** | 10 | <sub>Lebanon</sub> |
+| 818 | [Mohamed Othman](https://github.com/MohamedOthman1) <sub>&#64;MohamedOthman1</sub> | **6** | 10 | <sub>Lebanon, Beirut</sub> |
+| 819 | [Nour Al Shami](https://github.com/Nan0dev06) <sub>&#64;Nan0dev06</sub> | **6** | 10 | <sub>Lebanon</sub> |
 | 820 | [Mohammad](https://github.com/mka-1) <sub>&#64;mka-1</sub> | **6** | 9 | <sub>Lebanon</sub> |
 | 821 | [Sprinklepancake](https://github.com/sprinklepancake) <sub>&#64;sprinklepancake</sub> | **6** | 9 | <sub>lebanon</sub> |
 | 822 | [Charbel Kiwan](https://github.com/charbelkiwan) <sub>&#64;charbelkiwan</sub> | **6** | 8 | <sub>Lebanon</sub> |

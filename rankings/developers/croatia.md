@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ivan-sincek"><img src="https://avatars.githubusercontent.com/u/35937483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-sincek"><b>Ivan Šincek</b></a><br><sub>&#64;ivan-sincek</sub></td>
-<td align="right"><b>680</b></td>
+<td align="right"><b>679</b></td>
 <td align="right">51</td>
 <td><sub>Croatia</sub></td>
 </tr>

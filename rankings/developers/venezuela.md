@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VE.json">JSON</a>
 
 </div>
 
@@ -577,23 +577,23 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/Rick-torrellas"><img src="https://avatars.githubusercontent.com/u/75484605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rick-torrellas"><b>rick-codes</b></a><br><sub>&#64;Rick-torrellas</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">34</td>
+<td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/ekisler"><img src="https://avatars.githubusercontent.com/u/102256661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ekisler"><b>Emisael Kisler</b></a><br><sub>&#64;ekisler</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">95</td>
 <td><sub>Caracas Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Eduardo-J-Morales"><img src="https://avatars.githubusercontent.com/u/169423185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eduardo-J-Morales"><b>Eduardo Morales</b></a><br><sub>&#64;Eduardo-J-Morales</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">9</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/Rick-torrellas"><img src="https://avatars.githubusercontent.com/u/75484605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rick-torrellas"><b>rick-codes</b></a><br><sub>&#64;Rick-torrellas</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">34</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
@@ -784,7 +784,7 @@
 | 150 | [Ricardo Monascal](https://github.com/rmonascal) <sub>&#64;rmonascal</sub> | **49** | 9 | <sub>Venezuela</sub> |
 | 151 | [Emmanuel Castro](https://github.com/Emcahell) <sub>&#64;Emcahell</sub> | **48** | 77 | <sub>Venezuela</sub> |
 | 152 | [Danys Linares](https://github.com/d4nQw3rty) <sub>&#64;d4nQw3rty</sub> | **48** | 66 | <sub>Venezuela</sub> |
-| 153 | [Erick Carvajal R](https://github.com/neocarvajal) <sub>&#64;neocarvajal</sub> | **47** | 34 | <sub>Cumaná, Venezuela</sub> |
+| 153 | [Erick Carvajal R](https://github.com/neocarvajal) <sub>&#64;neocarvajal</sub> | **47** | 35 | <sub>Cumaná, Venezuela</sub> |
 | 154 | [Carlos Avila](https://github.com/AvilaCarlosDev) <sub>&#64;AvilaCarlosDev</sub> | **47** | 24 | <sub>Punto Fijo, Venezuela · Remote</sub> |
 | 155 | [José Ayrám](https://github.com/joseayram) <sub>&#64;joseayram</sub> | **47** | 16 | <sub>San Felipe, Yaracuy, Venezuela</sub> |
 | 156 | [Alejandro Mujica](https://github.com/Ezzz-dev) <sub>&#64;Ezzz-dev</sub> | **47** | 12 | <sub>Venezuela</sub> |
@@ -1123,7 +1123,7 @@
 | 481 | [antusystem](https://github.com/antusystem) <sub>&#64;antusystem</sub> | **20** | 29 | <sub>Caracas, Venezuela</sub> |
 | 482 | [Jenfer Martínez](https://github.com/Jennorg) <sub>&#64;Jennorg</sub> | **20** | 29 | <sub>Venezuela</sub> |
 | 483 | [Neetoons](https://github.com/neetoons) <sub>&#64;neetoons</sub> | **20** | 29 | <sub>Venezuela</sub> |
-| 484 | [Daniel Elias Diamon Vazquez](https://github.com/Danielk10) <sub>&#64;Danielk10</sub> | **20** | 27 | <sub>Venezuela</sub> |
+| 484 | [Daniel Elias Diamon Vazquez](https://github.com/Danielk10) <sub>&#64;Danielk10</sub> | **20** | 28 | <sub>Venezuela</sub> |
 | 485 | [Javi](https://github.com/JavierCarrasco08) <sub>&#64;JavierCarrasco08</sub> | **20** | 25 | <sub>Venezuela</sub> |
 | 486 | [Developer Dragonite](https://github.com/DevDragonite) <sub>&#64;DevDragonite</sub> | **20** | 24 | <sub>Venezuela</sub> |
 | 487 | [Gustavo A. Meza G.](https://github.com/gamg) <sub>&#64;gamg</sub> | **20** | 21 | <sub>Venezuela</sub> |
@@ -1672,7 +1672,7 @@
 | Caracas - Venezuela | 14 | ▊ | #2 <a href="https://github.com/lalan21j">&#64;lalan21j</a> |
 | Barquisimeto | 12 | ▋ | #10 <a href="https://github.com/AlexR1712">&#64;AlexR1712</a> |
 | Mérida | 11 | ▌ | #27 <a href="https://github.com/map0logo">&#64;map0logo</a> |
-| Caracas Venezuela | 8 | ▍ | #80 <a href="https://github.com/ekisler">&#64;ekisler</a> |
+| Caracas Venezuela | 8 | ▍ | #81 <a href="https://github.com/ekisler">&#64;ekisler</a> |
 | San Cristóbal | 8 | ▍ | #134 <a href="https://github.com/Richzendy">&#64;Richzendy</a> |
 | Puerto Ordaz | 7 | ▍ | #129 <a href="https://github.com/drfcozapata">&#64;drfcozapata</a> |
 | Zulia | 7 | ▍ | #180 <a href="https://github.com/leninnava">&#64;leninnava</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,414 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,407 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 16 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

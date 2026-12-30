@@ -5,7 +5,7 @@
 "country": {"code":"MT","name":"Malta","slug":"malta"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1530,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":104,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1523,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":104,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjgyMzQy","login":"ripienaar","name":"R.I.Pienaar","url":"https://github.com/ripienaar","avatarUrl":"https://avatars.githubusercontent.com/u/82342?s=80&v=4","followers":4156,"publicRepos":138,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjQ5NTM2NTI5","login":"CarlBugeja","name":"Carl Bugeja","url":"https://github.com/CarlBugeja","avatarUrl":"https://avatars.githubusercontent.com/u/49536529?s=80&v=4","followers":664,"publicRepos":14,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjI5NjI3MzE3","login":"Grampun","name":"Jack Bugeja","url":"https://github.com/Grampun","avatarUrl":"https://avatars.githubusercontent.com/u/29627317?s=80&v=4","followers":1,"publicRepos":7,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":1000,"id":"MDQ6VXNlcjYyMDM5Nzg=","login":"itsgawlowski","name":"Przemysław Gawłowski","url":"https://github.com/itsgawlowski","avatarUrl":"https://avatars.githubusercontent.com/u/6203978?s=80&v=4","followers":1,"publicRepos":7,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "e86abec4e33fec6d",
-"updatedAt": "2026-12-30T21:57:36.185Z",
+"contentHash": "1ce3124154850ede",
+"updatedAt": "2026-12-30T22:34:44.498Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T21:57:36.185Z"
+"generatedAt": "2026-12-30T22:34:44.498Z"
 }

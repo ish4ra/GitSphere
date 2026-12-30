@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/VB10"><img src="https://avatars.githubusercontent.com/u/17102578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VB10"><b>Veli Bacik</b></a><br><sub>&#64;VB10</sub></td>
-<td align="right"><b>3,425</b></td>
+<td align="right"><b>3,424</b></td>
 <td align="right">340</td>
 <td><sub>İstanbul</sub></td>
 </tr>
@@ -823,8 +823,8 @@
 | 189 | [Kerim](https://github.com/Kerim200222) <sub>&#64;Kerim200222</sub> | **511** | 15 | <sub>Turkey</sub> |
 | 190 | [Yusuf](https://github.com/Gadaffi508) <sub>&#64;Gadaffi508</sub> | **504** | 85 | <sub>Türkiye, Samsun</sub> |
 | 191 | [M. Yusuf Sarıgöz](https://github.com/monatis) <sub>&#64;monatis</sub> | **497** | 54 | <sub>Turkey</sub> |
-| 192 | [Ahmet A. Akın](https://github.com/ahmetaa) <sub>&#64;ahmetaa</sub> | **496** | 37 | <sub>Turkey</sub> |
-| 193 | [Melih Bodur](https://github.com/melihbodur) <sub>&#64;melihbodur</sub> | **496** | 11 | <sub>İstanbul</sub> |
+| 192 | [Melih Bodur](https://github.com/melihbodur) <sub>&#64;melihbodur</sub> | **497** | 11 | <sub>İstanbul</sub> |
+| 193 | [Ahmet A. Akın](https://github.com/ahmetaa) <sub>&#64;ahmetaa</sub> | **496** | 37 | <sub>Turkey</sub> |
 | 194 | [Beyza Altıntoprak](https://github.com/AltintoprakBeyza) <sub>&#64;AltintoprakBeyza</sub> | **495** | 22 | <sub>Kocaeli,Turkey</sub> |
 | 195 | [Pelin Hangişi](https://github.com/pelinhangisi) <sub>&#64;pelinhangisi</sub> | **495** | 20 | <sub>Turkey</sub> |
 | 196 | [İbrahim Süren](https://github.com/ibrahimsn98) <sub>&#64;ibrahimsn98</sub> | **492** | 51 | <sub>Ankara, Turkey</sub> |
@@ -1036,9 +1036,9 @@
 | 394 | [Turgut Akın](https://github.com/komutan234) <sub>&#64;komutan234</sub> | **307** | 82 | <sub>Turkey</sub> |
 | 395 | [Mehmet TAS](https://github.com/mehmettas1) <sub>&#64;mehmettas1</sub> | **306** | 88 | <sub>İSTANBUL</sub> |
 | 396 | [Cem Bıkmaz](https://github.com/ceofast) <sub>&#64;ceofast</sub> | **306** | 65 | <sub>İstanbul/ Turkey</sub> |
-| 397 | [Cihat SALİK](https://github.com/cihat) <sub>&#64;cihat</sub> | **305** | 38 | <sub>Istanbul</sub> |
-| 398 | [Temidaradev](https://github.com/temidaradev) <sub>&#64;temidaradev</sub> | **304** | 126 | <sub>Türkiye</sub> |
-| 399 | [Ergin Kaplan](https://github.com/eerrgin) <sub>&#64;eerrgin</sub> | **304** | 52 | <sub>turkey</sub> |
+| 397 | [Temidaradev](https://github.com/temidaradev) <sub>&#64;temidaradev</sub> | **304** | 126 | <sub>Türkiye</sub> |
+| 398 | [Ergin Kaplan](https://github.com/eerrgin) <sub>&#64;eerrgin</sub> | **304** | 52 | <sub>turkey</sub> |
+| 399 | [Cihat SALİK](https://github.com/cihat) <sub>&#64;cihat</sub> | **304** | 38 | <sub>Istanbul</sub> |
 | 400 | [Furkan Portakal](https://github.com/fport) <sub>&#64;fport</sub> | **303** | 103 | <sub>istanbul</sub> |
 | 401 | [Osman Nuri Okumuş](https://github.com/onokumus) <sub>&#64;onokumus</sub> | **303** | 33 | <sub>Kutahya, Kütahya, Turkey</sub> |
 | 402 | [Mertcan GÖKGÖZ](https://github.com/mertcangokgoz) <sub>&#64;mertcangokgoz</sub> | **303** | 0 | <sub>Ankara, Turkey</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 166 followers.
+- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 166 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

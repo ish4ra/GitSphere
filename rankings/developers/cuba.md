@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/LFrench03"><img src="https://avatars.githubusercontent.com/u/159658635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LFrench03"><b>Luis Ernesto</b></a><br><sub>&#64;LFrench03</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">10</td>
 <td><sub>La Habana</sub></td>
 </tr>
