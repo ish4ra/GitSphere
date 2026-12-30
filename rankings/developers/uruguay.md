@@ -735,7 +735,7 @@
 | 101 | [Santiago Bartesaghi](https://github.com/santib) <sub>&#64;santib</sub> | **69** | 50 | <sub>Uruguay</sub> |
 | 102 | [Beta Ziliani](https://github.com/beta-ziliani) <sub>&#64;beta-ziliani</sub> | **69** | 36 | <sub>Montevideo, Uruguay</sub> |
 | 103 | [Alvaro Gil](https://github.com/zevarito) <sub>&#64;zevarito</sub> | **68** | 40 | <sub>Uruguay</sub> |
-| 104 | [Cristian Encalada](https://github.com/cristian-encalada) <sub>&#64;cristian-encalada</sub> | **68** | 25 | <sub>Uruguay</sub> |
+| 104 | [Cristian Encalada](https://github.com/cristian-encalada) <sub>&#64;cristian-encalada</sub> | **68** | 26 | <sub>Uruguay</sub> |
 | 105 | [Nikolay Sivko](https://github.com/def) <sub>&#64;def</sub> | **68** | 21 | <sub>Montevideo</sub> |
 | 106 | [Federico &#39;Larroca&#39; La Rocca](https://github.com/git-artes) <sub>&#64;git-artes</sub> | **68** | 17 | <sub>Uruguay</sub> |
 | 107 | [Lev Gorodetskii](https://github.com/droserasprout) <sub>&#64;droserasprout</sub> | **67** | 56 | <sub>Montevideo, Uruguay</sub> |
@@ -759,10 +759,10 @@
 | 125 | [Diego Mascheroni](https://github.com/MaskeZen) <sub>&#64;MaskeZen</sub> | **58** | 78 | <sub>San José de Mayo, Uruguay</sub> |
 | 126 | [Bettina Carrizo](https://github.com/3ettilina) <sub>&#64;3ettilina</sub> | **58** | 31 | <sub>Montevideo, UY</sub> |
 | 127 | [rbg](https://github.com/ricardoGrando) <sub>&#64;ricardoGrando</sub> | **57** | 67 | <sub>Rivera, Uruguay</sub> |
-| 128 | [Gabriel Roldán](https://github.com/lgroldan) <sub>&#64;lgroldan</sub> | **56** | 68 | <sub>Uruguay</sub> |
-| 129 | [Pablo Ricco](https://github.com/pricco) <sub>&#64;pricco</sub> | **56** | 5 | <sub>Montevideo, Uruguay</sub> |
-| 130 | [Pedro Magalhães](https://github.com/pedrosgmagalhaes) <sub>&#64;pedrosgmagalhaes</sub> | **55** | 84 | <sub>Uruguay</sub> |
-| 131 | [Martin Loy](https://github.com/Tombar) <sub>&#64;Tombar</sub> | **55** | 75 | <sub>Montevideo, Uruguay</sub> |
+| 128 | [Martin Loy](https://github.com/Tombar) <sub>&#64;Tombar</sub> | **56** | 75 | <sub>Montevideo, Uruguay</sub> |
+| 129 | [Gabriel Roldán](https://github.com/lgroldan) <sub>&#64;lgroldan</sub> | **56** | 68 | <sub>Uruguay</sub> |
+| 130 | [Pablo Ricco](https://github.com/pricco) <sub>&#64;pricco</sub> | **56** | 5 | <sub>Montevideo, Uruguay</sub> |
+| 131 | [Pedro Magalhães](https://github.com/pedrosgmagalhaes) <sub>&#64;pedrosgmagalhaes</sub> | **55** | 84 | <sub>Uruguay</sub> |
 | 132 | [Ignacio Pankowski](https://github.com/nachop51) <sub>&#64;nachop51</sub> | **55** | 69 | <sub>Salinas, Canelones, Uruguay</sub> |
 | 133 | [Diego Algorta](https://github.com/oboxodo) <sub>&#64;oboxodo</sub> | **55** | 49 | <sub>Montevideo, Uruguay.</sub> |
 | 134 | [Fernanda Díaz](https://github.com/feruzu) <sub>&#64;feruzu</sub> | **55** | 37 | <sub>Uruguay</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 12 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

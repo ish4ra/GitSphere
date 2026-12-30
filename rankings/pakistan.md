@@ -535,50 +535,50 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/ranahaani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranahaani/GNews"><b>ranahaani/GNews</b></a><br><sub>A Happy and lightweight Python Package that Provides an API to search for articles on Google News and returns a JSON re…</sub></td>
-<td align="right"><b>1,021</b></td>
-<td align="right">150</td>
-<td>Python</td>
+<td><img src="https://github.com/Rykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rykode/Golem"><b>Rykode/Golem</b></a><br><sub>GOLEM (prev. GodotHub): What if Unity Hub and GitHub Desktop had a Baby but its Adopted? Yeah..</sub></td>
+<td align="right"><b>1,022</b></td>
+<td align="right">46</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/Rykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rykode/Golem"><b>Rykode/Golem</b></a><br><sub>GOLEM (prev. GodotHub): What if Unity Hub and GitHub Desktop had a Baby but its Adopted? Yeah..</sub></td>
-<td align="right"><b>1,018</b></td>
-<td align="right">46</td>
-<td>Dart</td>
+<td><img src="https://github.com/ranahaani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranahaani/GNews"><b>ranahaani/GNews</b></a><br><sub>A Happy and lightweight Python Package that Provides an API to search for articles on Google News and returns a JSON re…</sub></td>
+<td align="right"><b>1,020</b></td>
+<td align="right">150</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/evildevill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evildevill/Devil"><b>evildevill/Devil</b></a><br><sub>Devil is a tool that is basically made for facebook to Hack target accounts , BruteForce Attack , grab friendlist accou…</sub></td>
 <td align="right"><b>992</b></td>
-<td align="right">142</td>
+<td align="right">143</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/streetwriters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/streetwriters/notesnook-sync-server"><b>streetwriters/notesnook-sync-server</b></a><br><sub>Sync server for Notesnook (self-hosting in alpha)</sub></td>
-<td align="right"><b>973</b></td>
+<td align="right"><b>975</b></td>
 <td align="right">80</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/hash3liZer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hash3liZer/SillyRAT"><b>hash3liZer/SillyRAT</b></a><br><sub>A Python based RAT 🐀 (Remote Access Trojan) for getting reverse shell 🖥️</sub></td>
-<td align="right"><b>948</b></td>
+<td align="right"><b>947</b></td>
 <td align="right">177</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/bc160201983.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port"><b>bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port</b></a><br><sub>Uncharted: The Nathan Drake Collection PC port (no game files)</sub></td>
-<td align="right"><b>935</b></td>
-<td align="right">31</td>
+<td align="right"><b>936</b></td>
+<td align="right">33</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/ahmad9059.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmad9059/HyprFlux"><b>ahmad9059/HyprFlux</b></a><br><sub>A complete, themed Hyprland desktop on Arch Linux</sub></td>
-<td align="right"><b>909</b></td>
+<td align="right"><b>912</b></td>
 <td align="right">60</td>
 <td>CSS</td>
 </tr>
@@ -599,8 +599,8 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/thsnkhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thsnkhn/harbor"><b>thsnkhn/harbor</b></a><br><sub>Beautiful native macOS download manager for direct links, magnets, and torrents.</sub></td>
-<td align="right"><b>853</b></td>
-<td align="right">34</td>
+<td align="right"><b>858</b></td>
+<td align="right">35</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -751,7 +751,7 @@
 | EJS | 1 | ▎ | 3.0k | #41 <a href="https://github.com/Ovi/DummyJSON">Ovi/DummyJSON</a> |
 | Shell | 1 | ▎ | 2.0k | #50 <a href="https://github.com/evildevill/instahack">evildevill/instahack</a> |
 | Objective-C | 1 | ▎ | 1.4k | #62 <a href="https://github.com/erdwin90/crypto-bar-mac">erdwin90/crypto-bar-mac</a> |
-| Dart | 1 | ▎ | 1.0k | #75 <a href="https://github.com/Rykode/Golem">Rykode/Golem</a> |
+| Dart | 1 | ▎ | 1.0k | #74 <a href="https://github.com/Rykode/Golem">Rykode/Golem</a> |
 | Vue | 1 | ▎ | 788 | #88 <a href="https://github.com/mubaidr/vite-vue3-browser-extension-v3">mubaidr/vite-vue3-browser-extension-v3</a> |
 
 </details>

@@ -144,8 +144,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/wendtoinissaka"><img src="https://avatars.githubusercontent.com/u/150938876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wendtoinissaka"><b>wendtoinissaka</b></a><br><sub>&#64;wendtoinissaka</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">36</td>
+<td align="right"><b>56</b></td>
+<td align="right">37</td>
 <td><sub>Ouagadougou, BURKINA FASO 🇧🇫❤️</sub></td>
 </tr>
 <tr>

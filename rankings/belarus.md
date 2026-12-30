@@ -157,129 +157,129 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/Duff89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duff89/parser_avito"><b>Duff89/parser&#95;avito</b></a><br><sub>Avito Parser —бесплатный парсер для автоматического мониторинга новых объявлений Avito и\или выгрузки объявлений в файл</sub></td>
-<td align="right"><b>868</b></td>
-<td align="right">212</td>
-<td>Python</td>
+<td><img src="https://github.com/newfpv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newfpv/YaJarvis"><b>newfpv/YaJarvis</b></a><br><sub>Живой ИИ (Gemini, ChatGPT, Grok, ElevenLabs), музыка без Алисы и умный дом прямо на Яндекс Станции. Чистый Rust, без ПК…</sub></td>
+<td align="right"><b>993</b></td>
+<td align="right">124</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/Duff89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duff89/parser_avito"><b>Duff89/parser&#95;avito</b></a><br><sub>Avito Parser —бесплатный парсер для автоматического мониторинга новых объявлений Avito и\или выгрузки объявлений в файл</sub></td>
+<td align="right"><b>869</b></td>
+<td align="right">213</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/xbsoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xbsoftware/enjoyhint"><b>xbsoftware/enjoyhint</b></a></td>
 <td align="right"><b>771</b></td>
 <td align="right">268</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/gojuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gojuno/minimock"><b>gojuno/minimock</b></a><br><sub>Powerful mock generation tool for Go programming language</sub></td>
 <td align="right"><b>753</b></td>
 <td align="right">49</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/jackson-storm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackson-storm/DynamicNotch"><b>jackson-storm/DynamicNotch</b></a><br><sub>The native Dynamic Island and notch experience for macOS.</sub></td>
 <td align="right"><b>752</b></td>
 <td align="right">71</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/oleg-py.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oleg-py/better-monadic-for"><b>oleg-py/better-monadic-for</b></a><br><sub>Desugaring scala &#96;for&#96; without implicit &#96;withFilter&#96;s</sub></td>
 <td align="right"><b>711</b></td>
 <td align="right">30</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/compottie"><b>alexzhirkevich/compottie</b></a><br><sub>Compose Multiplatform library for rendering Lottie animations with a custom pure Kotlin renderer</sub></td>
 <td align="right"><b>706</b></td>
 <td align="right">27</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Bayselonarrend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayselonarrend/OpenIntegrations"><b>Bayselonarrend/OpenIntegrations</b></a><br><sub>Набор инструментов интеграции с популярными сервисами и технологиями для 1С:Предприятие, OneScript и CLI+MCP (Telegram,…</sub></td>
 <td align="right"><b>705</b></td>
 <td align="right">85</td>
 <td>1C Enterprise</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Mixaill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mixaill/FakePDB"><b>Mixaill/FakePDB</b></a><br><sub>Tool for PDB generation from IDA Pro database</sub></td>
 <td align="right"><b>662</b></td>
 <td align="right">98</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Stiffstream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stiffstream/sobjectizer"><b>Stiffstream/sobjectizer</b></a><br><sub>An implementation of Actor, Publish-Subscribe, and CSP models in one rather small C++ framework. With performance, qual…</sub></td>
 <td align="right"><b>630</b></td>
 <td align="right">62</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/qrose"><b>alexzhirkevich/qrose</b></a><br><sub>A pure-Kotlin barcode generation library with a customizable graphical implementation for Compose Multiplatform</sub></td>
 <td align="right"><b>554</b></td>
 <td align="right">32</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/sashakid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sashakid/ios-guide"><b>sashakid/ios-guide</b></a><br><sub>Список вопросов и ответов, а также базовая информация, необходимая в подготовке к интервью на iOS разработчика</sub></td>
 <td align="right"><b>548</b></td>
 <td align="right">140</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/gojuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gojuno/composer"><b>gojuno/composer</b></a> <sub>archived</sub><br><sub>Reactive Android Instrumentation Test Runner. Archived. Marathon is recommended as an alternative (https://github.com/M…</sub></td>
 <td align="right"><b>536</b></td>
 <td align="right">44</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/SEVA77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEVA77/circuitjs1"><b>SEVA77/circuitjs1</b></a><br><sub>Standalone (offline) version of the Circuit Simulator with small modifications based on modified NW.js.</sub></td>
 <td align="right"><b>533</b></td>
 <td align="right">79</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/DmitryScaletta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DmitryScaletta/free-heroku-alternatives"><b>DmitryScaletta/free-heroku-alternatives</b></a><br><sub>Comparison of free Heroku alternatives for backend applications</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">32</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitTemplates"><b>Nice3point/RevitTemplates</b></a><br><sub>Project templates for Revit add-ins</sub></td>
 <td align="right"><b>470</b></td>
 <td align="right">67</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/webix-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webix-hub/webix"><b>webix-hub/webix</b></a><br><sub>Stable releases of Webix UI - JavaScript library for building mobile and desktop web apps</sub></td>
 <td align="right"><b>459</b></td>
 <td align="right">82</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Jagailo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jagailo/YetAnotherKeyDisplayer"><b>Jagailo/YetAnotherKeyDisplayer</b></a><br><sub>Key displayer for Windows that shows pressed keyboard and mouse keys on screen - in a separate window or as an RTSS ove…</sub></td>
 <td align="right"><b>451</b></td>
 <td align="right">20</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/newfpv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newfpv/YaJarvis"><b>newfpv/YaJarvis</b></a><br><sub>Живой ИИ (Gemini, ChatGPT, Grok, ElevenLabs), музыка без Алисы и умный дом прямо на Яндекс Станции. Чистый Rust, без ПК…</sub></td>
-<td align="right"><b>445</b></td>
-<td align="right">60</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -735,20 +735,20 @@
 | C++ | 12 | ████████ | 73k | #1 <a href="https://github.com/boykopovar/AnyPS5">boykopovar/AnyPS5</a> |
 | Kotlin | 10 | ██████▋ | 6.0k | #15 <a href="https://github.com/alexzhirkevich/compose-cupertino">alexzhirkevich/compose-cupertino</a> |
 | JavaScript | 9 | ██████ | 6.5k | #4 <a href="https://github.com/YauhenKavalchuk/interview-questions">YauhenKavalchuk/interview-questions</a> |
-| Python | 9 | ██████ | 2.9k | #20 <a href="https://github.com/Duff89/parser_avito">Duff89/parser&#95;avito</a> |
+| Python | 9 | ██████ | 2.9k | #21 <a href="https://github.com/Duff89/parser_avito">Duff89/parser&#95;avito</a> |
 | No language detected | 7 | ████▋ | 6.1k | #10 <a href="https://github.com/DockStation/dockstation">DockStation/dockstation</a> |
 | C# | 7 | ████▋ | 3.4k | #13 <a href="https://github.com/ermig1979/AntiDupl">ermig1979/AntiDupl</a> |
 | Go | 5 | ███▍ | 9.4k | #2 <a href="https://github.com/asaskevich/govalidator">asaskevich/govalidator</a> |
 | Swift | 4 | ██▋ | 7.0k | #3 <a href="https://github.com/dillidon/alerts-and-pickers">dillidon/alerts-and-pickers</a> |
 | Shell | 4 | ██▋ | 4.0k | #5 <a href="https://github.com/BEPb/BEPb">BEPb/BEPb</a> |
-| TypeScript | 4 | ██▋ | 1.5k | #21 <a href="https://github.com/xbsoftware/enjoyhint">xbsoftware/enjoyhint</a> |
+| TypeScript | 4 | ██▋ | 1.5k | #22 <a href="https://github.com/xbsoftware/enjoyhint">xbsoftware/enjoyhint</a> |
 | PHP | 3 | ██ | 4.3k | #14 <a href="https://github.com/barbushin/php-imap">barbushin/php-imap</a> |
-| Rust | 3 | ██ | 3.0k | #7 <a href="https://github.com/zhiburt/tabled">zhiburt/tabled</a> |
-| Java | 3 | ██ | 1.0k | #32 <a href="https://github.com/SEVA77/circuitjs1">SEVA77/circuitjs1</a> |
+| Rust | 3 | ██ | 3.6k | #7 <a href="https://github.com/zhiburt/tabled">zhiburt/tabled</a> |
+| Java | 3 | ██ | 1.0k | #33 <a href="https://github.com/SEVA77/circuitjs1">SEVA77/circuitjs1</a> |
 | HTML | 3 | ██ | 598 | #52 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
-| Scala | 2 | █▍ | 879 | #24 <a href="https://github.com/oleg-py/better-monadic-for">oleg-py/better-monadic-for</a> |
+| Scala | 2 | █▍ | 879 | #25 <a href="https://github.com/oleg-py/better-monadic-for">oleg-py/better-monadic-for</a> |
 | Vue | 1 | ▋ | 2.3k | #9 <a href="https://github.com/staniel359/muffon">staniel359/muffon</a> |
-| 1C Enterprise | 1 | ▋ | 705 | #26 <a href="https://github.com/Bayselonarrend/OpenIntegrations">Bayselonarrend/OpenIntegrations</a> |
+| 1C Enterprise | 1 | ▋ | 705 | #27 <a href="https://github.com/Bayselonarrend/OpenIntegrations">Bayselonarrend/OpenIntegrations</a> |
 | Vim Script | 1 | ▋ | 352 | #44 <a href="https://github.com/eugen0329/vim-esearch">eugen0329/vim-esearch</a> |
 | Assembly | 1 | ▋ | 329 | #46 <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly">cyneprepou4uk/NES-Games-Disassembly</a> |
 | Erlang | 1 | ▋ | 329 | #45 <a href="https://github.com/yzh44yzh/practical_erlang">yzh44yzh/practical&#95;erlang</a> |

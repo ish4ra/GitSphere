@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/dachi-khelashvili"><img src="https://avatars.githubusercontent.com/u/147818014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dachi-khelashvili"><b>Dachi Khelashvili</b></a><br><sub>&#64;dachi-khelashvili</sub></td>
-<td align="right"><b>735</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">24</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/muladz3gio"><img src="https://avatars.githubusercontent.com/u/153388774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muladz3gio"><b>muladz3gio</b></a><br><sub>&#64;muladz3gio</sub></td>
-<td align="right"><b>730</b></td>
+<td align="right"><b>729</b></td>
 <td align="right">14</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
@@ -682,17 +682,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/asvae"><img src="https://avatars.githubusercontent.com/u/5394573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asvae"><b>Yauheni Prakopchyk</b></a><br><sub>&#64;asvae</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">98</td>
+<td><sub>Batumi</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/watscho"><img src="https://avatars.githubusercontent.com/u/35995947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/watscho"><b>vacho</b></a><br><sub>&#64;watscho</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">7</td>
 <td><sub>Tbilisi, Georgia.</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/asvae"><img src="https://avatars.githubusercontent.com/u/5394573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asvae"><b>Yauheni Prakopchyk</b></a><br><sub>&#64;asvae</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">98</td>
-<td><sub>Batumi</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -1364,7 +1364,7 @@
 | 714 | [Nikoloz dzuliashvili](https://github.com/dzulia-2005) <sub>&#64;dzulia-2005</sub> | **15** | 43 | <sub>tbilisi , Georgia</sub> |
 | 715 | [Konstantin S. Vishnivetskii](https://github.com/kvishnivetsky) <sub>&#64;kvishnivetsky</sub> | **15** | 40 | <sub>Georgia, Batumi</sub> |
 | 716 | [Lasha Sulaberidze](https://github.com/devsullo) <sub>&#64;devsullo</sub> | **15** | 36 | <sub>Tbilisi, Georgia</sub> |
-| 717 | [Eugene Nesvetaev](https://github.com/nesvet) <sub>&#64;nesvet</sub> | **15** | 35 | <sub>Tbilisi, Georgia</sub> |
+| 717 | [Eugene Nesvetaev](https://github.com/nesvet) <sub>&#64;nesvet</sub> | **15** | 36 | <sub>Tbilisi, Georgia</sub> |
 | 718 | [Alpatiev Nikita](https://github.com/alpatiev) <sub>&#64;alpatiev</sub> | **15** | 34 | <sub>Georgia, Batumi</sub> |
 | 719 | [Gregory Gerasev](https://github.com/uhbif19) <sub>&#64;uhbif19</sub> | **15** | 32 | <sub>Tbilisi</sub> |
 | 720 | [Boris Sortino](https://github.com/vigotskij) <sub>&#64;vigotskij</sub> | **15** | 32 | <sub>Batumi, Georgia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,241 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,238 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 101 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/fabio-cv"><img src="https://avatars.githubusercontent.com/u/229153084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabio-cv"><b>Fábio Barros</b></a><br><sub>&#64;fabio-cv</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">4</td>
+<td><sub>Praia, Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/raphaelvigee"><img src="https://avatars.githubusercontent.com/u/6249491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelvigee"><b>Raphaël Vigée</b></a><br><sub>&#64;raphaelvigee</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">33</td>
 <td><sub>SF / Paris</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/fabio-cv"><img src="https://avatars.githubusercontent.com/u/229153084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabio-cv"><b>Fábio Barros</b></a><br><sub>&#64;fabio-cv</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">4</td>
-<td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -1094,7 +1094,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Cabo Verde | 125 | ████████ | #22 <a href="https://github.com/jotap1101">&#64;jotap1101</a> |
-| Praia | 79 | █████ | #24 <a href="https://github.com/fabio-cv">&#64;fabio-cv</a> |
+| Praia | 79 | █████ | #23 <a href="https://github.com/fabio-cv">&#64;fabio-cv</a> |
 | Mindelo | 42 | ██▊ | #21 <a href="https://github.com/NunoLima10">&#64;NunoLima10</a> |
 | SF | 18 | █▏ | #2 <a href="https://github.com/tinabyte">&#64;tinabyte</a> |
 | Praia Cabo Verde | 10 | ▋ | #95 <a href="https://github.com/AdilsonRTB">&#64;AdilsonRTB</a> |

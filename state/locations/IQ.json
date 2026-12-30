@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T18:18:44.445Z",
 "terms": {"count":149,"fingerprint":"149:ce77d8c1"},
-"termIndex": 39,
+"termIndex": 42,
 "specIndex": 0,
-"active": {"term":"Basrah","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-30T03:43:02.210Z","stats":{"pages":1}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":456,"pages":374,"accounts":12050},
-"updatedAt": "2026-12-30T03:43:02.210Z"
+"stats": {"requests":462,"pages":380,"accounts":12052},
+"updatedAt": "2026-12-30T07:55:40.932Z"
 }

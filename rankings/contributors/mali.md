@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/diakitemoussa-dot"><img src="https://avatars.githubusercontent.com/u/292450414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diakitemoussa-dot"><b>Moussa Diakité</b></a><br><sub>&#64;diakitemoussa-dot · 0 followers</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">169</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/akad97"><img src="https://avatars.githubusercontent.com/u/44268706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akad97"><b>Alou Koniba DEMBELE</b></a><br><sub>&#64;akad97 · 0 followers</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">153</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/crabmites-dev"><img src="https://avatars.githubusercontent.com/u/199932664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crabmites-dev"><b>Crabmites</b></a><br><sub>&#64;crabmites-dev · 0 followers</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">175</td>
@@ -268,7 +277,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/malladev"><img src="https://avatars.githubusercontent.com/u/61908906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malladev"><b>Mohamed Lamine KONE</b></a><br><sub>&#64;malladev · 3 followers</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">173</td>
@@ -277,20 +286,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/SaoraTech"><img src="https://avatars.githubusercontent.com/u/312508310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaoraTech"><b>Fousseyni DIALLO</b></a><br><sub>&#64;SaoraTech · 0 followers</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">170</td>
 <td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/diakitemoussa-dot"><img src="https://avatars.githubusercontent.com/u/292450414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diakitemoussa-dot"><b>Moussa Diakité</b></a><br><sub>&#64;diakitemoussa-dot · 0 followers</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">144</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1249,7 +1249,7 @@
 | 🥇 | [rgaudin](https://github.com/rgaudin) <sub>&#64;rgaudin</sub> | **84** | #6 |
 | 🥈 | [Dioman Keïta](https://github.com/Dioman-Keita) <sub>&#64;Dioman-Keita</sub> | **20** | #3 |
 | 🥉 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **15** | #4 |
-| 4 | [Mohamed Lamine KONE](https://github.com/malladev) <sub>&#64;malladev</sub> | **11** | #28 |
+| 4 | [Mohamed Lamine KONE](https://github.com/malladev) <sub>&#64;malladev</sub> | **11** | #29 |
 | 5 | [Emmanuel Elisé Koné](https://github.com/BinaryMaoGenius) <sub>&#64;BinaryMaoGenius</sub> | **4** | #43 |
 | 6 | [Yattus](https://github.com/Yatt-us) <sub>&#64;Yatt-us</sub> | **3** | #42 |
 | 7 | [Victor ZUGADI](https://github.com/bamatic) <sub>&#64;bamatic</sub> | **3** | #49 |

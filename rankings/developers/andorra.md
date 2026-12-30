@@ -758,15 +758,15 @@
 | 124 | [Roc Duran Martinez](https://github.com/rocduran) <sub>&#64;rocduran</sub> | **4** | 14 | <sub>Andorra</sub> |
 | 125 | [Kamil Kováč](https://github.com/Kamilkov) <sub>&#64;Kamilkov</sub> | **4** | 13 | <sub>Andorra</sub> |
 | 126 | [Frederic](https://github.com/FredericLatour) <sub>&#64;FredericLatour</sub> | **4** | 12 | <sub>Andorra</sub> |
-| 127 | [Dima Chernykh](https://github.com/dmitrychernykh) <sub>&#64;dmitrychernykh</sub> | **4** | 9 | <sub>Andorra</sub> |
-| 128 | [Alexandre Quintana](https://github.com/kuentin22) <sub>&#64;kuentin22</sub> | **4** | 4 | <sub>Andorra</sub> |
-| 129 | [Kemo](https://github.com/squirrells) <sub>&#64;squirrells</sub> | **4** | 1 | <sub>Andorre</sub> |
-| 130 | [Peter Nicolai Alexis Kyaw](https://github.com/al-the-bear) <sub>&#64;al-the-bear</sub> | **3** | 90 | <sub>Escaldes-Engordany</sub> |
-| 131 | [Guillaume](https://github.com/GuillaumeDgr) <sub>&#64;GuillaumeDgr</sub> | **3** | 30 | <sub>Andorra</sub> |
-| 132 | [Denis](https://github.com/kolyden) <sub>&#64;kolyden</sub> | **3** | 16 | <sub>Andorra</sub> |
-| 133 | [Franco Lobos](https://github.com/Franco-Lobos) <sub>&#64;Franco-Lobos</sub> | **3** | 13 | <sub>Andorra</sub> |
-| 134 | [alvarofraguas](https://github.com/alvarofraguas) <sub>&#64;alvarofraguas</sub> | **3** | 11 | <sub>Andorra</sub> |
-| 135 | [ManuStik](https://github.com/manustik) <sub>&#64;manustik</sub> | **3** | 11 | <sub>Andorra</sub> |
+| 127 | [ManuStik](https://github.com/manustik) <sub>&#64;manustik</sub> | **4** | 12 | <sub>Andorra</sub> |
+| 128 | [Dima Chernykh](https://github.com/dmitrychernykh) <sub>&#64;dmitrychernykh</sub> | **4** | 9 | <sub>Andorra</sub> |
+| 129 | [Alexandre Quintana](https://github.com/kuentin22) <sub>&#64;kuentin22</sub> | **4** | 4 | <sub>Andorra</sub> |
+| 130 | [Kemo](https://github.com/squirrells) <sub>&#64;squirrells</sub> | **4** | 1 | <sub>Andorre</sub> |
+| 131 | [Peter Nicolai Alexis Kyaw](https://github.com/al-the-bear) <sub>&#64;al-the-bear</sub> | **3** | 90 | <sub>Escaldes-Engordany</sub> |
+| 132 | [Guillaume](https://github.com/GuillaumeDgr) <sub>&#64;GuillaumeDgr</sub> | **3** | 30 | <sub>Andorra</sub> |
+| 133 | [Denis](https://github.com/kolyden) <sub>&#64;kolyden</sub> | **3** | 16 | <sub>Andorra</sub> |
+| 134 | [Franco Lobos](https://github.com/Franco-Lobos) <sub>&#64;Franco-Lobos</sub> | **3** | 13 | <sub>Andorra</sub> |
+| 135 | [alvarofraguas](https://github.com/alvarofraguas) <sub>&#64;alvarofraguas</sub> | **3** | 11 | <sub>Andorra</sub> |
 | 136 | [Dylan Da Costa](https://github.com/DylanDaCosta23) <sub>&#64;DylanDaCosta23</sub> | **3** | 8 | <sub>Andorra la Vella, Andorra</sub> |
 | 137 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **3** | 6 | <sub>Ordino, Andorra</sub> |
 | 138 | [Gerard Sentís](https://github.com/sitnesTIC) <sub>&#64;sitnesTIC</sub> | **3** | 5 | <sub>Andorra</sub> |
@@ -1167,7 +1167,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Andorra la Vella | 41 | ████████ | #14 <a href="https://github.com/roboticswithjulia">&#64;roboticswithjulia</a> |
-| Andorre | 8 | █▌ | #129 <a href="https://github.com/squirrells">&#64;squirrells</a> |
+| Andorre | 8 | █▌ | #130 <a href="https://github.com/squirrells">&#64;squirrells</a> |
 | Ordino | 6 | █▏ | #61 <a href="https://github.com/lluisfranco">&#64;lluisfranco</a> |
 | La Massana | 6 | █▏ | #110 <a href="https://github.com/Spiderbezno">&#64;Spiderbezno</a> |
 | Escaldes-Engordany | 5 | █ | #92 <a href="https://github.com/kapsule">&#64;kapsule</a> |

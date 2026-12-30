@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/khromov"><img src="https://avatars.githubusercontent.com/u/1207507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khromov"><b>Stanislav Khromov</b></a><br><sub>&#64;khromov · 432 followers</sub></td>
+<td><a href="https://github.com/khromov"><img src="https://avatars.githubusercontent.com/u/1207507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khromov"><b>Stanislav Khromov</b></a><br><sub>&#64;khromov · 431 followers</sub></td>
 <td align="right"><b>3,530</b></td>
 <td align="right">2,499</td>
 <td align="right">910</td>
@@ -1440,12 +1440,12 @@
 | 588 | [Joe Bew](https://github.com/joebew42) <sub>&#64;joebew42</sub> | **266** | 121 | 73 | 7 | 63 |
 | 589 | [AJ Weeks](https://github.com/ajweeks) <sub>&#64;ajweeks</sub> | **263** | 246 | 5 | 0 | 2 |
 | 590 | [Yoshihisa Mochihara](https://github.com/yosmoc) <sub>&#64;yosmoc</sub> | **263** | 170 | 17 | 65 | 8 |
-| 591 | [Saile](https://github.com/sailepradh) <sub>&#64;sailepradh</sub> | **261** | 173 | 17 | 37 | 28 |
-| 592 | [Pranav Rajan](https://github.com/mozartfish) <sub>&#64;mozartfish</sub> | **260** | 253 | 0 | 0 | 0 |
-| 593 | [Oskar Karlsson](https://github.com/tjoskar) <sub>&#64;tjoskar</sub> | **260** | 177 | 53 | 1 | 26 |
-| 594 | [Hitesh Joshi](https://github.com/hiteshjoshi) <sub>&#64;hiteshjoshi</sub> | **259** | 252 | 2 | 0 | 0 |
-| 595 | [Alessandro Suha](https://github.com/plarpoon) <sub>&#64;plarpoon</sub> | **259** | 159 | 70 | 5 | 4 |
-| 596 | [Jeremy Karlsson](https://github.com/enjikaka) <sub>&#64;enjikaka</sub> | **258** | 246 | 6 | 0 | 1 |
+| 591 | [Jeremy Karlsson](https://github.com/enjikaka) <sub>&#64;enjikaka</sub> | **262** | 248 | 8 | 0 | 1 |
+| 592 | [Saile](https://github.com/sailepradh) <sub>&#64;sailepradh</sub> | **261** | 173 | 17 | 37 | 28 |
+| 593 | [Pranav Rajan](https://github.com/mozartfish) <sub>&#64;mozartfish</sub> | **260** | 253 | 0 | 0 | 0 |
+| 594 | [Oskar Karlsson](https://github.com/tjoskar) <sub>&#64;tjoskar</sub> | **260** | 177 | 53 | 1 | 26 |
+| 595 | [Hitesh Joshi](https://github.com/hiteshjoshi) <sub>&#64;hiteshjoshi</sub> | **259** | 252 | 2 | 0 | 0 |
+| 596 | [Alessandro Suha](https://github.com/plarpoon) <sub>&#64;plarpoon</sub> | **259** | 159 | 70 | 5 | 4 |
 | 597 | [Martin Sandström](https://github.com/marteinn) <sub>&#64;marteinn</sub> | **257** | 245 | 0 | 8 | 4 |
 | 598 | [Peter Bjorklund](https://github.com/piot) <sub>&#64;piot</sub> | **257** | 245 | 0 | 0 | 0 |
 | 599 | [Daniel Lublin](https://github.com/quite) <sub>&#64;quite</sub> | **256** | 180 | 18 | 4 | 42 |
@@ -1671,26 +1671,26 @@
 | 811 | [Matilda Brunemalm](https://github.com/HIPPIEKICK) <sub>&#64;HIPPIEKICK</sub> | **111** | 77 | 4 | 19 | 0 |
 | 812 | [Simon Bergström](https://github.com/simpers) <sub>&#64;simpers</sub> | **111** | 50 | 33 | 0 | 4 |
 | 813 | [Lorenz Gerber](https://github.com/lorenzgerber) <sub>&#64;lorenzgerber</sub> | **110** | 56 | 46 | 0 | 0 |
-| 814 | [Hugo Persson](https://github.com/Hugo-Persson) <sub>&#64;Hugo-Persson</sub> | **108** | 96 | 2 | 0 | 4 |
-| 815 | [Peter Magnusson](https://github.com/kmpm) <sub>&#64;kmpm</sub> | **108** | 74 | 13 | 1 | 10 |
-| 816 | [Zenodia Charpy](https://github.com/Zenodia) <sub>&#64;Zenodia</sub> | **108** | 58 | 16 | 0 | 0 |
-| 817 | [Tomas Aschan](https://github.com/tomasaschan) <sub>&#64;tomasaschan</sub> | **108** | 24 | 15 | 45 | 22 |
-| 818 | [Morgan Nyman](https://github.com/mogggen) <sub>&#64;mogggen</sub> | **107** | 63 | 3 | 0 | 10 |
-| 819 | [Rashed Obeid](https://github.com/RashdAssad) <sub>&#64;RashdAssad</sub> | **107** | 11 | 0 | 0 | 0 |
-| 820 | [Bittrance](https://github.com/bittrance) <sub>&#64;bittrance</sub> | **106** | 48 | 28 | 11 | 10 |
-| 821 | [August Alexandersson](https://github.com/Augustalex) <sub>&#64;Augustalex</sub> | **104** | 99 | 0 | 0 | 0 |
-| 822 | [Albert Arvidsson](https://github.com/scmx) <sub>&#64;scmx</sub> | **104** | 90 | 6 | 1 | 2 |
-| 823 | [Antonis Kouzoupis](https://github.com/kouzant) <sub>&#64;kouzant</sub> | **104** | 21 | 40 | 35 | 3 |
-| 824 | [Ardalan Samimi](https://github.com/pkrll) <sub>&#64;pkrll</sub> | **103** | 99 | 0 | 1 | 0 |
-| 825 | [Fredrik Wärnsberg](https://github.com/frekw) <sub>&#64;frekw</sub> | **103** | 94 | 6 | 0 | 2 |
-| 826 | [Gregory Vinčić](https://github.com/gregoryv) <sub>&#64;gregoryv</sub> | **102** | 101 | 0 | 0 | 0 |
-| 827 | [Addi Ait-Mlouk](https://github.com/aitmlouk) <sub>&#64;aitmlouk</sub> | **102** | 100 | 0 | 0 | 0 |
-| 828 | [Niklas](https://github.com/NiklasBr) <sub>&#64;NiklasBr</sub> | **102** | 72 | 7 | 3 | 14 |
-| 829 | [Jesper Håkansson](https://github.com/drager) <sub>&#64;drager</sub> | **101** | 86 | 4 | 9 | 0 |
-| 830 | [Rogério Soares](https://github.com/rogerio1982) <sub>&#64;rogerio1982</sub> | **101** | 85 | 0 | 0 | 0 |
-| 831 | [Babak Ahari](https://github.com/6a6ak) <sub>&#64;6a6ak</sub> | **101** | 83 | 5 | 0 | 0 |
-| 832 | [Christian Bolstad](https://github.com/bolstad) <sub>&#64;bolstad</sub> | **101** | 82 | 11 | 0 | 1 |
-| 833 | [Per Persson](https://github.com/md2perpe) <sub>&#64;md2perpe</sub> | **101** | 32 | 25 | 0 | 9 |
+| 814 | [Per Persson](https://github.com/md2perpe) <sub>&#64;md2perpe</sub> | **109** | 32 | 25 | 0 | 14 |
+| 815 | [Hugo Persson](https://github.com/Hugo-Persson) <sub>&#64;Hugo-Persson</sub> | **108** | 96 | 2 | 0 | 4 |
+| 816 | [Peter Magnusson](https://github.com/kmpm) <sub>&#64;kmpm</sub> | **108** | 74 | 13 | 1 | 10 |
+| 817 | [Zenodia Charpy](https://github.com/Zenodia) <sub>&#64;Zenodia</sub> | **108** | 58 | 16 | 0 | 0 |
+| 818 | [Tomas Aschan](https://github.com/tomasaschan) <sub>&#64;tomasaschan</sub> | **108** | 24 | 15 | 45 | 22 |
+| 819 | [Morgan Nyman](https://github.com/mogggen) <sub>&#64;mogggen</sub> | **107** | 63 | 3 | 0 | 10 |
+| 820 | [Rashed Obeid](https://github.com/RashdAssad) <sub>&#64;RashdAssad</sub> | **107** | 11 | 0 | 0 | 0 |
+| 821 | [Bittrance](https://github.com/bittrance) <sub>&#64;bittrance</sub> | **106** | 48 | 28 | 11 | 10 |
+| 822 | [August Alexandersson](https://github.com/Augustalex) <sub>&#64;Augustalex</sub> | **104** | 99 | 0 | 0 | 0 |
+| 823 | [Albert Arvidsson](https://github.com/scmx) <sub>&#64;scmx</sub> | **104** | 90 | 6 | 1 | 2 |
+| 824 | [Antonis Kouzoupis](https://github.com/kouzant) <sub>&#64;kouzant</sub> | **104** | 21 | 40 | 35 | 3 |
+| 825 | [Ardalan Samimi](https://github.com/pkrll) <sub>&#64;pkrll</sub> | **103** | 99 | 0 | 1 | 0 |
+| 826 | [Fredrik Wärnsberg](https://github.com/frekw) <sub>&#64;frekw</sub> | **103** | 94 | 6 | 0 | 2 |
+| 827 | [Gregory Vinčić](https://github.com/gregoryv) <sub>&#64;gregoryv</sub> | **102** | 101 | 0 | 0 | 0 |
+| 828 | [Addi Ait-Mlouk](https://github.com/aitmlouk) <sub>&#64;aitmlouk</sub> | **102** | 100 | 0 | 0 | 0 |
+| 829 | [Niklas](https://github.com/NiklasBr) <sub>&#64;NiklasBr</sub> | **102** | 72 | 7 | 3 | 14 |
+| 830 | [Jesper Håkansson](https://github.com/drager) <sub>&#64;drager</sub> | **101** | 86 | 4 | 9 | 0 |
+| 831 | [Rogério Soares](https://github.com/rogerio1982) <sub>&#64;rogerio1982</sub> | **101** | 85 | 0 | 0 | 0 |
+| 832 | [Babak Ahari](https://github.com/6a6ak) <sub>&#64;6a6ak</sub> | **101** | 83 | 5 | 0 | 0 |
+| 833 | [Christian Bolstad](https://github.com/bolstad) <sub>&#64;bolstad</sub> | **101** | 82 | 11 | 0 | 1 |
 | 834 | [Joakim Lönnegren](https://github.com/joalon) <sub>&#64;joalon</sub> | **100** | 96 | 0 | 0 | 0 |
 | 835 | [David Satime Wallin](https://github.com/DavidSatimeWallin) <sub>&#64;DavidSatimeWallin</sub> | **100** | 92 | 3 | 0 | 0 |
 | 836 | [viktor hesselbom](https://github.com/hesselbom) <sub>&#64;hesselbom</sub> | **100** | 91 | 5 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,370 of 2,500 discovered developers (1,130 awaiting measurement).
+- **Measured:** 1,370 of 2,498 discovered developers (1,128 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

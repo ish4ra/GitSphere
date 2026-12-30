@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/EFCoreSecondLevelCacheInterceptor"><b>VahidN/EFCoreSecondLevelCacheInterceptor</b></a><br><sub>EF Core Second Level Cache Interceptor</sub></td>
-<td align="right"><b>973</b></td>
+<td align="right"><b>974</b></td>
 <td align="right">107</td>
 <td>C#</td>
 </tr>
@@ -179,15 +179,15 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/ehsannarmani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ehsannarmani/ComposeCharts"><b>ehsannarmani/ComposeCharts</b></a><br><sub>Animated &amp; Flexible Practical Charts For Jetpack Compose</sub></td>
-<td align="right"><b>926</b></td>
+<td align="right"><b>927</b></td>
 <td align="right">75</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/artart222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artart222/CodeArt"><b>artart222/CodeArt</b></a><br><sub>A complete Neovim IDE you clone and configure from one settings file: 29 language packs (LSP, formatter, debugger, test…</sub></td>
-<td align="right"><b>905</b></td>
-<td align="right">33</td>
+<td align="right"><b>904</b></td>
+<td align="right">32</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Proxy-App"><b>IRNova/Nova-Proxy-App</b></a><br><sub>نوا پروکسی - ابزار پروکسی محلی قدرتمند با قابلیتهای GSA (Google Apps Script) با Domain Fronting، تکهتکهسازی TLS، تزریق…</sub></td>
 <td align="right"><b>865</b></td>
-<td align="right">131</td>
+<td align="right">132</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | Dart | 2 | █▏ | 979 | #52 <a href="https://github.com/Ali-Azmoud/flutter_xlider">Ali-Azmoud/flutter&#95;xlider</a> |
 | PowerShell | 2 | █▏ | 960 | #46 <a href="https://github.com/B3hnamR/PsiphonOverMITM">B3hnamR/PsiphonOverMITM</a> |
 | C | 1 | ▌ | 1.3k | #15 <a href="https://github.com/KaisenAmin/c_std">KaisenAmin/c&#95;std</a> |
-| Lua | 1 | ▌ | 905 | #24 <a href="https://github.com/artart222/CodeArt">artart222/CodeArt</a> |
+| Lua | 1 | ▌ | 904 | #24 <a href="https://github.com/artart222/CodeArt">artart222/CodeArt</a> |
 | Rust | 1 | ▌ | 486 | #59 <a href="https://github.com/hkalbasi/zngur">hkalbasi/zngur</a> |
 | QML | 1 | ▌ | 434 | #74 <a href="https://github.com/saeedmasoudie/pywarp">saeedmasoudie/pywarp</a> |
 | GDScript | 1 | ▌ | 432 | #75 <a href="https://github.com/maktoobgar/scene_manager">maktoobgar/scene&#95;manager</a> |

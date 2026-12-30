@@ -347,14 +347,14 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/martinpaljak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinpaljak/GlobalPlatformPro"><b>martinpaljak/GlobalPlatformPro</b></a><br><sub>Manage applets and keys on JavaCard-s like a pro 🌐 🔐</sub></td>
-<td align="right"><b>963</b></td>
-<td align="right">254</td>
+<td align="right"><b>965</b></td>
+<td align="right">252</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/x86CSS"><b>rebane2001/x86CSS</b></a><br><sub>x86CSS is a working CSS-only x86 CPU/emulator/computer. No JavaScript required.</sub></td>
-<td align="right"><b>945</b></td>
+<td align="right"><b>947</b></td>
 <td align="right">25</td>
 <td>HTML</td>
 </tr>
@@ -382,8 +382,8 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/wp-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wp-statistics/GeoLite2-City"><b>wp-statistics/GeoLite2-City</b></a><br><sub>Free MaxMind GeoLite2-City database for IP geolocation. Auto-updated, served via jsDelivr CDN. No API keys required.</sub></td>
-<td align="right"><b>907</b></td>
-<td align="right">105</td>
+<td align="right"><b>908</b></td>
+<td align="right">104</td>
 <td>—</td>
 </tr>
 <tr>
@@ -396,8 +396,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/AI-Video-Factory"><b>ersinkoc/AI-Video-Factory</b></a><br><sub>AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review;…</sub></td>
-<td align="right"><b>896</b></td>
-<td align="right">143</td>
+<td align="right"><b>904</b></td>
+<td align="right">144</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -410,14 +410,14 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/nordic-institute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nordic-institute/X-Road"><b>nordic-institute/X-Road</b></a><br><sub>Source code of the X-Road® data exchange layer software</sub></td>
-<td align="right"><b>887</b></td>
-<td align="right">281</td>
+<td align="right"><b>888</b></td>
+<td align="right">282</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/srcnalt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srcnalt/OpenAI-Unity"><b>srcnalt/OpenAI-Unity</b></a><br><sub>An unofficial OpenAI Unity Package that aims to help you use OpenAI API directly in Unity Game engine.</sub></td>
-<td align="right"><b>845</b></td>
+<td align="right"><b>844</b></td>
 <td align="right">169</td>
 <td>C#</td>
 </tr>

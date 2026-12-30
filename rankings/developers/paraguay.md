@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/biagiola"><img src="https://avatars.githubusercontent.com/u/41311088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biagiola"><b>David Biagiola</b></a><br><sub>&#64;biagiola</sub></td>
-<td align="right"><b>587</b></td>
+<td align="right"><b>586</b></td>
 <td align="right">104</td>
 <td><sub>Asunción</sub></td>
 </tr>

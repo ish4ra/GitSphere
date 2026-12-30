@@ -430,45 +430,45 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-fgng"><b>Swordpdf/ps5-fgng</b></a><br><sub>FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game…</sub></td>
+<td align="right"><b>1,040</b></td>
+<td align="right">97</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/ggeop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggeop/Python-ai-assistant"><b>ggeop/Python-ai-assistant</b></a><br><sub>Python AI assistant 🧠</sub></td>
 <td align="right"><b>1,019</b></td>
 <td align="right">246</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
+<td><img src="https://github.com/maldevel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maldevel/EmailHarvester"><b>maldevel/EmailHarvester</b></a><br><sub>Email addresses harvester</sub></td>
+<td align="right"><b>1,004</b></td>
+<td align="right">195</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/rvpanoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rvpanoz/luna"><b>rvpanoz/luna</b></a><br><sub>Manage npm dependencies through a modern UI.</sub></td>
 <td align="right"><b>1,004</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><img src="https://github.com/scoumbourdis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scoumbourdis/grocery-crud"><b>scoumbourdis/grocery-crud</b></a><br><sub>Grocery CRUD is a PHP Codeigniter Framework library that creates a full functional CRUD system without the requirement…</sub></td>
 <td align="right"><b>1,003</b></td>
-<td align="right">463</td>
+<td align="right">462</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><img src="https://github.com/maldevel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maldevel/EmailHarvester"><b>maldevel/EmailHarvester</b></a><br><sub>Email addresses harvester</sub></td>
-<td align="right"><b>1,003</b></td>
-<td align="right">195</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/maldevel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maldevel/IPGeoLocation"><b>maldevel/IPGeoLocation</b></a><br><sub>Retrieve IP Geolocation information</sub></td>
 <td align="right"><b>996</b></td>
-<td align="right">347</td>
+<td align="right">346</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-fgng"><b>Swordpdf/ps5-fgng</b></a><br><sub>FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game…</sub></td>
-<td align="right"><b>987</b></td>
-<td align="right">86</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -507,17 +507,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/1nikolas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1nikolas/play-integrity-checker-app"><b>1nikolas/play-integrity-checker-app</b></a><br><sub>Get info about your Device Integrity through the Play Intergrity API</sub></td>
+<td align="right"><b>899</b></td>
+<td align="right">105</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/daviwil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daviwil/dotfiles"><b>daviwil/dotfiles</b></a><br><sub>&#91;MIRROR&#93; The path to GNUrvana</sub></td>
 <td align="right"><b>898</b></td>
 <td align="right">163</td>
 <td>Emacs Lisp</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/1nikolas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1nikolas/play-integrity-checker-app"><b>1nikolas/play-integrity-checker-app</b></a><br><sub>Get info about your Device Integrity through the Play Intergrity API</sub></td>
-<td align="right"><b>898</b></td>
-<td align="right">105</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/dimtpap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimtpap/obs-pipewire-audio-capture"><b>dimtpap/obs-pipewire-audio-capture</b></a><br><sub>Audio device and application capture for OBS Studio using PipeWire</sub></td>
-<td align="right"><b>873</b></td>
+<td align="right"><b>874</b></td>
 <td align="right">25</td>
 <td>C</td>
 </tr>
@@ -550,8 +550,8 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/homelab-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/homelab-00/TranscriptionSuite"><b>homelab-00/TranscriptionSuite</b></a><br><sub>A fully local and private Speech-To-Text app, offering multiple model backends, diarization &amp; calendar mode - Available…</sub></td>
-<td align="right"><b>835</b></td>
-<td align="right">79</td>
+<td align="right"><b>838</b></td>
+<td align="right">78</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | No language detected | 7 | ███▏ | 14k | #12 <a href="https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet">S1ckB0y1337/Active-Directory-Exploitati…</a> |
 | Go | 5 | ██▎ | 38k | #2 <a href="https://github.com/kataras/iris">kataras/iris</a> |
 | TypeScript | 5 | ██▎ | 4.8k | #46 <a href="https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda">bitloops/ddd-hexagonal-cqrs-es-eda</a> |
-| C | 5 | ██▎ | 4.5k | #52 <a href="https://github.com/anestisb/vdexExtractor">anestisb/vdexExtractor</a> |
+| C | 5 | ██▎ | 4.6k | #52 <a href="https://github.com/anestisb/vdexExtractor">anestisb/vdexExtractor</a> |
 | CSS | 3 | █▍ | 20k | #3 <a href="https://github.com/Chalarangelo/30-seconds-of-css">Chalarangelo/30-seconds-of-css</a> |
 | Java | 3 | █▍ | 4.3k | #29 <a href="https://github.com/chrisk44/Hijacker">chrisk44/Hijacker</a> |
 | Rust | 2 | ▉ | 5.5k | #22 <a href="https://github.com/trickster0/OffensiveRust">trickster0/OffensiveRust</a> |

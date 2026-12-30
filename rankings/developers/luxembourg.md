@@ -1011,29 +1011,29 @@
 | 369 | [Vaibhav Mangroliya](https://github.com/Vaibhavkkm) <sub>&#64;Vaibhavkkm</sub> | **18** | 20 | <sub>Luxembourg</sub> |
 | 370 | [Nilgoon](https://github.com/nsoroush) <sub>&#64;nsoroush</sub> | **18** | 17 | <sub>Luxembourg</sub> |
 | 371 | [Iurii Rychkov](https://github.com/rychkov) <sub>&#64;rychkov</sub> | **18** | 14 | <sub>Luxembourg</sub> |
-| 372 | [Hugues Esc&#95;](https://github.com/h-escoffier) <sub>&#64;h-escoffier</sub> | **18** | 12 | <sub>Luxembourg</sub> |
-| 373 | [Mészáros Mátyás](https://github.com/mmatyi) <sub>&#64;mmatyi</sub> | **18** | 12 | <sub>Luxembourg</sub> |
-| 374 | [Márcio Pais](https://github.com/MarcioPais) <sub>&#64;MarcioPais</sub> | **18** | 5 | <sub>Luxembourg</sub> |
-| 375 | [the-juju](https://github.com/the-juju) <sub>&#64;the-juju</sub> | **18** | 5 | <sub>Luxembourg</sub> |
-| 376 | [Niccolo&#39; Gentile](https://github.com/Nicklg92) <sub>&#64;Nicklg92</sub> | **18** | 4 | <sub>Luxembourg</sub> |
-| 377 | [Chavdar Ivanov](https://github.com/chivanov) <sub>&#64;chivanov</sub> | **18** | 2 | <sub>Luxembourg</sub> |
-| 378 | [Bertrand Choubert](https://github.com/bchoubert) <sub>&#64;bchoubert</sub> | **17** | 82 | <sub>Luxembourg</sub> |
-| 379 | [Bruno Pacheco](https://github.com/brunopacheco1) <sub>&#64;brunopacheco1</sub> | **17** | 79 | <sub>Luxembourg</sub> |
-| 380 | [Piotr Nowak](https://github.com/pnowak2) <sub>&#64;pnowak2</sub> | **17** | 57 | <sub>Luxembourg</sub> |
-| 381 | [krufab](https://github.com/krufab) <sub>&#64;krufab</sub> | **17** | 47 | <sub>Luxembourg</sub> |
-| 382 | [UnKabaraQuiDev](https://github.com/UnKabaraQuiDev) <sub>&#64;UnKabaraQuiDev</sub> | **17** | 46 | <sub>Luxemburg</sub> |
-| 383 | [Ticruz](https://github.com/ticruz38) <sub>&#64;ticruz38</sub> | **17** | 43 | <sub>Luxembourg</sub> |
-| 384 | [Jordan Becker](https://github.com/habovh) <sub>&#64;habovh</sub> | **17** | 40 | <sub>Luxembourg</sub> |
-| 385 | [Adrien Pellegrini](https://github.com/pellea) <sub>&#64;pellea</sub> | **17** | 27 | <sub>Luxembourg</sub> |
-| 386 | [JJW](https://github.com/JJWRoeloffs) <sub>&#64;JJWRoeloffs</sub> | **17** | 25 | <sub>Luxembourg</sub> |
-| 387 | [Hugo Di Paolo](https://github.com/hugodipaolo) <sub>&#64;hugodipaolo</sub> | **17** | 24 | <sub>Luxembourg</sub> |
-| 388 | [adam](https://github.com/SignedAdam) <sub>&#64;SignedAdam</sub> | **17** | 21 | <sub>Luxembourg</sub> |
-| 389 | [Oliver Aarnikoivu](https://github.com/oaarnikoivu) <sub>&#64;oaarnikoivu</sub> | **17** | 19 | <sub>Luxembourg</sub> |
-| 390 | [Tugce Vatansever Gunduz](https://github.com/TugceVG) <sub>&#64;TugceVG</sub> | **17** | 19 | <sub>Luxembourg</sub> |
-| 391 | [Hasan Al-Jawaheri](https://github.com/Hasan-Jawaheri) <sub>&#64;Hasan-Jawaheri</sub> | **17** | 18 | <sub>Luxembourg</sub> |
-| 392 | [Adrian Hacar Sobrino](https://github.com/adrihacar) <sub>&#64;adrihacar</sub> | **17** | 16 | <sub>Luxembourg</sub> |
-| 393 | [sayeh hiba](https://github.com/SayehHiba) <sub>&#64;SayehHiba</sub> | **17** | 16 | <sub>Luxembourg</sub> |
-| 394 | [Federico Salvioli](https://github.com/salvioli) <sub>&#64;salvioli</sub> | **17** | 13 | <sub>Luxembourg</sub> |
+| 372 | [Federico Salvioli](https://github.com/salvioli) <sub>&#64;salvioli</sub> | **18** | 13 | <sub>Luxembourg</sub> |
+| 373 | [Hugues Esc&#95;](https://github.com/h-escoffier) <sub>&#64;h-escoffier</sub> | **18** | 12 | <sub>Luxembourg</sub> |
+| 374 | [Mészáros Mátyás](https://github.com/mmatyi) <sub>&#64;mmatyi</sub> | **18** | 12 | <sub>Luxembourg</sub> |
+| 375 | [Márcio Pais](https://github.com/MarcioPais) <sub>&#64;MarcioPais</sub> | **18** | 5 | <sub>Luxembourg</sub> |
+| 376 | [the-juju](https://github.com/the-juju) <sub>&#64;the-juju</sub> | **18** | 5 | <sub>Luxembourg</sub> |
+| 377 | [Niccolo&#39; Gentile](https://github.com/Nicklg92) <sub>&#64;Nicklg92</sub> | **18** | 4 | <sub>Luxembourg</sub> |
+| 378 | [Chavdar Ivanov](https://github.com/chivanov) <sub>&#64;chivanov</sub> | **18** | 2 | <sub>Luxembourg</sub> |
+| 379 | [Bertrand Choubert](https://github.com/bchoubert) <sub>&#64;bchoubert</sub> | **17** | 82 | <sub>Luxembourg</sub> |
+| 380 | [Bruno Pacheco](https://github.com/brunopacheco1) <sub>&#64;brunopacheco1</sub> | **17** | 79 | <sub>Luxembourg</sub> |
+| 381 | [Piotr Nowak](https://github.com/pnowak2) <sub>&#64;pnowak2</sub> | **17** | 57 | <sub>Luxembourg</sub> |
+| 382 | [krufab](https://github.com/krufab) <sub>&#64;krufab</sub> | **17** | 47 | <sub>Luxembourg</sub> |
+| 383 | [UnKabaraQuiDev](https://github.com/UnKabaraQuiDev) <sub>&#64;UnKabaraQuiDev</sub> | **17** | 46 | <sub>Luxemburg</sub> |
+| 384 | [Ticruz](https://github.com/ticruz38) <sub>&#64;ticruz38</sub> | **17** | 43 | <sub>Luxembourg</sub> |
+| 385 | [Jordan Becker](https://github.com/habovh) <sub>&#64;habovh</sub> | **17** | 40 | <sub>Luxembourg</sub> |
+| 386 | [Adrien Pellegrini](https://github.com/pellea) <sub>&#64;pellea</sub> | **17** | 27 | <sub>Luxembourg</sub> |
+| 387 | [JJW](https://github.com/JJWRoeloffs) <sub>&#64;JJWRoeloffs</sub> | **17** | 25 | <sub>Luxembourg</sub> |
+| 388 | [Hugo Di Paolo](https://github.com/hugodipaolo) <sub>&#64;hugodipaolo</sub> | **17** | 24 | <sub>Luxembourg</sub> |
+| 389 | [adam](https://github.com/SignedAdam) <sub>&#64;SignedAdam</sub> | **17** | 21 | <sub>Luxembourg</sub> |
+| 390 | [Oliver Aarnikoivu](https://github.com/oaarnikoivu) <sub>&#64;oaarnikoivu</sub> | **17** | 19 | <sub>Luxembourg</sub> |
+| 391 | [Tugce Vatansever Gunduz](https://github.com/TugceVG) <sub>&#64;TugceVG</sub> | **17** | 19 | <sub>Luxembourg</sub> |
+| 392 | [Hasan Al-Jawaheri](https://github.com/Hasan-Jawaheri) <sub>&#64;Hasan-Jawaheri</sub> | **17** | 18 | <sub>Luxembourg</sub> |
+| 393 | [Adrian Hacar Sobrino](https://github.com/adrihacar) <sub>&#64;adrihacar</sub> | **17** | 16 | <sub>Luxembourg</sub> |
+| 394 | [sayeh hiba](https://github.com/SayehHiba) <sub>&#64;SayehHiba</sub> | **17** | 16 | <sub>Luxembourg</sub> |
 | 395 | [Y.S.](https://github.com/eliz-amst) <sub>&#64;eliz-amst</sub> | **17** | 10 | <sub>Luxembourg</sub> |
 | 396 | [Benoît Godard](https://github.com/g0di) <sub>&#64;g0di</sub> | **17** | 10 | <sub>Luxembourg</sub> |
 | 397 | [mitch0z](https://github.com/mitchoz) <sub>&#64;mitchoz</sub> | **17** | 10 | <sub>Luxembourg</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,707 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,706 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** round completed 30 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

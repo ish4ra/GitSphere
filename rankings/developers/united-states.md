@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../united-states.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-states.md">🔥<br><sub>Contributors</sub><br><sub>🟡 858</sub></a> |
+| <a href="../united-states.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-states.md">🔥<br><sub>Contributors</sub><br><sub>🟡 841</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw</sub></td>
-<td align="right"><b>18,735</b></td>
+<td align="right"><b>18,736</b></td>
 <td align="right">1,007</td>
 <td><sub>Half Moon Bay, California</sub></td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/BurntSushi"><img src="https://avatars.githubusercontent.com/u/456674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BurntSushi"><b>Andrew Gallant</b></a><br><sub>&#64;BurntSushi</sub></td>
-<td align="right"><b>13,977</b></td>
+<td align="right"><b>13,978</b></td>
 <td align="right">182</td>
 <td><sub>Marlborough, MA</sub></td>
 </tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/wycats"><img src="https://avatars.githubusercontent.com/u/4?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wycats"><b>Yehuda Katz</b></a><br><sub>&#64;wycats</sub></td>
-<td align="right"><b>10,813</b></td>
+<td align="right"><b>10,814</b></td>
 <td align="right">333</td>
 <td><sub>Portland, OR</sub></td>
 </tr>
@@ -859,7 +859,7 @@
 | 225 | [Bjarne Stroustrup](https://github.com/BjarneStroustrup) <sub>&#64;BjarneStroustrup</sub> | **4,712** | 3 | <sub>NY, NY, USA</sub> |
 | 226 | [Anish Athalye](https://github.com/anishathalye) <sub>&#64;anishathalye</sub> | **4,701** | 74 | <sub>San Francisco, CA</sub> |
 | 227 | [Kevin Naughton Jr.](https://github.com/kdn251) <sub>&#64;kdn251</sub> | **4,699** | 24 | <sub>New York, New York</sub> |
-| 228 | [Harbor Library](https://github.com/HarborLibrary) <sub>&#64;HarborLibrary</sub> | **4,693** | 13 | <sub>California USA</sub> |
+| 228 | [Harbor Library](https://github.com/HarborLibrary) <sub>&#64;HarborLibrary</sub> | **4,695** | 13 | <sub>California USA</sub> |
 | 229 | [Martin Shkreli](https://github.com/martinshkreli) <sub>&#64;martinshkreli</sub> | **4,686** | 26 | <sub>NYC</sub> |
 | 230 | [Satya Nadella](https://github.com/satyanadella) <sub>&#64;satyanadella</sub> | **4,676** | 0 | <sub>Redmond, Washington</sub> |
 | 231 | [Will Koehrsen](https://github.com/WillKoehrsen) <sub>&#64;WillKoehrsen</sub> | **4,661** | 97 | <sub>Chicago, IL</sub> |
@@ -1233,7 +1233,7 @@
 | 583 | [Adam](https://github.com/adamdotdevin) <sub>&#64;adamdotdevin</sub> | **2,216** | 37 | <sub>United States</sub> |
 | 584 | [Russ Tedrake](https://github.com/RussTedrake) <sub>&#64;RussTedrake</sub> | **2,215** | 43 | <sub>Cambridge, MA</sub> |
 | 585 | [Lynn Fisher](https://github.com/lynnandtonic) <sub>&#64;lynnandtonic</sub> | **2,215** | 28 | <sub>Phoenix, AZ</sub> |
-| 586 | [Chad Darby](https://github.com/darbyluv2code) <sub>&#64;darbyluv2code</sub> | **2,215** | 15 | <sub>Philadelphia, PA</sub> |
+| 586 | [Chad Darby](https://github.com/darbyluv2code) <sub>&#64;darbyluv2code</sub> | **2,214** | 15 | <sub>Philadelphia, PA</sub> |
 | 587 | [Maxime Beauchemin](https://github.com/mistercrunch) <sub>&#64;mistercrunch</sub> | **2,206** | 85 | <sub>San Mateo, CA</sub> |
 | 588 | [Ben Nadel](https://github.com/bennadel) <sub>&#64;bennadel</sub> | **2,200** | 145 | <sub>Rhinebeck, NY</sub> |
 | 589 | [Shreya Shankar](https://github.com/shreyashankar) <sub>&#64;shreyashankar</sub> | **2,200** | 70 | <sub>Berkeley, CA</sub> |

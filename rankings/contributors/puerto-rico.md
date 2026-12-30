@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/ChristianPerez34"><img src="https://avatars.githubusercontent.com/u/22486123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristianPerez34"><b>Christian Perez Villanueva</b></a><br><sub>&#64;ChristianPerez34 · 24 followers</sub></td>
+<td align="right"><b>1,180</b></td>
+<td align="right">735</td>
+<td align="right">247</td>
+<td align="right">28</td>
+<td align="right">163</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/dylanb"><img src="https://avatars.githubusercontent.com/u/79245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dylanb"><b>Dylan Barrell</b></a><br><sub>&#64;dylanb · 102 followers</sub></td>
 <td align="right"><b>1,067</b></td>
 <td align="right">720</td>
@@ -232,22 +241,13 @@
 <td align="right">122</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/donedgardo"><img src="https://avatars.githubusercontent.com/u/2483536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donedgardo"><b>Edgardo Carreras</b></a><br><sub>&#64;donedgardo · 18 followers</sub></td>
 <td align="right"><b>1,064</b></td>
 <td align="right">926</td>
 <td align="right">132</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/ChristianPerez34"><img src="https://avatars.githubusercontent.com/u/22486123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristianPerez34"><b>Christian Perez Villanueva</b></a><br><sub>&#64;ChristianPerez34 · 24 followers</sub></td>
-<td align="right"><b>1,046</b></td>
-<td align="right">624</td>
-<td align="right">224</td>
-<td align="right">28</td>
-<td align="right">163</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -951,16 +951,16 @@
 | 115 | [J. Enrique Peraza, MEngEE](https://github.com/perazaharmonics) <sub>&#64;perazaharmonics</sub> | **224** | 220 | 1 | 0 | 0 |
 | 116 | [Taimara Colón López](https://github.com/TaimaraColon) <sub>&#64;TaimaraColon</sub> | **224** | 7 | 5 | 188 | 7 |
 | 117 | [Roberto Rodriguez](https://github.com/prfiredragon) <sub>&#64;prfiredragon</sub> | **223** | 178 | 16 | 1 | 1 |
-| 118 | [fjfontanez](https://github.com/fjfontanez) <sub>&#64;fjfontanez</sub> | **216** | 155 | 29 | 0 | 30 |
-| 119 | [Alexander Rivas](https://github.com/acrcpr21) <sub>&#64;acrcpr21</sub> | **212** | 202 | 3 | 0 | 0 |
-| 120 | [Cristian Pagan](https://github.com/cristian9217) <sub>&#64;cristian9217</sub> | **208** | 208 | 0 | 0 | 0 |
-| 121 | [Rikion](https://github.com/Trukitro) <sub>&#64;Trukitro</sub> | **205** | 184 | 10 | 0 | 0 |
-| 122 | [JP](https://github.com/diydigitaldreams) <sub>&#64;diydigitaldreams</sub> | **202** | 174 | 14 | 0 | 1 |
-| 123 | [Juan González Ramos](https://github.com/lebaguette123) <sub>&#64;lebaguette123</sub> | **200** | 167 | 1 | 1 | 0 |
-| 124 | [Charles Crain](https://github.com/charlescrain) <sub>&#64;charlescrain</sub> | **199** | 127 | 61 | 10 | 0 |
-| 125 | [Jerai Padilla](https://github.com/levetteit) <sub>&#64;levetteit</sub> | **198** | 114 | 78 | 0 | 0 |
-| 126 | [Ricardo J Rivera](https://github.com/FulanoXpr) <sub>&#64;FulanoXpr</sub> | **197** | 150 | 32 | 1 | 8 |
-| 127 | [Bryce Hamrick](https://github.com/brycehamrick) <sub>&#64;brycehamrick</sub> | **197** | 144 | 21 | 0 | 3 |
+| 118 | [Bryce Hamrick](https://github.com/brycehamrick) <sub>&#64;brycehamrick</sub> | **219** | 160 | 21 | 0 | 3 |
+| 119 | [fjfontanez](https://github.com/fjfontanez) <sub>&#64;fjfontanez</sub> | **216** | 155 | 29 | 0 | 30 |
+| 120 | [Alexander Rivas](https://github.com/acrcpr21) <sub>&#64;acrcpr21</sub> | **212** | 202 | 3 | 0 | 0 |
+| 121 | [Cristian Pagan](https://github.com/cristian9217) <sub>&#64;cristian9217</sub> | **208** | 208 | 0 | 0 | 0 |
+| 122 | [Rikion](https://github.com/Trukitro) <sub>&#64;Trukitro</sub> | **205** | 184 | 10 | 0 | 0 |
+| 123 | [JP](https://github.com/diydigitaldreams) <sub>&#64;diydigitaldreams</sub> | **202** | 174 | 14 | 0 | 1 |
+| 124 | [Juan González Ramos](https://github.com/lebaguette123) <sub>&#64;lebaguette123</sub> | **200** | 167 | 1 | 1 | 0 |
+| 125 | [Charles Crain](https://github.com/charlescrain) <sub>&#64;charlescrain</sub> | **199** | 127 | 61 | 10 | 0 |
+| 126 | [Jerai Padilla](https://github.com/levetteit) <sub>&#64;levetteit</sub> | **198** | 114 | 78 | 0 | 0 |
+| 127 | [Ricardo J Rivera](https://github.com/FulanoXpr) <sub>&#64;FulanoXpr</sub> | **197** | 150 | 32 | 1 | 8 |
 | 128 | [Chi Zhang](https://github.com/vermouth1992) <sub>&#64;vermouth1992</sub> | **194** | 32 | 34 | 125 | 2 |
 | 129 | [Joseph](https://github.com/Jectes) <sub>&#64;Jectes</sub> | **191** | 185 | 0 | 0 | 0 |
 | 130 | [Oscar Rapale Méndez](https://github.com/OscarRapale) <sub>&#64;OscarRapale</sub> | **191** | 144 | 41 | 0 | 1 |
@@ -1689,9 +1689,9 @@
 | 🥇 | [Brett Heap](https://github.com/brettheap) <sub>&#64;brettheap</sub> | **1,223** | #1 |
 | 🥈 | [Théophile Delmas](https://github.com/thdelmas) <sub>&#64;thdelmas</sub> | **396** | #16 |
 | 🥉 | [Alianis Reyes Reyes](https://github.com/alianisreyesr) <sub>&#64;alianisreyesr</sub> | **181** | #28 |
-| 4 | [Christian Perez Villanueva](https://github.com/ChristianPerez34) <sub>&#64;ChristianPerez34</sub> | **163** | #25 |
+| 4 | [Christian Perez Villanueva](https://github.com/ChristianPerez34) <sub>&#64;ChristianPerez34</sub> | **163** | #23 |
 | 5 | [Jean P. I. Sánchez](https://github.com/JeanSanchezFelix) <sub>&#64;JeanSanchezFelix</sub> | **144** | #76 |
-| 6 | [Dylan Barrell](https://github.com/dylanb) <sub>&#64;dylanb</sub> | **122** | #23 |
+| 6 | [Dylan Barrell](https://github.com/dylanb) <sub>&#64;dylanb</sub> | **122** | #24 |
 | 7 | [Armando A. Calderón](https://github.com/armando-andre) <sub>&#64;armando-andre</sub> | **100** | #27 |
 | 8 | [Jorge A Ortiz](https://github.com/jorgeortiz41) <sub>&#64;jorgeortiz41</sub> | **89** | #88 |
 | 9 | [Edyan Antonio Cruz](https://github.com/JuanDelPueblo) <sub>&#64;JuanDelPueblo</sub> | **81** | #40 |
@@ -1703,7 +1703,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,389 of 1,497 discovered developers (108 awaiting measurement).
+- **Measured:** 1,391 of 1,497 discovered developers (106 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

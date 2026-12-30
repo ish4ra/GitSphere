@@ -1063,9 +1063,9 @@
 | 421 | [Momoh Sawi](https://github.com/CodeWithSawi) <sub>&#64;CodeWithSawi</sub> | **0** | 12 | <sub>Sierra Leone</sub> |
 | 422 | [kabbajk](https://github.com/kabbajk) <sub>&#64;kabbajk</sub> | **0** | 12 | <sub>Sierra Leone</sub> |
 | 423 | [Mustas01](https://github.com/Mustas01) <sub>&#64;Mustas01</sub> | **0** | 12 | <sub>Sierra Leone</sub> |
-| 424 | [Vision](https://github.com/kargbomohameda44-hue) <sub>&#64;kargbomohameda44-hue</sub> | **0** | 11 | <sub>Sierra Leone</sub> |
-| 425 | [Umaru Justin Rogers](https://github.com/umarujustinrogers) <sub>&#64;umarujustinrogers</sub> | **0** | 11 | <sub>Sierra Leone</sub> |
-| 426 | [Wisdom-Idris](https://github.com/Wisdom-Idris-code) <sub>&#64;Wisdom-Idris-code</sub> | **0** | 11 | <sub>Freetown, Sierra Leone.</sub> |
+| 424 | [Wisdom-Idris](https://github.com/Wisdom-Idris-code) <sub>&#64;Wisdom-Idris-code</sub> | **0** | 12 | <sub>Freetown, Sierra Leone.</sub> |
+| 425 | [Vision](https://github.com/kargbomohameda44-hue) <sub>&#64;kargbomohameda44-hue</sub> | **0** | 11 | <sub>Sierra Leone</sub> |
+| 426 | [Umaru Justin Rogers](https://github.com/umarujustinrogers) <sub>&#64;umarujustinrogers</sub> | **0** | 11 | <sub>Sierra Leone</sub> |
 | 427 | [Alhaji Foday Koroma](https://github.com/alhajifodaykoroma-prog) <sub>&#64;alhajifodaykoroma-prog</sub> | **0** | 10 | <sub>Freetown, Sierra Leone</sub> |
 | 428 | [Christian Lalugba](https://github.com/christianlalugba) <sub>&#64;christianlalugba</sub> | **0** | 10 | <sub>Sierra Leone</sub> |
 | 429 | [Davidson David](https://github.com/EcoTraces) <sub>&#64;EcoTraces</sub> | **0** | 10 | <sub>Freetown Sierra Leone 🇸🇱</sub> |

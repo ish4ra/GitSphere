@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Klemen1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klemen1337/node-thermal-printer"><b>Klemen1337/node-thermal-printer</b></a><br><sub>Node.js module for Epson, Star, Tanca, Drauma, Custom and Brother thermal printers command line printing.</sub></td>
-<td align="right"><b>919</b></td>
+<td align="right"><b>920</b></td>
 <td align="right">256</td>
 <td>JavaScript</td>
 </tr>
@@ -222,20 +222,20 @@
 <td align="right">29</td>
 <td><img src="https://github.com/Blarc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blarc/ai-commits-intellij-plugin"><b>Blarc/ai-commits-intellij-plugin</b></a><br><sub>AI Commits for IntelliJ based IDEs/Android Studio.</sub></td>
 <td align="right"><b>874</b></td>
-<td align="right">69</td>
+<td align="right">71</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/luksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luksa/kubernetes-in-action-2nd-edition"><b>luksa/kubernetes-in-action-2nd-edition</b></a><br><sub>Code from the Kubernetes in Action 2nd Edition book</sub></td>
-<td align="right"><b>861</b></td>
+<td align="right"><b>863</b></td>
 <td align="right">398</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/bokysan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bokysan/docker-postfix"><b>bokysan/docker-postfix</b></a><br><sub>Multi architecture simple SMTP server (postfix null relay) host for your Docker and Kubernetes containers. Based on Deb…</sub></td>
-<td align="right"><b>839</b></td>
+<td align="right"><b>842</b></td>
 <td align="right">180</td>
 <td>Shell</td>
 </tr>

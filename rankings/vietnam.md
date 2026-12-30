@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;508k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;508k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VN.json">JSON</a>
 
 </div>
 
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/2hjaito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2hjaito/davish"><b>2hjaito/davish</b></a><br><sub>Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Not…</sub></td>
+<td align="right"><b>1,018</b></td>
+<td align="right">92</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/iamvucms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamvucms/react-native-instagram-clone"><b>iamvucms/react-native-instagram-clone</b></a><br><sub>A React Native app - Clone Instagram mobile app</sub></td>
 <td align="right"><b>1,005</b></td>
 <td align="right">309</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/tuyenvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuyenvm/OpenKey"><b>tuyenvm/OpenKey</b></a><br><sub>Vietnamese Input for macOS, Windows and Linux - Bộ gõ Tiếng Việt nguồn mở đa nền tảng</sub></td>
-<td align="right"><b>992</b></td>
-<td align="right">402</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -738,7 +738,7 @@
 | No language detected | 8 | ███▌ | 56k | #2 <a href="https://github.com/ZuzooVn/machine-learning-for-software-engineers">ZuzooVn/machine-learning-for-software-e…</a> |
 | JavaScript | 8 | ███▌ | 20k | #7 <a href="https://github.com/evolus/pencil">evolus/pencil</a> |
 | Dart | 7 | ███▏ | 11k | #32 <a href="https://github.com/hungps/flutter_pokedex">hungps/flutter&#95;pokedex</a> |
-| Go | 5 | ██▎ | 14k | #19 <a href="https://github.com/thangchung/go-coffeeshop">thangchung/go-coffeeshop</a> |
+| Go | 6 | ██▋ | 15k | #19 <a href="https://github.com/thangchung/go-coffeeshop">thangchung/go-coffeeshop</a> |
 | Kotlin | 4 | █▊ | 22k | #4 <a href="https://github.com/maxrave-dev/SimpMusic">maxrave-dev/SimpMusic</a> |
 | Java | 4 | █▊ | 11k | #14 <a href="https://github.com/rey5137/material">rey5137/material</a> |
 | C | 3 | █▍ | 11k | #12 <a href="https://github.com/hathach/tinyusb">hathach/tinyusb</a> |
@@ -747,12 +747,12 @@
 | Lua | 2 | ▉ | 6.3k | #20 <a href="https://github.com/windwp/nvim-autopairs">windwp/nvim-autopairs</a> |
 | Swift | 2 | ▉ | 4.9k | #23 <a href="https://github.com/duongductrong/Snapzy">duongductrong/Snapzy</a> |
 | Shell | 2 | ▉ | 2.9k | #50 <a href="https://github.com/tungbq/devops-basics">tungbq/devops-basics</a> |
-| C++ | 2 | ▉ | 2.1k | #88 <a href="https://github.com/truong-bui/AsyncLoadingScreen">truong-bui/AsyncLoadingScreen</a> |
 | TeX | 1 | ▌ | 14k | #6 <a href="https://github.com/tuhdo/os01">tuhdo/os01</a> |
 | Rust | 1 | ▌ | 4.9k | #17 <a href="https://github.com/nguyenphutrong/quotio">nguyenphutrong/quotio</a> |
 | SCSS | 1 | ▌ | 2.5k | #33 <a href="https://github.com/khang-nd/7.css">khang-nd/7.css</a> |
 | Vue | 1 | ▌ | 2.2k | #40 <a href="https://github.com/tuandm/laravue">tuandm/laravue</a> |
 | PLpgSQL | 1 | ▌ | 1.9k | #48 <a href="https://github.com/thanglequoc/vietnamese-provinces-database">thanglequoc/vietnamese-provinces-databa…</a> |
+| C++ | 1 | ▌ | 1.1k | #88 <a href="https://github.com/truong-bui/AsyncLoadingScreen">truong-bui/AsyncLoadingScreen</a> |
 | Elixir | 1 | ▌ | 1.1k | #92 <a href="https://github.com/bluzky/salad_ui">bluzky/salad&#95;ui</a> |
 | Svelte | 1 | ▌ | 1.0k | #97 <a href="https://github.com/vnphanquang/svelte-put">vnphanquang/svelte-put</a> |
 
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 992 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,005 stars; 150 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

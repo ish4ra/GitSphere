@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/Tchilo"><img src="https://avatars.githubusercontent.com/u/25851836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tchilo"><b>Taro Chilongoshi</b></a><br><sub>&#64;Tchilo</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">77</td>
+<td><sub>Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/alfeyo"><img src="https://avatars.githubusercontent.com/u/36690893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfeyo"><b>Alfeyo</b></a><br><sub>&#64;alfeyo</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">44</td>
 <td><sub>Lusaka</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Chingaipe"><img src="https://avatars.githubusercontent.com/u/20532427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chingaipe"><b>Alick Chinga</b></a><br><sub>&#64;Chingaipe</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">32</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/pumulo-mufalali"><img src="https://avatars.githubusercontent.com/u/110940686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pumulo-mufalali"><b>Pumulo Mufalali</b></a><br><sub>&#64;pumulo-mufalali</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">8</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/limpop"><img src="https://avatars.githubusercontent.com/u/200864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/limpop"><b>D L Phiri</b></a><br><sub>&#64;limpop</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">7</td>
 <td><sub>Lusaka</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Tchilo"><img src="https://avatars.githubusercontent.com/u/25851836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tchilo"><b>Taro Chilongoshi</b></a><br><sub>&#64;Tchilo</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">77</td>
-<td><sub>Zambia</sub></td>
 </tr>
 </tbody>
 </table>

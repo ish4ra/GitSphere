@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Pokedex"><b>MohamedRejeb/Pokedex</b></a><br><sub>Pokedex - a Kotlin Multiplatform app, built with Compose multiplatform, Coroutines, Flow, Koin, Ktor, SqlDelight, Decom…</sub></td>
 <td align="right"><b>855</b></td>
-<td align="right">75</td>
+<td align="right">74</td>
 <td>Kotlin</td>
 </tr>
 <tr>

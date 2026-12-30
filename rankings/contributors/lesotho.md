@@ -951,8 +951,8 @@
 | 115 | [moshoeshoeletsie](https://github.com/moshoeshoeletsie) <sub>&#64;moshoeshoeletsie</sub> | **12** | 9 | 0 | 0 | 0 |
 | 116 | [Motlatsi Michael Pita](https://github.com/AcGunship) <sub>&#64;AcGunship</sub> | **11** | 9 | 0 | 0 | 0 |
 | 117 | [Lethole Motselebane](https://github.com/Motselebane) <sub>&#64;Motselebane</sub> | **11** | 9 | 0 | 0 | 0 |
-| 118 | [riity.101](https://github.com/Riity) <sub>&#64;Riity</sub> | **11** | 7 | 0 | 0 | 0 |
-| 119 | [Bokang Sephelane](https://github.com/Sphily) <sub>&#64;Sphily</sub> | **11** | 7 | 0 | 0 | 0 |
+| 118 | [Bokang Sephelane](https://github.com/Sphily) <sub>&#64;Sphily</sub> | **11** | 7 | 0 | 0 | 0 |
+| 119 | [riity.101](https://github.com/Riity) <sub>&#64;Riity</sub> | **11** | 7 | 0 | 0 | 0 |
 | 120 | [Mosiuoa Mohobane](https://github.com/Ardyn951107) <sub>&#64;Ardyn951107</sub> | **11** | 6 | 0 | 0 | 0 |
 | 121 | [Lehlohonolo David Ramataboe](https://github.com/juicewrldramataboe999-collab) <sub>&#64;juicewrldramataboe999-collab</sub> | **11** | 6 | 0 | 0 | 0 |
 | 122 | [Noebejara](https://github.com/NoebejaraPaul) <sub>&#64;NoebejaraPaul</sub> | **11** | 5 | 3 | 0 | 0 |

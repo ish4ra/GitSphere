@@ -374,52 +374,52 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/sefimiakanda"><img src="https://avatars.githubusercontent.com/u/207738660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sefimiakanda"><b>Fidèle Miakanda</b></a><br><sub>&#64;sefimiakanda</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">37</td>
-<td><sub>Democratic Republic of Congo</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/Codeur-Omniscient"><img src="https://avatars.githubusercontent.com/u/137302651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Codeur-Omniscient"><b>Anthony Dorian</b></a><br><sub>&#64;Codeur-Omniscient</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">35</td>
 <td><sub>Brazzaville - Congo</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/danielkatoro"><img src="https://avatars.githubusercontent.com/u/76247018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkatoro"><b>Daniel Katoro</b></a><br><sub>&#64;danielkatoro</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">31</td>
 <td><sub>Goma; Congo DR</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/mbo2olivier"><img src="https://avatars.githubusercontent.com/u/6231735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbo2olivier"><b>Olivier M. Mukadi</b></a><br><sub>&#64;mbo2olivier</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">27</td>
 <td><sub>Kinshasa - R.D.Congo</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/CapSylar"><img src="https://avatars.githubusercontent.com/u/65084960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CapSylar"><b>CapSylar</b></a><br><sub>&#64;CapSylar</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">14</td>
 <td><sub>Congo</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/BenCodeurr"><img src="https://avatars.githubusercontent.com/u/49113211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenCodeurr"><b>Ben Mukanirwa</b></a><br><sub>&#64;BenCodeurr</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">70</td>
 <td><sub>Bunia, Democratic Republic Of Congo</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/masangana"><img src="https://avatars.githubusercontent.com/u/40032163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masangana"><b>Alex Masangana</b></a><br><sub>&#64;masangana</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">65</td>
 <td><sub>Congo</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/sefimiakanda"><img src="https://avatars.githubusercontent.com/u/207738660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sefimiakanda"><b>Fidèle Miakanda</b></a><br><sub>&#64;sefimiakanda</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">38</td>
+<td><sub>Democratic Republic of Congo</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -738,7 +738,7 @@
 | 104 | [Farel Ellely](https://github.com/godfather68) <sub>&#64;godfather68</sub> | **7** | 5 | <sub>Pointe-Noire, Congo</sub> |
 | 105 | [Dassin Rock Mouelet](https://github.com/mr-cozay) <sub>&#64;mr-cozay</sub> | **7** | 1 | <sub>Brazzaville, CG</sub> |
 | 106 | [KAPAY YONGOLOLO](https://github.com/yongololo) <sub>&#64;yongololo</sub> | **6** | 69 | <sub>12 Street city green Kinshasa d…</sub> |
-| 107 | [Djochrist K](https://github.com/Djochrist) <sub>&#64;Djochrist</sub> | **6** | 46 | <sub>Democratic Republic of Congo</sub> |
+| 107 | [Djochrist K](https://github.com/Djochrist) <sub>&#64;Djochrist</sub> | **6** | 48 | <sub>Democratic Republic of Congo</sub> |
 | 108 | [djo Kangoma](https://github.com/djokangoma) <sub>&#64;djokangoma</sub> | **6** | 31 | <sub>kinshasa (Democratic Republic o…</sub> |
 | 109 | [Valmy Roi Kenfack](https://github.com/royken) <sub>&#64;royken</sub> | **6** | 29 | <sub>Kinshasa, D.R. Congo</sub> |
 | 110 | [bienfait shomari](https://github.com/bienfaitshm) <sub>&#64;bienfaitshm</sub> | **6** | 27 | <sub>lubumbashi/ Republic democratiq…</sub> |

@@ -802,14 +802,14 @@
 | 168 | [Liantsoa Randria](https://github.com/Liantsoarandria0803) <sub>&#64;Liantsoarandria0803</sub> | **28** | 63 | <sub>Imerintsiatosika Antananarivo M…</sub> |
 | 169 | [Onitsiky](https://github.com/Onitsiky) <sub>&#64;Onitsiky</sub> | **28** | 63 | <sub>Madagascar</sub> |
 | 170 | [Aina Iarindranto](https://github.com/ranto-dev) <sub>&#64;ranto-dev</sub> | **28** | 60 | <sub>Antsirabe</sub> |
-| 171 | [Efabien](https://github.com/Efabien) <sub>&#64;Efabien</sub> | **28** | 41 | <sub>Mahajanga</sub> |
-| 172 | [David N H Rabedaoro](https://github.com/RDavidNH) <sub>&#64;RDavidNH</sub> | **28** | 37 | <sub>Antananarivo, Madagascar</sub> |
-| 173 | [Rakotonimanana T. Andritiana Steve](https://github.com/andritianaa) <sub>&#64;andritianaa</sub> | **28** | 33 | <sub>Antananarivo</sub> |
-| 174 | [Stéphane](https://github.com/chan-stephane) <sub>&#64;chan-stephane</sub> | **28** | 16 | <sub>Antananarivo - Madagascar</sub> |
-| 175 | [SANTATRINIAINA Feno Nasandratra](https://github.com/santatri) <sub>&#64;santatri</sub> | **28** | 16 | <sub>Antananarivo, Madagascar</sub> |
-| 176 | [Faneva-Tolojanahary](https://github.com/Faneva-Tolojanahary) <sub>&#64;Faneva-Tolojanahary</sub> | **28** | 7 | <sub>Madagascar</sub> |
-| 177 | [Noeline Marie](https://github.com/vakodrazan) <sub>&#64;vakodrazan</sub> | **27** | 95 | <sub>Mahanoro, Madagascar</sub> |
-| 178 | [Andry Narson](https://github.com/rbd3) <sub>&#64;rbd3</sub> | **27** | 93 | <sub>Madagascar</sub> |
+| 171 | [David N H Rabedaoro](https://github.com/RDavidNH) <sub>&#64;RDavidNH</sub> | **28** | 37 | <sub>Antananarivo, Madagascar</sub> |
+| 172 | [Rakotonimanana T. Andritiana Steve](https://github.com/andritianaa) <sub>&#64;andritianaa</sub> | **28** | 33 | <sub>Antananarivo</sub> |
+| 173 | [Stéphane](https://github.com/chan-stephane) <sub>&#64;chan-stephane</sub> | **28** | 16 | <sub>Antananarivo - Madagascar</sub> |
+| 174 | [SANTATRINIAINA Feno Nasandratra](https://github.com/santatri) <sub>&#64;santatri</sub> | **28** | 16 | <sub>Antananarivo, Madagascar</sub> |
+| 175 | [Faneva-Tolojanahary](https://github.com/Faneva-Tolojanahary) <sub>&#64;Faneva-Tolojanahary</sub> | **28** | 7 | <sub>Madagascar</sub> |
+| 176 | [Noeline Marie](https://github.com/vakodrazan) <sub>&#64;vakodrazan</sub> | **27** | 95 | <sub>Mahanoro, Madagascar</sub> |
+| 177 | [Andry Narson](https://github.com/rbd3) <sub>&#64;rbd3</sub> | **27** | 93 | <sub>Madagascar</sub> |
+| 178 | [Efabien](https://github.com/Efabien) <sub>&#64;Efabien</sub> | **27** | 41 | <sub>Mahajanga</sub> |
 | 179 | [ABDILLAH Cousema Anjary](https://github.com/CousemaAnjary) <sub>&#64;CousemaAnjary</sub> | **27** | 31 | <sub>Antananarivo - Madagascar</sub> |
 | 180 | [MALALANIRINA Sarino](https://github.com/sarino22Y) <sub>&#64;sarino22Y</sub> | **27** | 30 | <sub>Antananarivo</sub> |
 | 181 | [Creep](https://github.com/ITokianaR) <sub>&#64;ITokianaR</sub> | **27** | 25 | <sub>Antananarivo, Madagascar</sub> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,993 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 139 of 174 in round 1.
+- Organizations are excluded. 1,991 attributed developers are tracked; the cutoff is 4 followers.
+- **Location discovery:** term 142 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/Wlada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wlada/vue-carousel-3d"><b>Wlada/vue-carousel-3d</b></a><br><sub>Vue Carousel 3D - Beautiful, flexible and touch supported 3D Carousel for Vue.js</sub></td>
 <td align="right"><b>975</b></td>
-<td align="right">204</td>
+<td align="right">203</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -326,8 +326,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/kutovoys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutovoys/xray-checker"><b>kutovoys/xray-checker</b></a><br><sub>Xray Checker: A Prometheus exporter for monitoring Xray proxies</sub></td>
-<td align="right"><b>953</b></td>
-<td align="right">104</td>
+<td align="right"><b>954</b></td>
+<td align="right">105</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -354,14 +354,14 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/vtr0n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vtr0n/TelegramTUI"><b>vtr0n/TelegramTUI</b></a><br><sub>Telegram client on your terminal</sub></td>
-<td align="right"><b>859</b></td>
+<td align="right"><b>860</b></td>
 <td align="right">70</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/YuriSizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YuriSizov/boscaceoil-blue"><b>YuriSizov/boscaceoil-blue</b></a><br><sub>A beginner-friendly music making app.</sub></td>
-<td align="right"><b>850</b></td>
+<td align="right"><b>851</b></td>
 <td align="right">45</td>
 <td>GDScript</td>
 </tr>
@@ -753,7 +753,7 @@
 | Ruby | 1 | ▌ | 1.1k | #36 <a href="https://github.com/nikolalsvk/render_async">nikolalsvk/render&#95;async</a> |
 | Vue | 1 | ▌ | 975 | #40 <a href="https://github.com/Wlada/vue-carousel-3d">Wlada/vue-carousel-3d</a> |
 | Nix | 1 | ▌ | 895 | #47 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
-| GDScript | 1 | ▌ | 850 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
+| GDScript | 1 | ▌ | 851 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
 | CSS | 1 | ▌ | 706 | #65 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
 | Markdown | 1 | ▌ | 574 | #80 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |
 | Lua | 1 | ▌ | 475 | #98 <a href="https://github.com/saxon1964/neovim-tips">saxon1964/neovim-tips</a> |

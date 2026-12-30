@@ -193,21 +193,21 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/IzakMarais.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IzakMarais/reporter"><b>IzakMarais/reporter</b></a><br><sub>Service that generates a PDF report from a Grafana dashboard</sub></td>
-<td align="right"><b>1,019</b></td>
-<td align="right">320</td>
+<td align="right"><b>1,018</b></td>
+<td align="right">319</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/mitchellkrogza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitchellkrogza/apache-ultimate-bad-bot-blocker"><b>mitchellkrogza/apache-ultimate-bad-bot-blocker</b></a><br><sub>Apache Block Bad Bots, (Referer) Spam Referrer Blocker, Vulnerability Scanners, Malware, Adware, Ransomware, Malicious…</sub></td>
-<td align="right"><b>997</b></td>
+<td align="right"><b>998</b></td>
 <td align="right">198</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/stackworx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stackworx/formik-mui"><b>stackworx/formik-mui</b></a><br><sub>Bindings for using Formik with Material-UI</sub></td>
-<td align="right"><b>971</b></td>
+<td align="right"><b>972</b></td>
 <td align="right">134</td>
 <td>TypeScript</td>
 </tr>

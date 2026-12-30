@@ -312,14 +312,14 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/Galhoom22"><img src="https://avatars.githubusercontent.com/u/102315329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Galhoom22"><b>Abdelrahman Galhoom</b></a><br><sub>&#64;Galhoom22</sub></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>745</b></td>
 <td align="right">10</td>
 <td><sub>Cairo, Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/revolover00"><img src="https://avatars.githubusercontent.com/u/263253198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revolover00"><b>patrick jane</b></a><br><sub>&#64;revolover00</sub></td>
-<td align="right"><b>721</b></td>
+<td align="right"><b>739</b></td>
 <td align="right">13</td>
 <td><sub>Cairo</sub></td>
 </tr>
@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/Islam412"><img src="https://avatars.githubusercontent.com/u/125691487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam412"><b>Islam Hamdy</b></a><br><sub>&#64;Islam412</sub></td>
-<td align="right"><b>592</b></td>
-<td align="right">75</td>
-<td><sub>Egypt</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/TarekAlabd"><img src="https://avatars.githubusercontent.com/u/22171710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TarekAlabd"><b>Tarek Alabd</b></a><br><sub>&#64;TarekAlabd</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">94</td>
 <td><sub>Egypt , Cairo</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/Islam412"><img src="https://avatars.githubusercontent.com/u/125691487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam412"><b>Islam Hamdy</b></a><br><sub>&#64;Islam412</sub></td>
+<td align="right"><b>591</b></td>
+<td align="right">75</td>
+<td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yshalsager"><b>Youssif Shaaban Alsager</b></a><br><sub>&#64;yshalsager</sub></td>
+<td align="right"><b>539</b></td>
+<td align="right">133</td>
+<td><sub>Cairo, Egypt</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/amrbashir"><img src="https://avatars.githubusercontent.com/u/48618675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amrbashir"><b>Amr Bashir</b></a><br><sub>&#64;amrbashir</sub></td>
 <td align="right"><b>539</b></td>
 <td align="right">46</td>
 <td><sub>Egypt</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yshalsager"><b>Youssif Shaaban Alsager</b></a><br><sub>&#64;yshalsager</sub></td>
-<td align="right"><b>538</b></td>
-<td align="right">133</td>
-<td><sub>Cairo, Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1066,13 +1066,13 @@
 | 424 | [Tarek Eldeeb](https://github.com/tarekeldeeb) <sub>&#64;tarekeldeeb</sub> | **143** | 28 | <sub>Egypt</sub> |
 | 425 | [Hend Ahmed](https://github.com/hend-abdelazim) <sub>&#64;hend-abdelazim</sub> | **143** | 22 | <sub>Giza, Egypt</sub> |
 | 426 | [Mohamed Gamal](https://github.com/mgamalhz) <sub>&#64;mgamalhz</sub> | **143** | 10 | <sub>Egypt</sub> |
-| 427 | [Noor Yasser](https://github.com/nooryasserx) <sub>&#64;nooryasserx</sub> | **142** | 84 | <sub>Cairo, Egypt</sub> |
-| 428 | [Ahmedhossam](https://github.com/Ahmedhossamdev) <sub>&#64;Ahmedhossamdev</sub> | **142** | 60 | <sub>Egypt</sub> |
-| 429 | [Ahmed Ragab](https://github.com/ahmedragab15) <sub>&#64;ahmedragab15</sub> | **142** | 50 | <sub>Egypt</sub> |
-| 430 | [Islam Imad](https://github.com/Islam-Imad) <sub>&#64;Islam-Imad</sub> | **142** | 23 | <sub>Ismailia , Egypt</sub> |
-| 431 | [Fady Khalil](https://github.com/FadyKhalil) <sub>&#64;FadyKhalil</sub> | **142** | 17 | <sub>Cairo</sub> |
-| 432 | [Kareim Tarek](https://github.com/KareimGazer) <sub>&#64;KareimGazer</sub> | **141** | 135 | <sub>October Gardens, Egypt</sub> |
-| 433 | [Mohamed Ali Ebaid](https://github.com/mo7amedaliEbaid) <sub>&#64;mo7amedaliEbaid</sub> | **141** | 101 | <sub>Egypt</sub> |
+| 427 | [Mohamed Ali Ebaid](https://github.com/mo7amedaliEbaid) <sub>&#64;mo7amedaliEbaid</sub> | **142** | 101 | <sub>Egypt</sub> |
+| 428 | [Noor Yasser](https://github.com/nooryasserx) <sub>&#64;nooryasserx</sub> | **142** | 84 | <sub>Cairo, Egypt</sub> |
+| 429 | [Ahmedhossam](https://github.com/Ahmedhossamdev) <sub>&#64;Ahmedhossamdev</sub> | **142** | 60 | <sub>Egypt</sub> |
+| 430 | [Ahmed Ragab](https://github.com/ahmedragab15) <sub>&#64;ahmedragab15</sub> | **142** | 50 | <sub>Egypt</sub> |
+| 431 | [Islam Imad](https://github.com/Islam-Imad) <sub>&#64;Islam-Imad</sub> | **142** | 23 | <sub>Ismailia , Egypt</sub> |
+| 432 | [Fady Khalil](https://github.com/FadyKhalil) <sub>&#64;FadyKhalil</sub> | **142** | 17 | <sub>Cairo</sub> |
+| 433 | [Kareim Tarek](https://github.com/KareimGazer) <sub>&#64;KareimGazer</sub> | **141** | 135 | <sub>October Gardens, Egypt</sub> |
 | 434 | [Wael Ahmed](https://github.com/Waelahmed99) <sub>&#64;Waelahmed99</sub> | **141** | 51 | <sub>Cairo, Egypt</sub> |
 | 435 | [Ahmed Nasreldeen Amer](https://github.com/Ahmed-Naserelden) <sub>&#64;Ahmed-Naserelden</sub> | **141** | 49 | <sub>Smart Village, Giza, Egypt</sub> |
 | 436 | [Ahmed Abdelbasit](https://github.com/AhmedAbdelbasit) <sub>&#64;AhmedAbdelbasit</sub> | **141** | 17 | <sub>Egypt</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

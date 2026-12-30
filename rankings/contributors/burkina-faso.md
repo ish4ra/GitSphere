@@ -431,15 +431,6 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Dayende-ib"><img src="https://avatars.githubusercontent.com/u/192880432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dayende-ib"><b>Ougda Ibrahim Dayende</b></a><br><sub>&#64;Dayende-ib · 1 followers</sub></td>
-<td align="right"><b>261</b></td>
-<td align="right">233</td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/Cephcode"><img src="https://avatars.githubusercontent.com/u/131397138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cephcode"><b>Bere Wendpouiré Cephas Hiram</b></a><br><sub>&#64;Cephcode · 5 followers</sub></td>
 <td align="right"><b>258</b></td>
 <td align="right">240</td>
@@ -448,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/francisyaro"><img src="https://avatars.githubusercontent.com/u/39999945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisyaro"><b>Francis YARO</b></a><br><sub>&#64;francisyaro · 1 followers</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">236</td>
@@ -457,11 +448,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/yombisse"><img src="https://avatars.githubusercontent.com/u/153207110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yombisse"><b>FANDIE Yombissé Michel</b></a><br><sub>&#64;yombisse · 2 followers</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">219</td>
 <td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/Dayende-ib"><img src="https://avatars.githubusercontent.com/u/192880432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dayende-ib"><b>Ougda Ibrahim Dayende</b></a><br><sub>&#64;Dayende-ib · 1 followers</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">217</td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

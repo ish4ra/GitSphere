@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Sup2point0"><img src="https://avatars.githubusercontent.com/u/102817779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a><br><sub>&#64;Sup2point0 · 29 followers</sub></td>
-<td align="right"><b>4,841</b></td>
-<td align="right">4,820</td>
+<td align="right"><b>4,889</b></td>
+<td align="right">4,868</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">4</td>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/FreezingSnail"><img src="https://avatars.githubusercontent.com/u/36997863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreezingSnail"><b>Freezing Snail</b></a><br><sub>&#64;FreezingSnail · 22 followers</sub></td>
-<td align="right"><b>4,123</b></td>
-<td align="right">4,088</td>
+<td align="right"><b>4,721</b></td>
+<td align="right">4,685</td>
 <td align="right">4</td>
 <td align="right">1</td>
 <td align="right">2</td>
@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/MntRushmore"><img src="https://avatars.githubusercontent.com/u/83889502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MntRushmore"><b>Rushil</b></a><br><sub>&#64;MntRushmore · 27 followers</sub></td>
-<td align="right"><b>2,953</b></td>
+<td align="right"><b>2,954</b></td>
 <td align="right">2,441</td>
-<td align="right">232</td>
+<td align="right">233</td>
 <td align="right">172</td>
 <td align="right">64</td>
 </tr>
@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/kabbagepatch"><img src="https://avatars.githubusercontent.com/u/23285466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kabbagepatch"><b>Kavish</b></a><br><sub>&#64;kabbagepatch · 5 followers</sub></td>
+<td><a href="https://github.com/kabbagepatch"><img src="https://avatars.githubusercontent.com/u/23285466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kabbagepatch"><b>Kavish</b></a><br><sub>&#64;kabbagepatch · 4 followers</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">323</td>
 <td align="right">20</td>
@@ -1369,7 +1369,7 @@
 | 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **727** | #8 |
 | 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **507** | #1 |
 | 5 | [John Christian Domingo](https://github.com/JohnChristianD) <sub>&#64;JohnChristianD</sub> | **390** | #2 |
-| 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **232** | #6 |
+| 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **233** | #6 |
 | 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **168** | #11 |
 | 8 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **132** | #18 |
 | 9 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **127** | #23 |

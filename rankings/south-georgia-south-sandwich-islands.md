@@ -150,31 +150,31 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/autospeedrun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autospeedrun/autospeedrun"><b>autospeedrun/autospeedrun</b></a><br><sub>Autonomously speedrunning Minecraft: Java Edition 1.16.1 algorithmically</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Dyna-QR"><b>Voblit/Dyna-QR</b></a><br><sub>dynamic QR code hoster</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Population_weatherscan"><b>Voblit/Population&#95;weatherscan</b></a><br><sub>not sure what this is</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/CGHMN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CGHMN/openwrt-scripts"><b>CGHMN/openwrt-scripts</b></a><br><sub>Scripts necessary to get yourself connected to the CGHMN Project Network</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/autospeedrun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autospeedrun/autospeedrun"><b>autospeedrun/autospeedrun</b></a><br><sub>Autonomously speedrunning Minecraft: Java Edition 1.16.1 algorithmically</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -737,8 +737,8 @@
 | Python | 10 | ██▎ | 407 | #2 <a href="https://github.com/jailctf/pyjailbreaker">jailctf/pyjailbreaker</a> |
 | PHP | 7 | █▋ | 4 | #14 <a href="https://github.com/CGHMN/Signup">CGHMN/Signup</a> |
 | TypeScript | 2 | ▌ | 3 | #16 <a href="https://github.com/zukijourney/archives">zukijourney/archives</a> |
-| JavaScript | 2 | ▌ | 2 | #20 <a href="https://github.com/Voblit/Population_weatherscan">Voblit/Population&#95;weatherscan</a> |
-| Shell | 2 | ▌ | 1 | #21 <a href="https://github.com/CGHMN/openwrt-scripts">CGHMN/openwrt-scripts</a> |
+| JavaScript | 2 | ▌ | 2 | #21 <a href="https://github.com/Voblit/Population_weatherscan">Voblit/Population&#95;weatherscan</a> |
+| Shell | 2 | ▌ | 1 | #22 <a href="https://github.com/CGHMN/openwrt-scripts">CGHMN/openwrt-scripts</a> |
 | C# | 2 | ▌ | 0 | #58 <a href="https://github.com/PlewaHugo/Desktopowe">PlewaHugo/Desktopowe</a> |
 | C++ | 2 | ▌ | 0 | #65 <a href="https://github.com/PlewaHugo/school">PlewaHugo/school</a> |
 | Go | 2 | ▌ | 0 | #29 <a href="https://github.com/Rsacannabis-token/RSA">Rsacannabis-token/RSA</a> |
@@ -746,8 +746,8 @@
 | C | 1 | ▎ | 635 | #1 <a href="https://github.com/Autossh/autossh">Autossh/autossh</a> |
 | Brainfuck | 1 | ▎ | 16 | #8 <a href="https://github.com/jailctf/challenges-2025">jailctf/challenges-2025</a> |
 | D | 1 | ▎ | 12 | #9 <a href="https://github.com/Voblit/py2ez80">Voblit/py2ez80</a> |
+| Java | 1 | ▎ | 2 | #19 <a href="https://github.com/autospeedrun/autospeedrun">autospeedrun/autospeedrun</a> |
 | Assembly | 1 | ▎ | 1 | #24 <a href="https://github.com/Voblit/RISC-V-ecall-Handler">Voblit/RISC-V-ecall-Handler</a> |
-| Java | 1 | ▎ | 1 | #22 <a href="https://github.com/autospeedrun/autospeedrun">autospeedrun/autospeedrun</a> |
 | CSS | 1 | ▎ | 0 | #43 <a href="https://github.com/iogamers/iogamers.github.io">iogamers/iogamers.github.io</a> |
 | Lua | 1 | ▎ | 0 | #52 <a href="https://github.com/juiceCorp/juiceCasino">juiceCorp/juiceCasino</a> |
 | Roff | 1 | ▎ | 0 | #33 <a href="https://github.com/60928375092815/Mainstay_interest">60928375092815/Mainstay&#95;interest</a> |

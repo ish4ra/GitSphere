@@ -323,15 +323,6 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/Rolandzogbay"><img src="https://avatars.githubusercontent.com/u/90728183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rolandzogbay"><b>Roland Zogbay</b></a><br><sub>&#64;Rolandzogbay · 2 followers</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">100</td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/NathanrWatalah"><img src="https://avatars.githubusercontent.com/u/241113083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NathanrWatalah"><b>Nathan R Watalah</b></a><br><sub>&#64;NathanrWatalah · 0 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">100</td>
@@ -340,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/boakaidorborkamara"><img src="https://avatars.githubusercontent.com/u/52508120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boakaidorborkamara"><b>Boakai Dorbor Kamara</b></a><br><sub>&#64;boakaidorborkamara · 25 followers</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">115</td>
@@ -349,11 +340,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/justbecool27"><img src="https://avatars.githubusercontent.com/u/360916523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justbecool27"><b>Shopora</b></a><br><sub>&#64;justbecool27 · 0 followers</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">116</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/Rolandzogbay"><img src="https://avatars.githubusercontent.com/u/90728183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rolandzogbay"><b>Roland Zogbay</b></a><br><sub>&#64;Rolandzogbay · 2 followers</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">93</td>
+<td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

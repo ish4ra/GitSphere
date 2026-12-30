@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/Blackout"><b>ZeroMemoryEx/Blackout</b></a><br><sub>kill anti-malware protected processes ( BYOVD )</sub></td>
-<td align="right"><b>1,005</b></td>
-<td align="right">156</td>
+<td align="right"><b>1,006</b></td>
+<td align="right">157</td>
 <td>C++</td>
 </tr>
 <tr>

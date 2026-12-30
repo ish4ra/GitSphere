@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/urmasa-tar"><img src="https://avatars.githubusercontent.com/u/68222851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urmasa-tar"><b>Nikita Goltsev</b></a><br><sub>&#64;urmasa-tar</sub></td>
-<td align="right"><b>687</b></td>
+<td align="right"><b>686</b></td>
 <td align="right">14</td>
 <td><sub>Estonia, Tallinn</sub></td>
 </tr>
@@ -838,12 +838,12 @@
 | 204 | [Vladimir Sobolev](https://github.com/350d) <sub>&#64;350d</sub> | **55** | 62 | <sub>Tallinn</sub> |
 | 205 | [Dahmani Abdelmadjid](https://github.com/dahmadjid) <sub>&#64;dahmadjid</sub> | **55** | 44 | <sub>Estonia</sub> |
 | 206 | [Jürgen Viljaste](https://github.com/viljaste) <sub>&#64;viljaste</sub> | **55** | 31 | <sub>Tallinn, Estonia</sub> |
-| 207 | [Martin Valba](https://github.com/Martinvlba) <sub>&#64;Martinvlba</sub> | **54** | 72 | <sub>Parnu, Estonia</sub> |
-| 208 | [Andrea Laretto](https://github.com/iwilare) <sub>&#64;iwilare</sub> | **54** | 36 | <sub>Tallinn, Estonia</sub> |
-| 209 | [Jaan Jahilo](https://github.com/jaanjah) <sub>&#64;jaanjah</sub> | **54** | 25 | <sub>Estonia</sub> |
-| 210 | [Arash Tabrizian](https://github.com/atabrizian) <sub>&#64;atabrizian</sub> | **54** | 21 | <sub>Tallinn, Estonia</sub> |
-| 211 | [Indrek Juhkam](https://github.com/indrekj) <sub>&#64;indrekj</sub> | **54** | 13 | <sub>Estonia</sub> |
-| 212 | [fouche](https://github.com/tetrapharmakon) <sub>&#64;tetrapharmakon</sub> | **53** | 102 | <sub>Tallinn, Estonia</sub> |
+| 207 | [fouche](https://github.com/tetrapharmakon) <sub>&#64;tetrapharmakon</sub> | **54** | 103 | <sub>Tallinn, Estonia</sub> |
+| 208 | [Martin Valba](https://github.com/Martinvlba) <sub>&#64;Martinvlba</sub> | **54** | 72 | <sub>Parnu, Estonia</sub> |
+| 209 | [Andrea Laretto](https://github.com/iwilare) <sub>&#64;iwilare</sub> | **54** | 36 | <sub>Tallinn, Estonia</sub> |
+| 210 | [Jaan Jahilo](https://github.com/jaanjah) <sub>&#64;jaanjah</sub> | **54** | 25 | <sub>Estonia</sub> |
+| 211 | [Arash Tabrizian](https://github.com/atabrizian) <sub>&#64;atabrizian</sub> | **54** | 21 | <sub>Tallinn, Estonia</sub> |
+| 212 | [Indrek Juhkam](https://github.com/indrekj) <sub>&#64;indrekj</sub> | **54** | 13 | <sub>Estonia</sub> |
 | 213 | [Gen Vikat](https://github.com/vikatgen) <sub>&#64;vikatgen</sub> | **53** | 99 | <sub>Estonia, Saaremaa</sub> |
 | 214 | [Omar Duarte](https://github.com/omarduarte) <sub>&#64;omarduarte</sub> | **53** | 58 | <sub>Tallinn, Estonia</sub> |
 | 215 | [Jaan Jänesmäe](https://github.com/janesmae) <sub>&#64;janesmae</sub> | **53** | 54 | <sub>Estonia</sub> |
@@ -1001,7 +1001,7 @@
 | 359 | [Abdurrahman Işık](https://github.com/abdurrahman) <sub>&#64;abdurrahman</sub> | **35** | 20 | <sub>Tallinn, Estonia</sub> |
 | 360 | [Manuel Hohmann](https://github.com/xenos1984) <sub>&#64;xenos1984</sub> | **35** | 18 | <sub>Tartu, Estonia</sub> |
 | 361 | [Shegby, Inc.](https://github.com/shegby) <sub>&#64;shegby</sub> | **35** | 2 | <sub>Tallinn, Estonia</sub> |
-| 362 | [Toomas Vahter](https://github.com/laevandus) <sub>&#64;laevandus</sub> | **34** | 102 | <sub>Estonia</sub> |
+| 362 | [Toomas Vahter](https://github.com/laevandus) <sub>&#64;laevandus</sub> | **34** | 103 | <sub>Estonia</sub> |
 | 363 | [Eduardo Vital Alencar Cunha](https://github.com/vital-edu) <sub>&#64;vital-edu</sub> | **34** | 87 | <sub>Tallinn, Estonia</sub> |
 | 364 | [Nikolas Laus](https://github.com/blinchk) <sub>&#64;blinchk</sub> | **34** | 85 | <sub>Tallinn, Estonia</sub> |
 | 365 | [Alexey Mikhaylov](https://github.com/take-five) <sub>&#64;take-five</sub> | **34** | 60 | <sub>Tartu, Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,101 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,100 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 72 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

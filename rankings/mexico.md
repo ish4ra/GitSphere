@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ElectronicCats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElectronicCats/CatSniffer"><b>ElectronicCats/CatSniffer</b></a><br><sub>CatSniffer is an original multiprotocol and multiband board for sniffing, communicating, and attacking IoT (Internet of…</sub></td>
-<td align="right"><b>978</b></td>
+<td align="right"><b>979</b></td>
 <td align="right">113</td>
 <td>Python</td>
 </tr>
@@ -299,20 +299,20 @@
 <td align="right">40</td>
 <td><img src="https://github.com/BrunoSobrino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrunoSobrino/TheMystic-Bot-MD"><b>BrunoSobrino/TheMystic-Bot-MD</b></a><br><sub>Version 2027 · 𝙷𝚎𝚢!! 𝙷𝚘𝚕𝚊 👋, 𝚎𝚜 𝚞𝚗 𝚐𝚞𝚜𝚝𝚘 𝚝𝚎𝚗𝚎𝚛𝚝𝚎 𝚊𝚚𝚞í 𝚎𝚗 𝚎𝚜𝚝𝚎 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚒𝚘 ¿…</sub></td>
 <td align="right"><b>904</b></td>
-<td align="right">1,963</td>
+<td align="right">1,965</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/christianroman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christianroman/CRGradientNavigationBar"><b>christianroman/CRGradientNavigationBar</b></a><br><sub>Custom UINavigationBar subclass which allows gradient coloured navigation bar on iOS 7.</sub></td>
-<td align="right"><b>900</b></td>
+<td align="right"><b>899</b></td>
 <td align="right">111</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Ant"><b>EliverLara/Ant</b></a><br><sub>:ant: A flat and light theme with a modern look</sub></td>
-<td align="right"><b>861</b></td>
+<td align="right"><b>862</b></td>
 <td align="right">48</td>
 <td>CSS</td>
 </tr>

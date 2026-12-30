@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/EmenegildoMarques0"><img src="https://avatars.githubusercontent.com/u/161217126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmenegildoMarques0"><b>Emenegildo Marques</b></a><br><sub>&#64;EmenegildoMarques0</sub></td>
-<td align="right"><b>565</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">27</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>

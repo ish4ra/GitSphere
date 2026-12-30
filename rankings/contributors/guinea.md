@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/moribac27-netizen"><img src="https://avatars.githubusercontent.com/u/274276938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moribac27-netizen"><b>Condé Moriba</b></a><br><sub>&#64;moribac27-netizen · 1 followers</sub></td>
-<td align="right"><b>686</b></td>
-<td align="right">564</td>
-<td align="right">118</td>
+<td align="right"><b>724</b></td>
+<td align="right">583</td>
+<td align="right">137</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/armel001"><img src="https://avatars.githubusercontent.com/u/80711695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armel001"><b>Thibaut Armel Chérif GNIMADI</b></a><br><sub>&#64;armel001 · 2 followers</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">85</td>
+<td align="right"><b>91</b></td>
+<td align="right">84</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1093,8 +1093,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **736** | #1 |
 | 🥈 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **264** | #3 |
-| 🥉 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **126** | #7 |
-| 4 | [Condé Moriba](https://github.com/moribac27-netizen) <sub>&#64;moribac27-netizen</sub> | **118** | #5 |
+| 🥉 | [Condé Moriba](https://github.com/moribac27-netizen) <sub>&#64;moribac27-netizen</sub> | **137** | #5 |
+| 4 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **126** | #7 |
 | 5 | [MARX](https://github.com/Mrmara32) <sub>&#64;Mrmara32</sub> | **104** | #11 |
 | 6 | [Amadou Doumbouya](https://github.com/amadou11doumbouya10-lgtm) <sub>&#64;amadou11doumbouya10-lgtm</sub> | **40** | #12 |
 | 7 | [Harouna Diallo](https://github.com/hadpro24) <sub>&#64;hadpro24</sub> | **23** | #26 |

@@ -179,14 +179,14 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/hyper-ayoub"><img src="https://avatars.githubusercontent.com/u/133155846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hyper-ayoub"><b>ayoub bouagna</b></a><br><sub>&#64;hyper-ayoub</sub></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>738</b></td>
 <td align="right">39</td>
 <td><sub>From Casablanca, Morocco – exploring, creating,…</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/yassnemo"><img src="https://avatars.githubusercontent.com/u/97001899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yassnemo"><b>Yassine Erradouani</b></a><br><sub>&#64;yassnemo</sub></td>
-<td align="right"><b>735</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">27</td>
 <td><sub>Casablanca, Morocco</sub></td>
 </tr>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/AyoubM490"><img src="https://avatars.githubusercontent.com/u/95053734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AyoubM490"><b>Ayoub Chahir</b></a><br><sub>&#64;AyoubM490</sub></td>
-<td align="right"><b>593</b></td>
+<td align="right"><b>594</b></td>
 <td align="right">247</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/ali-eljerrari"><img src="https://avatars.githubusercontent.com/u/33126685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali-eljerrari"><b>Ali&#95;Eljerrari</b></a><br><sub>&#64;ali-eljerrari</sub></td>
-<td align="right"><b>591</b></td>
+<td align="right"><b>590</b></td>
 <td align="right">345</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/branGitfox"><img src="https://avatars.githubusercontent.com/u/135463036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/branGitfox"><b>Brandon Fidelin Ravomanana</b></a><br><sub>&#64;branGitfox</sub></td>
-<td align="right"><b>521</b></td>
+<td align="right"><b>519</b></td>
 <td align="right">38</td>
 <td><sub>Casablanca, Morocco</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 40 followers.
+- Organizations are excluded. 2,449 attributed developers are tracked; the cutoff is 40 followers.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/n4ss1m"><img src="https://avatars.githubusercontent.com/u/1750845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n4ss1m"><b>Nassim</b></a><br><sub>&#64;n4ss1m</sub></td>
+<td align="right"><b>582</b></td>
+<td align="right">13</td>
+<td><sub>Algeria , Blida</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/WissalManseri"><img src="https://avatars.githubusercontent.com/u/135167709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WissalManseri"><b>WISSAL MN</b></a><br><sub>&#64;WissalManseri</sub></td>
 <td align="right"><b>580</b></td>
 <td align="right">105</td>
 <td><sub>Mostaganem, Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/n4ss1m"><img src="https://avatars.githubusercontent.com/u/1750845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n4ss1m"><b>Nassim</b></a><br><sub>&#64;n4ss1m</sub></td>
-<td align="right"><b>580</b></td>
-<td align="right">13</td>
-<td><sub>Algeria , Blida</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/djeddiouael"><img src="https://avatars.githubusercontent.com/u/200479919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djeddiouael"><b>Ouael DJEDDI</b></a><br><sub>&#64;djeddiouael</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">46</td>
 <td><sub>Algiers, Algeria</sub></td>
 </tr>
@@ -1677,7 +1677,7 @@
 | Algérie | 7 | ▍ | #157 <a href="https://github.com/Younes1u">&#64;Younes1u</a> |
 | Jijel | 6 | ▎ | #8 <a href="https://github.com/yasserbdj96">&#64;yasserbdj96</a> |
 | Alger | 6 | ▎ | #107 <a href="https://github.com/Habibouldmoussa">&#64;Habibouldmoussa</a> |
-| Mostaganem | 5 | ▎ | #23 <a href="https://github.com/WissalManseri">&#64;WissalManseri</a> |
+| Mostaganem | 5 | ▎ | #24 <a href="https://github.com/WissalManseri">&#64;WissalManseri</a> |
 | Chlef | 5 | ▎ | #44 <a href="https://github.com/aladin002dz">&#64;aladin002dz</a> |
 | Blida | 5 | ▎ | #134 <a href="https://github.com/akramex-dz">&#64;akramex-dz</a> |
 | Bouira | 4 | ▎ | #5 <a href="https://github.com/linuxscout">&#64;linuxscout</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 19 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

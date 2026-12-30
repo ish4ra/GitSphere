@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/ehabest"><img src="https://avatars.githubusercontent.com/u/11926230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehabest"><b>Ehab ELKady</b></a><br><sub>&#64;ehabest · 616 followers</sub></td>
+<td><a href="https://github.com/ehabest"><img src="https://avatars.githubusercontent.com/u/11926230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehabest"><b>Ehab ELKady</b></a><br><sub>&#64;ehabest · 613 followers</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">164</td>
 <td align="right">0</td>
@@ -1063,8 +1063,8 @@
 | 227 | [Hamid Mahdi](https://github.com/HamidM92) <sub>&#64;HamidM92</sub> | **44** | 38 | 0 | 0 | 0 |
 | 228 | [Niharika Gupta](https://github.com/nihar510) <sub>&#64;nihar510</sub> | **43** | 37 | 0 | 0 | 0 |
 | 229 | [NagaraniGanesan](https://github.com/nagaraniganesan) <sub>&#64;nagaraniganesan</sub> | **43** | 36 | 0 | 0 | 0 |
-| 230 | [Hamza Rizwan](https://github.com/itshamzarizwan) <sub>&#64;itshamzarizwan</sub> | **42** | 37 | 1 | 0 | 0 |
-| 231 | [Osama11](https://github.com/oaldawe) <sub>&#64;oaldawe</sub> | **42** | 35 | 4 | 0 | 0 |
+| 230 | [Osama11](https://github.com/oaldawe) <sub>&#64;oaldawe</sub> | **43** | 35 | 5 | 0 | 0 |
+| 231 | [Hamza Rizwan](https://github.com/itshamzarizwan) <sub>&#64;itshamzarizwan</sub> | **42** | 37 | 1 | 0 | 0 |
 | 232 | [الوَليد](https://github.com/alwalxed) <sub>&#64;alwalxed</sub> | **42** | 26 | 3 | 0 | 0 |
 | 233 | [Indrajeet Kumar](https://github.com/dev-indrajeet) <sub>&#64;dev-indrajeet</sub> | **42** | 25 | 0 | 0 | 0 |
 | 234 | [Skullthought](https://github.com/commandlinetips) <sub>&#64;commandlinetips</sub> | **42** | 20 | 6 | 0 | 1 |

@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/MohamedMohamoud"><img src="https://avatars.githubusercontent.com/u/88743994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedMohamoud"><b>Mohamed Farrag</b></a><br><sub>&#64;MohamedMohamoud</sub></td>
-<td align="right"><b>714</b></td>
+<td align="right"><b>713</b></td>
 <td align="right">99</td>
 <td><sub>Riyadh</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Nxploited"><img src="https://avatars.githubusercontent.com/u/188819918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nxploited"><b>Khaled Alenazi</b></a><br><sub>&#64;Nxploited</sub></td>
-<td align="right"><b>578</b></td>
+<td align="right"><b>579</b></td>
 <td align="right">173</td>
 <td><sub>KSA</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,378 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,376 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/johntakesnote"><img src="https://avatars.githubusercontent.com/u/29314819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johntakesnote"><b>John Astern</b></a><br><sub>&#64;johntakesnote</sub></td>
-<td align="right"><b>672</b></td>
+<td align="right"><b>671</b></td>
 <td align="right">2</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/Aylur"><img src="https://avatars.githubusercontent.com/u/104676705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aylur"><b>Kristóf Demeter</b></a><br><sub>&#64;Aylur</sub></td>
 <td align="right"><b>573</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Hungary</sub></td>
 </tr>
 <tr>
@@ -778,11 +778,11 @@
 | 144 | [Ali Haghighi](https://github.com/CodingBrushUp) <sub>&#64;CodingBrushUp</sub> | **100** | 38 | <sub>Budapest, Hungary</sub> |
 | 145 | [Szántó Benjámin](https://github.com/vellt) <sub>&#64;vellt</sub> | **98** | 149 | <sub>Hungary</sub> |
 | 146 | [Tamás Deme](https://github.com/tomzorz) <sub>&#64;tomzorz</sub> | **98** | 93 | <sub>Budapest, Hungary</sub> |
-| 147 | [CodersRank](https://github.com/codersrank) <sub>&#64;codersrank</sub> | **98** | 0 | <sub>Debrecen, Hungary</sub> |
-| 148 | [Patrick Chilton](https://github.com/chpatrick) <sub>&#64;chpatrick</sub> | **97** | 131 | <sub>Budapest</sub> |
-| 149 | [Ferenci Tamás](https://github.com/ferenci-tamas) <sub>&#64;ferenci-tamas</sub> | **97** | 80 | <sub>Budapest, Hungary</sub> |
-| 150 | [István Pató](https://github.com/patoi) <sub>&#64;patoi</sub> | **97** | 35 | <sub>Hungary</sub> |
-| 151 | [Gabor Juhos](https://github.com/juhosg) <sub>&#64;juhosg</sub> | **97** | 17 | <sub>Hungary</sub> |
+| 147 | [Gabor Juhos](https://github.com/juhosg) <sub>&#64;juhosg</sub> | **98** | 17 | <sub>Hungary</sub> |
+| 148 | [CodersRank](https://github.com/codersrank) <sub>&#64;codersrank</sub> | **98** | 0 | <sub>Debrecen, Hungary</sub> |
+| 149 | [Patrick Chilton](https://github.com/chpatrick) <sub>&#64;chpatrick</sub> | **97** | 131 | <sub>Budapest</sub> |
+| 150 | [Ferenci Tamás](https://github.com/ferenci-tamas) <sub>&#64;ferenci-tamas</sub> | **97** | 80 | <sub>Budapest, Hungary</sub> |
+| 151 | [István Pató](https://github.com/patoi) <sub>&#64;patoi</sub> | **97** | 35 | <sub>Hungary</sub> |
 | 152 | [Dávid Németh Cs.](https://github.com/encse) <sub>&#64;encse</sub> | **96** | 67 | <sub>Budapest, Hungary</sub> |
 | 153 | [Zoltán Lehóczky](https://github.com/Piedone) <sub>&#64;Piedone</sub> | **96** | 17 | <sub>Budapest, Hungary</sub> |
 | 154 | [RobertoBenjami](https://github.com/RobertoBenjami) <sub>&#64;RobertoBenjami</sub> | **96** | 12 | <sub>Hungary</sub> |
@@ -1046,7 +1046,7 @@
 | 404 | [Zyrenth](https://github.com/Zyrenth) <sub>&#64;Zyrenth</sub> | **41** | 11 | <sub>Hungary</sub> |
 | 405 | [Miklos Szeredi](https://github.com/szmi) <sub>&#64;szmi</sub> | **41** | 5 | <sub>Hungary</sub> |
 | 406 | [Peter Salvi](https://github.com/salvipeter) <sub>&#64;salvipeter</sub> | **40** | 126 | <sub>Hungary</sub> |
-| 407 | [gyurisc](https://github.com/gyurisc) <sub>&#64;gyurisc</sub> | **40** | 117 | <sub>Budapest</sub> |
+| 407 | [gyurisc](https://github.com/gyurisc) <sub>&#64;gyurisc</sub> | **40** | 116 | <sub>Budapest</sub> |
 | 408 | [Ildikó Czeller](https://github.com/czeildi) <sub>&#64;czeildi</sub> | **40** | 45 | <sub>Budapest, Hungary</sub> |
 | 409 | [Gergo Bogdan](https://github.com/gergob) <sub>&#64;gergob</sub> | **40** | 42 | <sub>Budapest</sub> |
 | 410 | [AdvancedAntiSkid](https://github.com/AdvancedAntiSkid) <sub>&#64;AdvancedAntiSkid</sub> | **40** | 18 | <sub>Hungary</sub> |
@@ -1296,7 +1296,7 @@
 | 646 | [Andras Schaffer](https://github.com/EosBandi) <sub>&#64;EosBandi</sub> | **26** | 134 | <sub>Budapest, Hungary</sub> |
 | 647 | [Gyuri Horak](https://github.com/dyuri) <sub>&#64;dyuri</sub> | **26** | 131 | <sub>Budakeszi/Hungary</sub> |
 | 648 | [Pejman](https://github.com/arad1367) <sub>&#64;arad1367</sub> | **26** | 127 | <sub>Budapest, Hungary</sub> |
-| 649 | [Aron Novak](https://github.com/AronNovak) <sub>&#64;AronNovak</sub> | **26** | 119 | <sub>Budapest, Hungary</sub> |
+| 649 | [Aron Novak](https://github.com/AronNovak) <sub>&#64;AronNovak</sub> | **26** | 121 | <sub>Budapest, Hungary</sub> |
 | 650 | [Zoltan Juhasz](https://github.com/JZO001) <sub>&#64;JZO001</sub> | **26** | 68 | <sub>Szirmabesenyo, Hungary</sub> |
 | 651 | [Szabolcs Berecz](https://github.com/khernyo) <sub>&#64;khernyo</sub> | **26** | 65 | <sub>Budapest, Hungary</sub> |
 | 652 | [diniamo](https://github.com/diniamo) <sub>&#64;diniamo</sub> | **26** | 42 | <sub>Hungary</sub> |
@@ -1413,7 +1413,7 @@
 | 755 | [Balázs Édes](https://github.com/bali182) <sub>&#64;bali182</sub> | **23** | 0 | <sub>Budapest</sub> |
 | 756 | [Levente Wolf](https://github.com/LeventeWolf) <sub>&#64;LeventeWolf</sub> | **23** | 0 | <sub>Szeged</sub> |
 | 757 | [Pohánka József Péter](https://github.com/pohi99999) <sub>&#64;pohi99999</sub> | **22** | 192 | <sub>Hungary</sub> |
-| 758 | [Mark Saif](https://github.com/markoeltiger) <sub>&#64;markoeltiger</sub> | **22** | 116 | <sub>Hungary</sub> |
+| 758 | [Mark Saif](https://github.com/markoeltiger) <sub>&#64;markoeltiger</sub> | **22** | 117 | <sub>Hungary</sub> |
 | 759 | [FLEISCHMANN György, &#95;flex, Gyurci, FleX…](https://github.com/FleXoft) <sub>&#64;FleXoft</sub> | **22** | 93 | <sub>Budapest, Mohács, HUNGARY</sub> |
 | 760 | [Attila Csanyi](https://github.com/attilacsanyi) <sub>&#64;attilacsanyi</sub> | **22** | 88 | <sub>Hungary, Szeged</sub> |
 | 761 | [Richard A. Dubniczky](https://github.com/dubniczky) <sub>&#64;dubniczky</sub> | **22** | 85 | <sub>Budapest, Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,398 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,396 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -796,12 +796,12 @@
 | 162 | [Martin Jagodic](https://github.com/martinjagodic) <sub>&#64;martinjagodic</sub> | **45** | 14 | <sub>Slovenia</sub> |
 | 163 | [MarcS](https://github.com/markosorec) <sub>&#64;markosorec</sub> | **45** | 1 | <sub>Slovenia</sub> |
 | 164 | [Miha Stopar](https://github.com/miha-stopar) <sub>&#64;miha-stopar</sub> | **44** | 48 | <sub>Slovenia</sub> |
-| 165 | [Franci Šacer](https://github.com/fsacer) <sub>&#64;fsacer</sub> | **44** | 17 | <sub>Slovenia</sub> |
-| 166 | [Simon Rozman](https://github.com/rozmansi) <sub>&#64;rozmansi</sub> | **44** | 17 | <sub>Slovenia</sub> |
-| 167 | [Tadej Borovšak](https://github.com/tadeboro) <sub>&#64;tadeboro</sub> | **44** | 17 | <sub>Slovenia</sub> |
-| 168 | [Dep](https://github.com/DeprecatedNether) <sub>&#64;DeprecatedNether</sub> | **44** | 10 | <sub>Slovenia</sub> |
-| 169 | [Nikola Tasev](https://github.com/steelsnake93) <sub>&#64;steelsnake93</sub> | **43** | 35 | <sub>Slovenia</sub> |
-| 170 | [Aljo](https://github.com/Aljoberg) <sub>&#64;Aljoberg</sub> | **43** | 18 | <sub>Slovenia</sub> |
+| 165 | [Aljo](https://github.com/Aljoberg) <sub>&#64;Aljoberg</sub> | **44** | 18 | <sub>Slovenia</sub> |
+| 166 | [Franci Šacer](https://github.com/fsacer) <sub>&#64;fsacer</sub> | **44** | 17 | <sub>Slovenia</sub> |
+| 167 | [Simon Rozman](https://github.com/rozmansi) <sub>&#64;rozmansi</sub> | **44** | 17 | <sub>Slovenia</sub> |
+| 168 | [Tadej Borovšak](https://github.com/tadeboro) <sub>&#64;tadeboro</sub> | **44** | 17 | <sub>Slovenia</sub> |
+| 169 | [Dep](https://github.com/DeprecatedNether) <sub>&#64;DeprecatedNether</sub> | **44** | 10 | <sub>Slovenia</sub> |
+| 170 | [Nikola Tasev](https://github.com/steelsnake93) <sub>&#64;steelsnake93</sub> | **43** | 35 | <sub>Slovenia</sub> |
 | 171 | [Erika Pogorelc](https://github.com/ercchy) <sub>&#64;ercchy</sub> | **42** | 108 | <sub>Looblanah, Slovenia</sub> |
 | 172 | [Milovan Tomašević](https://github.com/MilovanTomasevic) <sub>&#64;MilovanTomasevic</sub> | **42** | 105 | <sub>Slovenia</sub> |
 | 173 | [Damir Arh](https://github.com/damirarh) <sub>&#64;damirarh</sub> | **42** | 69 | <sub>Jesenice, Slovenia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,251 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,250 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 128 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

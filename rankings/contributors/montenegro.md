@@ -951,10 +951,10 @@
 | 115 | [Yury Syrovetsky](https://github.com/cblp) <sub>&#64;cblp</sub> | **164** | 133 | 16 | 2 | 9 |
 | 116 | [Katja](https://github.com/Hatshepsuth) <sub>&#64;Hatshepsuth</sub> | **160** | 124 | 34 | 0 | 0 |
 | 117 | [Max Kramarenko](https://github.com/McSim85) <sub>&#64;McSim85</sub> | **158** | 69 | 70 | 11 | 4 |
-| 118 | [Yurii Pasternak](https://github.com/yurii-ssv) <sub>&#64;yurii-ssv</sub> | **156** | 0 | 70 | 85 | 0 |
-| 119 | [Max Filatov](https://github.com/maxcoffer) <sub>&#64;maxcoffer</sub> | **155** | 117 | 38 | 0 | 0 |
-| 120 | [İbrahim İbrahimli](https://github.com/ibrahimibrahimli) <sub>&#64;ibrahimibrahimli</sub> | **153** | 150 | 0 | 0 | 0 |
-| 121 | [Mihailo Drobnjak](https://github.com/MihailoDrobnjak) <sub>&#64;MihailoDrobnjak</sub> | **153** | 100 | 18 | 27 | 0 |
+| 118 | [Max Filatov](https://github.com/maxcoffer) <sub>&#64;maxcoffer</sub> | **155** | 117 | 38 | 0 | 0 |
+| 119 | [İbrahim İbrahimli](https://github.com/ibrahimibrahimli) <sub>&#64;ibrahimibrahimli</sub> | **153** | 150 | 0 | 0 | 0 |
+| 120 | [Mihailo Drobnjak](https://github.com/MihailoDrobnjak) <sub>&#64;MihailoDrobnjak</sub> | **153** | 100 | 18 | 27 | 0 |
+| 121 | [Yurii Pasternak](https://github.com/yurii-ssv) <sub>&#64;yurii-ssv</sub> | **152** | 0 | 68 | 83 | 0 |
 | 122 | [JadeRemi](https://github.com/JadeRemi) <sub>&#64;JadeRemi</sub> | **148** | 120 | 24 | 0 | 0 |
 | 123 | [Andrei Arkhipov](https://github.com/arkhipov-lab) <sub>&#64;arkhipov-lab</sub> | **147** | 74 | 69 | 0 | 0 |
 | 124 | [Iurii Pototskii](https://github.com/KAHUKYJlbl) <sub>&#64;KAHUKYJlbl</sub> | **145** | 34 | 19 | 1 | 90 |
@@ -1540,7 +1540,7 @@
 | 6 | [SondreB](https://github.com/sondreb) <sub>&#64;sondreb</sub> | **102** | #5 |
 | 7 | [Aleks Petrov](https://github.com/alekspetrov) <sub>&#64;alekspetrov</sub> | **94** | #2 |
 | 8 | [Vadim Laletin](https://github.com/ruscoder) <sub>&#64;ruscoder</sub> | **87** | #39 |
-| 9 | [Yurii Pasternak](https://github.com/yurii-ssv) <sub>&#64;yurii-ssv</sub> | **85** | #118 |
+| 9 | [Yurii Pasternak](https://github.com/yurii-ssv) <sub>&#64;yurii-ssv</sub> | **83** | #121 |
 | 10 | [Stefan Popov](https://github.com/stefashkaa) <sub>&#64;stefashkaa</sub> | **61** | #17 |
 
 </details>

@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/mrfr8nk"><img src="https://avatars.githubusercontent.com/u/206129473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrfr8nk"><b>𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡</b></a><br><sub>&#64;mrfr8nk</sub></td>
 <td align="right"><b>626</b></td>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><sub>Zimbabwe, Harare</sub></td>
 </tr>
 <tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/BL00DYBOI"><img src="https://avatars.githubusercontent.com/u/237505733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BL00DYBOI"><b>BL00DYBOI</b></a><br><sub>&#64;BL00DYBOI</sub></td>
-<td align="right"><b>546</b></td>
+<td align="right"><b>544</b></td>
 <td align="right">12</td>
 <td><sub>𝑼𝒔𝒖𝒂𝒍𝒍𝒚 𝒘 𝒎𝒚 𝒇𝒓𝒊𝒆𝒏𝒅𝒔 𝒐𝒏 𝒔𝒂…</sub></td>
 </tr>
@@ -1366,7 +1366,7 @@
 | 716 | [Tinashe Chikoko](https://github.com/laylowtinashe) <sub>&#64;laylowtinashe</sub> | **5** | 0 | <sub>Harare</sub> |
 | 717 | [TK Furusa](https://github.com/tkfurusa) <sub>&#64;tkfurusa</sub> | **5** | 0 | <sub>Victoria Falls, Zimbabwe</sub> |
 | 718 | [Yemurai Gandawa](https://github.com/yemurai-gandawaai) <sub>&#64;yemurai-gandawaai</sub> | **5** | 0 | <sub>Zimbabwe</sub> |
-| 719 | [Mphathisi Ndlovu](https://github.com/theteqmaster-cyber) <sub>&#64;theteqmaster-cyber</sub> | **4** | 80 | <sub>Zimbabwe</sub> |
+| 719 | [Mphathisi Ndlovu](https://github.com/theteqmaster-cyber) <sub>&#64;theteqmaster-cyber</sub> | **4** | 97 | <sub>Zimbabwe</sub> |
 | 720 | [ICONICS--TECH](https://github.com/Kineboii) <sub>&#64;Kineboii</sub> | **4** | 76 | <sub>Zimbabwe</sub> |
 | 721 | [Joe](https://github.com/Jmunapo) <sub>&#64;Jmunapo</sub> | **4** | 72 | <sub>Zimbabwe</sub> |
 | 722 | [Gene Piki](https://github.com/pikigene01) <sub>&#64;pikigene01</sub> | **4** | 54 | <sub>Zimbabwe,Harare</sub> |

@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley · 541 followers</sub></td>
+<td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley · 542 followers</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">111</td>
 <td align="right">41</td>
@@ -719,15 +719,6 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/adevbuildingstuff"><img src="https://avatars.githubusercontent.com/u/455028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adevbuildingstuff"><b>Owan Hunte</b></a><br><sub>&#64;adevbuildingstuff · 48 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/AgapetosChad"><img src="https://avatars.githubusercontent.com/u/28989625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgapetosChad"><b>Chad Jason Browne</b></a><br><sub>&#64;AgapetosChad · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
@@ -736,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/gammaguy"><img src="https://avatars.githubusercontent.com/u/11431640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gammaguy"><b>gammaguy</b></a><br><sub>&#64;gammaguy · 4 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
@@ -745,7 +736,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/princebazawule"><img src="https://avatars.githubusercontent.com/u/578763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/princebazawule"><b>prince bazawule</b></a><br><sub>&#64;princebazawule · 2 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
@@ -754,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Drew246"><img src="https://avatars.githubusercontent.com/u/81271886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Drew246"><b>Andrew McCollin</b></a><br><sub>&#64;Drew246 · 9 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
@@ -763,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/JSTB-1978"><img src="https://avatars.githubusercontent.com/u/265031703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JSTB-1978"><b>Jahranga Babb</b></a><br><sub>&#64;JSTB-1978 · 1 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
@@ -772,7 +763,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/runakog-rgb"><img src="https://avatars.githubusercontent.com/u/284487645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/runakog-rgb"><b>Runako Gittens</b></a><br><sub>&#64;runakog-rgb · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
@@ -781,7 +772,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/FASTFieldsAirServicesTransport"><img src="https://avatars.githubusercontent.com/u/290226874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FASTFieldsAirServicesTransport"><b>Fields Air Services &amp; Transport - FAST</b></a><br><sub>&#64;FASTFieldsAirServicesTransport · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -790,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/latifahwood"><img src="https://avatars.githubusercontent.com/u/198597606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/latifahwood"><b>Latifah</b></a><br><sub>&#64;latifahwood · 3 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -799,10 +790,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/cpnetconsultancy-dev"><img src="https://avatars.githubusercontent.com/u/297929974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpnetconsultancy-dev"><b>Charles Pile</b></a><br><sub>&#64;cpnetconsultancy-dev · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/adevbuildingstuff"><img src="https://avatars.githubusercontent.com/u/455028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adevbuildingstuff"><b>Owan Hunte</b></a><br><sub>&#64;adevbuildingstuff · 48 followers</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

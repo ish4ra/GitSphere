@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ehabest"><img src="https://avatars.githubusercontent.com/u/11926230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehabest"><b>Ehab ELKady</b></a><br><sub>&#64;ehabest</sub></td>
-<td align="right"><b>616</b></td>
+<td align="right"><b>613</b></td>
 <td align="right">3</td>
 <td><sub>kuwait</sub></td>
 </tr>
@@ -1563,7 +1563,7 @@
 | 905 | [woofs coin](https://github.com/woofscoin) <sub>&#64;woofscoin</sub> | **1** | 0 | <sub>kuwait</sub> |
 | 906 | [Ahmed](https://github.com/xtacyeffects) <sub>&#64;xtacyeffects</sub> | **1** | 0 | <sub>Kuwait</sub> |
 | 907 | [Zak Ali](https://github.com/zak965) <sub>&#64;zak965</sub> | **1** | 0 | <sub>Kuwait</sub> |
-| 908 | [Karthik Ramadoss](https://github.com/karthik-ramadoss) <sub>&#64;karthik-ramadoss</sub> | **0** | 535 | <sub>Kuwait</sub> |
+| 908 | [Karthik Ramadoss](https://github.com/karthik-ramadoss) <sub>&#64;karthik-ramadoss</sub> | **0** | 539 | <sub>Kuwait</sub> |
 | 909 | [Mohamed Maghrabi](https://github.com/MohamedMaghrby) <sub>&#64;MohamedMaghrby</sub> | **0** | 475 | <sub>Kuwait</sub> |
 | 910 | [tareq](https://github.com/tareqsultan) <sub>&#64;tareqsultan</sub> | **0** | 139 | <sub>kuwait</sub> |
 | 911 | [Yousuf](https://github.com/yousuf1sg) <sub>&#64;yousuf1sg</sub> | **0** | 97 | <sub>Kuwait</sub> |

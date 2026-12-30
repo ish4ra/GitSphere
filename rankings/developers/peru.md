@@ -781,17 +781,17 @@
 | 147 | [Jheyson Eduardo Galvis Valencia](https://github.com/JheysonGalvis) <sub>&#64;JheysonGalvis</sub> | **100** | 271 | <sub>Perú</sub> |
 | 148 | [Mariano Crowe](https://github.com/merunga) <sub>&#64;merunga</sub> | **100** | 78 | <sub>Lima, Peru</sub> |
 | 149 | [Bregy Malpartida](https://github.com/bregydoc) <sub>&#64;bregydoc</sub> | **99** | 130 | <sub>Peru</sub> |
-| 150 | [Raymi Saldomando](https://github.com/raymi-sm) <sub>&#64;raymi-sm</sub> | **99** | 40 | <sub>Lima, Peru</sub> |
-| 151 | [Nikole](https://github.com/MistyBlunch) <sub>&#64;MistyBlunch</sub> | **98** | 71 | <sub>Peru</sub> |
-| 152 | [Edgar Marca](https://github.com/matiskay) <sub>&#64;matiskay</sub> | **98** | 61 | <sub>Arequipa, Perú</sub> |
-| 153 | [Gustavo Joaquin](https://github.com/gustavojoaquin) <sub>&#64;gustavojoaquin</sub> | **96** | 40 | <sub>Peru</sub> |
-| 154 | [Jhony Vega](https://github.com/jhony-v) <sub>&#64;jhony-v</sub> | **95** | 163 | <sub>Peru</sub> |
-| 155 | [Carlos Igreda](https://github.com/CarlosIgreda) <sub>&#64;CarlosIgreda</sub> | **95** | 32 | <sub>Peru</sub> |
-| 156 | [Camilo Galdos AkA Dedalo](https://github.com/Dedal0) <sub>&#64;Dedal0</sub> | **94** | 36 | <sub>Peru</sub> |
-| 157 | [Julio Isaac Montenegro Gambini](https://github.com/Hydroenvironment) <sub>&#64;Hydroenvironment</sub> | **94** | 21 | <sub>Peru</sub> |
-| 158 | [Italo Lon kan](https://github.com/storres20) <sub>&#64;storres20</sub> | **93** | 109 | <sub>PERU</sub> |
-| 159 | [Lalo Gonzalez](https://github.com/lalogf) <sub>&#64;lalogf</sub> | **93** | 80 | <sub>Lima, Peru</sub> |
-| 160 | [Eduardo Telaya](https://github.com/edutrul) <sub>&#64;edutrul</sub> | **88** | 357 | <sub>Lima, Peru</sub> |
+| 150 | [Edgar Marca](https://github.com/matiskay) <sub>&#64;matiskay</sub> | **99** | 61 | <sub>Arequipa, Perú</sub> |
+| 151 | [Raymi Saldomando](https://github.com/raymi-sm) <sub>&#64;raymi-sm</sub> | **99** | 40 | <sub>Lima, Peru</sub> |
+| 152 | [Nikole](https://github.com/MistyBlunch) <sub>&#64;MistyBlunch</sub> | **98** | 71 | <sub>Peru</sub> |
+| 153 | [Jhony Vega](https://github.com/jhony-v) <sub>&#64;jhony-v</sub> | **95** | 163 | <sub>Peru</sub> |
+| 154 | [Carlos Igreda](https://github.com/CarlosIgreda) <sub>&#64;CarlosIgreda</sub> | **95** | 32 | <sub>Peru</sub> |
+| 155 | [Camilo Galdos AkA Dedalo](https://github.com/Dedal0) <sub>&#64;Dedal0</sub> | **94** | 36 | <sub>Peru</sub> |
+| 156 | [Julio Isaac Montenegro Gambini](https://github.com/Hydroenvironment) <sub>&#64;Hydroenvironment</sub> | **94** | 21 | <sub>Peru</sub> |
+| 157 | [Italo Lon kan](https://github.com/storres20) <sub>&#64;storres20</sub> | **93** | 109 | <sub>PERU</sub> |
+| 158 | [Lalo Gonzalez](https://github.com/lalogf) <sub>&#64;lalogf</sub> | **93** | 80 | <sub>Lima, Peru</sub> |
+| 159 | [Eduardo Telaya](https://github.com/edutrul) <sub>&#64;edutrul</sub> | **88** | 357 | <sub>Lima, Peru</sub> |
+| 160 | [Gustavo Joaquin](https://github.com/gustavojoaquin) <sub>&#64;gustavojoaquin</sub> | **88** | 40 | <sub>Peru</sub> |
 | 161 | [Jaime Burgos](https://github.com/SkyZeroZx) <sub>&#64;SkyZeroZx</sub> | **88** | 0 | <sub>Lima</sub> |
 | 162 | [marvinjoel](https://github.com/marvinjoel) <sub>&#64;marvinjoel</sub> | **87** | 49 | <sub>Peru</sub> |
 | 163 | [Jeyderht](https://github.com/Jeyderht) <sub>&#64;Jeyderht</sub> | **87** | 7 | <sub>Peru</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,258 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,259 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 9 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Willemstad, Curaçao</sub></td>
 </tr>
 <tr>

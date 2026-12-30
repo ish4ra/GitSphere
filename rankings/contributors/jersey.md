@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/papapitufo"><img src="https://avatars.githubusercontent.com/u/5195414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papapitufo"><b>Roberto Moller</b></a><br><sub>&#64;papapitufo · 16 followers</sub></td>
+<td><a href="https://github.com/papapitufo"><img src="https://avatars.githubusercontent.com/u/5195414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papapitufo"><b>Roberto Moller</b></a><br><sub>&#64;papapitufo · 17 followers</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">88</td>
 <td align="right">79</td>
@@ -938,10 +938,10 @@
 | 102 | [Phil](https://github.com/JsyPhil) <sub>&#64;JsyPhil</sub> | **16** | 15 | 0 | 0 | 0 |
 | 103 | [Tim Gubski](https://github.com/Tim-gubski) <sub>&#64;Tim-gubski</sub> | **16** | 14 | 0 | 0 | 0 |
 | 104 | [FUNSHO HABEEB ISSA](https://github.com/issahabeeb1284) <sub>&#64;issahabeeb1284</sub> | **16** | 11 | 0 | 0 | 0 |
-| 105 | [Jiajie Lu](https://github.com/ranpo0908) <sub>&#64;ranpo0908</sub> | **15** | 13 | 0 | 0 | 0 |
-| 106 | [Sandhiya Shree](https://github.com/sandhiya-shree) <sub>&#64;sandhiya-shree</sub> | **15** | 12 | 0 | 0 | 0 |
-| 107 | [Franz Christian Gonzales](https://github.com/Franz2332) <sub>&#64;Franz2332</sub> | **15** | 11 | 0 | 0 | 0 |
-| 108 | [dijitlalchemy](https://github.com/dijitlalchemist) <sub>&#64;dijitlalchemist</sub> | **14** | 12 | 0 | 0 | 0 |
+| 105 | [Sandhiya Shree](https://github.com/sandhiya-shree) <sub>&#64;sandhiya-shree</sub> | **15** | 12 | 0 | 0 | 0 |
+| 106 | [Franz Christian Gonzales](https://github.com/Franz2332) <sub>&#64;Franz2332</sub> | **15** | 11 | 0 | 0 | 0 |
+| 107 | [dijitlalchemy](https://github.com/dijitlalchemist) <sub>&#64;dijitlalchemist</sub> | **14** | 12 | 0 | 0 | 0 |
+| 108 | [Jiajie Lu](https://github.com/ranpo0908) <sub>&#64;ranpo0908</sub> | **14** | 12 | 0 | 0 | 0 |
 | 109 | [Amjad Hasnain](https://github.com/mjfocus19) <sub>&#64;mjfocus19</sub> | **14** | 11 | 0 | 0 | 0 |
 | 110 | [Blade Spanswick](https://github.com/hydrojava) <sub>&#64;hydrojava</sub> | **14** | 6 | 1 | 0 | 0 |
 | 111 | [Sarvajit Karanth](https://github.com/SarvajitKaranth) <sub>&#64;SarvajitKaranth</sub> | **13** | 12 | 0 | 0 | 0 |

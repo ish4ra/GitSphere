@@ -389,14 +389,14 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/elpscrk"><b>D4Vinci/elpscrk</b></a><br><sub>An Intelligent wordlist generator based on user profiling, permutations, and statistics. (Named after the same tool in…</sub></td>
-<td align="right"><b>977</b></td>
+<td align="right"><b>978</b></td>
 <td align="right">136</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/tinyengine"><b>mit-han-lab/tinyengine</b></a><br><sub>&#91;NeurIPS 2020&#93; MCUNet: Tiny Deep Learning on IoT Devices; &#91;NeurIPS 2021&#93; MCUNetV2: Memory-Efficient Patch-based Inferen…</sub></td>
-<td align="right"><b>974</b></td>
+<td align="right"><b>975</b></td>
 <td align="right">165</td>
 <td>C</td>
 </tr>
@@ -423,38 +423,38 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/EslaMx7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EslaMx7/ScreenTask"><b>EslaMx7/ScreenTask</b></a><br><sub>🔥 v3 is here - Screen sharing made easy! Share your screen across local devices without internet.</sub></td>
+<td align="right"><b>945</b></td>
+<td align="right">250</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/laramint.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laramint/laravel-brain"><b>laramint/laravel-brain</b></a><br><sub>Visualize your Laravel request lifecycle as an interactive graph</sub></td>
 <td align="right"><b>945</b></td>
 <td align="right">53</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">59</td>
-<td><img src="https://github.com/EslaMx7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EslaMx7/ScreenTask"><b>EslaMx7/ScreenTask</b></a><br><sub>🔥 v2 is here - Screen sharing made easy! Share your screen across local devices without internet.</sub></td>
-<td align="right"><b>944</b></td>
-<td align="right">250</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">60</td>
 <td><img src="https://github.com/abdullahtarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahtarek/tennis_analysis"><b>abdullahtarek/tennis&#95;analysis</b></a><br><sub>This project analyzes Tennis players in a video to measure their speed, ball shot speed and number of shots. This proje…</sub></td>
-<td align="right"><b>922</b></td>
-<td align="right">282</td>
+<td align="right"><b>920</b></td>
+<td align="right">281</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/mixooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixooo/Soranix"><b>mixooo/Soranix</b></a><br><sub>Soranix: classic-style desktop music player for Spotify Free/Premium, SoundCloud, YouTube Music, Plex, Pandora, Navidro…</sub></td>
+<td align="right"><b>869</b></td>
+<td align="right">93</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/omniserve"><b>mit-han-lab/omniserve</b></a><br><sub>&#91;MLSys&#39;25&#93; QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving; &#91;MLSys&#39;25&#93; LServe: Efficient Lo…</sub></td>
 <td align="right"><b>869</b></td>
 <td align="right">75</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/mixooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixooo/Soranix"><b>mixooo/Soranix</b></a><br><sub>Soranix: classic-style desktop music player for Spotify Free/Premium, SoundCloud, YouTube Music, Plex, Pandora, Navidro…</sub></td>
-<td align="right"><b>856</b></td>
-<td align="right">90</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -739,14 +739,14 @@
 | JavaScript | 7 | █▌ | 10k | #10 <a href="https://github.com/TarekRaafat/autoComplete.js">TarekRaafat/autoComplete.js</a> |
 | Jupyter Notebook | 6 | █▎ | 6.4k | #32 <a href="https://github.com/mit-han-lab/torchquantum">mit-han-lab/torchquantum</a> |
 | C# | 5 | █▏ | 17k | #3 <a href="https://github.com/dodyg/practical-aspnetcore">dodyg/practical-aspnetcore</a> |
-| Rust | 4 | ▉ | 2.8k | #62 <a href="https://github.com/mixooo/Soranix">mixooo/Soranix</a> |
+| Rust | 4 | ▉ | 2.8k | #61 <a href="https://github.com/mixooo/Soranix">mixooo/Soranix</a> |
 | Java | 3 | ▋ | 4.9k | #18 <a href="https://github.com/AhmadElsagheer/Competitive-programming-library">AhmadElsagheer/Competitive-programming-…</a> |
 | Go | 3 | ▋ | 4.1k | #23 <a href="https://github.com/alash3al/sqler">alash3al/sqler</a> |
 | HTML | 2 | ▍ | 7.4k | #6 <a href="https://github.com/AhmadIbrahiim/Website-downloader">AhmadIbrahiim/Website-downloader</a> |
 | Kotlin | 1 | ▎ | 2.3k | #19 <a href="https://github.com/mhss1/MyBrain">mhss1/MyBrain</a> |
 | Cuda | 1 | ▎ | 1.5k | #36 <a href="https://github.com/mit-han-lab/torchsparse">mit-han-lab/torchsparse</a> |
-| C | 1 | ▎ | 974 | #54 <a href="https://github.com/mit-han-lab/tinyengine">mit-han-lab/tinyengine</a> |
-| PHP | 1 | ▎ | 945 | #58 <a href="https://github.com/laramint/laravel-brain">laramint/laravel-brain</a> |
+| C | 1 | ▎ | 975 | #54 <a href="https://github.com/mit-han-lab/tinyengine">mit-han-lab/tinyengine</a> |
+| PHP | 1 | ▎ | 945 | #59 <a href="https://github.com/laramint/laravel-brain">laramint/laravel-brain</a> |
 | Dart | 1 | ▎ | 736 | #74 <a href="https://github.com/AhmedLSayed9/deliverzler">AhmedLSayed9/deliverzler</a> |
 | ShaderLab | 1 | ▎ | 655 | #88 <a href="https://github.com/marcozakaria/URP-LWRP-Shaders">marcozakaria/URP-LWRP-Shaders</a> |
 | GDScript | 1 | ▎ | 632 | #90 <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot">ywmaa/Advanced-Movement-System-Godot</a> |

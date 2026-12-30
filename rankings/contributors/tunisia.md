@@ -1011,12 +1011,12 @@
 | 175 | [Rawen Zgarni](https://github.com/zgarnirawen) <sub>&#64;zgarnirawen</sub> | **342** | 260 | 45 | 0 | 14 |
 | 176 | [Amine Kammoun](https://github.com/aminkammoun) <sub>&#64;aminkammoun</sub> | **342** | 170 | 170 | 1 | 0 |
 | 177 | [Chater Marzougui](https://github.com/chater-marzougui) <sub>&#64;chater-marzougui</sub> | **340** | 323 | 3 | 3 | 0 |
-| 178 | [malek aziz hassayoun](https://github.com/m2l33k) <sub>&#64;m2l33k</sub> | **338** | 316 | 3 | 0 | 2 |
-| 179 | [Mohamed Ali Sekri](https://github.com/Medalisekri) <sub>&#64;Medalisekri</sub> | **335** | 287 | 0 | 0 | 0 |
-| 180 | [Ibrahim El Othmani](https://github.com/ibrahimelothmani) <sub>&#64;ibrahimelothmani</sub> | **333** | 313 | 3 | 0 | 0 |
-| 181 | [Ayman Rebai](https://github.com/HappySlappyFace) <sub>&#64;HappySlappyFace</sub> | **333** | 300 | 28 | 0 | 3 |
-| 182 | [Mohamed Ali](https://github.com/MohamedAli1937) <sub>&#64;MohamedAli1937</sub> | **333** | 267 | 22 | 0 | 19 |
-| 183 | [Khalil Hammami](https://github.com/khammami) <sub>&#64;khammami</sub> | **333** | 251 | 25 | 28 | 11 |
+| 178 | [Khalil Hammami](https://github.com/khammami) <sub>&#64;khammami</sub> | **339** | 250 | 27 | 30 | 11 |
+| 179 | [malek aziz hassayoun](https://github.com/m2l33k) <sub>&#64;m2l33k</sub> | **338** | 316 | 3 | 0 | 2 |
+| 180 | [Mohamed Ali Sekri](https://github.com/Medalisekri) <sub>&#64;Medalisekri</sub> | **335** | 287 | 0 | 0 | 0 |
+| 181 | [Ibrahim El Othmani](https://github.com/ibrahimelothmani) <sub>&#64;ibrahimelothmani</sub> | **333** | 313 | 3 | 0 | 0 |
+| 182 | [Ayman Rebai](https://github.com/HappySlappyFace) <sub>&#64;HappySlappyFace</sub> | **333** | 300 | 28 | 0 | 3 |
+| 183 | [Mohamed Ali](https://github.com/MohamedAli1937) <sub>&#64;MohamedAli1937</sub> | **333** | 267 | 22 | 0 | 19 |
 | 184 | [mohamed](https://github.com/m9cherif) <sub>&#64;m9cherif</sub> | **332** | 290 | 2 | 0 | 1 |
 | 185 | [Kouki Badr](https://github.com/koukibadr) <sub>&#64;koukibadr</sub> | **325** | 202 | 85 | 4 | 19 |
 | 186 | [Khaled Battiche](https://github.com/SuperBatata) <sub>&#64;SuperBatata</sub> | **323** | 245 | 47 | 31 | 0 |
@@ -1727,20 +1727,20 @@
 | 867 | [Oussama Ben Mahmoud](https://github.com/skouzz) <sub>&#64;skouzz</sub> | **14** | 9 | 0 | 0 | 0 |
 | 868 | [Basmalah Ennetta](https://github.com/basmalah-ennetta) <sub>&#64;basmalah-ennetta</sub> | **14** | 8 | 0 | 0 | 0 |
 | 869 | [Montassar Ben Brahim](https://github.com/monta-20) <sub>&#64;monta-20</sub> | **14** | 7 | 1 | 0 | 0 |
-| 870 | [Melek Lassoued](https://github.com/meleklassoued) <sub>&#64;meleklassoued</sub> | **14** | 6 | 2 | 0 | 0 |
-| 871 | [Anas Chaabane](https://github.com/ChaabaneAnas) <sub>&#64;ChaabaneAnas</sub> | **14** | 6 | 5 | 0 | 0 |
-| 872 | [Ahmed Boukhari](https://github.com/ahmed710) <sub>&#64;ahmed710</sub> | **14** | 6 | 0 | 0 | 0 |
-| 873 | [Hamdi Guerbej](https://github.com/guerbejhamdi) <sub>&#64;guerbejhamdi</sub> | **13** | 12 | 0 | 0 | 0 |
-| 874 | [Wassim Ben Jdida](https://github.com/wassimbj) <sub>&#64;wassimbj</sub> | **13** | 12 | 0 | 0 | 1 |
-| 875 | [Mohamed Jihed Riahi](https://github.com/mohamedjihedriahi) <sub>&#64;mohamedjihedriahi</sub> | **13** | 12 | 0 | 0 | 0 |
-| 876 | [Mounir Rouissi](https://github.com/mounirrouissi) <sub>&#64;mounirrouissi</sub> | **13** | 12 | 0 | 0 | 0 |
-| 877 | [Jihed Zouari](https://github.com/djoker0702) <sub>&#64;djoker0702</sub> | **13** | 12 | 0 | 0 | 0 |
-| 878 | [Chiheb Chabou](https://github.com/chihebchabou) <sub>&#64;chihebchabou</sub> | **13** | 10 | 0 | 0 | 0 |
-| 879 | [Nourhaine Ayadi](https://github.com/nourhaine1) <sub>&#64;nourhaine1</sub> | **13** | 10 | 0 | 0 | 0 |
-| 880 | [CHOURABI Aziz](https://github.com/chourabiaziz) <sub>&#64;chourabiaziz</sub> | **13** | 10 | 0 | 0 | 0 |
-| 881 | [Saifeddin Matoui](https://github.com/saifeddin1) <sub>&#64;saifeddin1</sub> | **13** | 9 | 0 | 0 | 0 |
-| 882 | [Achraf Ladhari](https://github.com/achrafladhari) <sub>&#64;achrafladhari</sub> | **13** | 7 | 0 | 0 | 0 |
-| 883 | [emna magri](https://github.com/emnamagri) <sub>&#64;emnamagri</sub> | **13** | 6 | 0 | 0 | 0 |
+| 870 | [Anas Chaabane](https://github.com/ChaabaneAnas) <sub>&#64;ChaabaneAnas</sub> | **14** | 6 | 5 | 0 | 0 |
+| 871 | [Ahmed Boukhari](https://github.com/ahmed710) <sub>&#64;ahmed710</sub> | **14** | 6 | 0 | 0 | 0 |
+| 872 | [Hamdi Guerbej](https://github.com/guerbejhamdi) <sub>&#64;guerbejhamdi</sub> | **13** | 12 | 0 | 0 | 0 |
+| 873 | [Wassim Ben Jdida](https://github.com/wassimbj) <sub>&#64;wassimbj</sub> | **13** | 12 | 0 | 0 | 1 |
+| 874 | [Mohamed Jihed Riahi](https://github.com/mohamedjihedriahi) <sub>&#64;mohamedjihedriahi</sub> | **13** | 12 | 0 | 0 | 0 |
+| 875 | [Mounir Rouissi](https://github.com/mounirrouissi) <sub>&#64;mounirrouissi</sub> | **13** | 12 | 0 | 0 | 0 |
+| 876 | [Jihed Zouari](https://github.com/djoker0702) <sub>&#64;djoker0702</sub> | **13** | 12 | 0 | 0 | 0 |
+| 877 | [Chiheb Chabou](https://github.com/chihebchabou) <sub>&#64;chihebchabou</sub> | **13** | 10 | 0 | 0 | 0 |
+| 878 | [Nourhaine Ayadi](https://github.com/nourhaine1) <sub>&#64;nourhaine1</sub> | **13** | 10 | 0 | 0 | 0 |
+| 879 | [CHOURABI Aziz](https://github.com/chourabiaziz) <sub>&#64;chourabiaziz</sub> | **13** | 10 | 0 | 0 | 0 |
+| 880 | [Saifeddin Matoui](https://github.com/saifeddin1) <sub>&#64;saifeddin1</sub> | **13** | 9 | 0 | 0 | 0 |
+| 881 | [Achraf Ladhari](https://github.com/achrafladhari) <sub>&#64;achrafladhari</sub> | **13** | 7 | 0 | 0 | 0 |
+| 882 | [emna magri](https://github.com/emnamagri) <sub>&#64;emnamagri</sub> | **13** | 6 | 0 | 0 | 0 |
+| 883 | [Melek Lassoued](https://github.com/meleklassoued) <sub>&#64;meleklassoued</sub> | **13** | 5 | 2 | 0 | 0 |
 | 884 | [Aziz Mejri](https://github.com/SpaYco) <sub>&#64;SpaYco</sub> | **13** | 4 | 4 | 1 | 1 |
 | 885 | [ahmed GHOUL](https://github.com/ghoul007) <sub>&#64;ghoul007</sub> | **13** | 3 | 9 | 0 | 0 |
 | 886 | [Ahmed Benyahia](https://github.com/AhmedBenyahia) <sub>&#64;AhmedBenyahia</sub> | **12** | 11 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,304 of 2,500 discovered developers (1,196 awaiting measurement).
+- **Measured:** 1,304 of 2,498 discovered developers (1,194 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 5 of 154 in round 1.

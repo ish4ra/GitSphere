@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mozafarimanesh"><img src="https://avatars.githubusercontent.com/u/16508150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mozafarimanesh"><b>Reza Mozafari Manesh</b></a><br><sub>&#64;mozafarimanesh</sub></td>
-<td align="right"><b>689</b></td>
+<td align="right"><b>690</b></td>
 <td align="right">0</td>
 <td><sub>Republic Of Cyprus</sub></td>
 </tr>
@@ -898,7 +898,7 @@
 | 256 | [dfizzkruah93](https://github.com/dfizzkruah93) <sub>&#64;dfizzkruah93</sub> | **34** | 44 | <sub>Cyprus</sub> |
 | 257 | [jackysano](https://github.com/jackysano) <sub>&#64;jackysano</sub> | **34** | 32 | <sub>Cyprus</sub> |
 | 258 | [Simba](https://github.com/StNz12) <sub>&#64;StNz12</sub> | **34** | 14 | <sub>Cyprus</sub> |
-| 259 | [Nicos](https://github.com/nkasenides) <sub>&#64;nkasenides</sub> | **33** | 79 | <sub>Cyprus</sub> |
+| 259 | [Nicos](https://github.com/nkasenides) <sub>&#64;nkasenides</sub> | **33** | 80 | <sub>Cyprus</sub> |
 | 260 | [Nicolas Rudas](https://github.com/rudasn) <sub>&#64;rudasn</sub> | **33** | 57 | <sub>Nicosia, Cyprus</sub> |
 | 261 | [Valeriy Dmitriev](https://github.com/valmat) <sub>&#64;valmat</sub> | **33** | 38 | <sub>Cyprus</sub> |
 | 262 | [Artёm Lapko](https://github.com/lapkoshka) <sub>&#64;lapkoshka</sub> | **33** | 15 | <sub>Cyprus, Limassol</sub> |

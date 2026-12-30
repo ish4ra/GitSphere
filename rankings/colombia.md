@@ -116,28 +116,28 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/awesome-jsgames"><b>proyecto26/awesome-jsgames</b></a><br><sub>A curated list of awesome JavaScript Games 🎮</sub></td>
-<td align="right"><b>1,014</b></td>
-<td align="right">160</td>
+<td align="right"><b>1,017</b></td>
+<td align="right">164</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/savq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/savq/melange-nvim"><b>savq/melange-nvim</b></a><br><sub>🗡️ Warm color scheme for Neovim and beyond</sub></td>
 <td align="right"><b>997</b></td>
-<td align="right">82</td>
+<td align="right">81</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/Blueprint"><b>jahirfiquitiva/Blueprint</b></a><br><sub>Free, feature-rich, easily customizable Android dashboard for icon packs</sub></td>
 <td align="right"><b>959</b></td>
-<td align="right">180</td>
+<td align="right">181</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rohaquinlop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohaquinlop/complexipy"><b>rohaquinlop/complexipy</b></a><br><sub>Blazingly fast cognitive complexity analysis for Python, written in Rust.</sub></td>
-<td align="right"><b>956</b></td>
+<td align="right"><b>957</b></td>
 <td align="right">29</td>
 <td>Rust</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/stivenhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stivenhacker/GhostStrike"><b>stivenhacker/GhostStrike</b></a><br><sub>Deploy stealthy reverse shells using advanced process hollowing with GhostStrike – a C++ tool for ethical hacking and R…</sub></td>
-<td align="right"><b>833</b></td>
+<td align="right"><b>831</b></td>
 <td align="right">96</td>
 <td>C++</td>
 </tr>
@@ -748,7 +748,7 @@
 | C | 2 | ▊ | 801 | #56 <a href="https://github.com/sld-columbia/esp">sld-columbia/esp</a> |
 | Vim Script | 1 | ▍ | 3.6k | #2 <a href="https://github.com/tomasr/molokai">tomasr/molokai</a> |
 | Ruby | 1 | ▍ | 1.1k | #13 <a href="https://github.com/amro/gibbon">amro/gibbon</a> |
-| C++ | 1 | ▍ | 833 | #21 <a href="https://github.com/stivenhacker/GhostStrike">stivenhacker/GhostStrike</a> |
+| C++ | 1 | ▍ | 831 | #21 <a href="https://github.com/stivenhacker/GhostStrike">stivenhacker/GhostStrike</a> |
 | Verilog | 1 | ▍ | 669 | #28 <a href="https://github.com/fguzman82/gateGPT">fguzman82/gateGPT</a> |
 | Squirrel | 1 | ▍ | 399 | #71 <a href="https://github.com/CafeFPS/r5_flowstate">CafeFPS/r5&#95;flowstate</a> |
 

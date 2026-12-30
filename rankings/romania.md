@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/FuzzyIdeas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuzzyIdeas/Cling"><b>FuzzyIdeas/Cling</b></a><br><sub>Instant fuzzy find any file on macOS</sub></td>
-<td align="right"><b>959</b></td>
+<td align="right"><b>962</b></td>
 <td align="right">41</td>
 <td>Swift</td>
 </tr>
@@ -613,58 +613,58 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/mariusbancila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariusbancila/stduuid"><b>mariusbancila/stduuid</b></a><br><sub>A C++17 cross-platform implementation for UUIDs</sub></td>
-<td align="right"><b>929</b></td>
+<td align="right"><b>930</b></td>
 <td align="right">129</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/glorand.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glorand/laravel-model-settings"><b>glorand/laravel-model-settings</b></a><br><sub>Model Settings for your Laravel app</sub></td>
-<td align="right"><b>926</b></td>
+<td align="right"><b>927</b></td>
 <td align="right">60</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/cosdensolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cosdensolutions/code"><b>cosdensolutions/code</b></a><br><sub>Source code for all Cosden Solutions videos</sub></td>
-<td align="right"><b>913</b></td>
+<td align="right"><b>914</b></td>
 <td align="right">437</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/invergent-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/invergent-ai/surogate"><b>invergent-ai/surogate</b></a><br><sub>Train and serve LLMs at extreme speed and massive throughput.</sub></td>
-<td align="right"><b>903</b></td>
-<td align="right">19</td>
-<td>C++</td>
+<td><img src="https://github.com/cristipufu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristipufu/strata-files"><b>cristipufu/strata-files</b></a><br><sub>Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder…</sub></td>
+<td align="right"><b>908</b></td>
+<td align="right">70</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/invergent-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/invergent-ai/surogate"><b>invergent-ai/surogate</b></a><br><sub>Train and serve LLMs at extreme speed and massive throughput.</sub></td>
+<td align="right"><b>906</b></td>
+<td align="right">20</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/imbaniac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbaniac/awesome-blockchain"><b>imbaniac/awesome-blockchain</b></a><br><sub>Curated list of blockchain services and exchanges 🔥🏦🔥🏦🔥🏦🔥</sub></td>
 <td align="right"><b>893</b></td>
 <td align="right">173</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/alexnm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexnm/re-ducks"><b>alexnm/re-ducks</b></a><br><sub>An attempt to extend the original proposal for redux modular architecture: https://github.com/erikras/ducks-modular-red…</sub></td>
 <td align="right"><b>883</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ionelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionelmc/python-hunter"><b>ionelmc/python-hunter</b></a><br><sub>Hunter is a flexible code tracing toolkit.</sub></td>
 <td align="right"><b>871</b></td>
-<td align="right">52</td>
+<td align="right">54</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/cristipufu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristipufu/strata-files"><b>cristipufu/strata-files</b></a><br><sub>Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder…</sub></td>
-<td align="right"><b>870</b></td>
-<td align="right">66</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">93</td>

@@ -207,21 +207,21 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardDNS"><b>AdguardTeam/AdGuardDNS</b></a><br><sub>Public DNS resolver that protects you from ad trackers</sub></td>
-<td align="right"><b>979</b></td>
+<td align="right"><b>978</b></td>
 <td align="right">85</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForWindows"><b>AdguardTeam/AdguardForWindows</b></a><br><sub>AdGuard for Windows open bug tracker</sub></td>
-<td align="right"><b>926</b></td>
+<td align="right"><b>928</b></td>
 <td align="right">87</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/modus-themes"><b>protesilaos/modus-themes</b></a><br><sub>Highly accessible themes for GNU Emacs, conforming with the highest standard for colour contrast between background and…</sub></td>
-<td align="right"><b>923</b></td>
+<td align="right"><b>924</b></td>
 <td align="right">78</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -229,20 +229,20 @@
 <td align="right">30</td>
 <td><img src="https://github.com/helmwave.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helmwave/helmwave"><b>helmwave/helmwave</b></a><br><sub>New 🌊 wave for &#64;helm</sub></td>
 <td align="right"><b>902</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/sudoguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudoguy/tiktokpy"><b>sudoguy/tiktokpy</b></a><br><sub>Tool for automated TikTok interactions</sub></td>
-<td align="right"><b>886</b></td>
+<td align="right"><b>887</b></td>
 <td align="right">163</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/denote"><b>protesilaos/denote</b></a><br><sub>Efficient file-naming scheme to organise files and write notes with Emacs</sub></td>
-<td align="right"><b>885</b></td>
+<td align="right"><b>884</b></td>
 <td align="right">98</td>
 <td>Emacs Lisp</td>
 </tr>

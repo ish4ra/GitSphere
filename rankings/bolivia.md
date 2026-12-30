@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/cuevhv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cuevhv/mamma"><b>cuevhv/mamma</b></a><br><sub>Official code for MAMMA: Markerless Accurate Multi-person Motion Acquisition.</sub></td>
-<td align="right"><b>942</b></td>
-<td align="right">91</td>
+<td align="right"><b>943</b></td>
+<td align="right">92</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mohsinalimat"><img src="https://avatars.githubusercontent.com/u/973676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohsinalimat"><b>MohsinAli</b></a><br><sub>&#64;mohsinalimat</sub></td>
-<td align="right"><b>653</b></td>
-<td align="right">11,530</td>
+<td align="right"><b>652</b></td>
+<td align="right">11,532</td>
 <td><sub>ilol</sub></td>
 </tr>
 <tr>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/Emmanue707"><img src="https://avatars.githubusercontent.com/u/71161820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanue707"><b>Emmanuel Kokele</b></a><br><sub>&#64;Emmanue707</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
@@ -794,9 +794,9 @@
 | 160 | [Narah Karuna](https://github.com/narahkaruna) <sub>&#64;narahkaruna</sub> | **1** | 7 | <sub>Port Moresby, Papua New Guinea</sub> |
 | 161 | [Nathan Whitmore](https://github.com/WCSPNG) <sub>&#64;WCSPNG</sub> | **1** | 7 | <sub>Papua New Guinea</sub> |
 | 162 | [Layden Mamasi](https://github.com/2K24PIRATES) <sub>&#64;2K24PIRATES</sub> | **1** | 5 | <sub>Port Moresby</sub> |
-| 163 | [Mirzi Betasolo](https://github.com/mbetasolo) <sub>&#64;mbetasolo</sub> | **1** | 5 | <sub>Lae, Papua New Guinea</sub> |
-| 164 | [Paul Sambath](https://github.com/sicwence) <sub>&#64;sicwence</sub> | **1** | 5 | <sub>Papua New Guinea</sub> |
-| 165 | [Keith Banks Pala](https://github.com/aunamelo) <sub>&#64;aunamelo</sub> | **1** | 4 | <sub>Port Moresby</sub> |
+| 163 | [Keith Banks Pala](https://github.com/aunamelo) <sub>&#64;aunamelo</sub> | **1** | 5 | <sub>Port Moresby</sub> |
+| 164 | [Mirzi Betasolo](https://github.com/mbetasolo) <sub>&#64;mbetasolo</sub> | **1** | 5 | <sub>Lae, Papua New Guinea</sub> |
+| 165 | [Paul Sambath](https://github.com/sicwence) <sub>&#64;sicwence</sub> | **1** | 5 | <sub>Papua New Guinea</sub> |
 | 166 | [Elias Lihai](https://github.com/CodeMaster2251) <sub>&#64;CodeMaster2251</sub> | **1** | 4 | <sub>Papua New guinea</sub> |
 | 167 | [Dafalux](https://github.com/Dafalux) <sub>&#64;Dafalux</sub> | **1** | 4 | <sub>Papua New Guinea</sub> |
 | 168 | [Edward Ragat](https://github.com/edward-ragat) <sub>&#64;edward-ragat</sub> | **1** | 4 | <sub>PAPUA NEW GUINEA</sub> |

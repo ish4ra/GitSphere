@@ -72,10 +72,10 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/butofleury"><img src="https://avatars.githubusercontent.com/u/6383219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/butofleury"><b>Fleury</b></a><br><sub>&#64;butofleury · 3 followers</sub></td>
-<td align="right"><b>541</b></td>
+<td align="right"><b>542</b></td>
 <td align="right">464</td>
 <td align="right">56</td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -180,9 +180,9 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/luckson-dev"><img src="https://avatars.githubusercontent.com/u/164260676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luckson-dev"><b>Luckson</b></a><br><sub>&#64;luckson-dev · 6 followers</sub></td>
-<td align="right"><b>235</b></td>
-<td align="right">221</td>
-<td align="right">1</td>
+<td align="right"><b>225</b></td>
+<td align="right">213</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1201,7 +1201,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **57** | #7 |
 | 🥈 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **25** | #20 |
-| 🥉 | [Fleury](https://github.com/butofleury) <sub>&#64;butofleury</sub> | **21** | #6 |
+| 🥉 | [Fleury](https://github.com/butofleury) <sub>&#64;butofleury</sub> | **22** | #6 |
 | 4 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **7** | #5 |
 | 5 | [Dahl NDAYISENGA](https://github.com/Dahl23) <sub>&#64;Dahl23</sub> | **4** | #56 |
 | 6 | [Francis Ndayubaha](https://github.com/francisdanzo) <sub>&#64;francisdanzo</sub> | **3** | #14 |

@@ -126,9 +126,9 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/EamonMcKiernan05"><img src="https://avatars.githubusercontent.com/u/108346472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EamonMcKiernan05"><b>Eamon McKiernan</b></a><br><sub>&#64;EamonMcKiernan05 · 1 followers</sub></td>
-<td align="right"><b>376</b></td>
-<td align="right">330</td>
-<td align="right">35</td>
+<td align="right"><b>433</b></td>
+<td align="right">382</td>
+<td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -992,8 +992,8 @@
 | 6 | [MDysangco](https://github.com/MDysangco) <sub>&#64;MDysangco</sub> | **54** | #23 |
 | 7 | [Matt Wilson](https://github.com/mattwilson02) <sub>&#64;mattwilson02</sub> | **48** | #17 |
 | 8 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **43** | #5 |
-| 9 | [Michael Coyle](https://github.com/coylemichael) <sub>&#64;coylemichael</sub> | **38** | #11 |
-| 10 | [Dan Stacey](https://github.com/stacedan) <sub>&#64;stacedan</sub> | **36** | #24 |
+| 9 | [Eamon McKiernan](https://github.com/EamonMcKiernan05) <sub>&#64;EamonMcKiernan05</sub> | **39** | #12 |
+| 10 | [Michael Coyle](https://github.com/coylemichael) <sub>&#64;coylemichael</sub> | **38** | #11 |
 
 </details>
 

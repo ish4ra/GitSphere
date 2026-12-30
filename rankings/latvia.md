@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/stanislav-web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stanislav-web/OpenDoor"><b>stanislav-web/OpenDoor</b></a><br><sub>OWASP Web Recon &amp; Directory Discovery Platform</sub></td>
-<td align="right"><b>1,017</b></td>
+<td align="right"><b>1,018</b></td>
 <td align="right">186</td>
 <td>Python</td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/elnormous.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elnormous/ouzel"><b>elnormous/ouzel</b></a><br><sub>C++ game engine for Windows, macOS, Linux, iOS, tvOS, Android, and web browsers</sub></td>
-<td align="right"><b>983</b></td>
+<td align="right"><b>982</b></td>
 <td align="right">116</td>
 <td>C++</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Kirlovon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirlovon/Tape-Operator"><b>Kirlovon/Tape-Operator</b></a><br><sub>Скрипт, превращающий IMDB, TMDB, Kinopoisk и Letterboxd в бесплатные онлайн - кинотеатры! 🎥</sub></td>
-<td align="right"><b>889</b></td>
+<td align="right"><b>888</b></td>
 <td align="right">60</td>
 <td>JavaScript</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 266 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 49 of 136 in round 1.
+- **Location discovery:** term 52 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

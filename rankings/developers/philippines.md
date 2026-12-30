@@ -158,30 +158,30 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/JophilGulane"><img src="https://avatars.githubusercontent.com/u/111653199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JophilGulane"><b>DevJophil</b></a><br><sub>&#64;JophilGulane</sub></td>
-<td align="right"><b>657</b></td>
+<td align="right"><b>656</b></td>
 <td align="right">69</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/exezick"><img src="https://avatars.githubusercontent.com/u/32317351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exezick"><b>Exequiel Vibar</b></a><br><sub>&#64;exezick</sub></td>
-<td align="right"><b>641</b></td>
+<td align="right"><b>642</b></td>
 <td align="right">10</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/Gerald200422"><img src="https://avatars.githubusercontent.com/u/177162394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gerald200422"><b>Gerald P. Balete</b></a><br><sub>&#64;Gerald200422</sub></td>
+<td align="right"><b>630</b></td>
+<td align="right">4</td>
+<td><sub>Metro Manila Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/ronmarasigan"><img src="https://avatars.githubusercontent.com/u/52983006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronmarasigan"><b>Ron Marasigan</b></a><br><sub>&#64;ronmarasigan</sub></td>
 <td align="right"><b>629</b></td>
 <td align="right">51</td>
 <td><sub>Calapan City, Oriental Mindoro</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/Gerald200422"><img src="https://avatars.githubusercontent.com/u/177162394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gerald200422"><b>Gerald P. Balete</b></a><br><sub>&#64;Gerald200422</sub></td>
-<td align="right"><b>629</b></td>
-<td align="right">4</td>
-<td><sub>Metro Manila Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -199,8 +199,8 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/worksinshadow"><img src="https://avatars.githubusercontent.com/u/46703268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/worksinshadow"><b>あゆみ</b></a><br><sub>&#64;worksinshadow</sub></td>
-<td align="right"><b>604</b></td>
+<td><a href="https://github.com/worksinshadow"><img src="https://avatars.githubusercontent.com/u/46703268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/worksinshadow"><b>ホタル</b></a><br><sub>&#64;worksinshadow</sub></td>
+<td align="right"><b>602</b></td>
 <td align="right">144</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/PrinceSanguan"><img src="https://avatars.githubusercontent.com/u/132465461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinceSanguan"><b>Prince Sanguan</b></a><br><sub>&#64;PrinceSanguan</sub></td>
-<td align="right"><b>528</b></td>
+<td align="right"><b>531</b></td>
 <td align="right">103</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/XHYN-PH"><img src="https://avatars.githubusercontent.com/u/107341607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XHYN-PH"><b>XHYN</b></a><br><sub>&#64;XHYN-PH</sub></td>
-<td align="right"><b>528</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">24</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

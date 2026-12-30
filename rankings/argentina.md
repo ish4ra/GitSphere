@@ -459,15 +459,15 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/ronibandini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronibandini/reggaetonBeGone"><b>ronibandini/reggaetonBeGone</b></a><br><sub>Detects reggaeton genre with Machine Learning and sends packets to disable BT speakers (hopefully)</sub></td>
-<td align="right"><b>1,025</b></td>
+<td align="right"><b>1,026</b></td>
 <td align="right">120</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/soyHenry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyHenry/Python-Prep"><b>soyHenry/Python-Prep</b></a></td>
-<td align="right"><b>1,012</b></td>
-<td align="right">15,197</td>
+<td align="right"><b>1,013</b></td>
+<td align="right">15,200</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -494,23 +494,23 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/RainbowCookie32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RainbowCookie32/rusty-psn"><b>RainbowCookie32/rusty-psn</b></a><br><sub>A GUI/CLI tool for downloading PS3, PS4, and PSVita game updates</sub></td>
-<td align="right"><b>972</b></td>
+<td align="right"><b>978</b></td>
 <td align="right">52</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/lambdaclass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lambdaclass/ethrex"><b>lambdaclass/ethrex</b></a><br><sub>Minimalist, stable, modular, fast, and ZK native implementation of the Ethereum protocol in Rust. L1 and L2 execution c…</sub></td>
+<td align="right"><b>950</b></td>
+<td align="right">285</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/eafer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eafer/rdrview"><b>eafer/rdrview</b></a><br><sub>Firefox Reader View as a command line tool</sub></td>
 <td align="right"><b>949</b></td>
 <td align="right">39</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/lambdaclass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lambdaclass/ethrex"><b>lambdaclass/ethrex</b></a><br><sub>Minimalist, stable, modular, fast, and ZK native implementation of the Ethereum protocol in Rust. L1 and L2 execution c…</sub></td>
-<td align="right"><b>945</b></td>
-<td align="right">280</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -529,21 +529,21 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/atralice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atralice/Curso.Prep.Henry"><b>atralice/Curso.Prep.Henry</b></a><br><sub>Curso de Preparación para Ingresar a Henry.</sub></td>
-<td align="right"><b>927</b></td>
-<td align="right">23,558</td>
+<td align="right"><b>928</b></td>
+<td align="right">23,554</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/SpartanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpartanJ/efsw"><b>SpartanJ/efsw</b></a><br><sub>efsw is a C++ cross-platform file system watcher and notifier.</sub></td>
-<td align="right"><b>924</b></td>
+<td align="right"><b>926</b></td>
 <td align="right">140</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/natayadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/natayadev/dataengineering-roadmap"><b>natayadev/dataengineering-roadmap</b></a><br><sub>Un repositorio más con conceptos básicos, desafíos técnicos y recursos sobre ingeniería de datos en español 🧙✨</sub></td>
-<td align="right"><b>923</b></td>
+<td align="right"><b>924</b></td>
 <td align="right">86</td>
 <td>—</td>
 </tr>
@@ -557,14 +557,14 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/reingart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reingart/pyfpdf"><b>reingart/pyfpdf</b></a><br><sub>Simple PDF generation for Python (FPDF PHP port)</sub></td>
-<td align="right"><b>912</b></td>
-<td align="right">698</td>
+<td align="right"><b>911</b></td>
+<td align="right">721</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/linuxmobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxmobile/shin"><b>linuxmobile/shin</b></a><br><sub>A study in structural evolution. An elegant NixOS environment designed to move with the rhythm of your creative core.</sub></td>
-<td align="right"><b>889</b></td>
+<td align="right"><b>890</b></td>
 <td align="right">48</td>
 <td>Nix</td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/aso"><b>facundoolano/aso</b></a><br><sub>Tools for app store optimization on iTunes and Google Play</sub></td>
-<td align="right"><b>881</b></td>
+<td align="right"><b>882</b></td>
 <td align="right">145</td>
 <td>JavaScript</td>
 </tr>
@@ -599,8 +599,8 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/Haervwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Haervwe/open-webui-tools"><b>Haervwe/open-webui-tools</b></a><br><sub>Open‑WebUI Tools is a modular toolkit designed to extend and enrich your Open WebUI instance, turning it into a powerfu…</sub></td>
-<td align="right"><b>852</b></td>
-<td align="right">95</td>
+<td align="right"><b>851</b></td>
+<td align="right">97</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -613,21 +613,21 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/ModuleArt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ModuleArt/quick-picture-viewer"><b>ModuleArt/quick-picture-viewer</b></a><br><sub>🖼️ Lightweight, versatile desktop image viewer for Windows. The best replacement for the default Windows photo viewer.</sub></td>
-<td align="right"><b>842</b></td>
+<td align="right"><b>841</b></td>
 <td align="right">69</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/lucasromerodb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucasromerodb/liquid-glass-effect-macos"><b>lucasromerodb/liquid-glass-effect-macos</b></a><br><sub>Demo here</sub></td>
-<td align="right"><b>835</b></td>
+<td align="right"><b>836</b></td>
 <td align="right">54</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/instaBrute"><b>chinoogawa/instaBrute</b></a><br><sub>Instagram bruteforce exploit module</sub></td>
-<td align="right"><b>834</b></td>
+<td align="right"><b>835</b></td>
 <td align="right">181</td>
 <td>Python</td>
 </tr>
@@ -737,7 +737,7 @@
 | No language detected | 7 | ██▎ | 22k | #6 <a href="https://github.com/anaibol/awesome-serverless">anaibol/awesome-serverless</a> |
 | Go | 5 | █▋ | 12k | #11 <a href="https://github.com/sammwyy/MikuMikuBeam">sammwyy/MikuMikuBeam</a> |
 | TypeScript | 5 | █▋ | 10k | #13 <a href="https://github.com/benjamine/jsondiffpatch">benjamine/jsondiffpatch</a> |
-| Rust | 5 | █▋ | 6.1k | #27 <a href="https://github.com/seppo0010/rsedis">seppo0010/rsedis</a> |
+| Rust | 5 | █▋ | 6.2k | #27 <a href="https://github.com/seppo0010/rsedis">seppo0010/rsedis</a> |
 | C# | 4 | █▎ | 14k | #8 <a href="https://github.com/devlooped/moq">devlooped/moq</a> |
 | C | 3 | █ | 7.8k | #12 <a href="https://github.com/andmarti1424/sc-im">andmarti1424/sc-im</a> |
 | HTML | 3 | █ | 3.7k | #31 <a href="https://github.com/linuxmobile/hyprland-dots">linuxmobile/hyprland-dots</a> |
@@ -753,7 +753,7 @@
 | Nim | 1 | ▍ | 1.1k | #55 <a href="https://github.com/juancarlospaco/faster-than-requests">juancarlospaco/faster-than-requests</a> |
 | Starlark | 1 | ▍ | 1.0k | #61 <a href="https://github.com/lucperkins/colossus">lucperkins/colossus</a> |
 | Pug | 1 | ▍ | 930 | #72 <a href="https://github.com/frontend-rescue/keep-up-to-date">frontend-rescue/keep-up-to-date</a> |
-| Nix | 1 | ▍ | 889 | #78 <a href="https://github.com/linuxmobile/shin">linuxmobile/shin</a> |
+| Nix | 1 | ▍ | 890 | #78 <a href="https://github.com/linuxmobile/shin">linuxmobile/shin</a> |
 | Processing | 1 | ▍ | 880 | #81 <a href="https://github.com/manoloide/AllSketchs">manoloide/AllSketchs</a> |
 | CSS | 1 | ▍ | 817 | #88 <a href="https://github.com/atom-material/atom-material-ui">atom-material/atom-material-ui</a> |
 | Dockerfile | 1 | ▍ | 772 | #92 <a href="https://github.com/aaaguirrep/offensive-docker">aaaguirrep/offensive-docker</a> |

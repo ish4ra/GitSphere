@@ -893,29 +893,29 @@
 | 251 | [aigle-One](https://github.com/choromafils92) <sub>&#64;choromafils92</sub> | **0** | 2 | <sub>N&#39;djamena-chad</sub> |
 | 252 | [Herr Hans Von Sauerkraut](https://github.com/Dr-Hans-Chucrute2016) <sub>&#64;Dr-Hans-Chucrute2016</sub> | **0** | 2 | <sub>Chad</sub> |
 | 253 | [Nichy-i2b](https://github.com/Ecclesiaste-6676) <sub>&#64;Ecclesiaste-6676</sub> | **0** | 2 | <sub>Ndjamena, Tchad</sub> |
-| 254 | [Adoum Francis Logamou](https://github.com/Lafman-2025) <sub>&#64;Lafman-2025</sub> | **0** | 2 | <sub>N&#39;Djamena</sub> |
-| 255 | [ledmonsterblack](https://github.com/ledmonsterblack) <sub>&#64;ledmonsterblack</sub> | **0** | 2 | <sub>Tsjaad (TD)</sub> |
-| 256 | [Mahamat Adam Ibrahim](https://github.com/Mht-Adam) <sub>&#64;Mht-Adam</sub> | **0** | 2 | <sub>Abéché, Tchad</sub> |
-| 257 | [Ouya-cfa](https://github.com/Ouya-cfa) <sub>&#64;Ouya-cfa</sub> | **0** | 2 | <sub>Tchad</sub> |
-| 258 | [Roger Beramgoto Nadoumngar](https://github.com/roger-nadoumngar) <sub>&#64;roger-nadoumngar</sub> | **0** | 2 | <sub>CHAD</sub> |
-| 259 | [Innocent KOULNAN](https://github.com/trigger-sys) <sub>&#64;trigger-sys</sub> | **0** | 2 | <sub>N&#39;DJAMENA - TCHAD</sub> |
-| 260 | [Ibrahim Mahamat waladi](https://github.com/waladiibrahimmahamat-sys) <sub>&#64;waladiibrahimmahamat-sys</sub> | **0** | 2 | <sub>تشاد</sub> |
-| 261 | [yayasouguitouka](https://github.com/yayasouquitouka-atk) <sub>&#64;yayasouquitouka-atk</sub> | **0** | 2 | <sub>Tchad-Mongo</sub> |
-| 262 | [Hassa](https://github.com/01Hassa) <sub>&#64;01Hassa</sub> | **0** | 1 | <sub>Chad</sub> |
-| 263 | [256355](https://github.com/256355) <sub>&#64;256355</sub> | **0** | 1 | <sub>N&#39;djamena - 8 ème Arrd - Njayri</sub> |
-| 264 | [Abba prestige décor](https://github.com/Abbaprestige) <sub>&#64;Abbaprestige</sub> | **0** | 1 | <sub>N&#39;djamena</sub> |
-| 265 | [Abdoulaye Ibni Abdoulaye Mahamat](https://github.com/abdoulayeibniabdoulayemahamat) <sub>&#64;abdoulayeibniabdoulayemahamat</sub> | **0** | 1 | <sub>N&#39;djamena , chad</sub> |
-| 266 | [Aboubakar Assidick](https://github.com/Aboubakar010) <sub>&#64;Aboubakar010</sub> | **0** | 1 | <sub>Tchad</sub> |
-| 267 | [Hakim Ngueminan Aristide](https://github.com/Al-NurLab) <sub>&#64;Al-NurLab</sub> | **0** | 1 | <sub>Tchad</sub> |
-| 268 | [Alkhassim](https://github.com/alkhassimking) <sub>&#64;alkhassimking</sub> | **0** | 1 | <sub>Chad</sub> |
-| 269 | [Amad ABDERRAHMAN](https://github.com/Amad1982) <sub>&#64;Amad1982</sub> | **0** | 1 | <sub>N&#39;Djamena</sub> |
-| 270 | [Belna Epiphane](https://github.com/Belna66) <sub>&#64;Belna66</sub> | **0** | 1 | <sub>Chad</sub> |
-| 271 | [Abduldeen Ousman](https://github.com/cemmcom1-tech) <sub>&#64;cemmcom1-tech</sub> | **0** | 1 | <sub>Chad</sub> |
-| 272 | [DAINDOMBAYE ISAAC NEWTON](https://github.com/daindombaye) <sub>&#64;daindombaye</sub> | **0** | 1 | <sub>N&#39;Djamena</sub> |
-| 273 | [Daniel Doucia](https://github.com/daniel-doucia) <sub>&#64;daniel-doucia</sub> | **0** | 1 | <sub>N&#39;Djaména, Tchad</sub> |
-| 274 | [Nguiramdara Emmanuel](https://github.com/emmanuelnguiramdara-droid) <sub>&#64;emmanuelnguiramdara-droid</sub> | **0** | 1 | <sub>Chad</sub> |
-| 275 | [Faissal-Izedine](https://github.com/faissalizedine) <sub>&#64;faissalizedine</sub> | **0** | 1 | <sub>Chad</sub> |
-| 276 | [HASSAN ABAKAR ISSA](https://github.com/hassan-abakar-issa) <sub>&#64;hassan-abakar-issa</sub> | **0** | 1 | <sub>Abéché;Tchad</sub> |
+| 254 | [HASSAN ABAKAR ISSA](https://github.com/hassan-abakar-issa) <sub>&#64;hassan-abakar-issa</sub> | **0** | 2 | <sub>Abéché;Tchad</sub> |
+| 255 | [Adoum Francis Logamou](https://github.com/Lafman-2025) <sub>&#64;Lafman-2025</sub> | **0** | 2 | <sub>N&#39;Djamena</sub> |
+| 256 | [ledmonsterblack](https://github.com/ledmonsterblack) <sub>&#64;ledmonsterblack</sub> | **0** | 2 | <sub>Tsjaad (TD)</sub> |
+| 257 | [Mahamat Adam Ibrahim](https://github.com/Mht-Adam) <sub>&#64;Mht-Adam</sub> | **0** | 2 | <sub>Abéché, Tchad</sub> |
+| 258 | [Ouya-cfa](https://github.com/Ouya-cfa) <sub>&#64;Ouya-cfa</sub> | **0** | 2 | <sub>Tchad</sub> |
+| 259 | [Roger Beramgoto Nadoumngar](https://github.com/roger-nadoumngar) <sub>&#64;roger-nadoumngar</sub> | **0** | 2 | <sub>CHAD</sub> |
+| 260 | [Innocent KOULNAN](https://github.com/trigger-sys) <sub>&#64;trigger-sys</sub> | **0** | 2 | <sub>N&#39;DJAMENA - TCHAD</sub> |
+| 261 | [Ibrahim Mahamat waladi](https://github.com/waladiibrahimmahamat-sys) <sub>&#64;waladiibrahimmahamat-sys</sub> | **0** | 2 | <sub>تشاد</sub> |
+| 262 | [yayasouguitouka](https://github.com/yayasouquitouka-atk) <sub>&#64;yayasouquitouka-atk</sub> | **0** | 2 | <sub>Tchad-Mongo</sub> |
+| 263 | [Hassa](https://github.com/01Hassa) <sub>&#64;01Hassa</sub> | **0** | 1 | <sub>Chad</sub> |
+| 264 | [256355](https://github.com/256355) <sub>&#64;256355</sub> | **0** | 1 | <sub>N&#39;djamena - 8 ème Arrd - Njayri</sub> |
+| 265 | [Abba prestige décor](https://github.com/Abbaprestige) <sub>&#64;Abbaprestige</sub> | **0** | 1 | <sub>N&#39;djamena</sub> |
+| 266 | [Abdoulaye Ibni Abdoulaye Mahamat](https://github.com/abdoulayeibniabdoulayemahamat) <sub>&#64;abdoulayeibniabdoulayemahamat</sub> | **0** | 1 | <sub>N&#39;djamena , chad</sub> |
+| 267 | [Aboubakar Assidick](https://github.com/Aboubakar010) <sub>&#64;Aboubakar010</sub> | **0** | 1 | <sub>Tchad</sub> |
+| 268 | [Hakim Ngueminan Aristide](https://github.com/Al-NurLab) <sub>&#64;Al-NurLab</sub> | **0** | 1 | <sub>Tchad</sub> |
+| 269 | [Alkhassim](https://github.com/alkhassimking) <sub>&#64;alkhassimking</sub> | **0** | 1 | <sub>Chad</sub> |
+| 270 | [Amad ABDERRAHMAN](https://github.com/Amad1982) <sub>&#64;Amad1982</sub> | **0** | 1 | <sub>N&#39;Djamena</sub> |
+| 271 | [Belna Epiphane](https://github.com/Belna66) <sub>&#64;Belna66</sub> | **0** | 1 | <sub>Chad</sub> |
+| 272 | [Abduldeen Ousman](https://github.com/cemmcom1-tech) <sub>&#64;cemmcom1-tech</sub> | **0** | 1 | <sub>Chad</sub> |
+| 273 | [DAINDOMBAYE ISAAC NEWTON](https://github.com/daindombaye) <sub>&#64;daindombaye</sub> | **0** | 1 | <sub>N&#39;Djamena</sub> |
+| 274 | [Daniel Doucia](https://github.com/daniel-doucia) <sub>&#64;daniel-doucia</sub> | **0** | 1 | <sub>N&#39;Djaména, Tchad</sub> |
+| 275 | [Nguiramdara Emmanuel](https://github.com/emmanuelnguiramdara-droid) <sub>&#64;emmanuelnguiramdara-droid</sub> | **0** | 1 | <sub>Chad</sub> |
+| 276 | [Faissal-Izedine](https://github.com/faissalizedine) <sub>&#64;faissalizedine</sub> | **0** | 1 | <sub>Chad</sub> |
 | 277 | [Hinda Ouddah](https://github.com/hindaouddah-eng) <sub>&#64;hindaouddah-eng</sub> | **0** | 1 | <sub>Tchad</sub> |
 | 278 | [ANNAISE NGARSANDJIM](https://github.com/imoratchad) <sub>&#64;imoratchad</sub> | **0** | 1 | <sub>N&#39;DJAMENA - Tchad</sub> |
 | 279 | [Insta Tchad](https://github.com/instaforum) <sub>&#64;instaforum</sub> | **0** | 1 | <sub>Abeche</sub> |

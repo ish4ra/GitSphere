@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;288k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ID.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;288k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ID.json">JSON</a>
 
 </div>
 
@@ -683,8 +683,8 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/MrSanZz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSanZz/KawaiiGPT"><b>MrSanZz/KawaiiGPT</b></a><br><sub>WormGPT kawaii ver</sub></td>
-<td align="right"><b>986</b></td>
-<td align="right">266</td>
+<td align="right"><b>987</b></td>
+<td align="right">267</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -697,14 +697,14 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/RioChndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RioChndr/jaksel-language"><b>RioChndr/jaksel-language</b></a> <sub>archived</sub><br><sub>Jaksel Script, Programming language very modern and Indonesian style</sub></td>
-<td align="right"><b>959</b></td>
+<td align="right"><b>958</b></td>
 <td align="right">96</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/ccrsxx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccrsxx/twitter-clone"><b>ccrsxx/twitter-clone</b></a><br><sub>Twitter clone built in Next.js + TypeScript + Tailwind CSS using Cloud Firestore and Storage</sub></td>
-<td align="right"><b>955</b></td>
+<td align="right"><b>954</b></td>
 <td align="right">238</td>
 <td>TypeScript</td>
 </tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/lakasir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakasir/lakasir"><b>lakasir/lakasir</b></a><br><sub>POS open-source, simple things only need simple solutions</sub></td>
-<td align="right"><b>936</b></td>
+<td align="right"><b>937</b></td>
 <td align="right">352</td>
 <td>PHP</td>
 </tr>
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 936 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 937 stars; 150 attributed candidates are tracked.
 - 88 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

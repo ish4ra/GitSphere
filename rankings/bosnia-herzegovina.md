@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/mrakodol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site"><b>mrakodol/Laravel-5-Bootstrap-3-Starter-Site</b></a><br><sub>Laravel Framework 5 Bootstrap 3 Starter Site is a basic application with news, photo and video galeries.</sub></td>
-<td align="right"><b>876</b></td>
+<td align="right"><b>875</b></td>
 <td align="right">386</td>
 <td>PHP</td>
 </tr>

@@ -759,9 +759,9 @@
 | 125 | [Toms Tumshais](https://github.com/tomstumshais) <sub>&#64;tomstumshais</sub> | **45** | 9 | <sub>Latvia</sub> |
 | 126 | [Oleg Oshmyan](https://github.com/astiob) <sub>&#64;astiob</sub> | **44** | 73 | <sub>Rīga, Latvia</sub> |
 | 127 | [Jānis Erdmanis](https://github.com/JanisErdmanis) <sub>&#64;JanisErdmanis</sub> | **44** | 44 | <sub>Latvia</sub> |
-| 128 | [Roberts Pumpurs](https://github.com/roberts-pumpurs) <sub>&#64;roberts-pumpurs</sub> | **43** | 72 | <sub>Latvia</sub> |
-| 129 | [Kristaps Karlsons](https://github.com/skakri) <sub>&#64;skakri</sub> | **43** | 17 | <sub>Latvia</sub> |
-| 130 | [Kristiāns Mūrmanis](https://github.com/Hiype) <sub>&#64;Hiype</sub> | **43** | 14 | <sub>Latvia</sub> |
+| 128 | [Kristaps Karlsons](https://github.com/skakri) <sub>&#64;skakri</sub> | **43** | 17 | <sub>Latvia</sub> |
+| 129 | [Kristiāns Mūrmanis](https://github.com/Hiype) <sub>&#64;Hiype</sub> | **43** | 14 | <sub>Latvia</sub> |
+| 130 | [Roberts Pumpurs](https://github.com/roberts-pumpurs) <sub>&#64;roberts-pumpurs</sub> | **42** | 72 | <sub>Latvia</sub> |
 | 131 | [IOTechnology](https://github.com/SIA-IOTechnology) <sub>&#64;SIA-IOTechnology</sub> | **42** | 9 | <sub>Latvia</sub> |
 | 132 | [Артур Ефимов](https://github.com/kekcleader) <sub>&#64;kekcleader</sub> | **41** | 39 | <sub>Riga</sub> |
 | 133 | [Dmitry Finashkin](https://github.com/DmitryFinashkin) <sub>&#64;DmitryFinashkin</sub> | **41** | 10 | <sub>Riga, Latvia</sub> |
@@ -991,7 +991,7 @@
 | 349 | [Yiğit Ağca](https://github.com/yigitagcame) <sub>&#64;yigitagcame</sub> | **20** | 12 | <sub>Riga, Latvia</sub> |
 | 350 | [Anton Korochinsky](https://github.com/korochinsky) <sub>&#64;korochinsky</sub> | **20** | 11 | <sub>Latvia</sub> |
 | 351 | [Ilja Postnovs](https://github.com/iljapostnovs) <sub>&#64;iljapostnovs</sub> | **20** | 10 | <sub>Riga</sub> |
-| 352 | [Max Stankevich](https://github.com/gavar) <sub>&#64;gavar</sub> | **19** | 71 | <sub>Latvia</sub> |
+| 352 | [Max Stankevich](https://github.com/gavar) <sub>&#64;gavar</sub> | **19** | 72 | <sub>Latvia</sub> |
 | 353 | [Ričards](https://github.com/fecony) <sub>&#64;fecony</sub> | **19** | 66 | <sub>Latvia</sub> |
 | 354 | [Carl](https://github.com/IvRRimum) <sub>&#64;IvRRimum</sub> | **19** | 49 | <sub>Latvia</sub> |
 | 355 | [Alexey Medvecky](https://github.com/medvecky) <sub>&#64;medvecky</sub> | **19** | 47 | <sub>Riga Latvia</sub> |
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,433 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 49 of 136 in round 1.
+- **Location discovery:** term 52 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/sejjy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sejjy/mechabar"><b>sejjy/mechabar</b></a><br><sub>A mecha-themed Waybar configuration</sub></td>
-<td align="right"><b>890</b></td>
+<td align="right"><b>891</b></td>
 <td align="right">77</td>
 <td>CSS</td>
 </tr>
@@ -271,13 +271,13 @@
 <td align="right">36</td>
 <td><img src="https://github.com/yajra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yajra/laravel-oci8"><b>yajra/laravel-oci8</b></a><br><sub>Oracle DB driver for Laravel via OCI8</sub></td>
 <td align="right"><b>872</b></td>
-<td align="right">248</td>
+<td align="right">247</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/smoochiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smoochiee/Noisy-boy-esp32-Bluetooth-jammer"><b>smoochiee/Noisy-boy-esp32-Bluetooth-jammer</b></a><br><sub>Bluetooth jammer using esp32 with webserver</sub></td>
-<td align="right"><b>867</b></td>
+<td align="right"><b>869</b></td>
 <td align="right">95</td>
 <td>HTML</td>
 </tr>

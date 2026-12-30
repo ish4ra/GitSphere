@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>7</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;117 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>7</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;129 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TV.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>23 Dec 2025</b> to <b>23 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>30 Dec 2025</b> to <b>30 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/xubeiyan"><img src="https://avatars.githubusercontent.com/u/4469398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xubeiyan"><b>xubeiyan</b></a><br><sub>&#64;xubeiyan · 20 followers</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">73</td>
-<td align="right">18</td>
+<td align="right"><b>104</b></td>
+<td align="right">83</td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -97,7 +97,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [xubeiyan](https://github.com/xubeiyan) <sub>&#64;xubeiyan</sub> | **18** | #1 |
+| 🥇 | [xubeiyan](https://github.com/xubeiyan) <sub>&#64;xubeiyan</sub> | **20** | #1 |
 
 </details>
 

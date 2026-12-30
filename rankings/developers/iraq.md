@@ -74,21 +74,21 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/rahman-O"><img src="https://avatars.githubusercontent.com/u/56340698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahman-O"><b>Abdalrahman M.Mohhy</b></a><br><sub>&#64;rahman-O</sub></td>
-<td align="right"><b>665</b></td>
+<td align="right"><b>666</b></td>
 <td align="right">20</td>
 <td><sub>Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Pierrot-l3-F0U"><img src="https://avatars.githubusercontent.com/u/20808453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pierrot-l3-F0U"><b>Pierrot-l3-F0U</b></a><br><sub>&#64;Pierrot-l3-F0U</sub></td>
-<td align="right"><b>554</b></td>
+<td align="right"><b>555</b></td>
 <td align="right">8</td>
 <td><sub>Babylon</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/PawanOsman"><img src="https://avatars.githubusercontent.com/u/8727627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PawanOsman"><b>Pawan Osman</b></a><br><sub>&#64;PawanOsman</sub></td>
-<td align="right"><b>523</b></td>
+<td align="right"><b>524</b></td>
 <td align="right">29</td>
 <td><sub>As Sulaymaniyah, Iraq</sub></td>
 </tr>
@@ -1621,7 +1621,7 @@
 | 963 | [Mohammed Alrushdy](https://github.com/rushdy87) <sub>&#64;rushdy87</sub> | **7** | 112 | <sub>Iraq</sub> |
 | 964 | [Nada ✨](https://github.com/Nada-235) <sub>&#64;Nada-235</sub> | **7** | 92 | <sub>Baghdad, Iraq</sub> |
 | 965 | [Hussain Abbas](https://github.com/Hussain7Abbas) <sub>&#64;Hussain7Abbas</sub> | **7** | 49 | <sub>Iraq - Baghdad</sub> |
-| 966 | [Ahmed Nadhim](https://github.com/AhmedNazem) <sub>&#64;AhmedNazem</sub> | **7** | 47 | <sub>Iraq-Anbar</sub> |
+| 966 | [Ahmed Nadhim](https://github.com/AhmedNazem) <sub>&#64;AhmedNazem</sub> | **7** | 48 | <sub>Iraq-Anbar</sub> |
 | 967 | [Mohammed Younis](https://github.com/MohammaedAlani) <sub>&#64;MohammaedAlani</sub> | **7** | 47 | <sub>Baghdad, Iraq</sub> |
 | 968 | [NVMe](https://github.com/HackSucks) <sub>&#64;HackSucks</sub> | **7** | 46 | <sub>Iraq</sub> |
 | 969 | [MahmoudArobie](https://github.com/M98abas) <sub>&#64;M98abas</sub> | **7** | 45 | <sub>Iraq</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,418 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 39 of 149 in round 2.
+- **Location discovery:** term 42 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -593,7 +593,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/KarmaCST"><img src="https://avatars.githubusercontent.com/u/43682761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarmaCST"><b>Karma Wangchuk</b></a><br><sub>&#64;KarmaCST · 21 followers</sub></td>
+<td><a href="https://github.com/KarmaCST"><img src="https://avatars.githubusercontent.com/u/43682761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarmaCST"><b>Karma Wangchuk</b></a><br><sub>&#64;KarmaCST · 22 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">45</td>
 <td align="right">0</td>

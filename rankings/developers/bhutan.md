@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/KarmaCST"><img src="https://avatars.githubusercontent.com/u/43682761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarmaCST"><b>Karma Wangchuk</b></a><br><sub>&#64;KarmaCST</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">8</td>
+<td><sub>Phuentsholing, Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/cybertronbaka"><img src="https://avatars.githubusercontent.com/u/28690280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybertronbaka"><b>Dorji Gyeltshen</b></a><br><sub>&#64;cybertronbaka</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">16</td>
 <td><sub>Thimphu, Bhutan</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/KarmaCST"><img src="https://avatars.githubusercontent.com/u/43682761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarmaCST"><b>Karma Wangchuk</b></a><br><sub>&#64;KarmaCST</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">8</td>
-<td><sub>Phuentsholing, Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -747,22 +747,22 @@
 | 113 | [Jigme Tenzin Chogyel](https://github.com/JigmeTenzinChogyel) <sub>&#64;JigmeTenzinChogyel</sub> | **4** | 26 | <sub>Thimphu, Bhutan</sub> |
 | 114 | [Thukten Dendup](https://github.com/thukten) <sub>&#64;thukten</sub> | **4** | 25 | <sub>Thimphu</sub> |
 | 115 | [Jigme Phuntsho Wangyel](https://github.com/JigmePwangyel) <sub>&#64;JigmePwangyel</sub> | **4** | 22 | <sub>Bhutan</sub> |
-| 116 | [Choedra Gyamtsho](https://github.com/Choedra) <sub>&#64;Choedra</sub> | **4** | 18 | <sub>Chubachu, Thimphu</sub> |
-| 117 | [Dorji Tshering](https://github.com/dorji-tshering) <sub>&#64;dorji-tshering</sub> | **4** | 17 | <sub>Thimphu, Bhutan</sub> |
-| 118 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **4** | 14 | <sub>Thimphu, Bhutan</sub> |
-| 119 | [Sonam Wangchuk](https://github.com/SonamWangchuk77jr) <sub>&#64;SonamWangchuk77jr</sub> | **4** | 9 | <sub>Thimphu</sub> |
-| 120 | [Budha Kumar Rai](https://github.com/Buddhaa97) <sub>&#64;Buddhaa97</sub> | **4** | 8 | <sub>Bhutan</sub> |
-| 121 | [B+DeePee](https://github.com/DorjiPhuntsho) <sub>&#64;DorjiPhuntsho</sub> | **4** | 8 | <sub>Bhutan</sub> |
-| 122 | [Singye Dorji](https://github.com/singye3) <sub>&#64;singye3</sub> | **4** | 8 | <sub>Thimphu, Bhutan</sub> |
-| 123 | [Ngawang Dorji](https://github.com/NovaIsCoding) <sub>&#64;NovaIsCoding</sub> | **4** | 7 | <sub>Thimphu, Bhutan</sub> |
-| 124 | [Dawa Tshering](https://github.com/DawaT) <sub>&#64;DawaT</sub> | **4** | 4 | <sub>Thimphu, Bhutan</sub> |
-| 125 | [PemaNamgay](https://github.com/PemaNam) <sub>&#64;PemaNam</sub> | **4** | 2 | <sub>Thimphu, Bhutan</sub> |
-| 126 | [Karma Chhoning Pelmo](https://github.com/karmaPelmo) <sub>&#64;karmaPelmo</sub> | **4** | 1 | <sub>Thimphu</sub> |
-| 127 | [Deki Yangzom](https://github.com/dkey17) <sub>&#64;dkey17</sub> | **4** | 0 | <sub>Bhutan</sub> |
-| 128 | [Tandin Phuntsho](https://github.com/Taphu-github) <sub>&#64;Taphu-github</sub> | **3** | 42 | <sub>Bhutan, Thimphu</sub> |
-| 129 | [Pema](https://github.com/Pemacoder) <sub>&#64;Pemacoder</sub> | **3** | 22 | <sub>Thimphu, Bhutan</sub> |
-| 130 | [Suraj Sunar](https://github.com/SurajSunar) <sub>&#64;SurajSunar</sub> | **3** | 22 | <sub>Thimphu, Bhutan</sub> |
-| 131 | [Govinda Ghimeray](https://github.com/govindaghr) <sub>&#64;govindaghr</sub> | **3** | 20 | <sub>Bhutan</sub> |
+| 116 | [Govinda Ghimeray](https://github.com/govindaghr) <sub>&#64;govindaghr</sub> | **4** | 20 | <sub>Bhutan</sub> |
+| 117 | [Choedra Gyamtsho](https://github.com/Choedra) <sub>&#64;Choedra</sub> | **4** | 18 | <sub>Chubachu, Thimphu</sub> |
+| 118 | [Dorji Tshering](https://github.com/dorji-tshering) <sub>&#64;dorji-tshering</sub> | **4** | 17 | <sub>Thimphu, Bhutan</sub> |
+| 119 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **4** | 14 | <sub>Thimphu, Bhutan</sub> |
+| 120 | [Sonam Wangchuk](https://github.com/SonamWangchuk77jr) <sub>&#64;SonamWangchuk77jr</sub> | **4** | 9 | <sub>Thimphu</sub> |
+| 121 | [Budha Kumar Rai](https://github.com/Buddhaa97) <sub>&#64;Buddhaa97</sub> | **4** | 8 | <sub>Bhutan</sub> |
+| 122 | [B+DeePee](https://github.com/DorjiPhuntsho) <sub>&#64;DorjiPhuntsho</sub> | **4** | 8 | <sub>Bhutan</sub> |
+| 123 | [Singye Dorji](https://github.com/singye3) <sub>&#64;singye3</sub> | **4** | 8 | <sub>Thimphu, Bhutan</sub> |
+| 124 | [Ngawang Dorji](https://github.com/NovaIsCoding) <sub>&#64;NovaIsCoding</sub> | **4** | 7 | <sub>Thimphu, Bhutan</sub> |
+| 125 | [Dawa Tshering](https://github.com/DawaT) <sub>&#64;DawaT</sub> | **4** | 4 | <sub>Thimphu, Bhutan</sub> |
+| 126 | [PemaNamgay](https://github.com/PemaNam) <sub>&#64;PemaNam</sub> | **4** | 2 | <sub>Thimphu, Bhutan</sub> |
+| 127 | [Karma Chhoning Pelmo](https://github.com/karmaPelmo) <sub>&#64;karmaPelmo</sub> | **4** | 1 | <sub>Thimphu</sub> |
+| 128 | [Deki Yangzom](https://github.com/dkey17) <sub>&#64;dkey17</sub> | **4** | 0 | <sub>Bhutan</sub> |
+| 129 | [Tandin Phuntsho](https://github.com/Taphu-github) <sub>&#64;Taphu-github</sub> | **3** | 42 | <sub>Bhutan, Thimphu</sub> |
+| 130 | [Pema](https://github.com/Pemacoder) <sub>&#64;Pemacoder</sub> | **3** | 22 | <sub>Thimphu, Bhutan</sub> |
+| 131 | [Suraj Sunar](https://github.com/SurajSunar) <sub>&#64;SurajSunar</sub> | **3** | 22 | <sub>Thimphu, Bhutan</sub> |
 | 132 | [Kencho Wangdi](https://github.com/Aekaay123) <sub>&#64;Aekaay123</sub> | **3** | 17 | <sub>Thimphu</sub> |
 | 133 | [Ravi Giri](https://github.com/Ravigiri2022) <sub>&#64;Ravigiri2022</sub> | **3** | 16 | <sub>Bhutan</sub> |
 | 134 | [Budhi Man Gurung](https://github.com/budhi2698) <sub>&#64;budhi2698</sub> | **3** | 15 | <sub>Thimphu, Bhutan</sub> |
@@ -1458,7 +1458,7 @@
 | :-- | --: | :-- | :-- |
 | Thimphu | 342 | ████████ | #1 <a href="https://github.com/kinleyrabgay">&#64;kinleyrabgay</a> |
 | Thimphu Bhutan | 28 | ▋ | #5 <a href="https://github.com/jigmeloday">&#64;jigmeloday</a> |
-| Phuentsholing | 9 | ▎ | #21 <a href="https://github.com/KarmaCST">&#64;KarmaCST</a> |
+| Phuentsholing | 9 | ▎ | #20 <a href="https://github.com/KarmaCST">&#64;KarmaCST</a> |
 | Mongar | 9 | ▎ | #112 <a href="https://github.com/naryeen">&#64;naryeen</a> |
 | Babesa | 8 | ▏ | #23 <a href="https://github.com/sonamtaa">&#64;sonamtaa</a> |
 | Phuntsholing | 8 | ▏ | #141 <a href="https://github.com/pemanamgay710">&#64;pemanamgay710</a> |

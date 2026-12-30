@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>228</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;109k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>228</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;110k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
 
 </div>
 
@@ -188,6 +188,15 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/manustik"><img src="https://avatars.githubusercontent.com/u/129407032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manustik"><b>ManuStik</b></a><br><sub>&#64;manustik · 4 followers</sub></td>
+<td align="right"><b>642</b></td>
+<td align="right">482</td>
+<td align="right">121</td>
+<td align="right">5</td>
+<td align="right">19</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/trebormc"><img src="https://avatars.githubusercontent.com/u/3789323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trebormc"><b>Robert Menetray</b></a><br><sub>&#64;trebormc · 13 followers</sub></td>
 <td align="right"><b>592</b></td>
 <td align="right">577</td>
@@ -196,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/imnotquasar"><img src="https://avatars.githubusercontent.com/u/91174081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imnotquasar"><b>ImNotQuasar</b></a><br><sub>&#64;imnotquasar · 108 followers</sub></td>
 <td align="right"><b>578</b></td>
 <td align="right">573</td>
@@ -205,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/ntncstr"><img src="https://avatars.githubusercontent.com/u/117723118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntncstr"><b>Toni Castro</b></a><br><sub>&#64;ntncstr · 0 followers</sub></td>
 <td align="right"><b>569</b></td>
 <td align="right">471</td>
@@ -214,7 +223,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/insanerask77"><img src="https://avatars.githubusercontent.com/u/90782385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/insanerask77"><b>Rafa Madolell Vargas</b></a><br><sub>&#64;insanerask77 · 5 followers</sub></td>
 <td align="right"><b>507</b></td>
 <td align="right">372</td>
@@ -223,22 +232,13 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/AdriaCarrera"><img src="https://avatars.githubusercontent.com/u/23333654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdriaCarrera"><b>Adrià Carrera</b></a><br><sub>&#64;AdriaCarrera · 27 followers</sub></td>
 <td align="right"><b>492</b></td>
 <td align="right">310</td>
 <td align="right">62</td>
 <td align="right">118</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/manustik"><img src="https://avatars.githubusercontent.com/u/129407032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manustik"><b>ManuStik</b></a><br><sub>&#64;manustik · 3 followers</sub></td>
-<td align="right"><b>489</b></td>
-<td align="right">419</td>
-<td align="right">45</td>
-<td align="right">4</td>
-<td align="right">13</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -1093,7 +1093,7 @@
 | 🥇 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **387** | #8 |
 | 🥈 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **311** | #12 |
 | 🥉 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **191** | #3 |
-| 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **118** | #23 |
+| 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **118** | #24 |
 | 5 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #42 |
 | 6 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **32** | #30 |
 | 7 | [Mykola Marzhan](https://github.com/delgod) <sub>&#64;delgod</sub> | **31** | #53 |
@@ -1116,8 +1116,8 @@
 | 6 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **44** | #4 |
 | 7 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **41** | #8 |
 | 8 | [Eric Risco de la Torre](https://github.com/ericrisco) <sub>&#64;ericrisco</sub> | **24** | #1 |
-| 9 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #14 |
-| 10 | [ManuStik](https://github.com/manustik) <sub>&#64;manustik</sub> | **13** | #24 |
+| 9 | [ManuStik](https://github.com/manustik) <sub>&#64;manustik</sub> | **19** | #19 |
+| 10 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #14 |
 
 </details>
 

@@ -661,23 +661,23 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/marsidev"><img src="https://avatars.githubusercontent.com/u/56328053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marsidev"><b>Luis Marsiglia</b></a><br><sub>&#64;marsidev</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">63</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/ShonnyAIO"><img src="https://avatars.githubusercontent.com/u/59207255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShonnyAIO"><b>Jonathan Torres</b></a><br><sub>&#64;ShonnyAIO</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">226</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/zerontec"><img src="https://avatars.githubusercontent.com/u/10091991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zerontec"><b>Leoberto Zeron</b></a><br><sub>&#64;zerontec</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">140</td>
+<td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/marsidev"><img src="https://avatars.githubusercontent.com/u/56328053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marsidev"><b>Luis Marsiglia</b></a><br><sub>&#64;marsidev</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">63</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
@@ -1214,7 +1214,7 @@
 | 564 | [Brayan Durán](https://github.com/brayanduranvelasquez) <sub>&#64;brayanduranvelasquez</sub> | **17** | 46 | <sub>Venezuela</sub> |
 | 565 | [Luis Rosal](https://github.com/takove) <sub>&#64;takove</sub> | **17** | 42 | <sub>Venezuela</sub> |
 | 566 | [Rafael Romero](https://github.com/Rafajrg21) <sub>&#64;Rafajrg21</sub> | **17** | 40 | <sub>Zulia, Venezuela</sub> |
-| 567 | [cdbullones](https://github.com/cdbullones) <sub>&#64;cdbullones</sub> | **17** | 36 | <sub>Barquisimeto, Venezuela</sub> |
+| 567 | [cdbullones](https://github.com/cdbullones) <sub>&#64;cdbullones</sub> | **17** | 37 | <sub>Barquisimeto, Venezuela</sub> |
 | 568 | [Jorge Chiquín Valderrama](https://github.com/JChiquin) <sub>&#64;JChiquin</sub> | **17** | 33 | <sub>Venezuela</sub> |
 | 569 | [David Marin](https://github.com/davidmarindev) <sub>&#64;davidmarindev</sub> | **17** | 31 | <sub>Falcón, Venezuela</sub> |
 | 570 | [Ivans](https://github.com/Ivans51) <sub>&#64;Ivans51</sub> | **17** | 30 | <sub>Venezuela</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,343 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,341 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 8 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

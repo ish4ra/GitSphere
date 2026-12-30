@@ -1024,8 +1024,8 @@
 | 382 | [Saer Ben Cheikh Senghor](https://github.com/bencheikh00) <sub>&#64;bencheikh00</sub> | **11** | 18 | <sub>Dakar / Sénégal</sub> |
 | 383 | [Gaoussou Camara](https://github.com/gaoussoucamara) <sub>&#64;gaoussoucamara</sub> | **11** | 18 | <sub>Thies</sub> |
 | 384 | [Youssoupha Ndiaye](https://github.com/SeydinaYoussouf) <sub>&#64;SeydinaYoussouf</sub> | **11** | 16 | <sub>Dakar/Senegal</sub> |
-| 385 | [Malik](https://github.com/malik-devops) <sub>&#64;malik-devops</sub> | **11** | 15 | <sub>Dakar</sub> |
-| 386 | [Magatte Diallo](https://github.com/devmagatte) <sub>&#64;devmagatte</sub> | **11** | 13 | <sub>Saint-louis Senegal</sub> |
+| 385 | [Magatte Diallo](https://github.com/devmagatte) <sub>&#64;devmagatte</sub> | **11** | 13 | <sub>Saint-louis Senegal</sub> |
+| 386 | [Malik](https://github.com/malik-devops) <sub>&#64;malik-devops</sub> | **11** | 10 | <sub>Dakar</sub> |
 | 387 | [Othman](https://github.com/devProgOussou) <sub>&#64;devProgOussou</sub> | **11** | 4 | <sub>Dakar / Senegal</sub> |
 | 388 | [Gana FAYE](https://github.com/ganafaye) <sub>&#64;ganafaye</sub> | **10** | 202 | <sub>Dakar , Rufisque</sub> |
 | 389 | [Lamine Gaye](https://github.com/gaye-lamine) <sub>&#64;gaye-lamine</sub> | **10** | 142 | <sub>senegal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,709 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,708 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -143,6 +143,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/devalade"><img src="https://avatars.githubusercontent.com/u/74435372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devalade"><b>Alade YESSOUFOU</b></a><br><sub>&#64;devalade · 100 followers</sub></td>
+<td align="right"><b>1,502</b></td>
+<td align="right">1,388</td>
+<td align="right">18</td>
+<td align="right">2</td>
+<td align="right">41</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/1i0ne1"><img src="https://avatars.githubusercontent.com/u/71542962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1i0ne1"><b>Lionel SISSO</b></a><br><sub>&#64;1i0ne1 · 48 followers</sub></td>
 <td align="right"><b>1,471</b></td>
 <td align="right">1,295</td>
@@ -151,7 +160,7 @@
 <td align="right">125</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/michael-on-code"><img src="https://avatars.githubusercontent.com/u/56184694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michael-on-code"><b>ANIMASHAUN Michael</b></a><br><sub>&#64;michael-on-code · 4 followers</sub></td>
 <td align="right"><b>1,470</b></td>
 <td align="right">1,119</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/nnoah29"><img src="https://avatars.githubusercontent.com/u/146475827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nnoah29"><b>Noah TOFFA</b></a><br><sub>&#64;nnoah29 · 6 followers</sub></td>
 <td align="right"><b>1,427</b></td>
 <td align="right">1,375</td>
@@ -169,7 +178,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/silassare"><img src="https://avatars.githubusercontent.com/u/19519023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silassare"><b>Emile Silas Sare</b></a><br><sub>&#64;silassare · 7 followers</sub></td>
 <td align="right"><b>1,410</b></td>
 <td align="right">1,410</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Tryboy869"><img src="https://avatars.githubusercontent.com/u/202674434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tryboy869"><b>Abdoul Anzize Daouda</b></a><br><sub>&#64;Tryboy869 · 8 followers</sub></td>
 <td align="right"><b>1,376</b></td>
 <td align="right">1,273</td>
@@ -187,19 +196,10 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">19</td>
-<td><a href="https://github.com/devalade"><img src="https://avatars.githubusercontent.com/u/74435372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devalade"><b>Alade YESSOUFOU</b></a><br><sub>&#64;devalade · 100 followers</sub></td>
-<td align="right"><b>1,212</b></td>
-<td align="right">1,100</td>
-<td align="right">18</td>
-<td align="right">2</td>
-<td align="right">41</td>
-</tr>
-<tr>
 <td align="right">20</td>
 <td><a href="https://github.com/SamuelSgn25"><img src="https://avatars.githubusercontent.com/u/207525062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamuelSgn25"><b>Samuel SOGLOHOUN</b></a><br><sub>&#64;SamuelSgn25 · 9 followers</sub></td>
-<td align="right"><b>1,183</b></td>
-<td align="right">1,142</td>
+<td align="right"><b>1,173</b></td>
+<td align="right">1,132</td>
 <td align="right">30</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1871,7 +1871,7 @@
 | 🥇 | [Enagnon Ulrich Gislain Segla](https://github.com/malcomx2022) <sub>&#64;malcomx2022</sub> | **1,611** | #6 |
 | 🥈 | [Hippo](https://github.com/Buta-ta) <sub>&#64;Buta-ta</sub> | **988** | #4 |
 | 🥉 | [Ronaldo Awademe](https://github.com/Ronaldo-F-dev) <sub>&#64;Ronaldo-F-dev</sub> | **292** | #3 |
-| 4 | [ANIMASHAUN Michael](https://github.com/michael-on-code) <sub>&#64;michael-on-code</sub> | **262** | #15 |
+| 4 | [ANIMASHAUN Michael](https://github.com/michael-on-code) <sub>&#64;michael-on-code</sub> | **262** | #16 |
 | 5 | [Amadou IBRAHIM](https://github.com/tigamadou) <sub>&#64;tigamadou</sub> | **261** | #9 |
 | 6 | [Octave BAHOUN-HOUTOUKPE](https://github.com/octavebahoun) <sub>&#64;octavebahoun</sub> | **235** | #8 |
 | 7 | [Raphael Avocegamou](https://github.com/Raphjacksun7) <sub>&#64;Raphjacksun7</sub> | **199** | #72 |
@@ -1888,7 +1888,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Amadou IBRAHIM](https://github.com/tigamadou) <sub>&#64;tigamadou</sub> | **224** | #9 |
 | 🥈 | [LucidForge Africa](https://github.com/lucidforge-dev) <sub>&#64;lucidforge-dev</sub> | **151** | #149 |
-| 🥉 | [ANIMASHAUN Michael](https://github.com/michael-on-code) <sub>&#64;michael-on-code</sub> | **89** | #15 |
+| 🥉 | [ANIMASHAUN Michael](https://github.com/michael-on-code) <sub>&#64;michael-on-code</sub> | **89** | #16 |
 | 4 | [Yoann yamd](https://github.com/yamdev07) <sub>&#64;yamdev07</sub> | **37** | #12 |
 | 5 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **19** | #21 |
 | 6 | [bocovo](https://github.com/BOCOVO) <sub>&#64;BOCOVO</sub> | **17** | #645 |
@@ -1907,7 +1907,7 @@
 | 🥇 | [Amadou IBRAHIM](https://github.com/tigamadou) <sub>&#64;tigamadou</sub> | **288** | #9 |
 | 🥈 | [DOSSEH Shalom](https://github.com/AnalyticAce) <sub>&#64;AnalyticAce</sub> | **195** | #111 |
 | 🥉 | [Arès GNIMAGNON](https://github.com/AresGn) <sub>&#64;AresGn</sub> | **167** | #91 |
-| 4 | [Lionel SISSO](https://github.com/1i0ne1) <sub>&#64;1i0ne1</sub> | **125** | #14 |
+| 4 | [Lionel SISSO](https://github.com/1i0ne1) <sub>&#64;1i0ne1</sub> | **125** | #15 |
 | 5 | [Mangabo Kolawole](https://github.com/koladev32) <sub>&#64;koladev32</sub> | **112** | #41 |
 | 6 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **109** | #21 |
 | 7 | [Godwin Meshach Goma GBEWEZOUN](https://github.com/meschack) <sub>&#64;meschack</sub> | **103** | #59 |

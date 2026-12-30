@@ -54,10 +54,10 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/snorkpete"><img src="https://avatars.githubusercontent.com/u/1041493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snorkpete"><b>Kion Stephen</b></a><br><sub>&#64;snorkpete · 4 followers</sub></td>
-<td align="right"><b>1,527</b></td>
-<td align="right">1,505</td>
-<td align="right">15</td>
-<td align="right">4</td>
+<td align="right"><b>1,595</b></td>
+<td align="right">1,537</td>
+<td align="right">43</td>
+<td align="right">12</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -1185,8 +1185,8 @@
 | 6 | [Somi](https://github.com/Somi-Project) <sub>&#64;Somi-Project</sub> | **90** | #23 |
 | 7 | [Anthony A.S Baptiste](https://github.com/AnthonyASBaptiste) <sub>&#64;AnthonyASBaptiste</sub> | **85** | #21 |
 | 8 | [TrinTech](https://github.com/trintechdigitaldefense) <sub>&#64;trintechdigitaldefense</sub> | **76** | #3 |
-| 9 | [Michael Garcia](https://github.com/michael-garcia-95) <sub>&#64;michael-garcia-95</sub> | **40** | #55 |
-| 10 | [Sergio Mattei](https://github.com/matteing) <sub>&#64;matteing</sub> | **37** | #17 |
+| 9 | [Kion Stephen](https://github.com/snorkpete) <sub>&#64;snorkpete</sub> | **43** | #4 |
+| 10 | [Michael Garcia](https://github.com/michael-garcia-95) <sub>&#64;michael-garcia-95</sub> | **40** | #55 |
 
 </details>
 
@@ -1201,10 +1201,10 @@
 | 4 | [Liann Maicoo](https://github.com/LiannMaicoo) <sub>&#64;LiannMaicoo</sub> | **33** | #47 |
 | 5 | [Toni de la Fuente](https://github.com/toniblyx) <sub>&#64;toniblyx</sub> | **22** | #87 |
 | 6 | [アレクシス ジョサイア](https://github.com/JOSIAHTHEPROGRAMMER) <sub>&#64;JOSIAHTHEPROGRAMMER</sub> | **20** | #8 |
-| 7 | [Marcus Sanatan](https://github.com/msanatan) <sub>&#64;msanatan</sub> | **12** | #25 |
-| 8 | [Nicholas Grimes](https://github.com/0xNick404) <sub>&#64;0xNick404</sub> | **7** | #51 |
-| 9 | [Arnold Chand](https://github.com/creativenull) <sub>&#64;creativenull</sub> | **5** | #11 |
-| 10 | [Marcus Rodriguez](https://github.com/mrodriguez20020-tech) <sub>&#64;mrodriguez20020-tech</sub> | **5** | #112 |
+| 7 | [Kion Stephen](https://github.com/snorkpete) <sub>&#64;snorkpete</sub> | **12** | #4 |
+| 8 | [Marcus Sanatan](https://github.com/msanatan) <sub>&#64;msanatan</sub> | **12** | #25 |
+| 9 | [Nicholas Grimes](https://github.com/0xNick404) <sub>&#64;0xNick404</sub> | **7** | #51 |
+| 10 | [Arnold Chand](https://github.com/creativenull) <sub>&#64;creativenull</sub> | **5** | #11 |
 
 </details>
 

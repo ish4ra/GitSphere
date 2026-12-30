@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/michelson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michelson/dante2"><b>michelson/dante2</b></a> <sub>archived</sub><br><sub>A complete rewrite of dante editor in draft-js</sub></td>
-<td align="right"><b>907</b></td>
+<td align="right"><b>906</b></td>
 <td align="right">113</td>
 <td>JavaScript</td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/z411.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z411/trackma"><b>z411/trackma</b></a><br><sub>Open multi-site list manager for Unix-like systems. (ex-wMAL)</sub></td>
-<td align="right"><b>892</b></td>
+<td align="right"><b>893</b></td>
 <td align="right">93</td>
 <td>Python</td>
 </tr>
@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/EFTEC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EFTEC/BladeOne"><b>EFTEC/BladeOne</b></a><br><sub>The standalone version Blade Template Engine without Laravel in a single php file and without dependencies</sub></td>
-<td align="right"><b>831</b></td>
-<td align="right">126</td>
+<td align="right"><b>832</b></td>
+<td align="right">127</td>
 <td>PHP</td>
 </tr>
 <tr>

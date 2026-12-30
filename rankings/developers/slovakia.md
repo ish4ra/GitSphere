@@ -810,9 +810,9 @@
 | 176 | [FiMo&#95;IT](https://github.com/FilipMojto) <sub>&#64;FilipMojto</sub> | **50** | 27 | <sub>Slovakia, Bratislava</sub> |
 | 177 | [Tomas Pytel](https://github.com/Pytlicek) <sub>&#64;Pytlicek</sub> | **50** | 26 | <sub>Slovakia/Bratislava</sub> |
 | 178 | [Miňo Martiniak](https://github.com/Burgyn) <sub>&#64;Burgyn</sub> | **49** | 112 | <sub>Žilina, Slovakia</sub> |
-| 179 | [Peter Švec](https://github.com/petersvec) <sub>&#64;petersvec</sub> | **49** | 9 | <sub>Bratislava</sub> |
-| 180 | [IXpoarv2v](https://github.com/IXpoarv2v) <sub>&#64;IXpoarv2v</sub> | **49** | 2 | <sub>Bratislava</sub> |
-| 181 | [Michal Svrček](https://github.com/svrcekmichal) <sub>&#64;svrcekmichal</sub> | **48** | 29 | <sub>Bratislava, Slovakia</sub> |
+| 179 | [Michal Svrček](https://github.com/svrcekmichal) <sub>&#64;svrcekmichal</sub> | **49** | 29 | <sub>Bratislava, Slovakia</sub> |
+| 180 | [Peter Švec](https://github.com/petersvec) <sub>&#64;petersvec</sub> | **49** | 9 | <sub>Bratislava</sub> |
+| 181 | [IXpoarv2v](https://github.com/IXpoarv2v) <sub>&#64;IXpoarv2v</sub> | **49** | 2 | <sub>Bratislava</sub> |
 | 182 | [Šimon Krajňák](https://github.com/RandomTypek) <sub>&#64;RandomTypek</sub> | **48** | 11 | <sub>Slovakia</sub> |
 | 183 | [Richard Fonfára](https://github.com/rischo32) <sub>&#64;rischo32</sub> | **48** | 3 | <sub>Slovakia</sub> |
 | 184 | [Sebastián Petrík](https://github.com/Plasmoxy) <sub>&#64;Plasmoxy</sub> | **47** | 79 | <sub>Bratislava, Slovakia</sub> |
@@ -1000,7 +1000,7 @@
 | 358 | [s3n0](https://github.com/s3n0) <sub>&#64;s3n0</sub> | **27** | 17 | <sub>Slovakia</sub> |
 | 359 | [trupici](https://github.com/trupici) <sub>&#64;trupici</sub> | **27** | 7 | <sub>Slovakia</sub> |
 | 360 | [Ahmed Al Hafoudh](https://github.com/alhafoudh) <sub>&#64;alhafoudh</sub> | **26** | 146 | <sub>Bratislava, Slovakia</sub> |
-| 361 | [Jozef Rebjak](https://github.com/jozefrebjak) <sub>&#64;jozefrebjak</sub> | **26** | 79 | <sub>Slovakia</sub> |
+| 361 | [Jozef Rebjak](https://github.com/jozefrebjak) <sub>&#64;jozefrebjak</sub> | **26** | 80 | <sub>Slovakia</sub> |
 | 362 | [Tony Tkáčik](https://github.com/tonydamage) <sub>&#64;tonydamage</sub> | **26** | 78 | <sub>Bratislava, Slovakia</sub> |
 | 363 | [Michal Slovík](https://github.com/Mishco) <sub>&#64;Mishco</sub> | **26** | 77 | <sub>Slovakia</sub> |
 | 364 | [Radovan Šmitala](https://github.com/radeno) <sub>&#64;radeno</sub> | **26** | 74 | <sub>Slovakia</sub> |

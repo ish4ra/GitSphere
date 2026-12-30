@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/N1coc4colA"><img src="https://avatars.githubusercontent.com/u/50690360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1coc4colA"><b>N1coc4colA</b></a><br><sub>&#64;N1coc4colA · 20 followers</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">322</td>
-<td align="right">19</td>
+<td align="right"><b>331</b></td>
+<td align="right">307</td>
+<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/chinmayrelkar"><img src="https://avatars.githubusercontent.com/u/78363244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chinmayrelkar"><b>Chinmay Relkar</b></a><br><sub>&#64;chinmayrelkar · 26 followers</sub></td>
-<td align="right"><b>290</b></td>
-<td align="right">190</td>
+<td align="right"><b>291</b></td>
+<td align="right">191</td>
 <td align="right">71</td>
 <td align="right">15</td>
 <td align="right">5</td>

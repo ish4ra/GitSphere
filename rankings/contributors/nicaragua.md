@@ -467,6 +467,15 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/dnnyhr"><img src="https://avatars.githubusercontent.com/u/132188744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnnyhr"><b>Danilo Herrera</b></a><br><sub>&#64;dnnyhr · 1 followers</sub></td>
+<td align="right"><b>632</b></td>
+<td align="right">541</td>
+<td align="right">78</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/jp-zuniga"><img src="https://avatars.githubusercontent.com/u/175734080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jp-zuniga"><b>Joaquín Zúñiga</b></a><br><sub>&#64;jp-zuniga · 23 followers</sub></td>
 <td align="right"><b>619</b></td>
 <td align="right">604</td>
@@ -475,16 +484,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
-<td><a href="https://github.com/dnnyhr"><img src="https://avatars.githubusercontent.com/u/132188744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnnyhr"><b>Danilo Herrera</b></a><br><sub>&#64;dnnyhr · 1 followers</sub></td>
-<td align="right"><b>616</b></td>
-<td align="right">526</td>
-<td align="right">78</td>
+<td align="right">52</td>
+<td><a href="https://github.com/JosueMerlos"><img src="https://avatars.githubusercontent.com/u/8368669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JosueMerlos"><b>Josue Merlos</b></a><br><sub>&#64;JosueMerlos · 6 followers</sub></td>
+<td align="right"><b>618</b></td>
+<td align="right">534</td>
+<td align="right">67</td>
+<td align="right">15</td>
 <td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/katemyme"><img src="https://avatars.githubusercontent.com/u/210582207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katemyme"><b>Victor Mateo Alcocer Lopez</b></a><br><sub>&#64;katemyme · 8 followers</sub></td>
 <td align="right"><b>613</b></td>
 <td align="right">544</td>
@@ -493,21 +502,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/jpvalheim"><img src="https://avatars.githubusercontent.com/u/237775363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpvalheim"><b>Jack Pitman</b></a><br><sub>&#64;jpvalheim · 0 followers</sub></td>
 <td align="right"><b>596</b></td>
 <td align="right">320</td>
 <td align="right">268</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/JosueMerlos"><img src="https://avatars.githubusercontent.com/u/8368669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JosueMerlos"><b>Josue Merlos</b></a><br><sub>&#64;JosueMerlos · 6 followers</sub></td>
-<td align="right"><b>586</b></td>
-<td align="right">518</td>
-<td align="right">51</td>
-<td align="right">15</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -756,9 +756,9 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/enriquemdev"><img src="https://avatars.githubusercontent.com/u/113044555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enriquemdev"><b>Enrique Muñoz</b></a><br><sub>&#64;enriquemdev · 23 followers</sub></td>
-<td align="right"><b>421</b></td>
-<td align="right">406</td>
-<td align="right">7</td>
+<td align="right"><b>433</b></td>
+<td align="right">411</td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -1858,7 +1858,7 @@
 | 5 | [Ezone](https://github.com/ErvingMiranda) <sub>&#64;ErvingMiranda</sub> | **311** | #11 |
 | 6 | [Alfonso Emilio Gomez Selva](https://github.com/victorstein) <sub>&#64;victorstein</sub> | **298** | #24 |
 | 7 | [William Moreno](https://github.com/williamjmorenor) <sub>&#64;williamjmorenor</sub> | **295** | #1 |
-| 8 | [Jack Pitman](https://github.com/jpvalheim) <sub>&#64;jpvalheim</sub> | **268** | #53 |
+| 8 | [Jack Pitman](https://github.com/jpvalheim) <sub>&#64;jpvalheim</sub> | **268** | #54 |
 | 9 | [Manuel Duarte 🌋](https://github.com/donmanueldev) <sub>&#64;donmanueldev</sub> | **217** | #23 |
 | 10 | [Patrick Solis](https://github.com/Patrick-beep-ui) <sub>&#64;Patrick-beep-ui</sub> | **196** | #14 |
 

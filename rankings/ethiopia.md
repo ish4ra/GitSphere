@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Story-App-UI"><b>devefy/Flutter-Story-App-UI</b></a></td>
 <td align="right"><b>952</b></td>
-<td align="right">318</td>
+<td align="right">317</td>
 <td>Dart</td>
 </tr>
 <tr>

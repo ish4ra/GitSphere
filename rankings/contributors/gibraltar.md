@@ -377,15 +377,6 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/TechyTroublez"><img src="https://avatars.githubusercontent.com/u/161016389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TechyTroublez"><b>Dean Hoile</b></a><br><sub>&#64;TechyTroublez · 0 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/Asadeduddin"><img src="https://avatars.githubusercontent.com/u/255888841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asadeduddin"><b>Asadeduddin</b></a><br><sub>&#64;Asadeduddin · 2 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
@@ -394,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Ahidlop"><img src="https://avatars.githubusercontent.com/u/145803894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahidlop"><b>Ahidlop</b></a><br><sub>&#64;Ahidlop · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -403,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/seo-saas-b2b"><img src="https://avatars.githubusercontent.com/u/258333426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seo-saas-b2b"><b>SEO SaaS B2B</b></a><br><sub>&#64;seo-saas-b2b · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -412,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/VladimirHumeniuk"><img src="https://avatars.githubusercontent.com/u/20288162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladimirHumeniuk"><b>vhmnk</b></a><br><sub>&#64;VladimirHumeniuk · 27 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -421,13 +412,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/NDC95"><img src="https://avatars.githubusercontent.com/u/52917875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NDC95"><b>Nicolas Bueno</b></a><br><sub>&#64;NDC95 · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/TechyTroublez"><img src="https://avatars.githubusercontent.com/u/161016389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TechyTroublez"><b>Dean Hoile</b></a><br><sub>&#64;TechyTroublez · 0 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">46</td>

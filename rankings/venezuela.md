@@ -60,13 +60,13 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/maxsteeel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxsteeel/nomount"><b>maxsteeel/nomount</b></a><br><sub>NoMount is a VFS (Virtual File System) path redirection framework for Android kernels.</sub></td>
-<td align="right"><b>898</b></td>
+<td align="right"><b>915</b></td>
 <td align="right">110</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/marsidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marsidev/react-turnstile"><b>marsidev/react-turnstile</b></a><br><sub>Cloudflare Turnstile integration for React.</sub></td>
+<td><img src="https://github.com/marsidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marsidev/react-turnstile"><b>marsidev/react-turnstile</b></a><br><sub>Zero-dependency Cloudflare Turnstile component for React 17/18/19, Next.js, TanStack Start, and SSR frameworks.</sub></td>
 <td align="right"><b>882</b></td>
 <td align="right">49</td>
 <td>TypeScript</td>
@@ -739,7 +739,7 @@
 | PHP | 8 | ████▋ | 1.5k | #9 <a href="https://github.com/Th3-822/rapidleech">Th3-822/rapidleech</a> |
 | C++ | 8 | ████▋ | 1.3k | #11 <a href="https://github.com/Mdx2025/prisma-render">Mdx2025/prisma-render</a> |
 | JavaScript | 7 | ████ | 994 | #20 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
-| C | 5 | ██▉ | 1.5k | #6 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
+| C | 5 | ██▉ | 1.6k | #6 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
 | Shell | 5 | ██▉ | 550 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
 | Java | 5 | ██▉ | 480 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
 | Vue | 4 | ██▎ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |

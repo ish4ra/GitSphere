@@ -368,15 +368,6 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/jaydenzjaydot"><img src="https://avatars.githubusercontent.com/u/147808153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaydenzjaydot"><b>Thabo Zwane</b></a><br><sub>&#64;jaydenzjaydot · 0 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">31</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/siko13-bot"><img src="https://avatars.githubusercontent.com/u/79026954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siko13-bot"><b>202101251</b></a><br><sub>&#64;siko13-bot · 1 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">36</td>
@@ -385,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/NONTOKOZO337"><img src="https://avatars.githubusercontent.com/u/187771671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NONTOKOZO337"><b>NontoAnalytics</b></a><br><sub>&#64;NONTOKOZO337 · 0 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">31</td>
@@ -394,11 +385,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/lwandilendzingane2598-art"><img src="https://avatars.githubusercontent.com/u/324941062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lwandilendzingane2598-art"><b>Ndzingane Lwandile</b></a><br><sub>&#64;lwandilendzingane2598-art · 0 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">22</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/jaydenzjaydot"><img src="https://avatars.githubusercontent.com/u/147808153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaydenzjaydot"><b>Thabo Zwane</b></a><br><sub>&#64;jaydenzjaydot · 0 followers</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">23</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

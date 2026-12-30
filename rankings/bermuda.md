@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/brianerdelyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianerdelyi/ChessPGN"><b>brianerdelyi/ChessPGN</b></a><br><sub>Collection of select chess games in PGN format</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/live-js"><b>PirateTok/live-js</b></a><br><sub>TikTok Live WebSocket connector for JavaScript — real-time chat, gifts, likes, viewer events. No API keys required.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><img src="https://github.com/brianerdelyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianerdelyi/ChessPGN"><b>brianerdelyi/ChessPGN</b></a><br><sub>Collection of select chess games in PGN format</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">4</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -647,66 +647,66 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/djrarky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djrarky/netbird-unifi"><b>djrarky/netbird-unifi</b></a><br><sub>Run NetBird on your UniFi OS device</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/object_protocol"><b>raggi/object&#95;protocol</b></a><br><sub>An Object Protocol for ruby.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/stunnel_generator"><b>raggi/stunnel&#95;generator</b></a><br><sub>A minimal but handy generator for configuring basic stunnel networks</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/yahoo_upcoming"><b>raggi/yahoo&#95;upcoming</b></a><br><sub>A ruby interface for the Yahoo Upcoming API</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/vim-color-raggi"><b>raggi/vim-color-raggi</b></a><br><sub>A lightweight white background grayscale theme with bold keywords. Good in the sun.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/amypeniston.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amypeniston/data-science-toolbox"><b>amypeniston/data-science-toolbox</b></a><br><sub>Data science Python notebooks: Machine Learning (Scikit-Learn), Deep learning (Keras, TensorFlow), big data (Spark), da…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Pear1y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pear1y/JNDIExploit"><b>Pear1y/JNDIExploit</b></a><br><sub>Optimization of feihong-cs/JNDIExploit project.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/2048li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2048li/AboutTrustZone"><b>2048li/AboutTrustZone</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/AddinX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AddinX/AddinX.WPF"><b>AddinX/AddinX.WPF</b></a><br><sub>WPF helper method to ease the usage of WPF with Excel-DNA</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/djrarky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djrarky/netbird-unifi"><b>djrarky/netbird-unifi</b></a><br><sub>Run NetBird on your UniFi OS device</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -752,8 +752,8 @@
 | Squirrel | 1 | ▋ | 80 | #18 <a href="https://github.com/Tsuey/L4D2-Community-Update">Tsuey/L4D2-Community-Update</a> |
 | Swift | 1 | ▋ | 40 | #32 <a href="https://github.com/gabriel-jones/iOS-Animated-Waveform-in-Swift">gabriel-jones/iOS-Animated-Waveform-in-…</a> |
 | GLSL | 1 | ▋ | 19 | #49 <a href="https://github.com/littleblack111/dotfiles">littleblack111/dotfiles</a> |
-| Jupyter Notebook | 1 | ▋ | 5 | #94 <a href="https://github.com/amypeniston/data-science-toolbox">amypeniston/data-science-toolbox</a> |
-| Vim Script | 1 | ▋ | 5 | #93 <a href="https://github.com/raggi/vim-color-raggi">raggi/vim-color-raggi</a> |
+| Jupyter Notebook | 1 | ▋ | 5 | #95 <a href="https://github.com/amypeniston/data-science-toolbox">amypeniston/data-science-toolbox</a> |
+| Vim Script | 1 | ▋ | 5 | #94 <a href="https://github.com/raggi/vim-color-raggi">raggi/vim-color-raggi</a> |
 
 </details>
 

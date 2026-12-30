@@ -980,14 +980,14 @@
 | 144 | [Zero](https://github.com/sustainable-state) <sub>&#64;sustainable-state</sub> | **29** | 26 | 0 | 0 | 0 |
 | 145 | [Azat Agamyradow](https://github.com/azathub) <sub>&#64;azathub</sub> | **29** | 23 | 0 | 0 | 0 |
 | 146 | [Bayram Jumayev](https://github.com/Bayram-Jm) <sub>&#64;Bayram-Jm</sub> | **28** | 27 | 0 | 0 | 0 |
-| 147 | [Dovran](https://github.com/Orazovdb) <sub>&#64;Orazovdb</sub> | **28** | 24 | 0 | 0 | 0 |
-| 148 | [Menli](https://github.com/menli02) <sub>&#64;menli02</sub> | **28** | 24 | 0 | 0 | 0 |
-| 149 | [Merdan Chariyarov](https://github.com/MerlinEmris) <sub>&#64;MerlinEmris</sub> | **28** | 23 | 0 | 0 | 0 |
-| 150 | [Atalov Myrat](https://github.com/CiaranDall) <sub>&#64;CiaranDall</sub> | **28** | 15 | 7 | 0 | 4 |
-| 151 | [Soltan](https://github.com/sultanrasulov) <sub>&#64;sultanrasulov</sub> | **27** | 26 | 0 | 0 | 0 |
-| 152 | [Aegon Targaryen](https://github.com/kurbanow09) <sub>&#64;kurbanow09</sub> | **27** | 26 | 0 | 0 | 0 |
-| 153 | [Suhrab Y](https://github.com/suhraby) <sub>&#64;suhraby</sub> | **27** | 24 | 0 | 0 | 0 |
-| 154 | [nurikGG](https://github.com/Nurikgg77) <sub>&#64;Nurikgg77</sub> | **27** | 24 | 0 | 0 | 0 |
+| 147 | [Menli](https://github.com/menli02) <sub>&#64;menli02</sub> | **28** | 24 | 0 | 0 | 0 |
+| 148 | [Merdan Chariyarov](https://github.com/MerlinEmris) <sub>&#64;MerlinEmris</sub> | **28** | 23 | 0 | 0 | 0 |
+| 149 | [Atalov Myrat](https://github.com/CiaranDall) <sub>&#64;CiaranDall</sub> | **28** | 15 | 7 | 0 | 4 |
+| 150 | [Soltan](https://github.com/sultanrasulov) <sub>&#64;sultanrasulov</sub> | **27** | 26 | 0 | 0 | 0 |
+| 151 | [Aegon Targaryen](https://github.com/kurbanow09) <sub>&#64;kurbanow09</sub> | **27** | 26 | 0 | 0 | 0 |
+| 152 | [Suhrab Y](https://github.com/suhraby) <sub>&#64;suhraby</sub> | **27** | 24 | 0 | 0 | 0 |
+| 153 | [nurikGG](https://github.com/Nurikgg77) <sub>&#64;Nurikgg77</sub> | **27** | 24 | 0 | 0 | 0 |
+| 154 | [Dovran](https://github.com/Orazovdb) <sub>&#64;Orazovdb</sub> | **27** | 23 | 0 | 0 | 0 |
 | 155 | [Doodle](https://github.com/Doodle287) <sub>&#64;Doodle287</sub> | **26** | 22 | 0 | 0 | 0 |
 | 156 | [Nurmuhammet Kurbanow](https://github.com/nurmuhammet-dev) <sub>&#64;nurmuhammet-dev</sub> | **26** | 21 | 0 | 0 | 0 |
 | 157 | [sapar](https://github.com/sapar2003) <sub>&#64;sapar2003</sub> | **26** | 11 | 14 | 0 | 0 |

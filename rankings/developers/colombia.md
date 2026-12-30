@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/jdvelasq"><img src="https://avatars.githubusercontent.com/u/8204100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdvelasq"><b>Juan David Velásquez-Henao</b></a><br><sub>&#64;jdvelasq</sub></td>
-<td align="right"><b>541</b></td>
+<td align="right"><b>542</b></td>
 <td align="right">142</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
@@ -1046,14 +1046,14 @@
 | 404 | [Andres Rojas](https://github.com/Rojas-Andres) <sub>&#64;Rojas-Andres</sub> | **79** | 88 | <sub>Colombia</sub> |
 | 405 | [LeoRamirez](https://github.com/LeoRToro) <sub>&#64;LeoRToro</sub> | **79** | 15 | <sub>Pereira, Colombia</sub> |
 | 406 | [Steven Medina](https://github.com/StevenMedina) <sub>&#64;StevenMedina</sub> | **79** | 12 | <sub>Bogotá, Colombia</sub> |
-| 407 | [S3TO](https://github.com/setohe0909) <sub>&#64;setohe0909</sub> | **78** | 151 | <sub>Colombia</sub> |
-| 408 | [Jarrison Cano](https://github.com/jarrisondev) <sub>&#64;jarrisondev</sub> | **78** | 62 | <sub>Medellín, Colombia</sub> |
-| 409 | [HardSt](https://github.com/hardstonepaul) <sub>&#64;hardstonepaul</sub> | **78** | 52 | <sub>Bogota - Colombia</sub> |
-| 410 | [Genevieve L&#39;Esperance](https://github.com/genevieve) <sub>&#64;genevieve</sub> | **78** | 44 | <sub>Cali</sub> |
-| 411 | [Natalia Vera Duran](https://github.com/Naveduran) <sub>&#64;Naveduran</sub> | **78** | 37 | <sub>Colombia</sub> |
-| 412 | [Rafael Laverde](https://github.com/rlaverde) <sub>&#64;rlaverde</sub> | **78** | 33 | <sub>Colombia</sub> |
-| 413 | [Aldair Luis De Hoyos Teran](https://github.com/dehoyos9804) <sub>&#64;dehoyos9804</sub> | **78** | 21 | <sub>Sincelejo, Tuchin, Colombia</sub> |
-| 414 | [Santiago Ramirez Gonzalez](https://github.com/Santiagorg10) <sub>&#64;Santiagorg10</sub> | **78** | 8 | <sub>Colombia</sub> |
+| 407 | [Jarrison Cano](https://github.com/jarrisondev) <sub>&#64;jarrisondev</sub> | **78** | 62 | <sub>Medellín, Colombia</sub> |
+| 408 | [HardSt](https://github.com/hardstonepaul) <sub>&#64;hardstonepaul</sub> | **78** | 52 | <sub>Bogota - Colombia</sub> |
+| 409 | [Genevieve L&#39;Esperance](https://github.com/genevieve) <sub>&#64;genevieve</sub> | **78** | 44 | <sub>Cali</sub> |
+| 410 | [Natalia Vera Duran](https://github.com/Naveduran) <sub>&#64;Naveduran</sub> | **78** | 37 | <sub>Colombia</sub> |
+| 411 | [Rafael Laverde](https://github.com/rlaverde) <sub>&#64;rlaverde</sub> | **78** | 33 | <sub>Colombia</sub> |
+| 412 | [Aldair Luis De Hoyos Teran](https://github.com/dehoyos9804) <sub>&#64;dehoyos9804</sub> | **78** | 21 | <sub>Sincelejo, Tuchin, Colombia</sub> |
+| 413 | [Santiago Ramirez Gonzalez](https://github.com/Santiagorg10) <sub>&#64;Santiagorg10</sub> | **78** | 8 | <sub>Colombia</sub> |
+| 414 | [S3TO](https://github.com/setohe0909) <sub>&#64;setohe0909</sub> | **77** | 151 | <sub>Colombia</sub> |
 | 415 | [Daniel](https://github.com/daniel-lxs) <sub>&#64;daniel-lxs</sub> | **77** | 63 | <sub>Colombia</sub> |
 | 416 | [Andrés Alin](https://github.com/aalin) <sub>&#64;aalin</sub> | **77** | 44 | <sub>Colombia</sub> |
 | 417 | [natagr23](https://github.com/natagr23) <sub>&#64;natagr23</sub> | **77** | 23 | <sub>Bogotá, Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Notes"><b>SimpleMobileTools/Simple-Notes</b></a><br><sub>A simple textfield for adding quick notes without ads.</sub></td>
-<td align="right"><b>873</b></td>
+<td align="right"><b>872</b></td>
 <td align="right">283</td>
 <td>Kotlin</td>
 </tr>
@@ -249,8 +249,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/slatinsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slatinsky/DiscordChatExporter-frontend"><b>slatinsky/DiscordChatExporter-frontend</b></a><br><sub>Browse json files exported by Tyrrrz/DiscordChatExporter in familiar discord like user interface</sub></td>
-<td align="right"><b>848</b></td>
-<td align="right">48</td>
+<td align="right"><b>850</b></td>
+<td align="right">49</td>
 <td>TypeScript</td>
 </tr>
 <tr>

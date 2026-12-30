@@ -1083,8 +1083,8 @@
 | 441 | [Kaung Htet San](https://github.com/Kk150518) <sub>&#64;Kk150518</sub> | **17** | 3 | <sub>Myanmar</sub> |
 | 442 | [Than Than Soe](https://github.com/thanthan-soe) <sub>&#64;thanthan-soe</sub> | **17** | 0 | <sub>Rakhine State</sub> |
 | 443 | [Nanda Kyaw Win](https://github.com/Nandakyawwin) <sub>&#64;Nandakyawwin</sub> | **16** | 100 | <sub>Myanmar</sub> |
-| 444 | [Wai Phyo Aung](https://github.com/bakiez) <sub>&#64;bakiez</sub> | **16** | 89 | <sub>Myanmar</sub> |
-| 445 | [KaungYarZar](https://github.com/kaungyarzar) <sub>&#64;kaungyarzar</sub> | **16** | 88 | <sub>Rangoon, Myanmar</sub> |
+| 444 | [KaungYarZar](https://github.com/kaungyarzar) <sub>&#64;kaungyarzar</sub> | **16** | 90 | <sub>Rangoon, Myanmar</sub> |
+| 445 | [Wai Phyo Aung](https://github.com/bakiez) <sub>&#64;bakiez</sub> | **16** | 89 | <sub>Myanmar</sub> |
 | 446 | [Aung Khant](https://github.com/aungkhantzaw777) <sub>&#64;aungkhantzaw777</sub> | **16** | 81 | <sub>Yangon</sub> |
 | 447 | [Joshua LM](https://github.com/larmaysee) <sub>&#64;larmaysee</sub> | **16** | 75 | <sub>Yangon</sub> |
 | 448 | [Etherio](https://github.com/etherio97) <sub>&#64;etherio97</sub> | **16** | 71 | <sub>Yangon, Myanmar (Burma)</sub> |
@@ -1687,8 +1687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,296 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 85 of 161 in round 1.
+- Organizations are excluded. 2,297 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 88 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

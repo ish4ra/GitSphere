@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T03:03:11.695Z",
 "terms": {"count":106,"fingerprint":"106:719e0fc9"},
-"termIndex": 18,
+"termIndex": 20,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Zarqa","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-30T07:56:17.182Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":493,"pages":425,"accounts":16943},
-"updatedAt": "2026-12-30T03:43:41.760Z"
+"stats": {"requests":499,"pages":431,"accounts":17047},
+"updatedAt": "2026-12-30T07:56:17.182Z"
 }

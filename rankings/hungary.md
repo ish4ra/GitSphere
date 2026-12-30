@@ -376,14 +376,14 @@
 <td align="right">51</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/astal"><b>Aylur/astal</b></a><br><sub>Building blocks for creating custom desktop shells</sub></td>
 <td align="right"><b>1,016</b></td>
-<td align="right">108</td>
+<td align="right">110</td>
 <td>Vala</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/soyersoyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyersoyer/cameractrls"><b>soyersoyer/cameractrls</b></a><br><sub>Camera controls for Linux</sub></td>
 <td align="right"><b>971</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -396,15 +396,15 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/janosmiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janosmiko/lfk"><b>janosmiko/lfk</b></a><br><sub>⚡ LFK is a lightning-fast, keyboard-focused, yazi-inspired terminal user interface for navigating and managing Kubernet…</sub></td>
-<td align="right"><b>963</b></td>
-<td align="right">43</td>
+<td align="right"><b>962</b></td>
+<td align="right">42</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/exrex"><b>asciimoo/exrex</b></a><br><sub>Irregular methods on regular expressions</sub></td>
 <td align="right"><b>961</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/fitbit-grafana"><b>arpanghosh8453/fitbit-grafana</b></a><br><sub>A script to fetch data from Fitbit servers using their API and store the data in a local influxdb database and visualiz…</sub></td>
-<td align="right"><b>931</b></td>
+<td align="right"><b>930</b></td>
 <td align="right">84</td>
 <td>Python</td>
 </tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/everit-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/everit-org/json-schema"><b>everit-org/json-schema</b></a><br><sub>JSON Schema validator for java, based on the org.json API</sub></td>
 <td align="right"><b>897</b></td>
-<td align="right">280</td>
+<td align="right">279</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -459,8 +459,8 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/rdbende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdbende/Azure-ttk-theme"><b>rdbende/Azure-ttk-theme</b></a><br><sub>A stunning modern theme for ttk inspired by Fluent Design 💠</sub></td>
-<td align="right"><b>851</b></td>
-<td align="right">140</td>
+<td align="right"><b>850</b></td>
+<td align="right">141</td>
 <td>Tcl</td>
 </tr>
 <tr>

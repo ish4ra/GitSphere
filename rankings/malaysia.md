@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/awarexone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awarexone/AXguard"><b>awarexone/AXguard</b></a><br><sub>Open-source AI security tool to scan and fix vulnerabilities in your vibe-coded projects before you ship. AXguard by Aw…</sub></td>
-<td align="right"><b>987</b></td>
-<td align="right">126</td>
+<td align="right"><b>988</b></td>
+<td align="right">125</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/kha7iq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kha7iq/pingme"><b>kha7iq/pingme</b></a><br><sub>PingMe - A unified CLI and web service for sending notifications across multiple messaging platforms</sub></td>
-<td align="right"><b>874</b></td>
+<td align="right"><b>875</b></td>
 <td align="right">47</td>
 <td>Go</td>
 </tr>
@@ -753,7 +753,7 @@
 | Ruby | 2 | █▋ | 1.1k | #36 <a href="https://github.com/mkhairi/materialize-sass">mkhairi/materialize-sass</a> |
 | Odin | 1 | ▊ | 3.2k | #6 <a href="https://github.com/pluk-inc/markdown-preview">pluk-inc/markdown-preview</a> |
 | Objective-C | 1 | ▊ | 1.1k | #26 <a href="https://github.com/jefferyleo/f.lux">jefferyleo/f.lux</a> |
-| Go | 1 | ▊ | 874 | #30 <a href="https://github.com/kha7iq/pingme">kha7iq/pingme</a> |
+| Go | 1 | ▊ | 875 | #30 <a href="https://github.com/kha7iq/pingme">kha7iq/pingme</a> |
 | C | 1 | ▊ | 552 | #55 <a href="https://github.com/kaiserfarrell/malware">kaiserfarrell/malware</a> |
 | SCSS | 1 | ▊ | 527 | #57 <a href="https://github.com/heiswayi/the-plain">heiswayi/the-plain</a> |
 | Lua | 1 | ▊ | 427 | #77 <a href="https://github.com/Blacksuan19/init.nvim">Blacksuan19/init.nvim</a> |

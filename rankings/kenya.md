@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/KhamisiKibet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhamisiKibet/QT-PyQt-PySide-Custom-Widgets"><b>KhamisiKibet/QT-PyQt-PySide-Custom-Widgets</b></a><br><sub>Awesome custom widgets made for QT Desktop Applications. Simplify your UI development process. These widgets can be use…</sub></td>
-<td align="right"><b>994</b></td>
+<td align="right"><b>995</b></td>
 <td align="right">249</td>
 <td>Python</td>
 </tr>

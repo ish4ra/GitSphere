@@ -165,15 +165,15 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/QymIs-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QymIs-Tech/QymCAD"><b>QymIs-Tech/QymCAD</b></a><br><sub>Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)</sub></td>
-<td align="right"><b>994</b></td>
+<td align="right"><b>999</b></td>
 <td align="right">75</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/aitemr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aitemr/awesome-git-hooks"><b>aitemr/awesome-git-hooks</b></a><br><sub>😎 A collection of awesome Git Hooks</sub></td>
-<td align="right"><b>990</b></td>
-<td align="right">70</td>
+<td align="right"><b>989</b></td>
+<td align="right">71</td>
 <td>Shell</td>
 </tr>
 <tr>

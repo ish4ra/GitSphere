@@ -89,21 +89,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/Usagi5677"><img src="https://avatars.githubusercontent.com/u/65016084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Usagi5677"><b>Naish</b></a><br><sub>&#64;Usagi5677 · 5 followers</sub></td>
+<td align="right"><b>1,125</b></td>
+<td align="right">1,123</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/TheRealFaruhaan"><img src="https://avatars.githubusercontent.com/u/26362259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheRealFaruhaan"><b>Hussain Faruhaan</b></a><br><sub>&#64;TheRealFaruhaan · 0 followers</sub></td>
 <td align="right"><b>1,121</b></td>
 <td align="right">982</td>
 <td align="right">132</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/Usagi5677"><img src="https://avatars.githubusercontent.com/u/65016084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Usagi5677"><b>Naish</b></a><br><sub>&#64;Usagi5677 · 5 followers</sub></td>
-<td align="right"><b>1,115</b></td>
-<td align="right">1,113</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1226,7 +1226,7 @@
 | 🥈 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **205** | #14 |
 | 🥉 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **140** | #21 |
 | 4 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **137** | #3 |
-| 5 | [Hussain Faruhaan](https://github.com/TheRealFaruhaan) <sub>&#64;TheRealFaruhaan</sub> | **132** | #8 |
+| 5 | [Hussain Faruhaan](https://github.com/TheRealFaruhaan) <sub>&#64;TheRealFaruhaan</sub> | **132** | #9 |
 | 6 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **123** | #17 |
 | 7 | [Asadh Shujau](https://github.com/asadhshujau) <sub>&#64;asadhshujau</sub> | **73** | #29 |
 | 8 | [Ahmed Zahir](https://github.com/xahiru) <sub>&#64;xahiru</sub> | **62** | #33 |

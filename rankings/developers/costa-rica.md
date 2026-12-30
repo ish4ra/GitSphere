@@ -906,7 +906,7 @@
 | 264 | [Didierh](https://github.com/nick2474) <sub>&#64;nick2474</sub> | **22** | 179 | <sub>Costa Rica</sub> |
 | 265 | [Pedro Guzmán](https://github.com/OneTesseractInMultiverse) <sub>&#64;OneTesseractInMultiverse</sub> | **22** | 126 | <sub>San José, Costa Rica</sub> |
 | 266 | [Diego Arce](https://github.com/arcezd) <sub>&#64;arcezd</sub> | **22** | 101 | <sub>Alajuela, CR</sub> |
-| 267 | [Esteban Monge](https://github.com/EstebanMonge) <sub>&#64;EstebanMonge</sub> | **22** | 98 | <sub>Costa Rica</sub> |
+| 267 | [Esteban Monge](https://github.com/EstebanMonge) <sub>&#64;EstebanMonge</sub> | **22** | 99 | <sub>Costa Rica</sub> |
 | 268 | [Edwin Rebolledo](https://github.com/wedwin53) <sub>&#64;wedwin53</sub> | **22** | 74 | <sub>San Jose, Costa Rica</sub> |
 | 269 | [Alvaro Aburto Ocampo](https://github.com/LilDre7) <sub>&#64;LilDre7</sub> | **22** | 64 | <sub>Costa Rica, San José, Desampara…</sub> |
 | 270 | [Teofil Nakov](https://github.com/teofiln) <sub>&#64;teofiln</sub> | **22** | 56 | <sub>San Jose, Costa Rica</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,447 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,446 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 13 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

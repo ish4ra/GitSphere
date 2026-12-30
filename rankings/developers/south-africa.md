@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/QMS85"><img src="https://avatars.githubusercontent.com/u/72918619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QMS85"><b>Jonathan Peters</b></a><br><sub>&#64;QMS85</sub></td>
-<td align="right"><b>599</b></td>
-<td align="right">153</td>
-<td><sub>Western Cape. South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/ricknout"><img src="https://avatars.githubusercontent.com/u/12491712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricknout"><b>Nick Rout</b></a><br><sub>&#64;ricknout</sub></td>
 <td align="right"><b>597</b></td>
 <td align="right">15</td>
 <td><sub>Cape Town, South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/QMS85"><img src="https://avatars.githubusercontent.com/u/72918619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QMS85"><b>Jonathan Peters</b></a><br><sub>&#64;QMS85</sub></td>
+<td align="right"><b>596</b></td>
+<td align="right">153</td>
+<td><sub>Western Cape. South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -918,10 +918,10 @@
 | 276 | [Given Lepita](https://github.com/GhettoCole) <sub>&#64;GhettoCole</sub> | **88** | 30 | <sub>South Africa, North West</sub> |
 | 277 | [Gerrid Olivier](https://github.com/gerridolivier) <sub>&#64;gerridolivier</sub> | **87** | 63 | <sub>South Africa</sub> |
 | 278 | [S-codes14](https://github.com/S-codes14) <sub>&#64;S-codes14</sub> | **86** | 68 | <sub>South Africa</sub> |
-| 279 | [Tobias Brandt](https://github.com/snth) <sub>&#64;snth</sub> | **86** | 51 | <sub>Cape town, South Africa</sub> |
-| 280 | [Ty](https://github.com/tyronemurg) <sub>&#64;tyronemurg</sub> | **86** | 22 | <sub>South Africa</sub> |
-| 281 | [Restioson](https://github.com/Restioson) <sub>&#64;Restioson</sub> | **85** | 114 | <sub>South Africa</sub> |
-| 282 | [Petrus Janse van Rensburg](https://github.com/petrus-jvrensburg) <sub>&#64;petrus-jvrensburg</sub> | **85** | 53 | <sub>Cape Town, South Africa</sub> |
+| 279 | [Petrus Janse van Rensburg](https://github.com/petrus-jvrensburg) <sub>&#64;petrus-jvrensburg</sub> | **86** | 53 | <sub>Cape Town, South Africa</sub> |
+| 280 | [Tobias Brandt](https://github.com/snth) <sub>&#64;snth</sub> | **86** | 51 | <sub>Cape town, South Africa</sub> |
+| 281 | [Ty](https://github.com/tyronemurg) <sub>&#64;tyronemurg</sub> | **86** | 22 | <sub>South Africa</sub> |
+| 282 | [Restioson](https://github.com/Restioson) <sub>&#64;Restioson</sub> | **85** | 114 | <sub>South Africa</sub> |
 | 283 | [Leslie Young](https://github.com/plyoung) <sub>&#64;plyoung</sub> | **85** | 30 | <sub>South Africa</sub> |
 | 284 | [Thabo M.](https://github.com/benaliamina) <sub>&#64;benaliamina</sub> | **85** | 15 | <sub>Johannesburg, South Africa</sub> |
 | 285 | [Musa Mthimunye](https://github.com/MjMthimunye) <sub>&#64;MjMthimunye</sub> | **85** | 14 | <sub>South Africa, Johannesburg</sub> |

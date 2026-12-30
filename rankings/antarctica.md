@@ -123,28 +123,28 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/image-template"><b>ublue-os/image-template</b></a><br><sub>Build your own custom Universal Blue Image!</sub></td>
-<td align="right"><b>908</b></td>
-<td align="right">195</td>
+<td align="right"><b>910</b></td>
+<td align="right">197</td>
 <td>Just</td>
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/aurora"><b>ublue-os/aurora</b></a><br><sub>The ultimate productivity workstation</sub></td>
+<td align="right"><b>874</b></td>
+<td align="right">74</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/state-machines.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/state-machines/state_machines"><b>state-machines/state&#95;machines</b></a><br><sub>Adds support for creating state machines for attributes on any Ruby class</sub></td>
 <td align="right"><b>870</b></td>
 <td align="right">101</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/aurora"><b>ublue-os/aurora</b></a><br><sub>The ultimate productivity workstation</sub></td>
-<td align="right"><b>867</b></td>
-<td align="right">74</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">18</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/sketch-ios"><b>nvk/sketch-ios</b></a><br><sub>iOS Sketch.app Templates</sub></td>
-<td align="right"><b>837</b></td>
+<td align="right"><b>838</b></td>
 <td align="right">88</td>
 <td>—</td>
 </tr>
@@ -744,7 +744,7 @@
 | Dockerfile | 4 | ██▌ | 976 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
 | Just | 3 | █▉ | 11k | #3 <a href="https://github.com/ublue-os/bazzite">ublue-os/bazzite</a> |
 | Rust | 3 | █▉ | 6.4k | #5 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
-| Ruby | 3 | █▉ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
+| Ruby | 3 | █▉ | 1.4k | #17 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
 | C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
 | Solidity | 2 | █▎ | 355 | #49 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
 | HTML | 2 | █▎ | 297 | #68 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |

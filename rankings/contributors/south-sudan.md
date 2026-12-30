@@ -530,15 +530,6 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/gatdongk"><img src="https://avatars.githubusercontent.com/u/227011016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatdongk"><b>Gatdong Kim</b></a><br><sub>&#64;gatdongk · 0 followers</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/dengparek"><img src="https://avatars.githubusercontent.com/u/240318407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dengparek"><b>Deng Parek</b></a><br><sub>&#64;dengparek · 0 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">16</td>
@@ -547,8 +538,17 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/cholditkur-creator"><img src="https://avatars.githubusercontent.com/u/335791703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cholditkur-creator"><b>Chol Magook Kur</b></a><br><sub>&#64;cholditkur-creator · 0 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/gatdongk"><img src="https://avatars.githubusercontent.com/u/227011016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatdongk"><b>Gatdong Kim</b></a><br><sub>&#64;gatdongk · 0 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">15</td>
 <td align="right">0</td>

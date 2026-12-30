@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/theteqmaster-cyber"><img src="https://avatars.githubusercontent.com/u/232679070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theteqmaster-cyber"><b>Mphathisi Ndlovu</b></a><br><sub>&#64;theteqmaster-cyber · 4 followers</sub></td>
+<td align="right"><b>742</b></td>
+<td align="right">643</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/tatendatembojnr-code"><img src="https://avatars.githubusercontent.com/u/282596577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatendatembojnr-code"><b>Tatenda Tembo</b></a><br><sub>&#64;tatendatembojnr-code · 41 followers</sub></td>
 <td align="right"><b>717</b></td>
 <td align="right">686</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/RonanJaeger721"><img src="https://avatars.githubusercontent.com/u/241223635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RonanJaeger721"><b>Ronan Jaeger</b></a><br><sub>&#64;RonanJaeger721 · 2 followers</sub></td>
 <td align="right"><b>707</b></td>
 <td align="right">606</td>
@@ -448,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/JosephAaronMusara"><img src="https://avatars.githubusercontent.com/u/111688993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JosephAaronMusara"><b>Nuvaryn</b></a><br><sub>&#64;JosephAaronMusara · 11 followers</sub></td>
 <td align="right"><b>705</b></td>
 <td align="right">697</td>
@@ -457,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Thabisomaqhawengwenya"><img src="https://avatars.githubusercontent.com/u/265853052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thabisomaqhawengwenya"><b>Maqhawe Thabiso Ngwenya</b></a><br><sub>&#64;Thabisomaqhawengwenya · 22 followers</sub></td>
 <td align="right"><b>694</b></td>
 <td align="right">575</td>
@@ -466,7 +475,7 @@
 <td align="right">22</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/takudzwamvere"><img src="https://avatars.githubusercontent.com/u/190649222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takudzwamvere"><b>Takudzwa Mvere</b></a><br><sub>&#64;takudzwamvere · 7 followers</sub></td>
 <td align="right"><b>690</b></td>
 <td align="right">681</td>
@@ -475,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Munashe-Njanji"><img src="https://avatars.githubusercontent.com/u/160286155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Munashe-Njanji"><b>Munashe Njanji</b></a><br><sub>&#64;Munashe-Njanji · 9 followers</sub></td>
 <td align="right"><b>687</b></td>
 <td align="right">667</td>
@@ -484,7 +493,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/nigelberewere"><img src="https://avatars.githubusercontent.com/u/81968137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nigelberewere"><b>Nigel Berewere</b></a><br><sub>&#64;nigelberewere · 14 followers</sub></td>
 <td align="right"><b>668</b></td>
 <td align="right">648</td>
@@ -493,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/farmhutsoftwareteam"><img src="https://avatars.githubusercontent.com/u/108745208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farmhutsoftwareteam"><b>Munyaradzi Makosa</b></a><br><sub>&#64;farmhutsoftwareteam · 46 followers</sub></td>
 <td align="right"><b>646</b></td>
 <td align="right">506</td>
@@ -502,7 +511,7 @@
 <td align="right">98</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/ezra-kutsvaira"><img src="https://avatars.githubusercontent.com/u/95180957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezra-kutsvaira"><b>Ezra Anotida Kutsvaira</b></a><br><sub>&#64;ezra-kutsvaira · 18 followers</sub></td>
 <td align="right"><b>637</b></td>
 <td align="right">462</td>
@@ -511,7 +520,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/chiroro-jr"><img src="https://avatars.githubusercontent.com/u/89645862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chiroro-jr"><b>Nyasha Chiroro</b></a><br><sub>&#64;chiroro-jr · 12 followers</sub></td>
 <td align="right"><b>622</b></td>
 <td align="right">563</td>
@@ -520,7 +529,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/rapha18th"><img src="https://avatars.githubusercontent.com/u/12098655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rapha18th"><b>Rairo Mukamuri</b></a><br><sub>&#64;rapha18th · 41 followers</sub></td>
 <td align="right"><b>607</b></td>
 <td align="right">573</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/BrightonPhiri"><img src="https://avatars.githubusercontent.com/u/18136375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrightonPhiri"><b>Brighton Phiri</b></a><br><sub>&#64;BrightonPhiri · 6 followers</sub></td>
 <td align="right"><b>595</b></td>
 <td align="right">519</td>
@@ -538,22 +547,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/takmaswi"><img src="https://avatars.githubusercontent.com/u/49993219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takmaswi"><b>Takunda Christopher Maswi</b></a><br><sub>&#64;takmaswi · 1 followers</sub></td>
 <td align="right"><b>590</b></td>
 <td align="right">581</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/theteqmaster-cyber"><img src="https://avatars.githubusercontent.com/u/232679070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theteqmaster-cyber"><b>Mphathisi Ndlovu</b></a><br><sub>&#64;theteqmaster-cyber · 4 followers</sub></td>
-<td align="right"><b>571</b></td>
-<td align="right">485</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1161,9 +1161,9 @@
 | 317 | [Clive](https://github.com/MasetaClive) <sub>&#64;MasetaClive</sub> | **104** | 83 | 13 | 1 | 0 |
 | 318 | [Tafadzwa Chingombe](https://github.com/Tafadzwa-Chingombe) <sub>&#64;Tafadzwa-Chingombe</sub> | **104** | 56 | 34 | 0 | 0 |
 | 319 | [Spatial Force](https://github.com/spatialforce) <sub>&#64;spatialforce</sub> | **103** | 100 | 0 | 0 | 0 |
-| 320 | [Benjamin Nyakambangwe](https://github.com/Benjamin-Nyakambangwe) <sub>&#64;Benjamin-Nyakambangwe</sub> | **103** | 98 | 0 | 0 | 0 |
-| 321 | [micah](https://github.com/micah-masuka) <sub>&#64;micah-masuka</sub> | **103** | 93 | 0 | 0 | 0 |
-| 322 | [Tatenda A J Makura](https://github.com/AeeJay-max) <sub>&#64;AeeJay-max</sub> | **103** | 92 | 0 | 0 | 0 |
+| 320 | [micah](https://github.com/micah-masuka) <sub>&#64;micah-masuka</sub> | **103** | 93 | 0 | 0 | 0 |
+| 321 | [Tatenda A J Makura](https://github.com/AeeJay-max) <sub>&#64;AeeJay-max</sub> | **103** | 92 | 0 | 0 | 0 |
+| 322 | [Benjamin Nyakambangwe](https://github.com/Benjamin-Nyakambangwe) <sub>&#64;Benjamin-Nyakambangwe</sub> | **102** | 97 | 0 | 0 | 0 |
 | 323 | [Kudzai Zhuwaki](https://github.com/KudzaiNovae) <sub>&#64;KudzaiNovae</sub> | **102** | 96 | 2 | 0 | 0 |
 | 324 | [Mdumiseni Ndlovu](https://github.com/Olwakhe-md) <sub>&#64;Olwakhe-md</sub> | **101** | 96 | 0 | 0 | 0 |
 | 325 | [Emacliam](https://github.com/emacliam) <sub>&#64;emacliam</sub> | **99** | 88 | 9 | 0 | 0 |
@@ -1907,7 +1907,7 @@
 | 🥇 | [Ngonidzashe Mangudya](https://github.com/iamngoni) <sub>&#64;iamngoni</sub> | **215** | #3 |
 | 🥈 | [Farirai Masocha](https://github.com/fariraimasocha) <sub>&#64;fariraimasocha</sub> | **209** | #35 |
 | 🥉 | [Praise Masunga](https://github.com/PraiseTechzw) <sub>&#64;PraiseTechzw</sub> | **200** | #6 |
-| 4 | [Munyaradzi Makosa](https://github.com/farmhutsoftwareteam) <sub>&#64;farmhutsoftwareteam</sub> | **98** | #53 |
+| 4 | [Munyaradzi Makosa](https://github.com/farmhutsoftwareteam) <sub>&#64;farmhutsoftwareteam</sub> | **98** | #54 |
 | 5 | [Moreblessing Nyemba](https://github.com/morebnyemba) <sub>&#64;morebnyemba</sub> | **78** | #7 |
 | 6 | [Luke Manyamazi](https://github.com/Luke-Manyamazi) <sub>&#64;Luke-Manyamazi</sub> | **66** | #29 |
 | 7 | [Humphrey Butau](https://github.com/hbutau) <sub>&#64;hbutau</sub> | **51** | #163 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,324 of 2,036 discovered developers (712 awaiting measurement).
+- **Measured:** 1,326 of 2,036 discovered developers (710 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 28 Dec 2026.

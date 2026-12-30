@@ -5,7 +5,7 @@
 "country": {"code":"JO","name":"Jordan","slug":"jordan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":62,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":76,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":106,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":62,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":76,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":106,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDMyODg0MA==","name":"AngularJSAuthentication","nameWithOwner":"tjoudeh/AngularJSAuthentication","url":"https://github.com/tjoudeh/AngularJSAuthentication","description":"Tutorial shows Authentication in AngularJS with ASP.NET Web API 2 and Owin Middle-ware using access tokens and refresh tokens approach","stars":1166,"forks":736,"primaryLanguage":"C#","license":null,"createdAt":"2014-05-30T12:43:22Z","pushedAt":"2017-05-17T20:42:39Z","archived":false,"owner":{"login":"tjoudeh","name":"Taiseer Joudeh","type":"User","url":"https://github.com/tjoudeh","location":"Jordan-Amman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"R_kgDOHTH5iA","name":"prisma-zod-generator","nameWithOwner":"omar-dulaimi/prisma-zod-generator","url":"https://github.com/omar-dulaimi/prisma-zod-generator","description":"Prisma 2+ generator to emit Zod schemas from your Prisma schema","stars":826,"forks":78,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-05-08T00:57:16Z","pushedAt":"2026-08-21T12:50:34Z","archived":false,"owner":{"login":"omar-dulaimi","name":"Omar Dulaimi","type":"User","url":"https://github.com/omar-dulaimi","location":"Jordan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOPl9vqQ","name":"orpc-shield","nameWithOwner":"omar-dulaimi/orpc-shield","url":"https://github.com/omar-dulaimi/orpc-shield","description":"🛡 An oRPC tool to ease the creation of permission layer","stars":62,"forks":0,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-08-28T17:36:14Z","pushedAt":"2026-07-28T19:14:57Z","archived":false,"owner":{"login":"omar-dulaimi","name":"Omar Dulaimi","type":"User","url":"https://github.com/omar-dulaimi","location":"Jordan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOL_M1Mw","name":"AgriEmpower","nameWithOwner":"samertall/AgriEmpower","url":"https://github.com/samertall/AgriEmpower","description":"A platform to educate female farmers in Rwanda to fight food insecurity and child malnutrition.","stars":62,"forks":0,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2024-05-22T16:38:36Z","pushedAt":"2026-11-10T09:37:04Z","archived":false,"owner":{"login":"samertall","name":"Samer Tallauze","type":"User","url":"https://github.com/samertall","location":"Amman, Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "84c454e4cb32638b",
-"updatedAt": "2026-12-30T07:39:24.315Z",
+"contentHash": "d9aeecefa20e4b8b",
+"updatedAt": "2026-12-30T08:20:36.082Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-30T07:39:24.315Z"
+"generatedAt": "2026-12-30T08:20:36.082Z"
 }

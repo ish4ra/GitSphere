@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/med-mostapha"><img src="https://avatars.githubusercontent.com/u/155838307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/med-mostapha"><b>Mohamed Elmoustapha</b></a><br><sub>&#64;med-mostapha · 0 followers</sub></td>
-<td align="right"><b>868</b></td>
-<td align="right">849</td>
+<td align="right"><b>869</b></td>
+<td align="right">850</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/rajelmn"><img src="https://avatars.githubusercontent.com/u/139687519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajelmn"><b>ra&#95;mn</b></a><br><sub>&#64;rajelmn · 20 followers</sub></td>
+<td><a href="https://github.com/rajelmn"><img src="https://avatars.githubusercontent.com/u/139687519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajelmn"><b>ra&#95;mn</b></a><br><sub>&#64;rajelmn · 21 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">33</td>
 <td align="right">0</td>

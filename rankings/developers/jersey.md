@@ -269,45 +269,45 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/papapitufo"><img src="https://avatars.githubusercontent.com/u/5195414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papapitufo"><b>Roberto Moller</b></a><br><sub>&#64;papapitufo</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">5</td>
+<td><sub>North Jersey</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/virajchitnis"><img src="https://avatars.githubusercontent.com/u/6036007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/virajchitnis"><b>Viraj Chitnis</b></a><br><sub>&#64;virajchitnis</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">80</td>
 <td><sub>Northern New Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/jeffMullen"><img src="https://avatars.githubusercontent.com/u/81767572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffMullen"><b>Jeff Mullen</b></a><br><sub>&#64;jeffMullen</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">41</td>
 <td><sub>Philadelphia/South Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/MikeColes"><img src="https://avatars.githubusercontent.com/u/11658633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeColes"><b>Mike Coles</b></a><br><sub>&#64;MikeColes</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">28</td>
 <td><sub>South Jersey, US</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/unclelarrysvan"><img src="https://avatars.githubusercontent.com/u/2917924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unclelarrysvan"><b>Stephen (Steve) Crespo</b></a><br><sub>&#64;unclelarrysvan</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">20</td>
 <td><sub>South Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/harsimus"><img src="https://avatars.githubusercontent.com/u/9816612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harsimus"><b>Michael Martinez</b></a><br><sub>&#64;harsimus</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">17</td>
 <td><sub>JERSEY</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/papapitufo"><img src="https://avatars.githubusercontent.com/u/5195414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papapitufo"><b>Roberto Moller</b></a><br><sub>&#64;papapitufo</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">5</td>
-<td><sub>North Jersey</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1387,7 +1387,7 @@
 | South Jersey | 76 | ████████ | #8 <a href="https://github.com/chrisbraddock">&#64;chrisbraddock</a> |
 | Northern New Jersey | 37 | ███▉ | #24 <a href="https://github.com/Monkman06">&#64;Monkman06</a> |
 | Central New Jersey | 31 | ███▎ | #12 <a href="https://github.com/dmnapolitano">&#64;dmnapolitano</a> |
-| North Jersey | 22 | ██▍ | #41 <a href="https://github.com/papapitufo">&#64;papapitufo</a> |
+| North Jersey | 22 | ██▍ | #36 <a href="https://github.com/papapitufo">&#64;papapitufo</a> |
 | Central Jersey | 16 | █▋ | #3 <a href="https://github.com/acjay">&#64;acjay</a> |
 | Princeton New Jersey | 9 | █ | #72 <a href="https://github.com/Tim-gubski">&#64;Tim-gubski</a> |
 | Southern New Jersey | 8 | ▉ | #27 <a href="https://github.com/cliftonbaldwin">&#64;cliftonbaldwin</a> |

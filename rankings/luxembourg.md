@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/jobtoday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jobtoday/react-native-image-viewing"><b>jobtoday/react-native-image-viewing</b></a><br><sub>Tiny, purely TS, modal component for viewing images 🏙</sub></td>
-<td align="right"><b>945</b></td>
+<td align="right"><b>946</b></td>
 <td align="right">305</td>
 <td>TypeScript</td>
 </tr>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/morteza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morteza/bootstrap-rtl"><b>morteza/bootstrap-rtl</b></a><br><sub>RTL Theme for Bootstrap v3.x</sub></td>
 <td align="right"><b>944</b></td>
-<td align="right">401</td>
+<td align="right">399</td>
 <td>CSS</td>
 </tr>
 <tr>
