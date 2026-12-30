@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/linux-insides"><b>0xAX/linux-insides</b></a><br><sub>A book-in-progress about the Linux kernel and its insides.</sub></td>
-<td align="right"><b>33,851</b></td>
+<td align="right"><b>33,856</b></td>
 <td align="right">3,573</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/memreduct"><b>henrypp/memreduct</b></a><br><sub>Lightweight real-time memory management application to monitor and clean system memory on your computer.</sub></td>
-<td align="right"><b>11,987</b></td>
+<td align="right"><b>12,005</b></td>
 <td align="right">672</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/simplewall"><b>henrypp/simplewall</b></a><br><sub>Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer.</sub></td>
-<td align="right"><b>9,575</b></td>
+<td align="right"><b>9,574</b></td>
 <td align="right">685</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/ru-test-assignments"><b>Hexlet/ru-test-assignments</b></a><br><sub>Тестовые задания для самостоятельного выполнения от разных it компаний</sub></td>
-<td align="right"><b>6,777</b></td>
-<td align="right">942</td>
+<td align="right"><b>6,778</b></td>
+<td align="right">943</td>
 <td>Rich Text Format</td>
 </tr>
 <tr>

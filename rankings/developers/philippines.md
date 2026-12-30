@@ -896,17 +896,17 @@
 | 254 | [Zaw Zaw](https://github.com/thezawzaw) <sub>&#64;thezawzaw</sub> | **122** | 32 | <sub>Iloilo City, Western Visayas, PH</sub> |
 | 255 | [John Mark Bodegas](https://github.com/JMBodz) <sub>&#64;JMBodz</sub> | **122** | 28 | <sub>Philippines</sub> |
 | 256 | [Lily Gonzales](https://github.com/aishahasecs) <sub>&#64;aishahasecs</sub> | **122** | 15 | <sub>Manila, Philippines</sub> |
-| 257 | [John Paul Ada](https://github.com/johnpaulada) <sub>&#64;johnpaulada</sub> | **121** | 149 | <sub>Makati City, Philippines</sub> |
-| 258 | [JLBardinas](https://github.com/johnLitoBardinas) <sub>&#64;johnLitoBardinas</sub> | **121** | 13 | <sub>Bicol, Philippines</sub> |
-| 259 | [Wxse](https://github.com/WiseHax) <sub>&#64;WiseHax</sub> | **121** | 4 | <sub>Philippines</sub> |
+| 257 | [JLBardinas](https://github.com/johnLitoBardinas) <sub>&#64;johnLitoBardinas</sub> | **121** | 13 | <sub>Bicol, Philippines</sub> |
+| 258 | [Wxse](https://github.com/WiseHax) <sub>&#64;WiseHax</sub> | **121** | 4 | <sub>Philippines</sub> |
+| 259 | [John Paul Ada](https://github.com/johnpaulada) <sub>&#64;johnpaulada</sub> | **120** | 149 | <sub>Makati City, Philippines</sub> |
 | 260 | [Rodney Lei Estrada](https://github.com/hirajya) <sub>&#64;hirajya</sub> | **120** | 84 | <sub>Philippines</sub> |
 | 261 | [Darren Liu](https://github.com/darrenliuwei) <sub>&#64;darrenliuwei</sub> | **120** | 7 | <sub>Cebu</sub> |
 | 262 | [Exequiel Ceasar Navarrete](https://github.com/exequiel09) <sub>&#64;exequiel09</sub> | **119** | 66 | <sub>Philippines</sub> |
 | 263 | [Stephen Sagarino Jr.](https://github.com/ReidoBoss) <sub>&#64;ReidoBoss</sub> | **119** | 35 | <sub>Cebu, Philippines</sub> |
-| 264 | [Vicente Bercasio II](https://github.com/meowfu0) <sub>&#64;meowfu0</sub> | **119** | 4 | <sub>Philippines</sub> |
-| 265 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **117** | 65 | <sub>Philippines</sub> |
-| 266 | [Wency Gellica Casiño](https://github.com/wency01x) <sub>&#64;wency01x</sub> | **116** | 20 | <sub>CDO, Philippines</sub> |
-| 267 | [Kenneth](https://github.com/brewed-ops) <sub>&#64;brewed-ops</sub> | **116** | 11 | <sub>Philippines</sub> |
+| 264 | [Kenneth](https://github.com/brewed-ops) <sub>&#64;brewed-ops</sub> | **119** | 11 | <sub>Philippines</sub> |
+| 265 | [Vicente Bercasio II](https://github.com/meowfu0) <sub>&#64;meowfu0</sub> | **119** | 4 | <sub>Philippines</sub> |
+| 266 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **117** | 65 | <sub>Philippines</sub> |
+| 267 | [Wency Gellica Casiño](https://github.com/wency01x) <sub>&#64;wency01x</sub> | **117** | 20 | <sub>CDO, Philippines</sub> |
 | 268 | [Al Asaad](https://github.com/alstat) <sub>&#64;alstat</sub> | **115** | 129 | <sub>Parañaque City, Philippines</sub> |
 | 269 | [Jerhone](https://github.com/fjcamillo) <sub>&#64;fjcamillo</sub> | **115** | 72 | <sub>Manila, Philippines</sub> |
 | 270 | [Carlos Miguel (Cholo) Canonizado](https://github.com/cholocmc) <sub>&#64;cholocmc</sub> | **115** | 11 | <sub>Philippines</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

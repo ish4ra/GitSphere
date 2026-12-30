@@ -5,7 +5,7 @@
 "country": {"code":"HU","name":"Hungary","slug":"hungary"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":17,"candidates":2364,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":17,"candidates":2358,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODXQfhg","login":"Jones-6199","name":"𝐘𝐨𝐮𝐧𝐞𝐬 𝐁𝐄𝐍𝐙𝐈𝐀𝐍𝐄","url":"https://github.com/Jones-6199","avatarUrl":"https://avatars.githubusercontent.com/u/225714054?s=80&v=4","followers":5484,"publicRepos":132,"location":"Budapest, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjE5Mjc1Nzk=","login":"zkochan","name":"Zoltan Kochan","url":"https://github.com/zkochan","avatarUrl":"https://avatars.githubusercontent.com/u/1927579?s=80&v=4","followers":2285,"publicRepos":298,"location":"Budapest 🇭🇺","attribution":{"confidence":"high","evidence":"flag-emoji"},"verifiedOn":"2026-12-30"},
@@ -117,9 +117,9 @@
   {"rank":108,"id":"MDQ6VXNlcjQ2NDEyMg==","login":"lalyos","name":"Lajos Papp","url":"https://github.com/lalyos","avatarUrl":"https://avatars.githubusercontent.com/u/464122?s=80&v=4","followers":122,"publicRepos":510,"location":"Budapest","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":109,"id":"MDQ6VXNlcjIyOTgzNzE=","login":"azazdeaz","name":"András Polgár","url":"https://github.com/azazdeaz","avatarUrl":"https://avatars.githubusercontent.com/u/2298371?s=80&v=4","followers":122,"publicRepos":101,"location":"Budapest, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":110,"id":"MDQ6VXNlcjExMDMyMDky","login":"battila7","name":"Attila Bagossy","url":"https://github.com/battila7","avatarUrl":"https://avatars.githubusercontent.com/u/11032092?s=80&v=4","followers":122,"publicRepos":79,"location":"Hungary","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
-  {"rank":111,"id":"MDQ6VXNlcjcyMjgxMw==","login":"Venemo","name":"Timur Kristóf","url":"https://github.com/Venemo","avatarUrl":"https://avatars.githubusercontent.com/u/722813?s=80&v=4","followers":120,"publicRepos":26,"location":"Budapest, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
-  {"rank":112,"id":"MDQ6VXNlcjQyODkwMzE=","login":"laszlocph","name":"Laszlo Fogas","url":"https://github.com/laszlocph","avatarUrl":"https://avatars.githubusercontent.com/u/4289031?s=80&v=4","followers":118,"publicRepos":108,"location":"Budapest","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
-  {"rank":113,"id":"MDQ6VXNlcjI1NTMzMjI4","login":"Szujo-Janos","name":"Szujó János","url":"https://github.com/Szujo-Janos","avatarUrl":"https://avatars.githubusercontent.com/u/25533228?s=80&v=4","followers":118,"publicRepos":16,"location":"Hungary","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
+  {"rank":111,"id":"MDQ6VXNlcjcyMjgxMw==","login":"Venemo","name":"Timur Kristóf","url":"https://github.com/Venemo","avatarUrl":"https://avatars.githubusercontent.com/u/722813?s=80&v=4","followers":119,"publicRepos":26,"location":"Budapest, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
+  {"rank":112,"id":"MDQ6VXNlcjI1NTMzMjI4","login":"Szujo-Janos","name":"Szujó János","url":"https://github.com/Szujo-Janos","avatarUrl":"https://avatars.githubusercontent.com/u/25533228?s=80&v=4","followers":119,"publicRepos":16,"location":"Hungary","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
+  {"rank":113,"id":"MDQ6VXNlcjQyODkwMzE=","login":"laszlocph","name":"Laszlo Fogas","url":"https://github.com/laszlocph","avatarUrl":"https://avatars.githubusercontent.com/u/4289031?s=80&v=4","followers":118,"publicRepos":108,"location":"Budapest","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":114,"id":"MDQ6VXNlcjQwMTgwODQ4","login":"Raffy27","name":"Raffy E.","url":"https://github.com/Raffy27","avatarUrl":"https://avatars.githubusercontent.com/u/40180848?s=80&v=4","followers":117,"publicRepos":20,"location":"Hungary","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":115,"id":"MDQ6VXNlcjE2MjI5NTM4","login":"Relintai","name":"Péter Magyar","url":"https://github.com/Relintai","avatarUrl":"https://avatars.githubusercontent.com/u/16229538?s=80&v=4","followers":115,"publicRepos":120,"location":"Hungary","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":116,"id":"MDQ6VXNlcjE0Mjg0ODY3","login":"xHeaven","name":"Márk Magyar","url":"https://github.com/xHeaven","avatarUrl":"https://avatars.githubusercontent.com/u/14284867?s=80&v=4","followers":114,"publicRepos":56,"location":"Budapest, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE1MzYzMDY=","login":"tamasszoke","name":"Tamas Szoke","url":"https://github.com/tamasszoke","avatarUrl":"https://avatars.githubusercontent.com/u/1536306?s=80&v=4","followers":17,"publicRepos":18,"location":"Hungary","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":1000,"id":"MDQ6VXNlcjI1ODcxODc4","login":"ananasz1","name":"Viki.Sch","url":"https://github.com/ananasz1","avatarUrl":"https://avatars.githubusercontent.com/u/25871878?s=80&v=4","followers":17,"publicRepos":17,"location":"Budapest, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "e5bc66469b8ef34b",
-"updatedAt": "2026-12-30T23:11:39.471Z",
+"contentHash": "564ef8ec1204fa22",
+"updatedAt": "2026-12-30T23:51:12.164Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T23:11:39.471Z"
+"generatedAt": "2026-12-30T23:51:12.164Z"
 }

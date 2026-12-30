@@ -774,14 +774,14 @@
 | 140 | [Pankaj Koirala](https://github.com/koiralapankaj7) <sub>&#64;koiralapankaj7</sub> | **122** | 113 | <sub>Kathmandu Nepal</sub> |
 | 141 | [Mamata Maharjan](https://github.com/Mavis021) <sub>&#64;Mavis021</sub> | **121** | 22 | <sub>Nepal</sub> |
 | 142 | [yāλu](https://github.com/yalu) <sub>&#64;yalu</sub> | **121** | 8 | <sub>Kathmandu</sub> |
-| 143 | [Yugansu Rijal](https://github.com/yugansurijal) <sub>&#64;yugansurijal</sub> | **121** | 5 | <sub>Nepal</sub> |
-| 144 | [Sachit Yadav](https://github.com/ASACHIT) <sub>&#64;ASACHIT</sub> | **120** | 34 | <sub>Nepal</sub> |
-| 145 | [pradeeeeep&lt;3](https://github.com/pradipbhatt) <sub>&#64;pradipbhatt</sub> | **119** | 85 | <sub>Mahendranagr,Nepal</sub> |
-| 146 | [Dinesh Bhattarai](https://github.com/dineshdb) <sub>&#64;dineshdb</sub> | **118** | 24 | <sub>Kathmandu, Nepal</sub> |
-| 147 | [Awan](https://github.com/awanshrestha) <sub>&#64;awanshrestha</sub> | **117** | 34 | <sub>Nepal</sub> |
-| 148 | [Suban](https://github.com/suban244) <sub>&#64;suban244</sub> | **117** | 27 | <sub>Nepal</sub> |
-| 149 | [Aditya Thebe](https://github.com/adityathebe) <sub>&#64;adityathebe</sub> | **116** | 89 | <sub>Kathmandu, Nepal</sub> |
-| 150 | [Rabindra Dhakal](https://github.com/QaidVoid) <sub>&#64;QaidVoid</sub> | **116** | 74 | <sub>Nepal</sub> |
+| 143 | [Sachit Yadav](https://github.com/ASACHIT) <sub>&#64;ASACHIT</sub> | **120** | 34 | <sub>Nepal</sub> |
+| 144 | [Yugansu Rijal](https://github.com/yugansurijal) <sub>&#64;yugansurijal</sub> | **120** | 5 | <sub>Nepal</sub> |
+| 145 | [pradeeeeep&lt;3](https://github.com/pradipbhatt) <sub>&#64;pradipbhatt</sub> | **119** | 87 | <sub>Mahendranagr,Nepal</sub> |
+| 146 | [Dinesh Bhattarai](https://github.com/dineshdb) <sub>&#64;dineshdb</sub> | **119** | 24 | <sub>Kathmandu, Nepal</sub> |
+| 147 | [Aditya Thebe](https://github.com/adityathebe) <sub>&#64;adityathebe</sub> | **117** | 89 | <sub>Kathmandu, Nepal</sub> |
+| 148 | [Rabindra Dhakal](https://github.com/QaidVoid) <sub>&#64;QaidVoid</sub> | **117** | 74 | <sub>Nepal</sub> |
+| 149 | [Awan](https://github.com/awanshrestha) <sub>&#64;awanshrestha</sub> | **117** | 34 | <sub>Nepal</sub> |
+| 150 | [Suban](https://github.com/suban244) <sub>&#64;suban244</sub> | **117** | 27 | <sub>Nepal</sub> |
 | 151 | [Manish Tamang](https://github.com/Manish-Tamang) <sub>&#64;Manish-Tamang</sub> | **115** | 59 | <sub>Kathmandu, Nepal</sub> |
 | 152 | [Babita](https://github.com/bobbykafle) <sub>&#64;bobbykafle</sub> | **115** | 13 | <sub>Nepal</sub> |
 | 153 | [Dipesh Acharya](https://github.com/isDipesh) <sub>&#64;isDipesh</sub> | **114** | 18 | <sub>Kathmandu, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

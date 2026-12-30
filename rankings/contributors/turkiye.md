@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/buger"><img src="https://avatars.githubusercontent.com/u/14009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buger"><b>Leonid Bugaev</b></a><br><sub>&#64;buger · 3,612 followers</sub></td>
+<td><a href="https://github.com/buger"><img src="https://avatars.githubusercontent.com/u/14009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buger"><b>Leonid Bugaev</b></a><br><sub>&#64;buger · 3,613 followers</sub></td>
 <td align="right"><b>3,657</b></td>
 <td align="right">1,768</td>
 <td align="right">1,710</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f"><b>Fatih Kadir Akın</b></a><br><sub>&#64;f · 12,075 followers</sub></td>
+<td><a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f"><b>Fatih Kadir Akın</b></a><br><sub>&#64;f · 12,076 followers</sub></td>
 <td align="right"><b>3,536</b></td>
 <td align="right">3,218</td>
 <td align="right">223</td>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/ardatan"><img src="https://avatars.githubusercontent.com/u/20847995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ardatan"><b>Arda TANRIKULU</b></a><br><sub>&#64;ardatan · 791 followers</sub></td>
+<td><a href="https://github.com/ardatan"><img src="https://avatars.githubusercontent.com/u/20847995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ardatan"><b>Arda TANRIKULU</b></a><br><sub>&#64;ardatan · 792 followers</sub></td>
 <td align="right"><b>2,431</b></td>
 <td align="right">1,338</td>
 <td align="right">686</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,490 discovered developers (1,190 awaiting measurement).
+- **Measured:** 1,300 of 2,491 discovered developers (1,191 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 169 in round 2.

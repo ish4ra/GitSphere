@@ -1002,7 +1002,7 @@
 | 166 | [Mohammed El mojtaba](https://github.com/M-elmojtaba-code) <sub>&#64;M-elmojtaba-code</sub> | **46** | 42 | 0 | 0 | 0 |
 | 167 | [hind hisham](https://github.com/hind-hisham) <sub>&#64;hind-hisham</sub> | **44** | 36 | 0 | 0 | 0 |
 | 168 | [harranali](https://github.com/harranali) <sub>&#64;harranali</sub> | **44** | 32 | 5 | 0 | 0 |
-| 169 | [OMER SAEED](https://github.com/blacksud0) <sub>&#64;blacksud0</sub> | **43** | 13 | 8 | 0 | 16 |
+| 169 | [OMER SAEED](https://github.com/blacksud0) <sub>&#64;blacksud0</sub> | **44** | 13 | 8 | 0 | 17 |
 | 170 | [Alabbasi solar](https://github.com/Alabbasi-solar) <sub>&#64;Alabbasi-solar</sub> | **42** | 40 | 0 | 0 | 0 |
 | 171 | [Awab Azhari](https://github.com/mrawab) <sub>&#64;mrawab</sub> | **42** | 39 | 1 | 0 | 0 |
 | 172 | [noor aldeen](https://github.com/noor-tg) <sub>&#64;noor-tg</sub> | **42** | 19 | 0 | 0 | 9 |
@@ -1521,7 +1521,7 @@
 | 5 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **32** | #5 |
 | 6 | [Omer Abdelaziz](https://github.com/OmerAbdel-aziz) <sub>&#64;OmerAbdel-aziz</sub> | **24** | #39 |
 | 7 | [Anas Houran](https://github.com/Anasshouran) <sub>&#64;Anasshouran</sub> | **21** | #14 |
-| 8 | [OMER SAEED](https://github.com/blacksud0) <sub>&#64;blacksud0</sub> | **16** | #169 |
+| 8 | [OMER SAEED](https://github.com/blacksud0) <sub>&#64;blacksud0</sub> | **17** | #169 |
 | 9 | [shareef](https://github.com/sherif414) <sub>&#64;sherif414</sub> | **15** | #10 |
 | 10 | [Ashraf Alhaj](https://github.com/hacktolove) <sub>&#64;hacktolove</sub> | **14** | #91 |
 

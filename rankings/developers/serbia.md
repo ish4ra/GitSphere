@@ -759,9 +759,9 @@
 | 125 | [Tomislav Jovanovic](https://github.com/zombie) <sub>&#64;zombie</sub> | **122** | 47 | <sub>Serbia</sub> |
 | 126 | [Arsen Arsenović](https://github.com/ArsenArsen) <sub>&#64;ArsenArsen</sub> | **121** | 66 | <sub>Belgrade, Serbia</sub> |
 | 127 | [Danijel Markovic](https://github.com/dmark1029) <sub>&#64;dmark1029</sub> | **121** | 49 | <sub>Serbia</sub> |
-| 128 | [Nemanja Peruničić](https://github.com/nemper) <sub>&#64;nemper</sub> | **121** | 4 | <sub>Novi Sad, Serbia</sub> |
-| 129 | [CodeMyst](https://github.com/CodeMyst) <sub>&#64;CodeMyst</sub> | **120** | 80 | <sub>Serbia</sub> |
-| 130 | [Ermakov Petr](https://github.com/ermakovpetr) <sub>&#64;ermakovpetr</sub> | **120** | 64 | <sub>Serbia</sub> |
+| 128 | [CodeMyst](https://github.com/CodeMyst) <sub>&#64;CodeMyst</sub> | **120** | 80 | <sub>Serbia</sub> |
+| 129 | [Ermakov Petr](https://github.com/ermakovpetr) <sub>&#64;ermakovpetr</sub> | **120** | 64 | <sub>Serbia</sub> |
+| 130 | [Nemanja Peruničić](https://github.com/nemper) <sub>&#64;nemper</sub> | **120** | 4 | <sub>Novi Sad, Serbia</sub> |
 | 131 | [onajlikezz](https://github.com/onajlikezz) <sub>&#64;onajlikezz</sub> | **119** | 10 | <sub>Serbia</sub> |
 | 132 | [Vadim Tsesko](https://github.com/incubos) <sub>&#64;incubos</sub> | **118** | 68 | <sub>Serbia</sub> |
 | 133 | [Lazar Telebak](https://github.com/Lazar-T) <sub>&#64;Lazar-T</sub> | **118** | 28 | <sub>Serbia</sub> |

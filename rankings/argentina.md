@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/dragula"><b>bevacqua/dragula</b></a><br><sub>:ok&#95;hand: Drag and drop so simple it hurts</sub></td>
-<td align="right"><b>22,098</b></td>
+<td align="right"><b>22,097</b></td>
 <td align="right">1,903</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/maurosoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maurosoria/dirsearch"><b>maurosoria/dirsearch</b></a><br><sub>Web path scanner</sub></td>
-<td align="right"><b>15,207</b></td>
-<td align="right">2,472</td>
+<td align="right"><b>15,206</b></td>
+<td align="right">2,473</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/software-papers"><b>facundoolano/software-papers</b></a><br><sub>📚 A curated list of papers for Software Engineers</sub></td>
-<td align="right"><b>6,645</b></td>
+<td align="right"><b>6,646</b></td>
 <td align="right">341</td>
 <td>Python</td>
 </tr>
@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/gerardog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardog/gsudo"><b>gerardog/gsudo</b></a><br><sub>Sudo for Windows</sub></td>
-<td align="right"><b>6,096</b></td>
+<td align="right"><b>6,098</b></td>
 <td align="right">165</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/sammwyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sammwyy/MikuMikuBeam"><b>sammwyy/MikuMikuBeam</b></a><br><sub>An open-source network stresser tool but it&#39;s Hatsune Miku</sub></td>
-<td align="right"><b>5,892</b></td>
+<td align="right"><b>5,893</b></td>
 <td align="right">532</td>
 <td>Go</td>
 </tr>

@@ -1170,12 +1170,12 @@
 | 520 | [Abdallah Hameed](https://github.com/Abdallah-Hameed) <sub>&#64;Abdallah-Hameed</sub> | **6** | 7 | <sub>Syria</sub> |
 | 521 | [Abdulrahman Hilal](https://github.com/abdhilal) <sub>&#64;abdhilal</sub> | **6** | 7 | <sub>Syria-Idlib</sub> |
 | 522 | [M.saeed almasmom](https://github.com/saeed-almasmoum) <sub>&#64;saeed-almasmoum</sub> | **6** | 7 | <sub>syria- Homs</sub> |
-| 523 | [Sara](https://github.com/Sara-Makhlouf) <sub>&#64;Sara-Makhlouf</sub> | **6** | 7 | <sub>safita</sub> |
-| 524 | [Talal Alrwas](https://github.com/talalalrwas) <sub>&#64;talalalrwas</sub> | **6** | 7 | <sub>Damascus, Syria</sub> |
-| 525 | [Basheer Shahrour](https://github.com/basheer-shahrour) <sub>&#64;basheer-shahrour</sub> | **6** | 6 | <sub>Aleppo, Syria</sub> |
-| 526 | [Mohammad Al-Dakkak](https://github.com/MHD-53) <sub>&#64;MHD-53</sub> | **6** | 6 | <sub>Damascus, Syria</sub> |
-| 527 | [Musa Matini](https://github.com/musamatini) <sub>&#64;musamatini</sub> | **6** | 6 | <sub>Syria/Damascus</sub> |
-| 528 | [Saleh Orod](https://github.com/Saleharoud) <sub>&#64;Saleharoud</sub> | **6** | 6 | <sub>Syria-aleppo</sub> |
+| 523 | [Saleh Orod](https://github.com/Saleharoud) <sub>&#64;Saleharoud</sub> | **6** | 7 | <sub>Syria-aleppo</sub> |
+| 524 | [Sara](https://github.com/Sara-Makhlouf) <sub>&#64;Sara-Makhlouf</sub> | **6** | 7 | <sub>safita</sub> |
+| 525 | [Talal Alrwas](https://github.com/talalalrwas) <sub>&#64;talalalrwas</sub> | **6** | 7 | <sub>Damascus, Syria</sub> |
+| 526 | [Basheer Shahrour](https://github.com/basheer-shahrour) <sub>&#64;basheer-shahrour</sub> | **6** | 6 | <sub>Aleppo, Syria</sub> |
+| 527 | [Mohammad Al-Dakkak](https://github.com/MHD-53) <sub>&#64;MHD-53</sub> | **6** | 6 | <sub>Damascus, Syria</sub> |
+| 528 | [Musa Matini](https://github.com/musamatini) <sub>&#64;musamatini</sub> | **6** | 6 | <sub>Syria/Damascus</sub> |
 | 529 | [AmrKallab](https://github.com/AmrKallab) <sub>&#64;AmrKallab</sub> | **6** | 5 | <sub>Latakia , Syria</sub> |
 | 530 | [Zain Ahmad](https://github.com/Zain00F) <sub>&#64;Zain00F</sub> | **6** | 5 | <sub>Syria, Damascus</sub> |
 | 531 | [عبد الرحمن زكري](https://github.com/AbdalrahmanZakari) <sub>&#64;AbdalrahmanZakari</sub> | **6** | 4 | <sub>Syria</sub> |

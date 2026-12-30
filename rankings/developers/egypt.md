@@ -1222,15 +1222,15 @@
 | 572 | [Ahmed Nassar](https://github.com/inassar0) <sub>&#64;inassar0</sub> | **118** | 59 | <sub>New Cairo, Egypt</sub> |
 | 573 | [Mohamed Khattab](https://github.com/Mohamed-khattab) <sub>&#64;Mohamed-khattab</sub> | **118** | 49 | <sub>Alexandria, Egypt</sub> |
 | 574 | [Ahmed Nabil](https://github.com/AhmedNMahran) <sub>&#64;AhmedNMahran</sub> | **118** | 31 | <sub>Cairo/Egypt</sub> |
-| 575 | [Hanan Mansour](https://github.com/hananmansour) <sub>&#64;hananmansour</sub> | **118** | 15 | <sub>Egypt</sub> |
-| 576 | [Mohamed F.](https://github.com/lenamueuqth) <sub>&#64;lenamueuqth</sub> | **118** | 15 | <sub>Cairo, Egypt</sub> |
-| 577 | [Abdelhaseb Eldgoy](https://github.com/AbD02018) <sub>&#64;AbD02018</sub> | **118** | 10 | <sub>Egypt</sub> |
-| 578 | [Tarek Mohamed Abdalla](https://github.com/TarekkMA) <sub>&#64;TarekkMA</sub> | **117** | 164 | <sub>Egypt</sub> |
-| 579 | [Ahmed Faraj](https://github.com/Ahmad-Faraj) <sub>&#64;Ahmad-Faraj</sub> | **117** | 84 | <sub>Portsaid, Egypt</sub> |
-| 580 | [Mohammed Sayed](https://github.com/mosayed01) <sub>&#64;mosayed01</sub> | **117** | 57 | <sub>Cairo, Egypt</sub> |
-| 581 | [Ahmed Osman](https://github.com/AhmedOsmanDev) <sub>&#64;AhmedOsmanDev</sub> | **117** | 53 | <sub>Egypt</sub> |
-| 582 | [Nader Elsayed bekir](https://github.com/Naderbekir88) <sub>&#64;Naderbekir88</sub> | **117** | 44 | <sub>Mansoura, Dakahlia, Egypt</sub> |
-| 583 | [Ahmed Abdelfattah](https://github.com/Ta7a21) <sub>&#64;Ta7a21</sub> | **117** | 29 | <sub>Cairo, Egypt</sub> |
+| 575 | [Ahmed Abdelfattah](https://github.com/Ta7a21) <sub>&#64;Ta7a21</sub> | **118** | 29 | <sub>Cairo, Egypt</sub> |
+| 576 | [Hanan Mansour](https://github.com/hananmansour) <sub>&#64;hananmansour</sub> | **118** | 15 | <sub>Egypt</sub> |
+| 577 | [Mohamed F.](https://github.com/lenamueuqth) <sub>&#64;lenamueuqth</sub> | **118** | 15 | <sub>Cairo, Egypt</sub> |
+| 578 | [Abdelhaseb Eldgoy](https://github.com/AbD02018) <sub>&#64;AbD02018</sub> | **118** | 10 | <sub>Egypt</sub> |
+| 579 | [Tarek Mohamed Abdalla](https://github.com/TarekkMA) <sub>&#64;TarekkMA</sub> | **117** | 164 | <sub>Egypt</sub> |
+| 580 | [Ahmed Faraj](https://github.com/Ahmad-Faraj) <sub>&#64;Ahmad-Faraj</sub> | **117** | 84 | <sub>Portsaid, Egypt</sub> |
+| 581 | [Mohammed Sayed](https://github.com/mosayed01) <sub>&#64;mosayed01</sub> | **117** | 57 | <sub>Cairo, Egypt</sub> |
+| 582 | [Ahmed Osman](https://github.com/AhmedOsmanDev) <sub>&#64;AhmedOsmanDev</sub> | **117** | 53 | <sub>Egypt</sub> |
+| 583 | [Nader Elsayed bekir](https://github.com/Naderbekir88) <sub>&#64;Naderbekir88</sub> | **117** | 44 | <sub>Mansoura, Dakahlia, Egypt</sub> |
 | 584 | [ALShafii](https://github.com/AL5hafii) <sub>&#64;AL5hafii</sub> | **117** | 1 | <sub>Egypt</sub> |
 | 585 | [Mahmoud Nasser Abdulhamed](https://github.com/MahmoudNasser01) <sub>&#64;MahmoudNasser01</sub> | **116** | 86 | <sub>Cairo</sub> |
 | 586 | [Abd El-Rahman Mostafa](https://github.com/abdulrahmannmostafa) <sub>&#64;abdulrahmannmostafa</sub> | **116** | 81 | <sub>Cairo, Egypt</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

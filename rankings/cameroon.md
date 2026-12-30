@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/circle"><b>ln-dev7/circle</b></a><br><sub>UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows trackin…</sub></td>
-<td align="right"><b>4,809</b></td>
-<td align="right">504</td>
+<td align="right"><b>4,810</b></td>
+<td align="right">506</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
-- **Location discovery:** term 69 of 115 in round 1.
+- **Location discovery:** term 70 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/colima"><b>abiosoft/colima</b></a><br><sub>Container runtimes on macOS (and Linux) with minimal setup</sub></td>
-<td align="right"><b>32,189</b></td>
-<td align="right">675</td>
+<td align="right"><b>32,197</b></td>
+<td align="right">676</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/kiri"><b>libracoder/kiri</b></a><br><sub>A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes…</sub></td>
-<td align="right"><b>19,701</b></td>
-<td align="right">989</td>
+<td align="right"><b>19,811</b></td>
+<td align="right">998</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/appcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appcypher/awesome-mcp-servers"><b>appcypher/awesome-mcp-servers</b></a> <sub>archived</sub><br><sub>Awesome MCP Servers - A curated list of Model Context Protocol servers</sub></td>
-<td align="right"><b>5,872</b></td>
-<td align="right">3,638</td>
+<td align="right"><b>5,871</b></td>
+<td align="right">3,662</td>
 <td>—</td>
 </tr>
 <tr>

@@ -977,16 +977,16 @@
 | 141 | [Mohammad Faizan Atiq](https://github.com/mfaizanatiq) <sub>&#64;mfaizanatiq</sub> | **147** | 134 | 0 | 0 | 0 |
 | 142 | [Safwan Abdurahiman Kavil](https://github.com/safwan-sk2110900) <sub>&#64;safwan-sk2110900</sub> | **146** | 130 | 5 | 0 | 4 |
 | 143 | [Shabbar Ali](https://github.com/devthenoone) <sub>&#64;devthenoone</sub> | **145** | 128 | 2 | 1 | 0 |
-| 144 | [Tasir](https://github.com/boss2236) <sub>&#64;boss2236</sub> | **139** | 114 | 12 | 0 | 0 |
-| 145 | [Niyi Royce](https://github.com/NiyiRoyce) <sub>&#64;NiyiRoyce</sub> | **138** | 131 | 0 | 0 | 0 |
-| 146 | [Syed Fuaad](https://github.com/f4fuaad) <sub>&#64;f4fuaad</sub> | **137** | 94 | 0 | 0 | 0 |
-| 147 | [hadi](https://github.com/soul-less-king) <sub>&#64;soul-less-king</sub> | **135** | 127 | 0 | 0 | 0 |
-| 148 | [Jad](https://github.com/jnh12) <sub>&#64;jnh12</sub> | **135** | 111 | 22 | 0 | 0 |
-| 149 | [Ijas Ahamed](https://github.com/Ijaz101) <sub>&#64;Ijaz101</sub> | **134** | 128 | 0 | 0 | 0 |
-| 150 | [Elwalied Elnour](https://github.com/waliedAfro) <sub>&#64;waliedAfro</sub> | **134** | 91 | 9 | 0 | 0 |
-| 151 | [Andreas F.](https://github.com/AndreasFragkop) <sub>&#64;AndreasFragkop</sub> | **133** | 125 | 1 | 0 | 0 |
-| 152 | [Youssef Ben Ayed](https://github.com/youssef-deve-er) <sub>&#64;youssef-deve-er</sub> | **131** | 116 | 0 | 0 | 0 |
-| 153 | [Abdalwahab Eltahir](https://github.com/AbdalwahabEltahir) <sub>&#64;AbdalwahabEltahir</sub> | **131** | 70 | 25 | 5 | 6 |
+| 144 | [Tasir](https://github.com/boss2236) <sub>&#64;boss2236</sub> | **143** | 117 | 12 | 0 | 0 |
+| 145 | [Syed Fuaad](https://github.com/f4fuaad) <sub>&#64;f4fuaad</sub> | **139** | 95 | 0 | 0 | 0 |
+| 146 | [hadi](https://github.com/soul-less-king) <sub>&#64;soul-less-king</sub> | **135** | 127 | 0 | 0 | 0 |
+| 147 | [Jad](https://github.com/jnh12) <sub>&#64;jnh12</sub> | **135** | 111 | 22 | 0 | 0 |
+| 148 | [Ijas Ahamed](https://github.com/Ijaz101) <sub>&#64;Ijaz101</sub> | **134** | 128 | 0 | 0 | 0 |
+| 149 | [Elwalied Elnour](https://github.com/waliedAfro) <sub>&#64;waliedAfro</sub> | **134** | 91 | 9 | 0 | 0 |
+| 150 | [Andreas F.](https://github.com/AndreasFragkop) <sub>&#64;AndreasFragkop</sub> | **133** | 125 | 1 | 0 | 0 |
+| 151 | [Youssef Ben Ayed](https://github.com/youssef-deve-er) <sub>&#64;youssef-deve-er</sub> | **131** | 116 | 0 | 0 | 0 |
+| 152 | [Abdalwahab Eltahir](https://github.com/AbdalwahabEltahir) <sub>&#64;AbdalwahabEltahir</sub> | **131** | 70 | 25 | 5 | 6 |
+| 153 | [Niyi Royce](https://github.com/NiyiRoyce) <sub>&#64;NiyiRoyce</sub> | **130** | 124 | 0 | 0 | 0 |
 | 154 | [Eduardo Feo-Flushing](https://github.com/EduardoFF) <sub>&#64;EduardoFF</sub> | **130** | 120 | 3 | 0 | 0 |
 | 155 | [Mohammed Rishin Poolat](https://github.com/rishinpoolat) <sub>&#64;rishinpoolat</sub> | **129** | 108 | 19 | 0 | 0 |
 | 156 | [Syed Taha Ali](https://github.com/syed-taha-ali) <sub>&#64;syed-taha-ali</sub> | **129** | 99 | 26 | 0 | 0 |

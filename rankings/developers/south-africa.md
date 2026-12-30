@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/rizonesoft"><img src="https://avatars.githubusercontent.com/u/8640728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizonesoft"><b>Derick Payne</b></a><br><sub>&#64;rizonesoft</sub></td>
+<td align="right"><b>304</b></td>
+<td align="right">36</td>
+<td><sub>South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/ChappyInnova"><img src="https://avatars.githubusercontent.com/u/117151443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChappyInnova"><b>Chappy Strydom</b></a><br><sub>&#64;ChappyInnova</sub></td>
 <td align="right"><b>304</b></td>
 <td align="right">0</td>
 <td><sub>Port Elizabeth</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/rizonesoft"><img src="https://avatars.githubusercontent.com/u/8640728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizonesoft"><b>Derick Payne</b></a><br><sub>&#64;rizonesoft</sub></td>
-<td align="right"><b>302</b></td>
-<td align="right">36</td>
-<td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -810,16 +810,16 @@
 | 176 | [Adrian Moisey](https://github.com/adrianmoisey) <sub>&#64;adrianmoisey</sub> | **123** | 163 | <sub>Cape Town, South Africa</sub> |
 | 177 | [Saul van der Walt](https://github.com/SaulDoesCode) <sub>&#64;SaulDoesCode</sub> | **123** | 67 | <sub>South Africa</sub> |
 | 178 | [Rehno Lindeque](https://github.com/rehno-lindeque) <sub>&#64;rehno-lindeque</sub> | **122** | 189 | <sub>Pretoria, South Africa</sub> |
-| 179 | [Tim Jenkin](https://github.com/Vulacode) <sub>&#64;Vulacode</sub> | **122** | 8 | <sub>Cape Town, South Africa</sub> |
-| 180 | [Andre Vermeulen](https://github.com/avermeulen) <sub>&#64;avermeulen</sub> | **121** | 199 | <sub>Cape Town, South Africa</sub> |
-| 181 | [Riyaaz Singh](https://github.com/Riyaazct) <sub>&#64;Riyaazct</sub> | **121** | 67 | <sub>Cape Town, South Africa</sub> |
-| 182 | [Thabo M.](https://github.com/srisawatanan) <sub>&#64;srisawatanan</sub> | **121** | 17 | <sub>Johannesburg, South Africa</sub> |
+| 179 | [Thabo M.](https://github.com/srisawatanan) <sub>&#64;srisawatanan</sub> | **122** | 17 | <sub>Johannesburg, South Africa</sub> |
+| 180 | [Tim Jenkin](https://github.com/Vulacode) <sub>&#64;Vulacode</sub> | **122** | 8 | <sub>Cape Town, South Africa</sub> |
+| 181 | [Andre Vermeulen](https://github.com/avermeulen) <sub>&#64;avermeulen</sub> | **121** | 199 | <sub>Cape Town, South Africa</sub> |
+| 182 | [Riyaaz Singh](https://github.com/Riyaazct) <sub>&#64;Riyaazct</sub> | **121** | 67 | <sub>Cape Town, South Africa</sub> |
 | 183 | [Jacqui Muller](https://github.com/JacquiM) <sub>&#64;JacquiM</sub> | **120** | 52 | <sub>South Africa</sub> |
 | 184 | [Senyo Simpson](https://github.com/senyosimpson) <sub>&#64;senyosimpson</sub> | **120** | 33 | <sub>Cape Town</sub> |
-| 185 | [Jason Chalom](https://github.com/TRex22) <sub>&#64;TRex22</sub> | **119** | 172 | <sub>Johannesburg, Gauteng, South Af…</sub> |
-| 186 | [Martin Kruger](https://github.com/martink-rsa) <sub>&#64;martink-rsa</sub> | **119** | 107 | <sub>Cape Town, South Africa</sub> |
-| 187 | [Marco Carreira](https://github.com/MarcoVCarreira) <sub>&#64;MarcoVCarreira</sub> | **119** | 13 | <sub>Cape Town South Africa</sub> |
-| 188 | [Tumelo Edward Ntsilo](https://github.com/TumeloNtsilo) <sub>&#64;TumeloNtsilo</sub> | **118** | 19 | <sub>Johannesburg</sub> |
+| 185 | [Marco Carreira](https://github.com/MarcoVCarreira) <sub>&#64;MarcoVCarreira</sub> | **120** | 13 | <sub>Cape Town South Africa</sub> |
+| 186 | [Jason Chalom](https://github.com/TRex22) <sub>&#64;TRex22</sub> | **119** | 172 | <sub>Johannesburg, Gauteng, South Af…</sub> |
+| 187 | [Martin Kruger](https://github.com/martink-rsa) <sub>&#64;martink-rsa</sub> | **119** | 107 | <sub>Cape Town, South Africa</sub> |
+| 188 | [Tumelo Edward Ntsilo](https://github.com/TumeloNtsilo) <sub>&#64;TumeloNtsilo</sub> | **119** | 19 | <sub>Johannesburg</sub> |
 | 189 | [Matthew Baas](https://github.com/RF5) <sub>&#64;RF5</sub> | **116** | 22 | <sub>Western Cape, South Africa</sub> |
 | 190 | [Dirk Brand](https://github.com/dirkbrnd) <sub>&#64;dirkbrnd</sub> | **116** | 7 | <sub>Stellenbosch, South Africa</sub> |
 | 191 | [Thabang Mposula](https://github.com/iarxii) <sub>&#64;iarxii</sub> | **114** | 117 | <sub>Johannesburg, South Africa</sub> |
@@ -1674,10 +1674,10 @@
 | Western Cape | 8 | ▎ | #17 <a href="https://github.com/mortolian">&#64;mortolian</a> |
 | Midrand | 7 | ▎ | #74 <a href="https://github.com/GregSithole">&#64;GregSithole</a> |
 | Stellenbosch | 6 | ▎ | #135 <a href="https://github.com/DawievLill">&#64;DawievLill</a> |
-| Cape Town South Africa | 4 | ▏ | #187 <a href="https://github.com/MarcoVCarreira">&#64;MarcoVCarreira</a> |
+| Cape Town South Africa | 4 | ▏ | #185 <a href="https://github.com/MarcoVCarreira">&#64;MarcoVCarreira</a> |
 | Sandton | 4 | ▏ | #253 <a href="https://github.com/gtchakama">&#64;gtchakama</a> |
 | Remote | 3 | ▏ | #34 <a href="https://github.com/mrackwitz">&#64;mrackwitz</a> |
-| Port Elizabeth | 3 | ▏ | #54 <a href="https://github.com/ChappyInnova">&#64;ChappyInnova</a> |
+| Port Elizabeth | 3 | ▏ | #55 <a href="https://github.com/ChappyInnova">&#64;ChappyInnova</a> |
 | George | 3 | ▏ | #109 <a href="https://github.com/Louisvdw">&#64;Louisvdw</a> |
 | Polokwane | 3 | ▏ | #126 <a href="https://github.com/muhammadalkhaya">&#64;muhammadalkhaya</a> |
 | East London | 3 | ▏ | #131 <a href="https://github.com/red-outrunner">&#64;red-outrunner</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

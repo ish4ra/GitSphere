@@ -25,42 +25,42 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HunxByts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HunxByts/GhostTrack"><b>HunxByts/GhostTrack</b></a> <sub>archived</sub><br><sub>Useful tool to track location or mobile number</sub></td>
-<td align="right"><b>21,271</b></td>
-<td align="right">2,906</td>
+<td align="right"><b>21,279</b></td>
+<td align="right">2,917</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/OpenWA"><b>rmyndharis/OpenWA</b></a><br><sub>Free, Open Source, Self-Hosted WhatsApp API Gateway</sub></td>
-<td align="right"><b>18,158</b></td>
-<td align="right">4,214</td>
+<td align="right"><b>18,167</b></td>
+<td align="right">4,224</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/miqdadbadjuber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miqdadbadjuber/anti-slop"><b>miqdadbadjuber/anti-slop</b></a><br><sub>Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.</sub></td>
-<td align="right"><b>12,066</b></td>
-<td align="right">804</td>
+<td align="right"><b>12,115</b></td>
+<td align="right">807</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Kristories.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kristories/awesome-guidelines"><b>Kristories/awesome-guidelines</b></a><br><sub>Programming style, best practices, and coding conventions.</sub></td>
-<td align="right"><b>11,373</b></td>
+<td align="right"><b>11,379</b></td>
 <td align="right">617</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/infosecn1nja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecn1nja/Red-Teaming-Toolkit"><b>infosecn1nja/Red-Teaming-Toolkit</b></a><br><sub>This repository contains cutting-edge open-source security tools (OST) for a red teamer and threat hunter.</sub></td>
-<td align="right"><b>10,983</b></td>
-<td align="right">2,406</td>
+<td align="right"><b>10,984</b></td>
+<td align="right">2,407</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/faisalman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faisalman/ua-parser-js"><b>faisalman/ua-parser-js</b></a><br><sub>UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI…</sub></td>
-<td align="right"><b>10,222</b></td>
+<td align="right"><b>10,224</b></td>
 <td align="right">1,221</td>
 <td>JavaScript</td>
 </tr>
@@ -68,13 +68,13 @@
 <td align="right">7</td>
 <td><img src="https://github.com/alsyundawy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS"><b>alsyundawy/Microsoft-Office-For-MacOS</b></a> <sub>archived</sub><br><sub>Installer Microsoft Office For MacOS</sub></td>
 <td align="right"><b>8,601</b></td>
-<td align="right">1,176</td>
+<td align="right">1,179</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/zetbaitsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zetbaitsu/Compressor"><b>zetbaitsu/Compressor</b></a><br><sub>An android image compression library.</sub></td>
-<td align="right"><b>7,228</b></td>
+<td align="right"><b>7,225</b></td>
 <td align="right">960</td>
 <td>Kotlin</td>
 </tr>
@@ -88,22 +88,22 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/apkleaks"><b>dwisiswant0/apkleaks</b></a><br><sub>Scanning APK file for URIs, endpoints &amp; secrets.</sub></td>
-<td align="right"><b>6,435</b></td>
+<td align="right"><b>6,433</b></td>
 <td align="right">608</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/farizdotid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farizdotid/DAFTAR-API-LOKAL-INDONESIA"><b>farizdotid/DAFTAR-API-LOKAL-INDONESIA</b></a><br><sub>Berisi API tentang Data Indonesia ataupun API yang dibuat oleh developer Indonesia &lt;3</sub></td>
-<td align="right"><b>5,424</b></td>
-<td align="right">1,528</td>
+<td align="right"><b>5,423</b></td>
+<td align="right">1,527</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/aldinokemal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice"><b>aldinokemal/go-whatsapp-web-multidevice</b></a><br><sub>GOWA - WhatsApp REST API with support for UI, Voice &amp; Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built wit…</sub></td>
-<td align="right"><b>5,384</b></td>
-<td align="right">1,316</td>
+<td align="right"><b>5,385</b></td>
+<td align="right">1,318</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -116,22 +116,22 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/infosecn1nja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecn1nja/AD-Attack-Defense"><b>infosecn1nja/AD-Attack-Defense</b></a><br><sub>Attack and defend active directory using modern post exploitation adversary tradecraft activity</sub></td>
-<td align="right"><b>4,899</b></td>
-<td align="right">1,087</td>
+<td align="right"><b>4,900</b></td>
+<td align="right">1,086</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ericc-ch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericc-ch/copilot-api"><b>ericc-ch/copilot-api</b></a><br><sub>Turn GitHub Copilot into OpenAI/Anthropic API compatible server. Usable with Claude Code!</sub></td>
-<td align="right"><b>4,161</b></td>
-<td align="right">670</td>
+<td align="right"><b>4,160</b></td>
+<td align="right">668</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/bangtutorial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangtutorial/bang-motion"><b>bangtutorial/bang-motion</b></a><br><sub>Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer styles that…</sub></td>
-<td align="right"><b>4,077</b></td>
-<td align="right">502</td>
+<td align="right"><b>4,096</b></td>
+<td align="right">505</td>
 <td>HTML</td>
 </tr>
 <tr>

@@ -5,9 +5,9 @@
 "country": {"code":"BG","name":"Bulgaria","slug":"bulgaria"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":25,"candidates":2478,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":140,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":25,"candidates":2470,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":140,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjE5OTEyOTY=","login":"ggerganov","name":"Georgi Gerganov","url":"https://github.com/ggerganov","avatarUrl":"https://avatars.githubusercontent.com/u/1991296?s=80&v=4","followers":21840,"publicRepos":73,"location":"Sofia, Bulgaria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
+  {"rank":1,"id":"MDQ6VXNlcjE5OTEyOTY=","login":"ggerganov","name":"Georgi Gerganov","url":"https://github.com/ggerganov","avatarUrl":"https://avatars.githubusercontent.com/u/1991296?s=80&v=4","followers":21824,"publicRepos":73,"location":"Sofia, Bulgaria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjQ4ODM4NzM3","login":"ip681","name":"Ivo Petkov","url":"https://github.com/ip681","avatarUrl":"https://avatars.githubusercontent.com/u/48838737?s=80&v=4","followers":7438,"publicRepos":20,"location":"Sofia, Bulgaria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":3,"id":"MDQ6VXNlcjMyMTA3NjUy","login":"MariyaSha","name":"Mariya","url":"https://github.com/MariyaSha","avatarUrl":"https://avatars.githubusercontent.com/u/32107652?s=80&v=4","followers":6464,"publicRepos":100,"location":"Sofia, Bulgaria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":4,"id":"MDQ6VXNlcjEwMzg4Mg==","login":"bbatsov","name":"Bozhidar Batsov","url":"https://github.com/bbatsov","avatarUrl":"https://avatars.githubusercontent.com/u/103882?s=80&v=4","followers":4836,"publicRepos":178,"location":"Bulgaria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB1lRWQ","login":"MLambev","name":"Momchil Lambev","url":"https://github.com/MLambev","avatarUrl":"https://avatars.githubusercontent.com/u/123294041?s=80&v=4","followers":25,"publicRepos":5,"location":"Varna, Bulgaria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjM4ODUzOTEz","login":"AlexDochioiu","name":"Alexandru Dochioiu","url":"https://github.com/AlexDochioiu","avatarUrl":"https://avatars.githubusercontent.com/u/38853913?s=80&v=4","followers":25,"location":"Sofia, BG","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "2e10f1288baea44d",
-"updatedAt": "2026-12-30T23:11:39.471Z",
+"contentHash": "e9db50b9160b8734",
+"updatedAt": "2026-12-30T23:51:12.164Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T23:11:39.471Z"
+"generatedAt": "2026-12-30T23:51:12.164Z"
 }

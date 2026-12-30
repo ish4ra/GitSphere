@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/inputsh"><img src="https://avatars.githubusercontent.com/u/4890548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inputsh"><b>Aleksandar Todorović</b></a><br><sub>&#64;inputsh</sub></td>
-<td align="right"><b>747</b></td>
+<td align="right"><b>749</b></td>
 <td align="right">100</td>
 <td><sub>Sarajevo, Bosnia &amp; Herzegovina</sub></td>
 </tr>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/sake92"><img src="https://avatars.githubusercontent.com/u/12010694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sake92"><b>Sakib Hadžiavdić</b></a><br><sub>&#64;sake92</sub></td>
 <td align="right"><b>121</b></td>
-<td align="right">175</td>
+<td align="right">180</td>
 <td><sub>Sarajevo, Bosnia</sub></td>
 </tr>
 <tr>
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,287 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 89 of 123 in round 1.
+- Organizations are excluded. 2,281 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 92 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

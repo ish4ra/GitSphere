@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;90k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;91k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
 
 </div>
 
@@ -32,22 +32,22 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/InukaAsith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InukaAsith/TwinDesk"><b>InukaAsith/TwinDesk</b></a><br><sub>All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notificat…</sub></td>
-<td align="right"><b>8,428</b></td>
-<td align="right">718</td>
+<td align="right"><b>8,578</b></td>
+<td align="right">727</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/lakinduakash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakinduakash/linux-wifi-hotspot"><b>lakinduakash/linux-wifi-hotspot</b></a><br><sub>Feature-rich wifi hotspot creator for Linux which provides both GUI and command-line interface. It is also able to crea…</sub></td>
-<td align="right"><b>4,490</b></td>
+<td align="right"><b>4,491</b></td>
 <td align="right">406</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/essentials"><b>sameerasw/essentials</b></a><br><sub>Essential tools and mods for Android nerds</sub></td>
-<td align="right"><b>4,391</b></td>
-<td align="right">142</td>
+<td align="right"><b>4,406</b></td>
+<td align="right">143</td>
 <td>Kotlin</td>
 </tr>
 <tr>

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Marlin"><b>MarlinFirmware/Marlin</b></a><br><sub>Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers. Marlin supports all commo…</sub></td>
-<td align="right"><b>17,723</b></td>
-<td align="right">19,745</td>
+<td align="right"><b>17,719</b></td>
+<td align="right">19,748</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -39,29 +39,29 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite"><b>ublue-os/bazzite</b></a><br><sub>Bazzite makes gaming and everyday use smoother and simpler across desktop PCs, handhelds, tablets, and home theater PCs.</sub></td>
-<td align="right"><b>9,554</b></td>
-<td align="right">1,209</td>
+<td align="right"><b>9,560</b></td>
+<td align="right">1,210</td>
 <td>Just</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a><br><sub>Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and ot…</sub></td>
-<td align="right"><b>6,794</b></td>
-<td align="right">382</td>
+<td align="right"><b>6,806</b></td>
+<td align="right">383</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/rustformers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustformers/llm"><b>rustformers/llm</b></a> <sub>archived</sub><br><sub>&#91;Unmaintained, see README&#93; An ecosystem of Rust libraries for working with large language models</sub></td>
-<td align="right"><b>6,140</b></td>
+<td align="right"><b>6,139</b></td>
 <td align="right">380</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a><br><sub>Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponso…</sub></td>
-<td align="right"><b>4,077</b></td>
-<td align="right">4,249</td>
+<td align="right"><b>4,082</b></td>
+<td align="right">4,254</td>
 <td>TypeScript</td>
 </tr>
 <tr>

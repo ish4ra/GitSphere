@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/rubenlagus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubenlagus/TelegramBots"><b>rubenlagus/TelegramBots</b></a><br><sub>Java library to create bots using Telegram Bots API</sub></td>
-<td align="right"><b>5,580</b></td>
+<td align="right"><b>5,581</b></td>
 <td align="right">1,365</td>
 <td>Java</td>
 </tr>
@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/bukosabino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bukosabino/ta"><b>bukosabino/ta</b></a><br><sub>Technical Analysis Library using Pandas and Numpy</sub></td>
 <td align="right"><b>5,307</b></td>
-<td align="right">1,166</td>
+<td align="right">1,167</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 21 | ████████ | 617 | #13 <a href="https://github.com/Jerry-Master/KAN-benchmarking">Jerry-Master/KAN-benchmarking</a> |
-| Java | 13 | █████ | 8.5k | #1 <a href="https://github.com/rubenlagus/TelegramBots">rubenlagus/TelegramBots</a> |
+| Java | 13 | █████ | 8.6k | #1 <a href="https://github.com/rubenlagus/TelegramBots">rubenlagus/TelegramBots</a> |
 | Jupyter Notebook | 9 | ███▍ | 5.6k | #2 <a href="https://github.com/bukosabino/ta">bukosabino/ta</a> |
 | C++ | 7 | ██▋ | 126 | #29 <a href="https://github.com/dmolina/cec2013lsgo">dmolina/cec2013lsgo</a> |
 | JavaScript | 6 | ██▎ | 183 | #20 <a href="https://github.com/bukosabino/truffle-voting-dapp">bukosabino/truffle-voting-dapp</a> |

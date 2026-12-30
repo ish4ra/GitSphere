@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DevOps-Roadmap"><b>milanm/DevOps-Roadmap</b></a><br><sub>DevOps Roadmap for 2026. with learning resources</sub></td>
-<td align="right"><b>21,163</b></td>
+<td align="right"><b>21,166</b></td>
 <td align="right">3,595</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox"><b>morhetz/gruvbox</b></a><br><sub>Retro groove color scheme for Vim</sub></td>
-<td align="right"><b>15,883</b></td>
-<td align="right">1,118</td>
+<td align="right"><b>15,882</b></td>
+<td align="right">1,117</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/semaphoreui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semaphoreui/semaphore"><b>semaphoreui/semaphore</b></a><br><sub>Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.</sub></td>
-<td align="right"><b>14,667</b></td>
-<td align="right">1,386</td>
+<td align="right"><b>14,669</b></td>
+<td align="right">1,387</td>
 <td>Go</td>
 </tr>
 <tr>

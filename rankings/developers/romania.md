@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/eugenp"><img src="https://avatars.githubusercontent.com/u/1022859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eugenp"><b>Eugen</b></a><br><sub>&#64;eugenp</sub></td>
-<td align="right"><b>10,889</b></td>
+<td align="right"><b>10,890</b></td>
 <td align="right">3</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ntdevlabs"><img src="https://avatars.githubusercontent.com/u/38796849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntdevlabs"><b>NTDEV</b></a><br><sub>&#64;ntdevlabs</sub></td>
-<td align="right"><b>2,548</b></td>
+<td align="right"><b>2,549</b></td>
 <td align="right">5</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/valinet"><img src="https://avatars.githubusercontent.com/u/6503598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valinet"><b>Valentin Radu</b></a><br><sub>&#64;valinet</sub></td>
-<td align="right"><b>1,769</b></td>
+<td align="right"><b>1,773</b></td>
 <td align="right">62</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -804,7 +804,7 @@
 | 170 | [Dread Knight](https://github.com/DreadKnight) <sub>&#64;DreadKnight</sub> | **125** | 41 | <sub>Romania</sub> |
 | 171 | [Robert Lucian Chiriac](https://github.com/RobertLucian) <sub>&#64;RobertLucian</sub> | **124** | 49 | <sub>Bucharest, Romania</sub> |
 | 172 | [Dan Cojocar](https://github.com/dancojocar) <sub>&#64;dancojocar</sub> | **123** | 134 | <sub>Cluj-Napoca</sub> |
-| 173 | [Andrei Radulescu](https://github.com/andiradulescu) <sub>&#64;andiradulescu</sub> | **122** | 117 | <sub>Romania</sub> |
+| 173 | [Andrei Radulescu](https://github.com/andiradulescu) <sub>&#64;andiradulescu</sub> | **122** | 116 | <sub>Romania</sub> |
 | 174 | [Vlad Stan](https://github.com/motorina0) <sub>&#64;motorina0</sub> | **122** | 87 | <sub>Cluj-Napoca, Romania</sub> |
 | 175 | [Marius-Constantin Melemciuc](https://github.com/marius92mc) <sub>&#64;marius92mc</sub> | **121** | 190 | <sub>Bucharest, Romania</sub> |
 | 176 | [Adrian M. Peticila](https://github.com/adrianpeticila) <sub>&#64;adrianpeticila</sub> | **121** | 42 | <sub>Bucharest, Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

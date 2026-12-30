@@ -25,28 +25,28 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/amir1376.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amir1376/ab-download-manager"><b>amir1376/ab-download-manager</b></a><br><sub>A Download Manager that speeds up your downloads</sub></td>
-<td align="right"><b>20,135</b></td>
-<td align="right">1,074</td>
+<td align="right"><b>20,155</b></td>
+<td align="right">1,077</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/MatrixTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatrixTM/MHDDoS"><b>MatrixTM/MHDDoS</b></a><br><sub>Best DDoS Attack Script Python3, (Cyber / DDos) Attack With 60 Methods</sub></td>
-<td align="right"><b>17,212</b></td>
-<td align="right">3,667</td>
+<td align="right"><b>17,222</b></td>
+<td align="right">3,668</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/rzashakeri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rzashakeri/beautify-github-profile"><b>rzashakeri/beautify-github-profile</b></a><br><sub>This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to…</sub></td>
-<td align="right"><b>12,659</b></td>
-<td align="right">708</td>
+<td align="right"><b>12,657</b></td>
+<td align="right">709</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/Storm-Breaker"><b>ultrasecurity/Storm-Breaker</b></a><br><sub>Full-featured Social Engineering Framework with Page Cloning, MITM Proxy, Credential Capture, Session Extraction, and R…</sub></td>
-<td align="right"><b>6,669</b></td>
+<td align="right"><b>6,673</b></td>
 <td align="right">2,097</td>
 <td>HTML</td>
 </tr>
@@ -741,7 +741,7 @@
 | HTML | 6 | ███▎ | 9.5k | #4 <a href="https://github.com/ultrasecurity/Storm-Breaker">ultrasecurity/Storm-Breaker</a> |
 | Go | 6 | ███▎ | 3.6k | #26 <a href="https://github.com/IRNova/Nova-Proxy-App">IRNova/Nova-Proxy-App</a> |
 | Shell | 6 | ███▎ | 3.3k | #16 <a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller">HirbodBehnam/MTProtoProxyInstaller</a> |
-| Kotlin | 5 | ██▋ | 23k | #1 <a href="https://github.com/amir1376/ab-download-manager">amir1376/ab-download-manager</a> |
+| Kotlin | 5 | ██▋ | 24k | #1 <a href="https://github.com/amir1376/ab-download-manager">amir1376/ab-download-manager</a> |
 | Java | 3 | █▋ | 3.3k | #7 <a href="https://github.com/The404Hacking/AndroRAT">The404Hacking/AndroRAT</a> |
 | Jupyter Notebook | 2 | █▏ | 1.1k | #42 <a href="https://github.com/irbigdata/data-dockerfiles">irbigdata/data-dockerfiles</a> |
 | Dart | 2 | █▏ | 979 | #52 <a href="https://github.com/Ali-Azmoud/flutter_xlider">Ali-Azmoud/flutter&#95;xlider</a> |

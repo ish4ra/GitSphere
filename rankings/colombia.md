@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/distributions"><b>nodesource/distributions</b></a><br><sub>NodeSource Node.js Binary Distributions</sub></td>
-<td align="right"><b>13,859</b></td>
+<td align="right"><b>13,858</b></td>
 <td align="right">3,082</td>
 <td>Shell</td>
 </tr>

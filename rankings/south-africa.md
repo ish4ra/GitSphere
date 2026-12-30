@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/cobusgreyling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cobusgreyling/loop-engineering"><b>cobusgreyling/loop-engineering</b></a><br><sub>Practical patterns, starters &amp; CLI tools for loop engineering with AI coding agents. Design systems that prompt and orc…</sub></td>
-<td align="right"><b>11,976</b></td>
+<td align="right"><b>11,978</b></td>
 <td align="right">1,594</td>
 <td>TypeScript</td>
 </tr>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Paolujichang"><b>limbopro/Paolujichang</b></a><br><sub>科学上网🕸️之跑路机场名单收集（2020-2026），欢迎投稿。💡🤔🙋遇到问题&#91;72小时内&#93;建议先查看机场公告，尝试联系机场客服或提交工单排查；客观描述(遇到的问题)，保持友善，冷静，理智；✅⚠️🔔购买任何机场，(强烈)建议月付…</sub></td>
-<td align="right"><b>8,607</b></td>
+<td align="right"><b>8,626</b></td>
 <td align="right">118</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/Notepad3"><b>rizonesoft/Notepad3</b></a><br><sub>Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code…</sub></td>
-<td align="right"><b>6,883</b></td>
+<td align="right"><b>6,893</b></td>
 <td align="right">427</td>
 <td>C++</td>
 </tr>
@@ -742,7 +742,7 @@
 | Shell | 4 | █▌ | 8.7k | #5 <a href="https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker">mitchellkrogza/nginx-ultimate-bad-bot-b…</a> |
 | HTML | 3 | █▏ | 4.7k | #9 <a href="https://github.com/Trixarian/NetherSX2-patch">Trixarian/NetherSX2-patch</a> |
 | Go | 3 | █▏ | 4.1k | #12 <a href="https://github.com/TCNOco/TcNo-Acc-Switcher">TCNOco/TcNo-Acc-Switcher</a> |
-| C++ | 2 | ▊ | 7.2k | #4 <a href="https://github.com/rizonesoft/Notepad3">rizonesoft/Notepad3</a> |
+| C++ | 2 | ▊ | 7.3k | #4 <a href="https://github.com/rizonesoft/Notepad3">rizonesoft/Notepad3</a> |
 | C | 2 | ▊ | 2.6k | #17 <a href="https://github.com/rizonesoft/impossible-os">rizonesoft/impossible-os</a> |
 | CSS | 2 | ▊ | 1.6k | #33 <a href="https://github.com/micah5/PSone.css">micah5/PSone.css</a> |
 | PHP | 2 | ▊ | 1.1k | #53 <a href="https://github.com/darrenjacoby/intervention">darrenjacoby/intervention</a> |

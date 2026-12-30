@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/yabai"><b>asmvik/yabai</b></a><br><sub>A tiling window manager for macOS based on binary space partitioning</sub></td>
-<td align="right"><b>29,927</b></td>
+<td align="right"><b>29,931</b></td>
 <td align="right">859</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/tipsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tipsy/profile-summary-for-github"><b>tipsy/profile-summary-for-github</b></a><br><sub>Tool for visualizing GitHub profiles</sub></td>
-<td align="right"><b>19,942</b></td>
+<td align="right"><b>19,941</b></td>
 <td align="right">508</td>
 <td>Vue</td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Unleash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unleash/unleash"><b>Unleash/unleash</b></a><br><sub>Open-source feature management platform</sub></td>
-<td align="right"><b>14,419</b></td>
+<td align="right"><b>14,418</b></td>
 <td align="right">938</td>
 <td>TypeScript</td>
 </tr>
@@ -68,34 +68,34 @@
 <td align="right">7</td>
 <td><img src="https://github.com/gnab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnab/remark"><b>gnab/remark</b></a><br><sub>A simple, in-browser, markdown-driven slideshow tool.</sub></td>
 <td align="right"><b>12,992</b></td>
-<td align="right">867</td>
+<td align="right">866</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/highcharts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/highcharts/highcharts"><b>highcharts/highcharts</b></a><br><sub>Highcharts JS, the JavaScript charting framework</sub></td>
 <td align="right"><b>12,508</b></td>
-<td align="right">3,884</td>
+<td align="right">3,886</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/kmaasrud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmaasrud/awesome-obsidian"><b>kmaasrud/awesome-obsidian</b></a><br><sub>🕶️ Awesome stuff for Obsidian</sub></td>
-<td align="right"><b>9,621</b></td>
-<td align="right">449</td>
+<td align="right"><b>9,625</b></td>
+<td align="right">451</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/prasmussen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prasmussen/gdrive"><b>prasmussen/gdrive</b></a> <sub>archived</sub><br><sub>Google Drive CLI Client</sub></td>
-<td align="right"><b>8,930</b></td>
+<td align="right"><b>8,929</b></td>
 <td align="right">1,148</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/skhd"><b>asmvik/skhd</b></a><br><sub>Simple hotkey daemon for macOS</sub></td>
-<td align="right"><b>8,175</b></td>
+<td align="right"><b>8,177</b></td>
 <td align="right">238</td>
 <td>C</td>
 </tr>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/erikgrinaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erikgrinaker/toydb"><b>erikgrinaker/toydb</b></a><br><sub>Distributed SQL database in Rust, written as an educational project</sub></td>
-<td align="right"><b>7,319</b></td>
+<td align="right"><b>7,322</b></td>
 <td align="right">620</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/os-js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os-js/OS.js"><b>os-js/OS.js</b></a><br><sub>OS.js - JavaScript Web Desktop Platform</sub></td>
-<td align="right"><b>7,083</b></td>
+<td align="right"><b>7,084</b></td>
 <td align="right">868</td>
 <td>JavaScript</td>
 </tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/raphw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raphw/byte-buddy"><b>raphw/byte-buddy</b></a><br><sub>Runtime code generation for the Java virtual machine.</sub></td>
 <td align="right"><b>6,910</b></td>
-<td align="right">852</td>
+<td align="right">851</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/auduno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/auduno/clmtrackr"><b>auduno/clmtrackr</b></a><br><sub>Javascript library for precise tracking of facial features via Constrained Local Models</sub></td>
-<td align="right"><b>6,492</b></td>
+<td align="right"><b>6,493</b></td>
 <td align="right">1,124</td>
 <td>JavaScript</td>
 </tr>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/mifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifi/editly"><b>mifi/editly</b></a><br><sub>Slick, declarative command line video editing &amp; API</sub></td>
-<td align="right"><b>5,690</b></td>
-<td align="right">406</td>
+<td align="right"><b>5,692</b></td>
+<td align="right">407</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -179,22 +179,22 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/onmyway133.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onmyway133/awesome-ios-architecture"><b>onmyway133/awesome-ios-architecture</b></a><br><sub>:japanese&#95;castle: Better ways to structure iOS apps</sub></td>
-<td align="right"><b>5,268</b></td>
-<td align="right">518</td>
+<td align="right"><b>5,270</b></td>
+<td align="right">517</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Maxteabag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maxteabag/sqlit"><b>Maxteabag/sqlit</b></a><br><sub>A user friendly TUI for SQL databases. Written in python. Supports SQL server, Mysql, PostreSQL, SQLite, Turso and more.</sub></td>
-<td align="right"><b>5,051</b></td>
-<td align="right">192</td>
+<td align="right"><b>5,052</b></td>
+<td align="right">191</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/rakshasa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakshasa/rtorrent"><b>rakshasa/rtorrent</b></a><br><sub>rTorrent BitTorrent client</sub></td>
-<td align="right"><b>4,915</b></td>
-<td align="right">494</td>
+<td align="right"><b>4,917</b></td>
+<td align="right">495</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -207,22 +207,22 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/atlemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atlemo/SubtlePatterns"><b>atlemo/SubtlePatterns</b></a><br><sub>All the patterns</sub></td>
-<td align="right"><b>4,813</b></td>
+<td align="right"><b>4,815</b></td>
 <td align="right">426</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/mikke89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikke89/RmlUi"><b>mikke89/RmlUi</b></a><br><sub>RmlUi - The HTML/CSS User Interface library evolved</sub></td>
-<td align="right"><b>4,780</b></td>
+<td align="right"><b>4,783</b></td>
 <td align="right">535</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/haugene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haugene/docker-transmission-openvpn"><b>haugene/docker-transmission-openvpn</b></a><br><sub>Docker container running Transmission torrent client with WebUI over an OpenVPN tunnel</sub></td>
-<td align="right"><b>4,586</b></td>
-<td align="right">1,159</td>
+<td align="right"><b>4,587</b></td>
+<td align="right">1,157</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -235,28 +235,28 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/mpolden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mpolden/echoip"><b>mpolden/echoip</b></a><br><sub>A simple IP address lookup service.</sub></td>
-<td align="right"><b>4,370</b></td>
+<td align="right"><b>4,371</b></td>
 <td align="right">569</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/khellang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khellang/Scrutor"><b>khellang/Scrutor</b></a><br><sub>Assembly scanning and decoration extensions for Microsoft.Extensions.DependencyInjection</sub></td>
-<td align="right"><b>4,363</b></td>
+<td align="right"><b>4,364</b></td>
 <td align="right">281</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/arnegiacomo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arnegiacomo/fugleramme"><b>arnegiacomo/fugleramme</b></a><br><sub>Bird frame for Raspberry Pi or your homelab - real-time bird detection by audio, fully local AI, rendered as real, hand…</sub></td>
-<td align="right"><b>4,242</b></td>
-<td align="right">202</td>
+<td align="right"><b>4,246</b></td>
+<td align="right">203</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/sdushantha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdushantha/tmpmail"><b>sdushantha/tmpmail</b></a><br><sub>A temporary email right from your terminal written in POSIX sh</sub></td>
-<td align="right"><b>4,194</b></td>
+<td align="right"><b>4,193</b></td>
 <td align="right">166</td>
 <td>Shell</td>
 </tr>

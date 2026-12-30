@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/k4m4"><img src="https://avatars.githubusercontent.com/u/8945656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k4m4"><b>Nikolaos Kamarinakis</b></a><br><sub>&#64;k4m4</sub></td>
-<td align="right"><b>1,379</b></td>
+<td align="right"><b>1,380</b></td>
 <td align="right">66</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -827,17 +827,17 @@
 | 193 | [Markos Gogoulos](https://github.com/mgogoulos) <sub>&#64;mgogoulos</sub> | **123** | 62 | <sub>Athens, Greece</sub> |
 | 194 | [C.Ziskas](https://github.com/z1skgr) <sub>&#64;z1skgr</sub> | **123** | 27 | <sub>Katerini</sub> |
 | 195 | [Chris](https://github.com/chrisvel) <sub>&#64;chrisvel</sub> | **122** | 140 | <sub>Athens, Greece</sub> |
-| 196 | [chrispetrou](https://github.com/chrispetrou) <sub>&#64;chrispetrou</sub> | **122** | 28 | <sub>Greece</sub> |
-| 197 | [Evan Yfantis](https://github.com/octoper) <sub>&#64;octoper</sub> | **121** | 71 | <sub>Heraklion, Crete, Greece</sub> |
+| 196 | [Evan Yfantis](https://github.com/octoper) <sub>&#64;octoper</sub> | **122** | 71 | <sub>Heraklion, Crete, Greece</sub> |
+| 197 | [chrispetrou](https://github.com/chrispetrou) <sub>&#64;chrispetrou</sub> | **122** | 28 | <sub>Greece</sub> |
 | 198 | [Paschalis Tsilias](https://github.com/tpaschalis) <sub>&#64;tpaschalis</sub> | **120** | 84 | <sub>Athens, Greece</sub> |
 | 199 | [Inception](https://github.com/0xInception) <sub>&#64;0xInception</sub> | **120** | 13 | <sub>Greece</sub> |
 | 200 | [Mponos George](https://github.com/gmponos) <sub>&#64;gmponos</sub> | **119** | 88 | <sub>Athens, Greece</sub> |
 | 201 | [Spiros Kabasakalis](https://github.com/kabasakalis) <sub>&#64;kabasakalis</sub> | **119** | 59 | <sub>Athens,Greece</sub> |
-| 202 | [Pantelis Roditis](https://github.com/proditis) <sub>&#64;proditis</sub> | **119** | 11 | <sub>Greece</sub> |
-| 203 | [Chris Sid](https://github.com/Chris-Sid) <sub>&#64;Chris-Sid</sub> | **119** | 6 | <sub>Athens , Greece</sub> |
-| 204 | [Konstantinos Kanavouras](https://github.com/kongr45gpen) <sub>&#64;kongr45gpen</sub> | **118** | 155 | <sub>Greece</sub> |
-| 205 | [George Simos](https://github.com/georgesimos) <sub>&#64;georgesimos</sub> | **118** | 135 | <sub>Greece</sub> |
-| 206 | [Alex Tsanis](https://github.com/dragonGR) <sub>&#64;dragonGR</sub> | **118** | 111 | <sub>Greece</sub> |
+| 202 | [Chris Sid](https://github.com/Chris-Sid) <sub>&#64;Chris-Sid</sub> | **119** | 6 | <sub>Athens , Greece</sub> |
+| 203 | [Konstantinos Kanavouras](https://github.com/kongr45gpen) <sub>&#64;kongr45gpen</sub> | **118** | 155 | <sub>Greece</sub> |
+| 204 | [George Simos](https://github.com/georgesimos) <sub>&#64;georgesimos</sub> | **118** | 135 | <sub>Greece</sub> |
+| 205 | [Alex Tsanis](https://github.com/dragonGR) <sub>&#64;dragonGR</sub> | **118** | 111 | <sub>Greece</sub> |
+| 206 | [Pantelis Roditis](https://github.com/proditis) <sub>&#64;proditis</sub> | **118** | 11 | <sub>Greece</sub> |
 | 207 | [Ioannis Kokkinidis](https://github.com/SudoPlz) <sub>&#64;SudoPlz</sub> | **117** | 113 | <sub>Thessaloniki, Greece</sub> |
 | 208 | [Dimitris Zervas](https://github.com/dzervas) <sub>&#64;dzervas</sub> | **117** | 87 | <sub>Larissa, Greece</sub> |
 | 209 | [Anargyros Tsadimas](https://github.com/tsadimas) <sub>&#64;tsadimas</sub> | **117** | 76 | <sub>Athens, Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

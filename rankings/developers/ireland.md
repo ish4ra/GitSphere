@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/miguelgrinberg"><img src="https://avatars.githubusercontent.com/u/2715854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelgrinberg"><b>Miguel Grinberg</b></a><br><sub>&#64;miguelgrinberg</sub></td>
-<td align="right"><b>12,972</b></td>
+<td align="right"><b>12,971</b></td>
 <td align="right">206</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -971,15 +971,15 @@
 | 329 | [Caio Emidio de Andrade Carnelós](https://github.com/caio-emidio) <sub>&#64;caio-emidio</sub> | **122** | 52 | <sub>Dublin/IE</sub> |
 | 330 | [Darth Joker](https://github.com/darth30joker) <sub>&#64;darth30joker</sub> | **122** | 37 | <sub>Dublin, Ireland</sub> |
 | 331 | [Junior Torres](https://github.com/JuniorTorresMTJ) <sub>&#64;JuniorTorresMTJ</sub> | **121** | 34 | <sub>Dublin, Ireland</sub> |
-| 332 | [Seán](https://github.com/SeanDuggan) <sub>&#64;SeanDuggan</sub> | **121** | 4 | <sub>Dublin</sub> |
-| 333 | [Anatoly Mikhaylov](https://github.com/mikhailov) <sub>&#64;mikhailov</sub> | **121** | 3 | <sub>Ireland</sub> |
-| 334 | [Peter David Fagan](https://github.com/peterdavidfagan) <sub>&#64;peterdavidfagan</sub> | **120** | 114 | <sub>Ireland</sub> |
-| 335 | [Cian Butler](https://github.com/butlerx) <sub>&#64;butlerx</sub> | **120** | 82 | <sub>Dublin, Ireland</sub> |
+| 332 | [Mingjie Shao](https://github.com/jerry-shao) <sub>&#64;jerry-shao</sub> | **121** | 17 | <sub>Dublin, Ireland</sub> |
+| 333 | [Seán](https://github.com/SeanDuggan) <sub>&#64;SeanDuggan</sub> | **121** | 4 | <sub>Dublin</sub> |
+| 334 | [Anatoly Mikhaylov](https://github.com/mikhailov) <sub>&#64;mikhailov</sub> | **121** | 3 | <sub>Ireland</sub> |
+| 335 | [Peter David Fagan](https://github.com/peterdavidfagan) <sub>&#64;peterdavidfagan</sub> | **120** | 114 | <sub>Ireland</sub> |
 | 336 | [Marlon Bernardes](https://github.com/marlonbernardes) <sub>&#64;marlonbernardes</sub> | **120** | 31 | <sub>Dublin, Ireland</sub> |
-| 337 | [Mingjie Shao](https://github.com/jerry-shao) <sub>&#64;jerry-shao</sub> | **120** | 17 | <sub>Dublin, Ireland</sub> |
-| 338 | [Shane Evans](https://github.com/shaneaevans) <sub>&#64;shaneaevans</sub> | **120** | 8 | <sub>Cork, Ireland</sub> |
-| 339 | [Goutham Shivanna](https://github.com/GouthamShiv) <sub>&#64;GouthamShiv</sub> | **119** | 105 | <sub>Cork, Ireland</sub> |
-| 340 | [Daniel C Nwaeke](https://github.com/danzisky) <sub>&#64;danzisky</sub> | **119** | 39 | <sub>Ireland</sub> |
+| 337 | [Shane Evans](https://github.com/shaneaevans) <sub>&#64;shaneaevans</sub> | **120** | 8 | <sub>Cork, Ireland</sub> |
+| 338 | [Cian Butler](https://github.com/butlerx) <sub>&#64;butlerx</sub> | **119** | 82 | <sub>Dublin, Ireland</sub> |
+| 339 | [Daniel C Nwaeke](https://github.com/danzisky) <sub>&#64;danzisky</sub> | **119** | 39 | <sub>Ireland</sub> |
+| 340 | [Goutham Shivanna](https://github.com/GouthamShiv) <sub>&#64;GouthamShiv</sub> | **118** | 105 | <sub>Cork, Ireland</sub> |
 | 341 | [Izanderson Florencio](https://github.com/izanf) <sub>&#64;izanf</sub> | **118** | 88 | <sub>Dublin, Ireland</sub> |
 | 342 | [Nova Patch](https://github.com/patch) <sub>&#64;patch</sub> | **118** | 43 | <sub>Dublin, Ireland</sub> |
 | 343 | [Akash Murthy](https://github.com/Thrifleganger) <sub>&#64;Thrifleganger</sub> | **118** | 25 | <sub>Dublin, Ireland</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,436 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -1444,10 +1444,10 @@
 | 786 | [J2E](https://github.com/junioressono) <sub>&#64;junioressono</sub> | **8** | 21 | <sub>Cameroon</sub> |
 | 787 | [Ako Ruth Achere](https://github.com/Ruthachere) <sub>&#64;Ruthachere</sub> | **8** | 21 | <sub>Buea</sub> |
 | 788 | [Bryand237](https://github.com/Bryand237) <sub>&#64;Bryand237</sub> | **8** | 18 | <sub>Yaounde, Cameroon</sub> |
-| 789 | [Gaetan X Ekoro](https://github.com/Gaetan5) <sub>&#64;Gaetan5</sub> | **8** | 17 | <sub>Douala, Cameroun</sub> |
-| 790 | [Kayla](https://github.com/kaylalifoter-hub) <sub>&#64;kaylalifoter-hub</sub> | **8** | 17 | <sub>Yaounde Centre Cameroon</sub> |
-| 791 | [NKOUMOU TJADE GRINNEL GERMAIN](https://github.com/nkoumougrinnel) <sub>&#64;nkoumougrinnel</sub> | **8** | 17 | <sub>Yaounde, Cameroun</sub> |
-| 792 | [Russel Fotie Koagne](https://github.com/russelfotie777-source) <sub>&#64;russelfotie777-source</sub> | **8** | 17 | <sub>Douala, Cameroon</sub> |
+| 789 | [Kayla](https://github.com/kaylalifoter-hub) <sub>&#64;kaylalifoter-hub</sub> | **8** | 17 | <sub>Yaounde Centre Cameroon</sub> |
+| 790 | [NKOUMOU TJADE GRINNEL GERMAIN](https://github.com/nkoumougrinnel) <sub>&#64;nkoumougrinnel</sub> | **8** | 17 | <sub>Yaounde, Cameroun</sub> |
+| 791 | [Russel Fotie Koagne](https://github.com/russelfotie777-source) <sub>&#64;russelfotie777-source</sub> | **8** | 17 | <sub>Douala, Cameroon</sub> |
+| 792 | [Gaetan X Ekoro](https://github.com/Gaetan5) <sub>&#64;Gaetan5</sub> | **8** | 16 | <sub>Douala, Cameroun</sub> |
 | 793 | [Mouhamadou Awalou](https://github.com/mawalou14) <sub>&#64;mawalou14</sub> | **8** | 16 | <sub>Ngaoundere, Cameroon</sub> |
 | 794 | [Bebongnchu Yannick](https://github.com/bebongnchuy) <sub>&#64;bebongnchuy</sub> | **8** | 15 | <sub>Buea</sub> |
 | 795 | [Justus Penn](https://github.com/JustusPenn) <sub>&#64;JustusPenn</sub> | **8** | 15 | <sub>Bamenda Cameroon</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,401 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 69 of 115 in round 1.
+- Organizations are excluded. 2,399 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 70 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

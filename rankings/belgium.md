@@ -39,22 +39,22 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/JanDeDobbeleer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JanDeDobbeleer/oh-my-posh"><b>JanDeDobbeleer/oh-my-posh</b></a><br><sub>The most customisable and low-latency cross platform/shell prompt renderer</sub></td>
-<td align="right"><b>23,931</b></td>
-<td align="right">2,820</td>
+<td align="right"><b>23,933</b></td>
+<td align="right">2,822</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/lazy.nvim"><b>folke/lazy.nvim</b></a><br><sub>💤 A modern plugin manager for Neovim</sub></td>
-<td align="right"><b>21,940</b></td>
-<td align="right">682</td>
+<td align="right"><b>21,945</b></td>
+<td align="right">683</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-permission"><b>spatie/laravel-permission</b></a><br><sub>Associate users with roles and permissions</sub></td>
-<td align="right"><b>12,992</b></td>
-<td align="right">1,821</td>
+<td align="right"><b>12,991</b></td>
+<td align="right">1,822</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -67,35 +67,35 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/bendc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bendc/frontend-guidelines"><b>bendc/frontend-guidelines</b></a><br><sub>Some HTML, CSS and JS best practices.</sub></td>
-<td align="right"><b>9,138</b></td>
+<td align="right"><b>9,140</b></td>
 <td align="right">670</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/tokyonight.nvim"><b>folke/tokyonight.nvim</b></a><br><sub>🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional…</sub></td>
-<td align="right"><b>8,369</b></td>
+<td align="right"><b>8,370</b></td>
 <td align="right">558</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/snacks.nvim"><b>folke/snacks.nvim</b></a><br><sub>🍿 A collection of QoL plugins for Neovim</sub></td>
-<td align="right"><b>8,289</b></td>
-<td align="right">547</td>
+<td align="right"><b>8,291</b></td>
+<td align="right">550</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/which-key.nvim"><b>folke/which-key.nvim</b></a><br><sub>💥 Create key bindings that stick. WhichKey helps you remember your Neovim keymaps, by showing available keybindings in…</sub></td>
-<td align="right"><b>7,448</b></td>
+<td align="right"><b>7,447</b></td>
 <td align="right">280</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/trouble.nvim"><b>folke/trouble.nvim</b></a><br><sub>🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble yo…</sub></td>
-<td align="right"><b>7,008</b></td>
+<td align="right"><b>7,006</b></td>
 <td align="right">223</td>
 <td>Lua</td>
 </tr>
@@ -124,20 +124,20 @@
 <td align="right">15</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-medialibrary"><b>spatie/laravel-medialibrary</b></a><br><sub>Associate files with Eloquent models</sub></td>
 <td align="right"><b>6,175</b></td>
-<td align="right">1,102</td>
+<td align="right">1,103</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-backup"><b>spatie/laravel-backup</b></a><br><sub>A package to backup your Laravel app</sub></td>
-<td align="right"><b>6,037</b></td>
-<td align="right">798</td>
+<td align="right"><b>6,036</b></td>
+<td align="right">797</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/bendc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bendc/animateplus"><b>bendc/animateplus</b></a><br><sub>A+ animation module for the modern web</sub></td>
-<td align="right"><b>5,944</b></td>
+<td align="right"><b>5,943</b></td>
 <td align="right">278</td>
 <td>JavaScript</td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/noice.nvim"><b>folke/noice.nvim</b></a><br><sub>💥 Highly experimental plugin that completely replaces the UI for messages, cmdline and the popupmenu.</sub></td>
-<td align="right"><b>5,834</b></td>
+<td align="right"><b>5,833</b></td>
 <td align="right">188</td>
 <td>Lua</td>
 </tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/useplunk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/useplunk/plunk"><b>useplunk/plunk</b></a><br><sub>The Open-Source Email Platform</sub></td>
 <td align="right"><b>5,695</b></td>
-<td align="right">452</td>
+<td align="right">454</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -186,15 +186,15 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/jenssegers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenssegers/agent"><b>jenssegers/agent</b></a><br><sub>👮 A PHP desktop/mobile user agent parser with support for Laravel, based on Mobiledetect</sub></td>
-<td align="right"><b>4,917</b></td>
+<td align="right"><b>4,913</b></td>
 <td align="right">553</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Clooos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clooos/Bubble-Card"><b>Clooos/Bubble-Card</b></a><br><sub>Bubble Card is a minimalist and customizable card collection for Home Assistant, featuring modern pop-ups and an integr…</sub></td>
-<td align="right"><b>4,834</b></td>
-<td align="right">215</td>
+<td align="right"><b>4,835</b></td>
+<td align="right">214</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/jarnedemeulemeester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jarnedemeulemeester/findroid"><b>jarnedemeulemeester/findroid</b></a><br><sub>Third-party native Jellyfin Android app</sub></td>
-<td align="right"><b>4,340</b></td>
-<td align="right">359</td>
+<td align="right"><b>4,341</b></td>
+<td align="right">357</td>
 <td>Kotlin</td>
 </tr>
 <tr>

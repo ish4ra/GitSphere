@@ -770,8 +770,8 @@
 | 136 | [Yasser Messahli](https://github.com/yassermessahli) <sub>&#64;yassermessahli</sub> | **121** | 24 | <sub>Sétif</sub> |
 | 137 | [Amine Mokeddem](https://github.com/MokeddemAmine) <sub>&#64;MokeddemAmine</sub> | **119** | 46 | <sub>Algeria, Tlemcen</sub> |
 | 138 | [ShininGami](https://github.com/ScriptSK) <sub>&#64;ScriptSK</sub> | **119** | 19 | <sub>Algeria</sub> |
-| 139 | [Yasser Null](https://github.com/YasserNull) <sub>&#64;YasserNull</sub> | **117** | 23 | <sub>Algeria</sub> |
-| 140 | [ilies ouldmenouer](https://github.com/ilies-space) <sub>&#64;ilies-space</sub> | **116** | 100 | <sub>algeria</sub> |
+| 139 | [ilies ouldmenouer](https://github.com/ilies-space) <sub>&#64;ilies-space</sub> | **117** | 100 | <sub>algeria</sub> |
+| 140 | [Yasser Null](https://github.com/YasserNull) <sub>&#64;YasserNull</sub> | **117** | 23 | <sub>Algeria</sub> |
 | 141 | [Mino](https://github.com/wanderman0) <sub>&#64;wanderman0</sub> | **116** | 1 | <sub>Algeria 🇩🇿</sub> |
 | 142 | [Syphax Ait oubelli](https://github.com/syphh) <sub>&#64;syphh</sub> | **114** | 17 | <sub>Algiers</sub> |
 | 143 | [Sami Mazouz](https://github.com/SychO9) <sub>&#64;SychO9</sub> | **113** | 62 | <sub>Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 26 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

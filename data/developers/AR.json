@@ -5,7 +5,7 @@
 "country": {"code":"AR","name":"Argentina","slug":"argentina"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":56,"candidates":2483,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":109,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":56,"candidates":2491,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":109,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjY0OTQ0NjI=","login":"goncy","name":"Gonzalo Pozzo","url":"https://github.com/goncy","avatarUrl":"https://avatars.githubusercontent.com/u/6494462?s=80&v=4","followers":5119,"publicRepos":299,"location":"Quilmes, Buenos Aires, Argentina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjkzNDI5Mw==","login":"bevacqua","name":"Nicolás Bevacqua","url":"https://github.com/bevacqua","avatarUrl":"https://avatars.githubusercontent.com/u/934293?s=80&v=4","followers":4831,"publicRepos":292,"location":"Buenos Aires, Argentina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -373,9 +373,9 @@
   {"rank":364,"id":"MDQ6VXNlcjEwNzUwOQ==","login":"lufzle","name":"Dario Farzati","url":"https://github.com/lufzle","avatarUrl":"https://avatars.githubusercontent.com/u/107509?s=80&v=4","followers":123,"publicRepos":81,"location":"Argentina","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":365,"id":"U_kgDOB7rx2g","login":"mateoiba30","name":"mateoiba30","url":"https://github.com/mateoiba30","avatarUrl":"https://avatars.githubusercontent.com/u/129692122?s=80&v=4","followers":123,"publicRepos":22,"location":"Argentina","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":366,"id":"MDQ6VXNlcjU0MzYzOTQ4","login":"JuanTorchia","name":"Juan Torchia","url":"https://github.com/JuanTorchia","avatarUrl":"https://avatars.githubusercontent.com/u/54363948?s=80&v=4","followers":122,"publicRepos":131,"location":"Buenos Aires, Argentina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
-  {"rank":367,"id":"MDQ6VXNlcjQ4Njg1Nzgz","login":"lemonpeu","name":"Peu","url":"https://github.com/lemonpeu","avatarUrl":"https://avatars.githubusercontent.com/u/48685783?s=80&v=4","followers":122,"publicRepos":2,"location":"Buenos Aires, Argentina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
-  {"rank":368,"id":"MDQ6VXNlcjUwNjIwMzQ=","login":"eliooses","name":"Elio Osés","url":"https://github.com/eliooses","avatarUrl":"https://avatars.githubusercontent.com/u/5062034?s=80&v=4","followers":121,"publicRepos":115,"location":"Buenos Aires, Argentina.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
-  {"rank":369,"id":"MDQ6VXNlcjgzNzUwMA==","login":"dpaez","name":"Diego","url":"https://github.com/dpaez","avatarUrl":"https://avatars.githubusercontent.com/u/837500?s=80&v=4","followers":121,"publicRepos":53,"location":"La Plata, Buenos Aires","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-30"},
+  {"rank":367,"id":"MDQ6VXNlcjgzNzUwMA==","login":"dpaez","name":"Diego","url":"https://github.com/dpaez","avatarUrl":"https://avatars.githubusercontent.com/u/837500?s=80&v=4","followers":122,"publicRepos":53,"location":"La Plata, Buenos Aires","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-30"},
+  {"rank":368,"id":"MDQ6VXNlcjQ4Njg1Nzgz","login":"lemonpeu","name":"Peu","url":"https://github.com/lemonpeu","avatarUrl":"https://avatars.githubusercontent.com/u/48685783?s=80&v=4","followers":122,"publicRepos":2,"location":"Buenos Aires, Argentina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
+  {"rank":369,"id":"MDQ6VXNlcjUwNjIwMzQ=","login":"eliooses","name":"Elio Osés","url":"https://github.com/eliooses","avatarUrl":"https://avatars.githubusercontent.com/u/5062034?s=80&v=4","followers":121,"publicRepos":115,"location":"Buenos Aires, Argentina.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":370,"id":"U_kgDOBcI0JQ","login":"sonicdcer","name":"Alejandro Javier Asenjo Nitti","url":"https://github.com/sonicdcer","avatarUrl":"https://avatars.githubusercontent.com/u/96613413?s=80&v=4","followers":121,"publicRepos":50,"location":"Buenos Aires, Argentina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":371,"id":"MDQ6VXNlcjM1MDUzNzE=","login":"fportantier","name":"Fabian Martinez Portantier","url":"https://github.com/fportantier","avatarUrl":"https://avatars.githubusercontent.com/u/3505371?s=80&v=4","followers":121,"publicRepos":31,"location":"Buenos Aires, Argentina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":372,"id":"U_kgDOCE10uw","login":"anthonybanion","name":"Anthony Bañon","url":"https://github.com/anthonybanion","avatarUrl":"https://avatars.githubusercontent.com/u/139293883?s=80&v=4","followers":121,"publicRepos":17,"location":"La Plata, Buenos Aires, Argentina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjIzMTA3OTI4","login":"eliseocutrona","name":"Eliseo Cutrona","url":"https://github.com/eliseocutrona","avatarUrl":"https://avatars.githubusercontent.com/u/23107928?s=80&v=4","followers":56,"publicRepos":21,"location":"Buenos Aires - Argentina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjI5NzA1","login":"facundocabrera","name":"Facunesh","url":"https://github.com/facundocabrera","avatarUrl":"https://avatars.githubusercontent.com/u/29705?s=80&v=4","followers":56,"publicRepos":19,"location":"Tandil, Buenos Aires, Argentina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "cf1997bf902adecc",
-"updatedAt": "2026-12-30T23:11:39.471Z",
+"contentHash": "38767cf0ed0f25db",
+"updatedAt": "2026-12-30T23:51:12.164Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T23:11:39.471Z"
+"generatedAt": "2026-12-30T23:51:12.164Z"
 }

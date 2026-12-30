@@ -783,17 +783,17 @@
 | 149 | [Gajenes](https://github.com/Gajeee) <sub>&#64;Gajeee</sub> | **122** | 35 | <sub>Malaysia</sub> |
 | 150 | [Nero One](https://github.com/0xN1) <sub>&#64;0xN1</sub> | **122** | 22 | <sub>Shah Alam, Malaysia</sub> |
 | 151 | [Sani](https://github.com/khursani8) <sub>&#64;khursani8</sub> | **121** | 129 | <sub>Kuala Lumpur</sub> |
-| 152 | [Salman Ibne Eunus](https://github.com/SalmanEunus27) <sub>&#64;SalmanEunus27</sub> | **121** | 96 | <sub>Gombak, Selangor, Malaysia</sub> |
-| 153 | [Abu Huzaifah Bin Haji Bidin](https://github.com/maercaestro) <sub>&#64;maercaestro</sub> | **121** | 93 | <sub>Kuala Lumpur</sub> |
-| 154 | [Abubakar Omer](https://github.com/Blacksuan19) <sub>&#64;Blacksuan19</sub> | **121** | 42 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 152 | [Abu Huzaifah Bin Haji Bidin](https://github.com/maercaestro) <sub>&#64;maercaestro</sub> | **121** | 93 | <sub>Kuala Lumpur</sub> |
+| 153 | [Abubakar Omer](https://github.com/Blacksuan19) <sub>&#64;Blacksuan19</sub> | **121** | 42 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 154 | [Salman Ibne Eunus](https://github.com/SalmanEunus27) <sub>&#64;SalmanEunus27</sub> | **120** | 96 | <sub>Gombak, Selangor, Malaysia</sub> |
 | 155 | [anonoz](https://github.com/anonoz) <sub>&#64;anonoz</sub> | **120** | 36 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 156 | [TechnoLX](https://github.com/TechnoLX) <sub>&#64;TechnoLX</sub> | **120** | 19 | <sub>Sarawak</sub> |
 | 157 | [Faisal Fs ⚔️](https://github.com/faisalfs10x) <sub>&#64;faisalfs10x</sub> | **118** | 110 | <sub>Malaysia</sub> |
-| 158 | [Neko Prog](https://github.com/nekoprog) <sub>&#64;nekoprog</sub> | **118** | 84 | <sub>Mersing, Johor, Malaysia</sub> |
-| 159 | [Hazqeel Afyq](https://github.com/Hazqeel09) <sub>&#64;Hazqeel09</sub> | **118** | 42 | <sub>Malaysia</sub> |
-| 160 | [Darwis Shathibi](https://github.com/darwishathibi) <sub>&#64;darwishathibi</sub> | **118** | 37 | <sub>Malaysia</sub> |
-| 161 | [Nafiez](https://github.com/nafiez) <sub>&#64;nafiez</sub> | **118** | 29 | <sub>Malaysia</sub> |
-| 162 | [Nuriman Quddus](https://github.com/nrmnqdds) <sub>&#64;nrmnqdds</sub> | **117** | 88 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 158 | [Nuriman Quddus](https://github.com/nrmnqdds) <sub>&#64;nrmnqdds</sub> | **118** | 89 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 159 | [Neko Prog](https://github.com/nekoprog) <sub>&#64;nekoprog</sub> | **118** | 84 | <sub>Mersing, Johor, Malaysia</sub> |
+| 160 | [Hazqeel Afyq](https://github.com/Hazqeel09) <sub>&#64;Hazqeel09</sub> | **118** | 42 | <sub>Malaysia</sub> |
+| 161 | [Darwis Shathibi](https://github.com/darwishathibi) <sub>&#64;darwishathibi</sub> | **118** | 37 | <sub>Malaysia</sub> |
+| 162 | [Nafiez](https://github.com/nafiez) <sub>&#64;nafiez</sub> | **118** | 29 | <sub>Malaysia</sub> |
 | 163 | [Josep Curto](https://github.com/josepcurto) <sub>&#64;josepcurto</sub> | **117** | 16 | <sub>Malaysia</sub> |
 | 164 | [AqFad](https://github.com/AqFad2811) <sub>&#64;AqFad2811</sub> | **117** | 11 | <sub>Malaysia</sub> |
 | 165 | [Abdullah](https://github.com/oalhassanqt) <sub>&#64;oalhassanqt</sub> | **116** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

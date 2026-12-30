@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,352</b></td>
+<td align="right"><b>1,353</b></td>
 <td align="right">242</td>
 <td><sub>Tallinn</sub></td>
 </tr>
@@ -971,7 +971,7 @@
 | 329 | [Onis Emem](https://github.com/oniso20) <sub>&#64;oniso20</sub> | **40** | 59 | <sub>Tallinn, Estonia</sub> |
 | 330 | [Vitaly Svyatyuk](https://github.com/VitalySvyatyuk) <sub>&#64;VitalySvyatyuk</sub> | **40** | 57 | <sub>Tallinn</sub> |
 | 331 | [Serge](https://github.com/herkyl) <sub>&#64;herkyl</sub> | **40** | 54 | <sub>Tallinn, Estonia</sub> |
-| 332 | [otmane](https://github.com/otmaneki) <sub>&#64;otmaneki</sub> | **40** | 45 | <sub>Tallinn</sub> |
+| 332 | [otmane](https://github.com/otmaneki) <sub>&#64;otmaneki</sub> | **40** | 46 | <sub>Tallinn</sub> |
 | 333 | [Mikk Martin](https://github.com/mikkmartin) <sub>&#64;mikkmartin</sub> | **40** | 32 | <sub>Tallinn, Estonia</sub> |
 | 334 | [Daniil Popov](https://github.com/int02h) <sub>&#64;int02h</sub> | **40** | 30 | <sub>Tallinn</sub> |
 | 335 | [Tarvo R.](https://github.com/Tarpsvo) <sub>&#64;Tarpsvo</sub> | **40** | 27 | <sub>Tallinn, Estonia</sub> |

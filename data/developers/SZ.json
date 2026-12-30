@@ -5,7 +5,7 @@
 "country": {"code":"SZ","name":"Eswatini","slug":"eswatini"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":380,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":8,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":380,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":11,"terms":36,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM3ODAyNjA3","login":"wandilemawelela","name":"Wandile Mawelela","url":"https://github.com/wandilemawelela","avatarUrl":"https://avatars.githubusercontent.com/u/37802607?s=80&v=4","followers":192,"publicRepos":49,"location":"Manzini, Eswatini","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjM4MDg4ODE4","login":"KDlamini","name":"Simo Dlamini","url":"https://github.com/KDlamini","avatarUrl":"https://avatars.githubusercontent.com/u/38088818?s=80&v=4","followers":79,"publicRepos":92,"location":"Mbabane, Eswatini","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -388,8 +388,8 @@
   {"rank":379,"id":"U_kgDOCKvq-w","login":"vuyoo-sojama95","name":"VuyoL2 Mngomezulu","url":"https://github.com/vuyoo-sojama95","avatarUrl":"https://avatars.githubusercontent.com/u/145484539?s=80&v=4","followers":0,"publicRepos":0,"location":"1st Floor Riverstone Mall, Manzini Eswatini","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":380,"id":"U_kgDOEDZY0w","login":"ziyanda000tsabedze-a11y","name":"Ziyanda Tsabedze","url":"https://github.com/ziyanda000tsabedze-a11y","avatarUrl":"https://avatars.githubusercontent.com/u/271997139?s=80&v=4","followers":0,"publicRepos":0,"location":"Eswatini","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "daf6c4e46365afd6",
-"updatedAt": "2026-12-30T21:57:36.185Z",
+"contentHash": "dc3452bdeb66e308",
+"updatedAt": "2026-12-30T23:51:12.164Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T21:57:36.185Z"
+"generatedAt": "2026-12-30T23:51:12.164Z"
 }

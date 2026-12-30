@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/nefarius"><img src="https://avatars.githubusercontent.com/u/286631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nefarius"><b>Benjamin Höglinger-Stelzer</b></a><br><sub>&#64;nefarius</sub></td>
-<td align="right"><b>1,658</b></td>
+<td align="right"><b>1,659</b></td>
 <td align="right">249</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Christoph Reiter](https://github.com/lazka) <sub>&#64;lazka</sub> | **363** | 212 | <sub>Graz</sub> |
-| 102 | [David Herberth](https://github.com/Dav1dde) <sub>&#64;Dav1dde</sub> | **363** | 99 | <sub>Vienna / ArchLinux / K8S</sub> |
+| 101 | [David Herberth](https://github.com/Dav1dde) <sub>&#64;Dav1dde</sub> | **364** | 99 | <sub>Vienna / ArchLinux / K8S</sub> |
+| 102 | [Christoph Reiter](https://github.com/lazka) <sub>&#64;lazka</sub> | **363** | 212 | <sub>Graz</sub> |
 | 103 | [Patrick Favre](https://github.com/patrickfav) <sub>&#64;patrickfav</sub> | **362** | 50 | <sub>Vienna</sub> |
 | 104 | [Roman Khavronenko](https://github.com/hagen1778) <sub>&#64;hagen1778</sub> | **362** | 41 | <sub>Vienna</sub> |
 | 105 | [Stefan Natter](https://github.com/natterstefan) <sub>&#64;natterstefan</sub> | **360** | 184 | <sub>Austria</sub> |
@@ -812,7 +812,7 @@
 | 178 | [Florian Gavilanes](https://github.com/r0f1) <sub>&#64;r0f1</sub> | **243** | 21 | <sub>Vienna, Austria</sub> |
 | 179 | [Thomas Leitner](https://github.com/gettalong) <sub>&#64;gettalong</sub> | **241** | 29 | <sub>Austria</sub> |
 | 180 | [Kevin Kern](https://github.com/regenrek) <sub>&#64;regenrek</sub> | **241** | 20 | <sub>Austria</sub> |
-| 181 | [Alex Gavrilescu](https://github.com/MrLesk) <sub>&#64;MrLesk</sub> | **240** | 18 | <sub>Vienna</sub> |
+| 181 | [Alex Gavrilescu](https://github.com/MrLesk) <sub>&#64;MrLesk</sub> | **241** | 18 | <sub>Vienna</sub> |
 | 182 | [Erik Frits](https://github.com/ErikFrits) <sub>&#64;ErikFrits</sub> | **239** | 7 | <sub>Vienna, Austria.</sub> |
 | 183 | [Samuel Gratzl](https://github.com/sgratzl) <sub>&#64;sgratzl</sub> | **238** | 74 | <sub>Austria</sub> |
 | 184 | [Renato Rocha Souza](https://github.com/rsouza) <sub>&#64;rsouza</sub> | **237** | 91 | <sub>Vienna</sub> |
@@ -1080,13 +1080,13 @@
 | 438 | [MolecularMatters](https://github.com/MolecularMatters) <sub>&#64;MolecularMatters</sub> | **122** | 3 | <sub>Vienna, Austria</sub> |
 | 439 | [H.S.](https://github.com/cfwprpht) <sub>&#64;cfwprpht</sub> | **121** | 189 | <sub>Vienna</sub> |
 | 440 | [Florian Treml](https://github.com/codeforequity-at) <sub>&#64;codeforequity-at</sub> | **121** | 128 | <sub>Vienna</sub> |
-| 441 | [Clemens M�ller](https://github.com/pangratz) <sub>&#64;pangratz</sub> | **121** | 66 | <sub>localhost, tyrol, austria</sub> |
-| 442 | [Daniel Prinz](https://github.com/danielprinz) <sub>&#64;danielprinz</sub> | **121** | 55 | <sub>Austria</sub> |
-| 443 | [Mark Struberg](https://github.com/struberg) <sub>&#64;struberg</sub> | **120** | 114 | <sub>Vienna</sub> |
-| 444 | [Alex Rashed](https://github.com/alexrashed) <sub>&#64;alexrashed</sub> | **120** | 88 | <sub>Vienna, Austria</sub> |
+| 441 | [Alex Rashed](https://github.com/alexrashed) <sub>&#64;alexrashed</sub> | **121** | 88 | <sub>Vienna, Austria</sub> |
+| 442 | [Clemens M�ller](https://github.com/pangratz) <sub>&#64;pangratz</sub> | **121** | 66 | <sub>localhost, tyrol, austria</sub> |
+| 443 | [Daniel Prinz](https://github.com/danielprinz) <sub>&#64;danielprinz</sub> | **121** | 55 | <sub>Austria</sub> |
+| 444 | [Mark Struberg](https://github.com/struberg) <sub>&#64;struberg</sub> | **120** | 114 | <sub>Vienna</sub> |
 | 445 | [Walter M. Rafelsberger](https://github.com/walterra) <sub>&#64;walterra</sub> | **120** | 72 | <sub>Austria</sub> |
 | 446 | [Constantin Graf](https://github.com/korridor) <sub>&#64;korridor</sub> | **120** | 41 | <sub>Vienna, Austria</sub> |
-| 447 | [Phil Dennis-Jordan](https://github.com/pmj) <sub>&#64;pmj</sub> | **120** | 37 | <sub>Austria (mostly)</sub> |
+| 447 | [Phil Dennis-Jordan](https://github.com/pmj) <sub>&#64;pmj</sub> | **120** | 38 | <sub>Austria (mostly)</sub> |
 | 448 | [Christian Anders Schwarzgruber](https://github.com/casch-at) <sub>&#64;casch-at</sub> | **119** | 143 | <sub>Austria, Vienna</sub> |
 | 449 | [Sean McIntyre](https://github.com/boxysean) <sub>&#64;boxysean</sub> | **119** | 90 | <sub>Vienna, Austria</sub> |
 | 450 | [Anya](https://github.com/ArcAnya) <sub>&#64;ArcAnya</sub> | **119** | 55 | <sub>Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

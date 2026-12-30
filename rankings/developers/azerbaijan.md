@@ -1005,7 +1005,7 @@
 | 363 | [Nijat Aliyev](https://github.com/Developer-Nijat) <sub>&#64;Developer-Nijat</sub> | **35** | 67 | <sub>Azerbaijan, Baku</sub> |
 | 364 | [Ravan Guliyev](https://github.com/RavanGuliyeff) <sub>&#64;RavanGuliyeff</sub> | **35** | 53 | <sub>Baku</sub> |
 | 365 | [Narmin Gafarova](https://github.com/narmingafarova) <sub>&#64;narmingafarova</sub> | **35** | 46 | <sub>Baku, Azerbaijan</sub> |
-| 366 | [Khayyam Karimov](https://github.com/khayym) <sub>&#64;khayym</sub> | **35** | 40 | <sub>Azeraijan,Baku</sub> |
+| 366 | [Khayyam Karimov](https://github.com/khayym) <sub>&#64;khayym</sub> | **35** | 41 | <sub>Azeraijan,Baku</sub> |
 | 367 | [Arzu Hasanova](https://github.com/ArzuHasanova) <sub>&#64;ArzuHasanova</sub> | **35** | 34 | <sub>Baku, Azerbaijan</sub> |
 | 368 | [Jahid Jabizade](https://github.com/LCahid) <sub>&#64;LCahid</sub> | **35** | 28 | <sub>Azerbaijan</sub> |
 | 369 | [Ramin Mikayilov](https://github.com/RaminMikayilov) <sub>&#64;RaminMikayilov</sub> | **35** | 27 | <sub>Baku, Azerbaijan</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

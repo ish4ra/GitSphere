@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/InukaAsith"><img src="https://avatars.githubusercontent.com/u/70461117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InukaAsith"><b>Inuka Asith</b></a><br><sub>&#64;InukaAsith</sub></td>
+<td align="right"><b>322</b></td>
+<td align="right">139</td>
+<td><sub>Matara, Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/fancygazatte-ai"><img src="https://avatars.githubusercontent.com/u/237122448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fancygazatte-ai"><b>KKP</b></a><br><sub>&#64;fancygazatte-ai</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">2</td>
 <td><sub>SRI LANKA</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/InukaAsith"><img src="https://avatars.githubusercontent.com/u/70461117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InukaAsith"><b>Inuka Asith</b></a><br><sub>&#64;InukaAsith</sub></td>
-<td align="right"><b>318</b></td>
-<td align="right">139</td>
-<td><sub>Matara, Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -830,7 +830,7 @@
 | 196 | [Yasas Banuka Gunasena](https://github.com/yasasbanukaofficial) <sub>&#64;yasasbanukaofficial</sub> | **118** | 66 | <sub>Colombo, Sri Lanka</sub> |
 | 197 | [Rasanjali Herath](https://github.com/RasanjaliHerath) <sub>&#64;RasanjaliHerath</sub> | **118** | 54 | <sub>Nuwara-Eliya, Sri Lanka</sub> |
 | 198 | [Hashan Shalitha](https://github.com/shalithadev) <sub>&#64;shalithadev</sub> | **118** | 47 | <sub>Galle, Sri Lanka</sub> |
-| 199 | [G.C.S RANATHUNGA](https://github.com/ChiRanathunga) <sub>&#64;ChiRanathunga</sub> | **117** | 8 | <sub>Sri Lanka</sub> |
+| 199 | [G.C.S RANATHUNGA](https://github.com/ChiRanathunga) <sub>&#64;ChiRanathunga</sub> | **118** | 8 | <sub>Sri Lanka</sub> |
 | 200 | [Sumedhe Dissanayake](https://github.com/sumedhe) <sub>&#64;sumedhe</sub> | **115** | 134 | <sub>Colombo, Sri Lanka</sub> |
 | 201 | [Kushan Gayantha](https://github.com/Kushan2k) <sub>&#64;Kushan2k</sub> | **115** | 79 | <sub>Kurunegala</sub> |
 | 202 | [nipuna&#95;piyumal](https://github.com/PiyumalNipuna60) <sub>&#64;PiyumalNipuna60</sub> | **114** | 123 | <sub>galle,sri lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

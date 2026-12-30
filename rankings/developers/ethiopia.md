@@ -737,16 +737,16 @@
 | 103 | [Anom Abebe](https://github.com/Anom-a) <sub>&#64;Anom-a</sub> | **125** | 23 | <sub>Addis Ababa</sub> |
 | 104 | [Amanuael Kebede](https://github.com/Manuel-heav) <sub>&#64;Manuel-heav</sub> | **124** | 109 | <sub>Addis Ababa, Ethiopia</sub> |
 | 105 | [Natnael Fikadu](https://github.com/mrnpro) <sub>&#64;mrnpro</sub> | **123** | 89 | <sub>Ethiopia , Addis Ababa</sub> |
-| 106 | [jemberu kassie](https://github.com/jenberu) <sub>&#64;jenberu</sub> | **122** | 32 | <sub>Bahir Dar, Ethiopia</sub> |
+| 106 | [jemberu kassie](https://github.com/jenberu) <sub>&#64;jenberu</sub> | **123** | 32 | <sub>Bahir Dar, Ethiopia</sub> |
 | 107 | [Abdulfetah Jemal](https://github.com/Abdulfetahjemal) <sub>&#64;Abdulfetahjemal</sub> | **122** | 5 | <sub>Addis Ababa, Ethiopia</sub> |
-| 108 | [Aysanew Yonas](https://github.com/aysi143) <sub>&#64;aysi143</sub> | **121** | 95 | <sub>Addis Ababa</sub> |
-| 109 | [Abrham Wendmeneh](https://github.com/AbrhamWendmeneh) <sub>&#64;AbrhamWendmeneh</sub> | **121** | 54 | <sub>Addis Ababa, Ethiopia</sub> |
-| 110 | [KALEB DAWIT](https://github.com/kaleb2343) <sub>&#64;kaleb2343</sub> | **121** | 5 | <sub>ETHIOPIA , ADDIS ABABA</sub> |
+| 108 | [KALEB DAWIT](https://github.com/kaleb2343) <sub>&#64;kaleb2343</sub> | **122** | 5 | <sub>ETHIOPIA , ADDIS ABABA</sub> |
+| 109 | [Aysanew Yonas](https://github.com/aysi143) <sub>&#64;aysi143</sub> | **121** | 95 | <sub>Addis Ababa</sub> |
+| 110 | [Abrham Wendmeneh](https://github.com/AbrhamWendmeneh) <sub>&#64;AbrhamWendmeneh</sub> | **121** | 54 | <sub>Addis Ababa, Ethiopia</sub> |
 | 111 | [Mikiyas Tibebu](https://github.com/miki-tebe) <sub>&#64;miki-tebe</sub> | **120** | 73 | <sub>Addis Abeba, Ethiopia</sub> |
 | 112 | [Nebeyou Musie](https://github.com/NebeyouMusie) <sub>&#64;NebeyouMusie</sub> | **117** | 150 | <sub>Addis Ababa, Ethiopia</sub> |
-| 113 | [Abdella Solomon](https://github.com/Abdesol) <sub>&#64;Abdesol</sub> | **117** | 53 | <sub>Addis Ababa, Ethiopia</sub> |
-| 114 | [ＣＩＰＨΞＲ](https://github.com/cipher-attack) <sub>&#64;cipher-attack</sub> | **117** | 37 | <sub>Addis Ababa (ethiopia)</sub> |
-| 115 | [Sifen Fisaha](https://github.com/sifenfisaha) <sub>&#64;sifenfisaha</sub> | **116** | 113 | <sub>Ethiopia</sub> |
+| 113 | [Sifen Fisaha](https://github.com/sifenfisaha) <sub>&#64;sifenfisaha</sub> | **117** | 114 | <sub>Ethiopia</sub> |
+| 114 | [Abdella Solomon](https://github.com/Abdesol) <sub>&#64;Abdesol</sub> | **117** | 53 | <sub>Addis Ababa, Ethiopia</sub> |
+| 115 | [ＣＩＰＨΞＲ](https://github.com/cipher-attack) <sub>&#64;cipher-attack</sub> | **117** | 37 | <sub>Addis Ababa (ethiopia)</sub> |
 | 116 | [Nabil Mohammed](https://github.com/nabiloo19) <sub>&#64;nabiloo19</sub> | **116** | 102 | <sub>Ethiopia, Addis Ababa</sub> |
 | 117 | [Tarikwa Tesfa](https://github.com/tariktesfa) <sub>&#64;tariktesfa</sub> | **116** | 59 | <sub>Addis Ababa, Ethiopia</sub> |
 | 118 | [Henok Belachew](https://github.com/Henok-Belachew) <sub>&#64;Henok-Belachew</sub> | **114** | 51 | <sub>Addis Ababa, Ethiopia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 15 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/adnanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanh/webhook"><b>adnanh/webhook</b></a><br><sub>webhook is a lightweight incoming webhook server to run shell commands</sub></td>
-<td align="right"><b>12,296</b></td>
-<td align="right">891</td>
+<td align="right"><b>12,298</b></td>
+<td align="right">893</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/inputsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputsh/awesome-linux"><b>inputsh/awesome-linux</b></a> <sub>archived</sub><br><sub>:penguin: A list of awesome projects and resources that make Linux even more awesome. :penguin:</sub></td>
-<td align="right"><b>5,238</b></td>
+<td align="right"><b>5,239</b></td>
 <td align="right">426</td>
 <td>—</td>
 </tr>
@@ -764,7 +764,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
 - 95 multi-repository owners are queued for expansion.
-- **Location discovery:** term 89 of 123 in round 1.
+- **Location discovery:** term 92 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

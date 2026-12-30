@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/frenck"><img src="https://avatars.githubusercontent.com/u/195327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frenck"><b>Franck Nijhof</b></a><br><sub>&#64;frenck</sub></td>
-<td align="right"><b>5,307</b></td>
+<td align="right"><b>5,314</b></td>
 <td align="right">1,032</td>
 <td><sub>Enschede, The Netherlands</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/KenneyNL"><img src="https://avatars.githubusercontent.com/u/6953026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KenneyNL"><b>Kenney</b></a><br><sub>&#64;KenneyNL</sub></td>
-<td align="right"><b>2,934</b></td>
+<td align="right"><b>2,933</b></td>
 <td align="right">14</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Koenkk"><img src="https://avatars.githubusercontent.com/u/2892853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koenkk"><b>Koen Kanters</b></a><br><sub>&#64;Koenkk</sub></td>
-<td align="right"><b>2,661</b></td>
+<td align="right"><b>2,662</b></td>
 <td align="right">93</td>
 <td><sub>The Netherlands, Helmond</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/JerBouma"><img src="https://avatars.githubusercontent.com/u/46355364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerBouma"><b>Jeroen Bouma</b></a><br><sub>&#64;JerBouma</sub></td>
-<td align="right"><b>1,601</b></td>
+<td align="right"><b>1,604</b></td>
 <td align="right">15</td>
 <td><sub>Utrecht, The Netherlands</sub></td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/webpro"><img src="https://avatars.githubusercontent.com/u/456426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/webpro"><b>Lars Kappert</b></a><br><sub>&#64;webpro</sub></td>
-<td align="right"><b>1,140</b></td>
+<td align="right"><b>1,139</b></td>
 <td align="right">135</td>
 <td><sub>Utrecht, The Netherlands</sub></td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/seerge"><img src="https://avatars.githubusercontent.com/u/5920850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seerge"><b>Serge</b></a><br><sub>&#64;seerge</sub></td>
-<td align="right"><b>1,020</b></td>
+<td align="right"><b>1,021</b></td>
 <td align="right">3</td>
 <td><sub>Amsterdam, NL</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

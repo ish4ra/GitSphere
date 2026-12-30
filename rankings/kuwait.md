@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/react-native-template-obytes"><b>obytes/react-native-template-obytes</b></a><br><sub>📱 A template for your next React Native project: Expo, PNPM, TypeScript, TailwindCSS, Husky, EAS, GitHub Actions, Env…</sub></td>
-<td align="right"><b>4,399</b></td>
+<td align="right"><b>4,400</b></td>
 <td align="right">684</td>
 <td>TypeScript</td>
 </tr>

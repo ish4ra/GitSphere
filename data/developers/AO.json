@@ -5,7 +5,7 @@
 "country": {"code":"AO","name":"Angola","slug":"angola"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2265,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":104,"terms":134,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2259,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":107,"terms":134,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE0MTEyNjkw","login":"ismaely","name":"Gunza Ismael","url":"https://github.com/ismaely","avatarUrl":"https://avatars.githubusercontent.com/u/14112690?s=80&v=4","followers":1108,"publicRepos":29,"location":"Luanda - Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjI5OTUyNTA4","login":"MarcioQuimbundo","name":"Márcio Quimbundo","url":"https://github.com/MarcioQuimbundo","avatarUrl":"https://avatars.githubusercontent.com/u/29952508?s=80&v=4","followers":602,"publicRepos":170,"location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOC9NHDA","login":"Helldashee","name":"Anton L","url":"https://github.com/Helldashee","avatarUrl":"https://avatars.githubusercontent.com/u/198395660?s=80&v=4","followers":6,"publicRepos":6,"location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":1000,"id":"MDQ6VXNlcjQ5MDc0OTEz","login":"IvonaldoGraca","name":"Ivonaldo Graça","url":"https://github.com/IvonaldoGraca","avatarUrl":"https://avatars.githubusercontent.com/u/49074913?s=80&v=4","followers":6,"publicRepos":6,"location":"Luanda,Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "3a94eaccd8b03e1e",
-"updatedAt": "2026-12-30T23:11:39.471Z",
+"contentHash": "21303d9f46130b19",
+"updatedAt": "2026-12-30T23:51:12.164Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T23:11:39.471Z"
+"generatedAt": "2026-12-30T23:51:12.164Z"
 }

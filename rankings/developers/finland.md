@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/mxgmn"><img src="https://avatars.githubusercontent.com/u/14931730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxgmn"><b>Maxim Gumin</b></a><br><sub>&#64;mxgmn</sub></td>
-<td align="right"><b>2,484</b></td>
+<td align="right"><b>2,485</b></td>
 <td align="right">9</td>
 <td><sub>Helsinki</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/amosblomqvist"><img src="https://avatars.githubusercontent.com/u/255718537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosblomqvist"><b>Eero Alvar</b></a><br><sub>&#64;amosblomqvist</sub></td>
-<td align="right"><b>1,021</b></td>
+<td align="right"><b>1,027</b></td>
 <td align="right">8</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -962,11 +962,11 @@
 | 320 | [Arseniy Graur](https://github.com/argraur) <sub>&#64;argraur</sub> | **120** | 157 | <sub>Lappeenranta, Finland</sub> |
 | 321 | [Marko Klemetti](https://github.com/mrako) <sub>&#64;mrako</sub> | **120** | 141 | <sub>Espoo, Finland</sub> |
 | 322 | [Karyna](https://github.com/KarynaMisnik) <sub>&#64;KarynaMisnik</sub> | **120** | 34 | <sub>Finland</sub> |
-| 323 | [Matias Korhonen](https://github.com/matiaskorhonen) <sub>&#64;matiaskorhonen</sub> | **119** | 107 | <sub>Helsinki</sub> |
-| 324 | [Tino Thamjarat](https://github.com/vtno) <sub>&#64;vtno</sub> | **119** | 91 | <sub>Helsinki, Finland</sub> |
-| 325 | [Richard Lewis](https://github.com/richrd) <sub>&#64;richrd</sub> | **119** | 66 | <sub>Helsinki, Finland</sub> |
-| 326 | [Mark](https://github.com/markveligod) <sub>&#64;markveligod</sub> | **119** | 37 | <sub>Finland</sub> |
-| 327 | [Luc](https://github.com/lucwj) <sub>&#64;lucwj</sub> | **118** | 140 | <sub>Helsinki, Finland</sub> |
+| 323 | [Luc](https://github.com/lucwj) <sub>&#64;lucwj</sub> | **119** | 140 | <sub>Helsinki, Finland</sub> |
+| 324 | [Matias Korhonen](https://github.com/matiaskorhonen) <sub>&#64;matiaskorhonen</sub> | **119** | 107 | <sub>Helsinki</sub> |
+| 325 | [Tino Thamjarat](https://github.com/vtno) <sub>&#64;vtno</sub> | **119** | 91 | <sub>Helsinki, Finland</sub> |
+| 326 | [Richard Lewis](https://github.com/richrd) <sub>&#64;richrd</sub> | **119** | 66 | <sub>Helsinki, Finland</sub> |
+| 327 | [Mark](https://github.com/markveligod) <sub>&#64;markveligod</sub> | **119** | 37 | <sub>Finland</sub> |
 | 328 | [4shadoww](https://github.com/4shadoww) <sub>&#64;4shadoww</sub> | **118** | 40 | <sub>Finland</sub> |
 | 329 | [Anatoly Sharifulin](https://github.com/sharifulin) <sub>&#64;sharifulin</sub> | **118** | 19 | <sub>Helsinki, Finland</sub> |
 | 330 | [Chris Gwilliams](https://github.com/encima) <sub>&#64;encima</sub> | **117** | 191 | <sub>Helsinki, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

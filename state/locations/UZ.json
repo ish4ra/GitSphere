@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:15:38.448Z",
 "terms": {"count":147,"fingerprint":"147:9a5e019d"},
-"termIndex": 17,
-"specIndex": 1,
-"active": null,
+"termIndex": 19,
+"specIndex": 0,
+"active": {"term":"Karakalpakstan","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-30T23:29:24.573Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":522,"pages":450,"accounts":18195},
-"updatedAt": "2026-12-30T21:38:05.560Z"
+"stats": {"requests":528,"pages":456,"accounts":18379},
+"updatedAt": "2026-12-30T23:29:24.573Z"
 }

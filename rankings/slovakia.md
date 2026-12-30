@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/haad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haad/proxychains"><b>haad/proxychains</b></a><br><sub>proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or a…</sub></td>
-<td align="right"><b>8,020</b></td>
+<td align="right"><b>8,019</b></td>
 <td align="right">681</td>
 <td>C</td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/JakubVojvoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JakubVojvoda/design-patterns-cpp"><b>JakubVojvoda/design-patterns-cpp</b></a><br><sub>C++ Design Patterns</sub></td>
-<td align="right"><b>4,561</b></td>
+<td align="right"><b>4,559</b></td>
 <td align="right">961</td>
 <td>C++</td>
 </tr>
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 353 stars; 150 attributed candidates are tracked.
 - 83 multi-repository owners are queued for expansion.
-- **Location discovery:** term 35 of 150 in round 1.
+- **Location discovery:** term 38 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

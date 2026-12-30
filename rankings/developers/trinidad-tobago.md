@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/toniblyx"><img src="https://avatars.githubusercontent.com/u/3985464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toniblyx"><b>Toni de la Fuente</b></a><br><sub>&#64;toniblyx</sub></td>
-<td align="right"><b>855</b></td>
+<td align="right"><b>856</b></td>
 <td align="right">56</td>
 <td><sub>GRX-SFO</sub></td>
 </tr>
@@ -381,52 +381,52 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/gnetsys"><img src="https://avatars.githubusercontent.com/u/663116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gnetsys"><b>A. Moore</b></a><br><sub>&#64;gnetsys</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">60</td>
-<td><sub>Trinidad &amp; Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/KerronKing"><img src="https://avatars.githubusercontent.com/u/49284298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KerronKing"><b>Kerron King</b></a><br><sub>&#64;KerronKing</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">52</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/BreretonCodez"><img src="https://avatars.githubusercontent.com/u/53999272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BreretonCodez"><b>BreretonCodez</b></a><br><sub>&#64;BreretonCodez</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">35</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/konakonee"><img src="https://avatars.githubusercontent.com/u/79860992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konakonee"><b>kona✦</b></a><br><sub>&#64;konakonee</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">33</td>
 <td><sub>trinidad (trinidad &amp; tobago)</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/DanielYatali"><img src="https://avatars.githubusercontent.com/u/70588497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielYatali"><b>Daniel Yatali</b></a><br><sub>&#64;DanielYatali</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">30</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/LukeBF"><img src="https://avatars.githubusercontent.com/u/60528660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LukeBF"><b>Luke Blache-Fraser</b></a><br><sub>&#64;LukeBF</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">22</td>
 <td><sub>Port-of-Spain, Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/itstargetconfirmed"><img src="https://avatars.githubusercontent.com/u/82006577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itstargetconfirmed"><b>Anderson Singh</b></a><br><sub>&#64;itstargetconfirmed</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
 <td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/gnetsys"><img src="https://avatars.githubusercontent.com/u/663116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gnetsys"><b>A. Moore</b></a><br><sub>&#64;gnetsys</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">60</td>
+<td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -1523,7 +1523,7 @@
 | Trinidad and Tobago | 548 | ████████ | #1 <a href="https://github.com/Spartanlasergun">&#64;Spartanlasergun</a> |
 | Port of Spain | 18 | ▎ | #28 <a href="https://github.com/andreasrosdalw">&#64;andreasrosdalw</a> |
 | SFO | 9 | ▏ | #5 <a href="https://github.com/inket">&#64;inket</a> |
-| Port-of-Spain | 6 | ▏ | #57 <a href="https://github.com/LukeBF">&#64;LukeBF</a> |
+| Port-of-Spain | 6 | ▏ | #56 <a href="https://github.com/LukeBF">&#64;LukeBF</a> |
 | Tobago | 6 | ▏ | #155 <a href="https://github.com/mbtechtt">&#64;mbtechtt</a> |
 | San Fernando | 4 | ▏ | #81 <a href="https://github.com/jasn-armstrng">&#64;jasn-armstrng</a> |
 | Trinidad and Tobago 🇹🇹 | 4 | ▏ | #378 <a href="https://github.com/trintechdigitaldefense">&#64;trintechdigitaldefense</a> |

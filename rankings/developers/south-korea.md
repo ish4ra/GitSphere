@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/lidge-jun"><img src="https://avatars.githubusercontent.com/u/243035832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lidge-jun"><b>JUN</b></a><br><sub>&#64;lidge-jun</sub></td>
-<td align="right"><b>1,321</b></td>
+<td align="right"><b>1,322</b></td>
 <td align="right">62</td>
 <td><sub>Seoul, South Korea</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/jundot"><img src="https://avatars.githubusercontent.com/u/64250138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jundot"><b>Jun Kim</b></a><br><sub>&#64;jundot</sub></td>
-<td align="right"><b>965</b></td>
+<td align="right"><b>968</b></td>
 <td align="right">5</td>
 <td><sub>Seoul, Korea</sub></td>
 </tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/gyoogle"><img src="https://avatars.githubusercontent.com/u/34904741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gyoogle"><b>Gyoogle</b></a><br><sub>&#64;gyoogle</sub></td>
-<td align="right"><b>863</b></td>
+<td align="right"><b>861</b></td>
 <td align="right">24</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/Q00"><img src="https://avatars.githubusercontent.com/u/31264094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Q00"><b>Q00</b></a><br><sub>&#64;Q00</sub></td>
-<td align="right"><b>684</b></td>
+<td align="right"><b>685</b></td>
 <td align="right">180</td>
 <td><sub>seoul</sub></td>
 </tr>
@@ -872,7 +872,7 @@
 | 238 | [Kim Ji-Heon](https://github.com/ihoneymon) <sub>&#64;ihoneymon</sub> | **368** | 100 | <sub>Seoul, South Korea</sub> |
 | 239 | [Alisher Togayev](https://github.com/Alisherka7) <sub>&#64;Alisherka7</sub> | **368** | 40 | <sub>Korea, Seoul</sub> |
 | 240 | [Harold O&#39;Harriet](https://github.com/neubotics) <sub>&#64;neubotics</sub> | **368** | 6 | <sub>Sol, Milky Way</sub> |
-| 241 | [Hyeonsoo Lee](https://github.com/sooperset) <sub>&#64;sooperset</sub> | **367** | 37 | <sub>Seoul, South Korea</sub> |
+| 241 | [Hyeonsoo Lee](https://github.com/sooperset) <sub>&#64;sooperset</sub> | **366** | 37 | <sub>Seoul, South Korea</sub> |
 | 242 | [h](https://github.com/hwan001) <sub>&#64;hwan001</sub> | **366** | 3 | <sub>korea</sub> |
 | 243 | [Geunhyeok LEE](https://github.com/leegeunhyeok) <sub>&#64;leegeunhyeok</sub> | **362** | 205 | <sub>Seoul, Republic of Korea</sub> |
 | 244 | [madvirus](https://github.com/madvirus) <sub>&#64;madvirus</sub> | **362** | 58 | <sub>Seoul</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -821,8 +821,8 @@
 | 187 | [Alexis Estrada](https://github.com/alexmaest) <sub>&#64;alexmaest</sub> | **25** | 40 | <sub>Guatemala City</sub> |
 | 188 | [David](https://github.com/yzaguirre) <sub>&#64;yzaguirre</sub> | **25** | 38 | <sub>Guatemala</sub> |
 | 189 | [Andres Gálvez](https://github.com/AndresSGalvezA) <sub>&#64;AndresSGalvezA</sub> | **25** | 31 | <sub>Guatemala</sub> |
-| 190 | [Fernando Tello](https://github.com/FerJoTello) <sub>&#64;FerJoTello</sub> | **25** | 18 | <sub>Guatemala</sub> |
-| 191 | [Luisan](https://github.com/LuisanSuarez) <sub>&#64;LuisanSuarez</sub> | **25** | 18 | <sub>Guatemala City, Guatemala</sub> |
+| 190 | [Luisan](https://github.com/LuisanSuarez) <sub>&#64;LuisanSuarez</sub> | **25** | 19 | <sub>Guatemala City, Guatemala</sub> |
+| 191 | [Fernando Tello](https://github.com/FerJoTello) <sub>&#64;FerJoTello</sub> | **25** | 18 | <sub>Guatemala</sub> |
 | 192 | [Adrián Fúnez](https://github.com/Adriianh) <sub>&#64;Adriianh</sub> | **25** | 13 | <sub>Guatemala</sub> |
 | 193 | [Bayron Carranza](https://github.com/bcarranza) <sub>&#64;bcarranza</sub> | **24** | 103 | <sub>Guatemala</sub> |
 | 194 | [Andre Lopez](https://github.com/anndreloopez012) <sub>&#64;anndreloopez012</sub> | **24** | 51 | <sub>Guatemala</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,992 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 1,991 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** round completed 29 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

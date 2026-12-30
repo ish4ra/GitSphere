@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/ytdlnis"><b>deniscerri/ytdlnis</b></a><br><sub>Full-featured audio/video downloader for Android using yt-dlp</sub></td>
-<td align="right"><b>11,943</b></td>
-<td align="right">600</td>
+<td align="right"><b>11,958</b></td>
+<td align="right">604</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/NiazMorshed2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiazMorshed2007/reanimate"><b>NiazMorshed2007/reanimate</b></a><br><sub>A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.</sub></td>
-<td align="right"><b>4,492</b></td>
-<td align="right">475</td>
+<td align="right"><b>4,523</b></td>
+<td align="right">478</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -987,7 +987,7 @@
 | 345 | [Albaraa M](https://github.com/AlbaraaAloush) <sub>&#64;AlbaraaAloush</sub> | **5** | 27 | <sub>Doha, Qatar</sub> |
 | 346 | [Sidi Chaikh](https://github.com/sidi34308) <sub>&#64;sidi34308</sub> | **5** | 26 | <sub>Doha, Qatar</sub> |
 | 347 | [Bassil Elshenawy](https://github.com/basil9584) <sub>&#64;basil9584</sub> | **5** | 24 | <sub>Doha, Qatar</sub> |
-| 348 | [Tasir](https://github.com/boss2236) <sub>&#64;boss2236</sub> | **5** | 20 | <sub>Doha, Qatar</sub> |
+| 348 | [Tasir](https://github.com/boss2236) <sub>&#64;boss2236</sub> | **5** | 21 | <sub>Doha, Qatar</sub> |
 | 349 | [coding&#95;pal](https://github.com/Aaliyah379) <sub>&#64;Aaliyah379</sub> | **5** | 19 | <sub>Qatar</sub> |
 | 350 | [Junaid Farooq](https://github.com/mjfarooq) <sub>&#64;mjfarooq</sub> | **5** | 19 | <sub>Doha, Qatar</sub> |
 | 351 | [Turki Al-Marri](https://github.com/tjamaan) <sub>&#64;tjamaan</sub> | **5** | 18 | <sub>Qatar</sub> |

@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/esokolov"><img src="https://avatars.githubusercontent.com/u/1822514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esokolov"><b>Evgeny Sokolov</b></a><br><sub>&#64;esokolov</sub></td>
-<td align="right"><b>1,463</b></td>
+<td align="right"><b>1,464</b></td>
 <td align="right">5</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/T8RIN"><img src="https://avatars.githubusercontent.com/u/52178347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T8RIN"><b>Malik Mukhametzyanov</b></a><br><sub>&#64;T8RIN</sub></td>
-<td align="right"><b>1,234</b></td>
+<td align="right"><b>1,235</b></td>
 <td align="right">96</td>
 <td><sub>Russia, Kazan</sub></td>
 </tr>
@@ -1167,19 +1167,19 @@
 | 517 | [s0high](https://github.com/s0h2x) <sub>&#64;s0h2x</sub> | **122** | 27 | <sub>Vladivostok</sub> |
 | 518 | [Yakovlev Sergey](https://github.com/mynameisSergey) <sub>&#64;mynameisSergey</sub> | **122** | 12 | <sub>Москва, Россия</sub> |
 | 519 | [Kramarenko Vladislav](https://github.com/vlomme) <sub>&#64;vlomme</sub> | **122** | 11 | <sub>Russia, Saint-Petersburg</sub> |
-| 520 | [Vadim Kulibaba](https://github.com/recoilme) <sub>&#64;recoilme</sub> | **121** | 157 | <sub>Russia, Moscow</sub> |
-| 521 | [Dmitrii Pichulin](https://github.com/deemru) <sub>&#64;deemru</sub> | **121** | 74 | <sub>Moscow, Russia</sub> |
-| 522 | [Egor](https://github.com/EgorMIt) <sub>&#64;EgorMIt</sub> | **121** | 41 | <sub>Saint Petersburg</sub> |
-| 523 | [Gleb Pilipenka](https://github.com/GlebPilipenko) <sub>&#64;GlebPilipenko</sub> | **121** | 20 | <sub>Moscow</sub> |
-| 524 | [Gleb](https://github.com/gohoski) <sub>&#64;gohoski</sub> | **121** | 16 | <sub>Russia, Komi Republic</sub> |
-| 525 | [Aljeksej Jaroševič](https://github.com/qfox) <sub>&#64;qfox</sub> | **120** | 153 | <sub>Moscow, Russia</sub> |
-| 526 | [Dmitry Isaenko](https://github.com/developersu) <sub>&#64;developersu</sub> | **120** | 39 | <sub>Moscow, Russia</sub> |
-| 527 | [Biseuv Olzhas](https://github.com/dosymep) <sub>&#64;dosymep</sub> | **120** | 33 | <sub>Russia, Omsk</sub> |
-| 528 | [Alexander Vasin](https://github.com/alvassin) <sub>&#64;alvassin</sub> | **120** | 31 | <sub>Moscow</sub> |
-| 529 | [Vladimir](https://github.com/NC22) <sub>&#64;NC22</sub> | **120** | 31 | <sub>Spb</sub> |
-| 530 | [Ivan](https://github.com/ismetskoy) <sub>&#64;ismetskoy</sub> | **120** | 10 | <sub>Rostov</sub> |
-| 531 | [Akhmetov Dinar](https://github.com/Dinar-Akhmetov) <sub>&#64;Dinar-Akhmetov</sub> | **120** | 8 | <sub>Russia, Kazan</sub> |
-| 532 | [Дмитрий](https://github.com/bin2738) <sub>&#64;bin2738</sub> | **120** | 4 | <sub>Россия</sub> |
+| 520 | [Дмитрий](https://github.com/bin2738) <sub>&#64;bin2738</sub> | **122** | 4 | <sub>Россия</sub> |
+| 521 | [Vadim Kulibaba](https://github.com/recoilme) <sub>&#64;recoilme</sub> | **121** | 157 | <sub>Russia, Moscow</sub> |
+| 522 | [Dmitrii Pichulin](https://github.com/deemru) <sub>&#64;deemru</sub> | **121** | 74 | <sub>Moscow, Russia</sub> |
+| 523 | [Egor](https://github.com/EgorMIt) <sub>&#64;EgorMIt</sub> | **121** | 41 | <sub>Saint Petersburg</sub> |
+| 524 | [Gleb Pilipenka](https://github.com/GlebPilipenko) <sub>&#64;GlebPilipenko</sub> | **121** | 20 | <sub>Moscow</sub> |
+| 525 | [Gleb](https://github.com/gohoski) <sub>&#64;gohoski</sub> | **121** | 16 | <sub>Russia, Komi Republic</sub> |
+| 526 | [Aljeksej Jaroševič](https://github.com/qfox) <sub>&#64;qfox</sub> | **120** | 153 | <sub>Moscow, Russia</sub> |
+| 527 | [Dmitry Isaenko](https://github.com/developersu) <sub>&#64;developersu</sub> | **120** | 39 | <sub>Moscow, Russia</sub> |
+| 528 | [Biseuv Olzhas](https://github.com/dosymep) <sub>&#64;dosymep</sub> | **120** | 33 | <sub>Russia, Omsk</sub> |
+| 529 | [Alexander Vasin](https://github.com/alvassin) <sub>&#64;alvassin</sub> | **120** | 31 | <sub>Moscow</sub> |
+| 530 | [Vladimir](https://github.com/NC22) <sub>&#64;NC22</sub> | **120** | 31 | <sub>Spb</sub> |
+| 531 | [Ivan](https://github.com/ismetskoy) <sub>&#64;ismetskoy</sub> | **120** | 10 | <sub>Rostov</sub> |
+| 532 | [Akhmetov Dinar](https://github.com/Dinar-Akhmetov) <sub>&#64;Dinar-Akhmetov</sub> | **120** | 8 | <sub>Russia, Kazan</sub> |
 | 533 | [Vasily Kirichenko](https://github.com/vasily-kirichenko) <sub>&#64;vasily-kirichenko</sub> | **119** | 292 | <sub>Russia</sub> |
 | 534 | [Oleg Ginzburg](https://github.com/olevole) <sub>&#64;olevole</sub> | **119** | 205 | <sub>Saint-Petersburg</sub> |
 | 535 | [Vyacheslav Bespalov](https://github.com/limitedeternity) <sub>&#64;limitedeternity</sub> | **119** | 89 | <sub>Russia, Saint Petersburg</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

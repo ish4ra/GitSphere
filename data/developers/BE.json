@@ -5,7 +5,7 @@
 "country": {"code":"BE","name":"Belgium","slug":"belgium"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":46,"candidates":2484,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":46,"candidates":2491,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI5MjM0OQ==","login":"folke","name":"Folke Lemaitre","url":"https://github.com/folke","avatarUrl":"https://avatars.githubusercontent.com/u/292349?s=80&v=4","followers":10689,"publicRepos":134,"location":"Ghent, Belgium","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjQ2NzAwNTY=","login":"anthdm","name":"Anthony De Meulemeester","url":"https://github.com/anthdm","avatarUrl":"https://avatars.githubusercontent.com/u/4670056?s=80&v=4","followers":6322,"publicRepos":108,"location":"Belgium","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -358,7 +358,7 @@
   {"rank":349,"id":"MDQ6VXNlcjIzMTM4NzUx","login":"Martichou","name":"Martin André","url":"https://github.com/Martichou","avatarUrl":"https://avatars.githubusercontent.com/u/23138751?s=80&v=4","followers":124,"publicRepos":30,"location":"Belgium","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":350,"id":"U_kgDOBrMRsg","login":"wdkeyser02","name":"Willy De Keyser","url":"https://github.com/wdkeyser02","avatarUrl":"https://avatars.githubusercontent.com/u/112398770?s=80&v=4","followers":123,"publicRepos":139,"location":"Belgium","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":351,"id":"MDQ6VXNlcjE2MjkzMzMw","login":"CodeDead","name":"CodeDead","url":"https://github.com/CodeDead","avatarUrl":"https://avatars.githubusercontent.com/u/16293330?s=80&v=4","followers":123,"publicRepos":33,"location":"Belgium","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
-  {"rank":352,"id":"MDQ6VXNlcjE2MTMwNQ==","login":"francisdb","name":"Francis De Brabandere","url":"https://github.com/francisdb","avatarUrl":"https://avatars.githubusercontent.com/u/161305?s=80&v=4","followers":122,"publicRepos":128,"location":"Ghent, Belgium","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
+  {"rank":352,"id":"MDQ6VXNlcjE2MTMwNQ==","login":"francisdb","name":"Francis De Brabandere","url":"https://github.com/francisdb","avatarUrl":"https://avatars.githubusercontent.com/u/161305?s=80&v=4","followers":122,"publicRepos":132,"location":"Ghent, Belgium","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":353,"id":"MDQ6VXNlcjEyMzgwMDY1","login":"JosPolfliet","name":"Jos Polfliet","url":"https://github.com/JosPolfliet","avatarUrl":"https://avatars.githubusercontent.com/u/12380065?s=80&v=4","followers":122,"publicRepos":21,"location":"Antwerp, Belgium","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":354,"id":"MDQ6VXNlcjc2ODY3Nw==","login":"matttbe","name":"Matthieu Baerts","url":"https://github.com/matttbe","avatarUrl":"https://avatars.githubusercontent.com/u/768677?s=80&v=4","followers":121,"publicRepos":127,"location":"Belgium","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":355,"id":"MDQ6VXNlcjM5NTYyOTg=","login":"IraKorshunova","name":null,"url":"https://github.com/IraKorshunova","avatarUrl":"https://avatars.githubusercontent.com/u/3956298?s=80&v=4","followers":121,"publicRepos":17,"location":"Ghent, Belgium","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE4MDk4NDQx","login":"curiousTauseef","name":"Tauseef","url":"https://github.com/curiousTauseef","avatarUrl":"https://avatars.githubusercontent.com/u/18098441?s=80&v=4","followers":46,"publicRepos":4281,"location":"Leuven, Belgium","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjM0NjA2MTE4","login":"Caven15","name":"Alexandre Claes","url":"https://github.com/Caven15","avatarUrl":"https://avatars.githubusercontent.com/u/34606118?s=80&v=4","followers":46,"publicRepos":111,"location":"belgium","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "4b4ca795ad198b55",
-"updatedAt": "2026-12-30T23:11:39.471Z",
+"contentHash": "78c9efabed824f5d",
+"updatedAt": "2026-12-30T23:51:12.164Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T23:11:39.471Z"
+"generatedAt": "2026-12-30T23:51:12.164Z"
 }

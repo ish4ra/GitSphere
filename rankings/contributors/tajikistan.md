@@ -1170,23 +1170,23 @@
 | 326 | [Muhammad Davlatov](https://github.com/Muhammad0602) <sub>&#64;Muhammad0602</sub> | **20** | 19 | 1 | 0 | 0 |
 | 327 | [Nuriddin Shahobov](https://github.com/nuriddinshahobov2001) <sub>&#64;nuriddinshahobov2001</sub> | **20** | 17 | 0 | 0 | 0 |
 | 328 | [Mukaddas Dzhabirova](https://github.com/Mukaddas-dzhabirov) <sub>&#64;Mukaddas-dzhabirov</sub> | **20** | 13 | 1 | 0 | 0 |
-| 329 | [Ilia Z.](https://github.com/dominator666) <sub>&#64;dominator666</sub> | **19** | 18 | 0 | 0 | 0 |
-| 330 | [Dzhafar Kurbonov](https://github.com/K-bum148) <sub>&#64;K-bum148</sub> | **19** | 17 | 0 | 0 | 0 |
-| 331 | [Turginov Abubakr](https://github.com/SedasN) <sub>&#64;SedasN</sub> | **19** | 17 | 0 | 0 | 0 |
-| 332 | [Saidmahmud Boboev](https://github.com/saidmahmud7) <sub>&#64;saidmahmud7</sub> | **19** | 16 | 1 | 0 | 0 |
-| 333 | [Ahrorjon](https://github.com/Ahrorjon91) <sub>&#64;Ahrorjon91</sub> | **19** | 15 | 0 | 0 | 0 |
-| 334 | [Parvina Zulfikarova](https://github.com/parvina88) <sub>&#64;parvina88</sub> | **19** | 14 | 0 | 1 | 0 |
-| 335 | [Rahmatulloev Daler](https://github.com/dalerrahmatulloev) <sub>&#64;dalerrahmatulloev</sub> | **19** | 14 | 3 | 0 | 0 |
-| 336 | [Rabboni Bafoev](https://github.com/rabboni171) <sub>&#64;rabboni171</sub> | **19** | 13 | 3 | 2 | 0 |
-| 337 | [Suhayli](https://github.com/Suhay1i) <sub>&#64;Suhay1i</sub> | **19** | 12 | 2 | 0 | 1 |
-| 338 | [Joeee](https://github.com/Joeknow03) <sub>&#64;Joeknow03</sub> | **19** | 5 | 11 | 0 | 0 |
-| 339 | [Jasmina Shonazmi](https://github.com/Jas-mine19) <sub>&#64;Jas-mine19</sub> | **19** | 0 | 11 | 0 | 0 |
-| 340 | [Behruz Numonov](https://github.com/behruzinho) <sub>&#64;behruzinho</sub> | **18** | 17 | 0 | 0 | 0 |
-| 341 | [Sher Mustafokulov](https://github.com/SherMSH) <sub>&#64;SherMSH</sub> | **18** | 17 | 0 | 0 | 0 |
-| 342 | [Khudobakhsh](https://github.com/Kulob) <sub>&#64;Kulob</sub> | **18** | 16 | 1 | 0 | 0 |
-| 343 | [Navik](https://github.com/Navik0391) <sub>&#64;Navik0391</sub> | **18** | 14 | 0 | 0 | 0 |
-| 344 | [Alisher Tilyavov](https://github.com/MrAl1sher) <sub>&#64;MrAl1sher</sub> | **18** | 12 | 0 | 0 | 1 |
-| 345 | [Bakhtiyor](https://github.com/xstille-dev) <sub>&#64;xstille-dev</sub> | **18** | 12 | 0 | 0 | 0 |
+| 329 | [Bakhtiyor](https://github.com/xstille-dev) <sub>&#64;xstille-dev</sub> | **20** | 13 | 0 | 0 | 0 |
+| 330 | [Ilia Z.](https://github.com/dominator666) <sub>&#64;dominator666</sub> | **19** | 18 | 0 | 0 | 0 |
+| 331 | [Dzhafar Kurbonov](https://github.com/K-bum148) <sub>&#64;K-bum148</sub> | **19** | 17 | 0 | 0 | 0 |
+| 332 | [Turginov Abubakr](https://github.com/SedasN) <sub>&#64;SedasN</sub> | **19** | 17 | 0 | 0 | 0 |
+| 333 | [Saidmahmud Boboev](https://github.com/saidmahmud7) <sub>&#64;saidmahmud7</sub> | **19** | 16 | 1 | 0 | 0 |
+| 334 | [Ahrorjon](https://github.com/Ahrorjon91) <sub>&#64;Ahrorjon91</sub> | **19** | 15 | 0 | 0 | 0 |
+| 335 | [Parvina Zulfikarova](https://github.com/parvina88) <sub>&#64;parvina88</sub> | **19** | 14 | 0 | 1 | 0 |
+| 336 | [Rahmatulloev Daler](https://github.com/dalerrahmatulloev) <sub>&#64;dalerrahmatulloev</sub> | **19** | 14 | 3 | 0 | 0 |
+| 337 | [Rabboni Bafoev](https://github.com/rabboni171) <sub>&#64;rabboni171</sub> | **19** | 13 | 3 | 2 | 0 |
+| 338 | [Suhayli](https://github.com/Suhay1i) <sub>&#64;Suhay1i</sub> | **19** | 12 | 2 | 0 | 1 |
+| 339 | [Joeee](https://github.com/Joeknow03) <sub>&#64;Joeknow03</sub> | **19** | 5 | 11 | 0 | 0 |
+| 340 | [Jasmina Shonazmi](https://github.com/Jas-mine19) <sub>&#64;Jas-mine19</sub> | **19** | 0 | 11 | 0 | 0 |
+| 341 | [Behruz Numonov](https://github.com/behruzinho) <sub>&#64;behruzinho</sub> | **18** | 17 | 0 | 0 | 0 |
+| 342 | [Sher Mustafokulov](https://github.com/SherMSH) <sub>&#64;SherMSH</sub> | **18** | 17 | 0 | 0 | 0 |
+| 343 | [Khudobakhsh](https://github.com/Kulob) <sub>&#64;Kulob</sub> | **18** | 16 | 1 | 0 | 0 |
+| 344 | [Navik](https://github.com/Navik0391) <sub>&#64;Navik0391</sub> | **18** | 14 | 0 | 0 | 0 |
+| 345 | [Alisher Tilyavov](https://github.com/MrAl1sher) <sub>&#64;MrAl1sher</sub> | **18** | 12 | 0 | 0 | 1 |
 | 346 | [Dilshod Komilov](https://github.com/komdil) <sub>&#64;komdil</sub> | **18** | 6 | 1 | 9 | 1 |
 | 347 | [Dmitry Pozdnyakov](https://github.com/pozdnyakov-ds) <sub>&#64;pozdnyakov-ds</sub> | **17** | 16 | 0 | 0 | 0 |
 | 348 | [Iskandar](https://github.com/iskandarjon) <sub>&#64;iskandarjon</sub> | **17** | 15 | 0 | 0 | 0 |

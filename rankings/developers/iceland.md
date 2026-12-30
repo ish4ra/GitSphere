@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/YexuanXiao"><img src="https://avatars.githubusercontent.com/u/20025591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YexuanXiao"><b>Yexuan Xiao</b></a><br><sub>&#64;YexuanXiao</sub></td>
 <td align="right"><b>123</b></td>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><sub>Nykz Island</sub></td>
 </tr>
 <tr>
@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/ttempestinateacup"><img src="https://avatars.githubusercontent.com/u/154295982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttempestinateacup"><b>VINNIE / MAL ⦻</b></a><br><sub>&#64;ttempestinateacup</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">1</td>
+<td><sub>mostly with friends at docks / in rp / at islan…</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/crucifixkill"><img src="https://avatars.githubusercontent.com/u/155371653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crucifixkill"><b>.ᐟ nova - moonberryyuri. on discord</b></a><br><sub>&#64;crucifixkill</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">0</td>
 <td><sub>𐔌 dw , mouthwashing , or party island ♡</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/ttempestinateacup"><img src="https://avatars.githubusercontent.com/u/154295982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttempestinateacup"><b>VINNIE / MAL ⦻</b></a><br><sub>&#64;ttempestinateacup</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">1</td>
-<td><sub>mostly with friends at docks / in rp / at islan…</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,267 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,259 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 89 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

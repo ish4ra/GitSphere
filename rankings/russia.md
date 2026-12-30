@@ -26,20 +26,20 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/ValdikSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ValdikSS/GoodbyeDPI"><b>ValdikSS/GoodbyeDPI</b></a><br><sub>GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows)</sub></td>
 <td align="right"><b>28,948</b></td>
-<td align="right">2,271</td>
+<td align="right">2,270</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/stascorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stascorp/rdpwrap"><b>stascorp/rdpwrap</b></a><br><sub>RDP Wrapper Library</sub></td>
-<td align="right"><b>17,097</b></td>
-<td align="right">4,075</td>
+<td align="right"><b>17,099</b></td>
+<td align="right">4,076</td>
 <td>Pascal</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/T8RIN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/T8RIN/ImageToolbox"><b>T8RIN/ImageToolbox</b></a><br><sub>🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools lik…</sub></td>
-<td align="right"><b>16,353</b></td>
+<td align="right"><b>16,371</b></td>
 <td align="right">728</td>
 <td>Kotlin</td>
 </tr>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/gixy"><b>yandex/gixy</b></a><br><sub>Nginx configuration static analyzer</sub></td>
-<td align="right"><b>8,544</b></td>
+<td align="right"><b>8,542</b></td>
 <td align="right">452</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lorien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lorien/awesome-web-scraping"><b>lorien/awesome-web-scraping</b></a><br><sub>List of libraries, tools and APIs for web scraping and data processing.</sub></td>
-<td align="right"><b>8,309</b></td>
+<td align="right"><b>8,312</b></td>
 <td align="right">1,006</td>
 <td>JavaScript</td>
 </tr>
@@ -89,13 +89,13 @@
 <td align="right">10</td>
 <td><img src="https://github.com/dilame.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilame/instagram-private-api"><b>dilame/instagram-private-api</b></a><br><sub>NodeJS Instagram private API SDK. Written in TypeScript.</sub></td>
 <td align="right"><b>6,509</b></td>
-<td align="right">1,177</td>
+<td align="right">1,176</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/grishka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grishka/NearDrop"><b>grishka/NearDrop</b></a><br><sub>An unofficial Google Nearby Share/Quick Share app for macOS</sub></td>
-<td align="right"><b>6,388</b></td>
+<td align="right"><b>6,390</b></td>
 <td align="right">252</td>
 <td>Swift</td>
 </tr>
@@ -103,13 +103,13 @@
 <td align="right">12</td>
 <td><img src="https://github.com/enhorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enhorse/java-interview"><b>enhorse/java-interview</b></a><br><sub>Вопросы и ответы к интервью Java разработчика</sub></td>
 <td align="right"><b>6,236</b></td>
-<td align="right">2,034</td>
+<td align="right">2,035</td>
 <td>Batchfile</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/foxcpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxcpp/maddy"><b>foxcpp/maddy</b></a><br><sub>✉️ Composable all-in-one mail server.</sub></td>
-<td align="right"><b>6,152</b></td>
+<td align="right"><b>6,153</b></td>
 <td align="right">354</td>
 <td>Go</td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/exyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exyte/Macaw"><b>exyte/Macaw</b></a><br><sub>Powerful and easy-to-use vector graphics Swift library with SVG support</sub></td>
-<td align="right"><b>6,037</b></td>
+<td align="right"><b>6,036</b></td>
 <td align="right">563</td>
 <td>Swift</td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/disintegration.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintegration/imaging"><b>disintegration/imaging</b></a><br><sub>Imaging is a simple image processing package for Go</sub></td>
-<td align="right"><b>5,770</b></td>
+<td align="right"><b>5,771</b></td>
 <td align="right">493</td>
 <td>Go</td>
 </tr>
@@ -152,13 +152,13 @@
 <td align="right">19</td>
 <td><img src="https://github.com/tlbootcamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tlbootcamp/tlroadmap"><b>tlbootcamp/tlroadmap</b></a><br><sub>Тимлид – это ❄️, потому что в каждой компании он уникален и неповторим.</sub></td>
 <td align="right"><b>5,126</b></td>
-<td align="right">490</td>
+<td align="right">489</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/antonkomarev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonkomarev/github-profile-views-counter"><b>antonkomarev/github-profile-views-counter</b></a><br><sub>It counts how many times your GitHub profile has been viewed. Free cloud micro-service.</sub></td>
-<td align="right"><b>5,096</b></td>
+<td align="right"><b>5,095</b></td>
 <td align="right">426</td>
 <td>PHP</td>
 </tr>
@@ -172,15 +172,15 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mailru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mailru/easyjson"><b>mailru/easyjson</b></a><br><sub>Fast JSON serializer for golang.</sub></td>
-<td align="right"><b>4,915</b></td>
+<td align="right"><b>4,913</b></td>
 <td align="right">474</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Aleksoid1978.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aleksoid1978/MPC-BE"><b>Aleksoid1978/MPC-BE</b></a><br><sub>MPC-BE – универсальный проигрыватель аудио и видеофайлов для операционной системы Windows.</sub></td>
-<td align="right"><b>4,908</b></td>
-<td align="right">237</td>
+<td align="right"><b>4,911</b></td>
+<td align="right">240</td>
 <td>C</td>
 </tr>
 <tr>
@@ -194,13 +194,13 @@
 <td align="right">25</td>
 <td><img src="https://github.com/emmetio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emmetio/emmet"><b>emmetio/emmet</b></a><br><sub>The essential toolkit for web-developers</sub></td>
 <td align="right"><b>4,538</b></td>
-<td align="right">515</td>
+<td align="right">517</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/NekR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NekR/offline-plugin"><b>NekR/offline-plugin</b></a><br><sub>Offline plugin (ServiceWorker, AppCache) for webpack (https://webpack.js.org/)</sub></td>
-<td align="right"><b>4,496</b></td>
+<td align="right"><b>4,494</b></td>
 <td align="right">286</td>
 <td>JavaScript</td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/esokolov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esokolov/ml-course-hse"><b>esokolov/ml-course-hse</b></a><br><sub>Машинное обучение на ФКН ВШЭ</sub></td>
-<td align="right"><b>4,081</b></td>
+<td align="right"><b>4,082</b></td>
 <td align="right">1,262</td>
 <td>Jupyter Notebook</td>
 </tr>

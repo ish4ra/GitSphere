@@ -46,78 +46,78 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/kuchin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kuchin/awesome-cto"><b>kuchin/awesome-cto</b></a><br><sub>A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups</sub></td>
-<td align="right"><b>35,919</b></td>
-<td align="right">2,204</td>
+<td align="right"><b>35,923</b></td>
+<td align="right">2,203</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/jondot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondot/awesome-react-native"><b>jondot/awesome-react-native</b></a><br><sub>Awesome React Native components, news, tools, and learning material!</sub></td>
-<td align="right"><b>35,714</b></td>
-<td align="right">4,076</td>
+<td align="right"><b>35,717</b></td>
+<td align="right">4,075</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/dragonflydb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dragonflydb/dragonfly"><b>dragonflydb/dragonfly</b></a><br><sub>A modern replacement for Redis and Memcached</sub></td>
-<td align="right"><b>32,094</b></td>
-<td align="right">1,320</td>
+<td align="right"><b>32,091</b></td>
+<td align="right">1,319</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/gabime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabime/spdlog"><b>gabime/spdlog</b></a><br><sub>Fast C++ logging library.</sub></td>
-<td align="right"><b>29,958</b></td>
+<td align="right"><b>29,955</b></td>
 <td align="right">5,292</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/goldbergyoni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldbergyoni/javascript-testing-best-practices"><b>goldbergyoni/javascript-testing-best-practices</b></a><br><sub>📗🌐 🚢 Comprehensive and exhaustive JavaScript &amp; Node.js testing best practices (August 2025)</sub></td>
-<td align="right"><b>24,617</b></td>
+<td align="right"><b>24,615</b></td>
 <td align="right">2,079</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/renovatebot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/renovatebot/renovate"><b>renovatebot/renovate</b></a><br><sub>Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io</sub></td>
-<td align="right"><b>23,680</b></td>
-<td align="right">3,562</td>
+<td align="right"><b>23,691</b></td>
+<td align="right">3,564</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/teambit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teambit/bit"><b>teambit/bit</b></a><br><sub>AI-powered development workspaces with reusable components, architectural clarity and zero overhead.</sub></td>
-<td align="right"><b>18,503</b></td>
+<td align="right"><b>18,501</b></td>
 <td align="right">958</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/cool-RR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cool-RR/PySnooper"><b>cool-RR/PySnooper</b></a> <sub>archived</sub><br><sub>Never use print for debugging again</sub></td>
-<td align="right"><b>16,557</b></td>
+<td align="right"><b>16,556</b></td>
 <td align="right">967</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/idank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/idank/explainshell"><b>idank/explainshell</b></a><br><sub>match command-line arguments to their help text</sub></td>
-<td align="right"><b>14,404</b></td>
+<td align="right"><b>14,405</b></td>
 <td align="right">859</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/yoavbls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yoavbls/pretty-ts-errors"><b>yoavbls/pretty-ts-errors</b></a><br><sub>🔵 Make TypeScript errors prettier and human-readable in VSCode 🎀</sub></td>
-<td align="right"><b>14,096</b></td>
+<td align="right"><b>14,095</b></td>
 <td align="right">115</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/blaCCkHatHacEEkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blaCCkHatHacEEkr/PENTESTING-BIBLE"><b>blaCCkHatHacEEkr/PENTESTING-BIBLE</b></a><br><sub>articles</sub></td>
-<td align="right"><b>14,056</b></td>
-<td align="right">2,455</td>
+<td align="right"><b>14,057</b></td>
+<td align="right">2,454</td>
 <td>—</td>
 </tr>
 <tr>
@@ -130,29 +130,29 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/elie222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elie222/inbox-zero"><b>elie222/inbox-zero</b></a><br><sub>The world&#39;s best AI personal assistant for email. Open source app to help you reach inbox zero fast.</sub></td>
-<td align="right"><b>13,480</b></td>
-<td align="right">1,765</td>
+<td align="right"><b>13,492</b></td>
+<td align="right">1,764</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/jacobgil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jacobgil/pytorch-grad-cam"><b>jacobgil/pytorch-grad-cam</b></a><br><sub>Advanced AI Explainability for computer vision. Support for CNNs, Vision Transformers, Classification, Object detection…</sub></td>
-<td align="right"><b>13,029</b></td>
-<td align="right">1,726</td>
+<td align="right"><b>13,027</b></td>
+<td align="right">1,725</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/elie222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elie222/rakazo"><b>elie222/rakazo</b></a><br><sub>Open-source Grok Bot alternative. Choose your own model and sandbox.</sub></td>
-<td align="right"><b>12,839</b></td>
-<td align="right">2,305</td>
+<td align="right"><b>12,879</b></td>
+<td align="right">2,310</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/keephq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keephq/keep"><b>keephq/keep</b></a><br><sub>The open-source AIOps and alert management platform</sub></td>
-<td align="right"><b>12,656</b></td>
-<td align="right">1,601</td>
+<td align="right"><b>12,659</b></td>
+<td align="right">1,600</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -165,36 +165,36 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/LTX-Video"><b>Lightricks/LTX-Video</b></a><br><sub>Official repository for LTX-Video</sub></td>
-<td align="right"><b>11,903</b></td>
-<td align="right">1,335</td>
+<td align="right"><b>11,918</b></td>
+<td align="right">1,338</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/yairm210.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yairm210/Unciv"><b>yairm210/Unciv</b></a><br><sub>Open-source Android/Desktop remake of Civ V</sub></td>
-<td align="right"><b>11,785</b></td>
-<td align="right">2,087</td>
+<td align="right"><b>11,790</b></td>
+<td align="right">2,092</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/hmemcpy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmemcpy/milewski-ctfp-pdf"><b>hmemcpy/milewski-ctfp-pdf</b></a><br><sub>Bartosz Milewski&#39;s &#39;Category Theory for Programmers&#39; unofficial PDF and LaTeX source</sub></td>
-<td align="right"><b>11,753</b></td>
+<td align="right"><b>11,750</b></td>
 <td align="right">650</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/LTX-2"><b>Lightricks/LTX-2</b></a><br><sub>Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model.</sub></td>
-<td align="right"><b>10,866</b></td>
-<td align="right">1,768</td>
+<td align="right"><b>10,878</b></td>
+<td align="right">1,774</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/FalkorDB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FalkorDB/FalkorDB"><b>FalkorDB/FalkorDB</b></a><br><sub>A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacency matrix graph representation. Our goa…</sub></td>
-<td align="right"><b>10,594</b></td>
-<td align="right">626</td>
+<td align="right"><b>10,593</b></td>
+<td align="right">627</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -207,14 +207,14 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/meirwah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meirwah/awesome-incident-response"><b>meirwah/awesome-incident-response</b></a><br><sub>A curated list of tools for incident response</sub></td>
-<td align="right"><b>9,718</b></td>
-<td align="right">1,859</td>
+<td align="right"><b>9,723</b></td>
+<td align="right">1,858</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/meirwah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meirwah/awesome-workflow-engines"><b>meirwah/awesome-workflow-engines</b></a><br><sub>A curated list of awesome open source workflow engines</sub></td>
-<td align="right"><b>7,977</b></td>
+<td align="right"><b>7,978</b></td>
 <td align="right">801</td>
 <td>—</td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/komodorio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/komodorio/helm-dashboard"><b>komodorio/helm-dashboard</b></a><br><sub>The missing UI for Helm - visualize your releases</sub></td>
-<td align="right"><b>5,876</b></td>
+<td align="right"><b>5,880</b></td>
 <td align="right">368</td>
 <td>TypeScript</td>
 </tr>
@@ -243,20 +243,20 @@
 <td align="right">32</td>
 <td><img src="https://github.com/snyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snyk/cli"><b>snyk/cli</b></a><br><sub>Snyk CLI scans and monitors your projects for security vulnerabilities.</sub></td>
 <td align="right"><b>5,736</b></td>
-<td align="right">705</td>
+<td align="right">704</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/omriharel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omriharel/deej"><b>omriharel/deej</b></a><br><sub>Set app volumes with real sliders! deej is an Arduino &amp; Go project to let you build your own hardware mixer for Windows…</sub></td>
 <td align="right"><b>5,550</b></td>
-<td align="right">593</td>
+<td align="right">592</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/may215.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/may215/awesome-termux-hacking"><b>may215/awesome-termux-hacking</b></a><br><sub>⚡️An awesome list of the best Termux hacking tools</sub></td>
-<td align="right"><b>5,021</b></td>
+<td align="right"><b>5,020</b></td>
 <td align="right">383</td>
 <td>—</td>
 </tr>
@@ -284,14 +284,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/ComfyUI-LTXVideo"><b>Lightricks/ComfyUI-LTXVideo</b></a><br><sub>LTX-Video Support for ComfyUI</sub></td>
-<td align="right"><b>4,362</b></td>
+<td align="right"><b>4,363</b></td>
 <td align="right">537</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/nodejs-cli-apps-best-practices"><b>lirantal/nodejs-cli-apps-best-practices</b></a><br><sub>The largest Node.js CLI Apps best practices list ✨</sub></td>
-<td align="right"><b>4,165</b></td>
+<td align="right"><b>4,167</b></td>
 <td align="right">165</td>
 <td>JavaScript</td>
 </tr>
@@ -740,7 +740,7 @@
 | Rust | 6 | ██▋ | 24k | #25 <a href="https://github.com/FalkorDB/FalkorDB">FalkorDB/FalkorDB</a> |
 | C++ | 3 | █▍ | 64k | #6 <a href="https://github.com/dragonflydb/dragonfly">dragonflydb/dragonfly</a> |
 | C# | 3 | █▍ | 7.4k | #47 <a href="https://github.com/shaked6540/YoutubePlaylistDownloader">shaked6540/YoutubePlaylistDownloader</a> |
-| Kotlin | 2 | ▉ | 13k | #22 <a href="https://github.com/yairm210/Unciv">yairm210/Unciv</a> |
+| Kotlin | 2 | ▉ | 14k | #22 <a href="https://github.com/yairm210/Unciv">yairm210/Unciv</a> |
 | TeX | 2 | ▉ | 13k | #23 <a href="https://github.com/hmemcpy/milewski-ctfp-pdf">hmemcpy/milewski-ctfp-pdf</a> |
 | Shell | 2 | ▉ | 10.0k | #29 <a href="https://github.com/filsv/iOSDeviceSupport">filsv/iOSDeviceSupport</a> |
 | Ruby | 2 | ▉ | 4.5k | #67 <a href="https://github.com/NoamB/sorcery">NoamB/sorcery</a> |

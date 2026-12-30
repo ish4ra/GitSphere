@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/complete-javascript-course"><b>jonasschmedtmann/complete-javascript-course</b></a><br><sub>Starter files, final projects, and FAQ for my Complete JavaScript course</sub></td>
-<td align="right"><b>17,292</b></td>
-<td align="right">17,368</td>
+<td align="right"><b>17,290</b></td>
+<td align="right">17,365</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/english-words"><b>dwyl/english-words</b></a><br><sub>:memo: A text file containing 479k English words for all your dictionary/word-based projects e.g: auto-completion / aut…</sub></td>
 <td align="right"><b>12,375</b></td>
-<td align="right">2,008</td>
+<td align="right">2,009</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/3d-force-graph"><b>vasturiano/3d-force-graph</b></a><br><sub>3D force-directed graph component using ThreeJS/WebGL</sub></td>
-<td align="right"><b>6,733</b></td>
+<td align="right"><b>6,738</b></td>
 <td align="right">1,048</td>
 <td>HTML</td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/nunomaduro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunomaduro/phpinsights"><b>nunomaduro/phpinsights</b></a><br><sub>🔰 Instant PHP quality checks from your console</sub></td>
-<td align="right"><b>5,654</b></td>
+<td align="right"><b>5,653</b></td>
 <td align="right">298</td>
 <td>PHP</td>
 </tr>
@@ -96,28 +96,28 @@
 <td align="right">11</td>
 <td><img src="https://github.com/dpgaspar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dpgaspar/Flask-AppBuilder"><b>dpgaspar/Flask-AppBuilder</b></a><br><sub>Simple and rapid application development framework, built on top of Flask. includes detailed security, auto CRUD genera…</sub></td>
 <td align="right"><b>4,963</b></td>
-<td align="right">1,444</td>
+<td align="right">1,445</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/apocas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apocas/dockerode"><b>apocas/dockerode</b></a><br><sub>Docker + Node = Dockerode (Node.js module for Docker&#39;s Remote API)</sub></td>
 <td align="right"><b>4,954</b></td>
-<td align="right">489</td>
+<td align="right">490</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/rawfilejson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rawfilejson/awesome-osint-arsenal"><b>rawfilejson/awesome-osint-arsenal</b></a><br><sub>OSINT &amp; recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics &amp; more.</sub></td>
-<td align="right"><b>4,933</b></td>
-<td align="right">810</td>
+<td align="right"><b>4,947</b></td>
+<td align="right">812</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/advanced-css-course"><b>jonasschmedtmann/advanced-css-course</b></a><br><sub>Starter files, final projects and FAQ for my Advanced CSS course</sub></td>
-<td align="right"><b>4,724</b></td>
-<td align="right">5,166</td>
+<td align="right"><b>4,723</b></td>
+<td align="right">5,165</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -131,20 +131,20 @@
 <td align="right">16</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/ultimate-react-course"><b>jonasschmedtmann/ultimate-react-course</b></a><br><sub>Starter files, final projects, and FAQ for my Ultimate React course</sub></td>
 <td align="right"><b>4,531</b></td>
-<td align="right">2,858</td>
+<td align="right">2,856</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/andrew--r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrew--r/channels"><b>andrew--r/channels</b></a><br><sub>📺 A collection of useful YouTube channels for javascript developers and web designers</sub></td>
-<td align="right"><b>4,480</b></td>
-<td align="right">418</td>
+<td align="right"><b>4,481</b></td>
+<td align="right">417</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/learn-json-web-tokens"><b>dwyl/learn-json-web-tokens</b></a><br><sub>:closed&#95;lock&#95;with&#95;key: Learn how to use JSON Web Token (JWT) to secure your next Web App! (Tutorial/Example with Tests!…</sub></td>
-<td align="right"><b>4,169</b></td>
+<td align="right"><b>4,168</b></td>
 <td align="right">239</td>
 <td>JavaScript</td>
 </tr>

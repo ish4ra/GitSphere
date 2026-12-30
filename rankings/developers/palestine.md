@@ -1477,9 +1477,9 @@
 | 819 | [Mahdi](https://github.com/mshanak) <sub>&#64;mshanak</sub> | **10** | 16 | <sub>Palestine</sub> |
 | 820 | [Tareq Adel Abu Hashish](https://github.com/Tareq-Adel) <sub>&#64;Tareq-Adel</sub> | **10** | 16 | <sub>Palestine Gaza</sub> |
 | 821 | [Motaz Alnuweiri](https://github.com/motazalnuweiri) <sub>&#64;motazalnuweiri</sub> | **10** | 15 | <sub>Palestine, Gaza Strip</sub> |
-| 822 | [Omar Twafshah](https://github.com/OmarTwafshah) <sub>&#64;OmarTwafshah</sub> | **10** | 15 | <sub>Ramallah - Palestine</sub> |
-| 823 | [Zeina JS](https://github.com/jszeina) <sub>&#64;jszeina</sub> | **10** | 13 | <sub>Palestine</sub> |
-| 824 | [Nadim Baboun](https://github.com/nadeemtsf) <sub>&#64;nadeemtsf</sub> | **10** | 13 | <sub>Palestine</sub> |
+| 822 | [Nadim Baboun](https://github.com/nadeemtsf) <sub>&#64;nadeemtsf</sub> | **10** | 15 | <sub>Palestine</sub> |
+| 823 | [Omar Twafshah](https://github.com/OmarTwafshah) <sub>&#64;OmarTwafshah</sub> | **10** | 15 | <sub>Ramallah - Palestine</sub> |
+| 824 | [Zeina JS](https://github.com/jszeina) <sub>&#64;jszeina</sub> | **10** | 13 | <sub>Palestine</sub> |
 | 825 | [Rami Abukhader](https://github.com/ramiabukhader) <sub>&#64;ramiabukhader</sub> | **10** | 13 | <sub>Palestine</sub> |
 | 826 | [WasFia](https://github.com/WasFia3) <sub>&#64;WasFia3</sub> | **10** | 13 | <sub>Palestine</sub> |
 | 827 | [Ahmad Nazzal](https://github.com/a7iiid) <sub>&#64;a7iiid</sub> | **10** | 12 | <sub>Palestine</sub> |

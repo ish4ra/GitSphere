@@ -998,9 +998,9 @@
 | 356 | [Tom](https://github.com/tomyxlungu) <sub>&#64;tomyxlungu</sub> | **10** | 14 | <sub>Lusaka</sub> |
 | 357 | [Maluba Likando](https://github.com/MalubaLikando) <sub>&#64;MalubaLikando</sub> | **10** | 8 | <sub>Lusaka, Zambia</sub> |
 | 358 | [David Witika](https://github.com/davidwitika) <sub>&#64;davidwitika</sub> | **10** | 6 | <sub>lusaka, Zambia</sub> |
-| 359 | [mulengfi](https://github.com/mulengfi) <sub>&#64;mulengfi</sub> | **10** | 3 | <sub>Kitwe, Zambia</sub> |
-| 360 | [PICKANAPP AFRICA](https://github.com/pickanapp) <sub>&#64;pickanapp</sub> | **10** | 3 | <sub>Zambia</sub> |
-| 361 | [DALISO PHIRI](https://github.com/DEPJR) <sub>&#64;DEPJR</sub> | **10** | 2 | <sub>ZAMBIA</sub> |
+| 359 | [PICKANAPP AFRICA](https://github.com/pickanapp) <sub>&#64;pickanapp</sub> | **10** | 3 | <sub>Zambia</sub> |
+| 360 | [DALISO PHIRI](https://github.com/DEPJR) <sub>&#64;DEPJR</sub> | **10** | 2 | <sub>ZAMBIA</sub> |
+| 361 | [mulengfi](https://github.com/mulengfi) <sub>&#64;mulengfi</sub> | **10** | 2 | <sub>Kitwe, Zambia</sub> |
 | 362 | [Web developers Zambia](https://github.com/webdeveloperszambia) <sub>&#64;webdeveloperszambia</sub> | **10** | 1 | <sub>lusaka zambia</sub> |
 | 363 | [Twaambo Munaumba](https://github.com/Twaambo) <sub>&#64;Twaambo</sub> | **10** | 0 | <sub>Lusaka</sub> |
 | 364 | [Funduluka Shangala](https://github.com/fshangala) <sub>&#64;fshangala</sub> | **9** | 108 | <sub>Lusaka</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,813 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,811 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 27 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

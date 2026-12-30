@@ -53,21 +53,21 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/moudey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moudey/Shell"><b>moudey/Shell</b></a><br><sub>Powerful context menu manager for Windows File Explorer</sub></td>
-<td align="right"><b>7,070</b></td>
-<td align="right">287</td>
+<td align="right"><b>7,075</b></td>
+<td align="right">288</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AhmadIbrahiim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadIbrahiim/Website-downloader"><b>AhmadIbrahiim/Website-downloader</b></a><br><sub>💡 Download the complete source code of any website (including all assets). &#91; Javascripts, Stylesheets, Images &#93; using…</sub></td>
-<td align="right"><b>6,727</b></td>
-<td align="right">1,487</td>
+<td align="right"><b>6,729</b></td>
+<td align="right">1,486</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/mbadry1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbadry1/DeepLearning.ai-Summary"><b>mbadry1/DeepLearning.ai-Summary</b></a><br><sub>This repository contains my personal notes and summaries on DeepLearning.ai specialization courses. I&#39;ve enjoyed every…</sub></td>
-<td align="right"><b>5,360</b></td>
+<td align="right"><b>5,362</b></td>
 <td align="right">2,414</td>
 <td>Python</td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/Moataz-Elmesmary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moataz-Elmesmary/Data-Science-Roadmap"><b>Moataz-Elmesmary/Data-Science-Roadmap</b></a><br><sub>Data Science Roadmap from A to Z</sub></td>
 <td align="right"><b>4,458</b></td>
-<td align="right">641</td>
+<td align="right">640</td>
 <td>—</td>
 </tr>
 <tr>

@@ -752,8 +752,8 @@
 | 118 | [oyyo](https://github.com/theoyyo) <sub>&#64;theoyyo</sub> | **124** | 1 | <sub>Tataouine</sub> |
 | 119 | [amira](https://github.com/amiraadev) <sub>&#64;amiraadev</sub> | **123** | 72 | <sub>Tunis Tunisia</sub> |
 | 120 | [Elmoncer Ryhab](https://github.com/RyhabElmoncer) <sub>&#64;RyhabElmoncer</sub> | **123** | 25 | <sub>Tunis</sub> |
-| 121 | [Karim Ben Romdhane](https://github.com/karoumbr) <sub>&#64;karoumbr</sub> | **121** | 106 | <sub>Tunisia</sub> |
-| 122 | [kronk0s](https://github.com/krankos) <sub>&#64;krankos</sub> | **119** | 91 | <sub>Tunisia</sub> |
+| 121 | [Karim Ben Romdhane](https://github.com/karoumbr) <sub>&#64;karoumbr</sub> | **121** | 107 | <sub>Tunisia</sub> |
+| 122 | [kronk0s](https://github.com/krankos) <sub>&#64;krankos</sub> | **120** | 91 | <sub>Tunisia</sub> |
 | 123 | [Ghazi Triki](https://github.com/GhaziTriki) <sub>&#64;GhaziTriki</sub> | **118** | 22 | <sub>Tunisia</sub> |
 | 124 | [Rayen Ghanmi](https://github.com/rayenghanmi) <sub>&#64;rayenghanmi</sub> | **118** | 8 | <sub>Tunisia</sub> |
 | 125 | [Mohamed Taoufik TEKAYA](https://github.com/MohamedTaoufik) <sub>&#64;MohamedTaoufik</sub> | **117** | 710 | <sub>Tunisia-Sousse</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

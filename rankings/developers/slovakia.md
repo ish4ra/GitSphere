@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/tomaskovacik"><img src="https://avatars.githubusercontent.com/u/4346464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomaskovacik"><b>Tomáš Kováčik</b></a><br><sub>&#64;tomaskovacik</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 35 of 150 in round 1.
+- **Location discovery:** term 38 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

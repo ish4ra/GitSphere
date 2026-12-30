@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HelloZeroNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HelloZeroNet/ZeroNet"><b>HelloZeroNet/ZeroNet</b></a><br><sub>ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network</sub></td>
-<td align="right"><b>18,771</b></td>
-<td align="right">2,278</td>
+<td align="right"><b>18,767</b></td>
+<td align="right">2,279</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/wuzz"><b>asciimoo/wuzz</b></a><br><sub>Interactive cli tool for HTTP inspection</sub></td>
-<td align="right"><b>10,771</b></td>
+<td align="right"><b>10,769</b></td>
 <td align="right">410</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/pqoqubbw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pqoqubbw/icons"><b>pqoqubbw/icons</b></a><br><sub>beautifully crafted animated icons</sub></td>
-<td align="right"><b>8,465</b></td>
+<td align="right"><b>8,469</b></td>
 <td align="right">302</td>
 <td>TypeScript</td>
 </tr>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/nogon"><b>asciimoo/nogon</b></a><br><sub>Your own search engine</sub></td>
-<td align="right"><b>6,484</b></td>
-<td align="right">300</td>
+<td align="right"><b>6,487</b></td>
+<td align="right">301</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/relatedcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/relatedcode/Messenger"><b>relatedcode/Messenger</b></a><br><sub>Messenger</sub></td>
 <td align="right"><b>4,761</b></td>
-<td align="right">1,095</td>
+<td align="right">1,094</td>
 <td>—</td>
 </tr>
 <tr>

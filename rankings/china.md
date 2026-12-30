@@ -389,30 +389,30 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/musistudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/musistudio/claude-code-router"><b>musistudio/claude-code-router</b></a><br><sub>One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay ful…</sub></td>
-<td align="right"><b>38,757</b></td>
-<td align="right">3,294</td>
+<td align="right"><b>38,767</b></td>
+<td align="right">3,295</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/xinntao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xinntao/Real-ESRGAN"><b>xinntao/Real-ESRGAN</b></a><br><sub>Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.</sub></td>
-<td align="right"><b>38,495</b></td>
-<td align="right">4,664</td>
+<td align="right"><b>38,515</b></td>
+<td align="right">4,667</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/huihut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huihut/interview"><b>huihut/interview</b></a><br><sub>📚 C/C++ 技术面试基础知识总结，包括语言、程序库、数据结构、算法、系统、网络、链接装载库等知识及面试经验、招聘、内推等信息。This repository is a summary of the basic knowledge o…</sub></td>
-<td align="right"><b>38,358</b></td>
-<td align="right">8,033</td>
-<td>C++</td>
+<td><img src="https://github.com/anywhere-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anywhere-labs/dsh-desktop"><b>anywhere-labs/dsh-desktop</b></a><br><sub>为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。</sub></td>
+<td align="right"><b>38,399</b></td>
+<td align="right">1,720</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/anywhere-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anywhere-labs/dsh-desktop"><b>anywhere-labs/dsh-desktop</b></a><br><sub>为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。</sub></td>
-<td align="right"><b>38,358</b></td>
-<td align="right">1,717</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/huihut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huihut/interview"><b>huihut/interview</b></a><br><sub>📚 C/C++ 技术面试基础知识总结，包括语言、程序库、数据结构、算法、系统、网络、链接装载库等知识及面试经验、招聘、内推等信息。This repository is a summary of the basic knowledge o…</sub></td>
+<td align="right"><b>38,359</b></td>
+<td align="right">8,032</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -424,302 +424,302 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/fengdu78.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fengdu78/Coursera-ML-AndrewNg-Notes"><b>fengdu78/Coursera-ML-AndrewNg-Notes</b></a><br><sub>吴恩达老师的机器学习课程个人笔记</sub></td>
-<td align="right"><b>38,199</b></td>
-<td align="right">11,136</td>
+<td align="right"><b>38,200</b></td>
+<td align="right">11,135</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/agentscope-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agentscope-ai/agentscope"><b>agentscope-ai/agentscope</b></a><br><sub>Build and run agents you can see, understand and trust.</sub></td>
-<td align="right"><b>38,152</b></td>
-<td align="right">4,163</td>
+<td align="right"><b>38,169</b></td>
+<td align="right">4,168</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/NervJS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NervJS/taro"><b>NervJS/taro</b></a><br><sub>开放式跨端跨框架解决方案，支持使用 React/Vue 等框架来开发微信/京东/百度/支付宝/字节跳动/ QQ 小程序/H5/React Native 等应用。</sub></td>
-<td align="right"><b>37,785</b></td>
-<td align="right">4,866</td>
+<td align="right"><b>37,787</b></td>
+<td align="right">4,868</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/FreeCodeCampChina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FreeCodeCampChina/freecodecamp.cn"><b>FreeCodeCampChina/freecodecamp.cn</b></a><br><sub>FCC China open source codebase and curriculum. Learn to code and help nonprofits.</sub></td>
-<td align="right"><b>37,785</b></td>
+<td align="right"><b>37,783</b></td>
 <td align="right">1,416</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/alibaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alibaba/arthas"><b>alibaba/arthas</b></a><br><sub>Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas</sub></td>
-<td align="right"><b>37,665</b></td>
-<td align="right">7,636</td>
+<td align="right"><b>37,668</b></td>
+<td align="right">7,635</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/songquanpeng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/songquanpeng/one-api"><b>songquanpeng/one-api</b></a><br><sub>LLM API 管理 &amp; 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，…</sub></td>
-<td align="right"><b>37,639</b></td>
+<td align="right"><b>37,641</b></td>
 <td align="right">6,878</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/jaywcjlove.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaywcjlove/linux-command"><b>jaywcjlove/linux-command</b></a><br><sub>Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux</sub></td>
-<td align="right"><b>37,452</b></td>
-<td align="right">6,574</td>
+<td align="right"><b>37,462</b></td>
+<td align="right">6,575</td>
 <td>Markdown</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/0voice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0voice/interview_internal_reference"><b>0voice/interview&#95;internal&#95;reference</b></a><br><sub>2025年最新总结，阿里，腾讯，百度，美团，头条等技术面试题目，以及答案，专家出题人分析汇总。</sub></td>
-<td align="right"><b>37,210</b></td>
-<td align="right">9,259</td>
+<td align="right"><b>37,208</b></td>
+<td align="right">9,257</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/freestylefly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freestylefly/awesome-gpt-image-2"><b>freestylefly/awesome-gpt-image-2</b></a><br><sub>Prompt as Code &#124; GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。</sub></td>
-<td align="right"><b>37,022</b></td>
-<td align="right">3,494</td>
+<td align="right"><b>37,037</b></td>
+<td align="right">3,496</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/Leey21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Leey21/awesome-ai-research-writing"><b>Leey21/awesome-ai-research-writing</b></a><br><sub>Elevate your AI research writing, no more tedious polishing ✨</sub></td>
-<td align="right"><b>37,020</b></td>
-<td align="right">2,560</td>
+<td align="right"><b>37,037</b></td>
+<td align="right">2,559</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/doocs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doocs/leetcode"><b>doocs/leetcode</b></a><br><sub>🔥LeetCode solutions in any programming language &#124; 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解</sub></td>
-<td align="right"><b>36,850</b></td>
+<td align="right"><b>36,849</b></td>
 <td align="right">9,473</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/babysor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/babysor/UniversalThroat"><b>babysor/UniversalThroat</b></a><br><sub>A voice you can play — real-time 3D physical vocal tract in Rust &amp; WASM.</sub></td>
-<td align="right"><b>36,842</b></td>
+<td align="right"><b>36,843</b></td>
 <td align="right">5,122</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/formulahendry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/formulahendry/955.WLB"><b>formulahendry/955.WLB</b></a><br><sub>955 不加班的公司名单 - 工作 955，work–life balance (工作与生活的平衡)</sub></td>
-<td align="right"><b>36,453</b></td>
+<td align="right"><b>36,452</b></td>
 <td align="right">1,728</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/t8y2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/t8y2/dbx"><b>t8y2/dbx</b></a><br><sub>lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, Duc…</sub></td>
+<td align="right"><b>35,287</b></td>
+<td align="right">3,162</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/sorrycc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorrycc/awesome-javascript"><b>sorrycc/awesome-javascript</b></a><br><sub>🐢 A collection of awesome browser-side JavaScript libraries, resources and shiny things.</sub></td>
-<td align="right"><b>35,028</b></td>
+<td align="right"><b>35,027</b></td>
 <td align="right">4,617</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/t8y2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/t8y2/dbx"><b>t8y2/dbx</b></a><br><sub>lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, Duc…</sub></td>
-<td align="right"><b>35,013</b></td>
-<td align="right">3,150</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">73</td>
 <td><img src="https://github.com/xitu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xitu/gold-miner"><b>xitu/gold-miner</b></a><br><sub>🥇掘金翻译计划，可能是世界最大最好的英译中技术社区，最懂读者和译者的翻译平台：</sub></td>
-<td align="right"><b>34,364</b></td>
+<td align="right"><b>34,361</b></td>
 <td align="right">4,957</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/xkcoding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xkcoding/spring-boot-demo"><b>xkcoding/spring-boot-demo</b></a><br><sub>🚀一个用来深入学习并实战 Spring Boot 的项目。</sub></td>
-<td align="right"><b>33,987</b></td>
-<td align="right">10,771</td>
+<td align="right"><b>33,983</b></td>
+<td align="right">10,770</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/jackwener.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackwener/OpenCLI"><b>jackwener/OpenCLI</b></a><br><sub>Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site…</sub></td>
-<td align="right"><b>33,945</b></td>
-<td align="right">3,315</td>
+<td align="right"><b>33,977</b></td>
+<td align="right">3,325</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/baidu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baidu/Unlimited-OCR"><b>baidu/Unlimited-OCR</b></a><br><sub>Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.</sub></td>
-<td align="right"><b>33,929</b></td>
+<td align="right"><b>33,943</b></td>
 <td align="right">3,682</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/chenfei-wu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chenfei-wu/TaskMatrix"><b>chenfei-wu/TaskMatrix</b></a></td>
-<td align="right"><b>33,838</b></td>
+<td align="right"><b>33,837</b></td>
 <td align="right">3,162</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/alibaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alibaba/nacos"><b>alibaba/nacos</b></a><br><sub>an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native ap…</sub></td>
-<td align="right"><b>33,620</b></td>
-<td align="right">13,279</td>
+<td align="right"><b>33,621</b></td>
+<td align="right">13,278</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/Blankj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blankj/AndroidUtilCode"><b>Blankj/AndroidUtilCode</b></a><br><sub>:fire: Android developers should collect the following utils(updating).</sub></td>
-<td align="right"><b>33,568</b></td>
-<td align="right">10,528</td>
+<td align="right"><b>33,566</b></td>
+<td align="right">10,527</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/hsliuping.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hsliuping/TradingAgents-CN"><b>hsliuping/TradingAgents-CN</b></a><br><sub>基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版</sub></td>
-<td align="right"><b>33,509</b></td>
-<td align="right">6,927</td>
+<td align="right"><b>33,515</b></td>
+<td align="right">6,926</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/alibaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alibaba/easyexcel"><b>alibaba/easyexcel</b></a> <sub>archived</sub><br><sub>快速、简洁、解决大文件内存溢出的java处理Excel工具</sub></td>
-<td align="right"><b>33,466</b></td>
-<td align="right">7,495</td>
+<td align="right"><b>33,463</b></td>
+<td align="right">7,494</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/barry-ran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barry-ran/QtScrcpy"><b>barry-ran/QtScrcpy</b></a><br><sub>Android real-time display control software</sub></td>
-<td align="right"><b>33,448</b></td>
-<td align="right">3,956</td>
+<td align="right"><b>33,462</b></td>
+<td align="right">3,958</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/binarywang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binarywang/WxJava"><b>binarywang/WxJava</b></a><br><sub>微信开发 Java SDK ，支持包括微信支付，开放平台，小程序，企业微信，视频号，公众号等的后端开发</sub></td>
-<td align="right"><b>33,258</b></td>
-<td align="right">9,034</td>
+<td align="right"><b>33,257</b></td>
+<td align="right">9,033</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/bilibili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bilibili/ijkplayer"><b>bilibili/ijkplayer</b></a><br><sub>Android/iOS video player based on FFmpeg n3.4, with MediaCodec, VideoToolbox support.</sub></td>
-<td align="right"><b>33,241</b></td>
-<td align="right">8,242</td>
+<td align="right"><b>33,239</b></td>
+<td align="right">8,241</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/open-mmlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-mmlab/mmdetection"><b>open-mmlab/mmdetection</b></a><br><sub>OpenMMLab Detection Toolbox and Benchmark</sub></td>
-<td align="right"><b>33,075</b></td>
+<td align="right"><b>33,078</b></td>
 <td align="right">9,814</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/alchaincyf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alchaincyf/huashu-design"><b>alchaincyf/huashu-design</b></a><br><sub>Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种…</sub></td>
-<td align="right"><b>33,017</b></td>
-<td align="right">3,398</td>
+<td align="right"><b>33,053</b></td>
+<td align="right">3,401</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/youhunwl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youhunwl/TVAPP"><b>youhunwl/TVAPP</b></a><br><sub>收集全网 Android TV电视盒子应用，涵盖影视、直播、K歌、工具、游戏等类型，整理优质APK资源，支持便捷下载与自动更新。提供安全验证、分类索引与兼容性标注，助力用户打造家庭影音娱乐中心！ ✅ TVBox/影视仓等影音壳接口配置源。</sub></td>
-<td align="right"><b>32,357</b></td>
-<td align="right">4,105</td>
+<td align="right"><b>32,454</b></td>
+<td align="right">4,109</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/linexjlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linexjlin/GPTs"><b>linexjlin/GPTs</b></a><br><sub>leaked prompts of GPTs</sub></td>
-<td align="right"><b>31,993</b></td>
+<td align="right"><b>31,994</b></td>
 <td align="right">4,303</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/lizongying.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lizongying/my-tv"><b>lizongying/my-tv</b></a><br><sub>我的电视 电视直播软件，安装即可使用</sub></td>
-<td align="right"><b>31,945</b></td>
-<td align="right">3,556</td>
+<td align="right"><b>31,946</b></td>
+<td align="right">3,557</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/iawia002.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iawia002/lux"><b>iawia002/lux</b></a><br><sub>👾 Fast and simple video download library and CLI tool written in Go</sub></td>
-<td align="right"><b>31,926</b></td>
-<td align="right">3,330</td>
+<td align="right"><b>31,924</b></td>
+<td align="right">3,327</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/op7418.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/op7418/guizang-ppt-skill"><b>op7418/guizang-ppt-skill</b></a><br><sub>AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social co…</sub></td>
-<td align="right"><b>31,872</b></td>
-<td align="right">2,161</td>
+<td align="right"><b>31,904</b></td>
+<td align="right">2,162</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/Trinea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trinea/android-open-project"><b>Trinea/android-open-project</b></a><br><sub>A categorized collection of Android Open Source Projects, More powerful web version:</sub></td>
-<td align="right"><b>31,818</b></td>
-<td align="right">11,750</td>
+<td align="right"><b>31,816</b></td>
+<td align="right">11,749</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/ascoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ascoders/weekly"><b>ascoders/weekly</b></a><br><sub>前端精读周刊。帮你理解最前沿、实用的技术。</sub></td>
-<td align="right"><b>31,731</b></td>
-<td align="right">3,252</td>
+<td align="right"><b>31,730</b></td>
+<td align="right">3,250</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/QwenLM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QwenLM/qwen-code"><b>QwenLM/qwen-code</b></a><br><sub>Open-source AI coding agent for terminal, IDE, desktop, browser &amp; chat — MCP, subagents, skills, multi-model (OpenAI/An…</sub></td>
-<td align="right"><b>31,677</b></td>
-<td align="right">3,692</td>
+<td align="right"><b>31,712</b></td>
+<td align="right">3,699</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/the1812.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the1812/Bilibili-Evolved"><b>the1812/Bilibili-Evolved</b></a><br><sub>强大的哔哩哔哩增强脚本</sub></td>
-<td align="right"><b>31,523</b></td>
-<td align="right">1,852</td>
+<td align="right"><b>31,531</b></td>
+<td align="right">1,851</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/sunface.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunface/rust-course"><b>sunface/rust-course</b></a><br><sub>什么？你敢放心的把后背交给 AI? 我赌你不敢，那就来学学 AI 时代最酷、最安全、最快的语言吧。本书拥有全面且深入的讲解、生动贴切的示例、德芙般丝滑的内容，这可能是目前最用心的 Rust 中文学习教程 / Book</sub></td>
-<td align="right"><b>31,301</b></td>
-<td align="right">2,600</td>
+<td align="right"><b>31,306</b></td>
+<td align="right">2,599</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/Chanzhaoyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chanzhaoyu/chatgpt-web"><b>Chanzhaoyu/chatgpt-web</b></a> <sub>archived</sub><br><sub>用 Express 和 Vue3 搭建的 ChatGPT 演示网页</sub></td>
-<td align="right"><b>31,243</b></td>
-<td align="right">10,490</td>
+<td align="right"><b>31,237</b></td>
+<td align="right">10,489</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/mqyqingfeng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mqyqingfeng/Blog"><b>mqyqingfeng/Blog</b></a><br><sub>冴羽写博客的地方，预计写四个系列：JavaScript深入系列、JavaScript专题系列、ES6系列、React系列。</sub></td>
-<td align="right"><b>31,026</b></td>
+<td align="right"><b>31,025</b></td>
 <td align="right">4,593</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/521xueweihan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/521xueweihan/GitHub520"><b>521xueweihan/GitHub520</b></a><br><sub>:kissing&#95;heart: 让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装）</sub></td>
-<td align="right"><b>30,899</b></td>
-<td align="right">2,793</td>
+<td align="right"><b>30,915</b></td>
+<td align="right">2,792</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/alibaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alibaba/p3c"><b>alibaba/p3c</b></a><br><sub>Alibaba Java Coding Guidelines pmd implements and IDE plugin</sub></td>
-<td align="right"><b>30,843</b></td>
-<td align="right">7,918</td>
+<td align="right"><b>30,840</b></td>
+<td align="right">7,917</td>
 <td>Kotlin</td>
 </tr>
 </tbody>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 21 | ████████ | 1.2M | #1 <a href="https://github.com/521xueweihan/HelloGitHub">521xueweihan/HelloGitHub</a> |
 | Java | 13 | █████ | 615k | #13 <a href="https://github.com/macrozheng/mall">macrozheng/mall</a> |
-| JavaScript | 12 | ████▋ | 765k | #3 <a href="https://github.com/CyC2018/CS-Notes">CyC2018/CS-Notes</a> |
+| JavaScript | 12 | ████▋ | 766k | #3 <a href="https://github.com/CyC2018/CS-Notes">CyC2018/CS-Notes</a> |
 | No language detected | 12 | ████▋ | 636k | #6 <a href="https://github.com/justjavac/free-programming-books-zh_CN">justjavac/free-programming-books-zh&#95;CN</a> |
 | TypeScript | 10 | ███▊ | 472k | #8 <a href="https://github.com/ant-design/ant-design">ant-design/ant-design</a> |
 | Go | 5 | █▉ | 232k | #24 <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> |
@@ -744,7 +744,7 @@
 | Rust | 3 | █▏ | 103k | #69 <a href="https://github.com/babysor/UniversalThroat">babysor/UniversalThroat</a> |
 | Jupyter Notebook | 2 | ▊ | 251k | #2 <a href="https://github.com/jackfrued/Python-100-Days">jackfrued/Python-100-Days</a> |
 | Kotlin | 2 | ▊ | 78k | #36 <a href="https://github.com/gkd-kit/gkd">gkd-kit/gkd</a> |
-| C++ | 2 | ▊ | 72k | #55 <a href="https://github.com/huihut/interview">huihut/interview</a> |
+| C++ | 2 | ▊ | 72k | #56 <a href="https://github.com/huihut/interview">huihut/interview</a> |
 | Swift | 1 | ▍ | 122k | #5 <a href="https://github.com/jaywcjlove/awesome-mac">jaywcjlove/awesome-mac</a> |
 | Shell | 1 | ▍ | 63k | #22 <a href="https://github.com/youngyangyang04/leetcode-master">youngyangyang04/leetcode-master</a> |
 | C# | 1 | ▍ | 40k | #50 <a href="https://github.com/huiyadanli/RevokeMsgPatcher">huiyadanli/RevokeMsgPatcher</a> |
@@ -759,7 +759,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 30,843 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 30,840 stars; 150 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

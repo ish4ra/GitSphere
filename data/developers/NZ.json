@@ -5,7 +5,7 @@
 "country": {"code":"NZ","name":"New Zealand","slug":"new-zealand"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":33,"candidates":2484,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":123,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":33,"candidates":2479,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":123,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjc2NjYx","login":"ageron","name":"Aurélien Geron","url":"https://github.com/ageron","avatarUrl":"https://avatars.githubusercontent.com/u/76661?s=80&v=4","followers":18126,"publicRepos":111,"location":"Auckland","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjI5MTE5MjE=","login":"ChenYilong","name":"ChenYilong","url":"https://github.com/ChenYilong","avatarUrl":"https://avatars.githubusercontent.com/u/2911921?s=80&v=4","followers":8562,"publicRepos":39,"location":"Auckland, New Zealand","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -988,7 +988,7 @@
   {"rank":979,"id":"MDQ6VXNlcjU1OTYzMDk3","login":"frasermcc9","name":"Fraser McCallum","url":"https://github.com/frasermcc9","avatarUrl":"https://avatars.githubusercontent.com/u/55963097?s=80&v=4","followers":34,"publicRepos":45,"location":"New Zealand","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":980,"id":"MDQ6VXNlcjEwMjIwNTQ=","login":"Janther","name":"Klaus Hott Vidal","url":"https://github.com/Janther","avatarUrl":"https://avatars.githubusercontent.com/u/1022054?s=80&v=4","followers":34,"publicRepos":42,"location":"New Zealand","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":981,"id":"MDQ6VXNlcjQ3NTgzNA==","login":"alagos","name":"Alter Lagos","url":"https://github.com/alagos","avatarUrl":"https://avatars.githubusercontent.com/u/475834?s=80&v=4","followers":34,"publicRepos":40,"location":"Auckland, New Zealand","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
-  {"rank":982,"id":"U_kgDODCI4ow","login":"samuel-williams-shopify","name":"Samuel Williams","url":"https://github.com/samuel-williams-shopify","avatarUrl":"https://avatars.githubusercontent.com/u/203569315?s=80&v=4","followers":34,"publicRepos":37,"location":"Ōtautahi, New Zealand","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
+  {"rank":982,"id":"U_kgDODCI4ow","login":"samuel-williams-shopify","name":"Samuel Williams","url":"https://github.com/samuel-williams-shopify","avatarUrl":"https://avatars.githubusercontent.com/u/203569315?s=80&v=4","followers":34,"publicRepos":37,"location":"Ōtautahi, New Zealand","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":983,"id":"MDQ6VXNlcjMzOTY0Nzc=","login":"zwettemaan","name":"Kris Coppieters","url":"https://github.com/zwettemaan","avatarUrl":"https://avatars.githubusercontent.com/u/3396477?s=80&v=4","followers":34,"publicRepos":34,"location":"Porirua, New Zealand","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":984,"id":"MDQ6VXNlcjY4MTE3OQ==","login":"cwbaker","name":"Charles Baker","url":"https://github.com/cwbaker","avatarUrl":"https://avatars.githubusercontent.com/u/681179?s=80&v=4","followers":34,"publicRepos":33,"location":"Wellington, New Zealand","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":985,"id":"MDQ6VXNlcjU3MjE3NzI=","login":"terrymacdonald","name":null,"url":"https://github.com/terrymacdonald","avatarUrl":"https://avatars.githubusercontent.com/u/5721772?s=80&v=4","followers":34,"publicRepos":32,"location":"New Zealand","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjg1MDU5MQ==","login":"pentateu","name":"Rafael Almeida","url":"https://github.com/pentateu","avatarUrl":"https://avatars.githubusercontent.com/u/850591?s=80&v=4","followers":33,"publicRepos":108,"location":"New Zealand","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":1000,"id":"MDQ6VXNlcjI3MTQ0NzQ=","login":"ygweric","name":"国wei（Eric）","url":"https://github.com/ygweric","avatarUrl":"https://avatars.githubusercontent.com/u/2714474?s=80&v=4","followers":33,"publicRepos":107,"location":"Auckland, New Zealand","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "a4f01434c953a365",
-"updatedAt": "2026-12-30T23:11:39.471Z",
+"contentHash": "53c0968818624b92",
+"updatedAt": "2026-12-30T23:51:12.164Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T23:11:39.471Z"
+"generatedAt": "2026-12-30T23:51:12.164Z"
 }

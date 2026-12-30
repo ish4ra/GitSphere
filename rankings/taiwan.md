@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;898k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;900k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TW.json">JSON</a>
 
 </div>
 
@@ -39,35 +39,35 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Koimsurai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Koimsurai/Arke"><b>Koimsurai/Arke</b></a><br><sub>A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</sub></td>
-<td align="right"><b>31,209</b></td>
-<td align="right">1,207</td>
+<td align="right"><b>32,719</b></td>
+<td align="right">1,254</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/yorukot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yorukot/superfile"><b>yorukot/superfile</b></a><br><sub>Pretty fancy and modern terminal file manager</sub></td>
-<td align="right"><b>24,296</b></td>
-<td align="right">769</td>
+<td align="right"><b>24,306</b></td>
+<td align="right">772</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/chentsulin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chentsulin/awesome-graphql"><b>chentsulin/awesome-graphql</b></a><br><sub>Awesome list of GraphQL</sub></td>
-<td align="right"><b>15,196</b></td>
+<td align="right"><b>15,199</b></td>
 <td align="right">1,257</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/qazbnm456.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qazbnm456/awesome-web-security"><b>qazbnm456/awesome-web-security</b></a><br><sub>🐶 A curated list of Web Security materials and resources.</sub></td>
-<td align="right"><b>14,206</b></td>
-<td align="right">1,907</td>
+<td align="right"><b>14,208</b></td>
+<td align="right">1,908</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ikatyang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikatyang/emoji-cheat-sheet"><b>ikatyang/emoji-cheat-sheet</b></a><br><sub>A markdown version emoji cheat sheet</sub></td>
-<td align="right"><b>13,832</b></td>
+<td align="right"><b>13,833</b></td>
 <td align="right">4,580</td>
 <td>TypeScript</td>
 </tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/FongMi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FongMi/TV"><b>FongMi/TV</b></a></td>
-<td align="right"><b>11,303</b></td>
-<td align="right">3,235</td>
+<td align="right"><b>11,310</b></td>
+<td align="right">3,236</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/jhen0409.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jhen0409/react-native-debugger"><b>jhen0409/react-native-debugger</b></a><br><sub>The standalone app based on official debugger of React Native, and includes React Inspector / Redux DevTools</sub></td>
-<td align="right"><b>10,424</b></td>
+<td align="right"><b>10,423</b></td>
 <td align="right">803</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/hoochanlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoochanlon/hamuleite"><b>hoochanlon/hamuleite</b></a><br><sub>🌊深度整合全球顶尖学术、金融与教育资源：学术板块汇聚 JSTOR、Taylor &amp; Francis、剑桥大学出版社等权威平台的论文，并接入 Z-Library 影子图书馆的海量电子书；教育板块收录香港、新加坡从小学到高中以及大学学科教科…</sub></td>
-<td align="right"><b>10,273</b></td>
+<td align="right"><b>10,275</b></td>
 <td align="right">1,922</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/hoochanlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoochanlon/fq-book"><b>hoochanlon/fq-book</b></a><br><sub>📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明</sub></td>
-<td align="right"><b>9,979</b></td>
-<td align="right">1,930</td>
+<td align="right"><b>9,977</b></td>
+<td align="right">1,929</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/jadore801120.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jadore801120/attention-is-all-you-need-pytorch"><b>jadore801120/attention-is-all-you-need-pytorch</b></a><br><sub>A PyTorch implementation of the Transformer model in &quot;Attention is All You Need&quot;.</sub></td>
-<td align="right"><b>9,846</b></td>
+<td align="right"><b>9,845</b></td>
 <td align="right">2,093</td>
 <td>Python</td>
 </tr>
@@ -145,20 +145,20 @@
 <td align="right">18</td>
 <td><img src="https://github.com/appleboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appleboy/gorush"><b>appleboy/gorush</b></a><br><sub>A push notification server written in Go (Golang).</sub></td>
 <td align="right"><b>8,811</b></td>
-<td align="right">885</td>
+<td align="right">886</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/eternnoir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eternnoir/pyTelegramBotAPI"><b>eternnoir/pyTelegramBotAPI</b></a><br><sub>Python Telegram bot api.</sub></td>
 <td align="right"><b>8,803</b></td>
-<td align="right">2,154</td>
+<td align="right">2,157</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/FongMi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FongMi/Release"><b>FongMi/Release</b></a></td>
-<td align="right"><b>8,229</b></td>
+<td align="right"><b>8,255</b></td>
 <td align="right">1,055</td>
 <td>—</td>
 </tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/memochou1993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/memochou1993/gpt-ai-assistant"><b>memochou1993/gpt-ai-assistant</b></a><br><sub>OpenAI + LINE + Vercel = GPT AI Assistant</sub></td>
-<td align="right"><b>7,732</b></td>
-<td align="right">9,422</td>
+<td align="right"><b>7,733</b></td>
+<td align="right">9,421</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -186,21 +186,21 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/appleboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appleboy/ssh-action"><b>appleboy/ssh-action</b></a><br><sub>GitHub Actions for executing remote ssh commands.</sub></td>
-<td align="right"><b>6,263</b></td>
-<td align="right">670</td>
+<td align="right"><b>6,260</b></td>
+<td align="right">668</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/z-huang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z-huang/InnerTune"><b>z-huang/InnerTune</b></a><br><sub>A Material 3 YouTube Music client for Android</sub></td>
-<td align="right"><b>6,171</b></td>
+<td align="right"><b>6,173</b></td>
 <td align="right">459</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/CreditTone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CreditTone/hooker"><b>CreditTone/hooker</b></a><br><sub>🔥🔥 hooker is a Frida-based reverse engineering toolkit for Android. It offers a user-friendly CLI, universal scripts,…</sub></td>
-<td align="right"><b>5,366</b></td>
+<td align="right"><b>5,368</b></td>
 <td align="right">1,262</td>
 <td>JavaScript</td>
 </tr>
@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/victoresque.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/victoresque/pytorch-template"><b>victoresque/pytorch-template</b></a><br><sub>PyTorch deep learning projects made easy.</sub></td>
-<td align="right"><b>5,128</b></td>
-<td align="right">1,087</td>
+<td align="right"><b>5,127</b></td>
+<td align="right">1,086</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/vinta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinta/pangu.js"><b>vinta/pangu.js</b></a><br><sub>Opinionated paranoid text spacing in JavaScript, with on-device AI semantic judgment</sub></td>
-<td align="right"><b>4,882</b></td>
-<td align="right">327</td>
+<td align="right"><b>4,884</b></td>
+<td align="right">329</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/chiahsien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chiahsien/CHTCollectionViewWaterfallLayout"><b>chiahsien/CHTCollectionViewWaterfallLayout</b></a><br><sub>The waterfall (i.e., Pinterest-like) layout for UICollectionView.</sub></td>
-<td align="right"><b>4,602</b></td>
+<td align="right"><b>4,599</b></td>
 <td align="right">685</td>
 <td>Objective-C</td>
 </tr>
@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/doggy8088.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doggy8088/Learn-Git-in-30-days"><b>doggy8088/Learn-Git-in-30-days</b></a><br><sub>這是 Will 保哥在 2013 第 6 屆 iT 邦幫忙鐵人賽年度大獎的得獎著作【30 天精通 Git 版本控管】，歡迎大家 fork 我，如果有看見任何文字勘誤，也歡迎利用 pull request 來通知我修正，謝謝！</sub></td>
 <td align="right"><b>4,526</b></td>
-<td align="right">2,051</td>
+<td align="right">2,050</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/kdchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kdchang/reactjs101"><b>kdchang/reactjs101</b></a><br><sub>從零開始學 ReactJS（ReactJS 101）是一本希望讓初學者一看就懂的 React 中文入門教學書，由淺入深學習 React.js 生態系 (Flux, Redux, React Router, ImmutableJS, Rea…</sub></td>
-<td align="right"><b>4,340</b></td>
+<td align="right"><b>4,341</b></td>
 <td align="right">1,175</td>
 <td>JavaScript</td>
 </tr>
@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/Nanako0129.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nanako0129/sepia"><b>Nanako0129/sepia</b></a><br><sub>De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code…</sub></td>
+<td align="right"><b>4,240</b></td>
+<td align="right">263</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/fcwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcwu/deskduet"><b>fcwu/deskduet</b></a><br><sub>A desktop for humans and AI, in harmony. Open an Ubuntu or Debian desktop in your browser, with video and sound, and ta…</sub></td>
 <td align="right"><b>4,221</b></td>
 <td align="right">1,449</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/Nanako0129.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nanako0129/sepia"><b>Nanako0129/sepia</b></a><br><sub>De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code…</sub></td>
-<td align="right"><b>4,165</b></td>
-<td align="right">261</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -738,7 +738,7 @@
 | TypeScript | 11 | █████▌ | 45k | #7 <a href="https://github.com/ikatyang/emoji-cheat-sheet">ikatyang/emoji-cheat-sheet</a> |
 | Go | 9 | ████▌ | 74k | #4 <a href="https://github.com/yorukot/superfile">yorukot/superfile</a> |
 | Kotlin | 6 | ███ | 82k | #2 <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
-| Rust | 4 | ██ | 41k | #3 <a href="https://github.com/Koimsurai/Arke">Koimsurai/Arke</a> |
+| Rust | 4 | ██ | 42k | #3 <a href="https://github.com/Koimsurai/Arke">Koimsurai/Arke</a> |
 | Java | 3 | █▌ | 21k | #9 <a href="https://github.com/FongMi/TV">FongMi/TV</a> |
 | Shell | 3 | █▌ | 19k | #14 <a href="https://github.com/hoochanlon/fq-book">hoochanlon/fq-book</a> |
 | Jupyter Notebook | 3 | █▌ | 15k | #12 <a href="https://github.com/hoochanlon/hamuleite">hoochanlon/hamuleite</a> |

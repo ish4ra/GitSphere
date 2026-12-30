@@ -747,7 +747,7 @@
 | 113 | [0xr2r](https://github.com/0xr2r) <sub>&#64;0xr2r</sub> | **118** | 22 | <sub>Saudi Arabia</sub> |
 | 114 | [Omar Ashraf](https://github.com/omarashrafwagih) <sub>&#64;omarashrafwagih</sub> | **118** | 20 | <sub>Saudi Arabia, Riyadh</sub> |
 | 115 | [Heba Omar](https://github.com/Heba-WebDev) <sub>&#64;Heba-WebDev</sub> | **117** | 109 | <sub>Saudi Arabia</sub> |
-| 116 | [Yousuf Omer](https://github.com/JoDeveloper) <sub>&#64;JoDeveloper</sub> | **117** | 21 | <sub>Riyadh SA</sub> |
+| 116 | [Yousuf Omer](https://github.com/JoDeveloper) <sub>&#64;JoDeveloper</sub> | **117** | 15 | <sub>Riyadh SA</sub> |
 | 117 | [Abdullah Almehmadi](https://github.com/abdullaheid) <sub>&#64;abdullaheid</sub> | **117** | 0 | <sub>KSA</sub> |
 | 118 | [Saif Al-Harthi](https://github.com/saifalharthi) <sub>&#64;saifalharthi</sub> | **116** | 23 | <sub>Jeddah</sub> |
 | 119 | [Musaab Kubbi](https://github.com/MusaabK99) <sub>&#64;MusaabK99</sub> | **116** | 6 | <sub>Saudi Arabia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,357 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,355 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

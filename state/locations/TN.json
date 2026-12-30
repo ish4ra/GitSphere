@@ -6,9 +6,9 @@
 "terms": {"count":154,"fingerprint":"154:7b9879"},
 "termIndex": 5,
 "specIndex": 0,
-"active": {"term":"Tunis","kind":"users","queue":[{"metric":[0,0],"created":["2024-08-01T12:02:01Z","2026-12-28T00:02:17Z"],"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0},{"metric":[0,0],"created":["2022-03-07T00:01:44Z","2024-08-01T12:02:00Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-15T00:01:09Z","2022-03-07T00:01:43Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-15T00:01:08Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-28T00:02:17.680Z","stats":{"splits":30,"leaves":27,"pages":81}},
+"active": {"term":"Tunis","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-07T00:01:44Z","2024-08-01T12:02:00Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2017-05-15T00:01:09Z","2022-03-07T00:01:43Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-15T00:01:08Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-28T00:02:17.680Z","stats":{"splits":30,"leaves":28,"pages":87}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":519,"pages":423,"accounts":17055},
+"stats": {"requests":525,"pages":429,"accounts":17343},
 "updatedAt": "2026-12-28T00:02:17.680Z"
 }

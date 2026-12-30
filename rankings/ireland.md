@@ -47,34 +47,34 @@
 <td align="right">4</td>
 <td><img src="https://github.com/usablica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usablica/intro.js"><b>usablica/intro.js</b></a><br><sub>Lightweight, user-friendly onboarding tour library</sub></td>
 <td align="right"><b>23,466</b></td>
-<td align="right">2,540</td>
+<td align="right">2,541</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/mongoose"><b>cesanta/mongoose</b></a><br><sub>Embedded web server, with TCP/IP network stack, MQTT and Websocket</sub></td>
-<td align="right"><b>13,196</b></td>
-<td align="right">2,956</td>
+<td align="right"><b>13,192</b></td>
+<td align="right">2,954</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ttroy50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttroy50/cmake-examples"><b>ttroy50/cmake-examples</b></a><br><sub>Useful CMake Examples</sub></td>
 <td align="right"><b>13,064</b></td>
-<td align="right">2,497</td>
+<td align="right">2,498</td>
 <td>CMake</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/inversify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversify/InversifyJS"><b>inversify/InversifyJS</b></a><br><sub>Powerful and lightweight inversion of control container. Moved to https://github.com/inversify/monorepo</sub></td>
-<td align="right"><b>12,031</b></td>
+<td align="right"><b>12,029</b></td>
 <td align="right">705</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/flasky"><b>miguelgrinberg/flasky</b></a><br><sub>Companion code to my O&#39;Reilly book &quot;Flask Web Development&quot;, second edition.</sub></td>
-<td align="right"><b>8,719</b></td>
+<td align="right"><b>8,718</b></td>
 <td align="right">4,233</td>
 <td>Python</td>
 </tr>
@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/arp242.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arp242/goatcounter"><b>arp242/goatcounter</b></a><br><sub>Easy web analytics. No tracking of personal data.</sub></td>
-<td align="right"><b>6,293</b></td>
-<td align="right">293</td>
+<td align="right"><b>6,296</b></td>
+<td align="right">294</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -123,50 +123,50 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/Flask-SocketIO"><b>miguelgrinberg/Flask-SocketIO</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-socketio</sub></td>
-<td align="right"><b>5,499</b></td>
+<td align="right"><b>5,498</b></td>
 <td align="right">897</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Tapadoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tapadoo/Alerter"><b>Tapadoo/Alerter</b></a><br><sub>An Android Alerting Library</sub></td>
-<td align="right"><b>5,499</b></td>
+<td align="right"><b>5,498</b></td>
 <td align="right">620</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ministackorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ministackorg/ministack"><b>ministackorg/ministack</b></a><br><sub>Ministack: Free, open-source local AWS emulator - 60+ services, Terraform compatible, real databases. Free forever. MIT…</sub></td>
-<td align="right"><b>5,281</b></td>
-<td align="right">583</td>
+<td align="right"><b>5,283</b></td>
+<td align="right">582</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/cpq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cpq/bare-metal-programming-guide"><b>cpq/bare-metal-programming-guide</b></a><br><sub>A bare metal programming guide (ARM microcontrollers)</sub></td>
-<td align="right"><b>5,144</b></td>
-<td align="right">470</td>
+<td align="right"><b>5,146</b></td>
+<td align="right">471</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/microblog"><b>miguelgrinberg/microblog</b></a><br><sub>The microblogging application developed in my Flask Mega-Tutorial series. This version maps to the 2024 Edition of the…</sub></td>
-<td align="right"><b>4,776</b></td>
+<td align="right"><b>4,775</b></td>
 <td align="right">1,756</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/witnessmenow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display"><b>witnessmenow/ESP32-Cheap-Yellow-Display</b></a><br><sub>Building a community around a cheap ESP32 Display with a touch screen</sub></td>
-<td align="right"><b>4,730</b></td>
+<td align="right"><b>4,732</b></td>
 <td align="right">491</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/tmoroney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tmoroney/auto-subs"><b>tmoroney/auto-subs</b></a><br><sub>On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects.</sub></td>
-<td align="right"><b>4,729</b></td>
-<td align="right">347</td>
+<td align="right"><b>4,732</b></td>
+<td align="right">348</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -179,8 +179,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/HiEventsDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HiEventsDev/Hi.Events"><b>HiEventsDev/Hi.Events</b></a><br><sub>Open-source event management and ticket selling platform — perfect for concerts, conferences, and everything in between…</sub></td>
-<td align="right"><b>4,249</b></td>
-<td align="right">772</td>
+<td align="right"><b>4,250</b></td>
+<td align="right">774</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -751,7 +751,7 @@
 | Objective-C | 2 | ▊ | 3.9k | #55 <a href="https://github.com/nsomar/OAStackView">nsomar/OAStackView</a> |
 | HTML | 2 | ▊ | 3.7k | #66 <a href="https://github.com/rampatra/wedding-website">rampatra/wedding-website</a> |
 | CMake | 1 | ▍ | 13k | #6 <a href="https://github.com/ttroy50/cmake-examples">ttroy50/cmake-examples</a> |
-| PHP | 1 | ▍ | 4.2k | #23 <a href="https://github.com/HiEventsDev/Hi.Events">HiEventsDev/Hi.Events</a> |
+| PHP | 1 | ▍ | 4.3k | #23 <a href="https://github.com/HiEventsDev/Hi.Events">HiEventsDev/Hi.Events</a> |
 | Ruby | 1 | ▍ | 2.2k | #52 <a href="https://github.com/syxanash/awesome-web-desktops">syxanash/awesome-web-desktops</a> |
 | CSS | 1 | ▍ | 1.4k | #93 <a href="https://github.com/usablica/kissui.scrollanim">usablica/kissui.scrollanim</a> |
 | GDScript | 1 | ▍ | 1.4k | #97 <a href="https://github.com/Arnklit/Waterways">Arnklit/Waterways</a> |

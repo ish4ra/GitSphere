@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/John-Lluch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/John-Lluch/SWRevealViewController"><b>John-Lluch/SWRevealViewController</b></a><br><sub>A UIViewController subclass for presenting side view controllers inspired on the FaceBook and Wunderlist apps, done rig…</sub></td>
 <td align="right"><b>4,460</b></td>
-<td align="right">958</td>
+<td align="right">956</td>
 <td>Objective-C</td>
 </tr>
 <tr>

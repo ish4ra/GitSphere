@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟢 792</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟢 423</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟢 792</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟢 422</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/mxhm11cr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxhm11cr/WSM"><b>mxhm11cr/WSM</b></a><br><sub>Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; mac…</sub></td>
-<td align="right"><b>8,896</b></td>
-<td align="right">590</td>
+<td align="right"><b>8,968</b></td>
+<td align="right">603</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | CSS | 3 | █▊ | 32 | #22 <a href="https://github.com/kakajansh/meteor-famous-leaderboard">kakajansh/meteor-famous-leaderboard</a> |
 | Rust | 2 | █▏ | 23 | #31 <a href="https://github.com/vbauerster/kamp">vbauerster/kamp</a> |
 | Shell | 2 | █▏ | 18 | #30 <a href="https://github.com/c10udburst-discord/discord-rn-patcher">c10udburst-discord/discord-rn-patcher</a> |
-| C++ | 1 | ▋ | 8.9k | #1 <a href="https://github.com/mxhm11cr/WSM">mxhm11cr/WSM</a> |
+| C++ | 1 | ▋ | 9.0k | #1 <a href="https://github.com/mxhm11cr/WSM">mxhm11cr/WSM</a> |
 | C | 1 | ▋ | 1.7k | #3 <a href="https://github.com/mxhm11cr/LinuxRunner">mxhm11cr/LinuxRunner</a> |
 | Kotlin | 1 | ▋ | 27 | #16 <a href="https://github.com/c10udburst-discord/aliucord-plugins">c10udburst-discord/aliucord-plugins</a> |
 | C# | 1 | ▋ | 19 | #20 <a href="https://github.com/Dragon-0609/Yuki-Theme">Dragon-0609/Yuki-Theme</a> |

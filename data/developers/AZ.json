@@ -5,7 +5,7 @@
 "country": {"code":"AZ","name":"Azerbaijan","slug":"azerbaijan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":16,"candidates":2493,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":89,"terms":185,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":16,"candidates":2499,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":89,"terms":185,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCPnO1Q","login":"martian56","name":"Martian","url":"https://github.com/martian56","avatarUrl":"https://avatars.githubusercontent.com/u/150589141?s=80&v=4","followers":2098,"publicRepos":134,"location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"U_kgDOBa49Gg","login":"eldarlrd","name":"Eldar Paşazadə","url":"https://github.com/eldarlrd","avatarUrl":"https://avatars.githubusercontent.com/u/95304986?s=80&v=4","followers":1196,"publicRepos":25,"location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -372,7 +372,7 @@
   {"rank":363,"id":"MDQ6VXNlcjUxMDAyMTY0","login":"Developer-Nijat","name":"Nijat Aliyev","url":"https://github.com/Developer-Nijat","avatarUrl":"https://avatars.githubusercontent.com/u/51002164?s=80&v=4","followers":35,"publicRepos":67,"location":"Azerbaijan, Baku","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":364,"id":"U_kgDOCuY94g","login":"RavanGuliyeff","name":"Ravan Guliyev","url":"https://github.com/RavanGuliyeff","avatarUrl":"https://avatars.githubusercontent.com/u/182861282?s=80&v=4","followers":35,"publicRepos":53,"location":"Baku","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-29"},
   {"rank":365,"id":"MDQ6VXNlcjgzMTE0ODM2","login":"narmingafarova","name":"Narmin Gafarova","url":"https://github.com/narmingafarova","avatarUrl":"https://avatars.githubusercontent.com/u/83114836?s=80&v=4","followers":35,"publicRepos":46,"location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":366,"id":"MDQ6VXNlcjY4NTY0Njk2","login":"khayym","name":"Khayyam Karimov","url":"https://github.com/khayym","avatarUrl":"https://avatars.githubusercontent.com/u/68564696?s=80&v=4","followers":35,"publicRepos":40,"location":"Azeraijan,Baku","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"},
+  {"rank":366,"id":"MDQ6VXNlcjY4NTY0Njk2","login":"khayym","name":"Khayyam Karimov","url":"https://github.com/khayym","avatarUrl":"https://avatars.githubusercontent.com/u/68564696?s=80&v=4","followers":35,"publicRepos":41,"location":"Azeraijan,Baku","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-30"},
   {"rank":367,"id":"MDQ6VXNlcjc2MjYwNDQy","login":"ArzuHasanova","name":"Arzu Hasanova","url":"https://github.com/ArzuHasanova","avatarUrl":"https://avatars.githubusercontent.com/u/76260442?s=80&v=4","followers":35,"publicRepos":34,"location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":368,"id":"U_kgDOBc5KQQ","login":"LCahid","name":"Jahid Jabizade","url":"https://github.com/LCahid","avatarUrl":"https://avatars.githubusercontent.com/u/97405505?s=80&v=4","followers":35,"publicRepos":28,"location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":369,"id":"MDQ6VXNlcjg5ODQ4MTQ4","login":"RaminMikayilov","name":"Ramin Mikayilov","url":"https://github.com/RaminMikayilov","avatarUrl":"https://avatars.githubusercontent.com/u/89848148?s=80&v=4","followers":35,"publicRepos":27,"location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBbWbng","login":"IsmailHummetov","name":"Ismail Hummetov","url":"https://github.com/IsmailHummetov","avatarUrl":"https://avatars.githubusercontent.com/u/95787934?s=80&v=4","followers":16,"publicRepos":23,"location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":1000,"id":"U_kgDOCDcJRw","login":"MehdiEsedov1","name":"Mahdi Asadov","url":"https://github.com/MehdiEsedov1","avatarUrl":"https://avatars.githubusercontent.com/u/137824583?s=80&v=4","followers":16,"publicRepos":23,"location":"Azerbaijan,Baku","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "7d3f00a5079f9da2",
-"updatedAt": "2026-12-30T23:11:39.471Z",
+"contentHash": "b7f92088507bcb42",
+"updatedAt": "2026-12-30T23:51:12.164Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T23:11:39.471Z"
+"generatedAt": "2026-12-30T23:51:12.164Z"
 }
