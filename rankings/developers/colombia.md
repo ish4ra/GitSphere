@@ -965,11 +965,11 @@
 | 323 | [Carlos Fernando Tovar Ceron](https://github.com/cartovarc) <sub>&#64;cartovarc</sub> | **96** | 68 | <sub>Cali - Colombia</sub> |
 | 324 | [Jean Pierre](https://github.com/gomayonqui) <sub>&#64;gomayonqui</sub> | **96** | 37 | <sub>Medellin, Colombia</sub> |
 | 325 | [Mariana Arias](https://github.com/mariasmoUN) <sub>&#64;mariasmoUN</sub> | **96** | 9 | <sub>Medellín - Colombia</sub> |
-| 326 | [Andrés Quintero Moreano](https://github.com/andyquinterom) <sub>&#64;andyquinterom</sub> | **95** | 102 | <sub>Colombia, Bogotá</sub> |
-| 327 | [Johan Sebastian Giraldo Hurtado](https://github.com/jsgiraldoh) <sub>&#64;jsgiraldoh</sub> | **95** | 76 | <sub>Armenia, Quindío, Colombia</sub> |
-| 328 | [Andrés Felipe Naranjo](https://github.com/JohnFTitor) <sub>&#64;JohnFTitor</sub> | **95** | 64 | <sub>Manizales, Colombia</sub> |
-| 329 | [Kelly Villa](https://github.com/02KellyV) <sub>&#64;02KellyV</sub> | **95** | 49 | <sub>Colombia</sub> |
-| 330 | [Sebastian Garcia](https://github.com/SGarcia710) <sub>&#64;SGarcia710</sub> | **94** | 162 | <sub>Chía, Colombia</sub> |
+| 326 | [Sebastian Garcia](https://github.com/SGarcia710) <sub>&#64;SGarcia710</sub> | **95** | 162 | <sub>Chía, Colombia</sub> |
+| 327 | [Andrés Quintero Moreano](https://github.com/andyquinterom) <sub>&#64;andyquinterom</sub> | **95** | 102 | <sub>Colombia, Bogotá</sub> |
+| 328 | [Johan Sebastian Giraldo Hurtado](https://github.com/jsgiraldoh) <sub>&#64;jsgiraldoh</sub> | **95** | 76 | <sub>Armenia, Quindío, Colombia</sub> |
+| 329 | [Andrés Felipe Naranjo](https://github.com/JohnFTitor) <sub>&#64;JohnFTitor</sub> | **95** | 64 | <sub>Manizales, Colombia</sub> |
+| 330 | [Kelly Villa](https://github.com/02KellyV) <sub>&#64;02KellyV</sub> | **95** | 49 | <sub>Colombia</sub> |
 | 331 | [Andres Caicedo](https://github.com/AndresCdo) <sub>&#64;AndresCdo</sub> | **94** | 78 | <sub>Colombia</sub> |
 | 332 | [Esteban Vargas](https://github.com/baristaGeek) <sub>&#64;baristaGeek</sub> | **94** | 64 | <sub>Medellín, Colombia</sub> |
 | 333 | [Juliana Gomez](https://github.com/gomezjuliana) <sub>&#64;gomezjuliana</sub> | **94** | 38 | <sub>Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -144,14 +144,14 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/cliffordwolf"><img src="https://avatars.githubusercontent.com/u/619764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliffordwolf"><b>Claire Wolf</b></a><br><sub>&#64;cliffordwolf</sub></td>
-<td align="right"><b>1,146</b></td>
+<td align="right"><b>1,145</b></td>
 <td align="right">16</td>
 <td><sub>Vienna</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/rstropek"><img src="https://avatars.githubusercontent.com/u/2341573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rstropek"><b>Rainer Stropek</b></a><br><sub>&#64;rstropek</sub></td>
-<td align="right"><b>1,124</b></td>
+<td align="right"><b>1,123</b></td>
 <td align="right">342</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/eversinc33"><img src="https://avatars.githubusercontent.com/u/51821028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eversinc33"><b>eversinc33</b></a><br><sub>&#64;eversinc33</sub></td>
-<td align="right"><b>932</b></td>
+<td align="right"><b>933</b></td>
 <td align="right">80</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/HazAT"><img src="https://avatars.githubusercontent.com/u/363802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HazAT"><b>Daniel Griesser</b></a><br><sub>&#64;HazAT</sub></td>
-<td align="right"><b>492</b></td>
+<td align="right"><b>493</b></td>
 <td align="right">83</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -1254,7 +1254,7 @@
 | 604 | [Hannes Hörl](https://github.com/hoegaarden) <sub>&#64;hoegaarden</sub> | **87** | 77 | <sub>Vienna, Austria</sub> |
 | 605 | [Christian Zangl](https://github.com/laktak) <sub>&#64;laktak</sub> | **87** | 72 | <sub>Austria</sub> |
 | 606 | [Ian Hornik](https://github.com/yiliansource) <sub>&#64;yiliansource</sub> | **87** | 40 | <sub>Vienna, Austria</sub> |
-| 607 | [Dejan Bosanac](https://github.com/dejanb) <sub>&#64;dejanb</sub> | **86** | 91 | <sub>Vienna</sub> |
+| 607 | [Dejan Bosanac](https://github.com/dejanb) <sub>&#64;dejanb</sub> | **86** | 94 | <sub>Vienna</sub> |
 | 608 | [Peter Spiess-Knafl](https://github.com/cinemast) <sub>&#64;cinemast</sub> | **86** | 45 | <sub>Vienna, Austria</sub> |
 | 609 | [Stefan Kögl](https://github.com/stefankoegl) <sub>&#64;stefankoegl</sub> | **86** | 36 | <sub>Austria</sub> |
 | 610 | [Matthias Alphart](https://github.com/farmio) <sub>&#64;farmio</sub> | **86** | 34 | <sub>Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,441 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,458 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

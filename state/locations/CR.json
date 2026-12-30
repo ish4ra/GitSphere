@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T22:01:20.081Z",
 "terms": {"count":58,"fingerprint":"58:ac17d7be"},
 "termIndex": 13,
-"specIndex": 0,
-"active": {"term":"Heredia","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-30T01:08:06.732Z","stats":{"pages":8}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":493,"pages":421,"accounts":17133},
-"updatedAt": "2026-12-30T01:08:06.732Z"
+"stats": {"requests":499,"pages":427,"accounts":17413},
+"updatedAt": "2026-12-30T07:14:11.591Z"
 }

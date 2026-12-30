@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/rdvojmoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdvojmoc/DinkToPdf"><b>rdvojmoc/DinkToPdf</b></a><br><sub>C# .NET Core wrapper for wkhtmltopdf library that uses Webkit engine to convert HTML pages to PDF.</sub></td>
 <td align="right"><b>1,187</b></td>
-<td align="right">432</td>
+<td align="right">431</td>
 <td>C#</td>
 </tr>
 <tr>

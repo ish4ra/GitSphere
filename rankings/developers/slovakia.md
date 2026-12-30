@@ -926,14 +926,14 @@
 | 284 | [Fork](https://github.com/Mak0Dev) <sub>&#64;Mak0Dev</sub> | **33** | 5 | <sub>Slovakia</sub> |
 | 285 | [Oliver Kriska](https://github.com/oliver-kriska) <sub>&#64;oliver-kriska</sub> | **32** | 83 | <sub>Slovakia</sub> |
 | 286 | [Matej Kormuth](https://github.com/dobrakmato) <sub>&#64;dobrakmato</sub> | **32** | 81 | <sub>Bratislava, Slovakia</sub> |
-| 287 | [Viliam Vadocz](https://github.com/ViliamVadocz) <sub>&#64;ViliamVadocz</sub> | **32** | 72 | <sub>Slovakia</sub> |
-| 288 | [Dušan Kazik](https://github.com/prescott66) <sub>&#64;prescott66</sub> | **32** | 67 | <sub>Slovakia</sub> |
-| 289 | [Stefan Huska](https://github.com/kelso) <sub>&#64;kelso</sub> | **32** | 57 | <sub>Slovakia, Europe</sub> |
-| 290 | [Artur Trifonov](https://github.com/arturtrifonov) <sub>&#64;arturtrifonov</sub> | **32** | 50 | <sub>Bratislava, Slovakia</sub> |
-| 291 | [Miro Koczka](https://github.com/mkoczka) <sub>&#64;mkoczka</sub> | **32** | 38 | <sub>Slovakia</sub> |
-| 292 | [Michal Vrtiak](https://github.com/vrto) <sub>&#64;vrto</sub> | **32** | 35 | <sub>Banská Bystrica, SK</sub> |
-| 293 | [dusky3](https://github.com/dusky3) <sub>&#64;dusky3</sub> | **31** | 116 | <sub>Slovakia</sub> |
-| 294 | [Andrej Hudec](https://github.com/pulzarraider) <sub>&#64;pulzarraider</sub> | **31** | 81 | <sub>Slovakia</sub> |
+| 287 | [Andrej Hudec](https://github.com/pulzarraider) <sub>&#64;pulzarraider</sub> | **32** | 81 | <sub>Slovakia</sub> |
+| 288 | [Viliam Vadocz](https://github.com/ViliamVadocz) <sub>&#64;ViliamVadocz</sub> | **32** | 72 | <sub>Slovakia</sub> |
+| 289 | [Dušan Kazik](https://github.com/prescott66) <sub>&#64;prescott66</sub> | **32** | 67 | <sub>Slovakia</sub> |
+| 290 | [Stefan Huska](https://github.com/kelso) <sub>&#64;kelso</sub> | **32** | 57 | <sub>Slovakia, Europe</sub> |
+| 291 | [Artur Trifonov](https://github.com/arturtrifonov) <sub>&#64;arturtrifonov</sub> | **32** | 50 | <sub>Bratislava, Slovakia</sub> |
+| 292 | [Miro Koczka](https://github.com/mkoczka) <sub>&#64;mkoczka</sub> | **32** | 38 | <sub>Slovakia</sub> |
+| 293 | [Michal Vrtiak](https://github.com/vrto) <sub>&#64;vrto</sub> | **32** | 35 | <sub>Banská Bystrica, SK</sub> |
+| 294 | [dusky3](https://github.com/dusky3) <sub>&#64;dusky3</sub> | **31** | 116 | <sub>Slovakia</sub> |
 | 295 | [Peter Paulis](https://github.com/peterpaulis) <sub>&#64;peterpaulis</sub> | **31** | 40 | <sub>Bratislava, Slovakia</sub> |
 | 296 | [patex1987](https://github.com/patex1987) <sub>&#64;patex1987</sub> | **31** | 36 | <sub>Bratislava, SK</sub> |
 | 297 | [Martin Fris](https://github.com/Rastusik) <sub>&#64;Rastusik</sub> | **31** | 34 | <sub>Bratislava</sub> |
@@ -1675,7 +1675,7 @@
 | Zilina | 5 | ▏ | #276 <a href="https://github.com/martinadamek">&#64;martinadamek</a> |
 | Trenčín | 4 | ▏ | #12 <a href="https://github.com/lalinsky">&#64;lalinsky</a> |
 | Poprad | 4 | ▏ | #89 <a href="https://github.com/mireq">&#64;mireq</a> |
-| Banská Bystrica | 4 | ▏ | #292 <a href="https://github.com/vrto">&#64;vrto</a> |
+| Banská Bystrica | 4 | ▏ | #293 <a href="https://github.com/vrto">&#64;vrto</a> |
 | Bratislava Slovakia | 3 | ▏ | #20 <a href="https://github.com/haad">&#64;haad</a> |
 | Banska Bystrica | 3 | ▏ | #48 <a href="https://github.com/amosbastian">&#64;amosbastian</a> |
 | Slovensko | 3 | ▏ | #192 <a href="https://github.com/1div0">&#64;1div0</a> |

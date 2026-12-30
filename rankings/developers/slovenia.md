@@ -905,18 +905,18 @@
 | 263 | [Andrej Grlica](https://github.com/grlicaa) <sub>&#64;grlicaa</sub> | **30** | 7 | <sub>Slovenia</sub> |
 | 264 | [bborja](https://github.com/bborja) <sub>&#64;bborja</sub> | **30** | 5 | <sub>Ljubljana, Slovenia</sub> |
 | 265 | [Janoš Vidali](https://github.com/jaanos) <sub>&#64;jaanos</sub> | **29** | 126 | <sub>Ljubljana, Slovenia</sub> |
-| 266 | [Lenart Kos](https://github.com/Lenart12) <sub>&#64;Lenart12</sub> | **29** | 60 | <sub>Slovenia</sub> |
-| 267 | [Matija Šuklje](https://github.com/silverhook) <sub>&#64;silverhook</sub> | **29** | 47 | <sub>Ljubljana, Slovenia, EU</sub> |
-| 268 | [Luka Napotnik](https://github.com/napsy) <sub>&#64;napsy</sub> | **29** | 46 | <sub>Ljubljana, Slovenia</sub> |
-| 269 | [Samo Prelog](https://github.com/m0sa) <sub>&#64;m0sa</sub> | **29** | 39 | <sub>Maribor, Slovenia</sub> |
-| 270 | [Jernej Jevšenak](https://github.com/jernejjevsenak) <sub>&#64;jernejjevsenak</sub> | **29** | 36 | <sub>Ljubljana, Slovenia</sub> |
-| 271 | [Žan Pukmajster](https://github.com/pukmajster) <sub>&#64;pukmajster</sub> | **29** | 33 | <sub>Slovenia</sub> |
-| 272 | [Roman (Dan Fisher) Perevala](https://github.com/danfisher85) <sub>&#64;danfisher85</sub> | **29** | 31 | <sub>Ljubljana, Slovenia</sub> |
-| 273 | [Peter](https://github.com/vpeter4) <sub>&#64;vpeter4</sub> | **29** | 30 | <sub>Slovenia</sub> |
-| 274 | [Emanuele Feliziani](https://github.com/GioSensation) <sub>&#64;GioSensation</sub> | **29** | 28 | <sub>Ljubljana, Slovenia</sub> |
-| 275 | [Maj Soklič](https://github.com/maj113) <sub>&#64;maj113</sub> | **29** | 26 | <sub>Somewhere in Slovenia</sub> |
-| 276 | [Mihael Berčič](https://github.com/MihaelBercic) <sub>&#64;MihaelBercic</sub> | **29** | 9 | <sub>Slovenia</sub> |
-| 277 | [Crt Ahlin](https://github.com/crtahlin) <sub>&#64;crtahlin</sub> | **28** | 88 | <sub>Slovenia</sub> |
+| 266 | [Crt Ahlin](https://github.com/crtahlin) <sub>&#64;crtahlin</sub> | **29** | 88 | <sub>Slovenia</sub> |
+| 267 | [Lenart Kos](https://github.com/Lenart12) <sub>&#64;Lenart12</sub> | **29** | 60 | <sub>Slovenia</sub> |
+| 268 | [Matija Šuklje](https://github.com/silverhook) <sub>&#64;silverhook</sub> | **29** | 47 | <sub>Ljubljana, Slovenia, EU</sub> |
+| 269 | [Luka Napotnik](https://github.com/napsy) <sub>&#64;napsy</sub> | **29** | 46 | <sub>Ljubljana, Slovenia</sub> |
+| 270 | [Samo Prelog](https://github.com/m0sa) <sub>&#64;m0sa</sub> | **29** | 39 | <sub>Maribor, Slovenia</sub> |
+| 271 | [Jernej Jevšenak](https://github.com/jernejjevsenak) <sub>&#64;jernejjevsenak</sub> | **29** | 36 | <sub>Ljubljana, Slovenia</sub> |
+| 272 | [Žan Pukmajster](https://github.com/pukmajster) <sub>&#64;pukmajster</sub> | **29** | 33 | <sub>Slovenia</sub> |
+| 273 | [Roman (Dan Fisher) Perevala](https://github.com/danfisher85) <sub>&#64;danfisher85</sub> | **29** | 31 | <sub>Ljubljana, Slovenia</sub> |
+| 274 | [Peter](https://github.com/vpeter4) <sub>&#64;vpeter4</sub> | **29** | 30 | <sub>Slovenia</sub> |
+| 275 | [Emanuele Feliziani](https://github.com/GioSensation) <sub>&#64;GioSensation</sub> | **29** | 28 | <sub>Ljubljana, Slovenia</sub> |
+| 276 | [Maj Soklič](https://github.com/maj113) <sub>&#64;maj113</sub> | **29** | 26 | <sub>Somewhere in Slovenia</sub> |
+| 277 | [Mihael Berčič](https://github.com/MihaelBercic) <sub>&#64;MihaelBercic</sub> | **29** | 9 | <sub>Slovenia</sub> |
 | 278 | [Gregor Majcen](https://github.com/majcn) <sub>&#64;majcn</sub> | **28** | 78 | <sub>Slovenia</sub> |
 | 279 | [Tomaz Lovrec](https://github.com/slax0rr) <sub>&#64;slax0rr</sub> | **28** | 49 | <sub>Slovenia</sub> |
 | 280 | [Michael Holub](https://github.com/mholub) <sub>&#64;mholub</sub> | **28** | 27 | <sub>Ljubljana, Slovenia</sub> |

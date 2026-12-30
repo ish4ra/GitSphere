@@ -291,14 +291,14 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/NagyD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NagyD/SDLPoP"><b>NagyD/SDLPoP</b></a><br><sub>An open-source port of Prince of Persia, based on the disassembly of the DOS version.</sub></td>
-<td align="right"><b>1,338</b></td>
+<td align="right"><b>1,339</b></td>
 <td align="right">186</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Zhuinden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zhuinden/guide-to-kotlin"><b>Zhuinden/guide-to-kotlin</b></a><br><sub>&#91;GUIDE&#93; This tutorial assumes all you know is Java, but you want to learn Kotlin.</sub></td>
-<td align="right"><b>1,318</b></td>
+<td align="right"><b>1,317</b></td>
 <td align="right">94</td>
 <td>—</td>
 </tr>
@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
+<td align="right"><b>1,202</b></td>
+<td align="right">166</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/sequenceiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sequenceiq/hadoop-docker"><b>sequenceiq/hadoop-docker</b></a> <sub>archived</sub><br><sub>Hadoop docker image</sub></td>
 <td align="right"><b>1,195</b></td>
 <td align="right">543</td>
 <td>Dockerfile</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
-<td align="right"><b>1,187</b></td>
-<td align="right">162</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/hisorange.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hisorange/browser-detect"><b>hisorange/browser-detect</b></a><br><sub>Browser Detection for Laravel by hisorange!</sub></td>
-<td align="right"><b>1,140</b></td>
+<td align="right"><b>1,139</b></td>
 <td align="right">141</td>
 <td>PHP</td>
 </tr>
@@ -750,7 +750,7 @@
 | Rust | 2 | █ | 1.2k | #98 <a href="https://github.com/ikennamitchell1709/lightwright">ikennamitchell1709/lightwright</a> |
 | Lua | 1 | ▌ | 3.1k | #14 <a href="https://github.com/Aylur/dotfiles">Aylur/dotfiles</a> |
 | Objective-C | 1 | ▌ | 1.3k | #41 <a href="https://github.com/milgra/macmediakeyforwarder">milgra/macmediakeyforwarder</a> |
-| Dockerfile | 1 | ▌ | 1.2k | #43 <a href="https://github.com/sequenceiq/hadoop-docker">sequenceiq/hadoop-docker</a> |
+| Dockerfile | 1 | ▌ | 1.2k | #44 <a href="https://github.com/sequenceiq/hadoop-docker">sequenceiq/hadoop-docker</a> |
 | GDScript | 1 | ▌ | 1.2k | #45 <a href="https://github.com/foxssake/netfox">foxssake/netfox</a> |
 | F# | 1 | ▌ | 1.1k | #47 <a href="https://github.com/fsbolero/Bolero">fsbolero/Bolero</a> |
 | Vala | 1 | ▌ | 1.0k | #51 <a href="https://github.com/Aylur/astal">Aylur/astal</a> |

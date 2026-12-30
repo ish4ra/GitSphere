@@ -996,18 +996,18 @@
 | 160 | [Dionisiu Brovka](https://github.com/DionisiuBrovka) <sub>&#64;DionisiuBrovka</sub> | **250** | 200 | 14 | 0 | 4 |
 | 161 | [Alexander Ruliov](https://github.com/Rulexec) <sub>&#64;Rulexec</sub> | **249** | 231 | 5 | 0 | 3 |
 | 162 | [Vitaliy](https://github.com/fufaev) <sub>&#64;fufaev</sub> | **249** | 225 | 7 | 5 | 0 |
-| 163 | [Dmitry Dubnovitskiy](https://github.com/dmitryemacs) <sub>&#64;dmitryemacs</sub> | **242** | 224 | 6 | 0 | 0 |
-| 164 | [Dmitry Bytsko](https://github.com/metalinjector) <sub>&#64;metalinjector</sub> | **242** | 169 | 52 | 0 | 0 |
-| 165 | [Alex Danilenka](https://github.com/DanilenkA) <sub>&#64;DanilenkA</sub> | **241** | 147 | 61 | 0 | 0 |
-| 166 | [Roman Shamaluk](https://github.com/GorodeN) <sub>&#64;GorodeN</sub> | **241** | 140 | 44 | 23 | 31 |
-| 167 | [Ilya](https://github.com/tytyu073iop) <sub>&#64;tytyu073iop</sub> | **236** | 190 | 18 | 0 | 0 |
-| 168 | [Pavel Demidyuk](https://github.com/Pavel-Demidyuk) <sub>&#64;Pavel-Demidyuk</sub> | **231** | 226 | 3 | 0 | 0 |
-| 169 | [Vitali](https://github.com/v-kuper) <sub>&#64;v-kuper</sub> | **226** | 202 | 19 | 0 | 0 |
-| 170 | [InfiniteCoder](https://github.com/InfiniteCoder01) <sub>&#64;InfiniteCoder01</sub> | **225** | 204 | 8 | 0 | 4 |
-| 171 | [Bychkovskaya Vika](https://github.com/Vikvillka) <sub>&#64;Vikvillka</sub> | **222** | 213 | 5 | 0 | 0 |
-| 172 | [Yuri Zhloba](https://github.com/yzh44yzh) <sub>&#64;yzh44yzh</sub> | **218** | 180 | 2 | 1 | 29 |
-| 173 | [Stanislau Minchuk](https://github.com/Silkfinik) <sub>&#64;Silkfinik</sub> | **216** | 181 | 23 | 2 | 0 |
-| 174 | [Andrei Arekhva](https://github.com/avdynut) <sub>&#64;avdynut</sub> | **216** | 163 | 47 | 0 | 0 |
+| 163 | [Dmitry Bytsko](https://github.com/metalinjector) <sub>&#64;metalinjector</sub> | **242** | 169 | 52 | 0 | 0 |
+| 164 | [Alex Danilenka](https://github.com/DanilenkA) <sub>&#64;DanilenkA</sub> | **241** | 147 | 61 | 0 | 0 |
+| 165 | [Roman Shamaluk](https://github.com/GorodeN) <sub>&#64;GorodeN</sub> | **241** | 140 | 44 | 23 | 31 |
+| 166 | [Ilya](https://github.com/tytyu073iop) <sub>&#64;tytyu073iop</sub> | **236** | 190 | 18 | 0 | 0 |
+| 167 | [Pavel Demidyuk](https://github.com/Pavel-Demidyuk) <sub>&#64;Pavel-Demidyuk</sub> | **231** | 226 | 3 | 0 | 0 |
+| 168 | [Vitali](https://github.com/v-kuper) <sub>&#64;v-kuper</sub> | **226** | 202 | 19 | 0 | 0 |
+| 169 | [InfiniteCoder](https://github.com/InfiniteCoder01) <sub>&#64;InfiniteCoder01</sub> | **225** | 204 | 8 | 0 | 4 |
+| 170 | [Bychkovskaya Vika](https://github.com/Vikvillka) <sub>&#64;Vikvillka</sub> | **222** | 213 | 5 | 0 | 0 |
+| 171 | [Yuri Zhloba](https://github.com/yzh44yzh) <sub>&#64;yzh44yzh</sub> | **218** | 180 | 2 | 1 | 29 |
+| 172 | [Stanislau Minchuk](https://github.com/Silkfinik) <sub>&#64;Silkfinik</sub> | **216** | 181 | 23 | 2 | 0 |
+| 173 | [Andrei Arekhva](https://github.com/avdynut) <sub>&#64;avdynut</sub> | **216** | 163 | 47 | 0 | 0 |
+| 174 | [Dmitry Dubnovitskiy](https://github.com/dmitryemacs) <sub>&#64;dmitryemacs</sub> | **214** | 197 | 6 | 0 | 0 |
 | 175 | [Arseny Kulbako](https://github.com/JerkingFan) <sub>&#64;JerkingFan</sub> | **214** | 185 | 14 | 0 | 0 |
 | 176 | [Alex Krol](https://github.com/Krol-X) <sub>&#64;Krol-X</sub> | **212** | 181 | 18 | 0 | 4 |
 | 177 | [Maksim Kerus](https://github.com/gemuzkm) <sub>&#64;gemuzkm</sub> | **210** | 186 | 17 | 0 | 2 |
@@ -1854,10 +1854,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,481 discovered developers (1,181 awaiting measurement).
+- **Measured:** 1,300 of 2,491 discovered developers (1,191 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 19 of 159 in round 1.
+- **Location discovery:** term 21 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

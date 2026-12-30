@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/java"><b>structurizr/java</b></a> <sub>archived</sub><br><sub>Structurizr for Java</sub></td>
-<td align="right"><b>1,135</b></td>
+<td align="right"><b>1,136</b></td>
 <td align="right">320</td>
 <td>Java</td>
 </tr>

@@ -1030,7 +1030,7 @@
 | 194 | [amady bar](https://github.com/misterbb38) <sub>&#64;misterbb38</sub> | **211** | 203 | 7 | 0 | 0 |
 | 195 | [Moussa TAMBA](https://github.com/djirotechno) <sub>&#64;djirotechno</sub> | **211** | 160 | 0 | 0 | 0 |
 | 196 | [MG4Tech](https://github.com/Metata08) <sub>&#64;Metata08</sub> | **211** | 102 | 103 | 0 | 0 |
-| 197 | [Arthur Kombilat Fred](https://github.com/ArthurThaCode) <sub>&#64;ArthurThaCode</sub> | **207** | 170 | 6 | 0 | 0 |
+| 197 | [Arthur Kombilat Fred](https://github.com/ArthurThaCode) <sub>&#64;ArthurThaCode</sub> | **208** | 170 | 6 | 0 | 0 |
 | 198 | [Alpha Amadou Diallo](https://github.com/alphakahere) <sub>&#64;alphakahere</sub> | **206** | 203 | 1 | 0 | 0 |
 | 199 | [Abdoulaye Gueye](https://github.com/Bayelaye313) <sub>&#64;Bayelaye313</sub> | **205** | 200 | 1 | 0 | 0 |
 | 200 | [xBirahim](https://github.com/xBirahim) <sub>&#64;xBirahim</sub> | **204** | 187 | 10 | 1 | 1 |
@@ -1331,17 +1331,17 @@
 | 487 | [Moussa Sow](https://github.com/SHERLOCKSOW) <sub>&#64;SHERLOCKSOW</sub> | **61** | 50 | 0 | 0 | 0 |
 | 488 | [Renesitino Cruz Dylan B.](https://github.com/cruz456-debug) <sub>&#64;cruz456-debug</sub> | **61** | 50 | 0 | 0 | 0 |
 | 489 | [Andre Sarr](https://github.com/andrewSarr) <sub>&#64;andrewSarr</sub> | **61** | 41 | 0 | 0 | 4 |
-| 490 | [Moussa Dieng](https://github.com/mousdieng) <sub>&#64;mousdieng</sub> | **60** | 56 | 0 | 0 | 0 |
-| 491 | [Ethicode](https://github.com/ethicode) <sub>&#64;ethicode</sub> | **60** | 56 | 0 | 0 | 0 |
-| 492 | [Masseck THIAW](https://github.com/superMass14) <sub>&#64;superMass14</sub> | **60** | 53 | 0 | 0 | 0 |
-| 493 | [Moustapha Ibrahima Ba](https://github.com/mr-mib) <sub>&#64;mr-mib</sub> | **60** | 53 | 0 | 0 | 0 |
-| 494 | [BEYE](https://github.com/rokhaya23) <sub>&#64;rokhaya23</sub> | **60** | 51 | 0 | 0 | 0 |
-| 495 | [Mouhmedsn02](https://github.com/GhostSN221) <sub>&#64;GhostSN221</sub> | **60** | 49 | 0 | 0 | 0 |
-| 496 | [Christian Nnaemeka Nwaeme](https://github.com/ChristianNnaemekaNWAEME) <sub>&#64;ChristianNnaemekaNWAEME</sub> | **60** | 40 | 0 | 0 | 0 |
-| 497 | [baolvision](https://github.com/baolstandup-beep) <sub>&#64;baolstandup-beep</sub> | **59** | 46 | 5 | 0 | 0 |
-| 498 | [Badara Lo](https://github.com/Badara19) <sub>&#64;Badara19</sub> | **59** | 45 | 1 | 0 | 0 |
-| 499 | [The Code Maker](https://github.com/thecodemaker12) <sub>&#64;thecodemaker12</sub> | **59** | 43 | 7 | 0 | 0 |
-| 500 | [Banteri Alvi Bampoque](https://github.com/banterialvibampoque-hub) <sub>&#64;banterialvibampoque-hub</sub> | **59** | 35 | 0 | 0 | 0 |
+| 490 | [Skonteye](https://github.com/SKonteye) <sub>&#64;SKonteye</sub> | **61** | 40 | 9 | 1 | 3 |
+| 491 | [Moussa Dieng](https://github.com/mousdieng) <sub>&#64;mousdieng</sub> | **60** | 56 | 0 | 0 | 0 |
+| 492 | [Ethicode](https://github.com/ethicode) <sub>&#64;ethicode</sub> | **60** | 56 | 0 | 0 | 0 |
+| 493 | [Masseck THIAW](https://github.com/superMass14) <sub>&#64;superMass14</sub> | **60** | 53 | 0 | 0 | 0 |
+| 494 | [Moustapha Ibrahima Ba](https://github.com/mr-mib) <sub>&#64;mr-mib</sub> | **60** | 53 | 0 | 0 | 0 |
+| 495 | [BEYE](https://github.com/rokhaya23) <sub>&#64;rokhaya23</sub> | **60** | 51 | 0 | 0 | 0 |
+| 496 | [Mouhmedsn02](https://github.com/GhostSN221) <sub>&#64;GhostSN221</sub> | **60** | 49 | 0 | 0 | 0 |
+| 497 | [Christian Nnaemeka Nwaeme](https://github.com/ChristianNnaemekaNWAEME) <sub>&#64;ChristianNnaemekaNWAEME</sub> | **60** | 40 | 0 | 0 | 0 |
+| 498 | [baolvision](https://github.com/baolstandup-beep) <sub>&#64;baolstandup-beep</sub> | **59** | 46 | 5 | 0 | 0 |
+| 499 | [Badara Lo](https://github.com/Badara19) <sub>&#64;Badara19</sub> | **59** | 45 | 1 | 0 | 0 |
+| 500 | [The Code Maker](https://github.com/thecodemaker12) <sub>&#64;thecodemaker12</sub> | **59** | 43 | 7 | 0 | 0 |
 
 </details>
 
@@ -1350,11 +1350,11 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [Ndjebayi Damaris Stephanie](https://github.com/ndams55) <sub>&#64;ndams55</sub> | **58** | 54 | 1 | 0 | 0 |
-| 502 | [Ben 10](https://github.com/Ben10-data) <sub>&#64;Ben10-data</sub> | **58** | 52 | 1 | 0 | 0 |
-| 503 | [Boubacar Ndiaye](https://github.com/bubaa-ndiaye) <sub>&#64;bubaa-ndiaye</sub> | **58** | 47 | 0 | 0 | 0 |
-| 504 | [maylems](https://github.com/maylems) <sub>&#64;maylems</sub> | **58** | 46 | 4 | 0 | 0 |
-| 505 | [Skonteye](https://github.com/SKonteye) <sub>&#64;SKonteye</sub> | **58** | 40 | 8 | 1 | 2 |
+| 501 | [Banteri Alvi Bampoque](https://github.com/banterialvibampoque-hub) <sub>&#64;banterialvibampoque-hub</sub> | **59** | 35 | 0 | 0 | 0 |
+| 502 | [Ndjebayi Damaris Stephanie](https://github.com/ndams55) <sub>&#64;ndams55</sub> | **58** | 54 | 1 | 0 | 0 |
+| 503 | [Ben 10](https://github.com/Ben10-data) <sub>&#64;Ben10-data</sub> | **58** | 52 | 1 | 0 | 0 |
+| 504 | [Boubacar Ndiaye](https://github.com/bubaa-ndiaye) <sub>&#64;bubaa-ndiaye</sub> | **58** | 47 | 0 | 0 | 0 |
+| 505 | [maylems](https://github.com/maylems) <sub>&#64;maylems</sub> | **58** | 46 | 4 | 0 | 0 |
 | 506 | [Moustapha](https://github.com/moustaphafal) <sub>&#64;moustaphafal</sub> | **57** | 53 | 0 | 0 | 0 |
 | 507 | [IBRAHIMA CISSÉ](https://github.com/EIC95) <sub>&#64;EIC95</sub> | **57** | 32 | 15 | 0 | 7 |
 | 508 | [Mamadou Sy](https://github.com/mamadoujuniorsy) <sub>&#64;mamadoujuniorsy</sub> | **56** | 46 | 0 | 0 | 0 |
@@ -1366,19 +1366,19 @@
 | 514 | [Mouhamadou DER](https://github.com/derkhadim) <sub>&#64;derkhadim</sub> | **54** | 53 | 0 | 0 | 0 |
 | 515 | [Yxie](https://github.com/lonie12) <sub>&#64;lonie12</sub> | **54** | 51 | 0 | 0 | 0 |
 | 516 | [Omar KASSE](https://github.com/okazey) <sub>&#64;okazey</sub> | **54** | 40 | 0 | 0 | 0 |
-| 517 | [Mohamed Gueye](https://github.com/mgdigi) <sub>&#64;mgdigi</sub> | **54** | 31 | 13 | 0 | 0 |
-| 518 | [Mouhamed Diop](https://github.com/zometh) <sub>&#64;zometh</sub> | **54** | 14 | 1 | 0 | 0 |
-| 519 | [Serigne Saliou Mbacké Mbaye](https://github.com/SSMM0498) <sub>&#64;SSMM0498</sub> | **53** | 52 | 0 | 0 | 0 |
-| 520 | [Mamour DIOP](https://github.com/Mdev98) <sub>&#64;Mdev98</sub> | **52** | 49 | 0 | 0 | 0 |
-| 521 | [babacar nguirane](https://github.com/babs990) <sub>&#64;babs990</sub> | **52** | 48 | 0 | 0 | 0 |
-| 522 | [Jenny](https://github.com/Jennyfer20) <sub>&#64;Jennyfer20</sub> | **52** | 47 | 0 | 0 | 0 |
-| 523 | [Anna Ka](https://github.com/annaka02) <sub>&#64;annaka02</sub> | **52** | 42 | 0 | 0 | 0 |
-| 524 | [Serigne Saliou Gaye](https://github.com/DevSaliouG) <sub>&#64;DevSaliouG</sub> | **52** | 42 | 1 | 0 | 0 |
-| 525 | [Ndataly Fall](https://github.com/ndatalyfall) <sub>&#64;ndatalyfall</sub> | **52** | 40 | 1 | 0 | 0 |
-| 526 | [AssaneDev](https://github.com/assdiop) <sub>&#64;assdiop</sub> | **52** | 38 | 13 | 0 | 0 |
-| 527 | [Malik KANNE](https://github.com/malikkanne3) <sub>&#64;malikkanne3</sub> | **52** | 38 | 1 | 0 | 0 |
-| 528 | [Souleymane Fall](https://github.com/JulesBestDev176) <sub>&#64;JulesBestDev176</sub> | **52** | 34 | 2 | 0 | 0 |
-| 529 | [LO Mouhamadou Mourtalla](https://github.com/segnbi) <sub>&#64;segnbi</sub> | **52** | 33 | 18 | 0 | 0 |
+| 517 | [Mouhamed Diop](https://github.com/zometh) <sub>&#64;zometh</sub> | **54** | 14 | 1 | 0 | 0 |
+| 518 | [Serigne Saliou Mbacké Mbaye](https://github.com/SSMM0498) <sub>&#64;SSMM0498</sub> | **53** | 52 | 0 | 0 | 0 |
+| 519 | [Mamour DIOP](https://github.com/Mdev98) <sub>&#64;Mdev98</sub> | **52** | 49 | 0 | 0 | 0 |
+| 520 | [babacar nguirane](https://github.com/babs990) <sub>&#64;babs990</sub> | **52** | 48 | 0 | 0 | 0 |
+| 521 | [Jenny](https://github.com/Jennyfer20) <sub>&#64;Jennyfer20</sub> | **52** | 47 | 0 | 0 | 0 |
+| 522 | [Anna Ka](https://github.com/annaka02) <sub>&#64;annaka02</sub> | **52** | 42 | 0 | 0 | 0 |
+| 523 | [Serigne Saliou Gaye](https://github.com/DevSaliouG) <sub>&#64;DevSaliouG</sub> | **52** | 42 | 1 | 0 | 0 |
+| 524 | [Ndataly Fall](https://github.com/ndatalyfall) <sub>&#64;ndatalyfall</sub> | **52** | 40 | 1 | 0 | 0 |
+| 525 | [AssaneDev](https://github.com/assdiop) <sub>&#64;assdiop</sub> | **52** | 38 | 13 | 0 | 0 |
+| 526 | [Malik KANNE](https://github.com/malikkanne3) <sub>&#64;malikkanne3</sub> | **52** | 38 | 1 | 0 | 0 |
+| 527 | [Souleymane Fall](https://github.com/JulesBestDev176) <sub>&#64;JulesBestDev176</sub> | **52** | 34 | 2 | 0 | 0 |
+| 528 | [LO Mouhamadou Mourtalla](https://github.com/segnbi) <sub>&#64;segnbi</sub> | **52** | 33 | 18 | 0 | 0 |
+| 529 | [Mohamed Gueye](https://github.com/mgdigi) <sub>&#64;mgdigi</sub> | **52** | 31 | 13 | 0 | 0 |
 | 530 | [maman nafy ndiaye](https://github.com/Mnafyndiaye) <sub>&#64;Mnafyndiaye</sub> | **51** | 46 | 0 | 0 | 0 |
 | 531 | [ML.Diatta](https://github.com/ZolamJr) <sub>&#64;ZolamJr</sub> | **51** | 44 | 1 | 0 | 0 |
 | 532 | [Gnawé Parfait](https://github.com/gnaweparfait) <sub>&#64;gnaweparfait</sub> | **51** | 42 | 0 | 0 | 0 |

@@ -54,13 +54,13 @@
 <td align="right">5</td>
 <td><a href="https://github.com/ahmnouira"><img src="https://avatars.githubusercontent.com/u/31603793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmnouira"><b>Ahmed Nouira</b></a><br><sub>&#64;ahmnouira</sub></td>
 <td align="right"><b>1,257</b></td>
-<td align="right">118</td>
+<td align="right">121</td>
 <td><sub>Monastir, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/jawherr"><img src="https://avatars.githubusercontent.com/u/26824092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jawherr"><b>Jawher</b></a><br><sub>&#64;jawherr</sub></td>
-<td align="right"><b>1,233</b></td>
+<td align="right"><b>1,232</b></td>
 <td align="right">85</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Nour-yahyaoui"><img src="https://avatars.githubusercontent.com/u/177131499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nour-yahyaoui"><b>Nour-Yahyaoui</b></a><br><sub>&#64;Nour-yahyaoui</sub></td>
-<td align="right"><b>1,136</b></td>
-<td align="right">48</td>
+<td align="right"><b>1,134</b></td>
+<td align="right">50</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Oussama1403"><img src="https://avatars.githubusercontent.com/u/64992449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oussama1403"><b>Oussama Ben Sassi</b></a><br><sub>&#64;Oussama1403</sub></td>
-<td align="right"><b>1,004</b></td>
+<td align="right"><b>1,003</b></td>
 <td align="right">36</td>
 <td><sub>Gafsa-Tunisia</sub></td>
 </tr>
@@ -912,10 +912,10 @@
 | 270 | [Ahmed Ayari](https://github.com/Ahmed-Ayari) <sub>&#64;Ahmed-Ayari</sub> | **57** | 23 | <sub>Tunisia</sub> |
 | 271 | [khouloud HADDAD AMAMOU](https://github.com/khouloudhaddad) <sub>&#64;khouloudhaddad</sub> | **56** | 214 | <sub>Tunisia</sub> |
 | 272 | [Haithem Mihoubi](https://github.com/haithemmihoubi) <sub>&#64;haithemmihoubi</sub> | **56** | 137 | <sub>Tunisia</sub> |
-| 273 | [hichem smairia](https://github.com/hichemsmairia) <sub>&#64;hichemsmairia</sub> | **56** | 61 | <sub>Tunisia</sub> |
-| 274 | [Wassim Benromdhane](https://github.com/wassimbenr) <sub>&#64;wassimbenr</sub> | **56** | 29 | <sub>Tunisia</sub> |
-| 275 | [Zied Khanfir](https://github.com/Zied91) <sub>&#64;Zied91</sub> | **56** | 0 | <sub>Tunisia</sub> |
-| 276 | [Aaron](https://github.com/aaron47) <sub>&#64;aaron47</sub> | **55** | 118 | <sub>Sousse, Tunisia</sub> |
+| 273 | [Aaron](https://github.com/aaron47) <sub>&#64;aaron47</sub> | **56** | 118 | <sub>Sousse, Tunisia</sub> |
+| 274 | [hichem smairia](https://github.com/hichemsmairia) <sub>&#64;hichemsmairia</sub> | **56** | 61 | <sub>Tunisia</sub> |
+| 275 | [Wassim Benromdhane](https://github.com/wassimbenr) <sub>&#64;wassimbenr</sub> | **56** | 29 | <sub>Tunisia</sub> |
+| 276 | [Zied Khanfir](https://github.com/Zied91) <sub>&#64;Zied91</sub> | **56** | 0 | <sub>Tunisia</sub> |
 | 277 | [Mohamed Yassine Yahyaoui](https://github.com/yassineyahyaoui) <sub>&#64;yassineyahyaoui</sub> | **55** | 68 | <sub>Tunisia</sub> |
 | 278 | [Akil Elkamel](https://github.com/akilelkamel) <sub>&#64;akilelkamel</sub> | **55** | 44 | <sub>Monastir, Tunisia</sub> |
 | 279 | [Chaima](https://github.com/ChaimaBSlima) <sub>&#64;ChaimaBSlima</sub> | **55** | 27 | <sub>Tunisia</sub> |

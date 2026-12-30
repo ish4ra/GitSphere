@@ -1020,7 +1020,7 @@
 | 184 | [Stéphane Konan](https://github.com/stephanekonan) <sub>&#64;stephanekonan</sub> | **148** | 120 | 21 | 0 | 0 |
 | 185 | [Zakaria Dev](https://github.com/ZakariaDev000) <sub>&#64;ZakariaDev000</sub> | **148** | 91 | 0 | 0 | 0 |
 | 186 | [KARAMOKO Deto Léandre](https://github.com/LendroDuCode) <sub>&#64;LendroDuCode</sub> | **146** | 146 | 0 | 0 | 0 |
-| 187 | [Elsa Zougouri](https://github.com/Elsa224) <sub>&#64;Elsa224</sub> | **146** | 6 | 130 | 0 | 0 |
+| 187 | [Elsa Zougouri](https://github.com/Elsa224) <sub>&#64;Elsa224</sub> | **145** | 6 | 130 | 0 | 0 |
 | 188 | [GNAGNAN Jean Chrysostome](https://github.com/Chrysostomedev) <sub>&#64;Chrysostomedev</sub> | **144** | 112 | 4 | 1 | 0 |
 | 189 | [TRE BI Armand Davy](https://github.com/trebi7) <sub>&#64;trebi7</sub> | **142** | 127 | 0 | 0 | 0 |
 | 190 | [Alex Hunter](https://github.com/alexmardocheehunter) <sub>&#64;alexmardocheehunter</sub> | **141** | 118 | 5 | 0 | 0 |
@@ -1837,27 +1837,27 @@
 | 977 | [Moussa Fofana](https://github.com/Muss147) <sub>&#64;Muss147</sub> | **3** | 1 | 0 | 0 | 0 |
 | 978 | [Junias Onesime Ekissi](https://github.com/JuniasOnesime) <sub>&#64;JuniasOnesime</sub> | **3** | 1 | 0 | 0 | 0 |
 | 979 | [NerijaKONAN07](https://github.com/konannerijaemmanuel-a11y) <sub>&#64;konannerijaemmanuel-a11y</sub> | **3** | 1 | 0 | 0 | 0 |
-| 980 | [TOUNGBO Neminty N. Wassoma Arséne](https://github.com/TOUNGBo-Neminty-N-wassoma-Arsene) <sub>&#64;TOUNGBo-Neminty-N-wassoma-Arsene</sub> | **3** | 1 | 0 | 0 | 0 |
-| 981 | [Gabeta Soro](https://github.com/gabeta) <sub>&#64;gabeta</sub> | **3** | 0 | 0 | 0 | 0 |
-| 982 | [Jean Luc GAMAN](https://github.com/jgaman) <sub>&#64;jgaman</sub> | **3** | 0 | 0 | 0 | 0 |
-| 983 | [Moussa Doumbia](https://github.com/moussaDoumbia9219) <sub>&#64;moussaDoumbia9219</sub> | **3** | 0 | 0 | 0 | 0 |
-| 984 | [Uyanwune Chekwube](https://github.com/Xxerxize) <sub>&#64;Xxerxize</sub> | **3** | 0 | 0 | 0 | 0 |
-| 985 | [MOROKO JEAN-ROMARIC](https://github.com/JMOROKO) <sub>&#64;JMOROKO</sub> | **3** | 0 | 0 | 0 | 0 |
-| 986 | [Abdoul Ouakil Kanazoe](https://github.com/aliensmart) <sub>&#64;aliensmart</sub> | **3** | 0 | 0 | 0 | 0 |
-| 987 | [Sangan Guillaume](https://github.com/Attito-guilome) <sub>&#64;Attito-guilome</sub> | **3** | 0 | 0 | 0 | 0 |
-| 988 | [MrFaycal](https://github.com/Batigma) <sub>&#64;Batigma</sub> | **3** | 0 | 0 | 0 | 0 |
-| 989 | [kalodu](https://github.com/kalodu) <sub>&#64;kalodu</sub> | **3** | 0 | 0 | 0 | 0 |
-| 990 | [mstudio-vc](https://github.com/mstudio-vc) <sub>&#64;mstudio-vc</sub> | **3** | 0 | 0 | 0 | 0 |
-| 991 | [THOMAS ANDREW JAMES JOHN](https://github.com/066John) <sub>&#64;066John</sub> | **3** | 0 | 1 | 0 | 0 |
-| 992 | [Saveurs Gourmandises](https://github.com/anaismonet766-hub) <sub>&#64;anaismonet766-hub</sub> | **3** | 0 | 0 | 0 | 0 |
-| 993 | [N&#39;GORAN ANGENOR](https://github.com/ANGE-SERVICES) <sub>&#64;ANGE-SERVICES</sub> | **3** | 0 | 0 | 0 | 0 |
-| 994 | [IDRIX 🧑🏾💻](https://github.com/IDRIX-01) <sub>&#64;IDRIX-01</sub> | **3** | 0 | 0 | 0 | 0 |
-| 995 | [N&#39;GUESSAN VANCENTES SAINT SAUVEUR](https://github.com/KINGLEXUS07) <sub>&#64;KINGLEXUS07</sub> | **3** | 0 | 0 | 0 | 0 |
-| 996 | [ADJOUMANI](https://github.com/KOUADIODANIEL) <sub>&#64;KOUADIODANIEL</sub> | **3** | 0 | 0 | 0 | 0 |
-| 997 | [mks-soft-technologies](https://github.com/mks-soft-technologies) <sub>&#64;mks-soft-technologies</sub> | **3** | 0 | 0 | 0 | 0 |
-| 998 | [Mage](https://github.com/Eliemetch) <sub>&#64;Eliemetch</sub> | **2** | 2 | 0 | 0 | 0 |
-| 999 | [DK-codeur](https://github.com/DK-codeur) <sub>&#64;DK-codeur</sub> | **2** | 2 | 0 | 0 | 0 |
-| 1000 | [Banse Bruno](https://github.com/br3n9) <sub>&#64;br3n9</sub> | **2** | 2 | 0 | 0 | 0 |
+| 980 | [METHODE A.](https://github.com/methodeprog) <sub>&#64;methodeprog</sub> | **3** | 1 | 0 | 0 | 0 |
+| 981 | [TOUNGBO Neminty N. Wassoma Arséne](https://github.com/TOUNGBo-Neminty-N-wassoma-Arsene) <sub>&#64;TOUNGBo-Neminty-N-wassoma-Arsene</sub> | **3** | 1 | 0 | 0 | 0 |
+| 982 | [Gabeta Soro](https://github.com/gabeta) <sub>&#64;gabeta</sub> | **3** | 0 | 0 | 0 | 0 |
+| 983 | [Jean Luc GAMAN](https://github.com/jgaman) <sub>&#64;jgaman</sub> | **3** | 0 | 0 | 0 | 0 |
+| 984 | [Moussa Doumbia](https://github.com/moussaDoumbia9219) <sub>&#64;moussaDoumbia9219</sub> | **3** | 0 | 0 | 0 | 0 |
+| 985 | [Uyanwune Chekwube](https://github.com/Xxerxize) <sub>&#64;Xxerxize</sub> | **3** | 0 | 0 | 0 | 0 |
+| 986 | [MOROKO JEAN-ROMARIC](https://github.com/JMOROKO) <sub>&#64;JMOROKO</sub> | **3** | 0 | 0 | 0 | 0 |
+| 987 | [Abdoul Ouakil Kanazoe](https://github.com/aliensmart) <sub>&#64;aliensmart</sub> | **3** | 0 | 0 | 0 | 0 |
+| 988 | [Sangan Guillaume](https://github.com/Attito-guilome) <sub>&#64;Attito-guilome</sub> | **3** | 0 | 0 | 0 | 0 |
+| 989 | [MrFaycal](https://github.com/Batigma) <sub>&#64;Batigma</sub> | **3** | 0 | 0 | 0 | 0 |
+| 990 | [kalodu](https://github.com/kalodu) <sub>&#64;kalodu</sub> | **3** | 0 | 0 | 0 | 0 |
+| 991 | [mstudio-vc](https://github.com/mstudio-vc) <sub>&#64;mstudio-vc</sub> | **3** | 0 | 0 | 0 | 0 |
+| 992 | [THOMAS ANDREW JAMES JOHN](https://github.com/066John) <sub>&#64;066John</sub> | **3** | 0 | 1 | 0 | 0 |
+| 993 | [Saveurs Gourmandises](https://github.com/anaismonet766-hub) <sub>&#64;anaismonet766-hub</sub> | **3** | 0 | 0 | 0 | 0 |
+| 994 | [N&#39;GORAN ANGENOR](https://github.com/ANGE-SERVICES) <sub>&#64;ANGE-SERVICES</sub> | **3** | 0 | 0 | 0 | 0 |
+| 995 | [IDRIX 🧑🏾💻](https://github.com/IDRIX-01) <sub>&#64;IDRIX-01</sub> | **3** | 0 | 0 | 0 | 0 |
+| 996 | [N&#39;GUESSAN VANCENTES SAINT SAUVEUR](https://github.com/KINGLEXUS07) <sub>&#64;KINGLEXUS07</sub> | **3** | 0 | 0 | 0 | 0 |
+| 997 | [ADJOUMANI](https://github.com/KOUADIODANIEL) <sub>&#64;KOUADIODANIEL</sub> | **3** | 0 | 0 | 0 | 0 |
+| 998 | [mks-soft-technologies](https://github.com/mks-soft-technologies) <sub>&#64;mks-soft-technologies</sub> | **3** | 0 | 0 | 0 | 0 |
+| 999 | [Mage](https://github.com/Eliemetch) <sub>&#64;Eliemetch</sub> | **2** | 2 | 0 | 0 | 0 |
+| 1000 | [DK-codeur](https://github.com/DK-codeur) <sub>&#64;DK-codeur</sub> | **2** | 2 | 0 | 0 | 0 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,489 of 1,707 discovered developers (218 awaiting measurement).
+- **Measured:** 1,490 of 1,707 discovered developers (217 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 30 Dec 2026.

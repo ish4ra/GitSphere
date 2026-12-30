@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sehmaluva"><b>Malvin T. Machingura</b></a><br><sub>&#64;sehmaluva · 1,296 followers</sub></td>
+<td><a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sehmaluva"><b>Malvin T. Machingura</b></a><br><sub>&#64;sehmaluva · 1,295 followers</sub></td>
 <td align="right"><b>919</b></td>
 <td align="right">568</td>
 <td align="right">96</td>
@@ -934,11 +934,11 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Panashe Arthur Mhonde](https://github.com/PhaseOfficial) <sub>&#64;PhaseOfficial</sub> | **335** | 280 | 0 | 0 | 1 |
-| 102 | [Tanaka Mambinge](https://github.com/tanaka-mambinge) <sub>&#64;tanaka-mambinge</sub> | **333** | 319 | 0 | 0 | 0 |
-| 103 | [Josphat Ndhlovu](https://github.com/eisax) <sub>&#64;eisax</sub> | **331** | 259 | 4 | 0 | 0 |
-| 104 | [Samuel Jarai](https://github.com/jaggerjack61) <sub>&#64;jaggerjack61</sub> | **329** | 306 | 1 | 0 | 0 |
-| 105 | [Tatenda Karl Muzunze](https://github.com/karlo990) <sub>&#64;karlo990</sub> | **326** | 255 | 57 | 0 | 0 |
+| 101 | [Tanaka Mambinge](https://github.com/tanaka-mambinge) <sub>&#64;tanaka-mambinge</sub> | **333** | 319 | 0 | 0 | 0 |
+| 102 | [Josphat Ndhlovu](https://github.com/eisax) <sub>&#64;eisax</sub> | **331** | 259 | 4 | 0 | 0 |
+| 103 | [Samuel Jarai](https://github.com/jaggerjack61) <sub>&#64;jaggerjack61</sub> | **329** | 306 | 1 | 0 | 0 |
+| 104 | [Tatenda Karl Muzunze](https://github.com/karlo990) <sub>&#64;karlo990</sub> | **326** | 255 | 57 | 0 | 0 |
+| 105 | [Panashe Arthur Mhonde](https://github.com/PhaseOfficial) <sub>&#64;PhaseOfficial</sub> | **325** | 271 | 0 | 0 | 1 |
 | 106 | [Faison Robert](https://github.com/Faison2) <sub>&#64;Faison2</sub> | **323** | 304 | 0 | 0 | 0 |
 | 107 | [Delane Nyaruni](https://github.com/delane-nyaruni) <sub>&#64;delane-nyaruni</sub> | **321** | 315 | 0 | 0 | 0 |
 | 108 | [Dilan-Tadiwa-Inno-Junior-Manyenya](https://github.com/DilanTadiwaManyenya) <sub>&#64;DilanTadiwaManyenya</sub> | **317** | 293 | 1 | 0 | 0 |
@@ -1454,14 +1454,14 @@
 | 602 | [Vuyisile Ndlovu](https://github.com/terrameijar) <sub>&#64;terrameijar</sub> | **32** | 30 | 2 | 0 | 0 |
 | 603 | [Sean Kevin Coutinho](https://github.com/seancoutinho) <sub>&#64;seancoutinho</sub> | **32** | 27 | 2 | 0 | 0 |
 | 604 | [Venon Takunda Nyadombo](https://github.com/venontn) <sub>&#64;venontn</sub> | **32** | 26 | 0 | 0 | 0 |
-| 605 | [Commence Goredema](https://github.com/Commenceg6) <sub>&#64;Commenceg6</sub> | **32** | 25 | 0 | 0 | 0 |
-| 606 | [Munashe Machakwa](https://github.com/munashemachakwa741) <sub>&#64;munashemachakwa741</sub> | **32** | 21 | 3 | 0 | 0 |
-| 607 | [malconsimbi](https://github.com/malconsimbi) <sub>&#64;malconsimbi</sub> | **32** | 19 | 3 | 0 | 0 |
-| 608 | [itaivincent](https://github.com/itaivincent) <sub>&#64;itaivincent</sub> | **31** | 31 | 0 | 0 | 0 |
-| 609 | [mist&#95;coat](https://github.com/couragemhute) <sub>&#64;couragemhute</sub> | **31** | 31 | 0 | 0 | 0 |
-| 610 | [Rivaldo marere](https://github.com/Rivzmarere) <sub>&#64;Rivzmarere</sub> | **31** | 31 | 0 | 0 | 0 |
-| 611 | [Donald Madangure](https://github.com/donald-madangure) <sub>&#64;donald-madangure</sub> | **31** | 28 | 0 | 0 | 0 |
-| 612 | [Marshall Nyasha Chikari](https://github.com/gitnyasha) <sub>&#64;gitnyasha</sub> | **31** | 25 | 1 | 1 | 1 |
+| 605 | [Marshall Nyasha Chikari](https://github.com/gitnyasha) <sub>&#64;gitnyasha</sub> | **32** | 25 | 1 | 1 | 1 |
+| 606 | [Commence Goredema](https://github.com/Commenceg6) <sub>&#64;Commenceg6</sub> | **32** | 25 | 0 | 0 | 0 |
+| 607 | [Munashe Machakwa](https://github.com/munashemachakwa741) <sub>&#64;munashemachakwa741</sub> | **32** | 21 | 3 | 0 | 0 |
+| 608 | [malconsimbi](https://github.com/malconsimbi) <sub>&#64;malconsimbi</sub> | **32** | 19 | 3 | 0 | 0 |
+| 609 | [itaivincent](https://github.com/itaivincent) <sub>&#64;itaivincent</sub> | **31** | 31 | 0 | 0 | 0 |
+| 610 | [mist&#95;coat](https://github.com/couragemhute) <sub>&#64;couragemhute</sub> | **31** | 31 | 0 | 0 | 0 |
+| 611 | [Rivaldo marere](https://github.com/Rivzmarere) <sub>&#64;Rivzmarere</sub> | **31** | 31 | 0 | 0 | 0 |
+| 612 | [Donald Madangure](https://github.com/donald-madangure) <sub>&#64;donald-madangure</sub> | **31** | 28 | 0 | 0 | 0 |
 | 613 | [Philani Dlamini](https://github.com/Killjoy99) <sub>&#64;Killjoy99</sub> | **31** | 24 | 0 | 0 | 0 |
 | 614 | [Fraud47](https://github.com/fraud47) <sub>&#64;fraud47</sub> | **31** | 23 | 0 | 0 | 0 |
 | 615 | [Victor Masoke](https://github.com/VictorMasoke) <sub>&#64;VictorMasoke</sub> | **31** | 22 | 0 | 0 | 0 |

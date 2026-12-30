@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/tsyganovvv"><img src="https://avatars.githubusercontent.com/u/153202831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsyganovvv"><b>Vladimir Tsyganov</b></a><br><sub>&#64;tsyganovvv</sub></td>
-<td align="right"><b>1,513</b></td>
+<td align="right"><b>1,511</b></td>
 <td align="right">19</td>
 <td><sub>Krasnoyarsk</sub></td>
 </tr>
@@ -208,14 +208,14 @@
 <td align="right">27</td>
 <td><a href="https://github.com/T8RIN"><img src="https://avatars.githubusercontent.com/u/52178347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T8RIN"><b>Malik Mukhametzyanov</b></a><br><sub>&#64;T8RIN</sub></td>
 <td align="right"><b>1,234</b></td>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><sub>Russia, Kazan</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Sega757"><img src="https://avatars.githubusercontent.com/u/110115549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sega757"><b>Sega</b></a><br><sub>&#64;Sega757</sub></td>
-<td align="right"><b>1,233</b></td>
-<td align="right">31</td>
+<td align="right"><b>1,234</b></td>
+<td align="right">33</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/GlitchFisher"><img src="https://avatars.githubusercontent.com/u/136115919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GlitchFisher"><b>Bogdan Klimov</b></a><br><sub>&#64;GlitchFisher</sub></td>
-<td align="right"><b>1,164</b></td>
+<td align="right"><b>1,163</b></td>
 <td align="right">5</td>
 <td><sub>St. Petersburg</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/RomanK2311"><img src="https://avatars.githubusercontent.com/u/134511491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomanK2311"><b>Roman Kunshin</b></a><br><sub>&#64;RomanK2311</sub></td>
-<td align="right"><b>1,091</b></td>
+<td align="right"><b>1,089</b></td>
 <td align="right">3,034</td>
 <td><sub>Russian Federation, Republic of Udmurtia</sub></td>
 </tr>
@@ -277,14 +277,14 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/AlariCode"><img src="https://avatars.githubusercontent.com/u/2528600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlariCode"><b>Anton Larichev</b></a><br><sub>&#64;AlariCode</sub></td>
-<td align="right"><b>884</b></td>
+<td align="right"><b>885</b></td>
 <td align="right">88</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/1t1sCooL"><img src="https://avatars.githubusercontent.com/u/137305666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1t1sCooL"><b>Mikhail Alabugin</b></a><br><sub>&#64;1t1sCooL</sub></td>
-<td align="right"><b>883</b></td>
+<td align="right"><b>881</b></td>
 <td align="right">180</td>
 <td><sub>Moscow</sub></td>
 </tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/klen"><img src="https://avatars.githubusercontent.com/u/90699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klen"><b>Kirill Klenov</b></a><br><sub>&#64;klen</sub></td>
 <td align="right"><b>803</b></td>
-<td align="right">144</td>
+<td align="right">145</td>
 <td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
@@ -1132,12 +1132,12 @@
 | 490 | [andrey pechorin](https://github.com/pechorin) <sub>&#64;pechorin</sub> | **128** | 22 | <sub>Moscow, Russia</sub> |
 | 491 | [Andrey Zimovnov](https://github.com/ZEMUSHKA) <sub>&#64;ZEMUSHKA</sub> | **128** | 14 | <sub>Moscow, Russia</sub> |
 | 492 | [Alexey Melnichuk](https://github.com/moteus) <sub>&#64;moteus</sub> | **127** | 150 | <sub>Russia, Moscow</sub> |
-| 493 | [Bulanov Konstantin](https://github.com/leech001) <sub>&#64;leech001</sub> | **127** | 35 | <sub>Moscow</sub> |
-| 494 | [Sergey Dryabzhinsky](https://github.com/sergey-dryabzhinsky) <sub>&#64;sergey-dryabzhinsky</sub> | **127** | 30 | <sub>Zelenograd, Moscow, Russian Fed…</sub> |
-| 495 | [Alex Egony](https://github.com/egony) <sub>&#64;egony</sub> | **127** | 16 | <sub>Saint-Petersburg, Russia</sub> |
-| 496 | [Fedor Vlasov](https://github.com/thest1) <sub>&#64;thest1</sub> | **127** | 6 | <sub>Perm, Russia</sub> |
-| 497 | [Stop War in Ukraine](https://github.com/StopWarInUkraineInstantly) <sub>&#64;StopWarInUkraineInstantly</sub> | **127** | 4 | <sub>Russia</sub> |
-| 498 | [Leeksov](https://github.com/Leeksov) <sub>&#64;Leeksov</sub> | **126** | 78 | <sub>Moscow</sub> |
+| 493 | [Leeksov](https://github.com/Leeksov) <sub>&#64;Leeksov</sub> | **127** | 78 | <sub>Moscow</sub> |
+| 494 | [Bulanov Konstantin](https://github.com/leech001) <sub>&#64;leech001</sub> | **127** | 35 | <sub>Moscow</sub> |
+| 495 | [Sergey Dryabzhinsky](https://github.com/sergey-dryabzhinsky) <sub>&#64;sergey-dryabzhinsky</sub> | **127** | 30 | <sub>Zelenograd, Moscow, Russian Fed…</sub> |
+| 496 | [Alex Egony](https://github.com/egony) <sub>&#64;egony</sub> | **127** | 16 | <sub>Saint-Petersburg, Russia</sub> |
+| 497 | [Fedor Vlasov](https://github.com/thest1) <sub>&#64;thest1</sub> | **127** | 6 | <sub>Perm, Russia</sub> |
+| 498 | [Stop War in Ukraine](https://github.com/StopWarInUkraineInstantly) <sub>&#64;StopWarInUkraineInstantly</sub> | **127** | 4 | <sub>Russia</sub> |
 | 499 | [asahiocean](https://github.com/asahiocean) <sub>&#64;asahiocean</sub> | **126** | 0 | <sub>Russia</sub> |
 | 500 | [Vladimir Mikhailov](https://github.com/BeYkeRYkt) <sub>&#64;BeYkeRYkt</sub> | **125** | 175 | <sub>Russian Federation, Yakutsk</sub> |
 

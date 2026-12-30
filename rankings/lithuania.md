@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Decodo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Decodo/Decodo"><b>Decodo/Decodo</b></a><br><sub>HTTP(S)/SOCKS5 rotating residential proxies - code examples &amp; general information.</sub></td>
-<td align="right"><b>1,281</b></td>
+<td align="right"><b>1,282</b></td>
 <td align="right">60</td>
 <td>Java</td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/ToyPathTracer"><b>aras-p/ToyPathTracer</b></a><br><sub>Toy path tracer for my own learning purposes (CPU/GPU, C++/C#, Win/Mac/Wasm, DX11/Metal, also Unity)</sub></td>
-<td align="right"><b>1,116</b></td>
+<td align="right"><b>1,117</b></td>
 <td align="right">112</td>
 <td>C++</td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/razzmatazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razzmatazz/csharp-language-server"><b>razzmatazz/csharp-language-server</b></a><br><sub>Roslyn-based LSP server for C#</sub></td>
-<td align="right"><b>1,033</b></td>
+<td align="right"><b>1,036</b></td>
 <td align="right">78</td>
 <td>F#</td>
 </tr>

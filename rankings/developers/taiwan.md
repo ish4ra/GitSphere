@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/CurtisChou-51"><img src="https://avatars.githubusercontent.com/u/71554373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CurtisChou-51"><b>Curtis</b></a><br><sub>&#64;CurtisChou-51</sub></td>
-<td align="right"><b>1,157</b></td>
+<td align="right"><b>1,156</b></td>
 <td align="right">22</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/KohakuBlueleaf"><img src="https://avatars.githubusercontent.com/u/59680068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KohakuBlueleaf"><b>Kohaku-Blueleaf</b></a><br><sub>&#64;KohakuBlueleaf</sub></td>
 <td align="right"><b>1,099</b></td>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><sub>Hsinchu, Taiwan</sub></td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/qazbnm456"><img src="https://avatars.githubusercontent.com/u/6451933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qazbnm456"><b>Syue Siang Su</b></a><br><sub>&#64;qazbnm456</sub></td>
-<td align="right"><b>1,088</b></td>
+<td align="right"><b>1,087</b></td>
 <td align="right">142</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/strategist922"><img src="https://avatars.githubusercontent.com/u/2128570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strategist922"><b>James Chang</b></a><br><sub>&#64;strategist922</sub></td>
-<td align="right"><b>917</b></td>
-<td align="right">9,369</td>
+<td align="right"><b>921</b></td>
+<td align="right">9,370</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

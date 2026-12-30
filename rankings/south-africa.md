@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/NetherSX2-classic"><b>Trixarian/NetherSX2-classic</b></a><br><sub>Continuation of NetherSX2 based on AetherSX2 3668</sub></td>
-<td align="right"><b>1,276</b></td>
+<td align="right"><b>1,277</b></td>
 <td align="right">44</td>
 <td>HTML</td>
 </tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/AlexvZyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexvZyl/nordic.nvim"><b>AlexvZyl/nordic.nvim</b></a><br><sub>🌒 Nord for Neovim, but warmer and darker. Supports a variety of plugins and other platforms.</sub></td>
 <td align="right"><b>1,085</b></td>
-<td align="right">72</td>
+<td align="right">71</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/JichangTuijian"><b>limbopro/JichangTuijian</b></a><br><sub>毒奶博主日常自用机场推荐—— 150GB / 14元/月起，VLESS、AnyTLS 协议。Google、油管、Ins、X、电报日常流畅使用；ChatGPT 等 AI 工具尽力支持；Netflix 等主流媒体视节点情况支持区域解锁（会员需…</sub></td>
-<td align="right"><b>1,051</b></td>
+<td align="right"><b>1,066</b></td>
 <td align="right">20</td>
 <td>—</td>
 </tr>

@@ -1120,8 +1120,8 @@
 | 276 | [Svetuskin Victor](https://github.com/vicsvetdev) <sub>&#64;vicsvetdev</sub> | **120** | 92 | 22 | 0 | 1 |
 | 277 | [Dmitrii Cadea](https://github.com/dcadea) <sub>&#64;dcadea</sub> | **120** | 85 | 27 | 6 | 0 |
 | 278 | [Yannis Mamaevsky](https://github.com/AdolfFosfor) <sub>&#64;AdolfFosfor</sub> | **119** | 118 | 0 | 0 | 0 |
-| 279 | [Jon](https://github.com/gurulea93) <sub>&#64;gurulea93</sub> | **117** | 113 | 0 | 0 | 1 |
-| 280 | [wrallin](https://github.com/wrallin) <sub>&#64;wrallin</sub> | **117** | 83 | 25 | 0 | 1 |
+| 279 | [wrallin](https://github.com/wrallin) <sub>&#64;wrallin</sub> | **119** | 83 | 27 | 0 | 1 |
+| 280 | [Jon](https://github.com/gurulea93) <sub>&#64;gurulea93</sub> | **117** | 113 | 0 | 0 | 1 |
 | 281 | [Liviu Cernei](https://github.com/LCernei) <sub>&#64;LCernei</sub> | **115** | 104 | 7 | 1 | 0 |
 | 282 | [Bantis Petru](https://github.com/pblaravel) <sub>&#64;pblaravel</sub> | **115** | 63 | 38 | 0 | 0 |
 | 283 | [Hikaru](https://github.com/Frade11) <sub>&#64;Frade11</sub> | **114** | 102 | 1 | 0 | 0 |
@@ -1269,10 +1269,10 @@
 | 425 | [Nicu Barbaros](https://github.com/nicubarbaros) <sub>&#64;nicubarbaros</sub> | **54** | 35 | 17 | 0 | 0 |
 | 426 | [Andrei Tambur](https://github.com/andreytambur) <sub>&#64;andreytambur</sub> | **53** | 47 | 1 | 0 | 0 |
 | 427 | [Ilia](https://github.com/ilianskis) <sub>&#64;ilianskis</sub> | **53** | 32 | 9 | 0 | 0 |
-| 428 | [mike](https://github.com/mklozinski) <sub>&#64;mklozinski</sub> | **52** | 46 | 2 | 0 | 0 |
-| 429 | [Andrei Ivascu](https://github.com/aivascu) <sub>&#64;aivascu</sub> | **52** | 25 | 19 | 8 | 0 |
-| 430 | [Victor Stanchevici](https://github.com/vstanchevici) <sub>&#64;vstanchevici</sub> | **51** | 49 | 0 | 0 | 0 |
-| 431 | [1mpalo](https://github.com/1mpalo) <sub>&#64;1mpalo</sub> | **51** | 47 | 2 | 0 | 0 |
+| 428 | [1mpalo](https://github.com/1mpalo) <sub>&#64;1mpalo</sub> | **52** | 47 | 3 | 0 | 0 |
+| 429 | [mike](https://github.com/mklozinski) <sub>&#64;mklozinski</sub> | **52** | 46 | 2 | 0 | 0 |
+| 430 | [Andrei Ivascu](https://github.com/aivascu) <sub>&#64;aivascu</sub> | **52** | 25 | 19 | 8 | 0 |
+| 431 | [Victor Stanchevici](https://github.com/vstanchevici) <sub>&#64;vstanchevici</sub> | **51** | 49 | 0 | 0 | 0 |
 | 432 | [Vladyslav Katrych](https://github.com/SunKat1) <sub>&#64;SunKat1</sub> | **51** | 47 | 0 | 0 | 0 |
 | 433 | [Maxim Minencov](https://github.com/maximminencov) <sub>&#64;maximminencov</sub> | **51** | 44 | 0 | 0 | 0 |
 | 434 | [Tudor Bozu](https://github.com/TudorBozu) <sub>&#64;TudorBozu</sub> | **51** | 30 | 17 | 0 | 0 |
@@ -1493,19 +1493,19 @@
 | 641 | [Taimoor Farras](https://github.com/tfarras) <sub>&#64;tfarras</sub> | **18** | 15 | 0 | 0 | 0 |
 | 642 | [Daniil](https://github.com/kimateru) <sub>&#64;kimateru</sub> | **18** | 14 | 0 | 0 | 0 |
 | 643 | [Leny1050](https://github.com/Leny1050) <sub>&#64;Leny1050</sub> | **18** | 13 | 0 | 0 | 0 |
-| 644 | [Vitaly](https://github.com/vitalik33-tir) <sub>&#64;vitalik33-tir</sub> | **18** | 13 | 1 | 0 | 0 |
-| 645 | [Samuleac Vlada](https://github.com/SamuleacVlada) <sub>&#64;SamuleacVlada</sub> | **18** | 8 | 0 | 0 | 0 |
-| 646 | [Oni&#95;DOS](https://github.com/Oni-DOS) <sub>&#64;Oni-DOS</sub> | **18** | 3 | 8 | 0 | 0 |
-| 647 | [Vladimir Sadicov](https://github.com/sadikoff) <sub>&#64;sadikoff</sub> | **17** | 17 | 0 | 0 | 0 |
-| 648 | [NettyW](https://github.com/NettyW) <sub>&#64;NettyW</sub> | **17** | 17 | 0 | 0 | 0 |
-| 649 | [Golovco Ion](https://github.com/ion-golovco) <sub>&#64;ion-golovco</sub> | **17** | 16 | 0 | 0 | 0 |
-| 650 | [Eduard Climov](https://github.com/eclimov) <sub>&#64;eclimov</sub> | **17** | 16 | 0 | 0 | 0 |
-| 651 | [Gaby](https://github.com/5anji) <sub>&#64;5anji</sub> | **17** | 16 | 0 | 0 | 0 |
-| 652 | [Istrate Nicolae](https://github.com/nakatsuki) <sub>&#64;nakatsuki</sub> | **17** | 16 | 0 | 0 | 0 |
-| 653 | [Ion Cristea](https://github.com/CristeaIon) <sub>&#64;CristeaIon</sub> | **17** | 13 | 1 | 0 | 0 |
-| 654 | [Max](https://github.com/maxmasner) <sub>&#64;maxmasner</sub> | **17** | 13 | 2 | 0 | 0 |
-| 655 | [Maxim Bondarenco](https://github.com/grandleemon) <sub>&#64;grandleemon</sub> | **17** | 12 | 3 | 0 | 0 |
-| 656 | [D4 Games](https://github.com/D4Games) <sub>&#64;D4Games</sub> | **17** | 12 | 0 | 0 | 0 |
+| 644 | [Samuleac Vlada](https://github.com/SamuleacVlada) <sub>&#64;SamuleacVlada</sub> | **18** | 8 | 0 | 0 | 0 |
+| 645 | [Oni&#95;DOS](https://github.com/Oni-DOS) <sub>&#64;Oni-DOS</sub> | **18** | 3 | 8 | 0 | 0 |
+| 646 | [Vladimir Sadicov](https://github.com/sadikoff) <sub>&#64;sadikoff</sub> | **17** | 17 | 0 | 0 | 0 |
+| 647 | [NettyW](https://github.com/NettyW) <sub>&#64;NettyW</sub> | **17** | 17 | 0 | 0 | 0 |
+| 648 | [Golovco Ion](https://github.com/ion-golovco) <sub>&#64;ion-golovco</sub> | **17** | 16 | 0 | 0 | 0 |
+| 649 | [Eduard Climov](https://github.com/eclimov) <sub>&#64;eclimov</sub> | **17** | 16 | 0 | 0 | 0 |
+| 650 | [Gaby](https://github.com/5anji) <sub>&#64;5anji</sub> | **17** | 16 | 0 | 0 | 0 |
+| 651 | [Istrate Nicolae](https://github.com/nakatsuki) <sub>&#64;nakatsuki</sub> | **17** | 16 | 0 | 0 | 0 |
+| 652 | [Ion Cristea](https://github.com/CristeaIon) <sub>&#64;CristeaIon</sub> | **17** | 13 | 1 | 0 | 0 |
+| 653 | [Max](https://github.com/maxmasner) <sub>&#64;maxmasner</sub> | **17** | 13 | 2 | 0 | 0 |
+| 654 | [Maxim Bondarenco](https://github.com/grandleemon) <sub>&#64;grandleemon</sub> | **17** | 12 | 3 | 0 | 0 |
+| 655 | [D4 Games](https://github.com/D4Games) <sub>&#64;D4Games</sub> | **17** | 12 | 0 | 0 | 0 |
+| 656 | [Vitaly](https://github.com/vitalik33-tir) <sub>&#64;vitalik33-tir</sub> | **17** | 12 | 1 | 0 | 0 |
 | 657 | [Andrei Rudenko](https://github.com/AndreiRudenko) <sub>&#64;AndreiRudenko</sub> | **17** | 6 | 6 | 0 | 0 |
 | 658 | [Veaceslav Gaidarji](https://github.com/vgaidarji) <sub>&#64;vgaidarji</sub> | **17** | 5 | 4 | 0 | 3 |
 | 659 | [Cristian Cemîrtan](https://github.com/cemti) <sub>&#64;cemti</sub> | **16** | 15 | 0 | 0 | 0 |

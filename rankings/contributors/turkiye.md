@@ -162,9 +162,9 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Taiizor"><img src="https://avatars.githubusercontent.com/u/41683699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taiizor"><b>Taiizor</b></a><br><sub>&#64;Taiizor · 340 followers</sub></td>
-<td align="right"><b>6,987</b></td>
-<td align="right">6,362</td>
-<td align="right">50</td>
+<td align="right"><b>6,996</b></td>
+<td align="right">6,374</td>
+<td align="right">51</td>
 <td align="right">358</td>
 <td align="right">178</td>
 </tr>
@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/bahattinyunus"><img src="https://avatars.githubusercontent.com/u/83650878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahattinyunus"><b>Bahattin Yunus ÇETİN</b></a><br><sub>&#64;bahattinyunus · 10,079 followers</sub></td>
+<td><a href="https://github.com/bahattinyunus"><img src="https://avatars.githubusercontent.com/u/83650878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahattinyunus"><b>Bahattin Yunus ÇETİN</b></a><br><sub>&#64;bahattinyunus · 10,080 followers</sub></td>
 <td align="right"><b>6,063</b></td>
 <td align="right">5,942</td>
 <td align="right">19</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/necatiozmen"><img src="https://avatars.githubusercontent.com/u/18739364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/necatiozmen"><b>Necati Özmen</b></a><br><sub>&#64;necatiozmen · 1,394 followers</sub></td>
+<td><a href="https://github.com/necatiozmen"><img src="https://avatars.githubusercontent.com/u/18739364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/necatiozmen"><b>Necati Özmen</b></a><br><sub>&#64;necatiozmen · 1,395 followers</sub></td>
 <td align="right"><b>2,102</b></td>
 <td align="right">1,989</td>
 <td align="right">87</td>
@@ -960,8 +960,8 @@
 | 124 | [Ensar](https://github.com/Enard52) <sub>&#64;Enard52</sub> | **1,414** | 748 | 358 | 17 | 191 |
 | 125 | [Hasan Turken](https://github.com/turkenh) <sub>&#64;turkenh</sub> | **1,388** | 962 | 407 | 13 | 2 |
 | 126 | [Siyabend Ürün](https://github.com/urunsiyabend) <sub>&#64;urunsiyabend</sub> | **1,359** | 1,234 | 55 | 0 | 46 |
-| 127 | [MOPARA PAIR AYAT](https://github.com/Moparapairayat) <sub>&#64;Moparapairayat</sub> | **1,340** | 1,284 | 14 | 0 | 1 |
-| 128 | [Mert Gör 🇹🇷🦋☝](https://github.com/hwpplayer1) <sub>&#64;hwpplayer1</sub> | **1,334** | 825 | 8 | 1 | 17 |
+| 127 | [Mert Gör 🇹🇷🦋☝](https://github.com/hwpplayer1) <sub>&#64;hwpplayer1</sub> | **1,350** | 869 | 9 | 1 | 18 |
+| 128 | [MOPARA PAIR AYAT](https://github.com/Moparapairayat) <sub>&#64;Moparapairayat</sub> | **1,340** | 1,284 | 14 | 0 | 1 |
 | 129 | [Luvie](https://github.com/flaouve) <sub>&#64;flaouve</sub> | **1,310** | 1,258 | 9 | 0 | 1 |
 | 130 | [Emre YILMAZ](https://github.com/delirehberi) <sub>&#64;delirehberi</sub> | **1,306** | 1,175 | 58 | 2 | 58 |
 | 131 | [Aral](https://github.com/aspctt) <sub>&#64;aspctt</sub> | **1,288** | 1,211 | 33 | 0 | 3 |

@@ -460,14 +460,14 @@
 <td align="right">63</td>
 <td><img src="https://github.com/ossamamehmood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ossamamehmood/Hacktoberfest"><b>ossamamehmood/Hacktoberfest</b></a><br><sub>Hacktoberfest OPEN FIRST Pull Request 🎉</sub></td>
 <td align="right"><b>1,342</b></td>
-<td align="right">4,934</td>
+<td align="right">4,936</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/meerilahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meerilahi/Books-Collection"><b>meerilahi/Books-Collection</b></a><br><sub>This repository contains a collection of books I have downloaded related to &#42;&#42;Mathematics&#42;&#42;, &#42;&#42;Artificial Intelligence…</sub></td>
-<td align="right"><b>1,304</b></td>
-<td align="right">429</td>
+<td align="right"><b>1,333</b></td>
+<td align="right">434</td>
 <td>—</td>
 </tr>
 <tr>
@@ -487,42 +487,42 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/hash3liZer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hash3liZer/WiFiBroot"><b>hash3liZer/WiFiBroot</b></a><br><sub>A Wireless (WPA/WPA2) Pentest/Cracking tool. Captures &amp; Crack 4-way handshake and PMKID key. Also, supports a deauthent…</sub></td>
-<td align="right"><b>1,144</b></td>
-<td align="right">187</td>
+<td align="right"><b>1,145</b></td>
+<td align="right">188</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/mzeeshanid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mzeeshanid/MZDownloadManager"><b>mzeeshanid/MZDownloadManager</b></a><br><sub>This download manager uses NSURLSession api to download files. It can download multiple files at a time. It can downloa…</sub></td>
-<td align="right"><b>1,116</b></td>
+<td align="right"><b>1,117</b></td>
 <td align="right">232</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/naqashafzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naqashafzal/AI-Content-Studio"><b>naqashafzal/AI-Content-Studio</b></a><br><sub>A 100% free &amp; open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos, and upl…</sub></td>
-<td align="right"><b>1,095</b></td>
-<td align="right">276</td>
+<td align="right"><b>1,105</b></td>
+<td align="right">281</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/codex-cli-best-practice"><b>shanraisshan/codex-cli-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes codex perfect</sub></td>
+<td align="right"><b>1,082</b></td>
+<td align="right">71</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/MHaroonBaig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MHaroonBaig/MotionKit"><b>MHaroonBaig/MotionKit</b></a><br><sub>Get the data from Accelerometer, Gyroscope and Magnetometer in only Two or a few lines of code. CoreMotion now made ins…</sub></td>
 <td align="right"><b>1,081</b></td>
 <td align="right">130</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/codex-cli-best-practice"><b>shanraisshan/codex-cli-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes codex perfect</sub></td>
-<td align="right"><b>1,077</b></td>
-<td align="right">71</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">72</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/production-grade-agentic-system"><b>FareedKhan-dev/production-grade-agentic-system</b></a><br><sub>Core 7 layers of production grade agentic system</sub></td>
-<td align="right"><b>1,042</b></td>
+<td align="right"><b>1,052</b></td>
 <td align="right">243</td>
 <td>Python</td>
 </tr>

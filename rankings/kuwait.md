@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/arabcoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arabcoders/ytptube"><b>arabcoders/ytptube</b></a><br><sub>Media downloader, automation, and library manager for yt-dlp.</sub></td>
-<td align="right"><b>1,103</b></td>
+<td align="right"><b>1,105</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>

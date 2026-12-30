@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;128k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;128k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KZ.json">JSON</a>
 
 </div>
 
@@ -131,14 +131,14 @@
 <td align="right">16</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-resources"><b>icerockdev/moko-resources</b></a><br><sub>Resources access for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
 <td align="right"><b>1,354</b></td>
-<td align="right">137</td>
+<td align="right">138</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/millida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/millida/launcher"><b>millida/launcher</b></a><br><sub>Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic J…</sub></td>
-<td align="right"><b>1,290</b></td>
-<td align="right">52</td>
+<td align="right"><b>1,330</b></td>
+<td align="right">53</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/chrlauncher"><b>henrypp/chrlauncher</b></a><br><sub>Small and very fast portable launcher and updater for Chromium.</sub></td>
 <td align="right"><b>1,068</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td>C</td>
 </tr>
 <tr>

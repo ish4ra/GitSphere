@@ -11,7 +11,7 @@ Discover GitHub users ranked by followers.
 
 **250** countries and territories · **168,455** developers ranked
 
-<sub>🟢 169 published · 🟡 81 provisional</sub>
+<sub>🟢 170 published · 🟡 80 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -230,7 +230,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🌎 North America
 
-<sub>41 countries and territories · 41 with results · 🟢 38 published · 🟡 3 provisional · <a href="../regions/north-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>41 countries and territories · 41 with results · 🟢 39 published · 🟡 2 provisional · <a href="../regions/north-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -239,7 +239,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 3 | 🇲🇽 [Mexico](./mexico.md) | 🟡 1,000 | 79k | <sub>&#64;LeonidasEsteban · 5.1k</sub> |
 | 4 | 🇨🇷 [Costa Rica](./costa-rica.md) | 🟡 1,000 | 28k | <sub>&#64;Klerith · 16k</sub> |
 | 5 | 🇸🇻 [El Salvador](./el-salvador.md) | 🟢 1,000 | 22k | <sub>&#64;binux · 2.8k</sub> |
-| 6 | 🇩🇴 [Dominican Republic](./dominican-republic.md) | 🟡 1,000 | 19k | <sub>&#64;alanhamlett · 5.1k</sub> |
+| 6 | 🇩🇴 [Dominican Republic](./dominican-republic.md) | 🟢 1,000 | 19k | <sub>&#64;alanhamlett · 5.1k</sub> |
 | 7 | 🇵🇷 [Puerto Rico](./puerto-rico.md) | 🟢 1,000 | 13k | <sub>&#64;darkoperator · 2.2k</sub> |
 | 8 | 🇯🇲 [Jamaica](./jamaica.md) | 🟢 1,000 | 10k | <sub>&#64;trevoirwilliams · 1.5k</sub> |
 | 9 | 🇬🇹 [Guatemala](./guatemala.md) | 🟢 1,000 | 8.7k | <sub>&#64;ykro · 438</sub> |
@@ -250,7 +250,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 14 | 🇬🇩 [Grenada](./grenada.md) | 🟢 1,000 | 5.5k | <sub>&#64;bukosabino · 679</sub> |
 | 15 | 🇵🇦 [Panama](./panama.md) | 🟢 1,000 | 4.4k | <sub>&#64;alebeta06 · 351</sub> |
 | 16 | 🇬🇱 [Greenland](./greenland.md) | 🟢 178 | 3.9k | <sub>&#64;aantoooon · 1.5k</sub> |
-| 17 | 🇧🇲 [Bermuda](./bermuda.md) | 🟢 281 | 3.1k | <sub>&#64;raggi · 911</sub> |
+| 17 | 🇧🇲 [Bermuda](./bermuda.md) | 🟢 281 | 3.1k | <sub>&#64;raggi · 912</sub> |
 | 18 | 🇭🇹 [Haiti](./haiti.md) | 🟢 779 | 3.0k | <sub>&#64;DEVPRIMIS · 320</sub> |
 | 19 | 🇧🇧 [Barbados](./barbados.md) | 🟢 376 | 2.9k | <sub>&#64;daley-mottley · 541</sub> |
 | 20 | 🇧🇸 [Bahamas](./bahamas.md) | 🟢 416 | 1.6k | <sub>&#64;lorant-one · 128</sub> |

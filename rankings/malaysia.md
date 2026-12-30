@@ -159,56 +159,56 @@
 <td align="right">20</td>
 <td><img src="https://github.com/lamarios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lamarios/clipious"><b>lamarios/clipious</b></a> <sub>archived</sub><br><sub>Invidious client for android</sub></td>
 <td align="right"><b>1,257</b></td>
-<td align="right">61</td>
+<td align="right">60</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/Anlinux-Resources"><b>EXALAB/Anlinux-Resources</b></a><br><sub>Scripts, Rootfs and other content for AnLinux</sub></td>
-<td align="right"><b>1,221</b></td>
+<td align="right"><b>1,224</b></td>
 <td align="right">792</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/RamadhanAmizudin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RamadhanAmizudin/malware"><b>RamadhanAmizudin/malware</b></a><br><sub>Malware Samples. Uploaded to GitHub for those want to analyse the code. Code mostly from: http://www.malwaretech.com</sub></td>
-<td align="right"><b>1,210</b></td>
+<td align="right"><b>1,212</b></td>
 <td align="right">777</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene-TV"><b>MoonTechLab/Selene-TV</b></a><br><sub>以 MoonTV v100 版本 / Helios 为后端的 Android TV 客户端，针对遥控器设备优化</sub></td>
-<td align="right"><b>1,207</b></td>
+<td align="right"><b>1,208</b></td>
 <td align="right">160</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Zeyad-Azima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zeyad-Azima/Offensive-Resources"><b>Zeyad-Azima/Offensive-Resources</b></a><br><sub>A Huge Learning Resources with Labs For Offensive Security Players</sub></td>
-<td align="right"><b>1,191</b></td>
+<td align="right"><b>1,193</b></td>
 <td align="right">251</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/RavinRau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RavinRau/Ebooks"><b>RavinRau/Ebooks</b></a><br><sub>A carefully curated collection of life-changing books focused on web technologies, cloud computing, business growth, an…</sub></td>
-<td align="right"><b>1,148</b></td>
-<td align="right">382</td>
+<td align="right"><b>1,159</b></td>
+<td align="right">385</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/jefferyleo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jefferyleo/f.lux"><b>jefferyleo/f.lux</b></a><br><sub>flux for iOS</sub></td>
-<td align="right"><b>1,080</b></td>
+<td align="right"><b>1,079</b></td>
 <td align="right">183</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/learn-github"><b>drshahizan/learn-github</b></a><br><sub>A step-by-step guide to getting started with Git and GitHub for beginners.</sub></td>
-<td align="right"><b>1,051</b></td>
-<td align="right">690</td>
+<td align="right"><b>1,053</b></td>
+<td align="right">689</td>
 <td>—</td>
 </tr>
 <tr>

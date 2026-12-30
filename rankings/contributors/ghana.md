@@ -305,19 +305,19 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/gerald-donkor"><img src="https://avatars.githubusercontent.com/u/217260072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerald-donkor"><b>Gerald Donkor</b></a><br><sub>&#64;gerald-donkor · 10 followers</sub></td>
-<td align="right"><b>1,832</b></td>
-<td align="right">1,653</td>
-<td align="right">112</td>
+<td><a href="https://github.com/oneadzido"><img src="https://avatars.githubusercontent.com/u/288335877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oneadzido"><b>Richard Korbla Adzido</b></a><br><sub>&#64;oneadzido · 106 followers</sub></td>
+<td align="right"><b>1,859</b></td>
+<td align="right">1,854</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/oneadzido"><img src="https://avatars.githubusercontent.com/u/288335877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oneadzido"><b>Richard Korbla Adzido</b></a><br><sub>&#64;oneadzido · 106 followers</sub></td>
-<td align="right"><b>1,737</b></td>
-<td align="right">1,733</td>
-<td align="right">0</td>
+<td><a href="https://github.com/gerald-donkor"><img src="https://avatars.githubusercontent.com/u/217260072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerald-donkor"><b>Gerald Donkor</b></a><br><sub>&#64;gerald-donkor · 10 followers</sub></td>
+<td align="right"><b>1,832</b></td>
+<td align="right">1,653</td>
+<td align="right">112</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

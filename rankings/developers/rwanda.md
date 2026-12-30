@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Nsoro-Allan"><img src="https://avatars.githubusercontent.com/u/135638821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nsoro-Allan"><b>Nsoro Allan</b></a><br><sub>&#64;Nsoro-Allan</sub></td>
-<td align="right"><b>965</b></td>
+<td align="right"><b>964</b></td>
 <td align="right">452</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>

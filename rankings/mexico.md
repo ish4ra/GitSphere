@@ -158,22 +158,22 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/candy-icons"><b>EliverLara/candy-icons</b></a><br><sub>:lollipop: Sweet gradient icons</sub></td>
-<td align="right"><b>1,346</b></td>
+<td align="right"><b>1,347</b></td>
 <td align="right">147</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-panel-colorizer"><b>luisbocanegra/plasma-panel-colorizer</b></a><br><sub>Latte-Dock and WM status bar customization for the KDE Plasma panels</sub></td>
-<td align="right"><b>1,322</b></td>
-<td align="right">43</td>
+<td align="right"><b>1,326</b></td>
+<td align="right">45</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/eddiesigner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eddiesigner/liebling"><b>eddiesigner/liebling</b></a><br><sub>Beautiful and clean Ghost theme that is easy and comfortable to use. To get the latest version please head over the rel…</sub></td>
-<td align="right"><b>1,310</b></td>
-<td align="right">580</td>
+<td align="right"><b>1,309</b></td>
+<td align="right">579</td>
 <td>SCSS</td>
 </tr>
 <tr>
@@ -200,16 +200,16 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/jjsantos01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jjsantos01/qgis_mcp"><b>jjsantos01/qgis&#95;mcp</b></a><br><sub>Model Context Protocol (MCP) that allows LLMs to use QGIS Desktop</sub></td>
-<td align="right"><b>1,196</b></td>
+<td align="right"><b>1,197</b></td>
 <td align="right">195</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/pinyon-shift"><b>arcanite24/pinyon-shift</b></a><br><sub>A playable preview of Forza Horizon static recompilation</sub></td>
-<td align="right"><b>1,133</b></td>
+<td align="right"><b>1,139</b></td>
 <td align="right">59</td>
-<td>Python</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/kde-material-you-colors"><b>luisbocanegra/kde-material-you-colors</b></a><br><sub>Automatic color scheme generator from your wallpaper for KDE Plasma powered by Material You</sub></td>
-<td align="right"><b>1,086</b></td>
+<td align="right"><b>1,089</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/unosquare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unosquare/passcore"><b>unosquare/passcore</b></a> <sub>archived</sub><br><sub>A self-service password management tool for Active Directory</sub></td>
 <td align="right"><b>1,044</b></td>
-<td align="right">228</td>
+<td align="right">227</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -733,17 +733,17 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 13 | ████████ | 15k | #7 <a href="https://github.com/BoxFactura/pulltorefresh.js">BoxFactura/pulltorefresh.js</a> |
-| Python | 13 | ████████ | 12k | #13 <a href="https://github.com/AdrMXR/KitHack">AdrMXR/KitHack</a> |
+| Python | 12 | ███████▍ | 11k | #13 <a href="https://github.com/AdrMXR/KitHack">AdrMXR/KitHack</a> |
 | No language detected | 9 | █████▌ | 29k | #1 <a href="https://github.com/FavioVazquez/ds-cheatsheets">FavioVazquez/ds-cheatsheets</a> |
 | C# | 7 | ████▎ | 18k | #4 <a href="https://github.com/Live-Charts/Live-Charts">Live-Charts/Live-Charts</a> |
 | CSS | 6 | ███▊ | 7.1k | #9 <a href="https://github.com/EliverLara/Nordic">EliverLara/Nordic</a> |
 | Rust | 6 | ███▊ | 3.1k | #60 <a href="https://github.com/alicesystems66/pymol">alicesystems66/pymol</a> |
 | Shell | 5 | ███▏ | 14k | #2 <a href="https://github.com/sstephenson/bats">sstephenson/bats</a> |
 | TypeScript | 5 | ███▏ | 4.7k | #12 <a href="https://github.com/alfonsobries/vue-tailwind">alfonsobries/vue-tailwind</a> |
+| C++ | 4 | ██▌ | 3.8k | #17 <a href="https://github.com/Nitrux/maui-shell">Nitrux/maui-shell</a> |
 | Ruby | 4 | ██▌ | 2.8k | #38 <a href="https://github.com/crowdint/rails3-jquery-autocomplete">crowdint/rails3-jquery-autocomplete</a> |
 | Objective-C | 4 | ██▌ | 2.7k | #41 <a href="https://github.com/christianroman/CRGradientNavigationBar">christianroman/CRGradientNavigationBar</a> |
 | HTML | 4 | ██▌ | 2.3k | #50 <a href="https://github.com/foobar404/wave.js">foobar404/wave.js</a> |
-| C++ | 3 | █▉ | 2.7k | #17 <a href="https://github.com/Nitrux/maui-shell">Nitrux/maui-shell</a> |
 | QML | 3 | █▉ | 2.4k | #21 <a href="https://github.com/luisbocanegra/plasma-panel-colorizer">luisbocanegra/plasma-panel-colorizer</a> |
 | Lua | 3 | █▉ | 2.1k | #33 <a href="https://github.com/cldrn/nmap-nse-scripts">cldrn/nmap-nse-scripts</a> |
 | Java | 3 | █▉ | 1.9k | #44 <a href="https://github.com/ByoxCode/DrawView">ByoxCode/DrawView</a> |

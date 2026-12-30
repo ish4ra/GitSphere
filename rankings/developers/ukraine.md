@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/stryker-project"><img src="https://avatars.githubusercontent.com/u/93190160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stryker-project"><b>Stryker</b></a><br><sub>&#64;stryker-project</sub></td>
-<td align="right"><b>1,545</b></td>
+<td align="right"><b>1,547</b></td>
 <td align="right">9</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/NJul"><img src="https://avatars.githubusercontent.com/u/36565595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NJul"><b>Nina</b></a><br><sub>&#64;NJul</sub></td>
-<td align="right"><b>1,221</b></td>
+<td align="right"><b>1,220</b></td>
 <td align="right">37</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/knoxryder323"><img src="https://avatars.githubusercontent.com/u/27845032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knoxryder323"><b>Ustym Kushnir</b></a><br><sub>&#64;knoxryder323</sub></td>
-<td align="right"><b>1,185</b></td>
+<td align="right"><b>1,183</b></td>
 <td align="right">2</td>
 <td><sub>Lviv, Ukraine</sub></td>
 </tr>
@@ -250,13 +250,13 @@
 <td align="right">33</td>
 <td><a href="https://github.com/roman01la"><img src="https://avatars.githubusercontent.com/u/1355501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roman01la"><b>Roman Liutikov</b></a><br><sub>&#64;roman01la</sub></td>
 <td align="right"><b>858</b></td>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/NeoZorK"><img src="https://avatars.githubusercontent.com/u/63606118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeoZorK"><b>Rostyslav Shcherbyna</b></a><br><sub>&#64;NeoZorK</sub></td>
-<td align="right"><b>855</b></td>
+<td align="right"><b>852</b></td>
 <td align="right">4</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/vimjoyer"><img src="https://avatars.githubusercontent.com/u/140887703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vimjoyer"><b>Vimjoyer</b></a><br><sub>&#64;vimjoyer</sub></td>
-<td align="right"><b>811</b></td>
+<td align="right"><b>813</b></td>
 <td align="right">44</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

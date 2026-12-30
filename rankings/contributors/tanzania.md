@@ -477,8 +477,8 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/africanuspanga"><img src="https://avatars.githubusercontent.com/u/78541363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/africanuspanga"><b>Africanus Panga</b></a><br><sub>&#64;africanuspanga · 2 followers</sub></td>
-<td align="right"><b>981</b></td>
-<td align="right">901</td>
+<td align="right"><b>995</b></td>
+<td align="right">914</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1700,26 +1700,26 @@
 | 840 | [Premy Punchu](https://github.com/premy-punchu) <sub>&#64;premy-punchu</sub> | **15** | 7 | 0 | 0 | 1 |
 | 841 | [Anuwary Mwitike](https://github.com/Anuwary2024) <sub>&#64;Anuwary2024</sub> | **15** | 6 | 2 | 0 | 0 |
 | 842 | [Newton Bujiku](https://github.com/bujikun) <sub>&#64;bujikun</sub> | **15** | 5 | 0 | 0 | 3 |
-| 843 | [Angel](https://github.com/Angel-William) <sub>&#64;Angel-William</sub> | **15** | 5 | 0 | 0 | 0 |
-| 844 | [Elisha](https://github.com/elkd) <sub>&#64;elkd</sub> | **15** | 2 | 0 | 0 | 0 |
-| 845 | [Alameen Karim Merali](https://github.com/brotheralameen1) <sub>&#64;brotheralameen1</sub> | **15** | 0 | 12 | 0 | 0 |
-| 846 | [Joseph Shirima](https://github.com/josephshirima) <sub>&#64;josephshirima</sub> | **15** | 0 | 0 | 0 | 0 |
-| 847 | [Ray](https://github.com/Raymkindo) <sub>&#64;Raymkindo</sub> | **14** | 14 | 0 | 0 | 0 |
-| 848 | [Rajabu Mrisho](https://github.com/Raj067) <sub>&#64;Raj067</sub> | **14** | 13 | 0 | 0 | 0 |
-| 849 | [KONYOKA Louis sosthenes](https://github.com/louissosthenes9) <sub>&#64;louissosthenes9</sub> | **14** | 13 | 0 | 0 | 0 |
-| 850 | [waziri-cod](https://github.com/waziri-cod) <sub>&#64;waziri-cod</sub> | **14** | 12 | 0 | 0 | 0 |
-| 851 | [Prince Mfinanga](https://github.com/SirPrinc) <sub>&#64;SirPrinc</sub> | **14** | 12 | 0 | 0 | 0 |
-| 852 | [Josph Simon](https://github.com/bratherkaka) <sub>&#64;bratherkaka</sub> | **14** | 12 | 0 | 0 | 0 |
-| 853 | [Ibrahim](https://github.com/Ibrahimabdallah01) <sub>&#64;Ibrahimabdallah01</sub> | **14** | 12 | 0 | 0 | 0 |
-| 854 | [Omar](https://github.com/ommyjay) <sub>&#64;ommyjay</sub> | **14** | 11 | 2 | 0 | 0 |
-| 855 | [Mohamed](https://github.com/ManMudi) <sub>&#64;ManMudi</sub> | **14** | 11 | 0 | 0 | 0 |
-| 856 | [Stephen Manangu](https://github.com/CodeBot-del) <sub>&#64;CodeBot-del</sub> | **14** | 10 | 0 | 0 | 1 |
-| 857 | [Revocajana](https://github.com/kajana1011) <sub>&#64;kajana1011</sub> | **14** | 10 | 0 | 0 | 0 |
-| 858 | [Tumaini Mosha](https://github.com/tumainimosha) <sub>&#64;tumainimosha</sub> | **14** | 9 | 4 | 0 | 0 |
-| 859 | [Tony Rite](https://github.com/TonyRite) <sub>&#64;TonyRite</sub> | **14** | 9 | 1 | 0 | 0 |
-| 860 | [Amani Adam](https://github.com/AmaniAdam0607) <sub>&#64;AmaniAdam0607</sub> | **14** | 9 | 0 | 0 | 0 |
-| 861 | [Ibrahim Miraji](https://github.com/IbrahimuMiraji05) <sub>&#64;IbrahimuMiraji05</sub> | **14** | 9 | 0 | 0 | 0 |
-| 862 | [Joseph Daudi](https://github.com/josedaudi) <sub>&#64;josedaudi</sub> | **14** | 8 | 4 | 0 | 0 |
+| 843 | [Elisha](https://github.com/elkd) <sub>&#64;elkd</sub> | **15** | 2 | 0 | 0 | 0 |
+| 844 | [Alameen Karim Merali](https://github.com/brotheralameen1) <sub>&#64;brotheralameen1</sub> | **15** | 0 | 12 | 0 | 0 |
+| 845 | [Joseph Shirima](https://github.com/josephshirima) <sub>&#64;josephshirima</sub> | **15** | 0 | 0 | 0 | 0 |
+| 846 | [Ray](https://github.com/Raymkindo) <sub>&#64;Raymkindo</sub> | **14** | 14 | 0 | 0 | 0 |
+| 847 | [Rajabu Mrisho](https://github.com/Raj067) <sub>&#64;Raj067</sub> | **14** | 13 | 0 | 0 | 0 |
+| 848 | [KONYOKA Louis sosthenes](https://github.com/louissosthenes9) <sub>&#64;louissosthenes9</sub> | **14** | 13 | 0 | 0 | 0 |
+| 849 | [waziri-cod](https://github.com/waziri-cod) <sub>&#64;waziri-cod</sub> | **14** | 12 | 0 | 0 | 0 |
+| 850 | [Prince Mfinanga](https://github.com/SirPrinc) <sub>&#64;SirPrinc</sub> | **14** | 12 | 0 | 0 | 0 |
+| 851 | [Josph Simon](https://github.com/bratherkaka) <sub>&#64;bratherkaka</sub> | **14** | 12 | 0 | 0 | 0 |
+| 852 | [Ibrahim](https://github.com/Ibrahimabdallah01) <sub>&#64;Ibrahimabdallah01</sub> | **14** | 12 | 0 | 0 | 0 |
+| 853 | [Omar](https://github.com/ommyjay) <sub>&#64;ommyjay</sub> | **14** | 11 | 2 | 0 | 0 |
+| 854 | [Mohamed](https://github.com/ManMudi) <sub>&#64;ManMudi</sub> | **14** | 11 | 0 | 0 | 0 |
+| 855 | [Stephen Manangu](https://github.com/CodeBot-del) <sub>&#64;CodeBot-del</sub> | **14** | 10 | 0 | 0 | 1 |
+| 856 | [Revocajana](https://github.com/kajana1011) <sub>&#64;kajana1011</sub> | **14** | 10 | 0 | 0 | 0 |
+| 857 | [Tumaini Mosha](https://github.com/tumainimosha) <sub>&#64;tumainimosha</sub> | **14** | 9 | 4 | 0 | 0 |
+| 858 | [Tony Rite](https://github.com/TonyRite) <sub>&#64;TonyRite</sub> | **14** | 9 | 1 | 0 | 0 |
+| 859 | [Amani Adam](https://github.com/AmaniAdam0607) <sub>&#64;AmaniAdam0607</sub> | **14** | 9 | 0 | 0 | 0 |
+| 860 | [Ibrahim Miraji](https://github.com/IbrahimuMiraji05) <sub>&#64;IbrahimuMiraji05</sub> | **14** | 9 | 0 | 0 | 0 |
+| 861 | [Joseph Daudi](https://github.com/josedaudi) <sub>&#64;josedaudi</sub> | **14** | 8 | 4 | 0 | 0 |
+| 862 | [Angel](https://github.com/Angel-William) <sub>&#64;Angel-William</sub> | **14** | 4 | 0 | 0 | 0 |
 | 863 | [Michael Reuben](https://github.com/Martian4x) <sub>&#64;Martian4x</sub> | **14** | 3 | 0 | 0 | 0 |
 | 864 | [Kevin Noel](https://github.com/kevinnoel542) <sub>&#64;kevinnoel542</sub> | **14** | 3 | 0 | 0 | 0 |
 | 865 | [Nuhu wambali](https://github.com/NuhuWambali) <sub>&#64;NuhuWambali</sub> | **14** | 2 | 1 | 0 | 0 |

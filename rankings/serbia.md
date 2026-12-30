@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/xelaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xelaj/mtproto"><b>xelaj/mtproto</b></a><br><sub>🦋 Full-native go implementation of Telegram API</sub></td>
-<td align="right"><b>1,349</b></td>
+<td align="right"><b>1,348</b></td>
 <td align="right">134</td>
 <td>Go</td>
 </tr>
@@ -241,23 +241,23 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/us3ruseruseruser200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/us3ruseruseruser200/claude-motion"><b>us3ruseruseruser200/claude-motion</b></a><br><sub>A motion design toolkit for coding agents.</sub></td>
+<td align="right"><b>1,189</b></td>
+<td align="right">152</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/cam2ip"><b>gen2brain/cam2ip</b></a><br><sub>Turn any webcam into an IP camera</sub></td>
 <td align="right"><b>1,181</b></td>
 <td align="right">118</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">33</td>
-<td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/claude-motion"><b>whaleyxbt/claude-motion</b></a><br><sub>A motion design toolkit for coding agents.</sub></td>
-<td align="right"><b>1,180</b></td>
-<td align="right">153</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">34</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/wg-obfuscator"><b>ClusterM/wg-obfuscator</b></a><br><sub>WireGuard Obfuscator - simple obfuscator for WireGuard. Useful if your ISP/government blocks WireGuard traffic.</sub></td>
-<td align="right"><b>1,094</b></td>
-<td align="right">72</td>
+<td align="right"><b>1,095</b></td>
+<td align="right">73</td>
 <td>C</td>
 </tr>
 <tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/filiparag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filiparag/wikiman"><b>filiparag/wikiman</b></a><br><sub>Wikiman is a universal offline documentation search engine for manual pages, tldr-pages, ArchWiki, Gentoo Wiki, DevDocs…</sub></td>
-<td align="right"><b>1,046</b></td>
+<td align="right"><b>1,047</b></td>
 <td align="right">27</td>
 <td>Shell</td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/tadija.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tadija/AEXML"><b>tadija/AEXML</b></a><br><sub>Swift minion for simple and lightweight XML parsing</sub></td>
 <td align="right"><b>1,038</b></td>
-<td align="right">204</td>
+<td align="right">205</td>
 <td>Swift</td>
 </tr>
 <tr>

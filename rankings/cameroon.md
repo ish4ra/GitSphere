@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/tcgdex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcgdex/cards-database"><b>tcgdex/cards-database</b></a><br><sub>Pokémon Trading Card Game Card (TCG) Database for the TCGdex API. ⭐ Leave a star if the project interest you !</sub></td>
-<td align="right"><b>1,253</b></td>
-<td align="right">270</td>
+<td align="right"><b>1,259</b></td>
+<td align="right">272</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
-- **Location discovery:** term 54 of 115 in round 1.
+- **Location discovery:** term 57 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

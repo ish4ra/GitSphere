@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/berbicanes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berbicanes/apiark"><b>berbicanes/apiark</b></a><br><sub>Privacy-first API platform built with Tauri v2. No login, no cloud, ~60 MB RAM. A lightweight Postman alternative.</sub></td>
-<td align="right"><b>1,307</b></td>
+<td align="right"><b>1,310</b></td>
 <td align="right">86</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/marko-cerovac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marko-cerovac/material.nvim"><b>marko-cerovac/material.nvim</b></a><br><sub>:trident: Material colorscheme for NeoVim written in Lua with built-in support for native LSP, TreeSitter and many more…</sub></td>
-<td align="right"><b>1,093</b></td>
+<td align="right"><b>1,092</b></td>
 <td align="right">137</td>
 <td>Lua</td>
 </tr>
@@ -764,7 +764,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
 - 95 multi-repository owners are queued for expansion.
-- **Location discovery:** term 74 of 123 in round 1.
+- **Location discovery:** term 77 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

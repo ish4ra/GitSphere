@@ -95,23 +95,23 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/seramo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seramo/v2ray-config-modifier"><b>seramo/v2ray-config-modifier</b></a><br><sub>A web-based tool to generate V2Ray configurations for multiple IP addresses or ranges, supporting VMESS, VLESS, WireGua…</sub></td>
-<td align="right"><b>1,349</b></td>
+<td align="right"><b>1,348</b></td>
 <td align="right">74</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/ghost1372.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghost1372/HandyControls"><b>ghost1372/HandyControls</b></a><br><sub>Contains some simple and commonly used WPF controls based on HandyControl</sub></td>
-<td align="right"><b>1,319</b></td>
-<td align="right">112</td>
-<td>C#</td>
+<td><img src="https://github.com/barnamenevisi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnamenevisi/free-resources"><b>barnamenevisi/free-resources</b></a><br><sub>آرشیو منابع رایگان آموزش برنامه نویسی به زبان فارسی ( هر کسی باید بتونه برنامه نویسی رو یاد بگیره، مهم نیست پول داره یا…</sub></td>
+<td align="right"><b>1,318</b></td>
+<td align="right">120</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/barnamenevisi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnamenevisi/free-resources"><b>barnamenevisi/free-resources</b></a><br><sub>آرشیو منابع رایگان آموزش برنامه نویسی به زبان فارسی ( هر کسی باید بتونه برنامه نویسی رو یاد بگیره، مهم نیست پول داره یا…</sub></td>
-<td align="right"><b>1,316</b></td>
-<td align="right">119</td>
-<td>—</td>
+<td><img src="https://github.com/ghost1372.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghost1372/HandyControls"><b>ghost1372/HandyControls</b></a><br><sub>Contains some simple and commonly used WPF controls based on HandyControl</sub></td>
+<td align="right"><b>1,318</b></td>
+<td align="right">112</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/FDX100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FDX100/Auto_Tor_IP_changer"><b>FDX100/Auto&#95;Tor&#95;IP&#95;changer</b></a><br><sub>change your Ip address automatically This tool based on tor project</sub></td>
-<td align="right"><b>1,189</b></td>
+<td align="right"><b>1,192</b></td>
 <td align="right">306</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/0xRadikal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRadikal/Free-v2ray-Configs"><b>0xRadikal/Free-v2ray-Configs</b></a><br><sub>🔒 Free V2Ray configs auto-updated every 15m &#124; VLESS, VMess, Trojan, Shadowsocks, Hysteria2, Reality &#124; subscription lin…</sub></td>
-<td align="right"><b>1,049</b></td>
+<td align="right"><b>1,063</b></td>
 <td align="right">75</td>
 <td>Python</td>
 </tr>

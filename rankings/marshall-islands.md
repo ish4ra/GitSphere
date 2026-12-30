@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MH.json">JSON</a>
 
 </div>
 
@@ -39,15 +39,15 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/standards-sdk"><b>hashgraph-online/standards-sdk</b></a><br><sub>The official HOL Standards SDK, implementing the standards found in https://hol.org/docs/standards</sub></td>
-<td align="right"><b>1,288</b></td>
-<td align="right">25</td>
+<td align="right"><b>1,287</b></td>
+<td align="right">26</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-guard"><b>hashgraph-online/hol-guard</b></a><br><sub>Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: b…</sub></td>
-<td align="right"><b>1,199</b></td>
-<td align="right">351</td>
+<td align="right"><b>1,270</b></td>
+<td align="right">363</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -738,7 +738,7 @@
 | JavaScript | 9 | █▊ | 211 | #11 <a href="https://github.com/hashgraph-online/skill-publish">hashgraph-online/skill-publish</a> |
 | C++ | 6 | █▎ | 306 | #10 <a href="https://github.com/portable-lce/portable-lce">portable-lce/portable-lce</a> |
 | Objective-C | 4 | ▊ | 83 | #15 <a href="https://github.com/Naville/WallpaperKit">Naville/WallpaperKit</a> |
-| Rust | 3 | ▋ | 1.2k | #4 <a href="https://github.com/hashgraph-online/hol-guard">hashgraph-online/hol-guard</a> |
+| Rust | 3 | ▋ | 1.3k | #4 <a href="https://github.com/hashgraph-online/hol-guard">hashgraph-online/hol-guard</a> |
 | C | 3 | ▋ | 84 | #14 <a href="https://github.com/Naville/MobileGestaltHooking">Naville/MobileGestaltHooking</a> |
 | Go | 1 | ▎ | 325 | #7 <a href="https://github.com/hashgraph-online/standards-sdk-go">hashgraph-online/standards-sdk-go</a> |
 | HTML | 1 | ▎ | 9 | #41 <a href="https://github.com/2scraper/googleplay-scraper">2scraper/googleplay-scraper</a> |

@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/JoosepAlviste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoosepAlviste/nvim-ts-context-commentstring"><b>JoosepAlviste/nvim-ts-context-commentstring</b></a><br><sub>Neovim treesitter plugin for setting the commentstring based on the cursor location in a file.</sub></td>
 <td align="right"><b>1,302</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -299,20 +299,20 @@
 <td align="right">40</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/AvaloniaEdit"><b>AvaloniaUI/AvaloniaEdit</b></a><br><sub>Avalonia-based text editor (port of AvalonEdit)</sub></td>
 <td align="right"><b>1,155</b></td>
-<td align="right">247</td>
+<td align="right">246</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/toggl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toggl/track-extension"><b>toggl/track-extension</b></a><br><sub>Toggl Track browser extension for Chrome and Firefox</sub></td>
 <td align="right"><b>1,154</b></td>
-<td align="right">559</td>
+<td align="right">560</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/xikipedia"><b>rebane2001/xikipedia</b></a><br><sub>Wikipedia as a social media feed</sub></td>
-<td align="right"><b>1,147</b></td>
+<td align="right"><b>1,148</b></td>
 <td align="right">77</td>
 <td>HTML</td>
 </tr>
@@ -320,27 +320,27 @@
 <td align="right">43</td>
 <td><img src="https://github.com/sirWest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirWest/AudioSwitch"><b>sirWest/AudioSwitch</b></a><br><sub>Switch between default audio input or output + change volume</sub></td>
 <td align="right"><b>1,126</b></td>
-<td align="right">93</td>
+<td align="right">92</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/icon-sets"><b>iconify/icon-sets</b></a><br><sub>200+ open source icon sets. Icons are validated, cleaned up, optimised, ready to render as SVG. Updated automatically s…</sub></td>
-<td align="right"><b>1,106</b></td>
+<td align="right"><b>1,108</b></td>
 <td align="right">100</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
-<td align="right"><b>1,100</b></td>
-<td align="right">97</td>
+<td align="right"><b>1,107</b></td>
+<td align="right">99</td>
 <td>Markdown</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/MayGo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MayGo/tockler"><b>MayGo/tockler</b></a><br><sub>An application that tracks your time by monitoring your active window title and idle time.</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">123</td>
 <td>TypeScript</td>
 </tr>

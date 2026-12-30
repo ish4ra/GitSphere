@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/eszdman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eszdman/PhotonCamera"><b>eszdman/PhotonCamera</b></a><br><sub>Android Camera that uses Enhanced image processing</sub></td>
-<td align="right"><b>1,177</b></td>
-<td align="right">115</td>
+<td align="right"><b>1,183</b></td>
+<td align="right">114</td>
 <td>Java</td>
 </tr>
 <tr>

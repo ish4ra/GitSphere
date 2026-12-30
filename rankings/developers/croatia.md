@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/Swader"><img src="https://avatars.githubusercontent.com/u/1430603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swader"><b>Bruno Škvorc</b></a><br><sub>&#64;Swader</sub></td>
 <td align="right"><b>780</b></td>
-<td align="right">329</td>
+<td align="right">330</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>

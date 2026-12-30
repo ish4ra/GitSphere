@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/owen2345.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owen2345/camaleon-cms"><b>owen2345/camaleon-cms</b></a><br><sub>Camaleon CMS is a dynamic and advanced content management system based on Ruby on Rails</sub></td>
-<td align="right"><b>1,236</b></td>
+<td align="right"><b>1,235</b></td>
 <td align="right">289</td>
 <td>Ruby</td>
 </tr>
@@ -769,7 +769,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 108 of 125 in round 1.
+- **Location discovery:** term 111 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

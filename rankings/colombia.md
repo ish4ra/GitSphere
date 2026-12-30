@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/sdkcarlos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdkcarlos/artyom.js"><b>sdkcarlos/artyom.js</b></a><br><sub>A voice control - voice commands - speech recognition and speech synthesis javascript library. Create your own siri,goo…</sub></td>
-<td align="right"><b>1,265</b></td>
+<td align="right"><b>1,264</b></td>
 <td align="right">357</td>
 <td>JavaScript</td>
 </tr>

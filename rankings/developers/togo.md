@@ -587,7 +587,7 @@
 <td><a href="https://github.com/Moubarakdev"><img src="https://avatars.githubusercontent.com/u/70237695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moubarakdev"><b>Moubarak KERIM</b></a><br><sub>&#64;Moubarakdev</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">32</td>
-<td><sub>TOGO-Lomé</sub></td>
+<td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Lomé | 344 | ████████ | #2 <a href="https://github.com/mayonorris">&#64;mayonorris</a> |
+| Lomé | 345 | ████████ | #2 <a href="https://github.com/mayonorris">&#64;mayonorris</a> |
 | Lomé-Togo | 94 | ██▏ | #4 <a href="https://github.com/kpidiba">&#64;kpidiba</a> |
 | Lome | 56 | █▎ | #23 <a href="https://github.com/agnilondapakou">&#64;agnilondapakou</a> |
 | Lome-Togo | 42 | █ | #27 <a href="https://github.com/hezouBeke">&#64;hezouBeke</a> |
@@ -1674,7 +1674,7 @@
 | Lomé Togo | 30 | ▊ | #33 <a href="https://github.com/adaniy">&#64;adaniy</a> |
 | Kara | 16 | ▍ | #79 <a href="https://github.com/henocn">&#64;henocn</a> |
 | Lome Togo | 14 | ▍ | #101 <a href="https://github.com/morrisdukuly">&#64;morrisdukuly</a> |
-| Togo-Lomé | 12 | ▎ | #81 <a href="https://github.com/Moubarakdev">&#64;Moubarakdev</a> |
+| Togo-Lomé | 11 | ▎ | #209 <a href="https://github.com/horacioskrp">&#64;horacioskrp</a> |
 | Sokodé | 5 | ▏ | #360 <a href="https://github.com/mbaroland">&#64;mbaroland</a> |
 | Tsévié | 4 | ▏ | #338 <a href="https://github.com/urbainBalogou">&#64;urbainBalogou</a> |
 | Togo-lome | 4 | ▏ | #722 <a href="https://github.com/Abjr001">&#64;Abjr001</a> |

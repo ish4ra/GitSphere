@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/chaqchase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chaqchase/lla"><b>chaqchase/lla</b></a><br><sub>blazing fast &#96;ls&#96; replacement with superpowers</sub></td>
-<td align="right"><b>1,240</b></td>
+<td align="right"><b>1,241</b></td>
 <td align="right">25</td>
 <td>Rust</td>
 </tr>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/devaslanphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaslanphp/project-management"><b>devaslanphp/project-management</b></a><br><sub>An open source Project management tool based on Laravel and Filament</sub></td>
-<td align="right"><b>1,096</b></td>
+<td align="right"><b>1,097</b></td>
 <td align="right">335</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Akramz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow"><b>Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow</b></a><br><sub>Notes &amp; exercise solutions of Part I from the book: &quot;Hands-On ML with Scikit-Learn, Keras &amp; TensorFlow: Concepts, Tools…</sub></td>
-<td align="right"><b>1,083</b></td>
+<td align="right"><b>1,084</b></td>
 <td align="right">422</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/Terminator"><b>ZeroMemoryEx/Terminator</b></a><br><sub>Reproducing Spyboy technique to terminate all EDR/XDR/AVs processes</sub></td>
-<td align="right"><b>1,062</b></td>
+<td align="right"><b>1,063</b></td>
 <td align="right">174</td>
 <td>C++</td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/meel-hd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meel-hd/lofi-engine"><b>meel-hd/lofi-engine</b></a><br><sub>Generate LoFi music on the go, offline and locally.</sub></td>
-<td align="right"><b>1,036</b></td>
+<td align="right"><b>1,037</b></td>
 <td align="right">93</td>
 <td>Svelte</td>
 </tr>

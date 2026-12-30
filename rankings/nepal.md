@@ -82,29 +82,29 @@
 <td align="right">9</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/onthespot"><b>casualsnek/onthespot</b></a><br><sub>qt based music downloader written in python</sub></td>
 <td align="right"><b>1,252</b></td>
-<td align="right">223</td>
+<td align="right">224</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/bishwaghimire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bishwaghimire/ai-learning-roadmaps"><b>bishwaghimire/ai-learning-roadmaps</b></a><br><sub>A complete, structured hub for learning Artificial Intelligence — covering AI, Machine Learning, Deep Learning, and Dat…</sub></td>
-<td align="right"><b>1,246</b></td>
-<td align="right">142</td>
+<td align="right"><b>1,248</b></td>
+<td align="right">143</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/QaidVoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough"><b>QaidVoid/Complete-Single-GPU-Passthrough</b></a><br><sub>Single GPU VFIO Passthrough Guide</sub></td>
-<td align="right"><b>1,141</b></td>
-<td align="right">52</td>
-<td>Shell</td>
+<td><img src="https://github.com/antigem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antigem/antigem"><b>antigem/antigem</b></a><br><sub>A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to provide a full Android coding…</sub></td>
+<td align="right"><b>1,200</b></td>
+<td align="right">359</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/antigem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antigem/antigem"><b>antigem/antigem</b></a><br><sub>A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to provide a full Android coding…</sub></td>
-<td align="right"><b>1,135</b></td>
-<td align="right">340</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/QaidVoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough"><b>QaidVoid/Complete-Single-GPU-Passthrough</b></a><br><sub>Single GPU VFIO Passthrough Guide</sub></td>
+<td align="right"><b>1,140</b></td>
+<td align="right">52</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -738,12 +738,12 @@
 | JavaScript | 14 | ██████▋ | 5.0k | #8 <a href="https://github.com/Subash/Prepros">Subash/Prepros</a> |
 | No language detected | 10 | ████▊ | 4.9k | #10 <a href="https://github.com/bishwaghimire/ai-learning-roadmaps">bishwaghimire/ai-learning-roadmaps</a> |
 | TypeScript | 8 | ███▊ | 7.8k | #4 <a href="https://github.com/codse/animata">codse/animata</a> |
-| Kotlin | 4 | █▉ | 4.0k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
+| Kotlin | 4 | █▉ | 4.1k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
 | PHP | 4 | █▉ | 1.8k | #13 <a href="https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10">Prajwal100/Complete-Ecommerce-in-larave…</a> |
 | HTML | 4 | █▉ | 1.4k | #32 <a href="https://github.com/NischalDawadi/Hyprlust">NischalDawadi/Hyprlust</a> |
 | Java | 3 | █▍ | 1.1k | #44 <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example">gtiwari333/spring-boot-real-world-web-a…</a> |
 | Go | 2 | █ | 965 | #31 <a href="https://github.com/dipeshdulal/clean-gin">dipeshdulal/clean-gin</a> |
-| Shell | 1 | ▌ | 1.1k | #11 <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough">QaidVoid/Complete-Single-GPU-Passthrough</a> |
+| Shell | 1 | ▌ | 1.1k | #12 <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough">QaidVoid/Complete-Single-GPU-Passthrough</a> |
 | Jupyter Notebook | 1 | ▌ | 735 | #18 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
 | PowerShell | 1 | ▌ | 453 | #33 <a href="https://github.com/shishir0x/GoogleUnlimited">shishir0x/GoogleUnlimited</a> |
 | Svelte | 1 | ▌ | 434 | #39 <a href="https://github.com/friendofsvelte/tipex">friendofsvelte/tipex</a> |

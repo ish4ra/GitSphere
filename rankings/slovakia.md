@@ -172,28 +172,28 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/madox2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madox2/vim-ai"><b>madox2/vim-ai</b></a><br><sub>AI-powered code assistant for Vim. OpenAI and ChatGPT plugin for Vim and Neovim.</sub></td>
-<td align="right"><b>1,192</b></td>
-<td align="right">110</td>
+<td align="right"><b>1,194</b></td>
+<td align="right">111</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/test-reporter"><b>dorny/test-reporter</b></a><br><sub>Displays test results from popular testing frameworks directly in GitHub</sub></td>
-<td align="right"><b>1,189</b></td>
+<td align="right"><b>1,190</b></td>
 <td align="right">324</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/wessamlauf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wessamlauf/homeassistant-frosted-glass-themes"><b>wessamlauf/homeassistant-frosted-glass-themes</b></a><br><sub>✨ Beautiful and modern Theme for Home Assistant</sub></td>
-<td align="right"><b>1,120</b></td>
-<td align="right">29</td>
+<td align="right"><b>1,118</b></td>
+<td align="right">30</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/mkottman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkottman/AndroLua"><b>mkottman/AndroLua</b></a><br><sub>Lua and LuaJava ported to Android</sub></td>
-<td align="right"><b>1,115</b></td>
+<td align="right"><b>1,116</b></td>
 <td align="right">302</td>
 <td>C</td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/AlephNullSK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlephNullSK/dnsgen"><b>AlephNullSK/dnsgen</b></a><br><sub>DNSGen is a powerful and flexible DNS name permutation tool designed for security researchers and penetration testers.…</sub></td>
-<td align="right"><b>1,088</b></td>
+<td align="right"><b>1,087</b></td>
 <td align="right">130</td>
 <td>Python</td>
 </tr>

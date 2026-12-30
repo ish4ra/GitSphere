@@ -243,8 +243,8 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/pixerize"><img src="https://avatars.githubusercontent.com/u/40294788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pixerize"><b>Djordje Sajlovic</b></a><br><sub>&#64;pixerize · 1 followers</sub></td>
-<td align="right"><b>1,090</b></td>
-<td align="right">1,090</td>
+<td align="right"><b>1,093</b></td>
+<td align="right">1,093</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -946,12 +946,12 @@
 | 110 | [Zerina Ibrulj](https://github.com/zerinaibrulj) <sub>&#64;zerinaibrulj</sub> | **287** | 283 | 0 | 0 | 0 |
 | 111 | [Kerim Šikalo](https://github.com/KerimSikalo) <sub>&#64;KerimSikalo</sub> | **286** | 254 | 23 | 6 | 0 |
 | 112 | [Nejra Muminović](https://github.com/mnejra03) <sub>&#64;mnejra03</sub> | **278** | 273 | 0 | 0 | 0 |
-| 113 | [Danis Preldžić](https://github.com/Danis96) <sub>&#64;Danis96</sub> | **277** | 140 | 121 | 0 | 0 |
-| 114 | [Tarik Kreso](https://github.com/kr3s0) <sub>&#64;kr3s0</sub> | **276** | 71 | 76 | 87 | 41 |
-| 115 | [Baleshevich Srdjan](https://github.com/BaleshSrle) <sub>&#64;BaleshSrle</sub> | **275** | 166 | 3 | 2 | 103 |
-| 116 | [Amar Čerim](https://github.com/bambooch) <sub>&#64;bambooch</sub> | **273** | 265 | 0 | 3 | 0 |
-| 117 | [Merjem Alić](https://github.com/alicmerjem) <sub>&#64;alicmerjem</sub> | **267** | 252 | 6 | 0 | 0 |
-| 118 | [Branko Simić](https://github.com/brankosimic) <sub>&#64;brankosimic</sub> | **265** | 244 | 12 | 0 | 1 |
+| 113 | [Branko Simić](https://github.com/brankosimic) <sub>&#64;brankosimic</sub> | **277** | 256 | 12 | 0 | 1 |
+| 114 | [Danis Preldžić](https://github.com/Danis96) <sub>&#64;Danis96</sub> | **277** | 140 | 121 | 0 | 0 |
+| 115 | [Tarik Kreso](https://github.com/kr3s0) <sub>&#64;kr3s0</sub> | **276** | 71 | 76 | 87 | 41 |
+| 116 | [Baleshevich Srdjan](https://github.com/BaleshSrle) <sub>&#64;BaleshSrle</sub> | **275** | 166 | 3 | 2 | 103 |
+| 117 | [Amar Čerim](https://github.com/bambooch) <sub>&#64;bambooch</sub> | **273** | 265 | 0 | 3 | 0 |
+| 118 | [Merjem Alić](https://github.com/alicmerjem) <sub>&#64;alicmerjem</sub> | **267** | 252 | 6 | 0 | 0 |
 | 119 | [Amir](https://github.com/SuljkanovicAmir) <sub>&#64;SuljkanovicAmir</sub> | **259** | 231 | 28 | 0 | 0 |
 | 120 | [Nedim Jugo](https://github.com/NedimJugo) <sub>&#64;NedimJugo</sub> | **258** | 252 | 0 | 0 | 0 |
 | 121 | [Riyad H](https://github.com/rico-77) <sub>&#64;rico-77</sub> | **257** | 254 | 0 | 0 | 0 |
@@ -1027,9 +1027,9 @@
 | 191 | [Anes Ćenanović](https://github.com/AnesCenanovic) <sub>&#64;AnesCenanovic</sub> | **167** | 88 | 53 | 25 | 0 |
 | 192 | [Ajdin Lojic](https://github.com/ajdinl) <sub>&#64;ajdinl</sub> | **162** | 154 | 5 | 0 | 0 |
 | 193 | [Berin](https://github.com/BerinS) <sub>&#64;BerinS</sub> | **162** | 153 | 8 | 0 | 0 |
-| 194 | [Tarik Sorguč](https://github.com/sorgerator) <sub>&#64;sorgerator</sub> | **161** | 142 | 4 | 0 | 0 |
-| 195 | [Admir Voloder](https://github.com/voloder) <sub>&#64;voloder</sub> | **161** | 89 | 9 | 1 | 55 |
-| 196 | [SlavenDj](https://github.com/SlavenDj) <sub>&#64;SlavenDj</sub> | **161** | 51 | 50 | 0 | 47 |
+| 194 | [SlavenDj](https://github.com/SlavenDj) <sub>&#64;SlavenDj</sub> | **162** | 51 | 50 | 0 | 48 |
+| 195 | [Tarik Sorguč](https://github.com/sorgerator) <sub>&#64;sorgerator</sub> | **161** | 142 | 4 | 0 | 0 |
+| 196 | [Admir Voloder](https://github.com/voloder) <sub>&#64;voloder</sub> | **161** | 89 | 9 | 1 | 55 |
 | 197 | [Vlado Djerek](https://github.com/volatilemolotov) <sub>&#64;volatilemolotov</sub> | **155** | 67 | 15 | 54 | 4 |
 | 198 | [Vedad Šoše](https://github.com/vedadsose) <sub>&#64;vedadsose</sub> | **154** | 130 | 18 | 1 | 0 |
 | 199 | [Samir Halilčević](https://github.com/riemass) <sub>&#64;riemass</sub> | **153** | 50 | 32 | 61 | 10 |
@@ -1895,7 +1895,7 @@
 | 7 | [Nedim Tokić](https://github.com/nedimtokic) <sub>&#64;nedimtokic</sub> | **138** | #81 |
 | 8 | [Marko Lisica](https://github.com/marko-lisica) <sub>&#64;marko-lisica</sub> | **128** | #34 |
 | 9 | [Asmir Avdicevic](https://github.com/Arqu) <sub>&#64;Arqu</sub> | **104** | #68 |
-| 10 | [Tarik Kreso](https://github.com/kr3s0) <sub>&#64;kr3s0</sub> | **87** | #114 |
+| 10 | [Tarik Kreso](https://github.com/kr3s0) <sub>&#64;kr3s0</sub> | **87** | #115 |
 
 </details>
 
@@ -1908,7 +1908,7 @@
 | 🥈 | [Abdagić Hamza](https://github.com/ghostrider0470) <sub>&#64;ghostrider0470</sub> | **324** | #8 |
 | 🥉 | [Marko Lisica](https://github.com/marko-lisica) <sub>&#64;marko-lisica</sub> | **194** | #34 |
 | 4 | [Goran Jović](https://github.com/goran1010) <sub>&#64;goran1010</sub> | **169** | #9 |
-| 5 | [Baleshevich Srdjan](https://github.com/BaleshSrle) <sub>&#64;BaleshSrle</sub> | **103** | #115 |
+| 5 | [Baleshevich Srdjan](https://github.com/BaleshSrle) <sub>&#64;BaleshSrle</sub> | **103** | #116 |
 | 6 | [Bojan Stankovic](https://github.com/BJNSTNKVC) <sub>&#64;BJNSTNKVC</sub> | **100** | #53 |
 | 7 | [Bakir Gracic](https://github.com/bakirgdev) <sub>&#64;bakirgdev</sub> | **88** | #27 |
 | 8 | [Omar Zunic](https://github.com/omznc) <sub>&#64;omznc</sub> | **77** | #11 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,299 discovered developers (999 awaiting measurement).
+- **Measured:** 1,300 of 2,302 discovered developers (1,002 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 74 of 123 in round 1.
+- **Location discovery:** term 77 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

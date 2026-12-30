@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/sivers"><img src="https://avatars.githubusercontent.com/u/181505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sivers"><b>Derek Sivers</b></a><br><sub>&#64;sivers</sub></td>
 <td align="right"><b>1,244</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/curiouskiwi"><img src="https://avatars.githubusercontent.com/u/6343970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curiouskiwi"><b>Brenda Anderson</b></a><br><sub>&#64;curiouskiwi</sub></td>
-<td align="right"><b>1,097</b></td>
+<td align="right"><b>1,098</b></td>
 <td align="right">12</td>
 <td><sub>Masterton, New Zealand</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/timClicks"><img src="https://avatars.githubusercontent.com/u/27889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timClicks"><b>Tim McNamara</b></a><br><sub>&#64;timClicks</sub></td>
-<td align="right"><b>793</b></td>
+<td align="right"><b>792</b></td>
 <td align="right">246</td>
 <td><sub>Wellington, New Zealand</sub></td>
 </tr>
@@ -973,14 +973,14 @@
 | 331 | [James Moriarty](https://github.com/jamesmoriarty) <sub>&#64;jamesmoriarty</sub> | **96** | 100 | <sub>Hawke&#39;s Bay / Wellington, New Z…</sub> |
 | 332 | [Tane Morgan](https://github.com/tanem) <sub>&#64;tanem</sub> | **96** | 78 | <sub>New Zealand</sub> |
 | 333 | [Bruce Hoult](https://github.com/brucehoult) <sub>&#64;brucehoult</sub> | **96** | 60 | <sub>Kerikeri, New Zealand</sub> |
-| 334 | [Fabian Cook](https://github.com/fabiancook) <sub>&#64;fabiancook</sub> | **95** | 109 | <sub>Napier, New Zealand</sub> |
-| 335 | [Rebecca Stevens](https://github.com/RebeccaStevens) <sub>&#64;RebeccaStevens</sub> | **95** | 99 | <sub>Wellington, New Zealand</sub> |
-| 336 | [Siddhesh Zantye](https://github.com/FusionSid) <sub>&#64;FusionSid</sub> | **95** | 74 | <sub>Auckland, New Zealand</sub> |
-| 337 | [Jethro Carr](https://github.com/jethrocarr) <sub>&#64;jethrocarr</sub> | **95** | 65 | <sub>Wellington, New Zealand</sub> |
-| 338 | [RaidTheWeb](https://github.com/RaidTheWeb) <sub>&#64;RaidTheWeb</sub> | **95** | 59 | <sub>New Zealand</sub> |
-| 339 | [Simran Dhiman](https://github.com/simran2104) <sub>&#64;simran2104</sub> | **95** | 47 | <sub>Wellington, New Zealand</sub> |
-| 340 | [Jason Ryan](https://github.com/jasonwryan) <sub>&#64;jasonwryan</sub> | **95** | 11 | <sub>New Zealand</sub> |
-| 341 | [Matt Morrison](https://github.com/sl1pm4t) <sub>&#64;sl1pm4t</sub> | **95** | 0 | <sub>Auckland</sub> |
+| 334 | [Matt Morrison](https://github.com/sl1pm4t) <sub>&#64;sl1pm4t</sub> | **96** | 0 | <sub>Auckland</sub> |
+| 335 | [Fabian Cook](https://github.com/fabiancook) <sub>&#64;fabiancook</sub> | **95** | 109 | <sub>Napier, New Zealand</sub> |
+| 336 | [Rebecca Stevens](https://github.com/RebeccaStevens) <sub>&#64;RebeccaStevens</sub> | **95** | 99 | <sub>Wellington, New Zealand</sub> |
+| 337 | [Siddhesh Zantye](https://github.com/FusionSid) <sub>&#64;FusionSid</sub> | **95** | 74 | <sub>Auckland, New Zealand</sub> |
+| 338 | [Jethro Carr](https://github.com/jethrocarr) <sub>&#64;jethrocarr</sub> | **95** | 65 | <sub>Wellington, New Zealand</sub> |
+| 339 | [RaidTheWeb](https://github.com/RaidTheWeb) <sub>&#64;RaidTheWeb</sub> | **95** | 59 | <sub>New Zealand</sub> |
+| 340 | [Simran Dhiman](https://github.com/simran2104) <sub>&#64;simran2104</sub> | **95** | 47 | <sub>Wellington, New Zealand</sub> |
+| 341 | [Jason Ryan](https://github.com/jasonwryan) <sub>&#64;jasonwryan</sub> | **95** | 11 | <sub>New Zealand</sub> |
 | 342 | [Rustam](https://github.com/rusq) <sub>&#64;rusq</sub> | **94** | 112 | <sub>New Zealand</sub> |
 | 343 | [David Lu](https://github.com/davidlu1001) <sub>&#64;davidlu1001</sub> | **94** | 73 | <sub>Auckland, New Zealand</sub> |
 | 344 | [Jason Shen](https://github.com/jason-shen) <sub>&#64;jason-shen</sub> | **94** | 72 | <sub>Auckland, New Zealand</sub> |
@@ -993,11 +993,11 @@
 | 351 | [Thomas Hobson](https://github.com/HexF) <sub>&#64;HexF</sub> | **92** | 117 | <sub>Christchurch, New Zealand</sub> |
 | 352 | [geecat](https://github.com/intellecat) <sub>&#64;intellecat</sub> | **92** | 34 | <sub>NZ</sub> |
 | 353 | [Richard Lobb](https://github.com/trampgeek) <sub>&#64;trampgeek</sub> | **92** | 27 | <sub>Christchurch, New Zealand</sub> |
-| 354 | [Wilco Terink](https://github.com/WilcoTerink) <sub>&#64;WilcoTerink</sub> | **92** | 20 | <sub>Christchurch, New Zealand</sub> |
-| 355 | [Josh Burton](https://github.com/josh-burton) <sub>&#64;josh-burton</sub> | **91** | 99 | <sub>Auckland, New Zealand</sub> |
-| 356 | [Michael Ludvig](https://github.com/mludvig) <sub>&#64;mludvig</sub> | **91** | 94 | <sub>Auckland</sub> |
-| 357 | [Aurynn Shaw](https://github.com/aurynn) <sub>&#64;aurynn</sub> | **91** | 31 | <sub>Wellington, New Zealand</sub> |
-| 358 | [Zemo Ai](https://github.com/aizhimou) <sub>&#64;aizhimou</sub> | **91** | 26 | <sub>Auckland, New Zealand</sub> |
+| 354 | [Zemo Ai](https://github.com/aizhimou) <sub>&#64;aizhimou</sub> | **92** | 26 | <sub>Auckland, New Zealand</sub> |
+| 355 | [Wilco Terink](https://github.com/WilcoTerink) <sub>&#64;WilcoTerink</sub> | **92** | 20 | <sub>Christchurch, New Zealand</sub> |
+| 356 | [Josh Burton](https://github.com/josh-burton) <sub>&#64;josh-burton</sub> | **91** | 99 | <sub>Auckland, New Zealand</sub> |
+| 357 | [Michael Ludvig](https://github.com/mludvig) <sub>&#64;mludvig</sub> | **91** | 94 | <sub>Auckland</sub> |
+| 358 | [Aurynn Shaw](https://github.com/aurynn) <sub>&#64;aurynn</sub> | **91** | 31 | <sub>Wellington, New Zealand</sub> |
 | 359 | [Dimitriy Lopanov](https://github.com/LdDl) <sub>&#64;LdDl</sub> | **90** | 85 | <sub>New Zealand</sub> |
 | 360 | [Paul Campbell](https://github.com/MoonbaseOtago) <sub>&#64;MoonbaseOtago</sub> | **90** | 26 | <sub>Dunedin NZ</sub> |
 | 361 | [Stephen Andrews](https://github.com/stephenandrews) <sub>&#64;stephenandrews</sub> | **90** | 20 | <sub>Tauranga, New Zealand</sub> |

@@ -535,38 +535,38 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/cnidev"><img src="https://avatars.githubusercontent.com/u/18330038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cnidev"><b>N&#39;golo Issa Coulibaly</b></a><br><sub>&#64;cnidev</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">25</td>
-<td><sub>Abidjan/Ivory Coast</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/Zoul-GoG"><img src="https://avatars.githubusercontent.com/u/58108234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zoul-GoG"><b>Zoul-GoG</b></a><br><sub>&#64;Zoul-GoG</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">22</td>
 <td><sub>Abidjan</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/sylvestreseni"><img src="https://avatars.githubusercontent.com/u/10410330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sylvestreseni"><b>sylvestreseni</b></a><br><sub>&#64;sylvestreseni</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">6</td>
 <td><sub>Côte d&#39;Ivoire, Abidjan , Cocody</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/mxdjo"><img src="https://avatars.githubusercontent.com/u/36038469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxdjo"><b>Mario Fadegnon</b></a><br><sub>&#64;mxdjo</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">161</td>
 <td><sub>Abidjan (Côte d&#39;Ivoire)</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/itsketii"><img src="https://avatars.githubusercontent.com/u/260279161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsketii"><b>Kouadio Ketsia Marie-Aude Affoua</b></a><br><sub>&#64;itsketii</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">30</td>
 <td><sub>Grand-Bassam, Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/cnidev"><img src="https://avatars.githubusercontent.com/u/18330038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cnidev"><b>N&#39;golo Issa Coulibaly</b></a><br><sub>&#64;cnidev</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">25</td>
+<td><sub>Abidjan/Ivory Coast</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -1675,7 +1675,7 @@
 | Abidjan - Cote d&#39;Ivoire | 4 | ▏ | #47 <a href="https://github.com/ysrael-aime-ndri">&#64;ysrael-aime-ndri</a> |
 | Côte d&#39;Ivoire - Abidjan | 3 | ▏ | #72 <a href="https://github.com/ferdikam">&#64;ferdikam</a> |
 | Grand Bassam | 3 | ▏ | #73 <a href="https://github.com/luuuc">&#64;luuuc</a> |
-| Abidjan (Côte d&#39;Ivoire) | 3 | ▏ | #77 <a href="https://github.com/mxdjo">&#64;mxdjo</a> |
+| Abidjan (Côte d&#39;Ivoire) | 3 | ▏ | #76 <a href="https://github.com/mxdjo">&#64;mxdjo</a> |
 | Abidjan (Ivory Coast) | 3 | ▏ | #227 <a href="https://github.com/felver-dev">&#64;felver-dev</a> |
 | Cocody | 3 | ▏ | #250 <a href="https://github.com/AlMoustapha01">&#64;AlMoustapha01</a> |
 | Abidjan-Côte d&#39;Ivoire | 3 | ▏ | #266 <a href="https://github.com/AndersonKouadioDev">&#64;AndersonKouadioDev</a> |

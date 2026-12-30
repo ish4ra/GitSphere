@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/guard-skills"><b>amElnagdy/guard-skills</b></a><br><sub>Guard skills for coding agents, quality gates that catch AI-generated failure modes in code, tests, and docs</sub></td>
-<td align="right"><b>1,353</b></td>
+<td align="right"><b>1,354</b></td>
 <td align="right">143</td>
 <td>—</td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/moazbuilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moazbuilds/claudeclaw"><b>moazbuilds/claudeclaw</b></a><br><sub>A lightweight, open-source OpenClaw version built into your Claude Code.</sub></td>
-<td align="right"><b>1,337</b></td>
+<td align="right"><b>1,339</b></td>
 <td align="right">241</td>
 <td>TypeScript</td>
 </tr>
@@ -326,8 +326,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/emadshanab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emadshanab/Nuclei-Templates-Collection"><b>emadshanab/Nuclei-Templates-Collection</b></a><br><sub>Nuclei Templates Collection</sub></td>
-<td align="right"><b>1,225</b></td>
-<td align="right">298</td>
+<td align="right"><b>1,226</b></td>
+<td align="right">297</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/streaming-vlm"><b>mit-han-lab/streaming-vlm</b></a><br><sub>StreamingVLM: Real-Time Understanding for Infinite Video Streams</sub></td>
+<td align="right"><b>1,148</b></td>
+<td align="right">71</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/harryadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harryadel/AI-ML-Driven-Companies-In-Egypt"><b>harryadel/AI-ML-Driven-Companies-In-Egypt</b></a><br><sub>A list of AI/ML driven companies in Egypt</sub></td>
 <td align="right"><b>1,143</b></td>
 <td align="right">88</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/streaming-vlm"><b>mit-han-lab/streaming-vlm</b></a><br><sub>StreamingVLM: Real-Time Understanding for Infinite Video Streams</sub></td>
-<td align="right"><b>1,143</b></td>
-<td align="right">71</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -368,14 +368,14 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/photoguard"><b>MadryLab/photoguard</b></a><br><sub>Raising the Cost of Malicious AI-Powered Image Editing</sub></td>
-<td align="right"><b>1,053</b></td>
+<td align="right"><b>1,054</b></td>
 <td align="right">97</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/abdullahtarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahtarek/football_analysis"><b>abdullahtarek/football&#95;analysis</b></a><br><sub>This repository contains a comprehensive computer vision/machine learning football project that uses YOLO for object de…</sub></td>
-<td align="right"><b>1,040</b></td>
+<td align="right"><b>1,041</b></td>
 <td align="right">345</td>
 <td>Jupyter Notebook</td>
 </tr>

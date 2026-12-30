@@ -179,14 +179,14 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/polterguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polterguy/magic"><b>polterguy/magic</b></a><br><sub>Instant SECURE Full Stack Apps and AI Agents</sub></td>
-<td align="right"><b>1,266</b></td>
-<td align="right">184</td>
+<td align="right"><b>1,268</b></td>
+<td align="right">185</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardMiniForMac"><b>AdguardTeam/AdGuardMiniForMac</b></a><br><sub>AdGuard Mini for macOS</sub></td>
-<td align="right"><b>1,197</b></td>
+<td align="right"><b>1,198</b></td>
 <td align="right">84</td>
 <td>TypeScript</td>
 </tr>
@@ -736,7 +736,7 @@
 | Go | 12 | ███████▍ | 74k | #1 <a href="https://github.com/AdguardTeam/AdGuardHome">AdguardTeam/AdGuardHome</a> |
 | JavaScript | 12 | ███████▍ | 33k | #2 <a href="https://github.com/zloirock/core-js">zloirock/core-js</a> |
 | Python | 9 | █████▌ | 5.8k | #26 <a href="https://github.com/TezRomacH/python-package-template">TezRomacH/python-package-template</a> |
-| TypeScript | 8 | ████▉ | 9.6k | #9 <a href="https://github.com/AdguardTeam/AdguardBrowserExtension">AdguardTeam/AdguardBrowserExtension</a> |
+| TypeScript | 8 | ████▉ | 9.7k | #9 <a href="https://github.com/AdguardTeam/AdguardBrowserExtension">AdguardTeam/AdguardBrowserExtension</a> |
 | Emacs Lisp | 7 | ████▎ | 4.8k | #25 <a href="https://github.com/dgutov/diff-hl">dgutov/diff-hl</a> |
 | C++ | 6 | ███▊ | 3.1k | #39 <a href="https://github.com/stachenov/quazip">stachenov/quazip</a> |
 | C | 4 | ██▌ | 3.7k | #13 <a href="https://github.com/pikvm/ustreamer">pikvm/ustreamer</a> |
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 331 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 86 of 105 in round 1.
+- **Location discovery:** term 89 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/IDouble"><img src="https://avatars.githubusercontent.com/u/18186995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a><br><sub>&#64;IDouble</sub></td>
-<td align="right"><b>64,081</b></td>
+<td align="right"><b>64,082</b></td>
 <td align="right">61</td>
 <td><sub>Alpen, Schweiz</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/sarlinpe"><img src="https://avatars.githubusercontent.com/u/15985472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarlinpe"><b>Paul-Edouard Sarlin</b></a><br><sub>&#64;sarlinpe</sub></td>
-<td align="right"><b>1,402</b></td>
+<td align="right"><b>1,403</b></td>
 <td align="right">43</td>
 <td><sub>Zurich, Switzerland</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/sandy081"><img src="https://avatars.githubusercontent.com/u/10746682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandy081"><b>Sandeep Somavarapu</b></a><br><sub>&#64;sandy081</sub></td>
-<td align="right"><b>1,324</b></td>
+<td align="right"><b>1,325</b></td>
 <td align="right">92</td>
 <td><sub>Zurich, Switzerland</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/jwagner"><img src="https://avatars.githubusercontent.com/u/293536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jwagner"><b>Jonas Wagner</b></a><br><sub>&#64;jwagner</sub></td>
-<td align="right"><b>1,205</b></td>
+<td align="right"><b>1,206</b></td>
 <td align="right">68</td>
 <td><sub>Zurich, Switzerland</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/0xced"><img src="https://avatars.githubusercontent.com/u/51363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xced"><b>Cédric Luthi</b></a><br><sub>&#64;0xced</sub></td>
-<td align="right"><b>1,191</b></td>
+<td align="right"><b>1,192</b></td>
 <td align="right">472</td>
 <td><sub>Fribourg, Switzerland</sub></td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/daniel149afonso"><img src="https://avatars.githubusercontent.com/u/182422760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daniel149afonso"><b>Daniel</b></a><br><sub>&#64;daniel149afonso</sub></td>
-<td align="right"><b>1,151</b></td>
+<td align="right"><b>1,149</b></td>
 <td align="right">35</td>
 <td><sub>Geneva, Switzerland</sub></td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/marcoroth"><img src="https://avatars.githubusercontent.com/u/6411752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcoroth"><b>Marco Roth</b></a><br><sub>&#64;marcoroth</sub></td>
 <td align="right"><b>1,139</b></td>
-<td align="right">320</td>
+<td align="right">321</td>
 <td><sub>Basel, Switzerland</sub></td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/lszomoru"><img src="https://avatars.githubusercontent.com/u/3372902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lszomoru"><b>Ladislau Szomoru</b></a><br><sub>&#64;lszomoru</sub></td>
-<td align="right"><b>880</b></td>
+<td align="right"><b>881</b></td>
 <td align="right">40</td>
 <td><sub>Zürich, Switzerland</sub></td>
 </tr>
@@ -549,17 +549,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/fabaff"><img src="https://avatars.githubusercontent.com/u/116184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabaff"><b>Fabian Affolter</b></a><br><sub>&#64;fabaff</sub></td>
+<td align="right"><b>780</b></td>
+<td align="right">167</td>
+<td><sub>Switzerland</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/simonaco"><img src="https://avatars.githubusercontent.com/u/1573904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonaco"><b>Simona Cotin</b></a><br><sub>&#64;simonaco</sub></td>
 <td align="right"><b>779</b></td>
 <td align="right">295</td>
 <td><sub>Zurich, Switzerland</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/fabaff"><img src="https://avatars.githubusercontent.com/u/116184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabaff"><b>Fabian Affolter</b></a><br><sub>&#64;fabaff</sub></td>
-<td align="right"><b>779</b></td>
-<td align="right">167</td>
-<td><sub>Switzerland</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/yrezgui"><img src="https://avatars.githubusercontent.com/u/1113976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yrezgui"><b>Yacine Rezgui</b></a><br><sub>&#64;yrezgui</sub></td>
-<td align="right"><b>763</b></td>
+<td align="right"><b>762</b></td>
 <td align="right">236</td>
 <td><sub>Zurich, Switzerland</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

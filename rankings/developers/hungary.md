@@ -816,7 +816,7 @@
 | 182 | [Lóránt Pintér](https://github.com/lptr) <sub>&#64;lptr</sub> | **79** | 123 | <sub>Hungary</sub> |
 | 183 | [Zoltan Polgar](https://github.com/Pozo) <sub>&#64;Pozo</sub> | **79** | 58 | <sub>Hungary</sub> |
 | 184 | [shmoergh](https://github.com/shmoergh) <sub>&#64;shmoergh</sub> | **79** | 11 | <sub>Budaørs, Hungary</sub> |
-| 185 | [László Bácsi](https://github.com/lackac) <sub>&#64;lackac</sub> | **78** | 121 | <sub>Gárdony, Hungary</sub> |
+| 185 | [László Bácsi](https://github.com/lackac) <sub>&#64;lackac</sub> | **78** | 122 | <sub>Gárdony, Hungary</sub> |
 | 186 | [Milad Vafaeifard](https://github.com/miladvafaeifard) <sub>&#64;miladvafaeifard</sub> | **77** | 182 | <sub>Hungary</sub> |
 | 187 | [Fluffy Kas](https://github.com/FluffyKas) <sub>&#64;FluffyKas</sub> | **77** | 40 | <sub>Hungary</sub> |
 | 188 | [devopstales](https://github.com/devopstales) <sub>&#64;devopstales</sub> | **77** | 0 | <sub>Budapest</sub> |

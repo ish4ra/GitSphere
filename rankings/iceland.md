@@ -138,13 +138,13 @@
 <td align="right">17</td>
 <td><img src="https://github.com/driftingly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driftingly/rector-laravel"><b>driftingly/rector-laravel</b></a><br><sub>Rector upgrades rules for Laravel</sub></td>
 <td align="right"><b>1,302</b></td>
-<td align="right">124</td>
+<td align="right">125</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Nolovenodie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nolovenodie/emby-crx"><b>Nolovenodie/emby-crx</b></a><br><sub>Emby 增强/美化 插件 (适用于 Chrome 内核浏览器 / EmbyServer)</sub></td>
-<td align="right"><b>1,252</b></td>
+<td align="right"><b>1,253</b></td>
 <td align="right">110</td>
 <td>JavaScript</td>
 </tr>

@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/a4koshin"><img src="https://avatars.githubusercontent.com/u/136695592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a4koshin"><b>Abdirahman Kooshin</b></a><br><sub>&#64;a4koshin</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>35</b></td>
 <td align="right">46</td>
 <td><sub>Mogadisho-Somalia</sub></td>
 </tr>
@@ -997,7 +997,7 @@
 | 355 | [Mohamed Ali Abdi](https://github.com/kavi-kv) <sub>&#64;kavi-kv</sub> | **6** | 57 | <sub>Muqdisho, Somalia</sub> |
 | 356 | [Abdirahman Abdulahi Mohamed](https://github.com/Elmi05) <sub>&#64;Elmi05</sub> | **6** | 51 | <sub>Somalia</sub> |
 | 357 | [Abdillahi Osman](https://github.com/Hajiabdi213) <sub>&#64;Hajiabdi213</sub> | **6** | 49 | <sub>Africa, Somalia</sub> |
-| 358 | [Lee Oswald](https://github.com/LeeOswald) <sub>&#64;LeeOswald</sub> | **6** | 46 | <sub>Somalia</sub> |
+| 358 | [Lee Oswald](https://github.com/LeeOswald) <sub>&#64;LeeOswald</sub> | **6** | 49 | <sub>Somalia</sub> |
 | 359 | [Jelle Hassan Ali](https://github.com/Jelle-Hassan-Ali) <sub>&#64;Jelle-Hassan-Ali</sub> | **6** | 37 | <sub>SOMALIA</sub> |
 | 360 | [Nimco Nuur](https://github.com/nimco-nuur) <sub>&#64;nimco-nuur</sub> | **6** | 37 | <sub>Mogadishu somalia</sub> |
 | 361 | [musab](https://github.com/Muscabbb) <sub>&#64;Muscabbb</sub> | **6** | 36 | <sub>Somalia</sub> |

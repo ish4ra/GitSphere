@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/shihabal3amri"><img src="https://avatars.githubusercontent.com/u/42039842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihabal3amri"><b>Shihab</b></a><br><sub>&#64;shihabal3amri</sub></td>
-<td align="right"><b>786</b></td>
+<td align="right"><b>787</b></td>
 <td align="right">18</td>
 <td><sub>Oman</sub></td>
 </tr>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/bshbsh404"><img src="https://avatars.githubusercontent.com/u/44275879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bshbsh404"><b>Bashir Hassan</b></a><br><sub>&#64;bshbsh404</sub></td>
 <td align="right"><b>27</b></td>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/dmsherazi"><img src="https://avatars.githubusercontent.com/u/6149070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmsherazi"><b>Dost Muhammad Shah</b></a><br><sub>&#64;dmsherazi</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">342</td>
+<td align="right">343</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>

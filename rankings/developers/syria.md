@@ -1391,7 +1391,7 @@
 | 741 | [Yazed Jouria](https://github.com/Yazed-Jouria) <sub>&#64;Yazed-Jouria</sub> | **4** | 0 | <sub>Syria/Damascus</sub> |
 | 742 | [Raghd Alshoufani](https://github.com/Raghdkun) <sub>&#64;Raghdkun</sub> | **3** | 111 | <sub>As Suwayda</sub> |
 | 743 | [Saed Al-Hanash](https://github.com/saedAlHanash) <sub>&#64;saedAlHanash</sub> | **3** | 55 | <sub>Damascus, Syria</sub> |
-| 744 | [Hamed](https://github.com/77hamed77) <sub>&#64;77hamed77</sub> | **3** | 50 | <sub>Syria - Edlib</sub> |
+| 744 | [Hamid Almurai](https://github.com/77hamed77) <sub>&#64;77hamed77</sub> | **3** | 50 | <sub>Syria - Edlib</sub> |
 | 745 | [Ammar Alibrahim](https://github.com/Ammaralibrahim) <sub>&#64;Ammaralibrahim</sub> | **3** | 50 | <sub>Damascus, Syria</sub> |
 | 746 | [إياد الفواز](https://github.com/iyadfawwaz) <sub>&#64;iyadfawwaz</sub> | **3** | 50 | <sub>سوريا</sub> |
 | 747 | [Riyad Al-Ali](https://github.com/Riyadhalali) <sub>&#64;Riyadhalali</sub> | **3** | 46 | <sub>HAMA</sub> |

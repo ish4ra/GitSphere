@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/theachoem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theachoem/storypad"><b>theachoem/storypad</b></a><br><sub>An open source diary &amp; journal app with over 100k downloads 🪴</sub></td>
-<td align="right"><b>1,074</b></td>
+<td align="right"><b>1,080</b></td>
 <td align="right">141</td>
 <td>Dart</td>
 </tr>

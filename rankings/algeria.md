@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/abdallahmehiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdallahmehiz/mpvKt"><b>abdallahmehiz/mpvKt</b></a><br><sub>A media player for android, based on mpv-android and built with Jetpack Compose.</sub></td>
-<td align="right"><b>1,338</b></td>
-<td align="right">95</td>
+<td align="right"><b>1,340</b></td>
+<td align="right">96</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -74,22 +74,22 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/Leaked-Credentials"><b>h4x0r-dz/Leaked-Credentials</b></a><br><sub>how to look for Leaked Credentials !</sub></td>
-<td align="right"><b>1,173</b></td>
-<td align="right">153</td>
+<td align="right"><b>1,174</b></td>
+<td align="right">154</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/M4sc3r4n0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M4sc3r4n0/Evil-Droid"><b>M4sc3r4n0/Evil-Droid</b></a></td>
-<td align="right"><b>1,101</b></td>
-<td align="right">459</td>
+<td align="right"><b>1,103</b></td>
+<td align="right">460</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/aissat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aissat/easy_localization"><b>aissat/easy&#95;localization</b></a><br><sub>Easy and Fast internationalizing your Flutter Apps</sub></td>
 <td align="right"><b>1,050</b></td>
-<td align="right">376</td>
+<td align="right">378</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/01walid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01walid/awesome-arabic"><b>01walid/awesome-arabic</b></a><br><sub>A curated list of awesome projects and dev/design resources for supporting Arabic computational needs.</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>568</b></td>
 <td align="right">171</td>
 <td>—</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
-- **Location discovery:** term 18 of 154 in round 1.
+- **Location discovery:** term 19 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

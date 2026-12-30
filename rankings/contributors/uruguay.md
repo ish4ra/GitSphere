@@ -179,11 +179,11 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/rpiaggio"><img src="https://avatars.githubusercontent.com/u/1895643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rpiaggio"><b>Raúl Piaggio</b></a><br><sub>&#64;rpiaggio · 8 followers</sub></td>
-<td align="right"><b>3,217</b></td>
-<td align="right">2,181</td>
-<td align="right">632</td>
-<td align="right">399</td>
+<td><a href="https://github.com/rpiaggio"><img src="https://avatars.githubusercontent.com/u/1895643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rpiaggio"><b>Raúl Piaggio</b></a><br><sub>&#64;rpiaggio · 9 followers</sub></td>
+<td align="right"><b>3,264</b></td>
+<td align="right">2,200</td>
+<td align="right">644</td>
+<td align="right">415</td>
 <td align="right">3</td>
 </tr>
 <tr>
@@ -656,6 +656,15 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/facundominguez"><img src="https://avatars.githubusercontent.com/u/1200667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/facundominguez"><b>Facundo Domínguez</b></a><br><sub>&#64;facundominguez · 93 followers</sub></td>
+<td align="right"><b>1,083</b></td>
+<td align="right">774</td>
+<td align="right">157</td>
+<td align="right">124</td>
+<td align="right">26</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/msaizar"><img src="https://avatars.githubusercontent.com/u/42105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msaizar"><b>msaizar</b></a><br><sub>&#64;msaizar · 30 followers</sub></td>
 <td align="right"><b>1,072</b></td>
 <td align="right">857</td>
@@ -664,7 +673,7 @@
 <td align="right">50</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/lfdominguez"><img src="https://avatars.githubusercontent.com/u/5604131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lfdominguez"><b>Luis Felipe Dominguez Vega</b></a><br><sub>&#64;lfdominguez · 58 followers</sub></td>
 <td align="right"><b>1,052</b></td>
 <td align="right">882</td>
@@ -673,7 +682,7 @@
 <td align="right">118</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/ignacionr"><img src="https://avatars.githubusercontent.com/u/1210985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ignacionr"><b>Ignacio Rodríguez</b></a><br><sub>&#64;ignacionr · 108 followers</sub></td>
 <td align="right"><b>1,046</b></td>
 <td align="right">1,027</td>
@@ -682,7 +691,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Artem7898"><img src="https://avatars.githubusercontent.com/u/60553304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artem7898"><b>Artem Alimpiev</b></a><br><sub>&#64;Artem7898 · 8 followers</sub></td>
 <td align="right"><b>1,022</b></td>
 <td align="right">804</td>
@@ -691,31 +700,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/RodrigoEspinosa"><img src="https://avatars.githubusercontent.com/u/1685621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodrigoEspinosa"><b>rec</b></a><br><sub>&#64;RodrigoEspinosa · 89 followers</sub></td>
-<td align="right"><b>1,022</b></td>
-<td align="right">626</td>
+<td align="right"><b>1,020</b></td>
+<td align="right">624</td>
 <td align="right">315</td>
 <td align="right">1</td>
 <td align="right">72</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/wwnbb"><img src="https://avatars.githubusercontent.com/u/5105340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wwnbb"><b>wwnbb</b></a><br><sub>&#64;wwnbb · 8 followers</sub></td>
 <td align="right"><b>1,008</b></td>
 <td align="right">992</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/facundominguez"><img src="https://avatars.githubusercontent.com/u/1200667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/facundominguez"><b>Facundo Domínguez</b></a><br><sub>&#64;facundominguez · 93 followers</sub></td>
-<td align="right"><b>1,000</b></td>
-<td align="right">733</td>
-<td align="right">153</td>
-<td align="right">87</td>
-<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -1891,7 +1891,7 @@
 | 🥉 | [Felipe Zipitría](https://github.com/fzipi) <sub>&#64;fzipi</sub> | **950** | #15 |
 | 4 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **706** | #40 |
 | 5 | [Nicolas Gorga](https://github.com/NicolasGorga) <sub>&#64;NicolasGorga</sub> | **433** | #80 |
-| 6 | [Raúl Piaggio](https://github.com/rpiaggio) <sub>&#64;rpiaggio</sub> | **399** | #18 |
+| 6 | [Raúl Piaggio](https://github.com/rpiaggio) <sub>&#64;rpiaggio</sub> | **415** | #18 |
 | 7 | [Juan Manuel Pereira](https://github.com/jotaemepereira) <sub>&#64;jotaemepereira</sub> | **249** | #97 |
 | 8 | [guidodinello](https://github.com/guidodinello) <sub>&#64;guidodinello</sub> | **204** | #20 |
 | 9 | [Lucas Lois](https://github.com/lucasloisp) <sub>&#64;lucasloisp</sub> | **167** | #98 |

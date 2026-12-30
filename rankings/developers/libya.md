@@ -1133,9 +1133,9 @@
 | 491 | [Muetaz-balllah](https://github.com/Muetaz-Balllah) <sub>&#64;Muetaz-Balllah</sub> | **2** | 29 | <sub>Libya</sub> |
 | 492 | [ahmed alhrary](https://github.com/alhraryahmed) <sub>&#64;alhraryahmed</sub> | **2** | 26 | <sub>Libya</sub> |
 | 493 | [samurai.dev-&#95;-](https://github.com/samurai-dev-pokemon) <sub>&#64;samurai-dev-pokemon</sub> | **2** | 25 | <sub>Tripoli, Libya</sub> |
-| 494 | [هاشم محمد](https://github.com/hashmmohmed466-wq) <sub>&#64;hashmmohmed466-wq</sub> | **2** | 22 | <sub>Libia</sub> |
-| 495 | [Dante.24](https://github.com/Mohamed-Ly) <sub>&#64;Mohamed-Ly</sub> | **2** | 22 | <sub>Libya</sub> |
-| 496 | [Taha Fathallah](https://github.com/dRz3r00t) <sub>&#64;dRz3r00t</sub> | **2** | 21 | <sub>Tripoli-Libya</sub> |
+| 494 | [Taha Fathallah](https://github.com/dRz3r00t) <sub>&#64;dRz3r00t</sub> | **2** | 22 | <sub>Tripoli-Libya</sub> |
+| 495 | [هاشم محمد](https://github.com/hashmmohmed466-wq) <sub>&#64;hashmmohmed466-wq</sub> | **2** | 22 | <sub>Libia</sub> |
+| 496 | [Dante.24](https://github.com/Mohamed-Ly) <sub>&#64;Mohamed-Ly</sub> | **2** | 22 | <sub>Libya</sub> |
 | 497 | [Saif Walid](https://github.com/saif-w) <sub>&#64;saif-w</sub> | **2** | 18 | <sub>Libya</sub> |
 | 498 | [Hasan](https://github.com/hasan21AP) <sub>&#64;hasan21AP</sub> | **2** | 16 | <sub>Libya, Misrataue</sub> |
 | 499 | [Abduarahman Bazena](https://github.com/abazena) <sub>&#64;abazena</sub> | **2** | 15 | <sub>Libya</sub> |

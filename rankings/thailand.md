@@ -326,21 +326,21 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/thClaws.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thClaws/thClaws"><b>thClaws/thClaws</b></a><br><sub>Open-source AI agent harness in native Rust — GUI, CLI, headless, and webapp from one binary. Multi-provider, MCP, skil…</sub></td>
-<td align="right"><b>1,291</b></td>
+<td align="right"><b>1,295</b></td>
 <td align="right">198</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/jiangqizheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiangqizheng/BlueSea"><b>jiangqizheng/BlueSea</b></a><br><sub>BlueSea，一个有趣的英语学习扩展，支持划词翻译、单词高亮、单词弹幕、记忆曲线复习、词频统计...</sub></td>
-<td align="right"><b>1,237</b></td>
+<td align="right"><b>1,238</b></td>
 <td align="right">109</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/syabro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syabro/neat-annotations"><b>syabro/neat-annotations</b></a><br><sub>Hand-drawn CSS annotations for inline content</sub></td>
-<td align="right"><b>1,210</b></td>
+<td align="right"><b>1,213</b></td>
 <td align="right">28</td>
 <td>HTML</td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/PyThaiNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyThaiNLP/pythainlp"><b>PyThaiNLP/pythainlp</b></a><br><sub>Thai natural language processing in Python</sub></td>
 <td align="right"><b>1,180</b></td>
-<td align="right">313</td>
+<td align="right">317</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -375,8 +375,8 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/SubConverter-Extended"><b>Aethersailor/SubConverter-Extended</b></a><br><sub>A subconverter-based subscription conversion backend for multiple proxy clients, with support for Mihomo Proxy Provider…</sub></td>
-<td align="right"><b>1,122</b></td>
-<td align="right">139</td>
+<td align="right"><b>1,125</b></td>
+<td align="right">138</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/moggieuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moggieuk/Happy-Hare"><b>moggieuk/Happy-Hare</b></a><br><sub>MMU software driver for Klipper (ERCF, Tradrack, Box Turtle, Night Owl, QuattroBox, Angry Beaver, 3MS, VVD, KMS, EMU...)</sub></td>
-<td align="right"><b>1,092</b></td>
+<td align="right"><b>1,094</b></td>
 <td align="right">268</td>
 <td>Python</td>
 </tr>
@@ -739,7 +739,7 @@
 | C# | 6 | ███ | 17k | #3 <a href="https://github.com/StockSharp/StockSharp">StockSharp/StockSharp</a> |
 | Go | 6 | ███ | 12k | #9 <a href="https://github.com/parnurzeal/gorequest">parnurzeal/gorequest</a> |
 | Kotlin | 4 | ██ | 5.5k | #16 <a href="https://github.com/akexorcist/round-corner-progress-bar">akexorcist/round-corner-progress-bar</a> |
-| Rust | 4 | ██ | 3.3k | #44 <a href="https://github.com/thClaws/thClaws">thClaws/thClaws</a> |
+| Rust | 4 | ██ | 3.4k | #44 <a href="https://github.com/thClaws/thClaws">thClaws/thClaws</a> |
 | HTML | 4 | ██ | 3.2k | #46 <a href="https://github.com/syabro/neat-annotations">syabro/neat-annotations</a> |
 | Shell | 3 | █▌ | 9.9k | #5 <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules">Aethersailor/Custom&#95;OpenClash&#95;Rules</a> |
 | C++ | 3 | █▌ | 4.8k | #13 <a href="https://github.com/worawit/blutter">worawit/blutter</a> |

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/rofi-themes-collection"><b>newmanls/rofi-themes-collection</b></a><br><sub>Themes Collection for Rofi Launcher</sub></td>
-<td align="right"><b>1,052</b></td>
+<td align="right"><b>1,051</b></td>
 <td align="right">65</td>
 <td>—</td>
 </tr>

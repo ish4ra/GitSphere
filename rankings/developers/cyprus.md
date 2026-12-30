@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/lyushher"><img src="https://avatars.githubusercontent.com/u/77115759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lyushher"><b>Firdevs Akbayır</b></a><br><sub>&#64;lyushher</sub></td>
-<td align="right"><b>1,063</b></td>
+<td align="right"><b>1,061</b></td>
 <td align="right">43</td>
 <td><sub>Northern Cyprus</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/chromealex"><img src="https://avatars.githubusercontent.com/u/5654506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chromealex"><b>Alex Silaev</b></a><br><sub>&#64;chromealex</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">90</td>
 <td><sub>Paphos, Cyprus</sub></td>
 </tr>
@@ -956,7 +956,7 @@
 | 314 | [Jack Hadjicosti](https://github.com/JackM36) <sub>&#64;JackM36</sub> | **29** | 5 | <sub>Nicosia, Cyprus</sub> |
 | 315 | [Vadim Manaenko](https://github.com/Vourhey) <sub>&#64;Vourhey</sub> | **28** | 122 | <sub>Limassol, Cyprus</sub> |
 | 316 | [Alexey Strokin](https://github.com/astrokin) <sub>&#64;astrokin</sub> | **28** | 96 | <sub>Limassol</sub> |
-| 317 | [Christos Christodoulou](https://github.com/chr7stos) <sub>&#64;chr7stos</sub> | **28** | 81 | <sub>Cyprus</sub> |
+| 317 | [Christos Christodoulou](https://github.com/chr7stos) <sub>&#64;chr7stos</sub> | **28** | 83 | <sub>Cyprus</sub> |
 | 318 | [Arjan van Eersel](https://github.com/arjanvaneersel) <sub>&#64;arjanvaneersel</sub> | **28** | 69 | <sub>Cyprus</sub> |
 | 319 | [Shumaf Lovpache](https://github.com/Soarex16) <sub>&#64;Soarex16</sub> | **28** | 66 | <sub>Cyprus</sub> |
 | 320 | [Richie McColl](https://github.com/richiemccoll) <sub>&#64;richiemccoll</sub> | **28** | 63 | <sub>Larnaca, Cyprus</sub> |
@@ -1559,7 +1559,7 @@
 | 901 | [Malik](https://github.com/malikdoksoz) <sub>&#64;malikdoksoz</sub> | **9** | 149 | <sub>Cyprus</sub> |
 | 902 | [Alex Khizhnyi](https://github.com/veksa) <sub>&#64;veksa</sub> | **9** | 106 | <sub>Cyprus, Limassol</sub> |
 | 903 | [Shahzaib](https://github.com/sshahzaiib) <sub>&#64;sshahzaiib</sub> | **9** | 94 | <sub>Limassol, CY</sub> |
-| 904 | [Ashutosh Sarangi](https://github.com/Ashutoshsarangi) <sub>&#64;Ashutoshsarangi</sub> | **9** | 83 | <sub>Limassol, Cyprus</sub> |
+| 904 | [Ashutosh Sarangi](https://github.com/Ashutoshsarangi) <sub>&#64;Ashutoshsarangi</sub> | **9** | 84 | <sub>Limassol, Cyprus</sub> |
 | 905 | [Charles Adikankwu](https://github.com/Charzy-1) <sub>&#64;Charzy-1</sub> | **9** | 73 | <sub>North Cyprus</sub> |
 | 906 | [Armen](https://github.com/mrAndersen) <sub>&#64;mrAndersen</sub> | **9** | 59 | <sub>Limassol</sub> |
 | 907 | [Igor](https://github.com/nekto007) <sub>&#64;nekto007</sub> | **9** | 59 | <sub>Limassol, Cyprus</sub> |
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,215 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 86 of 105 in round 1.
+- **Location discovery:** term 89 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

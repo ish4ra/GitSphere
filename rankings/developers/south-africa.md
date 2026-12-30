@@ -61,20 +61,20 @@
 <td align="right">6</td>
 <td><a href="https://github.com/fluffypony"><img src="https://avatars.githubusercontent.com/u/1944293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fluffypony"><b>Riccardo Spagni</b></a><br><sub>&#64;fluffypony</sub></td>
 <td align="right"><b>1,539</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/schalkventer"><img src="https://avatars.githubusercontent.com/u/14258328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schalkventer"><b>Schalk Venter</b></a><br><sub>&#64;schalkventer</sub></td>
-<td align="right"><b>1,179</b></td>
+<td align="right"><b>1,181</b></td>
 <td align="right">207</td>
 <td><sub>Cape Town, South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mikechiloane"><img src="https://avatars.githubusercontent.com/u/38855352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikechiloane"><b>Mike Nhlanhla Chiloane</b></a><br><sub>&#64;mikechiloane</sub></td>
-<td align="right"><b>1,148</b></td>
+<td align="right"><b>1,147</b></td>
 <td align="right">48</td>
 <td><sub>Pretoria, South Africa</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Raphasha27"><img src="https://avatars.githubusercontent.com/u/220842167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raphasha27"><b>Koketso Raphasha</b></a><br><sub>&#64;Raphasha27</sub></td>
-<td align="right"><b>1,020</b></td>
+<td align="right"><b>1,018</b></td>
 <td align="right">60</td>
 <td><sub>Johannesburg, South Africa</sub></td>
 </tr>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebelchris"><b>Chris Bongers</b></a><br><sub>&#64;rebelchris</sub></td>
 <td align="right"><b>894</b></td>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><sub>Cape Town</sub></td>
 </tr>
 <tr>
@@ -987,13 +987,13 @@
 | 345 | [ashleygrobler04](https://github.com/ashleygrobler04) <sub>&#64;ashleygrobler04</sub> | **71** | 54 | <sub>Pretoria, South Africa</sub> |
 | 346 | [Malcolm](https://github.com/malcolmkmd) <sub>&#64;malcolmkmd</sub> | **71** | 34 | <sub>South Africa</sub> |
 | 347 | [Unathi Mashaba](https://github.com/Unathi596) <sub>&#64;Unathi596</sub> | **71** | 2 | <sub>South Africa</sub> |
-| 348 | [Doğan Çeçen](https://github.com/sepeth) <sub>&#64;sepeth</sub> | **70** | 66 | <sub>Cape Town, South Africa</sub> |
-| 349 | [Miles Maloka](https://github.com/MilesMaloka) <sub>&#64;MilesMaloka</sub> | **70** | 36 | <sub>South Africa</sub> |
-| 350 | [David Tinker](https://github.com/davidtinker) <sub>&#64;davidtinker</sub> | **70** | 13 | <sub>Cape Town, South Africa</sub> |
-| 351 | [Ladzani Bengane](https://github.com/Ladzi031) <sub>&#64;Ladzi031</sub> | **70** | 11 | <sub>South Africa</sub> |
-| 352 | [Matt Geri](https://github.com/MattGeri) <sub>&#64;MattGeri</sub> | **70** | 7 | <sub>Cape Town, South Africa</sub> |
-| 353 | [Simanga Khoza](https://github.com/simanga-dev) <sub>&#64;simanga-dev</sub> | **69** | 181 | <sub>South Africa, Pretoria</sub> |
-| 354 | [Thabang Mashinini-Sekgoto](https://github.com/LeparaLaMapara) <sub>&#64;LeparaLaMapara</sub> | **69** | 180 | <sub>Johannesburg, South Africa</sub> |
+| 348 | [Thabang Mashinini-Sekgoto](https://github.com/LeparaLaMapara) <sub>&#64;LeparaLaMapara</sub> | **70** | 180 | <sub>Johannesburg, South Africa</sub> |
+| 349 | [Doğan Çeçen](https://github.com/sepeth) <sub>&#64;sepeth</sub> | **70** | 66 | <sub>Cape Town, South Africa</sub> |
+| 350 | [Miles Maloka](https://github.com/MilesMaloka) <sub>&#64;MilesMaloka</sub> | **70** | 36 | <sub>South Africa</sub> |
+| 351 | [David Tinker](https://github.com/davidtinker) <sub>&#64;davidtinker</sub> | **70** | 13 | <sub>Cape Town, South Africa</sub> |
+| 352 | [Ladzani Bengane](https://github.com/Ladzi031) <sub>&#64;Ladzi031</sub> | **70** | 11 | <sub>South Africa</sub> |
+| 353 | [Matt Geri](https://github.com/MattGeri) <sub>&#64;MattGeri</sub> | **70** | 7 | <sub>Cape Town, South Africa</sub> |
+| 354 | [Simanga Khoza](https://github.com/simanga-dev) <sub>&#64;simanga-dev</sub> | **69** | 181 | <sub>South Africa, Pretoria</sub> |
 | 355 | [Glenn Moncrieff](https://github.com/GMoncrieff) <sub>&#64;GMoncrieff</sub> | **69** | 82 | <sub>Cape Town, South Africa</sub> |
 | 356 | [Muzi Zwane](https://github.com/MuziZwane) <sub>&#64;MuziZwane</sub> | **69** | 57 | <sub>Johannesburg, South Africa</sub> |
 | 357 | [Brilliant Nhlamolo](https://github.com/Motjiang) <sub>&#64;Motjiang</sub> | **69** | 36 | <sub>South Africa, Gauteng, Pretoria…</sub> |

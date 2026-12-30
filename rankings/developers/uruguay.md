@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/marcosfede"><img src="https://avatars.githubusercontent.com/u/16232610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosfede"><b>Federico Marcos</b></a><br><sub>&#64;marcosfede</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">58</td>
 <td><sub>Uruguay</sub></td>
 </tr>

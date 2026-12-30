@@ -5,7 +5,7 @@
 "country": {"code":"ER","name":"Eritrea","slug":"eritrea"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":145,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":30,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":145,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":33,"terms":34,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNzA4MjYzNTc=","name":"GitBook","nameWithOwner":"ituknown/GitBook","url":"https://github.com/ituknown/GitBook","description":":orange_book: GitBook 的安装与使用","stars":4,"forks":2,"primaryLanguage":"CSS","license":null,"createdAt":"2019-02-15T08:11:01Z","pushedAt":"2019-03-26T01:48:53Z","archived":false,"owner":{"login":"ituknown","name":"ituknown","type":"Organization","url":"https://github.com/ituknown","location":"Eritrea","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNDE4ODk2ODQ=","name":"Machine-Learning---The-Best-Classifier","nameWithOwner":"negusebf/Machine-Learning---The-Best-Classifier","url":"https://github.com/negusebf/Machine-Learning---The-Best-Classifier","description":"Machine Learning with Python Project","stars":2,"forks":0,"primaryLanguage":"Jupyter Notebook","license":null,"createdAt":"2021-02-24T12:14:30Z","pushedAt":"2021-03-14T15:16:44Z","archived":false,"owner":{"login":"negusebf","name":"Negusse Berhane","type":"User","url":"https://github.com/negusebf","location":"Asmara, Eritrea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDORl8BCQ","name":"featurecircuit","nameWithOwner":"morphicsnet/featurecircuit","url":"https://github.com/morphicsnet/featurecircuit","description":null,"stars":0,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2026-03-13T08:41:21Z","pushedAt":"2026-04-24T21:02:37Z","archived":false,"owner":{"login":"morphicsnet","name":"morphics org","type":"Organization","url":"https://github.com/morphicsnet","location":"Eritrea","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOQYbHaw","name":"geodetic","nameWithOwner":"morphicsnet/geodetic","url":"https://github.com/morphicsnet/geodetic","description":"geodetic conversion","stars":0,"forks":0,"primaryLanguage":"OCaml","license":null,"createdAt":"2025-11-18T22:13:33Z","pushedAt":"2025-11-18T22:20:52Z","archived":false,"owner":{"login":"morphicsnet","name":"morphics org","type":"Organization","url":"https://github.com/morphicsnet","location":"Eritrea","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "c58f48a05caf88e9",
-"updatedAt": "2026-12-30T03:24:45.393Z",
+"contentHash": "3f680a9e75f8197f",
+"updatedAt": "2026-12-30T07:39:24.315Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2026-12-30T03:24:45.393Z"
+"generatedAt": "2026-12-30T07:39:24.315Z"
 }

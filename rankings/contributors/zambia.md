@@ -386,21 +386,21 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/chavic"><img src="https://avatars.githubusercontent.com/u/43620557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chavic"><b>Chavic</b></a><br><sub>&#64;chavic · 22 followers</sub></td>
+<td align="right"><b>498</b></td>
+<td align="right">207</td>
+<td align="right">113</td>
+<td align="right">114</td>
+<td align="right">38</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/danielchali"><img src="https://avatars.githubusercontent.com/u/206097487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielchali"><b>Daniel Chali</b></a><br><sub>&#64;danielchali · 1 followers</sub></td>
 <td align="right"><b>495</b></td>
 <td align="right">454</td>
 <td align="right">36</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/chavic"><img src="https://avatars.githubusercontent.com/u/43620557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chavic"><b>Chavic</b></a><br><sub>&#64;chavic · 22 followers</sub></td>
-<td align="right"><b>492</b></td>
-<td align="right">207</td>
-<td align="right">112</td>
-<td align="right">110</td>
-<td align="right">38</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -1876,7 +1876,7 @@
 | 6 | [Sobhuxa](https://github.com/Sobhuxa) <sub>&#64;Sobhuxa</sub> | **147** | #68 |
 | 7 | [Peter Kabamba](https://github.com/Pietrols) <sub>&#64;Pietrols</sub> | **139** | #14 |
 | 8 | [Isaac J Zimba](https://github.com/Isaac-Zimba-J) <sub>&#64;Isaac-Zimba-J</sub> | **128** | #20 |
-| 9 | [Chavic](https://github.com/chavic) <sub>&#64;chavic</sub> | **112** | #42 |
+| 9 | [Chavic](https://github.com/chavic) <sub>&#64;chavic</sub> | **113** | #41 |
 | 10 | [Amos Chanza Sikazwe](https://github.com/ACSprog) <sub>&#64;ACSprog</sub> | **112** | #90 |
 
 </details>
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Cephas Chapa](https://github.com/cephaschapa) <sub>&#64;cephaschapa</sub> | **123** | #19 |
-| 🥈 | [Chavic](https://github.com/chavic) <sub>&#64;chavic</sub> | **110** | #42 |
+| 🥈 | [Chavic](https://github.com/chavic) <sub>&#64;chavic</sub> | **114** | #41 |
 | 🥉 | [Zyambo](https://github.com/sangwani-coder) <sub>&#64;sangwani-coder</sub> | **31** | #38 |
 | 4 | [Mulima](https://github.com/mulima) <sub>&#64;mulima</sub> | **26** | #188 |
 | 5 | [Mwiche Simpemba](https://github.com/Mwiche96) <sub>&#64;Mwiche96</sub> | **21** | #197 |
@@ -1910,7 +1910,7 @@
 | 4 | [Mwangilwa Zimba](https://github.com/mwan9ilwa) <sub>&#64;mwan9ilwa</sub> | **61** | #52 |
 | 5 | [Elton chiwala](https://github.com/Slade-creator) <sub>&#64;Slade-creator</sub> | **58** | #47 |
 | 6 | [Frank Bwalya](https://github.com/b5119) <sub>&#64;b5119</sub> | **56** | #36 |
-| 7 | [Chavic](https://github.com/chavic) <sub>&#64;chavic</sub> | **38** | #42 |
+| 7 | [Chavic](https://github.com/chavic) <sub>&#64;chavic</sub> | **38** | #41 |
 | 8 | [CHISHIBE KABWE](https://github.com/chishibekabwe7) <sub>&#64;chishibekabwe7</sub> | **36** | #59 |
 | 9 | [Chanda Mulenga](https://github.com/stctheproducer) <sub>&#64;stctheproducer</sub> | **36** | #325 |
 | 10 | [Zyambo](https://github.com/sangwani-coder) <sub>&#64;sangwani-coder</sub> | **33** | #38 |

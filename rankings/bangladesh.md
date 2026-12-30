@@ -284,14 +284,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/seraui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seraui/seraui"><b>seraui/seraui</b></a><br><sub>UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful…</sub></td>
-<td align="right"><b>1,346</b></td>
-<td align="right">95</td>
+<td align="right"><b>1,347</b></td>
+<td align="right">96</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/thedevsaddam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedevsaddam/govalidator"><b>thedevsaddam/govalidator</b></a><br><sub>Validate Golang request data with simple rules. Highly inspired by Laravel&#39;s request validation.</sub></td>
-<td align="right"><b>1,342</b></td>
+<td align="right"><b>1,341</b></td>
 <td align="right">121</td>
 <td>Go</td>
 </tr>
@@ -305,21 +305,21 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/themeum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themeum/kirki"><b>themeum/kirki</b></a><br><sub>Extending the customizer</sub></td>
-<td align="right"><b>1,269</b></td>
+<td align="right"><b>1,270</b></td>
 <td align="right">318</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/modded-ubuntu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modded-ubuntu/modded-ubuntu"><b>modded-ubuntu/modded-ubuntu</b></a><br><sub>Run Ubuntu GUI on your termux with much features.</sub></td>
-<td align="right"><b>1,261</b></td>
-<td align="right">179</td>
+<td align="right"><b>1,262</b></td>
+<td align="right">180</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/lahin31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lahin31/system-design-bangla"><b>lahin31/system-design-bangla</b></a><br><sub>System Design Tutorial in Bangla</sub></td>
-<td align="right"><b>1,256</b></td>
+<td align="right"><b>1,257</b></td>
 <td align="right">547</td>
 <td>—</td>
 </tr>
@@ -340,15 +340,15 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/abubakarsiddik31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abubakarsiddik31/claude-skills-collection"><b>abubakarsiddik31/claude-skills-collection</b></a><br><sub>A curated collection of official and community-built Claude Skills – extend Anthropic&#39;s Claude with powerful, modular c…</sub></td>
-<td align="right"><b>1,167</b></td>
-<td align="right">253</td>
+<td align="right"><b>1,168</b></td>
+<td align="right">256</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/hrshadhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hrshadhin/school-management-system"><b>hrshadhin/school-management-system</b></a><br><sub>Another School Management System</sub></td>
-<td align="right"><b>1,165</b></td>
-<td align="right">1,004</td>
+<td align="right"><b>1,166</b></td>
+<td align="right">1,003</td>
 <td>Blade</td>
 </tr>
 <tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/Tarikul-Islam-Anik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis"><b>Tarikul-Islam-Anik/Animated-Fluent-Emojis</b></a><br><sub>All the Microsoft animated fluent emojis are available in one place and ready to use in your next project or README fil…</sub></td>
 <td align="right"><b>1,108</b></td>
-<td align="right">120</td>
+<td align="right">122</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | Kotlin | 7 | ███ | 16k | #4 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
 | Rust | 5 | ██▏ | 3.1k | #83 <a href="https://github.com/mdgaziur/findex">mdgaziur/findex</a> |
 | Shell | 4 | █▋ | 6.8k | #8 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |
-| Go | 3 | █▎ | 4.6k | #19 <a href="https://github.com/thedevsaddam/gojsonq">thedevsaddam/gojsonq</a> |
+| Go | 3 | █▎ | 4.5k | #19 <a href="https://github.com/thedevsaddam/gojsonq">thedevsaddam/gojsonq</a> |
 | Blade | 3 | █▎ | 4.3k | #18 <a href="https://github.com/Hasnayeen/invobook">Hasnayeen/invobook</a> |
 | Dart | 3 | █▎ | 3.7k | #20 <a href="https://github.com/ZhFahim/anchor">ZhFahim/anchor</a> |
 | CSS | 3 | █▎ | 3.6k | #23 <a href="https://github.com/thesabbir/simple-line-icons">thesabbir/simple-line-icons</a> |

@@ -1045,9 +1045,9 @@
 | 209 | [Alshakar](https://github.com/alshakar) <sub>&#64;alshakar</sub> | **72** | 66 | 0 | 0 | 0 |
 | 210 | [Moh&#39;d Al-Mawla](https://github.com/cptmohd-cell) <sub>&#64;cptmohd-cell</sub> | **71** | 52 | 0 | 0 | 0 |
 | 211 | [Ahmed Hasan](https://github.com/AhmedMerza) <sub>&#64;AhmedMerza</sub> | **71** | 34 | 25 | 1 | 3 |
-| 212 | [Husnain Ashraf](https://github.com/Husnain-Asharf) <sub>&#64;Husnain-Asharf</sub> | **69** | 67 | 0 | 0 | 0 |
-| 213 | [Hawra Fadhel](https://github.com/HawraFa) <sub>&#64;HawraFa</sub> | **69** | 55 | 0 | 0 | 0 |
-| 214 | [Mohamed Yusuf Alsehli](https://github.com/Alsehli) <sub>&#64;Alsehli</sub> | **69** | 44 | 17 | 0 | 6 |
+| 212 | [Mohamed Yusuf Alsehli](https://github.com/Alsehli) <sub>&#64;Alsehli</sub> | **70** | 45 | 17 | 0 | 6 |
+| 213 | [Husnain Ashraf](https://github.com/Husnain-Asharf) <sub>&#64;Husnain-Asharf</sub> | **69** | 67 | 0 | 0 | 0 |
+| 214 | [Hawra Fadhel](https://github.com/HawraFa) <sub>&#64;HawraFa</sub> | **69** | 55 | 0 | 0 | 0 |
 | 215 | [Fatema Abdulla](https://github.com/Fatema-Abdulla) <sub>&#64;Fatema-Abdulla</sub> | **68** | 63 | 1 | 0 | 0 |
 | 216 | [Abdulla Tarek](https://github.com/dtarek41) <sub>&#64;dtarek41</sub> | **66** | 61 | 1 | 0 | 0 |
 | 217 | [Sujan B.k](https://github.com/sujan0017) <sub>&#64;sujan0017</sub> | **66** | 57 | 0 | 0 | 1 |

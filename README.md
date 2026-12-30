@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>145,827 contributors ranked · 250 countries with results</sub>
+<sub>145,804 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -117,9 +117,9 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | 5 | <img src="https://avatars.githubusercontent.com/u/12994887?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peng-zhihui"><b>稚晖</b></a> <sub>&#64;peng-zhihui</sub> | <b>87,895</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/5550850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a> <sub>&#64;bradtraversy</sub> | <b>76,851</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/66577?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JakeWharton"><b>Jake Wharton</b></a> <sub>&#64;JakeWharton</sub> | <b>68,892</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>64,081</b> | 🇨🇭 <a href="./rankings/developers/switzerland.md">Switzerland</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>64,082</b> | 🇨🇭 <a href="./rankings/developers/switzerland.md">Switzerland</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>62,332</b> | 🇬🇧 <a href="./rankings/developers/united-kingdom.md">United Kingdom</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/11613311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a> <sub>&#64;hiteshchoudhary</sub> | <b>62,152</b> | 🇮🇳 <a href="./rankings/developers/india.md">India</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/11613311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a> <sub>&#64;hiteshchoudhary</sub> | <b>62,153</b> | 🇮🇳 <a href="./rankings/developers/india.md">India</a> |
 
 <sub><a href="./rankings/global/developers.md">Top 100 →</a></sub>
 
@@ -146,7 +146,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 
 | # | Country | ★ Stars | 👥 Followers | 🔥 Contributions |
 | --: | :-- | --: | --: | --: |
-| 🥇 | 🇺🇸 <a href="./rankings/united-states.md">United States</a> | **12M** | 2.4M | 2.0M |
+| 🥇 | 🇺🇸 <a href="./rankings/united-states.md">United States</a> | **12M** | 2.4M | 1.9M |
 | 🥈 | 🇨🇳 <a href="./rankings/china.md">China</a> | **5.4M** | 1.2M | 1.2M |
 | 🥉 | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> | **3.2M** | 675k | 1.2M |
 | 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 436k | 1.2M |
@@ -162,7 +162,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | Ranking | 🟢 Published | 🟡 Provisional | 🔵 Building | 🟠 Stale | ⚪ No attributable results | 🔴 Blocked | Total |
 | :-- | --: | --: | --: | --: | --: | --: | --: |
 | Top Repositories | 140 | 109 | 0 | 1 | 0 | 0 | 250 |
-| Top Developers | 169 | 81 | 0 | 0 | 0 | 0 | 250 |
+| Top Developers | 170 | 80 | 0 | 0 | 0 | 0 | 250 |
 | Top Contributors | 131 | 119 | 0 | 0 | 0 | 0 | 250 |
 
 Every country has exactly one status per ranking. **Published** means coverage was established by the scans; **Provisional** rankings are verified results while deeper discovery continues. Nothing is presented as complete unless the scan establishes it.

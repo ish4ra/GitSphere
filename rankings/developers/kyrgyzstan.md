@@ -1107,7 +1107,7 @@
 | 465 | [Vladimir Shebarshov](https://github.com/M1rotvorez) <sub>&#64;M1rotvorez</sub> | **12** | 0 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 466 | [zarylbek-tenxdevs](https://github.com/zarylbek-tenxdevs) <sub>&#64;zarylbek-tenxdevs</sub> | **12** | 0 | <sub>Kyrgyzstan</sub> |
 | 467 | [Makhidi](https://github.com/wncoder) <sub>&#64;wncoder</sub> | **11** | 82 | <sub>Bishkek</sub> |
-| 468 | [Atambek](https://github.com/Atambek07) <sub>&#64;Atambek07</sub> | **11** | 78 | <sub>Kyrgyzstan</sub> |
+| 468 | [Atambek](https://github.com/Atambek07) <sub>&#64;Atambek07</sub> | **11** | 79 | <sub>Kyrgyzstan</sub> |
 | 469 | [Аrgеn](https://github.com/Zholdoshaliev-01) <sub>&#64;Zholdoshaliev-01</sub> | **11** | 75 | <sub>Bishkek</sub> |
 | 470 | [Anton Plebanovich](https://github.com/anton-plebanovich) <sub>&#64;anton-plebanovich</sub> | **11** | 73 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 471 | [Timur Turatbekov](https://github.com/P5ina) <sub>&#64;P5ina</sub> | **11** | 72 | <sub>Kyrgyzstan, Bishkek</sub> |

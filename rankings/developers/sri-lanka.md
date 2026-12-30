@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/indrajithbandara"><img src="https://avatars.githubusercontent.com/u/22976806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/indrajithbandara"><b>Indrajith Bandara</b></a><br><sub>&#64;indrajithbandara</sub></td>
 <td align="right"><b>1,467</b></td>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><sub>Diyathalawa, Sri Lanka</sub></td>
 </tr>
 <tr>
@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mnpsnuwan"><img src="https://avatars.githubusercontent.com/u/13162846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnpsnuwan"><b>Nuwan Samarasinghe</b></a><br><sub>&#64;mnpsnuwan</sub></td>
-<td align="right"><b>1,238</b></td>
+<td align="right"><b>1,240</b></td>
 <td align="right">31</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/zyferlink"><img src="https://avatars.githubusercontent.com/u/184507786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zyferlink"><b>Rajitha / Zyfer</b></a><br><sub>&#64;zyferlink</sub></td>
-<td align="right"><b>1,227</b></td>
+<td align="right"><b>1,226</b></td>
 <td align="right">31</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
@@ -95,21 +95,21 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/manulthanura"><img src="https://avatars.githubusercontent.com/u/91767649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manulthanura"><b>Manul Thanura</b></a><br><sub>&#64;manulthanura</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,081</b></td>
 <td align="right">45</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/SadeeshaJayaweera"><img src="https://avatars.githubusercontent.com/u/132116738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SadeeshaJayaweera"><b>Sadeesha Jayaweera</b></a><br><sub>&#64;SadeeshaJayaweera</sub></td>
-<td align="right"><b>1,026</b></td>
-<td align="right">113</td>
+<td align="right"><b>1,023</b></td>
+<td align="right">118</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/sanjayadanushka712"><img src="https://avatars.githubusercontent.com/u/345766647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjayadanushka712"><b>Dev Whale</b></a><br><sub>&#64;sanjayadanushka712</sub></td>
-<td align="right"><b>1,015</b></td>
+<td align="right"><b>1,017</b></td>
 <td align="right">34</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/lynx7843"><img src="https://avatars.githubusercontent.com/u/133533535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynx7843"><b>Dilan Amantha</b></a><br><sub>&#64;lynx7843</sub></td>
-<td align="right"><b>929</b></td>
+<td align="right"><b>930</b></td>
 <td align="right">36</td>
 <td><sub>Gampaha</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Anjana2k02"><img src="https://avatars.githubusercontent.com/u/101281237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anjana2k02"><b>Indunil W W A D A</b></a><br><sub>&#64;Anjana2k02</sub></td>
-<td align="right"><b>824</b></td>
+<td align="right"><b>823</b></td>
 <td align="right">91</td>
 <td><sub>madiwela</sub></td>
 </tr>
@@ -1005,7 +1005,7 @@
 | 363 | [Ashan Fernando](https://github.com/AshanFernando) <sub>&#64;AshanFernando</sub> | **75** | 41 | <sub>Sri Lanka</sub> |
 | 364 | [Heshan Sanjuka](https://github.com/hexsyro) <sub>&#64;hexsyro</sub> | **75** | 27 | <sub>Sri Lanka</sub> |
 | 365 | [Chamicara De Silva](https://github.com/Optane002) <sub>&#64;Optane002</sub> | **75** | 8 | <sub>Ratnapura, Sri Lanka</sub> |
-| 366 | [Sachin Akash](https://github.com/SachinAkash01) <sub>&#64;SachinAkash01</sub> | **74** | 155 | <sub>Colombo, Sri Lanka</sub> |
+| 366 | [Sachin Akash](https://github.com/SachinAkash01) <sub>&#64;SachinAkash01</sub> | **74** | 154 | <sub>Colombo, Sri Lanka</sub> |
 | 367 | [Seran Vishwa](https://github.com/VishSeran) <sub>&#64;VishSeran</sub> | **74** | 110 | <sub>Sri Lanka</sub> |
 | 368 | [Savindu Supun](https://github.com/supunsathsara) <sub>&#64;supunsathsara</sub> | **74** | 93 | <sub>Galle, Sri Lanka</sub> |
 | 369 | [Zina Youhan](https://github.com/zeenayouhan) <sub>&#64;zeenayouhan</sub> | **74** | 84 | <sub>Badulla, Sri Lanka</sub> |
@@ -1131,15 +1131,15 @@
 | 489 | [Raveen Harith Perera](https://github.com/rhperera) <sub>&#64;rhperera</sub> | **62** | 34 | <sub>Sri Lanka</sub> |
 | 490 | [Sashmitha Ravindu](https://github.com/Sashmitha-Ravindu) <sub>&#64;Sashmitha-Ravindu</sub> | **62** | 22 | <sub>Colombo, Sri Lanka</sub> |
 | 491 | [Yashith Chanuka](https://github.com/YashithChanuka) <sub>&#64;YashithChanuka</sub> | **62** | 17 | <sub>Ambalangoda, Sri Lanka</sub> |
-| 492 | [Chamindu Denuwan](https://github.com/ImDenuwan) <sub>&#64;ImDenuwan</sub> | **62** | 7 | <sub>Rathnapura , Sri Lanka</sub> |
-| 493 | [Gimna Katugampala](https://github.com/gimnakatugampala) <sub>&#64;gimnakatugampala</sub> | **61** | 263 | <sub>Sri Lanka</sub> |
-| 494 | [Maryam Ziyad](https://github.com/MaryamZi) <sub>&#64;MaryamZi</sub> | **61** | 118 | <sub>Colombo, Sri Lanka</sub> |
-| 495 | [Kasun Lakshitha](https://github.com/DevKasun) <sub>&#64;DevKasun</sub> | **61** | 67 | <sub>Sri Lanka</sub> |
-| 496 | [Samitha Wijesekara](https://github.com/samithawijesekara) <sub>&#64;samithawijesekara</sub> | **61** | 52 | <sub>Colombo, Sri Lanka</sub> |
-| 497 | [Ramitha Heshan](https://github.com/RamithaHeshan28) <sub>&#64;RamithaHeshan28</sub> | **61** | 48 | <sub>Sri Lanka</sub> |
-| 498 | [Theekshana Alahakoon](https://github.com/Theek237) <sub>&#64;Theek237</sub> | **61** | 40 | <sub>Matara, Sri Lanka</sub> |
-| 499 | [Kavindualwis](https://github.com/kavindualwis) <sub>&#64;kavindualwis</sub> | **61** | 20 | <sub>Sri Lanka</sub> |
-| 500 | [dropcodes](https://github.com/dropcreations) <sub>&#64;dropcreations</sub> | **61** | 16 | <sub>Sri Lanka</sub> |
+| 492 | [Gimna Katugampala](https://github.com/gimnakatugampala) <sub>&#64;gimnakatugampala</sub> | **61** | 263 | <sub>Sri Lanka</sub> |
+| 493 | [Maryam Ziyad](https://github.com/MaryamZi) <sub>&#64;MaryamZi</sub> | **61** | 118 | <sub>Colombo, Sri Lanka</sub> |
+| 494 | [Kasun Lakshitha](https://github.com/DevKasun) <sub>&#64;DevKasun</sub> | **61** | 67 | <sub>Sri Lanka</sub> |
+| 495 | [Samitha Wijesekara](https://github.com/samithawijesekara) <sub>&#64;samithawijesekara</sub> | **61** | 52 | <sub>Colombo, Sri Lanka</sub> |
+| 496 | [Ramitha Heshan](https://github.com/RamithaHeshan28) <sub>&#64;RamithaHeshan28</sub> | **61** | 48 | <sub>Sri Lanka</sub> |
+| 497 | [Theekshana Alahakoon](https://github.com/Theek237) <sub>&#64;Theek237</sub> | **61** | 40 | <sub>Matara, Sri Lanka</sub> |
+| 498 | [Kavindualwis](https://github.com/kavindualwis) <sub>&#64;kavindualwis</sub> | **61** | 20 | <sub>Sri Lanka</sub> |
+| 499 | [dropcodes](https://github.com/dropcreations) <sub>&#64;dropcreations</sub> | **61** | 16 | <sub>Sri Lanka</sub> |
+| 500 | [Gamonoid](https://github.com/gamonoid) <sub>&#64;gamonoid</sub> | **61** | 7 | <sub>Colombo, Sri Lanka</sub> |
 
 </details>
 
@@ -1148,7 +1148,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Gamonoid](https://github.com/gamonoid) <sub>&#64;gamonoid</sub> | **61** | 7 | <sub>Colombo, Sri Lanka</sub> |
+| 501 | [Chamindu Denuwan](https://github.com/ImDenuwan) <sub>&#64;ImDenuwan</sub> | **61** | 7 | <sub>Rathnapura , Sri Lanka</sub> |
 | 502 | [Dhanushka Madushan](https://github.com/madushadhanushka) <sub>&#64;madushadhanushka</sub> | **60** | 164 | <sub>Colombo, Sri Lanka</sub> |
 | 503 | [Dilux Lane](https://github.com/diluxlane) <sub>&#64;diluxlane</sub> | **60** | 129 | <sub>Sri Lanka</sub> |
 | 504 | [Lakindu Kariyawasam](https://github.com/LakinduK) <sub>&#64;LakinduK</sub> | **60** | 103 | <sub>sri lanka</sub> |

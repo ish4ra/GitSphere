@@ -794,7 +794,7 @@
 | 160 | [madrojudi](https://github.com/madrojudi) <sub>&#64;madrojudi</sub> | **14** | 15 | <sub>Abomey Calavi, Zopah</sub> |
 | 161 | [Rahamane ₿ODA](https://github.com/Block67) <sub>&#64;Block67</sub> | **13** | 112 | <sub>Benin, Cotonou</sub> |
 | 162 | [Fatai Kayode Afolabi](https://github.com/afkgit) <sub>&#64;afkgit</sub> | **13** | 79 | <sub>Cotonou Benin</sub> |
-| 163 | [Abdul A. KONDO](https://github.com/Reqima-dev) <sub>&#64;Reqima-dev</sub> | **13** | 53 | <sub>Benin, Cotonou</sub> |
+| 163 | [Abdul A. KONDO](https://github.com/Reqima-dev) <sub>&#64;Reqima-dev</sub> | **13** | 53 | <sub>Adjarra, Benin</sub> |
 | 164 | [Sergio Lissanou](https://github.com/Sergitodelavega) <sub>&#64;Sergitodelavega</sub> | **13** | 51 | <sub>Cotonou, Bénin</sub> |
 | 165 | [Farid AMOUSSA](https://github.com/ferfalam) <sub>&#64;ferfalam</sub> | **13** | 46 | <sub>Cotonou, Benin</sub> |
 | 166 | [Freedauss Epoundor TANDA](https://github.com/epoundor) <sub>&#64;epoundor</sub> | **13** | 45 | <sub>Benin-Cotonou</sub> |
@@ -1678,9 +1678,9 @@
 | Benin Cotonou | 4 | ▏ | #246 <a href="https://github.com/Ikuol">&#64;Ikuol</a> |
 | Porto-Novo | 4 | ▏ | #277 <a href="https://github.com/silassare">&#64;silassare</a> |
 | Benin-Cotonou | 3 | ▏ | #10 <a href="https://github.com/underscoDe">&#64;underscoDe</a> |
+| Adjarra | 3 | ▏ | #32 <a href="https://github.com/baba-mandef">&#64;baba-mandef</a> |
 | Akassato | 3 | ▏ | #60 <a href="https://github.com/Barnab1">&#64;Barnab1</a> |
 | Cotonou-Benin | 3 | ▏ | #119 <a href="https://github.com/Iso-Doss">&#64;Iso-Doss</a> |
-| Bénin Cotonou | 3 | ▏ | #493 <a href="https://github.com/Digoss1">&#64;Digoss1</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

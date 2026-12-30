@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/Zuhriddin2010"><img src="https://avatars.githubusercontent.com/u/233602085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zuhriddin2010"><b>zuhriddin</b></a><br><sub>&#64;Zuhriddin2010 · 982 followers</sub></td>
+<td><a href="https://github.com/Zuhriddin2010"><img src="https://avatars.githubusercontent.com/u/233602085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zuhriddin2010"><b>zuhriddin</b></a><br><sub>&#64;Zuhriddin2010 · 993 followers</sub></td>
 <td align="right"><b>694</b></td>
 <td align="right">674</td>
 <td align="right">3</td>
@@ -1455,8 +1455,8 @@
 | 603 | [Anvarbek Axadov](https://github.com/a-anvarbek) <sub>&#64;a-anvarbek</sub> | **61** | 47 | 6 | 0 | 0 |
 | 604 | [Jahongir Odilov](https://github.com/odilov001) <sub>&#64;odilov001</sub> | **61** | 41 | 2 | 0 | 0 |
 | 605 | [No&#39;monjon Jamalov](https://github.com/Jamalov07) <sub>&#64;Jamalov07</sub> | **61** | 26 | 29 | 0 | 0 |
-| 606 | [Ikhtiyor Abdukhoshimov](https://github.com/iabdukhoshimov) <sub>&#64;iabdukhoshimov</sub> | **60** | 51 | 0 | 0 | 0 |
-| 607 | [Elmurod Torayev](https://github.com/elmur0d11) <sub>&#64;elmur0d11</sub> | **59** | 52 | 1 | 0 | 0 |
+| 606 | [Elmurod Torayev](https://github.com/elmur0d11) <sub>&#64;elmur0d11</sub> | **59** | 52 | 1 | 0 | 0 |
+| 607 | [Ikhtiyor Abdukhoshimov](https://github.com/iabdukhoshimov) <sub>&#64;iabdukhoshimov</sub> | **59** | 51 | 0 | 0 | 0 |
 | 608 | [Azizbek Nayimov](https://github.com/nayimov747) <sub>&#64;nayimov747</sub> | **59** | 48 | 0 | 0 | 0 |
 | 609 | [Xudoynazar](https://github.com/Xudoynazar1112) <sub>&#64;Xudoynazar1112</sub> | **59** | 45 | 0 | 0 | 0 |
 | 610 | [Azizbek](https://github.com/Azizbekcrypto) <sub>&#64;Azizbekcrypto</sub> | **58** | 27 | 1 | 0 | 0 |

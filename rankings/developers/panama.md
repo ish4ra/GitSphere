@@ -816,7 +816,7 @@
 | 182 | [Julio Avila Escobar](https://github.com/julioaescobar) <sub>&#64;julioaescobar</sub> | **10** | 6 | <sub>Panama, La Chorrera</sub> |
 | 183 | [José Navarro](https://github.com/Gr3yCoffee) <sub>&#64;Gr3yCoffee</sub> | **10** | 2 | <sub>Panama</sub> |
 | 184 | [Camilo Arango](https://github.com/CamiloArango) <sub>&#64;CamiloArango</sub> | **10** | 0 | <sub>Panama City, Panamá</sub> |
-| 185 | [jesus berrio](https://github.com/bueno12223) <sub>&#64;bueno12223</sub> | **9** | 50 | <sub>panama</sub> |
+| 185 | [jesus berrio](https://github.com/bueno12223) <sub>&#64;bueno12223</sub> | **9** | 49 | <sub>panama</sub> |
 | 186 | [joelkrriyo25](https://github.com/joelkrriyo25) <sub>&#64;joelkrriyo25</sub> | **9** | 41 | <sub>Panama, City of Panama</sub> |
 | 187 | [CallMeBill](https://github.com/CMBill) <sub>&#64;CMBill</sub> | **9** | 36 | <sub>Eclips Towers, Vinewood, Los Sa…</sub> |
 | 188 | [Martin Gomez](https://github.com/martingom4) <sub>&#64;martingom4</sub> | **9** | 32 | <sub>Panama</sub> |

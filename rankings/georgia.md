@@ -132,12 +132,12 @@
 <td><img src="https://github.com/andreyvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreyvit/json-diff"><b>andreyvit/json-diff</b></a><br><sub>Structural diff for JSON files</sub></td>
 <td align="right"><b>1,203</b></td>
 <td align="right">135</td>
-<td>CoffeeScript</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/shalva97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shalva97/kde-configuration-files"><b>shalva97/kde-configuration-files</b></a><br><sub>KDE plasma configuration files</sub></td>
-<td align="right"><b>1,083</b></td>
+<td align="right"><b>1,082</b></td>
 <td align="right">66</td>
 <td>Shell</td>
 </tr>
@@ -728,27 +728,26 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by TypeScript (15 repositories)</summary>
+<summary><b>20 languages</b> — led by JavaScript (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 15 | ████████ | 11k | #5 <a href="https://github.com/samgozman/YoptaScript">samgozman/YoptaScript</a> |
-| JavaScript | 15 | ████████ | 10k | #2 <a href="https://github.com/rlidwka/sinopia">rlidwka/sinopia</a> |
-| Rust | 13 | ██████▉ | 7.6k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
-| Python | 13 | ██████▉ | 7.0k | #13 <a href="https://github.com/python273/vk_api">python273/vk&#95;api</a> |
-| PHP | 9 | ████▊ | 5.2k | #7 <a href="https://github.com/Stichoza/google-translate-php">Stichoza/google-translate-php</a> |
-| C# | 8 | ████▎ | 6.0k | #8 <a href="https://github.com/Giorgi/EntityFramework.Exceptions">Giorgi/EntityFramework.Exceptions</a> |
-| No language detected | 5 | ██▋ | 5.1k | #4 <a href="https://github.com/thecodeholic/php-developer-roadmap">thecodeholic/php-developer-roadmap</a> |
-| Shell | 3 | █▋ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
-| Go | 2 | █▏ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
-| HTML | 2 | █▏ | 1.6k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
-| Java | 2 | █▏ | 973 | #35 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
-| Swift | 2 | █▏ | 911 | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
-| Objective-C | 2 | █▏ | 809 | #37 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
-| CSS | 2 | █▏ | 479 | #89 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
+| JavaScript | 16 | ████████ | 12k | #2 <a href="https://github.com/rlidwka/sinopia">rlidwka/sinopia</a> |
+| TypeScript | 15 | ███████▌ | 11k | #5 <a href="https://github.com/samgozman/YoptaScript">samgozman/YoptaScript</a> |
+| Rust | 13 | ██████▌ | 7.6k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
+| Python | 13 | ██████▌ | 7.0k | #13 <a href="https://github.com/python273/vk_api">python273/vk&#95;api</a> |
+| PHP | 9 | ████▌ | 5.2k | #7 <a href="https://github.com/Stichoza/google-translate-php">Stichoza/google-translate-php</a> |
+| C# | 8 | ████ | 6.0k | #8 <a href="https://github.com/Giorgi/EntityFramework.Exceptions">Giorgi/EntityFramework.Exceptions</a> |
+| No language detected | 5 | ██▌ | 5.1k | #4 <a href="https://github.com/thecodeholic/php-developer-roadmap">thecodeholic/php-developer-roadmap</a> |
+| Shell | 3 | █▌ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
+| Go | 2 | █ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
+| HTML | 2 | █ | 1.6k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
+| Java | 2 | █ | 973 | #35 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
+| Swift | 2 | █ | 911 | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
+| Objective-C | 2 | █ | 809 | #37 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
+| CSS | 2 | █ | 479 | #89 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
 | Dart | 1 | ▌ | 4.6k | #3 <a href="https://github.com/gokadzev/Musify">gokadzev/Musify</a> |
 | Jupyter Notebook | 1 | ▌ | 1.4k | #12 <a href="https://github.com/bonlime/keras-deeplab-v3-plus">bonlime/keras-deeplab-v3-plus</a> |
-| CoffeeScript | 1 | ▌ | 1.2k | #16 <a href="https://github.com/andreyvit/json-diff">andreyvit/json-diff</a> |
 | GDScript | 1 | ▌ | 427 | #52 <a href="https://github.com/H2xDev/GodotVMF">H2xDev/GodotVMF</a> |
 | Pascal | 1 | ▌ | 396 | #56 <a href="https://github.com/pozitronik/CloudMailRu">pozitronik/CloudMailRu</a> |
 | C | 1 | ▌ | 364 | #61 <a href="https://github.com/Paxa/fast_excel">Paxa/fast&#95;excel</a> |
@@ -763,7 +762,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 211 stars; 150 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
-- **Location discovery:** term 98 of 166 in round 2.
+- **Location discovery:** term 101 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

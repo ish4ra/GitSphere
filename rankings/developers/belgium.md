@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hintjens"><img src="https://avatars.githubusercontent.com/u/307976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hintjens"><b>Pieter Hintjens</b></a><br><sub>&#64;hintjens</sub></td>
-<td align="right"><b>1,346</b></td>
+<td align="right"><b>1,347</b></td>
 <td align="right">94</td>
 <td><sub>Brussels</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/fpodoo"><img src="https://avatars.githubusercontent.com/u/6844179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fpodoo"><b>Fabien Pinckaers</b></a><br><sub>&#64;fpodoo</sub></td>
-<td align="right"><b>1,080</b></td>
+<td align="right"><b>1,081</b></td>
 <td align="right">9</td>
 <td><sub>Grand-Rosière, Belgium</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/svlandeg"><img src="https://avatars.githubusercontent.com/u/8796347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svlandeg"><b>Sofie Van Landeghem</b></a><br><sub>&#64;svlandeg</sub></td>
-<td align="right"><b>1,008</b></td>
+<td align="right"><b>1,010</b></td>
 <td align="right">180</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/CarbonAeronautics"><img src="https://avatars.githubusercontent.com/u/110851620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarbonAeronautics"><b>Carbon Aeronautics</b></a><br><sub>&#64;CarbonAeronautics</sub></td>
-<td align="right"><b>974</b></td>
+<td align="right"><b>975</b></td>
 <td align="right">21</td>
 <td><sub>Antwerp, Belgium</sub></td>
 </tr>
@@ -228,14 +228,14 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/JiaoXianjun"><img src="https://avatars.githubusercontent.com/u/5212105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JiaoXianjun"><b>Jiao Xianjun</b></a><br><sub>&#64;JiaoXianjun</sub></td>
-<td align="right"><b>950</b></td>
+<td align="right"><b>951</b></td>
 <td align="right">72</td>
 <td><sub>Gent, Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/elifbilgep"><img src="https://avatars.githubusercontent.com/u/58171409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elifbilgep"><b>Elif Bilge Parlak</b></a><br><sub>&#64;elifbilgep</sub></td>
-<td align="right"><b>948</b></td>
+<td align="right"><b>947</b></td>
 <td align="right">48</td>
 <td><sub>Antwerp, Belgium</sub></td>
 </tr>
@@ -1010,9 +1010,9 @@
 | 368 | [bart6114](https://github.com/bart6114) <sub>&#64;bart6114</sub> | **118** | 63 | <sub>Belgium</sub> |
 | 369 | [Daniel Borek](https://github.com/danieltomasz) <sub>&#64;danieltomasz</sub> | **118** | 30 | <sub>Brussel</sub> |
 | 370 | [Jens Claes](https://github.com/entropitor) <sub>&#64;entropitor</sub> | **117** | 80 | <sub>Leuven</sub> |
-| 371 | [Sébastien Jodogne](https://github.com/jodogne) <sub>&#64;jodogne</sub> | **117** | 63 | <sub>Belgium</sub> |
-| 372 | [Thomas Balthazar](https://github.com/tbalthazar) <sub>&#64;tbalthazar</sub> | **117** | 23 | <sub>Brussels, Belgium</sub> |
-| 373 | [raystef66](https://github.com/raystef66) <sub>&#64;raystef66</sub> | **116** | 70 | <sub>Belgium</sub> |
+| 371 | [Thomas Balthazar](https://github.com/tbalthazar) <sub>&#64;tbalthazar</sub> | **117** | 23 | <sub>Brussels, Belgium</sub> |
+| 372 | [raystef66](https://github.com/raystef66) <sub>&#64;raystef66</sub> | **116** | 70 | <sub>Belgium</sub> |
+| 373 | [Sébastien Jodogne](https://github.com/jodogne) <sub>&#64;jodogne</sub> | **116** | 63 | <sub>Belgium</sub> |
 | 374 | [Antariksh Patre](https://github.com/aapatre) <sub>&#64;aapatre</sub> | **116** | 23 | <sub>Brussels</sub> |
 | 375 | [Rahaf](https://github.com/rahafaljundi) <sub>&#64;rahafaljundi</sub> | **116** | 13 | <sub>Belgium</sub> |
 | 376 | [Johan Janssens](https://github.com/johanjanssens) <sub>&#64;johanjanssens</sub> | **116** | 7 | <sub>Diest, Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,463 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/dspinellis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dspinellis/latex-advice"><b>dspinellis/latex-advice</b></a><br><sub>Advice for writing LaTeX documents</sub></td>
-<td align="right"><b>1,290</b></td>
+<td align="right"><b>1,289</b></td>
 <td align="right">132</td>
 <td>TeX</td>
 </tr>
@@ -362,20 +362,20 @@
 <td align="right">49</td>
 <td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/PwnPad"><b>twelvesec/PwnPad</b></a><br><sub>PwnPad is an affordable, hands-on hardware hacking platform built for practical learning. It features a range of challe…</sub></td>
 <td align="right"><b>1,212</b></td>
-<td align="right">112</td>
+<td align="right">113</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-web"><b>Chalarangelo/30-seconds-web</b></a> <sub>archived</sub><br><sub>Website infrastructure for 30-seconds projects.</sub></td>
 <td align="right"><b>1,210</b></td>
-<td align="right">126</td>
+<td align="right">125</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/mocka"><b>Chalarangelo/mocka</b></a><br><sub>Simple, elegant content placeholder</sub></td>
-<td align="right"><b>1,171</b></td>
+<td align="right"><b>1,170</b></td>
 <td align="right">36</td>
 <td>CSS</td>
 </tr>
@@ -383,13 +383,13 @@
 <td align="right">52</td>
 <td><img src="https://github.com/anestisb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anestisb/vdexExtractor"><b>anestisb/vdexExtractor</b></a><br><sub>Tool to decompile &amp; extract Android Dex bytecode from Vdex files</sub></td>
 <td align="right"><b>1,151</b></td>
-<td align="right">244</td>
+<td align="right">245</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/S1ckB0y1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S1ckB0y1337/Cobalt-Strike-CheatSheet"><b>S1ckB0y1337/Cobalt-Strike-CheatSheet</b></a><br><sub>Some notes and examples for cobalt strike&#39;s functionality</sub></td>
-<td align="right"><b>1,141</b></td>
+<td align="right"><b>1,140</b></td>
 <td align="right">137</td>
 <td>—</td>
 </tr>
@@ -397,34 +397,34 @@
 <td align="right">54</td>
 <td><img src="https://github.com/skmp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skmp/reicast-emulator"><b>skmp/reicast-emulator</b></a> <sub>archived</sub><br><sub>Reicast was a multiplatform Sega Dreamcast emulator</sub></td>
 <td align="right"><b>1,132</b></td>
-<td align="right">352</td>
+<td align="right">354</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/hardpixel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardpixel/unite-shell"><b>hardpixel/unite-shell</b></a><br><sub>Unite is an extension that makes GNOME Shell look like Ubuntu Unity Shell.</sub></td>
-<td align="right"><b>1,092</b></td>
-<td align="right">73</td>
+<td align="right"><b>1,093</b></td>
+<td align="right">74</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2</b></a><br><sub>Raylib C++ Starter Template for VSCODE V2</sub></td>
+<td align="right"><b>1,092</b></td>
+<td align="right">86</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/man-c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/man-c/pycoingecko"><b>man-c/pycoingecko</b></a><br><sub>Python wrapper for the CoinGecko API</sub></td>
 <td align="right"><b>1,091</b></td>
 <td align="right">272</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">57</td>
-<td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2</b></a><br><sub>Raylib C++ Starter Template for VSCODE V2</sub></td>
-<td align="right"><b>1,091</b></td>
-<td align="right">86</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">58</td>
 <td><img src="https://github.com/boubounokefalos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boubounokefalos/Ender_SW"><b>boubounokefalos/Ender&#95;SW</b></a><br><sub>This is a full conversion of the popular Ender 3 Pro/V2 to a Voron Switchwire.</sub></td>
-<td align="right"><b>1,083</b></td>
+<td align="right"><b>1,082</b></td>
 <td align="right">122</td>
 <td>—</td>
 </tr>

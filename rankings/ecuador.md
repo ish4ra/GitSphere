@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/gruvbox-wallpapers"><b>AngelJumbo/gruvbox-wallpapers</b></a><br><sub>Gruvbox theme Wallpapers</sub></td>
-<td align="right"><b>1,325</b></td>
+<td align="right"><b>1,330</b></td>
 <td align="right">132</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/vargasjona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vargasjona/fastapi-alembic-sqlmodel-async"><b>vargasjona/fastapi-alembic-sqlmodel-async</b></a><br><sub>This is a project template which uses FastAPI, Pydantic 2.0, Alembic and async SQLModel as ORM. It shows a complete asy…</sub></td>
-<td align="right"><b>1,267</b></td>
+<td align="right"><b>1,266</b></td>
 <td align="right">168</td>
 <td>Python</td>
 </tr>

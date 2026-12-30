@@ -1186,7 +1186,7 @@
 | 536 | [Mykolas Šaučiūnas](https://github.com/Shurgu) <sub>&#64;Shurgu</sub> | **17** | 1 | <sub>Vilnius, Lithuania</sub> |
 | 537 | [Vilius Kraujutis](https://github.com/viliuskr) <sub>&#64;viliuskr</sub> | **17** | 0 | <sub>Lithuania</sub> |
 | 538 | [Nomayen Hossain](https://github.com/nomayen31) <sub>&#64;nomayen31</sub> | **16** | 219 | <sub>Vilnius, Lithuania</sub> |
-| 539 | [🦊](https://github.com/ZomkaDEV) <sub>&#64;ZomkaDEV</sub> | **16** | 91 | <sub>Lithuania</sub> |
+| 539 | [🦊](https://github.com/ZomkaDEV) <sub>&#64;ZomkaDEV</sub> | **16** | 93 | <sub>Lithuania</sub> |
 | 540 | [Vaida Eidžiulytė-Grauslienė](https://github.com/VaidaEG) <sub>&#64;VaidaEG</sub> | **16** | 82 | <sub>Vilnius, Lithuania</sub> |
 | 541 | [Laurynas Tumosa](https://github.com/laur1s) <sub>&#64;laur1s</sub> | **16** | 71 | <sub>Vilnius, Lithuania</sub> |
 | 542 | [Laimonas Janutėnas](https://github.com/laimis-dev) <sub>&#64;laimis-dev</sub> | **16** | 70 | <sub>Lithuania, Klaipėda</sub> |

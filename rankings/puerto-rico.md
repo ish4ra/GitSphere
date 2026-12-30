@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/Posh-SSH"><b>darkoperator/Posh-SSH</b></a><br><sub>PowerShell Module for automating tasks on remote systems using SSH</sub></td>
-<td align="right"><b>1,062</b></td>
+<td align="right"><b>1,063</b></td>
 <td align="right">219</td>
 <td>PowerShell</td>
 </tr>

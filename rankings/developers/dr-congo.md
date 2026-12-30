@@ -840,7 +840,7 @@
 | 206 | [docre](https://github.com/docre170) <sub>&#64;docre170</sub> | **14** | 39 | <sub>kinshasa/RDC</sub> |
 | 207 | [Exousia KASEKA](https://github.com/duc243) <sub>&#64;duc243</sub> | **14** | 39 | <sub>Kinshasa - DRC</sub> |
 | 208 | [Nzanzu Lwanzo](https://github.com/Nzanzu-Lwanzo) <sub>&#64;Nzanzu-Lwanzo</sub> | **14** | 31 | <sub>Lubumbashi</sub> |
-| 209 | [Credo Kanumbedi](https://github.com/Credok12) <sub>&#64;Credok12</sub> | **14** | 21 | <sub>Democratic Republic of the Congo</sub> |
+| 209 | [Credo Kanumbedi](https://github.com/Credok12) <sub>&#64;Credok12</sub> | **14** | 22 | <sub>Democratic Republic of the Congo</sub> |
 | 210 | [Sombre Mael](https://github.com/Sombre-mael) <sub>&#64;Sombre-mael</sub> | **14** | 21 | <sub>Lubumbashi, RDC</sub> |
 | 211 | [Stéphane Ngoyi](https://github.com/StindCo) <sub>&#64;StindCo</sub> | **14** | 20 | <sub>Kinshasa</sub> |
 | 212 | [Youri Mukaz](https://github.com/yourimukaz) <sub>&#64;yourimukaz</sub> | **14** | 11 | <sub>Haut Katanga/ Lubumbashi</sub> |

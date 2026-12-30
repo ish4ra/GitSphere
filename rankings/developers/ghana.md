@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/emonney"><img src="https://avatars.githubusercontent.com/u/12655596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emonney"><b>Ebenezer Monney</b></a><br><sub>&#64;emonney</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">18</td>
-<td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/CarDapps"><img src="https://avatars.githubusercontent.com/u/36409790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarDapps"><b>CarDapps</b></a><br><sub>&#64;CarDapps</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">3</td>
 <td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/emonney"><img src="https://avatars.githubusercontent.com/u/12655596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emonney"><b>Ebenezer Monney</b></a><br><sub>&#64;emonney</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">18</td>
+<td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>

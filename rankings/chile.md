@@ -82,21 +82,21 @@
 <td align="right">9</td>
 <td><img src="https://github.com/Mjrovai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mjrovai/OpenCV-Face-Recognition"><b>Mjrovai/OpenCV-Face-Recognition</b></a><br><sub>Real-time face recognition project with OpenCV and Python</sub></td>
 <td align="right"><b>1,351</b></td>
-<td align="right">1,008</td>
+<td align="right">1,006</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/alexeyw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyw/lot-map"><b>alexeyw/lot-map</b></a><br><sub>Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks,…</sub></td>
-<td align="right"><b>1,321</b></td>
+<td align="right"><b>1,320</b></td>
 <td align="right">139</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/TriForceX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TriForceX/MiyooCFW"><b>TriForceX/MiyooCFW</b></a><br><sub>Custom firmware source code and resources for BittBoy, PocketGo, PowKiddy V90-Q90-Q20 and third party handheld consoles</sub></td>
-<td align="right"><b>1,233</b></td>
-<td align="right">120</td>
+<td align="right"><b>1,236</b></td>
+<td align="right">121</td>
 <td>—</td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/jlobos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jlobos/instagram-web-api"><b>jlobos/instagram-web-api</b></a><br><sub>🤳 Instagram Private Web API client for Node</sub></td>
-<td align="right"><b>1,152</b></td>
+<td align="right"><b>1,151</b></td>
 <td align="right">177</td>
 <td>JavaScript</td>
 </tr>
@@ -124,13 +124,13 @@
 <td align="right">15</td>
 <td><img src="https://github.com/chevereto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chevereto/chevereto"><b>chevereto/chevereto</b></a><br><sub>The mature, battle-tested, high-end, OG self-hosted image and video hosting solution trusted since 2007. Build your own…</sub></td>
 <td align="right"><b>1,043</b></td>
-<td align="right">92</td>
+<td align="right">91</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/juanbrujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanbrujo/listado-apis-publicas-en-chile"><b>juanbrujo/listado-apis-publicas-en-chile</b></a><br><sub>Listado de API&#39;s Públicas para distintos tipos de servicios digitales nacionales</sub></td>
-<td align="right"><b>1,037</b></td>
+<td align="right"><b>1,038</b></td>
 <td align="right">195</td>
 <td>—</td>
 </tr>
