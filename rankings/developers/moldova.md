@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MD.json">JSON</a>
 
 </div>
 
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/AddictedCS"><img src="https://avatars.githubusercontent.com/u/1202115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AddictedCS"><b>Sergiu Ciumac</b></a><br><sub>&#64;AddictedCS</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">19</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
@@ -1299,10 +1299,10 @@
 | 649 | [Liviu Mereacre](https://github.com/LiviuMrc) <sub>&#64;LiviuMrc</sub> | **5** | 11 | <sub>Moldova, Chișinău</sub> |
 | 650 | [NettyW](https://github.com/NettyW) <sub>&#64;NettyW</sub> | **5** | 11 | <sub>Moldova</sub> |
 | 651 | [Sergiu Teaca](https://github.com/sergiuteaca) <sub>&#64;sergiuteaca</sub> | **5** | 11 | <sub>Chișinău, Moldova</sub> |
-| 652 | [PiotrTRN](https://github.com/Walkman7778) <sub>&#64;Walkman7778</sub> | **5** | 11 | <sub>R. Moldova</sub> |
-| 653 | [Artiom Buga](https://github.com/artiombuga) <sub>&#64;artiombuga</sub> | **5** | 10 | <sub>Chisinau, Moldova</sub> |
-| 654 | [Maxim Ianoglo](https://github.com/dotNox) <sub>&#64;dotNox</sub> | **5** | 10 | <sub>Moldova</sub> |
-| 655 | [Anton Matusenco](https://github.com/verilyanton) <sub>&#64;verilyanton</sub> | **5** | 10 | <sub>Chisinau, Moldova</sub> |
+| 652 | [Anton Matusenco](https://github.com/verilyanton) <sub>&#64;verilyanton</sub> | **5** | 11 | <sub>Chisinau, Moldova</sub> |
+| 653 | [PiotrTRN](https://github.com/Walkman7778) <sub>&#64;Walkman7778</sub> | **5** | 11 | <sub>R. Moldova</sub> |
+| 654 | [Artiom Buga](https://github.com/artiombuga) <sub>&#64;artiombuga</sub> | **5** | 10 | <sub>Chisinau, Moldova</sub> |
+| 655 | [Maxim Ianoglo](https://github.com/dotNox) <sub>&#64;dotNox</sub> | **5** | 10 | <sub>Moldova</sub> |
 | 656 | [Bazic Dmitrii](https://github.com/Baze4) <sub>&#64;Baze4</sub> | **5** | 9 | <sub>Moldova</sub> |
 | 657 | [Vitaliy Reusch](https://github.com/dextromethorphanum) <sub>&#64;dextromethorphanum</sub> | **5** | 9 | <sub>Republic of Moldova, Chişinău</sub> |
 | 658 | [Petrov Alexei](https://github.com/GrecPetroff) <sub>&#64;GrecPetroff</sub> | **5** | 9 | <sub>Moldova</sub> |

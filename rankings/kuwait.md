@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-Crypter"><b>NYAN-x-CAT/Lime-Crypter</b></a><br><sub>Simple obfuscation tool</sub></td>
-<td align="right"><b>557</b></td>
-<td align="right">196</td>
+<td align="right"><b>558</b></td>
+<td align="right">197</td>
 <td>C#</td>
 </tr>
 <tr>

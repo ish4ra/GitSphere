@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;230k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;230k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EE.json">JSON</a>
 
 </div>
 
@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/imapflow"><b>postalsys/imapflow</b></a><br><sub>IMAP Client library for EmailEngine Email API (https://emailengine.app)</sub></td>
 <td align="right"><b>591</b></td>
-<td align="right">86</td>
+<td align="right">87</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/postal-mime"><b>postalsys/postal-mime</b></a><br><sub>Email parser for browser and serverless environments</sub></td>
-<td align="right"><b>580</b></td>
+<td align="right"><b>581</b></td>
 <td align="right">52</td>
 <td>TypeScript</td>
 </tr>
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/moll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moll/json-stringify-safe"><b>moll/json-stringify-safe</b></a><br><sub>Like JSON.stringify, but doesn&#39;t throw on circular references</sub></td>
 <td align="right"><b>557</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -683,8 +683,8 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/matterport-dl"><b>rebane2001/matterport-dl</b></a><br><sub>A downloader for matterport virtual tours</sub></td>
-<td align="right"><b>530</b></td>
-<td align="right">148</td>
+<td align="right"><b>531</b></td>
+<td align="right">147</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -692,7 +692,7 @@
 <td><img src="https://github.com/Perdolique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Perdolique/PETOOH"><b>Perdolique/PETOOH</b></a><br><sub>( a fundamentally new programming language )&gt;🐓</sub></td>
 <td align="right"><b>522</b></td>
 <td align="right">41</td>
-<td>C++</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -735,11 +735,11 @@
 | TypeScript | 20 | ████████ | 54k | #3 <a href="https://github.com/nodemailer/nodemailer">nodemailer/nodemailer</a> |
 | JavaScript | 15 | ██████ | 38k | #2 <a href="https://github.com/ersinkoc/phonebox">ersinkoc/phonebox</a> |
 | Java | 9 | ███▋ | 11k | #10 <a href="https://github.com/s4kibs4mi/java-developer-roadmap">s4kibs4mi/java-developer-roadmap</a> |
+| C# | 8 | ███▎ | 37k | #1 <a href="https://github.com/AvaloniaUI/Avalonia">AvaloniaUI/Avalonia</a> |
 | Go | 8 | ███▎ | 23k | #5 <a href="https://github.com/bxcodec/go-clean-arch">bxcodec/go-clean-arch</a> |
-| C# | 7 | ██▊ | 37k | #1 <a href="https://github.com/AvaloniaUI/Avalonia">AvaloniaUI/Avalonia</a> |
 | No language detected | 6 | ██▍ | 11k | #8 <a href="https://github.com/Wolg/awesome-swift">Wolg/awesome-swift</a> |
 | Python | 6 | ██▍ | 5.4k | #17 <a href="https://github.com/Wirasm/prp">Wirasm/prp</a> |
-| C++ | 5 | ██ | 23k | #4 <a href="https://github.com/organicmaps/organicmaps">organicmaps/organicmaps</a> |
+| C++ | 4 | █▋ | 22k | #4 <a href="https://github.com/organicmaps/organicmaps">organicmaps/organicmaps</a> |
 | HTML | 3 | █▎ | 3.3k | #39 <a href="https://github.com/AvaloniaUI/Avalonia.Samples">AvaloniaUI/Avalonia.Samples</a> |
 | Rust | 3 | █▎ | 2.9k | #32 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
 | Shell | 2 | ▊ | 2.2k | #31 <a href="https://github.com/dockovpn/dockovpn">dockovpn/dockovpn</a> |

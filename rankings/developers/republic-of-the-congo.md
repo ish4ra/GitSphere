@@ -388,45 +388,45 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/mbo2olivier"><img src="https://avatars.githubusercontent.com/u/6231735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbo2olivier"><b>Olivier M. Mukadi</b></a><br><sub>&#64;mbo2olivier</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">27</td>
-<td><sub>Kinshasa - R.D.Congo</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/CapSylar"><img src="https://avatars.githubusercontent.com/u/65084960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CapSylar"><b>CapSylar</b></a><br><sub>&#64;CapSylar</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">14</td>
 <td><sub>Congo</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/BenCodeurr"><img src="https://avatars.githubusercontent.com/u/49113211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenCodeurr"><b>Ben Mukanirwa</b></a><br><sub>&#64;BenCodeurr</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">70</td>
 <td><sub>Bunia, Democratic Republic Of Congo</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/masangana"><img src="https://avatars.githubusercontent.com/u/40032163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masangana"><b>Alex Masangana</b></a><br><sub>&#64;masangana</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">65</td>
 <td><sub>Congo</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/sefimiakanda"><img src="https://avatars.githubusercontent.com/u/207738660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sefimiakanda"><b>Fidèle Miakanda</b></a><br><sub>&#64;sefimiakanda</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">38</td>
 <td><sub>Democratic Republic of Congo</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Mr-Geldof"><img src="https://avatars.githubusercontent.com/u/94635185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-Geldof"><b>Aubrey</b></a><br><sub>&#64;Mr-Geldof</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">36</td>
 <td><sub>Brazzaville</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/mbo2olivier"><img src="https://avatars.githubusercontent.com/u/6231735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbo2olivier"><b>Olivier M. Mukadi</b></a><br><sub>&#64;mbo2olivier</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">27</td>
+<td><sub>Kinshasa - R.D.Congo</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><a href="https://github.com/leloeduk"><img src="https://avatars.githubusercontent.com/u/201268529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leloeduk"><b>Lelo</b></a><br><sub>&#64;leloeduk</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><sub>Congo</sub></td>
 </tr>
 <tr>
@@ -940,7 +940,7 @@
 | 298 | [Rabby Boussa](https://github.com/rabbyboussa) <sub>&#64;rabbyboussa</sub> | **1** | 15 | <sub>Pointe Noire</sub> |
 | 299 | [Teddy-Jordan](https://github.com/TJ2107) <sub>&#64;TJ2107</sub> | **1** | 15 | <sub>Congo Brazzaville CG</sub> |
 | 300 | [LOULENGO Jacques Euthyche](https://github.com/Gaara242) <sub>&#64;Gaara242</sub> | **1** | 14 | <sub>Congo</sub> |
-| 301 | [MardoDev NDOLO](https://github.com/MardoDev) <sub>&#64;MardoDev</sub> | **1** | 12 | <sub>République du CONGO</sub> |
+| 301 | [MardoDev NDOLO](https://github.com/MardoDev) <sub>&#64;MardoDev</sub> | **1** | 13 | <sub>République du CONGO</sub> |
 | 302 | [Émile LOUNGOUALA](https://github.com/Milio-Dev) <sub>&#64;Milio-Dev</sub> | **1** | 12 | <sub>Pointe-Noire, Republic Of Congo</sub> |
 | 303 | [Richedman ONKOUO](https://github.com/richedmanonkouo) <sub>&#64;richedmanonkouo</sub> | **1** | 12 | <sub>Brazzaville, CONGO</sub> |
 | 304 | [Elonga Stark](https://github.com/elongastarks) <sub>&#64;elongastarks</sub> | **1** | 11 | <sub>Congo/North-kivu/Butembo</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../san-marino.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 132</sub> | <a href="../contributors/san-marino.md">🔥<br><sub>Contributors</sub><br><sub>🟢 59</sub></a> |
+| <a href="../san-marino.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 132</sub> | <a href="../contributors/san-marino.md">🔥<br><sub>Contributors</sub><br><sub>🟢 60</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -493,24 +493,24 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/NiykeeMoore"><img src="https://avatars.githubusercontent.com/u/167813727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiykeeMoore"><b>Vladimir</b></a><br><sub>&#64;NiykeeMoore</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>San-Marino</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/dennistiboni-extera"><img src="https://avatars.githubusercontent.com/u/29975619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennistiboni-extera"><b>Dennis Tiboni</b></a><br><sub>&#64;dennistiboni-extera</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/eneaextera"><img src="https://avatars.githubusercontent.com/u/4630216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eneaextera"><b>Enea</b></a><br><sub>&#64;eneaextera</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/NiykeeMoore"><img src="https://avatars.githubusercontent.com/u/167813727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiykeeMoore"><b>Vladimir</b></a><br><sub>&#64;NiykeeMoore</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>San-Marino</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>

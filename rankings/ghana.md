@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/story_view"><b>blackmann/story&#95;view</b></a><br><sub>Story view for apps with stories.</sub></td>
 <td align="right"><b>471</b></td>
-<td align="right">394</td>
+<td align="right">393</td>
 <td>Dart</td>
 </tr>
 <tr>

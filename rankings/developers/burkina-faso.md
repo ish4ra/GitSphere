@@ -797,7 +797,7 @@
 | 163 | [Sanfo Mahamadi](https://github.com/mahamadi5458) <sub>&#64;mahamadi5458</sub> | **5** | 2 | <sub>Burkina Faso</sub> |
 | 164 | [Emile Napon](https://github.com/EmileNapon) <sub>&#64;EmileNapon</sub> | **4** | 73 | <sub>Burkina Faso</sub> |
 | 165 | [lougue franck](https://github.com/fanetech) <sub>&#64;fanetech</sub> | **4** | 69 | <sub>burkina faso</sub> |
-| 166 | [ZIDA Joseph](https://github.com/zidajoseph) <sub>&#64;zidajoseph</sub> | **4** | 46 | <sub>Burkina faso</sub> |
+| 166 | [ZIDA Joseph](https://github.com/zidajoseph) <sub>&#64;zidajoseph</sub> | **4** | 48 | <sub>Burkina faso</sub> |
 | 167 | [Harouna Kinda](https://github.com/hkatoze) <sub>&#64;hkatoze</sub> | **4** | 44 | <sub>Burkina Faso , Ouagadougou</sub> |
 | 168 | [mario niki](https://github.com/nikiema-marius) <sub>&#64;nikiema-marius</sub> | **4** | 34 | <sub>Burkina faso</sub> |
 | 169 | [ouedraogo](https://github.com/sidiki123) <sub>&#64;sidiki123</sub> | **4** | 33 | <sub>Burkina Faso</sub> |

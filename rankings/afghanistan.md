@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-Complete-e-commerce"><b>afgprogrammer/Flutter-Complete-e-commerce</b></a><br><sub>Flutter e-commerce Application design and Animation - day 16-17</sub></td>
 <td align="right"><b>565</b></td>
-<td align="right">176</td>
+<td align="right">175</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/SyncweApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SyncweApp/syncwe"><b>SyncweApp/syncwe</b></a><br><sub>Syncwe（一起看）— 跨平台异地同步观影 &#124; 三内核播放器 · 弹幕互动 · Emby 集成 · 夸克网盘 · WebDAV &#124; iOS · Android · Windows · macOS</sub></td>
-<td align="right"><b>45</b></td>
+<td align="right"><b>46</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/meteor-e621-integration"><b>AntiCope/meteor-e621-integration</b></a><br><sub>Admire great artworks from the comfort of Meteor Client</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">10</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/React-Laravel-HRMS"><b>Nasratullah-Shafiq/React-Laravel-HRMS</b></a><br><sub>React js Laravel HRMS Project using API. this is the complete project of Human Reasource Management System. which store…</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/meteor-e621-integration"><b>AntiCope/meteor-e621-integration</b></a><br><sub>Admire great artworks from the comfort of Meteor Client</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">10</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -738,7 +738,7 @@
 | PHP | 10 | ██▌ | 547 | #26 <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API">afgprogrammer/PHP-MVC-REST-API</a> |
 | Go | 6 | █▌ | 941 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
 | Python | 6 | █▌ | 368 | #27 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
-| Java | 5 | █▎ | 977 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
+| Java | 5 | █▎ | 978 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
 | TypeScript | 4 | █ | 293 | #38 <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter">ahmadjoya/typescript-express-mongoose-s…</a> |
 | CSS | 3 | ▊ | 112 | #65 <a href="https://github.com/sghr-sdqi/NIGHTRIDE">sghr-sdqi/NIGHTRIDE</a> |
 | Rust | 2 | ▌ | 674 | #5 <a href="https://github.com/AryanpurTech/BlueEngine">AryanpurTech/BlueEngine</a> |
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 32 stars; 150 attributed candidates are tracked.
 - 126 multi-repository owners are queued for expansion.
-- **Location discovery:** term 132 of 171 in round 1.
+- **Location discovery:** term 135 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

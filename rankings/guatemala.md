@@ -74,15 +74,15 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/SHAdd0WTAka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHAdd0WTAka/Zen-Ai-Pentest"><b>SHAdd0WTAka/Zen-Ai-Pentest</b></a><br><sub>🛡⚔️AI-Powered Penetration Testing Framework with automated vulnerability scanning, multi-agent system, and compliance…</sub></td>
-<td align="right"><b>552</b></td>
-<td align="right">96</td>
+<td align="right"><b>553</b></td>
+<td align="right">97</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/jcardama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcardama/LeopardWM"><b>jcardama/LeopardWM</b></a><br><sub>A tiling window manager for Windows</sub></td>
-<td align="right"><b>488</b></td>
-<td align="right">26</td>
+<td align="right"><b>498</b></td>
+<td align="right">29</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -416,56 +416,56 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/cesartevisual.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesartevisual/threejs-skills"><b>cesartevisual/threejs-skills</b></a><br><sub>26 Three.js agent skills for Claude Code, Cursor, and Codex. Build 3D websites with R3F, WebGPU, shaders, and productio…</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">8</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/oschrenk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oschrenk/moderncv-template"><b>oschrenk/moderncv-template</b></a><br><sub>A resume/curriculum vitae template in Latex based on the moderncv package</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">23</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/cms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cms/domready"><b>cms/domready</b></a></td>
 <td align="right"><b>40</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/sergioarmgpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergioarmgpl/taller-docker"><b>sergioarmgpl/taller-docker</b></a><br><sub>Taller básico para uso de containers con Docker para la (Cloud-Native)+GT</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">49</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/RandolphVI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RandolphVI/Question-Difficulty-Prediction"><b>RandolphVI/Question-Difficulty-Prediction</b></a><br><sub>About Question Difficulty Prediction Based on Neural Network.</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/danalvarez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danalvarez/gr-quetzal1"><b>danalvarez/gr-quetzal1</b></a><br><sub>This repository includes the UHF specifications for Quetzal-1, information on demodulating and decoding beacons from th…</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/ykro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ykro/android-chat-firebase"><b>ykro/android-chat-firebase</b></a></td>
 <td align="right"><b>37</b></td>
 <td align="right">39</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">63</td>
-<td><img src="https://github.com/miguelhuertas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelhuertas/eFacturacionColombia_V2.Firma"><b>miguelhuertas/eFacturacionColombia&#95;V2.Firma</b></a><br><sub>Módulo de Firma en C# .NET para la versión de Validación Previa de la Facturación Electrónica colombiana. También permi…</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">15</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">64</td>
-<td><img src="https://github.com/WebPx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WebPx/WebPx.AdminLTE.AspNetCore"><b>WebPx/WebPx.AdminLTE.AspNetCore</b></a><br><sub>AdminLTE Template Razor Class Libraries for ASP.net Core</sub></td>
+<td><img src="https://github.com/miguelhuertas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelhuertas/eFacturacionColombia_V2.Firma"><b>miguelhuertas/eFacturacionColombia&#95;V2.Firma</b></a><br><sub>Módulo de Firma en C# .NET para la versión de Validación Previa de la Facturación Electrónica colombiana. También permi…</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">15</td>
 <td>C#</td>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/cesartevisual.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesartevisual/threejs-skills"><b>cesartevisual/threejs-skills</b></a><br><sub>26 Three.js agent skills for Claude Code, Cursor, and Codex. Build 3D websites with R3F, WebGPU, shaders, and productio…</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">6</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><img src="https://github.com/sagastume.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sagastume/boltx"><b>sagastume/boltx</b></a><br><sub>Neo4j driver for Elixir</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">17</td>
 <td>Elixir</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/WebPx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WebPx/WebPx.AdminLTE.AspNetCore"><b>WebPx/WebPx.AdminLTE.AspNetCore</b></a><br><sub>AdminLTE Template Razor Class Libraries for ASP.net Core</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">15</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -734,10 +734,10 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 16 | ████████ | 4.0k | #3 <a href="https://github.com/JPaulMora/Pyrit">JPaulMora/Pyrit</a> |
 | JavaScript | 10 | █████ | 971 | #12 <a href="https://github.com/andrescv/jupiter">andrescv/jupiter</a> |
-| No language detected | 9 | ████▌ | 775 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
+| No language detected | 9 | ████▌ | 779 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
 | Java | 6 | ███ | 240 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
 | PHP | 5 | ██▌ | 436 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
-| C# | 5 | ██▌ | 291 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
+| C# | 5 | ██▌ | 290 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
 | Swift | 4 | ██ | 2.4k | #2 <a href="https://github.com/josejuanqm/docky">josejuanqm/docky</a> |
 | TypeScript | 4 | ██ | 844 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
 | C++ | 4 | ██ | 197 | #35 <a href="https://github.com/siidney/Cpp-How-To-Program-9E">siidney/Cpp-How-To-Program-9E</a> |
@@ -747,7 +747,7 @@
 | Astro | 3 | █▌ | 332 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
 | HTML | 3 | █▌ | 208 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |
 | Vim Script | 2 | █ | 570 | #13 <a href="https://github.com/wuelnerdotexe/vim-enfocado">wuelnerdotexe/vim-enfocado</a> |
-| Rust | 2 | █ | 524 | #9 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
+| Rust | 2 | █ | 534 | #9 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
 | CSS | 2 | █ | 482 | #11 <a href="https://github.com/Guerra24/Firefox-UWP-Style">Guerra24/Firefox-UWP-Style</a> |
 | Jupyter Notebook | 2 | █ | 140 | #25 <a href="https://github.com/jinchuika/ai-22">jinchuika/ai-22</a> |
 | Pascal | 2 | █ | 87 | #41 <a href="https://github.com/jachguate/jachLogMgr">jachguate/jachLogMgr</a> |
@@ -756,9 +756,9 @@
 | Kotlin | 1 | ▌ | 53 | #40 <a href="https://github.com/Daniel0110000/DeepCodeStudio">Daniel0110000/DeepCodeStudio</a> |
 | Makefile | 1 | ▌ | 48 | #46 <a href="https://github.com/Ardjlon/vendor_PixelLauncher">Ardjlon/vendor&#95;PixelLauncher</a> |
 | Lua | 1 | ▌ | 43 | #51 <a href="https://github.com/wuelnerdotexe/nvim">wuelnerdotexe/nvim</a> |
-| TeX | 1 | ▌ | 40 | #57 <a href="https://github.com/oschrenk/moderncv-template">oschrenk/moderncv-template</a> |
-| Dockerfile | 1 | ▌ | 39 | #59 <a href="https://github.com/sergioarmgpl/taller-docker">sergioarmgpl/taller-docker</a> |
-| Elixir | 1 | ▌ | 36 | #67 <a href="https://github.com/sagastume/boltx">sagastume/boltx</a> |
+| TeX | 1 | ▌ | 40 | #58 <a href="https://github.com/oschrenk/moderncv-template">oschrenk/moderncv-template</a> |
+| Dockerfile | 1 | ▌ | 39 | #60 <a href="https://github.com/sergioarmgpl/taller-docker">sergioarmgpl/taller-docker</a> |
+| Elixir | 1 | ▌ | 36 | #66 <a href="https://github.com/sagastume/boltx">sagastume/boltx</a> |
 | MDX | 1 | ▌ | 27 | #91 <a href="https://github.com/albizures/ThisWeekInGodot">albizures/ThisWeekInGodot</a> |
 | C | 1 | ▌ | 24 | #100 <a href="https://github.com/josejuanqm/melody">josejuanqm/melody</a> |
 

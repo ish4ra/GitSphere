@@ -60,15 +60,15 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/salitronic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salitronic/eda-agent"><b>salitronic/eda-agent</b></a><br><sub>Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, ed…</sub></td>
-<td align="right"><b>541</b></td>
-<td align="right">126</td>
+<td align="right"><b>551</b></td>
+<td align="right">132</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/cargo-packager"><b>crabnebula-dev/cargo-packager</b></a><br><sub>Rust executable packager, bundler and updater.</sub></td>
-<td align="right"><b>529</b></td>
-<td align="right">56</td>
+<td align="right"><b>530</b></td>
+<td align="right">57</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | Shell | 6 | ███ | 776 | #25 <a href="https://github.com/CM2Walki/CSGO">CM2Walki/CSGO</a> |
 | C | 5 | ██▌ | 1.0k | #16 <a href="https://github.com/dottedmag/x2x">dottedmag/x2x</a> |
 | HTML | 3 | █▌ | 147k | #1 <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
-| Rust | 3 | █▌ | 747 | #7 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |
+| Rust | 3 | █▌ | 748 | #7 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |
 | Java | 3 | █▌ | 368 | #48 <a href="https://github.com/xiaocong/android-uiautomator-server">xiaocong/android-uiautomator-server</a> |
 | Haxe | 2 | █ | 484 | #15 <a href="https://github.com/ianharrigan/haxeui">ianharrigan/haxeui</a> |
 | C# | 2 | █ | 460 | #17 <a href="https://github.com/MarkCiliaVincenti/AsyncKeyedLock">MarkCiliaVincenti/AsyncKeyedLock</a> |

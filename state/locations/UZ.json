@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:15:38.448Z",
 "terms": {"count":147,"fingerprint":"147:9a5e019d"},
-"termIndex": 16,
-"specIndex": 0,
-"active": {"term":"Bukhara","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-30T16:12:11.428Z","stats":{"pages":7}},
+"termIndex": 17,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":516,"pages":444,"accounts":18016},
-"updatedAt": "2026-12-30T16:12:11.428Z"
+"stats": {"requests":522,"pages":450,"accounts":18195},
+"updatedAt": "2026-12-30T21:38:05.560Z"
 }

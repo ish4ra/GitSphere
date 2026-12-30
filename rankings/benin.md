@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FileX"><b>JideGuru/FileX</b></a> <sub>archived</sub><br><sub>Simple File Explorer made with Flutter(WIP)</sub></td>
-<td align="right"><b>477</b></td>
-<td align="right">125</td>
+<td align="right"><b>478</b></td>
+<td align="right">124</td>
 <td>Dart</td>
 </tr>
 <tr>

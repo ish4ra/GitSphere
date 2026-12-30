@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 958</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 959</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/MalloyTheDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MalloyTheDev/aseprite-mcp"><b>MalloyTheDev/aseprite-mcp</b></a><br><sub>A Model Context Protocol server that drives Aseprite headlessly and measures what it drew: 165 tools to draw, shade and…</sub></td>
-<td align="right"><b>50</b></td>
+<td align="right"><b>51</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | C# | 20 | ████████ | 1.1k | #4 <a href="https://github.com/dansiegel/Mobile.BuildTools">dansiegel/Mobile.BuildTools</a> |
 | TypeScript | 13 | █████▎ | 1.6k | #2 <a href="https://github.com/Siumauricio/nextui-dashboard-template">Siumauricio/nextui-dashboard-template</a> |
-| Python | 11 | ████▍ | 344 | #9 <a href="https://github.com/notasnek/roblox-autojoiner">notasnek/roblox-autojoiner</a> |
+| Python | 11 | ████▍ | 345 | #9 <a href="https://github.com/notasnek/roblox-autojoiner">notasnek/roblox-autojoiner</a> |
 | No language detected | 9 | ███▋ | 191 | #18 <a href="https://github.com/antoniolocandro/aeronautical_charting">antoniolocandro/aeronautical&#95;charting</a> |
 | JavaScript | 9 | ███▋ | 158 | #17 <a href="https://github.com/Crew-Awesome/Weekbox">Crew-Awesome/Weekbox</a> |
 | HTML | 8 | ███▎ | 97 | #31 <a href="https://github.com/serpel/Opengradebook">serpel/Opengradebook</a> |

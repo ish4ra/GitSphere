@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHInstagram"><b>BandarHL/BHInstagram</b></a><br><sub>An awesome tweak for Instagram!</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">73</td>
 <td>Objective-C</td>
 </tr>
@@ -179,8 +179,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/az7rb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/az7rb/crt.sh"><b>az7rb/crt.sh</b></a><br><sub>A fast, parallel subdomain enumeration tool that queries 4 Certificate Transparency log sources simultaneously.</sub></td>
-<td align="right"><b>510</b></td>
-<td align="right">54</td>
+<td align="right"><b>515</b></td>
+<td align="right">55</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/usmanbashir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usmanbashir/haikunator"><b>usmanbashir/haikunator</b></a><br><sub>Heroku-like random name generator.</sub></td>
-<td align="right"><b>503</b></td>
+<td align="right"><b>504</b></td>
 <td align="right">46</td>
 <td>Ruby</td>
 </tr>
@@ -746,9 +746,9 @@
 | Shell | 3 | █▍ | 1.1k | #27 <a href="https://github.com/orangci/walls">orangci/walls</a> |
 | Dart | 3 | █▍ | 850 | #31 <a href="https://github.com/YazeedAlKhalaf/Flutter_Installer">YazeedAlKhalaf/Flutter&#95;Installer</a> |
 | C++ | 3 | █▍ | 832 | #53 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
-| Objective-C | 2 | █ | 933 | #20 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
+| Objective-C | 2 | █ | 932 | #20 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
 | Swift | 2 | █ | 750 | #19 <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu">KarimEbrahemAbdelaziz/SwiftyMenu</a> |
-| Ruby | 1 | ▌ | 503 | #25 <a href="https://github.com/usmanbashir/haikunator">usmanbashir/haikunator</a> |
+| Ruby | 1 | ▌ | 504 | #25 <a href="https://github.com/usmanbashir/haikunator">usmanbashir/haikunator</a> |
 | Objective-C++ | 1 | ▌ | 421 | #37 <a href="https://github.com/WadhahEssam/react-native-theme-switch-animation">WadhahEssam/react-native-theme-switch-a…</a> |
 | Astro | 1 | ▌ | 345 | #50 <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS">SaudiOpenSourceCommunity/SaudiOSS</a> |
 | Fortran | 1 | ▌ | 224 | #73 <a href="https://github.com/davidrpugh/pyeconomics">davidrpugh/pyeconomics</a> |

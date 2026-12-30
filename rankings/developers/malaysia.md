@@ -619,24 +619,24 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/sdil"><img src="https://avatars.githubusercontent.com/u/461537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdil"><b>Mohamad Fadhil</b></a><br><sub>&#64;sdil</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">113</td>
-<td><sub>Kuala Lumpur, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/mostafizur1997"><img src="https://avatars.githubusercontent.com/u/52290406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostafizur1997"><b>MD Mostafizur Rahman Masud</b></a><br><sub>&#64;mostafizur1997</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">37</td>
 <td><sub>xb1, kdoj ,skudai, johor bahru, Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/od3n"><img src="https://avatars.githubusercontent.com/u/156899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/od3n"><b>Salahuddin Hairai</b></a><br><sub>&#64;od3n</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">323</td>
 <td><sub>Johor Bahru, Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/sdil"><img src="https://avatars.githubusercontent.com/u/461537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdil"><b>Mohamad Fadhil</b></a><br><sub>&#64;sdil</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">113</td>
+<td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -732,11 +732,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Hans Hazairi](https://github.com/hanshazairi) <sub>&#64;hanshazairi</sub> | **149** | 18 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 102 | [Muhammad Rahiman (Ray)](https://github.com/mdrhmn) <sub>&#64;mdrhmn</sub> | **148** | 53 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 101 | [Muhammad Rahiman (Ray)](https://github.com/mdrhmn) <sub>&#64;mdrhmn</sub> | **149** | 53 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 102 | [Hans Hazairi](https://github.com/hanshazairi) <sub>&#64;hanshazairi</sub> | **149** | 18 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 103 | [Saad](https://github.com/Saad-Bashar) <sub>&#64;Saad-Bashar</sub> | **147** | 65 | <sub>Malaysia</sub> |
 | 104 | [kerol](https://github.com/k11q) <sub>&#64;k11q</sub> | **147** | 46 | <sub>Malaysia</sub> |
-| 105 | [Ridhwan Razali](https://github.com/ridhwanrazaliwork) <sub>&#64;ridhwanrazaliwork</sub> | **144** | 45 | <sub>Kuala Lumpur</sub> |
+| 105 | [Ridhwan Razali](https://github.com/ridhwanrazaliwork) <sub>&#64;ridhwanrazaliwork</sub> | **146** | 45 | <sub>Kuala Lumpur</sub> |
 | 106 | [yllvar](https://github.com/yllvar) <sub>&#64;yllvar</sub> | **143** | 302 | <sub>Kuala Lumpur</sub> |
 | 107 | [❄️ festive soup / saturn](https://github.com/saturn-ess) <sub>&#64;saturn-ess</sub> | **142** | 2 | <sub>mostly in ss2 , docks / OSC are…</sub> |
 | 108 | [Faiz Mokhtar](https://github.com/faizmokh) <sub>&#64;faizmokh</sub> | **141** | 74 | <sub>Malaysia</sub> |
@@ -843,7 +843,7 @@
 | 209 | [Clarence K](https://github.com/clarencelol) <sub>&#64;clarencelol</sub> | **97** | 75 | <sub>UniMAP, Malaysia</sub> |
 | 210 | [Dabi](https://github.com/g3nj1z) <sub>&#64;g3nj1z</sub> | **97** | 4 | <sub>Malaysia</sub> |
 | 211 | [Christopher Hu](https://github.com/christopher192) <sub>&#64;christopher192</sub> | **96** | 16 | <sub>Malaysia</sub> |
-| 212 | [(Holloway) Chew, Kean Ho](https://github.com/hollowaykeanho) <sub>&#64;hollowaykeanho</sub> | **96** | 13 | <sub>Malaysia, South East Asia</sub> |
+| 212 | [(Holloway) Chew, Kean Ho](https://github.com/hollowaykeanho) <sub>&#64;hollowaykeanho</sub> | **95** | 13 | <sub>Malaysia, South East Asia</sub> |
 | 213 | [shadany7824](https://github.com/shadany7824) <sub>&#64;shadany7824</sub> | **94** | 36 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 214 | [Ravin Rau](https://github.com/RavinRau) <sub>&#64;RavinRau</sub> | **94** | 10 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 215 | [Gan Jun Kai](https://github.com/jk-gan) <sub>&#64;jk-gan</sub> | **93** | 116 | <sub>Malaysia</sub> |
@@ -861,10 +861,10 @@
 | 227 | [bash ketchum](https://github.com/bashketchum02) <sub>&#64;bashketchum02</sub> | **90** | 24 | <sub>Malaysia</sub> |
 | 228 | [Ruben Tan Long Zheng](https://github.com/rubentlz) <sub>&#64;rubentlz</sub> | **89** | 20 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 229 | [jimmy54](https://github.com/jimmy54) <sub>&#64;jimmy54</sub> | **88** | 580 | <sub>Malaysia</sub> |
-| 230 | [Amjad Alsharafi](https://github.com/Amjad50) <sub>&#64;Amjad50</sub> | **87** | 109 | <sub>Malaysia</sub> |
-| 231 | [Sumardi Shukor](https://github.com/sumardi) <sub>&#64;sumardi</sub> | **87** | 49 | <sub>Cyberjaya, Malaysia</sub> |
-| 232 | [KenFai](https://github.com/kenfai) <sub>&#64;kenfai</sub> | **87** | 28 | <sub>Malaysia</sub> |
-| 233 | [Denjhang Liu](https://github.com/denjhang) <sub>&#64;denjhang</sub> | **86** | 1,104 | <sub>Kuala Lumpur, Federal Territory…</sub> |
+| 230 | [Sumardi Shukor](https://github.com/sumardi) <sub>&#64;sumardi</sub> | **87** | 49 | <sub>Cyberjaya, Malaysia</sub> |
+| 231 | [KenFai](https://github.com/kenfai) <sub>&#64;kenfai</sub> | **87** | 28 | <sub>Malaysia</sub> |
+| 232 | [Denjhang Liu](https://github.com/denjhang) <sub>&#64;denjhang</sub> | **86** | 1,104 | <sub>Kuala Lumpur, Federal Territory…</sub> |
+| 233 | [Amjad Alsharafi](https://github.com/Amjad50) <sub>&#64;Amjad50</sub> | **86** | 109 | <sub>Malaysia</sub> |
 | 234 | [MANZA](https://github.com/zaimanza) <sub>&#64;zaimanza</sub> | **86** | 78 | <sub>Malaysia</sub> |
 | 235 | [Jerry Chong](https://github.com/jerrychong25) <sub>&#64;jerrychong25</sub> | **86** | 42 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 236 | [RoslanWahab](https://github.com/RoslanWahab) <sub>&#64;RoslanWahab</sub> | **86** | 7 | <sub>Malaysia</sub> |
@@ -1131,15 +1131,15 @@
 | 489 | [Xavier Loo](https://github.com/jvloo) <sub>&#64;jvloo</sub> | **44** | 49 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 490 | [Lim Kha Shing](https://github.com/limkhashing) <sub>&#64;limkhashing</sub> | **44** | 49 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 491 | [Sin Liang Lee](https://github.com/LeeSinLiang) <sub>&#64;LeeSinLiang</sub> | **44** | 46 | <sub>Selangor, Malaysia</sub> |
-| 492 | [SirCoolMind](https://github.com/SirCoolMind) <sub>&#64;SirCoolMind</sub> | **44** | 43 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 493 | [Yusuf Suhair](https://github.com/yusufsuhair) <sub>&#64;yusufsuhair</sub> | **44** | 32 | <sub>Malaysia</sub> |
-| 494 | [Munir Rani](https://github.com/munirrani) <sub>&#64;munirrani</sub> | **44** | 23 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 495 | [Alvin Lim](https://github.com/alvinlimfangchuen) <sub>&#64;alvinlimfangchuen</sub> | **44** | 22 | <sub>Melaka,Malaysia</sub> |
-| 496 | [Hana](https://github.com/mewHacks) <sub>&#64;mewHacks</sub> | **44** | 22 | <sub>KL, Malaysia</sub> |
-| 497 | [Mursyid](https://github.com/Snowbases) <sub>&#64;Snowbases</sub> | **44** | 20 | <sub>Malaysia</sub> |
-| 498 | [Sean](https://github.com/sean0205) <sub>&#64;sean0205</sub> | **44** | 5 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 499 | [Dada Khalandar](https://github.com/Syammed2429) <sub>&#64;Syammed2429</sub> | **43** | 144 | <sub>Malaysia</sub> |
-| 500 | [Hussin Bin Hassan](https://github.com/learn2grid) <sub>&#64;learn2grid</sub> | **43** | 125 | <sub>Pelabuhan Klang Selangor Malays…</sub> |
+| 492 | [Yusuf Suhair](https://github.com/yusufsuhair) <sub>&#64;yusufsuhair</sub> | **44** | 32 | <sub>Malaysia</sub> |
+| 493 | [Munir Rani](https://github.com/munirrani) <sub>&#64;munirrani</sub> | **44** | 23 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 494 | [Alvin Lim](https://github.com/alvinlimfangchuen) <sub>&#64;alvinlimfangchuen</sub> | **44** | 22 | <sub>Melaka,Malaysia</sub> |
+| 495 | [Hana](https://github.com/mewHacks) <sub>&#64;mewHacks</sub> | **44** | 22 | <sub>KL, Malaysia</sub> |
+| 496 | [Mursyid](https://github.com/Snowbases) <sub>&#64;Snowbases</sub> | **44** | 20 | <sub>Malaysia</sub> |
+| 497 | [Sean](https://github.com/sean0205) <sub>&#64;sean0205</sub> | **44** | 5 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 498 | [Dada Khalandar](https://github.com/Syammed2429) <sub>&#64;Syammed2429</sub> | **43** | 144 | <sub>Malaysia</sub> |
+| 499 | [Hussin Bin Hassan](https://github.com/learn2grid) <sub>&#64;learn2grid</sub> | **43** | 125 | <sub>Pelabuhan Klang Selangor Malays…</sub> |
+| 500 | [Xavier K.](https://github.com/xk2800) <sub>&#64;xk2800</sub> | **43** | 68 | <sub>Malaysia</sub> |
 
 </details>
 
@@ -1148,8 +1148,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Xavier K.](https://github.com/xk2800) <sub>&#64;xk2800</sub> | **43** | 68 | <sub>Malaysia</sub> |
-| 502 | [Pavel Tikhomirov](https://github.com/Snorch) <sub>&#64;Snorch</sub> | **43** | 46 | <sub>Malaysia</sub> |
+| 501 | [Pavel Tikhomirov](https://github.com/Snorch) <sub>&#64;Snorch</sub> | **43** | 46 | <sub>Malaysia</sub> |
+| 502 | [SirCoolMind](https://github.com/SirCoolMind) <sub>&#64;SirCoolMind</sub> | **43** | 45 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 503 | [Yaya - Nurul Azeera Hidayah Yatsuko Muh…](https://github.com/mnh48) <sub>&#64;mnh48</sub> | **43** | 38 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 504 | [Jason Koh](https://github.com/jasonkwm) <sub>&#64;jasonkwm</sub> | **43** | 36 | <sub>Malaysia</sub> |
 | 505 | [Zam](https://github.com/zam89) <sub>&#64;zam89</sub> | **43** | 21 | <sub>Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

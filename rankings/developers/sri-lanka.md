@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerasw"><b>sameerasw.com</b></a><br><sub>&#64;sameerasw</sub></td>
-<td align="right"><b>1,185</b></td>
+<td align="right"><b>1,191</b></td>
 <td align="right">136</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/kasvith"><img src="https://avatars.githubusercontent.com/u/13379595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasvith"><b>Kasun Vithanage</b></a><br><sub>&#64;kasvith</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">269</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -765,14 +765,14 @@
 | 131 | [Osanda Deshan Nimalarathna](https://github.com/osandadeshan) <sub>&#64;osandadeshan</sub> | **148** | 158 | <sub>Sri Lanka</sub> |
 | 132 | [Kasun De Zoysa](https://github.com/kasundezoysa) <sub>&#64;kasundezoysa</sub> | **148** | 11 | <sub>Sri Lanka</sub> |
 | 133 | [Pramitha Jayasooriya](https://github.com/PramithaMJ) <sub>&#64;PramithaMJ</sub> | **147** | 214 | <sub>Sri Lanka</sub> |
-| 134 | [Madhawa Lakshan](https://github.com/MadhawaRathnayaka) <sub>&#64;MadhawaRathnayaka</sub> | **147** | 12 | <sub>Dankotuwa,sri Lanka</sub> |
-| 135 | [Dilshan R Jayakody](https://github.com/dilshan) <sub>&#64;dilshan</sub> | **146** | 86 | <sub>Maharagama, Sri Lanka</sub> |
-| 136 | [Akshitha Sriyanjith](https://github.com/Akshisriyan) <sub>&#64;Akshisriyan</sub> | **146** | 77 | <sub>Colombo,Srilanka</sub> |
-| 137 | [Nirmal Chandrasiri](https://github.com/NirmalNaveen20) <sub>&#64;NirmalNaveen20</sub> | **145** | 80 | <sub>Colombo, Sri Lanka</sub> |
+| 134 | [Akshitha Sriyanjith](https://github.com/Akshisriyan) <sub>&#64;Akshisriyan</sub> | **147** | 77 | <sub>Colombo,Srilanka</sub> |
+| 135 | [Madhawa Lakshan](https://github.com/MadhawaRathnayaka) <sub>&#64;MadhawaRathnayaka</sub> | **147** | 12 | <sub>Dankotuwa,sri Lanka</sub> |
+| 136 | [Dilshan R Jayakody](https://github.com/dilshan) <sub>&#64;dilshan</sub> | **146** | 86 | <sub>Maharagama, Sri Lanka</sub> |
+| 137 | [NANDITHA W.D.L](https://github.com/Lemith020) <sub>&#64;Lemith020</sub> | **145** | 41 | <sub>Kelaniya</sub> |
 | 138 | [Abhiman Ranaweera](https://github.com/abhimax) <sub>&#64;abhimax</sub> | **144** | 95 | <sub>Colombo, Sri Lanka</sub> |
-| 139 | [Nadeen Udantha](https://github.com/NadeenUdantha) <sub>&#64;NadeenUdantha</sub> | **144** | 21 | <sub>Sri Lanka</sub> |
-| 140 | [Sachintha Madhawa](https://github.com/sachintha00) <sub>&#64;sachintha00</sub> | **143** | 89 | <sub>Matara, Sri Lanka</sub> |
-| 141 | [NANDITHA W.D.L](https://github.com/Lemith020) <sub>&#64;Lemith020</sub> | **143** | 41 | <sub>Kelaniya</sub> |
+| 139 | [Nirmal Chandrasiri](https://github.com/NirmalNaveen20) <sub>&#64;NirmalNaveen20</sub> | **144** | 80 | <sub>Colombo, Sri Lanka</sub> |
+| 140 | [Nadeen Udantha](https://github.com/NadeenUdantha) <sub>&#64;NadeenUdantha</sub> | **144** | 21 | <sub>Sri Lanka</sub> |
+| 141 | [Sachintha Madhawa](https://github.com/sachintha00) <sub>&#64;sachintha00</sub> | **143** | 89 | <sub>Matara, Sri Lanka</sub> |
 | 142 | [Dimuth De Zoysa](https://github.com/GH0STH4CKER) <sub>&#64;GH0STH4CKER</sub> | **142** | 143 | <sub>Ambalangoda / Galle</sub> |
 | 143 | [Seniya Gajadeera](https://github.com/SeniyaGaje) <sub>&#64;SeniyaGaje</sub> | **139** | 26 | <sub>Colombo,Sri Lanka</sub> |
 | 144 | [Ishara Lakshan](https://github.com/ish4ra) <sub>&#64;ish4ra</sub> | **138** | 504 | <sub>Kalutara South, Srilanka</sub> |
@@ -1680,7 +1680,7 @@
 | Kegalle | 5 | ▏ | #277 <a href="https://github.com/Randula98">&#64;Randula98</a> |
 | Moratuwa | 5 | ▏ | #331 <a href="https://github.com/kushanb">&#64;kushanb</a> |
 | Malabe | 4 | ▏ | #76 <a href="https://github.com/R-Tharanka">&#64;R-Tharanka</a> |
-| Kelaniya | 4 | ▏ | #141 <a href="https://github.com/Lemith020">&#64;Lemith020</a> |
+| Kelaniya | 4 | ▏ | #137 <a href="https://github.com/Lemith020">&#64;Lemith020</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

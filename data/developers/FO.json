@@ -45,7 +45,7 @@
   {"rank":36,"id":"MDQ6VXNlcjIwODk2MjI4","login":"c-zz-u-zz-t","name":"Cut","url":"https://github.com/c-zz-u-zz-t","avatarUrl":"https://avatars.githubusercontent.com/u/20896228?s=80&v=4","followers":4,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":37,"id":"MDQ6VXNlcjI4MDAzMzgx","login":"bxtal-lsn","name":"Bartal Læarsson","url":"https://github.com/bxtal-lsn","avatarUrl":"https://avatars.githubusercontent.com/u/28003381?s=80&v=4","followers":3,"publicRepos":36,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":38,"id":"MDQ6VXNlcjc1MzQ3NTA=","login":"theodorjohannesen","name":"Theodor E. Johannesen","url":"https://github.com/theodorjohannesen","avatarUrl":"https://avatars.githubusercontent.com/u/7534750?s=80&v=4","followers":3,"publicRepos":29,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
-  {"rank":39,"id":"U_kgDOBoe2-g","login":"fruimundur","name":"Fríðmundur Nattestad","url":"https://github.com/fruimundur","avatarUrl":"https://avatars.githubusercontent.com/u/109557498?s=80&v=4","followers":3,"publicRepos":28,"location":"Tórshavn, Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
+  {"rank":39,"id":"U_kgDOBoe2-g","login":"fruimundur","name":"Fríðmundur Nattestad","url":"https://github.com/fruimundur","avatarUrl":"https://avatars.githubusercontent.com/u/109557498?s=80&v=4","followers":3,"publicRepos":28,"location":"Tórshavn, Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":40,"id":"MDQ6VXNlcjcwMDI0MjE=","login":"jbiskur","name":"Julius á Rógvi Biskopstø","url":"https://github.com/jbiskur","avatarUrl":"https://avatars.githubusercontent.com/u/7002421?s=80&v=4","followers":3,"publicRepos":20,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":41,"id":"MDQ6VXNlcjYxNzcxNTM=","login":"ingipingi","name":"Ingi á Steinamørk","url":"https://github.com/ingipingi","avatarUrl":"https://avatars.githubusercontent.com/u/6177153?s=80&v=4","followers":3,"publicRepos":3,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":42,"id":"MDQ6VXNlcjE2MTE5OQ==","login":"akkernight","name":"Ian T. Jacobsen","url":"https://github.com/akkernight","avatarUrl":"https://avatars.githubusercontent.com/u/161199?s=80&v=4","followers":3,"publicRepos":2,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -143,8 +143,8 @@
   {"rank":134,"id":"MDQ6VXNlcjIyNDE0MzU0","login":"shadhahn","name":"Joanny","url":"https://github.com/shadhahn","avatarUrl":"https://avatars.githubusercontent.com/u/22414354?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":135,"id":"MDQ6VXNlcjE4NzE3MzU4","login":"TorbjornN","name":"Torbjörn Nyström","url":"https://github.com/TorbjornN","avatarUrl":"https://avatars.githubusercontent.com/u/18717358?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "c114b054a9ee1db7",
-"updatedAt": "2026-12-30T19:21:39.243Z",
+"contentHash": "07edf230ebe73a3f",
+"updatedAt": "2026-12-30T21:57:36.185Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T19:21:39.243Z"
+"generatedAt": "2026-12-30T21:57:36.185Z"
 }

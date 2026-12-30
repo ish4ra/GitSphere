@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/gowvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gowvp/gb28181_web"><b>gowvp/gb28181&#95;web</b></a><br><sub>GB28181 - 2022 NVR &#124; ONVIF/RTMP/RTSP &#124; ZLMediaKit &#124; 本地 YOLO 检测 &#124; 私有部署支持 &#124; 这是网页版客户端。</sub></td>
-<td align="right"><b>51</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>

@@ -346,65 +346,65 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/VlcekM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VlcekM/MeitouClient"><b>VlcekM/MeitouClient</b></a><br><sub>Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy o…</sub></td>
+<td align="right"><b>618</b></td>
+<td align="right">114</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/flow"><b>totaljs/flow</b></a><br><sub>Visual Programming Interface</sub></td>
 <td align="right"><b>605</b></td>
 <td align="right">137</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/gabonator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabonator/LA104"><b>gabonator/LA104</b></a><br><sub>LA104 logic analyser alternative firmware and experiments</sub></td>
 <td align="right"><b>604</b></td>
 <td align="right">96</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Calculator"><b>SimpleMobileTools/Simple-Calculator</b></a><br><sub>A calculator for quick simple calculations with a nice user interface and no ads</sub></td>
 <td align="right"><b>592</b></td>
 <td align="right">407</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/jlucansky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jlucansky/Quartzmin"><b>jlucansky/Quartzmin</b></a><br><sub>Quartzmin is powerful, easy to use web management tool for Quartz.NET</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">185</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">51</td>
-<td><img src="https://github.com/VlcekM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VlcekM/MeitouClient"><b>VlcekM/MeitouClient</b></a><br><sub>Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy o…</sub></td>
-<td align="right"><b>585</b></td>
-<td align="right">105</td>
-<td>C#</td>
+<td align="right">52</td>
+<td><img src="https://github.com/oliver-kriska.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliver-kriska/claude-elixir-phoenix"><b>oliver-kriska/claude-elixir-phoenix</b></a><br><sub>Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integrat…</sub></td>
+<td align="right"><b>584</b></td>
+<td align="right">47</td>
+<td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/mrshu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrshu/github-statuses"><b>mrshu/github-statuses</b></a><br><sub>The &quot;Missing GitHub Status Page&quot; -- a Flat Data attempt at historically documenting GitHub statuses</sub></td>
 <td align="right"><b>584</b></td>
 <td align="right">28</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/darsain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darsain/fpsmeter"><b>darsain/fpsmeter</b></a><br><sub>Sexy, fast, and themable FPS meter.</sub></td>
 <td align="right"><b>582</b></td>
 <td align="right">46</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
-<td><img src="https://github.com/oliver-kriska.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliver-kriska/claude-elixir-phoenix"><b>oliver-kriska/claude-elixir-phoenix</b></a><br><sub>Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integrat…</sub></td>
-<td align="right"><b>582</b></td>
-<td align="right">46</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">55</td>
 <td><img src="https://github.com/scholtzm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scholtzm/awesome-steam"><b>scholtzm/awesome-steam</b></a><br><sub>😎 A curated list of packages and resources regarding Steam development</sub></td>
 <td align="right"><b>576</b></td>
-<td align="right">55</td>
+<td align="right">57</td>
 <td>—</td>
 </tr>
 <tr>
@@ -416,23 +416,23 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Voice-Recorder"><b>SimpleMobileTools/Simple-Voice-Recorder</b></a><br><sub>An easy way of recording any discussion or sounds without ads or internet access</sub></td>
-<td align="right"><b>535</b></td>
-<td align="right">151</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><img src="https://github.com/JAndrassy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JAndrassy/ArduinoOTA"><b>JAndrassy/ArduinoOTA</b></a><br><sub>Arduino library to upload sketch over network to Arduino board with WiFi or Ethernet libraries</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">96</td>
+<td align="right">95</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Draw"><b>SimpleMobileTools/Simple-Draw</b></a><br><sub>A canvas you can draw on with different colors.</sub></td>
 <td align="right"><b>534</b></td>
 <td align="right">181</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Voice-Recorder"><b>SimpleMobileTools/Simple-Voice-Recorder</b></a><br><sub>An easy way of recording any discussion or sounds without ads or internet access</sub></td>
+<td align="right"><b>534</b></td>
+<td align="right">151</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -452,15 +452,15 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/web3coach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/web3coach/the-blockchain-bar"><b>web3coach/the-blockchain-bar</b></a> <sub>archived</sub><br><sub>The source-code for: &quot;Build a Blockchain from Scratch in Go&quot; eBook.</sub></td>
-<td align="right"><b>521</b></td>
+<td align="right"><b>520</b></td>
 <td align="right">185</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/pytapo"><b>JurajNyiri/pytapo</b></a><br><sub>Python library for communication with Tapo Cameras</sub></td>
-<td align="right"><b>511</b></td>
-<td align="right">115</td>
+<td align="right"><b>513</b></td>
+<td align="right">117</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
+<td align="right"><b>501</b></td>
+<td align="right">50</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/go-project-blueprint"><b>MartinHeinz/go-project-blueprint</b></a><br><sub>Blueprint/Boilerplate For Golang Projects</sub></td>
 <td align="right"><b>500</b></td>
 <td align="right">103</td>
 <td>Makefile</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
-<td align="right"><b>498</b></td>
-<td align="right">49</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -739,7 +739,7 @@
 | C++ | 8 | ██▊ | 12k | #4 <a href="https://github.com/JakubVojvoda/design-patterns-cpp">JakubVojvoda/design-patterns-cpp</a> |
 | No language detected | 8 | ██▊ | 8.5k | #13 <a href="https://github.com/michalmalik/linux-re-101">michalmalik/linux-re-101</a> |
 | TypeScript | 5 | █▊ | 6.3k | #10 <a href="https://github.com/dorny/paths-filter">dorny/paths-filter</a> |
-| C# | 4 | █▍ | 2.0k | #50 <a href="https://github.com/jlucansky/Quartzmin">jlucansky/Quartzmin</a> |
+| C# | 4 | █▍ | 2.0k | #47 <a href="https://github.com/VlcekM/MeitouClient">VlcekM/MeitouClient</a> |
 | Go | 3 | █ | 7.6k | #2 <a href="https://github.com/ondrajz/go-callvis">ondrajz/go-callvis</a> |
 | PHP | 3 | █ | 6.9k | #3 <a href="https://github.com/itsgoingd/clockwork">itsgoingd/clockwork</a> |
 | Java | 3 | █ | 2.4k | #21 <a href="https://github.com/mauron85/react-native-background-geolocation">mauron85/react-native-background-geoloc…</a> |
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 353 stars; 150 attributed candidates are tracked.
 - 83 multi-repository owners are queued for expansion.
-- **Location discovery:** term 32 of 150 in round 1.
+- **Location discovery:** term 35 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

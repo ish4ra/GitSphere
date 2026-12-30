@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/30log"><b>Yonaba/30log</b></a><br><sub>30 lines library for object orientation in Lua</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">51</td>
 <td>Lua</td>
 </tr>

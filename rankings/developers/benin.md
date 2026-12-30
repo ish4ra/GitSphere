@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/room-404-ev"><img src="https://avatars.githubusercontent.com/u/139459025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/room-404-ev"><b>room-404-ev</b></a><br><sub>&#64;room-404-ev</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>143</b></td>
 <td align="right">0</td>
 <td><sub>Cotonou, Littoral, Benin</sub></td>
 </tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/jackjosias"><img src="https://avatars.githubusercontent.com/u/85123055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackjosias"><b>Jack-Josias</b></a><br><sub>&#64;jackjosias</sub></td>
 <td align="right"><b>74</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Cotonou, Benin</sub></td>
 </tr>
 <tr>
@@ -738,12 +738,12 @@
 | 104 | [ALIMAGNIDOKPO Arix](https://github.com/Arix-ALIMAGNIDOKPO) <sub>&#64;Arix-ALIMAGNIDOKPO</sub> | **21** | 20 | <sub>Benin</sub> |
 | 105 | [Jordan Vitou](https://github.com/CodeBreaker02) <sub>&#64;CodeBreaker02</sub> | **21** | 18 | <sub>Cotonou</sub> |
 | 106 | [Hakim Ouake](https://github.com/kamhix) <sub>&#64;kamhix</sub> | **21** | 9 | <sub>Cotonou, Benin</sub> |
-| 107 | [Chaldrak DOKPA](https://github.com/chaldrak) <sub>&#64;chaldrak</sub> | **20** | 111 | <sub>Benin</sub> |
-| 108 | [Ronaldo Awademe](https://github.com/Ronaldo-F-dev) <sub>&#64;Ronaldo-F-dev</sub> | **20** | 76 | <sub>Cotonou Bénin</sub> |
-| 109 | [Farihane ZANNOU](https://github.com/faridev18) <sub>&#64;faridev18</sub> | **20** | 62 | <sub>Cotonou</sub> |
-| 110 | [Alphonse Mehounme](https://github.com/AlphonseMehounme) <sub>&#64;AlphonseMehounme</sub> | **20** | 56 | <sub>Cotonou Benin</sub> |
-| 111 | [Libert Assogba](https://github.com/monlibo) <sub>&#64;monlibo</sub> | **20** | 21 | <sub>Benin</sub> |
-| 112 | [N. E. Ronald Bill Hounnou](https://github.com/thekiller-dev) <sub>&#64;thekiller-dev</sub> | **19** | 119 | <sub>Bénin &#124; Atlantique &#124; Abomey-Cal…</sub> |
+| 107 | [N. E. Ronald Bill Hounnou](https://github.com/thekiller-dev) <sub>&#64;thekiller-dev</sub> | **20** | 119 | <sub>Bénin &#124; Atlantique &#124; Abomey-Cal…</sub> |
+| 108 | [Chaldrak DOKPA](https://github.com/chaldrak) <sub>&#64;chaldrak</sub> | **20** | 111 | <sub>Benin</sub> |
+| 109 | [Ronaldo Awademe](https://github.com/Ronaldo-F-dev) <sub>&#64;Ronaldo-F-dev</sub> | **20** | 76 | <sub>Cotonou Bénin</sub> |
+| 110 | [Farihane ZANNOU](https://github.com/faridev18) <sub>&#64;faridev18</sub> | **20** | 62 | <sub>Cotonou</sub> |
+| 111 | [Alphonse Mehounme](https://github.com/AlphonseMehounme) <sub>&#64;AlphonseMehounme</sub> | **20** | 56 | <sub>Cotonou Benin</sub> |
+| 112 | [Libert Assogba](https://github.com/monlibo) <sub>&#64;monlibo</sub> | **20** | 21 | <sub>Benin</sub> |
 | 113 | [Ben Salès AKPATCHEMEY](https://github.com/adebsa2401) <sub>&#64;adebsa2401</sub> | **19** | 81 | <sub>Cotonou, Bénin</sub> |
 | 114 | [Mike Houngbadji](https://github.com/mikekenneth) <sub>&#64;mikekenneth</sub> | **19** | 57 | <sub>Cotonou, Benin</sub> |
 | 115 | [Simon AVOSSE](https://github.com/Simonaks) <sub>&#64;Simonaks</sub> | **19** | 5 | <sub>Benin</sub> |

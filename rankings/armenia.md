@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/maloyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maloyan/manim-web"><b>maloyan/manim-web</b></a><br><sub>Mathematical animations for the web — Manim in TypeScript</sub></td>
-<td align="right"><b>539</b></td>
+<td align="right"><b>540</b></td>
 <td align="right">43</td>
 <td>TypeScript</td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/Forichok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Forichok/TelegramOnlineSpy"><b>Forichok/TelegramOnlineSpy</b></a><br><sub>Simple telegram online spy logger bot</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">99</td>
 <td>Python</td>
 </tr>
@@ -762,7 +762,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 252 stars; 150 attributed candidates are tracked.
 - 80 multi-repository owners are queued for expansion.
-- **Location discovery:** term 72 of 135 in round 1.
+- **Location discovery:** term 75 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

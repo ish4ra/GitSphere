@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/lizzyman04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lizzyman04/fluxor-php"><b>lizzyman04/fluxor-php</b></a><br><sub>Fluxor PHP Framework - Skeleton for new applications with file-based routing.</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| PHP | 11 | ████████ | 371 | #6 <a href="https://github.com/henck/rtf-html-php">henck/rtf-html-php</a> |
+| PHP | 11 | ████████ | 372 | #6 <a href="https://github.com/henck/rtf-html-php">henck/rtf-html-php</a> |
 | TypeScript | 11 | ████████ | 293 | #7 <a href="https://github.com/Uanela/arkos">Uanela/arkos</a> |
 | HTML | 11 | ████████ | 208 | #8 <a href="https://github.com/isneezy/open-weather-icons">isneezy/open-weather-icons</a> |
 | Go | 10 | ███████▎ | 227 | #10 <a href="https://github.com/GraHms/govinci">GraHms/govinci</a> |

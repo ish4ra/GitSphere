@@ -256,8 +256,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-server"><b>h-mdm/hmdm-server</b></a><br><sub>Mobile Device Management System for Android: web control panel. Manage Android devices, install and update apps, get de…</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">274</td>
+<td align="right"><b>591</b></td>
+<td align="right">275</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/andreyvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreyvit/SoloComponents-iOS"><b>andreyvit/SoloComponents-iOS</b></a><br><sub>Self-contained, two-file (.h/.m) iPhone/iPad components that are dead-easy to drop into your projects</sub></td>
+<td><img src="https://github.com/andreyvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreyvit/SoloComponents-iOS"><b>andreyvit/SoloComponents-iOS</b></a> <sub>archived</sub><br><sub>Self-contained, two-file (.h/.m) iPhone/iPad components that are dead-easy to drop into your projects</sub></td>
 <td align="right"><b>568</b></td>
 <td align="right">64</td>
 <td>Objective-C</td>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/DZakh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DZakh/sury"><b>DZakh/sury</b></a><br><sub>🧬 Schema for everything - faster than hand-written code.</sub></td>
-<td align="right"><b>495</b></td>
+<td align="right"><b>496</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/Babunashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Babunashvili/Books-To-Read-Before-You-Die"><b>Babunashvili/Books-To-Read-Before-You-Die</b></a></td>
 <td align="right"><b>479</b></td>
-<td align="right">184</td>
+<td align="right">183</td>
 <td>—</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | Shell | 3 | █▌ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
 | Go | 2 | █ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
 | HTML | 2 | █ | 1.6k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
-| Java | 2 | █ | 973 | #34 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
+| Java | 2 | █ | 975 | #34 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
 | Swift | 2 | █ | 911 | #32 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
 | Objective-C | 2 | █ | 809 | #36 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
 | CSS | 2 | █ | 479 | #88 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |

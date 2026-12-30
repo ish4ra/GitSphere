@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/landing-pages"><b>ln-dev7/landing-pages</b></a><br><sub>Open-source landing pages with a personality of their own.</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>568</b></td>
 <td align="right">83</td>
 <td>TypeScript</td>
 </tr>

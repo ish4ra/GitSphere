@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/pythonlover02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pythonlover02/volt-gui"><b>pythonlover02/volt-gui</b></a><br><sub>My AMD Adrenaline / NVIDIA Settings Linux Alternative</sub></td>
-<td align="right"><b>545</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">8</td>
 <td>Rust</td>
 </tr>

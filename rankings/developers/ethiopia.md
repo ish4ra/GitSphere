@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/yihune1234"><img src="https://avatars.githubusercontent.com/u/197728600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yihune1234"><b>yihune Belay Sebsibe</b></a><br><sub>&#64;yihune1234</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">17</td>
+<td><sub>Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/betsegawlemma"><img src="https://avatars.githubusercontent.com/u/4020024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/betsegawlemma"><b>Betsegaw Lemma Amersho</b></a><br><sub>&#64;betsegawlemma</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">75</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/yihune1234"><img src="https://avatars.githubusercontent.com/u/197728600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yihune1234"><b>yihune Belay Sebsibe</b></a><br><sub>&#64;yihune1234</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">17</td>
-<td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/dawitterefe"><img src="https://avatars.githubusercontent.com/u/118431181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dawitterefe"><b>Dawit Terefe</b></a><br><sub>&#64;dawitterefe</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">10</td>
 <td><sub>Addis Abeba, Ethiopia</sub></td>
 </tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/amxson"><img src="https://avatars.githubusercontent.com/u/91834366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amxson"><b>Amar Asfaw</b></a><br><sub>&#64;amxson</sub></td>
 <td align="right"><b>141</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
@@ -763,8 +763,8 @@
 | 129 | [Asmelash Girmay](https://github.com/agmesele) <sub>&#64;agmesele</sub> | **105** | 9 | <sub>Mekelle</sub> |
 | 130 | [Eyob Tariku](https://github.com/eyobofficial) <sub>&#64;eyobofficial</sub> | **104** | 76 | <sub>Addis Ababa, Ethiopia</sub> |
 | 131 | [sintayew gashaw](https://github.com/Sintayew4) <sub>&#64;Sintayew4</sub> | **104** | 40 | <sub>ethiopia</sub> |
-| 132 | [Robel Biruk](https://github.com/Robibiruk) <sub>&#64;Robibiruk</sub> | **104** | 34 | <sub>Addis Ababa, Ethiopia</sub> |
-| 133 | [Sifhoran Regassa](https://github.com/sidocoder) <sub>&#64;sidocoder</sub> | **104** | 26 | <sub>Adama,Ethiopia</sub> |
+| 132 | [Sifhoran Regassa](https://github.com/sidocoder) <sub>&#64;sidocoder</sub> | **104** | 26 | <sub>Adama,Ethiopia</sub> |
+| 133 | [Robel Biruk](https://github.com/Robibiruk) <sub>&#64;Robibiruk</sub> | **103** | 34 | <sub>Addis Ababa, Ethiopia</sub> |
 | 134 | [Henok Samson](https://github.com/enochCodes) <sub>&#64;enochCodes</sub> | **102** | 86 | <sub>Addis Ababa, Ethiopia</sub> |
 | 135 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **102** | 72 | <sub>Ethiopia</sub> |
 | 136 | [Fantahun Fekadu](https://github.com/FANIMAN) <sub>&#64;FANIMAN</sub> | **102** | 64 | <sub>Addis Ababa, Ethiopia</sub> |

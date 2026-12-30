@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mafintosh"><img src="https://avatars.githubusercontent.com/u/376661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafintosh"><b>Mathias Buus</b></a><br><sub>&#64;mafintosh</sub></td>
-<td align="right"><b>6,401</b></td>
+<td align="right"><b>6,402</b></td>
 <td align="right">935</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -1219,7 +1219,7 @@
 | 569 | [Axel Beckert](https://github.com/xtaran) <sub>&#64;xtaran</sub> | **148** | 121 | <sub>Zürich, Switzerland</sub> |
 | 570 | [Philipe Fatio](https://github.com/fphilipe) <sub>&#64;fphilipe</sub> | **148** | 19 | <sub>Zurich, Switzerland</sub> |
 | 571 | [Muhammad Alwaz](https://github.com/Alwaz12) <sub>&#64;Alwaz12</sub> | **148** | 6 | <sub>Zürich, Switzerland</sub> |
-| 572 | [Attila Oláh](https://github.com/attilaolah) <sub>&#64;attilaolah</sub> | **147** | 123 | <sub>GL, Switzerland</sub> |
+| 572 | [Attila Oláh](https://github.com/attilaolah) <sub>&#64;attilaolah</sub> | **147** | 124 | <sub>GL, Switzerland</sub> |
 | 573 | [Behnam Asadi](https://github.com/behnamasadi) <sub>&#64;behnamasadi</sub> | **147** | 55 | <sub>Lausanne, Switzerland</sub> |
 | 574 | [Christoph Sax](https://github.com/christophsax) <sub>&#64;christophsax</sub> | **147** | 36 | <sub>Zurich, Switzerland</sub> |
 | 575 | [Paul-Louis HERY](https://github.com/plhery) <sub>&#64;plhery</sub> | **147** | 25 | <sub>Zurich, Switzerland</sub> |
@@ -1232,13 +1232,13 @@
 | 582 | [Dr. René Bäder (PhDs)](https://github.com/CWS6206) <sub>&#64;CWS6206</sub> | **146** | 12 | <sub>Switzerland</sub> |
 | 583 | [Yawei Li](https://github.com/ofsoundof) <sub>&#64;ofsoundof</sub> | **145** | 64 | <sub>Zurich, Switzerland</sub> |
 | 584 | [Pavel Zwerschke](https://github.com/pavelzw) <sub>&#64;pavelzw</sub> | **144** | 591 | <sub>Zurich, Switzerland</sub> |
-| 585 | [Nicolas Borboën](https://github.com/ponsfrilus) <sub>&#64;ponsfrilus</sub> | **144** | 194 | <sub>Lausanne, Switzerland</sub> |
-| 586 | [Enes Poyraz](https://github.com/epoyraz) <sub>&#64;epoyraz</sub> | **144** | 99 | <sub>Zurich, Switzerland</sub> |
-| 587 | [Lukas Renggli](https://github.com/renggli) <sub>&#64;renggli</sub> | **144** | 21 | <sub>Zurich, Switzerland</sub> |
-| 588 | [togiberlin](https://github.com/togiberlin) <sub>&#64;togiberlin</sub> | **144** | 15 | <sub>Switzerland</sub> |
-| 589 | [Panos Vagenas](https://github.com/vagenas) <sub>&#64;vagenas</sub> | **144** | 12 | <sub>Zurich, Switzerland</sub> |
-| 590 | [Arthur F. S. Neto](https://github.com/arthurflor23) <sub>&#64;arthurflor23</sub> | **144** | 8 | <sub>Switzerland</sub> |
-| 591 | [Daniel Pataki](https://github.com/danielpataki) <sub>&#64;danielpataki</sub> | **144** | 3 | <sub>Switzerland</sub> |
+| 585 | [Enes Poyraz](https://github.com/epoyraz) <sub>&#64;epoyraz</sub> | **144** | 99 | <sub>Zurich, Switzerland</sub> |
+| 586 | [Lukas Renggli](https://github.com/renggli) <sub>&#64;renggli</sub> | **144** | 21 | <sub>Zurich, Switzerland</sub> |
+| 587 | [togiberlin](https://github.com/togiberlin) <sub>&#64;togiberlin</sub> | **144** | 15 | <sub>Switzerland</sub> |
+| 588 | [Panos Vagenas](https://github.com/vagenas) <sub>&#64;vagenas</sub> | **144** | 12 | <sub>Zurich, Switzerland</sub> |
+| 589 | [Arthur F. S. Neto](https://github.com/arthurflor23) <sub>&#64;arthurflor23</sub> | **144** | 8 | <sub>Switzerland</sub> |
+| 590 | [Daniel Pataki](https://github.com/danielpataki) <sub>&#64;danielpataki</sub> | **144** | 3 | <sub>Switzerland</sub> |
+| 591 | [Nicolas Borboën](https://github.com/ponsfrilus) <sub>&#64;ponsfrilus</sub> | **143** | 194 | <sub>Lausanne, Switzerland</sub> |
 | 592 | [Mirko Stocker](https://github.com/misto) <sub>&#64;misto</sub> | **143** | 32 | <sub>Switzerland</sub> |
 | 593 | [Andre&#95;601](https://github.com/Andre601) <sub>&#64;Andre601</sub> | **142** | 298 | <sub>Switzerland</sub> |
 | 594 | [Pascal Bach](https://github.com/bachp) <sub>&#64;bachp</sub> | **142** | 182 | <sub>Zürich, Switzerland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

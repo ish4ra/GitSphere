@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/josuejs23"><img src="https://avatars.githubusercontent.com/u/86853211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josuejs23"><b>josuejs23</b></a><br><sub>&#64;josuejs23 · 19 followers</sub></td>
+<td><a href="https://github.com/josuejs23"><img src="https://avatars.githubusercontent.com/u/86853211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josuejs23"><b>josuejs23</b></a><br><sub>&#64;josuejs23 · 18 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -151,14 +151,14 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/DevCoreXOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCoreXOfficial/core-termux"><b>DevCoreXOfficial/core-termux</b></a><br><sub>Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation,…</sub></td>
-<td align="right"><b>547</b></td>
-<td align="right">71</td>
+<td align="right"><b>548</b></td>
+<td align="right">70</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/SETSMS"><b>Darkmux/SETSMS</b></a><br><sub>Es una herramienta de automatización de spam de mensajes de texto a un número telefónico de manera gratuita y anónima.…</sub></td>
-<td align="right"><b>544</b></td>
+<td align="right"><b>545</b></td>
 <td align="right">71</td>
 <td>Shell</td>
 </tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;42 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;43 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GW.json">JSON</a>
 
 </div>
 
@@ -101,206 +101,206 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/alawysal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alawysal/sige"><b>alawysal/sige</b></a><br><sub>Aplicação de gestão escolar baseada em Angular 16, Bootstrap 5, Spring Boot 3 / Java 17, autenticação JWT e MySQL 8 em…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/abiptom-website"><b>atchutchi/abiptom-website</b></a><br><sub>Website da ABIPTOM - Agência Criativa</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/boutique_ado_v1"><b>atchutchi/boutique&#95;ado&#95;v1</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/DjangoBlog"><b>atchutchi/DjangoBlog</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/love-math"><b>atchutchi/love-math</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/my-curriculum"><b>atchutchi/my-curriculum</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/thorin-and-company"><b>atchutchi/thorin-and-company</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/Eduildo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eduildo/Base-python"><b>Eduildo/Base-python</b></a><br><sub>Gestion d&#39;etudiant</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/Eduildo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eduildo/Python_Exercice"><b>Eduildo/Python&#95;Exercice</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Eduildo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eduildo/wascal"><b>Eduildo/wascal</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/ItchonDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ItchonDev/spring-boot-spring-security-jwt-authentication"><b>ItchonDev/spring-boot-spring-security-jwt-authentication</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/BatchScripting"><b>nibblesoft/BatchScripting</b></a><br><sub>Windows batch scripts samples</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Batchfile</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/SagemD20F-Api"><b>nibblesoft/SagemD20F-Api</b></a><br><sub>Un-Official API for Sagem D20F Routers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/usb-inspector"><b>nibblesoft/usb-inspector</b></a><br><sub>Remove malwares on USB when plug-in (e.g: msn.exe malware).</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/nibblesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibblesoft/YtsSharpApi"><b>nibblesoft/YtsSharpApi</b></a><br><sub>C# API for https://yts.ag/</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/nokunsidigital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nokunsidigital/guinea-bissau-cities"><b>nokunsidigital/guinea-bissau-cities</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/USFCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/USFCodes/etwise"><b>USFCodes/etwise</b></a><br><sub>TheYisa Portfolio</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/USFCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/USFCodes/USLoja"><b>USFCodes/USLoja</b></a><br><sub>Our Market, Your Market</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/gilgilberto31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gilgilberto31/receitawebDevHoster"><b>gilgilberto31/receitawebDevHoster</b></a><br><sub>receita360 web de produção co Dev local</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Tenshiroab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tenshiroab/rede_vital"><b>Tenshiroab/rede&#95;vital</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Adlerito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adlerito/Adlerito"><b>Adlerito/Adlerito</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Adlerito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adlerito/adlerito.github.io"><b>Adlerito/adlerito.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Adlerito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adlerito/exerciciosphp"><b>Adlerito/exerciciosphp</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/alawysal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alawysal/alawysal"><b>alawysal/alawysal</b></a><br><sub>Personal GitHub profile of Alawy Sal — Data Engineer and BI professional focused on Big Data, Apache Spark, Scala, SQL,…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/alawysal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alawysal/demo_dbt"><b>alawysal/demo&#95;dbt</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/alawysal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alawysal/etepb"><b>alawysal/etepb</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/alawysal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alawysal/nps"><b>alawysal/nps</b></a><br><sub>aplicativo nps para call center</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/alawysal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alawysal/satisfaction-client"><b>alawysal/satisfaction-client</b></a><br><sub>Pipeline Data Engineering d’analyse de la satisfaction client et de la supply chain à partir des données Olist : Python…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/alawysal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alawysal/sds-site"><b>alawysal/sds-site</b></a><br><sub>SAL Data Solutions Website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/alawysal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alawysal/sige"><b>alawysal/sige</b></a><br><sub>Aplicação de gestão escolar baseada em Angular 16, Bootstrap 5, Spring Boot 3 / Java 17, autenticação JWT e MySQL 8 em…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -734,15 +734,15 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 25 | ████████ | 11 | #1 <a href="https://github.com/nibblesoft/dictionary-thesaurus">nibblesoft/dictionary-thesaurus</a> |
 | HTML | 17 | █████▌ | 5 | #5 <a href="https://github.com/atchutchi/bidera_store">atchutchi/bidera&#95;store</a> |
+| JavaScript | 13 | ████▏ | 6 | #9 <a href="https://github.com/atchutchi/xox-winners">atchutchi/xox-winners</a> |
 | TypeScript | 13 | ████▏ | 2 | #4 <a href="https://github.com/atchutchi/app_interna_inunde">atchutchi/app&#95;interna&#95;inunde</a> |
-| JavaScript | 12 | ███▉ | 5 | #9 <a href="https://github.com/atchutchi/xox-winners">atchutchi/xox-winners</a> |
 | Python | 10 | ███▎ | 4 | #8 <a href="https://github.com/atchutchi/troca-currency">atchutchi/troca-currency</a> |
 | C# | 8 | ██▌ | 11 | #2 <a href="https://github.com/nibblesoft/AzLyricsSharp">nibblesoft/AzLyricsSharp</a> |
 | PHP | 6 | █▉ | 0 | #59 <a href="https://github.com/atchutchi/plataforma-interna-arn">atchutchi/plataforma-interna-arn</a> |
 | CSS | 4 | █▎ | 2 | #6 <a href="https://github.com/atchutchi/gamela-cake">atchutchi/gamela-cake</a> |
 | C | 2 | ▋ | 1 | #11 <a href="https://github.com/abduramanedjalo06/Boutique_Control">abduramanedjalo06/Boutique&#95;Control</a> |
-| Java | 2 | ▋ | 0 | #40 <a href="https://github.com/alawysal/sige">alawysal/sige</a> |
-| Batchfile | 1 | ▍ | 1 | #22 <a href="https://github.com/nibblesoft/BatchScripting">nibblesoft/BatchScripting</a> |
+| Batchfile | 1 | ▍ | 1 | #23 <a href="https://github.com/nibblesoft/BatchScripting">nibblesoft/BatchScripting</a> |
+| Java | 1 | ▍ | 0 | #97 <a href="https://github.com/Eduildo/Design-Pattern">Eduildo/Design-Pattern</a> |
 
 </details>
 

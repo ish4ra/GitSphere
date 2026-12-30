@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IQ.json">JSON</a>
 
 </div>
 
@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/chatify-demo"><b>munafio/chatify-demo</b></a><br><sub>Chatify Laravel Package Demo application</sub></td>
 <td align="right"><b>517</b></td>
-<td align="right">197</td>
+<td align="right">195</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/JUSTSAIF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JUSTSAIF/SNAPCHAT-SPAM"><b>JUSTSAIF/SNAPCHAT-SPAM</b></a><br><sub>SNAPCHAT SCAM WEBSITE 🤡</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">20</td>
 <td>Hack</td>
 </tr>
@@ -751,8 +751,8 @@
 | Objective-C | 1 | ▍ | 733 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
 | AutoHotkey | 1 | ▍ | 72 | #45 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
 | PowerShell | 1 | ▍ | 70 | #47 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
+| Hack | 1 | ▍ | 49 | #69 <a href="https://github.com/JUSTSAIF/SNAPCHAT-SPAM">JUSTSAIF/SNAPCHAT-SPAM</a> |
 | Jupyter Notebook | 1 | ▍ | 49 | #68 <a href="https://github.com/TheAIDojo/Machine_Learning_Bootcamp">TheAIDojo/Machine&#95;Learning&#95;Bootcamp</a> |
-| Hack | 1 | ▍ | 48 | #69 <a href="https://github.com/JUSTSAIF/SNAPCHAT-SPAM">JUSTSAIF/SNAPCHAT-SPAM</a> |
 | Go | 1 | ▍ | 36 | #91 <a href="https://github.com/ahsifer/goxdp">ahsifer/goxdp</a> |
 
 </details>

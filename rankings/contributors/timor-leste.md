@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
 
 </div>
 
@@ -395,6 +395,15 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/distysousa-1996"><img src="https://avatars.githubusercontent.com/u/101489614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/distysousa-1996"><b>Disty Aparicio D&#39;Sousa</b></a><br><sub>&#64;distysousa-1996 · 0 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/agonzagasarmento-creator"><img src="https://avatars.githubusercontent.com/u/301567984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agonzagasarmento-creator"><b>Augusto Mario Gonzaga Sarmento</b></a><br><sub>&#64;agonzagasarmento-creator · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -403,22 +412,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Dhax0311"><img src="https://avatars.githubusercontent.com/u/153279642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dhax0311"><b>Guevara Viana</b></a><br><sub>&#64;Dhax0311 · 1 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/distysousa-1996"><img src="https://avatars.githubusercontent.com/u/101489614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/distysousa-1996"><b>Disty Aparicio D&#39;Sousa</b></a><br><sub>&#64;distysousa-1996 · 0 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -774,8 +774,8 @@
 | 6 | [Onósio Aleixo da Conceição](https://github.com/Odoly23) <sub>&#64;Odoly23</sub> | **3** | #12 |
 | 7 | [Antonio Sarmento](https://github.com/antoniosarmento093-rgb) <sub>&#64;antoniosarmento093-rgb</sub> | **2** | #47 |
 | 8 | [Julião Martins](https://github.com/juliaomartins) <sub>&#64;juliaomartins</sub> | **1** | #2 |
-| 9 | [Guevara Viana](https://github.com/Dhax0311) <sub>&#64;Dhax0311</sub> | **1** | #43 |
-| 10 | [Celes Amaral](https://github.com/celesamaral) <sub>&#64;celesamaral</sub> | **1** | #70 |
+| 9 | [Disty Aparicio D&#39;Sousa](https://github.com/distysousa-1996) <sub>&#64;distysousa-1996</sub> | **1** | #42 |
+| 10 | [Guevara Viana](https://github.com/Dhax0311) <sub>&#64;Dhax0311</sub> | **1** | #44 |
 
 </details>
 

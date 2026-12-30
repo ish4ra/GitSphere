@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CY.json">JSON</a>
 
 </div>
 
@@ -759,10 +759,10 @@
 | 125 | [Vladimir Ozersky](https://github.com/vozersky) <sub>&#64;vozersky</sub> | **70** | 5 | <sub>Cyprus</sub> |
 | 126 | [Dimitri Trofim](https://github.com/trofimander) <sub>&#64;trofimander</sub> | **68** | 55 | <sub>Limassol, Cyprus</sub> |
 | 127 | [Anton Evzhakov](https://github.com/Anber) <sub>&#64;Anber</sub> | **68** | 14 | <sub>Cyprus, Paphos</sub> |
-| 128 | [Musa Jahun](https://github.com/msjahun) <sub>&#64;msjahun</sub> | **66** | 115 | <sub>Famagusta, Cyprus</sub> |
-| 129 | [Dmitriy Burov](https://github.com/dmitryburov) <sub>&#64;dmitryburov</sub> | **66** | 12 | <sub>Limassol, Cyprus</sub> |
-| 130 | [Eugene Pomazov](https://github.com/realizator) <sub>&#64;realizator</sub> | **66** | 11 | <sub>Cyprus</sub> |
-| 131 | [Sandro Trianni](https://github.com/5andr0) <sub>&#64;5andr0</sub> | **65** | 54 | <sub>Cyprus</sub> |
+| 128 | [Sandro Trianni](https://github.com/5andr0) <sub>&#64;5andr0</sub> | **67** | 54 | <sub>Cyprus</sub> |
+| 129 | [Musa Jahun](https://github.com/msjahun) <sub>&#64;msjahun</sub> | **66** | 115 | <sub>Famagusta, Cyprus</sub> |
+| 130 | [Dmitriy Burov](https://github.com/dmitryburov) <sub>&#64;dmitryburov</sub> | **66** | 12 | <sub>Limassol, Cyprus</sub> |
+| 131 | [Eugene Pomazov](https://github.com/realizator) <sub>&#64;realizator</sub> | **66** | 11 | <sub>Cyprus</sub> |
 | 132 | [Ayodeji Adesola](https://github.com/TheProtonGuy) <sub>&#64;TheProtonGuy</sub> | **65** | 25 | <sub>Cyprus</sub> |
 | 133 | [Denis Bezrukov](https://github.com/denbezrukov) <sub>&#64;denbezrukov</sub> | **64** | 29 | <sub>Cyprus</sub> |
 | 134 | [ClevCode Ltd](https://github.com/clevcode) <sub>&#64;clevcode</sub> | **64** | 20 | <sub>Limassol, Cyprus</sub> |
@@ -1017,7 +1017,7 @@
 | 375 | [J.T.](https://github.com/web3jt) <sub>&#64;web3jt</sub> | **24** | 26 | <sub>Cyprus</sub> |
 | 376 | [Thrasos](https://github.com/thrasos) <sub>&#64;thrasos</sub> | **24** | 18 | <sub>Cyprus</sub> |
 | 377 | [Pavel Davydov](https://github.com/pdavydov108) <sub>&#64;pdavydov108</sub> | **24** | 17 | <sub>Cyprus</sub> |
-| 378 | [Ilya Solo](https://github.com/isolo) <sub>&#64;isolo</sub> | **24** | 15 | <sub>Cyprus</sub> |
+| 378 | [Ilya Solo](https://github.com/isolo) <sub>&#64;isolo</sub> | **24** | 16 | <sub>Cyprus</sub> |
 | 379 | [Alireza Foroughifar](https://github.com/afrfuniverse) <sub>&#64;afrfuniverse</sub> | **24** | 10 | <sub>Cyprus</sub> |
 | 380 | [Souvlakia](https://github.com/souvlakias) <sub>&#64;souvlakias</sub> | **24** | 9 | <sub>Cyprus</sub> |
 | 381 | [Alexander Voronin](https://github.com/bopoh24) <sub>&#64;bopoh24</sub> | **24** | 5 | <sub>Cyprus</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,214 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,212 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 98 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

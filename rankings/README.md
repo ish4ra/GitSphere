@@ -11,7 +11,7 @@ Discover the most-starred GitHub repositories by country.
 
 **250** countries and territories · **24,255** repositories ranked
 
-<sub>🟢 140 published · 🟡 109 provisional · 🟠 1 stale</sub>
+<sub>🟢 141 published · 🟡 109 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -77,11 +77,11 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 24 | 🇳🇦 [Namibia](./namibia.md) | 🟡 100 | 4.4k | <sub>dolotech/ebook · ★ 2.1k</sub> |
 | 25 | 🇸🇴 [Somalia](./somalia.md) | 🟡 100 | 3.7k | <sub>Cabdulahi/pish · ★ 263</sub> |
 | 26 | 🇱🇾 [Libya](./libya.md) | 🟡 100 | 3.6k | <sub>mohn93/AdvancedPageControl · ★ 668</sub> |
-| 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 100 | 3.6k | <sub>finlandhl/kali-ios · ★ 494</sub> |
+| 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 100 | 3.6k | <sub>finlandhl/kali-ios · ★ 495</sub> |
 | 28 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟡 100 | 3.5k | <sub>foocker/deeplearningtheory · ★ 279</sub> |
 | 29 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟡 100 | 3.5k | <sub>Yonaba/Jumper · ★ 655</sub> |
 | 30 | 🇸🇩 [Sudan](./sudan.md) | 🟡 100 | 2.9k | <sub>wadgamaraldeen/My-Hunting-Methodolo… · ★ 458</sub> |
-| 31 | 🇹🇬 [Togo](./togo.md) | 🟡 100 | 2.7k | <sub>HACKER2025998/cvedeck · ★ 557</sub> |
+| 31 | 🇹🇬 [Togo](./togo.md) | 🟡 100 | 2.7k | <sub>HACKER2025998/cvedeck · ★ 567</sub> |
 | 32 | 🇷🇪 [Réunion](./reunion.md) | 🟡 100 | 2.7k | <sub>edouard-claude/snip · ★ 496</sub> |
 | 33 | 🇱🇷 [Liberia](./liberia.md) | 🟡 100 | 2.6k | <sub>JimmyLiang-lzm/biliDownloader&#95;GUI · ★ 868</sub> |
 | 34 | 🇧🇼 [Botswana](./botswana.md) | 🟡 100 | 2.1k | <sub>darula-hpp/shimmer-from-structure · ★ 1.1k</sub> |
@@ -107,7 +107,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 54 | 🇸🇭 [St. Helena](./st-helena.md) | 🟢 100 | 137 | <sub>Gabegi/entity-framework-core-reposi… · ★ 34</sub> |
 | 55 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟢 100 | 66 | <sub>benildebonfim/Proj&#95;Apresentacao · ★ 2</sub> |
 | 56 | 🇾🇹 [Mayotte](./mayotte.md) | 🟢 100 | 59 | <sub>ssrb/mega-structure · ★ 18</sub> |
-| 57 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 100 | 42 | <sub>nibblesoft/dictionary-thesaurus · ★ 9</sub> |
+| 57 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 100 | 43 | <sub>nibblesoft/dictionary-thesaurus · ★ 9</sub> |
 | 58 | 🇰🇲 [Comoros](./comoros.md) | 🟢 100 | 35 | <sub>faustfizz/footup · ★ 9</sub> |
 | 59 | 🇪🇷 [Eritrea](./eritrea.md) | 🟢 100 | 21 | <sub>ituknown/GitBook · ★ 4</sub> |
 
@@ -171,7 +171,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 ### 🌍 Europe
 
-<sub>52 countries and territories · 52 with results · 🟢 36 published · 🟡 15 provisional · 🟠 1 stale · <a href="./regions/europe.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>52 countries and territories · 52 with results · 🟢 37 published · 🟡 15 provisional · <a href="./regions/europe.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Repositories | Combined ★ | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -209,7 +209,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 32 | 🇸🇰 [Slovakia](./slovakia.md) | 🟢 100 | 114k | <sub>haad/proxychains · ★ 8.0k</sub> |
 | 33 | 🇱🇹 [Lithuania](./lithuania.md) | 🟢 100 | 108k | <sub>epicmaxco/vuestic-admin · ★ 11k</sub> |
 | 34 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟢 100 | 107k | <sub>RunaCapital/awesome-oss-alternatives · ★ 20k</sub> |
-| 35 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟠 100 | 60k | <sub>adnanh/webhook · ★ 12k</sub> |
+| 35 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟢 100 | 60k | <sub>adnanh/webhook · ★ 12k</sub> |
 | 36 | 🇲🇩 [Moldova](./moldova.md) | 🟢 100 | 41k | <sub>uptrace/bun · ★ 5.0k</sub> |
 | 37 | 🇦🇱 [Albania](./albania.md) | 🟡 100 | 32k | <sub>deniscerri/ytdlnis · ★ 12k</sub> |
 | 38 | 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟡 100 | 30k | <sub>braydie/HowToBeAProgrammer · ★ 16k</sub> |

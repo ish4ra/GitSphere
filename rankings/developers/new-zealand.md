@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ageron"><img src="https://avatars.githubusercontent.com/u/76661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ageron"><b>Aurélien Geron</b></a><br><sub>&#64;ageron</sub></td>
-<td align="right"><b>18,123</b></td>
+<td align="right"><b>18,126</b></td>
 <td align="right">111</td>
 <td><sub>Auckland</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/tim-smart"><img src="https://avatars.githubusercontent.com/u/40680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tim-smart"><b>Tim</b></a><br><sub>&#64;tim-smart</sub></td>
-<td align="right"><b>912</b></td>
+<td align="right"><b>913</b></td>
 <td align="right">230</td>
 <td><sub>Tauranga, New Zealand</sub></td>
 </tr>
@@ -739,8 +739,8 @@
 | 105 | [Schell Carl Scivally](https://github.com/schell) <sub>&#64;schell</sub> | **269** | 266 | <sub>Nelson, New Zealand</sub> |
 | 106 | [Chelsea Farley](https://github.com/chelseafarley) <sub>&#64;chelseafarley</sub> | **260** | 158 | <sub>Auckland</sub> |
 | 107 | [Robert Pearce](https://github.com/rpearce) <sub>&#64;rpearce</sub> | **252** | 98 | <sub>Auckland, NZ</sub> |
-| 108 | [Adam Clark](https://github.com/saddam213) <sub>&#64;saddam213</sub> | **251** | 14 | <sub>New Zealand</sub> |
-| 109 | [Robert O&#39;Callahan](https://github.com/rocallahan) <sub>&#64;rocallahan</sub> | **250** | 33 | <sub>Auckland, New Zealand</sub> |
+| 108 | [Robert O&#39;Callahan](https://github.com/rocallahan) <sub>&#64;rocallahan</sub> | **250** | 33 | <sub>Auckland, New Zealand</sub> |
+| 109 | [Adam Clark](https://github.com/saddam213) <sub>&#64;saddam213</sub> | **250** | 14 | <sub>New Zealand</sub> |
 | 110 | [Chandoo](https://github.com/chandoo-org) <sub>&#64;chandoo-org</sub> | **250** | 6 | <sub>Wellington, New Zealand</sub> |
 | 111 | [Dylan McKay](https://github.com/dylanmckay) <sub>&#64;dylanmckay</sub> | **248** | 102 | <sub>Wellington, New Zealand</sub> |
 | 112 | [Mohamed Noor](https://github.com/MohamedHNoor) <sub>&#64;MohamedHNoor</sub> | **247** | 136 | <sub>Wellington New Zealand</sub> |
@@ -832,9 +832,9 @@
 | 198 | [Colin Fleming](https://github.com/cursive-ghost) <sub>&#64;cursive-ghost</sub> | **152** | 38 | <sub>New Zealand</sub> |
 | 199 | [Marc Tiehuis](https://github.com/tiehuis) <sub>&#64;tiehuis</sub> | **151** | 84 | <sub>New Zealand</sub> |
 | 200 | [Sam Joan Roque-Worcel](https://github.com/SamJoan) <sub>&#64;SamJoan</sub> | **151** | 72 | <sub>New Zealand</sub> |
-| 201 | [Robert Coleman](https://github.com/rjocoleman) <sub>&#64;rjocoleman</sub> | **150** | 304 | <sub>Christchurch, New Zealand</sub> |
-| 202 | [Thorsten Bux](https://github.com/ThorstenBux) <sub>&#64;ThorstenBux</sub> | **150** | 108 | <sub>Christchurch, New Zealand</sub> |
-| 203 | [Igor Costa](https://github.com/igorcosta) <sub>&#64;igorcosta</sub> | **149** | 364 | <sub>New Zealand</sub> |
+| 201 | [Igor Costa](https://github.com/igorcosta) <sub>&#64;igorcosta</sub> | **150** | 364 | <sub>New Zealand</sub> |
+| 202 | [Robert Coleman](https://github.com/rjocoleman) <sub>&#64;rjocoleman</sub> | **150** | 304 | <sub>Christchurch, New Zealand</sub> |
+| 203 | [Thorsten Bux](https://github.com/ThorstenBux) <sub>&#64;ThorstenBux</sub> | **150** | 108 | <sub>Christchurch, New Zealand</sub> |
 | 204 | [C. K. Young](https://github.com/cky) <sub>&#64;cky</sub> | **149** | 23 | <sub>Auckland</sub> |
 | 205 | [Cadence Ember](https://github.com/cloudrac3r) <sub>&#64;cloudrac3r</sub> | **148** | 116 | <sub>New Zealand</sub> |
 | 206 | [Sean Song](https://github.com/seanjsong) <sub>&#64;seanjsong</sub> | **148** | 30 | <sub>Christchurch, New Zealand</sub> |
@@ -845,7 +845,7 @@
 | 211 | [Sean Cassiere](https://github.com/SeanCassiere) <sub>&#64;SeanCassiere</sub> | **146** | 40 | <sub>Wellington, New Zealand</sub> |
 | 212 | [Deivid Fortuna](https://github.com/deividfortuna) <sub>&#64;deividfortuna</sub> | **146** | 31 | <sub>Auckland, New Zealand</sub> |
 | 213 | [Hengzhe Zhang](https://github.com/hengzhe-zhang) <sub>&#64;hengzhe-zhang</sub> | **145** | 77 | <sub>New-Zealand</sub> |
-| 214 | [Lee Penkman](https://github.com/lee101) <sub>&#64;lee101</sub> | **143** | 806 | <sub>New Zealand</sub> |
+| 214 | [Lee Penkman](https://github.com/lee101) <sub>&#64;lee101</sub> | **143** | 811 | <sub>New Zealand</sub> |
 | 215 | [Shane Mulligan](https://github.com/mullikine) <sub>&#64;mullikine</sub> | **142** | 0 | <sub>Dunedin, NZ</sub> |
 | 216 | [Sam](https://github.com/pigeonhands) <sub>&#64;pigeonhands</sub> | **141** | 57 | <sub>New Zealand</sub> |
 | 217 | [tbotnz](https://github.com/tbotnz) <sub>&#64;tbotnz</sub> | **140** | 85 | <sub>New Zealand</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

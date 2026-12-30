@@ -263,8 +263,8 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/JavatoDev-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices"><b>JavatoDev-com/internet-banking-concept-microservices</b></a><br><sub>Internet Banking Concept Microservices</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">308</td>
+<td align="right"><b>588</b></td>
+<td align="right">307</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -292,28 +292,28 @@
 <td align="right">39</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/All-Url-Uploader"><b>kalanakt/All-Url-Uploader</b></a><br><sub>A simple telegram Bot, Upload Media File&#124; video To telegram using the direct download link. (youtube, Mediafire, google…</sub></td>
 <td align="right"><b>542</b></td>
-<td align="right">1,091</td>
+<td align="right">1,089</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/wisher567.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wisher567/Portpal"><b>wisher567/Portpal</b></a><br><sub>See exactly what’s using your ports — and kill it in one click.</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">50</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/rockz5555.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockz5555/NFG-Multi-Crack"><b>rockz5555/NFG-Multi-Crack</b></a><br><sub>Ultimate Android Toolkit</sub></td>
-<td align="right"><b>503</b></td>
+<td align="right"><b>504</b></td>
 <td align="right">32</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/my-internet"><b>sameerasw/my-internet</b></a><br><sub>Custom CSS to make the web transparent, beautiful and zen. Main style repo for the Zen Internet add-on</sub></td>
-<td align="right"><b>498</b></td>
-<td align="right">144</td>
+<td align="right"><b>500</b></td>
+<td align="right">145</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -326,14 +326,14 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/Suvink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suvink/cut-it-out"><b>Suvink/cut-it-out</b></a><br><sub>A browser based background removal tool for images.</sub></td>
-<td align="right"><b>491</b></td>
+<td align="right"><b>490</b></td>
 <td align="right">61</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/truethari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truethari/reactfolio"><b>truethari/reactfolio</b></a><br><sub>Reactfolio is a sleek and responsive personal portfolio template built using React, perfect for showcasing your work an…</sub></td>
-<td align="right"><b>486</b></td>
+<td align="right"><b>485</b></td>
 <td align="right">314</td>
 <td>JavaScript</td>
 </tr>
@@ -744,7 +744,7 @@
 | Swift | 3 | ▉ | 2.1k | #19 <a href="https://github.com/sameerasw/airsync-mac">sameerasw/airsync-mac</a> |
 | PHP | 3 | ▉ | 1.2k | #50 <a href="https://github.com/Thavarshan/fetch-php">Thavarshan/fetch-php</a> |
 | Go | 2 | ▋ | 907 | #37 <a href="https://github.com/kasvith/simplelb">kasvith/simplelb</a> |
-| Java | 2 | ▋ | 856 | #35 <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices">JavatoDev-com/internet-banking-concept-…</a> |
+| Java | 2 | ▋ | 855 | #35 <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices">JavatoDev-com/internet-banking-concept-…</a> |
 | Lua | 2 | ▋ | 770 | #47 <a href="https://github.com/s1n7ax/nvim-window-picker">s1n7ax/nvim-window-picker</a> |
 | HTML | 2 | ▋ | 572 | #69 <a href="https://github.com/team-watchdog/colombo-skylines">team-watchdog/colombo-skylines</a> |
 | Jupyter Notebook | 2 | ▋ | 551 | #78 <a href="https://github.com/menukaonline/Mega-to-Google-Drive">menukaonline/Mega-to-Google-Drive</a> |

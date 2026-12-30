@@ -6,9 +6,9 @@
 "terms": {"count":118,"fingerprint":"118:20a0d4d2"},
 "termIndex": 9,
 "specIndex": 0,
-"active": {"term":"Arequipa","kind":"users","queue":[{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T13:49:12.679Z","stats":{"splits":25,"leaves":25,"pages":28}},
+"active": {"term":"Arequipa","kind":"users","queue":[{"metric":[0,1],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-29T13:49:12.679Z","stats":{"splits":26,"leaves":26,"pages":33}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":516,"pages":421,"accounts":16350},
+"stats": {"requests":522,"pages":426,"accounts":16551},
 "updatedAt": "2026-12-29T13:49:12.679Z"
 }

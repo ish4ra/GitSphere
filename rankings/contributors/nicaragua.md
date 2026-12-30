@@ -737,6 +737,15 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/carlos-Espinoza-perez"><img src="https://avatars.githubusercontent.com/u/59887096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlos-Espinoza-perez"><b>Carlos Espinoza</b></a><br><sub>&#64;carlos-Espinoza-perez · 1 followers</sub></td>
+<td align="right"><b>439</b></td>
+<td align="right">353</td>
+<td align="right">32</td>
+<td align="right">0</td>
+<td align="right">45</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/Angel-Delg"><img src="https://avatars.githubusercontent.com/u/84341543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angel-Delg"><b>Angel Delgado</b></a><br><sub>&#64;Angel-Delg · 7 followers</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">410</td>
@@ -745,7 +754,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/enriquemdev"><img src="https://avatars.githubusercontent.com/u/113044555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enriquemdev"><b>Enrique Muñoz</b></a><br><sub>&#64;enriquemdev · 23 followers</sub></td>
 <td align="right"><b>433</b></td>
 <td align="right">411</td>
@@ -754,7 +763,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/WalterSolorzano"><img src="https://avatars.githubusercontent.com/u/49598410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WalterSolorzano"><b>Walter Noel Solorzano Gaitan</b></a><br><sub>&#64;WalterSolorzano · 1 followers</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">396</td>
@@ -763,7 +772,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/devjair006"><img src="https://avatars.githubusercontent.com/u/204424801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devjair006"><b>Sebastian Narvaez</b></a><br><sub>&#64;devjair006 · 7 followers</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">380</td>
@@ -772,7 +781,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/darelmasis"><img src="https://avatars.githubusercontent.com/u/46112842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darelmasis"><b>Darel Masis</b></a><br><sub>&#64;darelmasis · 0 followers</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">398</td>
@@ -781,22 +790,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/JeansReal"><img src="https://avatars.githubusercontent.com/u/6005082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeansReal"><b>Jeans K. Real</b></a><br><sub>&#64;JeansReal · 26 followers</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">403</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/SmatamorosN04"><img src="https://avatars.githubusercontent.com/u/124097535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SmatamorosN04"><b>Sergio Matamoros</b></a><br><sub>&#64;SmatamorosN04 · 2 followers</sub></td>
-<td align="right"><b>397</b></td>
-<td align="right">327</td>
-<td align="right">47</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -818,12 +818,12 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/carlos-Espinoza-perez"><img src="https://avatars.githubusercontent.com/u/59887096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlos-Espinoza-perez"><b>Carlos Espinoza</b></a><br><sub>&#64;carlos-Espinoza-perez · 1 followers</sub></td>
-<td align="right"><b>387</b></td>
-<td align="right">301</td>
-<td align="right">32</td>
+<td><a href="https://github.com/LuiisDev21"><img src="https://avatars.githubusercontent.com/u/94748860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuiisDev21"><b>Luis</b></a><br><sub>&#64;LuiisDev21 · 21 followers</sub></td>
+<td align="right"><b>389</b></td>
+<td align="right">354</td>
+<td align="right">21</td>
 <td align="right">0</td>
-<td align="right">45</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -845,21 +845,21 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/SmatamorosN04"><img src="https://avatars.githubusercontent.com/u/124097535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SmatamorosN04"><b>Sergio Matamoros</b></a><br><sub>&#64;SmatamorosN04 · 2 followers</sub></td>
+<td align="right"><b>384</b></td>
+<td align="right">317</td>
+<td align="right">47</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/proglodelcam-commits"><img src="https://avatars.githubusercontent.com/u/243425765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/proglodelcam-commits"><b>PG del Campo</b></a><br><sub>&#64;proglodelcam-commits · 0 followers</sub></td>
 <td align="right"><b>383</b></td>
 <td align="right">377</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/LuiisDev21"><img src="https://avatars.githubusercontent.com/u/94748860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuiisDev21"><b>Luis</b></a><br><sub>&#64;LuiisDev21 · 21 followers</sub></td>
-<td align="right"><b>370</b></td>
-<td align="right">335</td>
-<td align="right">21</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">94</td>

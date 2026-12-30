@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/james-see.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/james-see/ltx-video-mac"><b>james-see/ltx-video-mac</b></a><br><sub>Native macOS app for local AI video on Apple Silicon — LTX-2, LTX-2.3, LTX-2.5, and MiniMax H3</sub></td>
-<td align="right"><b>484</b></td>
+<td align="right"><b>486</b></td>
 <td align="right">63</td>
 <td>Swift</td>
 </tr>
@@ -743,7 +743,7 @@
 | CSS | 3 | █▍ | 441 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
 | C# | 3 | █▍ | 85 | #83 <a href="https://github.com/nertilpoci/PeopleCounter">nertilpoci/PeopleCounter</a> |
 | C++ | 2 | █ | 711 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
-| Swift | 2 | █ | 602 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
+| Swift | 2 | █ | 604 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
 | C | 2 | █ | 594 | #10 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
 | Java | 2 | █ | 115 | #41 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
 | Makefile | 2 | █ | 79 | #61 <a href="https://github.com/redispade/device_xiaomi_grus-twrp">redispade/device&#95;xiaomi&#95;grus-twrp</a> |

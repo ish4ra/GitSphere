@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/alvincrisuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvincrisuy/clashX"><b>alvincrisuy/clashX</b></a><br><sub>A rule based shadowsocks proxy with GUI for Mac base on clash.</sub></td>
-<td align="right"><b>599</b></td>
-<td align="right">4,672</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><img src="https://github.com/kbparagua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kbparagua/paloma"><b>kbparagua/paloma</b></a><br><sub>page-specific javascript for Rails done right</sub></td>
 <td align="right"><b>599</b></td>
 <td align="right">80</td>
 <td>Ruby</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/alvincrisuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvincrisuy/clashX"><b>alvincrisuy/clashX</b></a><br><sub>A rule based shadowsocks proxy with GUI for Mac base on clash.</sub></td>
+<td align="right"><b>597</b></td>
+<td align="right">4,666</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -473,14 +473,14 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/AngeloCasi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloCasi/FUGU-ARDUINO-MPPT-FIRMWARE"><b>AngeloCasi/FUGU-ARDUINO-MPPT-FIRMWARE</b></a><br><sub>An open source Arduino ESP32 MPPT Charger firmware equipped with charging algorithms, WiFi, LCD menus &amp; more!</sub></td>
-<td align="right"><b>593</b></td>
-<td align="right">176</td>
+<td align="right"><b>595</b></td>
+<td align="right">177</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/ndycode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndycode/codex-multi-auth"><b>ndycode/codex-multi-auth</b></a><br><sub>Codex CLI multi-account OAuth manager with account switching, health checks, runtime rotation, diagnostics, and recover…</sub></td>
-<td align="right"><b>588</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">78</td>
 <td>TypeScript</td>
 </tr>
@@ -501,8 +501,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
-<td align="right"><b>527</b></td>
-<td align="right">103</td>
+<td align="right"><b>537</b></td>
+<td align="right">105</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -515,14 +515,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/jskherman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jskherman/imprecv"><b>jskherman/imprecv</b></a><br><sub>A no-frills curriculum vitae (CV) template using Typst and YAML to version control CV data.</sub></td>
-<td align="right"><b>519</b></td>
+<td align="right"><b>518</b></td>
 <td align="right">80</td>
 <td>Typst</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/mattenarle10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattenarle10/markamd"><b>mattenarle10/markamd</b></a><br><sub>local-first markdown editor with live preview, reading mode, diagrams, themes, and context bundles.</sub></td>
-<td align="right"><b>514</b></td>
+<td align="right"><b>512</b></td>
 <td align="right">39</td>
 <td>TypeScript</td>
 </tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/AngeloJacobo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloJacobo/UberDDR3"><b>AngeloJacobo/UberDDR3</b></a><br><sub>Opensource DDR3 Controller</sub></td>
-<td align="right"><b>499</b></td>
+<td align="right"><b>501</b></td>
 <td align="right">85</td>
 <td>Verilog</td>
 </tr>
@@ -747,16 +747,16 @@
 | C++ | 2 | █▏ | 1.7k | #27 <a href="https://github.com/smoochiee/Bluetooth-jammer-esp32">smoochiee/Bluetooth-jammer-esp32</a> |
 | Java | 2 | █▏ | 1.6k | #29 <a href="https://github.com/adonespitogo/AdoBot">adonespitogo/AdoBot</a> |
 | Go | 2 | █▏ | 1.2k | #40 <a href="https://github.com/angelofallars/htmx-go">angelofallars/htmx-go</a> |
-| Ruby | 2 | █▏ | 1.1k | #63 <a href="https://github.com/kbparagua/paloma">kbparagua/paloma</a> |
+| Ruby | 2 | █▏ | 1.1k | #62 <a href="https://github.com/kbparagua/paloma">kbparagua/paloma</a> |
 | Kotlin | 1 | ▌ | 2.4k | #12 <a href="https://github.com/tyron12233/CodeAssist">tyron12233/CodeAssist</a> |
 | Astro | 1 | ▌ | 1.5k | #18 <a href="https://github.com/bryllim/workout-guide">bryllim/workout-guide</a> |
 | Vue | 1 | ▌ | 1.1k | #30 <a href="https://github.com/markterence/discord-quest-completer">markterence/discord-quest-completer</a> |
 | Shell | 1 | ▌ | 934 | #31 <a href="https://github.com/janleigh/dotfiles">janleigh/dotfiles</a> |
 | QML | 1 | ▌ | 812 | #39 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
 | Visual Basic .NET | 1 | ▌ | 633 | #59 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
-| Swift | 1 | ▌ | 599 | #62 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
-| Typst | 1 | ▌ | 519 | #71 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
-| Verilog | 1 | ▌ | 499 | #75 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
+| Swift | 1 | ▌ | 597 | #63 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
+| Typst | 1 | ▌ | 518 | #71 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
+| Verilog | 1 | ▌ | 501 | #75 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
 
 </details>
 

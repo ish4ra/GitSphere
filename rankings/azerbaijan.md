@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/redcell"><b>martian56/redcell</b></a><br><sub>AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the rep…</sub></td>
-<td align="right"><b>545</b></td>
-<td align="right">148</td>
+<td align="right"><b>565</b></td>
+<td align="right">199</td>
 <td>Python</td>
 </tr>
 <tr>

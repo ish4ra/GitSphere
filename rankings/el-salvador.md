@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/allejo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allejo/jekyll-toc"><b>allejo/jekyll-toc</b></a><br><sub>A GitHub Pages compatible Table of Contents generator without a plugin or JavaScript :octocat:</sub></td>
-<td align="right"><b>523</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">125</td>
 <td>Liquid</td>
 </tr>
@@ -745,7 +745,7 @@
 | HTML | 3 | ██ | 1.4k | #19 <a href="https://github.com/mars/heroku-cra-node">mars/heroku-cra-node</a> |
 | C# | 3 | ██ | 768 | #42 <a href="https://github.com/jesseward/jellyfin-plugin-lastfm">jesseward/jellyfin-plugin-lastfm</a> |
 | Shell | 2 | █▍ | 3.4k | #6 <a href="https://github.com/mars/create-react-app-buildpack">mars/create-react-app-buildpack</a> |
-| Liquid | 2 | █▍ | 722 | #30 <a href="https://github.com/allejo/jekyll-toc">allejo/jekyll-toc</a> |
+| Liquid | 2 | █▍ | 721 | #30 <a href="https://github.com/allejo/jekyll-toc">allejo/jekyll-toc</a> |
 | Vue | 2 | █▍ | 489 | #40 <a href="https://github.com/Androz2091/scratch-for-discord">Androz2091/scratch-for-discord</a> |
 | CSS | 2 | █▍ | 398 | #61 <a href="https://github.com/huytd/azeroth-js">huytd/azeroth-js</a> |
 | C++ | 2 | █▍ | 278 | #87 <a href="https://github.com/WindySha/iOSStore">WindySha/iOSStore</a> |

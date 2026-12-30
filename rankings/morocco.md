@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AmineSoukara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmineSoukara/amazon-music"><b>AmineSoukara/amazon-music</b></a><br><sub>Amazon Music API, offering metadata, playback, search, and lookups for tracks, albums, artists, playlists, and podcasts…</sub></td>
-<td align="right"><b>506</b></td>
+<td align="right"><b>508</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/yassir-jeraidi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassir-jeraidi/full-calendar"><b>yassir-jeraidi/full-calendar</b></a><br><sub>A feature-rich calendar application built with React, TypeScript, and ShadCN UI components. This project provides a cus…</sub></td>
-<td align="right"><b>486</b></td>
+<td align="right"><b>485</b></td>
 <td align="right">56</td>
 <td>TypeScript</td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/ayoub0x1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoub0x1/C-Piscine-exam"><b>ayoub0x1/C-Piscine-exam</b></a><br><sub>Get ready for your 1337/42 exams</sub></td>
-<td align="right"><b>467</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">47</td>
 <td>C</td>
 </tr>
@@ -750,7 +750,7 @@
 | PLSQL | 1 | ▌ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
 | Kotlin | 1 | ▌ | 620 | #35 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
 | C# | 1 | ▌ | 510 | #38 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
-| C | 1 | ▌ | 467 | #43 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
+| C | 1 | ▌ | 465 | #43 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
 | Swift | 1 | ▌ | 383 | #56 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
 | R | 1 | ▌ | 363 | #62 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |
 | OCaml | 1 | ▌ | 322 | #69 <a href="https://github.com/mirleft/ocaml-tls">mirleft/ocaml-tls</a> |

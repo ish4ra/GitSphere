@@ -868,7 +868,7 @@
 | 234 | [Sangam Singh](https://github.com/codersangam) <sub>&#64;codersangam</sub> | **154** | 67 | <sub>Dubai, UAE</sub> |
 | 235 | [dev-aly3n](https://github.com/dev-aly3n) <sub>&#64;dev-aly3n</sub> | **154** | 49 | <sub>Dubai</sub> |
 | 236 | [Emre Selcuk](https://github.com/sacriphanius) <sub>&#64;sacriphanius</sub> | **154** | 41 | <sub>Dubai</sub> |
-| 237 | [Soheil Tehranipour](https://github.com/soheiltehranipour) <sub>&#64;soheiltehranipour</sub> | **152** | 9 | <sub>United Arab Emirates</sub> |
+| 237 | [Soheil Tehranipour](https://github.com/soheiltehranipour) <sub>&#64;soheiltehranipour</sub> | **152** | 10 | <sub>United Arab Emirates</sub> |
 | 238 | [JoeVenner](https://github.com/joeVenner) <sub>&#64;joeVenner</sub> | **151** | 60 | <sub>UAE</sub> |
 | 239 | [Mohamed Atef Fahmy](https://github.com/Muhammadatef) <sub>&#64;Muhammadatef</sub> | **149** | 64 | <sub>Abu Dhabi, United Arab Emirates</sub> |
 | 240 | [Danil Ovchinnikov](https://github.com/Danil42Russia) <sub>&#64;Danil42Russia</sub> | **148** | 126 | <sub>Dubai</sub> |
@@ -878,8 +878,8 @@
 | 244 | [Realank](https://github.com/Realank) <sub>&#64;Realank</sub> | **146** | 130 | <sub>Dubai</sub> |
 | 245 | [AMEER KOTTA](https://github.com/AMEERKOTTA) <sub>&#64;AMEERKOTTA</sub> | **146** | 51 | <sub>Dubai</sub> |
 | 246 | [gllyst](https://github.com/gllyst) <sub>&#64;gllyst</sub> | **146** | 47 | <sub>dubai</sub> |
-| 247 | [Zubaydullo](https://github.com/Zubaydullo) <sub>&#64;Zubaydullo</sub> | **145** | 44 | <sub>Abu Dhabi, United Arab Emirates</sub> |
-| 248 | [Ali Hosam](https://github.com/AliHosaam) <sub>&#64;AliHosaam</sub> | **145** | 26 | <sub>United Arab Emirates Dubai</sub> |
+| 247 | [Ali Hosam](https://github.com/AliHosaam) <sub>&#64;AliHosaam</sub> | **146** | 26 | <sub>United Arab Emirates Dubai</sub> |
+| 248 | [Zubaydullo](https://github.com/Zubaydullo) <sub>&#64;Zubaydullo</sub> | **145** | 44 | <sub>Abu Dhabi, United Arab Emirates</sub> |
 | 249 | [Sujan P.](https://github.com/sujoff) <sub>&#64;sujoff</sub> | **145** | 15 | <sub>Dubai, UAE</sub> |
 | 250 | [桥边红药](https://github.com/qbhy) <sub>&#64;qbhy</sub> | **144** | 118 | <sub>Dubai</sub> |
 

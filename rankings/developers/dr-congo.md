@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bernard-ng"><img src="https://avatars.githubusercontent.com/u/31113941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernard-ng"><b>Bernard Ngandu</b></a><br><sub>&#64;bernard-ng</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">22</td>
 <td><sub>DR Congo, Lubumbashi</sub></td>
 </tr>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/Likeur"><img src="https://avatars.githubusercontent.com/u/102558960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Likeur"><b>Likeur</b></a><br><sub>&#64;Likeur</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">103</td>
+<td><sub>Lubumbashi</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/fdis111"><img src="https://avatars.githubusercontent.com/u/60224022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fdis111"><b>Francois Disubi</b></a><br><sub>&#64;fdis111</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">94</td>
 <td><sub>Kinshasa Drc</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/Likeur"><img src="https://avatars.githubusercontent.com/u/102558960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Likeur"><b>Likeur</b></a><br><sub>&#64;Likeur</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">103</td>
-<td><sub>Lubumbashi</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -1674,7 +1674,7 @@
 | République Démocratique du Congo | 20 | ▍ | #81 <a href="https://github.com/Mahi2">&#64;Mahi2</a> |
 | RD Congo | 18 | ▍ | #22 <a href="https://github.com/valamandar">&#64;valamandar</a> |
 | Congo Kinshasa | 14 | ▎ | #21 <a href="https://github.com/hktom">&#64;hktom</a> |
-| Kinshasa DRC | 14 | ▎ | #23 <a href="https://github.com/fdis111">&#64;fdis111</a> |
+| Kinshasa DRC | 14 | ▎ | #24 <a href="https://github.com/fdis111">&#64;fdis111</a> |
 | Butembo | 14 | ▎ | #32 <a href="https://github.com/Baraka24">&#64;Baraka24</a> |
 | Kolwezi | 11 | ▎ | #57 <a href="https://github.com/frida-magola">&#64;frida-magola</a> |
 | Kinshasa - DRC | 8 | ▏ | #64 <a href="https://github.com/Joelfioti">&#64;Joelfioti</a> |

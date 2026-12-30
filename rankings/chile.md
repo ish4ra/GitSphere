@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/iiroak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iiroak/Kindle-Filler-Disk"><b>iiroak/Kindle-Filler-Disk</b></a></td>
-<td align="right"><b>586</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">43</td>
 <td>PowerShell</td>
 </tr>
@@ -326,21 +326,21 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/t1code"><b>maria-rcks/t1code</b></a><br><sub>T3Code, but in your terminal</sub></td>
-<td align="right"><b>574</b></td>
-<td align="right">47</td>
+<td align="right"><b>576</b></td>
+<td align="right">48</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/richonguzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richonguzman/LoRa_APRS_iGate"><b>richonguzman/LoRa&#95;APRS&#95;iGate</b></a><br><sub>LoRa APRS iGATE for ESP32 Based Board with Rx + Tx capabilities</sub></td>
-<td align="right"><b>548</b></td>
-<td align="right">164</td>
+<td align="right"><b>550</b></td>
+<td align="right">165</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/richonguzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richonguzman/LoRa_APRS_Tracker"><b>richonguzman/LoRa&#95;APRS&#95;Tracker</b></a><br><sub>LoRa APRS Tracker with Tx and Rx capabilities, Messages, Wx, Winlink and more...</sub></td>
-<td align="right"><b>536</b></td>
+<td align="right"><b>535</b></td>
 <td align="right">158</td>
 <td>C++</td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/DashAISoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DashAISoftware/dashAI"><b>DashAISoftware/dashAI</b></a><br><sub>dashAI: an interactive platform for training, evaluating and deploying AI models</sub></td>
-<td align="right"><b>517</b></td>
+<td align="right"><b>518</b></td>
 <td align="right">65</td>
 <td>Python</td>
 </tr>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/thewizardshell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thewizardshell/froggit"><b>thewizardshell/froggit</b></a><br><sub>Simplify your Git workflow with visual feedback, keyboard-driven controls, and a streamlined experience.</sub></td>
 <td align="right"><b>486</b></td>
-<td align="right">36</td>
+<td align="right">35</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -750,7 +750,7 @@
 | HTML | 2 | █▎ | 621 | #69 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
 | GDScript | 1 | ▋ | 993 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
 | R | 1 | ▋ | 742 | #31 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |
-| PowerShell | 1 | ▋ | 586 | #42 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
+| PowerShell | 1 | ▋ | 592 | #42 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
 | CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
 | Lua | 1 | ▋ | 353 | #70 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
 | Dart | 1 | ▋ | 351 | #71 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |

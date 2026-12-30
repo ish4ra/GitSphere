@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bodrovis"><img src="https://avatars.githubusercontent.com/u/646942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bodrovis"><b>Elijah S. Krukowski</b></a><br><sub>&#64;bodrovis</sub></td>
-<td align="right"><b>532</b></td>
+<td align="right"><b>533</b></td>
 <td align="right">84</td>
 <td><sub>Riga</sub></td>
 </tr>
@@ -1382,7 +1382,7 @@
 | 732 | [Viktors Nuždins](https://github.com/vijexa) <sub>&#64;vijexa</sub> | **9** | 27 | <sub>Riga, Latvia</sub> |
 | 733 | [Matīss Oskars Zelmens](https://github.com/matissoz) <sub>&#64;matissoz</sub> | **9** | 26 | <sub>Latvia</sub> |
 | 734 | [Andžs](https://github.com/Pilskalns) <sub>&#64;Pilskalns</sub> | **9** | 26 | <sub>Riga, Latvia</sub> |
-| 735 | [Arvis Lācis](https://github.com/arvislacis) <sub>&#64;arvislacis</sub> | **9** | 23 | <sub>Jelgava, Latvia</sub> |
+| 735 | [Arvis Lācis](https://github.com/arvislacis) <sub>&#64;arvislacis</sub> | **9** | 25 | <sub>Jelgava, Latvia</sub> |
 | 736 | [Azizbek Baxtiyorov](https://github.com/Azizbek0770) <sub>&#64;Azizbek0770</sub> | **9** | 23 | <sub>Riga</sub> |
 | 737 | [Reinis Ikass](https://github.com/Ikass) <sub>&#64;Ikass</sub> | **9** | 22 | <sub>Latvia</sub> |
 | 738 | [Igors Krasjukovs](https://github.com/tahq69) <sub>&#64;tahq69</sub> | **9** | 22 | <sub>Riga, Latvia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,442 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 61 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

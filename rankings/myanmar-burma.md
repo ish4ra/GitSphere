@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/ronaldaug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronaldaug/gramateria"><b>ronaldaug/gramateria</b></a> <sub>archived</sub><br><sub>Drag and drop web builder with Grapes js, Bootstrap 5, Electron js and Netlify deployment.</sub></td>
 <td align="right"><b>679</b></td>
-<td align="right">196</td>
+<td align="right">195</td>
 <td>JavaScript</td>
 </tr>
 <tr>

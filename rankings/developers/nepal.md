@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar</sub></td>
-<td align="right"><b>2,093</b></td>
+<td align="right"><b>2,094</b></td>
 <td align="right">202</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -736,16 +736,16 @@
 | 102 | [Rehan Alam](https://github.com/mohmadalamansari) <sub>&#64;mohmadalamansari</sub> | **155** | 26 | <sub>NePal</sub> |
 | 103 | [Bibek Panthi](https://github.com/bpanthi977) <sub>&#64;bpanthi977</sub> | **152** | 76 | <sub>Nepal</sub> |
 | 104 | [Binit Acharya](https://github.com/BinitAcharya7) <sub>&#64;BinitAcharya7</sub> | **152** | 22 | <sub>Kathmandu, Nepal</sub> |
-| 105 | [Kakarot](https://github.com/kinahubofficial) <sub>&#64;kinahubofficial</sub> | **152** | 2 | <sub>Kathmandu,Nepal</sub> |
-| 106 | [Sujan Subedi](https://github.com/sujansubedi89) <sub>&#64;sujansubedi89</sub> | **151** | 26 | <sub>Nepal</sub> |
-| 107 | [Kshitij](https://github.com/kshitijrajsharma) <sub>&#64;kshitijrajsharma</sub> | **149** | 157 | <sub>Pokhara,Nepal</sub> |
+| 105 | [Sujan Subedi](https://github.com/sujansubedi89) <sub>&#64;sujansubedi89</sub> | **151** | 26 | <sub>Nepal</sub> |
+| 106 | [Kshitij](https://github.com/kshitijrajsharma) <sub>&#64;kshitijrajsharma</sub> | **150** | 157 | <sub>Pokhara,Nepal</sub> |
+| 107 | [Kakarot](https://github.com/kinahubofficial) <sub>&#64;kinahubofficial</sub> | **149** | 2 | <sub>Kathmandu,Nepal</sub> |
 | 108 | [Nirmal Dahal - #Nittam](https://github.com/TheNittam) <sub>&#64;TheNittam</sub> | **147** | 7 | <sub>Kathmandu, Nepal</sub> |
 | 109 | [Akash Adhikari](https://github.com/akashadhikari) <sub>&#64;akashadhikari</sub> | **145** | 114 | <sub>Nepal</sub> |
 | 110 | [Adarsha Acharya](https://github.com/adarshaacharya) <sub>&#64;adarshaacharya</sub> | **145** | 70 | <sub>Kathmandu, Nepal</sub> |
-| 111 | [Prashant Subedi](https://github.com/prashantsubedii) <sub>&#64;prashantsubedii</sub> | **144** | 13 | <sub>Chitwan, Nepal</sub> |
-| 112 | [Aashish Karki](https://github.com/Aashish079) <sub>&#64;Aashish079</sub> | **143** | 80 | <sub>Lalitpur, Kathmandu</sub> |
+| 111 | [Prashant Subedi](https://github.com/prashantsubedii) <sub>&#64;prashantsubedii</sub> | **145** | 13 | <sub>Chitwan, Nepal</sub> |
+| 112 | [Aashish Karki](https://github.com/Aashish079) <sub>&#64;Aashish079</sub> | **144** | 80 | <sub>Lalitpur, Kathmandu</sub> |
 | 113 | [Pratish Shrestha](https://github.com/pratishshr) <sub>&#64;pratishshr</sub> | **143** | 59 | <sub>Kathmandu, Nepal</sub> |
-| 114 | [Pawan Paudel](https://github.com/pawanpaudel93) <sub>&#64;pawanpaudel93</sub> | **141** | 203 | <sub>Nepal</sub> |
+| 114 | [Pawan Paudel](https://github.com/pawanpaudel93) <sub>&#64;pawanpaudel93</sub> | **142** | 203 | <sub>Nepal</sub> |
 | 115 | [Dev Gautam Kumar (Nikhil Anand)](https://github.com/devsdenepal) <sub>&#64;devsdenepal</sub> | **141** | 187 | <sub>Nepal</sub> |
 | 116 | [Er. Shiva K. Shrestha](https://github.com/ErSKS) <sub>&#64;ErSKS</sub> | **141** | 115 | <sub>Libali, Bhaktapur, Nepal</sub> |
 | 117 | [akasky](https://github.com/akasrai) <sub>&#64;akasrai</sub> | **140** | 59 | <sub>Kathmandu, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

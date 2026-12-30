@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">38</td>
+<td align="right"><b>591</b></td>
+<td align="right">39</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
+<td align="right"><b>479</b></td>
+<td align="right">68</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/ccarruitero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccarruitero/makemehapi"><b>ccarruitero/makemehapi</b></a><br><sub>Self guided workshops to teach you about hapi.</sub></td>
 <td align="right"><b>477</b></td>
 <td align="right">102</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
-<td align="right"><b>466</b></td>
-<td align="right">64</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -739,7 +739,7 @@
 | Java | 6 | ███▍ | 3.9k | #13 <a href="https://github.com/devaige/DatePicker">devaige/DatePicker</a> |
 | PHP | 5 | ██▉ | 1.4k | #35 <a href="https://github.com/mccarlosen/laravel-mpdf">mccarlosen/laravel-mpdf</a> |
 | Rust | 4 | ██▎ | 1.9k | #22 <a href="https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2">kumarguo7595/ansys-ls-dyna-2024-r2</a> |
-| C | 4 | ██▎ | 1.5k | #31 <a href="https://github.com/leonardo-alegria/garlic-llm">leonardo-alegria/garlic-llm</a> |
+| C | 4 | ██▎ | 1.5k | #30 <a href="https://github.com/leonardo-alegria/garlic-llm">leonardo-alegria/garlic-llm</a> |
 | Swift | 4 | ██▎ | 1.3k | #25 <a href="https://github.com/DeluxeAlonso/UpcomingMovies">DeluxeAlonso/UpcomingMovies</a> |
 | No language detected | 4 | ██▎ | 1.2k | #36 <a href="https://github.com/desdelinux/awesome-odoo">desdelinux/awesome-odoo</a> |
 | C++ | 3 | █▊ | 8.3k | #3 <a href="https://github.com/dcajasn/Riskfolio-Lib">dcajasn/Riskfolio-Lib</a> |

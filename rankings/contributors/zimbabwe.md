@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/Z3DDIEZ"><img src="https://avatars.githubusercontent.com/u/99852351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Z3DDIEZ"><b>Zawadi</b></a><br><sub>&#64;Z3DDIEZ · 21 followers</sub></td>
+<td><a href="https://github.com/Z3DDIEZ"><img src="https://avatars.githubusercontent.com/u/99852351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Z3DDIEZ"><b>Zawadi</b></a><br><sub>&#64;Z3DDIEZ · 20 followers</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">348</td>
 <td align="right">3</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,342 of 2,036 discovered developers (694 awaiting measurement).
+- **Measured:** 1,347 of 2,036 discovered developers (689 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 28 Dec 2026.

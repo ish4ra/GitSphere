@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ONElua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONElua/AutoPlugin2"><b>ONElua/AutoPlugin2</b></a><br><sub>Next AutoPlugin 2</sub></td>
-<td align="right"><b>601</b></td>
+<td align="right"><b>602</b></td>
 <td align="right">53</td>
 <td>Lua</td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/samboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samboy/MaraDNS"><b>samboy/MaraDNS</b></a><br><sub>MaraDNS: A small open-source DNS server</sub></td>
-<td align="right"><b>574</b></td>
+<td align="right"><b>575</b></td>
 <td align="right">68</td>
 <td>C</td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Juno"><b>EliverLara/Juno</b></a><br><sub>GTK themes inspired by epic vscode themes</sub></td>
-<td align="right"><b>566</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">24</td>
 <td>CSS</td>
 </tr>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><img src="https://github.com/ElectronicCats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElectronicCats/mpu6050"><b>ElectronicCats/mpu6050</b></a><br><sub>MPU6050 Arduino Library</sub></td>
 <td align="right"><b>475</b></td>
-<td align="right">155</td>
+<td align="right">154</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/gb-recompiled"><b>arcanite24/gb-recompiled</b></a><br><sub>Static recompiler for Game Boy and Game Boy Color ROMs that emits portable C projects with an SDL2 runtime.</sub></td>
-<td align="right"><b>470</b></td>
+<td align="right"><b>471</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>
@@ -754,7 +754,7 @@
 | Swift | 1 | ▋ | 1.1k | #28 <a href="https://github.com/ronaldo-avalos/Maya">ronaldo-avalos/Maya</a> |
 | Go | 1 | ▋ | 703 | #51 <a href="https://github.com/gbrayhan/microservices-go">gbrayhan/microservices-go</a> |
 | Dart | 1 | ▋ | 674 | #54 <a href="https://github.com/andresaraujo/timeago.dart">andresaraujo/timeago.dart</a> |
-| C | 1 | ▋ | 574 | #66 <a href="https://github.com/samboy/MaraDNS">samboy/MaraDNS</a> |
+| C | 1 | ▋ | 575 | #66 <a href="https://github.com/samboy/MaraDNS">samboy/MaraDNS</a> |
 | Makefile | 1 | ▋ | 571 | #68 <a href="https://github.com/gamaral/rpi-buildroot">gamaral/rpi-buildroot</a> |
 
 </details>

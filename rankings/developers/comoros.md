@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;38 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;44 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KM.json">JSON</a>
 
 </div>
 
@@ -24,31 +24,31 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/soirfaneabdallah"><img src="https://avatars.githubusercontent.com/u/204439368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soirfaneabdallah"><b>Abdallah Houmad SOIRFANE</b></a><br><sub>&#64;soirfaneabdallah</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">23</td>
+<td><sub>Comores-Moroni</sub></td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/linkhousni"><img src="https://avatars.githubusercontent.com/u/4360789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linkhousni"><b>Housni Issouffa</b></a><br><sub>&#64;linkhousni</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
 <td><sub>Moroni - Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">🥈</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/faustfizz"><img src="https://avatars.githubusercontent.com/u/39981884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faustfizz"><b>Youssouf Mbaé AS</b></a><br><sub>&#64;faustfizz</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">246</td>
 <td><sub>Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
 <td><a href="https://github.com/azad-YM"><img src="https://avatars.githubusercontent.com/u/72213526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azad-YM"><b>Abdoul-wahid</b></a><br><sub>&#64;azad-YM</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">17</td>
 <td><sub>Comores</sub></td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/soirfaneabdallah"><img src="https://avatars.githubusercontent.com/u/204439368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soirfaneabdallah"><b>Abdallah Houmad SOIRFANE</b></a><br><sub>&#64;soirfaneabdallah</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">23</td>
-<td><sub>Comores-Moroni</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -396,7 +396,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Comores | 16 | ████████ | #3 <a href="https://github.com/azad-YM">&#64;azad-YM</a> |
+| Comores | 16 | ████████ | #4 <a href="https://github.com/azad-YM">&#64;azad-YM</a> |
 | Moroni | 6 | ███ | #8 <a href="https://github.com/yvssineyh269">&#64;yvssineyh269</a> |
 | Comoros (KM) | 4 | ██ | #13 <a href="https://github.com/intospacemrgenry">&#64;intospacemrgenry</a> |
 

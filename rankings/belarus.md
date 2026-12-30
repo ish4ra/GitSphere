@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 939</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 943</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/qrose"><b>alexzhirkevich/qrose</b></a><br><sub>A pure-Kotlin barcode generation library with a customizable graphical implementation for Compose Multiplatform</sub></td>
 <td align="right"><b>554</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/SEVA77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEVA77/circuitjs1"><b>SEVA77/circuitjs1</b></a><br><sub>Standalone (offline) version of the Circuit Simulator with small modifications based on modified NW.js.</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">79</td>
 <td>Java</td>
 </tr>
@@ -257,13 +257,13 @@
 <td align="right">34</td>
 <td><img src="https://github.com/DmitryScaletta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DmitryScaletta/free-heroku-alternatives"><b>DmitryScaletta/free-heroku-alternatives</b></a><br><sub>Comparison of free Heroku alternatives for backend applications</sub></td>
 <td align="right"><b>511</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitTemplates"><b>Nice3point/RevitTemplates</b></a><br><sub>Project templates for Revit add-ins</sub></td>
-<td align="right"><b>470</b></td>
+<td align="right"><b>471</b></td>
 <td align="right">67</td>
 <td>C#</td>
 </tr>

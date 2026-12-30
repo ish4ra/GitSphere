@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/B3hnamR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B3hnamR/PsiphonOverMITM"><b>B3hnamR/PsiphonOverMITM</b></a></td>
 <td align="right"><b>547</b></td>
-<td align="right">74</td>
+<td align="right">73</td>
 <td>PowerShell</td>
 </tr>
 <tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/tconfig"><b>ircfspace/tconfig</b></a><br><sub>Free V2RAY Proxy List</sub></td>
 <td align="right"><b>542</b></td>
-<td align="right">156</td>
+<td align="right">157</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/AhmadRafiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadRafiee/DevOps_Certification"><b>AhmadRafiee/DevOps&#95;Certification</b></a><br><sub>A comprehensive repository for mastering DevOps skills and tools. Explore topics like Docker, Kubernetes, Ansible, Terr…</sub></td>
-<td align="right"><b>532</b></td>
+<td align="right"><b>533</b></td>
 <td align="right">138</td>
 <td>Shell</td>
 </tr>
@@ -383,13 +383,13 @@
 <td align="right">52</td>
 <td><img src="https://github.com/Ali-Azmoud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ali-Azmoud/flutter_xlider"><b>Ali-Azmoud/flutter&#95;xlider</b></a><br><sub>A material design slider and range slider with rtl support and lots of options and customization for flutter</sub></td>
 <td align="right"><b>522</b></td>
-<td align="right">181</td>
+<td align="right">180</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/majidh1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majidh1/iranianNationalCode"><b>majidh1/iranianNationalCode</b></a><br><sub>NationalCode - CodeMelli Generator &amp; Validator</sub></td>
-<td align="right"><b>519</b></td>
+<td align="right"><b>520</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/ThisIsDara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThisIsDara/mhr-cfw-go"><b>ThisIsDara/mhr-cfw-go</b></a><br><sub>A local proxy that runs on your machine and forwards traffic through Google.</sub></td>
-<td align="right"><b>508</b></td>
+<td align="right"><b>509</b></td>
 <td align="right">49</td>
 <td>Go</td>
 </tr>
@@ -438,42 +438,42 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/Dashboard-Design.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dashboard-Design/Power-BI-Design-Files"><b>Dashboard-Design/Power-BI-Design-Files</b></a><br><sub>A library of Power BI dashboards, design files, datasets, and visualization resources. Learn dashboard design, explore…</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">135</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/icubaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icubaby/SideRail"><b>icubaby/SideRail</b></a><br><sub>Bold control panel for your server, one-click deploy on Railway</sub></td>
-<td align="right"><b>476</b></td>
-<td align="right">1,307</td>
+<td align="right"><b>477</b></td>
+<td align="right">1,308</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/a-shygun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-shygun/Terrascope"><b>a-shygun/Terrascope</b></a><br><sub>Braille-rendered terminal world map with live weather, aircraft, earthquakes, and day/night layers.</sub></td>
-<td align="right"><b>473</b></td>
+<td align="right"><b>476</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/mmnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmnaderi/antigravity-rtl"><b>mmnaderi/antigravity-rtl</b></a><br><sub>Smart RTL (Right-to-Left) UI patcher for Antigravity &amp; Antigravity IDE with Persian, Arabic, and Hebrew typography supp…</sub></td>
+<td align="right"><b>473</b></td>
+<td align="right">25</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/erfanmola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erfanmola/DontAskToAsk"><b>erfanmola/DontAskToAsk</b></a><br><sub>Practical, multilingual guides to asking clear questions, giving useful answers, sharing solutions, and choosing progra…</sub></td>
 <td align="right"><b>472</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><img src="https://github.com/mmnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmnaderi/antigravity-rtl"><b>mmnaderi/antigravity-rtl</b></a><br><sub>Smart RTL (Right-to-Left) UI patcher for Antigravity &amp; Antigravity IDE with Persian, Arabic, and Hebrew typography supp…</sub></td>
-<td align="right"><b>468</b></td>
-<td align="right">25</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">65</td>
 <td><img src="https://github.com/mnwato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mnwato/tradingview-scraper"><b>mnwato/tradingview-scraper</b></a><br><sub>This is a tool to scrape everything on https://tradingview.com &lt;Thank to contributers&gt;</sub></td>
-<td align="right"><b>467</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">105</td>
 <td>Python</td>
 </tr>

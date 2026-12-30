@@ -255,24 +255,24 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/Ahmed-5"><img src="https://avatars.githubusercontent.com/u/39542343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed-5"><b>Ahmed Alhassan</b></a><br><sub>&#64;Ahmed-5</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">64</td>
+<td><sub>Khartoum</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/noor-tg"><img src="https://avatars.githubusercontent.com/u/60521739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noor-tg"><b>noor aldeen</b></a><br><sub>&#64;noor-tg</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">55</td>
 <td><sub>Khartoum, Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Moe-Baker"><img src="https://avatars.githubusercontent.com/u/16836634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moe-Baker"><b>Moe-Baker</b></a><br><sub>&#64;Moe-Baker</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">13</td>
 <td><sub>Sudan-Khartoum</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/Ahmed-5"><img src="https://avatars.githubusercontent.com/u/39542343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed-5"><b>Ahmed Alhassan</b></a><br><sub>&#64;Ahmed-5</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">64</td>
-<td><sub>Khartoum</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1670,7 +1670,7 @@
 | Khartoum - Sudan | 20 | ▊ | #47 <a href="https://github.com/OxSama">&#64;OxSama</a> |
 | Khartoum-Sudan | 18 | ▊ | #42 <a href="https://github.com/munzir1996">&#64;munzir1996</a> |
 | Khartoum Sudan | 17 | ▋ | #192 <a href="https://github.com/abualshosh">&#64;abualshosh</a> |
-| Sudan-Khartoum | 15 | ▋ | #35 <a href="https://github.com/Moe-Baker">&#64;Moe-Baker</a> |
+| Sudan-Khartoum | 15 | ▋ | #36 <a href="https://github.com/Moe-Baker">&#64;Moe-Baker</a> |
 | Sudan - Khartoum | 13 | ▌ | #14 <a href="https://github.com/MohdMuslim92">&#64;MohdMuslim92</a> |
 | Juba South Sudan | 13 | ▌ | #132 <a href="https://github.com/romeoplat">&#64;romeoplat</a> |
 | Omdurman | 9 | ▍ | #48 <a href="https://github.com/almuez">&#64;almuez</a> |

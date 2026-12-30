@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/soirfaneabdallah"><img src="https://avatars.githubusercontent.com/u/204439368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soirfaneabdallah"><b>Abdallah Houmad SOIRFANE</b></a><br><sub>&#64;soirfaneabdallah · 4 followers</sub></td>
+<td><a href="https://github.com/soirfaneabdallah"><img src="https://avatars.githubusercontent.com/u/204439368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soirfaneabdallah"><b>Abdallah Houmad SOIRFANE</b></a><br><sub>&#64;soirfaneabdallah · 10 followers</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">255</td>
 <td align="right">0</td>

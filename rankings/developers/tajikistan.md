@@ -423,45 +423,45 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/mijgona"><img src="https://avatars.githubusercontent.com/u/64574923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mijgona"><b>Mijgonai Azizzoda</b></a><br><sub>&#64;mijgona</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">4</td>
+<td><sub>Tajikistan</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/alifpay"><img src="https://avatars.githubusercontent.com/u/42164453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alifpay"><b>Abdukahhor</b></a><br><sub>&#64;alifpay</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">38</td>
 <td><sub>Dushanbe</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/MirsaidovUmed"><img src="https://avatars.githubusercontent.com/u/100332870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MirsaidovUmed"><b>OskarIT</b></a><br><sub>&#64;MirsaidovUmed</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">23</td>
 <td><sub>Dushanbe,Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Jony-2002"><img src="https://avatars.githubusercontent.com/u/103990014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jony-2002"><b>Niyozbekov Jahongir</b></a><br><sub>&#64;Jony-2002</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">15</td>
 <td><sub>Tajikistan, GBAO, Khorog</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/rorua"><img src="https://avatars.githubusercontent.com/u/38344113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rorua"><b>Ravshan Yuldashev</b></a><br><sub>&#64;rorua</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/f1rdavsi"><img src="https://avatars.githubusercontent.com/u/128942293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f1rdavsi"><b>Firdavs Fozilov</b></a><br><sub>&#64;f1rdavsi</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">5</td>
 <td><sub>Dushanbe</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/mijgona"><img src="https://avatars.githubusercontent.com/u/64574923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mijgona"><b>Mijgonai Azizzoda</b></a><br><sub>&#64;mijgona</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">4</td>
-<td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>

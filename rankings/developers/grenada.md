@@ -1395,9 +1395,9 @@
 | 745 | [Diana](https://github.com/diana7373) <sub>&#64;diana7373</sub> | **2** | 10 | <sub>Granada</sub> |
 | 746 | [Lidia Jiménez Puerta](https://github.com/LidiaJmnz) <sub>&#64;LidiaJmnz</sub> | **2** | 10 | <sub>Granada</sub> |
 | 747 | [Manuel Espejo Hijano](https://github.com/ManuelEspejo) <sub>&#64;ManuelEspejo</sub> | **2** | 10 | <sub>Granada</sub> |
-| 748 | [Ibrahim Thiam](https://github.com/ibraadevv) <sub>&#64;ibraadevv</sub> | **2** | 9 | <sub>Granada</sub> |
-| 749 | [Eloy Fajardo](https://github.com/odrajaf) <sub>&#64;odrajaf</sub> | **2** | 9 | <sub>Granada</sub> |
-| 750 | [Rafael Vázquez Conejo](https://github.com/RafaelConejo) <sub>&#64;RafaelConejo</sub> | **2** | 9 | <sub>Granada</sub> |
+| 748 | [Eloy Fajardo](https://github.com/odrajaf) <sub>&#64;odrajaf</sub> | **2** | 9 | <sub>Granada</sub> |
+| 749 | [Rafael Vázquez Conejo](https://github.com/RafaelConejo) <sub>&#64;RafaelConejo</sub> | **2** | 9 | <sub>Granada</sub> |
+| 750 | [RAUL RAMIREZ ABRIL](https://github.com/rraamirez) <sub>&#64;rraamirez</sub> | **2** | 9 | <sub>Granada</sub> |
 
 </details>
 
@@ -1406,11 +1406,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [RAUL RAMIREZ ABRIL](https://github.com/rraamirez) <sub>&#64;rraamirez</sub> | **2** | 9 | <sub>Granada</sub> |
-| 752 | [Nadie](https://github.com/AnonimoStilton) <sub>&#64;AnonimoStilton</sub> | **2** | 8 | <sub>Granada</sub> |
-| 753 | [antoniohr4](https://github.com/antoniohr4) <sub>&#64;antoniohr4</sub> | **2** | 8 | <sub>Granada</sub> |
-| 754 | [David Galindo Páramo](https://github.com/davidglnd) <sub>&#64;davidglnd</sub> | **2** | 8 | <sub>Granada</sub> |
-| 755 | [David Muños Sánchez](https://github.com/davidmunozsanchez) <sub>&#64;davidmunozsanchez</sub> | **2** | 8 | <sub>Granada</sub> |
+| 751 | [Nadie](https://github.com/AnonimoStilton) <sub>&#64;AnonimoStilton</sub> | **2** | 8 | <sub>Granada</sub> |
+| 752 | [antoniohr4](https://github.com/antoniohr4) <sub>&#64;antoniohr4</sub> | **2** | 8 | <sub>Granada</sub> |
+| 753 | [David Galindo Páramo](https://github.com/davidglnd) <sub>&#64;davidglnd</sub> | **2** | 8 | <sub>Granada</sub> |
+| 754 | [David Muños Sánchez](https://github.com/davidmunozsanchez) <sub>&#64;davidmunozsanchez</sub> | **2** | 8 | <sub>Granada</sub> |
+| 755 | [Ibrahim Thiam](https://github.com/ibraadevv) <sub>&#64;ibraadevv</sub> | **2** | 8 | <sub>Granada</sub> |
 | 756 | [jdafer98](https://github.com/jdafer98) <sub>&#64;jdafer98</sub> | **2** | 8 | <sub>Granada</sub> |
 | 757 | [José Manuel Sáez García](https://github.com/jmsaez2712) <sub>&#64;jmsaez2712</sub> | **2** | 8 | <sub>Granada</sub> |
 | 758 | [Jorge](https://github.com/jorgezg0103) <sub>&#64;jorgezg0103</sub> | **2** | 8 | <sub>Granada</sub> |

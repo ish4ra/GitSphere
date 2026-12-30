@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MR.json">JSON</a>
 
 </div>
 
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/LhacenMed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LhacenMed/Sona"><b>LhacenMed/Sona</b></a><br><sub>Offline music player for Android. Fast library, playlists, synced lyrics and a full player with colours from your album…</sub></td>
-<td align="right"><b>19</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
@@ -290,7 +290,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/medbbh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medbbh/vizo"><b>medbbh/vizo</b></a></td>
+<td><img src="https://github.com/medbbh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medbbh/vizo"><b>medbbh/vizo</b></a><br><sub>An interactive web experiment that transforms any image into a dynamic field of ASCII characters that responds to your…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -747,7 +747,7 @@
 | HTML | 2 | ▉ | 12 | #37 <a href="https://github.com/Mauritania-Programmers-Community/demo-repository">Mauritania-Programmers-Community/demo-r…</a> |
 | Jinja | 2 | ▉ | 9 | #48 <a href="https://github.com/mbareck7/server_hardening">mbareck7/server&#95;hardening</a> |
 | Go | 1 | ▍ | 51 | #3 <a href="https://github.com/1set/starlet">1set/starlet</a> |
-| Kotlin | 1 | ▍ | 19 | #6 <a href="https://github.com/LhacenMed/Sona">LhacenMed/Sona</a> |
+| Kotlin | 1 | ▍ | 21 | #6 <a href="https://github.com/LhacenMed/Sona">LhacenMed/Sona</a> |
 | Vim Script | 1 | ▍ | 18 | #7 <a href="https://github.com/Ziyadsk/dotfiles">Ziyadsk/dotfiles</a> |
 | Assembly | 1 | ▍ | 16 | #8 <a href="https://github.com/Mohamed-94/Group-of-Assembly-Programs-Samples--8086-85-Processors-family-">Mohamed-94/Group-of-Assembly-Programs-S…</a> |
 | Java | 1 | ▍ | 4 | #68 <a href="https://github.com/LeminEly/BootSpring">LeminEly/BootSpring</a> |

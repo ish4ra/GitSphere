@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/tim-smart"><img src="https://avatars.githubusercontent.com/u/40680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tim-smart"><b>Tim</b></a><br><sub>&#64;tim-smart · 912 followers</sub></td>
+<td><a href="https://github.com/tim-smart"><img src="https://avatars.githubusercontent.com/u/40680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tim-smart"><b>Tim</b></a><br><sub>&#64;tim-smart · 913 followers</sub></td>
 <td align="right"><b>9,273</b></td>
 <td align="right">5,964</td>
 <td align="right">2,519</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/igorcosta"><img src="https://avatars.githubusercontent.com/u/1169752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorcosta"><b>Igor Costa</b></a><br><sub>&#64;igorcosta · 149 followers</sub></td>
+<td><a href="https://github.com/igorcosta"><img src="https://avatars.githubusercontent.com/u/1169752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorcosta"><b>Igor Costa</b></a><br><sub>&#64;igorcosta · 150 followers</sub></td>
 <td align="right"><b>7,800</b></td>
 <td align="right">6,711</td>
 <td align="right">354</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,387 of 2,476 discovered developers (1,089 awaiting measurement).
+- **Measured:** 1,387 of 2,477 discovered developers (1,090 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

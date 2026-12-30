@@ -264,13 +264,13 @@
 <td align="right">35</td>
 <td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V4"><b>DavidCyrilTech/Anita-V4</b></a><br><sub>Powered by David Cyril Tech</sub></td>
 <td align="right"><b>587</b></td>
-<td align="right">1,801</td>
+<td align="right">1,802</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/ayoisaiah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoisaiah/focus"><b>ayoisaiah/focus</b></a><br><sub>A fully featured productivity timer for the command line, based on the Pomodoro Technique. Supports Linux, Windows, and…</sub></td>
-<td align="right"><b>582</b></td>
+<td align="right"><b>583</b></td>
 <td align="right">37</td>
 <td>Go</td>
 </tr>
@@ -284,35 +284,35 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/amirsanni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amirsanni/Mini-Inventory-and-Sales-Management-System"><b>amirsanni/Mini-Inventory-and-Sales-Management-System</b></a><br><sub>An Inventory and Sales Management System written in PHP (codeIgniter) with support for MySQL and Sqlite3 databases</sub></td>
-<td align="right"><b>562</b></td>
+<td align="right"><b>563</b></td>
 <td align="right">277</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/hilory16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilory16/african-states-and-tribes"><b>hilory16/african-states-and-tribes</b></a><br><sub>A lightweight, zero-dependency TypeScript/JavaScript library for accessing African countries, states, and tribal data b…</sub></td>
-<td align="right"><b>558</b></td>
+<td align="right"><b>557</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Youngestdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Youngestdev/fastapi-mongo"><b>Youngestdev/fastapi-mongo</b></a><br><sub>Template for building FastAPI applications with MongoDB.</sub></td>
-<td align="right"><b>542</b></td>
+<td align="right"><b>541</b></td>
 <td align="right">98</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/BolajiAyodeji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BolajiAyodeji/technical-writing-template"><b>BolajiAyodeji/technical-writing-template</b></a><br><sub>:unicorn: A sample template with guidelines for writing technical articles.</sub></td>
-<td align="right"><b>527</b></td>
+<td align="right"><b>528</b></td>
 <td align="right">116</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/sailscastshq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailscastshq/boring-stack"><b>sailscastshq/boring-stack</b></a><br><sub>Ship JavaScript products with battle-tested technologies in days not weeks.</sub></td>
-<td align="right"><b>502</b></td>
+<td align="right"><b>503</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>

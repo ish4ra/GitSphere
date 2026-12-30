@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
 
 </div>
 
@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/Tenderly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tenderly/tenderly-cli"><b>Tenderly/tenderly-cli</b></a><br><sub>CLI tool for Smart Contract error tracking, monitoring and alerting.</sub></td>
 <td align="right"><b>589</b></td>
-<td align="right">188</td>
+<td align="right">189</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -607,21 +607,21 @@
 <td align="right">84</td>
 <td><img src="https://github.com/umpirsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umpirsky/language-list"><b>umpirsky/language-list</b></a><br><sub>List of all languages with names and ISO 639-1 codes in all languages and all data formats.</sub></td>
 <td align="right"><b>554</b></td>
-<td align="right">218</td>
+<td align="right">217</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/ndisapi"><b>wiresock/ndisapi</b></a><br><sub>C/C++ and .NET interfaces to Windows Packet Filter (WinpkFilter). Inspect, filter, modify, and inject network packets f…</sub></td>
-<td align="right"><b>553</b></td>
+<td align="right"><b>554</b></td>
 <td align="right">103</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/proffesor-for-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proffesor-for-testing/agentic-qe"><b>proffesor-for-testing/agentic-qe</b></a><br><sub>Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best with Claud…</sub></td>
-<td align="right"><b>550</b></td>
-<td align="right">110</td>
+<td align="right"><b>551</b></td>
+<td align="right">112</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -648,23 +648,23 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/url2img"><b>gen2brain/url2img</b></a> <sub>archived</sub><br><sub>HTTP server with API for capturing screenshots of websites</sub></td>
-<td align="right"><b>530</b></td>
+<td align="right"><b>529</b></td>
 <td align="right">38</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/patchright-enhanced"><b>whaleyxbt/patchright-enhanced</b></a><br><sub>Browser automation toolkit for QA, monitoring and internal workflows</sub></td>
-<td align="right"><b>521</b></td>
-<td align="right">97</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><img src="https://github.com/sopov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sopov/resumeio2pdf"><b>sopov/resumeio2pdf</b></a><br><sub>Convert resume.io to pdf</sub></td>
 <td align="right"><b>521</b></td>
 <td align="right">90</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/us3ruseruseruser200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/us3ruseruseruser200/patchright-enhanced"><b>us3ruseruseruser200/patchright-enhanced</b></a><br><sub>Browser automation toolkit for QA, monitoring and internal workflows</sub></td>
+<td align="right"><b>520</b></td>
+<td align="right">97</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/Delt06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Delt06/urp-toon-shader"><b>Delt06/urp-toon-shader</b></a><br><sub>🌔 Toon shader for Unity&#39;s Universal Render Pipeline.</sub></td>
+<td align="right"><b>475</b></td>
+<td align="right">44</td>
+<td>ShaderLab</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/saxon1964.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saxon1964/neovim-tips"><b>saxon1964/neovim-tips</b></a><br><sub>Discover hundreds of Neovim tips, tricks, and shortcuts — and even add your own! You’ll also get a beautifully formatte…</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">15</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Delt06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Delt06/urp-toon-shader"><b>Delt06/urp-toon-shader</b></a><br><sub>🌔 Toon shader for Unity&#39;s Universal Render Pipeline.</sub></td>
-<td align="right"><b>474</b></td>
-<td align="right">44</td>
-<td>ShaderLab</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -756,8 +756,8 @@
 | GDScript | 1 | ▌ | 851 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
 | CSS | 1 | ▌ | 706 | #65 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
 | Markdown | 1 | ▌ | 574 | #80 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |
-| Lua | 1 | ▌ | 475 | #98 <a href="https://github.com/saxon1964/neovim-tips">saxon1964/neovim-tips</a> |
-| ShaderLab | 1 | ▌ | 474 | #99 <a href="https://github.com/Delt06/urp-toon-shader">Delt06/urp-toon-shader</a> |
+| Lua | 1 | ▌ | 475 | #99 <a href="https://github.com/saxon1964/neovim-tips">saxon1964/neovim-tips</a> |
+| ShaderLab | 1 | ▌ | 475 | #98 <a href="https://github.com/Delt06/urp-toon-shader">Delt06/urp-toon-shader</a> |
 
 </details>
 
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 470 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/0xmahdirostami"><img src="https://avatars.githubusercontent.com/u/62517956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xmahdirostami"><b>mahdiRostami</b></a><br><sub>&#64;0xmahdirostami</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">33</td>
 <td><sub>Oman</sub></td>
 </tr>
@@ -1057,10 +1057,10 @@
 | 415 | [Usama Al Darwashi](https://github.com/udarwashi) <sub>&#64;udarwashi</sub> | **4** | 15 | <sub>Muscat, Oman</sub> |
 | 416 | [Ali Sultan](https://github.com/ajas91) <sub>&#64;ajas91</sub> | **4** | 14 | <sub>Muscat, Oman</sub> |
 | 417 | [Baraah Al-Saadi](https://github.com/baraah34) <sub>&#64;baraah34</sub> | **4** | 14 | <sub>Oman</sub> |
-| 418 | [hadil](https://github.com/had33lz) <sub>&#64;had33lz</sub> | **4** | 14 | <sub>oman</sub> |
-| 419 | [Hamza Al-Bulushi](https://github.com/ham7a311) <sub>&#64;ham7a311</sub> | **4** | 14 | <sub>Muscat, Oman</sub> |
-| 420 | [ابوهيثم الحسون](https://github.com/M19913) <sub>&#64;M19913</sub> | **4** | 14 | <sub>JO/Oman /clouds</sub> |
-| 421 | [Behzad Najafzadeh](https://github.com/behzad-njf) <sub>&#64;behzad-njf</sub> | **4** | 13 | <sub>Muscat, Masqaţ, Oman</sub> |
+| 418 | [Behzad Najafzadeh](https://github.com/behzad-njf) <sub>&#64;behzad-njf</sub> | **4** | 14 | <sub>Muscat, Masqaţ, Oman</sub> |
+| 419 | [hadil](https://github.com/had33lz) <sub>&#64;had33lz</sub> | **4** | 14 | <sub>oman</sub> |
+| 420 | [Hamza Al-Bulushi](https://github.com/ham7a311) <sub>&#64;ham7a311</sub> | **4** | 14 | <sub>Muscat, Oman</sub> |
+| 421 | [ابوهيثم الحسون](https://github.com/M19913) <sub>&#64;M19913</sub> | **4** | 14 | <sub>JO/Oman /clouds</sub> |
 | 422 | [Haitham Al Maamari](https://github.com/HaithamAlMaamari) <sub>&#64;HaithamAlMaamari</sub> | **4** | 11 | <sub>Muscat, Oman</sub> |
 | 423 | [Said Abdullah Al-Sawafi](https://github.com/Said-Abdullah-Al-Sawafi) <sub>&#64;Said-Abdullah-Al-Sawafi</sub> | **4** | 11 | <sub>Oman</sub> |
 | 424 | [Alharith Ahmed](https://github.com/Alharith99) <sub>&#64;Alharith99</sub> | **4** | 10 | <sub>Oman, Muscat</sub> |

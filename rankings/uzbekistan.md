@@ -102,29 +102,29 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Davronov-Alimardon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davronov-Alimardon/canva-clone"><b>Davronov-Alimardon/canva-clone</b></a><br><sub>A production-ready graphic design SaaS platform with an intuitive drag-and-drop editor, AI-powered features, and comple…</sub></td>
-<td align="right"><b>549</b></td>
+<td align="right"><b>550</b></td>
 <td align="right">269</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/agent-second-brain"><b>smixs/agent-second-brain</b></a><br><sub>An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 2…</sub></td>
-<td align="right"><b>546</b></td>
+<td align="right"><b>548</b></td>
 <td align="right">243</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/shrubb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shrubb/box-convolutions"><b>shrubb/box-convolutions</b></a><br><sub>PyTorch code for the &quot;Deep Neural Networks with Box Convolutions&quot; paper</sub></td>
-<td align="right"><b>508</b></td>
-<td align="right">34</td>
+<td><img src="https://github.com/Karimov-Akbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karimov-Akbar/sa-coop"><b>Karimov-Akbar/sa-coop</b></a><br><sub>Cooperative mod for GTA: San Andreas</sub></td>
+<td align="right"><b>509</b></td>
+<td align="right">59</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/Karimov-Akbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karimov-Akbar/sa-coop"><b>Karimov-Akbar/sa-coop</b></a><br><sub>Cooperative mod for GTA: San Andreas</sub></td>
-<td align="right"><b>502</b></td>
-<td align="right">58</td>
+<td><img src="https://github.com/shrubb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shrubb/box-convolutions"><b>shrubb/box-convolutions</b></a><br><sub>PyTorch code for the &quot;Deep Neural Networks with Box Convolutions&quot; paper</sub></td>
+<td align="right"><b>508</b></td>
+<td align="right">34</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -743,7 +743,7 @@
 | PHP | 3 | ▉ | 402 | #47 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | CSS | 3 | ▉ | 365 | #69 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
 | Shell | 2 | ▋ | 1.9k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
-| C++ | 2 | ▋ | 1.0k | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
+| C++ | 2 | ▋ | 1.0k | #14 <a href="https://github.com/Karimov-Akbar/sa-coop">Karimov-Akbar/sa-coop</a> |
 | Go | 2 | ▋ | 583 | #16 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
 | Vue | 1 | ▎ | 457 | #17 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
 | Ruby | 1 | ▎ | 287 | #41 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
@@ -768,7 +768,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 81 stars; 150 attributed candidates are tracked.
 - 101 multi-repository owners are queued for expansion.
-- **Location discovery:** term 16 of 147 in round 1.
+- **Location discovery:** term 17 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

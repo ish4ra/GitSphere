@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/ArnasDon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArnasDon/wacrm"><b>ArnasDon/wacrm</b></a><br><sub>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations.…</sub></td>
-<td align="right"><b>5,243</b></td>
-<td align="right">8,364</td>
+<td align="right"><b>5,305</b></td>
+<td align="right">8,462</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rkkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rkkr/simple-keyboard"><b>rkkr/simple-keyboard</b></a></td>
-<td align="right"><b>1,641</b></td>
-<td align="right">376</td>
+<td align="right"><b>1,643</b></td>
+<td align="right">377</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/ekvedaras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ekvedaras/redis-gui"><b>ekvedaras/redis-gui</b></a><br><sub>🔬 Modern graphical user interface to peek into redis database</sub></td>
+<td align="right"><b>591</b></td>
+<td align="right">39</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/if-not-nil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/if-not-nil/revo"><b>if-not-nil/revo</b></a><br><sub>a dynamic language for the joy of programming</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">26</td>
 <td>Zig</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><img src="https://github.com/ekvedaras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ekvedaras/redis-gui"><b>ekvedaras/redis-gui</b></a><br><sub>🔬 Modern graphical user interface to peek into redis database</sub></td>
-<td align="right"><b>590</b></td>
-<td align="right">39</td>
-<td>Vue</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/remrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/remrc/Self-Balancing-Cube"><b>remrc/Self-Balancing-Cube</b></a></td>
-<td align="right"><b>566</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">101</td>
 <td>C++</td>
 </tr>
@@ -362,13 +362,13 @@
 <td align="right">49</td>
 <td><img src="https://github.com/alexantr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexantr/filemanager"><b>alexantr/filemanager</b></a><br><sub>File manager in a single php file</sub></td>
 <td align="right"><b>559</b></td>
-<td align="right">330</td>
+<td align="right">329</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/gytis-ivaskevicius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gytis-ivaskevicius/flake-utils-plus"><b>gytis-ivaskevicius/flake-utils-plus</b></a><br><sub>Use Nix flakes without any fluff.</sub></td>
-<td align="right"><b>548</b></td>
+<td align="right"><b>549</b></td>
 <td align="right">56</td>
 <td>Nix</td>
 </tr>
@@ -752,7 +752,7 @@
 | Ruby | 2 | █▎ | 728 | #71 <a href="https://github.com/Nedomas/zapata">Nedomas/zapata</a> |
 | F# | 1 | ▋ | 1.0k | #28 <a href="https://github.com/razzmatazz/csharp-language-server">razzmatazz/csharp-language-server</a> |
 | Shell | 1 | ▋ | 628 | #37 <a href="https://github.com/schors/tgdante2">schors/tgdante2</a> |
-| Zig | 1 | ▋ | 591 | #42 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
+| Zig | 1 | ▋ | 591 | #43 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
 | Kotlin | 1 | ▋ | 569 | #46 <a href="https://github.com/olshevski/compose-navigation-reimagined">olshevski/compose-navigation-reimagined</a> |
 | CoffeeScript | 1 | ▋ | 447 | #63 <a href="https://github.com/Nedomas/databound">Nedomas/databound</a> |
 | Clojure | 1 | ▋ | 377 | #80 <a href="https://github.com/zmedelis/bosquet">zmedelis/bosquet</a> |

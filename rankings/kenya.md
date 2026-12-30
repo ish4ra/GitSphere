@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/joelkanyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelkanyi/FocusBloom"><b>joelkanyi/FocusBloom</b></a><br><sub>A Kotlin Multiplatform app that helps users enhance their productivity and time management skills through focused work…</sub></td>
-<td align="right"><b>590</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">73</td>
 <td>Kotlin</td>
 </tr>
@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/etemesi254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etemesi254/zune-image"><b>etemesi254/zune-image</b></a><br><sub>A fast and memory efficient image library in Rust</sub></td>
-<td align="right"><b>521</b></td>
-<td align="right">112</td>
+<td align="right"><b>522</b></td>
+<td align="right">117</td>
 <td>Rust</td>
 </tr>
 <tr>

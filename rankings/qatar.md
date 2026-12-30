@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/ProcessInjectionTechniques"><b>Offensive-Panda/ProcessInjectionTechniques</b></a><br><sub>This comprehensive process injection series is crafted for cybersecurity enthusiasts, researchers, and professionals wh…</sub></td>
-<td align="right"><b>479</b></td>
+<td align="right"><b>478</b></td>
 <td align="right">86</td>
 <td>C++</td>
 </tr>
@@ -459,8 +459,8 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/NestJS-NextJS-blog-turborepo"><b>vahid-nejad/NestJS-NextJS-blog-turborepo</b></a></td>
-<td align="right"><b>51</b></td>
-<td align="right">22</td>
+<td align="right"><b>52</b></td>
+<td align="right">23</td>
 <td>TypeScript</td>
 </tr>
 <tr>

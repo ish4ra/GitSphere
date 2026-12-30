@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/cafali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cafali/SnapKey"><b>cafali/SnapKey</b></a><br><sub>SnapKey provides a user-friendly Razer Snap Tap/Wooting SOCD alternative, making it accessible across all keyboards!</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>516</b></td>
 <td align="right">31</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/r0r0x-xx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity"><b>r0r0x-xx/AeroSpace-Cybersecurity</b></a></td>
-<td align="right"><b>498</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">49</td>
 <td>—</td>
 </tr>
@@ -80,23 +80,23 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Nocturne"><b>Jeffser/Nocturne</b></a><br><sub>🌙 The home for your music</sub></td>
-<td align="right"><b>473</b></td>
-<td align="right">40</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><img src="https://github.com/tito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tito/2048"><b>tito/2048</b></a> <sub>archived</sub><br><sub>2048 Game with Kivy</sub></td>
 <td align="right"><b>472</b></td>
 <td align="right">198</td>
 <td>Java</td>
 </tr>
 <tr>
+<td align="right">10</td>
+<td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Nocturne"><b>Jeffser/Nocturne</b></a><br><sub>🌙 The home for your music</sub></td>
+<td align="right"><b>472</b></td>
+<td align="right">40</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/fernando-skills"><b>Klerith/fernando-skills</b></a><br><sub>Spec-driven development skills for Claude Code, Cursor, Codex, and Antigravity. By Fernando Herrera.</sub></td>
-<td align="right"><b>466</b></td>
-<td align="right">75</td>
+<td align="right"><b>467</b></td>
+<td align="right">77</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -740,7 +740,7 @@
 | Dart | 5 | ██▏ | 905 | #17 <a href="https://github.com/Klerith/animate_do_package">Klerith/animate&#95;do&#95;package</a> |
 | HTML | 5 | ██▏ | 716 | #27 <a href="https://github.com/glittercowboy/plugin-freedom-system">glittercowboy/plugin-freedom-system</a> |
 | Shell | 4 | █▋ | 1.0k | #11 <a href="https://github.com/Klerith/fernando-skills">Klerith/fernando-skills</a> |
-| C++ | 3 | █▎ | 738 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
+| C++ | 3 | █▎ | 739 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
 | PHP | 3 | █▎ | 730 | #15 <a href="https://github.com/Orphail/laravel-ddd">Orphail/laravel-ddd</a> |
 | Ruby | 3 | █▎ | 563 | #20 <a href="https://github.com/apokalipto/devise_saml_authenticatable">apokalipto/devise&#95;saml&#95;authenticatable</a> |
 | Rust | 3 | █▎ | 303 | #44 <a href="https://github.com/ixpantia/faucet">ixpantia/faucet</a> |

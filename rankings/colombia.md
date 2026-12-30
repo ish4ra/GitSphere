@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/DiegoRBaquero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiegoRBaquero/BTorrent"><b>DiegoRBaquero/BTorrent</b></a><br><sub>:globe&#95;with&#95;meridians: Fully-featured WebTorrent Client</sub></td>
 <td align="right"><b>582</b></td>
-<td align="right">98</td>
+<td align="right">99</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -313,28 +313,28 @@
 <td align="right">42</td>
 <td><img src="https://github.com/prevalentWare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prevalentWare/opencode-goal-plugin"><b>prevalentWare/opencode-goal-plugin</b></a><br><sub>OpenCode goal plugin for Codex-style goal mode, /goal slash commands, persistent objectives, and AI coding agent focus.</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">42</td>
+<td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/bancolombia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bancolombia/scaffold-clean-architecture"><b>bancolombia/scaffold-clean-architecture</b></a><br><sub>Gradle plugin to create a clean application in Java that already works, It follows our best practices!</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">199</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/DragonJAR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DragonJAR/n8n-workflows-esp"><b>DragonJAR/n8n-workflows-esp</b></a><br><sub>Repositorio de Workflows de N8N en Español (n8n-workflows-es)</sub></td>
-<td align="right"><b>528</b></td>
-<td align="right">201</td>
+<td align="right"><b>529</b></td>
+<td align="right">200</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/judero01col.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judero01col/GMap.NET"><b>judero01col/GMap.NET</b></a><br><sub>Open-source .NET mapping for Windows Forms, WPF, Avalonia, and Blazor (Web and MAUI Hybrid). Map tiles, caching, routin…</sub></td>
-<td align="right"><b>518</b></td>
-<td align="right">221</td>
+<td align="right"><b>519</b></td>
+<td align="right">222</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -361,8 +361,8 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/M1Lr05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1Lr05/IsTheApp"><b>M1Lr05/IsTheApp</b></a> <sub>archived</sub><br><sub>Open-source android spyware</sub></td>
-<td align="right"><b>482</b></td>
-<td align="right">233</td>
+<td align="right"><b>483</b></td>
+<td align="right">234</td>
 <td>Kotlin</td>
 </tr>
 <tr>

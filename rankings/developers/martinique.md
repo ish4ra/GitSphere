@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>186</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;435 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>186</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;436 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MQ.json">JSON</a>
 
 </div>
 
@@ -241,44 +241,44 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/Rachellelaubo"><img src="https://avatars.githubusercontent.com/u/140562356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rachellelaubo"><b>Rachel</b></a><br><sub>&#64;Rachellelaubo</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td><sub>Martinique</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/jhonore"><img src="https://avatars.githubusercontent.com/u/18578614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonore"><b>Judes HONORE</b></a><br><sub>&#64;jhonore</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">45</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/ricard33"><img src="https://avatars.githubusercontent.com/u/1162576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricard33"><b>Cédric RICARD</b></a><br><sub>&#64;ricard33</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">41</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/TCox972"><img src="https://avatars.githubusercontent.com/u/83649868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TCox972"><b>Jean-Jérôme</b></a><br><sub>&#64;TCox972</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">15</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Lyviogd"><img src="https://avatars.githubusercontent.com/u/46375940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lyviogd"><b>DinJavel</b></a><br><sub>&#64;Lyviogd</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">10</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/mathiseld"><img src="https://avatars.githubusercontent.com/u/149072752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathiseld"><b>ELOIDIN--MICHANOL Mathis</b></a><br><sub>&#64;mathiseld</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
-<td><sub>Martinique</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/Rachellelaubo"><img src="https://avatars.githubusercontent.com/u/140562356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rachellelaubo"><b>Rachel</b></a><br><sub>&#64;Rachellelaubo</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>

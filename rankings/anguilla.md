@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>89</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;67 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>89</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;67 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AI.json">JSON</a>
 
 </div>
 
@@ -178,24 +178,24 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/TheSittingPenguin96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheSittingPenguin96/firefox-ut"><b>TheSittingPenguin96/firefox-ut</b></a><br><sub>Mozilla&#39;s official Firefox packaged for Ubuntu Touch 24.04 — not forked, not patched. Adds touch navigation, mobile pag…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/Ideora2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideora2026/adapterFont"><b>Ideora2026/adapterFont</b></a><br><sub>适配字体</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/KleinKodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KleinKodes/CSCB20-Website"><b>KleinKodes/CSCB20-Website</b></a><br><sub>Website created for CSCB20</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/TheSittingPenguin96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheSittingPenguin96/firefox-ut"><b>TheSittingPenguin96/firefox-ut</b></a><br><sub>Mozilla&#39;s official Firefox packaged for Ubuntu Touch 24.04 — not forked, not patched. Adds touch navigation, mobile pag…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -658,7 +658,7 @@
 | No language detected | 24 | ████████ | 2 | #15 <a href="https://github.com/EdithmarTorres/My-UCC-App">EdithmarTorres/My-UCC-App</a> |
 | Python | 14 | ████▋ | 38 | #1 <a href="https://github.com/datahaven-net/epp-python-client">datahaven-net/epp-python-client</a> |
 | Objective-C | 10 | ███▍ | 4 | #7 <a href="https://github.com/Ideora2026/CrashTools">Ideora2026/CrashTools</a> |
-| Shell | 7 | ██▍ | 0 | #25 <a href="https://github.com/TheSittingPenguin96/firefox-ut">TheSittingPenguin96/firefox-ut</a> |
+| Shell | 7 | ██▍ | 0 | #23 <a href="https://github.com/TheSittingPenguin96/firefox-ut">TheSittingPenguin96/firefox-ut</a> |
 | Swift | 6 | ██ | 1 | #17 <a href="https://github.com/Ideora2026/textViewPlaceholderSwift">Ideora2026/textViewPlaceholderSwift</a> |
 | TypeScript | 6 | ██ | 1 | #11 <a href="https://github.com/KleinKodes/IntelliVerse">KleinKodes/IntelliVerse</a> |
 | JavaScript | 5 | █▋ | 1 | #21 <a href="https://github.com/warte-kurz/relica-engine">warte-kurz/relica-engine</a> |

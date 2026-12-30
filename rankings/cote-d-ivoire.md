@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/finlandhl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finlandhl/kali-ios"><b>finlandhl/kali-ios</b></a><br><sub>Kali-ios brings the power and versatility of Kali Linux right at your fingertips. It allows users to access Kali in tex…</sub></td>
-<td align="right"><b>494</b></td>
+<td align="right"><b>495</b></td>
 <td align="right">89</td>
 <td>—</td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/lomiafrica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lomiafrica/lomi."><b>lomiafrica/lomi.</b></a><br><sub>We help businesses in Africa get paid.</sub></td>
-<td align="right"><b>47</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">8</td>
 <td>MDX</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | PHP | 13 | ████████ | 397 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
 | TypeScript | 13 | ████████ | 232 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
-| No language detected | 9 | █████▌ | 683 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
+| No language detected | 9 | █████▌ | 684 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
 | Java | 8 | ████▉ | 607 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
 | JavaScript | 7 | ████▎ | 479 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | CSS | 6 | ███▊ | 133 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
@@ -748,7 +748,7 @@
 | Shell | 3 | █▉ | 30 | #41 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
 | Vue | 2 | █▎ | 282 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
 | C | 2 | █▎ | 219 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
-| MDX | 2 | █▎ | 55 | #17 <a href="https://github.com/lomiafrica/lomi.">lomiafrica/lomi.</a> |
+| MDX | 2 | █▎ | 56 | #17 <a href="https://github.com/lomiafrica/lomi.">lomiafrica/lomi.</a> |
 | V | 2 | █▎ | 22 | #43 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
 | SCSS | 1 | ▋ | 15 | #36 <a href="https://github.com/andreatchori/Fendee">andreatchori/Fendee</a> |
 | Blade | 1 | ▋ | 7 | #97 <a href="https://github.com/gabeta/laravel-custom-sms-channels">gabeta/laravel-custom-sms-channels</a> |

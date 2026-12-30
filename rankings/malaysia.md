@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/shiburagi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shiburagi/Drawer-Behavior"><b>shiburagi/Drawer-Behavior</b></a><br><sub>Drawer behavior is a library that provide an extra behavior on drawer, such as, move view or scaling view&#39;s height whil…</sub></td>
-<td align="right"><b>589</b></td>
+<td align="right"><b>590</b></td>
 <td align="right">102</td>
 <td>Kotlin</td>
 </tr>
@@ -389,21 +389,21 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/Cat-zaizai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cat-zaizai/ZaiZaiCat-Checkin"><b>Cat-zaizai/ZaiZaiCat-Checkin</b></a><br><sub>每日签到脚本(多账号),青龙脚本,签到脚本,签到列表: 🚚 顺丰速运 &#124; 恩山论坛 &#124; 看雪论坛 &#124; 上海杨浦 &#124; 华润通 &#124; 鸿星尔克 &#124; WPS签到 &#124; 什么值得买</sub></td>
-<td align="right"><b>562</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">87</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/kaiserfarrell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaiserfarrell/malware"><b>kaiserfarrell/malware</b></a><br><sub>virus collection source code</sub></td>
-<td align="right"><b>552</b></td>
+<td align="right"><b>553</b></td>
 <td align="right">174</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/aree6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aree6/LiftShift"><b>aree6/LiftShift</b></a><br><sub>Your Hevy, Strong and Lyfta logs, visualized.</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">78</td>
 <td>TypeScript</td>
 </tr>
@@ -473,8 +473,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/faizwashere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faizwashere/ScanDot"><b>faizwashere/ScanDot</b></a><br><sub>Experimental Android 3D scanning and point-cloud viewer</sub></td>
-<td align="right"><b>477</b></td>
-<td align="right">7</td>
+<td align="right"><b>476</b></td>
+<td align="right">6</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -755,7 +755,7 @@
 | Odin | 1 | ▊ | 3.2k | #6 <a href="https://github.com/pluk-inc/markdown-preview">pluk-inc/markdown-preview</a> |
 | Objective-C | 1 | ▊ | 1.1k | #26 <a href="https://github.com/jefferyleo/f.lux">jefferyleo/f.lux</a> |
 | Go | 1 | ▊ | 875 | #30 <a href="https://github.com/kha7iq/pingme">kha7iq/pingme</a> |
-| C | 1 | ▊ | 552 | #54 <a href="https://github.com/kaiserfarrell/malware">kaiserfarrell/malware</a> |
+| C | 1 | ▊ | 553 | #54 <a href="https://github.com/kaiserfarrell/malware">kaiserfarrell/malware</a> |
 | SCSS | 1 | ▊ | 527 | #56 <a href="https://github.com/heiswayi/the-plain">heiswayi/the-plain</a> |
 
 </details>

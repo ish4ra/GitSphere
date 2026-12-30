@@ -368,21 +368,21 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/semver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semver/semver.org"><b>semver/semver.org</b></a><br><sub>Semantic Versioning spec and website</sub></td>
-<td align="right"><b>579</b></td>
-<td align="right">319</td>
+<td align="right"><b>578</b></td>
+<td align="right">318</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/tiny-compiler"><b>zakirullin/tiny-compiler</b></a><br><sub>A tiny compiler for a language featuring LL(2) grammar. With Lexer, Parser, ASM-like codegen and VM. Complex enough to…</sub></td>
-<td align="right"><b>579</b></td>
+<td align="right"><b>578</b></td>
 <td align="right">44</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/chromealex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chromealex/ecs"><b>chromealex/ecs</b></a><br><sub>ECS for Unity with full game state automatic rollbacks</sub></td>
-<td align="right"><b>564</b></td>
+<td align="right"><b>563</b></td>
 <td align="right">51</td>
 <td>—</td>
 </tr>
@@ -403,14 +403,14 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/mavris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mavris/MMLanScan"><b>mavris/MMLanScan</b></a><br><sub>An iOS LAN Network Scanner library</sub></td>
-<td align="right"><b>501</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">124</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/PopupBlocker"><b>AdguardTeam/PopupBlocker</b></a><br><sub>Popup blocking userscript</sub></td>
-<td align="right"><b>484</b></td>
+<td align="right"><b>486</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/vladimir-kotikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladimir-kotikov/clink-completions"><b>vladimir-kotikov/clink-completions</b></a><br><sub>Completion files to clink util</sub></td>
 <td align="right"><b>473</b></td>
-<td align="right">95</td>
+<td align="right">96</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -750,7 +750,7 @@
 | Jupyter Notebook | 2 | █▎ | 924 | #60 <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts">alexanderskulikov/discrete-math-python-…</a> |
 | Shell | 2 | █▎ | 768 | #69 <a href="https://github.com/AdguardTeam/adguardcert">AdguardTeam/adguardcert</a> |
 | Vue | 1 | ▋ | 696 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
-| SCSS | 1 | ▋ | 579 | #50 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
+| SCSS | 1 | ▋ | 578 | #50 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
 | Lua | 1 | ▋ | 473 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |
 | Groovy | 1 | ▋ | 385 | #79 <a href="https://github.com/jk1/Gradle-License-Report">jk1/Gradle-License-Report</a> |
 | Rich Text Format | 1 | ▋ | 337 | #96 <a href="https://github.com/nival/Blitzkrieg">nival/Blitzkrieg</a> |

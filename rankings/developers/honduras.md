@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 958</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 959</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -935,51 +935,51 @@
 | 293 | [Mario Galindo Mejia](https://github.com/mario-galindo) <sub>&#64;mario-galindo</sub> | **8** | 56 | <sub>Honduras</sub> |
 | 294 | [Marion Bustamante](https://github.com/MarionMBC) <sub>&#64;MarionMBC</sub> | **8** | 43 | <sub>Honduras</sub> |
 | 295 | [Carlos Guillermo Casco Valle](https://github.com/carlossosvos) <sub>&#64;carlossosvos</sub> | **8** | 40 | <sub>Tegucigalpa, Honduras</sub> |
-| 296 | [DJCC](https://github.com/DJCC006) <sub>&#64;DJCC006</sub> | **8** | 39 | <sub>Honduras</sub> |
-| 297 | [Luis Armando Tejada Murillo](https://github.com/luigitemu) <sub>&#64;luigitemu</sub> | **8** | 39 | <sub>Honduras</sub> |
-| 298 | [Daniel Amaya](https://github.com/daldev14) <sub>&#64;daldev14</sub> | **8** | 37 | <sub>Tegucigalpa, Honduras</sub> |
-| 299 | [Marcelo Garcia](https://github.com/andresmarcelo99) <sub>&#64;andresmarcelo99</sub> | **8** | 36 | <sub>Honduras</sub> |
-| 300 | [Gerson Caballero](https://github.com/GersonCaballero) <sub>&#64;GersonCaballero</sub> | **8** | 34 | <sub>Honduras</sub> |
-| 301 | [coder](https://github.com/Paul-Acevedo) <sub>&#64;Paul-Acevedo</sub> | **8** | 33 | <sub>Honduras</sub> |
-| 302 | [Alejandro Dávila](https://github.com/aledavila98) <sub>&#64;aledavila98</sub> | **8** | 31 | <sub>Honduras</sub> |
-| 303 | [Juan Rodrigo Venegas Boesch](https://github.com/jrvboesch) <sub>&#64;jrvboesch</sub> | **8** | 31 | <sub>Honduras</sub> |
-| 304 | [Gabriel Suazo](https://github.com/gasc1211) <sub>&#64;gasc1211</sub> | **8** | 29 | <sub>Honduras</sub> |
-| 305 | [Caste](https://github.com/jtaboracastejon) <sub>&#64;jtaboracastejon</sub> | **8** | 28 | <sub>Santa Rosa de Copán, Honduras</sub> |
-| 306 | [Jose Nieto](https://github.com/nietojose10) <sub>&#64;nietojose10</sub> | **8** | 27 | <sub>Tegucigalpa, Honduras</sub> |
-| 307 | [Jorge Saravia](https://github.com/shuuwi36) <sub>&#64;shuuwi36</sub> | **8** | 27 | <sub>Honduras</sub> |
-| 308 | [Yonathan Cruz](https://github.com/yonathanavila) <sub>&#64;yonathanavila</sub> | **8** | 27 | <sub>Tegucigalpa, Honduras</sub> |
-| 309 | [Josue Meraz](https://github.com/jmerazhn) <sub>&#64;jmerazhn</sub> | **8** | 26 | <sub>Honduras</sub> |
-| 310 | [Ivan Suazo](https://github.com/joshepw) <sub>&#64;joshepw</sub> | **8** | 26 | <sub>San Pedro Sula, Cortés</sub> |
-| 311 | [Azalia Flores](https://github.com/AzaliaFlores19) <sub>&#64;AzaliaFlores19</sub> | **8** | 25 | <sub>San Pedro Sula</sub> |
-| 312 | [Luis Andino](https://github.com/luismy2227) <sub>&#64;luismy2227</sub> | **8** | 25 | <sub>Honduras</sub> |
-| 313 | [Oscar Coello](https://github.com/oacoello) <sub>&#64;oacoello</sub> | **8** | 24 | <sub>Honduras</sub> |
-| 314 | [German Dubón](https://github.com/gdubon8806) <sub>&#64;gdubon8806</sub> | **8** | 22 | <sub>Honduras</sub> |
-| 315 | [Raquel Jackson](https://github.com/rj4ck) <sub>&#64;rj4ck</sub> | **8** | 17 | <sub>San Pedro Sula</sub> |
-| 316 | [Dennis Anariba](https://github.com/anariba-hn) <sub>&#64;anariba-hn</sub> | **8** | 16 | <sub>Honduras</sub> |
-| 317 | [Kebel Andrades](https://github.com/kebelandrade) <sub>&#64;kebelandrade</sub> | **8** | 16 | <sub>Honduras</sub> |
-| 318 | [Kevin Ely Membreño Mata](https://github.com/KevinMatta) <sub>&#64;KevinMatta</sub> | **8** | 16 | <sub>San Pedro Sula, Honduras</sub> |
-| 319 | [Luis Alfredo López Gonzales](https://github.com/lalgonzales) <sub>&#64;lalgonzales</sub> | **8** | 16 | <sub>Tegucigalpa, HN</sub> |
-| 320 | [Luis Alejandro Morales](https://github.com/iamchapita) <sub>&#64;iamchapita</sub> | **8** | 15 | <sub>Honduras</sub> |
-| 321 | [Juan Antonio Pacheco](https://github.com/pachecohn) <sub>&#64;pachecohn</sub> | **8** | 15 | <sub>Honduras</sub> |
-| 322 | [René Peña](https://github.com/rpenav91) <sub>&#64;rpenav91</sub> | **8** | 15 | <sub>Tegucigalpa, Honduras</sub> |
-| 323 | [Alexy Cruz](https://github.com/alexyocruz1) <sub>&#64;alexyocruz1</sub> | **8** | 14 | <sub>Honduras, Tegucigalpa</sub> |
-| 324 | [Keyci Mariela Padilla Martinez](https://github.com/keyci1113) <sub>&#64;keyci1113</sub> | **8** | 14 | <sub>Honduras</sub> |
-| 325 | [Sebastiao Almeida](https://github.com/seb-almeida) <sub>&#64;seb-almeida</sub> | **8** | 13 | <sub>Prospera - Honduras</sub> |
-| 326 | [BK-201](https://github.com/bryanuchiha) <sub>&#64;bryanuchiha</sub> | **8** | 12 | <sub>Honduras</sub> |
-| 327 | [Luis Piura](https://github.com/luispiura89) <sub>&#64;luispiura89</sub> | **8** | 11 | <sub>Tegucigalpa, Honduras</sub> |
-| 328 | [Erick Salinas](https://github.com/esalinas00) <sub>&#64;esalinas00</sub> | **8** | 10 | <sub>Honduras</sub> |
-| 329 | [Alexander Maldonado](https://github.com/mc-alexander) <sub>&#64;mc-alexander</sub> | **8** | 10 | <sub>Tegucigalpa, Honduras</sub> |
-| 330 | [Josue Ramos](https://github.com/nullr00tbyte) <sub>&#64;nullr00tbyte</sub> | **8** | 7 | <sub>Tegucigalpa, Honduras</sub> |
-| 331 | [Alberto Arriaga](https://github.com/albert4770) <sub>&#64;albert4770</sub> | **8** | 5 | <sub>Honduras</sub> |
-| 332 | [Sebastian Mejia](https://github.com/YukiM13) <sub>&#64;YukiM13</sub> | **8** | 5 | <sub>San Pedro Sula, Honduras</sub> |
-| 333 | [Christian Rivera](https://github.com/EvreuxPendragon) <sub>&#64;EvreuxPendragon</sub> | **8** | 4 | <sub>Honduras</sub> |
-| 334 | [Ramzi](https://github.com/ramzi) <sub>&#64;ramzi</sub> | **8** | 3 | <sub>Honduras</sub> |
-| 335 | [AmoebaFPS](https://github.com/AmoebaFPS) <sub>&#64;AmoebaFPS</sub> | **8** | 2 | <sub>Honduras</sub> |
-| 336 | [Carlos Alberto Castro Yanes](https://github.com/ccastroy) <sub>&#64;ccastroy</sub> | **8** | 1 | <sub>Honduras</sub> |
-| 337 | [Moisés Gómez](https://github.com/moisesgomez00) <sub>&#64;moisesgomez00</sub> | **8** | 1 | <sub>Tegucigalpa, Honduras</sub> |
-| 338 | [Isabella Rosenthal](https://github.com/isabellarosenthal) <sub>&#64;isabellarosenthal</sub> | **8** | 0 | <sub>San Pedro Sula, Honduras</sub> |
-| 339 | [Ivan Canales](https://github.com/IvanCanales) <sub>&#64;IvanCanales</sub> | **8** | 0 | <sub>San Pedro Sula, Honduras</sub> |
-| 340 | [Ricardo Salgado](https://github.com/vl4dt) <sub>&#64;vl4dt</sub> | **8** | 0 | <sub>Santa Rosa de Copán, Honduras</sub> |
+| 296 | [Ricardo Salgado](https://github.com/vl4dt) <sub>&#64;vl4dt</sub> | **8** | 40 | <sub>Santa Rosa de Copán, Honduras</sub> |
+| 297 | [DJCC](https://github.com/DJCC006) <sub>&#64;DJCC006</sub> | **8** | 39 | <sub>Honduras</sub> |
+| 298 | [Luis Armando Tejada Murillo](https://github.com/luigitemu) <sub>&#64;luigitemu</sub> | **8** | 39 | <sub>Honduras</sub> |
+| 299 | [Daniel Amaya](https://github.com/daldev14) <sub>&#64;daldev14</sub> | **8** | 37 | <sub>Tegucigalpa, Honduras</sub> |
+| 300 | [Marcelo Garcia](https://github.com/andresmarcelo99) <sub>&#64;andresmarcelo99</sub> | **8** | 36 | <sub>Honduras</sub> |
+| 301 | [Gerson Caballero](https://github.com/GersonCaballero) <sub>&#64;GersonCaballero</sub> | **8** | 34 | <sub>Honduras</sub> |
+| 302 | [coder](https://github.com/Paul-Acevedo) <sub>&#64;Paul-Acevedo</sub> | **8** | 33 | <sub>Honduras</sub> |
+| 303 | [Alejandro Dávila](https://github.com/aledavila98) <sub>&#64;aledavila98</sub> | **8** | 31 | <sub>Honduras</sub> |
+| 304 | [Juan Rodrigo Venegas Boesch](https://github.com/jrvboesch) <sub>&#64;jrvboesch</sub> | **8** | 31 | <sub>Honduras</sub> |
+| 305 | [Gabriel Suazo](https://github.com/gasc1211) <sub>&#64;gasc1211</sub> | **8** | 29 | <sub>Honduras</sub> |
+| 306 | [Caste](https://github.com/jtaboracastejon) <sub>&#64;jtaboracastejon</sub> | **8** | 28 | <sub>Santa Rosa de Copán, Honduras</sub> |
+| 307 | [Jose Nieto](https://github.com/nietojose10) <sub>&#64;nietojose10</sub> | **8** | 27 | <sub>Tegucigalpa, Honduras</sub> |
+| 308 | [Jorge Saravia](https://github.com/shuuwi36) <sub>&#64;shuuwi36</sub> | **8** | 27 | <sub>Honduras</sub> |
+| 309 | [Yonathan Cruz](https://github.com/yonathanavila) <sub>&#64;yonathanavila</sub> | **8** | 27 | <sub>Tegucigalpa, Honduras</sub> |
+| 310 | [Josue Meraz](https://github.com/jmerazhn) <sub>&#64;jmerazhn</sub> | **8** | 26 | <sub>Honduras</sub> |
+| 311 | [Ivan Suazo](https://github.com/joshepw) <sub>&#64;joshepw</sub> | **8** | 26 | <sub>San Pedro Sula, Cortés</sub> |
+| 312 | [Azalia Flores](https://github.com/AzaliaFlores19) <sub>&#64;AzaliaFlores19</sub> | **8** | 25 | <sub>San Pedro Sula</sub> |
+| 313 | [Luis Andino](https://github.com/luismy2227) <sub>&#64;luismy2227</sub> | **8** | 25 | <sub>Honduras</sub> |
+| 314 | [Oscar Coello](https://github.com/oacoello) <sub>&#64;oacoello</sub> | **8** | 24 | <sub>Honduras</sub> |
+| 315 | [German Dubón](https://github.com/gdubon8806) <sub>&#64;gdubon8806</sub> | **8** | 22 | <sub>Honduras</sub> |
+| 316 | [Raquel Jackson](https://github.com/rj4ck) <sub>&#64;rj4ck</sub> | **8** | 17 | <sub>San Pedro Sula</sub> |
+| 317 | [Dennis Anariba](https://github.com/anariba-hn) <sub>&#64;anariba-hn</sub> | **8** | 16 | <sub>Honduras</sub> |
+| 318 | [Kebel Andrades](https://github.com/kebelandrade) <sub>&#64;kebelandrade</sub> | **8** | 16 | <sub>Honduras</sub> |
+| 319 | [Kevin Ely Membreño Mata](https://github.com/KevinMatta) <sub>&#64;KevinMatta</sub> | **8** | 16 | <sub>San Pedro Sula, Honduras</sub> |
+| 320 | [Luis Alfredo López Gonzales](https://github.com/lalgonzales) <sub>&#64;lalgonzales</sub> | **8** | 16 | <sub>Tegucigalpa, HN</sub> |
+| 321 | [Luis Alejandro Morales](https://github.com/iamchapita) <sub>&#64;iamchapita</sub> | **8** | 15 | <sub>Honduras</sub> |
+| 322 | [Juan Antonio Pacheco](https://github.com/pachecohn) <sub>&#64;pachecohn</sub> | **8** | 15 | <sub>Honduras</sub> |
+| 323 | [René Peña](https://github.com/rpenav91) <sub>&#64;rpenav91</sub> | **8** | 15 | <sub>Tegucigalpa, Honduras</sub> |
+| 324 | [Alexy Cruz](https://github.com/alexyocruz1) <sub>&#64;alexyocruz1</sub> | **8** | 14 | <sub>Honduras, Tegucigalpa</sub> |
+| 325 | [Keyci Mariela Padilla Martinez](https://github.com/keyci1113) <sub>&#64;keyci1113</sub> | **8** | 14 | <sub>Honduras</sub> |
+| 326 | [Sebastiao Almeida](https://github.com/seb-almeida) <sub>&#64;seb-almeida</sub> | **8** | 13 | <sub>Prospera - Honduras</sub> |
+| 327 | [BK-201](https://github.com/bryanuchiha) <sub>&#64;bryanuchiha</sub> | **8** | 12 | <sub>Honduras</sub> |
+| 328 | [Luis Piura](https://github.com/luispiura89) <sub>&#64;luispiura89</sub> | **8** | 11 | <sub>Tegucigalpa, Honduras</sub> |
+| 329 | [Erick Salinas](https://github.com/esalinas00) <sub>&#64;esalinas00</sub> | **8** | 10 | <sub>Honduras</sub> |
+| 330 | [Alexander Maldonado](https://github.com/mc-alexander) <sub>&#64;mc-alexander</sub> | **8** | 10 | <sub>Tegucigalpa, Honduras</sub> |
+| 331 | [Josue Ramos](https://github.com/nullr00tbyte) <sub>&#64;nullr00tbyte</sub> | **8** | 7 | <sub>Tegucigalpa, Honduras</sub> |
+| 332 | [Alberto Arriaga](https://github.com/albert4770) <sub>&#64;albert4770</sub> | **8** | 5 | <sub>Honduras</sub> |
+| 333 | [Sebastian Mejia](https://github.com/YukiM13) <sub>&#64;YukiM13</sub> | **8** | 5 | <sub>San Pedro Sula, Honduras</sub> |
+| 334 | [Christian Rivera](https://github.com/EvreuxPendragon) <sub>&#64;EvreuxPendragon</sub> | **8** | 4 | <sub>Honduras</sub> |
+| 335 | [Ramzi](https://github.com/ramzi) <sub>&#64;ramzi</sub> | **8** | 3 | <sub>Honduras</sub> |
+| 336 | [AmoebaFPS](https://github.com/AmoebaFPS) <sub>&#64;AmoebaFPS</sub> | **8** | 2 | <sub>Honduras</sub> |
+| 337 | [Carlos Alberto Castro Yanes](https://github.com/ccastroy) <sub>&#64;ccastroy</sub> | **8** | 1 | <sub>Honduras</sub> |
+| 338 | [Moisés Gómez](https://github.com/moisesgomez00) <sub>&#64;moisesgomez00</sub> | **8** | 1 | <sub>Tegucigalpa, Honduras</sub> |
+| 339 | [Isabella Rosenthal](https://github.com/isabellarosenthal) <sub>&#64;isabellarosenthal</sub> | **8** | 0 | <sub>San Pedro Sula, Honduras</sub> |
+| 340 | [Ivan Canales](https://github.com/IvanCanales) <sub>&#64;IvanCanales</sub> | **8** | 0 | <sub>San Pedro Sula, Honduras</sub> |
 | 341 | [Orlin Alvarado](https://github.com/OrlinAlvarado) <sub>&#64;OrlinAlvarado</sub> | **7** | 151 | <sub>Honduras</sub> |
 | 342 | [Jose L. Rodriguez](https://github.com/Elpuma) <sub>&#64;Elpuma</sub> | **7** | 123 | <sub>Honduras, Central America</sub> |
 | 343 | [Miguel C](https://github.com/Immac) <sub>&#64;Immac</sub> | **7** | 96 | <sub>Honduras</sub> |
@@ -1673,7 +1673,7 @@
 | Tegucigalpa Honduras | 7 | ▎ | #6 <a href="https://github.com/obetancourthunicah">&#64;obetancourthunicah</a> |
 | La Ceiba | 7 | ▎ | #162 <a href="https://github.com/amoradel">&#64;amoradel</a> |
 | SPS | 6 | ▎ | #32 <a href="https://github.com/coco-napky">&#64;coco-napky</a> |
-| Santa Rosa de Copán | 5 | ▎ | #305 <a href="https://github.com/jtaboracastejon">&#64;jtaboracastejon</a> |
+| Santa Rosa de Copán | 5 | ▎ | #296 <a href="https://github.com/vl4dt">&#64;vl4dt</a> |
 | Choluteca | 4 | ▏ | #165 <a href="https://github.com/jdoavila">&#64;jdoavila</a> |
 | 🇭🇳 Honduras | 3 | ▏ | #16 <a href="https://github.com/aalvrz">&#64;aalvrz</a> |
 | Puerto Cortés | 3 | ▏ | #27 <a href="https://github.com/ab22">&#64;ab22</a> |

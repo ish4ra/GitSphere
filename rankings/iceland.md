@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/mecid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mecid/swiftui-recipes-app"><b>mecid/swiftui-recipes-app</b></a><br><sub>Recipes app written in SwiftUI using Single State Container</sub></td>
-<td align="right"><b>556</b></td>
+<td align="right"><b>555</b></td>
 <td align="right">68</td>
 <td>Swift</td>
 </tr>
@@ -305,8 +305,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/carbonengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carbonengine/trinity"><b>carbonengine/trinity</b></a><br><sub>Rendering engine for the Carbon Game Engine</sub></td>
-<td align="right"><b>489</b></td>
-<td align="right">92</td>
+<td align="right"><b>488</b></td>
+<td align="right">90</td>
 <td>C++</td>
 </tr>
 <tr>

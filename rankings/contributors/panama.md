@@ -1019,14 +1019,14 @@
 | 183 | [Jose Felix Coronado](https://github.com/jfcoronado) <sub>&#64;jfcoronado</sub> | **101** | 55 | 30 | 0 | 0 |
 | 184 | [Cristhian A Luna](https://github.com/devCluna) <sub>&#64;devCluna</sub> | **100** | 59 | 38 | 0 | 1 |
 | 185 | [Josian Ascanio](https://github.com/JosianCDS) <sub>&#64;JosianCDS</sub> | **98** | 84 | 12 | 0 | 0 |
-| 186 | [Angelo Navarro](https://github.com/angelonavarrogit) <sub>&#64;angelonavarrogit</sub> | **97** | 90 | 1 | 0 | 0 |
-| 187 | [Rubén Juárez](https://github.com/ruben-cxtx) <sub>&#64;ruben-cxtx</sub> | **97** | 87 | 2 | 0 | 0 |
-| 188 | [Gabriel](https://github.com/gabriel-del13) <sub>&#64;gabriel-del13</sub> | **97** | 86 | 7 | 0 | 0 |
-| 189 | [ProtoXit](https://github.com/PROTOXIT) <sub>&#64;PROTOXIT</sub> | **97** | 82 | 0 | 0 | 0 |
+| 186 | [ProtoXit](https://github.com/PROTOXIT) <sub>&#64;PROTOXIT</sub> | **98** | 83 | 0 | 0 | 0 |
+| 187 | [Angelo Navarro](https://github.com/angelonavarrogit) <sub>&#64;angelonavarrogit</sub> | **97** | 90 | 1 | 0 | 0 |
+| 188 | [Rubén Juárez](https://github.com/ruben-cxtx) <sub>&#64;ruben-cxtx</sub> | **97** | 87 | 2 | 0 | 0 |
+| 189 | [Gabriel](https://github.com/gabriel-del13) <sub>&#64;gabriel-del13</sub> | **97** | 86 | 7 | 0 | 0 |
 | 190 | [jesus berrio](https://github.com/bueno12223) <sub>&#64;bueno12223</sub> | **97** | 81 | 2 | 0 | 3 |
 | 191 | [Alfredo Antonio Lobo](https://github.com/alfredolobooficial) <sub>&#64;alfredolobooficial</sub> | **96** | 92 | 0 | 0 | 0 |
-| 192 | [Marconey Montero](https://github.com/mrck245) <sub>&#64;mrck245</sub> | **96** | 92 | 0 | 0 | 1 |
-| 193 | [Jair Poveda](https://github.com/cooltimedia) <sub>&#64;cooltimedia</sub> | **95** | 93 | 1 | 0 | 0 |
+| 192 | [Jair Poveda](https://github.com/cooltimedia) <sub>&#64;cooltimedia</sub> | **95** | 93 | 1 | 0 | 0 |
+| 193 | [Marconey Montero](https://github.com/mrck245) <sub>&#64;mrck245</sub> | **95** | 92 | 0 | 0 | 1 |
 | 194 | [Ram Singh](https://github.com/ramxv) <sub>&#64;ramxv</sub> | **93** | 89 | 2 | 0 | 1 |
 | 195 | [Mario Rios](https://github.com/marweb) <sub>&#64;marweb</sub> | **92** | 79 | 11 | 0 | 0 |
 | 196 | [Andrés Obón Zárate](https://github.com/andreso04z) <sub>&#64;andreso04z</sub> | **92** | 77 | 9 | 1 | 0 |

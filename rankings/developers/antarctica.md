@@ -1187,11 +1187,11 @@
 | 537 | [Daniel](https://github.com/danielhan1) <sub>&#64;danielhan1</sub> | **0** | 26 | <sub>Antarctica</sub> |
 | 538 | [equal page](https://github.com/rotan0) <sub>&#64;rotan0</sub> | **0** | 26 | <sub>antarctica</sub> |
 | 539 | [Frollir](https://github.com/Frollir) <sub>&#64;Frollir</sub> | **0** | 25 | <sub>Antarctica</sub> |
-| 540 | [Gordon McKenn](https://github.com/iamgordo) <sub>&#64;iamgordo</sub> | **0** | 18 | <sub>Antarctica</sub> |
-| 541 | [re and tard](https://github.com/RetardedReindeer) <sub>&#64;RetardedReindeer</sub> | **0** | 18 | <sub>Antarctica</sub> |
-| 542 | [ciroBorrelli](https://github.com/ciroppina) <sub>&#64;ciroppina</sub> | **0** | 17 | <sub>Antartide</sub> |
-| 543 | [MicrogarbageLabs](https://github.com/MicrogarbageLabs) <sub>&#64;MicrogarbageLabs</sub> | **0** | 17 | <sub>Antarctica</sub> |
-| 544 | [RyuS](https://github.com/GravityRyu) <sub>&#64;GravityRyu</sub> | **0** | 16 | <sub>Antarctica</sub> |
+| 540 | [RyuS](https://github.com/GravityRyu) <sub>&#64;GravityRyu</sub> | **0** | 20 | <sub>Antarctica</sub> |
+| 541 | [Gordon McKenn](https://github.com/iamgordo) <sub>&#64;iamgordo</sub> | **0** | 18 | <sub>Antarctica</sub> |
+| 542 | [re and tard](https://github.com/RetardedReindeer) <sub>&#64;RetardedReindeer</sub> | **0** | 18 | <sub>Antarctica</sub> |
+| 543 | [ciroBorrelli](https://github.com/ciroppina) <sub>&#64;ciroppina</sub> | **0** | 17 | <sub>Antartide</sub> |
+| 544 | [MicrogarbageLabs](https://github.com/MicrogarbageLabs) <sub>&#64;MicrogarbageLabs</sub> | **0** | 17 | <sub>Antarctica</sub> |
 | 545 | [Flippy](https://github.com/mussocherly) <sub>&#64;mussocherly</sub> | **0** | 16 | <sub>Antarctica (AQ)</sub> |
 | 546 | [Dmitriy](https://github.com/GROTAXE) <sub>&#64;GROTAXE</sub> | **0** | 15 | <sub>Antarctica</sub> |
 | 547 | [haxdo](https://github.com/haxdo1) <sub>&#64;haxdo1</sub> | **0** | 15 | <sub>🇦🇶 Antarctica</sub> |

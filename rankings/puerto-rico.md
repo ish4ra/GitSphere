@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 785</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/gcollazo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcollazo/BrowserRefresh-Sublime"><b>gcollazo/BrowserRefresh-Sublime</b></a><br><sub>This plugin will switch from ST2 and ST3 to Google Chrome, Google Chrome Canary, Safari, Firefox or Opera and reload th…</sub></td>
-<td align="right"><b>560</b></td>
+<td align="right"><b>561</b></td>
 <td align="right">56</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/sontek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sontek/homies"><b>sontek/homies</b></a><br><sub>My configuration files (.screenrc, .vimrc, .weechat, .bashrc, .gitconfig, etc)</sub></td>
-<td align="right"><b>538</b></td>
+<td align="right"><b>537</b></td>
 <td align="right">227</td>
 <td>Shell</td>
 </tr>
@@ -159,13 +159,13 @@
 <td align="right">20</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/Metasploit-Plugins"><b>darkoperator/Metasploit-Plugins</b></a><br><sub>Plugins for Metasploit Framework</sub></td>
 <td align="right"><b>514</b></td>
-<td align="right">121</td>
+<td align="right">122</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-scripts"><b>EsotericSoftware/spine-scripts</b></a><br><sub>Scripts to export from PhotoShop and other tools to Spine&#39;s JSON data format.</sub></td>
-<td align="right"><b>505</b></td>
+<td align="right"><b>506</b></td>
 <td align="right">242</td>
 <td>JavaScript</td>
 </tr>

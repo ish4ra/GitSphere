@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 939</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 943</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb</sub></td>
-<td align="right"><b>29,058</b></td>
+<td align="right"><b>29,063</b></td>
 <td align="right">43</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -830,9 +830,9 @@
 | 196 | [егор двач](https://github.com/neverlane) <sub>&#64;neverlane</sub> | **29** | 45 | <sub>Belarus</sub> |
 | 197 | [Dzmitry Charnukha](https://github.com/lambotik) <sub>&#64;lambotik</sub> | **29** | 39 | <sub>Belarus/Minsk</sub> |
 | 198 | [Maksim Stashkevich](https://github.com/MakStashkevich) <sub>&#64;MakStashkevich</sub> | **29** | 25 | <sub>Belarus, Minsk</sub> |
-| 199 | [Sergey](https://github.com/hardzeichyksiarhei) <sub>&#64;hardzeichyksiarhei</sub> | **28** | 60 | <sub>Minsk, Belarus</sub> |
-| 200 | [Ivan Kapeykin](https://github.com/ikapeykin) <sub>&#64;ikapeykin</sub> | **28** | 21 | <sub>Minsk, Belarus</sub> |
-| 201 | [Usevalad Khatkevich](https://github.com/SEVA77) <sub>&#64;SEVA77</sub> | **28** | 17 | <sub>Belarus</sub> |
+| 199 | [Usevalad Khatkevich](https://github.com/SEVA77) <sub>&#64;SEVA77</sub> | **29** | 17 | <sub>Belarus</sub> |
+| 200 | [Sergey](https://github.com/hardzeichyksiarhei) <sub>&#64;hardzeichyksiarhei</sub> | **28** | 60 | <sub>Minsk, Belarus</sub> |
+| 201 | [Ivan Kapeykin](https://github.com/ikapeykin) <sub>&#64;ikapeykin</sub> | **28** | 21 | <sub>Minsk, Belarus</sub> |
 | 202 | [Wadim](https://github.com/wb-08) <sub>&#64;wb-08</sub> | **28** | 13 | <sub>Belarus, Minsk</sub> |
 | 203 | [Pavel Sidorovich](https://github.com/sidorovich) <sub>&#64;sidorovich</sub> | **28** | 10 | <sub>Minsk, Belarus</sub> |
 | 204 | [Vadim Shakun](https://github.com/sybrexsys) <sub>&#64;sybrexsys</sub> | **28** | 10 | <sub>Minsk, Belarus</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,468 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 21 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

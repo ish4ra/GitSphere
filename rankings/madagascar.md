@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/music-player"><b>tsirysndr/music-player</b></a><br><sub>An extensible music server written in Rust , single binary, zero dependency 🚀🎵✨</sub></td>
-<td align="right"><b>542</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">34</td>
 <td>Rust</td>
 </tr>
@@ -577,59 +577,59 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/Don-Gio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Don-Gio/QuantumTius"><b>Don-Gio/QuantumTius</b></a><br><sub>QuantumTius est un dépôt de stratégies de trading automatisé en MQL5 pour MetaTrader 5 (MT5), axé sur le scalping BTC/U…</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">11</td>
+<td>MQL5</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/repl"><b>tsirysndr/repl</b></a><br><sub>Simple extensible REPL Command Line Tool. With auto-complete, history and auto-install, no more &#96;bash: cmd: command not…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/luckasRanarison.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luckasRanarison/awesome-madagascar"><b>luckasRanarison/awesome-madagascar</b></a><br><sub>A curated list of Madagascar related projects</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/luckasRanarison.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luckasRanarison/mes"><b>luckasRanarison/mes</b></a><br><sub>A decent multiplateform NES emulator written in Rust</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/cedricrabarijohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cedricrabarijohn/adhd-mode"><b>cedricrabarijohn/adhd-mode</b></a><br><sub>A Claude Code skill that explains things in short, chunked, ADHD-friendly steps instead of dense prose.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/josoavj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josoavj/lvlmindapp"><b>josoavj/lvlmindapp</b></a><br><sub>lvlmind is a mobile application project based on the flutter framework of the Dart language. It&#39;s a third-party project…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/smolsonic"><b>tsirysndr/smolsonic</b></a><br><sub>A tiny Subsonic + Jellyfin server + S3 API written in Rust</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/hramaroson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hramaroson/flutter_cameraview"><b>hramaroson/flutter&#95;cameraview</b></a><br><sub>A Flutter plugin for Android and iOS allowing access to the device cameras, a bit deeper!!</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">13</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/Don-Gio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Don-Gio/QuantumTius"><b>Don-Gio/QuantumTius</b></a><br><sub>QuantumTius est un dépôt de stratégies de trading automatisé en MQL5 pour MetaTrader 5 (MT5), axé sur le scalping BTC/U…</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">11</td>
-<td>MQL5</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -743,7 +743,7 @@
 | PureScript | 2 | ▊ | 164 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
 | Jupyter Notebook | 2 | ▊ | 144 | #15 <a href="https://github.com/netZoo/netZooPy">netZoo/netZooPy</a> |
 | Java | 2 | ▊ | 78 | #37 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |
-| Dart | 2 | ▊ | 41 | #84 <a href="https://github.com/josoavj/lvlmindapp">josoavj/lvlmindapp</a> |
+| Dart | 2 | ▊ | 41 | #85 <a href="https://github.com/josoavj/lvlmindapp">josoavj/lvlmindapp</a> |
 | Shell | 1 | ▍ | 158 | #7 <a href="https://github.com/Ublimjo/Termux-login">Ublimjo/Termux-login</a> |
 | R | 1 | ▍ | 120 | #9 <a href="https://github.com/netZoo/netZooR">netZoo/netZooR</a> |
 | Vue | 1 | ▍ | 67 | #23 <a href="https://github.com/MJaonary/vueflow-chat-flow-builder">MJaonary/vueflow-chat-flow-builder</a> |
@@ -753,7 +753,7 @@
 | C# | 1 | ▍ | 31 | #64 <a href="https://github.com/Kenainy-aizen/NetworkLogAnalyzer">Kenainy-aizen/NetworkLogAnalyzer</a> |
 | HTML | 1 | ▍ | 29 | #66 <a href="https://github.com/tsiresymila1/flutter_better_auth">tsiresymila1/flutter&#95;better&#95;auth</a> |
 | MATLAB | 1 | ▍ | 29 | #67 <a href="https://github.com/netZoo/netZooM">netZoo/netZooM</a> |
-| MQL5 | 1 | ▍ | 20 | #87 <a href="https://github.com/Don-Gio/QuantumTius">Don-Gio/QuantumTius</a> |
+| MQL5 | 1 | ▍ | 22 | #80 <a href="https://github.com/Don-Gio/QuantumTius">Don-Gio/QuantumTius</a> |
 | Assembly | 1 | ▍ | 18 | #98 <a href="https://github.com/julkwel/Hello-World">julkwel/Hello-World</a> |
 
 </details>

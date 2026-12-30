@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KH.json">JSON</a>
 
 </div>
 
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/chantouchsek"><img src="https://avatars.githubusercontent.com/u/26726287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chantouchsek"><b>Chantouch Sek</b></a><br><sub>&#64;chantouchsek</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">92</td>
-<td><sub>Phnom Penh, Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/len"><img src="https://avatars.githubusercontent.com/u/68679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/len"><b>Luciano Notarfrancesco</b></a><br><sub>&#64;len</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">15</td>
 <td><sub>Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/chantouchsek"><img src="https://avatars.githubusercontent.com/u/26726287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chantouchsek"><b>Chantouch Sek</b></a><br><sub>&#64;chantouchsek</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">92</td>
+<td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -1002,44 +1002,44 @@
 | 360 | [Sabaychitra84](https://github.com/chitrasem) <sub>&#64;chitrasem</sub> | **15** | 20 | <sub>Phnom Penh</sub> |
 | 361 | [Putdararith KIM](https://github.com/DararithJ369) <sub>&#64;DararithJ369</sub> | **15** | 19 | <sub>Phnom Penh, Cambodia</sub> |
 | 362 | [SENCHEY SUON](https://github.com/SENCHEYSUON) <sub>&#64;SENCHEYSUON</sub> | **15** | 17 | <sub>Phnom Penh</sub> |
-| 363 | [Sokchea Leang](https://github.com/sokchealeang) <sub>&#64;sokchealeang</sub> | **15** | 16 | <sub>Phnom Penh</sub> |
-| 364 | [chetha](https://github.com/chethavuthy) <sub>&#64;chethavuthy</sub> | **15** | 14 | <sub>Phnom Penh</sub> |
-| 365 | [stefan](https://github.com/stefan-cambodia) <sub>&#64;stefan-cambodia</sub> | **15** | 11 | <sub>Cambodia</sub> |
-| 366 | [Sela Monysathya](https://github.com/selamonysathya) <sub>&#64;selamonysathya</sub> | **15** | 9 | <sub>Phnom Penh/Cambodia</sub> |
-| 367 | [Chanrithy Thim](https://github.com/12rithy) <sub>&#64;12rithy</sub> | **15** | 7 | <sub>Cambodia</sub> |
-| 368 | [suon vannputhika](https://github.com/vannputh) <sub>&#64;vannputh</sub> | **15** | 6 | <sub>cambodia</sub> |
-| 369 | [Dale LIM](https://github.com/dale-lim29) <sub>&#64;dale-lim29</sub> | **15** | 5 | <sub>Phom Penh, Cambodia</sub> |
-| 370 | [Darong-rin](https://github.com/Darong-Rin) <sub>&#64;Darong-Rin</sub> | **15** | 2 | <sub>Phnom Penh</sub> |
-| 371 | [BORA PHAL](https://github.com/cambodia1994app-max) <sub>&#64;cambodia1994app-max</sub> | **15** | 0 | <sub>cambodia</sub> |
-| 372 | [Mantha](https://github.com/phalla-doll) <sub>&#64;phalla-doll</sub> | **14** | 235 | <sub>Phnom Penh, Cambodia</sub> |
-| 373 | [CHHUM Sina](https://github.com/chhumsina) <sub>&#64;chhumsina</sub> | **14** | 181 | <sub>Phnom Penh</sub> |
-| 374 | [Yuujin](https://github.com/Nikola-Limpet) <sub>&#64;Nikola-Limpet</sub> | **14** | 154 | <sub>Phnom Penh, Cambodia</sub> |
-| 375 | [Kong Sisovandara](https://github.com/SisovandaraKong) <sub>&#64;SisovandaraKong</sub> | **14** | 101 | <sub>Cambodia</sub> |
-| 376 | [LORN David](https://github.com/lorndavid) <sub>&#64;lorndavid</sub> | **14** | 79 | <sub>Phnom Penh</sub> |
-| 377 | [Say OL](https://github.com/sayol) <sub>&#64;sayol</sub> | **14** | 50 | <sub>Phnom Penh</sub> |
-| 378 | [Rith Seyhak](https://github.com/R-Seyhak) <sub>&#64;R-Seyhak</sub> | **14** | 49 | <sub>Phnom Penh, Cambodia</sub> |
-| 379 | [Touch Seyha](https://github.com/TouchSeyha) <sub>&#64;TouchSeyha</sub> | **14** | 48 | <sub>Phnom Penh</sub> |
-| 380 | [Votana.Srey](https://github.com/votanasrey) <sub>&#64;votanasrey</sub> | **14** | 45 | <sub>Cambodia</sub> |
-| 381 | [Oudom Meng](https://github.com/oudommeng) <sub>&#64;oudommeng</sub> | **14** | 42 | <sub>Phnom Penh, Cambodia</sub> |
-| 382 | [Kimheng HAK](https://github.com/hakkimheng) <sub>&#64;hakkimheng</sub> | **14** | 41 | <sub>Phnompenh Cambodia</sub> |
-| 383 | [Roth](https://github.com/rothxz) <sub>&#64;rothxz</sub> | **14** | 41 | <sub>Phnom Penh, Cambodia</sub> |
-| 384 | [Saka](https://github.com/sakacyber) <sub>&#64;sakacyber</sub> | **14** | 40 | <sub>Phnom Penh, Cambodia</sub> |
-| 385 | [Oum Stalin](https://github.com/stalin16) <sub>&#64;stalin16</sub> | **14** | 40 | <sub>Phnom Penh, Cambodia</sub> |
-| 386 | [Puthsitha](https://github.com/puthsitha) <sub>&#64;puthsitha</sub> | **14** | 39 | <sub>Phnom Penh</sub> |
-| 387 | [Naratheany Vorn](https://github.com/TheanyVorn) <sub>&#64;TheanyVorn</sub> | **14** | 36 | <sub>Phnom Penh</sub> |
-| 388 | [Pheakdey PhalPhea](https://github.com/PheakdeyPhalphea) <sub>&#64;PheakdeyPhalphea</sub> | **14** | 35 | <sub>Cambodia</sub> |
-| 389 | [Samnang Im](https://github.com/imsamnang) <sub>&#64;imsamnang</sub> | **14** | 27 | <sub>Siem Reap, Cambodia</sub> |
-| 390 | [Raúl](https://github.com/nenghakheng) <sub>&#64;nenghakheng</sub> | **14** | 27 | <sub>Cambodia, Phnom Penh</sub> |
-| 391 | [Seakleng](https://github.com/sayseakleng) <sub>&#64;sayseakleng</sub> | **14** | 27 | <sub>Phnom Penh, Cambodia</sub> |
-| 392 | [SivThean](https://github.com/123Sora) <sub>&#64;123Sora</sub> | **14** | 25 | <sub>Phnom Penh, Cambodia</sub> |
-| 393 | [Chea KimHeng](https://github.com/cheakimhengg) <sub>&#64;cheakimhengg</sub> | **14** | 25 | <sub>Phnom Penh, Cambodia</sub> |
-| 394 | [Promsopheak (Sean) Nuon](https://github.com/npsopheak) <sub>&#64;npsopheak</sub> | **14** | 25 | <sub>Phnom Penh</sub> |
-| 395 | [Kim kosei](https://github.com/davidhuotkeo) <sub>&#64;davidhuotkeo</sub> | **14** | 21 | <sub>Cambodia</sub> |
-| 396 | [Vireak](https://github.com/longvireak) <sub>&#64;longvireak</sub> | **14** | 21 | <sub>Cambodia</sub> |
-| 397 | [Tun Sopheak](https://github.com/TunSopheak) <sub>&#64;TunSopheak</sub> | **14** | 21 | <sub>Phnom Penh, Cambodia</sub> |
-| 398 | [Tithsambath](https://github.com/TithSambath) <sub>&#64;TithSambath</sub> | **14** | 19 | <sub>Cambodia</sub> |
-| 399 | [Chandara](https://github.com/chandara) <sub>&#64;chandara</sub> | **14** | 18 | <sub>Phnom Penh</sub> |
-| 400 | [KOEK Sovannarong](https://github.com/namae101) <sub>&#64;namae101</sub> | **14** | 17 | <sub>Cambodia</sub> |
+| 363 | [chetha](https://github.com/chethavuthy) <sub>&#64;chethavuthy</sub> | **15** | 14 | <sub>Phnom Penh</sub> |
+| 364 | [stefan](https://github.com/stefan-cambodia) <sub>&#64;stefan-cambodia</sub> | **15** | 11 | <sub>Cambodia</sub> |
+| 365 | [Sela Monysathya](https://github.com/selamonysathya) <sub>&#64;selamonysathya</sub> | **15** | 9 | <sub>Phnom Penh/Cambodia</sub> |
+| 366 | [Chanrithy Thim](https://github.com/12rithy) <sub>&#64;12rithy</sub> | **15** | 7 | <sub>Cambodia</sub> |
+| 367 | [suon vannputhika](https://github.com/vannputh) <sub>&#64;vannputh</sub> | **15** | 6 | <sub>cambodia</sub> |
+| 368 | [Dale LIM](https://github.com/dale-lim29) <sub>&#64;dale-lim29</sub> | **15** | 5 | <sub>Phom Penh, Cambodia</sub> |
+| 369 | [Darong-rin](https://github.com/Darong-Rin) <sub>&#64;Darong-Rin</sub> | **15** | 2 | <sub>Phnom Penh</sub> |
+| 370 | [BORA PHAL](https://github.com/cambodia1994app-max) <sub>&#64;cambodia1994app-max</sub> | **15** | 0 | <sub>cambodia</sub> |
+| 371 | [Mantha](https://github.com/phalla-doll) <sub>&#64;phalla-doll</sub> | **14** | 235 | <sub>Phnom Penh, Cambodia</sub> |
+| 372 | [CHHUM Sina](https://github.com/chhumsina) <sub>&#64;chhumsina</sub> | **14** | 181 | <sub>Phnom Penh</sub> |
+| 373 | [Yuujin](https://github.com/Nikola-Limpet) <sub>&#64;Nikola-Limpet</sub> | **14** | 154 | <sub>Phnom Penh, Cambodia</sub> |
+| 374 | [Kong Sisovandara](https://github.com/SisovandaraKong) <sub>&#64;SisovandaraKong</sub> | **14** | 101 | <sub>Cambodia</sub> |
+| 375 | [LORN David](https://github.com/lorndavid) <sub>&#64;lorndavid</sub> | **14** | 79 | <sub>Phnom Penh</sub> |
+| 376 | [Say OL](https://github.com/sayol) <sub>&#64;sayol</sub> | **14** | 50 | <sub>Phnom Penh</sub> |
+| 377 | [Rith Seyhak](https://github.com/R-Seyhak) <sub>&#64;R-Seyhak</sub> | **14** | 49 | <sub>Phnom Penh, Cambodia</sub> |
+| 378 | [Touch Seyha](https://github.com/TouchSeyha) <sub>&#64;TouchSeyha</sub> | **14** | 48 | <sub>Phnom Penh</sub> |
+| 379 | [Votana.Srey](https://github.com/votanasrey) <sub>&#64;votanasrey</sub> | **14** | 45 | <sub>Cambodia</sub> |
+| 380 | [Oudom Meng](https://github.com/oudommeng) <sub>&#64;oudommeng</sub> | **14** | 42 | <sub>Phnom Penh, Cambodia</sub> |
+| 381 | [Kimheng HAK](https://github.com/hakkimheng) <sub>&#64;hakkimheng</sub> | **14** | 41 | <sub>Phnompenh Cambodia</sub> |
+| 382 | [Roth](https://github.com/rothxz) <sub>&#64;rothxz</sub> | **14** | 41 | <sub>Phnom Penh, Cambodia</sub> |
+| 383 | [Saka](https://github.com/sakacyber) <sub>&#64;sakacyber</sub> | **14** | 40 | <sub>Phnom Penh, Cambodia</sub> |
+| 384 | [Oum Stalin](https://github.com/stalin16) <sub>&#64;stalin16</sub> | **14** | 40 | <sub>Phnom Penh, Cambodia</sub> |
+| 385 | [Puthsitha](https://github.com/puthsitha) <sub>&#64;puthsitha</sub> | **14** | 39 | <sub>Phnom Penh</sub> |
+| 386 | [Naratheany Vorn](https://github.com/TheanyVorn) <sub>&#64;TheanyVorn</sub> | **14** | 36 | <sub>Phnom Penh</sub> |
+| 387 | [Pheakdey PhalPhea](https://github.com/PheakdeyPhalphea) <sub>&#64;PheakdeyPhalphea</sub> | **14** | 35 | <sub>Cambodia</sub> |
+| 388 | [Samnang Im](https://github.com/imsamnang) <sub>&#64;imsamnang</sub> | **14** | 27 | <sub>Siem Reap, Cambodia</sub> |
+| 389 | [Raúl](https://github.com/nenghakheng) <sub>&#64;nenghakheng</sub> | **14** | 27 | <sub>Cambodia, Phnom Penh</sub> |
+| 390 | [Seakleng](https://github.com/sayseakleng) <sub>&#64;sayseakleng</sub> | **14** | 27 | <sub>Phnom Penh, Cambodia</sub> |
+| 391 | [SivThean](https://github.com/123Sora) <sub>&#64;123Sora</sub> | **14** | 25 | <sub>Phnom Penh, Cambodia</sub> |
+| 392 | [Chea KimHeng](https://github.com/cheakimhengg) <sub>&#64;cheakimhengg</sub> | **14** | 25 | <sub>Phnom Penh, Cambodia</sub> |
+| 393 | [Promsopheak (Sean) Nuon](https://github.com/npsopheak) <sub>&#64;npsopheak</sub> | **14** | 25 | <sub>Phnom Penh</sub> |
+| 394 | [Kim kosei](https://github.com/davidhuotkeo) <sub>&#64;davidhuotkeo</sub> | **14** | 21 | <sub>Cambodia</sub> |
+| 395 | [Vireak](https://github.com/longvireak) <sub>&#64;longvireak</sub> | **14** | 21 | <sub>Cambodia</sub> |
+| 396 | [Tun Sopheak](https://github.com/TunSopheak) <sub>&#64;TunSopheak</sub> | **14** | 21 | <sub>Phnom Penh, Cambodia</sub> |
+| 397 | [Tithsambath](https://github.com/TithSambath) <sub>&#64;TithSambath</sub> | **14** | 19 | <sub>Cambodia</sub> |
+| 398 | [Chandara](https://github.com/chandara) <sub>&#64;chandara</sub> | **14** | 18 | <sub>Phnom Penh</sub> |
+| 399 | [KOEK Sovannarong](https://github.com/namae101) <sub>&#64;namae101</sub> | **14** | 17 | <sub>Cambodia</sub> |
+| 400 | [Sokchea Leang](https://github.com/sokchealeang) <sub>&#64;sokchealeang</sub> | **14** | 16 | <sub>Phnom Penh</sub> |
 | 401 | [Mr. Chanty TUN](https://github.com/ChantyTUN) <sub>&#64;ChantyTUN</sub> | **14** | 15 | <sub>Phnom Penh</sub> |
 | 402 | [RORN](https://github.com/rornsa) <sub>&#64;rornsa</sub> | **14** | 11 | <sub>Phnom Penh</sub> |
 | 403 | [Sila SEM](https://github.com/sila911) <sub>&#64;sila911</sub> | **14** | 11 | <sub>Cambodia</sub> |
@@ -1166,71 +1166,71 @@
 | 516 | [Tith Sopanha](https://github.com/panhapanha-kskt) <sub>&#64;panhapanha-kskt</sub> | **11** | 20 | <sub>Phnom Penh, Cambodia</sub> |
 | 517 | [Sengmeng Chho](https://github.com/sengmengchho) <sub>&#64;sengmengchho</sub> | **11** | 19 | <sub>Phnom Penh</sub> |
 | 518 | [MenglangHuo](https://github.com/huomenglang) <sub>&#64;huomenglang</sub> | **11** | 18 | <sub>Phnom Penh</sub> |
-| 519 | [Mith](https://github.com/GiO234765) <sub>&#64;GiO234765</sub> | **11** | 16 | <sub>Phnom Penh</sub> |
-| 520 | [Mean Pheakdey](https://github.com/itskdey) <sub>&#64;itskdey</sub> | **11** | 16 | <sub>Phnom Penh</sub> |
-| 521 | [Chhengchang](https://github.com/Chang-sys) <sub>&#64;Chang-sys</sub> | **11** | 15 | <sub>Institute of Technology of Camb…</sub> |
-| 522 | [十一十一.](https://github.com/lxriscute0501) <sub>&#64;lxriscute0501</sub> | **11** | 15 | <sub>Phnom Penh, Cambodia</sub> |
-| 523 | [មុនី រតន៍ (Muny Roth)](https://github.com/munyroth) <sub>&#64;munyroth</sub> | **11** | 15 | <sub>Phnom Penh, Cambodia</sub> |
-| 524 | [Bunkhloem Pel](https://github.com/BunkhloemPEL) <sub>&#64;BunkhloemPEL</sub> | **11** | 14 | <sub>Battambang, Cambodia</sub> |
-| 525 | [Sedtha Mao](https://github.com/Sedtha-019) <sub>&#64;Sedtha-019</sub> | **11** | 14 | <sub>Phnom Penh, Cambodia</sub> |
-| 526 | [Thai Kimly](https://github.com/Kimly8989) <sub>&#64;Kimly8989</sub> | **11** | 12 | <sub>Phnom Penh, Cambodia</sub> |
-| 527 | [Phal Chanouksa](https://github.com/phalchanouksa) <sub>&#64;phalchanouksa</sub> | **11** | 12 | <sub>Siem Reap, Cambodia</sub> |
-| 528 | [Chantara TITH](https://github.com/tctara) <sub>&#64;tctara</sub> | **11** | 10 | <sub>Phnom Penh</sub> |
-| 529 | [Rotsarak Kang](https://github.com/rotsarak-kang) <sub>&#64;rotsarak-kang</sub> | **11** | 9 | <sub>Phnom Penh, Cambodia</sub> |
-| 530 | [Vichit POV](https://github.com/VichitGit) <sub>&#64;VichitGit</sub> | **11** | 9 | <sub>Cambodia</sub> |
-| 531 | [DEA VANNA](https://github.com/deavanna007) <sub>&#64;deavanna007</sub> | **11** | 8 | <sub>Cambodia</sub> |
-| 532 | [Sok Pheng](https://github.com/sokpheng72) <sub>&#64;sokpheng72</sub> | **11** | 7 | <sub>Phnom Penh</sub> |
-| 533 | [ketsakda](https://github.com/ketsakda) <sub>&#64;ketsakda</sub> | **11** | 6 | <sub>phnom penh</sub> |
-| 534 | [Stephen Mao](https://github.com/mvannakpanha) <sub>&#64;mvannakpanha</sub> | **11** | 6 | <sub>Phnom Penh</sub> |
-| 535 | [phanith (btw)](https://github.com/phanithlim) <sub>&#64;phanithlim</sub> | **11** | 6 | <sub>Phnom Penh</sub> |
-| 536 | [Theandev](https://github.com/Theandev) <sub>&#64;Theandev</sub> | **11** | 6 | <sub>Phnom Penh</sub> |
-| 537 | [kimoun905-G](https://github.com/kimoun905-G) <sub>&#64;kimoun905-G</sub> | **11** | 5 | <sub>Phnom Penh</sub> |
-| 538 | [Serei Vathna](https://github.com/vathna-elsfi) <sub>&#64;vathna-elsfi</sub> | **11** | 5 | <sub>Phnom Penh, Cambodia</sub> |
-| 539 | [Mthach](https://github.com/Mthach) <sub>&#64;Mthach</sub> | **11** | 3 | <sub>Cambodia</sub> |
-| 540 | [Neang Sopheap](https://github.com/Neangsopheap) <sub>&#64;Neangsopheap</sub> | **11** | 0 | <sub>Phnom Penh, Cambodia</sub> |
-| 541 | [Puthiphorn](https://github.com/puthiphorn) <sub>&#64;puthiphorn</sub> | **10** | 600 | <sub>Cambodia</sub> |
-| 542 | [Borrom](https://github.com/borrom-dev) <sub>&#64;borrom-dev</sub> | **10** | 175 | <sub>Phnom Penh Cambodia,</sub> |
-| 543 | [Sithvothy KIV](https://github.com/sithvothykiv) <sub>&#64;sithvothykiv</sub> | **10** | 105 | <sub>Phnom Penh, Cambodia</sub> |
-| 544 | [រតនា អះអុីណាយ](https://github.com/AsInike) <sub>&#64;AsInike</sub> | **10** | 87 | <sub>Phnom Penh , Cambodia</sub> |
-| 545 | [Huy Sokhom](https://github.com/sokhomhuy) <sub>&#64;sokhomhuy</sub> | **10** | 85 | <sub>Phnom Penh</sub> |
-| 546 | [Sophan](https://github.com/Sophan-Developer) <sub>&#64;Sophan-Developer</sub> | **10** | 79 | <sub>Cambodia</sub> |
-| 547 | [Vouen Samnang](https://github.com/Samnang-Vouen) <sub>&#64;Samnang-Vouen</sub> | **10** | 73 | <sub>Cambodia, Phnom Penh</sub> |
-| 548 | [Pov Visal](https://github.com/poVvisal) <sub>&#64;poVvisal</sub> | **10** | 69 | <sub>Cambodia</sub> |
-| 549 | [ThyMakra](https://github.com/ThyMakra) <sub>&#64;ThyMakra</sub> | **10** | 66 | <sub>Cambodia</sub> |
-| 550 | [OEUN PAO](https://github.com/Oeunpao99) <sub>&#64;Oeunpao99</sub> | **10** | 64 | <sub>Phnom Penh</sub> |
-| 551 | [ជេដ្ឋា ណាវិដ](https://github.com/ChethaNavid) <sub>&#64;ChethaNavid</sub> | **10** | 63 | <sub>Phnom Penh, Cambodia</sub> |
-| 552 | [Va Eric](https://github.com/ericva01) <sub>&#64;ericva01</sub> | **10** | 51 | <sub>Cambodia/Phnom Penh</sub> |
-| 553 | [PICH CHAN THORN](https://github.com/pichchanthorn) <sub>&#64;pichchanthorn</sub> | **10** | 49 | <sub>cambodia</sub> |
-| 554 | [Kimleang](https://github.com/KimleangSama) <sub>&#64;KimleangSama</sub> | **10** | 48 | <sub>Phnom Penh</sub> |
-| 555 | [Theara Kong](https://github.com/Ktheara) <sub>&#64;Ktheara</sub> | **10** | 48 | <sub>Phnom Penh, Cambodia</sub> |
-| 556 | [Thaisan Ly](https://github.com/thaisanly) <sub>&#64;thaisanly</sub> | **10** | 48 | <sub>Siem Reap, Cambodia</sub> |
-| 557 | [kimsang-mok](https://github.com/kimsang-mok) <sub>&#64;kimsang-mok</sub> | **10** | 47 | <sub>Cambodia</sub> |
-| 558 | [Rostislav Nagimov](https://github.com/rostislavnagimov) <sub>&#64;rostislavnagimov</sub> | **10** | 45 | <sub>Phnom Penh</sub> |
-| 559 | [Antony](https://github.com/aintantony) <sub>&#64;aintantony</sub> | **10** | 39 | <sub>Phnom Penh, Cambodia</sub> |
-| 560 | [In Mean](https://github.com/inmean) <sub>&#64;inmean</sub> | **10** | 39 | <sub>Cambodia</sub> |
-| 561 | [Hiem Sreynit](https://github.com/hiemsreynit) <sub>&#64;hiemsreynit</sub> | **10** | 38 | <sub>Phnom Penh, Cambodia</sub> |
-| 562 | [Nam Tola](https://github.com/it-tola) <sub>&#64;it-tola</sub> | **10** | 38 | <sub>Phnom Penh</sub> |
-| 563 | [Suoy Sovichea](https://github.com/sovichea99) <sub>&#64;sovichea99</sub> | **10** | 36 | <sub>Phnom Penh, Cambodia</sub> |
-| 564 | [Reginald Sourn](https://github.com/ReginaldSourn) <sub>&#64;ReginaldSourn</sub> | **10** | 31 | <sub>Phnom Penh, Cambodia</sub> |
-| 565 | [#东皇 “ &#64;hwhpay ”](https://github.com/donghuangya) <sub>&#64;donghuangya</sub> | **10** | 29 | <sub>柬埔寨</sub> |
-| 566 | [OEURN SEYHA](https://github.com/OEURNSEYHA) <sub>&#64;OEURNSEYHA</sub> | **10** | 28 | <sub>Cambodia</sub> |
-| 567 | [&#64;thathyda](https://github.com/thathyda) <sub>&#64;thathyda</sub> | **10** | 27 | <sub>Phnom Penh</sub> |
-| 568 | [Sles Ulvy](https://github.com/slesulvy) <sub>&#64;slesulvy</sub> | **10** | 26 | <sub>Phnom Penh Cambodia.</sub> |
-| 569 | [Mardy SAM AN](https://github.com/S-mardii) <sub>&#64;S-mardii</sub> | **10** | 25 | <sub>Phnom Penh, Cambodia</sub> |
-| 570 | [Sotchi](https://github.com/Sotchi10) <sub>&#64;Sotchi10</sub> | **10** | 25 | <sub>Phnom Penh, Cambodia</sub> |
-| 571 | [Nut Youlong](https://github.com/DansPK) <sub>&#64;DansPK</sub> | **10** | 24 | <sub>Cambodia</sub> |
-| 572 | [Kry Rithisak](https://github.com/LiebeandSkye) <sub>&#64;LiebeandSkye</sub> | **10** | 24 | <sub>Phnom Penh, Cambodia</sub> |
-| 573 | [Sok Ratanak Vichea](https://github.com/ratanakvicheasok26-creator) <sub>&#64;ratanakvicheasok26-creator</sub> | **10** | 24 | <sub>Phnom Penh, Cambodia</sub> |
-| 574 | [Hin Sinak](https://github.com/sinakit) <sub>&#64;sinakit</sub> | **10** | 23 | <sub>Phnom Penh</sub> |
-| 575 | [Kevin](https://github.com/kevinslashdigital) <sub>&#64;kevinslashdigital</sub> | **10** | 22 | <sub>Phnom Penh</sub> |
-| 576 | [KHORN CHANRAKSMEY](https://github.com/khornchanraksmey) <sub>&#64;khornchanraksmey</sub> | **10** | 21 | <sub>Phnom Penh</sub> |
-| 577 | [Virakboth Soth](https://github.com/VirakbothSoth) <sub>&#64;VirakbothSoth</sub> | **10** | 21 | <sub>Phnom Penh, Cambodia</sub> |
-| 578 | [phann](https://github.com/laysophann) <sub>&#64;laysophann</sub> | **10** | 20 | <sub>Phnom Penh,Cambodia</sub> |
-| 579 | [Teng Meng Houy](https://github.com/TengMengHouy) <sub>&#64;TengMengHouy</sub> | **10** | 20 | <sub>Phnom Penh</sub> |
-| 580 | [Meas Samrong](https://github.com/meassamrong) <sub>&#64;meassamrong</sub> | **10** | 19 | <sub>Phnom Penh, Cambodia.</sub> |
-| 581 | [NhorkSopheakna](https://github.com/NhorkSopheakna) <sub>&#64;NhorkSopheakna</sub> | **10** | 19 | <sub>Phnom Penh, Cambodia</sub> |
-| 582 | [Reaksa Sor](https://github.com/reaksasor001-svg) <sub>&#64;reaksasor001-svg</sub> | **10** | 18 | <sub>BP 511, Phum Tropeang Chhuk (Bo…</sub> |
-| 583 | [Visalpou](https://github.com/visalpou) <sub>&#64;visalpou</sub> | **10** | 17 | <sub>Cambodia, Phnom Penh</sub> |
+| 519 | [Mean Pheakdey](https://github.com/itskdey) <sub>&#64;itskdey</sub> | **11** | 16 | <sub>Phnom Penh</sub> |
+| 520 | [Chhengchang](https://github.com/Chang-sys) <sub>&#64;Chang-sys</sub> | **11** | 15 | <sub>Institute of Technology of Camb…</sub> |
+| 521 | [十一十一.](https://github.com/lxriscute0501) <sub>&#64;lxriscute0501</sub> | **11** | 15 | <sub>Phnom Penh, Cambodia</sub> |
+| 522 | [មុនី រតន៍ (Muny Roth)](https://github.com/munyroth) <sub>&#64;munyroth</sub> | **11** | 15 | <sub>Phnom Penh, Cambodia</sub> |
+| 523 | [Bunkhloem Pel](https://github.com/BunkhloemPEL) <sub>&#64;BunkhloemPEL</sub> | **11** | 14 | <sub>Battambang, Cambodia</sub> |
+| 524 | [Sedtha Mao](https://github.com/Sedtha-019) <sub>&#64;Sedtha-019</sub> | **11** | 14 | <sub>Phnom Penh, Cambodia</sub> |
+| 525 | [Thai Kimly](https://github.com/Kimly8989) <sub>&#64;Kimly8989</sub> | **11** | 12 | <sub>Phnom Penh, Cambodia</sub> |
+| 526 | [Phal Chanouksa](https://github.com/phalchanouksa) <sub>&#64;phalchanouksa</sub> | **11** | 12 | <sub>Siem Reap, Cambodia</sub> |
+| 527 | [Chantara TITH](https://github.com/tctara) <sub>&#64;tctara</sub> | **11** | 10 | <sub>Phnom Penh</sub> |
+| 528 | [Rotsarak Kang](https://github.com/rotsarak-kang) <sub>&#64;rotsarak-kang</sub> | **11** | 9 | <sub>Phnom Penh, Cambodia</sub> |
+| 529 | [Vichit POV](https://github.com/VichitGit) <sub>&#64;VichitGit</sub> | **11** | 9 | <sub>Cambodia</sub> |
+| 530 | [DEA VANNA](https://github.com/deavanna007) <sub>&#64;deavanna007</sub> | **11** | 8 | <sub>Cambodia</sub> |
+| 531 | [Sok Pheng](https://github.com/sokpheng72) <sub>&#64;sokpheng72</sub> | **11** | 7 | <sub>Phnom Penh</sub> |
+| 532 | [ketsakda](https://github.com/ketsakda) <sub>&#64;ketsakda</sub> | **11** | 6 | <sub>phnom penh</sub> |
+| 533 | [Stephen Mao](https://github.com/mvannakpanha) <sub>&#64;mvannakpanha</sub> | **11** | 6 | <sub>Phnom Penh</sub> |
+| 534 | [phanith (btw)](https://github.com/phanithlim) <sub>&#64;phanithlim</sub> | **11** | 6 | <sub>Phnom Penh</sub> |
+| 535 | [Theandev](https://github.com/Theandev) <sub>&#64;Theandev</sub> | **11** | 6 | <sub>Phnom Penh</sub> |
+| 536 | [kimoun905-G](https://github.com/kimoun905-G) <sub>&#64;kimoun905-G</sub> | **11** | 5 | <sub>Phnom Penh</sub> |
+| 537 | [Serei Vathna](https://github.com/vathna-elsfi) <sub>&#64;vathna-elsfi</sub> | **11** | 5 | <sub>Phnom Penh, Cambodia</sub> |
+| 538 | [Mthach](https://github.com/Mthach) <sub>&#64;Mthach</sub> | **11** | 3 | <sub>Cambodia</sub> |
+| 539 | [Neang Sopheap](https://github.com/Neangsopheap) <sub>&#64;Neangsopheap</sub> | **11** | 0 | <sub>Phnom Penh, Cambodia</sub> |
+| 540 | [Puthiphorn](https://github.com/puthiphorn) <sub>&#64;puthiphorn</sub> | **10** | 600 | <sub>Cambodia</sub> |
+| 541 | [Borrom](https://github.com/borrom-dev) <sub>&#64;borrom-dev</sub> | **10** | 175 | <sub>Phnom Penh Cambodia,</sub> |
+| 542 | [Sithvothy KIV](https://github.com/sithvothykiv) <sub>&#64;sithvothykiv</sub> | **10** | 105 | <sub>Phnom Penh, Cambodia</sub> |
+| 543 | [រតនា អះអុីណាយ](https://github.com/AsInike) <sub>&#64;AsInike</sub> | **10** | 87 | <sub>Phnom Penh , Cambodia</sub> |
+| 544 | [Huy Sokhom](https://github.com/sokhomhuy) <sub>&#64;sokhomhuy</sub> | **10** | 85 | <sub>Phnom Penh</sub> |
+| 545 | [Sophan](https://github.com/Sophan-Developer) <sub>&#64;Sophan-Developer</sub> | **10** | 79 | <sub>Cambodia</sub> |
+| 546 | [Vouen Samnang](https://github.com/Samnang-Vouen) <sub>&#64;Samnang-Vouen</sub> | **10** | 73 | <sub>Cambodia, Phnom Penh</sub> |
+| 547 | [Pov Visal](https://github.com/poVvisal) <sub>&#64;poVvisal</sub> | **10** | 69 | <sub>Cambodia</sub> |
+| 548 | [ThyMakra](https://github.com/ThyMakra) <sub>&#64;ThyMakra</sub> | **10** | 66 | <sub>Cambodia</sub> |
+| 549 | [OEUN PAO](https://github.com/Oeunpao99) <sub>&#64;Oeunpao99</sub> | **10** | 64 | <sub>Phnom Penh</sub> |
+| 550 | [ជេដ្ឋា ណាវិដ](https://github.com/ChethaNavid) <sub>&#64;ChethaNavid</sub> | **10** | 63 | <sub>Phnom Penh, Cambodia</sub> |
+| 551 | [Va Eric](https://github.com/ericva01) <sub>&#64;ericva01</sub> | **10** | 51 | <sub>Cambodia/Phnom Penh</sub> |
+| 552 | [PICH CHAN THORN](https://github.com/pichchanthorn) <sub>&#64;pichchanthorn</sub> | **10** | 49 | <sub>cambodia</sub> |
+| 553 | [Kimleang](https://github.com/KimleangSama) <sub>&#64;KimleangSama</sub> | **10** | 48 | <sub>Phnom Penh</sub> |
+| 554 | [Theara Kong](https://github.com/Ktheara) <sub>&#64;Ktheara</sub> | **10** | 48 | <sub>Phnom Penh, Cambodia</sub> |
+| 555 | [Thaisan Ly](https://github.com/thaisanly) <sub>&#64;thaisanly</sub> | **10** | 48 | <sub>Siem Reap, Cambodia</sub> |
+| 556 | [kimsang-mok](https://github.com/kimsang-mok) <sub>&#64;kimsang-mok</sub> | **10** | 47 | <sub>Cambodia</sub> |
+| 557 | [Rostislav Nagimov](https://github.com/rostislavnagimov) <sub>&#64;rostislavnagimov</sub> | **10** | 45 | <sub>Phnom Penh</sub> |
+| 558 | [Antony](https://github.com/aintantony) <sub>&#64;aintantony</sub> | **10** | 39 | <sub>Phnom Penh, Cambodia</sub> |
+| 559 | [In Mean](https://github.com/inmean) <sub>&#64;inmean</sub> | **10** | 39 | <sub>Cambodia</sub> |
+| 560 | [Hiem Sreynit](https://github.com/hiemsreynit) <sub>&#64;hiemsreynit</sub> | **10** | 38 | <sub>Phnom Penh, Cambodia</sub> |
+| 561 | [Nam Tola](https://github.com/it-tola) <sub>&#64;it-tola</sub> | **10** | 38 | <sub>Phnom Penh</sub> |
+| 562 | [Suoy Sovichea](https://github.com/sovichea99) <sub>&#64;sovichea99</sub> | **10** | 36 | <sub>Phnom Penh, Cambodia</sub> |
+| 563 | [Reginald Sourn](https://github.com/ReginaldSourn) <sub>&#64;ReginaldSourn</sub> | **10** | 31 | <sub>Phnom Penh, Cambodia</sub> |
+| 564 | [#东皇 “ &#64;hwhpay ”](https://github.com/donghuangya) <sub>&#64;donghuangya</sub> | **10** | 29 | <sub>柬埔寨</sub> |
+| 565 | [OEURN SEYHA](https://github.com/OEURNSEYHA) <sub>&#64;OEURNSEYHA</sub> | **10** | 28 | <sub>Cambodia</sub> |
+| 566 | [&#64;thathyda](https://github.com/thathyda) <sub>&#64;thathyda</sub> | **10** | 27 | <sub>Phnom Penh</sub> |
+| 567 | [Sles Ulvy](https://github.com/slesulvy) <sub>&#64;slesulvy</sub> | **10** | 26 | <sub>Phnom Penh Cambodia.</sub> |
+| 568 | [Mardy SAM AN](https://github.com/S-mardii) <sub>&#64;S-mardii</sub> | **10** | 25 | <sub>Phnom Penh, Cambodia</sub> |
+| 569 | [Sotchi](https://github.com/Sotchi10) <sub>&#64;Sotchi10</sub> | **10** | 25 | <sub>Phnom Penh, Cambodia</sub> |
+| 570 | [Nut Youlong](https://github.com/DansPK) <sub>&#64;DansPK</sub> | **10** | 24 | <sub>Cambodia</sub> |
+| 571 | [Kry Rithisak](https://github.com/LiebeandSkye) <sub>&#64;LiebeandSkye</sub> | **10** | 24 | <sub>Phnom Penh, Cambodia</sub> |
+| 572 | [Sok Ratanak Vichea](https://github.com/ratanakvicheasok26-creator) <sub>&#64;ratanakvicheasok26-creator</sub> | **10** | 24 | <sub>Phnom Penh, Cambodia</sub> |
+| 573 | [Hin Sinak](https://github.com/sinakit) <sub>&#64;sinakit</sub> | **10** | 23 | <sub>Phnom Penh</sub> |
+| 574 | [Kevin](https://github.com/kevinslashdigital) <sub>&#64;kevinslashdigital</sub> | **10** | 22 | <sub>Phnom Penh</sub> |
+| 575 | [KHORN CHANRAKSMEY](https://github.com/khornchanraksmey) <sub>&#64;khornchanraksmey</sub> | **10** | 21 | <sub>Phnom Penh</sub> |
+| 576 | [Virakboth Soth](https://github.com/VirakbothSoth) <sub>&#64;VirakbothSoth</sub> | **10** | 21 | <sub>Phnom Penh, Cambodia</sub> |
+| 577 | [phann](https://github.com/laysophann) <sub>&#64;laysophann</sub> | **10** | 20 | <sub>Phnom Penh,Cambodia</sub> |
+| 578 | [Teng Meng Houy](https://github.com/TengMengHouy) <sub>&#64;TengMengHouy</sub> | **10** | 20 | <sub>Phnom Penh</sub> |
+| 579 | [Meas Samrong](https://github.com/meassamrong) <sub>&#64;meassamrong</sub> | **10** | 19 | <sub>Phnom Penh, Cambodia.</sub> |
+| 580 | [NhorkSopheakna](https://github.com/NhorkSopheakna) <sub>&#64;NhorkSopheakna</sub> | **10** | 19 | <sub>Phnom Penh, Cambodia</sub> |
+| 581 | [Reaksa Sor](https://github.com/reaksasor001-svg) <sub>&#64;reaksasor001-svg</sub> | **10** | 18 | <sub>BP 511, Phum Tropeang Chhuk (Bo…</sub> |
+| 582 | [Visalpou](https://github.com/visalpou) <sub>&#64;visalpou</sub> | **10** | 17 | <sub>Cambodia, Phnom Penh</sub> |
+| 583 | [Mith](https://github.com/GiO234765) <sub>&#64;GiO234765</sub> | **10** | 16 | <sub>Phnom Penh</sub> |
 | 584 | [Vathna](https://github.com/ncvathna) <sub>&#64;ncvathna</sub> | **10** | 16 | <sub>Phnom Penh, Cambodia</sub> |
 | 585 | [Thyatdora Ny](https://github.com/nythyatdora) <sub>&#64;nythyatdora</sub> | **10** | 16 | <sub>Cambodia, Phnom Penh</sub> |
 | 586 | [Rotha Sam](https://github.com/rothasam) <sub>&#64;rothasam</sub> | **10** | 15 | <sub>Phnom Penh</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,423 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,422 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 80 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

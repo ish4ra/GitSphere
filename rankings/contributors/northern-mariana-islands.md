@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/stephenalonzo"><img src="https://avatars.githubusercontent.com/u/63971314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephenalonzo"><b>Stephen Alonzo</b></a><br><sub>&#64;stephenalonzo · 14 followers</sub></td>
+<td><a href="https://github.com/stephenalonzo"><img src="https://avatars.githubusercontent.com/u/63971314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephenalonzo"><b>Stephen Alonzo</b></a><br><sub>&#64;stephenalonzo · 13 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">36</td>
 <td align="right">6</td>

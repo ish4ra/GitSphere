@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 957</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 960</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,31 +619,31 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/d010b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d010b/custom_geoip"><b>d010b/custom&#95;geoip</b></a><br><sub>Russian mobile whitelist &amp; Lean GeoIP and Geosite datasets are now available for download — stripped of all unnecessary…</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/buzzySmile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buzzySmile/qml-image-viewer"><b>buzzySmile/qml-image-viewer</b></a><br><sub>Qt Quick Demo demonstrates usage of QML Package type.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">11</td>
 <td>QML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/dontsovcmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dontsovcmc/emp_mos_api"><b>dontsovcmc/emp&#95;mos&#95;api</b></a> <sub>archived</sub><br><sub>Python клиент Единой мобильной платформы города Москвы</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Sysleec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sysleec/NotCoinBot"><b>Sysleec/NotCoinBot</b></a><br><sub>Notcoin bot-clicker for telegram &#124; Бот-кликер для Notcoin</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/d010b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d010b/custom_geoip"><b>d010b/custom&#95;geoip</b></a><br><sub>Russian mobile whitelist &amp; Lean GeoIP and Geosite datasets are now available for download — stripped of all unnecessary…</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 31 | ████████ | 3.0k | #3 <a href="https://github.com/dontsovcmc/waterius">dontsovcmc/waterius</a> |
-| No language detected | 13 | ███▍ | 353 | #39 <a href="https://github.com/auca/com.122-119">auca/com.122-119</a> |
+| No language detected | 13 | ███▍ | 354 | #39 <a href="https://github.com/auca/com.122-119">auca/com.122-119</a> |
 | JavaScript | 9 | ██▍ | 605 | #12 <a href="https://github.com/CyberLight/caninclude">CyberLight/caninclude</a> |
 | PHP | 6 | █▌ | 479 | #6 <a href="https://github.com/intelliants/subrion">intelliants/subrion</a> |
 | Dart | 5 | █▎ | 166 | #33 <a href="https://github.com/delletenebre/Yamus">delletenebre/Yamus</a> |
@@ -756,7 +756,7 @@
 | Ruby | 1 | ▎ | 39 | #49 <a href="https://github.com/ZeroOneStudio/rubykassa">ZeroOneStudio/rubykassa</a> |
 | SourcePawn | 1 | ▎ | 35 | #55 <a href="https://github.com/Emana202/L4D2-Survivor-Bot-AI-Improver">Emana202/L4D2-Survivor-Bot-AI-Improver</a> |
 | SCSS | 1 | ▎ | 28 | #64 <a href="https://github.com/Problem-With-Pr0blems/flowers">Problem-With-Pr0blems/flowers</a> |
-| QML | 1 | ▎ | 19 | #86 <a href="https://github.com/buzzySmile/qml-image-viewer">buzzySmile/qml-image-viewer</a> |
+| QML | 1 | ▎ | 19 | #87 <a href="https://github.com/buzzySmile/qml-image-viewer">buzzySmile/qml-image-viewer</a> |
 
 </details>
 

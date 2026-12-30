@@ -1085,33 +1085,33 @@
 | 443 | [Arturo Barrios](https://github.com/Glutamato) <sub>&#64;Glutamato</sub> | **21** | 105 | <sub>Caracas - Venezuela</sub> |
 | 444 | [Rodrigo Boet](https://github.com/rudmanmrrod) <sub>&#64;rudmanmrrod</sub> | **21** | 79 | <sub>Venezuela</sub> |
 | 445 | [Dilan Marcano](https://github.com/alicedev94) <sub>&#64;alicedev94</sub> | **21** | 52 | <sub>Venezuela</sub> |
-| 446 | [Nelson E. Diaz P](https://github.com/neslondiaze) <sub>&#64;neslondiaze</sub> | **21** | 47 | <sub>San Carlos, Cojedes - Venezuela</sub> |
-| 447 | [David Isea](https://github.com/AlucardSanin) <sub>&#64;AlucardSanin</sub> | **21** | 43 | <sub>Maracaibo, Venezuela</sub> |
-| 448 | [Simón A Azócar](https://github.com/Sazocar) <sub>&#64;Sazocar</sub> | **21** | 37 | <sub>Caracas, Venezuela</sub> |
-| 449 | [Theizer](https://github.com/theizerg) <sub>&#64;theizerg</sub> | **21** | 35 | <sub>Caracas-Venezuela</sub> |
-| 450 | [Francisco José Sáez Soto](https://github.com/fjsaez) <sub>&#64;fjsaez</sub> | **21** | 32 | <sub>Calabozo, estado Guárico, Venez…</sub> |
-| 451 | [Juanchi Parra](https://github.com/juanchiparra) <sub>&#64;juanchiparra</sub> | **21** | 32 | <sub>Venezuela</sub> |
-| 452 | [Jhonathan Saldarriaga](https://github.com/soyjhonathandev) <sub>&#64;soyjhonathandev</sub> | **21** | 28 | <sub>Valencia-Venezuela</sub> |
-| 453 | [Luis Velasquez](https://github.com/NatorWebDev) <sub>&#64;NatorWebDev</sub> | **21** | 21 | <sub>Venezuela,Sucre</sub> |
-| 454 | [Uriell77](https://github.com/Uriell77) <sub>&#64;Uriell77</sub> | **21** | 20 | <sub>Venezuela</sub> |
-| 455 | [Julio Díaz](https://github.com/zaidcodes) <sub>&#64;zaidcodes</sub> | **21** | 20 | <sub>Caracas Venezuela</sub> |
-| 456 | [Eugenio](https://github.com/edg956) <sub>&#64;edg956</sub> | **21** | 17 | <sub>Caracas, Venezuela</sub> |
-| 457 | [Carlos El Halabi](https://github.com/carloselhalabi) <sub>&#64;carloselhalabi</sub> | **21** | 16 | <sub>Venezuela</sub> |
-| 458 | [Jesús Angulo](https://github.com/j35u54n6u10) <sub>&#64;j35u54n6u10</sub> | **21** | 14 | <sub>Venezuela</sub> |
-| 459 | [Zukaritasu](https://github.com/Zukaritasu) <sub>&#64;Zukaritasu</sub> | **21** | 10 | <sub>Venezuela</sub> |
-| 460 | [Marco De Freitas](https://github.com/madfp) <sub>&#64;madfp</sub> | **21** | 8 | <sub>Valencia, Venezuela</sub> |
-| 461 | [Andrés Zabala](https://github.com/andlicon) <sub>&#64;andlicon</sub> | **21** | 7 | <sub>Caracas, Venezuela</sub> |
-| 462 | [Jose Vasquez](https://github.com/josejmv) <sub>&#64;josejmv</sub> | **21** | 7 | <sub>Venezuela</sub> |
-| 463 | [Arlette Salas ⚡](https://github.com/arlettemsalase) <sub>&#64;arlettemsalase</sub> | **21** | 6 | <sub>Venezuela</sub> |
-| 464 | [Karen Morán](https://github.com/karenamg) <sub>&#64;karenamg</sub> | **21** | 6 | <sub>Venezuela</sub> |
-| 465 | [DeykerAG](https://github.com/deykerag) <sub>&#64;deykerag</sub> | **21** | 4 | <sub>Venezuela</sub> |
-| 466 | [Nomar O. Mora T.](https://github.com/kalimalrazif) <sub>&#64;kalimalrazif</sub> | **21** | 4 | <sub>Venezuela</sub> |
-| 467 | [CriptoDineroTV](https://github.com/jeancsilva21) <sub>&#64;jeancsilva21</sub> | **21** | 3 | <sub>Venezuela</sub> |
-| 468 | [john harley llanes escobar](https://github.com/21harley) <sub>&#64;21harley</sub> | **20** | 102 | <sub>Venezuela</sub> |
-| 469 | [0xR360](https://github.com/Rcontre360) <sub>&#64;Rcontre360</sub> | **20** | 59 | <sub>Caracas, Distrito Capital, Vene…</sub> |
-| 470 | [Alejandro H Tadino M](https://github.com/alejandrohtadinom) <sub>&#64;alejandrohtadinom</sub> | **20** | 58 | <sub>San Diego, Venezuela</sub> |
-| 471 | [Jose Morrone](https://github.com/Josemi19) <sub>&#64;Josemi19</sub> | **20** | 51 | <sub>Caracas, Venezuela</sub> |
-| 472 | [Luis Jose Mendez](https://github.com/mendez-luisjose) <sub>&#64;mendez-luisjose</sub> | **20** | 47 | <sub>Aragua, Venezuela</sub> |
+| 446 | [David Isea](https://github.com/AlucardSanin) <sub>&#64;AlucardSanin</sub> | **21** | 43 | <sub>Maracaibo, Venezuela</sub> |
+| 447 | [Simón A Azócar](https://github.com/Sazocar) <sub>&#64;Sazocar</sub> | **21** | 37 | <sub>Caracas, Venezuela</sub> |
+| 448 | [Theizer](https://github.com/theizerg) <sub>&#64;theizerg</sub> | **21** | 35 | <sub>Caracas-Venezuela</sub> |
+| 449 | [Francisco José Sáez Soto](https://github.com/fjsaez) <sub>&#64;fjsaez</sub> | **21** | 32 | <sub>Calabozo, estado Guárico, Venez…</sub> |
+| 450 | [Juanchi Parra](https://github.com/juanchiparra) <sub>&#64;juanchiparra</sub> | **21** | 32 | <sub>Venezuela</sub> |
+| 451 | [Jhonathan Saldarriaga](https://github.com/soyjhonathandev) <sub>&#64;soyjhonathandev</sub> | **21** | 28 | <sub>Valencia-Venezuela</sub> |
+| 452 | [Luis Velasquez](https://github.com/NatorWebDev) <sub>&#64;NatorWebDev</sub> | **21** | 21 | <sub>Venezuela,Sucre</sub> |
+| 453 | [Uriell77](https://github.com/Uriell77) <sub>&#64;Uriell77</sub> | **21** | 20 | <sub>Venezuela</sub> |
+| 454 | [Julio Díaz](https://github.com/zaidcodes) <sub>&#64;zaidcodes</sub> | **21** | 20 | <sub>Caracas Venezuela</sub> |
+| 455 | [Eugenio](https://github.com/edg956) <sub>&#64;edg956</sub> | **21** | 17 | <sub>Caracas, Venezuela</sub> |
+| 456 | [Carlos El Halabi](https://github.com/carloselhalabi) <sub>&#64;carloselhalabi</sub> | **21** | 16 | <sub>Venezuela</sub> |
+| 457 | [Jesús Angulo](https://github.com/j35u54n6u10) <sub>&#64;j35u54n6u10</sub> | **21** | 14 | <sub>Venezuela</sub> |
+| 458 | [Zukaritasu](https://github.com/Zukaritasu) <sub>&#64;Zukaritasu</sub> | **21** | 10 | <sub>Venezuela</sub> |
+| 459 | [Marco De Freitas](https://github.com/madfp) <sub>&#64;madfp</sub> | **21** | 8 | <sub>Valencia, Venezuela</sub> |
+| 460 | [Andrés Zabala](https://github.com/andlicon) <sub>&#64;andlicon</sub> | **21** | 7 | <sub>Caracas, Venezuela</sub> |
+| 461 | [Jose Vasquez](https://github.com/josejmv) <sub>&#64;josejmv</sub> | **21** | 7 | <sub>Venezuela</sub> |
+| 462 | [Arlette Salas ⚡](https://github.com/arlettemsalase) <sub>&#64;arlettemsalase</sub> | **21** | 6 | <sub>Venezuela</sub> |
+| 463 | [Karen Morán](https://github.com/karenamg) <sub>&#64;karenamg</sub> | **21** | 6 | <sub>Venezuela</sub> |
+| 464 | [DeykerAG](https://github.com/deykerag) <sub>&#64;deykerag</sub> | **21** | 4 | <sub>Venezuela</sub> |
+| 465 | [Nomar O. Mora T.](https://github.com/kalimalrazif) <sub>&#64;kalimalrazif</sub> | **21** | 4 | <sub>Venezuela</sub> |
+| 466 | [CriptoDineroTV](https://github.com/jeancsilva21) <sub>&#64;jeancsilva21</sub> | **21** | 3 | <sub>Venezuela</sub> |
+| 467 | [john harley llanes escobar](https://github.com/21harley) <sub>&#64;21harley</sub> | **20** | 102 | <sub>Venezuela</sub> |
+| 468 | [0xR360](https://github.com/Rcontre360) <sub>&#64;Rcontre360</sub> | **20** | 59 | <sub>Caracas, Distrito Capital, Vene…</sub> |
+| 469 | [Alejandro H Tadino M](https://github.com/alejandrohtadinom) <sub>&#64;alejandrohtadinom</sub> | **20** | 58 | <sub>San Diego, Venezuela</sub> |
+| 470 | [Jose Morrone](https://github.com/Josemi19) <sub>&#64;Josemi19</sub> | **20** | 51 | <sub>Caracas, Venezuela</sub> |
+| 471 | [Luis Jose Mendez](https://github.com/mendez-luisjose) <sub>&#64;mendez-luisjose</sub> | **20** | 47 | <sub>Aragua, Venezuela</sub> |
+| 472 | [Nelson E. Diaz P](https://github.com/neslondiaze) <sub>&#64;neslondiaze</sub> | **20** | 47 | <sub>San Carlos, Cojedes - Venezuela</sub> |
 | 473 | [Alexander](https://github.com/AlexMGP7) <sub>&#64;AlexMGP7</sub> | **20** | 44 | <sub>Venezuela</sub> |
 | 474 | [Jesus Alejandro Gutierrez Guevara](https://github.com/Xeuz27) <sub>&#64;Xeuz27</sub> | **20** | 40 | <sub>venezuela</sub> |
 | 475 | [Dangelo Arrivillaga](https://github.com/Dangelo-JAN) <sub>&#64;Dangelo-JAN</sub> | **20** | 39 | <sub>Caracas, Venezuela</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,408 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 14 of 127 in round 1.
+- Organizations are excluded. 2,414 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 16 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/danini-the-panini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danini-the-panini/mittsu"><b>danini-the-panini/mittsu</b></a><br><sub>3D Graphics Library for Ruby.</sub></td>
-<td align="right"><b>536</b></td>
+<td align="right"><b>537</b></td>
 <td align="right">30</td>
 <td>Ruby</td>
 </tr>
@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/czue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/czue/django-wedding-website"><b>czue/django-wedding-website</b></a><br><sub>A django-powered wedding website and guest-management system</sub></td>
+<td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/nsh"><b>fluffypony/nsh</b></a><br><sub>your terminal, but it talks back</sub></td>
 <td align="right"><b>500</b></td>
-<td align="right">286</td>
-<td>HTML</td>
+<td align="right">188</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/nsh"><b>fluffypony/nsh</b></a><br><sub>your terminal, but it talks back</sub></td>
+<td><img src="https://github.com/czue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/czue/django-wedding-website"><b>czue/django-wedding-website</b></a><br><sub>A django-powered wedding website and guest-management system</sub></td>
 <td align="right"><b>499</b></td>
-<td align="right">188</td>
-<td>Rust</td>
+<td align="right">286</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/andrewtimberlake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewtimberlake/elixir-mail"><b>andrewtimberlake/elixir-mail</b></a><br><sub>Build composable mail messages</sub></td>
 <td align="right"><b>497</b></td>
-<td align="right">79</td>
+<td align="right">78</td>
 <td>Elixir</td>
 </tr>
 <tr>
@@ -752,7 +752,7 @@
 | Lua | 1 | ▍ | 1.1k | #21 <a href="https://github.com/AlexvZyl/nordic.nvim">AlexvZyl/nordic.nvim</a> |
 | Swift | 1 | ▍ | 799 | #34 <a href="https://github.com/fluffypony/yojam">fluffypony/yojam</a> |
 | Scala | 1 | ▍ | 670 | #49 <a href="https://github.com/AbsaOSS/spline">AbsaOSS/spline</a> |
-| Ruby | 1 | ▍ | 536 | #59 <a href="https://github.com/danini-the-panini/mittsu">danini-the-panini/mittsu</a> |
+| Ruby | 1 | ▍ | 537 | #59 <a href="https://github.com/danini-the-panini/mittsu">danini-the-panini/mittsu</a> |
 | Vue | 1 | ▍ | 524 | #62 <a href="https://github.com/ThaumRystra/DiceCloud">ThaumRystra/DiceCloud</a> |
 | Kotlin | 1 | ▍ | 432 | #85 <a href="https://github.com/ricknout/android-mdc-theming">ricknout/android-mdc-theming</a> |
 | Pascal | 1 | ▍ | 372 | #97 <a href="https://github.com/Razor12911/xtool">Razor12911/xtool</a> |

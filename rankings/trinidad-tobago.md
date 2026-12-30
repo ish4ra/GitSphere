@@ -96,13 +96,13 @@
 <td align="right">11</td>
 <td><img src="https://github.com/inket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inket/stts"><b>inket/stts</b></a><br><sub>A simple macOS app for monitoring the status of cloud services</sub></td>
 <td align="right"><b>572</b></td>
-<td align="right">61</td>
+<td align="right">60</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/trinib"><b>trinib/trinib</b></a><br><sub>Don&#39;t just be a forker🔱...Hit that 🅂🆃🄰🆁⭐...........( ͡° ͜ʖ ͡°)-︻デ┳═ー - - - - - - - - - -💥¦̵̱ ̵̱ ̵̱ ̵̱ ̵̱(̢ ̡͇̅└͇̅…</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>519</b></td>
 <td align="right">121</td>
 <td>Markdown</td>
 </tr>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/callmenick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmenick/Animating-Hamburger-Icons"><b>callmenick/Animating-Hamburger-Icons</b></a><br><sub>Animating CSS-only hamburger menu icons</sub></td>
 <td align="right"><b>484</b></td>
-<td align="right">133</td>
+<td align="right">132</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | Ruby | 1 | ▌ | 1.2k | #6 <a href="https://github.com/inket/update_xcode_plugins">inket/update&#95;xcode&#95;plugins</a> |
 | YAML | 1 | ▌ | 907 | #7 <a href="https://github.com/trinib/AdGuard-WireGuard-Unbound-DNScrypt">trinib/AdGuard-WireGuard-Unbound-DNScry…</a> |
 | Objective-C | 1 | ▌ | 618 | #9 <a href="https://github.com/inket/Autoclick">inket/Autoclick</a> |
-| Markdown | 1 | ▌ | 520 | #12 <a href="https://github.com/trinib/trinib">trinib/trinib</a> |
+| Markdown | 1 | ▌ | 519 | #12 <a href="https://github.com/trinib/trinib">trinib/trinib</a> |
 | MDX | 1 | ▌ | 438 | #16 <a href="https://github.com/labstack/echox">labstack/echox</a> |
 | Haskell | 1 | ▌ | 93 | #34 <a href="https://github.com/dwayne/haskell-programming">dwayne/haskell-programming</a> |
 | Jupyter Notebook | 1 | ▌ | 68 | #48 <a href="https://github.com/aaanthonyyy/CircuitNet">aaanthonyyy/CircuitNet</a> |

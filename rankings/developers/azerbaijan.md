@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;52k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;52k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AZ.json">JSON</a>
 
 </div>
 
@@ -742,8 +742,8 @@
 | 108 | [Khayal](https://github.com/Yediyarov) <sub>&#64;Yediyarov</sub> | **80** | 27 | <sub>Azerbaijan,Baku</sub> |
 | 109 | [churchy](https://github.com/nicefaa6waa) <sub>&#64;nicefaa6waa</sub> | **80** | 12 | <sub>Azerbaijan</sub> |
 | 110 | [Jamila Agazada](https://github.com/jamieus) <sub>&#64;jamieus</sub> | **80** | 0 | <sub>Azerbaijan</sub> |
-| 111 | [Idris Shabanli](https://github.com/idrissabanli) <sub>&#64;idrissabanli</sub> | **78** | 98 | <sub>Baku, Azerbaijan</sub> |
-| 112 | [Danis](https://github.com/Voctl) <sub>&#64;Voctl</sub> | **78** | 61 | <sub>Azerbaijan</sub> |
+| 111 | [Danis](https://github.com/Voctl) <sub>&#64;Voctl</sub> | **79** | 61 | <sub>Azerbaijan</sub> |
+| 112 | [Idris Shabanli](https://github.com/idrissabanli) <sub>&#64;idrissabanli</sub> | **78** | 98 | <sub>Baku, Azerbaijan</sub> |
 | 113 | [Alvin Ahmadov](https://github.com/alvinahmadov) <sub>&#64;alvinahmadov</sub> | **78** | 25 | <sub>Baku</sub> |
 | 114 | [Nijat Namazzade](https://github.com/iamnijat) <sub>&#64;iamnijat</sub> | **77** | 35 | <sub>Baku, Azerbaijan</sub> |
 | 115 | [Rufat](https://github.com/rufat) <sub>&#64;rufat</sub> | **76** | 85 | <sub>Azerbaijan, Baku</sub> |
@@ -926,7 +926,7 @@
 | 284 | [Elvin Mammadov](https://github.com/alvinmammad) <sub>&#64;alvinmammad</sub> | **41** | 65 | <sub>Azerbaijan , Baku , 8 km</sub> |
 | 285 | [Umman Mammadov](https://github.com/UMMAN2005) <sub>&#64;UMMAN2005</sub> | **41** | 65 | <sub>Baku, Azerbaijan</sub> |
 | 286 | [Asger Babayev](https://github.com/asgerbabayev) <sub>&#64;asgerbabayev</sub> | **41** | 46 | <sub>Azerbaijan/Baku</sub> |
-| 287 | [Nemoralis](https://github.com/nemoralis) <sub>&#64;nemoralis</sub> | **41** | 42 | <sub>Baku</sub> |
+| 287 | [Nemoralis](https://github.com/nemoralis) <sub>&#64;nemoralis</sub> | **41** | 44 | <sub>Baku</sub> |
 | 288 | [Saleh Shahverdiyev](https://github.com/salehshahverdiyev) <sub>&#64;salehshahverdiyev</sub> | **41** | 39 | <sub>Baku, Azerbaijan</sub> |
 | 289 | [Firuzcan Hacıyev](https://github.com/firuzcanh) <sub>&#64;firuzcanh</sub> | **41** | 38 | <sub>Azerbaijan</sub> |
 | 290 | [Atakishi Aliyev](https://github.com/AtakishiAliyev) <sub>&#64;AtakishiAliyev</sub> | **41** | 24 | <sub>Baku Azerbaijan</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

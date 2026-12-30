@@ -332,6 +332,15 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/0x535a"><img src="https://avatars.githubusercontent.com/u/264958572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x535a"><b>0x535A</b></a><br><sub>&#64;0x535a · 4 followers</sub></td>
+<td align="right"><b>375</b></td>
+<td align="right">334</td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/AK9099080"><img src="https://avatars.githubusercontent.com/u/135547200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AK9099080"><b>AK9099080</b></a><br><sub>&#64;AK9099080 · 4 followers</sub></td>
 <td align="right"><b>365</b></td>
 <td align="right">324</td>
@@ -340,7 +349,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/kabbagepatch"><img src="https://avatars.githubusercontent.com/u/23285466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kabbagepatch"><b>Kavish</b></a><br><sub>&#64;kabbagepatch · 4 followers</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">318</td>
@@ -349,29 +358,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><a href="https://github.com/0x535a"><img src="https://avatars.githubusercontent.com/u/264958572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x535a"><b>0x535A</b></a><br><sub>&#64;0x535a · 4 followers</sub></td>
-<td align="right"><b>349</b></td>
-<td align="right">312</td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
 <td align="right">38</td>
-<td><a href="https://github.com/FebryanShino"><img src="https://avatars.githubusercontent.com/u/49833582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FebryanShino"><b>FebryanS</b></a><br><sub>&#64;FebryanShino · 1 followers</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">342</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td><a href="https://github.com/pkasila"><img src="https://avatars.githubusercontent.com/u/17158860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkasila"><b>Pavel Kasila</b></a><br><sub>&#64;pkasila · 93 followers</sub></td>
+<td align="right"><b>353</b></td>
+<td align="right">302</td>
+<td align="right">31</td>
+<td align="right">16</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/hoverdart"><img src="https://avatars.githubusercontent.com/u/66713007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoverdart"><b>Shaurya Verma</b></a><br><sub>&#64;hoverdart · 5 followers</sub></td>
-<td align="right"><b>342</b></td>
-<td align="right">246</td>
-<td align="right">75</td>
+<td><a href="https://github.com/FebryanShino"><img src="https://avatars.githubusercontent.com/u/49833582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FebryanShino"><b>FebryanS</b></a><br><sub>&#64;FebryanShino · 1 followers</sub></td>
+<td align="right"><b>346</b></td>
+<td align="right">342</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -386,6 +386,15 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/hoverdart"><img src="https://avatars.githubusercontent.com/u/66713007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoverdart"><b>Shaurya Verma</b></a><br><sub>&#64;hoverdart · 5 followers</sub></td>
+<td align="right"><b>341</b></td>
+<td align="right">246</td>
+<td align="right">75</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/bestruirui"><img src="https://avatars.githubusercontent.com/u/89796393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestruirui"><b>BESTRUI</b></a><br><sub>&#64;bestruirui · 130 followers</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">311</td>
@@ -394,31 +403,22 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">42</td>
-<td><a href="https://github.com/pkasila"><img src="https://avatars.githubusercontent.com/u/17158860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkasila"><b>Pavel Kasila</b></a><br><sub>&#64;pkasila · 93 followers</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">276</td>
-<td align="right">25</td>
-<td align="right">16</td>
-<td align="right">0</td>
+<td align="right">43</td>
+<td><a href="https://github.com/ifarbod"><img src="https://avatars.githubusercontent.com/u/4181752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ifarbod"><b>iFarbod</b></a><br><sub>&#64;ifarbod · 133 followers</sub></td>
+<td align="right"><b>320</b></td>
+<td align="right">274</td>
+<td align="right">10</td>
+<td align="right">6</td>
+<td align="right">22</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/sentiensilencx"><img src="https://avatars.githubusercontent.com/u/136909709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sentiensilencx"><b>hazel</b></a><br><sub>&#64;sentiensilencx · 9 followers</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">244</td>
 <td align="right">33</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/ifarbod"><img src="https://avatars.githubusercontent.com/u/4181752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ifarbod"><b>iFarbod</b></a><br><sub>&#64;ifarbod · 133 followers</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">265</td>
-<td align="right">10</td>
-<td align="right">5</td>
-<td align="right">18</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -1390,7 +1390,7 @@
 | 6 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **20** | #9 |
 | 7 | [Washi](https://github.com/Washi1337) <sub>&#64;Washi1337</sub> | **18** | #52 |
 | 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **17** | #62 |
-| 9 | [Pavel Kasila](https://github.com/pkasila) <sub>&#64;pkasila</sub> | **16** | #42 |
+| 9 | [Pavel Kasila](https://github.com/pkasila) <sub>&#64;pkasila</sub> | **16** | #38 |
 | 10 | [nvk](https://github.com/nvk) <sub>&#64;nvk</sub> | **14** | #13 |
 
 </details>

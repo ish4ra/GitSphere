@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/one-click-installation-script"><b>spiritLHLS/one-click-installation-script</b></a><br><sub>一键修复与安装脚本(各种linux系统修复与服务器环境安装脚本) One-click repair and installation scripts (various linux system repair and server envi…</sub></td>
-<td align="right"><b>560</b></td>
+<td align="right"><b>558</b></td>
 <td align="right">73</td>
 <td>Shell</td>
 </tr>

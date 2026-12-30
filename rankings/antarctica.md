@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/TerraFirmaGreg-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern"><b>TerraFirmaGreg-Team/Modpack-Modern</b></a><br><sub>An innovative modpack that contains GregTech and TerraFirmaCraft on 1.20.x.</sub></td>
-<td align="right"><b>579</b></td>
-<td align="right">271</td>
+<td align="right"><b>582</b></td>
+<td align="right">273</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/nekuroporisu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nekuroporisu/norris-android"><b>nekuroporisu/norris-android</b></a> <sub>archived</sub><br><sub>An app that existed before Android existed! 🔥</sub></td>
 <td align="right"><b>473</b></td>
-<td align="right">35</td>
+<td align="right">34</td>
 <td>Kotlin</td>
 </tr>
 <tr>

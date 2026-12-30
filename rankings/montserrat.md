@@ -717,7 +717,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/xiralinux-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiralinux-lab/xiralinux-lab"><b>xiralinux-lab/xiralinux-lab</b></a><br><sub>Profile</sub></td>
+<td><img src="https://github.com/xiralinux-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiralinux-lab/xiralinux-lab"><b>xiralinux-lab/xiralinux-lab</b></a> <sub>archived</sub><br><sub>Profile</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>

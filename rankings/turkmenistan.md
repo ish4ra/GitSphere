@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/mad808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mad808/Gold-Scalper-mt5-Bot"><b>mad808/Gold-Scalper-mt5-Bot</b></a><br><sub>An aggressive MQL5 scalping robot designed for XAUUSD (Gold) utilizing ADX trend strength and EMA pullback confluence.</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">4</td>
+<td>MQL5</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/kakajansh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kakajansh/winwheel"><b>kakajansh/winwheel</b></a><br><sub>Winwheel.js port for Flutter. Create spinning prize wheels.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">5</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/mad808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mad808/Gold-Scalper-mt5-Bot"><b>mad808/Gold-Scalper-mt5-Bot</b></a><br><sub>An aggressive MQL5 scalping robot designed for XAUUSD (Gold) utilizing ADX trend strength and EMA pullback confluence.</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">4</td>
-<td>MQL5</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -388,7 +388,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/Kemalstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kemalstudio/parallax-3d-lens-effect-website"><b>Kemalstudio/parallax-3d-lens-effect-website</b></a></td>
+<td><img src="https://github.com/kemal-atayev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kemal-atayev/parallax-3d-lens-effect-website"><b>kemal-atayev/parallax-3d-lens-effect-website</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -749,7 +749,7 @@
 | Kotlin | 1 | ▋ | 27 | #16 <a href="https://github.com/c10udburst-discord/aliucord-plugins">c10udburst-discord/aliucord-plugins</a> |
 | C# | 1 | ▋ | 19 | #20 <a href="https://github.com/Dragon-0609/Yuki-Theme">Dragon-0609/Yuki-Theme</a> |
 | Vim Script | 1 | ▋ | 19 | #21 <a href="https://github.com/vbauerster/dotfiles">vbauerster/dotfiles</a> |
-| MQL5 | 1 | ▋ | 14 | #29 <a href="https://github.com/mad808/Gold-Scalper-mt5-Bot">mad808/Gold-Scalper-mt5-Bot</a> |
+| MQL5 | 1 | ▋ | 15 | #28 <a href="https://github.com/mad808/Gold-Scalper-mt5-Bot">mad808/Gold-Scalper-mt5-Bot</a> |
 | AppleScript | 1 | ▋ | 12 | #38 <a href="https://github.com/apuokenas/allow-unsigned-extensions">apuokenas/allow-unsigned-extensions</a> |
 | Vue | 1 | ▋ | 10 | #44 <a href="https://github.com/Atamyrat2005/v-app">Atamyrat2005/v-app</a> |
 | KakouneScript | 1 | ▋ | 6 | #64 <a href="https://github.com/vbauerster/wezterm.kak">vbauerster/wezterm.kak</a> |

@@ -507,24 +507,24 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/AutoECG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AutoECG/Automated-ECG-Interpretation"><b>AutoECG/Automated-ECG-Interpretation</b></a><br><sub>AI-based ECG interpretation will assist specialists, recently graduated doctors and even non-cardiology professionals i…</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">17</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/skmail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skmail/free-transform"><b>skmail/free-transform</b></a><br><sub>Free Transform Tool Utility</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/mef51.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mef51/frbgui"><b>mef51/frbgui</b></a><br><sub>A GUI for measuring properties of Fast Radio Bursts</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/AutoECG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AutoECG/Automated-ECG-Interpretation"><b>AutoECG/Automated-ECG-Interpretation</b></a><br><sub>AI-based ECG interpretation will assist specialists, recently graduated doctors and even non-cardiology professionals i…</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">17</td>
-<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -738,7 +738,7 @@
 | No language detected | 9 | █████▏ | 408 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
 | Dart | 7 | ████ | 474 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
 | Kotlin | 7 | ████ | 198 | #27 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
-| Jupyter Notebook | 6 | ███▍ | 309 | #8 <a href="https://github.com/obadakhalili/tinygrad-tensor-puzzles">obadakhalili/tinygrad-tensor-puzzles</a> |
+| Jupyter Notebook | 6 | ███▍ | 310 | #8 <a href="https://github.com/obadakhalili/tinygrad-tensor-puzzles">obadakhalili/tinygrad-tensor-puzzles</a> |
 | PHP | 5 | ██▉ | 303 | #11 <a href="https://github.com/msafadi/laravel-eloquent-join-with">msafadi/laravel-eloquent-join-with</a> |
 | Java | 5 | ██▉ | 138 | #38 <a href="https://github.com/AhmadShubita/MVVM-with-RXJava-and-Retrofit-Users-Generated-Example-">AhmadShubita/MVVM-with-RXJava-and-Retro…</a> |
 | Shell | 3 | █▊ | 338 | #3 <a href="https://github.com/AbedAlqaderSwedan1/ASWCrypter">AbedAlqaderSwedan1/ASWCrypter</a> |

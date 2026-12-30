@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/yokarakas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yokarakas/jarvis"><b>yokarakas/jarvis</b></a><br><sub>MARK LS is a real-time cross-platform voice AI built on Gemini Live API. Featuring OSINT username lookup across 400+ pl…</sub></td>
-<td align="right"><b>501</b></td>
+<td align="right"><b>511</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/olrtg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olrtg/emmet-language-server"><b>olrtg/emmet-language-server</b></a><br><sub>A language server for emmet.io</sub></td>
-<td align="right"><b>474</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>

@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><a href="https://github.com/devTourad"><img src="https://avatars.githubusercontent.com/u/182708967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devTourad"><b>Tourad Med Mahmoud Dahe</b></a><br><sub>&#64;devTourad</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><sub>Nouakchott</sub></td>
 </tr>
 <tr>
@@ -353,10 +353,10 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/medbbh"><img src="https://avatars.githubusercontent.com/u/97317844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medbbh"><b>Mohamed babah</b></a><br><sub>&#64;medbbh</sub></td>
+<td><a href="https://github.com/medbbh"><img src="https://avatars.githubusercontent.com/u/97317844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medbbh"><b>M&#39;Hamed Babah</b></a><br><sub>&#64;medbbh</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">30</td>
-<td><sub>Nouakchott-Mauritania</sub></td>
+<td><sub>Nouakchott - Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -1125,10 +1125,10 @@
 | :-- | --: | :-- | :-- |
 | Nouakchott | 185 | ████████ | #5 <a href="https://github.com/Ziyadsk">&#64;Ziyadsk</a> |
 | Mauritanie | 53 | ██▎ | #22 <a href="https://github.com/sidimo-hamed">&#64;sidimo-hamed</a> |
-| Nouakchott-Mauritania | 14 | ▋ | #38 <a href="https://github.com/Zoubeir7">&#64;Zoubeir7</a> |
+| Nouakchott-Mauritania | 13 | ▌ | #38 <a href="https://github.com/Zoubeir7">&#64;Zoubeir7</a> |
+| Nouakchott - Mauritania | 9 | ▍ | #48 <a href="https://github.com/medbbh">&#64;medbbh</a> |
 | Nouakchott-Mauritanie | 8 | ▍ | #77 <a href="https://github.com/Th3-attacker">&#64;Th3-attacker</a> |
 | Nouadhibou | 8 | ▍ | #168 <a href="https://github.com/Toulfih-dev">&#64;Toulfih-dev</a> |
-| Nouakchott - Mauritania | 8 | ▍ | #209 <a href="https://github.com/soueilem">&#64;soueilem</a> |
 | موريتانيا | 6 | ▎ | #178 <a href="https://github.com/Tourad-App">&#64;Tourad-App</a> |
 | Nouakchott Mauritania | 5 | ▎ | #2 <a href="https://github.com/AymanMady">&#64;AymanMady</a> |
 | Nouakchott - Mauritanie | 3 | ▏ | #9 <a href="https://github.com/ErgeibiMed">&#64;ErgeibiMed</a> |

@@ -1018,24 +1018,24 @@
 | 182 | [Massoud OUEDRAOGO](https://github.com/sama226) <sub>&#64;sama226</sub> | **47** | 34 | 9 | 0 | 0 |
 | 183 | [Landry Ouarma](https://github.com/Killmonger27) <sub>&#64;Killmonger27</sub> | **47** | 30 | 10 | 1 | 0 |
 | 184 | [Romain ouoba](https://github.com/ecolederomain01-beep) <sub>&#64;ecolederomain01-beep</sub> | **46** | 44 | 0 | 0 | 0 |
-| 185 | [KIENOU BÈZO FRANCK DAREL SALOMON](https://github.com/BFranckDarelSK) <sub>&#64;BFranckDarelSK</sub> | **45** | 42 | 0 | 0 | 0 |
-| 186 | [Bowend-yaam Esther Ouedraogo](https://github.com/EstherOuedraogo) <sub>&#64;EstherOuedraogo</sub> | **45** | 36 | 3 | 0 | 0 |
-| 187 | [Berenger ZOUNGRANA](https://github.com/Berenger0131) <sub>&#64;Berenger0131</sub> | **44** | 31 | 0 | 0 | 0 |
-| 188 | [Ouedraogo Abdoul Fataze](https://github.com/fatazeouedraogo) <sub>&#64;fatazeouedraogo</sub> | **43** | 31 | 1 | 0 | 0 |
-| 189 | [Ezéchias-Kouda](https://github.com/Mr-BrainGit) <sub>&#64;Mr-BrainGit</sub> | **42** | 40 | 0 | 0 | 0 |
-| 190 | [astridgrace](https://github.com/astridgrace) <sub>&#64;astridgrace</sub> | **42** | 34 | 3 | 0 | 0 |
-| 191 | [SANOGO TA JOSAPHAT](https://github.com/prototypeX-sys) <sub>&#64;prototypeX-sys</sub> | **42** | 34 | 0 | 0 | 0 |
-| 192 | [Germain SANOU](https://github.com/germainsanou) <sub>&#64;germainsanou</sub> | **42** | 29 | 11 | 0 | 0 |
-| 193 | [Sogo Armel Emmanuel](https://github.com/Sogo95) <sub>&#64;Sogo95</sub> | **41** | 39 | 0 | 0 | 0 |
-| 194 | [kafando Joël](https://github.com/joelkafando) <sub>&#64;joelkafando</sub> | **41** | 33 | 0 | 0 | 0 |
-| 195 | [Ninja](https://github.com/ninjaparade) <sub>&#64;ninjaparade</sub> | **40** | 39 | 0 | 0 | 0 |
+| 185 | [Ninja](https://github.com/ninjaparade) <sub>&#64;ninjaparade</sub> | **45** | 44 | 0 | 0 | 0 |
+| 186 | [KIENOU BÈZO FRANCK DAREL SALOMON](https://github.com/BFranckDarelSK) <sub>&#64;BFranckDarelSK</sub> | **45** | 42 | 0 | 0 | 0 |
+| 187 | [Bowend-yaam Esther Ouedraogo](https://github.com/EstherOuedraogo) <sub>&#64;EstherOuedraogo</sub> | **45** | 36 | 3 | 0 | 0 |
+| 188 | [Berenger ZOUNGRANA](https://github.com/Berenger0131) <sub>&#64;Berenger0131</sub> | **44** | 31 | 0 | 0 | 0 |
+| 189 | [Ouedraogo Abdoul Fataze](https://github.com/fatazeouedraogo) <sub>&#64;fatazeouedraogo</sub> | **43** | 31 | 1 | 0 | 0 |
+| 190 | [Ezéchias-Kouda](https://github.com/Mr-BrainGit) <sub>&#64;Mr-BrainGit</sub> | **42** | 40 | 0 | 0 | 0 |
+| 191 | [astridgrace](https://github.com/astridgrace) <sub>&#64;astridgrace</sub> | **42** | 34 | 3 | 0 | 0 |
+| 192 | [SANOGO TA JOSAPHAT](https://github.com/prototypeX-sys) <sub>&#64;prototypeX-sys</sub> | **42** | 34 | 0 | 0 | 0 |
+| 193 | [Germain SANOU](https://github.com/germainsanou) <sub>&#64;germainsanou</sub> | **42** | 29 | 11 | 0 | 0 |
+| 194 | [Sogo Armel Emmanuel](https://github.com/Sogo95) <sub>&#64;Sogo95</sub> | **41** | 39 | 0 | 0 | 0 |
+| 195 | [kafando Joël](https://github.com/joelkafando) <sub>&#64;joelkafando</sub> | **41** | 33 | 0 | 0 | 0 |
 | 196 | [Soufiane BELLA](https://github.com/soufianebella) <sub>&#64;soufianebella</sub> | **40** | 30 | 1 | 0 | 0 |
 | 197 | [limack0](https://github.com/limack0) <sub>&#64;limack0</sub> | **39** | 27 | 3 | 0 | 0 |
 | 198 | [Hamed Sawadogo](https://github.com/HamedSawadogo) <sub>&#64;HamedSawadogo</sub> | **39** | 21 | 2 | 0 | 0 |
-| 199 | [Aminata KONATE](https://github.com/kodebyamina) <sub>&#64;kodebyamina</sub> | **37** | 36 | 0 | 0 | 0 |
-| 200 | [ZARANI M. Abdoul-Kader](https://github.com/zmak5) <sub>&#64;zmak5</sub> | **37** | 33 | 1 | 0 | 0 |
-| 201 | [Eric](https://github.com/ouedraogoeric540-beep) <sub>&#64;ouedraogoeric540-beep</sub> | **37** | 30 | 0 | 0 | 0 |
-| 202 | [wendtoinissaka](https://github.com/wendtoinissaka) <sub>&#64;wendtoinissaka</sub> | **36** | 33 | 0 | 0 | 0 |
+| 199 | [wendtoinissaka](https://github.com/wendtoinissaka) <sub>&#64;wendtoinissaka</sub> | **38** | 34 | 0 | 0 | 0 |
+| 200 | [Aminata KONATE](https://github.com/kodebyamina) <sub>&#64;kodebyamina</sub> | **37** | 36 | 0 | 0 | 0 |
+| 201 | [ZARANI M. Abdoul-Kader](https://github.com/zmak5) <sub>&#64;zmak5</sub> | **37** | 33 | 1 | 0 | 0 |
+| 202 | [Eric](https://github.com/ouedraogoeric540-beep) <sub>&#64;ouedraogoeric540-beep</sub> | **37** | 30 | 0 | 0 | 0 |
 | 203 | [Sawadogo Abdoul Aziz](https://github.com/Ak-lord) <sub>&#64;Ak-lord</sub> | **36** | 31 | 0 | 0 | 0 |
 | 204 | [Boukari NIKIEMA](https://github.com/bukreeben) <sub>&#64;bukreeben</sub> | **36** | 30 | 4 | 0 | 0 |
 | 205 | [KIENDREBEOGO JONATHAN](https://github.com/Masterchief-07) <sub>&#64;Masterchief-07</sub> | **36** | 28 | 0 | 0 | 0 |
