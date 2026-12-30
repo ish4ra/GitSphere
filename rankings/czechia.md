@@ -313,14 +313,14 @@
 <td align="right">42</td>
 <td><img src="https://github.com/yoopta-editor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yoopta-editor/Yoopta-Editor"><b>yoopta-editor/Yoopta-Editor</b></a><br><sub>Build Notion-like, Craft-like, Coda-like, Medium-like editors with Yoopta</sub></td>
 <td align="right"><b>3,096</b></td>
-<td align="right">224</td>
+<td align="right">223</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Kobzol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kobzol/hardware-effects"><b>Kobzol/hardware-effects</b></a><br><sub>Demonstration of various hardware effects.</sub></td>
-<td align="right"><b>3,023</b></td>
-<td align="right">166</td>
+<td align="right"><b>3,022</b></td>
+<td align="right">165</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/avast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avast/retry-go"><b>avast/retry-go</b></a><br><sub>Simple golang library for retry mechanism</sub></td>
-<td align="right"><b>2,967</b></td>
+<td align="right"><b>2,968</b></td>
 <td align="right">190</td>
 <td>Go</td>
 </tr>
@@ -347,22 +347,22 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/martinrotter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinrotter/rssguard"><b>martinrotter/rssguard</b></a><br><sub>Feed reader (podcast player, basic XMPP client and also Gemini protocol client) which supports RSS/ATOM/JSON and many w…</sub></td>
-<td align="right"><b>2,881</b></td>
+<td align="right"><b>2,883</b></td>
 <td align="right">175</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/moneytoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneytoo/Player"><b>moneytoo/Player</b></a><br><sub>▶ Simple and lightweight, yet polished and powerful Android video player based on ExoPlayer</sub></td>
-<td align="right"><b>2,871</b></td>
-<td align="right">329</td>
+<td align="right"><b>2,876</b></td>
+<td align="right">330</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/tarpetos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarpetos/mimvox"><b>tarpetos/mimvox</b></a><br><sub>Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your…</sub></td>
-<td align="right"><b>2,777</b></td>
-<td align="right">299</td>
+<td align="right"><b>2,831</b></td>
+<td align="right">307</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -375,14 +375,14 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/ondras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondras/rot.js"><b>ondras/rot.js</b></a><br><sub>ROguelike Toolkit in JavaScript. Cool dungeon-related stuff, interactive manual, documentation, tests!</sub></td>
-<td align="right"><b>2,743</b></td>
-<td align="right">270</td>
+<td align="right"><b>2,745</b></td>
+<td align="right">271</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/dvorka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvorka/mindforger"><b>dvorka/mindforger</b></a><br><sub>Thinking notebook and Markdown editor.</sub></td>
-<td align="right"><b>2,738</b></td>
+<td align="right"><b>2,739</b></td>
 <td align="right">172</td>
 <td>C++</td>
 </tr>
@@ -390,20 +390,20 @@
 <td align="right">53</td>
 <td><img src="https://github.com/josefadamcik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josefadamcik/SofleKeyboard"><b>josefadamcik/SofleKeyboard</b></a><br><sub>A split keyboard based on Lily58, Crkbd and Helix keyboards</sub></td>
 <td align="right"><b>2,583</b></td>
-<td align="right">350</td>
+<td align="right">349</td>
 <td>G-code</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/ViceVerse-cz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViceVerse-cz/Serein"><b>ViceVerse-cz/Serein</b></a><br><sub>Tiny, Performant &amp; 100% Native client for Discord made in Rust</sub></td>
-<td align="right"><b>2,524</b></td>
-<td align="right">300</td>
+<td align="right"><b>2,543</b></td>
+<td align="right">306</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/openid-client"><b>panva/openid-client</b></a><br><sub>OAuth 2 / OpenID Connect Client API for JavaScript Runtimes</sub></td>
-<td align="right"><b>2,462</b></td>
+<td align="right"><b>2,463</b></td>
 <td align="right">407</td>
 <td>TypeScript</td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/PatrikH0lop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PatrikH0lop/malware_showcase"><b>PatrikH0lop/malware&#95;showcase</b></a><br><sub>Understand the nature of malicious software with practical examples in Python.</sub></td>
-<td align="right"><b>2,323</b></td>
+<td align="right"><b>2,321</b></td>
 <td align="right">397</td>
 <td>Python</td>
 </tr>
@@ -432,14 +432,14 @@
 <td align="right">59</td>
 <td><img src="https://github.com/photopea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/photopea/UPNG.js"><b>photopea/UPNG.js</b></a><br><sub>Fast and advanced PNG (APNG) decoder and encoder (lossy / lossless)</sub></td>
 <td align="right"><b>2,230</b></td>
-<td align="right">261</td>
+<td align="right">260</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/lapism.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lapism/search"><b>lapism/search</b></a> <sub>archived</sub><br><sub>Material You Search component for Android, SearchView</sub></td>
 <td align="right"><b>2,211</b></td>
-<td align="right">370</td>
+<td align="right">371</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/ApiGen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ApiGen/ApiGen"><b>ApiGen/ApiGen</b></a><br><sub>PHP 7.1 ready Smart and Simple Documentation for your PHP project</sub></td>
-<td align="right"><b>2,161</b></td>
+<td align="right"><b>2,160</b></td>
 <td align="right">308</td>
 <td>PHP</td>
 </tr>
@@ -460,27 +460,27 @@
 <td align="right">63</td>
 <td><img src="https://github.com/prusa3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prusa3d/Prusa-Firmware"><b>prusa3d/Prusa-Firmware</b></a><br><sub>Firmware for Original Prusa i3 3D printer by PrusaResearch</sub></td>
 <td align="right"><b>2,127</b></td>
-<td align="right">1,094</td>
+<td align="right">1,095</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/avast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avast/android-styled-dialogs"><b>avast/android-styled-dialogs</b></a><br><sub>Backport of Material dialogs with easy-to-use API based on DialogFragment</sub></td>
 <td align="right"><b>2,122</b></td>
-<td align="right">439</td>
+<td align="right">440</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/zk00006.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zk00006/OpenTLD"><b>zk00006/OpenTLD</b></a><br><sub>OpenTLD is an open source library for real-time 2D tracking of a single object in video. This repository is no longer u…</sub></td>
 <td align="right"><b>2,098</b></td>
-<td align="right">1,249</td>
+<td align="right">1,248</td>
 <td>MATLAB</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/yaqwsx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaqwsx/KiKit"><b>yaqwsx/KiKit</b></a><br><sub>Automation tools for KiCAD</sub></td>
-<td align="right"><b>2,095</b></td>
+<td align="right"><b>2,097</b></td>
 <td align="right">268</td>
 <td>Python</td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/xotahal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xotahal/react-native-motion"><b>xotahal/react-native-motion</b></a><br><sub>Animate it! Easily!</sub></td>
-<td align="right"><b>2,068</b></td>
+<td align="right"><b>2,067</b></td>
 <td align="right">131</td>
 <td>JavaScript</td>
 </tr>
@@ -508,36 +508,36 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/MichaelGrafnetter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MichaelGrafnetter/DSInternals"><b>MichaelGrafnetter/DSInternals</b></a><br><sub>Directory Services Internals (DSInternals) PowerShell Module and Framework</sub></td>
-<td align="right"><b>1,995</b></td>
+<td align="right"><b>1,996</b></td>
 <td align="right">276</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/sakalond.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sakalond/StableGen"><b>sakalond/StableGen</b></a><br><sub>Transform your 3D texturing workflow with the power of generative AI, directly within Blender!</sub></td>
-<td align="right"><b>1,955</b></td>
-<td align="right">196</td>
+<td align="right"><b>1,961</b></td>
+<td align="right">195</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/Chleba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chleba/netscanner"><b>Chleba/netscanner</b></a><br><sub>Terminal Network scanner &amp; diagnostic tool with modern TUI</sub></td>
-<td align="right"><b>1,925</b></td>
+<td align="right"><b>1,926</b></td>
 <td align="right">64</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/Mimino666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mimino666/langdetect"><b>Mimino666/langdetect</b></a><br><sub>Port of Google&#39;s language-detection library to Python.</sub></td>
-<td align="right"><b>1,906</b></td>
-<td align="right">215</td>
+<td align="right"><b>1,907</b></td>
+<td align="right">216</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/trezor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trezor/trezor-firmware"><b>trezor/trezor-firmware</b></a><br><sub>:lock: Trezor Firmware Monorepo</sub></td>
 <td align="right"><b>1,901</b></td>
-<td align="right">849</td>
+<td align="right">850</td>
 <td>C</td>
 </tr>
 <tr>

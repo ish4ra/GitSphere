@@ -1061,10 +1061,10 @@
 | 419 | [Saki Takamachi](https://github.com/SakiTakamachi) <sub>&#64;SakiTakamachi</sub> | **446** | 24 | <sub>Japan</sub> |
 | 420 | [pafuhana1213](https://github.com/pafuhana1213) <sub>&#64;pafuhana1213</sub> | **445** | 28 | <sub>Japan</sub> |
 | 421 | [Cotton Tofu](https://github.com/Cotton-Tofu) <sub>&#64;Cotton-Tofu</sub> | **443** | 3 | <sub>Ibaraki pref. Japan</sub> |
-| 422 | [Kenji.M.H](https://github.com/kmh-no3) <sub>&#64;kmh-no3</sub> | **442** | 46 | <sub>Tokyo, Japan</sub> |
-| 423 | [Jesse Katsumata](https://github.com/Naturalclar) <sub>&#64;Naturalclar</sub> | **441** | 497 | <sub>Chiba, Japan</sub> |
-| 424 | [minaminao](https://github.com/minaminao) <sub>&#64;minaminao</sub> | **441** | 150 | <sub>Tokyo</sub> |
-| 425 | [Reactive Fox](https://github.com/thekiba) <sub>&#64;thekiba</sub> | **441** | 60 | <sub>Hokkaido</sub> |
+| 422 | [Reactive Fox](https://github.com/thekiba) <sub>&#64;thekiba</sub> | **442** | 60 | <sub>Hokkaido</sub> |
+| 423 | [Kenji.M.H](https://github.com/kmh-no3) <sub>&#64;kmh-no3</sub> | **442** | 46 | <sub>Tokyo, Japan</sub> |
+| 424 | [Jesse Katsumata](https://github.com/Naturalclar) <sub>&#64;Naturalclar</sub> | **441** | 497 | <sub>Chiba, Japan</sub> |
+| 425 | [minaminao](https://github.com/minaminao) <sub>&#64;minaminao</sub> | **441** | 150 | <sub>Tokyo</sub> |
 | 426 | [Higepon Taro Minowa](https://github.com/higepon) <sub>&#64;higepon</sub> | **440** | 67 | <sub>Tokyo</sub> |
 | 427 | [Shunta Saito](https://github.com/mitmul) <sub>&#64;mitmul</sub> | **439** | 173 | <sub>Tokyo, Japan</sub> |
 | 428 | [mala](https://github.com/mala) <sub>&#64;mala</sub> | **438** | 23 | <sub>japan</sub> |
@@ -1674,7 +1674,7 @@
 | Yokohama | 9 | ▏ | #27 <a href="https://github.com/yusukebe">&#64;yusukebe</a> |
 | Shibuya | 9 | ▏ | #97 <a href="https://github.com/punkinloveez">&#64;punkinloveez</a> |
 | Tokyo Japan | 8 | ▏ | #318 <a href="https://github.com/konifar">&#64;konifar</a> |
-| Chiba | 8 | ▏ | #423 <a href="https://github.com/Naturalclar">&#64;Naturalclar</a> |
+| Chiba | 8 | ▏ | #424 <a href="https://github.com/Naturalclar">&#64;Naturalclar</a> |
 | Sapporo | 7 | ▏ | #51 <a href="https://github.com/simurai">&#64;simurai</a> |
 | Nagoya | 5 | ▏ | #48 <a href="https://github.com/PINTO0309">&#64;PINTO0309</a> |
 | Nagano | 4 | ▏ | #114 <a href="https://github.com/yoidea">&#64;yoidea</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 229 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 229 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

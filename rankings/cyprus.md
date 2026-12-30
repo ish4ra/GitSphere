@@ -109,15 +109,15 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/pikvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pikvm/ustreamer"><b>pikvm/ustreamer</b></a><br><sub>µStreamer - Lightweight and fast MJPEG-HTTP streamer</sub></td>
-<td align="right"><b>2,051</b></td>
+<td align="right"><b>2,052</b></td>
 <td align="right">292</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForAndroid"><b>AdguardTeam/AdguardForAndroid</b></a><br><sub>Open bug tracker for Android version of AdGuard.</sub></td>
-<td align="right"><b>2,000</b></td>
-<td align="right">123</td>
+<td align="right"><b>2,002</b></td>
+<td align="right">122</td>
 <td>—</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 331 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 80 of 105 in round 1.
+- **Location discovery:** term 83 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

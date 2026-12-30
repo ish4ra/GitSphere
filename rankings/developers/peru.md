@@ -835,7 +835,7 @@
 | 201 | [Fernando Calmet](https://github.com/FernandoCalmet) <sub>&#64;FernandoCalmet</sub> | **69** | 0 | <sub>Perú</sub> |
 | 202 | [Josh Ospina Tafur](https://github.com/JoshDev1205) <sub>&#64;JoshDev1205</sub> | **68** | 131 | <sub>Lima-Peru</sub> |
 | 203 | [Eduardo de Rivero Manrique](https://github.com/ederivero) <sub>&#64;ederivero</sub> | **68** | 115 | <sub>Arequipa, Peru</sub> |
-| 204 | [Gian Carlo Quiroz Guzman](https://github.com/gcquirozguzman) <sub>&#64;gcquirozguzman</sub> | **67** | 29 | <sub>Peru</sub> |
+| 204 | [Gian Carlo Quiroz Guzman](https://github.com/gcquirozguzman) <sub>&#64;gcquirozguzman</sub> | **68** | 29 | <sub>Peru</sub> |
 | 205 | [Andre Roldan](https://github.com/yusshu) <sub>&#64;yusshu</sub> | **67** | 24 | <sub>Peru</sub> |
 | 206 | [purpe](https://github.com/purpesec) <sub>&#64;purpesec</sub> | **67** | 0 | <sub>Lima-Perú</sub> |
 | 207 | [Pablo](https://github.com/pablodz) <sub>&#64;pablodz</sub> | **66** | 175 | <sub>Peru</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,268 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,264 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 9 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

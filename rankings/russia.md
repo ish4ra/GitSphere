@@ -305,15 +305,15 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/catamphetamine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catamphetamine/libphonenumber-js"><b>catamphetamine/libphonenumber-js</b></a><br><sub>A simpler (and smaller) rewrite of Google Android&#39;s libphonenumber library in javascript</sub></td>
-<td align="right"><b>3,010</b></td>
+<td align="right"><b>3,011</b></td>
 <td align="right">214</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/t1m0n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/t1m0n/air-datepicker"><b>t1m0n/air-datepicker</b></a><br><sub>Lightweight, dependency-free JavaScript datepicker.</sub></td>
-<td align="right"><b>2,873</b></td>
-<td align="right">1,347</td>
+<td align="right"><b>2,871</b></td>
+<td align="right">1,349</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -326,22 +326,22 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/mrmlnc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrmlnc/fast-glob"><b>mrmlnc/fast-glob</b></a><br><sub>:rocket: It&#39;s a very fast and efficient glob library for Node.js</sub></td>
-<td align="right"><b>2,834</b></td>
-<td align="right">161</td>
+<td align="right"><b>2,833</b></td>
+<td align="right">162</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/Entware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Entware/Entware"><b>Entware/Entware</b></a><br><sub>Ultimate repo for embedded devices</sub></td>
-<td align="right"><b>2,819</b></td>
+<td align="right"><b>2,825</b></td>
 <td align="right">185</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/sergree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergree/matchering"><b>sergree/matchering</b></a><br><sub>🎚️ Reference-based audio mastering in Python</sub></td>
-<td align="right"><b>2,793</b></td>
-<td align="right">321</td>
+<td align="right"><b>2,798</b></td>
+<td align="right">324</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -354,8 +354,8 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/maypok86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maypok86/otter"><b>maypok86/otter</b></a><br><sub>A high performance caching library for Go</sub></td>
-<td align="right"><b>2,734</b></td>
-<td align="right">75</td>
+<td align="right"><b>2,737</b></td>
+<td align="right">77</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -367,36 +367,36 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/StressOzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StressOzz/Zapret-Manager"><b>StressOzz/Zapret-Manager</b></a><br><sub>Универсальный менеджер для обхода блокировок на OpenWrt</sub></td>
+<td align="right"><b>2,569</b></td>
+<td align="right">120</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/tg-bomze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tg-bomze/Face-Depixelizer"><b>tg-bomze/Face-Depixelizer</b></a><br><sub>Face Depixelizer based on &quot;PULSE: Self-Supervised Photo Upsampling via Latent Space Exploration of Generative Models&quot; r…</sub></td>
 <td align="right"><b>2,567</b></td>
 <td align="right">291</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/yeriomin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeriomin/YalpStore"><b>yeriomin/YalpStore</b></a><br><sub>Download apks from Google Play Store</sub></td>
 <td align="right"><b>2,565</b></td>
 <td align="right">268</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Azoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azoft/CarouselLayoutManager"><b>Azoft/CarouselLayoutManager</b></a><br><sub>Android Carousel LayoutManager for RecyclerView</sub></td>
-<td align="right"><b>2,560</b></td>
+<td align="right"><b>2,559</b></td>
 <td align="right">362</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">53</td>
-<td><img src="https://github.com/StressOzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StressOzz/Zapret-Manager"><b>StressOzz/Zapret-Manager</b></a><br><sub>Универсальный менеджер для обхода блокировок на OpenWrt</sub></td>
-<td align="right"><b>2,541</b></td>
-<td align="right">117</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">54</td>
 <td><img src="https://github.com/VadimBoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VadimBoev/FlappyBird"><b>VadimBoev/FlappyBird</b></a><br><sub>Less than 100 Kilobytes. Works for Android 5.0 and above</sub></td>
-<td align="right"><b>2,460</b></td>
+<td align="right"><b>2,459</b></td>
 <td align="right">152</td>
 <td>C</td>
 </tr>
@@ -410,107 +410,107 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/anticensority.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anticensority/runet-censorship-bypass"><b>anticensority/runet-censorship-bypass</b></a><br><sub>Web-extension for bypassing censorship in Russia</sub></td>
-<td align="right"><b>2,440</b></td>
+<td align="right"><b>2,438</b></td>
 <td align="right">77</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/antiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antiden/macOS-cursors-for-Windows"><b>antiden/macOS-cursors-for-Windows</b></a><br><sub>Tested in Windows 10 &amp; 11, 4K (125%, 150%, 200%). With 2 versions, 2 types and 3 different sizes!</sub></td>
+<td align="right"><b>2,434</b></td>
+<td align="right">298</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/Check-Risk-WAF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Check-Risk-WAF/Check-Risk-WAF"><b>Check-Risk-WAF/Check-Risk-WAF</b></a><br><sub>Check Risk WAF is an all-in-one Web Application Firewall with Anti-Bot and Anti-DDoS protection at L3, L4, and L7. Avai…</sub></td>
+<td align="right"><b>2,431</b></td>
+<td align="right">7</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/Smorodov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smorodov/Multitarget-tracker"><b>Smorodov/Multitarget-tracker</b></a><br><sub>Multiple Object Tracker, Based on Hungarian algorithm + Kalman filter.</sub></td>
 <td align="right"><b>2,430</b></td>
 <td align="right">672</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><img src="https://github.com/antiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antiden/macOS-cursors-for-Windows"><b>antiden/macOS-cursors-for-Windows</b></a><br><sub>Tested in Windows 10 &amp; 11, 4K (125%, 150%, 200%). With 2 versions, 2 types and 3 different sizes!</sub></td>
-<td align="right"><b>2,429</b></td>
-<td align="right">298</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/ktaranov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktaranov/sqlserver-kit"><b>ktaranov/sqlserver-kit</b></a><br><sub>Useful links, scripts, tools and best practice for Microsoft SQL Server Database</sub></td>
 <td align="right"><b>2,408</b></td>
-<td align="right">733</td>
+<td align="right">735</td>
 <td>TSQL</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/developersu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developersu/ns-usbloader"><b>developersu/ns-usbloader</b></a><br><sub>Awoo Installer and GoldLeaf uploader of the NSPs (and other files), RCM payload injector, application for split/merge f…</sub></td>
-<td align="right"><b>2,387</b></td>
+<td align="right"><b>2,389</b></td>
 <td align="right">143</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/yse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yse/easy_profiler"><b>yse/easy&#95;profiler</b></a><br><sub>Lightweight profiler library for c++</sub></td>
 <td align="right"><b>2,378</b></td>
 <td align="right">204</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/jwadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jwadow/kiro-gateway"><b>jwadow/kiro-gateway</b></a><br><sub>👻 Proxy API gateway for Kiro IDE &amp; CLI (Amazon Q Developer / AWS CodeWhisperer). Use free Claude models with any clien…</sub></td>
-<td align="right"><b>2,364</b></td>
-<td align="right">555</td>
+<td align="right"><b>2,367</b></td>
+<td align="right">557</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/sokolovstas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokolovstas/SublimeWebInspector"><b>sokolovstas/SublimeWebInspector</b></a><br><sub>Web Inspector allow you debug Javascript right in the editor</sub></td>
 <td align="right"><b>2,325</b></td>
 <td align="right">90</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/grishka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grishka/Houseclub"><b>grishka/Houseclub</b></a><br><sub>A barebones unofficial Android app for Clubhouse</sub></td>
 <td align="right"><b>2,302</b></td>
 <td align="right">379</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/ldpreload.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ldpreload/BlackLotus"><b>ldpreload/BlackLotus</b></a><br><sub>BlackLotus UEFI Windows Bootkit</sub></td>
 <td align="right"><b>2,264</b></td>
-<td align="right">472</td>
+<td align="right">473</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Daniil-Osokin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Daniil-Osokin/lightweight-human-pose-estimation.pytorch"><b>Daniil-Osokin/lightweight-human-pose-estimation.pytorch</b></a><br><sub>Fast and accurate human pose estimation in PyTorch. Contains implementation of &quot;Real-time 2D Multi-Person Pose Estimati…</sub></td>
 <td align="right"><b>2,239</b></td>
 <td align="right">493</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Prototik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Prototik/HoloEverywhere"><b>Prototik/HoloEverywhere</b></a> <sub>archived</sub><br><sub>NO LONGER MAINTAINED. DEVELOP FOR 4.X+ DUDE.</sub></td>
 <td align="right"><b>2,201</b></td>
 <td align="right">586</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/dreddsa5dies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreddsa5dies/goHackTools"><b>dreddsa5dies/goHackTools</b></a><br><sub>Hacker tools on Go (Golang)</sub></td>
 <td align="right"><b>2,197</b></td>
 <td align="right">373</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Imangazaliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Imangazaliev/DiDOM"><b>Imangazaliev/DiDOM</b></a><br><sub>Simple and fast HTML and XML parser</sub></td>
 <td align="right"><b>2,186</b></td>
-<td align="right">195</td>
+<td align="right">196</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/Check-Risk-WAF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Check-Risk-WAF/Check-Risk-WAF"><b>Check-Risk-WAF/Check-Risk-WAF</b></a><br><sub>Check Risk WAF is an all-in-one Web Application Firewall with Anti-Bot and Anti-DDoS protection at L3, L4, and L7. Avai…</sub></td>
-<td align="right"><b>2,173</b></td>
-<td align="right">6</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -535,31 +535,31 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/exteraSquad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exteraSquad/exteraGram"><b>exteraSquad/exteraGram</b></a><br><sub>Telegram client based on Android sources with new features</sub></td>
+<td align="right"><b>2,119</b></td>
+<td align="right">690</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/milabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milabs/awesome-linux-rootkits"><b>milabs/awesome-linux-rootkits</b></a><br><sub>awesome-linux-rootkits</sub></td>
 <td align="right"><b>2,119</b></td>
 <td align="right">264</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/KEV0143.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KEV0143/Telegram-MedicalBot"><b>KEV0143/Telegram-MedicalBot</b></a><br><sub>Система поддержки пользователей в Telegram: обработка пользовательских вопросов через тикет-систему и генерация ответов…</sub></td>
 <td align="right"><b>2,109</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
-<td><img src="https://github.com/VladislavEremeev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VladislavEremeev/QA_bible"><b>VladislavEremeev/QA&#95;bible</b></a><br><sub>“Библия QA” - это обновляемая база знаний объемом 560+ страниц</sub></td>
-<td align="right"><b>2,107</b></td>
-<td align="right">722</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">77</td>
-<td><img src="https://github.com/exteraSquad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exteraSquad/exteraGram"><b>exteraSquad/exteraGram</b></a><br><sub>Telegram client based on Android sources with new features</sub></td>
-<td align="right"><b>2,105</b></td>
-<td align="right">675</td>
-<td>Java</td>
+<td><img src="https://github.com/VladislavEremeev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VladislavEremeev/QA_bible"><b>VladislavEremeev/QA&#95;bible</b></a><br><sub>“Библия QA” - это обновляемая база знаний объемом 560+ страниц</sub></td>
+<td align="right"><b>2,108</b></td>
+<td align="right">721</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -570,38 +570,38 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/vshulcz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vshulcz/deja-vu"><b>vshulcz/deja-vu</b></a><br><sub>Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk,…</sub></td>
+<td align="right"><b>2,052</b></td>
+<td align="right">324</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/pConst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pConst/basic_verilog"><b>pConst/basic&#95;verilog</b></a><br><sub>Must-have verilog systemverilog modules</sub></td>
+<td align="right"><b>2,045</b></td>
+<td align="right">423</td>
+<td>Verilog</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/KEV0143.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KEV0143/Telegram-Software-SMM"><b>KEV0143/Telegram-Software-SMM</b></a><br><sub>Универсальная SMM-платформа для Telegram: сегментированные рассылки, интеллектуальная проверка пользователей, автоматиз…</sub></td>
 <td align="right"><b>2,044</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
-<td><img src="https://github.com/pConst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pConst/basic_verilog"><b>pConst/basic&#95;verilog</b></a><br><sub>Must-have verilog systemverilog modules</sub></td>
-<td align="right"><b>2,042</b></td>
-<td align="right">424</td>
-<td>Verilog</td>
-</tr>
-<tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/tazjin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tazjin/nixery"><b>tazjin/nixery</b></a><br><sub>Container registry which transparently builds images using the Nix package manager. Canonical repository is https://cs.…</sub></td>
 <td align="right"><b>2,032</b></td>
 <td align="right">81</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/unlight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unlight/tailwind-components"><b>unlight/tailwind-components</b></a><br><sub>Collection of components found on the internet</sub></td>
-<td align="right"><b>2,018</b></td>
+<td align="right"><b>2,019</b></td>
 <td align="right">231</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/vshulcz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vshulcz/deja-vu"><b>vshulcz/deja-vu</b></a><br><sub>Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk,…</sub></td>
-<td align="right"><b>2,013</b></td>
-<td align="right">316</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/rekryt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rekryt/iplist"><b>rekryt/iplist</b></a><br><sub>IP Address Collection and Management Service with multiple output formats: mikrotik, json, text, ipset, nfset, clashx,…</sub></td>
+<td align="right"><b>2,003</b></td>
+<td align="right">62</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/mancj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mancj/MaterialSearchBar"><b>mancj/MaterialSearchBar</b></a><br><sub>Material Design Search Bar for Android</sub></td>
 <td align="right"><b>1,999</b></td>
 <td align="right">323</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/rekryt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rekryt/iplist"><b>rekryt/iplist</b></a><br><sub>IP Address Collection and Management Service with multiple output formats: mikrotik, json, text, ipset, nfset, clashx,…</sub></td>
-<td align="right"><b>1,997</b></td>
-<td align="right">63</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -634,23 +634,23 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/m4dEngi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m4dEngi/RemotePlayWhatever"><b>m4dEngi/RemotePlayWhatever</b></a><br><sub>Tiny application that lets you force remote play together any game you have in your steam library including non-steam o…</sub></td>
-<td align="right"><b>1,948</b></td>
+<td align="right"><b>1,947</b></td>
 <td align="right">70</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/massivemadness.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massivemadness/Squircle-CE"><b>massivemadness/Squircle-CE</b></a><br><sub>👨💻 Squircle CE is a fast and free multi-language code editor for Android</sub></td>
+<td align="right"><b>1,943</b></td>
+<td align="right">179</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/RD17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RD17/ambar"><b>RD17/ambar</b></a> <sub>archived</sub><br><sub>:mag: Ambar: Document Search Engine</sub></td>
 <td align="right"><b>1,941</b></td>
 <td align="right">361</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/massivemadness.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massivemadness/Squircle-CE"><b>massivemadness/Squircle-CE</b></a><br><sub>👨💻 Squircle CE is a fast and free multi-language code editor for Android</sub></td>
-<td align="right"><b>1,937</b></td>
-<td align="right">178</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/ktaranov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktaranov/naming-convention"><b>ktaranov/naming-convention</b></a><br><sub>Templates for naming convention - TSQL, JavaScript, C#, R, Python, Powershell</sub></td>
-<td align="right"><b>1,883</b></td>
+<td align="right"><b>1,884</b></td>
 <td align="right">523</td>
 <td>—</td>
 </tr>
@@ -737,8 +737,8 @@
 | JavaScript | 10 | █████▊ | 38k | #6 <a href="https://github.com/lorien/awesome-web-scraping">lorien/awesome-web-scraping</a> |
 | Go | 9 | █████▏ | 36k | #13 <a href="https://github.com/foxcpp/maddy">foxcpp/maddy</a> |
 | C++ | 9 | █████▏ | 22k | #37 <a href="https://github.com/yandex/perforator">yandex/perforator</a> |
-| No language detected | 8 | ████▋ | 22k | #16 <a href="https://github.com/diimdeep/awesome-split-keyboards">diimdeep/awesome-split-keyboards</a> |
-| Java | 7 | ████ | 16k | #51 <a href="https://github.com/yeriomin/YalpStore">yeriomin/YalpStore</a> |
+| No language detected | 8 | ████▋ | 23k | #16 <a href="https://github.com/diimdeep/awesome-split-keyboards">diimdeep/awesome-split-keyboards</a> |
+| Java | 7 | ████ | 16k | #52 <a href="https://github.com/yeriomin/YalpStore">yeriomin/YalpStore</a> |
 | Swift | 5 | ██▉ | 21k | #11 <a href="https://github.com/grishka/NearDrop">grishka/NearDrop</a> |
 | Jupyter Notebook | 4 | ██▎ | 24k | #4 <a href="https://github.com/yandexdataschool/nlp_course">yandexdataschool/nlp&#95;course</a> |
 | TypeScript | 4 | ██▎ | 21k | #7 <a href="https://github.com/ilyhalight/voice-over-translation">ilyhalight/voice-over-translation</a> |
@@ -750,10 +750,10 @@
 | Vue | 1 | ▋ | 5.1k | #19 <a href="https://github.com/tlbootcamp/tlroadmap">tlbootcamp/tlroadmap</a> |
 | C# | 1 | ▋ | 3.4k | #38 <a href="https://github.com/AlexanderPro/SmartSystemMenu">AlexanderPro/SmartSystemMenu</a> |
 | Objective-C | 1 | ▋ | 2.8k | #43 <a href="https://github.com/kolyvan/kxmovie">kolyvan/kxmovie</a> |
-| TSQL | 1 | ▋ | 2.4k | #59 <a href="https://github.com/ktaranov/sqlserver-kit">ktaranov/sqlserver-kit</a> |
+| TSQL | 1 | ▋ | 2.4k | #60 <a href="https://github.com/ktaranov/sqlserver-kit">ktaranov/sqlserver-kit</a> |
 | Lua | 1 | ▋ | 2.1k | #78 <a href="https://github.com/mpeterv/luacheck">mpeterv/luacheck</a> |
 | Verilog | 1 | ▋ | 2.0k | #80 <a href="https://github.com/pConst/basic_verilog">pConst/basic&#95;verilog</a> |
-| HTML | 1 | ▋ | 2.0k | #86 <a href="https://github.com/rekryt/iplist">rekryt/iplist</a> |
+| HTML | 1 | ▋ | 2.0k | #85 <a href="https://github.com/rekryt/iplist">rekryt/iplist</a> |
 | Astro | 1 | ▋ | 1.8k | #97 <a href="https://github.com/mishamyrt/Lilex">mishamyrt/Lilex</a> |
 
 </details>

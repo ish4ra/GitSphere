@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 957</sub></a> |
+| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 965</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/hiteshchoudhary"><img src="https://avatars.githubusercontent.com/u/11613311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a><br><sub>&#64;hiteshchoudhary</sub></td>
-<td align="right"><b>62,146</b></td>
+<td align="right"><b>62,147</b></td>
 <td align="right">130</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/krishnaik06"><img src="https://avatars.githubusercontent.com/u/20041231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krishnaik06"><b>Krish C Naik</b></a><br><sub>&#64;krishnaik06</sub></td>
-<td align="right"><b>43,651</b></td>
+<td align="right"><b>43,650</b></td>
 <td align="right">349</td>
 <td><sub>Bangalore</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/LondheShubham153"><img src="https://avatars.githubusercontent.com/u/23608523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LondheShubham153"><b>Shubham Londhe</b></a><br><sub>&#64;LondheShubham153</sub></td>
-<td align="right"><b>11,363</b></td>
+<td align="right"><b>11,364</b></td>
 <td align="right">217</td>
 <td><sub>Pune, Maharashtra</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/singhsanket143"><img src="https://avatars.githubusercontent.com/u/29747452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singhsanket143"><b>Sanket Singh</b></a><br><sub>&#64;singhsanket143</sub></td>
-<td align="right"><b>5,147</b></td>
+<td align="right"><b>5,148</b></td>
 <td align="right">508</td>
 <td><sub>India</sub></td>
 </tr>
@@ -949,7 +949,7 @@
 | 307 | [Shumbul Arifa](https://github.com/shumbul) <sub>&#64;shumbul</sub> | **1,026** | 68 | <sub>India</sub> |
 | 308 | [Lalitha Vadavalli](https://github.com/LalithaRamanaV) <sub>&#64;LalithaRamanaV</sub> | **1,018** | 70 | <sub>India</sub> |
 | 309 | [Arindam Majumder](https://github.com/Arindam200) <sub>&#64;Arindam200</sub> | **1,016** | 99 | <sub>India</sub> |
-| 310 | [Kishan Sheth](https://github.com/koolkishan) <sub>&#64;koolkishan</sub> | **1,015** | 86 | <sub>India</sub> |
+| 310 | [Kishan Sheth](https://github.com/koolkishan) <sub>&#64;koolkishan</sub> | **1,014** | 86 | <sub>India</sub> |
 | 311 | [SnippetCoder](https://github.com/SnippetCoders) <sub>&#64;SnippetCoders</sub> | **1,014** | 30 | <sub>New Delhi, India</sub> |
 | 312 | [Manthan Jaiswal](https://github.com/Manthan-cpp) <sub>&#64;Manthan-cpp</sub> | **1,014** | 15 | <sub>Kolkata</sub> |
 | 313 | [Aakash Kumar Nain](https://github.com/AakashKumarNain) <sub>&#64;AakashKumarNain</sub> | **1,011** | 74 | <sub>Delhi</sub> |

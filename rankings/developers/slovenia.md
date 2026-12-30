@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/tinrab"><img src="https://avatars.githubusercontent.com/u/6238910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinrab"><b>Tin Rabzelj</b></a><br><sub>&#64;tinrab</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">147</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
@@ -577,16 +577,16 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/tfius"><img src="https://avatars.githubusercontent.com/u/1674145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfius"><b>Tadej Fius</b></a><br><sub>&#64;tfius</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">259</td>
+<td><a href="https://github.com/aikenahac"><img src="https://avatars.githubusercontent.com/u/30961404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aikenahac"><b>Aiken Tine Ahac</b></a><br><sub>&#64;aikenahac</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">53</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/aikenahac"><img src="https://avatars.githubusercontent.com/u/30961404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aikenahac"><b>Aiken Tine Ahac</b></a><br><sub>&#64;aikenahac</sub></td>
+<td><a href="https://github.com/tfius"><img src="https://avatars.githubusercontent.com/u/1674145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfius"><b>Tadej Fius</b></a><br><sub>&#64;tfius</sub></td>
 <td align="right"><b>77</b></td>
-<td align="right">53</td>
+<td align="right">259</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>

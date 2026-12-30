@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/aazam-gh"><img src="https://avatars.githubusercontent.com/u/59562284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aazam-gh"><b>Aazam Thakur</b></a><br><sub>&#64;aazam-gh</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">40</td>
+<td><sub>Doha, Qatar</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/Snowy7"><img src="https://avatars.githubusercontent.com/u/97126807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snowy7"><b>Snowy</b></a><br><sub>&#64;Snowy7</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">63</td>
 <td><sub>Qatar</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/aazam-gh"><img src="https://avatars.githubusercontent.com/u/59562284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aazam-gh"><b>Aazam Thakur</b></a><br><sub>&#64;aazam-gh</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">40</td>
-<td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>

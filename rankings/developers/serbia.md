@@ -735,19 +735,19 @@
 | 101 | [Goran Jovanović](https://github.com/gjovanovicst) <sub>&#64;gjovanovicst</sub> | **143** | 41 | <sub>Serbia</sub> |
 | 102 | [Demka](https://github.com/GeorgiyDemo) <sub>&#64;GeorgiyDemo</sub> | **142** | 40 | <sub>Belgrade, Serbia</sub> |
 | 103 | [Hajime Yamasaki Vukelic](https://github.com/foxbunny) <sub>&#64;foxbunny</sub> | **141** | 141 | <sub>Belgrade, Serbia</sub> |
-| 104 | [Branko Vukmirovic](https://github.com/rastabrane) <sub>&#64;rastabrane</sub> | **140** | 281 | <sub>Beograd</sub> |
-| 105 | [Goran Mekić](https://github.com/mekanix) <sub>&#64;mekanix</sub> | **140** | 230 | <sub>Europe, Serbia, Vojvodina, Novi…</sub> |
-| 106 | [Slobodan Mirić](https://github.com/slobodanmiric) <sub>&#64;slobodanmiric</sub> | **139** | 64 | <sub>Novi Sad Serbia</sub> |
-| 107 | [Zeljko Hrcek](https://github.com/hzeljko) <sub>&#64;hzeljko</sub> | **137** | 3 | <sub>Belgrade, Serbia</sub> |
-| 108 | [Aleksandar Djordjevic](https://github.com/DeeJayElly) <sub>&#64;DeeJayElly</sub> | **136** | 91 | <sub>Belgrade, Serbia</sub> |
-| 109 | [Dušan D. Majkić](https://github.com/dmajkic) <sub>&#64;dmajkic</sub> | **136** | 30 | <sub>Belgrade</sub> |
-| 110 | [Mladen Jovanović](https://github.com/mladenjovanovic) <sub>&#64;mladenjovanovic</sub> | **134** | 16 | <sub>Belgrade, Serbia</sub> |
-| 111 | [Igor Dejanović](https://github.com/igordejanovic) <sub>&#64;igordejanovic</sub> | **133** | 56 | <sub>Novi Sad, Serbia</sub> |
-| 112 | [Marko Jocić](https://github.com/jocicmarko) <sub>&#64;jocicmarko</sub> | **133** | 2 | <sub>Novi Sad, Serbia</sub> |
+| 104 | [Goran Mekić](https://github.com/mekanix) <sub>&#64;mekanix</sub> | **140** | 230 | <sub>Europe, Serbia, Vojvodina, Novi…</sub> |
+| 105 | [Slobodan Mirić](https://github.com/slobodanmiric) <sub>&#64;slobodanmiric</sub> | **139** | 64 | <sub>Novi Sad Serbia</sub> |
+| 106 | [Zeljko Hrcek](https://github.com/hzeljko) <sub>&#64;hzeljko</sub> | **137** | 3 | <sub>Belgrade, Serbia</sub> |
+| 107 | [Aleksandar Djordjevic](https://github.com/DeeJayElly) <sub>&#64;DeeJayElly</sub> | **136** | 91 | <sub>Belgrade, Serbia</sub> |
+| 108 | [Dušan D. Majkić](https://github.com/dmajkic) <sub>&#64;dmajkic</sub> | **136** | 30 | <sub>Belgrade</sub> |
+| 109 | [Mladen Jovanović](https://github.com/mladenjovanovic) <sub>&#64;mladenjovanovic</sub> | **134** | 16 | <sub>Belgrade, Serbia</sub> |
+| 110 | [Igor Dejanović](https://github.com/igordejanovic) <sub>&#64;igordejanovic</sub> | **133** | 56 | <sub>Novi Sad, Serbia</sub> |
+| 111 | [Marko Jocić](https://github.com/jocicmarko) <sub>&#64;jocicmarko</sub> | **133** | 2 | <sub>Novi Sad, Serbia</sub> |
+| 112 | [Branko Vukmirovic](https://github.com/rastabrane) <sub>&#64;rastabrane</sub> | **132** | 281 | <sub>Beograd</sub> |
 | 113 | [Aleksandar Goševski](https://github.com/aleksandargosevski) <sub>&#64;aleksandargosevski</sub> | **131** | 32 | <sub>Belgrade, Serbia</sub> |
 | 114 | [Marko Njegomir](https://github.com/njmarko) <sub>&#64;njmarko</sub> | **130** | 45 | <sub>Novi Sad, Serbia</sub> |
 | 115 | [Leodanis Pozo Ramos](https://github.com/lpozo) <sub>&#64;lpozo</sub> | **130** | 11 | <sub>Belgrade, Serbia</sub> |
-| 116 | [KonH](https://github.com/KonH) <sub>&#64;KonH</sub> | **127** | 225 | <sub>Novi Sad, Serbia</sub> |
+| 116 | [KonH](https://github.com/KonH) <sub>&#64;KonH</sub> | **128** | 225 | <sub>Novi Sad, Serbia</sub> |
 | 117 | [Marko Tadic](https://github.com/tadija) <sub>&#64;tadija</sub> | **126** | 68 | <sub>Belgrade</sub> |
 | 118 | [Šeila Čalaković](https://github.com/seilacalakovic) <sub>&#64;seilacalakovic</sub> | **126** | 5 | <sub>Serbia</sub> |
 | 119 | [&#91;eureka&#64;nixos&#93;](https://github.com/eureka-cpu) <sub>&#64;eureka-cpu</sub> | **125** | 79 | <sub>/nix</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,463 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

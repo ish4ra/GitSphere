@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/CutWire-Studios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CutWire-Studios/Drift"><b>CutWire-Studios/Drift</b></a><br><sub>Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.</sub></td>
-<td align="right"><b>2,707</b></td>
-<td align="right">238</td>
+<td align="right"><b>2,722</b></td>
+<td align="right">239</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/xCuri0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xCuri0/ReBarUEFI"><b>xCuri0/ReBarUEFI</b></a><br><sub>Resizable BAR for (almost) any UEFI system</sub></td>
-<td align="right"><b>2,642</b></td>
+<td align="right"><b>2,646</b></td>
 <td align="right">134</td>
 <td>C</td>
 </tr>

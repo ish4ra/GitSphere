@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/aymanalhattami"><img src="https://avatars.githubusercontent.com/u/34315778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymanalhattami"><b>Ayman Alhattami</b></a><br><sub>&#64;aymanalhattami</sub></td>
 <td align="right"><b>132</b></td>
-<td align="right">133</td>
+<td align="right">134</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,703 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,702 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

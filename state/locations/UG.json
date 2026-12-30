@@ -6,9 +6,9 @@
 "terms": {"count":169,"fingerprint":"169:a9a09a29"},
 "termIndex": 43,
 "specIndex": 0,
-"active": {"term":"Kampala","kind":"users","queue":[{"metric":[12500001,25000000],"created":null,"cursor":null,"page":1},{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T22:26:13.674Z","stats":{"splits":3,"leaves":2,"pages":2}},
+"active": {"term":"Kampala","kind":"users","queue":[{"metric":[1562501,3125000],"created":null,"cursor":null,"page":1},{"metric":[0,1562500],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T22:26:13.674Z","stats":{"splits":6,"leaves":5,"pages":5}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":475,"pages":383,"accounts":11426},
+"stats": {"requests":481,"pages":386,"accounts":11426},
 "updatedAt": "2026-12-29T22:26:13.674Z"
 }

@@ -465,66 +465,66 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/raideal"><img src="https://avatars.githubusercontent.com/u/212832716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raideal"><b>rai</b></a><br><sub>&#64;raideal</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">1</td>
-<td><sub>aus</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/gotbannedfromptlol"><img src="https://avatars.githubusercontent.com/u/147128045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gotbannedfromptlol"><b>mori . chyou</b></a><br><sub>&#64;gotbannedfromptlol</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td><sub>aus</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/hpmouton"><img src="https://avatars.githubusercontent.com/u/61012928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hpmouton"><b>Hubert Mouton</b></a><br><sub>&#64;hpmouton</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">38</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/JasonMwenyo"><img src="https://avatars.githubusercontent.com/u/18548543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasonMwenyo"><b>Jason Mwenyo</b></a><br><sub>&#64;JasonMwenyo</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">37</td>
 <td><sub>Namibia, Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/carleii"><img src="https://avatars.githubusercontent.com/u/95277732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carleii"><b>Carleii dev</b></a><br><sub>&#64;carleii</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">23</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/rhapsodic-numrod"><img src="https://avatars.githubusercontent.com/u/48629623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhapsodic-numrod"><b>Profiliu</b></a><br><sub>&#64;rhapsodic-numrod</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">10</td>
 <td><sub>Windhoek Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/karelPeter"><img src="https://avatars.githubusercontent.com/u/113557272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karelPeter"><b>Ndumba Karel. P</b></a><br><sub>&#64;karelPeter</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">7</td>
 <td><sub>Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Pride2705"><img src="https://avatars.githubusercontent.com/u/85246481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pride2705"><b>Pride Simbotwe</b></a><br><sub>&#64;Pride2705</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td><sub>Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/mariwidecode"><img src="https://avatars.githubusercontent.com/u/324843781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariwidecode"><b>Mario Hainana</b></a><br><sub>&#64;mariwidecode</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td><sub>Windhoek Namibia (Khomas)</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/raideal"><img src="https://avatars.githubusercontent.com/u/212832716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raideal"><b>rai</b></a><br><sub>&#64;raideal</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">1</td>
+<td><sub>aus</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Windhoek | 444 | ████████ | #2 <a href="https://github.com/Justin-sketch">&#64;Justin-sketch</a> |
 | Aus | 81 | █▌ | #3 <a href="https://github.com/longsizhuo">&#64;longsizhuo</a> |
-| Windhoek Namibia | 30 | ▌ | #69 <a href="https://github.com/rhapsodic-numrod">&#64;rhapsodic-numrod</a> |
+| Windhoek Namibia | 30 | ▌ | #68 <a href="https://github.com/rhapsodic-numrod">&#64;rhapsodic-numrod</a> |
 | Walvis Bay | 15 | ▎ | #5 <a href="https://github.com/Lucas-Erkana">&#64;Lucas-Erkana</a> |
 | Swakopmund | 12 | ▎ | #42 <a href="https://github.com/rolandihms">&#64;rolandihms</a> |
 | Ongwediva | 7 | ▏ | #499 <a href="https://github.com/D0MINVS98">&#64;D0MINVS98</a> |

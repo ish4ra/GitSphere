@@ -633,31 +633,31 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/Komail-Ahmadi25"><img src="https://avatars.githubusercontent.com/u/216630952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Komail-Ahmadi25"><b>Komail</b></a><br><sub>&#64;Komail-Ahmadi25</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">35</td>
-<td><sub>Ghazni Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/banosarwari8928"><img src="https://avatars.githubusercontent.com/u/244779870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banosarwari8928"><b>Mahjabin Sarwari</b></a><br><sub>&#64;banosarwari8928</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">29</td>
 <td><sub>Jaghori,Ghazni,Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/abdulatifhalm-pixel"><img src="https://avatars.githubusercontent.com/u/227113565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulatifhalm-pixel"><b>Latif.Halim</b></a><br><sub>&#64;abdulatifhalm-pixel</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">9</td>
 <td><sub>Kabul Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/kingmammad"><img src="https://avatars.githubusercontent.com/u/62317202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingmammad"><b>Mohammad</b></a><br><sub>&#64;kingmammad</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">37</td>
 <td><sub>Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/Komail-Ahmadi25"><img src="https://avatars.githubusercontent.com/u/216630952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Komail-Ahmadi25"><b>Komail</b></a><br><sub>&#64;Komail-Ahmadi25</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">35</td>
+<td><sub>Ghazni Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -1673,7 +1673,7 @@
 | Herat-Afghanistan | 15 | ▍ | #59 <a href="https://github.com/adela-ahmadi">&#64;adela-ahmadi</a> |
 | Kandahar | 15 | ▍ | #260 <a href="https://github.com/SoHailaNekHat">&#64;SoHailaNekHat</a> |
 | Kabul - Afghanistan | 9 | ▎ | #250 <a href="https://github.com/bizhan01">&#64;bizhan01</a> |
-| Ghazni Afghanistan | 6 | ▏ | #88 <a href="https://github.com/Komail-Ahmadi25">&#64;Komail-Ahmadi25</a> |
+| Ghazni Afghanistan | 6 | ▏ | #91 <a href="https://github.com/Komail-Ahmadi25">&#64;Komail-Ahmadi25</a> |
 | Ghazni | 6 | ▏ | #140 <a href="https://github.com/nazisharifi2025">&#64;nazisharifi2025</a> |
 | Kabul-Afghanistan | 5 | ▏ | #5 <a href="https://github.com/SanaTameem">&#64;SanaTameem</a> |
 | Khost | 5 | ▏ | #33 <a href="https://github.com/Hussain-hamim">&#64;Hussain-hamim</a> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,067 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 114 of 171 in round 1.
+- Organizations are excluded. 2,062 attributed developers are tracked; the cutoff is 3 followers.
+- **Location discovery:** term 117 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

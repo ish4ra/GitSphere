@@ -33,14 +33,14 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp"><b>FouadRaheb/Watusi-for-WhatsApp</b></a><br><sub>Your all-in-one tweak for WhatsApp Messenger!</sub></td>
 <td align="right"><b>2,052</b></td>
-<td align="right">188</td>
+<td align="right">190</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/shahednasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahednasser/awesome-resources"><b>shahednasser/awesome-resources</b></a><br><sub>:sunglasses: List of helpful resources added by the community for the community!</sub></td>
-<td align="right"><b>1,976</b></td>
-<td align="right">617</td>
+<td align="right"><b>1,977</b></td>
+<td align="right">618</td>
 <td>HTML</td>
 </tr>
 <tr>

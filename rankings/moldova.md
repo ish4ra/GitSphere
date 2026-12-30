@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/msgpack"><b>vmihailenco/msgpack</b></a><br><sub>msgpack.org&#91;Go&#93; MessagePack encoding for Golang</sub></td>
-<td align="right"><b>2,674</b></td>
+<td align="right"><b>2,675</b></td>
 <td align="right">270</td>
 <td>Go</td>
 </tr>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/griddycode"><b>face-hh/griddycode</b></a><br><sub>A code editor made with Godot. Code has never been more lit!</sub></td>
-<td align="right"><b>2,217</b></td>
+<td align="right"><b>2,219</b></td>
 <td align="right">133</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/webx"><b>face-hh/webx</b></a> <sub>archived</sub><br><sub>An alternative for the World Wide Web - browse websites such as buss://yippie.rizz made in HTML, CSS and Lua. Custom we…</sub></td>
-<td align="right"><b>1,919</b></td>
+<td align="right"><b>1,918</b></td>
 <td align="right">146</td>
 <td>Rust</td>
 </tr>

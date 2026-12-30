@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/x4nth055.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x4nth055/pythoncode-tutorials"><b>x4nth055/pythoncode-tutorials</b></a><br><sub>The Python Code Tutorials</sub></td>
-<td align="right"><b>3,005</b></td>
+<td align="right"><b>3,003</b></td>
 <td align="right">1,969</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -40,13 +40,13 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/Younesfdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Younesfdj/gitfut"><b>Younesfdj/gitfut</b></a><br><sub>Your GitHub stats, turned into a World-Cup-style player card</sub></td>
 <td align="right"><b>2,696</b></td>
-<td align="right">146</td>
+<td align="right">148</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sabri-zaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sabri-zaki/EasY_HaCk"><b>sabri-zaki/EasY&#95;HaCk</b></a><br><sub>Hack the World using Termux</sub></td>
-<td align="right"><b>2,566</b></td>
+<td align="right"><b>2,568</b></td>
 <td align="right">263</td>
 <td>Python</td>
 </tr>

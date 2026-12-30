@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 919</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,15 +60,15 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/source-engine"><b>nillerusr/source-engine</b></a><br><sub>Modified source engine (2017) developed by valve and leaked in 2020. Not for commercial purporses</sub></td>
-<td align="right"><b>2,374</b></td>
-<td align="right">470</td>
+<td align="right"><b>2,379</b></td>
+<td align="right">475</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/zhiburt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiburt/tabled"><b>zhiburt/tabled</b></a><br><sub>An easy to use library for pretty print tables of Rust structs and enums.</sub></td>
-<td align="right"><b>2,373</b></td>
-<td align="right">122</td>
+<td align="right"><b>2,372</b></td>
+<td align="right">123</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/staniel359.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staniel359/muffon"><b>staniel359/muffon</b></a><br><sub>Advanced multi-source music streaming + discovery client for desktop. Free, clean, no login, no ads.</sub></td>
-<td align="right"><b>2,281</b></td>
-<td align="right">88</td>
+<td align="right"><b>2,282</b></td>
+<td align="right">89</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -772,7 +772,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 156 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
-- **Location discovery:** term 17 of 159 in round 1.
+- **Location discovery:** term 19 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

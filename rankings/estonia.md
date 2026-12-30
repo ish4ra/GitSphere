@@ -116,15 +116,15 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/aerokube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aerokube/selenoid"><b>aerokube/selenoid</b></a> <sub>archived</sub><br><sub>Selenium Hub successor running browsers within containers. Scalable, immutable, self hosted Selenium-Grid on any platfo…</sub></td>
-<td align="right"><b>2,650</b></td>
+<td align="right"><b>2,651</b></td>
 <td align="right">365</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/erengy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erengy/taiga"><b>erengy/taiga</b></a><br><sub>A lightweight anime tracker for Windows</sub></td>
-<td align="right"><b>2,351</b></td>
-<td align="right">268</td>
+<td align="right"><b>2,352</b></td>
+<td align="right">270</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/emailengine"><b>postalsys/emailengine</b></a><br><sub>Headless email client</sub></td>
+<td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/emailengine"><b>postalsys/emailengine</b></a><br><sub>Self-hosted API for the email, calendars and contacts in Gmail, Microsoft 365 and IMAP accounts</sub></td>
 <td align="right"><b>2,264</b></td>
 <td align="right">229</td>
 <td>JavaScript</td>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/rebing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebing/graphql-laravel"><b>rebing/graphql-laravel</b></a><br><sub>Laravel wrapper for Facebook&#39;s GraphQL</sub></td>
-<td align="right"><b>2,222</b></td>
+<td align="right"><b>2,223</b></td>
 <td align="right">270</td>
 <td>PHP</td>
 </tr>
@@ -159,14 +159,14 @@
 <td align="right">20</td>
 <td><img src="https://github.com/namespace-ee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namespace-ee/react-calendar-timeline"><b>namespace-ee/react-calendar-timeline</b></a><br><sub>A modern and responsive react timeline component.</sub></td>
 <td align="right"><b>2,166</b></td>
-<td align="right">671</td>
+<td align="right">670</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/LumePart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumePart/Explo"><b>LumePart/Explo</b></a><br><sub>Spotify&#39;s &quot;Discover Weekly&quot; for self-hosted music systems</sub></td>
-<td align="right"><b>2,139</b></td>
-<td align="right">61</td>
+<td align="right"><b>2,143</b></td>
+<td align="right">62</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/carlrobertoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlrobertoh/ProxyAI"><b>carlrobertoh/ProxyAI</b></a><br><sub>The leading open-source AI copilot for JetBrains. Connect to any model in any environment, and customize your coding ex…</sub></td>
 <td align="right"><b>1,940</b></td>
-<td align="right">404</td>
+<td align="right">405</td>
 <td>Kotlin</td>
 </tr>
 <tr>

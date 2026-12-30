@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/xe-nvdk"><img src="https://avatars.githubusercontent.com/u/64545348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xe-nvdk"><b>Ignacio Van Droogenbroeck</b></a><br><sub>&#64;xe-nvdk · 88 followers</sub></td>
+<td><a href="https://github.com/xe-nvdk"><img src="https://avatars.githubusercontent.com/u/64545348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xe-nvdk"><b>Ignacio Van Droogenbroeck</b></a><br><sub>&#64;xe-nvdk · 89 followers</sub></td>
 <td align="right"><b>4,507</b></td>
 <td align="right">1,846</td>
 <td align="right">1,479</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/lapc506"><img src="https://avatars.githubusercontent.com/u/6913652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lapc506"><b>Andrés Peña</b></a><br><sub>&#64;lapc506 · 26 followers</sub></td>
+<td><a href="https://github.com/lapc506"><img src="https://avatars.githubusercontent.com/u/6913652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lapc506"><b>Andrés Peña</b></a><br><sub>&#64;lapc506 · 28 followers</sub></td>
 <td align="right"><b>3,767</b></td>
 <td align="right">2,971</td>
 <td align="right">558</td>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/ErickOF"><img src="https://avatars.githubusercontent.com/u/22231306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickOF"><b>Erick Andrés Obregón Fonseca</b></a><br><sub>&#64;ErickOF · 65 followers</sub></td>
+<td><a href="https://github.com/ErickOF"><img src="https://avatars.githubusercontent.com/u/22231306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickOF"><b>Erick Andrés Obregón Fonseca</b></a><br><sub>&#64;ErickOF · 64 followers</sub></td>
 <td align="right"><b>949</b></td>
 <td align="right">847</td>
 <td align="right">55</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/JoelVR17"><img src="https://avatars.githubusercontent.com/u/93002899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoelVR17"><b>Joel Vargas</b></a><br><sub>&#64;JoelVR17 · 60 followers</sub></td>
+<td><a href="https://github.com/JoelVR17"><img src="https://avatars.githubusercontent.com/u/93002899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoelVR17"><b>Joel Vargas</b></a><br><sub>&#64;JoelVR17 · 61 followers</sub></td>
 <td align="right"><b>833</b></td>
 <td align="right">726</td>
 <td align="right">42</td>
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,306 of 2,367 discovered developers (1,061 awaiting measurement).
+- **Measured:** 1,308 of 2,393 discovered developers (1,085 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 12 of 58 in round 1.
+- **Location discovery:** term 13 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

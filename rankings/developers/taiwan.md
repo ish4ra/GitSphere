@@ -841,7 +841,7 @@
 | 207 | [Still / Azaka](https://github.com/Still34) <sub>&#64;Still34</sub> | **295** | 94 | <sub>Taiwan</sub> |
 | 208 | [簡煒航 (Weihang Jian)](https://github.com/tonytonyjan) <sub>&#64;tonytonyjan</sub> | **293** | 193 | <sub>Taiwan</sub> |
 | 209 | [Hzllaga](https://github.com/Hzllaga) <sub>&#64;Hzllaga</sub> | **292** | 36 | <sub>Taiwan</sub> |
-| 210 | [Pionxzh](https://github.com/pionxzh) <sub>&#64;pionxzh</sub> | **290** | 63 | <sub>Taiwan</sub> |
+| 210 | [Pionxzh](https://github.com/pionxzh) <sub>&#64;pionxzh</sub> | **291** | 63 | <sub>Taiwan</sub> |
 | 211 | [leng leng](https://github.com/lltx) <sub>&#64;lltx</sub> | **289** | 141 | <sub>Taiwan</sub> |
 | 212 | [hlb](https://github.com/hlb) <sub>&#64;hlb</sub> | **289** | 22 | <sub>Taiwan</sub> |
 | 213 | [CeShine Lee](https://github.com/ceshine) <sub>&#64;ceshine</sub> | **288** | 190 | <sub>Taiwan</sub> |
@@ -1136,10 +1136,10 @@
 | 494 | [Yung-Yu Chen](https://github.com/yungyuc) <sub>&#64;yungyuc</sub> | **140** | 53 | <sub>Hsinchu, Taiwan</sub> |
 | 495 | [Jason Chung](https://github.com/shiningjason) <sub>&#64;shiningjason</sub> | **140** | 39 | <sub>Taiwan</sub> |
 | 496 | [Jimmy Hung](https://github.com/hungys) <sub>&#64;hungys</sub> | **140** | 23 | <sub>Taipei, Taiwan</sub> |
-| 497 | [Tai-Jiun Fang](https://github.com/taylrj) <sub>&#64;taylrj</sub> | **139** | 79 | <sub>taipei, Taiwan</sub> |
-| 498 | [Koying Chen](https://github.com/Koyingtw) <sub>&#64;Koyingtw</sub> | **139** | 45 | <sub>Hsinchu</sub> |
-| 499 | [David Wu](https://github.com/wuman) <sub>&#64;wuman</sub> | **138** | 111 | <sub>Taipei, Taiwan</sub> |
-| 500 | [Proladon](https://github.com/Proladon) <sub>&#64;Proladon</sub> | **138** | 55 | <sub>Taiwan</sub> |
+| 497 | [Koying Chen](https://github.com/Koyingtw) <sub>&#64;Koyingtw</sub> | **139** | 45 | <sub>Hsinchu</sub> |
+| 498 | [David Wu](https://github.com/wuman) <sub>&#64;wuman</sub> | **138** | 111 | <sub>Taipei, Taiwan</sub> |
+| 499 | [Proladon](https://github.com/Proladon) <sub>&#64;Proladon</sub> | **138** | 55 | <sub>Taiwan</sub> |
+| 500 | [張銀展](https://github.com/yinchang0626) <sub>&#64;yinchang0626</sub> | **138** | 18 | <sub>Taiwan</sub> |
 
 </details>
 
@@ -1148,21 +1148,21 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [張銀展](https://github.com/yinchang0626) <sub>&#64;yinchang0626</sub> | **138** | 18 | <sub>Taiwan</sub> |
-| 502 | [明睿MINGRUI](https://github.com/Rui-gamblingaddict) <sub>&#64;Rui-gamblingaddict</sub> | **137** | 0 | <sub>Taiwan</sub> |
-| 503 | [洪浩倫](https://github.com/github-world192) <sub>&#64;github-world192</sub> | **136** | 505 | <sub>Taiwan</sub> |
-| 504 | [Yuan-Kui Lee](https://github.com/djosix) <sub>&#64;djosix</sub> | **136** | 41 | <sub>Taiwan</sub> |
-| 505 | [T.U. Lin](https://github.com/Xanonymous-GitHub) <sub>&#64;Xanonymous-GitHub</sub> | **135** | 224 | <sub>Taiwan</sub> |
-| 506 | [milkmidi](https://github.com/milkmidi) <sub>&#64;milkmidi</sub> | **135** | 83 | <sub>Taiwan</sub> |
-| 507 | [Taroballz](https://github.com/TaroballzChen) <sub>&#64;TaroballzChen</sub> | **135** | 75 | <sub>Taiwan</sub> |
-| 508 | [Lin, Yong Xiang](https://github.com/r888800009) <sub>&#64;r888800009</sub> | **134** | 154 | <sub>Taiwan</sub> |
+| 501 | [明睿MINGRUI](https://github.com/Rui-gamblingaddict) <sub>&#64;Rui-gamblingaddict</sub> | **137** | 0 | <sub>Taiwan</sub> |
+| 502 | [洪浩倫](https://github.com/github-world192) <sub>&#64;github-world192</sub> | **136** | 505 | <sub>Taiwan</sub> |
+| 503 | [Yuan-Kui Lee](https://github.com/djosix) <sub>&#64;djosix</sub> | **136** | 41 | <sub>Taiwan</sub> |
+| 504 | [T.U. Lin](https://github.com/Xanonymous-GitHub) <sub>&#64;Xanonymous-GitHub</sub> | **135** | 224 | <sub>Taiwan</sub> |
+| 505 | [milkmidi](https://github.com/milkmidi) <sub>&#64;milkmidi</sub> | **135** | 83 | <sub>Taiwan</sub> |
+| 506 | [Taroballz](https://github.com/TaroballzChen) <sub>&#64;TaroballzChen</sub> | **135** | 75 | <sub>Taiwan</sub> |
+| 507 | [Lin, Yong Xiang](https://github.com/r888800009) <sub>&#64;r888800009</sub> | **134** | 154 | <sub>Taiwan</sub> |
+| 508 | [Tai-Jiun Fang](https://github.com/taylrj) <sub>&#64;taylrj</sub> | **134** | 79 | <sub>taipei, Taiwan</sub> |
 | 509 | [Naetw](https://github.com/Naetw) <sub>&#64;Naetw</sub> | **134** | 24 | <sub>Hsinchu/Taiwan</sub> |
 | 510 | [DottedSign (eSignature)](https://github.com/DottedSign) <sub>&#64;DottedSign</sub> | **134** | 0 | <sub>Taiwan</sub> |
 | 511 | [Davy](https://github.com/davy-tw) <sub>&#64;davy-tw</sub> | **133** | 159 | <sub>Taiwan, Taipei</sub> |
 | 512 | [Bruce Chen](https://github.com/kkbruce) <sub>&#64;kkbruce</sub> | **133** | 105 | <sub>Taiwan</sub> |
 | 513 | [Mon](https://github.com/mon-jai) <sub>&#64;mon-jai</sub> | **133** | 61 | <sub>Taiwan</sub> |
 | 514 | [Lee](https://github.com/jessy1092) <sub>&#64;jessy1092</sub> | **132** | 112 | <sub>Taipei, Taiwan</sub> |
-| 515 | [Ai-Lin Liou](https://github.com/alincode) <sub>&#64;alincode</sub> | **131** | 160 | <sub>Taiwan</sub> |
+| 515 | [Ai-Lin Liou](https://github.com/alincode) <sub>&#64;alincode</sub> | **131** | 158 | <sub>Taiwan</sub> |
 | 516 | [eight](https://github.com/eight04) <sub>&#64;eight04</sub> | **130** | 226 | <sub>Taiwan</sub> |
 | 517 | [Po-Ying Chen](https://github.com/poying) <sub>&#64;poying</sub> | **130** | 44 | <sub>Taipei, Taiwan</sub> |
 | 518 | [ChangZhuo Chen (陳昌倬)](https://github.com/czchen) <sub>&#64;czchen</sub> | **130** | 31 | <sub>Taipei</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

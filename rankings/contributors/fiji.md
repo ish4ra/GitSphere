@@ -983,12 +983,12 @@
 | 147 | [kite](https://github.com/zhustya) <sub>&#64;zhustya</sub> | **11** | 0 | 0 | 0 | 1 |
 | 148 | [LitaoLi](https://github.com/lilitao0517) <sub>&#64;lilitao0517</sub> | **10** | 9 | 0 | 0 | 0 |
 | 149 | [Shiva Prakash](https://github.com/shivneel-prakash) <sub>&#64;shivneel-prakash</sub> | **10** | 9 | 0 | 0 | 1 |
-| 150 | [lvhongjie](https://github.com/2602lim) <sub>&#64;2602lim</sub> | **10** | 6 | 0 | 0 | 0 |
-| 151 | [宿愿Cc](https://github.com/coderlfm) <sub>&#64;coderlfm</sub> | **10** | 4 | 0 | 0 | 3 |
-| 152 | [Lueilyang Group](https://github.com/1457001913) <sub>&#64;1457001913</sub> | **10** | 0 | 0 | 0 | 0 |
-| 153 | [Pranav Kumar](https://github.com/PranavKumar590) <sub>&#64;PranavKumar590</sub> | **9** | 9 | 0 | 0 | 0 |
-| 154 | [Mizuki Cheese](https://github.com/nanamitk) <sub>&#64;nanamitk</sub> | **9** | 8 | 0 | 0 | 0 |
-| 155 | [Akrish](https://github.com/Akrish-io) <sub>&#64;Akrish-io</sub> | **9** | 6 | 3 | 0 | 0 |
+| 150 | [宿愿Cc](https://github.com/coderlfm) <sub>&#64;coderlfm</sub> | **10** | 4 | 0 | 0 | 3 |
+| 151 | [Lueilyang Group](https://github.com/1457001913) <sub>&#64;1457001913</sub> | **10** | 0 | 0 | 0 | 0 |
+| 152 | [Pranav Kumar](https://github.com/PranavKumar590) <sub>&#64;PranavKumar590</sub> | **9** | 9 | 0 | 0 | 0 |
+| 153 | [Mizuki Cheese](https://github.com/nanamitk) <sub>&#64;nanamitk</sub> | **9** | 8 | 0 | 0 | 0 |
+| 154 | [Akrish](https://github.com/Akrish-io) <sub>&#64;Akrish-io</sub> | **9** | 6 | 3 | 0 | 0 |
+| 155 | [lvhongjie](https://github.com/2602lim) <sub>&#64;2602lim</sub> | **9** | 6 | 0 | 0 | 0 |
 | 156 | [WangHan](https://github.com/WangHan0912) <sub>&#64;WangHan0912</sub> | **9** | 4 | 1 | 0 | 0 |
 | 157 | [thom mark](https://github.com/codesky1991) <sub>&#64;codesky1991</sub> | **9** | 4 | 0 | 0 | 0 |
 | 158 | [Sword Lee](https://github.com/sword8023) <sub>&#64;sword8023</sub> | **9** | 4 | 0 | 0 | 4 |

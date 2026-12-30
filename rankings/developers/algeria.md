@@ -749,18 +749,18 @@
 | 115 | [Abdallah Mehiz](https://github.com/abdallahmehiz) <sub>&#64;abdallahmehiz</sub> | **139** | 29 | <sub>Algeria</sub> |
 | 116 | [Amine Khelifi](https://github.com/emilywrightdev) <sub>&#64;emilywrightdev</sub> | **139** | 16 | <sub>Algiers, Algeria</sub> |
 | 117 | [Ayman Nedjmeddine](https://github.com/IOAyman) <sub>&#64;IOAyman</sub> | **137** | 118 | <sub>Algeria</sub> |
-| 118 | [Sim sim](https://github.com/simsim-ai-2026) <sub>&#64;simsim-ai-2026</sub> | **137** | 26 | <sub>algeria</sub> |
-| 119 | [Boucenna Chiraz](https://github.com/Chiraz-hub) <sub>&#64;Chiraz-hub</sub> | **137** | 13 | <sub>Alger, Algeria</sub> |
-| 120 | [👩💻](https://github.com/nour060) <sub>&#64;nour060</sub> | **137** | 5 | <sub>Bejaia - Algeria</sub> |
-| 121 | [Ray Den](https://github.com/abdorayden) <sub>&#64;abdorayden</sub> | **135** | 45 | <sub>Algeria/Oran</sub> |
-| 122 | [Zineb Yousfi](https://github.com/Zineb-Yousfi) <sub>&#64;Zineb-Yousfi</sub> | **135** | 5 | <sub>Algeria</sub> |
-| 123 | [Haitham Aouati](https://github.com/haithamaouati) <sub>&#64;haithamaouati</sub> | **134** | 41 | <sub>Algeria</sub> |
-| 124 | [Mokrane Abdelmalek](https://github.com/m0kr4n3) <sub>&#64;m0kr4n3</sub> | **134** | 33 | <sub>algiers, Algeria</sub> |
-| 125 | [Mohamed Benabdelghani](https://github.com/MOHAMEDB999) <sub>&#64;MOHAMEDB999</sub> | **134** | 14 | <sub>Bab Ezzouar, Algiers 🇩🇿</sub> |
-| 126 | [Mohamed Abdelhakim Hacine](https://github.com/mohamed00736) <sub>&#64;mohamed00736</sub> | **131** | 84 | <sub>Algiers</sub> |
-| 127 | [Mohamed Amine Griche](https://github.com/AM-77) <sub>&#64;AM-77</sub> | **131** | 24 | <sub>Algiers</sub> |
-| 128 | [Lylia Nezli](https://github.com/nezlicodes) <sub>&#64;nezlicodes</sub> | **130** | 49 | <sub>Algiers, Algeria</sub> |
-| 129 | [Oussama Bouchikhi](https://github.com/oussamabouchikhi) <sub>&#64;oussamabouchikhi</sub> | **129** | 79 | <sub>Oran, Algeria</sub> |
+| 118 | [Boucenna Chiraz](https://github.com/Chiraz-hub) <sub>&#64;Chiraz-hub</sub> | **137** | 13 | <sub>Alger, Algeria</sub> |
+| 119 | [Ray Den](https://github.com/abdorayden) <sub>&#64;abdorayden</sub> | **135** | 45 | <sub>Algeria/Oran</sub> |
+| 120 | [Zineb Yousfi](https://github.com/Zineb-Yousfi) <sub>&#64;Zineb-Yousfi</sub> | **135** | 5 | <sub>Algeria</sub> |
+| 121 | [Haitham Aouati](https://github.com/haithamaouati) <sub>&#64;haithamaouati</sub> | **134** | 41 | <sub>Algeria</sub> |
+| 122 | [Mokrane Abdelmalek](https://github.com/m0kr4n3) <sub>&#64;m0kr4n3</sub> | **134** | 33 | <sub>algiers, Algeria</sub> |
+| 123 | [Mohamed Benabdelghani](https://github.com/MOHAMEDB999) <sub>&#64;MOHAMEDB999</sub> | **134** | 14 | <sub>Bab Ezzouar, Algiers 🇩🇿</sub> |
+| 124 | [👩💻](https://github.com/nour060) <sub>&#64;nour060</sub> | **132** | 5 | <sub>Bejaia - Algeria</sub> |
+| 125 | [Mohamed Amine Griche](https://github.com/AM-77) <sub>&#64;AM-77</sub> | **131** | 24 | <sub>Algiers</sub> |
+| 126 | [Lylia Nezli](https://github.com/nezlicodes) <sub>&#64;nezlicodes</sub> | **130** | 49 | <sub>Algiers, Algeria</sub> |
+| 127 | [Oussama Bouchikhi](https://github.com/oussamabouchikhi) <sub>&#64;oussamabouchikhi</sub> | **129** | 79 | <sub>Oran, Algeria</sub> |
+| 128 | [Sim sim](https://github.com/simsim-ai-2026) <sub>&#64;simsim-ai-2026</sub> | **129** | 26 | <sub>algeria</sub> |
+| 129 | [Mohamed Abdelhakim Hacine](https://github.com/mohamed00736) <sub>&#64;mohamed00736</sub> | **127** | 84 | <sub>Algiers</sub> |
 | 130 | [🎀 sɪʟᴠᴇʀ ᴛᴇᴀʀs 💌](https://github.com/SW3ETRELIGI0N) <sub>&#64;SW3ETRELIGI0N</sub> | **127** | 0 | <sub>♢ Safe serv. Near or below BSD…</sub> |
 | 131 | [Abdennacer](https://github.com/Abdennacerbld) <sub>&#64;Abdennacerbld</sub> | **124** | 7 | <sub>Algerie</sub> |
 | 132 | [mouadh bali](https://github.com/balimou) <sub>&#64;balimou</sub> | **123** | 7 | <sub>EL OUED, Algeria</sub> |
@@ -825,8 +825,8 @@
 | 191 | [MAAZIZ Adel Ayoub](https://github.com/Adel-Ayoub) <sub>&#64;Adel-Ayoub</sub> | **90** | 71 | <sub>Algeria</sub> |
 | 192 | [Moumen WiFi](https://github.com/Moumene) <sub>&#64;Moumene</sub> | **90** | 43 | <sub>Algeria</sub> |
 | 193 | [Mohamed Qamar Eddine Bakhouche](https://github.com/qamro) <sub>&#64;qamro</sub> | **90** | 42 | <sub>Algiers, Algeria</sub> |
-| 194 | [rahim](https://github.com/rx7iiim) <sub>&#64;rx7iiim</sub> | **90** | 29 | <sub>Algeria Batna</sub> |
-| 195 | [Abdelghafour Roumi](https://github.com/AbdouRoumi) <sub>&#64;AbdouRoumi</sub> | **89** | 36 | <sub>Khenchela , Algeria</sub> |
+| 194 | [Abdelghafour Roumi](https://github.com/AbdouRoumi) <sub>&#64;AbdouRoumi</sub> | **89** | 36 | <sub>Khenchela , Algeria</sub> |
+| 195 | [rahim](https://github.com/rx7iiim) <sub>&#64;rx7iiim</sub> | **89** | 30 | <sub>Algeria Batna</sub> |
 | 196 | [Boussebha Wassim](https://github.com/wassim31) <sub>&#64;wassim31</sub> | **89** | 29 | <sub>Oran, Algeria</sub> |
 | 197 | [مهدي شينون (Mehdi Chinoune)](https://github.com/MehdiChinoune) <sub>&#64;MehdiChinoune</sub> | **88** | 17 | <sub>Setif, Algeria</sub> |
 | 198 | [BENDJELLOUL&#95;Anes](https://github.com/anes-bendjelloul) <sub>&#64;anes-bendjelloul</sub> | **88** | 5 | <sub>El Harrach, Algiers, Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 19 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 19 followers.
 - **Location discovery:** term 18 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

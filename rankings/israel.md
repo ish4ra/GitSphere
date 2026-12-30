@@ -368,22 +368,22 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/awesome-nodejs-security"><b>lirantal/awesome-nodejs-security</b></a><br><sub>Awesome Node.js Security resources</sub></td>
-<td align="right"><b>3,071</b></td>
-<td align="right">352</td>
+<td align="right"><b>3,073</b></td>
+<td align="right">356</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/tomerfiliba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomerfiliba/plumbum"><b>tomerfiliba/plumbum</b></a><br><sub>Plumbum: Shell Combinators</sub></td>
-<td align="right"><b>3,067</b></td>
-<td align="right">223</td>
+<td align="right"><b>3,070</b></td>
+<td align="right">225</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/sagiegurari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sagiegurari/cargo-make"><b>sagiegurari/cargo-make</b></a><br><sub>Rust task runner and build tool.</sub></td>
-<td align="right"><b>2,970</b></td>
-<td align="right">149</td>
+<td align="right"><b>2,969</b></td>
+<td align="right">151</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -395,37 +395,37 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/assafdori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assafdori/bypass-mdm"><b>assafdori/bypass-mdm</b></a><br><sub>Bypass MDM Setup for MacOS, up to MacOS Golden Gate.</sub></td>
+<td align="right"><b>2,800</b></td>
+<td align="right">641</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/jondot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondot/react-flight"><b>jondot/react-flight</b></a><br><sub>The best way to build animation compositions for React.</sub></td>
 <td align="right"><b>2,798</b></td>
 <td align="right">69</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
-<td><img src="https://github.com/assafdori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assafdori/bypass-mdm"><b>assafdori/bypass-mdm</b></a><br><sub>Bypass MDM Setup for MacOS, up to MacOS Golden Gate.</sub></td>
-<td align="right"><b>2,784</b></td>
-<td align="right">639</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">56</td>
 <td><img src="https://github.com/liiight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liiight/notifiers"><b>liiight/notifiers</b></a><br><sub>The easy way to send notifications</sub></td>
 <td align="right"><b>2,737</b></td>
-<td align="right">116</td>
+<td align="right">117</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/kuchin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kuchin/awesome-ceo"><b>kuchin/awesome-ceo</b></a><br><sub>A curated and opinionated list of resources for startup founders and leaders of high-growth companies</sub></td>
-<td align="right"><b>2,701</b></td>
-<td align="right">302</td>
+<td align="right"><b>2,712</b></td>
+<td align="right">303</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/oxsecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oxsecurity/megalinter"><b>oxsecurity/megalinter</b></a><br><sub>🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling mistakes and secur…</sub></td>
-<td align="right"><b>2,685</b></td>
-<td align="right">336</td>
+<td align="right"><b>2,697</b></td>
+<td align="right">347</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -445,43 +445,43 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/tebeka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tebeka/selenium"><b>tebeka/selenium</b></a><br><sub>Selenium/Webdriver client for Go</sub></td>
-<td align="right"><b>2,654</b></td>
+<td align="right"><b>2,653</b></td>
 <td align="right">421</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/LTX-Desktop"><b>Lightricks/LTX-Desktop</b></a><br><sub>An open-source desktop app for generating videos with LTX models</sub></td>
-<td align="right"><b>2,584</b></td>
-<td align="right">496</td>
+<td align="right"><b>2,605</b></td>
+<td align="right">500</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/nirsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nirsky/react-native-size-matters"><b>nirsky/react-native-size-matters</b></a><br><sub>A lightweight, zero-dependencies, React-Native utility belt for scaling the size of your apps UI across different sized…</sub></td>
-<td align="right"><b>2,517</b></td>
+<td align="right"><b>2,516</b></td>
 <td align="right">153</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/sk3pp3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sk3pp3r/cheat-sheet-pdf"><b>sk3pp3r/cheat-sheet-pdf</b></a><br><sub>📜 A Cheat-Sheet Collection from the WWW</sub></td>
-<td align="right"><b>2,466</b></td>
-<td align="right">769</td>
+<td align="right"><b>2,467</b></td>
+<td align="right">767</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/elai950.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elai950/AlertToast"><b>elai950/AlertToast</b></a><br><sub>Create Apple-like alerts &amp; toasts using SwiftUI</sub></td>
-<td align="right"><b>2,444</b></td>
-<td align="right">224</td>
+<td align="right"><b>2,443</b></td>
+<td align="right">225</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/eranif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eranif/codelite"><b>eranif/codelite</b></a><br><sub>A multi purpose IDE specialized in C/C++/Rust/Python/PHP and Node.js. Written in C++</sub></td>
-<td align="right"><b>2,430</b></td>
-<td align="right">494</td>
+<td align="right"><b>2,431</b></td>
+<td align="right">493</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -494,28 +494,28 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/jsverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsverse/transloco"><b>jsverse/transloco</b></a><br><sub>🚀 😍 The internationalization (i18n) library for Angular</sub></td>
-<td align="right"><b>2,289</b></td>
-<td align="right">236</td>
+<td align="right"><b>2,290</b></td>
+<td align="right">237</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/LIJI32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LIJI32/SameBoy"><b>LIJI32/SameBoy</b></a><br><sub>Game Boy and Game Boy Color emulator written in C</sub></td>
-<td align="right"><b>2,271</b></td>
-<td align="right">308</td>
+<td align="right"><b>2,272</b></td>
+<td align="right">309</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/wusimpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wusimpl/AntigravityQuotaWatcher"><b>wusimpl/AntigravityQuotaWatcher</b></a><br><sub>Google Antigravity AI模型配额监控插件 (Antigravity AI Model Quota Watching)</sub></td>
-<td align="right"><b>2,271</b></td>
+<td align="right"><b>2,269</b></td>
 <td align="right">108</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/adirh3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adirh3/Fluent-Search"><b>adirh3/Fluent-Search</b></a><br><sub>Official repository for Fluent Search, use to report issues or ask for a new feature</sub></td>
-<td align="right"><b>2,247</b></td>
+<td align="right"><b>2,250</b></td>
 <td align="right">52</td>
 <td>C#</td>
 </tr>
@@ -550,15 +550,15 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/groundcover-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/groundcover-com/caretta"><b>groundcover-com/caretta</b></a><br><sub>Instant K8s service dependency map, right to your Grafana.</sub></td>
-<td align="right"><b>2,081</b></td>
+<td align="right"><b>2,083</b></td>
 <td align="right">81</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/szabgab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szabgab/awesome-for-non-programmers"><b>szabgab/awesome-for-non-programmers</b></a></td>
-<td align="right"><b>2,064</b></td>
-<td align="right">194</td>
+<td align="right"><b>2,069</b></td>
+<td align="right">196</td>
 <td>—</td>
 </tr>
 <tr>
@@ -571,15 +571,15 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/ronami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronami/HypeScript"><b>ronami/HypeScript</b></a><br><sub>🐬 A simplified implementation of TypeScript&#39;s type system written in TypeScript&#39;s type system</sub></td>
-<td align="right"><b>1,966</b></td>
+<td align="right"><b>1,967</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/MorDavid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MorDavid/BruteForceAI"><b>MorDavid/BruteForceAI</b></a><br><sub>Advanced LLM-powered brute-force tool combining AI intelligence with automated login attacks</sub></td>
-<td align="right"><b>1,963</b></td>
-<td align="right">391</td>
+<td align="right"><b>1,965</b></td>
+<td align="right">393</td>
 <td>Python</td>
 </tr>
 <tr>

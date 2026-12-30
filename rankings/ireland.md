@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/Fido"><b>pbatard/Fido</b></a><br><sub>A PowerShell script to download Windows or UEFI Shell ISOs</sub></td>
-<td align="right"><b>2,947</b></td>
+<td align="right"><b>2,950</b></td>
 <td align="right">256</td>
 <td>PowerShell</td>
 </tr>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/diegocard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegocard/awesome-html5"><b>diegocard/awesome-html5</b></a><br><sub>:memo: A curated list of awesome HTML5 resources</sub></td>
 <td align="right"><b>2,840</b></td>
-<td align="right">263</td>
+<td align="right">265</td>
 <td>—</td>
 </tr>
 <tr>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/gcacace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcacace/android-signaturepad"><b>gcacace/android-signaturepad</b></a><br><sub>A custom Android View for drawing smooth signatures</sub></td>
 <td align="right"><b>2,782</b></td>
-<td align="right">643</td>
+<td align="right">642</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -298,14 +298,14 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/gonic"><b>sentriz/gonic</b></a><br><sub>music streaming server / free-software subsonic server API implementation</sub></td>
-<td align="right"><b>2,695</b></td>
+<td align="right"><b>2,696</b></td>
 <td align="right">191</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/mongoose-os"><b>cesanta/mongoose-os</b></a><br><sub>Mongoose OS - an IoT Firmware Development Framework. Supported microcontrollers: ESP32, ESP8266, CC3220, CC3200, STM32F…</sub></td>
-<td align="right"><b>2,671</b></td>
+<td align="right"><b>2,673</b></td>
 <td align="right">435</td>
 <td>C</td>
 </tr>
@@ -347,22 +347,22 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/usablica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usablica/progress.js"><b>usablica/progress.js</b></a><br><sub>ProgressJs is a JavaScript and CSS3 library which help developers to create and manage progress bar for every objects o…</sub></td>
-<td align="right"><b>2,327</b></td>
+<td align="right"><b>2,326</b></td>
 <td align="right">238</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/moneymanagerex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneymanagerex/moneymanagerex"><b>moneymanagerex/moneymanagerex</b></a><br><sub>Money Manager Ex is an easy to use, money management application built with wxWidgets</sub></td>
-<td align="right"><b>2,312</b></td>
-<td align="right">360</td>
+<td align="right"><b>2,315</b></td>
+<td align="right">362</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/jithin-sabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jithin-sabu/purge-app"><b>jithin-sabu/purge-app</b></a><br><sub>Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its ow…</sub></td>
-<td align="right"><b>2,292</b></td>
-<td align="right">121</td>
+<td align="right"><b>2,306</b></td>
+<td align="right">123</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -375,28 +375,28 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/DamnWidget.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DamnWidget/anaconda"><b>DamnWidget/anaconda</b></a><br><sub>Anaconda turns your Sublime Text 3 in a full featured Python development IDE including autocompletion, code linting, ID…</sub></td>
-<td align="right"><b>2,243</b></td>
+<td align="right"><b>2,244</b></td>
 <td align="right">261</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/syxanash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syxanash/awesome-web-desktops"><b>syxanash/awesome-web-desktops</b></a><br><sub>Websites, web apps, portfolios that look like desktop operating systems</sub></td>
-<td align="right"><b>2,181</b></td>
-<td align="right">127</td>
+<td align="right"><b>2,183</b></td>
+<td align="right">126</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/n00bcodr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n00bcodr/Jellyfin-Enhanced"><b>n00bcodr/Jellyfin-Enhanced</b></a><br><sub>A comprehensive enhancement layer for the Jellyfin web UI with keyboard shortcuts, subtitle styling, TMDB and User revi…</sub></td>
-<td align="right"><b>2,170</b></td>
-<td align="right">125</td>
+<td align="right"><b>2,181</b></td>
+<td align="right">128</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/microdot"><b>miguelgrinberg/microdot</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/microdot</sub></td>
-<td align="right"><b>2,158</b></td>
+<td align="right"><b>2,159</b></td>
 <td align="right">156</td>
 <td>Python</td>
 </tr>
@@ -417,28 +417,28 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/mjs"><b>cesanta/mjs</b></a><br><sub>Embedded JavaScript engine for C/C++</sub></td>
-<td align="right"><b>2,075</b></td>
+<td align="right"><b>2,077</b></td>
 <td align="right">188</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/DKirwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DKirwan/calendar-heatmap"><b>DKirwan/calendar-heatmap</b></a><br><sub>A d3 heatmap for representing time series data similar to github&#39;s contribution chart</sub></td>
-<td align="right"><b>2,032</b></td>
+<td align="right"><b>2,033</b></td>
 <td align="right">139</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/Keyang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Keyang/node-csvtojson"><b>Keyang/node-csvtojson</b></a><br><sub>Blazing fast and Comprehensive CSV Parser for Node.JS / Browser / Command Line.</sub></td>
-<td align="right"><b>2,027</b></td>
-<td align="right">266</td>
+<td align="right"><b>2,028</b></td>
+<td align="right">267</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/rbanffy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rbanffy/3270font"><b>rbanffy/3270font</b></a><br><sub>A 3270 font in a modern format</sub></td>
-<td align="right"><b>2,025</b></td>
+<td align="right"><b>2,027</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/mp3guy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mp3guy/ElasticFusion"><b>mp3guy/ElasticFusion</b></a><br><sub>Real-time dense visual SLAM system</sub></td>
 <td align="right"><b>1,933</b></td>
-<td align="right">593</td>
+<td align="right">592</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/walterhiggins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterhiggins/ScriptCraft"><b>walterhiggins/ScriptCraft</b></a><br><sub>Write Minecraft Plugins in JavaScript.</sub></td>
-<td align="right"><b>1,901</b></td>
+<td align="right"><b>1,902</b></td>
 <td align="right">377</td>
 <td>JavaScript</td>
 </tr>

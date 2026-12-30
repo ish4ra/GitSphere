@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><a href="https://github.com/awtb"><img src="https://avatars.githubusercontent.com/u/56587546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awtb"><b>Ilyas Qalandarzoda</b></a><br><sub>&#64;awtb</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
 </tr>
 <tr>
@@ -1082,8 +1082,8 @@
 | 440 | [Mehrob Latipov](https://github.com/lmboom) <sub>&#64;lmboom</sub> | **4** | 5 | <sub>Tajikistan</sub> |
 | 441 | [Фаридун Додаров](https://github.com/eyufumi) <sub>&#64;eyufumi</sub> | **4** | 4 | <sub>Dushanbe, Tajikistan</sub> |
 | 442 | [Suhayli](https://github.com/Suhay1i) <sub>&#64;Suhay1i</sub> | **4** | 4 | <sub>Tajikistan</sub> |
-| 443 | [Huseyn Burhonov](https://github.com/HuseynBurhonov) <sub>&#64;HuseynBurhonov</sub> | **4** | 3 | <sub>Dushanbe, Tajikistan</sub> |
-| 444 | [Bekhruz](https://github.com/TanHagen23) <sub>&#64;TanHagen23</sub> | **4** | 3 | <sub>Dushanbe, Tajikistan</sub> |
+| 443 | [Bekhruz](https://github.com/TanHagen23) <sub>&#64;TanHagen23</sub> | **4** | 4 | <sub>Dushanbe, Tajikistan</sub> |
+| 444 | [Huseyn Burhonov](https://github.com/HuseynBurhonov) <sub>&#64;HuseynBurhonov</sub> | **4** | 3 | <sub>Dushanbe, Tajikistan</sub> |
 | 445 | [w1ngedshadow](https://github.com/w1ngedshadow) <sub>&#64;w1ngedshadow</sub> | **4** | 3 | <sub>Dushanbe, Republic of Tajikistan</sub> |
 | 446 | [Sabrina](https://github.com/Avrora01) <sub>&#64;Avrora01</sub> | **4** | 2 | <sub>Tajikistan, Dushanbe</sub> |
 | 447 | [Siyovush](https://github.com/AzamovSiyovush) <sub>&#64;AzamovSiyovush</sub> | **4** | 2 | <sub>Dushanbe,Tajikistan</sub> |

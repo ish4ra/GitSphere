@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/glittercowboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glittercowboy/taches-cc-resources"><b>glittercowboy/taches-cc-resources</b></a><br><sub>A collection of my favorite custom Claude Code resources to make life easier.</sub></td>
-<td align="right"><b>1,988</b></td>
-<td align="right">389</td>
+<td align="right"><b>1,986</b></td>
+<td align="right">387</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/labexp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labexp/osmtracker-android"><b>labexp/osmtracker-android</b></a><br><sub>GPS tracking tool for OpenStreetMap</sub></td>
-<td align="right"><b>564</b></td>
+<td align="right"><b>565</b></td>
 <td align="right">261</td>
 <td>Java</td>
 </tr>
@@ -762,8 +762,8 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 83 stars; 150 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
-- **Location discovery:** term 12 of 58 in round 1.
+- 106 multi-repository owners are queued for expansion.
+- **Location discovery:** term 13 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -759,16 +759,16 @@
 | 125 | [Matt Malishev](https://github.com/darwinanddavis) <sub>&#64;darwinanddavis</sub> | **67** | 77 | <sub>Tbilisi, GE</sub> |
 | 126 | [Aleksei Sviridkin](https://github.com/lexfrei) <sub>&#64;lexfrei</sub> | **66** | 156 | <sub>Tbilisi</sub> |
 | 127 | [Giorgi Shalvashvili](https://github.com/shalva97) <sub>&#64;shalva97</sub> | **66** | 75 | <sub>Tbilisi</sub> |
-| 128 | [German Khokhlov](https://github.com/gekh) <sub>&#64;gekh</sub> | **66** | 27 | <sub>Tbilisi</sub> |
-| 129 | [Vsevolod Romashov](https://github.com/7even) <sub>&#64;7even</sub> | **65** | 77 | <sub>Tbilisi, Georgia</sub> |
-| 130 | [Giorgi Jalali](https://github.com/Giorgi-Jalali) <sub>&#64;Giorgi-Jalali</sub> | **65** | 34 | <sub>Tbilisi, Georgia</sub> |
-| 131 | [Guri Getsadze](https://github.com/getsadzeg) <sub>&#64;getsadzeg</sub> | **65** | 25 | <sub>Tbilisi</sub> |
-| 132 | [Levan](https://github.com/levanijintcharadze) <sub>&#64;levanijintcharadze</sub> | **65** | 14 | <sub>tbilisi</sub> |
-| 133 | [Giga](https://github.com/Chkhikvadze) <sub>&#64;Chkhikvadze</sub> | **64** | 138 | <sub>Georgia Tbilisi</sub> |
-| 134 | [nini gedeshuri](https://github.com/astarta16) <sub>&#64;astarta16</sub> | **64** | 108 | <sub>Tbilisi, Georgia</sub> |
-| 135 | [Arseny Mitin](https://github.com/mitinarseny) <sub>&#64;mitinarseny</sub> | **64** | 108 | <sub>🇬🇪 Georgia, Tbilisi</sub> |
-| 136 | [Max Voloshinskii](https://github.com/voloshinskii) <sub>&#64;voloshinskii</sub> | **64** | 59 | <sub>Tbilisi</sub> |
-| 137 | [Klim Kostiuk](https://github.com/malbiruk) <sub>&#64;malbiruk</sub> | **64** | 35 | <sub>Tbilisi, Georgia</sub> |
+| 128 | [Klim Kostiuk](https://github.com/malbiruk) <sub>&#64;malbiruk</sub> | **66** | 35 | <sub>Tbilisi, Georgia</sub> |
+| 129 | [German Khokhlov](https://github.com/gekh) <sub>&#64;gekh</sub> | **66** | 27 | <sub>Tbilisi</sub> |
+| 130 | [Vsevolod Romashov](https://github.com/7even) <sub>&#64;7even</sub> | **65** | 77 | <sub>Tbilisi, Georgia</sub> |
+| 131 | [Giorgi Jalali](https://github.com/Giorgi-Jalali) <sub>&#64;Giorgi-Jalali</sub> | **65** | 34 | <sub>Tbilisi, Georgia</sub> |
+| 132 | [Guri Getsadze](https://github.com/getsadzeg) <sub>&#64;getsadzeg</sub> | **65** | 25 | <sub>Tbilisi</sub> |
+| 133 | [Levan](https://github.com/levanijintcharadze) <sub>&#64;levanijintcharadze</sub> | **65** | 14 | <sub>tbilisi</sub> |
+| 134 | [Giga](https://github.com/Chkhikvadze) <sub>&#64;Chkhikvadze</sub> | **64** | 138 | <sub>Georgia Tbilisi</sub> |
+| 135 | [nini gedeshuri](https://github.com/astarta16) <sub>&#64;astarta16</sub> | **64** | 108 | <sub>Tbilisi, Georgia</sub> |
+| 136 | [Arseny Mitin](https://github.com/mitinarseny) <sub>&#64;mitinarseny</sub> | **64** | 108 | <sub>🇬🇪 Georgia, Tbilisi</sub> |
+| 137 | [Max Voloshinskii](https://github.com/voloshinskii) <sub>&#64;voloshinskii</sub> | **64** | 59 | <sub>Tbilisi</sub> |
 | 138 | [George Meshveliani](https://github.com/George1Meshveliani) <sub>&#64;George1Meshveliani</sub> | **64** | 27 | <sub>Tbilisi</sub> |
 | 139 | [Tengiz Kiknadze](https://github.com/BoogieManN8) <sub>&#64;BoogieManN8</sub> | **64** | 19 | <sub>Tbilisi, Georgia</sub> |
 | 140 | [Dato Diasamidze](https://github.com/Datodia) <sub>&#64;Datodia</sub> | **62** | 108 | <sub>Tbilisi, Georgia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,289 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,279 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 92 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

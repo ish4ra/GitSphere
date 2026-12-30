@@ -304,24 +304,24 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/heinhtetzaw949"><img src="https://avatars.githubusercontent.com/u/83506573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinhtetzaw949"><b>Hein Htet Zaw</b></a><br><sub>&#64;heinhtetzaw949</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">14</td>
-<td><sub>Yangon</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/phyohtetarkar"><img src="https://avatars.githubusercontent.com/u/17765971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phyohtetarkar"><b>Phyo Htet Arkar</b></a><br><sub>&#64;phyohtetarkar</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">53</td>
 <td><sub>Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/TwizzyIndy"><img src="https://avatars.githubusercontent.com/u/6712795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TwizzyIndy"><b>Aung Khant Myo</b></a><br><sub>&#64;TwizzyIndy</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">78</td>
 <td><sub>Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/heinhtetzaw949"><img src="https://avatars.githubusercontent.com/u/83506573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinhtetzaw949"><b>Hein Htet Zaw</b></a><br><sub>&#64;heinhtetzaw949</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">14</td>
+<td><sub>Yangon</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,310 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,305 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 79 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

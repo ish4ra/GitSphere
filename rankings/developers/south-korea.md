@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Yeachan-Heo"><img src="https://avatars.githubusercontent.com/u/54757707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yeachan-Heo"><b>Bellman</b></a><br><sub>&#64;Yeachan-Heo</sub></td>
-<td align="right"><b>4,866</b></td>
+<td align="right"><b>4,867</b></td>
 <td align="right">73</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/ring04h"><img src="https://avatars.githubusercontent.com/u/92474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ring04h"><b>ring04h</b></a><br><sub>&#64;ring04h</sub></td>
-<td align="right"><b>4,122</b></td>
+<td align="right"><b>4,121</b></td>
 <td align="right">44</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

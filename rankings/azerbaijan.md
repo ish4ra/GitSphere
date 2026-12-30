@@ -94,17 +94,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/logicclient9921.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/logicclient9921/valhalla-ubermod"><b>logicclient9921/valhalla-ubermod</b></a><br><sub>Valhalla Ubermod is a multi-effects plugin for Windows audio production. Includes modulated delay, chorus and reverb al…</sub></td>
+<td align="right"><b>507</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/NIVOS"><b>theahmadov/NIVOS</b></a><br><sub>NIVOS is a hacking tool that allows you to scan deeply , crack wifi, see people on your network. It applies to all linu…</sub></td>
 <td align="right"><b>486</b></td>
 <td align="right">53</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><img src="https://github.com/logicclient9921.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/logicclient9921/valhalla-ubermod"><b>logicclient9921/valhalla-ubermod</b></a><br><sub>Valhalla Ubermod is a multi-effects plugin for Windows audio production. Includes modulated delay, chorus and reverb al…</sub></td>
-<td align="right"><b>441</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/TraftG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TraftG/opencode-game-studio"><b>TraftG/opencode-game-studio</b></a></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>59</b></td>
 <td align="right">9</td>
 <td>Shell</td>
 </tr>
@@ -749,7 +749,7 @@
 | HTML | 1 | ▍ | 299 | #22 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
 | QML | 1 | ▍ | 165 | #31 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
 | CSS | 1 | ▍ | 63 | #67 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
-| Shell | 1 | ▍ | 58 | #73 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
+| Shell | 1 | ▍ | 59 | #73 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
 | EJS | 1 | ▍ | 52 | #86 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |
 
 </details>
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 45 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/mbj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbj/mutant"><b>mbj/mutant</b></a><br><sub>Mutation testing for Ruby. AI writes your code. AI writes your tests. But who tests the tests?</sub></td>
-<td align="right"><b>2,224</b></td>
+<td align="right"><b>2,227</b></td>
 <td align="right">161</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/xiaocong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiaocong/uiautomator"><b>xiaocong/uiautomator</b></a><br><sub>Python wrapper of Android uiautomator test tool.</sub></td>
-<td align="right"><b>2,093</b></td>
+<td align="right"><b>2,092</b></td>
 <td align="right">625</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 16 | ████████ | 5.4k | #3 <a href="https://github.com/xiaocong/uiautomator">xiaocong/uiautomator</a> |
 | JavaScript | 16 | ████████ | 2.7k | #24 <a href="https://github.com/mattcg/socks5-http-client">mattcg/socks5-http-client</a> |
-| Ruby | 10 | █████ | 3.4k | #2 <a href="https://github.com/mbj/mutant">mbj/mutant</a> |
+| Ruby | 10 | █████ | 3.5k | #2 <a href="https://github.com/mbj/mutant">mbj/mutant</a> |
 | C++ | 8 | ████ | 1.9k | #5 <a href="https://github.com/dalerank/imspinner">dalerank/imspinner</a> |
 | No language detected | 8 | ████ | 1.5k | #13 <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public">waynebonc/iDeviceLogAnalyzer-public</a> |
 | TypeScript | 7 | ███▌ | 1.7k | #11 <a href="https://github.com/marian2js/opengoat">marian2js/opengoat</a> |

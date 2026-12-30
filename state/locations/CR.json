@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:01:20.081Z",
 "terms": {"count":58,"fingerprint":"58:ac17d7be"},
-"termIndex": 12,
+"termIndex": 13,
 "specIndex": 0,
-"active": {"term":"Alajuela","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-29T18:54:38.796Z","stats":{"pages":8}},
+"active": {"term":"Heredia","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-30T01:08:06.732Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":481,"pages":409,"accounts":16576},
-"updatedAt": "2026-12-29T18:54:38.796Z"
+"stats": {"requests":487,"pages":415,"accounts":16833},
+"updatedAt": "2026-12-30T01:08:06.732Z"
 }

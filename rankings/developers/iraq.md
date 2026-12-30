@@ -640,59 +640,59 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/hanaMohammedAbdullah"><img src="https://avatars.githubusercontent.com/u/73670213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hanaMohammedAbdullah"><b>Hana M. Abdulla</b></a><br><sub>&#64;hanaMohammedAbdullah</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">136</td>
-<td><sub>Irbil,Iraq</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/Ali1Ammar"><img src="https://avatars.githubusercontent.com/u/18378766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali1Ammar"><b>Ali Ammar</b></a><br><sub>&#64;Ali1Ammar</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">76</td>
 <td><sub>Iraq/Baghdad</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Ali-Abbas-Jumaa"><img src="https://avatars.githubusercontent.com/u/35330585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-Abbas-Jumaa"><b>Ali Abbas</b></a><br><sub>&#64;Ali-Abbas-Jumaa</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">32</td>
 <td><sub>Iraq</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/RoseRiyadh"><img src="https://avatars.githubusercontent.com/u/45430622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoseRiyadh"><b>Rose R. Salim</b></a><br><sub>&#64;RoseRiyadh</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">28</td>
 <td><sub>Iraq</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/hussein4alaa"><img src="https://avatars.githubusercontent.com/u/13614747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hussein4alaa"><b>HusseinAlaa</b></a><br><sub>&#64;hussein4alaa</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">25</td>
 <td><sub>Baghdad</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/9gkc"><img src="https://avatars.githubusercontent.com/u/213127244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/9gkc"><b>Ali Al-Karrar</b></a><br><sub>&#64;9gkc</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">21</td>
 <td><sub>Iraq, Basra</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/rabeeaali"><img src="https://avatars.githubusercontent.com/u/19371558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rabeeaali"><b>Rabeea Ali</b></a><br><sub>&#64;rabeeaali</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">2</td>
 <td><sub>Iraq,Duhok</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Eng3bbas"><img src="https://avatars.githubusercontent.com/u/42547048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng3bbas"><b>Abbas H.</b></a><br><sub>&#64;Eng3bbas</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">33</td>
 <td><sub>Iraq , Babil</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/hanaMohammedAbdullah"><img src="https://avatars.githubusercontent.com/u/73670213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hanaMohammedAbdullah"><b>Hana M. Abdulla</b></a><br><sub>&#64;hanaMohammedAbdullah</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">136</td>
+<td><sub>Irbil,Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,401 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,400 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 35 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

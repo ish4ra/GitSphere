@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/RivoLink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RivoLink/leaf"><b>RivoLink/leaf</b></a><br><sub>Terminal Markdown previewer — GUI-like experience.</sub></td>
-<td align="right"><b>2,616</b></td>
-<td align="right">136</td>
+<td align="right"><b>2,629</b></td>
+<td align="right">137</td>
 <td>Rust</td>
 </tr>
 <tr>

@@ -269,29 +269,29 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/solonkonora"><img src="https://avatars.githubusercontent.com/u/79814497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solonkonora"><b>Nkwada Nora Solonko</b></a><br><sub>&#64;solonkonora</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">91</td>
-<td><sub>Yaounde, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/BorisGautier"><img src="https://avatars.githubusercontent.com/u/26621264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BorisGautier"><b>Boris Gautier</b></a><br><sub>&#64;BorisGautier</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">63</td>
 <td><sub>Douala,Cameroun</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/king-martinien"><img src="https://avatars.githubusercontent.com/u/78806042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/king-martinien"><b>FOKOUE NKALLA MARTINIEN</b></a><br><sub>&#64;king-martinien</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">41</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
+<td align="right">38</td>
+<td><a href="https://github.com/solonkonora"><img src="https://avatars.githubusercontent.com/u/79814497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solonkonora"><b>Nkwada Nora Solonko</b></a><br><sub>&#64;solonkonora</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">91</td>
+<td><sub>Yaounde, Cameroon</sub></td>
+</tr>
+<tr>
 <td align="right">39</td>
 <td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">83</td>
 <td><sub>Yaounde, Cameroon</sub></td>
 </tr>
@@ -479,31 +479,31 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/dascomsoft"><img src="https://avatars.githubusercontent.com/u/145954570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dascomsoft"><b>Dassi Dieudonne</b></a><br><sub>&#64;dascomsoft</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">84</td>
-<td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/TopsUchiha"><img src="https://avatars.githubusercontent.com/u/211168557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TopsUchiha"><b>Tops Uchiha</b></a><br><sub>&#64;TopsUchiha</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">24</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Notho-freedom"><img src="https://avatars.githubusercontent.com/u/83598531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Notho-freedom"><b>Ravel Momo</b></a><br><sub>&#64;Notho-freedom</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">91</td>
 <td><sub>Yaoundé</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/H3c7o4"><img src="https://avatars.githubusercontent.com/u/62458972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/H3c7o4"><b>Hector Steve ITOK</b></a><br><sub>&#64;H3c7o4</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">65</td>
 <td><sub>Yaoundé</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/dascomsoft"><img src="https://avatars.githubusercontent.com/u/145954570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dascomsoft"><b>Dassi Dieudonne</b></a><br><sub>&#64;dascomsoft</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">85</td>
+<td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,446 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 48 of 115 in round 1.
+- Organizations are excluded. 2,437 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 51 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

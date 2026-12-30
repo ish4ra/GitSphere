@@ -661,59 +661,59 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/Abel5173"><img src="https://avatars.githubusercontent.com/u/86670708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abel5173"><b>Abel</b></a><br><sub>&#64;Abel5173</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">91</td>
-<td><sub>Addis Ababa</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/Eyobs-droid"><img src="https://avatars.githubusercontent.com/u/109045880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eyobs-droid"><b>Eyob</b></a><br><sub>&#64;Eyobs-droid</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">26</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Benawi"><img src="https://avatars.githubusercontent.com/u/21217148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benawi"><b>Habtamu (ቤናዊ) Alemayehu</b></a><br><sub>&#64;Benawi</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">101</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/yabebalFantaye"><img src="https://avatars.githubusercontent.com/u/9449439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yabebalFantaye"><b>yabebal</b></a><br><sub>&#64;yabebalFantaye</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">89</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Saronzeleke"><img src="https://avatars.githubusercontent.com/u/161972402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saronzeleke"><b>Saron Zeleke</b></a><br><sub>&#64;Saronzeleke</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">52</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/naolaboma"><img src="https://avatars.githubusercontent.com/u/153062988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naolaboma"><b>Naol Aboma</b></a><br><sub>&#64;naolaboma</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">34</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><a href="https://github.com/abuti"><img src="https://avatars.githubusercontent.com/u/10364012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuti"><b>Besufekad Negussie Gebregziabher</b></a><br><sub>&#64;abuti</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">23</td>
-<td><sub>Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
+<td align="right">97</td>
 <td><a href="https://github.com/baydisng13"><img src="https://avatars.githubusercontent.com/u/44190023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baydisng13"><b>Theodore Negusu</b></a><br><sub>&#64;baydisng13</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">62</td>
 <td><sub>Ethiopia, A.A</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/Abel5173"><img src="https://avatars.githubusercontent.com/u/86670708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abel5173"><b>Abel</b></a><br><sub>&#64;Abel5173</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">91</td>
+<td><sub>Addis Ababa</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/abuti"><img src="https://avatars.githubusercontent.com/u/10364012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuti"><b>Besufekad Negussie Gebregziabher</b></a><br><sub>&#64;abuti</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">23</td>
+<td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -807,9 +807,9 @@
 | 173 | [Tomas Melesse](https://github.com/Tommy-devgit) <sub>&#64;Tommy-devgit</sub> | **83** | 11 | <sub>Adama, Ethiopia</sub> |
 | 174 | [Melaku Demeke](https://github.com/MelakuDemeke) <sub>&#64;MelakuDemeke</sub> | **82** | 67 | <sub>Ethiopia</sub> |
 | 175 | [Getahune Alemayhu](https://github.com/getishe) <sub>&#64;getishe</sub> | **82** | 42 | <sub>Adiss Ababa, Ethiopia</sub> |
-| 176 | [Alpha Lencho](https://github.com/Alpha-Mintamir) <sub>&#64;Alpha-Mintamir</sub> | **80** | 99 | <sub>Ethiopia</sub> |
-| 177 | [Kaleab Alemayehu](https://github.com/kaleabAlemayehu) <sub>&#64;kaleabAlemayehu</sub> | **80** | 54 | <sub>Ethiopia</sub> |
-| 178 | [Dawit Beyene](https://github.com/daveragos) <sub>&#64;daveragos</sub> | **80** | 38 | <sub>Addis Ababa, Ethiopia</sub> |
+| 176 | [Dawit Beyene](https://github.com/daveragos) <sub>&#64;daveragos</sub> | **81** | 38 | <sub>Addis Ababa, Ethiopia</sub> |
+| 177 | [Alpha Lencho](https://github.com/Alpha-Mintamir) <sub>&#64;Alpha-Mintamir</sub> | **80** | 99 | <sub>Ethiopia</sub> |
+| 178 | [Kaleab Alemayehu](https://github.com/kaleabAlemayehu) <sub>&#64;kaleabAlemayehu</sub> | **80** | 54 | <sub>Ethiopia</sub> |
 | 179 | [Naol Chala](https://github.com/naolchala) <sub>&#64;naolchala</sub> | **79** | 62 | <sub>Addis Ababa, Ethiopia</sub> |
 | 180 | [Nahom Garefo](https://github.com/Blacknahil) <sub>&#64;Blacknahil</sub> | **79** | 39 | <sub>Addis Ababa</sub> |
 | 181 | [Nathan Hailu](https://github.com/rexder26) <sub>&#64;rexder26</sub> | **79** | 20 | <sub>Ethiopia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 15 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

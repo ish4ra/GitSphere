@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/vc743"><img src="https://avatars.githubusercontent.com/u/88216894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vc743"><b>Victor Alejandro Contreras Vargas</b></a><br><sub>&#64;vc743</sub></td>
 <td align="right"><b>63</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>

@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvp/uhubctl"><b>mvp/uhubctl</b></a><br><sub>uhubctl - USB hub per-port power control</sub></td>
-<td align="right"><b>2,918</b></td>
+<td align="right"><b>2,922</b></td>
 <td align="right">270</td>
 <td>C</td>
 </tr>

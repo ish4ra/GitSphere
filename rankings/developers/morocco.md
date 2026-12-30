@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/medyo"><img src="https://avatars.githubusercontent.com/u/2389584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medyo"><b>Mehdi Sakout</b></a><br><sub>&#64;medyo</sub></td>
-<td align="right"><b>523</b></td>
+<td align="right"><b>524</b></td>
 <td align="right">25</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -907,10 +907,10 @@
 | 265 | [Aya Mouate](https://github.com/Ayamouate) <sub>&#64;Ayamouate</sub> | **130** | 16 | <sub>Safi-Morocco</sub> |
 | 266 | [amine habchi](https://github.com/aminehabchi) <sub>&#64;aminehabchi</sub> | **129** | 56 | <sub>Casablanca / Oujda / Rabat</sub> |
 | 267 | [Mohamed KARIM](https://github.com/themkarim) <sub>&#64;themkarim</sub> | **129** | 49 | <sub>Casablanca, Morocco</sub> |
-| 268 | [0x8D](https://github.com/reblox01) <sub>&#64;reblox01</sub> | **128** | 76 | <sub>Casablanca, Morocco</sub> |
-| 269 | [ayoub ahnaou](https://github.com/ayoub-ahnaou) <sub>&#64;ayoub-ahnaou</sub> | **128** | 58 | <sub>Morocco</sub> |
-| 270 | [Aissa BOUGUERN](https://github.com/aissa-bouguern) <sub>&#64;aissa-bouguern</sub> | **128** | 19 | <sub>Agadir, Morocco</sub> |
-| 271 | [Saad el kelkha](https://github.com/Saadelkelkha) <sub>&#64;Saadelkelkha</sub> | **127** | 215 | <sub>Marrakech</sub> |
+| 268 | [Saad el kelkha](https://github.com/Saadelkelkha) <sub>&#64;Saadelkelkha</sub> | **128** | 215 | <sub>Marrakech</sub> |
+| 269 | [0x8D](https://github.com/reblox01) <sub>&#64;reblox01</sub> | **128** | 76 | <sub>Casablanca, Morocco</sub> |
+| 270 | [ayoub ahnaou](https://github.com/ayoub-ahnaou) <sub>&#64;ayoub-ahnaou</sub> | **128** | 58 | <sub>Morocco</sub> |
+| 271 | [Aissa BOUGUERN](https://github.com/aissa-bouguern) <sub>&#64;aissa-bouguern</sub> | **128** | 19 | <sub>Agadir, Morocco</sub> |
 | 272 | [Serge Hallyn](https://github.com/hallyn) <sub>&#64;hallyn</sub> | **127** | 112 | <sub>Around</sub> |
 | 273 | [Mouad Boulahdoud](https://github.com/MouadBH) <sub>&#64;MouadBH</sub> | **127** | 55 | <sub>Casablanca, Morocco</sub> |
 | 274 | [El Mehdi ASSALI](https://github.com/assalielmehdi) <sub>&#64;assalielmehdi</sub> | **127** | 32 | <sub>Rabat, Morocco</sub> |
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Casablanca | 127 | ████████ | #1 <a href="https://github.com/alaesic">&#64;alaesic</a> |
 | Rabat | 58 | ███▋ | #33 <a href="https://github.com/jamaoui">&#64;jamaoui</a> |
-| Agadir | 20 | █▎ | #270 <a href="https://github.com/aissa-bouguern">&#64;aissa-bouguern</a> |
+| Agadir | 20 | █▎ | #271 <a href="https://github.com/aissa-bouguern">&#64;aissa-bouguern</a> |
 | Marrakech | 17 | █▏ | #19 <a href="https://github.com/benweet">&#64;benweet</a> |
 | Khouribga | 16 | █ | #111 <a href="https://github.com/Zakelfathi">&#64;Zakelfathi</a> |
 | Oujda | 12 | ▊ | #40 <a href="https://github.com/pborreli">&#64;pborreli</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 41 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 41 followers.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

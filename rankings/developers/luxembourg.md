@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/tales1982"><img src="https://avatars.githubusercontent.com/u/102876696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tales1982"><b>Tales Lima</b></a><br><sub>&#64;tales1982</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">18</td>
 <td><sub>luxembourg</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/umitkaanusta"><img src="https://avatars.githubusercontent.com/u/53405015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umitkaanusta"><b>Ümit Kaan Usta</b></a><br><sub>&#64;umitkaanusta</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">23</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -1166,7 +1166,7 @@
 | 516 | [diff-arch](https://github.com/diff-arch) <sub>&#64;diff-arch</sub> | **13** | 2 | <sub>Luxembourg</sub> |
 | 517 | [Fariddun Kholmatov](https://github.com/QubitScript) <sub>&#64;QubitScript</sub> | **13** | 1 | <sub>Luxembourg</sub> |
 | 518 | [Sascha Busser](https://github.com/firedz) <sub>&#64;firedz</sub> | **13** | 0 | <sub>LUXEMBOURG</sub> |
-| 519 | [BA](https://github.com/batidiane) <sub>&#64;batidiane</sub> | **12** | 98 | <sub>Bettembourg</sub> |
+| 519 | [BA](https://github.com/batidiane) <sub>&#64;batidiane</sub> | **12** | 99 | <sub>Bettembourg</sub> |
 | 520 | [Balázs Zubák](https://github.com/grosmar) <sub>&#64;grosmar</sub> | **12** | 64 | <sub>Luxembourg</sub> |
 | 521 | [Daniel4SE](https://github.com/Daniel4SE) <sub>&#64;Daniel4SE</sub> | **12** | 61 | <sub>Luxembourg</sub> |
 | 522 | [André Cardoso](https://github.com/AndreLuiz-Cardoso) <sub>&#64;AndreLuiz-Cardoso</sub> | **12** | 47 | <sub>Luxembourg</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,715 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,712 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 138 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

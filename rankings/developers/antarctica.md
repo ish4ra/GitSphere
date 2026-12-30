@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/bestruirui"><img src="https://avatars.githubusercontent.com/u/89796393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestruirui"><b>BESTRUI</b></a><br><sub>&#64;bestruirui</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">25</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -952,7 +952,7 @@
 | 310 | [arzo](https://github.com/arzolinux) <sub>&#64;arzolinux</sub> | **2** | 21 | <sub>Antarctica</sub> |
 | 311 | [Jafar](https://github.com/JafarAz) <sub>&#64;JafarAz</sub> | **2** | 20 | <sub>Antarctica</sub> |
 | 312 | [千山万径](https://github.com/10086ggqq) <sub>&#64;10086ggqq</sub> | **2** | 17 | <sub>南极洲</sub> |
-| 313 | [Sapin5](https://github.com/Sapin5) <sub>&#64;Sapin5</sub> | **2** | 14 | <sub>Antarctica</sub> |
+| 313 | [Sapin5](https://github.com/Sapin5) <sub>&#64;Sapin5</sub> | **2** | 15 | <sub>Antarctica</sub> |
 | 314 | [Aedan](https://github.com/aedan333) <sub>&#64;aedan333</sub> | **2** | 12 | <sub>Antarctica</sub> |
 | 315 | [Julio Brana](https://github.com/juliobranha) <sub>&#64;juliobranha</sub> | **2** | 12 | <sub>Antarctica</sub> |
 | 316 | [Team-Radium](https://github.com/RadiumBot) <sub>&#64;RadiumBot</sub> | **2** | 11 | <sub>Antarctica</sub> |

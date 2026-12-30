@@ -1007,22 +1007,22 @@
 | 171 | [William T. Johnson Jr](https://github.com/Williamgithubit) <sub>&#64;Williamgithubit</sub> | **12** | 10 | 0 | 0 | 0 |
 | 172 | [Sylvester McDaniel Kollie](https://github.com/Sylvester995) <sub>&#64;Sylvester995</sub> | **12** | 10 | 0 | 0 | 0 |
 | 173 | [Jacob Palay Kpehe](https://github.com/JuicyCodes) <sub>&#64;JuicyCodes</sub> | **11** | 9 | 0 | 0 | 0 |
-| 174 | [The African Nomad](https://github.com/xarrijorge) <sub>&#64;xarrijorge</sub> | **11** | 8 | 0 | 0 | 0 |
-| 175 | [Paul S. Gee Jr.](https://github.com/paulgee-network) <sub>&#64;paulgee-network</sub> | **11** | 8 | 0 | 0 | 0 |
-| 176 | [Mustapha B. Dukuly](https://github.com/sirrduke1996) <sub>&#64;sirrduke1996</sub> | **10** | 8 | 0 | 0 | 0 |
-| 177 | [Victor Kabaku Jarlwood Jr](https://github.com/vjarlwood) <sub>&#64;vjarlwood</sub> | **10** | 7 | 2 | 0 | 0 |
-| 178 | [Mr. Vetriselvan](https://github.com/vetri-bcu-edu-lr) <sub>&#64;vetri-bcu-edu-lr</sub> | **10** | 6 | 0 | 0 | 0 |
-| 179 | [Emery Olurin Gibson](https://github.com/eog0101) <sub>&#64;eog0101</sub> | **10** | 6 | 2 | 0 | 0 |
-| 180 | [Leolee S Gibson](https://github.com/leoleesgibson) <sub>&#64;leoleesgibson</sub> | **10** | 6 | 0 | 0 | 0 |
-| 181 | [Mitchell Kanneh](https://github.com/mitchellsbkanneh-web) <sub>&#64;mitchellsbkanneh-web</sub> | **10** | 6 | 0 | 0 | 0 |
-| 182 | [Feature A.Cratee](https://github.com/CrateeTECH) <sub>&#64;CrateeTECH</sub> | **9** | 8 | 0 | 0 | 0 |
-| 183 | [Last Hope Foundation](https://github.com/lasthopefoundation2025-arch) <sub>&#64;lasthopefoundation2025-arch</sub> | **9** | 8 | 0 | 0 | 0 |
-| 184 | [MorrisNexGenAI](https://github.com/MorrisNexGenAI) <sub>&#64;MorrisNexGenAI</sub> | **9** | 6 | 0 | 0 | 0 |
-| 185 | [Johnson Flomo](https://github.com/Johnson-hub1) <sub>&#64;Johnson-hub1</sub> | **9** | 6 | 0 | 0 | 0 |
-| 186 | [Dennis R. Nimely, Jr.](https://github.com/dennisnimelyr) <sub>&#64;dennisnimelyr</sub> | **9** | 5 | 2 | 0 | 0 |
-| 187 | [Sonie D Jallah](https://github.com/sonieja) <sub>&#64;sonieja</sub> | **9** | 4 | 1 | 0 | 0 |
-| 188 | [TaylorJeremiahandre](https://github.com/Jat4455) <sub>&#64;Jat4455</sub> | **9** | 1 | 0 | 0 | 0 |
-| 189 | [Menekeh Research Hub (MRH)](https://github.com/MRH2010) <sub>&#64;MRH2010</sub> | **8** | 7 | 0 | 0 | 0 |
+| 174 | [Paul S. Gee Jr.](https://github.com/paulgee-network) <sub>&#64;paulgee-network</sub> | **11** | 8 | 0 | 0 | 0 |
+| 175 | [Mustapha B. Dukuly](https://github.com/sirrduke1996) <sub>&#64;sirrduke1996</sub> | **10** | 8 | 0 | 0 | 0 |
+| 176 | [Victor Kabaku Jarlwood Jr](https://github.com/vjarlwood) <sub>&#64;vjarlwood</sub> | **10** | 7 | 2 | 0 | 0 |
+| 177 | [Mr. Vetriselvan](https://github.com/vetri-bcu-edu-lr) <sub>&#64;vetri-bcu-edu-lr</sub> | **10** | 6 | 0 | 0 | 0 |
+| 178 | [Emery Olurin Gibson](https://github.com/eog0101) <sub>&#64;eog0101</sub> | **10** | 6 | 2 | 0 | 0 |
+| 179 | [Leolee S Gibson](https://github.com/leoleesgibson) <sub>&#64;leoleesgibson</sub> | **10** | 6 | 0 | 0 | 0 |
+| 180 | [Mitchell Kanneh](https://github.com/mitchellsbkanneh-web) <sub>&#64;mitchellsbkanneh-web</sub> | **10** | 6 | 0 | 0 | 0 |
+| 181 | [Feature A.Cratee](https://github.com/CrateeTECH) <sub>&#64;CrateeTECH</sub> | **9** | 8 | 0 | 0 | 0 |
+| 182 | [Last Hope Foundation](https://github.com/lasthopefoundation2025-arch) <sub>&#64;lasthopefoundation2025-arch</sub> | **9** | 8 | 0 | 0 | 0 |
+| 183 | [MorrisNexGenAI](https://github.com/MorrisNexGenAI) <sub>&#64;MorrisNexGenAI</sub> | **9** | 6 | 0 | 0 | 0 |
+| 184 | [Johnson Flomo](https://github.com/Johnson-hub1) <sub>&#64;Johnson-hub1</sub> | **9** | 6 | 0 | 0 | 0 |
+| 185 | [Dennis R. Nimely, Jr.](https://github.com/dennisnimelyr) <sub>&#64;dennisnimelyr</sub> | **9** | 5 | 2 | 0 | 0 |
+| 186 | [Sonie D Jallah](https://github.com/sonieja) <sub>&#64;sonieja</sub> | **9** | 4 | 1 | 0 | 0 |
+| 187 | [TaylorJeremiahandre](https://github.com/Jat4455) <sub>&#64;Jat4455</sub> | **9** | 1 | 0 | 0 | 0 |
+| 188 | [Menekeh Research Hub (MRH)](https://github.com/MRH2010) <sub>&#64;MRH2010</sub> | **8** | 7 | 0 | 0 | 0 |
+| 189 | [The African Nomad](https://github.com/xarrijorge) <sub>&#64;xarrijorge</sub> | **8** | 5 | 0 | 0 | 0 |
 | 190 | [James Attoh](https://github.com/abdulmuttalibibnattoh-svg) <sub>&#64;abdulmuttalibibnattoh-svg</sub> | **8** | 4 | 0 | 0 | 0 |
 | 191 | [Lorddolo](https://github.com/HackerMuk225) <sub>&#64;HackerMuk225</sub> | **7** | 6 | 0 | 0 | 0 |
 | 192 | [William Mammie](https://github.com/Godwill-Junior) <sub>&#64;Godwill-Junior</sub> | **7** | 6 | 0 | 0 | 0 |

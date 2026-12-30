@@ -193,28 +193,28 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/zuramai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuramai/mazer"><b>zuramai/mazer</b></a><br><sub>Free and Open-source Bootstrap 5 Admin Dashboard Template and Landing Page</sub></td>
-<td align="right"><b>3,113</b></td>
+<td align="right"><b>3,112</b></td>
 <td align="right">987</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/teler-sh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teler-sh/teler"><b>teler-sh/teler</b></a> <sub>archived</sub><br><sub>Real-time HTTP Intrusion Detection</sub></td>
-<td align="right"><b>3,079</b></td>
+<td align="right"><b>3,078</b></td>
 <td align="right">249</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/deep-eye"><b>zakirkun/deep-eye</b></a><br><sub>Deep Eye orchestrates multiple AI providers (OpenAI, Claude, Grok, Gemini, OLLAMA, Groq, Mistral, OpenRouter, LiteLLM,…</sub></td>
-<td align="right"><b>2,985</b></td>
-<td align="right">572</td>
-<td>Python</td>
+<td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/deep-eye"><b>zakirkun/deep-eye</b></a><br><sub>Agentic scope-gated security assessment toolkit in Rust.</sub></td>
+<td align="right"><b>3,006</b></td>
+<td align="right">575</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/mubeng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mubeng/mubeng"><b>mubeng/mubeng</b></a><br><sub>An incredibly fast proxy checker &amp; IP rotator with ease.</sub></td>
-<td align="right"><b>2,827</b></td>
+<td align="right"><b>2,829</b></td>
 <td align="right">283</td>
 <td>Go</td>
 </tr>
@@ -229,21 +229,21 @@
 <td align="right">30</td>
 <td><img src="https://github.com/subosito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subosito/flutter-action"><b>subosito/flutter-action</b></a><br><sub>Flutter environment for use in GitHub Actions. It works on Linux, Windows, and macOS.</sub></td>
 <td align="right"><b>2,628</b></td>
-<td align="right">275</td>
+<td align="right">276</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/antigravity-skills"><b>rmyndharis/antigravity-skills</b></a><br><sub>A curated collection of Agent Skills for Google Antigravity</sub></td>
-<td align="right"><b>2,409</b></td>
-<td align="right">332</td>
+<td align="right"><b>2,426</b></td>
+<td align="right">336</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Ranginang67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ranginang67/DarkFly-Tool"><b>Ranginang67/DarkFly-Tool</b></a><br><sub>DarkFly tool V.4.0</sub></td>
-<td align="right"><b>2,043</b></td>
-<td align="right">417</td>
+<td align="right"><b>2,045</b></td>
+<td align="right">418</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -255,24 +255,24 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/hilmanski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilmanski/freeStuffDev"><b>hilmanski/freeStuffDev</b></a><br><sub>Complete list of free stuff for developer</sub></td>
-<td align="right"><b>1,987</b></td>
-<td align="right">1,438</td>
-<td>Astro</td>
+<td><img src="https://github.com/tickernelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tickernelz/opencode-mem"><b>tickernelz/opencode-mem</b></a><br><sub>OpenCode plugin that gives coding agents persistent memory using local vector database</sub></td>
+<td align="right"><b>1,991</b></td>
+<td align="right">226</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/hilmanski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilmanski/freeStuffDev"><b>hilmanski/freeStuffDev</b></a><br><sub>Complete list of free stuff for developer</sub></td>
+<td align="right"><b>1,987</b></td>
+<td align="right">1,458</td>
+<td>Astro</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/laravolt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laravolt/avatar"><b>laravolt/avatar</b></a><br><sub>Plug n play avatar, turn name, email, and any other string into beautiful avatar (or gravatar), effortless.</sub></td>
 <td align="right"><b>1,980</b></td>
 <td align="right">188</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/tickernelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tickernelz/opencode-mem"><b>tickernelz/opencode-mem</b></a><br><sub>OpenCode plugin that gives coding agents persistent memory using local vector database</sub></td>
-<td align="right"><b>1,978</b></td>
-<td align="right">224</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/guardian-cli"><b>zakirkun/guardian-cli</b></a><br><sub>Guardian is a production-ready AI-powered penetration testing automation CLI tool that leverages Google Gemini and Lang…</sub></td>
-<td align="right"><b>1,955</b></td>
-<td align="right">379</td>
+<td align="right"><b>1,957</b></td>
+<td align="right">378</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Linaqruf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Linaqruf/kohya-trainer"><b>Linaqruf/kohya-trainer</b></a><br><sub>Train LoRAs on Google Colab in one click: Illustrious/NoobAI, Anima and MOSS-Image, over kohya-ss/sd-scripts.</sub></td>
-<td align="right"><b>1,908</b></td>
+<td align="right"><b>1,909</b></td>
 <td align="right">329</td>
 <td>Python</td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/gloeyisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gloeyisk/universal-gms-doze"><b>gloeyisk/universal-gms-doze</b></a><br><sub>Patches Google Play services app and certain processes/services to be able to use battery optimization</sub></td>
-<td align="right"><b>1,897</b></td>
+<td align="right"><b>1,896</b></td>
 <td align="right">42</td>
 <td>Shell</td>
 </tr>
@@ -728,23 +728,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by Python (18 repositories)</summary>
+<summary><b>23 languages</b> — led by Python (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 18 | ████████ | 62k | #1 <a href="https://github.com/HunxByts/GhostTrack">HunxByts/GhostTrack</a> |
-| TypeScript | 13 | █████▊ | 44k | #2 <a href="https://github.com/rmyndharis/OpenWA">rmyndharis/OpenWA</a> |
-| JavaScript | 13 | █████▊ | 36k | #6 <a href="https://github.com/faisalman/ua-parser-js">faisalman/ua-parser-js</a> |
-| No language detected | 10 | ████▌ | 45k | #4 <a href="https://github.com/Kristories/awesome-guidelines">Kristories/awesome-guidelines</a> |
-| PHP | 9 | ████ | 12k | #35 <a href="https://github.com/laravolt/avatar">laravolt/avatar</a> |
-| Go | 8 | ███▌ | 19k | #12 <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice">aldinokemal/go-whatsapp-web-multidevice</a> |
-| Shell | 6 | ██▋ | 17k | #7 <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS">alsyundawy/Microsoft-Office-For-MacOS</a> |
-| CSS | 4 | █▊ | 9.0k | #17 <a href="https://github.com/stisla/stisla">stisla/stisla</a> |
+| Python | 17 | ████████ | 59k | #1 <a href="https://github.com/HunxByts/GhostTrack">HunxByts/GhostTrack</a> |
+| TypeScript | 13 | ██████▏ | 44k | #2 <a href="https://github.com/rmyndharis/OpenWA">rmyndharis/OpenWA</a> |
+| JavaScript | 13 | ██████▏ | 36k | #6 <a href="https://github.com/faisalman/ua-parser-js">faisalman/ua-parser-js</a> |
+| No language detected | 10 | ████▊ | 45k | #4 <a href="https://github.com/Kristories/awesome-guidelines">Kristories/awesome-guidelines</a> |
+| PHP | 9 | ████▎ | 12k | #36 <a href="https://github.com/laravolt/avatar">laravolt/avatar</a> |
+| Go | 8 | ███▊ | 19k | #12 <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice">aldinokemal/go-whatsapp-web-multidevice</a> |
+| Shell | 6 | ██▉ | 17k | #7 <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS">alsyundawy/Microsoft-Office-For-MacOS</a> |
+| CSS | 4 | █▉ | 9.0k | #17 <a href="https://github.com/stisla/stisla">stisla/stisla</a> |
 | HTML | 3 | █▍ | 11k | #16 <a href="https://github.com/bangtutorial/bang-motion">bangtutorial/bang-motion</a> |
 | Kotlin | 3 | █▍ | 10k | #8 <a href="https://github.com/zetbaitsu/Compressor">zetbaitsu/Compressor</a> |
-| Java | 2 | ▉ | 5.0k | #18 <a href="https://github.com/anggrayudi/android-hidden-api">anggrayudi/android-hidden-api</a> |
+| Java | 2 | █ | 5.0k | #18 <a href="https://github.com/anggrayudi/android-hidden-api">anggrayudi/android-hidden-api</a> |
 | Lua | 1 | ▌ | 3.6k | #19 <a href="https://github.com/raexera/yoru">raexera/yoru</a> |
-| Astro | 1 | ▌ | 2.0k | #34 <a href="https://github.com/hilmanski/freeStuffDev">hilmanski/freeStuffDev</a> |
+| Rust | 1 | ▌ | 3.0k | #27 <a href="https://github.com/zakirkun/deep-eye">zakirkun/deep-eye</a> |
+| Astro | 1 | ▌ | 2.0k | #35 <a href="https://github.com/hilmanski/freeStuffDev">hilmanski/freeStuffDev</a> |
 | Swift | 1 | ▌ | 1.9k | #42 <a href="https://github.com/kevinhermawan/Ollamac">kevinhermawan/Ollamac</a> |
 | CMake | 1 | ▌ | 1.9k | #44 <a href="https://github.com/ruslo/hunter">ruslo/hunter</a> |
 | Crystal | 1 | ▌ | 1.5k | #56 <a href="https://github.com/hendisantika/List-All-Programming-Telegram-Group">hendisantika/List-All-Programming-Teleg…</a> |

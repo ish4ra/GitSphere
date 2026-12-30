@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/lindelof.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lindelof/awesome-web-effect"><b>lindelof/awesome-web-effect</b></a><br><sub>A series of exquisite and compact web page cool effects</sub></td>
-<td align="right"><b>3,174</b></td>
+<td align="right"><b>3,171</b></td>
 <td align="right">201</td>
 <td>—</td>
 </tr>
@@ -417,8 +417,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/raine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raine/workmux"><b>raine/workmux</b></a><br><sub>git worktrees + tmux windows for zero-friction parallel dev</sub></td>
-<td align="right"><b>3,137</b></td>
-<td align="right">301</td>
+<td align="right"><b>3,141</b></td>
+<td align="right">300</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -431,21 +431,21 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/dalathegreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalathegreat/Battery-Emulator"><b>dalathegreat/Battery-Emulator</b></a><br><sub>This revolutionary software enables EV battery packs to be easily reused for stationary storage in combination with sol…</sub></td>
-<td align="right"><b>3,097</b></td>
-<td align="right">453</td>
+<td align="right"><b>3,100</b></td>
+<td align="right">450</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/mstorsjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mstorsjo/llvm-mingw"><b>mstorsjo/llvm-mingw</b></a><br><sub>An LLVM/Clang/LLD based mingw-w64 toolchain</sub></td>
-<td align="right"><b>3,094</b></td>
-<td align="right">281</td>
+<td align="right"><b>3,096</b></td>
+<td align="right">279</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/Metabolix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Metabolix/HackBGRT"><b>Metabolix/HackBGRT</b></a><br><sub>Windows boot logo changer for UEFI systems</sub></td>
-<td align="right"><b>3,018</b></td>
+<td align="right"><b>3,021</b></td>
 <td align="right">293</td>
 <td>C#</td>
 </tr>
@@ -466,15 +466,15 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/henki-robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henki-robotics/robotics_essentials_ros2"><b>henki-robotics/robotics&#95;essentials&#95;ros2</b></a><br><sub>Learn the basics of robotics through hands-on experience using ROS 2 and Gazebo simulation.</sub></td>
-<td align="right"><b>2,745</b></td>
-<td align="right">307</td>
+<td align="right"><b>2,748</b></td>
+<td align="right">309</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/richardtop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richardtop/CalendarKit"><b>richardtop/CalendarKit</b></a><br><sub>Calendar for Apple platforms in Swift</sub></td>
-<td align="right"><b>2,707</b></td>
-<td align="right">364</td>
+<td align="right"><b>2,705</b></td>
+<td align="right">365</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -487,21 +487,21 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/anyio"><b>agronholm/anyio</b></a><br><sub>High level asynchronous concurrency and networking framework that works on top of either Trio or asyncio</sub></td>
-<td align="right"><b>2,591</b></td>
-<td align="right">406</td>
+<td align="right"><b>2,590</b></td>
+<td align="right">411</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/tphakala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tphakala/birdnet-go"><b>tphakala/birdnet-go</b></a><br><sub>Self-hosted realtime soundscape analyser for birds, bats and other wildlife. Multi-model local AI inference, runs 24/7…</sub></td>
-<td align="right"><b>2,564</b></td>
+<td align="right"><b>2,574</b></td>
 <td align="right">228</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/jareware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jareware/css-architecture"><b>jareware/css-architecture</b></a><br><sub>8 simple rules for a robust, scalable CSS architecture</sub></td>
-<td align="right"><b>2,553</b></td>
+<td align="right"><b>2,554</b></td>
 <td align="right">126</td>
 <td>—</td>
 </tr>
@@ -509,14 +509,14 @@
 <td align="right">70</td>
 <td><img src="https://github.com/Nelarius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nelarius/imnodes"><b>Nelarius/imnodes</b></a><br><sub>A small, dependency-free node editor for dear imgui</sub></td>
 <td align="right"><b>2,507</b></td>
-<td align="right">313</td>
+<td align="right">312</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/bungle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bungle/awesome-resty"><b>bungle/awesome-resty</b></a><br><sub>A List of Quality OpenResty Libraries, and Resources.</sub></td>
 <td align="right"><b>2,477</b></td>
-<td align="right">261</td>
+<td align="right">262</td>
 <td>—</td>
 </tr>
 <tr>
@@ -529,23 +529,23 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/sqlacodegen"><b>agronholm/sqlacodegen</b></a><br><sub>Automatic model code generator for SQLAlchemy</sub></td>
-<td align="right"><b>2,374</b></td>
-<td align="right">289</td>
+<td align="right"><b>2,375</b></td>
+<td align="right">292</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/aleksilassila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleksilassila/reiverr"><b>aleksilassila/reiverr</b></a><br><sub>Selfhosted Netflix</sub></td>
-<td align="right"><b>2,371</b></td>
-<td align="right">72</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/Matoking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matoking/protontricks"><b>Matoking/protontricks</b></a><br><sub>A wrapper that does winetricks things for Proton enabled games, requires Winetricks.</sub></td>
+<td align="right"><b>2,374</b></td>
+<td align="right">56</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/Matoking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matoking/protontricks"><b>Matoking/protontricks</b></a><br><sub>A wrapper that does winetricks things for Proton enabled games, requires Winetricks.</sub></td>
-<td align="right"><b>2,367</b></td>
-<td align="right">56</td>
-<td>Python</td>
+<td><img src="https://github.com/aleksilassila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleksilassila/reiverr"><b>aleksilassila/reiverr</b></a><br><sub>Selfhosted Netflix</sub></td>
+<td align="right"><b>2,370</b></td>
+<td align="right">72</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -557,14 +557,14 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/FakeFishGames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FakeFishGames/Barotrauma"><b>FakeFishGames/Barotrauma</b></a><br><sub>A 2D online multiplayer game taking place in a submarine travelling through the icy depths of Jupiter&#39;s moon Europa.</sub></td>
-<td align="right"><b>2,326</b></td>
+<td align="right"><b>2,327</b></td>
 <td align="right">490</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-SUPIR"><b>kijai/ComfyUI-SUPIR</b></a><br><sub>SUPIR upscaling wrapper for ComfyUI</sub></td>
-<td align="right"><b>2,310</b></td>
+<td align="right"><b>2,311</b></td>
 <td align="right">125</td>
 <td>Python</td>
 </tr>
@@ -578,8 +578,8 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/marzer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marzer/tomlplusplus"><b>marzer/tomlplusplus</b></a><br><sub>Header-only TOML config file parser and serializer for C++17.</sub></td>
-<td align="right"><b>2,218</b></td>
-<td align="right">235</td>
+<td align="right"><b>2,219</b></td>
+<td align="right">238</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -592,14 +592,14 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/jarikomppa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jarikomppa/soloud"><b>jarikomppa/soloud</b></a><br><sub>Free, easy, portable audio engine for games</sub></td>
-<td align="right"><b>2,211</b></td>
+<td align="right"><b>2,214</b></td>
 <td align="right">358</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/andrumak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrumak/MyBox"><b>andrumak/MyBox</b></a><br><sub>MyBox is a set of attributes, tools and extensions for Unity</sub></td>
-<td align="right"><b>2,192</b></td>
+<td align="right"><b>2,194</b></td>
 <td align="right">245</td>
 <td>C#</td>
 </tr>
@@ -613,14 +613,14 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/memononen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/memononen/nanosvg"><b>memononen/nanosvg</b></a><br><sub>Simple stupid SVG parser</sub></td>
-<td align="right"><b>2,049</b></td>
-<td align="right">428</td>
+<td align="right"><b>2,050</b></td>
+<td align="right">427</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/CoderGamester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoderGamester/mcp-unity"><b>CoderGamester/mcp-unity</b></a><br><sub>Model Context Protocol (MCP) plugin to connect with Unity Editor — designed for Cursor, Claude Code, Codex, Windsurf an…</sub></td>
-<td align="right"><b>2,025</b></td>
+<td align="right"><b>2,026</b></td>
 <td align="right">251</td>
 <td>C#</td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/imcvampire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imcvampire/vue-axios"><b>imcvampire/vue-axios</b></a><br><sub>A small wrapper for integrating axios to Vuejs</sub></td>
-<td align="right"><b>1,995</b></td>
+<td align="right"><b>1,996</b></td>
 <td align="right">173</td>
 <td>JavaScript</td>
 </tr>

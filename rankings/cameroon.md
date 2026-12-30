@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Idem-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Idem-AI/idem"><b>Idem-AI/idem</b></a><br><sub>AI THAT CREATES PROFITABLE BUSINESSES</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
-- **Location discovery:** term 48 of 115 in round 1.
+- **Location discovery:** term 51 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

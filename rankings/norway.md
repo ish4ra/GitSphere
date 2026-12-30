@@ -340,14 +340,14 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/HansKristian-Work.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HansKristian-Work/vkd3d-proton"><b>HansKristian-Work/vkd3d-proton</b></a><br><sub>Fork of VKD3D. Development branches for Proton&#39;s Direct3D 12 implementation.</sub></td>
-<td align="right"><b>3,116</b></td>
-<td align="right">435</td>
+<td align="right"><b>3,120</b></td>
+<td align="right">439</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/djkaty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djkaty/Il2CppInspector"><b>djkaty/Il2CppInspector</b></a><br><sub>Powerful automated tool for reverse engineering Unity IL2CPP binaries</sub></td>
-<td align="right"><b>3,076</b></td>
+<td align="right"><b>3,077</b></td>
 <td align="right">586</td>
 <td>C</td>
 </tr>
@@ -361,14 +361,14 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/xyproto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xyproto/algernon"><b>xyproto/algernon</b></a><br><sub>Small self-contained pure-Go web server with Lua, Teal, Markdown, HTTP/2, QUIC, Redis, TypeScript, npm-less React 19, S…</sub></td>
-<td align="right"><b>3,033</b></td>
+<td align="right"><b>3,034</b></td>
 <td align="right">151</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/Flangvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Flangvik/SharpCollection"><b>Flangvik/SharpCollection</b></a><br><sub>Nightly builds of common C# offensive tools, fresh from their respective master branches built and released in a CDI fa…</sub></td>
-<td align="right"><b>3,022</b></td>
+<td align="right"><b>3,023</b></td>
 <td align="right">398</td>
 <td>—</td>
 </tr>
@@ -376,42 +376,42 @@
 <td align="right">51</td>
 <td><img src="https://github.com/angularsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angularsen/UnitsNet"><b>angularsen/UnitsNet</b></a><br><sub>Makes life working with units of measurement just a little bit better.</sub></td>
 <td align="right"><b>2,976</b></td>
-<td align="right">420</td>
+<td align="right">421</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/fram-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fram-x/FluidTransitions"><b>fram-x/FluidTransitions</b></a><br><sub>Fluid Transitions for React Navigation</sub></td>
-<td align="right"><b>2,906</b></td>
+<td align="right"><b>2,905</b></td>
 <td align="right">189</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/didriksg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/didriksg/Crisp"><b>didriksg/Crisp</b></a><br><sub>Every display control macOS hides, in one menu bar app: sharp HiDPI/Retina scaling (no more blurry or tiny text), DDC b…</sub></td>
+<td align="right"><b>2,862</b></td>
+<td align="right">152</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/Lokaltog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lokaltog/vim-powerline"><b>Lokaltog/vim-powerline</b></a> <sub>archived</sub><br><sub>Moved to powerline/powerline.</sub></td>
 <td align="right"><b>2,844</b></td>
 <td align="right">364</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">54</td>
-<td><img src="https://github.com/didriksg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/didriksg/Crisp"><b>didriksg/Crisp</b></a><br><sub>Every display control macOS hides, in one menu bar app: sharp HiDPI/Retina scaling (no more blurry or tiny text), DDC b…</sub></td>
-<td align="right"><b>2,837</b></td>
-<td align="right">152</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">55</td>
 <td><img src="https://github.com/prasmussen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prasmussen/chrome-cli"><b>prasmussen/chrome-cli</b></a><br><sub>Control Google Chrome from the command line</sub></td>
-<td align="right"><b>2,817</b></td>
+<td align="right"><b>2,818</b></td>
 <td align="right">108</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/Codehagen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Codehagen/Badget"><b>Codehagen/Badget</b></a><br><sub>Badget aims to simplify financial management with a user-friendly interface and robust backend</sub></td>
-<td align="right"><b>2,769</b></td>
-<td align="right">299</td>
+<td align="right"><b>2,770</b></td>
+<td align="right">298</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/mathialo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathialo/bython"><b>mathialo/bython</b></a><br><sub>Python with braces. Because python is awesome, but whitespace is awful.</sub></td>
-<td align="right"><b>2,718</b></td>
+<td align="right"><b>2,719</b></td>
 <td align="right">109</td>
 <td>Python</td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/olefredrik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olefredrik/FoundationPress"><b>olefredrik/FoundationPress</b></a> <sub>archived</sub><br><sub>FoundationPress is a WordPress starter theme based on Foundation 6 by Zurb</sub></td>
-<td align="right"><b>2,650</b></td>
+<td align="right"><b>2,649</b></td>
 <td align="right">802</td>
 <td>PHP</td>
 </tr>
@@ -453,27 +453,27 @@
 <td align="right">62</td>
 <td><img src="https://github.com/pokepetter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pokepetter/ursina"><b>pokepetter/ursina</b></a><br><sub>A 3D and 2D game engine for Python</sub></td>
 <td align="right"><b>2,628</b></td>
-<td align="right">363</td>
+<td align="right">364</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/sanderland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanderland/katrain"><b>sanderland/katrain</b></a><br><sub>Improve your Baduk skills by training with KataGo!</sub></td>
-<td align="right"><b>2,586</b></td>
-<td align="right">333</td>
+<td align="right"><b>2,590</b></td>
+<td align="right">335</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/antonbabenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonbabenko/terraform-best-practices"><b>antonbabenko/terraform-best-practices</b></a><br><sub>Terraform Best Practices free ebook translated into 🇬🇧🇦🇪🇧🇦🇧🇷🇫🇷🇬🇪🇩🇪🇬🇷🇮🇱🇮🇳🇮🇩🇮🇹🇯🇵🇰🇷🇵🇱🇷🇴🇨�…</sub></td>
 <td align="right"><b>2,579</b></td>
-<td align="right">557</td>
+<td align="right">558</td>
 <td>HCL</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/magnars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/magnars/multiple-cursors.el"><b>magnars/multiple-cursors.el</b></a><br><sub>Multiple cursors for emacs.</sub></td>
-<td align="right"><b>2,573</b></td>
+<td align="right"><b>2,574</b></td>
 <td align="right">170</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -487,21 +487,21 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/oleeskild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oleeskild/obsidian-digital-garden"><b>oleeskild/obsidian-digital-garden</b></a></td>
-<td align="right"><b>2,557</b></td>
-<td align="right">231</td>
+<td align="right"><b>2,558</b></td>
+<td align="right">232</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/antonbabenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonbabenko/terraform-skill"><b>antonbabenko/terraform-skill</b></a><br><sub>Terraform &amp; OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns</sub></td>
-<td align="right"><b>2,549</b></td>
-<td align="right">234</td>
+<td align="right"><b>2,550</b></td>
+<td align="right">235</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Shuffle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shuffle/Shuffle"><b>Shuffle/Shuffle</b></a><br><sub>Shuffle: A general purpose security automation platform. Our focus is on collaboration and resource sharing.</sub></td>
-<td align="right"><b>2,538</b></td>
+<td align="right"><b>2,541</b></td>
 <td align="right">452</td>
 <td>JavaScript</td>
 </tr>
@@ -509,55 +509,55 @@
 <td align="right">70</td>
 <td><img src="https://github.com/3lvis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3lvis/SwiftSync"><b>3lvis/SwiftSync</b></a><br><sub>JSON to SwiftData and back. SwiftData Sync.</sub></td>
 <td align="right"><b>2,538</b></td>
-<td align="right">259</td>
+<td align="right">258</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/geoman-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geoman-io/leaflet-geoman"><b>geoman-io/leaflet-geoman</b></a><br><sub>🍂🗺️ The most powerful leaflet plugin for drawing and editing geometry layers</sub></td>
-<td align="right"><b>2,439</b></td>
-<td align="right">450</td>
+<td align="right"><b>2,440</b></td>
+<td align="right">449</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/bitfocus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitfocus/companion"><b>bitfocus/companion</b></a><br><sub>Bitfocus Companion enables the Elgato Stream Deck and other controllers to be a professional shotbox surface for an inc…</sub></td>
-<td align="right"><b>2,405</b></td>
-<td align="right">610</td>
+<td align="right"><b>2,407</b></td>
+<td align="right">608</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/0Chencc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0Chencc/clawgod"><b>0Chencc/clawgod</b></a><br><sub>ClawGod is a runtime patch applied to the official Claude Code. It continues to be supported with each version update.</sub></td>
-<td align="right"><b>2,388</b></td>
-<td align="right">385</td>
+<td align="right"><b>2,398</b></td>
+<td align="right">386</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/iver56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iver56/audiomentations"><b>iver56/audiomentations</b></a><br><sub>A Python library for audio data augmentation. Useful for making audio ML models work well in the real world, not just i…</sub></td>
-<td align="right"><b>2,346</b></td>
-<td align="right">238</td>
+<td align="right"><b>2,347</b></td>
+<td align="right">240</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/jonhoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonhoo/left-right"><b>jonhoo/left-right</b></a><br><sub>A lock-free, read-optimized, concurrency primitive.</sub></td>
+<td align="right"><b>2,313</b></td>
+<td align="right">118</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/onmyway133.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onmyway133/PushNotifications"><b>onmyway133/PushNotifications</b></a><br><sub>🐉 A macOS, Linux, Windows app to test push notifications on iOS and Android</sub></td>
 <td align="right"><b>2,312</b></td>
 <td align="right">187</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
-<td><img src="https://github.com/jonhoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonhoo/left-right"><b>jonhoo/left-right</b></a><br><sub>A lock-free, read-optimized, concurrency primitive.</sub></td>
-<td align="right"><b>2,311</b></td>
-<td align="right">118</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">77</td>
 <td><img src="https://github.com/Foxboron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Foxboron/sbctl"><b>Foxboron/sbctl</b></a><br><sub>:computer: :lock: :key: Secure Boot key manager</sub></td>
-<td align="right"><b>2,305</b></td>
+<td align="right"><b>2,306</b></td>
 <td align="right">117</td>
 <td>Go</td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/jonhoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonhoo/inferno"><b>jonhoo/inferno</b></a><br><sub>A Rust port of FlameGraph</sub></td>
-<td align="right"><b>2,186</b></td>
+<td align="right"><b>2,187</b></td>
 <td align="right">164</td>
 <td>Rust</td>
 </tr>
@@ -585,15 +585,15 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/haraldk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haraldk/TwelveMonkeys"><b>haraldk/TwelveMonkeys</b></a><br><sub>TwelveMonkeys ImageIO: Additional plug-ins and extensions for Java&#39;s ImageIO</sub></td>
-<td align="right"><b>2,162</b></td>
-<td align="right">346</td>
+<td align="right"><b>2,163</b></td>
+<td align="right">349</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/thebjorn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebjorn/pydeps"><b>thebjorn/pydeps</b></a><br><sub>Python Module Dependency graphs</sub></td>
 <td align="right"><b>2,127</b></td>
-<td align="right">133</td>
+<td align="right">135</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -606,21 +606,21 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/shcherbak-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shcherbak-ai/contextgem"><b>shcherbak-ai/contextgem</b></a><br><sub>Extract structured data and insights from documents using LLMs and decision models</sub></td>
-<td align="right"><b>2,111</b></td>
-<td align="right">190</td>
+<td align="right"><b>2,112</b></td>
+<td align="right">191</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/JackHack96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JackHack96/EasyEffects-Presets"><b>JackHack96/EasyEffects-Presets</b></a><br><sub>Collection of PulseEffects presets</sub></td>
-<td align="right"><b>2,050</b></td>
+<td align="right"><b>2,053</b></td>
 <td align="right">148</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/jonhoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonhoo/fantoccini"><b>jonhoo/fantoccini</b></a><br><sub>A high-level API for programmatically interacting with web pages through WebDriver.</sub></td>
-<td align="right"><b>2,041</b></td>
+<td align="right"><b>2,040</b></td>
 <td align="right">137</td>
 <td>Rust</td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/davda54.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davda54/sam"><b>davda54/sam</b></a><br><sub>SAM: Sharpness-Aware Minimization (PyTorch)</sub></td>
-<td align="right"><b>1,986</b></td>
+<td align="right"><b>1,987</b></td>
 <td align="right">209</td>
 <td>Python</td>
 </tr>
@@ -648,23 +648,23 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/Themaister.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Themaister/Granite"><b>Themaister/Granite</b></a><br><sub>My personal Vulkan renderer</sub></td>
-<td align="right"><b>1,974</b></td>
-<td align="right">178</td>
+<td align="right"><b>1,975</b></td>
+<td align="right">179</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/atmoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atmoz/sftp"><b>atmoz/sftp</b></a><br><sub>Securely share your files</sub></td>
-<td align="right"><b>1,926</b></td>
-<td align="right">830</td>
-<td>Shell</td>
+<td><img src="https://github.com/olalie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olalie/tapmap"><b>olalie/tapmap</b></a><br><sub>Watch your computer connect across the internet in real time. Discover the world behind your apps.</sub></td>
+<td align="right"><b>1,953</b></td>
+<td align="right">119</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/olalie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olalie/tapmap"><b>olalie/tapmap</b></a><br><sub>Watch your computer connect across the internet in real time. Discover the world behind your apps.</sub></td>
-<td align="right"><b>1,907</b></td>
-<td align="right">115</td>
-<td>Python</td>
+<td><img src="https://github.com/atmoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atmoz/sftp"><b>atmoz/sftp</b></a><br><sub>Securely share your files</sub></td>
+<td align="right"><b>1,927</b></td>
+<td align="right">829</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -749,7 +749,7 @@
 | CSS | 1 | ▋ | 9.6k | #9 <a href="https://github.com/kmaasrud/awesome-obsidian">kmaasrud/awesome-obsidian</a> |
 | HTML | 1 | ▋ | 4.8k | #27 <a href="https://github.com/atlemo/SubtlePatterns">atlemo/SubtlePatterns</a> |
 | Kotlin | 1 | ▋ | 3.6k | #41 <a href="https://github.com/edvin/tornadofx">edvin/tornadofx</a> |
-| Vim Script | 1 | ▋ | 2.8k | #53 <a href="https://github.com/Lokaltog/vim-powerline">Lokaltog/vim-powerline</a> |
+| Vim Script | 1 | ▋ | 2.8k | #54 <a href="https://github.com/Lokaltog/vim-powerline">Lokaltog/vim-powerline</a> |
 | Objective-C | 1 | ▋ | 2.8k | #55 <a href="https://github.com/prasmussen/chrome-cli">prasmussen/chrome-cli</a> |
 | TeX | 1 | ▋ | 2.7k | #57 <a href="https://github.com/dnl-blkv/mcdowell-cv">dnl-blkv/mcdowell-cv</a> |
 | PHP | 1 | ▋ | 2.6k | #60 <a href="https://github.com/olefredrik/FoundationPress">olefredrik/FoundationPress</a> |

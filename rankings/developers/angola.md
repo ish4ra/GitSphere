@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/alberto-rj"><img src="https://avatars.githubusercontent.com/u/160677568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alberto-rj"><b>Alberto José</b></a><br><sub>&#64;alberto-rj</sub></td>
-<td align="right"><b>67</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">39</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
@@ -577,38 +577,38 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/Keybachira"><img src="https://avatars.githubusercontent.com/u/189608125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keybachira"><b>Aquiles&#95;Bachira</b></a><br><sub>&#64;Keybachira</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">53</td>
-<td><sub>Angola</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/manuelluvuvamo"><img src="https://avatars.githubusercontent.com/u/65790902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuelluvuvamo"><b>Manuel António Luvuvamo</b></a><br><sub>&#64;manuelluvuvamo</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">39</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/antonio-nicolau"><img src="https://avatars.githubusercontent.com/u/67912928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonio-nicolau"><b>António Nicolau</b></a><br><sub>&#64;antonio-nicolau</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">29</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/josymarss"><img src="https://avatars.githubusercontent.com/u/15615782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josymarss"><b>Josemar da Silva</b></a><br><sub>&#64;josymarss</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">19</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/Nicasiomarques"><img src="https://avatars.githubusercontent.com/u/16815826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nicasiomarques"><b>Nicasio Silva</b></a><br><sub>&#64;Nicasiomarques</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">87</td>
 <td><sub>Luanda, Angola</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/Keybachira"><img src="https://avatars.githubusercontent.com/u/189608125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keybachira"><b>Aquiles&#95;Bachira</b></a><br><sub>&#64;Keybachira</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">53</td>
+<td><sub>Angola</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -1689,8 +1689,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,304 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 83 of 134 in round 1.
+- Organizations are excluded. 2,300 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 86 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

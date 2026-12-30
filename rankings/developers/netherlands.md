@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/shawnwildermuth"><img src="https://avatars.githubusercontent.com/u/568272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawnwildermuth"><b>Shawn Wildermuth</b></a><br><sub>&#64;shawnwildermuth</sub></td>
-<td align="right"><b>1,438</b></td>
+<td align="right"><b>1,439</b></td>
 <td align="right">147</td>
 <td><sub>Den Haag, NL</sub></td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/lucasbento"><img src="https://avatars.githubusercontent.com/u/6207220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucasbento"><b>Lucas Bento</b></a><br><sub>&#64;lucasbento</sub></td>
-<td align="right"><b>1,152</b></td>
+<td align="right"><b>1,153</b></td>
 <td align="right">148</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 140 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 140 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/daGrevis"><img src="https://avatars.githubusercontent.com/u/509529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daGrevis"><b>Raitis Stengrevics</b></a><br><sub>&#64;daGrevis</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">39</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/davispuh"><img src="https://avatars.githubusercontent.com/u/651800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davispuh"><b>Dāvis</b></a><br><sub>&#64;davispuh</sub></td>
-<td align="right"><b>86</b></td>
+<td align="right"><b>87</b></td>
 <td align="right">211</td>
 <td><sub>Latvia</sub></td>
 </tr>
@@ -777,10 +777,10 @@
 | 143 | [Pēteris Paikens](https://github.com/PeterisP) <sub>&#64;PeterisP</sub> | **39** | 23 | <sub>Riga, Latvia</sub> |
 | 144 | [ReWoxi](https://github.com/Meinos10) <sub>&#64;Meinos10</sub> | **39** | 19 | <sub>Latvia</sub> |
 | 145 | [Markuss Demidovs](https://github.com/MarkDemidovs) <sub>&#64;MarkDemidovs</sub> | **38** | 28 | <sub>latvia, valmiera</sub> |
-| 146 | [Artem Smirnov](https://github.com/urpylka) <sub>&#64;urpylka</sub> | **37** | 182 | <sub>Riga, Latvia</sub> |
-| 147 | [Dmitrijs Balcers](https://github.com/dmitrijs-balcers) <sub>&#64;dmitrijs-balcers</sub> | **37** | 40 | <sub>Riga, Latvia</sub> |
-| 148 | [Rihards Paskausks](https://github.com/paskausks) <sub>&#64;paskausks</sub> | **37** | 27 | <sub>Riga, Latvia</sub> |
-| 149 | [Triassic](https://github.com/RealTriassic) <sub>&#64;RealTriassic</sub> | **37** | 12 | <sub>Riga, Latvia</sub> |
+| 146 | [Triassic](https://github.com/RealTriassic) <sub>&#64;RealTriassic</sub> | **38** | 12 | <sub>Riga, Latvia</sub> |
+| 147 | [Artem Smirnov](https://github.com/urpylka) <sub>&#64;urpylka</sub> | **37** | 182 | <sub>Riga, Latvia</sub> |
+| 148 | [Dmitrijs Balcers](https://github.com/dmitrijs-balcers) <sub>&#64;dmitrijs-balcers</sub> | **37** | 40 | <sub>Riga, Latvia</sub> |
+| 149 | [Rihards Paskausks](https://github.com/paskausks) <sub>&#64;paskausks</sub> | **37** | 27 | <sub>Riga, Latvia</sub> |
 | 150 | [Oleg Anastasyev](https://github.com/m0nstermind) <sub>&#64;m0nstermind</sub> | **37** | 2 | <sub>Riga</sub> |
 | 151 | [ncla](https://github.com/ncla) <sub>&#64;ncla</sub> | **36** | 46 | <sub>Latvia</sub> |
 | 152 | [Aiva Jaundžeikare](https://github.com/MiAmigaAiva) <sub>&#64;MiAmigaAiva</sub> | **36** | 22 | <sub>Latvia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,444 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 46 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

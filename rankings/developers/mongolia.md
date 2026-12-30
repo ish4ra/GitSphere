@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 826</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1232,14 +1232,14 @@
 | 582 | [Khuselbayar Enkhmunkh](https://github.com/kusule1351-hue) <sub>&#64;kusule1351-hue</sub> | **2** | 14 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 583 | [Shinebayar](https://github.com/shinebayar) <sub>&#64;shinebayar</sub> | **2** | 14 | <sub>Mongolia</sub> |
 | 584 | [iconnnjka&#95;](https://github.com/iconnnjka) <sub>&#64;iconnnjka</sub> | **2** | 13 | <sub>Mongolia</sub> |
-| 585 | [munkhOrgilKing](https://github.com/munkhorgi) <sub>&#64;munkhorgi</sub> | **2** | 13 | <sub>mongolia</sub> |
-| 586 | [Munkhzul Boldbaatar](https://github.com/Munkhzulne) <sub>&#64;Munkhzulne</sub> | **2** | 13 | <sub>Mongolia</sub> |
-| 587 | [Nurjol Badyelkhan](https://github.com/Nurjol) <sub>&#64;Nurjol</sub> | **2** | 13 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 588 | [Sumyakhuu Ganbayar](https://github.com/bashuu) <sub>&#64;bashuu</sub> | **2** | 12 | <sub>mongolia</sub> |
-| 589 | [Bayasgalan A](https://github.com/BayasgalanA) <sub>&#64;BayasgalanA</sub> | **2** | 12 | <sub>Ulaanbaatar Mongolia</sub> |
-| 590 | [Enkhtulga](https://github.com/enkhtulga) <sub>&#64;enkhtulga</sub> | **2** | 12 | <sub>Ulaanbaatar, Mongolia.</sub> |
-| 591 | [jargalbaatar](https://github.com/gijan) <sub>&#64;gijan</sub> | **2** | 12 | <sub>Mongolia</sub> |
-| 592 | [laikhan](https://github.com/laikhan) <sub>&#64;laikhan</sub> | **2** | 12 | <sub>Mongolia</sub> |
+| 585 | [laikhan](https://github.com/laikhan) <sub>&#64;laikhan</sub> | **2** | 13 | <sub>Mongolia</sub> |
+| 586 | [munkhOrgilKing](https://github.com/munkhorgi) <sub>&#64;munkhorgi</sub> | **2** | 13 | <sub>mongolia</sub> |
+| 587 | [Munkhzul Boldbaatar](https://github.com/Munkhzulne) <sub>&#64;Munkhzulne</sub> | **2** | 13 | <sub>Mongolia</sub> |
+| 588 | [Nurjol Badyelkhan](https://github.com/Nurjol) <sub>&#64;Nurjol</sub> | **2** | 13 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 589 | [Sumyakhuu Ganbayar](https://github.com/bashuu) <sub>&#64;bashuu</sub> | **2** | 12 | <sub>mongolia</sub> |
+| 590 | [Bayasgalan A](https://github.com/BayasgalanA) <sub>&#64;BayasgalanA</sub> | **2** | 12 | <sub>Ulaanbaatar Mongolia</sub> |
+| 591 | [Enkhtulga](https://github.com/enkhtulga) <sub>&#64;enkhtulga</sub> | **2** | 12 | <sub>Ulaanbaatar, Mongolia.</sub> |
+| 592 | [jargalbaatar](https://github.com/gijan) <sub>&#64;gijan</sub> | **2** | 12 | <sub>Mongolia</sub> |
 | 593 | [Omunkhuush](https://github.com/Omunkhuush) <sub>&#64;Omunkhuush</sub> | **2** | 12 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 594 | [Otgonbaatar](https://github.com/Otgonbaatar-B) <sub>&#64;Otgonbaatar-B</sub> | **2** | 12 | <sub>Ulaanbaatar Mongolia</sub> |
 | 595 | [Sarnai](https://github.com/Sarnai1008) <sub>&#64;Sarnai1008</sub> | **2** | 12 | <sub>Ulaanbaatar</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,708 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,699 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 150 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

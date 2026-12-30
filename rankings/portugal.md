@@ -221,28 +221,28 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/learn-to-send-email-via-google-script-html-no-server"><b>dwyl/learn-to-send-email-via-google-script-html-no-server</b></a><br><sub>:email: An Example of using an HTML form (e.g: &quot;Contact Us&quot; on a website) to send Email without a Backend Server (using…</sub></td>
-<td align="right"><b>3,206</b></td>
+<td align="right"><b>3,207</b></td>
 <td align="right">892</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/leafac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leafac/kill-the-newsletter"><b>leafac/kill-the-newsletter</b></a><br><sub>Convert email newsletters into Atom feeds</sub></td>
-<td align="right"><b>3,152</b></td>
+<td align="right"><b>3,151</b></td>
 <td align="right">145</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/html-css-course"><b>jonasschmedtmann/html-css-course</b></a><br><sub>Starter files, final projects, and FAQ for my HTML + CSS course</sub></td>
-<td align="right"><b>3,084</b></td>
+<td align="right"><b>3,081</b></td>
 <td align="right">2,330</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/dresende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dresende/node-orm2"><b>dresende/node-orm2</b></a><br><sub>Object Relational Mapping</sub></td>
-<td align="right"><b>3,042</b></td>
+<td align="right"><b>3,043</b></td>
 <td align="right">363</td>
 <td>JavaScript</td>
 </tr>
@@ -256,14 +256,14 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/nunocoracao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunocoracao/blowfish"><b>nunocoracao/blowfish</b></a><br><sub>Personal Website &amp; Blog Theme for Hugo</sub></td>
-<td align="right"><b>2,968</b></td>
-<td align="right">759</td>
+<td align="right"><b>2,973</b></td>
+<td align="right">762</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/elizabetdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elizabetdev/react-kawaii"><b>elizabetdev/react-kawaii</b></a><br><sub>Cute SVG React Components</sub></td>
-<td align="right"><b>2,963</b></td>
+<td align="right"><b>2,965</b></td>
 <td align="right">109</td>
 <td>TypeScript</td>
 </tr>
@@ -271,20 +271,20 @@
 <td align="right">36</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/repo-badges"><b>dwyl/repo-badges</b></a><br><sub>:star: Use repo badges (build passing, coverage, etc) in your readme/markdown file to signal code quality in a project.</sub></td>
 <td align="right"><b>2,924</b></td>
-<td align="right">1,186</td>
+<td align="right">1,185</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/gitscrum-core.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitscrum-core/laravel-gitscrum"><b>gitscrum-core/laravel-gitscrum</b></a><br><sub>GitScrum is a Project Management Tool, developed to help entrepreneurs, freelancers, managers, and teams Skyrocket thei…</sub></td>
-<td align="right"><b>2,904</b></td>
-<td align="right">703</td>
+<td align="right"><b>2,901</b></td>
+<td align="right">702</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/gdbinit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdbinit/MachOView"><b>gdbinit/MachOView</b></a><br><sub>MachOView fork</sub></td>
-<td align="right"><b>2,877</b></td>
+<td align="right"><b>2,876</b></td>
 <td align="right">718</td>
 <td>C</td>
 </tr>
@@ -298,15 +298,15 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/kevinchappell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevinchappell/formBuilder"><b>kevinchappell/formBuilder</b></a><br><sub>A jQuery plugin for drag and drop form creation</sub></td>
-<td align="right"><b>2,709</b></td>
+<td align="right"><b>2,711</b></td>
 <td align="right">1,411</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/joaocarvalhoopen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaocarvalhoopen/How_to_learn_modern_Rust"><b>joaocarvalhoopen/How&#95;to&#95;learn&#95;modern&#95;Rust</b></a><br><sub>A guide to the adventurer.</sub></td>
-<td align="right"><b>2,696</b></td>
-<td align="right">79</td>
+<td align="right"><b>2,695</b></td>
+<td align="right">80</td>
 <td>—</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/eglot"><b>joaotavora/eglot</b></a><br><sub>A client for Language Server Protocol servers</sub></td>
-<td align="right"><b>2,576</b></td>
+<td align="right"><b>2,577</b></td>
 <td align="right">212</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -339,43 +339,43 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/pakerwreah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pakerwreah/Calendr"><b>pakerwreah/Calendr</b></a><br><sub>Menu bar calendar for macOS - MVVM &#124; RxSwift &#124; AppKit &#124; SwiftUI</sub></td>
-<td align="right"><b>2,493</b></td>
-<td align="right">109</td>
-<td>Swift</td>
+<td><img src="https://github.com/endurain-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/endurain-project/endurain"><b>endurain-project/endurain</b></a><br><sub>Endurain is a self-hosted fitness tracking service designed to give users full control over their data and hosting envi…</sub></td>
+<td align="right"><b>2,501</b></td>
+<td align="right">173</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/endurain-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/endurain-project/endurain"><b>endurain-project/endurain</b></a><br><sub>Endurain is a self-hosted fitness tracking service designed to give users full control over their data and hosting envi…</sub></td>
-<td align="right"><b>2,484</b></td>
-<td align="right">168</td>
-<td>Python</td>
+<td><img src="https://github.com/pakerwreah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pakerwreah/Calendr"><b>pakerwreah/Calendr</b></a><br><sub>Menu bar calendar for macOS - MVVM &#124; RxSwift &#124; AppKit &#124; SwiftUI</sub></td>
+<td align="right"><b>2,496</b></td>
+<td align="right">109</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/abo-abo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abo-abo/swiper"><b>abo-abo/swiper</b></a><br><sub>Ivy - a generic completion frontend for Emacs, Swiper - isearch with an overview, and more. Oh, man!</sub></td>
 <td align="right"><b>2,438</b></td>
-<td align="right">332</td>
+<td align="right">331</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/justdjango.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justdjango/django-ecommerce"><b>justdjango/django-ecommerce</b></a><br><sub>An e-commerce website built with Django</sub></td>
-<td align="right"><b>2,365</b></td>
-<td align="right">1,718</td>
+<td align="right"><b>2,363</b></td>
+<td align="right">1,717</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/PageTransitions"><b>codrops/PageTransitions</b></a><br><sub>A showcase collection of various page transition effects using CSS animations.</sub></td>
-<td align="right"><b>2,321</b></td>
+<td align="right"><b>2,322</b></td>
 <td align="right">445</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/psenough.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/psenough/teach_yourself_demoscene_in_14_days"><b>psenough/teach&#95;yourself&#95;demoscene&#95;in&#95;14&#95;days</b></a><br><sub>A guide to learn and become active in the demoscene within a couple of weeks</sub></td>
-<td align="right"><b>2,312</b></td>
+<td align="right"><b>2,313</b></td>
 <td align="right">63</td>
 <td>—</td>
 </tr>
@@ -396,21 +396,21 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
-<td align="right"><b>2,192</b></td>
-<td align="right">433</td>
+<td align="right"><b>2,202</b></td>
+<td align="right">441</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/force-graph"><b>vasturiano/force-graph</b></a><br><sub>Force-directed graph rendered on HTML5 canvas</sub></td>
-<td align="right"><b>2,187</b></td>
+<td align="right"><b>2,188</b></td>
 <td align="right">286</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/rochacbruno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rochacbruno/py2rs"><b>rochacbruno/py2rs</b></a><br><sub>A quick reference guide for the Pythonista in the process of becoming a Rustacean</sub></td>
-<td align="right"><b>2,092</b></td>
+<td align="right"><b>2,093</b></td>
 <td align="right">75</td>
 <td>CSS</td>
 </tr>
@@ -418,20 +418,20 @@
 <td align="right">57</td>
 <td><img src="https://github.com/r00t-3xp10it.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r00t-3xp10it/venom"><b>r00t-3xp10it/venom</b></a><br><sub>venom - C2 shellcode generator/compiler/handler</sub></td>
 <td align="right"><b>1,975</b></td>
-<td align="right">598</td>
+<td align="right">597</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/abo-abo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abo-abo/avy"><b>abo-abo/avy</b></a><br><sub>Jump to things in Emacs tree-style</sub></td>
-<td align="right"><b>1,970</b></td>
+<td align="right"><b>1,969</b></td>
 <td align="right">119</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/abo-abo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abo-abo/hydra"><b>abo-abo/hydra</b></a><br><sub>make Emacs bindings that stick around</sub></td>
-<td align="right"><b>1,953</b></td>
+<td align="right"><b>1,952</b></td>
 <td align="right">115</td>
 <td>Emacs Lisp</td>
 </tr>

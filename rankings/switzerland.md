@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;848k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;848k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CH.json">JSON</a>
 
 </div>
 
@@ -704,23 +704,23 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/mrcjkb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrcjkb/rustaceanvim"><b>mrcjkb/rustaceanvim</b></a><br><sub>🦀 Supercharge your Rust experience in Neovim! A heavily modified fork of rust-tools.nvim</sub></td>
-<td align="right"><b>3,200</b></td>
+<td align="right"><b>3,201</b></td>
 <td align="right">137</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/sustrik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sustrik/libmill"><b>sustrik/libmill</b></a><br><sub>Go-style concurrency in C</sub></td>
-<td align="right"><b>3,190</b></td>
+<td align="right"><b>3,191</b></td>
 <td align="right">220</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/klaudiosinani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klaudiosinani/tusk"><b>klaudiosinani/tusk</b></a><br><sub>Refined Evernote desktop app</sub></td>
-<td align="right"><b>3,153</b></td>
-<td align="right">241</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/OpenBoard-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenBoard-org/OpenBoard"><b>OpenBoard-org/OpenBoard</b></a><br><sub>OpenBoard is a cross-platform interactive whiteboard application intended for use in a classroom setting.</sub></td>
+<td align="right"><b>3,181</b></td>
+<td align="right">558</td>
+<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -734,8 +734,8 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 16 | ████████ | 196k | #1 <a href="https://github.com/docling-project/docling">docling-project/docling</a> |
 | TypeScript | 13 | ██████▌ | 94k | #8 <a href="https://github.com/paperjs/paper.js">paperjs/paper.js</a> |
-| C++ | 11 | █████▌ | 106k | #2 <a href="https://github.com/WerWolv/ImHex">WerWolv/ImHex</a> |
-| JavaScript | 9 | ████▌ | 65k | #12 <a href="https://github.com/jwagner/smartcrop.js">jwagner/smartcrop.js</a> |
+| C++ | 12 | ██████ | 110k | #2 <a href="https://github.com/WerWolv/ImHex">WerWolv/ImHex</a> |
+| JavaScript | 8 | ████ | 62k | #12 <a href="https://github.com/jwagner/smartcrop.js">jwagner/smartcrop.js</a> |
 | Rust | 8 | ████ | 57k | #14 <a href="https://github.com/CyberTimon/RapidRAW">CyberTimon/RapidRAW</a> |
 | Go | 5 | ██▌ | 56k | #5 <a href="https://github.com/twpayne/chezmoi">twpayne/chezmoi</a> |
 | C | 5 | ██▌ | 32k | #13 <a href="https://github.com/jonathanmuller/NoModem">jonathanmuller/NoModem</a> |
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,153 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,181 stars; 150 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

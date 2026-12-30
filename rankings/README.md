@@ -68,8 +68,8 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 15 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟡 100 | 11k | <sub>samccone/bundle-buddy · ★ 2.9k</sub> |
 | 16 | 🇲🇺 [Mauritius](./mauritius.md) | 🟡 100 | 10k | <sub>rahul-thakoor/balena-rpiplay · ★ 1.4k</sub> |
 | 17 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 100 | 8.9k | <sub>Hawk-north-long/exoside-quad-remesh… · ★ 604</sub> |
-| 18 | 🇦🇴 [Angola](./angola.md) | 🟡 100 | 8.7k | <sub>kurogai/100-redteam-projects · ★ 3.0k</sub> |
-| 19 | 🇲🇬 [Madagascar](./madagascar.md) | 🟡 100 | 8.7k | <sub>RivoLink/leaf · ★ 2.6k</sub> |
+| 18 | 🇲🇬 [Madagascar](./madagascar.md) | 🟡 100 | 8.7k | <sub>RivoLink/leaf · ★ 2.6k</sub> |
+| 19 | 🇦🇴 [Angola](./angola.md) | 🟡 100 | 8.7k | <sub>kurogai/100-redteam-projects · ★ 3.0k</sub> |
 | 20 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 100 | 8.4k | <sub>blockcypher/explorer · ★ 1.2k</sub> |
 | 21 | 🇿🇲 [Zambia](./zambia.md) | 🟡 100 | 7.7k | <sub>malgamves/CommunityWriterPrograms · ★ 4.2k</sub> |
 | 22 | 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟡 100 | 7.5k | <sub>MalvinTechInfo/MALVIN-XD · ★ 1.6k</sub> |
@@ -198,9 +198,9 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 21 | 🇵🇹 [Portugal](./portugal.md) | 🟢 100 | 311k | <sub>jonasschmedtmann/complete-javascrip… · ★ 17k</sub> |
 | 22 | 🇧🇬 [Bulgaria](./bulgaria.md) | 🟢 100 | 252k | <sub>bobeff/open-source-games · ★ 19k</sub> |
 | 23 | 🇪🇪 [Estonia](./estonia.md) | 🟢 100 | 230k | <sub>AvaloniaUI/Avalonia · ★ 32k</sub> |
-| 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 223k | <sub>Niko1221/Strata · ★ 71k</sub> |
+| 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 224k | <sub>Niko1221/Strata · ★ 71k</sub> |
 | 25 | 🇭🇷 [Croatia](./croatia.md) | 🟢 100 | 217k | <sub>the-shop/mitnc · ★ 26k</sub> |
-| 26 | 🇱🇻 [Latvia](./latvia.md) | 🟢 100 | 185k | <sub>ColorlibHQ/AdminLTE · ★ 46k</sub> |
+| 26 | 🇱🇻 [Latvia](./latvia.md) | 🟢 100 | 186k | <sub>ColorlibHQ/AdminLTE · ★ 46k</sub> |
 | 27 | 🇭🇺 [Hungary](./hungary.md) | 🟢 100 | 184k | <sub>HelloZeroNet/ZeroNet · ★ 19k</sub> |
 | 28 | 🇲🇹 [Malta](./malta.md) | 🟢 100 | 170k | <sub>ripienaar/free-for-dev · ★ 147k</sub> |
 | 29 | 🇷🇸 [Serbia](./serbia.md) | 🟢 100 | 166k | <sub>milanm/DevOps-Roadmap · ★ 21k</sub> |
@@ -249,7 +249,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 13 | 🇵🇦 [Panama](./panama.md) | 🟡 100 | 13k | <sub>vAPI-Network/vapi-network · ★ 6.9k</sub> |
 | 14 | 🇭🇹 [Haiti](./haiti.md) | 🟡 100 | 9.5k | <sub>drgullin/icheck · ★ 7.3k</sub> |
 | 15 | 🇧🇲 [Bermuda](./bermuda.md) | 🟡 100 | 8.5k | <sub>OwshenNetwork/owshen · ★ 2.0k</sub> |
-| 16 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 100 | 5.9k | <sub>cake-tech/cake&#95;wallet · ★ 2.1k</sub> |
+| 16 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 100 | 6.0k | <sub>cake-tech/cake&#95;wallet · ★ 2.1k</sub> |
 | 17 | 🇨🇺 [Cuba](./cuba.md) | 🟡 100 | 4.9k | <sub>swl-x/MystiQ · ★ 596</sub> |
 | 18 | 🇭🇳 [Honduras](./honduras.md) | 🟡 100 | 4.8k | <sub>Siumauricio/rippleui · ★ 1.0k</sub> |
 | 19 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 100 | 4.5k | <sub>miaru3d/FacebookBot · ★ 413</sub> |

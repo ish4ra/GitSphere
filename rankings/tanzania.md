@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS"><b>NASA-AMMOS/3DTilesRendererJS</b></a><br><sub>Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f</sub></td>
-<td align="right"><b>2,595</b></td>
-<td align="right">451</td>
+<td align="right"><b>2,603</b></td>
+<td align="right">452</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/vinceanalytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinceanalytics/vince"><b>vinceanalytics/vince</b></a><br><sub>Self Hosted Alternative To Google Analytics</sub></td>
-<td align="right"><b>2,009</b></td>
+<td align="right"><b>2,006</b></td>
 <td align="right">79</td>
 <td>Go</td>
 </tr>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/nasa-gibs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasa-gibs/worldview"><b>nasa-gibs/worldview</b></a><br><sub>Interactive interface for browsing global, full-resolution satellite imagery</sub></td>
 <td align="right"><b>1,991</b></td>
-<td align="right">362</td>
+<td align="right">363</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 35 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
-- **Location discovery:** term 59 of 145 in round 1.
+- **Location discovery:** term 62 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

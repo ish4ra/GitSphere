@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/0x1iii1ii"><img src="https://avatars.githubusercontent.com/u/73976219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x1iii1ii"><b>liiseng</b></a><br><sub>&#64;0x1iii1ii</sub></td>
 <td align="right"><b>130</b></td>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
@@ -584,87 +584,87 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/Yangggg-Coding"><img src="https://avatars.githubusercontent.com/u/224496484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yangggg-Coding"><b>Yanggg</b></a><br><sub>&#64;Yangggg-Coding</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">18</td>
-<td><sub>Phnom Penh</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/ggonnella"><img src="https://avatars.githubusercontent.com/u/21620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggonnella"><b>Giorgio Gonnella</b></a><br><sub>&#64;ggonnella</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">47</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/nohannah"><img src="https://avatars.githubusercontent.com/u/67176677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nohannah"><b>No Hannah</b></a><br><sub>&#64;nohannah</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">37</td>
 <td><sub>PhnomPenh Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/MoriartyPuth"><img src="https://avatars.githubusercontent.com/u/258263497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoriartyPuth"><b>Moriarty Puth</b></a><br><sub>&#64;MoriartyPuth</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">31</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Kreoun"><img src="https://avatars.githubusercontent.com/u/34961099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kreoun"><b>chomraeun.chin</b></a><br><sub>&#64;Kreoun</sub></td>
 <td align="right"><b>49</b></td>
-<td align="right">166</td>
+<td align="right">167</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/radinreth"><img src="https://avatars.githubusercontent.com/u/5484758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radinreth"><b>Radin Reth</b></a><br><sub>&#64;radinreth</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">126</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/saingsab"><img src="https://avatars.githubusercontent.com/u/6874962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saingsab"><b>Saing Sab (Ayoung)</b></a><br><sub>&#64;saingsab</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">164</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Rathanak-Phan"><img src="https://avatars.githubusercontent.com/u/173990272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rathanak-Phan"><b>Rathanak Phan</b></a><br><sub>&#64;Rathanak-Phan</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">94</td>
 <td><sub>Phuom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/thoungprogrammer"><img src="https://avatars.githubusercontent.com/u/254411540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thoungprogrammer"><b>Morn Chanthoung</b></a><br><sub>&#64;thoungprogrammer</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">54</td>
 <td><sub>Phnom Penh</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/SOMONSOUM"><img src="https://avatars.githubusercontent.com/u/28615575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SOMONSOUM"><b>SOUM SOMON</b></a><br><sub>&#64;SOMONSOUM</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">262</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/vichhka-git"><img src="https://avatars.githubusercontent.com/u/51940586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vichhka-git"><b>VICHHKA P.</b></a><br><sub>&#64;vichhka-git</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">142</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/dam0944"><img src="https://avatars.githubusercontent.com/u/145278826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dam0944"><b>coder</b></a><br><sub>&#64;dam0944</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">30</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/Yangggg-Coding"><img src="https://avatars.githubusercontent.com/u/224496484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yangggg-Coding"><b>Yanggg</b></a><br><sub>&#64;Yangggg-Coding</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">17</td>
+<td><sub>Phnom Penh</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,458 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 62 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

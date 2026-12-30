@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;989k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;989k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KR.json">JSON</a>
 
 </div>
 
@@ -663,62 +663,62 @@
 <td align="right">92</td>
 <td><img src="https://github.com/hyochan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyochan/react-native-iap"><b>hyochan/react-native-iap</b></a> <sub>archived</sub><br><sub>Moved to the OpenIAP monorepo: github.com/hyodotdev/openiap (libraries/react-native-iap). In App Purchase module for Re…</sub></td>
 <td align="right"><b>3,215</b></td>
-<td align="right">681</td>
+<td align="right">680</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/mast3r"><b>naver/mast3r</b></a><br><sub>Grounding Image Matching in 3D with MASt3R</sub></td>
-<td align="right"><b>3,203</b></td>
+<td align="right"><b>3,208</b></td>
 <td align="right">294</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/gajae-code"><b>Yeachan-Heo/gajae-code</b></a><br><sub>Gajae Code MVP</sub></td>
-<td align="right"><b>3,202</b></td>
-<td align="right">476</td>
+<td align="right"><b>3,207</b></td>
+<td align="right">483</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/kyujin-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyujin-cho/pixel-volte-patch"><b>kyujin-cho/pixel-volte-patch</b></a><br><sub>Pixel IMS: Rootless replacement for Tensor Pixel VoLTE patch</sub></td>
-<td align="right"><b>3,186</b></td>
+<td align="right"><b>3,193</b></td>
 <td align="right">242</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/kciter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kciter/qart.js"><b>kciter/qart.js</b></a><br><sub>Generate artistic QR code. 🎨</sub></td>
-<td align="right"><b>3,181</b></td>
+<td align="right"><b>3,182</b></td>
 <td align="right">175</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/korean-law-mcp"><b>chrisryugj/korean-law-mcp</b></a><br><sub>⚖️ 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버. 법제처 API 42개를 도구 10개로: 법령·조문·별표, 판례류 23개 도메인, 조례 정비 레이더, 신구조문대비표 &#124; MCP serve…</sub></td>
+<td align="right"><b>3,101</b></td>
+<td align="right">620</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/kewlbear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kewlbear/FFmpeg-iOS-build-script"><b>kewlbear/FFmpeg-iOS-build-script</b></a><br><sub>Shell scripts to build FFmpeg for iOS and tvOS</sub></td>
 <td align="right"><b>3,097</b></td>
 <td align="right">887</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/korean-law-mcp"><b>chrisryugj/korean-law-mcp</b></a><br><sub>⚖️ 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버. 법제처 API 42개를 도구 10개로: 법령·조문·별표, 판례류 23개 도메인, 조례 정비 레이더, 신구조문대비표 &#124; MCP serve…</sub></td>
-<td align="right"><b>3,084</b></td>
-<td align="right">619</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">99</td>
 <td><img src="https://github.com/mahlernim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahlernim/google-timeline-visualizer"><b>mahlernim/google-timeline-visualizer</b></a><br><sub>Visualize your year in travel using your Google Location History (Timeline) data</sub></td>
-<td align="right"><b>3,083</b></td>
-<td align="right">418</td>
+<td align="right"><b>3,093</b></td>
+<td align="right">425</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/dahlia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dahlia/awesome-sqlalchemy"><b>dahlia/awesome-sqlalchemy</b></a><br><sub>A curated list of awesome tools for SQLAlchemy</sub></td>
-<td align="right"><b>3,076</b></td>
+<td align="right"><b>3,077</b></td>
 <td align="right">170</td>
 <td>Python</td>
 </tr>
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,076 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,077 stars; 150 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

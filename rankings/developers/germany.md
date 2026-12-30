@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/mrnugget"><img src="https://avatars.githubusercontent.com/u/1185253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrnugget"><b>Thorsten Ball</b></a><br><sub>&#64;mrnugget</sub></td>
-<td align="right"><b>3,322</b></td>
+<td align="right"><b>3,321</b></td>
 <td align="right">136</td>
 <td><sub>Bavaria, Germany</sub></td>
 </tr>
@@ -1429,10 +1429,10 @@
 | 771 | [Sebastian Ehlert](https://github.com/awvwgk) <sub>&#64;awvwgk</sub> | **421** | 349 | <sub>Germany</sub> |
 | 772 | [Claudio Jolowicz](https://github.com/cjolowicz) <sub>&#64;cjolowicz</sub> | **419** | 205 | <sub>Berlin, Germany</sub> |
 | 773 | [konsti](https://github.com/konstin) <sub>&#64;konstin</sub> | **419** | 197 | <sub>Munich</sub> |
-| 774 | [Hendrik Erz](https://github.com/nathanlesage) <sub>&#64;nathanlesage</sub> | **418** | 67 | <sub>Cologne, Germany</sub> |
-| 775 | [André Michelle](https://github.com/andremichelle) <sub>&#64;andremichelle</sub> | **418** | 63 | <sub>Cologne, Germany</sub> |
-| 776 | [ANMOL AGARWAL](https://github.com/fineanmol) <sub>&#64;fineanmol</sub> | **417** | 140 | <sub>Berlin, Germany</sub> |
-| 777 | [Marcel Klehr](https://github.com/marcelklehr) <sub>&#64;marcelklehr</sub> | **417** | 131 | <sub>Germany</sub> |
+| 774 | [Marcel Klehr](https://github.com/marcelklehr) <sub>&#64;marcelklehr</sub> | **418** | 131 | <sub>Germany</sub> |
+| 775 | [Hendrik Erz](https://github.com/nathanlesage) <sub>&#64;nathanlesage</sub> | **418** | 67 | <sub>Cologne, Germany</sub> |
+| 776 | [André Michelle](https://github.com/andremichelle) <sub>&#64;andremichelle</sub> | **418** | 63 | <sub>Cologne, Germany</sub> |
+| 777 | [ANMOL AGARWAL](https://github.com/fineanmol) <sub>&#64;fineanmol</sub> | **417** | 140 | <sub>Berlin, Germany</sub> |
 | 778 | [Shirin Elsinghorst](https://github.com/ShirinG) <sub>&#64;ShirinG</sub> | **417** | 29 | <sub>Germany</sub> |
 | 779 | [Jason2866](https://github.com/Jason2866) <sub>&#64;Jason2866</sub> | **416** | 223 | <sub>Germany</sub> |
 | 780 | [Christoph Guttandin](https://github.com/chrisguttandin) <sub>&#64;chrisguttandin</sub> | **416** | 130 | <sub>Berlin</sub> |

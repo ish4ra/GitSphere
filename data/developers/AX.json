@@ -5,7 +5,7 @@
 "country": {"code":"AX","name":"Åland Islands","slug":"aland-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":136,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":19,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":136,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":22,"terms":33,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjY4MDg0MjU=","login":"rahulwagh","name":"Rahul Wagh","url":"https://github.com/rahulwagh","avatarUrl":"https://avatars.githubusercontent.com/u/6808425?s=80&v=4","followers":634,"publicRepos":76,"location":"Mariehamn, Åland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjUxMjE4MTc=","login":"sagarishere","name":null,"url":"https://github.com/sagarishere","avatarUrl":"https://avatars.githubusercontent.com/u/5121817?s=80&v=4","followers":60,"publicRepos":93,"location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -140,12 +140,12 @@
   {"rank":131,"id":"U_kgDOFkLwAg","login":"patrik-heimdahl-assf","name":"Patrik Heimdahl","url":"https://github.com/patrik-heimdahl-assf","avatarUrl":"https://avatars.githubusercontent.com/u/373485570?s=80&v=4","followers":0,"publicRepos":0,"location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":132,"id":"U_kgDOCJDrJQ","login":"Peter-Blomqvist","name":"Peter Blomqvist","url":"https://github.com/Peter-Blomqvist","avatarUrl":"https://avatars.githubusercontent.com/u/143715109?s=80&v=4","followers":0,"publicRepos":0,"location":"Mariehamn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":133,"id":"U_kgDOEIF25Q","login":"seyedmohammadhosseinmostafavi-dotcom","name":"Mohammad Mostafavi","url":"https://github.com/seyedmohammadhosseinmostafavi-dotcom","avatarUrl":"https://avatars.githubusercontent.com/u/276920037?s=80&v=4","followers":0,"publicRepos":0,"location":"Mariehamn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
-  {"rank":134,"id":"U_kgDOBrW6Mw","login":"Snisser","name":"William Rosenholm","url":"https://github.com/Snisser","avatarUrl":"https://avatars.githubusercontent.com/u/112572979?s=80&v=4","followers":0,"publicRepos":0,"location":"Jomala","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
-  {"rank":135,"id":"MDQ6VXNlcjM3MzY4MzI3","login":"suvkum","name":"Suvesh Kumar","url":"https://github.com/suvkum","avatarUrl":"https://avatars.githubusercontent.com/u/37368327?s=80&v=4","followers":0,"publicRepos":0,"location":"Mariehamn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
+  {"rank":134,"id":"U_kgDOBrW6Mw","login":"Snisser","name":"William Rosenholm","url":"https://github.com/Snisser","avatarUrl":"https://avatars.githubusercontent.com/u/112572979?s=80&v=4","followers":0,"publicRepos":0,"location":"Jomala","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
+  {"rank":135,"id":"MDQ6VXNlcjM3MzY4MzI3","login":"suvkum","name":"Suvesh Kumar","url":"https://github.com/suvkum","avatarUrl":"https://avatars.githubusercontent.com/u/37368327?s=80&v=4","followers":0,"publicRepos":0,"location":"Mariehamn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":136,"id":"MDQ6VXNlcjMxMDYyMDY0","login":"TerriToniAX","name":"Toni Brandt","url":"https://github.com/TerriToniAX","avatarUrl":"https://avatars.githubusercontent.com/u/31062064?s=80&v=4","followers":0,"publicRepos":0,"location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "fe2810a901e28edb",
-"updatedAt": "2026-12-30T00:46:23.025Z",
+"contentHash": "e6c21c85d6cbaee2",
+"updatedAt": "2026-12-30T01:25:46.879Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T00:46:23.025Z"
+"generatedAt": "2026-12-30T01:25:46.879Z"
 }

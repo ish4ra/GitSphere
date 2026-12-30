@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;223k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;224k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/filips123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filips123/PWAsForFirefox"><b>filips123/PWAsForFirefox</b></a><br><sub>A tool to install, manage and use Progressive Web Apps (PWAs) in Mozilla Firefox</sub></td>
-<td align="right"><b>3,180</b></td>
+<td align="right"><b>3,182</b></td>
 <td align="right">79</td>
 <td>JavaScript</td>
 </tr>
@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/spin311.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spin311/epic-free-games-claim"><b>spin311/epic-free-games-claim</b></a><br><sub>Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gamin…</sub></td>
-<td align="right"><b>2,500</b></td>
-<td align="right">133</td>
+<td align="right"><b>2,665</b></td>
+<td align="right">147</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/CANopenNode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CANopenNode/CANopenNode"><b>CANopenNode/CANopenNode</b></a><br><sub>CANopen protocol stack</sub></td>
-<td align="right"><b>2,077</b></td>
-<td align="right">830</td>
+<td align="right"><b>2,079</b></td>
+<td align="right">831</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/decaporg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decaporg/gatsby-starter-decap-cms"><b>decaporg/gatsby-starter-decap-cms</b></a><br><sub>Example Gatsby + Decap CMS project</sub></td>
-<td align="right"><b>2,036</b></td>
+<td align="right"><b>2,035</b></td>
 <td align="right">933</td>
 <td>JavaScript</td>
 </tr>
@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/ambrop72.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ambrop72/badvpn"><b>ambrop72/badvpn</b></a> <sub>archived</sub><br><sub>NCD scripting language, tun2socks proxifier, P2P VPN</sub></td>
-<td align="right"><b>1,924</b></td>
-<td align="right">653</td>
+<td align="right"><b>1,925</b></td>
+<td align="right">652</td>
 <td>C</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | JavaScript | 15 | ██████▍ | 42k | #3 <a href="https://github.com/decaporg/decap-cms">decaporg/decap-cms</a> |
 | TypeScript | 8 | ███▍ | 12k | #8 <a href="https://github.com/maticzav/graphql-shield">maticzav/graphql-shield</a> |
 | Rust | 8 | ███▍ | 3.7k | #42 <a href="https://github.com/Evelynwhite1990/thermo-scientific-avizo">Evelynwhite1990/thermo-scientific-avizo</a> |
-| C | 7 | ███ | 6.4k | #13 <a href="https://github.com/CANopenNode/CANopenNode">CANopenNode/CANopenNode</a> |
+| C | 7 | ███ | 6.5k | #13 <a href="https://github.com/CANopenNode/CANopenNode">CANopenNode/CANopenNode</a> |
 | Go | 6 | ██▌ | 2.2k | #37 <a href="https://github.com/refaktor/rye">refaktor/rye</a> |
 | Objective-C | 5 | ██▏ | 7.2k | #7 <a href="https://github.com/tomaz/appledoc">tomaz/appledoc</a> |
 | C++ | 4 | █▋ | 73k | #1 <a href="https://github.com/Niko1221/Strata">Niko1221/Strata</a> |

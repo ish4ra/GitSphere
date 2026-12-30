@@ -60,15 +60,15 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/pluk-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pluk-inc/markdown-preview"><b>pluk-inc/markdown-preview</b></a><br><sub>A simple Markdown viewer for reading .md files</sub></td>
-<td align="right"><b>3,208</b></td>
-<td align="right">159</td>
+<td align="right"><b>3,226</b></td>
+<td align="right">160</td>
 <td>Odin</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/laravel-migrations-generator"><b>kitloong/laravel-migrations-generator</b></a><br><sub>Laravel Migrations Generator: Automatically generate your migrations from an existing database schema.</sub></td>
 <td align="right"><b>2,866</b></td>
-<td align="right">288</td>
+<td align="right">287</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene"><b>MoonTechLab/Selene</b></a><br><sub>一个以 MoonTV v100 版本 / Helios 为后端的客户端，支持 iOS、Android、MacOS 和 Windows，并针对各端体验优化</sub></td>
-<td align="right"><b>2,693</b></td>
+<td align="right"><b>2,695</b></td>
 <td align="right">429</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/AnLinux-App"><b>EXALAB/AnLinux-App</b></a><br><sub>AnLinux allow you to run Linux on Android without root access.</sub></td>
-<td align="right"><b>2,385</b></td>
+<td align="right"><b>2,387</b></td>
 <td align="right">356</td>
 <td>Java</td>
 </tr>

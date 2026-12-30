@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/malbiruk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malbiruk/driftwm"><b>malbiruk/driftwm</b></a><br><sub>A trackpad-first infinite canvas Wayland compositor.</sub></td>
-<td align="right"><b>2,025</b></td>
-<td align="right">94</td>
+<td align="right"><b>2,053</b></td>
+<td align="right">93</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 15 | ████████ | 11k | #5 <a href="https://github.com/samgozman/YoptaScript">samgozman/YoptaScript</a> |
 | JavaScript | 15 | ████████ | 10k | #2 <a href="https://github.com/rlidwka/sinopia">rlidwka/sinopia</a> |
-| Rust | 13 | ██████▉ | 7.5k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
+| Rust | 13 | ██████▉ | 7.6k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
 | Python | 13 | ██████▉ | 7.0k | #13 <a href="https://github.com/python273/vk_api">python273/vk&#95;api</a> |
 | PHP | 9 | ████▊ | 5.2k | #7 <a href="https://github.com/Stichoza/google-translate-php">Stichoza/google-translate-php</a> |
 | C# | 8 | ████▎ | 6.0k | #8 <a href="https://github.com/Giorgi/EntityFramework.Exceptions">Giorgi/EntityFramework.Exceptions</a> |

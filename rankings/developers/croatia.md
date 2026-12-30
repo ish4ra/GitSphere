@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/dottyboy"><img src="https://avatars.githubusercontent.com/u/15633926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottyboy"><b>Dottyboy</b></a><br><sub>&#64;dottyboy</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">33</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -750,7 +750,7 @@
 | 116 | [Dalibor Karlović](https://github.com/dkarlovi) <sub>&#64;dkarlovi</sub> | **83** | 118 | <sub>Zagreb, Croatia</sub> |
 | 117 | [Mathieu Dutour Sikiric](https://github.com/MathieuDutSik) <sub>&#64;MathieuDutSik</sub> | **81** | 87 | <sub>Zagreb</sub> |
 | 118 | [Robert Vaser](https://github.com/rvaser) <sub>&#64;rvaser</sub> | **81** | 13 | <sub>Croatia</sub> |
-| 119 | [Ante Barić](https://github.com/capJavert) <sub>&#64;capJavert</sub> | **80** | 108 | <sub>Croatia</sub> |
+| 119 | [Ante Barić](https://github.com/capJavert) <sub>&#64;capJavert</sub> | **80** | 109 | <sub>Croatia</sub> |
 | 120 | [Ratimir Matana](https://github.com/ratimir-matana) <sub>&#64;ratimir-matana</sub> | **79** | 11 | <sub>Zagreb, Croatia</sub> |
 | 121 | [Zdravko Curic](https://github.com/zcuric) <sub>&#64;zcuric</sub> | **78** | 63 | <sub>Split, Croatia</sub> |
 | 122 | [Ivan Ficko](https://github.com/DynamicsNinja) <sub>&#64;DynamicsNinja</sub> | **78** | 53 | <sub>Zagreb, Croatia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,455 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 36 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

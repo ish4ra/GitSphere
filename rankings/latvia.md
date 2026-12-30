@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;185k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;186k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LV.json">JSON</a>
 
 </div>
 
@@ -88,35 +88,35 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/CommunityServer"><b>ONLYOFFICE/CommunityServer</b></a><br><sub>Free open source office suite with business productivity tools: document and project management, CRM, mail aggregator.</sub></td>
-<td align="right"><b>3,193</b></td>
-<td align="right">673</td>
+<td align="right"><b>3,197</b></td>
+<td align="right">672</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/arthepsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthepsy/ssh-audit"><b>arthepsy/ssh-audit</b></a><br><sub>SSH server auditing (banner, key exchange, encryption, mac, compression, compatibility, security, etc)</sub></td>
-<td align="right"><b>2,988</b></td>
+<td align="right"><b>2,990</b></td>
 <td align="right">259</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/Bootstrap-Admin-Template"><b>puikinsh/Bootstrap-Admin-Template</b></a><br><sub>Metis - Free Bootstrap 5 Admin Dashboard Template</sub></td>
-<td align="right"><b>2,862</b></td>
-<td align="right">1,312</td>
+<td align="right"><b>2,863</b></td>
+<td align="right">1,311</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/tostercx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tostercx/GTAO_Booster_PoC"><b>tostercx/GTAO&#95;Booster&#95;PoC</b></a> <sub>archived</sub></td>
-<td align="right"><b>2,857</b></td>
+<td align="right"><b>2,856</b></td>
 <td align="right">170</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/Docker-DocumentServer"><b>ONLYOFFICE/Docker-DocumentServer</b></a><br><sub>ONLYOFFICE Document Server is an online office suite comprising viewers and editors for texts, spreadsheets and present…</sub></td>
-<td align="right"><b>2,600</b></td>
+<td align="right"><b>2,602</b></td>
 <td align="right">717</td>
 <td>Shell</td>
 </tr>
@@ -736,7 +736,7 @@
 | HTML | 12 | ██████▍ | 31k | #2 <a href="https://github.com/ColorlibHQ/gentelella">ColorlibHQ/gentelella</a> |
 | Python | 9 | ████▊ | 27k | #4 <a href="https://github.com/healthchecks/healthchecks">healthchecks/healthchecks</a> |
 | No language detected | 9 | ████▊ | 9.4k | #7 <a href="https://github.com/ONLYOFFICE/DesktopEditors">ONLYOFFICE/DesktopEditors</a> |
-| Shell | 7 | ███▊ | 12k | #6 <a href="https://github.com/ONLYOFFICE/DocumentServer">ONLYOFFICE/DocumentServer</a> |
+| Shell | 7 | ███▊ | 13k | #6 <a href="https://github.com/ONLYOFFICE/DocumentServer">ONLYOFFICE/DocumentServer</a> |
 | PHP | 7 | ███▊ | 6.0k | #15 <a href="https://github.com/YahnisElsts/plugin-update-checker">YahnisElsts/plugin-update-checker</a> |
 | C++ | 6 | ███▎ | 3.5k | #27 <a href="https://github.com/elnormous/ouzel">elnormous/ouzel</a> |
 | Rust | 6 | ███▎ | 3.0k | #41 <a href="https://github.com/yarlson/lnk">yarlson/lnk</a> |

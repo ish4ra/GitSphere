@@ -764,19 +764,19 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/LutherMostert"><img src="https://avatars.githubusercontent.com/u/218980136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LutherMostert"><b>Luther Mostert</b></a><br><sub>&#64;LutherMostert · 0 followers</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">98</td>
-<td align="right">16</td>
+<td><a href="https://github.com/Aloys05"><img src="https://avatars.githubusercontent.com/u/221607326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aloys05"><b>Aloys05</b></a><br><sub>&#64;Aloys05 · 2 followers</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">104</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Aloys05"><img src="https://avatars.githubusercontent.com/u/221607326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aloys05"><b>Aloys05</b></a><br><sub>&#64;Aloys05 · 2 followers</sub></td>
+<td><a href="https://github.com/LutherMostert"><img src="https://avatars.githubusercontent.com/u/218980136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LutherMostert"><b>Luther Mostert</b></a><br><sub>&#64;LutherMostert · 0 followers</sub></td>
 <td align="right"><b>114</b></td>
-<td align="right">104</td>
-<td align="right">1</td>
+<td align="right">97</td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -791,10 +791,10 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/MarthaTN"><img src="https://avatars.githubusercontent.com/u/208054427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarthaTN"><b>Martha Taukuheke Nambahu</b></a><br><sub>&#64;MarthaTN · 3 followers</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">97</td>
-<td align="right">3</td>
+<td><a href="https://github.com/xavyuno"><img src="https://avatars.githubusercontent.com/u/89986612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xavyuno"><b>xavier</b></a><br><sub>&#64;xavyuno · 3 followers</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">102</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -827,21 +827,21 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/MarthaTN"><img src="https://avatars.githubusercontent.com/u/208054427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarthaTN"><b>Martha Taukuheke Nambahu</b></a><br><sub>&#64;MarthaTN · 3 followers</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">94</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/codeecal"><img src="https://avatars.githubusercontent.com/u/131318064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeecal"><b>Calvin Moses</b></a><br><sub>&#64;codeecal · 21 followers</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">7</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">96</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/xavyuno"><img src="https://avatars.githubusercontent.com/u/89986612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xavyuno"><b>xavier</b></a><br><sub>&#64;xavyuno · 3 followers</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">94</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -1564,7 +1564,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **465** | #1 |
 | 🥈 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **254** | #8 |
-| 🥉 | [Calvin Moses](https://github.com/codeecal) <sub>&#64;codeecal</sub> | **96** | #90 |
+| 🥉 | [Calvin Moses](https://github.com/codeecal) <sub>&#64;codeecal</sub> | **96** | #91 |
 | 4 | [Luke Cloete](https://github.com/LukeCloete) <sub>&#64;LukeCloete</sub> | **66** | #44 |
 | 5 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **64** | #4 |
 | 6 | [Eurico Dande](https://github.com/euricodande) <sub>&#64;euricodande</sub> | **56** | #36 |

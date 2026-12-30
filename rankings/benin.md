@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterSocialAppUIKit"><b>JideGuru/FlutterSocialAppUIKit</b></a><br><sub>Flutter representation of a Social App Concept.</sub></td>
-<td align="right"><b>1,975</b></td>
-<td align="right">500</td>
+<td align="right"><b>1,974</b></td>
+<td align="right">499</td>
 <td>Dart</td>
 </tr>
 <tr>

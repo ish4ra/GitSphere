@@ -95,22 +95,22 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/s3rius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s3rius/FastAPI-template"><b>s3rius/FastAPI-template</b></a><br><sub>Feature rich robust FastAPI template.</sub></td>
-<td align="right"><b>2,840</b></td>
+<td align="right"><b>2,841</b></td>
 <td align="right">239</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/raylib-go"><b>gen2brain/raylib-go</b></a><br><sub>Go bindings for raylib, a simple and easy-to-use library to enjoy videogames programming.</sub></td>
-<td align="right"><b>2,592</b></td>
-<td align="right">210</td>
+<td align="right"><b>2,594</b></td>
+<td align="right">211</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/dreikanter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreikanter/ruby-bookmarks"><b>dreikanter/ruby-bookmarks</b></a><br><sub>Ruby and Ruby on Rails bookmarks collection</sub></td>
 <td align="right"><b>2,304</b></td>
-<td align="right">338</td>
+<td align="right">339</td>
 <td>—</td>
 </tr>
 <tr>
@@ -122,23 +122,23 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/nklmilojevic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nklmilojevic/sofka"><b>nklmilojevic/sofka</b></a><br><sub>A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.</sub></td>
-<td align="right"><b>2,090</b></td>
-<td align="right">96</td>
-<td>Rust</td>
+<td><img src="https://github.com/luka0x12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luka0x12/Lyra"><b>luka0x12/Lyra</b></a><br><sub>A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…</sub></td>
+<td align="right"><b>2,099</b></td>
+<td align="right">274</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/luka0x12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luka0x12/Lyra"><b>luka0x12/Lyra</b></a><br><sub>A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…</sub></td>
-<td align="right"><b>2,082</b></td>
-<td align="right">271</td>
-<td>Python</td>
+<td><img src="https://github.com/nklmilojevic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nklmilojevic/sofka"><b>nklmilojevic/sofka</b></a><br><sub>A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.</sub></td>
+<td align="right"><b>2,097</b></td>
+<td align="right">96</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-dadbod-ui"><b>kristijanhusak/vim-dadbod-ui</b></a><br><sub>Simple UI for https://github.com/tpope/vim-dadbod</sub></td>
 <td align="right"><b>2,064</b></td>
-<td align="right">143</td>
+<td align="right">144</td>
 <td>Vim Script</td>
 </tr>
 <tr>

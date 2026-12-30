@@ -31,9 +31,9 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/Relapse-Exploit"><b>ntfargo/Relapse-Exploit</b></a><br><sub>Exploit chain for PS5 7.00 - 13.60</sub></td>
-<td align="right"><b>2,779</b></td>
-<td align="right">656</td>
+<td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/Relapse-Exploit"><b>ntfargo/Relapse-Exploit</b></a> <sub>archived</sub><br><sub>Exploit chain for PS5 7.00 - 13.60</sub></td>
+<td align="right"><b>2,780</b></td>
+<td align="right">655</td>
 <td>JavaScript</td>
 </tr>
 <tr>

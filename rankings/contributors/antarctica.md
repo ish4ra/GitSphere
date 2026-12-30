@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/bestruirui"><img src="https://avatars.githubusercontent.com/u/89796393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestruirui"><b>BESTRUI</b></a><br><sub>&#64;bestruirui · 129 followers</sub></td>
+<td><a href="https://github.com/bestruirui"><img src="https://avatars.githubusercontent.com/u/89796393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestruirui"><b>BESTRUI</b></a><br><sub>&#64;bestruirui · 130 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">363</td>
 <td align="right">5</td>
@@ -968,9 +968,9 @@
 | 132 | [Giordano Bruno](https://github.com/hairetikos) <sub>&#64;hairetikos</sub> | **78** | 38 | 33 | 0 | 1 |
 | 133 | [Vorapol Rinsatitnon](https://github.com/thongtech) <sub>&#64;thongtech</sub> | **77** | 73 | 4 | 0 | 0 |
 | 134 | [dave&#95;](https://github.com/Desyntax) <sub>&#64;Desyntax</sub> | **77** | 73 | 0 | 0 | 0 |
-| 135 | [Chirag Goswami](https://github.com/chiraggosswami-cmd) <sub>&#64;chiraggosswami-cmd</sub> | **77** | 67 | 0 | 0 | 0 |
-| 136 | [SuFl](https://github.com/SuFl3770) <sub>&#64;SuFl3770</sub> | **76** | 57 | 11 | 0 | 3 |
-| 137 | [Sapin5](https://github.com/Sapin5) <sub>&#64;Sapin5</sub> | **75** | 70 | 0 | 0 | 0 |
+| 135 | [Sapin5](https://github.com/Sapin5) <sub>&#64;Sapin5</sub> | **77** | 71 | 0 | 0 | 0 |
+| 136 | [Chirag Goswami](https://github.com/chiraggosswami-cmd) <sub>&#64;chiraggosswami-cmd</sub> | **77** | 67 | 0 | 0 | 0 |
+| 137 | [SuFl](https://github.com/SuFl3770) <sub>&#64;SuFl3770</sub> | **76** | 57 | 11 | 0 | 3 |
 | 138 | [BlueMystic](https://github.com/BlueMystical) <sub>&#64;BlueMystical</sub> | **72** | 70 | 0 | 0 | 0 |
 | 139 | [bayzzzzy](https://github.com/bayuxxd) <sub>&#64;bayuxxd</sub> | **72** | 69 | 0 | 0 | 0 |
 | 140 | [Nebu Kadnezar](https://github.com/nebukadnezar) <sub>&#64;nebukadnezar</sub> | **72** | 60 | 5 | 0 | 1 |

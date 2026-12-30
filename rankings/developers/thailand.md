@@ -832,21 +832,21 @@
 | 198 | [WORXKiT](https://github.com/WORXKiT) <sub>&#64;WORXKiT</sub> | **135** | 95 | <sub>Thailand</sub> |
 | 199 | [Khris Bharmmano](https://github.com/khris-xp) <sub>&#64;khris-xp</sub> | **135** | 93 | <sub>Bangkok, Thailand</sub> |
 | 200 | [Kamolphan Lewprasert](https://github.com/fonylew) <sub>&#64;fonylew</sub> | **134** | 92 | <sub>Bangkok</sub> |
-| 201 | [Denis Gruzdev](https://github.com/codingjerk) <sub>&#64;codingjerk</sub> | **134** | 51 | <sub>Bangkok</sub> |
-| 202 | [ocodo](https://github.com/ocodo) <sub>&#64;ocodo</sub> | **133** | 291 | <sub>Thailand</sub> |
-| 203 | [Steven T. Cramer](https://github.com/StevenTCramer) <sub>&#64;StevenTCramer</sub> | **133** | 144 | <sub>Thailand</sub> |
-| 204 | [Haiko Schol](https://github.com/haikoschol) <sub>&#64;haikoschol</sub> | **133** | 88 | <sub>Thailand</sub> |
+| 201 | [Haiko Schol](https://github.com/haikoschol) <sub>&#64;haikoschol</sub> | **134** | 88 | <sub>Thailand</sub> |
+| 202 | [Denis Gruzdev](https://github.com/codingjerk) <sub>&#64;codingjerk</sub> | **134** | 51 | <sub>Bangkok</sub> |
+| 203 | [ocodo](https://github.com/ocodo) <sub>&#64;ocodo</sub> | **133** | 291 | <sub>Thailand</sub> |
+| 204 | [Steven T. Cramer](https://github.com/StevenTCramer) <sub>&#64;StevenTCramer</sub> | **133** | 144 | <sub>Thailand</sub> |
 | 205 | [Vaz](https://github.com/vazw) <sub>&#64;vazw</sub> | **133** | 87 | <sub>Northern, Thailand</sub> |
-| 206 | [Panu](https://github.com/ppnwt) <sub>&#64;ppnwt</sub> | **132** | 173 | <sub>Bangkok, Thailand</sub> |
-| 207 | [Runyasak Chaengnaimuang](https://github.com/runyasak) <sub>&#64;runyasak</sub> | **130** | 268 | <sub>Thailand</sub> |
-| 208 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **130** | 231 | <sub>Thailand</sub> |
-| 209 | [Pulak Kanti Bhowmick](https://github.com/pkbhowmick) <sub>&#64;pkbhowmick</sub> | **130** | 97 | <sub>Bangkok, Thailand</sub> |
-| 210 | [Sorawit Suriyakarn](https://github.com/sorawit) <sub>&#64;sorawit</sub> | **130** | 49 | <sub>Bangkok, TH</sub> |
-| 211 | [Hazuki Onohara](https://github.com/Hazuki-san) <sub>&#64;Hazuki-san</sub> | **129** | 110 | <sub>Thailand</sub> |
-| 212 | [Chaiwat Suttipongsakul](https://github.com/cwt) <sub>&#64;cwt</sub> | **129** | 68 | <sub>Pathum Thani, Thailand</sub> |
-| 213 | [Thanee Charattrakool](https://github.com/Planxnx) <sub>&#64;Planxnx</sub> | **129** | 34 | <sub>Bangkok, Thailand</sub> |
+| 206 | [Runyasak Chaengnaimuang](https://github.com/runyasak) <sub>&#64;runyasak</sub> | **130** | 268 | <sub>Thailand</sub> |
+| 207 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **130** | 231 | <sub>Thailand</sub> |
+| 208 | [Pulak Kanti Bhowmick](https://github.com/pkbhowmick) <sub>&#64;pkbhowmick</sub> | **130** | 97 | <sub>Bangkok, Thailand</sub> |
+| 209 | [Sorawit Suriyakarn](https://github.com/sorawit) <sub>&#64;sorawit</sub> | **130** | 49 | <sub>Bangkok, TH</sub> |
+| 210 | [Hazuki Onohara](https://github.com/Hazuki-san) <sub>&#64;Hazuki-san</sub> | **129** | 110 | <sub>Thailand</sub> |
+| 211 | [Chaiwat Suttipongsakul](https://github.com/cwt) <sub>&#64;cwt</sub> | **129** | 68 | <sub>Pathum Thani, Thailand</sub> |
+| 212 | [Thanee Charattrakool](https://github.com/Planxnx) <sub>&#64;Planxnx</sub> | **129** | 34 | <sub>Bangkok, Thailand</sub> |
+| 213 | [Sakol Assawasagool](https://github.com/koobitor) <sub>&#64;koobitor</sub> | **128** | 188 | <sub>Thailand</sub> |
 | 214 | [Supanut Apikulvanich](https://github.com/zugarzeeker) <sub>&#64;zugarzeeker</sub> | **128** | 177 | <sub>Thailand</sub> |
-| 215 | [Sakol Assawasagool](https://github.com/koobitor) <sub>&#64;koobitor</sub> | **127** | 188 | <sub>Thailand</sub> |
+| 215 | [Panu](https://github.com/ppnwt) <sub>&#64;ppnwt</sub> | **127** | 173 | <sub>Bangkok, Thailand</sub> |
 | 216 | [Jakkapan A](https://github.com/Jakkapan-a) <sub>&#64;Jakkapan-a</sub> | **127** | 105 | <sub>Thailand</sub> |
 | 217 | [STAC/A](https://github.com/staciax) <sub>&#64;staciax</sub> | **127** | 51 | <sub>Bangkok, Thailand</sub> |
 | 218 | [Withee Poositasai](https://github.com/Th1nkK1D) <sub>&#64;Th1nkK1D</sub> | **125** | 72 | <sub>Bangkok, TH</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

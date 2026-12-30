@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/NetherSX2-patch"><b>Trixarian/NetherSX2-patch</b></a><br><sub>Continuation of NetherSX2 based on AetherSX2 4248</sub></td>
-<td align="right"><b>2,900</b></td>
-<td align="right">112</td>
+<td align="right"><b>2,904</b></td>
+<td align="right">111</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/TCNOco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TCNOco/TcNo-Acc-Switcher"><b>TCNOco/TcNo-Acc-Switcher</b></a><br><sub>A Super-fast account switcher for Steam, Battle.net, Epic Games, Origin, Riot, Ubisoft and many others!</sub></td>
-<td align="right"><b>2,435</b></td>
-<td align="right">169</td>
+<td align="right"><b>2,440</b></td>
+<td align="right">171</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/snaplet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snaplet/postgres-wasm"><b>snaplet/postgres-wasm</b></a> <sub>archived</sub><br><sub>A PostgresQL server running in your browser</sub></td>
-<td align="right"><b>2,317</b></td>
+<td align="right"><b>2,316</b></td>
 <td align="right">84</td>
 <td>Shell</td>
 </tr>

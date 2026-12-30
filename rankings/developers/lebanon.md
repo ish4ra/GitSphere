@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/FouadRaheb"><img src="https://avatars.githubusercontent.com/u/6962327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FouadRaheb"><b>Fouad Raheb</b></a><br><sub>&#64;FouadRaheb</sub></td>
-<td align="right"><b>1,593</b></td>
+<td align="right"><b>1,594</b></td>
 <td align="right">10</td>
 <td><sub>Lebanon</sub></td>
 </tr>
@@ -1429,8 +1429,8 @@
 | 771 | [Jihad Al Khurfan](https://github.com/jKh98) <sub>&#64;jKh98</sub> | **6** | 33 | <sub>Beirut, Lebanon</sub> |
 | 772 | [Yamen Morcel](https://github.com/Yamen-M) <sub>&#64;Yamen-M</sub> | **6** | 31 | <sub>Lebanon</sub> |
 | 773 | [Ali Zein Al Dine](https://github.com/alized559) <sub>&#64;alized559</sub> | **6** | 29 | <sub>Beirut, Lebanon</sub> |
-| 774 | [Amir Baddour](https://github.com/Amir-Baddour) <sub>&#64;Amir-Baddour</sub> | **6** | 28 | <sub>Lebanon</sub> |
-| 775 | [Tarek Alkhatib](https://github.com/Tarek-Al-Khatib) <sub>&#64;Tarek-Al-Khatib</sub> | **6** | 28 | <sub>Beirut, Lebanon</sub> |
+| 774 | [Tarek Alkhatib](https://github.com/Tarek-Al-Khatib) <sub>&#64;Tarek-Al-Khatib</sub> | **6** | 29 | <sub>Beirut, Lebanon</sub> |
+| 775 | [Amir Baddour](https://github.com/Amir-Baddour) <sub>&#64;Amir-Baddour</sub> | **6** | 28 | <sub>Lebanon</sub> |
 | 776 | [Samer Semaan](https://github.com/icemaker) <sub>&#64;icemaker</sub> | **6** | 25 | <sub>Lebanon</sub> |
 | 777 | [Mohammad Harakeh](https://github.com/MohammadHarakeh) <sub>&#64;MohammadHarakeh</sub> | **6** | 25 | <sub>Beirut, Lebanon</sub> |
 | 778 | [Mostafa Shmaisany](https://github.com/Shmaisanymostafa) <sub>&#64;Shmaisanymostafa</sub> | **6** | 25 | <sub>Lebanon</sub> |
@@ -1651,8 +1651,8 @@
 | 993 | [Youssef Al-Hassan](https://github.com/youssef-hsn) <sub>&#64;youssef-hsn</sub> | **4** | 29 | <sub>Halba, Lebanon</sub> |
 | 994 | [Abbas Abdallah](https://github.com/abbasabdallah13) <sub>&#64;abbasabdallah13</sub> | **4** | 28 | <sub>Beirut, Lebanon</sub> |
 | 995 | [Abdallah Nehme](https://github.com/abdallahnh) <sub>&#64;abdallahnh</sub> | **4** | 28 | <sub>Lebanon</sub> |
-| 996 | [Richard Younes](https://github.com/Richard-Younes) <sub>&#64;Richard-Younes</sub> | **4** | 27 | <sub>Lebanon</sub> |
-| 997 | [Lucas Purdy](https://github.com/uqAw) <sub>&#64;uqAw</sub> | **4** | 27 | <sub>Beirut, Lebanon</sub> |
+| 996 | [Lucas Purdy](https://github.com/uqAw) <sub>&#64;uqAw</sub> | **4** | 28 | <sub>Beirut, Lebanon</sub> |
+| 997 | [Richard Younes](https://github.com/Richard-Younes) <sub>&#64;Richard-Younes</sub> | **4** | 27 | <sub>Lebanon</sub> |
 | 998 | [HasanKanj](https://github.com/HasanKanj) <sub>&#64;HasanKanj</sub> | **4** | 26 | <sub>Beirut</sub> |
 | 999 | [Raneem Aljamal](https://github.com/raneem13j) <sub>&#64;raneem13j</sub> | **4** | 26 | <sub>Lebanon</sub> |
 | 1000 | [Remy Christophe](https://github.com/RemyCodes0) <sub>&#64;RemyCodes0</sub> | **4** | 26 | <sub>Beirut, Lebanon</sub> |

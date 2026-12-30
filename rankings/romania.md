@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/cretueusebiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cretueusebiu/laravel-vue-spa"><b>cretueusebiu/laravel-vue-spa</b></a><br><sub>A Laravel-Vue SPA starter kit.</sub></td>
-<td align="right"><b>3,012</b></td>
+<td align="right"><b>3,009</b></td>
 <td align="right">920</td>
 <td>PHP</td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/ovidiuch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovidiuch/illustrated-algorithms"><b>ovidiuch/illustrated-algorithms</b></a> <sub>archived</sub><br><sub>Interactive algorithm visualizations</sub></td>
-<td align="right"><b>2,750</b></td>
+<td align="right"><b>2,751</b></td>
 <td align="right">160</td>
 <td>JavaScript</td>
 </tr>
@@ -236,13 +236,13 @@
 <td align="right">31</td>
 <td><img src="https://github.com/vladmihalcea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladmihalcea/hypersistence-utils"><b>vladmihalcea/hypersistence-utils</b></a><br><sub>The Hypersistence Utils library (previously known as Hibernate Types) gives you Spring and Hibernate utilities that can…</sub></td>
 <td align="right"><b>2,676</b></td>
-<td align="right">400</td>
+<td align="right">401</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/presslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/presslabs/gitfs"><b>presslabs/gitfs</b></a><br><sub>Version controlled file system</sub></td>
-<td align="right"><b>2,610</b></td>
+<td align="right"><b>2,612</b></td>
 <td align="right">162</td>
 <td>Python</td>
 </tr>
@@ -256,28 +256,28 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/typeui"><b>bergside/typeui</b></a><br><sub>Build better UI with AI</sub></td>
-<td align="right"><b>2,329</b></td>
-<td align="right">165</td>
+<td align="right"><b>2,332</b></td>
+<td align="right">166</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/cthackers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cthackers/adm-zip"><b>cthackers/adm-zip</b></a><br><sub>A Javascript implementation of zip for nodejs. Allows user to create or extract zip files both in memory or to/from disk</sub></td>
 <td align="right"><b>2,188</b></td>
-<td align="right">448</td>
+<td align="right">451</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/3rd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3rd/image.nvim"><b>3rd/image.nvim</b></a><br><sub>🖼️ Bringing images to Neovim.</sub></td>
-<td align="right"><b>2,129</b></td>
+<td align="right"><b>2,131</b></td>
 <td align="right">118</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/razvandimescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razvandimescu/numa"><b>razvandimescu/numa</b></a><br><sub>Portable DNS resolver in Rust: .numa local domains, ad blocking, developer overrides, DoT/DoH/ODoH and DNSSEC</sub></td>
-<td align="right"><b>2,072</b></td>
+<td align="right"><b>2,077</b></td>
 <td align="right">154</td>
 <td>Rust</td>
 </tr>
@@ -291,8 +291,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/FuzzyIdeas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuzzyIdeas/Clop"><b>FuzzyIdeas/Clop</b></a><br><sub>Clipboard optimizer for macOS</sub></td>
-<td align="right"><b>1,926</b></td>
-<td align="right">87</td>
+<td align="right"><b>1,929</b></td>
+<td align="right">86</td>
 <td>Swift</td>
 </tr>
 <tr>

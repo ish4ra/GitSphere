@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/unidoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unidoc/unipdf"><b>unidoc/unipdf</b></a><br><sub>Golang PDF library for creating and processing PDF files (pure go)</sub></td>
-<td align="right"><b>3,137</b></td>
+<td align="right"><b>3,138</b></td>
 <td align="right">278</td>
 <td>Go</td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/einaregilsson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/einaregilsson/Redirector"><b>einaregilsson/Redirector</b></a><br><sub>Browser extension (Firefox, Chrome, Opera, Edge) to redirect urls based on regex patterns, like a client side mod&#95;rewri…</sub></td>
-<td align="right"><b>2,119</b></td>
+<td align="right"><b>2,122</b></td>
 <td align="right">200</td>
 <td>JavaScript</td>
 </tr>

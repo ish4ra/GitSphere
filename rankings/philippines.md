@@ -95,35 +95,35 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/jamesflorentino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamesflorentino/nanoScrollerJS"><b>jamesflorentino/nanoScrollerJS</b></a><br><sub>A jQuery plugin that offers a simplistic way of implementing Lion OS scrollbars.</sub></td>
-<td align="right"><b>2,670</b></td>
+<td align="right"><b>2,669</b></td>
 <td align="right">487</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/tyron12233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyron12233/CodeAssist"><b>tyron12233/CodeAssist</b></a><br><sub>An IDE for building Android applicatons on Android.</sub></td>
-<td align="right"><b>2,386</b></td>
-<td align="right">472</td>
+<td align="right"><b>2,397</b></td>
+<td align="right">475</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/benborla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benborla/mcp-server-mysql"><b>benborla/mcp-server-mysql</b></a><br><sub>A Model Context Protocol server that provides read-only access to MySQL databases. This server enables LLMs to inspect…</sub></td>
 <td align="right"><b>2,249</b></td>
-<td align="right">274</td>
+<td align="right">273</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/lodev09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lodev09/react-native-true-sheet"><b>lodev09/react-native-true-sheet</b></a><br><sub>The true native bottom sheet experience 💩</sub></td>
-<td align="right"><b>2,123</b></td>
-<td align="right">149</td>
+<td align="right"><b>2,124</b></td>
+<td align="right">150</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ivanceras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanceras/sauron"><b>ivanceras/sauron</b></a><br><sub>A versatile web framework and library for building client-side and server-side web applications</sub></td>
-<td align="right"><b>2,062</b></td>
+<td align="right"><b>2,063</b></td>
 <td align="right">61</td>
 <td>Rust</td>
 </tr>

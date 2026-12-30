@@ -53,43 +53,43 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Ender3V2S1"><b>mriscoc/Ender3V2S1</b></a><br><sub>This is optimized firmware for Ender3 V2/S1 3D printers.</sub></td>
-<td align="right"><b>3,214</b></td>
-<td align="right">451</td>
+<td align="right"><b>3,213</b></td>
+<td align="right">452</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openvid"><b>CristianOlivera1/openvid</b></a><br><sub>Create professional demos and 3D mockups in seconds, directly in your browser</sub></td>
-<td align="right"><b>3,101</b></td>
+<td align="right"><b>3,104</b></td>
 <td align="right">434</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/devaige.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaige/WheelPicker"><b>devaige/WheelPicker</b></a><br><sub>Simple and fantastic wheel view in realistic effect for android.</sub></td>
-<td align="right"><b>2,638</b></td>
+<td align="right"><b>2,639</b></td>
 <td align="right">545</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-utils"><b>sergiodxa/remix-utils</b></a><br><sub>A set of utility functions and types to use with Remix.run</sub></td>
-<td align="right"><b>2,360</b></td>
+<td align="right"><b>2,359</b></td>
 <td align="right">144</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/blanket"><b>rafaelmardojai/blanket</b></a><br><sub>Listen to different sounds</sub></td>
-<td align="right"><b>2,275</b></td>
-<td align="right">138</td>
+<td align="right"><b>2,278</b></td>
+<td align="right">139</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/SearchPhone"><b>HackUnderway/SearchPhone</b></a><br><sub>Phone number OSINT toolkit with multi-API search (Google, GitHub, Numverify, Reddit, DuckDuckGo), Hudson Rock infosteal…</sub></td>
-<td align="right"><b>2,243</b></td>
-<td align="right">301</td>
+<td align="right"><b>2,246</b></td>
+<td align="right">303</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -934,20 +934,20 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Miguel R.](https://github.com/ShockedRose) <sub>&#64;ShockedRose</sub> | **242** | 166 | 38 | 2 | 21 |
-| 102 | [Johan Castellanos](https://github.com/johsecaba) <sub>&#64;johsecaba</sub> | **241** | 125 | 63 | 0 | 49 |
-| 103 | [Jose Avila](https://github.com/jse-avl) <sub>&#64;jse-avl</sub> | **241** | 109 | 45 | 32 | 41 |
-| 104 | [Jonathan](https://github.com/Jonathanmerel) <sub>&#64;Jonathanmerel</sub> | **226** | 223 | 0 | 0 | 0 |
-| 105 | [Omar Jaramillo](https://github.com/Reelez) <sub>&#64;Reelez</sub> | **225** | 97 | 60 | 2 | 59 |
-| 106 | [Adrian](https://github.com/AdrianAAsoft) <sub>&#64;AdrianAAsoft</sub> | **224** | 154 | 56 | 9 | 2 |
-| 107 | [Victor David Montes](https://github.com/VITIDEV06) <sub>&#64;VITIDEV06</sub> | **222** | 195 | 1 | 0 | 0 |
-| 108 | [Luis Alain](https://github.com/Luis-Alain) <sub>&#64;Luis-Alain</sub> | **221** | 155 | 47 | 9 | 0 |
-| 109 | [Calitovrt](https://github.com/Calitovrt) <sub>&#64;Calitovrt</sub> | **219** | 218 | 0 | 0 | 0 |
-| 110 | [Adrian Diaz](https://github.com/drchichodiaz) <sub>&#64;drchichodiaz</sub> | **216** | 212 | 0 | 0 | 0 |
-| 111 | [Euris J. Rodríguez V.](https://github.com/3UR12) <sub>&#64;3UR12</sub> | **212** | 186 | 8 | 0 | 3 |
-| 112 | [Antoine Berger](https://github.com/antoine-berger) <sub>&#64;antoine-berger</sub> | **211** | 116 | 55 | 36 | 2 |
-| 113 | [Angel Lindo](https://github.com/angellindo) <sub>&#64;angellindo</sub> | **210** | 199 | 3 | 0 | 4 |
-| 114 | [Alek Rutherford](https://github.com/Alek07) <sub>&#64;Alek07</sub> | **208** | 150 | 54 | 0 | 0 |
+| 101 | [Antoine Berger](https://github.com/antoine-berger) <sub>&#64;antoine-berger</sub> | **247** | 145 | 59 | 37 | 3 |
+| 102 | [Miguel R.](https://github.com/ShockedRose) <sub>&#64;ShockedRose</sub> | **242** | 166 | 38 | 2 | 21 |
+| 103 | [Johan Castellanos](https://github.com/johsecaba) <sub>&#64;johsecaba</sub> | **241** | 125 | 63 | 0 | 49 |
+| 104 | [Jose Avila](https://github.com/jse-avl) <sub>&#64;jse-avl</sub> | **241** | 109 | 45 | 32 | 41 |
+| 105 | [Jonathan](https://github.com/Jonathanmerel) <sub>&#64;Jonathanmerel</sub> | **226** | 223 | 0 | 0 | 0 |
+| 106 | [Omar Jaramillo](https://github.com/Reelez) <sub>&#64;Reelez</sub> | **225** | 97 | 60 | 2 | 59 |
+| 107 | [Adrian](https://github.com/AdrianAAsoft) <sub>&#64;AdrianAAsoft</sub> | **224** | 154 | 56 | 9 | 2 |
+| 108 | [Victor David Montes](https://github.com/VITIDEV06) <sub>&#64;VITIDEV06</sub> | **222** | 195 | 1 | 0 | 0 |
+| 109 | [Luis Alain](https://github.com/Luis-Alain) <sub>&#64;Luis-Alain</sub> | **221** | 155 | 47 | 9 | 0 |
+| 110 | [Calitovrt](https://github.com/Calitovrt) <sub>&#64;Calitovrt</sub> | **219** | 218 | 0 | 0 | 0 |
+| 111 | [Adrian Diaz](https://github.com/drchichodiaz) <sub>&#64;drchichodiaz</sub> | **216** | 212 | 0 | 0 | 0 |
+| 112 | [Angel Lindo](https://github.com/angellindo) <sub>&#64;angellindo</sub> | **210** | 199 | 3 | 0 | 4 |
+| 113 | [Euris J. Rodríguez V.](https://github.com/3UR12) <sub>&#64;3UR12</sub> | **209** | 183 | 8 | 0 | 3 |
+| 114 | [Alek Rutherford](https://github.com/Alek07) <sub>&#64;Alek07</sub> | **209** | 150 | 54 | 0 | 0 |
 | 115 | [Valentina Rincon Mayorga](https://github.com/valentinarincon39777-coder) <sub>&#64;valentinarincon39777-coder</sub> | **207** | 194 | 1 | 0 | 0 |
 | 116 | [Pedro Carreras](https://github.com/o0Ghost0o) <sub>&#64;o0Ghost0o</sub> | **207** | 181 | 17 | 0 | 0 |
 | 117 | [Abraham Moreno](https://github.com/abmserrut) <sub>&#64;abmserrut</sub> | **206** | 160 | 42 | 0 | 0 |
@@ -1721,9 +1721,9 @@
 | 5 | [Rafael Agostini](https://github.com/Initsogar) <sub>&#64;Initsogar</sub> | **62** | #84 |
 | 6 | [Jesús Aguirre](https://github.com/aguirre-jes) <sub>&#64;aguirre-jes</sub> | **61** | #80 |
 | 7 | [Denis Issoupov](https://github.com/dissoupov) <sub>&#64;dissoupov</sub> | **50** | #19 |
-| 8 | [Antoine Berger](https://github.com/antoine-berger) <sub>&#64;antoine-berger</sub> | **36** | #112 |
+| 8 | [Antoine Berger](https://github.com/antoine-berger) <sub>&#64;antoine-berger</sub> | **37** | #101 |
 | 9 | [atebites](https://github.com/atebites-hub) <sub>&#64;atebites-hub</sub> | **32** | #32 |
-| 10 | [Jose Avila](https://github.com/jse-avl) <sub>&#64;jse-avl</sub> | **32** | #103 |
+| 10 | [Jose Avila](https://github.com/jse-avl) <sub>&#64;jse-avl</sub> | **32** | #104 |
 
 </details>
 

@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/morethanwords.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morethanwords/tweb"><b>morethanwords/tweb</b></a><br><sub>Telegram Web K, GPL v3</sub></td>
-<td align="right"><b>2,773</b></td>
-<td align="right">1,081</td>
+<td align="right"><b>2,778</b></td>
+<td align="right">1,088</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -186,14 +186,14 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Dive-into-Claude-Code"><b>VILA-Lab/Dive-into-Claude-Code</b></a><br><sub>A Systematic Analysis and Discussion of Claude Code for Designing Today&#39;s and Future AI Agent Systems</sub></td>
-<td align="right"><b>2,299</b></td>
-<td align="right">342</td>
+<td align="right"><b>2,300</b></td>
+<td align="right">343</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/fityanos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fityanos/awesome-quality-assurance-roadmap"><b>fityanos/awesome-quality-assurance-roadmap</b></a><br><sub>:books: The starting point of your career as a Software Quality Assurance Engineer &#124; Quality Automation Engineer :books:</sub></td>
-<td align="right"><b>2,223</b></td>
+<td align="right"><b>2,222</b></td>
 <td align="right">363</td>
 <td>—</td>
 </tr>
@@ -201,21 +201,21 @@
 <td align="right">26</td>
 <td><img src="https://github.com/themsaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themsaid/ibis"><b>themsaid/ibis</b></a><br><sub>A PHP tool that helps you write eBooks in markdown and convert to PDF.</sub></td>
 <td align="right"><b>2,006</b></td>
-<td align="right">158</td>
+<td align="right">157</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Native Ghostty.</sub></td>
-<td align="right"><b>1,936</b></td>
-<td align="right">162</td>
+<td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Coordinators &amp; Inbox.</sub></td>
+<td align="right"><b>1,975</b></td>
+<td align="right">165</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/mpatacchiola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mpatacchiola/deepgaze"><b>mpatacchiola/deepgaze</b></a><br><sub>Computer Vision library for human-computer interaction. It implements Head Pose and Gaze Direction Estimation Using Con…</sub></td>
-<td align="right"><b>1,891</b></td>
-<td align="right">477</td>
+<td align="right"><b>1,892</b></td>
+<td align="right">476</td>
 <td>Python</td>
 </tr>
 <tr>

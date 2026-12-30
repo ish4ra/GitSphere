@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/baba-mandef"><img src="https://avatars.githubusercontent.com/u/50630643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baba-mandef"><b>Abiodoun Paraïso</b></a><br><sub>&#64;baba-mandef</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">32</td>
-<td><sub>Adjarra, Benin</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/romeokakpo"><img src="https://avatars.githubusercontent.com/u/72196829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romeokakpo"><b>Roméo KAKPO</b></a><br><sub>&#64;romeokakpo</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">43</td>
 <td><sub>Benin</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/baba-mandef"><img src="https://avatars.githubusercontent.com/u/50630643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baba-mandef"><b>Abiodoun Paraïso</b></a><br><sub>&#64;baba-mandef</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">32</td>
+<td><sub>Adjarra, Benin</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Eud15"><img src="https://avatars.githubusercontent.com/u/88785831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eud15"><b>Eudoxie ABOUTA</b></a><br><sub>&#64;Eud15</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">49</td>
-<td><sub>BENIN</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/1i0ne1"><img src="https://avatars.githubusercontent.com/u/71542962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1i0ne1"><b>Lionel SISSO</b></a><br><sub>&#64;1i0ne1</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">19</td>
 <td><sub>Cotonou, Bénin</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/Eud15"><img src="https://avatars.githubusercontent.com/u/88785831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eud15"><b>Eudoxie ABOUTA</b></a><br><sub>&#64;Eud15</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">49</td>
+<td><sub>BENIN</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>

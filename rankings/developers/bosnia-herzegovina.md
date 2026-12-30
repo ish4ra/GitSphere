@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟠 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 985</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟠 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/nenadg"><img src="https://avatars.githubusercontent.com/u/1519100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nenadg"><b>Nenad Golubovic</b></a><br><sub>&#64;nenadg</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">42</td>
+<td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/MS-WEB-BN"><img src="https://avatars.githubusercontent.com/u/56588859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MS-WEB-BN"><b>MS-WEB-BN</b></a><br><sub>&#64;MS-WEB-BN</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">3</td>
 <td><sub>Bijeljina, Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/nenadg"><img src="https://avatars.githubusercontent.com/u/1519100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nenadg"><b>Nenad Golubovic</b></a><br><sub>&#64;nenadg</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">42</td>
-<td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -1673,7 +1673,7 @@
 | Tuzla | 21 | ▍ | #41 <a href="https://github.com/segfault-magnet">&#64;segfault-magnet</a> |
 | Zenica | 18 | ▎ | #3 <a href="https://github.com/BenjaminMahmic">&#64;BenjaminMahmic</a> |
 | Kakanj | 17 | ▎ | #92 <a href="https://github.com/IzetDelibasic">&#64;IzetDelibasic</a> |
-| Bijeljina | 6 | ▏ | #18 <a href="https://github.com/MS-WEB-BN">&#64;MS-WEB-BN</a> |
+| Bijeljina | 6 | ▏ | #19 <a href="https://github.com/MS-WEB-BN">&#64;MS-WEB-BN</a> |
 | Doboj | 6 | ▏ | #35 <a href="https://github.com/ajkasalkanovic">&#64;ajkasalkanovic</a> |
 | Visoko | 6 | ▏ | #213 <a href="https://github.com/Faruk-Ohran">&#64;Faruk-Ohran</a> |
 | Maglaj | 5 | ▏ | #88 <a href="https://github.com/edinSahbaz">&#64;edinSahbaz</a> |
@@ -1690,8 +1690,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,347 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 68 of 123 in round 1.
+- Organizations are excluded. 2,337 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 71 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

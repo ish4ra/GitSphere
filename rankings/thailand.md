@@ -102,49 +102,49 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/signintech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/signintech/gopdf"><b>signintech/gopdf</b></a><br><sub>A simple library for generating PDF written in Go lang</sub></td>
-<td align="right"><b>2,952</b></td>
-<td align="right">318</td>
+<td align="right"><b>2,953</b></td>
+<td align="right">325</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">13</td>
+<td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/blutter"><b>worawit/blutter</b></a><br><sub>Flutter Mobile Application Reverse Engineering Tool</sub></td>
+<td align="right"><b>2,905</b></td>
+<td align="right">418</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><img src="https://github.com/roylee0704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roylee0704/react-flexbox-grid"><b>roylee0704/react-flexbox-grid</b></a><br><sub>A set of React components implementing flexboxgrid with the power of CSS Modules.</sub></td>
 <td align="right"><b>2,905</b></td>
 <td align="right">201</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">14</td>
-<td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/blutter"><b>worawit/blutter</b></a><br><sub>Flutter Mobile Application Reverse Engineering Tool</sub></td>
-<td align="right"><b>2,897</b></td>
-<td align="right">418</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">15</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unity3d"><b>insthync/awesome-unity3d</b></a><br><sub>A categorized collection of awesome opensource unity3d repos</sub></td>
 <td align="right"><b>2,756</b></td>
-<td align="right">316</td>
+<td align="right">319</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/akexorcist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akexorcist/round-corner-progress-bar"><b>akexorcist/round-corner-progress-bar</b></a><br><sub>&#91;Android&#93; Round Corner Progress Bar Library for Android</sub></td>
-<td align="right"><b>2,605</b></td>
-<td align="right">366</td>
+<td align="right"><b>2,604</b></td>
+<td align="right">367</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/os6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os6/nospeaker"><b>os6/nospeaker</b></a><br><sub>make your macbook&#39;s trackpad talk using its haptic motor</sub></td>
-<td align="right"><b>2,579</b></td>
-<td align="right">157</td>
+<td align="right"><b>2,590</b></td>
+<td align="right">158</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/IlyaRice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IlyaRice/RAG-Challenge-2"><b>IlyaRice/RAG-Challenge-2</b></a><br><sub>Implementation of my RAG system that won all categories in Enterprise RAG Challenge 2</sub></td>
-<td align="right"><b>2,483</b></td>
+<td align="right"><b>2,482</b></td>
 <td align="right">498</td>
 <td>Python</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/zsh-nvm"><b>lukechilds/zsh-nvm</b></a><br><sub>Zsh plugin for installing, updating and loading nvm</sub></td>
-<td align="right"><b>2,417</b></td>
+<td align="right"><b>2,418</b></td>
 <td align="right">121</td>
 <td>Shell</td>
 </tr>
@@ -173,14 +173,14 @@
 <td align="right">22</td>
 <td><img src="https://github.com/kittinan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kittinan/spotify-github-profile"><b>kittinan/spotify-github-profile</b></a><br><sub>Show your Spotify playing on your Github profile</sub></td>
 <td align="right"><b>2,305</b></td>
-<td align="right">897</td>
+<td align="right">898</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/MS17-010"><b>worawit/MS17-010</b></a><br><sub>MS17-010</sub></td>
 <td align="right"><b>2,264</b></td>
-<td align="right">1,069</td>
+<td align="right">1,068</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/reverse-shell"><b>lukechilds/reverse-shell</b></a><br><sub>Reverse Shell as a Service</sub></td>
 <td align="right"><b>2,083</b></td>
-<td align="right">249</td>
+<td align="right">248</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/JustFly1984.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JustFly1984/react-google-maps-api"><b>JustFly1984/react-google-maps-api</b></a><br><sub>React Google Maps API</sub></td>
-<td align="right"><b>1,977</b></td>
-<td align="right">443</td>
+<td align="right"><b>1,976</b></td>
+<td align="right">442</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | Rust | 4 | ██ | 3.3k | #44 <a href="https://github.com/thClaws/thClaws">thClaws/thClaws</a> |
 | HTML | 4 | ██ | 3.2k | #46 <a href="https://github.com/syabro/neat-annotations">syabro/neat-annotations</a> |
 | Shell | 3 | █▌ | 9.9k | #5 <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules">Aethersailor/Custom&#95;OpenClash&#95;Rules</a> |
-| C++ | 3 | █▌ | 4.8k | #14 <a href="https://github.com/worawit/blutter">worawit/blutter</a> |
+| C++ | 3 | █▌ | 4.8k | #13 <a href="https://github.com/worawit/blutter">worawit/blutter</a> |
 | Vue | 3 | █▌ | 4.7k | #24 <a href="https://github.com/ratiw/vuetable-2">ratiw/vuetable-2</a> |
 | Swift | 3 | █▌ | 4.6k | #17 <a href="https://github.com/os6/nospeaker">os6/nospeaker</a> |
 | Objective-C | 3 | █▌ | 3.9k | #20 <a href="https://github.com/zoonooz/ZFDragableModalTransition">zoonooz/ZFDragableModalTransition</a> |

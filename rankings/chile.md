@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/agucova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agucova/awesome-esp"><b>agucova/awesome-esp</b></a><br><sub>📶 A curated list of awesome ESP8266/32 projects and code</sub></td>
-<td align="right"><b>2,887</b></td>
-<td align="right">203</td>
+<td align="right"><b>2,896</b></td>
+<td align="right">206</td>
 <td>—</td>
 </tr>
 <tr>
@@ -46,15 +46,15 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/nicolaslopezj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicolaslopezj/searchable"><b>nicolaslopezj/searchable</b></a><br><sub>A php trait to search laravel models</sub></td>
-<td align="right"><b>1,988</b></td>
+<td align="right"><b>1,987</b></td>
 <td align="right">290</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ignaciocastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciocastro/a-dove-is-dumb"><b>ignaciocastro/a-dove-is-dumb</b></a><br><sub>Easily block Adobe telemetry checking domains. Continuously Updated. Useful for HostsMan / SwitchHosts / Pi-hole users ✨</sub></td>
-<td align="right"><b>1,960</b></td>
-<td align="right">76</td>
+<td align="right"><b>1,961</b></td>
+<td align="right">77</td>
 <td>—</td>
 </tr>
 <tr>

@@ -144,63 +144,63 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/google-play-scraper"><b>facundoolano/google-play-scraper</b></a><br><sub>Node.js scraper to get data from Google Play</sub></td>
-<td align="right"><b>3,023</b></td>
-<td align="right">731</td>
+<td align="right"><b>3,024</b></td>
+<td align="right">732</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/js"><b>bevacqua/js</b></a><br><sub>:art: A JavaScript Quality Guide</sub></td>
-<td align="right"><b>2,980</b></td>
+<td align="right"><b>2,981</b></td>
 <td align="right">522</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/rome"><b>bevacqua/rome</b></a><br><sub>:calendar: Customizable date (and time) picker. Opt-in UI, no jQuery!</sub></td>
-<td align="right"><b>2,892</b></td>
+<td align="right"><b>2,891</b></td>
 <td align="right">217</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/fuzzysearch"><b>bevacqua/fuzzysearch</b></a><br><sub>:crystal&#95;ball: Tiny and blazing-fast fuzzy search in JavaScript</sub></td>
-<td align="right"><b>2,734</b></td>
+<td align="right"><b>2,733</b></td>
 <td align="right">86</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/gmoral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmoral/Books"><b>gmoral/Books</b></a></td>
-<td align="right"><b>2,265</b></td>
-<td align="right">635</td>
+<td align="right"><b>2,270</b></td>
+<td align="right">636</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/alitto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alitto/pond"><b>alitto/pond</b></a><br><sub>🔘 Minimalistic and High-performance goroutine worker pool written in Go</sub></td>
 <td align="right"><b>2,205</b></td>
-<td align="right">96</td>
+<td align="right">97</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/alejandroautalan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alejandroautalan/pygubu"><b>alejandroautalan/pygubu</b></a><br><sub>A simple GUI builder for the python tkinter module</sub></td>
 <td align="right"><b>2,171</b></td>
-<td align="right">212</td>
+<td align="right">214</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/snowarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snowarch/iNiR"><b>snowarch/iNiR</b></a><br><sub>A complete desktop shell for Linux.</sub></td>
-<td align="right"><b>2,099</b></td>
-<td align="right">132</td>
+<td align="right"><b>2,114</b></td>
+<td align="right">131</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ambxst"><b>Axenide/Ambxst</b></a><br><sub>An Axtremely customizable shell.</sub></td>
-<td align="right"><b>1,937</b></td>
+<td align="right"><b>1,939</b></td>
 <td align="right">135</td>
 <td>QML</td>
 </tr>
@@ -744,7 +744,7 @@
 | Java | 3 | █ | 3.3k | #36 <a href="https://github.com/jknack/handlebars.java">jknack/handlebars.java</a> |
 | C++ | 2 | ▋ | 43k | #1 <a href="https://github.com/aseprite/aseprite">aseprite/aseprite</a> |
 | Ruby | 2 | ▋ | 7.7k | #9 <a href="https://github.com/norman/friendly_id">norman/friendly&#95;id</a> |
-| QML | 2 | ▋ | 4.0k | #25 <a href="https://github.com/snowarch/iNiR">snowarch/iNiR</a> |
+| QML | 2 | ▋ | 4.1k | #25 <a href="https://github.com/snowarch/iNiR">snowarch/iNiR</a> |
 | Jupyter Notebook | 2 | ▋ | 1.9k | #64 <a href="https://github.com/soyHenry/Python-Prep">soyHenry/Python-Prep</a> |
 | Shell | 1 | ▍ | 9.1k | #4 <a href="https://github.com/guarinogabriel/Mac-CLI">guarinogabriel/Mac-CLI</a> |
 | Lua | 1 | ▍ | 1.7k | #30 <a href="https://github.com/SpartanJ/ecode">SpartanJ/ecode</a> |
