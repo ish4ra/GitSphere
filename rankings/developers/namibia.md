@@ -1051,16 +1051,16 @@
 | 409 | [Terence Muzinda](https://github.com/tumbare) <sub>&#64;tumbare</sub> | **1** | 12 | <sub>Windhoek , Namibia</sub> |
 | 410 | [drwinns](https://github.com/drwinns) <sub>&#64;drwinns</sub> | **1** | 11 | <sub>Windhoek, Namibia</sub> |
 | 411 | [Theodore Ndenge](https://github.com/theodoreNdenge) <sub>&#64;theodoreNdenge</sub> | **1** | 10 | <sub>Namibia, windhoek</sub> |
-| 412 | [Salmon Uulenga](https://github.com/FishmanNamibia) <sub>&#64;FishmanNamibia</sub> | **1** | 9 | <sub>Namibia</sub> |
-| 413 | [Jama](https://github.com/Jama-analyst) <sub>&#64;Jama-analyst</sub> | **1** | 9 | <sub>Windhoek. Namibia</sub> |
-| 414 | [Jones Likoro](https://github.com/joneslikoro) <sub>&#64;joneslikoro</sub> | **1** | 9 | <sub>Windhoek, Namibia</sub> |
-| 415 | [Lilli](https://github.com/lnott627-svg) <sub>&#64;lnott627-svg</sub> | **1** | 9 | <sub>Aus</sub> |
-| 416 | [Revaldo Gertze](https://github.com/RG-theLink) <sub>&#64;RG-theLink</sub> | **1** | 9 | <sub>Namibia</sub> |
-| 417 | [Stephanus Grobler](https://github.com/stephforge) <sub>&#64;stephforge</sub> | **1** | 9 | <sub>Windhoek, Namibia</sub> |
-| 418 | [Neill Jamieson](https://github.com/SupraVVT) <sub>&#64;SupraVVT</sub> | **1** | 9 | <sub>Windhoek, Namibia</sub> |
-| 419 | [Rudi Esterhuysen](https://github.com/w3shivers) <sub>&#64;w3shivers</sub> | **1** | 9 | <sub>Windhoek, Namibia</sub> |
-| 420 | [Beezi Mukupi](https://github.com/beezi009) <sub>&#64;beezi009</sub> | **1** | 8 | <sub>Windhoek, Namibia</sub> |
-| 421 | [Festus Helao Shatipamba](https://github.com/Ferrariboy-CS) <sub>&#64;Ferrariboy-CS</sub> | **1** | 8 | <sub>Namibia</sub> |
+| 412 | [Jama](https://github.com/Jama-analyst) <sub>&#64;Jama-analyst</sub> | **1** | 9 | <sub>Windhoek. Namibia</sub> |
+| 413 | [Jones Likoro](https://github.com/joneslikoro) <sub>&#64;joneslikoro</sub> | **1** | 9 | <sub>Windhoek, Namibia</sub> |
+| 414 | [Lilli](https://github.com/lnott627-svg) <sub>&#64;lnott627-svg</sub> | **1** | 9 | <sub>Aus</sub> |
+| 415 | [Revaldo Gertze](https://github.com/RG-theLink) <sub>&#64;RG-theLink</sub> | **1** | 9 | <sub>Namibia</sub> |
+| 416 | [Stephanus Grobler](https://github.com/stephforge) <sub>&#64;stephforge</sub> | **1** | 9 | <sub>Windhoek, Namibia</sub> |
+| 417 | [Neill Jamieson](https://github.com/SupraVVT) <sub>&#64;SupraVVT</sub> | **1** | 9 | <sub>Windhoek, Namibia</sub> |
+| 418 | [Rudi Esterhuysen](https://github.com/w3shivers) <sub>&#64;w3shivers</sub> | **1** | 9 | <sub>Windhoek, Namibia</sub> |
+| 419 | [Beezi Mukupi](https://github.com/beezi009) <sub>&#64;beezi009</sub> | **1** | 8 | <sub>Windhoek, Namibia</sub> |
+| 420 | [Festus Helao Shatipamba](https://github.com/Ferrariboy-CS) <sub>&#64;Ferrariboy-CS</sub> | **1** | 8 | <sub>Namibia</sub> |
+| 421 | [Salmon Uulenga](https://github.com/FishmanNamibia) <sub>&#64;FishmanNamibia</sub> | **1** | 8 | <sub>Namibia</sub> |
 | 422 | [Petrus Haukongo](https://github.com/hpietrez) <sub>&#64;hpietrez</sub> | **1** | 8 | <sub>Windhoek, Namibia</sub> |
 | 423 | [Jerome !Nanuseb](https://github.com/jeromenanuseb) <sub>&#64;jeromenanuseb</sub> | **1** | 8 | <sub>Windhoek, Namibia</sub> |
 | 424 | [Martin Nakasole](https://github.com/Martinhaleluja) <sub>&#64;Martinhaleluja</sub> | **1** | 8 | <sub>Windhoek</sub> |

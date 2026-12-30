@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/javisperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javisperez/tailwindcolorshades"><b>javisperez/tailwindcolorshades</b></a><br><sub>Color shades generator for TailwindCSS - https://javisperez.github.io/tailwindcolorshades</sub></td>
-<td align="right"><b>764</b></td>
+<td align="right"><b>765</b></td>
 <td align="right">59</td>
 <td>Vue</td>
 </tr>
@@ -738,7 +738,7 @@
 | TypeScript | 10 | ██▋ | 2.1k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
 | PHP | 4 | █▏ | 793 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
 | C++ | 4 | █▏ | 332 | #53 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
-| Vue | 3 | ▊ | 945 | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
+| Vue | 3 | ▊ | 946 | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
 | Go | 3 | ▊ | 912 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
 | No language detected | 3 | ▊ | 260 | #38 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
 | Shell | 2 | ▌ | 673 | #12 <a href="https://github.com/edwin170/downr1n">edwin170/downr1n</a> |

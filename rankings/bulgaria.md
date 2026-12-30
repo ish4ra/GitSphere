@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/ESPAsyncTCP"><b>me-no-dev/ESPAsyncTCP</b></a> <sub>archived</sub><br><sub>Async TCP Library for ESP8266</sub></td>
 <td align="right"><b>783</b></td>
-<td align="right">416</td>
+<td align="right">417</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/Roobyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roobyx/awesome-game-design"><b>Roobyx/awesome-game-design</b></a><br><sub>A comprehensive list of Game Design related learning materials, examples and tools.</sub></td>
-<td align="right"><b>751</b></td>
+<td align="right"><b>755</b></td>
 <td align="right">61</td>
 <td>—</td>
 </tr>
@@ -684,13 +684,13 @@
 <td align="right">95</td>
 <td><img src="https://github.com/ivaylokenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivaylokenov/MyTested.WebApi"><b>ivaylokenov/MyTested.WebApi</b></a><br><sub>Fluent testing framework for ASP.NET Web API 2.</sub></td>
 <td align="right"><b>748</b></td>
-<td align="right">81</td>
+<td align="right">80</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/vydimitrov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vydimitrov/react-countdown-circle-timer"><b>vydimitrov/react-countdown-circle-timer</b></a><br><sub>Lightweight React/React Native countdown timer component with color and progress animation based on SVG</sub></td>
-<td align="right"><b>717</b></td>
+<td align="right"><b>719</b></td>
 <td align="right">87</td>
 <td>TypeScript</td>
 </tr>

@@ -123,28 +123,28 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/zavora-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zavora-ai/adk-rust"><b>zavora-ai/adk-rust</b></a><br><sub>Rust Agent Development Kit (ADK-Rust): Build AI agents in Rust with modular components for models, tools, memory, realt…</sub></td>
-<td align="right"><b>819</b></td>
-<td align="right">129</td>
+<td align="right"><b>825</b></td>
+<td align="right">131</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Bananz0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bananz0/GalaxyBookEnabler"><b>Bananz0/GalaxyBookEnabler</b></a><br><sub>Enable Samsung Galaxy Book features (Quick Share, Multi Control, Samsung Notes, Galaxy Buds) on any Windows PC. Intelli…</sub></td>
-<td align="right"><b>799</b></td>
+<td align="right"><b>800</b></td>
 <td align="right">55</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/su-sid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/su-sid/Microsoft-Office-2021"><b>su-sid/Microsoft-Office-2021</b></a><br><sub>Download and Activate Microsoft Office 2021 (Latest) for free. (Legal)</sub></td>
-<td align="right"><b>732</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">414</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/merlos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/merlos/iOS-Open-GPX-Tracker"><b>merlos/iOS-Open-GPX-Tracker</b></a><br><sub>GPS Tracker app for iOS + WatchOS. Log your tracks without limits and share them; Open source GPX tracker app written i…</sub></td>
-<td align="right"><b>728</b></td>
+<td align="right"><b>727</b></td>
 <td align="right">162</td>
 <td>Swift</td>
 </tr>
@@ -748,8 +748,8 @@
 | Dockerfile | 1 | ▌ | 3.0k | #3 <a href="https://github.com/Dark-Xploit/CypherX">Dark-Xploit/CypherX</a> |
 | Jupyter Notebook | 1 | ▌ | 2.6k | #5 <a href="https://github.com/larymak/Python-project-Scripts">larymak/Python-project-Scripts</a> |
 | Assembly | 1 | ▌ | 1.2k | #11 <a href="https://github.com/alvin-tosh/Malware-Exhibit">alvin-tosh/Malware-Exhibit</a> |
-| PowerShell | 1 | ▌ | 799 | #16 <a href="https://github.com/Bananz0/GalaxyBookEnabler">Bananz0/GalaxyBookEnabler</a> |
-| Swift | 1 | ▌ | 728 | #18 <a href="https://github.com/merlos/iOS-Open-GPX-Tracker">merlos/iOS-Open-GPX-Tracker</a> |
+| PowerShell | 1 | ▌ | 800 | #16 <a href="https://github.com/Bananz0/GalaxyBookEnabler">Bananz0/GalaxyBookEnabler</a> |
+| Swift | 1 | ▌ | 727 | #18 <a href="https://github.com/merlos/iOS-Open-GPX-Tracker">merlos/iOS-Open-GPX-Tracker</a> |
 | C | 1 | ▌ | 564 | #27 <a href="https://github.com/fbiego/esp32-c3-mini">fbiego/esp32-c3-mini</a> |
 | AutoIt | 1 | ▌ | 447 | #32 <a href="https://github.com/V1V1/OffensiveAutoIt">V1V1/OffensiveAutoIt</a> |
 | Go | 1 | ▌ | 273 | #68 <a href="https://github.com/TralahM/blackhat-go">TralahM/blackhat-go</a> |

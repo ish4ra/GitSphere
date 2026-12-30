@@ -535,45 +535,45 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/hp3icc"><img src="https://avatars.githubusercontent.com/u/49044505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hp3icc"><b>Esteban Mackay Q.</b></a><br><sub>&#64;hp3icc</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">42</td>
+<td><sub>Panama</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/pandeazucar"><img src="https://avatars.githubusercontent.com/u/3105757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pandeazucar"><b>Oscar Andrés Díaz</b></a><br><sub>&#64;pandeazucar</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">30</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/TheCryptoChad"><img src="https://avatars.githubusercontent.com/u/82548857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheCryptoChad"><b>Adham</b></a><br><sub>&#64;TheCryptoChad</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">24</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/manuelf18"><img src="https://avatars.githubusercontent.com/u/36085610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuelf18"><b>Manuel Fernandez</b></a><br><sub>&#64;manuelf18</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">12</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/abdielLopezpy"><img src="https://avatars.githubusercontent.com/u/75334241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdielLopezpy"><b>abdielLopez.py</b></a><br><sub>&#64;abdielLopezpy</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">76</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/NaguiHW"><img src="https://avatars.githubusercontent.com/u/37708240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NaguiHW"><b>Kalib Hackin</b></a><br><sub>&#64;NaguiHW</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">73</td>
 <td><sub>Panama, Panama</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/hp3icc"><img src="https://avatars.githubusercontent.com/u/49044505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hp3icc"><b>Esteban Mackay Q.</b></a><br><sub>&#64;hp3icc</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">41</td>
-<td><sub>Panama</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -777,16 +777,16 @@
 | 143 | [Francisco Quintero](https://github.com/HunterX-7) <sub>&#64;HunterX-7</sub> | **12** | 52 | <sub>Panama, Panama</sub> |
 | 144 | [Ernesto Reinaldo Barreiro](https://github.com/reiern70) <sub>&#64;reiern70</sub> | **12** | 47 | <sub>Panama</sub> |
 | 145 | [Emmanuel Paternina](https://github.com/softd3v) <sub>&#64;softd3v</sub> | **12** | 42 | <sub>Panama</sub> |
-| 146 | [Carlos Iván Solís Donoso](https://github.com/solisdonoso19) <sub>&#64;solisdonoso19</sub> | **12** | 25 | <sub>Panama, Panama City</sub> |
-| 147 | [Rey](https://github.com/kingg22) <sub>&#64;kingg22</sub> | **12** | 20 | <sub>Panama</sub> |
-| 148 | [Denis Issoupov](https://github.com/dissoupov) <sub>&#64;dissoupov</sub> | **12** | 17 | <sub>Panama</sub> |
-| 149 | [Emir Salazar](https://github.com/NeaSTDL) <sub>&#64;NeaSTDL</sub> | **12** | 12 | <sub>Panama</sub> |
-| 150 | [Anyelo Benavides](https://github.com/Dev-Anyelo) <sub>&#64;Dev-Anyelo</sub> | **12** | 11 | <sub>Panama</sub> |
-| 151 | [Enson Barker](https://github.com/ensonb) <sub>&#64;ensonb</sub> | **12** | 10 | <sub>panama</sub> |
-| 152 | [Erin Dillon](https://github.com/erinmdillon) <sub>&#64;erinmdillon</sub> | **12** | 10 | <sub>Panama City, Panama</sub> |
-| 153 | [Natália Palombo](https://github.com/nataliapalombo) <sub>&#64;nataliapalombo</sub> | **12** | 7 | <sub>Panama City, Panama</sub> |
-| 154 | [Josué Artaud](https://github.com/jartaud) <sub>&#64;jartaud</sub> | **11** | 53 | <sub>Panama</sub> |
-| 155 | [Emerson Cedeño](https://github.com/ecedenyo) <sub>&#64;ecedenyo</sub> | **11** | 40 | <sub>Panama City, Panama</sub> |
+| 146 | [Emerson Cedeño](https://github.com/ecedenyo) <sub>&#64;ecedenyo</sub> | **12** | 40 | <sub>Panama City, Panama</sub> |
+| 147 | [Carlos Iván Solís Donoso](https://github.com/solisdonoso19) <sub>&#64;solisdonoso19</sub> | **12** | 25 | <sub>Panama, Panama City</sub> |
+| 148 | [Rey](https://github.com/kingg22) <sub>&#64;kingg22</sub> | **12** | 20 | <sub>Panama</sub> |
+| 149 | [Denis Issoupov](https://github.com/dissoupov) <sub>&#64;dissoupov</sub> | **12** | 17 | <sub>Panama</sub> |
+| 150 | [Emir Salazar](https://github.com/NeaSTDL) <sub>&#64;NeaSTDL</sub> | **12** | 12 | <sub>Panama</sub> |
+| 151 | [Anyelo Benavides](https://github.com/Dev-Anyelo) <sub>&#64;Dev-Anyelo</sub> | **12** | 11 | <sub>Panama</sub> |
+| 152 | [Enson Barker](https://github.com/ensonb) <sub>&#64;ensonb</sub> | **12** | 10 | <sub>panama</sub> |
+| 153 | [Erin Dillon](https://github.com/erinmdillon) <sub>&#64;erinmdillon</sub> | **12** | 10 | <sub>Panama City, Panama</sub> |
+| 154 | [Natália Palombo](https://github.com/nataliapalombo) <sub>&#64;nataliapalombo</sub> | **12** | 7 | <sub>Panama City, Panama</sub> |
+| 155 | [Josué Artaud](https://github.com/jartaud) <sub>&#64;jartaud</sub> | **11** | 53 | <sub>Panama</sub> |
 | 156 | [Cristiano Amici](https://github.com/AChris07) <sub>&#64;AChris07</sub> | **11** | 34 | <sub>Panama City, Panama</sub> |
 | 157 | [Ariel O. Barria](https://github.com/arielb2) <sub>&#64;arielb2</sub> | **11** | 33 | <sub>Panama</sub> |
 | 158 | [Jim Phillips](https://github.com/ergofobe) <sub>&#64;ergofobe</sub> | **11** | 28 | <sub>Panama</sub> |

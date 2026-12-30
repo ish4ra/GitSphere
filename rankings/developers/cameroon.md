@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/donaldte"><img src="https://avatars.githubusercontent.com/u/81464575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donaldte"><b>donald programmeur</b></a><br><sub>&#64;donaldte</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">197</td>
 <td><sub>Bamenda/Cameroon</sub></td>
 </tr>
@@ -797,13 +797,13 @@
 | 163 | [Ngulefac](https://github.com/Ngulefac) <sub>&#64;Ngulefac</sub> | **39** | 15 | <sub>Cameroon-Buea</sub> |
 | 164 | [Maximus](https://github.com/Maximus-Ay) <sub>&#64;Maximus-Ay</sub> | **39** | 7 | <sub>Yaounde, Cameroon</sub> |
 | 165 | [Chendi Anye](https://github.com/anyepeter) <sub>&#64;anyepeter</sub> | **38** | 98 | <sub>Cameroon</sub> |
-| 166 | [Caleb Moses HYMELE T.](https://github.com/m05e5) <sub>&#64;m05e5</sub> | **38** | 73 | <sub>Douala, Cameroon</sub> |
-| 167 | [Kambang Sinclaire](https://github.com/KambangSinclaire) <sub>&#64;KambangSinclaire</sub> | **38** | 55 | <sub>Douala, Cameroon</sub> |
-| 168 | [Frunwi](https://github.com/mugri-ndeh) <sub>&#64;mugri-ndeh</sub> | **38** | 45 | <sub>Cameroon</sub> |
-| 169 | [Fomekong Tekatsop Evaris](https://github.com/Foris-master) <sub>&#64;Foris-master</sub> | **38** | 19 | <sub>Yaoundé</sub> |
-| 170 | [Mael FOSSO](https://github.com/maelfosso) <sub>&#64;maelfosso</sub> | **37** | 171 | <sub>Yaounde, Cameroon</sub> |
-| 171 | [Tafang Joshua](https://github.com/tafodinho) <sub>&#64;tafodinho</sub> | **37** | 113 | <sub>Buea, Cameroon</sub> |
-| 172 | [BAHA Ephraïm](https://github.com/jeansamist) <sub>&#64;jeansamist</sub> | **37** | 98 | <sub>Cameroon</sub> |
+| 166 | [BAHA Ephraïm](https://github.com/jeansamist) <sub>&#64;jeansamist</sub> | **38** | 98 | <sub>Cameroon</sub> |
+| 167 | [Caleb Moses HYMELE T.](https://github.com/m05e5) <sub>&#64;m05e5</sub> | **38** | 73 | <sub>Douala, Cameroon</sub> |
+| 168 | [Kambang Sinclaire](https://github.com/KambangSinclaire) <sub>&#64;KambangSinclaire</sub> | **38** | 55 | <sub>Douala, Cameroon</sub> |
+| 169 | [Frunwi](https://github.com/mugri-ndeh) <sub>&#64;mugri-ndeh</sub> | **38** | 45 | <sub>Cameroon</sub> |
+| 170 | [Fomekong Tekatsop Evaris](https://github.com/Foris-master) <sub>&#64;Foris-master</sub> | **38** | 19 | <sub>Yaoundé</sub> |
+| 171 | [Mael FOSSO](https://github.com/maelfosso) <sub>&#64;maelfosso</sub> | **37** | 171 | <sub>Yaounde, Cameroon</sub> |
+| 172 | [Tafang Joshua](https://github.com/tafodinho) <sub>&#64;tafodinho</sub> | **37** | 113 | <sub>Buea, Cameroon</sub> |
 | 173 | [Okono Wilfried](https://github.com/OkonoWil) <sub>&#64;OkonoWil</sub> | **37** | 56 | <sub>Douala,Cameroon</sub> |
 | 174 | [glennfaison](https://github.com/glennfaison) <sub>&#64;glennfaison</sub> | **37** | 28 | <sub>Douala, Cameroon</sub> |
 | 175 | [Frank kamgang](https://github.com/FrankamDev) <sub>&#64;FrankamDev</sub> | **36** | 176 | <sub>cameroon</sub> |
@@ -1151,7 +1151,7 @@
 | 501 | [Franz Deussom](https://github.com/franzdeussom) <sub>&#64;franzdeussom</sub> | **14** | 13 | <sub>Douala</sub> |
 | 502 | [EPOTO ELABE LOUIS MICHEL](https://github.com/ngwadiego68-dot) <sub>&#64;ngwadiego68-dot</sub> | **14** | 8 | <sub>cameroon</sub> |
 | 503 | [NWOS LIKENG SOUOP ERIC-ALEXANDRE PAVEL](https://github.com/likengalex1-del) <sub>&#64;likengalex1-del</sub> | **14** | 7 | <sub>CAMEROUN</sub> |
-| 504 | [Bless Darah](https://github.com/blessdarah) <sub>&#64;blessdarah</sub> | **13** | 96 | <sub>Bamend, Cameroon</sub> |
+| 504 | [Bless Darah](https://github.com/blessdarah) <sub>&#64;blessdarah</sub> | **13** | 97 | <sub>Bamend, Cameroon</sub> |
 | 505 | [Teneng Clifford](https://github.com/cliffordten) <sub>&#64;cliffordten</sub> | **13** | 88 | <sub>Buea, Cameroon</sub> |
 | 506 | [Darix SAMANI SIEWE](https://github.com/darixsamani) <sub>&#64;darixsamani</sub> | **13** | 79 | <sub>Douala, Cameroon</sub> |
 | 507 | [Zoelefack Reyna Nkoumbouk](https://github.com/ZoelefackReynaNk) <sub>&#64;ZoelefackReynaNk</sub> | **13** | 70 | <sub>Bamenda, cameroon</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,427 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 57 of 115 in round 1.
+- **Location discovery:** term 60 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

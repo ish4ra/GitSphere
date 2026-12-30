@@ -63,11 +63,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/AnmiTaliDev"><img src="https://avatars.githubusercontent.com/u/153644302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnmiTaliDev"><b>AnmiTaliDev</b></a><br><sub>&#64;AnmiTaliDev · 30 followers</sub></td>
-<td align="right"><b>9,530</b></td>
-<td align="right">8,940</td>
-<td align="right">196</td>
+<td align="right"><b>9,771</b></td>
+<td align="right">9,185</td>
+<td align="right">194</td>
 <td align="right">6</td>
-<td align="right">278</td>
+<td align="right">276</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -233,6 +233,15 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/chelaxian"><img src="https://avatars.githubusercontent.com/u/69438111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chelaxian"><b>ratu.sh</b></a><br><sub>&#64;chelaxian · 35 followers</sub></td>
+<td align="right"><b>3,000</b></td>
+<td align="right">2,299</td>
+<td align="right">412</td>
+<td align="right">0</td>
+<td align="right">210</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/atlet99"><img src="https://avatars.githubusercontent.com/u/55831502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atlet99"><b>Abdurakhman Rakhmankulov</b></a><br><sub>&#64;atlet99 · 15 followers</sub></td>
 <td align="right"><b>2,956</b></td>
 <td align="right">2,725</td>
@@ -241,7 +250,7 @@
 <td align="right">56</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Islombek-stack"><img src="https://avatars.githubusercontent.com/u/194065194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islombek-stack"><b>Islombek Abilbekov</b></a><br><sub>&#64;Islombek-stack · 73 followers</sub></td>
 <td align="right"><b>2,859</b></td>
 <td align="right">2,839</td>
@@ -250,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/yelmuratoff"><img src="https://avatars.githubusercontent.com/u/96978512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yelmuratoff"><b>Yelaman Yelmurat</b></a><br><sub>&#64;yelmuratoff · 34 followers</sub></td>
 <td align="right"><b>2,841</b></td>
 <td align="right">2,655</td>
@@ -259,22 +268,13 @@
 <td align="right">23</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/rntk"><img src="https://avatars.githubusercontent.com/u/5304554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rntk"><b>Renat</b></a><br><sub>&#64;rntk · 5 followers</sub></td>
 <td align="right"><b>2,835</b></td>
 <td align="right">2,764</td>
 <td align="right">58</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/chelaxian"><img src="https://avatars.githubusercontent.com/u/69438111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chelaxian"><b>ratu.sh</b></a><br><sub>&#64;chelaxian · 35 followers</sub></td>
-<td align="right"><b>2,729</b></td>
-<td align="right">2,055</td>
-<td align="right">391</td>
-<td align="right">0</td>
-<td align="right">204</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -791,6 +791,15 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/s0nakh"><img src="https://avatars.githubusercontent.com/u/50250729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s0nakh"><b>Sophié Akhmetova</b></a><br><sub>&#64;s0nakh · 25 followers</sub></td>
+<td align="right"><b>964</b></td>
+<td align="right">953</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/tulubyev"><img src="https://avatars.githubusercontent.com/u/3598690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tulubyev"><b>Alexander Tulubyev</b></a><br><sub>&#64;tulubyev · 6 followers</sub></td>
 <td align="right"><b>960</b></td>
 <td align="right">452</td>
@@ -799,7 +808,7 @@
 <td align="right">124</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/AzaubaevViktor"><img src="https://avatars.githubusercontent.com/u/3679066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzaubaevViktor"><b>Victor Azaubaev</b></a><br><sub>&#64;AzaubaevViktor · 3 followers</sub></td>
 <td align="right"><b>956</b></td>
 <td align="right">950</td>
@@ -808,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/boomfly"><img src="https://avatars.githubusercontent.com/u/3257268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boomfly"><b>Ivan Chalyk</b></a><br><sub>&#64;boomfly · 8 followers</sub></td>
 <td align="right"><b>955</b></td>
 <td align="right">849</td>
@@ -817,22 +826,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/uthunderbird"><img src="https://avatars.githubusercontent.com/u/2608653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uthunderbird"><b>Daniyar Supiyev</b></a><br><sub>&#64;uthunderbird · 11 followers</sub></td>
 <td align="right"><b>945</b></td>
 <td align="right">892</td>
 <td align="right">32</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/s0nakh"><img src="https://avatars.githubusercontent.com/u/50250729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s0nakh"><b>Sophié Akhmetova</b></a><br><sub>&#64;s0nakh · 25 followers</sub></td>
-<td align="right"><b>931</b></td>
-<td align="right">920</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1912,7 +1912,7 @@
 | 6 | [Denis Andreyev](https://github.com/unsound-mint) <sub>&#64;unsound-mint</sub> | **380** | #45 |
 | 7 | [Radmir Noirusov](https://github.com/bejiihiu) <sub>&#64;bejiihiu</sub> | **321** | #50 |
 | 8 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **289** | #53 |
-| 9 | [AnmiTaliDev](https://github.com/AnmiTaliDev) <sub>&#64;AnmiTaliDev</sub> | **278** | #5 |
+| 9 | [AnmiTaliDev](https://github.com/AnmiTaliDev) <sub>&#64;AnmiTaliDev</sub> | **276** | #5 |
 | 10 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **261** | #20 |
 
 </details>

@@ -171,8 +171,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/jungervin"><img src="https://avatars.githubusercontent.com/u/10694715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jungervin"><b>Ervin, Jung</b></a><br><sub>&#64;jungervin · 8 followers</sub></td>
-<td align="right"><b>4,497</b></td>
-<td align="right">4,454</td>
+<td align="right"><b>4,507</b></td>
+<td align="right">4,464</td>
 <td align="right">43</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/nilvon9wo"><img src="https://avatars.githubusercontent.com/u/357660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nilvon9wo"><b>Brian Matthew Kessler</b></a><br><sub>&#64;nilvon9wo · 21 followers</sub></td>
+<td align="right"><b>2,689</b></td>
+<td align="right">1,879</td>
+<td align="right">709</td>
+<td align="right">41</td>
+<td align="right">47</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/wallneradam"><img src="https://avatars.githubusercontent.com/u/3075945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wallneradam"><b>Adam Wallner</b></a><br><sub>&#64;wallneradam · 27 followers</sub></td>
 <td align="right"><b>2,669</b></td>
 <td align="right">2,599</td>
@@ -277,7 +286,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/nitedani"><img src="https://avatars.githubusercontent.com/u/67418286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nitedani"><b>nitedani</b></a><br><sub>&#64;nitedani · 43 followers</sub></td>
 <td align="right"><b>2,637</b></td>
 <td align="right">1,996</td>
@@ -286,7 +295,7 @@
 <td align="right">105</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/daroczig"><img src="https://avatars.githubusercontent.com/u/495736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daroczig"><b>Gergely Daróczi</b></a><br><sub>&#64;daroczig · 419 followers</sub></td>
 <td align="right"><b>2,553</b></td>
 <td align="right">1,957</td>
@@ -295,7 +304,7 @@
 <td align="right">30</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/er2es"><img src="https://avatars.githubusercontent.com/u/1453837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/er2es"><b>Szabó József</b></a><br><sub>&#64;er2es · 1 followers</sub></td>
 <td align="right"><b>2,543</b></td>
 <td align="right">2,338</td>
@@ -304,22 +313,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/asciimoo"><img src="https://avatars.githubusercontent.com/u/20240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asciimoo"><b>Adam Tauber</b></a><br><sub>&#64;asciimoo · 1,547 followers</sub></td>
 <td align="right"><b>2,541</b></td>
 <td align="right">2,241</td>
 <td align="right">19</td>
 <td align="right">228</td>
 <td align="right">30</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/nilvon9wo"><img src="https://avatars.githubusercontent.com/u/357660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nilvon9wo"><b>Brian Matthew Kessler</b></a><br><sub>&#64;nilvon9wo · 21 followers</sub></td>
-<td align="right"><b>2,481</b></td>
-<td align="right">1,795</td>
-<td align="right">591</td>
-<td align="right">41</td>
-<td align="right">40</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -359,21 +359,21 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Rettend"><img src="https://avatars.githubusercontent.com/u/36823200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rettend"><b>Hegyi Áron Ferenc</b></a><br><sub>&#64;Rettend · 44 followers</sub></td>
-<td align="right"><b>2,341</b></td>
-<td align="right">2,167</td>
-<td align="right">159</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/acharlop"><img src="https://avatars.githubusercontent.com/u/8885448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acharlop"><b>Avi Charlop</b></a><br><sub>&#64;acharlop · 17 followers</sub></td>
 <td align="right"><b>2,324</b></td>
 <td align="right">1,290</td>
 <td align="right">622</td>
 <td align="right">45</td>
 <td align="right">363</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/Rettend"><img src="https://avatars.githubusercontent.com/u/36823200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rettend"><b>Hegyi Áron Ferenc</b></a><br><sub>&#64;Rettend · 44 followers</sub></td>
+<td align="right"><b>2,306</b></td>
+<td align="right">2,138</td>
+<td align="right">152</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -1172,7 +1172,7 @@
 | 328 | [Oleksandr Cherepania](https://github.com/skycherepanya) <sub>&#64;skycherepanya</sub> | **291** | 228 | 14 | 0 | 3 |
 | 329 | [Péter Tombor](https://github.com/Smart123s) <sub>&#64;Smart123s</sub> | **290** | 244 | 16 | 1 | 14 |
 | 330 | [smurf11k](https://github.com/smurf11k) <sub>&#64;smurf11k</sub> | **287** | 253 | 11 | 4 | 0 |
-| 331 | [MatyiFKBT](https://github.com/MatyiFKBT) <sub>&#64;MatyiFKBT</sub> | **287** | 220 | 35 | 0 | 7 |
+| 331 | [MatyiFKBT](https://github.com/MatyiFKBT) <sub>&#64;MatyiFKBT</sub> | **285** | 219 | 35 | 0 | 7 |
 | 332 | [Szabolcs Dombi](https://github.com/dombisza) <sub>&#64;dombisza</sub> | **285** | 97 | 82 | 27 | 77 |
 | 333 | [Deé Gábor](https://github.com/dtechsrv) <sub>&#64;dtechsrv</sub> | **284** | 251 | 28 | 0 | 3 |
 | 334 | [Bence Kiglics](https://github.com/kbence) <sub>&#64;kbence</sub> | **284** | 187 | 13 | 4 | 74 |
@@ -1614,13 +1614,13 @@
 | 754 | [hr&#95;gergo](https://github.com/zuhi535) <sub>&#64;zuhi535</sub> | **52** | 38 | 3 | 0 | 0 |
 | 755 | [HeroesVolgy](https://github.com/Alex20060812) <sub>&#64;Alex20060812</sub> | **52** | 22 | 0 | 0 | 0 |
 | 756 | [Viktor Nagy](https://github.com/nagyv) <sub>&#64;nagyv</sub> | **52** | 18 | 8 | 1 | 12 |
-| 757 | [Robin Palotai](https://github.com/robinp) <sub>&#64;robinp</sub> | **52** | 0 | 7 | 1 | 33 |
-| 758 | [Szántó Benjámin](https://github.com/vellt) <sub>&#64;vellt</sub> | **51** | 42 | 0 | 0 | 0 |
-| 759 | [László Hegedűs](https://github.com/lordoftheflies) <sub>&#64;lordoftheflies</sub> | **50** | 46 | 1 | 0 | 0 |
-| 760 | [MilanMolnar](https://github.com/MilanMolnar) <sub>&#64;MilanMolnar</sub> | **50** | 44 | 0 | 0 | 1 |
-| 761 | [Rózsahegyi Tamás](https://github.com/rozsit) <sub>&#64;rozsit</sub> | **50** | 41 | 0 | 0 | 0 |
-| 762 | [Mohamed Medhat Salem Abdelshafy Salem](https://github.com/Mohamed-Salem123) <sub>&#64;Mohamed-Salem123</sub> | **50** | 22 | 0 | 0 | 0 |
-| 763 | [Adrien Foulon](https://github.com/Tofandel) <sub>&#64;Tofandel</sub> | **50** | 18 | 8 | 5 | 9 |
+| 757 | [Szántó Benjámin](https://github.com/vellt) <sub>&#64;vellt</sub> | **51** | 42 | 0 | 0 | 0 |
+| 758 | [László Hegedűs](https://github.com/lordoftheflies) <sub>&#64;lordoftheflies</sub> | **50** | 46 | 1 | 0 | 0 |
+| 759 | [MilanMolnar](https://github.com/MilanMolnar) <sub>&#64;MilanMolnar</sub> | **50** | 44 | 0 | 0 | 1 |
+| 760 | [Rózsahegyi Tamás](https://github.com/rozsit) <sub>&#64;rozsit</sub> | **50** | 41 | 0 | 0 | 0 |
+| 761 | [Mohamed Medhat Salem Abdelshafy Salem](https://github.com/Mohamed-Salem123) <sub>&#64;Mohamed-Salem123</sub> | **50** | 22 | 0 | 0 | 0 |
+| 762 | [Adrien Foulon](https://github.com/Tofandel) <sub>&#64;Tofandel</sub> | **50** | 18 | 8 | 5 | 9 |
+| 763 | [Robin Palotai](https://github.com/robinp) <sub>&#64;robinp</sub> | **50** | 0 | 7 | 1 | 32 |
 | 764 | [Károly Balogh](https://github.com/chainq) <sub>&#64;chainq</sub> | **49** | 44 | 3 | 0 | 0 |
 | 765 | [David Ahmadov](https://github.com/ahmedavid) <sub>&#64;ahmedavid</sub> | **49** | 40 | 0 | 0 | 0 |
 | 766 | [Pásztor Ádám](https://github.com/padamv) <sub>&#64;padamv</sub> | **49** | 26 | 2 | 0 | 1 |
@@ -1913,7 +1913,7 @@
 | 7 | [Zoltan Dul, PhD](https://github.com/ZoliQua) <sub>&#64;ZoliQua</sub> | **529** | #10 |
 | 8 | [Krisztián Kőrösi](https://github.com/Koeroesi86) <sub>&#64;Koeroesi86</sub> | **464** | #25 |
 | 9 | [Gabor Szabo](https://github.com/w7-mgfcode) <sub>&#64;w7-mgfcode</sub> | **386** | #57 |
-| 10 | [Avi Charlop](https://github.com/acharlop) <sub>&#64;acharlop</sub> | **363** | #39 |
+| 10 | [Avi Charlop](https://github.com/acharlop) <sub>&#64;acharlop</sub> | **363** | #38 |
 
 </details>
 

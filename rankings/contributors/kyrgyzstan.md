@@ -1082,8 +1082,8 @@
 | 246 | [Andrew Zhuravlev](https://github.com/gen1us2k) <sub>&#64;gen1us2k</sub> | **95** | 86 | 4 | 2 | 0 |
 | 247 | [Yryskeldi Sadyrbekov](https://github.com/Irisss20) <sub>&#64;Irisss20</sub> | **93** | 80 | 1 | 0 | 0 |
 | 248 | [Aktan Keneshov](https://github.com/aktanium) <sub>&#64;aktanium</sub> | **93** | 75 | 5 | 0 | 0 |
-| 249 | [Elina](https://github.com/ElinaWs) <sub>&#64;ElinaWs</sub> | **92** | 57 | 6 | 0 | 0 |
-| 250 | [Nurgul](https://github.com/nurgulchoiubekova) <sub>&#64;nurgulchoiubekova</sub> | **91** | 79 | 0 | 0 | 0 |
+| 249 | [Nursultan Zhanybekov](https://github.com/arnursultan) <sub>&#64;arnursultan</sub> | **92** | 79 | 0 | 0 | 0 |
+| 250 | [Elina](https://github.com/ElinaWs) <sub>&#64;ElinaWs</sub> | **92** | 57 | 6 | 0 | 0 |
 
 </details>
 
@@ -1092,7 +1092,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Nursultan Zhanybekov](https://github.com/arnursultan) <sub>&#64;arnursultan</sub> | **91** | 77 | 0 | 0 | 0 |
+| 251 | [Nurgul](https://github.com/nurgulchoiubekova) <sub>&#64;nurgulchoiubekova</sub> | **91** | 79 | 0 | 0 | 0 |
 | 252 | [Naruse Kuga](https://github.com/orenvadi) <sub>&#64;orenvadi</sub> | **90** | 69 | 6 | 0 | 4 |
 | 253 | [Urmat](https://github.com/jonele-umka) <sub>&#64;jonele-umka</sub> | **89** | 84 | 0 | 0 | 0 |
 | 254 | [Dina](https://github.com/ahmedovadin) <sub>&#64;ahmedovadin</sub> | **88** | 74 | 1 | 0 | 0 |

@@ -143,16 +143,16 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/walkdoer"><img src="https://avatars.githubusercontent.com/u/543407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walkdoer"><b>Andrew Cheong</b></a><br><sub>&#64;walkdoer</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">71</td>
+<td><a href="https://github.com/Boom5426"><img src="https://avatars.githubusercontent.com/u/83391363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boom5426"><b>Bo li (李波)</b></a><br><sub>&#64;Boom5426</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">24</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Boom5426"><img src="https://avatars.githubusercontent.com/u/83391363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boom5426"><b>Bo li (李波)</b></a><br><sub>&#64;Boom5426</sub></td>
+<td><a href="https://github.com/walkdoer"><img src="https://avatars.githubusercontent.com/u/543407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walkdoer"><b>Andrew Cheong</b></a><br><sub>&#64;walkdoer</sub></td>
 <td align="right"><b>77</b></td>
-<td align="right">24</td>
+<td align="right">71</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
@@ -753,20 +753,20 @@
 | 119 | [Ethan Chen](https://github.com/EthanGD) <sub>&#64;EthanGD</sub> | **10** | 67 | <sub>Macao</sub> |
 | 120 | [Free Lam](https://github.com/linfei-mise) <sub>&#64;linfei-mise</sub> | **10** | 39 | <sub>Macao</sub> |
 | 121 | [Max Chong](https://github.com/maxium0526) <sub>&#64;maxium0526</sub> | **10** | 23 | <sub>Macau</sub> |
-| 122 | [Victor](https://github.com/mrvictoru) <sub>&#64;mrvictoru</sub> | **10** | 13 | <sub>Macau</sub> |
-| 123 | [Bevis Leong](https://github.com/bottleleong) <sub>&#64;bottleleong</sub> | **10** | 12 | <sub>Macau</sub> |
-| 124 | [XIE JIEFENG](https://github.com/vitem98) <sub>&#64;vitem98</sub> | **10** | 10 | <sub>Macao</sub> |
-| 125 | [GUANGSEN LIN](https://github.com/guangsenaxel) <sub>&#64;guangsenaxel</sub> | **10** | 8 | <sub>Rua de Luís Gonzaga Gomes, Macao</sub> |
-| 126 | [Minton Chen](https://github.com/drei3stein) <sub>&#64;drei3stein</sub> | **10** | 7 | <sub>Macau SAR</sub> |
-| 127 | [Ming Yang](https://github.com/MinGink) <sub>&#64;MinGink</sub> | **10** | 6 | <sub>Macau</sub> |
-| 128 | [Ivan Mai](https://github.com/fatmeat) <sub>&#64;fatmeat</sub> | **9** | 113 | <sub>Macau</sub> |
-| 129 | [zayn](https://github.com/DSYZayn) <sub>&#64;DSYZayn</sub> | **9** | 35 | <sub>Macau</sub> |
-| 130 | [Xelio Cheong](https://github.com/Xelio) <sub>&#64;Xelio</sub> | **9** | 29 | <sub>Macau</sub> |
-| 131 | [Giroro](https://github.com/Warriorgiroro) <sub>&#64;Warriorgiroro</sub> | **9** | 19 | <sub>Macao</sub> |
-| 132 | [0xTheo](https://github.com/PakHeiPoon) <sub>&#64;PakHeiPoon</sub> | **9** | 16 | <sub>Macao</sub> |
-| 133 | [Tony Huiquan Zhang](https://github.com/huiquanR) <sub>&#64;huiquanR</sub> | **9** | 15 | <sub>Macao</sub> |
-| 134 | [Zeongit J.](https://github.com/JipZeonGit) <sub>&#64;JipZeonGit</sub> | **9** | 14 | <sub>Macao SAR</sub> |
-| 135 | [Tim He](https://github.com/Tim-eyes) <sub>&#64;Tim-eyes</sub> | **9** | 14 | <sub>Macau</sub> |
+| 122 | [Tim He](https://github.com/Tim-eyes) <sub>&#64;Tim-eyes</sub> | **10** | 14 | <sub>Macau</sub> |
+| 123 | [Victor](https://github.com/mrvictoru) <sub>&#64;mrvictoru</sub> | **10** | 13 | <sub>Macau</sub> |
+| 124 | [Bevis Leong](https://github.com/bottleleong) <sub>&#64;bottleleong</sub> | **10** | 12 | <sub>Macau</sub> |
+| 125 | [XIE JIEFENG](https://github.com/vitem98) <sub>&#64;vitem98</sub> | **10** | 10 | <sub>Macao</sub> |
+| 126 | [GUANGSEN LIN](https://github.com/guangsenaxel) <sub>&#64;guangsenaxel</sub> | **10** | 8 | <sub>Rua de Luís Gonzaga Gomes, Macao</sub> |
+| 127 | [Minton Chen](https://github.com/drei3stein) <sub>&#64;drei3stein</sub> | **10** | 7 | <sub>Macau SAR</sub> |
+| 128 | [Ming Yang](https://github.com/MinGink) <sub>&#64;MinGink</sub> | **10** | 6 | <sub>Macau</sub> |
+| 129 | [Ivan Mai](https://github.com/fatmeat) <sub>&#64;fatmeat</sub> | **9** | 113 | <sub>Macau</sub> |
+| 130 | [zayn](https://github.com/DSYZayn) <sub>&#64;DSYZayn</sub> | **9** | 35 | <sub>Macau</sub> |
+| 131 | [Xelio Cheong](https://github.com/Xelio) <sub>&#64;Xelio</sub> | **9** | 29 | <sub>Macau</sub> |
+| 132 | [Giroro](https://github.com/Warriorgiroro) <sub>&#64;Warriorgiroro</sub> | **9** | 19 | <sub>Macao</sub> |
+| 133 | [0xTheo](https://github.com/PakHeiPoon) <sub>&#64;PakHeiPoon</sub> | **9** | 16 | <sub>Macao</sub> |
+| 134 | [Tony Huiquan Zhang](https://github.com/huiquanR) <sub>&#64;huiquanR</sub> | **9** | 15 | <sub>Macao</sub> |
+| 135 | [Zeongit J.](https://github.com/JipZeonGit) <sub>&#64;JipZeonGit</sub> | **9** | 14 | <sub>Macao SAR</sub> |
 | 136 | [Noah&#95;Xu](https://github.com/noah200910070082-dotcom) <sub>&#64;noah200910070082-dotcom</sub> | **9** | 9 | <sub>Macau</sub> |
 | 137 | [João Ribeiro](https://github.com/jpfr12) <sub>&#64;jpfr12</sub> | **9** | 8 | <sub>Macau SAR</sub> |
 | 138 | [leezhaocong](https://github.com/leezhaocong) <sub>&#64;leezhaocong</sub> | **9** | 8 | <sub>Macau</sub> |

@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/Richmondms"><img src="https://avatars.githubusercontent.com/u/272902488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richmondms"><b>Richmond&#95;Delmas</b></a><br><sub>&#64;Richmondms</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">22</td>
-<td><sub>Ivory coast</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/ourystd"><img src="https://avatars.githubusercontent.com/u/38049900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ourystd"><b>Oury Diallo</b></a><br><sub>&#64;ourystd</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">111</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/Richmondms"><img src="https://avatars.githubusercontent.com/u/272902488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richmondms"><b>Richmond&#95;Delmas</b></a><br><sub>&#64;Richmondms</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">22</td>
+<td><sub>Ivory coast</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>

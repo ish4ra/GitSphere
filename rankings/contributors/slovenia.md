@@ -297,10 +297,10 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/amadejkastelic"><img src="https://avatars.githubusercontent.com/u/26391003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amadejkastelic"><b>Amadej Kastelic</b></a><br><sub>&#64;amadejkastelic · 21 followers</sub></td>
-<td align="right"><b>2,261</b></td>
-<td align="right">1,652</td>
-<td align="right">498</td>
-<td align="right">85</td>
+<td align="right"><b>2,322</b></td>
+<td align="right">1,674</td>
+<td align="right">535</td>
+<td align="right">89</td>
 <td align="right">4</td>
 </tr>
 <tr>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/refaktor"><img src="https://avatars.githubusercontent.com/u/1375005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refaktor"><b>Refaktor</b></a><br><sub>&#64;refaktor · 165 followers</sub></td>
+<td><a href="https://github.com/refaktor"><img src="https://avatars.githubusercontent.com/u/1375005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refaktor"><b>Refaktor</b></a><br><sub>&#64;refaktor · 164 followers</sub></td>
 <td align="right"><b>899</b></td>
 <td align="right">738</td>
 <td align="right">145</td>
@@ -947,7 +947,7 @@
 | 111 | [Evgeny Istomin](https://github.com/Genajoin) <sub>&#64;Genajoin</sub> | **666** | 442 | 151 | 0 | 64 |
 | 112 | [Anže Sodja](https://github.com/asodja) <sub>&#64;asodja</sub> | **657** | 446 | 97 | 75 | 27 |
 | 113 | [Blaž Vrhovšek](https://github.com/HudoGriz) <sub>&#64;HudoGriz</sub> | **649** | 607 | 31 | 0 | 3 |
-| 114 | [Vladislav Grechannik](https://github.com/VlaDexa) <sub>&#64;VlaDexa</sub> | **649** | 575 | 42 | 10 | 12 |
+| 114 | [Vladislav Grechannik](https://github.com/VlaDexa) <sub>&#64;VlaDexa</sub> | **648** | 572 | 46 | 10 | 11 |
 | 115 | [Luka Prebil Grintal](https://github.com/LukaPrebil) <sub>&#64;LukaPrebil</sub> | **645** | 386 | 249 | 1 | 3 |
 | 116 | [Jakob Oprešnik](https://github.com/JakobOpresnik) <sub>&#64;JakobOpresnik</sub> | **638** | 630 | 5 | 0 | 0 |
 | 117 | [Matjaž Horvat](https://github.com/mathjazz) <sub>&#64;mathjazz</sub> | **638** | 149 | 70 | 357 | 59 |

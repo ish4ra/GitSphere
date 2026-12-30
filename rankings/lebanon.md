@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/aub-mind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aub-mind/arabert"><b>aub-mind/arabert</b></a><br><sub>Pre-trained Transformers for Arabic Language Understanding and Generation (Arabic BERT, Arabic GPT2, Arabic ELECTRA)</sub></td>
-<td align="right"><b>747</b></td>
+<td align="right"><b>748</b></td>
 <td align="right">152</td>
 <td>Python</td>
 </tr>

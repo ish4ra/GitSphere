@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ahmedmani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedmani/pairipfix"><b>ahmedmani/pairipfix</b></a><br><sub>A simple LSPosed module to bypass signature checks for apks installed from outside google play</sub></td>
-<td align="right"><b>754</b></td>
-<td align="right">57</td>
+<td align="right"><b>757</b></td>
+<td align="right">56</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/sigmaSd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaSd/IRust"><b>sigmaSd/IRust</b></a><br><sub>Cross Platform Rust Repl</sub></td>
-<td align="right"><b>717</b></td>
-<td align="right">37</td>
+<td align="right"><b>716</b></td>
+<td align="right">38</td>
 <td>Rust</td>
 </tr>
 <tr>

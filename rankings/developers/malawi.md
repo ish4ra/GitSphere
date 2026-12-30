@@ -841,7 +841,7 @@
 | 207 | [Emmanuel Mkambankhani](https://github.com/Mkambankhani) <sub>&#64;Mkambankhani</sub> | **16** | 7 | <sub>Area 3, Lilongwe Malawi</sub> |
 | 208 | [Chiku Phiri](https://github.com/cfphiri) <sub>&#64;cfphiri</sub> | **16** | 4 | <sub>Blantyre, Malawi</sub> |
 | 209 | [Daelo Namaumbo](https://github.com/Namaumbo) <sub>&#64;Namaumbo</sub> | **15** | 72 | <sub>Malawi</sub> |
-| 210 | [Cysime Moflu](https://github.com/Cysime) <sub>&#64;Cysime</sub> | **15** | 22 | <sub>Blantyre Malawi</sub> |
+| 210 | [Cysime Moflu](https://github.com/Cysime) <sub>&#64;Cysime</sub> | **15** | 23 | <sub>Blantyre Malawi</sub> |
 | 211 | [Twareeq Hassan](https://github.com/twareeq) <sub>&#64;twareeq</sub> | **15** | 22 | <sub>Malawi</sub> |
 | 212 | [Alexinard Simbeye](https://github.com/Gas-Liom) <sub>&#64;Gas-Liom</sub> | **15** | 18 | <sub>Lilongwe</sub> |
 | 213 | [Ben Malunga](https://github.com/ben041) <sub>&#64;ben041</sub> | **15** | 15 | <sub>Malawi</sub> |

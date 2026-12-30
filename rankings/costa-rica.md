@@ -39,15 +39,15 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/crsolver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crsolver/claude-pxl"><b>crsolver/claude-pxl</b></a></td>
-<td align="right"><b>794</b></td>
+<td align="right"><b>797</b></td>
 <td align="right">102</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/mas-talento"><b>Klerith/mas-talento</b></a><br><sub>Repositorio con las hojas de atajo y presentaciones de mis cursos</sub></td>
-<td align="right"><b>758</b></td>
-<td align="right">208</td>
+<td align="right"><b>760</b></td>
+<td align="right">209</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 83 stars; 150 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
-- **Location discovery:** term 13 of 58 in round 1.
+- **Location discovery:** term 15 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

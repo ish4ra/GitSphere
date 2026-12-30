@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/JaneySprings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaneySprings/DotRush"><b>JaneySprings/DotRush</b></a><br><sub>Lightweight C# development environment for VSCode</sub></td>
-<td align="right"><b>801</b></td>
+<td align="right"><b>803</b></td>
 <td align="right">39</td>
 <td>C#</td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/suren-atoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suren-atoyan/react-pwa"><b>suren-atoyan/react-pwa</b></a><br><sub>Starter kit for modern web applications</sub></td>
-<td align="right"><b>714</b></td>
+<td align="right"><b>715</b></td>
 <td align="right">154</td>
 <td>TypeScript</td>
 </tr>

@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Maxmudjon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maxmudjon/Get_MiHome_devices_token"><b>Maxmudjon/Get&#95;MiHome&#95;devices&#95;token</b></a><br><sub>Get Mi Home devices token Windows/MacOS app.</sub></td>
-<td align="right"><b>792</b></td>
+<td align="right"><b>789</b></td>
 <td align="right">72</td>
 <td>JavaScript</td>
 </tr>

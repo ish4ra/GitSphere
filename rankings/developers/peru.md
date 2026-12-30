@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/gianbdev"><img src="https://avatars.githubusercontent.com/u/174745552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gianbdev"><b>Giancarlo Silva</b></a><br><sub>&#64;gianbdev</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>333</b></td>
 <td align="right">36</td>
 <td><sub>Peru</sub></td>
 </tr>
@@ -850,10 +850,10 @@
 | 216 | [Alex Avila](https://github.com/Ryzeon) <sub>&#64;Ryzeon</sub> | **62** | 65 | <sub>Peru</sub> |
 | 217 | [Raul Rodriguez](https://github.com/raul782) <sub>&#64;raul782</sub> | **62** | 58 | <sub>Lima,Peru</sub> |
 | 218 | [Christian Quispe H](https://github.com/Oxicode) <sub>&#64;Oxicode</sub> | **61** | 153 | <sub>Lima Peru</sub> |
-| 219 | [Nelson Martell](https://github.com/nelson6e65) <sub>&#64;nelson6e65</sub> | **61** | 128 | <sub>Peru, Lima</sub> |
-| 220 | [Carlos Ugaz](https://github.com/carlosgub) <sub>&#64;carlosgub</sub> | **61** | 94 | <sub>Lima, Peru</sub> |
-| 221 | [Manuel Loaiza Vasquez](https://github.com/ManuelLoaizaV) <sub>&#64;ManuelLoaizaV</sub> | **61** | 33 | <sub>Lima, Peru</sub> |
-| 222 | [Julian Burga Bracamonte](https://github.com/JulianB0315) <sub>&#64;JulianB0315</sub> | **61** | 12 | <sub>Chiclayo, Peru 🇵🇪</sub> |
+| 219 | [Carlos Ugaz](https://github.com/carlosgub) <sub>&#64;carlosgub</sub> | **61** | 94 | <sub>Lima, Peru</sub> |
+| 220 | [Manuel Loaiza Vasquez](https://github.com/ManuelLoaizaV) <sub>&#64;ManuelLoaizaV</sub> | **61** | 33 | <sub>Lima, Peru</sub> |
+| 221 | [Julian Burga Bracamonte](https://github.com/JulianB0315) <sub>&#64;JulianB0315</sub> | **61** | 12 | <sub>Chiclayo, Peru 🇵🇪</sub> |
+| 222 | [Nelson Martell](https://github.com/nelson6e65) <sub>&#64;nelson6e65</sub> | **60** | 128 | <sub>Peru, Lima</sub> |
 | 223 | [Luis](https://github.com/lvaldivia) <sub>&#64;lvaldivia</sub> | **60** | 112 | <sub>Lima, Peru</sub> |
 | 224 | [Edwin Gonzales](https://github.com/edwinpgm) <sub>&#64;edwinpgm</sub> | **60** | 13 | <sub>Trujillo, Peru</sub> |
 | 225 | [Daniel Rosales](https://github.com/dnlrsls) <sub>&#64;dnlrsls</sub> | **60** | 11 | <sub>Lima, Peru</sub> |
@@ -987,7 +987,7 @@
 | 345 | [Joel Barrantes Palacios](https://github.com/joelbarranteswins) <sub>&#64;joelbarranteswins</sub> | **34** | 12 | <sub>Perú</sub> |
 | 346 | [Jaime Olivares](https://github.com/jaime-olivares) <sub>&#64;jaime-olivares</sub> | **34** | 11 | <sub>Lima, Peru</sub> |
 | 347 | [Fernando Briones](https://github.com/fernando-briones) <sub>&#64;fernando-briones</sub> | **34** | 1 | <sub>Lima, Peru</sub> |
-| 348 | [Paul E.Santoa](https://github.com/PaulESantos) <sub>&#64;PaulESantos</sub> | **33** | 134 | <sub>Cusco - Peru</sub> |
+| 348 | [Paul E. Santos](https://github.com/PaulESantos) <sub>&#64;PaulESantos</sub> | **33** | 135 | <sub>Cusco - Peru</sub> |
 | 349 | [Aldair QR](https://github.com/LuisDev2001) <sub>&#64;LuisDev2001</sub> | **33** | 60 | <sub>Lima, Peru</sub> |
 | 350 | [Pedro Palacios Avila](https://github.com/Wesitos) <sub>&#64;Wesitos</sub> | **33** | 60 | <sub>Lima, Peru</sub> |
 | 351 | [Juan Diego Guerra](https://github.com/JuanDiegoGuerra) <sub>&#64;JuanDiegoGuerra</sub> | **33** | 59 | <sub>Peru</sub> |

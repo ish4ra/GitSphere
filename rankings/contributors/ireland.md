@@ -935,15 +935,15 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Sergio Oliveira](https://github.com/sergio-oliveira-br) <sub>&#64;sergio-oliveira-br</sub> | **1,775** | 1,758 | 0 | 0 | 1 |
-| 102 | [David K](https://github.com/Irishsmurf) <sub>&#64;Irishsmurf</sub> | **1,744** | 848 | 626 | 5 | 242 |
+| 102 | [David K](https://github.com/Irishsmurf) <sub>&#64;Irishsmurf</sub> | **1,775** | 866 | 639 | 5 | 242 |
 | 103 | [Jordan Harrison](https://github.com/jouwdan) <sub>&#64;jouwdan</sub> | **1,743** | 1,025 | 540 | 124 | 31 |
 | 104 | [Svein Ove Aas](https://github.com/Baughn) <sub>&#64;Baughn</sub> | **1,728** | 1,703 | 12 | 1 | 2 |
 | 105 | [Hitalo Souza](https://github.com/enghitalo) <sub>&#64;enghitalo</sub> | **1,720** | 1,015 | 346 | 7 | 330 |
 | 106 | [Shreyansh Soni](https://github.com/batunii) <sub>&#64;batunii</sub> | **1,707** | 1,192 | 467 | 30 | 6 |
 | 107 | [Claude Warren](https://github.com/Claudenw) <sub>&#64;Claudenw</sub> | **1,705** | 1,162 | 276 | 201 | 52 |
-| 108 | [JJ Kiely](https://github.com/jjkiely) <sub>&#64;jjkiely</sub> | **1,656** | 1,067 | 379 | 199 | 8 |
-| 109 | [Gonzalo Aune](https://github.com/gonzaloaune) <sub>&#64;gonzaloaune</sub> | **1,651** | 966 | 669 | 12 | 1 |
-| 110 | [Aidan Reilly](https://github.com/aireilly) <sub>&#64;aireilly</sub> | **1,647** | 1,421 | 135 | 37 | 7 |
+| 108 | [Aidan Reilly](https://github.com/aireilly) <sub>&#64;aireilly</sub> | **1,668** | 1,442 | 134 | 37 | 7 |
+| 109 | [JJ Kiely](https://github.com/jjkiely) <sub>&#64;jjkiely</sub> | **1,656** | 1,067 | 379 | 199 | 8 |
+| 110 | [Gonzalo Aune](https://github.com/gonzaloaune) <sub>&#64;gonzaloaune</sub> | **1,651** | 966 | 669 | 12 | 1 |
 | 111 | [Ayrat Hudaygulov](https://github.com/Szer) <sub>&#64;Szer</sub> | **1,636** | 648 | 694 | 35 | 250 |
 | 112 | [Vladimir Makaev](https://github.com/VladimirMakaev) <sub>&#64;VladimirMakaev</sub> | **1,621** | 982 | 494 | 8 | 113 |
 | 113 | [Eamonn de Leastar](https://github.com/edeleastar) <sub>&#64;edeleastar</sub> | **1,548** | 1,222 | 156 | 148 | 17 |
@@ -1628,10 +1628,10 @@
 | 768 | [John O&#39;Sullivan](https://github.com/johnosbb) <sub>&#64;johnosbb</sub> | **54** | 52 | 0 | 0 | 2 |
 | 769 | [Ayomide Alaka-Yusuf](https://github.com/ayomidealaka) <sub>&#64;ayomidealaka</sub> | **54** | 41 | 3 | 0 | 0 |
 | 770 | [Dominic](https://github.com/dee-see) <sub>&#64;dee-see</sub> | **53** | 38 | 9 | 0 | 3 |
-| 771 | [Paul Harrington](https://github.com/loosenthedark) <sub>&#64;loosenthedark</sub> | **52** | 50 | 0 | 0 | 0 |
-| 772 | [John Lynch](https://github.com/teraspora) <sub>&#64;teraspora</sub> | **52** | 48 | 0 | 0 | 0 |
-| 773 | [RohanHandore](https://github.com/RohanHandore) <sub>&#64;RohanHandore</sub> | **52** | 44 | 2 | 0 | 0 |
-| 774 | [Alan Gunning](https://github.com/alangunning) <sub>&#64;alangunning</sub> | **52** | 30 | 1 | 0 | 0 |
+| 771 | [Alan Gunning](https://github.com/alangunning) <sub>&#64;alangunning</sub> | **53** | 30 | 1 | 0 | 0 |
+| 772 | [Paul Harrington](https://github.com/loosenthedark) <sub>&#64;loosenthedark</sub> | **52** | 50 | 0 | 0 | 0 |
+| 773 | [John Lynch](https://github.com/teraspora) <sub>&#64;teraspora</sub> | **52** | 48 | 0 | 0 | 0 |
+| 774 | [RohanHandore](https://github.com/RohanHandore) <sub>&#64;RohanHandore</sub> | **52** | 44 | 2 | 0 | 0 |
 | 775 | [John Ashurst](https://github.com/johnashu) <sub>&#64;johnashu</sub> | **52** | 28 | 10 | 0 | 0 |
 | 776 | [ManassesM](https://github.com/ManassesM) <sub>&#64;ManassesM</sub> | **51** | 49 | 0 | 0 | 0 |
 | 777 | [Egemen Özyürek](https://github.com/egemenozyurek) <sub>&#64;egemenozyurek</sub> | **51** | 46 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,389 of 2,426 discovered developers (1,037 awaiting measurement).
+- **Measured:** 1,389 of 2,439 discovered developers (1,050 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 135 in round 1.

@@ -162,7 +162,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 43 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 100 | 10k | <sub>tortuvshin/open-apps · ★ 4.5k</sub> |
 | 44 | 🇰🇬 [Kyrgyzstan](./kyrgyzstan.md) | 🟡 100 | 9.4k | <sub>eszdman/PhotonCamera · ★ 1.2k</sub> |
 | 45 | 🇵🇸 [Palestine](./palestine.md) | 🟡 100 | 6.9k | <sub>skmail/responsive-viewer · ★ 849</sub> |
-| 46 | 🇾🇪 [Yemen](./yemen.md) | 🟡 100 | 5.3k | <sub>AhmedSaadi0/NibrasShell · ★ 790</sub> |
+| 46 | 🇾🇪 [Yemen](./yemen.md) | 🟡 100 | 5.3k | <sub>AhmedSaadi0/NibrasShell · ★ 789</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟢 100 | 1.9k | <sub>opensoldat/opensoldat · ★ 1.5k</sub> |
 | 48 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 100 | 1.6k | <sub>shukkkur/VolleyVision · ★ 344</sub> |
 | 49 | 🇧🇳 [Brunei](./brunei.md) | 🟡 100 | 897 | <sub>Qoyyuum/mcp-metatrader5-server · ★ 257</sub> |
@@ -258,7 +258,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 22 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟡 100 | 2.8k | <sub>justmoon/node-bignum · ★ 417</sub> |
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟡 100 | 2.4k | <sub>iamcryptoki/snowden-archive · ★ 1.4k</sub> |
 | 24 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 952 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
-| 25 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 951 | <sub>blazux/qwen3.8-Flash-DGX · ★ 564</sub> |
+| 25 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 950 | <sub>blazux/qwen3.8-Flash-DGX · ★ 564</sub> |
 | 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 100 | 816 | <sub>saveourtool/diktat · ★ 571</sub> |
 | 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 811 | <sub>XileHUD/poe&#95;overlay · ★ 154</sub> |
 | 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 802 | <sub>astros3x/Astri · ★ 132</sub> |
@@ -287,7 +287,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 3 | 🇨🇴 [Colombia](./colombia.md) | 🟢 100 | 82k | <sub>nodesource/distributions · ★ 14k</sub> |
 | 4 | 🇵🇪 [Peru](./peru.md) | 🟢 100 | 75k | <sub>hpneo/gmaps · ★ 7.0k</sub> |
 | 5 | 🇺🇾 [Uruguay](./uruguay.md) | 🟢 100 | 71k | <sub>diegomura/react-pdf · ★ 17k</sub> |
-| 6 | 🇨🇱 [Chile](./chile.md) | 🟢 100 | 68k | <sub>chaskiq/chaskiq · ★ 3.6k</sub> |
+| 6 | 🇨🇱 [Chile](./chile.md) | 🟢 100 | 69k | <sub>chaskiq/chaskiq · ★ 3.6k</sub> |
 | 7 | 🇪🇨 [Ecuador](./ecuador.md) | 🟢 100 | 56k | <sub>eythaann/Seelen-UI · ★ 19k</sub> |
 | 8 | 🇵🇾 [Paraguay](./paraguay.md) | 🟡 100 | 32k | <sub>PavelDoGreat/WebGL-Fluid-Simulation · ★ 17k</sub> |
 | 9 | 🇻🇪 [Venezuela](./venezuela.md) | 🟡 100 | 30k | <sub>lusaxweb/vuesax · ★ 5.6k</sub> |

@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/stefanocudini"><img src="https://avatars.githubusercontent.com/u/47107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanocudini"><b>Stefano Cudini</b></a><br><sub>&#64;stefanocudini · 335 followers</sub></td>
+<td><a href="https://github.com/stefanocudini"><img src="https://avatars.githubusercontent.com/u/47107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanocudini"><b>Stefano Cudini</b></a><br><sub>&#64;stefanocudini · 336 followers</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">101</td>
 <td align="right">69</td>

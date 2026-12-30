@@ -5,7 +5,7 @@
 "country": {"code":"GY","name":"Guyana","slug":"guyana"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":287,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":15,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":287,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":18,"terms":36,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOChuFNw","login":"evboMC","name":"𝔃ach / 𝓿ice","url":"https://github.com/evboMC","avatarUrl":"https://avatars.githubusercontent.com/u/169575735?s=80&v=4","followers":536,"publicRepos":1,"location":"( ୨୧ ) southpark area or homestuck area but mostly w/ friends","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"U_kgDOBkSgyA","login":"Valmpyre","name":"🎴 Val/ Vix","url":"https://github.com/Valmpyre","avatarUrl":"https://avatars.githubusercontent.com/u/105160904?s=80&v=4","followers":524,"publicRepos":0,"location":"Safe: Move around atm ✛ 18+: W/ friends!","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
@@ -295,8 +295,8 @@
   {"rank":286,"id":"MDQ6VXNlcjI0ODM2OTg0","login":"YBcode","name":"Yerrodin Bowen","url":"https://github.com/YBcode","avatarUrl":"https://avatars.githubusercontent.com/u/24836984?s=80&v=4","followers":0,"publicRepos":0,"location":"Georgetown, Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":287,"id":"U_kgDOEgPF9w","login":"zenjae","name":"Renée","url":"https://github.com/zenjae","avatarUrl":"https://avatars.githubusercontent.com/u/302237175?s=80&v=4","followers":0,"publicRepos":0,"location":"Georgetown, Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "6cdcc66719dc1ef5",
-"updatedAt": "2026-12-30T09:04:16.780Z",
+"contentHash": "501c75077d84d189",
+"updatedAt": "2026-12-30T15:08:43.157Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2026-12-30T09:04:16.780Z"
+"generatedAt": "2026-12-30T15:08:43.157Z"
 }

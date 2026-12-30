@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/jzbontar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jzbontar/mc-cnn"><b>jzbontar/mc-cnn</b></a><br><sub>Stereo Matching by Training a Convolutional Neural Network to Compare Image Patches</sub></td>
 <td align="right"><b>729</b></td>
-<td align="right">224</td>
+<td align="right">223</td>
 <td>Cuda</td>
 </tr>
 <tr>
@@ -291,8 +291,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/spin311.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spin311/MicrosoftRewardsWebsite"><b>spin311/MicrosoftRewardsWebsite</b></a><br><sub>Browser extension (Chrome &amp; Firefox) that runs your daily Microsoft Rewards Bing searches for you. Free and open source…</sub></td>
-<td align="right"><b>715</b></td>
-<td align="right">30</td>
+<td align="right"><b>716</b></td>
+<td align="right">31</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/Hardware.Info"><b>Jinjinov/Hardware.Info</b></a><br><sub>Battery, BIOS, CPU - processor, storage drive, keyboard, RAM - memory, monitor, motherboard, mouse, NIC - network adapt…</sub></td>
-<td align="right"><b>708</b></td>
+<td align="right"><b>709</b></td>
 <td align="right">103</td>
 <td>C#</td>
 </tr>

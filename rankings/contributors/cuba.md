@@ -1043,13 +1043,13 @@
 | 207 | [Leyder Herrera Bello](https://github.com/Leyderhr) <sub>&#64;Leyderhr</sub> | **168** | 137 | 24 | 0 | 0 |
 | 208 | [Marian Aguilar](https://github.com/mariandc18) <sub>&#64;mariandc18</sub> | **167** | 161 | 0 | 0 | 1 |
 | 209 | [Jose Bormey](https://github.com/josebormey) <sub>&#64;josebormey</sub> | **167** | 161 | 0 | 0 | 0 |
-| 210 | [Osliani](https://github.com/oslianyabel) <sub>&#64;oslianyabel</sub> | **165** | 156 | 0 | 0 | 0 |
-| 211 | [Carlos Jesus Borges Milian](https://github.com/carlosjbm) <sub>&#64;carlosjbm</sub> | **164** | 156 | 2 | 0 | 1 |
-| 212 | [Alex Sierra](https://github.com/alexsierra45) <sub>&#64;alexsierra45</sub> | **164** | 145 | 11 | 0 | 0 |
-| 213 | [Brayan Reyes Rodríguez](https://github.com/bryanDev01) <sub>&#64;bryanDev01</sub> | **164** | 112 | 46 | 0 | 0 |
-| 214 | [Laura García Miguel](https://github.com/whoislaura) <sub>&#64;whoislaura</sub> | **164** | 99 | 12 | 4 | 38 |
-| 215 | [UserZero075](https://github.com/UserZero075) <sub>&#64;UserZero075</sub> | **163** | 151 | 1 | 0 | 0 |
-| 216 | [Hector David](https://github.com/Divione-AAA) <sub>&#64;Divione-AAA</sub> | **162** | 162 | 0 | 0 | 0 |
+| 210 | [Carlos Jesus Borges Milian](https://github.com/carlosjbm) <sub>&#64;carlosjbm</sub> | **164** | 156 | 2 | 0 | 1 |
+| 211 | [Alex Sierra](https://github.com/alexsierra45) <sub>&#64;alexsierra45</sub> | **164** | 145 | 11 | 0 | 0 |
+| 212 | [Brayan Reyes Rodríguez](https://github.com/bryanDev01) <sub>&#64;bryanDev01</sub> | **164** | 112 | 46 | 0 | 0 |
+| 213 | [Laura García Miguel](https://github.com/whoislaura) <sub>&#64;whoislaura</sub> | **164** | 99 | 12 | 4 | 38 |
+| 214 | [UserZero075](https://github.com/UserZero075) <sub>&#64;UserZero075</sub> | **163** | 151 | 1 | 0 | 0 |
+| 215 | [Hector David](https://github.com/Divione-AAA) <sub>&#64;Divione-AAA</sub> | **162** | 162 | 0 | 0 | 0 |
+| 216 | [Osliani](https://github.com/oslianyabel) <sub>&#64;oslianyabel</sub> | **162** | 154 | 0 | 0 | 0 |
 | 217 | [Antonio Elias Sánchez Soto](https://github.com/sonoAESS) <sub>&#64;sonoAESS</sub> | **159** | 144 | 5 | 0 | 2 |
 | 218 | [Giancarlo Dennis](https://github.com/KarlinCoder) <sub>&#64;KarlinCoder</sub> | **159** | 143 | 0 | 0 | 1 |
 | 219 | [Alejandro Infante](https://github.com/ProAle9710) <sub>&#64;ProAle9710</sub> | **159** | 137 | 13 | 0 | 0 |
@@ -1076,9 +1076,9 @@
 | 240 | [Brian Martínez Rodríguez](https://github.com/brianmrdev) <sub>&#64;brianmrdev</sub> | **139** | 7 | 0 | 0 | 131 |
 | 241 | [x80486](https://github.com/x80486) <sub>&#64;x80486</sub> | **137** | 10 | 14 | 4 | 99 |
 | 242 | [David](https://github.com/davidquintanajob) <sub>&#64;davidquintanajob</sub> | **136** | 129 | 0 | 0 | 0 |
-| 243 | [Alvaro López Gómez](https://github.com/MrAlvaroLG) <sub>&#64;MrAlvaroLG</sub> | **133** | 127 | 0 | 0 | 1 |
-| 244 | [Lissandra Vazquez Hernandez](https://github.com/lissandravh) <sub>&#64;lissandravh</sub> | **133** | 117 | 12 | 0 | 0 |
-| 245 | [Hels](https://github.com/helsing22) <sub>&#64;helsing22</sub> | **130** | 118 | 1 | 0 | 1 |
+| 243 | [Hels](https://github.com/helsing22) <sub>&#64;helsing22</sub> | **136** | 124 | 1 | 0 | 1 |
+| 244 | [Alvaro López Gómez](https://github.com/MrAlvaroLG) <sub>&#64;MrAlvaroLG</sub> | **133** | 127 | 0 | 0 | 1 |
+| 245 | [Lissandra Vazquez Hernandez](https://github.com/lissandravh) <sub>&#64;lissandravh</sub> | **133** | 117 | 12 | 0 | 0 |
 | 246 | [JiroxDEV](https://github.com/JiroxDEV) <sub>&#64;JiroxDEV</sub> | **129** | 129 | 0 | 0 | 0 |
 | 247 | [Jorge Senjudo](https://github.com/EndYou01) <sub>&#64;EndYou01</sub> | **128** | 125 | 1 | 0 | 0 |
 | 248 | [OctaGI](https://github.com/livegnik97) <sub>&#64;livegnik97</sub> | **128** | 118 | 0 | 0 | 4 |

@@ -641,8 +641,8 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/msrbuilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msrbuilds/elementor-mcp"><b>msrbuilds/elementor-mcp</b></a><br><sub>WordPress MCP server with 249 Free tools and 606 total with Pro for building pages, managing content, and operating you…</sub></td>
-<td align="right"><b>786</b></td>
-<td align="right">170</td>
+<td align="right"><b>787</b></td>
+<td align="right">171</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -655,14 +655,14 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/rehmatworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rehmatworks/gplaydl"><b>rehmatworks/gplaydl</b></a><br><sub>Command Line Google Play APK downloader. Download APK files to your PC directly from Google Play Store.</sub></td>
-<td align="right"><b>727</b></td>
+<td align="right"><b>729</b></td>
 <td align="right">85</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/WaEnhancerX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WaEnhancerX/WaEnhancer"><b>WaEnhancerX/WaEnhancer</b></a><br><sub>WhatsApp tools for Android</sub></td>
-<td align="right"><b>713</b></td>
+<td align="right"><b>719</b></td>
 <td align="right">27</td>
 <td>Kotlin</td>
 </tr>

@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/stefanocudini"><img src="https://avatars.githubusercontent.com/u/47107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanocudini"><b>Stefano Cudini</b></a><br><sub>&#64;stefanocudini</sub></td>
-<td align="right"><b>335</b></td>
+<td align="right"><b>336</b></td>
 <td align="right">167</td>
 <td><sub>Alps</sub></td>
 </tr>

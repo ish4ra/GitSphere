@@ -193,36 +193,36 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/hackertab.dev"><b>medyo/hackertab.dev</b></a><br><sub>A Chrome 🌐 &amp; Firefox 🦊 extension to discover the latest developer news and tools in one tab!</sub></td>
-<td align="right"><b>782</b></td>
-<td align="right">91</td>
+<td align="right"><b>783</b></td>
+<td align="right">92</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/unkwsr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unkwsr/open-aim"><b>unkwsr/open-aim</b></a><br><sub>VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.</sub></td>
+<td align="right"><b>775</b></td>
+<td align="right">176</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/s-shemmee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s-shemmee/SQL-101"><b>s-shemmee/SQL-101</b></a><br><sub>Get started with SQL database programming. This beginner&#39;s guide provides step-by-step tutorials, practical examples, e…</sub></td>
-<td align="right"><b>763</b></td>
+<td align="right"><b>764</b></td>
 <td align="right">155</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/geeksblabla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geeksblabla/awesome-morocco"><b>geeksblabla/awesome-morocco</b></a><br><sub>👩💻 🇲🇦List of awesome Moroccan things for developers 🇲🇦👨🏻💻</sub></td>
 <td align="right"><b>757</b></td>
 <td align="right">173</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
-<td><img src="https://github.com/unkwsr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unkwsr/open-aim"><b>unkwsr/open-aim</b></a><br><sub>VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.</sub></td>
-<td align="right"><b>736</b></td>
-<td align="right">165</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">29</td>
 <td><img src="https://github.com/SilentGhostX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SilentGhostX/HT-WPS-Breaker"><b>SilentGhostX/HT-WPS-Breaker</b></a><br><sub>HT-WPS Breaker (High Touch WPS Breaker)</sub></td>
 <td align="right"><b>733</b></td>
-<td align="right">361</td>
+<td align="right">362</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -738,7 +738,7 @@
 | TypeScript | 7 | ███▊ | 4.6k | #8 <a href="https://github.com/yjose/reactjs-popup">yjose/reactjs-popup</a> |
 | Rust | 7 | ███▊ | 4.3k | #10 <a href="https://github.com/chaqchase/lla">chaqchase/lla</a> |
 | PHP | 6 | ███▎ | 3.2k | #14 <a href="https://github.com/devaslanphp/project-management">devaslanphp/project-management</a> |
-| No language detected | 6 | ███▎ | 2.5k | #26 <a href="https://github.com/s-shemmee/SQL-101">s-shemmee/SQL-101</a> |
+| No language detected | 6 | ███▎ | 2.5k | #27 <a href="https://github.com/s-shemmee/SQL-101">s-shemmee/SQL-101</a> |
 | Go | 5 | ██▋ | 6.0k | #5 <a href="https://github.com/yassinebenaid/bunster">yassinebenaid/bunster</a> |
 | Java | 5 | ██▋ | 5.0k | #7 <a href="https://github.com/medyo/android-about-page">medyo/android-about-page</a> |
 | Shell | 5 | ██▋ | 2.0k | #29 <a href="https://github.com/SilentGhostX/HT-WPS-Breaker">SilentGhostX/HT-WPS-Breaker</a> |

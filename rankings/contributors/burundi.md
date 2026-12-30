@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟢 680</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 329</sub> |
+| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟢 681</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 329</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>329</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>329</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BI.json">JSON</a>
 
 </div>
 
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/kozetchanny52-gif"><img src="https://avatars.githubusercontent.com/u/265514125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kozetchanny52-gif"><b>KOZE TCHANY</b></a><br><sub>&#64;kozetchanny52-gif · 27 followers</sub></td>
+<td><a href="https://github.com/kozetchanny52-gif"><img src="https://avatars.githubusercontent.com/u/265514125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kozetchanny52-gif"><b>KOZE TCHANY</b></a><br><sub>&#64;kozetchanny52-gif · 26 followers</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">242</td>
 <td align="right">0</td>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/Lionel-Niyondiko"><img src="https://avatars.githubusercontent.com/u/199361799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lionel-Niyondiko"><b>Lionel Arnaud Niyondiko</b></a><br><sub>&#64;Lionel-Niyondiko · 2 followers</sub></td>
+<td><a href="https://github.com/Lionel-Niyondiko"><img src="https://avatars.githubusercontent.com/u/199361799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lionel-Niyondiko"><b>Lionel Arnaud Niyondiko</b></a><br><sub>&#64;Lionel-Niyondiko · 4 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">44</td>
 <td align="right">5</td>
@@ -1233,8 +1233,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 680 of 680 discovered developers (0 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 680 of 681 discovered developers (1 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 16 Dec 2026.

@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Nature-Paper-Skills"><b>Boom5426/Nature-Paper-Skills</b></a><br><sub>An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, and resubmitting Nature-style…</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>758</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/gpt-aggregated-edition"><b>1595901624/gpt-aggregated-edition</b></a><br><sub>聚合ChatGPT官方版、ChatGPT免费版、文心一言、Poe、chatchat等多平台，支持自定义导入平台</sub></td>
-<td align="right"><b>712</b></td>
+<td align="right"><b>711</b></td>
 <td align="right">53</td>
 <td>Rust</td>
 </tr>
@@ -742,7 +742,7 @@
 | Jupyter Notebook | 3 | █ | 289 | #26 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
 | C# | 3 | █ | 163 | #65 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | C | 2 | ▊ | 4.0k | #2 <a href="https://github.com/Lienol/openwrt">Lienol/openwrt</a> |
-| Rust | 2 | ▊ | 861 | #7 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
+| Rust | 2 | ▊ | 860 | #7 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
 | TeX | 1 | ▍ | 175 | #24 <a href="https://github.com/dainachiba/RiichiBooks">dainachiba/RiichiBooks</a> |
 | Makefile | 1 | ▍ | 86 | #49 <a href="https://github.com/Lienol/openwrt-packages">Lienol/openwrt-packages</a> |
 | MATLAB | 1 | ▍ | 83 | #51 <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications">ken0225/Framework-of-Robust-Transmissio…</a> |

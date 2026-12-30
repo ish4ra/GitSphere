@@ -6,9 +6,9 @@
 "terms": {"count":159,"fingerprint":"159:26efe37e"},
 "termIndex": 21,
 "specIndex": 0,
-"active": {"term":"Minsk","kind":"users","queue":[{"metric":[50000001,100000000],"created":null,"cursor":null,"page":1},{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-30T07:12:20.495Z","stats":{"splits":1}},
+"active": {"term":"Minsk","kind":"users","queue":[{"metric":[6250001,12500000],"created":null,"cursor":null,"page":1},{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-30T07:12:20.495Z","stats":{"splits":4,"leaves":3,"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":504,"pages":456,"accounts":19206},
+"stats": {"requests":510,"pages":459,"accounts":19206},
 "updatedAt": "2026-12-30T07:12:20.495Z"
 }

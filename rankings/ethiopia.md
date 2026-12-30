@@ -94,22 +94,22 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/Mervew2003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mervew2003/langgraph"><b>Mervew2003/langgraph</b></a><br><sub>Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence an…</sub></td>
+<td align="right"><b>531</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/Foxsunnew963.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Foxsunnew963/xfer-serum"><b>Foxsunnew963/xfer-serum</b></a><br><sub>Xfer Serum is Xfer Records&#39; wavetable synth for Windows sound designers, built around a dual-oscillator wavetable engin…</sub></td>
 <td align="right"><b>438</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/kernelbit35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kernelbit35/ludwig-ai"><b>kernelbit35/ludwig-ai</b></a><br><sub>Trains and deploys custom ML models from tabular and text data with declarative config files in Ludwig AI.</sub></td>
 <td align="right"><b>438</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><img src="https://github.com/Mervew2003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mervew2003/langgraph"><b>Mervew2003/langgraph</b></a><br><sub>Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence an…</sub></td>
-<td align="right"><b>435</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Dart | 15 | ████████ | 3.0k | #2 <a href="https://github.com/devefy/Flutter-Story-App-UI">devefy/Flutter-Story-App-UI</a> |
 | C | 15 | ████████ | 1.1k | #41 <a href="https://github.com/degnethab/Ubuntu-25.04-Server-OS">degnethab/Ubuntu-25.04-Server-OS</a> |
-| Rust | 12 | ██████▍ | 8.4k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
+| Rust | 12 | ██████▍ | 8.5k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | PHP | 11 | █████▉ | 995 | #23 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | Python | 10 | █████▍ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
 | TypeScript | 9 | ████▊ | 1.0k | #18 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
@@ -760,7 +760,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 58 stars; 150 attributed candidates are tracked.
-- 84 multi-repository owners are queued for expansion.
+- 83 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

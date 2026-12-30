@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/akalongman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akalongman/sublimetext-codeformatter"><b>akalongman/sublimetext-codeformatter</b></a><br><sub>Code Formatter plugin for ST2/ST3</sub></td>
-<td align="right"><b>767</b></td>
-<td align="right">125</td>
+<td align="right"><b>768</b></td>
+<td align="right">124</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/EFCore.Visualizer"><b>Giorgi/EFCore.Visualizer</b></a><br><sub>Entity Framework Core queries debugger visualizer for Visual Studio, VS Code, Rider and LINQPad.</sub></td>
+<td align="right"><b>703</b></td>
+<td align="right">25</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/andy-landy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andy-landy/traceback_with_variables"><b>andy-landy/traceback&#95;with&#95;variables</b></a><br><sub>Adds variables to python traceback. Simple, lightweight, controllable. Customize formats and colors. Debug reasons of e…</sub></td>
 <td align="right"><b>702</b></td>
 <td align="right">31</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/EFCore.Visualizer"><b>Giorgi/EFCore.Visualizer</b></a><br><sub>Entity Framework Core queries debugger visualizer for Visual Studio, VS Code, Rider and LINQPad.</sub></td>
-<td align="right"><b>702</b></td>
-<td align="right">24</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -762,7 +762,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 211 stars; 150 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
-- **Location discovery:** term 101 of 166 in round 2.
+- **Location discovery:** term 104 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

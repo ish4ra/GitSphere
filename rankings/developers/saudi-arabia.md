@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/singer-yang"><img src="https://avatars.githubusercontent.com/u/25293821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singer-yang"><b>Xinge Yang</b></a><br><sub>&#64;singer-yang</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">29</td>
 <td><sub>Thuwal, Saudi Arabia</sub></td>
 </tr>
@@ -968,7 +968,7 @@
 | 326 | [Mohammad Albuainain](https://github.com/DevMohammad-SA) <sub>&#64;DevMohammad-SA</sub> | **45** | 25 | <sub>Saudi Arabia</sub> |
 | 327 | [Syed Abdul Waheed](https://github.com/abdulwaheedsyed) <sub>&#64;abdulwaheedsyed</sub> | **45** | 10 | <sub>Al Khobar, Saudi Arabia</sub> |
 | 328 | [yousef](https://github.com/J0eBinary) <sub>&#64;J0eBinary</sub> | **45** | 6 | <sub>Saudi Arabia</sub> |
-| 329 | [Mohammad Al-Safadi](https://github.com/mPhpMaster) <sub>&#64;mPhpMaster</sub> | **44** | 103 | <sub>Saudi Arabia</sub> |
+| 329 | [Mohammad Al-Safadi](https://github.com/mPhpMaster) <sub>&#64;mPhpMaster</sub> | **44** | 106 | <sub>Saudi Arabia</sub> |
 | 330 | [Abdullah Al-taheri](https://github.com/KernelCode) <sub>&#64;KernelCode</sub> | **44** | 45 | <sub>Riyadh, Saudi Arabia</sub> |
 | 331 | [Mohammed Ayed Alnuaimi](https://github.com/Mohammed-800) <sub>&#64;Mohammed-800</sub> | **44** | 26 | <sub>Riyadh - Saudi Arabia</sub> |
 | 332 | [Konstantin Burlachenko](https://github.com/burlachenkok) <sub>&#64;burlachenkok</sub> | **44** | 25 | <sub>Saudi Arabia</sub> |

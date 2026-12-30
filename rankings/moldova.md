@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/bunrouter"><b>uptrace/bunrouter</b></a><br><sub>Golang HTTP router</sub></td>
 <td align="right"><b>782</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td>Go</td>
 </tr>
 <tr>

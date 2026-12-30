@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;266k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;266k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AR.json">JSON</a>
 
 </div>
 
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/enzonotario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzonotario/dolarapi.com"><b>enzonotario/dolarapi.com</b></a><br><sub>API desarrollada en EsJS para las diferentes cotizaciones de Dólar en Argentina, Chile, Venezuela, Uruguay, México, Bol…</sub></td>
-<td align="right"><b>782</b></td>
+<td align="right"><b>787</b></td>
 <td align="right">65</td>
 <td>JavaScript</td>
 </tr>
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/lucaspulliese.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucaspulliese/next-ecommerce"><b>lucaspulliese/next-ecommerce</b></a><br><sub>A beautiful ecommerce made with Next.js</sub></td>
 <td align="right"><b>773</b></td>
-<td align="right">281</td>
+<td align="right">280</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/matiasbattocchia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasbattocchia/open-bsp-api"><b>matiasbattocchia/open-bsp-api</b></a><br><sub>Open-source WhatsApp + Instagram + TikTok Business platform</sub></td>
+<td align="right"><b>753</b></td>
+<td align="right">370</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/silvestreh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silvestreh/onScreen"><b>silvestreh/onScreen</b></a> <sub>archived</sub><br><sub>A light library that does stuff when the matched elements enter or leave the viewport</sub></td>
 <td align="right"><b>751</b></td>
 <td align="right">265</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/fedecaccia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fedecaccia/avellaneda-stoikov"><b>fedecaccia/avellaneda-stoikov</b></a><br><sub>Avellaneda-Stoikov HFT market making algorithm implementation</sub></td>
 <td align="right"><b>744</b></td>
 <td align="right">179</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/lambdaclass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lambdaclass/lambdaworks"><b>lambdaclass/lambdaworks</b></a><br><sub>lambdaworks offers implementations for both SNARKs and STARKs provers, along with the flexibility to leverage their ind…</sub></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>738</b></td>
 <td align="right">194</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/bogkonstantin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bogkonstantin/android_income_sms_gateway_webhook"><b>bogkonstantin/android&#95;income&#95;sms&#95;gateway&#95;webhook</b></a><br><sub>Simple Android incoming SMS to URL forwarder</sub></td>
-<td align="right"><b>727</b></td>
+<td align="right"><b>729</b></td>
 <td align="right">206</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/shots"><b>bevacqua/shots</b></a><br><sub>:gun: pull down the entire Internet into a single animated gif.</sub></td>
 <td align="right"><b>723</b></td>
 <td align="right">16</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/valpackett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valpackett/httpotion"><b>valpackett/httpotion</b></a><br><sub>&#91;Deprecated because ibrowse is not maintained&#93; HTTP client for Elixir (use Tesla please)</sub></td>
-<td align="right"><b>718</b></td>
-<td align="right">98</td>
-<td>Elixir</td>
 </tr>
 </tbody>
 </table>
@@ -728,15 +728,15 @@
 ## 🧩 By language
 
 <details>
-<summary><b>26 languages</b> — led by JavaScript (25 repositories)</summary>
+<summary><b>25 languages</b> — led by JavaScript (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 25 | ████████ | 62k | #2 <a href="https://github.com/bevacqua/dragula">bevacqua/dragula</a> |
 | Python | 20 | ██████▍ | 48k | #3 <a href="https://github.com/maurosoria/dirsearch">maurosoria/dirsearch</a> |
 | No language detected | 7 | ██▎ | 22k | #6 <a href="https://github.com/anaibol/awesome-serverless">anaibol/awesome-serverless</a> |
+| TypeScript | 6 | █▉ | 11k | #13 <a href="https://github.com/benjamine/jsondiffpatch">benjamine/jsondiffpatch</a> |
 | Go | 5 | █▋ | 12k | #11 <a href="https://github.com/sammwyy/MikuMikuBeam">sammwyy/MikuMikuBeam</a> |
-| TypeScript | 5 | █▋ | 10k | #13 <a href="https://github.com/benjamine/jsondiffpatch">benjamine/jsondiffpatch</a> |
 | Rust | 5 | █▋ | 6.2k | #27 <a href="https://github.com/seppo0010/rsedis">seppo0010/rsedis</a> |
 | C# | 4 | █▎ | 14k | #8 <a href="https://github.com/devlooped/moq">devlooped/moq</a> |
 | C | 3 | █ | 7.8k | #12 <a href="https://github.com/andmarti1424/sc-im">andmarti1424/sc-im</a> |
@@ -757,7 +757,6 @@
 | Processing | 1 | ▍ | 880 | #81 <a href="https://github.com/manoloide/AllSketchs">manoloide/AllSketchs</a> |
 | CSS | 1 | ▍ | 817 | #88 <a href="https://github.com/atom-material/atom-material-ui">atom-material/atom-material-ui</a> |
 | Dockerfile | 1 | ▍ | 772 | #92 <a href="https://github.com/aaaguirrep/offensive-docker">aaaguirrep/offensive-docker</a> |
-| Elixir | 1 | ▍ | 718 | #100 <a href="https://github.com/valpackett/httpotion">valpackett/httpotion</a> |
 
 </details>
 
@@ -766,7 +765,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 718 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 723 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

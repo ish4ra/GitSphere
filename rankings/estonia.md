@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/tonl-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonl-dev/tonl"><b>tonl-dev/tonl</b></a><br><sub>TONL (Token-Optimized Notation Language)</sub></td>
-<td align="right"><b>830</b></td>
-<td align="right">35</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><img src="https://github.com/usetania.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usetania/tania-core"><b>usetania/tania-core</b></a><br><sub>Tania is a farm management software for the hobbyist and smallholder farmer.</sub></td>
 <td align="right"><b>829</b></td>
 <td align="right">170</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/tonl-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonl-dev/tonl"><b>tonl-dev/tonl</b></a><br><sub>TONL (Token-Optimized Notation Language)</sub></td>
+<td align="right"><b>828</b></td>
+<td align="right">35</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -451,37 +451,37 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
+<td align="right"><b>798</b></td>
+<td align="right">53</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/Teamweek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teamweek/instadate"><b>Teamweek/instadate</b></a><br><sub>A minimal high performance date library for Node.js and Browser</sub></td>
 <td align="right"><b>785</b></td>
 <td align="right">30</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/carlrannaberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlrannaberg/claudekit"><b>carlrannaberg/claudekit</b></a><br><sub>A toolkit of custom commands, hooks, and utilities for Claude Code</sub></td>
 <td align="right"><b>771</b></td>
 <td align="right">115</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
-<td align="right"><b>753</b></td>
-<td align="right">49</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">65</td>
 <td><img src="https://github.com/mrts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrts/docker-postgresql-multiple-databases"><b>mrts/docker-postgresql-multiple-databases</b></a><br><sub>Using multiple databases with the official PostgreSQL Docker image</sub></td>
 <td align="right"><b>751</b></td>
-<td align="right">266</td>
+<td align="right">265</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Braffolk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Braffolk/fable5-world-demo"><b>Braffolk/fable5-world-demo</b></a><br><sub>Laas: 3D world built by Claude Fable 5 to test its capabilities using three.js</sub></td>
 <td align="right"><b>749</b></td>
-<td align="right">120</td>
+<td align="right">119</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -494,8 +494,8 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/janesmae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janesmae/awesome-drones"><b>janesmae/awesome-drones</b></a><br><sub>A curated list of Awesome Drones resources</sub></td>
-<td align="right"><b>714</b></td>
-<td align="right">121</td>
+<td align="right"><b>719</b></td>
+<td align="right">125</td>
 <td>—</td>
 </tr>
 <tr>

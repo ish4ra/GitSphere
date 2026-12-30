@@ -264,14 +264,14 @@
 <td align="right">35</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice-nextcloud"><b>ONLYOFFICE/onlyoffice-nextcloud</b></a><br><sub>The app which enables the users to edit office documents from Nextcloud using ONLYOFFICE Document Server, allows multip…</sub></td>
 <td align="right"><b>767</b></td>
-<td align="right">206</td>
+<td align="right">207</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/concept"><b>puikinsh/concept</b></a><br><sub>Free Bootstrap 5 admin dashboard template with Vite build process</sub></td>
 <td align="right"><b>732</b></td>
-<td align="right">378</td>
+<td align="right">379</td>
 <td>HTML</td>
 </tr>
 <tr>

@@ -283,30 +283,30 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/yaambe"><img src="https://avatars.githubusercontent.com/u/101970278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaambe"><b>Yaambe</b></a><br><sub>&#64;yaambe</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">11</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/maaldheefee"><img src="https://avatars.githubusercontent.com/u/16198035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maaldheefee"><b>Hassaan Abdul Razzaq</b></a><br><sub>&#64;maaldheefee</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">28</td>
 <td><sub>Veymandoo, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/xihuny"><img src="https://avatars.githubusercontent.com/u/16811618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xihuny"><b>Ali</b></a><br><sub>&#64;xihuny</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">22</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/roris"><img src="https://avatars.githubusercontent.com/u/3112235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roris"><b>Thoail Ahmed</b></a><br><sub>&#64;roris</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">17</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/yaambe"><img src="https://avatars.githubusercontent.com/u/101970278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaambe"><b>Yaambe</b></a><br><sub>&#64;yaambe</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">10</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -773,23 +773,23 @@
 | 139 | [Ziaan](https://github.com/zxeenu) <sub>&#64;zxeenu</sub> | **7** | 34 | <sub>Maldives</sub> |
 | 140 | [Axmy](https://github.com/Axmy3) <sub>&#64;Axmy3</sub> | **7** | 17 | <sub>Maldives</sub> |
 | 141 | [Vumacc](https://github.com/Vumacc) <sub>&#64;Vumacc</sub> | **7** | 10 | <sub>Maldives</sub> |
-| 142 | [Ahmed Sinan](https://github.com/asinan007) <sub>&#64;asinan007</sub> | **7** | 7 | <sub>Maldives</sub> |
-| 143 | [Nazwan Ali](https://github.com/QuantumByteWizard) <sub>&#64;QuantumByteWizard</sub> | **7** | 5 | <sub>Maldives</sub> |
-| 144 | [Haab Naseem](https://github.com/haabnaseem) <sub>&#64;haabnaseem</sub> | **7** | 4 | <sub>Maale, Maldives</sub> |
-| 145 | [geo](https://github.com/geomt91) <sub>&#64;geomt91</sub> | **7** | 2 | <sub>maldives</sub> |
-| 146 | [Mimrah](https://github.com/mimmi) <sub>&#64;mimmi</sub> | **7** | 1 | <sub>Maldives</sub> |
-| 147 | [Nihan Ali](https://github.com/nihanali) <sub>&#64;nihanali</sub> | **7** | 0 | <sub>Maldives</sub> |
-| 148 | [Mohamed Afzal](https://github.com/pixelatedpic) <sub>&#64;pixelatedpic</sub> | **6** | 243 | <sub>Maldives</sub> |
-| 149 | [Abdulla yamin](https://github.com/yaantow) <sub>&#64;yaantow</sub> | **6** | 43 | <sub>Male, Maldives</sub> |
-| 150 | [travis154](https://github.com/travis154) <sub>&#64;travis154</sub> | **6** | 42 | <sub>Maldives</sub> |
-| 151 | [UNFPA Maldives](https://github.com/UNFPAmaldives) <sub>&#64;UNFPAmaldives</sub> | **6** | 20 | <sub>Maldives</sub> |
-| 152 | [Naza](https://github.com/N4ZEN) <sub>&#64;N4ZEN</sub> | **6** | 17 | <sub>Maldives</sub> |
-| 153 | [ZzAyyn](https://github.com/ZzAyyn) <sub>&#64;ZzAyyn</sub> | **6** | 17 | <sub>Maldives</sub> |
-| 154 | [Joodh999](https://github.com/joodh999) <sub>&#64;joodh999</sub> | **6** | 14 | <sub>maldives</sub> |
-| 155 | [aMMu](https://github.com/poisonshell) <sub>&#64;poisonshell</sub> | **6** | 14 | <sub>Maldives</sub> |
-| 156 | [Abdulla Shaheed](https://github.com/lonum1rus) <sub>&#64;lonum1rus</sub> | **6** | 13 | <sub>Male&#39;, Maldives</sub> |
-| 157 | [Anastasiia Shaposhnikova](https://github.com/polosate) <sub>&#64;polosate</sub> | **6** | 11 | <sub>Maldives</sub> |
-| 158 | [Stevu](https://github.com/Abaans) <sub>&#64;Abaans</sub> | **6** | 8 | <sub>Maldives</sub> |
+| 142 | [Stevu](https://github.com/Abaans) <sub>&#64;Abaans</sub> | **7** | 9 | <sub>Maldives</sub> |
+| 143 | [Ahmed Sinan](https://github.com/asinan007) <sub>&#64;asinan007</sub> | **7** | 7 | <sub>Maldives</sub> |
+| 144 | [Nazwan Ali](https://github.com/QuantumByteWizard) <sub>&#64;QuantumByteWizard</sub> | **7** | 5 | <sub>Maldives</sub> |
+| 145 | [Haab Naseem](https://github.com/haabnaseem) <sub>&#64;haabnaseem</sub> | **7** | 4 | <sub>Maale, Maldives</sub> |
+| 146 | [geo](https://github.com/geomt91) <sub>&#64;geomt91</sub> | **7** | 2 | <sub>maldives</sub> |
+| 147 | [Mimrah](https://github.com/mimmi) <sub>&#64;mimmi</sub> | **7** | 1 | <sub>Maldives</sub> |
+| 148 | [Nihan Ali](https://github.com/nihanali) <sub>&#64;nihanali</sub> | **7** | 0 | <sub>Maldives</sub> |
+| 149 | [Mohamed Afzal](https://github.com/pixelatedpic) <sub>&#64;pixelatedpic</sub> | **6** | 243 | <sub>Maldives</sub> |
+| 150 | [Abdulla yamin](https://github.com/yaantow) <sub>&#64;yaantow</sub> | **6** | 43 | <sub>Male, Maldives</sub> |
+| 151 | [travis154](https://github.com/travis154) <sub>&#64;travis154</sub> | **6** | 42 | <sub>Maldives</sub> |
+| 152 | [UNFPA Maldives](https://github.com/UNFPAmaldives) <sub>&#64;UNFPAmaldives</sub> | **6** | 20 | <sub>Maldives</sub> |
+| 153 | [Naza](https://github.com/N4ZEN) <sub>&#64;N4ZEN</sub> | **6** | 17 | <sub>Maldives</sub> |
+| 154 | [ZzAyyn](https://github.com/ZzAyyn) <sub>&#64;ZzAyyn</sub> | **6** | 17 | <sub>Maldives</sub> |
+| 155 | [Joodh999](https://github.com/joodh999) <sub>&#64;joodh999</sub> | **6** | 14 | <sub>maldives</sub> |
+| 156 | [aMMu](https://github.com/poisonshell) <sub>&#64;poisonshell</sub> | **6** | 14 | <sub>Maldives</sub> |
+| 157 | [Abdulla Shaheed](https://github.com/lonum1rus) <sub>&#64;lonum1rus</sub> | **6** | 13 | <sub>Male&#39;, Maldives</sub> |
+| 158 | [Anastasiia Shaposhnikova](https://github.com/polosate) <sub>&#64;polosate</sub> | **6** | 11 | <sub>Maldives</sub> |
 | 159 | [Hussain Zayan](https://github.com/Syndrom7) <sub>&#64;Syndrom7</sub> | **6** | 7 | <sub>Maldives</sub> |
 | 160 | [Arman Ćulah](https://github.com/armanculah) <sub>&#64;armanculah</sub> | **6** | 6 | <sub>Maldivi</sub> |
 | 161 | [Mohamed Niyaz](https://github.com/xaayin) <sub>&#64;xaayin</sub> | **6** | 6 | <sub>Maldives</sub> |
@@ -823,9 +823,9 @@
 | 189 | [Jumail](https://github.com/Jumail) <sub>&#64;Jumail</sub> | **4** | 18 | <sub>Male&#39; Maldives</sub> |
 | 190 | [Mohamed Suhaib](https://github.com/subbe) <sub>&#64;subbe</sub> | **4** | 18 | <sub>Maldives</sub> |
 | 191 | [Derek Miller](https://github.com/dielzt) <sub>&#64;dielzt</sub> | **4** | 16 | <sub>West Stephanie, Maldives</sub> |
-| 192 | [Ibrahim Rasheed](https://github.com/ibbr) <sub>&#64;ibbr</sub> | **4** | 10 | <sub>Maldives</sub> |
-| 193 | [Adam Zahir](https://github.com/eDmxHr) <sub>&#64;eDmxHr</sub> | **4** | 9 | <sub>Maldives</sub> |
-| 194 | [Ncodex](https://github.com/agent306) <sub>&#64;agent306</sub> | **4** | 8 | <sub>Male&#39;, Maldives</sub> |
+| 192 | [Ncodex](https://github.com/agent306) <sub>&#64;agent306</sub> | **4** | 10 | <sub>Male&#39;, Maldives</sub> |
+| 193 | [Ibrahim Rasheed](https://github.com/ibbr) <sub>&#64;ibbr</sub> | **4** | 10 | <sub>Maldives</sub> |
+| 194 | [Adam Zahir](https://github.com/eDmxHr) <sub>&#64;eDmxHr</sub> | **4** | 9 | <sub>Maldives</sub> |
 | 195 | [Ahmed Afraaz](https://github.com/afrazafey) <sub>&#64;afrazafey</sub> | **4** | 6 | <sub>Maldives</sub> |
 | 196 | [Azhan](https://github.com/ahmedazhan) <sub>&#64;ahmedazhan</sub> | **4** | 6 | <sub>Maldives</sub> |
 | 197 | [akuzendev](https://github.com/akuzendev) <sub>&#64;akuzendev</sub> | **4** | 6 | <sub>Male&#39;, Republic of Maldives</sub> |

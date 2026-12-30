@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Sh3lldon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sh3lldon/FullBypass"><b>Sh3lldon/FullBypass</b></a> <sub>archived</sub><br><sub>A tool which bypasses AMSI (AntiMalware Scan Interface) and PowerShell CLM (Constrained Language Mode) and gives you a…</sub></td>
-<td align="right"><b>819</b></td>
+<td align="right"><b>818</b></td>
 <td align="right">145</td>
 <td>C#</td>
 </tr>
@@ -201,13 +201,13 @@
 <td align="right">26</td>
 <td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/desktop"><b>raindropio/desktop</b></a><br><sub>Official Raindrop.io Desktop App</sub></td>
 <td align="right"><b>717</b></td>
-<td align="right">80</td>
+<td align="right">81</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Madi-S.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Madi-S/Lead-Generation"><b>Madi-S/Lead-Generation</b></a><br><sub>Python script, which empowers people with no programming background to generate robust leads on a mass scale. This repo…</sub></td>
-<td align="right"><b>702</b></td>
+<td align="right"><b>703</b></td>
 <td align="right">114</td>
 <td>Python</td>
 </tr>

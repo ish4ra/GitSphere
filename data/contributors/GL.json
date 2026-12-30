@@ -5,7 +5,7 @@
 "country": {"code":"GL","name":"Greenland","slug":"greenland"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":178,"measuredAccounts":178,"measurementBacklog":0,"window":{"from":"2025-12-24T19:00:00Z","to":"2026-12-24T19:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":19,"terms":36,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":178,"measuredAccounts":178,"measurementBacklog":0,"window":{"from":"2025-12-24T19:00:00Z","to":"2026-12-24T19:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":22,"terms":36,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM3OTg0Nw==","login":"sgoggins","name":"Sean P. Goggins","url":"https://github.com/sgoggins","avatarUrl":"https://avatars.githubusercontent.com/u/379847?s=80&v=4","followers":202,"publicRepos":256,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":2135,"commits":1748,"pullRequests":222,"reviews":54,"issues":44,"repositories":17,"windowFrom":"2025-12-24T19:00:00Z","windowTo":"2026-12-24T19:00:00Z","measuredOn":"2026-12-24"}},
   {"rank":2,"id":"MDQ6VXNlcjg1MTA4NDEy","login":"filzehoka","name":"Filze","url":"https://github.com/filzehoka","avatarUrl":"https://avatars.githubusercontent.com/u/85108412?s=80&v=4","followers":1240,"publicRepos":71,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30","contributions":{"public":899,"commits":754,"pullRequests":73,"reviews":0,"issues":1,"repositories":71,"windowFrom":"2025-12-25T10:00:00Z","windowTo":"2026-12-25T10:00:00Z","measuredOn":"2026-12-25"}},
@@ -65,8 +65,8 @@
   {"rank":56,"id":"U_kgDOFi6wOA","login":"sitalawal2-spec","name":"Sital kumar awal","url":"https://github.com/sitalawal2-spec","avatarUrl":"https://avatars.githubusercontent.com/u/372158520?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland, tokha","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-29T21:00:00Z","windowTo":"2026-12-29T21:00:00Z","measuredOn":"2026-12-29"}},
   {"rank":57,"id":"U_kgDOEbB0Fw","login":"zhangjunfei611-netizen","name":"Jonathan Zhang","url":"https://github.com/zhangjunfei611-netizen","avatarUrl":"https://avatars.githubusercontent.com/u/296776727?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-24T19:00:00Z","windowTo":"2026-12-24T19:00:00Z","measuredOn":"2026-12-24"}}
 ],
-"contentHash": "b367305d45f61652",
-"updatedAt": "2026-12-30T08:20:36.082Z",
+"contentHash": "6623d477af3a9604",
+"updatedAt": "2026-12-30T15:08:43.157Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T08:20:36.082Z"
+"generatedAt": "2026-12-30T15:08:43.157Z"
 }

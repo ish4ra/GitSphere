@@ -1105,7 +1105,7 @@
 | 463 | [Sara Pilav](https://github.com/sarapilav) <sub>&#64;sarapilav</sub> | **11** | 33 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 464 | [Tarik Fojnica](https://github.com/TarikFojnica) <sub>&#64;TarikFojnica</sub> | **11** | 33 | <sub>Sarajevo</sub> |
 | 465 | [Albara Hassan](https://github.com/AlbaraHassan) <sub>&#64;AlbaraHassan</sub> | **11** | 30 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 466 | [Hamza Husic](https://github.com/hamzahusic) <sub>&#64;hamzahusic</sub> | **11** | 27 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
+| 466 | [Hamza Husic](https://github.com/hamzahusic) <sub>&#64;hamzahusic</sub> | **11** | 28 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 467 | [Edin Mujagic](https://github.com/edin-m) <sub>&#64;edin-m</sub> | **11** | 26 | <sub>Sarajevo, BA</sub> |
 | 468 | [Muamer Aličković](https://github.com/mr-am2k) <sub>&#64;mr-am2k</sub> | **11** | 26 | <sub>Zenica, Bosnia and Herzegovina</sub> |
 | 469 | [Saša Savić](https://github.com/saleone) <sub>&#64;saleone</sub> | **11** | 26 | <sub>Banja Luka, BA</sub> |

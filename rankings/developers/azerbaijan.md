@@ -775,12 +775,12 @@
 | 141 | [Sadaqat Aliyeva](https://github.com/SedaqetEliyeva) <sub>&#64;SedaqetEliyeva</sub> | **68** | 2 | <sub>Baku, Azerbaijan</sub> |
 | 142 | [Taghiyev Mahammad](https://github.com/TaghiyevMahammad) <sub>&#64;TaghiyevMahammad</sub> | **67** | 42 | <sub>Baku</sub> |
 | 143 | [Jalal Manafi](https://github.com/jalalmanafi) <sub>&#64;jalalmanafi</sub> | **67** | 27 | <sub>Azerbaijan,Baku</sub> |
-| 144 | [Rafet Abbasli](https://github.com/RVFET) <sub>&#64;RVFET</sub> | **67** | 27 | <sub>Azerbaijan</sub> |
-| 145 | [Nahid Jamalli](https://github.com/NahidJamalli) <sub>&#64;NahidJamalli</sub> | **67** | 24 | <sub>Azerbaijan</sub> |
-| 146 | [Afig Aliyev](https://github.com/AfigAliyev) <sub>&#64;AfigAliyev</sub> | **67** | 8 | <sub>Baku, Azerbaijan</sub> |
-| 147 | [Tuncay](https://github.com/t2ncay) <sub>&#64;t2ncay</sub> | **66** | 52 | <sub>Azerbaijan</sub> |
-| 148 | [Rasif Tağızadə](https://github.com/Rasif-Taghizada) <sub>&#64;Rasif-Taghizada</sub> | **66** | 42 | <sub>Baku, Azerbaijan</sub> |
-| 149 | [Kamal Aghayev](https://github.com/agayev169) <sub>&#64;agayev169</sub> | **66** | 41 | <sub>Baku, Azerbaijan</sub> |
+| 144 | [Nahid Jamalli](https://github.com/NahidJamalli) <sub>&#64;NahidJamalli</sub> | **67** | 24 | <sub>Azerbaijan</sub> |
+| 145 | [Afig Aliyev](https://github.com/AfigAliyev) <sub>&#64;AfigAliyev</sub> | **67** | 8 | <sub>Baku, Azerbaijan</sub> |
+| 146 | [Tuncay](https://github.com/t2ncay) <sub>&#64;t2ncay</sub> | **66** | 52 | <sub>Azerbaijan</sub> |
+| 147 | [Rasif Tağızadə](https://github.com/Rasif-Taghizada) <sub>&#64;Rasif-Taghizada</sub> | **66** | 42 | <sub>Baku, Azerbaijan</sub> |
+| 148 | [Kamal Aghayev](https://github.com/agayev169) <sub>&#64;agayev169</sub> | **66** | 41 | <sub>Baku, Azerbaijan</sub> |
+| 149 | [Rafet Abbasli](https://github.com/RVFET) <sub>&#64;RVFET</sub> | **66** | 27 | <sub>Azerbaijan</sub> |
 | 150 | [Allahverdi Hasanov](https://github.com/allahverdi-dev) <sub>&#64;allahverdi-dev</sub> | **66** | 8 | <sub>Lankaran, Azerbaijan</sub> |
 | 151 | [Taleh Rzayev](https://github.com/RzayevTaleh01) <sub>&#64;RzayevTaleh01</sub> | **65** | 53 | <sub>Baku,Azerbaijan</sub> |
 | 152 | [Tural Asgarov](https://github.com/TuralAsgar) <sub>&#64;TuralAsgar</sub> | **65** | 51 | <sub>Azerbaijan</sub> |

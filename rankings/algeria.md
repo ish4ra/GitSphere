@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/WALID1618Y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WALID1618Y/GTA-V-android-PORT"><b>WALID1618Y/GTA-V-android-PORT</b></a></td>
-<td align="right"><b>707</b></td>
-<td align="right">116</td>
+<td align="right"><b>713</b></td>
+<td align="right">117</td>
 <td>—</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
-- **Location discovery:** term 19 of 154 in round 1.
+- **Location discovery:** term 20 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

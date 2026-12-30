@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/NSAntoine"><img src="https://avatars.githubusercontent.com/u/48022799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NSAntoine"><b>NSAntoine</b></a><br><sub>&#64;NSAntoine</sub></td>
 <td align="right"><b>387</b></td>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>

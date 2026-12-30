@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/obeli-sk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obeli-sk/obelisk"><b>obeli-sk/obelisk</b></a><br><sub>Durable &amp; Deterministic Workflow Runtime</sub></td>
-<td align="right"><b>772</b></td>
+<td align="right"><b>774</b></td>
 <td align="right">19</td>
 <td>Rust</td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Dialer"><b>SimpleMobileTools/Simple-Dialer</b></a><br><sub>A handy phone call manager with phonebook, number blocking and multi-SIM support</sub></td>
-<td align="right"><b>700</b></td>
+<td align="right"><b>699</b></td>
 <td align="right">276</td>
 <td>Kotlin</td>
 </tr>

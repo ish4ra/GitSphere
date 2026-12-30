@@ -291,8 +291,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Blapples.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blapples/SekaiPop"><b>Blapples/SekaiPop</b></a><br><sub>a project sekai inspired quickshell rice</sub></td>
-<td align="right"><b>809</b></td>
-<td align="right">62</td>
+<td align="right"><b>812</b></td>
+<td align="right">63</td>
 <td>QML</td>
 </tr>
 <tr>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/seroval"><b>lxsmnsyc/seroval</b></a><br><sub>Stringify JS values</sub></td>
 <td align="right"><b>755</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/terracotta"><b>lxsmnsyc/terracotta</b></a><br><sub>Headless UI for SolidJS</sub></td>
-<td align="right"><b>710</b></td>
+<td align="right"><b>711</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
@@ -752,7 +752,7 @@
 | Astro | 1 | ▌ | 1.5k | #18 <a href="https://github.com/bryllim/workout-guide">bryllim/workout-guide</a> |
 | Vue | 1 | ▌ | 1.1k | #30 <a href="https://github.com/markterence/discord-quest-completer">markterence/discord-quest-completer</a> |
 | Shell | 1 | ▌ | 934 | #31 <a href="https://github.com/janleigh/dotfiles">janleigh/dotfiles</a> |
-| QML | 1 | ▌ | 809 | #39 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
+| QML | 1 | ▌ | 812 | #39 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
 | Visual Basic .NET | 1 | ▌ | 633 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
 | Swift | 1 | ▌ | 599 | #62 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
 | Typst | 1 | ▌ | 519 | #71 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |

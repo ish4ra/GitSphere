@@ -466,49 +466,49 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/shahedbd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahedbd/awesome-project-management"><b>shahedbd/awesome-project-management</b></a><br><sub>Awesome lists about Project Management interesting and useful topics.</sub></td>
-<td align="right"><b>826</b></td>
-<td align="right">176</td>
+<td align="right"><b>827</b></td>
+<td align="right">181</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/track-ip"><b>htr-tech/track-ip</b></a> <sub>archived</sub><br><sub>Advanced Ip Tracker Tool</sub></td>
-<td align="right"><b>811</b></td>
+<td align="right"><b>812</b></td>
 <td align="right">127</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/iamismile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamismile/web-dev-resources"><b>iamismile/web-dev-resources</b></a><br><sub>The complete web development resources you ever need. More than 150+ resources for your web development.</sub></td>
-<td align="right"><b>795</b></td>
-<td align="right">242</td>
+<td align="right"><b>797</b></td>
+<td align="right">250</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/adar2378.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adar2378/pin_code_fields"><b>adar2378/pin&#95;code&#95;fields</b></a><br><sub>A flutter package which will help you to generate pin code fields with beautiful design and animations. Can be useful f…</sub></td>
-<td align="right"><b>794</b></td>
+<td align="right"><b>795</b></td>
 <td align="right">385</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/pacifio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacifio/flutter_apps"><b>pacifio/flutter&#95;apps</b></a><br><sub>A collection of beautiful apps using flutter , inspired by dribble or youtube UI projects :heart: :heart:</sub></td>
-<td align="right"><b>772</b></td>
-<td align="right">165</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/haxorbd"><b>htr-tech/haxorbd</b></a><br><sub>All in 1 Bangladeshi Facebook Cloner &#91; 7/8/9/10/11 DIGIT &#93;</sub></td>
-<td align="right"><b>771</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">137</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">69</td>
+<td><img src="https://github.com/pacifio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacifio/flutter_apps"><b>pacifio/flutter&#95;apps</b></a><br><sub>A collection of beautiful apps using flutter , inspired by dribble or youtube UI projects :heart: :heart:</sub></td>
+<td align="right"><b>770</b></td>
+<td align="right">165</td>
+<td>Dart</td>
+</tr>
+<tr>
 <td align="right">70</td>
 <td><img src="https://github.com/rajucs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajucs/shiporix-ai-engineering-toolkit"><b>rajucs/shiporix-ai-engineering-toolkit</b></a><br><sub>Shiporix: an open-source AI engineering toolkit with verified AI coding tool data, reusable prompts, agentic workflows,…</sub></td>
-<td align="right"><b>758</b></td>
+<td align="right"><b>759</b></td>
 <td align="right">207</td>
 <td>JavaScript</td>
 </tr>
@@ -522,8 +522,8 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/anbuinfosec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anbuinfosec/wipwn"><b>anbuinfosec/wipwn</b></a><br><sub>A powerful, lightweight Wi-Fi penetration testing and security auditing toolkit designed for rooted Android devices run…</sub></td>
-<td align="right"><b>746</b></td>
-<td align="right">142</td>
+<td align="right"><b>749</b></td>
+<td align="right">144</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/sohelamin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sohelamin/laravel-admin"><b>sohelamin/laravel-admin</b></a><br><sub>Laravel Admin Panel</sub></td>
-<td align="right"><b>731</b></td>
+<td align="right"><b>730</b></td>
 <td align="right">266</td>
 <td>PHP</td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/ShaifArfan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShaifArfan/one-page-website-html-css-project"><b>ShaifArfan/one-page-website-html-css-project</b></a><br><sub>This project is for html &amp; css practice. We made this for youtube tutorial purpose.</sub></td>
-<td align="right"><b>698</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">733</td>
 <td>CSS</td>
 </tr>
@@ -736,7 +736,7 @@
 | Python | 11 | ████▋ | 17k | #7 <a href="https://github.com/wasi-master/13ft">wasi-master/13ft</a> |
 | TypeScript | 10 | ████▎ | 19k | #3 <a href="https://github.com/KnockOutEZ/wigolo">KnockOutEZ/wigolo</a> |
 | PHP | 9 | ███▊ | 12k | #13 <a href="https://github.com/changeweb/Unifiedtransform">changeweb/Unifiedtransform</a> |
-| JavaScript | 9 | ███▊ | 8.9k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
+| JavaScript | 9 | ███▊ | 9.0k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
 | HTML | 7 | ███ | 31k | #1 <a href="https://github.com/htr-tech/zphisher">htr-tech/zphisher</a> |
 | Kotlin | 7 | ███ | 16k | #4 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
 | Rust | 5 | ██▏ | 3.1k | #83 <a href="https://github.com/mdgaziur/findex">mdgaziur/findex</a> |

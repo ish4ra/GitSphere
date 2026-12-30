@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/mcollina"><img src="https://avatars.githubusercontent.com/u/52195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcollina"><b>Matteo Collina</b></a><br><sub>&#64;mcollina · 11,530 followers</sub></td>
+<td><a href="https://github.com/mcollina"><img src="https://avatars.githubusercontent.com/u/52195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcollina"><b>Matteo Collina</b></a><br><sub>&#64;mcollina · 11,532 followers</sub></td>
 <td align="right"><b>7,890</b></td>
 <td align="right">3,001</td>
 <td align="right">1,946</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/seregonwar"><img src="https://avatars.githubusercontent.com/u/109359355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seregonwar"><b>Seregon</b></a><br><sub>&#64;seregonwar · 211 followers</sub></td>
+<td><a href="https://github.com/seregonwar"><img src="https://avatars.githubusercontent.com/u/109359355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seregonwar"><b>Seregon</b></a><br><sub>&#64;seregonwar · 212 followers</sub></td>
 <td align="right"><b>7,585</b></td>
 <td align="right">7,270</td>
 <td align="right">134</td>
@@ -395,21 +395,21 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/robang74"><img src="https://avatars.githubusercontent.com/u/903069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robang74"><b>Roberto A. Foglietta</b></a><br><sub>&#64;robang74 · 46 followers</sub></td>
-<td align="right"><b>4,700</b></td>
-<td align="right">4,504</td>
-<td align="right">49</td>
-<td align="right">0</td>
-<td align="right">45</td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/cagnulein"><img src="https://avatars.githubusercontent.com/u/48216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cagnulein"><b>Roberto Viola</b></a><br><sub>&#64;cagnulein · 334 followers</sub></td>
 <td align="right"><b>4,655</b></td>
 <td align="right">3,428</td>
 <td align="right">1,194</td>
 <td align="right">4</td>
 <td align="right">15</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/robang74"><img src="https://avatars.githubusercontent.com/u/903069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robang74"><b>Roberto A. Foglietta</b></a><br><sub>&#64;robang74 · 46 followers</sub></td>
+<td align="right"><b>4,585</b></td>
+<td align="right">4,377</td>
+<td align="right">55</td>
+<td align="right">0</td>
+<td align="right">51</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1582,11 +1582,11 @@
 | 730 | [Federico Bartoli](https://github.com/federicobartoli) <sub>&#64;federicobartoli</sub> | **205** | 66 | 48 | 46 | 22 |
 | 731 | [Paola Guarasci](https://github.com/paolaguarasci) <sub>&#64;paolaguarasci</sub> | **203** | 186 | 12 | 0 | 2 |
 | 732 | [Jacopo Santoni](https://github.com/Jakz) <sub>&#64;Jakz</sub> | **202** | 198 | 0 | 1 | 0 |
-| 733 | [Ahnaf Nasim](https://github.com/me-ahnafnasim) <sub>&#64;me-ahnafnasim</sub> | **201** | 113 | 1 | 0 | 0 |
-| 734 | [Roby Lombardo](https://github.com/atrox3d) <sub>&#64;atrox3d</sub> | **200** | 196 | 0 | 0 | 0 |
-| 735 | [Leandro Cannizzaro](https://github.com/LeandroCannizzaro) <sub>&#64;LeandroCannizzaro</sub> | **200** | 162 | 7 | 0 | 13 |
-| 736 | [Salvatore Colopi](https://github.com/colopisalvatore) <sub>&#64;colopisalvatore</sub> | **199** | 138 | 44 | 0 | 5 |
-| 737 | [Alessio Caiazza](https://github.com/nolith) <sub>&#64;nolith</sub> | **199** | 114 | 45 | 11 | 10 |
+| 733 | [Alessio Caiazza](https://github.com/nolith) <sub>&#64;nolith</sub> | **201** | 114 | 46 | 12 | 10 |
+| 734 | [Ahnaf Nasim](https://github.com/me-ahnafnasim) <sub>&#64;me-ahnafnasim</sub> | **201** | 113 | 1 | 0 | 0 |
+| 735 | [Roby Lombardo](https://github.com/atrox3d) <sub>&#64;atrox3d</sub> | **200** | 196 | 0 | 0 | 0 |
+| 736 | [Leandro Cannizzaro](https://github.com/LeandroCannizzaro) <sub>&#64;LeandroCannizzaro</sub> | **200** | 162 | 7 | 0 | 13 |
+| 737 | [Salvatore Colopi](https://github.com/colopisalvatore) <sub>&#64;colopisalvatore</sub> | **199** | 138 | 44 | 0 | 5 |
 | 738 | [Claudio Beatrice](https://github.com/omissis) <sub>&#64;omissis</sub> | **198** | 150 | 10 | 30 | 0 |
 | 739 | [cesare soldini](https://github.com/caesarsol) <sub>&#64;caesarsol</sub> | **197** | 187 | 2 | 0 | 0 |
 | 740 | [Alberto Pasqualetto](https://github.com/albertopasqualetto) <sub>&#64;albertopasqualetto</sub> | **197** | 156 | 13 | 1 | 16 |

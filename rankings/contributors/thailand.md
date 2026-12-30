@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/nazt"><img src="https://avatars.githubusercontent.com/u/89108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazt"><b>Nat</b></a><br><sub>&#64;nazt · 326 followers</sub></td>
+<td><a href="https://github.com/nazt"><img src="https://avatars.githubusercontent.com/u/89108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazt"><b>Nat</b></a><br><sub>&#64;nazt · 325 followers</sub></td>
 <td align="right"><b>23,716</b></td>
 <td align="right">15,148</td>
 <td align="right">5,666</td>
@@ -1325,17 +1325,17 @@
 | 481 | [Supakarn Laorattanakul](https://github.com/iamprompt) <sub>&#64;iamprompt</sub> | **194** | 178 | 0 | 0 | 0 |
 | 482 | [Tatchagon Koonkoei](https://github.com/tachagon) <sub>&#64;tachagon</sub> | **193** | 185 | 8 | 0 | 0 |
 | 483 | [aeiwz](https://github.com/aeiwz) <sub>&#64;aeiwz</sub> | **193** | 128 | 42 | 5 | 1 |
-| 484 | [Ruangyot Nanchiang](https://github.com/Rayato159) <sub>&#64;Rayato159</sub> | **192** | 166 | 9 | 0 | 1 |
-| 485 | [AyeNyeinSan](https://github.com/aye-nyeinSan) <sub>&#64;aye-nyeinSan</sub> | **192** | 150 | 25 | 1 | 2 |
-| 486 | [Chakrit Likitkhajorn](https://github.com/chrisza4) <sub>&#64;chrisza4</sub> | **191** | 189 | 0 | 0 | 0 |
-| 487 | [Rıdvan Altun](https://github.com/ridvanaltun) <sub>&#64;ridvanaltun</sub> | **191** | 186 | 1 | 0 | 0 |
-| 488 | [Athiwat](https://github.com/athivvat) <sub>&#64;athivvat</sub> | **190** | 141 | 21 | 0 | 18 |
-| 489 | [Miguel](https://github.com/miguelangelo78) <sub>&#64;miguelangelo78</sub> | **190** | 134 | 23 | 0 | 12 |
-| 490 | [p1ay2invokio](https://github.com/p1ay2invokio) <sub>&#64;p1ay2invokio</sub> | **188** | 163 | 8 | 0 | 0 |
-| 491 | [tontonton](https://github.com/ton-tonton) <sub>&#64;ton-tonton</sub> | **187** | 155 | 4 | 1 | 20 |
-| 492 | [Chanaka Karunarathne](https://github.com/kmchmk) <sub>&#64;kmchmk</sub> | **187** | 129 | 36 | 0 | 12 |
-| 493 | [Riwara](https://github.com/RiwRiwara) <sub>&#64;RiwRiwara</sub> | **186** | 170 | 3 | 0 | 0 |
-| 494 | [Thet Naing Tun](https://github.com/thetnaingtn) <sub>&#64;thetnaingtn</sub> | **186** | 108 | 24 | 0 | 7 |
+| 484 | [Thet Naing Tun](https://github.com/thetnaingtn) <sub>&#64;thetnaingtn</sub> | **193** | 116 | 25 | 0 | 7 |
+| 485 | [Ruangyot Nanchiang](https://github.com/Rayato159) <sub>&#64;Rayato159</sub> | **192** | 166 | 9 | 0 | 1 |
+| 486 | [AyeNyeinSan](https://github.com/aye-nyeinSan) <sub>&#64;aye-nyeinSan</sub> | **192** | 150 | 25 | 1 | 2 |
+| 487 | [Chakrit Likitkhajorn](https://github.com/chrisza4) <sub>&#64;chrisza4</sub> | **191** | 189 | 0 | 0 | 0 |
+| 488 | [Rıdvan Altun](https://github.com/ridvanaltun) <sub>&#64;ridvanaltun</sub> | **191** | 186 | 1 | 0 | 0 |
+| 489 | [Athiwat](https://github.com/athivvat) <sub>&#64;athivvat</sub> | **190** | 141 | 21 | 0 | 18 |
+| 490 | [Miguel](https://github.com/miguelangelo78) <sub>&#64;miguelangelo78</sub> | **190** | 134 | 23 | 0 | 12 |
+| 491 | [p1ay2invokio](https://github.com/p1ay2invokio) <sub>&#64;p1ay2invokio</sub> | **188** | 163 | 8 | 0 | 0 |
+| 492 | [tontonton](https://github.com/ton-tonton) <sub>&#64;ton-tonton</sub> | **187** | 155 | 4 | 1 | 20 |
+| 493 | [Chanaka Karunarathne](https://github.com/kmchmk) <sub>&#64;kmchmk</sub> | **187** | 129 | 36 | 0 | 12 |
+| 494 | [Riwara](https://github.com/RiwRiwara) <sub>&#64;RiwRiwara</sub> | **186** | 170 | 3 | 0 | 0 |
 | 495 | [Vladimir](https://github.com/cleverfox) <sub>&#64;cleverfox</sub> | **184** | 141 | 6 | 13 | 0 |
 | 496 | [Krit Bannachaisirisuk (Jamp)](https://github.com/zestzero) <sub>&#64;zestzero</sub> | **183** | 121 | 41 | 2 | 9 |
 | 497 | [Kitti U. &#64; Ecosoft](https://github.com/kittiu) <sub>&#64;kittiu</sub> | **182** | 119 | 25 | 3 | 26 |

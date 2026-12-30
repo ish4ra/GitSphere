@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;482k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;482k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RO.json">JSON</a>
 
 </div>
 
@@ -697,22 +697,22 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/cloudbase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudbase/windows-imaging-tools"><b>cloudbase/windows-imaging-tools</b></a><br><sub>Tools to automate the creation of a Windows image for OpenStack, supporting KVM, Hyper-V, ESXi and more.</sub></td>
-<td align="right"><b>798</b></td>
+<td align="right"><b>797</b></td>
 <td align="right">241</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/decebals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decebals/claude-code-java"><b>decebals/claude-code-java</b></a><br><sub>Reusable AI development infrastructure for Java projects, optimized for Claude Code</sub></td>
-<td align="right"><b>792</b></td>
-<td align="right">156</td>
+<td align="right"><b>793</b></td>
+<td align="right">157</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/peterbuga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterbuga/HASS-sonoff-ewelink"><b>peterbuga/HASS-sonoff-ewelink</b></a> <sub>archived</sub><br><sub>Home Assistant component to control Sonoff/eWeLink devices with original firmware</sub></td>
 <td align="right"><b>789</b></td>
-<td align="right">280</td>
+<td align="right">279</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -753,7 +753,7 @@
 | Lua | 1 | ▎ | 2.1k | #36 <a href="https://github.com/3rd/image.nvim">3rd/image.nvim</a> |
 | CMake | 1 | ▎ | 1.9k | #40 <a href="https://github.com/filipdutescu/modern-cpp-template">filipdutescu/modern-cpp-template</a> |
 | Assembly | 1 | ▎ | 936 | #83 <a href="https://github.com/icebreaker/floppybird">icebreaker/floppybird</a> |
-| Shell | 1 | ▎ | 792 | #98 <a href="https://github.com/decebals/claude-code-java">decebals/claude-code-java</a> |
+| Shell | 1 | ▎ | 793 | #98 <a href="https://github.com/decebals/claude-code-java">decebals/claude-code-java</a> |
 
 </details>
 

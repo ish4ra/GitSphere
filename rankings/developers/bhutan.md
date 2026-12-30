@@ -856,18 +856,18 @@
 | 222 | [Dechen Dema](https://github.com/Dechen04) <sub>&#64;Dechen04</sub> | **1** | 9 | <sub>Changangkha, Thimphu</sub> |
 | 223 | [JambayBHUtan](https://github.com/JambayBHUTAN) <sub>&#64;JambayBHUTAN</sub> | **1** | 9 | <sub>Bhutan</sub> |
 | 224 | [Rinzin Dorji](https://github.com/RinzinDorji) <sub>&#64;RinzinDorji</sub> | **1** | 9 | <sub>Bhutan</sub> |
-| 225 | [Bijit Regmi](https://github.com/bijitregmi) <sub>&#64;bijitregmi</sub> | **1** | 8 | <sub>Dagana, Bhutan.</sub> |
-| 226 | [Tashi Gyeltshen](https://github.com/gyeltshen-tashi) <sub>&#64;gyeltshen-tashi</sub> | **1** | 8 | <sub>Thimphu, Bhutan</sub> |
+| 225 | [Ujwal Hollica Pradhan](https://github.com/uhollica666) <sub>&#64;uhollica666</sub> | **1** | 9 | <sub>Thimphu</sub> |
+| 226 | [Bijit Regmi](https://github.com/bijitregmi) <sub>&#64;bijitregmi</sub> | **1** | 8 | <sub>Dagana, Bhutan.</sub> |
 | 227 | [Joti Rai](https://github.com/jotirai-keke) <sub>&#64;jotirai-keke</sub> | **1** | 8 | <sub>Dorkha :Samtse</sub> |
-| 228 | [Ujwal Hollica Pradhan](https://github.com/uhollica666) <sub>&#64;uhollica666</sub> | **1** | 8 | <sub>Thimphu</sub> |
-| 229 | [Chimi Tshering](https://github.com/ChimiGit) <sub>&#64;ChimiGit</sub> | **1** | 7 | <sub>Thimphu</sub> |
-| 230 | [Dorji Norbu](https://github.com/DorjiNorbu) <sub>&#64;DorjiNorbu</sub> | **1** | 7 | <sub>Thimphu, Bhutan</sub> |
-| 231 | [Chencho Tshering](https://github.com/chenchoz) <sub>&#64;chenchoz</sub> | **1** | 6 | <sub>Thimphu,Bhutan</sub> |
-| 232 | [Chimi Dorji](https://github.com/Chimi23) <sub>&#64;Chimi23</sub> | **1** | 6 | <sub>Thimphu</sub> |
-| 233 | [Khina Maya Ghalley](https://github.com/khina22) <sub>&#64;khina22</sub> | **1** | 6 | <sub>Thimphu</sub> |
-| 234 | [G.K Reddy](https://github.com/pixelbhutan) <sub>&#64;pixelbhutan</sub> | **1** | 6 | <sub>Bhutan</sub> |
-| 235 | [Deepak Bhattarai](https://github.com/deepak4-debug) <sub>&#64;deepak4-debug</sub> | **1** | 5 | <sub>Bhutan</sub> |
-| 236 | [Dorji Singye](https://github.com/dorjisingye) <sub>&#64;dorjisingye</sub> | **1** | 5 | <sub>Thimphu, Bhutan</sub> |
+| 228 | [Chimi Tshering](https://github.com/ChimiGit) <sub>&#64;ChimiGit</sub> | **1** | 7 | <sub>Thimphu</sub> |
+| 229 | [Dorji Norbu](https://github.com/DorjiNorbu) <sub>&#64;DorjiNorbu</sub> | **1** | 7 | <sub>Thimphu, Bhutan</sub> |
+| 230 | [Chencho Tshering](https://github.com/chenchoz) <sub>&#64;chenchoz</sub> | **1** | 6 | <sub>Thimphu,Bhutan</sub> |
+| 231 | [Chimi Dorji](https://github.com/Chimi23) <sub>&#64;Chimi23</sub> | **1** | 6 | <sub>Thimphu</sub> |
+| 232 | [Khina Maya Ghalley](https://github.com/khina22) <sub>&#64;khina22</sub> | **1** | 6 | <sub>Thimphu</sub> |
+| 233 | [G.K Reddy](https://github.com/pixelbhutan) <sub>&#64;pixelbhutan</sub> | **1** | 6 | <sub>Bhutan</sub> |
+| 234 | [Deepak Bhattarai](https://github.com/deepak4-debug) <sub>&#64;deepak4-debug</sub> | **1** | 5 | <sub>Bhutan</sub> |
+| 235 | [Dorji Singye](https://github.com/dorjisingye) <sub>&#64;dorjisingye</sub> | **1** | 5 | <sub>Thimphu, Bhutan</sub> |
+| 236 | [Tashi Gyeltshen](https://github.com/gyeltshen-tashi) <sub>&#64;gyeltshen-tashi</sub> | **1** | 5 | <sub>Thimphu, Bhutan</sub> |
 | 237 | [Pema Wangyel](https://github.com/pemawangyel) <sub>&#64;pemawangyel</sub> | **1** | 5 | <sub>Thimphu</sub> |
 | 238 | [Phurba](https://github.com/phur4life) <sub>&#64;phur4life</sub> | **1** | 5 | <sub>Thimphu, Bhutan</sub> |
 | 239 | [Thinley zangmo/12190090](https://github.com/Thinleyzangmo) <sub>&#64;Thinleyzangmo</sub> | **1** | 5 | <sub>Bhutan</sub> |

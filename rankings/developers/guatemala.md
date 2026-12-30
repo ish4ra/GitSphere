@@ -844,7 +844,7 @@
 | 210 | [Alexander Ramos](https://github.com/alxndrdiaz) <sub>&#64;alxndrdiaz</sub> | **23** | 14 | <sub>Guatemala</sub> |
 | 211 | [Régimen FEL SAT](https://github.com/fel-sat-gob-gt) <sub>&#64;fel-sat-gob-gt</sub> | **23** | 1 | <sub>Ciudad de Guatemala</sub> |
 | 212 | [ElrohirGT](https://github.com/ElrohirGT) <sub>&#64;ElrohirGT</sub> | **22** | 171 | <sub>Guatemala</sub> |
-| 213 | [Josue Marroquin](https://github.com/josuemj) <sub>&#64;josuemj</sub> | **22** | 99 | <sub>Guatemala</sub> |
+| 213 | [Josue Marroquin](https://github.com/josuemj) <sub>&#64;josuemj</sub> | **22** | 98 | <sub>Guatemala</sub> |
 | 214 | [Sara Zavala](https://github.com/saritazavala) <sub>&#64;saritazavala</sub> | **22** | 83 | <sub>Guatemala</sub> |
 | 215 | [Emilio Solano Orozco](https://github.com/emiliosolanoo21) <sub>&#64;emiliosolanoo21</sub> | **22** | 52 | <sub>Guatemala</sub> |
 | 216 | [William Corado](https://github.com/coradowilly) <sub>&#64;coradowilly</sub> | **22** | 14 | <sub>Guatemala</sub> |
@@ -1347,8 +1347,8 @@
 | 697 | [Diego Andres](https://github.com/D4VA) <sub>&#64;D4VA</sub> | **9** | 35 | <sub>Guatemala</sub> |
 | 698 | [Julio Gonzalez Rios](https://github.com/jrgonzalezrios) <sub>&#64;jrgonzalezrios</sub> | **9** | 35 | <sub>Guatemala</sub> |
 | 699 | [Julio E. Fajardo](https://github.com/julioefajardo) <sub>&#64;julioefajardo</sub> | **9** | 34 | <sub>Guatemala City</sub> |
-| 700 | [Jose Carlos Bautista Mazariegos](https://github.com/josecbm) <sub>&#64;josecbm</sub> | **9** | 32 | <sub>Guatemala</sub> |
-| 701 | [Oscar Morales](https://github.com/oskcarsv) <sub>&#64;oskcarsv</sub> | **9** | 32 | <sub>Guatemala City</sub> |
+| 700 | [Oscar Morales](https://github.com/oskcarsv) <sub>&#64;oskcarsv</sub> | **9** | 33 | <sub>Guatemala City</sub> |
+| 701 | [Jose Carlos Bautista Mazariegos](https://github.com/josecbm) <sub>&#64;josecbm</sub> | **9** | 32 | <sub>Guatemala</sub> |
 | 702 | [André. R](https://github.com/AndreRD1026) <sub>&#64;AndreRD1026</sub> | **9** | 31 | <sub>Guatemala</sub> |
 | 703 | [Samuel Atz](https://github.com/atzsamuel) <sub>&#64;atzsamuel</sub> | **9** | 31 | <sub>Guatemala City</sub> |
 | 704 | [Erick Mejia](https://github.com/erickm13) <sub>&#64;erickm13</sub> | **9** | 31 | <sub>Guatemala</sub> |
@@ -1410,7 +1410,7 @@
 | 752 | [Ing. Fernando José Garavito Ovando](https://github.com/Jos260400) <sub>&#64;Jos260400</sub> | **8** | 134 | <sub>Guatemala, Guatemala</sub> |
 | 753 | [Ángel Castellanos](https://github.com/angelcast2002) <sub>&#64;angelcast2002</sub> | **8** | 127 | <sub>Guatemala</sub> |
 | 754 | [Victor Macario](https://github.com/Re-21-12) <sub>&#64;Re-21-12</sub> | **8** | 119 | <sub>Guatemala</sub> |
-| 755 | [Oscar León](https://github.com/oscarleonapp) <sub>&#64;oscarleonapp</sub> | **8** | 99 | <sub>Guatemala</sub> |
+| 755 | [Oscar León](https://github.com/oscarleonapp) <sub>&#64;oscarleonapp</sub> | **8** | 100 | <sub>Guatemala</sub> |
 | 756 | [Javier Salazar](https://github.com/zombiewafle) <sub>&#64;zombiewafle</sub> | **8** | 91 | <sub>Guatemala</sub> |
 | 757 | [Diego Mendez](https://github.com/oobie92) <sub>&#64;oobie92</sub> | **8** | 89 | <sub>Guatemala City</sub> |
 | 758 | [David](https://github.com/DavidStrada) <sub>&#64;DavidStrada</sub> | **8** | 85 | <sub>Guatemala, C.A.</sub> |

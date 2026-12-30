@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;391 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;392 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
 
 </div>
 
@@ -45,17 +45,17 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/codeferrel"><img src="https://avatars.githubusercontent.com/u/206855415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeferrel"><b>Noe Ferreira</b></a><br><sub>&#64;codeferrel</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">5</td>
+<td><sub>Timor-Leste</sub></td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/ajitonelsonn"><img src="https://avatars.githubusercontent.com/u/24355938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajitonelsonn"><b>Ajito Nelson</b></a><br><sub>&#64;ajitonelsonn</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">52</td>
 <td><sub>Timor Leste</sub></td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/codeferrel"><img src="https://avatars.githubusercontent.com/u/206855415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeferrel"><b>Noe Ferreira</b></a><br><sub>&#64;codeferrel</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">4</td>
-<td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>

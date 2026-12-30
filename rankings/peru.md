@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/godofredoninja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godofredoninja/simply"><b>godofredoninja/simply</b></a><br><sub>Theme for Ghost inspired on Medium</sub></td>
-<td align="right"><b>704</b></td>
+<td align="right"><b>703</b></td>
 <td align="right">200</td>
 <td>Handlebars</td>
 </tr>

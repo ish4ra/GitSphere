@@ -396,8 +396,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/stefanpejcic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanpejcic/OpenPanel"><b>stefanpejcic/OpenPanel</b></a><br><sub>Open source web hosting control panel built around containers ✌️</sub></td>
-<td align="right"><b>807</b></td>
-<td align="right">122</td>
+<td align="right"><b>810</b></td>
+<td align="right">123</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -438,14 +438,14 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/ognjengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ognjengt/founder-skills"><b>ognjengt/founder-skills</b></a><br><sub>Claude skills for founders</sub></td>
-<td align="right"><b>741</b></td>
+<td align="right"><b>742</b></td>
 <td align="right">109</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/svlada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svlada/springboot-security-jwt"><b>svlada/springboot-security-jwt</b></a><br><sub>Token-based authentication using Spring Boot and JWT.</sub></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>740</b></td>
 <td align="right">357</td>
 <td>Java</td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/sevdokimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sevdokimov/log-viewer"><b>sevdokimov/log-viewer</b></a><br><sub>Web UI for viewing logs</sub></td>
-<td align="right"><b>704</b></td>
+<td align="right"><b>705</b></td>
 <td align="right">139</td>
 <td>Java</td>
 </tr>

@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/njbrown.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njbrown/texturelab"><b>njbrown/texturelab</b></a><br><sub>Free, Cross-Platform, GPU-Accelerated Procedural Texture Generator</sub></td>
-<td align="right"><b>823</b></td>
+<td align="right"><b>824</b></td>
 <td align="right">48</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/stefanocudini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanocudini/leaflet-search"><b>stefanocudini/leaflet-search</b></a><br><sub>Search stuff in a Leaflet map</sub></td>
-<td align="right"><b>815</b></td>
+<td align="right"><b>816</b></td>
 <td align="right">334</td>
 <td>JavaScript</td>
 </tr>

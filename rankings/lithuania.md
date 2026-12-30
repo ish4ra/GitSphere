@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/UnityGaussianSplatting"><b>aras-p/UnityGaussianSplatting</b></a><br><sub>Gaussian Splatting visualization for Unity</sub></td>
-<td align="right"><b>3,495</b></td>
+<td align="right"><b>3,498</b></td>
 <td align="right">489</td>
 <td>C#</td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/rokups.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokups/ImNodes"><b>rokups/ImNodes</b></a><br><sub>Node graph implementation for Dear ImGui. Used in https://github.com/rokups/rbfx</sub></td>
-<td align="right"><b>749</b></td>
+<td align="right"><b>750</b></td>
 <td align="right">59</td>
 <td>C++</td>
 </tr>

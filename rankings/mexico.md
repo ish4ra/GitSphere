@@ -333,21 +333,21 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/okhosting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okhosting/awesome-cyber-security"><b>okhosting/awesome-cyber-security</b></a><br><sub>A curated list of cyber security resources and tools.</sub></td>
-<td align="right"><b>826</b></td>
-<td align="right">199</td>
+<td align="right"><b>828</b></td>
+<td align="right">208</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/obie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obie/claude-on-rails"><b>obie/claude-on-rails</b></a><br><sub>A development framework for Ruby on Rails developers using Claude Code, inspired by SuperClaude</sub></td>
-<td align="right"><b>819</b></td>
+<td align="right"><b>820</b></td>
 <td align="right">46</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/firefox-sweet-theme"><b>EliverLara/firefox-sweet-theme</b></a><br><sub>:candy: A dark and modern theme for firefox with vibrant colors</sub></td>
-<td align="right"><b>819</b></td>
+<td align="right"><b>820</b></td>
 <td align="right">39</td>
 <td>CSS</td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/ableev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ableev/Zabbix-in-Telegram"><b>ableev/Zabbix-in-Telegram</b></a><br><sub>Zabbix Notifications with graphs in Telegram</sub></td>
 <td align="right"><b>815</b></td>
-<td align="right">236</td>
+<td align="right">235</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -368,14 +368,14 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/foobar404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foobar404/wave.js"><b>foobar404/wave.js</b></a><br><sub>Audio visualizer library for javascript. Create dynamic animations that react to an audio file or audio stream.</sub></td>
-<td align="right"><b>740</b></td>
+<td align="right"><b>741</b></td>
 <td align="right">100</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/gbrayhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gbrayhan/microservices-go"><b>gbrayhan/microservices-go</b></a><br><sub>Golang Microservice Boilerplate using PSQL, Docker and Cucumber, API REST. Gin Go and GORM with pagination and implemen…</sub></td>
-<td align="right"><b>704</b></td>
+<td align="right"><b>703</b></td>
 <td align="right">83</td>
 <td>Go</td>
 </tr>
@@ -752,7 +752,7 @@
 | PHP | 2 | █▎ | 1.3k | #52 <a href="https://github.com/marcosrivasr/Curso-PHP-MySQL">marcosrivasr/Curso-PHP-MySQL</a> |
 | SCSS | 1 | ▋ | 1.3k | #22 <a href="https://github.com/eddiesigner/liebling">eddiesigner/liebling</a> |
 | Swift | 1 | ▋ | 1.1k | #28 <a href="https://github.com/ronaldo-avalos/Maya">ronaldo-avalos/Maya</a> |
-| Go | 1 | ▋ | 704 | #51 <a href="https://github.com/gbrayhan/microservices-go">gbrayhan/microservices-go</a> |
+| Go | 1 | ▋ | 703 | #51 <a href="https://github.com/gbrayhan/microservices-go">gbrayhan/microservices-go</a> |
 | Dart | 1 | ▋ | 674 | #54 <a href="https://github.com/andresaraujo/timeago.dart">andresaraujo/timeago.dart</a> |
 | C | 1 | ▋ | 574 | #69 <a href="https://github.com/samboy/MaraDNS">samboy/MaraDNS</a> |
 | Makefile | 1 | ▋ | 571 | #71 <a href="https://github.com/gamaral/rpi-buildroot">gamaral/rpi-buildroot</a> |

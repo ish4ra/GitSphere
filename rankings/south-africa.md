@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/ubikron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ubikron/Awesome-AI-OSINT"><b>ubikron/Awesome-AI-OSINT</b></a><br><sub>A list of articles, videos, and tools related to the use of AI for OSINT.</sub></td>
-<td align="right"><b>824</b></td>
-<td align="right">142</td>
+<td align="right"><b>827</b></td>
+<td align="right">150</td>
 <td>—</td>
 </tr>
 <tr>
@@ -269,30 +269,30 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/smarzban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smarzban/file-viewer"><b>smarzban/file-viewer</b></a><br><sub>A git-aware, read-only file viewer for Rex and herdr. Mouse friendly, keyboard-driven TUI: tree + content pane with dif…</sub></td>
+<td align="right"><b>767</b></td>
+<td align="right">68</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/laurenwaller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laurenwaller/cssco"><b>laurenwaller/cssco</b></a><br><sub>Photographic filters made with CSS, inspired by VSCO and CSSgram</sub></td>
 <td align="right"><b>760</b></td>
 <td align="right">29</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/ckurtm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckurtm/FabButton"><b>ckurtm/FabButton</b></a> <sub>archived</sub><br><sub>Android Floating ActionButton with a progress indicator ring</sub></td>
-<td align="right"><b>755</b></td>
+<td align="right"><b>756</b></td>
 <td align="right">148</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/mvniekerk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvniekerk/tokio-cron-scheduler"><b>mvniekerk/tokio-cron-scheduler</b></a><br><sub>Schedule tasks on Tokio using cron-like annotation</sub></td>
 <td align="right"><b>748</b></td>
 <td align="right">84</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/smarzban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smarzban/file-viewer"><b>smarzban/file-viewer</b></a><br><sub>A git-aware, read-only file viewer for Rex and herdr. Mouse friendly, keyboard-driven TUI: tree + content pane with dif…</sub></td>
-<td align="right"><b>748</b></td>
-<td align="right">68</td>
 <td>Rust</td>
 </tr>
 <tr>

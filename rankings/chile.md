@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;68k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;69k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CL.json">JSON</a>
 
 </div>
 
@@ -214,30 +214,30 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/jsgrrchg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsgrrchg/NeverWrite"><b>jsgrrchg/NeverWrite</b></a><br><sub>Your ultimate agentic markdown workspace</sub></td>
-<td align="right"><b>818</b></td>
+<td align="right"><b>819</b></td>
 <td align="right">76</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/darkxex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkxex/ProsperoStore"><b>darkxex/ProsperoStore</b></a><br><sub>Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B</sub></td>
+<td align="right"><b>784</b></td>
+<td align="right">42</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/platanus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platanus/activeadmin_addons"><b>platanus/activeadmin&#95;addons</b></a><br><sub>Extends ActiveAdmin to enable a set of great optional UX improving add-ons</sub></td>
-<td align="right"><b>777</b></td>
+<td align="right"><b>778</b></td>
 <td align="right">287</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/jbkunst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbkunst/highcharter"><b>jbkunst/highcharter</b></a><br><sub>R wrapper for highcharts</sub></td>
 <td align="right"><b>742</b></td>
 <td align="right">156</td>
 <td>R</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/darkxex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkxex/ProsperoStore"><b>darkxex/ProsperoStore</b></a><br><sub>Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B</sub></td>
-<td align="right"><b>731</b></td>
-<td align="right">38</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/RRUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RRUZ/delphi-ide-theme-editor"><b>RRUZ/delphi-ide-theme-editor</b></a><br><sub>Custom color highlighting for Object Pascal IDE&#39;s</sub></td>
+<td align="right"><b>700</b></td>
+<td align="right">91</td>
+<td>Pascal</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/CuarzoSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CuarzoSoftware/Louvre"><b>CuarzoSoftware/Louvre</b></a><br><sub>C++ library for building Wayland compositors.</sub></td>
 <td align="right"><b>700</b></td>
 <td align="right">29</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/RRUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RRUZ/delphi-ide-theme-editor"><b>RRUZ/delphi-ide-theme-editor</b></a><br><sub>Custom color highlighting for Object Pascal IDE&#39;s</sub></td>
-<td align="right"><b>699</b></td>
-<td align="right">91</td>
-<td>Pascal</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -737,7 +737,7 @@
 | TypeScript | 12 | ███████▍ | 11k | #1 <a href="https://github.com/chaskiq/chaskiq">chaskiq/chaskiq</a> |
 | PHP | 10 | ██████▏ | 6.6k | #4 <a href="https://github.com/nicolaslopezj/searchable">nicolaslopezj/searchable</a> |
 | No language detected | 8 | ████▉ | 8.9k | #2 <a href="https://github.com/agucova/awesome-esp">agucova/awesome-esp</a> |
-| C++ | 7 | ████▎ | 4.2k | #17 <a href="https://github.com/ColdGrub1384/Pyto">ColdGrub1384/Pyto</a> |
+| C++ | 7 | ████▎ | 4.3k | #17 <a href="https://github.com/ColdGrub1384/Pyto">ColdGrub1384/Pyto</a> |
 | Go | 4 | ██▌ | 2.5k | #18 <a href="https://github.com/eliukblau/pixterm">eliukblau/pixterm</a> |
 | Jupyter Notebook | 4 | ██▌ | 1.7k | #27 <a href="https://github.com/hollowstrawberry/kohya-colab">hollowstrawberry/kohya-colab</a> |
 | Swift | 3 | █▉ | 2.9k | #6 <a href="https://github.com/Lord-Kamina/SwiftDefaultApps">Lord-Kamina/SwiftDefaultApps</a> |
@@ -745,11 +745,11 @@
 | Objective-C | 3 | █▉ | 2.0k | #21 <a href="https://github.com/matmartinez/MMNumberKeyboard">matmartinez/MMNumberKeyboard</a> |
 | C | 3 | █▉ | 949 | #67 <a href="https://github.com/jakeajames/rootlessJB3">jakeajames/rootlessJB3</a> |
 | Java | 2 | █▎ | 1.2k | #25 <a href="https://github.com/asystat/Final-Android-Resizer">asystat/Final-Android-Resizer</a> |
-| Pascal | 2 | █▎ | 1.1k | #35 <a href="https://github.com/RRUZ/delphi-ide-theme-editor">RRUZ/delphi-ide-theme-editor</a> |
+| Pascal | 2 | █▎ | 1.1k | #34 <a href="https://github.com/RRUZ/delphi-ide-theme-editor">RRUZ/delphi-ide-theme-editor</a> |
 | Rust | 2 | █▎ | 785 | #56 <a href="https://github.com/aochagavia/rocket_wasm">aochagavia/rocket&#95;wasm</a> |
 | HTML | 2 | █▎ | 621 | #69 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
 | GDScript | 1 | ▋ | 993 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
-| R | 1 | ▋ | 742 | #30 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |
+| R | 1 | ▋ | 742 | #31 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |
 | PowerShell | 1 | ▋ | 586 | #42 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
 | CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
 | Lua | 1 | ▋ | 353 | #70 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |

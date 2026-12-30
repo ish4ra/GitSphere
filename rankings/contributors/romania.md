@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/alexfikl"><img src="https://avatars.githubusercontent.com/u/777240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexfikl"><b>Alex Fikl</b></a><br><sub>&#64;alexfikl · 38 followers</sub></td>
+<td align="right"><b>4,175</b></td>
+<td align="right">3,744</td>
+<td align="right">273</td>
+<td align="right">71</td>
+<td align="right">68</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/SirDarcanos"><img src="https://avatars.githubusercontent.com/u/4429413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SirDarcanos"><b>Nicola Mustone</b></a><br><sub>&#64;SirDarcanos · 98 followers</sub></td>
 <td align="right"><b>4,160</b></td>
 <td align="right">3,151</td>
@@ -277,7 +286,7 @@
 <td align="right">422</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/tibtof"><img src="https://avatars.githubusercontent.com/u/6090010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tibtof"><b>Tiberiu Tofan</b></a><br><sub>&#64;tibtof · 23 followers</sub></td>
 <td align="right"><b>4,137</b></td>
 <td align="right">1,516</td>
@@ -286,7 +295,7 @@
 <td align="right">1,159</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/cristicretu"><img src="https://avatars.githubusercontent.com/u/45521157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristicretu"><b>Cristian Crețu</b></a><br><sub>&#64;cristicretu · 291 followers</sub></td>
 <td align="right"><b>4,107</b></td>
 <td align="right">2,277</td>
@@ -295,22 +304,13 @@
 <td align="right">73</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/coccor"><img src="https://avatars.githubusercontent.com/u/1729922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coccor"><b>Cocioaba Cornel</b></a><br><sub>&#64;coccor · 13 followers</sub></td>
 <td align="right"><b>4,085</b></td>
 <td align="right">3,199</td>
 <td align="right">743</td>
 <td align="right">0</td>
 <td align="right">133</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/alexfikl"><img src="https://avatars.githubusercontent.com/u/777240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexfikl"><b>Alex Fikl</b></a><br><sub>&#64;alexfikl · 38 followers</sub></td>
-<td align="right"><b>4,053</b></td>
-<td align="right">3,628</td>
-<td align="right">266</td>
-<td align="right">74</td>
-<td align="right">65</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -494,21 +494,21 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/SebastianM-C"><img src="https://avatars.githubusercontent.com/u/31181429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebastianM-C"><b>Sebastian Micluța-Câmpeanu</b></a><br><sub>&#64;SebastianM-C · 66 followers</sub></td>
+<td align="right"><b>2,450</b></td>
+<td align="right">1,532</td>
+<td align="right">645</td>
+<td align="right">41</td>
+<td align="right">201</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/bogdanripa"><img src="https://avatars.githubusercontent.com/u/1695752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bogdanripa"><b>Bogdan Ripa</b></a><br><sub>&#64;bogdanripa · 42 followers</sub></td>
 <td align="right"><b>2,387</b></td>
 <td align="right">1,723</td>
 <td align="right">612</td>
 <td align="right">0</td>
 <td align="right">18</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/SebastianM-C"><img src="https://avatars.githubusercontent.com/u/31181429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebastianM-C"><b>Sebastian Micluța-Câmpeanu</b></a><br><sub>&#64;SebastianM-C · 66 followers</sub></td>
-<td align="right"><b>2,335</b></td>
-<td align="right">1,460</td>
-<td align="right">605</td>
-<td align="right">42</td>
-<td align="right">196</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -1038,7 +1038,7 @@
 | 202 | [Claudia Ifrim](https://github.com/claudiaifrim) <sub>&#64;claudiaifrim</sub> | **582** | 351 | 91 | 139 | 0 |
 | 203 | [Florian Chiș](https://github.com/Fl0r14n) <sub>&#64;Fl0r14n</sub> | **581** | 567 | 8 | 0 | 2 |
 | 204 | [Florian Stăncioiu](https://github.com/florianstancioiu) <sub>&#64;florianstancioiu</sub> | **579** | 567 | 2 | 0 | 0 |
-| 205 | [Robert Beres](https://github.com/Robert076) <sub>&#64;Robert076</sub> | **573** | 547 | 6 | 7 | 7 |
+| 205 | [Robert Beres](https://github.com/Robert076) <sub>&#64;Robert076</sub> | **573** | 549 | 6 | 5 | 7 |
 | 206 | [Ionut-Cristian Florescu](https://github.com/icflorescu) <sub>&#64;icflorescu</sub> | **572** | 480 | 76 | 3 | 6 |
 | 207 | [Mihai Cvasnievschi](https://github.com/ro-ai-labs) <sub>&#64;ro-ai-labs</sub> | **559** | 518 | 12 | 0 | 0 |
 | 208 | [Mihai Gătejescu](https://github.com/odCat) <sub>&#64;odCat</sub> | **558** | 549 | 2 | 0 | 1 |
@@ -1150,7 +1150,7 @@
 | 306 | [Oleksii Pavlov](https://github.com/Alekseypavlov14) <sub>&#64;Alekseypavlov14</sub> | **313** | 308 | 0 | 0 | 0 |
 | 307 | [Mircea-Tiberiu Matei](https://github.com/matei-tm) <sub>&#64;matei-tm</sub> | **313** | 307 | 3 | 0 | 0 |
 | 308 | [Andrei Gatej](https://github.com/Andrei0872) <sub>&#64;Andrei0872</sub> | **309** | 273 | 13 | 0 | 19 |
-| 309 | [Bogdan Solga](https://github.com/bogdansolga) <sub>&#64;bogdansolga</sub> | **308** | 272 | 7 | 0 | 16 |
+| 309 | [Bogdan Solga](https://github.com/bogdansolga) <sub>&#64;bogdansolga</sub> | **307** | 271 | 7 | 0 | 16 |
 | 310 | [Bogdan Oancea](https://github.com/bogdanoancea) <sub>&#64;bogdanoancea</sub> | **306** | 278 | 13 | 0 | 2 |
 | 311 | [Emanuel Rusu](https://github.com/Emanuel181) <sub>&#64;Emanuel181</sub> | **306** | 261 | 40 | 1 | 0 |
 | 312 | [Iorga Sebastian George](https://github.com/IAMSebyi) <sub>&#64;IAMSebyi</sub> | **305** | 177 | 89 | 0 | 26 |
@@ -1873,7 +1873,7 @@
 | 🥉 | [Laurentiu Ciobanu](https://github.com/laurci) <sub>&#64;laurci</sub> | **2,718** | #7 |
 | 4 | [Andrei Mihai Visalon](https://github.com/Prekzursil) <sub>&#64;Prekzursil</sub> | **1,962** | #20 |
 | 5 | [George Dumitrescu](https://github.com/geodro) <sub>&#64;geodro</sub> | **1,901** | #13 |
-| 6 | [Cristian Crețu](https://github.com/cristicretu) <sub>&#64;cristicretu</sub> | **1,612** | #30 |
+| 6 | [Cristian Crețu](https://github.com/cristicretu) <sub>&#64;cristicretu</sub> | **1,612** | #31 |
 | 7 | [Vlad Durdeu](https://github.com/DurdeuVlad) <sub>&#64;DurdeuVlad</sub> | **1,459** | #15 |
 | 8 | [Andrei Toma](https://github.com/homepods) <sub>&#64;homepods</sub> | **1,403** | #8 |
 | 9 | [Ionuț-Raul Bujor](https://github.com/b-ionut-r) <sub>&#64;b-ionut-r</sub> | **1,344** | #47 |
@@ -1895,7 +1895,7 @@
 | 7 | [Razvan Deaconescu](https://github.com/razvand) <sub>&#64;razvand</sub> | **427** | #177 |
 | 8 | [Vlad Frangu](https://github.com/vladfrangu) <sub>&#64;vladfrangu</sub> | **409** | #172 |
 | 9 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **345** | #12 |
-| 10 | [Tiberiu Tofan](https://github.com/tibtof) <sub>&#64;tibtof</sub> | **345** | #29 |
+| 10 | [Tiberiu Tofan](https://github.com/tibtof) <sub>&#64;tibtof</sub> | **345** | #30 |
 
 </details>
 
@@ -1908,7 +1908,7 @@
 | 🥈 | [Boga Sebastian Nicolae](https://github.com/sebiboga) <sub>&#64;sebiboga</sub> | **1,240** | #23 |
 | 🥉 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **1,204** | #12 |
 | 4 | [Vlad Durdeu](https://github.com/DurdeuVlad) <sub>&#64;DurdeuVlad</sub> | **1,175** | #15 |
-| 5 | [Tiberiu Tofan](https://github.com/tibtof) <sub>&#64;tibtof</sub> | **1,159** | #29 |
+| 5 | [Tiberiu Tofan](https://github.com/tibtof) <sub>&#64;tibtof</sub> | **1,159** | #30 |
 | 6 | [George Dumitrescu](https://github.com/geodro) <sub>&#64;geodro</sub> | **837** | #13 |
 | 7 | [Vlad Iovanov](https://github.com/viovanov) <sub>&#64;viovanov</sub> | **674** | #118 |
 | 8 | [Dorin Hongu](https://github.com/dhongu) <sub>&#64;dhongu</sub> | **556** | #10 |

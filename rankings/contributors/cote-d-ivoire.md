@@ -1011,10 +1011,10 @@
 | 175 | [Angy NewDev!](https://github.com/angyDev01) <sub>&#64;angyDev01</sub> | **158** | 150 | 0 | 0 | 0 |
 | 176 | [Julius Kouame](https://github.com/jularis) <sub>&#64;jularis</sub> | **157** | 152 | 0 | 0 | 0 |
 | 177 | [Oumar Dia](https://github.com/diaoumardia2001-beep) <sub>&#64;diaoumardia2001-beep</sub> | **156** | 145 | 1 | 0 | 0 |
-| 178 | [ALLNTIC](https://github.com/all-ntic) <sub>&#64;all-ntic</sub> | **155** | 152 | 3 | 0 | 0 |
-| 179 | [Aka Konin](https://github.com/konin84) <sub>&#64;konin84</sub> | **155** | 150 | 0 | 0 | 0 |
-| 180 | [Guei tredy yannick morel](https://github.com/morelyannick) <sub>&#64;morelyannick</sub> | **153** | 98 | 21 | 13 | 13 |
-| 181 | [Dolaimin Yaya KONE](https://github.com/kdoya2025) <sub>&#64;kdoya2025</sub> | **152** | 118 | 0 | 0 | 0 |
+| 178 | [Dolaimin Yaya KONE](https://github.com/kdoya2025) <sub>&#64;kdoya2025</sub> | **156** | 121 | 0 | 0 | 0 |
+| 179 | [ALLNTIC](https://github.com/all-ntic) <sub>&#64;all-ntic</sub> | **155** | 152 | 3 | 0 | 0 |
+| 180 | [Aka Konin](https://github.com/konin84) <sub>&#64;konin84</sub> | **155** | 150 | 0 | 0 | 0 |
+| 181 | [Guei tredy yannick morel](https://github.com/morelyannick) <sub>&#64;morelyannick</sub> | **153** | 98 | 21 | 13 | 13 |
 | 182 | [HenriTiny](https://github.com/HenriTiny) <sub>&#64;HenriTiny</sub> | **151** | 92 | 4 | 0 | 0 |
 | 183 | [YEO Tcheregnimin Daniel](https://github.com/yeo18) <sub>&#64;yeo18</sub> | **149** | 138 | 0 | 0 | 0 |
 | 184 | [Stéphane Konan](https://github.com/stephanekonan) <sub>&#64;stephanekonan</sub> | **148** | 120 | 21 | 0 | 0 |
@@ -1895,7 +1895,7 @@
 | 7 | [Jean Luc Houedanou](https://github.com/jhouedanou) <sub>&#64;jhouedanou</sub> | **21** | #2 |
 | 8 | [Roch](https://github.com/RochArmel) <sub>&#64;RochArmel</sub> | **15** | #293 |
 | 9 | [Abdoul Aziz](https://github.com/Tz-dev0) <sub>&#64;Tz-dev0</sub> | **13** | #140 |
-| 10 | [Guei tredy yannick morel](https://github.com/morelyannick) <sub>&#64;morelyannick</sub> | **13** | #180 |
+| 10 | [Guei tredy yannick morel](https://github.com/morelyannick) <sub>&#64;morelyannick</sub> | **13** | #181 |
 
 </details>
 

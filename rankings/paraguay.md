@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/pwh-pwh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwh-pwh/aiwechat-vercel"><b>pwh-pwh/aiwechat-vercel</b></a><br><sub>使用vercel的functions，将ai功能加入微信公众号</sub></td>
-<td align="right"><b>800</b></td>
-<td align="right">431</td>
+<td align="right"><b>799</b></td>
+<td align="right">432</td>
 <td>Go</td>
 </tr>
 <tr>

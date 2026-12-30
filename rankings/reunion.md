@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/PhilDL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilDL/ts-ghost"><b>PhilDL/ts-ghost</b></a><br><sub>A collection of TypeScript packages and tools to interact with a ghost blog. Type-safe 🦾 Ghost Content API client and…</sub></td>
 <td align="right"><b>59</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>

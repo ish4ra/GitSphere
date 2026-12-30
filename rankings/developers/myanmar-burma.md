@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinKhantNaung"><b>Min Khant Naung</b></a><br><sub>&#64;MinKhantNaung</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">50</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -1319,8 +1319,8 @@
 | 669 | [wai yan win htain](https://github.com/waiyanwinhtain) <sub>&#64;waiyanwinhtain</sub> | **11** | 20 | <sub>Yangon</sub> |
 | 670 | [Thura Moe Myint](https://github.com/mgthuramoemyint) <sub>&#64;mgthuramoemyint</sub> | **11** | 19 | <sub>Myanmar</sub> |
 | 671 | [Mr.Nyan Linn Htet](https://github.com/mrnyanlinnhtet) <sub>&#64;mrnyanlinnhtet</sub> | **11** | 19 | <sub>Yangon, Myanmar</sub> |
-| 672 | [Ye Kyaw Aung](https://github.com/yekyawaung91) <sub>&#64;yekyawaung91</sub> | **11** | 18 | <sub>Yangon , Myanmar</sub> |
-| 673 | [Aung Ko Oo](https://github.com/aungk000) <sub>&#64;aungk000</sub> | **11** | 17 | <sub>Myanmar</sub> |
+| 672 | [Aung Ko Oo](https://github.com/aungk000) <sub>&#64;aungk000</sub> | **11** | 18 | <sub>Myanmar</sub> |
+| 673 | [Ye Kyaw Aung](https://github.com/yekyawaung91) <sub>&#64;yekyawaung91</sub> | **11** | 18 | <sub>Yangon , Myanmar</sub> |
 | 674 | [Hpone Tauk Nyi](https://github.com/HoDoR54) <sub>&#64;HoDoR54</sub> | **11** | 17 | <sub>Yangon, Myanmar</sub> |
 | 675 | [Thida &#64; Business Centric Network](https://github.com/thida-bcn) <sub>&#64;thida-bcn</sub> | **11** | 17 | <sub>Yangon</sub> |
 | 676 | [Aung Myat Htut](https://github.com/AungMyatHtut-Developer) <sub>&#64;AungMyatHtut-Developer</sub> | **11** | 16 | <sub>Yangon</sub> |

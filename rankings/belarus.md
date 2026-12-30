@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/jackson-storm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackson-storm/DynamicNotch"><b>jackson-storm/DynamicNotch</b></a><br><sub>The native Dynamic Island and notch experience for macOS.</sub></td>
+<td align="right"><b>757</b></td>
+<td align="right">73</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/gojuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gojuno/minimock"><b>gojuno/minimock</b></a><br><sub>Powerful mock generation tool for Go programming language</sub></td>
 <td align="right"><b>753</b></td>
 <td align="right">49</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/jackson-storm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackson-storm/DynamicNotch"><b>jackson-storm/DynamicNotch</b></a><br><sub>The native Dynamic Island and notch experience for macOS.</sub></td>
-<td align="right"><b>752</b></td>
-<td align="right">71</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/compottie"><b>alexzhirkevich/compottie</b></a><br><sub>Compose Multiplatform library for rendering Lottie animations with a custom pure Kotlin renderer</sub></td>
+<td><img src="https://github.com/Bayselonarrend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayselonarrend/OpenIntegrations"><b>Bayselonarrend/OpenIntegrations</b></a><br><sub>Набор инструментов интеграции с популярными сервисами и технологиями для 1С:Предприятие, OneScript и CLI+MCP (Telegram,…</sub></td>
 <td align="right"><b>706</b></td>
-<td align="right">27</td>
-<td>Kotlin</td>
+<td align="right">85</td>
+<td>1C Enterprise</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/Bayselonarrend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayselonarrend/OpenIntegrations"><b>Bayselonarrend/OpenIntegrations</b></a><br><sub>Набор инструментов интеграции с популярными сервисами и технологиями для 1С:Предприятие, OneScript и CLI+MCP (Telegram,…</sub></td>
-<td align="right"><b>705</b></td>
-<td align="right">85</td>
-<td>1C Enterprise</td>
+<td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/compottie"><b>alexzhirkevich/compottie</b></a><br><sub>Compose Multiplatform library for rendering Lottie animations with a custom pure Kotlin renderer</sub></td>
+<td align="right"><b>706</b></td>
+<td align="right">28</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -748,7 +748,7 @@
 | HTML | 3 | ██ | 598 | #52 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
 | Scala | 2 | █▍ | 879 | #25 <a href="https://github.com/oleg-py/better-monadic-for">oleg-py/better-monadic-for</a> |
 | Vue | 1 | ▋ | 2.3k | #9 <a href="https://github.com/staniel359/muffon">staniel359/muffon</a> |
-| 1C Enterprise | 1 | ▋ | 705 | #27 <a href="https://github.com/Bayselonarrend/OpenIntegrations">Bayselonarrend/OpenIntegrations</a> |
+| 1C Enterprise | 1 | ▋ | 706 | #26 <a href="https://github.com/Bayselonarrend/OpenIntegrations">Bayselonarrend/OpenIntegrations</a> |
 | Vim Script | 1 | ▋ | 352 | #44 <a href="https://github.com/eugen0329/vim-esearch">eugen0329/vim-esearch</a> |
 | Assembly | 1 | ▋ | 329 | #46 <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly">cyneprepou4uk/NES-Games-Disassembly</a> |
 | Erlang | 1 | ▋ | 329 | #45 <a href="https://github.com/yzh44yzh/practical_erlang">yzh44yzh/practical&#95;erlang</a> |

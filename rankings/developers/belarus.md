@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb</sub></td>
-<td align="right"><b>29,040</b></td>
+<td align="right"><b>29,055</b></td>
 <td align="right">43</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/abirul3881"><img src="https://avatars.githubusercontent.com/u/105318354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abirul3881"><b>Andrei Birul</b></a><br><sub>&#64;abirul3881</sub></td>
-<td align="right"><b>392</b></td>
+<td align="right"><b>391</b></td>
 <td align="right">22</td>
 <td><sub>Mozyr,Belarus</sub></td>
 </tr>
@@ -1026,7 +1026,7 @@
 | 384 | [Pavel Sakun](https://github.com/pavel-sakun) <sub>&#64;pavel-sakun</sub> | **18** | 1 | <sub>Laniakea Galactic Supercluster,…</sub> |
 | 385 | [Maksim Shchamialeu](https://github.com/MaximPshonka) <sub>&#64;MaximPshonka</sub> | **18** | 0 | <sub>Minsk, Belarus</sub> |
 | 386 | [Valerii Kuzivanov](https://github.com/Valeronlol) <sub>&#64;Valeronlol</sub> | **17** | 71 | <sub>Minsk, Belarus</sub> |
-| 387 | [Vitaly V. Chuyakov](https://github.com/tcse) <sub>&#64;tcse</sub> | **17** | 62 | <sub>Russian/SPb - Belarus/Mstislavl</sub> |
+| 387 | [Vitaly V. Chuyakov](https://github.com/tcse) <sub>&#64;tcse</sub> | **17** | 63 | <sub>Russian/SPb - Belarus/Mstislavl</sub> |
 | 388 | [valodzka](https://github.com/valodzka) <sub>&#64;valodzka</sub> | **17** | 60 | <sub>Minsk,Belarus</sub> |
 | 389 | [Alexey](https://github.com/FyodorovAleksej) <sub>&#64;FyodorovAleksej</sub> | **17** | 58 | <sub>Belarus</sub> |
 | 390 | [sergey yakushonak](https://github.com/cerxun) <sub>&#64;cerxun</sub> | **17** | 32 | <sub>Belarus</sub> |

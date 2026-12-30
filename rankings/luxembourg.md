@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/fmind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fmind/mlops-coding-course"><b>fmind/mlops-coding-course</b></a><br><sub>Learn how to create, develop, and maintain a state-of-the-art MLOps code base</sub></td>
-<td align="right"><b>748</b></td>
+<td align="right"><b>749</b></td>
 <td align="right">131</td>
 <td>—</td>
 </tr>

@@ -1019,7 +1019,7 @@
 | 183 | [Dulguun Otgon](https://github.com/dulguun0225) <sub>&#64;dulguun0225</sub> | **106** | 87 | 10 | 0 | 1 |
 | 184 | [buyaka](https://github.com/buyaka) <sub>&#64;buyaka</sub> | **105** | 5 | 1 | 0 | 0 |
 | 185 | [Chimeg-Erdene Bat-Amgalan](https://github.com/greiskiiee) <sub>&#64;greiskiiee</sub> | **104** | 96 | 3 | 0 | 3 |
-| 186 | [Mend-Amar Badral](https://github.com/MendeBadra) <sub>&#64;MendeBadra</sub> | **104** | 90 | 2 | 0 | 2 |
+| 186 | [Mend-Amar Badral](https://github.com/MendeBadra) <sub>&#64;MendeBadra</sub> | **104** | 91 | 2 | 0 | 1 |
 | 187 | [Amarmend](https://github.com/Nonsense727) <sub>&#64;Nonsense727</sub> | **102** | 58 | 15 | 4 | 2 |
 | 188 | [Bulgan-Erdene Altankhuyag](https://github.com/BulganRdn) <sub>&#64;BulganRdn</sub> | **101** | 95 | 2 | 0 | 0 |
 | 189 | [Enkh-Amgalan](https://github.com/enkhmgln) <sub>&#64;enkhmgln</sub> | **101** | 92 | 0 | 0 | 0 |

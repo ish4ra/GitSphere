@@ -473,14 +473,14 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/CATReloaded.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CATReloaded/CATReloaded-Circles-Roadmaps"><b>CATReloaded/CATReloaded-Circles-Roadmaps</b></a><br><sub>Roadmaps for CAT Reloaded across seasons and years.</sub></td>
-<td align="right"><b>815</b></td>
+<td align="right"><b>818</b></td>
 <td align="right">79</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/bakrianoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bakrianoo/mini-rag"><b>bakrianoo/mini-rag</b></a><br><sub>An Educational Project (step by step) to teach how to build a production-ready app for RAG application.</sub></td>
-<td align="right"><b>790</b></td>
+<td align="right"><b>793</b></td>
 <td align="right">356</td>
 <td>Python</td>
 </tr>
@@ -501,21 +501,21 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/alash3al.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alash3al/stash"><b>alash3al/stash</b></a><br><sub>Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server incl…</sub></td>
-<td align="right"><b>773</b></td>
-<td align="right">45</td>
+<td align="right"><b>772</b></td>
+<td align="right">46</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/A-Hemeda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/A-Hemeda/Remote-Jobs-List"><b>A-Hemeda/Remote-Jobs-List</b></a></td>
-<td align="right"><b>756</b></td>
+<td align="right"><b>757</b></td>
 <td align="right">45</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/mnist_challenge"><b>MadryLab/mnist&#95;challenge</b></a><br><sub>A challenge to explore adversarial robustness of neural networks on MNIST.</sub></td>
-<td align="right"><b>755</b></td>
+<td align="right"><b>756</b></td>
 <td align="right">178</td>
 <td>Python</td>
 </tr>
@@ -529,15 +529,15 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/ctf0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctf0/Seti_ST3"><b>ctf0/Seti&#95;ST3</b></a> <sub>archived</sub><br><sub>Seti&#95;UI Port for ST3.</sub></td>
-<td align="right"><b>737</b></td>
+<td align="right"><b>736</b></td>
 <td align="right">141</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/AhmedLSayed9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedLSayed9/deliverzler"><b>AhmedLSayed9/deliverzler</b></a><br><sub>Delivery App for Restaurants built on Flutter using Domain-Driven Design (DDD) and Layered Architecture along with Rive…</sub></td>
-<td align="right"><b>736</b></td>
-<td align="right">196</td>
+<td align="right"><b>735</b></td>
+<td align="right">195</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -564,22 +564,22 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/aashrafh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashrafh/Mozart"><b>aashrafh/Mozart</b></a><br><sub>An optical music recognition (OMR) system. Converts sheet music to a machine-readable version.</sub></td>
-<td align="right"><b>715</b></td>
+<td align="right"><b>716</b></td>
 <td align="right">105</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/fastcomposer"><b>mit-han-lab/fastcomposer</b></a><br><sub>&#91;IJCV&#93; FastComposer: Tuning-Free Multi-Subject Image Generation with Localized Attention</sub></td>
+<td><img src="https://github.com/mbadry1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbadry1/Trending-Deep-Learning"><b>mbadry1/Trending-Deep-Learning</b></a><br><sub>Top 100 trending deep learning repositories sorted by the number of stars gained on a specific day.</sub></td>
 <td align="right"><b>712</b></td>
-<td align="right">43</td>
+<td align="right">216</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/mbadry1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbadry1/Trending-Deep-Learning"><b>mbadry1/Trending-Deep-Learning</b></a><br><sub>Top 100 trending deep learning repositories sorted by the number of stars gained on a specific day.</sub></td>
-<td align="right"><b>711</b></td>
-<td align="right">216</td>
+<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/fastcomposer"><b>mit-han-lab/fastcomposer</b></a><br><sub>&#91;IJCV&#93; FastComposer: Tuning-Free Multi-Subject Image Generation with Localized Attention</sub></td>
+<td align="right"><b>712</b></td>
+<td align="right">43</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/Kamona-WD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kamona-WD/kwd-dashboard"><b>Kamona-WD/kwd-dashboard</b></a><br><sub>Fully responsive dashboard template built with tailwindcss &amp; alpinejs</sub></td>
-<td align="right"><b>698</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">192</td>
 <td>HTML</td>
 </tr>
@@ -747,7 +747,7 @@
 | Cuda | 1 | ▎ | 1.5k | #36 <a href="https://github.com/mit-han-lab/torchsparse">mit-han-lab/torchsparse</a> |
 | C | 1 | ▎ | 975 | #54 <a href="https://github.com/mit-han-lab/tinyengine">mit-han-lab/tinyengine</a> |
 | PHP | 1 | ▎ | 945 | #59 <a href="https://github.com/laramint/laravel-brain">laramint/laravel-brain</a> |
-| Dart | 1 | ▎ | 736 | #74 <a href="https://github.com/AhmedLSayed9/deliverzler">AhmedLSayed9/deliverzler</a> |
+| Dart | 1 | ▎ | 735 | #74 <a href="https://github.com/AhmedLSayed9/deliverzler">AhmedLSayed9/deliverzler</a> |
 | ShaderLab | 1 | ▎ | 655 | #88 <a href="https://github.com/marcozakaria/URP-LWRP-Shaders">marcozakaria/URP-LWRP-Shaders</a> |
 | GDScript | 1 | ▎ | 632 | #90 <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot">ywmaa/Advanced-Movement-System-Godot</a> |
 | Swift | 1 | ▎ | 605 | #97 <a href="https://github.com/YahiaAngelo/vphone-linux">YahiaAngelo/vphone-linux</a> |

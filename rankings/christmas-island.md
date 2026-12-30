@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/MateriiApps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MateriiApps/Gloom"><b>MateriiApps/Gloom</b></a><br><sub>GitHub reimagined with Material You</sub></td>
-<td align="right"><b>791</b></td>
+<td align="right"><b>792</b></td>
 <td align="right">37</td>
 <td>Kotlin</td>
 </tr>

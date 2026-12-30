@@ -961,9 +961,9 @@
 | 125 | [ALIAKSANDR PRAKAPOVICH](https://github.com/HSMM) <sub>&#64;HSMM</sub> | **313** | 270 | 13 | 0 | 11 |
 | 126 | [Diverlin](https://github.com/D1verlin) <sub>&#64;D1verlin</sub> | **311** | 282 | 0 | 1 | 0 |
 | 127 | [KATTSS](https://github.com/KATTSS) <sub>&#64;KATTSS</sub> | **310** | 273 | 21 | 0 | 5 |
-| 128 | [Igor Nemilentsev](https://github.com/trezorg) <sub>&#64;trezorg</sub> | **308** | 302 | 4 | 0 | 0 |
-| 129 | [Vladislav Korbut](https://github.com/vkrbt) <sub>&#64;vkrbt</sub> | **307** | 304 | 0 | 0 | 0 |
-| 130 | [saivan](https://github.com/saivan4ick) <sub>&#64;saivan4ick</sub> | **306** | 267 | 11 | 0 | 12 |
+| 128 | [Vladislav Korbut](https://github.com/vkrbt) <sub>&#64;vkrbt</sub> | **307** | 304 | 0 | 0 | 0 |
+| 129 | [saivan](https://github.com/saivan4ick) <sub>&#64;saivan4ick</sub> | **306** | 267 | 11 | 0 | 12 |
+| 130 | [Igor Nemilentsev](https://github.com/trezorg) <sub>&#64;trezorg</sub> | **305** | 300 | 4 | 0 | 0 |
 | 131 | [Maksim Nasalevich](https://github.com/DoTheMonkeyBusiness) <sub>&#64;DoTheMonkeyBusiness</sub> | **302** | 100 | 98 | 0 | 104 |
 | 132 | [wqreloxz](https://github.com/wqreloxz) <sub>&#64;wqreloxz</sub> | **301** | 240 | 10 | 0 | 0 |
 | 133 | [Aliaksei](https://github.com/AlexKalinckovich) <sub>&#64;AlexKalinckovich</sub> | **301** | 234 | 52 | 0 | 0 |
@@ -1036,9 +1036,9 @@
 | 200 | [Yauheni Basalai](https://github.com/DrabantBY) <sub>&#64;DrabantBY</sub> | **175** | 138 | 23 | 0 | 0 |
 | 201 | [Marsel](https://github.com/chelovek-gorod) <sub>&#64;chelovek-gorod</sub> | **173** | 162 | 0 | 0 | 0 |
 | 202 | [Tatiana Skorokhod](https://github.com/skorokhodtatiana) <sub>&#64;skorokhodtatiana</sub> | **172** | 170 | 0 | 0 | 0 |
-| 203 | [Ivan](https://github.com/steel97) <sub>&#64;steel97</sub> | **172** | 146 | 11 | 0 | 1 |
-| 204 | [Artiom Mezheynikov](https://github.com/Artiom-Work) <sub>&#64;Artiom-Work</sub> | **171** | 167 | 0 | 0 | 0 |
-| 205 | [dima203](https://github.com/dima203) <sub>&#64;dima203</sub> | **171** | 147 | 21 | 0 | 0 |
+| 203 | [Artiom Mezheynikov](https://github.com/Artiom-Work) <sub>&#64;Artiom-Work</sub> | **171** | 167 | 0 | 0 | 0 |
+| 204 | [dima203](https://github.com/dima203) <sub>&#64;dima203</sub> | **171** | 147 | 21 | 0 | 0 |
+| 205 | [Ivan](https://github.com/steel97) <sub>&#64;steel97</sub> | **168** | 142 | 11 | 0 | 1 |
 | 206 | [st1ch](https://github.com/MSt1ch) <sub>&#64;MSt1ch</sub> | **167** | 85 | 18 | 60 | 3 |
 | 207 | [Uladzislau Nikalayevich](https://github.com/TheNormalnij) <sub>&#64;TheNormalnij</sub> | **165** | 124 | 1 | 0 | 38 |
 | 208 | [Alex](https://github.com/AlexIHavr) <sub>&#64;AlexIHavr</sub> | **165** | 29 | 26 | 102 | 1 |
@@ -1676,8 +1676,8 @@
 | 816 | [Dmitry Korotaev](https://github.com/DmitryKRTV) <sub>&#64;DmitryKRTV</sub> | **2** | 1 | 0 | 0 | 0 |
 | 817 | [Oleg Vysotsky](https://github.com/olegbom) <sub>&#64;olegbom</sub> | **2** | 1 | 0 | 0 | 0 |
 | 818 | [Sergey](https://github.com/Sharykhin) <sub>&#64;Sharykhin</sub> | **2** | 1 | 0 | 0 | 0 |
-| 819 | [Sergey Zhuravlev](https://github.com/dergey) <sub>&#64;dergey</sub> | **2** | 1 | 0 | 0 | 0 |
-| 820 | [Aleksandr Semashko](https://github.com/Webs95) <sub>&#64;Webs95</sub> | **2** | 1 | 0 | 0 | 0 |
+| 819 | [Aleksandr Semashko](https://github.com/Webs95) <sub>&#64;Webs95</sub> | **2** | 1 | 0 | 0 | 0 |
+| 820 | [Sergey Zhuravlev](https://github.com/dergey) <sub>&#64;dergey</sub> | **2** | 1 | 0 | 0 | 0 |
 | 821 | [Yury Rashetska](https://github.com/YReshetko) <sub>&#64;YReshetko</sub> | **2** | 1 | 1 | 0 | 0 |
 | 822 | [Dmitry Kalko](https://github.com/DmitryKalko) <sub>&#64;DmitryKalko</sub> | **2** | 1 | 0 | 0 | 0 |
 | 823 | [Igor](https://github.com/igorslepenkov) <sub>&#64;igorslepenkov</sub> | **2** | 1 | 0 | 0 | 0 |

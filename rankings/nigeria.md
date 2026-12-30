@@ -207,15 +207,15 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/CodeWithKyrian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeWithKyrian/transformers-php"><b>CodeWithKyrian/transformers-php</b></a><br><sub>Transformers PHP is a toolkit for PHP developers to add machine learning magic to their projects easily.</sub></td>
-<td align="right"><b>771</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">53</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/davidakpele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidakpele/wifi-densepose"><b>davidakpele/wifi-densepose</b></a><br><sub>Production-ready implementation of InvisPose - a revolutionary WiFi-based dense human pose estimation system that enabl…</sub></td>
-<td align="right"><b>749</b></td>
-<td align="right">218</td>
+<td align="right"><b>751</b></td>
+<td align="right">220</td>
 <td>Python</td>
 </tr>
 <tr>

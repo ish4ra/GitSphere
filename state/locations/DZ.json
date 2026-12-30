@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:03:28.920Z",
 "terms": {"count":154,"fingerprint":"154:d51c2bc5"},
-"termIndex": 19,
+"termIndex": 20,
 "specIndex": 0,
-"active": {"term":"Annaba","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-30T07:15:16.200Z","stats":{"pages":1}},
+"active": {"term":"Bejaia","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-30T14:43:28.270Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":499,"pages":411,"accounts":15290},
-"updatedAt": "2026-12-30T07:15:16.200Z"
+"stats": {"requests":505,"pages":417,"accounts":15513},
+"updatedAt": "2026-12-30T14:43:28.270Z"
 }

@@ -5,7 +5,7 @@
 "country": {"code":"DJ","name":"Djibouti","slug":"djibouti"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":203,"measuredAccounts":203,"measurementBacklog":0,"window":{"from":"2025-12-28T08:00:00Z","to":"2026-12-28T08:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":16,"terms":37,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":203,"measuredAccounts":203,"measurementBacklog":0,"window":{"from":"2025-12-28T08:00:00Z","to":"2026-12-28T08:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":19,"terms":37,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDODQkR4Q","login":"djama77","name":"Djama Ali Houssein","url":"https://github.com/djama77","avatarUrl":"https://avatars.githubusercontent.com/u/218698209?s=80&v=4","followers":3,"publicRepos":25,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":1006,"commits":823,"pullRequests":157,"reviews":0,"issues":0,"repositories":25,"windowFrom":"2025-12-28T08:00:00Z","windowTo":"2026-12-28T08:00:00Z","measuredOn":"2026-12-28"}},
   {"rank":2,"id":"MDQ6VXNlcjQzODU1MDE4","login":"Naeemalis","name":"Naeemali","url":"https://github.com/Naeemalis","avatarUrl":"https://avatars.githubusercontent.com/u/43855018?s=80&v=4","followers":10,"publicRepos":7,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":316,"commits":277,"pullRequests":33,"reviews":0,"issues":0,"repositories":6,"windowFrom":"2025-12-28T22:00:00Z","windowTo":"2026-12-28T22:00:00Z","measuredOn":"2026-12-28"}},
@@ -92,8 +92,8 @@
   {"rank":83,"id":"U_kgDOD-dg5A","login":"Rabia-A-I","name":"Rabia Abdillahi Ibrahim","url":"https://github.com/Rabia-A-I","avatarUrl":"https://avatars.githubusercontent.com/u/266821860?s=80&v=4","followers":0,"publicRepos":0,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-30T00:00:00Z","windowTo":"2026-12-30T00:00:00Z","measuredOn":"2026-12-30"}},
   {"rank":84,"id":"MDQ6VXNlcjk0NjYzNDg=","login":"said-abdo","name":"Said Abdourahman","url":"https://github.com/said-abdo","avatarUrl":"https://avatars.githubusercontent.com/u/9466348?s=80&v=4","followers":0,"publicRepos":2,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-23T08:00:00Z","windowTo":"2026-12-23T08:00:00Z","measuredOn":"2026-12-23"}}
 ],
-"contentHash": "d80c23e9b27bc405",
-"updatedAt": "2026-12-30T08:20:36.082Z",
+"contentHash": "913fea2ae2b9b115",
+"updatedAt": "2026-12-30T15:08:43.157Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T08:20:36.082Z"
+"generatedAt": "2026-12-30T15:08:43.157Z"
 }

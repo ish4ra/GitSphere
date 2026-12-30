@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS4PKGTool"><b>pearlxcore/PS4PKGTool</b></a><br><sub>Manage and perform various operations on PS4 PKG.</sub></td>
-<td align="right"><b>827</b></td>
+<td align="right"><b>833</b></td>
 <td align="right">69</td>
 <td>C#</td>
 </tr>
@@ -745,7 +745,7 @@
 | HTML | 4 | ███▎ | 2.1k | #40 <a href="https://github.com/yccheok/jstock">yccheok/jstock</a> |
 | C++ | 3 | ██▍ | 3.3k | #18 <a href="https://github.com/rocketscream/Low-Power">rocketscream/Low-Power</a> |
 | Dart | 3 | ██▍ | 2.0k | #20 <a href="https://github.com/lamarios/clipious">lamarios/clipious</a> |
-| C# | 3 | ██▍ | 1.6k | #33 <a href="https://github.com/pearlxcore/PS4PKGTool">pearlxcore/PS4PKGTool</a> |
+| C# | 3 | ██▍ | 1.7k | #33 <a href="https://github.com/pearlxcore/PS4PKGTool">pearlxcore/PS4PKGTool</a> |
 | Swift | 3 | ██▍ | 1.5k | #32 <a href="https://github.com/fahidattique55/FAPanels">fahidattique55/FAPanels</a> |
 | CSS | 2 | █▋ | 2.4k | #15 <a href="https://github.com/efemkay/obsidian-modular-css-layout">efemkay/obsidian-modular-css-layout</a> |
 | Vue | 2 | █▋ | 1.7k | #31 <a href="https://github.com/zernonia/supabase-schema">zernonia/supabase-schema</a> |

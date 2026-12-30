@@ -6,9 +6,9 @@
 "terms": {"count":153,"fingerprint":"153:398facee"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Hungary","kind":"organizations","queue":[{"metric":[1,1],"created":null,"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-28T09:24:08.665Z","stats":{"splits":27,"leaves":26,"pages":43}},
+"active": {"term":"Hungary","kind":"organizations","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-28T09:24:08.665Z","stats":{"splits":27,"leaves":26,"pages":49}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":498,"pages":424,"accounts":18390},
+"stats": {"requests":504,"pages":430,"accounts":18690},
 "updatedAt": "2026-12-28T09:24:08.665Z"
 }

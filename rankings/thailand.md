@@ -500,17 +500,17 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/mightyiam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mightyiam/eslint-config-love"><b>mightyiam/eslint-config-love</b></a><br><sub>A TypeScript ESLint config that loves you</sub></td>
-<td align="right"><b>818</b></td>
-<td align="right">70</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/npwitk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npwitk/Macintosh-Skeletal-Filled"><b>npwitk/Macintosh-Skeletal-Filled</b></a><br><sub>helllllllllloooo font! Turns out it&#39;s called Macintosh Skeletal</sub></td>
+<td align="right"><b>817</b></td>
+<td align="right">77</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/npwitk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npwitk/Macintosh-Skeletal-Filled"><b>npwitk/Macintosh-Skeletal-Filled</b></a><br><sub>helllllllllloooo font! Turns out it&#39;s called Macintosh Skeletal</sub></td>
-<td align="right"><b>813</b></td>
-<td align="right">76</td>
-<td>—</td>
+<td><img src="https://github.com/mightyiam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mightyiam/eslint-config-love"><b>mightyiam/eslint-config-love</b></a><br><sub>A TypeScript ESLint config that loves you</sub></td>
+<td align="right"><b>817</b></td>
+<td align="right">70</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -522,8 +522,8 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
-<td align="right"><b>776</b></td>
-<td align="right">93</td>
+<td align="right"><b>811</b></td>
+<td align="right">97</td>
 <td>Zig</td>
 </tr>
 <tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/zinmyoswe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinmyoswe/Django-Ecommerce"><b>zinmyoswe/Django-Ecommerce</b></a><br><sub>Ecommerce website built with Django 2.2.3, Python 3.7.3, Stripe and AWS</sub></td>
-<td align="right"><b>738</b></td>
+<td align="right"><b>737</b></td>
 <td align="right">454</td>
 <td>JavaScript</td>
 </tr>
@@ -558,13 +558,13 @@
 <td align="right">77</td>
 <td><img src="https://github.com/myugan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myugan/awesome-docker-security"><b>myugan/awesome-docker-security</b></a><br><sub>📚 A curated list of awesome Docker security resources</sub></td>
 <td align="right"><b>726</b></td>
-<td align="right">120</td>
+<td align="right">121</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/DiffusionLight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiffusionLight/DiffusionLight"><b>DiffusionLight/DiffusionLight</b></a><br><sub>&#91;CVPR 2024&#93; code release for &quot;DiffusionLight: Light Probes for Free by Painting a Chrome Ball&quot;</sub></td>
-<td align="right"><b>721</b></td>
+<td align="right"><b>722</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/mightyiam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mightyiam/dendritic"><b>mightyiam/dendritic</b></a><br><sub>A Nixpkgs module system usage pattern</sub></td>
+<td align="right"><b>709</b></td>
+<td align="right">17</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/phnx47.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phnx47/dapper-repositories"><b>phnx47/dapper-repositories</b></a><br><sub>Generate SQL for CRUD operations based on your POCO classes for Dapper</sub></td>
 <td align="right"><b>704</b></td>
 <td align="right">206</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/mightyiam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mightyiam/dendritic"><b>mightyiam/dendritic</b></a><br><sub>A Nixpkgs module system usage pattern</sub></td>
-<td align="right"><b>703</b></td>
-<td align="right">17</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -753,7 +753,7 @@
 | Game Maker Language | 1 | ▌ | 1.5k | #38 <a href="https://github.com/Ttanasart-pt/Pixel-Composer">Ttanasart-pt/Pixel-Composer</a> |
 | Elixir | 1 | ▌ | 1.3k | #43 <a href="https://github.com/riverrun/comeonin">riverrun/comeonin</a> |
 | Ruby | 1 | ▌ | 1.1k | #49 <a href="https://github.com/james2m/seedbank">james2m/seedbank</a> |
-| Zig | 1 | ▌ | 776 | #72 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
+| Zig | 1 | ▌ | 811 | #72 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
 | C | 1 | ▌ | 646 | #86 <a href="https://github.com/DevL0rd/SkyNX">DevL0rd/SkyNX</a> |
 
 </details>

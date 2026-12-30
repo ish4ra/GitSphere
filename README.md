@@ -41,7 +41,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/developers/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>168,468 developers ranked · 250 countries with results</sub>
+<sub>168,467 developers ranked · 250 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/contributors/README.md">
@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>145,750 contributors ranked · 250 countries with results</sub>
+<sub>145,740 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -163,7 +163,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | :-- | --: | --: | --: | --: | --: | --: | --: |
 | Top Repositories | 140 | 109 | 0 | 1 | 0 | 0 | 250 |
 | Top Developers | 170 | 80 | 0 | 0 | 0 | 0 | 250 |
-| Top Contributors | 127 | 123 | 0 | 0 | 0 | 0 | 250 |
+| Top Contributors | 126 | 124 | 0 | 0 | 0 | 0 | 250 |
 
 Every country has exactly one status per ranking. **Published** means coverage was established by the scans; **Provisional** rankings are verified results while deeper discovery continues. Nothing is presented as complete unless the scan establishes it.
 

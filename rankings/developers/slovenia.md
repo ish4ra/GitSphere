@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/refaktor"><img src="https://avatars.githubusercontent.com/u/1375005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refaktor"><b>Refaktor</b></a><br><sub>&#64;refaktor</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>164</b></td>
 <td align="right">45</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -838,7 +838,7 @@
 | 204 | [Pierre Martin](https://github.com/hickscorp) <sub>&#64;hickscorp</sub> | **37** | 47 | <sub>Ljubljana, Slovenia</sub> |
 | 205 | [NANI](https://github.com/AndyTempel) <sub>&#64;AndyTempel</sub> | **37** | 37 | <sub>Slovenia</sub> |
 | 206 | [Primoz Cigler](https://github.com/primozcigler) <sub>&#64;primozcigler</sub> | **37** | 34 | <sub>Slovenia, EU</sub> |
-| 207 | [Anže Starič](https://github.com/astaric) <sub>&#64;astaric</sub> | **36** | 71 | <sub>Ljubljana, Slovenia</sub> |
+| 207 | [Anže Starič](https://github.com/astaric) <sub>&#64;astaric</sub> | **36** | 72 | <sub>Ljubljana, Slovenia</sub> |
 | 208 | [Tim Thuma](https://github.com/tthuma1) <sub>&#64;tthuma1</sub> | **36** | 31 | <sub>Slovenia</sub> |
 | 209 | [Gregor Leban](https://github.com/gregorleban) <sub>&#64;gregorleban</sub> | **36** | 15 | <sub>Slovenia</sub> |
 | 210 | [Rok Dvojmoč](https://github.com/rdvojmoc) <sub>&#64;rdvojmoc</sub> | **36** | 10 | <sub>Slovenia</sub> |

@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/main"><b>ublue-os/main</b></a><br><sub>OCI base images of Fedora with batteries included</sub></td>
-<td align="right"><b>710</b></td>
-<td align="right">88</td>
-<td>Just</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/ucore"><b>ublue-os/ucore</b></a><br><sub>An OCI base image of Fedora CoreOS with batteries included</sub></td>
+<td align="right"><b>711</b></td>
+<td align="right">65</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/ucore"><b>ublue-os/ucore</b></a><br><sub>An OCI base image of Fedora CoreOS with batteries included</sub></td>
-<td align="right"><b>710</b></td>
-<td align="right">64</td>
-<td>Shell</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/main"><b>ublue-os/main</b></a><br><sub>OCI base images of Fedora with batteries included</sub></td>
+<td align="right"><b>708</b></td>
+<td align="right">89</td>
+<td>Just</td>
 </tr>
 <tr>
 <td align="right">22</td>
