@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/IDouble"><img src="https://avatars.githubusercontent.com/u/18186995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a><br><sub>&#64;IDouble</sub></td>
-<td align="right"><b>64,079</b></td>
+<td align="right"><b>64,077</b></td>
 <td align="right">61</td>
 <td><sub>Alpen, Schweiz</sub></td>
 </tr>
@@ -1506,21 +1506,21 @@
 | 848 | [Filippo Finke](https://github.com/filippofinke) <sub>&#64;filippofinke</sub> | **106** | 118 | <sub>Switzerland</sub> |
 | 849 | [Reto Schneider](https://github.com/rettichschnidi) <sub>&#64;rettichschnidi</sub> | **106** | 97 | <sub>Switzerland</sub> |
 | 850 | [Lucas Vogel](https://github.com/vogelino) <sub>&#64;vogelino</sub> | **106** | 86 | <sub>Zürich, Switzerland</sub> |
-| 851 | [Fabio Lama](https://github.com/lamafab) <sub>&#64;lamafab</sub> | **106** | 56 | <sub>Switzerland</sub> |
+| 851 | [Fabio Lama](https://github.com/lamafab) <sub>&#64;lamafab</sub> | **106** | 57 | <sub>Switzerland</sub> |
 | 852 | [Thomas Bocek](https://github.com/tbocek) <sub>&#64;tbocek</sub> | **106** | 46 | <sub>Zurich, Switzerland</sub> |
 | 853 | [Florent Forest](https://github.com/FlorentF9) <sub>&#64;FlorentF9</sub> | **106** | 22 | <sub>Switzerland</sub> |
 | 854 | [Patrick Boos](https://github.com/pboos) <sub>&#64;pboos</sub> | **106** | 22 | <sub>Zurich, Switzerland</sub> |
 | 855 | [BinRen](https://github.com/Amazingren) <sub>&#64;Amazingren</sub> | **106** | 17 | <sub>Lausanne, Switzerland</sub> |
 | 856 | [Ludovic Barman](https://github.com/lbarman) <sub>&#64;lbarman</sub> | **106** | 0 | <sub>Switzerland</sub> |
-| 857 | [the.artificialis](https://github.com/nschaetti) <sub>&#64;nschaetti</sub> | **105** | 121 | <sub>Nyon, Switzerland</sub> |
-| 858 | [Andre Graf](https://github.com/dergraf) <sub>&#64;dergraf</sub> | **105** | 108 | <sub>Basel, Switzerland</sub> |
-| 859 | [tebe](https://github.com/tbreuss) <sub>&#64;tbreuss</sub> | **105** | 78 | <sub>Basel, Switzerland</sub> |
-| 860 | [Julian Eisenschlos](https://github.com/eisenjulian) <sub>&#64;eisenjulian</sub> | **105** | 45 | <sub>Switzerland</sub> |
-| 861 | [Flo Pachinger](https://github.com/flopach) <sub>&#64;flopach</sub> | **105** | 33 | <sub>Zurich, Switzerland</sub> |
-| 862 | [Tonton Jo](https://github.com/Tontonjo) <sub>&#64;Tontonjo</sub> | **105** | 30 | <sub>Switzerland</sub> |
-| 863 | [Jiaxi Jiang](https://github.com/jiaxi-jiang) <sub>&#64;jiaxi-jiang</sub> | **105** | 27 | <sub>Zurich, Switzerland</sub> |
-| 864 | [Johannes de Fine Licht](https://github.com/definelicht) <sub>&#64;definelicht</sub> | **105** | 19 | <sub>Zurich, Switzerland</sub> |
-| 865 | [Tom de Geus](https://github.com/tdegeus) <sub>&#64;tdegeus</sub> | **104** | 165 | <sub>Lausanne, Switzerland</sub> |
+| 857 | [Tom de Geus](https://github.com/tdegeus) <sub>&#64;tdegeus</sub> | **105** | 165 | <sub>Lausanne, Switzerland</sub> |
+| 858 | [the.artificialis](https://github.com/nschaetti) <sub>&#64;nschaetti</sub> | **105** | 121 | <sub>Nyon, Switzerland</sub> |
+| 859 | [Andre Graf](https://github.com/dergraf) <sub>&#64;dergraf</sub> | **105** | 108 | <sub>Basel, Switzerland</sub> |
+| 860 | [tebe](https://github.com/tbreuss) <sub>&#64;tbreuss</sub> | **105** | 78 | <sub>Basel, Switzerland</sub> |
+| 861 | [Julian Eisenschlos](https://github.com/eisenjulian) <sub>&#64;eisenjulian</sub> | **105** | 45 | <sub>Switzerland</sub> |
+| 862 | [Flo Pachinger](https://github.com/flopach) <sub>&#64;flopach</sub> | **105** | 33 | <sub>Zurich, Switzerland</sub> |
+| 863 | [Tonton Jo](https://github.com/Tontonjo) <sub>&#64;Tontonjo</sub> | **105** | 30 | <sub>Switzerland</sub> |
+| 864 | [Jiaxi Jiang](https://github.com/jiaxi-jiang) <sub>&#64;jiaxi-jiang</sub> | **105** | 28 | <sub>Zurich, Switzerland</sub> |
+| 865 | [Johannes de Fine Licht](https://github.com/definelicht) <sub>&#64;definelicht</sub> | **105** | 19 | <sub>Zurich, Switzerland</sub> |
 | 866 | [shivam mamgain](https://github.com/shivamMg) <sub>&#64;shivamMg</sub> | **104** | 132 | <sub>/root</sub> |
 | 867 | [Gilles Doge](https://github.com/gido) <sub>&#64;gido</sub> | **104** | 89 | <sub>Lausanne, Switzerland</sub> |
 | 868 | [Alejandro Avilés](https://github.com/OmeGak) <sub>&#64;OmeGak</sub> | **104** | 64 | <sub>Geneva, Switzerland</sub> |
@@ -1536,23 +1536,23 @@
 | 878 | [Lukas Fässler](https://github.com/soldernerd) <sub>&#64;soldernerd</sub> | **103** | 52 | <sub>Zug, Switzerland</sub> |
 | 879 | [Jiawei Lin](https://github.com/ljwljwljwljw) <sub>&#64;ljwljwljwljw</sub> | **103** | 48 | <sub>Lausanne</sub> |
 | 880 | [Max Vogler](https://github.com/max-vogler) <sub>&#64;max-vogler</sub> | **103** | 37 | <sub>Zurich, Switzerland</sub> |
-| 881 | [Sami](https://github.com/fnzv) <sub>&#64;fnzv</sub> | **102** | 330 | <sub>Switzerland</sub> |
-| 882 | [Pedro Ferreira](https://github.com/pferreir) <sub>&#64;pferreir</sub> | **102** | 116 | <sub>Geneva, Switzerland</sub> |
-| 883 | [Carlos Gomes Martinho](https://github.com/gocarlos) <sub>&#64;gocarlos</sub> | **102** | 94 | <sub>Switzerland, Zurich</sub> |
-| 884 | [MiMillieuh](https://github.com/MiMillieuh) <sub>&#64;MiMillieuh</sub> | **102** | 63 | <sub>Switzerland</sub> |
-| 885 | [Udara Alwis](https://github.com/UdaraAlwis) <sub>&#64;UdaraAlwis</sub> | **102** | 45 | <sub>Switzerland</sub> |
-| 886 | [Islon Scherer](https://github.com/stackoverflow) <sub>&#64;stackoverflow</sub> | **102** | 40 | <sub>Zurich, Switzerland</sub> |
-| 887 | [Enis Simsar](https://github.com/enisimsar) <sub>&#64;enisimsar</sub> | **102** | 37 | <sub>Zurich, Switzerland</sub> |
-| 888 | [Meetakshi Setiya](https://github.com/meetakshi253) <sub>&#64;meetakshi253</sub> | **102** | 34 | <sub>Switzerland</sub> |
-| 889 | [Anirudhh Ramesh](https://github.com/AnirudhhRamesh) <sub>&#64;AnirudhhRamesh</sub> | **102** | 32 | <sub>Zurich, Switzerland</sub> |
-| 890 | [David Bauer](https://github.com/davidbauer) <sub>&#64;davidbauer</sub> | **102** | 30 | <sub>Zurich, Switzerland</sub> |
-| 891 | [Matteo Agnoletto](https://github.com/EPMatt) <sub>&#64;EPMatt</sub> | **102** | 29 | <sub>Zurich, Switzerland</sub> |
-| 892 | [sgxgsx](https://github.com/sgxgsx) <sub>&#64;sgxgsx</sub> | **102** | 14 | <sub>Switzerland</sub> |
-| 893 | [Leszek Ślażyński](https://github.com/slazyk) <sub>&#64;slazyk</sub> | **102** | 11 | <sub>Zürich, Switzerland</sub> |
-| 894 | [Fons Rademakers](https://github.com/FonsRademakers) <sub>&#64;FonsRademakers</sub> | **102** | 8 | <sub>Geneva, Switzerland</sub> |
-| 895 | [James Hollway](https://github.com/jhollway) <sub>&#64;jhollway</sub> | **102** | 3 | <sub>Geneva, Switzerland</sub> |
-| 896 | [Alessandro Chiesa](https://github.com/alexchmit) <sub>&#64;alexchmit</sub> | **102** | 2 | <sub>Lausanne, Switzerland</sub> |
-| 897 | [marliessophie](https://github.com/marliessophie) <sub>&#64;marliessophie</sub> | **102** | 2 | <sub>Zurich, Switzerland</sub> |
+| 881 | [David Bauer](https://github.com/davidbauer) <sub>&#64;davidbauer</sub> | **103** | 30 | <sub>Zurich, Switzerland</sub> |
+| 882 | [marliessophie](https://github.com/marliessophie) <sub>&#64;marliessophie</sub> | **103** | 2 | <sub>Zurich, Switzerland</sub> |
+| 883 | [Sami](https://github.com/fnzv) <sub>&#64;fnzv</sub> | **102** | 330 | <sub>Switzerland</sub> |
+| 884 | [Pedro Ferreira](https://github.com/pferreir) <sub>&#64;pferreir</sub> | **102** | 116 | <sub>Geneva, Switzerland</sub> |
+| 885 | [Carlos Gomes Martinho](https://github.com/gocarlos) <sub>&#64;gocarlos</sub> | **102** | 94 | <sub>Switzerland, Zurich</sub> |
+| 886 | [MiMillieuh](https://github.com/MiMillieuh) <sub>&#64;MiMillieuh</sub> | **102** | 63 | <sub>Switzerland</sub> |
+| 887 | [Udara Alwis](https://github.com/UdaraAlwis) <sub>&#64;UdaraAlwis</sub> | **102** | 45 | <sub>Switzerland</sub> |
+| 888 | [Islon Scherer](https://github.com/stackoverflow) <sub>&#64;stackoverflow</sub> | **102** | 40 | <sub>Zurich, Switzerland</sub> |
+| 889 | [Enis Simsar](https://github.com/enisimsar) <sub>&#64;enisimsar</sub> | **102** | 37 | <sub>Zurich, Switzerland</sub> |
+| 890 | [Meetakshi Setiya](https://github.com/meetakshi253) <sub>&#64;meetakshi253</sub> | **102** | 34 | <sub>Switzerland</sub> |
+| 891 | [Anirudhh Ramesh](https://github.com/AnirudhhRamesh) <sub>&#64;AnirudhhRamesh</sub> | **102** | 32 | <sub>Zurich, Switzerland</sub> |
+| 892 | [Matteo Agnoletto](https://github.com/EPMatt) <sub>&#64;EPMatt</sub> | **102** | 29 | <sub>Zurich, Switzerland</sub> |
+| 893 | [sgxgsx](https://github.com/sgxgsx) <sub>&#64;sgxgsx</sub> | **102** | 14 | <sub>Switzerland</sub> |
+| 894 | [Leszek Ślażyński](https://github.com/slazyk) <sub>&#64;slazyk</sub> | **102** | 11 | <sub>Zürich, Switzerland</sub> |
+| 895 | [Fons Rademakers](https://github.com/FonsRademakers) <sub>&#64;FonsRademakers</sub> | **102** | 8 | <sub>Geneva, Switzerland</sub> |
+| 896 | [James Hollway](https://github.com/jhollway) <sub>&#64;jhollway</sub> | **102** | 3 | <sub>Geneva, Switzerland</sub> |
+| 897 | [Alessandro Chiesa](https://github.com/alexchmit) <sub>&#64;alexchmit</sub> | **102** | 2 | <sub>Lausanne, Switzerland</sub> |
 | 898 | [Simon Hürlimann](https://github.com/huerlisi) <sub>&#64;huerlisi</sub> | **101** | 139 | <sub>Steinhausen, Switzerland</sub> |
 | 899 | [Marc Friederich](https://github.com/zufrieden) <sub>&#64;zufrieden</sub> | **101** | 124 | <sub>Lausanne, switzerland</sub> |
 | 900 | [Jitao David Zhang](https://github.com/Accio) <sub>&#64;Accio</sub> | **101** | 108 | <sub>Basel, Switzerland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -824,8 +824,8 @@
 | 190 | [Nash Muhandes](https://github.com/nashmuhandes) <sub>&#64;nashmuhandes</sub> | **107** | 74 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 191 | [Colin Charles](https://github.com/byte) <sub>&#64;byte</sub> | **107** | 55 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 192 | [Amir Muazzam](https://github.com/larryTheCoder) <sub>&#64;larryTheCoder</sub> | **106** | 37 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 193 | [Fadhli Rahim](https://github.com/fadhlirahim) <sub>&#64;fadhlirahim</sub> | **104** | 33 | <sub>Malaysia</sub> |
-| 194 | [Aisha K.](https://github.com/ahassanjiqx) <sub>&#64;ahassanjiqx</sub> | **104** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 193 | [Aisha K.](https://github.com/ahassanjiqx) <sub>&#64;ahassanjiqx</sub> | **105** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 194 | [Fadhli Rahim](https://github.com/fadhlirahim) <sub>&#64;fadhlirahim</sub> | **104** | 33 | <sub>Malaysia</sub> |
 | 195 | [Ong Zhi Zheng](https://github.com/ongzzzzzz) <sub>&#64;ongzzzzzz</sub> | **103** | 81 | <sub>Penang, Malaysia</sub> |
 | 196 | [John yk](https://github.com/aldano-ark) <sub>&#64;aldano-ark</sub> | **103** | 39 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 197 | [Salimi](https://github.com/salimi-my) <sub>&#64;salimi-my</sub> | **103** | 39 | <sub>Malaysia</sub> |
@@ -1468,7 +1468,7 @@
 | 810 | [Ken Ng](https://github.com/kenng) <sub>&#64;kenng</sub> | **28** | 61 | <sub>#09-02, Jalan Permas 10/2, Band…</sub> |
 | 811 | [r3d7](https://github.com/malikperang) <sub>&#64;malikperang</sub> | **28** | 57 | <sub>Kuala Lumpur,Malaysia</sub> |
 | 812 | [Max S.](https://github.com/rinpatch) <sub>&#64;rinpatch</sub> | **28** | 48 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 813 | [Nizar Khan](https://github.com/NizarKhan0) <sub>&#64;NizarKhan0</sub> | **28** | 46 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 813 | [Nizar Khan](https://github.com/NizarKhan0) <sub>&#64;NizarKhan0</sub> | **28** | 45 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 814 | [Ooi Han Yi](https://github.com/hanyi00i) <sub>&#64;hanyi00i</sub> | **28** | 42 | <sub>Penang, Malaysia</sub> |
 | 815 | [TurboHK](https://github.com/TurboHK) <sub>&#64;TurboHK</sub> | **28** | 37 | <sub>Pulau Pinang, Malaysia</sub> |
 | 816 | [Sonia Chronowska](https://github.com/Soni96pl) <sub>&#64;Soni96pl</sub> | **28** | 32 | <sub>Kuala Lumpur, Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

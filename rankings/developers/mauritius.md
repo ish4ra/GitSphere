@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/loganaden"><img src="https://avatars.githubusercontent.com/u/1688420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loganaden"><b>Loganaden Velvindron</b></a><br><sub>&#64;loganaden</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">68</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -761,7 +761,7 @@
 | 127 | [FFFFFFF](https://github.com/fffffffx1) <sub>&#64;fffffffx1</sub> | **15** | 277 | <sub>Mauritius</sub> |
 | 128 | [Oliver Oxenham](https://github.com/oliverox) <sub>&#64;oliverox</sub> | **15** | 67 | <sub>Mauritius</sub> |
 | 129 | [Khavish Anshudass Bhundoo](https://github.com/khavishbhundoo) <sub>&#64;khavishbhundoo</sub> | **15** | 45 | <sub>Mauritius</sub> |
-| 130 | [Xavier](https://github.com/xaviercoiffic) <sub>&#64;xaviercoiffic</sub> | **15** | 19 | <sub>Mauritius</sub> |
+| 130 | [Xavier](https://github.com/xaviercoiffic) <sub>&#64;xaviercoiffic</sub> | **15** | 20 | <sub>Mauritius</sub> |
 | 131 | [ZNeBur](https://github.com/Benzy-Louis) <sub>&#64;Benzy-Louis</sub> | **15** | 15 | <sub>Mauritius</sub> |
 | 132 | [Rosun Nadhiir](https://github.com/nadsrosun) <sub>&#64;nadsrosun</sub> | **15** | 13 | <sub>Mauritius</sub> |
 | 133 | [Mateusz](https://github.com/MGabala) <sub>&#64;MGabala</sub> | **15** | 7 | <sub>Mauritius</sub> |

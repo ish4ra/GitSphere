@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko</sub></td>
-<td align="right"><b>27,014</b></td>
+<td align="right"><b>27,015</b></td>
 <td align="right">355</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -775,7 +775,7 @@
 | 141 | [Laurenz Albe](https://github.com/laurenz) <sub>&#64;laurenz</sub> | **292** | 5 | <sub>Vienna, Austria</sub> |
 | 142 | [Glenn Reyes](https://github.com/glennreyes) <sub>&#64;glennreyes</sub> | **291** | 128 | <sub>Vienna, Austria</sub> |
 | 143 | [Michael Fellinger](https://github.com/manveru) <sub>&#64;manveru</sub> | **290** | 202 | <sub>Austria</sub> |
-| 144 | [Taher Fattahi Tabalvandan](https://github.com/taherfattahi) <sub>&#64;taherfattahi</sub> | **286** | 78 | <sub>Graz-Austria</sub> |
+| 144 | [Taher Fattahi Tabalvandan](https://github.com/taherfattahi) <sub>&#64;taherfattahi</sub> | **285** | 78 | <sub>Graz-Austria</sub> |
 | 145 | [Stefan Marr](https://github.com/smarr) <sub>&#64;smarr</sub> | **283** | 152 | <sub>Linz, Austria</sub> |
 | 146 | [Michaela Greiler](https://github.com/mgreiler) <sub>&#64;mgreiler</sub> | **283** | 28 | <sub>Austria</sub> |
 | 147 | [Helmut Januschka](https://github.com/hjanuschka) <sub>&#64;hjanuschka</sub> | **282** | 423 | <sub>Vienna/Austria</sub> |
@@ -1149,12 +1149,12 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 501 | [Armin Ruech](https://github.com/arminru) <sub>&#64;arminru</sub> | **107** | 19 | <sub>Vienna, Austria</sub> |
-| 502 | [Viktor Halupka](https://github.com/goAuD) <sub>&#64;goAuD</sub> | **107** | 9 | <sub>Austria</sub> |
-| 503 | [Felix De Montis](https://github.com/dervondenbergen) <sub>&#64;dervondenbergen</sub> | **106** | 81 | <sub>Vienna, Austria</sub> |
-| 504 | [Peb Ruswono Aryan](https://github.com/pebbie) <sub>&#64;pebbie</sub> | **106** | 78 | <sub>Vienna, Austria</sub> |
-| 505 | [David Schreiber-Ranner](https://github.com/davidschreiber) <sub>&#64;davidschreiber</sub> | **106** | 50 | <sub>Vienna, Austria</sub> |
-| 506 | [Wolfgang Kreminger](https://github.com/r4pt0s) <sub>&#64;r4pt0s</sub> | **106** | 48 | <sub>Austria</sub> |
-| 507 | [Konrad Pozniak](https://github.com/connyduck) <sub>&#64;connyduck</sub> | **106** | 46 | <sub>Vienna</sub> |
+| 502 | [Felix De Montis](https://github.com/dervondenbergen) <sub>&#64;dervondenbergen</sub> | **106** | 81 | <sub>Vienna, Austria</sub> |
+| 503 | [Peb Ruswono Aryan](https://github.com/pebbie) <sub>&#64;pebbie</sub> | **106** | 78 | <sub>Vienna, Austria</sub> |
+| 504 | [David Schreiber-Ranner](https://github.com/davidschreiber) <sub>&#64;davidschreiber</sub> | **106** | 50 | <sub>Vienna, Austria</sub> |
+| 505 | [Wolfgang Kreminger](https://github.com/r4pt0s) <sub>&#64;r4pt0s</sub> | **106** | 48 | <sub>Austria</sub> |
+| 506 | [Konrad Pozniak](https://github.com/connyduck) <sub>&#64;connyduck</sub> | **106** | 46 | <sub>Vienna</sub> |
+| 507 | [Viktor Halupka](https://github.com/goAuD) <sub>&#64;goAuD</sub> | **106** | 9 | <sub>Austria</sub> |
 | 508 | [Vadim Smakhtin](https://github.com/smakhtin) <sub>&#64;smakhtin</sub> | **105** | 63 | <sub>Innsbruck</sub> |
 | 509 | [Ograh Joshua Oghenerukevwe](https://github.com/JasperMyles) <sub>&#64;JasperMyles</sub> | **105** | 35 | <sub>Graz, Austria.</sub> |
 | 510 | [Miguel Ángel Moreno](https://github.com/nitrico) <sub>&#64;nitrico</sub> | **105** | 13 | <sub>Vienna, Austria</sub> |
@@ -1169,13 +1169,13 @@
 | 519 | [Herbert Poul](https://github.com/hpoul) <sub>&#64;hpoul</sub> | **103** | 142 | <sub>Vienna, Austria</sub> |
 | 520 | [Rob Axelsen](https://github.com/robaxelsen) <sub>&#64;robaxelsen</sub> | **103** | 93 | <sub>Vienna, Austria</sub> |
 | 521 | [Dieter Komendera](https://github.com/kommen) <sub>&#64;kommen</sub> | **103** | 63 | <sub>Vienna, Austria</sub> |
-| 522 | [Michael](https://github.com/tonka3000) <sub>&#64;tonka3000</sub> | **103** | 52 | <sub>Austria</sub> |
-| 523 | [Fey](https://github.com/feychou) <sub>&#64;feychou</sub> | **103** | 47 | <sub>Vienna, Austria</sub> |
-| 524 | [Michal Měchura](https://github.com/michmech) <sub>&#64;michmech</sub> | **103** | 39 | <sub>Vienna, Austria</sub> |
-| 525 | [Navi Kescher](https://github.com/kescherCode) <sub>&#64;kescherCode</sub> | **103** | 27 | <sub>Vienna, Austria</sub> |
-| 526 | [Henrique Miranda](https://github.com/henriquemiranda) <sub>&#64;henriquemiranda</sub> | **103** | 23 | <sub>Vienna, Austria</sub> |
-| 527 | [boni](https://github.com/bonii-xx) <sub>&#64;bonii-xx</sub> | **103** | 19 | <sub>Austria</sub> |
-| 528 | [Philipp Normann](https://github.com/philippnormann) <sub>&#64;philippnormann</sub> | **103** | 19 | <sub>Vienna, Austria</sub> |
+| 522 | [Fey](https://github.com/feychou) <sub>&#64;feychou</sub> | **103** | 47 | <sub>Vienna, Austria</sub> |
+| 523 | [Michal Měchura](https://github.com/michmech) <sub>&#64;michmech</sub> | **103** | 39 | <sub>Vienna, Austria</sub> |
+| 524 | [Navi Kescher](https://github.com/kescherCode) <sub>&#64;kescherCode</sub> | **103** | 27 | <sub>Vienna, Austria</sub> |
+| 525 | [Henrique Miranda](https://github.com/henriquemiranda) <sub>&#64;henriquemiranda</sub> | **103** | 23 | <sub>Vienna, Austria</sub> |
+| 526 | [boni](https://github.com/bonii-xx) <sub>&#64;bonii-xx</sub> | **103** | 19 | <sub>Austria</sub> |
+| 527 | [Philipp Normann](https://github.com/philippnormann) <sub>&#64;philippnormann</sub> | **103** | 19 | <sub>Vienna, Austria</sub> |
+| 528 | [Michael](https://github.com/tonka3000) <sub>&#64;tonka3000</sub> | **102** | 52 | <sub>Austria</sub> |
 | 529 | [Richard](https://github.com/pretzelhands) <sub>&#64;pretzelhands</sub> | **102** | 15 | <sub>Graz, Austria</sub> |
 | 530 | [Horst Beham](https://github.com/PredatH0r) <sub>&#64;PredatH0r</sub> | **102** | 10 | <sub>Austria</sub> |
 | 531 | [Matthias Mair](https://github.com/matmair) <sub>&#64;matmair</sub> | **101** | 100 | <sub>Tyrol, Austria</sub> |
@@ -1618,18 +1618,18 @@
 | 960 | [Stefan Heinz](https://github.com/StefanH-AT) <sub>&#64;StefanH-AT</sub> | **52** | 39 | <sub>Austria</sub> |
 | 961 | [Eshed Schacham](https://github.com/ashdnazg) <sub>&#64;ashdnazg</sub> | **52** | 36 | <sub>Vienna</sub> |
 | 962 | [Lisa Thamer](https://github.com/CandidDeer) <sub>&#64;CandidDeer</sub> | **52** | 36 | <sub>Feldkirchen, Austria, Europe</sub> |
-| 963 | [Can Duyar](https://github.com/CanDuyar) <sub>&#64;CanDuyar</sub> | **52** | 36 | <sub>Vienna, Austria</sub> |
-| 964 | [Eray Sari](https://github.com/EraySari) <sub>&#64;EraySari</sub> | **52** | 29 | <sub>Austria</sub> |
-| 965 | [Arief Purnama Muharram](https://github.com/ariefpurnamamuharram) <sub>&#64;ariefpurnamamuharram</sub> | **52** | 26 | <sub>Austria</sub> |
-| 966 | [Moriz Büsing](https://github.com/buesing) <sub>&#64;buesing</sub> | **52** | 22 | <sub>Vienna, Austria</sub> |
-| 967 | [Johannes Hofmanninger](https://github.com/JoHof) <sub>&#64;JoHof</sub> | **52** | 19 | <sub>Vienna, Austria</sub> |
-| 968 | [Davit Khachatryan](https://github.com/DavitKhach) <sub>&#64;DavitKhach</sub> | **52** | 1 | <sub>Austria</sub> |
-| 969 | [Andreas Burger](https://github.com/BurgerAndreas) <sub>&#64;BurgerAndreas</sub> | **52** | 0 | <sub>Vienna</sub> |
-| 970 | [JK1337](https://github.com/johnnyknoxville1337) <sub>&#64;johnnyknoxville1337</sub> | **51** | 97 | <sub>Austria</sub> |
-| 971 | [h44z](https://github.com/h44z) <sub>&#64;h44z</sub> | **51** | 89 | <sub>Austria</sub> |
-| 972 | [Vitaly Samigullin](https://github.com/pilosus) <sub>&#64;pilosus</sub> | **51** | 89 | <sub>Vienna, Austria</sub> |
-| 973 | [Tom Hatzer](https://github.com/tomhatzer) <sub>&#64;tomhatzer</sub> | **51** | 76 | <sub>Bregenz, Austria</sub> |
-| 974 | [Hannah Fluch](https://github.com/hannahfluch) <sub>&#64;hannahfluch</sub> | **51** | 55 | <sub>Vienna, Austria</sub> |
+| 963 | [Eray Sari](https://github.com/EraySari) <sub>&#64;EraySari</sub> | **52** | 29 | <sub>Austria</sub> |
+| 964 | [Arief Purnama Muharram](https://github.com/ariefpurnamamuharram) <sub>&#64;ariefpurnamamuharram</sub> | **52** | 26 | <sub>Austria</sub> |
+| 965 | [Moriz Büsing](https://github.com/buesing) <sub>&#64;buesing</sub> | **52** | 22 | <sub>Vienna, Austria</sub> |
+| 966 | [Johannes Hofmanninger](https://github.com/JoHof) <sub>&#64;JoHof</sub> | **52** | 19 | <sub>Vienna, Austria</sub> |
+| 967 | [Davit Khachatryan](https://github.com/DavitKhach) <sub>&#64;DavitKhach</sub> | **52** | 1 | <sub>Austria</sub> |
+| 968 | [Andreas Burger](https://github.com/BurgerAndreas) <sub>&#64;BurgerAndreas</sub> | **52** | 0 | <sub>Vienna</sub> |
+| 969 | [JK1337](https://github.com/johnnyknoxville1337) <sub>&#64;johnnyknoxville1337</sub> | **51** | 97 | <sub>Austria</sub> |
+| 970 | [h44z](https://github.com/h44z) <sub>&#64;h44z</sub> | **51** | 89 | <sub>Austria</sub> |
+| 971 | [Vitaly Samigullin](https://github.com/pilosus) <sub>&#64;pilosus</sub> | **51** | 89 | <sub>Vienna, Austria</sub> |
+| 972 | [Tom Hatzer](https://github.com/tomhatzer) <sub>&#64;tomhatzer</sub> | **51** | 76 | <sub>Bregenz, Austria</sub> |
+| 973 | [Hannah Fluch](https://github.com/hannahfluch) <sub>&#64;hannahfluch</sub> | **51** | 55 | <sub>Vienna, Austria</sub> |
+| 974 | [Can Duyar](https://github.com/CanDuyar) <sub>&#64;CanDuyar</sub> | **51** | 36 | <sub>Vienna, Austria</sub> |
 | 975 | [www.software.tirol](https://github.com/softwaretirol) <sub>&#64;softwaretirol</sub> | **51** | 31 | <sub>Austria - Tyrol</sub> |
 | 976 | [Andreas Ennemoser](https://github.com/chiefenne) <sub>&#64;chiefenne</sub> | **51** | 30 | <sub>Graz, Austria</sub> |
 | 977 | [Peter Schüller](https://github.com/peschue) <sub>&#64;peschue</sub> | **51** | 27 | <sub>Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,441 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/wolf-mtwo"><img src="https://avatars.githubusercontent.com/u/7588258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wolf-mtwo"><b>Rolf Mtwo</b></a><br><sub>&#64;wolf-mtwo</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">73</td>
 <td><sub>Cbba, Bolivia</sub></td>
 </tr>
@@ -1640,22 +1640,22 @@
 | 982 | [Mau](https://github.com/synapsido) <sub>&#64;synapsido</sub> | **4** | 16 | <sub>La Paz, Bolivia</sub> |
 | 983 | [Eliceo Conde](https://github.com/cocohard) <sub>&#64;cocohard</sub> | **4** | 15 | <sub>La Paz Bolivia</sub> |
 | 984 | [milser](https://github.com/miromero13) <sub>&#64;miromero13</sub> | **4** | 15 | <sub>Santa Cruz, Bolivia</sub> |
-| 985 | [Benjamin Castillo Eguez](https://github.com/benjiCastillo) <sub>&#64;benjiCastillo</sub> | **4** | 14 | <sub>Sucre, Bolivia</sub> |
-| 986 | [José Barros](https://github.com/JoseBarros98) <sub>&#64;JoseBarros98</sub> | **4** | 14 | <sub>Tarija</sub> |
-| 987 | [Jose Velasco Merida](https://github.com/JoseVelascoM) <sub>&#64;JoseVelascoM</sub> | **4** | 14 | <sub>Cochabamba - Bolivia</sub> |
-| 988 | [pattyto](https://github.com/pattyt0) <sub>&#64;pattyt0</sub> | **4** | 14 | <sub>cochabamba, Bolivia</sub> |
-| 989 | [Milton Loayza](https://github.com/1000ton) <sub>&#64;1000ton</sub> | **4** | 13 | <sub>Bolivia</sub> |
-| 990 | [Saul Fuentes](https://github.com/eliosfg) <sub>&#64;eliosfg</sub> | **4** | 13 | <sub>Cochabamba, Bolivia</sub> |
-| 991 | [María José Salinas](https://github.com/Mah0j0) <sub>&#64;Mah0j0</sub> | **4** | 13 | <sub>Bolivia</sub> |
-| 992 | [Melanie Yupanqui](https://github.com/melanieyl) <sub>&#64;melanieyl</sub> | **4** | 13 | <sub>Santa Cruz, Bolivia</sub> |
-| 993 | [HugoLora](https://github.com/Astel98) <sub>&#64;Astel98</sub> | **4** | 12 | <sub>Santa Cruz, Bolivia</sub> |
-| 994 | [Cristian Cuellar](https://github.com/ccuellar260) <sub>&#64;ccuellar260</sub> | **4** | 12 | <sub>Santa Cruz - Bolivia</sub> |
-| 995 | [Genaro Alvarez](https://github.com/GenaroAlvarez) <sub>&#64;GenaroAlvarez</sub> | **4** | 12 | <sub>Santa Cruz de la Sierra</sub> |
-| 996 | [Leonardo Garnica](https://github.com/Leo-garnica) <sub>&#64;Leo-garnica</sub> | **4** | 11 | <sub>Bolivia</sub> |
-| 997 | [Paul](https://github.com/PaulAndia) <sub>&#64;PaulAndia</sub> | **4** | 11 | <sub>Bolivia</sub> |
-| 998 | [Alejandro Olguin](https://github.com/AlejandroOlguin-am) <sub>&#64;AlejandroOlguin-am</sub> | **4** | 10 | <sub>Bolivia</sub> |
-| 999 | [Edd in Data](https://github.com/eddindata) <sub>&#64;eddindata</sub> | **4** | 10 | <sub>Cochabamba, Bolivia</sub> |
-| 1000 | [José David Nuñez](https://github.com/josedavidnup) <sub>&#64;josedavidnup</sub> | **4** | 10 | <sub>Santa Cruz de la Sierra</sub> |
+| 985 | [Pablo Jr Sierra](https://github.com/PabloJrSierra) <sub>&#64;PabloJrSierra</sub> | **4** | 15 | <sub>La Paz, Bolivia</sub> |
+| 986 | [Benjamin Castillo Eguez](https://github.com/benjiCastillo) <sub>&#64;benjiCastillo</sub> | **4** | 14 | <sub>Sucre, Bolivia</sub> |
+| 987 | [José Barros](https://github.com/JoseBarros98) <sub>&#64;JoseBarros98</sub> | **4** | 14 | <sub>Tarija</sub> |
+| 988 | [Jose Velasco Merida](https://github.com/JoseVelascoM) <sub>&#64;JoseVelascoM</sub> | **4** | 14 | <sub>Cochabamba - Bolivia</sub> |
+| 989 | [pattyto](https://github.com/pattyt0) <sub>&#64;pattyt0</sub> | **4** | 14 | <sub>cochabamba, Bolivia</sub> |
+| 990 | [Milton Loayza](https://github.com/1000ton) <sub>&#64;1000ton</sub> | **4** | 13 | <sub>Bolivia</sub> |
+| 991 | [Saul Fuentes](https://github.com/eliosfg) <sub>&#64;eliosfg</sub> | **4** | 13 | <sub>Cochabamba, Bolivia</sub> |
+| 992 | [María José Salinas](https://github.com/Mah0j0) <sub>&#64;Mah0j0</sub> | **4** | 13 | <sub>Bolivia</sub> |
+| 993 | [Melanie Yupanqui](https://github.com/melanieyl) <sub>&#64;melanieyl</sub> | **4** | 13 | <sub>Santa Cruz, Bolivia</sub> |
+| 994 | [HugoLora](https://github.com/Astel98) <sub>&#64;Astel98</sub> | **4** | 12 | <sub>Santa Cruz, Bolivia</sub> |
+| 995 | [Cristian Cuellar](https://github.com/ccuellar260) <sub>&#64;ccuellar260</sub> | **4** | 12 | <sub>Santa Cruz - Bolivia</sub> |
+| 996 | [Genaro Alvarez](https://github.com/GenaroAlvarez) <sub>&#64;GenaroAlvarez</sub> | **4** | 12 | <sub>Santa Cruz de la Sierra</sub> |
+| 997 | [Leonardo Garnica](https://github.com/Leo-garnica) <sub>&#64;Leo-garnica</sub> | **4** | 11 | <sub>Bolivia</sub> |
+| 998 | [Paul](https://github.com/PaulAndia) <sub>&#64;PaulAndia</sub> | **4** | 11 | <sub>Bolivia</sub> |
+| 999 | [Alejandro Olguin](https://github.com/AlejandroOlguin-am) <sub>&#64;AlejandroOlguin-am</sub> | **4** | 10 | <sub>Bolivia</sub> |
+| 1000 | [Edd in Data](https://github.com/eddindata) <sub>&#64;eddindata</sub> | **4** | 10 | <sub>Cochabamba, Bolivia</sub> |
 
 </details>
 
@@ -1666,9 +1666,9 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| La Paz | 121 | ████████ | #4 <a href="https://github.com/lizarragadev">&#64;lizarragadev</a> |
-| Cochabamba | 105 | ███████ | #2 <a href="https://github.com/nicobytes">&#64;nicobytes</a> |
-| Santa Cruz de la Sierra | 84 | █████▌ | #7 <a href="https://github.com/antonelladev">&#64;antonelladev</a> |
+| La Paz | 122 | ████████ | #4 <a href="https://github.com/lizarragadev">&#64;lizarragadev</a> |
+| Cochabamba | 105 | ██████▉ | #2 <a href="https://github.com/nicobytes">&#64;nicobytes</a> |
+| Santa Cruz de la Sierra | 83 | █████▌ | #7 <a href="https://github.com/antonelladev">&#64;antonelladev</a> |
 | Santa Cruz | 74 | ████▉ | #52 <a href="https://github.com/profjcp">&#64;profjcp</a> |
 | La Paz - Bolivia | 40 | ██▋ | #35 <a href="https://github.com/OmarRMC">&#64;OmarRMC</a> |
 | Santa Cruz - Bolivia | 32 | ██▏ | #62 <a href="https://github.com/svjchrysler">&#64;svjchrysler</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,156 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,151 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 108 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

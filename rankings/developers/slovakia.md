@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/mostypc123"><img src="https://avatars.githubusercontent.com/u/140317448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostypc123"><b>Juraj Kollár</b></a><br><sub>&#64;mostypc123</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">84</td>
 <td><sub>Slovakia</sub></td>
 </tr>
@@ -845,13 +845,13 @@
 | 211 | [Hamper](https://github.com/teoobarca) <sub>&#64;teoobarca</sub> | **42** | 54 | <sub>Košice, Slovakia</sub> |
 | 212 | [Rafael Korbaš](https://github.com/refi93) <sub>&#64;refi93</sub> | **42** | 46 | <sub>Bratislava, Slovakia</sub> |
 | 213 | [citruslee](https://github.com/citruslee) <sub>&#64;citruslee</sub> | **42** | 32 | <sub>Bratislava, Slovakia</sub> |
-| 214 | [Dávid Kopnický](https://github.com/KopnickyDavid) <sub>&#64;KopnickyDavid</sub> | **42** | 28 | <sub>Slovakia</sub> |
-| 215 | [Adam Kiss](https://github.com/adamkiss) <sub>&#64;adamkiss</sub> | **41** | 140 | <sub>Slovakia</sub> |
-| 216 | [Valery Kokanov](https://github.com/dehrom) <sub>&#64;dehrom</sub> | **41** | 46 | <sub>Slovakia, Bratislava</sub> |
-| 217 | [Martin Ždila](https://github.com/zdila) <sub>&#64;zdila</sub> | **41** | 44 | <sub>Košice, Slovakia</sub> |
-| 218 | [mike](https://github.com/pilot2254) <sub>&#64;pilot2254</sub> | **41** | 43 | <sub>Slovakia</sub> |
-| 219 | [mirek](https://github.com/bletvaska) <sub>&#64;bletvaska</sub> | **41** | 42 | <sub>Slovakia</sub> |
-| 220 | [Adam Stipak](https://github.com/newPOPE) <sub>&#64;newPOPE</sub> | **41** | 31 | <sub>Bratislava, Slovakia</sub> |
+| 214 | [Adam Stipak](https://github.com/newPOPE) <sub>&#64;newPOPE</sub> | **42** | 31 | <sub>Bratislava, Slovakia</sub> |
+| 215 | [Dávid Kopnický](https://github.com/KopnickyDavid) <sub>&#64;KopnickyDavid</sub> | **42** | 28 | <sub>Slovakia</sub> |
+| 216 | [Adam Kiss](https://github.com/adamkiss) <sub>&#64;adamkiss</sub> | **41** | 140 | <sub>Slovakia</sub> |
+| 217 | [Valery Kokanov](https://github.com/dehrom) <sub>&#64;dehrom</sub> | **41** | 46 | <sub>Slovakia, Bratislava</sub> |
+| 218 | [Martin Ždila](https://github.com/zdila) <sub>&#64;zdila</sub> | **41** | 44 | <sub>Košice, Slovakia</sub> |
+| 219 | [mike](https://github.com/pilot2254) <sub>&#64;pilot2254</sub> | **41** | 43 | <sub>Slovakia</sub> |
+| 220 | [mirek](https://github.com/bletvaska) <sub>&#64;bletvaska</sub> | **41** | 42 | <sub>Slovakia</sub> |
 | 221 | [Martin Rajniak](https://github.com/MartinRajniak) <sub>&#64;MartinRajniak</sub> | **41** | 24 | <sub>Slovakia</sub> |
 | 222 | [Gergely Takács](https://github.com/gergelytakacs) <sub>&#64;gergelytakacs</sub> | **41** | 18 | <sub>Dunajska Streda, Slovakia</sub> |
 | 223 | [Michal Zuber](https://github.com/mikaelz) <sub>&#64;mikaelz</sub> | **40** | 91 | <sub>Slovakia</sub> |
@@ -1326,9 +1326,9 @@
 | 676 | [Ivan Novosad](https://github.com/ivannovosad) <sub>&#64;ivannovosad</sub> | **14** | 23 | <sub>Slovakia</sub> |
 | 677 | [Pavol Rajzak](https://github.com/rapasoft) <sub>&#64;rapasoft</sub> | **14** | 23 | <sub>Slovakia</sub> |
 | 678 | [Santiago Gonzalez Cuellar](https://github.com/Santiago244) <sub>&#64;Santiago244</sub> | **14** | 23 | <sub>Slovakia</sub> |
-| 679 | [danoboss1](https://github.com/danoboss1) <sub>&#64;danoboss1</sub> | **14** | 22 | <sub>Slovakia</sub> |
-| 680 | [lubosdz](https://github.com/lubosdz) <sub>&#64;lubosdz</sub> | **14** | 22 | <sub>Slovakia</sub> |
-| 681 | [Juraj](https://github.com/virtualvoid) <sub>&#64;virtualvoid</sub> | **14** | 22 | <sub>Slovakia</sub> |
+| 679 | [Juraj](https://github.com/virtualvoid) <sub>&#64;virtualvoid</sub> | **14** | 23 | <sub>Slovakia</sub> |
+| 680 | [danoboss1](https://github.com/danoboss1) <sub>&#64;danoboss1</sub> | **14** | 22 | <sub>Slovakia</sub> |
+| 681 | [lubosdz](https://github.com/lubosdz) <sub>&#64;lubosdz</sub> | **14** | 22 | <sub>Slovakia</sub> |
 | 682 | [Robert Barcik](https://github.com/robertbarcik) <sub>&#64;robertbarcik</sub> | **14** | 21 | <sub>Bratislava</sub> |
 | 683 | [Marián Kadaňka](https://github.com/marian-kadanka) <sub>&#64;marian-kadanka</sub> | **14** | 19 | <sub>Prešov, Slovakia</sub> |
 | 684 | [Martin Hauskrecht](https://github.com/martinhaus) <sub>&#64;martinhaus</sub> | **14** | 19 | <sub>Bratislava, Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 21 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

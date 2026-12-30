@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:45:56.508Z",
 "terms": {"count":135,"fingerprint":"135:1400dde9"},
-"termIndex": 42,
+"termIndex": 45,
 "specIndex": 0,
 "active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":484,"pages":397,"accounts":12427},
-"updatedAt": "2026-12-30T01:47:48.636Z"
+"stats": {"requests":490,"pages":403,"accounts":12430},
+"updatedAt": "2026-12-30T03:44:58.408Z"
 }

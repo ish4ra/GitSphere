@@ -736,10 +736,10 @@
 | 102 | [Filipp Kulin](https://github.com/schors) <sub>&#64;schors</sub> | **70** | 32 | <sub>Vilnius, Lithuania</sub> |
 | 103 | [Tomas Zigmantavičius](https://github.com/tomzig16) <sub>&#64;tomzig16</sub> | **70** | 22 | <sub>Lithuania</sub> |
 | 104 | [Laimonas Mileska](https://github.com/LM-loleris) <sub>&#64;LM-loleris</sub> | **70** | 2 | <sub>Lithuania</sub> |
-| 105 | [Vidmantas Kabošis](https://github.com/vidmantas) <sub>&#64;vidmantas</sub> | **69** | 15 | <sub>Vilnius, Lithuania</sub> |
-| 106 | [Tomas Vaičiūnas](https://github.com/RunMilkyWay) <sub>&#64;RunMilkyWay</sub> | **69** | 6 | <sub>Panevežys, Lithuania</sub> |
-| 107 | [Vincas Stonys](https://github.com/vincaslt) <sub>&#64;vincaslt</sub> | **68** | 84 | <sub>Vilnius, Lithuania</sub> |
-| 108 | [Arūnas Liuiza](https://github.com/ideag) <sub>&#64;ideag</sub> | **68** | 71 | <sub>Kaunas, Lithuania</sub> |
+| 105 | [Arūnas Liuiza](https://github.com/ideag) <sub>&#64;ideag</sub> | **69** | 71 | <sub>Kaunas, Lithuania</sub> |
+| 106 | [Vidmantas Kabošis](https://github.com/vidmantas) <sub>&#64;vidmantas</sub> | **69** | 15 | <sub>Vilnius, Lithuania</sub> |
+| 107 | [Tomas Vaičiūnas](https://github.com/RunMilkyWay) <sub>&#64;RunMilkyWay</sub> | **69** | 6 | <sub>Panevežys, Lithuania</sub> |
+| 108 | [Vincas Stonys](https://github.com/vincaslt) <sub>&#64;vincaslt</sub> | **68** | 84 | <sub>Vilnius, Lithuania</sub> |
 | 109 | [Gytis Ivaskevicius](https://github.com/gytis-ivaskevicius) <sub>&#64;gytis-ivaskevicius</sub> | **68** | 0 | <sub>Vilnius</sub> |
 | 110 | [Zil Norvilis](https://github.com/zilton7) <sub>&#64;zilton7</sub> | **67** | 94 | <sub>Lithuania</sub> |
 | 111 | [Vytautas](https://github.com/vytkuklys) <sub>&#64;vytkuklys</sub> | **67** | 76 | <sub>Lithuania</sub> |
@@ -1057,7 +1057,7 @@
 | 415 | [Valentin](https://github.com/vasnake) <sub>&#64;vasnake</sub> | **21** | 45 | <sub>Klaipėda, Lithuania</sub> |
 | 416 | [Vaidas Lungis](https://github.com/vaidas-lungis) <sub>&#64;vaidas-lungis</sub> | **21** | 42 | <sub>Kaunas, Lithuania</sub> |
 | 417 | [Sarunas](https://github.com/Grigaliunas) <sub>&#64;Grigaliunas</sub> | **21** | 32 | <sub>Lithuania</sub> |
-| 418 | [Rhevin F](https://github.com/Rhevin) <sub>&#64;Rhevin</sub> | **21** | 24 | <sub>Lithuania</sub> |
+| 418 | [Rhevin F](https://github.com/Rhevin) <sub>&#64;Rhevin</sub> | **21** | 26 | <sub>Lithuania</sub> |
 | 419 | [Ignas Mikolaitis](https://github.com/ignuxas) <sub>&#64;ignuxas</sub> | **21** | 20 | <sub>Kaunas, Lithuania</sub> |
 | 420 | [Artūras Serackis](https://github.com/serackis) <sub>&#64;serackis</sub> | **21** | 20 | <sub>Lithuania</sub> |
 | 421 | [Gabrielė Rinkevičiūtė](https://github.com/zhemepatis) <sub>&#64;zhemepatis</sub> | **21** | 20 | <sub>Vilnius, Lithuania</sub> |
@@ -1681,8 +1681,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,395 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 42 of 135 in round 1.
+- Organizations are excluded. 2,385 attributed developers are tracked; the cutoff is 9 followers.
+- **Location discovery:** term 45 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -868,8 +868,8 @@
 | 234 | [Thanos Valimitis](https://github.com/Reckonyd) <sub>&#64;Reckonyd</sub> | **106** | 3 | <sub>Athens, Greece</sub> |
 | 235 | [Mark Papadakis](https://github.com/markpapadakis) <sub>&#64;markpapadakis</sub> | **105** | 20 | <sub>Crete, Greece</sub> |
 | 236 | [Vassilis Serasidis](https://github.com/Serasidis) <sub>&#64;Serasidis</sub> | **105** | 20 | <sub>Thessaloniki, Greece</sub> |
-| 237 | [Nikos Katrakoulis](https://github.com/NikosKatrakoulis) <sub>&#64;NikosKatrakoulis</sub> | **105** | 5 | <sub>Athens, Greece</sub> |
-| 238 | [Shresth Agrawal](https://github.com/shresthagrawal) <sub>&#64;shresthagrawal</sub> | **104** | 49 | <sub>Greece</sub> |
+| 237 | [Shresth Agrawal](https://github.com/shresthagrawal) <sub>&#64;shresthagrawal</sub> | **104** | 49 | <sub>Greece</sub> |
+| 238 | [Nikos Katrakoulis](https://github.com/NikosKatrakoulis) <sub>&#64;NikosKatrakoulis</sub> | **104** | 5 | <sub>Athens, Greece</sub> |
 | 239 | [Konstantinos Margaritis](https://github.com/margaritis) <sub>&#64;margaritis</sub> | **103** | 121 | <sub>Greece</sub> |
 | 240 | [Giorgos Iliopoulos](https://github.com/gioiliop7) <sub>&#64;gioiliop7</sub> | **103** | 50 | <sub>Athens,Greece</sub> |
 | 241 | [Michael Michailidis](https://github.com/mmick66) <sub>&#64;mmick66</sub> | **103** | 29 | <sub>Athens, Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

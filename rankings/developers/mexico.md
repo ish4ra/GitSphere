@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/LeonidasEsteban"><img src="https://avatars.githubusercontent.com/u/1150114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeonidasEsteban"><b>Leonidas Esteban</b></a><br><sub>&#64;LeonidasEsteban</sub></td>
-<td align="right"><b>5,091</b></td>
+<td align="right"><b>5,092</b></td>
 <td align="right">210</td>
 <td><sub>Ciudad de México</sub></td>
 </tr>
@@ -1069,12 +1069,12 @@
 | 427 | [Alfredo Garbuno Iñigo](https://github.com/agarbuno) <sub>&#64;agarbuno</sub> | **103** | 93 | <sub>Mexico City</sub> |
 | 428 | [Fernando Trasviña](https://github.com/azendal) <sub>&#64;azendal</sub> | **103** | 40 | <sub>Mexico</sub> |
 | 429 | [Victor Yoalli](https://github.com/victoryoalli) <sub>&#64;victoryoalli</sub> | **103** | 39 | <sub>Mexico</sub> |
-| 430 | [Angel](https://github.com/ITSECT3R) <sub>&#64;ITSECT3R</sub> | **103** | 14 | <sub>Mexico</sub> |
-| 431 | [Uri Herrera](https://github.com/UriHerrera) <sub>&#64;UriHerrera</sub> | **103** | 2 | <sub>Coacalco, México</sub> |
-| 432 | [Rodrigo H. Mota](https://github.com/RHDZMOTA) <sub>&#64;RHDZMOTA</sub> | **102** | 153 | <sub>GDL, MX</sub> |
-| 433 | [Andres Araujo](https://github.com/andresaraujo) <sub>&#64;andresaraujo</sub> | **102** | 99 | <sub>Mexico</sub> |
-| 434 | [Eduardo](https://github.com/wero1414) <sub>&#64;wero1414</sub> | **102** | 64 | <sub>Mex</sub> |
-| 435 | [Mark Tellez](https://github.com/marktellez) <sub>&#64;marktellez</sub> | **102** | 9 | <sub>CDMX, Mexico</sub> |
+| 430 | [Rodrigo H. Mota](https://github.com/RHDZMOTA) <sub>&#64;RHDZMOTA</sub> | **102** | 153 | <sub>GDL, MX</sub> |
+| 431 | [Andres Araujo](https://github.com/andresaraujo) <sub>&#64;andresaraujo</sub> | **102** | 99 | <sub>Mexico</sub> |
+| 432 | [Eduardo](https://github.com/wero1414) <sub>&#64;wero1414</sub> | **102** | 64 | <sub>Mex</sub> |
+| 433 | [Angel](https://github.com/ITSECT3R) <sub>&#64;ITSECT3R</sub> | **102** | 14 | <sub>Mexico</sub> |
+| 434 | [Mark Tellez](https://github.com/marktellez) <sub>&#64;marktellez</sub> | **102** | 9 | <sub>CDMX, Mexico</sub> |
+| 435 | [Uri Herrera](https://github.com/UriHerrera) <sub>&#64;UriHerrera</sub> | **102** | 2 | <sub>Coacalco, México</sub> |
 | 436 | [Dante Castelán Carpinteyro](https://github.com/dantecc10) <sub>&#64;dantecc10</sub> | **101** | 108 | <sub>Puebla, Puebla.</sub> |
 | 437 | [Juan Glez](https://github.com/SirJohn72-script) <sub>&#64;SirJohn72-script</sub> | **101** | 36 | <sub>CDMX</sub> |
 | 438 | [Jesús Castro](https://github.com/jcstr) <sub>&#64;jcstr</sub> | **101** | 24 | <sub>Jalisco, México</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

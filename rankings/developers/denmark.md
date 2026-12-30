@@ -1232,9 +1232,9 @@
 | 582 | [Elis Popescu](https://github.com/elisescu) <sub>&#64;elisescu</sub> | **70** | 153 | <sub>Copenhagen, Denmark</sub> |
 | 583 | [Cameron](https://github.com/CKolkey) <sub>&#64;CKolkey</sub> | **70** | 80 | <sub>Denmark</sub> |
 | 584 | [Tethys Svensson](https://github.com/TethysSvensson) <sub>&#64;TethysSvensson</sub> | **70** | 64 | <sub>Copenhagen, Denmark</sub> |
-| 585 | [Mikkel Kirkgaard Nielsen](https://github.com/mikini) <sub>&#64;mikini</sub> | **70** | 53 | <sub>Esbjerg, Denmark</sub> |
-| 586 | [Amanda Graven](https://github.com/agraven) <sub>&#64;agraven</sub> | **70** | 49 | <sub>Denmark</sub> |
-| 587 | [Ozan Karaali](https://github.com/ozankaraali) <sub>&#64;ozankaraali</sub> | **70** | 47 | <sub>Copenhagen, Denmark</sub> |
+| 585 | [Amanda Graven](https://github.com/agraven) <sub>&#64;agraven</sub> | **70** | 49 | <sub>Denmark</sub> |
+| 586 | [Ozan Karaali](https://github.com/ozankaraali) <sub>&#64;ozankaraali</sub> | **70** | 47 | <sub>Copenhagen, Denmark</sub> |
+| 587 | [Anders G. Jørgensen](https://github.com/Spirit55555) <sub>&#64;Spirit55555</sub> | **70** | 41 | <sub>Denmark</sub> |
 | 588 | [Per Storgaard Laursen](https://github.com/perl-easj) <sub>&#64;perl-easj</sub> | **70** | 16 | <sub>Roskilde, Denmark</sub> |
 | 589 | [Daniel Bergløv](https://github.com/dbergloev) <sub>&#64;dbergloev</sub> | **70** | 14 | <sub>Denmark</sub> |
 | 590 | [Pepa Atanasova](https://github.com/apepa) <sub>&#64;apepa</sub> | **70** | 10 | <sub>Copenhagen, Denmark</sub> |
@@ -1247,17 +1247,17 @@
 | 597 | [Bas Spitters](https://github.com/spitters) <sub>&#64;spitters</sub> | **69** | 75 | <sub>Denmark</sub> |
 | 598 | [Jeppe Reinhold](https://github.com/JReinhold) <sub>&#64;JReinhold</sub> | **69** | 69 | <sub>Skals, Denmark</sub> |
 | 599 | [tympanix](https://github.com/tympanix) <sub>&#64;tympanix</sub> | **69** | 42 | <sub>Denmark</sub> |
-| 600 | [Anders G. Jørgensen](https://github.com/Spirit55555) <sub>&#64;Spirit55555</sub> | **69** | 41 | <sub>Denmark</sub> |
-| 601 | [Cosmin Catalin SANDA](https://github.com/cosmincatalin) <sub>&#64;cosmincatalin</sub> | **69** | 38 | <sub>Copenhagen, Denmark</sub> |
-| 602 | [Mads Odgaard](https://github.com/madsodgaard) <sub>&#64;madsodgaard</sub> | **69** | 38 | <sub>Denmark</sub> |
-| 603 | [Steffen Fagerström Christensen](https://github.com/steffentchr) <sub>&#64;steffentchr</sub> | **69** | 35 | <sub>Copenhagen, Denmark</sub> |
-| 604 | [Ole Holm Nielsen](https://github.com/OleHolmNielsen) <sub>&#64;OleHolmNielsen</sub> | **69** | 28 | <sub>Kgs. Lyngby, Denmark</sub> |
-| 605 | [John Acosta](https://github.com/acostajohn) <sub>&#64;acostajohn</sub> | **69** | 22 | <sub>Copenhagen, Denmark</sub> |
-| 606 | [Anna Rogers](https://github.com/annargrs) <sub>&#64;annargrs</sub> | **69** | 20 | <sub>Copenhagen, Denmark</sub> |
-| 607 | [Na&#39;Tosha Bard](https://github.com/natosha) <sub>&#64;natosha</sub> | **69** | 4 | <sub>Copenhagen, Denmark</sub> |
-| 608 | [Mads B. Cordes](https://github.com/Mobilpadde) <sub>&#64;Mobilpadde</sub> | **68** | 118 | <sub>Odense, Denmark</sub> |
-| 609 | [Astrid](https://github.com/xSke) <sub>&#64;xSke</sub> | **68** | 68 | <sub>Denmark</sub> |
-| 610 | [Pourya](https://github.com/pouryaghazizadeh) <sub>&#64;pouryaghazizadeh</sub> | **68** | 55 | <sub>Denmark</sub> |
+| 600 | [Cosmin Catalin SANDA](https://github.com/cosmincatalin) <sub>&#64;cosmincatalin</sub> | **69** | 38 | <sub>Copenhagen, Denmark</sub> |
+| 601 | [Mads Odgaard](https://github.com/madsodgaard) <sub>&#64;madsodgaard</sub> | **69** | 38 | <sub>Denmark</sub> |
+| 602 | [Steffen Fagerström Christensen](https://github.com/steffentchr) <sub>&#64;steffentchr</sub> | **69** | 35 | <sub>Copenhagen, Denmark</sub> |
+| 603 | [Ole Holm Nielsen](https://github.com/OleHolmNielsen) <sub>&#64;OleHolmNielsen</sub> | **69** | 28 | <sub>Kgs. Lyngby, Denmark</sub> |
+| 604 | [John Acosta](https://github.com/acostajohn) <sub>&#64;acostajohn</sub> | **69** | 22 | <sub>Copenhagen, Denmark</sub> |
+| 605 | [Anna Rogers](https://github.com/annargrs) <sub>&#64;annargrs</sub> | **69** | 20 | <sub>Copenhagen, Denmark</sub> |
+| 606 | [Na&#39;Tosha Bard](https://github.com/natosha) <sub>&#64;natosha</sub> | **69** | 4 | <sub>Copenhagen, Denmark</sub> |
+| 607 | [Mads B. Cordes](https://github.com/Mobilpadde) <sub>&#64;Mobilpadde</sub> | **68** | 118 | <sub>Odense, Denmark</sub> |
+| 608 | [Astrid](https://github.com/xSke) <sub>&#64;xSke</sub> | **68** | 68 | <sub>Denmark</sub> |
+| 609 | [Pourya](https://github.com/pouryaghazizadeh) <sub>&#64;pouryaghazizadeh</sub> | **68** | 55 | <sub>Denmark</sub> |
+| 610 | [Mikkel Kirkgaard Nielsen](https://github.com/mikini) <sub>&#64;mikini</sub> | **68** | 53 | <sub>Esbjerg, Denmark</sub> |
 | 611 | [Klaus Jensen](https://github.com/birkelund) <sub>&#64;birkelund</sub> | **68** | 44 | <sub>Copenhagen, Denmark</sub> |
 | 612 | [Fiammetta Caccavale](https://github.com/FiammettaC) <sub>&#64;FiammettaC</sub> | **68** | 22 | <sub>Denmark</sub> |
 | 613 | [Ionut Nedelcu](https://github.com/INedelcu) <sub>&#64;INedelcu</sub> | **68** | 21 | <sub>Copenhagen, Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,446 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,441 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

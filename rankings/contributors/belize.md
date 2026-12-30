@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/AlexDev404"><img src="https://avatars.githubusercontent.com/u/34188635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexDev404"><b>Immanuel Daviel A. Garcia</b></a><br><sub>&#64;AlexDev404 · 107 followers</sub></td>
+<td><a href="https://github.com/AlexDev404"><img src="https://avatars.githubusercontent.com/u/34188635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexDev404"><b>Immanuel Daviel A. Garcia</b></a><br><sub>&#64;AlexDev404 · 106 followers</sub></td>
 <td align="right"><b>479</b></td>
 <td align="right">342</td>
 <td align="right">53</td>

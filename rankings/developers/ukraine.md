@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Magerko"><img src="https://avatars.githubusercontent.com/u/192038783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Magerko"><b>Maks</b></a><br><sub>&#64;Magerko</sub></td>
-<td align="right"><b>964</b></td>
+<td align="right"><b>965</b></td>
 <td align="right">31</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -1079,11 +1079,11 @@
 | 437 | [Roman Fedorov](https://github.com/studentutu) <sub>&#64;studentutu</sub> | **105** | 535 | <sub>Lviv, Ukraine</sub> |
 | 438 | [Nomadic](https://github.com/n0madic) <sub>&#64;n0madic</sub> | **105** | 148 | <sub>Ukraine</sub> |
 | 439 | [nelfo](https://github.com/nelfo) <sub>&#64;nelfo</sub> | **105** | 4 | <sub>Ukraine</sub> |
-| 440 | [Ivan Demchuk](https://github.com/Demivan) <sub>&#64;Demivan</sub> | **104** | 141 | <sub>Lviv, Ukraine</sub> |
+| 440 | [Ivan Demchuk](https://github.com/Demivan) <sub>&#64;Demivan</sub> | **104** | 145 | <sub>Lviv, Ukraine</sub> |
 | 441 | [Oleg Kaluzny](https://github.com/OKaluzny) <sub>&#64;OKaluzny</sub> | **104** | 38 | <sub>Ukraine</sub> |
-| 442 | [Vasilivich](https://github.com/Vasilivi4) <sub>&#64;Vasilivi4</sub> | **104** | 31 | <sub>Nikolaev, Pervomajsk</sub> |
-| 443 | [Serhii Mudryk](https://github.com/msoap) <sub>&#64;msoap</sub> | **104** | 24 | <sub>Kyiv, Ukraine</sub> |
-| 444 | [Mykola Mud&#96;](https://github.com/mudmykola) <sub>&#64;mudmykola</sub> | **103** | 48 | <sub>Khmelnytskyi, Ukraine</sub> |
+| 442 | [Serhii Mudryk](https://github.com/msoap) <sub>&#64;msoap</sub> | **104** | 24 | <sub>Kyiv, Ukraine</sub> |
+| 443 | [Mykola Mud&#96;](https://github.com/mudmykola) <sub>&#64;mudmykola</sub> | **103** | 48 | <sub>Khmelnytskyi, Ukraine</sub> |
+| 444 | [Vasilivich](https://github.com/Vasilivi4) <sub>&#64;Vasilivi4</sub> | **103** | 31 | <sub>Nikolaev, Pervomajsk</sub> |
 | 445 | [Serhiy Sokol](https://github.com/SokolSerhiy) <sub>&#64;SokolSerhiy</sub> | **103** | 14 | <sub>Lviv, Ukraine</sub> |
 | 446 | [Alexander Bruy](https://github.com/alexbruy) <sub>&#64;alexbruy</sub> | **103** | 12 | <sub>Ukraine</sub> |
 | 447 | [Konstantin Nosov](https://github.com/nosovk) <sub>&#64;nosovk</sub> | **102** | 142 | <sub>Kiev</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

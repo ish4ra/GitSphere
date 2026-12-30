@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/CJPD00"><img src="https://avatars.githubusercontent.com/u/126727599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJPD00"><b>CJPD00</b></a><br><sub>&#64;CJPD00</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">26</td>
-<td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/sdleffler"><img src="https://avatars.githubusercontent.com/u/5241142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdleffler"><b>Shea Leffler</b></a><br><sub>&#64;sdleffler</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">101</td>
 <td><sub>Briones, California</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/CJPD00"><img src="https://avatars.githubusercontent.com/u/126727599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJPD00"><b>CJPD00</b></a><br><sub>&#64;CJPD00</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">26</td>
+<td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,472 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,471 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

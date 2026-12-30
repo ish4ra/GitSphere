@@ -1367,9 +1367,9 @@
 | 717 | [Karina Fernandez](https://github.com/KarinaFernandez) <sub>&#64;KarinaFernandez</sub> | **15** | 23 | <sub>Uruguay</sub> |
 | 718 | [Santiago Estrago](https://github.com/santiestra) <sub>&#64;santiestra</sub> | **15** | 23 | <sub>Montevideo, Uruguay</sub> |
 | 719 | [Yuri](https://github.com/yrvn) <sub>&#64;yrvn</sub> | **15** | 23 | <sub>Uruguay</sub> |
-| 720 | [Alexis Baladón](https://github.com/AlexisBaladon) <sub>&#64;AlexisBaladon</sub> | **15** | 21 | <sub>Canelones, Uruguay</sub> |
-| 721 | [Carlos Joel Lorenzo](https://github.com/KhozmoS) <sub>&#64;KhozmoS</sub> | **15** | 21 | <sub>Uruguay</sub> |
-| 722 | [frache](https://github.com/luccafrachelle) <sub>&#64;luccafrachelle</sub> | **15** | 21 | <sub>Montevideo,Urugay</sub> |
+| 720 | [frache](https://github.com/luccafrachelle) <sub>&#64;luccafrachelle</sub> | **15** | 22 | <sub>Montevideo,Urugay</sub> |
+| 721 | [Alexis Baladón](https://github.com/AlexisBaladon) <sub>&#64;AlexisBaladon</sub> | **15** | 21 | <sub>Canelones, Uruguay</sub> |
+| 722 | [Carlos Joel Lorenzo](https://github.com/KhozmoS) <sub>&#64;KhozmoS</sub> | **15** | 21 | <sub>Uruguay</sub> |
 | 723 | [Raisa Figueiredo](https://github.com/raoliverf) <sub>&#64;raoliverf</sub> | **15** | 20 | <sub>Montevideo, Uruguay</sub> |
 | 724 | [LCobham](https://github.com/LCobham) <sub>&#64;LCobham</sub> | **15** | 19 | <sub>Uruguay</sub> |
 | 725 | [Lucas Olivera](https://github.com/LMOlivera) <sub>&#64;LMOlivera</sub> | **15** | 19 | <sub>Montevideo, Uruguay</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 12 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

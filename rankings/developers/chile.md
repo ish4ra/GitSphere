@@ -847,7 +847,7 @@
 | 213 | [Hannele Ruiz](https://github.com/justalemon) <sub>&#64;justalemon</sub> | **87** | 97 | <sub>Santiago, Chile</sub> |
 | 214 | [Matías Muñoz Espinoza](https://github.com/MatiasVME) <sub>&#64;MatiasVME</sub> | **87** | 75 | <sub>Chile, Chillan</sub> |
 | 215 | [Luis Alejandro Salcedo](https://github.com/LuisAlejandroSalcedo) <sub>&#64;LuisAlejandroSalcedo</sub> | **87** | 68 | <sub>Chile</sub> |
-| 216 | [3ky](https://github.com/dcollaoa) <sub>&#64;dcollaoa</sub> | **87** | 54 | <sub>Chile</sub> |
+| 216 | [3ky](https://github.com/dcollaoa) <sub>&#64;dcollaoa</sub> | **87** | 58 | <sub>Chile</sub> |
 | 217 | [Eric K.](https://github.com/Nyveon) <sub>&#64;Nyveon</sub> | **87** | 36 | <sub>Santiago, Chile</sub> |
 | 218 | [Álex Acuña Viera](https://github.com/kyuumeitai) <sub>&#64;kyuumeitai</sub> | **86** | 159 | <sub>Santiago, Chile</sub> |
 | 219 | [Leonardo Gatica](https://github.com/lgaticaq) <sub>&#64;lgaticaq</sub> | **86** | 96 | <sub>Chiguayante, Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

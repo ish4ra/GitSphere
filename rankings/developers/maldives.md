@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 887</sub> | <a href="../contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟢 372</sub></a> |
+| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 887</sub> | <a href="../contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟢 370</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -949,8 +949,8 @@
 | 307 | [Mohamed Riuman](https://github.com/riuman21) <sub>&#64;riuman21</sub> | **1** | 20 | <sub>Maldives</sub> |
 | 308 | [Adam Dawood](https://github.com/BlazeMV) <sub>&#64;BlazeMV</sub> | **1** | 19 | <sub>Malé, Maldives</sub> |
 | 309 | [Mohamed Wishan](https://github.com/wuksoy) <sub>&#64;wuksoy</sub> | **1** | 14 | <sub>Maldives</sub> |
-| 310 | [Ashaal Atheef](https://github.com/ashaalatheef021) <sub>&#64;ashaalatheef021</sub> | **1** | 13 | <sub>Maldives</sub> |
-| 311 | [abunawwaar](https://github.com/abunawwaar) <sub>&#64;abunawwaar</sub> | **1** | 12 | <sub>Maldives</sub> |
+| 310 | [abunawwaar](https://github.com/abunawwaar) <sub>&#64;abunawwaar</sub> | **1** | 13 | <sub>Maldives</sub> |
+| 311 | [Ashaal Atheef](https://github.com/ashaalatheef021) <sub>&#64;ashaalatheef021</sub> | **1** | 13 | <sub>Maldives</sub> |
 | 312 | [Ahmed Shaamil](https://github.com/Enxyphered) <sub>&#64;Enxyphered</sub> | **1** | 11 | <sub>Maldives</sub> |
 | 313 | [Ismaeel.MI](https://github.com/LEH004) <sub>&#64;LEH004</sub> | **1** | 11 | <sub>Maldives</sub> |
 | 314 | [Anoo555](https://github.com/Anoo555) <sub>&#64;Anoo555</sub> | **1** | 10 | <sub>Maldives</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 906</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 911</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1152,9 +1152,9 @@
 | 502 | [HalaHyasat](https://github.com/HalaHyasat) <sub>&#64;HalaHyasat</sub> | **19** | 19 | <sub>Jordan - Al Salt</sub> |
 | 503 | [Waed Dawaghreh](https://github.com/Waed-Dawaghreh) <sub>&#64;Waed-Dawaghreh</sub> | **19** | 19 | <sub>Jordan</sub> |
 | 504 | [Ali Alemami](https://github.com/ali-alemami) <sub>&#64;ali-alemami</sub> | **19** | 17 | <sub>Amman, Jordan</sub> |
-| 505 | [Dua&#39;a Hammo](https://github.com/DuaaHammo) <sub>&#64;DuaaHammo</sub> | **19** | 14 | <sub>Jordan</sub> |
-| 506 | [Mohammad AbuHaweleh](https://github.com/MohammadAbuHaweleh) <sub>&#64;MohammadAbuHaweleh</sub> | **19** | 13 | <sub>jordan</sub> |
-| 507 | [ABDULLAH ADAILEH](https://github.com/abdullahadaileh) <sub>&#64;abdullahadaileh</sub> | **19** | 11 | <sub>Jordan &#124; Aqaba</sub> |
+| 505 | [ABDULLAH ADAILEH](https://github.com/abdullahadaileh) <sub>&#64;abdullahadaileh</sub> | **19** | 14 | <sub>Jordan &#124; Aqaba</sub> |
+| 506 | [Dua&#39;a Hammo](https://github.com/DuaaHammo) <sub>&#64;DuaaHammo</sub> | **19** | 14 | <sub>Jordan</sub> |
+| 507 | [Mohammad AbuHaweleh](https://github.com/MohammadAbuHaweleh) <sub>&#64;MohammadAbuHaweleh</sub> | **19** | 13 | <sub>jordan</sub> |
 | 508 | [Bashar](https://github.com/Bashar2323) <sub>&#64;Bashar2323</sub> | **19** | 10 | <sub>3M4J+XP2 المزار https://goo.gl/…</sub> |
 | 509 | [Omar Ajaj](https://github.com/Omar-Ajaj) <sub>&#64;Omar-Ajaj</sub> | **19** | 10 | <sub>Amman, Jordan</sub> |
 | 510 | [Abdulrahman Ajlouni](https://github.com/abdulrahman-aj) <sub>&#64;abdulrahman-aj</sub> | **19** | 9 | <sub>Jordan</sub> |
@@ -1342,8 +1342,8 @@
 | 692 | [Qusai Ismael](https://github.com/qusaismael) <sub>&#64;qusaismael</sub> | **14** | 31 | <sub>Jordan</sub> |
 | 693 | [codeobia](https://github.com/CodeObia) <sub>&#64;CodeObia</sub> | **14** | 30 | <sub>jordan</sub> |
 | 694 | [Raneem Sa&#39;deh](https://github.com/RaneemSadeh) <sub>&#64;RaneemSadeh</sub> | **14** | 30 | <sub>Jordan</sub> |
-| 695 | [Bara&#39;ah Abusara](https://github.com/BaraahAbusara) <sub>&#64;BaraahAbusara</sub> | **14** | 27 | <sub>Zarqa&#39;a , Jordan</sub> |
-| 696 | [ScribblerCoder](https://github.com/ScribblerCoder) <sub>&#64;ScribblerCoder</sub> | **14** | 27 | <sub>Jordan</sub> |
+| 695 | [ScribblerCoder](https://github.com/ScribblerCoder) <sub>&#64;ScribblerCoder</sub> | **14** | 28 | <sub>Jordan</sub> |
+| 696 | [Bara&#39;ah Abusara](https://github.com/BaraahAbusara) <sub>&#64;BaraahAbusara</sub> | **14** | 27 | <sub>Zarqa&#39;a , Jordan</sub> |
 | 697 | [Kanan Lafi](https://github.com/Kan3nov) <sub>&#64;Kan3nov</sub> | **14** | 25 | <sub>Jordan, Irbid</sub> |
 | 698 | [omar hussein](https://github.com/omarabuhussein) <sub>&#64;omarabuhussein</sub> | **14** | 25 | <sub>Amman, Jordan</sub> |
 | 699 | [Mohamed Bin Othman](https://github.com/binothman) <sub>&#64;binothman</sub> | **14** | 24 | <sub>Amman, Jordan</sub> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,394 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 15 of 106 in round 1.
+- Organizations are excluded. 2,396 attributed developers are tracked; the cutoff is 9 followers.
+- **Location discovery:** term 18 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

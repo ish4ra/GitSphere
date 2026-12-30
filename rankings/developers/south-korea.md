@@ -1067,10 +1067,10 @@
 | 425 | [leesoojin](https://github.com/lsjsj92) <sub>&#64;lsjsj92</sub> | **248** | 24 | <sub>seoul, republic of korea</sub> |
 | 426 | [admin &#64;kickscar](https://github.com/kickscar-admin) <sub>&#64;kickscar-admin</sub> | **248** | 22 | <sub>Seoul</sub> |
 | 427 | [Pengoose](https://github.com/pengooseDev) <sub>&#64;pengooseDev</sub> | **247** | 234 | <sub>Seoul, South Korea</sub> |
-| 428 | [Benjamin Hyo-keun Oh](https://github.com/benjioh5) <sub>&#64;benjioh5</sub> | **247** | 92 | <sub>Seoul, South Korea</sub> |
-| 429 | [LeeJuHyun](https://github.com/JuHyun419) <sub>&#64;JuHyun419</sub> | **247** | 66 | <sub>Seoul Korea</sub> |
-| 430 | [이현빈](https://github.com/leehyeonbin) <sub>&#64;leehyeonbin</sub> | **247** | 17 | <sub>Seoul</sub> |
-| 431 | [Jung Hyun Nam](https://github.com/rkttu) <sub>&#64;rkttu</sub> | **246** | 99 | <sub>Seoul, S.Korea</sub> |
+| 428 | [Jung Hyun Nam](https://github.com/rkttu) <sub>&#64;rkttu</sub> | **247** | 99 | <sub>Seoul, S.Korea</sub> |
+| 429 | [Benjamin Hyo-keun Oh](https://github.com/benjioh5) <sub>&#64;benjioh5</sub> | **247** | 92 | <sub>Seoul, South Korea</sub> |
+| 430 | [LeeJuHyun](https://github.com/JuHyun419) <sub>&#64;JuHyun419</sub> | **247** | 66 | <sub>Seoul Korea</sub> |
+| 431 | [이현빈](https://github.com/leehyeonbin) <sub>&#64;leehyeonbin</sub> | **247** | 17 | <sub>Seoul</sub> |
 | 432 | [Soongyu Kwon](https://github.com/s8ngyu) <sub>&#64;s8ngyu</sub> | **246** | 74 | <sub>Seoul, Korea Republic of</sub> |
 | 433 | [JongHak Seo](https://github.com/Jonghakseo) <sub>&#64;Jonghakseo</sub> | **246** | 52 | <sub>Seoul. korea</sub> |
 | 434 | [Yongmin Yoo 유용민](https://github.com/yymin1022) <sub>&#64;yymin1022</sub> | **245** | 249 | <sub>Seoul, KR 대한민국 서울특별시</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

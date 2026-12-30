@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/macobo"><img src="https://avatars.githubusercontent.com/u/148820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macobo"><b>Karl-Aksel Puulmann</b></a><br><sub>&#64;macobo</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">168</td>
+<td><sub>Tartu, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/Param-Harrison"><img src="https://avatars.githubusercontent.com/u/2607519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Param-Harrison"><b>Paramanantham Harrison</b></a><br><sub>&#64;Param-Harrison</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">993</td>
 <td><sub>Tallinn</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/macobo"><img src="https://avatars.githubusercontent.com/u/148820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macobo"><b>Karl-Aksel Puulmann</b></a><br><sub>&#64;macobo</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">168</td>
-<td><sub>Tartu, Estonia</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,105 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,101 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 72 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

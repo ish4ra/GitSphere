@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/arthurvr"><img src="https://avatars.githubusercontent.com/u/6025224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurvr"><b>Arthur Verschaeve</b></a><br><sub>&#64;arthurvr</sub></td>
-<td align="right"><b>1,755</b></td>
+<td align="right"><b>1,756</b></td>
 <td align="right">179</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -1261,17 +1261,17 @@
 | 611 | [Sébastien Santoro](https://github.com/dereckson) <sub>&#64;dereckson</sub> | **74** | 236 | <sub>Belgium</sub> |
 | 612 | [Bart De Lathouwer](https://github.com/lathoub) <sub>&#64;lathoub</sub> | **74** | 45 | <sub>Brussels, Belgium</sub> |
 | 613 | [Slimani Mohammed](https://github.com/mohammedSlimani) <sub>&#64;mohammedSlimani</sub> | **74** | 34 | <sub>Belgium</sub> |
-| 614 | [Cédric De Craim](https://github.com/cedec1985) <sub>&#64;cedec1985</sub> | **74** | 12 | <sub>Belgium</sub> |
-| 615 | [Jonathan McHugh](https://github.com/indieterminacy) <sub>&#64;indieterminacy</sub> | **73** | 145 | <sub>Brussels, Belgium</sub> |
-| 616 | [Jeroen Op &#39;t Eynde](https://github.com/Duologic) <sub>&#64;Duologic</sub> | **73** | 136 | <sub>Belgium</sub> |
-| 617 | [Innocent Akilimali Cizungu](https://github.com/Innocent-Akim) <sub>&#64;Innocent-Akim</sub> | **73** | 132 | <sub>Liège, Belgium</sub> |
-| 618 | [Tim Schraepen](https://github.com/Sch3lp) <sub>&#64;Sch3lp</sub> | **73** | 108 | <sub>Bierbeek, Belgium</sub> |
-| 619 | [doniaskima](https://github.com/doniaskima) <sub>&#64;doniaskima</sub> | **73** | 99 | <sub>Belgium</sub> |
-| 620 | [Vincent Claes](https://github.com/vincentclaes) <sub>&#64;vincentclaes</sub> | **73** | 94 | <sub>Belgium</sub> |
-| 621 | [Maarten Merken](https://github.com/merken) <sub>&#64;merken</sub> | **73** | 78 | <sub>Beringen, BE</sub> |
-| 622 | [amrfaissal](https://github.com/amrfaissal) <sub>&#64;amrfaissal</sub> | **73** | 58 | <sub>Belgium</sub> |
-| 623 | [Wim Godden](https://github.com/wimg) <sub>&#64;wimg</sub> | **73** | 45 | <sub>Belgium</sub> |
-| 624 | [Álvaro A. Gutiérrez-Vargas](https://github.com/alvarogutyerrez) <sub>&#64;alvarogutyerrez</sub> | **73** | 27 | <sub>Belgium</sub> |
+| 614 | [Álvaro A. Gutiérrez-Vargas](https://github.com/alvarogutyerrez) <sub>&#64;alvarogutyerrez</sub> | **74** | 27 | <sub>Belgium</sub> |
+| 615 | [Cédric De Craim](https://github.com/cedec1985) <sub>&#64;cedec1985</sub> | **74** | 12 | <sub>Belgium</sub> |
+| 616 | [Jonathan McHugh](https://github.com/indieterminacy) <sub>&#64;indieterminacy</sub> | **73** | 145 | <sub>Brussels, Belgium</sub> |
+| 617 | [Jeroen Op &#39;t Eynde](https://github.com/Duologic) <sub>&#64;Duologic</sub> | **73** | 136 | <sub>Belgium</sub> |
+| 618 | [Innocent Akilimali Cizungu](https://github.com/Innocent-Akim) <sub>&#64;Innocent-Akim</sub> | **73** | 132 | <sub>Liège, Belgium</sub> |
+| 619 | [Tim Schraepen](https://github.com/Sch3lp) <sub>&#64;Sch3lp</sub> | **73** | 108 | <sub>Bierbeek, Belgium</sub> |
+| 620 | [doniaskima](https://github.com/doniaskima) <sub>&#64;doniaskima</sub> | **73** | 99 | <sub>Belgium</sub> |
+| 621 | [Vincent Claes](https://github.com/vincentclaes) <sub>&#64;vincentclaes</sub> | **73** | 94 | <sub>Belgium</sub> |
+| 622 | [Maarten Merken](https://github.com/merken) <sub>&#64;merken</sub> | **73** | 78 | <sub>Beringen, BE</sub> |
+| 623 | [amrfaissal](https://github.com/amrfaissal) <sub>&#64;amrfaissal</sub> | **73** | 58 | <sub>Belgium</sub> |
+| 624 | [Wim Godden](https://github.com/wimg) <sub>&#64;wimg</sub> | **73** | 45 | <sub>Belgium</sub> |
 | 625 | [Riccardo Alessandri](https://github.com/ricalessandri) <sub>&#64;ricalessandri</sub> | **73** | 16 | <sub>Leuven, Belgium</sub> |
 | 626 | [William Ouellette](https://github.com/wouellette) <sub>&#64;wouellette</sub> | **73** | 16 | <sub>Brussels, Belgium</sub> |
 | 627 | [Jens Brehmen](https://github.com/jensbrehmen) <sub>&#64;jensbrehmen</sub> | **73** | 0 | <sub>Leuven</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,460 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -444,24 +444,24 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/ismatBabirli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismatBabirli/pelmet"><b>ismatBabirli/pelmet</b></a><br><sub>Reclaim the macOS menu bar icons your MacBook notch hides. Pelmet is a free, open-source, permission-free menu bar orga…</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">1</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/Rasif-Taghizada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rasif-Taghizada/My-portfolio"><b>Rasif-Taghizada/My-portfolio</b></a><br><sub>Personal Portfolio Website with React.js</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/venx"><b>martian56/venx</b></a><br><sub>Wifi cracking, pentesting tool. Pre-connection and Post-connection attacks. Capturing handshakes and cracking existing…</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">8</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/ismatBabirli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismatBabirli/pelmet"><b>ismatBabirli/pelmet</b></a><br><sub>Reclaim the macOS menu bar icons your MacBook notch hides. Pelmet is a free, open-source, permission-free menu bar orga…</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">1</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -739,7 +739,7 @@
 | No language detected | 8 | ██▊ | 873 | #24 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
 | Dart | 8 | ██▊ | 816 | #20 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
 | JavaScript | 6 | ██▏ | 325 | #55 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
-| Swift | 5 | █▊ | 431 | #37 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
+| Swift | 5 | █▊ | 432 | #37 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
 | C | 5 | █▊ | 335 | #39 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | Astro | 3 | █ | 1.8k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
 | Go | 3 | █ | 945 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |

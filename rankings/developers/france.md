@@ -826,8 +826,8 @@
 | 192 | [David Gageot](https://github.com/dgageot) <sub>&#64;dgageot</sub> | **864** | 294 | <sub>Paris, France</sub> |
 | 193 | [Guillaume Plique](https://github.com/Yomguithereal) <sub>&#64;Yomguithereal</sub> | **864** | 115 | <sub>France</sub> |
 | 194 | [Even Rouault](https://github.com/rouault) <sub>&#64;rouault</sub> | **860** | 218 | <sub>France</sub> |
-| 195 | [Guillaume Meyer (The Opinionated Man)](https://github.com/guillaumemeyer) <sub>&#64;guillaumemeyer</sub> | **860** | 40 | <sub>Paris, FR</sub> |
-| 196 | [Nick Kallen](https://github.com/nkallen) <sub>&#64;nkallen</sub> | **859** | 72 | <sub>Paris</sub> |
+| 195 | [Nick Kallen](https://github.com/nkallen) <sub>&#64;nkallen</sub> | **860** | 72 | <sub>Paris</sub> |
+| 196 | [Guillaume Meyer (The Opinionated Man)](https://github.com/guillaumemeyer) <sub>&#64;guillaumemeyer</sub> | **860** | 40 | <sub>Paris, FR</sub> |
 | 197 | [Tetref](https://github.com/tetref) <sub>&#64;tetref</sub> | **856** | 52 | <sub>Paris</sub> |
 | 198 | [Patrick HENG](https://github.com/patrickheng) <sub>&#64;patrickheng</sub> | **852** | 19 | <sub>Paris</sub> |
 | 199 | [Manuel Beaudru](https://github.com/mbeaudru) <sub>&#64;mbeaudru</sub> | **851** | 41 | <sub>Paris</sub> |
@@ -980,7 +980,7 @@
 | 338 | [Yoan Bernabeu](https://github.com/yoanbernabeu) <sub>&#64;yoanbernabeu</sub> | **551** | 179 | <sub>France</sub> |
 | 339 | [Abdellatif EL MIZEB](https://github.com/aelmizeb) <sub>&#64;aelmizeb</sub> | **546** | 48 | <sub>France</sub> |
 | 340 | [Clement Bobin](https://github.com/ClementBobin) <sub>&#64;ClementBobin</sub> | **540** | 43 | <sub>France</sub> |
-| 341 | [naga](https://github.com/NaGaa95) <sub>&#64;NaGaa95</sub> | **538** | 75 | <sub>France</sub> |
+| 341 | [naga](https://github.com/NaGaa95) <sub>&#64;NaGaa95</sub> | **539** | 75 | <sub>France</sub> |
 | 342 | [Alexandre Ruban](https://github.com/alexandreruban) <sub>&#64;alexandreruban</sub> | **536** | 44 | <sub>Lyon, France</sub> |
 | 343 | [François Voron](https://github.com/frankie567) <sub>&#64;frankie567</sub> | **532** | 85 | <sub>Lyon, France</sub> |
 | 344 | [Cedric Guillemet](https://github.com/CedricGuillemet) <sub>&#64;CedricGuillemet</sub> | **527** | 97 | <sub>France</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 219 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 219 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

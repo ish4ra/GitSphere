@@ -5,7 +5,7 @@
 "country": {"code":"GL","name":"Greenland","slug":"greenland"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":178,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":13,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":178,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":16,"terms":36,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjYyMTkzMzcx","login":"aantoooon","name":"anton","url":"https://github.com/aantoooon","avatarUrl":"https://avatars.githubusercontent.com/u/62193371?s=80&v=4","followers":1512,"publicRepos":135,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjg1MTA4NDEy","login":"filzehoka","name":"Filze","url":"https://github.com/filzehoka","avatarUrl":"https://avatars.githubusercontent.com/u/85108412?s=80&v=4","followers":1241,"publicRepos":71,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -186,8 +186,8 @@
   {"rank":177,"id":"U_kgDODskF2Q","login":"Zasen5510","name":"Zachary Sean","url":"https://github.com/Zasen5510","avatarUrl":"https://avatars.githubusercontent.com/u/248055257?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":178,"id":"U_kgDOEbB0Fw","login":"zhangjunfei611-netizen","name":"Jonathan Zhang","url":"https://github.com/zhangjunfei611-netizen","avatarUrl":"https://avatars.githubusercontent.com/u/296776727?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "c351f83cc95818a1",
-"updatedAt": "2026-12-30T02:04:17.186Z",
+"contentHash": "a835839935788b7c",
+"updatedAt": "2026-12-30T04:01:50.808Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T02:04:17.186Z"
+"generatedAt": "2026-12-30T04:01:50.808Z"
 }

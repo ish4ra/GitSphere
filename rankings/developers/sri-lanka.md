@@ -861,13 +861,13 @@
 | 227 | [Lakindu Vidanaarachchi](https://github.com/lakipop) <sub>&#64;lakipop</sub> | **105** | 42 | <sub>Matara, Sri Lanka</sub> |
 | 228 | [JehanKandy](https://github.com/JehanKandy) <sub>&#64;JehanKandy</sub> | **104** | 207 | <sub>Kandy, Sri Lanka</sub> |
 | 229 | [Shanjai Raj](https://github.com/shanjairaj7) <sub>&#64;shanjairaj7</sub> | **104** | 95 | <sub>Colombo, Sri Lanka</sub> |
-| 230 | [JavaToDev By Chinthaka Dinadasa](https://github.com/javatodev) <sub>&#64;javatodev</sub> | **104** | 15 | <sub>Sri Lanka</sub> |
-| 231 | [Vibhatha Lakmal Abeykoon](https://github.com/vibhatha) <sub>&#64;vibhatha</sub> | **103** | 325 | <sub>Port City &#124; Sri Lanka</sub> |
-| 232 | [DulranS](https://github.com/DulranS) <sub>&#64;DulranS</sub> | **103** | 141 | <sub>Colombo, Sri Lanka</sub> |
-| 233 | [Nethmal Geesara](https://github.com/nethmalgeesaraux) <sub>&#64;nethmalgeesaraux</sub> | **103** | 123 | <sub>Srilanka</sub> |
-| 234 | [Nuwan Alawatta](https://github.com/nuwan94) <sub>&#64;nuwan94</sub> | **103** | 74 | <sub>Sri Lanka</sub> |
-| 235 | [Pubudu Kodikara](https://github.com/THPubs) <sub>&#64;THPubs</sub> | **103** | 63 | <sub>Sri Lanka</sub> |
-| 236 | [Chathuranga Sudusinghe](https://github.com/chathuranga-sudusinghe) <sub>&#64;chathuranga-sudusinghe</sub> | **103** | 30 | <sub>Sri Lanka</sub> |
+| 230 | [Chathuranga Sudusinghe](https://github.com/chathuranga-sudusinghe) <sub>&#64;chathuranga-sudusinghe</sub> | **104** | 30 | <sub>Sri Lanka</sub> |
+| 231 | [JavaToDev By Chinthaka Dinadasa](https://github.com/javatodev) <sub>&#64;javatodev</sub> | **104** | 15 | <sub>Sri Lanka</sub> |
+| 232 | [Vibhatha Lakmal Abeykoon](https://github.com/vibhatha) <sub>&#64;vibhatha</sub> | **103** | 325 | <sub>Port City &#124; Sri Lanka</sub> |
+| 233 | [DulranS](https://github.com/DulranS) <sub>&#64;DulranS</sub> | **103** | 141 | <sub>Colombo, Sri Lanka</sub> |
+| 234 | [Nethmal Geesara](https://github.com/nethmalgeesaraux) <sub>&#64;nethmalgeesaraux</sub> | **103** | 123 | <sub>Srilanka</sub> |
+| 235 | [Nuwan Alawatta](https://github.com/nuwan94) <sub>&#64;nuwan94</sub> | **103** | 74 | <sub>Sri Lanka</sub> |
+| 236 | [Pubudu Kodikara](https://github.com/THPubs) <sub>&#64;THPubs</sub> | **103** | 63 | <sub>Sri Lanka</sub> |
 | 237 | [Dasun Tharanga](https://github.com/dasundev) <sub>&#64;dasundev</sub> | **103** | 23 | <sub>Sri Lanka</sub> |
 | 238 | [Amoeher](https://github.com/amoeher) <sub>&#64;amoeher</sub> | **102** | 134 | <sub>Sri Lanka</sub> |
 | 239 | [kavi castelo](https://github.com/kavicastelo) <sub>&#64;kavicastelo</sub> | **102** | 128 | <sub>Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,446 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,444 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

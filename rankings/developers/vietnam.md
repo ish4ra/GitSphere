@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/conanak99"><img src="https://avatars.githubusercontent.com/u/6670026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conanak99"><b>Phạm Huy Hoàng</b></a><br><sub>&#64;conanak99</sub></td>
-<td align="right"><b>3,236</b></td>
+<td align="right"><b>3,235</b></td>
 <td align="right">66</td>
 <td><sub>Vietnam</sub></td>
 </tr>
@@ -1090,16 +1090,16 @@
 | 448 | [Thanh Pham](https://github.com/zlatanpham) <sub>&#64;zlatanpham</sub> | **105** | 81 | <sub>HCMC, Vietnam</sub> |
 | 449 | [Hai Nguyen](https://github.com/ng-hai) <sub>&#64;ng-hai</sub> | **105** | 8 | <sub>Saigon, Vietnam</sub> |
 | 450 | [Trần Minh Tuấn](https://github.com/tuantmtb) <sub>&#64;tuantmtb</sub> | **104** | 54 | <sub>Hanoi, Vietnam</sub> |
-| 451 | [Vũ Nguyễn Thành Tâm](https://github.com/CatalizCS) <sub>&#64;CatalizCS</sub> | **104** | 52 | <sub>Việt Nam</sub> |
-| 452 | [Anh Quân](https://github.com/dangquanuet) <sub>&#64;dangquanuet</sub> | **104** | 52 | <sub>Hanoi, VIetnam</sub> |
-| 453 | [Long Nguyen](https://github.com/olragon) <sub>&#64;olragon</sub> | **103** | 145 | <sub>Ho Chi Minh City, Viet Nam</sub> |
-| 454 | [Nguyễn Xuân Trường](https://github.com/trgkyle) <sub>&#64;trgkyle</sub> | **103** | 118 | <sub>Ha Noi</sub> |
-| 455 | [Htet Naing (Rex)](https://github.com/rex-9) <sub>&#64;rex-9</sub> | **103** | 108 | <sub>Vietnam</sub> |
-| 456 | [nghuyenthevinh2000](https://github.com/nghuyenthevinh2000) <sub>&#64;nghuyenthevinh2000</sub> | **103** | 100 | <sub>Ha Noi, Viet Nam</sub> |
-| 457 | [Hai Thanh Ly](https://github.com/haithanhly) <sub>&#64;haithanhly</sub> | **103** | 76 | <sub>Da Nang</sub> |
-| 458 | [Sam Dang](https://github.com/dangvansam) <sub>&#64;dangvansam</sub> | **103** | 73 | <sub>Ha Noi, Viet Nam</sub> |
-| 459 | [Amidamaru](https://github.com/thaodt) <sub>&#64;thaodt</sub> | **103** | 65 | <sub>Ho Chi Minh</sub> |
-| 460 | [Bang1338](https://github.com/Bang1338) <sub>&#64;Bang1338</sub> | **103** | 63 | <sub>Vietnam</sub> |
+| 451 | [Anh Quân](https://github.com/dangquanuet) <sub>&#64;dangquanuet</sub> | **104** | 52 | <sub>Hanoi, VIetnam</sub> |
+| 452 | [Long Nguyen](https://github.com/olragon) <sub>&#64;olragon</sub> | **103** | 146 | <sub>Ho Chi Minh City, Viet Nam</sub> |
+| 453 | [Nguyễn Xuân Trường](https://github.com/trgkyle) <sub>&#64;trgkyle</sub> | **103** | 118 | <sub>Ha Noi</sub> |
+| 454 | [Htet Naing (Rex)](https://github.com/rex-9) <sub>&#64;rex-9</sub> | **103** | 108 | <sub>Vietnam</sub> |
+| 455 | [nghuyenthevinh2000](https://github.com/nghuyenthevinh2000) <sub>&#64;nghuyenthevinh2000</sub> | **103** | 100 | <sub>Ha Noi, Viet Nam</sub> |
+| 456 | [Hai Thanh Ly](https://github.com/haithanhly) <sub>&#64;haithanhly</sub> | **103** | 76 | <sub>Da Nang</sub> |
+| 457 | [Sam Dang](https://github.com/dangvansam) <sub>&#64;dangvansam</sub> | **103** | 73 | <sub>Ha Noi, Viet Nam</sub> |
+| 458 | [Amidamaru](https://github.com/thaodt) <sub>&#64;thaodt</sub> | **103** | 65 | <sub>Ho Chi Minh</sub> |
+| 459 | [Bang1338](https://github.com/Bang1338) <sub>&#64;Bang1338</sub> | **103** | 63 | <sub>Vietnam</sub> |
+| 460 | [Vũ Nguyễn Thành Tâm](https://github.com/CatalizCS) <sub>&#64;CatalizCS</sub> | **103** | 52 | <sub>Việt Nam</sub> |
 | 461 | [lanleft](https://github.com/lanleft) <sub>&#64;lanleft</sub> | **103** | 28 | <sub>Vietnam</sub> |
 | 462 | [Daniel Phạm](https://github.com/Daniel-Pham831) <sub>&#64;Daniel-Pham831</sub> | **103** | 26 | <sub>Viet Nam</sub> |
 | 463 | [Quang Minh Trần](https://github.com/vietnamesekid) <sub>&#64;vietnamesekid</sub> | **103** | 10 | <sub>Ho Chi Minh City, Vietnam</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,454 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,444 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

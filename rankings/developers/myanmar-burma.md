@@ -1266,8 +1266,8 @@
 | 616 | [Thura Tun](https://github.com/thuratundev) <sub>&#64;thuratundev</sub> | **12** | 19 | <sub>Yangon, Myanmar</sub> |
 | 617 | [Aung Phyo Thant](https://github.com/AungPhyoThant224) <sub>&#64;AungPhyoThant224</sub> | **12** | 17 | <sub>Yangon, Myanmar</sub> |
 | 618 | [H4ck3r](https://github.com/kyawsanhtay) <sub>&#64;kyawsanhtay</sub> | **12** | 15 | <sub>myanmar</sub> |
-| 619 | [Yarzar Minwai](https://github.com/yarzardev) <sub>&#64;yarzardev</sub> | **12** | 15 | <sub>Yangon</sub> |
-| 620 | [Aye Chan Soe](https://github.com/Aye-Chan-Soe) <sub>&#64;Aye-Chan-Soe</sub> | **12** | 14 | <sub>Mandalay, Myanmar</sub> |
+| 619 | [Aye Chan Soe](https://github.com/Aye-Chan-Soe) <sub>&#64;Aye-Chan-Soe</sub> | **12** | 14 | <sub>Mandalay, Myanmar</sub> |
+| 620 | [Yarzar Minwai](https://github.com/yarzardev) <sub>&#64;yarzardev</sub> | **12** | 14 | <sub>Yangon</sub> |
 | 621 | [Minn Maung Maung](https://github.com/miniMinn24) <sub>&#64;miniMinn24</sub> | **12** | 12 | <sub>Myanmar.</sub> |
 | 622 | [Pyae Sone](https://github.com/pyaesone) <sub>&#64;pyaesone</sub> | **12** | 11 | <sub>Yangon Myanmar.</sub> |
 | 623 | [Thet Paing Win](https://github.com/ThetpaingWin8834) <sub>&#64;ThetpaingWin8834</sub> | **12** | 11 | <sub>Yangon</sub> |
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,296 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 82 of 161 in round 1.
+- **Location discovery:** term 85 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

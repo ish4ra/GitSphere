@@ -5,7 +5,7 @@
 "country": {"code":"LV","name":"Latvia","slug":"latvia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":266,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":46,"terms":136,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":266,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":49,"terms":136,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNTQyODQ4MA==","name":"AdminLTE","nameWithOwner":"ColorlibHQ/AdminLTE","url":"https://github.com/ColorlibHQ/AdminLTE","description":"AdminLTE - Free admin dashboard template based on Bootstrap 5","stars":45723,"forks":18042,"primaryLanguage":"Astro","license":{"spdxId":"MIT"},"createdAt":"2013-12-25T02:52:40Z","pushedAt":"2026-12-29T11:00:11Z","archived":false,"owner":{"login":"ColorlibHQ","name":"Colorlib","type":"Organization","url":"https://github.com/ColorlibHQ","location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNTY1ODg2Mw==","name":"gentelella","nameWithOwner":"ColorlibHQ/gentelella","url":"https://github.com/ColorlibHQ/gentelella","description":"Free admin dashboard template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery.","stars":21613,"forks":6809,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2015-05-15T06:57:27Z","pushedAt":"2026-12-18T10:00:21Z","archived":false,"owner":{"login":"ColorlibHQ","name":"Colorlib","type":"Organization","url":"https://github.com/ColorlibHQ","location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk4NDg3NDMxMw==","name":"ddns","nameWithOwner":"skibish/ddns","url":"https://github.com/skibish/ddns","description":"Personal DDNS client with Digital Ocean Networking DNS as backend.","stars":268,"forks":24,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2017-03-13T21:02:27Z","pushedAt":"2026-10-24T19:40:34Z","archived":false,"owner":{"login":"skibish","name":"Sergey Kibish","type":"User","url":"https://github.com/skibish","location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNzExNzgxMDY=","name":"ShowDesktopOneMonitor","nameWithOwner":"ruzrobert/ShowDesktopOneMonitor","url":"https://github.com/ruzrobert/ShowDesktopOneMonitor","description":"Win + D for One Monitor (Show Desktop only for One Monitor)","stars":266,"forks":27,"primaryLanguage":"C#","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-02-17T22:08:19Z","pushedAt":"2023-10-24T08:52:02Z","archived":false,"owner":{"login":"ruzrobert","name":null,"type":"User","url":"https://github.com/ruzrobert","location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "db044aa3d11e2beb",
-"updatedAt": "2026-12-30T02:04:17.186Z",
+"contentHash": "ad3f88ed36f40d46",
+"updatedAt": "2026-12-30T04:01:50.808Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-30T02:04:17.186Z"
+"generatedAt": "2026-12-30T04:01:50.808Z"
 }

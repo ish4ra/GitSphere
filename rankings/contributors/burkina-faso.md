@@ -944,9 +944,9 @@
 | 108 | [GARANE Farida Anne Kevine](https://github.com/farida-garane) <sub>&#64;farida-garane</sub> | **101** | 87 | 0 | 0 | 0 |
 | 109 | [Nestor COMPAORE](https://github.com/open-tech-stack) <sub>&#64;open-tech-stack</sub> | **99** | 78 | 0 | 0 | 1 |
 | 110 | [SOME yel-mani Benedicte Lazare](https://github.com/Lazare-tech) <sub>&#64;Lazare-tech</sub> | **97** | 89 | 0 | 0 | 0 |
-| 111 | [FiberNotes](https://github.com/FiberNotes) <sub>&#64;FiberNotes</sub> | **96** | 56 | 35 | 1 | 0 |
-| 112 | [Tadashi&#95;Hamada](https://github.com/SergeAlain96) <sub>&#64;SergeAlain96</sub> | **95** | 84 | 0 | 0 | 0 |
-| 113 | [YAMBOGO Brice](https://github.com/yambogobrice-design) <sub>&#64;yambogobrice-design</sub> | **93** | 65 | 7 | 6 | 0 |
+| 111 | [YAMBOGO Brice](https://github.com/yambogobrice-design) <sub>&#64;yambogobrice-design</sub> | **97** | 68 | 7 | 6 | 0 |
+| 112 | [FiberNotes](https://github.com/FiberNotes) <sub>&#64;FiberNotes</sub> | **96** | 56 | 35 | 1 | 0 |
+| 113 | [Tadashi&#95;Hamada](https://github.com/SergeAlain96) <sub>&#64;SergeAlain96</sub> | **95** | 84 | 0 | 0 | 0 |
 | 114 | [ouang.E](https://github.com/OUANGRAWA226) <sub>&#64;OUANGRAWA226</sub> | **92** | 88 | 0 | 0 | 0 |
 | 115 | [Frank Baowendsom KABORE](https://github.com/KABORE-DEV) <sub>&#64;KABORE-DEV</sub> | **91** | 80 | 2 | 0 | 0 |
 | 116 | [TRAORE L.A Ségolène](https://github.com/segolenetraore) <sub>&#64;segolenetraore</sub> | **90** | 88 | 0 | 0 | 0 |
@@ -955,17 +955,17 @@
 | 119 | [Franck Marie Ghislain Sawadogo](https://github.com/FranckSAWADOGO099) <sub>&#64;FranckSAWADOGO099</sub> | **86** | 81 | 0 | 0 | 0 |
 | 120 | [Nameb Pacéré](https://github.com/namebpacere) <sub>&#64;namebpacere</sub> | **85** | 80 | 0 | 0 | 0 |
 | 121 | [Relwende Paterne Latiphe KABORE](https://github.com/PaterneLatiphe) <sub>&#64;PaterneLatiphe</sub> | **85** | 78 | 0 | 0 | 0 |
-| 122 | [Relwindé](https://github.com/Relwinde) <sub>&#64;Relwinde</sub> | **84** | 82 | 1 | 0 | 0 |
-| 123 | [Nourou](https://github.com/yigo226) <sub>&#64;yigo226</sub> | **84** | 72 | 4 | 0 | 0 |
-| 124 | [ILBOUDO Ismaël Pathé Yaya](https://github.com/powerexpertconnect) <sub>&#64;powerexpertconnect</sub> | **83** | 82 | 0 | 0 | 0 |
-| 125 | [GUEYE Cheick Armel](https://github.com/Armel-gueye) <sub>&#64;Armel-gueye</sub> | **80** | 72 | 0 | 0 | 0 |
-| 126 | [Jean Louis DAYAMBA](https://github.com/jealsday) <sub>&#64;jealsday</sub> | **80** | 40 | 0 | 0 | 0 |
-| 127 | [Clovis S.J Onadja](https://github.com/faso-dev) <sub>&#64;faso-dev</sub> | **80** | 39 | 41 | 0 | 0 |
-| 128 | [Modeste Marie BEGNINE SOMDA](https://github.com/bysmo) <sub>&#64;bysmo</sub> | **78** | 67 | 1 | 0 | 0 |
-| 129 | [KABORE Alphonse](https://github.com/kaborealpha) <sub>&#64;kaborealpha</sub> | **77** | 69 | 0 | 0 | 0 |
-| 130 | [Fabrice](https://github.com/genimilitairefabrice18-spec) <sub>&#64;genimilitairefabrice18-spec</sub> | **75** | 61 | 0 | 0 | 0 |
-| 131 | [Wendkuni](https://github.com/wendkuni90) <sub>&#64;wendkuni90</sub> | **73** | 70 | 0 | 0 | 0 |
-| 132 | [Louis Bertson](https://github.com/Will-create) <sub>&#64;Will-create</sub> | **73** | 63 | 2 | 0 | 0 |
+| 122 | [Nourou](https://github.com/yigo226) <sub>&#64;yigo226</sub> | **84** | 72 | 4 | 0 | 0 |
+| 123 | [ILBOUDO Ismaël Pathé Yaya](https://github.com/powerexpertconnect) <sub>&#64;powerexpertconnect</sub> | **83** | 82 | 0 | 0 | 0 |
+| 124 | [Jean Louis DAYAMBA](https://github.com/jealsday) <sub>&#64;jealsday</sub> | **83** | 40 | 0 | 0 | 0 |
+| 125 | [Relwindé](https://github.com/Relwinde) <sub>&#64;Relwinde</sub> | **80** | 78 | 1 | 0 | 0 |
+| 126 | [GUEYE Cheick Armel](https://github.com/Armel-gueye) <sub>&#64;Armel-gueye</sub> | **80** | 72 | 0 | 0 | 0 |
+| 127 | [Modeste Marie BEGNINE SOMDA](https://github.com/bysmo) <sub>&#64;bysmo</sub> | **78** | 67 | 1 | 0 | 0 |
+| 128 | [KABORE Alphonse](https://github.com/kaborealpha) <sub>&#64;kaborealpha</sub> | **77** | 69 | 0 | 0 | 0 |
+| 129 | [Clovis S.J Onadja](https://github.com/faso-dev) <sub>&#64;faso-dev</sub> | **76** | 35 | 41 | 0 | 0 |
+| 130 | [Louis Bertson](https://github.com/Will-create) <sub>&#64;Will-create</sub> | **75** | 65 | 2 | 0 | 0 |
+| 131 | [Fabrice](https://github.com/genimilitairefabrice18-spec) <sub>&#64;genimilitairefabrice18-spec</sub> | **75** | 61 | 0 | 0 | 0 |
+| 132 | [Wendkuni](https://github.com/wendkuni90) <sub>&#64;wendkuni90</sub> | **73** | 70 | 0 | 0 | 0 |
 | 133 | [Moumini](https://github.com/Moumini7) <sub>&#64;Moumini7</sub> | **73** | 62 | 0 | 0 | 0 |
 | 134 | [Edmon NITIEMA](https://github.com/edmonnitiema) <sub>&#64;edmonnitiema</sub> | **71** | 66 | 0 | 0 | 0 |
 | 135 | [Gnoyir Tristan Aubin Leonard DA](https://github.com/TR1ST4N226) <sub>&#64;TR1ST4N226</sub> | **71** | 64 | 0 | 0 | 0 |

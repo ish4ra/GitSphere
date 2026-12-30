@@ -765,8 +765,8 @@
 | 131 | [Daniel Alejandro Subauste Oliden](https://github.com/Daso) <sub>&#64;Daso</sub> | **107** | 95 | <sub>Lima Peru</sub> |
 | 132 | [Claudia Valdivieso](https://github.com/lavaldi) <sub>&#64;lavaldi</sub> | **106** | 80 | <sub>Lima, Peru</sub> |
 | 133 | [Giancarlo Corzo](https://github.com/giancorzo) <sub>&#64;giancorzo</sub> | **106** | 41 | <sub>Lima, Peru</sub> |
-| 134 | [Anthony Bryan Gavilan Vinces](https://github.com/ghondar) <sub>&#64;ghondar</sub> | **105** | 154 | <sub>Lima, Peru</sub> |
-| 135 | [Miss Yera](https://github.com/soymissyera) <sub>&#64;soymissyera</sub> | **105** | 18 | <sub>Lima, Peru</sub> |
+| 134 | [Miss Yera](https://github.com/soymissyera) <sub>&#64;soymissyera</sub> | **106** | 18 | <sub>Lima, Peru</sub> |
+| 135 | [Anthony Bryan Gavilan Vinces](https://github.com/ghondar) <sub>&#64;ghondar</sub> | **105** | 154 | <sub>Lima, Peru</sub> |
 | 136 | [Alfredo Diego Amez Mendes](https://github.com/AlfredoAmez-Data) <sub>&#64;AlfredoAmez-Data</sub> | **105** | 1 | <sub>Lima, Perú</sub> |
 | 137 | [Pierre Guillen](https://github.com/cerberodev) <sub>&#64;cerberodev</sub> | **104** | 125 | <sub>Ica, Perú</sub> |
 | 138 | [Paulo Tijero](https://github.com/paulotijero) <sub>&#64;paulotijero</sub> | **104** | 30 | <sub>Tingo María, Perú</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,260 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,257 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 9 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

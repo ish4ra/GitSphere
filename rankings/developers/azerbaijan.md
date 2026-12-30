@@ -1152,7 +1152,7 @@
 | 502 | [kamilens](https://github.com/kamilens) <sub>&#64;kamilens</sub> | **29** | 1 | <sub>Azerbaijan</sub> |
 | 503 | [Murad Narimanli](https://github.com/murad-narimanli) <sub>&#64;murad-narimanli</sub> | **28** | 58 | <sub>Baku Azerbaijan</sub> |
 | 504 | [Firudin](https://github.com/FirudinManiyev) <sub>&#64;FirudinManiyev</sub> | **28** | 54 | <sub>Baku</sub> |
-| 505 | [fadilakarimli](https://github.com/fadilakarimli) <sub>&#64;fadilakarimli</sub> | **28** | 44 | <sub>Baku</sub> |
+| 505 | [fadilakarimli](https://github.com/fadilakarimli) <sub>&#64;fadilakarimli</sub> | **28** | 45 | <sub>Baku</sub> |
 | 506 | [Mahabbat Zakariyayev](https://github.com/mahabbatzakariyayev) <sub>&#64;mahabbatzakariyayev</sub> | **28** | 39 | <sub>Baku, Azerbaijan</sub> |
 | 507 | [Museyib Alakbar](https://github.com/museyib) <sub>&#64;museyib</sub> | **28** | 36 | <sub>Baku</sub> |
 | 508 | [Rafael Mammadli](https://github.com/rafaelmamedli) <sub>&#64;rafaelmamedli</sub> | **28** | 30 | <sub>Azerbaijan, Baku</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

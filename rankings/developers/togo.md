@@ -507,24 +507,24 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/elnomanu13"><img src="https://avatars.githubusercontent.com/u/151750692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elnomanu13"><b>Emmanuel Nono Komivi KOWOUVI (Alias: elnomanu13)</b></a><br><sub>&#64;elnomanu13</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">7</td>
-<td><sub>TOGO</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/0xManusdev"><img src="https://avatars.githubusercontent.com/u/121067677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xManusdev"><b>TOFA Emmanuel Evamé</b></a><br><sub>&#64;0xManusdev</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">60</td>
 <td><sub>Lomé</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/light667"><img src="https://avatars.githubusercontent.com/u/194231309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/light667"><b>LIGHT KOKOU DJOSSOU</b></a><br><sub>&#64;light667</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">36</td>
 <td><sub>Lomé-TOGO</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/elnomanu13"><img src="https://avatars.githubusercontent.com/u/151750692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elnomanu13"><b>Emmanuel Nono Komivi KOWOUVI (Alias: elnomanu13)</b></a><br><sub>&#64;elnomanu13</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">7</td>
+<td><sub>TOGO</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>

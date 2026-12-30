@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/selcukgural"><img src="https://avatars.githubusercontent.com/u/5683149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selcukgural"><b>Selçuk GÜRAL</b></a><br><sub>&#64;selcukgural · 103 followers</sub></td>
+<td><a href="https://github.com/selcukgural"><img src="https://avatars.githubusercontent.com/u/5683149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selcukgural"><b>Selçuk GÜRAL</b></a><br><sub>&#64;selcukgural · 104 followers</sub></td>
 <td align="right"><b>6,903</b></td>
 <td align="right">4,941</td>
 <td align="right">1,562</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/onuralpszr"><img src="https://avatars.githubusercontent.com/u/1688848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onuralpszr"><b>Onuralp SEZER</b></a><br><sub>&#64;onuralpszr · 848 followers</sub></td>
+<td><a href="https://github.com/onuralpszr"><img src="https://avatars.githubusercontent.com/u/1688848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onuralpszr"><b>Onuralp SEZER</b></a><br><sub>&#64;onuralpszr · 847 followers</sub></td>
 <td align="right"><b>4,783</b></td>
 <td align="right">3,058</td>
 <td align="right">1,047</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,475 discovered developers (1,175 awaiting measurement).
+- **Measured:** 1,300 of 2,481 discovered developers (1,181 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 169 in round 2.

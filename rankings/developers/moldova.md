@@ -1204,11 +1204,11 @@
 | 554 | [Oleg Kean](https://github.com/okean) <sub>&#64;okean</sub> | **6** | 14 | <sub>Moldova, Chisinau</sub> |
 | 555 | [Vadim Gilka](https://github.com/vadimgilka) <sub>&#64;vadimgilka</sub> | **6** | 14 | <sub>Moldova</sub> |
 | 556 | [Gleb Botez](https://github.com/botezgleb) <sub>&#64;botezgleb</sub> | **6** | 13 | <sub>Moldova Republic, Chișinău</sub> |
-| 557 | [Vitaly Malashevsky](https://github.com/vitaly-malashevsky) <sub>&#64;vitaly-malashevsky</sub> | **6** | 13 | <sub>Moldova</sub> |
-| 558 | [Alex Yackers](https://github.com/yackers) <sub>&#64;yackers</sub> | **6** | 13 | <sub>Chisinau, Moldova</sub> |
-| 559 | [Andrei Gliga](https://github.com/AndrewPoarch) <sub>&#64;AndrewPoarch</sub> | **6** | 12 | <sub>Chisinau, Moldova</sub> |
-| 560 | [Zhdanov Viktor](https://github.com/NoManEXE) <sub>&#64;NoManEXE</sub> | **6** | 12 | <sub>Moldova, Chisinau</sub> |
-| 561 | [Carnavschi Serghei](https://github.com/rlwq) <sub>&#64;rlwq</sub> | **6** | 12 | <sub>Chișinău, Moldova</sub> |
+| 557 | [Carnavschi Serghei](https://github.com/rlwq) <sub>&#64;rlwq</sub> | **6** | 13 | <sub>Chișinău, Moldova</sub> |
+| 558 | [Vitaly Malashevsky](https://github.com/vitaly-malashevsky) <sub>&#64;vitaly-malashevsky</sub> | **6** | 13 | <sub>Moldova</sub> |
+| 559 | [Alex Yackers](https://github.com/yackers) <sub>&#64;yackers</sub> | **6** | 13 | <sub>Chisinau, Moldova</sub> |
+| 560 | [Andrei Gliga](https://github.com/AndrewPoarch) <sub>&#64;AndrewPoarch</sub> | **6** | 12 | <sub>Chisinau, Moldova</sub> |
+| 561 | [Zhdanov Viktor](https://github.com/NoManEXE) <sub>&#64;NoManEXE</sub> | **6** | 12 | <sub>Moldova, Chisinau</sub> |
 | 562 | [Lasco Daniil](https://github.com/lascodaniil) <sub>&#64;lascodaniil</sub> | **6** | 11 | <sub>Chișinău, Moldova</sub> |
 | 563 | [Alexei Truhin](https://github.com/alexeiTruhin) <sub>&#64;alexeiTruhin</sub> | **6** | 10 | <sub>Republic of Moldova</sub> |
 | 564 | [Grigore Odajiu](https://github.com/Graidenix) <sub>&#64;Graidenix</sub> | **6** | 10 | <sub>Chisinau, Moldova</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,676 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,671 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

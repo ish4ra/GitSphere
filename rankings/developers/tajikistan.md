@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><a href="https://github.com/saidmahmud7"><img src="https://avatars.githubusercontent.com/u/179724238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saidmahmud7"><b>Saidmahmud Boboev</b></a><br><sub>&#64;saidmahmud7</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><sub>Dushanbe,Tajikistan</sub></td>
 </tr>
 <tr>
@@ -1277,16 +1277,16 @@
 | 627 | [Husein Mirahmatov](https://github.com/huseinmirahmatov) <sub>&#64;huseinmirahmatov</sub> | **2** | 1 | <sub>Tajikistan</sub> |
 | 628 | [kara](https://github.com/Karavip7) <sub>&#64;Karavip7</sub> | **2** | 1 | <sub>tajikistan</sub> |
 | 629 | [Kamolov](https://github.com/KNosir) <sub>&#64;KNosir</sub> | **2** | 1 | <sub>Dushanbe, Tajikistan</sub> |
-| 630 | [Komron Urunov](https://github.com/komronu) <sub>&#64;komronu</sub> | **2** | 1 | <sub>Dushanbe, Tajikistan</sub> |
-| 631 | [Субҳилло Раҳимиён](https://github.com/mahfuzzod) <sub>&#64;mahfuzzod</sub> | **2** | 1 | <sub>Dushanbe</sub> |
-| 632 | [Najmiddin](https://github.com/Najmiddin-Abdurahmonov) <sub>&#64;Najmiddin-Abdurahmonov</sub> | **2** | 1 | <sub>Tajikistan</sub> |
-| 633 | [Radzhabali Sharifov](https://github.com/RajabaliSharifov) <sub>&#64;RajabaliSharifov</sub> | **2** | 1 | <sub>Dushanbe, Tajikistan</sub> |
-| 634 | [Samariddin](https://github.com/SamariddinZuhurov) <sub>&#64;SamariddinZuhurov</sub> | **2** | 1 | <sub>Dushanbe</sub> |
-| 635 | [Abubakr Shahobidinzoda](https://github.com/shahobidinzodaai) <sub>&#64;shahobidinzodaai</sub> | **2** | 1 | <sub>Dushanbe, Tajikistan</sub> |
-| 636 | [Jane the world](https://github.com/abtin06) <sub>&#64;abtin06</sub> | **2** | 0 | <sub>Dushanbe, Tajikistan</sub> |
-| 637 | [Abuamr Gafurov](https://github.com/abuamr099) <sub>&#64;abuamr099</sub> | **2** | 0 | <sub>Dushanbe</sub> |
-| 638 | [CYBER DOME TJ](https://github.com/cyberdometj) <sub>&#64;cyberdometj</sub> | **2** | 0 | <sub>Tajikistan, Dushanbe.</sub> |
-| 639 | [farIsma08](https://github.com/farIsma08) <sub>&#64;farIsma08</sub> | **2** | 0 | <sub>Dushanbe, Tajikistan</sub> |
+| 630 | [Субҳилло Раҳимиён](https://github.com/mahfuzzod) <sub>&#64;mahfuzzod</sub> | **2** | 1 | <sub>Dushanbe</sub> |
+| 631 | [Najmiddin](https://github.com/Najmiddin-Abdurahmonov) <sub>&#64;Najmiddin-Abdurahmonov</sub> | **2** | 1 | <sub>Tajikistan</sub> |
+| 632 | [Radzhabali Sharifov](https://github.com/RajabaliSharifov) <sub>&#64;RajabaliSharifov</sub> | **2** | 1 | <sub>Dushanbe, Tajikistan</sub> |
+| 633 | [Samariddin](https://github.com/SamariddinZuhurov) <sub>&#64;SamariddinZuhurov</sub> | **2** | 1 | <sub>Dushanbe</sub> |
+| 634 | [Abubakr Shahobidinzoda](https://github.com/shahobidinzodaai) <sub>&#64;shahobidinzodaai</sub> | **2** | 1 | <sub>Dushanbe, Tajikistan</sub> |
+| 635 | [Jane the world](https://github.com/abtin06) <sub>&#64;abtin06</sub> | **2** | 0 | <sub>Dushanbe, Tajikistan</sub> |
+| 636 | [Abuamr Gafurov](https://github.com/abuamr099) <sub>&#64;abuamr099</sub> | **2** | 0 | <sub>Dushanbe</sub> |
+| 637 | [CYBER DOME TJ](https://github.com/cyberdometj) <sub>&#64;cyberdometj</sub> | **2** | 0 | <sub>Tajikistan, Dushanbe.</sub> |
+| 638 | [farIsma08](https://github.com/farIsma08) <sub>&#64;farIsma08</sub> | **2** | 0 | <sub>Dushanbe, Tajikistan</sub> |
+| 639 | [Komron Urunov](https://github.com/komronu) <sub>&#64;komronu</sub> | **2** | 0 | <sub>Dushanbe, Tajikistan</sub> |
 | 640 | [Livo Dev](https://github.com/livo-dev) <sub>&#64;livo-dev</sub> | **2** | 0 | <sub>Dushanbe, Tajikistan</sub> |
 | 641 | [Amir](https://github.com/MirovAmir) <sub>&#64;MirovAmir</sub> | **2** | 0 | <sub>Dushanbe, Tajikistan</sub> |
 | 642 | [taqi raza](https://github.com/Taqi-Raza) <sub>&#64;Taqi-Raza</sub> | **2** | 0 | <sub>tajikistan</sub> |

@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/kevin-dev71"><img src="https://avatars.githubusercontent.com/u/39138605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevin-dev71"><b>Kevin Dev</b></a><br><sub>&#64;kevin-dev71</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">85</td>
+<td><sub>Valencia, Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/DIEGO-OFC"><img src="https://avatars.githubusercontent.com/u/107585310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DIEGO-OFC"><b>DIEGO-OFC</b></a><br><sub>&#64;DIEGO-OFC</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">15</td>
 <td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/kevin-dev71"><img src="https://avatars.githubusercontent.com/u/39138605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevin-dev71"><b>Kevin Dev</b></a><br><sub>&#64;kevin-dev71</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">85</td>
-<td><sub>Valencia, Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Caracas | 158 | ████████ | #7 <a href="https://github.com/joakor89">&#64;joakor89</a> |
 | Maracaibo | 25 | █▎ | #28 <a href="https://github.com/rockcesar">&#64;rockcesar</a> |
-| Valencia | 19 | █ | #51 <a href="https://github.com/kevin-dev71">&#64;kevin-dev71</a> |
+| Valencia | 19 | █ | #50 <a href="https://github.com/kevin-dev71">&#64;kevin-dev71</a> |
 | Caracas - Venezuela | 14 | ▊ | #2 <a href="https://github.com/lalan21j">&#64;lalan21j</a> |
 | Barquisimeto | 12 | ▋ | #10 <a href="https://github.com/AlexR1712">&#64;AlexR1712</a> |
 | Mérida | 11 | ▌ | #27 <a href="https://github.com/map0logo">&#64;map0logo</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,353 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,343 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 5 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
