@@ -5,7 +5,7 @@
 "country": {"code":"KH","name":"Cambodia","slug":"cambodia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":2418,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":80,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":2414,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":83,"terms":174,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjU4MjQ1OTI2","login":"DJ-Raven","name":"Raven Laing","url":"https://github.com/DJ-Raven","avatarUrl":"https://avatars.githubusercontent.com/u/58245926?s=80&v=4","followers":1209,"publicRepos":178,"location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjUyMjMyNTc5","login":"Chensokheng","name":"Chensokheng","url":"https://github.com/Chensokheng","avatarUrl":"https://avatars.githubusercontent.com/u/52232579?s=80&v=4","followers":962,"publicRepos":129,"location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjEzNzc1ODY1","login":"Chhunlong","name":"ChhunLong","url":"https://github.com/Chhunlong","avatarUrl":"https://avatars.githubusercontent.com/u/13775865?s=80&v=4","followers":5,"publicRepos":40,"location":"Phnom Penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":1000,"id":"U_kgDOCS3cew","login":"MizuLy","name":"Sengly Sea","url":"https://github.com/MizuLy","avatarUrl":"https://avatars.githubusercontent.com/u/154000507?s=80&v=4","followers":5,"publicRepos":40,"location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "cd9985e8edc2ecb5",
-"updatedAt": "2026-12-30T22:34:44.498Z",
+"contentHash": "f4c8367c77904ae7",
+"updatedAt": "2026-12-30T23:11:39.471Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T22:34:44.498Z"
+"generatedAt": "2026-12-30T23:11:39.471Z"
 }

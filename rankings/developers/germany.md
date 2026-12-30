@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/philipplackner"><img src="https://avatars.githubusercontent.com/u/53933333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philipplackner"><b>Philipp Lackner</b></a><br><sub>&#64;philipplackner</sub></td>
-<td align="right"><b>13,388</b></td>
+<td align="right"><b>13,387</b></td>
 <td align="right">326</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leonxlnx"><b>Leon Lin</b></a><br><sub>&#64;Leonxlnx</sub></td>
-<td align="right"><b>4,376</b></td>
+<td align="right"><b>4,378</b></td>
 <td align="right">107</td>
 <td><sub>Munich</sub></td>
 </tr>
@@ -1195,9 +1195,9 @@
 | 545 | [Budi Utomo](https://github.com/budtmo) <sub>&#64;budtmo</sub> | **571** | 89 | <sub>Germany</sub> |
 | 546 | [Sören Beye](https://github.com/Hypfer) <sub>&#64;Hypfer</sub> | **570** | 221 | <sub>Nienburg/Weser, Germany</sub> |
 | 547 | [Ibrahim Serdar Acikgoz](https://github.com/isacikgoz) <sub>&#64;isacikgoz</sub> | **570** | 73 | <sub>Munich, DE</sub> |
-| 548 | [Ali Darvishi](https://github.com/al102030) <sub>&#64;al102030</sub> | **569** | 72 | <sub>Germany</sub> |
-| 549 | [Jürgen Stumpp](https://github.com/JStumpp) <sub>&#64;JStumpp</sub> | **569** | 72 | <sub>Karlsruhe, Germany</sub> |
-| 550 | [Thorben Janssen](https://github.com/thjanssen) <sub>&#64;thjanssen</sub> | **569** | 62 | <sub>Paderborn, Germany</sub> |
+| 548 | [Thorben Janssen](https://github.com/thjanssen) <sub>&#64;thjanssen</sub> | **570** | 62 | <sub>Paderborn, Germany</sub> |
+| 549 | [Ali Darvishi](https://github.com/al102030) <sub>&#64;al102030</sub> | **569** | 72 | <sub>Germany</sub> |
+| 550 | [Jürgen Stumpp](https://github.com/JStumpp) <sub>&#64;JStumpp</sub> | **569** | 72 | <sub>Karlsruhe, Germany</sub> |
 | 551 | [FIX94](https://github.com/FIX94) <sub>&#64;FIX94</sub> | **568** | 92 | <sub>Germany</sub> |
 | 552 | [Rohan Taneja](https://github.com/rohan20) <sub>&#64;rohan20</sub> | **567** | 126 | <sub>Berlin, Germany</sub> |
 | 553 | [lislis](https://github.com/lislis) <sub>&#64;lislis</sub> | **566** | 206 | <sub>Berlin</sub> |

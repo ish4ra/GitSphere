@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;989k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;990k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KR.json">JSON</a>
 
 </div>
 
@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/code-yeongyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-yeongyu/oh-my-openagent"><b>code-yeongyu/oh-my-openagent</b></a><br><sub>OmO: Just type &quot;mass ulw&quot; keyword with your prompt. Now you are the master of graph engineering.</sub></td>
-<td align="right"><b>71,672</b></td>
-<td align="right">5,858</td>
+<td align="right"><b>71,675</b></td>
+<td align="right">5,862</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/mingrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mingrammer/diagrams"><b>mingrammer/diagrams</b></a><br><sub>:art: Diagram as Code for prototyping cloud system architectures</sub></td>
-<td align="right"><b>42,872</b></td>
-<td align="right">2,740</td>
+<td align="right"><b>42,874</b></td>
+<td align="right">2,739</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/oh-my-claudecode"><b>Yeachan-Heo/oh-my-claudecode</b></a><br><sub>Teams-first Multi-agent orchestration for Claude Code</sub></td>
-<td align="right"><b>41,468</b></td>
-<td align="right">3,695</td>
+<td align="right"><b>41,477</b></td>
+<td align="right">3,694</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/KnifeLemon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KnifeLemon/Filee"><b>KnifeLemon/Filee</b></a><br><sub>Free, open-source file converter. Convert 300+ formats offline by drag &amp; drop — images, PDF, Word, Excel, PowerPoint, H…</sub></td>
-<td align="right"><b>40,858</b></td>
-<td align="right">2,317</td>
+<td align="right"><b>41,177</b></td>
+<td align="right">2,335</td>
 <td>C#</td>
 </tr>
 <tr>

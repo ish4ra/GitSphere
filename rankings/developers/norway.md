@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mifi"><img src="https://avatars.githubusercontent.com/u/402547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mifi"><b>Mikael Finstad</b></a><br><sub>&#64;mifi</sub></td>
-<td align="right"><b>2,130</b></td>
+<td align="right"><b>2,131</b></td>
 <td align="right">199</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Foxboron"><img src="https://avatars.githubusercontent.com/u/1042946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Foxboron"><b>Morten Linderud</b></a><br><sub>&#64;Foxboron</sub></td>
-<td align="right"><b>984</b></td>
+<td align="right"><b>985</b></td>
 <td align="right">262</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,458 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

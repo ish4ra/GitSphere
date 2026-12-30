@@ -5,7 +5,7 @@
 "country": {"code":"MA","name":"Morocco","slug":"morocco"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":231,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":173,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":231,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":83,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":173,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDORh2H-Q","name":"PLFM_RADAR","nameWithOwner":"NawfalMotii79/PLFM_RADAR","url":"https://github.com/NawfalMotii79/PLFM_RADAR","description":"Open-source, low-cost 10.5 GHz PLFM phased array RADAR system","stars":27764,"forks":6181,"primaryLanguage":"PLSQL","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-03-08T23:20:58Z","pushedAt":"2026-12-09T00:51:43Z","archived":false,"owner":{"login":"NawfalMotii79","name":null,"type":"User","url":"https://github.com/NawfalMotii79","location":"Casablanca, MOROCCO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk4OTg2Nzcz","name":"stackedit","nameWithOwner":"benweet/stackedit","url":"https://github.com/benweet/stackedit","description":"In-browser Markdown editor","stars":23126,"forks":2813,"primaryLanguage":"JavaScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2013-03-24T13:46:06Z","pushedAt":"2023-07-04T16:12:06Z","archived":false,"owner":{"login":"benweet","name":"Benoit Schweblin","type":"User","url":"https://github.com/benweet","location":"Marrakech, Morocco","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk0Njk0ODc3MA==","name":"deftERP","nameWithOwner":"medbounaga/deftERP","url":"https://github.com/medbounaga/deftERP","description":"deftERP - Jakarta EE Web Profile (Java EE 7 : JSF, JPA, EJB, CDI, Bean Validation)","stars":232,"forks":121,"primaryLanguage":"HTML","license":{"spdxId":"Apache-2.0"},"createdAt":"2015-11-26T22:11:43Z","pushedAt":"2022-05-20T20:50:06Z","archived":false,"owner":{"login":"medbounaga","name":"Mohammed Bounaga","type":"User","url":"https://github.com/medbounaga","location":"Morocco","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk0ODEzNDE0Ng==","name":"I-Miss-You","nameWithOwner":"Bahlaouane-Hamza/I-Miss-You","url":"https://github.com/Bahlaouane-Hamza/I-Miss-You","description":"jQuery plugin to change the title & favicon of the page when the user is not viewing your website","stars":231,"forks":33,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2015-12-16T20:43:58Z","pushedAt":"2024-03-30T09:14:33Z","archived":false,"owner":{"login":"Bahlaouane-Hamza","name":"Hamza Bahlaouane","type":"User","url":"https://github.com/Bahlaouane-Hamza","location":"Morocco","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "d9237b254d4b86dd",
-"updatedAt": "2026-12-30T21:57:36.185Z",
+"contentHash": "f57855d7edd2c82c",
+"updatedAt": "2026-12-30T23:11:39.471Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-30T21:57:36.185Z"
+"generatedAt": "2026-12-30T23:11:39.471Z"
 }

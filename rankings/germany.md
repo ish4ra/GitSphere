@@ -25,120 +25,120 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/n8n-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n8n-io/n8n"><b>n8n-io/n8n</b></a><br><sub>Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host…</sub></td>
-<td align="right"><b>215,967</b></td>
-<td align="right">62,038</td>
+<td align="right"><b>216,076</b></td>
+<td align="right">62,054</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Leonxlnx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Leonxlnx/taste-skill"><b>Leonxlnx/taste-skill</b></a><br><sub>Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI p…</sub></td>
-<td align="right"><b>135,010</b></td>
-<td align="right">9,189</td>
+<td align="right"><b>135,459</b></td>
+<td align="right">9,217</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/localsend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/localsend/localsend"><b>localsend/localsend</b></a><br><sub>An open-source cross-platform alternative to AirDrop</sub></td>
-<td align="right"><b>107,202</b></td>
-<td align="right">6,324</td>
+<td align="right"><b>107,431</b></td>
+<td align="right">6,337</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/mtdvio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtdvio/every-programmer-should-know"><b>mtdvio/every-programmer-should-know</b></a><br><sub>A collection of (mostly) technical things every software developer should know about</sub></td>
-<td align="right"><b>100,714</b></td>
-<td align="right">8,733</td>
+<td align="right"><b>100,719</b></td>
+<td align="right">8,734</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/tonsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonsky/FiraCode"><b>tonsky/FiraCode</b></a><br><sub>Free monospaced font with programming ligatures</sub></td>
-<td align="right"><b>82,261</b></td>
+<td align="right"><b>82,260</b></td>
 <td align="right">3,188</td>
 <td>Clojure</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Eugeny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eugeny/tabby"><b>Eugeny/tabby</b></a><br><sub>A terminal for a more modern age</sub></td>
-<td align="right"><b>76,012</b></td>
-<td align="right">4,415</td>
+<td align="right"><b>76,017</b></td>
+<td align="right">4,419</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/CompVis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CompVis/stable-diffusion"><b>CompVis/stable-diffusion</b></a><br><sub>A latent text-to-image diffusion model</sub></td>
-<td align="right"><b>73,636</b></td>
-<td align="right">10,575</td>
+<td align="right"><b>73,631</b></td>
+<td align="right">10,573</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/sharkdp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharkdp/bat"><b>sharkdp/bat</b></a><br><sub>A cat(1) clone with wings.</sub></td>
-<td align="right"><b>61,974</b></td>
+<td align="right"><b>61,993</b></td>
 <td align="right">2,025</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/typst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/typst/typst"><b>typst/typst</b></a><br><sub>A markup-based typesetting system that is powerful and easy to learn.</sub></td>
-<td align="right"><b>58,159</b></td>
+<td align="right"><b>58,183</b></td>
 <td align="right">1,869</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/nlohmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nlohmann/json"><b>nlohmann/json</b></a><br><sub>JSON for Modern C++</sub></td>
-<td align="right"><b>51,195</b></td>
+<td align="right"><b>51,206</b></td>
 <td align="right">7,645</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/mastodon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mastodon/mastodon"><b>mastodon/mastodon</b></a><br><sub>Your self-hosted, globally interconnected microblogging community</sub></td>
-<td align="right"><b>50,963</b></td>
-<td align="right">7,592</td>
+<td align="right"><b>50,979</b></td>
+<td align="right">7,591</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/DeusData.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeusData/codebase-memory-mcp"><b>DeusData/codebase-memory-mcp</b></a><br><sub>Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with…</sub></td>
-<td align="right"><b>50,473</b></td>
-<td align="right">4,205</td>
+<td align="right"><b>50,498</b></td>
+<td align="right">4,208</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/brillout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brillout/awesome-react-components"><b>brillout/awesome-react-components</b></a><br><sub>Curated List of React Components &amp; Libraries.</sub></td>
-<td align="right"><b>49,182</b></td>
-<td align="right">3,922</td>
+<td align="right"><b>49,188</b></td>
+<td align="right">3,924</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/sharkdp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharkdp/fd"><b>sharkdp/fd</b></a><br><sub>A simple, fast and user-friendly alternative to &#39;find&#39;</sub></td>
-<td align="right"><b>45,679</b></td>
-<td align="right">1,330</td>
+<td align="right"><b>45,690</b></td>
+<td align="right">1,329</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/photoprism.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/photoprism/photoprism"><b>photoprism/photoprism</b></a><br><sub>AI-Powered Photos App 🌈💎✨</sub></td>
-<td align="right"><b>40,594</b></td>
-<td align="right">2,358</td>
+<td align="right"><b>40,602</b></td>
+<td align="right">2,355</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/xyflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xyflow/xyflow"><b>xyflow/xyflow</b></a><br><sub>React Flow &#124; Svelte Flow &#124; Vue Flow - Powerful open source libraries for building node-based UIs with React (https://re…</sub></td>
-<td align="right"><b>39,536</b></td>
-<td align="right">2,647</td>
+<td align="right"><b>39,552</b></td>
+<td align="right">2,650</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ueberdosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ueberdosis/tiptap"><b>ueberdosis/tiptap</b></a><br><sub>The headless rich text editor framework for web artisans.</sub></td>
-<td align="right"><b>39,416</b></td>
-<td align="right">3,275</td>
+<td align="right"><b>39,427</b></td>
+<td align="right">3,271</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | No language detected | 8 | ███▍ | 261k | #4 <a href="https://github.com/mtdvio/every-programmer-should-know">mtdvio/every-programmer-should-know</a> |
 | Java | 7 | ███ | 112k | #36 <a href="https://github.com/greenrobot/EventBus">greenrobot/EventBus</a> |
 | Go | 6 | ██▌ | 136k | #15 <a href="https://github.com/photoprism/photoprism">photoprism/photoprism</a> |
-| C++ | 4 | █▋ | 109k | #10 <a href="https://github.com/nlohmann/json">nlohmann/json</a> |
+| C++ | 4 | █▋ | 110k | #10 <a href="https://github.com/nlohmann/json">nlohmann/json</a> |
 | PHP | 4 | █▋ | 81k | #28 <a href="https://github.com/composer/composer">composer/composer</a> |
 | Jupyter Notebook | 3 | █▎ | 101k | #7 <a href="https://github.com/CompVis/stable-diffusion">CompVis/stable-diffusion</a> |
 | C | 3 | █▎ | 76k | #12 <a href="https://github.com/DeusData/codebase-memory-mcp">DeusData/codebase-memory-mcp</a> |

@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/goldbergyoni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldbergyoni/nodebestpractices"><b>goldbergyoni/nodebestpractices</b></a><br><sub>✅ The Node.js best practices list (July 2026)</sub></td>
-<td align="right"><b>105,822</b></td>
-<td align="right">10,678</td>
+<td align="right"><b>105,824</b></td>
+<td align="right">10,676</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/DovAmir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DovAmir/awesome-design-patterns"><b>DovAmir/awesome-design-patterns</b></a><br><sub>A curated list of software and architecture related design patterns.</sub></td>
-<td align="right"><b>50,372</b></td>
+<td align="right"><b>50,385</b></td>
 <td align="right">3,322</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/gitroomhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitroomhq/postiz-app"><b>gitroomhq/postiz-app</b></a><br><sub>📨 The ultimate agentic social media scheduling tool 🤖</sub></td>
-<td align="right"><b>44,793</b></td>
-<td align="right">8,725</td>
+<td align="right"><b>44,863</b></td>
+<td align="right">8,739</td>
 <td>TypeScript</td>
 </tr>
 <tr>

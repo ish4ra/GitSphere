@@ -79,7 +79,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 26 | 🇸🇩 [Sudan](./sudan.md) | 🟢 1,000 | 5.6k | <sub>&#64;sealsoro · 443</sub> |
 | 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟢 1,000 | 5.4k | <sub>&#64;Langageneo · 398</sub> |
 | 28 | 🇹🇬 [Togo](./togo.md) | 🟢 1,000 | 4.6k | <sub>&#64;bekmarc · 377</sub> |
-| 29 | 🇱🇾 [Libya](./libya.md) | 🟢 1,000 | 4.2k | <sub>&#64;tahaelfitouri · 228</sub> |
+| 29 | 🇱🇾 [Libya](./libya.md) | 🟢 1,000 | 4.3k | <sub>&#64;tahaelfitouri · 228</sub> |
 | 30 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟢 389 | 4.0k | <sub>&#64;samccone · 2.3k</sub> |
 | 31 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟢 825 | 3.7k | <sub>&#64;lshariprasad · 1.8k</sub> |
 | 32 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟢 1,000 | 3.6k | <sub>&#64;Yonaba · 375</sub> |

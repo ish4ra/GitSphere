@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Yeachan-Heo"><img src="https://avatars.githubusercontent.com/u/54757707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yeachan-Heo"><b>Bellman</b></a><br><sub>&#64;Yeachan-Heo</sub></td>
-<td align="right"><b>4,867</b></td>
+<td align="right"><b>4,869</b></td>
 <td align="right">73</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/code-yeongyu"><b>YeonGyu-Kim</b></a><br><sub>&#64;code-yeongyu</sub></td>
-<td align="right"><b>4,438</b></td>
+<td align="right"><b>4,439</b></td>
 <td align="right">218</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -769,8 +769,8 @@
 | 135 | [Baekjoon Choi](https://github.com/Baekjoon) <sub>&#64;Baekjoon</sub> | **521** | 60 | <sub>Seoul, South korea</sub> |
 | 136 | [Hoon Jo](https://github.com/sysnet4admin) <sub>&#64;sysnet4admin</sub> | **519** | 63 | <sub>South Korea, UTC+09</sub> |
 | 137 | [JongChan Choi (Rieul)](https://github.com/disjukr) <sub>&#64;disjukr</sub> | **516** | 184 | <sub>Seoul, South Korea</sub> |
-| 138 | [holyeye](https://github.com/holyeye) <sub>&#64;holyeye</sub> | **514** | 19 | <sub>Seoul</sub> |
-| 139 | [Myeonggu Kim](https://github.com/KnifeLemon) <sub>&#64;KnifeLemon</sub> | **512** | 30 | <sub>South Korea</sub> |
+| 138 | [Myeonggu Kim](https://github.com/KnifeLemon) <sub>&#64;KnifeLemon</sub> | **515** | 30 | <sub>South Korea</sub> |
+| 139 | [holyeye](https://github.com/holyeye) <sub>&#64;holyeye</sub> | **514** | 19 | <sub>Seoul</sub> |
 | 140 | [Myeongseok Baek](https://github.com/msbaek) <sub>&#64;msbaek</sub> | **509** | 94 | <sub>Seoul, KOREA</sub> |
 | 141 | [Dabi Ahn](https://github.com/andabi) <sub>&#64;andabi</sub> | **508** | 22 | <sub>Seoul, Korea</sub> |
 | 142 | [Jong Taek Oh](https://github.com/saengmotmi) <sub>&#64;saengmotmi</sub> | **506** | 44 | <sub>Yeoksam, Seoul</sub> |
@@ -944,7 +944,7 @@
 | 302 | [Minseok CHOI](https://github.com/PurpleCHOIms) <sub>&#64;PurpleCHOIms</sub> | **314** | 91 | <sub>Korea</sub> |
 | 303 | [Jaewon Seo](https://github.com/ENvironmentSet) <sub>&#64;ENvironmentSet</sub> | **314** | 53 | <sub>South Korea, UTC+9:00</sub> |
 | 304 | [Namhyeon, Go](https://github.com/gnh1201) <sub>&#64;gnh1201</sub> | **313** | 237 | <sub>Republic of Korea</sub> |
-| 305 | [Speedyfriend67](https://github.com/speedyfriend433) <sub>&#64;speedyfriend433</sub> | **312** | 220 | <sub>South Korea</sub> |
+| 305 | [Speedyfriend67](https://github.com/speedyfriend433) <sub>&#64;speedyfriend433</sub> | **313** | 220 | <sub>South Korea</sub> |
 | 306 | [JI HUN LEE](https://github.com/easyhooon) <sub>&#64;easyhooon</sub> | **312** | 164 | <sub>Seoul, Korea</sub> |
 | 307 | [Yongwoo Yu (Yowu)](https://github.com/uyu423) <sub>&#64;uyu423</sub> | **312** | 98 | <sub>Republic of Korea</sub> |
 | 308 | [Jiyeon Lee](https://github.com/jiyeoon) <sub>&#64;jiyeoon</sub> | **312** | 42 | <sub>Seoul, Republic of Korea</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,459 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardHome"><b>AdguardTeam/AdGuardHome</b></a><br><sub>Network-wide ads &amp; trackers blocking DNS server</sub></td>
-<td align="right"><b>39,651</b></td>
-<td align="right">2,696</td>
+<td align="right"><b>39,673</b></td>
+<td align="right">2,698</td>
 <td>Go</td>
 </tr>
 <tr>

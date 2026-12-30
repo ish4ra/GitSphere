@@ -900,26 +900,26 @@
 | 258 | [Youssef El Asri](https://github.com/yelasri07) <sub>&#64;yelasri07</sub> | **133** | 31 | <sub>Morocco</sub> |
 | 259 | [Abdellah](https://github.com/abdellahbellakrim) <sub>&#64;abdellahbellakrim</sub> | **133** | 24 | <sub>Morocco</sub> |
 | 260 | [ARCANEDEV](https://github.com/arcanedev-maroc) <sub>&#64;arcanedev-maroc</sub> | **133** | 20 | <sub>Casablanca, Morocco</sub> |
-| 261 | [Wahib El Khadiri](https://github.com/WAHIB-EL-KHADIRI) <sub>&#64;WAHIB-EL-KHADIRI</sub> | **132** | 19 | <sub>Morocco 🇲🇦</sub> |
-| 262 | [Abderrahmane Amraoui](https://github.com/abderrahmaneamraoui) <sub>&#64;abderrahmaneamraoui</sub> | **132** | 16 | <sub>maroc,oujda</sub> |
-| 263 | [Hamza Makraz](https://github.com/makraz) <sub>&#64;makraz</sub> | **130** | 51 | <sub>Marrakech, Morocco</sub> |
-| 264 | [Aya Mouate](https://github.com/Ayamouate) <sub>&#64;Ayamouate</sub> | **130** | 16 | <sub>Safi-Morocco</sub> |
-| 265 | [amine habchi](https://github.com/aminehabchi) <sub>&#64;aminehabchi</sub> | **129** | 56 | <sub>Casablanca / Oujda / Rabat</sub> |
-| 266 | [Mohamed KARIM](https://github.com/themkarim) <sub>&#64;themkarim</sub> | **129** | 49 | <sub>Casablanca, Morocco</sub> |
-| 267 | [Saad el kelkha](https://github.com/Saadelkelkha) <sub>&#64;Saadelkelkha</sub> | **128** | 215 | <sub>Marrakech</sub> |
-| 268 | [0x8D](https://github.com/reblox01) <sub>&#64;reblox01</sub> | **128** | 76 | <sub>Casablanca, Morocco</sub> |
+| 261 | [Abderrahmane Amraoui](https://github.com/abderrahmaneamraoui) <sub>&#64;abderrahmaneamraoui</sub> | **132** | 16 | <sub>maroc,oujda</sub> |
+| 262 | [0x8D](https://github.com/reblox01) <sub>&#64;reblox01</sub> | **131** | 76 | <sub>Casablanca, Morocco</sub> |
+| 263 | [Wahib El Khadiri](https://github.com/WAHIB-EL-KHADIRI) <sub>&#64;WAHIB-EL-KHADIRI</sub> | **131** | 19 | <sub>Morocco 🇲🇦</sub> |
+| 264 | [amine habchi](https://github.com/aminehabchi) <sub>&#64;aminehabchi</sub> | **130** | 56 | <sub>Casablanca / Oujda / Rabat</sub> |
+| 265 | [Hamza Makraz](https://github.com/makraz) <sub>&#64;makraz</sub> | **130** | 51 | <sub>Marrakech, Morocco</sub> |
+| 266 | [Aya Mouate](https://github.com/Ayamouate) <sub>&#64;Ayamouate</sub> | **130** | 16 | <sub>Safi-Morocco</sub> |
+| 267 | [Mohamed KARIM](https://github.com/themkarim) <sub>&#64;themkarim</sub> | **129** | 49 | <sub>Casablanca, Morocco</sub> |
+| 268 | [Saad el kelkha](https://github.com/Saadelkelkha) <sub>&#64;Saadelkelkha</sub> | **128** | 215 | <sub>Marrakech</sub> |
 | 269 | [ayoub ahnaou](https://github.com/ayoub-ahnaou) <sub>&#64;ayoub-ahnaou</sub> | **128** | 58 | <sub>Morocco</sub> |
 | 270 | [Aissa BOUGUERN](https://github.com/aissa-bouguern) <sub>&#64;aissa-bouguern</sub> | **128** | 19 | <sub>Agadir, Morocco</sub> |
 | 271 | [Serge Hallyn](https://github.com/hallyn) <sub>&#64;hallyn</sub> | **127** | 112 | <sub>Around</sub> |
 | 272 | [Mouad Boulahdoud](https://github.com/MouadBH) <sub>&#64;MouadBH</sub> | **127** | 55 | <sub>Casablanca, Morocco</sub> |
-| 273 | [El Mehdi ASSALI](https://github.com/assalielmehdi) <sub>&#64;assalielmehdi</sub> | **127** | 32 | <sub>Rabat, Morocco</sub> |
-| 274 | [Boutzougarte walid](https://github.com/walidbtz7) <sub>&#64;walidbtz7</sub> | **126** | 92 | <sub>Morocco</sub> |
-| 275 | [Abdellah Abnoune](https://github.com/abdel2000-dply) <sub>&#64;abdel2000-dply</sub> | **126** | 46 | <sub>Morocco</sub> |
+| 273 | [Abdellah Abnoune](https://github.com/abdel2000-dply) <sub>&#64;abdel2000-dply</sub> | **127** | 47 | <sub>Morocco</sub> |
+| 274 | [El Mehdi ASSALI](https://github.com/assalielmehdi) <sub>&#64;assalielmehdi</sub> | **127** | 32 | <sub>Rabat, Morocco</sub> |
+| 275 | [Boutzougarte walid](https://github.com/walidbtz7) <sub>&#64;walidbtz7</sub> | **126** | 92 | <sub>Morocco</sub> |
 | 276 | [Elmehdi SOUMMER](https://github.com/Strifee) <sub>&#64;Strifee</sub> | **126** | 38 | <sub>Casablanca, Morocco</sub> |
 | 277 | [FIRAR Ilyass](https://github.com/Ilyass-FIRAR) <sub>&#64;Ilyass-FIRAR</sub> | **126** | 20 | <sub>Morocco</sub> |
 | 278 | [Hicham Abadour](https://github.com/Apyhtml20) <sub>&#64;Apyhtml20</sub> | **126** | 15 | <sub>MOROCCO</sub> |
 | 279 | [IDRISSI Mohamed](https://github.com/midrissi) <sub>&#64;midrissi</sub> | **125** | 216 | <sub>Kénitra, morocco</sub> |
-| 280 | [Velloxide](https://github.com/Velloxide) <sub>&#64;Velloxide</sub> | **124** | 15 | <sub>Morocco</sub> |
+| 280 | [Velloxide](https://github.com/Velloxide) <sub>&#64;Velloxide</sub> | **124** | 14 | <sub>Morocco</sub> |
 | 281 | [Ahmed Jadani](https://github.com/0xPacman) <sub>&#64;0xPacman</sub> | **123** | 96 | <sub>Casablanca, Morocco</sub> |
 | 282 | [Oumayma Mazoz](https://github.com/omazoz) <sub>&#64;omazoz</sub> | **123** | 44 | <sub>MOROCCO</sub> |
 | 283 | [Mountassir](https://github.com/le-mountassir) <sub>&#64;le-mountassir</sub> | **123** | 31 | <sub>Morocco</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,424 attributed developers are tracked; the cutoff is 40 followers.
+- Organizations are excluded. 2,423 attributed developers are tracked; the cutoff is 40 followers.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

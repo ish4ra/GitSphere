@@ -25,57 +25,57 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Anduin2017.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anduin2017/HowToCook"><b>Anduin2017/HowToCook</b></a><br><sub>Programmer&#39;s guide about how to cook at home.</sub></td>
-<td align="right"><b>105,139</b></td>
-<td align="right">11,256</td>
+<td align="right"><b>105,164</b></td>
+<td align="right">11,259</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/louislam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/louislam/uptime-kuma"><b>louislam/uptime-kuma</b></a><br><sub>A fancy self-hosted monitoring tool</sub></td>
-<td align="right"><b>96,064</b></td>
-<td align="right">9,012</td>
+<td align="right"><b>96,106</b></td>
+<td align="right">9,023</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/CLI-Anything"><b>HKUDS/CLI-Anything</b></a><br><sub>&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/</sub></td>
-<td align="right"><b>76,411</b></td>
-<td align="right">6,887</td>
+<td align="right"><b>76,513</b></td>
+<td align="right">6,891</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/byoungd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byoungd/up"><b>byoungd/up</b></a><br><sub>人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。</sub></td>
-<td align="right"><b>71,780</b></td>
-<td align="right">7,091</td>
+<td align="right"><b>71,794</b></td>
+<td align="right">7,089</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/DeepTutor"><b>HKUDS/DeepTutor</b></a><br><sub>DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info</sub></td>
-<td align="right"><b>69,869</b></td>
-<td align="right">8,480</td>
+<td align="right"><b>70,041</b></td>
+<td align="right">8,506</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/nanobot"><b>HKUDS/nanobot</b></a><br><sub>Your lightweight open-source personal agent.</sub></td>
-<td align="right"><b>51,079</b></td>
-<td align="right">8,868</td>
+<td align="right"><b>51,103</b></td>
+<td align="right">8,872</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/Vibe-Trading"><b>HKUDS/Vibe-Trading</b></a><br><sub>&quot;Vibe-Trading: Your Personal Trading Agent&quot;</sub></td>
-<td align="right"><b>44,847</b></td>
-<td align="right">6,998</td>
+<td align="right"><b>44,991</b></td>
+<td align="right">7,001</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/LightRAG"><b>HKUDS/LightRAG</b></a><br><sub>&#91;EMNLP2025&#93; LightRAG: Simple and Fast Retrieval-Augmented Generation</sub></td>
-<td align="right"><b>41,367</b></td>
-<td align="right">6,023</td>
+<td align="right"><b>41,389</b></td>
+<td align="right">6,032</td>
 <td>Python</td>
 </tr>
 <tr>

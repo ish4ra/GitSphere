@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-code"><b>Chalarangelo/30-seconds-of-code</b></a><br><sub>Coding articles to level up your development skills</sub></td>
-<td align="right"><b>129,910</b></td>
+<td align="right"><b>129,913</b></td>
 <td align="right">12,496</td>
 <td>JavaScript</td>
 </tr>

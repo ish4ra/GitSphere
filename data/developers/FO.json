@@ -82,8 +82,8 @@
   {"rank":73,"id":"MDQ6VXNlcjYxOTI4MzI=","login":"jogvana","name":"Jógvan Andersen","url":"https://github.com/jogvana","avatarUrl":"https://avatars.githubusercontent.com/u/6192832?s=80&v=4","followers":1,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":74,"id":"U_kgDOBnc8lQ","login":"LouyAlsameh","name":"Louy Alsameh","url":"https://github.com/LouyAlsameh","avatarUrl":"https://avatars.githubusercontent.com/u/108477589?s=80&v=4","followers":1,"publicRepos":0,"location":"Tórshavn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":75,"id":"MDQ6VXNlcjg0OTE2NTQ3","login":"TheRealZekre","name":"Signar Rasmussen","url":"https://github.com/TheRealZekre","avatarUrl":"https://avatars.githubusercontent.com/u/84916547?s=80&v=4","followers":0,"publicRepos":15,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
-  {"rank":76,"id":"MDQ6VXNlcjQ5MDA0NzY2","login":"odinellefsen","name":null,"url":"https://github.com/odinellefsen","avatarUrl":"https://avatars.githubusercontent.com/u/49004766?s=80&v=4","followers":0,"publicRepos":11,"location":"Vestara Bryggja 15, Tórshavn, Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
-  {"rank":77,"id":"U_kgDOEbM5Ow","login":"softsock","name":"liac","url":"https://github.com/softsock","avatarUrl":"https://avatars.githubusercontent.com/u/296958267?s=80&v=4","followers":0,"publicRepos":11,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
+  {"rank":76,"id":"U_kgDOEbM5Ow","login":"softsock","name":"liac","url":"https://github.com/softsock","avatarUrl":"https://avatars.githubusercontent.com/u/296958267?s=80&v=4","followers":0,"publicRepos":12,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
+  {"rank":77,"id":"MDQ6VXNlcjQ5MDA0NzY2","login":"odinellefsen","name":null,"url":"https://github.com/odinellefsen","avatarUrl":"https://avatars.githubusercontent.com/u/49004766?s=80&v=4","followers":0,"publicRepos":11,"location":"Vestara Bryggja 15, Tórshavn, Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":78,"id":"U_kgDOBq4Wgw","login":"salomonvjoensen","name":"Salomon Vágadal Joensen","url":"https://github.com/salomonvjoensen","avatarUrl":"https://avatars.githubusercontent.com/u/112072323?s=80&v=4","followers":0,"publicRepos":10,"location":"Tórshavn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":79,"id":"MDQ6VXNlcjIxMjc2MzQ0","login":"avn1694","name":"Andreas","url":"https://github.com/avn1694","avatarUrl":"https://avatars.githubusercontent.com/u/21276344?s=80&v=4","followers":0,"publicRepos":9,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":80,"id":"U_kgDOE4PVHg","login":"lsv3255-creator","name":"licode","url":"https://github.com/lsv3255-creator","avatarUrl":"https://avatars.githubusercontent.com/u/327406878?s=80&v=4","followers":0,"publicRepos":9,"location":"Tórshavn, Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -143,8 +143,8 @@
   {"rank":134,"id":"MDQ6VXNlcjIyNDE0MzU0","login":"shadhahn","name":"Joanny","url":"https://github.com/shadhahn","avatarUrl":"https://avatars.githubusercontent.com/u/22414354?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":135,"id":"MDQ6VXNlcjE4NzE3MzU4","login":"TorbjornN","name":"Torbjörn Nyström","url":"https://github.com/TorbjornN","avatarUrl":"https://avatars.githubusercontent.com/u/18717358?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "894890e12008f77f",
-"updatedAt": "2026-12-30T22:34:44.498Z",
+"contentHash": "3f35f6f3c5031bd8",
+"updatedAt": "2026-12-30T23:11:39.471Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T22:34:44.498Z"
+"generatedAt": "2026-12-30T23:11:39.471Z"
 }

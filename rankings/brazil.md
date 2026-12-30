@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/avelino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avelino/awesome-go"><b>avelino/awesome-go</b></a><br><sub>A curated list of awesome Go frameworks, libraries and software</sub></td>
-<td align="right"><b>202,720</b></td>
-<td align="right">13,920</td>
+<td align="right"><b>202,945</b></td>
+<td align="right">13,922</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/vsouza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vsouza/awesome-ios"><b>vsouza/awesome-ios</b></a><br><sub>A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects</sub></td>
-<td align="right"><b>54,468</b></td>
+<td align="right"><b>54,478</b></td>
 <td align="right">7,033</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/lfnovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lfnovo/open-notebook"><b>lfnovo/open-notebook</b></a><br><sub>An Open Source implementation of Notebook LM with more flexibility and features</sub></td>
-<td align="right"><b>43,413</b></td>
-<td align="right">5,024</td>
+<td align="right"><b>43,445</b></td>
+<td align="right">5,033</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/virgiliojr94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/virgiliojr94/book-to-skill"><b>virgiliojr94/book-to-skill</b></a><br><sub>Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge acros…</sub></td>
-<td align="right"><b>41,261</b></td>
-<td align="right">4,431</td>
+<td align="right"><b>41,355</b></td>
+<td align="right">4,446</td>
 <td>Python</td>
 </tr>
 <tr>

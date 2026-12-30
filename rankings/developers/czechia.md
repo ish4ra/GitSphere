@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/george0st"><img src="https://avatars.githubusercontent.com/u/95856749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/george0st"><b>jist</b></a><br><sub>&#64;george0st</sub></td>
-<td align="right"><b>13,639</b></td>
+<td align="right"><b>13,642</b></td>
 <td align="right">29</td>
 <td><sub>Europe, Czech Republic, Prague</sub></td>
 </tr>
@@ -919,7 +919,7 @@
 | 277 | [Adam Horacek](https://github.com/adamhoracek) <sub>&#64;adamhoracek</sub> | **132** | 7 | <sub>Czech Republic</sub> |
 | 278 | [Lukáš Zapletal](https://github.com/lzap) <sub>&#64;lzap</sub> | **131** | 413 | <sub>Olomouc, Czech Republic</sub> |
 | 279 | [Martin Pecka](https://github.com/peci1) <sub>&#64;peci1</sub> | **131** | 257 | <sub>Czech republic</sub> |
-| 280 | [ashlen](https://github.com/ashleney) <sub>&#64;ashleney</sub> | **129** | 66 | <sub>Prague, Czech Republic</sub> |
+| 280 | [ashlen](https://github.com/ashleney) <sub>&#64;ashleney</sub> | **130** | 66 | <sub>Prague, Czech Republic</sub> |
 | 281 | [Jana Moudrá](https://github.com/Janamou) <sub>&#64;Janamou</sub> | **129** | 22 | <sub>Prague</sub> |
 | 282 | [Zbynek Roubalik](https://github.com/zroubalik) <sub>&#64;zroubalik</sub> | **128** | 95 | <sub>Czech Republic</sub> |
 | 283 | [Pavel Savara](https://github.com/pavelsavara) <sub>&#64;pavelsavara</sub> | **127** | 84 | <sub>Prague</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

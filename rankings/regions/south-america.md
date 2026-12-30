@@ -23,11 +23,11 @@
 
 | # | Repository | ★ Stars | Language | Country |
 | --: | :-- | --: | :-- | :-- |
-| 🥇 | <img src="https://github.com/avelino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avelino/awesome-go"><b>avelino/awesome-go</b></a> | <b>202,720</b> | Go | 🇧🇷 <a href="../brazil.md">Brazil</a> |
-| 🥈 | <img src="https://github.com/vsouza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vsouza/awesome-ios"><b>vsouza/awesome-ios</b></a> | <b>54,468</b> | Swift | 🇧🇷 <a href="../brazil.md">Brazil</a> |
-| 🥉 | <img src="https://github.com/lfnovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lfnovo/open-notebook"><b>lfnovo/open-notebook</b></a> | <b>43,413</b> | TypeScript | 🇧🇷 <a href="../brazil.md">Brazil</a> |
-| 4 | <img src="https://github.com/aseprite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aseprite/aseprite"><b>aseprite/aseprite</b></a> | <b>41,903</b> | C++ | 🇦🇷 <a href="../argentina.md">Argentina</a> |
-| 5 | <img src="https://github.com/virgiliojr94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/virgiliojr94/book-to-skill"><b>virgiliojr94/book-to-skill</b></a> | <b>41,261</b> | Python | 🇧🇷 <a href="../brazil.md">Brazil</a> |
+| 🥇 | <img src="https://github.com/avelino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avelino/awesome-go"><b>avelino/awesome-go</b></a> | <b>202,945</b> | Go | 🇧🇷 <a href="../brazil.md">Brazil</a> |
+| 🥈 | <img src="https://github.com/vsouza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vsouza/awesome-ios"><b>vsouza/awesome-ios</b></a> | <b>54,478</b> | Swift | 🇧🇷 <a href="../brazil.md">Brazil</a> |
+| 🥉 | <img src="https://github.com/lfnovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lfnovo/open-notebook"><b>lfnovo/open-notebook</b></a> | <b>43,445</b> | TypeScript | 🇧🇷 <a href="../brazil.md">Brazil</a> |
+| 4 | <img src="https://github.com/aseprite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aseprite/aseprite"><b>aseprite/aseprite</b></a> | <b>41,916</b> | C++ | 🇦🇷 <a href="../argentina.md">Argentina</a> |
+| 5 | <img src="https://github.com/virgiliojr94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/virgiliojr94/book-to-skill"><b>virgiliojr94/book-to-skill</b></a> | <b>41,355</b> | Python | 🇧🇷 <a href="../brazil.md">Brazil</a> |
 | 6 | <img src="https://github.com/wilsonfreitas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wilsonfreitas/awesome-quant"><b>wilsonfreitas/awesome-quant</b></a> | <b>31,924</b> | Python | 🇧🇷 <a href="../brazil.md">Brazil</a> |
 | 7 | <img src="https://github.com/NickeManarin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NickeManarin/ScreenToGif"><b>NickeManarin/ScreenToGif</b></a> | <b>28,139</b> | C# | 🇧🇷 <a href="../brazil.md">Brazil</a> |
 | 8 | <img src="https://github.com/danielgatis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danielgatis/rembg"><b>danielgatis/rembg</b></a> | <b>26,478</b> | Python | 🇧🇷 <a href="../brazil.md">Brazil</a> |
@@ -45,7 +45,7 @@
 | 5 | <img src="https://avatars.githubusercontent.com/u/151476172?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/elyxdev"><b>Elyx</b></a> <sub>&#64;elyxdev</sub> | <b>27,658</b> | 🇨🇴 <a href="../developers/colombia.md">Colombia</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/2840?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a> <sub>&#64;akitaonrails</sub> | <b>23,936</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/6643122?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/maykbrito"><b>Mayk Brito</b></a> <sub>&#64;maykbrito</sub> | <b>16,695</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/11837941?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/matheusbattisti"><b>Matheus Battisti - Hora de Codar</b></a> <sub>&#64;matheusbattisti</sub> | <b>15,443</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/11837941?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/matheusbattisti"><b>Matheus Battisti - Hora de Codar</b></a> <sub>&#64;matheusbattisti</sub> | <b>15,444</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/13897257?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/acenelio"><b>Nelio Alves</b></a> <sub>&#64;acenelio</sub> | <b>14,172</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 10 | <img src="https://avatars.githubusercontent.com/u/66076428?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/professorguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;professorguanabara</sub> | <b>13,936</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 
@@ -71,7 +71,7 @@ Every country of South America side by side. Select a count to open that ranking
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
 | 🇧🇷 <a href="../brazil.md">Brazil</a> | 🟢 <a href="../brazil.md">100</a> | 1.2M | 🟢 <a href="../developers/brazil.md">1,000</a> | 🟡 <a href="../contributors/brazil.md">1,000</a> |
-| 🇦🇷 <a href="../argentina.md">Argentina</a> | 🟢 <a href="../argentina.md">100</a> | 266k | 🟡 <a href="../developers/argentina.md">1,000</a> | 🟡 <a href="../contributors/argentina.md">1,000</a> |
+| 🇦🇷 <a href="../argentina.md">Argentina</a> | 🟢 <a href="../argentina.md">100</a> | 267k | 🟡 <a href="../developers/argentina.md">1,000</a> | 🟡 <a href="../contributors/argentina.md">1,000</a> |
 | 🇨🇴 <a href="../colombia.md">Colombia</a> | 🟢 <a href="../colombia.md">100</a> | 82k | 🟡 <a href="../developers/colombia.md">1,000</a> | 🟡 <a href="../contributors/colombia.md">1,000</a> |
 | 🇵🇪 <a href="../peru.md">Peru</a> | 🟢 <a href="../peru.md">100</a> | 75k | 🟡 <a href="../developers/peru.md">1,000</a> | 🟡 <a href="../contributors/peru.md">1,000</a> |
 | 🇺🇾 <a href="../uruguay.md">Uruguay</a> | 🟢 <a href="../uruguay.md">100</a> | 71k | 🟡 <a href="../developers/uruguay.md">1,000</a> | 🟡 <a href="../contributors/uruguay.md">1,000</a> |

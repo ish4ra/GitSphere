@@ -949,7 +949,7 @@
 | 307 | [Alaa Hariri](https://github.com/alaahariri) <sub>&#64;alaahariri</sub> | **6** | 17 | <sub>Qatar</sub> |
 | 308 | [Vamsheedharan Sankarakrishnan](https://github.com/360NoScopeGuru) <sub>&#64;360NoScopeGuru</sub> | **6** | 16 | <sub>Doha, Qatar</sub> |
 | 309 | [Samer](https://github.com/Sam-35) <sub>&#64;Sam-35</sub> | **6** | 16 | <sub>Qatar</sub> |
-| 310 | [Jana Hussien](https://github.com/jana-hussien) <sub>&#64;jana-hussien</sub> | **6** | 14 | <sub>Doha, Qatar</sub> |
+| 310 | [Jana Hussien](https://github.com/jana-hussien) <sub>&#64;jana-hussien</sub> | **6** | 15 | <sub>Doha, Qatar</sub> |
 | 311 | [noxvix](https://github.com/noxvix) <sub>&#64;noxvix</sub> | **6** | 14 | <sub>Qatar</sub> |
 | 312 | [Rio Asmara Suryadi](https://github.com/rioasmara) <sub>&#64;rioasmara</sub> | **6** | 14 | <sub>Qatar</sub> |
 | 313 | [Muhammad Haider Ali Khan](https://github.com/aarpaardev) <sub>&#64;aarpaardev</sub> | **6** | 13 | <sub>Doha, Qatar</sub> |

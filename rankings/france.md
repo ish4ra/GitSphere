@@ -25,85 +25,85 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/rtk-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rtk-ai/rtk"><b>rtk-ai/rtk</b></a><br><sub>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</sub></td>
-<td align="right"><b>91,702</b></td>
-<td align="right">5,970</td>
+<td align="right"><b>91,887</b></td>
+<td align="right">5,976</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ocornut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocornut/imgui"><b>ocornut/imgui</b></a><br><sub>Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies</sub></td>
-<td align="right"><b>77,681</b></td>
-<td align="right">12,081</td>
+<td align="right"><b>77,692</b></td>
+<td align="right">12,082</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/juliangarnier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juliangarnier/anime"><b>juliangarnier/anime</b></a><br><sub>JavaScript animation engine</sub></td>
-<td align="right"><b>76,709</b></td>
-<td align="right">5,239</td>
+<td align="right"><b>76,763</b></td>
+<td align="right">5,249</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Solido.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Solido/awesome-flutter"><b>Solido/awesome-flutter</b></a><br><sub>An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.</sub></td>
-<td align="right"><b>62,371</b></td>
-<td align="right">6,954</td>
+<td align="right"><b>62,386</b></td>
+<td align="right">6,956</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/elder-plinius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elder-plinius/CL4R1T4S"><b>elder-plinius/CL4R1T4S</b></a><br><sub>LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TR…</sub></td>
-<td align="right"><b>54,601</b></td>
-<td align="right">11,300</td>
+<td align="right"><b>54,610</b></td>
+<td align="right">11,303</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/luongnv89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luongnv89/claude-howto"><b>luongnv89/claude-howto</b></a><br><sub>A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that…</sub></td>
-<td align="right"><b>48,186</b></td>
+<td align="right"><b>48,197</b></td>
 <td align="right">5,821</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/walidboulanouar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walidboulanouar/freefall"><b>walidboulanouar/freefall</b></a><br><sub>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any m…</sub></td>
-<td align="right"><b>46,992</b></td>
-<td align="right">7,694</td>
+<td align="right"><b>47,723</b></td>
+<td align="right">7,789</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/LeCoupa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeCoupa/awesome-cheatsheets"><b>LeCoupa/awesome-cheatsheets</b></a><br><sub>👩💻👨💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everythi…</sub></td>
-<td align="right"><b>46,824</b></td>
+<td align="right"><b>46,822</b></td>
 <td align="right">6,664</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/GitSquared.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GitSquared/edex-ui"><b>GitSquared/edex-ui</b></a> <sub>archived</sub><br><sub>A cross-platform, customizable science fiction terminal emulator with advanced monitoring &amp; touchscreen support.</sub></td>
-<td align="right"><b>45,012</b></td>
-<td align="right">3,239</td>
+<td align="right"><b>45,007</b></td>
+<td align="right">3,240</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Unitech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unitech/pm2"><b>Unitech/pm2</b></a><br><sub>Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer.</sub></td>
-<td align="right"><b>43,350</b></td>
+<td align="right"><b>43,346</b></td>
 <td align="right">2,741</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/CorentinTh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CorentinTh/it-tools"><b>CorentinTh/it-tools</b></a><br><sub>Collection of handy online tools for developers, with great UX.</sub></td>
-<td align="right"><b>41,627</b></td>
-<td align="right">5,676</td>
+<td align="right"><b>41,637</b></td>
+<td align="right">5,679</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/The-Vibe-Company.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The-Vibe-Company/quivr"><b>The-Vibe-Company/quivr</b></a><br><sub>An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid searc…</sub></td>
 <td align="right"><b>39,733</b></td>
-<td align="right">3,716</td>
+<td align="right">3,715</td>
 <td>Go</td>
 </tr>
 <tr>

@@ -549,17 +549,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/softsock"><img src="https://avatars.githubusercontent.com/u/296958267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softsock"><b>liac</b></a><br><sub>&#64;softsock</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">12</td>
+<td><sub>Faroe Islands</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/odinellefsen"><img src="https://avatars.githubusercontent.com/u/49004766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/odinellefsen"><b>odinellefsen</b></a><br><sub>&#64;odinellefsen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Vestara Bryggja 15, Tórshavn, Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/softsock"><img src="https://avatars.githubusercontent.com/u/296958267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softsock"><b>liac</b></a><br><sub>&#64;softsock</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">11</td>
-<td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>

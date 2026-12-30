@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/sherlock-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sherlock-project/sherlock"><b>sherlock-project/sherlock</b></a><br><sub>Hunt down social media accounts by username across social networks</sub></td>
-<td align="right"><b>124,675</b></td>
-<td align="right">14,073</td>
+<td align="right"><b>124,788</b></td>
+<td align="right">14,083</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/mifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifi/lossless-cut"><b>mifi/lossless-cut</b></a><br><sub>The swiss army knife of lossless video/audio editing</sub></td>
-<td align="right"><b>47,767</b></td>
-<td align="right">2,511</td>
+<td align="right"><b>47,808</b></td>
+<td align="right">2,521</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazygit"><b>jesseduffield/lazygit</b></a><br><sub>simple terminal UI for git commands</sub></td>
-<td align="right"><b>84,815</b></td>
-<td align="right">3,263</td>
+<td align="right"><b>84,865</b></td>
+<td align="right">3,262</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazydocker"><b>jesseduffield/lazydocker</b></a><br><sub>The lazier way to manage everything docker</sub></td>
-<td align="right"><b>53,683</b></td>
-<td align="right">1,809</td>
+<td align="right"><b>53,686</b></td>
+<td align="right">1,808</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Donchitos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Donchitos/Claude-Code-Game-Studios"><b>Donchitos/Claude-Code-Game-Studios</b></a><br><sub>Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mir…</sub></td>
-<td align="right"><b>45,056</b></td>
-<td align="right">6,019</td>
+<td align="right"><b>45,200</b></td>
+<td align="right">6,046</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/webadderallorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webadderallorg/Recordly"><b>webadderallorg/Recordly</b></a><br><sub>Create polished demo videos without editing skills. Mac/Windows/Linux</sub></td>
-<td align="right"><b>39,029</b></td>
-<td align="right">3,261</td>
+<td align="right"><b>39,067</b></td>
+<td align="right">3,264</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Go | 19 | ████████ | 341k | #1 <a href="https://github.com/jesseduffield/lazygit">jesseduffield/lazygit</a> |
+| Go | 19 | ████████ | 342k | #1 <a href="https://github.com/jesseduffield/lazygit">jesseduffield/lazygit</a> |
 | JavaScript | 16 | ██████▊ | 279k | #7 <a href="https://github.com/lemomo-ai/lemo-opuscar">lemomo-ai/lemo-opuscar</a> |
 | TypeScript | 11 | ████▋ | 166k | #4 <a href="https://github.com/webadderallorg/Recordly">webadderallorg/Recordly</a> |
 | No language detected | 8 | ███▍ | 78k | #12 <a href="https://github.com/viraptor/reverse-interview">viraptor/reverse-interview</a> |

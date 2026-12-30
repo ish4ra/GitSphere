@@ -25,43 +25,43 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/x1xhlol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools"><b>x1xhlol/system-prompts-and-models-of-ai-tools</b></a><br><sub>FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, Noti…</sub></td>
-<td align="right"><b>145,306</b></td>
-<td align="right">34,483</td>
+<td align="right"><b>145,318</b></td>
+<td align="right">34,480</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/career-ops-hq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/career-ops-hq/career-ops"><b>career-ops-hq/career-ops</b></a><br><sub>Open-source AI job search agent and job finder with a shared map of who&#39;s hiring: millions of job postings from tens of…</sub></td>
-<td align="right"><b>91,585</b></td>
-<td align="right">16,490</td>
+<td align="right"><b>91,780</b></td>
+<td align="right">16,528</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dani-garcia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dani-garcia/vaultwarden"><b>dani-garcia/vaultwarden</b></a><br><sub>Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden&#95;rs</sub></td>
-<td align="right"><b>73,520</b></td>
-<td align="right">3,710</td>
+<td align="right"><b>73,577</b></td>
+<td align="right">3,714</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/leonardomso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardomso/33-js-concepts"><b>leonardomso/33-js-concepts</b></a><br><sub>📜 33 JavaScript concepts every developer should know.</sub></td>
-<td align="right"><b>66,519</b></td>
-<td align="right">9,082</td>
+<td align="right"><b>66,520</b></td>
+<td align="right">9,080</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/penpot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penpot/penpot"><b>penpot/penpot</b></a><br><sub>Penpot: The open-source design platform for Product teams that need scalable collaboration.</sub></td>
-<td align="right"><b>63,917</b></td>
-<td align="right">4,624</td>
+<td align="right"><b>63,958</b></td>
+<td align="right">4,627</td>
 <td>Clojure</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ngosang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngosang/trackerslist"><b>ngosang/trackerslist</b></a><br><sub>Updated list of public BitTorrent trackers</sub></td>
-<td align="right"><b>56,151</b></td>
-<td align="right">6,542</td>
+<td align="right"><b>56,157</b></td>
+<td align="right">6,540</td>
 <td>—</td>
 </tr>
 <tr>

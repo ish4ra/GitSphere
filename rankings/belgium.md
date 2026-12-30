@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/CorentinJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CorentinJ/Real-Time-Voice-Cloning"><b>CorentinJ/Real-Time-Voice-Cloning</b></a><br><sub>Clone a voice in 5 seconds to generate arbitrary speech in real-time</sub></td>
-<td align="right"><b>60,303</b></td>
-<td align="right">9,333</td>
+<td align="right"><b>60,306</b></td>
+<td align="right">9,332</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/odoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/odoo/odoo"><b>odoo/odoo</b></a><br><sub>Odoo. Open Source Apps To Grow Your Business.</sub></td>
-<td align="right"><b>56,752</b></td>
-<td align="right">34,652</td>
+<td align="right"><b>56,772</b></td>
+<td align="right">34,651</td>
 <td>Python</td>
 </tr>
 <tr>

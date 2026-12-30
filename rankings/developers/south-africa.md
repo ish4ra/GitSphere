@@ -793,16 +793,16 @@
 | 159 | [Petrus Theron](https://github.com/theronic) <sub>&#64;theronic</sub> | **133** | 167 | <sub>Cape Town, South Africa</sub> |
 | 160 | [Gift](https://github.com/GiftMothusi) <sub>&#64;GiftMothusi</sub> | **133** | 49 | <sub>South Africa</sub> |
 | 161 | [Keith Makan](https://github.com/k3170makan) <sub>&#64;k3170makan</sub> | **132** | 32 | <sub>Cape Town</sub> |
-| 162 | [Ben Nortier](https://github.com/bjnortier) <sub>&#64;bjnortier</sub> | **130** | 139 | <sub>Cape Town</sub> |
+| 162 | [Ben Nortier](https://github.com/bjnortier) <sub>&#64;bjnortier</sub> | **130** | 140 | <sub>Cape Town</sub> |
 | 163 | [Telmon Maluleka](https://github.com/telmon95) <sub>&#64;telmon95</sub> | **130** | 113 | <sub>Pretoria</sub> |
 | 164 | [Lloyd Hughes](https://github.com/system123) <sub>&#64;system123</sub> | **130** | 46 | <sub>Cape Town</sub> |
 | 165 | [Duane Scheepers](https://github.com/DuaneScheepersWebDeveloper) <sub>&#64;DuaneScheepersWebDeveloper</sub> | **129** | 84 | <sub>Alberton Johannessburg Gauteng…</sub> |
 | 166 | [Daniel Lochner](https://github.com/daniellochner) <sub>&#64;daniellochner</sub> | **129** | 13 | <sub>South Africa</sub> |
 | 167 | [David Cramer](https://github.com/DavidCramer) <sub>&#64;DavidCramer</sub> | **128** | 100 | <sub>Hilton, South Africa</sub> |
-| 168 | [Damien Swarts](https://github.com/damienswarts23) <sub>&#64;damienswarts23</sub> | **127** | 14 | <sub>Cape Town, South Africa</sub> |
-| 169 | [Phathu Mutamba](https://github.com/P2-codes) <sub>&#64;P2-codes</sub> | **127** | 3 | <sub>South Africa</sub> |
-| 170 | [Francois Botha](https://github.com/igitur) <sub>&#64;igitur</sub> | **126** | 310 | <sub>Cape Town, South Africa</sub> |
-| 171 | [Paul Watson](https://github.com/paulmwatson) <sub>&#64;paulmwatson</sub> | **126** | 134 | <sub>Cape Town, South Africa</sub> |
+| 168 | [Phathu Mutamba](https://github.com/P2-codes) <sub>&#64;P2-codes</sub> | **127** | 3 | <sub>South Africa</sub> |
+| 169 | [Francois Botha](https://github.com/igitur) <sub>&#64;igitur</sub> | **126** | 310 | <sub>Cape Town, South Africa</sub> |
+| 170 | [Paul Watson](https://github.com/paulmwatson) <sub>&#64;paulmwatson</sub> | **126** | 134 | <sub>Cape Town, South Africa</sub> |
+| 171 | [Damien Swarts](https://github.com/damienswarts23) <sub>&#64;damienswarts23</sub> | **126** | 14 | <sub>Cape Town, South Africa</sub> |
 | 172 | [Pi](https://github.com/PiDelport) <sub>&#64;PiDelport</sub> | **125** | 214 | <sub>Cape Town, South Africa</sub> |
 | 173 | [Ross MacArthur](https://github.com/rossmacarthur) <sub>&#64;rossmacarthur</sub> | **125** | 67 | <sub>Cape Town, South Africa, Earth,…</sub> |
 | 174 | [Axulo Technologies (Axulo Inc.)](https://github.com/Axulo-Inc) <sub>&#64;Axulo-Inc</sub> | **125** | 30 | <sub>Johannesburg</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

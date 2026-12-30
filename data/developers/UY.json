@@ -5,7 +5,7 @@
 "country": {"code":"UY","name":"Uruguay","slug":"uruguay"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":11,"candidates":2488,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":80,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":11,"candidates":2481,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":80,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjU2MDAzNDE=","login":"diegomura","name":"Diego Muracciole","url":"https://github.com/diegomura","avatarUrl":"https://avatars.githubusercontent.com/u/5600341?s=80&v=4","followers":1774,"publicRepos":33,"location":"Montevideo, Uruguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjUyNjQy","login":"spastorino","name":"Santiago Pastorino","url":"https://github.com/spastorino","avatarUrl":"https://avatars.githubusercontent.com/u/52642?s=80&v=4","followers":1152,"publicRepos":113,"location":"Montevideo, Uruguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCBYzFg","login":"Scarbonell11","name":"Sebastián Carbonell","url":"https://github.com/Scarbonell11","avatarUrl":"https://avatars.githubusercontent.com/u/135672598?s=80&v=4","followers":11,"publicRepos":12,"location":"Uruguay, Canelones, Las Piedras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjQ3ODMzMDU0","login":"ZelmarMohozzo","name":"Zelmar Mohozzo","url":"https://github.com/ZelmarMohozzo","avatarUrl":"https://avatars.githubusercontent.com/u/47833054?s=80&v=4","followers":11,"publicRepos":12,"location":"Maldonado, Maldonado, Uruguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "9bd06b20dedfe9bb",
-"updatedAt": "2026-12-30T22:34:44.498Z",
+"contentHash": "1d6828020cd54483",
+"updatedAt": "2026-12-30T23:11:39.471Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T22:34:44.498Z"
+"generatedAt": "2026-12-30T23:11:39.471Z"
 }

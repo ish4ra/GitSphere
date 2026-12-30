@@ -760,8 +760,8 @@
 | 126 | [Nishan Bajracharya](https://github.com/nishanbajracharya) <sub>&#64;nishanbajracharya</sub> | **133** | 129 | <sub>Kathmandu</sub> |
 | 127 | [Phil Davis](https://github.com/phil-davis) <sub>&#64;phil-davis</sub> | **133** | 122 | <sub>Nepal</sub> |
 | 128 | [Sudarshan Dhakal](https://github.com/realsudarshan) <sub>&#64;realsudarshan</sub> | **133** | 64 | <sub>Kathmandu,Nepal</sub> |
-| 129 | [Aayush Shrestha](https://github.com/Aayushstha1) <sub>&#64;Aayushstha1</sub> | **132** | 58 | <sub>Gauradaha - jhapa</sub> |
-| 130 | [Shiva Poudel](https://github.com/shivapoudel) <sub>&#64;shivapoudel</sub> | **132** | 13 | <sub>Pokhara, Nepal</sub> |
+| 129 | [Shiva Poudel](https://github.com/shivapoudel) <sub>&#64;shivapoudel</sub> | **132** | 13 | <sub>Pokhara, Nepal</sub> |
+| 130 | [Aayush Shrestha](https://github.com/Aayushstha1) <sub>&#64;Aayushstha1</sub> | **131** | 58 | <sub>Gauradaha - jhapa</sub> |
 | 131 | [Nishant Sapkota](https://github.com/thenishantsapkota) <sub>&#64;thenishantsapkota</sub> | **130** | 82 | <sub>Nepal</sub> |
 | 132 | [Hemraj Adhikari](https://github.com/Hemraj-Adhikari) <sub>&#64;Hemraj-Adhikari</sub> | **130** | 15 | <sub>Kathmandu,Nepal</sub> |
 | 133 | [Bibek Oli](https://github.com/bibekoli) <sub>&#64;bibekoli</sub> | **129** | 16 | <sub>Jhapa, Nepal</sub> |
@@ -769,7 +769,7 @@
 | 135 | [Dinesh Singh Dhami](https://github.com/dineshsinghdhami) <sub>&#64;dineshsinghdhami</sub> | **127** | 25 | <sub>Kathmandu, Nepal</sub> |
 | 136 | [Yadab Raj Ojha](https://github.com/yrojha4ever) <sub>&#64;yrojha4ever</sub> | **126** | 100 | <sub>Kathmandu, Nepal</sub> |
 | 137 | [Santosh Bhandari](https://github.com/bsantosh909) <sub>&#64;bsantosh909</sub> | **125** | 96 | <sub>Kathmandu, Nepal</sub> |
-| 138 | [Nilambar Sharma](https://github.com/ernilambar) <sub>&#64;ernilambar</sub> | **124** | 89 | <sub>Kathmandu, Nepal</sub> |
+| 138 | [Nilambar Sharma](https://github.com/ernilambar) <sub>&#64;ernilambar</sub> | **125** | 88 | <sub>Kathmandu, Nepal</sub> |
 | 139 | [Aashish KC](https://github.com/kcaashish) <sub>&#64;kcaashish</sub> | **124** | 46 | <sub>Kathmandu, Nepal</sub> |
 | 140 | [Pankaj Koirala](https://github.com/koiralapankaj7) <sub>&#64;koiralapankaj7</sub> | **122** | 113 | <sub>Kathmandu Nepal</sub> |
 | 141 | [Mamata Maharjan](https://github.com/Mavis021) <sub>&#64;Mavis021</sub> | **121** | 22 | <sub>Nepal</sub> |
@@ -788,9 +788,9 @@
 | 154 | [Sushan Shakya](https://github.com/SushanShakya) <sub>&#64;SushanShakya</sub> | **113** | 232 | <sub>Patan, Nepal</sub> |
 | 155 | [Roshan kc](https://github.com/Roshankc682) <sub>&#64;Roshankc682</sub> | **113** | 73 | <sub>Nepal</sub> |
 | 156 | [Rajan Bhattarai](https://github.com/cdrrazan) <sub>&#64;cdrrazan</sub> | **113** | 45 | <sub>Nepal</sub> |
-| 157 | [Suzan Rana](https://github.com/suzan-rana) <sub>&#64;suzan-rana</sub> | **112** | 32 | <sub>Kathmandu, Nepal</sub> |
-| 158 | [Samarajya Shrestha](https://github.com/samarajyastha) <sub>&#64;samarajyastha</sub> | **112** | 26 | <sub>Itahari, Nepal</sub> |
-| 159 | [Bibhuti Poudyal](https://github.com/bibhuticoder) <sub>&#64;bibhuticoder</sub> | **111** | 94 | <sub>Kathmandu</sub> |
+| 157 | [Bibhuti Poudyal](https://github.com/bibhuticoder) <sub>&#64;bibhuticoder</sub> | **112** | 94 | <sub>Kathmandu</sub> |
+| 158 | [Suzan Rana](https://github.com/suzan-rana) <sub>&#64;suzan-rana</sub> | **112** | 32 | <sub>Kathmandu, Nepal</sub> |
+| 159 | [Samarajya Shrestha](https://github.com/samarajyastha) <sub>&#64;samarajyastha</sub> | **112** | 26 | <sub>Itahari, Nepal</sub> |
 | 160 | [Saran Pariyar](https://github.com/Saran-pariyar) <sub>&#64;Saran-pariyar</sub> | **111** | 62 | <sub>Ilam,Nepal</sub> |
 | 161 | [ZARA](https://github.com/Nirzarah) <sub>&#64;Nirzarah</sub> | **111** | 9 | <sub>Nepal</sub> |
 | 162 | [Madan Sapkota](https://github.com/remotemerge) <sub>&#64;remotemerge</sub> | **109** | 8 | <sub>Kathmandu, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

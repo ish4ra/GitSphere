@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/oblac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oblac/jodd"><b>oblac/jodd</b></a><br><sub>Jodd! Lightweight. Java. Zero dependencies. Use what you like.</sub></td>
-<td align="right"><b>4,029</b></td>
+<td align="right"><b>4,030</b></td>
 <td align="right">709</td>
 <td>Java</td>
 </tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/orangehill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangehill/iseed"><b>orangehill/iseed</b></a><br><sub>Laravel Inverse Seed Generator</sub></td>
 <td align="right"><b>2,895</b></td>
-<td align="right">384</td>
+<td align="right">383</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 470 stars; 150 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

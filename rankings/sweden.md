@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/grafana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grafana/grafana"><b>grafana/grafana</b></a><br><sub>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multipl…</sub></td>
-<td align="right"><b>78,633</b></td>
-<td align="right">15,137</td>
+<td align="right"><b>78,649</b></td>
+<td align="right">15,144</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/hakimel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakimel/reveal.js"><b>hakimel/reveal.js</b></a><br><sub>The HTML Presentation Framework</sub></td>
-<td align="right"><b>72,836</b></td>
+<td align="right"><b>72,838</b></td>
 <td align="right">16,986</td>
 <td>JavaScript</td>
 </tr>

@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/freekmurze"><img src="https://avatars.githubusercontent.com/u/483853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freekmurze"><b>Freek Van der Herten</b></a><br><sub>&#64;freekmurze</sub></td>
-<td align="right"><b>5,303</b></td>
+<td align="right"><b>5,302</b></td>
 <td align="right">169</td>
 <td><sub>Antwerp, Belgium</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/CorentinJ"><img src="https://avatars.githubusercontent.com/u/12038136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CorentinJ"><b>Corentin Jemine</b></a><br><sub>&#64;CorentinJ</sub></td>
-<td align="right"><b>1,968</b></td>
+<td align="right"><b>1,967</b></td>
 <td align="right">6</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/waldo1001"><img src="https://avatars.githubusercontent.com/u/12088142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waldo1001"><b>waldo</b></a><br><sub>&#64;waldo1001</sub></td>
-<td align="right"><b>526</b></td>
+<td align="right"><b>525</b></td>
 <td align="right">79</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -980,16 +980,16 @@
 | 338 | [Bruno Wernimont](https://github.com/brunow) <sub>&#64;brunow</sub> | **129** | 62 | <sub>Belgium</sub> |
 | 339 | [Konstantin](https://github.com/kkostov) <sub>&#64;kkostov</sub> | **128** | 68 | <sub>Belgium</sub> |
 | 340 | [Sven Van Caekenberghe](https://github.com/svenvc) <sub>&#64;svenvc</sub> | **127** | 79 | <sub>Hasselt, Belgium</sub> |
-| 341 | [John Slegers](https://github.com/jslegers) <sub>&#64;jslegers</sub> | **125** | 176 | <sub>Belgium</sub> |
-| 342 | [Frederik Carlier](https://github.com/qmfrederik) <sub>&#64;qmfrederik</sub> | **125** | 53 | <sub>Brussels, Belgium</sub> |
-| 343 | [Weihong Wang](https://github.com/podiumdesu) <sub>&#64;podiumdesu</sub> | **125** | 44 | <sub>Belgium</sub> |
-| 344 | [Remi De Coster](https://github.com/RemiFM) <sub>&#64;RemiFM</sub> | **125** | 5 | <sub>Brussels</sub> |
+| 341 | [Remi De Coster](https://github.com/RemiFM) <sub>&#64;RemiFM</sub> | **127** | 5 | <sub>Brussels</sub> |
+| 342 | [John Slegers](https://github.com/jslegers) <sub>&#64;jslegers</sub> | **126** | 176 | <sub>Belgium</sub> |
+| 343 | [Frederik Carlier](https://github.com/qmfrederik) <sub>&#64;qmfrederik</sub> | **125** | 53 | <sub>Brussels, Belgium</sub> |
+| 344 | [Weihong Wang](https://github.com/podiumdesu) <sub>&#64;podiumdesu</sub> | **125** | 44 | <sub>Belgium</sub> |
 | 345 | [Jérome Eertmans](https://github.com/jeertmans) <sub>&#64;jeertmans</sub> | **124** | 125 | <sub>Belgium</sub> |
-| 346 | [Frederik Jacques](https://github.com/frederik-jacques) <sub>&#64;frederik-jacques</sub> | **124** | 53 | <sub>Brussels, Belgium</sub> |
-| 347 | [Robbe Derks](https://github.com/robbederks) <sub>&#64;robbederks</sub> | **124** | 34 | <sub>Belgium</sub> |
-| 348 | [Martin André](https://github.com/Martichou) <sub>&#64;Martichou</sub> | **124** | 30 | <sub>Belgium</sub> |
-| 349 | [Willy De Keyser](https://github.com/wdkeyser02) <sub>&#64;wdkeyser02</sub> | **123** | 139 | <sub>Belgium</sub> |
-| 350 | [Aryan](https://github.com/aryxenv) <sub>&#64;aryxenv</sub> | **123** | 61 | <sub>Antwerp, Belgium</sub> |
+| 346 | [Aryan](https://github.com/aryxenv) <sub>&#64;aryxenv</sub> | **124** | 61 | <sub>Antwerp, Belgium</sub> |
+| 347 | [Frederik Jacques](https://github.com/frederik-jacques) <sub>&#64;frederik-jacques</sub> | **124** | 53 | <sub>Brussels, Belgium</sub> |
+| 348 | [Robbe Derks](https://github.com/robbederks) <sub>&#64;robbederks</sub> | **124** | 34 | <sub>Belgium</sub> |
+| 349 | [Martin André](https://github.com/Martichou) <sub>&#64;Martichou</sub> | **124** | 30 | <sub>Belgium</sub> |
+| 350 | [Willy De Keyser](https://github.com/wdkeyser02) <sub>&#64;wdkeyser02</sub> | **123** | 139 | <sub>Belgium</sub> |
 | 351 | [CodeDead](https://github.com/CodeDead) <sub>&#64;CodeDead</sub> | **123** | 33 | <sub>Belgium</sub> |
 | 352 | [Francis De Brabandere](https://github.com/francisdb) <sub>&#64;francisdb</sub> | **122** | 128 | <sub>Ghent, Belgium</sub> |
 | 353 | [Jos Polfliet](https://github.com/JosPolfliet) <sub>&#64;JosPolfliet</sub> | **122** | 21 | <sub>Antwerp, Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

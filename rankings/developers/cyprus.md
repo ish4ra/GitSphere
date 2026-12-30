@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/ei-grad"><img src="https://avatars.githubusercontent.com/u/78607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ei-grad"><b>Andrew Grigorev</b></a><br><sub>&#64;ei-grad</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>125</b></td>
 <td align="right">271</td>
 <td><sub>Limassol, Cyprus</sub></td>
 </tr>
@@ -746,9 +746,9 @@
 | 112 | [Grigoriy Skobelev](https://github.com/GSkoba) <sub>&#64;GSkoba</sub> | **76** | 73 | <sub>Limassol, Cyprus</sub> |
 | 113 | [berpress](https://github.com/berpress) <sub>&#64;berpress</sub> | **76** | 72 | <sub>Cyprus</sub> |
 | 114 | [Marcel Scherf](https://github.com/the-architect) <sub>&#64;the-architect</sub> | **76** | 16 | <sub>Larnaca, Cyprus</sub> |
-| 115 | [Sergey Fionov](https://github.com/sfionov) <sub>&#64;sfionov</sub> | **75** | 46 | <sub>Cyprus</sub> |
-| 116 | [Oleg](https://github.com/opedge) <sub>&#64;opedge</sub> | **75** | 15 | <sub>Cyprus</sub> |
-| 117 | [Dr. Vasilis Ieropoulos](https://github.com/Slayingripper) <sub>&#64;Slayingripper</sub> | **74** | 66 | <sub>Nicosia,Cyprus</sub> |
+| 115 | [Dr. Vasilis Ieropoulos](https://github.com/Slayingripper) <sub>&#64;Slayingripper</sub> | **75** | 66 | <sub>Nicosia,Cyprus</sub> |
+| 116 | [Sergey Fionov](https://github.com/sfionov) <sub>&#64;sfionov</sub> | **75** | 46 | <sub>Cyprus</sub> |
+| 117 | [Oleg](https://github.com/opedge) <sub>&#64;opedge</sub> | **75** | 15 | <sub>Cyprus</sub> |
 | 118 | [Gonchik Tsymzhitov](https://github.com/gonchik) <sub>&#64;gonchik</sub> | **73** | 106 | <sub>Limassol</sub> |
 | 119 | [El&#39;Castillo🐧](https://github.com/eemir2603) <sub>&#64;eemir2603</sub> | **73** | 41 | <sub>Nicosia / Cyprus</sub> |
 | 120 | [Siya](https://github.com/siyabendoezdemir) <sub>&#64;siyabendoezdemir</sub> | **73** | 14 | <sub>Cyprus</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,208 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,205 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 101 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

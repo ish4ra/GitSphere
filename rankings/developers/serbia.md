@@ -743,12 +743,12 @@
 | 109 | [Mladen Jovanović](https://github.com/mladenjovanovic) <sub>&#64;mladenjovanovic</sub> | **134** | 16 | <sub>Belgrade, Serbia</sub> |
 | 110 | [Igor Dejanović](https://github.com/igordejanovic) <sub>&#64;igordejanovic</sub> | **133** | 56 | <sub>Novi Sad, Serbia</sub> |
 | 111 | [Marko Jocić](https://github.com/jocicmarko) <sub>&#64;jocicmarko</sub> | **133** | 2 | <sub>Novi Sad, Serbia</sub> |
-| 112 | [Branko Vukmirovic](https://github.com/rastabrane) <sub>&#64;rastabrane</sub> | **132** | 281 | <sub>Beograd</sub> |
-| 113 | [Aleksandar Goševski](https://github.com/aleksandargosevski) <sub>&#64;aleksandargosevski</sub> | **131** | 32 | <sub>Belgrade, Serbia</sub> |
-| 114 | [Marko Njegomir](https://github.com/njmarko) <sub>&#64;njmarko</sub> | **130** | 45 | <sub>Novi Sad, Serbia</sub> |
+| 112 | [Branko Vukmirovic](https://github.com/rastabrane) <sub>&#64;rastabrane</sub> | **131** | 281 | <sub>Beograd</sub> |
+| 113 | [Marko Njegomir](https://github.com/njmarko) <sub>&#64;njmarko</sub> | **131** | 45 | <sub>Novi Sad, Serbia</sub> |
+| 114 | [Aleksandar Goševski](https://github.com/aleksandargosevski) <sub>&#64;aleksandargosevski</sub> | **131** | 32 | <sub>Belgrade, Serbia</sub> |
 | 115 | [Leodanis Pozo Ramos](https://github.com/lpozo) <sub>&#64;lpozo</sub> | **130** | 11 | <sub>Belgrade, Serbia</sub> |
-| 116 | [KonH](https://github.com/KonH) <sub>&#64;KonH</sub> | **128** | 225 | <sub>Novi Sad, Serbia</sub> |
-| 117 | [Marko Tadic](https://github.com/tadija) <sub>&#64;tadija</sub> | **126** | 70 | <sub>Belgrade</sub> |
+| 116 | [KonH](https://github.com/KonH) <sub>&#64;KonH</sub> | **128** | 226 | <sub>Novi Sad, Serbia</sub> |
+| 117 | [Marko Tadic](https://github.com/tadija) <sub>&#64;tadija</sub> | **127** | 70 | <sub>Belgrade</sub> |
 | 118 | [Šeila Čalaković](https://github.com/seilacalakovic) <sub>&#64;seilacalakovic</sub> | **126** | 5 | <sub>Serbia</sub> |
 | 119 | [&#91;eureka&#64;nixos&#93;](https://github.com/eureka-cpu) <sub>&#64;eureka-cpu</sub> | **125** | 79 | <sub>/nix</sub> |
 | 120 | [Darkø Tasevski](https://github.com/darktasevski) <sub>&#64;darktasevski</sub> | **124** | 191 | <sub>Serbia</sub> |
@@ -826,8 +826,8 @@
 | 192 | [dsheedes](https://github.com/dsheedes) <sub>&#64;dsheedes</sub> | **89** | 24 | <sub>Serbia</sub> |
 | 193 | [Sasha Drmic](https://github.com/sasa95) <sub>&#64;sasa95</sub> | **89** | 18 | <sub>Serbia</sub> |
 | 194 | [Nikola Manojlović](https://github.com/nikolamanojlovic) <sub>&#64;nikolamanojlovic</sub> | **89** | 9 | <sub>Belgrade, Serbia</sub> |
-| 195 | [Aleksa](https://github.com/aleksa-codes) <sub>&#64;aleksa-codes</sub> | **88** | 37 | <sub>Belgrade, Serbia</sub> |
-| 196 | [Pavel Čief](https://github.com/ciefp) <sub>&#64;ciefp</sub> | **87** | 68 | <sub>Kisač Serbia</sub> |
+| 195 | [Pavel Čief](https://github.com/ciefp) <sub>&#64;ciefp</sub> | **88** | 68 | <sub>Kisač Serbia</sub> |
+| 196 | [Aleksa](https://github.com/aleksa-codes) <sub>&#64;aleksa-codes</sub> | **88** | 37 | <sub>Belgrade, Serbia</sub> |
 | 197 | [Lazar Ljubenović](https://github.com/lazarljubenovic) <sub>&#64;lazarljubenovic</sub> | **86** | 120 | <sub>Niš, Serbia</sub> |
 | 198 | [Ivan Vlatković](https://github.com/ivandotv) <sub>&#64;ivandotv</sub> | **86** | 62 | <sub>Novi Sad, Serbia</sub> |
 | 199 | [Andrej Budinčević](https://github.com/anbud) <sub>&#64;anbud</sub> | **86** | 50 | <sub>Serbia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,449 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

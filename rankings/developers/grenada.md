@@ -1164,8 +1164,8 @@
 | 514 | [Rafael Lachica Garrido](https://github.com/rafaellg8) <sub>&#64;rafaellg8</sub> | **4** | 32 | <sub>Granada</sub> |
 | 515 | [Alejandro](https://github.com/alebupal) <sub>&#64;alebupal</sub> | **4** | 30 | <sub>Granada</sub> |
 | 516 | [Armando Garrido Rodriguez](https://github.com/armandogarrido7) <sub>&#64;armandogarrido7</sub> | **4** | 28 | <sub>Granada</sub> |
-| 517 | [Natalia Mártir Moreno](https://github.com/natalia2911) <sub>&#64;natalia2911</sub> | **4** | 27 | <sub>Granada</sub> |
-| 518 | [Raul Alvarez](https://github.com/Rauleinstein) <sub>&#64;Rauleinstein</sub> | **4** | 27 | <sub>Granada</sub> |
+| 517 | [Raul Alvarez](https://github.com/Rauleinstein) <sub>&#64;Rauleinstein</sub> | **4** | 28 | <sub>Granada</sub> |
+| 518 | [Natalia Mártir Moreno](https://github.com/natalia2911) <sub>&#64;natalia2911</sub> | **4** | 27 | <sub>Granada</sub> |
 | 519 | [José Manuel Pérez Lendínez](https://github.com/jmplz14) <sub>&#64;jmplz14</sub> | **4** | 26 | <sub>Granada</sub> |
 | 520 | [Miguel García del Moral](https://github.com/mgarmuno) <sub>&#64;mgarmuno</sub> | **4** | 25 | <sub>Granada</sub> |
 | 521 | [Eduardo](https://github.com/ealvarez1990) <sub>&#64;ealvarez1990</sub> | **4** | 23 | <sub>Granada</sub> |

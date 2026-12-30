@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/serhii-londar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serhii-londar/open-source-mac-os-apps"><b>serhii-londar/open-source-mac-os-apps</b></a><br><sub>🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://…</sub></td>
-<td align="right"><b>52,702</b></td>
-<td align="right">4,059</td>
+<td align="right"><b>52,714</b></td>
+<td align="right">4,078</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/vadimdemedes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vadimdemedes/ink"><b>vadimdemedes/ink</b></a><br><sub>🌈 React for interactive command-line apps</sub></td>
-<td align="right"><b>40,433</b></td>
+<td align="right"><b>40,432</b></td>
 <td align="right">1,082</td>
 <td>TypeScript</td>
 </tr>

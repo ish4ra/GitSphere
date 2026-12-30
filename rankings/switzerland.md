@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/docling-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/docling-project/docling"><b>docling-project/docling</b></a><br><sub>Get your documents ready for gen AI</sub></td>
-<td align="right"><b>72,575</b></td>
-<td align="right">5,847</td>
+<td align="right"><b>72,609</b></td>
+<td align="right">5,860</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/WerWolv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WerWolv/ImHex"><b>WerWolv/ImHex</b></a><br><sub>🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.</sub></td>
-<td align="right"><b>56,501</b></td>
-<td align="right">2,684</td>
+<td align="right"><b>56,511</b></td>
+<td align="right">2,686</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/romkatv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romkatv/powerlevel10k"><b>romkatv/powerlevel10k</b></a><br><sub>A Zsh theme</sub></td>
-<td align="right"><b>55,481</b></td>
-<td align="right">2,445</td>
+<td align="right"><b>55,482</b></td>
+<td align="right">2,446</td>
 <td>Shell</td>
 </tr>
 <tr>

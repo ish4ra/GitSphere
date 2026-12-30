@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/india.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 990</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/india.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,85 +25,85 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/Python"><b>TheAlgorithms/Python</b></a><br><sub>All Algorithms implemented in Python</sub></td>
-<td align="right"><b>227,046</b></td>
+<td align="right"><b>227,058</b></td>
 <td align="right">51,419</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/debpalash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debpalash/VoiceStudio"><b>debpalash/VoiceStudio</b></a><br><sub>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictat…</sub></td>
-<td align="right"><b>137,775</b></td>
-<td align="right">15,458</td>
+<td align="right"><b>138,349</b></td>
+<td align="right">15,523</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Hack-with-Github.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hack-with-Github/Awesome-Hacking"><b>Hack-with-Github/Awesome-Hacking</b></a><br><sub>A collection of various awesome lists for hackers, pentesters and security researchers</sub></td>
-<td align="right"><b>129,580</b></td>
-<td align="right">11,254</td>
+<td align="right"><b>129,661</b></td>
+<td align="right">11,258</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Z4nzu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Z4nzu/hackingtool"><b>Z4nzu/hackingtool</b></a><br><sub>ALL IN ONE Hacking Tool For Hackers</sub></td>
-<td align="right"><b>82,978</b></td>
-<td align="right">9,369</td>
+<td align="right"><b>83,002</b></td>
+<td align="right">9,373</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/anuraghazra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anuraghazra/github-readme-stats"><b>anuraghazra/github-readme-stats</b></a><br><sub>:zap: Dynamically generated stats for your github readmes</sub></td>
-<td align="right"><b>79,841</b></td>
-<td align="right">38,328</td>
+<td align="right"><b>79,840</b></td>
+<td align="right">38,325</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/Java"><b>TheAlgorithms/Java</b></a><br><sub>All Algorithms implemented in Java</sub></td>
-<td align="right"><b>67,670</b></td>
-<td align="right">21,584</td>
-<td>Java</td>
+<td><img src="https://github.com/Gathin23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gathin23/cleanyourtv"><b>Gathin23/cleanyourtv</b></a><br><sub>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</sub></td>
+<td align="right"><b>67,745</b></td>
+<td align="right">9,077</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/Gathin23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gathin23/cleanyourtv"><b>Gathin23/cleanyourtv</b></a><br><sub>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</sub></td>
-<td align="right"><b>67,523</b></td>
-<td align="right">9,047</td>
-<td>Python</td>
+<td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/Java"><b>TheAlgorithms/Java</b></a><br><sub>All Algorithms implemented in Java</sub></td>
+<td align="right"><b>67,707</b></td>
+<td align="right">21,586</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/abhigyanpatwari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abhigyanpatwari/GitNexus"><b>abhigyanpatwari/GitNexus</b></a><br><sub>GitNexus: The Zero-Server Code Intelligence Engine</sub></td>
-<td align="right"><b>49,339</b></td>
-<td align="right">5,504</td>
+<td align="right"><b>49,353</b></td>
+<td align="right">5,505</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/juspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juspay/hyperswitch"><b>juspay/hyperswitch</b></a><br><sub>Open source, composable payments platform &#124; PCI compliant &#124; SaaS and Self-host options &#124; Enables connectivity to multip…</sub></td>
-<td align="right"><b>47,107</b></td>
-<td align="right">7,459</td>
+<td align="right"><b>47,111</b></td>
+<td align="right">7,462</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/frappe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frappe/erpnext"><b>frappe/erpnext</b></a><br><sub>Free and Open Source Enterprise Resource Planning (ERP)</sub></td>
-<td align="right"><b>42,621</b></td>
-<td align="right">13,948</td>
+<td align="right"><b>42,659</b></td>
+<td align="right">13,956</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/ashishpatel26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashishpatel26/500-AI-Agents-Projects"><b>ashishpatel26/500-AI-Agents-Projects</b></a><br><sub>The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practi…</sub></td>
-<td align="right"><b>41,545</b></td>
-<td align="right">7,429</td>
+<td align="right"><b>41,574</b></td>
+<td align="right">7,432</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/elementalsouls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elementalsouls/Claude-BugHunter"><b>elementalsouls/Claude-BugHunter</b></a><br><sub>A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-rep…</sub></td>
-<td align="right"><b>41,306</b></td>
-<td align="right">3,577</td>
+<td align="right"><b>41,341</b></td>
+<td align="right">3,581</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -732,11 +732,11 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 22 | ████████ | 804k | #1 <a href="https://github.com/TheAlgorithms/Python">TheAlgorithms/Python</a> |
+| Python | 22 | ████████ | 805k | #1 <a href="https://github.com/TheAlgorithms/Python">TheAlgorithms/Python</a> |
 | No language detected | 16 | █████▉ | 365k | #3 <a href="https://github.com/Hack-with-Github/Awesome-Hacking">Hack-with-Github/Awesome-Hacking</a> |
 | JavaScript | 12 | ████▍ | 252k | #5 <a href="https://github.com/anuraghazra/github-readme-stats">anuraghazra/github-readme-stats</a> |
 | TypeScript | 9 | ███▎ | 153k | #8 <a href="https://github.com/abhigyanpatwari/GitNexus">abhigyanpatwari/GitNexus</a> |
-| Java | 6 | ██▏ | 120k | #6 <a href="https://github.com/TheAlgorithms/Java">TheAlgorithms/Java</a> |
+| Java | 6 | ██▏ | 120k | #7 <a href="https://github.com/TheAlgorithms/Java">TheAlgorithms/Java</a> |
 | Go | 4 | █▌ | 103k | #14 <a href="https://github.com/kovidgoyal/kitty">kovidgoyal/kitty</a> |
 | PHP | 4 | █▌ | 79k | #18 <a href="https://github.com/bagisto/bagisto">bagisto/bagisto</a> |
 | Rust | 3 | █▏ | 84k | #9 <a href="https://github.com/juspay/hyperswitch">juspay/hyperswitch</a> |

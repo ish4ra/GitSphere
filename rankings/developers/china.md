@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/liyupi"><img src="https://avatars.githubusercontent.com/u/26037703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liyupi"><b>程序员鱼皮</b></a><br><sub>&#64;liyupi</sub></td>
-<td align="right"><b>25,286</b></td>
+<td align="right"><b>25,285</b></td>
 <td align="right">156</td>
 <td><sub>China Shanghai</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/astaxie"><img src="https://avatars.githubusercontent.com/u/233907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astaxie"><b>astaxie</b></a><br><sub>&#64;astaxie</sub></td>
-<td align="right"><b>15,125</b></td>
+<td align="right"><b>15,124</b></td>
 <td align="right">85</td>
 <td><sub>Shanghai, China</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/eust-w"><img src="https://avatars.githubusercontent.com/u/39115651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eust-w"><b>SyberG</b></a><br><sub>&#64;eust-w</sub></td>
-<td align="right"><b>14,532</b></td>
+<td align="right"><b>14,534</b></td>
 <td align="right">305</td>
 <td><sub>China</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone</sub></td>
-<td align="right"><b>12,777</b></td>
+<td align="right"><b>12,780</b></td>
 <td align="right">645</td>
 <td><sub>China</sub></td>
 </tr>
@@ -291,14 +291,14 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Snailclimb"><img src="https://avatars.githubusercontent.com/u/29880145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snailclimb"><b>Guide</b></a><br><sub>&#64;Snailclimb</sub></td>
-<td align="right"><b>11,168</b></td>
+<td align="right"><b>11,169</b></td>
 <td align="right">17</td>
 <td><sub>Wuhan, Hubei</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/PKUFlyingPig"><img src="https://avatars.githubusercontent.com/u/60659728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PKUFlyingPig"><b>Yinmin Zhong</b></a><br><sub>&#64;PKUFlyingPig</sub></td>
-<td align="right"><b>10,516</b></td>
+<td align="right"><b>10,517</b></td>
 <td align="right">78</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/hiyouga"><img src="https://avatars.githubusercontent.com/u/16256802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiyouga"><b>Yaowei Zheng</b></a><br><sub>&#64;hiyouga</sub></td>
-<td align="right"><b>7,047</b></td>
+<td align="right"><b>7,048</b></td>
 <td align="right">65</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
@@ -736,7 +736,7 @@
 | 102 | [Teddysun](https://github.com/teddysun) <sub>&#64;teddysun</sub> | **5,051** | 11 | <sub>Shanghai</sub> |
 | 103 | [Xipeng Qiu](https://github.com/xpqiu) <sub>&#64;xpqiu</sub> | **4,976** | 2 | <sub>Shanghai, China</sub> |
 | 104 | [柴树杉](https://github.com/chai2010) <sub>&#64;chai2010</sub> | **4,958** | 337 | <sub>中国</sub> |
-| 105 | [BaiFu](https://github.com/666ghj) <sub>&#64;666ghj</sub> | **4,945** | 10 | <sub>Shanghai, China</sub> |
+| 105 | [BaiFu](https://github.com/666ghj) <sub>&#64;666ghj</sub> | **4,946** | 10 | <sub>Shanghai, China</sub> |
 | 106 | [wepon](https://github.com/wepe) <sub>&#64;wepe</sub> | **4,934** | 28 | <sub>China Hangzhou</sub> |
 | 107 | [lvy010](https://github.com/lvy010) <sub>&#64;lvy010</sub> | **4,923** | 498 | <sub>Beijing</sub> |
 | 108 | [TZ &#124; 天猪](https://github.com/atian25) <sub>&#64;atian25</sub> | **4,921** | 117 | <sub>GuangZhou, China</sub> |
@@ -789,7 +789,7 @@
 | 155 | [binjie09](https://github.com/binjie09) <sub>&#64;binjie09</sub> | **3,495** | 78 | <sub>Shanghai, China</sub> |
 | 156 | [weichen](https://github.com/shenweichen) <sub>&#64;shenweichen</sub> | **3,479** | 25 | <sub>Hangzhou, Zhejiang, China</sub> |
 | 157 | [Binary Wang](https://github.com/binarywang) <sub>&#64;binarywang</sub> | **3,476** | 39 | <sub>China</sub> |
-| 158 | [Cheng Zheng（郑诚）](https://github.com/1c7) <sub>&#64;1c7</sub> | **3,465** | 356 | <sub>Guangzhou, China. 广州南沙</sub> |
+| 158 | [Cheng Zheng（郑诚）](https://github.com/1c7) <sub>&#64;1c7</sub> | **3,464** | 356 | <sub>Guangzhou, China. 广州南沙</sub> |
 | 159 | [Winds](https://github.com/windiest) <sub>&#64;windiest</sub> | **3,454** | 36 | <sub>Forever in your heart, China</sub> |
 | 160 | [Felix Yan](https://github.com/felixonmars) <sub>&#64;felixonmars</sub> | **3,420** | 1,752 | <sub>Wuhan, China</sub> |
 | 161 | [ConardLi](https://github.com/ConardLi) <sub>&#64;ConardLi</sub> | **3,411** | 65 | <sub>BeiJing</sub> |
@@ -847,8 +847,8 @@
 | 213 | [Jingtian Peng](https://github.com/DjangoPeng) <sub>&#64;DjangoPeng</sub> | **2,744** | 56 | <sub>Shanghai, China</sub> |
 | 214 | [VincentWong3](https://github.com/VincentWong3) <sub>&#64;VincentWong3</sub> | **2,733** | 11 | <sub>Shanghai</sub> |
 | 215 | [dongdong](https://github.com/chenjiandongx) <sub>&#64;chenjiandongx</sub> | **2,715** | 58 | <sub>China</sub> |
-| 216 | [duwen](https://github.com/wendux) <sub>&#64;wendux</sub> | **2,682** | 34 | <sub>China Beijing</sub> |
-| 217 | [jingyaogong](https://github.com/jingyaogong) <sub>&#64;jingyaogong</sub> | **2,681** | 12 | <sub>China</sub> |
+| 216 | [jingyaogong](https://github.com/jingyaogong) <sub>&#64;jingyaogong</sub> | **2,685** | 12 | <sub>China</sub> |
+| 217 | [duwen](https://github.com/wendux) <sub>&#64;wendux</sub> | **2,682** | 34 | <sub>China Beijing</sub> |
 | 218 | [Min (Spark) Zheng](https://github.com/zhengmin1989) <sub>&#64;zhengmin1989</sub> | **2,680** | 26 | <sub>Beijing</sub> |
 | 219 | [泉哥](https://github.com/riusksk) <sub>&#64;riusksk</sub> | **2,675** | 217 | <sub>China</sub> |
 | 220 | [Judas.n](https://github.com/judasn) <sub>&#64;judasn</sub> | **2,670** | 12 | <sub>GuangZhou,China</sub> |
@@ -1120,8 +1120,8 @@
 | 478 | [minakokojima](https://github.com/lychees) <sub>&#64;lychees</sub> | **1,449** | 427 | <sub>Shanghai</sub> |
 | 479 | [大漠穷秋](https://github.com/damoqiongqiu) <sub>&#64;damoqiongqiu</sub> | **1,442** | 41 | <sub>Nanjing, China</sub> |
 | 480 | [30度的射线](https://github.com/ThirtyDegreesRay) <sub>&#64;ThirtyDegreesRay</sub> | **1,439** | 4 | <sub>NanJing, China</sub> |
-| 481 | [huihut](https://github.com/huihut) <sub>&#64;huihut</sub> | **1,438** | 48 | <sub>Guangzhou, China</sub> |
-| 482 | [LILYGO](https://github.com/LilyGO) <sub>&#64;LilyGO</sub> | **1,437** | 153 | <sub>Shenzhen,China</sub> |
+| 481 | [LILYGO](https://github.com/LilyGO) <sub>&#64;LilyGO</sub> | **1,438** | 153 | <sub>Shenzhen,China</sub> |
+| 482 | [huihut](https://github.com/huihut) <sub>&#64;huihut</sub> | **1,438** | 48 | <sub>Guangzhou, China</sub> |
 | 483 | [daquexian](https://github.com/daquexian) <sub>&#64;daquexian</sub> | **1,437** | 97 | <sub>China</sub> |
 | 484 | [二货爱吃白萝卜](https://github.com/zombieJ) <sub>&#64;zombieJ</sub> | **1,437** | 91 | <sub>Shanghai, China</sub> |
 | 485 | [Allen Sun](https://github.com/allencloud) <sub>&#64;allencloud</sub> | **1,429** | 105 | <sub>Hangzhou, China</sub> |
@@ -1430,7 +1430,7 @@
 | 772 | [Goofy](https://github.com/abop) <sub>&#64;abop</sub> | **976** | 37 | <sub>Hangzhou, China</sub> |
 | 773 | [簞純](https://github.com/qwqdanchun) <sub>&#64;qwqdanchun</sub> | **976** | 34 | <sub>China</sub> |
 | 774 | [qingmei2](https://github.com/qingmei2) <sub>&#64;qingmei2</sub> | **975** | 93 | <sub>Chengdu, Sichuan, China</sub> |
-| 775 | [Arthals](https://github.com/zhuozhiyongde) <sub>&#64;zhuozhiyongde</sub> | **974** | 86 | <sub>Beijing, China</sub> |
+| 775 | [Arthals](https://github.com/zhuozhiyongde) <sub>&#64;zhuozhiyongde</sub> | **975** | 86 | <sub>Beijing, China</sub> |
 | 776 | [Netcan](https://github.com/netcan) <sub>&#64;netcan</sub> | **974** | 82 | <sub>Shanghai, China</sub> |
 | 777 | [Nzix](https://github.com/nondanee) <sub>&#64;nondanee</sub> | **973** | 54 | <sub>Hangzhou, China</sub> |
 | 778 | [David Cai](https://github.com/DavidCai1111) <sub>&#64;DavidCai1111</sub> | **972** | 169 | <sub>Shanghai, China</sub> |

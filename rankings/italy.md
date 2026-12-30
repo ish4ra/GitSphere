@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/FiloSottile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FiloSottile/mkcert"><b>FiloSottile/mkcert</b></a><br><sub>A simple zero-config tool to make locally trusted development certificates with any names you&#39;d like.</sub></td>
-<td align="right"><b>60,095</b></td>
+<td align="right"><b>60,099</b></td>
 <td align="right">3,196</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/sickn33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sickn33/agentic-awesome-skills"><b>sickn33/agentic-awesome-skills</b></a><br><sub>4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, a…</sub></td>
-<td align="right"><b>55,910</b></td>
-<td align="right">8,014</td>
+<td align="right"><b>56,025</b></td>
+<td align="right">8,042</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/mudler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mudler/LocalAI"><b>mudler/LocalAI</b></a><br><sub>LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU requi…</sub></td>
-<td align="right"><b>51,223</b></td>
+<td align="right"><b>51,247</b></td>
 <td align="right">4,761</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/GyulyVGC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GyulyVGC/sniffnet"><b>GyulyVGC/sniffnet</b></a><br><sub>Comfortably monitor your network traffic 🕵️♂️</sub></td>
-<td align="right"><b>44,388</b></td>
-<td align="right">2,009</td>
+<td align="right"><b>44,458</b></td>
+<td align="right">2,015</td>
 <td>Rust</td>
 </tr>
 <tr>

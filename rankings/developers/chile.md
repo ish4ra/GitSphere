@@ -768,7 +768,7 @@
 | 134 | [Patricio Rojas](https://github.com/appwebd) <sub>&#64;appwebd</sub> | **128** | 15 | <sub>Chile</sub> |
 | 135 | [Blanca Pérez](https://github.com/iamblancaperez) <sub>&#64;iamblancaperez</sub> | **127** | 39 | <sub>Santiago, Chile</sub> |
 | 136 | [José Cañete](https://github.com/josecannete) <sub>&#64;josecannete</sub> | **126** | 31 | <sub>Santiago, Chile</sub> |
-| 137 | [Benjamín Vicente](https://github.com/benjavicente) <sub>&#64;benjavicente</sub> | **123** | 164 | <sub>Chile</sub> |
+| 137 | [Benjamín Vicente](https://github.com/benjavicente) <sub>&#64;benjavicente</sub> | **124** | 165 | <sub>Chile</sub> |
 | 138 | [Juan Ignacio Donoso](https://github.com/blackjid) <sub>&#64;blackjid</sub> | **123** | 149 | <sub>Santiago, Chile</sub> |
 | 139 | [Jose Antonio Castro](https://github.com/Baelfire18) <sub>&#64;Baelfire18</sub> | **123** | 44 | <sub>Santiago, Chile</sub> |
 | 140 | [Hugo Araya Carrasco](https://github.com/hugo-araya) <sub>&#64;hugo-araya</sub> | **120** | 62 | <sub>Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

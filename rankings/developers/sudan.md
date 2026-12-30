@@ -1502,10 +1502,10 @@
 | 844 | [Mohammed Alyas](https://github.com/Mohammd420) <sub>&#64;Mohammd420</sub> | **0** | 25 | <sub>sudan</sub> |
 | 845 | [Abdelwahab Adam](https://github.com/abdelwahab2014) <sub>&#64;abdelwahab2014</sub> | **0** | 24 | <sub>Sudan, Khartoum</sub> |
 | 846 | [abuzar ALkhateeb](https://github.com/AbuzarAlkhateeb) <sub>&#64;AbuzarAlkhateeb</sub> | **0** | 24 | <sub>sudan</sub> |
-| 847 | [Shaheen Amjed](https://github.com/shaheen-amjed) <sub>&#64;shaheen-amjed</sub> | **0** | 23 | <sub>sudan</sub> |
-| 848 | [Eman Mohamed](https://github.com/EMApath) <sub>&#64;EMApath</sub> | **0** | 22 | <sub>Sudan</sub> |
-| 849 | [fariswidaa](https://github.com/fariswidaa) <sub>&#64;fariswidaa</sub> | **0** | 21 | <sub>Khartoum, Sudan</sub> |
-| 850 | [Mohammed Omer](https://github.com/msimoo) <sub>&#64;msimoo</sub> | **0** | 21 | <sub>Khartoum, SUDAN</sub> |
+| 847 | [Mohammed Omer](https://github.com/msimoo) <sub>&#64;msimoo</sub> | **0** | 23 | <sub>Khartoum, SUDAN</sub> |
+| 848 | [Shaheen Amjed](https://github.com/shaheen-amjed) <sub>&#64;shaheen-amjed</sub> | **0** | 23 | <sub>sudan</sub> |
+| 849 | [Eman Mohamed](https://github.com/EMApath) <sub>&#64;EMApath</sub> | **0** | 22 | <sub>Sudan</sub> |
+| 850 | [fariswidaa](https://github.com/fariswidaa) <sub>&#64;fariswidaa</sub> | **0** | 21 | <sub>Khartoum, Sudan</sub> |
 | 851 | [Alrabie Mahjoub Mohammed](https://github.com/Rabie332) <sub>&#64;Rabie332</sub> | **0** | 21 | <sub>Khartoum - Sudan</sub> |
 | 852 | [ahmed jamal](https://github.com/ahmedjamal007) <sub>&#64;ahmedjamal007</sub> | **0** | 20 | <sub>sudan</sub> |
 | 853 | [Alhassan Abdelazim](https://github.com/alhassanabdelazim) <sub>&#64;alhassanabdelazim</sub> | **0** | 20 | <sub>Sudan , Omdurman</sub> |
@@ -1522,10 +1522,10 @@
 | 864 | [After Fransim](https://github.com/francissimo) <sub>&#64;francissimo</sub> | **0** | 17 | <sub>Sudan</sub> |
 | 865 | [Hello there...! 👋🏽 welcome to my prof…](https://github.com/hausawi) <sub>&#64;hausawi</sub> | **0** | 17 | <sub>Khartoum</sub> |
 | 866 | [Mohamed](https://github.com/Mohamedsul) <sub>&#64;Mohamedsul</sub> | **0** | 17 | <sub>sudan</sub> |
-| 867 | [saria abbas](https://github.com/SariaTita) <sub>&#64;SariaTita</sub> | **0** | 17 | <sub>khartoum</sub> |
-| 868 | [mohammed hammed abaker](https://github.com/cboy-sd) <sub>&#64;cboy-sd</sub> | **0** | 16 | <sub>sudan/khartoum/kafori</sub> |
-| 869 | [Danny Awad](https://github.com/DannyAwad) <sub>&#64;DannyAwad</sub> | **0** | 16 | <sub>Sudan</sub> |
-| 870 | [Rabee Khalifa](https://github.com/Rabee397kh) <sub>&#64;Rabee397kh</sub> | **0** | 16 | <sub>Sudan</sub> |
+| 867 | [Rabee Khalifa](https://github.com/Rabee397kh) <sub>&#64;Rabee397kh</sub> | **0** | 17 | <sub>Sudan</sub> |
+| 868 | [saria abbas](https://github.com/SariaTita) <sub>&#64;SariaTita</sub> | **0** | 17 | <sub>khartoum</sub> |
+| 869 | [mohammed hammed abaker](https://github.com/cboy-sd) <sub>&#64;cboy-sd</sub> | **0** | 16 | <sub>sudan/khartoum/kafori</sub> |
+| 870 | [Danny Awad](https://github.com/DannyAwad) <sub>&#64;DannyAwad</sub> | **0** | 16 | <sub>Sudan</sub> |
 | 871 | [Samwal Fageer](https://github.com/Sam2490) <sub>&#64;Sam2490</sub> | **0** | 16 | <sub>Sudan, Khartoum</sub> |
 | 872 | [AMJAD ABDULRAHMAN ADAM](https://github.com/Amjadadam1) <sub>&#64;Amjadadam1</sub> | **0** | 15 | <sub>Khartoum Sudan</sub> |
 | 873 | [Te0xte1](https://github.com/tetealrasta) <sub>&#64;tetealrasta</sub> | **0** | 15 | <sub>sudan</sub> |

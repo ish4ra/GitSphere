@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;284k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;285k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EG.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Scrapling"><b>D4Vinci/Scrapling</b></a><br><sub>🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don&#39;t be shy,…</sub></td>
-<td align="right"><b>111,002</b></td>
-<td align="right">11,719</td>
+<td align="right"><b>111,134</b></td>
+<td align="right">11,734</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 37 | ████████ | 182k | #1 <a href="https://github.com/D4Vinci/Scrapling">D4Vinci/Scrapling</a> |
+| Python | 37 | ████████ | 183k | #1 <a href="https://github.com/D4Vinci/Scrapling">D4Vinci/Scrapling</a> |
 | No language detected | 10 | ██▏ | 15k | #8 <a href="https://github.com/Moataz-Elmesmary/Data-Science-Roadmap">Moataz-Elmesmary/Data-Science-Roadmap</a> |
 | TypeScript | 8 | █▊ | 9.1k | #17 <a href="https://github.com/moazbuilds/CodeMachine-CLI">moazbuilds/CodeMachine-CLI</a> |
 | C++ | 7 | █▌ | 16k | #5 <a href="https://github.com/moudey/Shell">moudey/Shell</a> |

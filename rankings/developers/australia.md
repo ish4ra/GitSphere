@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/foyzulkarim"><img src="https://avatars.githubusercontent.com/u/497812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foyzulkarim"><b>Foyzul Karim</b></a><br><sub>&#64;foyzulkarim</sub></td>
-<td align="right"><b>1,976</b></td>
+<td align="right"><b>1,975</b></td>
 <td align="right">93</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -908,11 +908,11 @@
 | 266 | [Tony Arnold](https://github.com/tonyarnold) <sub>&#64;tonyarnold</sub> | **474** | 264 | <sub>Newcastle, Australia</sub> |
 | 267 | [Muhammad Talha Sultan](https://github.com/muhammadtalhasultan) <sub>&#64;muhammadtalhasultan</sub> | **474** | 27 | <sub>Australia</sub> |
 | 268 | [Andre Kolodochka](https://github.com/datanerd) <sub>&#64;datanerd</sub> | **470** | 32 | <sub>Sydney, Australia</sub> |
-| 269 | [Michael Dyrynda](https://github.com/michaeldyrynda) <sub>&#64;michaeldyrynda</sub> | **467** | 134 | <sub>Adelaide, Australia</sub> |
-| 270 | [Benjamin Dobell](https://github.com/Benjamin-Dobell) <sub>&#64;Benjamin-Dobell</sub> | **466** | 207 | <sub>Melbourne, Australia</sub> |
-| 271 | [Pasha Sviderski](https://github.com/psviderski) <sub>&#64;psviderski</sub> | **466** | 57 | <sub>Australia</sub> |
-| 272 | [Jon Meyers](https://github.com/dijonmusters) <sub>&#64;dijonmusters</sub> | **465** | 154 | <sub>Australia</sub> |
-| 273 | [Donchitos](https://github.com/Donchitos) <sub>&#64;Donchitos</sub> | **465** | 1 | <sub>Melbourne, Australia</sub> |
+| 269 | [Donchitos](https://github.com/Donchitos) <sub>&#64;Donchitos</sub> | **468** | 1 | <sub>Melbourne, Australia</sub> |
+| 270 | [Michael Dyrynda](https://github.com/michaeldyrynda) <sub>&#64;michaeldyrynda</sub> | **467** | 134 | <sub>Adelaide, Australia</sub> |
+| 271 | [Benjamin Dobell](https://github.com/Benjamin-Dobell) <sub>&#64;Benjamin-Dobell</sub> | **466** | 207 | <sub>Melbourne, Australia</sub> |
+| 272 | [Pasha Sviderski](https://github.com/psviderski) <sub>&#64;psviderski</sub> | **466** | 57 | <sub>Australia</sub> |
+| 273 | [Jon Meyers](https://github.com/dijonmusters) <sub>&#64;dijonmusters</sub> | **465** | 154 | <sub>Australia</sub> |
 | 274 | [Raouf Abedini](https://github.com/Raoof128) <sub>&#64;Raoof128</sub> | **464** | 36 | <sub>Australia</sub> |
 | 275 | [James Gregory](https://github.com/jagregory) <sub>&#64;jagregory</sub> | **463** | 146 | <sub>Melbourne, Australia</sub> |
 | 276 | [Ryan Heise](https://github.com/ryanheise) <sub>&#64;ryanheise</sub> | **463** | 40 | <sub>Sydney, Australia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

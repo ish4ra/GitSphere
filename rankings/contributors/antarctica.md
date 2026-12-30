@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/bestruirui"><img src="https://avatars.githubusercontent.com/u/89796393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestruirui"><b>BESTRUI</b></a><br><sub>&#64;bestruirui · 130 followers</sub></td>
+<td><a href="https://github.com/bestruirui"><img src="https://avatars.githubusercontent.com/u/89796393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestruirui"><b>BESTRUI</b></a><br><sub>&#64;bestruirui · 131 followers</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">311</td>
 <td align="right">5</td>
@@ -603,27 +603,27 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/ankitsinghind"><img src="https://avatars.githubusercontent.com/u/219427635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ankitsinghind"><b>Ankit Singh</b></a><br><sub>&#64;ankitsinghind · 5 followers</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">183</td>
-<td align="right">11</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/lukeanthony007"><img src="https://avatars.githubusercontent.com/u/111171675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukeanthony007"><b>Lucas</b></a><br><sub>&#64;lukeanthony007 · 11 followers</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">175</td>
+<td align="right"><b>192</b></td>
+<td align="right">173</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/0xVanfer"><img src="https://avatars.githubusercontent.com/u/87741860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xVanfer"><b>0xVanfer</b></a><br><sub>&#64;0xVanfer · 4 followers</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">181</td>
-<td align="right">0</td>
+<td><a href="https://github.com/bloker0000"><img src="https://avatars.githubusercontent.com/u/58777703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bloker0000"><b>Multyply</b></a><br><sub>&#64;bloker0000 · 3 followers</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">173</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -657,38 +657,38 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/PurSnake"><img src="https://avatars.githubusercontent.com/u/56314743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PurSnake"><b>Herman Khomich</b></a><br><sub>&#64;PurSnake · 64 followers</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">94</td>
-<td align="right">73</td>
+<td align="right"><b>180</b></td>
+<td align="right">93</td>
+<td align="right">72</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/bloker0000"><img src="https://avatars.githubusercontent.com/u/58777703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bloker0000"><b>Multyply</b></a><br><sub>&#64;bloker0000 · 3 followers</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">169</td>
-<td align="right">1</td>
+<td><a href="https://github.com/0xVanfer"><img src="https://avatars.githubusercontent.com/u/87741860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xVanfer"><b>0xVanfer</b></a><br><sub>&#64;0xVanfer · 4 followers</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">167</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/fengxiaocan"><img src="https://avatars.githubusercontent.com/u/20093555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fengxiaocan"><b>Noah</b></a><br><sub>&#64;fengxiaocan · 3 followers</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">166</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/Luogu608273"><img src="https://avatars.githubusercontent.com/u/140682815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Luogu608273"><b>凌日潮汐</b></a><br><sub>&#64;Luogu608273 · 1 followers</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">150</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">16</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/fengxiaocan"><img src="https://avatars.githubusercontent.com/u/20093555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fengxiaocan"><b>Noah</b></a><br><sub>&#64;fengxiaocan · 3 followers</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">161</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">75</td>

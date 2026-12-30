@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/claude-code-best-practice"><b>shanraisshan/claude-code-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes claude perfect</sub></td>
-<td align="right"><b>76,907</b></td>
-<td align="right">7,396</td>
+<td align="right"><b>77,108</b></td>
+<td align="right">7,406</td>
 <td>HTML</td>
 </tr>
 <tr>

@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/Hanaasagi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hanaasagi/machine-uid"><b>Hanaasagi/machine-uid</b></a><br><sub>Get machine id without root permission</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td>Rust</td>
 </tr>
 <tr>

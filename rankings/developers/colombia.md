@@ -835,8 +835,8 @@
 | 201 | [Ricardo Lanziano](https://github.com/arpunk) <sub>&#64;arpunk</sub> | **129** | 74 | <sub>Colombia</sub> |
 | 202 | [Jose Alexander Ríos Trespalacios](https://github.com/ijrios) <sub>&#64;ijrios</sub> | **129** | 55 | <sub>Medellín, CO</sub> |
 | 203 | [César Daniel Meneses Guevara](https://github.com/cedaniel200) <sub>&#64;cedaniel200</sub> | **129** | 48 | <sub>Colombia</sub> |
-| 204 | [Daniel Gomez](https://github.com/danielgomezrico) <sub>&#64;danielgomezrico</sub> | **128** | 204 | <sub>Medellin, Colombia</sub> |
-| 205 | [Oscar Muñoz](https://github.com/oscarmmi) <sub>&#64;oscarmmi</sub> | **128** | 180 | <sub>Colombia</sub> |
+| 204 | [Daniel Gomez](https://github.com/danielgomezrico) <sub>&#64;danielgomezrico</sub> | **128** | 207 | <sub>Medellin, Colombia</sub> |
+| 205 | [Oscar Muñoz](https://github.com/oscarmmi) <sub>&#64;oscarmmi</sub> | **128** | 181 | <sub>Colombia</sub> |
 | 206 | [4SoftwareDevelopers](https://github.com/4SoftwareDevelopers) <sub>&#64;4SoftwareDevelopers</sub> | **128** | 54 | <sub>Colombia</sub> |
 | 207 | [KingDarBoja](https://github.com/KingDarBoja) <sub>&#64;KingDarBoja</sub> | **127** | 87 | <sub>Colombia</sub> |
 | 208 | [Jamlfy](https://github.com/jamlfy) <sub>&#64;jamlfy</sub> | **127** | 58 | <sub>Colombia</sub> |
@@ -849,7 +849,7 @@
 | 215 | [David Cuadrado](https://github.com/dcu) <sub>&#64;dcu</sub> | **126** | 107 | <sub>Bogota, Colombia</sub> |
 | 216 | [Yeison Daza](https://github.com/yeion7) <sub>&#64;yeion7</sub> | **126** | 88 | <sub>Bogota, Colombia</sub> |
 | 217 | [Hernando Abella](https://github.com/hernandoabella) <sub>&#64;hernandoabella</sub> | **126** | 61 | <sub>Santa Marta, Colombia</sub> |
-| 218 | [Yan Carlos Guerra](https://github.com/YANCARLOSOFICIAL) <sub>&#64;YANCARLOSOFICIAL</sub> | **124** | 24 | <sub>Colombia</sub> |
+| 218 | [Yan Carlos Guerra](https://github.com/YANCARLOSOFICIAL) <sub>&#64;YANCARLOSOFICIAL</sub> | **125** | 24 | <sub>Colombia</sub> |
 | 219 | [Jesus S](https://github.com/kur0bai) <sub>&#64;kur0bai</sub> | **124** | 21 | <sub>Colombia</sub> |
 | 220 | [Da](https://github.com/winos) <sub>&#64;winos</sub> | **123** | 169 | <sub>Colombia</sub> |
 | 221 | [Fabian Gutierrez](https://github.com/fega) <sub>&#64;fega</sub> | **123** | 81 | <sub>Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

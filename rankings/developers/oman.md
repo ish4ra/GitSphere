@@ -744,13 +744,13 @@
 | 110 | [Muhammad Sifat Hossain](https://github.com/h-sifat) <sub>&#64;h-sifat</sub> | **18** | 21 | <sub>Muscat, Oman</sub> |
 | 111 | [Ali Rasouli](https://github.com/alirasouliwebdeveloper) <sub>&#64;alirasouliwebdeveloper</sub> | **18** | 18 | <sub>Oman</sub> |
 | 112 | [Abdul Karim AL Khayari](https://github.com/abdulkarim1998) <sub>&#64;abdulkarim1998</sub> | **18** | 13 | <sub>Oman</sub> |
-| 113 | [Soufiane Arbib](https://github.com/ArbibSoufiane) <sub>&#64;ArbibSoufiane</sub> | **18** | 11 | <sub>Oman, Muscat</sub> |
-| 114 | [FdwZ](https://github.com/FdwZ47) <sub>&#64;FdwZ47</sub> | **18** | 7 | <sub>Oman, Ibri</sub> |
-| 115 | [Mohammed Ghouse Mohiuddin](https://github.com/mohammedsaif38) <sub>&#64;mohammedsaif38</sub> | **18** | 3 | <sub>Oman</sub> |
-| 116 | [Mohammed Alkhusaibi](https://github.com/mohammedyk7) <sub>&#64;mohammedyk7</sub> | **17** | 70 | <sub>Oman</sub> |
-| 117 | [Abdulrahman Al Farsi](https://github.com/Somespi) <sub>&#64;Somespi</sub> | **17** | 30 | <sub>Oman</sub> |
-| 118 | [Alireza Zeynali](https://github.com/devilreza) <sub>&#64;devilreza</sub> | **17** | 22 | <sub>Muscat, Oman</sub> |
-| 119 | [Muneeb Nasir](https://github.com/muneebdev7) <sub>&#64;muneebdev7</sub> | **17** | 18 | <sub>Nizwa, Oman</sub> |
+| 113 | [FdwZ](https://github.com/FdwZ47) <sub>&#64;FdwZ47</sub> | **18** | 7 | <sub>Oman, Ibri</sub> |
+| 114 | [Mohammed Ghouse Mohiuddin](https://github.com/mohammedsaif38) <sub>&#64;mohammedsaif38</sub> | **18** | 3 | <sub>Oman</sub> |
+| 115 | [Mohammed Alkhusaibi](https://github.com/mohammedyk7) <sub>&#64;mohammedyk7</sub> | **17** | 70 | <sub>Oman</sub> |
+| 116 | [Abdulrahman Al Farsi](https://github.com/Somespi) <sub>&#64;Somespi</sub> | **17** | 30 | <sub>Oman</sub> |
+| 117 | [Alireza Zeynali](https://github.com/devilreza) <sub>&#64;devilreza</sub> | **17** | 22 | <sub>Muscat, Oman</sub> |
+| 118 | [Muneeb Nasir](https://github.com/muneebdev7) <sub>&#64;muneebdev7</sub> | **17** | 18 | <sub>Nizwa, Oman</sub> |
+| 119 | [Soufiane Arbib](https://github.com/ArbibSoufiane) <sub>&#64;ArbibSoufiane</sub> | **17** | 11 | <sub>Oman, Muscat</sub> |
 | 120 | [Nihal Mohamed Bashir](https://github.com/voidx23) <sub>&#64;voidx23</sub> | **16** | 34 | <sub>Oman</sub> |
 | 121 | [Salim AL-Badi](https://github.com/albadi132) <sub>&#64;albadi132</sub> | **16** | 26 | <sub>Oman, Muscat</sub> |
 | 122 | [Omair Al Falahi](https://github.com/3ma1r) <sub>&#64;3ma1r</sub> | **16** | 23 | <sub>Oman</sub> |

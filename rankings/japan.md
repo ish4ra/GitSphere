@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/TapXWorld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TapXWorld/ChinaTextbook"><b>TapXWorld/ChinaTextbook</b></a><br><sub>所有小初高、大学PDF教材。</sub></td>
-<td align="right"><b>86,330</b></td>
-<td align="right">19,612</td>
+<td align="right"><b>86,358</b></td>
+<td align="right">19,618</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/wasabeef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasabeef/awesome-android-ui"><b>wasabeef/awesome-android-ui</b></a><br><sub>A curated list of awesome Android UI/UX libraries</sub></td>
-<td align="right"><b>59,204</b></td>
-<td align="right">10,222</td>
+<td align="right"><b>59,218</b></td>
+<td align="right">10,219</td>
 <td>—</td>
 </tr>
 <tr>

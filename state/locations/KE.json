@@ -6,9 +6,9 @@
 "terms": {"count":144,"fingerprint":"144:b41dd1e1"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Kenya","kind":"users","queue":[{"metric":[0,0],"created":["2025-05-25T18:56:48Z","2025-09-12T01:22:09Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2025-02-05T12:31:26Z","2025-05-25T18:56:47Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-01T23:40:41Z","2025-02-05T12:31:25Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T20:17:44Z","2024-07-01T23:40:40Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T13:31:49Z","2022-02-08T20:17:43Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:48Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:37.853Z","stats":{"splits":57,"leaves":52,"pages":465}},
+"active": {"term":"Kenya","kind":"users","queue":[{"metric":[0,0],"created":["2025-07-19T10:09:29Z","2025-09-12T01:22:09Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,0],"created":["2025-05-25T18:56:48Z","2025-07-19T10:09:28Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2025-02-05T12:31:26Z","2025-05-25T18:56:47Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-01T23:40:41Z","2025-02-05T12:31:25Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T20:17:44Z","2024-07-01T23:40:40Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T13:31:49Z","2022-02-08T20:17:43Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:48Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:37.853Z","stats":{"splits":58,"leaves":52,"pages":470}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":522,"pages":465,"accounts":21777},
+"stats": {"requests":528,"pages":470,"accounts":22027},
 "updatedAt": "2026-11-23T03:03:37.852Z"
 }

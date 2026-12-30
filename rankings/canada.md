@@ -25,57 +25,57 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ultraworkers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultraworkers/claw-code"><b>ultraworkers/claw-code</b></a><br><sub>An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human int…</sub></td>
-<td align="right"><b>194,017</b></td>
-<td align="right">106,311</td>
+<td align="right"><b>194,026</b></td>
+<td align="right">106,285</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/thedaviddias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedaviddias/Front-End-Checklist"><b>thedaviddias/Front-End-Checklist</b></a><br><sub>🗂 The essential checklist for modern web development, for humans and AI agents</sub></td>
-<td align="right"><b>75,120</b></td>
-<td align="right">6,771</td>
+<td align="right"><b>75,118</b></td>
+<td align="right">6,772</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/gorhill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gorhill/uBlock"><b>gorhill/uBlock</b></a><br><sub>uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.</sub></td>
-<td align="right"><b>70,648</b></td>
-<td align="right">4,515</td>
+<td align="right"><b>70,671</b></td>
+<td align="right">4,514</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/adam-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adam-p/markdown-here"><b>adam-p/markdown-here</b></a><br><sub>Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending.</sub></td>
-<td align="right"><b>60,225</b></td>
-<td align="right">10,921</td>
+<td align="right"><b>60,222</b></td>
+<td align="right">10,918</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ziishaned.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziishaned/learn-regex"><b>ziishaned/learn-regex</b></a><br><sub>Learn regex the easy way</sub></td>
-<td align="right"><b>45,998</b></td>
-<td align="right">6,063</td>
+<td align="right"><b>45,997</b></td>
+<td align="right">6,059</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/meteor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meteor/meteor"><b>meteor/meteor</b></a><br><sub>Meteor, the JavaScript App Platform</sub></td>
-<td align="right"><b>44,780</b></td>
-<td align="right">5,288</td>
+<td align="right"><b>44,777</b></td>
+<td align="right">5,287</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/k88hudson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k88hudson/git-flight-rules"><b>k88hudson/git-flight-rules</b></a><br><sub>Flight rules for git</sub></td>
-<td align="right"><b>42,567</b></td>
+<td align="right"><b>42,566</b></td>
 <td align="right">3,182</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/tailscale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tailscale/tailscale"><b>tailscale/tailscale</b></a><br><sub>The easiest, most secure way to use WireGuard and 2FA.</sub></td>
-<td align="right"><b>42,006</b></td>
-<td align="right">3,793</td>
+<td align="right"><b>42,076</b></td>
+<td align="right">3,802</td>
 <td>Go</td>
 </tr>
 <tr>

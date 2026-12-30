@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/prompts.chat"><b>f/prompts.chat</b></a><br><sub>f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-ho…</sub></td>
-<td align="right"><b>181,793</b></td>
-<td align="right">22,974</td>
+<td align="right"><b>181,854</b></td>
+<td align="right">22,977</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/AykutSarac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AykutSarac/jsoncrack.com"><b>AykutSarac/jsoncrack.com</b></a><br><sub>✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML an…</sub></td>
-<td align="right"><b>44,740</b></td>
+<td align="right"><b>44,743</b></td>
 <td align="right">3,587</td>
 <td>TypeScript</td>
 </tr>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/saadeghi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saadeghi/daisyui"><b>saadeghi/daisyui</b></a><br><sub>🌼 🌼 🌼 🌼 🌼 The most popular, free and open-source Tailwind CSS component library</sub></td>
 <td align="right"><b>43,309</b></td>
-<td align="right">1,767</td>
+<td align="right">1,766</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/portainer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portainer/portainer"><b>portainer/portainer</b></a><br><sub>Making Docker and Kubernetes management easy.</sub></td>
-<td align="right"><b>39,077</b></td>
-<td align="right">2,979</td>
+<td align="right"><b>39,083</b></td>
+<td align="right">2,978</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -332,30 +332,30 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/TheJustas228"><img src="https://avatars.githubusercontent.com/u/59165658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheJustas228"><b>Justas</b></a><br><sub>&#64;TheJustas228</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">15</td>
+<td><sub>Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/rendertom"><img src="https://avatars.githubusercontent.com/u/5024248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rendertom"><b>Tomas Šinkūnas</b></a><br><sub>&#64;rendertom</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">27</td>
+<td><sub>Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/Alefas"><img src="https://avatars.githubusercontent.com/u/94064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alefas"><b>Alexander Podkhalyuzin</b></a><br><sub>&#64;Alefas</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">26</td>
 <td><sub>Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><a href="https://github.com/rendertom"><img src="https://avatars.githubusercontent.com/u/5024248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rendertom"><b>Tomas Šinkūnas</b></a><br><sub>&#64;rendertom</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">27</td>
-<td><sub>Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/keith-hall"><img src="https://avatars.githubusercontent.com/u/11882719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keith-hall"><b>Keith Hall</b></a><br><sub>&#64;keith-hall</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">26</td>
-<td><sub>Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/TheJustas228"><img src="https://avatars.githubusercontent.com/u/59165658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheJustas228"><b>Justas</b></a><br><sub>&#64;TheJustas228</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">15</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
@@ -1681,8 +1681,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,365 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 57 of 135 in round 1.
+- Organizations are excluded. 2,358 attributed developers are tracked; the cutoff is 9 followers.
+- **Location discovery:** term 60 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

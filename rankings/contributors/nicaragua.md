@@ -939,15 +939,15 @@
 | 103 | [⚡︎🜲𝖂іᥣᥣzׁׅ֬ᥱƙׁׅ-᥆𝖿іᥴіᥲᥣ࿐](https://github.com/WillZek) <sub>&#64;WillZek</sub> | **330** | 329 | 0 | 0 | 0 |
 | 104 | [Luis Guillermo Orozco Lazo](https://github.com/Luisorozco42) <sub>&#64;Luisorozco42</sub> | **330** | 305 | 0 | 0 | 0 |
 | 105 | [Orange&#95;Tec](https://github.com/StoreOrange) <sub>&#64;StoreOrange</sub> | **326** | 321 | 0 | 0 | 0 |
-| 106 | [Stephan Barker](https://github.com/sbarkerzamora) <sub>&#64;sbarkerzamora</sub> | **325** | 279 | 42 | 0 | 0 |
-| 107 | [Marat Joseph Lanza Meitchouk](https://github.com/Meitchouk) <sub>&#64;Meitchouk</sub> | **325** | 268 | 46 | 0 | 0 |
-| 108 | [Enrique Pomares](https://github.com/zeols) <sub>&#64;zeols</sub> | **320** | 240 | 73 | 0 | 0 |
-| 109 | [Reynaldo Molina](https://github.com/ReynaldoMolina) <sub>&#64;ReynaldoMolina</sub> | **317** | 313 | 0 | 0 | 0 |
+| 106 | [Marat Joseph Lanza Meitchouk](https://github.com/Meitchouk) <sub>&#64;Meitchouk</sub> | **325** | 268 | 46 | 0 | 0 |
+| 107 | [Enrique Pomares](https://github.com/zeols) <sub>&#64;zeols</sub> | **320** | 240 | 73 | 0 | 0 |
+| 108 | [Reynaldo Molina](https://github.com/ReynaldoMolina) <sub>&#64;ReynaldoMolina</sub> | **316** | 312 | 0 | 0 | 0 |
+| 109 | [Stephan Barker](https://github.com/sbarkerzamora) <sub>&#64;sbarkerzamora</sub> | **310** | 264 | 42 | 0 | 0 |
 | 110 | [Misael Vanegas](https://github.com/Kanssup) <sub>&#64;Kanssup</sub> | **310** | 263 | 31 | 1 | 8 |
 | 111 | [David Gaitán](https://github.com/dgaitan) <sub>&#64;dgaitan</sub> | **310** | 262 | 33 | 0 | 1 |
 | 112 | [Jesser Rodriguez](https://github.com/rjez12) <sub>&#64;rjez12</sub> | **307** | 249 | 25 | 0 | 0 |
 | 113 | [FranciscoGuevara9128](https://github.com/FranciscoGuevara9128) <sub>&#64;FranciscoGuevara9128</sub> | **302** | 247 | 44 | 0 | 0 |
-| 114 | [Edgard Cuevas](https://github.com/edgardcuevas) <sub>&#64;edgardcuevas</sub> | **295** | 272 | 2 | 0 | 0 |
+| 114 | [Edgard Cuevas](https://github.com/edgardcuevas) <sub>&#64;edgardcuevas</sub> | **297** | 274 | 2 | 0 | 0 |
 | 115 | [Marcelo Hernández](https://github.com/Marce0099) <sub>&#64;Marce0099</sub> | **293** | 292 | 0 | 0 | 0 |
 | 116 | [Luis J. Centeno](https://github.com/LuisHCK) <sub>&#64;LuisHCK</sub> | **293** | 285 | 4 | 0 | 0 |
 | 117 | [GabrielChorens](https://github.com/GabrielChorens) <sub>&#64;GabrielChorens</sub> | **291** | 276 | 14 | 0 | 0 |

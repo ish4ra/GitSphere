@@ -25,63 +25,63 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/rustdesk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustdesk/rustdesk"><b>rustdesk/rustdesk</b></a><br><sub>An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</sub></td>
-<td align="right"><b>138,427</b></td>
-<td align="right">22,898</td>
+<td align="right"><b>138,687</b></td>
+<td align="right">22,922</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/security-audit-skill"><b>cloudflare/security-audit-skill</b></a><br><sub>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</sub></td>
-<td align="right"><b>91,124</b></td>
-<td align="right">6,302</td>
+<td align="right"><b>91,378</b></td>
+<td align="right">6,328</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/unclecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unclecode/crawl4ai"><b>unclecode/crawl4ai</b></a><br><sub>Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a…</sub></td>
-<td align="right"><b>89,573</b></td>
-<td align="right">9,438</td>
+<td align="right"><b>89,608</b></td>
+<td align="right">9,455</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/deer-flow"><b>bytedance/deer-flow</b></a><br><sub>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memorie…</sub></td>
-<td align="right"><b>87,454</b></td>
-<td align="right">12,523</td>
+<td align="right"><b>87,809</b></td>
+<td align="right">12,580</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/toeverything.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toeverything/AFFiNE"><b>toeverything/AFFiNE</b></a><br><sub>There can be more than Notion and Miro. AFFiNE(pronounced &#91;ə‘fain&#93;) is a next-gen knowledge base that brings planning,…</sub></td>
-<td align="right"><b>83,451</b></td>
-<td align="right">6,043</td>
+<td align="right"><b>83,476</b></td>
+<td align="right">6,046</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/shareAI-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shareAI-lab/learn-claude-code"><b>shareAI-lab/learn-claude-code</b></a><br><sub>Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1</sub></td>
-<td align="right"><b>82,175</b></td>
-<td align="right">13,026</td>
+<td align="right"><b>82,192</b></td>
+<td align="right">13,031</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/NanmiCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NanmiCoder/MediaCrawler"><b>NanmiCoder/MediaCrawler</b></a> <sub>archived</sub><br><sub>该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted.</sub></td>
-<td align="right"><b>71,676</b></td>
-<td align="right">13,575</td>
+<td align="right"><b>71,658</b></td>
+<td align="right">13,573</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/DIYgod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DIYgod/RSSHub"><b>DIYgod/RSSHub</b></a><br><sub>🧡 Everything is RSSible</sub></td>
-<td align="right"><b>47,869</b></td>
-<td align="right">10,334</td>
+<td align="right"><b>47,887</b></td>
+<td align="right">10,336</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/UI-TARS-desktop"><b>bytedance/UI-TARS-desktop</b></a> <sub>archived</sub><br><sub>The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra</sub></td>
-<td align="right"><b>39,596</b></td>
+<td align="right"><b>39,590</b></td>
 <td align="right">4,083</td>
 <td>TypeScript</td>
 </tr>

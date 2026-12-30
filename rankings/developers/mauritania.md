@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/MouhamedOUMAR"><img src="https://avatars.githubusercontent.com/u/191675254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MouhamedOUMAR"><b>Mouhamed OUMAR</b></a><br><sub>&#64;MouhamedOUMAR</sub></td>
-<td align="right"><b>14</b></td>
+<td align="right"><b>15</b></td>
 <td align="right">15</td>
 <td><sub>Nouakchott</sub></td>
 </tr>

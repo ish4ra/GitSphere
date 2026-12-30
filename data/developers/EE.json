@@ -815,7 +815,7 @@
   {"rank":806,"id":"MDQ6VXNlcjYyNjYxODk=","login":"tehnotronic","name":"Aivo Koger","url":"https://github.com/tehnotronic","avatarUrl":"https://avatars.githubusercontent.com/u/6266189?s=80&v=4","followers":15,"publicRepos":3,"location":"Tallinn, Estonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":807,"id":"MDQ6VXNlcjIxMTc3NDgw","login":"voidedmain","name":"voidedmain","url":"https://github.com/voidedmain","avatarUrl":"https://avatars.githubusercontent.com/u/21177480?s=80&v=4","followers":15,"publicRepos":3,"location":"Estonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":808,"id":"MDQ6VXNlcjE5MDcwMDg=","login":"romansharin","name":"Roman Sharin","url":"https://github.com/romansharin","avatarUrl":"https://avatars.githubusercontent.com/u/1907008?s=80&v=4","followers":15,"publicRepos":1,"location":"Tallinn, Estonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":809,"id":"MDQ6VXNlcjMwNTk5Ng==","login":"alex-rudakov","name":"Alex Rudakov","url":"https://github.com/alex-rudakov","avatarUrl":"https://avatars.githubusercontent.com/u/305996?s=80&v=4","followers":15,"location":"Tallinn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
+  {"rank":809,"id":"MDQ6VXNlcjMwNTk5Ng==","login":"alex-rudakov","name":"Alex Rudakov","url":"https://github.com/alex-rudakov","avatarUrl":"https://avatars.githubusercontent.com/u/305996?s=80&v=4","followers":15,"location":"Tallinn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":810,"id":"MDQ6VXNlcjgyOTI3Mw==","login":"integry","name":"Rinalds Uzkalns","url":"https://github.com/integry","avatarUrl":"https://avatars.githubusercontent.com/u/829273?s=80&v=4","followers":14,"publicRepos":184,"location":"Tallinn, Estonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":811,"id":"MDQ6VXNlcjIxMTQxNjA3","login":"AndresNamm","name":"Andres Namm","url":"https://github.com/AndresNamm","avatarUrl":"https://avatars.githubusercontent.com/u/21141607?s=80&v=4","followers":14,"publicRepos":110,"location":"Estonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":812,"id":"MDQ6VXNlcjIwMTg2","login":"krisrang","name":"Kristjan Rang","url":"https://github.com/krisrang","avatarUrl":"https://avatars.githubusercontent.com/u/20186?s=80&v=4","followers":14,"publicRepos":53,"location":"Estonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjgyMDAx","login":"aarne","name":"Aarne Laur","url":"https://github.com/aarne","avatarUrl":"https://avatars.githubusercontent.com/u/82001?s=80&v=4","followers":11,"publicRepos":43,"location":"Estonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":1000,"id":"MDQ6VXNlcjQ3ODUwOQ==","login":"webervin","name":"Ervin Weber","url":"https://github.com/webervin","avatarUrl":"https://avatars.githubusercontent.com/u/478509?s=80&v=4","followers":11,"publicRepos":37,"location":"Estonia, Tallinn","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "33eb2742f623d7f4",
-"updatedAt": "2026-12-30T22:34:44.498Z",
+"contentHash": "d021418399601f44",
+"updatedAt": "2026-12-30T23:11:39.471Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T22:34:44.498Z"
+"generatedAt": "2026-12-30T23:11:39.471Z"
 }

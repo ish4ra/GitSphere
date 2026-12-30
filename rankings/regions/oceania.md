@@ -23,11 +23,11 @@
 
 | # | Repository | ★ Stars | Language | Country |
 | --: | :-- | --: | :-- | :-- |
-| 🥇 | <img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazygit"><b>jesseduffield/lazygit</b></a> | <b>84,815</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 🥈 | <img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazydocker"><b>jesseduffield/lazydocker</b></a> | <b>53,683</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 🥉 | <img src="https://github.com/Donchitos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Donchitos/Claude-Code-Game-Studios"><b>Donchitos/Claude-Code-Game-Studios</b></a> | <b>45,056</b> | Shell | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 4 | <img src="https://github.com/portainer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portainer/portainer"><b>portainer/portainer</b></a> | <b>39,077</b> | TypeScript | 🇳🇿 <a href="../new-zealand.md">New Zealand</a> |
-| 5 | <img src="https://github.com/webadderallorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webadderallorg/Recordly"><b>webadderallorg/Recordly</b></a> | <b>39,029</b> | TypeScript | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 🥇 | <img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazygit"><b>jesseduffield/lazygit</b></a> | <b>84,865</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 🥈 | <img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazydocker"><b>jesseduffield/lazydocker</b></a> | <b>53,686</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 🥉 | <img src="https://github.com/Donchitos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Donchitos/Claude-Code-Game-Studios"><b>Donchitos/Claude-Code-Game-Studios</b></a> | <b>45,200</b> | Shell | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 4 | <img src="https://github.com/portainer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portainer/portainer"><b>portainer/portainer</b></a> | <b>39,083</b> | TypeScript | 🇳🇿 <a href="../new-zealand.md">New Zealand</a> |
+| 5 | <img src="https://github.com/webadderallorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webadderallorg/Recordly"><b>webadderallorg/Recordly</b></a> | <b>39,067</b> | TypeScript | 🇦🇺 <a href="../australia.md">Australia</a> |
 | 6 | <img src="https://github.com/wailsapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wailsapp/wails"><b>wailsapp/wails</b></a> | <b>37,465</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
 | 7 | <img src="https://github.com/BVLC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BVLC/caffe"><b>BVLC/caffe</b></a> | <b>34,536</b> | C++ | 🇦🇺 <a href="../australia.md">Australia</a> |
 | 8 | <img src="https://github.com/lemomo-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lemomo-ai/lemo-opuscar"><b>lemomo-ai/lemo-opuscar</b></a> | <b>34,439</b> | JavaScript | 🇦🇺 <a href="../australia.md">Australia</a> |

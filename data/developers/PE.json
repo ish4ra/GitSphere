@@ -5,7 +5,7 @@
 "country": {"code":"PE","name":"Peru","slug":"peru"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":10,"candidates":2498,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":118,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":10,"candidates":2496,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":118,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE4MTA2MzU5","login":"DanielArturoAlejoAlvarez","name":"Daniel Arturo Alejo Álvarez","url":"https://github.com/DanielArturoAlejoAlvarez","avatarUrl":"https://avatars.githubusercontent.com/u/18106359?s=80&v=4","followers":2759,"publicRepos":97,"location":"Perú","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjEzMTIwMTg=","login":"sergiodxa","name":"Sergio Xalambrí","url":"https://github.com/sergiodxa","avatarUrl":"https://avatars.githubusercontent.com/u/1312018?s=80&v=4","followers":2199,"publicRepos":156,"location":"Lima, Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -214,7 +214,7 @@
   {"rank":205,"id":"MDQ6VXNlcjkwMzg3Mzc=","login":"gcquirozguzman","name":"Gian Carlo Quiroz Guzman","url":"https://github.com/gcquirozguzman","avatarUrl":"https://avatars.githubusercontent.com/u/9038737?s=80&v=4","followers":68,"publicRepos":29,"location":"Peru","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":206,"id":"MDQ6VXNlcjE0NTk0ODY=","login":"eLRuLL","name":"Raul Gallegos","url":"https://github.com/eLRuLL","avatarUrl":"https://avatars.githubusercontent.com/u/1459486?s=80&v=4","followers":67,"publicRepos":77,"location":"Arequipa, Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":207,"id":"MDQ6VXNlcjQ1NzM4ODUz","login":"yusshu","name":"Andre Roldan","url":"https://github.com/yusshu","avatarUrl":"https://avatars.githubusercontent.com/u/45738853?s=80&v=4","followers":67,"publicRepos":24,"location":"Peru","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
-  {"rank":208,"id":"U_kgDOBeMtqg","login":"purpesec","name":"purpe","url":"https://github.com/purpesec","avatarUrl":"https://avatars.githubusercontent.com/u/98774442?s=80&v=4","followers":67,"location":"Lima-Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
+  {"rank":208,"id":"U_kgDOBeMtqg","login":"purpesec","name":"purpe","url":"https://github.com/purpesec","avatarUrl":"https://avatars.githubusercontent.com/u/98774442?s=80&v=4","followers":67,"location":"Lima-Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":209,"id":"MDQ6VXNlcjI4MjM1NDU3","login":"pablodz","name":"Pablo","url":"https://github.com/pablodz","avatarUrl":"https://avatars.githubusercontent.com/u/28235457?s=80&v=4","followers":66,"publicRepos":175,"location":"Peru","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":210,"id":"MDQ6VXNlcjg0OTQ3NDUw","login":"bralegz","name":"Bryan Alegria","url":"https://github.com/bralegz","avatarUrl":"https://avatars.githubusercontent.com/u/84947450?s=80&v=4","followers":66,"publicRepos":27,"location":"Peru","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":211,"id":"MDQ6VXNlcjc0MDM0MzQ=","login":"JossMP","name":"Josue Mazco Puma","url":"https://github.com/JossMP","avatarUrl":"https://avatars.githubusercontent.com/u/7403434?s=80&v=4","followers":66,"location":"Perú","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjY4OTI5OQ==","login":"kryjex","name":"Julio Paredes","url":"https://github.com/kryjex","avatarUrl":"https://avatars.githubusercontent.com/u/689299?s=80&v=4","followers":10,"publicRepos":28,"location":"Lima, Peru","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"U_kgDOBXj-KA","login":"luceroobispo","name":"Lucero Obispo","url":"https://github.com/luceroobispo","avatarUrl":"https://avatars.githubusercontent.com/u/91815464?s=80&v=4","followers":10,"publicRepos":28,"location":"Peru","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "3365b4beee986638",
-"updatedAt": "2026-12-30T22:34:44.498Z",
+"contentHash": "0916f11d11369778",
+"updatedAt": "2026-12-30T23:11:39.471Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T22:34:44.498Z"
+"generatedAt": "2026-12-30T23:11:39.471Z"
 }

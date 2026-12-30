@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/AfricanboyKiima"><img src="https://avatars.githubusercontent.com/u/67546749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AfricanboyKiima"><b>Africanboy Kiima</b></a><br><sub>&#64;AfricanboyKiima</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">3</td>
 <td><sub>Kinshasa/DRC</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,731 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,730 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

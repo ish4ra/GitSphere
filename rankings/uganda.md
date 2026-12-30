@@ -360,23 +360,23 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/sparkplug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sparkplug/momoapi-python"><b>sparkplug/momoapi-python</b></a><br><sub>MTN MoMo API Client Library for Python</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">57</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><img src="https://github.com/sumaiyanalukwago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sumaiyanalukwago/Tech-Events-in-Uganda"><b>sumaiyanalukwago/Tech-Events-in-Uganda</b></a><br><sub>This repository is a community-driven directory of upcoming conferences, meetups, hackathons, and workshops across the…</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">50</td>
+<td><img src="https://github.com/sparkplug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sparkplug/momoapi-python"><b>sparkplug/momoapi-python</b></a><br><sub>MTN MoMo API Client Library for Python</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">57</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">51</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/scikit-misc"><b>has2k1/scikit-misc</b></a><br><sub>Miscellaneous tools for data analysis and scientific computing</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">11</td>
+<td align="right">13</td>
 <td>Fortran</td>
 </tr>
 <tr>

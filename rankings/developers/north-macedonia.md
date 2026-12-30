@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 985</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,45 +535,45 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/vetonshabani0"><img src="https://avatars.githubusercontent.com/u/68129513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vetonshabani0"><b>Veton Shabani</b></a><br><sub>&#64;vetonshabani0</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">7</td>
-<td><sub>Skopje</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/ivokostovski"><img src="https://avatars.githubusercontent.com/u/33513659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivokostovski"><b>Ivo Kostovski</b></a><br><sub>&#64;ivokostovski</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">2</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/gerazov"><img src="https://avatars.githubusercontent.com/u/15214418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerazov"><b>Branislav Gerazov</b></a><br><sub>&#64;gerazov</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">61</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/FlamurL"><img src="https://avatars.githubusercontent.com/u/75123450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FlamurL"><b>Flamur Limani</b></a><br><sub>&#64;FlamurL</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">19</td>
 <td><sub>Kumanovo, North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/glisha"><img src="https://avatars.githubusercontent.com/u/47188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glisha"><b>Georgi Stanojevski</b></a><br><sub>&#64;glisha</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">19</td>
 <td><sub>Skopje</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/kondinskis"><img src="https://avatars.githubusercontent.com/u/7606608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kondinskis"><b>Stefan Kondinski</b></a><br><sub>&#64;kondinskis</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">8</td>
 <td><sub>Bitola, Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/vetonshabani0"><img src="https://avatars.githubusercontent.com/u/68129513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vetonshabani0"><b>Veton Shabani</b></a><br><sub>&#64;vetonshabani0</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">7</td>
+<td><sub>Skopje</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Skopje | 577 | ████████ | #8 <a href="https://github.com/Shekswess">&#64;Shekswess</a> |
 | Bitola | 47 | ▋ | #2 <a href="https://github.com/ZoranPandovski">&#64;ZoranPandovski</a> |
-| Kumanovo | 13 | ▏ | #77 <a href="https://github.com/FlamurL">&#64;FlamurL</a> |
+| Kumanovo | 13 | ▏ | #76 <a href="https://github.com/FlamurL">&#64;FlamurL</a> |
 | Tetovo | 11 | ▏ | #200 <a href="https://github.com/DardanIseni">&#64;DardanIseni</a> |
 | Struga | 10 | ▏ | #18 <a href="https://github.com/eritislami">&#64;eritislami</a> |
 | Ohrid | 9 | ▏ | #101 <a href="https://github.com/Petkoski">&#64;Petkoski</a> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,151 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 133 of 142 in round 1.
+- Organizations are excluded. 2,146 attributed developers are tracked; the cutoff is 3 followers.
+- **Location discovery:** term 136 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/vinta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinta/awesome-python"><b>vinta/awesome-python</b></a><br><sub>The definitive list that answers &quot;I want to do X in Python, which tool should I use?&quot;</sub></td>
-<td align="right"><b>343,418</b></td>
-<td align="right">29,285</td>
+<td align="right"><b>343,651</b></td>
+<td align="right">29,286</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/topjohnwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/topjohnwu/Magisk"><b>topjohnwu/Magisk</b></a><br><sub>The Magic Mask for Android</sub></td>
-<td align="right"><b>65,217</b></td>
-<td align="right">20,036</td>
+<td align="right"><b>65,242</b></td>
+<td align="right">20,051</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 16 | ████████ | 415k | #1 <a href="https://github.com/vinta/awesome-python">vinta/awesome-python</a> |
+| Python | 16 | ████████ | 416k | #1 <a href="https://github.com/vinta/awesome-python">vinta/awesome-python</a> |
 | JavaScript | 15 | ███████▌ | 64k | #11 <a href="https://github.com/jhen0409/react-native-debugger">jhen0409/react-native-debugger</a> |
 | No language detected | 13 | ██████▌ | 70k | #5 <a href="https://github.com/chentsulin/awesome-graphql">chentsulin/awesome-graphql</a> |
 | TypeScript | 11 | █████▌ | 45k | #7 <a href="https://github.com/ikatyang/emoji-cheat-sheet">ikatyang/emoji-cheat-sheet</a> |

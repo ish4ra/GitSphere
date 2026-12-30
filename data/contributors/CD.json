@@ -5,7 +5,7 @@
 "country": {"code":"CD","name":"DR Congo","slug":"dr-congo"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":1731,"measuredAccounts":1529,"measurementBacklog":202,"window":{"from":"2025-12-18T06:00:00Z","to":"2026-12-18T06:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":112,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":1730,"measuredAccounts":1536,"measurementBacklog":194,"window":{"from":"2025-12-18T06:00:00Z","to":"2026-12-18T06:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":112,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOB_nPWw","login":"Theodorebinda","name":"Theodore SAMBA","url":"https://github.com/Theodorebinda","avatarUrl":"https://avatars.githubusercontent.com/u/133812059?s=80&v=4","followers":27,"publicRepos":37,"location":"kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25","contributions":{"public":3257,"commits":3199,"pullRequests":49,"reviews":2,"issues":0,"repositories":7,"windowFrom":"2025-12-18T06:00:00Z","windowTo":"2026-12-18T06:00:00Z","measuredOn":"2026-12-18"}},
   {"rank":2,"id":"U_kgDOBcCEmg","login":"Dr-Lab1","name":"Jonathan Kukwabantu Bahati","url":"https://github.com/Dr-Lab1","avatarUrl":"https://avatars.githubusercontent.com/u/96502938?s=80&v=4","followers":13,"publicRepos":42,"location":"Kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25","contributions":{"public":2841,"commits":2835,"pullRequests":0,"reviews":0,"issues":0,"repositories":6,"windowFrom":"2025-12-18T12:00:00Z","windowTo":"2026-12-18T12:00:00Z","measuredOn":"2026-12-18"}},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOD2tNog","login":"lucaskasereka","name":"Lucas Kasereka","url":"https://github.com/lucaskasereka","avatarUrl":"https://avatars.githubusercontent.com/u/258690466?s=80&v=4","followers":0,"publicRepos":2,"location":"BUNIA, Province de l'Ituri","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29","contributions":{"public":4,"commits":1,"pullRequests":0,"reviews":0,"issues":0,"repositories":2,"windowFrom":"2025-12-29T02:00:00Z","windowTo":"2026-12-29T02:00:00Z","measuredOn":"2026-12-29"}},
   {"rank":1000,"id":"U_kgDOEBZfog","login":"masikotijohn-design","name":"John Masikoti","url":"https://github.com/masikotijohn-design","avatarUrl":"https://avatars.githubusercontent.com/u/269901730?s=80&v=4","followers":0,"publicRepos":2,"location":"Kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29","contributions":{"public":4,"commits":1,"pullRequests":0,"reviews":0,"issues":0,"repositories":2,"windowFrom":"2025-12-29T09:00:00Z","windowTo":"2026-12-29T09:00:00Z","measuredOn":"2026-12-29"}}
 ],
-"contentHash": "8ed02beaeddb580c",
-"updatedAt": "2026-12-30T22:34:44.498Z",
+"contentHash": "5103c779ecc59ee4",
+"updatedAt": "2026-12-30T23:11:39.471Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-30T22:34:44.498Z"
+"generatedAt": "2026-12-30T23:11:39.471Z"
 }

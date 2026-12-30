@@ -25,43 +25,43 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/JuliusBrussee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuliusBrussee/caveman"><b>JuliusBrussee/caveman</b></a><br><sub>why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output…</sub></td>
-<td align="right"><b>129,446</b></td>
-<td align="right">7,583</td>
+<td align="right"><b>129,607</b></td>
+<td align="right">7,604</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/nvbn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvbn/thefuck"><b>nvbn/thefuck</b></a><br><sub>Magnificent app which corrects your previous console command.</sub></td>
-<td align="right"><b>98,382</b></td>
-<td align="right">3,990</td>
+<td align="right"><b>98,379</b></td>
+<td align="right">3,989</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Raphire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raphire/Win11Debloat"><b>Raphire/Win11Debloat</b></a><br><sub>A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstal…</sub></td>
-<td align="right"><b>67,337</b></td>
-<td align="right">3,002</td>
+<td align="right"><b>67,642</b></td>
+<td align="right">3,015</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/kotlin"><b>JetBrains/kotlin</b></a><br><sub>The Kotlin Programming Language.</sub></td>
-<td align="right"><b>53,708</b></td>
-<td align="right">6,538</td>
+<td align="right"><b>53,713</b></td>
+<td align="right">6,536</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/juanfont.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanfont/headscale"><b>juanfont/headscale</b></a><br><sub>An open source, self-hosted implementation of the Tailscale control server</sub></td>
-<td align="right"><b>47,527</b></td>
-<td align="right">2,705</td>
+<td align="right"><b>47,578</b></td>
+<td align="right">2,704</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/duckdb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duckdb/duckdb"><b>duckdb/duckdb</b></a><br><sub>DuckDB is a high-performance analytical database system</sub></td>
-<td align="right"><b>44,622</b></td>
-<td align="right">4,454</td>
+<td align="right"><b>44,671</b></td>
+<td align="right">4,455</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -74,22 +74,22 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/soxoj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soxoj/maigret"><b>soxoj/maigret</b></a><br><sub>🕵️♂️ Collect a dossier on a person by username from 6K websites</sub></td>
-<td align="right"><b>42,364</b></td>
-<td align="right">3,531</td>
+<td align="right"><b>42,530</b></td>
+<td align="right">3,546</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/can1357.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/can1357/oh-my-pi"><b>can1357/oh-my-pi</b></a><br><sub>⌥ Coding agent with the IDE wired in. Built by Stencil Labs.</sub></td>
-<td align="right"><b>42,207</b></td>
-<td align="right">5,106</td>
+<td align="right"><b>42,258</b></td>
+<td align="right">5,120</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/pola-rs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pola-rs/polars"><b>pola-rs/polars</b></a><br><sub>Extremely fast Query Engine for DataFrames, written in Rust</sub></td>
-<td align="right"><b>40,947</b></td>
-<td align="right">3,366</td>
+<td align="right"><b>40,949</b></td>
+<td align="right">3,368</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -746,7 +746,7 @@
 | Swift | 2 | ▊ | 34k | #17 <a href="https://github.com/nikitabobko/AeroSpace">nikitabobko/AeroSpace</a> |
 | C | 2 | ▊ | 30k | #15 <a href="https://github.com/arendst/Tasmota">arendst/Tasmota</a> |
 | C# | 2 | ▊ | 23k | #26 <a href="https://github.com/seerge/g-helper">seerge/g-helper</a> |
-| PowerShell | 1 | ▍ | 67k | #3 <a href="https://github.com/Raphire/Win11Debloat">Raphire/Win11Debloat</a> |
+| PowerShell | 1 | ▍ | 68k | #3 <a href="https://github.com/Raphire/Win11Debloat">Raphire/Win11Debloat</a> |
 | TeX | 1 | ▍ | 25k | #14 <a href="https://github.com/HarisIqbal88/PlotNeuralNet">HarisIqbal88/PlotNeuralNet</a> |
 | Visual Basic .NET | 1 | ▍ | 7.9k | #55 <a href="https://github.com/ChrisAnd1998/TaskbarX">ChrisAnd1998/TaskbarX</a> |
 | Objective-C | 1 | ▍ | 6.3k | #66 <a href="https://github.com/noodlewerk/NWPusher">noodlewerk/NWPusher</a> |
