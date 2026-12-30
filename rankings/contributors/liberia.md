@@ -1002,18 +1002,18 @@
 | 166 | [Jamel Acquah](https://github.com/acquahSon) <sub>&#64;acquahSon</sub> | **13** | 10 | 0 | 0 | 0 |
 | 167 | [Liberia AI](https://github.com/Sellpayliberia) <sub>&#64;Sellpayliberia</sub> | **13** | 8 | 0 | 4 | 0 |
 | 168 | [J. Morgan Jallah](https://github.com/morganjallah87) <sub>&#64;morganjallah87</sub> | **13** | 6 | 0 | 0 | 0 |
-| 169 | [Joey Bright](https://github.com/joeybright53) <sub>&#64;joeybright53</sub> | **13** | 4 | 6 | 0 | 0 |
-| 170 | [SharpPoint Corp](https://github.com/SharpPoint-Corp) <sub>&#64;SharpPoint-Corp</sub> | **12** | 11 | 0 | 0 | 0 |
-| 171 | [William T. Johnson Jr](https://github.com/Williamgithubit) <sub>&#64;Williamgithubit</sub> | **12** | 10 | 0 | 0 | 0 |
-| 172 | [Sylvester McDaniel Kollie](https://github.com/Sylvester995) <sub>&#64;Sylvester995</sub> | **12** | 10 | 0 | 0 | 0 |
-| 173 | [Jacob Palay Kpehe](https://github.com/JuicyCodes) <sub>&#64;JuicyCodes</sub> | **11** | 9 | 0 | 0 | 0 |
-| 174 | [Paul S. Gee Jr.](https://github.com/paulgee-network) <sub>&#64;paulgee-network</sub> | **11** | 8 | 0 | 0 | 0 |
-| 175 | [Mustapha B. Dukuly](https://github.com/sirrduke1996) <sub>&#64;sirrduke1996</sub> | **10** | 8 | 0 | 0 | 0 |
-| 176 | [Victor Kabaku Jarlwood Jr](https://github.com/vjarlwood) <sub>&#64;vjarlwood</sub> | **10** | 7 | 2 | 0 | 0 |
-| 177 | [Mr. Vetriselvan](https://github.com/vetri-bcu-edu-lr) <sub>&#64;vetri-bcu-edu-lr</sub> | **10** | 6 | 0 | 0 | 0 |
-| 178 | [Emery Olurin Gibson](https://github.com/eog0101) <sub>&#64;eog0101</sub> | **10** | 6 | 2 | 0 | 0 |
-| 179 | [Leolee S Gibson](https://github.com/leoleesgibson) <sub>&#64;leoleesgibson</sub> | **10** | 6 | 0 | 0 | 0 |
-| 180 | [Mitchell Kanneh](https://github.com/mitchellsbkanneh-web) <sub>&#64;mitchellsbkanneh-web</sub> | **10** | 6 | 0 | 0 | 0 |
+| 169 | [SharpPoint Corp](https://github.com/SharpPoint-Corp) <sub>&#64;SharpPoint-Corp</sub> | **12** | 11 | 0 | 0 | 0 |
+| 170 | [William T. Johnson Jr](https://github.com/Williamgithubit) <sub>&#64;Williamgithubit</sub> | **12** | 10 | 0 | 0 | 0 |
+| 171 | [Sylvester McDaniel Kollie](https://github.com/Sylvester995) <sub>&#64;Sylvester995</sub> | **12** | 10 | 0 | 0 | 0 |
+| 172 | [Jacob Palay Kpehe](https://github.com/JuicyCodes) <sub>&#64;JuicyCodes</sub> | **11** | 9 | 0 | 0 | 0 |
+| 173 | [Paul S. Gee Jr.](https://github.com/paulgee-network) <sub>&#64;paulgee-network</sub> | **11** | 8 | 0 | 0 | 0 |
+| 174 | [Mustapha B. Dukuly](https://github.com/sirrduke1996) <sub>&#64;sirrduke1996</sub> | **10** | 8 | 0 | 0 | 0 |
+| 175 | [Victor Kabaku Jarlwood Jr](https://github.com/vjarlwood) <sub>&#64;vjarlwood</sub> | **10** | 7 | 2 | 0 | 0 |
+| 176 | [Mr. Vetriselvan](https://github.com/vetri-bcu-edu-lr) <sub>&#64;vetri-bcu-edu-lr</sub> | **10** | 6 | 0 | 0 | 0 |
+| 177 | [Emery Olurin Gibson](https://github.com/eog0101) <sub>&#64;eog0101</sub> | **10** | 6 | 2 | 0 | 0 |
+| 178 | [Leolee S Gibson](https://github.com/leoleesgibson) <sub>&#64;leoleesgibson</sub> | **10** | 6 | 0 | 0 | 0 |
+| 179 | [Mitchell Kanneh](https://github.com/mitchellsbkanneh-web) <sub>&#64;mitchellsbkanneh-web</sub> | **10** | 6 | 0 | 0 | 0 |
+| 180 | [Joey Bright](https://github.com/joeybright53) <sub>&#64;joeybright53</sub> | **10** | 2 | 5 | 0 | 0 |
 | 181 | [Feature A.Cratee](https://github.com/CrateeTECH) <sub>&#64;CrateeTECH</sub> | **9** | 8 | 0 | 0 | 0 |
 | 182 | [Last Hope Foundation](https://github.com/lasthopefoundation2025-arch) <sub>&#64;lasthopefoundation2025-arch</sub> | **9** | 8 | 0 | 0 | 0 |
 | 183 | [MorrisNexGenAI](https://github.com/MorrisNexGenAI) <sub>&#64;MorrisNexGenAI</sub> | **9** | 6 | 0 | 0 | 0 |

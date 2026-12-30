@@ -855,10 +855,10 @@
 | 221 | [Christian Villegas](https://github.com/chrisvdev) <sub>&#64;chrisvdev</sub> | **192** | 31 | <sub>Argentina</sub> |
 | 222 | [David Toledo](https://github.com/DT1010) <sub>&#64;DT1010</sub> | **190** | 0 | <sub>Argentina</sub> |
 | 223 | [Javier Verón](https://github.com/JavierVeron) <sub>&#64;JavierVeron</sub> | **189** | 105 | <sub>Buenos Aires, Argentina</sub> |
-| 224 | [Ignacio Alvarez](https://github.com/nachoalvarez) <sub>&#64;nachoalvarez</sub> | **188** | 29 | <sub>Argentina</sub> |
-| 225 | [Ariel](https://github.com/VintaBytes) <sub>&#64;VintaBytes</sub> | **187** | 46 | <sub>Argentina</sub> |
-| 226 | [Emiliano Gioia](https://github.com/emilianog94) <sub>&#64;emilianog94</sub> | **187** | 12 | <sub>Buenos Aires, Argentina</sub> |
-| 227 | [Claudio Ledesma](https://github.com/ale687) <sub>&#64;ale687</sub> | **186** | 21 | <sub>buenos aires, Argentina</sub> |
+| 224 | [Claudio Ledesma](https://github.com/ale687) <sub>&#64;ale687</sub> | **189** | 21 | <sub>buenos aires, Argentina</sub> |
+| 225 | [Ignacio Alvarez](https://github.com/nachoalvarez) <sub>&#64;nachoalvarez</sub> | **188** | 29 | <sub>Argentina</sub> |
+| 226 | [Ariel](https://github.com/VintaBytes) <sub>&#64;VintaBytes</sub> | **187** | 46 | <sub>Argentina</sub> |
+| 227 | [Emiliano Gioia](https://github.com/emilianog94) <sub>&#64;emilianog94</sub> | **187** | 12 | <sub>Buenos Aires, Argentina</sub> |
 | 228 | [Lisa Bauer](https://github.com/Lisbauer) <sub>&#64;Lisbauer</sub> | **185** | 43 | <sub>CABA, Argentina</sub> |
 | 229 | [Gaspar](https://github.com/G4sp4rCS) <sub>&#64;G4sp4rCS</sub> | **184** | 128 | <sub>Ciudad Autónoma de Buenos Aires</sub> |
 | 230 | [Ramiro Morales](https://github.com/ramiro) <sub>&#64;ramiro</sub> | **183** | 115 | <sub>Argentina</sub> |
@@ -1002,7 +1002,7 @@
 | 360 | [José Escoli](https://github.com/joseescoli) <sub>&#64;joseescoli</sub> | **124** | 7 | <sub>Argentina</sub> |
 | 361 | [eze](https://github.com/EzequielMadrid) <sub>&#64;EzequielMadrid</sub> | **124** | 2 | <sub>ARG</sub> |
 | 362 | [phlinhng](https://github.com/phlinhng) <sub>&#64;phlinhng</sub> | **123** | 140 | <sub>Formosa</sub> |
-| 363 | [Agustin Kassis](https://github.com/agustinkassis) <sub>&#64;agustinkassis</sub> | **123** | 107 | <sub>Buenos Aires, Argentina</sub> |
+| 363 | [Agustin Kassis](https://github.com/agustinkassis) <sub>&#64;agustinkassis</sub> | **123** | 108 | <sub>Buenos Aires, Argentina</sub> |
 | 364 | [Dario Farzati](https://github.com/lufzle) <sub>&#64;lufzle</sub> | **123** | 81 | <sub>Argentina</sub> |
 | 365 | [mateoiba30](https://github.com/mateoiba30) <sub>&#64;mateoiba30</sub> | **123** | 22 | <sub>Argentina</sub> |
 | 366 | [Juan Torchia](https://github.com/JuanTorchia) <sub>&#64;JuanTorchia</sub> | **122** | 131 | <sub>Buenos Aires, Argentina</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

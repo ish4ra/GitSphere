@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Marker284.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marker284/yandex-station-extended"><b>Marker284/yandex-station-extended</b></a></td>
-<td align="right"><b>1,413</b></td>
+<td align="right"><b>1,420</b></td>
 <td align="right">189</td>
 <td>Shell</td>
 </tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 206 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 17 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

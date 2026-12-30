@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>590</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;92k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>590</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;94k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MO.json">JSON</a>
 
 </div>
 
@@ -35,21 +35,21 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sou350121"><b>KenSou</b></a><br><sub>&#64;sou350121 · 47 followers</sub></td>
-<td align="right"><b>6,592</b></td>
-<td align="right">6,536</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">25</td>
+<td><a href="https://github.com/RyanKung"><img src="https://avatars.githubusercontent.com/u/662346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanKung"><b>Elder Ryan</b></a><br><sub>&#64;RyanKung · 208 followers</sub></td>
+<td align="right"><b>8,360</b></td>
+<td align="right">6,204</td>
+<td align="right">1,579</td>
+<td align="right">55</td>
+<td align="right">495</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/RyanKung"><img src="https://avatars.githubusercontent.com/u/662346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanKung"><b>Elder Ryan</b></a><br><sub>&#64;RyanKung · 208 followers</sub></td>
-<td align="right"><b>6,365</b></td>
-<td align="right">4,425</td>
-<td align="right">1,424</td>
-<td align="right">54</td>
-<td align="right">437</td>
+<td><a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sou350121"><b>KenSou</b></a><br><sub>&#64;sou350121 · 47 followers</sub></td>
+<td align="right"><b>6,545</b></td>
+<td align="right">6,494</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -1450,7 +1450,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Elder Ryan](https://github.com/RyanKung) <sub>&#64;RyanKung</sub> | **1,424** | #3 |
+| 🥇 | [Elder Ryan](https://github.com/RyanKung) <sub>&#64;RyanKung</sub> | **1,579** | #2 |
 | 🥈 | [know-macao](https://github.com/k-macao) <sub>&#64;k-macao</sub> | **503** | #8 |
 | 🥉 | [Shu Fai Cheung](https://github.com/sfcheung) <sub>&#64;sfcheung</sub> | **451** | #7 |
 | 4 | [peterchang](https://github.com/wahengchang) <sub>&#64;wahengchang</sub> | **396** | #15 |
@@ -1468,7 +1468,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Elder Ryan](https://github.com/RyanKung) <sub>&#64;RyanKung</sub> | **54** | #3 |
+| 🥇 | [Elder Ryan](https://github.com/RyanKung) <sub>&#64;RyanKung</sub> | **55** | #2 |
 | 🥈 | [KaLok Sam](https://github.com/K4Lok) <sub>&#64;K4Lok</sub> | **15** | #59 |
 | 🥉 | [Lemon Lam](https://github.com/alemonmk) <sub>&#64;alemonmk</sub> | **10** | #32 |
 | 4 | [Bai Lujia](https://github.com/LumiaBlack51) <sub>&#64;LumiaBlack51</sub> | **7** | #22 |
@@ -1487,7 +1487,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Weng Long Pang](https://github.com/weng-pang) <sub>&#64;weng-pang</sub> | **528** | #28 |
-| 🥈 | [Elder Ryan](https://github.com/RyanKung) <sub>&#64;RyanKung</sub> | **437** | #3 |
+| 🥈 | [Elder Ryan](https://github.com/RyanKung) <sub>&#64;RyanKung</sub> | **495** | #2 |
 | 🥉 | [peterchang](https://github.com/wahengchang) <sub>&#64;wahengchang</sub> | **96** | #15 |
 | 4 | [Rookie, LIN](https://github.com/yyyyyyounger) <sub>&#64;yyyyyyounger</sub> | **95** | #11 |
 | 5 | [hheei](https://github.com/hheei) <sub>&#64;hheei</sub> | **59** | #9 |

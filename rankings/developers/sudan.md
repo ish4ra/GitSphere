@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/shoukreytom"><img src="https://avatars.githubusercontent.com/u/45360813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shoukreytom"><b>Shoukrey Tom</b></a><br><sub>&#64;shoukreytom</sub></td>
-<td align="right"><b>190</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">67</td>
 <td><sub>Sudan</sub></td>
 </tr>

@@ -89,10 +89,10 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/KevinBusuttil"><img src="https://avatars.githubusercontent.com/u/28646879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevinBusuttil"><b>Kevin Busuttil</b></a><br><sub>&#64;KevinBusuttil · 4 followers</sub></td>
-<td align="right"><b>3,307</b></td>
-<td align="right">2,006</td>
-<td align="right">954</td>
+<td><a href="https://github.com/KevinBusuttil"><img src="https://avatars.githubusercontent.com/u/28646879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevinBusuttil"><b>Kevin Busuttil</b></a><br><sub>&#64;KevinBusuttil · 3 followers</sub></td>
+<td align="right"><b>3,314</b></td>
+<td align="right">2,011</td>
+<td align="right">956</td>
 <td align="right">250</td>
 <td align="right">77</td>
 </tr>
@@ -1708,7 +1708,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Jonathan Vella](https://github.com/jonathan-vella) <sub>&#64;jonathan-vella</sub> | **1,435** | #3 |
-| 🥈 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **954** | #8 |
+| 🥈 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **956** | #8 |
 | 🥉 | [Sazid](https://github.com/ksazid) <sub>&#64;ksazid</sub> | **951** | #1 |
 | 4 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **875** | #7 |
 | 5 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **643** | #6 |
@@ -1760,7 +1760,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,480 of 1,541 discovered developers (61 awaiting measurement).
+- **Measured:** 1,480 of 1,537 discovered developers (57 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

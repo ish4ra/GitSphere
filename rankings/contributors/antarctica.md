@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/r-lyeh"><img src="https://avatars.githubusercontent.com/u/35402248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r-lyeh"><b>r-lyeh</b></a><br><sub>&#64;r-lyeh · 459 followers</sub></td>
+<td align="right"><b>525</b></td>
+<td align="right">498</td>
+<td align="right">8</td>
+<td align="right">2</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/DenzelPenzel"><img src="https://avatars.githubusercontent.com/u/15388928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DenzelPenzel"><b>DenzelPenzel</b></a><br><sub>&#64;DenzelPenzel · 174 followers</sub></td>
 <td align="right"><b>510</b></td>
 <td align="right">257</td>
@@ -232,22 +241,13 @@
 <td align="right">36</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/nicccce"><img src="https://avatars.githubusercontent.com/u/152240432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicccce"><b>Nick</b></a><br><sub>&#64;nicccce · 35 followers</sub></td>
 <td align="right"><b>498</b></td>
 <td align="right">485</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/PenguinDOOM"><img src="https://avatars.githubusercontent.com/u/50603637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PenguinDOOM"><b>Penguin</b></a><br><sub>&#64;PenguinDOOM · 3 followers</sub></td>
-<td align="right"><b>474</b></td>
-<td align="right">335</td>
-<td align="right">68</td>
-<td align="right">4</td>
-<td align="right">47</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -260,6 +260,15 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/PenguinDOOM"><img src="https://avatars.githubusercontent.com/u/50603637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PenguinDOOM"><b>Penguin</b></a><br><sub>&#64;PenguinDOOM · 3 followers</sub></td>
+<td align="right"><b>461</b></td>
+<td align="right">322</td>
+<td align="right">68</td>
+<td align="right">4</td>
+<td align="right">47</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/JAJM2006"><img src="https://avatars.githubusercontent.com/u/178592637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAJM2006"><b>Geordie Mac</b></a><br><sub>&#64;JAJM2006 · 0 followers</sub></td>
 <td align="right"><b>450</b></td>
 <td align="right">436</td>
@@ -268,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/senzifox"><img src="https://avatars.githubusercontent.com/u/144628442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senzifox"><b>сензи</b></a><br><sub>&#64;senzifox · 4 followers</sub></td>
 <td align="right"><b>440</b></td>
 <td align="right">432</td>
@@ -277,22 +286,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><a href="https://github.com/touero"><img src="https://avatars.githubusercontent.com/u/61647484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/touero"><b>Ensong Wei</b></a><br><sub>&#64;touero · 50 followers</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">375</td>
-<td align="right">24</td>
-<td align="right">2</td>
-<td align="right">5</td>
-</tr>
-<tr>
 <td align="right">30</td>
-<td><a href="https://github.com/r-lyeh"><img src="https://avatars.githubusercontent.com/u/35402248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r-lyeh"><b>r-lyeh</b></a><br><sub>&#64;r-lyeh · 459 followers</sub></td>
+<td><a href="https://github.com/touero"><img src="https://avatars.githubusercontent.com/u/61647484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/touero"><b>Ensong Wei</b></a><br><sub>&#64;touero · 50 followers</sub></td>
 <td align="right"><b>424</b></td>
-<td align="right">398</td>
-<td align="right">8</td>
-<td align="right">1</td>
-<td align="right">7</td>
+<td align="right">372</td>
+<td align="right">23</td>
+<td align="right">2</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1372,7 +1372,7 @@
 | 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **233** | #6 |
 | 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **172** | #11 |
 | 8 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **132** | #17 |
-| 9 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **127** | #23 |
+| 9 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **127** | #24 |
 | 10 | [Ethan Campomanes](https://github.com/Ennius5) <sub>&#64;Ennius5</sub> | **114** | #19 |
 
 </details>
@@ -1385,7 +1385,7 @@
 | 🥇 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **172** | #6 |
 | 🥈 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **120** | #1 |
 | 🥉 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **90** | #8 |
-| 4 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **82** | #23 |
+| 4 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **82** | #24 |
 | 5 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **44** | #17 |
 | 6 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **20** | #9 |
 | 7 | [Washi](https://github.com/Washi1337) <sub>&#64;Washi1337</sub> | **18** | #53 |
@@ -1408,7 +1408,7 @@
 | 6 | [Joel Cato](https://github.com/joelcato) <sub>&#64;joelcato</sub> | **62** | #84 |
 | 7 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **52** | #60 |
 | 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **48** | #63 |
-| 9 | [Penguin](https://github.com/PenguinDOOM) <sub>&#64;PenguinDOOM</sub> | **47** | #25 |
+| 9 | [Penguin](https://github.com/PenguinDOOM) <sub>&#64;PenguinDOOM</sub> | **47** | #27 |
 | 10 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **37** | #1 |
 
 </details>

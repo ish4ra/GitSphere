@@ -803,13 +803,13 @@
 | 169 | [Gilles Heinesch](https://github.com/gillesheinesch) <sub>&#64;gillesheinesch</sub> | **35** | 37 | <sub>Luxembourg</sub> |
 | 170 | [Assaad Moawad](https://github.com/assaad) <sub>&#64;assaad</sub> | **35** | 24 | <sub>Luxembourg</sub> |
 | 171 | [Joern Kottmann](https://github.com/kottmann) <sub>&#64;kottmann</sub> | **35** | 21 | <sub>Luxembourg</sub> |
-| 172 | [Mykola Orliuk](https://github.com/ony) <sub>&#64;ony</sub> | **34** | 65 | <sub>Luxembourg</sub> |
-| 173 | [Jordan Samhi](https://github.com/JordanSamhi) <sub>&#64;JordanSamhi</sub> | **34** | 57 | <sub>Luxembourg</sub> |
-| 174 | [Arnaud Christ](https://github.com/Onra) <sub>&#64;Onra</sub> | **34** | 57 | <sub>Luxembourg</sub> |
-| 175 | [Michaël Karpe](https://github.com/MichaelKarpe) <sub>&#64;MichaelKarpe</sub> | **34** | 26 | <sub>Luxembourg, Luxembourg</sub> |
-| 176 | [Grima04](https://github.com/Grima04) <sub>&#64;Grima04</sub> | **34** | 18 | <sub>Luxembourg</sub> |
-| 177 | [João Rodrigues](https://github.com/ghjoaorodrigues) <sub>&#64;ghjoaorodrigues</sub> | **34** | 12 | <sub>Luxembourg</sub> |
-| 178 | [Daniel Schömer](https://github.com/quatauta) <sub>&#64;quatauta</sub> | **34** | 12 | <sub>Luxembourg, LU</sub> |
+| 172 | [Daniel Schömer](https://github.com/quatauta) <sub>&#64;quatauta</sub> | **35** | 12 | <sub>Luxembourg, LU</sub> |
+| 173 | [Mykola Orliuk](https://github.com/ony) <sub>&#64;ony</sub> | **34** | 65 | <sub>Luxembourg</sub> |
+| 174 | [Jordan Samhi](https://github.com/JordanSamhi) <sub>&#64;JordanSamhi</sub> | **34** | 57 | <sub>Luxembourg</sub> |
+| 175 | [Arnaud Christ](https://github.com/Onra) <sub>&#64;Onra</sub> | **34** | 57 | <sub>Luxembourg</sub> |
+| 176 | [Michaël Karpe](https://github.com/MichaelKarpe) <sub>&#64;MichaelKarpe</sub> | **34** | 26 | <sub>Luxembourg, Luxembourg</sub> |
+| 177 | [Grima04](https://github.com/Grima04) <sub>&#64;Grima04</sub> | **34** | 18 | <sub>Luxembourg</sub> |
+| 178 | [João Rodrigues](https://github.com/ghjoaorodrigues) <sub>&#64;ghjoaorodrigues</sub> | **34** | 12 | <sub>Luxembourg</sub> |
 | 179 | [Anouar ADLANI](https://github.com/aadlani) <sub>&#64;aadlani</sub> | **34** | 10 | <sub>Luxembourg</sub> |
 | 180 | [Lorenzo Mainetti](https://github.com/LorenzoMainetti) <sub>&#64;LorenzoMainetti</sub> | **34** | 9 | <sub>Luxembourg</sub> |
 | 181 | [Vitalii Velikodnyi](https://github.com/vvelikodny) <sub>&#64;vvelikodny</sub> | **33** | 42 | <sub>Luxembourg</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,701 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,698 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** round completed 30 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

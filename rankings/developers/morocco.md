@@ -785,23 +785,23 @@
 | 151 | [Mohamed Ouyizme](https://github.com/mohouyizme) <sub>&#64;mohouyizme</sub> | **193** | 33 | <sub>Morocco</sub> |
 | 152 | [Ali slimani](https://github.com/aliElSlimani) <sub>&#64;aliElSlimani</sub> | **192** | 44 | <sub>morocco</sub> |
 | 153 | [OMAR BOUYKOURNE](https://github.com/ombhd) <sub>&#64;ombhd</sub> | **192** | 27 | <sub>Casablanca, Morocco</sub> |
-| 154 | [Youssef Bouzit](https://github.com/YOUSSEF-BT) <sub>&#64;YOUSSEF-BT</sub> | **190** | 31 | <sub>Rabat, Morocco</sub> |
-| 155 | [Aziz Daaif](https://github.com/a-daaif) <sub>&#64;a-daaif</sub> | **190** | 28 | <sub>Casablanca</sub> |
-| 156 | [Manal0127](https://github.com/Manal0127) <sub>&#64;Manal0127</sub> | **190** | 11 | <sub>Morocco</sub> |
-| 157 | [SAID MOTYA](https://github.com/saidmotya) <sub>&#64;saidmotya</sub> | **190** | 11 | <sub>Morocco</sub> |
+| 154 | [Youssef Bouzit](https://github.com/YOUSSEF-BT) <sub>&#64;YOUSSEF-BT</sub> | **191** | 31 | <sub>Rabat, Morocco</sub> |
+| 155 | [SAID MOTYA](https://github.com/saidmotya) <sub>&#64;saidmotya</sub> | **191** | 11 | <sub>Morocco</sub> |
+| 156 | [Aziz Daaif](https://github.com/a-daaif) <sub>&#64;a-daaif</sub> | **190** | 28 | <sub>Casablanca</sub> |
+| 157 | [Manal0127](https://github.com/Manal0127) <sub>&#64;Manal0127</sub> | **190** | 11 | <sub>Morocco</sub> |
 | 158 | [Elisa Jasinska](https://github.com/fooelisa) <sub>&#64;fooelisa</sub> | **188** | 52 | <sub>Ocean</sub> |
-| 159 | [SAIF003](https://github.com/saifeddineelhanoune) <sub>&#64;saifeddineelhanoune</sub> | **184** | 37 | <sub>CASABLANCA, MA</sub> |
+| 159 | [SAIF003](https://github.com/saifeddineelhanoune) <sub>&#64;saifeddineelhanoune</sub> | **185** | 37 | <sub>CASABLANCA, MA</sub> |
 | 160 | [AHMED HOUSSAM BOUZINE](https://github.com/AhmedHoussamBouzine) <sub>&#64;AhmedHoussamBouzine</sub> | **184** | 32 | <sub>Morocco</sub> |
 | 161 | [Amilemia](https://github.com/amilemia) <sub>&#64;amilemia</sub> | **184** | 27 | <sub>Kenitra</sub> |
 | 162 | [Soufian](https://github.com/soufianboukir) <sub>&#64;soufianboukir</sub> | **184** | 16 | <sub>Tiznit, Morocco</sub> |
 | 163 | [Mustapha Ben Daoud Barki](https://github.com/barkinet) <sub>&#64;barkinet</sub> | **183** | 1,266 | <sub>Morocco</sub> |
-| 164 | [Yassine Janane](https://github.com/yassine-20042004) <sub>&#64;yassine-20042004</sub> | **183** | 45 | <sub>Morocco</sub> |
+| 164 | [Yassine Janane](https://github.com/yassine-20042004) <sub>&#64;yassine-20042004</sub> | **183** | 46 | <sub>Morocco</sub> |
 | 165 | [Sami Alaoui](https://github.com/thedroidgeek) <sub>&#64;thedroidgeek</sub> | **183** | 15 | <sub>Morocco</sub> |
 | 166 | [Hadar Asmaa](https://github.com/H-Asmaa) <sub>&#64;H-Asmaa</sub> | **182** | 31 | <sub>Morocco</sub> |
 | 167 | [MTRX](https://github.com/whoismtrx) <sub>&#64;whoismtrx</sub> | **182** | 20 | <sub>Sale, Morocco</sub> |
 | 168 | [Akram Ibnelyazyd](https://github.com/Akrambl01) <sub>&#64;Akrambl01</sub> | **180** | 13 | <sub>Casablanca</sub> |
 | 169 | [EL AYADI Mohamed](https://github.com/incepter) <sub>&#64;incepter</sub> | **179** | 57 | <sub>Morocco</sub> |
-| 170 | [FETHI Abderrahmane](https://github.com/A-fethi) <sub>&#64;A-fethi</sub> | **177** | 72 | <sub>Morocco</sub> |
+| 170 | [FETHI Abderrahmane](https://github.com/A-fethi) <sub>&#64;A-fethi</sub> | **178** | 72 | <sub>Morocco</sub> |
 | 171 | [Ayoub](https://github.com/ayoub0x1) <sub>&#64;ayoub0x1</sub> | **177** | 39 | <sub>Morocco</sub> |
 | 172 | [ZAKARIA](https://github.com/ZAk-27) <sub>&#64;ZAk-27</sub> | **177** | 21 | <sub>Morocco</sub> |
 | 173 | [Benimaru](https://github.com/mashateayoub) <sub>&#64;mashateayoub</sub> | **176** | 59 | <sub>Casablanca</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,440 attributed developers are tracked; the cutoff is 40 followers.
+- Organizations are excluded. 2,436 attributed developers are tracked; the cutoff is 40 followers.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

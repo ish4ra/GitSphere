@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Mathew Jones](https://github.com/mathew-jones-za) <sub>&#64;mathew-jones-za</sub> | **188** | 6 | <sub>South Africa</sub> |
+| 101 | [Mathew Jones](https://github.com/mathew-jones-za) <sub>&#64;mathew-jones-za</sub> | **189** | 6 | <sub>South Africa</sub> |
 | 102 | [Mark Whitfeld](https://github.com/markwhitfeld) <sub>&#64;markwhitfeld</sub> | **185** | 37 | <sub>Durban, South Africa</sub> |
 | 103 | [Hardy Lutula](https://github.com/dylut2000) <sub>&#64;dylut2000</sub> | **182** | 78 | <sub>johannesburg</sub> |
 | 104 | [Sakhile L. Ndlazi](https://github.com/sakhileln) <sub>&#64;sakhileln</sub> | **182** | 51 | <sub>South Africa</sub> |
@@ -749,8 +749,8 @@
 | 115 | [Razor12911](https://github.com/Razor12911) <sub>&#64;Razor12911</sub> | **165** | 5 | <sub>South Africa</sub> |
 | 116 | [Jessel Sookha](https://github.com/jesselsookha) <sub>&#64;jesselsookha</sub> | **162** | 92 | <sub>Johannesburg</sub> |
 | 117 | [NjabuloT.dev](https://github.com/PyBack-end) <sub>&#64;PyBack-end</sub> | **162** | 26 | <sub>South Africa</sub> |
-| 118 | [Nametsego&#39;](https://github.com/nametsego) <sub>&#64;nametsego</sub> | **158** | 100 | <sub>South Africa</sub> |
-| 119 | [Taliesin Beynon](https://github.com/taliesinb) <sub>&#64;taliesinb</sub> | **158** | 61 | <sub>Cape Town</sub> |
+| 118 | [Taliesin Beynon](https://github.com/taliesinb) <sub>&#64;taliesinb</sub> | **160** | 61 | <sub>Cape Town</sub> |
+| 119 | [Nametsego&#39;](https://github.com/nametsego) <sub>&#64;nametsego</sub> | **158** | 100 | <sub>South Africa</sub> |
 | 120 | [Greg Zaal](https://github.com/gregzaal) <sub>&#64;gregzaal</sub> | **157** | 22 | <sub>South Africa</sub> |
 | 121 | [Jacques Marneweck](https://github.com/jacques) <sub>&#64;jacques</sub> | **156** | 424 | <sub>Cape Town, South Africa</sub> |
 | 122 | [Papi](https://github.com/itsayopapi) <sub>&#64;itsayopapi</sub> | **155** | 84 | <sub>Pretoria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

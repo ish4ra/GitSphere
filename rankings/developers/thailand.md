@@ -756,13 +756,13 @@
 | 122 | [Jittagorn Pitakmetagoon](https://github.com/jittagornp) <sub>&#64;jittagornp</sub> | **189** | 117 | <sub>bangkok thailand</sub> |
 | 123 | [Thada Wangthammang](https://github.com/mildronize) <sub>&#64;mildronize</sub> | **187** | 278 | <sub>Hatyai, Songkhla, Thailand</sub> |
 | 124 | [Anuchit Prasertsang](https://github.com/AnuchitO) <sub>&#64;AnuchitO</sub> | **186** | 552 | <sub>Kalasin, Thailand</sub> |
-| 125 | [Kai jiang](https://github.com/jiangqizheng) <sub>&#64;jiangqizheng</sub> | **186** | 395 | <sub>Bangkok</sub> |
-| 126 | [Artem Zubkov](https://github.com/artzub) <sub>&#64;artzub</sub> | **185** | 99 | <sub>Koh Samui, Thailand</sub> |
-| 127 | [Thammarat Thamma](https://github.com/thammarat-ai) <sub>&#64;thammarat-ai</sub> | **185** | 91 | <sub>Phayao, Thailand</sub> |
-| 128 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **184** | 225 | <sub>Chiang Mai, Thailand</sub> |
+| 125 | [Kai jiang](https://github.com/jiangqizheng) <sub>&#64;jiangqizheng</sub> | **186** | 400 | <sub>Bangkok</sub> |
+| 126 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **185** | 225 | <sub>Chiang Mai, Thailand</sub> |
+| 127 | [Artem Zubkov](https://github.com/artzub) <sub>&#64;artzub</sub> | **185** | 99 | <sub>Koh Samui, Thailand</sub> |
+| 128 | [Thammarat Thamma](https://github.com/thammarat-ai) <sub>&#64;thammarat-ai</sub> | **185** | 91 | <sub>Phayao, Thailand</sub> |
 | 129 | [Andreas Tiefenthaler](https://github.com/pxlpnk) <sub>&#64;pxlpnk</sub> | **183** | 83 | <sub>Bangkok</sub> |
 | 130 | [Oleg Proskurin](https://github.com/usulpro) <sub>&#64;usulpro</sub> | **182** | 122 | <sub>Glob, Thailand, Remote</sub> |
-| 131 | [Kaung Myat Lwin](https://github.com/kaungmyatlwin) <sub>&#64;kaungmyatlwin</sub> | **182** | 59 | <sub>Bangkok</sub> |
+| 131 | [Kaung Myat Lwin](https://github.com/kaungmyatlwin) <sub>&#64;kaungmyatlwin</sub> | **182** | 60 | <sub>Bangkok</sub> |
 | 132 | [Wiput Pootong](https://github.com/wiput1999) <sub>&#64;wiput1999</sub> | **181** | 173 | <sub>Bangkok, Thailand</sub> |
 | 133 | [Thanabodee Charoenpiriyakij](https://github.com/wingyplus) <sub>&#64;wingyplus</sub> | **179** | 565 | <sub>Bangkok Thailand</sub> |
 | 134 | [Dan Stein / DJ Fresh](https://github.com/happy-machine) <sub>&#64;happy-machine</sub> | **179** | 25 | <sub>Bangkok, Thailand</sub> |
@@ -1001,11 +1001,11 @@
 | 359 | [KingOfDevil](https://github.com/lerlar) <sub>&#64;lerlar</sub> | **86** | 316 | <sub>Thailand</sub> |
 | 360 | [Osman Mesut OZCAN](https://github.com/osmanmesutozcan) <sub>&#64;osmanmesutozcan</sub> | **86** | 89 | <sub>Bangkok, Thailand</sub> |
 | 361 | [JOEYMAN13](https://github.com/JOEYMAN13) <sub>&#64;JOEYMAN13</sub> | **86** | 1 | <sub>THAILAND</sub> |
-| 362 | [Wasit Limprasert](https://github.com/wasit7) <sub>&#64;wasit7</sub> | **85** | 138 | <sub>Thailand</sub> |
-| 363 | [Bernardas Ališauskas](https://github.com/Granitosaurus) <sub>&#64;Granitosaurus</sub> | **85** | 125 | <sub>Koh Chang, Thailand</sub> |
-| 364 | [Pontakorn Prasertsuk](https://github.com/peppapighs) <sub>&#64;peppapighs</sub> | **85** | 28 | <sub>Thailand</sub> |
-| 365 | [LRTT](https://github.com/LRTT) <sub>&#64;LRTT</sub> | **85** | 10 | <sub>Thailand</sub> |
-| 366 | [Akshay Ram Vignesh](https://github.com/akshay5995) <sub>&#64;akshay5995</sub> | **85** | 0 | <sub>Bangkok</sub> |
+| 362 | [Akshay Ram Vignesh](https://github.com/akshay5995) <sub>&#64;akshay5995</sub> | **86** | 0 | <sub>Bangkok</sub> |
+| 363 | [Wasit Limprasert](https://github.com/wasit7) <sub>&#64;wasit7</sub> | **85** | 138 | <sub>Thailand</sub> |
+| 364 | [Bernardas Ališauskas](https://github.com/Granitosaurus) <sub>&#64;Granitosaurus</sub> | **85** | 125 | <sub>Koh Chang, Thailand</sub> |
+| 365 | [Pontakorn Prasertsuk](https://github.com/peppapighs) <sub>&#64;peppapighs</sub> | **85** | 28 | <sub>Thailand</sub> |
+| 366 | [LRTT](https://github.com/LRTT) <sub>&#64;LRTT</sub> | **85** | 10 | <sub>Thailand</sub> |
 | 367 | [D3LT4 &#124; Delta](https://github.com/Z3r0DeltaK) <sub>&#64;Z3r0DeltaK</sub> | **85** | 0 | <sub>Thailand</sub> |
 | 368 | [Wisarut Kitticharoenphonngam](https://github.com/GGolfz) <sub>&#64;GGolfz</sub> | **84** | 157 | <sub>Thailand</sub> |
 | 369 | [Evgenii R](https://github.com/evgrezanov) <sub>&#64;evgrezanov</sub> | **84** | 140 | <sub>Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

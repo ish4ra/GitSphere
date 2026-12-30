@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 979</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 982</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone</sub></td>
-<td align="right"><b>12,755</b></td>
+<td align="right"><b>12,777</b></td>
 <td align="right">645</td>
 <td><sub>China</sub></td>
 </tr>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [fengyun.rui](https://github.com/rfyiamcool) <sub>&#64;rfyiamcool</sub> | **5,118** | 325 | <sub>China / BeiJing</sub> |
+| 101 | [fengyun.rui](https://github.com/rfyiamcool) <sub>&#64;rfyiamcool</sub> | **5,119** | 325 | <sub>China / BeiJing</sub> |
 | 102 | [Teddysun](https://github.com/teddysun) <sub>&#64;teddysun</sub> | **5,051** | 11 | <sub>Shanghai</sub> |
 | 103 | [Xipeng Qiu](https://github.com/xpqiu) <sub>&#64;xpqiu</sub> | **4,976** | 2 | <sub>Shanghai, China</sub> |
 | 104 | [柴树杉](https://github.com/chai2010) <sub>&#64;chai2010</sub> | **4,958** | 337 | <sub>中国</sub> |
@@ -1583,7 +1583,7 @@
 | 925 | [阿拉斯加大闸蟹](https://github.com/singgel) <sub>&#64;singgel</sub> | **838** | 69 | <sub>China,Beijing</sub> |
 | 926 | [GaRY](https://github.com/wofeiwo) <sub>&#64;wofeiwo</sub> | **838** | 22 | <sub>China</sub> |
 | 927 | [Sharpiless](https://github.com/Sharpiless) <sub>&#64;Sharpiless</sub> | **837** | 308 | <sub>Beijing, China</sub> |
-| 928 | [liangdabiao](https://github.com/liangdabiao) <sub>&#64;liangdabiao</sub> | **835** | 939 | <sub>shenzhen</sub> |
+| 928 | [liangdabiao](https://github.com/liangdabiao) <sub>&#64;liangdabiao</sub> | **836** | 939 | <sub>shenzhen</sub> |
 | 929 | [tianyu](https://github.com/tianyucoder) <sub>&#64;tianyucoder</sub> | **835** | 147 | <sub>DaLian</sub> |
 | 930 | [半桶水](https://github.com/shenzhe) <sub>&#64;shenzhe</sub> | **835** | 65 | <sub>BeiJing China</sub> |
 | 931 | [Wenzhuo Liu](https://github.com/Enter-tainer) <sub>&#64;Enter-tainer</sub> | **834** | 171 | <sub>Shanghai</sub> |

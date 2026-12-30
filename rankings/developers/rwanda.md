@@ -970,7 +970,7 @@
 | 328 | [Aristofanis](https://github.com/aristofanischionis) <sub>&#64;aristofanischionis</sub> | **37** | 64 | <sub>Kigali, Rwanda</sub> |
 | 329 | [ALOYS BYIRINGIRO](https://github.com/byiringiro-aloys) <sub>&#64;byiringiro-aloys</sub> | **37** | 44 | <sub>Kigali</sub> |
 | 330 | [Ntwali Roland](https://github.com/Roland-Ntwali) <sub>&#64;Roland-Ntwali</sub> | **37** | 41 | <sub>Rwanda</sub> |
-| 331 | [Louis](https://github.com/Louis2324) <sub>&#64;Louis2324</sub> | **37** | 33 | <sub>Rwanda Kigali</sub> |
+| 331 | [Louis](https://github.com/Louis2324) <sub>&#64;Louis2324</sub> | **37** | 34 | <sub>Rwanda Kigali</sub> |
 | 332 | [alain-kubwayo](https://github.com/alain-kubwayo) <sub>&#64;alain-kubwayo</sub> | **37** | 29 | <sub>Kigali, Rwanda</sub> |
 | 333 | [Prince Christian ISHIMWE](https://github.com/princechrix) <sub>&#64;princechrix</sub> | **37** | 24 | <sub>Kigali, Rwanda</sub> |
 | 334 | [Eunice](https://github.com/EuniceAtete) <sub>&#64;EuniceAtete</sub> | **37** | 23 | <sub>Rwanda</sub> |

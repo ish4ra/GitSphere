@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 393</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 149</sub> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 393</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 148</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–149
+### Ranks 101–148
 
 <details>
-<summary><b>Ranks 101–149</b></summary>
+<summary><b>Ranks 101–148</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -971,18 +971,17 @@
 | 135 | [Sacha Le Moign-Avalos](https://github.com/Pochy-Derme) <sub>&#64;Pochy-Derme</sub> | **1** | 0 | 0 | 0 | 0 |
 | 136 | [Reni Bifamo von](https://github.com/producerrenivbifamo) <sub>&#64;producerrenivbifamo</sub> | **1** | 0 | 0 | 0 | 0 |
 | 137 | [17you](https://github.com/qlfyouu-design) <sub>&#64;qlfyouu-design</sub> | **1** | 0 | 0 | 0 | 0 |
-| 138 | [Emmanuel BERRE](https://github.com/rectacoda) <sub>&#64;rectacoda</sub> | **1** | 0 | 0 | 0 | 0 |
-| 139 | [Sergio Contaldo](https://github.com/skontald) <sub>&#64;skontald</sub> | **1** | 0 | 0 | 0 | 0 |
-| 140 | [Sotitis Varoutsikos](https://github.com/sotivar) <sub>&#64;sotivar</sub> | **1** | 0 | 0 | 0 | 0 |
-| 141 | [Dmitry Kucherov](https://github.com/starsintheroof1010-max) <sub>&#64;starsintheroof1010-max</sub> | **1** | 0 | 0 | 0 | 0 |
-| 142 | [Stef0675](https://github.com/Stef0675) <sub>&#64;Stef0675</sub> | **1** | 0 | 0 | 0 | 0 |
-| 143 | [tram](https://github.com/sticktilt) <sub>&#64;sticktilt</sub> | **1** | 0 | 0 | 0 | 0 |
-| 144 | [TestamentMonaco](https://github.com/testamentmge) <sub>&#64;testamentmge</sub> | **1** | 0 | 0 | 0 | 0 |
-| 145 | [Thomas Hodges](https://github.com/thomashhodges) <sub>&#64;thomashhodges</sub> | **1** | 0 | 0 | 0 | 0 |
-| 146 | [UnusualFran](https://github.com/UnusualF) <sub>&#64;UnusualF</sub> | **1** | 0 | 0 | 0 | 0 |
-| 147 | [Exoworo &#124; Argo](https://github.com/weewee-source) <sub>&#64;weewee-source</sub> | **1** | 0 | 0 | 0 | 0 |
-| 148 | [Y not Consult](https://github.com/YnotConsult) <sub>&#64;YnotConsult</sub> | **1** | 0 | 0 | 0 | 0 |
-| 149 | [youngcrackkerr](https://github.com/youngcrackkerr) <sub>&#64;youngcrackkerr</sub> | **1** | 0 | 0 | 0 | 0 |
+| 138 | [Sergio Contaldo](https://github.com/skontald) <sub>&#64;skontald</sub> | **1** | 0 | 0 | 0 | 0 |
+| 139 | [Sotitis Varoutsikos](https://github.com/sotivar) <sub>&#64;sotivar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 140 | [Dmitry Kucherov](https://github.com/starsintheroof1010-max) <sub>&#64;starsintheroof1010-max</sub> | **1** | 0 | 0 | 0 | 0 |
+| 141 | [Stef0675](https://github.com/Stef0675) <sub>&#64;Stef0675</sub> | **1** | 0 | 0 | 0 | 0 |
+| 142 | [tram](https://github.com/sticktilt) <sub>&#64;sticktilt</sub> | **1** | 0 | 0 | 0 | 0 |
+| 143 | [TestamentMonaco](https://github.com/testamentmge) <sub>&#64;testamentmge</sub> | **1** | 0 | 0 | 0 | 0 |
+| 144 | [Thomas Hodges](https://github.com/thomashhodges) <sub>&#64;thomashhodges</sub> | **1** | 0 | 0 | 0 | 0 |
+| 145 | [UnusualFran](https://github.com/UnusualF) <sub>&#64;UnusualF</sub> | **1** | 0 | 0 | 0 | 0 |
+| 146 | [Exoworo &#124; Argo](https://github.com/weewee-source) <sub>&#64;weewee-source</sub> | **1** | 0 | 0 | 0 | 0 |
+| 147 | [Y not Consult](https://github.com/YnotConsult) <sub>&#64;YnotConsult</sub> | **1** | 0 | 0 | 0 | 0 |
+| 148 | [youngcrackkerr](https://github.com/youngcrackkerr) <sub>&#64;youngcrackkerr</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

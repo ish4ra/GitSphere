@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/ErikEJ"><img src="https://avatars.githubusercontent.com/u/4169187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErikEJ"><b>Erik Ejlskov Jensen</b></a><br><sub>&#64;ErikEJ</sub></td>
-<td align="right"><b>1,650</b></td>
+<td align="right"><b>1,651</b></td>
 <td align="right">106</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -834,8 +834,8 @@
 | 200 | [DaveOps](https://github.com/davejfranco) <sub>&#64;davejfranco</sub> | **191** | 104 | <sub>Copenhagen, Denmark</sub> |
 | 201 | [Sebastian Rindom](https://github.com/srindom) <sub>&#64;srindom</sub> | **191** | 23 | <sub>Copenhagen, DK</sub> |
 | 202 | [Ali A Eftekhari](https://github.com/simulkade) <sub>&#64;simulkade</sub> | **190** | 49 | <sub>Lyngby</sub> |
-| 203 | [Brian Abbott](https://github.com/briancabbott) <sub>&#64;briancabbott</sub> | **188** | 204 | <sub>Aarhus, DK</sub> |
-| 204 | [stramit](https://github.com/stramit) <sub>&#64;stramit</sub> | **187** | 5 | <sub>Copenhagen</sub> |
+| 203 | [stramit](https://github.com/stramit) <sub>&#64;stramit</sub> | **187** | 5 | <sub>Copenhagen</sub> |
+| 204 | [Brian Abbott](https://github.com/briancabbott) <sub>&#64;briancabbott</sub> | **186** | 204 | <sub>Aarhus, DK</sub> |
 | 205 | [Berkan Kütük](https://github.com/Berkanktk) <sub>&#64;Berkanktk</sub> | **186** | 42 | <sub>Copenhagen, Denmark</sub> |
 | 206 | [Martin Bengtsson](https://github.com/imabdk) <sub>&#64;imabdk</sub> | **186** | 21 | <sub>Denmark</sub> |
 | 207 | [Henrik Hauge Bjørnskov](https://github.com/henrikbjorn) <sub>&#64;henrikbjorn</sub> | **185** | 22 | <sub>Copenhagen, Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

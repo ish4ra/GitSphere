@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/rwieruch"><img src="https://avatars.githubusercontent.com/u/2479967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rwieruch"><b>Robin Wieruch</b></a><br><sub>&#64;rwieruch</sub></td>
-<td align="right"><b>9,108</b></td>
+<td align="right"><b>9,109</b></td>
 <td align="right">159</td>
 <td><sub>Berlin, Germany, Remote</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/mschwarzmueller"><img src="https://avatars.githubusercontent.com/u/16095164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mschwarzmueller"><b>Maximilian</b></a><br><sub>&#64;mschwarzmueller</sub></td>
-<td align="right"><b>8,413</b></td>
+<td align="right"><b>8,414</b></td>
 <td align="right">64</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/pms67"><img src="https://avatars.githubusercontent.com/u/34550389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pms67"><b>Philip Salmony</b></a><br><sub>&#64;pms67</sub></td>
-<td align="right"><b>5,801</b></td>
+<td align="right"><b>5,802</b></td>
 <td align="right">28</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leonxlnx"><b>Leon Lin</b></a><br><sub>&#64;Leonxlnx</sub></td>
-<td align="right"><b>4,370</b></td>
+<td align="right"><b>4,372</b></td>
 <td align="right">107</td>
 <td><sub>Munich</sub></td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/alirezarezvani"><img src="https://avatars.githubusercontent.com/u/5697919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alirezarezvani"><b>Alireza Rezvani</b></a><br><sub>&#64;alirezarezvani</sub></td>
-<td align="right"><b>3,071</b></td>
+<td align="right"><b>3,072</b></td>
 <td align="right">34</td>
 <td><sub>Berlin</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/rmcelreath"><img src="https://avatars.githubusercontent.com/u/3230381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmcelreath"><b>Richard McElreath</b></a><br><sub>&#64;rmcelreath</sub></td>
-<td align="right"><b>2,955</b></td>
+<td align="right"><b>2,956</b></td>
 <td align="right">38</td>
 <td><sub>Leipzig, Germany</sub></td>
 </tr>
@@ -1022,7 +1022,7 @@
 | 380 | [Uwe](https://github.com/UweTrottmann) <sub>&#64;UweTrottmann</sub> | **762** | 38 | <sub>Germany</sub> |
 | 381 | [Dmytro](https://github.com/voronianski) <sub>&#64;voronianski</sub> | **757** | 189 | <sub>Berlin, Germany</sub> |
 | 382 | [Forud](https://github.com/fzerorubigd) <sub>&#64;fzerorubigd</sub> | **757** | 166 | <sub>Berlin</sub> |
-| 383 | [Vladimir](https://github.com/sheremet-va) <sub>&#64;sheremet-va</sub> | **756** | 60 | <sub>Germany, Berlin</sub> |
+| 383 | [Vladimir](https://github.com/sheremet-va) <sub>&#64;sheremet-va</sub> | **755** | 60 | <sub>Germany, Berlin</sub> |
 | 384 | [Richard Musiol](https://github.com/neelance) <sub>&#64;neelance</sub> | **754** | 64 | <sub>Berlin, Germany</sub> |
 | 385 | [Jan-Otto Kröpke](https://github.com/jkroepke) <sub>&#64;jkroepke</sub> | **753** | 360 | <sub>Hannover, Germany</sub> |
 | 386 | [llogiq](https://github.com/llogiq) <sub>&#64;llogiq</sub> | **753** | 224 | <sub>Germany</sub> |
@@ -1175,8 +1175,8 @@
 | 525 | [Christian Parpart](https://github.com/christianparpart) <sub>&#64;christianparpart</sub> | **584** | 134 | <sub>Germany/Berlin</sub> |
 | 526 | [Stefan Schweter](https://github.com/stefan-it) <sub>&#64;stefan-it</sub> | **584** | 87 | <sub>Bavarian Oberland, Germany</sub> |
 | 527 | [Maya Posch](https://github.com/MayaPosch) <sub>&#64;MayaPosch</sub> | **584** | 52 | <sub>Germany</sub> |
-| 528 | [Ilia](https://github.com/IliaKani) <sub>&#64;IliaKani</sub> | **579** | 29 | <sub>Berlin</sub> |
-| 529 | [Niklas Henning](https://github.com/niklashenning) <sub>&#64;niklashenning</sub> | **579** | 18 | <sub>Germany</sub> |
+| 528 | [Niklas Henning](https://github.com/niklashenning) <sub>&#64;niklashenning</sub> | **580** | 18 | <sub>Germany</sub> |
+| 529 | [Ilia](https://github.com/IliaKani) <sub>&#64;IliaKani</sub> | **579** | 29 | <sub>Berlin</sub> |
 | 530 | [Engin Diri](https://github.com/dirien) <sub>&#64;dirien</sub> | **578** | 369 | <sub>Heilbronn, Germany</sub> |
 | 531 | [Philipp Hagemeister](https://github.com/phihag) <sub>&#64;phihag</sub> | **578** | 148 | <sub>Germany</sub> |
 | 532 | [Ebru Gulec](https://github.com/ebrugulec) <sub>&#64;ebrugulec</sub> | **578** | 32 | <sub>Berlin, Germany</sub> |

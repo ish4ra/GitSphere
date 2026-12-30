@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 955</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 957</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -832,8 +832,8 @@
 | 198 | [Juan Carlos Espinoza](https://github.com/jcespinoza) <sub>&#64;jcespinoza</sub> | **11** | 72 | <sub>Honduras</sub> |
 | 199 | [Akin Ramirez](https://github.com/akinramirez) <sub>&#64;akinramirez</sub> | **11** | 69 | <sub>Tegucigalpa / Honduras</sub> |
 | 200 | [José Izaguirre](https://github.com/JoseAFlores777) <sub>&#64;JoseAFlores777</sub> | **11** | 57 | <sub>Tegucigalpa, Honduras</sub> |
-| 201 | [David Delcid](https://github.com/davs20) <sub>&#64;davs20</sub> | **11** | 54 | <sub>Honduras</sub> |
-| 202 | [Oscar](https://github.com/OsqY) <sub>&#64;OsqY</sub> | **11** | 54 | <sub>Honduras</sub> |
+| 201 | [Oscar](https://github.com/OsqY) <sub>&#64;OsqY</sub> | **11** | 55 | <sub>Honduras</sub> |
+| 202 | [David Delcid](https://github.com/davs20) <sub>&#64;davs20</sub> | **11** | 54 | <sub>Honduras</sub> |
 | 203 | [Wilfredo Gomez](https://github.com/ThePageGuy) <sub>&#64;ThePageGuy</sub> | **11** | 51 | <sub>Honduras</sub> |
 | 204 | [Brayan Ayala](https://github.com/Bryan-0) <sub>&#64;Bryan-0</sub> | **11** | 50 | <sub>Honduras</sub> |
 | 205 | [Luis&#95;Estrada](https://github.com/Luis-Estrada) <sub>&#64;Luis-Estrada</sub> | **11** | 45 | <sub>Honduras</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,533 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,532 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

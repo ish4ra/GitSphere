@@ -115,31 +115,31 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/Ramewr3698.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ramewr3698/autodesk-flowdesign-2024"><b>Ramewr3698/autodesk-flowdesign-2024</b></a><br><sub>Autodesk Flowdesign 2024 is Autodesk&#39;s virtual wind tunnel for Windows, letting designers run aerodynamic simulations a…</sub></td>
+<td align="right"><b>751</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><img src="https://github.com/omarabid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarabid/rust-companies"><b>omarabid/rust-companies</b></a><br><sub>A list of companies using Rust in production.</sub></td>
 <td align="right"><b>725</b></td>
 <td align="right">82</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/sigmaSd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaSd/IRust"><b>sigmaSd/IRust</b></a><br><sub>Cross Platform Rust Repl</sub></td>
 <td align="right"><b>716</b></td>
 <td align="right">38</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/Mino260806.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mino260806/KeyboardGPT"><b>Mino260806/KeyboardGPT</b></a><br><sub>LSPosed Module to integrate Generative AI like ChatGPT in keyboard.</sub></td>
 <td align="right"><b>705</b></td>
 <td align="right">36</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/Ramewr3698.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ramewr3698/autodesk-flowdesign-2024"><b>Ramewr3698/autodesk-flowdesign-2024</b></a><br><sub>Autodesk Flowdesign 2024 is Autodesk&#39;s virtual wind tunnel for Windows, letting designers run aerodynamic simulations a…</sub></td>
-<td align="right"><b>693</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -741,7 +741,7 @@
 | Java | 6 | ███▍ | 2.8k | #13 <a href="https://github.com/ahmedmani/pairipfix">ahmedmani/pairipfix</a> |
 | PHP | 6 | ███▍ | 1.6k | #35 <a href="https://github.com/miled/wordpress-social-login">miled/wordpress-social-login</a> |
 | Dart | 6 | ███▍ | 1.3k | #27 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
-| No language detected | 4 | ██▎ | 1.2k | #14 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
+| No language detected | 4 | ██▎ | 1.2k | #15 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
 | Jupyter Notebook | 3 | █▊ | 541 | #50 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
 | HTML | 2 | █▏ | 868 | #18 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
 | Svelte | 2 | █▏ | 380 | #55 <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte">RiadhAdrani/slick-portfolio-svelte</a> |

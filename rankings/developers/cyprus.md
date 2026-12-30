@@ -933,7 +933,7 @@
 | 291 | [Kugushev Aleksandr](https://github.com/kugushev) <sub>&#64;kugushev</sub> | **31** | 22 | <sub>Cyprus, Paphos</sub> |
 | 292 | [Tseren Tserenov](https://github.com/TserenTserenov) <sub>&#64;TserenTserenov</sub> | **31** | 14 | <sub>Pafos</sub> |
 | 293 | [Antonis Flangofas](https://github.com/flangofas) <sub>&#64;flangofas</sub> | **31** | 5 | <sub>Limassol, Cyprus</sub> |
-| 294 | [Christos Ploutarchou](https://github.com/cploutarchou) <sub>&#64;cploutarchou</sub> | **30** | 68 | <sub>Cyprus</sub> |
+| 294 | [Christos Ploutarchou](https://github.com/cploutarchou) <sub>&#64;cploutarchou</sub> | **30** | 71 | <sub>Cyprus</sub> |
 | 295 | [BİLAL ARDA AKSOY](https://github.com/TMBilalTM) <sub>&#64;TMBilalTM</sub> | **30** | 48 | <sub>Cyprus</sub> |
 | 296 | [Simon Tesar](https://github.com/simontesar) <sub>&#64;simontesar</sub> | **30** | 44 | <sub>Vienna/Austria and Paphos/Cyprus</sub> |
 | 297 | [Aleksei Tirman](https://github.com/Stexxe) <sub>&#64;Stexxe</sub> | **30** | 18 | <sub>Cyprus</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,215 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,216 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 95 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

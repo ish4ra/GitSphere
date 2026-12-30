@@ -860,7 +860,7 @@
 | 226 | [Hamida Sadat](https://github.com/BebeHamidaSadat) <sub>&#64;BebeHamidaSadat</sub> | **21** | 8 | <sub>Afghanistan</sub> |
 | 227 | [abdulhabib](https://github.com/abdulhabibqurbani) <sub>&#64;abdulhabibqurbani</sub> | **21** | 1 | <sub>afghanistan</sub> |
 | 228 | [Esmatullah](https://github.com/Esmatullah12) <sub>&#64;Esmatullah12</sub> | **20** | 56 | <sub>Afghanistan</sub> |
-| 229 | [Sebghatullah Yusuf](https://github.com/SebghatYusuf) <sub>&#64;SebghatYusuf</sub> | **20** | 44 | <sub>Ghor, Afghanistan</sub> |
+| 229 | [Sebghatullah Yusuf](https://github.com/SebghatYusuf) <sub>&#64;SebghatYusuf</sub> | **20** | 45 | <sub>Ghor, Afghanistan</sub> |
 | 230 | [Muhammad Shahir Turkmen](https://github.com/ShahirTurkmen) <sub>&#64;ShahirTurkmen</sub> | **20** | 37 | <sub>Kabul, Afghanistan.</sub> |
 | 231 | [Habib](https://github.com/yar-tal-de-we) <sub>&#64;yar-tal-de-we</sub> | **20** | 28 | <sub>Kabul. Afghanistan.</sub> |
 | 232 | [Tariq Atlas](https://github.com/atlas700) <sub>&#64;atlas700</sub> | **20** | 21 | <sub>Afghanistan</sub> |

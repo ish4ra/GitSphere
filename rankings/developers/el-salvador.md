@@ -941,8 +941,8 @@
 | 299 | [Diego Francisco Hernandez Guevara](https://github.com/DiegoFHG) <sub>&#64;DiegoFHG</sub> | **16** | 15 | <sub>El Salvador</sub> |
 | 300 | [Marvin Amador Campos](https://github.com/MarvinAmador7) <sub>&#64;MarvinAmador7</sub> | **16** | 14 | <sub>Santa Ana, San Jose Costa Rica</sub> |
 | 301 | [David Linares](https://github.com/mcder3) <sub>&#64;mcder3</sub> | **16** | 13 | <sub>El Salvador, Usulután</sub> |
-| 302 | [Katy Pacheco](https://github.com/PachecoKaty) <sub>&#64;PachecoKaty</sub> | **16** | 9 | <sub>El Salvador</sub> |
-| 303 | [Ale7208](https://github.com/Ale7208) <sub>&#64;Ale7208</sub> | **16** | 5 | <sub>El Salvador</sub> |
+| 302 | [Ale7208](https://github.com/Ale7208) <sub>&#64;Ale7208</sub> | **16** | 11 | <sub>El Salvador</sub> |
+| 303 | [Katy Pacheco](https://github.com/PachecoKaty) <sub>&#64;PachecoKaty</sub> | **16** | 9 | <sub>El Salvador</sub> |
 | 304 | [✅ Denis Salguero &#124; Facilitador👨🏫](https://github.com/salguerodevs) <sub>&#64;salguerodevs</sub> | **16** | 3 | <sub>Sonsonate, El Salvador</sub> |
 | 305 | [Rafael Alejo](https://github.com/rfalejo) <sub>&#64;rfalejo</sub> | **16** | 2 | <sub>San Salvador, El Salvador</sub> |
 | 306 | [Pao Mancia](https://github.com/paomancia) <sub>&#64;paomancia</sub> | **16** | 1 | <sub>El Salvador</sub> |

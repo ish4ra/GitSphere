@@ -957,20 +957,20 @@
 | 121 | [xiotechofficial](https://github.com/xiotechofficial) <sub>&#64;xiotechofficial</sub> | **3** | 1 | 0 | 0 | 0 |
 | 122 | [Yulilogy](https://github.com/yelmanutaguek) <sub>&#64;yelmanutaguek</sub> | **3** | 1 | 0 | 0 | 0 |
 | 123 | [ANIMEXC](https://github.com/dolipegrand-oss) <sub>&#64;dolipegrand-oss</sub> | **3** | 0 | 0 | 0 | 1 |
-| 124 | [Alier Philip Maguet](https://github.com/AlierPM) <sub>&#64;AlierPM</sub> | **2** | 1 | 0 | 0 | 0 |
-| 125 | [Africano-Mande-Foundation](https://github.com/African-Mande-Foundation) <sub>&#64;African-Mande-Foundation</sub> | **2** | 1 | 0 | 1 | 0 |
-| 126 | [Moses Joseph Benjamin](https://github.com/benjamin-20) <sub>&#64;benjamin-20</sub> | **2** | 1 | 0 | 0 | 0 |
-| 127 | [Dr Jacob Akuochpiir Achuoth Kok](https://github.com/jacobkok197) <sub>&#64;jacobkok197</sub> | **2** | 1 | 0 | 0 | 0 |
-| 128 | [Salva Mawut](https://github.com/salvamawut9-afk) <sub>&#64;salvamawut9-afk</sub> | **2** | 1 | 0 | 0 | 0 |
-| 129 | [Sharif Omer Huseen](https://github.com/sharif-omer) <sub>&#64;sharif-omer</sub> | **2** | 1 | 0 | 0 | 0 |
-| 130 | [Taban David Kilo](https://github.com/Tabankilo) <sub>&#64;Tabankilo</sub> | **2** | 1 | 0 | 0 | 0 |
-| 131 | [Mayom-Aguek](https://github.com/Uojprojects) <sub>&#64;Uojprojects</sub> | **2** | 1 | 0 | 0 | 0 |
-| 132 | [Methcushite](https://github.com/methcushite) <sub>&#64;methcushite</sub> | **2** | 0 | 0 | 0 | 0 |
-| 133 | [Akech Arel Mel](https://github.com/akecharel2007-bit) <sub>&#64;akecharel2007-bit</sub> | **2** | 0 | 0 | 0 | 0 |
-| 134 | [Aleon](https://github.com/Alpha001s) <sub>&#64;Alpha001s</sub> | **2** | 0 | 0 | 0 | 0 |
-| 135 | [boldgrove946802](https://github.com/boldgrove946802) <sub>&#64;boldgrove946802</sub> | **2** | 0 | 0 | 0 | 0 |
-| 136 | [eagerfuzepdol821](https://github.com/eagerfuzepdol821) <sub>&#64;eagerfuzepdol821</sub> | **2** | 0 | 0 | 0 | 0 |
-| 137 | [MageQuantum](https://github.com/echolootgwpeydt) <sub>&#64;echolootgwpeydt</sub> | **2** | 0 | 0 | 0 | 0 |
+| 124 | [MageQuantum](https://github.com/echolootgwpeydt) <sub>&#64;echolootgwpeydt</sub> | **3** | 0 | 0 | 0 | 0 |
+| 125 | [Alier Philip Maguet](https://github.com/AlierPM) <sub>&#64;AlierPM</sub> | **2** | 1 | 0 | 0 | 0 |
+| 126 | [Africano-Mande-Foundation](https://github.com/African-Mande-Foundation) <sub>&#64;African-Mande-Foundation</sub> | **2** | 1 | 0 | 1 | 0 |
+| 127 | [Moses Joseph Benjamin](https://github.com/benjamin-20) <sub>&#64;benjamin-20</sub> | **2** | 1 | 0 | 0 | 0 |
+| 128 | [Dr Jacob Akuochpiir Achuoth Kok](https://github.com/jacobkok197) <sub>&#64;jacobkok197</sub> | **2** | 1 | 0 | 0 | 0 |
+| 129 | [Salva Mawut](https://github.com/salvamawut9-afk) <sub>&#64;salvamawut9-afk</sub> | **2** | 1 | 0 | 0 | 0 |
+| 130 | [Sharif Omer Huseen](https://github.com/sharif-omer) <sub>&#64;sharif-omer</sub> | **2** | 1 | 0 | 0 | 0 |
+| 131 | [Taban David Kilo](https://github.com/Tabankilo) <sub>&#64;Tabankilo</sub> | **2** | 1 | 0 | 0 | 0 |
+| 132 | [Mayom-Aguek](https://github.com/Uojprojects) <sub>&#64;Uojprojects</sub> | **2** | 1 | 0 | 0 | 0 |
+| 133 | [Methcushite](https://github.com/methcushite) <sub>&#64;methcushite</sub> | **2** | 0 | 0 | 0 | 0 |
+| 134 | [Akech Arel Mel](https://github.com/akecharel2007-bit) <sub>&#64;akecharel2007-bit</sub> | **2** | 0 | 0 | 0 | 0 |
+| 135 | [Aleon](https://github.com/Alpha001s) <sub>&#64;Alpha001s</sub> | **2** | 0 | 0 | 0 | 0 |
+| 136 | [boldgrove946802](https://github.com/boldgrove946802) <sub>&#64;boldgrove946802</sub> | **2** | 0 | 0 | 0 | 0 |
+| 137 | [eagerfuzepdol821](https://github.com/eagerfuzepdol821) <sub>&#64;eagerfuzepdol821</sub> | **2** | 0 | 0 | 0 | 0 |
 | 138 | [MISH DE MAX](https://github.com/MALIK5656-SYS) <sub>&#64;MALIK5656-SYS</sub> | **2** | 0 | 0 | 0 | 0 |
 | 139 | [meadow-meadowftwrl9u](https://github.com/meadow-meadowftwrl9u) <sub>&#64;meadow-meadowftwrl9u</sub> | **2** | 0 | 0 | 0 | 0 |
 | 140 | [MOH-RSS](https://github.com/MOH-RSS) <sub>&#64;MOH-RSS</sub> | **2** | 0 | 0 | 0 | 0 |
@@ -1040,7 +1040,7 @@
 | 4 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **2** | #12 |
 | 5 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **1** | #28 |
 | 6 | [Riak Isaac](https://github.com/riakizo) <sub>&#64;riakizo</sub> | **1** | #98 |
-| 7 | [Africano-Mande-Foundation](https://github.com/African-Mande-Foundation) <sub>&#64;African-Mande-Foundation</sub> | **1** | #125 |
+| 7 | [Africano-Mande-Foundation](https://github.com/African-Mande-Foundation) <sub>&#64;African-Mande-Foundation</sub> | **1** | #126 |
 
 </details>
 

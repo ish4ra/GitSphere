@@ -782,21 +782,21 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/Morqqulis"><img src="https://avatars.githubusercontent.com/u/84258572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morqqulis"><b>Dee</b></a><br><sub>&#64;Morqqulis · 3 followers</sub></td>
+<td align="right"><b>594</b></td>
+<td align="right">573</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/Sabuhi0"><img src="https://avatars.githubusercontent.com/u/62444892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sabuhi0"><b>Sabuhi Gasimov</b></a><br><sub>&#64;Sabuhi0 · 46 followers</sub></td>
 <td align="right"><b>594</b></td>
 <td align="right">556</td>
 <td align="right">38</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/Morqqulis"><img src="https://avatars.githubusercontent.com/u/84258572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morqqulis"><b>Dee</b></a><br><sub>&#64;Morqqulis · 3 followers</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">567</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -1218,24 +1218,24 @@
 | 374 | [Hidayet](https://github.com/HidayetHidayetov) <sub>&#64;HidayetHidayetov</sub> | **94** | 83 | 3 | 0 | 1 |
 | 375 | [Tarlan Alijanov](https://github.com/alidjanoff) <sub>&#64;alidjanoff</sub> | **94** | 82 | 7 | 0 | 0 |
 | 376 | [Nadir Azizov](https://github.com/n1azizov) <sub>&#64;n1azizov</sub> | **94** | 70 | 10 | 0 | 0 |
-| 377 | [Matin Gardashov](https://github.com/MetinQardasov11) <sub>&#64;MetinQardasov11</sub> | **93** | 83 | 0 | 0 | 0 |
-| 378 | [Yasin Vəliyev](https://github.com/YasinVeliyev) <sub>&#64;YasinVeliyev</sub> | **93** | 71 | 8 | 7 | 0 |
-| 379 | [invariant-dev-code](https://github.com/invariant-dev-code) <sub>&#64;invariant-dev-code</sub> | **93** | 59 | 0 | 0 | 0 |
-| 380 | [Jeyhun Jeyhunzade](https://github.com/jeyhunjeyhunzade) <sub>&#64;jeyhunjeyhunzade</sub> | **93** | 39 | 52 | 0 | 1 |
-| 381 | [Murad Nuhzada](https://github.com/MuradNuh-zada) <sub>&#64;MuradNuh-zada</sub> | **92** | 76 | 13 | 0 | 0 |
-| 382 | [Elchin Abilov](https://github.com/elchinabilov) <sub>&#64;elchinabilov</sub> | **92** | 72 | 4 | 0 | 5 |
-| 383 | [Turan Heydarli](https://github.com/turanheydarli) <sub>&#64;turanheydarli</sub> | **92** | 70 | 11 | 7 | 3 |
-| 384 | [sergey-chekriy](https://github.com/sergey-chekriy) <sub>&#64;sergey-chekriy</sub> | **90** | 77 | 0 | 0 | 0 |
-| 385 | [H.C.S (Holy Christopher Steven)](https://github.com/vibehacker88) <sub>&#64;vibehacker88</sub> | **90** | 70 | 0 | 0 | 0 |
-| 386 | [Mahammad Ibrahimli](https://github.com/mahammad-ibrahimli) <sub>&#64;mahammad-ibrahimli</sub> | **89** | 32 | 3 | 1 | 0 |
-| 387 | [Behruz Gurbanli](https://github.com/behruzgurbanli) <sub>&#64;behruzgurbanli</sub> | **88** | 76 | 0 | 0 | 1 |
-| 388 | [Imran Rasulzade](https://github.com/imranrasulzade) <sub>&#64;imranrasulzade</sub> | **88** | 72 | 3 | 0 | 0 |
-| 389 | [Tariel Shiraliyev](https://github.com/tariel2208) <sub>&#64;tariel2208</sub> | **88** | 62 | 0 | 0 | 0 |
-| 390 | [Ruslan Arabov](https://github.com/ruslanarabov) <sub>&#64;ruslanarabov</sub> | **88** | 57 | 2 | 0 | 0 |
-| 391 | [Nariman Huseynov](https://github.com/hnariman) <sub>&#64;hnariman</sub> | **88** | 44 | 4 | 3 | 1 |
-| 392 | [Alihuseyin Quliyev](https://github.com/aliquli07) <sub>&#64;aliquli07</sub> | **88** | 37 | 0 | 0 | 0 |
-| 393 | [Kamil Abiyev](https://github.com/AbiyevKamil) <sub>&#64;AbiyevKamil</sub> | **87** | 87 | 0 | 0 | 0 |
-| 394 | [Arturk Mammadli](https://github.com/erturkmemmedli) <sub>&#64;erturkmemmedli</sub> | **87** | 85 | 0 | 0 | 0 |
+| 377 | [Yasin Vəliyev](https://github.com/YasinVeliyev) <sub>&#64;YasinVeliyev</sub> | **93** | 71 | 8 | 7 | 0 |
+| 378 | [invariant-dev-code](https://github.com/invariant-dev-code) <sub>&#64;invariant-dev-code</sub> | **93** | 59 | 0 | 0 | 0 |
+| 379 | [Jeyhun Jeyhunzade](https://github.com/jeyhunjeyhunzade) <sub>&#64;jeyhunjeyhunzade</sub> | **93** | 39 | 52 | 0 | 1 |
+| 380 | [Murad Nuhzada](https://github.com/MuradNuh-zada) <sub>&#64;MuradNuh-zada</sub> | **92** | 76 | 13 | 0 | 0 |
+| 381 | [Elchin Abilov](https://github.com/elchinabilov) <sub>&#64;elchinabilov</sub> | **92** | 72 | 4 | 0 | 5 |
+| 382 | [Turan Heydarli](https://github.com/turanheydarli) <sub>&#64;turanheydarli</sub> | **92** | 70 | 11 | 7 | 3 |
+| 383 | [sergey-chekriy](https://github.com/sergey-chekriy) <sub>&#64;sergey-chekriy</sub> | **90** | 77 | 0 | 0 | 0 |
+| 384 | [H.C.S (Holy Christopher Steven)](https://github.com/vibehacker88) <sub>&#64;vibehacker88</sub> | **90** | 70 | 0 | 0 | 0 |
+| 385 | [Mahammad Ibrahimli](https://github.com/mahammad-ibrahimli) <sub>&#64;mahammad-ibrahimli</sub> | **89** | 32 | 3 | 1 | 0 |
+| 386 | [Behruz Gurbanli](https://github.com/behruzgurbanli) <sub>&#64;behruzgurbanli</sub> | **88** | 76 | 0 | 0 | 1 |
+| 387 | [Imran Rasulzade](https://github.com/imranrasulzade) <sub>&#64;imranrasulzade</sub> | **88** | 72 | 3 | 0 | 0 |
+| 388 | [Tariel Shiraliyev](https://github.com/tariel2208) <sub>&#64;tariel2208</sub> | **88** | 62 | 0 | 0 | 0 |
+| 389 | [Ruslan Arabov](https://github.com/ruslanarabov) <sub>&#64;ruslanarabov</sub> | **88** | 57 | 2 | 0 | 0 |
+| 390 | [Nariman Huseynov](https://github.com/hnariman) <sub>&#64;hnariman</sub> | **88** | 44 | 4 | 3 | 1 |
+| 391 | [Alihuseyin Quliyev](https://github.com/aliquli07) <sub>&#64;aliquli07</sub> | **88** | 37 | 0 | 0 | 0 |
+| 392 | [Kamil Abiyev](https://github.com/AbiyevKamil) <sub>&#64;AbiyevKamil</sub> | **87** | 87 | 0 | 0 | 0 |
+| 393 | [Arturk Mammadli](https://github.com/erturkmemmedli) <sub>&#64;erturkmemmedli</sub> | **87** | 85 | 0 | 0 | 0 |
+| 394 | [Matin Gardashov](https://github.com/MetinQardasov11) <sub>&#64;MetinQardasov11</sub> | **87** | 78 | 0 | 0 | 0 |
 | 395 | [Elcan Mammadov](https://github.com/elcanmammadov) <sub>&#64;elcanmammadov</sub> | **87** | 76 | 0 | 0 | 0 |
 | 396 | [Resul](https://github.com/SamedovResul) <sub>&#64;SamedovResul</sub> | **86** | 80 | 0 | 0 | 0 |
 | 397 | [Kanan Yusubov](https://github.com/thisisyusub) <sub>&#64;thisisyusub</sub> | **86** | 73 | 1 | 0 | 3 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,313 of 2,493 discovered developers (1,180 awaiting measurement).
+- **Measured:** 1,313 of 2,489 discovered developers (1,176 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 89 of 185 in round 1.

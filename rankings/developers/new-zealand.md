@@ -782,11 +782,11 @@
 | 148 | [Emiliano Borghi](https://github.com/eborghi10) <sub>&#64;eborghi10</sub> | **192** | 138 | <sub>Blenheim, New Zealand</sub> |
 | 149 | [Ackermann Yuriy](https://github.com/yackermann) <sub>&#64;yackermann</sub> | **190** | 79 | <sub>Aotearoa / NZ</sub> |
 | 150 | [Joseph Wynn](https://github.com/wildlyinaccurate) <sub>&#64;wildlyinaccurate</sub> | **189** | 79 | <sub>Ōtautahi</sub> |
-| 151 | [Pourya](https://github.com/0xpourya) <sub>&#64;0xpourya</sub> | **188** | 40 | <sub>New Zealand</sub> |
-| 152 | [Anders Langlands](https://github.com/anderslanglands) <sub>&#64;anderslanglands</sub> | **187** | 90 | <sub>Wellington, New Zealand</sub> |
-| 153 | [John Gee](https://github.com/shadowspawn) <sub>&#64;shadowspawn</sub> | **185** | 18 | <sub>Dunedin, New Zealand</sub> |
-| 154 | [Karl von Randow](https://github.com/karlvr) <sub>&#64;karlvr</sub> | **184** | 210 | <sub>Auckland, New Zealand</sub> |
-| 155 | [Artem Novitckii](https://github.com/artemnovitckii) <sub>&#64;artemnovitckii</sub> | **182** | 32 | <sub>Auckland, New Zealand</sub> |
+| 151 | [Anders Langlands](https://github.com/anderslanglands) <sub>&#64;anderslanglands</sub> | **187** | 90 | <sub>Wellington, New Zealand</sub> |
+| 152 | [Pourya](https://github.com/0xpourya) <sub>&#64;0xpourya</sub> | **187** | 40 | <sub>New Zealand</sub> |
+| 153 | [Artem Novitckii](https://github.com/artemnovitckii) <sub>&#64;artemnovitckii</sub> | **187** | 32 | <sub>Auckland, New Zealand</sub> |
+| 154 | [John Gee](https://github.com/shadowspawn) <sub>&#64;shadowspawn</sub> | **185** | 18 | <sub>Dunedin, New Zealand</sub> |
+| 155 | [Karl von Randow](https://github.com/karlvr) <sub>&#64;karlvr</sub> | **184** | 212 | <sub>Auckland, New Zealand</sub> |
 | 156 | [Ben](https://github.com/bscottnz) <sub>&#64;bscottnz</sub> | **182** | 22 | <sub>New Zealand</sub> |
 | 157 | [Hack the Clown](https://github.com/hacktheclown) <sub>&#64;hacktheclown</sub> | **181** | 4 | <sub>New Zealand</sub> |
 | 158 | [Mike Taves](https://github.com/mwtoews) <sub>&#64;mwtoews</sub> | **180** | 263 | <sub>Wellington, New Zealand</sub> |
@@ -1008,7 +1008,7 @@
 | 366 | [David Antliff](https://github.com/DavidAntliff) <sub>&#64;DavidAntliff</sub> | **88** | 99 | <sub>New Zealand</sub> |
 | 367 | [Thomas Zhou](https://github.com/changchang) <sub>&#64;changchang</sub> | **88** | 20 | <sub>Auckland, New Zealand</sub> |
 | 368 | [Diego Maximiliano](https://github.com/diemax) <sub>&#64;diemax</sub> | **88** | 14 | <sub>New Zealand</sub> |
-| 369 | [Shane Holloman](https://github.com/shaneholloman) <sub>&#64;shaneholloman</sub> | **87** | 2,807 | <sub>Wellington, NZ</sub> |
+| 369 | [Shane Holloman](https://github.com/shaneholloman) <sub>&#64;shaneholloman</sub> | **87** | 2,816 | <sub>Wellington, NZ</sub> |
 | 370 | [Jessica Hamilton](https://github.com/jessicah) <sub>&#64;jessicah</sub> | **87** | 199 | <sub>New Zealand</sub> |
 | 371 | [Shivan Sivakumaran](https://github.com/shivan-s) <sub>&#64;shivan-s</sub> | **87** | 73 | <sub>New Zealand</sub> |
 | 372 | [Heitor Murilo Gomes](https://github.com/hmgomes) <sub>&#64;hmgomes</sub> | **87** | 23 | <sub>New Zealand</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

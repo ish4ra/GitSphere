@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟢 643</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟢 642</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1644,18 +1644,18 @@
 | 986 | [Kevin Appadoo](https://github.com/kevin-appadoo) <sub>&#64;kevin-appadoo</sub> | **0** | 5 | <sub>Mauritius</sub> |
 | 987 | [Himanish Loll](https://github.com/L15ami) <sub>&#64;L15ami</sub> | **0** | 5 | <sub>Mauritius</sub> |
 | 988 | [Edward](https://github.com/MrOpoku) <sub>&#64;MrOpoku</sub> | **0** | 5 | <sub>Mauritius</sub> |
-| 989 | [Olivier Sin Fai Lam](https://github.com/oliviersfl) <sub>&#64;oliviersfl</sub> | **0** | 5 | <sub>Mauritius</sub> |
-| 990 | [Ouzayr](https://github.com/ouzayr) <sub>&#64;ouzayr</sub> | **0** | 5 | <sub>Mauritius</sub> |
-| 991 | [Peshal Singh Unmole (Manav)](https://github.com/PeshalSinghUnmole) <sub>&#64;PeshalSinghUnmole</sub> | **0** | 5 | <sub>Mauritius</sub> |
-| 992 | [Benoit Petit](https://github.com/petitbenoit) <sub>&#64;petitbenoit</sub> | **0** | 5 | <sub>Mauritius</sub> |
-| 993 | [Priteesh](https://github.com/pritmoksh) <sub>&#64;pritmoksh</sub> | **0** | 5 | <sub>Mauritius</sub> |
-| 994 | [Ravi Durga Prasad](https://github.com/RaviDurgaPrasad160) <sub>&#64;RaviDurgaPrasad160</sub> | **0** | 5 | <sub>Mauritius</sub> |
-| 995 | [Rodrick Roggers Mosha](https://github.com/Rodrick2005) <sub>&#64;Rodrick2005</sub> | **0** | 5 | <sub>St Pieree, Mauritius</sub> |
-| 996 | [Uttam Torry](https://github.com/sarva-uttam) <sub>&#64;sarva-uttam</sub> | **0** | 5 | <sub>Reservoir Rd, Roche Terre, Rive…</sub> |
-| 997 | [Shesh Ramtohul](https://github.com/shesh19) <sub>&#64;shesh19</sub> | **0** | 5 | <sub>Mauritius</sub> |
-| 998 | [Jeff](https://github.com/stephneu) <sub>&#64;stephneu</sub> | **0** | 5 | <sub>Mauritius</sub> |
-| 999 | [Trilesh19](https://github.com/Trilesh19) <sub>&#64;Trilesh19</sub> | **0** | 5 | <sub>Mauritius</sub> |
-| 1000 | [varshan](https://github.com/varshan-13) <sub>&#64;varshan-13</sub> | **0** | 5 | <sub>Mauritius</sub> |
+| 989 | [akshay](https://github.com/Nundoochan) <sub>&#64;Nundoochan</sub> | **0** | 5 | <sub>Mauritius</sub> |
+| 990 | [Olivier Sin Fai Lam](https://github.com/oliviersfl) <sub>&#64;oliviersfl</sub> | **0** | 5 | <sub>Mauritius</sub> |
+| 991 | [Ouzayr](https://github.com/ouzayr) <sub>&#64;ouzayr</sub> | **0** | 5 | <sub>Mauritius</sub> |
+| 992 | [Peshal Singh Unmole (Manav)](https://github.com/PeshalSinghUnmole) <sub>&#64;PeshalSinghUnmole</sub> | **0** | 5 | <sub>Mauritius</sub> |
+| 993 | [Benoit Petit](https://github.com/petitbenoit) <sub>&#64;petitbenoit</sub> | **0** | 5 | <sub>Mauritius</sub> |
+| 994 | [Priteesh](https://github.com/pritmoksh) <sub>&#64;pritmoksh</sub> | **0** | 5 | <sub>Mauritius</sub> |
+| 995 | [Ravi Durga Prasad](https://github.com/RaviDurgaPrasad160) <sub>&#64;RaviDurgaPrasad160</sub> | **0** | 5 | <sub>Mauritius</sub> |
+| 996 | [Rodrick Roggers Mosha](https://github.com/Rodrick2005) <sub>&#64;Rodrick2005</sub> | **0** | 5 | <sub>St Pieree, Mauritius</sub> |
+| 997 | [Uttam Torry](https://github.com/sarva-uttam) <sub>&#64;sarva-uttam</sub> | **0** | 5 | <sub>Reservoir Rd, Roche Terre, Rive…</sub> |
+| 998 | [Shesh Ramtohul](https://github.com/shesh19) <sub>&#64;shesh19</sub> | **0** | 5 | <sub>Mauritius</sub> |
+| 999 | [Jeff](https://github.com/stephneu) <sub>&#64;stephneu</sub> | **0** | 5 | <sub>Mauritius</sub> |
+| 1000 | [Trilesh19](https://github.com/Trilesh19) <sub>&#64;Trilesh19</sub> | **0** | 5 | <sub>Mauritius</sub> |
 
 </details>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,363 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,362 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

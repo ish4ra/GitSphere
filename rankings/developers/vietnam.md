@@ -843,8 +843,8 @@
 | 209 | [Quang Nguyễn](https://github.com/quangnh89) <sub>&#64;quangnh89</sub> | **195** | 85 | <sub>Hanoi, Vietnam</sub> |
 | 210 | [dung](https://github.com/tiendunghn6666) <sub>&#64;tiendunghn6666</sub> | **195** | 5 | <sub>dong anh</sub> |
 | 211 | [vutramy9x](https://github.com/nguyenthoi9x) <sub>&#64;nguyenthoi9x</sub> | **195** | 1 | <sub>Viet Nam</sub> |
-| 212 | [Le Dang Nhat Tien](https://github.com/nhat-tien) <sub>&#64;nhat-tien</sub> | **193** | 39 | <sub>Vietnam</sub> |
-| 213 | [Thanh Tran](https://github.com/trongthanh) <sub>&#64;trongthanh</sub> | **192** | 107 | <sub>Ho Chi Minh city, Vietnam</sub> |
+| 212 | [Thanh Tran](https://github.com/trongthanh) <sub>&#64;trongthanh</sub> | **192** | 107 | <sub>Ho Chi Minh city, Vietnam</sub> |
+| 213 | [Le Dang Nhat Tien](https://github.com/nhat-tien) <sub>&#64;nhat-tien</sub> | **192** | 39 | <sub>Vietnam</sub> |
 | 214 | [lam](https://github.com/duclamhn6666) <sub>&#64;duclamhn6666</sub> | **192** | 5 | <sub>bac giang</sub> |
 | 215 | [Tai Do](https://github.com/dntai) <sub>&#64;dntai</sub> | **189** | 388 | <sub>Saigon University, Vietnam</sub> |
 | 216 | [Le Van Hoang](https://github.com/hoang8f) <sub>&#64;hoang8f</sub> | **188** | 54 | <sub>Hà Nội</sub> |
@@ -859,13 +859,13 @@
 | 225 | [Hoang Manh Khiem](https://github.com/hoangmanhkhiem) <sub>&#64;hoangmanhkhiem</sub> | **183** | 202 | <sub>Ha Noi, Viet Nam</sub> |
 | 226 | [Quan Nguyen](https://github.com/anhquan291) <sub>&#64;anhquan291</sub> | **183** | 102 | <sub>Ho Chi Minh City</sub> |
 | 227 | [Cody](https://github.com/anhthii) <sub>&#64;anhthii</sub> | **183** | 67 | <sub>Ho Chi Minh, Viet Nam</sub> |
-| 228 | [Huy Minh](https://github.com/hmtheboy154) <sub>&#64;hmtheboy154</sub> | **182** | 153 | <sub>Hai Duong, VN</sub> |
-| 229 | [Duoc Nguyen](https://github.com/nguyenvanduocit) <sub>&#64;nguyenvanduocit</sub> | **181** | 505 | <sub>Việt Nam</sub> |
-| 230 | [Khanh Tran](https://github.com/khanhtc1202) <sub>&#64;khanhtc1202</sub> | **181** | 163 | <sub>Hanoi, Vietnam</sub> |
-| 231 | [Alex Nguyễn](https://github.com/8syncdev) <sub>&#64;8syncdev</sub> | **181** | 53 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 232 | [Tuan Nguyen](https://github.com/natuanorg) <sub>&#64;natuanorg</sub> | **180** | 242 | <sub>Ha Noi</sub> |
-| 233 | [Huynh Duc Duy](https://github.com/huynhducduy) <sub>&#64;huynhducduy</sub> | **180** | 60 | <sub>Ho Chi Minh City, Viet Nam</sub> |
-| 234 | [Le Dinh Trung](https://github.com/dtrung98) <sub>&#64;dtrung98</sub> | **180** | 21 | <sub>HCMC, Vietnam</sub> |
+| 228 | [Khanh Tran](https://github.com/khanhtc1202) <sub>&#64;khanhtc1202</sub> | **182** | 163 | <sub>Hanoi, Vietnam</sub> |
+| 229 | [Huy Minh](https://github.com/hmtheboy154) <sub>&#64;hmtheboy154</sub> | **182** | 154 | <sub>Hai Duong, VN</sub> |
+| 230 | [Duoc Nguyen](https://github.com/nguyenvanduocit) <sub>&#64;nguyenvanduocit</sub> | **181** | 506 | <sub>Việt Nam</sub> |
+| 231 | [Alex Nguyễn](https://github.com/8syncdev) <sub>&#64;8syncdev</sub> | **181** | 54 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 232 | [Huynh Duc Duy](https://github.com/huynhducduy) <sub>&#64;huynhducduy</sub> | **180** | 62 | <sub>Ho Chi Minh City, Viet Nam</sub> |
+| 233 | [Le Dinh Trung](https://github.com/dtrung98) <sub>&#64;dtrung98</sub> | **180** | 21 | <sub>HCMC, Vietnam</sub> |
+| 234 | [Tuan Nguyen](https://github.com/natuanorg) <sub>&#64;natuanorg</sub> | **179** | 242 | <sub>Ha Noi</sub> |
 | 235 | [Oanh Nguyen](https://github.com/oanhnn) <sub>&#64;oanhnn</sub> | **178** | 103 | <sub>Hanoi City, Vietnam</sub> |
 | 236 | [Vo Duy Tuan](https://github.com/voduytuan) <sub>&#64;voduytuan</sub> | **178** | 55 | <sub>Vietnam</sub> |
 | 237 | [Nguyen Hoang Ha Vy](https://github.com/nguyenhoanghavy) <sub>&#64;nguyenhoanghavy</sub> | **178** | 5 | <sub>Hanoi</sub> |
@@ -1090,10 +1090,10 @@
 | 448 | [Near Huscarl](https://github.com/NearHuscarl) <sub>&#64;NearHuscarl</sub> | **105** | 110 | <sub>HCM City - Vietnam</sub> |
 | 449 | [Thanh Pham](https://github.com/zlatanpham) <sub>&#64;zlatanpham</sub> | **105** | 81 | <sub>HCMC, Vietnam</sub> |
 | 450 | [Hai Nguyen](https://github.com/ng-hai) <sub>&#64;ng-hai</sub> | **105** | 8 | <sub>Saigon, Vietnam</sub> |
-| 451 | [Trần Minh Tuấn](https://github.com/tuantmtb) <sub>&#64;tuantmtb</sub> | **104** | 54 | <sub>Hanoi, Vietnam</sub> |
-| 452 | [Anh Quân](https://github.com/dangquanuet) <sub>&#64;dangquanuet</sub> | **104** | 52 | <sub>Hanoi, VIetnam</sub> |
-| 453 | [Long Nguyen](https://github.com/olragon) <sub>&#64;olragon</sub> | **103** | 146 | <sub>Ho Chi Minh City, Viet Nam</sub> |
-| 454 | [Nguyễn Xuân Trường](https://github.com/trgkyle) <sub>&#64;trgkyle</sub> | **103** | 118 | <sub>Ha Noi</sub> |
+| 451 | [Nguyễn Xuân Trường](https://github.com/trgkyle) <sub>&#64;trgkyle</sub> | **104** | 118 | <sub>Ha Noi</sub> |
+| 452 | [Trần Minh Tuấn](https://github.com/tuantmtb) <sub>&#64;tuantmtb</sub> | **104** | 54 | <sub>Hanoi, Vietnam</sub> |
+| 453 | [Anh Quân](https://github.com/dangquanuet) <sub>&#64;dangquanuet</sub> | **104** | 52 | <sub>Hanoi, VIetnam</sub> |
+| 454 | [Long Nguyen](https://github.com/olragon) <sub>&#64;olragon</sub> | **103** | 146 | <sub>Ho Chi Minh City, Viet Nam</sub> |
 | 455 | [Htet Naing (Rex)](https://github.com/rex-9) <sub>&#64;rex-9</sub> | **103** | 108 | <sub>Vietnam</sub> |
 | 456 | [nghuyenthevinh2000](https://github.com/nghuyenthevinh2000) <sub>&#64;nghuyenthevinh2000</sub> | **103** | 100 | <sub>Ha Noi, Viet Nam</sub> |
 | 457 | [Hai Thanh Ly](https://github.com/haithanhly) <sub>&#64;haithanhly</sub> | **103** | 76 | <sub>Da Nang</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -305,19 +305,19 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/RoroPama"><img src="https://avatars.githubusercontent.com/u/138755246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoroPama"><b>Rolic PAMA</b></a><br><sub>&#64;RoroPama · 3 followers</sub></td>
-<td align="right"><b>353</b></td>
-<td align="right">290</td>
-<td align="right">63</td>
+<td><a href="https://github.com/sefimiakanda"><img src="https://avatars.githubusercontent.com/u/207738660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sefimiakanda"><b>Fidèle Miakanda</b></a><br><sub>&#64;sefimiakanda · 13 followers</sub></td>
+<td align="right"><b>347</b></td>
+<td align="right">312</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/sefimiakanda"><img src="https://avatars.githubusercontent.com/u/207738660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sefimiakanda"><b>Fidèle Miakanda</b></a><br><sub>&#64;sefimiakanda · 13 followers</sub></td>
+<td><a href="https://github.com/RoroPama"><img src="https://avatars.githubusercontent.com/u/138755246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoroPama"><b>Rolic PAMA</b></a><br><sub>&#64;RoroPama · 3 followers</sub></td>
 <td align="right"><b>347</b></td>
-<td align="right">312</td>
-<td align="right">1</td>
+<td align="right">285</td>
+<td align="right">62</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

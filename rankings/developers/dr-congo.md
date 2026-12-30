@@ -73,7 +73,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/Kgermando"><img src="https://avatars.githubusercontent.com/u/36142147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kgermando"><b>Kgermain</b></a><br><sub>&#64;Kgermando</sub></td>
+<td><a href="https://github.com/Kgermando"><img src="https://avatars.githubusercontent.com/u/36142147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kgermando"><b>KGermando</b></a><br><sub>&#64;Kgermando</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">99</td>
 <td><sub>Kinshasa</sub></td>

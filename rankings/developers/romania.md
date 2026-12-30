@@ -749,9 +749,9 @@
 | 115 | [Elian Doran](https://github.com/eliandoran) <sub>&#64;eliandoran</sub> | **186** | 74 | <sub>Sibiu, Romania</sub> |
 | 116 | [Marius Bancila](https://github.com/mariusbancila) <sub>&#64;mariusbancila</sub> | **185** | 20 | <sub>Romania</sub> |
 | 117 | [Bogdan Dinu](https://github.com/badu) <sub>&#64;badu</sub> | **184** | 69 | <sub>Brașov, Romania</sub> |
-| 118 | [Simon Catalin](https://github.com/kTz1) <sub>&#64;kTz1</sub> | **181** | 72 | <sub>Romania</sub> |
-| 119 | [Marius Nicolae](https://github.com/bytao7mao) <sub>&#64;bytao7mao</sub> | **181** | 47 | <sub>Bucharest</sub> |
-| 120 | [Mihaela Chiculita](https://github.com/MihaelaChicu) <sub>&#64;MihaelaChicu</sub> | **181** | 22 | <sub>Bucharest, Romania</sub> |
+| 118 | [Mihaela Chiculita](https://github.com/MihaelaChicu) <sub>&#64;MihaelaChicu</sub> | **182** | 22 | <sub>Bucharest, Romania</sub> |
+| 119 | [Simon Catalin](https://github.com/kTz1) <sub>&#64;kTz1</sub> | **181** | 72 | <sub>Romania</sub> |
+| 120 | [Marius Nicolae](https://github.com/bytao7mao) <sub>&#64;bytao7mao</sub> | **181** | 47 | <sub>Bucharest</sub> |
 | 121 | [Adrian Iftode](https://github.com/adrianiftode) <sub>&#64;adrianiftode</sub> | **180** | 47 | <sub>Iași, Romania</sub> |
 | 122 | [Adrian Voicu](https://github.com/avenirer) <sub>&#64;avenirer</sub> | **179** | 58 | <sub>Romania</sub> |
 | 123 | [Theodora Cristea](https://github.com/Theodora-11) <sub>&#64;Theodora-11</sub> | **179** | 18 | <sub>Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

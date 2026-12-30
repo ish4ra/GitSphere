@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 937</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 940</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -773,15 +773,15 @@
 | 139 | [Abdulshakur Ahmed](https://github.com/hanadderia) <sub>&#64;hanadderia</sub> | **19** | 4 | <sub>Mogadishu, Somalia</sub> |
 | 140 | [Mohamed Muhudin](https://github.com/Haashimi) <sub>&#64;Haashimi</sub> | **18** | 64 | <sub>mogadishu somalia</sub> |
 | 141 | [Sir Ayub](https://github.com/Sir-ayuub) <sub>&#64;Sir-ayuub</sub> | **18** | 45 | <sub>Somalia</sub> |
-| 142 | [Ahmed&#95;hefow](https://github.com/hefow) <sub>&#64;hefow</sub> | **18** | 31 | <sub>mogadishu</sub> |
-| 143 | [aden mohamoud](https://github.com/shaybka) <sub>&#64;shaybka</sub> | **18** | 27 | <sub>Galkio-somalia</sub> |
-| 144 | [Mohamed Abdirahman](https://github.com/monadaara) <sub>&#64;monadaara</sub> | **18** | 25 | <sub>Mogadishu-Somalia</sub> |
-| 145 | [Ayanle](https://github.com/ducesane) <sub>&#64;ducesane</sub> | **18** | 16 | <sub>Somalia , Mogadishu</sub> |
-| 146 | [Somali-Hacker](https://github.com/Somali-Hacker) <sub>&#64;Somali-Hacker</sub> | **18** | 11 | <sub>Somalia</sub> |
-| 147 | [Sadaq Elmi](https://github.com/SadaqElmi) <sub>&#64;SadaqElmi</sub> | **17** | 53 | <sub>Mogadishu-Somalia</sub> |
-| 148 | [Hafsa Hassan Ahmed](https://github.com/hafsahassan23) <sub>&#64;hafsahassan23</sub> | **17** | 50 | <sub>Mogadishu-Somalia</sub> |
-| 149 | [Fadumo Abdirahman Ali](https://github.com/faatima30) <sub>&#64;faatima30</sub> | **17** | 37 | <sub>Mogadishu Somalia</sub> |
-| 150 | [Saed](https://github.com/imsacid) <sub>&#64;imsacid</sub> | **17** | 35 | <sub>Mogadishu, Somalia</sub> |
+| 142 | [Saed](https://github.com/imsacid) <sub>&#64;imsacid</sub> | **18** | 35 | <sub>Mogadishu, Somalia</sub> |
+| 143 | [Ahmed&#95;hefow](https://github.com/hefow) <sub>&#64;hefow</sub> | **18** | 31 | <sub>mogadishu</sub> |
+| 144 | [aden mohamoud](https://github.com/shaybka) <sub>&#64;shaybka</sub> | **18** | 27 | <sub>Galkio-somalia</sub> |
+| 145 | [Mohamed Abdirahman](https://github.com/monadaara) <sub>&#64;monadaara</sub> | **18** | 25 | <sub>Mogadishu-Somalia</sub> |
+| 146 | [Ayanle](https://github.com/ducesane) <sub>&#64;ducesane</sub> | **18** | 16 | <sub>Somalia , Mogadishu</sub> |
+| 147 | [Somali-Hacker](https://github.com/Somali-Hacker) <sub>&#64;Somali-Hacker</sub> | **18** | 11 | <sub>Somalia</sub> |
+| 148 | [Sadaq Elmi](https://github.com/SadaqElmi) <sub>&#64;SadaqElmi</sub> | **17** | 53 | <sub>Mogadishu-Somalia</sub> |
+| 149 | [Hafsa Hassan Ahmed](https://github.com/hafsahassan23) <sub>&#64;hafsahassan23</sub> | **17** | 50 | <sub>Mogadishu-Somalia</sub> |
+| 150 | [Fadumo Abdirahman Ali](https://github.com/faatima30) <sub>&#64;faatima30</sub> | **17** | 37 | <sub>Mogadishu Somalia</sub> |
 | 151 | [Abdimahad Nuur Elmi](https://github.com/Cabdimahad) <sub>&#64;Cabdimahad</sub> | **17** | 31 | <sub>Mogadishu, Banadir, Somalia</sub> |
 | 152 | [Fahad M. A. Albasrawie](https://github.com/fahad-albasrawie) <sub>&#64;fahad-albasrawie</sub> | **17** | 25 | <sub>Somalia</sub> |
 | 153 | [Abdullahidirie](https://github.com/cabduali) <sub>&#64;cabduali</sub> | **17** | 21 | <sub>Somalia</sub> |
@@ -1169,91 +1169,91 @@
 | 519 | [tvoja-mami](https://github.com/tvoja-mami) <sub>&#64;tvoja-mami</sub> | **4** | 5 | <sub>Somalia</sub> |
 | 520 | [Fatima Abdirahim Farah](https://github.com/fatmafanni387) <sub>&#64;fatmafanni387</sub> | **4** | 4 | <sub>Mogadisho Banadir Somalia</sub> |
 | 521 | [Hamdiya Ahmad](https://github.com/Queen-hamduush) <sub>&#64;Queen-hamduush</sub> | **4** | 4 | <sub>Qardho Bari Somalia</sub> |
-| 522 | [ABDIKIIM DEK](https://github.com/abdikariimdek) <sub>&#64;abdikariimdek</sub> | **4** | 3 | <sub>Hargaisa somalia</sub> |
-| 523 | [Adna Mohamed Osman](https://github.com/adnamaos) <sub>&#64;adnamaos</sub> | **4** | 3 | <sub>Somalia</sub> |
-| 524 | [Ahmet Abdirizak](https://github.com/AhmetCreativity) <sub>&#64;AhmetCreativity</sub> | **4** | 3 | <sub>somalia</sub> |
-| 525 | [H. M. Hassan](https://github.com/samakaby) <sub>&#64;samakaby</sub> | **4** | 3 | <sub>Mogadishu</sub> |
-| 526 | [Sumaya Mohamed Abshir](https://github.com/Somia-Moha) <sub>&#64;Somia-Moha</sub> | **4** | 3 | <sub>Mogadishu,Somalia</sub> |
-| 527 | [Mohamet Abdi Egah](https://github.com/egeh143) <sub>&#64;egeh143</sub> | **4** | 2 | <sub>Hargeisa-Somalia</sub> |
-| 528 | [Gows barre](https://github.com/Gowsb) <sub>&#64;Gowsb</sub> | **4** | 2 | <sub>Somalia</sub> |
-| 529 | [maryan xasan jimale](https://github.com/maryanjimale959-lab) <sub>&#64;maryanjimale959-lab</sub> | **4** | 2 | <sub>somalia</sub> |
-| 530 | [Salmaan Mohamed Abdishakur](https://github.com/123SalmanSmc) <sub>&#64;123SalmanSmc</sub> | **4** | 1 | <sub>Somalia</sub> |
-| 531 | [Attack](https://github.com/Attack-tor) <sub>&#64;Attack-tor</sub> | **4** | 1 | <sub>mogdisho/somalia</sub> |
-| 532 | [yahye khan](https://github.com/khaire90) <sub>&#64;khaire90</sub> | **4** | 1 | <sub>somalia</sub> |
-| 533 | [Yusuf M. Sagaar](https://github.com/proyousseph) <sub>&#64;proyousseph</sub> | **4** | 1 | <sub>Mogadishu, Somalia</sub> |
-| 534 | [SaxanSaxo Technology](https://github.com/saxansaxo) <sub>&#64;saxansaxo</sub> | **4** | 1 | <sub>Somalia</sub> |
-| 535 | [Abdikani A Jama](https://github.com/abdikani-00) <sub>&#64;abdikani-00</sub> | **4** | 0 | <sub>Borama , Somaliland</sub> |
-| 536 | [Salman Yonis Yusuf](https://github.com/salmanyonis1215) <sub>&#64;salmanyonis1215</sub> | **3** | 81 | <sub>Mogadishu-Somalia</sub> |
-| 537 | [sumeya abdullahi](https://github.com/somiaapdalla) <sub>&#64;somiaapdalla</sub> | **3** | 58 | <sub>somalia</sub> |
-| 538 | [Bashir Mahad](https://github.com/basheir) <sub>&#64;basheir</sub> | **3** | 53 | <sub>Somalia</sub> |
-| 539 | [Abdifitah Yusuf Mohamud](https://github.com/duceysane10) <sub>&#64;duceysane10</sub> | **3** | 46 | <sub>somalia</sub> |
-| 540 | [Harun Hassan Nor](https://github.com/haaruun-cyber) <sub>&#64;haaruun-cyber</sub> | **3** | 39 | <sub>Mogadishu</sub> |
-| 541 | [Hassen Mohamed A.rahmaan](https://github.com/hassen-bille) <sub>&#64;hassen-bille</sub> | **3** | 34 | <sub>Somalia</sub> |
-| 542 | [Isse Abukar](https://github.com/isse-abukar) <sub>&#64;isse-abukar</sub> | **3** | 30 | <sub>Somalia</sub> |
-| 543 | [Abdiasis farah said](https://github.com/azizarap) <sub>&#64;azizarap</sub> | **3** | 29 | <sub>garowe, puntland, somalia</sub> |
-| 544 | [ISMAIL YUSUF](https://github.com/Ismailabdullahi1) <sub>&#64;Ismailabdullahi1</sub> | **3** | 29 | <sub>Somalia</sub> |
-| 545 | [Abdihafiid Muhammad](https://github.com/Abdihafiid5588) <sub>&#64;Abdihafiid5588</sub> | **3** | 25 | <sub>Mogadishu, Somalia</sub> |
-| 546 | [Hussein Guled](https://github.com/HusseinGuled) <sub>&#64;HusseinGuled</sub> | **3** | 22 | <sub>Mogadishu, Somalia</sub> |
-| 547 | [Najma Muhudiin](https://github.com/najmamuhudin) <sub>&#64;najmamuhudin</sub> | **3** | 22 | <sub>Somalia</sub> |
-| 548 | [Abdisalam Nor](https://github.com/engacs) <sub>&#64;engacs</sub> | **3** | 21 | <sub>Mogadishu - Somalia</sub> |
-| 549 | [Ibrahim Abdulkadir](https://github.com/Ibrahim-Abdulkadir-mohamed) <sub>&#64;Ibrahim-Abdulkadir-mohamed</sub> | **3** | 21 | <sub>somalia</sub> |
-| 550 | [Mohamed Abdi Hassan](https://github.com/m-abdihassan) <sub>&#64;m-abdihassan</sub> | **3** | 21 | <sub>Mogadishu-Somali</sub> |
-| 551 | [Abdullahi ibrahim](https://github.com/abdullahi-dev-so) <sub>&#64;abdullahi-dev-so</sub> | **3** | 20 | <sub>somalia,mugdisho</sub> |
-| 552 | [Ruweyda Musamil Mukhtaar Maxamad](https://github.com/ruwaidacoding123) <sub>&#64;ruwaidacoding123</sub> | **3** | 20 | <sub>Mogadishu</sub> |
-| 553 | [Ibrahim Ali](https://github.com/Alpha-lit) <sub>&#64;Alpha-lit</sub> | **3** | 19 | <sub>Mogadishu-Somalia</sub> |
-| 554 | [Brahim](https://github.com/braahimow) <sub>&#64;braahimow</sub> | **3** | 19 | <sub>Somalia</sub> |
-| 555 | [Mohamed Abdullahi Mohamed](https://github.com/MohamedJowhar) <sub>&#64;MohamedJowhar</sub> | **3** | 19 | <sub>Mogadisho-Somalia</sub> |
-| 556 | [Ayman Tech](https://github.com/aymantech1) <sub>&#64;aymantech1</sub> | **3** | 18 | <sub>Street Number 2 252 Hargeisa, S…</sub> |
-| 557 | [Abdinasir Abdalla Tamhiid](https://github.com/Tamhiid) <sub>&#64;Tamhiid</sub> | **3** | 18 | <sub>Somalia</sub> |
-| 558 | [Amed](https://github.com/amed-elmi-dev) <sub>&#64;amed-elmi-dev</sub> | **3** | 17 | <sub>Mogadishu, Somalia</sub> |
-| 559 | [Musab digale](https://github.com/digale252) <sub>&#64;digale252</sub> | **3** | 17 | <sub>somalia/mogadisho</sub> |
-| 560 | [Yakub Ahmed Yakub](https://github.com/yakubahmed) <sub>&#64;yakubahmed</sub> | **3** | 17 | <sub>Somalia</sub> |
-| 561 | [Mohamed Yousuf Hussein](https://github.com/6302Mohamed) <sub>&#64;6302Mohamed</sub> | **3** | 16 | <sub>Hargeisa, Somalia</sub> |
-| 562 | [Eng Abdirahman Dahir](https://github.com/Abdirahman-git) <sub>&#64;Abdirahman-git</sub> | **3** | 16 | <sub>Bakaaro, Banadir, Mogadishu, So…</sub> |
-| 563 | [Ahmed Abdinur](https://github.com/Ahmed-dev252) <sub>&#64;Ahmed-dev252</sub> | **3** | 15 | <sub>mogadishu</sub> |
-| 564 | [Nuh Ali Ibrahim](https://github.com/cigeke) <sub>&#64;cigeke</sub> | **3** | 15 | <sub>Mogadishu, Somalia</sub> |
-| 565 | [Mohamed Hashi](https://github.com/hashi86) <sub>&#64;hashi86</sub> | **3** | 15 | <sub>Mogadhishu / somalia</sub> |
-| 566 | [Mubarak Caydiid](https://github.com/MubaarigCaydiid) <sub>&#64;MubaarigCaydiid</sub> | **3** | 15 | <sub>Burao</sub> |
-| 567 | [Abdiwahid Gows](https://github.com/abdiwahidgows) <sub>&#64;abdiwahidgows</sub> | **3** | 14 | <sub>Somalia</sub> |
-| 568 | [Abdirahman Ali](https://github.com/abdirahmanali12) <sub>&#64;abdirahmanali12</sub> | **3** | 13 | <sub>Somalia, Mogadishu</sub> |
-| 569 | [Ahmed Hashi Hassan](https://github.com/ahmed-hashi-01) <sub>&#64;ahmed-hashi-01</sub> | **3** | 13 | <sub>Mogadishu,Somalia</sub> |
-| 570 | [Abdijamal Gedi](https://github.com/abdiJamalDev) <sub>&#64;abdiJamalDev</sub> | **3** | 11 | <sub>Mogadishu Somalia</sub> |
-| 571 | [Ayub Abdirashid](https://github.com/AyubAbdirashid) <sub>&#64;AyubAbdirashid</sub> | **3** | 11 | <sub>Bosaso, Somalia</sub> |
-| 572 | [SAKARIYE JAMA](https://github.com/sakijama) <sub>&#64;sakijama</sub> | **3** | 11 | <sub>Somalia</sub> |
-| 573 | [Ahmetweli](https://github.com/Ahmettdev) <sub>&#64;Ahmettdev</sub> | **3** | 10 | <sub>muqdishu , somalia</sub> |
-| 574 | [Hamdani Sharafdin](https://github.com/hamdanisharafdin) <sub>&#64;hamdanisharafdin</sub> | **3** | 10 | <sub>Mogadishu, Somalia</sub> |
-| 575 | [Abdikani Ahmed](https://github.com/abdikani7) <sub>&#64;abdikani7</sub> | **3** | 9 | <sub>Mogadishu, Somalia</sub> |
-| 576 | [cabdinaasir mohamed](https://github.com/cabdinaasir124) <sub>&#64;cabdinaasir124</sub> | **3** | 9 | <sub>mogadishu somalia</sub> |
-| 577 | [Abdisamad Mahamed](https://github.com/samadi59-dev) <sub>&#64;samadi59-dev</sub> | **3** | 9 | <sub>Somalia</sub> |
-| 578 | [Abdishakur Hussain Ali](https://github.com/Shakrahus88) <sub>&#64;Shakrahus88</sub> | **3** | 9 | <sub>Mogadishu , Somali</sub> |
-| 579 | [Ahmed Adam Mohamed](https://github.com/AhmedAdam10) <sub>&#64;AhmedAdam10</sub> | **3** | 8 | <sub>Mogadishu, Somalia</sub> |
-| 580 | [AHMEDKAAL](https://github.com/ahmedkaal) <sub>&#64;ahmedkaal</sub> | **3** | 8 | <sub>Mogadishu-Somalia</sub> |
-| 581 | [Nuur Cali Saqawe](https://github.com/Engsaqawe) <sub>&#64;Engsaqawe</sub> | **3** | 8 | <sub>mogadishu-somalia</sub> |
-| 582 | [Khalid Mohamed Hussein](https://github.com/gaduudow) <sub>&#64;gaduudow</sub> | **3** | 8 | <sub>Mogadishu</sub> |
-| 583 | [Hadi Eyow](https://github.com/hadieyow) <sub>&#64;hadieyow</sub> | **3** | 8 | <sub>Mogadishu</sub> |
-| 584 | [Abdirahman Jajur](https://github.com/MaanJajur) <sub>&#64;MaanJajur</sub> | **3** | 8 | <sub>Garowe-Puntland-Somalia</sub> |
-| 585 | [Mohamed Abdimalik](https://github.com/mabdimalik) <sub>&#64;mabdimalik</sub> | **3** | 8 | <sub>Mogadishu</sub> |
-| 586 | [Mohammad S. Jama](https://github.com/mohamedsaeedjama1-art) <sub>&#64;mohamedsaeedjama1-art</sub> | **3** | 8 | <sub>📍Hargeisa Somalia</sub> |
-| 587 | [Eng Aisha](https://github.com/AishaaAbdi) <sub>&#64;AishaaAbdi</sub> | **3** | 7 | <sub>Somali ,Mogadishu</sub> |
-| 588 | [fatema](https://github.com/AnaazaMusse) <sub>&#64;AnaazaMusse</sub> | **3** | 7 | <sub>somali</sub> |
-| 589 | [Eng-shekeye450](https://github.com/eng-Shekeye450) <sub>&#64;eng-Shekeye450</sub> | **3** | 7 | <sub>Somalia</sub> |
-| 590 | [Chedps](https://github.com/huskaa7) <sub>&#64;huskaa7</sub> | **3** | 7 | <sub>Somalia</sub> |
-| 591 | [kaal110](https://github.com/kaal110) <sub>&#64;kaal110</sub> | **3** | 7 | <sub>Mogadisho,Somalia</sub> |
-| 592 | [Mohamed Ali Mohamed](https://github.com/Mohamedalitifow) <sub>&#64;Mohamedalitifow</sub> | **3** | 7 | <sub>Mogadishu-Somali</sub> |
-| 593 | [YaSh Omar](https://github.com/yahyeShorie) <sub>&#64;yahyeShorie</sub> | **3** | 7 | <sub>Somalia</sub> |
-| 594 | [Abdirizack Hussein Hassan](https://github.com/abaskadev) <sub>&#64;abaskadev</sub> | **3** | 6 | <sub>Mogadishu, Banadir, Somalia</sub> |
-| 595 | [Abdurahman Shiine](https://github.com/abdurahmanshiine) <sub>&#64;abdurahmanshiine</sub> | **3** | 6 | <sub>Hargeisa, Somalia</sub> |
-| 596 | [Hanad Shariif Ali Kaar](https://github.com/MrHanad-Shariif) <sub>&#64;MrHanad-Shariif</sub> | **3** | 6 | <sub>Somalia</sub> |
-| 597 | [Abdikani Ahmed Abdi](https://github.com/Abdikani-Ahmed0) <sub>&#64;Abdikani-Ahmed0</sub> | **3** | 5 | <sub>Mogadishu, Somalia</sub> |
-| 598 | [Aden Muse Mohamoud](https://github.com/AdenTurab) <sub>&#64;AdenTurab</sub> | **3** | 5 | <sub>Somalia</sub> |
-| 599 | [Garame Mohamud](https://github.com/Garsame) <sub>&#64;Garsame</sub> | **3** | 5 | <sub>Mogadisho, Somalia</sub> |
-| 600 | [Hamse Sulup](https://github.com/hamsesulup) <sub>&#64;hamsesulup</sub> | **3** | 5 | <sub>Somalia</sub> |
-| 601 | [Sahal Omar](https://github.com/Mataan7) <sub>&#64;Mataan7</sub> | **3** | 5 | <sub>Borama</sub> |
-| 602 | [Abdifitah Abdullah qasim](https://github.com/Xalliyeinstitute) <sub>&#64;Xalliyeinstitute</sub> | **3** | 5 | <sub>mogdisho/somalia</sub> |
-| 603 | [Amiina Abdinor](https://github.com/Amiina99) <sub>&#64;Amiina99</sub> | **3** | 4 | <sub>Somalia</sub> |
-| 604 | [Abdiaziz Ali Hassan](https://github.com/azuzsom) <sub>&#64;azuzsom</sub> | **3** | 4 | <sub>Mogadishu</sub> |
-| 605 | [Eng-Liban](https://github.com/libanmmuse-glitch) <sub>&#64;libanmmuse-glitch</sub> | **3** | 4 | <sub>Somalia</sub> |
-| 606 | [Eng Mohamed Daahir Ahmed](https://github.com/roble-som) <sub>&#64;roble-som</sub> | **3** | 4 | <sub>Mogadishu, Somalia</sub> |
+| 522 | [Eng Mohamed Daahir Ahmed](https://github.com/roble-som) <sub>&#64;roble-som</sub> | **4** | 4 | <sub>Mogadishu, Somalia</sub> |
+| 523 | [ABDIKIIM DEK](https://github.com/abdikariimdek) <sub>&#64;abdikariimdek</sub> | **4** | 3 | <sub>Hargaisa somalia</sub> |
+| 524 | [Adna Mohamed Osman](https://github.com/adnamaos) <sub>&#64;adnamaos</sub> | **4** | 3 | <sub>Somalia</sub> |
+| 525 | [Ahmet Abdirizak](https://github.com/AhmetCreativity) <sub>&#64;AhmetCreativity</sub> | **4** | 3 | <sub>somalia</sub> |
+| 526 | [H. M. Hassan](https://github.com/samakaby) <sub>&#64;samakaby</sub> | **4** | 3 | <sub>Mogadishu</sub> |
+| 527 | [Sumaya Mohamed Abshir](https://github.com/Somia-Moha) <sub>&#64;Somia-Moha</sub> | **4** | 3 | <sub>Mogadishu,Somalia</sub> |
+| 528 | [Mohamet Abdi Egah](https://github.com/egeh143) <sub>&#64;egeh143</sub> | **4** | 2 | <sub>Hargeisa-Somalia</sub> |
+| 529 | [Gows barre](https://github.com/Gowsb) <sub>&#64;Gowsb</sub> | **4** | 2 | <sub>Somalia</sub> |
+| 530 | [maryan xasan jimale](https://github.com/maryanjimale959-lab) <sub>&#64;maryanjimale959-lab</sub> | **4** | 2 | <sub>somalia</sub> |
+| 531 | [Salmaan Mohamed Abdishakur](https://github.com/123SalmanSmc) <sub>&#64;123SalmanSmc</sub> | **4** | 1 | <sub>Somalia</sub> |
+| 532 | [Attack](https://github.com/Attack-tor) <sub>&#64;Attack-tor</sub> | **4** | 1 | <sub>mogdisho/somalia</sub> |
+| 533 | [yahye khan](https://github.com/khaire90) <sub>&#64;khaire90</sub> | **4** | 1 | <sub>somalia</sub> |
+| 534 | [Yusuf M. Sagaar](https://github.com/proyousseph) <sub>&#64;proyousseph</sub> | **4** | 1 | <sub>Mogadishu, Somalia</sub> |
+| 535 | [SaxanSaxo Technology](https://github.com/saxansaxo) <sub>&#64;saxansaxo</sub> | **4** | 1 | <sub>Somalia</sub> |
+| 536 | [Abdikani A Jama](https://github.com/abdikani-00) <sub>&#64;abdikani-00</sub> | **4** | 0 | <sub>Borama , Somaliland</sub> |
+| 537 | [Salman Yonis Yusuf](https://github.com/salmanyonis1215) <sub>&#64;salmanyonis1215</sub> | **3** | 81 | <sub>Mogadishu-Somalia</sub> |
+| 538 | [sumeya abdullahi](https://github.com/somiaapdalla) <sub>&#64;somiaapdalla</sub> | **3** | 58 | <sub>somalia</sub> |
+| 539 | [Bashir Mahad](https://github.com/basheir) <sub>&#64;basheir</sub> | **3** | 53 | <sub>Somalia</sub> |
+| 540 | [Abdifitah Yusuf Mohamud](https://github.com/duceysane10) <sub>&#64;duceysane10</sub> | **3** | 46 | <sub>somalia</sub> |
+| 541 | [Harun Hassan Nor](https://github.com/haaruun-cyber) <sub>&#64;haaruun-cyber</sub> | **3** | 39 | <sub>Mogadishu</sub> |
+| 542 | [Hassen Mohamed A.rahmaan](https://github.com/hassen-bille) <sub>&#64;hassen-bille</sub> | **3** | 34 | <sub>Somalia</sub> |
+| 543 | [Isse Abukar](https://github.com/isse-abukar) <sub>&#64;isse-abukar</sub> | **3** | 30 | <sub>Somalia</sub> |
+| 544 | [Abdiasis farah said](https://github.com/azizarap) <sub>&#64;azizarap</sub> | **3** | 29 | <sub>garowe, puntland, somalia</sub> |
+| 545 | [ISMAIL YUSUF](https://github.com/Ismailabdullahi1) <sub>&#64;Ismailabdullahi1</sub> | **3** | 29 | <sub>Somalia</sub> |
+| 546 | [Abdihafiid Muhammad](https://github.com/Abdihafiid5588) <sub>&#64;Abdihafiid5588</sub> | **3** | 25 | <sub>Mogadishu, Somalia</sub> |
+| 547 | [Hussein Guled](https://github.com/HusseinGuled) <sub>&#64;HusseinGuled</sub> | **3** | 22 | <sub>Mogadishu, Somalia</sub> |
+| 548 | [Najma Muhudiin](https://github.com/najmamuhudin) <sub>&#64;najmamuhudin</sub> | **3** | 22 | <sub>Somalia</sub> |
+| 549 | [Abdisalam Nor](https://github.com/engacs) <sub>&#64;engacs</sub> | **3** | 21 | <sub>Mogadishu - Somalia</sub> |
+| 550 | [Ibrahim Abdulkadir](https://github.com/Ibrahim-Abdulkadir-mohamed) <sub>&#64;Ibrahim-Abdulkadir-mohamed</sub> | **3** | 21 | <sub>somalia</sub> |
+| 551 | [Mohamed Abdi Hassan](https://github.com/m-abdihassan) <sub>&#64;m-abdihassan</sub> | **3** | 21 | <sub>Mogadishu-Somali</sub> |
+| 552 | [Abdullahi ibrahim](https://github.com/abdullahi-dev-so) <sub>&#64;abdullahi-dev-so</sub> | **3** | 20 | <sub>somalia,mugdisho</sub> |
+| 553 | [Ruweyda Musamil Mukhtaar Maxamad](https://github.com/ruwaidacoding123) <sub>&#64;ruwaidacoding123</sub> | **3** | 20 | <sub>Mogadishu</sub> |
+| 554 | [Ibrahim Ali](https://github.com/Alpha-lit) <sub>&#64;Alpha-lit</sub> | **3** | 19 | <sub>Mogadishu-Somalia</sub> |
+| 555 | [Brahim](https://github.com/braahimow) <sub>&#64;braahimow</sub> | **3** | 19 | <sub>Somalia</sub> |
+| 556 | [Mohamed Abdullahi Mohamed](https://github.com/MohamedJowhar) <sub>&#64;MohamedJowhar</sub> | **3** | 19 | <sub>Mogadisho-Somalia</sub> |
+| 557 | [Ayman Tech](https://github.com/aymantech1) <sub>&#64;aymantech1</sub> | **3** | 18 | <sub>Street Number 2 252 Hargeisa, S…</sub> |
+| 558 | [Abdinasir Abdalla Tamhiid](https://github.com/Tamhiid) <sub>&#64;Tamhiid</sub> | **3** | 18 | <sub>Somalia</sub> |
+| 559 | [Amed](https://github.com/amed-elmi-dev) <sub>&#64;amed-elmi-dev</sub> | **3** | 17 | <sub>Mogadishu, Somalia</sub> |
+| 560 | [Musab digale](https://github.com/digale252) <sub>&#64;digale252</sub> | **3** | 17 | <sub>somalia/mogadisho</sub> |
+| 561 | [Yakub Ahmed Yakub](https://github.com/yakubahmed) <sub>&#64;yakubahmed</sub> | **3** | 17 | <sub>Somalia</sub> |
+| 562 | [Mohamed Yousuf Hussein](https://github.com/6302Mohamed) <sub>&#64;6302Mohamed</sub> | **3** | 16 | <sub>Hargeisa, Somalia</sub> |
+| 563 | [Eng Abdirahman Dahir](https://github.com/Abdirahman-git) <sub>&#64;Abdirahman-git</sub> | **3** | 16 | <sub>Bakaaro, Banadir, Mogadishu, So…</sub> |
+| 564 | [Ahmed Abdinur](https://github.com/Ahmed-dev252) <sub>&#64;Ahmed-dev252</sub> | **3** | 15 | <sub>mogadishu</sub> |
+| 565 | [Nuh Ali Ibrahim](https://github.com/cigeke) <sub>&#64;cigeke</sub> | **3** | 15 | <sub>Mogadishu, Somalia</sub> |
+| 566 | [Mohamed Hashi](https://github.com/hashi86) <sub>&#64;hashi86</sub> | **3** | 15 | <sub>Mogadhishu / somalia</sub> |
+| 567 | [Mubarak Caydiid](https://github.com/MubaarigCaydiid) <sub>&#64;MubaarigCaydiid</sub> | **3** | 15 | <sub>Burao</sub> |
+| 568 | [Abdiwahid Gows](https://github.com/abdiwahidgows) <sub>&#64;abdiwahidgows</sub> | **3** | 14 | <sub>Somalia</sub> |
+| 569 | [Abdirahman Ali](https://github.com/abdirahmanali12) <sub>&#64;abdirahmanali12</sub> | **3** | 13 | <sub>Somalia, Mogadishu</sub> |
+| 570 | [Ahmed Hashi Hassan](https://github.com/ahmed-hashi-01) <sub>&#64;ahmed-hashi-01</sub> | **3** | 13 | <sub>Mogadishu,Somalia</sub> |
+| 571 | [Abdijamal Gedi](https://github.com/abdiJamalDev) <sub>&#64;abdiJamalDev</sub> | **3** | 11 | <sub>Mogadishu Somalia</sub> |
+| 572 | [Ayub Abdirashid](https://github.com/AyubAbdirashid) <sub>&#64;AyubAbdirashid</sub> | **3** | 11 | <sub>Bosaso, Somalia</sub> |
+| 573 | [SAKARIYE JAMA](https://github.com/sakijama) <sub>&#64;sakijama</sub> | **3** | 11 | <sub>Somalia</sub> |
+| 574 | [Ahmetweli](https://github.com/Ahmettdev) <sub>&#64;Ahmettdev</sub> | **3** | 10 | <sub>muqdishu , somalia</sub> |
+| 575 | [Hamdani Sharafdin](https://github.com/hamdanisharafdin) <sub>&#64;hamdanisharafdin</sub> | **3** | 10 | <sub>Mogadishu, Somalia</sub> |
+| 576 | [Abdikani Ahmed](https://github.com/abdikani7) <sub>&#64;abdikani7</sub> | **3** | 9 | <sub>Mogadishu, Somalia</sub> |
+| 577 | [cabdinaasir mohamed](https://github.com/cabdinaasir124) <sub>&#64;cabdinaasir124</sub> | **3** | 9 | <sub>mogadishu somalia</sub> |
+| 578 | [Abdisamad Mahamed](https://github.com/samadi59-dev) <sub>&#64;samadi59-dev</sub> | **3** | 9 | <sub>Somalia</sub> |
+| 579 | [Abdishakur Hussain Ali](https://github.com/Shakrahus88) <sub>&#64;Shakrahus88</sub> | **3** | 9 | <sub>Mogadishu , Somali</sub> |
+| 580 | [Ahmed Adam Mohamed](https://github.com/AhmedAdam10) <sub>&#64;AhmedAdam10</sub> | **3** | 8 | <sub>Mogadishu, Somalia</sub> |
+| 581 | [AHMEDKAAL](https://github.com/ahmedkaal) <sub>&#64;ahmedkaal</sub> | **3** | 8 | <sub>Mogadishu-Somalia</sub> |
+| 582 | [Nuur Cali Saqawe](https://github.com/Engsaqawe) <sub>&#64;Engsaqawe</sub> | **3** | 8 | <sub>mogadishu-somalia</sub> |
+| 583 | [Khalid Mohamed Hussein](https://github.com/gaduudow) <sub>&#64;gaduudow</sub> | **3** | 8 | <sub>Mogadishu</sub> |
+| 584 | [Hadi Eyow](https://github.com/hadieyow) <sub>&#64;hadieyow</sub> | **3** | 8 | <sub>Mogadishu</sub> |
+| 585 | [Abdirahman Jajur](https://github.com/MaanJajur) <sub>&#64;MaanJajur</sub> | **3** | 8 | <sub>Garowe-Puntland-Somalia</sub> |
+| 586 | [Mohamed Abdimalik](https://github.com/mabdimalik) <sub>&#64;mabdimalik</sub> | **3** | 8 | <sub>Mogadishu</sub> |
+| 587 | [Mohammad S. Jama](https://github.com/mohamedsaeedjama1-art) <sub>&#64;mohamedsaeedjama1-art</sub> | **3** | 8 | <sub>📍Hargeisa Somalia</sub> |
+| 588 | [Eng Aisha](https://github.com/AishaaAbdi) <sub>&#64;AishaaAbdi</sub> | **3** | 7 | <sub>Somali ,Mogadishu</sub> |
+| 589 | [fatema](https://github.com/AnaazaMusse) <sub>&#64;AnaazaMusse</sub> | **3** | 7 | <sub>somali</sub> |
+| 590 | [Eng-shekeye450](https://github.com/eng-Shekeye450) <sub>&#64;eng-Shekeye450</sub> | **3** | 7 | <sub>Somalia</sub> |
+| 591 | [Chedps](https://github.com/huskaa7) <sub>&#64;huskaa7</sub> | **3** | 7 | <sub>Somalia</sub> |
+| 592 | [kaal110](https://github.com/kaal110) <sub>&#64;kaal110</sub> | **3** | 7 | <sub>Mogadisho,Somalia</sub> |
+| 593 | [Mohamed Ali Mohamed](https://github.com/Mohamedalitifow) <sub>&#64;Mohamedalitifow</sub> | **3** | 7 | <sub>Mogadishu-Somali</sub> |
+| 594 | [YaSh Omar](https://github.com/yahyeShorie) <sub>&#64;yahyeShorie</sub> | **3** | 7 | <sub>Somalia</sub> |
+| 595 | [Abdirizack Hussein Hassan](https://github.com/abaskadev) <sub>&#64;abaskadev</sub> | **3** | 6 | <sub>Mogadishu, Banadir, Somalia</sub> |
+| 596 | [Abdurahman Shiine](https://github.com/abdurahmanshiine) <sub>&#64;abdurahmanshiine</sub> | **3** | 6 | <sub>Hargeisa, Somalia</sub> |
+| 597 | [Hanad Shariif Ali Kaar](https://github.com/MrHanad-Shariif) <sub>&#64;MrHanad-Shariif</sub> | **3** | 6 | <sub>Somalia</sub> |
+| 598 | [Abdikani Ahmed Abdi](https://github.com/Abdikani-Ahmed0) <sub>&#64;Abdikani-Ahmed0</sub> | **3** | 5 | <sub>Mogadishu, Somalia</sub> |
+| 599 | [Aden Muse Mohamoud](https://github.com/AdenTurab) <sub>&#64;AdenTurab</sub> | **3** | 5 | <sub>Somalia</sub> |
+| 600 | [Garame Mohamud](https://github.com/Garsame) <sub>&#64;Garsame</sub> | **3** | 5 | <sub>Mogadisho, Somalia</sub> |
+| 601 | [Hamse Sulup](https://github.com/hamsesulup) <sub>&#64;hamsesulup</sub> | **3** | 5 | <sub>Somalia</sub> |
+| 602 | [Sahal Omar](https://github.com/Mataan7) <sub>&#64;Mataan7</sub> | **3** | 5 | <sub>Borama</sub> |
+| 603 | [Abdifitah Abdullah qasim](https://github.com/Xalliyeinstitute) <sub>&#64;Xalliyeinstitute</sub> | **3** | 5 | <sub>mogdisho/somalia</sub> |
+| 604 | [Amiina Abdinor](https://github.com/Amiina99) <sub>&#64;Amiina99</sub> | **3** | 4 | <sub>Somalia</sub> |
+| 605 | [Abdiaziz Ali Hassan](https://github.com/azuzsom) <sub>&#64;azuzsom</sub> | **3** | 4 | <sub>Mogadishu</sub> |
+| 606 | [Eng-Liban](https://github.com/libanmmuse-glitch) <sub>&#64;libanmmuse-glitch</sub> | **3** | 4 | <sub>Somalia</sub> |
 | 607 | [Rohaan-tools](https://github.com/Rohaan-Tools) <sub>&#64;Rohaan-Tools</sub> | **3** | 4 | <sub>Somalia</sub> |
 | 608 | [Saleh&#95;Almaqtry](https://github.com/Almaqtry10) <sub>&#64;Almaqtry10</sub> | **3** | 3 | <sub>mogdishu,somalia</sub> |
 | 609 | [Eng Deekh](https://github.com/Eng-Deekh) <sub>&#64;Eng-Deekh</sub> | **3** | 3 | <sub>mogadishu, banaadir, somalia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,557 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,556 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

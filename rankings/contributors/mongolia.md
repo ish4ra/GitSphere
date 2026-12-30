@@ -957,13 +957,13 @@
 | 121 | [togtokhabayar batsvkh](https://github.com/togtokh247) <sub>&#64;togtokh247</sub> | **204** | 116 | 26 | 20 | 28 |
 | 122 | [Ankhbayar](https://github.com/itankhbayar) <sub>&#64;itankhbayar</sub> | **202** | 188 | 0 | 0 | 0 |
 | 123 | [HakuRan](https://github.com/WBhlietue) <sub>&#64;WBhlietue</sub> | **202** | 161 | 14 | 2 | 6 |
-| 124 | [Arkhai Batsuuri](https://github.com/barkhai-ux) <sub>&#64;barkhai-ux</sub> | **200** | 178 | 7 | 1 | 0 |
-| 125 | [tuuk](https://github.com/turuuzbi) <sub>&#64;turuuzbi</sub> | **200** | 160 | 16 | 0 | 0 |
-| 126 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **199** | 54 | 45 | 50 | 31 |
-| 127 | [T.usukhbayr](https://github.com/Baysaass) <sub>&#64;Baysaass</sub> | **198** | 191 | 0 | 0 | 0 |
-| 128 | [Khurelkhuyag](https://github.com/hurelhuyag) <sub>&#64;hurelhuyag</sub> | **198** | 152 | 16 | 0 | 7 |
-| 129 | [zetsu](https://github.com/zetsu19) <sub>&#64;zetsu19</sub> | **198** | 144 | 36 | 0 | 4 |
-| 130 | [Temuulen](https://github.com/battulgamulen-png) <sub>&#64;battulgamulen-png</sub> | **197** | 119 | 23 | 7 | 28 |
+| 124 | [Temuulen](https://github.com/battulgamulen-png) <sub>&#64;battulgamulen-png</sub> | **201** | 124 | 23 | 7 | 28 |
+| 125 | [Arkhai Batsuuri](https://github.com/barkhai-ux) <sub>&#64;barkhai-ux</sub> | **200** | 178 | 7 | 1 | 0 |
+| 126 | [tuuk](https://github.com/turuuzbi) <sub>&#64;turuuzbi</sub> | **200** | 160 | 16 | 0 | 0 |
+| 127 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **199** | 54 | 45 | 50 | 31 |
+| 128 | [T.usukhbayr](https://github.com/Baysaass) <sub>&#64;Baysaass</sub> | **198** | 191 | 0 | 0 | 0 |
+| 129 | [Khurelkhuyag](https://github.com/hurelhuyag) <sub>&#64;hurelhuyag</sub> | **198** | 152 | 16 | 0 | 7 |
+| 130 | [zetsu](https://github.com/zetsu19) <sub>&#64;zetsu19</sub> | **198** | 144 | 36 | 0 | 4 |
 | 131 | [Anudari](https://github.com/Anu0201) <sub>&#64;Anu0201</sub> | **194** | 180 | 2 | 0 | 0 |
 | 132 | [theod](https://github.com/theod0154) <sub>&#64;theod0154</sub> | **178** | 150 | 0 | 0 | 0 |
 | 133 | [Munkhsaikhan](https://github.com/Little01Giant) <sub>&#64;Little01Giant</sub> | **176** | 130 | 41 | 0 | 0 |
@@ -979,11 +979,11 @@
 | 143 | [Anar Tuvshinbayar](https://github.com/anartuvshinbayar) <sub>&#64;anartuvshinbayar</sub> | **156** | 150 | 0 | 0 | 0 |
 | 144 | [Temuujin](https://github.com/temuujin98) <sub>&#64;temuujin98</sub> | **154** | 151 | 2 | 0 | 0 |
 | 145 | [Khasbilegt.TS](https://github.com/khasbilegt) <sub>&#64;khasbilegt</sub> | **149** | 100 | 34 | 0 | 8 |
-| 146 | [Билгүүн](https://github.com/bilguunn0313) <sub>&#64;bilguunn0313</sub> | **145** | 141 | 3 | 0 | 0 |
-| 147 | [Khosbayar Bayanmunkh](https://github.com/Khosbayar707) <sub>&#64;Khosbayar707</sub> | **145** | 122 | 15 | 0 | 0 |
-| 148 | [Javkhlan](https://github.com/javkhlan33) <sub>&#64;javkhlan33</sub> | **145** | 94 | 21 | 8 | 1 |
-| 149 | [J3sus](https://github.com/j3sus-code) <sub>&#64;j3sus-code</sub> | **142** | 106 | 12 | 5 | 0 |
-| 150 | [Bilguun Nyamlhagva](https://github.com/bilguunint) <sub>&#64;bilguunint</sub> | **141** | 137 | 0 | 0 | 0 |
+| 146 | [Bilguun Nyamlhagva](https://github.com/bilguunint) <sub>&#64;bilguunint</sub> | **145** | 141 | 0 | 0 | 0 |
+| 147 | [Билгүүн](https://github.com/bilguunn0313) <sub>&#64;bilguunn0313</sub> | **145** | 141 | 3 | 0 | 0 |
+| 148 | [Khosbayar Bayanmunkh](https://github.com/Khosbayar707) <sub>&#64;Khosbayar707</sub> | **145** | 122 | 15 | 0 | 0 |
+| 149 | [Javkhlan](https://github.com/javkhlan33) <sub>&#64;javkhlan33</sub> | **145** | 94 | 21 | 8 | 1 |
+| 150 | [J3sus](https://github.com/j3sus-code) <sub>&#64;j3sus-code</sub> | **142** | 106 | 12 | 5 | 0 |
 | 151 | [Temuulen Munkhbold](https://github.com/TroYzBoY) <sub>&#64;TroYzBoY</sub> | **141** | 128 | 1 | 0 | 0 |
 | 152 | [M. Davaajargal](https://github.com/Siomai0-hi) <sub>&#64;Siomai0-hi</sub> | **141** | 123 | 3 | 0 | 6 |
 | 153 | [scharkuwitz](https://github.com/scharkuwitz) <sub>&#64;scharkuwitz</sub> | **140** | 75 | 35 | 0 | 23 |
@@ -1731,7 +1731,7 @@
 | 5 | [Baasandorj Erdenebayar](https://github.com/BaskaLemon) <sub>&#64;BaskaLemon</sub> | **70** | #27 |
 | 6 | [Amartuvshin Surenjav](https://github.com/Amartuvshins0404) <sub>&#64;Amartuvshins0404</sub> | **57** | #12 |
 | 7 | [Dulguun](https://github.com/dullee) <sub>&#64;dullee</sub> | **54** | #19 |
-| 8 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **50** | #126 |
+| 8 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **50** | #127 |
 | 9 | [Ankhbayar Munkhbaatar](https://github.com/anhaa0219) <sub>&#64;anhaa0219</sub> | **49** | #37 |
 | 10 | [Temuulen](https://github.com/Temka-tec) <sub>&#64;Temka-tec</sub> | **47** | #98 |
 
@@ -1759,7 +1759,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,383 of 1,654 discovered developers (271 awaiting measurement).
+- **Measured:** 1,383 of 1,650 discovered developers (267 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 30 Dec 2026.

@@ -784,11 +784,11 @@
 | 150 | [Singhtararaksmey (Joe) Chea](https://github.com/joechea-aupp) <sub>&#64;joechea-aupp</sub> | **30** | 138 | <sub>Phnom Penh, Cambodia</sub> |
 | 151 | [Hy Chhayrith](https://github.com/Hychhayrith) <sub>&#64;Hychhayrith</sub> | **30** | 29 | <sub>Cambodia</sub> |
 | 152 | [TOUCH Nguonchhay](https://github.com/Nguonchhay) <sub>&#64;Nguonchhay</sub> | **30** | 29 | <sub>Cambodia</sub> |
-| 153 | [Sengthai Te](https://github.com/sengthaite) <sub>&#64;sengthaite</sub> | **29** | 111 | <sub>Cambodia, Phnom Penh</sub> |
-| 154 | [srun-sochettra](https://github.com/srun-sochettra) <sub>&#64;srun-sochettra</sub> | **29** | 46 | <sub>Phnom Penh, Cambodia</sub> |
-| 155 | [Samnang Deoun](https://github.com/samnangdeoun) <sub>&#64;samnangdeoun</sub> | **29** | 17 | <sub>Phnom Penh, Cambodia</sub> |
-| 156 | [Bunrong Leang](https://github.com/bunrong) <sub>&#64;bunrong</sub> | **29** | 3 | <sub>Phnom Penh</sub> |
-| 157 | [Leng Lykoura](https://github.com/lenglykoura) <sub>&#64;lenglykoura</sub> | **29** | 3 | <sub>Cambodia</sub> |
+| 153 | [srun-sochettra](https://github.com/srun-sochettra) <sub>&#64;srun-sochettra</sub> | **29** | 46 | <sub>Phnom Penh, Cambodia</sub> |
+| 154 | [Samnang Deoun](https://github.com/samnangdeoun) <sub>&#64;samnangdeoun</sub> | **29** | 17 | <sub>Phnom Penh, Cambodia</sub> |
+| 155 | [Bunrong Leang](https://github.com/bunrong) <sub>&#64;bunrong</sub> | **29** | 3 | <sub>Phnom Penh</sub> |
+| 156 | [Leng Lykoura](https://github.com/lenglykoura) <sub>&#64;lenglykoura</sub> | **29** | 3 | <sub>Cambodia</sub> |
+| 157 | [Sengthai Te](https://github.com/sengthaite) <sub>&#64;sengthaite</sub> | **28** | 111 | <sub>Cambodia, Phnom Penh</sub> |
 | 158 | [Vathanak Sol](https://github.com/VathanakSol) <sub>&#64;VathanakSol</sub> | **28** | 97 | <sub>Phnom Penh, Cambodia</sub> |
 | 159 | [Chamrouen](https://github.com/RouenPro) <sub>&#64;RouenPro</sub> | **28** | 40 | <sub>Cambodia</sub> |
 | 160 | [ស៊ា ហ៊ុយទី](https://github.com/SeaHuyty) <sub>&#64;SeaHuyty</sub> | **28** | 10 | <sub>Phnom Penh, Cambodia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,433 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 77 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

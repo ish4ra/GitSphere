@@ -954,8 +954,8 @@
 | 118 | [MOHAMED FAAIN](https://github.com/12HCL) <sub>&#64;12HCL</sub> | **45** | 41 | 0 | 0 | 1 |
 | 119 | [Adam](https://github.com/Adamwaheed) <sub>&#64;Adamwaheed</sub> | **44** | 39 | 0 | 0 | 0 |
 | 120 | [Ismaeel.MI](https://github.com/LEH004) <sub>&#64;LEH004</sub> | **44** | 34 | 0 | 0 | 0 |
-| 121 | [Yaambe](https://github.com/yaambe) <sub>&#64;yaambe</sub> | **41** | 26 | 5 | 0 | 0 |
-| 122 | [Umar Fikry](https://github.com/umarey) <sub>&#64;umarey</sub> | **40** | 33 | 0 | 0 | 0 |
+| 121 | [Umar Fikry](https://github.com/umarey) <sub>&#64;umarey</sub> | **40** | 33 | 0 | 0 | 0 |
+| 122 | [Yaambe](https://github.com/yaambe) <sub>&#64;yaambe</sub> | **40** | 26 | 5 | 0 | 0 |
 | 123 | [YANIS SAEED](https://github.com/Yaanish) <sub>&#64;Yaanish</sub> | **39** | 36 | 0 | 0 | 0 |
 | 124 | [ポキ](https://github.com/CustomIcon) <sub>&#64;CustomIcon</sub> | **39** | 30 | 0 | 0 | 4 |
 | 125 | [Zaruto](https://github.com/zaruto) <sub>&#64;zaruto</sub> | **39** | 30 | 2 | 0 | 0 |
@@ -967,25 +967,25 @@
 | 131 | [Ismail Shuaau](https://github.com/ismailshuaau) <sub>&#64;ismailshuaau</sub> | **36** | 30 | 3 | 0 | 0 |
 | 132 | [Sajidh](https://github.com/ahmedsajidh) <sub>&#64;ahmedsajidh</sub> | **35** | 32 | 0 | 0 | 1 |
 | 133 | [Joshua Corda](https://github.com/cordzyy) <sub>&#64;cordzyy</sub> | **35** | 31 | 0 | 0 | 0 |
-| 134 | [Adam Zahir](https://github.com/eDmxHr) <sub>&#64;eDmxHr</sub> | **35** | 27 | 7 | 0 | 0 |
-| 135 | [Musab Shareef](https://github.com/musabshareef) <sub>&#64;musabshareef</sub> | **33** | 24 | 4 | 0 | 1 |
-| 136 | [Zaif](https://github.com/madebyzaif) <sub>&#64;madebyzaif</sub> | **32** | 26 | 0 | 0 | 2 |
-| 137 | [zihaan](https://github.com/zihvvn) <sub>&#64;zihvvn</sub> | **31** | 27 | 0 | 0 | 0 |
-| 138 | [INSHAL ABDULLA](https://github.com/inshal) <sub>&#64;inshal</sub> | **31** | 24 | 0 | 0 | 0 |
-| 139 | [Abdulla Aidhaan](https://github.com/i701) <sub>&#64;i701</sub> | **31** | 22 | 8 | 0 | 0 |
-| 140 | [Looth](https://github.com/MohamedLoothRiza) <sub>&#64;MohamedLoothRiza</sub> | **30** | 28 | 0 | 0 | 0 |
-| 141 | [Jehanzaib Bhatti](https://github.com/Jehanzaibbhatti) <sub>&#64;Jehanzaibbhatti</sub> | **29** | 28 | 0 | 0 | 0 |
-| 142 | [eyaadh](https://github.com/eyaadh) <sub>&#64;eyaadh</sub> | **29** | 27 | 0 | 0 | 0 |
-| 143 | [Ismail Kaleem](https://github.com/rocketscientist) <sub>&#64;rocketscientist</sub> | **29** | 26 | 0 | 0 | 0 |
-| 144 | [Hafiz](https://github.com/hafiz006) <sub>&#64;hafiz006</sub> | **28** | 26 | 0 | 0 | 0 |
-| 145 | [mushfau saeed](https://github.com/mushfau) <sub>&#64;mushfau</sub> | **27** | 24 | 0 | 0 | 0 |
-| 146 | [SANTHOSH KUMAR R](https://github.com/santhoshkur-hash) <sub>&#64;santhoshkur-hash</sub> | **27** | 22 | 0 | 0 | 0 |
-| 147 | [Ahmed Afraaz](https://github.com/afrazafey) <sub>&#64;afrazafey</sub> | **26** | 20 | 4 | 0 | 0 |
-| 148 | [lishaan](https://github.com/lishaan) <sub>&#64;lishaan</sub> | **26** | 19 | 3 | 2 | 1 |
-| 149 | [Mohamed Ikram](https://github.com/ikreyms) <sub>&#64;ikreyms</sub> | **25** | 24 | 0 | 0 | 0 |
-| 150 | [Naais Mohamed](https://github.com/FireNarky) <sub>&#64;FireNarky</sub> | **25** | 23 | 1 | 0 | 0 |
-| 151 | [rtidhonbe](https://github.com/rtidhonbe) <sub>&#64;rtidhonbe</sub> | **25** | 23 | 0 | 0 | 0 |
-| 152 | [Mohamed Humaam Athif](https://github.com/mohamed-humaam) <sub>&#64;mohamed-humaam</sub> | **25** | 19 | 2 | 0 | 1 |
+| 134 | [Musab Shareef](https://github.com/musabshareef) <sub>&#64;musabshareef</sub> | **33** | 24 | 4 | 0 | 1 |
+| 135 | [Zaif](https://github.com/madebyzaif) <sub>&#64;madebyzaif</sub> | **32** | 26 | 0 | 0 | 2 |
+| 136 | [zihaan](https://github.com/zihvvn) <sub>&#64;zihvvn</sub> | **31** | 27 | 0 | 0 | 0 |
+| 137 | [INSHAL ABDULLA](https://github.com/inshal) <sub>&#64;inshal</sub> | **31** | 24 | 0 | 0 | 0 |
+| 138 | [Abdulla Aidhaan](https://github.com/i701) <sub>&#64;i701</sub> | **31** | 22 | 8 | 0 | 0 |
+| 139 | [Looth](https://github.com/MohamedLoothRiza) <sub>&#64;MohamedLoothRiza</sub> | **30** | 28 | 0 | 0 | 0 |
+| 140 | [Jehanzaib Bhatti](https://github.com/Jehanzaibbhatti) <sub>&#64;Jehanzaibbhatti</sub> | **29** | 28 | 0 | 0 | 0 |
+| 141 | [eyaadh](https://github.com/eyaadh) <sub>&#64;eyaadh</sub> | **29** | 27 | 0 | 0 | 0 |
+| 142 | [Ismail Kaleem](https://github.com/rocketscientist) <sub>&#64;rocketscientist</sub> | **29** | 26 | 0 | 0 | 0 |
+| 143 | [Hafiz](https://github.com/hafiz006) <sub>&#64;hafiz006</sub> | **28** | 26 | 0 | 0 | 0 |
+| 144 | [mushfau saeed](https://github.com/mushfau) <sub>&#64;mushfau</sub> | **27** | 24 | 0 | 0 | 0 |
+| 145 | [SANTHOSH KUMAR R](https://github.com/santhoshkur-hash) <sub>&#64;santhoshkur-hash</sub> | **27** | 22 | 0 | 0 | 0 |
+| 146 | [Ahmed Afraaz](https://github.com/afrazafey) <sub>&#64;afrazafey</sub> | **26** | 20 | 4 | 0 | 0 |
+| 147 | [lishaan](https://github.com/lishaan) <sub>&#64;lishaan</sub> | **26** | 19 | 3 | 2 | 1 |
+| 148 | [Mohamed Ikram](https://github.com/ikreyms) <sub>&#64;ikreyms</sub> | **25** | 24 | 0 | 0 | 0 |
+| 149 | [Naais Mohamed](https://github.com/FireNarky) <sub>&#64;FireNarky</sub> | **25** | 23 | 1 | 0 | 0 |
+| 150 | [rtidhonbe](https://github.com/rtidhonbe) <sub>&#64;rtidhonbe</sub> | **25** | 23 | 0 | 0 | 0 |
+| 151 | [Mohamed Humaam Athif](https://github.com/mohamed-humaam) <sub>&#64;mohamed-humaam</sub> | **25** | 19 | 2 | 0 | 1 |
+| 152 | [Adam Zahir](https://github.com/eDmxHr) <sub>&#64;eDmxHr</sub> | **24** | 20 | 4 | 0 | 0 |
 | 153 | [Vumacc](https://github.com/Vumacc) <sub>&#64;Vumacc</sub> | **23** | 22 | 0 | 0 | 0 |
 | 154 | [Munfiz Ibrahim](https://github.com/xifnumm) <sub>&#64;xifnumm</sub> | **23** | 19 | 0 | 0 | 0 |
 | 155 | [Hussain Zayan](https://github.com/Syndrom7) <sub>&#64;Syndrom7</sub> | **22** | 20 | 0 | 0 | 0 |

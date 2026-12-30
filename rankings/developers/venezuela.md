@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/jlcarrascof"><img src="https://avatars.githubusercontent.com/u/86327867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlcarrascof"><b>Javier Jesus Martínez Fariñas</b></a><br><sub>&#64;jlcarrascof</sub></td>
-<td align="right"><b>186</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">272</td>
 <td><sub>Venezuela.</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Orliluq"><img src="https://avatars.githubusercontent.com/u/122529721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Orliluq"><b>Orlibet Dun González</b></a><br><sub>&#64;Orliluq</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">187</td>
 <td><sub>Caracas</sub></td>
 </tr>
@@ -1115,8 +1115,8 @@
 | 473 | [Jesus Alejandro Gutierrez Guevara](https://github.com/Xeuz27) <sub>&#64;Xeuz27</sub> | **20** | 40 | <sub>venezuela</sub> |
 | 474 | [Dangelo Arrivillaga](https://github.com/Dangelo-JAN) <sub>&#64;Dangelo-JAN</sub> | **20** | 39 | <sub>Caracas, Venezuela</sub> |
 | 475 | [Luis Rodriguez](https://github.com/CodeKommissar) <sub>&#64;CodeKommissar</sub> | **20** | 37 | <sub>Venezuela</sub> |
-| 476 | [Gabriel Méndez](https://github.com/gabrielmj23) <sub>&#64;gabrielmj23</sub> | **20** | 35 | <sub>Venezuela</sub> |
-| 477 | [joseasv](https://github.com/joseasv) <sub>&#64;joseasv</sub> | **20** | 35 | <sub>Venezuela</sub> |
+| 476 | [joseasv](https://github.com/joseasv) <sub>&#64;joseasv</sub> | **20** | 36 | <sub>Venezuela</sub> |
+| 477 | [Gabriel Méndez](https://github.com/gabrielmj23) <sub>&#64;gabrielmj23</sub> | **20** | 35 | <sub>Venezuela</sub> |
 | 478 | [Roberto Siracusa](https://github.com/RobertoSiracusa) <sub>&#64;RobertoSiracusa</sub> | **20** | 35 | <sub>Venezuela</sub> |
 | 479 | [Jesus Blanco](https://github.com/JD154) <sub>&#64;JD154</sub> | **20** | 31 | <sub>San Cristobal, Venezuela</sub> |
 | 480 | [antusystem](https://github.com/antusystem) <sub>&#64;antusystem</sub> | **20** | 29 | <sub>Caracas, Venezuela</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,378 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,375 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 12 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

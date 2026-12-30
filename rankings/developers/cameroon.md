@@ -754,11 +754,11 @@
 | 120 | [Ndonyi Maurice Djam](https://github.com/citec-47) <sub>&#64;citec-47</sub> | **48** | 77 | <sub>Cameroon</sub> |
 | 121 | [ngimdock](https://github.com/ngimdock) <sub>&#64;ngimdock</sub> | **47** | 97 | <sub>cameroon</sub> |
 | 122 | [Youmbi Leo (Why-Lord)](https://github.com/yll0rd) <sub>&#64;yll0rd</sub> | **47** | 78 | <sub>Bamenda, Cameroon</sub> |
-| 123 | [Bryan Ngongeh](https://github.com/bryanngongeh) <sub>&#64;bryanngongeh</sub> | **47** | 24 | <sub>Cameroon</sub> |
-| 124 | [Fombi Favour](https://github.com/Fombi-Favour) <sub>&#64;Fombi-Favour</sub> | **46** | 95 | <sub>Bamenda, Cameroon</sub> |
-| 125 | [Mih Frederick](https://github.com/FrederickMih) <sub>&#64;FrederickMih</sub> | **46** | 51 | <sub>Cameroon</sub> |
-| 126 | [Yanou Yehiel](https://github.com/yanouyehiel) <sub>&#64;yanouyehiel</sub> | **46** | 51 | <sub>Douala Cameroun</sub> |
-| 127 | [Zeh Brien](https://github.com/Brien123) <sub>&#64;Brien123</sub> | **46** | 46 | <sub>Buea, Cameroon</sub> |
+| 123 | [Fombi Favour](https://github.com/Fombi-Favour) <sub>&#64;Fombi-Favour</sub> | **46** | 95 | <sub>Bamenda, Cameroon</sub> |
+| 124 | [Mih Frederick](https://github.com/FrederickMih) <sub>&#64;FrederickMih</sub> | **46** | 51 | <sub>Cameroon</sub> |
+| 125 | [Yanou Yehiel](https://github.com/yanouyehiel) <sub>&#64;yanouyehiel</sub> | **46** | 51 | <sub>Douala Cameroun</sub> |
+| 126 | [Zeh Brien](https://github.com/Brien123) <sub>&#64;Brien123</sub> | **46** | 46 | <sub>Buea, Cameroon</sub> |
+| 127 | [Bryan Ngongeh](https://github.com/bryanngongeh) <sub>&#64;bryanngongeh</sub> | **46** | 24 | <sub>Cameroon</sub> |
 | 128 | [ONANA GREGOIRE LEGRAND](https://github.com/psycho237-prog) <sub>&#64;psycho237-prog</sub> | **45** | 74 | <sub>Cameroon</sub> |
 | 129 | [Kongnyuy Livingston Tardzenyuy](https://github.com/LivingstonTardzenyuy) <sub>&#64;LivingstonTardzenyuy</sub> | **45** | 72 | <sub>Cameroon-Bamenda</sub> |
 | 130 | [&#95;Wrath&#95;](https://github.com/KENMOEmarc) <sub>&#64;KENMOEmarc</sub> | **45** | 45 | <sub>Cameroon</sub> |
@@ -893,17 +893,17 @@
 | 251 | [TheoKamdem](https://github.com/TheoKamdem) <sub>&#64;TheoKamdem</sub> | **27** | 44 | <sub>Yaoundé,Cameroon</sub> |
 | 252 | [Porshcoder](https://github.com/Porshcoder) <sub>&#64;Porshcoder</sub> | **27** | 35 | <sub>Cameroon</sub> |
 | 253 | [Ndip Desmond Tabot](https://github.com/tweenty247) <sub>&#64;tweenty247</sub> | **27** | 29 | <sub>cameroon, douala</sub> |
-| 254 | [benjamin OHANDJA](https://github.com/bendevtech16) <sub>&#64;bendevtech16</sub> | **27** | 24 | <sub>yaounde-Cameroon</sub> |
-| 255 | [Tarshi Williams](https://github.com/Wallis237) <sub>&#64;Wallis237</sub> | **27** | 22 | <sub>Douala Cameroun</sub> |
-| 256 | [abanseka sylvester](https://github.com/abanseka) <sub>&#64;abanseka</sub> | **27** | 6 | <sub>yaounde-cameroon</sub> |
-| 257 | [Junior D&#39;Coder](https://github.com/JuniorDCoder) <sub>&#64;JuniorDCoder</sub> | **26** | 131 | <sub>Cameroon/Bamenda</sub> |
-| 258 | [Abongwa Bonalais](https://github.com/Burnleydev1) <sub>&#64;Burnleydev1</sub> | **26** | 93 | <sub>Bamenda, Cameroon</sub> |
-| 259 | [PENN JR™](https://github.com/Payne680) <sub>&#64;Payne680</sub> | **26** | 93 | <sub>Yaoundé, Cameroon, Open to remo…</sub> |
-| 260 | [K. Sundze Mustapha](https://github.com/Sundze7) <sub>&#64;Sundze7</sub> | **26** | 58 | <sub>Cameroon</sub> |
-| 261 | [Kamga Jumael](https://github.com/Hakimicoder) <sub>&#64;Hakimicoder</sub> | **26** | 50 | <sub>Nkongsamba CMR</sub> |
-| 262 | [Donfack Tsopfack Yves Dylane](https://github.com/yvesdylane) <sub>&#64;yvesdylane</sub> | **26** | 40 | <sub>yaounde cameroon</sub> |
-| 263 | [Ngha Boris](https://github.com/Ngha-Boris) <sub>&#64;Ngha-Boris</sub> | **26** | 39 | <sub>Cameroon</sub> |
-| 264 | [Tambe Tabitha Achere](https://github.com/tab1tha) <sub>&#64;tab1tha</sub> | **26** | 31 | <sub>Buea,Cameroon.</sub> |
+| 254 | [Tarshi Williams](https://github.com/Wallis237) <sub>&#64;Wallis237</sub> | **27** | 22 | <sub>Douala Cameroun</sub> |
+| 255 | [abanseka sylvester](https://github.com/abanseka) <sub>&#64;abanseka</sub> | **27** | 6 | <sub>yaounde-cameroon</sub> |
+| 256 | [Junior D&#39;Coder](https://github.com/JuniorDCoder) <sub>&#64;JuniorDCoder</sub> | **26** | 131 | <sub>Cameroon/Bamenda</sub> |
+| 257 | [Abongwa Bonalais](https://github.com/Burnleydev1) <sub>&#64;Burnleydev1</sub> | **26** | 93 | <sub>Bamenda, Cameroon</sub> |
+| 258 | [PENN JR™](https://github.com/Payne680) <sub>&#64;Payne680</sub> | **26** | 93 | <sub>Yaoundé, Cameroon, Open to remo…</sub> |
+| 259 | [K. Sundze Mustapha](https://github.com/Sundze7) <sub>&#64;Sundze7</sub> | **26** | 58 | <sub>Cameroon</sub> |
+| 260 | [Kamga Jumael](https://github.com/Hakimicoder) <sub>&#64;Hakimicoder</sub> | **26** | 50 | <sub>Nkongsamba CMR</sub> |
+| 261 | [Donfack Tsopfack Yves Dylane](https://github.com/yvesdylane) <sub>&#64;yvesdylane</sub> | **26** | 40 | <sub>yaounde cameroon</sub> |
+| 262 | [Ngha Boris](https://github.com/Ngha-Boris) <sub>&#64;Ngha-Boris</sub> | **26** | 39 | <sub>Cameroon</sub> |
+| 263 | [Tambe Tabitha Achere](https://github.com/tab1tha) <sub>&#64;tab1tha</sub> | **26** | 31 | <sub>Buea,Cameroon.</sub> |
+| 264 | [benjamin OHANDJA](https://github.com/bendevtech16) <sub>&#64;bendevtech16</sub> | **26** | 24 | <sub>yaounde-Cameroon</sub> |
 | 265 | [Patrick Ntiwa](https://github.com/patntiwa) <sub>&#64;patntiwa</sub> | **26** | 24 | <sub>Douala Cameroun</sub> |
 | 266 | [Nasser](https://github.com/abdounasser202) <sub>&#64;abdounasser202</sub> | **26** | 6 | <sub>Cameroon</sub> |
 | 267 | [Stephane Fadanka](https://github.com/Fadanka) <sub>&#64;Fadanka</sub> | **26** | 3 | <sub>Cameroon</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,419 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,415 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 63 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

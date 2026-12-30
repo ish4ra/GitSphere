@@ -810,8 +810,8 @@
 | 176 | [Petr Gotthard](https://github.com/gotthardp) <sub>&#64;gotthardp</sub> | **181** | 53 | <sub>Brno, Czech Republic</sub> |
 | 177 | [Jaromir Hamala](https://github.com/jerrinot) <sub>&#64;jerrinot</sub> | **180** | 237 | <sub>Brno, Czechia</sub> |
 | 178 | [sepezho](https://github.com/sepezho) <sub>&#64;sepezho</sub> | **180** | 76 | <sub>Czech Republic</sub> |
-| 179 | [Václav Vančura](https://github.com/vancura) <sub>&#64;vancura</sub> | **179** | 35 | <sub>Prague</sub> |
-| 180 | [Steve](https://github.com/salutesh) <sub>&#64;salutesh</sub> | **179** | 17 | <sub>Prague</sub> |
+| 179 | [Steve](https://github.com/salutesh) <sub>&#64;salutesh</sub> | **179** | 17 | <sub>Prague</sub> |
+| 180 | [Václav Vančura](https://github.com/vancura) <sub>&#64;vancura</sub> | **178** | 35 | <sub>Prague</sub> |
 | 181 | [Roman Provazník](https://github.com/Dzoukr) <sub>&#64;Dzoukr</sub> | **177** | 42 | <sub>Prague, Czech Republic</sub> |
 | 182 | [Michal Kovařík](https://github.com/kovarex) <sub>&#64;kovarex</sub> | **177** | 30 | <sub>Prague</sub> |
 | 183 | [Jan Škrášek](https://github.com/hrach) <sub>&#64;hrach</sub> | **176** | 71 | <sub>Czechia, Brno</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

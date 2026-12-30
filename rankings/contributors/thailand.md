@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/densmirnov"><img src="https://avatars.githubusercontent.com/u/811885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/densmirnov"><b>Denis Smirnov</b></a><br><sub>&#64;densmirnov · 184 followers</sub></td>
+<td><a href="https://github.com/densmirnov"><img src="https://avatars.githubusercontent.com/u/811885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/densmirnov"><b>Denis Smirnov</b></a><br><sub>&#64;densmirnov · 185 followers</sub></td>
 <td align="right"><b>14,350</b></td>
 <td align="right">12,390</td>
 <td align="right">1,813</td>
@@ -1101,18 +1101,18 @@
 | 257 | [Santi Lertsumran](https://github.com/unclequin) <sub>&#64;unclequin</sub> | **584** | 353 | 134 | 2 | 89 |
 | 258 | [Vladimir Gamalyan](https://github.com/vladimirgamalyan) <sub>&#64;vladimirgamalyan</sub> | **574** | 528 | 9 | 4 | 5 |
 | 259 | [Allen Day](https://github.com/allenday) <sub>&#64;allenday</sub> | **574** | 397 | 110 | 1 | 55 |
-| 260 | [Sawit Koseeyaumporn](https://github.com/Celesca) <sub>&#64;Celesca</sub> | **565** | 486 | 42 | 2 | 0 |
-| 261 | [Sathit Seethaphon](https://github.com/dixonsatit) <sub>&#64;dixonsatit</sub> | **562** | 560 | 1 | 0 | 0 |
-| 262 | [Chanakan Moongthin](https://github.com/Chanakan5591) <sub>&#64;Chanakan5591</sub> | **559** | 512 | 19 | 17 | 1 |
-| 263 | [Innokenty Ivanov](https://github.com/Kenya-West) <sub>&#64;Kenya-West</sub> | **556** | 480 | 17 | 4 | 40 |
-| 264 | [nuttakit.rs](https://github.com/NuttakitDW) <sub>&#64;NuttakitDW</sub> | **554** | 471 | 12 | 0 | 20 |
-| 265 | [Akenarin Komkoon](https://github.com/codingthailand) <sub>&#64;codingthailand</sub> | **545** | 458 | 46 | 0 | 4 |
-| 266 | [Napatchol Thaipanich](https://github.com/patorsiang) <sub>&#64;patorsiang</sub> | **543** | 407 | 114 | 0 | 21 |
-| 267 | [Aaron Reisman](https://github.com/lifeiscontent) <sub>&#64;lifeiscontent</sub> | **543** | 343 | 124 | 5 | 38 |
-| 268 | [Chotpisit Adunsehawat](https://github.com/Nacnano) <sub>&#64;Nacnano</sub> | **540** | 405 | 106 | 19 | 3 |
-| 269 | [thering999](https://github.com/thering999) <sub>&#64;thering999</sub> | **533** | 471 | 42 | 0 | 0 |
-| 270 | [Di Warachet S.](https://github.com/zdk) <sub>&#64;zdk</sub> | **532** | 445 | 40 | 7 | 7 |
-| 271 | [Kidpech Pianpithak](https://github.com/Kidpech-code) <sub>&#64;Kidpech-code</sub> | **527** | 473 | 18 | 6 | 1 |
+| 260 | [Sathit Seethaphon](https://github.com/dixonsatit) <sub>&#64;dixonsatit</sub> | **562** | 560 | 1 | 0 | 0 |
+| 261 | [Chanakan Moongthin](https://github.com/Chanakan5591) <sub>&#64;Chanakan5591</sub> | **559** | 512 | 19 | 17 | 1 |
+| 262 | [Innokenty Ivanov](https://github.com/Kenya-West) <sub>&#64;Kenya-West</sub> | **556** | 480 | 17 | 4 | 40 |
+| 263 | [nuttakit.rs](https://github.com/NuttakitDW) <sub>&#64;NuttakitDW</sub> | **554** | 471 | 12 | 0 | 20 |
+| 264 | [Akenarin Komkoon](https://github.com/codingthailand) <sub>&#64;codingthailand</sub> | **545** | 458 | 46 | 0 | 4 |
+| 265 | [Napatchol Thaipanich](https://github.com/patorsiang) <sub>&#64;patorsiang</sub> | **543** | 407 | 114 | 0 | 21 |
+| 266 | [Aaron Reisman](https://github.com/lifeiscontent) <sub>&#64;lifeiscontent</sub> | **543** | 343 | 124 | 5 | 38 |
+| 267 | [Chotpisit Adunsehawat](https://github.com/Nacnano) <sub>&#64;Nacnano</sub> | **540** | 405 | 106 | 19 | 3 |
+| 268 | [thering999](https://github.com/thering999) <sub>&#64;thering999</sub> | **533** | 471 | 42 | 0 | 0 |
+| 269 | [Di Warachet S.](https://github.com/zdk) <sub>&#64;zdk</sub> | **532** | 445 | 40 | 7 | 7 |
+| 270 | [Kidpech Pianpithak](https://github.com/Kidpech-code) <sub>&#64;Kidpech-code</sub> | **527** | 473 | 18 | 6 | 1 |
+| 271 | [Sawit Koseeyaumporn](https://github.com/Celesca) <sub>&#64;Celesca</sub> | **527** | 454 | 39 | 1 | 0 |
 | 272 | [Chutipon Trirattananurak](https://github.com/ChutiponTri) <sub>&#64;ChutiponTri</sub> | **524** | 496 | 0 | 0 | 0 |
 | 273 | [Sompon Onlam](https://github.com/236sec) <sub>&#64;236sec</sub> | **522** | 400 | 43 | 2 | 62 |
 | 274 | [Michael Kohl](https://github.com/citizen428) <sub>&#64;citizen428</sub> | **519** | 392 | 71 | 37 | 2 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,386 of 2,494 discovered developers (1,108 awaiting measurement).
+- **Measured:** 1,386 of 2,497 discovered developers (1,111 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

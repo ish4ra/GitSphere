@@ -981,8 +981,8 @@
 | 339 | [Carlos Nina Reynaga](https://github.com/CarlosFULLHD) <sub>&#64;CarlosFULLHD</sub> | **12** | 36 | <sub>Bolivia</sub> |
 | 340 | [Gabriel Olarte Medrano](https://github.com/olartgabo) <sub>&#64;olartgabo</sub> | **12** | 30 | <sub>Bolivia</sub> |
 | 341 | [Franz Carvajal](https://github.com/MrBl4ck04) <sub>&#64;MrBl4ck04</sub> | **12** | 27 | <sub>La Paz, Bolivia</sub> |
-| 342 | [Diego Osvaldo](https://github.com/doctsystems) <sub>&#64;doctsystems</sub> | **12** | 24 | <sub>Bermejo, Bolivia</sub> |
-| 343 | [F. Erick Velarde Silva](https://github.com/erikvelarde) <sub>&#64;erikvelarde</sub> | **12** | 24 | <sub>La Paz - Bolivia</sub> |
+| 342 | [F. Erick Velarde Silva](https://github.com/erikvelarde) <sub>&#64;erikvelarde</sub> | **12** | 25 | <sub>La Paz - Bolivia</sub> |
+| 343 | [Diego Osvaldo](https://github.com/doctsystems) <sub>&#64;doctsystems</sub> | **12** | 24 | <sub>Bermejo, Bolivia</sub> |
 | 344 | [Sebastian Francisco Belmonte Cerveró](https://github.com/SebastianBelmonte01) <sub>&#64;SebastianBelmonte01</sub> | **12** | 21 | <sub>La Paz, Bolivia</sub> |
 | 345 | [DarkWinD](https://github.com/DarkWinD1437) <sub>&#64;DarkWinD1437</sub> | **12** | 20 | <sub>Santa Cruz De La Sierra</sub> |
 | 346 | [David](https://github.com/David203009) <sub>&#64;David203009</sub> | **12** | 19 | <sub>Cochabamba, Bolivia</sub> |

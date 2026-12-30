@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟢 694</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 339</sub> |
+| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟢 694</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 343</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>339</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>343</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BI.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–339
+### Ranks 101–343
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–339</b></summary>
+<summary><b>Ranks 251–343</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1171,16 +1171,20 @@
 | 327 | [King Armando](https://github.com/king-armando) <sub>&#64;king-armando</sub> | **1** | 0 | 0 | 0 | 0 |
 | 328 | [Malisawa Jacques](https://github.com/malisawajacques) <sub>&#64;malisawajacques</sub> | **1** | 0 | 0 | 0 | 0 |
 | 329 | [Andy Miguel lrutingabo](https://github.com/miguel-build) <sub>&#64;miguel-build</sub> | **1** | 0 | 0 | 0 | 0 |
-| 330 | [munoflixbuz](https://github.com/munoflixbuz) <sub>&#64;munoflixbuz</sub> | **1** | 0 | 0 | 0 | 0 |
-| 331 | [Egide Ndayizeye](https://github.com/ndafu) <sub>&#64;ndafu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 332 | [Justin Nitonde](https://github.com/nitondejustin-byte) <sub>&#64;nitondejustin-byte</sub> | **1** | 0 | 0 | 0 | 0 |
-| 333 | [Jean-Paul Nduwimana](https://github.com/PGstar62) <sub>&#64;PGstar62</sub> | **1** | 0 | 0 | 0 | 0 |
-| 334 | [shabani alex](https://github.com/shabanialexandre) <sub>&#64;shabanialexandre</sub> | **1** | 0 | 0 | 0 | 0 |
-| 335 | [smmhubidev](https://github.com/smmhubidev) <sub>&#64;smmhubidev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 336 | [&#64;tonda1980](https://github.com/Tonda1980) <sub>&#64;Tonda1980</sub> | **1** | 0 | 0 | 0 | 0 |
-| 337 | [Daddy](https://github.com/wencekilima4-hue) <sub>&#64;wencekilima4-hue</sub> | **1** | 0 | 0 | 0 | 0 |
-| 338 | [XP Hive](https://github.com/xphiveteam) <sub>&#64;xphiveteam</sub> | **1** | 0 | 0 | 0 | 0 |
-| 339 | [Yves Ndayizeye](https://github.com/yves-nd) <sub>&#64;yves-nd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 330 | [Mossi Nduwumwe](https://github.com/mossinduwumwe) <sub>&#64;mossinduwumwe</sub> | **1** | 0 | 0 | 0 | 0 |
+| 331 | [munoflixbuz](https://github.com/munoflixbuz) <sub>&#64;munoflixbuz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 332 | [Egide Ndayizeye](https://github.com/ndafu) <sub>&#64;ndafu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 333 | [Justin Nitonde](https://github.com/nitondejustin-byte) <sub>&#64;nitondejustin-byte</sub> | **1** | 0 | 0 | 0 | 0 |
+| 334 | [Jean-Paul Nduwimana](https://github.com/PGstar62) <sub>&#64;PGstar62</sub> | **1** | 0 | 0 | 0 | 0 |
+| 335 | [SAYARI advanced technologies - SAT](https://github.com/sayariat) <sub>&#64;sayariat</sub> | **1** | 0 | 0 | 0 | 0 |
+| 336 | [shabani alex](https://github.com/shabanialexandre) <sub>&#64;shabanialexandre</sub> | **1** | 0 | 0 | 0 | 0 |
+| 337 | [smmhubidev](https://github.com/smmhubidev) <sub>&#64;smmhubidev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 338 | [&#64;tonda1980](https://github.com/Tonda1980) <sub>&#64;Tonda1980</sub> | **1** | 0 | 0 | 0 | 0 |
+| 339 | [Niyonkuru](https://github.com/vincentniyonkuru120-creator) <sub>&#64;vincentniyonkuru120-creator</sub> | **1** | 0 | 0 | 0 | 0 |
+| 340 | [Daddy](https://github.com/wencekilima4-hue) <sub>&#64;wencekilima4-hue</sub> | **1** | 0 | 0 | 0 | 0 |
+| 341 | [XP Hive](https://github.com/xphiveteam) <sub>&#64;xphiveteam</sub> | **1** | 0 | 0 | 0 | 0 |
+| 342 | [yvan-scientist](https://github.com/yvan-scientist) <sub>&#64;yvan-scientist</sub> | **1** | 0 | 0 | 0 | 0 |
+| 343 | [Yves Ndayizeye](https://github.com/yves-nd) <sub>&#64;yves-nd</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1243,8 +1247,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 690 of 694 discovered developers (4 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 694 of 694 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 16 Dec 2026.

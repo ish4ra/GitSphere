@@ -818,7 +818,7 @@
 | 184 | [andam&#95;adam](https://github.com/andam20) <sub>&#64;andam20</sub> | **40** | 17 | <sub>erbil/iraq</sub> |
 | 185 | [Daban](https://github.com/DabanSadiq) <sub>&#64;DabanSadiq</sub> | **40** | 2 | <sub>Erbil, Iraq</sub> |
 | 186 | [Elyas](https://github.com/ElyasSalar) <sub>&#64;ElyasSalar</sub> | **39** | 92 | <sub>Sulaymanyah, Iraq</sub> |
-| 187 | [Barzi-Yassin](https://github.com/Barzi-Yassin) <sub>&#64;Barzi-Yassin</sub> | **39** | 88 | <sub>Iraq, Sulaimaniyah</sub> |
+| 187 | [Barzi-Yassin](https://github.com/Barzi-Yassin) <sub>&#64;Barzi-Yassin</sub> | **39** | 89 | <sub>Iraq, Sulaimaniyah</sub> |
 | 188 | [Mo&#39;athal S. Kachi](https://github.com/Moathal) <sub>&#64;Moathal</sub> | **39** | 69 | <sub>Iraq</sub> |
 | 189 | [Hussam Aldean](https://github.com/hussamaldean) <sub>&#64;hussamaldean</sub> | **39** | 43 | <sub>Baghdad - Iraq</sub> |
 | 190 | [Shko Maghdid Ebrahim](https://github.com/OneAboveAll1964) <sub>&#64;OneAboveAll1964</sub> | **39** | 40 | <sub>Erbil, Iraq</sub> |
@@ -829,12 +829,12 @@
 | 195 | [Akar](https://github.com/akarm13) <sub>&#64;akarm13</sub> | **39** | 5 | <sub>Erbil, Iraq</sub> |
 | 196 | [Mohamad Oday](https://github.com/MohamadOday) <sub>&#64;MohamadOday</sub> | **39** | 5 | <sub>Iraq/Diyala</sub> |
 | 197 | [Ali farhad](https://github.com/1-Ali-1) <sub>&#64;1-Ali-1</sub> | **39** | 3 | <sub>Iraq/erbil</sub> |
-| 198 | [Mustafa Eltoum](https://github.com/Xlizer1) <sub>&#64;Xlizer1</sub> | **38** | 49 | <sub>Iraq-Baghdad</sub> |
-| 199 | [Ayoob Mohammed](https://github.com/AyoobMH) <sub>&#64;AyoobMH</sub> | **38** | 45 | <sub>Baghdad, Iraq</sub> |
-| 200 | [Rawa Hamid](https://github.com/rawahamid) <sub>&#64;rawahamid</sub> | **38** | 41 | <sub>Erbil, KRI, Iraq</sub> |
-| 201 | [Ali Faris](https://github.com/alicompiler) <sub>&#64;alicompiler</sub> | **38** | 37 | <sub>Iraq</sub> |
-| 202 | [Iman](https://github.com/Imanzuher) <sub>&#64;Imanzuher</sub> | **37** | 112 | <sub>Erbil</sub> |
-| 203 | [Ayham Al Ali](https://github.com/AyhamAl-Ali) <sub>&#64;AyhamAl-Ali</sub> | **37** | 86 | <sub>IRAQ</sub> |
+| 198 | [Ayham Al Ali](https://github.com/AyhamAl-Ali) <sub>&#64;AyhamAl-Ali</sub> | **38** | 86 | <sub>IRAQ</sub> |
+| 199 | [Mustafa Eltoum](https://github.com/Xlizer1) <sub>&#64;Xlizer1</sub> | **38** | 49 | <sub>Iraq-Baghdad</sub> |
+| 200 | [Ayoob Mohammed](https://github.com/AyoobMH) <sub>&#64;AyoobMH</sub> | **38** | 45 | <sub>Baghdad, Iraq</sub> |
+| 201 | [Rawa Hamid](https://github.com/rawahamid) <sub>&#64;rawahamid</sub> | **38** | 41 | <sub>Erbil, KRI, Iraq</sub> |
+| 202 | [Ali Faris](https://github.com/alicompiler) <sub>&#64;alicompiler</sub> | **38** | 37 | <sub>Iraq</sub> |
+| 203 | [Iman](https://github.com/Imanzuher) <sub>&#64;Imanzuher</sub> | **37** | 112 | <sub>Erbil</sub> |
 | 204 | [Abbas Salah](https://github.com/AbbasPi) <sub>&#64;AbbasPi</sub> | **37** | 24 | <sub>Iraq</sub> |
 | 205 | [Rawand](https://github.com/RawandKurdy) <sub>&#64;RawandKurdy</sub> | **37** | 13 | <sub>Iraq</sub> |
 | 206 | [Zahraa Muhammad](https://github.com/ZahraaMuhammad) <sub>&#64;ZahraaMuhammad</sub> | **37** | 12 | <sub>Iraq , Baghdad</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,413 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,412 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 48 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"KG","name":"Kyrgyzstan","slug":"kyrgyzstan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":5,"candidates":1901,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":89,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":5,"candidates":1900,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":89,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjc5MjQ1MTc0","login":"temirovazat","name":"Temirov Azat","url":"https://github.com/temirovazat","avatarUrl":"https://avatars.githubusercontent.com/u/79245174?s=80&v=4","followers":2209,"publicRepos":18,"location":"Bishkek, Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjE0NDUxMg==","login":"SergeyBiryukov","name":"Sergey Biryukov","url":"https://github.com/SergeyBiryukov","avatarUrl":"https://avatars.githubusercontent.com/u/144512?s=80&v=4","followers":690,"publicRepos":40,"location":"Bishkek, Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -13,8 +13,8 @@
   {"rank":4,"id":"MDQ6VXNlcjU1Nzc2ODE3","login":"Maksbicoin","name":"Cryptopunk13(soon1)","url":"https://github.com/Maksbicoin","avatarUrl":"https://avatars.githubusercontent.com/u/55776817?s=80&v=4","followers":378,"publicRepos":16,"location":"Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":5,"id":"MDQ6VXNlcjQ1MzMwNzYy","login":"anatoly-bobrovsky","name":"Anatoly Bobrovsky","url":"https://github.com/anatoly-bobrovsky","avatarUrl":"https://avatars.githubusercontent.com/u/45330762?s=80&v=4","followers":243,"publicRepos":15,"location":"Bishkek","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":6,"id":"MDQ6VXNlcjE1MzE5Ng==","login":"gen1us2k","name":"Andrew Zhuravlev","url":"https://github.com/gen1us2k","avatarUrl":"https://avatars.githubusercontent.com/u/153196?s=80&v=4","followers":207,"publicRepos":121,"location":"Kyrgyzstan, Bishkek","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
-  {"rank":7,"id":"U_kgDOCQuTDg","login":"nasirovx","name":"5ekastan","url":"https://github.com/nasirovx","avatarUrl":"https://avatars.githubusercontent.com/u/151753486?s=80&v=4","followers":182,"publicRepos":40,"location":"Osh | Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
-  {"rank":8,"id":"MDQ6VXNlcjk3Mjcy","login":"toksaitov","name":"Toksaitov Dmitrii Alexandrovich","url":"https://github.com/toksaitov","avatarUrl":"https://avatars.githubusercontent.com/u/97272?s=80&v=4","followers":180,"publicRepos":142,"location":"Bishkek","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
+  {"rank":7,"id":"U_kgDOCQuTDg","login":"nasirovx","name":"5ekastan","url":"https://github.com/nasirovx","avatarUrl":"https://avatars.githubusercontent.com/u/151753486?s=80&v=4","followers":182,"publicRepos":40,"location":"Osh | Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
+  {"rank":8,"id":"MDQ6VXNlcjk3Mjcy","login":"toksaitov","name":"Toksaitov Dmitrii Alexandrovich","url":"https://github.com/toksaitov","avatarUrl":"https://avatars.githubusercontent.com/u/97272?s=80&v=4","followers":180,"publicRepos":142,"location":"Bishkek","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":9,"id":"MDQ6VXNlcjMyMTMyMDUw","login":"Alymbekov","name":null,"url":"https://github.com/Alymbekov","avatarUrl":"https://avatars.githubusercontent.com/u/32132050?s=80&v=4","followers":142,"publicRepos":93,"location":"Bishkek, Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":10,"id":"MDQ6VXNlcjQ0NDk3NjIz","login":"songhee24","name":"Azamat","url":"https://github.com/songhee24","avatarUrl":"https://avatars.githubusercontent.com/u/44497623?s=80&v=4","followers":131,"publicRepos":127,"location":"Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":11,"id":"U_kgDOB2qvYg","login":"YaiLung","name":"Олег Владимирович","url":"https://github.com/YaiLung","avatarUrl":"https://avatars.githubusercontent.com/u/124432226?s=80&v=4","followers":125,"publicRepos":22,"location":"Bishkek","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjY4MjgwMzQ2","login":"Lamanris","name":null,"url":"https://github.com/Lamanris","avatarUrl":"https://avatars.githubusercontent.com/u/68280346?s=80&v=4","followers":5,"publicRepos":28,"location":"Bishkek","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":1000,"id":"MDQ6VXNlcjc2MjIyNTY5","login":"Samat5501","name":"Samat Asylbek uulu","url":"https://github.com/Samat5501","avatarUrl":"https://avatars.githubusercontent.com/u/76222569?s=80&v=4","followers":5,"publicRepos":28,"location":"Bishkek Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "53fc32b3d48fe76e",
-"updatedAt": "2026-12-30T17:15:41.051Z",
+"contentHash": "288ec86f8bb6a594",
+"updatedAt": "2026-12-30T17:57:53.550Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T17:15:41.051Z"
+"generatedAt": "2026-12-30T17:57:53.550Z"
 }

@@ -360,31 +360,31 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/z44d"><img src="https://avatars.githubusercontent.com/u/162994967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z44d"><b>Za¡d</b></a><br><sub>&#64;z44d</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">22</td>
-<td><sub>Damascus, Syria</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amurru"><b>Ammar Zerouk</b></a><br><sub>&#64;amurru</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">51</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Kais-Tarraf"><img src="https://avatars.githubusercontent.com/u/217066756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kais-Tarraf"><b>Kais-Tarraf</b></a><br><sub>&#64;Kais-Tarraf</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">19</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/MohammedAbdelkarem"><img src="https://avatars.githubusercontent.com/u/152021672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedAbdelkarem"><b>Mohammed Abdelkarem</b></a><br><sub>&#64;MohammedAbdelkarem</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">25</td>
 <td><sub>Damascus - Syria</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/z44d"><img src="https://avatars.githubusercontent.com/u/162994967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z44d"><b>Za¡d</b></a><br><sub>&#64;z44d</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">22</td>
+<td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -1670,7 +1670,7 @@
 | Aleppo | 39 | █▎ | #6 <a href="https://github.com/Loay-zeid">&#64;Loay-zeid</a> |
 | Syria - Damascus | 18 | ▋ | #96 <a href="https://github.com/AbdAlrahmanShammout">&#64;AbdAlrahmanShammout</a> |
 | Homs | 17 | ▌ | #27 <a href="https://github.com/evoiz">&#64;evoiz</a> |
-| Damascus - Syria | 14 | ▌ | #52 <a href="https://github.com/MohammedAbdelkarem">&#64;MohammedAbdelkarem</a> |
+| Damascus - Syria | 14 | ▌ | #51 <a href="https://github.com/MohammedAbdelkarem">&#64;MohammedAbdelkarem</a> |
 | Damascus-Syria | 14 | ▌ | #74 <a href="https://github.com/k-alaya9">&#64;k-alaya9</a> |
 | Syria-Aleppo | 10 | ▍ | #218 <a href="https://github.com/karammaarouf">&#64;karammaarouf</a> |
 | Syria - Aleppo | 8 | ▎ | #2 <a href="https://github.com/jamilhelal37">&#64;jamilhelal37</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,935 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,934 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 30 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anqorithm"><b>Abdullah Alqahtani</b></a><br><sub>&#64;anqorithm</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">214</td>
-<td><sub>Saudi Arabia</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/mubassirhayat"><img src="https://avatars.githubusercontent.com/u/6506964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mubassirhayat"><b>Mubassir Hayat</b></a><br><sub>&#64;mubassirhayat</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">399</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anqorithm"><b>Abdullah Alqahtani</b></a><br><sub>&#64;anqorithm</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">214</td>
+<td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -793,7 +793,7 @@
 | 159 | [May Al Sanea](https://github.com/mayals) <sub>&#64;mayals</sub> | **90** | 66 | <sub>Saudi Arabia</sub> |
 | 160 | [Ehsan Zumrut](https://github.com/EhsanZ) <sub>&#64;EhsanZ</sub> | **90** | 24 | <sub>Riyadh, Saudi Arabia</sub> |
 | 161 | [Ali Alohali](https://github.com/alioh) <sub>&#64;alioh</sub> | **89** | 61 | <sub>Al Khobar, Saudi Arabia</sub> |
-| 162 | [Ramadan Essam](https://github.com/RamadanEssam) <sub>&#64;RamadanEssam</sub> | **88** | 92 | <sub>Riyadh, Saudi Arabia</sub> |
+| 162 | [Ramadan Essam](https://github.com/RamadanEssam) <sub>&#64;RamadanEssam</sub> | **88** | 93 | <sub>Riyadh, Saudi Arabia</sub> |
 | 163 | [Hassan Algoz](https://github.com/HassanAlgoz) <sub>&#64;HassanAlgoz</sub> | **88** | 52 | <sub>Saudi Arabia</sub> |
 | 164 | [Abdulellah Alsaheel](https://github.com/cssaheel) <sub>&#64;cssaheel</sub> | **88** | 7 | <sub>Riyadh, Saudi Arabia</sub> |
 | 165 | [Rashed Sharahili](https://github.com/RashedSharahili) <sub>&#64;RashedSharahili</sub> | **87** | 78 | <sub>Saudi Arabia - Riyadh</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,371 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,370 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
