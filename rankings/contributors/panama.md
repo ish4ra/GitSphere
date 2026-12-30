@@ -521,21 +521,21 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/simonmaquilon"><img src="https://avatars.githubusercontent.com/u/7295370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonmaquilon"><b>Simón Maquilón</b></a><br><sub>&#64;simonmaquilon · 4 followers</sub></td>
+<td align="right"><b>457</b></td>
+<td align="right">450</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/MxguelS"><img src="https://avatars.githubusercontent.com/u/133887570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MxguelS"><b>aonis</b></a><br><sub>&#64;MxguelS · 2 followers</sub></td>
 <td align="right"><b>454</b></td>
 <td align="right">400</td>
 <td align="right">35</td>
 <td align="right">2</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/simonmaquilon"><img src="https://avatars.githubusercontent.com/u/7295370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonmaquilon"><b>Simón Maquilón</b></a><br><sub>&#64;simonmaquilon · 4 followers</sub></td>
-<td align="right"><b>447</b></td>
-<td align="right">440</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -1017,10 +1017,10 @@
 | 181 | [Eynar Morales](https://github.com/Eynarr) <sub>&#64;Eynarr</sub> | **101** | 97 | 0 | 0 | 0 |
 | 182 | [Abelardo Carcamo](https://github.com/AbelardoCarcamo) <sub>&#64;AbelardoCarcamo</sub> | **101** | 90 | 0 | 0 | 0 |
 | 183 | [Jose Felix Coronado](https://github.com/jfcoronado) <sub>&#64;jfcoronado</sub> | **101** | 55 | 30 | 0 | 0 |
-| 184 | [Rubén Juárez](https://github.com/ruben-cxtx) <sub>&#64;ruben-cxtx</sub> | **100** | 89 | 2 | 0 | 0 |
-| 185 | [Cristhian A Luna](https://github.com/devCluna) <sub>&#64;devCluna</sub> | **100** | 59 | 38 | 0 | 1 |
-| 186 | [Josian Ascanio](https://github.com/JosianCDS) <sub>&#64;JosianCDS</sub> | **98** | 84 | 12 | 0 | 0 |
-| 187 | [Angelo Navarro](https://github.com/angelonavarrogit) <sub>&#64;angelonavarrogit</sub> | **97** | 90 | 1 | 0 | 0 |
+| 184 | [Cristhian A Luna](https://github.com/devCluna) <sub>&#64;devCluna</sub> | **100** | 59 | 38 | 0 | 1 |
+| 185 | [Josian Ascanio](https://github.com/JosianCDS) <sub>&#64;JosianCDS</sub> | **98** | 84 | 12 | 0 | 0 |
+| 186 | [Angelo Navarro](https://github.com/angelonavarrogit) <sub>&#64;angelonavarrogit</sub> | **97** | 90 | 1 | 0 | 0 |
+| 187 | [Rubén Juárez](https://github.com/ruben-cxtx) <sub>&#64;ruben-cxtx</sub> | **97** | 87 | 2 | 0 | 0 |
 | 188 | [Gabriel](https://github.com/gabriel-del13) <sub>&#64;gabriel-del13</sub> | **97** | 86 | 7 | 0 | 0 |
 | 189 | [ProtoXit](https://github.com/PROTOXIT) <sub>&#64;PROTOXIT</sub> | **97** | 82 | 0 | 0 | 0 |
 | 190 | [jesus berrio](https://github.com/bueno12223) <sub>&#64;bueno12223</sub> | **97** | 81 | 2 | 0 | 3 |

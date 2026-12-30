@@ -764,14 +764,14 @@
 | 130 | [Paris Kasidiaris](https://github.com/parisk) <sub>&#64;parisk</sub> | **162** | 120 | <sub>Athens, Greece</sub> |
 | 131 | [Florents Tselai](https://github.com/Florents-Tselai) <sub>&#64;Florents-Tselai</sub> | **161** | 114 | <sub>Athens, Greece</sub> |
 | 132 | [Twilight0](https://github.com/Twilight0) <sub>&#64;Twilight0</sub> | **161** | 99 | <sub>Greece</sub> |
-| 133 | [Anyx](https://github.com/4yx) <sub>&#64;4yx</sub> | **161** | 34 | <sub>Greece</sub> |
-| 134 | [Panayiotis Tzagkarakis](https://github.com/ptzagk) <sub>&#64;ptzagk</sub> | **160** | 2,617 | <sub>Athens, Greece</sub> |
-| 135 | [mgiannopoulos24](https://github.com/mgiannopoulos24) <sub>&#64;mgiannopoulos24</sub> | **160** | 68 | <sub>Greece</sub> |
+| 133 | [mgiannopoulos24](https://github.com/mgiannopoulos24) <sub>&#64;mgiannopoulos24</sub> | **161** | 68 | <sub>Greece</sub> |
+| 134 | [Anyx](https://github.com/4yx) <sub>&#64;4yx</sub> | **161** | 34 | <sub>Greece</sub> |
+| 135 | [Panayiotis Tzagkarakis](https://github.com/ptzagk) <sub>&#64;ptzagk</sub> | **160** | 2,617 | <sub>Athens, Greece</sub> |
 | 136 | [Andreas Kollaros](https://github.com/akDeveloper) <sub>&#64;akDeveloper</sub> | **160** | 22 | <sub>Athens, Greece</sub> |
-| 137 | [George Arvanitis](https://github.com/georgerv85) <sub>&#64;georgerv85</sub> | **159** | 21 | <sub>Greece - Athens</sub> |
-| 138 | [stellamarma](https://github.com/stellamarma) <sub>&#64;stellamarma</sub> | **159** | 15 | <sub>Thessaloniki</sub> |
-| 139 | [Panos Sakkos](https://github.com/le4ker) <sub>&#64;le4ker</sub> | **159** | 11 | <sub>Athens, Greece</sub> |
-| 140 | [Spiros Economakis](https://github.com/spirosoik) <sub>&#64;spirosoik</sub> | **158** | 67 | <sub>Sparta, Greece</sub> |
+| 137 | [Spiros Economakis](https://github.com/spirosoik) <sub>&#64;spirosoik</sub> | **159** | 67 | <sub>Sparta, Greece</sub> |
+| 138 | [George Arvanitis](https://github.com/georgerv85) <sub>&#64;georgerv85</sub> | **159** | 21 | <sub>Greece - Athens</sub> |
+| 139 | [stellamarma](https://github.com/stellamarma) <sub>&#64;stellamarma</sub> | **159** | 15 | <sub>Thessaloniki</sub> |
+| 140 | [Panos Sakkos](https://github.com/le4ker) <sub>&#64;le4ker</sub> | **159** | 11 | <sub>Athens, Greece</sub> |
 | 141 | [George Kouros](https://github.com/gkouros) <sub>&#64;gkouros</sub> | **158** | 57 | <sub>Heraklion, Greece</sub> |
 | 142 | [Angelos Orfanakos](https://github.com/angorf) <sub>&#64;angorf</sub> | **157** | 14 | <sub>Athens, Greece</sub> |
 | 143 | [Filippos Vasilakis](https://github.com/vasilakisfil) <sub>&#64;vasilakisfil</sub> | **155** | 65 | <sub>Athens, Greece</sub> |
@@ -794,10 +794,10 @@
 | 160 | [Yannis Gravezas](https://github.com/wizgrav) <sub>&#64;wizgrav</sub> | **141** | 90 | <sub>Greece</sub> |
 | 161 | [Dimitrios Effrosynidis](https://github.com/Deffro) <sub>&#64;Deffro</sub> | **140** | 9 | <sub>Athens, Greece</sub> |
 | 162 | [Stavros Skamagkis](https://github.com/stavrossk) <sub>&#64;stavrossk</sub> | **139** | 311 | <sub>Thessaloniki, Greece</sub> |
-| 163 | [Tasos Katsoulas](https://github.com/akatsoulas) <sub>&#64;akatsoulas</sub> | **138** | 154 | <sub>Athens, Greece</sub> |
-| 164 | [Spilios Dimakopoulos](https://github.com/SpiliosDimakopoulos) <sub>&#64;SpiliosDimakopoulos</sub> | **138** | 114 | <sub>Athens, Greece</sub> |
-| 165 | [Evangelos Foutras](https://github.com/foutrelis) <sub>&#64;foutrelis</sub> | **138** | 6 | <sub>Athens, Greece</sub> |
-| 166 | [Antonis Geralis](https://github.com/planetis-m) <sub>&#64;planetis-m</sub> | **137** | 174 | <sub>Greece</sub> |
+| 163 | [Antonis Geralis](https://github.com/planetis-m) <sub>&#64;planetis-m</sub> | **138** | 174 | <sub>Greece</sub> |
+| 164 | [Tasos Katsoulas](https://github.com/akatsoulas) <sub>&#64;akatsoulas</sub> | **138** | 154 | <sub>Athens, Greece</sub> |
+| 165 | [Spilios Dimakopoulos](https://github.com/SpiliosDimakopoulos) <sub>&#64;SpiliosDimakopoulos</sub> | **138** | 114 | <sub>Athens, Greece</sub> |
+| 166 | [Evangelos Foutras](https://github.com/foutrelis) <sub>&#64;foutrelis</sub> | **138** | 6 | <sub>Athens, Greece</sub> |
 | 167 | [Emmanouil Papadeas](https://github.com/OverloadedOrama) <sub>&#64;OverloadedOrama</sub> | **137** | 44 | <sub>Athens, Greece</sub> |
 | 168 | [Vasileios Kochliaridis](https://github.com/kochlisGit) <sub>&#64;kochlisGit</sub> | **137** | 31 | <sub>Greece</sub> |
 | 169 | [Dimitrios Iracleous](https://github.com/iracleous) <sub>&#64;iracleous</sub> | **136** | 247 | <sub>Greece</sub> |

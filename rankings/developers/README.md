@@ -126,7 +126,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 7 | 🇰🇷 [South Korea](./south-korea.md) | 🟢 1,000 | 152k | <sub>&#64;jojoldu · 6.7k</sub> |
 | 8 | 🇮🇷 [Iran](./iran.md) | 🟢 1,000 | 143k | <sub>&#64;Ali-hey-0 · 14k</sub> |
 | 9 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 1,000 | 143k | <sub>&#64;sandhikagalih · 19k</sub> |
-| 10 | 🇹🇼 [Taiwan](./taiwan.md) | 🟡 1,000 | 140k | <sub>&#64;topjohnwu · 12k</sub> |
+| 10 | 🇹🇼 [Taiwan](./taiwan.md) | 🟡 1,000 | 140k | <sub>&#64;topjohnwu · 13k</sub> |
 | 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟡 1,000 | 113k | <sub>&#64;AhmadHassan-BTed · 11k</sub> |
 | 12 | 🇭🇰 [Hong Kong](./hong-kong.md) | 🟡 1,000 | 101k | <sub>&#64;tiann · 11k</sub> |
 | 13 | 🇻🇳 [Vietnam](./vietnam.md) | 🟡 1,000 | 94k | <sub>&#64;trinhminhtriet · 7.5k</sub> |
@@ -251,7 +251,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 15 | 🇵🇦 [Panama](./panama.md) | 🟢 1,000 | 4.4k | <sub>&#64;alebeta06 · 351</sub> |
 | 16 | 🇬🇱 [Greenland](./greenland.md) | 🟢 178 | 3.9k | <sub>&#64;aantoooon · 1.5k</sub> |
 | 17 | 🇧🇲 [Bermuda](./bermuda.md) | 🟢 281 | 3.1k | <sub>&#64;raggi · 912</sub> |
-| 18 | 🇭🇹 [Haiti](./haiti.md) | 🟢 778 | 3.0k | <sub>&#64;DEVPRIMIS · 320</sub> |
+| 18 | 🇭🇹 [Haiti](./haiti.md) | 🟢 778 | 3.0k | <sub>&#64;DEVPRIMIS · 321</sub> |
 | 19 | 🇧🇧 [Barbados](./barbados.md) | 🟢 375 | 2.9k | <sub>&#64;daley-mottley · 542</sub> |
 | 20 | 🇧🇸 [Bahamas](./bahamas.md) | 🟢 416 | 1.6k | <sub>&#64;lorant-one · 128</sub> |
 | 21 | 🇰🇾 [Cayman Islands](./cayman-islands.md) | 🟢 306 | 1.3k | <sub>&#64;nodersteam · 153</sub> |

@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack · 157 followers</sub></td>
+<td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack · 156 followers</sub></td>
 <td align="right"><b>391</b></td>
 <td align="right">272</td>
 <td align="right">23</td>
@@ -179,21 +179,21 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/Yennego"><img src="https://avatars.githubusercontent.com/u/78429947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yennego"><b>Zayzay J. Yennego</b></a><br><sub>&#64;Yennego · 0 followers</sub></td>
+<td align="right"><b>266</b></td>
+<td align="right">229</td>
+<td align="right">35</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/pastoreekahk96"><img src="https://avatars.githubusercontent.com/u/139224166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pastoreekahk96"><b>Pastoreekahk S Arthur</b></a><br><sub>&#64;pastoreekahk96 · 33 followers</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">245</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/Yennego"><img src="https://avatars.githubusercontent.com/u/78429947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yennego"><b>Zayzay J. Yennego</b></a><br><sub>&#64;Yennego · 0 followers</sub></td>
-<td align="right"><b>256</b></td>
-<td align="right">220</td>
-<td align="right">34</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/Nexdata"><img src="https://avatars.githubusercontent.com/u/107106454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nexdata"><b>Nexdata</b></a><br><sub>&#64;Nexdata · 2 followers</sub></td>
+<td><a href="https://github.com/Nexdata"><img src="https://avatars.githubusercontent.com/u/107106454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nexdata"><b>Nexdata</b></a><br><sub>&#64;Nexdata · 1 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">114</td>
 <td align="right">0</td>
@@ -639,8 +639,8 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/CodeWithTec"><img src="https://avatars.githubusercontent.com/u/158636974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeWithTec"><b>codewithtec.com</b></a><br><sub>&#64;CodeWithTec · 1 followers</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">54</td>
+<td align="right"><b>59</b></td>
+<td align="right">51</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1257,7 +1257,7 @@
 | 🥇 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **34** | #11 |
 | 🥈 | [Ryan Sartor](https://github.com/ryanmsartor) <sub>&#64;ryanmsartor</sub> | **20** | #1 |
 | 🥉 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **14** | #7 |
-| 4 | [Pastoreekahk S Arthur](https://github.com/pastoreekahk96) <sub>&#64;pastoreekahk96</sub> | **9** | #18 |
+| 4 | [Pastoreekahk S Arthur](https://github.com/pastoreekahk96) <sub>&#64;pastoreekahk96</sub> | **9** | #19 |
 | 5 | [Chris Octavius](https://github.com/ChrisOctavius) <sub>&#64;ChrisOctavius</sub> | **9** | #97 |
 | 6 | [Alton V. Kesselly](https://github.com/kessellyalton) <sub>&#64;kessellyalton</sub> | **5** | #67 |
 | 7 | [Armando José Solís Villegas](https://github.com/armandosolisvillegas-max) <sub>&#64;armandosolisvillegas-max</sub> | **4** | #22 |

@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/oguzhaninan"><img src="https://avatars.githubusercontent.com/u/16149251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oguzhaninan"><b>Oguzhan Inan</b></a><br><sub>&#64;oguzhaninan</sub></td>
+<td><a href="https://github.com/onuralpszr"><img src="https://avatars.githubusercontent.com/u/1688848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onuralpszr"><b>Onuralp SEZER</b></a><br><sub>&#64;onuralpszr</sub></td>
 <td align="right"><b>848</b></td>
-<td align="right">9</td>
-<td><sub>İstanbul, Turkey</sub></td>
+<td align="right">346</td>
+<td><sub>Samsun,Turkey</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Onuralp SEZER](https://github.com/onuralpszr) <sub>&#64;onuralpszr</sub> | **847** | 346 | <sub>Samsun,Turkey</sub> |
+| 101 | [Oguzhan Inan](https://github.com/oguzhaninan) <sub>&#64;oguzhaninan</sub> | **848** | 9 | <sub>İstanbul, Turkey</sub> |
 | 102 | [Ali](https://github.com/Xetera) <sub>&#64;Xetera</sub> | **839** | 128 | <sub>Istanbul, Turkey</sub> |
 | 103 | [fatih akyon](https://github.com/fcakyon) <sub>&#64;fcakyon</sub> | **836** | 171 | <sub>Ankara, Turkiye</sub> |
 | 104 | [Gökhan Öztürk](https://github.com/GokhanOzturkIO) <sub>&#64;GokhanOzturkIO</sub> | **822** | 10 | <sub>İstanbul / Turkey</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 166 followers.
+- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 166 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

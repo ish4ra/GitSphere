@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails</sub></td>
-<td align="right"><b>23,931</b></td>
+<td align="right"><b>23,936</b></td>
 <td align="right">226</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/luizomf"><img src="https://avatars.githubusercontent.com/u/553862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luizomf"><b>Otávio Miranda</b></a><br><sub>&#64;luizomf</sub></td>
-<td align="right"><b>9,368</b></td>
+<td align="right"><b>9,369</b></td>
 <td align="right">145</td>
 <td><sub>MG, Brazil</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/VictorTaelin"><img src="https://avatars.githubusercontent.com/u/13090166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VictorTaelin"><b>Victor Taelin</b></a><br><sub>&#64;VictorTaelin</sub></td>
-<td align="right"><b>7,201</b></td>
+<td align="right"><b>7,206</b></td>
 <td align="right">263</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/felipeAguiarCode"><img src="https://avatars.githubusercontent.com/u/37452836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felipeAguiarCode"><b>Felipe Silva Aguiar</b></a><br><sub>&#64;felipeAguiarCode</sub></td>
-<td align="right"><b>6,345</b></td>
+<td align="right"><b>6,346</b></td>
 <td align="right">117</td>
 <td><sub>São paulo - SP, Brazil</sub></td>
 </tr>
@@ -798,7 +798,7 @@
 | 164 | [Carlos Levir](https://github.com/CarlosLevir) <sub>&#64;CarlosLevir</sub> | **1,438** | 37 | <sub>Brazil</sub> |
 | 165 | [Matheus Fidelis](https://github.com/msfidelis) <sub>&#64;msfidelis</sub> | **1,430** | 293 | <sub>Salto, São Paulo</sub> |
 | 166 | [Claudio Sanches](https://github.com/claudiosanches) <sub>&#64;claudiosanches</sub> | **1,429** | 122 | <sub>São Paulo, Brazil</sub> |
-| 167 | [Lorena GM](https://github.com/Lorenalgm) <sub>&#64;Lorenalgm</sub> | **1,424** | 133 | <sub>Brasil</sub> |
+| 167 | [Lorena GM](https://github.com/Lorenalgm) <sub>&#64;Lorenalgm</sub> | **1,425** | 133 | <sub>Brasil</sub> |
 | 168 | [Robson V. Leite](https://github.com/robsonvleite) <sub>&#64;robsonvleite</sub> | **1,415** | 9 | <sub>Brasil</sub> |
 | 169 | [Juliana Negreiros](https://github.com/juunegreiros) <sub>&#64;juunegreiros</sub> | **1,393** | 77 | <sub>Sorocaba, Brazil</sub> |
 | 170 | [Hisham Muhammad](https://github.com/hishamhm) <sub>&#64;hishamhm</sub> | **1,385** | 106 | <sub>Porto Alegre, Brazil</sub> |
@@ -1489,9 +1489,9 @@
 | 831 | [conrado-garcia-studies](https://github.com/conrado-garcia-studies) <sub>&#64;conrado-garcia-studies</sub> | **433** | 3 | <sub>São Paulo, Brazil</sub> |
 | 832 | [Rafael Almeida](https://github.com/ralmsdeveloper) <sub>&#64;ralmsdeveloper</sub> | **432** | 91 | <sub>Aracaju, Sergipe - Brasil</sub> |
 | 833 | [Eduardo Sá Ribeiro de Moraes](https://github.com/GravetoGeek) <sub>&#64;GravetoGeek</sub> | **431** | 56 | <sub>São Paulo</sub> |
-| 834 | [Cadu Ribeiro](https://github.com/duduribeiro) <sub>&#64;duduribeiro</sub> | **430** | 159 | <sub>Araraquara, BR</sub> |
-| 835 | [Maycon Araujo](https://github.com/mayconaraujosantos) <sub>&#64;mayconaraujosantos</sub> | **430** | 45 | <sub>Brasil</sub> |
-| 836 | [&#64;he4rt](https://github.com/he4rtlabs) <sub>&#64;he4rtlabs</sub> | **430** | 37 | <sub>Brazil</sub> |
+| 834 | [&#64;he4rt](https://github.com/he4rtlabs) <sub>&#64;he4rtlabs</sub> | **431** | 37 | <sub>Brazil</sub> |
+| 835 | [Cadu Ribeiro](https://github.com/duduribeiro) <sub>&#64;duduribeiro</sub> | **430** | 159 | <sub>Araraquara, BR</sub> |
+| 836 | [Maycon Araujo](https://github.com/mayconaraujosantos) <sub>&#64;mayconaraujosantos</sub> | **430** | 45 | <sub>Brasil</sub> |
 | 837 | [Julia Rizza](https://github.com/juliarizza) <sub>&#64;juliarizza</sub> | **430** | 12 | <sub>Brazil</sub> |
 | 838 | [Vinícius Ferraz Campos Florentino](https://github.com/viniciusfcf) <sub>&#64;viniciusfcf</sub> | **429** | 200 | <sub>Brasilia, Brazil</sub> |
 | 839 | [Eduardo sampaio](https://github.com/EduardoSampaio) <sub>&#64;EduardoSampaio</sub> | **429** | 73 | <sub>Rio de Janeiro</sub> |

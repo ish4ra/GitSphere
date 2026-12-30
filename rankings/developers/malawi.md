@@ -794,7 +794,7 @@
 | 160 | [Jones Thukuta](https://github.com/thukutaJones) <sub>&#64;thukutaJones</sub> | **21** | 47 | <sub>Malawi</sub> |
 | 161 | [Immanuel matewere](https://github.com/riley071) <sub>&#64;riley071</sub> | **21** | 35 | <sub>Blantyre, malawi</sub> |
 | 162 | [carlxx0405](https://github.com/carlxx0405) <sub>&#64;carlxx0405</sub> | **21** | 16 | <sub>Malawi</sub> |
-| 163 | [Promise Mphoola](https://github.com/Mphoola) <sub>&#64;Mphoola</sub> | **21** | 12 | <sub>Blantyre, Malawi</sub> |
+| 163 | [Promise Mphoola](https://github.com/Mphoola) <sub>&#64;Mphoola</sub> | **21** | 13 | <sub>Blantyre, Malawi</sub> |
 | 164 | [Daison Witing Mwanyali](https://github.com/241933) <sub>&#64;241933</sub> | **21** | 11 | <sub>Malawi</sub> |
 | 165 | [Enerst Binzie Banda](https://github.com/bed-com-37-20) <sub>&#64;bed-com-37-20</sub> | **21** | 8 | <sub>zomba, Malawi</sub> |
 | 166 | [Gracious Thindwa](https://github.com/Gracious18-dev) <sub>&#64;Gracious18-dev</sub> | **21** | 5 | <sub>Lilongwe, Malawi</sub> |
@@ -922,7 +922,7 @@
 | 280 | [Aku](https://github.com/mooshcat07) <sub>&#64;mooshcat07</sub> | **10** | 28 | <sub>Malawi, Lilongwe</sub> |
 | 281 | [Onesimus Kalindawalo](https://github.com/onesimuskalindawalo) <sub>&#64;onesimuskalindawalo</sub> | **10** | 26 | <sub>Lilongwe</sub> |
 | 282 | [Amelia Taylor](https://github.com/avtaylor) <sub>&#64;avtaylor</sub> | **10** | 23 | <sub>Malawi</sub> |
-| 283 | [George Sichinga](https://github.com/GeorgeSichinga) <sub>&#64;GeorgeSichinga</sub> | **10** | 20 | <sub>Malawi</sub> |
+| 283 | [George Sichinga](https://github.com/GeorgeSichinga) <sub>&#64;GeorgeSichinga</sub> | **10** | 21 | <sub>Malawi</sub> |
 | 284 | [Gomezgani kaunda](https://github.com/Skandaking) <sub>&#64;Skandaking</sub> | **10** | 13 | <sub>Malawi,Lilongwe</sub> |
 | 285 | [Laughwell Bota](https://github.com/Laughwellreformed) <sub>&#64;Laughwellreformed</sub> | **10** | 11 | <sub>Lilongwe, Malawi</sub> |
 | 286 | [Paul Mtali](https://github.com/indiepaul) <sub>&#64;indiepaul</sub> | **10** | 9 | <sub>Lilongwe, Malawi</sub> |

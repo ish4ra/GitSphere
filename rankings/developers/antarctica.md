@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/walterwhite-69"><img src="https://avatars.githubusercontent.com/u/118616388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walterwhite-69"><b>Walter</b></a><br><sub>&#64;walterwhite-69</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>260</b></td>
 <td align="right">41</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ethicnology"><img src="https://avatars.githubusercontent.com/u/25751709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethicnology"><b>Azad</b></a><br><sub>&#64;ethicnology</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">108</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -304,23 +304,23 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Rayrsn"><img src="https://avatars.githubusercontent.com/u/25773909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayrsn"><b>Rayr</b></a><br><sub>&#64;Rayrsn</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">90</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/whutddk"><img src="https://avatars.githubusercontent.com/u/20044360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whutddk"><b>Ruige Lee</b></a><br><sub>&#64;whutddk</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">81</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/leiurus17"><img src="https://avatars.githubusercontent.com/u/8914469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leiurus17"><b>Leiurus Momoran</b></a><br><sub>&#64;leiurus17</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">637</td>
+<td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/Rayrsn"><img src="https://avatars.githubusercontent.com/u/25773909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayrsn"><b>Rayr</b></a><br><sub>&#64;Rayrsn</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">90</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -853,7 +853,7 @@
 | 219 | [Muhammadamin](https://github.com/Mr-Muhammadamin) <sub>&#64;Mr-Muhammadamin</sub> | **4** | 20 | <sub>Antarctica</sub> |
 | 220 | [0x535A](https://github.com/0x535a) <sub>&#64;0x535a</sub> | **4** | 19 | <sub>Antarctica</sub> |
 | 221 | [0xVanfer](https://github.com/0xVanfer) <sub>&#64;0xVanfer</sub> | **4** | 18 | <sub>Antarctica</sub> |
-| 222 | [ob1 wan](https://github.com/imhungry99) <sub>&#64;imhungry99</sub> | **4** | 17 | <sub>Antarctica</sub> |
+| 222 | [ob1 wan](https://github.com/imhungry99) <sub>&#64;imhungry99</sub> | **4** | 18 | <sub>Antarctica</sub> |
 | 223 | [Moose](https://github.com/Moose-cmd) <sub>&#64;Moose-cmd</sub> | **4** | 17 | <sub>Antarctica</sub> |
 | 224 | [Shirika](https://github.com/KeikoAyano) <sub>&#64;KeikoAyano</sub> | **4** | 15 | <sub>Antarctica</sub> |
 | 225 | [𝗩𝗸𝗿𝗺 · 𝗨𝗻𝗸𝗻𝗼𝘄𝗻](https://github.com/sirvkrm) <sub>&#64;sirvkrm</sub> | **4** | 11 | <sub>Penguin 🐧 valley, Antarctica</sub> |
@@ -1186,7 +1186,7 @@
 | 536 | [hq46n8ba5e](https://github.com/BH2WFR) <sub>&#64;BH2WFR</sub> | **0** | 26 | <sub>Antarctica</sub> |
 | 537 | [Daniel](https://github.com/danielhan1) <sub>&#64;danielhan1</sub> | **0** | 26 | <sub>Antarctica</sub> |
 | 538 | [equal page](https://github.com/rotan0) <sub>&#64;rotan0</sub> | **0** | 26 | <sub>antarctica</sub> |
-| 539 | [Frollir](https://github.com/Frollir) <sub>&#64;Frollir</sub> | **0** | 24 | <sub>Antarctica</sub> |
+| 539 | [Frollir](https://github.com/Frollir) <sub>&#64;Frollir</sub> | **0** | 25 | <sub>Antarctica</sub> |
 | 540 | [Gordon McKenn](https://github.com/iamgordo) <sub>&#64;iamgordo</sub> | **0** | 18 | <sub>Antarctica</sub> |
 | 541 | [re and tard](https://github.com/RetardedReindeer) <sub>&#64;RetardedReindeer</sub> | **0** | 18 | <sub>Antarctica</sub> |
 | 542 | [ciroBorrelli](https://github.com/ciroppina) <sub>&#64;ciroppina</sub> | **0** | 17 | <sub>Antartide</sub> |

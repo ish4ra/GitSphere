@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/aneopsy"><img src="https://avatars.githubusercontent.com/u/1937813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aneopsy"><b>AneoPsy</b></a><br><sub>&#64;aneopsy · 27 followers</sub></td>
-<td align="right"><b>325</b></td>
-<td align="right">274</td>
+<td align="right"><b>327</b></td>
+<td align="right">276</td>
 <td align="right">22</td>
 <td align="right">1</td>
 <td align="right">25</td>
@@ -161,21 +161,21 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/syllebra"><img src="https://avatars.githubusercontent.com/u/15978413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syllebra"><b>BilboX</b></a><br><sub>&#64;syllebra · 5 followers</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">190</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/sitle"><img src="https://avatars.githubusercontent.com/u/1747750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitle"><b>Léonard TAVAE</b></a><br><sub>&#64;sitle · 19 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">121</td>
 <td align="right">86</td>
 <td align="right">0</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/syllebra"><img src="https://avatars.githubusercontent.com/u/15978413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syllebra"><b>BilboX</b></a><br><sub>&#64;syllebra · 5 followers</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">188</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/paraita"><img src="https://avatars.githubusercontent.com/u/1413759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paraita"><b>Paraita Wohler</b></a><br><sub>&#64;paraita · 23 followers</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">90</td>
+<td align="right"><b>97</b></td>
+<td align="right">91</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -571,7 +571,7 @@
 | 4 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **210** | #4 |
 | 5 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **151** | #14 |
 | 6 | [Christophe Raffalli](https://github.com/craff) <sub>&#64;craff</sub> | **125** | #6 |
-| 7 | [Léonard TAVAE](https://github.com/sitle) <sub>&#64;sitle</sub> | **86** | #17 |
+| 7 | [Léonard TAVAE](https://github.com/sitle) <sub>&#64;sitle</sub> | **86** | #16 |
 | 8 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **71** | #13 |
 | 9 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **69** | #7 |
 | 10 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **31** | #9 |

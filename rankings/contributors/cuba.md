@@ -1039,22 +1039,22 @@
 | 203 | [Anthony Cruz Garcia](https://github.com/Anthonycg2003) <sub>&#64;Anthonycg2003</sub> | **174** | 93 | 26 | 12 | 36 |
 | 204 | [Alex Leonardo Cuervo](https://github.com/AlexCuervo) <sub>&#64;AlexCuervo</sub> | **171** | 127 | 16 | 24 | 0 |
 | 205 | [Adrian Segura Tristá](https://github.com/asegurat15) <sub>&#64;asegurat15</sub> | **170** | 144 | 25 | 0 | 0 |
-| 206 | [Angel Labrada Massó](https://github.com/angelitolm) <sub>&#64;angelitolm</sub> | **168** | 140 | 22 | 0 | 0 |
-| 207 | [Leyder Herrera Bello](https://github.com/Leyderhr) <sub>&#64;Leyderhr</sub> | **167** | 136 | 24 | 0 | 0 |
-| 208 | [Alex Sierra](https://github.com/alexsierra45) <sub>&#64;alexsierra45</sub> | **164** | 145 | 11 | 0 | 0 |
-| 209 | [Brayan Reyes Rodríguez](https://github.com/bryanDev01) <sub>&#64;bryanDev01</sub> | **164** | 112 | 46 | 0 | 0 |
-| 210 | [Laura García Miguel](https://github.com/whoislaura) <sub>&#64;whoislaura</sub> | **164** | 99 | 12 | 4 | 38 |
-| 211 | [UserZero075](https://github.com/UserZero075) <sub>&#64;UserZero075</sub> | **163** | 151 | 1 | 0 | 0 |
-| 212 | [Hector David](https://github.com/Divione-AAA) <sub>&#64;Divione-AAA</sub> | **162** | 162 | 0 | 0 | 0 |
-| 213 | [Osliani](https://github.com/oslianyabel) <sub>&#64;oslianyabel</sub> | **162** | 154 | 0 | 0 | 0 |
-| 214 | [Antonio Elias Sánchez Soto](https://github.com/sonoAESS) <sub>&#64;sonoAESS</sub> | **159** | 144 | 5 | 0 | 2 |
+| 206 | [Alejandro Infante](https://github.com/ProAle9710) <sub>&#64;ProAle9710</sub> | **169** | 147 | 13 | 0 | 0 |
+| 207 | [Angel Labrada Massó](https://github.com/angelitolm) <sub>&#64;angelitolm</sub> | **168** | 140 | 22 | 0 | 0 |
+| 208 | [Leyder Herrera Bello](https://github.com/Leyderhr) <sub>&#64;Leyderhr</sub> | **167** | 136 | 24 | 0 | 0 |
+| 209 | [Nardis Del Campo Soler](https://github.com/nardis9501) <sub>&#64;nardis9501</sub> | **166** | 147 | 17 | 0 | 0 |
+| 210 | [Laura García Miguel](https://github.com/whoislaura) <sub>&#64;whoislaura</sub> | **166** | 100 | 12 | 4 | 38 |
+| 211 | [Alex Sierra](https://github.com/alexsierra45) <sub>&#64;alexsierra45</sub> | **164** | 145 | 11 | 0 | 0 |
+| 212 | [Brayan Reyes Rodríguez](https://github.com/bryanDev01) <sub>&#64;bryanDev01</sub> | **164** | 112 | 46 | 0 | 0 |
+| 213 | [UserZero075](https://github.com/UserZero075) <sub>&#64;UserZero075</sub> | **163** | 151 | 1 | 0 | 0 |
+| 214 | [Osliani](https://github.com/oslianyabel) <sub>&#64;oslianyabel</sub> | **162** | 154 | 0 | 0 | 0 |
 | 215 | [Giancarlo Dennis](https://github.com/KarlinCoder) <sub>&#64;KarlinCoder</sub> | **159** | 143 | 0 | 0 | 1 |
-| 216 | [Alejandro Infante](https://github.com/ProAle9710) <sub>&#64;ProAle9710</sub> | **159** | 137 | 13 | 0 | 0 |
+| 216 | [Antonio Elias Sánchez Soto](https://github.com/sonoAESS) <sub>&#64;sonoAESS</sub> | **158** | 143 | 5 | 0 | 2 |
 | 217 | [Hacedor](https://github.com/Hacedor2003) <sub>&#64;Hacedor2003</sub> | **158** | 106 | 12 | 0 | 1 |
 | 218 | [Jocdan Lismar López Mantecón](https://github.com/LismarJ) <sub>&#64;LismarJ</sub> | **157** | 143 | 5 | 0 | 2 |
-| 219 | [Nardis Del Campo Soler](https://github.com/nardis9501) <sub>&#64;nardis9501</sub> | **157** | 141 | 14 | 0 | 0 |
-| 220 | [Carlos Jesus Borges Milian](https://github.com/carlosjbm) <sub>&#64;carlosjbm</sub> | **156** | 148 | 2 | 0 | 1 |
-| 221 | [Jose Manuel Porras Guerra](https://github.com/JManuelPorras) <sub>&#64;JManuelPorras</sub> | **156** | 140 | 4 | 0 | 0 |
+| 219 | [Carlos Jesus Borges Milian](https://github.com/carlosjbm) <sub>&#64;carlosjbm</sub> | **156** | 148 | 2 | 0 | 1 |
+| 220 | [Jose Manuel Porras Guerra](https://github.com/JManuelPorras) <sub>&#64;JManuelPorras</sub> | **156** | 140 | 4 | 0 | 0 |
+| 221 | [Hector David](https://github.com/Divione-AAA) <sub>&#64;Divione-AAA</sub> | **155** | 155 | 0 | 0 | 0 |
 | 222 | [Néstor Luis Tapia Triana](https://github.com/NstorTapia23) <sub>&#64;NstorTapia23</sub> | **155** | 149 | 0 | 0 | 0 |
 | 223 | [Andrik](https://github.com/andrikonbeat) <sub>&#64;andrikonbeat</sub> | **155** | 138 | 8 | 0 | 6 |
 | 224 | [Leonardo David Guirado García](https://github.com/Zykl0pz) <sub>&#64;Zykl0pz</sub> | **154** | 150 | 0 | 0 | 0 |

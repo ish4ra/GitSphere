@@ -1119,7 +1119,7 @@
 | 477 | [yann vidral banvi](https://github.com/ybanvi) <sub>&#64;ybanvi</sub> | **1** | 0 | <sub>CONGO</sub> |
 | 478 | [Florent Zain MALONGA](https://github.com/zainmalonga) <sub>&#64;zainmalonga</sub> | **1** | 0 | <sub>Congo</sub> |
 | 479 | [Divin BADIDI](https://github.com/badidi-divin) <sub>&#64;badidi-divin</sub> | **0** | 90 | <sub>Rép. Dém. Du Congo</sub> |
-| 480 | [alexandre lusa](https://github.com/formationWeb-Lus) <sub>&#64;formationWeb-Lus</sub> | **0** | 80 | <sub>congo</sub> |
+| 480 | [alexandre lusa](https://github.com/formationWeb-Lus) <sub>&#64;formationWeb-Lus</sub> | **0** | 81 | <sub>congo</sub> |
 | 481 | [chadrackmbupiokajess](https://github.com/chadrackmbupiokajess) <sub>&#64;chadrackmbupiokajess</sub> | **0** | 39 | <sub>Congo (République démocratique…</sub> |
 | 482 | [Marcel Nyembo Musuyu](https://github.com/MarcelMusuyu) <sub>&#64;MarcelMusuyu</sub> | **0** | 34 | <sub>Congo, DR</sub> |
 | 483 | [dany chibululanda](https://github.com/danychibox) <sub>&#64;danychibox</sub> | **0** | 28 | <sub>goma republic democratic of con…</sub> |

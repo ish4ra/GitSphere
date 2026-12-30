@@ -1169,13 +1169,13 @@
 | 325 | [Alma Berisha](https://github.com/almaberiishaa) <sub>&#64;almaberiishaa</sub> | **27** | 14 | 10 | 0 | 1 |
 | 326 | [Shpat Hashani](https://github.com/shpati2005) <sub>&#64;shpati2005</sub> | **26** | 25 | 0 | 0 | 0 |
 | 327 | [Ernis Loshaj](https://github.com/Ern1sl) <sub>&#64;Ern1sl</sub> | **26** | 24 | 0 | 0 | 0 |
-| 328 | [Drilon Thaqi](https://github.com/drilonthaci) <sub>&#64;drilonthaci</sub> | **25** | 24 | 0 | 0 | 0 |
-| 329 | [GenatHadri](https://github.com/GenatHadri) <sub>&#64;GenatHadri</sub> | **25** | 17 | 7 | 0 | 0 |
-| 330 | [Eden](https://github.com/edennnni) <sub>&#64;edennnni</sub> | **25** | 17 | 0 | 0 | 0 |
-| 331 | [Finnish School of Kosovo](https://github.com/FinnishSchoolofKosovo) <sub>&#64;FinnishSchoolofKosovo</sub> | **25** | 8 | 0 | 0 | 0 |
-| 332 | [AndiShaqiri](https://github.com/AndiShaqiri) <sub>&#64;AndiShaqiri</sub> | **24** | 22 | 0 | 0 | 0 |
-| 333 | [Bregor Axhimusa](https://github.com/BregorAxhimusa) <sub>&#64;BregorAxhimusa</sub> | **24** | 21 | 0 | 0 | 0 |
-| 334 | [Valdin Begiqi](https://github.com/valdinbegiqi) <sub>&#64;valdinbegiqi</sub> | **24** | 21 | 0 | 0 | 0 |
+| 328 | [Valdin Begiqi](https://github.com/valdinbegiqi) <sub>&#64;valdinbegiqi</sub> | **26** | 23 | 0 | 0 | 0 |
+| 329 | [Drilon Thaqi](https://github.com/drilonthaci) <sub>&#64;drilonthaci</sub> | **25** | 24 | 0 | 0 | 0 |
+| 330 | [GenatHadri](https://github.com/GenatHadri) <sub>&#64;GenatHadri</sub> | **25** | 17 | 7 | 0 | 0 |
+| 331 | [Eden](https://github.com/edennnni) <sub>&#64;edennnni</sub> | **25** | 17 | 0 | 0 | 0 |
+| 332 | [Finnish School of Kosovo](https://github.com/FinnishSchoolofKosovo) <sub>&#64;FinnishSchoolofKosovo</sub> | **25** | 8 | 0 | 0 | 0 |
+| 333 | [AndiShaqiri](https://github.com/AndiShaqiri) <sub>&#64;AndiShaqiri</sub> | **24** | 22 | 0 | 0 | 0 |
+| 334 | [Bregor Axhimusa](https://github.com/BregorAxhimusa) <sub>&#64;BregorAxhimusa</sub> | **24** | 21 | 0 | 0 | 0 |
 | 335 | [Rrezon Pllana](https://github.com/RrezonPllana) <sub>&#64;RrezonPllana</sub> | **24** | 19 | 3 | 0 | 1 |
 | 336 | [Muharrem Gerguri](https://github.com/mgerguri) <sub>&#64;mgerguri</sub> | **24** | 19 | 3 | 0 | 0 |
 | 337 | [Alda Muhaxhiri](https://github.com/AldaMuhaxhiri) <sub>&#64;AldaMuhaxhiri</sub> | **24** | 18 | 5 | 0 | 0 |

@@ -550,44 +550,44 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/MohammedIbrahim8887"><img src="https://avatars.githubusercontent.com/u/95257247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedIbrahim8887"><b>Mohammed Ibrahim</b></a><br><sub>&#64;MohammedIbrahim8887</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>160</b></td>
 <td align="right">82</td>
 <td><sub>Ethiopia, Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/amranraja"><img src="https://avatars.githubusercontent.com/u/301527169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amranraja"><b>Zekaria M.</b></a><br><sub>&#64;amranraja</sub></td>
-<td align="right"><b>159</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">1</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/lleull"><img src="https://avatars.githubusercontent.com/u/138756889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lleull"><b>Leul Mekonnen</b></a><br><sub>&#64;lleull</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">40</td>
 <td><sub>Addis Abeba, ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/petrostsibika-sudo"><img src="https://avatars.githubusercontent.com/u/343470187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrostsibika-sudo"><b>Petros Tsibika</b></a><br><sub>&#64;petrostsibika-sudo</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">18</td>
-<td><sub>Addis Ababa</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/sitiabdulaziz11"><img src="https://avatars.githubusercontent.com/u/113891119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitiabdulaziz11"><b>siti abdulaziz</b></a><br><sub>&#64;sitiabdulaziz11</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">44</td>
 <td><sub>Ethiopia, Addis Ababa</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vernu"><b>vernu</b></a><br><sub>&#64;vernu</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">25</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/petrostsibika-sudo"><img src="https://avatars.githubusercontent.com/u/343470187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrostsibika-sudo"><b>Petros Tsibika</b></a><br><sub>&#64;petrostsibika-sudo</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">18</td>
+<td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -807,7 +807,7 @@
 | 173 | [Tomas Melesse](https://github.com/Tommy-devgit) <sub>&#64;Tommy-devgit</sub> | **83** | 11 | <sub>Adama, Ethiopia</sub> |
 | 174 | [Melaku Demeke](https://github.com/MelakuDemeke) <sub>&#64;MelakuDemeke</sub> | **82** | 67 | <sub>Ethiopia</sub> |
 | 175 | [Getahune Alemayhu](https://github.com/getishe) <sub>&#64;getishe</sub> | **82** | 42 | <sub>Adiss Ababa, Ethiopia</sub> |
-| 176 | [Dawit Beyene](https://github.com/daveragos) <sub>&#64;daveragos</sub> | **81** | 38 | <sub>Addis Ababa, Ethiopia</sub> |
+| 176 | [Dawit Beyene](https://github.com/daveragos) <sub>&#64;daveragos</sub> | **82** | 38 | <sub>Addis Ababa, Ethiopia</sub> |
 | 177 | [Alpha Lencho](https://github.com/Alpha-Mintamir) <sub>&#64;Alpha-Mintamir</sub> | **80** | 100 | <sub>Ethiopia</sub> |
 | 178 | [Kaleab Alemayehu](https://github.com/kaleabAlemayehu) <sub>&#64;kaleabAlemayehu</sub> | **80** | 54 | <sub>Ethiopia</sub> |
 | 179 | [Naol Chala](https://github.com/naolchala) <sub>&#64;naolchala</sub> | **79** | 62 | <sub>Addis Ababa, Ethiopia</sub> |

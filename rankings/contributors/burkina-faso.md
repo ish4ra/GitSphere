@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/07gitgp01"><img src="https://avatars.githubusercontent.com/u/121047534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/07gitgp01"><b>W.Paulin GUIGMA</b></a><br><sub>&#64;07gitgp01 · 18 followers</sub></td>
+<td align="right"><b>487</b></td>
+<td align="right">415</td>
+<td align="right">56</td>
+<td align="right">3</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/DIABY007"><img src="https://avatars.githubusercontent.com/u/156363497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DIABY007"><b>Kassamba Diaby Souleymane</b></a><br><sub>&#64;DIABY007 · 1 followers</sub></td>
 <td align="right"><b>459</b></td>
 <td align="right">438</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Behackie"><img src="https://avatars.githubusercontent.com/u/155098476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Behackie"><b>Blessing Baffoa Hackman</b></a><br><sub>&#64;Behackie · 0 followers</sub></td>
 <td align="right"><b>448</b></td>
 <td align="right">439</td>
@@ -268,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/gosse123"><img src="https://avatars.githubusercontent.com/u/139598947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gosse123"><b>Nahounou gosse</b></a><br><sub>&#64;gosse123 · 9 followers</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">344</td>
@@ -277,7 +286,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Emma226bf"><img src="https://avatars.githubusercontent.com/u/206756457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emma226bf"><b>Idogo Emmanuel Azhoulougou</b></a><br><sub>&#64;Emma226bf · 4 followers</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">281</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/DEVELVIS54"><img src="https://avatars.githubusercontent.com/u/242574729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEVELVIS54"><b>SEBGO ELVIS</b></a><br><sub>&#64;DEVELVIS54 · 0 followers</sub></td>
 <td align="right"><b>419</b></td>
 <td align="right">400</td>
@@ -295,22 +304,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/avatGit"><img src="https://avatars.githubusercontent.com/u/210160304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avatGit"><b>Dan Kafando</b></a><br><sub>&#64;avatGit · 12 followers</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">246</td>
 <td align="right">76</td>
 <td align="right">9</td>
 <td align="right">46</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/07gitgp01"><img src="https://avatars.githubusercontent.com/u/121047534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/07gitgp01"><b>W.Paulin GUIGMA</b></a><br><sub>&#64;07gitgp01 · 18 followers</sub></td>
-<td align="right"><b>395</b></td>
-<td align="right">353</td>
-<td align="right">27</td>
-<td align="right">3</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -908,20 +908,20 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/adonae977-createur"><img src="https://avatars.githubusercontent.com/u/251645809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adonae977-createur"><b>adonea</b></a><br><sub>&#64;adonae977-createur · 1 followers</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">105</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/OUEDRAOGOFred"><img src="https://avatars.githubusercontent.com/u/215222023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OUEDRAOGOFred"><b>OUEDRAOGO Abdoul Nassirou Freddy</b></a><br><sub>&#64;OUEDRAOGOFred · 1 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">86</td>
 <td align="right">7</td>
 <td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/adonae977-createur"><img src="https://avatars.githubusercontent.com/u/251645809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adonae977-createur"><b>adonea</b></a><br><sub>&#64;adonae977-createur · 1 followers</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">105</td>
+<td align="right">1</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 </tbody>
@@ -1464,7 +1464,7 @@
 | 5 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **243** | #6 |
 | 6 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **192** | #3 |
 | 7 | [ISSA HAMADOU DICKO](https://github.com/issadicko) <sub>&#64;issadicko</sub> | **144** | #36 |
-| 8 | [Idogo Emmanuel Azhoulougou](https://github.com/Emma226bf) <sub>&#64;Emma226bf</sub> | **135** | #29 |
+| 8 | [Idogo Emmanuel Azhoulougou](https://github.com/Emma226bf) <sub>&#64;Emma226bf</sub> | **135** | #30 |
 | 9 | [PARE Mibienpan Joseph](https://github.com/mibienpanjoe) <sub>&#64;mibienpanjoe</sub> | **134** | #7 |
 | 10 | [Warma226](https://github.com/Warma226) <sub>&#64;Warma226</sub> | **134** | #35 |
 
@@ -1482,8 +1482,8 @@
 | 5 | [Wendtoin Filomène Tania ZABRE](https://github.com/TaniaW777) <sub>&#64;TaniaW777</sub> | **15** | #18 |
 | 6 | [Eliel Gmiminou Koni COULIBALY](https://github.com/Cooleliel) <sub>&#64;Cooleliel</sub> | **14** | #43 |
 | 7 | [Pankassi Jean-Louis Rayane BICABA](https://github.com/PANK4SS) <sub>&#64;PANK4SS</sub> | **9** | #15 |
-| 8 | [Dan Kafando](https://github.com/avatGit) <sub>&#64;avatGit</sub> | **9** | #31 |
-| 9 | [Idogo Emmanuel Azhoulougou](https://github.com/Emma226bf) <sub>&#64;Emma226bf</sub> | **7** | #29 |
+| 8 | [Dan Kafando](https://github.com/avatGit) <sub>&#64;avatGit</sub> | **9** | #32 |
+| 9 | [Idogo Emmanuel Azhoulougou](https://github.com/Emma226bf) <sub>&#64;Emma226bf</sub> | **7** | #30 |
 | 10 | [PARE Mibienpan Joseph](https://github.com/mibienpanjoe) <sub>&#64;mibienpanjoe</sub> | **6** | #7 |
 
 </details>
@@ -1500,7 +1500,7 @@
 | 5 | [Zangafigué Mathias TRAORE](https://github.com/Zangafigue) <sub>&#64;Zangafigue</sub> | **79** | #19 |
 | 6 | [koanda chekib](https://github.com/jomvick) <sub>&#64;jomvick</sub> | **68** | #12 |
 | 7 | [BÊMALERA TOUSSAINT KOURA](https://github.com/kouratoussaint) <sub>&#64;kouratoussaint</sub> | **56** | #11 |
-| 8 | [Dan Kafando](https://github.com/avatGit) <sub>&#64;avatGit</sub> | **46** | #31 |
+| 8 | [Dan Kafando](https://github.com/avatGit) <sub>&#64;avatGit</sub> | **46** | #32 |
 | 9 | [ISSA HAMADOU DICKO](https://github.com/issadicko) <sub>&#64;issadicko</sub> | **20** | #36 |
 | 10 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **19** | #6 |
 

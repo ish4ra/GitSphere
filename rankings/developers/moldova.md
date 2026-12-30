@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Aragas"><img src="https://avatars.githubusercontent.com/u/5411011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aragas"><b>Vitalii Mikhailov</b></a><br><sub>&#64;Aragas</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">99</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
@@ -528,45 +528,45 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/TimurCravtov"><img src="https://avatars.githubusercontent.com/u/138227305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TimurCravtov"><b>Timur Сravtov</b></a><br><sub>&#64;TimurCravtov</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">60</td>
-<td><sub>Chisinau, Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/ElForastero"><img src="https://avatars.githubusercontent.com/u/5102818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElForastero"><b>Evgheni Djumac</b></a><br><sub>&#64;ElForastero</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">42</td>
 <td><sub>Moldova, Chișinău</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/gregurco"><img src="https://avatars.githubusercontent.com/u/4052904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gregurco"><b>Vlad Gregurco</b></a><br><sub>&#64;gregurco</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">35</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/paveliko"><img src="https://avatars.githubusercontent.com/u/342591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paveliko"><b>Pavel Rapoport</b></a><br><sub>&#64;paveliko</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">32</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/michaeldart"><img src="https://avatars.githubusercontent.com/u/123308984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeldart"><b>Michael</b></a><br><sub>&#64;michaeldart</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">3</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/bancusoft"><img src="https://avatars.githubusercontent.com/u/113748886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bancusoft"><b>bancusoft</b></a><br><sub>&#64;bancusoft</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">0</td>
 <td><sub>I street 31 August 2, Calarasi, Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/TimurCravtov"><img src="https://avatars.githubusercontent.com/u/138227305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TimurCravtov"><b>Timur Сravtov</b></a><br><sub>&#64;TimurCravtov</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">60</td>
+<td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>

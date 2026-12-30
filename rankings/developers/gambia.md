@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>442</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>442</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GM.json">JSON</a>
 
 </div>
 
@@ -826,9 +826,9 @@
 | 192 | [Muhammed lamin Saidykhan](https://github.com/Amel-saidy) <sub>&#64;Amel-saidy</sub> | **0** | 14 | <sub>Gambia</sub> |
 | 193 | [Essu Fonny](https://github.com/Essu4u) <sub>&#64;Essu4u</sub> | **0** | 13 | <sub>The Gambia</sub> |
 | 194 | [Lax](https://github.com/laxtechs) <sub>&#64;laxtechs</sub> | **0** | 13 | <sub>Banjul , The Gambia</sub> |
-| 195 | [Alhagie Kebba Nyass](https://github.com/Kebba-Nyass) <sub>&#64;Kebba-Nyass</sub> | **0** | 12 | <sub>The Gambia, Banjul</sub> |
-| 196 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **0** | 12 | <sub>Fajara, The Gambia</sub> |
-| 197 | [Bachie I Sissoko](https://github.com/bachie-star) <sub>&#64;bachie-star</sub> | **0** | 11 | <sub>Kanifing</sub> |
+| 195 | [Bachie I Sissoko](https://github.com/bachie-star) <sub>&#64;bachie-star</sub> | **0** | 12 | <sub>Kanifing</sub> |
+| 196 | [Alhagie Kebba Nyass](https://github.com/Kebba-Nyass) <sub>&#64;Kebba-Nyass</sub> | **0** | 12 | <sub>The Gambia, Banjul</sub> |
+| 197 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **0** | 12 | <sub>Fajara, The Gambia</sub> |
 | 198 | [sulayman kinteh](https://github.com/Kinterious69) <sub>&#64;Kinterious69</sub> | **0** | 11 | <sub>The Gambia</sub> |
 | 199 | [Abubacarr Keita](https://github.com/kTron-beep) <sub>&#64;kTron-beep</sub> | **0** | 11 | <sub>Gambia</sub> |
 | 200 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **0** | 10 | <sub>Gambia</sub> |

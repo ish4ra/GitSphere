@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟢 680</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟢 679</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LY.json">JSON</a>
 
 </div>
 
@@ -332,45 +332,45 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/radwan-77"><img src="https://avatars.githubusercontent.com/u/158774509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radwan-77"><b>RADWAN</b></a><br><sub>&#64;radwan-77</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">14</td>
+<td><sub>Libya</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/MElkmeshi"><img src="https://avatars.githubusercontent.com/u/95718825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MElkmeshi"><b>Mohamed Elkmeshi</b></a><br><sub>&#64;MElkmeshi</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">196</td>
 <td><sub>Tripoli, Libya</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/SofianSaleh"><img src="https://avatars.githubusercontent.com/u/56444632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SofianSaleh"><b>Sofian Saleh</b></a><br><sub>&#64;SofianSaleh</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">86</td>
 <td><sub>Gharyan ,Libya</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/torgodly"><img src="https://avatars.githubusercontent.com/u/57685643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/torgodly"><b>Abdullah al-hajj</b></a><br><sub>&#64;torgodly</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">72</td>
 <td><sub>libya</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/lKryml"><img src="https://avatars.githubusercontent.com/u/103531991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lKryml"><b>Krym</b></a><br><sub>&#64;lKryml</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">71</td>
 <td><sub>Libya - Tripoli</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/AmeraAbdallah"><img src="https://avatars.githubusercontent.com/u/26938174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmeraAbdallah"><b>Amera</b></a><br><sub>&#64;AmeraAbdallah</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">65</td>
 <td><sub>Tripoli Libya</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/radwan-77"><img src="https://avatars.githubusercontent.com/u/158774509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radwan-77"><b>RADWAN</b></a><br><sub>&#64;radwan-77</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">14</td>
-<td><sub>Libya</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -1269,13 +1269,13 @@
 | 619 | [Ali kablan](https://github.com/Ali-kablan) <sub>&#64;Ali-kablan</sub> | **1** | 9 | <sub>libya</sub> |
 | 620 | [Abdulwahhab O.Bukamar](https://github.com/w1ty) <sub>&#64;w1ty</sub> | **1** | 9 | <sub>Libya</sub> |
 | 621 | [Saad hmad hmad gshgsh](https://github.com/hmads5843-debug) <sub>&#64;hmads5843-debug</sub> | **1** | 8 | <sub>🇱🇾 ليبيا</sub> |
-| 622 | [Ahmed Ben Mansur](https://github.com/ixmnsr) <sub>&#64;ixmnsr</sub> | **1** | 8 | <sub>Libya, Tripoli</sub> |
-| 623 | [Mohammed Shokri](https://github.com/mhd9023) <sub>&#64;mhd9023</sub> | **1** | 8 | <sub>Misurata, Libya</sub> |
-| 624 | [Aiman Badi](https://github.com/AimanBadi) <sub>&#64;AimanBadi</sub> | **1** | 7 | <sub>Misurata, Libya</sub> |
-| 625 | [Ali Mohamed Ali Hanga](https://github.com/AliHanga) <sub>&#64;AliHanga</sub> | **1** | 7 | <sub>Misurata-libya</sub> |
-| 626 | [Aseil Jamal Al-Dibane](https://github.com/Aseil-Al-Dibane) <sub>&#64;Aseil-Al-Dibane</sub> | **1** | 7 | <sub>Libya / Benghazi</sub> |
-| 627 | [ELTarhuni LY](https://github.com/ELTarhuniLY) <sub>&#64;ELTarhuniLY</sub> | **1** | 7 | <sub>Libya</sub> |
-| 628 | [Ibrahim Attawil](https://github.com/ib-attawil) <sub>&#64;ib-attawil</sub> | **1** | 7 | <sub>Tripoli - Libya</sub> |
+| 622 | [Mohammed Shokri](https://github.com/mhd9023) <sub>&#64;mhd9023</sub> | **1** | 8 | <sub>Misurata, Libya</sub> |
+| 623 | [Aiman Badi](https://github.com/AimanBadi) <sub>&#64;AimanBadi</sub> | **1** | 7 | <sub>Misurata, Libya</sub> |
+| 624 | [Ali Mohamed Ali Hanga](https://github.com/AliHanga) <sub>&#64;AliHanga</sub> | **1** | 7 | <sub>Misurata-libya</sub> |
+| 625 | [Aseil Jamal Al-Dibane](https://github.com/Aseil-Al-Dibane) <sub>&#64;Aseil-Al-Dibane</sub> | **1** | 7 | <sub>Libya / Benghazi</sub> |
+| 626 | [ELTarhuni LY](https://github.com/ELTarhuniLY) <sub>&#64;ELTarhuniLY</sub> | **1** | 7 | <sub>Libya</sub> |
+| 627 | [Ibrahim Attawil](https://github.com/ib-attawil) <sub>&#64;ib-attawil</sub> | **1** | 7 | <sub>Tripoli - Libya</sub> |
+| 628 | [Ahmed Ben Mansur](https://github.com/ixmnsr) <sub>&#64;ixmnsr</sub> | **1** | 7 | <sub>Libya, Tripoli</sub> |
 | 629 | [Mojab&#95;abed](https://github.com/Mojab-Abed) <sub>&#64;Mojab-Abed</sub> | **1** | 7 | <sub>libya</sub> |
 | 630 | [Abdalati Khalifa](https://github.com/Abdalati-k) <sub>&#64;Abdalati-k</sub> | **1** | 6 | <sub>Libya, Benghazi</sub> |
 | 631 | [Adam Gweleg](https://github.com/adam-gweleg) <sub>&#64;adam-gweleg</sub> | **1** | 6 | <sub>Tripoli, Libya</sub> |
@@ -1671,8 +1671,8 @@
 | Tripoli - Libya | 26 | █ | #20 <a href="https://github.com/asonni">&#64;asonni</a> |
 | Tripoli-Libya | 19 | ▊ | #66 <a href="https://github.com/ebrahimmansur">&#64;ebrahimmansur</a> |
 | Misurata | 16 | ▋ | #63 <a href="https://github.com/almontasser">&#64;almontasser</a> |
-| Tripoli Libya | 12 | ▌ | #49 <a href="https://github.com/AmeraAbdallah">&#64;AmeraAbdallah</a> |
-| Libya - Tripoli | 11 | ▌ | #48 <a href="https://github.com/lKryml">&#64;lKryml</a> |
+| Tripoli Libya | 12 | ▌ | #50 <a href="https://github.com/AmeraAbdallah">&#64;AmeraAbdallah</a> |
+| Libya - Tripoli | 11 | ▌ | #49 <a href="https://github.com/lKryml">&#64;lKryml</a> |
 | Libya-Tripoli | 10 | ▍ | #105 <a href="https://github.com/Walid-Fahig">&#64;Walid-Fahig</a> |
 | Misrata | 10 | ▍ | #169 <a href="https://github.com/abdullatif-alsnousi">&#64;abdullatif-alsnousi</a> |
 | Libya Tripoli | 8 | ▍ | #69 <a href="https://github.com/Wefaq-Bakkar">&#64;Wefaq-Bakkar</a> |

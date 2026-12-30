@@ -736,7 +736,7 @@
 | 102 | [Filipp Kulin](https://github.com/schors) <sub>&#64;schors</sub> | **70** | 32 | <sub>Vilnius, Lithuania</sub> |
 | 103 | [Tomas Zigmantavičius](https://github.com/tomzig16) <sub>&#64;tomzig16</sub> | **70** | 22 | <sub>Lithuania</sub> |
 | 104 | [Laimonas Mileska](https://github.com/LM-loleris) <sub>&#64;LM-loleris</sub> | **70** | 2 | <sub>Lithuania</sub> |
-| 105 | [Arūnas Liuiza](https://github.com/ideag) <sub>&#64;ideag</sub> | **69** | 71 | <sub>Kaunas, Lithuania</sub> |
+| 105 | [Arūnas Liuiza](https://github.com/ideag) <sub>&#64;ideag</sub> | **69** | 72 | <sub>Kaunas, Lithuania</sub> |
 | 106 | [Vidmantas Kabošis](https://github.com/vidmantas) <sub>&#64;vidmantas</sub> | **69** | 15 | <sub>Vilnius, Lithuania</sub> |
 | 107 | [Tomas Vaičiūnas](https://github.com/RunMilkyWay) <sub>&#64;RunMilkyWay</sub> | **69** | 6 | <sub>Panevežys, Lithuania</sub> |
 | 108 | [Vincas Stonys](https://github.com/vincaslt) <sub>&#64;vincaslt</sub> | **68** | 84 | <sub>Vilnius, Lithuania</sub> |
@@ -1681,8 +1681,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,382 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 54 of 135 in round 1.
+- Organizations are excluded. 2,378 attributed developers are tracked; the cutoff is 9 followers.
+- **Location discovery:** term 57 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

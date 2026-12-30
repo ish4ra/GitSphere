@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/ALTUM-02"><img src="https://avatars.githubusercontent.com/u/253796738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALTUM-02"><b>Altum02</b></a><br><sub>&#64;ALTUM-02</sub></td>
-<td align="right"><b>163</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">7</td>
 <td><sub>Dodoma - Tanzania</sub></td>
 </tr>
@@ -823,9 +823,9 @@
 | 189 | [ajmaljs](https://github.com/Ajmalleonard) <sub>&#64;Ajmalleonard</sub> | **41** | 86 | <sub>Dar es salaam</sub> |
 | 190 | [&#95;running&#95;program](https://github.com/KaReeeeeeeeEM) <sub>&#64;KaReeeeeeeeEM</sub> | **41** | 73 | <sub>Dar-es-salaam, Tanzania</sub> |
 | 191 | [Michael Hudson Nkotagu](https://github.com/m453h) <sub>&#64;m453h</sub> | **41** | 46 | <sub>Tanzania</sub> |
-| 192 | [Hassan Kashmal](https://github.com/hassanayn) <sub>&#64;hassanayn</sub> | **41** | 32 | <sub>Dar es Salaam</sub> |
-| 193 | [Noel Makubi](https://github.com/noelmakubi) <sub>&#64;noelmakubi</sub> | **41** | 32 | <sub>Tanzania</sub> |
-| 194 | [Joseph Daudi](https://github.com/josedaudi) <sub>&#64;josedaudi</sub> | **40** | 56 | <sub>Tanzania</sub> |
+| 192 | [Noel Makubi](https://github.com/noelmakubi) <sub>&#64;noelmakubi</sub> | **41** | 32 | <sub>Tanzania</sub> |
+| 193 | [Joseph Daudi](https://github.com/josedaudi) <sub>&#64;josedaudi</sub> | **40** | 56 | <sub>Tanzania</sub> |
+| 194 | [Hassan Kashmal](https://github.com/hassanayn) <sub>&#64;hassanayn</sub> | **40** | 32 | <sub>Dar es Salaam</sub> |
 | 195 | [Brayan Ngowi](https://github.com/master-bry) <sub>&#64;master-bry</sub> | **40** | 26 | <sub>Tanzania,Dodoma</sub> |
 | 196 | [Ibrahim Wickama](https://github.com/ibrahimwickama) <sub>&#64;ibrahimwickama</sub> | **40** | 18 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 197 | [Dr. Juma Lungo](https://github.com/jlungo) <sub>&#64;jlungo</sub> | **40** | 16 | <sub>Dar-es-Salaam, Tanzania</sub> |

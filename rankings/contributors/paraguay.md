@@ -1332,9 +1332,9 @@
 | 488 | [ArielBG1](https://github.com/ArielBG1) <sub>&#64;ArielBG1</sub> | **45** | 39 | 0 | 0 | 0 |
 | 489 | [Néstor Benítez](https://github.com/nbenitz) <sub>&#64;nbenitz</sub> | **45** | 39 | 4 | 0 | 0 |
 | 490 | [Emilio Ginzo](https://github.com/EmilioGinzo) <sub>&#64;EmilioGinzo</sub> | **45** | 0 | 31 | 1 | 5 |
-| 491 | [Ronald Schneider - RSH Technologies](https://github.com/rshtechpy) <sub>&#64;rshtechpy</sub> | **45** | 0 | 1 | 3 | 1 |
-| 492 | [Leonardo Conrado](https://github.com/c0nradLC) <sub>&#64;c0nradLC</sub> | **43** | 41 | 2 | 0 | 0 |
-| 493 | [Joel Cantero](https://github.com/joelveloper) <sub>&#64;joelveloper</sub> | **43** | 26 | 14 | 2 | 0 |
+| 491 | [Leonardo Conrado](https://github.com/c0nradLC) <sub>&#64;c0nradLC</sub> | **43** | 41 | 2 | 0 | 0 |
+| 492 | [Joel Cantero](https://github.com/joelveloper) <sub>&#64;joelveloper</sub> | **43** | 26 | 14 | 2 | 0 |
+| 493 | [Ronald Schneider - RSH Technologies](https://github.com/rshtechpy) <sub>&#64;rshtechpy</sub> | **43** | 0 | 1 | 3 | 0 |
 | 494 | [Nathaly Pundyk](https://github.com/nathalypundyk) <sub>&#64;nathalypundyk</sub> | **42** | 41 | 0 | 0 | 0 |
 | 495 | [Mathías Cabrera](https://github.com/mathiascabrera) <sub>&#64;mathiascabrera</sub> | **42** | 40 | 0 | 0 | 0 |
 | 496 | [Codeark Dev](https://github.com/codeark35) <sub>&#64;codeark35</sub> | **42** | 38 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,473 of 1,649 discovered developers (176 awaiting measurement).
+- **Measured:** 1,478 of 1,649 discovered developers (171 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 27 Dec 2026.

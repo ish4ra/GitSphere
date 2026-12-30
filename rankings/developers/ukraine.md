@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Magerko"><img src="https://avatars.githubusercontent.com/u/192038783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Magerko"><b>Maks</b></a><br><sub>&#64;Magerko</sub></td>
-<td align="right"><b>965</b></td>
+<td align="right"><b>966</b></td>
 <td align="right">31</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -912,10 +912,10 @@
 | 270 | [Andrii Hazin](https://github.com/ndrhzn) <sub>&#64;ndrhzn</sub> | **160** | 27 | <sub>Kyiv</sub> |
 | 271 | [Vladyslav Spirin](https://github.com/vladspirin) <sub>&#64;vladspirin</sub> | **160** | 6 | <sub>Chernivtsi, Ukraine</sub> |
 | 272 | [Sergey](https://github.com/DrynkinSergey) <sub>&#64;DrynkinSergey</sub> | **159** | 83 | <sub>Ukraine</sub> |
-| 273 | [ludmila](https://github.com/ludmila51) <sub>&#64;ludmila51</sub> | **159** | 5 | <sub>ukraine</sub> |
-| 274 | [Anton Maminov](https://github.com/mamantoha) <sub>&#64;mamantoha</sub> | **158** | 104 | <sub>Ternopil, Ukraine</sub> |
+| 273 | [Anton Maminov](https://github.com/mamantoha) <sub>&#64;mamantoha</sub> | **158** | 104 | <sub>Ternopil, Ukraine</sub> |
+| 274 | [ludmila](https://github.com/ludmila51) <sub>&#64;ludmila51</sub> | **158** | 5 | <sub>ukraine</sub> |
 | 275 | [Alexandr Tovmach](https://github.com/alexandrtovmach) <sub>&#64;alexandrtovmach</sub> | **157** | 101 | <sub>Ukraine</sub> |
-| 276 | [Artur](https://github.com/vap1024) <sub>&#64;vap1024</sub> | **157** | 28 | <sub>Kyiv, Ukraine</sub> |
+| 276 | [Artur](https://github.com/vap1024) <sub>&#64;vap1024</sub> | **157** | 34 | <sub>Kyiv, Ukraine</sub> |
 | 277 | [Alexey Rykhalskiy](https://github.com/djnzx) <sub>&#64;djnzx</sub> | **156** | 209 | <sub>Kyiv, Ukraine</sub> |
 | 278 | [Mykhaylo Yali](https://github.com/michaelyali) <sub>&#64;michaelyali</sub> | **156** | 19 | <sub>Mariupol, Ukraine</sub> |
 | 279 | [Oleg Zinchenko](https://github.com/cystbear) <sub>&#64;cystbear</sub> | **155** | 81 | <sub>Ukraine</sub> |
@@ -923,14 +923,14 @@
 | 281 | [Vitaly Drogan](https://github.com/dvush) <sub>&#64;dvush</sub> | **155** | 42 | <sub>Ukraine</sub> |
 | 282 | [Artem Sadovskyi](https://github.com/Stringls) <sub>&#64;Stringls</sub> | **154** | 23 | <sub>UA</sub> |
 | 283 | [DIMOOON](https://github.com/reewardius) <sub>&#64;reewardius</sub> | **153** | 770 | <sub>Ukraine</sub> |
-| 284 | [Iryna V-N](https://github.com/Iryna-Vyshniak) <sub>&#64;Iryna-Vyshniak</sub> | **152** | 80 | <sub>Ukraine, Kyiv</sub> |
-| 285 | [Oleh](https://github.com/olehxch) <sub>&#64;olehxch</sub> | **152** | 8 | <sub>Ukraine</sub> |
-| 286 | [Maxi](https://github.com/maksym-simonchuk) <sub>&#64;maksym-simonchuk</sub> | **151** | 67 | <sub>Kyiv. Ukraine</sub> |
-| 287 | [Kashchavtsev Denis](https://github.com/DenisKashchavtsev) <sub>&#64;DenisKashchavtsev</sub> | **151** | 20 | <sub>Kharkiv</sub> |
-| 288 | [Pavlo Torhashov](https://github.com/PavelTorgashov) <sub>&#64;PavelTorgashov</sub> | **151** | 18 | <sub>Ukraine</sub> |
-| 289 | [DRMStuff](https://github.com/DRMStuff) <sub>&#64;DRMStuff</sub> | **150** | 36 | <sub>Ukraine</sub> |
-| 290 | [Andrii Dieiev](https://github.com/IllusionMH) <sub>&#64;IllusionMH</sub> | **149** | 23 | <sub>Ukraine, Kharkiv</sub> |
-| 291 | [levanse](https://github.com/levanse) <sub>&#64;levanse</sub> | **149** | 14 | <sub>Ukraine</sub> |
+| 284 | [levanse](https://github.com/levanse) <sub>&#64;levanse</sub> | **153** | 14 | <sub>Ukraine</sub> |
+| 285 | [Iryna V-N](https://github.com/Iryna-Vyshniak) <sub>&#64;Iryna-Vyshniak</sub> | **152** | 80 | <sub>Ukraine, Kyiv</sub> |
+| 286 | [Oleh](https://github.com/olehxch) <sub>&#64;olehxch</sub> | **152** | 8 | <sub>Ukraine</sub> |
+| 287 | [Maxi](https://github.com/maksym-simonchuk) <sub>&#64;maksym-simonchuk</sub> | **151** | 67 | <sub>Kyiv. Ukraine</sub> |
+| 288 | [Kashchavtsev Denis](https://github.com/DenisKashchavtsev) <sub>&#64;DenisKashchavtsev</sub> | **151** | 20 | <sub>Kharkiv</sub> |
+| 289 | [Pavlo Torhashov](https://github.com/PavelTorgashov) <sub>&#64;PavelTorgashov</sub> | **151** | 18 | <sub>Ukraine</sub> |
+| 290 | [DRMStuff](https://github.com/DRMStuff) <sub>&#64;DRMStuff</sub> | **150** | 36 | <sub>Ukraine</sub> |
+| 291 | [Andrii Dieiev](https://github.com/IllusionMH) <sub>&#64;IllusionMH</sub> | **149** | 23 | <sub>Ukraine, Kharkiv</sub> |
 | 292 | [Anıl ÜNAL](https://github.com/Aristona) <sub>&#64;Aristona</sub> | **148** | 45 | <sub>Lviv, Ukraine</sub> |
 | 293 | [Andrii Babintsev](https://github.com/Snokke) <sub>&#64;Snokke</sub> | **147** | 24 | <sub>Kyiv</sub> |
 | 294 | [neon-sunset](https://github.com/neon-sunset) <sub>&#64;neon-sunset</sub> | **146** | 69 | <sub>Kyiv, Ukraine</sub> |
@@ -1157,7 +1157,7 @@
 | 507 | [Serhii Malyshev](https://github.com/malyshev) <sub>&#64;malyshev</sub> | **91** | 11 | <sub>Ukraine, Kharkov</sub> |
 | 508 | [Ihor Dotsenko](https://github.com/GarrisonD) <sub>&#64;GarrisonD</sub> | **91** | 5 | <sub>Dnipro, Ukraine</sub> |
 | 509 | [PTRo](https://github.com/GitPTRo) <sub>&#64;GitPTRo</sub> | **91** | 0 | <sub>Ukraine</sub> |
-| 510 | [Andrii Chebukin](https://github.com/xperiandri) <sub>&#64;xperiandri</sub> | **90** | 156 | <sub>Ukraine</sub> |
+| 510 | [Andrii Chebukin](https://github.com/xperiandri) <sub>&#64;xperiandri</sub> | **90** | 157 | <sub>Ukraine</sub> |
 | 511 | [Andrii Holovin](https://github.com/Andygol) <sub>&#64;Andygol</sub> | **90** | 96 | <sub>Ukraine</sub> |
 | 512 | [Dmytro Yarmak](https://github.com/dmytroyarmak) <sub>&#64;dmytroyarmak</sub> | **90** | 93 | <sub>Kyiv, Ukraine</sub> |
 | 513 | [VMI](https://github.com/vmr2323) <sub>&#64;vmr2323</sub> | **90** | 33 | <sub>Ukraine</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

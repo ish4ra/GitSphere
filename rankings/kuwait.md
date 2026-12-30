@@ -437,7 +437,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/JoxoAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoxoAI/joxo"><b>JoxoAI/joxo</b></a><br><sub>Your agent and your teammate&#39;s agent, on one project. Works with Claude Code, Codex, Cursor and more.</sub></td>
+<td><img src="https://github.com/JoxoAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoxoAI/joxo"><b>JoxoAI/joxo</b></a><br><sub>Multiplayer for AI coding agents. Works with Claude Code, Codex, OpenCode, Antigravity and more.</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>

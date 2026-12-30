@@ -871,17 +871,17 @@
 | 237 | [Bekir Kasan](https://github.com/Bskasan) <sub>&#64;Bskasan</sub> | **160** | 82 | <sub>Espoo, Finland</sub> |
 | 238 | [Alexander D. Kanevskiy](https://github.com/kad) <sub>&#64;kad</sub> | **159** | 91 | <sub>Finland, Espoo</sub> |
 | 239 | [Renato Mignone](https://github.com/RenatoMignone) <sub>&#64;RenatoMignone</sub> | **159** | 39 | <sub>Helsinki, Finland</sub> |
-| 240 | [Mohsen Esmaeili](https://github.com/m-esm) <sub>&#64;m-esm</sub> | **157** | 42 | <sub>Helsinki, Finland</sub> |
+| 240 | [Mohsen Esmaeili](https://github.com/m-esm) <sub>&#64;m-esm</sub> | **158** | 42 | <sub>Helsinki, Finland</sub> |
 | 241 | [Jussi Saurio](https://github.com/jussisaurio) <sub>&#64;jussisaurio</sub> | **156** | 71 | <sub>Helsinki</sub> |
 | 242 | [Erik Härkönen](https://github.com/harskish) <sub>&#64;harskish</sub> | **156** | 51 | <sub>Helsinki, Finland</sub> |
-| 243 | [Aki Helin](https://github.com/aoh) <sub>&#64;aoh</sub> | **155** | 24 | <sub>Oulu, Finland</sub> |
-| 244 | [Vesa Vänskä](https://github.com/vesan) <sub>&#64;vesan</sub> | **154** | 86 | <sub>Helsinki, Finland</sub> |
+| 243 | [Vesa Vänskä](https://github.com/vesan) <sub>&#64;vesan</sub> | **155** | 86 | <sub>Helsinki, Finland</sub> |
+| 244 | [Aki Helin](https://github.com/aoh) <sub>&#64;aoh</sub> | **155** | 24 | <sub>Oulu, Finland</sub> |
 | 245 | [Susi Lehtola](https://github.com/susilehtola) <sub>&#64;susilehtola</sub> | **154** | 83 | <sub>Helsinki, Finland</sub> |
 | 246 | [Valtteri Koskivuori](https://github.com/vkoskiv) <sub>&#64;vkoskiv</sub> | **154** | 62 | <sub>Helsinki, Finland</sub> |
-| 247 | [Mike Tatsky](https://github.com/MikeTatsky) <sub>&#64;MikeTatsky</sub> | **154** | 40 | <sub>Helsinki Area, Finland</sub> |
-| 248 | [Andrei Rumak](https://github.com/andrumak) <sub>&#64;andrumak</sub> | **154** | 9 | <sub>Finland, Espoo</sub> |
-| 249 | [Gloria Dal Santo](https://github.com/gdalsanto) <sub>&#64;gdalsanto</sub> | **151** | 38 | <sub>Espoo</sub> |
-| 250 | [ShellTear](https://github.com/SheIITear) <sub>&#64;SheIITear</sub> | **150** | 25 | <sub>Finland</sub> |
+| 247 | [Andrei Rumak](https://github.com/andrumak) <sub>&#64;andrumak</sub> | **154** | 9 | <sub>Finland, Espoo</sub> |
+| 248 | [Mike Tatsky](https://github.com/MikeTatsky) <sub>&#64;MikeTatsky</sub> | **153** | 40 | <sub>Helsinki Area, Finland</sub> |
+| 249 | [ShellTear](https://github.com/SheIITear) <sub>&#64;SheIITear</sub> | **152** | 25 | <sub>Finland</sub> |
+| 250 | [Gloria Dal Santo](https://github.com/gdalsanto) <sub>&#64;gdalsanto</sub> | **151** | 38 | <sub>Espoo</sub> |
 
 </details>
 
@@ -952,7 +952,7 @@
 | 310 | [lindelof](https://github.com/lindelof) <sub>&#64;lindelof</sub> | **124** | 60 | <sub>Turku, Finland</sub> |
 | 311 | [Tuomo Kankaanpää](https://github.com/tumetus) <sub>&#64;tumetus</sub> | **124** | 59 | <sub>Seinäjoki, Finland</sub> |
 | 312 | [Esa Juhani Ruoho](https://github.com/esaruoho) <sub>&#64;esaruoho</sub> | **123** | 75 | <sub>Vuosaari, Helsinki, Finland</sub> |
-| 313 | [Ivan Yurchenko](https://github.com/ivanyu) <sub>&#64;ivanyu</sub> | **122** | 75 | <sub>Helsinki, Finland</sub> |
+| 313 | [Ivan Yurchenko](https://github.com/ivanyu) <sub>&#64;ivanyu</sub> | **123** | 75 | <sub>Helsinki, Finland</sub> |
 | 314 | [Joonas Westlin](https://github.com/juunas11) <sub>&#64;juunas11</sub> | **122** | 51 | <sub>Finland</sub> |
 | 315 | [gtrxAC](https://github.com/gtrxAC) <sub>&#64;gtrxAC</sub> | **122** | 47 | <sub>Finland</sub> |
 | 316 | [Lauri Juvela](https://github.com/ljuvela) <sub>&#64;ljuvela</sub> | **122** | 22 | <sub>Helsinki, Finland</sub> |
@@ -1674,7 +1674,7 @@
 | Vantaa | 14 | ▎ | #57 <a href="https://github.com/bungle">&#64;bungle</a> |
 | Jyväskylä | 12 | ▎ | #80 <a href="https://github.com/PetteriAimonen">&#64;PetteriAimonen</a> |
 | Joensuu | 4 | ▏ | #528 <a href="https://github.com/sonsoleslp">&#64;sonsoleslp</a> |
-| Helsinki Area | 3 | ▏ | #247 <a href="https://github.com/MikeTatsky">&#64;MikeTatsky</a> |
+| Helsinki Area | 3 | ▏ | #248 <a href="https://github.com/MikeTatsky">&#64;MikeTatsky</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

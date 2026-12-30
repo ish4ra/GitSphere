@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
 
 </div>
 
@@ -1528,7 +1528,7 @@
 | 870 | [Jaqueline Probst](https://github.com/jprobst) <sub>&#64;jprobst</sub> | **6** | 12 | <sub>Paraguay</sub> |
 | 871 | [Mansitoh](https://github.com/Mansitoh) <sub>&#64;Mansitoh</sub> | **6** | 12 | <sub>Paraguay</sub> |
 | 872 | [Paulino Rolon](https://github.com/paurolon) <sub>&#64;paurolon</sub> | **6** | 12 | <sub>Asunción, Paraguay</sub> |
-| 873 | [Jara Network](https://github.com/jaranetwork) <sub>&#64;jaranetwork</sub> | **6** | 11 | <sub>Paraguay</sub> |
+| 873 | [Eduardo Fleitas](https://github.com/eduardofleitass) <sub>&#64;eduardofleitass</sub> | **6** | 11 | <sub>Paraguay</sub> |
 | 874 | [Alexis Fernández](https://github.com/Alexfernan98) <sub>&#64;Alexfernan98</sub> | **6** | 10 | <sub>Paraguay</sub> |
 | 875 | [Daniel Velázquez](https://github.com/dvelazquezl) <sub>&#64;dvelazquezl</sub> | **6** | 9 | <sub>Encarnación - Paraguay</sub> |
 | 876 | [Freddy Cabrera](https://github.com/Fredjhonas) <sub>&#64;Fredjhonas</sub> | **6** | 9 | <sub>Asunción, Paraguay</sub> |
@@ -1611,8 +1611,8 @@
 | 953 | [Pablo González Santacruz](https://github.com/Squarepantspy) <sub>&#64;Squarepantspy</sub> | **5** | 13 | <sub>Paraguay</sub> |
 | 954 | [Emiliano Delgadillo](https://github.com/egdelgadillo) <sub>&#64;egdelgadillo</sub> | **5** | 12 | <sub>Paraguay</sub> |
 | 955 | [Ayala](https://github.com/Ayator) <sub>&#64;Ayator</sub> | **5** | 11 | <sub>Asunción, Paraguay</sub> |
-| 956 | [Eduardo Fleitas](https://github.com/eduardofleitass) <sub>&#64;eduardofleitass</sub> | **5** | 11 | <sub>Paraguay</sub> |
-| 957 | [Elena](https://github.com/elenazavala) <sub>&#64;elenazavala</sub> | **5** | 11 | <sub>Asunción, Paraguay</sub> |
+| 956 | [Elena](https://github.com/elenazavala) <sub>&#64;elenazavala</sub> | **5** | 11 | <sub>Asunción, Paraguay</sub> |
+| 957 | [Jara Network](https://github.com/jaranetwork) <sub>&#64;jaranetwork</sub> | **5** | 11 | <sub>Paraguay</sub> |
 | 958 | [Jordan Mora](https://github.com/jmorakuebler) <sub>&#64;jmorakuebler</sub> | **5** | 11 | <sub>Asuncion, Paraguay</sub> |
 | 959 | [Leticia&#95;Andino](https://github.com/LetAndino) <sub>&#64;LetAndino</sub> | **5** | 11 | <sub>Villarrica - Paraguay</sub> |
 | 960 | [Atlom](https://github.com/atlom) <sub>&#64;atlom</sub> | **5** | 10 | <sub>Paraguay</sub> |

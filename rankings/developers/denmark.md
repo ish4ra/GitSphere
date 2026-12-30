@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;209k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;209k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DK.json">JSON</a>
 
 </div>
 
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/ilyamiro"><img src="https://avatars.githubusercontent.com/u/142908366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyamiro"><b>Illia Miroshnichenko</b></a><br><sub>&#64;ilyamiro</sub></td>
-<td align="right"><b>949</b></td>
+<td align="right"><b>950</b></td>
 <td align="right">40</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -1623,7 +1623,7 @@
 | 965 | [Braedon Gough](https://github.com/braedongough) <sub>&#64;braedongough</sub> | **44** | 77 | <sub>Copenhagen, Denmark</sub> |
 | 966 | [Johan Brinch](https://github.com/brinchj) <sub>&#64;brinchj</sub> | **44** | 62 | <sub>Copenhagen, Denmark</sub> |
 | 967 | [Gregory Eremin](https://github.com/localhots) <sub>&#64;localhots</sub> | **44** | 59 | <sub>Copenhagen, Denmark</sub> |
-| 968 | [Anders Bredgaard Thuesen](https://github.com/andersthuesen) <sub>&#64;andersthuesen</sub> | **44** | 50 | <sub>Copenhagen, Denmark</sub> |
+| 968 | [Anders Bredgaard Thuesen](https://github.com/andersthuesen) <sub>&#64;andersthuesen</sub> | **44** | 51 | <sub>Copenhagen, Denmark</sub> |
 | 969 | [Cornelius Riemenschneider](https://github.com/criemen) <sub>&#64;criemen</sub> | **44** | 48 | <sub>Copenhagen, Denmark</sub> |
 | 970 | [Erika Dvarionaite](https://github.com/ErikaDva) <sub>&#64;ErikaDva</sub> | **44** | 47 | <sub>Denmark</sub> |
 | 971 | [Simon Clausen](https://github.com/simonclausen) <sub>&#64;simonclausen</sub> | **44** | 47 | <sub>Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

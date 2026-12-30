@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/spiritLHLS"><img src="https://avatars.githubusercontent.com/u/103393591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spiritLHLS"><b>spiritlhl</b></a><br><sub>&#64;spiritLHLS · 408 followers</sub></td>
-<td align="right"><b>4,855</b></td>
-<td align="right">4,838</td>
+<td align="right"><b>5,021</b></td>
+<td align="right">5,004</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">6</td>
@@ -63,17 +63,17 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/lens077"><img src="https://avatars.githubusercontent.com/u/129924623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lens077"><b>希曼</b></a><br><sub>&#64;lens077 · 4 followers</sub></td>
-<td align="right"><b>3,924</b></td>
-<td align="right">3,898</td>
-<td align="right">5</td>
+<td align="right"><b>3,936</b></td>
+<td align="right">3,897</td>
+<td align="right">17</td>
 <td align="right">0</td>
-<td align="right">5</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mugpeng"><img src="https://avatars.githubusercontent.com/u/52995448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mugpeng"><b>Peng</b></a><br><sub>&#64;mugpeng · 68 followers</sub></td>
-<td align="right"><b>3,035</b></td>
-<td align="right">2,895</td>
+<td align="right"><b>3,023</b></td>
+<td align="right">2,883</td>
 <td align="right">49</td>
 <td align="right">0</td>
 <td align="right">38</td>
@@ -81,18 +81,18 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/sfcheung"><img src="https://avatars.githubusercontent.com/u/7019263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sfcheung"><b>Shu Fai Cheung</b></a><br><sub>&#64;sfcheung · 27 followers</sub></td>
-<td align="right"><b>2,855</b></td>
+<td align="right"><b>2,856</b></td>
 <td align="right">2,384</td>
-<td align="right">451</td>
+<td align="right">452</td>
 <td align="right">0</td>
 <td align="right">16</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/k-macao"><img src="https://avatars.githubusercontent.com/u/248604011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-macao"><b>know-macao</b></a><br><sub>&#64;k-macao · 3 followers</sub></td>
-<td align="right"><b>2,235</b></td>
-<td align="right">1,631</td>
-<td align="right">503</td>
+<td align="right"><b>2,343</b></td>
+<td align="right">1,707</td>
+<td align="right">535</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/mrvictoru"><img src="https://avatars.githubusercontent.com/u/33645782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrvictoru"><b>Victor</b></a><br><sub>&#64;mrvictoru · 10 followers</sub></td>
+<td><a href="https://github.com/mrvictoru"><img src="https://avatars.githubusercontent.com/u/33645782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrvictoru"><b>Victor</b></a><br><sub>&#64;mrvictoru · 9 followers</sub></td>
 <td align="right"><b>985</b></td>
 <td align="right">962</td>
 <td align="right">17</td>
@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/LumiaBlack51"><img src="https://avatars.githubusercontent.com/u/198035981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LumiaBlack51"><b>Bai Lujia</b></a><br><sub>&#64;LumiaBlack51 · 5 followers</sub></td>
+<td><a href="https://github.com/LumiaBlack51"><img src="https://avatars.githubusercontent.com/u/198035981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LumiaBlack51"><b>Bai Lujia</b></a><br><sub>&#64;LumiaBlack51 · 4 followers</sub></td>
 <td align="right"><b>742</b></td>
 <td align="right">559</td>
 <td align="right">131</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/WarriorXu0302"><img src="https://avatars.githubusercontent.com/u/211244072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WarriorXu0302"><b>Warrior Xu</b></a><br><sub>&#64;WarriorXu0302 · 4 followers</sub></td>
+<td><a href="https://github.com/WarriorXu0302"><img src="https://avatars.githubusercontent.com/u/211244072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WarriorXu0302"><b>Warrior Xu</b></a><br><sub>&#64;WarriorXu0302 · 3 followers</sub></td>
 <td align="right"><b>437</b></td>
 <td align="right">355</td>
 <td align="right">48</td>
@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/HaroldHuanrongLIU"><img src="https://avatars.githubusercontent.com/u/83053555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaroldHuanrongLIU"><b>HaroldHuanrongLIU</b></a><br><sub>&#64;HaroldHuanrongLIU · 24 followers</sub></td>
+<td><a href="https://github.com/HaroldHuanrongLIU"><img src="https://avatars.githubusercontent.com/u/83053555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaroldHuanrongLIU"><b>HaroldHuanrongLIU</b></a><br><sub>&#64;HaroldHuanrongLIU · 22 followers</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">351</td>
 <td align="right">0</td>
@@ -1451,8 +1451,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Elder Ryan](https://github.com/RyanKung) <sub>&#64;RyanKung</sub> | **1,579** | #2 |
-| 🥈 | [know-macao](https://github.com/k-macao) <sub>&#64;k-macao</sub> | **503** | #8 |
-| 🥉 | [Shu Fai Cheung](https://github.com/sfcheung) <sub>&#64;sfcheung</sub> | **451** | #7 |
+| 🥈 | [know-macao](https://github.com/k-macao) <sub>&#64;k-macao</sub> | **535** | #8 |
+| 🥉 | [Shu Fai Cheung](https://github.com/sfcheung) <sub>&#64;sfcheung</sub> | **452** | #7 |
 | 4 | [peterchang](https://github.com/wahengchang) <sub>&#64;wahengchang</sub> | **396** | #15 |
 | 5 | [Simon Iong](https://github.com/simoniong) <sub>&#64;simoniong</sub> | **233** | #13 |
 | 6 | [Bai Lujia](https://github.com/LumiaBlack51) <sub>&#64;LumiaBlack51</sub> | **131** | #22 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 957</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 958</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/JoshuaMc1"><img src="https://avatars.githubusercontent.com/u/86990609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshuaMc1"><b>Joshua David Mclean Escaleras</b></a><br><sub>&#64;JoshuaMc1</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
@@ -903,27 +903,27 @@
 | 261 | [César Morgan](https://github.com/TheXDS) <sub>&#64;TheXDS</sub> | **9** | 41 | <sub>Honduras</sub> |
 | 262 | [Marco Tulio Ruiz](https://github.com/ismarcotulio) <sub>&#64;ismarcotulio</sub> | **9** | 38 | <sub>Honduras</sub> |
 | 263 | [Kevin Pinzón](https://github.com/kevinPinzon) <sub>&#64;kevinPinzon</sub> | **9** | 35 | <sub>Honduras</sub> |
-| 264 | [Sonia D. Villeda](https://github.com/sovilleda07) <sub>&#64;sovilleda07</sub> | **9** | 34 | <sub>Honduras</sub> |
-| 265 | [Darwin Medina](https://github.com/JoxieMedina) <sub>&#64;JoxieMedina</sub> | **9** | 29 | <sub>Honduras</sub> |
-| 266 | [Juan Isaula](https://github.com/J-Isaula) <sub>&#64;J-Isaula</sub> | **9** | 26 | <sub>Honduras</sub> |
-| 267 | [Herson](https://github.com/HersonHN) <sub>&#64;HersonHN</sub> | **9** | 25 | <sub>Honduras</sub> |
-| 268 | [Danilo Gonzalez Ardon](https://github.com/doglez) <sub>&#64;doglez</sub> | **9** | 24 | <sub>Honduras</sub> |
-| 269 | [Joaquin Alcerro](https://github.com/joaquinalcerro) <sub>&#64;joaquinalcerro</sub> | **9** | 21 | <sub>Tegucigalpa, Honduras</sub> |
-| 270 | [Eduardo Vásquez](https://github.com/eVasquez97) <sub>&#64;eVasquez97</sub> | **9** | 18 | <sub>San Pedro Sula, Honduras</sub> |
-| 271 | [HectorOC-e](https://github.com/HectorOC-e) <sub>&#64;HectorOC-e</sub> | **9** | 17 | <sub>Marcala, Honduras</sub> |
-| 272 | [Jorge Antonio Fernandez Antunez](https://github.com/a7xfernandez) <sub>&#64;a7xfernandez</sub> | **9** | 15 | <sub>Honduras</sub> |
-| 273 | [Manrique Rios](https://github.com/manrique-code) <sub>&#64;manrique-code</sub> | **9** | 15 | <sub>Honduras</sub> |
-| 274 | [Alessandro Cardona](https://github.com/WatchDog773) <sub>&#64;WatchDog773</sub> | **9** | 12 | <sub>Marcala, La Paz</sub> |
-| 275 | [Armando Alvarado](https://github.com/aaj) <sub>&#64;aaj</sub> | **9** | 11 | <sub>Tegucigalpa, Honduras</sub> |
-| 276 | [Marlon G. Sandoval](https://github.com/mgsandoval) <sub>&#64;mgsandoval</sub> | **9** | 11 | <sub>Honduras</sub> |
-| 277 | [German Mendoza](https://github.com/GFernando98) <sub>&#64;GFernando98</sub> | **9** | 10 | <sub>San Pedro Sula</sub> |
-| 278 | [Cristian López](https://github.com/KrzzLpzz) <sub>&#64;KrzzLpzz</sub> | **9** | 8 | <sub>Honduras</sub> |
-| 279 | [Kit](https://github.com/marshallkitblep) <sub>&#64;marshallkitblep</sub> | **9** | 7 | <sub>Honduras</sub> |
-| 280 | [Ricardo Madrid](https://github.com/Ricardo385) <sub>&#64;Ricardo385</sub> | **9** | 5 | <sub>San Pedro Sula</sub> |
-| 281 | [Cristopher Arias](https://github.com/Ariasover) <sub>&#64;Ariasover</sub> | **9** | 4 | <sub>Tegucigalpa,Honduras</sub> |
-| 282 | [Christian Sánchez](https://github.com/christiandsanchez) <sub>&#64;christiandsanchez</sub> | **9** | 4 | <sub>San Pedro Sula</sub> |
-| 283 | [Michael Sanchez](https://github.com/michael-sanchez-uvi) <sub>&#64;michael-sanchez-uvi</sub> | **9** | 4 | <sub>Honduras</sub> |
-| 284 | [Brendan Malloy](https://github.com/MalloyTheDev) <sub>&#64;MalloyTheDev</sub> | **9** | 0 | <sub>Virgina</sub> |
+| 264 | [Brendan Malloy](https://github.com/MalloyTheDev) <sub>&#64;MalloyTheDev</sub> | **9** | 35 | <sub>Virgina</sub> |
+| 265 | [Sonia D. Villeda](https://github.com/sovilleda07) <sub>&#64;sovilleda07</sub> | **9** | 34 | <sub>Honduras</sub> |
+| 266 | [Darwin Medina](https://github.com/JoxieMedina) <sub>&#64;JoxieMedina</sub> | **9** | 29 | <sub>Honduras</sub> |
+| 267 | [Juan Isaula](https://github.com/J-Isaula) <sub>&#64;J-Isaula</sub> | **9** | 26 | <sub>Honduras</sub> |
+| 268 | [Herson](https://github.com/HersonHN) <sub>&#64;HersonHN</sub> | **9** | 25 | <sub>Honduras</sub> |
+| 269 | [Danilo Gonzalez Ardon](https://github.com/doglez) <sub>&#64;doglez</sub> | **9** | 24 | <sub>Honduras</sub> |
+| 270 | [Joaquin Alcerro](https://github.com/joaquinalcerro) <sub>&#64;joaquinalcerro</sub> | **9** | 21 | <sub>Tegucigalpa, Honduras</sub> |
+| 271 | [Eduardo Vásquez](https://github.com/eVasquez97) <sub>&#64;eVasquez97</sub> | **9** | 18 | <sub>San Pedro Sula, Honduras</sub> |
+| 272 | [HectorOC-e](https://github.com/HectorOC-e) <sub>&#64;HectorOC-e</sub> | **9** | 17 | <sub>Marcala, Honduras</sub> |
+| 273 | [Jorge Antonio Fernandez Antunez](https://github.com/a7xfernandez) <sub>&#64;a7xfernandez</sub> | **9** | 15 | <sub>Honduras</sub> |
+| 274 | [Manrique Rios](https://github.com/manrique-code) <sub>&#64;manrique-code</sub> | **9** | 15 | <sub>Honduras</sub> |
+| 275 | [Alessandro Cardona](https://github.com/WatchDog773) <sub>&#64;WatchDog773</sub> | **9** | 12 | <sub>Marcala, La Paz</sub> |
+| 276 | [Armando Alvarado](https://github.com/aaj) <sub>&#64;aaj</sub> | **9** | 11 | <sub>Tegucigalpa, Honduras</sub> |
+| 277 | [Marlon G. Sandoval](https://github.com/mgsandoval) <sub>&#64;mgsandoval</sub> | **9** | 11 | <sub>Honduras</sub> |
+| 278 | [German Mendoza](https://github.com/GFernando98) <sub>&#64;GFernando98</sub> | **9** | 10 | <sub>San Pedro Sula</sub> |
+| 279 | [Cristian López](https://github.com/KrzzLpzz) <sub>&#64;KrzzLpzz</sub> | **9** | 8 | <sub>Honduras</sub> |
+| 280 | [Kit](https://github.com/marshallkitblep) <sub>&#64;marshallkitblep</sub> | **9** | 7 | <sub>Honduras</sub> |
+| 281 | [Ricardo Madrid](https://github.com/Ricardo385) <sub>&#64;Ricardo385</sub> | **9** | 5 | <sub>San Pedro Sula</sub> |
+| 282 | [Cristopher Arias](https://github.com/Ariasover) <sub>&#64;Ariasover</sub> | **9** | 4 | <sub>Tegucigalpa,Honduras</sub> |
+| 283 | [Christian Sánchez](https://github.com/christiandsanchez) <sub>&#64;christiandsanchez</sub> | **9** | 4 | <sub>San Pedro Sula</sub> |
+| 284 | [Michael Sanchez](https://github.com/michael-sanchez-uvi) <sub>&#64;michael-sanchez-uvi</sub> | **9** | 4 | <sub>Honduras</sub> |
 | 285 | [Marcelo Melara](https://github.com/mmelara) <sub>&#64;mmelara</sub> | **9** | 0 | <sub>Honduras</sub> |
 | 286 | [Sully Mancia](https://github.com/sullymancia) <sub>&#64;sullymancia</sub> | **9** | 0 | <sub>Honduras</sub> |
 | 287 | [Oscar Sánchez](https://github.com/Oscarluiis) <sub>&#64;Oscarluiis</sub> | **8** | 79 | <sub>Honduras</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,532 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,530 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

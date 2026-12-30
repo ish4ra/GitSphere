@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/marcan"><img src="https://avatars.githubusercontent.com/u/98387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcan"><b>Hector Martin</b></a><br><sub>&#64;marcan</sub></td>
-<td align="right"><b>5,155</b></td>
+<td align="right"><b>5,156</b></td>
 <td align="right">92</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/seratch"><img src="https://avatars.githubusercontent.com/u/19658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seratch"><b>Kazuhiro Sera</b></a><br><sub>&#64;seratch</sub></td>
-<td align="right"><b>1,877</b></td>
+<td align="right"><b>1,878</b></td>
 <td align="right">299</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/hrsh7th"><img src="https://avatars.githubusercontent.com/u/629908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrsh7th"><b>hrsh7th</b></a><br><sub>&#64;hrsh7th</sub></td>
-<td align="right"><b>1,608</b></td>
+<td align="right"><b>1,607</b></td>
 <td align="right">217</td>
 <td><sub>Fukuoka, Japan</sub></td>
 </tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/sapphi-red"><img src="https://avatars.githubusercontent.com/u/49056869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sapphi-red"><b>翠</b></a><br><sub>&#64;sapphi-red</sub></td>
-<td align="right"><b>1,559</b></td>
+<td align="right"><b>1,560</b></td>
 <td align="right">219</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -1360,10 +1360,10 @@
 | 710 | [Lisa](https://github.com/LISA-KOREA) <sub>&#64;LISA-KOREA</sub> | **299** | 48 | <sub>Osaka 🇯🇵</sub> |
 | 711 | [Moriyoshi Koizumi](https://github.com/moriyoshi) <sub>&#64;moriyoshi</sub> | **298** | 261 | <sub>Tokyo, Japan</sub> |
 | 712 | [Mounir IDRASSI](https://github.com/idrassi) <sub>&#64;idrassi</sub> | **298** | 80 | <sub>Japan</sub> |
-| 713 | [Akatsuki](https://github.com/akatsuki105) <sub>&#64;akatsuki105</sub> | **297** | 62 | <sub>Japan</sub> |
-| 714 | [Sotaro Karasawa](https://github.com/sotarok) <sub>&#64;sotarok</sub> | **297** | 29 | <sub>Tokyo, Japan</sub> |
-| 715 | [7th](https://github.com/fw7th) <sub>&#64;fw7th</sub> | **297** | 13 | <sub>Konoha</sub> |
-| 716 | [TAKANO Mitsuhiro](https://github.com/takano32) <sub>&#64;takano32</sub> | **296** | 527 | <sub>Sakura, Chiba, Japan</sub> |
+| 713 | [TAKANO Mitsuhiro](https://github.com/takano32) <sub>&#64;takano32</sub> | **297** | 527 | <sub>Sakura, Chiba, Japan</sub> |
+| 714 | [Akatsuki](https://github.com/akatsuki105) <sub>&#64;akatsuki105</sub> | **297** | 62 | <sub>Japan</sub> |
+| 715 | [Sotaro Karasawa](https://github.com/sotarok) <sub>&#64;sotarok</sub> | **297** | 29 | <sub>Tokyo, Japan</sub> |
+| 716 | [7th](https://github.com/fw7th) <sub>&#64;fw7th</sub> | **297** | 13 | <sub>Konoha</sub> |
 | 717 | [Ryunosuke Sato](https://github.com/tricknotes) <sub>&#64;tricknotes</sub> | **296** | 399 | <sub>Japan</sub> |
 | 718 | [Toshiyuki Masui](https://github.com/masui) <sub>&#64;masui</sub> | **296** | 238 | <sub>Fujisawa, Japan</sub> |
 | 719 | [Yudai](https://github.com/ptr-yudai) <sub>&#64;ptr-yudai</sub> | **296** | 53 | <sub>Japan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 229 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 229 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

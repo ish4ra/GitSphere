@@ -318,30 +318,30 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">0</td>
+<td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/miroslav-reiter"><img src="https://avatars.githubusercontent.com/u/24510943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslav-reiter"><b>Miroslav Reiter</b></a><br><sub>&#64;miroslav-reiter</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">129</td>
 <td><sub>Bratislava</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/ondrajz"><img src="https://avatars.githubusercontent.com/u/1229233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ondrajz"><b>Ondrej Fabry</b></a><br><sub>&#64;ondrajz</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">58</td>
 <td><sub>Bratislava, Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/vikiluk"><img src="https://avatars.githubusercontent.com/u/86417627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikiluk"><b>𝒱𝒾𝓀𝒾</b></a><br><sub>&#64;vikiluk</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">7</td>
-<td><sub>Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">0</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>

@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><a href="https://github.com/keithndiema"><img src="https://avatars.githubusercontent.com/u/226254351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithndiema"><b>Keith Ndiema</b></a><br><sub>&#64;keithndiema</sub></td>
 <td align="right"><b>156</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
@@ -761,9 +761,9 @@
 | 127 | [Temesghen Tekeste Bahta](https://github.com/temesghentekeste) <sub>&#64;temesghentekeste</sub> | **59** | 93 | <sub>Kampala, Uganda</sub> |
 | 128 | [ayaf&#95;bless](https://github.com/Ayaf-Bless) <sub>&#64;Ayaf-Bless</sub> | **59** | 86 | <sub>Uganda/Kampala</sub> |
 | 129 | [Cosmas Wasswa](https://github.com/cosywasswa) <sub>&#64;cosywasswa</sub> | **59** | 59 | <sub>Kampala,Uganda</sub> |
-| 130 | [Francis Wayungi](https://github.com/wayungi) <sub>&#64;wayungi</sub> | **58** | 49 | <sub>Kampala Uganda</sub> |
-| 131 | [Tamale Talemwa Collins](https://github.com/ttcollins) <sub>&#64;ttcollins</sub> | **58** | 16 | <sub>Kampala, Uganda</sub> |
-| 132 | [Moureen Caroline O](https://github.com/Jadamoureen) <sub>&#64;Jadamoureen</sub> | **57** | 126 | <sub>Kampala,Uganda</sub> |
+| 130 | [Moureen Caroline O](https://github.com/Jadamoureen) <sub>&#64;Jadamoureen</sub> | **58** | 126 | <sub>Kampala,Uganda</sub> |
+| 131 | [Francis Wayungi](https://github.com/wayungi) <sub>&#64;wayungi</sub> | **58** | 49 | <sub>Kampala Uganda</sub> |
+| 132 | [Tamale Talemwa Collins](https://github.com/ttcollins) <sub>&#64;ttcollins</sub> | **58** | 16 | <sub>Kampala, Uganda</sub> |
 | 133 | [Galiwango Ananiya](https://github.com/gango-anan) <sub>&#64;gango-anan</sub> | **57** | 58 | <sub>Kampala, Uganda</sub> |
 | 134 | [Dan Carpenter](https://github.com/error27) <sub>&#64;error27</sub> | **57** | 7 | <sub>Uganda</sub> |
 | 135 | [Isaac Pitwa](https://github.com/isaacpitwa) <sub>&#64;isaacpitwa</sub> | **56** | 139 | <sub>kampala,Uganda</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,943 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,939 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 43 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

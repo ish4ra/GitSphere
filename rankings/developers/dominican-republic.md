@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/oldani"><img src="https://avatars.githubusercontent.com/u/17304097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oldani"><b>Ordanis Sanchez</b></a><br><sub>&#64;oldani</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
@@ -746,9 +746,9 @@
 | 112 | [Samil Vargas](https://github.com/xsami) <sub>&#64;xsami</sub> | **48** | 31 | <sub>Dominican Republic</sub> |
 | 113 | [Wilmer De La Cruz](https://github.com/wilmerdlc) <sub>&#64;wilmerdlc</sub> | **48** | 25 | <sub>Barahona, Dominican Republic</sub> |
 | 114 | [Rafael Suazo](https://github.com/RZzero) <sub>&#64;RZzero</sub> | **48** | 12 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 115 | [Brayan Munoz V.](https://github.com/BrayanMnz) <sub>&#64;BrayanMnz</sub> | **47** | 28 | <sub>Santiago, Dominican Republic</sub> |
-| 116 | [Denys Almaral](https://github.com/piXelicidio) <sub>&#64;piXelicidio</sub> | **47** | 11 | <sub>Dominican Republic</sub> |
-| 117 | [Emmanuel Ramírez Fricá](https://github.com/emmanuelrf) <sub>&#64;emmanuelrf</sub> | **47** | 2 | <sub>Puerto Plata, Dominican Republic</sub> |
+| 115 | [Emmanuel Ramírez Fricá](https://github.com/emmanuelrf) <sub>&#64;emmanuelrf</sub> | **48** | 2 | <sub>Puerto Plata, Dominican Republic</sub> |
+| 116 | [Brayan Munoz V.](https://github.com/BrayanMnz) <sub>&#64;BrayanMnz</sub> | **47** | 28 | <sub>Santiago, Dominican Republic</sub> |
+| 117 | [Denys Almaral](https://github.com/piXelicidio) <sub>&#64;piXelicidio</sub> | **47** | 11 | <sub>Dominican Republic</sub> |
 | 118 | [git-ittechca-com](https://github.com/dev-ittechca-com) <sub>&#64;dev-ittechca-com</sub> | **46** | 557 | <sub>Dominican Republic</sub> |
 | 119 | [Denis Lafontant](https://github.com/icebox827) <sub>&#64;icebox827</sub> | **46** | 119 | <sub>Santiago de los Caballeros, Dom…</sub> |
 | 120 | [Jose Espinal](https://github.com/josespinal) <sub>&#64;josespinal</sub> | **46** | 31 | <sub>Dominican Republic</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,026 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,025 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** round completed 30 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

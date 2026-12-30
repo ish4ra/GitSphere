@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 954</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 957</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -957,9 +957,9 @@
 | 315 | [erdan](https://github.com/ysebo) <sub>&#64;ysebo</sub> | **15** | 32 | <sub>Kyrgyzstan , Bishkek</sub> |
 | 316 | [Alymbek Sagymbaev](https://github.com/ASgmbv) <sub>&#64;ASgmbv</sub> | **15** | 26 | <sub>Kyrgyzstan</sub> |
 | 317 | [Marlen Ormonbaev](https://github.com/Marrlenns) <sub>&#64;Marrlenns</sub> | **15** | 25 | <sub>Bishkek</sub> |
-| 318 | [Kunduz](https://github.com/KunduzNbkva) <sub>&#64;KunduzNbkva</sub> | **15** | 22 | <sub>Bishkek</sub> |
-| 319 | [Shaiyrgul](https://github.com/ShaiyrgulManapova) <sub>&#64;ShaiyrgulManapova</sub> | **15** | 22 | <sub>Bishkek/Kyrgyzstan</sub> |
-| 320 | [Adilet Batyrov](https://github.com/adiletbtrv) <sub>&#64;adiletbtrv</sub> | **15** | 21 | <sub>Kyrgyzstan</sub> |
+| 318 | [Adilet Batyrov](https://github.com/adiletbtrv) <sub>&#64;adiletbtrv</sub> | **15** | 22 | <sub>Kyrgyzstan</sub> |
+| 319 | [Kunduz](https://github.com/KunduzNbkva) <sub>&#64;KunduzNbkva</sub> | **15** | 22 | <sub>Bishkek</sub> |
+| 320 | [Shaiyrgul](https://github.com/ShaiyrgulManapova) <sub>&#64;ShaiyrgulManapova</sub> | **15** | 22 | <sub>Bishkek/Kyrgyzstan</sub> |
 | 321 | [Aidana Akimova](https://github.com/adnakimova) <sub>&#64;adnakimova</sub> | **15** | 19 | <sub>Kyrgyzstan/Bishkek</sub> |
 | 322 | [Kirill Efimov](https://github.com/efimovx) <sub>&#64;efimovx</sub> | **15** | 17 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 323 | [Saadat Orozova](https://github.com/kysaadatlie) <sub>&#64;kysaadatlie</sub> | **15** | 16 | <sub>Bishkek</sub> |
@@ -1256,11 +1256,11 @@
 | 606 | [Zhaina](https://github.com/zhainaalmaz) <sub>&#64;zhainaalmaz</sub> | **9** | 23 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 607 | [Altynbek Alymzhanov](https://github.com/altynalym) <sub>&#64;altynalym</sub> | **9** | 22 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 608 | [Nurmuhammet Altybaev](https://github.com/Joaninnn) <sub>&#64;Joaninnn</sub> | **9** | 22 | <sub>Bishkek,Kyrgyzstan</sub> |
-| 609 | [Grigory Glushko](https://github.com/grinderrz) <sub>&#64;grinderrz</sub> | **9** | 21 | <sub>Bishkek</sub> |
-| 610 | [Nursultan](https://github.com/Nursultanke) <sub>&#64;Nursultanke</sub> | **9** | 21 | <sub>Bishkek Kyrgyzstan</sub> |
-| 611 | [Baatyr](https://github.com/baatyr10) <sub>&#64;baatyr10</sub> | **9** | 20 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 612 | [Elaman Taalaybekov](https://github.com/elamantaalaibeckov) <sub>&#64;elamantaalaibeckov</sub> | **9** | 20 | <sub>Osh,Kyrgyzstan</sub> |
-| 613 | [Elaman Zarlykov](https://github.com/ElamanZ) <sub>&#64;ElamanZ</sub> | **9** | 20 | <sub>Bishkek</sub> |
+| 609 | [Elaman Zarlykov](https://github.com/ElamanZ) <sub>&#64;ElamanZ</sub> | **9** | 21 | <sub>Bishkek</sub> |
+| 610 | [Grigory Glushko](https://github.com/grinderrz) <sub>&#64;grinderrz</sub> | **9** | 21 | <sub>Bishkek</sub> |
+| 611 | [Nursultan](https://github.com/Nursultanke) <sub>&#64;Nursultanke</sub> | **9** | 21 | <sub>Bishkek Kyrgyzstan</sub> |
+| 612 | [Baatyr](https://github.com/baatyr10) <sub>&#64;baatyr10</sub> | **9** | 20 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 613 | [Elaman Taalaybekov](https://github.com/elamantaalaibeckov) <sub>&#64;elamantaalaibeckov</sub> | **9** | 20 | <sub>Osh,Kyrgyzstan</sub> |
 | 614 | [Mirbek Askerov](https://github.com/mirkarl) <sub>&#64;mirkarl</sub> | **9** | 19 | <sub>Kyrghyz Republic, Bishkek</sub> |
 | 615 | [VVatashi](https://github.com/VVatashi) <sub>&#64;VVatashi</sub> | **9** | 19 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 616 | [Alexander Lukanin](https://github.com/alexanderlukanin13) <sub>&#64;alexanderlukanin13</sub> | **9** | 18 | <sub>Kyrgyzstan</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,900 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,898 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

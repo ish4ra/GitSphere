@@ -717,9 +717,9 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/PabloES796"><img src="https://avatars.githubusercontent.com/u/158593523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PabloES796"><b>Paul Koder</b></a><br><sub>&#64;PabloES796</sub></td>
+<td><a href="https://github.com/Cynthiamm13"><img src="https://avatars.githubusercontent.com/u/103060435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cynthiamm13"><b>Cynthia Martin Martinez</b></a><br><sub>&#64;Cynthiamm13</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td><sub>Granada</sub></td>
 </tr>
 </tbody>
@@ -732,13 +732,13 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Daniel Torres-Salinas](https://github.com/torressalinas) <sub>&#64;torressalinas</sub> | **22** | 2 | <sub>Granada</sub> |
-| 102 | [Sofía Minaya](https://github.com/s-minaya) <sub>&#64;s-minaya</sub> | **21** | 42 | <sub>Granada</sub> |
-| 103 | [Jesús Yesares García](https://github.com/jesusyesares) <sub>&#64;jesusyesares</sub> | **21** | 28 | <sub>Granada</sub> |
-| 104 | [diagmatrix](https://github.com/diagmatrix) <sub>&#64;diagmatrix</sub> | **21** | 27 | <sub>Granada</sub> |
-| 105 | [Celia Ramírez](https://github.com/celsrami) <sub>&#64;celsrami</sub> | **21** | 16 | <sub>Granada</sub> |
-| 106 | [Víctor Alejandro Vargas Pérez](https://github.com/vvarper) <sub>&#64;vvarper</sub> | **21** | 7 | <sub>Granada</sub> |
-| 107 | [Cynthia Martin Martinez](https://github.com/Cynthiamm13) <sub>&#64;Cynthiamm13</sub> | **21** | 3 | <sub>Granada</sub> |
+| 101 | [Paul Koder](https://github.com/PabloES796) <sub>&#64;PabloES796</sub> | **22** | 2 | <sub>Granada</sub> |
+| 102 | [Daniel Torres-Salinas](https://github.com/torressalinas) <sub>&#64;torressalinas</sub> | **22** | 2 | <sub>Granada</sub> |
+| 103 | [Sofía Minaya](https://github.com/s-minaya) <sub>&#64;s-minaya</sub> | **21** | 42 | <sub>Granada</sub> |
+| 104 | [Jesús Yesares García](https://github.com/jesusyesares) <sub>&#64;jesusyesares</sub> | **21** | 28 | <sub>Granada</sub> |
+| 105 | [diagmatrix](https://github.com/diagmatrix) <sub>&#64;diagmatrix</sub> | **21** | 27 | <sub>Granada</sub> |
+| 106 | [Celia Ramírez](https://github.com/celsrami) <sub>&#64;celsrami</sub> | **21** | 16 | <sub>Granada</sub> |
+| 107 | [Víctor Alejandro Vargas Pérez](https://github.com/vvarper) <sub>&#64;vvarper</sub> | **21** | 7 | <sub>Granada</sub> |
 | 108 | [Jose Antonio](https://github.com/jarumil) <sub>&#64;jarumil</sub> | **20** | 36 | <sub>Granada</sub> |
 | 109 | [José Delgado Dolset](https://github.com/PPeMg) <sub>&#64;PPeMg</sub> | **20** | 23 | <sub>Granada</sub> |
 | 110 | [Adrián Sánchez Cerrillo](https://github.com/Adri-Sanchez) <sub>&#64;Adri-Sanchez</sub> | **20** | 16 | <sub>Granada</sub> |

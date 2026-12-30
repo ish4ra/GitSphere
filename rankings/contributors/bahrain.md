@@ -964,12 +964,12 @@
 | 128 | [Nouf Almutawea](https://github.com/nalmutaweaa) <sub>&#64;nalmutaweaa</sub> | **143** | 124 | 0 | 0 | 0 |
 | 129 | [Zahid Allaulddin](https://github.com/zahidala) <sub>&#64;zahidala</sub> | **141** | 129 | 11 | 0 | 0 |
 | 130 | [Bader Abdulrahim](https://github.com/bader1919) <sub>&#64;bader1919</sub> | **141** | 97 | 17 | 0 | 0 |
-| 131 | [Dinesh Puthiyedath](https://github.com/ShanthiStream) <sub>&#64;ShanthiStream</sub> | **140** | 116 | 0 | 0 | 0 |
-| 132 | [Maymoona Alawadhi](https://github.com/MaymoonaAlawadhi) <sub>&#64;MaymoonaAlawadhi</sub> | **139** | 137 | 1 | 0 | 0 |
-| 133 | [Ahmed AlSaeed](https://github.com/AhmedAlSaeed) <sub>&#64;AhmedAlSaeed</sub> | **139** | 113 | 3 | 0 | 18 |
-| 134 | [Taha Aljamri](https://github.com/NOT-LT) <sub>&#64;NOT-LT</sub> | **138** | 132 | 0 | 0 | 0 |
-| 135 | [Mitterand](https://github.com/babamottos-bit) <sub>&#64;babamottos-bit</sub> | **138** | 5 | 1 | 54 | 14 |
-| 136 | [Sayed Mustafa Qarooni](https://github.com/mqarooni) <sub>&#64;mqarooni</sub> | **137** | 134 | 3 | 0 | 0 |
+| 131 | [Sayed Mustafa Qarooni](https://github.com/mqarooni) <sub>&#64;mqarooni</sub> | **140** | 137 | 3 | 0 | 0 |
+| 132 | [Dinesh Puthiyedath](https://github.com/ShanthiStream) <sub>&#64;ShanthiStream</sub> | **140** | 116 | 0 | 0 | 0 |
+| 133 | [Maymoona Alawadhi](https://github.com/MaymoonaAlawadhi) <sub>&#64;MaymoonaAlawadhi</sub> | **139** | 137 | 1 | 0 | 0 |
+| 134 | [Ahmed AlSaeed](https://github.com/AhmedAlSaeed) <sub>&#64;AhmedAlSaeed</sub> | **139** | 113 | 3 | 0 | 18 |
+| 135 | [Taha Aljamri](https://github.com/NOT-LT) <sub>&#64;NOT-LT</sub> | **138** | 132 | 0 | 0 | 0 |
+| 136 | [Mitterand](https://github.com/babamottos-bit) <sub>&#64;babamottos-bit</sub> | **138** | 5 | 1 | 54 | 14 |
 | 137 | [Jebin Jose](https://github.com/jebinj4) <sub>&#64;jebinj4</sub> | **137** | 134 | 1 | 0 | 0 |
 | 138 | [Stephen Wotani](https://github.com/stephenwotani) <sub>&#64;stephenwotani</sub> | **131** | 126 | 0 | 0 | 0 |
 | 139 | [Sary Ismail](https://github.com/sidevworks) <sub>&#64;sidevworks</sub> | **131** | 121 | 5 | 0 | 1 |
@@ -1605,7 +1605,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ahmed](https://github.com/FnrDev) <sub>&#64;FnrDev</sub> | **64** | #29 |
-| 🥈 | [Mitterand](https://github.com/babamottos-bit) <sub>&#64;babamottos-bit</sub> | **54** | #135 |
+| 🥈 | [Mitterand](https://github.com/babamottos-bit) <sub>&#64;babamottos-bit</sub> | **54** | #136 |
 | 🥉 | [Ahmed Tarek](https://github.com/ctarek2015-wq) <sub>&#64;ctarek2015-wq</sub> | **21** | #13 |
 | 4 | [Fatima Alansari](https://github.com/falansari) <sub>&#64;falansari</sub> | **18** | #37 |
 | 5 | [r3](https://github.com/Rohin333) <sub>&#64;Rohin333</sub> | **18** | #280 |

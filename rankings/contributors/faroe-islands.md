@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../faroe-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/faroe-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 135</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 68</sub> |
+| <a href="../faroe-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/faroe-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 135</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 67</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>68</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FO.json">JSON</a>
 
 </div>
 
@@ -575,15 +575,6 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/shishpt"><img src="https://avatars.githubusercontent.com/u/8984291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shishpt"><b>Shishir Patel</b></a><br><sub>&#64;shishpt · 7 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/a2bcarrent"><img src="https://avatars.githubusercontent.com/u/366976066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a2bcarrent"><b>a2b carrent</b></a><br><sub>&#64;a2bcarrent · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -592,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/heinesen83"><img src="https://avatars.githubusercontent.com/u/60207625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinesen83"><b>Símun Heinesen</b></a><br><sub>&#64;heinesen83 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -601,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Hvidtfeldt-Group"><img src="https://avatars.githubusercontent.com/u/282678460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hvidtfeldt-Group"><b>Kari&#95;Hvidtfeldt</b></a><br><sub>&#64;Hvidtfeldt-Group · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -610,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/kristian-koa"><img src="https://avatars.githubusercontent.com/u/75608726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristian-koa"><b>Kristian O. Andreasen</b></a><br><sub>&#64;kristian-koa · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -619,7 +610,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/marsiczin"><img src="https://avatars.githubusercontent.com/u/327019687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marsiczin"><b>czin.</b></a><br><sub>&#64;marsiczin · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -628,7 +619,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/runieliasen"><img src="https://avatars.githubusercontent.com/u/286595853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/runieliasen"><b>Rúni Eliasen</b></a><br><sub>&#64;runieliasen · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

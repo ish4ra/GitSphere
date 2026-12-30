@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>529</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>529</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GN.json">JSON</a>
 
 </div>
 
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/Cecedjibrilpricemou"><img src="https://avatars.githubusercontent.com/u/133204841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cecedjibrilpricemou"><b>Pricemou Cece Djibril</b></a><br><sub>&#64;Cecedjibrilpricemou</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">31</td>
+<td><sub>Conakry Kipe</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/Alfredveve"><img src="https://avatars.githubusercontent.com/u/128948530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfredveve"><b>BEAVOGUI</b></a><br><sub>&#64;Alfredveve</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">29</td>
 <td><sub>Conakry, Kagbélen</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/Keira224"><img src="https://avatars.githubusercontent.com/u/172331424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keira224"><b>Ousmane Keira</b></a><br><sub>&#64;Keira224</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">27</td>
 <td><sub>Guinée, Conakry</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Cecedjibrilpricemou"><img src="https://avatars.githubusercontent.com/u/133204841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cecedjibrilpricemou"><b>Pricemou Cece Djibril</b></a><br><sub>&#64;Cecedjibrilpricemou</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">26</td>
-<td><sub>Conakry Kipe</sub></td>
 </tr>
 </tbody>
 </table>

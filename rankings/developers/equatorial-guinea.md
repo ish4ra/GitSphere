@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/barsie"><img src="https://avatars.githubusercontent.com/u/62159229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barsie"><b>Sirineo Barila</b></a><br><sub>&#64;barsie</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><sub>Equatorial Guinea</sub></td>
 </tr>
 <tr>

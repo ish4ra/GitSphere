@@ -5,7 +5,7 @@
 "country": {"code":"IS","name":"Iceland","slug":"iceland"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":207,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":83,"terms":107,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":207,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":86,"terms":107,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOOjqi0Q","name":"system_prompts_leaks","nameWithOwner":"asgeirtj/system_prompts_leaks","url":"https://github.com/asgeirtj/system_prompts_leaks","description":"Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthr…","stars":75593,"forks":12250,"primaryLanguage":"JavaScript","license":{"spdxId":"CC0-1.0"},"createdAt":"2025-05-03T02:43:56Z","pushedAt":"2026-12-27T07:16:09Z","archived":false,"owner":{"login":"asgeirtj","name":"Ásgeir Thor Johnson","type":"User","url":"https://github.com/asgeirtj","location":"Iceland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNTM1MDM4","name":"Sloth","nameWithOwner":"sveinbjornt/Sloth","url":"https://github.com/sveinbjornt/Sloth","description":"Mac app that shows all open files, directories, sockets, pipes and devices in use by all running processes. Nice GUI for lsof.","stars":9020,"forks":177,"primaryLanguage":"Objective-C","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2011-03-28T02:47:23Z","pushedAt":"2026-12-18T09:10:58Z","archived":false,"owner":{"login":"sveinbjornt","name":"Sveinbjorn Thordarson","type":"User","url":"https://github.com/sveinbjornt","location":"Reykjavík, Iceland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOVqygqg","name":"unref","nameWithOwner":"Apakottur/unref","url":"https://github.com/Apakottur/unref","description":"An extremely fast Python dead code finder, written in Rust.","stars":210,"forks":5,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-11-11T15:27:47Z","pushedAt":"2026-12-28T23:35:22Z","archived":false,"owner":{"login":"Apakottur","name":"Yossi Rozantsev","type":"User","url":"https://github.com/Apakottur","location":"Reykjavík, Iceland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDOHbmboQ","name":"100-days-of-productivity","nameWithOwner":"plskz/100-days-of-productivity","url":"https://github.com/plskz/100-days-of-productivity","description":"becoming one percent better everyday.","stars":207,"forks":21,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-06-01T11:11:47Z","pushedAt":"2024-03-18T15:39:35Z","archived":false,"owner":{"login":"plskz","name":"Zai Santillan","type":"User","url":"https://github.com/plskz","location":"Raccoon Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "58c1b44988990f0d",
-"updatedAt": "2026-12-30T17:15:41.051Z",
+"contentHash": "717b73cf28437fdf",
+"updatedAt": "2026-12-30T19:21:39.243Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-30T17:15:41.051Z"
+"generatedAt": "2026-12-30T19:21:39.243Z"
 }

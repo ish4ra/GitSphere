@@ -661,66 +661,66 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/phantomfther72"><img src="https://avatars.githubusercontent.com/u/107970770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phantomfther72"><b>Alfred D Jaftha</b></a><br><sub>&#64;phantomfther72</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">8</td>
-<td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/lemuelvdm"><img src="https://avatars.githubusercontent.com/u/163401772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemuelvdm"><b>Lemuel</b></a><br><sub>&#64;lemuelvdm</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/edwardiifo"><img src="https://avatars.githubusercontent.com/u/45459925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwardiifo"><b>Iifo Edward</b></a><br><sub>&#64;edwardiifo</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/mtjikuzu"><img src="https://avatars.githubusercontent.com/u/1013140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtjikuzu"><b>Mbaunguraije Tjikuzu</b></a><br><sub>&#64;mtjikuzu</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">62</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Swift420"><img src="https://avatars.githubusercontent.com/u/61661828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swift420"><b>Apollos David</b></a><br><sub>&#64;Swift420</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">44</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/abiatarfestus"><img src="https://avatars.githubusercontent.com/u/40578707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abiatarfestus"><b>Festus Abiatar</b></a><br><sub>&#64;abiatarfestus</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">33</td>
 <td><sub>Outapi, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/DeclanRiedel"><img src="https://avatars.githubusercontent.com/u/169495204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeclanRiedel"><b>Declan</b></a><br><sub>&#64;DeclanRiedel</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">27</td>
 <td><sub>Walvis Bay, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Jeckson77"><img src="https://avatars.githubusercontent.com/u/223662464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeckson77"><b>Gerhard Tuyoleni</b></a><br><sub>&#64;Jeckson77</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">11</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/KRMaendo"><img src="https://avatars.githubusercontent.com/u/40663381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KRMaendo"><b>Kuizikee Raphael Maendo</b></a><br><sub>&#64;KRMaendo</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">11</td>
 <td><sub>Windhoek</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/PascalMTK"><img src="https://avatars.githubusercontent.com/u/181215799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PascalMTK"><b>PascalMTK</b></a><br><sub>&#64;PascalMTK</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">10</td>
+<td><sub>Windhoek - Namibia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,26 +732,26 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [PascalMTK](https://github.com/PascalMTK) <sub>&#64;PascalMTK</sub> | **9** | 10 | <sub>Windhoek - Namibia</sub> |
-| 102 | [TangeniTheTechnician](https://github.com/Tiramimz) <sub>&#64;Tiramimz</sub> | **9** | 10 | <sub>Windhoek</sub> |
-| 103 | [Wilhelmina Onyothi](https://github.com/Onyothi) <sub>&#64;Onyothi</sub> | **9** | 7 | <sub>Namibia</sub> |
-| 104 | [Bec](https://github.com/Bb1978SBR) <sub>&#64;Bb1978SBR</sub> | **9** | 6 | <sub>Aus</sub> |
-| 105 | [Michael Tashiya Amutenya](https://github.com/TheTechKid03) <sub>&#64;TheTechKid03</sub> | **9** | 6 | <sub>Namibia</sub> |
-| 106 | [Gervasius Ishuuwa](https://github.com/ishuuwag) <sub>&#64;ishuuwag</sub> | **9** | 5 | <sub>Windhoek</sub> |
-| 107 | [Naatwilwe](https://github.com/naatwilwe) <sub>&#64;naatwilwe</sub> | **9** | 2 | <sub>Windhoek, Namibia</sub> |
-| 108 | [Selma](https://github.com/MisCandy) <sub>&#64;MisCandy</sub> | **9** | 0 | <sub>Windhoek</sub> |
-| 109 | [NodeJS Community Namibia](https://github.com/NodeJSNamibia) <sub>&#64;NodeJSNamibia</sub> | **9** | 0 | <sub>Windhoek, Namibia</sub> |
-| 110 | [Matheus Mulundu](https://github.com/iam-matheus) <sub>&#64;iam-matheus</sub> | **8** | 68 | <sub>Windhoek, Namibia</sub> |
-| 111 | [Christofine Hango](https://github.com/Tileni97) <sub>&#64;Tileni97</sub> | **8** | 46 | <sub>Namibia</sub> |
-| 112 | [Josua](https://github.com/Josua-dev) <sub>&#64;Josua-dev</sub> | **8** | 40 | <sub>Windhoek, Namibia</sub> |
-| 113 | [David Nasibu](https://github.com/saidinasibu) <sub>&#64;saidinasibu</sub> | **8** | 39 | <sub>Namibia</sub> |
-| 114 | [JUpani](https://github.com/JUpani) <sub>&#64;JUpani</sub> | **8** | 25 | <sub>Namibia</sub> |
-| 115 | [Rhys](https://github.com/rhysMallia) <sub>&#64;rhysMallia</sub> | **8** | 23 | <sub>Aus</sub> |
-| 116 | [Richard Plaatjes](https://github.com/RichieRich69) <sub>&#64;RichieRich69</sub> | **8** | 16 | <sub>Windhoek</sub> |
-| 117 | [Tinashe Chifamba](https://github.com/black-tc) <sub>&#64;black-tc</sub> | **8** | 14 | <sub>Windhoek, Namibia</sub> |
-| 118 | [Mbitjita](https://github.com/thekidkevink) <sub>&#64;thekidkevink</sub> | **8** | 11 | <sub>Windhoek, Namibia</sub> |
-| 119 | [Josef Nashilongo](https://github.com/Brethrenking) <sub>&#64;Brethrenking</sub> | **8** | 9 | <sub>Windhoek, Namibia</sub> |
-| 120 | [Pea Ngesheya](https://github.com/pea94) <sub>&#64;pea94</sub> | **8** | 8 | <sub>Namibia, Windhoek</sub> |
+| 101 | [TangeniTheTechnician](https://github.com/Tiramimz) <sub>&#64;Tiramimz</sub> | **9** | 10 | <sub>Windhoek</sub> |
+| 102 | [Wilhelmina Onyothi](https://github.com/Onyothi) <sub>&#64;Onyothi</sub> | **9** | 7 | <sub>Namibia</sub> |
+| 103 | [Bec](https://github.com/Bb1978SBR) <sub>&#64;Bb1978SBR</sub> | **9** | 6 | <sub>Aus</sub> |
+| 104 | [Michael Tashiya Amutenya](https://github.com/TheTechKid03) <sub>&#64;TheTechKid03</sub> | **9** | 6 | <sub>Namibia</sub> |
+| 105 | [Gervasius Ishuuwa](https://github.com/ishuuwag) <sub>&#64;ishuuwag</sub> | **9** | 5 | <sub>Windhoek</sub> |
+| 106 | [Naatwilwe](https://github.com/naatwilwe) <sub>&#64;naatwilwe</sub> | **9** | 2 | <sub>Windhoek, Namibia</sub> |
+| 107 | [Selma](https://github.com/MisCandy) <sub>&#64;MisCandy</sub> | **9** | 0 | <sub>Windhoek</sub> |
+| 108 | [NodeJS Community Namibia](https://github.com/NodeJSNamibia) <sub>&#64;NodeJSNamibia</sub> | **9** | 0 | <sub>Windhoek, Namibia</sub> |
+| 109 | [Matheus Mulundu](https://github.com/iam-matheus) <sub>&#64;iam-matheus</sub> | **8** | 68 | <sub>Windhoek, Namibia</sub> |
+| 110 | [Christofine Hango](https://github.com/Tileni97) <sub>&#64;Tileni97</sub> | **8** | 46 | <sub>Namibia</sub> |
+| 111 | [Josua](https://github.com/Josua-dev) <sub>&#64;Josua-dev</sub> | **8** | 40 | <sub>Windhoek, Namibia</sub> |
+| 112 | [David Nasibu](https://github.com/saidinasibu) <sub>&#64;saidinasibu</sub> | **8** | 39 | <sub>Namibia</sub> |
+| 113 | [JUpani](https://github.com/JUpani) <sub>&#64;JUpani</sub> | **8** | 25 | <sub>Namibia</sub> |
+| 114 | [Rhys](https://github.com/rhysMallia) <sub>&#64;rhysMallia</sub> | **8** | 23 | <sub>Aus</sub> |
+| 115 | [Richard Plaatjes](https://github.com/RichieRich69) <sub>&#64;RichieRich69</sub> | **8** | 16 | <sub>Windhoek</sub> |
+| 116 | [Tinashe Chifamba](https://github.com/black-tc) <sub>&#64;black-tc</sub> | **8** | 14 | <sub>Windhoek, Namibia</sub> |
+| 117 | [Mbitjita](https://github.com/thekidkevink) <sub>&#64;thekidkevink</sub> | **8** | 11 | <sub>Windhoek, Namibia</sub> |
+| 118 | [Josef Nashilongo](https://github.com/Brethrenking) <sub>&#64;Brethrenking</sub> | **8** | 9 | <sub>Windhoek, Namibia</sub> |
+| 119 | [Pea Ngesheya](https://github.com/pea94) <sub>&#64;pea94</sub> | **8** | 8 | <sub>Namibia, Windhoek</sub> |
+| 120 | [Alfred D Jaftha](https://github.com/phantomfther72) <sub>&#64;phantomfther72</sub> | **8** | 8 | <sub>Windhoek, Namibia</sub> |
 | 121 | [Bernard Wiesner](https://github.com/wiesnerbernard) <sub>&#64;wiesnerbernard</sub> | **8** | 7 | <sub>Namibia</sub> |
 | 122 | [Mate](https://github.com/Ngatatue) <sub>&#64;Ngatatue</sub> | **8** | 6 | <sub>Windhoek, Namibia</sub> |
 | 123 | [hafeni212](https://github.com/hafeni212) <sub>&#64;hafeni212</sub> | **8** | 5 | <sub>Namibia</sub> |

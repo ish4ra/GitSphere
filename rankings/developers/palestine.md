@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/MrM8BRH"><img src="https://avatars.githubusercontent.com/u/34133187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrM8BRH"><b>MrM8BRH</b></a><br><sub>&#64;MrM8BRH</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">83</td>
-<td><sub>Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/MKhasib"><img src="https://avatars.githubusercontent.com/u/57562096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKhasib"><b>Majd Khasib</b></a><br><sub>&#64;MKhasib</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">18</td>
 <td><sub>Ramallah,Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/MrM8BRH"><img src="https://avatars.githubusercontent.com/u/34133187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrM8BRH"><b>MrM8BRH</b></a><br><sub>&#64;MrM8BRH</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">83</td>
+<td><sub>Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -1312,7 +1312,7 @@
 | 662 | [khalil shreateh](https://github.com/shreateh) <sub>&#64;shreateh</sub> | **12** | 80 | <sub>Ramallah</sub> |
 | 663 | [Eng. Mohammed Mashharawi](https://github.com/Mashharawi) <sub>&#64;Mashharawi</sub> | **12** | 69 | <sub>Gaza - Palestine - No Border wi…</sub> |
 | 664 | [Ibrahim&#95;Mrq](https://github.com/ibrahim-mrq) <sub>&#64;ibrahim-mrq</sub> | **12** | 61 | <sub>Palestine - Gaza</sub> |
-| 665 | [Sobhi Ashraf](https://github.com/xsobhi) <sub>&#64;xsobhi</sub> | **12** | 60 | <sub>Palestine - Gaza</sub> |
+| 665 | [Sobhi Ashraf](https://github.com/xsobhi) <sub>&#64;xsobhi</sub> | **12** | 61 | <sub>Palestine - Gaza</sub> |
 | 666 | [Shadi Ammer Mohammed Sobhy Almohtas](https://github.com/Shadi-Almohtaseb) <sub>&#64;Shadi-Almohtaseb</sub> | **12** | 51 | <sub>Palestine</sub> |
 | 667 | [Mahmoud Ouda](https://github.com/mahmoud20212) <sub>&#64;mahmoud20212</sub> | **12** | 48 | <sub>Gaza/Palestine</sub> |
 | 668 | [Jamal Al-Kelani](https://github.com/Jamal-Alkelani) <sub>&#64;Jamal-Alkelani</sub> | **12** | 39 | <sub>Palestine</sub> |
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Ramallah | 94 | ████████ | #17 <a href="https://github.com/MKhasib">&#64;MKhasib</a> |
+| Ramallah | 94 | ████████ | #16 <a href="https://github.com/MKhasib">&#64;MKhasib</a> |
 | Gaza | 63 | █████▍ | #4 <a href="https://github.com/msafadi">&#64;msafadi</a> |
 | Palestine - Gaza | 38 | ███▎ | #28 <a href="https://github.com/Mohammed-Alhams">&#64;Mohammed-Alhams</a> |
 | Nablus | 35 | ███ | #18 <a href="https://github.com/wafa200099">&#64;wafa200099</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,809 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,806 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** round completed 29 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

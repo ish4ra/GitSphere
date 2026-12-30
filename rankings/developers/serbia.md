@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/kirilinsky"><img src="https://avatars.githubusercontent.com/u/37263320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirilinsky"><b>Kir</b></a><br><sub>&#64;kirilinsky</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">63</td>
-<td><sub>Serbia</sub></td>
+<td><a href="https://github.com/savely-krasovsky"><img src="https://avatars.githubusercontent.com/u/5345489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savely-krasovsky"><b>Savely Krasovsky</b></a><br><sub>&#64;savely-krasovsky</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">157</td>
+<td><sub>Serbia, Belgrade</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/savely-krasovsky"><img src="https://avatars.githubusercontent.com/u/5345489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savely-krasovsky"><b>Savely Krasovsky</b></a><br><sub>&#64;savely-krasovsky</sub></td>
+<td><a href="https://github.com/kirilinsky"><img src="https://avatars.githubusercontent.com/u/37263320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirilinsky"><b>Kir</b></a><br><sub>&#64;kirilinsky</sub></td>
 <td align="right"><b>164</b></td>
-<td align="right">156</td>
-<td><sub>Serbia, Belgrade</sub></td>
+<td align="right">63</td>
+<td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -626,17 +626,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/lukicdarkoo"><img src="https://avatars.githubusercontent.com/u/2135826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukicdarkoo"><b>Darko Lukic</b></a><br><sub>&#64;lukicdarkoo</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">44</td>
+<td><sub>Novi Sad, Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/0niel"><img src="https://avatars.githubusercontent.com/u/51058739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0niel"><b>Sergei Dmitriev</b></a><br><sub>&#64;0niel</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">124</td>
 <td><sub>Serbia</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/lukicdarkoo"><img src="https://avatars.githubusercontent.com/u/2135826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukicdarkoo"><b>Darko Lukic</b></a><br><sub>&#64;lukicdarkoo</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">44</td>
-<td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -647,17 +647,17 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/Paget96"><img src="https://avatars.githubusercontent.com/u/10515077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paget96"><b>Danijel Markov</b></a><br><sub>&#64;Paget96</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">33</td>
-<td><sub>Serbia</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/alex-sokolov2011"><img src="https://avatars.githubusercontent.com/u/56077051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alex-sokolov2011"><b>Aleksandr Sokolov</b></a><br><sub>&#64;alex-sokolov2011</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">11</td>
 <td><sub>Belgrade</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/Paget96"><img src="https://avatars.githubusercontent.com/u/10515077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paget96"><b>Danijel Markov</b></a><br><sub>&#64;Paget96</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">33</td>
+<td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -857,9 +857,9 @@
 | 223 | [Viktor Sokolov](https://github.com/gzigzigzeo) <sub>&#64;gzigzigzeo</sub> | **77** | 73 | <sub>Serbia</sub> |
 | 224 | [D.K.](https://github.com/a13) <sub>&#64;a13</sub> | **76** | 78 | <sub>Belgrade, Serbia</sub> |
 | 225 | [Goran S. Milovanović](https://github.com/GoranMilovanovic) <sub>&#64;GoranMilovanovic</sub> | **76** | 40 | <sub>Belgrade, Serbia</sub> |
-| 226 | [Nikola Pantelic](https://github.com/NikolaPantel) <sub>&#64;NikolaPantel</sub> | **76** | 32 | <sub>Belgrade, Serbia</sub> |
-| 227 | [Vladimir Khil](https://github.com/VladimirKhil) <sub>&#64;VladimirKhil</sub> | **76** | 14 | <sub>Novi Sad</sub> |
-| 228 | [Dusan Danilovic](https://github.com/ddanilovic) <sub>&#64;ddanilovic</sub> | **75** | 42 | <sub>Belgrade, Serbia</sub> |
+| 226 | [Vladimir Khil](https://github.com/VladimirKhil) <sub>&#64;VladimirKhil</sub> | **76** | 14 | <sub>Novi Sad</sub> |
+| 227 | [Dusan Danilovic](https://github.com/ddanilovic) <sub>&#64;ddanilovic</sub> | **75** | 42 | <sub>Belgrade, Serbia</sub> |
+| 228 | [Nikola Pantelic](https://github.com/NikolaPantel) <sub>&#64;NikolaPantel</sub> | **75** | 32 | <sub>Belgrade, Serbia</sub> |
 | 229 | [Daniil Lipatkin](https://github.com/nt4f04uNd) <sub>&#64;nt4f04uNd</sub> | **74** | 42 | <sub>Belgrade, Serbia</sub> |
 | 230 | [Dmitry Ishkov](https://github.com/TheRusskiy) <sub>&#64;TheRusskiy</sub> | **73** | 98 | <sub>Serbia / Remote</sub> |
 | 231 | [Ramiz Šabović](https://github.com/W1nt3rR) <sub>&#64;W1nt3rR</sub> | **73** | 43 | <sub>Serbia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,455 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,453 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

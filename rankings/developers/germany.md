@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/schacon"><img src="https://avatars.githubusercontent.com/u/70?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schacon"><b>Scott Chacon</b></a><br><sub>&#64;schacon</sub></td>
-<td align="right"><b>14,688</b></td>
+<td align="right"><b>14,663</b></td>
 <td align="right">249</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/orhun"><img src="https://avatars.githubusercontent.com/u/24392180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orhun"><b>Orhun Parmaksız</b></a><br><sub>&#64;orhun</sub></td>
-<td align="right"><b>5,637</b></td>
+<td align="right"><b>5,639</b></td>
 <td align="right">552</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leonxlnx"><b>Leon Lin</b></a><br><sub>&#64;Leonxlnx</sub></td>
-<td align="right"><b>4,372</b></td>
+<td align="right"><b>4,373</b></td>
 <td align="right">107</td>
 <td><sub>Munich</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/yhilpisch"><img src="https://avatars.githubusercontent.com/u/4572544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yhilpisch"><b>Dr. Yves Hilpisch</b></a><br><sub>&#64;yhilpisch</sub></td>
-<td align="right"><b>3,252</b></td>
+<td align="right"><b>3,253</b></td>
 <td align="right">65</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/horsicq"><img src="https://avatars.githubusercontent.com/u/7762949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horsicq"><b>Hors</b></a><br><sub>&#64;horsicq</sub></td>
-<td align="right"><b>3,127</b></td>
+<td align="right"><b>3,128</b></td>
 <td align="right">189</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -1420,7 +1420,7 @@
 | 762 | [hrmny](https://github.com/ForsakenHarmony) <sub>&#64;ForsakenHarmony</sub> | **426** | 138 | <sub>Berlin, Germany</sub> |
 | 763 | [Marek Fořt](https://github.com/fortmarek) <sub>&#64;fortmarek</sub> | **425** | 108 | <sub>Berlin, Germany</sub> |
 | 764 | [Simon Hilchenbach](https://github.com/shilch) <sub>&#64;shilch</sub> | **425** | 16 | <sub>Germany</sub> |
-| 765 | [Jonas Haag](https://github.com/jonashaag) <sub>&#64;jonashaag</sub> | **423** | 375 | <sub>Munich, Germany</sub> |
+| 765 | [Jonas Haag](https://github.com/jonashaag) <sub>&#64;jonashaag</sub> | **424** | 375 | <sub>Munich, Germany</sub> |
 | 766 | [Sagar Khurana](https://github.com/hellosagar) <sub>&#64;hellosagar</sub> | **423** | 100 | <sub>Berlin, Germany</sub> |
 | 767 | [Philip Müller](https://github.com/hphilm) <sub>&#64;hphilm</sub> | **423** | 59 | <sub>Germany</sub> |
 | 768 | [Shahabub Alam](https://github.com/NabidAlam) <sub>&#64;NabidAlam</sub> | **422** | 481 | <sub>Berlin</sub> |
@@ -1445,9 +1445,9 @@
 | 787 | [Johannes Plunien](https://github.com/plu) <sub>&#64;plu</sub> | **414** | 49 | <sub>Germany</sub> |
 | 788 | [#xoxor4d](https://github.com/xoxor4d) <sub>&#64;xoxor4d</sub> | **414** | 41 | <sub>Germany</sub> |
 | 789 | [Jan B](https://github.com/janeczku) <sub>&#64;janeczku</sub> | **413** | 185 | <sub>Berlin, DE</sub> |
-| 790 | [Benjamin Rosseaux](https://github.com/BeRo1985) <sub>&#64;BeRo1985</sub> | **413** | 50 | <sub>Germany</sub> |
-| 791 | [Markus Staab](https://github.com/staabm) <sub>&#64;staabm</sub> | **412** | 653 | <sub>Germany</sub> |
-| 792 | [Abdul Fatir](https://github.com/abdulfatir) <sub>&#64;abdulfatir</sub> | **412** | 69 | <sub>Berlin</sub> |
+| 790 | [Abdul Fatir](https://github.com/abdulfatir) <sub>&#64;abdulfatir</sub> | **413** | 69 | <sub>Berlin</sub> |
+| 791 | [Benjamin Rosseaux](https://github.com/BeRo1985) <sub>&#64;BeRo1985</sub> | **413** | 50 | <sub>Germany</sub> |
+| 792 | [Markus Staab](https://github.com/staabm) <sub>&#64;staabm</sub> | **412** | 653 | <sub>Germany</sub> |
 | 793 | [Alexander Reelsen](https://github.com/spinscale) <sub>&#64;spinscale</sub> | **411** | 122 | <sub>Emsdetten, Germany</sub> |
 | 794 | [Nico Hagenburger](https://github.com/hagenburger) <sub>&#64;hagenburger</sub> | **411** | 64 | <sub>Berlin, Germany</sub> |
 | 795 | [David](https://github.com/PurpleDoubleD) <sub>&#64;PurpleDoubleD</sub> | **411** | 52 | <sub>Germany</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;392 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;392 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
 
 </div>
 
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/distysousa-1996"><img src="https://avatars.githubusercontent.com/u/101489614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/distysousa-1996"><b>Disty Aparicio D&#39;Sousa</b></a><br><sub>&#64;distysousa-1996</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Timor-Leste</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/durtrogaymar"><img src="https://avatars.githubusercontent.com/u/183277866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/durtrogaymar"><b>durtrogaymar</b></a><br><sub>&#64;durtrogaymar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Oost-Timor (TL)</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/itadseis-alt"><img src="https://avatars.githubusercontent.com/u/239285203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itadseis-alt"><b>Lybra Mendes</b></a><br><sub>&#64;itadseis-alt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/NickyNoodlePaws"><img src="https://avatars.githubusercontent.com/u/154278940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickyNoodlePaws"><b>NickyNoodlePaws</b></a><br><sub>&#64;NickyNoodlePaws</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>East Timor</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Rival130"><img src="https://avatars.githubusercontent.com/u/135525011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rival130"><b>Rivaldo Pedro Assis de Deus</b></a><br><sub>&#64;Rival130</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste, Dili, Dom-Aleixo, Delta III</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/sportsmendeadasted"><img src="https://avatars.githubusercontent.com/u/181563059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sportsmendeadasted"><b>sportsmendeadasted</b></a><br><sub>&#64;sportsmendeadasted</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste (TL)</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/TetonsKafe"><img src="https://avatars.githubusercontent.com/u/140372816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TetonsKafe"><b>TETONSKafe</b></a><br><sub>&#64;TetonsKafe</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Timor Leste</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [blackstarevergirl](https://github.com/blackstarevergirl) <sub>&#64;blackstarevergirl</sub> | **0** | 4 | <sub>Oost-Timor (TL)</sub> |
-| 102 | [Delvio Soares De Sales, S.kom](https://github.com/Delvio12345) <sub>&#64;Delvio12345</sub> | **0** | 4 | <sub>Dili/Becora</sub> |
-| 103 | [Disty Aparicio D&#39;Sousa](https://github.com/distysousa-1996) <sub>&#64;distysousa-1996</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
+| 101 | [TETONSKafe](https://github.com/TetonsKafe) <sub>&#64;TetonsKafe</sub> | **0** | 5 | <sub>Timor Leste</sub> |
+| 102 | [blackstarevergirl](https://github.com/blackstarevergirl) <sub>&#64;blackstarevergirl</sub> | **0** | 4 | <sub>Oost-Timor (TL)</sub> |
+| 103 | [Delvio Soares De Sales, S.kom](https://github.com/Delvio12345) <sub>&#64;Delvio12345</sub> | **0** | 4 | <sub>Dili/Becora</sub> |
 | 104 | [FDSL-Collab](https://github.com/FDSL-Collab) <sub>&#64;FDSL-Collab</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
 | 105 | [Igildo Soares Brito](https://github.com/Gio030393) <sub>&#64;Gio030393</sub> | **0** | 4 | <sub>dili,timor-leste</sub> |
 | 106 | [Inacio da Costa Ximenes](https://github.com/inacioximenes2022) <sub>&#64;inacioximenes2022</sub> | **0** | 4 | <sub>Dili/Timor-Leste</sub> |

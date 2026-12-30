@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>200</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>200</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -188,21 +188,21 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/Zeishy"><img src="https://avatars.githubusercontent.com/u/72006000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeishy"><b>Hoarau de Boisvilliers Cédric</b></a><br><sub>&#64;Zeishy · 0 followers</sub></td>
+<td align="right"><b>381</b></td>
+<td align="right">90</td>
+<td align="right">54</td>
+<td align="right">51</td>
+<td align="right">184</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/neil-the-nice-dev"><img src="https://avatars.githubusercontent.com/u/130435869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neil-the-nice-dev"><b>! Neil</b></a><br><sub>&#64;neil-the-nice-dev · 8 followers</sub></td>
 <td align="right"><b>379</b></td>
 <td align="right">377</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/Zeishy"><img src="https://avatars.githubusercontent.com/u/72006000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeishy"><b>Hoarau de Boisvilliers Cédric</b></a><br><sub>&#64;Zeishy · 0 followers</sub></td>
-<td align="right"><b>376</b></td>
-<td align="right">88</td>
-<td align="right">51</td>
-<td align="right">51</td>
-<td align="right">184</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -1064,7 +1064,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **266** | #11 |
 | 🥈 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **115** | #25 |
-| 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **51** | #20 |
+| 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **51** | #19 |
 | 4 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **41** | #1 |
 | 5 | [Yochann](https://github.com/YFPM) <sub>&#64;YFPM</sub> | **28** | #43 |
 | 6 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **20** | #2 |
@@ -1082,7 +1082,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **1,156** | #1 |
 | 🥈 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **390** | #2 |
-| 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **184** | #20 |
+| 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **184** | #19 |
 | 4 | [Lucien Rivière](https://github.com/Say-Goodbi) <sub>&#64;Say-Goodbi</sub> | **66** | #37 |
 | 5 | [Théo Futol](https://github.com/theo-futol) <sub>&#64;theo-futol</sub> | **39** | #63 |
 | 6 | [Arthur Girardin--Calbe](https://github.com/arthur-girardin-calbe) <sub>&#64;arthur-girardin-calbe</sub> | **37** | #28 |

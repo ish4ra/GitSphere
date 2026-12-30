@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
@@ -278,21 +278,21 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/lmieulet"><img src="https://avatars.githubusercontent.com/u/2767218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmieulet"><b>Léo Mieulet</b></a><br><sub>&#64;lmieulet · 39 followers</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">84</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/Thomas-Heniart"><img src="https://avatars.githubusercontent.com/u/10446295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thomas-Heniart"><b>Thomas Heniart</b></a><br><sub>&#64;Thomas-Heniart · 4 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">30</td>
 <td align="right">27</td>
 <td align="right">4</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/lmieulet"><img src="https://avatars.githubusercontent.com/u/2767218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmieulet"><b>Léo Mieulet</b></a><br><sub>&#64;lmieulet · 39 followers</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">68</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -315,8 +315,8 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Rayh23"><img src="https://avatars.githubusercontent.com/u/142452690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayh23"><b>Raynel</b></a><br><sub>&#64;Rayh23 · 1 followers</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">52</td>
+<td align="right"><b>62</b></td>
+<td align="right">51</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1009,7 +1009,7 @@
 | 🥇 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **196** | #4 |
 | 🥈 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **40** | #11 |
 | 🥉 | [Luke](https://github.com/intricate) <sub>&#64;intricate</sub> | **5** | #31 |
-| 4 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **4** | #29 |
+| 4 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **4** | #30 |
 | 5 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **3** | #7 |
 | 6 | [Lacro59](https://github.com/Lacro59) <sub>&#64;Lacro59</sub> | **1** | #2 |
 | 7 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **1** | #16 |

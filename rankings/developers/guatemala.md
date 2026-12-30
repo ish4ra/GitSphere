@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Daniel0110000"><img src="https://avatars.githubusercontent.com/u/108102267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daniel0110000"><b>Daniel Blas</b></a><br><sub>&#64;Daniel0110000</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">19</td>
 <td><sub>Guatemala</sub></td>
 </tr>
@@ -1684,7 +1684,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,995 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 1,994 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** round completed 29 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

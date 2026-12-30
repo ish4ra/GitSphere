@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/ignorant05"><img src="https://avatars.githubusercontent.com/u/166765742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ignorant05"><b>pebble</b></a><br><sub>&#64;ignorant05</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">31</td>
-<td><sub>Tunisia, Tunis</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/aychaall"><img src="https://avatars.githubusercontent.com/u/116449689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aychaall"><b>aicha allagui</b></a><br><sub>&#64;aychaall</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">21</td>
 <td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/ignorant05"><img src="https://avatars.githubusercontent.com/u/166765742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ignorant05"><b>pebble</b></a><br><sub>&#64;ignorant05</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">31</td>
+<td><sub>Tunisia, Tunis</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -640,16 +640,16 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/omarbenfathallah"><img src="https://avatars.githubusercontent.com/u/58521576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarbenfathallah"><b>Omar Ben Fathallah</b></a><br><sub>&#64;omarbenfathallah</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">22</td>
+<td><a href="https://github.com/doctorcode9"><img src="https://avatars.githubusercontent.com/u/56220506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doctorcode9"><b>Mouheb Boucherb</b></a><br><sub>&#64;doctorcode9</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">44</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/doctorcode9"><img src="https://avatars.githubusercontent.com/u/56220506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doctorcode9"><b>Mouheb Boucherb</b></a><br><sub>&#64;doctorcode9</sub></td>
+<td><a href="https://github.com/omarbenfathallah"><img src="https://avatars.githubusercontent.com/u/58521576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarbenfathallah"><b>Omar Ben Fathallah</b></a><br><sub>&#64;omarbenfathallah</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">44</td>
+<td align="right">22</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
@@ -967,15 +967,15 @@
 | 325 | [Ahmed Mayara](https://github.com/ahmedmayara) <sub>&#64;ahmedmayara</sub> | **48** | 13 | <sub>Tunisia</sub> |
 | 326 | [Adam Derbel](https://github.com/Adamderbel) <sub>&#64;Adamderbel</sub> | **48** | 11 | <sub>Tunisia</sub> |
 | 327 | [Thouraya&#95;Hmaoui](https://github.com/Thourayahm) <sub>&#64;Thourayahm</sub> | **48** | 5 | <sub>Tunisia</sub> |
-| 328 | [Mohamed Dhia Jemai](https://github.com/MohamedDhiaJemai) <sub>&#64;MohamedDhiaJemai</sub> | **47** | 74 | <sub>Ariana, Tunisia</sub> |
-| 329 | [Ahmed Hammami](https://github.com/AhmedHammami7) <sub>&#64;AhmedHammami7</sub> | **47** | 31 | <sub>Tunisia</sub> |
-| 330 | [Safa Hamdi](https://github.com/safa-hmd) <sub>&#64;safa-hmd</sub> | **47** | 23 | <sub>Tunis</sub> |
-| 331 | [Oussema Ben Hassena](https://github.com/oussemabenhassena5) <sub>&#64;oussemabenhassena5</sub> | **47** | 19 | <sub>Tunisia</sub> |
-| 332 | [Slim Skhab](https://github.com/slimskhab) <sub>&#64;slimskhab</sub> | **47** | 19 | <sub>Tunis</sub> |
-| 333 | [Nassreddine Elmorched](https://github.com/elmorcheddev) <sub>&#64;elmorcheddev</sub> | **47** | 16 | <sub>tunis</sub> |
-| 334 | [Jihen Skima](https://github.com/JihenSkima) <sub>&#64;JihenSkima</sub> | **47** | 15 | <sub>Monastir , Tunisia</sub> |
-| 335 | [Mohamed Nour](https://github.com/MohamedNourTN) <sub>&#64;MohamedNourTN</sub> | **47** | 10 | <sub>Tunisia</sub> |
-| 336 | [Adam ABICHOU](https://github.com/aabichou) <sub>&#64;aabichou</sub> | **46** | 96 | <sub>Tunisia</sub> |
+| 328 | [Adam ABICHOU](https://github.com/aabichou) <sub>&#64;aabichou</sub> | **47** | 96 | <sub>Tunisia</sub> |
+| 329 | [Mohamed Dhia Jemai](https://github.com/MohamedDhiaJemai) <sub>&#64;MohamedDhiaJemai</sub> | **47** | 74 | <sub>Ariana, Tunisia</sub> |
+| 330 | [Ahmed Hammami](https://github.com/AhmedHammami7) <sub>&#64;AhmedHammami7</sub> | **47** | 31 | <sub>Tunisia</sub> |
+| 331 | [Safa Hamdi](https://github.com/safa-hmd) <sub>&#64;safa-hmd</sub> | **47** | 23 | <sub>Tunis</sub> |
+| 332 | [Oussema Ben Hassena](https://github.com/oussemabenhassena5) <sub>&#64;oussemabenhassena5</sub> | **47** | 19 | <sub>Tunisia</sub> |
+| 333 | [Slim Skhab](https://github.com/slimskhab) <sub>&#64;slimskhab</sub> | **47** | 19 | <sub>Tunis</sub> |
+| 334 | [Nassreddine Elmorched](https://github.com/elmorcheddev) <sub>&#64;elmorcheddev</sub> | **47** | 16 | <sub>tunis</sub> |
+| 335 | [Jihen Skima](https://github.com/JihenSkima) <sub>&#64;JihenSkima</sub> | **47** | 15 | <sub>Monastir , Tunisia</sub> |
+| 336 | [Mohamed Nour](https://github.com/MohamedNourTN) <sub>&#64;MohamedNourTN</sub> | **47** | 10 | <sub>Tunisia</sub> |
 | 337 | [Ayoub Abidi](https://github.com/ayoub3bidi) <sub>&#64;ayoub3bidi</sub> | **46** | 70 | <sub>Tunisia</sub> |
 | 338 | [Mohamed Amin Naimi](https://github.com/Amin-Naimi) <sub>&#64;Amin-Naimi</sub> | **46** | 62 | <sub>Tunisia</sub> |
 | 339 | [Wael Ltifi](https://github.com/Wael-Ltifi) <sub>&#64;Wael-Ltifi</sub> | **46** | 37 | <sub>Tunis, Tunisia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

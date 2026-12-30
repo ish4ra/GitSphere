@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
 
 </div>
 
@@ -417,21 +417,21 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/CrystalsFalling"><img src="https://avatars.githubusercontent.com/u/210673694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrystalsFalling"><b>⋆. 𐙚 ˚𝓓𝓲𝓶𝓸𝓻𝓲𝓶ꭿ⁀➴𝓲𝓼𝓼𝔂 ₊ ⊹ּ ֶָ֢.𖹭𓍲﹋﹋ֶָ֢⊹𐙚 ꒱</b></a><br><sub>&#64;CrystalsFalling</sub></td>
-<td align="right"><b>162</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">0</td>
 <td><sub>☆ . safe serv 1 ..~ ch area ..~ sometimesss isl…</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/phayes"><img src="https://avatars.githubusercontent.com/u/207037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phayes"><b>Patrick Hayes</b></a><br><sub>&#64;phayes</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">174</td>
 <td><sub>Vancouver Island</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/encryptedforest"><img src="https://avatars.githubusercontent.com/u/252250762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encryptedforest"><b>☆&#42;: Crypt .</b></a><br><sub>&#64;encryptedforest</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">0</td>
 <td><sub>🍥 - most likely offtab &#64; pt ; docks, hermit hi…</sub></td>
 </tr>
@@ -451,24 +451,24 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/cruel-angelsthesis"><img src="https://avatars.githubusercontent.com/u/173479631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cruel-angelsthesis"><b>.𖥔 ݁ ˖ Shagua .</b></a><br><sub>&#64;cruel-angelsthesis</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">0</td>
+<td><sub>🎴. Nuke the Whales , The docks / P! area / Par…</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/schmmd"><img src="https://avatars.githubusercontent.com/u/954798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schmmd"><b>Michael Schmitz</b></a><br><sub>&#64;schmmd</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">65</td>
 <td><sub>Whidbey Island, WA</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Mr-Bossman"><img src="https://avatars.githubusercontent.com/u/53130380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-Bossman"><b>Jesse Taube</b></a><br><sub>&#64;Mr-Bossman</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">119</td>
 <td><sub>null island</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/cruel-angelsthesis"><img src="https://avatars.githubusercontent.com/u/173479631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cruel-angelsthesis"><b>.𖥔 ݁ ˖ Shagua .</b></a><br><sub>&#64;cruel-angelsthesis</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">0</td>
-<td><sub>🎴. Nuke the Whales , The docks / P! area / Par…</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -940,11 +940,11 @@
 | 298 | [vvzvlad](https://github.com/vvzvlad) <sub>&#64;vvzvlad</sub> | **32** | 140 | <sub>Iceland</sub> |
 | 299 | [Egill Anton Hlöðversson](https://github.com/egillanton) <sub>&#64;egillanton</sub> | **32** | 51 | <sub>Reykjavik, Iceland</sub> |
 | 300 | [Kormákur](https://github.com/korri123) <sub>&#64;korri123</sub> | **32** | 34 | <sub>Iceland</sub> |
-| 301 | [David](https://github.com/davidhs) <sub>&#64;davidhs</sub> | **32** | 28 | <sub>Reykjavík</sub> |
-| 302 | [Nishitha Jayawardana](https://github.com/Nishitha-Jay) <sub>&#64;Nishitha-Jay</sub> | **32** | 9 | <sub>Lost island</sub> |
-| 303 | [Sveinbjörn Guðjohnsen](https://github.com/sveinbjorng) <sub>&#64;sveinbjorng</sub> | **32** | 5 | <sub>Reykjavík</sub> |
-| 304 | [Steven Foncken](https://github.com/stevenfoncken) <sub>&#64;stevenfoncken</sub> | **32** | 4 | <sub>Cookie-Banner Island</sub> |
-| 305 | [Juan Reyero](https://github.com/juanre) <sub>&#64;juanre</sub> | **32** | 0 | <sub>Akureyri</sub> |
+| 301 | [Juan Reyero](https://github.com/juanre) <sub>&#64;juanre</sub> | **32** | 29 | <sub>Akureyri</sub> |
+| 302 | [David](https://github.com/davidhs) <sub>&#64;davidhs</sub> | **32** | 28 | <sub>Reykjavík</sub> |
+| 303 | [Nishitha Jayawardana](https://github.com/Nishitha-Jay) <sub>&#64;Nishitha-Jay</sub> | **32** | 9 | <sub>Lost island</sub> |
+| 304 | [Sveinbjörn Guðjohnsen](https://github.com/sveinbjorng) <sub>&#64;sveinbjorng</sub> | **32** | 5 | <sub>Reykjavík</sub> |
+| 305 | [Steven Foncken](https://github.com/stevenfoncken) <sub>&#64;stevenfoncken</sub> | **32** | 4 | <sub>Cookie-Banner Island</sub> |
 | 306 | [Vision](https://github.com/yybawang) <sub>&#64;yybawang</sub> | **32** | 0 | <sub>冰岛</sub> |
 | 307 | [Jón Levy](https://github.com/busla) <sub>&#64;busla</sub> | **31** | 119 | <sub>Iceland</sub> |
 | 308 | [Magnús Smári Smárason](https://github.com/Magnussmari) <sub>&#64;Magnussmari</sub> | **31** | 79 | <sub>Akureyri, Iceland</sub> |
@@ -1672,8 +1672,8 @@
 | Vancouver Island | 18 | ▉ | #33 <a href="https://github.com/AdamWhitcroft">&#64;AdamWhitcroft</a> |
 | Island | 11 | ▌ | #49 <a href="https://github.com/omg-xtao">&#64;omg-xtao</a> |
 | Dynamic Island | 10 | ▌ | #4 <a href="https://github.com/mecid">&#64;mecid</a> |
-| Akureyri | 8 | ▍ | #305 <a href="https://github.com/juanre">&#64;juanre</a> |
-| Whidbey Island | 7 | ▍ | #62 <a href="https://github.com/schmmd">&#64;schmmd</a> |
+| Akureyri | 8 | ▍ | #301 <a href="https://github.com/juanre">&#64;juanre</a> |
+| Whidbey Island | 7 | ▍ | #63 <a href="https://github.com/schmmd">&#64;schmmd</a> |
 | docks | 6 | ▎ | #6 <a href="https://github.com/eggchann">&#64;eggchann</a> |
 | Turtle Island | 6 | ▎ | #215 <a href="https://github.com/joshseyda">&#64;joshseyda</a> |
 | Canary Island | 6 | ▎ | #242 <a href="https://github.com/RubenZagon">&#64;RubenZagon</a> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,253 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 83 of 107 in round 1.
+- Organizations are excluded. 2,277 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 86 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

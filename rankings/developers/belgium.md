@@ -902,12 +902,12 @@
 | 260 | [Ali Bougarne](https://github.com/alibougarne) <sub>&#64;alibougarne</sub> | **163** | 27 | <sub>Belgium</sub> |
 | 261 | [Stéphane Moureau](https://github.com/TraderStf) <sub>&#64;TraderStf</sub> | **163** | 4 | <sub>Belgium</sub> |
 | 262 | [Michiel Derhaeg](https://github.com/MichielDerhaeg) <sub>&#64;MichielDerhaeg</sub> | **162** | 33 | <sub>Belgium</sub> |
-| 263 | [Elias Meire](https://github.com/elsmr) <sub>&#64;elsmr</sub> | **160** | 99 | <sub>Ghent, Belgium</sub> |
+| 263 | [Elias Meire](https://github.com/elsmr) <sub>&#64;elsmr</sub> | **160** | 100 | <sub>Ghent, Belgium</sub> |
 | 264 | [Luc Tielen](https://github.com/luc-tielen) <sub>&#64;luc-tielen</sub> | **159** | 119 | <sub>Belgium</sub> |
 | 265 | [Glenn Versweyveld](https://github.com/Depechie) <sub>&#64;Depechie</sub> | **158** | 126 | <sub>Duffel, Belgium</sub> |
 | 266 | [Sebastiaan Luca](https://github.com/sebastiaanluca) <sub>&#64;sebastiaanluca</sub> | **158** | 48 | <sub>Antwerp, Belgium</sub> |
-| 267 | [Pierre Colart](https://github.com/scadra) <sub>&#64;scadra</sub> | **158** | 42 | <sub>Belgium/Luxembourg</sub> |
-| 268 | [Liqian Ma](https://github.com/charliememory) <sub>&#64;charliememory</sub> | **158** | 36 | <sub>Belgium</sub> |
+| 267 | [Liqian Ma](https://github.com/charliememory) <sub>&#64;charliememory</sub> | **158** | 36 | <sub>Belgium</sub> |
+| 268 | [Pierre Colart](https://github.com/scadra) <sub>&#64;scadra</sub> | **157** | 42 | <sub>Belgium/Luxembourg</sub> |
 | 269 | [Benjamin Henrion](https://github.com/zoobab) <sub>&#64;zoobab</sub> | **156** | 364 | <sub>Brussels, Belgium</sub> |
 | 270 | [ibalbaert](https://github.com/Ivo-Balbaert) <sub>&#64;Ivo-Balbaert</sub> | **156** | 89 | <sub>Belgium - Antwerp</sub> |
 | 271 | [Jan Potoms](https://github.com/Janpot) <sub>&#64;Janpot</sub> | **155** | 197 | <sub>Belgium</sub> |
@@ -1264,7 +1264,7 @@
 | 614 | [Álvaro A. Gutiérrez-Vargas](https://github.com/alvarogutyerrez) <sub>&#64;alvarogutyerrez</sub> | **74** | 27 | <sub>Belgium</sub> |
 | 615 | [Cédric De Craim](https://github.com/cedec1985) <sub>&#64;cedec1985</sub> | **74** | 12 | <sub>Belgium</sub> |
 | 616 | [Jonathan McHugh](https://github.com/indieterminacy) <sub>&#64;indieterminacy</sub> | **73** | 145 | <sub>Brussels, Belgium</sub> |
-| 617 | [Innocent Akilimali Cizungu](https://github.com/Innocent-Akim) <sub>&#64;Innocent-Akim</sub> | **73** | 132 | <sub>Liège, Belgium</sub> |
+| 617 | [Innocent Akilimali Cizungu](https://github.com/Innocent-Akim) <sub>&#64;Innocent-Akim</sub> | **73** | 135 | <sub>Liège, Belgium</sub> |
 | 618 | [Tim Schraepen](https://github.com/Sch3lp) <sub>&#64;Sch3lp</sub> | **73** | 108 | <sub>Bierbeek, Belgium</sub> |
 | 619 | [doniaskima](https://github.com/doniaskima) <sub>&#64;doniaskima</sub> | **73** | 99 | <sub>Belgium</sub> |
 | 620 | [Vincent Claes](https://github.com/vincentclaes) <sub>&#64;vincentclaes</sub> | **73** | 94 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

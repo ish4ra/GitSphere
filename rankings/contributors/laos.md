@@ -986,25 +986,25 @@
 | 150 | [Dr. Lonewolf](https://github.com/Manophab-L) <sub>&#64;Manophab-L</sub> | **9** | 7 | 0 | 0 | 0 |
 | 151 | [LMV](https://github.com/lmvnaturalherbs-creator) <sub>&#64;lmvnaturalherbs-creator</sub> | **9** | 7 | 0 | 0 | 0 |
 | 152 | [mef&#95;llq](https://github.com/ttlynotamef) <sub>&#64;ttlynotamef</sub> | **9** | 7 | 0 | 0 | 0 |
-| 153 | [Olay Thor](https://github.com/olethor14-rgb) <sub>&#64;olethor14-rgb</sub> | **9** | 2 | 1 | 0 | 3 |
-| 154 | [Maxdevlao](https://github.com/Maxdevlao) <sub>&#64;Maxdevlao</sub> | **9** | 1 | 0 | 0 | 0 |
-| 155 | [Chang oudomsing](https://github.com/oudomou4-collab) <sub>&#64;oudomou4-collab</sub> | **9** | 0 | 3 | 0 | 0 |
-| 156 | [AT](https://github.com/a-digital-gh) <sub>&#64;a-digital-gh</sub> | **8** | 7 | 0 | 0 | 0 |
-| 157 | [Phoutthalak Phansalithong](https://github.com/Phoutthalak) <sub>&#64;Phoutthalak</sub> | **8** | 7 | 0 | 0 | 0 |
-| 158 | [Souksavanh](https://github.com/sksouk) <sub>&#64;sksouk</sub> | **8** | 7 | 0 | 0 | 0 |
-| 159 | [Aaqib Javed](https://github.com/aaqibjb) <sub>&#64;aaqibjb</sub> | **8** | 4 | 0 | 0 | 0 |
-| 160 | [Outhai SAIOUDOM](https://github.com/os555) <sub>&#64;os555</sub> | **8** | 2 | 2 | 0 | 0 |
-| 161 | [clover576](https://github.com/clover576) <sub>&#64;clover576</sub> | **8** | 1 | 0 | 0 | 0 |
-| 162 | [Thung Zai](https://github.com/khamm35761-dotcom) <sub>&#64;khamm35761-dotcom</sub> | **8** | 0 | 0 | 1 | 5 |
-| 163 | [Jafongvue](https://github.com/jafongvue) <sub>&#64;jafongvue</sub> | **7** | 5 | 0 | 0 | 0 |
-| 164 | [Somph](https://github.com/SomphM) <sub>&#64;SomphM</sub> | **7** | 5 | 0 | 0 | 0 |
-| 165 | [KingPizzaeria](https://github.com/KingPizzaeria) <sub>&#64;KingPizzaeria</sub> | **7** | 4 | 0 | 0 | 0 |
-| 166 | [Mr Vongkeo KSV](https://github.com/vongkeo) <sub>&#64;vongkeo</sub> | **6** | 5 | 0 | 0 | 0 |
-| 167 | [Khamlar chanthavong](https://github.com/khamlar123) <sub>&#64;khamlar123</sub> | **6** | 5 | 0 | 0 | 0 |
-| 168 | [anoudeth](https://github.com/anoudeth) <sub>&#64;anoudeth</sub> | **6** | 3 | 0 | 0 | 0 |
-| 169 | [Clary](https://github.com/clary369) <sub>&#64;clary369</sub> | **6** | 3 | 0 | 0 | 0 |
-| 170 | [Bee Kue](https://github.com/Beekue999) <sub>&#64;Beekue999</sub> | **6** | 2 | 0 | 0 | 0 |
-| 171 | [DAVID](https://github.com/xuemoua-dev) <sub>&#64;xuemoua-dev</sub> | **6** | 0 | 0 | 0 | 0 |
+| 153 | [DAVID](https://github.com/xuemoua-dev) <sub>&#64;xuemoua-dev</sub> | **9** | 2 | 0 | 0 | 0 |
+| 154 | [Olay Thor](https://github.com/olethor14-rgb) <sub>&#64;olethor14-rgb</sub> | **9** | 2 | 1 | 0 | 3 |
+| 155 | [Maxdevlao](https://github.com/Maxdevlao) <sub>&#64;Maxdevlao</sub> | **9** | 1 | 0 | 0 | 0 |
+| 156 | [Chang oudomsing](https://github.com/oudomou4-collab) <sub>&#64;oudomou4-collab</sub> | **9** | 0 | 3 | 0 | 0 |
+| 157 | [AT](https://github.com/a-digital-gh) <sub>&#64;a-digital-gh</sub> | **8** | 7 | 0 | 0 | 0 |
+| 158 | [Phoutthalak Phansalithong](https://github.com/Phoutthalak) <sub>&#64;Phoutthalak</sub> | **8** | 7 | 0 | 0 | 0 |
+| 159 | [Souksavanh](https://github.com/sksouk) <sub>&#64;sksouk</sub> | **8** | 7 | 0 | 0 | 0 |
+| 160 | [Aaqib Javed](https://github.com/aaqibjb) <sub>&#64;aaqibjb</sub> | **8** | 4 | 0 | 0 | 0 |
+| 161 | [Outhai SAIOUDOM](https://github.com/os555) <sub>&#64;os555</sub> | **8** | 2 | 2 | 0 | 0 |
+| 162 | [clover576](https://github.com/clover576) <sub>&#64;clover576</sub> | **8** | 1 | 0 | 0 | 0 |
+| 163 | [Thung Zai](https://github.com/khamm35761-dotcom) <sub>&#64;khamm35761-dotcom</sub> | **8** | 0 | 0 | 1 | 5 |
+| 164 | [Jafongvue](https://github.com/jafongvue) <sub>&#64;jafongvue</sub> | **7** | 5 | 0 | 0 | 0 |
+| 165 | [Somph](https://github.com/SomphM) <sub>&#64;SomphM</sub> | **7** | 5 | 0 | 0 | 0 |
+| 166 | [KingPizzaeria](https://github.com/KingPizzaeria) <sub>&#64;KingPizzaeria</sub> | **7** | 4 | 0 | 0 | 0 |
+| 167 | [Mr Vongkeo KSV](https://github.com/vongkeo) <sub>&#64;vongkeo</sub> | **6** | 5 | 0 | 0 | 0 |
+| 168 | [Khamlar chanthavong](https://github.com/khamlar123) <sub>&#64;khamlar123</sub> | **6** | 5 | 0 | 0 | 0 |
+| 169 | [anoudeth](https://github.com/anoudeth) <sub>&#64;anoudeth</sub> | **6** | 3 | 0 | 0 | 0 |
+| 170 | [Clary](https://github.com/clary369) <sub>&#64;clary369</sub> | **6** | 3 | 0 | 0 | 0 |
+| 171 | [Bee Kue](https://github.com/Beekue999) <sub>&#64;Beekue999</sub> | **6** | 2 | 0 | 0 | 0 |
 | 172 | [PitiDev](https://github.com/PitiDev) <sub>&#64;PitiDev</sub> | **5** | 4 | 0 | 0 | 0 |
 | 173 | [Souphan Xailaoly](https://github.com/Souphan1) <sub>&#64;Souphan1</sub> | **5** | 4 | 0 | 0 | 0 |
 | 174 | [Tikk Wiki](https://github.com/i0712326) <sub>&#64;i0712326</sub> | **5** | 4 | 0 | 0 | 0 |
@@ -1159,7 +1159,7 @@
 | 7 | [Tee](https://github.com/theech) <sub>&#64;theech</sub> | **1** | #106 |
 | 8 | [BounkhongDev](https://github.com/BounkhongDev) <sub>&#64;BounkhongDev</sub> | **1** | #115 |
 | 9 | [PHENG](https://github.com/rampheng27-byte) <sub>&#64;rampheng27-byte</sub> | **1** | #146 |
-| 10 | [Thung Zai](https://github.com/khamm35761-dotcom) <sub>&#64;khamm35761-dotcom</sub> | **1** | #162 |
+| 10 | [Thung Zai](https://github.com/khamm35761-dotcom) <sub>&#64;khamm35761-dotcom</sub> | **1** | #163 |
 
 </details>
 
@@ -1176,7 +1176,7 @@
 | 6 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **10** | #101 |
 | 7 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **8** | #10 |
 | 8 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **5** | #3 |
-| 9 | [Thung Zai](https://github.com/khamm35761-dotcom) <sub>&#64;khamm35761-dotcom</sub> | **5** | #162 |
+| 9 | [Thung Zai](https://github.com/khamm35761-dotcom) <sub>&#64;khamm35761-dotcom</sub> | **5** | #163 |
 | 10 | [BarlusCuda](https://github.com/barluscuda) <sub>&#64;barluscuda</sub> | **3** | #15 |
 
 </details>

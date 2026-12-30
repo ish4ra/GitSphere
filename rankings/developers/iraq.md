@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;45k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;45k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
 
 </div>
 
@@ -206,29 +206,29 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/Lu3ky13"><img src="https://avatars.githubusercontent.com/u/60549548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lu3ky13"><b>Lu3ky13</b></a><br><sub>&#64;Lu3ky13</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">25</td>
+<td><sub>iraq</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/JADE3E"><img src="https://avatars.githubusercontent.com/u/264783980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JADE3E"><b>&#42;:･ﾟ✧&#42;:･ﾟ JADE! &#42;:･ﾟ✧&#42;:･ﾟ</b></a><br><sub>&#64;JADE3E</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">3</td>
 <td><sub>Can be found close by spawn, JJK, Gachikuta, KN…</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/kurdi-dev"><img src="https://avatars.githubusercontent.com/u/74567273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurdi-dev"><b>Walid R. Rashed</b></a><br><sub>&#64;kurdi-dev</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">37</td>
 <td><sub>As Sulaymaniyah, Kurdistan Region, Iraq</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><a href="https://github.com/Lu3ky13"><img src="https://avatars.githubusercontent.com/u/60549548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lu3ky13"><b>Lu3ky13</b></a><br><sub>&#64;Lu3ky13</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">25</td>
-<td><sub>iraq</sub></td>
-</tr>
-<tr>
 <td align="right">30</td>
 <td><a href="https://github.com/RoaaK95"><img src="https://avatars.githubusercontent.com/u/101067760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoaaK95"><b>Roaa Khaldoon</b></a><br><sub>&#64;RoaaK95</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>154</b></td>
 <td align="right">34</td>
 <td><sub>Baghdad, Iraq</sub></td>
 </tr>
@@ -819,17 +819,17 @@
 | 185 | [Daban](https://github.com/DabanSadiq) <sub>&#64;DabanSadiq</sub> | **40** | 2 | <sub>Erbil, Iraq</sub> |
 | 186 | [Elyas](https://github.com/ElyasSalar) <sub>&#64;ElyasSalar</sub> | **39** | 92 | <sub>Sulaymanyah, Iraq</sub> |
 | 187 | [Barzi-Yassin](https://github.com/Barzi-Yassin) <sub>&#64;Barzi-Yassin</sub> | **39** | 89 | <sub>Iraq, Sulaimaniyah</sub> |
-| 188 | [Mo&#39;athal S. Kachi](https://github.com/Moathal) <sub>&#64;Moathal</sub> | **39** | 69 | <sub>Iraq</sub> |
-| 189 | [Hussam Aldean](https://github.com/hussamaldean) <sub>&#64;hussamaldean</sub> | **39** | 43 | <sub>Baghdad - Iraq</sub> |
-| 190 | [Shko Maghdid Ebrahim](https://github.com/OneAboveAll1964) <sub>&#64;OneAboveAll1964</sub> | **39** | 40 | <sub>Erbil, Iraq</sub> |
-| 191 | [Ameer Dheyaa](https://github.com/ameerdhi7) <sub>&#64;ameerdhi7</sub> | **39** | 37 | <sub>Baghdad</sub> |
-| 192 | [Homer](https://github.com/nemobgs) <sub>&#64;nemobgs</sub> | **39** | 21 | <sub>Iraq</sub> |
-| 193 | [RaF](https://github.com/raf-4) <sub>&#64;raf-4</sub> | **39** | 12 | <sub>iraq</sub> |
-| 194 | [Safin Saber Nori](https://github.com/Safin-dev) <sub>&#64;Safin-dev</sub> | **39** | 7 | <sub>Iraq,Duhok</sub> |
-| 195 | [Akar](https://github.com/akarm13) <sub>&#64;akarm13</sub> | **39** | 5 | <sub>Erbil, Iraq</sub> |
-| 196 | [Mohamad Oday](https://github.com/MohamadOday) <sub>&#64;MohamadOday</sub> | **39** | 5 | <sub>Iraq/Diyala</sub> |
-| 197 | [Ali farhad](https://github.com/1-Ali-1) <sub>&#64;1-Ali-1</sub> | **39** | 3 | <sub>Iraq/erbil</sub> |
-| 198 | [Ayham Al Ali](https://github.com/AyhamAl-Ali) <sub>&#64;AyhamAl-Ali</sub> | **38** | 86 | <sub>IRAQ</sub> |
+| 188 | [Hussam Aldean](https://github.com/hussamaldean) <sub>&#64;hussamaldean</sub> | **39** | 43 | <sub>Baghdad - Iraq</sub> |
+| 189 | [Shko Maghdid Ebrahim](https://github.com/OneAboveAll1964) <sub>&#64;OneAboveAll1964</sub> | **39** | 40 | <sub>Erbil, Iraq</sub> |
+| 190 | [Ameer Dheyaa](https://github.com/ameerdhi7) <sub>&#64;ameerdhi7</sub> | **39** | 37 | <sub>Baghdad</sub> |
+| 191 | [Homer](https://github.com/nemobgs) <sub>&#64;nemobgs</sub> | **39** | 21 | <sub>Iraq</sub> |
+| 192 | [RaF](https://github.com/raf-4) <sub>&#64;raf-4</sub> | **39** | 12 | <sub>iraq</sub> |
+| 193 | [Safin Saber Nori](https://github.com/Safin-dev) <sub>&#64;Safin-dev</sub> | **39** | 7 | <sub>Iraq,Duhok</sub> |
+| 194 | [Akar](https://github.com/akarm13) <sub>&#64;akarm13</sub> | **39** | 5 | <sub>Erbil, Iraq</sub> |
+| 195 | [Mohamad Oday](https://github.com/MohamadOday) <sub>&#64;MohamadOday</sub> | **39** | 5 | <sub>Iraq/Diyala</sub> |
+| 196 | [Ali farhad](https://github.com/1-Ali-1) <sub>&#64;1-Ali-1</sub> | **39** | 3 | <sub>Iraq/erbil</sub> |
+| 197 | [Ayham Al Ali](https://github.com/AyhamAl-Ali) <sub>&#64;AyhamAl-Ali</sub> | **38** | 86 | <sub>IRAQ</sub> |
+| 198 | [Mo&#39;athal S. Kachi](https://github.com/Moathal) <sub>&#64;Moathal</sub> | **38** | 69 | <sub>Iraq</sub> |
 | 199 | [Mustafa Eltoum](https://github.com/Xlizer1) <sub>&#64;Xlizer1</sub> | **38** | 49 | <sub>Iraq-Baghdad</sub> |
 | 200 | [Ayoob Mohammed](https://github.com/AyoobMH) <sub>&#64;AyoobMH</sub> | **38** | 45 | <sub>Baghdad, Iraq</sub> |
 | 201 | [Rawa Hamid](https://github.com/rawahamid) <sub>&#64;rawahamid</sub> | **38** | 41 | <sub>Erbil, KRI, Iraq</sub> |
@@ -1680,7 +1680,7 @@
 | Najaf | 5 | ▎ | #86 <a href="https://github.com/1saifj">&#64;1saifj</a> |
 | Basra | 5 | ▎ | #104 <a href="https://github.com/ZainabAlnajjar">&#64;ZainabAlnajjar</a> |
 | Erbil - Iraq | 5 | ▎ | #147 <a href="https://github.com/akar995">&#64;akar995</a> |
-| Baghdad - Iraq | 5 | ▎ | #189 <a href="https://github.com/hussamaldean">&#64;hussamaldean</a> |
+| Baghdad - Iraq | 5 | ▎ | #188 <a href="https://github.com/hussamaldean">&#64;hussamaldean</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,412 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 48 of 149 in round 2.
+- Organizations are excluded. 2,409 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 51 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

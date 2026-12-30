@@ -1056,8 +1056,8 @@
 | 414 | [Mahmoud](https://github.com/Valk7am) <sub>&#64;Valk7am</sub> | **4** | 11 | <sub>Qatar, Doha</sub> |
 | 415 | [Youssef Aly](https://github.com/Youssef-Alyy) <sub>&#64;Youssef-Alyy</sub> | **4** | 11 | <sub>Qatar, Doha</sub> |
 | 416 | [Amr Deyab](https://github.com/amrsaiddeyab) <sub>&#64;amrsaiddeyab</sub> | **4** | 10 | <sub>Doha, Qatar</sub> |
-| 417 | [Mostafa Mabrok](https://github.com/Mostafamabrok) <sub>&#64;Mostafamabrok</sub> | **4** | 10 | <sub>Doha, Qatar</sub> |
-| 418 | [hussam shannan](https://github.com/hussamshannan) <sub>&#64;hussamshannan</sub> | **4** | 9 | <sub>Doha,Qatar</sub> |
+| 417 | [hussam shannan](https://github.com/hussamshannan) <sub>&#64;hussamshannan</sub> | **4** | 10 | <sub>Doha,Qatar</sub> |
+| 418 | [Mostafa Mabrok](https://github.com/Mostafamabrok) <sub>&#64;Mostafamabrok</sub> | **4** | 10 | <sub>Doha, Qatar</sub> |
 | 419 | [Sanaullah Amanullah](https://github.com/SanaullahAmanullah) <sub>&#64;SanaullahAmanullah</sub> | **4** | 9 | <sub>Doha, Qatar</sub> |
 | 420 | [SnowyCrest](https://github.com/SnowyCrest) <sub>&#64;SnowyCrest</sub> | **4** | 9 | <sub>Doha, Qatar</sub> |
 | 421 | [vocale.](https://github.com/VocaleDesigns) <sub>&#64;VocaleDesigns</sub> | **4** | 9 | <sub>Qatar</sub> |

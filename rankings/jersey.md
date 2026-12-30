@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/frankieramirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frankieramirez/comicarr"><b>frankieramirez/comicarr</b></a><br><sub>Automated comic book and manga downloader and library manager with a modern React UI</sub></td>
-<td align="right"><b>52</b></td>
+<td align="right"><b>53</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Java | 15 | ████████ | 3.2k | #1 <a href="https://github.com/structurizr/java">structurizr/java</a> |
 | JavaScript | 15 | ████████ | 1.4k | #2 <a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> |
-| Python | 12 | ██████▍ | 372 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
+| Python | 12 | ██████▍ | 373 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
 | PHP | 10 | █████▍ | 93 | #39 <a href="https://github.com/PhilETaylor/Joomla3.10.999">PhilETaylor/Joomla3.10.999</a> |
 | TypeScript | 8 | ████▎ | 217 | #11 <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot">TafadzwaD/artistaa-whatsapp-chatbot</a> |
 | No language detected | 8 | ████▎ | 141 | #19 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |

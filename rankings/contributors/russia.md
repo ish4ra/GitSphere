@@ -938,7 +938,7 @@
 | 102 | [Vitaliy Novichkov](https://github.com/Wohlstand) <sub>&#64;Wohlstand</sub> | **1,262** | 1,121 | 24 | 35 | 56 |
 | 103 | [maruki00](https://github.com/maruki00) <sub>&#64;maruki00</sub> | **1,260** | 1,253 | 5 | 0 | 0 |
 | 104 | [Wladimir Donskoj](https://github.com/j0schihatake) <sub>&#64;j0schihatake</sub> | **1,254** | 1,227 | 8 | 0 | 0 |
-| 105 | [Leskin Maksim](https://github.com/Quper24) <sub>&#64;Quper24</sub> | **1,224** | 1,214 | 4 | 0 | 0 |
+| 105 | [Leskin Maksim](https://github.com/Quper24) <sub>&#64;Quper24</sub> | **1,246** | 1,236 | 4 | 0 | 0 |
 | 106 | [IgorTimofeev](https://github.com/IgorTimofeev) <sub>&#64;IgorTimofeev</sub> | **1,223** | 1,194 | 7 | 0 | 0 |
 | 107 | [Sergey Kluchkovsky](https://github.com/kaineer) <sub>&#64;kaineer</sub> | **1,218** | 1,177 | 21 | 0 | 1 |
 | 108 | [iakov](https://github.com/iakov) <sub>&#64;iakov</sub> | **1,196** | 560 | 424 | 174 | 21 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,364 of 2,497 discovered developers (1,133 awaiting measurement).
+- **Measured:** 1,364 of 2,492 discovered developers (1,128 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 200 in round 1.

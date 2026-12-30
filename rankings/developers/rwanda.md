@@ -821,14 +821,14 @@
 | 187 | [Jaja Benit](https://github.com/Jajabenit250) <sub>&#64;Jajabenit250</sub> | **56** | 92 | <sub>Kigali Rwanda</sub> |
 | 188 | [Marie Grâce Bahati](https://github.com/mariegrace31) <sub>&#64;mariegrace31</sub> | **56** | 61 | <sub>Kigali</sub> |
 | 189 | [Nishimwe Prince](https://github.com/nishimweprince) <sub>&#64;nishimweprince</sub> | **56** | 50 | <sub>Kigali, Rwanda</sub> |
-| 190 | [Mohamed Hassan](https://github.com/m074554n) <sub>&#64;m074554n</sub> | **56** | 26 | <sub>Kigali, Rwanda</sub> |
-| 191 | [Samuel Wanza](https://github.com/Samuelwanza) <sub>&#64;Samuelwanza</sub> | **55** | 97 | <sub>Rwanda</sub> |
-| 192 | [Gad Iradufasha](https://github.com/Gadrawingz) <sub>&#64;Gadrawingz</sub> | **54** | 239 | <sub>Rwanda, East Side</sub> |
-| 193 | [D Regis](https://github.com/cielo-b) <sub>&#64;cielo-b</sub> | **54** | 171 | <sub>Kigali - Rwanda</sub> |
-| 194 | [Cynthia Iradukunda](https://github.com/ciradu2204) <sub>&#64;ciradu2204</sub> | **54** | 109 | <sub>Rwanda</sub> |
-| 195 | [Samuel Nishimwe](https://github.com/ceelogre) <sub>&#64;ceelogre</sub> | **54** | 85 | <sub>Rwanda</sub> |
-| 196 | [Benjamin](https://github.com/Aurumdev952) <sub>&#64;Aurumdev952</sub> | **54** | 64 | <sub>Rwanda</sub> |
-| 197 | [Gloire Mutaliko (Salva)](https://github.com/GloireMutaliko21) <sub>&#64;GloireMutaliko21</sub> | **54** | 46 | <sub>Kigali, Rwanda</sub> |
+| 190 | [Gloire Mutaliko (Salva)](https://github.com/GloireMutaliko21) <sub>&#64;GloireMutaliko21</sub> | **56** | 46 | <sub>Kigali, Rwanda</sub> |
+| 191 | [Mohamed Hassan](https://github.com/m074554n) <sub>&#64;m074554n</sub> | **56** | 26 | <sub>Kigali, Rwanda</sub> |
+| 192 | [Samuel Wanza](https://github.com/Samuelwanza) <sub>&#64;Samuelwanza</sub> | **55** | 97 | <sub>Rwanda</sub> |
+| 193 | [Gad Iradufasha](https://github.com/Gadrawingz) <sub>&#64;Gadrawingz</sub> | **54** | 239 | <sub>Rwanda, East Side</sub> |
+| 194 | [D Regis](https://github.com/cielo-b) <sub>&#64;cielo-b</sub> | **54** | 171 | <sub>Kigali - Rwanda</sub> |
+| 195 | [Cynthia Iradukunda](https://github.com/ciradu2204) <sub>&#64;ciradu2204</sub> | **54** | 109 | <sub>Rwanda</sub> |
+| 196 | [Samuel Nishimwe](https://github.com/ceelogre) <sub>&#64;ceelogre</sub> | **54** | 85 | <sub>Rwanda</sub> |
+| 197 | [Benjamin](https://github.com/Aurumdev952) <sub>&#64;Aurumdev952</sub> | **54** | 64 | <sub>Rwanda</sub> |
 | 198 | [KIBONGO Simon Peter](https://github.com/kibongos40) <sub>&#64;kibongos40</sub> | **54** | 25 | <sub>Kigali, Rwanda</sub> |
 | 199 | [Yakin-dev](https://github.com/Yakin-dev) <sub>&#64;Yakin-dev</sub> | **54** | 3 | <sub>Kigali-Masoro</sub> |
 | 200 | [Donat Uwamahoro](https://github.com/uwadonat) <sub>&#64;uwadonat</sub> | **53** | 61 | <sub>Rwanda, Kigali</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,329 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,328 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

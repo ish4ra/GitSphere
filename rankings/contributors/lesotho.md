@@ -936,10 +936,10 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Tumisang khabisi](https://github.com/Tumisangkhabisi) <sub>&#64;Tumisangkhabisi</sub> | **16** | 13 | 0 | 0 | 0 |
 | 102 | [Thabo](https://github.com/thaborethabile-prog) <sub>&#64;thaborethabile-prog</sub> | **16** | 13 | 0 | 0 | 0 |
-| 103 | [Katleho Lefuma](https://github.com/katleholefuma) <sub>&#64;katleholefuma</sub> | **16** | 5 | 6 | 0 | 0 |
-| 104 | [Hlompho](https://github.com/AtomLaw) <sub>&#64;AtomLaw</sub> | **16** | 0 | 7 | 1 | 0 |
-| 105 | [Magadlela Thato](https://github.com/Magadlela) <sub>&#64;Magadlela</sub> | **15** | 11 | 0 | 0 | 0 |
-| 106 | [ntsoereng](https://github.com/ntsoereng) <sub>&#64;ntsoereng</sub> | **15** | 10 | 0 | 0 | 0 |
+| 103 | [ntsoereng](https://github.com/ntsoereng) <sub>&#64;ntsoereng</sub> | **16** | 10 | 0 | 0 | 0 |
+| 104 | [Katleho Lefuma](https://github.com/katleholefuma) <sub>&#64;katleholefuma</sub> | **16** | 5 | 6 | 0 | 0 |
+| 105 | [Hlompho](https://github.com/AtomLaw) <sub>&#64;AtomLaw</sub> | **16** | 0 | 7 | 1 | 0 |
+| 106 | [Magadlela Thato](https://github.com/Magadlela) <sub>&#64;Magadlela</sub> | **15** | 11 | 0 | 0 | 0 |
 | 107 | [Jaguar de Dj](https://github.com/Sebata-Seapa) <sub>&#64;Sebata-Seapa</sub> | **14** | 10 | 2 | 0 | 0 |
 | 108 | [David](https://github.com/Ntlele) <sub>&#64;Ntlele</sub> | **13** | 11 | 0 | 0 | 0 |
 | 109 | [EVEINNOVATORSCLUB](https://github.com/zmalefane377) <sub>&#64;zmalefane377</sub> | **13** | 11 | 0 | 0 | 0 |
@@ -1097,7 +1097,7 @@
 | 4 | [Vicent Matela](https://github.com/Matela-cyber) <sub>&#64;Matela-cyber</sub> | **1** | #3 |
 | 5 | [Rethabile Mabaso](https://github.com/rethabile-mabaso) <sub>&#64;rethabile-mabaso</sub> | **1** | #48 |
 | 6 | [RudraDav3](https://github.com/davidmothae3) <sub>&#64;davidmothae3</sub> | **1** | #65 |
-| 7 | [Hlompho](https://github.com/AtomLaw) <sub>&#64;AtomLaw</sub> | **1** | #104 |
+| 7 | [Hlompho](https://github.com/AtomLaw) <sub>&#64;AtomLaw</sub> | **1** | #105 |
 | 8 | [Tatolo Priska Phahla](https://github.com/phahlat) <sub>&#64;phahlat</sub> | **1** | #144 |
 | 9 | [Mahao Molise](https://github.com/mahaomolise92) <sub>&#64;mahaomolise92</sub> | **1** | #202 |
 

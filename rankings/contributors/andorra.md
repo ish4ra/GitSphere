@@ -945,20 +945,20 @@
 | 109 | [Matías J. Schilling](https://github.com/matchilling) <sub>&#64;matchilling</sub> | **14** | 14 | 0 | 0 | 0 |
 | 110 | [SB](https://github.com/zhmailikvadim) <sub>&#64;zhmailikvadim</sub> | **14** | 13 | 0 | 0 | 0 |
 | 111 | [Erol GIRAUDY](https://github.com/peg500and) <sub>&#64;peg500and</sub> | **14** | 6 | 6 | 0 | 0 |
-| 112 | [Javier Erro](https://github.com/javier-erro) <sub>&#64;javier-erro</sub> | **13** | 3 | 6 | 0 | 2 |
-| 113 | [Pau Penin](https://github.com/paupenin) <sub>&#64;paupenin</sub> | **12** | 8 | 1 | 0 | 0 |
-| 114 | [DaPeyCo](https://github.com/Dapeyco) <sub>&#64;Dapeyco</sub> | **12** | 8 | 1 | 0 | 0 |
-| 115 | [korede](https://github.com/koredecodes) <sub>&#64;koredecodes</sub> | **12** | 6 | 1 | 0 | 0 |
-| 116 | [im-here](https://github.com/im-here) <sub>&#64;im-here</sub> | **12** | 0 | 0 | 0 | 2 |
-| 117 | [Alexandre Couret](https://github.com/alexcouret) <sub>&#64;alexcouret</sub> | **11** | 0 | 1 | 0 | 10 |
-| 118 | [Ekaterina Agapova](https://github.com/katu-bu) <sub>&#64;katu-bu</sub> | **10** | 9 | 0 | 0 | 0 |
-| 119 | [Miquel Cabrera](https://github.com/miquelcvcvcv) <sub>&#64;miquelcvcvcv</sub> | **10** | 9 | 0 | 0 | 0 |
-| 120 | [David Gutiérrez Maroto](https://github.com/gmdavid91) <sub>&#64;gmdavid91</sub> | **10** | 1 | 3 | 0 | 1 |
-| 121 | [Jorge Gomes](https://github.com/JgomesAT) <sub>&#64;JgomesAT</sub> | **10** | 0 | 0 | 0 | 10 |
-| 122 | [Jared Villanueva](https://github.com/jaredvillanueva) <sub>&#64;jaredvillanueva</sub> | **9** | 8 | 0 | 0 | 0 |
-| 123 | [Pablo N. Oshiro Mondoñedo](https://github.com/pabloosmo) <sub>&#64;pabloosmo</sub> | **9** | 8 | 0 | 0 | 0 |
-| 124 | [Ericssarr](https://github.com/Ericssarr) <sub>&#64;Ericssarr</sub> | **9** | 5 | 0 | 0 | 0 |
-| 125 | [Helder Manuel Torres Vieira](https://github.com/heldermanueltv) <sub>&#64;heldermanueltv</sub> | **9** | 3 | 4 | 0 | 1 |
+| 112 | [Helder Manuel Torres Vieira](https://github.com/heldermanueltv) <sub>&#64;heldermanueltv</sub> | **13** | 7 | 4 | 0 | 1 |
+| 113 | [Javier Erro](https://github.com/javier-erro) <sub>&#64;javier-erro</sub> | **13** | 3 | 6 | 0 | 2 |
+| 114 | [Pau Penin](https://github.com/paupenin) <sub>&#64;paupenin</sub> | **12** | 8 | 1 | 0 | 0 |
+| 115 | [DaPeyCo](https://github.com/Dapeyco) <sub>&#64;Dapeyco</sub> | **12** | 8 | 1 | 0 | 0 |
+| 116 | [korede](https://github.com/koredecodes) <sub>&#64;koredecodes</sub> | **12** | 6 | 1 | 0 | 0 |
+| 117 | [im-here](https://github.com/im-here) <sub>&#64;im-here</sub> | **12** | 0 | 0 | 0 | 2 |
+| 118 | [Alexandre Couret](https://github.com/alexcouret) <sub>&#64;alexcouret</sub> | **11** | 0 | 1 | 0 | 10 |
+| 119 | [Ekaterina Agapova](https://github.com/katu-bu) <sub>&#64;katu-bu</sub> | **10** | 9 | 0 | 0 | 0 |
+| 120 | [Miquel Cabrera](https://github.com/miquelcvcvcv) <sub>&#64;miquelcvcvcv</sub> | **10** | 9 | 0 | 0 | 0 |
+| 121 | [David Gutiérrez Maroto](https://github.com/gmdavid91) <sub>&#64;gmdavid91</sub> | **10** | 1 | 3 | 0 | 1 |
+| 122 | [Jorge Gomes](https://github.com/JgomesAT) <sub>&#64;JgomesAT</sub> | **10** | 0 | 0 | 0 | 10 |
+| 123 | [Jared Villanueva](https://github.com/jaredvillanueva) <sub>&#64;jaredvillanueva</sub> | **9** | 8 | 0 | 0 | 0 |
+| 124 | [Pablo N. Oshiro Mondoñedo](https://github.com/pabloosmo) <sub>&#64;pabloosmo</sub> | **9** | 8 | 0 | 0 | 0 |
+| 125 | [Ericssarr](https://github.com/Ericssarr) <sub>&#64;Ericssarr</sub> | **9** | 5 | 0 | 0 | 0 |
 | 126 | [Guillem Prada Torres](https://github.com/GPradaT) <sub>&#64;GPradaT</sub> | **9** | 0 | 7 | 0 | 0 |
 | 127 | [Nazaret Basaldella](https://github.com/NachiBasaldella) <sub>&#64;NachiBasaldella</sub> | **8** | 7 | 0 | 0 | 0 |
 | 128 | [Vefects](https://github.com/vefects) <sub>&#64;vefects</sub> | **8** | 6 | 0 | 0 | 0 |
