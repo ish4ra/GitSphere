@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/un4ckn0wl3z"><img src="https://avatars.githubusercontent.com/u/16059320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/un4ckn0wl3z"><b>unacknowledged¹³³⁷</b></a><br><sub>&#64;un4ckn0wl3z</sub></td>
-<td align="right"><b>616</b></td>
+<td align="right"><b>614</b></td>
 <td align="right">915</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -905,7 +905,7 @@
 | 263 | [Kasidis Satangmongkol](https://github.com/toyeiei) <sub>&#64;toyeiei</sub> | **112** | 64 | <sub>Bangkok Thailand</sub> |
 | 264 | [Jirayut Nimsaeng (Dear)](https://github.com/winggundamth) <sub>&#64;winggundamth</sub> | **112** | 38 | <sub>Bangkok, Thailand</sub> |
 | 265 | [Pongsatorn](https://github.com/biigpongsatorn) <sub>&#64;biigpongsatorn</sub> | **111** | 98 | <sub>Bangkok, Thailand</sub> |
-| 266 | [Dan](https://github.com/khazifire) <sub>&#64;khazifire</sub> | **111** | 61 | <sub>Thailand</sub> |
+| 266 | [Dan](https://github.com/khazifire) <sub>&#64;khazifire</sub> | **111** | 62 | <sub>Thailand</sub> |
 | 267 | [Ayuth Mangmesap](https://github.com/ayuthmang) <sub>&#64;ayuthmang</sub> | **110** | 230 | <sub>Bangkok, Thailand</sub> |
 | 268 | [Tacklezaza](https://github.com/tackleza) <sub>&#64;tackleza</sub> | **109** | 19 | <sub>Thailand, Bangkok</sub> |
 | 269 | [tumf](https://github.com/tumf) <sub>&#64;tumf</sub> | **108** | 260 | <sub>Bangkok, Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

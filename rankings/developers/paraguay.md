@@ -1243,9 +1243,9 @@
 | 593 | [Nahuel](https://github.com/M-Nahuel) <sub>&#64;M-Nahuel</sub> | **10** | 20 | <sub>Paraguay</sub> |
 | 594 | [David Zárate](https://github.com/davzarov) <sub>&#64;davzarov</sub> | **10** | 16 | <sub>Asunción - Paraguay</sub> |
 | 595 | [Gianina Fiorella Benitez Moreschi](https://github.com/moreschifio17) <sub>&#64;moreschifio17</sub> | **10** | 16 | <sub>Asunción, Paraguay</sub> |
-| 596 | [Felipe Hermosilla](https://github.com/felipehermosilla) <sub>&#64;felipehermosilla</sub> | **10** | 13 | <sub>Asunción, Paraguay</sub> |
-| 597 | [Marcelo Pompa](https://github.com/jmpo) <sub>&#64;jmpo</sub> | **10** | 13 | <sub>Paraguay</sub> |
-| 598 | [Miguel Jara](https://github.com/Miguel-A-Jara) <sub>&#64;Miguel-A-Jara</sub> | **10** | 13 | <sub>Asunción - Paraguay</sub> |
+| 596 | [Miguel Jara](https://github.com/Miguel-A-Jara) <sub>&#64;Miguel-A-Jara</sub> | **10** | 14 | <sub>Asunción - Paraguay</sub> |
+| 597 | [Felipe Hermosilla](https://github.com/felipehermosilla) <sub>&#64;felipehermosilla</sub> | **10** | 13 | <sub>Asunción, Paraguay</sub> |
+| 598 | [Marcelo Pompa](https://github.com/jmpo) <sub>&#64;jmpo</sub> | **10** | 13 | <sub>Paraguay</sub> |
 | 599 | [Raúl De Los Santos Caceres Penayo](https://github.com/RaulDeLoSantos) <sub>&#64;RaulDeLoSantos</sub> | **10** | 13 | <sub>Paraguay</sub> |
 | 600 | [Carlos Arias](https://github.com/Arias-xss) <sub>&#64;Arias-xss</sub> | **10** | 12 | <sub>Asuncion, Paraguay</sub> |
 | 601 | [Carlos Del Puerto](https://github.com/carlosdelpuerto) <sub>&#64;carlosdelpuerto</sub> | **10** | 11 | <sub>Paraguay</sub> |

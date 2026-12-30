@@ -853,9 +853,9 @@
 | 219 | [Oskar Mathieu Gewalli](https://github.com/wallymathieu) <sub>&#64;wallymathieu</sub> | **113** | 225 | <sub>Greece</sub> |
 | 220 | [Michael Kolesidis](https://github.com/michaelkolesidis) <sub>&#64;michaelkolesidis</sub> | **113** | 127 | <sub>Greece</sub> |
 | 221 | [Dimitrios Filippou](https://github.com/jimfilippou) <sub>&#64;jimfilippou</sub> | **112** | 37 | <sub>Athens, Greece</sub> |
-| 222 | [John Deliyiannis](https://github.com/johndel) <sub>&#64;johndel</sub> | **111** | 28 | <sub>Athens, Greece</sub> |
-| 223 | [Nikolas Andreou](https://github.com/Codeh4ck) <sub>&#64;Codeh4ck</sub> | **111** | 25 | <sub>Greece</sub> |
-| 224 | [Apostolos Alexiadis](https://github.com/apalexiadis7) <sub>&#64;apalexiadis7</sub> | **110** | 12 | <sub>Thessaloniki, Hellenic Republic</sub> |
+| 222 | [Nikolas Andreou](https://github.com/Codeh4ck) <sub>&#64;Codeh4ck</sub> | **111** | 25 | <sub>Greece</sub> |
+| 223 | [Apostolos Alexiadis](https://github.com/apalexiadis7) <sub>&#64;apalexiadis7</sub> | **111** | 12 | <sub>Thessaloniki, Hellenic Republic</sub> |
+| 224 | [John Deliyiannis](https://github.com/johndel) <sub>&#64;johndel</sub> | **110** | 28 | <sub>Athens, Greece</sub> |
 | 225 | [Connor A.](https://github.com/elajnabe) <sub>&#64;elajnabe</sub> | **110** | 12 | <sub>Athens, Greece</sub> |
 | 226 | [Theodore Chaikalis](https://github.com/teohaik) <sub>&#64;teohaik</sub> | **109** | 101 | <sub>Greece</sub> |
 | 227 | [Christos Trochalakis](https://github.com/ctrochalakis) <sub>&#64;ctrochalakis</sub> | **109** | 60 | <sub>Athens, Greece</sub> |
@@ -930,10 +930,10 @@
 | 288 | [DamMarin](https://github.com/DamMarin) <sub>&#64;DamMarin</sub> | **87** | 27 | <sub>Athens, Greece</sub> |
 | 289 | [Damian](https://github.com/dk-raw) <sub>&#64;dk-raw</sub> | **86** | 55 | <sub>Greece</sub> |
 | 290 | [Michael Constantine Dimopoulos](https://github.com/MichaelDim02) <sub>&#64;MichaelDim02</sub> | **86** | 55 | <sub>Thessaloniki, Greece</sub> |
-| 291 | [Christos Porios](https://github.com/christosporios) <sub>&#64;christosporios</sub> | **86** | 23 | <sub>Athens, Greece</sub> |
-| 292 | [John Zarogiannis](https://github.com/johnzaro) <sub>&#64;johnzaro</sub> | **86** | 7 | <sub>Athens, Greece</sub> |
-| 293 | [George Litos](https://github.com/glls) <sub>&#64;glls</sub> | **85** | 70 | <sub>Greece</sub> |
-| 294 | [Burak Tamtürk](https://github.com/buraktamturk) <sub>&#64;buraktamturk</sub> | **85** | 38 | <sub>Thessaloniki, Greece</sub> |
+| 291 | [Burak Tamtürk](https://github.com/buraktamturk) <sub>&#64;buraktamturk</sub> | **86** | 38 | <sub>Thessaloniki, Greece</sub> |
+| 292 | [Christos Porios](https://github.com/christosporios) <sub>&#64;christosporios</sub> | **86** | 23 | <sub>Athens, Greece</sub> |
+| 293 | [John Zarogiannis](https://github.com/johnzaro) <sub>&#64;johnzaro</sub> | **86** | 7 | <sub>Athens, Greece</sub> |
+| 294 | [George Litos](https://github.com/glls) <sub>&#64;glls</sub> | **85** | 70 | <sub>Greece</sub> |
 | 295 | [Dimos Botsaris](https://github.com/eldimious) <sub>&#64;eldimious</sub> | **85** | 25 | <sub>Greece</sub> |
 | 296 | [frizchar](https://github.com/frizchar) <sub>&#64;frizchar</sub> | **85** | 22 | <sub>Athens, Greece</sub> |
 | 297 | [Thanos Giannopoulos](https://github.com/thanosgn) <sub>&#64;thanosgn</sub> | **85** | 14 | <sub>Athens, Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

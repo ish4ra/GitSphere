@@ -983,7 +983,7 @@
 | 341 | [Michal Spicka](https://github.com/elendirx) <sub>&#64;elendirx</sub> | **110** | 4 | <sub>Prague</sub> |
 | 342 | [Amaury Levé](https://github.com/Evangelink) <sub>&#64;Evangelink</sub> | **109** | 120 | <sub>Prague</sub> |
 | 343 | [Milan Lajtoš](https://github.com/mlajtos) <sub>&#64;mlajtos</sub> | **109** | 49 | <sub>Prague, Czechia</sub> |
-| 344 | [Burny](https://github.com/BurnyCoder) <sub>&#64;BurnyCoder</sub> | **108** | 295 | <sub>Czechia</sub> |
+| 344 | [Burny](https://github.com/BurnyCoder) <sub>&#64;BurnyCoder</sub> | **108** | 296 | <sub>Czechia</sub> |
 | 345 | [mkol5222](https://github.com/mkol5222) <sub>&#64;mkol5222</sub> | **108** | 175 | <sub>Prague, Czech Republic</sub> |
 | 346 | [Abigiya Tadesse](https://github.com/AbigiyaTY) <sub>&#64;AbigiyaTY</sub> | **108** | 53 | <sub>Zlín, Czech Republic</sub> |
 | 347 | [Martin Hassman](https://github.com/met) <sub>&#64;met</sub> | **108** | 37 | <sub>Prague, Czech Republic</sub> |
@@ -1339,7 +1339,7 @@
 | 689 | [Matěj Šmíd](https://github.com/smidm) <sub>&#64;smidm</sub> | **54** | 68 | <sub>Prague, Czech Republic</sub> |
 | 690 | [Vít Stanislav](https://github.com/slaweet) <sub>&#64;slaweet</sub> | **54** | 63 | <sub>Brno, Czechia</sub> |
 | 691 | [Ibrahim Saad](https://github.com/Ibrahim5aad) <sub>&#64;Ibrahim5aad</sub> | **54** | 56 | <sub>Prague, Czechia</sub> |
-| 692 | [Josef Šlerka](https://github.com/josefslerka) <sub>&#64;josefslerka</sub> | **54** | 56 | <sub>Prague, Czech republic</sub> |
+| 692 | [Josef Šlerka](https://github.com/josefslerka) <sub>&#64;josefslerka</sub> | **54** | 53 | <sub>Prague, Czech republic</sub> |
 | 693 | [Jindřich Bär](https://github.com/barjin) <sub>&#64;barjin</sub> | **54** | 39 | <sub>Prague, Czechia</sub> |
 | 694 | [Victor Marques](https://github.com/victor-am) <sub>&#64;victor-am</sub> | **54** | 39 | <sub>Prague, Czechia</sub> |
 | 695 | [Vit Horacek](https://github.com/mountiny) <sub>&#64;mountiny</sub> | **54** | 22 | <sub>Glasgow, Scotland or Lukoveček,…</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

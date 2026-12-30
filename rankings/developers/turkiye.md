@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/fatih"><img src="https://avatars.githubusercontent.com/u/438920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatih"><b>Fatih Arslan</b></a><br><sub>&#64;fatih</sub></td>
-<td align="right"><b>9,171</b></td>
+<td align="right"><b>9,172</b></td>
 <td align="right">66</td>
 <td><sub>Ankara, TR</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/cobanov"><img src="https://avatars.githubusercontent.com/u/29142615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cobanov"><b>Mert Cobanov</b></a><br><sub>&#64;cobanov</sub></td>
-<td align="right"><b>3,175</b></td>
+<td align="right"><b>3,177</b></td>
 <td align="right">132</td>
 <td><sub>Kocaeli, Turkey</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Fcakiroglu16"><img src="https://avatars.githubusercontent.com/u/46678087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fcakiroglu16"><b>Fatih Çakıroğlu</b></a><br><sub>&#64;Fcakiroglu16</sub></td>
-<td align="right"><b>1,950</b></td>
+<td align="right"><b>1,951</b></td>
 <td align="right">24</td>
 <td><sub>Ankara/Çankaya</sub></td>
 </tr>
@@ -1240,9 +1240,9 @@
 | 590 | [Atakan Göçer](https://github.com/Atakan-droid) <sub>&#64;Atakan-droid</sub> | **238** | 3 | <sub>Turkey</sub> |
 | 591 | [Kübra Felek](https://github.com/kubrafelek) <sub>&#64;kubrafelek</sub> | **237** | 45 | <sub>Türkiye</sub> |
 | 592 | [M. Efe Çetin](https://github.com/efectn) <sub>&#64;efectn</sub> | **237** | 34 | <sub>Türkiye</sub> |
-| 593 | [Mete Kaya](https://github.com/metekaya) <sub>&#64;metekaya</sub> | **237** | 15 | <sub>Samsun, Türkiye</sub> |
-| 594 | [Aslınur Tolga](https://github.com/aslinurtolga) <sub>&#64;aslinurtolga</sub> | **236** | 75 | <sub>Istanbul, Turkiye</sub> |
-| 595 | [Halil Coşdu](https://github.com/halilcosdu) <sub>&#64;halilcosdu</sub> | **236** | 16 | <sub>Burhaniye</sub> |
+| 593 | [Halil Coşdu](https://github.com/halilcosdu) <sub>&#64;halilcosdu</sub> | **237** | 16 | <sub>Burhaniye</sub> |
+| 594 | [Mete Kaya](https://github.com/metekaya) <sub>&#64;metekaya</sub> | **237** | 15 | <sub>Samsun, Türkiye</sub> |
+| 595 | [Aslınur Tolga](https://github.com/aslinurtolga) <sub>&#64;aslinurtolga</sub> | **236** | 75 | <sub>Istanbul, Turkiye</sub> |
 | 596 | [Faik TURAN](https://github.com/faikturan) <sub>&#64;faikturan</sub> | **235** | 760 | <sub>İstanbul</sub> |
 | 597 | [Yusuf Balı](https://github.com/yusufbali13) <sub>&#64;yusufbali13</sub> | **235** | 61 | <sub>İSTANBUL</sub> |
 | 598 | [Sezer ÖKMEN](https://github.com/szrokmn) <sub>&#64;szrokmn</sub> | **235** | 46 | <sub>İstanbul</sub> |

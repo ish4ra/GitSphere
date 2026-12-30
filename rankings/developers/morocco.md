@@ -965,17 +965,17 @@
 | 323 | [IMRAN BAALI](https://github.com/kirwako) <sub>&#64;kirwako</sub> | **112** | 15 | <sub>Morocco</sub> |
 | 324 | [Reda Kanjaa](https://github.com/redakanjaa) <sub>&#64;redakanjaa</sub> | **112** | 2 | <sub>Morocco</sub> |
 | 325 | [Carlos Alognon](https://github.com/Piscarocarlos) <sub>&#64;Piscarocarlos</sub> | **111** | 97 | <sub>Morocco</sub> |
-| 326 | [Ayoub MOURADI](https://github.com/ayoubm11) <sub>&#64;ayoubm11</sub> | **111** | 69 | <sub>Morocco</sub> |
-| 327 | [Omar Belkady](https://github.com/usrbinomarbash) <sub>&#64;usrbinomarbash</sub> | **111** | 56 | <sub>Rabat, Morocco</sub> |
-| 328 | [Ezzagmoute Hamza](https://github.com/Ezzagmoute-Hamza) <sub>&#64;Ezzagmoute-Hamza</sub> | **111** | 3 | <sub>Casablanca, Morocco</sub> |
-| 329 | [angie](https://github.com/ourquietfren) <sub>&#64;ourquietfren</sub> | **111** | 3 | <sub>around</sub> |
+| 326 | [Omar Belkady](https://github.com/usrbinomarbash) <sub>&#64;usrbinomarbash</sub> | **111** | 56 | <sub>Rabat, Morocco</sub> |
+| 327 | [Ezzagmoute Hamza](https://github.com/Ezzagmoute-Hamza) <sub>&#64;Ezzagmoute-Hamza</sub> | **111** | 3 | <sub>Casablanca, Morocco</sub> |
+| 328 | [angie](https://github.com/ourquietfren) <sub>&#64;ourquietfren</sub> | **111** | 3 | <sub>around</sub> |
+| 329 | [Ayoub MOURADI](https://github.com/ayoubm11) <sub>&#64;ayoubm11</sub> | **110** | 69 | <sub>Morocco</sub> |
 | 330 | [Youness Ghari](https://github.com/yghari) <sub>&#64;yghari</sub> | **110** | 41 | <sub>Fes</sub> |
 | 331 | [abdoxfox](https://github.com/abdoxfox) <sub>&#64;abdoxfox</sub> | **110** | 17 | <sub>Morocco</sub> |
 | 332 | [Hassan EL BAHI](https://github.com/bahidev) <sub>&#64;bahidev</sub> | **110** | 3 | <sub>Marrakech, Morocco</sub> |
 | 333 | [MOHAMED EL FARSSI](https://github.com/lfarssi) <sub>&#64;lfarssi</sub> | **109** | 111 | <sub>Morocco</sub> |
-| 334 | [OURAHMA Maroua](https://github.com/ourahma) <sub>&#64;ourahma</sub> | **109** | 19 | <sub>Meknes, Morocco</sub> |
-| 335 | [ESSARRAJ](https://github.com/essarraj-fouad) <sub>&#64;essarraj-fouad</sub> | **108** | 52 | <sub>Maroc</sub> |
-| 336 | [Oussama Barkouki](https://github.com/oussama1598) <sub>&#64;oussama1598</sub> | **108** | 44 | <sub>Morocco</sub> |
+| 334 | [Oussama Barkouki](https://github.com/oussama1598) <sub>&#64;oussama1598</sub> | **108** | 44 | <sub>Morocco</sub> |
+| 335 | [OURAHMA Maroua](https://github.com/ourahma) <sub>&#64;ourahma</sub> | **108** | 19 | <sub>Meknes, Morocco</sub> |
+| 336 | [ESSARRAJ](https://github.com/essarraj-fouad) <sub>&#64;essarraj-fouad</sub> | **107** | 53 | <sub>Maroc</sub> |
 | 337 | [Mohamed Moumni](https://github.com/Mohamed-Moumni) <sub>&#64;Mohamed-Moumni</sub> | **107** | 45 | <sub>Morocco</sub> |
 | 338 | [khadijah](https://github.com/KADI369) <sub>&#64;KADI369</sub> | **107** | 5 | <sub>MOROCCO</sub> |
 | 339 | [Issam Elkhadir](https://github.com/issamElkhadirYC) <sub>&#64;issamElkhadirYC</sub> | **107** | 2 | <sub>Rabat</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 40 followers.
+- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 40 followers.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

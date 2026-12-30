@@ -786,9 +786,9 @@
 | 152 | [Sergio Campamá](https://github.com/sergiocampama) <sub>&#64;sergiocampama</sub> | **112** | 16 | <sub>Santiago, Chile</sub> |
 | 153 | [Guido Pérez Zelaya](https://github.com/gperzal) <sub>&#64;gperzal</sub> | **111** | 88 | <sub>Santiago, Chile</sub> |
 | 154 | [Nicolás Avila](https://github.com/nicoavila) <sub>&#64;nicoavila</sub> | **111** | 81 | <sub>Santiago, Chile</sub> |
-| 155 | [AndyGarcia](https://github.com/mrendyg) <sub>&#64;mrendyg</sub> | **111** | 33 | <sub>Chile</sub> |
-| 156 | [Mauricio Zambrano-Bigiarini](https://github.com/hzambran) <sub>&#64;hzambran</sub> | **111** | 15 | <sub>Temuco, Chile</sub> |
-| 157 | [Sebastián Salata R-T](https://github.com/sasalatart) <sub>&#64;sasalatart</sub> | **110** | 52 | <sub>Santiago, Chile</sub> |
+| 155 | [Sebastián Salata R-T](https://github.com/sasalatart) <sub>&#64;sasalatart</sub> | **111** | 52 | <sub>Santiago, Chile</sub> |
+| 156 | [AndyGarcia](https://github.com/mrendyg) <sub>&#64;mrendyg</sub> | **111** | 33 | <sub>Chile</sub> |
+| 157 | [Mauricio Zambrano-Bigiarini](https://github.com/hzambran) <sub>&#64;hzambran</sub> | **111** | 15 | <sub>Temuco, Chile</sub> |
 | 158 | [Felipe Alfonso González](https://github.com/felipealfonsog) <sub>&#64;felipealfonsog</sub> | **109** | 169 | <sub>Santiago, Metropolitan Region,…</sub> |
 | 159 | [Daniel Leal](https://github.com/daleal) <sub>&#64;daleal</sub> | **109** | 71 | <sub>Santiago, Chile</sub> |
 | 160 | [Ian Lee](https://github.com/eundev) <sub>&#64;eundev</sub> | **109** | 12 | <sub>Santiago, Chile</sub> |
@@ -1671,7 +1671,7 @@
 | Viña del Mar | 19 | ▍ | #29 <a href="https://github.com/richonguzman">&#64;richonguzman</a> |
 | Concepción | 19 | ▍ | #89 <a href="https://github.com/gfrubi">&#64;gfrubi</a> |
 | Valdivia | 11 | ▎ | #18 <a href="https://github.com/tomas">&#64;tomas</a> |
-| Temuco | 10 | ▎ | #156 <a href="https://github.com/hzambran">&#64;hzambran</a> |
+| Temuco | 10 | ▎ | #157 <a href="https://github.com/hzambran">&#64;hzambran</a> |
 | Puerto Montt | 9 | ▎ | #1 <a href="https://github.com/NachoOFC">&#64;NachoOFC</a> |
 | Santiago Chile | 9 | ▎ | #4 <a href="https://github.com/Blandskron">&#64;Blandskron</a> |
 | Santiago - Chile | 9 | ▎ | #31 <a href="https://github.com/domingomery">&#64;domingomery</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

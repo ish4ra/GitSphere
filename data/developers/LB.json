@@ -5,7 +5,7 @@
 "country": {"code":"LB","name":"Lebanon","slug":"lebanon"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":4,"candidates":2023,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":61,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":4,"candidates":2021,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":61,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI1Mjc5MzM=","login":"SaraSoueidan","name":"Sara Soueidan","url":"https://github.com/SaraSoueidan","avatarUrl":"https://avatars.githubusercontent.com/u/2527933?s=80&v=4","followers":4401,"publicRepos":4,"location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjI3MzU0OTA3","login":"shahednasser","name":"Shahed Nasser","url":"https://github.com/shahednasser","avatarUrl":"https://avatars.githubusercontent.com/u/27354907?s=80&v=4","followers":2912,"publicRepos":146,"location":"Aaramoun, Lebanon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -24,7 +24,7 @@
   {"rank":15,"id":"U_kgDOBcvV4g","login":"SarahMelki","name":"Sarah Melki","url":"https://github.com/SarahMelki","avatarUrl":"https://avatars.githubusercontent.com/u/97244642?s=80&v=4","followers":139,"publicRepos":21,"location":"Beirut, Lebanon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":16,"id":"U_kgDOCDL7Cw","login":"rafeasaayfan","name":"Rafeh Saayfan","url":"https://github.com/rafeasaayfan","avatarUrl":"https://avatars.githubusercontent.com/u/137558795?s=80&v=4","followers":137,"publicRepos":9,"location":"lebanon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":17,"id":"MDQ6VXNlcjYwMDMzOTU5","login":"Mahmoud7Osman","name":"Mahmoud Osman","url":"https://github.com/Mahmoud7Osman","avatarUrl":"https://avatars.githubusercontent.com/u/60033959?s=80&v=4","followers":129,"publicRepos":35,"location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
-  {"rank":18,"id":"MDQ6VXNlcjEyMDU3NTMy","login":"mohamedsoufan","name":"Mohamed Soufan","url":"https://github.com/mohamedsoufan","avatarUrl":"https://avatars.githubusercontent.com/u/12057532?s=80&v=4","followers":112,"publicRepos":8,"location":"Beirut","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-29"},
+  {"rank":18,"id":"MDQ6VXNlcjEyMDU3NTMy","login":"mohamedsoufan","name":"Mohamed Soufan","url":"https://github.com/mohamedsoufan","avatarUrl":"https://avatars.githubusercontent.com/u/12057532?s=80&v=4","followers":112,"publicRepos":8,"location":"Beirut","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-30"},
   {"rank":19,"id":"U_kgDOBkETxQ","login":"saeedhalabi","name":"Saeed Halabi","url":"https://github.com/saeedhalabi","avatarUrl":"https://avatars.githubusercontent.com/u/104928197?s=80&v=4","followers":105,"publicRepos":7,"location":"Lebanon 🇱🇧","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":20,"id":"MDQ6VXNlcjUzNjE0Nw==","login":"rhamzeh","name":"Raghd Hamzeh","url":"https://github.com/rhamzeh","avatarUrl":"https://avatars.githubusercontent.com/u/536147?s=80&v=4","followers":102,"publicRepos":46,"location":"Beirut, Lebanon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":21,"id":"MDQ6VXNlcjE5MzE0OTU2","login":"hadiidbouk","name":"Hadi Dbouk","url":"https://github.com/hadiidbouk","avatarUrl":"https://avatars.githubusercontent.com/u/19314956?s=80&v=4","followers":100,"publicRepos":74,"location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCFvUJg","login":"RemyCodes0","name":"Remy Christophe","url":"https://github.com/RemyCodes0","avatarUrl":"https://avatars.githubusercontent.com/u/140235814?s=80&v=4","followers":4,"publicRepos":26,"location":"Beirut, Lebanon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":1000,"id":"U_kgDOBahhFA","login":"theresiatawk","name":"Theresia Tawk","url":"https://github.com/theresiatawk","avatarUrl":"https://avatars.githubusercontent.com/u/94920980?s=80&v=4","followers":4,"publicRepos":25,"location":"Bcharre,Lebanon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "896c0a20dfe181c9",
-"updatedAt": "2026-12-30T02:44:57.363Z",
+"contentHash": "27274446140b526b",
+"updatedAt": "2026-12-30T03:24:45.393Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T02:44:57.363Z"
+"generatedAt": "2026-12-30T03:24:45.393Z"
 }

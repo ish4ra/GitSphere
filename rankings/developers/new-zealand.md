@@ -927,15 +927,15 @@
 | 285 | [Simon J Greenhill](https://github.com/SimonGreenhill) <sub>&#64;SimonGreenhill</sub> | **111** | 103 | <sub>Auckland</sub> |
 | 286 | [Guo Qiao](https://github.com/guoqiao) <sub>&#64;guoqiao</sub> | **110** | 179 | <sub>Auckland, New Zealand</sub> |
 | 287 | [Chris](https://github.com/sysr-q) <sub>&#64;sysr-q</sub> | **110** | 41 | <sub>Auckland, New Zealand</sub> |
-| 288 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **109** | 195 | <sub>Wellington, New Zealand</sub> |
+| 288 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **109** | 196 | <sub>Wellington, New Zealand</sub> |
 | 289 | [bmgjet](https://github.com/bmgjet) <sub>&#64;bmgjet</sub> | **109** | 136 | <sub>New Zealand</sub> |
 | 290 | [Shaun Lawrie](https://github.com/ShaunLawrie) <sub>&#64;ShaunLawrie</sub> | **109** | 48 | <sub>New Zealand</sub> |
 | 291 | [Jan Larres](https://github.com/janlarres) <sub>&#64;janlarres</sub> | **108** | 35 | <sub>New Zealand</sub> |
 | 292 | [Tom Clark](https://github.com/tclark) <sub>&#64;tclark</sub> | **108** | 23 | <sub>Dunedin, New Zealand</sub> |
-| 293 | [Gareth Jones](https://github.com/G-Rath) <sub>&#64;G-Rath</sub> | **107** | 72 | <sub>New Zealand</sub> |
-| 294 | [Kyle Martin](https://github.com/js-kyle) <sub>&#64;js-kyle</sub> | **107** | 29 | <sub>Wellington, New Zealand</sub> |
-| 295 | [Amir Laher](https://github.com/laher) <sub>&#64;laher</sub> | **106** | 129 | <sub>Auckland</sub> |
-| 296 | [Walter Lim](https://github.com/waltzaround) <sub>&#64;waltzaround</sub> | **106** | 90 | <sub>Auckland, New Zealand</sub> |
+| 293 | [Walter Lim](https://github.com/waltzaround) <sub>&#64;waltzaround</sub> | **107** | 90 | <sub>Auckland, New Zealand</sub> |
+| 294 | [Gareth Jones](https://github.com/G-Rath) <sub>&#64;G-Rath</sub> | **107** | 72 | <sub>New Zealand</sub> |
+| 295 | [Kyle Martin](https://github.com/js-kyle) <sub>&#64;js-kyle</sub> | **107** | 29 | <sub>Wellington, New Zealand</sub> |
+| 296 | [Amir Laher](https://github.com/laher) <sub>&#64;laher</sub> | **106** | 129 | <sub>Auckland</sub> |
 | 297 | [Phillip Haydon](https://github.com/phillip-haydon) <sub>&#64;phillip-haydon</sub> | **106** | 73 | <sub>New Zealand</sub> |
 | 298 | [Matthew Holloway](https://github.com/holloway) <sub>&#64;holloway</sub> | **106** | 41 | <sub>Wellington, New Zealand</sub> |
 | 299 | [Andrew McRae](https://github.com/fesh0r) <sub>&#64;fesh0r</sub> | **106** | 30 | <sub>New Zealand</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

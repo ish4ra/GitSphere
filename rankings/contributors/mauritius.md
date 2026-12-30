@@ -1143,19 +1143,19 @@
 | 299 | [YushKz1](https://github.com/yushkz1) <sub>&#64;yushkz1</sub> | **24** | 17 | 0 | 0 | 0 |
 | 300 | [Avinash Lingaloo](https://github.com/avinashlng1080) <sub>&#64;avinashlng1080</sub> | **24** | 11 | 7 | 0 | 4 |
 | 301 | [kheeleshpoorun](https://github.com/kheeleshpoorun) <sub>&#64;kheeleshpoorun</sub> | **23** | 22 | 0 | 0 | 0 |
-| 302 | [Girish Mahabir](https://github.com/GirishMahabir) <sub>&#64;GirishMahabir</sub> | **23** | 10 | 4 | 1 | 0 |
-| 303 | [Parvesh Needhoo](https://github.com/parveshneedhoo) <sub>&#64;parveshneedhoo</sub> | **23** | 5 | 9 | 9 | 0 |
-| 304 | [Kausik Dutta](https://github.com/kdgit83) <sub>&#64;kdgit83</sub> | **22** | 20 | 0 | 0 | 0 |
-| 305 | [Andreessr](https://github.com/andreessr) <sub>&#64;andreessr</sub> | **22** | 19 | 0 | 0 | 0 |
-| 306 | [David A. Ebegbetale](https://github.com/DA-Ebegbetale) <sub>&#64;DA-Ebegbetale</sub> | **22** | 19 | 0 | 0 | 0 |
-| 307 | [REBEKAH ADJOAH MENSAH](https://github.com/adjoahdev) <sub>&#64;adjoahdev</sub> | **22** | 18 | 0 | 0 | 0 |
-| 308 | [Muhammad Yaasir Ramkelawon](https://github.com/Myaasir-R) <sub>&#64;Myaasir-R</sub> | **22** | 18 | 0 | 0 | 0 |
-| 309 | [Victor Tende](https://github.com/victortende2024) <sub>&#64;victortende2024</sub> | **22** | 17 | 0 | 0 | 0 |
-| 310 | [Mubeen Bankur](https://github.com/Mobee33) <sub>&#64;Mobee33</sub> | **22** | 16 | 0 | 0 | 0 |
-| 311 | [Casimir](https://github.com/csmr0) <sub>&#64;csmr0</sub> | **22** | 13 | 4 | 0 | 1 |
-| 312 | [Taahirah](https://github.com/Taahirahbz) <sub>&#64;Taahirahbz</sub> | **21** | 20 | 0 | 0 | 0 |
-| 313 | [Maya Vasconcelos](https://github.com/Sompong6814) <sub>&#64;Sompong6814</sub> | **21** | 18 | 0 | 0 | 0 |
-| 314 | [Mouhammad Hashir Hassam Rajah](https://github.com/HashirRajah) <sub>&#64;HashirRajah</sub> | **21** | 16 | 1 | 4 | 0 |
+| 302 | [Jordan Bienvenue](https://github.com/JordanBienvenue) <sub>&#64;JordanBienvenue</sub> | **23** | 15 | 2 | 0 | 1 |
+| 303 | [Girish Mahabir](https://github.com/GirishMahabir) <sub>&#64;GirishMahabir</sub> | **23** | 10 | 4 | 1 | 0 |
+| 304 | [Parvesh Needhoo](https://github.com/parveshneedhoo) <sub>&#64;parveshneedhoo</sub> | **23** | 5 | 9 | 9 | 0 |
+| 305 | [Kausik Dutta](https://github.com/kdgit83) <sub>&#64;kdgit83</sub> | **22** | 20 | 0 | 0 | 0 |
+| 306 | [Andreessr](https://github.com/andreessr) <sub>&#64;andreessr</sub> | **22** | 19 | 0 | 0 | 0 |
+| 307 | [David A. Ebegbetale](https://github.com/DA-Ebegbetale) <sub>&#64;DA-Ebegbetale</sub> | **22** | 19 | 0 | 0 | 0 |
+| 308 | [REBEKAH ADJOAH MENSAH](https://github.com/adjoahdev) <sub>&#64;adjoahdev</sub> | **22** | 18 | 0 | 0 | 0 |
+| 309 | [Muhammad Yaasir Ramkelawon](https://github.com/Myaasir-R) <sub>&#64;Myaasir-R</sub> | **22** | 18 | 0 | 0 | 0 |
+| 310 | [Victor Tende](https://github.com/victortende2024) <sub>&#64;victortende2024</sub> | **22** | 17 | 0 | 0 | 0 |
+| 311 | [Mubeen Bankur](https://github.com/Mobee33) <sub>&#64;Mobee33</sub> | **22** | 16 | 0 | 0 | 0 |
+| 312 | [Casimir](https://github.com/csmr0) <sub>&#64;csmr0</sub> | **22** | 13 | 4 | 0 | 1 |
+| 313 | [Taahirah](https://github.com/Taahirahbz) <sub>&#64;Taahirahbz</sub> | **21** | 20 | 0 | 0 | 0 |
+| 314 | [Maya Vasconcelos](https://github.com/Sompong6814) <sub>&#64;Sompong6814</sub> | **21** | 18 | 0 | 0 | 0 |
 | 315 | [Dhanveer Gulab](https://github.com/shayamg01) <sub>&#64;shayamg01</sub> | **21** | 12 | 7 | 0 | 1 |
 | 316 | [Avinash Meetoo](https://github.com/avinash) <sub>&#64;avinash</sub> | **21** | 10 | 1 | 0 | 8 |
 | 317 | [padayachy soundarasen](https://github.com/shivalen40m) <sub>&#64;shivalen40m</sub> | **21** | 10 | 7 | 0 | 1 |
@@ -1163,11 +1163,11 @@
 | 319 | [Michaël Giovanni Jules](https://github.com/mgjules) <sub>&#64;mgjules</sub> | **20** | 19 | 0 | 1 | 0 |
 | 320 | [Marius Mercure](https://github.com/wendinho33) <sub>&#64;wendinho33</sub> | **20** | 19 | 0 | 0 | 0 |
 | 321 | [Adiyen](https://github.com/adiyenp26-code) <sub>&#64;adiyenp26-code</sub> | **20** | 17 | 0 | 0 | 0 |
-| 322 | [Jordan Bienvenue](https://github.com/JordanBienvenue) <sub>&#64;JordanBienvenue</sub> | **20** | 15 | 1 | 0 | 0 |
-| 323 | [Vincent L&#39;Ecluse](https://github.com/vlecluse) <sub>&#64;vlecluse</sub> | **20** | 15 | 1 | 0 | 1 |
-| 324 | [Kamal Bundhoo](https://github.com/kamalbundhoo) <sub>&#64;kamalbundhoo</sub> | **19** | 18 | 0 | 0 | 0 |
-| 325 | [Nitish Bhugun](https://github.com/nitish812) <sub>&#64;nitish812</sub> | **19** | 17 | 0 | 0 | 0 |
-| 326 | [Xavier](https://github.com/xaviercoiffic) <sub>&#64;xaviercoiffic</sub> | **19** | 16 | 1 | 0 | 0 |
+| 322 | [Vincent L&#39;Ecluse](https://github.com/vlecluse) <sub>&#64;vlecluse</sub> | **20** | 15 | 1 | 0 | 1 |
+| 323 | [Kamal Bundhoo](https://github.com/kamalbundhoo) <sub>&#64;kamalbundhoo</sub> | **19** | 18 | 0 | 0 | 0 |
+| 324 | [Nitish Bhugun](https://github.com/nitish812) <sub>&#64;nitish812</sub> | **19** | 17 | 0 | 0 | 0 |
+| 325 | [Xavier](https://github.com/xaviercoiffic) <sub>&#64;xaviercoiffic</sub> | **19** | 16 | 1 | 0 | 0 |
+| 326 | [Mouhammad Hashir Hassam Rajah](https://github.com/HashirRajah) <sub>&#64;HashirRajah</sub> | **19** | 15 | 0 | 4 | 0 |
 | 327 | [Purvashi Ramparsad](https://github.com/Sciophilic) <sub>&#64;Sciophilic</sub> | **19** | 14 | 0 | 0 | 0 |
 | 328 | [Oleg Narainen](https://github.com/oleg-nar) <sub>&#64;oleg-nar</sub> | **19** | 13 | 2 | 0 | 1 |
 | 329 | [Tandava Appadoo](https://github.com/Tandava060) <sub>&#64;Tandava060</sub> | **19** | 12 | 0 | 1 | 0 |

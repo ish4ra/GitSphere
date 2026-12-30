@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 680</sub> | <a href="../contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟢 328</sub></a> |
+| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 680</sub> | <a href="../contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟢 329</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -927,9 +927,9 @@
 | 285 | [Nick Baptiste](https://github.com/NickBa257) <sub>&#64;NickBa257</sub> | **1** | 14 | <sub>Burundi</sub> |
 | 286 | [ISABWE Béni Rayson](https://github.com/BeniRayson) <sub>&#64;BeniRayson</sub> | **1** | 11 | <sub>Nyakabiga - Mukaza - Bujumbura…</sub> |
 | 287 | [Ndagano](https://github.com/darcyndagano) <sub>&#64;darcyndagano</sub> | **1** | 11 | <sub>Bujumbura</sub> |
-| 288 | [Bienvenu NKURUNZIZA](https://github.com/Bienvenu9622) <sub>&#64;Bienvenu9622</sub> | **1** | 10 | <sub>Bujumbura Burundi</sub> |
-| 289 | [MUGISHA Elvis](https://github.com/Mugishaelvi) <sub>&#64;Mugishaelvi</sub> | **1** | 10 | <sub>Burundi</sub> |
-| 290 | [Olivier Mwamimwiza](https://github.com/mwamimwiza) <sub>&#64;mwamimwiza</sub> | **1** | 10 | <sub>Burundi</sub> |
+| 288 | [Olivier Mwamimwiza](https://github.com/mwamimwiza) <sub>&#64;mwamimwiza</sub> | **1** | 11 | <sub>Burundi</sub> |
+| 289 | [Bienvenu NKURUNZIZA](https://github.com/Bienvenu9622) <sub>&#64;Bienvenu9622</sub> | **1** | 10 | <sub>Bujumbura Burundi</sub> |
+| 290 | [MUGISHA Elvis](https://github.com/Mugishaelvi) <sub>&#64;Mugishaelvi</sub> | **1** | 10 | <sub>Burundi</sub> |
 | 291 | [archange](https://github.com/archangeNgabirano) <sub>&#64;archangeNgabirano</sub> | **1** | 9 | <sub>Burundi</sub> |
 | 292 | [Armedo](https://github.com/Armedo4453) <sub>&#64;Armedo4453</sub> | **1** | 9 | <sub>BUJUMBURA</sub> |
 | 293 | [Baptisten](https://github.com/Baptisten-Niyonku) <sub>&#64;Baptisten-Niyonku</sub> | **1** | 8 | <sub>Bujumbura-Burundi</sub> |

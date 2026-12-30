@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 982</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 990</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phodal"><b>Fengda Huang</b></a><br><sub>&#64;phodal</sub></td>
-<td align="right"><b>20,868</b></td>
+<td align="right"><b>20,870</b></td>
 <td align="right">399</td>
 <td><sub>Hangzhou, China</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/hongyangAndroid"><img src="https://avatars.githubusercontent.com/u/10704521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hongyangAndroid"><b>张鸿洋</b></a><br><sub>&#64;hongyangAndroid</sub></td>
-<td align="right"><b>12,973</b></td>
+<td align="right"><b>12,972</b></td>
 <td align="right">103</td>
 <td><sub>Beijing,China</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/PKUFlyingPig"><img src="https://avatars.githubusercontent.com/u/60659728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PKUFlyingPig"><b>Yinmin Zhong</b></a><br><sub>&#64;PKUFlyingPig</sub></td>
-<td align="right"><b>10,515</b></td>
+<td align="right"><b>10,516</b></td>
 <td align="right">78</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
@@ -758,7 +758,7 @@
 | 124 | [HuKai](https://github.com/kesenhoo) <sub>&#64;kesenhoo</sub> | **4,332** | 22 | <sub>Shanghai , China</sub> |
 | 125 | [longpanda](https://github.com/ventoy) <sub>&#64;ventoy</sub> | **4,273** | 24 | <sub>China</sub> |
 | 126 | [Xintao](https://github.com/xinntao) <sub>&#64;xinntao</sub> | **4,188** | 68 | <sub>Shenzhen, China</sub> |
-| 127 | [JessYan](https://github.com/JessYanCoding) <sub>&#64;JessYanCoding</sub> | **4,180** | 45 | <sub>Chengdu,China</sub> |
+| 127 | [JessYan](https://github.com/JessYanCoding) <sub>&#64;JessYanCoding</sub> | **4,179** | 45 | <sub>Chengdu,China</sub> |
 | 128 | [youkaichao](https://github.com/youkaichao) <sub>&#64;youkaichao</sub> | **4,177** | 79 | <sub>Beijing, China</sub> |
 | 129 | [Jimmy Song](https://github.com/rootsongjc) <sub>&#64;rootsongjc</sub> | **4,169** | 50 | <sub>Beijing, China</sub> |
 | 130 | [Shaojin Wen](https://github.com/wenshao) <sub>&#64;wenshao</sub> | **4,155** | 143 | <sub>Hangzhou, Zhejiang, China</sub> |
@@ -1172,8 +1172,8 @@
 | 522 | [吴多益](https://github.com/nwind) <sub>&#64;nwind</sub> | **1,345** | 28 | <sub>Beijing</sub> |
 | 523 | [咖啡伴侣](https://github.com/YueChan) <sub>&#64;YueChan</sub> | **1,345** | 4 | <sub>Peking</sub> |
 | 524 | [梁飞](https://github.com/liangfei0201) <sub>&#64;liangfei0201</sub> | **1,344** | 2 | <sub>Hangzhou, China</sub> |
-| 525 | [YuKongA](https://github.com/YuKongA) <sub>&#64;YuKongA</sub> | **1,339** | 68 | <sub>China</sub> |
-| 526 | [Dongdong Tian](https://github.com/seisman) <sub>&#64;seisman</sub> | **1,339** | 37 | <sub>Wuhan, China</sub> |
+| 525 | [Dongdong Tian](https://github.com/seisman) <sub>&#64;seisman</sub> | **1,340** | 37 | <sub>Wuhan, China</sub> |
+| 526 | [YuKongA](https://github.com/YuKongA) <sub>&#64;YuKongA</sub> | **1,339** | 68 | <sub>China</sub> |
 | 527 | [GoSSIP&#64;SJTU](https://github.com/GoSSIP-SJTU) <sub>&#64;GoSSIP-SJTU</sub> | **1,335** | 11 | <sub>Shanghai, China</sub> |
 | 528 | [Joker](https://github.com/pcqpcq) <sub>&#64;pcqpcq</sub> | **1,333** | 36 | <sub>Fuzhou, China</sub> |
 | 529 | [coderyi](https://github.com/coderyi) <sub>&#64;coderyi</sub> | **1,332** | 57 | <sub>Hangzhou, China</sub> |
@@ -1374,7 +1374,7 @@
 | 724 | [杨尚川](https://github.com/ysc) <sub>&#64;ysc</sub> | **1,024** | 30 | <sub>Beijing, China</sub> |
 | 725 | [Zayn Hao](https://github.com/EryouHao) <sub>&#64;EryouHao</sub> | **1,023** | 146 | <sub>Beijing China</sub> |
 | 726 | [YuanXin](https://github.com/dongyuanxin) <sub>&#64;dongyuanxin</sub> | **1,023** | 60 | <sub>Hangzhou, China</sub> |
-| 727 | [Jianwu Gao](https://github.com/Gracker) <sub>&#64;Gracker</sub> | **1,022** | 80 | <sub>China</sub> |
+| 727 | [Jianwu Gao](https://github.com/Gracker) <sub>&#64;Gracker</sub> | **1,021** | 80 | <sub>China</sub> |
 | 728 | [Corey Chiu](https://github.com/iAmCorey) <sub>&#64;iAmCorey</sub> | **1,019** | 55 | <sub>CHN, Guangdong Shenzhen</sub> |
 | 729 | [Evan Zhou](https://github.com/coocood) <sub>&#64;coocood</sub> | **1,019** | 52 | <sub>Beijing, China</sub> |
 | 730 | [程序员考公](https://github.com/coder2gwy) <sub>&#64;coder2gwy</sub> | **1,019** | 1 | <sub>中国</sub> |
@@ -1431,7 +1431,7 @@
 | 773 | [Owen](https://github.com/theowenyoung) <sub>&#64;theowenyoung</sub> | **975** | 231 | <sub>Shanghai</sub> |
 | 774 | [qingmei2](https://github.com/qingmei2) <sub>&#64;qingmei2</sub> | **975** | 93 | <sub>Chengdu, Sichuan, China</sub> |
 | 775 | [Arthals](https://github.com/zhuozhiyongde) <sub>&#64;zhuozhiyongde</sub> | **974** | 86 | <sub>Beijing, China</sub> |
-| 776 | [Netcan](https://github.com/netcan) <sub>&#64;netcan</sub> | **973** | 82 | <sub>Shanghai, China</sub> |
+| 776 | [Netcan](https://github.com/netcan) <sub>&#64;netcan</sub> | **974** | 82 | <sub>Shanghai, China</sub> |
 | 777 | [Nzix](https://github.com/nondanee) <sub>&#64;nondanee</sub> | **973** | 54 | <sub>Hangzhou, China</sub> |
 | 778 | [David Cai](https://github.com/DavidCai1111) <sub>&#64;DavidCai1111</sub> | **972** | 169 | <sub>Shanghai, China</sub> |
 | 779 | [WangJie](https://github.com/wangjiegulu) <sub>&#64;wangjiegulu</sub> | **971** | 61 | <sub>Hangzhou, China</sub> |

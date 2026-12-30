@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 948</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 951</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1261,10 +1261,10 @@
 | 611 | [Arnold Josias Bertrand Mejia](https://github.com/JosBer258) <sub>&#64;JosBer258</sub> | **4** | 9 | <sub>Tegucigalpa, Honduras</sub> |
 | 612 | [José Mauricio Perdomo](https://github.com/josemperdomoz) <sub>&#64;josemperdomoz</sub> | **4** | 9 | <sub>Tegucigalpa ,Honduras</sub> |
 | 613 | [LoximtoMedina](https://github.com/LoximtoMedina) <sub>&#64;LoximtoMedina</sub> | **4** | 9 | <sub>Comayagua, Comayagua, Honduras</sub> |
-| 614 | [Mau](https://github.com/MauriJHN) <sub>&#64;MauriJHN</sub> | **4** | 9 | <sub>Honduras</sub> |
-| 615 | [Saúl Guzmán](https://github.com/saulgs) <sub>&#64;saulgs</sub> | **4** | 9 | <sub>Tegucigalpa, Francisco Morazán,…</sub> |
-| 616 | [Jahn Carlos Najera](https://github.com/JahnCa1501) <sub>&#64;JahnCa1501</sub> | **4** | 8 | <sub>Honduras, Olancho</sub> |
-| 617 | [Jairo Martínez](https://github.com/jairomartinez) <sub>&#64;jairomartinez</sub> | **4** | 8 | <sub>Honduras</sub> |
+| 614 | [Saúl Guzmán](https://github.com/saulgs) <sub>&#64;saulgs</sub> | **4** | 9 | <sub>Tegucigalpa, Francisco Morazán,…</sub> |
+| 615 | [Jahn Carlos Najera](https://github.com/JahnCa1501) <sub>&#64;JahnCa1501</sub> | **4** | 8 | <sub>Honduras, Olancho</sub> |
+| 616 | [Jairo Martínez](https://github.com/jairomartinez) <sub>&#64;jairomartinez</sub> | **4** | 8 | <sub>Honduras</sub> |
+| 617 | [Mau](https://github.com/MauriJHN) <sub>&#64;MauriJHN</sub> | **4** | 8 | <sub>Honduras</sub> |
 | 618 | [Jesús Calderón](https://github.com/Jsus03) <sub>&#64;Jsus03</sub> | **4** | 7 | <sub>Honduras</sub> |
 | 619 | [Carlos Pineda](https://github.com/Pineda04) <sub>&#64;Pineda04</sub> | **4** | 7 | <sub>Santa Rosa de Copán, Honduras</sub> |
 | 620 | [Samuel Oviedo](https://github.com/SamuelOviedo) <sub>&#64;SamuelOviedo</sub> | **4** | 7 | <sub>Siguatepeque, Comayagua</sub> |

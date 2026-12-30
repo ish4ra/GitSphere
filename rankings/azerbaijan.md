@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/ufazien"><b>martian56/ufazien</b></a><br><sub>Student platform for UFAZ: GPA and average calculators, blog, community with real-time chat, web hosting for student pr…</sub></td>
 <td align="right"><b>68</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>

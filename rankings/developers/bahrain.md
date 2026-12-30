@@ -908,8 +908,8 @@
 | 266 | [Kawthar Mohammad](https://github.com/Kawthara-M) <sub>&#64;Kawthara-M</sub> | **4** | 13 | <sub>Bahrain</sub> |
 | 267 | [Rashid Khalaf](https://github.com/rashid65) <sub>&#64;rashid65</sub> | **4** | 12 | <sub>Bahrain</sub> |
 | 268 | [Ali Khamis](https://github.com/3looy-hubs) <sub>&#64;3looy-hubs</sub> | **4** | 11 | <sub>Bahrain</sub> |
-| 269 | [Hajar Aljafen](https://github.com/Haaljafen) <sub>&#64;Haaljafen</sub> | **4** | 11 | <sub>Bahrain</sub> |
-| 270 | [AhmedAldakheel](https://github.com/AhmedAldakheel) <sub>&#64;AhmedAldakheel</sub> | **4** | 9 | <sub>Bahrain</sub> |
+| 269 | [AhmedAldakheel](https://github.com/AhmedAldakheel) <sub>&#64;AhmedAldakheel</sub> | **4** | 11 | <sub>Bahrain</sub> |
+| 270 | [Hajar Aljafen](https://github.com/Haaljafen) <sub>&#64;Haaljafen</sub> | **4** | 11 | <sub>Bahrain</sub> |
 | 271 | [Hasan](https://github.com/dabson31) <sub>&#64;dabson31</sub> | **4** | 9 | <sub>Bahrain</sub> |
 | 272 | [Fatima Alansari](https://github.com/falansari) <sub>&#64;falansari</sub> | **4** | 9 | <sub>Bahrain</sub> |
 | 273 | [Mohamed Elmezughi](https://github.com/M7MD1315) <sub>&#64;M7MD1315</sub> | **4** | 9 | <sub>Bahrain</sub> |

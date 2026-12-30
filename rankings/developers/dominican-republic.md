@@ -1209,7 +1209,7 @@
 | 559 | [José Ortega](https://github.com/Stiinger) <sub>&#64;Stiinger</sub> | **14** | 0 | <sub>Dominican Republic</sub> |
 | 560 | [john6847](https://github.com/john6847) <sub>&#64;john6847</sub> | **13** | 144 | <sub>Santiago de los Caballeros</sub> |
 | 561 | [missaelcv](https://github.com/missaelcv) <sub>&#64;missaelcv</sub> | **13** | 89 | <sub>Santiago de los Caballeros</sub> |
-| 562 | [Felipe Ramírez](https://github.com/Zelzazor) <sub>&#64;Zelzazor</sub> | **13** | 84 | <sub>Santo Domingo de Guzmán, Distri…</sub> |
+| 562 | [Felipe Ramírez](https://github.com/Zelzazor) <sub>&#64;Zelzazor</sub> | **13** | 85 | <sub>Santo Domingo de Guzmán, Distri…</sub> |
 | 563 | [Edwin Marte Torres](https://github.com/em-torres) <sub>&#64;em-torres</sub> | **13** | 72 | <sub>Puerto Plata, Dominican Republic</sub> |
 | 564 | [Diego Ivan Perez Michel](https://github.com/diegomichell) <sub>&#64;diegomichell</sub> | **13** | 68 | <sub>Dominican Republic, City Santo…</sub> |
 | 565 | [Shinhyo B O](https://github.com/ShinhyoBelok) <sub>&#64;ShinhyoBelok</sub> | **13** | 62 | <sub>Dominican Republic</sub> |
@@ -1686,7 +1686,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,030 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 130 of 134 in round 1.
+- **Location discovery:** term 133 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

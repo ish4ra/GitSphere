@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/Ydiboras04"><img src="https://avatars.githubusercontent.com/u/218462244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ydiboras04"><b>Nomeny Mitia ANDRIAMAHEVA</b></a><br><sub>&#64;Ydiboras04</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">22</td>
+<td><sub>Madagascar, Antananarivo</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/Nick-Kevin"><img src="https://avatars.githubusercontent.com/u/105573289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-Kevin"><b>Nick Kevin RAZAFINIRINA</b></a><br><sub>&#64;Nick-Kevin</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">39</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/Ydiboras04"><img src="https://avatars.githubusercontent.com/u/218462244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ydiboras04"><b>Nomeny Mitia ANDRIAMAHEVA</b></a><br><sub>&#64;Ydiboras04</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">21</td>
-<td><sub>Madagascar, Antananarivo</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,002 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,999 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 136 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

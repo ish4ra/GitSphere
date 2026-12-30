@@ -1482,9 +1482,9 @@
 | 824 | [Расулов Алиджон](https://github.com/alirasssulov-crypto) <sub>&#64;alirasssulov-crypto</sub> | **0** | 14 | <sub>Dushanbe, Tajikistan</sub> |
 | 825 | [Жахонгир Джураев](https://github.com/JahongirJuraev) <sub>&#64;JahongirJuraev</sub> | **0** | 14 | <sub>Таджикистан</sub> |
 | 826 | [Parviz](https://github.com/MkGold-Programmist) <sub>&#64;MkGold-Programmist</sub> | **0** | 14 | <sub>Tajikistan</sub> |
-| 827 | [Emomali Abdulloev](https://github.com/texnik-texnik) <sub>&#64;texnik-texnik</sub> | **0** | 14 | <sub>Tajikistan</sub> |
-| 828 | [Musoev Muhammadjon](https://github.com/MuhammadMusa1) <sub>&#64;MuhammadMusa1</sub> | **0** | 13 | <sub>Таджикистан</sub> |
-| 829 | [Zuhur](https://github.com/orifzodazuhur2-spec) <sub>&#64;orifzodazuhur2-spec</sub> | **0** | 13 | <sub>Tajikistan</sub> |
+| 827 | [Zuhur](https://github.com/orifzodazuhur2-spec) <sub>&#64;orifzodazuhur2-spec</sub> | **0** | 14 | <sub>Tajikistan</sub> |
+| 828 | [Emomali Abdulloev](https://github.com/texnik-texnik) <sub>&#64;texnik-texnik</sub> | **0** | 14 | <sub>Tajikistan</sub> |
+| 829 | [Musoev Muhammadjon](https://github.com/MuhammadMusa1) <sub>&#64;MuhammadMusa1</sub> | **0** | 13 | <sub>Таджикистан</sub> |
 | 830 | [BP08](https://github.com/bahrom0) <sub>&#64;bahrom0</sub> | **0** | 12 | <sub>Tajikistan</sub> |
 | 831 | [Kolado](https://github.com/kolado112) <sub>&#64;kolado112</sub> | **0** | 12 | <sub>Tajikistan</sub> |
 | 832 | [Muhammadali](https://github.com/kurbanovmuhammadali) <sub>&#64;kurbanovmuhammadali</sub> | **0** | 12 | <sub>Tajikistan</sub> |

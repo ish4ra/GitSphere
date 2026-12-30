@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/orangci"><img src="https://avatars.githubusercontent.com/u/90866414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orangci"><b>orangci</b></a><br><sub>&#64;orangci</sub></td>
-<td align="right"><b>193</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">7</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -930,7 +930,7 @@
 | 288 | [Hoda Kamal](https://github.com/hodakamal) <sub>&#64;hodakamal</sub> | **53** | 4 | <sub>Riyadh, Saudi Arabia</sub> |
 | 289 | [Biswabijaya Samal](https://github.com/biswabijaya) <sub>&#64;biswabijaya</sub> | **52** | 182 | <sub>Dammam, Saudi Arabia</sub> |
 | 290 | [Abdullah AlGhamdi](https://github.com/AbdullahMu) <sub>&#64;AbdullahMu</sub> | **52** | 130 | <sub>Riyadh, Saudi Arabia</sub> |
-| 291 | [FAISAL](https://github.com/200-0K) <sub>&#64;200-0K</sub> | **52** | 33 | <sub>Kingdom of Saudi Arabia</sub> |
+| 291 | [FAISAL](https://github.com/200-0K) <sub>&#64;200-0K</sub> | **52** | 35 | <sub>Kingdom of Saudi Arabia</sub> |
 | 292 | [Bahaa](https://github.com/0xffvirus) <sub>&#64;0xffvirus</sub> | **51** | 51 | <sub>Dammam, Saudi Arabia</sub> |
 | 293 | [Muhammad Zahid](https://github.com/khanzahid) <sub>&#64;khanzahid</sub> | **51** | 19 | <sub>Jeddah, Saudi Arabia</sub> |
 | 294 | [Abdullah Alghamdi](https://github.com/abdullahriad-alghamdi) <sub>&#64;abdullahriad-alghamdi</sub> | **51** | 11 | <sub>Dammam, Eastern Province, Saudi…</sub> |
@@ -997,19 +997,19 @@
 | 355 | [void](https://github.com/voidksa) <sub>&#64;voidksa</sub> | **41** | 13 | <sub>Saudi Arabia</sub> |
 | 356 | [Salman Al-Ghamdi](https://github.com/SalmanYG) <sub>&#64;SalmanYG</sub> | **41** | 12 | <sub>Dammam, Saudi Arabia</sub> |
 | 357 | [Muhammad Hassan](https://github.com/MrHassanKhan) <sub>&#64;MrHassanKhan</sub> | **40** | 194 | <sub>Saudi Arabia</sub> |
-| 358 | [Huthaifah Mustafa](https://github.com/hsul4n) <sub>&#64;hsul4n</sub> | **40** | 22 | <sub>Riyadh, Saudi Arabia</sub> |
-| 359 | [Mustafa Alsihati](https://github.com/MustafaAlsihati) <sub>&#64;MustafaAlsihati</sub> | **40** | 18 | <sub>Eastern Province, Saudi Arabia</sub> |
-| 360 | [RISC LAB at KAUST](https://github.com/risckaust) <sub>&#64;risckaust</sub> | **40** | 11 | <sub>Saudi Arabia</sub> |
-| 361 | [Mohamad Mansour](https://github.com/Mhmd-Mansour) <sub>&#64;Mhmd-Mansour</sub> | **40** | 7 | <sub>Saudi Arabia, Jeddah</sub> |
-| 362 | [SamiDahlawi](https://github.com/Samidahlawi) <sub>&#64;Samidahlawi</sub> | **39** | 110 | <sub>Saudi Arabia</sub> |
-| 363 | [Omer Elkhalifa](https://github.com/omer358) <sub>&#64;omer358</sub> | **39** | 98 | <sub>Saudi Arabia</sub> |
-| 364 | [Mohammed Terfa](https://github.com/mohammedterfa) <sub>&#64;mohammedterfa</sub> | **39** | 57 | <sub>Saudi Arabia, Riyadh</sub> |
-| 365 | [Abdulaziz](https://github.com/ajf-sa) <sub>&#64;ajf-sa</sub> | **39** | 50 | <sub>Riyadh Saudi Arabia</sub> |
-| 366 | [Fahd Allebdi](https://github.com/f22hd) <sub>&#64;f22hd</sub> | **39** | 48 | <sub>Saudi Arabia</sub> |
-| 367 | [Waleed Ahmed](https://github.com/WaleedLab) <sub>&#64;WaleedLab</sub> | **39** | 44 | <sub>Saudi Arabia</sub> |
-| 368 | [Adel Amgad](https://github.com/polaamgad88) <sub>&#64;polaamgad88</sub> | **39** | 41 | <sub>Riyadh, Saudi Arabia</sub> |
-| 369 | [Abdulaziz Alobaili](https://github.com/alobaili) <sub>&#64;alobaili</sub> | **39** | 34 | <sub>Riyadh, Saudi Arabia</sub> |
-| 370 | [Albaraa Hasan](https://github.com/Null78) <sub>&#64;Null78</sub> | **39** | 33 | <sub>Riyadh, Saudi Arabia</sub> |
+| 358 | [Albaraa Hasan](https://github.com/Null78) <sub>&#64;Null78</sub> | **40** | 33 | <sub>Riyadh, Saudi Arabia</sub> |
+| 359 | [Huthaifah Mustafa](https://github.com/hsul4n) <sub>&#64;hsul4n</sub> | **40** | 22 | <sub>Riyadh, Saudi Arabia</sub> |
+| 360 | [Mustafa Alsihati](https://github.com/MustafaAlsihati) <sub>&#64;MustafaAlsihati</sub> | **40** | 18 | <sub>Eastern Province, Saudi Arabia</sub> |
+| 361 | [RISC LAB at KAUST](https://github.com/risckaust) <sub>&#64;risckaust</sub> | **40** | 11 | <sub>Saudi Arabia</sub> |
+| 362 | [Mohamad Mansour](https://github.com/Mhmd-Mansour) <sub>&#64;Mhmd-Mansour</sub> | **40** | 7 | <sub>Saudi Arabia, Jeddah</sub> |
+| 363 | [SamiDahlawi](https://github.com/Samidahlawi) <sub>&#64;Samidahlawi</sub> | **39** | 110 | <sub>Saudi Arabia</sub> |
+| 364 | [Omer Elkhalifa](https://github.com/omer358) <sub>&#64;omer358</sub> | **39** | 98 | <sub>Saudi Arabia</sub> |
+| 365 | [Mohammed Terfa](https://github.com/mohammedterfa) <sub>&#64;mohammedterfa</sub> | **39** | 57 | <sub>Saudi Arabia, Riyadh</sub> |
+| 366 | [Abdulaziz](https://github.com/ajf-sa) <sub>&#64;ajf-sa</sub> | **39** | 50 | <sub>Riyadh Saudi Arabia</sub> |
+| 367 | [Fahd Allebdi](https://github.com/f22hd) <sub>&#64;f22hd</sub> | **39** | 48 | <sub>Saudi Arabia</sub> |
+| 368 | [Waleed Ahmed](https://github.com/WaleedLab) <sub>&#64;WaleedLab</sub> | **39** | 44 | <sub>Saudi Arabia</sub> |
+| 369 | [Adel Amgad](https://github.com/polaamgad88) <sub>&#64;polaamgad88</sub> | **39** | 41 | <sub>Riyadh, Saudi Arabia</sub> |
+| 370 | [Abdulaziz Alobaili](https://github.com/alobaili) <sub>&#64;alobaili</sub> | **39** | 34 | <sub>Riyadh, Saudi Arabia</sub> |
 | 371 | [Meshal Alamr](https://github.com/MeshalAlamr) <sub>&#64;MeshalAlamr</sub> | **39** | 16 | <sub>Riyadh, Saudi Arabia</sub> |
 | 372 | [Bassam A.](https://github.com/mutairibassam) <sub>&#64;mutairibassam</sub> | **39** | 13 | <sub>Saudi Arabia</sub> |
 | 373 | [Alamin developer](https://github.com/Alamin15239) <sub>&#64;Alamin15239</sub> | **39** | 4 | <sub>Saudi Arabia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,396 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,388 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

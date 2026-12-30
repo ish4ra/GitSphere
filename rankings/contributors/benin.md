@@ -6,20 +6,20 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 1,000</sub> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 1,000</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;167k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;167k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BJ.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>18 Dec 2025</b> to <b>18 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>30 Dec 2025</b> to <b>30 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SteveAsterAfovo"><img src="https://avatars.githubusercontent.com/u/72698973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SteveAsterAfovo"><b>Steve Aster AFOVO</b></a><br><sub>&#64;SteveAsterAfovo · 5 followers</sub></td>
-<td align="right"><b>16,748</b></td>
-<td align="right">16,738</td>
+<td align="right"><b>16,873</b></td>
+<td align="right">16,863</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Ronaldo-F-dev"><img src="https://avatars.githubusercontent.com/u/92430393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ronaldo-F-dev"><b>Ronaldo Awademe</b></a><br><sub>&#64;Ronaldo-F-dev · 20 followers</sub></td>
-<td align="right"><b>3,693</b></td>
-<td align="right">3,375</td>
-<td align="right">291</td>
+<td align="right"><b>4,028</b></td>
+<td align="right">3,702</td>
+<td align="right">292</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -1870,7 +1870,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Enagnon Ulrich Gislain Segla](https://github.com/malcomx2022) <sub>&#64;malcomx2022</sub> | **1,300** | #6 |
 | 🥈 | [Hippo](https://github.com/Buta-ta) <sub>&#64;Buta-ta</sub> | **787** | #5 |
-| 🥉 | [Ronaldo Awademe](https://github.com/Ronaldo-F-dev) <sub>&#64;Ronaldo-F-dev</sub> | **291** | #3 |
+| 🥉 | [Ronaldo Awademe](https://github.com/Ronaldo-F-dev) <sub>&#64;Ronaldo-F-dev</sub> | **292** | #3 |
 | 4 | [ANIMASHAUN Michael](https://github.com/michael-on-code) <sub>&#64;michael-on-code</sub> | **255** | #15 |
 | 5 | [Octave BAHOUN-HOUTOUKPE](https://github.com/octavebahoun) <sub>&#64;octavebahoun</sub> | **235** | #8 |
 | 6 | [Raphael Avocegamou](https://github.com/Raphjacksun7) <sub>&#64;Raphjacksun7</sub> | **199** | #72 |
@@ -1920,8 +1920,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,462 of 1,469 discovered developers (7 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 1,464 of 1,464 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

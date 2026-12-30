@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><img src="https://github.com/barq-al-layl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barq-al-layl/Burkan"><b>barq-al-layl/Burkan</b></a><br><sub>Keeps the Vulkan renderer active on Samsung Galaxy S23 phones after every restart, without a computer or root.</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">2</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/mared4reall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mared4reall/Floating-Context-Panels"><b>mared4reall/Floating-Context-Panels</b></a><br><sub>Best Open-Source ContextUI 2026: Hover Panels and Live Theming for Roblox UI</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">0</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><img src="https://github.com/barq-al-layl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barq-al-layl/Burkan"><b>barq-al-layl/Burkan</b></a><br><sub>Keeps the Vulkan renderer active on Samsung Galaxy S23 phones after every restart, without a computer or root.</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">2</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -734,12 +734,12 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 645 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
 | No language detected | 14 | █████▉ | 288 | #14 <a href="https://github.com/absholi7ly/Bypass-authentication-GitHub-Enterprise-Server">absholi7ly/Bypass-authentication-GitHub…</a> |
-| Kotlin | 8 | ███▍ | 538 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
+| Kotlin | 8 | ███▍ | 539 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
 | JavaScript | 8 | ███▍ | 171 | #15 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
 | Dart | 8 | ███▍ | 135 | #42 <a href="https://github.com/Nojaid-Ad/Nojaid-Ad-Calorie">Nojaid-Ad/Nojaid-Ad-Calorie</a> |
 | PHP | 7 | ███ | 140 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
 | TypeScript | 5 | ██▏ | 152 | #13 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
-| HTML | 4 | █▋ | 127 | #8 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
+| HTML | 4 | █▋ | 127 | #9 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
 | Java | 4 | █▋ | 83 | #27 <a href="https://github.com/CyreneLauncher/CyreneLauncher">CyreneLauncher/CyreneLauncher</a> |
 | Shell | 3 | █▎ | 172 | #4 <a href="https://github.com/qw46478/BlackHacker">qw46478/BlackHacker</a> |
 | C# | 3 | █▎ | 124 | #7 <a href="https://github.com/omsharp/BetterComments">omsharp/BetterComments</a> |

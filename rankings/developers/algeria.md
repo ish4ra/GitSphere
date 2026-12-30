@@ -778,13 +778,13 @@
 | 144 | [Walid Lamraoui](https://github.com/dzc0d3r) <sub>&#64;dzc0d3r</sub> | **112** | 194 | <sub>Algiers, Algeria</sub> |
 | 145 | [Amine Khalil](https://github.com/kittisaksrisuwan) <sub>&#64;kittisaksrisuwan</sub> | **112** | 15 | <sub>Algiers, Algeria</sub> |
 | 146 | [Ayoub Benderdouch](https://github.com/Ayoubbenderdouch) <sub>&#64;Ayoubbenderdouch</sub> | **111** | 115 | <sub>Algerien</sub> |
-| 147 | [Tayeb](https://github.com/lumbrjx) <sub>&#64;lumbrjx</sub> | **111** | 47 | <sub>Algeria</sub> |
+| 147 | [Tayeb](https://github.com/lumbrjx) <sub>&#64;lumbrjx</sub> | **111** | 48 | <sub>Algeria</sub> |
 | 148 | [Khalil Stark](https://github.com/KhaliLounis) <sub>&#64;KhaliLounis</sub> | **111** | 12 | <sub>Algeria</sub> |
-| 149 | [Mouayed Keziz](https://github.com/mouayed-keziz) <sub>&#64;mouayed-keziz</sub> | **110** | 51 | <sub>Khenchela, Algeria</sub> |
-| 150 | [bcx](https://github.com/Amine-bc) <sub>&#64;Amine-bc</sub> | **110** | 14 | <sub>Algiers, Algeria</sub> |
-| 151 | [Nassima Chelik](https://github.com/Chelik-Nassima) <sub>&#64;Chelik-Nassima</sub> | **110** | 6 | <sub>Algeria, Tiaret</sub> |
-| 152 | [Oussama Messabih](https://github.com/th3happybit) <sub>&#64;th3happybit</sub> | **109** | 80 | <sub>Algeria</sub> |
-| 153 | [Ali BOUZENA](https://github.com/bouzenaali) <sub>&#64;bouzenaali</sub> | **109** | 60 | <sub>Bejaia, Algeria</sub> |
+| 149 | [Ali BOUZENA](https://github.com/bouzenaali) <sub>&#64;bouzenaali</sub> | **110** | 60 | <sub>Bejaia, Algeria</sub> |
+| 150 | [Mouayed Keziz](https://github.com/mouayed-keziz) <sub>&#64;mouayed-keziz</sub> | **110** | 51 | <sub>Khenchela, Algeria</sub> |
+| 151 | [bcx](https://github.com/Amine-bc) <sub>&#64;Amine-bc</sub> | **110** | 14 | <sub>Algiers, Algeria</sub> |
+| 152 | [Nassima Chelik](https://github.com/Chelik-Nassima) <sub>&#64;Chelik-Nassima</sub> | **110** | 6 | <sub>Algeria, Tiaret</sub> |
+| 153 | [Oussama Messabih](https://github.com/th3happybit) <sub>&#64;th3happybit</sub> | **109** | 80 | <sub>Algeria</sub> |
 | 154 | [Zakaria](https://github.com/zaki031) <sub>&#64;zaki031</sub> | **107** | 21 | <sub>Oran, Algeria</sub> |
 | 155 | [Abdelouahab Djoudi](https://github.com/djoudi) <sub>&#64;djoudi</sub> | **106** | 1,080 | <sub>Alger Algeria</sub> |
 | 156 | [benassloun abdallah](https://github.com/BenAbdou1001) <sub>&#64;BenAbdou1001</sub> | **106** | 25 | <sub>Algeria,Alger</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 19 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 19 followers.
 - **Location discovery:** term 18 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

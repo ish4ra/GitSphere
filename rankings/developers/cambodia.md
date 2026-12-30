@@ -185,16 +185,16 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/jensendarren"><img src="https://avatars.githubusercontent.com/u/165351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jensendarren"><b>Darren Jensen</b></a><br><sub>&#64;jensendarren</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">74</td>
+<td><a href="https://github.com/TaiNgonheng"><img src="https://avatars.githubusercontent.com/u/141310795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaiNgonheng"><b>Marine</b></a><br><sub>&#64;TaiNgonheng</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">58</td>
 <td><sub>Phnom Penh</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/TaiNgonheng"><img src="https://avatars.githubusercontent.com/u/141310795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaiNgonheng"><b>Marine</b></a><br><sub>&#64;TaiNgonheng</sub></td>
+<td><a href="https://github.com/jensendarren"><img src="https://avatars.githubusercontent.com/u/165351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jensendarren"><b>Darren Jensen</b></a><br><sub>&#64;jensendarren</sub></td>
 <td align="right"><b>111</b></td>
-<td align="right">58</td>
+<td align="right">74</td>
 <td><sub>Phnom Penh</sub></td>
 </tr>
 <tr>
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,448 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 65 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

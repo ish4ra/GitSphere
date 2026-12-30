@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bep"><img src="https://avatars.githubusercontent.com/u/394382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bep"><b>Bjørn Erik Pedersen</b></a><br><sub>&#64;bep</sub></td>
-<td align="right"><b>2,539</b></td>
+<td align="right"><b>2,540</b></td>
 <td align="right">368</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/sarahfossheim"><img src="https://avatars.githubusercontent.com/u/10811350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarahfossheim"><b>Sarah Fossheim</b></a><br><sub>&#64;sarahfossheim</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>412</b></td>
 <td align="right">24</td>
 <td><sub>Oslo</sub></td>
 </tr>
@@ -1032,12 +1032,12 @@
 | 390 | [Roy Berntsen](https://github.com/RoyBerntsenDesign) <sub>&#64;RoyBerntsenDesign</sub> | **109** | 7 | <sub>Oslo, Norway</sub> |
 | 391 | [Mrtn](https://github.com/MartinIngesen) <sub>&#64;MartinIngesen</sub> | **108** | 44 | <sub>Norway</sub> |
 | 392 | [even westvang](https://github.com/evenwestvang) <sub>&#64;evenwestvang</sub> | **108** | 29 | <sub>Oslo, Norway</sub> |
-| 393 | [Michael R. P. Ragazzon](https://github.com/mikke89) <sub>&#64;mikke89</sub> | **108** | 13 | <sub>Oslo, Norway</sub> |
-| 394 | [Hein Andre Grønnestad](https://github.com/hagronnestad) <sub>&#64;hagronnestad</sub> | **107** | 46 | <sub>Norway</sub> |
-| 395 | [Anton Solbjørg](https://github.com/Notnaton) <sub>&#64;Notnaton</sub> | **107** | 32 | <sub>Norway</sub> |
-| 396 | [Joe Bayer](https://github.com/joexbayer) <sub>&#64;joexbayer</sub> | **107** | 29 | <sub>Norway</sub> |
-| 397 | [Christian Neverdal](https://github.com/flyrev) <sub>&#64;flyrev</sub> | **107** | 22 | <sub>Trondheim, Norway</sub> |
-| 398 | [Fredrik Eilertsen](https://github.com/fredeil) <sub>&#64;fredeil</sub> | **107** | 19 | <sub>Tromsø, Norway</sub> |
+| 393 | [Fredrik Eilertsen](https://github.com/fredeil) <sub>&#64;fredeil</sub> | **108** | 19 | <sub>Tromsø, Norway</sub> |
+| 394 | [Michael R. P. Ragazzon](https://github.com/mikke89) <sub>&#64;mikke89</sub> | **108** | 13 | <sub>Oslo, Norway</sub> |
+| 395 | [Hein Andre Grønnestad](https://github.com/hagronnestad) <sub>&#64;hagronnestad</sub> | **107** | 46 | <sub>Norway</sub> |
+| 396 | [Anton Solbjørg](https://github.com/Notnaton) <sub>&#64;Notnaton</sub> | **107** | 32 | <sub>Norway</sub> |
+| 397 | [Joe Bayer](https://github.com/joexbayer) <sub>&#64;joexbayer</sub> | **107** | 29 | <sub>Norway</sub> |
+| 398 | [Christian Neverdal](https://github.com/flyrev) <sub>&#64;flyrev</sub> | **107** | 22 | <sub>Trondheim, Norway</sub> |
 | 399 | [Kristina Devochko](https://github.com/guidemetothemoon) <sub>&#64;guidemetothemoon</sub> | **107** | 16 | <sub>Norway</sub> |
 | 400 | [Leif Olsen](https://github.com/leifoolsen) <sub>&#64;leifoolsen</sub> | **107** | 4 | <sub>Norway</sub> |
 | 401 | [Nikolai Røed Kristiansen](https://github.com/nikolaik) <sub>&#64;nikolaik</sub> | **106** | 142 | <sub>Oslo, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,440 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,434 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

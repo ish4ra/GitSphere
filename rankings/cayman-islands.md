@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/Manouchehri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manouchehri/bash-WSL-context-menu"><b>Manouchehri/bash-WSL-context-menu</b></a><br><sub>Adds a &quot;Bash&quot; context menu option in Windows Explorer.</sub></td>
 <td align="right"><b>68</b></td>
-<td align="right">11</td>
+<td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>

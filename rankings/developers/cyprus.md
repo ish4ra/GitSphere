@@ -879,7 +879,7 @@
 | 245 | [Sergei Tachenov](https://github.com/stachenov) <sub>&#64;stachenov</sub> | **36** | 28 | <sub>Paphos, Cyprus</sub> |
 | 246 | [Roman Voropaev](https://github.com/roma-guru) <sub>&#64;roma-guru</sub> | **36** | 25 | <sub>Larnaca</sub> |
 | 247 | [Andrew Pogrebnoi](https://github.com/dAdAbird) <sub>&#64;dAdAbird</sub> | **36** | 22 | <sub>Limassol, Cyprus</sub> |
-| 248 | [Chrysovalantis Constantinou](https://github.com/cconsta1) <sub>&#64;cconsta1</sub> | **36** | 17 | <sub>Cyprus, open to relocation</sub> |
+| 248 | [Chrysovalantis Constantinou](https://github.com/cconsta1) <sub>&#64;cconsta1</sub> | **36** | 19 | <sub>Cyprus, open to relocation</sub> |
 | 249 | [Alexander Bolshakov](https://github.com/spacepatcher) <sub>&#64;spacepatcher</sub> | **36** | 16 | <sub>Limassol, Cyprus</sub> |
 | 250 | [Eugene Pakhomov](https://github.com/p-himik) <sub>&#64;p-himik</sub> | **35** | 59 | <sub>Cyprus</sub> |
 
@@ -1687,8 +1687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,214 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 83 of 105 in round 1.
+- Organizations are excluded. 2,215 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 86 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

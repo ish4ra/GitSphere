@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">76</td>
 <td><sub>West, Cameroon</sub></td>
 </tr>
@@ -1394,7 +1394,7 @@
 | 744 | [dev237](https://github.com/chendjou237) <sub>&#64;chendjou237</sub> | **8** | 94 | <sub>Cameroon</sub> |
 | 745 | [Binel binel](https://github.com/binel01) <sub>&#64;binel01</sub> | **8** | 92 | <sub>Douala, Cameroon</sub> |
 | 746 | [thierry dev](https://github.com/Chuina12) <sub>&#64;Chuina12</sub> | **8** | 87 | <sub>Douala-cameroun</sub> |
-| 747 | [hotschmoe](https://github.com/hotschmoe) <sub>&#64;hotschmoe</sub> | **8** | 79 | <sub>Southwest</sub> |
+| 747 | [hotschmoe](https://github.com/hotschmoe) <sub>&#64;hotschmoe</sub> | **8** | 81 | <sub>Southwest</sub> |
 | 748 | [Jean-Emilien Massoda](https://github.com/J-Massoda) <sub>&#64;J-Massoda</sub> | **8** | 79 | <sub>Buea, Cameroon</sub> |
 | 749 | [TIENTCHEU Israel Braselin🇨🇲🇧🇯](https://github.com/TilStack) <sub>&#64;TilStack</sub> | **8** | 79 | <sub>Douala-Cameroun</sub> |
 | 750 | [Enow Divine](https://github.com/enowdivine) <sub>&#64;enowdivine</sub> | **8** | 73 | <sub>Buea, Cameroon</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 51 of 115 in round 1.
+- Organizations are excluded. 2,424 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 54 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

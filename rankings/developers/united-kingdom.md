@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mattpocock"><img src="https://avatars.githubusercontent.com/u/28293365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattpocock"><b>Matt Pocock</b></a><br><sub>&#64;mattpocock</sub></td>
-<td align="right"><b>62,272</b></td>
+<td align="right"><b>62,299</b></td>
 <td align="right">228</td>
 <td><sub>Oxfordshire</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/milsaware"><img src="https://avatars.githubusercontent.com/u/95859352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milsaware"><b>milsaware</b></a><br><sub>&#64;milsaware</sub></td>
-<td align="right"><b>6,061</b></td>
+<td align="right"><b>6,057</b></td>
 <td align="right">23</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
@@ -1151,8 +1151,8 @@
 | 501 | [bitbrain](https://github.com/bitbrain) <sub>&#64;bitbrain</sub> | **689** | 157 | <sub>London, United Kingdom</sub> |
 | 502 | [Anna Debenham](https://github.com/maban) <sub>&#64;maban</sub> | **689** | 63 | <sub>London, UK</sub> |
 | 503 | [Casper da Costa-Luis](https://github.com/casperdcl) <sub>&#64;casperdcl</sub> | **687** | 166 | <sub>London, UK</sub> |
-| 504 | [JJQQKK](https://github.com/jjqqkk) <sub>&#64;jjqqkk</sub> | **686** | 5 | <sub>London</sub> |
-| 505 | [Rory McCune](https://github.com/raesene) <sub>&#64;raesene</sub> | **685** | 123 | <sub>Scotland</sub> |
+| 504 | [Rory McCune](https://github.com/raesene) <sub>&#64;raesene</sub> | **686** | 123 | <sub>Scotland</sub> |
+| 505 | [JJQQKK](https://github.com/jjqqkk) <sub>&#64;jjqqkk</sub> | **686** | 5 | <sub>London</sub> |
 | 506 | [David Sheldrick](https://github.com/ds300) <sub>&#64;ds300</sub> | **685** | 120 | <sub>London, England</sub> |
 | 507 | [George Corney](https://github.com/haxiomic) <sub>&#64;haxiomic</sub> | **683** | 114 | <sub>UK</sub> |
 | 508 | [Gustavo Pezzi](https://github.com/gustavopezzi) <sub>&#64;gustavopezzi</sub> | **683** | 94 | <sub>London UK</sub> |

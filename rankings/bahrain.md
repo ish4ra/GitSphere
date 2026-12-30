@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Big AI models on your gaming PC, seriously fast. No shortcuts, no quality trade-offs, just exact math on an engine buil…</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">10</td>
 <td>Rust</td>
 </tr>
@@ -746,7 +746,7 @@
 | Swift | 3 | █▎ | 30 | #52 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |
 | TypeScript | 2 | ▊ | 20 | #54 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
 | AGS Script | 1 | ▍ | 2.1k | #3 <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist">walidshaari/Certified-Kubernetes-Securi…</a> |
-| Rust | 1 | ▍ | 64 | #15 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
+| Rust | 1 | ▍ | 68 | #15 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
 | Java | 1 | ▍ | 47 | #23 <a href="https://github.com/a7madev/AndroidGlobalUtils">a7madev/AndroidGlobalUtils</a> |
 | Solidity | 1 | ▍ | 22 | #33 <a href="https://github.com/nomanhaq/ReadingMaterial">nomanhaq/ReadingMaterial</a> |
 | Perl | 1 | ▍ | 16 | #42 <a href="https://github.com/sayedather/bootimg_tools">sayedather/bootimg&#95;tools</a> |

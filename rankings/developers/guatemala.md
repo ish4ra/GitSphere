@@ -598,31 +598,31 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/MrFixRoot"><img src="https://avatars.githubusercontent.com/u/13881101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrFixRoot"><b>mrRoot</b></a><br><sub>&#64;MrFixRoot</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">3</td>
+<td><sub>Guatemala, Quetzaltenango</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/DiiAns23"><img src="https://avatars.githubusercontent.com/u/70865504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiiAns23"><b>Diego Andrés Obín Rosales</b></a><br><sub>&#64;DiiAns23</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">54</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/elprogramadorgt"><img src="https://avatars.githubusercontent.com/u/96149783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elprogramadorgt"><b>Eduardo</b></a><br><sub>&#64;elprogramadorgt</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">29</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/klorenzo"><img src="https://avatars.githubusercontent.com/u/2490843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klorenzo"><b>Kevin Lorenzo</b></a><br><sub>&#64;klorenzo</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">15</td>
 <td><sub>Guatemala</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/MrFixRoot"><img src="https://avatars.githubusercontent.com/u/13881101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrFixRoot"><b>mrRoot</b></a><br><sub>&#64;MrFixRoot</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">2</td>
-<td><sub>Guatemala, Quetzaltenango</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -1628,7 +1628,7 @@
 | 970 | [Santos López](https://github.com/santoslopez) <sub>&#64;santoslopez</sub> | **6** | 87 | <sub>Guatemala</sub> |
 | 971 | [Cayetano Rosales](https://github.com/CayeRZ) <sub>&#64;CayeRZ</sub> | **6** | 86 | <sub>Guatemala</sub> |
 | 972 | [Nelson Diaz](https://github.com/siandiaz) <sub>&#64;siandiaz</sub> | **6** | 83 | <sub>Antigua Guatemala</sub> |
-| 973 | [Alejandro Méndez](https://github.com/MenWic) <sub>&#64;MenWic</sub> | **6** | 72 | <sub>Quetzaltenango, Guatemala</sub> |
+| 973 | [Alejandro Méndez](https://github.com/MenWic) <sub>&#64;MenWic</sub> | **6** | 73 | <sub>Quetzaltenango, Guatemala</sub> |
 | 974 | [LouisGonzalez](https://github.com/LouisGonzalez) <sub>&#64;LouisGonzalez</sub> | **6** | 71 | <sub>Guatemala</sub> |
 | 975 | [Chris](https://github.com/csaponp1) <sub>&#64;csaponp1</sub> | **6** | 69 | <sub>Guatemala</sub> |
 | 976 | [César Tzoc](https://github.com/cesar9401) <sub>&#64;cesar9401</sub> | **6** | 67 | <sub>Guatemala City</sub> |
